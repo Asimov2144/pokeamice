@@ -1103,6 +1103,56 @@ def build_topics(people: dict, works: dict, out: Path) -> list[dict]:
 
 # ---------------------------------------------------------------- main
 
+def build_extras(out: Path, post_ids: set[str]) -> dict:
+    """网页上有专页、App 也要的三份烘焙数据：时间线、媒体专访、宝可梦设计者。
+
+    都是 _data 里现成的 YAML（各自的生成脚本已经算好），这里只做三件事：站内地址补成绝对地址、
+    指向文章的条目加上 App 的文章 id（post）、去掉只给网页生成器用的键。
+    """
+    from urllib.parse import unquote
+
+    url_keys = {"url", "icon", "icon2", "cover", "avatar", "image", "portrait", "mirror"}
+
+    def walk(v):
+        if isinstance(v, list):
+            return [walk(x) for x in v]
+        if not isinstance(v, dict):
+            return v
+        o = {}
+        for k, x in v.items():
+            if k in url_keys and isinstance(x, str) and x.startswith("/"):
+                if k == "url":
+                    pid = unquote(x.rstrip("/").rsplit("/", 1)[-1])
+                    if pid in post_ids:
+                        o["post"] = pid
+                o[k] = abs_url(x)
+            else:
+                o[k] = walk(x)
+        return o
+
+    counts = {}
+    tl = load_yaml(ROOT / "_data" / "timeline.yml") or {}
+    if tl:
+        tl = walk(tl)
+        tl["covers"] = load_yaml(ROOT / "_data" / "timeline_covers.yml") or []
+        tl["editorial"] = {str(k): v for k, v in (load_yaml(ROOT / "_data" / "timeline_editorial.yml") or {}).items()}
+        dump(out / "timeline.json", tl)
+        counts["timeline_years"] = len(tl.get("years") or [])
+    media = (load_yaml(ROOT / "_data" / "hubs.yml") or {}).get("media") or {}
+    if media:
+        media = walk({k: v for k, v in media.items() if k != "by_stem"})
+        dump(out / "media.json", media)
+        counts["media_boards"] = sum(len((media.get(r) or {}).get("boards") or []) for r in ("japan", "overseas"))
+        counts["media_items"] = media.get("total") or 0
+    des = load_yaml(ROOT / "_data" / "pokemon_designers.yml") or {}
+    if des:
+        des = walk({k: v for k, v in des.items() if k not in ("changelog", "rejected")})
+        dump(out / "designers.json", des)
+        counts["designers"] = len(des.get("designers") or [])
+        counts["designed_pokemon"] = len(des.get("dex") or [])
+    return counts
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
@@ -1148,6 +1198,7 @@ def main() -> int:
     atlas_written = build_atlas(out)
     staff_rows = build_staff(out)
     topics = build_topics(people, works, out)
+    extras = build_extras(out, {it["id"] for it in index})
 
     dump(out / "index.json", {"items": index})
     search_bytes = dump(out / "search.json", {"items": search_text})
@@ -1207,6 +1258,9 @@ def main() -> int:
             "unresolved_people_mentions": sum(1 for it in index for p in it["people"] if not p["slug"]),
             "duplicate_ids": len(index) - len({it["id"] for it in index}),
             "posts_bytes": sum(post_sizes),
+            "extras": extras,
+            "fragments": (json.loads((out / "fragments" / "index.json").read_text(encoding="utf-8")).get("total", 0)
+                          if (out / "fragments" / "index.json").exists() else 0),
         },
     }
     dump(out / "manifest.json", manifest)
