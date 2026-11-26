@@ -1111,7 +1111,7 @@ def build_extras(out: Path, post_ids: set[str]) -> dict:
     """
     from urllib.parse import unquote
 
-    url_keys = {"url", "icon", "icon2", "cover", "avatar", "image", "portrait", "mirror"}
+    url_keys = {"url", "icon", "icon2", "cover", "avatar", "image", "portrait", "mirror", "sprite_base"}
 
     def walk(v):
         if isinstance(v, list):
