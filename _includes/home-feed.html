@@ -1,13 +1,24 @@
 {%- comment -%}
-The order of the front desk: a mixed feed, not the newest first, so an old entry has
-its chance beside a new one. Every entry is scored -
-  freshness    40 down to 5 as it ages (a week, a month, a season, a year, three years, older)
-  popularity   0 to 30 from _data/popularity.yml, hits by url (tools/build-popularity.py)
-  chance       0 to 30, drawn afresh at every build from the build time
-  kinship      +20 when it shares a person or a work with the lead - the three newest
-               entries - the names that are everywhere (the director's) not counting
-and the 36 highest open the page. assets/js/catalogue.js scores the same way in the
-browser under the 综合推荐 sort, with the reader's own recent clicks as the lead.
+The order of the front desk: a depth-rebalanced mixed feed, so deep interviews,
+magazine scans, and original long analyses lead the shelf instead of being drowned
+out by short Game Freak blog entries (which make up >50% of the archive).
+
+Every entry is scored:
+  freshness    36 down to 5 as it ages (week, month, season, year, 3 years, older)
+  popularity   0 to 28 from _data/popularity.yml, hits by url
+  depth        +24 scan / media feature, +20 interview / original long essay, +8 article/doc, +0 GF blog
+  editorial    +4 proofread/human-checked; -10 bibliographic source_record stub
+  kinship      +18 when sharing a person or work with the lead (3 newest entries)
+  chance       0 to 22, drawn afresh at each build from build time
+
+Then candidates are split into three pools (keeping score order inside each):
+  A = interviews & media features
+  B = magazine scans, original long analyses, articles/docs
+  C = Game Freak blogs (director column, LINE BLOG, staff/art legacy blogs)
+and interleaved in a 6-card rhythm (alternating [A,B,A,A,B,C] and [A,B,A,A,A,C])
+so the 36-card opening page stays ~58% interviews (21), ~25% scans/originals (9),
+and <=17% curated GF blogs (6) with zero back-to-back blog streaks.
+assets/js/catalogue.js runs the exact same algorithm via PokeAmiceSearch.buildBalancedFeed().
 Leaves `feed_posts`. Needs `front_posts` and the dims counts (home-dimensions.html).
 {%- endcomment -%}
 {%- assign feed_now = site.time | date: "%s" | plus: 0 -%}
@@ -25,18 +36,85 @@ Leaves `feed_posts`. Needs `front_posts` and the dims counts (home-dimensions.ht
 {%- for post in front_posts -%}
   {%- assign post_s = post.date | date: "%s" | plus: 0 -%}
   {%- assign age = feed_now | minus: post_s | divided_by: 86400 -%}
-  {%- if age < 8 %}{% assign s = 40 %}{% elsif age < 31 %}{% assign s = 32 %}{% elsif age < 91 %}{% assign s = 24 %}{% elsif age < 366 %}{% assign s = 16 %}{% elsif age < 1096 %}{% assign s = 10 %}{% else %}{% assign s = 5 %}{% endif -%}
+  {%- if age < 8 %}{% assign s = 36 %}{% elsif age < 31 %}{% assign s = 28 %}{% elsif age < 91 %}{% assign s = 22 %}{% elsif age < 366 %}{% assign s = 15 %}{% elsif age < 1096 %}{% assign s = 10 %}{% else %}{% assign s = 5 %}{% endif -%}
   {%- assign hits = site.data.popularity[post.url] | default: 0 -%}
-  {%- if hits >= 200 %}{% assign s = s | plus: 30 %}{% elsif hits >= 100 %}{% assign s = s | plus: 26 %}{% elsif hits >= 50 %}{% assign s = s | plus: 22 %}{% elsif hits >= 20 %}{% assign s = s | plus: 16 %}{% elsif hits >= 10 %}{% assign s = s | plus: 10 %}{% elsif hits >= 3 %}{% assign s = s | plus: 5 %}{% endif -%}
-  {%- assign r = forloop.index0 | times: 104729 | plus: feed_seed | modulo: 1009 | modulo: 31 -%}
+  {%- if hits >= 200 %}{% assign s = s | plus: 28 %}{% elsif hits >= 100 %}{% assign s = s | plus: 24 %}{% elsif hits >= 50 %}{% assign s = s | plus: 20 %}{% elsif hits >= 20 %}{% assign s = s | plus: 14 %}{% elsif hits >= 10 %}{% assign s = s | plus: 9 %}{% elsif hits >= 3 %}{% assign s = s | plus: 4 %}{% endif -%}
+  {%- assign at = post.archive_type | default: post.resource_type | default: "" -%}
+  {%- assign pool = "B" -%}
+  {%- if at == "gamefreak_director_column" or at == "gamefreak_masuda_lineblog" or at == "gamefreak_legacy_blog" or post.layout == "gamefreak-director" or post.layout == "gamefreak-legacy-blog" -%}
+    {%- assign pool = "C" -%}
+  {%- elsif at == "scan_translation" -%}
+    {%- assign pool = "B" -%}
+    {%- assign s = s | plus: 24 -%}
+  {%- elsif at == "media_feature" or post.categories contains "杂志特辑" -%}
+    {%- assign pool = "A" -%}
+    {%- assign s = s | plus: 24 -%}
+  {%- elsif post.layout == "interview-editorial" or post.layout == "parallel-translation" or at == "interview_translation" or post.categories contains "访谈翻译" -%}
+    {%- assign pool = "A" -%}
+    {%- assign s = s | plus: 20 -%}
+  {%- elsif post.layout == "original-article" or post.categories contains "长文分析" -%}
+    {%- assign pool = "B" -%}
+    {%- assign s = s | plus: 20 -%}
+  {%- else -%}
+    {%- assign pool = "B" -%}
+    {%- assign s = s | plus: 8 -%}
+  {%- endif -%}
+  {%- assign pr = post.workflow.proofreading | default: "" -%}
+  {%- if pr == "human-checked" or pr == "source-checked" or pr == "verified" or pr == "done" or pr == "manual" or pr == "professional" or pr == "master" -%}
+    {%- assign s = s | plus: 4 -%}
+  {%- endif -%}
+  {%- if post.source_record == true or at == "source_record" -%}
+    {%- assign s = s | minus: 10 -%}
+  {%- endif -%}
+  {%- assign r = forloop.index0 | times: 104729 | plus: feed_seed | modulo: 1009 | modulo: 23 -%}
   {%- assign s = s | plus: r -%}
   {%- assign kin = false -%}
   {%- for who in post.entities.people -%}{%- assign key = "¦" | append: who | append: "¦" -%}{%- if feed_lead contains key -%}{%- assign kin = true -%}{%- break -%}{%- endif -%}{%- endfor -%}
   {%- unless kin -%}{%- for w in post.entities.works -%}{%- assign key = "¦" | append: w | append: "¦" -%}{%- if feed_lead contains key -%}{%- assign kin = true -%}{%- break -%}{%- endif -%}{%- endfor -%}{%- endunless -%}
-  {%- if kin -%}{%- assign s = s | plus: 20 -%}{%- endif -%}
-  {{- s | prepend: "000" | slice: -3, 3 -}}¦{{- forloop.index0 -}}§
+  {%- if kin -%}{%- assign s = s | plus: 18 -%}{%- endif -%}
+  {%- if s < 0 %}{% assign s = 0 %}{% endif -%}
+  {{- s | prepend: "000" | slice: -3, 3 -}}¦{{- pool -}}¦{{- forloop.index0 -}}§
 {%- endfor -%}
 {%- endcapture -%}
 {%- assign feed_rows = feed_buf | split: "§" | sort | reverse -%}
+{%- assign pool_a = "" | split: "" -%}
+{%- assign pool_b = "" | split: "" -%}
+{%- assign pool_c = "" | split: "" -%}
+{%- for row in feed_rows -%}
+  {%- if row == "" %}{% continue %}{% endif -%}
+  {%- assign parts = row | split: "¦" -%}
+  {%- assign p_tag = parts[1] -%}
+  {%- assign p_idx = parts[2] | plus: 0 -%}
+  {%- if p_tag == "A" and pool_a.size < 36 -%}
+    {%- assign pool_a = pool_a | push: p_idx -%}
+  {%- elsif p_tag == "B" and pool_b.size < 20 -%}
+    {%- assign pool_b = pool_b | push: p_idx -%}
+  {%- elsif p_tag == "C" and pool_c.size < 12 -%}
+    {%- assign pool_c = pool_c | push: p_idx -%}
+  {%- endif -%}
+  {%- if pool_a.size >= 36 and pool_b.size >= 20 and pool_c.size >= 12 %}{% break %}{% endif -%}
+{%- endfor -%}
+{%- comment -%} 6 rounds x 6 slots: odd rounds [A,B,A,A,B,C], even rounds [A,B,A,A,A,C] -> 21 A, 9 B, 6 C {%- endcomment -%}
+{%- assign pattern_str = "A,B,A,A,B,C,A,B,A,A,A,C,A,B,A,A,B,C,A,B,A,A,A,C,A,B,A,A,B,C,A,B,A,A,A,C" -%}
+{%- assign pattern = pattern_str | split: "," -%}
+{%- assign ia = 0 -%}
+{%- assign ib = 0 -%}
+{%- assign ic = 0 -%}
 {%- assign feed_posts = "" | split: "" -%}
-{%- for row in feed_rows limit: 36 -%}{%- assign idx = row | split: "¦" | last | plus: 0 -%}{%- assign feed_posts = feed_posts | push: front_posts[idx] -%}{%- endfor -%}
+{%- for slot in pattern -%}
+  {%- assign chosen = nil -%}
+  {%- if slot == "A" -%}
+    {%- if ia < pool_a.size %}{% assign chosen = pool_a[ia] %}{% assign ia = ia | plus: 1 %}
+    {%- elsif ib < pool_b.size %}{% assign chosen = pool_b[ib] %}{% assign ib = ib | plus: 1 %}
+    {%- elsif ic < pool_c.size %}{% assign chosen = pool_c[ic] %}{% assign ic = ic | plus: 1 %}{% endif -%}
+  {%- elsif slot == "B" -%}
+    {%- if ib < pool_b.size %}{% assign chosen = pool_b[ib] %}{% assign ib = ib | plus: 1 %}
+    {%- elsif ia < pool_a.size %}{% assign chosen = pool_a[ia] %}{% assign ia = ia | plus: 1 %}
+    {%- elsif ic < pool_c.size %}{% assign chosen = pool_c[ic] %}{% assign ic = ic | plus: 1 %}{% endif -%}
+  {%- else -%}
+    {%- if ic < pool_c.size %}{% assign chosen = pool_c[ic] %}{% assign ic = ic | plus: 1 %}
+    {%- elsif ia < pool_a.size %}{% assign chosen = pool_a[ia] %}{% assign ia = ia | plus: 1 %}
+    {%- elsif ib < pool_b.size %}{% assign chosen = pool_b[ib] %}{% assign ib = ib | plus: 1 %}{% endif -%}
+  {%- endif -%}
+  {%- if chosen != nil -%}{%- assign feed_posts = feed_posts | push: front_posts[chosen] -%}{%- endif -%}
+{%- endfor -%}

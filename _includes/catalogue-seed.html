@@ -114,6 +114,7 @@ home page, /search/, and the global Ctrl+K search modal share /assets/js/catalog
       "pages": {{ pages }},
       "hits": {{ site.data.popularity[post.url] | default: 0 }},
       "proof": {{ proof | jsonify }},
+      "source_record": {% if post.source_record == true or archive_type == "source_record" %}true{% else %}false{% endif %},
       "type": {{ type_label | jsonify }}
     }{% unless forloop.last %},{% endunless %}
   {% endfor %}

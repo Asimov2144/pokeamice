@@ -89,9 +89,10 @@
       return { "扫描翻译": "scan", "访谈翻译": "interview", "Game Freak 博客": "blog", "文档": "doc" }[label] || "article";
     }
 
-    // ---- 综合推荐 feed scoring (used when browsing without a search query) ----
-    const feedSeed = Date.now() % 100000;
+    // ---- 综合推荐 feed scoring (depth-rebalanced via PokeAmiceSearch.buildBalancedFeed) ----
+    let feedSeed = Date.now() % 100000;
     const RECENT_KEY = "pokeamice.recent";
+    const shuffleButtons = Array.from(document.querySelectorAll("[data-feed-shuffle]"));
 
     function recentReads() {
       try { return JSON.parse(window.localStorage.getItem(RECENT_KEY) || "[]"); } catch (e) { return []; }
@@ -412,13 +413,21 @@
       try { window.history.replaceState(null, "", target); } catch (e) { /* ignore */ }
     }
 
-    function sortEntries(entries, sortMode, hasQuery) {
+    function sortEntries(entries, sortMode, hasQuery, filters) {
       const list = entries.slice();
       if (sortMode === "relevance" && hasQuery) {
         list.sort(function (a, b) {
           return (b.score || 0) - (a.score || 0) || String(b.item.date || "").localeCompare(String(a.item.date || ""));
         });
         return list;
+      }
+      if (sortMode === "feed" && api() && typeof api().buildBalancedFeed === "function") {
+        const hasTypeFilter = Boolean(filters && (filters.type || filters.collection || filters.source));
+        return api().buildBalancedFeed(list, {
+          seed: feedSeed,
+          lead: feedLead(),
+          interleave: !hasTypeFilter && !hasQuery
+        });
       }
       const scores = sortMode === "feed" ? feedScores() : null;
       list.sort(function (a, b) {
@@ -435,7 +444,7 @@
     function paintEntries(entries, filters, meta) {
       const hasQuery = Boolean(filters.query);
       const sortMode = sortEl ? sortEl.value : (hasQuery ? "relevance" : defaultSort);
-      const sorted = sortEntries(entries, sortMode, hasQuery);
+      const sorted = sortEntries(entries, sortMode, hasQuery, filters);
       lastEntries = sorted;
 
       if (status) {
@@ -663,6 +672,16 @@
     });
     modeButtons.forEach(function (button) {
       button.addEventListener("click", function () { setMode(button.dataset.searchMode); });
+    });
+    shuffleButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        feedSeed = (feedSeed + 137 + Math.floor(Math.random() * 997)) % 100000;
+        if (sortEl) {
+          manualSortWhileQuery = false;
+          sortEl.value = "feed";
+        }
+        change(true);
+      });
     });
 
     // Homepage dimension panel & topic shelf chips

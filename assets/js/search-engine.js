@@ -927,6 +927,109 @@
     try { root.localStorage.removeItem(RECENT_SEARCH_KEY); } catch (e) { /* ignore */ }
   }
 
+  // Classify a catalogue entry into recommendation feed pools:
+  // A = deep interviews & media features (~58% of opening shelf)
+  // B = magazine scans, original long analyses, articles/docs (~25%)
+  // C = Game Freak blogs (~17% cap, never consecutive while A/B remain)
+  function feedPoolOf(item) {
+    var card = String(item.card || "");
+    var type = contentType(item.type);
+    if (card === "blog" || type === "Game Freak 博客") return "C";
+    if (card === "interview" || card === "feature" || type === "访谈翻译" || type === "媒体专题") return "A";
+    return "B";
+  }
+
+  function feedDepthBonus(item) {
+    var card = String(item.card || "");
+    var type = contentType(item.type);
+    var bonus = 0;
+    if (card === "blog" || type === "Game Freak 博客") bonus = 0;
+    else if (card === "scan" || card === "feature" || type === "扫描翻译" || type === "媒体专题") bonus = 24;
+    else if (card === "interview" || type === "访谈翻译" || type === "站主原创") bonus = 20;
+    else bonus = 8;
+
+    var pr = String(item.proof || "");
+    if (/master|professional|manual|verified|done|source-checked|human-checked/.test(pr)) bonus += 4;
+    if (item.source_record === true) bonus -= 10;
+    return bonus;
+  }
+
+  // Depth-rebalanced recommendation order matching _includes/home-feed.html.
+  // Supports optional kinship lead Set, deterministic feedSeed, and 3-pool interleaving
+  // (interleave=true on unfiltered browse; false when user narrowed to a single type/blog).
+  function buildBalancedFeed(entries, options) {
+    var opts = options || {};
+    var now = typeof opts.now === "number" ? opts.now : Date.now();
+    var seed = typeof opts.seed === "number" ? opts.seed : 0;
+    var lead = opts.lead instanceof Set ? opts.lead : new Set();
+    var interleave = opts.interleave !== false;
+
+    var scored = (entries || []).map(function (entry, i) {
+      var it = entry && entry.item ? entry.item : entry;
+      var age = (now - (Date.parse(it.date) || now)) / 86400000;
+      var s = age < 8 ? 36 : age < 31 ? 28 : age < 91 ? 22 : age < 366 ? 15 : age < 1096 ? 10 : 5;
+      var h = it.hits || 0;
+      s += h >= 200 ? 28 : h >= 100 ? 24 : h >= 50 ? 20 : h >= 20 ? 14 : h >= 10 ? 9 : h >= 3 ? 4 : 0;
+      s += feedDepthBonus(it);
+      s += ((i * 104729 + seed * 7919) % 1009) % 23;
+      if ((it.people || []).some(function (n) { return lead.has(n); }) || (it.works || []).some(function (n) { return lead.has(n); })) {
+        s += 18;
+      }
+      return { entry: entry, item: it, score: s, pool: feedPoolOf(it) };
+    });
+
+    scored.sort(function (a, b) {
+      return b.score - a.score || String(b.item.date || "").localeCompare(String(a.item.date || ""));
+    });
+
+    if (!interleave) {
+      return scored.map(function (x) { return x.entry; });
+    }
+
+    var poolA = [];
+    var poolB = [];
+    var poolC = [];
+    for (var j = 0; j < scored.length; j++) {
+      if (scored[j].pool === "A") poolA.push(scored[j].entry);
+      else if (scored[j].pool === "B") poolB.push(scored[j].entry);
+      else poolC.push(scored[j].entry);
+    }
+
+    // Only interleave when there is real depth diversity (at least some A/B AND some C)
+    if ((poolA.length + poolB.length) === 0 || poolC.length === 0) {
+      return scored.map(function (x) { return x.entry; });
+    }
+
+    // Alternating 6-slot rhythm: [A,B,A,A,B,C] then [A,B,A,A,A,C]
+    // -> every 12 cards: 7 A (58.3%), 3 B (25.0%), 2 C (16.7%); zero consecutive C while A/B last
+    var rhythm = ["A", "B", "A", "A", "B", "C", "A", "B", "A", "A", "A", "C"];
+    var ia = 0, ib = 0, ic = 0;
+    var out = [];
+    var step = 0;
+    var total = scored.length;
+
+    while (out.length < total) {
+      var want = rhythm[step % rhythm.length];
+      step += 1;
+      var pick = null;
+      if (want === "A") {
+        if (ia < poolA.length) pick = poolA[ia++];
+        else if (ib < poolB.length) pick = poolB[ib++];
+        else if (ic < poolC.length) pick = poolC[ic++];
+      } else if (want === "B") {
+        if (ib < poolB.length) pick = poolB[ib++];
+        else if (ia < poolA.length) pick = poolA[ia++];
+        else if (ic < poolC.length) pick = poolC[ic++];
+      } else {
+        if (ic < poolC.length) pick = poolC[ic++];
+        else if (ia < poolA.length) pick = poolA[ia++];
+        else if (ib < poolB.length) pick = poolB[ib++];
+      }
+      if (pick) out.push(pick);
+    }
+    return out;
+  }
+
   return {
     SUGGESTED_QUERIES: SUGGESTED_QUERIES,
     normalizeText: normalizeText,
@@ -940,6 +1043,8 @@
     matchEntities: matchEntities,
     computeEntityCounts: computeEntityCounts,
     rankCatalogue: rankCatalogue,
+    feedPoolOf: feedPoolOf,
+    buildBalancedFeed: buildBalancedFeed,
     loadCatalogue: loadCatalogue,
     loadEntities: loadEntities,
     loadPagefind: loadPagefind,

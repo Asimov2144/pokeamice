@@ -675,6 +675,39 @@ body.theme-bg-black .search-result-card__kicker .is-fulltext-hit {
   color: #86efac;
 }
 
+/* Home facet bar shuffle button */
+.fbar__shuffle {
+  margin-left: auto;
+  padding: 6px 13px;
+  border: 1px solid rgba(0, 119, 182, 0.28);
+  border-radius: 999px;
+  background: rgba(0, 119, 182, 0.06);
+  color: #0077b6;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.fbar__shuffle:hover {
+  background: #0077b6;
+  border-color: #0077b6;
+  color: #ffffff;
+}
+
+body.theme-bg-black .fbar__shuffle {
+  border-color: rgba(86, 204, 242, 0.34);
+  background: rgba(86, 204, 242, 0.12);
+  color: #56ccf2;
+}
+
+body.theme-bg-black .fbar__shuffle:hover {
+  background: #56ccf2;
+  border-color: #56ccf2;
+  color: #0f172a;
+}
+
 @media (max-width: 640px) {
   dialog.pa-search-dialog {
     width: calc(100vw - 16px);

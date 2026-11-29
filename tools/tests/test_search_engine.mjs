@@ -171,3 +171,68 @@ test("Highlight helper wraps matched terms in <mark> without HTML injection", ()
   assert.ok(html.includes("<mark>配乐</mark>"));
   assert.ok(html.includes("<mark>管乐</mark>"));
 });
+
+test("Balanced recommendation feed caps GF blogs <=17%, prioritizes interviews/scans, and prevents back-to-back blog streaks", () => {
+  const corpus = [];
+  // Mirror real archive skew: 60% short GF blogs, 32% interviews, 8% scans/originals
+  for (let i = 0; i < 120; i++) {
+    corpus.push({
+      title: `GF 博客短篇 #${i}`,
+      url: `/blog/${i}/`,
+      date: "2026-11-20",
+      card: "blog",
+      type: "Game Freak 博客",
+      hits: 150,
+      people: ["增田顺一"],
+      works: []
+    });
+  }
+  for (let i = 0; i < 64; i++) {
+    corpus.push({
+      title: `深度开发专访 #${i}`,
+      url: `/interview/${i}/`,
+      date: "2014-10-14",
+      card: "interview",
+      type: "访谈翻译",
+      proof: "source-checked",
+      hits: 20,
+      people: ["大森滋"],
+      works: ["宝可梦 欧米伽红宝石·阿尔法蓝宝石"]
+    });
+  }
+  for (let i = 0; i < 16; i++) {
+    corpus.push({
+      title: `杂志扫描访谈 #${i}`,
+      url: `/scan/${i}/`,
+      date: "2015-04-21",
+      card: "scan",
+      type: "扫描翻译",
+      proof: "human-checked",
+      hits: 15,
+      people: ["杉森建"],
+      works: ["宝可梦 欧米伽红宝石·阿尔法蓝宝石"]
+    });
+  }
+
+  const ordered = search.buildBalancedFeed(corpus, { seed: 42, interleave: true });
+  assert.equal(ordered.length, corpus.length);
+
+  const top36 = ordered.slice(0, 36);
+  const blogs = top36.filter((x) => x.card === "blog").length;
+  const interviews = top36.filter((x) => x.card === "interview").length;
+  const scans = top36.filter((x) => x.card === "scan").length;
+
+  // Exact 6-round target: 21 interviews (58.3%), 9 scans (25.0%), 6 blogs (16.7%)
+  assert.equal(blogs, 6);
+  assert.equal(interviews, 21);
+  assert.equal(scans, 9);
+
+  // First 5 cards must all be deep content (no GF blog in top 5)
+  assert.ok(top36.slice(0, 5).every((x) => x.card !== "blog"));
+
+  // Zero back-to-back GF blogs anywhere in top 72 cards
+  const top72 = ordered.slice(0, 72);
+  for (let i = 1; i < top72.length; i++) {
+    assert.ok(!(top72[i - 1].card === "blog" && top72[i].card === "blog"), `consecutive blogs at index ${i}`);
+  }
+});
