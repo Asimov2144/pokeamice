@@ -71,7 +71,7 @@ parallel_items:
     original: |-
       Pour Junichi Masuda, producteur de la série Pokémon , rencontré de nouveau il y a quelques jours dans les locaux de Nintendo à Francfort, Pokémon Version Rubis et Pokémon Version Saphir , sortis en 2003 sur GBA, ont été deux épisodes éprouvants pour sa santé. En effet, en plus d'assurer la composition musicale et le game design, il devenait pour la première fois directeur d'un jeu Pokémon. Mais pour les fans, en tout cas selon leurs nombreuses demandes, par exemple sur Twitter, le retour du duo de la Game Boy Advance était attendu. Leur souhait exaucé avec Pokémon Saphir Alpha et Pokémon Rubis Oméga , disponibles sur 3DS le 28 novembre 2014. On fait le point sur ces nouvelles versions que nous avons prises en mains.
     translation: |-
-      对《宝可梦》系列制作人增田顺一而言——几天前我们刚在任天堂位于法兰克福的办公地与他再度会面——2003 年在 GBA 平台发售的《宝可梦 红宝石》与《宝可梦 蓝宝石》，是两部曾让他身心俱疲的作品。确实如此，除了负责音乐创作与游戏设计之外，那也是他首次出任《宝可梦》游戏的总监。不过对粉丝而言，至少从 Twitter 等平台上源源不断的呼声来看，这对 Game Boy Advance 经典搭档的回归一直备受期待。随着 2014 年 11 月 28 日登陆 3DS 的《宝可梦 阿尔法蓝宝石》与《宝可梦 欧米伽红宝石》，他们的愿望终于成真。下面就来梳理一下我们亲手试玩后的情报要点。
+      对《宝可梦》系列制作人增田顺一而言——几天前我们刚在任天堂位于法兰克福的办公地与他再度会面——2003 年在 GBA 平台发售的《宝可梦 红宝石》与《宝可梦 蓝宝石》，是两部曾让他身心俱疲的作品。确实如此，除了负责音乐创作与游戏设计之外，那也是他首次出任《宝可梦》游戏的总监。不过对粉丝而言，至少从 Twitter 等平台上源源不断的呼声来看，这对 Game Boy Advance 经典搭档的回归一直备受期待。随着 2014 年 11 月 28 日登陆 3DS 的《宝可梦 阿尔法蓝宝石》与《宝可梦 欧米伽红宝石》，他们的愿望终于成真。下面就来梳理一下我们上手试玩这两款新作后的要点。
   - type: heading
     level: 2
     original: |-
@@ -107,7 +107,7 @@ parallel_items:
     original: |-
       S'il on retrouvera certains Pokémon issus de l'ensemble de la série, en plus de ceux de la région d'Hoenn, la principale nouveauté est encore une fois issue de Pokémon X et Pokémon Y, avec les méga-évolutions. Parmi les méga-évolutions connues, celles de Jungko, Laggron, Diancie, Ténéfix, Métalosse, Altaria, Lockpin, Drattak, Flagadoss et Nanméouïe. Méga-Roucarnage (qui bénéficiera du talent Annule Garde) et Méga-Dardargnan (avec le talent Adaptabilité) ainsi que Méga-Latios (exclusif à la version Saphir) et Méga-Latias (exclusif à la version Rubis), et qui permettront au joueur de voler et de rencontrer des Pokémons légendaires dans les airs. Sans oublier le redoutable Méga-Rayquaza.
     translation: |-
-      除了丰缘地区的宝可梦外，玩家还能见到来自整个系列的部分宝可梦；而最核心的引入要素依然承袭自《宝可梦 X·Y》的超级进化。在已公布的超级进化中，包括超级蜥蜴王、超级巨沼怪、超级蒂安希、超级勾魂眼、超级巨金怪、超级七夕青鸟、超级长耳兔、超级暴飞龙、超级呆壳兽以及超级差不多娃娃，还有超级大比鸟（拥有特性“无防守”）、超级大针蜂（拥有特性“适应力”），以及超级拉帝欧斯（《蓝宝石》版本限定）和超级拉帝亚斯（《红宝石》版本限定）——它们能让玩家翱翔天际，并在空中邂逅传说的宝可梦。当然，更少不了实力强悍的超级烈空坐。
+      除了丰缘地区的宝可梦外，玩家还能见到来自整个系列的部分宝可梦；而最核心的新增要素，依然是承袭自《宝可梦 X·Y》的超级进化。在已公布的超级进化中，包括超级蜥蜴王、超级巨沼怪、超级蒂安希、超级勾魂眼、超级巨金怪、超级七夕青鸟、超级长耳兔、超级暴飞龙、超级呆壳兽以及超级差不多娃娃，还有超级大比鸟（拥有特性“无防守”）、超级大针蜂（拥有特性“适应力”），以及超级拉帝欧斯（《蓝宝石》版本限定）和超级拉帝亚斯（《红宝石》版本限定）——它们能让玩家翱翔天际，并在空中邂逅传说的宝可梦。当然，更少不了实力强悍的超级烈空坐。
     note: 原文此处将两个版本的限定关系写反：实际游戏中，在主线剧情加入队伍的是《欧米伽红宝石》对应拉帝欧斯、《阿尔法蓝宝石》对应拉帝亚斯（另一只可通过“无限船票”配信前往南方孤岛捕捉）。译文依原文如实呈现。
   - type: heading
     level: 2
@@ -120,7 +120,7 @@ parallel_items:
     original: |-
       Les deux légendaires Kyogre et Groudon auront aussi un stade "primaire", dans le principe de la méga-évolution. Il est aussi possible de se déplacer à pas de loups quand les fourrés remuent, afin de capturer un Pokémon qui s'y trouve. Amusant et pratique. Les Super Bases Secrètes sont de retour, tous commes les concours Pokémon ou des Pikachu spécifiques, avec un petit coeur sur la queue, pourront participer. Selon leur déguisement (catcheur, ninja, belle époque...), ils bénéficieront d'attaques qu'ils ne peuvent en théorie pas assimiler.
     translation: |-
-      盖欧卡与固拉多这两只传说的宝可梦还将拥有“原始”形态，原理与超级进化相近。当草丛晃动时，玩家也可以轻手轻脚地潜行接近，捕捉藏身其中的宝可梦，既有趣又实用。超级秘密基地宣告回归，宝可梦华丽大赛也同样归来，而特殊的换装皮卡丘（尾巴尖带有小爱心标记）也将登台参赛。根据所穿服装的不同（摔角手、忍者、美好年代风等），它们将能习得通常情况下无法掌握的招式。
+      盖欧卡与固拉多这两只传说的宝可梦还将拥有“原始”形态，原理与超级进化相近。当草丛晃动时，玩家也可以轻手轻脚地潜行接近，捕捉藏身其中的宝可梦，既有趣又实用。超级秘密基地宣告回归，宝可梦华丽大赛也同样归来，尾巴上带有小爱心标记的特别皮卡丘也将登台参赛。根据所穿服装的不同（摔角手、忍者、美好年代风等），它们将能习得通常情况下无法掌握的招式。
   - type: heading
     level: 2
     original: |-

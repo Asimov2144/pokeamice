@@ -83,7 +83,7 @@ parallel_items:
     original: |-
       Para los que aún no lo sepan, se trata del remake de dos títulos aparecidos en Game Boy Advance hace ya una década. Videojuegos que aunque no vendieron tanto como otros de la saga, acabaron aún así convirtiéndose en éxitos instantáneos. Precisamente, y según nos contó Junichi Masuda (director), el principal motivo de llevar estos juegos hasta los usuarios de Nintendo 3DS reside en la alta demanda experimentada: "Recibía comentarios a diario sobre ello, es algo que estábamos barajando desde hacía tiempo".
     translation: |-
-      如果还有人不了解背景，这两款作品正是十年前登陆 Game Boy Advance 平台的两部游戏之重制版。尽管当年的销量不及系列中部分作品，它们依然迅速走红，一经发售便大获成功。正如增田顺一（总监）向我们讲述的，决定将这两部作品带给 Nintendo 3DS 玩家的最主要动因，正是玩家群体高涨的呼声：“我每天都会收到关于重制的留言，这也是我们酝酿已久的计划。”
+      如果还有人不了解背景，这两款作品正是十年前登陆 Game Boy Advance 平台的两部游戏之重制版。尽管当年的销量不及系列中部分作品，它们依然一经发售便迅速大获成功。正如增田顺一（总监）向我们讲述的，决定将这两部作品带给 Nintendo 3DS 玩家的最主要动因，正是玩家群体高涨的呼声：“我每天都会收到关于重制的留言，这也是我们酝酿已久的计划。”
     note: 原文此处将增田顺一标注为“总监”（director），后文将大森滋标注为“游戏设计师”（Game Designer）；按本作实际职衔，增田顺一担任制作人（曾任 GBA 原版《宝可梦 红宝石·蓝宝石》总监），大森滋担任本作总监。译文依原文如实呈现。
   - type: paragraph
     role: narration
@@ -102,13 +102,13 @@ parallel_items:
     original: |-
       Jugándolo tienes la sensación de que no es el típico lanzamiento destinado a ajustar cifras de negocio. O al menos eso es lo que transmiten sus desarrolladores, como Shigeru Ohmori (Game Designer), que enfatiza lo mucho que le ha gustado revisitar los juegos después de tantos años. Para ellos, ha sido como reencontrarse consigo mismos, ahora con un hardware que les permite experimentar cosas nuevas, como añadir pequeñas cinemáticas donde antes no las había.
     translation: |-
-      实际游玩时，你会觉得这并不是那种只为填补财报数字的例行发卖之作。至少从开发者的言谈中传递出的是这样的态度——例如大森滋（游戏设计师）便反复强调，时隔这么多年重新回到这两部作品的世界令他倍感欣喜。对他们而言，这就像是一场与往昔自我的重逢，只不过如今手握的新硬件让他们得以尝试诸多新点子，比如在过去没有过场演出的地方加入简短的剧情动画。
+      实际游玩时，你会觉得这并不是那种只为填补财报数字的例行发售之作。至少从开发者的言谈中传递出的是这样的态度——例如大森滋（游戏设计师）便反复强调，时隔这么多年重新回到这两部作品的世界令他倍感欣喜。对他们而言，这就像是一场与往昔自我的重逢，只不过如今手握的新硬件让他们得以尝试诸多新点子，比如在过去没有过场演出的地方加入简短的剧情动画。
   - type: paragraph
     role: narration
     original: |-
       No obstante, la verdadera transformación es otra. Se pasa de las 2D a las 3D con una paleta más viva, que en palabras de Ohmori "trata de imitar el tono veraniego nipón". Todo está completamente construido desde cero en este sentido, con modelados y animaciones que calcan lo que vimos en Pokémon X/Y, aunque ahora inspirándose en las aldeas, rutas, pokémon, líderes de gimnasio y entrenadores de Game Boy Advance.
     translation: |-
-      不过，真正的蜕变还在别处。游戏从 2D 迈向 3D，并采用了更加明快的色调——用大森的话说，这是“力图还原日本夏日的那种明丽氛围”。从这一意义上看，一切都是从零开始重新搭建的：建模与动画承袭了我们在《宝可梦 X·Y》中所见的水准，只是取材对象换成了当年 Game Boy Advance 版的城镇、道路、宝可梦、道馆馆主与训练家。
+      不过，真正的蜕变还在别处。游戏从 2D 迈向 3D，并采用了更加明快的色调——用大森的话说，这是“力图还原日本夏日的色调”。从这一意义上看，一切都是从零开始重新搭建的：建模与动画承袭了我们在《宝可梦 X·Y》中所见的水准，只是取材对象换成了当年 Game Boy Advance 版的城镇、道路、宝可梦、道馆馆主与训练家。
   - type: paragraph
     role: narration
     original: |-
@@ -126,7 +126,7 @@ parallel_items:
     original: |-
       Pero vayamos con la mayor novedad que recibimos durante nuestras dos horas de partida: la integración del stick analógico . En primera instancia comentar que se incluye un manejo de 360 grados durante casi todo el juego, menos en las secciones en que accedemos a edificios, donde se mantienen las ocho direcciones (curioso detalle). Sin embargo, el mayor cambio es que, gracias a este "plus" de sensibilidad, ahora podremos movernos de forma sigilosa , desplazando levemente la palanca.
     translation: |-
-      接下来要说的，是我们在两小时试玩中感受到的最大新变化：滑垫（类比摇杆）操作的深度整合。首先，游戏在绝大部分场景中都支持 360 度全向移动，只有在进入室内建筑时仍保留八方向操作（颇为耐人寻味的细节）。不过，最核心的改变在于，凭借这份额外的操控灵敏度，玩家现在只要轻轻推动摇杆，就能以潜行姿态悄然移动。
+      接下来要说的，是我们在两小时试玩中感受到的最大新变化：类比摇杆（滑垫）操作的运用。首先，游戏在绝大部分场景中都支持 360 度全向移动，只有在进入室内建筑时仍保留八方向操作（颇为耐人寻味的细节）。不过，最核心的改变在于，凭借这份额外的操控灵敏度，玩家现在只要轻轻推动摇杆，就能以潜行姿态悄然移动。
   - type: paragraph
     role: narration
     original: |-
@@ -144,7 +144,7 @@ parallel_items:
     original: |-
       No es la única innovación. Para movernos rápidamente por el mapeado se nos da la oportunidad de usar a Latios y Latias con el fin de surcar los cielos de forma libre. Esto nos ayudará a encontrar zonas y especies inéditas , así que habrá que prestar mucha atención a esta característica. Luego también se ha pensado en los jugadores profesionales, esos que año tras año trabajan para convertirse en los mejores entrenadores mundiales.
     translation: |-
-      创新之处还不止于此。为了方便在地图间快速移动，游戏允许我们借助拉帝欧斯与拉帝亚斯自由翱翔天际。这一玩法能帮助我们发现此前未曾出现的新区域与新宝可梦，值得重点留意。此外，开发团队也充分考虑到了竞技玩家群体——那些年复一年钻研对战、志在角逐世界最强训练家头衔的高手们。
+      创新之处还不止于此。为了方便在地图间快速移动，游戏允许我们借助拉帝欧斯与拉帝亚斯自由翱翔天际。这一玩法能帮助我们发现此前未曾登场的区域与宝可梦，值得重点留意。此外，开发团队也充分考虑到了竞技玩家群体——那些年复一年钻研对战、志在角逐世界最强训练家头衔的高手们。
   - type: paragraph
     role: narration
     original: |-

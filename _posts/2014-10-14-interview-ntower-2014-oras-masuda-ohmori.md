@@ -32,6 +32,11 @@ tags:
   - 图鉴导航
   - 游戏音乐
   - 德语
+topics:
+  - 海外媒体专访
+  - 重制企划
+  - 系统设计
+  - 游戏音乐
 publication: 'ntower.de（2014-10-14，法兰克福欧洲任天堂媒体日专访）'
 source_kind: media_interview
 author: Niels Uphaus
@@ -127,7 +132,7 @@ parallel_items:
   - role: answer
     speaker: 大森滋
     original: "Ohmori: Wir hatten in den Original-Spielen in der Tat die Pokémon-Wettbewerbe, die ein anderes Gameplay im Vergleich zu den typischen Pokémon-Kämpfen boten. In Omega Rubin & Alpha Saphir sind wir jedoch noch einmal zurückgegangen und haben sie komplett überarbeitet. Wir haben die Geschichte um die Wettbewerbe herum geändert. Das heißt, ihr habt jetzt eine komplett neue Mini-Story, in der ihr mit einem Rivalen konkurriert, indem ihr eure Pokémon präsentiert, um zum Beispiel das beste Pokémon im Wettbewerb zu besitzen. Es gibt also ganz neue Story-Inhalte. Wir haben jedoch auch neue Pokémon-Attacken extra für die Wettbewerbe geschaffen, die das Gameplay verändern. Mit diesen Attacken könnt ihr das Publikum wirklich beeindrucken. Außerdem solltet ihr die Mega-Entwicklungen verwenden, um die Menge auf eure Seite zu ziehen."
-    translation: "原版作品中确实就有宝可梦华丽大赛，它提供了有别于常规宝可梦对战的玩法。而在《欧米伽红宝石·阿尔法蓝宝石》中，我们重新审视并对华丽大赛进行了全面翻新。我们改写了围绕华丽大赛展开的剧情：现在会有一段全新的迷你故事，大家将在其中展示自己的宝可梦，与劲敌同台竞技，例如去角逐大赛中最出色的宝可梦。因此这部分加入了全新的剧情内容。此外，我们还专门为华丽大赛设计了能够改变玩法的新演出招式，用这些招式可以真正打动台下观众。不仅如此，大家还应该善用超级进化来赢得全场喝彩。"
+    translation: "原版作品中确实就有宝可梦华丽大赛，它提供了有别于常规宝可梦对战的玩法。而在《欧米伽红宝石·阿尔法蓝宝石》中，我们重新审视并对华丽大赛进行了全面翻新。我们改写了围绕华丽大赛展开的剧情：现在会有一段全新的迷你故事，大家将在其中展示自己的宝可梦，与劲敌同台竞技，例如去角逐大赛中最出色的宝可梦。因此这部分加入了全新的剧情内容。此外，我们还专门为华丽大赛设计了能够改变玩法的新招式，用这些招式可以真正打动台下观众。不仅如此，大家还应该善用超级进化来赢得全场喝彩。"
   - role: answer
     speaker: 增田顺一
     original: "Masuda: Außerdem waren damals unsere technischen Möglichkeiten dahingehend, die Wettbewerbe gut zu inszenieren, aufgrund der 2D-Grafik eingeschränkt. Mit der neuen 3D-Grafik können wir die Kamera frei bewegen, um die Pokémon und ihre Posen dynamisch darzustellen. Daher glaube ich, dass es nun viel aufregender ist, an den Wettbewerben teilzunehmen."
@@ -179,7 +184,7 @@ parallel_items:
   - role: answer
     speaker: 增田顺一
     original: "Masuda: Man erhält diese Fähigkeit übrigens, sobald Mega-Latias bzw. Mega-Latios in eurem Team ist. Mit diesen Pokémon könnt ihr frei herumfliegen. Wenn ihr also diese Pokémon besitzt, könnt ihr ja direkt mal zur Wolke fliegen und nachschauen, was sich dort befindet."
-    translation: "顺带一提，只要超级拉帝亚斯或超级拉帝欧斯在你的队伍中，就能获得这项能力。有了它们，你就可以自由飞翔。所以等大家拥有这两只宝可梦之后，不妨直接飞向那片云团，亲自看看里面到底有什么吧。"
+    translation: "顺带一提，只要超级拉帝亚斯或超级拉帝欧斯在你的队伍中，就能获得这项能力。有了它们，你就可以自由飞翔。所以等大家拥有它们之后，不妨直接飞向那片云团，亲自看看里面到底有什么吧。"
   - role: question
     chapter: 丰缘配乐中的铜管乐器与重新录制
     original: "Die Originalspiele zeichneten sich durch ihre einzigartige Musik aus, die häufig mit Blasinstrumenten eingespielt wurde. In den aktuellen Trailern hört man diese nicht mehr heraus. Werden sie trotzdem, quasi als Andenken an die alten Spiele, in manchen Liedern zu hören sein?"
@@ -217,11 +222,11 @@ parallel_items:
   - role: answer
     speaker: 大森滋
     original: "Um dieses Gefühl noch zu verstärken, haben wir das Pokédex-Navi hinzugefügt, welches ebenfalls Teil des Poké-Multi-Navi ist. Es zeigt euch auf dem unteren Bildschirm Informationen zu Pokémon an, die sich in eurer Umgebung befinden. Wenn ihr euch also in der Nähe eines Pokémon befindet, zeigt es diverse Statistiken. Zum Beispiel, ob ihr das Pokémon schon gefangen habt. Außerdem haben wir die Spiele so entwickelt, dass, je öfter ihr ein spezielles Pokémon fangt, die Chance umso höher ist, dass ihr auf ein Pokémon dieser Art trefft, welches beispielsweise bessere Werte hat. Dieses Tool hilft euch also wirklich, all diese Pokémon zu sammeln und genau das Pokémon zu fangen, das ihr auch haben wollt."
-    translation: "为了进一步强化这种实感，我们加入了同样隶属于宝可多功能导航的图鉴导航。它会在下屏显示周边区域宝可梦的信息：当你靠近某只宝可梦时，界面上会呈现各类数据，比如你是否已经收服过这只宝可梦。此外，我们还做了这样的设计——某种特定宝可梦你捕捉得越多，再次遇到同种宝可梦时，碰上能力值更出色等个体特征的几率就越高。所以这项工具能切实帮大家收集各类宝可梦，抓到自己心仪的那一只。"
+    translation: "为了进一步强化这种实感，我们加入了同样隶属于宝可多功能导航的图鉴导航。它会在下屏显示周边区域宝可梦的信息：当你靠近某只宝可梦时，界面上会呈现各类数据，比如你是否已经收服过这只宝可梦。此外，我们还做了这样的设计——某种特定宝可梦你抓得越多，再遇到同种宝可梦时，碰上能力值更出色个体的几率就越高。所以这项工具能切实帮大家收集各类宝可梦，抓到自己心仪的那一只。"
   - role: answer
     speaker: 增田顺一
     original: "Masuda: Eine weitere tolle Sache an Pokémon Omega Rubin & Alpha Saphir ist, dass ihr darin wirklich sehr viele Pokémon finden werdet. Ihr könnt in diesen Editionen zum Beispiel sehr viele legendäre Pokémon aus anderen Regionen antreffen. Wir haben es so eingerichtet, dass ihr, solltet ihr X & Y sowie Omega Rubin & Alpha Saphir haben, alle existierenden Pokémon fangen und somit den Nationaldex vervollständigen könnt. Und das nur mit den 3DS-Spielen. Ich hoffe also wirklich, dass die Spieler die Region erkunden und einige dieser coolen legendären Pokémon und auch andere Taschenmonster finden und ihr Wissen mit anderen Spielern teilen werden, um sich gemeinsam darüber freuen zu können."
-    translation: "《宝可梦 欧米伽红宝石·阿尔法蓝宝石》还有一大亮点，就是大家能在游戏里遇见数量非常可观的宝可梦。例如，在这两款作品中，你们可以邂逅许多来自其他地区的传说的宝可梦。我们特意做出了这样的安排：只要你拥有《X·Y》以及《欧米伽红宝石·阿尔法蓝宝石》，单靠 3DS 平台上的这几款游戏，就能收服目前存在的所有宝可梦，从而完成全国图鉴。因此我衷心希望玩家们能深入探索丰缘地区，找到这些酷炫的传说的宝可梦以及其他宝可梦，并把自己的发现分享给其他玩家，一同享受这份喜悦。"
+    translation: "《宝可梦 欧米伽红宝石·阿尔法蓝宝石》还有一大亮点，就是大家能在游戏里遇见数量非常可观的宝可梦。例如，在这两款作品中，你们可以邂逅许多来自其他地区的传说的宝可梦。我们特意做出了这样的安排：只要你拥有《X·Y》以及《欧米伽红宝石·阿尔法蓝宝石》，单靠 3DS 平台上的这几款游戏，就能收服目前存在的所有宝可梦，从而完成全国图鉴。因此我衷心希望玩家们能深入探索丰缘地区，找到这些很酷的传说的宝可梦以及其他宝可梦，并把自己的发现分享给其他玩家，一同享受这份喜悦。"
   - role: narration
     original: "Vielen Dank für dieses Interview!"
     translation: "非常感谢接受本次专访！"
