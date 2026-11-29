@@ -43,9 +43,13 @@
     </div>
 
     {% if site.search == true %}
-      <div class="search-content">
-        {% include_cached search/search_form.html %}
-      </div>
+      {% if site.search_provider == "pagefind" or site.search_provider == nil %}
+        {% include_cached search/search_modal.html %}
+      {% else %}
+        <div class="search-content">
+          {% include_cached search/search_form.html %}
+        </div>
+      {% endif %}
     {% endif %}
 
     <div id="footer" class="page__footer">

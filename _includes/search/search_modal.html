@@ -1,0 +1,42 @@
+<dialog id="paSearchDialog" class="pa-search-dialog" closedby="any" aria-labelledby="paSearchDialogTitle">
+  <div class="pa-search-dialog__shell">
+    <h2 id="paSearchDialogTitle" class="visually-hidden">站内全文搜索</h2>
+    <form class="pa-search-dialog__bar" id="paSearchModalForm" role="search" action="{{ '/search/' | relative_url }}" method="get">
+      <i class="fas fa-search pa-search-dialog__icon" aria-hidden="true"></i>
+      <label for="paSearchModalInput" class="visually-hidden">搜索文章标题、访谈正文、人物、作品或简称（如 ORAS、剑盾、Mega、增田顺一）</label>
+      <input
+        type="search"
+        id="paSearchModalInput"
+        name="q"
+        class="pa-search-dialog__input"
+        placeholder="搜访谈正文、人物、作品或简称（如 ORAS 音乐、增田顺一、社长问）…"
+        autocomplete="off"
+        spellcheck="false"
+        enterkeyhint="search"
+      >
+      <button type="button" class="pa-search-dialog__clear" id="paSearchModalClear" aria-label="清空输入" hidden>×</button>
+      <button type="submit" class="pa-search-dialog__submit">检索</button>
+      <button type="button" class="pa-search-dialog__close" id="paSearchModalClose" aria-label="关闭搜索">Esc</button>
+    </form>
+
+    <div class="pa-search-dialog__scopes" role="tablist" aria-label="检索范围">
+      <button type="button" class="pa-search-scope is-active" role="tab" aria-selected="true" data-scope="">全部</button>
+      <button type="button" class="pa-search-scope" role="tab" aria-selected="false" data-scope="interview_and_scan">访谈与扫描</button>
+      <button type="button" class="pa-search-scope" role="tab" aria-selected="false" data-scope="Game Freak 博客">官方博客</button>
+      <button type="button" class="pa-search-scope" role="tab" aria-selected="false" data-scope="notes_and_articles">笔记与文章</button>
+    </div>
+
+    <div class="pa-search-dialog__status" id="paSearchModalStatus" aria-live="polite" hidden></div>
+
+    <div class="pa-search-dialog__body" id="paSearchModalBody"></div>
+
+    <footer class="pa-search-dialog__foot">
+      <div class="pa-search-dialog__keys" aria-hidden="true">
+        <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+        <span><kbd>Enter</kbd> 打开</span>
+        <span><kbd>Esc</kbd> 关闭</span>
+      </div>
+      <a class="pa-search-dialog__full" id="paSearchModalFullLink" href="{{ '/search/' | relative_url }}">进入完整检索页 →</a>
+    </footer>
+  </div>
+</dialog>

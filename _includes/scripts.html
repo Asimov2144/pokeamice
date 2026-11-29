@@ -30,8 +30,10 @@
 <script src="{{ '/assets/js/pb-button.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
 
 {% if site.search == true or page.layout == "search" %}
-  {%- assign search_provider = site.search_provider | default: "lunr" -%}
+  {%- assign search_provider = site.search_provider | default: "pagefind" -%}
   {%- case search_provider -%}
+    {%- when "pagefind" -%}
+      {% include_cached search/pagefind-search-scripts.html %}
     {%- when "lunr" -%}
       {% include_cached search/lunr-search-scripts.html %}
     {%- when "google" -%}

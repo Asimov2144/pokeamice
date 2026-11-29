@@ -185,7 +185,7 @@ layout: default
             {%- endfor -%}
           </div>
         </details>
-        <section class="gf-director-post">
+        <section class="gf-director-post"{% if page.search != false %} data-pagefind-body{% endif %}>
           <header class="gf-director-post__header">
             {% if page.gf_series == 'lineblog' %}<span class="gf-director-post__series">増田順一 公式ブログ · LINE BLOG</span>{% endif %}
             <h1>{% if page.gf_entry_no %}・第{{ page.gf_entry_no }}回・{% else %}{{ page.title }}{% endif %}</h1>

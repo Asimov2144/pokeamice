@@ -1,0 +1,11 @@
+<script>
+window.pokeamiceSearchConfig = {
+  catalogueUrl: {{ '/assets/js/catalogue.json' | relative_url | jsonify }},
+  entitiesUrl: {{ '/assets/js/search-entities.json' | relative_url | jsonify }},
+  pagefindUrl: {{ '/pagefind/pagefind.js' | relative_url | jsonify }},
+  searchPageUrl: {{ '/search/' | relative_url | jsonify }},
+  peopleBase: {{ '/people/' | relative_url | jsonify }}
+};
+</script>
+<script src="{{ '/assets/js/search-engine.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
+<script src="{{ '/assets/js/search-modal.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>

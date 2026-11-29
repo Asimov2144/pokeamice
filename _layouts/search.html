@@ -19,7 +19,8 @@ layout: default
 
         <form class="search-lab__bar" role="search" data-search-lab-form>
           <i class="fas fa-search" aria-hidden="true"></i>
-          <input type="search" id="filteredSearchQuery" placeholder="标题、正文、人物、作品、来源" autocomplete="off">
+          <label for="filteredSearchQuery" class="visually-hidden">搜索站内文章标题、访谈正文、人物、作品或来源</label>
+          <input type="search" id="filteredSearchQuery" placeholder="搜访谈全文、人物、作品或简称（如 ORAS、剑盾、Mega）" autocomplete="off" enterkeyhint="search">
           <button type="submit">检索</button>
         </form>
 
@@ -51,7 +52,8 @@ layout: default
           <label>
             <span>排序</span>
             <select id="searchSort">
-              <option value="date-desc">时间 · 新到旧</option>
+              <option value="relevance">相关性优先（检索自动启用）</option>
+              <option value="date-desc" selected>时间 · 新到旧</option>
               <option value="date-asc">时间 · 旧到新</option>
               <option value="feed">综合推荐</option>
               <option value="title">标题</option>
@@ -68,15 +70,17 @@ layout: default
 
         <div class="search-lab__status" id="searchStatus" aria-live="polite">正在准备索引...</div>
 
-        <details class="search-lab__ai" aria-label="AI 辅助检索">
-          <summary><strong>DeepSeek AI 检索</strong><span>本地代理，不在网页里保存 API Key</span></summary>
+        <details class="search-lab__ai" id="deepseekLocalPanel" aria-label="AI 辅助检索" hidden>
+          <summary><strong>DeepSeek AI 检索</strong><span>仅本地调试代理可用，不在网页里保存 API Key</span></summary>
           <input type="url" id="deepseekEndpoint" value="http://127.0.0.1:8787/search" aria-label="本地 DeepSeek 代理地址">
           <button type="button" id="deepseekSearchButton">AI 总结</button>
         </details>
       </aside>
 
-      {%- comment -%} the catalogue: as many entries across as the width allows {%- endcomment -%}
+      {%- comment -%} the catalogue: entity direct-hits + full-text & facet results {%- endcomment -%}
       <div class="search-lab__main">
+        <div class="search-lab__hints" id="searchHints" aria-label="常用检索示例"></div>
+        <div class="search-lab__entities" id="searchEntityHits" hidden></div>
         <div class="search-lab__ai-output" id="deepseekOutput" hidden></div>
         <div class="search-lab__results" id="filteredSearchResults" data-page-size="60" data-catalogue="{{ '/assets/js/catalogue.json' | relative_url }}"></div>
         <div class="search-lab__more">
@@ -88,9 +92,6 @@ layout: default
 </div>
 
 <script>
-window.pokeamiceSearchSeed = [
-{% include_cached catalogue-seed.html %}
-];
 window.pokeamicePeopleBase = {{ "/people/" | relative_url | jsonify }};
 </script>
-<script src="{{ '/assets/js/catalogue.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/catalogue.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>

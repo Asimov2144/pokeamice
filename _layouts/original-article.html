@@ -24,7 +24,7 @@ layout: default
     </aside>
     {%- endif %}
 
-    <article class="original-article" itemscope itemtype="https://schema.org/BlogPosting">
+    <article class="original-article" itemscope itemtype="https://schema.org/BlogPosting"{% if page.search != false and page.collection == "posts" %} data-pagefind-body{% endif %}>
       <meta itemprop="datePublished" content="{{ page.date | date_to_xmlschema }}">
       <header class="original-head">
         <p class="original-eyebrow">宝可梦友会 <span aria-hidden="true">/</span> 原创长文</p>

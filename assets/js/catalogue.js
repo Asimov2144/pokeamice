@@ -1,9 +1,8 @@
 /* The catalogue: the entries of the library as cards, narrowed by the rail's
-   filters. Used by /search/ (which inlines the data as window.pokeamiceSearchSeed)
-   and by the home page (which renders its first cards at build time and fetches
-   the data from /assets/js/catalogue.json when the reader touches a filter, or
-   after the page has settled). The two pages share the markup ids. */
-(function() {
+   filters and powered by window.PokeAmiceSearch (Pagefind full-text + Pokémon
+   synonyms/abbreviations + TC/SC normalization + relevance ranking + entity
+   direct-hits + <mark> passage highlights). Shared by /search/ and the home page. */
+(function () {
   "use strict";
 
   function init() {
@@ -11,70 +10,72 @@
     const resultList = document.getElementById("filteredSearchResults");
     const status = document.getElementById("searchStatus");
     if (!queryInput || !resultList) return;
+
     const form = document.querySelector("[data-search-lab-form]");
     const resetButtons = Array.from(document.querySelectorAll("[data-search-reset]"));
     const modeButtons = Array.from(document.querySelectorAll("[data-search-mode]"));
     const dimButtons = Array.from(document.querySelectorAll("[data-dim]"));
+    const entityHost = document.getElementById("searchEntityHits");
+    const hintsHost = document.getElementById("searchHints");
+    const aiPanel = document.getElementById("deepseekLocalPanel");
     const aiButton = document.getElementById("deepseekSearchButton");
     const aiEndpoint = document.getElementById("deepseekEndpoint");
     const aiOutput = document.getElementById("deepseekOutput");
+
+    // Local-only DeepSeek proxy panel stays hidden on public docs.pokeamice.com
+    if (aiPanel && (window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost")) {
+      aiPanel.hidden = false;
+    }
+
     const filterEls = {
       person: document.getElementById("searchPersonFilter"),
       work: document.getElementById("searchWorkFilter"),
       year: document.getElementById("searchYearFilter"),
       source: document.getElementById("searchSourceFilter"),
       type: document.getElementById("searchTypeFilter"),
-      // the shelf's collections (社长问, the magazines, CEDEC ...): fixed options, the rule is in the seed's "col"
       collection: document.getElementById("searchCollectionFilter")
     };
+
     const PEOPLE_BASE = window.pokeamicePeopleBase || "/people/";
     const PAGE = parseInt(resultList.dataset.pageSize || "60", 10) || 60;
     const dataUrl = resultList.dataset.catalogue || "";
     const prerendered = resultList.dataset.prerendered === "true";
     const compact = resultList.dataset.compact === "true";
+    const isSearchPage = !prerendered && window.location.pathname.indexOf("/search") !== -1;
+
+    const sortEl = document.getElementById("searchSort");
+    const moreButton = document.getElementById("searchMore");
+    const defaultSort = sortEl ? sortEl.value : "date-desc";
+
     let items = (window.pokeamiceSearchSeed || []).slice();
     let loaded = items.length > 0;
     let loading = null;
     let pendingParams = null;
-    let lastResults = [];
+    let lastEntries = [];
+    let lastParsed = null;
     let shown = PAGE;
     let touched = false;
-    const sortEl = document.getElementById("searchSort");
-    const moreButton = document.getElementById("searchMore");
+    let manualSortWhileQuery = false;
+    let searchSeq = 0;
+    let shownSeq = 0;
+    let inputTimer = null;
+
+    function api() {
+      return window.PokeAmiceSearch || null;
+    }
 
     function escapeHtml(value) {
-      return String(value || "").replace(/[&<>"']/g, function(char) {
+      return String(value || "").replace(/[&<>"']/g, function (char) {
         return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char];
       });
     }
 
     function normalize(value) {
-      return String(value || "").toLowerCase().trim();
-    }
-
-    function itemHaystack(item) {
-      return [
-        item.title,
-        item.display_title,
-        item.original_title,
-        item.dek,
-        item.excerpt,
-        item.body,
-        item.date,
-        item.source,
-        item.publication,
-        item.issue,
-        item.type,
-        (item.categories || []).join(" "),
-        (item.tags || []).join(" "),
-        (item.topics || []).join(" "),
-        (item.people || []).join(" "),
-        (item.people_aliases || []).join(" "),
-        (item.works || []).join(" ")
-      ].join(" ").toLowerCase();
+      return api() ? api().normalizeText(value) : String(value || "").toLowerCase().trim();
     }
 
     function contentType(raw) {
+      if (api()) return api().contentType(raw);
       const text = String(raw || "");
       if (/gamefreak_director_column|gamefreak_masuda_lineblog|gamefreak_legacy_blog|game freak 博客/i.test(text)) return "Game Freak 博客";
       if (/scan|扫描/i.test(text)) return "扫描翻译";
@@ -84,16 +85,11 @@
       return text || "文章";
     }
 
-    // the class that colours a card by its type
     function typeClass(label) {
       return { "扫描翻译": "scan", "访谈翻译": "interview", "Game Freak 博客": "blog", "文档": "doc" }[label] || "article";
     }
 
-    // ---- the feed: the 综合推荐 order. Every entry is scored - freshness (40 down to 5 with
-    // age), popularity (0-30 from its hits), chance (0-30, drawn once per visit) and kinship
-    // (+20 when it shares a person or a work with the lead: the entries the reader opened
-    // lately, else the three newest; the names that are everywhere not counting) - the same
-    // arithmetic as _includes/home-feed.html, which orders the cards built into the page.
+    // ---- 综合推荐 feed scoring (used when browsing without a search query) ----
     const feedSeed = Date.now() % 100000;
     const RECENT_KEY = "pokeamice.recent";
 
@@ -103,40 +99,40 @@
 
     function rememberRead(entry) {
       try {
-        const list = recentReads().filter(function(r) { return r.url !== entry.url; });
+        const list = recentReads().filter(function (r) { return r.url !== entry.url; });
         list.unshift(entry);
         window.localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, 10)));
-      } catch (e) { /* no storage: the feed just leads with the newest */ }
+      } catch (e) { /* ignore */ }
     }
 
     function feedLead() {
       const tally = new Map();
-      items.forEach(function(it) {
-        (it.people || []).concat(it.works || []).forEach(function(n) { tally.set(n, (tally.get(n) || 0) + 1); });
+      items.forEach(function (it) {
+        (it.people || []).concat(it.works || []).forEach(function (n) { tally.set(n, (tally.get(n) || 0) + 1); });
       });
       const many = items.length / 4;
       const recent = recentReads();
       const names = [];
       if (recent.length) {
-        recent.slice(0, 8).forEach(function(r) { names.push.apply(names, (r.people || []).concat(r.works || [])); });
+        recent.slice(0, 8).forEach(function (r) { names.push.apply(names, (r.people || []).concat(r.works || [])); });
       } else {
-        items.slice().sort(function(a, b) { return String(b.date || "").localeCompare(String(a.date || "")); }).slice(0, 3)
-          .forEach(function(it) { names.push.apply(names, (it.people || []).concat(it.works || [])); });
+        items.slice().sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); }).slice(0, 3)
+          .forEach(function (it) { names.push.apply(names, (it.people || []).concat(it.works || [])); });
       }
-      return new Set(names.filter(function(n) { return (tally.get(n) || 0) <= many; }));
+      return new Set(names.filter(function (n) { return (tally.get(n) || 0) <= many; }));
     }
 
     function feedScores() {
       const lead = feedLead();
       const now = Date.now();
       const scores = new Map();
-      items.forEach(function(it, i) {
+      items.forEach(function (it, i) {
         const age = (now - (Date.parse(it.date) || now)) / 86400000;
         let s = age < 8 ? 40 : age < 31 ? 32 : age < 91 ? 24 : age < 366 ? 16 : age < 1096 ? 10 : 5;
         const h = it.hits || 0;
         s += h >= 200 ? 30 : h >= 100 ? 26 : h >= 50 ? 22 : h >= 20 ? 16 : h >= 10 ? 10 : h >= 3 ? 5 : 0;
         s += ((i * 104729 + feedSeed * 7919) % 1009) % 31;
-        if ((it.people || []).some(function(n) { return lead.has(n); }) || (it.works || []).some(function(n) { return lead.has(n); })) s += 20;
+        if ((it.people || []).some(function (n) { return lead.has(n); }) || (it.works || []).some(function (n) { return lead.has(n); })) s += 20;
         scores.set(it, s);
       });
       return scores;
@@ -144,7 +140,7 @@
 
     function getFilters() {
       return {
-        query: normalize(queryInput.value),
+        query: String(queryInput.value || "").trim(),
         person: filterEls.person ? filterEls.person.value : "",
         work: filterEls.work ? filterEls.work.value : "",
         year: filterEls.year ? filterEls.year.value : "",
@@ -154,56 +150,39 @@
       };
     }
 
-    function isDefault(filters) {
-      return !filters.query && !filters.person && !filters.work && !filters.year && !filters.source && !filters.type && !filters.collection
-        && (!sortEl || sortEl.value === "date-desc");
-    }
-
-    function matches(item, filters) {
-      const terms = filters.query.split(/\s+/).filter(Boolean);
-      const haystack = itemHaystack(item);
-      if (terms.length && !terms.every(function(term) { return haystack.includes(term); })) return false;
-      if (filters.person && !(item.people || []).includes(filters.person)) return false;
-      if (filters.work && !(item.works || []).includes(filters.work)) return false;
-      if (filters.year && String(item.year) !== filters.year) return false;
-      if (filters.source && String(item.source || "未注明来源") !== filters.source) return false;
-      if (filters.type && contentType(item.type) !== filters.type) return false;
-      if (filters.collection && !(item.col || []).includes(filters.collection)) return false;
-      return true;
-    }
-
     function optionList(values, fallback) {
-      return `<option value="">${fallback}</option>` + values.map(function(value) {
+      return `<option value="">${fallback}</option>` + values.map(function (value) {
         return `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`;
       }).join("");
     }
 
     function setSelect(select, value, allowNew) {
       if (!select) return;
-      const known = !value || Array.from(select.options).some(function(o) { return o.value === value; });
+      const known = !value || Array.from(select.options).some(function (o) { return o.value === value; });
       if (!known) {
-        if (!allowNew) return;               // a stale link names a person or work the library no longer has
+        if (!allowNew) return;
         const o = document.createElement("option");
-        o.value = value; o.textContent = value;
+        o.value = value;
+        o.textContent = value;
         select.appendChild(o);
       }
-      select.value = value || "";
+      select.value = value;
     }
 
     function populateFilters() {
+      const keep = getFilters();
       const people = new Set();
       const works = new Set();
       const years = new Set();
       const sources = new Set();
       const types = new Set();
-      items.forEach(function(item) {
-        (item.people || []).forEach(function(value) { if (value) people.add(value); });
-        (item.works || []).forEach(function(value) { if (value) works.add(value); });
+      items.forEach(function (item) {
+        (item.people || []).forEach(function (v) { if (v) people.add(v); });
+        (item.works || []).forEach(function (v) { if (v) works.add(v); });
         if (item.year) years.add(String(item.year));
-        if (item.source) sources.add(item.source);
+        sources.add(String(item.source || "未注明来源"));
         types.add(contentType(item.type));
       });
-      const keep = getFilters();
       if (filterEls.person) filterEls.person.innerHTML = optionList(Array.from(people).sort(), "全部人物");
       if (filterEls.work) filterEls.work.innerHTML = optionList(Array.from(works).sort(), "全部作品");
       if (filterEls.year) filterEls.year.innerHTML = optionList(Array.from(years).sort().reverse(), "全部年份");
@@ -216,7 +195,7 @@
       setSelect(filterEls.type, keep.type, true);
       setSelect(filterEls.collection, keep.collection, false);
       if (pendingParams) {
-        ["type", "work", "person", "year", "source", "collection"].forEach(function(k) {
+        ["type", "work", "person", "year", "source", "collection"].forEach(function (k) {
           if (pendingParams.get(k) && filterEls[k]) setSelect(filterEls[k], pendingParams.get(k), false);
         });
         pendingParams = null;
@@ -224,20 +203,18 @@
     }
 
     function chips(values, cls, limit) {
-      return (values || []).slice(0, limit).map(function(value) {
+      return (values || []).slice(0, limit).map(function (value) {
         return `<span class="${cls}">${escapeHtml(value)}</span>`;
       }).join("");
     }
 
     function proofLabel(value) {
       const v = String(value || "");
-      if (/master|professional|manual|verified|done/.test(v)) return "已校对";
+      if (/master|professional|manual|verified|done|source-checked|human-checked/.test(v)) return "已校对";
       if (/pending|machine|deepseek|draft/.test(v)) return "初译待校";
       return "";
     }
 
-    // the shape of a compact card: its picture lies across the top when wide, stands at the
-    // side when tall (or of unknown size), and an entry without one is a text card
     function shape(item) {
       if (!item.cover) return "text";
       const s = item.size;
@@ -249,7 +226,6 @@
       if (item.cover) {
         const s = item.size;
         const size = s ? ` width="${parseInt(s[0], 10)}" height="${parseInt(s[1], 10)}"` : "";
-        // a borrowed picture (the collection's tile, a portrait) is styled apart from the entry's own
         const kind = item.cover_kind === "tile" || item.cover_kind === "portrait" ? ` search-result-card__cover--${item.cover_kind}` : "";
         return `<a class="search-result-card__cover${kind}" href="${escapeHtml(item.url)}" tabindex="-1" aria-hidden="true"><img src="${escapeHtml(item.cover)}" alt=""${size} loading="lazy" decoding="async"></a>`;
       }
@@ -258,29 +234,97 @@
       return `<a class="search-result-card__cover search-result-card__cover--blank" href="${escapeHtml(item.url)}" tabindex="-1" aria-hidden="true"><span>${escapeHtml(initials)}</span><small>${escapeHtml(item.year || "")}</small></a>`;
     }
 
-    function card(item) {
+    function renderEntityStrip(entities) {
+      if (!entityHost) return;
+      if (!entities || !entities.length) {
+        entityHost.hidden = true;
+        entityHost.innerHTML = "";
+        return;
+      }
+      entityHost.hidden = false;
+      entityHost.innerHTML =
+        '<div class="search-lab__entities-head">直达人物 / 作品 / 专题</div>' +
+        '<div class="pa-entity-strip">' +
+        entities.map(function (ent) {
+          const badge = ent.kind === "person" ? "人物" : ent.kind === "work" ? "作品" : "专题";
+          let media = "";
+          if (ent.kind === "person" && ent.avatar) {
+            media = `<img class="pa-entity-card__avatar" src="${escapeHtml(ent.avatar)}" alt="" loading="lazy">`;
+          } else if (ent.kind === "work" && ent.icon) {
+            media = `<img class="pa-entity-card__icon" src="${escapeHtml(ent.icon)}" alt="" loading="lazy">`;
+          } else if (ent.kind === "work" && ent.color) {
+            media = `<span class="pa-entity-card__dot" style="background:linear-gradient(135deg,${escapeHtml(ent.color)} 50%,${escapeHtml(ent.color2 || ent.color)} 50%)"></span>`;
+          }
+          const dimKey = Object.keys(ent.filterParam || {})[0] || "";
+          const dimVal = dimKey ? ent.filterParam[dimKey] : "";
+          const sub = ent.count ? `${ent.count} 篇相关` : ent.sub;
+          if (ent.url) {
+            return (
+              `<div class="pa-entity-card">` +
+                `<a class="pa-entity-card__main" href="${escapeHtml(ent.url)}">${media}<span class="pa-entity-card__text"><strong>${escapeHtml(ent.label)}</strong><small>${badge} · ${escapeHtml(sub)}</small></span></a>` +
+                (dimKey ? `<button type="button" class="pa-entity-card__filter" data-entity-dim="${escapeHtml(dimKey)}" data-entity-val="${escapeHtml(dimVal)}">筛选</button>` : "") +
+              `</div>`
+            );
+          }
+          return (
+            `<div class="pa-entity-card">` +
+              `<button type="button" class="pa-entity-card__main" data-entity-dim="${escapeHtml(dimKey)}" data-entity-val="${escapeHtml(dimVal)}">${media}<span class="pa-entity-card__text"><strong>${escapeHtml(ent.label)}</strong><small>${badge} · ${escapeHtml(sub)}</small></span></button>` +
+            `</div>`
+          );
+        }).join("") +
+        "</div>";
+    }
+
+    function renderHints() {
+      if (!hintsHost) return;
+      const engine = api();
+      const suggested = engine ? engine.SUGGESTED_QUERIES : [];
+      const recent = engine ? engine.getRecentQueries() : [];
+      if (!suggested.length) return;
+      const list = recent.length
+        ? recent.slice(0, 3).map(function (q) { return { label: q, query: q, recent: true }; }).concat(suggested.slice(0, 5))
+        : suggested.slice(0, 7);
+      hintsHost.innerHTML =
+        '<span class="search-lab__hints-label">试试搜：</span>' +
+        list.map(function (s) {
+          return `<button type="button" class="pa-search-chip${s.recent ? " is-recent" : ""}" data-hint-q="${escapeHtml(s.query)}">${escapeHtml(s.label)}</button>`;
+        }).join("");
+    }
+
+    function card(entry) {
+      const item = entry.item || entry;
       const type = contentType(item.type);
       const pub = compact ? String(item.publication || item.source || "").replace(/\s*[（(].*$/, "") : (item.publication || item.source);
-      const kicker = [type, compact ? pub : (item.publication ? (item.issue ? `${item.publication} ${item.issue}` : item.publication) : item.source)]
-        .filter(Boolean).map(function(v) { return `<span>${escapeHtml(v)}</span>`; }).join("");
+      const kickerParts = [type, compact ? pub : (item.publication ? (item.issue ? `${item.publication} ${item.issue}` : item.publication) : item.source)].filter(Boolean);
+      const kicker = kickerParts.map(function (v) { return `<span>${escapeHtml(v)}</span>`; }).join("") +
+        (entry.fromPagefind ? '<span class="is-fulltext-hit">正文命中</span>' : "");
+
       const facts = [];
       if (item.pages) facts.push(`${item.pages} 页扫描`);
       if (item.date) facts.push(item.date);
       const proof = proofLabel(item.proof);
       if (proof) facts.push(proof);
-      const lead = item.excerpt || item.dek || item.body || "暂无摘要";
-      const people = (item.people || []).slice(0, 4).map(function(name, i) {
+
+      const leadPlain = item.excerpt || item.dek || "暂无摘要";
+      const hasQuery = Boolean(lastParsed && lastParsed.terms.length);
+      const titleHtml = (hasQuery && api())
+        ? api().highlightPlainText(item.title, lastParsed, 0)
+        : escapeHtml(item.title);
+      const snippetHtml = hasQuery
+        ? (entry.snippetHtml || (api() ? api().highlightPlainText(leadPlain, lastParsed, 160) : escapeHtml(leadPlain)))
+        : escapeHtml(leadPlain);
+
+      const people = (item.people || []).slice(0, 4).map(function (name, i) {
         const av = (item.avatars || [])[i];
         const slug = (item.slugs || [])[i];
         const inner = `${av ? `<img src="${escapeHtml(av)}" alt="" loading="lazy">` : ""}${escapeHtml((item.people_labels || [])[i] || name)}`;
         const cls = `is-person${av ? " has-avatar" : ""}`;
         return slug ? `<a class="${cls}" href="${escapeHtml(PEOPLE_BASE + slug + "/")}">${inner}</a>` : `<span class="${cls}">${inner}</span>`;
       }).join("");
-      // the works the entry mentions, beside the date: the HOME icon, else the cover
-      // legendary on the version colours, else a coloured tile with the short name
-      const marks = compact ? (item.works || []).slice(0, 4).map(function(name, i) {
+
+      const marks = compact ? (item.works || []).slice(0, 4).map(function (name, i) {
         const ic = (item.work_icons || [])[i] || "";
-        const short = String(name).replace(/^宝可梦[ ：]/, "").replace(/^Pokémon /, "").slice(0, 2);
+        const short = String(name).replace(/^宝可梦[ ：]/, "").replace(/^Pokémon /, "").slice(0, 8);
         if (ic.indexOf("color:") === 0) {
           const cs = ic.slice(6).split("|");
           const grad = `background: linear-gradient(135deg, ${escapeHtml(cs[0])} 50%, ${escapeHtml(cs[1] || cs[0])} 50%)`;
@@ -289,9 +333,10 @@
         }
         const icons = ic.split("|").filter(Boolean);
         if (!icons.length) return `<i class="is-mark is-mark--text" title="${escapeHtml(name)}">${escapeHtml(short)}</i>`;
-        return `<i class="is-mark" title="${escapeHtml(name)}">${icons.map(function(u, j) { return `<img src="${escapeHtml(u)}" alt="${j ? "" : escapeHtml(name)}" loading="lazy">`; }).join("")}</i>`;
+        return `<i class="is-mark" title="${escapeHtml(name)}">${icons.map(function (u, j) { return `<img src="${escapeHtml(u)}" alt="${j ? "" : escapeHtml(name)}" loading="lazy">`; }).join("")}</i>`;
       }).join("") : "";
-      const works = compact ? "" : (item.works || []).slice(0, 3).map(function(name, i) {
+
+      const works = compact ? "" : (item.works || []).slice(0, 3).map(function (name, i) {
         const ic = (item.work_icons || [])[i] || "";
         const label = escapeHtml(name);
         if (ic.indexOf("color:") === 0) {
@@ -304,80 +349,50 @@
         const after = icons[1] ? `<img src="${escapeHtml(icons[1])}" alt="" loading="lazy">` : "";
         return `<span class="is-work${icons.length ? " has-icon" : ""}">${before}${label}${after}</span>`;
       }).join("");
+
       const topics = compact ? "" : chips(item.topics, "is-topic", 4);
+      const showSnippet = !compact || hasQuery;
+
       return `
-        <article data-pb-url="${escapeHtml(item.url)}" data-pb-title="${escapeHtml(item.title)}" data-pb-lead="${escapeHtml(String(lead).slice(0, 220))}" data-pb-pub="${escapeHtml(item.publication ? (item.issue ? item.publication + " " + item.issue : item.publication) : (item.source || ""))}" data-pb-orig="${escapeHtml(item.original_title || "")}" class="search-result-card search-result-card--${escapeHtml(item.card || item.kind)} is-type-${typeClass(type)}${compact ? ` search-result-card--compact search-result-card--${shape(item)}` : ""}">
+        <article data-pb-url="${escapeHtml(item.url)}" data-pb-title="${escapeHtml(item.title)}" data-pb-lead="${escapeHtml(String(leadPlain).slice(0, 220))}" data-pb-pub="${escapeHtml(item.publication ? (item.issue ? item.publication + " " + item.issue : item.publication) : (item.source || ""))}" data-pb-orig="${escapeHtml(item.original_title || "")}" class="search-result-card search-result-card--${escapeHtml(item.card || item.kind)} is-type-${typeClass(type)}${compact ? ` search-result-card--compact search-result-card--${shape(item)}` : ""}">
           ${coverBlock(item)}
           <div class="search-result-card__body">
             <div class="search-result-card__kicker">${kicker}</div>
-            <h2><a href="${escapeHtml(item.url)}">${escapeHtml(item.title)}</a></h2>
-            ${compact ? "" : `<p>${escapeHtml(lead)}</p>`}
+            <h2><a href="${escapeHtml(item.url)}">${titleHtml}</a></h2>
+            ${showSnippet ? `<p class="search-result-card__snippet">${snippetHtml}</p>` : ""}
             ${(people || works) ? `<div class="search-result-card__tags">${people}${works}</div>` : ""}
             ${topics ? `<div class="search-result-card__topics">${topics}</div>` : ""}
           </div>
-            <div class="search-result-card__facts"><button type="button" class="pb-btn${proof === "已校对" ? " is-done" : proof ? " is-draft" : ""}" aria-label="速览这一篇（长按分享）" aria-expanded="false"></button>${facts.map(function(v) { return v === proof ? `<span><i data-tip="${proof === "已校对" ? "译文已经人工校对" : "机器初译，还没有人工逐句校对；引用前请对照原文"}">${escapeHtml(v)}</i></span>` : `<span>${escapeHtml(v)}</span>`; }).join("")}${marks ? `<span class="search-result-card__works" aria-label="提到的作品">${marks}</span>` : ""}</div>
+          <div class="search-result-card__facts"><button type="button" class="pb-btn${proof === "已校对" ? " is-done" : proof ? " is-draft" : ""}" aria-label="速览这一篇（长按分享）" aria-expanded="false"></button>${facts.map(function (v) { return v === proof ? `<span><i data-tip="${proof === "已校对" ? "译文已经人工校对" : "机器初译，还没有人工逐句校对；引用前请对照原文"}">${escapeHtml(v)}</i></span>` : `<span>${escapeHtml(v)}</span>`; }).join("")}${marks ? `<span class="search-result-card__works" aria-label="提到的作品">${marks}</span>` : ""}</div>
         </article>
       `;
     }
 
-    function render() {
-      if (!loaded) { load().then(function() { if (loaded) render(); }); return; }
-      const filters = getFilters();
-      lastResults = items.filter(function(item) { return matches(item, filters); });
-      const sort = sortEl ? sortEl.value : "date-desc";
-      const scores = sort === "feed" ? feedScores() : null;
-      lastResults.sort(function(a, b) {
-        if (scores) return (scores.get(b) || 0) - (scores.get(a) || 0) || String(b.date || "").localeCompare(String(a.date || ""));
-        if (sort === "title") return String(a.title).localeCompare(String(b.title), "zh");
-        const d = String(a.date || "").localeCompare(String(b.date || ""));
-        return sort === "date-asc" ? d : -d;
-      });
-      if (status) status.textContent = `显示 ${Math.min(shown, lastResults.length)} / ${lastResults.length} 条，库内共 ${items.length} 条`;
-      if (moreButton) moreButton.hidden = lastResults.length <= shown;
-      resultList.dataset.prerendered = "false";
-      dimButtons.forEach(function(b) {
-        const el = filterEls[b.dataset.dim];
-        b.classList.toggle("is-on", !!el && el.value === b.dataset.value);
-      });
-      syncFacets(filters);
-      if (!lastResults.length) {
-        resultList.innerHTML = "<p class='search-lab__empty'>没有找到匹配结果。可以放宽筛选，或先只按年份、类型过滤。</p>";
-        masonry();
-        return;
-      }
-      resultList.innerHTML = lastResults.slice(0, shown).map(card).join("");
-      masonry();
-    }
-
-    // the masonry: the compact cards are of different heights (a wide picture, a tall one,
-    // none), so each one spans as many 4px rows of the grid as it is tall (plus its 8px
-    // margin - the grid's own row gap is off) and the next card moves up under it. One
-    // column (a phone) needs none of it. Measured again when the width changes, a picture
-    // or the fonts arrive, or the list is redrawn.
     let masonryFrame = 0;
     function masonry() {
       if (!compact) return;
       if (masonryFrame) return;
-      masonryFrame = window.requestAnimationFrame(function() {
+      masonryFrame = window.requestAnimationFrame(function () {
         masonryFrame = 0;
-        if (!resultList.clientWidth) return;     // hidden (another tab): measured when it shows
+        if (!resultList.clientWidth) return;
         const cards = Array.from(resultList.children);
         const columns = getComputedStyle(resultList).gridTemplateColumns.split(" ").length;
         if (columns < 2) {
           resultList.classList.remove("is-masonry");
-          cards.forEach(function(c) { c.style.gridRowEnd = ""; });
+          cards.forEach(function (c) { c.style.gridRowEnd = ""; });
           return;
         }
         resultList.classList.add("is-masonry");
         const gap = 8;
         const unit = 4;
-        cards.forEach(function(c) {
+        cards.forEach(function (c) {
           c.style.gridRowEnd = "span " + Math.max(1, Math.ceil((c.getBoundingClientRect().height + gap) / unit));
         });
       });
     }
+
     if (compact) {
-      resultList.addEventListener("pb:relayout", masonry);     // a card opened or closed its quick look (pb-button.js)
+      resultList.addEventListener("pb:relayout", masonry);
       if (window.ResizeObserver) new ResizeObserver(masonry).observe(resultList);
       else window.addEventListener("resize", masonry);
       resultList.addEventListener("load", masonry, true);
@@ -385,188 +400,369 @@
       masonry();
     }
 
+    function syncUrl(filters) {
+      if (!isSearchPage || !window.history || !window.history.replaceState) return;
+      const params = new URLSearchParams();
+      if (filters.query) params.set("q", filters.query);
+      ["type", "collection", "person", "work", "year", "source"].forEach(function (k) {
+        if (filters[k]) params.set(k, filters[k]);
+      });
+      const qs = params.toString();
+      const target = window.location.pathname + (qs ? "?" + qs : "");
+      try { window.history.replaceState(null, "", target); } catch (e) { /* ignore */ }
+    }
+
+    function sortEntries(entries, sortMode, hasQuery) {
+      const list = entries.slice();
+      if (sortMode === "relevance" && hasQuery) {
+        list.sort(function (a, b) {
+          return (b.score || 0) - (a.score || 0) || String(b.item.date || "").localeCompare(String(a.item.date || ""));
+        });
+        return list;
+      }
+      const scores = sortMode === "feed" ? feedScores() : null;
+      list.sort(function (a, b) {
+        const ia = a.item;
+        const ib = b.item;
+        if (scores) return (scores.get(ib) || 0) - (scores.get(ia) || 0) || String(ib.date || "").localeCompare(String(ia.date || ""));
+        if (sortMode === "title") return String(ia.title).localeCompare(String(ib.title), "zh");
+        const d = String(ia.date || "").localeCompare(String(ib.date || ""));
+        return sortMode === "date-asc" ? d : -d;
+      });
+      return list;
+    }
+
+    function paintEntries(entries, filters, meta) {
+      const hasQuery = Boolean(filters.query);
+      const sortMode = sortEl ? sortEl.value : (hasQuery ? "relevance" : defaultSort);
+      const sorted = sortEntries(entries, sortMode, hasQuery);
+      lastEntries = sorted;
+
+      if (status) {
+        const parts = [`显示 ${Math.min(shown, sorted.length)} / ${sorted.length} 条`];
+        if (meta && meta.relaxed) {
+          parts.push("已放宽为部分关键词匹配");
+        } else {
+          parts.push(`库内共 ${items.length} 条`);
+        }
+        if (meta && meta.usedPagefind) parts.push("含访谈全文检索");
+        else if (meta && meta.pendingFulltext) parts.push("正在检索正文…");
+        status.textContent = parts.join(" · ");
+      }
+
+      if (moreButton) moreButton.hidden = sorted.length <= shown;
+      resultList.dataset.prerendered = "false";
+
+      dimButtons.forEach(function (b) {
+        const el = filterEls[b.dataset.dim];
+        b.classList.toggle("is-on", !!el && el.value === b.dataset.value);
+      });
+      syncFacets(filters);
+
+      if (!sorted.length) {
+        resultList.innerHTML = "<p class='search-lab__empty'>没有找到匹配结果。可以换用简称（如 ORAS、剑盾、Mega、社长问），或放宽筛选条件。</p>";
+        masonry();
+        return;
+      }
+
+      resultList.innerHTML = sorted.slice(0, shown).map(card).join("");
+      masonry();
+    }
+
+    function render() {
+      if (!loaded) { load().then(function () { if (loaded) render(); }); return; }
+      const filters = getFilters();
+      const hasQuery = Boolean(filters.query);
+
+      // Auto-switch sort to relevance when user types a query; restore default when cleared
+      if (sortEl) {
+        if (hasQuery && !manualSortWhileQuery) {
+          sortEl.value = "relevance";
+        } else if (!hasQuery) {
+          manualSortWhileQuery = false;
+          if (sortEl.value === "relevance") sortEl.value = defaultSort;
+        }
+      }
+
+      syncUrl(filters);
+      const engine = api();
+
+      if (!hasQuery || !engine) {
+        lastParsed = null;
+        renderEntityStrip([]);
+        const filtered = items.filter(function (it) {
+          if (filters.person && !(it.people || []).includes(filters.person)) return false;
+          if (filters.work && !(it.works || []).includes(filters.work)) return false;
+          if (filters.year && String(it.year) !== filters.year) return false;
+          if (filters.source && String(it.source || "未注明来源") !== filters.source) return false;
+          if (filters.type && contentType(it.type) !== filters.type) return false;
+          if (filters.collection && !(it.col || []).includes(filters.collection)) return false;
+          if (filters.query) {
+            const hay = normalize([it.title, it.display_title, it.original_title, it.excerpt, it.dek, (it.people || []).join(" "), (it.works || []).join(" "), (it.tags || []).join(" ")].join(" "));
+            if (!filters.query.toLowerCase().split(/\s+/).every(function (t) { return hay.includes(t); })) return false;
+          }
+          return true;
+        }).map(function (it) { return { item: it, score: 0, snippetHtml: "", fromPagefind: false }; });
+        paintEntries(filtered, filters, null);
+        return;
+      }
+
+      const callSeq = ++searchSeq;
+      engine.search(filters.query, {
+        filters: filters,
+        pagefindLimit: 50,
+        onFastResults: function (fast) {
+          if (callSeq < shownSeq) return;
+          shownSeq = callSeq;
+          lastParsed = fast.query;
+          renderEntityStrip(fast.entities);
+          paintEntries(fast.results, filters, { relaxed: fast.relaxed, usedPagefind: false, pendingFulltext: fast.pendingFulltext });
+        }
+      }).then(function (full) {
+        if (callSeq < shownSeq) return;
+        shownSeq = callSeq;
+        lastParsed = full.query;
+        renderEntityStrip(full.entities);
+        paintEntries(full.results, filters, { relaxed: full.relaxed, usedPagefind: full.usedPagefind, pendingFulltext: false });
+      }).catch(function () {
+        if (status) status.textContent = "检索出错，请稍后重试。";
+      });
+    }
+
     function load() {
       if (loaded) return Promise.resolve();
       if (loading) return loading;
-      if (!dataUrl) {
-        if (status && touched) status.textContent = "目录读取失败，请刷新重试。";
-        return Promise.resolve();
-      }
       if (status && touched) status.textContent = "正在读取目录...";
-      // one attempt per reader action: a failure is reported and waits for the next action,
-      // it never retries on its own
-      loading = fetch(dataUrl, { credentials: "same-origin" }).then(function(r) {
-        if (!r.ok) throw new Error(String(r.status));
-        return r.json();
-      }).then(function(data) {
+      const engine = api();
+      const loader = engine
+        ? Promise.all([engine.loadCatalogue(), engine.loadEntities()]).then(function (pair) { return pair[0]; })
+        : fetch(dataUrl, { credentials: "same-origin" }).then(function (r) {
+            if (!r.ok) throw new Error(String(r.status));
+            return r.json();
+          });
+
+      loading = loader.then(function (data) {
         items = Array.isArray(data) ? data : [];
         loaded = true;
         populateFilters();
-      }).catch(function() {
+      }).catch(function () {
         if (status && touched) status.textContent = "目录读取失败，请刷新重试。";
         loading = null;
       });
       return loading;
     }
 
-    function change() {
+    function change(immediate) {
       touched = true;
       shown = PAGE;
-      render();
+      clearTimeout(inputTimer);
+      if (immediate) render();
+      else inputTimer = setTimeout(render, 100);
     }
 
     function setMode(mode) {
-      Object.values(filterEls).forEach(function(select) { if (select) select.value = ""; });
-      if (mode === "interview" && filterEls.type) setSelect(filterEls.type, "访谈翻译");
-      if (mode === "scan" && filterEls.type) setSelect(filterEls.type, "扫描翻译");
-      change();
+      Object.values(filterEls).forEach(function (select) { if (select) select.value = ""; });
+      if (mode === "interview" && filterEls.type) setSelect(filterEls.type, "访谈翻译", true);
+      if (mode === "scan" && filterEls.type) setSelect(filterEls.type, "扫描翻译", true);
+      change(true);
     }
 
     function applyQueryParams() {
       const params = new URLSearchParams(window.location.search);
       let any = false;
       if (params.get("q")) { queryInput.value = params.get("q"); any = true; }
-      const keys = ["type", "work", "person", "year", "source", "collection"].filter(function(k) { return params.get(k) && filterEls[k]; });
+      const keys = ["type", "work", "person", "year", "source", "collection"].filter(function (k) { return params.get(k) && filterEls[k]; });
       if (keys.length) {
         any = true;
-        if (loaded) keys.forEach(function(k) { setSelect(filterEls[k], params.get(k), false); });
-        else pendingParams = params;       // applied once the options exist
+        if (loaded) keys.forEach(function (k) { setSelect(filterEls[k], params.get(k), false); });
+        else pendingParams = params;
       }
       return any;
     }
 
-    // an entry the reader opens leads the feed's kinship next time (its people and works)
-    resultList.addEventListener("click", function(event) {
+    // Track recent reads for homepage kinship feed + recent searches
+    resultList.addEventListener("click", function (event) {
       const link = event.target.closest ? event.target.closest("a[href]") : null;
       const cardEl = link && link.closest(".search-result-card");
       if (!cardEl) return;
+      if (api() && queryInput.value.trim()) api().saveRecentQuery(queryInput.value);
       const url = link.getAttribute("href");
-      const item = items.find(function(it) { return it.url === url; });
+      const item = items.find(function (it) { return it.url === url; });
       rememberRead(item ? { url: url, people: item.people || [], works: item.works || [] } : {
         url: url,
-        people: Array.from(cardEl.querySelectorAll(".is-person")).map(function(el) { return el.textContent.trim(); }),
-        works: Array.from(cardEl.querySelectorAll(".is-mark[title], .is-work")).map(function(el) { return el.getAttribute("title") || el.textContent.trim(); })
+        people: Array.from(cardEl.querySelectorAll(".is-person")).map(function (el) { return el.textContent.trim(); }),
+        works: Array.from(cardEl.querySelectorAll(".is-mark[title], .is-work")).map(function (el) { return el.getAttribute("title") || el.textContent.trim(); })
       });
     });
 
-    if (form) form.addEventListener("submit", function(event) { event.preventDefault(); change(); });
-    queryInput.addEventListener("input", change);
-    Object.values(filterEls).forEach(function(select) { if (select) select.addEventListener("change", change); });
-    if (sortEl) sortEl.addEventListener("change", change);
-    if (moreButton) moreButton.addEventListener("click", function() { shown += PAGE; render(); });
-    resetButtons.forEach(function(resetButton) {
-      resetButton.addEventListener("click", function() {
+    // Entity direct-hit inline filter button
+    if (entityHost) {
+      entityHost.addEventListener("click", function (event) {
+        const btn = event.target.closest ? event.target.closest("[data-entity-dim]") : null;
+        if (!btn) return;
+        const dim = btn.getAttribute("data-entity-dim");
+        const val = btn.getAttribute("data-entity-val");
+        if (!dim || !filterEls[dim]) return;
         queryInput.value = "";
-        Object.values(filterEls).forEach(function(select) { if (select) select.value = ""; });
-        change();
+        Object.values(filterEls).forEach(function (select) { if (select) select.value = ""; });
+        setSelect(filterEls[dim], val, true);
+        change(true);
+      });
+    }
+
+    if (hintsHost) {
+      hintsHost.addEventListener("click", function (event) {
+        const btn = event.target.closest ? event.target.closest("[data-hint-q]") : null;
+        if (!btn) return;
+        queryInput.value = btn.getAttribute("data-hint-q") || "";
+        change(true);
+        queryInput.focus();
+      });
+      renderHints();
+    }
+
+    // IME-safe Enter handling on search input (ime-safe-enter-submit)
+    queryInput.addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        if (event.isComposing || event.keyCode === 229) return;
+        if (api() && queryInput.value.trim()) api().saveRecentQuery(queryInput.value);
+        change(true);
+      }
+    });
+
+    if (form) {
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (api() && queryInput.value.trim()) api().saveRecentQuery(queryInput.value);
+        change(true);
+      });
+    }
+    queryInput.addEventListener("input", function () { change(false); });
+    Object.values(filterEls).forEach(function (select) { if (select) select.addEventListener("change", function () { change(true); }); });
+    if (sortEl) {
+      sortEl.addEventListener("change", function () {
+        if (queryInput.value.trim()) manualSortWhileQuery = true;
+        change(true);
+      });
+    }
+    if (moreButton) {
+      moreButton.addEventListener("click", function () {
+        shown += PAGE;
+        paintEntries(lastEntries, getFilters(), null);
+      });
+    }
+    resetButtons.forEach(function (resetButton) {
+      resetButton.addEventListener("click", function () {
+        queryInput.value = "";
+        manualSortWhileQuery = false;
+        if (sortEl) sortEl.value = defaultSort;
+        Object.values(filterEls).forEach(function (select) { if (select) select.value = ""; });
+        change(true);
       });
     });
-    modeButtons.forEach(function(button) {
-      button.addEventListener("click", function() { setMode(button.dataset.searchMode); });
+    modeButtons.forEach(function (button) {
+      button.addEventListener("click", function () { setMode(button.dataset.searchMode); });
     });
-    // the dimension panel: a year bar, a person, a work, a type - each one is a filter
-    dimButtons.forEach(function(button) {
-      button.addEventListener("click", function(event) {
+
+    // Homepage dimension panel & topic shelf chips
+    dimButtons.forEach(function (button) {
+      button.addEventListener("click", function (event) {
         const el = filterEls[button.dataset.dim];
         if (!el) return;
         event.preventDefault();
         const next = el.value === button.dataset.value ? "" : button.dataset.value;
-        // a tile on the shelf opens a collection: it starts from a clean slate, a panel button narrows
         if (button.closest("[data-topics]")) {
           queryInput.value = "";
-          Object.values(filterEls).forEach(function(select) { if (select) select.value = ""; });
+          Object.values(filterEls).forEach(function (select) { if (select) select.value = ""; });
         }
         setSelect(el, next, true);
-        change();
+        change(true);
         closeFacets();
         const anchor = document.getElementById("overview") || resultList;
         if (window.matchMedia && window.matchMedia("(max-width: 900px)").matches) anchor.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
 
-    // the filter bar (home-facets.html): each button wears the value it filters by, a clear
-    // button shows once anything narrows the list, and a panel closes when a choice is made,
-    // when the reader clicks elsewhere or presses Esc
     function closeFacets(except) {
-      document.querySelectorAll(".fbar__item[open]").forEach(function(d) { if (d !== except) d.removeAttribute("open"); });
+      document.querySelectorAll(".fbar__item[open]").forEach(function (d) { if (d !== except) d.removeAttribute("open"); });
     }
 
     function syncFacets(filters) {
-      document.querySelectorAll("[data-facet-val]").forEach(function(v) {
+      document.querySelectorAll("[data-facet-val]").forEach(function (v) {
         const value = filters[v.dataset.facetVal] || "";
         v.textContent = value;
         const item = v.closest(".fbar__item");
         if (item) item.classList.toggle("is-set", !!value);
       });
       const any = !!(filters.query || filters.person || filters.work || filters.year || filters.source || filters.type || filters.collection);
-      document.querySelectorAll("[data-fbar-clear]").forEach(function(b) { b.hidden = !any; });
+      document.querySelectorAll("[data-fbar-clear]").forEach(function (b) { b.hidden = !any; });
     }
 
-    document.querySelectorAll(".fbar__item").forEach(function(d) {
-      d.addEventListener("toggle", function() { if (d.open) closeFacets(d); });
+    document.querySelectorAll(".fbar__item").forEach(function (d) {
+      d.addEventListener("toggle", function () { if (d.open) closeFacets(d); });
     });
-    document.addEventListener("click", function(event) {
+    document.addEventListener("click", function (event) {
       if (!event.target.closest || !event.target.closest(".fbar__item")) closeFacets();
     });
-    document.addEventListener("keydown", function(event) { if (event.key === "Escape") closeFacets(); });
+    document.addEventListener("keydown", function (event) { if (event.key === "Escape") closeFacets(); });
 
-    // "find someone who is not on the list": the person / work options the catalogue holds
-    Array.from(document.querySelectorAll("[data-find]")).forEach(function(input) {
+    Array.from(document.querySelectorAll("[data-find]")).forEach(function (input) {
       const kind = input.dataset.find;
       const list = document.querySelector('[data-found="' + kind + '"]');
       const select = filterEls[kind];
       if (!list || !select) return;
       function run() {
-        if (!loaded) { load().then(function() { if (loaded) run(); }); return; }
+        if (!loaded) { load().then(function () { if (loaded) run(); }); return; }
         const q = normalize(input.value);
-        const hits = q ? Array.from(select.options).map(function(o) { return o.value; })
-          .filter(function(v) { return v && normalize(v).includes(q); }).slice(0, 12) : [];
-        list.innerHTML = hits.map(function(v) { return `<li><button type="button" data-pick="${escapeHtml(v)}">${escapeHtml(v)}</button></li>`; }).join("")
+        const hits = q ? Array.from(select.options).map(function (o) { return o.value; })
+          .filter(function (v) { return v && normalize(v).includes(q); }).slice(0, 12) : [];
+        list.innerHTML = hits.map(function (v) { return `<li><button type="button" data-pick="${escapeHtml(v)}">${escapeHtml(v)}</button></li>`; }).join("")
           || (q ? "<li class='fbar__none'>没有匹配的结果</li>" : "");
       }
       input.addEventListener("input", run);
-      input.addEventListener("focus", function() { if (!loaded) load(); });
-      list.addEventListener("click", function(event) {
+      input.addEventListener("focus", function () { if (!loaded) load(); });
+      list.addEventListener("click", function (event) {
         const pick = event.target.closest ? event.target.closest("[data-pick]") : null;
         if (!pick) return;
         setSelect(select, pick.dataset.pick, true);
         input.value = "";
         list.innerHTML = "";
-        change();
+        change(true);
         closeFacets();
       });
     });
 
-    // a collection chip with data-q searches the catalogue on this page instead of leaving it
-    Array.from(document.querySelectorAll("[data-q]")).forEach(function(el) {
-      el.addEventListener("click", function(event) {
+    Array.from(document.querySelectorAll("[data-q]")).forEach(function (el) {
+      el.addEventListener("click", function (event) {
         event.preventDefault();
-        Object.values(filterEls).forEach(function(select) { if (select) select.value = ""; });
+        Object.values(filterEls).forEach(function (select) { if (select) select.value = ""; });
         queryInput.value = queryInput.value.trim() === el.dataset.q ? "" : el.dataset.q;
-        change();
+        change(true);
         const anchor = document.getElementById("filteredSearchResults");
         if (anchor && window.matchMedia && window.matchMedia("(max-width: 900px)").matches) anchor.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
 
     if (aiButton && aiEndpoint && aiOutput) {
-      aiButton.addEventListener("click", function() {
+      aiButton.addEventListener("click", function () {
         const query = queryInput.value.trim();
-        const context = lastResults.slice(0, 12).map(function(item) {
-          return { title: item.title, type: contentType(item.type), source: item.source, date: item.date, excerpt: item.excerpt || item.body };
+        const context = lastEntries.slice(0, 12).map(function (entry) {
+          const item = entry.item || entry;
+          return { title: item.title, type: contentType(item.type), source: item.source, date: item.date, excerpt: item.excerpt || item.dek };
         });
         aiOutput.hidden = false;
         aiOutput.textContent = "正在连接本地 DeepSeek 代理...";
         fetch(aiEndpoint.value, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ query, filters: getFilters(), context })
-        }).then(function(response) {
-          return response.json().then(function(data) {
+          body: JSON.stringify({ query: query, filters: getFilters(), context: context })
+        }).then(function (response) {
+          return response.json().then(function (data) {
             if (!response.ok) throw new Error(data.error || "AI 检索失败");
             aiOutput.textContent = data.answer || "没有返回内容。";
           });
-        }).catch(function() {
+        }).catch(function () {
           aiOutput.textContent = "尚未连接本地 AI 代理。可在本地运行 tools/deepseek-search-proxy.mjs 后重试。详情见编辑工作台。";
         });
       });
@@ -577,35 +773,32 @@
       applyQueryParams();
       render();
     } else if (applyQueryParams() || !prerendered) {
-      load().then(function() { if (loaded) render(); });
+      touched = true;
+      load().then(function () { if (loaded) render(); });
     } else {
-      // the first cards are on the page already; fetch the rest once the page has settled,
-      // so the first filter the reader touches answers at once
-      const idle = window.requestIdleCallback ? function(fn) { window.requestIdleCallback(fn, { timeout: 4000 }); } : function(fn) { setTimeout(fn, 1200); };
-      idle(function() { if (!touched) load(); });
+      const idle = window.requestIdleCallback ? function (fn) { window.requestIdleCallback(fn, { timeout: 4000 }); } : function (fn) { setTimeout(fn, 1200); };
+      idle(function () { if (!touched) load(); });
     }
   }
 
-  // the collection shelf: scrolls sideways; left alone it drifts a chip at a time and wraps,
-  // stops under the pointer or a finger, and holds still for readers who asked for less motion
   function shelf() {
     const row = document.querySelector("[data-topics]");
     if (!row || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
     let hold = false, timer = 0;
-    const step = function() {
+    const step = function () {
       if (hold || row.scrollWidth <= row.clientWidth + 4) return;
       const chip = row.querySelector("a");
       const by = chip ? chip.getBoundingClientRect().width + 8 : 180;
       if (row.scrollLeft + row.clientWidth >= row.scrollWidth - 2) row.scrollTo({ left: 0, behavior: "smooth" });
       else row.scrollBy({ left: by, behavior: "smooth" });
     };
-    const start = function() { if (!timer) timer = setInterval(step, 4500); };
-    ["pointerenter", "focusin", "touchstart"].forEach(function(ev) { row.addEventListener(ev, function() { hold = true; }, { passive: true }); });
-    ["pointerleave", "focusout", "touchend"].forEach(function(ev) { row.addEventListener(ev, function() { hold = false; }, { passive: true }); });
-    document.addEventListener("visibilitychange", function() { hold = document.hidden; });
+    const start = function () { if (!timer) timer = setInterval(step, 4500); };
+    ["pointerenter", "focusin", "touchstart"].forEach(function (ev) { row.addEventListener(ev, function () { hold = true; }, { passive: true }); });
+    ["pointerleave", "focusout", "touchend"].forEach(function (ev) { row.addEventListener(ev, function () { hold = false; }, { passive: true }); });
+    document.addEventListener("visibilitychange", function () { hold = document.hidden; });
     setTimeout(start, 3000);
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function() { init(); shelf(); });
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { init(); shelf(); });
   else { init(); shelf(); }
 })();
