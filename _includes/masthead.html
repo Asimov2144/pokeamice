@@ -27,9 +27,10 @@
           {%- endfor -%}
         </ul>
         {% if site.search == true %}
-        <button class="search__toggle" type="button">
+        <button class="search__toggle" type="button" aria-haspopup="dialog" aria-controls="paSearchDialog" title="搜索站内文章与访谈正文（Ctrl+K / ⌘K）">
           <span class="visually-hidden">{{ site.data.ui-text[site.locale].search_label | default: "Toggle search" }}</span>
-          <i class="fas fa-search"></i>
+          <i class="fas fa-search" aria-hidden="true"></i>
+          <kbd class="search__kbd" aria-hidden="true">⌘K</kbd>
         </button>
         {% endif %}
         <button class="greedy-nav__toggle hidden" type="button">

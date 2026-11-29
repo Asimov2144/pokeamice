@@ -19,7 +19,8 @@ bar does not (collection, source, sort).
 <section class="front" aria-label="资料目录">
   <form class="front__bar" role="search" data-search-lab-form>
     <i class="fas fa-search" aria-hidden="true"></i>
-    <input type="search" id="filteredSearchQuery" placeholder="标题、正文、人物、作品、来源…" autocomplete="off" aria-label="站内检索">
+    <label for="filteredSearchQuery" class="visually-hidden">站内检索</label>
+    <input type="search" id="filteredSearchQuery" placeholder="搜访谈全文、人物、作品或简称（如 ORAS、剑盾、Mega）…" autocomplete="off" enterkeyhint="search">
     <button type="submit">检索</button>
     <span class="front__count" aria-label="收录规模">{% include inv.html key="total" %} 条 · 访谈 {% include inv.html key="kind_interview" %} · 扫描 {% include inv.html key="kind_scan" %} · {{ front_first_year.name }}–{{ front_last_year.name }}</span>
   </form>
@@ -61,7 +62,8 @@ bar does not (collection, source, sort).
           <label>
             <span>排序</span>
             <select id="searchSort">
-              <option value="feed">综合推荐</option>
+              <option value="relevance">相关性优先（检索自动启用）</option>
+              <option value="feed" selected>综合推荐</option>
               <option value="date-desc">时间 · 新到旧</option>
               <option value="date-asc">时间 · 旧到新</option>
               <option value="title">标题</option>
@@ -69,6 +71,7 @@ bar does not (collection, source, sort).
           </label>
         </section>
         <section class="search-lab__tools" aria-label="检索工具">
+          <button type="button" data-feed-shuffle title="换一组新的综合推荐（以深度访谈与杂志扫描为主）">换一批</button>
           <button type="button" data-search-reset>清空</button>
           <button type="button" class="front__dup" data-search-mode="interview">只看访谈</button>
           <button type="button" class="front__dup" data-search-mode="scan">只看扫描</button>
@@ -84,6 +87,7 @@ bar does not (collection, source, sort).
       {% include home-dimensions.html strip=true %}
       {%- comment -%} 今日一句: an aside above the entries, hidden until the reader idles or returns after a long while (assets/js/quote.js) {%- endcomment -%}
       {% include home-quote.html %}
+      <div class="search-lab__entities" id="searchEntityHits" hidden></div>
       <div class="search-lab__results front__results" id="filteredSearchResults" data-page-size="36" data-prerendered="true" data-compact="true" data-catalogue="{{ '/assets/js/catalogue.json' | relative_url }}">
         {% include home-feed.html %}{% for post in feed_posts %}{% include entry-card.html card_post=post compact=true %}{% endfor %}
       </div>

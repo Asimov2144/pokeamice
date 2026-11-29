@@ -1,0 +1,43 @@
+---
+layout: null
+sitemap: false
+---
+{
+  "people": [
+    {%- assign emitted_p = 0 -%}
+    {%- for p in site.data.people -%}
+      {%- if p.kind != "staff" and p.kind != "character" and p.name -%}
+        {%- if emitted_p > 0 -%},{%- endif -%}
+        {%- assign emitted_p = emitted_p | plus: 1 -%}
+        {
+          "name": {{ p.name | jsonify }},
+          "slug": {{ p.slug | default: "" | jsonify }},
+          "url": {% if p.slug and p.kind != "figure" %}{{ '/people/' | append: p.slug | append: '/' | relative_url | jsonify }}{% else %}""{% endif %},
+          "avatar": {{ p.avatar | default: "" | jsonify }},
+          "aliases": {{ p.aliases | default: empty | jsonify }}
+        }
+      {%- endif -%}
+    {%- endfor -%}
+  ],
+  "works": [
+    {%- assign emitted_w = 0 -%}
+    {%- for w in site.data.works -%}
+      {%- if w.name and w.placeholder != "store" -%}
+        {%- if emitted_w > 0 -%},{%- endif -%}
+        {%- assign emitted_w = emitted_w | plus: 1 -%}
+        {
+          "name": {{ w.name | jsonify }},
+          "icon": {{ w.icon | default: "" | jsonify }},
+          "icon2": {{ w.icon2 | default: "" | jsonify }},
+          "color": {{ w.color | default: "" | jsonify }},
+          "color2": {{ w.color2 | default: "" | jsonify }}
+        }
+      {%- endif -%}
+    {%- endfor -%}
+  ],
+  "collections": [
+    {%- for c in site.data.tile_collections -%}
+      {"key": {{ c.key | jsonify }}, "label": {{ c.label | jsonify }}}{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]
+}

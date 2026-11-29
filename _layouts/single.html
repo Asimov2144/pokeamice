@@ -13,7 +13,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page{% if page.annotations %} page--annotated{% endif %}"{% unless json_ld_article %} itemscope itemtype="https://schema.org/CreativeWork"{% endunless %}{% if page.locale %} lang="{{ page.locale }}"{% endif %}>
+  <article class="page{% if page.annotations %} page--annotated{% endif %}"{% unless json_ld_article %} itemscope itemtype="https://schema.org/CreativeWork"{% endunless %}{% if page.locale %} lang="{{ page.locale }}"{% endif %}{% if page.collection == "posts" and page.search != false and page.lang != "en" and page.lang != "ja" %} data-pagefind-body{% endif %}>
     {% unless json_ld_article %}
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | replace: '|', '&#124;' | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}

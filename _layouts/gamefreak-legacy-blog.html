@@ -90,7 +90,7 @@ layout: default
       {% assign chronological = legacy_posts | reverse %}
       {% assign current_index = nil %}
       {% for candidate in chronological %}{% if candidate.url == page.url %}{% assign current_index = forloop.index0 %}{% endif %}{% endfor %}
-      <article class="gf-legacy-post">
+      <article class="gf-legacy-post"{% if page.search != false %} data-pagefind-body{% endif %}>
         <aside class="gf-legacy-post__date">
           <strong>{{ page.date | date: "%d" }}</strong>
           <span>{{ page.date | date: "%m月" }}<br>{{ page.date | date: "%Y" }}</span>

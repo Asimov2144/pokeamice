@@ -1,8 +1,9 @@
 {%- comment -%}
 The catalogue as JSON: one object per searchable post - kind, cover, dek, topics,
 people with the portrait taken for that entry, works with their icons, publication,
-pages, proofreading state, the cover and its size (from _data/covers.yml). The search page inlines it; the home page fetches it from
-/assets/js/catalogue.json; both draw the same cards with assets/js/catalogue.js.
+pages, proofreading state, the cover and its size (from _data/covers.yml). Both the
+home page, /search/, and the global Ctrl+K search modal share /assets/js/catalogue.json
+(cached by the browser); full-text body search is handled by Pagefind (/pagefind/).
 {%- endcomment -%}
 {% assign searchable_posts = site.posts | where_exp: "post", "post.search != false" %}
   {% for post in searchable_posts %}
@@ -13,14 +14,13 @@ pages, proofreading state, the cover and its size (from _data/covers.yml). The s
     {%- comment -%} a corporate topic's source is the page's own title, one per post; the filter should list the outlet {%- endcomment -%}
     {% if post.source_kind == "official_corporate_topic" %}{% assign source_title = post.publication %}{% endif %}
     {% assign search_title = post.gf_entry_title | default: post.gf_translation_title | default: post.title %}
-    {% assign search_excerpt = post.gf_translation_summary | default: post.summary | default: post.excerpt %}
-    {% assign search_body = post.content | strip_html | strip_newlines | remove: "中文译稿已完成校对" | remove: "译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。" %}
-    {%- comment -%} an interview or a scan keeps its text in the front matter, not in the body: the first turns of the translation stand in for it, so a word from the piece finds the piece {%- endcomment -%}
-    {% if search_body == "" %}
+    {% assign search_excerpt = post.gf_translation_summary | default: post.summary | default: post.dek | default: post.excerpt %}
+    {% assign search_excerpt_clean = search_excerpt | markdownify | strip_html | strip_newlines | remove: "中文译稿已完成校对" | remove: "译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。" | strip %}
+    {% if search_excerpt_clean == "" %}
       {% assign body_rows = post.parallel_items | default: post.translation_segments %}
       {% if body_rows %}
-        {% capture body_text %}{% for row in body_rows limit: 14 %}{% if row.type != "image" and row.type != "heading" %}{{ row.translation | default: row.original }} {% endif %}{% endfor %}{% endcapture %}
-        {% assign search_body = body_text | strip_html | strip_newlines | strip | truncate: 600 %}
+        {% capture body_text %}{% for row in body_rows limit: 4 %}{% if row.type != "image" and row.type != "heading" %}{{ row.translation | default: row.original }} {% endif %}{% endfor %}{% endcapture %}
+        {% assign search_excerpt_clean = body_text | strip_html | strip_newlines | strip %}
       {% endif %}
     {% endif %}
     {%- comment -%}
@@ -90,9 +90,8 @@ pages, proofreading state, the cover and its size (from _data/covers.yml). The s
       "display_title": {{ post.display_title | default: "" | jsonify }},
       "original_title": {{ post.original_title | default: "" | jsonify }},
       "url": {{ post.url | relative_url | jsonify }},
-      "excerpt": {{ search_excerpt | markdownify | strip_html | strip_newlines | truncate: 180 | jsonify }},
+      "excerpt": {{ search_excerpt_clean | truncate: 180 | jsonify }},
       "dek": {{ post.dek | default: "" | jsonify }},
-      "body": {{ search_body | truncate: 1200 | jsonify }},
       "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
       "year": {{ post.date | date: "%Y" | jsonify }},
       "categories": {{ post.categories | jsonify }},
@@ -115,6 +114,7 @@ pages, proofreading state, the cover and its size (from _data/covers.yml). The s
       "pages": {{ pages }},
       "hits": {{ site.data.popularity[post.url] | default: 0 }},
       "proof": {{ proof | jsonify }},
+      "source_record": {% if post.source_record == true or archive_type == "source_record" %}true{% else %}false{% endif %},
       "type": {{ type_label | jsonify }}
     }{% unless forloop.last %},{% endunless %}
   {% endfor %}
