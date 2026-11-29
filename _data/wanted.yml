@@ -770,17 +770,14 @@ items:
     era: xy
     pub: OVERLAP 官方攻略本
     issue: 《X·Y》
-    date: '2013'
-    title: 增田顺一长篇访谈
-    status: known
+    date: '2013-11-09'
+    title: 增田顺一特别访谈
+    status: found
     priority: A
     people:
     - 增田顺一
-    known: 出版社官方书目明确写有增田顺一长篇访谈，仍缺可核对的原页。
-    need:
-    - 访谈每一页（带页码）
-    - 书名页、版本与出版信息
-    - 访谈正式标题与起止页码
+    known: 2013-11-09 发售的《宝可梦 X·Y 官方完全故事攻略本》特别访谈已完成原刊核译并上线，不再重复征集。
+    post: 2013-11-09-scan-overlap-xy-guidebook-masuda
     sources:
     - label: OVERLAP 官方书目
       url: https://over-lap.co.jp/book/xy/
@@ -797,18 +794,21 @@ items:
   - id: famitsu-2014-12-04
     era: oras
     pub: 週刊ファミ通
-    issue: 2014年12月4日増刊号
-    date: '2014-12-04'
-    title: ORAS「冒険ナビBOOK」开发人员访谈
-    status: known
+    issue: 2014年12月4日号（No.1355）别册附录
+    date: '2014-11-20'
+    title: ORAS「冒険ナビBOOK」开发关键人物访谈（增田顺一 × 大森滋）
+    status: found
     priority: S
-    pages_note: 52 页为整个附册，不能记成 52 页访谈。
-    known: 官方介绍确认随刊附 52 页「冒険ナビBOOK」，其中有开发人员访谈。
-    need:
-    - 附册封面与目录
-    - 访谈子页（带页码）
-    - 正式标题与完整受访者名单
+    people:
+    - 增田顺一
+    - 大森滋
+    pages: p.46-50
+    pages_note: 52 页为整个附册；开发关键人物访谈占 p.46–50。
+    known: 2014-11-20 发售的 No.1355 别册附录已通过 Internet Archive 扫描件逐段核译并上线，不再重复征集。
+    post: 2014-11-20-scan-famitsu-1355-supp-oras-masuda-ohmori
     sources:
+    - label: 站内采用的扫描来源（Internet Archive）
+      url: https://archive.org/details/weeklyfamitsu1355_20141204_supp_orasinterview
     - label: 附册预告
       url: https://www.famitsu.com/news/201411/18065949.html
     - label: 当期发售介绍
@@ -836,21 +836,21 @@ items:
     era: oras
     pub: Nintendo DREAM
     issue: Vol.254
-    date: 2015-06
+    date: '2015-04-21'
     title: ORAS 设计与对战访谈
-    status: known
+    status: found
     priority: S
     people:
     - 大森滋
     - 杉森建
     - 森本茂树
     - 岩尾和昌
-    known: 2015-04-21 发售，大森滋、杉森建、森本茂树、岩尾和昌谈设计与对战。
-    need:
-    - 访谈每一页（带页码）
-    - 人物介绍框、正式标题
-    - 采访的起止页码
+    pages: p.44-51
+    known: 2015-04-21 发售的 Nintendo DREAM 2015年6月号（Vol.254）ORAS 设计与对战访谈（大森滋、杉森建、森本茂树、岩尾和昌）已通过 Internet Archive 扫描件逐段核译并上线，不再重复征集。
+    post: 2015-04-21-scan-ndream-254-oras-ohmori-sugimori-morimoto-iwao
     sources:
+    - label: 站内采用的扫描来源（Internet Archive）
+      url: https://archive.org/details/nindori254_201506_orasinterview
     - label: 官方刊物介绍
       url: https://www.nindori.com/books/nindori/254.html
   - id: guide-oras-check

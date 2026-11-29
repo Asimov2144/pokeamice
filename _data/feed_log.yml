@@ -1,8 +1,8 @@
 # 由 tools/build-feed.py 生成：每篇条目首次进入 git 的日期，按天分组（新在前）；每天只留最新 8 篇的 stem，count 是当天总数，types 是当天按类型的篇数
 - date: '2026-11-29'
-  count: 24
+  count: 28
   types:
-    访谈翻译: 16
+    访谈翻译: 20
     文章: 6
     扫描翻译: 2
   posts:
