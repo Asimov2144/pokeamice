@@ -6431,7 +6431,8 @@
      ],
      "plate_only": [
       "p401"
-     ]
+     ],
+     "skip": "已改成纯文字访谈 PKMN-1612（parallel_items）；重跑 build 会覆盖成扫描帖"
     },
     {
      "slug": "overlap-swsh-guidebook-setting-art",
@@ -6455,7 +6456,8 @@
      "plate_only": [
       "p409",
       "p420"
-     ]
+     ],
+     "skip": "设定资料页图收在 pokeamice.com（服务器侧），docs 不发帖；转写与核对结果仍在 data/cache_scan"
     }
    ],
    "scan_root": "P:/WEBSITE/scan",
@@ -6613,7 +6615,8 @@
      ],
      "plate_only": [
       "p429"
-     ]
+     ],
+     "skip": "设定资料页图收在 pokeamice.com（服务器侧），docs 不发帖；转写与核对结果仍在 data/cache_scan"
     }
    ],
    "scan_root": "P:/WEBSITE/scan",
@@ -6711,7 +6714,8 @@
      ],
      "plate_only": [
       "p313"
-     ]
+     ],
+     "skip": "设定资料页图收在 pokeamice.com（服务器侧），docs 不发帖；转写与核对结果仍在 data/cache_scan"
     }
    ],
    "scan_root": "P:/WEBSITE/scan",
@@ -6809,7 +6813,8 @@
      ],
      "plate_only": [
       "p529"
-     ]
+     ],
+     "skip": "设定资料页图收在 pokeamice.com（服务器侧），docs 不发帖；转写与核对结果仍在 data/cache_scan"
     }
    ],
    "scan_root": "P:/WEBSITE/scan",
