@@ -1199,46 +1199,6 @@ entries:
     priority: B
     checked: '2026-11-28'
 
-  - id: web-201610-time-0c5c24
-    doc: web
-    group: interview
-    category: mainline
-    work: Pokémon 太阳·月亮
-    title: TIME：Why the New Pokémon Are Called 'Sun and Moon'
-    period: '2016-10-19'
-    people:
-    - 増田顺一
-    - 大森滋
-    site: placeholder
-    links:
-    - label: 原文
-      url: https://time.com/4536438/pokemon-sun-moon-interview
-    posts: []
-    need: 正文翻译与原文对照
-    note: 正统作品 · Pokémon 太阳·月亮 · en · 原文在线。TIME问答：GO对正作的影响、阿罗拉取材夏威夷、道馆改为试炼与作品命名
-    priority: S
-    checked: '2026-11-28'
-
-  - id: web-201610-game-informer-488b25
-    doc: web
-    group: interview
-    category: mainline
-    work: Pokémon 太阳·月亮
-    title: Game Informer：Burning Questions For Pokémon Sun & Moon
-    period: '2016-10-19'
-    people:
-    - 増田顺一
-    - 大森滋
-    site: placeholder
-    links:
-    - label: 原文
-      url: https://gameinformer.com/b/features/archive/2016/10/19/burning-questions-for-pokemon-sun-and-moon.aspx
-    posts: []
-    need: 正文翻译与原文对照
-    note: 正统作品 · Pokémon 太阳·月亮 · en · 原文在线。GI经典'Burning Questions'系列SM篇，含粉丝提问（如猫鼬少设计）
-    priority: A
-    checked: '2026-11-28'
-
   - id: web-201610-nintendo-of-europe-cdb173
     doc: web
     group: interview
@@ -1257,26 +1217,6 @@ entries:
     need: 正文翻译与原文对照
     note: 正统作品 · Pokémon 太阳·月亮 · en · 原文在线。任天堂欧洲独家快问快答（上篇）：最爱地区/属性、御三家与Z招式
     priority: B
-    checked: '2026-11-28'
-
-  - id: web-201610-nintendo-of-europe-fd2637
-    doc: web
-    group: interview
-    category: mainline
-    work: Pokémon 太阳·月亮
-    title: Nintendo of Europe（任天堂英国官网）：Learn all about Pokémon Sun and Pokémon Moon in our in-depth interview
-    period: '2016-10-26'
-    people:
-    - 大森滋
-    - 増田顺一
-    site: placeholder
-    links:
-    - label: 原文
-      url: https://www.nintendo.com/en-gb/News/2016/October/Learn-all-about-Pokemon-Sun-and-Pokemon-Moon-in-our-in-depth-interview-1149779.html
-    posts: []
-    need: 正文翻译与原文对照
-    note: 正统作品 · Pokémon 太阳·月亮 · en · 原文在线。任天堂欧洲深度访谈（下篇）：地区形态设计、夏威夷取材、试炼与Z招式
-    priority: A
     checked: '2026-11-28'
 
   - id: web-201611-rolling-stone-1dcda0
@@ -1696,27 +1636,6 @@ entries:
     need: 正文翻译与原文对照
     note: 正统作品 · Pokémon 30周年（含《风·浪》发表期） · en（另有多语版） · 原文在线。30周年石原社长问答：动画对游戏的反哺、GO删减设计书、空间识别与AR的未来
     priority: A
-    checked: '2026-11-28'
-
-  - id: web-200510-web-47270d
-    doc: print
-    group: interview
-    category: spinoff
-    work: ポケモン不思議のダンジョン 青の救助隊・赤の救助隊
-    title: 週刊ファミ通（英译：Mystery Dungeon Franchise Wiki）：The Three Key Figures Behind Pokémon Mystery Dungeon
-    period: '2005-10-28'
-    people:
-    - 石原恒和
-    - 中村光一
-    - 宮本茂
-    site: placeholder
-    links:
-    - label: 出处/转录
-      url: https://mobile.mysterydungeonwiki.com/wiki/Meta:The_Three_Key_Figures_Behind_Pok%C3%A9mon_Mystery_Dungeon
-    posts: []
-    need: 正文翻译与原文对照
-    note: 旁支作品 · ポケモン不思議のダンジョン 青の救助隊・赤の救助隊 · ja（原刊）/en（译） · 纸本，链接为书目或转录。系列诞生时石原×中村光一×宫本三巨头对谈，2025 年有专业英译
-    priority: S
     checked: '2026-11-28'
 
   - id: web-201201-4gamer-net-b5bcf9
@@ -2377,25 +2296,6 @@ entries:
     priority: B
     checked: '2026-11-28'
 
-  - id: web-202605-com-45f6bd
-    doc: web
-    group: interview
-    category: spinoff
-    work: Pokémon Champions
-    title: ファミ通.com：『ポケモンチャンピオンズ』プロデューサー・星野正昭氏インタビュー。ポケモン&持ち物の追加タイミングやシングルバトル公式大会の開催など新情報公開! 時間切れ時の引き分けについても言及
-    period: '2026-05-13'
-    people:
-    - 星野正昭
-    site: placeholder
-    links:
-    - label: 原文
-      url: https://www.famitsu.com/article/202605/74600
-    posts: []
-    need: 正文翻译与原文对照
-    note: 旁支作品 · Pokémon Champions · ja · 原文在线。站内已收 Fami通 星野访谈第1篇(03/69795)与第2篇(08/83825)，缺中间这篇5月访谈，补齐系列
-    priority: S
-    checked: '2026-11-28'
-
   - id: web-202609-serebii-net-931d12
     doc: web
     group: interview
@@ -2631,25 +2531,6 @@ entries:
     posts: []
     need: 正文翻译与原文对照
     note: TV 动画 · ポケットモンスター（2019, 新無印） · en (translation of ja print) · 纸本，链接为书目或转录。疫情停播复播后制片人谈23–26话、后续劲敌与传说剧情及制作方式调整
-    priority: A
-    checked: '2026-11-28'
-
-  - id: web-202308-full-frontal-fullfro-676d2a
-    doc: web
-    group: interview
-    category: anime
-    work: ポケットモンスター サン&ムーン（TV）
-    title: Full Frontal (fullfrontal.moe)："I was happy to just work with Yuasa" – Satoshi Nakano interview
-    period: '2023-08-27'
-    people:
-    - 中野悟史
-    site: placeholder
-    links:
-    - label: 原文
-      url: https://fullfrontal.moe/nakano
-    posts: []
-    need: 正文翻译与原文对照
-    note: TV 动画 · ポケットモンスター サン&ムーン（TV） · en · 原文在线。约三分之一篇幅谈OLM时代宝可梦工作与日月角色设计
     priority: A
     checked: '2026-11-28'
 
@@ -3133,26 +3014,6 @@ entries:
     posts: []
     need: 正文翻译与原文对照
     note: 剧场版 · 劇場版ポケットモンスター ココ(M23) · ja · 原文在线。问答式访谈：导演以自身育儿经验构思「宝可梦×人类」亲子主题，并首次提及小智父亲
-    priority: A
-    checked: '2026-11-28'
-
-  - id: web-2020-pok-mon-com-8d2f41
-    doc: web
-    group: interview
-    category: other_video
-    work: 薄明の翼
-    title: 'Pokémon.com（日本語原文は公式サイト、2020-09-26にSakuga Blogが英訳）：Meet the Director and Assistant Director behind Pokémon: Twilight Wings'
-    period: '2020'
-    people:
-    - 山下清悟
-    - 渡辺葉
-    site: placeholder
-    links:
-    - label: 原文
-      url: https://www.pokemon.com/uk/pokemon-news/meet-the-director-and-assistant-director-behind-pokemon-twilight-wings
-    posts: []
-    need: 正文翻译与原文对照
-    note: 其他影像 · 薄明の翼 · en · 原文在线。导演山下清悟（后执导POKÉTOON新篇）谈原画主导的制作、各话串联结构
     priority: A
     checked: '2026-11-28'
 
