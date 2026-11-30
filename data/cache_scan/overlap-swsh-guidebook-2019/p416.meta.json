@@ -1,0 +1,10 @@
+{
+ "model": "qwen3.8-max",
+ "seconds": 6.0,
+ "image_tokens": 2522,
+ "completion_tokens": 177,
+ "finish": "stop",
+ "file": "p416",
+ "image_md5": "41007fb2e29a18356d91662c797bfc85",
+ "prompt": "setting-art (tools ocr_art.py)"
+}

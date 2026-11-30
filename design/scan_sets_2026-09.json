@@ -6395,6 +6395,536 @@
      "ia_item": "pokemon-life-issue-01"
     }
    ]
+  },
+  {
+   "slug": "overlap-swsh-guidebook-2019",
+   "publication": "ポケットモンスター ソード・シールド 公式ガイドブック 完全ストーリー攻略＋ガラル図鑑",
+   "publication_zh": "OVERLAP《宝可梦 剑·盾》官方攻略本（完全故事攻略＋伽勒尔图鉴）",
+   "issue": "卷末 P.401–P.420",
+   "date": "2019-12-01",
+   "date_note": "NDL 书目只到 2019.12，日未核实",
+   "publisher": "オーバーラップ",
+   "features": [
+    {
+     "slug": "overlap-swsh-guidebook-ohmori",
+     "title_ja": "『ポケットモンスター ソード・シールド』公式クリエイターインタビュー ゲームフリーク 大森滋氏",
+     "kind": "interview",
+     "people": [
+      "大森滋"
+     ],
+     "speaker_map": {
+      "大森": "大森滋"
+     },
+     "works": [
+      "宝可梦 剑·盾"
+     ],
+     "interviewer": "元宫秀介＆One-up（官方攻略本编辑部）",
+     "tags": [
+      "官方攻略本",
+      "OVERLAP",
+      "宝可梦 剑·盾",
+      "Game Freak"
+     ],
+     "pages": [
+      401,
+      408
+     ],
+     "plate_only": [
+      "p401"
+     ]
+    },
+    {
+     "slug": "overlap-swsh-guidebook-setting-art",
+     "title_ja": "ポケットモンスター ソード・シールド 公式ガイドブック 設定資料",
+     "kind": "feature",
+     "people": [],
+     "works": [
+      "宝可梦 剑·盾"
+     ],
+     "interviewer": "元宫秀介＆One-up（官方攻略本编辑部）",
+     "tags": [
+      "官方攻略本",
+      "OVERLAP",
+      "设定资料",
+      "宝可梦 剑·盾"
+     ],
+     "pages": [
+      409,
+      420
+     ],
+     "plate_only": [
+      "p409",
+      "p420"
+     ]
+    }
+   ],
+   "scan_root": "P:/WEBSITE/scan",
+   "dir": "overlap-swsh-guidebook-2019_prepared",
+   "scan_note": "页图取自电子书版内嵌图（1353×1920，约 160 dpi），非 300 dpi 扫描母版。",
+   "pages": [
+    {
+     "file": "p401",
+     "page": 401,
+     "desc": "ゲームフリーク大森滋氏インタビュー",
+     "bytes": 259110
+    },
+    {
+     "file": "p402",
+     "page": 402,
+     "desc": "ゲームフリーク大森滋氏インタビュー",
+     "bytes": 559979
+    },
+    {
+     "file": "p403",
+     "page": 403,
+     "desc": "ゲームフリーク大森滋氏インタビュー",
+     "bytes": 762137
+    },
+    {
+     "file": "p404",
+     "page": 404,
+     "desc": "ゲームフリーク大森滋氏インタビュー",
+     "bytes": 734123
+    },
+    {
+     "file": "p405",
+     "page": 405,
+     "desc": "ゲームフリーク大森滋氏インタビュー",
+     "bytes": 713615
+    },
+    {
+     "file": "p406",
+     "page": 406,
+     "desc": "ゲームフリーク大森滋氏インタビュー",
+     "bytes": 767801
+    },
+    {
+     "file": "p407",
+     "page": 407,
+     "desc": "ゲームフリーク大森滋氏インタビュー",
+     "bytes": 660870
+    },
+    {
+     "file": "p408",
+     "page": 408,
+     "desc": "ゲームフリーク大森滋氏インタビュー",
+     "bytes": 772765
+    },
+    {
+     "file": "p409",
+     "page": 409,
+     "desc": "設定資料",
+     "bytes": 241235
+    },
+    {
+     "file": "p410",
+     "page": 410,
+     "desc": "設定資料",
+     "bytes": 451293
+    },
+    {
+     "file": "p411",
+     "page": 411,
+     "desc": "設定資料",
+     "bytes": 579148
+    },
+    {
+     "file": "p412",
+     "page": 412,
+     "desc": "設定資料",
+     "bytes": 327749
+    },
+    {
+     "file": "p413",
+     "page": 413,
+     "desc": "設定資料",
+     "bytes": 485412
+    },
+    {
+     "file": "p414",
+     "page": 414,
+     "desc": "設定資料",
+     "bytes": 520278
+    },
+    {
+     "file": "p415",
+     "page": 415,
+     "desc": "設定資料",
+     "bytes": 504678
+    },
+    {
+     "file": "p416",
+     "page": 416,
+     "desc": "設定資料",
+     "bytes": 498917
+    },
+    {
+     "file": "p417",
+     "page": 417,
+     "desc": "設定資料",
+     "bytes": 445471
+    },
+    {
+     "file": "p418",
+     "page": 418,
+     "desc": "設定資料",
+     "bytes": 511194
+    },
+    {
+     "file": "p419",
+     "page": 419,
+     "desc": "設定資料",
+     "bytes": 479692
+    },
+    {
+     "file": "p420",
+     "page": 420,
+     "desc": "設定資料",
+     "bytes": 383222
+    }
+   ]
+  },
+  {
+   "slug": "overlap-sv-guidebook-2022",
+   "publication": "ポケットモンスター スカーレット・バイオレット 公式ガイドブック 完全ストーリー攻略",
+   "publication_zh": "OVERLAP《宝可梦 朱·紫》官方攻略本（完全故事攻略）",
+   "issue": "P.429–P.438",
+   "date": "2022-12-16",
+   "publisher": "オーバーラップ",
+   "features": [
+    {
+     "slug": "overlap-sv-guidebook-setting-art",
+     "title_ja": "ポケットモンスター スカーレット・バイオレット 公式ガイドブック 設定資料 登場人物編",
+     "kind": "feature",
+     "people": [],
+     "works": [
+      "宝可梦 朱·紫"
+     ],
+     "interviewer": "元宫秀介＆One-up（官方攻略本编辑部）",
+     "tags": [
+      "官方攻略本",
+      "OVERLAP",
+      "设定资料",
+      "宝可梦 朱·紫"
+     ],
+     "pages": [
+      429,
+      438
+     ],
+     "plate_only": [
+      "p429"
+     ]
+    }
+   ],
+   "scan_root": "P:/WEBSITE/scan",
+   "dir": "overlap-sv-guidebook-2022_prepared",
+   "scan_note": "页图取自电子书版内嵌图（1353×1920，约 160 dpi），非 300 dpi 扫描母版。",
+   "pages": [
+    {
+     "file": "p429",
+     "page": 429,
+     "desc": "設定資料 登場人物編",
+     "bytes": 364796
+    },
+    {
+     "file": "p430",
+     "page": 430,
+     "desc": "設定資料 登場人物編",
+     "bytes": 417545
+    },
+    {
+     "file": "p431",
+     "page": 431,
+     "desc": "設定資料 登場人物編",
+     "bytes": 549750
+    },
+    {
+     "file": "p432",
+     "page": 432,
+     "desc": "設定資料 登場人物編",
+     "bytes": 499328
+    },
+    {
+     "file": "p433",
+     "page": 433,
+     "desc": "設定資料 登場人物編",
+     "bytes": 498754
+    },
+    {
+     "file": "p434",
+     "page": 434,
+     "desc": "設定資料 登場人物編",
+     "bytes": 294804
+    },
+    {
+     "file": "p435",
+     "page": 435,
+     "desc": "設定資料 登場人物編",
+     "bytes": 486498
+    },
+    {
+     "file": "p436",
+     "page": 436,
+     "desc": "設定資料 登場人物編",
+     "bytes": 477737
+    },
+    {
+     "file": "p437",
+     "page": 437,
+     "desc": "設定資料 登場人物編",
+     "bytes": 422075
+    },
+    {
+     "file": "p438",
+     "page": 438,
+     "desc": "設定資料 登場人物編",
+     "bytes": 540344
+    }
+   ]
+  },
+  {
+   "slug": "overlap-pla-guidebook-2022",
+   "publication": "Pokémon LEGENDS アルセウス 公式ガイドブック【完全版】",
+   "publication_zh": "OVERLAP《宝可梦传说 阿尔宙斯》官方攻略本【完全版】",
+   "issue": "P.313–P.322",
+   "date": "2022-04-16",
+   "publisher": "オーバーラップ",
+   "features": [
+    {
+     "slug": "overlap-pla-guidebook-setting-art",
+     "title_ja": "Pokémon LEGENDS アルセウス 公式ガイドブック【完全版】 設定資料 登場人物編",
+     "kind": "feature",
+     "people": [],
+     "works": [
+      "宝可梦传说 阿尔宙斯"
+     ],
+     "interviewer": "元宫秀介＆One-up（官方攻略本编辑部）",
+     "tags": [
+      "官方攻略本",
+      "OVERLAP",
+      "设定资料",
+      "宝可梦传说 阿尔宙斯"
+     ],
+     "pages": [
+      313,
+      322
+     ],
+     "plate_only": [
+      "p313"
+     ]
+    }
+   ],
+   "scan_root": "P:/WEBSITE/scan",
+   "dir": "overlap-pla-guidebook-2022_prepared",
+   "scan_note": "页图取自电子书版内嵌图（1353×1920，约 160 dpi），非 300 dpi 扫描母版。",
+   "pages": [
+    {
+     "file": "p313",
+     "page": 313,
+     "desc": "設定資料 登場人物編",
+     "bytes": 156944
+    },
+    {
+     "file": "p314",
+     "page": 314,
+     "desc": "設定資料 登場人物編",
+     "bytes": 372172
+    },
+    {
+     "file": "p315",
+     "page": 315,
+     "desc": "設定資料 登場人物編",
+     "bytes": 373692
+    },
+    {
+     "file": "p316",
+     "page": 316,
+     "desc": "設定資料 登場人物編",
+     "bytes": 455260
+    },
+    {
+     "file": "p317",
+     "page": 317,
+     "desc": "設定資料 登場人物編",
+     "bytes": 368940
+    },
+    {
+     "file": "p318",
+     "page": 318,
+     "desc": "設定資料 登場人物編",
+     "bytes": 384052
+    },
+    {
+     "file": "p319",
+     "page": 319,
+     "desc": "設定資料 登場人物編",
+     "bytes": 385360
+    },
+    {
+     "file": "p320",
+     "page": 320,
+     "desc": "設定資料 登場人物編",
+     "bytes": 394256
+    },
+    {
+     "file": "p321",
+     "page": 321,
+     "desc": "設定資料 登場人物編",
+     "bytes": 404172
+    },
+    {
+     "file": "p322",
+     "page": 322,
+     "desc": "設定資料 登場人物編",
+     "bytes": 425988
+    }
+   ]
+  },
+  {
+   "slug": "overlap-lgpe-guidebook-2018",
+   "publication": "ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ “完全版”公式ガイドブック",
+   "publication_zh": "OVERLAP《宝可梦 Let's Go！皮卡丘·Let's Go！伊布》“完全版”官方攻略本",
+   "issue": "P.529–P.546",
+   "date": "2018-12-01",
+   "publisher": "オーバーラップ",
+   "features": [
+    {
+     "slug": "overlap-lgpe-guidebook-setting-art",
+     "title_ja": "ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ “完全版”公式ガイドブック 設定資料集【登場人物・ポケモン・どうぐ編】",
+     "kind": "feature",
+     "people": [],
+     "works": [
+      "宝可梦 Let's Go！皮卡丘·Let's Go！伊布"
+     ],
+     "interviewer": "元宫秀介＆One-up（官方攻略本编辑部）",
+     "tags": [
+      "官方攻略本",
+      "OVERLAP",
+      "设定资料",
+      "宝可梦 Let's Go！皮卡丘·Let's Go！伊布"
+     ],
+     "pages": [
+      529,
+      546
+     ],
+     "plate_only": [
+      "p529"
+     ]
+    }
+   ],
+   "scan_root": "P:/WEBSITE/scan",
+   "dir": "overlap-lgpe-guidebook-2018_prepared",
+   "scan_note": "页图取自电子书版内嵌图（1353×1920，约 160 dpi），非 300 dpi 扫描母版。",
+   "pages": [
+    {
+     "file": "p529",
+     "page": 529,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 170448
+    },
+    {
+     "file": "p530",
+     "page": 530,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 276736
+    },
+    {
+     "file": "p531",
+     "page": 531,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 211300
+    },
+    {
+     "file": "p532",
+     "page": 532,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 248028
+    },
+    {
+     "file": "p533",
+     "page": 533,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 245200
+    },
+    {
+     "file": "p534",
+     "page": 534,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 240020
+    },
+    {
+     "file": "p535",
+     "page": 535,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 239400
+    },
+    {
+     "file": "p536",
+     "page": 536,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 303876
+    },
+    {
+     "file": "p537",
+     "page": 537,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 358552
+    },
+    {
+     "file": "p538",
+     "page": 538,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 281992
+    },
+    {
+     "file": "p539",
+     "page": 539,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 289460
+    },
+    {
+     "file": "p540",
+     "page": 540,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 306516
+    },
+    {
+     "file": "p541",
+     "page": 541,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 252816
+    },
+    {
+     "file": "p542",
+     "page": 542,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 225636
+    },
+    {
+     "file": "p543",
+     "page": 543,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 273436
+    },
+    {
+     "file": "p544",
+     "page": 544,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 234328
+    },
+    {
+     "file": "p545",
+     "page": 545,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 182496
+    },
+    {
+     "file": "p546",
+     "page": 546,
+     "desc": "設定資料集【登場人物・ポケモン・どうぐ編】",
+     "bytes": 319776
+    }
+   ]
   }
  ]
 }
