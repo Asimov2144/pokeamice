@@ -2179,6 +2179,29 @@ entries:
     priority: B
     checked: '2026-11-28'
 
+  - id: web-202512-k-tai-watch-ptcgp-event
+    doc: web
+    group: interview
+    category: spinoff
+    work: Pokémon Trading Card Game Pocket
+    title: ケータイ Watch：「ポケポケ」開発陣が語る“紙とデジタルの融合”とは、App Store Awards受賞記念イベント
+    period: '2025-12-11'
+    people:
+    - 岡本康太
+    - 辻川亮
+    - 齊藤はる
+    site: placeholder
+    links:
+    - label: 原文
+      url: https://k-tai.watch.impress.co.jp/docs/news/2070284.html
+    - label: 出处/转录
+      url: https://www.4gamer.net/games/779/G077901/20251212107/
+    posts: []
+    need: 正文翻译与原文对照
+    note: 旁支作品 · Pokémon Trading Card Game Pocket · ja · 原文在线。2025-12-10 Apple 表参道 Today at Apple 获奖纪念对谈的活动报道（4Gamer 同场另有一篇），Creatures 三人谈纸卡手感数字化、20 张卡组与交换功能；非完整访谈
+    priority: B
+    checked: '2026-12-01'
+
   - id: web-202412-com-e7f825
     doc: web
     group: interview
