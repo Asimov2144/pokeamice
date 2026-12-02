@@ -33154,5 +33154,47 @@
     "status": "imported",
     "era_skin": "2014",
     "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1612",
+    "title": "Johto Times 2023：Craig Turvey 专访——威世智“设计你的卡比兽卡”比赛冠军与宣传卡 No.49 的诞生",
+    "original_title": "Interview with Craig Turvey (Create-a-Snorlax Card Contest)",
+    "url": "https://johtotimes.com/posts/interview/2023-11-16-interview-with-craig-turvey-create-a-snorlax-card-contest",
+    "source_url": "https://johtotimes.com/posts/interview/2023-11-16-interview-with-craig-turvey-create-a-snorlax-card-contest",
+    "archive_url": "https://johtotimes.com/posts/interview/2023-11-16-interview-with-craig-turvey-create-a-snorlax-card-contest",
+    "date": "2023-11-16",
+    "people": [
+      "Craig Turvey",
+      "SailorClef",
+      "Khym Villacrusis"
+    ],
+    "interviewees": [
+      "Craig Turvey",
+      "SailorClef",
+      "Khym Villacrusis"
+    ],
+    "language": "EN",
+    "outlet": "Johto Times",
+    "type": "Media Interview",
+    "tags": [
+      "访谈",
+      "Johto Times",
+      "Craig Turvey",
+      "威世智",
+      "宝可梦集换式卡牌游戏",
+      "宣传卡",
+      "卡比兽",
+      "宝可梦联盟",
+      "设计比赛"
+    ],
+    "summary": "2023 年 11 月 16 日 Johto Times 刊发的专访。2002 年 2–3 月，威世智面向宝可梦联盟参加者举办“设计你的卡比兽卡”（Create-a-Snorlax）比赛，从投稿中随机选出二十件放上官网由网友打分，冠军作品制成第八季联盟宣传卡（Wizards Promo 49 卡比兽）。冠军 Craig Turvey 回忆了一晚画成的投稿（大“Z”背景、睡着的卡比兽和伊布）、在洛杉矶 E3 展台问出自己获胜的经过、此后在联盟给宣传卡签名、做限量手绘签名卡，以及对近年卡价暴涨的看法。文章还找齐了全部二十件入围作品，并采访入围者 SailorClef（谈当年按 1–5 分打分的投票方式）与参赛者 Khym Villacrusis（谈联盟物资包里的比赛材料和他画的几张卡比兽）。原文配图（入围作品、报名表、官网截图）未收。",
+    "post_file": "_posts/2023-11-16-interview-johtotimes-2023-craig-turvey-snorlax-contest.md",
+    "imported_post_path": "_posts/2023-11-16-interview-johtotimes-2023-craig-turvey-snorlax-contest.md",
+    "file_path": "_posts/2023-11-16-interview-johtotimes-2023-craig-turvey-snorlax-contest.md",
+    "imported_post_slug": "2023-11-16-interview-johtotimes-2023-craig-turvey-snorlax-contest",
+    "status": "imported",
+    "era_skin": "2023",
+    "content_tier": "verbatim_bilingual",
+    "notes": "线索来自 Discord #poke-archival 存档（2026-12-01）；英文原文逐段翻译，待人工校对。"
   }
 ]
