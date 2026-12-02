@@ -386,7 +386,7 @@
       var filters = activeScope ? { type: activeScope } : null;
       api.search(q, {
         filters: filters,
-        pagefindLimit: 25,
+        pagefindLimit: 50, // the same as /search/ (catalogue.js), so "查看全部 N 条" is the number the page shows
         onFastResults: function (fastPayload) {
           renderResults(fastPayload, callSeq);
         }

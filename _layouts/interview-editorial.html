@@ -253,7 +253,7 @@ kept on the turns even though the presentation around them is new.
       {% if dek != "" %}
         <p class="ed-dek">{{ dek }}</p>
       {% endif %}
-      <p class="ed-meta">
+      <p class="ed-meta" data-pagefind-ignore>
         {% if outlet_short != "" %}<span>{{ outlet_short }}</span>{% endif %}
         <span>{% if page.recruit.date_basis %}<a href="#recruit-version" data-tip="{{ page.recruit.date_basis | escape }}">约 {{ page.date | date: "%Y.%m" }}</a>{% else %}{{ page.date | date: "%Y.%m.%d" }}{% endif %}</span>
         <span data-tip="{{ ui.read_tip }}">{{ ui.read_a }}{{ reading_minutes }}{{ ui.read_b }}</span>
@@ -292,7 +292,7 @@ kept on the turns even though the presentation around them is new.
 
     {% include interview-topic-nav.html %}
     {% if topic_count < 2 and contents.size >= 6 %}
-      <details class="ed-contents">
+      <details class="ed-contents" data-pagefind-ignore>
         <summary class="ed-contents__summary"><span class="ed-contents__eyebrow">Contents</span> {{ ui.contents_a }}{{ contents.size }}{{ ui.contents_b }}</summary>
         <ol class="ed-contents__list">
           {% for c_title in contents %}

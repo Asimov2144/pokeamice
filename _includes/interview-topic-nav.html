@@ -26,7 +26,7 @@ No topics invented and no source text moved. A short piece needs no menu.
   {% endfor %}
 {% endif %}
 {% if topic_count >= 2 %}
-  <details class="ed-topic-nav"{% if topic_count <= 6 %} open{% endif %}>
+  <details class="ed-topic-nav" data-pagefind-ignore{% if topic_count <= 6 %} open{% endif %}>
     <summary>本篇话题 <span>{{ topic_count }}</span></summary>
     <nav aria-label="本篇话题"><ol>{{ topic_links }}</ol></nav>
   </details>

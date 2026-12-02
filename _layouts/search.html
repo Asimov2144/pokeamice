@@ -6,87 +6,62 @@ layout: default
 <div id="main" role="main">
   <div class="archive archive--search-lab">
     {% include crumbs.html %}
-    <section class="search-lab search-lab--split" aria-label="资料检索中心">
+    {%- comment -%}
+    One column, top to bottom: the query, the filter bar (the home page's, home-facets.html - each
+    button opens a panel; the selects below hold the state and stay hidden), one line with the count
+    and the order, then the results as a list (assets/js/catalogue.js draws them as rows here, the
+    home page keeps its cards). Nothing sits beside the list, so a phone gets the same page.
+    {%- endcomment -%}
+    {% include home-dimensions.html strip=true count_only=true %}
+    <section class="search-lab search-lab--list" aria-label="站内检索">
+      <h1 id="page-title" class="search-lab__title"{% if page.locale %} lang="{{ page.locale }}"{% endif %}>{{ page.title }}</h1>
+      {{ content }}
 
-      {%- comment -%} the rail: everything that narrows the list, sticky beside it {%- endcomment -%}
-      <aside class="search-lab__rail">
-        <header class="search-lab__hero search-lab__hero--compact">
-          <p>Library Search</p>
-          <h1 id="page-title" class="page__title"{% if page.locale %} lang="{{ page.locale }}"{% endif %}>{{ page.title }}</h1>
-        </header>
+      <form class="search-lab__bar" role="search" data-search-lab-form>
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <label for="filteredSearchQuery" class="visually-hidden">搜索站内文章标题、访谈正文、人物、作品或来源</label>
+        <input type="search" id="filteredSearchQuery" placeholder="搜访谈全文、人物、作品或简称（如 ORAS、剑盾、Mega）" autocomplete="off" enterkeyhint="search">
+        <button type="submit">检索</button>
+      </form>
 
-        {{ content }}
+      {% include home-facets.html search_page=true %}
 
-        <form class="search-lab__bar" role="search" data-search-lab-form>
-          <i class="fas fa-search" aria-hidden="true"></i>
-          <label for="filteredSearchQuery" class="visually-hidden">搜索站内文章标题、访谈正文、人物、作品或来源</label>
-          <input type="search" id="filteredSearchQuery" placeholder="搜访谈全文、人物、作品或简称（如 ORAS、剑盾、Mega）" autocomplete="off" enterkeyhint="search">
-          <button type="submit">检索</button>
-        </form>
-
-        <section class="search-lab__filters" aria-label="筛选条件">
-          <label>
-            <span>内容类型</span>
-            <select id="searchTypeFilter"><option value="">全部类型</option></select>
-          </label>
-          <label>
-            <span>专题</span>
-            <select id="searchCollectionFilter"><option value="">全部专题</option>{% for c in site.data.tile_collections %}<option value="{{ c.key }}">{{ c.label }}</option>{% endfor %}</select>
-          </label>
-          <label>
-            <span>人物</span>
-            <select id="searchPersonFilter"><option value="">全部人物</option></select>
-          </label>
-          <label>
-            <span>作品</span>
-            <select id="searchWorkFilter"><option value="">全部作品</option></select>
-          </label>
-          <label>
-            <span>年份</span>
-            <select id="searchYearFilter"><option value="">全部年份</option></select>
-          </label>
-          <label>
-            <span>来源</span>
-            <select id="searchSourceFilter"><option value="">全部来源</option></select>
-          </label>
-          <label>
-            <span>排序</span>
-            <select id="searchSort">
-              <option value="relevance">相关性优先（检索自动启用）</option>
-              <option value="date-desc" selected>时间 · 新到旧</option>
-              <option value="date-asc">时间 · 旧到新</option>
-              <option value="feed">综合推荐</option>
-              <option value="title">标题</option>
-            </select>
-          </label>
-        </section>
-
-        <section class="search-lab__tools" aria-label="检索工具">
-          <button type="button" data-search-reset>清空筛选</button>
-          <button type="button" data-search-mode="interview">只看访谈</button>
-          <button type="button" data-search-mode="scan">只看扫描</button>
-          <a href="{{ '/resource-graph/' | relative_url }}">关系图谱</a>
-        </section>
-
-        <div class="search-lab__status" id="searchStatus" aria-live="polite">正在准备索引...</div>
-
-        <details class="search-lab__ai" id="deepseekLocalPanel" aria-label="AI 辅助检索" hidden>
-          <summary><strong>DeepSeek AI 检索</strong><span>仅本地调试代理可用，不在网页里保存 API Key</span></summary>
-          <input type="url" id="deepseekEndpoint" value="http://127.0.0.1:8787/search" aria-label="本地 DeepSeek 代理地址">
-          <button type="button" id="deepseekSearchButton">AI 总结</button>
-        </details>
-      </aside>
-
-      {%- comment -%} the catalogue: entity direct-hits + full-text & facet results {%- endcomment -%}
-      <div class="search-lab__main">
-        <div class="search-lab__hints" id="searchHints" aria-label="常用检索示例"></div>
-        <div class="search-lab__entities" id="searchEntityHits" hidden></div>
-        <div class="search-lab__ai-output" id="deepseekOutput" hidden></div>
-        <div class="search-lab__results" id="filteredSearchResults" data-page-size="60" data-catalogue="{{ '/assets/js/catalogue.json' | relative_url }}"></div>
-        <div class="search-lab__more">
-          <button type="button" id="searchMore" hidden>显示更多</button>
-        </div>
+      <div class="search-lab__state" hidden>
+        <select id="searchTypeFilter" aria-label="内容类型"><option value="">全部类型</option></select>
+        <select id="searchCollectionFilter" aria-label="专题"><option value="">全部专题</option>{% for c in site.data.tile_collections %}<option value="{{ c.key }}">{{ c.label }}</option>{% endfor %}</select>
+        <select id="searchPersonFilter" aria-label="人物"><option value="">全部人物</option></select>
+        <select id="searchWorkFilter" aria-label="作品"><option value="">全部作品</option></select>
+        <select id="searchYearFilter" aria-label="年份"><option value="">全部年份</option></select>
+        <select id="searchSourceFilter" aria-label="来源"><option value="">全部来源</option></select>
       </div>
+
+      <div class="search-lab__head">
+        <div class="search-lab__status" id="searchStatus" aria-live="polite">正在准备索引…</div>
+        <label class="search-lab__sort">
+          <span class="visually-hidden">排序</span>
+          <select id="searchSort">
+            <option value="relevance">按相关性</option>
+            <option value="date-desc" selected>时间 · 新到旧</option>
+            <option value="date-asc">时间 · 旧到新</option>
+            <option value="feed">综合推荐</option>
+            <option value="title">按标题</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="search-lab__hints" id="searchHints" aria-label="常用检索示例"></div>
+      <div class="search-lab__entities" id="searchEntityHits" hidden></div>
+      <div class="search-lab__ai-output" id="deepseekOutput" hidden></div>
+      <div class="search-lab__results" id="filteredSearchResults" data-layout="list" data-page-size="30" data-catalogue="{{ '/assets/js/catalogue.json' | relative_url }}"></div>
+      <div class="search-lab__more">
+        <button type="button" id="searchMore" hidden>显示更多</button>
+      </div>
+
+      <details class="search-lab__ai" id="deepseekLocalPanel" aria-label="AI 辅助检索" hidden>
+        <summary><strong>DeepSeek AI 检索</strong><span>仅本地调试代理可用，不在网页里保存 API Key</span></summary>
+        <input type="url" id="deepseekEndpoint" value="http://127.0.0.1:8787/search" aria-label="本地 DeepSeek 代理地址">
+        <button type="button" id="deepseekSearchButton">AI 总结</button>
+      </details>
     </section>
   </div>
 </div>

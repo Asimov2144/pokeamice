@@ -41,6 +41,8 @@
     const dataUrl = resultList.dataset.catalogue || "";
     const prerendered = resultList.dataset.prerendered === "true";
     const compact = resultList.dataset.compact === "true";
+    // /search/ draws its results as a one-column list of rows; the home page keeps its cards
+    const listMode = resultList.dataset.layout === "list";
     const isSearchPage = !prerendered && window.location.pathname.indexOf("/search") !== -1;
 
     const sortEl = document.getElementById("searchSort");
@@ -292,7 +294,68 @@
         }).join("");
     }
 
+    // A pagefind excerpt marks the index's own word pieces ("<mark>精灵</mark>球"); mark it again with the
+    // query's terms (and their synonyms) so the passage shows the same words the title does. Kept as it
+    // came when the query's terms are not in it (a stemmed or partial match).
+    function tidySnippet(html) {
+      if (!html || !api() || !lastParsed || html.indexOf("<mark>") === -1) return html;
+      const box = document.createElement("div");
+      box.innerHTML = html;
+      const again = api().highlightPlainText(box.textContent, lastParsed, 0);
+      return again.indexOf("<mark>") !== -1 ? again : html;
+    }
+
+    // One result on /search/: what it is and where it ran, the title, the passage, who is in it.
+    // The cover is a thumbnail; works, topics and the proofreading badge are left to the post itself.
+    function row(entry) {
+      const item = entry.item || entry;
+      const type = contentType(item.type);
+      // the outlet without a trailing "（2026-11-27，…）" - the row prints the date on its own
+      const pub = (item.publication ? (item.issue ? `${item.publication} ${item.issue}` : item.publication) : (item.source || ""))
+        .replace(/\s*[（(][^（()）]*\d{4}[^（()）]*[）)]\s*$/, "");
+      const proof = proofLabel(item.proof);
+      const hasQuery = Boolean(lastParsed && lastParsed.terms.length);
+      const leadPlain = item.excerpt || item.dek || "";
+
+      const meta = [`<span class="srow__type">${escapeHtml(type)}</span>`];
+      if (pub) meta.push(`<span class="srow__pub">${escapeHtml(pub)}</span>`);
+      if (item.date) meta.push(`<span>${escapeHtml(item.date)}</span>`);
+      if (item.pages) meta.push(`<span>${item.pages} 页扫描</span>`);
+      if (proof === "初译待校") meta.push(`<span class="srow__draft"><i data-tip="机器初译，还没有人工逐句校对；引用前请对照原文">初译待校</i></span>`);
+
+      const titleHtml = (hasQuery && api()) ? api().highlightPlainText(item.title, lastParsed, 0) : escapeHtml(item.title);
+      let snippetHtml = "";
+      if (hasQuery) snippetHtml = tidySnippet(entry.snippetHtml) || (api() ? api().highlightPlainText(leadPlain, lastParsed, 150) : escapeHtml(leadPlain));
+      else if (leadPlain) snippetHtml = escapeHtml(leadPlain.length > 150 ? leadPlain.slice(0, 150) + "…" : leadPlain);
+      const where = (hasQuery && entry.fromPagefind) ? '<b class="srow__where">正文</b>' : "";
+
+      const names = item.people || [];
+      const people = names.slice(0, 3).map(function (name, i) {
+        const label = escapeHtml(String((item.people_labels || [])[i] || name).replace(/\s+·\s+.*$/, ""));
+        const slug = (item.slugs || [])[i];
+        return slug ? `<a class="is-person" href="${escapeHtml(PEOPLE_BASE + slug + "/")}">${label}</a>` : `<span class="is-person">${label}</span>`;
+      }).join("、") + (names.length > 3 ? ` 等 ${names.length} 人` : "");
+
+      const cover = item.cover
+        ? `<a class="search-result-card__cover srow__thumb" href="${escapeHtml(item.url)}" tabindex="-1" aria-hidden="true"><img src="${escapeHtml(item.cover)}" alt="" loading="lazy" decoding="async"></a>`
+        : "";
+
+      return `
+        <article data-pb-url="${escapeHtml(item.url)}" data-pb-title="${escapeHtml(item.title)}" data-pb-lead="${escapeHtml(String(leadPlain).slice(0, 220))}" data-pb-pub="${escapeHtml(pub)}" data-pb-orig="${escapeHtml(item.original_title || "")}" class="search-result-card search-result-card--row is-type-${typeClass(type)}${cover ? "" : " is-bare"}">
+          <div class="search-result-card__body">
+            <p class="srow__meta">${meta.join("")}</p>
+            <h2 class="srow__title"><a href="${escapeHtml(item.url)}">${titleHtml}</a></h2>
+            ${snippetHtml ? `<p class="search-result-card__snippet srow__snippet">${where}${snippetHtml}</p>` : ""}
+            ${people ? `<p class="srow__people">${people}</p>` : ""}
+          </div>
+          ${cover}
+          <div class="search-result-card__facts"><button type="button" class="pb-btn${proof === "已校对" ? " is-done" : proof ? " is-draft" : ""}" aria-label="速览这一篇（长按分享）" aria-expanded="false"></button></div>
+        </article>
+      `;
+    }
+
     function card(entry) {
+      if (listMode) return row(entry);
       const item = entry.item || entry;
       const type = contentType(item.type);
       const pub = compact ? String(item.publication || item.source || "").replace(/\s*[（(].*$/, "") : (item.publication || item.source);
@@ -447,7 +510,13 @@
       const sorted = sortEntries(entries, sortMode, hasQuery, filters);
       lastEntries = sorted;
 
-      if (status) {
+      if (status && listMode) {
+        const narrowed = hasQuery || ["person", "work", "year", "source", "type", "collection"].some(function (k) { return filters[k]; });
+        const parts = [narrowed ? `<b>${sorted.length}</b> 条结果` : `全部 <b>${sorted.length}</b> 条`];
+        if (meta && meta.relaxed) parts.push("没有同时含全部关键词的，已放宽为部分匹配");
+        else if (meta && meta.pendingFulltext) parts.push("正在检索正文…");
+        status.innerHTML = parts.join(" · ");
+      } else if (status) {
         const parts = [`显示 ${Math.min(shown, sorted.length)} / ${sorted.length} 条`];
         if (meta && meta.relaxed) {
           parts.push("已放宽为部分关键词匹配");
@@ -459,7 +528,11 @@
         status.textContent = parts.join(" · ");
       }
 
-      if (moreButton) moreButton.hidden = sorted.length <= shown;
+      if (moreButton) {
+        moreButton.hidden = sorted.length <= shown;
+        if (listMode) moreButton.textContent = `显示更多（还有 ${sorted.length - shown} 条）`;
+      }
+      if (listMode && hintsHost) hintsHost.hidden = hasQuery;
       resultList.dataset.prerendered = "false";
 
       dimButtons.forEach(function (b) {
@@ -710,7 +783,9 @@
     function syncFacets(filters) {
       document.querySelectorAll("[data-facet-val]").forEach(function (v) {
         const value = filters[v.dataset.facetVal] || "";
-        v.textContent = value;
+        const select = filterEls[v.dataset.facetVal];
+        const option = value && select ? Array.from(select.options).find(function (o) { return o.value === value; }) : null;
+        v.textContent = option ? option.textContent : value;
         const item = v.closest(".fbar__item");
         if (item) item.classList.toggle("is-set", !!value);
       });
@@ -734,13 +809,18 @@
       function run() {
         if (!loaded) { load().then(function () { if (loaded) run(); }); return; }
         const q = normalize(input.value);
-        const hits = q ? Array.from(select.options).map(function (o) { return o.value; })
-          .filter(function (v) { return v && normalize(v).includes(q); }).slice(0, 12) : [];
+        const all = input.hasAttribute("data-find-all");
+        const hits = (q || all) ? Array.from(select.options).map(function (o) { return o.value; })
+          .filter(function (v) { return v && (!q || normalize(v).includes(q)); }).slice(0, all ? 400 : 12) : [];
         list.innerHTML = hits.map(function (v) { return `<li><button type="button" data-pick="${escapeHtml(v)}">${escapeHtml(v)}</button></li>`; }).join("")
           || (q ? "<li class='fbar__none'>没有匹配的结果</li>" : "");
       }
       input.addEventListener("input", run);
       input.addEventListener("focus", function () { if (!loaded) load(); });
+      if (input.hasAttribute("data-find-all")) {
+        const panel = input.closest(".fbar__item");
+        if (panel) panel.addEventListener("toggle", function () { if (panel.open && !list.children.length) run(); });
+      }
       list.addEventListener("click", function (event) {
         const pick = event.target.closest ? event.target.closest("[data-pick]") : null;
         if (!pick) return;

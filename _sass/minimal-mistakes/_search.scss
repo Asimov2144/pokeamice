@@ -704,3 +704,426 @@
     height: 98px;
   }
 }
+
+/* ==========================================================================
+   /search/ as one column (_layouts/search.html): the query, the home page's filter bar, a line with
+   the count and the order, then the results as rows - type · outlet · date, the title, two lines of
+   the passage, who is in it, a thumbnail on the right and the quick-look ball at the end. The home
+   page's cards (.front) are not touched: everything here sits under .search-lab--list.
+   ========================================================================== */
+.search-lab--list {
+  max-width: 820px;
+  margin: 0 auto;
+
+  .search-lab__title {
+    margin: 0.2rem 0 0.9rem;
+    padding: 0;
+    border: 0;
+    font-size: 1.3rem;
+    line-height: 1.3;
+  }
+
+  .search-lab__bar {
+    margin-bottom: 10px;
+    padding: 5px 5px 5px 16px;
+    box-shadow: 0 4px 14px rgba(30, 41, 59, 0.06);
+
+    input { font-size: 1rem; }
+
+    button { padding: 0.55rem 1.15rem; }
+  }
+
+  /* the bar is a row of buttons here at every width; their panels hang under the whole row */
+  .fbar {
+    position: relative;
+    z-index: 6;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 2px;
+  }
+
+  .fbar__panel {
+    max-height: min(70vh, 520px);
+    overflow-y: auto;
+  }
+
+  .fbar__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    button {
+      padding: 4px 11px;
+      border: 1px solid #dfe5eb;
+      border-radius: 999px;
+      background: #fff;
+      color: #26323f;
+      font-size: 0.8rem;
+      cursor: pointer;
+
+      &:hover,
+      &.is-on {
+        border-color: rgba(189, 75, 75, 0.5);
+        color: #a83f3f;
+      }
+    }
+  }
+
+  .fbar__find--top {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .fbar__found--all {
+    max-height: 260px;
+    overflow-y: auto;
+  }
+
+  /* the count on the left, the order on the right, a rule under both: the list starts here */
+  .search-lab__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 12px 0 0;
+    padding: 0 0 8px;
+    border-bottom: 1px solid mix(#fff, $border-color, 30%);
+  }
+
+  .search-lab__status {
+    margin: 0;
+    font-size: 0.84rem;
+
+    b { color: $text-color; }
+  }
+
+  .search-lab__sort select {
+    min-height: 0;
+    margin: 0;
+    padding: 2px 4px;
+    border: 0;
+    background: transparent;
+    color: $muted-text-color;
+    font-size: 0.8rem;
+    cursor: pointer;
+
+    &:hover,
+    &:focus { color: $text-color; }
+  }
+
+  .search-lab__hints {
+    margin: 12px 0 4px;
+
+    &[hidden] { display: none; }
+  }
+
+  /* a person or work the query names: one line of small links above the rows */
+  .search-lab__entities {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+    margin: 10px 0 0;
+    padding: 0;
+    border: 0;
+    background: none;
+
+    &[hidden] { display: none; }
+  }
+
+  .search-lab__entities-head {
+    margin: 0;
+    color: $muted-text-color;
+    font-size: 0.76rem;
+    font-weight: 400;
+
+    &::after { content: "："; }
+  }
+
+  .pa-entity-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .pa-entity-card {
+    padding: 3px 4px 3px 4px;
+    border-radius: 999px;
+  }
+
+  .pa-entity-card__main { gap: 6px; }
+
+  .pa-entity-card__avatar,
+  .pa-entity-card__icon { width: 24px; height: 24px; }
+
+  .pa-entity-card__dot { width: 18px; height: 18px; }
+
+  .pa-entity-card__text {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 6px;
+    padding-right: 4px;
+
+    strong { font-size: 0.82rem; }
+
+    small { font-size: 0.72rem; }
+  }
+
+  .pa-entity-card__filter { padding: 2px 9px; font-size: 0.72rem; }
+
+  .search-lab__results {
+    display: block;
+  }
+
+  .search-lab__empty {
+    margin: 28px 0;
+    text-align: center;
+  }
+
+  .search-lab__more {
+    margin: 18px 0 8px;
+
+    button { font-weight: 600; }
+  }
+
+  .search-lab__ai {
+    margin-top: 24px;
+  }
+}
+
+/* ---- a row ---- */
+.search-lab--list .search-result-card.search-result-card--row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: start;
+  gap: 0 14px;
+  padding: 14px 2px 14px 0;
+  border: 0 !important;
+  border-bottom: 1px solid mix(#fff, $border-color, 40%) !important;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+  --pb-base: transparent;
+
+  &:hover {
+    box-shadow: none;
+    transform: none;
+
+    .srow__title a { color: $primary-color; }
+  }
+
+  h2.srow__title {
+    margin: 2px 0 4px;
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.45;
+
+    a {
+      color: $text-color;
+      text-decoration: none;
+    }
+  }
+
+  p { -webkit-line-clamp: unset; display: block; }
+
+  .srow__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 0;
+    margin: 0;
+    color: $muted-text-color;
+    font-size: 0.74rem;
+    line-height: 1.5;
+
+    > span + span::before {
+      content: "·";
+      margin: 0 6px;
+      opacity: 0.7;
+    }
+  }
+
+  /* the type is the only colour in the row: a dot and the word in the type's ink */
+  .srow__type {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--pa-type);
+    font-weight: 700;
+
+    &::after { content: none; }
+  }
+
+  .srow__type::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--pa-type);
+  }
+
+  .srow__pub {
+    overflow: hidden;
+    max-width: 22em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .srow__draft i {
+    font-style: normal;
+    border-bottom: 1px dotted currentColor;
+    cursor: help;
+  }
+
+  .srow__snippet {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin: 0;
+    color: mix(#000, $muted-text-color, 22%);
+    font-size: 0.84rem;
+    line-height: 1.65;
+  }
+
+  .srow__where {
+    margin-right: 6px;
+    padding: 0 5px;
+    border-radius: 4px;
+    background: mix(#fff, $border-color, 55%);
+    color: $muted-text-color;
+    font-size: 0.68rem;
+    font-weight: 600;
+    vertical-align: 1px;
+  }
+
+  .srow__people {
+    margin: 5px 0 0;
+    color: $muted-text-color;
+    font-size: 0.76rem;
+
+    a {
+      color: inherit;
+      text-decoration: none;
+
+      &:hover { color: $primary-color; text-decoration: underline; }
+    }
+  }
+
+  mark {
+    padding: 0 1px;
+    font-weight: inherit;
+  }
+
+  .srow__thumb {
+    width: 72px;
+    height: 72px;
+    margin-top: 4px;
+    border: 0;
+    border-radius: 8px;
+
+    img { object-position: center top; }
+  }
+
+  /* the ball: no equator on a row - it sits at the end, level with the title */
+  .search-result-card__facts {
+    position: relative;
+    grid-column: auto;
+    align-self: start;
+    width: 18px;
+    height: 18px;
+    margin: 24px 0 0;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+
+  .pb-btn {
+    left: 1px;
+    top: 1px;
+  }
+
+  .pb-look {
+    grid-column: 1 / -1;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .search-lab--list {
+    .search-lab__title { font-size: 1.1rem; margin-bottom: 0.6rem; }
+
+    .search-lab__bar {
+      grid-template-columns: minmax(0, 1fr) auto;
+      border-radius: 999px;
+
+      button { padding: 0.5rem 0.95rem; }
+    }
+
+    /* the buttons say their name only; the little previews are for the wide bar */
+    .fbar__pre { display: none; }
+
+    .fbar__item > summary { padding: 5px 10px; }
+
+    .fbar__panel .dims__people,
+    .fbar__panel .dims__works { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  }
+
+  .search-lab--list .search-result-card.search-result-card--row {
+    gap: 0 10px;
+    padding: 12px 0;
+
+    h2.srow__title { font-size: 0.96rem; }
+
+    .srow__pub { max-width: 12em; }
+
+    .srow__snippet { font-size: 0.8rem; }
+
+    .srow__thumb { width: 56px; height: 56px; }
+
+    .search-result-card__facts { margin-top: 20px; }
+  }
+}
+
+body.theme-bg-black {
+  .search-lab--list {
+    .search-lab__head { border-bottom-color: #46505a; }
+
+    .search-lab__status b { color: #eef3f7; }
+
+    .search-lab__sort select {
+      background: transparent !important;
+      color: #b9c2ca !important;
+    }
+
+    .search-lab__sort option { background: #2a2f35; }
+
+    .fbar__list button {
+      border-color: #46505a;
+      background: #2a2f35;
+      color: #dce4ea;
+    }
+  }
+
+  .search-lab--list .search-result-card.search-result-card--row {
+    border-bottom-color: #3a424b !important;
+    background: none !important;
+    background-image: none !important;
+
+    h2.srow__title a { color: #eef3f7 !important; }
+
+    &:hover h2.srow__title a { color: #9fd7ff !important; }
+
+    .srow__people,
+    .srow__people a { color: #9aa5b1 !important; }
+
+    .srow__snippet { color: #c4ccd4; }
+
+    .srow__where { background: #3a424b; color: #b9c2ca; }
+
+    --pb-base: transparent;
+  }
+}

@@ -62,6 +62,26 @@ Needs the counts of home-dimensions.html.
     </div>
   </details>
 
+  {%- if include.search_page %}
+  {%- comment -%} /search/ also narrows by shelf collection and by outlet (the two the home rail keeps as selects); it has no feed to shuffle {%- endcomment %}
+  <details class="fbar__item" name="fbar">
+    <summary><span class="fbar__k">专题</span><span class="fbar__v" data-facet-val="collection"></span></summary>
+    <div class="fbar__panel">
+      <p class="fbar__cap">首页书架上的专题</p>
+      <div class="fbar__list">{% for c in site.data.tile_collections %}<button type="button" data-dim="collection" data-value="{{ c.key }}">{{ c.label }}</button>{% endfor %}</div>
+    </div>
+  </details>
+
+  <details class="fbar__item" name="fbar">
+    <summary><span class="fbar__k">来源</span><span class="fbar__v" data-facet-val="source"></span></summary>
+    <div class="fbar__panel">
+      <p class="fbar__cap">刊物、网站或节目 · 输入名字缩小范围</p>
+      <label class="fbar__find fbar__find--top"><input type="search" data-find="source" data-find-all placeholder="例如 Fami通、Nintendo Dream、Game Informer…" autocomplete="off" aria-label="查找来源"></label>
+      <ul class="fbar__found fbar__found--all" data-found="source"></ul>
+    </div>
+  </details>
+  {%- else %}
   <button type="button" class="fbar__shuffle" data-feed-shuffle title="换一组新的综合推荐（以深度访谈与杂志扫描为主）">↻ 换一批</button>
+  {%- endif %}
   <button type="button" class="fbar__clear" data-search-reset data-fbar-clear hidden>清空筛选</button>
 </div>
