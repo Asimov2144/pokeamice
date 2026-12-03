@@ -87,7 +87,7 @@ main:
     url: /news/
 
 
-# 百宝箱（/toolbox/）的左侧目录。站号 = 线路字母 + 线内编号，和主站 pokeamice.com/toolbox/ 的目录卡片一一对应。
+# 百宝箱（/toolbox/）的左侧目录。站号 = 线路字母 + 线内编号（T 工具 / W 工作流 / D 公开数据 / N 开发笔记），和主站 pokeamice.com/toolbox/ 的目录卡片一一对应。
 toolbox:
   - title: "百宝箱"
     children:
@@ -113,6 +113,14 @@ toolbox:
         url: /toolbox/designers/
       - title: "T09 访客统计"
         url: /toolbox/visitor-stats/
+      - title: "T10 调色台"
+        url: /toolbox/color/
+      - title: "T11 作品与合集"
+        url: /toolbox/works/
+      - title: "T12 宝可梦中心老网页档案"
+        url: /toolbox/pc-archive/
+      - title: "T13 可领奖牌"
+        url: /toolbox/medals/
   - title: "W 工作流"
     children:
       - title: "W01 扫描访谈的翻译流程"
@@ -121,6 +129,34 @@ toolbox:
         url: /metadata-schema/
       - title: "W03 旧平台文章迁移"
         url: /article-migration-guide/
+      - title: "W04 更新日志编辑台"
+        url: /toolbox/updates-desk/
+      - title: "W05 官网条目入库"
+        url: /toolbox/official-intake/
+      - title: "W06 图片标注"
+        url: /toolbox/image-annotation/
+  - title: "D 公开数据"
+    children:
+      - title: "D01 作品库"
+        url: /toolbox/data-works/
+      - title: "D02 宝可梦井盖"
+        url: /toolbox/data-pokelids/
+      - title: "D03 每日简报"
+        url: /toolbox/data-digest/
+      - title: "D04 站内 ID 对照"
+        url: /toolbox/data-entities/
+  - title: "N 开发笔记"
+    children:
+      - title: "N01 一台小服务器跑全站"
+        url: /toolbox/notes-small-server/
+      - title: "N02 真人访客怎么数"
+        url: /toolbox/notes-real-visitors/
+      - title: "N03 不写脚本的交互页"
+        url: /toolbox/notes-css-only/
+      - title: "N04 页尾互动模块"
+        url: /toolbox/notes-endplay/
+      - title: "N05 CDN 缓存踩过的坑"
+        url: /toolbox/notes-cdn/
 
 
 docs:
