@@ -43,7 +43,7 @@ for p in sorted((root/'_posts').rglob('*.md')):
         if not isinstance(row,dict): continue
         counts['segments'] += 1
         typ = row.get('type','paragraph')
-        if typ in ('image','hr'): continue
+        if typ in ('image','hr','video'): continue
         counts['text_segments'] += 1
         o, t = str(row.get('original') or '').strip(), str(row.get('translation') or '').strip()
         line = nodes[idx].start_mark.line+2 if idx<len(nodes) else None

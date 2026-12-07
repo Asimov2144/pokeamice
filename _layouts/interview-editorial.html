@@ -318,12 +318,14 @@ kept on the turns even though the presentation around them is new.
         {% if item_type == "image" %}
           {% if item != hero %}
             {% assign src = item.image | default: item.src | default: item.replacement | default: item.original %}
+            {% if item.pair == "start" %}<div class="ed-figure-row">{% endif %}
             {% if src %}
               <figure class="ed-figure">
                 <img src="{{ src | relative_url }}" alt="{{ item.alt | default: item.caption | default: page.title | escape }}" loading="lazy" decoding="async">
                 {% if item.caption %}<figcaption>{{ item.caption }}{% if item.caption_original %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ item.caption_original }}</span>{% endif %}</figcaption>{% endif %}
               </figure>
             {% endif %}
+            {% if item.pair == "end" %}</div>{% endif %}
           {% endif %}
 
         {% elsif item_type == "heading" or item_type == "header" %}
@@ -357,7 +359,7 @@ kept on the turns even though the presentation around them is new.
           {% if item.youtube %}
             <figure class="ed-figure ed-figure--video">
               <iframe src="https://www.youtube-nocookie.com/embed/{{ item.youtube | escape }}" title="{{ item.caption | default: page.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0"></iframe>
-              <figcaption>{% if item.caption %}{{ item.caption }} · {% endif %}<a href="https://www.youtube.com/watch?v={{ item.youtube | escape }}" target="_blank" rel="noopener">在 YouTube 打开</a></figcaption>
+              <figcaption>{% if item.caption %}{{ item.caption }} · {% endif %}<a href="https://www.youtube.com/watch?v={{ item.youtube | escape }}" target="_blank" rel="noopener">在 YouTube 打开</a>{% if item.caption_original %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ item.caption_original }}</span>{% endif %}</figcaption>
             </figure>
           {% endif %}
 
@@ -407,18 +409,26 @@ kept on the turns even though the presentation around them is new.
             {% if previous_item.role == "answer" and previous_item.speaker == item.speaker %}{% assign classes = classes | append: " ed-turn--continuation" %}{% endif %}
           {% endif %}
           {% if is_commentary %}{% assign classes = classes | append: " ed-turn--commentary" %}{% endif %}
-          {% if lead_done == false and is_answer == false and is_commentary == false and chapter == 0 %}
+          {% if item.byline %}{% assign classes = classes | append: " ed-turn--byline" %}{% endif %}
+          {% if item.align == "right" %}{% assign classes = classes | append: " ed-turn--right" %}{% endif %}
+          {% if lead_done == false and is_answer == false and is_commentary == false and item.byline != true and chapter == 0 %}
             {% assign classes = classes | append: " ed-lead" %}{% assign lead_done = true %}
           {% endif %}
           <div class="{{ classes }}" id="segment-{{ forloop.index }}"{% if item.speaker %} data-speaker="{{ item.speaker | escape }}"{% endif %}>
             {% if is_commentary %}<p class="ed-turn__who">{% if item.speaker %}{{ item.speaker }} · {% endif %}作者解说</p>{% elsif item.speaker %}<p class="ed-turn__who">{{ item.speaker }}</p>{% endif %}
             <div class="ed-turn__text parallel-text__pair">
               {% assign seg_lang = item.original_lang | default: original_lang %}
+              {% assign orig_rendered = item.original | markdownify %}
+              {% assign trans_rendered = item.translation | markdownify %}
+              {% if item.em_tones %}
+                {% capture orig_rendered %}{% assign _parts = orig_rendered | split: "<strong>" %}{% for _p in _parts %}{% if forloop.first %}{{ _p }}{% else %}{% assign _ti = forloop.index0 | minus: 1 %}{% assign _tone = item.em_tones[_ti] %}{% if _tone %}<strong class="ed-em ed-em--{{ _tone }}">{% else %}<strong>{% endif %}{{ _p }}{% endif %}{% endfor %}{% endcapture %}
+                {% capture trans_rendered %}{% assign _parts = trans_rendered | split: "<strong>" %}{% for _p in _parts %}{% if forloop.first %}{{ _p }}{% else %}{% assign _ti = forloop.index0 | minus: 1 %}{% assign _tone = item.em_tones[_ti] %}{% if _tone %}<strong class="ed-em ed-em--{{ _tone }}">{% else %}<strong>{% endif %}{{ _p }}{% endif %}{% endfor %}{% endcapture %}
+              {% endif %}
               <details class="parallel-text__cell parallel-text__cell--original"{% if seg_lang != "" %} lang="{{ seg_lang }}"{% endif %}>
                 <summary class="ed-orig-toggle parallel-text__original-toggle" aria-label="{{ ui.orig_toggle }}"><span aria-hidden="true">{% if seg_lang != "" %}{{ seg_lang | slice: 0, 2 | upcase }}{% else %}原{% endif %}</span></summary>
-                <div class="ed-orig">{{ item.original | markdownify }}</div>
+                <div class="ed-orig">{{ orig_rendered }}</div>
               </details>
-              <div class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ item.translation | markdownify }}</div>
+              <div class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ trans_rendered }}</div>
             </div>
             {%- comment -%}
               The import pipeline writes `note: ""` on every turn, and an

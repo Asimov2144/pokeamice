@@ -168,7 +168,7 @@ def audit(path, hit, offline, verbose):
         x for x in segments(d)
         if isinstance(x, dict)
         and (x.get("original") or "").strip()
-        and x.get("type") not in ("image", "hr", "translator_note")
+        and x.get("type") not in ("image", "hr", "video", "translator_note")
         and x.get("role") not in ("image", "translator_note")
         and x.get("source") != "editor"
         and not str(x.get("original") or "").strip().startswith("/assets/")
