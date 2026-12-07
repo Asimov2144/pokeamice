@@ -5630,3 +5630,69 @@
   aliases:
   - Haruka Soeda
   - そえだ はるか
+- name: 松丸亮吾
+  slug: matsumaru-ryogo
+  org: RIDDLER
+  role: 代表取缔役社长（解谜创作者）
+  aliases:
+  - 松丸 亮吾
+  - Ryogo Matsumaru
+  portraits:
+  - image: /assets/img/people/matsumaru-ryogo-2021.jpg
+    year: 2021
+    source: GAME Watch 2021-07-01《Pokémon WONDER》发布会：RIDDLER 社长松丸亮吾
+    post: 2021-07-01-interview-gamewatch-2021-pokemon-wonder-press
+  avatar: /assets/img/people/matsumaru-ryogo.jpg
+  avatar_source: GAME Watch 2021-07-01《Pokémon WONDER》发布会：RIDDLER 社长松丸亮吾
+- name: 曾原俊雄
+  slug: sohara-toshio
+  org: 读卖乐园
+  role: よみうりランド 负责人
+  aliases:
+  - 曽原俊雄
+  - 曽原 俊雄
+- name: 中谷芙二子
+  slug: nakaya-fujiko
+  org: Process Art
+  role: 艺术家（雾之雕塑家）
+  aliases:
+  - 中谷 芙二子
+  - Fujiko Nakaya
+- name: 松尾谦二郎
+  slug: matsuo-kenjiro
+  org: invisi / coton
+  role: 执行制作人（声音设计）
+  aliases:
+  - 松尾謙二郎
+  - Kenjiro Matsuo
+- name: 濵野峻行
+  slug: hamano-takayuki
+  org: 株式会社coton
+  role: 技术总监（soundtope 声音工程）
+  aliases:
+  - 浜野峻行
+  - Takayuki Hamano
+- name: 畠山洋一郎
+  slug: hatakeyama-yoichiro
+  org: invisi
+  role: 项目经理（CD HATA）
+  aliases:
+  - CD HATA
+- name: 米田望
+  slug: yoneda-nozomi
+  org: invisi
+  role: 作曲 / 声音设计
+  aliases:
+  - Nozomi Yoneda
+- name: 长嶋海里
+  slug: nagashima-kairi
+  org: 株式会社coton
+  role: 声音设计
+  aliases:
+  - 長嶋海里
+- name: 高木公知
+  slug: takagi-masatomo
+  org: invisi
+  role: 音乐制作（宝可梦主题改编）
+  aliases:
+  - 高木 公知

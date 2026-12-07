@@ -618,3 +618,7 @@
   placeholder: facility
   color: "#2e7d32"
   color2: "#fbc02d"
+- name: Pokémon WONDER
+  placeholder: facility
+  color: "#1b5e20"
+  color2: "#f9a825"
