@@ -1,0 +1,397 @@
+{%- assign sr_source = page.source -%}
+{%- assign sr_source_url = sr_source.url | default: page.original_link | default: "" -%}
+{%- assign sr_source_title = sr_source.title | default: "" -%}
+{%- assign sr_pub = page.publication | default: sr_source.publication | default: "" -%}
+{%- assign sr_issue = page.issue | default: sr_source.issue | default: "" -%}
+{%- assign sr_lang = sr_source.language | default: page.original_lang | default: "" -%}
+{%- assign sr_lang_lower = sr_lang | downcase -%}
+{%- case sr_lang_lower -%}
+  {%- when "ja" -%}{%- assign sr_lang_label = "日语" -%}{%- assign sr_lang_code = "JA" -%}
+  {%- when "en" -%}{%- assign sr_lang_label = "英语" -%}{%- assign sr_lang_code = "EN" -%}
+  {%- when "it" -%}{%- assign sr_lang_label = "意大利语" -%}{%- assign sr_lang_code = "IT" -%}
+  {%- when "fr" -%}{%- assign sr_lang_label = "法语" -%}{%- assign sr_lang_code = "FR" -%}
+  {%- when "de" -%}{%- assign sr_lang_label = "德语" -%}{%- assign sr_lang_code = "DE" -%}
+  {%- when "es" -%}{%- assign sr_lang_label = "西班牙语" -%}{%- assign sr_lang_code = "ES" -%}
+  {%- when "ko" -%}{%- assign sr_lang_label = "韩语" -%}{%- assign sr_lang_code = "KO" -%}
+  {%- when "zh" -%}{%- assign sr_lang_label = "中文" -%}{%- assign sr_lang_code = "ZH" -%}
+  {%- else -%}{%- assign sr_lang_label = sr_lang -%}{%- assign sr_lang_code = sr_lang | upcase -%}
+{%- endcase -%}
+
+{%- assign sr_type_raw = sr_source.source_type | default: "" -%}
+{%- case sr_type_raw -%}
+  {%- when "official_credits" -%}{%- assign sr_type_label = "官方制作名单" -%}
+  {%- when "exhibition_report" -%}{%- assign sr_type_label = "展陈报道" -%}
+  {%- when "official_column" -%}{%- assign sr_type_label = "官方技术专栏" -%}
+  {%- when "official_roundtable" -%}{%- assign sr_type_label = "官方对谈" -%}
+  {%- when "book_interview" -%}{%- assign sr_type_label = "书刊访谈" -%}
+  {%- when "web_interview" -%}{%- assign sr_type_label = "媒体专访" -%}
+  {%- when "magazine_interview" -%}{%- assign sr_type_label = "杂志访谈" -%}
+  {%- when "official_feature" -%}{%- assign sr_type_label = "官方专题" -%}
+  {%- else -%}{%- assign sr_type_label = "原站出处" -%}
+{%- endcase -%}
+
+{%- assign sr_host = "" -%}
+{%- if sr_source_url != "" -%}
+  {%- assign sr_host = sr_source_url | remove: "https://" | remove: "http://" | split: "/" | first | remove_first: "www." -%}
+{%- endif -%}
+
+{%- assign sr_year = page.date | date: "%Y" -%}
+{%- capture sr_year_info %}{% include_cached crumb-year.html year=sr_year %}{% endcapture -%}
+{%- assign sr_year_parts = sr_year_info | strip | split: "|" -%}
+{%- if sr_year_parts[1] == "1" -%}
+  {%- assign sr_year_url = "/timeline/" | append: sr_year | append: "/" -%}
+{%- else -%}
+  {%- assign sr_year_url = "/search/?year=" | append: sr_year -%}
+{%- endif -%}
+
+{%- assign sr_title_full = page.title | default: "" -%}
+{%- assign sr_has_prefix = false -%}
+{%- assign sr_title_prefix = "" -%}
+{%- assign sr_title_rest = sr_title_full -%}
+{%- if sr_title_full contains "访谈来源：" -%}
+  {%- assign sr_prefix_check = sr_title_full | slice: 0, 5 -%}
+  {%- if sr_prefix_check == "访谈来源：" -%}
+    {%- assign sr_has_prefix = true -%}
+    {%- assign sr_title_prefix = "访谈来源：" -%}
+    {%- assign sr_title_rest = sr_title_full | remove_first: "访谈来源：" -%}
+  {%- endif -%}
+{%- endif -%}
+
+{%- assign sr_entities = page.entities -%}
+{%- assign sr_has_entities = false -%}
+{%- if sr_entities -%}
+  {%- if sr_entities.people and sr_entities.people.size > 0 -%}
+    {%- assign sr_has_entities = true -%}
+  {%- elsif sr_entities.works and sr_entities.works.size > 0 -%}
+    {%- assign sr_has_entities = true -%}
+  {%- elsif sr_entities.organizations and sr_entities.organizations.size > 0 -%}
+    {%- assign sr_has_entities = true -%}
+  {%- elsif sr_entities.events and sr_entities.events.size > 0 -%}
+    {%- assign sr_has_entities = true -%}
+  {%- endif -%}
+{%- endif -%}
+
+<main id="main" class="sr-shell" role="main">
+  {% include crumbs.html %}
+
+  <article class="sr-article"{% if page.locale %} lang="{{ page.locale }}"{% endif %}{% if page.collection == "posts" and page.search != false and page.lang != "en" and page.lang != "ja" %} data-pagefind-body{% endif %}>
+    <header class="sr-cover">
+      <div class="sr-ribbon">
+        <div class="sr-ribbon__badges">
+          <span class="sr-stamp">
+            <svg class="sr-stamp__icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3.5 2.25h6.25L12.75 5.25v8.5h-9.25z"/>
+              <path d="M9.5 2.25v3.25h3.25"/>
+              <path d="M5.75 8.5h4.5M5.75 11h3"/>
+            </svg>
+            <span>来源登记</span>
+          </span>
+          <span class="sr-pill sr-pill--type">{{ sr_type_label }}</span>
+          {% if sr_lang_code != "" %}
+            <span class="sr-pill sr-pill--lang"><span lang="en">{{ sr_lang_code }}</span>{% if sr_lang_label != "" and sr_lang_label != sr_lang_code %} · {{ sr_lang_label }}原页{% endif %}</span>
+          {% endif %}
+        </div>
+        <div class="sr-catalog-no" aria-label="档案编目信息">
+          <span>{{ sr_year }}</span>
+          {% if page.interview_id %}
+            <span class="sr-catalog-no__sep" aria-hidden="true">/</span>
+            <span>{{ page.interview_id }}</span>
+          {% else %}
+            <span class="sr-catalog-no__sep" aria-hidden="true">/</span>
+            <span lang="en">SOURCE DOSSIER</span>
+          {% endif %}
+        </div>
+      </div>
+
+      <h1 id="page-title" class="sr-title" data-pagefind-weight="8">
+        {%- if sr_has_prefix -%}
+          <span class="sr-title__prefix">{{ sr_title_prefix }}</span>{{ sr_title_rest | escape }}
+        {%- else -%}
+          {{ sr_title_full | escape }}
+        {%- endif -%}
+      </h1>
+
+      {% if page.summary %}
+        <p class="sr-dek">{{ page.summary | escape }}</p>
+      {% endif %}
+
+      {% if sr_entities and sr_entities.people and sr_entities.people.size > 0 %}
+        <div class="sr-people" aria-label="涉及人物" data-pagefind-ignore>
+          <span class="sr-people__label">关联人物</span>
+          <ul class="sr-people__list">
+            {% for item in sr_entities.people %}
+              {% assign p_id = item | person_identity %}
+              {% include person-avatar.html who=item post=page %}
+              {% assign p_initial = item | slice: 0, 1 %}
+              <li class="sr-person">
+                {% if p_id %}
+                  <a class="sr-person__chip" href="{{ p_id.url | relative_url }}">
+                    {% if pa_src != "" %}
+                      <img class="sr-person__avatar" src="{{ pa_src | relative_url }}" alt="" width="24" height="24" loading="lazy" decoding="async">
+                    {% else %}
+                      <span class="sr-person__monogram" aria-hidden="true">{{ p_initial | escape }}</span>
+                    {% endif %}
+                    <span class="sr-person__name">{% include person-name.html person=item %}</span>
+                  </a>
+                {% else %}
+                  <span class="sr-person__chip sr-person__chip--static">
+                    <span class="sr-person__monogram" aria-hidden="true">{{ p_initial | escape }}</span>
+                    <span class="sr-person__name">{{ item | escape }}</span>
+                  </span>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+
+      <div class="sr-bar">
+        <div class="sr-bar__facts">
+          {% if sr_pub != "" %}
+            <span class="sr-fact">
+              <span class="sr-fact__k">刊载媒体</span>
+              <span class="sr-fact__v">{{ sr_pub | escape }}</span>
+            </span>
+          {% endif %}
+          {% if page.date %}
+            <span class="sr-fact">
+              <span class="sr-fact__k">原刊日期</span>
+              <time class="sr-fact__v" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y 年 %-m 月 %-d 日" }}</time>
+            </span>
+          {% endif %}
+          {% if page.source_author %}
+            <span class="sr-fact">
+              <span class="sr-fact__k">原文署名</span>
+              <span class="sr-fact__v">{{ page.source_author | escape }}</span>
+            </span>
+          {% endif %}
+          {% if page.source_checked %}
+            <span class="sr-fact sr-fact--verified">
+              <svg class="sr-fact__check" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3.5 8.5l3 3 6-6.5"/>
+              </svg>
+              <span>已核验 · <time datetime="{{ page.source_checked }}">{{ page.source_checked }}</time></span>
+            </span>
+          {% endif %}
+        </div>
+
+        {% if sr_source_url != "" %}
+          <a class="sr-cta" href="{{ sr_source_url }}" target="_blank" rel="noopener">
+            <span>阅读原站出处</span>
+            <span class="sr-cta__arrow" aria-hidden="true">↗</span>
+          </a>
+        {% endif %}
+      </div>
+    </header>
+
+    <div class="sr-workspace">
+      <section class="sr-main" aria-label="来源导引正文">
+        <div class="sr-prose">
+          <div class="page__content-body">
+            {{ content }}
+          </div>
+        </div>
+      </section>
+
+      <aside class="sr-rail" aria-label="来源书目与检索" data-pagefind-ignore>
+        <section class="resource-card sr-dossier" aria-labelledby="sr-dossier-heading">
+          <header class="sr-dossier__head">
+            <span class="sr-dossier__kicker" lang="en">Archival Dossier</span>
+            <div class="sr-dossier__title-row">
+              <h2 id="sr-dossier-heading" class="sr-dossier__title">书目卷宗</h2>
+              <span class="sr-dossier__badge">{{ sr_type_label }}</span>
+            </div>
+          </header>
+
+          {% if sr_source_title != "" or sr_source_url != "" %}
+            <div class="sr-dossier__cite">
+              <span class="sr-dossier__sublabel">原刊题名</span>
+              {% if sr_source_title != "" %}
+                <cite class="sr-dossier__orig"{% if sr_lang_lower != "" %} lang="{{ sr_lang_lower }}"{% endif %}>{{ sr_source_title | escape }}</cite>
+              {% endif %}
+              {% if sr_source_url != "" %}
+                <a class="sr-dossier__action" href="{{ sr_source_url }}" target="_blank" rel="noopener">
+                  <span class="sr-dossier__action-main">
+                    <span>前往原站查阅</span>
+                    {% if sr_host != "" %}<small lang="en">{{ sr_host | escape }}</small>{% endif %}
+                  </span>
+                  <span class="sr-dossier__action-arrow" aria-hidden="true">↗</span>
+                </a>
+              {% endif %}
+              {% if sr_source.archive_url %}
+                <a class="sr-dossier__archive" href="{{ sr_source.archive_url }}" target="_blank" rel="noopener">
+                  <span>查看网页存档备份</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              {% endif %}
+            </div>
+          {% endif %}
+
+          <dl class="sr-dossier__dl">
+            {% if sr_pub != "" %}
+              <div class="sr-dossier__row">
+                <dt>发布媒体</dt>
+                <dd>{{ sr_pub | escape }}</dd>
+              </div>
+            {% endif %}
+            {% if page.date %}
+              <div class="sr-dossier__row">
+                <dt>原刊日期</dt>
+                <dd><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></dd>
+              </div>
+            {% endif %}
+            {% if sr_lang_label != "" %}
+              <div class="sr-dossier__row">
+                <dt>原文语种</dt>
+                <dd>{{ sr_lang_label }}{% if sr_lang_lower != "" %} <span class="sr-dossier__code" lang="en">({{ sr_lang_lower }})</span>{% endif %}</dd>
+              </div>
+            {% endif %}
+            {% if sr_issue != "" %}
+              <div class="sr-dossier__row">
+                <dt>原刊期号</dt>
+                <dd>{{ sr_issue | escape }}</dd>
+              </div>
+            {% endif %}
+            {% if page.source_author %}
+              <div class="sr-dossier__row">
+                <dt>原文署名</dt>
+                <dd>{{ page.source_author | escape }}</dd>
+              </div>
+            {% endif %}
+            {% if page.source_checked %}
+              <div class="sr-dossier__row">
+                <dt>核验日期</dt>
+                <dd class="sr-dossier__verified-val">
+                  <span class="sr-status-dot" aria-hidden="true"></span>
+                  <time datetime="{{ page.source_checked }}">{{ page.source_checked }}</time>
+                </dd>
+              </div>
+            {% endif %}
+            <div class="sr-dossier__row">
+              <dt>收录体例</dt>
+              <dd>书目登记与阅读导引</dd>
+            </div>
+          </dl>
+
+          {% if page.review_scope %}
+            <div class="sr-dossier__scope">
+              <span class="sr-dossier__sublabel">核验与边界说明</span>
+              <p>{{ page.review_scope | escape }}</p>
+            </div>
+          {% endif %}
+
+          {% if sr_has_entities %}
+            <div class="sr-dossier__entities" aria-label="关联实体索引">
+              {% if sr_entities.works and sr_entities.works.size > 0 %}
+                <div class="sr-entity-group">
+                  <span class="sr-entity-group__label">作品</span>
+                  <div class="sr-entity-group__pills">
+                    {% for item in sr_entities.works %}
+                      {% assign sr_q = item | url_encode %}
+                      <a class="sr-entity-pill sr-entity-pill--work" href="{{ '/search/?q=' | append: sr_q | relative_url }}">{{ item | escape }}</a>
+                    {% endfor %}
+                  </div>
+                </div>
+              {% endif %}
+              {% if sr_entities.people and sr_entities.people.size > 0 %}
+                <div class="sr-entity-group">
+                  <span class="sr-entity-group__label">人物</span>
+                  <div class="sr-entity-group__pills">
+                    {% for item in sr_entities.people %}
+                      {% assign p_id = item | person_identity %}
+                      {% if p_id %}
+                        <a class="sr-entity-pill" href="{{ p_id.url | relative_url }}">{% include person-name.html person=item %}</a>
+                      {% else %}
+                        <span class="sr-entity-pill sr-entity-pill--static">{{ item | escape }}</span>
+                      {% endif %}
+                    {% endfor %}
+                  </div>
+                </div>
+              {% endif %}
+              {% if sr_entities.organizations and sr_entities.organizations.size > 0 %}
+                <div class="sr-entity-group">
+                  <span class="sr-entity-group__label">组织</span>
+                  <div class="sr-entity-group__pills">
+                    {% for item in sr_entities.organizations %}
+                      {% assign sr_q = item | url_encode %}
+                      <a class="sr-entity-pill" href="{{ '/search/?q=' | append: sr_q | relative_url }}">{{ item | escape }}</a>
+                    {% endfor %}
+                  </div>
+                </div>
+              {% endif %}
+              {% if sr_entities.events and sr_entities.events.size > 0 %}
+                <div class="sr-entity-group">
+                  <span class="sr-entity-group__label">事件</span>
+                  <div class="sr-entity-group__pills">
+                    {% for item in sr_entities.events %}
+                      {% assign sr_q = item | url_encode %}
+                      <a class="sr-entity-pill" href="{{ '/search/?q=' | append: sr_q | relative_url }}">{{ item | escape }}</a>
+                    {% endfor %}
+                  </div>
+                </div>
+              {% endif %}
+            </div>
+          {% endif %}
+        </section>
+
+        <nav class="sr-rail-nav" aria-label="档案库快捷入口">
+          <a class="sr-rail-nav__link" href="{{ '/categories/访谈资料/' | relative_url }}">
+            <span>全部来源登记</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="sr-rail-nav__link" href="{{ sr_year_url | relative_url }}">
+            <span>{{ sr_year }} 年资料时间线</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="sr-rail-nav__link" href="{{ '/search/' | relative_url }}">
+            <span>全站资料检索</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </nav>
+      </aside>
+    </div>
+
+    <div class="sr-shelf" data-pagefind-ignore>
+      {% include post-lore.html %}
+      {% if page.links and page.links.size > 0 %}{% include article-link-analysis.html %}{% endif %}
+      {% include article-references.html %}
+      {% include resource-related.html %}
+
+      <footer class="sr-footer">
+        <div class="sr-footer__meta">
+          {% if page.tags and page.tags.size > 0 %}
+            <div class="sr-tags" aria-label="条目标签">
+              <span class="sr-tags__label">标签</span>
+              <div class="sr-tags__list">
+                {% assign sr_tags_sorted = page.tags | sort_natural %}
+                {% if site.tag_archive.type and site.tag_archive.path %}
+                  {% case site.tag_archive.type %}
+                    {% when "liquid" %}{% assign sr_tag_prefix = "" %}
+                    {% when "jekyll-archives" %}{% assign sr_tag_prefix = nil %}
+                  {% endcase %}
+                  {% for tag_word in sr_tags_sorted %}
+                    <a class="sr-tag" href="{{ tag_word | slugify | prepend: sr_tag_prefix | prepend: site.tag_archive.path | relative_url }}" rel="tag"># {{ tag_word | escape }}</a>
+                  {% endfor %}
+                {% else %}
+                  {% for tag_word in sr_tags_sorted %}
+                    {% assign sr_tag_q = tag_word | url_encode %}
+                    <a class="sr-tag" href="{{ '/search/?q=' | append: sr_tag_q | relative_url }}" rel="tag"># {{ tag_word | escape }}</a>
+                  {% endfor %}
+                {% endif %}
+              </div>
+            </div>
+          {% endif %}
+
+          {% if page.last_modified_at %}
+            <p class="sr-updated">
+              <span>档案最近更新</span>
+              <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%Y-%m-%d" }}</time>
+            </p>
+          {% endif %}
+        </div>
+
+        {% include post_pagination.html %}
+      </footer>
+    </div>
+  </article>
+</main>
