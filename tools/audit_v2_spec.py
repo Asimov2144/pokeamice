@@ -287,7 +287,7 @@ def audit_one(
         if not isinstance(row, dict):
             continue
         typ = str(row.get("type") or "paragraph")
-        if typ in ("image", "hr"):
+        if typ in ("image", "hr", "video"):
             continue
         if typ == "table":
             # Scan archive tables use rows_ja / rows_zh rather than original / translation

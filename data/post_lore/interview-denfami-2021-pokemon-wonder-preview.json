@@ -1,0 +1,264 @@
+{
+ "id": "interview-denfami-2021-pokemon-wonder-preview",
+ "stem": "2021-07-02-interview-denfami-2021-pokemon-wonder-preview",
+ "rev": 1,
+ "built": "2026-12-08",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 58
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "绿毛虫",
+    "ndex": 10,
+    "seg": [
+     33,
+     36,
+     37
+    ],
+    "as": [
+     "绿毛虫"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "铁甲蛹",
+    "ndex": 11,
+    "seg": [
+     44,
+     48
+    ],
+    "as": [
+     "铁甲蛹"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     20
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "橡实果",
+    "ndex": 273,
+    "seg": [
+     33,
+     39
+    ],
+    "as": [
+     "橡实果"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "结草儿",
+    "ndex": 412,
+    "seg": [
+     44,
+     47
+    ],
+    "as": [
+     "结草儿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "木木枭",
+    "ndex": 722,
+    "seg": [
+     44,
+     49
+    ],
+    "as": [
+     "木木枭"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "Pokémon WONDER",
+    "slug": null,
+    "seg": [
+     0,
+     3,
+     4,
+     6
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": [
+     4,
+     5,
+     10
+    ]
+   },
+   {
+    "name": "本山敬一",
+    "slug": "motoyama-keiichi",
+    "role": "mentioned",
+    "seg": [
+     6,
+     8,
+     56
+    ]
+   },
+   {
+    "name": "松丸亮吾",
+    "slug": "matsumaru-ryogo",
+    "role": "mentioned",
+    "seg": [
+     9,
+     11
+    ]
+   },
+   {
+    "name": "曾原俊雄",
+    "slug": "sohara-toshio",
+    "role": "mentioned",
+    "seg": [
+     12
+    ]
+   },
+   {
+    "name": "中谷芙二子",
+    "slug": "nakaya-fujiko",
+    "role": "mentioned",
+    "seg": [
+     22
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     3,
+     4,
+     52
+    ],
+    "as": [
+     "大自然",
+     "昆虫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     4
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     4
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     6,
+     36
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     14,
+     18,
+     19,
+     26,
+     28,
+     41
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     22
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-cycle",
+    "name": "开发周期",
+    "facet": "process",
+    "seg": [
+     32
+    ],
+    "as": [
+     "开发阶段"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     40
+    ],
+    "as": [
+     "沿用"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

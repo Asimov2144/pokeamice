@@ -1,0 +1,110 @@
+{
+ "note": "2026-12-08：《Pokémon WONDER》2021年7月媒体发布会与先行体验会三篇日本权威游戏媒体报道（電ファミニコゲーマー / 4Gamer.net / GAME Watch），补齐读卖乐园自然探索体验与《宝可乐园 关东》前史档案。",
+ "targets": [
+  {
+   "key": "denfami-2021-pokemon-wonder-preview",
+   "url": "https://news.denfaminicogamer.jp/kikakuthetower/210702j",
+   "lang": "ja",
+   "date": "2021-07-02",
+   "outlet": "電ファミニコゲーマー",
+   "outlet_zh": "电Fami Nico Gamer",
+   "author": "高島おしゃむ",
+   "title": "自然素材で作られたポケモンがタヌキやアリに食べられてしまうことも!? 大自然の中でポケモンを探すアトラクション「ポケモンワンダー」にさっそく行ってみた！",
+   "kind": "event_report",
+   "speakers": {
+    "石原恒和": "石原恒和",
+    "本山敬一": "本山敬一",
+    "松丸亮吾": "松丸亮吾",
+    "曽原俊雄": "曽原俊雄",
+    "中谷芙二子": "中谷芙二子"
+   },
+   "works": [
+    "Pokémon WONDER"
+   ],
+   "tags": [
+    "電ファミニコゲーマー",
+    "Pokémon WONDER",
+    "よみうりランド",
+    "石原恒和",
+    "本山敬一",
+    "松丸亮吾",
+    "曽原俊雄",
+    "中谷芙二子"
+   ],
+   "container": "#articleBody",
+   "strip": [
+    "nav",
+    ".contentbtn-box"
+   ],
+   "max_images": 30
+  },
+  {
+   "key": "4gamer-2021-pokemon-wonder-press",
+   "url": "https://www.4gamer.net/games/999/G999905/20210702058/",
+   "lang": "ja",
+   "date": "2021-07-02",
+   "outlet": "4Gamer.net",
+   "outlet_zh": "4Gamer",
+   "author": "稲元徹也",
+   "title": "「Pokémon Wonder」発表会＆先行体験会レポート。よみうりランドの広大な森の中で“ポケモンの原点”を体験しよう",
+   "kind": "event_report",
+   "speakers": {
+    "石原恒和": "石原恒和",
+    "本山敬一": "本山敬一",
+    "松丸亮吾": "松丸亮吾"
+   },
+   "works": [
+    "Pokémon WONDER"
+   ],
+   "tags": [
+    "4Gamer",
+    "Pokémon WONDER",
+    "よみうりランド",
+    "石原恒和",
+    "本山敬一",
+    "松丸亮吾"
+   ],
+   "container": "div.maintxt div.entry-content",
+   "strip": [
+    ".CARDVIEW_CONTAINER",
+    ".emphasis"
+   ],
+   "max_images": 30
+  },
+  {
+   "key": "gamewatch-2021-pokemon-wonder-press",
+   "url": "https://game.watch.impress.co.jp/docs/kikaku/1335472.html",
+   "lang": "ja",
+   "date": "2021-07-01",
+   "outlet": "GAME Watch",
+   "outlet_zh": "GAME Watch",
+   "author": "安田俊亮",
+   "title": "森のそこら中にポケモンがいる！「ポケモンワンダー」を一足さきに体験",
+   "kind": "event_report",
+   "speakers": {
+    "石原恒和": "石原恒和",
+    "本山敬一": "本山敬一",
+    "松丸亮吾": "松丸亮吾",
+    "中谷芙二子": "中谷芙二子"
+   },
+   "works": [
+    "Pokémon WONDER"
+   ],
+   "tags": [
+    "GAME Watch",
+    "Pokémon WONDER",
+    "よみうりランド",
+    "石原恒和",
+    "本山敬一",
+    "松丸亮吾",
+    "中谷芙二子"
+   ],
+   "container": "div.main-contents",
+   "strip": [
+    ".related-links",
+    ".contents-copyright"
+   ],
+   "max_images": 35
+  }
+ ]
+}

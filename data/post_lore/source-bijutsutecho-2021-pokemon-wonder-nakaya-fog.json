@@ -1,0 +1,119 @@
+{
+ "id": "source-bijutsutecho-2021-pokemon-wonder-nakaya-fog",
+ "stem": "2021-07-07-source-bijutsutecho-2021-pokemon-wonder-nakaya-fog",
+ "rev": 1,
+ "built": "2026-12-08",
+ "kind": "article",
+ "body": {
+  "kind": "markdown",
+  "n": 9
+ },
+ "facets": {
+  "pokemon": [],
+  "works": [
+   {
+    "name": "Pokémon WONDER",
+    "slug": null,
+    "seg": [
+     2,
+     4,
+     7
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "中谷芙二子",
+    "slug": "nakaya-fujiko",
+    "role": "mentioned",
+    "seg": [
+     2,
+     5,
+     8
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": [
+     2,
+     4
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     4
+    ],
+    "as": [
+     "昆虫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     4
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     5
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     5
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     5
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

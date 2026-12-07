@@ -46647,6 +46647,126 @@
   - anchor: 2
     seg: 1
     text: 每次任天堂推出新主机，公司内部都会讨论是否做《宝可梦快照》新作
+2021-07-01-interview-gamewatch-2021-pokemon-wonder-press:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 本山敬一
+      role: mentioned
+      slug: motoyama-keiichi
+    - name: 松丸亮吾
+      role: mentioned
+      slug: matsumaru-ryogo
+    - name: 中谷芙二子
+      role: mentioned
+      slug: nakaya-fujiko
+    places: []
+    pokemon:
+    - name: 绿毛虫
+      ndex: 10
+    - name: 铁甲蛹
+      ndex: 11
+    - name: 皮卡丘
+      ndex: 25
+    - name: 走路草
+      ndex: 43
+    - name: 橡实果
+      ndex: 273
+    - name: 结草儿
+      ndex: 412
+    - name: 木木枭
+      ndex: 722
+    works:
+    - name: Pokémon WONDER
+      slug: null
+  id: interview-gamewatch-2021-pokemon-wonder-press
+  observations: []
+2021-07-02-interview-4gamer-2021-pokemon-wonder-press:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 本山敬一
+      role: mentioned
+      slug: motoyama-keiichi
+    - name: 松丸亮吾
+      role: mentioned
+      slug: matsumaru-ryogo
+    places: []
+    pokemon:
+    - name: 绿毛虫
+      ndex: 10
+    - name: 铁甲蛹
+      ndex: 11
+    - name: 皮卡丘
+      ndex: 25
+    - name: 走路草
+      ndex: 43
+    - name: 橡实果
+      ndex: 273
+    - name: 木木枭
+      ndex: 722
+    works:
+    - name: Pokémon WONDER
+      slug: null
+  id: interview-4gamer-2021-pokemon-wonder-press
+  observations: []
+2021-07-02-interview-denfami-2021-pokemon-wonder-preview:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 本山敬一
+      role: mentioned
+      slug: motoyama-keiichi
+    - name: 松丸亮吾
+      role: mentioned
+      slug: matsumaru-ryogo
+    - name: 曾原俊雄
+      role: mentioned
+      slug: sohara-toshio
+    - name: 中谷芙二子
+      role: mentioned
+      slug: nakaya-fujiko
+    places: []
+    pokemon:
+    - name: 绿毛虫
+      ndex: 10
+    - name: 铁甲蛹
+      ndex: 11
+    - name: 皮卡丘
+      ndex: 25
+    - name: 橡实果
+      ndex: 273
+    - name: 结草儿
+      ndex: 412
+    - name: 木木枭
+      ndex: 722
+    works:
+    - name: Pokémon WONDER
+      slug: null
+  id: interview-denfami-2021-pokemon-wonder-preview
+  observations: []
+2021-07-07-source-bijutsutecho-2021-pokemon-wonder-nakaya-fog:
+  facets:
+    people:
+    - name: 中谷芙二子
+      role: mentioned
+      slug: nakaya-fujiko
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon WONDER
+      slug: null
+  id: source-bijutsutecho-2021-pokemon-wonder-nakaya-fog
+  observations: []
 2021-07-17-interview-famitsu-2021-pokemon-wonder:
   facets:
     people:
@@ -46740,6 +46860,34 @@
   - anchor: 19
     seg: 18
     text: 全体相关人员提出的点子超过100个，经反复测试与调整。
+2021-08-13-source-invisi-2021-pokemon-wonder-sound-credits:
+  facets:
+    people:
+    - name: 松尾谦二郎
+      role: mentioned
+      slug: matsuo-kenjiro
+    - name: 濵野峻行
+      role: mentioned
+      slug: hamano-takayuki
+    - name: 畠山洋一郎
+      role: mentioned
+      slug: hatakeyama-yoichiro
+    - name: 米田望
+      role: mentioned
+      slug: yoneda-nozomi
+    - name: 长嶋海里
+      role: mentioned
+      slug: nagashima-kairi
+    - name: 高木公知
+      role: mentioned
+      slug: takagi-masatomo
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon WONDER
+      slug: null
+  id: source-invisi-2021-pokemon-wonder-sound-credits
+  observations: []
 2021-10-25-interview-hobonichi-2021-kubo:
   facets:
     people:
