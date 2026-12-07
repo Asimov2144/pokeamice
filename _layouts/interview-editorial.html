@@ -352,6 +352,15 @@ kept on the turns even though the presentation around them is new.
             {% if digest %}<h3 class="ed-heading ed-heading--sub" id="section-{{ forloop.index }}">{{ heading_text }}</h3>{% else %}<h2 class="ed-heading" id="section-{{ forloop.index }}">{{ heading_text }}</h2>{% endif %}
           {% endif %}
 
+        {% elsif item_type == "video" %}
+          {%- comment -%} a YouTube video the original article embeds; the link is for readers whose network blocks the player {%- endcomment -%}
+          {% if item.youtube %}
+            <figure class="ed-figure ed-figure--video">
+              <iframe src="https://www.youtube-nocookie.com/embed/{{ item.youtube | escape }}" title="{{ item.caption | default: page.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0"></iframe>
+              <figcaption>{% if item.caption %}{{ item.caption }} · {% endif %}<a href="https://www.youtube.com/watch?v={{ item.youtube | escape }}" target="_blank" rel="noopener">在 YouTube 打开</a></figcaption>
+            </figure>
+          {% endif %}
+
         {% elsif item_type == "hr" %}
           <hr class="ed-break">
 
