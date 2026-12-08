@@ -10,6 +10,9 @@ layout: default
   {% include page__hero_video.html %}
 {% endif %}
 
+{% if page.source_record %}
+  {% include source-record-view.html %}
+{% else %}
 <div id="main" role="main">
   {% include sidebar.html %}
 
@@ -100,3 +103,4 @@ layout: default
     {% include page__related.html posts=site.posts %}
   {% endif %}
 </div>
+{% endif %}
