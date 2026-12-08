@@ -12,8 +12,9 @@ aliases:
 - Kenjirou Itou
 - いとう けんじろう
 - イトウ ケンジロウ
-avatar: ''
-avatar_source: ''
+- 伊藤宪二郎
+avatar: /assets/img/people/ito-kenijro.jpg
+avatar_source: Gamer 2026-02-05《宝可乐园 关东》开业典礼（Photo by 前川贵行）
 search: false
 sitemap: true
 ---

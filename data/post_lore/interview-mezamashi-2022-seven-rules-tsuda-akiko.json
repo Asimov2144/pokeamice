@@ -1,0 +1,219 @@
+{
+ "id": "interview-mezamashi-2022-seven-rules-tsuda-akiko",
+ "stem": "2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko",
+ "rev": 1,
+ "built": "2026-12-08",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 51
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "铁甲蛹",
+    "ndex": 11,
+    "seg": [
+     48
+    ],
+    "as": [
+     "铁甲蛹"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     26
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蔓藤怪",
+    "ndex": 114,
+    "seg": [
+     48
+    ],
+    "as": [
+     "蔓藤怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "百合根娃娃",
+    "ndex": 548,
+    "seg": [
+     48
+    ],
+    "as": [
+     "百合根娃娃"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "Pokémon WONDER",
+    "slug": null,
+    "seg": [
+     2,
+     8,
+     12,
+     16,
+     20,
+     31
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "津田明子",
+    "slug": "jin-tian-ming-zi",
+    "role": "mentioned",
+    "seg": [
+     5,
+     8
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     6
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     6
+    ],
+    "as": [
+     "手机应用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     6
+    ],
+    "as": [
+     "风靡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     6
+    ],
+    "as": [
+     "集换式卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     12,
+     45
+    ],
+    "as": [
+     "生态",
+     "大自然"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     20
+    ],
+    "as": [
+     "合作企划"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     22
+    ],
+    "as": [
+     "周边商品"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     32
+    ],
+    "as": [
+     "沿用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     34
+    ],
+    "as": [
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     48
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}
