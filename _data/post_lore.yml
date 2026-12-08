@@ -47888,6 +47888,27 @@
   - anchor: 13
     seg: 11
     text: 山口引用面试员工的话：公司只做宝可梦，否则失去存在意义。
+2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko:
+  facets:
+    people:
+    - name: 津田明子
+      role: mentioned
+      slug: jin-tian-ming-zi
+    places: []
+    pokemon:
+    - name: 铁甲蛹
+      ndex: 11
+    - name: 皮卡丘
+      ndex: 25
+    - name: 蔓藤怪
+      ndex: 114
+    - name: 百合根娃娃
+      ndex: 548
+    works:
+    - name: Pokémon WONDER
+      slug: null
+  id: interview-mezamashi-2022-seven-rules-tsuda-akiko
+  observations: []
 2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music:
   facets:
     people:
@@ -51081,6 +51102,31 @@
     title: 宝可梦与童子军的自然体验
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/
     why: 同属My First Pokémon项目系列特展与活动
+2026-02-05-interview-gamer-2026-pokepark-kanto-opening:
+  facets:
+    people:
+    - kind: staff
+      name: 伊藤憲二郎
+      role: speaker
+      slug: ito-kenijro
+    - name: 沟口烈
+      role: speaker
+      slug: mizoguchi-retsu
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 前川贵行
+      role: mentioned
+      slug: maekawa-takayuki
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可乐园 关东
+      slug: null
+  id: interview-gamer-2026-pokepark-kanto-opening
+  observations: []
 2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab:
   facets:
     people: []
@@ -51427,6 +51473,31 @@
     text: 作者说偶然搜到的网站基本涵盖所有新出的扭蛋
   - seg: 0
     text: 该网站连PCO的30周年挂件也收录了
+2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa:
+  facets:
+    people:
+    - name: ミーナ
+      role: speaker
+    - name: 前川贵行
+      role: speaker
+      slug: maekawa-takayuki
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 大岩蛇
+      ndex: 95
+    - name: 树才怪
+      ndex: 185
+    - name: 大钢蛇
+      ndex: 208
+    - name: 大牙狸
+      ndex: 399
+    works:
+    - name: 宝可乐园 关东
+      slug: null
+  id: interview-pokemonjp-2026-pokepark-kanto-maekawa
+  observations: []
 2026-07-22-interview-cedec-2026-battle-system-deck:
   facets:
     people:
@@ -52284,6 +52355,21 @@
   - anchor: 7
     seg: 6
     text: 《圆形竞技场》世界被描述为犯罪横行、阴暗破败
+2026-10-06-source-kukan-design-2026-pokepark-kanto-credits:
+  facets:
+    people: []
+    places:
+    - name: ポケパーク
+      what: 期间限定的主题乐园
+      world: real
+    pokemon: []
+    works:
+    - name: 宝可乐园 关东
+      slug: null
+    - name: Pokémon WONDER
+      slug: null
+  id: source-kukan-design-2026-pokepark-kanto-credits
+  observations: []
 2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design:
   facets:
     people:
