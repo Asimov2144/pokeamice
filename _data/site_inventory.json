@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1346,
+   "value": 1350,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 537,
+   "value": 541,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 592,
+   "value": 596,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1346,
+   "value": 1350,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -232,7 +232,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_ja": {
-   "value": 511,
+   "value": 515,
    "label": "原文日语",
    "label_en": "Japanese sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1343,
+   "value": 1347,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1343,
+   "value": 1347,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2288,
+   "value": 2292,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -1662,6 +1662,7 @@
   "_posts/2026-02-15-interview-creatures-recruit-digital-newgrad-crosstalk.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-02-15-interview-creatures-recruit-management-crosstalk.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-02-15-interview-creatures-recruit-pokepoke-product-planner.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-02-16-corporate-topic-49-line-stickers-unique-cuteness.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-02-16-interview-famitsu-2026-pokopia.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-02-26-interview-1242-2026-pokepark-kanto-forest-staff.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
@@ -1688,6 +1689,7 @@
   "_posts/2026-07-28-interview-4gamer-2026-cedec-battle.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-08-08-jleague-pokemon-prototypes-j1.md": {"kind": "long", "type_label": "文章", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2026},
   "_posts/2026-08-20-interview-famitsu-2026-champions-hoshino-2.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-08-29-continue-vol23-tuya-scan-archive.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026, "scan_type": "unspecified"},
   "_posts/2026-08-29-continue-vol31-scan-archive.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026, "scan_type": "unspecified"},
   "_posts/2026-08-29-continue-vol32-scan-archive.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2007, "scan_type": "magazine_interview"},
@@ -1698,6 +1700,8 @@
   "_posts/2026-10-09-interview-famitsu-2026-project-voltage-live-retrospective.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026}
  }
 }

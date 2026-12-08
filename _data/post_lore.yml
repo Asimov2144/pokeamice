@@ -51208,6 +51208,18 @@
   - anchor: 6
     seg: 5
     text: 2021年入职，现为副经理并承担团队管理
+2026-02-16-corporate-topic-49-line-stickers-unique-cuteness:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 布拨
+      ndex: 921
+    works:
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+  id: corporate-topic-49-line-stickers-unique-cuteness
+  observations: []
 2026-02-16-interview-famitsu-2026-pokopia:
   facets:
     people:
@@ -51882,6 +51894,22 @@
   - anchor: 16
     seg: 15
     text: 手机版发布8天后，含Switch版总下载量突破1000万
+2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon Champions
+      slug: champions
+    - name: Pokémon HOME
+      slug: null
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: corporate-topic-53-pokemon-champions-accessible-battles
+  observations: []
 2026-08-29-continue-vol31-scan-archive:
   facets:
     people:
@@ -52470,6 +52498,42 @@
   - anchor: 150
     seg: 149
     text: 大森滋称把魔法少女称为“晴女”时，企划成形，一切统合起来
+2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 小火龙
+      ndex: 4
+    - name: 鲤鱼王
+      ndex: 129
+    - name: 百变怪
+      ndex: 132
+    works:
+    - name: Pokémon Pokopia
+      slug: pokopia
+  id: corporate-topic-55-pokemon-pokopia-relaxed-daily-life
+  observations: []
+2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 爱心鱼
+      ndex: 370
+    - name: 宝贝龙
+      ndex: 371
+    - name: 暴飞龙
+      ndex: 373
+    - name: 仙子伊布
+      ndex: 700
+    works: []
+  id: corporate-topic-56-noto-satoyama-pokemon-with-you-airport
+  observations: []
 2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design:
   facets:
     people:
