@@ -15243,7 +15243,7 @@ quotes:
   reported: false
   kind: quote
   hook: 田尻智：初代设计了200多只，砍到150只
-  zh: 我们在初代游戏中设计了200多只宝可梦，然后削减到150只。我们的做法是，先不管内存够不够，想做什么就做什么，之后再砍掉塞不进去的宝可梦。
+  zh: 我们在初代游戏中设计了200多只宝可梦，后来精简到了150只。我们的做法是先不管内存容量够不够，想做什么就做什么，之后再把塞不进去的宝可梦删减掉。
   ja: We designed more than 200 Pokémon for the first games, then whittled them down to 150. The way we’ve approached things is to develop whatever we want without paying any heed to how much memory is available, cutting down on Pokémon we can’t fit in later on.
   lang: en
   year: 2013
@@ -15258,7 +15258,8 @@ quotes:
   - 宫本茂
   - 杉森建
   - 田尻智
-  - 森本茂树
+  - 西田敦子
+  - 西野弘二
   works:
   - 宝可梦 红·绿
   links:
@@ -15272,7 +15273,7 @@ quotes:
   reported: false
   kind: quote
   hook: 田尻智：分版本是宫本茂的建议，第一次
-  zh: 一开始，最初的宝可梦并没有红和蓝这样的不同版本。我接受了宫本茂的建议，将其分成两个版本，这对我们来说是第一次。
+  zh: 一开始，初代《宝可梦》并没有《红》和《蓝》这样的不同版本。我采纳了宫本茂的建议，将其分成两个版本，这对我们来说也是头一回。
   ja: In the beginning, the original Pokémon didn’t have different variations such as Red and Blue. I took the advice of Miyamoto and split it into two, something that was a first for us.
   lang: en
   year: 2013
@@ -15287,7 +15288,8 @@ quotes:
   - 宫本茂
   - 杉森建
   - 田尻智
-  - 森本茂树
+  - 西田敦子
+  - 西野弘二
   works:
   - 宝可梦 红·绿
   links:
@@ -15300,8 +15302,8 @@ quotes:
   speaker: 杉森建
   reported: false
   kind: quote
-  hook: 杉森建：最早的宝可梦是独角犀牛、皮皮和拉普拉斯
-  zh: 最早的宝可梦是独角犀牛、皮皮和拉普拉斯。起初，我们计划让宝可梦与人类共同生活，让他们的生活更轻松。所以，在开发的早期阶段，我们想出的许多角色都有明确的分工，比如搬运东西或载着人横渡大海。
+  hook: 杉森建：最早创作的宝可梦是钻角犀兽、皮皮和拉普拉斯
+  zh: 最早创作的宝可梦是钻角犀兽、皮皮和拉普拉斯。起初，我们计划让宝可梦与人类共同生活，让人类生活更便利。因此在开发早期，我们构想的许多角色都有明确分工，比如搬运物品，或是背着人横渡大海。
   ja: The first Pokémon were Rhydon, Clefairy, and Lapras. At first, we’d planned to have Pokémon living alongside humans, making their lives easier. So, during the early stages of development, many of the characters we came up with had clear roles, like carrying things around or sailing across the sea with people on their backs.
   lang: en
   year: 2013
@@ -15316,7 +15318,8 @@ quotes:
   - 宫本茂
   - 杉森建
   - 田尻智
-  - 森本茂树
+  - 西田敦子
+  - 西野弘二
   works:
   - 宝可梦 红·绿
   links: []
@@ -15327,7 +15330,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：制作新属性是14年来的第一次
-  zh: 制作新属性是14年来的第一次。此前我们一直努力保持平衡，但在现状下龙变得非常强。想设法解决这个问题就是最初的起因。不过，就算这么说，我想谁也不会期待把龙削弱。
+  zh: 这是我们时隔14年再次新增属性。此前我们一直努力维系平衡，但目前龙属性变得非常强势，最初就是想设法解决这个问题。不过，我想谁也不希望我们直接削弱龙属性。
   ja: 新しいタイプを作るのは14年ぶりになります。これまでずっとバランスを取ってきたのですが，現状ではドラゴンが非常に強くなっています。これをどうにかしたいというのが始まりでした。だからといってドラゴンを弱くするというのは，誰も期待していないと思います。
   lang: ja
   year: 2013
@@ -15335,7 +15338,7 @@ quotes:
   publication: 4Gamer.net
   title: 4Gamer.net 2013：宝可梦X·Y开发者讨论会 石原恒和与增田顺一谈新作
   score: 5
-  why: 增田顺一说明「妖精」属性诞生的起因是龙过强，并提到这是14年来首次制作新属性。
+  why: 增田顺一说明“妖精”属性诞生的起因是龙属性过强，并提到这是14年来首次新增属性。
   more: 同一场讨论会里，增田还谈到以法国为原型、8方向移动与轮滑鞋。
   people:
   - 增田顺一
@@ -15349,7 +15352,7 @@ quotes:
   speaker: 大村祐介
   reported: false
   kind: quote
-  hook: 大村祐介：风露最初的要求是「要有大姐头的感觉」
+  hook: 大村祐介：风露最初的要求是“要有大姐头的感觉”
   zh: 例如，吹寄市道馆馆主风露，最初的要求是“要有大姐头的感觉”。
   ja: 例えば、フキヨセシティのジムリーダー・フウロは、最初「姉御肌っぽい感じで」というオーダーだったんです。
   lang: ja
@@ -15362,6 +15365,15 @@ quotes:
   more: 同一段还提到七宝市道馆馆主芦荟，可对照看两位馆主形象如何区分。
   people:
   - 增田顺一
+  - 海野隆雄
+  - 森本茂树
+  - 中津井优
+  - 藤原基史
+  - 吉田宏信
+  - 一之濑刚
+  - 杉森建
+  - 大村祐介
+  - 松岛贤二
   works: []
   note: フウロ（风露）是吹寄市道馆馆主，擅长飞行属性。
   links:
@@ -15374,7 +15386,7 @@ quotes:
   reported: false
   kind: quote
   hook: 田谷：GAME FREAK有“齿轮”制度，3人觉得有趣就能做试作版
-  zh: 好的。首先作为前提，还是先说明一下GAME FREAK独有的制度比较好。GAME FREAK有一个叫“齿轮”的制度，就是某个人提出游戏企划，只要有3名觉得“好像很有趣”的员工聚集起来，就可以开始制作试作版，是这样一个系统。这个制度大约从3年前开始，我报名参加它就是契机。
+  zh: 好的。作为前提，还是先介绍一下GAME FREAK独有的制度比较好。公司里有一项叫“齿轮”（GEAR）的制度：只要有人提出游戏企划，凑齐3名觉得“这好像挺有趣”的员工，就可以着手制作试作版。这项制度大约从3年前开始实行，我报名参加正是整个项目的契机。
   ja: はい。まず前提としてゲームフリーク独自の制度からお話したほうがいいですね。ゲームフリークには、“ギア”という制度がありまして、誰かがゲームの企画を立ち上げて「おもしろそうだ」というスタッフが3人集まれば、試作を始めてもよいというシステムがあるんですよ。これは3年くらい前から始まった制度なんですが、それに応募したのがきっかけですね。
   lang: ja
   year: 2013
@@ -15382,7 +15394,7 @@ quotes:
   publication: Fami通.com
   title: Fami通.com 2013：GAME FREAK谈《纸牌马》为何是赛马加纸牌
   score: 5
-  why: 首次具体说明GAME FREAK的“齿轮”制度：员工提出企划，凑齐3人即可开始制作试作版，是理解《纸牌马》诞生路径的前提。
+  why: 首次具体说明GAME FREAK的“齿轮”（GEAR）制度：员工提出企划，凑齐3人即可开始制作试作版，是理解《纸牌赛马》诞生路径的前提。
   more: 同篇第24句提到“齿轮”有3个月试作期和6个月审查的分阶段流程。
   people:
   - 一之濑刚
@@ -15398,7 +15410,7 @@ quotes:
   reported: false
   kind: quote
   hook: 一之濑：最初想用双六方式，因别的马行动耗时被否决
-  zh: 最初的两个月，大家聚在会议室之类的地方，总之一直在想企划。之后大约用一个月做出了原型。最初的点子是，用纸牌游戏《纸牌》中拿到的牌数来让马前进……这种双六方式。但双六的话，别的马行动要花时间吧，所以被否决了。而用触控笔可以画线，能用和双六一样的机制来做，于是就变成了现在的形式。
+  zh: 头两个月里，大家整天聚在会议室里闷头想企划，之后大概用一个月做出了原型。最初的点子有点像双六——在单人纸牌里收了多少张牌，马就前进多少格。但做成双六的话，轮到其他马移动时会很耗时，所以这个方案被否决了。后来想到用触控笔可以画线，同样能做出类似双六的机制，于是就演变成了现在这种形式。
   ja: 最初の2ヵ月間は、みんなで会議室とかに集まって、とにかく企画を考えていましたね。そこから1ヵ月くらいでプロトタイプを作ったという。最初のアイデアは、『ソリティア』で取ったカードの分だけ馬が進める……という、すごろく方式でしたね。でも、すごろくだとほかの馬が動いたりするのに時間がかかるだろうということでNGになりました。で、タッチペンだと線を引けるし、すごろくと同じようなギミックで行けるということで、いまのようなスタイルになったんです。
   lang: ja
   year: 2013
@@ -15406,7 +15418,7 @@ quotes:
   publication: Fami通.com
   title: Fami通.com 2013：GAME FREAK谈《纸牌马》为何是赛马加纸牌
   score: 4
-  why: 交代《纸牌马》原型从双六式改为触控画线操作的具体经过，是玩法成形的关键转折。
+  why: 交代《纸牌赛马》原型从双六式改为触控画线操作的具体经过，是玩法成形的关键转折。
   more: 第27、28句提到还曾考虑用骑手台词选项决定比赛进程，最终落定为直观操作。
   people:
   - 一之濑刚
@@ -15421,8 +15433,8 @@ quotes:
   speaker: 一之濑刚
   reported: false
   kind: quote
-  hook: 一之濑：《纸牌马》收录1000匹以上马，全部检查参数花了约两个月
-  zh: 在我心中已经看到了完成形态，所以剩下的就只有“想办法做成形，总之要让它有趣！”这个念头。不过，我反省自己当初的预估相当天真。比如，《纸牌马》收录了1000匹以上的马，而我在一定程度上没能预见调整这些参数需要多少时间。因为需要全部检查马的强度和属性是否确实反映在游戏中，所以全部检查完最终花了大约两个月。
+  hook: 一之濑：《纸牌赛马》收录1000匹以上马，全部检查参数花了近两个月
+  zh: 我心里早就看清了成品的模样，剩下的就只有一个念头：“想方设法做出来，总之要让它好玩！”不过我也反省自己当初的预估太乐观了。比如《纸牌赛马》收录了1000匹以上的马，我压根没算准调完这些参数要花多少时间。因为必须逐一检查每匹马的实力和属性有没有正确反映在游戏里，结果全看一遍花了将近两个月。
   ja: 僕の中では完成形は見えていたので、あとは、「何とか形にして、とにかくおもしろくする！」という思いだけでしたね。ただ、想定がかなり甘かったという反省はあります。たとえば、『ソリティ馬』には1000頭以上の馬を収録しているのですが、そのパラメータ調整にどれくらい時間がかかるかということを見通せていなかった部分もありました。馬の強さや属性がしっかりゲームに反映されているかを全部チェックする必要があったので、全部見るのにけっきょく2ヵ月くらいかかりましたね。
   lang: ja
   year: 2013
@@ -15446,7 +15458,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：X·Y开发约三年，团队规模扩大
-  zh: 开发周期和平时一样。我们在《黑／白》之后紧接着就开始做《宝可梦 X·Y》。所以大约花了三年。不过，团队规模扩大了。我们不得不招人。因为各个层面确实都需要额外的工作。比如宣传沟通方面。
+  zh: 开发周期和平常一样。我们在《黑·白》完成后就紧接着启动了《宝可梦 X·Y》的开发，算下来大约花了三年。不过团队规模扩大了，我们不得不招募新成员，因为各个层面确实都增加了大量工作，比如沟通协作方面。
   ja: La période de développement a été la même que d'habitude. Nous avons commencé à travailler sur Pokémon X et Y juste après Blanc et Noir. Cela fait donc environ trois ans. En revanche, l'équipe a été agrandie. Nous avons dû engager des personnes. Cela demandait en effet un travail supplémentaire à tous les niveaux. Par exemple, en termes de communication.
   lang: fr
   year: 2013
@@ -15469,7 +15481,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：想到美就想到法国，曾在法国度假一个月
-  zh: 随着向3D的过渡，我们心中有一个美的主题。而当我们想到美时，就会想到法国。我个人认为，法国是一个非常注重事物美学方面的国家。时尚、语言、美食……我本人曾在法国度过一个月的假期。我发现有许多地方值得停下来拍照。
+  zh: 在转向3D的同时，我们心中确立了“美”这一主题。一想到美，自然就会联想到法国。我个人觉得，法国是一个非常讲究事物美感的国度，无论是时尚、语言还是美食皆是如此……我自己就曾在法国休过一个月的假，发现那里有许多让人忍不住驻足拍照的地方。
   ja: Avec le passage à la 3D, nous avions en tête le thème de la beauté. Et lorsqu'on pense à la beauté, on pense à la France. Personnellement, je pense que la France est un pays qui se préoccupe beaucoup de l'aspect esthétique des choses. La mode, la langue, la nourriture... J'ai personnellement passé un mois en France pour mes vacances. J'ai trouvé qu'il y avait de nombreux endroits qui méritaient de
   lang: fr
   year: 2013
@@ -15492,7 +15504,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：日本宝可梦虚拟银行每年500日元
-  zh: 这还没有正式公布。无论如何，在日本，价格将是每年500日元。我还要补充一点，我们意识到玩家非常重视他们的宝可梦。他们花时间让它们进化。有了这项服务，没有人再需要担心何时会失去对自己宝可梦的访问权。
+  zh: 目前尚未正式公布。不过在日本，年费是500日元（编者注：欧洲最终为每年5欧元）。我想补充一点，我们深知玩家非常珍视自己的宝可梦，也花了很多时间将它们培养进化。有了这项服务，大家就再也不用担心某天会失去这些宝可梦了。
   ja: 'Cela n''a pas encore été annoncé officiellement. En tout cas, au Japon, le prix sera de 500 yens par an (ndlr : en Europe, ce sera finalement 5 euros par an). Je rajoute que nous sommes conscients du fait que les joueurs attachent beaucoup d''importance à leurs Pokémon. Ils mettent du temps à les faire évoluer. Avec ce service, plus personne n''aura à s''inquiéter du moment où il perdra l''accès à ses '
   lang: fr
   year: 2013
@@ -15518,7 +15530,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：全球同步发售我们梦想了大约七年
-  zh: 我认为对于像宝可梦X和Y这样非常注重沟通的游戏来说，能够全球同步发售是理想的选择。我们梦想达到这一步已经大约七年了，为了达到这一步，我们不得不在许多方面改变我们的生产体系。例如，现在本地化直接从日语进行到其他语言，而我们负责叙事方面的部门与国际办公室保持持续联系。回到你的问题，是的，我有很多期待，这是一个庞大项目的圆满成果。
+  zh: 我认为对于像《宝可梦 X·Y》这样高度重视交流互动的游戏而言，能实现全球同步发售是最理想不过的。我们梦想走到这一步已经约有七年了，为此不得不在许多方面调整开发与生产体系。例如，现在的本地化直接从日语翻译成其他各国语言，我们负责剧本叙事的团队也时刻与海外各分部保持密切联络。回到你的问题——是的，我抱有很高的期待，这是一个庞大项目的圆满结晶。
   ja: Penso che poter fare la il lancio mondiale sia l'ideale per un gioco come Pokémon X e Y che punta molto sulla comunicazione. Sono circa sette anni che sogniamo di arrivare a questo punto, e per arrivarci abbiamo dovuto cambiare il nostro sistema produttivo sotto molti aspetti. Per esempio ora la localizzazione avviene direttamente dal giapponese alle altre lingue, ed il nostro reparto che si occup
   lang: it
   year: 2013
@@ -15527,7 +15539,7 @@ quotes:
   title: 意大利 Multiplayer.it 2013：采访增田顺一谈《宝可梦 X·Y》
   score: 5
   why: 首次披露《X·Y》全球同步发售背后约七年的准备，以及本地化流程从日语直接到其他语言的改变。
-  more: 同一访谈中增田提到《黑／白 2》是直接续作，以及《X／Y》的全球同步发售目标。
+  more: 同一访谈中增田提到《黑2·白2》是直接续作，以及《X·Y》的全球同步发售目标。
   people:
   - 增田顺一
   works:
@@ -15540,7 +15552,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：约两百人花三年把宝可梦带入三维
-  zh: 这是一个庞大的项目，确实如此。大约有两百人花了三年时间才达到这个成果，而且不只是我们内部团队，还有我们的合作伙伴。我可以举Creatures的例子，这家公司在宝可梦的多边形模型制作和动画方面与我们并肩合作，这两点是本作的关键要素，显然并不容易实现。
+  zh: 这确实是一个庞大的项目。为了实现这一成果，大约有两百人投入了三年时间，其中不仅包括我们的内部团队，也包括外部合作伙伴。比如Creatures，这家公司在宝可梦的多边形3D模型与动画制作上与我们并肩协作——这两项都是本作的核心所在，实现起来绝非易事。
   ja: E' un progetto imponente, è vero. Circa duecento persone hanno lavorato per tre anni per raggiungere il risultato, e non solo il nostro team interno, ma anche i nostri partner. Posso fare l'esempio di Creatures, l'azienda che ci ha affiancati nella creazione dei modelli poligonali dei Pokémon e nelle loro animazioni, due degli aspetti chiave del titolo che certo non sono stati facili da realizzare
   lang: it
   year: 2013
@@ -15549,7 +15561,7 @@ quotes:
   title: 意大利 Multiplayer.it 2013：采访增田顺一谈《宝可梦 X·Y》
   score: 5
   why: 给出《X·Y》开发规模的具体数字，并点出Creatures参与多边形模型与动画制作。
-  more: 访谈中增田还谈到超级进化、宝可梦银行等《X／Y》的新要素。
+  more: 访谈中增田还谈到超级进化、宝可梦虚拟银行等《X·Y》的新要素。
   people:
   - 增田顺一
   works:
@@ -15565,7 +15577,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：只加入皮卡丘在动画中的叫声
-  zh: 对于宝可梦X和Y，我们决定只加入皮卡丘在动画中的那个叫声，原因很简单：这部系列在七十五个不同的国家播出，而皮卡丘的叫声始终完全一样，因此我们认为玩家很容易辨认。至于其他的，确实有些用户希望加入，但另一些人则对早期剧集里的经典叫声有感情，所以很难平衡各种要求。
+  zh: 在《宝可梦 X·Y》中，我们决定只采用皮卡丘的动画配音，原因很简单：动画在全球七十五个国家和地区播出，皮卡丘的叫声在各地都一模一样，因此我们相信玩家一眼就能认出。至于其他宝可梦，固然有玩家希望换上动画配音，但也有不少人对早期游戏作品中的经典电子叫声很有感情，所以很难兼顾各方诉求。
   ja: 'Per Pokémon X e Y abbiamo deciso di inserire soltanto la voce di Pikachu così com''è nei cartoni animati per un motivo semplice: la serie è in onda in settantacinque diversi paesi, e Pikachu ha sempre la stessa identica voce, dunque crediamo che sia molto riconoscibile dai giocatori. Per quanto riguarda le altre, è vero che alcuni utenti le vorrebbero, ma altri sono invece affezionati a quelle stor'
   lang: it
   year: 2013
@@ -15587,7 +15599,7 @@ quotes:
   reported: false
   kind: question
   hook: 为什么《X·Y》的标题在传说宝可梦设计前就定了？
-  zh: 其实我们连传说宝可梦的设计都还没有的时候，就已经想好了标题。“X”和“Y”这两个标题来自X轴和Y轴，我们用它们来代表不同的思维方式、不同的观点，同时也代表这些轴相交的地方。我们想传达的信息和心中的主题，就是找到我们共有的共同点。
+  zh: 其实在传说的宝可梦还没有设计出来之前，我们就已经定好了标题。“X”和“Y”源自X轴与Y轴，我们借此象征不同的思维方式和观点，同时也象征两轴的交汇之处。我们想传达的讯息与核心主题，正是寻找彼此共有的共通点。
   ja: We actually came up with the titles before we even had the legendary Pokémon designs. The ‘X’ and ‘Y’ titles come from the X and Y axis and we used these as ways to represent different ways of thought, different opinions, but also where these axis overlap. The message that we wanted to send and the theme we had in mind was finding that common ground that we all share.
   lang: en
   year: 2013
@@ -15613,7 +15625,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：制作人员名单里大约出现了500个名字
-  zh: 是的，确实如此，这次我们有更大的一群人参与游戏制作。在实际的游戏开发中，我们有大约200人参与《X／Y》，而由于本作的全球同步发售，我们有更多的本地化人员和其他人员来实现这一点。我想制作人员名单中大约出现了500个名字。而且除了这些人之外，还有一些人以某种方式参与了游戏的开发！
+  zh: 是的，毫无疑问，这次参与游戏制作的人员规模大得多。负责《X·Y》实际开发的大约有200人，而为了实现全球同步发售，我们还投入了更多的本地化团队及其他协作人员。我想制作人员名单上大概会出现500个名字，而且除此之外，还有不少人以各种形式参与了本作的开发！
   ja: Yes, definitely, we have a much larger group of people working on the games this time around. On the actual development of the game we have around 200 people working on X and Y, and then with the global simultaneous release of the titles we have more localisation staff and other people to make that possible. I think in the credits there is around 500 names that appear. And even outside of those pe
   lang: en
   year: 2013
@@ -15636,7 +15648,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：想加入翻译宝可梦叫声的机器
-  zh: 嗯……现在我得想一个，你知道，不会被竞争对手拿去用的点子！[笑]不过有一个我想加入、但最终没能实现的东西，是翻译宝可梦叫声的机器，用来弄清它们在说什么。你有了这台机器，当宝可梦叫出声时，屏幕上就会出现文字，告诉你那只宝可梦到底在说什么。
+  zh: 嗯……那我得挑一个不会被竞争对手拿去用的点子来说！（笑）有一个我原本很想加入、却没能实现的创意，是能翻译宝可梦叫声的机器，好弄明白它们究竟在说什么。有了这台机器，每当宝可梦发出叫声时，屏幕上就会浮现出文字，告诉你它具体在表达什么意思。
   ja: Well… Now I have to think of something that, you know, won’t be used by competitors! [laughs] But one thing that I wanted to put in that didn’t quite make it was a translating machine for Pokémon cries, to find out what they’re saying. So you have this machine, and when a Pokémon cries out something, text would appear telling you exactly what that Pokémon is saying.
   lang: en
   year: 2013
@@ -15730,7 +15742,7 @@ quotes:
   reported: false
   kind: question
   hook: 天界之笛为何最终没有分发？
-  zh: 在最初开发这些游戏时，我们曾考虑将其纳入。我觉得那会很有趣。但游戏完成后并发布后，我后来改变了主意，认为它不会——我觉得它会让人们感到困惑，而且有点难以理解其运作方式。所以最终我决定不将其分发。
+  zh: 最初开发那几作时，我们确实考虑过加入它，我觉得那样会挺有趣。但等到游戏制作完成并发售后，我后来改变了主意——我觉得它可能会让玩家感到困惑，运作方式也有点难以理解，所以最终决定不予配信。
   ja: When we were first developing the games we thought about including it. I thought it would be fun. But once the game was complete and released, I changed my mind down the road and didn’t think it would be – I thought it would be confusing for people and kind of hard to understand how it worked. So I eventually made the decision not to distribute it.
   lang: en
   year: 2013
@@ -15738,10 +15750,11 @@ quotes:
   publication: Nintendo World Report
   title: Nintendo World Report 独家专访增田顺一与吉田宏信：从3D全面进化到超级超级特训
   score: 5
-  why: 增田顺一首次说明《宝可梦 钻石／珍珠／白金》中天界之笛的开发内情：曾考虑纳入，游戏发售后改变主意，认为会让玩家困惑、难以理解其运作方式，最终决定不分发。
-  more: 同一访谈中增田还谈到《宝可梦 X／Y》中他负责创作野生宝可梦、训练家、道馆馆主和四天王战斗音乐。
+  why: 增田顺一说明《宝可梦 钻石·珍珠·白金》中天界之笛的开发内情：曾考虑纳入，游戏发售后改变主意，认为会让玩家困惑、难以理解其运作方式，最终决定不予配信。
+  more: 同一访谈中增田还谈到《宝可梦 X·Y》中他负责创作野生宝可梦、训练家、道馆馆主和四天王战斗音乐。
   people:
   - 增田顺一
+  - 吉田宏信
   works:
   - 宝可梦 X·Y
   links:
@@ -15779,7 +15792,7 @@ quotes:
   reported: false
   kind: quote
   hook: 渡边：为开发《宝可梦 X·Y》，公司增员到80人以上
-  zh: 现在员工虽然超过八十人，但这是为了开发《宝可梦 X／Y》才扩充到的规模。之前最多只有五六十人，再早些时候还要少。《宝可梦》对我们自己也很重要，制作时会投入大量精力，所以很长一段时间里，想再做别的作品都不容易。
+  zh: 现在员工虽然超过八十人，但这是为了开发《宝可梦 X·Y》才扩充到的规模。之前最多只有五六十人，再早些时候还要少。《宝可梦》对我们自己也很重要，制作时会投入大量精力，所以很长一段时间里，想再做别的作品都不容易。
   ja: 今でこそ，社員は80人を超えていますけど，これって今回の「ポケットモンスター X・Y」の開発のために増やした結果ですからね。それ以前はせいぜい50〜60人くらいの規模でしたし，さらに前はもっと小さい規模でした。それにポケモンって，僕らにとっても大事な作品だから，作るのにはもの凄くエネルギーを使うんです。だから，ポケモン以外のものを作るっていうのが，なかなか難しい状態が続いて。
   lang: ja
   year: 2013
@@ -15788,7 +15801,7 @@ quotes:
   title: 4Gamer.net 2013：Game Freak杉森建与渡边哲也谈原点回归与自主发行
   score: 5
   why: 给出GAME FREAK当时的规模数字：此前最多50到60人，再往前更小，增员是为开发《宝可梦 X·Y》。
-  more: 文末还回忆了《红／绿》开发时期，两名员工轮流使用同一台电脑的工作方式。
+  more: 文末还回忆了《红·绿》开发时期，两名员工轮流使用同一台电脑的工作方式。
   people:
   - 杉森建
   - 渡边哲也
@@ -15840,7 +15853,6 @@ quotes:
   people:
   - 吉田宏信
   - 增田顺一
-  - 杉森建
   works:
   - 宝可梦 X·Y
   links: []
@@ -15851,7 +15863,7 @@ quotes:
   reported: false
   kind: quote
   hook: 吉田：被否决的创意是入选设计的5到10倍
-  zh: “每次都是非常艰难的工作。被否决的创意数量大概是最终入选设计的5到10倍，所以这是一个非常艰难的过程。”吉田说道。
+  zh: “每次都是一项非常艰难的工作。被否决的创意数量大概是最终入选方案的5到10倍，所以这是一个非常艰难的过程。”吉田说道。
   ja: '"It''s very difficult work every time. There are probably five to 10 times the number of ideas that are rejected as the ones that make it into the final design, so it''s a very difficult process," Yoshida says.'
   lang: ja
   year: 2013
@@ -15864,7 +15876,6 @@ quotes:
   people:
   - 吉田宏信
   - 增田顺一
-  - 杉森建
   works:
   - 宝可梦 X·Y
   links: []
@@ -15875,7 +15886,7 @@ quotes:
   reported: false
   kind: quote
   hook: 吉田：落选设计也会收到反馈，说明为何没选中
-  zh: “他们还会对所有设计给出反馈，即使是落选的设计，也会说明落选的原因或为什么没有选中某个设计。这样我们就能为未来改进，把这些经验用于下一系列的作品。”吉田说道。
+  zh: “他们还会对每一份设计留下反馈，哪怕是落选的方案，也会说明为何被否决、为何没有选中。这样我们就能在今后不断改进，把这些经验运用到下一代作品中。”吉田说道。
   ja: '"And they also will leave feedback on all of the designs, even the ones that are rejected, to say why they got rejected or why they didn''t choose a certain one. What that lets us do is improve for the future, so we can use that knowledge for the next series of titles," Yoshida says.'
   lang: ja
   year: 2013
@@ -15888,7 +15899,6 @@ quotes:
   people:
   - 吉田宏信
   - 增田顺一
-  - 杉森建
   works:
   - 宝可梦 X·Y
   links:
@@ -15901,7 +15911,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：七种语言整合到一款软件中
-  zh: 但是，在开发过程中，我开始觉得“原来是可以做到的”。而且，不是针对每个国家、按照各自的语言制作不同的游戏，而是将日语、英语、法语等七种语言整合到一款软件中，让玩家从中选择自己喜欢的语言来游玩——当这样的《宝可梦》完成时，我真想“好好夸夸自己”……不，其实并不是我做的（笑）。
+  zh: 不过，开发到中途时，我开始觉得“原来真的能做到”。而且这次不是按各个国家的语言分别制作不同的版本，而是采用“七合一”——也就是将日语、英语、法语等七种语言整合到同一款软件中，让玩家自由选择喜欢的语言来游玩。当这样的《宝可梦》完成时，我真想“好好夸夸自己”……不，其实并不是我做的（笑）。
   ja: でも、開発の途中から「できるんだ」と思うようになりました。しかも、それぞれの国で、それぞれの国の言語に合わせて別々のゲームをつくるのではなく、セブンインワン・・・つまり日本語や英語、フランス語などの７つの言語を１本のソフトのなかに入れて、そのなかからお客さんが好きな言語を選んで遊べるという今回の『ポケットモンスター』ができたときは、「自分を褒めてあげたいな」って・・・いや、僕がやったわけじゃないんですけど（笑）。
   lang: ja
   year: 2013
@@ -15928,7 +15938,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：这次从日语直接翻译成各语言
-  zh: 果然还是剧本。以往的做法是先以日语撰写，然后翻译成英语，再以此为基准译成法语、德语等各语言。但这次我们改为从日语直接翻译成各语言。
+  zh: 果然还是剧本。以往的做法是先用日语写好，先翻译成英语，再以英语为基准译成法语、德语等其他语言。但这次我们改为从日语直接翻译成各种语言。
   ja: やっぱりシナリオです。これまでは、まず日本語で書いて、それを英語に翻訳してからフランス語やドイツ語などの各言語に訳すようなかたちだったんです。でも今回は、日本語から直接それぞれの言語に翻訳するようにしました。
   lang: ja
   year: 2013
@@ -15937,7 +15947,7 @@ quotes:
   title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
   score: 4
   why: 说明剧本翻译流程的改变：以往先日译英再以英语为基准转译，这次改为从日语直接译成各语言。
-  more: 同篇第21句增田称正因为是「直接！」翻译工作才能迅速推进。
+  more: 同篇第21句增田称正因为是“直接！”，翻译工作才能迅速推进。
   people:
   - 岩田聪
   - 增田顺一
@@ -15954,8 +15964,8 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: quote
-  hook: 增田：这次全世界所有国家都用相同名字
-  zh: 确实如此。而且这次我们决定在全世界所有国家都使用相同的名字，负责的同事想必付出了极大的辛劳，但完成时的成就感也是无与伦比的。
+  hook: 增田：这次决定加入一些全球同名的宝可梦
+  zh: 确实如此。而且这次我们还决定加入一些在世界各国都叫同一个名字的宝可梦，负责的同事想必非常辛苦，但做出来时的成就感也一定非同小可。
   ja: そうなんです。しかも今回は、世界のどの国でも同じ名前のものを入れようということで、担当者はすごく苦労したと思うんですけど、できたときの達成感は半端じゃなかったと思います。
   lang: ja
   year: 2013
@@ -15963,7 +15973,7 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
   score: 4
-  why: 披露《X·Y》决定全球统一宝可梦名称，负责命名的同事付出极大辛劳。
+  why: 披露《X·Y》决定加入部分在世界各国都使用相同名称的宝可梦，负责命名的同事十分辛苦。
   more: 同篇第23、25句提到团队有专门负责命名的成员，且世间已有名字几乎被用尽。
   people:
   - 岩田聪
@@ -15973,7 +15983,7 @@ quotes:
   - 宝可梦 X·Y
   - 宝可梦 红·绿
   - 宝可梦 红宝石·蓝宝石
-  note: 指全球统一宝可梦名称，需同时解决商标注册和命名冲突，是《宝可梦 X·Y》全球同步发售的重要挑战之一。
+  note: 指为部分新宝可梦设定全球统一名称，需同时解决商标注册和跨语言命名冲突，是《宝可梦 X·Y》全球同步发售的挑战之一。
   links: []
 - id: 2013-10-10-interview-iwata-asks-xy-chapter-2-reborn-pokemon-3d-amie#26
   post: 2013-10-10-interview-iwata-asks-xy-chapter-2-reborn-pokemon-3d-amie
@@ -15982,7 +15992,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：X在法语读“伊克斯”，字形全球相同
-  zh: 为此，我与杉森（建）及众多同仁商议，最终得出的结论是“简洁明了，易于理解”。况且，比如《Ｘ（艾克斯）》，在法语中发音为“伊克斯”，因国家而异，但文字形态在世界各地都是相同的。从这个意义上讲，我认为它非常适合本次的软件命名。
+  zh: 于是我找杉森（建）和其他很多人商量过，最后大家一致认为“简洁明了，容易理解”。而且，比如“X”（英语读作“艾克斯”），在法语里读作“伊克斯”，各国的读音虽然不同，但字母的形状在全世界都是一样的。从这层意义上来说，我觉得它再适合本次作品不过了。※5
   ja: そこで、杉森（建）やいろんな人に相談したんですけど、最終的には「シンプルなのでわかりやすい」という話になりました。それに、たとえば『Ｘ（エックス）』はフランス語では、「イクス」と発音したり、国によって読みかたが変わりますけど、文字の形は、世界のどこでも同じですし、そういう意味でも、今回のソフトに最適な名前なんじゃないかなと思いました。※5杉森建さん＝シリーズの第１作から最新作まで、ポケモンのキャラクターデザインを担当。株式会社ゲームフリーク取締役。過去、社長が訊く『ポケットモンスターブラック・ホワイト』に登場。岩田
   lang: ja
   year: 2013
@@ -16002,7 +16012,7 @@ quotes:
   - 宝可梦 X·Y
   - 宝可梦 红·绿
   - 宝可梦 红宝石·蓝宝石
-  note: ※5：杉森建先生——从系列首作到最新作，一直负责宝可梦的角色设计。他是GAME FREAK株式会社的董事。曾在社长问《宝可梦 黑／白》中登场。
+  note: ※5：杉森建先生——从系列首作到最新作，一直负责宝可梦的角色设计。他是GAME FREAK株式会社的董事。曾在社长询问《宝可梦 黑·白》中登场。
   links:
   - type: person
     name: 杉森建
@@ -16014,7 +16024,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：哲尔尼亚斯与伊裴尔塔尔的轮廓是X与Y
-  zh: 是的。而且，这次作为传说宝可梦，哲尔尼亚斯与伊裴尔塔尔登场，我们特意设计得让它们的轮廓分别呈现出Ｘ与Ｙ的形状。
+  zh: 是的。而且这次登场的传说宝可梦“哲尔尼亚斯”和“伊裴尔塔尔”，我们在设计时也特意让它们的轮廓分别看起来像X和Y的形状。
   ja: そうですね。それに、今回は伝説のポケモンとして、「ゼルネアス」と「イベルタル」が登場しますけど、それぞれのシルエットがＸとＹに見えるように意識してデザインをするようにしました。
   lang: ja
   year: 2013
@@ -16041,8 +16051,8 @@ quotes:
   speaker: 石原恒和
   reported: false
   kind: quote
-  hook: 石原：首次登陆3DS，标题定为《Ｘ・Ｙ》很贴切
-  zh: 我个人是非常欢迎的。毕竟这是宝可梦系列首次登陆3DS这一新平台，而且我们也怀有要制作出与以往不同维度作品的决心，所以我觉得这个标题非常贴切。
+  hook: 石原：首次登陆3DS，标题定为《X·Y》很贴切
+  zh: 我个人非常欢迎。毕竟这是《宝可梦》系列首次登陆3DS这一新平台，我们内心也抱着要做出与以往不同维度作品的想法，所以觉得这个标题再合适不过。
   ja: 僕としては大歓迎でした。やっぱり3DSという新しいプラットフォームではじめて出る『ポケットモンスター』シリーズになりますし、これまでとは次元の異なるものづくりをしようという気持ちもありましたので、ピッタリのタイトルだと思いました。
   lang: ja
   year: 2013
@@ -16051,7 +16061,7 @@ quotes:
   title: '[访谈翻译] 社长问《宝可梦 X·Y》第2章：焕然一新的宝可梦与全3D建模（皮卡丘大谷育江原声录制与生动表情）'
   score: 4
   why: 石原恒和从发行方角度说明接受字母标题的原因，与系列首次登上3DS这一节点绑定。
-  more: 第34句岩田聪问的正是石原收到“想把标题定为《Ｘ・Ｙ》”咨询时的反应。
+  more: 第34句岩田聪问的正是石原收到“想把标题定为《X·Y》”咨询时的反应。
   people:
   - 岩田聪
   - 增田顺一
@@ -16073,7 +16083,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：胖丁等已登场宝可梦如今作为妖精属性登场
-  zh: 是啊。而且，比如像胖丁那样，至今为止已经登场的宝可梦们，现在作为妖精属性登场了，从这个意义上来说，也感到非常新鲜呢。
+  zh: 是啊。而且比如像胖丁这样，以前就登场过的宝可梦如今也作为妖精属性重新亮相，从这一点来看也觉得非常新鲜呢。
   ja: そうですね。それに、たとえばプリンのように、これまでにも登場していたポケモンたちが、新たにフェアリータイプとして登場するようになりましたので、そういう意味でも、すごく新鮮でしたね。
   lang: ja
   year: 2013
@@ -16098,7 +16108,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：空中对战只有飞行属性和飘浮特性宝可梦能参加
-  zh: 至于“空中对战”，除了飞行属性的宝可梦之外，只有部分拥有“飘浮”特性的宝可梦才能参加。因此，以往被认为是铁壁般的队伍配置，也必须为了“空中对战”而做出调整，我自己尝试过后也觉得非常有趣。
+  zh: 至于“空中对战”，除了飞行属性的宝可梦之外，就只有部分拥有“飘浮”特性的宝可梦能够参加。因此，原本以为铁壁一般的队伍配置，也必须为了“空中对战”重新调整，我自己试玩时也觉得很有意思。
   ja: 「スカイバトル」のほうは、ひこうタイプのポケモンのほかに、特性が「ふゆう」の一部のポケモンしか参加できないんです。ですから、それまでは鉄壁だと思っていたポケモンのチーム編成を「スカイバトル」用に変えることになるので、自分でやってみてもおもしろかったですね。
   lang: ja
   year: 2013
@@ -16115,7 +16125,7 @@ quotes:
   works:
   - 宝可梦 X·Y
   - 宝可梦 金·银
-  note: 空中对战（Sky Battle）是《宝可梦 Ｘ・Ｙ》中引入的新对战模式，仅限飞行属性或拥有“飘浮”特性的宝可梦参加，这迫使玩家重新思考队伍构筑。
+  note: 空中对战（Sky Battle）是《宝可梦 X·Y》中引入的新对战模式，仅限飞行属性或拥有“飘浮”特性的宝可梦参加，这迫使玩家重新思考队伍构筑。
   links: []
 - id: 2013-10-10-interview-iwata-asks-xy-chapter-3-new-battles-fairy-type#18
   post: 2013-10-10-interview-iwata-asks-xy-chapter-3-new-battles-fairy-type
@@ -16124,7 +16134,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：幽灵属性宝可梦在空中对战里其实也能用
-  zh: 没错。比如，有喜欢鬼斯通这类幽灵属性宝可梦的玩家，他们可能会想“但在空中对战里大概用不了吧”，从而放弃。但实际上，只要亲自尝试一下，就会发现其实是可以使用的。
+  zh: 没错。比如喜欢幽灵属性的玩家，可能会觉得“空中对战大概用不了吧”而直接放弃，但实际上试过就会发现其实是能用的。
   ja: そうです。たとえば、ゴーストタイプが好きな人がいて、「でも、スカイバトルでは使えないだろうな」と思って、諦めるんじゃなく、いざ試してみると、じつは使えたりするんです。
   lang: ja
   year: 2013
@@ -16141,7 +16151,7 @@ quotes:
   works:
   - 宝可梦 X·Y
   - 宝可梦 金·银
-  note: 鬼斯通（Gengar）是幽灵属性的宝可梦，但它的特性“飘浮”使其能够参加空中对战，这打破了玩家对属性限制的固有认知。
+  note: 部分幽灵属性宝可梦（如鬼斯、鬼斯通、耿鬼等）在第六世代拥有“飘浮”特性，因此能够参加空中对战，打破了玩家对属性限制的固有认知。
   links: []
 - id: 2013-10-10-interview-iwata-asks-xy-chapter-4-closer-bonds-mega-evolution#19
   post: 2013-10-10-interview-iwata-asks-xy-chapter-4-closer-bonds-mega-evolution
@@ -16150,7 +16160,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：疼爱宝可梦会让对战更有利
-  zh: 是的。比如，有些玩家比起对战，更想疼爱宝可梦。当他们努力去宠爱宝可梦时，宝可梦在对战中也会发挥出更有利的表现。
+  zh: 是的。比如有些玩家比起对战更喜欢疼爱宝可梦，只要他们用心去疼爱，宝可梦在对战中也会做出对玩家更有利的表现。
   ja: そうです。たとえば「バトルをするよりも、ポケモンをかわいがりたい」という人がいて、それで一生懸命にかわいがっていると、バトルでも有利な戦いをしてくれるようになるんです。
   lang: ja
   year: 2013
@@ -16158,7 +16168,7 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《宝可梦 X·Y》第4章：让宝可梦变得更加亲近（宝可友友乐、超级进化与致玩家信）'
   score: 4
-  why: 把「宝可友友乐」与正篇对战直接挂钩，说明亲密度不是独立养成玩法，而会影响战斗表现。
+  why: 把“宝可梦友友乐”与正篇对战直接挂钩，说明亲密度不是独立养成玩法，而会影响战斗表现。
   more: 第21句进一步说明亲密后更容易躲开攻击、击中要害。
   people:
   - 岩田聪
@@ -16175,7 +16185,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：亲密后更易回避、更易击中要害
-  zh: 是的。刚才也稍微提到过，和宝可梦变得亲密之后，就能更容易躲开对手的攻击，或者在攻击时更容易击中对手的要害，所以我觉得对战会变得非常有趣。
+  zh: 是的。刚才也稍微提到过，和宝可梦变得亲密之后，它们会更容易躲开对手的攻击，或者攻击时更容易击中对手的要害，所以我相信对战会变得非常有趣。
   ja: はい。さっきもちょっと言いましたけど、ポケモンと仲良くなると、相手の攻撃をよけたり、逆に攻撃したときに、相手の急所に当たりやすくなったりしますので、バトルがとても楽しくなると思います。
   lang: ja
   year: 2013
@@ -16183,8 +16193,8 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《宝可梦 X·Y》第4章：让宝可梦变得更加亲近（宝可友友乐、超级进化与致玩家信）'
   score: 4
-  why: 具体说出亲密度在对战中的两项效果，是「宝可友友乐」与正篇相连的机制细节。
-  more: 可与第19句「比起对战更想疼爱宝可梦」的玩家动机对照看。
+  why: 具体说出亲密度在对战中的两项效果，是“宝可梦友友乐”与正篇相连的机制细节。
+  more: 可与第19句“比起对战更喜欢疼爱宝可梦”的玩家动机对照看。
   people:
   - 岩田聪
   - 增田顺一
@@ -16200,7 +16210,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：超级进化体现新意与过去的一切
-  zh: 我们一直以在10月12日发售这部凝聚了所有心意的《宝可梦 Ｘ・Ｙ》为目标，现在终于实现了。另外，刚才提到的超级进化，我觉得它似乎体现了“新意”和“过去”的一切，所以希望大家一定要体验一下超级进化。
+  zh: 我们一直以10月12日发售这部凝聚了万千心意的《宝可梦 X·Y》为目标，如今终于得以实现。另外，刚才提到的超级进化可以说是将“新意”与“过去”尽数融于一体，希望大家也一定要亲自体验一下超级进化。※9
   ja: あらゆる想いが詰まっている『ポケットモンスター Ｘ・Ｙ』を１０月１２日に発売することを目標にしてきて、それがやっと実現します。また、先ほどもふれたメガシンカは「新しさ」や「過去」を全部表現しているようなところがあるので、みなさんにもぜひメガシンカを体験していただきたいなと思っています。※9メガシンカ＝バトル中にのみ行うことのできる“進化を超えた進化”。メガシンカをすることで、そのポケモンの姿が大きく変わり、能力、特性、タイプなどが変化する。バトルが終了すると、元の姿に戻る。メガシンカについては、「Pokémon Direct 2013.9.4」でくわしく語られている（メガシンカに関する情報は、動画１２分１５秒以降からご覧いただけます）。岩田
   lang: ja
   year: 2013
@@ -16208,7 +16218,7 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《宝可梦 X·Y》第4章：让宝可梦变得更加亲近（宝可友友乐、超级进化与致玩家信）'
   score: 4
-  why: 发售日当天，石原恒和把超级进化定位为同时承载「新意」和「过去」的要素。
+  why: 发售日当天，石原恒和把超级进化定位为将“新意”与“过去”融于一体的要素。
   more: 本章标题中的超级进化与致玩家信，可与增田顺一、岩田聪的对话并读。
   people:
   - 岩田聪
@@ -16234,7 +16244,7 @@ quotes:
   reported: false
   kind: quote
   hook: F.K.：宝可梦动作坚持手工逐帧，过场可考虑动捕
-  zh: 是的，我们能做、该做的事情还有太多太多。在动作设计上，为了精准传递宝可梦独特的世界观神韵，我们依然坚信纯手工逐帧打磨（手付け / Hand-keyed）是最契合的方式；但如果要在过场剧情演示中展现更具呼吸感的真实动态，引入动作捕捉（Motion Capture）也是完全可行的手段；而在面部表情表现上，除了传统的骨骼绑定（Joints），结合使用变形目标（Morphing / Blendshapes）也大有可为。像这样，为了无限逼近脑海中构想的终极表现力而不断探索创新工法，这正是最吸引人的乐趣所在。
+  zh: 嗯，能做的事情应该还有很多。在动作方面，要表现宝可梦的世界观，我依然认为手动关键帧制作最为合适；但若想让过场演出更写实，也可以引入动作捕捉；表情上除了骨骼关节之外，也可以结合变形动画（Morphing）。像这样为了贴近“心中理想的表现效果”而不断摸索，我个人觉得非常有意思。
   ja: うん、出来ることはまだたくさんあるでしょうね。モーションはポケモンの世界観を表現するためにはやっぱり手付けが適していると考えているけれど、デモにリアルさを出すならモーションキャプチャーを使ってもいいし、表情にはジョイントだけでなく、モーフィングを使うのもあり。そうやって「思い描いている表現」に近づけるために、工夫するのが面白いなと。僕個人はそう思います。
   lang: ja
   year: 2013
@@ -16242,7 +16252,7 @@ quotes:
   publication: Game Freak 採用情報 (Wayback 历史存档)
   title: GAME FREAK 官方访谈 3D图形设计师篇：『宝可梦』系列首度全面3D化的巨大变革（T.O. × F.K.）
   score: 4
-  why: 说明动作设计上的工法取舍：为传递宝可梦世界观神韵坚持手付け，过场剧情演示则可用动作捕捉，面部表情可结合变形目标。
+  why: 说明动作设计上的工法取舍：为表现宝可梦世界观坚持手动关键帧，过场演出可引入动作捕捉，表情可结合变形动画（Morphing）。
   more: 同篇第 5 句介绍 F.K. 是入社 2 年的角色动作团队组长。
   people:
   - T.O.
@@ -16261,8 +16271,8 @@ quotes:
   speaker: T.O.
   reported: false
   kind: quote
-  hook: T.O.：为还原杉森建插画，我们打破了物理光影规则
-  zh: 而且在本作中，将杉森建老师（GAME FREAK 设计总监 / 美术总监）笔下那极富韵味的插画风貌在 3D 空间中完美还原，是我们图形表现最核心的战略大方针。为此，我们做出了极具突破性的尝试。通常在 3D 引擎中，物体是根据物理光照法则自然投射明暗阴影的；但为了完全契合杉森老师水彩插画那独特的通透笔触与高光阴影，我们特意打破了常规物理光影规则，采用了一种非同寻常的方式来呈现光暗关系。
+  hook: T.O.：为用3D还原杉森建插画风格，特意改变常规光影呈现
+  zh: 这次画面表现的一大方针，就是用3D来还原杉森（GAME FREAK设计组美术总监）的插画风格，为此我们做了不少颇具巧思的尝试。平时立体模型按常规会出现阴影的地方，为了贴合插画的笔触，我们特意采用了与众不同的呈现手法。
   ja: 今回は杉森（ゲームフリークデザイングループ、アートディレクター）のイラストを３Dで再現するっていうのがグラフィック表現の、ひとつの大きな方針だったから、それについてはかなり面白いことをしてますよ。普通は立体に対して影が入るところをイラストのタッチに合わせて、そうではない出し方をしているんです。
   lang: ja
   year: 2013
@@ -16270,7 +16280,7 @@ quotes:
   publication: Game Freak 採用情報 (Wayback 历史存档)
   title: GAME FREAK 官方访谈 3D图形设计师篇：『宝可梦』系列首度全面3D化的巨大变革（T.O. × F.K.）
   score: 5
-  why: 披露《宝可梦 X·Y》图形表现的核心方针：为契合杉森建的水彩插画风貌，刻意不按物理光照法则投射明暗。
+  why: 披露《宝可梦 X·Y》画面表现的核心方针：为贴合杉森建的插画笔触，特意不按立体模型的常规方式投射阴影。
   more: 同篇第 13 句提到，这不是普通的标准光照着色器，而是美术团队与底层程序员协同开发的定制算法。
   people:
   - T.O.
@@ -16288,8 +16298,8 @@ quotes:
   speaker: T.O.
   reported: false
   kind: quote
-  hook: T.O.：公司现在最渴求的是硬核专业造诣的专家
-  zh: 可事实上，公司现在最迫切渴求的反而是这类拥有硬核专业造诣的专家啊！该怎么把这个信号清晰地传递给外界呢…… 以往大家总觉得纯粹的“手绘画力”和“脑洞发想力”是最关键的；但以角色建模师为例，能够深刻理解真实人体解剖学（Anatomy）与素描体积骨骼构造的底子，反而比什么都重要。
+  hook: T.O.：公司其实非常需要各领域专业人才
+  zh: 其实公司非常需要这样的人才啊，该怎么才能让大家知道呢～。以前确实很看重“画功”和“想象力”，但比如角色建模师，理解人体素描结构反而更为重要。
   ja: そういう人って実はすごく求められているのにね。どうすれば伝わるのかな～。今まで「画力」と「発想力」が重要だったけど、例えばキャラクターモデラーなら人体デッサンを理解していることのほうが重要だし。
   lang: ja
   year: 2013
@@ -16297,8 +16307,8 @@ quotes:
   publication: Game Freak 採用情報 (Wayback 历史存档)
   title: GAME FREAK 官方访谈 3D图形设计师篇：『宝可梦』系列首度全面3D化的巨大变革（T.O. × F.K.）
   score: 4
-  why: 给出与「复合型通才」不同的招聘判断：以角色建模师为例，理解人体解剖学与素描体积骨骼构造比手绘画力更关键。
-  more: 同篇第 18 句提到 GAME FREAK 长期倾向索求能涉猎多种维度的复合型通才。
+  why: 给出与“多面手”不同的招聘判断：以角色建模师为例，理解人体素描结构比单纯的“画功”和“想象力”更为重要。
+  more: 同篇第 18 句提到 GAME FREAK 过去更倾向寻找能涉猎多种领域的通才。
   people:
   - T.O.
   - F.K.
@@ -16316,7 +16326,7 @@ quotes:
   reported: false
   kind: quote
   hook: T.T.：以前做全3D，GAME FREAK像小学生
-  zh: 说实话，正是因为I先生的加入，我们才真正大幅拓展了画面的表现力与广度。怎么说呢，在制作“全3D游戏内容”这一维度上，以前的GAME FREAK我觉得就跟小学生水平差不多。当然团队里也有个别精通3D技术的人才，但就整体团队的开发管线而言确实如此。之后随着各路社招资深人才的加入，加上外部专业合作公司的深度协同，我觉得我们现在总算是达到了“成年社会人”的水平吧。
+  zh: 真的，正是因为I先生的加入，我们的表现空间才拓宽了许多。怎么说呢，在制作3D内容这件事上，GAME FREAK 以前大概就像小学生一样。当然公司里也有擅长3D技术的人，但就整体而言确实如此。后来随着中途入职的同仁加入，再加上外部合作公司的协助，我觉得我们现在总算达到“社会人”的水平了吧。
   ja: 本当に、Iさんが加入したことにより、表現の幅が広がったと思います。あのね、３Dのコンテンツを作るっていう意味において、ゲームフリークは小学生みたいなものだったと思うんですよ。もちろん中には３Dの技術に長けている人もいるけど、全体としてはね。それで現在は中途入社の方々が加わったり、外部の協力会社さんに入ってもらったりして社会人くらいにはなったんじゃないかなと思っています。
   lang: ja
   year: 2013
@@ -16324,7 +16334,7 @@ quotes:
   publication: インタビュー どっち？ vol.1 プログラマー編 「環境づくり」と「遊びづくり」
   title: GAME FREAK 官方访谈 程序员篇：「环境构筑」与「玩法创造」（T.T. × M.I.）
   score: 5
-  why: T.T. 用「小学生水平」形容《宝可梦 X·Y》之前 GAME FREAK 团队整体的全3D开发管线，并说明靠社招资深人才与外部合作才达到「成年社会人」水平。
+  why: T.T. 用“小学生”形容《宝可梦 X·Y》之前 GAME FREAK 团队整体的3D制作水平，并说明靠中途入职同仁与外部合作才达到“社会人”水平。
   more: 同篇 M.I. 提到自己 2011 年从另一家游戏公司 3D 图形 R&D 部门中途入职，负责 3D 模型渲染与开发环境搭建。
   people:
   - T.T.
@@ -16422,7 +16432,7 @@ quotes:
   reported: false
   kind: quote
   hook: 杉森建：第一次不得不借他人之手摆脱瓶颈
-  zh: “这两只宝可梦（哲尔尼亚斯和伊裴尔塔尔）都交给我来设计，但我在这个过程中完全撞上了创作瓶颈，”杉森建坦言，“于是我把任务暂时交给了（同为艺术设计师的）大村祐介，等他有了一些进展之后，我再接回来完成收尾。所以它们是团队协作的成果。多年来我设计过许多传说的宝可梦，但不知为何，这次的概念构思格外困难。这是我第一次不得不借助他人来帮我摆脱创作瓶颈，从这一点来说，这两只宝可梦绝对是我在这个项目中最印象深刻的两只。”
+  zh: “这两只宝可梦（哲尔尼亚斯与伊裴尔塔尔）原本都交给我来设计，但我在过程中彻底撞上了墙，”杉森建坦言，“于是我把任务暂时交给了同为美术设计师的大村祐介，等他打开了一些局面之后，我再接手回来完成收尾。所以它们是团队协作的成果。多年来我设计过许多传说的宝可梦，但不知为何，这次的概念构思格外艰难。这是我第一次不得不请别人帮忙，才走出画师瓶颈，从这一点来说，它们绝对是我在本作项目里印象最深刻的两只宝可梦。”
   ja: '"I was tasked with designing both of those [Xerneas and Yveltal], and I ran into a total wall in the process," Sugimori admitted. "So I gave the task over to [fellow art designer Yusuke] Ohmura for a while, and once he made some headway on it, I took it back over to finish it off. So they were a team effort. I''ve designed a lot of the legendary Pokemon over the years, but for whatever reason, it w'
   lang: en
   year: 2013
@@ -16449,7 +16459,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：全球同步发售，希望有人成为世界上第一个发现新宝可梦的人
-  zh: 完成宝可梦图鉴是许多人的主要目标之一，这很好，正如我所说，但这次全球同步发售将与以往不同，以往游戏先在日本上市，导致世界其他地方的玩家还没机会玩到，所有信息就已经在网上传开了。这次我真心希望人们能感受到不知道《X／Y》中会出现哪些宝可梦的神秘感；我非常激动地期待着，有人能成为世界上第一个发现新宝可梦的人，并无论身处地球何处都能与其他人分享。这次宝可梦图鉴还有一个有趣的特点，如果你与拥有其他语言版本游戏的人交换宝可梦，就能解锁该语言的宝可梦图鉴条目。
+  zh: 填满宝可梦图鉴对许多人来说是主要目标之一，正如我刚才说的，这当然很好。不过这一次因为实现了全球同步发售，情况会和以往不同——过去游戏先在日本发售，导致世界其他地区的玩家还没机会玩到，所有信息就已经在网上传遍了。这次我真心希望大家能体会到那种不知道《X·Y》里会出现什么宝可梦的神秘感；想到世上某个人——无论他身在地球哪个角落——可能会成为全球第一个发现新宝可梦并与大家分享的人，我就感到非常激动。另外，本作图鉴还有一个有趣的细节：如果你和游玩其他语言版本的玩家交换宝可梦，就能解锁对应语言的图鉴说明。
   ja: Llenar la Pokédex es uno de los objetivos principales para mucha gente, y eso está bien, ya digo, pero esta vez, con el lanzamiento simultáneo en todo el mundo será diferente que con otros juegos, que salían antes en Japón y eso hacía que toda la información estuviera en internet antes de que los jugadores del resto del mundo tuvieran la oportunidad de jugar. Esta vez quiero de verdad que la gente
   lang: es
   year: 2013
@@ -16457,10 +16467,11 @@ quotes:
   publication: Eurogamer.es
   title: Eurogamer 专访增田顺一：“世上根本找不出一个讨厌所有宝可梦的人”——《宝可梦 X／Y》革新之道
   score: 4
-  why: 说明《X／Y》全球同步发售改变了以往日本先上市、信息提前外流的情况，并提到跨语言交换可解锁对应语言的图鉴条目。
+  why: 说明《X·Y》全球同步发售改变了以往日本先上市、信息提前外流的情况，并提到跨语言交换可解锁对应语言的图鉴说明。
   more: 同篇提到完成宝可梦图鉴是许多人的主要目标之一。
   people:
   - 增田顺一
+  - 吉田宏信
   works:
   - 宝可梦 X·Y
   links: []
@@ -16471,7 +16482,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：博士送初代御三家，是开发两年后才有的想法
-  zh: 一开始，我们并没有计划让游戏中的博士给玩家任何宝可梦；这个想法是在《宝可梦 X／Y》开发了两年之后才出现的。当我们看到最初三只宝可梦超级进化后的最终设计时，这个念头便油然而生。我们深知想要让它们超级进化，但目睹设计之后，我们希望玩家有机会使用它们。在故事中，博士正在研究超级进化，因此他提供给玩家其中之一就显得合情合理。这无疑会让早期宝可梦玩家倍感怀念，同时对新玩家来说也很有趣，因为它引入了超级进化——游戏的一大创新点。
+  zh: 最初我们并没有计划让游戏里的博士赠予玩家宝可梦，这个主意是在《宝可梦 X·Y》开发两年后才想到的。当时我们看到了初代三只初始宝可梦超级进化的最终设计稿——其实我们早就打算给它们做超级进化，但亲眼见到成品设计后，便非常希望玩家能有机会在游戏里用到它们。而在剧情中，博士正好在研究超级进化，由他赠予玩家其中一只也顺理成章。这对玩过初代《宝可梦》的玩家来说自然充满怀旧感，对新玩家同样很有意思，因为它顺势引出了本作的新要素之一——超级进化。
   ja: En un principio no teníamos planeado que el profesor del juego diera al jugador ningún Pokémon; es una idea que llegó cuando llevábamos dos años desarrollando Pokémon X e Y. Se nos ocurrió cuando vimos los diseños finales de las megaevoluciones de los tres Pokémon iniciales originales. Sabíamos que queríamos que megaevolucionaran, pero cuando vimos los diseños quisimos que los jugadores tuvieran l
   lang: es
   year: 2013
@@ -16479,10 +16490,11 @@ quotes:
   publication: Eurogamer.es
   title: Eurogamer 专访增田顺一：“世上根本找不出一个讨厌所有宝可梦的人”——《宝可梦 X／Y》革新之道
   score: 5
-  why: 首次披露《X／Y》中博士赠送最初三只宝可梦这一设计，是在开发两年后看到超级进化最终设计才产生的。
+  why: 首次披露《X·Y》中博士赠送初代三只初始宝可梦这一设计，是在开发两年后看到超级进化最终设计稿才产生的。
   more: 同篇提到博士在故事中研究超级进化，因此赠送御三家显得合情合理。
   people:
   - 增田顺一
+  - 吉田宏信
   works:
   - 宝可梦 X·Y
   links:
@@ -16495,7 +16507,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：着眼竞技平衡，是加入妖精属性的原因
-  zh: 我们非常重视这一点；我会参加不同的锦标赛，每年都会去宝可梦世界锦标赛（WCS）的决赛，观察玩家们采用哪些策略。着眼于竞技层面，平衡对战是我们加入妖精属性宝可梦的原因。
+  zh: 我们非常重视这一点。我会去观摩各类赛事，每年都会亲临宝可梦世界锦标赛（WCS）总决赛现场，观察玩家们都在使用哪些战术。正是着眼于竞技层面的对战平衡，我们才加入了妖精属性的宝可梦。
   ja: Lo tenemos muy en cuenta; yo voy a distintos torneos y todos los años voy a las finales del Pokémon World Championship Series para ver qué estrategias están usando los jugadores. Centrándonos en el nivel competitivo, equilibrar las batallas fue el motivo por el que hemos añadido los Pokémon de tipo Hada.
   lang: es
   year: 2013
@@ -16507,6 +16519,7 @@ quotes:
   more: 同篇提到增田每年都会去宝可梦世界锦标赛（WCS）的决赛。
   people:
   - 增田顺一
+  - 吉田宏信
   works:
   - 宝可梦 X·Y
   links: []
@@ -16517,7 +16530,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：7年前就梦想全球同步发售
-  zh: 增田顺一：“7年前我就梦想着能实现这样一次全球同步发售，如今梦想成真，我深感激动。如此一来，世界各地的人们便能与来自世界各地的朋友一同游玩，与全球的朋友进行交换，因为游戏已在全球范围内同步推出。”
+  zh: “早在7年前，我就梦想着能实现这样一次全球同步发售，如今梦想成真，我深感激动。正因为游戏在全球同步推出，世界各地的玩家才能与远在天涯海角的朋友们一起游玩、彼此交换宝可梦。”
   ja: 'Junichi Masuda: “Hace 7 años que tenía el sueño de hacer un lanzamiento de este tipo, y haberlo logrado me emociona profundamente. Así, las personas de todo el mundo pueden jugar junto con sus amigos de otras partes del mundo, haciendo intercambios con amigos de todo el resto del mundo, porque el juego ha salido mundialmente.”'
   lang: es
   year: 2013
@@ -16539,7 +16552,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：发售三周GTS交换达1000万次
-  zh: 增田顺一：“昨日（11月2日），游戏发售已满三周。我可以告诉大家，通过GTS完成的交换数量已经达到了1000万次。”
+  zh: “昨天（即11月2日），游戏发售正好满三周。我可以告诉大家，通过 GTS 完成的交换次数已经达到了1000万次。”
   ja: 'Junichi Masuda: “Ayer (por el día 2 de noviembre), se cumplieron tres semanas del lanzamiento de los juegos. Y os puedo decir que se ha alcanzado la cifra de diez millones de intercambios por la GTS.”'
   lang: es
   year: 2013
@@ -16547,8 +16560,8 @@ quotes:
   publication: Hobby Consolas
   title: 专访宝可梦系列的“灵魂”增田顺一：历时三年五百人打造的全球同步奇迹——《Hobby Consolas》西班牙专访
   score: 5
-  why: 给出《宝可梦 X／Y》全球同步发售后的具体交换数据，是衡量全球玩家互动的直接指标。
-  more: 同篇提到7年前就梦想全球同步发售，GTS是《宝可梦 X／Y》的交换系统。
+  why: 给出《宝可梦 X·Y》全球同步发售三周后的具体交换数据，是衡量全球玩家互动的直接指标。
+  more: 同篇提到7年前就梦想全球同步发售，GTS是《宝可梦 X·Y》的交换系统。
   people:
   - 增田顺一
   works:
@@ -16561,7 +16574,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：哲尔尼亚斯与伊裴尔塔尔创作历时甚久
-  zh: 增田顺一：“宝可梦种类繁多，很难一概而论创作所需的时间……根据具体的宝可梦，这个时间差异极大。比如，《宝可梦 X／Y》中的传说的宝可梦——哲尔尼亚斯与伊裴尔塔尔，它们的创作历时甚久，期间融入了创世与毁灭的主题，不仅关乎宝可梦本身，也涉及人类……”
+  zh: “宝可梦的种类实在太多，很难一概而论需要花多久才能设计出来……每只宝可梦的耗时差异都很大。比如《宝可梦 X》与《宝可梦 Y》的传说的宝可梦——哲尔尼亚斯与伊裴尔塔尔，就耗费了很长时间，我们在构思时围绕着创造与毁灭的主题，不仅考量了宝可梦，也考量了人类……”
   ja: 'Junichi Masuda: “Hay muchísimos Pokémon diferentes, es difícil decir el tiempo de creación… varía muchísimo según el Pokémon. Por ejemplo, Xerneas e Yveltal, los Pokémon legendarios de Pokémon X y Pokémon Y, llevaron mucho tiempo, y el tema de creación y destrucción se tuvo en cuenta para Pokémon, personas…”'
   lang: es
   year: 2013
@@ -16569,8 +16582,8 @@ quotes:
   publication: Hobby Consolas
   title: 专访宝可梦系列的“灵魂”增田顺一：历时三年五百人打造的全球同步奇迹——《Hobby Consolas》西班牙专访
   score: 4
-  why: 透露传说的宝可梦创作周期长，并融入创世与毁灭主题，涉及人类。
-  more: 哲尔尼亚斯与伊裴尔塔尔是《宝可梦 X／Y》的传说的宝可梦。
+  why: 透露传说的宝可梦创作耗时甚久，并围绕创造与毁灭的主题，不仅考量了宝可梦也考量了人类。
+  more: 哲尔尼亚斯与伊裴尔塔尔是《宝可梦 X·Y》的传说的宝可梦。
   people:
   - 增田顺一
   works:
@@ -16582,8 +16595,8 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: question
-  hook: 《宝可梦 X/Y》同步发售为何需要约500人？
-  zh: 在GAME FREAK开发《宝可梦 X/Y》期间，最大的挑战之一是我们计划的同步发售，最终也促成了我们所取得的巨大成功。为了让这款游戏同时登陆全球各地的游戏机，需要开发和本地化工作，以及与演员合作，其中包括我自己。在制作人员名单中，你可以看到大约500人参与了这个项目。这是我们能够完成的一项伟大工作的成果。
+  hook: 《宝可梦 X·Y》同步发售为何需要约500人？
+  zh: 在 GAME FREAK 开发《宝可梦 X·Y》期间，最大的挑战之一就是按计划实现全球同步发售——而这也最终促成了我们如今取得的巨大成功。为了让这款游戏在同一时间登陆全世界玩家的掌机，离不开开发、本地化以及各方参与人员（也包括我自己在内）的通力协作。在通关演职员表里，大家可以看到约有500人参与了这个项目。能够完成这项浩大的工程，正是大家共同努力的成果。
   ja: 'Uno de los mayores retos en Game Freak durante el desarrollo de ''Pokémon X/Y'' fue el lanzamiento simultáneo que teníamos previsto y que finalmente ha desembocado en el gran éxito que hemos tenido. Para que este juego llegara al mismo tiempo a las consolas de todo el mundo, han sido necesarias unas labores de desarrollo y localización, así como el trabajo con actores, entre ellos, yo mismo. En los '
   lang: es
   year: 2013
@@ -16605,7 +16618,7 @@ quotes:
   reported: false
   kind: question
   hook: 卡洛斯地区为何选法国而非其他欧洲城市？
-  zh: 嗯，实际上这并不太关乎《宝可梦 X》和《宝可梦 Y》的舞台设定在哪里。实际上，一切都源于我们从DS系列主机到3DS系列主机的转变。我们想利用机器的技术潜力，做一些从未做过的事情，或者寻找更美丽或更引人注目的东西。正因如此，关于美丽这个主题，我们想到的地方之一是法国：全球最受欢迎的旅游目的地之一。像巴黎这样的城市所具有的独特美丽最终决定了我们的灵感，尽管说实话，遗憾的是我没能去那里旅行很多（笑）。
+  zh: 嗯，其实最初并没有太纠结要把《宝可梦 X》与《宝可梦 Y》的舞台设在什么地方。一切真正源于我们正经历从 DS 系列主机向 3DS 系列主机的过渡。我们希望发挥新主机的技术性能，做出一些过去从未尝试过的内容，去追求更加美丽、更加夺目的表现。正因如此，围绕“美”这一主题，我们首先想到的地方之一就是法国——全球游客最多的旅游目的地之一。巴黎等城市所独有的美感最终确定了我们的灵感方向，不过说实话，遗憾的是我自己并没能去那里好好逛过多少次（笑）。
   ja: Bueno, en realidad no se trataba tanto de dónde se enmarcaba la acción de 'Pokémon X' y 'Pokémon Y'. En verdad todo surgió a través del cambio que vivíamos de la familia de las consolas DS a la familia de las consolas 3DS. Queríamos aprovechar el potencial técnico de la máquina y hacer cosas que no se hubieran hecho nunca o buscar algo que fuera más bonito o vistoso. Precisamente por eso, respecto
   lang: es
   year: 2013
@@ -16627,7 +16640,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：引入妖精属性以重构平衡
-  zh: 随后，话题转向了本作新登场的“妖精属性”。增田先生表示，此前系列一直以17种属性保持微妙平衡为前提进行制作；但通过观察近年来官方赛事的对战环境，发现龙属性等势力让整体平衡开始产生倾斜。经过与对战总监森本茂树先生的深入研讨，最终决定引入全新的“妖精属性”以重构平衡。
+  zh: 接下来话题转向本作新增的“妖精属性”。增田表示，过去团队一直基于17种属性维持平衡来制作游戏，但观看近年来的大赛后，他察觉对战平衡开始出现失衡，于是与对战总监森本茂树商议后决定追加妖精属性。
   ja: 続いては今作で新たに加わった 「フェアリータイプ」 が話題となった。増田氏は，これまで17種類のタイプでバランスがとれているとしてゲームを制作してきたが，近年の大会を見て，バランスが崩れ始めていると感じ，バトルディレクターの森本茂樹氏と話し合ってフェアリーを追加したという。
   lang: ja
   year: 2013
@@ -16635,7 +16648,7 @@ quotes:
   publication: 4Gamer.net
   title: 4Gamer 现场直击：增田顺一与景山将太谈《宝可梦 X·Y》音乐制作秘辛、布拉塔诺博士设定与横滨粉丝见面会全记录
   score: 4
-  why: 此前系列以17种属性保持微妙平衡，因龙属性等势力倾斜，与对战总监森本茂树研讨后决定新增妖精属性。
+  why: 此前系列基于17种属性维持平衡，观察近年大赛察觉对战平衡出现失衡后，与对战总监森本茂树商议决定追加妖精属性。
   more: 同篇增田提到影响要等明年夏天华盛顿特区世界锦标赛才能揭晓。
   people:
   - 增田顺一
@@ -16650,7 +16663,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：失去这段低音就不像宝可梦了
-  zh: 此时现场开展了一场特别的“原曲对比试听”，同时播放了《红／绿》与《X·Y》的野生对战 BGM。在 Game Boy 时代，受限于硬件只能同时发出3个音轨，其中一个音轨便是广大玩家耳熟能详的八分音符低音线（Bassline），这一经典律动被历代系列一脉相承。增田先生透露自己曾经尝试修改这条低音线，但最终大家一致认为“失去这段低音就不像宝可梦了”，因而全员否决改动并保留至今。
+  zh: 接着，现场以“对比试听”的形式播放了《宝可梦 红·绿》与《宝可梦 X·Y》的战斗 BGM。Game Boy 时代配乐只能使用3个声部，其中1个声部便是玩家耳熟能详的八分音符贝斯线，这一传统也被后续系列作品一直沿用下来。增田透露自己曾试过改动这条贝斯线，但最终因“听起来不像《宝可梦》”而被否决。
   ja: ここで会場に，「ポケモン赤・緑」と「ポケモンX・Y」の戦闘BGMが「聴き比べ」という趣向で流された。ゲームボーイの頃は音楽に3音しか使えなかったのだが，そのうちの1音が，プレイヤーにはおなじみとなっている八分音符でのベースラインで，それが以降のシリーズ作品にも継承されているという。増田氏はこのベースラインを変えようとしたこともあったそうだが，「ポケモンらしくない」ということで却下になったとのこと。
   lang: ja
   year: 2013
@@ -16678,7 +16691,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：两首曲子确实是同一旋律的变奏改编
-  zh: 布拉塔诺博士研究所播放的 BGM 与游戏序盘响起的“卡洛斯主题曲”之间的内在渊源，此前在玩家圈内引发了热烈讨论。对此，增田先生揭晓了真相：“正如各位所猜想的那样，这两首曲子确实是基于同一旋律的变奏改编。”研究所音乐将卡洛斯主题曲变调，并大胆改编为极具个性的 5/4 拍非对称变拍子，以此在两者之间构建起微妙的心灵羁绊。
+  zh: 此前有部分玩家注意到布拉塔诺博士研究所的 BGM 与故事序盘播放的《卡洛斯的主题》似乎有所关联，增田现场揭晓：“正如大家所察觉的，这正是同一首曲子的改编版。”研究所 BGM 将《卡洛斯的主题》转调并改成了 5/4 拍的变拍子，正是为了让两者之间建立呼应。
   ja: このプラターヌ博士の研究所で流れるBGMと，物語序盤で流れる「カロスのテーマ」との関連性が一部のプレイヤーの間で話題となっているが，増田氏は「お察しのとおり，同じ曲のアレンジです」と明らかにした。研究所のBGMはカロスのテーマのキーを変えて5/4の変拍子でアレンジしたもので，両者につながりを持たせるためにこの演出をほどこしたそうである。
   lang: ja
   year: 2013
@@ -16700,8 +16713,8 @@ quotes:
   speaker: 景山将太
   reported: false
   kind: quote
-  hook: 景山将太：音效多样性因新员工加入而拓宽
-  zh: 我也是从《心金·魂银》开始参与《宝可梦》的，但《宝可梦》所重视的东西、以及《宝可梦》的特色，都是从增田那里继承来的。随着新员工的加入，在继承这种《宝可梦》特色的同时，也发挥各位员工的个性，我觉得音效的多样性也因此拓宽了。
+  hook: 景山将太：新成员加入让《宝可梦》音乐的丰富程度进一步拓宽
+  zh: 我自己也是从《心金·魂银》开始参与《宝可梦》开发的，而《宝可梦》最重视的核心与“《宝可梦》味道”，都是从增田那里继承下来的。随着新成员加入，我们在传承这份《宝可梦》韵味的同时，也能充分发挥各位成员的个性，让音乐的丰富程度进一步拓宽。
   ja: 僕も『ハートゴールド・ソウルシルバー』から『ポケモン』にかかわっていますが、『ポケモン』が大事にしていること、『ポケモン』らしさというものは増田から受け継いでいます。新しいスタッフが入ることで、そんな『ポケモン』らしさを受け継ぎつつ、いろいろなスタッフの個性を生かすことでサウンドのバリエーションも広がっていると思います。
   lang: ja
   year: 2013
@@ -16709,7 +16722,7 @@ quotes:
   publication: 电击Online
   title: 电击Online 现场直击：增田顺一与景山将太谈《宝可梦 X·Y》未公开设定资料、弗拉达利装甲设计与卡洛斯音乐盛典
   score: 4
-  why: 景山将太自《心金·魂银》起参与《宝可梦》，说明音效团队如何从增田顺一继承特色并容纳新员工个性。
+  why: 景山将太自《心金·魂银》起参与《宝可梦》开发，说明团队如何从增田顺一传承特色并容纳新成员个性。
   more: 增田顺一与景山将太谈《宝可梦 X·Y》卡洛斯音乐盛典
   people:
   - 增田顺一
@@ -16731,8 +16744,8 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: quote
-  hook: 增田顺一：正因为我有着创作音乐的经验
-  zh: 在本作中，片尾曲加入了歌词。对此，增田先生表示，在《宝可梦 Ｘ・Ｙ》中有几段想要传达的信息，其中一部分已经通过剧情等方式进行了表达。但他也提到：“正因为我有着创作音乐的经验，我深知将信息融入音乐后所能传递的力量与魅力。因此，我决定通过为音乐填词的方式，来进一步传递这些信息。”此外，海外版本也请当地人员将信息翻译成符合各国语言习惯的歌词。
+  hook: 增田顺一：凭借创作音乐的经验，决定为片尾曲填词
+  zh: 本作的片尾曲加入了歌词。对此增田表示，他在《宝可梦 X·Y》中有几段想要传达给玩家的寄语，其中一部分已借由剧情等方式加以表现；但他接着说道：“凭借自己创作音乐的经验，我深知把（寄语）融入音乐所带来的传递力量与魅力。因此，我也决定通过为乐曲填词的方式，把这份心意传达出去。”（增田）顺带一提，海外版本也请当地团队将这份寄语译成了贴合各国语言习惯的歌词。
   ja: 本作では、エンディング曲で歌詞がついているが、これについては増田氏は、『ポケットモンスター Ｘ・Ｙ』では、伝えたいメッセージがいくつかあり、それらはストーリーなどでもいくつかは表現しているという。だが、「音楽を作っていた経験から、音楽に（メッセージを）乗せたことによって伝わる強さと魅力も知っています。ですから、音楽に歌詞をつけるということでも、メッセージを届けようと思いました」（増田氏）。ちなみに、海外版も、そのメッセージをその国に合った言葉で表現してもらっているという。
   lang: ja
   year: 2013
@@ -16741,11 +16754,10 @@ quotes:
   title: '[访谈翻译] 周刊 Fami通 独家专访：增田顺一与景山将太谈《宝可梦 X·Y》音频制作秘辛与卡洛斯法兰西音乐美学'
   score: 4
   why: 《宝可梦 X·Y》片尾曲首次加入歌词，增田说明这是为传递剧情之外的信息，海外版也按各国语言习惯翻译歌词。
-  more: 增田顺一与景山将太在本篇谈卡洛斯法兰西音乐美学；片尾曲歌词是《宝可梦》系列音频制作的一次变化。
+  more: 增田顺一与景山将太在横滨粉丝见面会上谈《宝可梦 X·Y》音乐制作；片尾曲填词是系列首次尝试。
   people:
   - 增田顺一
   - 景山将太
-  - 一之濑刚
   works:
   - 宝可梦 X·Y
   - 宝可梦 红·绿
