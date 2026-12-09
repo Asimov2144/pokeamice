@@ -699,8 +699,9 @@ body[data-era="2007"] {
     letter-spacing: 0.08em;
   }
   .search__toggle { color: #ffffff !important; }
+  .search__kbd { display: none; }
 
-  .greedy-nav .visible-links .masthead__menu-item { margin: 0 3px; }
+  .greedy-nav .visible-links .masthead__menu-item { margin: 0 2px; }
 
   /* The small rounded panel of the era, lit by a static highlight rather than
      by an animation. */
@@ -711,9 +712,9 @@ body[data-era="2007"] {
   .greedy-nav .hidden-links a {
     display: block;
     color: $era07-blue-dark !important;
-    font-size: 0.72em;
+    font-size: 0.7em;
     font-weight: 700;
-    padding: 5px 13px;
+    padding: 5px 9px;
     border: 1px solid rgba(255, 255, 255, 0.75);
     border-radius: 6px;
     background: linear-gradient(180deg, #ffffff 0%, $era07-sky 100%);
@@ -901,17 +902,18 @@ body[data-era="2011"] {
 
   .site-subtitle { color: #c3c9d1 !important; font-size: 0.62em; letter-spacing: 0.06em; }
   .search__toggle { color: #ffffff !important; }
+  .search__kbd { display: none; }
 
-  .greedy-nav .visible-links .masthead__menu-item { margin: 0 3px; }
+  .greedy-nav .visible-links .masthead__menu-item { margin: 0 2px; }
 
   /* the glossy tab: a gradient, a dark edge, a light lip along the top */
   .greedy-nav .visible-links a,
   .greedy-nav .hidden-links a {
     display: block;
     color: #ffffff !important;
-    font-size: 0.72em;
+    font-size: 0.7em;
     font-weight: 700;
-    padding: 6px 13px;
+    padding: 5px 9px;
     border: 1px solid $era11-frame-deep;
     border-radius: 6px;
     background: linear-gradient(180deg, #5d646e 0%, #3f454e 50%, #333941 51%, #2c3138 100%);
@@ -1058,7 +1060,7 @@ body[data-era="2014"] {
     backdrop-filter: none !important;
   }
 
-  .masthead__inner-wrap { max-width: 1160px; padding: 16px 28px; font-family: $era14-display; }
+  .masthead__inner-wrap { max-width: 1160px; padding: 14px 20px; font-family: $era14-display; }
 
   .greedy-nav { align-items: center; background: transparent !important; }
   .greedy-nav .site-title { flex: 0 1 auto; }
@@ -1067,9 +1069,9 @@ body[data-era="2014"] {
   .masthead .site-title {
     color: $era14-ink !important;
     font-family: $era14-display;
-    font-size: 1.25em;
+    font-size: 1.12em;
     font-weight: 800;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
   }
 
@@ -1077,13 +1079,14 @@ body[data-era="2014"] {
     color: $era14-ink-soft !important;
     font-size: 0.58em;
     font-weight: 400;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
   }
 
   .search__toggle { color: $era14-ink !important; }
+  .search__kbd { display: none; }
 
-  .greedy-nav .visible-links .masthead__menu-item { margin: 0 2px; }
+  .greedy-nav .visible-links .masthead__menu-item { margin: 0 1px; }
 
   /* sections in spaced capitals; the accent appears only as the rule under
      the one you are pointing at */
@@ -1091,11 +1094,11 @@ body[data-era="2014"] {
   .greedy-nav .hidden-links a {
     display: block;
     color: $era14-ink !important;
-    font-size: 0.66em;
+    font-size: 0.65em;
     font-weight: 700;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
-    padding: 9px 11px 7px;
+    padding: 8px 8px 6px;
     border: 0;
     border-bottom: 2px solid transparent;
     border-radius: 0;

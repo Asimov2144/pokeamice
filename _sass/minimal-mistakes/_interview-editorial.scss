@@ -1035,9 +1035,29 @@ $ed-measure: 704px;
   /* speaker filter from the shared script */
   .ed .parallel-text.is-filtering .parallel-text__block:not(.is-match-speaker) { opacity: 0.22; }
 
-  /* zen: the article alone */
+  /* zen: the article alone, with an explicit restore control */
   &.is-zen-mode .masthead,
   &.is-zen-mode .page__footer { display: none; }
+  .ed-zen-exit { display: none; }
+  &.is-zen-mode .ed-zen-exit {
+    display: inline-flex;
+    align-items: center;
+    position: fixed;
+    inset-block-start: 14px;
+    inset-inline-end: 16px;
+    z-index: 60;
+    padding: 6px 12px;
+    border: 1px solid $ed-rule-strong;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.94);
+    color: $ed-ink;
+    font-family: $ed-sans;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  }
+  &.is-zen-mode .ed-zen-exit:focus-visible { outline: 2px solid $ed-moon; outline-offset: 2px; }
 
   /* ---- dark theme, from the same button the other layout has ----------- */
   .ed[data-reading-theme="dark"] {

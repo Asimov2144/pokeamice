@@ -120,6 +120,8 @@ layout: default
         {% if current_index != nil and current_index > 0 %}{% assign previous_index = current_index | minus: 1 %}{% assign previous_post = chronological[previous_index] %}<a href="{{ previous_post.url | relative_url }}"><span>上一篇</span><strong>{{ previous_post.gf_entry_title | default: previous_post.title }}</strong></a>{% endif %}
         {% assign next_index = current_index | plus: 1 %}{% if current_index != nil and next_index < chronological.size %}{% assign next_post = chronological[next_index] %}<a href="{{ next_post.url | relative_url }}"><span>下一篇</span><strong>{{ next_post.gf_entry_title | default: next_post.title }}</strong></a>{% endif %}
       </nav>
+      {%- assign gf_legacy_year = page.date | date: "%Y" -%}
+      {% include_cached blog-related-shelf.html year=gf_legacy_year kind=blog_key %}
     {% endif %}
       </div>
 

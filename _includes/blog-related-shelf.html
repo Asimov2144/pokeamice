@@ -1,0 +1,75 @@
+{%- comment -%}
+Contemporaneous developer interviews & site routes for Game Freak blog posts
+(director column, LINE BLOG, staff blog, art blog). Invoked via include_cached
+keyed on (year, kind) so 709 blog posts only compute ~25 cached blocks total.
+{%- endcomment -%}
+{%- assign target_year = include.year | plus: 0 -%}
+{%- assign blog_kind = include.kind | default: "director" -%}
+{%- assign pool = site.posts | where: "layout", "interview-editorial" | where_exp: "p", "p.archive_type != 'media_feature'" -%}
+{%- assign picks = "" | split: "" -%}
+{%- if blog_kind == "director" or blog_kind == "lineblog" -%}
+  {%- assign focus_person = "增田顺一" -%}
+{%- elsif blog_kind == "art" -%}
+  {%- assign focus_person = "杉森建" -%}
+{%- else -%}
+  {%- assign focus_person = "" -%}
+{%- endif -%}
+{%- for pass in (1..4) -%}
+  {%- if picks.size >= 4 -%}{% break %}{%- endif -%}
+  {%- for candidate in pool -%}
+    {%- if picks.size >= 4 -%}{% break %}{%- endif -%}
+    {%- if picks contains candidate -%}{% continue %}{%- endif -%}
+    {%- assign cy = candidate.date | date: "%Y" | plus: 0 -%}
+    {%- assign gap = cy | minus: target_year | abs -%}
+    {%- if pass == 1 -%}
+      {%- if gap > 1 -%}{% continue %}{%- endif -%}
+      {%- if focus_person != "" -%}
+        {%- unless candidate.entities.people contains focus_person or candidate.interviewee contains focus_person -%}{% continue %}{%- endunless -%}
+      {%- endif -%}
+    {%- elsif pass == 2 -%}
+      {%- if gap > 1 -%}{% continue %}{%- endif -%}
+    {%- elsif pass == 3 -%}
+      {%- if gap > 3 -%}{% continue %}{%- endif -%}
+    {%- endif -%}
+    {%- assign picks = picks | push: candidate -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- capture gf_year_info %}{% include_cached crumb-year.html year=include.year %}{% endcapture -%}
+{%- assign gf_year_parts = gf_year_info | strip | split: "|" -%}
+{%- if gf_year_parts[1] == "1" -%}
+  {%- assign gf_year_url = "/timeline/" | append: include.year | append: "/" -%}
+{%- else -%}
+  {%- assign gf_year_url = "/search/?year=" | append: include.year -%}
+{%- endif -%}
+
+{%- if picks.size > 0 -%}
+<section class="gf-related" aria-label="延伸阅读" data-pagefind-ignore>
+  <div class="gf-related__head">
+    <span class="gf-related__eyebrow">Read on</span>
+    <h2>延伸阅读 · {{ include.year }} 年前后同期访谈与资料</h2>
+  </div>
+  <div class="gf-related__cards">
+    {%- for item in picks -%}
+      {%- assign item_outlet = item.publication | default: item.source_name | default: item.outlet | default: item.source.title | default: "" | split: "（" | first | split: "(" | first | strip -%}
+      {%- assign item_outlet_len = item_outlet | size -%}
+      {%- if item_outlet_len > 22 -%}{%- assign item_outlet = "" -%}{%- endif -%}
+      <a class="gf-related__link" href="{{ item.url | relative_url }}">
+        <article class="gf-related__card">
+          <span class="gf-related__kicker">{{ item.date | date: "%Y" }}{% if item_outlet != "" %} · {{ item_outlet }}{% endif %}</span>
+          <strong class="gf-related__name">{{ item.display_title | default: item.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " }}</strong>
+        </article>
+      </a>
+    {%- endfor -%}
+  </div>
+  <nav class="gf-related__routes" aria-label="站内快速导航">
+    <a href="{{ gf_year_url | relative_url }}">{{ include.year }} 年资料时间线</a>
+    {%- if blog_kind == "director" or blog_kind == "lineblog" -%}
+      <a href="{{ '/people/masuda-junichi/' | relative_url }}">增田顺一人物档</a>
+    {%- elsif blog_kind == "art" -%}
+      <a href="{{ '/people/sugimori-ken/' | relative_url }}">杉森建人物档</a>
+    {%- endif -%}
+    <a href="{{ '/search/?type=访谈翻译' | relative_url }}">全部访谈存档</a>
+    <a href="{{ '/search/' | relative_url }}">全站检索</a>
+  </nav>
+</section>
+{%- endif -%}

@@ -1,39 +1,43 @@
 {% assign current_entities = page.entities %}
 {% assign related_limit = include.limit | default: 4 %}
 {% assign related_count = 0 %}
+{% assign related_seen = "" | split: "" %}
+{% assign res_year = page.date | date: "%Y" | plus: 0 %}
 
-{% if current_entities.people or current_entities.works or current_entities.organizations or current_entities.events or page.relations.related_posts %}
-  <aside class="resource-related" aria-label="相关资料">
-    <div class="resource-related__header">
-      <span>Graph</span>
-      <strong>相关资料</strong>
-    </div>
+<aside class="resource-related" aria-label="相关资料" data-pagefind-ignore>
+  <div class="resource-related__header">
+    <span>Graph</span>
+    <strong>相关资料</strong>
+  </div>
 
-    <div class="resource-related__list">
-      {% if page.relations.related_posts %}
-        {% for related_url in page.relations.related_posts %}
-          {% assign related_post = site.posts | where: "url", related_url | first %}
-          {% unless related_post %}
-            {% for candidate in site.posts %}
-              {% assign decoded_url = candidate.url | url_decode %}
-              {% if decoded_url == related_url %}
-                {% assign related_post = candidate %}
-                {% break %}
-              {% endif %}
-            {% endfor %}
-          {% endunless %}
-          {% if related_post and related_count < related_limit %}
-            {% assign related_count = related_count | plus: 1 %}
-            <a href="{{ related_post.url | relative_url }}">
-              <span>手动关联</span>
-              <strong>{{ related_post.title }}</strong>
-            </a>
-          {% endif %}
-        {% endfor %}
-      {% endif %}
+  <div class="resource-related__list">
+    {% if page.relations.related_posts %}
+      {% for related_url in page.relations.related_posts %}
+        {% assign related_post = site.posts | where: "url", related_url | first %}
+        {% unless related_post %}
+          {% for candidate in site.posts %}
+            {% assign decoded_url = candidate.url | url_decode %}
+            {% if decoded_url == related_url %}
+              {% assign related_post = candidate %}
+              {% break %}
+            {% endif %}
+          {% endfor %}
+        {% endunless %}
+        {% if related_post and related_count < related_limit %}
+          {% assign related_count = related_count | plus: 1 %}
+          {% assign related_seen = related_seen | push: related_post %}
+          <a href="{{ related_post.url | relative_url }}">
+            <span>手动关联</span>
+            <strong>{{ related_post.display_title | default: related_post.title }}</strong>
+          </a>
+        {% endif %}
+      {% endfor %}
+    {% endif %}
 
+    {% if current_entities.people or current_entities.works or current_entities.organizations or current_entities.events %}
       {% for candidate in site.posts %}
         {% if candidate.url != page.url and related_count < related_limit %}
+          {% if related_seen contains candidate %}{% continue %}{% endif %}
           {% assign match_label = "" %}
           {% if current_entities.people and candidate.entities.people %}
             {% for item in current_entities.people %}
@@ -57,18 +61,35 @@
           {% endif %}
           {% if match_label != "" %}
             {% assign related_count = related_count | plus: 1 %}
+            {% assign related_seen = related_seen | push: candidate %}
             <a href="{{ candidate.url | relative_url }}">
               <span>{{ match_label }}</span>
-              <strong>{{ candidate.title }}</strong>
+              <strong>{{ candidate.display_title | default: candidate.title }}</strong>
             </a>
             {% if related_count >= related_limit %}{% break %}{% endif %}
           {% endif %}
         {% endif %}
       {% endfor %}
+    {% endif %}
 
-      {% if related_count == 0 %}
-        <p>已经记录关系字段，等待更多文章补充相同实体后自动生成关联。</p>
-      {% endif %}
-    </div>
-  </aside>
-{% endif %}
+    {% if related_count < related_limit %}
+      {% assign fallback_pool = site.posts | where: "layout", "interview-editorial" %}
+      {% for pass in (1..2) %}
+        {% if related_count >= related_limit %}{% break %}{% endif %}
+        {% for candidate in fallback_pool %}
+          {% if related_count >= related_limit %}{% break %}{% endif %}
+          {% if candidate.url == page.url or related_seen contains candidate %}{% continue %}{% endif %}
+          {% assign cy = candidate.date | date: "%Y" | plus: 0 %}
+          {% assign gap = cy | minus: res_year | abs %}
+          {% if pass == 1 and gap > 2 %}{% continue %}{% endif %}
+          {% assign related_count = related_count | plus: 1 %}
+          {% assign related_seen = related_seen | push: candidate %}
+          <a href="{{ candidate.url | relative_url }}">
+            <span>{{ candidate.date | date: "%Y" }} · 延伸阅读</span>
+            <strong>{{ candidate.display_title | default: candidate.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " }}</strong>
+          </a>
+        {% endfor %}
+      {% endfor %}
+    {% endif %}
+  </div>
+</aside>
