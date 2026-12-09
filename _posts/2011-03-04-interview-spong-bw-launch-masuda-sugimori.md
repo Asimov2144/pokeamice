@@ -12,7 +12,7 @@ tags:
 - '访谈'
 - 'Game Freak'
 - 'SPOnG'
-- '増田順一'
+- '增田顺一'
 - '杉森建'
 - '宝可梦 黑·白'
 - '第五世代'
@@ -23,7 +23,7 @@ publication: SPOnG（2011-03-04）
 source_kind: media_feature
 interviewer: SPOnG
 interviewee: 增田顺一、杉森建
-translator: PokeAmice（DeepSeek 初译）
+translator: PokeAmice（DeepSeek 初译 / 人工精校）
 original_lang: en
 translation_lang: zh-CN
 source:
@@ -41,78 +41,86 @@ entities:
 workflow:
   fetch: live
   translation: deepseek-chat
-  proofreading: pending
+  proofreading: manual-verified
   published: draft
 parallel_items:
 - type: image
   image: /assets/img/interviews/2011-03-04-interview-spong-bw-launch-masuda-sugimori/001.jpg
-  alt: 'Interview: Pokemon in Black and White with Junichi Masuda'
+  alt: 增田顺一与杉森建在《宝可梦 黑·白》伦敦首发夜合影
+  caption: 身着西装出席伦敦首发夜的增田顺一（左）与杉森建（右）
 - original: There�s a lot of love in this club. For Pokemon, that is. I�m sat in the middle of a VIP area of a Leicester Square bar about to chat to Game Freak�s Junichi Masuda and Ken Sugimori.
-  translation: 这个俱乐部里充满了爱。对宝可梦的爱。我坐在莱斯特广场一家酒吧的VIP区中央，即将与Game Freak的增田顺一和杉森建交谈。
-  note: 增田顺一和杉森建是Game Freak的核心成员，分别担任宝可梦系列的游戏总监和角色设计。
+  translation: 这间夜店里洋溢着满满的爱——对宝可梦的爱。我正坐在伦敦莱斯特广场一家酒吧的VIP区中央，准备采访GAME FREAK的增田顺一与杉森建。
+  note: 增田顺一和杉森建是GAME FREAK核心成员，分别担任《宝可梦 黑·白》的总监与美术总监。
 - original: A row of DS consoles frame a packed dancefloor full of Nintendo representatives, journalists and lucky competition winners eager to get their hands on Pokemon Black and White early.
-  translation: 一排DS主机环绕着挤满人的舞池，里面全是任天堂代表、记者和幸运的竞赛获胜者，他们迫不及待地想提前拿到《宝可梦 黑／白》。
+  translation: 一排DS主机环绕着人头攒动的舞池，场内满是任天堂代表、媒体记者和幸运的竞赛优胜者，人人都迫不及待地想抢先体验《宝可梦 黑·白》。
 - original: The moment I stepped into the venue, I was greeted by huge costumes of the three starter Pokemon - Tepig, Snivy and Oshawott - and immediately my inner child went squealing for a picture.
-  translation: 我一踏入会场，就看到了三只初始宝可梦——暖暖猪、藤藤蛇和水水獭——的巨大玩偶装，我内心的孩子立刻尖叫着要去拍照。
+  translation: 刚踏入会场，我就看到了三只最初的伙伴——暖暖猪、藤藤蛇和水水獭的巨型玩偶装，我心底的童心顿时按捺不住，吵着要去合影。
 - original: That excitement soon turned into an intense, overwhelming feeling of nerves as I speak with director Masuda-san and designer Sugimori-san. But the developers must have been equally as nervous as to how fans would react to this new, rebooted version.
-  translation: 当我与总监增田先生和设计师杉森先生交谈时，那种兴奋很快变成了一种强烈、压倒性的紧张感。但开发者们对于粉丝会如何反应这个全新的重启版本，肯定也同样紧张。
+  translation: 然而等到真的与总监增田先生、设计师杉森先生对话时，这份兴奋很快化作排山倒海的紧张感。不过，面对这部全面重启的新作，开发者们对于粉丝的反响想必同样忐忑。
 - original: For a start, there were a few challenges involved in bringing the series back to its roots in Black and White. �It was very difficult this time around, because we actually broke down absolutely everything the games had in the past and tried to rebuild it. That process was quite hard,� Masuda mused.
-  translation: 首先，在《黑／白》中将系列带回根源涉及一些挑战。“这次非常困难，因为我们实际上把游戏过去的一切都彻底拆解，并试图重建它。那个过程相当艰难，”增田沉思道。
+  translation: 首先，要在《黑·白》里让系列回归原点，本身就充满挑战。“这一次非常困难，因为我们几乎把系列过去的一切都彻底拆解，再重新搭建起来。那个过程着实不易。”增田沉吟道。
 - type: image
   image: /assets/img/interviews/2011-03-04-interview-spong-bw-launch-masuda-sugimori/002.jpg
-  alt: 'Interview: Pokemon in Black and White with Junichi Masuda'
+  alt: 记者与暖暖猪、藤藤蛇、水水獭巨型玩偶装合影
+  caption: 首发夜现场的暖暖猪、藤藤蛇与水水獭巨型玩偶装
 - original: With a development time of around four years, it seems that the team had got the balance right - gone are the extraneous and convoluted things like Poffin making and underground exploration, replaced with a heavier emphasis on adventure and story-based play.
-  translation: 开发时间大约四年，团队似乎找到了正确的平衡——制作宝芬和地下探险等多余而复杂的内容消失了，取而代之的是更强调冒险和基于故事的玩法。
+  translation: 历经约四年开发，团队似乎拿捏住了恰当的平衡——制作宝芬、地下探险这类繁复冗杂的旁支玩法被舍弃，取而代之的是更侧重冒险与剧情的体验。
 - original: But for all the good work Game Freak has done in cutting the chaff here, is there a danger of things slowly inching back to the confusing and arduous world of mandatory fashion shows to complete your Pokedex? Just as I asked this, a representative for the Pokemon Company said, �I don�t think that�s the point, it�s not that it got too confusing. That�s not the point of Black and White�s existence,� before asking the translator to rephrase my question to a simple �Why did you decide to reboot the franchise?�
-  translation: 但是，尽管Game Freak在删减冗余内容方面做得很好，是否存在一种危险，即事情会慢慢回到为了完成宝可梦图鉴而必须参加时装秀的那种令人困惑和艰巨的世界？就在我问这个问题时，宝可梦公司的一位代表说：“我不认为那是重点，并不是它变得太令人困惑了。那不是《黑／白》存在的意义，”然后要求翻译把我的问题改述为一个简单的“你们为什么决定重启这个系列？”
+  translation: 不过，即便GAME FREAK此次大刀阔斧地去除了冗余内容，未来会不会又慢慢滑回那种为了补全宝可梦图鉴而不得不参加选美时装秀的繁琐境地？我刚抛出这个问题，宝可梦公司的一位公关代表便打断道：“我觉得重点不在这里，并不是过去变得太繁杂了，那并非《黑·白》诞生的意义。”随后要求翻译把我的问题简化为：“你们为什么决定重启这个系列？”
 - original: The translator asked me if this was what I wanted to ask. Um, sure, I guess. Pretty sure I didn�t have much of a choice in the matter.
-  translation: 翻译问我这是否是我想问的。嗯，当然，我想是吧。我很确定我在这件事上没什么选择。
+  translation: 翻译问我这是不是我想问的意思。嗯，行吧，我大概也没什么选择的余地。
 - type: image
   image: /assets/img/interviews/2011-03-04-interview-spong-bw-launch-masuda-sugimori/003.jpg
-  alt: 'Interview: Pokemon in Black and White with Junichi Masuda'
+  alt: 伦敦首发活动现场的《宝可梦 黑·白》主题展台
+  caption: 伦敦莱斯特广场的《宝可梦 黑·白》首发活动现场
 - original: Masuda said that the studio�s reasoning for rebooting the franchise was he wanted everybody to begin from the same starting line. �There are kids who have played Diamond and Pearl, and adults who grew up with Red and Blue. When you get these players to battle, some may know more about each other�s weaknesses than others. We wanted everyone to start from scratch and lead a team that they had never experienced before.�
-  translation: 增田说，工作室重启这个系列的原因是他希望每个人都从同一条起跑线开始。“有些孩子玩过《钻石／珍珠》，有些成年人是伴随着《红／蓝》长大的。当你让这些玩家对战时，有些人可能比其他人更了解彼此的弱点。我们希望每个人都从零开始，带领一支他们从未体验过的队伍。”
+  translation: 增田表示，工作室决定重启系列，是想让所有玩家站上同一起跑线。“有些孩子玩过《钻石·珍珠》，有些成年人则是伴着《红·蓝》长大的。他们对战时，老手往往比别人更熟悉各种属性弱点。我们希望大家都能从零开始，率领一支前所未见的全新队伍。”
 - original: My thoughts turned to the role of the home console in general when it comes to the Pokemon franchise - Game Freak has always said that the main adventure games will be exclusive to handheld platforms like the Nintendo DS, so how does the Wii fit in on the grand scheme of things? Are games like Pokemon Snap and Battle Revolution the only products fit for the home? Perhaps not...
-  translation: 当谈到宝可梦系列时，我的思绪转向了家用主机的一般角色——Game Freak一直表示，主要的冒险游戏将仅限于任天堂DS等掌机平台，那么Wii在宏大计划中处于什么位置？像《宝可梦随乐拍》和《战斗革命》这样的游戏是唯一适合家用的产品吗？也许不是……
+  translation: 接着我的思绪转到了家用主机在宝可梦版图中的定位——GAME FREAK一向强调正统冒险作品只会在任天堂DS这类掌机平台推出，那么Wii在整体布局中又处于什么位置？难道只有《宝可梦 随乐拍》和《宝可梦 对战革命》这类衍生作才适合客厅？或许未必……
 - original: -1- 2   next >>
   translation: -1- 2   下一页 >>
+  hidden: true
 - type: image
   image: /assets/img/interviews/2011-03-04-interview-spong-bw-launch-masuda-sugimori/004.jpg
-  alt: 'Interview: Pokemon in Black and White with Junichi Masuda'
+  alt: 增田顺一登上伦敦首发夜舞台
+  caption: 增田顺一在《宝可梦 黑·白》伦敦首发夜登台互动
 - original: �The reason the series stays on portable consoles is because you can instantly exchange Pokemon with others, and that�s one of the core elements of the franchise,� Masuda revealed. �And a lot of those fellow players tend to be near you. For home consoles, most of the time players tend to use WiFi Connection to interact with those much farther away.
-  translation: “这个系列一直留在掌机上，是因为你可以即时与他人交换宝可梦，而这是这个品牌的核心要素之一，”增田透露。“而且很多这样的玩家往往就在你附近。对于家用主机，大多数时候玩家倾向于使用WiFi连接与距离远得多的人互动。”
+  translation: “正统系列之所以坚守掌机平台，是因为你能随时随地与他人交换宝可梦，这正是系列的核心要素之一，”增田透露，“而且这些同好大多就在你身边。换成家用主机，玩家大多是靠Wi-Fi连接去和远方的人互动。”
 - original: �If we do put the franchise on home consoles it would need to be in such a way that you could maybe play with others in the same area. That�s the kind of element we could introduce for the home experience, just like the Pokemon Wii games we have developed in the past.�
-  translation: “如果我们真的把这个系列放到家用主机上，那它需要以某种方式让你能和同一区域的人一起玩。这就是我们可以在家用体验中引入的那种要素，就像我们过去开发的宝可梦Wii游戏那样。”
+  translation: “如果我们真要把系列搬上家用主机，也必须做成能与身处同一空间的人共同游玩的形式。这才是我们希望为客厅体验融入的要素，就像过去在Wii上推出的那些宝可梦游戏一样。”
 - original: Naturally, if you think of one of the defining aspects of Pokemon, it�s in its connectivity with people whether they�re near or far. With the Nintendo 3DS just around the corner, the means of interacting with other players becomes more sophisticated.
-  translation: 自然，如果你想到宝可梦的决定性方面之一，那就是它与人的连接，无论他们近在咫尺还是远在天边。随着任天堂3DS即将推出，与其他玩家互动的方式变得更加精细。
+  translation: 显而易见，无论相隔远近，人与人之间的联结正是宝可梦最鲜明的特质之一。随着任天堂3DS发售在即，玩家间的互动手段也将变得更加丰富精细。
 - original: �The many different ways of engaging in wireless connectivity is something we would like to take advantage of in the 3DS,� Masuda hinted. Perhaps StreetPass will be a factor - and although nothing was said of the AR capabilities of the upcoming handheld, if a future Pokemon game failed to involve an interactive tie-in with the Trading Card Game I�ll eat my trainer�s cap.
-  translation: “在3DS上，我们想利用多种不同的无线连接方式，”增田暗示道。也许StreetPass会是一个因素——尽管关于这款即将推出的掌机的AR功能只字未提，但如果未来的宝可梦游戏没有与集换式卡牌游戏进行互动联动，我就把我的训练家帽子吃掉。
-  note: StreetPass是任天堂3DS的近距离通信功能，两台主机靠近时可自动交换数据。
+  translation: “我们很想充分利用3DS提供的多种无线连接方式，”增田暗示道。擦肩通信（StreetPass）或许会是一大看点——尽管访谈中对新掌机的AR功能只字未提，但如果未来的宝可梦游戏没有与集换式卡牌游戏结合做出AR互动玩法，我当场把我的训练家帽子吃下去。
+  note: 擦肩通信（StreetPass）是任天堂3DS的近距离通信功能，两台主机靠近时可自动交换数据。
 - type: image
   image: /assets/img/interviews/2011-03-04-interview-spong-bw-launch-masuda-sugimori/005.jpg
-  alt: 'Interview: Pokemon in Black and White with Junichi Masuda'
+  alt: 《宝可梦 黑·白》伦敦首发夜舞台表演
+  caption: 伦敦首发夜现场的舞台音乐表演
 - original: Unfortunately, I wasn�t able to pick the director�s brains about the state of the games industry - with Game Freak rejecting the idea of a Pokemon MMO and the world seeming to gravitate towards social networking, I was curious how he sees games (including Pokemon) evolving over time.
-  translation: 遗憾的是，我未能就游戏行业的现状探询这位总监的想法——在Game Freak否决了宝可梦MMO的想法、而世界似乎正被社交网络吸引之际，我很好奇他如何看待游戏（包括宝可梦）随时间演变。
+  translation: 遗憾的是，我没能就游戏行业的现状请教这位总监的看法——既然GAME FREAK已经否决了宝可梦MMO的构想，而整个世界又越来越偏向社交网络，我其实很好奇他认为电子游戏（包括宝可梦在内）未来会如何演变。
   note: MMO指大型多人在线游戏。
 - original: Apparently, �that�s not really a question for Game Freak,� according to the Pokemon Company representative. I was instead encouraged to ask questions that would probably have been better answered in a press release.
-  translation: 据宝可梦公司的代表说，“那其实不是该问Game Freak的问题”。我反而被鼓励去问那些或许更适合在新闻稿中回答的问题。
+  translation: 然而在宝可梦公司代表看来，“那其实不算该问GAME FREAK的问题”。对方反而示意我多提些更适合出现在新闻通稿里的问题。
 - original: As a result, I didn�t end up getting much, if any, of Masuda�s enthusiasm throughout the interview. Which is a shame when you have a rare opportunity to speak to a key developer behind one of the world�s best-loved gaming franchises. Sticking to safe answers and towing very heavily to the company line may seem like a good idea for PR and business, but it doesn�t do much to communicate a respected developer�s personality.
-  translation: 结果，在整个采访中，我几乎没有感受到增田的任何热情。当你难得有机会与世界上最受喜爱的游戏品牌之一背后的关键开发者交谈时，这实在令人遗憾。坚持安全的回答、严格遵循公司口径，对公关和生意来说或许是个好主意，但这无助于传达一位受人尊敬的开发者的个性。
+  translation: 结果整场采访下来，我几乎没能感受到增田流露多少热情。难得有机会对话全球最受喜爱游戏系列背后的核心人物，这着实令人惋惜。固守滴水不漏的安全答复、严格紧跟官方口径，在公关和商业层面或许稳妥，却很难传达出一位受人尊敬的开发者的真实个性。
 - type: image
   image: /assets/img/interviews/2011-03-04-interview-spong-bw-launch-masuda-sugimori/006.jpg
-  alt: 'Interview: Pokemon in Black and White with Junichi Masuda'
+  alt: 记者与皮卡丘巨型玩偶装合影
+  caption: 现场的皮卡丘巨型玩偶装
 - original: Regardless, I can tell that Masuda�s happiness at the franchise�s colossal success is genuine, even underneath the uncompromising business poker face and the sharp executive suit. �I�m really surprised at just how far the brand has come,� he tells me, indicating his pleasure at seeing a large number of fans enjoying the new game and his excitement for having a battle against one lucky competition winner.
-  translation: 无论如何，我能看出增田对这个品牌巨大成功的喜悦是真诚的，即便在那毫不妥协的商业扑克脸和笔挺的高管西装之下也是如此。“我真的很惊讶这个品牌已经走到了这么远，”他告诉我，表示他很高兴看到大量粉丝享受新游戏，也很兴奋能与一位幸运的比赛获胜者对战。
+  translation: 话虽如此，即便藏在一副一丝不苟的商务扑克脸和笔挺高管西装之下，我仍能看出增田对系列巨大成功的喜悦是发自内心的。“我真的很惊讶这个品牌能走到今天这一步。”他对我说，并表示很高兴看到这么多粉丝喜爱新作，也很期待与一位幸运的竞赛优胜者切磋对战。
 - original: His favourite Pokemon? �I won�t get to use him in this battle, but I really like Victini.�
-  translation: 他最喜欢的宝可梦？“这场对战中我不会用到它，但我真的很喜欢比克提尼。”
-  note: 比克提尼是《宝可梦 黑／白》中登场的幻之宝可梦。
+  translation: 至于他最喜欢的宝可梦？“虽然这场对战里派不上它，但我真的很喜欢比克提尼。”
+  note: 比克提尼是《宝可梦 黑·白》中登场的幻之宝可梦。
 - original: Pokemon Black and White is out today. SPOnG�s review will be coming soon, but here�s a hint - it�s good.
-  translation: 《宝可梦 黑／白》今日发售。SPOnG 的评测即将发布，不过先给个提示——它很不错。
+  translation: 《宝可梦 黑·白》已于今日发售。SPOnG的评测即将上线，先剧透一句——它非常出色。
   note: SPOnG 是英国的电子游戏新闻网站。
 - original: << prev    1 -2-
   translation: << 上一页     1 -2-
-dek: 增田顺一与杉森建谈《宝可梦 黑／白》重启、掌机社交与比克提尼。
-summary: 2011年《宝可梦 黑／白》伦敦首发夜，SPOnG在莱斯特广场酒吧专访GAME FREAK总监增田顺一与设计师杉森建。增田称本作开发约四年，将过去作品要素全部推倒重建，剥离宝芬制作、地下探险等机制，让玩家从同一起跑线出发。他解释系列坚守掌机是因身边即时交换是核心，家用主机需支持同空间游玩，并提到希望利用3DS多种无线连接。增田还表示最喜欢比克提尼，并期待与竞赛赢家对战。
+  hidden: true
+dek: SPOnG 伦敦首发夜访谈增田顺一（杉森建同行），谈《宝可梦 黑·白》推倒重建、掌机社交与比克提尼。
+summary: 2011年《宝可梦 黑·白》伦敦首发夜，SPOnG 在莱斯特广场的派对现场采访了 GAME FREAK 总监增田顺一（杉森建亦在场）。增田表示团队推倒并重建了系列的过往要素，希望所有玩家从同一起跑线出发；他解释正统系列坚守掌机是因为随时与身边人交换宝可梦是核心乐趣，若登陆家用主机也需保留同空间互动的体验，并期待运用3DS的多种无线通信功能。文章最后，增田表示最喜欢的宝可梦是比克提尼，并期待与现场获胜粉丝对战。
 topics:
 - 海外媒体专访
 - 开发流程

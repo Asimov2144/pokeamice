@@ -274,7 +274,7 @@ quotes:
   reported: true
   kind: question
   hook: 《皮卡丘你好吗》的语音识别开发花了多久？
-  zh: 《皮卡丘你好吗》是Ambrella的第一部作品。开发周期实际上大约两年。我们决定用声音来做游戏，于是从思考用什么机制来识别语音开始。不只是软件，还要考虑硬件，开发接口。我们一边做各种原型，一边围绕语音识别系统反复试制。制作人石原先生提出“把皮卡丘做成角色”的建议，从那时到完成，花了一年多一点。
+  zh: 《皮卡丘你好吗》是Ambrella的处女作，实际开发周期大约两年。既然决定用声音来做游戏，我们便从研究语音识别的原理起步，不仅考虑软件，还要兼顾硬件、开发接口，一边做各种原型，一边围绕语音识别系统反复试制。后来制作人石原先生提议“不如用皮卡丘当角色”，从那之后到最终完工，又花了一年出头。
   ja: 「ピカチュウげんきでちゅう」は アンブレラの最初の作品になります。 開発期間は実質２年くらいです。 声を使ってゲームを作ろうということで、 まずはどういう仕組みで音声を認識するのか、と 考えるところからスタートして。 ソフトとしてだけではなく、ハードウェアを考えて、 インターフェイスを開発して。 さまざまなプロトタイプを作りながら 音声認識のシステムについて、試作を重ねていきました。 プロデューサーの石原さんから 「ピカチュウをキャラクターに」というご提案をいただき、 そこから完成までが、１年ちょっとかかっています。
   lang: ja
   year: 1999
@@ -285,7 +285,7 @@ quotes:
   why: 小泽宗明说明这是Ambrella第一部作品，开发约两年，从思考语音识别机制、做硬件接口与原型开始，石原提出把皮卡丘做成角色后又花了一年多。
   more: 第2回主要请教语音识别系统的话题，可对照第37、39、43节关于VRS与识别词数的说明。
   people:
-  - 小澤宗明
+  - 小泽宗明
   works:
   - 皮卡丘你好
   links: []
@@ -296,7 +296,7 @@ quotes:
   reported: true
   kind: question
   hook: 皮卡丘能听懂多少词？
-  zh: 作为皮卡丘能听懂意思的词，我想大概放进了200到300个。作为这个游戏的世界观，我们觉得能分辨这么多词就好了，于是放进去，结果碰巧是这个数量，从语音识别的技术上说，还能再多加很多很多，所以这个数字本身没什么大意义。只是在这个游戏里，像“现在这个情况下希望它分辨出‘胡萝卜’这个词”这样的场景模式数，恰好是这么多而已。
+  zh: 皮卡丘能听懂意思的词，大概录了200到300个吧。只是按这款游戏的世界观，觉得它能听懂这些词差不多就够了，凑巧就是这个数。单论语音识别技术，词量想加多少都能加，所以这个数字本身没什么特别意义——只不过在这款游戏里，像“眼下这幕希望它能听懂‘胡萝卜’”之类的情境加起来，刚好就这么多罢了。
   ja: ピカチュウに意味のわかる言葉として 200〜300くらいは入れてあると思うんですけれども。 このゲームの世界観として、 これぐらいの言葉を聞き分けられるといいだろうな、 と思って入れたのが たまたまそれくらいの数だったっていうだけで、 音声認識の技術的には、まだまだもっともっと いくらでも増やせるし、 だからその数自体にはたいした意味はないですね。 どうしても、今、このケースでは 「ニンジン」っていう言葉を聞き分けてほしい、という 場面のパターン数として、このゲームの場合、 そのくらいの数だったということです。
   lang: ja
   year: 1999
@@ -307,7 +307,7 @@ quotes:
   why: 小泽说作为皮卡丘能听懂意思的词大概放进200到300个，这是由游戏场景模式数决定的，技术上还能加更多。
   more: 可与第39节关于「皮卡丘」和「ギザジュウ」谐音误识别的说明一起看。
   people:
-  - 小澤宗明
+  - 小泽宗明
   works:
   - 皮卡丘你好
   links: []
@@ -318,7 +318,7 @@ quotes:
   reported: true
   kind: quote
   hook: 小泽：发售前3个月拿去任天堂时，皮卡丘只是迷茫地徘徊
-  zh: 在发售前3个月，也就是本该完成母盘的2个月前那个阶段，拿去给任天堂看的时候，在一排排道具当中，皮卡丘不知怎么的，只是在那儿迷茫地徘徊而已（笑）。大家看着它，脸上都写着“这东西到年底前完不成吧”，可我们却说着“不，能完成的”。看到那个样子，谁都不会觉得绝对能完成。9月左右还是那种状态，但从那时起用2个月完成它的自信，至少我们家的程序员是有的。不过，设计师们心里大概还是有点担心的（笑）。
+  zh: 发售前3个月，也就是距离必须交母盘只剩2个月的时候，我们拿去给任天堂看，结果在一排排道具中间，皮卡丘莫名其妙就只是在那儿干转悠、一脸迷茫（笑）。在场众人看得满脸写着“这玩意儿年底前肯定做不完吧”，我们却嘴硬说“不，来得及”。换谁看了那副模样，都不会信能做完。到9月左右还是那副样子，但至少我们这边的程序员有信心在剩下的两个月里完工——至于设计师们，心里大概还是捏了把汗吧（笑）。
   ja: 発売される３ヶ月前のこと、つまり、 マスターが出来てなければいけない２ヶ月前の段階で、 任天堂に見せにいったときには、 アイテムがずらっと並んでるなかで、 ピカチュウは、なんだかもう、 ただ迷ってるだけだった（笑）。 これが年末までに完成することはないよなーって顔で みんなが見ていて、でもぼくたちは 「いや、出来るんですよ」とかって言いながら。 あれを見たら、誰も絶対に出来るとは思わないですよ。 ９月頃でもまだそんな状態だったんですが、 そこから２ヶ月間で完成させる自信が、 少なくともうちのプログラマーにはありました。 でも、デザイナーなんかは、 内心ちょっと心配だったと思います（笑）。
   lang: ja
   year: 1999
@@ -329,7 +329,7 @@ quotes:
   why: 小泽回忆本该完成母盘的2个月前给任天堂看时，皮卡丘在一排排道具中只是徘徊，旁人都不觉得能完成，团队却坚持能完成。
   more: 内山先生在第61节补充当时一起去京都，大概谁都不觉得能完成。
   people:
-  - 小澤宗明
+  - 小泽宗明
   works:
   - 皮卡丘你好
   links: []
@@ -1747,7 +1747,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：开发约一年，含准备期共三年
-  zh: 如果从作为游戏开始制作算起……大约是一年左右。若把此前的准备期等也算进去，结果大概花了三年左右吧。工作人员在Ambrella有14人，此外还请外部人士帮忙，那些人就更多了。
+  zh: 从正式作为游戏投入制作算起，大约花了一年；如果连同此前筹备期也算进去，前前后后大概用了三年吧。开发成员在Ambrella这边有14人，加上外部协作人员，总人数就更多了。
   ja: ゲームとして作り始めた…というと、約一年ほどです。それ以前の準備期間等も含めると、結局三年ほどかかっているんじゃないでしょうか。スタッフはアンブレラに14名、その他にやってもらった外部の人たちなんかは、もっとたくさんいます。
   lang: ja
   year: 2003
@@ -1755,18 +1755,18 @@ quotes:
   publication: 任天堂官网「N.O.M」2003年8月号
   title: N.O.M 2003年8月号：GC《宝可梦频道》开发访谈——石原恒和、小澤、松村
   score: 5
-  why: 给出《宝可梦频道》开发周期的具体数字，并披露Umbrella内部14人、外部协助更多的团队规模。
-  more: 同篇小澤宗明提到首次在GC上制作软件、什么都不懂，可对照看开发难点。
+  why: 给出《宝可梦频道》开发周期的具体数字，并披露Ambrella内部14人、外部协助更多的团队规模。
+  more: 同篇小泽宗明提到首次在GC上制作软件、什么都不懂，可对照看开发难点。
   people:
-  - 小澤宗明
-  - 松村憲男
+  - 小泽宗明
+  - 松村宪男
   - 石原恒和
   works:
   - 宝可梦频道
-  note: Umbrella是宝可梦相关开发公司，石原恒和时任社长。
+  note: Ambrella（アムブレラ）是开发《皮卡丘你好吗》《宝可梦频道》等作品的公司，代表为小泽宗明。
   links:
   - type: person
-    name: 小澤宗明
+    name: 小泽宗明
     slug: ozawa-muneaki
 - id: 2003-08-01-interview-nom-2003-pokemon-channel-staff#23
   post: 2003-08-01-interview-nom-2003-pokemon-channel-staff
@@ -1775,7 +1775,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：本想写「电视游戏」，被工作人员否决
-  zh: 决定游戏类型的时候，我本想写“电视游戏”的。结果工作人员说“那样的话意思不明白，不行！”，最后就变成了“交流”。我还说了“不是不明白啊，就是‘电视游戏’！”呢。所以其实本来是“电视游戏”（笑）。
+  zh: 定游戏类型的时候，我本来想写“电视游戏”的。结果工作人员反对说“那样意思不明白，不行！”，最后才改成了“交流”。我当时还争辩说“怎么会不明白，本来就是‘电视游戏’嘛！”，所以它其实本来是“电视游戏”（笑）。
   ja: ゲームジャンルを決めるとき、僕は"テレビゲーム"って入れたかったんですよ。そしたら、スタッフに「それじゃ意味がわかりませんからダメです！」って言われて、結局"コミュニケーション"になりました。「わからなくないよ、"テレビゲーム"だ！」って言ったんですけどね。だから本当は"テレビゲーム"なんです(笑)。
   lang: ja
   year: 2003
@@ -1786,8 +1786,8 @@ quotes:
   why: 游戏类型最终定为「交流」，石原本人原意是「电视游戏」，反映这款软件定位上的分歧。
   more: 同篇石原提到电视、游戏、网络、纸媒这些「媒体」与人如何关联的大主题。
   people:
-  - 小澤宗明
-  - 松村憲男
+  - 小泽宗明
+  - 松村宪男
   - 石原恒和
   works:
   - 宝可梦频道
@@ -1799,7 +1799,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：换台必定从节目开头开始
-  zh: 比如说，平时看电视的时候，会频繁换台吧。但如果在游戏里也这么做，玩家就可能把每个节目都只看个半截。在电视上这很普通，但这终究是游戏，那样的话就不好懂了。所以，我们按节目分别做了调整，换台时必定从开头开始，或者反过来，必定从换台前相同的地方继续。
+  zh: 比如平时看电视时，大家总会频繁换台吧。但在游戏里如果也照搬这点，玩家很可能把所有节目都看得半途而废。看电视时这很正常，可这终究是游戏，那样会让人摸不着头脑。因此我们针对不同节目分别做了调整：有的换台后必定从头播放，有的则会接着换台前的进度继续播。
   ja: 例えば、普段テレビを観ているときって、チャンネルをしょっちゅう変えますよね。だけどそれをゲームのなかでやってしまうと、プレイヤーは番組を全部、中途半端な状態で観ることになりかねません。テレビならそれが普通なんですが、これはあくまでゲームだから、それだと分かりづらいですよね。ですので、いつチャンネルを変えたら必ず冒頭から始まったり、逆に必ず変える前と同じところから始まったりするように、番組ごとに調整しています。
   lang: ja
   year: 2003
@@ -1808,16 +1808,16 @@ quotes:
   title: N.O.M 2003年8月号：GC《宝可梦频道》开发访谈——石原恒和、小澤、松村
   score: 4
   why: 为适应游戏而调整电视式换台逻辑，避免玩家只看半截节目，是具体的设计决定。
-  more: 同篇小澤宗明说皮卡丘是连接「画面里还有一台电视」这种不可思议状态的存在。
+  more: 同篇小泽宗明说皮卡丘是连接「画面里还有一台电视」这种不可思议状态的存在。
   people:
-  - 小澤宗明
-  - 松村憲男
+  - 小泽宗明
+  - 松村宪男
   - 石原恒和
   works:
   - 宝可梦频道
   links:
   - type: person
-    name: 小澤宗明
+    name: 小泽宗明
     slug: ozawa-muneaki
 - id: 2003-11-01-interview-nom-2003-pokemon-colosseum-staff#5
   post: 2003-11-01-interview-nom-2003-pokemon-colosseum-staff
@@ -11877,7 +11877,7 @@ quotes:
   reported: false
   kind: quote
   hook: 太田哲司：回老家，家人正用IR交换宝可梦
-  zh: 回老家一看，家人正在用IR交换宝可梦，通信的门槛已经相当低了。
+  zh: 我回老家时看到家人在用红外线交换宝可梦，通信门槛确实降得很低了。
   ja: 実家に帰ったら、家族がIRでポケモン交換をしていて、通信の敷居はかなり下がっています。
   lang: ja
   year: 2011
@@ -11886,7 +11886,7 @@ quotes:
   title: 週刊ファミ通 No.1153「通信開発のウラ側を公開！！」太田哲司・大森滋インタビュー（摘录）
   score: 4
   why: 以家人日常使用IR交换的见闻，说明通信门槛已经降到很低，是《黑·白》通信设计目标落地的具体例证。
-  more: 同篇太田哲司提到以擦肩通信为首，人聚集越多乐趣越扩大。
+  more: 同篇太田哲司提到以瞬间交错通信为首，人聚集越多乐趣越扩大。
   people:
   - 太田哲司
   - 大森滋
@@ -11903,7 +11903,7 @@ quotes:
   reported: false
   kind: quote
   hook: 森本茂树：削弱大爆炸，因双打博弈过多
-  zh: 我们认为，到目前为止的系列，对战系统已经在一定程度上接近完成形了。这次的一个主题，是在既有玩法之外提出新的玩法。另外就是对战平衡的调整。我们把以往过强的招式稍微削弱了威力，相反，让不太被使用的招式变得更好用，做了这样的调整。例如在双打对战中，大爆炸和守住之间的博弈往往过多，所以削弱了大爆炸的威力。
+  zh: 我们觉得系列至今的对战系统已大致趋近完成形态。这次的主题之一，是在既有玩法之外提供新的玩法。另一点是对战平衡调整：以往过强的招式略微削弱威力，相对地，少有人用的招式则调得更好用。比如双打对战里，“大爆炸”和“守住”的博弈往往太多，于是我们削弱了“大爆炸”的威力。
   ja: これまでのシリーズで、バトルシステムはある程度、完成形に近付いていると考えています。今回は、既存の遊び方に加えて、新しい遊び方を提案することが、一つのテーマでした。あとはバトルバランスの調整ですね。今までの技で強すぎたものは少し威力を弱めたり、逆にあまり使われていなかった技の使い勝手をよくしたり、という調整を加えています。例えばダブルバトルでは、だいばくはつとまもるの駆け引きが多くなりがちだったので、だいばくはつの威力を弱めました。
   lang: ja
   year: 2011
@@ -11927,8 +11927,8 @@ quotes:
   speaker: 田谷正夫
   reported: false
   kind: quote
-  hook: 田谷正夫：轮转对战是为初学者能赢而加
-  zh: 关于三打对战，开发之初我们很留意的是：招式的演出能不能正常显示在画面上，处理速度能不能跟上。研究之后觉得这方面总算能过关，刚放下心来，就有人提出“想加入初学者也能赢的要素”。于是，作为通过引入运气要素来让初学者获胜可能性更高的规则加入的，就是轮转对战。
+  hook: 田谷正夫：轮盘对战是为新手能赢而加
+  zh: 关于三打对战，开发初期我们很担心招式演出能否正常显示在画面上、处理速度跟不跟得上。研究后总算确认能够过关，刚松了口气，又冒出“想加入新手也能赢的要素”的提议。于是我们引入运气成分，设计了让新手也更有机会获胜的规则——这就是轮盘对战。
   ja: トリパについては開発当初、技の演出がちゃんと画面に出るのか、処理が間に合うのか、という部分に気を使っていました。研究の結果、そこは何とかクリアーできそうだな、と安心していたところに、「初心者でも勝てる要素を入れたい」という話が出てきたのです。そこで、運の要素を取り入れることで初心者でも勝つ可能性が高くなるルールとして入れ込んだのが、ローテーションバトルです。
   lang: ja
   year: 2011
@@ -11936,8 +11936,8 @@ quotes:
   publication: 週刊Fami通 No.1155
   title: 週刊Fami通 No.1155「比克提尼也大吃一惊！开发团队讲述对战的秘密」：森本茂树、田谷正夫、岩尾和昌谈三打对战、轮转对战、大爆炸削弱与梦特性
   score: 4
-  why: 披露轮转对战的设计动机：在确认三打对战演出与处理速度过关后，为让初学者也有胜机而引入运气要素。
-  more: 田谷正夫还称三打是双打的进化形、策略性高，与轮转对战形成对照。
+  why: 披露轮盘对战的设计动机：在确认三打对战演出与处理速度过关后，为让新手也有胜机而引入运气要素。
+  more: 田谷正夫还称三打是双打的进化形、策略性高，与轮盘对战形成对照。
   people:
   - 森本茂树
   - 田谷正夫
@@ -11956,7 +11956,7 @@ quotes:
   reported: false
   kind: quote
   hook: 森本茂树：梦特性是为给对战增添新趣味
-  zh: 由于此前系列的积累，已经出现了相当多的特性、招式和属性，我们认为今后再给能力添加新的要素会很困难。在这样的情况下，思考怎样才能给对战增添新的趣味，这就是结果。如果能通过给现有的宝可梦赋予新的特性，让对战的选择更加宽广，我会很高兴。
+  zh: 系列一路积累下来，特性、招式和属性都已经相当多了，我们觉得今后很难再往能力层面叠加新要素。于是反复思考还能如何为对战增添新意，最终得出了这个方案。如果给既有的宝可梦赋予新特性，能让对战战术变得更加丰富，我会很开心。
   ja: これまでのシリーズの積み重ねで、かなり多くの特性や技、タイプが登場しているので、これからさらに能力に新しい要素を付け加えるのは厳しいだろうと考えていたんです。そんな中で、バトルに新しい面白味を盛り込むにはどうしたらいいかと考えた結果です。既存のポケモンに新たな特性を与えることで、バトルの幅がさらに広がってくれると嬉しいですね。
   lang: ja
   year: 2011
@@ -12030,7 +12030,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：布鲁克林大桥加彩虹大桥除以二，交给高迪设计
-  zh: 将“布鲁克林大桥”（纽约）与彩虹大桥（东京）二者相加再除以二，并以宝可梦世界的技术，交给像高迪（西班牙建筑师）那样的人来设计的话会变成什么样——我们便是以这样的设定来进行设计的。
+  zh: 我们的设计设定是：把纽约的“布鲁克林大桥”和东京的彩虹大桥折中融合，再交给高迪（西班牙建筑师）那样的人物，用宝可梦世界的技术来设计会变成什么样。
   ja: 「ブルックリンブリッジ」（ニューヨーク）と、レインボーブリッジ（東京）を足して２で割ってそれをポケモン世界の技術をもって、ガウディ（スペインの建築家）のような人がデザインしたらどうなるかという設定でデザインしました。
   lang: ja
   year: 2011
@@ -12039,7 +12039,7 @@ quotes:
   title: Nintendo Dream 专访增田顺一：《宝可梦 黑／白》合众大桥世界观设定·高迪美学、喷火龙剪影与力学隐喻
   score: 5
   why: 以具体公式说明合众地区桥梁设定的来源，把纽约、东京两座现实桥梁与高迪风格并置，是理解该地区世界观的关键一句。
-  more: 同一访谈中提到的飞云大桥、连入之桥，可对照看这些设定如何落到具体桥梁上。
+  more: 同一访谈中提到的天箭桥、连入之桥，可对照看这些设定如何落到具体桥梁上。
   people:
   - 增田顺一
   works:
@@ -12052,7 +12052,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：吊桥升起的剪影像喷火龙，就照这个轮廓设计
-  zh: 现实中的原型倒没有特别参考。因为吊桥升起时的剪影与喷火龙颇为相似，于是便顺势保留那份形似喷火龙的轮廓来进行了设计。
+  zh: 并没有特定的现实原型。桥面升起时的剪影很像喷火龙，所以就顺势保留这份类似喷火龙的轮廓来设计了。
   ja: 実在のモチーフは特になし。橋を上げているところのシルエットがリザードンに似ているので、リザードンっぽいシルエットをそのまま生かすようにデザインしました。
   lang: ja
   year: 2011
@@ -12218,7 +12218,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：通关前不会遇到任何旧宝可梦
-  zh: 我们采用了与《红》和《蓝》相同的策略。我们为这个新系列提供了全新的宝可梦。玩家在通关主线剧情之前不会遇到任何旧的宝可梦。
+  zh: 我们采用了与《红·蓝》相同的策略，为这一全新系列准备了清一色的新宝可梦。玩家在通关主线剧情之前，不会遇到任何以往的旧宝可梦。
   ja: We employed the same strategy as we did with Red and Blue. We delivered all new Pokemon for this new series. Players won't meet any old Pokemon up until they clear the main storyline.
   lang: en
   year: 2011
@@ -12227,10 +12227,9 @@ quotes:
   title: '[访谈翻译] Eurogamer 独家专访：增田顺一与杉森建谈《宝可梦 黑·白》幕后心智（纽约曼哈顿采风、156只全新宝可梦大换血的决断与成熟叙事）'
   score: 5
   why: 《黑·白》沿用《红》《蓝》策略，156只全新宝可梦大换血，主线通关前旧宝可梦不出现。
-  more: 增田顺一在访谈中还谈到《黑／白》首次根据剧情和世界观定标题。
+  more: 增田顺一在访谈中还谈到《黑·白》首次根据剧情和世界观定标题。
   people:
   - 增田顺一
-  - 杉森建
   - 井部真那
   works:
   - 宝可梦 黑·白
@@ -12246,7 +12245,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：第一次根据剧情和世界观定标题
-  zh: 这一次，《黑／白》的主要概念是剧情上的极端。所以‘黑与白’这个名字就由此而来。它是极端的、不同的、对立的。这一次是我们第一次根据剧情和世界观来定标题。这个标题是基于游戏剧情的内容。
+  zh: 这一次的《黑·白》，核心概念是剧情上的极端对立，“黑与白”这个标题便由此而来——它象征着极端、差异与对立。这是我们首次根据剧情和世界观来定名，标题直接源自游戏的剧情内容。
   ja: This time, for Black and White, the main concept was extreme in the scenario. So, that's where the name Black and White comes from. It's extreme, different, opposite. This time was the first time we put the title based on the scenario and the world point of view. This title was based on the content of the videogame scenario.
   lang: en
   year: 2011
@@ -12254,11 +12253,10 @@ quotes:
   publication: Eurogamer
   title: '[访谈翻译] Eurogamer 独家专访：增田顺一与杉森建谈《宝可梦 黑·白》幕后心智（纽约曼哈顿采风、156只全新宝可梦大换血的决断与成熟叙事）'
   score: 5
-  why: 《黑／白》标题源于剧情上的极端对立，是系列首次不按颜色惯例、依世界观命名。
+  why: 《黑·白》标题源于剧情上的极端对立，是系列首次不按颜色惯例、依世界观命名。
   more: 增田顺一预计往后会继续根据世界观定标题。
   people:
   - 增田顺一
-  - 杉森建
   - 井部真那
   works:
   - 宝可梦 黑·白
@@ -12274,7 +12272,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：这次直接从日语翻译成所有其他语言
-  zh: 对于《黑／白》，我们彻底改变了组织的架构。这次我们直接从日语翻译成所有其他语言。以前，我们先从日语本地化成英语，再从英语本地化成其他欧洲语言。所以这次是从日语直接到欧洲语言。
+  zh: 到了《黑·白》，我们彻底重构了本地化组织架构。这一次改为直接从日语翻译成其他所有语言，而以往都是先从日语本地化成英语，再由英语转译为其他欧洲语言。这次实现了日语直译欧洲各语种。
   ja: For Black and White we totally changed the scheme of the organisation. This time we translated directly from Japanese to all other languages. Before, we localised from Japanese to English, and from English to other European languages. So this time it was Japanese directly to European languages.
   lang: en
   year: 2011
@@ -12282,11 +12280,10 @@ quotes:
   publication: Eurogamer
   title: '[访谈翻译] Eurogamer 独家专访：增田顺一与杉森建谈《宝可梦 黑·白》幕后心智（纽约曼哈顿采风、156只全新宝可梦大换血的决断与成熟叙事）'
   score: 5
-  why: 《黑／白》本地化流程改变，从日语直接到欧洲语言，不再经英语中转，缩短了发售间隔。
+  why: 《黑·白》本地化流程改变，从日语直接到欧洲语言，不再经英语中转，缩短了发售间隔。
   more: 增田顺一提到欧洲发售3月4日，比美国早两天。
   people:
   - 增田顺一
-  - 杉森建
   - 井部真那
   works:
   - 宝可梦 黑·白
@@ -12302,7 +12299,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：项目启动时只有我和七名程序员
-  zh: 这个项目大约四年前启动，但当时只有我负责规划，以及一个约七人的程序员团队在研究我们还能用任天堂DS硬件做些什么。至于我的角色，我感觉到有很多人认为宝可梦是面向儿童的，我想找到方法来扩大它的吸引力。我花了大约一年的时间思考如何设计出能让成年人觉得酷炫和前卫的新元素……我决定让所有宝可梦都是全新的，这样无论是老粉丝还是新玩家，都能站在同一起跑线上。我们还增加了红外线功能，使玩家之间的连接变得极其容易。正如我提到的，到项目结束时，内部开发团队已扩大到约70人。
+  zh: 这个项目大约四年前启动，当时只有我负责企划，另有约七名程序员在研究还能在任天堂DS硬件上实现哪些新花样。至于我的职责，我感觉到不少人仍认为宝可梦是面向儿童的游戏，因此想方设法拓宽它的受众面。我花了大约一年时间，思考如何设计出连成年人也觉得酷炫、前沿的新要素……我决定把宝可梦全部换成新面孔，让老粉丝和初次入坑的新玩家都站在同一起跑线上。我们还加入了红外线通信功能，使玩家联机变得极其便捷。正如刚才提到的，到项目收尾时，内部开发团队已经壮大到约70人。
   ja: “The project began about four years ago, but at that point it was just me doing the planning, and a team of around seven programmers who were researching what other sorts of things we could do with the Nintendo DS hardware. As for my role, I had the sense that there were a lot of people who think of Pokemon as being for children, and I wanted to find ways to broaden its appeal. I spent about a yea
   lang: ja
   year: 2011
@@ -12310,7 +12307,7 @@ quotes:
   publication: Nintendo Power 杂志第 265 期
   title: '[访谈翻译] Nintendo Power 专访增田顺一与杉森建：《宝可梦 黑·白》设计理念与百余只全新宝可梦'
   score: 5
-  why: 披露《黑／白》立项初期仅七人研究DS硬件，最终扩至约七十人，是开发规模变化的直接证据。
+  why: 披露《黑·白》立项初期仅七人研究DS硬件，最终扩至约七十人，是开发规模变化的直接证据。
   more: 同篇第12句提到GAME FREAK七十名员工及宝可梦全球连接团队数十人。
   people:
   - 增田顺一
@@ -12327,7 +12324,7 @@ quotes:
   reported: false
   kind: quote
   hook: 杉森：设计的宝可梦数量是实际使用的三倍
-  zh: “我们设计的宝可梦数量大概是实际在游戏中使用的三倍左右。具体流程是，每位设计师带来他们的设计草图。我会与他们单独会面，讨论设计中的某些特征，然后他们带回修改稿。如果宝可梦最终入选，我会绘制它的官方艺术图。”
+  zh: 我们设计的宝可梦草稿大概是最终收录数量的三倍左右。流程是每位设计师先带来草图，我与他们逐一碰面探讨设计细节，他们带回去修改；如果这只宝可梦最终入选，就由我绘制它的官方立绘。
   ja: “We probably design around three times more Pokemon than we intend to actually use in the game. The way it works is, each designer brings in rough sketches of their designs. I meet with them individually to discuss certain features of their designs, and they bring them back with the revisions. If the Pokemon makes the cut, I will draw its official art.”
   lang: ja
   year: 2011
@@ -12350,7 +12347,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：百万人注册宝可梦全球链接压垮服务器
-  zh: 最大的惊喜绝对是玩家对宝可梦全球链接的兴趣。[笑] 日本的Wi-Fi普及率不如美国，所以我们从未想到它会如此受欢迎[在日本]。有超过一百万人注册——几乎是购买游戏人数的四分之一——这压垮了我们的服务器。我们几乎立即大幅增加了服务器容量。
+  zh: 最大的惊喜无疑是大家对宝可梦全球连接的热情。（笑）日本的 Wi-Fi 普及程度不如美国，所以我们完全没想到它在日本会如此火爆。注册人数突破了一百万——几乎占购入玩家的四分之一——直接把服务器挤爆了，我们几乎立刻就得大幅扩容。
   ja: The biggest surprise was definitely the level of interest in Pokemon Global Link. [Laughs] There isn’t as much Wi-Fi access in Japan as there is in America, so we never imagined that it would prove so popular [in Japan]. We had over a million people register — nearly one in four people who bought the game — and it overwhelmed our servers. We had to significantly increase their capacity almost imme
   lang: ja
   year: 2011
@@ -12374,7 +12371,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：希望每个人都从同一条起跑线开始
-  zh: 增田说，工作室重启这个系列的原因是他希望每个人都从同一条起跑线开始。“有些孩子玩过《钻石／珍珠》，有些成年人是伴随着《红／蓝》长大的。当你让这些玩家对战时，有些人可能比其他人更了解彼此的弱点。我们希望每个人都从零开始，带领一支他们从未体验过的队伍。”
+  zh: 增田表示，工作室决定重启系列，是想让所有玩家站上同一起跑线。“有些孩子玩过《钻石·珍珠》，有些成年人则是伴着《红·蓝》长大的。他们对战时，老手往往比别人更熟悉各种属性弱点。我们希望大家都能从零开始，率领一支前所未见的全新队伍。”
   ja: 'Masuda said that the studio�s reasoning for rebooting the franchise was he wanted everybody to begin from the same starting line. �There are kids who have played Diamond and Pearl, and adults who grew up with Red and Blue. When you get these players to battle, some may know more about each other�s weaknesses than others. We wanted everyone to start from scratch and lead a team that they had never '
   lang: en
   year: 2011
@@ -12382,7 +12379,7 @@ quotes:
   publication: SPOnG
   title: SPOnG 专访增田顺一与杉森建：伦敦首发夜谈《宝可梦 黑／白》重启原点、掌机社交哲学与比克提尼之爱
   score: 5
-  why: 增田解释《黑／白》重启系列的原因，是让玩过《钻石／珍珠》的孩子和伴随《红／蓝》长大的成年人对战时站在同一起点。
+  why: 增田解释《黑·白》重启系列的原因，是让玩过《钻石·珍珠》的孩子和伴随《红·蓝》长大的成年人对战时站在同一起点。
   more: 同篇第6句提到把游戏过去的一切彻底拆解并重建，第8句提到开发时间大约四年。
   people:
   - 增田顺一
@@ -12397,7 +12394,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：系列留在掌机是因为即时交换
-  zh: “这个系列一直留在掌机上，是因为你可以即时与他人交换宝可梦，而这是这个品牌的核心要素之一，”增田透露。“而且很多这样的玩家往往就在你附近。对于家用主机，大多数时候玩家倾向于使用WiFi连接与距离远得多的人互动。”
+  zh: “正统系列之所以坚守掌机平台，是因为你能随时随地与他人交换宝可梦，这正是系列的核心要素之一，”增田透露，“而且这些同好大多就在你身边。换成家用主机，玩家大多是靠Wi-Fi连接去和远方的人互动。”
   ja: �The reason the series stays on portable consoles is because you can instantly exchange Pokemon with others, and that�s one of the core elements of the franchise,� Masuda revealed. �And a lot of those fellow players tend to be near you. For home consoles, most of the time players tend to use WiFi Connection to interact with those much farther away.
   lang: en
   year: 2011
@@ -12420,7 +12417,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：这场对战中我不会用到它，但我真的很喜欢比克提尼
-  zh: 他最喜欢的宝可梦？“这场对战中我不会用到它，但我真的很喜欢比克提尼。”
+  zh: 至于他最喜欢的宝可梦？“虽然这场对战里派不上它，但我真的很喜欢比克提尼。”
   ja: His favourite Pokemon? �I won�t get to use him in this battle, but I really like Victini.�
   lang: en
   year: 2011
@@ -12435,7 +12432,7 @@ quotes:
   - 杉森建
   works:
   - 宝可梦 黑·白
-  note: 比克提尼是《宝可梦 黑／白》中登场的幻之宝可梦。
+  note: 比克提尼是《宝可梦 黑·白》中登场的幻之宝可梦。
   links: []
 - id: 2011-03-05-interview-1up-black-white-how-pokemon-get-made#7
   post: 2011-03-05-interview-1up-black-white-how-pokemon-get-made
@@ -12444,7 +12441,7 @@ quotes:
   reported: true
   kind: quote
   hook: 李贤贞：暖暖猪最初可爱到可以吃，最终会反过来吃掉你
-  zh: 与此同时，《黑／白》中三只初始宝可梦的设计由GAME FREAK的年轻员工负责。上图中火属性的猪宝可梦暖暖猪，是由韩国平面设计师李贤贞构思的，她此前主要负责宝可梦集换式卡牌游戏的美术工作。李贤贞对《Fami通》说：“暖暖猪最初的想法是，一开始看起来‘可爱到可以吃’，但最终会进化到反过来吃掉你的程度。另外，我曾读到过猪在泥里打滚是因为不这样做就难以调节体温，所以我想如果它用鼻子喷火来调节体温会很有趣。”
+  zh: 与此同时，《黑·白》中三只最初的伙伴由GAME FREAK的年轻员工担纲设计。上图中的火属性小猪暖暖猪，由此前主要负责宝可梦集换式卡牌游戏插画的韩国平面设计师李贤贞构思。李贤贞对《Fami通》表示：“设计暖暖猪的初衷，是让它起初看起来‘可爱得让人想一口吃掉’，最终却会进化到反过来能把你吃掉的程度。另外，我曾在哪儿读到猪在泥里打滚是为了调节体温，于是便想到让它改从鼻孔喷火来调节体温，应该会很有意思。”
   ja: The designs for the three starter Pokemon in Black and White, meanwhile, were handled by younger staff at Game Freak. Pokabu, the Fire-type pig shown above, was conceived by Korean graphic designer Lee Hyun-Jung, who's mostly handled art for the Pokemon Trading Card Game up to now. "The original idea with Pokabu was to have a Pokemon that figuratively looked 'cute enough to eat' at the start, but would eventually evolve to the point where it'd wind up eating you instead," Lee told Famitsu. "Also, I read somewhere once that pigs wallow in mud because otherwise they have trouble regulating their body temperature, so I thought it'd be amusing if it shot fire out of its snout to do that instead."
   lang: en
   year: 2010
@@ -12452,13 +12449,13 @@ quotes:
   publication: 1UP.com
   title: 1UP.com 2010：Game Freak谈《黑／白》主角设计
   score: 4
-  why: 《黑／白》火属性初始宝可梦暖暖猪由韩国平面设计师李贤贞构思，她此前主要负责宝可梦集换式卡牌游戏的美术工作。
+  why: 《黑·白》火属性初始宝可梦暖暖猪由韩国平面设计师李贤贞构思，她此前主要负责宝可梦集换式卡牌游戏的美术工作。
   more: 同篇提到三只初始宝可梦的角色定位：藤藤蛇是「酷」、水水獭是「可爱」、暖暖猪是「跟班」。
   people:
-  - 井部真那
-  - 大村祐介
   - 杉森建
   - 海野隆雄
+  - 李贤贞
+  - 大村祐介
   works:
   - 宝可梦 黑·白
   note: 暖暖猪的英文名为Tepig。
@@ -12470,7 +12467,7 @@ quotes:
   reported: true
   kind: quote
   hook: 大村祐介：大剑鬼的设计来自池袋水族馆的海豹表演
-  zh: 至于水水獭及其进化型，设计师大村祐介决定让它成为照看另外两只初始宝可梦的‘保姆’角色。他说：“在我设计水水獭的进化型时，青藤蛇和炒炒猪（分别是藤藤蛇和暖暖猪的第一次进化）已经设计好了，所以我设想了一个能介入两者之间、在它们打架时阻止它们的形象。对于大剑鬼（水水獭的最终进化），我决定最好是完全改变外形。那段时间我在池袋的阳光国际水族馆看了一场训练海豹的表演，那些海豹的强壮令我印象深刻——它们看起来如此有力，尤其是它们跺地时发出的声音。我把这一点融入了设计，大剑鬼就是这样诞生的。”
+  zh: 至于水水獭及其进化形，设计师大村祐介将其塑造成照看另外两只伙伴的“大家长”形象。他说：“我着手设计水水獭的进化形时，青藤蛇和炒炒猪（分别为藤藤蛇与暖暖猪的一阶进化）已经定稿，所以我构想了一个在它们起争执时能挺身而出劝架的角色。至于最终进化形大剑鬼，我觉得彻底改变体型最为合适。那阵子我正好在池袋阳光国际水族馆看了一场海豹表演，它们展现出的力量感令我印象深刻——尤其是拍打地面发出的声响，显得格外威猛。我把这种感觉融入了设计，大剑鬼就此诞生。”
   ja: As for Mijumaru and his evolutions, designer Yusuke Ohmura decided to make him the 'den mother' figure looking over the other two starters. "Janobii and Chaoboo [Tsutaja and Pokabu's first evolutions, respectively] were already done up by the time I worked on Mijumaru's evolutions, so I envisioned something that could get in between those two and stop them whenever they got in a fight," he said. "For Daikenki [Mijumaru's final evolution], I decided that a full-on change in shape would be the best. I caught a trained-seal show at the Sunshine International Aquarium in Ikebukuro around that time, and it really impressed me how strong those seals were -- they just seemed so powerful, especially the sound they made when they stamped on the ground. I worked that into the design, and Daikenki was the result."
   lang: en
   year: 2010
@@ -12478,16 +12475,16 @@ quotes:
   publication: 1UP.com
   title: 1UP.com 2010：Game Freak谈《黑／白》主角设计
   score: 4
-  why: 水水獭及其进化型由设计师大村祐介负责，他设想水水獭是照看另外两只初始宝可梦的「保姆」角色。
-  more: 同篇提到水水獭的进化型要能介入青藤蛇和炒炒猪之间、在它们打架时阻止它们。
+  why: 水水獭及其进化形由设计师大村祐介负责，他设想水水獭是照看另外两只伙伴的“大家长”角色。
+  more: 同篇提到水水獭的进化形要能介入青藤蛇和炒炒猪之间、在它们打架时阻止它们。
   people:
-  - 井部真那
-  - 大村祐介
   - 杉森建
   - 海野隆雄
+  - 李贤贞
+  - 大村祐介
   works:
   - 宝可梦 黑·白
-  note: 大村祐介是Game Freak的设计师，后担任《宝可梦 剑／盾》的艺术总监。
+  note: 大村祐介是 GAME FREAK 的设计师，后担任《宝可梦 剑·盾》的美术总监。
   links: []
 - id: 2011-03-05-interview-1up-black-white-how-pokemon-get-made#11
   post: 2011-03-05-interview-1up-black-white-how-pokemon-get-made
@@ -12496,7 +12493,7 @@ quotes:
   reported: true
   kind: quote
   hook: 海野隆雄：平面设计师还负责游戏内像素艺术和3D序列
-  zh: 当被问及《黑／白》开发中最困难的部分时，海野和杉森都提到为每只宝可梦制作动画的工作量之大。海野说：“很多人以为我们的平面设计师只做基本的宝可梦肖像，但他们还负责游戏内的像素艺术和3D序列。由于宝可梦在战斗中不断移动，我们必须决定每只宝可梦在施展这个或那个招式时如何行动，或者它们陷入睡眠等状态时应该是什么样子。这比我预想的要多得多的工作。”
+  zh: 当被问及《黑·白》开发过程中最艰难的部分时，海野与杉森不约而同提到了为每只宝可梦制作动态动画的庞大工作量。海野说：“很多人以为我们的平面设计师只负责画基础的宝可梦立绘，其实他们还要包揽游戏里的点阵图和3D演出。既然宝可梦在对战中会一直动起来，我们就得逐一敲定每只宝可梦使出各种招式时的动作，以及陷入睡眠等异常状态时的模样。这项工作量远远超出了我当初的想象。”
   ja: When asked what the hardest part of Black/White development was, Unno and Sugimori being up the sheer amount of work animating each Pokemon proved to be. "A lot of people think that our graphic designers do nothing but the basic Pokemon portraits," Unno said, "but they're also responsible for the in-game pixel art and 3D sequences. Since we have the Pokemon constantly moving during battle, we had to decide how each one would act when executing this or that move, or what they should look like when they were put to sleep or whatever. It was a lot more work than I ever imagined it'd be."
   lang: en
   year: 2010
@@ -12504,13 +12501,13 @@ quotes:
   publication: 1UP.com
   title: 1UP.com 2010：Game Freak谈《黑／白》主角设计
   score: 4
-  why: 被问及《黑／白》开发中最困难的部分时，海野和杉森都提到为每只宝可梦制作动画的工作量之大。
+  why: 被问及《黑·白》开发中最困难的部分时，海野和杉森都提到为每只宝可梦制作动画的工作量之大。
   more: 杉森建补充说，由于通关后可以带入以前的宝可梦，还必须为图鉴中所有宝可梦添加新的动画。
   people:
-  - 井部真那
-  - 大村祐介
   - 杉森建
   - 海野隆雄
+  - 李贤贞
+  - 大村祐介
   works:
   - 宝可梦 黑·白
   links:
@@ -12524,7 +12521,7 @@ quotes:
   reported: false
   kind: question
   hook: 宝可梦的道路设计为何是被迫的？
-  zh: 最初，我们确实想打造一个无缝连接的巨大世界和广阔场地，但由于硬件限制，我们不得不通过道路将各个地图连接起来，这成为了至今仍在游戏中沿用的传统。这并非最初的设计，而是受硬件限制所迫。
+  zh: 起初我们其实很想做一个无缝衔接的庞大世界与广阔原野，但受限于硬件机能，不得不靠“道路”把一张张地图连接起来，结果这成了沿用至今的系列传统。它并非最初的规划，而是硬件限制下的无奈之举。
   ja: In the beginning we really wanted to make a really big world, a really big field, kind of seamless, but because of the hardware limitations we had to connect these various maps with routes and it’s become a tradition that we still use in the games up until now. It wasn’t originally planned, but because of the hardware limitations we had to implement that.
   lang: ja
   year: 2011
@@ -12550,7 +12547,7 @@ quotes:
   reported: false
   kind: question
   hook: 宝可梦进化设计是开发中意外出现的？
-  zh: 在最初的概念中，并没有宝可梦通过进化变得更强大、外观完全改变的设计。这显然是宝可梦系列的重要组成部分，如果没有如此漫长的开发过程，这一特性可能不会出现。
+  zh: 在最初的构想里，并没有宝可梦通过进化变强、外形随之彻底改变的设定。进化如今显然是宝可梦系列至关重要的组成部分，如果当初开发周期没有那么漫长，这一特色恐怕都不会诞生。
   ja: During original concept, there was no concept of evolution for Pokémon to evolve and get stronger, and have their design and appearance totally change. That’s obviously an important part of the Pokémon series, one of the characteristics that wouldn’t have come if the development process wasn’t so long.
   lang: ja
   year: 2011
@@ -12576,7 +12573,7 @@ quotes:
   reported: false
   kind: question
   hook: 新宝可梦如何避免与旧设计重叠？
-  zh: 在GAME FREAK，负责《黑／白》项目的设计师大约有17人。我们确保新宝可梦不与以往任何宝可梦过于重叠的方法之一是，对于新设计，我们会先制作其剪影，只保留轮廓，其余部分涂黑，确保其形状不与之前的宝可梦设计重叠，并确保它看起来仍然具有原创性。我们还会对配色方案和颜色组合进行同样的检查，确保旧游戏中的任何宝可梦都没有与新的宝可梦完全相同的配色。策划人员给我们的指导方向之一是不要被旧设计所限制或束缚，例如，仅仅因为旧游戏中存在某种类型的宝可梦，并不意味着你不能以不同的角度来制作类似类型的宝可梦。
+  zh: GAME FREAK 负责《黑·白》项目的设计师大约有17人。为了避免新宝可梦与过往设计过于雷同，我们的办法之一是把新设计做成剪影——只留轮廓、内部全部涂黑——以此检验外形是否与旧宝可梦重叠、是否保有原创性。配色方案与色彩组合也会做同样核查，确保不会与旧作中任何宝可梦完全撞色。企划人员给我们的指示之一，就是不要被旧设计束缚：哪怕以前出现过同类型宝可梦，也并不妨碍我们换一种角度重新演绎。
   ja: There were about 17 designers for Black and White project at Game Freak and one of the ways we make sure we don’t have too much overlap with any of the previous Pokémon is if we have a new design, we’ll take a silhouette of it, just the outline of it, and color the rest of it in black, and make sure the shape of it doesn’t overlap with previous Pokémon designs, and make sure it still looks original. We also do that with the color palette, color combinations, and make sure that there aren’t any Pokémon in the older games that share that exact same color palette as the new ones. Some of the directions we got from planners was to not be restricted or bound by old designs, for example, just because there might be one type of Pokémon existing in the old games, doesn’t mean you can’t make a similar type of Pokémon in a different light.
   lang: ja
   year: 2011
@@ -12584,7 +12581,7 @@ quotes:
   publication: Game Informer
   title: '[访谈翻译] Game Informer 专访增田顺一与井部真那：宝可梦 15 年的过去、现在与未来'
   score: 4
-  why: 井部真那介绍《黑／白》约17名设计师用剪影和配色检查确保新宝可梦原创性，并避免被旧设计束缚。
+  why: 井部真那介绍《黑·白》约17名设计师用剪影和配色检查确保新宝可梦原创性，并避免被旧设计束缚。
   more: 同一访谈中井部真那还提到从雨伞等无生命物体获取设计灵感。
   people:
   - 增田顺一
@@ -12680,7 +12677,7 @@ quotes:
   reported: false
   kind: quote
   hook: 岩田：踩到线缆可能损坏DS本体，无法产品化
-  zh: 虽然也要看连接器的大小和形状，但如果踩到之类，那里受力，可能会损坏DS本体，按任天堂的品质标准是无法产品化的。
+  zh: 虽然也看接口的尺寸和形状，但要是不小心踩到、让接口受力，很容易弄坏DS主机，按任天堂的品质标准是过不了关的。
   ja: コネクタのサイズや形にもよりますけど、踏んだりして、そこに力が入ると、DS本体を痛めかねませんから、任天堂の品質基準では製品化できないですよね。
   lang: ja
   year: 2011
@@ -12692,6 +12689,7 @@ quotes:
   more: 后续提到Bluetooth方案，以及DS卡带内置天线和通信稳定性的挑战。
   people:
   - 岩田聪
+  - 石原恒和
   works:
   - 宝可梦打字DS
   links: []
@@ -12702,7 +12700,7 @@ quotes:
   reported: false
   kind: quote
   hook: 岩田：合上DS后键盘打的字会涌进来
-  zh: 对用户来说，合上DS的时候就觉得是关掉了，这期间用键盘打的字会涌进DS里，这可不是什么好事吧。
+  zh: 在玩家看来，合上DS就等于关掉了，这期间敲的字突然涌进DS里，体验肯定不好。
   ja: お客さんにとってはDSを閉じてるときはオフのつもりですから、その間にキーボードで打った文字がDSに流れ込んでくるのは好ましいことではありませんよね。
   lang: ja
   year: 2011
@@ -12714,6 +12712,7 @@ quotes:
   more: 之后改为合上DS切断通信，但恢复时间过长又引发软件负责人抱怨。
   people:
   - 岩田聪
+  - 石原恒和
   works:
   - 宝可梦打字DS
   links: []
@@ -12724,7 +12723,7 @@ quotes:
   reported: false
   kind: quote
   hook: 岩田：DS紧凑支架采用可溃缩结构防踩坏
-  zh: 可溃缩，直译的话听起来像是“设计成会坏掉的”，这是怎么回事呢？
+  zh: “可溃缩（crushable）”直译听起来像是“特意做成会坏的”，具体是怎么回事？
   ja: クラッシャブルというのは、直訳すれば、「こわれるようにできている」というように聞こえますけど、どういうことですか？
   lang: ja
   year: 2011
@@ -12736,6 +12735,7 @@ quotes:
   more: 支架与键盘同捆，键盘仅300克，可随身携带。
   people:
   - 岩田聪
+  - 石原恒和
   works:
   - 宝可梦打字DS
   links: []
@@ -12746,7 +12746,7 @@ quotes:
   reported: false
   kind: quote
   hook: 山名学：低年级孩子测试时完全不肯玩
-  zh: 是的。于是大家讨论说，果然还是“不让人觉得想见到宝可梦就不行吧？”比如按下按钮就能见到宝可梦，我们做了很多这样的设计，想方设法让顾客来到大楼的三楼。但走到那一步真的花了很长时间。其实在给安藤先生看过之后，我们决定召集一些不太熟悉打字的小学低年级孩子来做测试。结果……真的很惨。大家完全不肯玩（苦笑）。
+  zh: 是的。于是大家商量，果然得做到“让人迫不及待想见到宝可梦”才行吧。比如一按键就能见到宝可梦，靠各种巧思设法把玩家带到大楼3层。可摸索到那一步真费了不少功夫。其实给安藤女士看过之后，我们曾找来一群不太会打字的小学低年级孩子做试玩测试，结果……惨不忍睹，大伙儿根本不肯玩（苦笑）。
   ja: はい。そこで、やっぱり「ポケモンに会いたいと思えないとダメなんじゃないか？」とみんなで話したんです。ボタンを押したらポケモンに会えたとか、そういう工夫をたくさんやって、何とかビルの３階までお客さんに来てもらわないといけない。でも、そこに至るまで本当に時間がかかりました。実は安藤さんに見せたあと、タイピングにあまり親しんでいない小学校低学年のお子さんを集めてモニターをしよう、という話になってやってみたんです。そしたら・・・本当にひどかったんです。みんな、ぜんぜんやってくれなくて（苦笑）。
   lang: ja
   year: 2011
@@ -12773,7 +12773,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：希望让键盘本身成为地图
-  zh: 我还有一件事很坚持。山名先生最初做了水边、洞窟等几张地图，带来了一些样本地图，做成让各种宝可梦出现在那些区域里的游戏。但这次我想改变那种模式，所以说了「希望让键盘本身成为地图」。
+  zh: 我还有一点特别坚持。山名先生起初画了水边、洞窟之类的样本地图，打算做成让不同宝可梦出没在各自区域的传统模式。但这次我想打破常规，就提出“干脆让键盘本身变成地图吧”。
   ja: 僕がもうひとつ、こだわったことがあるんです。山名さんは最初、水辺や洞窟などマップをいくつかつくって、そのエリアにいろんなポケモンを登場させるようなゲームとして、いくつかサンプルマップを持ってこられたんですね。でも今回はそのパターンを変えたかったので、「キーボードがマップになっているようにしたい」と言ったんです。
   lang: ja
   year: 2011
@@ -12800,7 +12800,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：最后阶段出现光靠软件无法解决的键盘通信问题
-  zh: 不过，让我觉得这个项目很艰难，是在最后阶段，出现了光靠软件无法解决的键盘通信问题的时候。作为解决办法，必须改变通信机制。虽然我想都到这时候了还要改根本性的地方吗，但已经进退两难了……
+  zh: 不过真让我觉得这项目太难的，还是收尾阶段冒出了光靠软件修不好的键盘通信故障。想解决就得改通信机制——虽说都到这节骨眼了还得动底层，可当时真是走投无路了……
   ja: でも、このプロジェクトが大変なんだなと思ったのは、終盤で、ソフトだけでは解決できない、キーボードの通信問題が発生したときだったんです。解決法として、通信のしくみを変えなくちゃいけなかったんです。いまさら根本的なところを変えるのかって思ったけど、にっちもさっちもいかなくなって・・・。
   lang: ja
   year: 2011
@@ -12985,11 +12985,11 @@ quotes:
 - id: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download#39
   post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
   segment: 39
-  speaker: 小笠原裕
+  speaker: 小笠原博之
   reported: false
   kind: quote
-  hook: 小笠原裕：首次下载只带16只宝可梦
-  zh: 是的，这是摆在我们面前最严峻的天堑。于是我们反复绞尽脑汁，终于灵光一现——“何不充分利用3DS的‘悄悄通信（SpotPass）’功能呢？”玩家首次下载软件时，包体内只携带最初的16只宝可梦，这样体积极小、3分钟内瞬间下完！而剩下的海量宝可梦，则通过悄悄通信在日常后台中每天自动静默下载！
+  hook: 小笠原博之：首次下载只带16只宝可梦
+  zh: 是的，这就是最大的问题。于是我们想到利用“随时通信”：最初下载的软件里先自带16只宝可梦，其余的做成几乎每天通过“随时通信”陆续下载的机制。
   ja: そうです。そこがいちばん大きな問題でした。そこで考えたのが、「いつの間に通信」を使おうと。まず最初にソフトをダウンロードすると、１６匹のポケモンが入っていて、残りのポケモンは、「いつの間に通信」で毎日のようにダウンロードする仕組みにしたんです。
   lang: ja
   year: 2011
@@ -13002,9 +13002,9 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13021,7 +13021,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：光靠SpotPass集不齐153只
-  zh: 更绝的是，单靠“悄悄通信”等待，是绝对不可能集齐全部153只宝可梦的！当收集进度突破大约100只大关之后，如果光是守株待兔地傻等，剩下的宝可梦无论如何都不会自己掉下来了！
+  zh: 而且，并非全部153只宝可梦都会通过“随时通信”降下来。过了大约100只之后，光等着是收不齐所有宝可梦的。
   ja: しかも、「いつの間に通信」で１５３匹すべてのポケモンが降ってくるわけじゃないんです。１００匹ぐらいを過ぎたあたりから、ただ待っているだけではすべてのポケモンが降って来ないんです。
   lang: ja
   year: 2011
@@ -13034,9 +13034,9 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13048,7 +13048,7 @@ quotes:
   reported: false
   kind: quote
   hook: 岩田聪：图鉴复制是无损的数据复制
-  zh: 啊！原来如此！在正统的《宝可梦》游戏中是彼此赠送交换的零和逻辑，但由于这款软件是“百科图鉴”，所以通过无线连接是在双方之间进行无损的“数据复制”啊！
+  zh: 啊，也是。平时玩《宝可梦》是“交换”，但这款软件是“图鉴”，所以是“复制”呢。
   ja: ああ、そうか。通常の『ポケモン』なら、“交換”になりますけど、今回のソフトは『図鑑』なので、“コピー”するんですね。
   lang: ja
   year: 2011
@@ -13057,28 +13057,28 @@ quotes:
   title: '[访谈翻译] 社长问《宝可梦立体图鉴BW》第1章：三分钟极速下载的挑战（石原恒和要求3DS出厂预装、SpotPass每日空降与图鉴复制机制）'
   score: 4
   why: 与正统《宝可梦》游戏的零和交换不同，本作通过无线连接在双方之间进行无损的数据复制。
-  more: 小笠原裕倡导用玩家间现实社交替代单纯网络下载，见第54句。
+  more: 小笠原博之倡导用玩家间现实社交替代单纯网络下载，见第54句。
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
   links:
   - type: person
-    name: 小笠原裕
+    name: 小笠原博之
     slug: ogasawara-yutaka
 - id: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-2-pokemon-in-reality#12
   post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-2-pokemon-in-reality
   segment: 12
-  speaker: 竹内敦
+  speaker: 竹内理惠
   reported: false
   kind: quote
-  hook: 竹内敦：3D建模师约30人，动画约5人
-  zh: 除了图鉴主程序本身的开发人员之外，单纯3D建模师（Modeler）就有大约30人；此外负责骨骼动画制作（Motion）的也有5人左右。
+  hook: 竹内理惠：3D建模师约30人，动画约5人
+  zh: 除图鉴开发外，仅建模师就有30人左右，负责动作的也有大约5人。
   ja: 図鑑の開発とは別に、モデラーだけで３０人くらいです。モーション担当も５人ほどいました。
   lang: ja
   year: 2011
@@ -13087,13 +13087,13 @@ quotes:
   title: '[访谈翻译] 社长问《宝可梦立体图鉴BW》第2章：仿佛宝可梦就伫立在那里（N64时代传承至今的3D建模、自投阴影与30人精工动作）'
   score: 5
   why: 给出《宝可梦立体图鉴BW》美术团队的具体人数规模，说明这款下载软件在建模上的投入。
-  more: 同一访谈中竹内敦提到，因容量限制本可复用通用动画模板，但最终为每只宝可梦定制动作。
+  more: 同一访谈中竹内理惠提到，因容量限制本可复用通用动画模板，但最终为每只宝可梦定制动作。
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13101,16 +13101,16 @@ quotes:
   - 宝可梦随乐拍
   links:
   - type: person
-    name: 竹内敦
+    name: 竹内理惠
     slug: takeuchi-atsushi
 - id: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-2-pokemon-in-reality#20
   post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-2-pokemon-in-reality
   segment: 20
-  speaker: 小笠原裕
+  speaker: 小笠原博之
   reported: false
   kind: question
   hook: 什么是「自投阴影」？
-  zh: 通常在三维CG中制作阴影时，往往只是将阴影简单投影在角色脚下的地板或地面上；而所谓“自投阴影”，顾名思义就是“将自身的肢体阴影投射到自己的身体躯干之上”。例如很多宝可梦都长着大大的耳朵，在本作中，那双耳朵遮挡光线后产生的深邃阴影，会精准自然地投射在它自己的后背与肩膀上。
+  zh: 通常给CG加阴影时，大多只投在模型站立的地板或地面上，而自投阴影顾名思义，是把自己的影子投在自己身上。例如宝可梦中有很多大耳朵的类型，耳朵的影子也会落在自己背上。
   ja: ふつうＣＧに影をつけるとき、モデルが立ってる床や地面につけることが多いですけど、セルフシャドウというのは文字通り、自分の影を自分自身に落とすことです。たとえばポケモンには、大きい耳のタイプが多いですけど、その耳の影が、背中にも落ちるようになっています。
   lang: ja
   year: 2011
@@ -13118,14 +13118,14 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《宝可梦立体图鉴BW》第2章：仿佛宝可梦就伫立在那里（N64时代传承至今的3D建模、自投阴影与30人精工动作）'
   score: 4
-  why: 小笠原裕用大耳朵宝可梦举例，解释自身肢体在躯干上投影的技术，是本作视觉特色的核心。
-  more: 小笠原裕随后说，这种高精度阴影演算对AR虚实融合不可或缺。
+  why: 小笠原博之用大耳朵宝可梦举例，解释自身肢体在躯干上投影的技术，是本作视觉特色的核心。
+  more: 小笠原博之随后说，这种高精度阴影演算对AR虚实融合不可或缺。
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13133,7 +13133,7 @@ quotes:
   - 宝可梦随乐拍
   links:
   - type: person
-    name: 小笠原裕
+    name: 小笠原博之
     slug: ogasawara-yutaka
 - id: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-2-pokemon-in-reality#39
   post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-2-pokemon-in-reality
@@ -13142,7 +13142,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：压盘前拍板支持6国语言
-  zh: 在临近压盘的最后关头，我突然跑去问了一句：“这软件能不能直接支持6国语言啊？”团队愣了一下回答：“诶……努努力能搞定！”我立刻一拍大腿：“那务必做进去！”（笑）于是除了日语之外，英语、法语、德语、意大利语、西班牙语全部打通！只要按下“语言切换”按键，整个界面与专有名词瞬间秒级全语言变身，感觉奇妙极了。甚至我们宝可梦公司的海外版权授权团队，在遇到“这只宝可梦在英文版里叫什么官译？”时，现在都是直接打开这台3DS来核对标准的（笑）。
+  zh: 在最后关头我问“能不能支持6种语言？”，对方说“呃……可以”，我就说“那就拜托了”（笑）。于是除日语外，还可以切换英语、法语、德语、意大利语和西班牙语，按一下“切换语言”按钮就能瞬间切换，感觉很奇妙。连我们公司的授权团队想知道“这只宝可梦用英语怎么说”时，也会看着这个来确认（笑）。
   ja: 最後の最後に僕が、「６カ国語対応にならないの？」と聞いたら「えー・・・なります」って言うので、「ぜひ」と（笑）。そこで、日本語のほかに、英語、フランス語、ドイツ語、イタリア語、スペイン語に切り替えできるようになりまして、「言語切り替え」というボタンひとつで、瞬時に切り替わるのが、すごく不思議な感じなんです。だから、うちのライセンスチームとかも、「このポケモンは英語で何て言うの？」というときに、これを見ながら確認しています（笑）。
   lang: ja
   year: 2011
@@ -13151,13 +13151,13 @@ quotes:
   title: '[访谈翻译] 社长问《宝可梦立体图鉴BW》第2章：仿佛宝可梦就伫立在那里（N64时代传承至今的3D建模、自投阴影与30人精工动作）'
   score: 5
   why: 披露多语言支持是在临近压盘时临时决定加入的，并提到海外授权团队用3DS核对官译。
-  more: 小笠原裕称多语言系统是顶着死线在最后一刻完成的奇迹。
+  more: 小笠原博之称多语言系统是赶在截止期限前最后时刻加进去的功能。
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13165,16 +13165,16 @@ quotes:
   - 宝可梦随乐拍
   links:
   - type: person
-    name: 小笠原裕
+    name: 小笠原博之
     slug: ogasawara-yutaka
 - id: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-3-obvious-animation#14
   post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-3-obvious-animation
   segment: 14
-  speaker: 折本哲也
+  speaker: 折本胜则
   reported: false
   kind: quote
-  hook: 折本哲也：4×4共16个方格，黑白两色填涂组合编码
-  zh: 是的。我们在黑色的外框内部，设计了4×4共16个方格，通过黑白两色填涂来组合编码。之所以采用如此极简的几何设计，最核心的目的就是从计算机视觉算法上彻底根绝误识别——绝不能让玩家本想召唤这只宝可梦，镜头里却莫名跳出另一只乌龙。
+  hook: 折本胜则：4×4共16个方格，黑白两色填涂组合编码
+  zh: 是的。我们设计成黑框里有4×4格子、用黑白涂色区分的编码。设计得简洁，是为了避免想唤出这只宝可梦却跳出别只的误识别。
   ja: そうです。黒枠のなかに４×４のマスがあって、白黒で塗り分けるようなコードにしました。シンプルなデザインにしたのは、このポケモンを出そうと思っても、そこに違うポケモンが出てくるような誤認識を避けたいと思ったからです。
   lang: ja
   year: 2011
@@ -13187,9 +13187,9 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13201,11 +13201,11 @@ quotes:
 - id: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-3-obvious-animation#24
   post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-3-obvious-animation
   segment: 24
-  speaker: 折本哲也
+  speaker: 折本胜则
   reported: false
   kind: quote
-  hook: 折本哲也：我们完全是“欢迎破译、解析上等！”的态度
-  zh: 正是如此！但其实在“宝可梦AR标记”这件事上，我们骨子里极度渴望大家能以更加开放包容的心态去尽情玩耍！我们恨不得大声向全世界宣布：“尽管去尽情破解分析吧！”——换句话说，站在研发者的立场上，我们完全是“欢迎破译、解析上等！”的态度（笑）。要是早点向公众传递出这种信号，大家或许就能玩得更加轻松惬意、毫无顾虑了吧。
+  hook: 折本胜则：站在制作者立场上就是“欢迎解析”
+  zh: 是的。但关于“宝可梦AR标记”，我们希望大家玩得更放开些。甚至想说“尽管解析”，站在制作者立场上就是“欢迎解析”（笑）。早点这样宣传的话，也许大家能玩得更轻松。
   ja: そうなんです。でも、「ポケモンＡＲマーカー」に関しては、もっとオープンに遊んでほしいと思っているんです。だから「解析していいんですよ」と言いたいくらいで、つまり・・・つくり手の立場からは「解析上等」なんですね（笑）。そのようにアピールしておいたほうが、みなさんがもっと気軽に遊べたのかなという気がしています。
   lang: ja
   year: 2011
@@ -13214,13 +13214,13 @@ quotes:
   title: '[访谈翻译] 社长问《宝可梦立体图鉴BW》第3章：“一目了然被看穿也无妨”（石原恒和现场手绘比克提尼AR码、开发者直呼“欢迎破解”与可成长的图鉴）'
   score: 5
   why: 开发者公开表示欢迎破解AR标记，与常见的防破解立场相反。
-  more: 石原恒和补充：即使破解代码，未通过“悄悄通信”收到宝可梦也看不到彩色实体。
+  more: 石原恒和补充：即使破解代码，未通过“随时通信”收到宝可梦也看不到彩色实体。
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13235,8 +13235,8 @@ quotes:
   speaker: 石原恒和
   reported: false
   kind: quote
-  hook: 石原恒和：AR同框宝可梦上限会暴增到12只
-  zh: 整部图鉴的软硬件功能会逐步获得进化强化！例如在AR取景同屏中，最初能同时容纳同框的宝可梦上限会一口气暴增到12只之多！
+  hook: 石原恒和：AR同屏显示的宝可梦会增加到12只
+  zh: 图鉴的功能会逐步强化，比如AR中一次能显示的宝可梦会增加到12只。
   ja: 図鑑の機能が徐々に強化されます。たとえばＡＲで、一度に表示されるポケモンが１２匹まで増えたりとか。
   lang: ja
   year: 2011
@@ -13249,9 +13249,9 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13264,7 +13264,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：让每一台3DS都装上这款图鉴
-  zh: 首先，我的首要目标就是：让世间现存的每一台任天堂3DS主机里，都百分之百装有这款图鉴软件！
+  zh: 首先，我想做到每一台任天堂3DS主机里都装有这款软件。
   ja: まずは、すべてのニンテンドー3DS本体に、このソフトが必ず入っている状態に持っていきたいです。
   lang: ja
   year: 2011
@@ -13277,9 +13277,9 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13294,8 +13294,8 @@ quotes:
   speaker: 石原恒和
   reported: false
   kind: quote
-  hook: 石原：有朝一日要做收录全世代的全国版图鉴
-  zh: 究竟以何种形式作为惊喜礼物派送给玩家最能让大家欢欣鼓舞，我们目前正在紧锣密鼓地探讨中。另外，虽然本次图鉴中收录的仅限于《宝可梦 黑·白》登场的全新宝可梦，但有朝一日，我内心深处始终怀揣着“向着收录全部世代的‘全国版图鉴’进军扩张”的庞大野心！
+  hook: 石原：将来有把图鉴扩展成全国版的野心
+  zh: 以什么形式送给大家才能让大家高兴，我们正在探讨。另外，这次图鉴里收录的只有《宝可梦 黑·白》新登场的宝可梦，不过将来我也有“把图鉴扩展成全国版”的野心。
   ja: どんなかたちでプレゼントされると、みなさんに喜んでいただけるのかを検討中です。それから、今回の図鑑に出てくるのは、『ポケットモンスターブラック・ホワイト』で新たに登場したポケモンだけですけど、いずれは「“全国版”に向かって図鑑を拡張していきたい」という野望も持っています。
   lang: ja
   year: 2011
@@ -13308,9 +13308,9 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13329,7 +13329,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：AR标记涂色册，要玩家亲手涂黑才能唤醒宝可梦
-  zh: 正是！所以我们决定：在应该填涂黑色的方格里印上极细小的勾选小记号，做成必须由玩家自己亲手拿笔涂黑才能最终唤醒宝可梦的“宝可梦AR标记涂色册”作为独家赠品！
+  zh: 是的。所以我们打算附赠一种在要涂的格子上标有记号、需要自己涂完才算完成的“宝可梦AR标记”。
   ja: はい。そこで、塗るべき場所にチェックマークが付いていて、自分で塗って完成する「ポケモンＡＲマーカー」をオマケに付けようと。
   lang: ja
   year: 2011
@@ -13342,9 +13342,9 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小笠原裕
-  - 竹内敦
-  - 折本哲也
+  - 小笠原博之
+  - 竹内理惠
+  - 折本胜则
   works:
   - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
@@ -13353,11 +13353,11 @@ quotes:
 - id: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife#19
   post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
   segment: 19
-  speaker: 松村直树
+  speaker: 松村宪男
   reported: false
   kind: quote
   hook: 松村：宝可梦变成发条玩具，全即时制大乱斗
-  zh: 好的。宝可梦是彼此对战切磋的生灵对吧。《宝可梦》正统本篇RPG采用的是经典的指令回合制战斗；而《宝可梦乱战》则是让宝可梦化身为可爱的“发条发条玩具”登场，展开拳拳到肉的纯即时制（Real-time）肉搏！……嗯，用最简单粗暴的一句话来形容，就是——“全即时制的大乱斗互殴”！
+  zh: 好的。宝可梦是会战斗的生物对吧。《宝可梦》正传RPG是指令战斗，而《宝可梦乱战》是实时战斗的游戏。宝可梦会变成玩具登场……嗯，一句话概括，就是“实时互殴”。
   ja: はい。ポケモンはバトルをする生き物ですよね。『ポケットモンスター』本編のＲＰＧはコマンドを使って戦うスタイルですが、『ポケモンスクランブル』はリアルタイムで戦うゲームなんです。ポケモンがおもちゃになって登場して・・・まあ、ひとことで言うと、“リアルタイムでどつきあい”をすると。
   lang: ja
   year: 2011
@@ -13370,8 +13370,8 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13388,7 +13388,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：我太太像捏气泡纸一样按爆敌人
-  zh: 据我私下观察，我家太太与其说是在打动作游戏，不如说她完全是在以“捏塑料快递气泡纸（Bubble Wrap）”的那种纯粹解压快感，在享受着按爆敌人的爽快反馈！
+  zh: 看来我太太与其说是在玩动作游戏，不如说是抱着“捏气泡纸”的感觉在玩这个游戏。
   ja: どうやら、うちの家内はアクションゲームを遊ぶというよりも、「プチプチつぶし」をするような感覚で、このゲームを遊んでいるようなんです。
   lang: ja
   year: 2011
@@ -13401,8 +13401,8 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13417,11 +13417,11 @@ quotes:
 - id: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife#58
   post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
   segment: 58
-  speaker: 松村直树
+  speaker: 松村宪男
   reported: false
   kind: quote
   hook: 松村：周末潜回公司通宵调技能数值
-  zh: 咳……我总觉得调数值随时都能调，便总想着“留到后面再慢慢弄吧”（笑）。然而内部试玩反响实在太惨不忍睹了，逼得我在一个周末悄悄潜回空无一人的公司办公室，一个人埋头通宵达旦地死磕所有技能的前后摇、硬直与判定天平！
+  zh: 嗯……觉得随时都能做，就想着“以后再调吧”（笑）。不过评价实在太差了，我就趁周末悄悄去公司，一点点埋头调整了平衡。
   ja: まあ・・・いつでもできると思っていて、「あとでいいや」と思っていたんです（笑）。とはいえ、あまりにも評判がよろしくないので、週末にこっそり会社に行って、しこしことバランスの調整をしたんです。
   lang: ja
   year: 2011
@@ -13430,12 +13430,12 @@ quotes:
   title: '[访谈翻译] 社长问《超级宝可梦乱战》第1章：“连我家太太也着迷”（发条玩具设定、捏气泡纸般的爽快感与周末潜行数值大调整）'
   score: 5
   why: 披露前作《乱战！宝可梦乱战》内部评价极差，总监独自在周末回公司调整所有技能前后摇与判定。
-  more: 同一段访谈中，小泽达雄提到调整前后打击质感变化立竿见影。
+  more: 同一段访谈中，小泽宗明提到调整前后手感变化非常明显。
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13443,16 +13443,16 @@ quotes:
   - 宝可梦频道
   links:
   - type: person
-    name: 小泽达雄
-    slug: ozawa-tatsuo
+    name: 小泽宗明
+    slug: ozawa-muneaki
 - id: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations#12
   post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
   segment: 12
-  speaker: 小泽达雄
+  speaker: 小泽宗明
   reported: false
   kind: quote
-  hook: 小泽达雄：续作最初是在Wii上做的原型
-  zh: 实不相瞒，在项目早期作为《乱战！宝可梦乱战》的正统续篇，我们最初其实是在Wii家用机上搭建了一套先行测试原型（Prototype）。然而，当我们试图把Wii上的那套雄心壮志原汁原味搬上3DS时，刚开始机器根本无法如预期那样顺畅奔跑起来。
+  hook: 小泽宗明：续作最初是在Wii上做的原型
+  zh: 其实，我们曾为《乱战！宝可梦乱战》的续作做过Wii版原型。但想在3DS上做同样的事，起初并不能如愿运行。
   ja: じつは、『乱戦！ポケモンスクランブル』の続編として、Wii用のプロトタイプ（試作）をつくってはいたんです。ただ、3DSで同じようなことをしようとすると、最初は思い通りに動いてくれなかったんです。
   lang: ja
   year: 2011
@@ -13461,12 +13461,12 @@ quotes:
   title: '[访谈翻译] 社长问《超级宝可梦乱战》第2章：300亿种宝可梦的相遇（600只全员集结、称号与一期一会的组队战术）'
   score: 4
   why: 披露了开发顺序上的反常识之处：3DS续作并非直接在3DS上起步，而是先有Wii家用机原型，再移植时机器跑不动。
-  more: 紧接着小泽达雄说，若一开始就在3DS上做，可能会草率地按掌机性能缩水妥协。
+  more: 紧接着小泽宗明说，若一开始就在3DS上做，可能会按掌机性能早早妥协缩水。
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13474,16 +13474,16 @@ quotes:
   - 宝可梦 黑·白
   links:
   - type: person
-    name: 小泽达雄
-    slug: ozawa-tatsuo
+    name: 小泽宗明
+    slug: ozawa-muneaki
 - id: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations#24
   post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
   segment: 24
-  speaker: 松村直树
+  speaker: 松村宪男
   reported: false
   kind: quote
-  hook: 松村直树：WiiWare版只有一个模式，本作扩为三大战斗体系
-  zh: 于是在玩法模式上，WiiWare版当年只有孤零零一个“大逃杀擂台赛（Battle Royale）”模式，这次我们一口气追加了两种全新核心模式，扩充为三大战斗体系！无数宝可梦同屏厮杀鏖战至最后一人的“大乱斗擂台赛”得以完美传承；而全新登场的“团队战（Team Battle）”则是3只宝可梦编为一组出击，在这个模式中，除了玩家亲自操纵的先锋之外，其余2只战友将由极其聪明的AI全自动索敌应战！
+  hook: 松村宪男：WiiWare版只有一种模式，本作扩充为三种
+  zh: 于是，WiiWare版只有“皇家对战”一个模式，这次又新增了两个，一共可以玩三种模式。众多宝可梦同时混战、打到只剩最后一只的“皇家对战”延续前作继续保留；此外新增了三只一组战斗的“团队战”，在这个模式中，除自己操作的一只宝可梦外，另外两只会自动战斗。
   ja: そこで、Wiiウェアのときは「バトルロイヤル」という、ひとつのモードだけだったのを２つ増やして、３つのモードで遊べるようにしました。たくさんのポケモンが一斉にバトルをして最後の１匹になるまで戦う「バトルロイヤル」は、前作から引き続き遊べますが、さらに新しいモードとして、３匹１組になって戦う「チームバトル」を追加しました。このモードでは、自分が操作する１匹のポケモン以外は、自動的に戦ってくれるんです。
   lang: ja
   year: 2011
@@ -13491,13 +13491,13 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《超级宝可梦乱战》第2章：300亿种宝可梦的相遇（600只全员集结、称号与一期一会的组队战术）'
   score: 4
-  why: 具体说明了从下载版到实体零售大作的模式扩充：保留大乱斗擂台赛，新增团队战与突击战。
-  more: 团队战为3只宝可梦编组，除玩家操纵的先锋外其余2只由AI自动索敌应战。
+  why: 具体说明了从下载版到盒装零售版的模式扩充：保留皇家对战，新增团队战与突击战。
+  more: 团队战为3只宝可梦编组，除自己操作的一只外，另外两只会自动战斗。
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13507,11 +13507,11 @@ quotes:
 - id: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations#45
   post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
   segment: 45
-  speaker: 松村直树
+  speaker: 松村宪男
   reported: false
   kind: quote
-  hook: 松村直树：物种、数值、技能与称号组合出300亿种宝可梦
-  zh: 在本作中，《宝可梦 黑·白》（※6）中登场的全新宝可梦当然全员参战，单纯宝可梦物种就已经突破了600只大关；而如果将物种、各项数值、习得技能以及“特殊称号”的所有可能性进行数学排列组合的话——理论上足足有整整300亿种之多！
+  hook: 松村宪男：宝可梦逾600只，加上称号组合约有300亿种
+  zh: 这次当然也加入了《宝可梦 黑·白》（※6）的新宝可梦，光宝可梦就有600只以上，如果算上“称号”组合，大约有300亿种。
   ja: 今回は『ポケットモンスターブラック・ホワイト』（※6）の新しいポケモンも、もちろん追加されていますので、ポケモンだけで６００匹以上出るのですが、「通り名」の組み合わせで言いますと、３００億通りくらいになります。
   lang: ja
   year: 2011
@@ -13519,13 +13519,13 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《超级宝可梦乱战》第2章：300亿种宝可梦的相遇（600只全员集结、称号与一期一会的组队战术）'
   score: 5
-  why: 这是本作宣传的核心数字，说明600只宝可梦加上称号与数值排列组合后的规模，也是标题「300亿种宝可梦的相遇」的出处。
+  why: 这是本作宣传的核心数字，说明600只以上宝可梦加上称号组合后的规模，也是标题「300亿种宝可梦的相遇」的出处。
   more: 同篇石原恒和把这种相遇称为「一期一会」，并提到称号机制在WiiWare前作中已有运用。
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13539,11 +13539,11 @@ quotes:
 - id: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again#18
   post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again
   segment: 18
-  speaker: 小泽达雄
+  speaker: 小泽宗明
   reported: false
   kind: quote
-  hook: 马力欧俱乐部测试员：发售后想自费再通关一遍
-  zh: 在全部高强度的Debug测试任务终于彻底画上句号的那一天，好几位测试员由衷地感慨道：“等正式零售版在市面上发售后，我还想自费买一张，从头到尾认认真真再通关一遍啊！”
+  hook: 马力欧俱乐部测试员：正式版出来后想再好好玩一遍
+  zh: 那是调试结束后他们说的：“正式版出来以后，我还想再好好玩一遍。”
   ja: デバッグが終わったあとに言ってたんですけど、「製品版が出たら、もう１回、ちゃんと遊びたいなあ」と。
   lang: ja
   year: 2011
@@ -13551,21 +13551,21 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《超级宝可梦乱战》第3章：“想再玩一次”（马力欧俱乐部测试员的盛赞、Mii擦肩通信与发条玩具纸雕特典）'
   score: 5
-  why: 专业质检员在完成高强度测试后主动表示要自费重玩，是对游戏品质最直接的口碑证明。
-  more: 同一段对话中，岩田聪提到这个佳话在任天堂社内流传，小泽达雄将其归因于游戏探索纵深无穷。
+  why: 专业质检员在调试结束后主动表示发售后还想再玩一遍，是对游戏品质最直接的口碑证明。
+  more: 同一段对话中，岩田聪提到这个评价在任天堂社内流传，小泽宗明将其归因于游戏的耐玩深度。
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
   - 宝可梦立体图鉴BW
   links:
   - type: person
-    name: 小泽达雄
-    slug: ozawa-tatsuo
+    name: 小泽宗明
+    slug: ozawa-muneaki
   - type: person
     name: 岩田聪
     slug: iwata-satoru
@@ -13577,8 +13577,8 @@ quotes:
   speaker: 石原恒和
   reported: false
   kind: quote
-  hook: 石原恒和：因数据体量限制，《立体图鉴BW》未能实装擦肩通信
-  zh: 正是。在刚才聊到的《社长问〈宝可梦立体图鉴BW〉》（※9）中，我们倾力强化了“悄悄通信（SpotPass）”（※10）在后台默默空降新宝可梦的功能，但由于数据体量限制，遗憾未能实装擦肩通信。
+  hook: 石原恒和：前作《立体图鉴BW》强化了随时通信，遗憾未能实现瞬间交错通信
+  zh: 是的。在刚才聊到的《社长问〈宝可梦立体图鉴 BW〉》（※9）里，我们强化了“随时通信”（※10），但很遗憾没能实现“瞬间交错通信”。
   ja: そうです。先ほどお話した、社長が訊く『ポケモン立体図鑑BW』（※9）では、「いつの間に通信」（※10）のほうを強化しましたけど、「すれちがい通信」は残念ながら実現できませんでしたから。
   lang: ja
   year: 2011
@@ -13586,20 +13586,20 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《超级宝可梦乱战》第3章：“想再玩一次”（马力欧俱乐部测试员的盛赞、Mii擦肩通信与发条玩具纸雕特典）'
   score: 4
-  why: 解释了前作《宝可梦立体图鉴BW》只做SpotPass不做StreetPass的技术原因，也说明本作为何一定要实现擦肩通信。
+  why: 说明《宝可梦立体图鉴BW》强化了随时通信（SpotPass）却未能实现瞬间交错通信（StreetPass），引出本作的通信改进。
   more: 岩田聪在下一句补充，3D模型数据量太大，无法在擦肩而过的几毫秒内完成传输。
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
   - 宝可梦立体图鉴BW
   note: '※9：《宝可梦立体图鉴BW》（Pokédex 3D）＝通过任天堂3DS eShop免费提供的宝可梦立体全景图鉴，可全角度观察合众新宝可梦并支持AR合影。
 
-    ※10：悄悄通信（いつの間に通信／SpotPass）＝3DS连接Wi-Fi热点时自动在后台下载最新通知、数据与数字内容的网络通信功能。'
+    ※10：随时通信（いつの間に通信／SpotPass）＝3DS连接Wi-Fi热点时自动在后台下载最新通知、数据与数字内容的网络通信功能。'
   links:
   - type: person
     name: 岩田聪
@@ -13610,8 +13610,8 @@ quotes:
   speaker: 石原恒和
   reported: false
   kind: quote
-  hook: 石原恒和：手工3D纸雕作为早期购入特典免费赠送
-  zh: 没错！我们决定直接把这套实体纸雕，作为《超级宝可梦乱战》的豪华“早期购入特典”（※11）免费馈赠给广大预购玩家！
+  hook: 石原恒和：发条宝可梦纸雕作为早期购入特典赠送
+  zh: 然后，我们打算把这个作为《超级宝可梦乱战》的早期购入特典（※11）送给大家。
   ja: で、『スーパーポケモンスクランブル』の早期購入特典（※11）として、これをプレゼントしましょうと。
   lang: ja
   year: 2011
@@ -13624,8 +13624,8 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13639,7 +13639,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：便携时代决胜窗口压缩到开局前10分钟
-  zh: 对电子游戏而言，尤其是面对初次接触的新人，最开头的“第一印象抓手（つかみ）”决定了生与死。当年在制作WiiWare前作时，我们认为只要在开局前30分钟内让玩家感到心满意足、热血沸腾，后续漫长的流程他们就会一路死心塌地追随下去；然而换到今天这种随开随关的便携掌机时代，决胜的窗口被极度压缩到了“开局前10分钟”！玩家是会一拍大腿惊呼“太对味了！”，还是会皱着眉头叹气“好累好劝退……”，短短10分钟便足以宣判一部作品的命运！正因如此，将“最初的10分钟”雕琢到至臻完美的境界，成了我们本次重中之重的决战之地。
+  zh: 我认为对初次接触游戏的玩家来说，开场能否抓住人心非常重要。制作WiiWare的《乱战！宝可梦乱战》时，我想只要最初30分钟能给玩家足够的吸引力，之后就会一直跟下去，所以那样设计；而这次是掌机，我认为这款软件的评价取决于最初10分钟能否抓住玩家，是让人觉得“好！”，还是觉得“有点吃力……”，所以非常重视把最初10分钟打磨好。
   ja: ゲームというのは、初めての人にとって、最初のつかみがとても大切だと思っているんです。Wiiウェアの『乱戦！ポケモンスクランブル』をつくったときは、最初の３０分で十分に満足してもらえるつかみがあれば、そのあとはずっとついてきてくれると思って、そのようなつくりにしましたが、今回のような携帯機の場合、最初の１０分のつかみで、「よし！」と思っていただけるのか、それとも「ちょっとしんどい・・・」と感じられるのかで、このソフトの評価が決まると思っていましたので、その意味で、最初の１０分を仕上げることをすごく大事にしてつくりました。
   lang: ja
   year: 2011
@@ -13652,8 +13652,8 @@ quotes:
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13664,8 +13664,8 @@ quotes:
   speaker: 石原恒和
   reported: false
   kind: quote
-  hook: 石原恒和：要一眼传递彻底翻倍进化，王道图腾非「超级」莫属
-  zh: 而且听上去总感觉像是缩水了，如果被误解成“砍掉了乱战内容的简配版”那可就太冤了！既然要找一个能够一眼传递出“彻底翻倍进化”的响亮词汇，放眼任天堂殿堂级的历史传统，首屈一指的王道图腾非“超级（SUPER）”莫属啊！（笑）
+  hook: 石原恒和：要表达内容翻倍升级，便沿用任天堂传统的「超级」
+  zh: 感觉像是缩水了。被人觉得是去掉“乱战！”的《宝可梦乱战》，总有点那个……于是想要一个能让人联想到进一步进化的词，说到任天堂，果然就是“Super”吧（笑）。
   ja: なんか減った感じがするんです。『乱戦！』のなくなった『ポケモンスクランブル』だ、とそう思われるのはちょっと・・・と思ったので、もう少し進化したものがイメージできる単語が欲しいということで、任天堂といえば、やっぱり『スーパー』でしょうと（笑）。
   lang: ja
   year: 2011
@@ -13674,19 +13674,19 @@ quotes:
   title: '[访谈翻译] 社长问《超级宝可梦乱战》第4章：作为3DS首部宝可梦正作（“电车坐过站”沉迷指标、前十分钟黄金律与Super命名哲学）'
   score: 4
   why: 解释了标题冠以「超级（SUPER）」的命名逻辑，并提到曾担心被误解为砍掉乱战内容的简配版。
-  more: 松村直树在第37、41句提到曾考虑去掉「乱战！」或改叫《大乱战！宝可梦乱战》。
+  more: 松村宪男在第37、41句提到曾考虑去掉「乱战！」或改叫《大乱战！宝可梦乱战》。
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
   links:
   - type: person
-    name: 松村直树
-    slug: matsumura-naoki
+    name: 松村宪男
+    slug: matsumura-norio
   - type: work
     name: 宝可梦乱战
 - id: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-4-first-pokemon-title-on-3ds#46
@@ -13695,8 +13695,8 @@ quotes:
   speaker: 岩田聪
   reported: false
   kind: question
-  hook: 为什么《宝可梦乱战》成为3DS首部实体包装零售大作？
-  zh: 在浩如烟海、群星璀璨的宝可梦全系作品之中，为何您偏偏挑选了《宝可梦乱战》作为任天堂3DS平台历史上的“第一部实体包装零售大作（1st Package Soft）”投向全世界？石原先生，您做出这一重大抉择的初心究竟是什么呢？
+  hook: 为什么选《超级宝可梦乱战》作为3DS盒装软件第一弹？
+  zh: 在众多宝可梦作品中，把本作作为任天堂3DS盒装软件第一弹推向世间，石原先生的用意是什么？
   ja: 数あるポケモンタイトルのなかで、ニンテンドー3DSのパッケージソフトの第一弾として、これを世に問う、石原さんの、その心は何なんでしょうか？
   lang: ja
   year: 2011
@@ -13704,13 +13704,13 @@ quotes:
   publication: 任天堂官网「社長が訊く」
   title: '[访谈翻译] 社长问《超级宝可梦乱战》第4章：作为3DS首部宝可梦正作（“电车坐过站”沉迷指标、前十分钟黄金律与Super命名哲学）'
   score: 5
-  why: 岩田聪直接追问石原恒和选择《宝可梦乱战》作为3DS平台第一部实体包装零售作品的原因，涉及平台首发策略。
+  why: 岩田聪直接追问石原恒和选择本作作为3DS平台第一款宝可梦盒装软件的原因，涉及平台首发策略。
   more: 石原在第48、50、52句的回答给出了「最容易上手」与「长尾效应」的理由。
   people:
   - 岩田聪
   - 石原恒和
-  - 小泽达雄
-  - 松村直树
+  - 小泽宗明
+  - 松村宪男
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
@@ -13722,7 +13722,7 @@ quotes:
   reported: true
   kind: quote
   hook: 襟川阳一：我也是宝可梦的粉丝，曾说过迟早要一起做点什么
-  zh: 接着登场的Koei Tecmo Games代表董事社长襟川阳一，说明了此次合作得以实现的经过。据说最先开口的是襟川。襟川透露：“在与石原每次有机会畅谈游戏时，得知石原是《信长之野望》的大粉丝，非常感动。我也是宝可梦的粉丝，曾说过迟早要一起做点什么。”由此可见双方早有基础。结果，项目从3年前开始具体启动，如今终于完成。
+  zh: 随后登台的光荣特库摩游戏代表董事社长襟川阳一，说明了此次合作达成的经过。据称率先提议的是襟川。襟川透露：“每次有机会和石原畅谈游戏时，得知他是《信长之野望》的忠实粉丝，我非常感动。我本人也很喜欢宝可梦，当时就说过迟早要一起做点什么。”可见双方早有渊源。最终，项目在三年前正式立项，并于近日顺利完工。
   ja: 引き続き登場したコーエーテクモゲームスの襟川陽一代表取締役社長は、今回のコラボレーションが実現した経緯について説明。口火を切ったのは襟川氏の方だったという。襟川氏は「石原氏と機会があるごとにゲーム談義に花を咲かしてきた中で、石原氏が『信長の野望』の大ファンだと知って感激した。私もポケモンのファンでいずれ何かしようと話していた」と下地があったことを明かした。結果的に3年前から具体的にプロジェクトがスタートし、このほど完成したわけだ。
   lang: ja
   year: 2012
@@ -13734,6 +13734,9 @@ quotes:
   more: 石原在i 27提到自己从1983年PC-8801 mkII版《信长之野望》开始玩。
   people:
   - 石原恒和
+  - 襟川阳一
+  - 鲤沼久史
+  - 南明奈
   works:
   - 宝可梦＋信长之野望
   links: []
@@ -13744,7 +13747,7 @@ quotes:
   reported: true
   kind: quote
   hook: 石原：要和涩泽光一起做，就只有《信长之野望》这一个选择
-  zh: 另一方面，石原表示自己从1983年面向PC-8801 mkII发售的《信长之野望》开始，一直喜欢玩红白机版的《全国版》等作品。当此次合作企划启动时，他想到：“如果要和‘襟川社长’谈，可能有《无双》系列等各种选择，但如果要和‘涩泽光’一起做，那就只有《信长之野望》这一个选择。”或许正是带着这样的想法，石原才会将此次合作称为“正统的组合”。
+  zh: 另一方面，石原表示，自己从1983年PC-8801 mkII版《信长之野望》起，包括FC版《全国版》等一直都很爱玩。此次合作企划启动时，他想到：“如果是和‘襟川社长’谈合作，或许还有《无双》系列等各种选项；但如果是和‘涩泽光’联手，那就只有《信长之野望》这一个选择。”正是怀着这样的想法，石原才将这次联名称为“正统的组合”。
   ja: 一方石原氏は1983年にPC-8801 mkII用として発売された「信長の野望」にはじまり、ファミコン版の「全国版」などずっと好きでプレイしていたのだという。今回のコラボ企画の話が立ち上がったとき、「“襟川社長”と話をするなら、『無双』シリーズなどいろいろな選択肢があるかもしれないが、“シブサワコウ”と一緒にするなら『信長の野望』しか選択肢は無い」と考えたという。こういった想いもあって、石原氏は今回のコラボレーションを「正統な組み合わせ」と表現して見せたのだろう。
   lang: ja
   year: 2012
@@ -13756,6 +13759,9 @@ quotes:
   more: i 26中襟川说项目从3年前开始具体启动。
   people:
   - 石原恒和
+  - 襟川阳一
+  - 鲤沼久史
+  - 南明奈
   works:
   - 宝可梦＋信长之野望
   links: []
@@ -13766,7 +13772,7 @@ quotes:
   reported: true
   kind: quote
   hook: 鲤沼：主线约20小时，深入钻研大概能玩200小时
-  zh: 关于游玩时间，鲤沼表示：“主线章节大约20小时，通关后会推出许多自由剧本。游玩这些深入钻研要素的话，大概能玩200小时。”可见准备了相当可观的容量。另一方面，关于登场的宝可梦，石原回答：“并非所有宝可梦都会出现，但会有200只以上的宝可梦登场。”
+  zh: 关于游玩时长，鲤沼透露：“主线章节约20小时，通关后还会出现大量自由剧本；若把这些耐玩要素都体验一遍，大概能玩上200小时。”可见游戏体量相当可观。至于登场的宝可梦，石原回答道：“虽然不会全部登场，但会有200只以上的宝可梦亮相。”
   ja: プレイ時間について鯉沼氏は「メインエピソードが20時間ほどで、それをクリアするとフリーシナリオがたくさん出てくる。そういったやりこみ要素をプレイしていくと200時間は遊べるかな」とかなりのボリュームが用意されていることが明らかになった。一方で、登場ポケモンについて石原氏は「全てのポケモンが出るわけではないが、200以上のポケモンが登場する」と答えている。
   lang: ja
   year: 2012
@@ -13778,6 +13784,9 @@ quotes:
   more: i 37提到首次限定特典是“信长的黑色烈空坐”卡。
   people:
   - 石原恒和
+  - 襟川阳一
+  - 鲤沼久史
+  - 南明奈
   works:
   - 宝可梦＋信长之野望
   links: []
@@ -13788,7 +13797,7 @@ quotes:
   reported: false
   kind: quote
   hook: 诸月纱保子：同仁从不给思维与行动设限
-  zh: “在宝可梦这家公司里，拥有一种即便乍看之下觉得‘这怎么可能办得到’的事情、最终也必定能够将其彻底实现的神奇力量。这里的同仁们从不给自己的思维与行动设限，聚集了一群为了把不可能化为可能、近乎贪婪般追求最优解与最佳行动方案的人才。能够在这样充满无限可能的环境中并肩奋斗，本身就极具冲击力与启发性，这也正是作为宝可梦一员工作的最大魅力所在。”
+  zh: “宝可梦这家公司有一种力量，能把乍看之下不可能的事情变成现实。这里聚集着不被固有框架束缚、为实现目标而执着探寻最佳方案的人。能在这样的环境中工作非常令人振奋，我想这也是在宝可梦任职的一大魅力。”
   ja: 「ポケモンという会社には、一見これは無理だろうと思われることでも、成し遂げてしまう力があります。発想や行動を枠にはめず、実現するためにはこうすべきだ、というベストな方策を貪欲に追求する人が集まっているのです。こうした環境で仕事ができるのはとても刺激的ですし、それがポケモンで働く大きな魅力でもあると思います」
   lang: ja
   year: 2012
@@ -13810,7 +13819,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：统筹制作宝可梦是引导其成为全世界最具魅力的产品
-  zh: 若要直指其最本质、最严谨的核心，所谓的“统筹制作宝可梦（Produce）”，指的就是：“引导宝可梦成为全世界最具魅力的产品；并且在面向市场发售该产品时，为了带来商业层面的最卓越成果，而进行全方位、全维度的极致协调与运作。”
+  zh: 若从最本质的角度准确表述，“统筹制作宝可梦”就是“引导宝可梦成为最具魅力的商品，并在商品发售时，为实现最佳商业成果而做好全方位协调”。
   ja: 最も本質的なことを正確に言うと、「ポケモンをプロデュースする」とは「ポケモンが最も魅力的な商品になるように導くことであり、その商品が売られるにあたっては、ビジネスとして最高の結果をもたらすようにあらゆる調整をすること」です。
   lang: ja
   year: 2012
@@ -13835,7 +13844,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：编纂《電視遊戯大全》时绘制游戏基因演进总图谱
-  zh: 在编纂过程中，我首先着手绘制“世界电子游戏的基因演进总图谱”。我们追溯了作为万物源头的游戏底层逻辑结构、叙事世界观，以及作为表达载体的计算机硬件演变——以最初的《双人网球（Tennis for Two）》、《魔戒（指环王）》桌上奇幻规则、大型主机（Mainframe）作为原初起点，抽丝剥茧地梳理出游戏是如何萌发、又是如何分化演进的。在这条奔涌的大河尽头，后来才孕育出了《马力欧》与《勇者斗恶龙》等不朽名作；而我当时所做的，就是将支撑当今现代游戏大厦的主干脉络彻底厘清。
+  zh: 我首先从绘制世界游戏地图入手。从构成源流的游戏结构、故事世界，以及作为表现工具的计算机——例如网球游戏、《指环王》、大型计算机等起点出发，梳理游戏是如何诞生并衍生演变的。顺着这条脉络，才诞生了《马力欧》《勇者斗恶龙》等作品，而我厘清的正是构成现代游戏的主干部分。
   ja: まず最初に、世界のゲームのマップ作りから始めました。源流となっているゲームの構造、物語世界、それを表現する道具としてのコンピュータ、たとえば、テニスゲームやロード・オブ・ザ・リングや大型コンピュータなどを起点として、ゲームがどのように発生し、派生していったか。その先にマリオやドラクエなどが生まれるわけですが、現在のゲームを形成する幹となっている部分を明らかにしていったのです。
   lang: ja
   year: 2012
@@ -13843,7 +13852,7 @@ quotes:
   publication: 株式会社ポケモン 企業情報・採用サイト
   title: 宝可梦公司官方社长专访 石原恒和：宝可梦公司究竟是一家做什么的公司？——从《电视游戏大全》、大葱鸭次元跃迁到游戏与现实的优雅融合
   score: 4
-  why: 他追溯从《双人网球》、桌上奇幻规则、大型主机到《马力欧》《勇者恶龙》的脉络，厘清现代游戏主干。
+  why: 他追溯从《双人网球》、桌上奇幻规则、大型主机到《马力欧》《勇者斗恶龙》的脉络，厘清现代游戏主干。
   more: 下一句（i=13）称这段经历是此后所有事业的原点，并提到接触泰斗级人物与先驱厂商。
   people:
   - 石原恒和
@@ -13860,7 +13869,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：游戏里的NPC和现实朋友扮演相同角色
-  zh: 当我第一次通关初代《宝可梦 红·绿》时，游戏里的一名 NPC 角色主动向我提出通信交换宝可梦的请求，我由此得到了名为“大葱鸭（カモネギ / Farfetch'd）”的宝可梦——这段经历至今依然极其鲜明地烙印在我的记忆深处。紧接着，当我按照完全相同的交互逻辑，在现实世界中与身旁的真人朋友连接对战线交换宝可梦时，我忽然震撼地意识到：游戏里的 NPC 人物，竟然在这一刻与现实生活中的真实朋友扮演着完全相同的功能与角色！那一瞬间，在游戏虚拟世界与现实物理空间之间自由穿梭跃迁的奇妙体验，在人类娱乐史上第一次诞生了。
+  zh: 第一次玩初代《宝可梦 红·绿》时，游戏里的NPC提出和我交换宝可梦，我因此得到了一只大葱鸭——这件事至今仍让我印象深刻。而用同样的步骤与现实中的朋友交换宝可梦时，我发现游戏中的人物与现实中的人扮演着相同角色，由此产生了往返于游戏世界与现实世界之间的奇妙体验。
   ja: 最初の『ポケットモンスター 赤・緑』をプレイしたとき、ゲーム中にいる人物キャラクターがポケモン交換を申し込んできて、カモネギというポケモンをもらったことが、今でも強く印象に残っています。そして、それと同じプロセスで、現実世界の友人とポケモン交換をすると、ゲームの中の人物と現実の人物が同じ役割を持っていることがわかり、ゲーム世界と現実世界を行ったり来たりする不思議な体験が生まれました。
   lang: ja
   year: 2012
@@ -13868,7 +13877,7 @@ quotes:
   publication: 株式会社ポケモン 企業情報・採用サイト
   title: 宝可梦公司官方社长专访 石原恒和：宝可梦公司究竟是一家做什么的公司？——从《电视游戏大全》、大葱鸭次元跃迁到游戏与现实的优雅融合
   score: 5
-  why: 石原回忆初代《宝可梦 红·绿》通关时，NPC请求通信交换让他得到大葱鸭，随后与真人朋友对战线交换，意识到虚拟与现实角色的功能重合。
+  why: 石原回忆初代《宝可梦 红·绿》通关时，NPC请求交换让他得到大葱鸭，随后与真人朋友用连接线交换，意识到虚拟与现实角色的功能重合。
   more: 同一访谈中他提到Wi-Fi时代全球玩家以宝可梦为纽带交流，以及宝可梦中心官方旗舰店的现场联机。
   people:
   - 石原恒和
@@ -13885,7 +13894,7 @@ quotes:
   reported: false
   kind: question
   hook: 为什么《黑2·白2》要做成两作？
-  zh: 是的，我是GAME FREAK的增田。要说为什么发售两作，其实是在《宝可梦 黑·白》的开发过程中，我们构思了一个系统，但因为时间不够而未能加入，这成为了一个契机。要加入这个系统，需要两款软件，所以这次也决定制作两作。
+  zh: 好的，我是GAME FREAK的增田。说起为何推出两作，契机源于开发《宝可梦 黑·白》时构思过一套机制，但当时工期紧张实在没法塞进去。要实现这套机制需要两款软件，所以这次也决定做两作。
   ja: はい。ゲームフリークの増田です。そもそも、なぜ２本発売かといえば、『ポケモンブラック・ホワイト』の開発中に、ある仕組みを考えたんですけど、時間がなくてどうしても入れられなかったことがひとつのきっかけだったんです。この仕組みを入れるにはソフトが２本必要だったので、今回も２本、つくることにしました。
   lang: ja
   year: 2012
@@ -13916,7 +13925,7 @@ quotes:
   reported: false
   kind: question
   hook: 为什么续作仍用DS而非3DS？
-  zh: 是的。而且这次，为什么不用任天堂3DS而用DS呢？因为有着“作为续作，想创造同一个世界”的想法。两作都设定在前作的“两年后”。
+  zh: 是的。而且这次之所以不选任天堂3DS而继续留在DS平台，是因为我们有着“作为续作，想延续同一个世界”的构想。两作的故事都设定在前作的“两年后”。
   ja: はい。それに今回、なぜニンテンドー3DSではなく、DSかというと、続編として同じ世界「続編として同じ世界をつくりたい」というイメージがあったからなんです。２本とも前作から“２年後”という設定になっています。
   lang: ja
   year: 2012
@@ -13935,7 +13944,7 @@ quotes:
   - 宝可梦 黑2·白2
   - 宝可梦 黑·白
   - 宝可梦 白金
-  note: 此处原文包含一段脚本代码，疑似网页残留，已忽略。增田顺一解释选择DS平台的原因是为了延续同一世界，并强调时间设定为前作两年后。
+  note: 增田顺一解释选择DS平台的原因是为了延续同一世界，并强调时间设定为前作两年后。
   links:
   - type: person
     name: 岩田聪
@@ -13949,7 +13958,7 @@ quotes:
   reported: false
   kind: quote
   hook: 海野：《黑2·白2》的主题是“共鸣”
-  zh: 是的。这次，我们为《宝可梦 黑2·白2》提出的主题是“共鸣”这个词。在《宝可梦 黑·白》中，我们以“干涉”的形式，让彼此进行交流；而这次，我们则以“共鸣”的形式，提出了让彼此的世界得以拓展的游戏性。
+  zh: 是的。这次我们为《宝可梦 黑2·白2》定下的主题词是“共鸣”。在《宝可梦 黑·白》中，玩家之间是以“干涉”的形式展开互动；这次则希望以“共鸣”的形式，打造出让彼此世界不断延展的游戏体验。
   ja: そうですね。今回、『ポケモンブラック２・ホワイト２』のテーマとしてあげたのが“共鳴”という言葉です。『ポケモンブラック・ホワイト』では“干渉”という形で、お互いにコミュニケーションをとっていましたが、今回は“共鳴”という形で、お互いの世界が広がるようなゲーム性をかかげました。
   lang: ja
   year: 2012
@@ -13958,7 +13967,7 @@ quotes:
   title: '[访谈翻译] 社长问《宝可梦 黑2·白2》第1章：为何打破传统做正统数字续篇（“两部续篇”与“两年之后”）'
   score: 4
   why: 海野隆雄说明本作主题词为“共鸣”，与《黑·白》以“干涉”让彼此交流相对，这次提出让彼此世界得以拓展的游戏性。
-  more: 增田顺一提到《黑·白》下屏幕的“Ｃ装置”通信功能，容易想象其两年后进化后的样子。
+  more: 增田顺一提到《黑·白》下屏幕的“C装置”通信功能，容易想象其两年后进化后的样子。
   people:
   - 岩田聪
   - 增田顺一
@@ -13982,7 +13991,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：最近日本人开始赢不了了
-  zh: 从2009年开始，但其前身“宝可梦卡牌游戏世界锦标赛”从2004年就开始了，所以已经有8年了。实际上……最近日本人开始赢不了了。美国、荷兰，之前巴西的孩子很强呢。巴西应该还没卖卡牌游戏才对（笑）。
+  zh: 电子游戏赛事是从2009年开始的，不过前身“宝可梦集换式卡牌游戏世界锦标赛”始于2004年，算起来已经8年了。说起来……最近日本选手越来越难拿冠军了。美国、荷兰，前阵子巴西的孩子也很强，明明巴西当时还没正式发售卡牌游戏呢（笑）。
   ja: ２００９年からですけど、その前身となる「ポケモンカードゲームワールドチャンピオンシップス」は２００４年からなので、もう８年になります。じつは・・・最近、日本人が勝てなくなってきています。アメリカやオランダ、この前はブラジルのお子さんが強かったですね。ブラジルではまだ、カードゲームを売ってないはずなのに（笑）。（※注）※注
   lang: ja
   year: 2012
@@ -14008,7 +14017,7 @@ quotes:
   reported: false
   kind: quote
   hook: 海野：企划书写着连入可供100人游玩
-  zh: 最初，我让全体成员思考“以‘共鸣’为主题能做什么”。当时提出的方案之一，就是“庆典任务”这一玩法。企划书上写着“这次的连入可供100人游玩”，这让我非常感兴趣。
+  zh: 我先请全体员工围绕“以‘共鸣’为主题能做什么”集思广益。当时提出来的方案就是“庆典任务”。企划书上写着“这次的连入可供100人同时游玩”，一下子就勾起了我的兴趣。
   ja: 最初に「“共鳴”というテーマでどんなことができるか」と、スタッフ全員に考えてもらったんです。そのとき出てきた企画が“フェスミッション”という遊びです。「今度のハイリンクは１００人で遊べる」と企画書にあって、すごく興味を持ったんです。
   lang: ja
   year: 2012
@@ -14035,7 +14044,7 @@ quotes:
   reported: false
   kind: quote
   hook: 海野：100人反而感觉亲密度更高
-  zh: 在无线通信中，电波能到达的范围有限，所以感觉与网络游戏相比，热度有所不同。更像是更贴近身边的、“能切身感受到彼此的游玩”。比起几个人，100人左右反而感觉亲密度更高，这让我觉得非常不可思议。虽然我自己还没能很好地分析清楚……
+  zh: 本地无线通信的电波覆盖范围有限，氛围热度和网络游戏截然不同，更像是一种贴近身边的、“能切身感受到彼此的玩法”。不可思议的是，比起几个人，100人左右反而觉得亲近感更强。我自己现在都还没完全分析透彻……
   ja: ワイヤレス通信では、電波が届く範囲も限られているので、ネットワークゲームに比べて熱量が違う感じがしました。もっと身近な、“肌で感じあう遊び”みたいな感じなんです。数名よりも１００人くらいのほうが、むしろ親密度が上がる気がして、非常に不思議でした。まだ自分の中でうまく分析できていないんですけど・・・。
   lang: ja
   year: 2012
@@ -14053,7 +14062,7 @@ quotes:
   works:
   - 宝可梦 黑2·白2
   - 宝可梦 黑·白
-  note: 此处“无线通信”指NDS/3DS的本地无线联机功能，与互联网联机相对。海野隆雄作为本作导演，强调了百人联机时现场的热烈氛围与亲近感。
+  note: 此处“无线通信”指NDS/3DS的本地无线联机功能，与互联网联机相对。海野隆雄作为本作总监，强调了百人联机时现场的热烈氛围与亲近感。
   links:
   - type: person
     name: 岩田聪
@@ -14065,7 +14074,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：通关后获得钥匙，解锁另一版本
-  zh: 那是一种在通关后获得“钥匙”，并以此“解锁”另一版本游戏的机制。这样一来，在游玩第二款游戏时，就能以不同的印象来体验。
+  zh: 通关游戏后可以得到一把“钥匙”，用它去“开启”另一款软件的机制。这样一来，游玩第二作时就能获得截然不同的体验。
   ja: ゲームをクリアーしたときに“カギ”が手に入って、もう一方のソフトに対して“カギを開ける”という仕組みです。それによって、２本目を遊ぶとき、違う印象で遊べるようになります。
   lang: ja
   year: 2012
@@ -14102,7 +14111,7 @@ quotes:
   reported: false
   kind: quote
   hook: 海野：在正传中加入宝可梦好莱坞拍电影
-  zh: 从“共鸣＋拓展世界”的意义上来说，我们加入了“宝可梦好莱坞”这个能在《宝可梦》中拍摄电影的机制。这个方案是全体企划人员共同提出的，但作为一名图形设计师，我一直怀有“除了捕捉、对战、通信、交换之外，还想在正传中进一步拓展《宝可梦》的世界观”的想法。
+  zh: 从“共鸣＋拓展世界”的意义上说，就是能在《宝可梦》里拍电影的“宝可梦好莱坞”。虽然这个点子是全体企划成员共同提出的，但身为美术设计师，我一直很想在捉宝可梦、对战、通信、交换之外，在正统作品里进一步拓宽《宝可梦》的世界观。
   ja: “共鳴＋世界を広げる”という意味では、「ポケウッドポケウッド」という『ポケモン』で映画が撮れる仕組みです。これは企画スタッフ全体から出てきた案ですけど、ポケモンを捕獲、対戦、通信、交換する以外にも、「本編で『ポケモン』の世界観をもっと広げたい」という気持ちが、グラフィックデザイナーとしてずっとあったんです。
   lang: ja
   year: 2012
@@ -14133,7 +14142,7 @@ quotes:
   reported: false
   kind: question
   hook: 为什么《宝可梦》对战变得只面向核心玩家？
-  zh: 实际上，在对战方面，一直存在一个问题，就是“《宝可梦》逐渐变得只面向核心玩家”。因为必须记住宝可梦和招式的属性，所以也有玩家反映“对战难以理解”。因此，我们曾提出一个议题：对于初次游玩的玩家，如何让他们了解《宝可梦》的核心部分？
+  zh: 其实在对战方面，我们一直面临一个课题，就是“《宝可梦》越来越偏向核心玩家”。由于必须记住宝可梦和招式的属性，也有人反映“对战门槛太高、看不懂”。因此团队一直在讨论：该如何让初次接触的玩家了解《宝可梦》最核心的部分。
   ja: じつは、対戦という面で、「『ポケモン』はだんだんコアな方に特化してきている」という問題が以前からありました。ポケモンや技のタイプを覚えなきゃいけないから、「バトルがわかりにくい」という意見もあります。だから、はじめてプレイされる方に向けて、「『ポケモン』の根幹部分をどう知ってもらうか？」という議題が上がっていたんです。
   lang: ja
   year: 2012
@@ -14163,7 +14172,7 @@ quotes:
   reported: false
   kind: quote
   hook: 海野：首次在最初城镇设置宝可梦中心
-  zh: 另外，这次我们做了一件意外地至今为止从未做过的事情——在最初的城镇里设置了宝可梦中心。
+  zh: 另外，这次我们还做了件出人意料、以往从未尝试过的事——把宝可梦中心设在了最初的城镇里。※17
   ja: あとは今回、意外といままでやっていなかったんですが、最初の街にポケモンセンターを置いてみたんです。※17
   lang: ja
   year: 2012
@@ -14182,7 +14191,7 @@ quotes:
   - 宝可梦 黑2·白2
   - 宝可梦AR搜索器
   - 宝可梦全国图鉴 Pro
-  note: ※17：宝可梦中心＝《宝可梦》系列中城镇里的设施。可以恢复在战斗中受伤的宝可梦，也可以寄存或取出宝可梦。（任天堂官方注：※17：ポケモンセンター＝『ポケットモンスター』シリーズの街にある施設。バトルで傷ついたポケモンを回復したり、ポケモンを預けたり連れ出したりできる。；※17：ポケモンセンター＝『ポケットモンスター』シリーズの街にある施設。バトルで傷ついたポケモンを回復したり、ポケモンを預けたり連
+  note: ※17：宝可梦中心＝《宝可梦》系列中城镇里的设施，可以恢复在战斗中受伤的宝可梦，也可以寄存或取出宝可梦。
   links:
   - type: person
     name: 海野隆雄
@@ -14193,8 +14202,8 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: quote
-  hook: 增田：皮卡丘在常青森林相当罕见
-  zh: 是的，我也这么认为。比如在《红·绿》中，皮卡丘被设定为在常青森林中相当罕见出现。如果它经常出现的话，很难说是否能获得今天这样的人气。※18
+  hook: 增田：皮卡丘在常磐森林相当罕见
+  zh: 对，我也是这么想的。比如《红·绿》时，皮卡丘被设定为在常磐森林里很难遇到。如果它随处可见，真不好说能不能火到今天这样。※18
   ja: はい、そう思います。たとえば『赤・緑』のとき、ピカチュウは“トキワのもり”でなかなか出てこない設定だったんです。これが、しょっちゅう出てくる状態だったら、ここまで人気が出たかどうか、わからないです。※18
   lang: ja
   year: 2012
@@ -14213,7 +14222,7 @@ quotes:
   - 宝可梦 黑2·白2
   - 宝可梦AR搜索器
   - 宝可梦全国图鉴 Pro
-  note: ※18：《红·绿》指《宝可梦 红·绿》，1996年2月作为Game Boy软件发售的RPG，是系列第一作。（任天堂官方注：※18：『赤・緑』＝『ポケットモンスター 赤・緑』。１９９６年２月、ゲームボーイ用ソフトとして発売されたＲＰＧ。シリーズ１作目。；※18：『赤・緑』＝『ポケットモンスター 赤・緑』。１９９６年２月、ゲームボーイ用ソフトとして発売されたＲＰＧ。シリーズ１作目。）
+  note: ※18：《红·绿》指《宝可梦 红·绿》，1996年2月作为Game Boy软件发售的RPG，是系列第一作。
   links:
   - type: person
     name: 岩田聪
@@ -14225,7 +14234,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：烛光灵三件套比主角宝可梦卖得好
-  zh: 是的（笑）。但是，像“泥巴鱼仙贝”那样，把扁平的特点变成有意义的商品，就觉得“这个可以有！”。这就是商品开发的趣味所在。做金属挂件（金属制迷你模型）的时候，本以为主角最初选择的宝可梦三件套会卖得最好，结果实际上烛光灵、灯火幽灵、水晶灯火灵的三件套卖得遥遥领先。
+  zh: 对（笑）。可做成“泥巴鱼仙贝”那样让扁平本身派上用场，大家就觉得“这有意思！”。这就是商品开发的乐趣所在。当初做金属挂件（金属制迷你模型）时，我原以为主角初始宝可梦三件套最畅销，结果卖得断层第一的居然是烛光灵、灯火幽灵、水晶灯火灵三件套。
   ja: はい（笑）。でも“マッギョせんべい”みたいに平たいことに意味があるものにすることで、「これはありだ！」となったんです。そこが商品開発の面白さと言いますか。メタルチャーム（メタル製のミニチュア）をつくったときも、主人公が最初に選ぶポケモンの３個セットがいちばん売れると思っていたら、実際にはヒトモシ、ランプラー、シャンデラの３個セットが、ダントツに売れたんです。
   lang: ja
   year: 2012
@@ -14408,7 +14417,7 @@ quotes:
   reported: false
   kind: quote
   hook: 海野：工作人员并没有100人，我还在想该怎么办
-  zh: 联合任务中“一个人也行、100个人也行”这个要素让我觉得很有魅力，但工作人员并没有100人，我还在想该怎么办（笑）。而且这个要素到底是做成竞争还是合作，在如何决定上很费功夫。如果做成“竞争”，由于通信的时间延迟等，很难清楚地知道谁是第一、谁是第二。最终决定做成“合作”之前花了不少时间。
+  zh: 庆典任务“1人也好、100人也罢”的创意很迷人，可我们团队根本凑不够100人，当时犯了愁（笑）。另外，决定做成竞争还是合作也颇费周折：若是“竞争”，通信延迟会导致分不清谁第一谁第二。最终敲定为“合作”，花了不少时间。
   ja: フェスミッションは、“1人でも100人でも”という要素に魅力に感じたんですが、スタッフが100人おらずどうしよう思いました（笑）。そしてこの要素を、競争なのか協力なのか、どのようにするかに苦労しました。“競争”にしてしまうと、通信のタイムラグなどで誰が1位で2位なのか、うまくわからないんです。最終的に“協力”にしようともっていくまでに時間が掛かりました。
   lang: ja
   year: 2012
@@ -14416,7 +14425,7 @@ quotes:
   publication: 电击Online
   title: 电击Online 现场直击：增田顺一与海野隆雄谈《宝可梦 黑2·白2》开发秘闻——魁奇思与N的初期绝密草图公开、百人庆典任务与PWT设计哲学
   score: 4
-  why: 联合任务以100人游玩为卖点，但开发团队不足百人；且竞争还是合作一度难以决定，因通信延迟难以判定名次，最终定为合作。
+  why: 庆典任务以100人游玩为卖点，但开发团队不足百人；且竞争还是合作一度难以决定，因通信延迟难以判定名次，最终定为合作。
   more: 同一访谈中，海野谈到“共鸣”主题与向工作人员征集“能用一句话说明白的内容”的企划。
   people:
   - 增田顺一
@@ -14432,7 +14441,7 @@ quotes:
   reported: false
   kind: quote
   hook: 海野：最初把企划书拿过去时，增田对我说“这是什么？”
-  zh: 最初把企划书拿给增田看时，他问我：“这是什么？”（笑）我之前在DS的《宝可梦 心金／魂银》和《宝可梦 黑／白》中担任美术总监，一直想让宝可梦有更丰富的表现方式。于是我想，如果把它设定成拍电影，说不定这些表现就能获准采用（笑）。我也希望让新玩家更容易理解属性克制关系。把这些想法结合起来，就诞生了既能拍电影、又能享受对战的“宝可梦好莱坞”。
+  zh: 最初把企划书拿给增田看时，他问我：“这是什么？”（笑）我在DS《宝可梦 心金·魂银》和《宝可梦 黑·白》时担任美术总监，一直想拓宽宝可梦的表现形式，便想着设定成拍电影或许就能过关（笑）。另外也想让新手更直观地理解属性相克，于是就诞生了“边拍电影边享受对战”的“宝可梦好莱坞”。
   ja: 最初企画書を持っていった時、増田に「なんだ、これ？」と言われました（笑）。僕は（DS『ポケットモンスター ハートゴールド・ソウルシルバー』『ポケットモンスターブラック・ホワイト』で）アートディレクターをやっていたので、ポケモンにもっと幅広い表現をさせたいと考えていたんです。それで、映画ということにしてしまえば許してもらえるんじゃないかと思って（笑）。あと、タイプの相性などをもう少し初心者にわかりやすく伝えたいという考えもあり、“映画を撮りながらバトルも楽しめる”という“ポケウッド”ができました。
   lang: ja
   year: 2012
@@ -14458,7 +14467,7 @@ quotes:
   reported: false
   kind: quote
   hook: 海野：那个结局我之前并不知道，是在调试时第一次知道的
-  zh: 我没想到《宝可梦 黑·白》会以那样的方式结束。说“那样的方式”可能有点抱歉（笑）。就是“咦，突然就开始放结局了！？”那种感觉。那个结局我之前并不知道，是在调试时第一次知道的，然后就直接跑到增田那里说“这是什么啊！？”（笑）。那也是一种结局方式，让玩过的人展开各种想象，我觉得挺好的，但我自己想在《2》里好好描绘合众地区的人们在那之后的故事。
+  zh: 我完全没料到《宝可梦 黑·白》会那样收尾——说“那样收尾”有点失礼（笑），当时真是“诶，怎么突然就进结局了！？”。此前没人告诉我，我是在调试时头一回看到，当即就跑去找增田问“这怎么回事！？”（笑）。那种留白让玩家自由遐想固然不错，但我心想，必须在《2》里把合众地区众人的后续好好交代清楚。
   ja: 僕は、『ポケットモンスターブラック・ホワイト』が、あんな終わり方をすると思っていなかったんです。あんな終わり方というと申し訳ないんですけど（笑）。「えっ、いきなりエンディング始まったぞ!?」と。あの終わり方は知らされていなくて、デバッグで初めて知って、そのまま増田のところに行って、「なんですか、これ!?」と話したんですよ（笑）。あれはあれで、1つの終わり方として、プレイした人たちにいろいろと想像を膨らませてもらうというのはいいと思ったんですが、自分の中ではイッシュ地方の人たちのその後を『2』ではきっちり描きたいと思っていました。
   lang: ja
   year: 2012
@@ -14481,8 +14490,8 @@ quotes:
   speaker: 海野隆雄
   reported: false
   kind: quote
-  hook: 海野：藤藤蛇、暖暖猪、水水獭从《黑·白》起重做动画
-  zh: 海野氏的回答 我们将手、脸等部位作为独立部件，通过活动关节来制作动画。这项工作相当辛苦呢（笑）。顺带一提，藤藤蛇、暖暖猪和水水獭这三只宝可梦，从《宝可梦 黑·白》起就重新制作了动画。
+  hook: 海野：藤藤蛇、暖暖猪、水水獭相比《黑·白》重做了动画
+  zh: 海野先生的回答　我们把手、脸等拆成独立部件，再驱动关节做出动画，其实相当费工夫（笑）。顺带一提，藤藤蛇、暖暖猪和水水獭这三只，相比《宝可梦 黑·白》都重新制作了全新动画。
   ja: 海野氏の回答 手や顔などを別パーツで作り、関節を動かしてアニメーションにしています。けっこうたいへんですよ（笑）。ちなみに、ツタージャ、ポカブ、ミジュマルの3匹は、『ポケットモンスターブラック・ホワイト』から新たにアニメーションを作り直しています。
   lang: ja
   year: 2012
@@ -14490,7 +14499,7 @@ quotes:
   publication: 週刊ファミ通 (Famitsu.com)
   title: '[访谈翻译] 周刊 Fami通 独家专访：增田顺一与海野隆雄《黑2·白2》发售纪念展会（N与盖奇斯的早期废案设定草图解密）'
   score: 4
-  why: 披露三只御三家宝可梦的动画在《宝可梦 黑·白》时被重新制作，并说明手、脸等部位是独立部件、靠活动关节做动画。
+  why: 披露合众最初三只伙伴相比《宝可梦 黑·白》重新制作了动画，并说明手、脸等部位拆成独立部件、驱动关节制作动画。
   more: 同段提到水水獭投掷扇贝贝的动作，以及海野隆雄负责的动画制作工作。
   people:
   - 增田顺一
@@ -14498,7 +14507,7 @@ quotes:
   works:
   - 宝可梦 黑2·白2
   - 宝可梦 黑·白
-  note: 海野隆雄是《宝可梦 黑2·白2》的艺术总监，他解释了宝可梦动作动画的骨骼系统，并透露御三家动画在第五世代全面重制。
+  note: 海野隆雄是《宝可梦 黑2·白2》的总监（曾任《黑·白》美术总监），他解释了宝可梦关节部件动画的制作方式，并透露合众最初三只伙伴在本作重新制作了动画。
   links:
   - type: person
     name: 海野隆雄
@@ -14747,7 +14756,7 @@ quotes:
   reported: false
   kind: question
   hook: 为什么《黑2·白2》把时间设定在两年后？
-  zh: 在《黑》《白》开发接近尾声时，GAME FREAK的员工都在玩这款游戏，把整个剧情和故事通了一遍，我从很多同事那里听说，原作的N和盖奇斯这些角色很有意思，很多同事都好奇这些角色在游戏结局之后怎么样了。由此我们真正产生了或许可以接着这个故事做下去的想法。我们觉得也许可以把这个故事再扩展一些，朝那个方向再推进一步，之后和宇野先生商量，最终决定把时间设定在两年后、同一个地区，我们把这看作一个机会——我们此前还没有做过宝可梦游戏的续作，一部直接续作——所以我们把这看作一个挑战自我、尝试新东西的机会。
+  zh: 《黑》《白》开发接近尾声时，GAME FREAK 的同事都在试玩、通篇体验剧情。我从不少同事那里听到，原作里的N和魁奇思等角色非常有意思，大家都好奇他们在结局之后怎么样了。由此萌生了续写这段故事的念头，想顺着这个方向再拓展一步。后来与海野先生商量，最终决定将舞台定在两年后的同一地区。我们之前从未为《宝可梦》做过正统续作，也正好借此机会挑战自我、尝试新鲜事物。
   ja: Near the end of Black version and White version’s development, the Game Freak staff was all playing the game and playing through the entire scenario and the story and I heard from a lot of my staff that the characters like N and Ghetsis from the original games, they’re very interesting and a lot of the staff were curious what became of these characters after the end of the game. So from that we re
   lang: en
   year: 2012
@@ -14755,13 +14764,13 @@ quotes:
   publication: Game Informer
   title: Game Informer 2012：增田顺一谈《宝可梦 黑2·白2》首款编号续作
   score: 5
-  why: 增田说明续作起点是员工通关后对N和盖奇斯后续的好奇，最终决定做宝可梦首款直接续作。
-  more: 宇野先生；《宝可梦 灰》；《黑／白》
+  why: 增田说明续作起点是员工通关后对N和魁奇思后续的好奇，最终决定做宝可梦首款直接续作。
+  more: 海野先生；《宝可梦 灰》；《黑·白》
   people:
   - 增田顺一
   works:
   - 宝可梦 黑2·白2
-  note: 宇野先生指宇野和之，Game Freak的开发者，长期参与宝可梦系列的制作。
+  note: 海野先生指海野隆雄（Takao Unno），GAME FREAK 开发者，《宝可梦 黑2·白2》总监。
   links: []
 - id: 2012-09-17-interview-gi-2012-b2w2-sequel#15
   post: 2012-09-17-interview-gi-2012-b2w2-sequel
@@ -14770,7 +14779,7 @@ quotes:
   reported: false
   kind: question
   hook: 《红》《蓝》曾试过取消生命值？
-  zh: 我们在制作最初的《红》和《蓝》时，真的尝试了很多东西，很多不同的战斗系统和战斗系统的不同方面。我们甚至试过取消生命值这个概念。但最终定下来的还是进入成品的那套战斗系统，并在后来的游戏中不断演变。宝可梦的一个基本理念就是让任何人都能玩。任何人都能拿起游戏来玩并享受它。如果加入大量动作化的玩法，或者某种需要限时按键的玩法，对一些人来说可能就有点太难了，尤其是对那些不习惯玩游戏的人。能够进入战斗、仔细思考要用什么招式、在战斗中真正运用最好的战术，这种想法是我们在宝可梦游戏里非常看重的。
+  zh: 制作初代《红·蓝》时，我们尝试过五花八门的战斗系统和机制，甚至试过取消 HP（生命值）的概念，但最终留下的还是成品里那套不断演进至今的系统。《宝可梦》的一大核心理念是人人皆可上手——无论谁拿起游戏都能玩得开心。倘若加入太多动作要素或要求抓时机按键，对部分玩家尤其是平时少玩游戏的人来说门槛会太高。在战斗中从容思考出招、打磨最佳战术，这正是我们在《宝可梦》里格外珍视的体验。
   ja: 'When we were making the original games, Red and Blue, we really tried a lot of things, a lot of different battle systems and a lot of different aspects for the battle systems. We even tried things like getting rid of the concept of hit points. But we ended up with the battle system that went into the final game and has evolved over time in the current games. One of the base concepts of Pokémon is '
   lang: en
   year: 2012
@@ -14792,7 +14801,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：黑2白2的讨论始于前作发售前三四个月
-  zh: 就《宝可梦 黑版2／白版2》而言，其实是在初代两作开发接近尾声时，我们才开始讨论接下来想做什么。那大概是在《宝可梦 黑版／白版》于日本正式发售前的三四个月。
+  zh: 说到《宝可梦 黑2·白2》，我们是在前两作开发接近尾声时才开始商量下一步打算的，大概就在《宝可梦 黑·白》于日本正式发售前三四个月。
   ja: In terms of Pokémon Black Version 2 and Pokémon White Version 2, it was actually near the end of the development of the first games when we started talking about what we wanted to do next. It was maybe only three or four months before the actual release of Pokémon Black Version and Pokémon White Version in Japan.
   lang: en
   year: 2012
@@ -14800,8 +14809,8 @@ quotes:
   publication: Pokémon.com
   title: Pokémon.com 官方专访增田顺一与海野隆雄：《宝可梦 黑2／白2》双续篇革新、好莱坞之星与合众两年变迁
   score: 5
-  why: 直接续作的构想并非发售后才启动，而是在《黑／白》日本发售前就已开始讨论，说明续作规划与初代开发几乎重叠。
-  more: 增田在i12提到，当时公司内部员工已能玩到完整剧情，并反馈关心N和盖奇斯在结局之后发生了什么。
+  why: 直接续作的构想并非发售后才启动，而是在《黑·白》日本发售前就已开始讨论，说明续作规划与初代开发几乎重叠。
+  more: 增田在i12提到，当时公司内部员工已能玩到完整剧情，并反馈关心N和魁奇思在结局之后发生了什么。
   people:
   - 增田顺一
   - 海野隆雄
@@ -14815,7 +14824,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：钥匙系统在构思故事之前就已想好
-  zh: 在新作中，我们甚至在构思故事之前就想出了钥匙系统。当时我们没有足够时间把它加入《宝可梦 黑／白》。钥匙系统的一个方面是，当某人完成自己的游戏后，会得到一把钥匙，可以交给别人，用来调整对方游戏的难度。这个想法是，如果玩家有兄弟姐妹或朋友，就能帮助他们。由于这个概念确实需要两款游戏，那时我们就做出了决定。
+  zh: 而在新作里，早在构思剧情之前，我们就想出了“钥匙系统”（当年没来得及放进《宝可梦 黑·白》）。它的一项机制是：通关后会得到一把钥匙，可以传给别人用来调整对方的游戏难度，初衷是让玩家可以帮到身边的兄弟姐妹或朋友。这个点子非得双版本才能实现，我们正是那时敲定做两款的。
   ja: 'In the new games, before we even had an idea for the story, we came up with the Key System. We didn’t have enough time to get it into Pokémon Black Version and Pokémon White Version. One aspect of the Key System is that when someone completes his or her game, they’ll get a key that they can give to someone else which can adjust the difficulty of his or her game. The idea is that if one player has '
   lang: en
   year: 2012
@@ -14840,7 +14849,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：红蓝开发花了六年，当时还是黑白画面
-  zh: 嗯。说到最难忘的，我得说是《宝可梦 红》和《宝可梦 蓝》。开发那些游戏花了六年时间，当时还是黑白画面，必须用连接线连接Game Boy硬件。从零开始创造一切的过程非常难忘。
+  zh: 嗯，要说最难忘的，还得是《宝可梦 红·蓝》。那两作整整开发了六年，当年还是黑白画面，得拿通信连接线把两台 Game Boy 连起来。那段从零开始白手起家的岁月令人刻骨铭心。
   ja: Hmm. In terms of the most memorable, I’d have to say Pokémon Red and Blue. Developing those games took six years, and back then it was in black-and-white graphics and you had to use link cables to connect the Game Boy hardware. Just that process of creating everything from scratch was very memorable.
   lang: en
   year: 2012
@@ -14849,7 +14858,7 @@ quotes:
   title: Pokémon.com 官方专访增田顺一与海野隆雄：《宝可梦 黑2／白2》双续篇革新、好莱坞之星与合众两年变迁
   score: 4
   why: 增田回顾最难忘的一代时给出具体开发时长与硬件条件，并强调从零开始创造一切的过程。
-  more: 增田在i51补充，当时重点在交换，宝可梦图鉴 App 和给宝可梦设计招式都是为了增加交换价值。
+  more: 增田在i51补充，当时重点在交换，宝可梦图鉴和给宝可梦设计招式都是为了增加交换价值。
   people:
   - 增田顺一
   - 海野隆雄
@@ -14863,7 +14872,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：那款宣传语说可以玩1000次的游戏，我真的玩了超过1000次
-  zh: 当年那款游戏的宣传语叫“可以玩1000次的游戏”，而我自己是真的扎扎实实地玩了超过1000次。后来我开始投身制作《宝可梦》，心里就一直琢磨着：“总有一天，好想做一款把《不可思议迷宫》系列与《宝可梦》结合在一起的游戏啊。”在这样的心愿推动下最终诞生的，就是《宝可梦不可思议迷宫》。
+  zh: 当时它的宣传语是“能玩1000次的游戏”，我自己还真玩了有1000次。后来开始做《宝可梦》，我就常想“总有一天要做款把《不可思议迷宫》与《宝可梦》结合起来的游戏”，由此诞生的便是《宝可梦不可思议迷宫》。
   ja: 当時、「１０００回遊べるゲーム」というキャッチコピーでしたけど、僕も本当に１０００回は遊んだんです。それで『ポケモン』をつくるようになって、「いつか『不思議のダンジョン』シリーズと『ポケモン』が結びつくゲームをつくりたいなぁ」と考えていたところに誕生したのが、『ポケモン不思議のダンジョン』です。
   lang: ja
   year: 2012
@@ -14895,7 +14904,7 @@ quotes:
   reported: false
   kind: quote
   hook: 富江慎一郎：第一版剧本并不是醒来变成宝可梦，而是另一套故事
-  zh: 归根结底，我认为核心就在于“如何将宝可梦的魅力发挥到极致”。其实，最初我起草的第一版剧本并不是“醒来变成了宝可梦”，而是完全不同的另一套故事。不过，当我把剧本拿给石原先生看的时候，顺便提了一句：“其实……我这里还有另外一个备选方案……”
+  zh: 归根结底，我觉得关键在于“如何展现宝可梦的魅力”。其实第一版剧本写的并非“变成了宝可梦”，而是另一个故事；但拿给石原先生看时，我顺带递上了另一份备选案：“其实还有这么个点子……”
   ja: 最終的には、「ポケモンの魅力をどう出すか？」というところだと思っていました。じつは、最初のシナリオは「ポケモンになっちゃった」ではなくて、別の話を書いていたんです。でも、石原さんにシナリオを見せたとき、「じつはこういう案もあるんですけど」ってもうひとつ出したものが・・・。
   lang: ja
   year: 2012
@@ -14922,7 +14931,7 @@ quotes:
   reported: false
   kind: quote
   hook: 富江慎一郎：序盘可能突然捡到最强武器
-  zh: 比如普通RPG中，强力武器不到终盘是拿不到的。但《不可思议的迷宫》每次进入地图和道具都会变化，由于“随机数”的捉弄，有时序盘就能突然捡到最强武器。从那一瞬间起，与平常不同的故事就开始了。
+  zh: 譬如普通 RPG 里，强力武器不到后期绝拿不到；而《不可思议迷宫》每次进入地图与道具都会重置，全凭“随机数”的捉弄，有时在前期就可能突然捡到最强武器。从那一刻起，一段与众不同的故事便拉开了帷幕。
   ja: たとえば普通のＲＰＧでは、強い武器は終盤にならないと手に入りません。でも『不思議のダンジョン』は入るたびにマップやどうぐが変わるので、“乱数”のいたずらで、序盤でいきなり最強の武器が拾えてしまう場合もあります。その瞬間から、いつもと違うストーリーがはじまるんです。
   lang: ja
   year: 2012
@@ -14930,7 +14939,7 @@ quotes:
   publication: 社长问
   title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第2章：系统本身成为戏剧（Rogue机制与王道物语的共生、AR圆环与现实连接）'
   score: 5
-  why: 说明《不可思议的迷宫》的随机数机制如何让剧情从系统里自然生长，与普通RPG的固定流程形成对比。
+  why: 说明《不可思议迷宫》的随机数机制如何让剧情从系统里自然生长，与普通RPG的固定流程形成对比。
   more: 同篇第6句「系统本身成为剧情」是这一说法的概括。
   people:
   - 富江慎一郎
@@ -14948,8 +14957,8 @@ quotes:
   speaker: 石原恒和
   reported: false
   kind: quote
-  hook: 石原恒和：第一作是在GBA机制基础上做DS版《青》
-  zh: 稍微补充一下，第一作正处于从Advance到DS的硬件过渡期，所以是在Game Boy Advance的机制基础上制作了DS版《青》。因此第二作充分活用了DS本来的潜力。
+  hook: 石原恒和：第一作是在GBA架构基础上做DS版《蓝色救助队》
+  zh: 稍作补充：第1作正值从 GBA 向 DS 过渡的时期，DS 版《蓝色救助队》其实是沿用 GBA 架构做的；因此第2作我们充分挖掘了 DS 本身的机能潜力。
   ja: 少し補足すると、１作目はアドバンスからDSへ、ハードの移行期だったという事情もあって、ゲームボーイアドバンスの仕組みをもとに、DS版の『青』をつくっていたんです。だから２作目はDS本来のポテンシャルを十分に活かしたものをつくりました。
   lang: ja
   year: 2012
@@ -14968,7 +14977,7 @@ quotes:
   - 宝可梦不可思议迷宫 极大之门与∞迷宫
   - 宝可梦不可思议迷宫
   - 风来的西林
-  note: 指《宝可梦不可思议迷宫 青之救助队》。
+  note: 指《宝可梦不可思议迷宫 蓝色救助队》。
   links:
   - type: person
     name: 长畑成一郎
@@ -14980,7 +14989,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：路边井盖很有迷宫入口的感觉
-  zh: 是的。就像《宝可梦AR搜寻者》（※13）和《宝可梦立体图鉴BW》（※14）那样，这次也想做出通过AR读取某些东西、让迷宫性质发生改变的机制。比如，路边常见的井盖，就很有迷宫入口的感觉。于是我就想，能不能做出“那个井盖里的敌人很强哦！”这样的玩法。
+  zh: 是的。就像《宝可梦雷达》（※13）和《宝可梦立体图鉴BW》（※14）一样，这次也想做出用 AR 扫描物体就能改变迷宫特性的玩法。比如路边随处可见的井盖，简直天生像迷宫入口嘛！我当时就想，能不能做成“那个井盖里的敌人好强啊！”这种玩法。
   ja: はい。『ポケモンARサーチャー』（※13）や『ポケモン立体図鑑BW』（※14）のように、今回もＡＲで何かを読み込むことで、ダンジョンの性質が変わる仕組みをつくりたかったんです。たとえば、そこら辺にあるマンホールは、まさにダンジョンの入り口っぽいですよね。それで「あそこのマンホールの敵が強かったよ！」みたいな遊びができないだろうか、と思っていました。
   lang: ja
   year: 2012
@@ -14999,7 +15008,7 @@ quotes:
   - 宝可梦不可思议迷宫 极大之门与∞迷宫
   - 宝可梦不可思议迷宫
   - 风来的西林
-  note: 长畑：指长畑圭一，本作制作人之一。
+  note: ※13：《宝可梦雷达》（日版名《ポケモンARサーチャー》）＝2012年6月发售的任天堂 3DS 下载软件；※14：《宝可梦立体图鉴BW》＝2011年6月发售的任天堂 3DS 免费下载软件。
   links: []
 - id: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-3-definitive-edition#3
   post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-3-definitive-edition
@@ -15008,7 +15017,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：单版本已经足够了
-  zh: 用一句话来说，就是觉得“单版本已经足够了”。这次包含了享受故事的游玩、寻找圆形物体进行冒险的游玩、大家协作的游玩、擦肩通信（※15）的游玩，总之加入了各种各样的要素。因此作为“决定版”，我认为整合成一个版本会“更容易理解”。
+  zh: 一句话概括，就是觉得“一个版本已经够丰富了”。这次集结了剧情体验、寻找圆形物体探险、多人协作以及擦肩通信（※15）等各式玩法，因此作为“决定版”整合为单一版本更加清晰明了。
   ja: ひとことで言えば、「１パッケージで十分」と感じたからです。今回は物語を楽しむ遊びと、丸いものを見つけて冒険する遊びと、みんなで協力する遊びと、すれちがい通信（※15）の遊びと、とにかくいろんな要素が入っています。だから“決定版”として、ひとつにするのが「わかりやすい」と思ったんです。
   lang: ja
   year: 2012
@@ -15039,7 +15048,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：希望成为能玩1000次的迷宫
-  zh: 对我来说，《不可思议的迷宫》是希望成为“能玩1000次的迷宫”。所以当我想对“还想玩更多！”的人提出“虽然超高难度，但要不要试试看？”并“提供一些额外内容”时，发现它与追加内容的机制很契合。
+  zh: 在我心中，《不可思议迷宫》就该是“能玩1000次的迷宫”。所以面对意犹未尽的玩家，想递上一份“难度超高，要来挑战吗？”的附加内容时，我们发现追加内容机制恰好非常契合。
   ja: 僕にとって、『不思議のダンジョン』というのは“１０００回遊べるダンジョン”であってほしいんです。だから「もっと遊びたい！」という人に対して、「超高難度ですが、トライしてみますか？」と「おまけを提示したい」と考えたときに、追加コンテンツの仕組みとの相性がよかったんです。
   lang: ja
   year: 2012
@@ -15047,7 +15056,7 @@ quotes:
   publication: 社长问
   title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第3章：“决定版”（单一包装的魄力、Chunsoft自DQ时代传承的亲切感与难度哲学）'
   score: 5
-  why: 石原恒和提出《不可思议的迷宫》的目标是“能玩1000次”，并说明这促成了系列首次追加内容的挑战。
+  why: 石原恒和提出《不可思议迷宫》的目标是“能玩1000次”，并说明这促成了系列首次追加内容的挑战。
   more: 岩田聪在i18提到这是系列首次挑战追加内容，i20补充追加内容能提供普通包装版无法容纳的内容。
   people:
   - 富江慎一郎
@@ -15070,7 +15079,7 @@ quotes:
   reported: false
   kind: quote
   hook: 岩田：Chunsoft的特色是系统上彻底的亲切
-  zh: 不，我认为Chunsoft的特色是“系统上彻底的亲切”。这是从制作《勇者斗恶龙》的时候开始（※16），我一直感受到的。不过，系统和UI（※17）虽然很细致……但游戏本身，对玩家也会有推开不管的地方呢（笑）。
+  zh: 不过我觉得 Chunsoft 的拿手好戏在于“系统层面彻底的体贴”，从你们制作《勇者斗恶龙》时代（※16）起我就深有体会。只是系统和 UI（※17）虽然打磨得细致周到……游戏本身却照样会把玩家狠心推下悬崖（笑）。
   ja: いや、チュンソフトさんの持ち味は“システム的な徹底した親切さ”だと、わたしは思っているんです。これは『ドラゴンクエスト』をつくられていたときから（※16）、ずっと感じていて。ただ、システムやＵＩ（※17）はていねいなんだけど・・・ゲームそのものは、プレイヤーに対して、突き放すようなこともされますよね（笑）。
   lang: ja
   year: 2012
@@ -15090,7 +15099,7 @@ quotes:
   - 宝可梦不可思议迷宫
   - 勇者斗恶龙
   - 勇者斗恶龙V 天空的新娘
-  note: Chunsoft是开发《不可思议的迷宫》系列等游戏的日本公司。
+  note: Chunsoft 是开发《不可思议迷宫》系列等游戏的日本公司（2012年合并更名为 Spike Chunsoft）。
   links:
   - type: person
     name: 长畑成一郎
@@ -15102,7 +15111,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：为什么把土龙弟弟推到序盘主角级位置
-  zh: 导入部分和以往一样，所以对于曾经体验过的人来说，可能会想“又要变成宝可梦拯救世界吗？”（笑）。但是3DS的表现力、动画的说服力、剧本的戏剧性，我想能让人体会到比以往更深刻的东西。还有，能够发现富江先生设计角色的宝可梦意外的一面，所以希望大家一定要解读故事。比如有一只叫土龙弟弟的宝可梦，为什么把乍看之下这么不起眼的宝可梦推到了序盘的主角级位置……之类的呢（笑）。
+  zh: 开篇套路与以往相近，老玩家或许会笑称“又是变成宝可梦拯救世界吗？”（笑）。但 3DS 的表现力、动画的说服力以及剧本的戏剧张力都更胜从前。另外大家还能发掘富江先生笔下宝可梦意想不到的一面，比如有只叫土龙弟弟的宝可梦，怎么就把乍看这么不起眼的宝可梦捧成了前期主角级的人物……希望大家细细品读剧情（笑）。
   ja: 導入部分はいままでと同じなので、これまで経験したことがある方にとっては「また、ポケモンになって世界を救うの？」って思うかもしれません（笑）。でも3DSの表現力や、アニメーションの説得力や、シナリオのドラマチックさは、これまで以上に深いものを味わえると思います。 それから、冨江さんがキャラクター設計したポケモンの意外な一面が発見できるので、ストーリーはぜひ、読み解いてほしいです。たとえばにノコッチっていうポケモンがいるんですけど、どうして一見、こんなに地味なポケモンを序盤の主役級に押し上げたのか・・・とかね（笑）。
   lang: ja
   year: 2012
@@ -15113,7 +15122,6 @@ quotes:
   why: 石原恒和以土龙弟弟为例，说明本作会展现富江慎一郎设计角色的意外一面，是访谈中唯一的具体角色选角内幕。
   more: 同章中富江慎一郎提到剧本上宝可梦活跃的样子与过去系列毫不逊色。
   people:
-  - 众人
   - 富江慎一郎
   - 石原恒和
   - 长畑成一郎
@@ -15134,7 +15142,7 @@ quotes:
   reported: false
   kind: quote
   hook: 岩田聪：把硬派游戏的好处追究下去会变得尖锐
-  zh: 好的，谢谢。我认为《不可思议的迷宫》系列是现代“硬派游戏”的代表例子。而《宝可梦不可思议的迷宫》就是一款持续挑战，让任何人都能明白其有趣之处的软件。把硬派游戏的好处追究下去，无论如何都会变得尖锐，受众面容易变窄。但是每次《宝可梦不可思议的迷宫》出新作都有新玩家入手，我认为这对电子游戏的未来来说“是非常有意义的事情”。而且对宝可梦粉丝来说也很期待，富江先生风格的宝可梦形象会让人感到新鲜，并且组合了大量只有3DS才能做到的新要素。各位，今天谢谢了。
+  zh: 好的，非常感谢。我觉得《不可思议迷宫》系列堪称当代“硬派游戏”的代表，而《宝可梦不可思议迷宫》一直在尝试把这份乐趣传达给每一个人。硬派游戏钻研到极致，往往容易走向尖锐、受众变窄；可每逢本作推出新作，总能吸引一批新玩家上手，这对电子游戏的未来大有裨益。此外，充满富江式韵味的宝可梦群像与众多 3DS 专属新要素，对宝可梦粉丝而言同样值得期待。今天谢谢各位。
   ja: はい、ありがとうございます。わたしは『不思議のダンジョン』シリーズは、現代の“硬派ゲーム”の代表例と感じています。そして、その面白さを誰にでもわかるように挑戦しつづけているソフトが『ポケモン不思議のダンジョン』です。 硬派ゲームのよさを突き詰めていくと、どうしても先鋭的に、間口が狭くなりがちです。でも『ポケモン不思議のダンジョン』の新作が出るたびに新しいお客さんが手にされているというのは、ビデオゲームの未来のためにも「とても意味があることだ」と思っています。加えてポケモンファンにとっても楽しみで、冨江さん節のポケモン像が新鮮に思えるでしょうし、3DSだからできる新しい要素がたくさん組み合わさっています。 みなさん、今日はありがとうございました。
   lang: ja
   year: 2012
@@ -15142,10 +15150,9 @@ quotes:
   publication: 社长问
   title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第4章：“随机数”的魔法（背叛与期待的一纸之隔、硬派游戏哲学与土龙弟弟的执念）'
   score: 4
-  why: 岩田聪将《不可思议的迷宫》系列定位为现代硬派游戏的代表，并指出硬派游戏受众容易变窄，而《宝可梦不可思议的迷宫》每次出新作都有新玩家入手。
-  more: 同章中岩田聪还提到《Rogue》式游戏是“被乱数玩弄的游戏”。
+  why: 岩田聪将《不可思议迷宫》系列定位为现代硬派游戏的代表，并指出硬派游戏受众容易变窄，而《宝可梦不可思议迷宫》每次出新作都有新玩家入手。
+  more: 同章中岩田聪还提到《Rogue》式游戏是“被随机数玩弄的游戏”。
   people:
-  - 众人
   - 富江慎一郎
   - 石原恒和
   - 长畑成一郎
@@ -15166,7 +15173,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：我们不把宝可梦世界当作地球
-  zh: 我们其实并不把宝可梦的世界当作地球来看待。如果那样做，我们能做的事情就会受到限制。如果把它想成地球，我们就会受限于地球上物理对象如何运作、各种元素如何运作。我们把它想成一个和地球非常相似的地方，但它是一颗属于自己的不同星球，上面的人可能和地球上的人相似，但他们的价值观不同，所以他们在意的东西也不同。
+  zh: 其实我们并不把宝可梦世界当成地球，那样一来创作空间就会受限于地球的物理法则与既定常识。我们把它视作一颗与地球十分相似、却又独立存在的星球；那里的人们或许和地球人相仿，但价值观不同，在意的事物也不一样。
   ja: We actually don’t think of the world of Pokémon as Earth. If we were to do that, we would kind of be limited by what we could do. By thinking about how physical objects work on Earth and how various elements work on Earth, we would kind of be limited to that if we though of it as Earth. We think of it as a place that is really similar to Earth, but is a different planet of its own with people in i
   lang: en
   year: 2012
@@ -15189,7 +15196,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：宝可梦世界没有全球变暖和水资源短缺
-  zh: 宝可梦世界就是这样一个地方：我们在地球上面临的问题在那里根本不会发生。不会有全球变暖、水资源短缺之类的事情。那是一个人们真心想要彼此合作的世界。他们的价值体系让他们更愿意携手合作、消除这些问题，而不是争斗。
+  zh: 在宝可梦世界，地球上面临的种种问题根本不会发生——没有全球变暖，也没有水资源短缺。那是一个人们真心渴望携手互助的世界；他们的价值观促使大家通力合作、消弭难题，而非彼此争斗。
   ja: It’s the type of place, the Pokémon world, where problems we face on Earth just wouldn’t happen. There wouldn’t be global warming, water shortages, or anything like that. It’s a world where the people in it really want to work together with each other. Their value system is such where they would prefer to work together and eliminate these problems rather than feud.
   lang: en
   year: 2012
@@ -15212,7 +15219,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：很久以前可能发生过战争
-  zh: 很久以前，可能发生过战争。其实，如果你看那部有路卡利欧出场的电影，里面或许有一些关于宝可梦世界过去的暗示。
+  zh: 很久以前或许发生过战争。其实如果你看过那部有路卡利欧登场的剧场版，里面也许就藏着关于宝可梦世界往昔的线索。
   ja: Long ago, there may have been wars. Actually, if you look at one of the movies featuring the character Lucario, there are maybe some hints about the past of the Pokémon world.
   lang: en
   year: 2012

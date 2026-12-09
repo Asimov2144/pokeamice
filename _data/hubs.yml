@@ -1025,8 +1025,8 @@ media:
         outlet_name: 任天堂 NOM
         kind: interview
         people:
-        - 小澤宗明
-        - 松村憲男
+        - 小泽宗明
+        - 松村宪男
         - 石原恒和
         blurb: 《宝可梦频道》开发团队谈在GameCube上做一款与皮卡丘交流的新形态游戏。
       - title: 宝可梦圆形竞技场的开发
@@ -1648,7 +1648,7 @@ media:
         outlet_name: ほぼ日刊イトイ新聞
         kind: interview
         people:
-        - 小澤宗明
+        - 小泽宗明
         cover: /assets/img/interviews/1999-02-10-interview-hobonichi-1999-ambrella-ozawa/001.jpg
         cover_size:
         - 160
@@ -6026,7 +6026,7 @@ games:
       - name: 石原恒和
         slug: ishihara-tsunekazu
         n: 3
-      - name: 小笠原裕
+      - name: 小笠原博之
         slug: ogasawara-yutaka
         n: 2
       year: 1999
@@ -6174,10 +6174,10 @@ games:
       - name: 石原恒和
         slug: ishihara-tsunekazu
         n: 2
-      - name: 小澤宗明
+      - name: 小泽宗明
         slug: ozawa-muneaki
         n: 1
-      - name: 松村憲男
+      - name: 松村宪男
         slug: matsumura-norio
         n: 1
       year: 2003
@@ -6293,14 +6293,14 @@ games:
         url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife/
         pub: 任天堂官网「社長が訊く」
       people:
-      - name: 小泽达雄
-        slug: ozawa-tatsuo
+      - name: 小泽宗明
+        slug: ozawa-muneaki
         n: 4
       - name: 岩田聪
         slug: iwata-satoru
         n: 4
-      - name: 松村直树
-        slug: matsumura-naoki
+      - name: 松村宪男
+        slug: matsumura-norio
         n: 4
       year: 2009
       span:
@@ -6343,7 +6343,7 @@ games:
       - name: 石原恒和
         slug: ishihara-tsunekazu
         n: 5
-      - name: 小笠原裕
+      - name: 小笠原博之
         slug: ogasawara-yutaka
         n: 4
       year: 2011
@@ -6388,8 +6388,8 @@ games:
       - name: 石原恒和
         slug: ishihara-tsunekazu
         n: 5
-      - name: 小泽达雄
-        slug: ozawa-tatsuo
+      - name: 小泽宗明
+        slug: ozawa-muneaki
         n: 4
       year: 2011
       span:
