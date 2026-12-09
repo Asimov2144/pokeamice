@@ -33,7 +33,7 @@ source:
   source_type: media_interview
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 entities:
   people:
@@ -45,7 +45,7 @@ entities:
   organizations:
   - GAME FREAK
   - Eurogamer
-summary: 2016年10月 Eurogamer 专访增田顺一（配套视频《What is the Masuda Method?》于 2016-10-19 发布于 Eurogamer YouTube：https://www.youtube.com/watch?v=8Ybga4ouPyQ），回顾他如何在《宝可梦 钻石·珍珠》中为鼓励全球跨地区交换而秘密加入提高异色孵化概率的代码，以及多年后在西方媒体巡回中得知玩家将其命名为“Masuda Method（增田方法／国际孵化）”时的惊讶回忆。
+summary: 2016年10月 Eurogamer 专访增田顺一（配套视频《What is the Masuda Method?》于 2016-10-19 发布于 Eurogamer YouTube：https://www.youtube.com/watch?v=8Ybga4ouPyQ），回顾他如何在《宝可梦 钻石·珍珠》中为鼓励全球跨地区交换而秘密加入提高异色孵化概率的代码，以及多年后在西方媒体巡回中得知玩家将其命名为“Masuda Method”（增田方法，中文圈通称“国际孵化”）时的惊讶回忆。
 parallel_items:
 - role: narration
   original: 10 years ago, while working on Pokémon Diamond and Pearl, Junichi Masuda had an idea.
@@ -67,13 +67,13 @@ parallel_items:
   translation: 一时间，世界各地的玩家都能互相交换并分享各自的宝可梦。对休闲玩家而言这是个贴心有趣的新功能，而对核心玩家来说更是一份天大的馈赠——因为在许多玩家满足于填满宝可梦图鉴的同时，还有一部分人走得更远。
 - role: narration
   original: Without getting too technical (or asking about the logistics of Pokémon making babies), Pokémon breeding had fascinated players since its introduction. One feature in particular - the ability to get ultra-rare Shiny Pokémon offspring - intrigued hardcore players.
-  translation: 暂且不深究太技术的细节（也不去多问宝可梦培育屋里生蛋的运作原理），自打“生蛋培育”系统加入系列以来，它就深深吸引着玩家们。其中有一项要素尤其令核心玩家着迷：孵出极为稀有的“异色宝可梦（Shiny Pokémon）”后代。
+  translation: 暂且不深究太技术的细节（也不去多问宝可梦生蛋的幕后原理），自打“生蛋培育”系统加入系列以来，它就深深吸引着玩家们。其中有一项要素尤其令核心玩家着迷：孵出极为稀有的异色宝可梦（Shiny Pokémon）后代。
 - role: narration
   original: However, getting a Shiny Pokémon - named for their alternate colouring - was incredibly rare. When breeding two Pokémon the chance of getting a Shiny offspring was just one in 8192.
   translation: 然而，获得一只异色宝可梦——即以不同于常态的配色著称的稀有个体——向来极其罕见。使用两只常规宝可梦培育生蛋时，孵出异色后代的概率仅有 1/8192。
 - role: narration
   original: But Diamond and Pearl players noticed something odd about Pokémon traded from other countries. Try and breed one of these with a Pokémon from your game and the Shiny ratio improved considerably - to five in 8192, or about one in 1638.
-  translation: 但《钻石·珍珠》的玩家们注意到一个奇怪的现象：如果用来自其他国家版本游戏通过交换获得的宝可梦来培育，把它和自己游戏里的宝可梦搭配生蛋，孵出异色宝可梦的概率会显著提升——达到 5/8192，也就是约 1/1638。
+  translation: 但《钻石·珍珠》的玩家们注意到一个奇怪的现象：那些从其他国家交换来的宝可梦有些特别。如果拿其中一只和自己游戏里的宝可梦搭配生蛋，孵出异色宝可梦的概率会显著提升——达到 5/8192，也就是约 1/1638。
 - role: narration
   original: Masuda had coded in the ratio change as a way to encourage trading with players from other countries - even though many fans would not notice any difference.
   translation: 原来，增田特意在程序里加入了这层概率提升机制，正是为了鼓励玩家与不同国家的人交换宝可梦——尽管起初许多粉丝根本不会察觉其中的差异。
@@ -90,30 +90,30 @@ parallel_items:
   translation: 通常认为，资深宝可梦站点兼论坛 Smogon.com 是最早察觉这一隐藏机制的社群；而直到《钻石·珍珠》在日本发售一年之后、在欧洲发售半年之后，增田才终于在自己的英文博客中亲口提及了这项机制。
 - role: narration
   original: Still, it wasn't until years after that the mechanic had become widely known enough that he began to be asked about it in interviews.
-  translation: 即便如此，又过了好几年，这套机制的知名度才广为人知到媒体开始在采访中直接向他提问的程度。
+  translation: 即便如此，又过了好几年，这套机制才逐渐广为人知，以至于开始有人在采访中向他问起此事。
 - role: narration
   original: 'By this point, the trick - which still lacked an official name - had been given a fan-made moniker: the Masuda method.'
-  translation: 到了那时，这个当时还没有官方名称的秘诀，已经拥有了一个由粉丝自发取好的外号：“增田方法（Masuda Method / 国际孵化）”。
+  translation: 到了那时，这个当时还没有官方名称的秘诀，已经拥有了一个由粉丝自发取好的外号：“增田方法”（Masuda Method，中文圈通称“国际孵化”）。
 - role: quote
   speaker: 增田顺一
   original: '"I didn''t expect it to be given the name, that was a complete shock," Masuda recalled, as he remembered the time he first heard it. Masuda had been visiting the West on a press tour when a journalist brought it up.'
-  translation: “我压根没想到它会用我的名字命名，当时真是吓了一跳，”增田回忆起第一次听到这个叫法时的情景。那时他正在西方媒体巡回宣传，一位记者提到了这个词。
+  translation: “我压根没想到它会用我的名字命名，当时真是吓了一跳，”增田回忆起第一次听到这个叫法时的情景。那时他正在西方进行媒体巡回宣传，一位记者提到了这个词。
 - role: quote
   speaker: 增田顺一
   original: '"I remember someone asking about it and having to ask, ''er, what is the Masuda Method?!'' I was pretty shocked to find out."'
   translation: “我记得当时有人问起这件事，我还得反问一句‘呃，什么是增田方法？！’知道之后真的感到特别惊讶。”
-- role: answer
+- role: quote
   speaker: 增田顺一
   original: The name is uniquely Western, too. "the Masuda method isn't really talked about in Japan", Masuda laughed.
-  translation: 这个叫法同样有着鲜明的欧美色彩。“在日本国内其实不太会有人这么叫（Masuda Method），”增田笑着说。
+  translation: 这个叫法同样仅流行于西方。“日本这边其实不太会说起‘增田方法’，”增田笑着说。
 - role: narration
   original: Since then, the Masuda method has become a mainstay of the series, and has featured in every major Pokémon release since. The ratio of getting a Shiny Pokémon has even improved slightly (although remains low enough that Shiny creatures remain rare).
   translation: 自那以后，“增田方法”成了系列延续至今的保留机制，并在随后的每一部《宝可梦》正统作品中均有登场。后来孵出异色宝可梦的概率甚至还略微调高了一些（不过整体依旧维持在足够低的水平，以保证异色宝可梦的稀有度）。
-- role: answer
+- role: quote
   speaker: 增田顺一
   original: As for the future, then, and the upcoming Pokémon Sun and Moon? "You can probably imagine it'll be in there," Masuda concluded.
   translation: 至于未来、以及即将发售的《宝可梦 太阳·月亮》呢？“我想大家应该可以猜到，里面多半还是会有的，”增田最后总结道。
 display_title: 增田顺一谈“增田方法”：没想到粉丝会以我的名字命名国际孵化
-dek: Eurogamer 专访增田顺一，回顾他在《钻石·珍珠》中暗中提高跨语言生蛋异色概率的初衷，以及首次听闻“Masuda Method”时的惊讶。
+dek: Eurogamer 专访增田顺一，回顾他在《钻石·珍珠》中暗中提高跨地区生蛋异色概率的初衷，以及首次听闻“Masuda Method”时的惊讶。
 original_link: https://www.eurogamer.net/pokemon-boss-had-no-idea-fans-named-a-secret-mechanic-after-him
 ---

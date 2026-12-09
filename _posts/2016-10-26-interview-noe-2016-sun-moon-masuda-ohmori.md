@@ -52,7 +52,7 @@ entities:
   - Nintendo of Europe
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
 - role: narration
@@ -125,7 +125,7 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: "SO: As we're commemorating 20 years of Pokémon, we wanted to go back and reconsider Pokémon from the ground up. One thing that has not changed from the start until now is Gyms – the way that you go and battle Trainers and get badges. When considering new ideas for the game, not just the difficulty but also things that could be changed, we thought, “Why not focus on the relationship between people and Pokémon a bit more?” This is something you’ll see in the Trials. Another thing is the style of battle, if you like. You’ve got these Pokémon who appear at the end of a Trial called Totem Pokémon that can call in support Pokémon to help them out. In all these different ways, we tried to change and give players new experiences. We really focussed on that."
-  translation: "大森：正值《宝可梦》20周年纪念，我们想要回到原点，彻底重新思考《宝可梦》。从初代至今一直没有改变过的要素之一就是道馆——也就是去挑战训练家、赢取徽章的玩法。在构思新作创意时，我们不仅考虑难度，也在思考还有哪些环节可以革新，当时就想到：“为什么不多聚焦一点人与宝可梦之间的关系呢？”这一点在“考验”中就能体现出来。另一点则是对战形式本身。在考验的最后，会出现名为“霸主宝可梦”的强大宝可梦，它们还能呼唤伙伴宝可梦前来助阵。我们通过这些不同的方式尝试求变，为玩家带来崭新的体验。这正是我们倾注心血的重点。"
+  translation: "大森：正值《宝可梦》20周年纪念，我们想要回到原点，彻底重新思考《宝可梦》。从初代至今一直没有改变过的要素之一就是道馆——也就是去挑战训练家、赢取徽章的玩法。在构思新作创意时，我们不仅考虑难度，也在思考还有哪些环节可以革新，当时就想到：“为什么不多聚焦一点人与宝可梦之间的关系呢？”这一点在“考验”中就能体现出来。另一点则是对战形式本身。在考验的最后，会出现名为“霸主宝可梦”的强大宝可梦，它们还能呼唤伙伴宝可梦前来助阵。我们通过这些不同的方式尝试求变，为玩家带来崭新的体验。这正是我们重点着力的方向。"
 - role: question
   original: "NoE: You mentioned that one of the things you wanted to explore with Pokémon Sun and Pokémon Moon is the relationships between people and Pokémon. What drew you to this theme?"
   translation: "NoE：您刚才提到，在《宝可梦 太阳·月亮》中你们很想探索的主题之一是人与宝可梦的关系。是什么吸引你们选择了这个主题？"
@@ -139,7 +139,7 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: "OS: We want people to go in and enjoy the Alola region. We’ve created this area with a real focus on nature and the closeness of people and Pokémon working together. We’ve put a lot of effort into making the sights and sounds of all the different towns really clear and vivid. We want people to go into that and enjoy that and maybe feel like, “Ah, maybe I’m even in Alola myself!” while they’re playing. If we’ve achieved that, then we’ll be really happy."
-  translation: "大森：我们希望大家能走进并尽情享受阿罗拉地区。在打造这片土地时，我们非常注重自然风貌以及人与宝可梦携手共处的亲密感，也倾注了大量心血，力求把各个城镇的景致与声音表现得清晰生动。我们希望玩家沉浸其中、享受这份氛围，在游玩时甚至会冒出“啊，我好像真的置身于阿罗拉一样！”的念头。如果能做到这一点，我们就会非常开心了。"
+  translation: "大森：我们希望大家能走进并尽情享受阿罗拉地区。在打造这片土地时，我们非常注重自然风貌以及人与宝可梦携手共处的亲密感，也花了很多功夫，力求把各个城镇的景致与声音表现得清晰生动。我们希望玩家沉浸其中、享受这份氛围，在游玩时甚至会冒出“啊，我好像真的置身于阿罗拉一样！”的念头。如果能做到这一点，我们就会非常开心了。"
 - role: answer
   speaker: 增田顺一
   original: "JM: Another thing is that some players might be difficult to choose between the two as we’ve got these two really cool mascots, Solgaleo and Lunala, on the cover. Something that separates the two versions is the 12-hour time difference. One thing that some players might be able to experience with Pokémon Moon is playing during the day, while in the game world it’s night. That’s a unique fun thing, playing with time itself, that we hope players can enjoy. Also, for people who have never played a Pokémon game before in their lives, we want them to experience the fun of the first time they’re shown how to throw a Poké Ball and catch a Pokémon. Hopefully they’ll get the same buzz out of it as people have before."

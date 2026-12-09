@@ -4,7 +4,7 @@ archive_type: interview_translation
 interview_id: PKMN-1597
 title: USgamer 2016 专访大森滋、增田顺一：首次执掌全新世代的总监谈《宝可梦 太阳·月亮》
 display_title: 首次执掌全新世代的大森滋谈《宝可梦 太阳·月亮》
-dek: USgamer 试玩《宝可梦 太阳·月亮》序章后专访大森滋与增田顺一，梳理新作聚焦宝可梦生命感、以考验取代道馆、辅助型Z招式、初代经宝可梦银行联动、圆庆广场承袭加盟大道以及偏爱机巧进化机制等六大要点。
+dek: USgamer 试玩《宝可梦 太阳·月亮》序章后专访大森滋与增田顺一，梳理新作聚焦宝可梦生命感、以考验取代道馆、辅助型Z招式、初代经宝可梦虚拟银行联动、圆庆广场承袭加盟大道以及偏爱机巧进化机制等六大要点。
 original_title: "Interview: First-time Pokémon Director Shigeru Ohmori Opens Up About Sun and Moon"
 date: '2016-10-19'
 era_skin: '2016'
@@ -21,7 +21,7 @@ tags:
 - Z招式
 - 洛托姆图鉴
 - 圆庆广场
-- 宝可梦银行
+- 宝可梦虚拟银行
 publication: USgamer（2016-10-19；现存 VG247 迁移归档）
 source_kind: media_interview
 author: Kat Bailey
@@ -38,7 +38,7 @@ source:
   language: en
   source_type: media_interview
 original_link: https://www.vg247.com/interview-first-time-pokemon-director-shigeru-ohmori-opens-up-about-sun-and-moon
-summary: 2016年10月19日首发于 USgamer 的开发专访报道（该站关闭后正文已原样迁移归档至合作媒体 VG247）。记者 Kat Bailey 在体验《宝可梦 太阳·月亮》序章后采访总监大森滋与制作人增田顺一，归纳出六个核心观察：以“鲜活生物”视角重构人与宝可梦的互动（如洛托姆图鉴）、不拘泥于旧作得失而将每代视为独立新作来推陈出新、Z招式不仅用于强力进攻还包含辅助增益战术（如伊布的九彩升华齐聚顶）、初代《红·蓝》经由宝可梦银行传送后的数据转换悬念、圆庆广场由《黑2·白2》加盟大道同一设计者操刀升级，以及大森滋偏爱像乌贼王那样带有独特机巧机制的宝可梦。
+summary: 2016年10月19日首发于 USgamer 的开发专访报道（该站关闭后正文已原样迁移归档至合作媒体 VG247）。记者 Kat Bailey 在体验《宝可梦 太阳·月亮》序章后采访总监大森滋与制作人增田顺一，归纳出六个核心观察：以“鲜活生物”视角重构人与宝可梦的互动（如洛托姆图鉴）、不拘泥于旧作得失而将每代视为独立新作来推陈出新、Z招式不仅用于强力进攻还包含辅助增益战术（如伊布的九彩升华齐聚顶）、初代《红·蓝》经由宝可梦虚拟银行传送后的数据转换悬念、圆庆广场由《黑2·白2》加盟大道同一设计者操刀升级，以及大森滋偏爱像乌贼王那样带有独特机巧的宝可梦。
 entities:
   people:
   - 大森滋
@@ -55,7 +55,7 @@ entities:
   - VG247
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
 - role: narration
@@ -74,7 +74,7 @@ parallel_items:
 - role: statement
   speaker: 大森滋
   original: "\"This is the seventh generation, but this is also my first time working as a director on an all-new generation of Pokémon games,\" said Ohmori, who joined Game Freak during the Diamond and Pearl generation. \"So what I wanted to do was reexmine Pokémon as living creatures and really focus on that relationship: how they interact with humans, how they live alongside human. Nature and abundant life were two of the major themes I wanted to focus on with Pokémon Sun and Moon. I think you'll find throughout the game that it's even more lively than previous Pokémon games.\""
-  translation: “这是第七世代，同时也是我第一次担任《宝可梦》全新世代作品的总监，”在《宝可梦 钻石·珍珠》时期加入 GAME FREAK 的大森说道，“因此，我想把宝可梦重新当作活生生的生物来审视，真正聚焦于那份羁绊——它们如何与人类互动，又如何与人类共同生活。自然与丰饶的生命，是我在《宝可梦 太阳·月亮》中着重表现的两大主题。我想大家在游玩全程中都会感受到，本作比以往任何一部《宝可梦》作品都更加生机盎然。”
+  translation: “这是第七世代，同时也是我第一次担任《宝可梦》全新世代作品的总监，”在《宝可梦 钻石·珍珠》时期加入 GAME FREAK 的大森说道，“因此，我想把宝可梦重新当作活生生的生物来审视，真正聚焦于彼此之间的关系——它们如何与人类互动，又如何与人类共同生活。自然与丰饶的生命，是我在《宝可梦 太阳·月亮》中着重表现的两大主题。我想大家在游玩全程中都会感受到，本作比以往任何一部《宝可梦》作品都更加生机盎然。”
 - role: statement
   speaker: 大森滋
   original: "As for why he's taking this approach in particular, \"I've always had an interest in showing animals in a digital medium. It's just an interest I have: I like going to the zoo, for example, and I want to show them in a more realistic way in a digital medium.\""
@@ -100,7 +100,7 @@ parallel_items:
 - role: statement
   speaker: 大森滋
   original: "\"With the Z-Moves, each of them are an extension of the Pokémon. There will be a lot of ways to use these in ways that weren't possible in previous generations,\" Ohmori told me. \"I keep putting the focus on the Pokémon, but I hope players will get creative and use these Z-Moves to show Pokémon in a way they haven't been used before. I think you're going to see a really different battle environment from previous games."
-  translation: “说到Z招式，每一项Z招式都是宝可梦自身的延伸。它们会带来许多在以往世代中无法实现的用法，”大森告诉我，“我一直把重心放在宝可梦本身，同时也希望玩家们能发挥创意，借由Z招式展现出宝可梦前所未见的新打法。我想大家将会看到一个与前作大不相同的对战环境。”
+  translation: “说到Z招式，每一项Z招式都是宝可梦自身的延伸。它们会带来许多在以往世代中无法实现的用法，”大森告诉我，“我一直把重心放在宝可梦本身，同时也希望玩家们能发挥创意，借由Z招式展现出宝可梦以前从未尝试过的新打法。我想大家将会看到一个与前作大不相同的对战环境。”
 - role: statement
   speaker: 大森滋
   original: "He adds that Z-Moves won't just be super damaging moves, either. \"There are more supportive Z-Moves that will increase the statistics of the Pokémon, and I think it will open more strategic possibilities.\""
@@ -114,22 +114,22 @@ parallel_items:
   translation: 从《宝可梦 红·蓝》传送宝可梦可能会产生有趣的变化
 - role: narration
   original: "In a rather nice treat, Pokémon Red and Blue will be compatible with Sun and Moon through Pokémon Bank, linking the first generation with the modern games for the first time. But there are a lot of complications, like the fact that stats work totally differently in the Game Boy games. So how's it going to work?"
-  translation: 一份相当讨喜的福利是，初代《宝可梦 红·蓝》将能通过“宝可梦银行”与《太阳·月亮》互通，首次将第一世代与现代作品衔接起来。但这里面存在不少复杂问题，比如 Game Boy 时代的能力值机制与如今截然不同。那么具体会如何运作呢？
+  translation: 一份相当讨喜的福利是，初代《宝可梦 红·蓝》将能通过“宝可梦虚拟银行”与《太阳·月亮》互通，首次将第一世代与现代作品衔接起来。但这里面存在不少复杂问题，比如 Game Boy 时代的能力值机制与如今截然不同。那么具体会如何运作呢？
 - role: statement
   speaker: 增田顺一
   original: "\"Of course the way it works is that you put it in the Pokémon Bank to bring them into your Sun and Moon games, and at that stage the data is converted to bring in all of the stuff from over the years. I think players will have a lot of fun seeing how their Pokémon change from one game to another,\" Masuda says."
-  translation: “具体的做法自然是先把它们放进宝可梦银行，再传送到你的《太阳·月亮》中；在这个环节里，数据会经过转换，补齐这些年来新增的各项要素。我想玩家们在看到自己的宝可梦跨越作品后发生的变化时，一定会觉得很有趣，”增田说。
+  translation: “具体的做法自然是先把它们放进宝可梦虚拟银行，再传送到你的《太阳·月亮》中；在这个环节里，数据会经过转换，补齐这些年来新增的各项要素。我想玩家们在看到自己的宝可梦跨越作品后发生的变化时，一定会觉得很有趣，”增田说。
 - role: statement
   speaker: 增田顺一
   original: "As for whether aspects like traits and personalities will be randomly assigned, or whether playing Red and Blue will give trainers some sort of special advantage: \"That's definitely one thing we want people to try out for themselves.\""
-  translation: 至于特性与性格这类要素是否会随机分配，或者游玩《红·蓝》是否会给训练家带来某种特别优势，他卖了个关子：“这确实是我们想让大家亲自去试一试的内容。”
+  translation: 至于特性与性格这类要素是否会随机分配，或者游玩《红·蓝》是否会给训练家带来某种特别优势，他表示：“这确实是我们想让大家亲自去试一试的内容。”
 - role: narration
   original: "You heard him: Start mining that data."
   translation: 听见他的话了吧：准备好去挖掘数据吧。
 - type: heading
   level: 2
   original: "The Festival Plaza is the true successor to Black 2 and White 2's Join Avenue"
-  translation: 圆庆广场是《黑2·白2》“加盟大道”的正统续作
+  translation: 圆庆广场是《黑2·白2》“加盟大道”的正统继承者
 - role: statement
   speaker: 大森滋
   original: "Pokémon Sun and Moon introduces the Festival Plaza, which features special shops that can be upgraded by interacting with other players. If it sounds a lot like Black 2 and White 2's Joine Avenue, there's a reason, says Ohmori. \"The person who came up with the Festival Plaza was the same person who designed the Join Avenue, and they really wanted to find a way to make an improved version of the Join Avenue. What would Join Avenue look like in Sun and Moon? So there are a lot of fun gameplay elements like powering up or leveling up the various shops.\""
@@ -140,7 +140,7 @@ parallel_items:
 - type: heading
   level: 2
   original: "Ohmori likes the more gimmicky Pokémon"
-  translation: 大森偏爱带有独特机巧机制的宝可梦
+  translation: 大森偏爱带有独特机巧的宝可梦
 - role: narration
   original: "In the end, I couldn't resist asking Ohmori what his favorite monsters from the previous generation were. His answer? Malamar, the squid-like monster introduced in Pokémon X and Y. But Ohmori isn't drawn by Malamar's design or its utility in battle, but how it evolves."
   translation: 临近尾声，我忍不住问大森上一世代他最喜欢哪些宝可梦。他的回答是“乌贼王”——《宝可梦 X·Y》中登场的乌贼形宝可梦。但吸引大森的并非乌贼王的外形设计或对战实力，而是它的进化方式。

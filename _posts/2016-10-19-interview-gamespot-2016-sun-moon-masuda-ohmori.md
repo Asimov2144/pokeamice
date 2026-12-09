@@ -3,7 +3,7 @@ layout: interview-editorial
 archive_type: interview_translation
 title: GameSpot 2016：增田顺一与大森滋谈《宝可梦 太阳·月亮》、Pokémon GO 联动与皮卡丘走红之谜
 display_title: 增田顺一与大森滋谈《太阳·月亮》：从阿罗拉诸岛巡礼、Pokémon GO 到皮卡丘的走红起点
-dek: 2016年10月19日 GameSpot 于任天堂旧金山办公室专访增田顺一与大森滋，详谈诸岛巡礼革新、不重置宝可梦数量的坚持、初代森林皮卡丘低遭遇率的幕后轶事、Pokémon GO 联动设想以及线下配信背后的记忆价值。
+dek: 2016年10月19日 GameSpot 于任天堂旧金山办公室专访增田顺一与大森滋，详谈诸岛巡礼革新、不重置宝可梦数量的坚持、初代森林皮卡丘低遭遇率的幕后轶事、《Pokémon GO》联动设想以及线下配信背后的记忆价值。
 original_title: "Pokemon Sun/Moon Devs on Legendaries, Pokemon Go, and the Origin of Pikachu"
 date: '2016-10-19'
 era_skin: '2016'
@@ -43,7 +43,7 @@ source:
 original_link: https://www.gamespot.com/articles/pokemon-sunmoon-devs-on-legendaries-pokemon-go-and/1100-6444620/
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 entities:
   people:
@@ -64,7 +64,7 @@ parallel_items:
   translation: "本周早些时候，我在任天堂旧金山办公室花了几个小时试玩《宝可梦 太阳·月亮》的开头部分，不过这主要是为了与游戏开发者会面做准备。增田顺一目前担任《宝可梦 太阳·月亮》的制作人，但他更广为人知的身份是《宝可梦》开发商 GAME FREAK 的创始成员，也是该系列诸多经典旋律的作曲家。大森滋同样长期担任《宝可梦》系列的设计师，曾执导《宝可梦 欧米伽红宝石·阿尔法蓝宝石》，如今也担任即将发售的《宝可梦 太阳·月亮》的总监。"
 - role: narration
   original: "One of the more interesting pieces of information you can read below is that the team is still working on ideas for connecting both the handheld Sun/Moon and the mobile sensation Pokemon Go , but I also talked with the devs about their process for distributing the game's legendaries, the secret of Pikachu's popularity, and their thoughts on fans calling out their least favorite Pokemon. Check out the full transcript below."
-  translation: "在下文你可以读到一则颇具看点的消息：团队仍在构思将掌机版《太阳·月亮》与人气手游《Pokémon GO》联动起来的方案。除此之外，我也和两位开发者聊了聊他们配信传说的宝可梦的流程、皮卡丘长盛不衰的秘诀，以及他们对粉丝点名“最不喜欢的宝可梦”一事的看法。以下是完整访谈实录。"
+  translation: "在下文你可以读到一则颇具看点的消息：团队仍在构思将掌机版《太阳·月亮》与人气手游《Pokémon GO》联动起来的方案。除此之外，我也和两位开发者聊了聊他们配信传说的宝可梦的流程、皮卡丘大受欢迎的秘诀，以及他们对粉丝点名“最不喜欢的宝可梦”一事的看法。以下是完整访谈实录。"
 - role: narration
   original: "And for even more Sun/Moon content, you can try out a demo of the game for free through the Nintendo 3DS eShop. Or if you don't have time for that, you can watch us play the demo for you !"
   translation: "如果你想了解更多《太阳·月亮》的内容，可以通过任天堂 3DS eShop 免费体验游戏的特别体验版；如果暂时没空亲自游玩，也可以收看我们为你录制的体验版实机试玩。"
@@ -96,7 +96,7 @@ parallel_items:
 - role: answer
   speaker: 增田顺一
   original: "JM: With Pokemon Go, I was involved with the development and specifically designing the catching mechanic. I really wanted to make it super easy to understand what to do, whether or not you've ever played a Pokemon game before or know what Pokemon is about. People who maybe don't know Pokemon, they would see a creature, they have a ball. They may not know to throw the ball and catch that Pokemon, so one of the things we did to really simplify that is we added a target on the Pokemon. So you intuitively know to throw the ball at that target. We really focused on the aspect of catching Pokemon. And then adding the ability to put some spin on the ball, for example, and really fleshing out that mechanic, that was the direction of Pokemon Go."
-  translation: "在《Pokémon GO》的开发中，我也参与了制作，特别是负责设计捕捉机制。我非常希望能让所有人——无论之前有没有玩过《宝可梦》，或者了不了解宝可梦——都一眼明白该怎么操作。不熟悉宝可梦的人看到一只生物、手里拿着一颗球，未必会立刻想到要扔球去收服它。为了把这件事做得足够直观，我们特意在宝可梦身上加了一个瞄准靶圈，这样大家凭直觉就知道该朝那个目标扔球。我们把重心完全放在“捕捉宝可梦”这一环上，比如再加入给球加旋转的玩法，把捕捉机制本身做深做实——这就是《Pokémon GO》的方向。"
+  translation: "在《Pokémon GO》的开发中，我也参与了制作，特别是负责设计捕捉机制。我非常希望能让所有人——无论之前有没有玩过《宝可梦》，或者了不了解宝可梦——都一眼明白该怎么操作。不熟悉宝可梦的人看到一只生物、手里拿着一颗球，未必会立刻想到要扔球去收服它。为了把这件事做得足够直观，我们特意在宝可梦身上加了一个瞄准靶圈，这样大家凭直觉就知道该朝那个目标扔球。我们把重心完全放在“捕捉宝可梦”这一环上，比如再加入给精灵球加上旋转的玩法，把捕捉机制本身做深做实——这就是《Pokémon GO》的方向。"
 - role: answer
   speaker: 增田顺一
   original: "The main series games though, they're made to be enjoyed in longer sessions, maybe at home, and we focus a lot on the raising of Pokemon and using them in battle. It was a different direction, really focused more on training Pokemon and raising them, so both games take two different direction. I think Go players will be able to jump into the main series through the Sun and Moon games. We make sure that we explain the mechanics in the main series games so that anyone can pick up and play them. Rather than being scary or intimidating, I think we have a new, strong ally in the Pokemon world."
@@ -122,7 +122,7 @@ parallel_items:
 - role: answer
   speaker: 增田顺一
   original: "From a development perspective, it's very difficult to do this, but we try to make sure that all the Pokemon exist in the same space. They're all on the same level. To cut it off at some point would make it much easier to develop, but Pokemon are part of a lot of peoples' memories. We place a lot of importance on that."
-  translation: "从开发的角度来说，做到这一点非常困难，但我们仍努力让所有宝可梦共处于同一个空间、站在同一个起跑线上。在某个节点一刀切确实会让开发轻松许多，但宝可梦承载着无数人的回忆，我们对此非常看重。"
+  translation: "从开发的角度来说，做到这一点非常困难，但我们仍努力让所有宝可梦共处于同一个空间、处于同等地位。在某个节点一刀切确实会让开发轻松许多，但宝可梦承载着无数人的回忆，我们对此非常看重。"
 - role: question
   original: "We do have lot of memories with those early Pokemon especially. I see that Mr. Ohmori even has a Pikachu cover on his phone case there. Pikachu is, in particular, a really enduring mascot for the Pokemon games. Why do you think Pikachu has lasted so long, is so endearing?"
   translation: "我们确实对早期宝可梦怀有特别深厚的回忆。我看到大森先生的手机壳上用的正是皮卡丘图案。皮卡丘尤其是《宝可梦》系列长盛不衰的吉祥物。你们觉得为什么皮卡丘能够红这么久、始终如此讨人喜爱？"
@@ -180,7 +180,7 @@ parallel_items:
 - role: answer
   speaker: 增田顺一
   original: "To put it in another way, we always pay attention to the \"value\" of a Pokemon. Like my phone case. [He holds up a phone that also has a Pikachu over on it.] If I just purchased it, however much I paid for it is the value of it. But if I were to receive it from some amazing person, or someone gave it to me as a present, then the value, obviously, goes up for that particular case. It becomes a very special case. We have that way of thinking, or that approach when it comes to giving out Pokemon."
-  translation: "换句话说，我们一直很注重一只宝可梦所承载的“价值”。就像我的手机壳一样［他举起自己同样印着皮卡丘图案的手机］：如果只是我自己花钱买的，那它值多少钱，价值就只是那笔钱；但如果是某位了不起的人送给我的，或是别人赠予的礼物，这个手机壳的价值显然就会大不相同，变得格外珍贵。我们在策划宝可梦配信时，秉持的正是这种思路和做法。"
+  translation: "换句话说，我们一直很注重一只宝可梦所承载的“价值”。就像我的手机壳一样［他举起自己同样套着皮卡丘手机壳的手机］：如果只是我自己花钱买的，那它值多少钱，价值就只是那笔钱；但如果是某位了不起的人送给我的，或是别人赠予的礼物，这个手机壳的价值显然就会大不相同，变得格外珍贵。我们在策划宝可梦配信时，秉持的正是这种思路和做法。"
 - role: question
   original: "Thinking about the games themselves, in America especially we see a lot of yearly franchises; every year there's a new Call of Duty game. But for Pokemon, how does the team decide how much time they need for a new game? How do you decide when it's finally ready?"
   translation: "回到游戏本身，特别是在美国，我们经常看到许多“年货”系列，比如每年都会推出一部新的《使命召唤》。而对于《宝可梦》，开发团队是如何判断一部新作需要多少开发时间的？你们又如何判定一款游戏终于准备就绪了？"
@@ -238,5 +238,5 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: "SO: In one of the recent movies, there was a poll where people ranked their favorite Pokemon. I think at the very bottom of that was a Simisear, one of the fire monkeys. But even that being the most disliked Pokemon actually spurred this outpouring of fanart and everything, and posting about him on Twitter. So I think that was interesting."
-  translation: "前阵子配合电影举办过一次人气宝可梦投票，我记得排在最垫底的是爆香猿——火属性猴子宝可梦里的那只。不过，哪怕成了垫底的那一位，反而激发了大量同人画作和各种二次创作，大家都在 Twitter 上热议它，我觉得这实在很有趣。"
+  translation: "前阵子配合电影举办过一次人气宝可梦投票，我记得排在最垫底的是爆香猿——火属性猴子宝可梦之一。不过，哪怕成了垫底的那一位，反而激发了大量同人画作和各种二次创作，大家都在 Twitter 上热议它，我觉得这实在很有趣。"
 ---

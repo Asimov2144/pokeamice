@@ -16,14 +16,18 @@ original_lang: en
 source_name: Pokemon.com / PocketMonsters.net
 source_url: https://www.pocketmonsters.net/content/Interview_GAME_FREAK_USUM
 original_link: https://www.pokemon.com/us/pokemon-news/an-exclusive-interview-with-the-makers-of-pokemon-ultra-sun-and-pokemon-ultra-moon/
+workflow:
+  scan: not_applicable
+  preprocess: done
+  ocr: not_applicable
+  translation: done
+  proofreading: manual-verified
+  published: done
 summary: "2017年11月Pokemon.com刊登的《宝可梦 究极之日·究极之月》开发者访谈（PocketMonsters.net转载）。总监岩尾和昌与制作人大森滋谈各自接触宝可梦、进入GAME FREAK的经历与最初参与的作品；以“核心”为开发主题；通关后的彩虹火箭队剧情，以及各头目来自实现了野心的平行世界；总监之间的经验传承；杉森建对究极异兽的设计思路；巨翅飞鱼冲浪的由来、对手角色的平衡、通关后内容和对战环境；以及各自最期待玩家体验的内容。"
 entities:
   people:
   - 大森滋
   - 岩尾和昌
-  - 杉森建
-  - 坂木
-  - 古兹马
   works:
   - 宝可梦 究极之日·究极之月
   - 宝可梦 太阳·月亮
@@ -31,18 +35,22 @@ entities:
   - 宝可梦 红宝石·蓝宝石
   - 宝可梦 黑·白
   - 宝可梦 皮卡丘版
+mentions:
+  people:
+  - 杉森建
+  works:
+  - 宝可梦 红·绿
+  - 宝可梦 黑2·白2
 topics:
 - 海外媒体专访
 parallel_items:
 - type: "image"
   src: "/assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.jpg"
-  alt: "大森滋（制作人，左）与岩尾和昌（总监，右）在 GAME FREAK 接受专访"
-  caption: "大森滋（制作人，左）与岩尾和昌（总监，右）在 GAME FREAK 接受官方深度专访"
+  alt: "《宝可梦 究极之日·究极之月》官方专访头图：制作人大森滋（左）与总监岩尾和昌（右）"
+  caption: "《宝可梦 究极之日·究极之月》制作人大森滋（左）与总监岩尾和昌（右）"
 - type: "dialogue"
-  speaker: "Pokemon.com"
   original: "With the impending release of Pokémon Ultra Sun and Pokémon Ultra Moon for the Nintendo 3DS family of systems, we are growing more and more excited about making a return trip to the Alola region. To learn more about our upcoming expedition, we turned to GAME FREAK, the developers of the game, for a little extra insight. We were lucky enough to chat with Kazumasa Iwao, the director of Pokémon Ultra Sun and Pokémon Ultra Moon, and Shigeru Ohmori, the director of Pokémon Sun and Pokémon Moon and current producer of Pokémon Ultra Sun and Pokémon Ultra Moon, who both shared their experiences and thought processes about designing the latest journey into the wonderful world of Pokémon."
-  translation: "《宝可梦 究极之日》《宝可梦 究极之月》即将在Nintendo 3DS家族主机上发售，我们越来越期待再次踏上前往阿罗拉地区的旅程。为了多了解一点这次即将展开的远征，我们请教了游戏的开发商GAME FREAK。我们有幸与《究极之日·究极之月》的总监岩尾和昌，以及《太阳·月亮》的总监、《究极之日·究极之月》现任制作人大森滋聊了聊，两位分享了设计这趟进入宝可梦奇妙世界的最新旅程时的经历与思路。"
-  role: "question"
+  translation: "《宝可梦 究极之日·究极之月》即将在任天堂3DS系列主机上发售，我们越来越期待再次踏上前往阿罗拉地区的旅程。为了多了解一点这次即将展开的冒险，我们请教了游戏的开发商GAME FREAK。我们有幸与《宝可梦 究极之日·究极之月》的总监岩尾和昌，以及《宝可梦 太阳·月亮》的总监、《宝可梦 究极之日·究极之月》现任制作人大森滋聊了聊，两位分享了设计这趟进入宝可梦奇妙世界的最新旅程时的经历与思路。"
 - type: "heading"
   level: 2
   original: "Know Your History"
@@ -55,12 +63,12 @@ parallel_items:
 - type: "dialogue"
   speaker: "岩尾和昌"
   original: "Kazumasa Iwao: I first played the Pokémon Red and Pokémon Green games when I was a kid and enjoyed each entry in the series after that. When it became time to look for work, I thought about what I wanted to do, and I knew I wanted create games. So I decided to pursue a career at GAME FREAK, who had created some of the games I really enjoyed."
-  translation: "岩尾和昌：我小时候第一次玩的是《宝可梦 红》和《宝可梦 绿》，此后系列的每一作我都玩得很开心。到了该找工作的时候，我思考自己想做什么，知道自己想做游戏，于是决定去GAME FREAK——他们做出了一些我很喜欢的游戏。"
+  translation: "岩尾和昌：我小时候第一次玩的是《宝可梦 红·绿》，此后系列的每一作我都玩得很开心。到了该找工作的时候，我思考自己想做什么，知道自己想做游戏，于是决定去GAME FREAK——他们做出了一些我很喜欢的游戏。"
   role: "answer"
 - type: "dialogue"
   speaker: "大森滋"
   original: "Shigeru Ohmori: My younger brother was the perfect age for Pokémon Red and Pokémon Green when they came out, and I picked up the games to play together with him. We both got really hooked on the games, and we would battle and trade together, along with his friends. I knew I wanted to work in video games as a game designer, but there weren't a lot of companies at the time recruiting for that position. However, I found a job posting at GAME FREAK to the position and applied for it."
-  translation: "大森滋：我弟弟的年纪，刚好适合在《宝可梦 红》和《宝可梦 绿》发售时玩，我就买了游戏和他一起玩。我们两个都玩得入了迷，会和他的朋友们一起对战、交换。我知道自己想作为游戏设计师进入电子游戏行业，但当时招聘这个岗位的公司并不多。不过我发现GAME FREAK有这个职位的招聘信息，就去应聘了。"
+  translation: "大森滋：我弟弟的年纪，刚好适合在《宝可梦 红·绿》发售时玩，我就买了游戏和他一起玩。我们两个都玩得入了迷，会和他的朋友们一起对战、交换。我知道自己想作为游戏设计师进入电子游戏行业，但当时招聘这个岗位的公司并不多。不过我发现GAME FREAK有这个职位的招聘信息，就去应聘了。"
   role: "answer"
 - type: "dialogue"
   speaker: "Pokemon.com"
@@ -70,30 +78,30 @@ parallel_items:
 - type: "dialogue"
   speaker: "岩尾和昌"
   original: "Mr. Iwao: I first worked on Pokémon Black and Pokémon White as a game designer. I worked on the UI, battle system, and the Pokémon Musical feature. I was a complete beginner and wasn't knowledgeable about game development, but I was lucky to be able to work on so many different aspects of the game."
-  translation: "岩尾先生：我最初是作为游戏设计师参与《宝可梦 黑》和《宝可梦 白》的。我负责UI、对战系统和宝可梦音乐剧功能。我当时完全是个新手，对游戏开发并不熟悉，但很幸运能接触到游戏的这么多不同方面。"
+  translation: "岩尾先生：我最初是作为游戏设计师参与《宝可梦 黑·白》的。我负责UI、对战系统和宝可梦音乐剧功能。我当时完全是个新手，对游戏开发并不熟悉，但很幸运能接触到游戏的这么多不同方面。"
   role: "answer"
 - type: "image"
   src: "/assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/ruby_sapphire.png"
-  alt: "GBA《宝可梦 红宝石·蓝宝石》"
-  caption: "大森滋入职 GAME FREAK 后参与的首款作品之一：《宝可梦 红宝石·蓝宝石》"
+  alt: "GBA《宝可梦 红宝石·蓝宝石》水边草地场景画面，主角小遥与祐树在地图中同行"
+  caption: "大森滋入职 GAME FREAK 后参与的首部作品：《宝可梦 红宝石·蓝宝石》"
 - type: "dialogue"
   speaker: "大森滋"
   original: "Mr. Ohmori: I first worked as a game designer on the Pokémon Ruby and Pokémon Sapphire games. I worked primarily on the game environments and communication features. For the television connectivity features, I came up with the initial concepts and worked on them to completion."
-  translation: "大森先生：我最初是作为游戏设计师参与《宝可梦 红宝石》和《宝可梦 蓝宝石》的。我主要负责游戏环境和通信功能。电视联动功能的最初构想是我提出的，并且一直做到了完成。"
+  translation: "大森先生：我最初是作为游戏设计师参与《宝可梦 红宝石·蓝宝石》的。我主要负责游戏环境和通信功能。电视联动功能的最初构想是我提出的，并且一直做到了完成。"
   role: "answer"
 - type: "heading"
   level: 2
   original: "The Roots of Pokémon Ultra Sun and Pokémon Ultra Moon"
-  translation: "《究极之日》《究极之月》的根基"
+  translation: "《宝可梦 究极之日·究极之月》的根基"
 - type: "dialogue"
   speaker: "Pokemon.com"
   original: "Pokemon.com: These games are a bit of a departure from previous follow-up titles like Pokémon Yellow: Special Pikachu Edition or even Pokémon Black Version 2 and Pokémon White Version 2. What would you call out as the core concept behind Pokémon Ultra Sun and Pokémon Ultra Moon?"
-  translation: "Pokemon.com：这两款游戏与《宝可梦 黄：特别皮卡丘版》，甚至《宝可梦 黑2》《宝可梦 白2》这类以往的后续作品有些不同。你们会说，《究极之日》《究极之月》背后的核心概念是什么？"
+  translation: "Pokemon.com：这两款游戏与《宝可梦 皮卡丘》（皮卡丘特别版），甚至《宝可梦 黑2·白2》这类以往的后续作品有些不同。你们认为《宝可梦 究极之日·究极之月》背后的核心概念是什么？"
   role: "question"
 - type: "image"
   src: "/assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/battle_screen.png"
-  alt: "《宝可梦 究极之日·究极之月》全新对战UI与界面"
-  caption: "《究极之日·究极之月》的对战画面"
+  alt: "Game Boy初代《宝可梦 红·蓝》黑白对战画面：野生皮卡丘出现"
+  caption: "初代《宝可梦 红·蓝》经典黑白对战画面"
 - type: "dialogue"
   speaker: "岩尾和昌"
   original: "Mr. Iwao: We came up with the theme of “core” for the development of the game. We decided that we wanted to always focus on the core, or what serves as the base of things, and always focus on what is truly important when developing this game, and that's how we landed on the theme. What is the “core” of Pokémon? What is the “core” or an RPG? What is the “core” of what makes a game? We would constantly ask ourselves these kinds of questions to make sure we were on the right track when coming up with new ideas for the game or making development decisions."
@@ -106,12 +114,12 @@ parallel_items:
   role: "question"
 - type: "image"
   src: "/assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/rainbow_rocket.png"
-  alt: "彩虹火箭队六大反派历代头目集结：坂木、水梧桐、赤焰松、赤日、魁奇思、弗拉达利"
-  caption: "彩虹火箭队（Team Rainbow Rocket）"
+  alt: "彩虹火箭队官方主视觉图：坂木率水梧桐、赤焰松、赤日、魁奇思、弗拉达利集结于城堡之上"
+  caption: "彩虹火箭队（Team Rainbow Rocket）官方主视觉图"
 - type: "dialogue"
   speaker: "岩尾和昌"
   original: "Mr. Iwao: Pokémon Ultra Sun and Pokémon Ultra Moon are really kind of a culmination of our efforts up until now, and we knew when setting out on development that we wanted to do something that features haracters from the other Pokémon games. At first, we were planning to just have some of the bosses from previous games appear in the Battle Agency, but these characters have so much personality, and our story writer felt like he could come up with a story featuring them that could be possible only in Pokémon Ultra Sun and Pokémon Ultra Moon. That's how the post-game Team Rainbow Rocket scenario got its start. In the game, each of the bosses comes from a world in which they managed to fulfill their dark ambitions. Worlds in which the player character must not have existed. Playing with parallel worlds like this is only possible because of the existence of an Ultra Wormhole in Pokémon Ultra Sun and Pokémon Ultra Moon. Because the player character exists in the Alola region, he or she will have the chance to stop them from achieving their ambitions."
-  translation: "岩尾先生：《究极之日》《究极之月》可以说是我们迄今为止努力的集大成之作，开发之初我们就想做一些让其他宝可梦作品里的角色登场的内容。起初，我们只打算让以往作品中的一些头目出现在Battle Agency里，但这些角色个性十足，我们的剧本作者觉得，可以写出一个只有在《究极之日》《究极之月》里才可能成立的、以他们为主角的故事。通关后的彩虹火箭队剧情就是这样开始的。游戏里，每位头目都来自一个他们成功实现了黑暗野心的世界。那是玩家角色一定不曾存在的世界。能像这样玩平行世界，只因为《究极之日》《究极之月》里有究极之洞。因为玩家角色存在于阿罗拉地区，所以他们有机会阻止这些人实现野心。"
+  translation: "岩尾先生：《宝可梦 究极之日·究极之月》可以说是我们迄今为止努力的集大成之作，开发之初我们就想做一些让其他宝可梦作品里的角色登场的内容。起初，我们只打算让以往作品中的一些反派头目出现在对战代理里，但这些角色个性十足，我们的剧本作者觉得，可以写出一个只有在《究极之日·究极之月》里才可能成立的、以他们为主角的故事。通关后的彩虹火箭队剧情就是这样开始的。游戏里，每位头目都来自一个他们成功实现了黑暗野心的世界——那是玩家角色一定不曾存在的世界。能像这样演绎平行世界，只因为《究极之日·究极之月》里有究极之洞。因为玩家角色存在于阿罗拉地区，玩家便有机会阻止他们实现野心。"
   role: "answer"
 - type: "heading"
   level: 2
@@ -130,12 +138,12 @@ parallel_items:
 - type: "dialogue"
   speaker: "Pokemon.com"
   original: "Pokemon.com: How did you decide which characters to bring back? And were there any challenges in figuring out how to have these characters work together?"
-  translation: "Pokemon.com：你们是怎么决定让哪些角色回归的？要让这些角色一起登场，有没有遇到什么难题？"
+  translation: "Pokemon.com：你们是怎么决定让哪些角色回归的？在构思如何让这些角色联手合作时，有没有遇到什么难题？"
   role: "question"
 - type: "image"
   src: "/assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/guzma.png"
-  alt: "骷髅队老大古兹马（Guzma）"
-  caption: "骷髅队老大古兹马（Guzma）"
+  alt: "骷髅队老大古兹马官方角色立绘"
+  caption: "骷髅队老大古兹马"
 - type: "dialogue"
   speaker: "岩尾和昌"
   original: "Mr. Iwao: It wasn't a huge challenge to come up with a story so that it all made sense. Guzma even helps you as an ally during the episode. With that said, of course it's best for the bosses of villainous organizations to behave like you would expect a boss of a villainous organization to behave, so we approached it with a great amount of respect to the other entries in the series."
@@ -148,7 +156,7 @@ parallel_items:
 - type: "dialogue"
   speaker: "Pokemon.com"
   original: "Pokemon.com: Mr. Ohmori was the director on Pokémon Omega Ruby and Pokémon Alpha Sapphire, then again on Pokémon Sun and Pokémon Moon. What were some of the most important lessons he learned from his predecessors? And what were the lessons that Mr. Iwao learned from Mr. Ohmori?"
-  translation: "Pokemon.com：大森先生担任过《宝可梦 欧米伽红宝石》《宝可梦 阿尔法蓝宝石》的总监，之后又担任《宝可梦 太阳》《宝可梦 月亮》的总监。他从前辈那里学到的最重要的经验有哪些？而岩尾先生又从大森先生那里学到了什么？"
+  translation: "Pokemon.com：大森先生担任过《宝可梦 欧米伽红宝石·阿尔法蓝宝石》的总监，之后又担任《宝可梦 太阳·月亮》的总监。他从前辈那里学到的最重要的经验有哪些？而岩尾先生又从大森先生那里学到了什么？"
   role: "question"
 - type: "dialogue"
   speaker: "岩尾和昌"
@@ -181,8 +189,8 @@ parallel_items:
   role: "question"
 - type: "image"
   src: "/assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/ultra_beast.png"
-  alt: "《宝可梦 究极之日·究极之月》登场的全新究极异兽"
-  caption: "究极异兽"
+  alt: "究极异兽虚吾伊德官方插画，融合水母的柔软形态与玻璃质感"
+  caption: "究极异兽虚吾伊德"
 - type: "dialogue"
   speaker: "大森滋"
   original: "Mr. Ohmori: With the Ultra Beasts, Ken Sugimori, who oversees the Pokémon designs, came up with the concept of doing things we typically avoid when creating new Pokémon. For example, taking the soft texture of a jellyfish and pairing it with glass, or taking something that normally looks small and weak—like a mosquito—and making it super muscular. With these kind of concepts, we were able to create Ultra Beasts that give a very different impression to the Pokémon that have been created thus far."
@@ -191,20 +199,20 @@ parallel_items:
 - type: "heading"
   level: 2
   original: "Surfing, Rainbows, and More"
-  translation: "冲浪、彩虹等等"
+  translation: "冲浪、彩虹与更多内容"
 - type: "dialogue"
   speaker: "Pokemon.com"
   original: "Pokemon.com: Is Mantine Surf an homage to the Surfing Pikachu in Pokémon Yellow: Special Pikachu Edition? Pokémon games don't often have action-oriented minigames, so what prompted the return of this concept?"
-  translation: "Pokemon.com：巨翅飞鱼冲浪是对《宝可梦 黄：特别皮卡丘版》里冲浪皮卡丘的致敬吗？宝可梦游戏里不常有偏动作的小游戏，是什么促使这个概念回归的？"
+  translation: "Pokemon.com：巨翅飞鱼冲浪是对《宝可梦 皮卡丘》（皮卡丘特别版）里冲浪皮卡丘的致敬吗？宝可梦游戏里不常有偏动作的小游戏，是什么促使这个概念回归的？"
   role: "question"
 - type: "image"
   src: "/assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/mantine_surf.jpg"
-  alt: "《宝可梦 究极之日·究极之月》巨翅飞鱼冲浪迷你游戏"
+  alt: "《宝可梦 究极之日·究极之月》巨翅飞鱼冲浪游戏画面，主角踏浪滑行"
   caption: "巨翅飞鱼冲浪（Mantine Surf）"
 - type: "dialogue"
   speaker: "岩尾和昌"
   original: "Mr. Iwao: There were two reasons. One is that we wanted to differentiate the games from Pokémon Sun and Pokémon Moon, so we wanted to change how the gameplay felt to some extent, and one way we accomplished that was by adding some action-based elements (that won't prevent you from progressing if the gameplay is too difficult, though). We also wanted to feature the allure of the Alola region even more than before, and we knew we could accomplish that using surfing as an action. I think Pikachu's Beach was another good feature to go into a game that served as the culmination of its series."
-  translation: "岩尾先生：有两个原因。一是我们想让这两款游戏与《宝可梦 太阳》《宝可梦 月亮》有所区别，所以想在一定程度上改变玩法的手感，办法之一就是加入一些动作要素（不过不会因为玩法太难而让你无法推进）。另一个原因是，我们想比以前更突出阿罗拉地区的魅力，而我们知道用冲浪这个动作可以做到。我觉得，皮卡丘海滩对于这款作为系列集大成之作的游戏来说，也是一个不错的内容。"
+  translation: "岩尾先生：有两个原因。一是我们想让本作与《宝可梦 太阳·月亮》有所区别，所以想在一定程度上改变玩法的手感，办法之一就是加入一些动作要素（不过不会因为玩法太难而让你无法推进）。另一个原因是，我们想比以前更突出阿罗拉地区的魅力，而我们知道用冲浪这个动作可以做到。我觉得，皮卡丘海滩对于这款作为系列集大成之作的游戏来说，也是一个不错的内容。"
   role: "answer"
 - type: "dialogue"
   speaker: "Pokemon.com"
@@ -213,27 +221,27 @@ parallel_items:
   role: "question"
 - type: "image"
   src: "/assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/necrozma_art.jpg"
-  alt: "光辉大神：奈克洛兹玛究极形态"
-  caption: "奈克洛兹玛（Necrozma）"
+  alt: "《宝可梦 究极之日·究极之月》传说宝可梦官方插画：奈克洛兹玛居中，左上为露奈雅拉，右下为索尔迦雷欧"
+  caption: "奈克洛兹玛与露奈雅拉、索尔迦雷欧官方插画"
 - type: "dialogue"
   speaker: "岩尾和昌"
   original: "Mr. Iwao: Since Team Rainbow Rocket only appears after you complete the main story, I wasn't too concerned with that, but I think we found a good balance with all of the other elements by placing Necrozma at the center of the story. The Legendary Pokémon that are featured on the game packages are also at the center of the story, which is really a “core” tradition of Pokémon games."
-  translation: "岩尾先生：因为彩虹火箭队只在通关主线剧情之后才会出现，我并没有太担心这一点；不过我认为，把奈克洛兹玛放在故事的中心，让其他所有要素达到了不错的平衡。印在游戏包装上的传说宝可梦同样处于故事的中心，这其实是宝可梦游戏“核心”的传统。"
+  translation: "岩尾先生：因为彩虹火箭队只在通关主线剧情之后才会出现，我并没有太担心这一点；不过我认为，把奈克洛兹玛放在故事的中心，让其他所有要素达到了不错的平衡。印在游戏包装上的传说的宝可梦同样处于故事的中心，这其实是宝可梦游戏“核心”的传统。"
   role: "answer"
 - type: "dialogue"
   speaker: "Pokemon.com"
   original: "Pokemon.com: Some players voiced a desire for more post-game content in Pokémon Sun and Pokémon Moon. Is that something you've expanded upon for Pokémon Ultra Sun and Pokémon Ultra Moon?"
-  translation: "Pokemon.com：一些玩家表示希望《宝可梦 太阳》《宝可梦 月亮》有更多通关后的内容。《究极之日》《究极之月》在这方面有扩充吗？"
+  translation: "Pokemon.com：一些玩家表示希望《宝可梦 太阳·月亮》有更多通关后的内容。《宝可梦 究极之日·究极之月》在这方面有扩充吗？"
   role: "question"
 - type: "dialogue"
   speaker: "岩尾和昌"
   original: "Mr. Iwao: The scenario featuring Team Rainbow Rocket is only accessible after the player completes the main game. We also have plenty of sub-events for players to enjoy, and there are plenty of rewards to be had for playing Mantine Surf and the Ultra Warp Ride, even after you finish the main story. It's my hope players will continue to spend lots of time enjoying the game after completing the main scenario."
-  translation: "岩尾先生：涉及彩虹火箭队的剧情，只有在玩家通关主线之后才能进入。我们还准备了很多支线事件供玩家享受，而且即使通关之后，玩巨翅飞鱼冲浪和Ultra Warp Ride也有很多奖励可以拿。我希望玩家在通关主线之后，也能继续花很多时间享受这款游戏。"
+  translation: "岩尾先生：涉及彩虹火箭队的剧情，只有在玩家通关主线之后才能进入。我们还准备了很多支线事件供玩家享受，而且即使通关之后，玩巨翅飞鱼冲浪和究极穿梭骑行也有很多奖励可以拿。我希望玩家在通关主线之后，也能继续花很多时间享受这款游戏。"
   role: "answer"
 - type: "heading"
   level: 2
   original: "Closing Thoughts"
-  translation: "结束语"
+  translation: "结语"
 - type: "dialogue"
   speaker: "Pokemon.com"
   original: "Pokemon.com: Where does the original creative spark for a new Pokémon game usually come from? What are the first things you work on when you get that spark?"
@@ -257,7 +265,7 @@ parallel_items:
 - type: "dialogue"
   speaker: "Pokemon.com"
   original: "Pokemon.com: With these games, what new features are you most excited for Pokémon Sun and Pokémon Moon players to experience?"
-  translation: "Pokemon.com：这两款游戏里有哪些新要素，是你们最希望《宝可梦 太阳》《宝可梦 月亮》的玩家去体验的？"
+  translation: "Pokemon.com：这两款游戏里有哪些新要素，是你们最希望《宝可梦 太阳·月亮》的玩家去体验的？"
   role: "question"
 - type: "dialogue"
   speaker: "岩尾和昌"
@@ -267,14 +275,12 @@ parallel_items:
 - type: "dialogue"
   speaker: "大森滋"
   original: "Mr. Ohmori: I'm most excited for players to get a chance to experience an all-new adventure in the Alola region with a different story from Pokémon Sun and Pokémon Moon, and, hopefully, fall in love with the Alola region even more."
-  translation: "大森先生：我最期待玩家有机会在阿罗拉地区体验一场与《宝可梦 太阳》《宝可梦 月亮》的故事不同的全新冒险，并且希望他们能更加爱上阿罗拉地区。"
+  translation: "大森先生：我最期待玩家有机会在阿罗拉地区体验一场与《宝可梦 太阳·月亮》故事不同的全新冒险，并且希望他们能更加爱上阿罗拉地区。"
   role: "answer"
 - type: "dialogue"
-  speaker: "Pokemon.com"
   original: "Many thanks to Mr. Iwao and Mr. Ohmori for taking the time to chat with us about their latest game."
   translation: "非常感谢岩尾先生和大森先生抽出时间，与我们聊他们的最新作品。"
-  role: "question"
-interviewee: Pokemon.com, 【章节导览】, 大森滋, 岩尾和昌
+interviewee: 大森滋、岩尾和昌
 source:
   title: Pokemon.com / PocketMonsters.net
   url: https://www.pokemon.com/us/pokemon-news/an-exclusive-interview-with-the-makers-of-pokemon-ultra-sun-and-pokemon-ultra-moon/

@@ -57,7 +57,7 @@ entities:
   - 任天堂
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
 - type: paragraph

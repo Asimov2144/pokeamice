@@ -38,7 +38,7 @@ source:
 original_link: https://www.gamesradar.com/heres-everything-pokemon-sun-moons-director-told-us-about-z-moves-the-12-hour-delay-and-life-itself/
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 entities:
   people:

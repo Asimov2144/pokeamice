@@ -9,7 +9,8 @@ publication: Game Informer (Ben Reeves 独家专访)
 source_kind: media_interview
 author: Ben Reeves / Game Informer
 translator: Poke Amice Studio
-interviewee: Game Informer, 增田顺一
+interviewee: 增田顺一
+original_lang: en
 toc: true
 toc_sticky: true
 parallel_view: translation
@@ -36,7 +37,7 @@ source:
   language: en
   source_type: media_interview
 original_link: https://gameinformer.com/b/features/archive/2017/08/17/pokemons-creators-on-the-anime-we-werent-really-sure-about-it.aspx
-summary: 2017年8月，Game Informer 赴东京专访 Game Freak 核心创始人增田顺一。在系列回顾专访中，增田顺一首次深层回顾了1997年《宝可梦》初代无印篇电视动画诞生的珍贵内幕：皮卡丘之所以能成为全球代表吉祥物，并非 Game Freak 最初的商业谋划，而是动画制作公司 OLM 根据日本小学生中‘常青森林抓到稀有皮卡丘’的狂热反响所极力举荐；解密宝可梦‘用自己的名字啼叫’的声效设定同样出自 OLM，当 Game Freak 众人试听大谷育江（Ikue Otani）充满灵性与可爱感的配音试音后欣然赞同；回忆初代动画开播当晚 Game Freak 全体员工围坐电视机前激动收看，以及火箭队经典二人组武藏与小次郎的诞生；并详述《超梦的逆袭》北美票房登顶引发的全球跨媒介轰动狂潮。
+summary: 2017 年 8 月，Game Informer 赴日探访 Game Freak 并采访增田顺一，谈及 1997 年开播的《宝可梦》电视动画。增田表示，选定皮卡丘作为小智搭档并非 Game Freak 主导，而是动画制作公司 OLM 鉴于皮卡丘在校园里的罕见度与人气提出的建议；让宝可梦说出自己名字的设定（由大谷育江为皮卡丘配音试录）以及火箭队武藏、小次郎二人组同样出自 OLM；增田还回忆了全社一起收看动画首播的经历，文章最后提及剧场版《超梦的逆袭》在北美创下的动画首映票房纪录。
 entities:
   people:
   - 增田顺一
@@ -44,6 +45,8 @@ entities:
   works:
   - 宝可梦 红·绿
   - 宝可梦 皮卡丘版
+workflow:
+  proofreading: manual-verified
 topics:
 - 海外媒体专访
 source_appendix: gi_2017_gamefreak_visit
@@ -54,11 +57,11 @@ parallel_items:
   translation: "宝可梦的创作者谈动画：“我们其实并不太确定”"
 - type: image
   image: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.jpg
-  alt: 初代宝可梦动画主角阵容：小智、皮卡丘、小霞、小刚与火箭队
-  caption: 1997年开播的《宝可梦》无印篇动画：小智与皮卡丘的结伴启程，将游戏热潮引爆为全球现象级跨媒体奇迹
+  alt: 《宝可梦》初代电视动画画面：小智蹲在地上，身旁是皮卡丘、小火龙、杰尼龟与妙蛙种子
+  caption: 1997 年开播的《宝可梦》初代电视动画画面：小智与皮卡丘、小火龙、杰尼龟、妙蛙种子同行。
 - speaker: Game Informer
   original: Pokémon Red and Blue (and Green in Japan) were highly successful. They are quality games that are well loved, but there was another factor that undeniably bolstered the success of the games and helped skyrocket the franchise to the juggernaut it is today. Our focus while visiting Game Freak in Japan was to learn the history of the video games, but we did have a few questions about the anime for Junichi Masuda.
-  translation: "《宝可梦 红／蓝》（日本为《红／绿》）取得了很大成功。它们是备受喜爱的优秀游戏，但还有另一个因素无可否认地助推了游戏的成功，让这个系列成长为今天的庞然大物。我们这次造访日本 GAME FREAK 的重点是了解电子游戏的历史，但也向增田顺一问了几个关于动画的问题。"
+  translation: "《宝可梦 红·蓝》（日本为《红·绿》）取得了巨大成功。它们是深受喜爱的优秀游戏，但还有另一个因素同样助推了游戏的成功，并促使这个系列一路成长为今天的庞然大物。我们这次造访日本 Game Freak 的重点是了解电子游戏的历史，但也向增田顺一问了几个关于动画的问题。"
   role: question
 - type: heading
   level: 3
@@ -70,7 +73,7 @@ parallel_items:
   role: question
 - speaker: 增田顺一
   original: '"Probably thanks to Pikachu being in the anime and being Ash’s partner," Masuda says.'
-  translation: “这恐怕要归功于皮卡丘在动画中出场，并且成为了主角小智无可替代的搭档伙伴。”增田顺一先生回答道。
+  translation: “大概是因为皮卡丘在动画里登场，并且成了小智的搭档吧。”增田说道。
   role: answer
 - speaker: Game Informer
   original: It wasn't Game Freak's decision to make Pikachu the face of the brand, he just sort of fell into it. It was the production company, OLM Inc., that made the anime who recognized the adorable electric rat's potential.
@@ -111,9 +114,9 @@ parallel_items:
 - type: heading
   level: 3
   original: 'The Global Sensation: Mewtwo Strikes Back and Historic Box Office Records'
-  translation: 全球热浪：剧场版《超梦的逆袭》破纪录的票房奇迹
+  translation: 全球热潮：《超梦的逆袭》与历史性的票房纪录
 - speaker: Game Informer
   original: 'The anime made its way to North America in 1998, and quickly found an audience. The first Pokémon movie, appropriately titled Pokémon: The First Movie - Mewtwo Strikes Back, actually held the record for highest grossing opening for an animated film until it was beaten by Toy Story 2 two weeks later. The anime is still going strong today with adaptations of every mainline game and a new movie, recounting the events of the beginning of the anime, coming to American theatres in November.'
-  translation: "1998年，动画登陆北美，很快拥有了观众。首部剧场版《宝可梦 剧场版：超梦的逆袭》曾保持动画电影首映票房最高纪录，两周后被《玩具总动员2》超越。如今动画依然强劲，每一部正传游戏都有对应的改编，讲述动画开端故事的新电影也将于11月在美国上映。"
+  translation: "1998 年，动画登陆北美并迅速收获了大批观众。首部剧场版《宝可梦剧场版：超梦的逆袭》甚至曾保持动画电影首映票房最高纪录，直到两周后才被《玩具总动员 2》超越。如今动画依然长盛不衰，每一代正统游戏都有对应的动画改编，讲述动画开端故事的新剧场版也将于 11 月在美国院线上映。"
   role: question
 ---

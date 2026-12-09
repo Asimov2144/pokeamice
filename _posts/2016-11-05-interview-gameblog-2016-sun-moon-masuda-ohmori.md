@@ -63,12 +63,12 @@ entities:
     - Gameblog
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
   - type: paragraph
     original: "C'est dans les locaux Londoniens de la Pokémon Company, affublés d'un élégant collier à fleurs, que nous avons eu l'immense honneur de rencontrer Junichi Masuda et Shigeru Ohmori, respectivement Producteur et Directeur sur Pokémon Soleil et Pokémon Lune."
-    translation: 在 The Pokémon Company 位于伦敦的办公室里，戴着雅致的花环，我们非常荣幸地见到了增田顺一与大森滋——他们分别担任《宝可梦 太阳》与《宝可梦 月亮》的制作人与总监。
+    translation: 在 The Pokémon Company 位于伦敦的办公室里，戴着雅致的花环，我们非常荣幸地见到了增田顺一与大森滋——他们分别担任《宝可梦 太阳·月亮》的制作人与总监。
   - type: paragraph
     original: "Le Pokédex a déjà leaké sur les internets, mais Ohmori-san nous en dévoile plus sur l'univers de Pokémon Soleil et Lune et sur l'importance, selon lui, de créer un écosystème cohérent."
     translation: 尽管本作的宝可梦图鉴此前已在网络上遭到泄露，但大森先生还是向我们透露了更多关于《宝可梦 太阳·月亮》世界观的细节，并阐释了他为何认为构建一个合乎逻辑的生态系统至关重要。

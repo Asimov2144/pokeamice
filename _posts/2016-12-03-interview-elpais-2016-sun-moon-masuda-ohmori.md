@@ -60,7 +60,7 @@ entities:
   - Niantic
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
 - type: paragraph
@@ -105,7 +105,7 @@ parallel_items:
   role: question
   chapter: 走访夏威夷，构筑阿罗拉地区
   original: 'P. El nuevo juego de Pokémon se ambienta en un archipiélago caribeño ficticio llamado Alola. Ustedes y el equipo de artistas viajaron a Hawaii para empaparse del ambiente. ¿Qué se encontraron allí?'
-  translation: '《宝可梦》新作将舞台设在名为阿罗拉的虚构加勒比风格群岛。二位和美术团队曾前往夏威夷沉浸式采风，你们在那里见到了什么？'
+  translation: '《宝可梦》新作将舞台设在名为阿罗拉的虚构加勒比风格群岛。二位和美术团队曾前往夏威夷实地感受当地氛围，你们在那里见到了什么？'
 - type: paragraph
   role: answer
   speaker: 增田顺一
