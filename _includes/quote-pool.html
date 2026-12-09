@@ -16,11 +16,11 @@ with `where`, so a thousand quotes cost one pass over the library.
   {%- assign qp_stem = qp_post.path | split: "/" | last | remove: ".md" -%}
   {%- assign qp_hits = qp_list | where: "post", qp_stem -%}
   {%- if qp_hits.size == 0 -%}{%- continue -%}{%- endif -%}
-  {%- assign qp_cover = qp_post.image | default: qp_post.featured_image | default: "" -%}
+  {%- assign qp_cover = qp_post.image | default: qp_post.featured_image | default: qp_post.hero_image | default: "" -%}
   {%- if qp_cover == "" -%}
     {%- assign qp_items = qp_post.translation_segments | default: qp_post.parallel_items -%}
     {%- if qp_items -%}
-      {%- assign qp_pics = qp_items | where: "type", "image" -%}
+      {%- assign qp_pics = qp_items | where: "type", "image" | where_exp: "i", "i.hidden != true" -%}
       {%- assign qp_pic = qp_pics.first.image | default: qp_pics.first.src | default: qp_pics.first.original | default: "" -%}
       {%- if qp_pic != "" -%}{%- assign qp_cover = qp_pic -%}{%- endif -%}
     {%- endif -%}

@@ -65,7 +65,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-4-pokewalker-493-following/001.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』4. 「かがくのちからって すげえ」〜 6. 昔といまのポケモンプレイヤーに_001
+  alt: 社长问《宝可梦 心金·魂银》第4章配图 1
 - speaker: 岩田聪
   original: 『ファイアレッド・リーフグリーン』のときは初めて『ポケモン』をはじめる人のためにはとてもすばらしいソフトだと思う一方で、ゲームボーイアドバンスにハードが変わるのに昔と同じではいけないんじゃないかと思って、それでまるで押し売りのように、できたてのワイヤレスアダプタを石原さんに見せに行ったんですよね。
   translation: "做《火红·叶绿》时，我一方面觉得对初次接触《宝可梦》的玩家来说，这是一款非常出色的软件；但另一方面，既然主机换成了Game Boy Advance，总不能还跟过去一模一样吧。于是我简直像上门强行推销似的，把刚做出来的无线适配器拿去给石原先生看了。"
@@ -73,7 +73,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-4-pokewalker-493-following/002.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』4. 「かがくのちからって すげえ」〜 6. 昔といまのポケモンプレイヤーに_002
+  alt: 社长问《宝可梦 心金·魂银》第4章配图 2
 - speaker: 石原恒和
   original: そうでした（笑）。
   translation: "确实如此（笑）。"
@@ -110,7 +110,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-4-pokewalker-493-following/003.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』4. 「かがくのちからって すげえ」〜 6. 昔といまのポケモンプレイヤーに_003
+  alt: 社长问《宝可梦 心金·魂银》第4章配图 3
 - speaker: 石原恒和
   original: なるほど。
   translation: 原来如此。
@@ -157,7 +157,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-4-pokewalker-493-following/004.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』4. 「かがくのちからって すげえ」〜 6. 昔といまのポケモンプレイヤーに_004
+  alt: 社长问《宝可梦 心金·魂银》第4章配图 4
 - speaker: 岩田聪
   original: 石原さん、犬を飼われていますから、散歩の習慣はもともとあるんでしたよね。
   translation: "石原先生养了狗，本来就有散步的习惯吧。"
@@ -193,7 +193,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-4-pokewalker-493-following/005.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』4. 「かがくのちからって すげえ」〜 6. 昔といまのポケモンプレイヤーに_005
+  alt: 社长问《宝可梦 心金·魂银》第4章配图 5
 - speaker: 岩田聪
   original: そこで、石原さんから「これって『ポケットピカチュウ』の生まれかわりになりませんか？」と言われたんですよね。わたしたちが「生活リズム計」をつくっているときは、『ポケットピカチュウ』のことは完全に忘れていたわけです。歩数というネタは共通なんですけど、生まれてきた経路がまったく違っていましたし、開発スタッフもかぶっていませんでしたから。石原さんから提案していただいてはじめて、「そのとおりだ」と気付いたんですね。いろんな開発をしていると、ときどき、「無関係だ」と思い込んでいたものがふとしたことでつながるという妙なことが起こるんですが、そういうところに新しい可能性が隠れていることが多いような気がするんです。
   translation: "于是石原先生就问我：‘这能不能做成《口袋皮卡丘》的转世新生呢？’我们做‘生活节奏计’时，早已把《口袋皮卡丘》忘到脑后去了。虽然同样围绕‘步数’做文章，但两者的诞生路径截然不同，开发成员也没有重合。直到石原先生这一提议，我才恍然大悟‘确实如此’。搞各种开发时，偶尔会发生奇妙的事——原本以为‘毫无关联’的东西，因为某个契机突然连到了一起。我觉得，新的可能性往往就藏在这种地方。"
@@ -210,7 +210,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-4-pokewalker-493-following/006.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』4. 「かがくのちからって すげえ」〜 6. 昔といまのポケモンプレイヤーに_006
+  alt: 社长问《宝可梦 心金·魂银》第4章配图 6
 - original: 5. 欲張り仕様
   translation: 5. 贪心的规格
   note: 章节标题，暗示本段讨论功能丰富、要求高的设计。

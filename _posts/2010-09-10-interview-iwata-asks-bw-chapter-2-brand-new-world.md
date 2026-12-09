@@ -95,7 +95,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/001.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』2. 一新されたポケモンの世界_001
+  alt: 社长问《宝可梦 黑·白》第2章配图 1
 - speaker: 增田顺一
   original: そうです。
   translation: 正是。
@@ -118,7 +118,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/002.jpg
-  alt: ヒウンシティ
+  alt: 飞云市游戏画面
 - speaker: 增田顺一
   original: はい。ニューヨークをモチーフにしました。
   translation: 是的，这次以纽约为原型。
@@ -176,7 +176,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/003.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』2. 一新されたポケモンの世界_003
+  alt: 社长问《宝可梦 黑·白》第2章配图 2
 - speaker: 岩田聪
   original: ストーリーをクリアするということは『ポケモン』全体の遊びの一部ですけど、そこは多くの人に遊びきってもらいたいと考えたわけですね。
   translation: 通关主线虽只是《宝可梦》全部玩法的一部分，但你们希望尽量让更多人都能顺利打通。
@@ -187,7 +187,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/004.jpg
-  alt: イッシュ地方
+  alt: 合众地区地图
 - speaker: 岩田聪
   original: どうして「イッシュ」なんですか？
   translation: 为什么叫“合众”（日文名Isshu）呢？
@@ -239,7 +239,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/005.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』2. 一新されたポケモンの世界_005
+  alt: 社长问《宝可梦 黑·白》第2章配图 3
 - speaker: 岩田聪
   original: 実際にポケモンのデザインをする人たちは動物園に行って、実際の動物を観察したりしてネタを仕入れるそうですね。
   translation: 听说负责宝可梦设计的人员还会跑去动物园，观察真实动物来找灵感？
@@ -319,7 +319,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/006.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』2. 一新されたポケモンの世界_006
+  alt: 社长问《宝可梦 黑·白》第2章配图 4
 - speaker: 增田顺一
   original: そうなんだと思います。やっぱりひとつのイメージにまとまっていきますので。
   translation: 我想正是如此，最终都会收束成统一的观感。

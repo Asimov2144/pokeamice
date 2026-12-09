@@ -75,7 +75,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-5-new-world-new-encounters/001.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』5. 新しい世界、新しい出会い_001
+  alt: 社长问《宝可梦 黑·白》第5章配图 1
 - speaker: 岩田聪
   original: いち早く感想を聞きたいんですね。
   translation: 您是迫不及待想听大家的感想了啊。
@@ -110,7 +110,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-5-new-world-new-encounters/002.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』5. 新しい世界、新しい出会い_002
+  alt: 社长问《宝可梦 黑·白》第5章配图 2
 - speaker: 增田顺一
   original: 家族みんなでやっても、「こんなヤツが出た」とか、全員知らない状態なので、けっこう楽しめると思うんです。タイプにしてもそうですし。
   translation: 就算全家人一起玩，因为谁都不认识这些新面孔，会不断冒出“哎呀蹦出个这样的家伙！”之类的惊喜，属性克制也得重新摸索，肯定挺好玩。
@@ -170,7 +170,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-5-new-world-new-encounters/003.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』5. 新しい世界、新しい出会い_003
+  alt: 社长问《宝可梦 黑·白》第5章配图 3
 - speaker: 岩田聪
   original: かんたんに遊びつくすことなんかできっこない感じがわたしにもしているんです。
   translation: 我也觉得，想轻松玩透恐怕是不可能的。
@@ -202,7 +202,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-5-new-world-new-encounters/004.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』5. 新しい世界、新しい出会い_004
+  alt: 社长问《宝可梦 黑·白》第5章配图 4
 - speaker: 众人
   original: ありがとうございました。
   translation: 非常感谢。

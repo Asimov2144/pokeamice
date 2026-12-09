@@ -49,15 +49,28 @@ kept on the turns even though the presentation around them is new.
   page can name one with `hero_image`, or refuse one with `hero: false`.
 {%- endcomment -%}
 {% assign hero = nil %}
+{% assign hero_custom_src = nil %}
 {% unless page.hero == false %}
-  {% for candidate in items %}
-    {% if candidate.type == "image" %}
-      {% assign hero_path = candidate.image | default: candidate.src | default: candidate.replacement | default: candidate.original | default: "" | downcase %}
-      {% unless hero_path contains ".gif" %}{% assign hero = candidate %}{% break %}{% endunless %}
-    {% elsif candidate.role %}
-      {% break %}
-    {% endif %}
-  {% endfor %}
+  {% if page.hero_image %}
+    {% for candidate in items %}
+      {% if candidate.type == "image" and candidate.hidden != true %}
+        {% assign c_src = candidate.image | default: candidate.src | default: candidate.replacement | default: candidate.original | default: "" %}
+        {% if c_src == page.hero_image %}{% assign hero = candidate %}{% break %}{% endif %}
+      {% endif %}
+    {% endfor %}
+    {% unless hero %}{% assign hero_custom_src = page.hero_image %}{% endunless %}
+  {% else %}
+    {% for candidate in items %}
+      {% if candidate.type == "image" %}
+        {% unless candidate.hidden == true or candidate.hero == false %}
+          {% assign hero_path = candidate.image | default: candidate.src | default: candidate.replacement | default: candidate.original | default: "" | downcase %}
+          {% unless hero_path contains ".gif" %}{% assign hero = candidate %}{% break %}{% endunless %}
+        {% endunless %}
+      {% elsif candidate.role %}
+        {% break %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
 {% endunless %}
 {% include interview-source.html %}
 {% assign record_people = page.interviewee | default: "未标注" %}
@@ -124,6 +137,7 @@ kept on the turns even though the presentation around them is new.
 {% assign contents = "" | split: "" %}
 {% unless is_technical or is_scan %}
   {% for item in items %}
+    {% if item.hidden == true %}{% continue %}{% endif %}
     {% assign c_type = item.type | default: "paragraph" %}
     {% if c_type == "heading" or c_type == "header" %}
       {% assign c_next = items[forloop.index] %}
@@ -284,9 +298,14 @@ kept on the turns even though the presentation around them is new.
     {%- comment -%} The photograph is the cover, not an attachment. {%- endcomment -%}
     {% if hero %}
       {% assign hero_src = hero.image | default: hero.src | default: hero.replacement | default: hero.original %}
+      {% assign hero_cap_orig = hero.caption_original | default: hero.original_caption %}
       <figure class="ed-hero">
-        <img src="{{ hero_src | relative_url }}" alt="{{ hero.alt | default: hero.caption | default: page.title | escape }}" decoding="async">
-        {% if hero.caption %}<figcaption>{{ hero.caption }}{% if hero.caption_original %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ hero.caption_original }}</span>{% endif %}</figcaption>{% endif %}
+        <img src="{{ hero_src | relative_url }}" alt="{{ hero.alt | default: hero.caption | default: page.title | escape }}" fetchpriority="high" decoding="async">
+        {% if hero.caption %}<figcaption>{{ hero.caption }}{% if hero_cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ hero_cap_orig }}</span>{% endif %}</figcaption>{% endif %}
+      </figure>
+    {% elsif hero_custom_src %}
+      <figure class="ed-hero">
+        <img src="{{ hero_custom_src | relative_url }}" alt="{{ page.title | escape }}" fetchpriority="high" decoding="async">
       </figure>
     {% endif %}
 
@@ -312,20 +331,83 @@ kept on the turns even though the presentation around them is new.
     <div class="ed-body parallel-text parallel-text--web-article" id="parallel-reading">
       {% assign chapter = 0 %}
       {% assign lead_done = false %}
+      {% assign fig_run_rem = 0 %}
+      {% assign fig_run_shared = false %}
       {% for item in items %}
+        {% if item.hidden == true %}{% continue %}{% endif %}
         {% assign item_type = item.type | default: "paragraph" %}
 
         {% if item_type == "image" %}
-          {% if item != hero %}
-            {% assign src = item.image | default: item.src | default: item.replacement | default: item.original %}
-            {% if item.pair == "start" %}<div class="ed-figure-row">{% endif %}
-            {% if src %}
+          {% assign src = item.image | default: item.src | default: item.replacement | default: item.original %}
+          {% if item != hero and src %}
+            {% assign cap_orig = item.caption_original | default: item.original_caption %}
+            {% if item.pair %}
+              {% if item.pair == "start" %}<div class="ed-figure-row">{% endif %}
               <figure class="ed-figure">
                 <img src="{{ src | relative_url }}" alt="{{ item.alt | default: item.caption | default: page.title | escape }}" loading="lazy" decoding="async">
-                {% if item.caption %}<figcaption>{{ item.caption }}{% if item.caption_original %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ item.caption_original }}</span>{% endif %}</figcaption>{% endif %}
+                {% if item.caption %}<figcaption>{{ item.caption }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
               </figure>
+              {% if item.pair == "end" %}</div>{% endif %}
+            {% else %}
+              {% if fig_run_rem == 0 %}
+                {% assign run_cnt = 0 %}
+                {% assign run_caps = 0 %}
+                {% assign run_last_cap = false %}
+                {% assign look_idx = forloop.index0 %}
+                {% for probe in items offset: look_idx %}
+                  {% if probe.hidden == true %}{% continue %}{% endif %}
+                  {% assign p_type = probe.type | default: "paragraph" %}
+                  {% if p_type != "image" or probe.pair %}{% break %}{% endif %}
+                  {% assign p_src = probe.image | default: probe.src | default: probe.replacement | default: probe.original %}
+                  {% if probe != hero and p_src %}
+                    {% assign run_cnt = run_cnt | plus: 1 %}
+                    {% if probe.caption and probe.caption != "" %}
+                      {% assign run_caps = run_caps | plus: 1 %}
+                      {% assign run_last_cap = true %}
+                    {% else %}
+                      {% assign run_last_cap = false %}
+                    {% endif %}
+                  {% endif %}
+                {% endfor %}
+                {% if run_cnt >= 2 %}
+                  {% assign fig_run_rem = run_cnt %}
+                  {% assign fig_run_shared = false %}
+                  {% if run_caps == 1 and run_last_cap %}{% assign fig_run_shared = true %}{% endif %}
+                  {% if run_cnt == 2 or run_cnt == 4 %}{% assign fig_cols = "2" %}
+                  {% elsif run_cnt == 3 or run_cnt == 6 %}{% assign fig_cols = "3" %}
+                  {% else %}{% assign fig_cols = "auto" %}{% endif %}
+                  {% if fig_run_shared %}
+                    <figure class="ed-figure ed-figure--group"><div class="ed-figure-grid ed-figure-grid--{{ fig_cols }}">
+                  {% else %}
+                    <div class="ed-figure-grid ed-figure-grid--{{ fig_cols }}{% if run_caps > 0 %} ed-figure-grid--captioned{% endif %}">
+                  {% endif %}
+                {% endif %}
+              {% endif %}
+              {% if fig_run_rem > 0 %}
+                {% if fig_run_shared %}
+                  <div class="ed-figure-grid__item"><img src="{{ src | relative_url }}" alt="{{ item.alt | default: item.caption | default: page.title | escape }}" loading="lazy" decoding="async"></div>
+                {% else %}
+                  <figure class="ed-figure">
+                    <img src="{{ src | relative_url }}" alt="{{ item.alt | default: item.caption | default: page.title | escape }}" loading="lazy" decoding="async">
+                    {% if item.caption %}<figcaption>{{ item.caption }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
+                  </figure>
+                {% endif %}
+                {% assign fig_run_rem = fig_run_rem | minus: 1 %}
+                {% if fig_run_rem == 0 %}
+                  {% if fig_run_shared %}
+                    </div>{% if item.caption %}<figcaption>{{ item.caption }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}</figure>
+                  {% else %}
+                    </div>
+                  {% endif %}
+                  {% assign fig_run_shared = false %}
+                {% endif %}
+              {% else %}
+                <figure class="ed-figure">
+                  <img src="{{ src | relative_url }}" alt="{{ item.alt | default: item.caption | default: page.title | escape }}" loading="lazy" decoding="async">
+                  {% if item.caption %}<figcaption>{{ item.caption }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
+                </figure>
+              {% endif %}
             {% endif %}
-            {% if item.pair == "end" %}</div>{% endif %}
           {% endif %}
 
         {% elsif item_type == "heading" or item_type == "header" %}

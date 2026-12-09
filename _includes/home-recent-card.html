@@ -12,12 +12,12 @@ the cover is the entry's own picture, else the collection's tile or the first pe
 {% elsif p.layout == "interview-editorial" or p.layout == "parallel-translation" or rc_arch == "interview_translation" or p.categories contains "访谈翻译" %}{% assign rc_type = "访谈翻译" %}{% assign rc_key = "interview" %}{% assign rc_icon = "fa-comments" %}
 {% elsif rc_arch == "gamefreak_director_column" or rc_arch == "gamefreak_masuda_lineblog" or rc_arch == "gamefreak_legacy_blog" %}{% assign rc_type = "Game Freak 博客" %}{% assign rc_key = "blog" %}{% assign rc_icon = "fa-pen-nib" %}
 {% elsif p.categories contains "文档" %}{% assign rc_type = "文档" %}{% assign rc_key = "doc" %}{% assign rc_icon = "fa-file" %}{% endif %}
-{% assign rc_cover = p.image | default: p.featured_image | default: "" %}
+{% assign rc_cover = p.image | default: p.featured_image | default: p.hero_image | default: "" %}
 {% if p.translation_segments %}
   {% assign rc_plates = p.translation_segments | where: "type", "image" %}
   {% if rc_plates.first.image %}{% assign rc_cover = rc_plates.first.image %}{% endif %}
 {% elsif rc_cover == "" and p.parallel_items %}
-  {% assign rc_pics = p.parallel_items | where: "type", "image" %}
+  {% assign rc_pics = p.parallel_items | where: "type", "image" | where_exp: "i", "i.hidden != true" %}
   {% assign rc_pic = rc_pics.first.image | default: rc_pics.first.src | default: rc_pics.first.original | default: "" %}
   {% if rc_pic != "" %}{% assign rc_cover = rc_pic %}{% endif %}
 {% endif %}

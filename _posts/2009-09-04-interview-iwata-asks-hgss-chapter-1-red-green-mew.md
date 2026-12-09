@@ -88,7 +88,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-1-red-green-mew/001.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』1. 最終電車に間に合った『ポケモン』_001
+  alt: 社长问《宝可梦 心金·魂银》第1章配图 1
 - speaker: 岩田聪
   original: 『ポケモン』の企画がスタートしたのが・・・。
   translation: 《宝可梦》的企划启动是在……
@@ -116,7 +116,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-1-red-green-mew/nintendo_photo01.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』1. 最終電車に間に合った『ポケモン』_nintendo_photo01
+  alt: 社长问《宝可梦 心金·魂银》第1章访谈现场照片
 - speaker: 岩田聪
   original: しかも、その頃は「ゲームボーイはもう終わったんじゃないか」という空気が微妙に流れていましたよね。
   translation: 而且，那时隐约弥漫着一种“Game Boy是不是快到头了”的气氛呢。
@@ -173,7 +173,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-1-red-green-mew/002.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』1. 最終電車に間に合った『ポケモン』_002
+  alt: 社长问《宝可梦 心金·魂银》第1章配图 2
 - speaker: 石原恒和
   original: ひとつは口コミの力だと思います。９６年の当時は、インターネットを使って個人でブログを書くような時代でもなかったんですけど、口コミで『ポケモン』の面白さがどんどん伝わっていったように思います。それに、「コロコロコミック」を中心としたメディアの力が、人気を加速させたというのもすごく実感しました。さらに、最後、イタズラのように森本くんが仕組んだミュウが・・・。※7
   translation: 一是口碑的力量。1996年还不是个人上网写博客的时代，但《宝可梦》的乐趣就这样口口相传地扩散开了。另外我也深切感受到，以《快乐快乐月刊》为核心的媒体力量大大加速了人气发酵。还有最后，森本君像恶作剧似的藏进去的那只梦幻……※7
@@ -189,7 +189,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-1-red-green-mew/003.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』1. 最終電車に間に合った『ポケモン』_003
+  alt: 社长问《宝可梦 心金·魂银》第1章配图 3
 - speaker: 森本茂树
   original: ミュウは最後の最後で入れたんです。そもそもカートリッジの中はパンパンで何も入らないような状態だったんですけど、製品版には入らないデバッグのためのプログラムを抜いたので、そこに３００バイトのわずかな隙間ができたんです。ここにミュウが入るんじゃないかと。もう、いまでは考えられないようなことをやってしまいました。
   translation: 梦幻是在最后关头塞进去的。卡带里原本早就塞得满满当当、什么都放不下了，但把不会带入正式版的调试程序撤掉之后，腾出了区区300字节的缝隙。我就想，这里说不定能塞进一只梦幻。现在想想，真是干了件如今不敢想象的事。
@@ -228,7 +228,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-1-red-green-mew/004.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』1. 最終電車に間に合った『ポケモン』_004
+  alt: 社长问《宝可梦 心金·魂银》第1章配图 4
 - speaker: 岩田聪
   original: 本当に何が変えるかわからないですよね。
   translation: 真是什么事会扭转局面，谁也料不到呢。

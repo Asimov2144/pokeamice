@@ -98,7 +98,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium/001.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』3. 社長にしておくにはもったいない_001
+  alt: 社长问《宝可梦 心金·魂银》第3章配图 1
 - speaker: 岩田聪
   original: はい（笑）。ＮＩＮＴＥＮＤＯ６４で『ポケモンスタジアム』を出すことになって、まず『赤・緑』のバトルのロジックを解析して、宮本（茂）さんたちのチームに渡さなきゃいけないんですけど、当然のことながら仕様書なんかありませんでしたから・・・。
   translation: 是的（笑）。决定在NINTENDO 64上推出《宝可梦竞技场》时，得先把《红·绿》的对战逻辑解析出来交给宫本（茂）先生的团队，可理所当然地，规格说明书之类的压根没有……
@@ -135,7 +135,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium/002.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』3. 社長にしておくにはもったいない_002
+  alt: 社长问《宝可梦 心金·魂银》第3章配图 2
 - speaker: 石原恒和
   original: さほど高級な言語を使っているわけでもない、ゲームボーイのソースを全部読んで、どことどこがつながっているということを理解できる人はそうそういないと思っていたんです。だから、岩田さんがそれを全部読んで、『赤・緑』のローカライズの方針と、Ｎ６４でバトルを動くためのしかけを全部書き直して、つくってもらったというのが、なんとも驚きで・・・。
   translation: 我原本觉得，那甚至算不上用什么高级语言写的Game Boy源代码，能从头读完并弄清各处关联的人寥寥无几。没想到岩田先生不仅通读了全部代码，还制定了《红·绿》的本地化方针，并把让对战在N64上运行的整套机制全部重写做出来，实在太惊人了……
@@ -202,7 +202,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium/003.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』3. 社長にしておくにはもったいない_003
+  alt: 社长问《宝可梦 心金·魂银》第3章配图 3
 - speaker: 岩田聪
   original: たぶんその頃だと思うんですけど、『ポケモン』が続くための必要なことを、石原さんが書き出していたのを、わたしは覚えてるんです。
   translation: 大概就是那个时候吧，我记得石原先生专门列过一张清单，写下让《宝可梦》延续下去所必需的条件。

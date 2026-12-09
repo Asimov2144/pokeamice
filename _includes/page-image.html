@@ -17,12 +17,12 @@ an absolute URL, "" when there is none) and pi_w / pi_h when the size is known.
 {%- assign pi_w = nil -%}
 {%- assign pi_h = nil -%}
 {%- if page.collection == "posts" -%}
-  {%- assign pi_src = page.image | default: page.featured_image | default: "" -%}
+  {%- assign pi_src = page.image | default: page.featured_image | default: page.hero_image | default: "" -%}
   {%- if page.translation_segments -%}
     {%- assign pi_plates = page.translation_segments | where: "type", "image" -%}
     {%- if pi_plates.first.image -%}{%- assign pi_src = pi_plates.first.image -%}{%- endif -%}
   {%- elsif pi_src == "" and page.parallel_items -%}
-    {%- assign pi_pics = page.parallel_items | where: "type", "image" -%}
+    {%- assign pi_pics = page.parallel_items | where: "type", "image" | where_exp: "i", "i.hidden != true" -%}
     {%- assign pi_pic = pi_pics.first.image | default: pi_pics.first.src | default: pi_pics.first.original | default: "" -%}
     {%- if pi_pic != "" -%}{%- assign pi_src = pi_pic -%}{%- endif -%}
   {%- endif -%}

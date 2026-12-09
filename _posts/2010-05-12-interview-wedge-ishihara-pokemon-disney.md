@@ -64,7 +64,7 @@ parallel_items:
   translation: 过去 15 年里，日本经济或许停滞不前，但至少孕育出了宝可梦并将其推向世界，为孩子们的掌中带来了令人着迷的乐趣。不知不觉间，宝可梦已成为代表日本的品牌与标志性角色。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/001.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 株式会社ポケモン代表取締役社長 石原恒和氏
   translation: 株式会社宝可梦代表董事社长 石原恒和先生
 - original: この対談シリーズを企画し、セットしてくださる浜野保樹さんは、「ただ単にキャラクターを定着させただけでなく、著作権とブランド管理に努力を傾け、ビジネスとして巨大な成功を収めた」ところに、今回の対談相手、石原恒和さん（ポケモン総合プロデューサー、株式会社ポケモン 代表取締役社長）の類稀なる才能を見る。
@@ -159,7 +159,7 @@ parallel_items:
   translation: 宝可梦始于 1996 年发售的游戏软件《宝可梦 红·绿》。没过多久，电视动画开播，宝可梦卡牌游戏面世，接着又决定拍剧场版电影，并一路掀起了全球热潮。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/002.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 2009年9月に発売されたDS用ゲームソフト
   translation: 2009 年 9 月发售的 DS 游戏软件
 - original: 『ポケットモンスター ハートゴールド』
@@ -257,7 +257,7 @@ parallel_items:
   translation: 黑泽明导演似乎也曾有过类似的经历（注：浜野先生与已故黑泽导演的渊源请参见本系列上一期）。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/003.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 東京大学新領域創成科教授の浜野保樹氏
   translation: 东京大学新领域创成科教授浜野保树
 - original: 気づいたら海外の人たちが自分の映画を見ていて、自分のことを映画人の誰も彼もが知っていた、っていう現実。これに初めて直面したときは、「やはり大きな衝撃だった」と言っています。石原さんを見舞ったものも似たような衝撃だったのじゃないか。
@@ -341,7 +341,7 @@ parallel_items:
   translation: 上期内容：“宝可梦与迪士尼的共同点与不同点”
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/004.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 浜松町近くのポケモンセンタートウキョー
   translation: 滨松町附近的宝可梦中心 TOKYO
 - original: それはそうと、「ポケモンセンター」っていう、ポケモンの関連商品が買えるお店がありますが、直営店を出すっていうのは、そんなに簡単じゃないと思う。お店を作った動機は?
@@ -410,7 +410,7 @@ parallel_items:
   translation: 一般来说，系列电影的人气都会逐年走低，宝可梦却反而节节攀升，这也是一大特色。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/005.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 映画第1作 『劇場版ポケットモンスター ミュウツーの逆襲』（1988年）
   translation: 电影第 1 作《剧场版宝可梦 超梦的逆袭》（1988 年）
   note: 原文年份有误，实际应为 1998 年。
@@ -436,7 +436,7 @@ parallel_items:
   translation: 在电影院赠送宝可梦
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/006.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 2010年7月10月公開 映画『幻影の覇者 ゾロアーク』の上映館では
   translation: 2010 年 7 月 10 日上映的电影《幻影的霸者 索罗亚克》的放映影院中
   note: 《幻影的霸者 索罗亚克》为 2010 年上映的宝可梦剧场版动画（原文“7月10月”为“7月10日”之误植）。
@@ -488,7 +488,7 @@ parallel_items:
   translation: 家门前就是大海，沉迷围棋与将棋的童年
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/007.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 社内会議室で微笑む石原氏
   translation: 在公司会议室微笑的石原先生
 - original: 司会 ずっと伺っていますと、子供の気持ちをつかもうとする意欲が石原さんには強くありますね。当たり前だとおっしゃるかもしれませんが…。ご自身の子供時代というとどんなだったんですか。三重県のご出身ですが。
@@ -579,10 +579,10 @@ parallel_items:
   translation: 深受老少喜爱的宝可梦里确实没有那类场景，但若问是不是连一丝邪气或“毒”都荡然无存，我反倒认为，适度保留一些是必不可少的。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/008.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/009.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 1996年に発売されたゲームボーイソフト
   translation: 1996 年发售的 Game Boy 软件
 - original: 『ポケットモンスター 赤・緑』
@@ -681,7 +681,7 @@ parallel_items:
   translation: 尤其如今日本儿童数量不断减少，宝可梦却依然取得了巨大成功——没有沦为昙花一现的虚花，而是坚守道德底线，长久地赢得世人喜爱，这真是令人倍感鼓舞的事。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/010.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 手を合わせる株式会社ポケモン社長・CEOの石原氏
   translation: 双手合拢的株式会社宝可梦社长兼 CEO 石原先生
 - original: いまのゲーム機は、ワイヤレス高速インターネットでサーバーと接続できるようになっています。これを使って、すごく遠隔の相手、例えばポルトガルの子供と、日本の子供がポケモンの交換をしたりしている。
@@ -714,7 +714,7 @@ parallel_items:
   translation: 说到语言壁垒，每一只宝可梦都有自己的名字，而且名字往往就是它的叫声，因此我们彻底排查了每个名字在各国语言中可能带有的含义——绝不能产生伦理上不妥的歧义，更不能触犯宗教禁忌。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/011.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 会議室に飾られたたくさんのぬいぐるみを背景に語る石原氏
   translation: 在摆满玩偶的会议室里侃侃而谈的石原先生
 - original: ポッチャマ
@@ -803,7 +803,7 @@ parallel_items:
   translation: 第二阶段则是每周召开的版权会议，我们在这上面投入了大量时间。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/012.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 愛らしいポケモン「ピカチュウ」
   translation: 惹人喜爱的宝可梦“皮卡丘”
 - original: 例えばマグカップにピカチュウの絵を載せた商品が、承認を得たいと持ち込まれたとしますよね。そのとき僕ら、ここにピカチュウがいないといけない必然性について、問いを立てます。
@@ -879,7 +879,7 @@ parallel_items:
   translation: 嗯，今天算是再次印证了像石原先生这样的人有多么难得。您从最初的起点——甚至可以说在宝可梦诞生之前——便投身其中，对每一步发展都全身心地投入。
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/013.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 六本木ヒルズからの見晴らしのいい眺めと浜野氏
   translation: 从六本木新城远眺的开阔景色与浜野先生
 - original: その関与のしかたそれ自身が、ポケモンとはかくあるべし、かくあるものなり、という、石原さんがよく使う言葉で言うと「世界観」の表明になってる。ここにいる株式会社ポケモンの社員はもとより、ヨーロッパやアメリカにまで、その世界観が広まっている。
@@ -906,7 +906,7 @@ parallel_items:
   translation: 黑泽明导演对那些指责它老套的人非常愤慨，骂道：“胡说八道些什么！《寅次郎的故事》可非同小可，光是能拍这么多部延续下去就了不得了。能一直连拍下去、大家还能乐在其中地看下去，本就是极其了不起的事啊。”
 - type: image
   image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/014.jpg
-  alt: 石原恒和社長が語る「ポケモンが愛され続ける理由」
+  alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: ipadを手に取る石原氏
   translation: 手持 iPad 的石原先生
 - original: 司会 ところで先ほどから、iPadをお持ちなんだと気づいたんですが。

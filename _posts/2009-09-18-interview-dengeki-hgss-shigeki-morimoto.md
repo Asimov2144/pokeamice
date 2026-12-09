@@ -11,6 +11,7 @@ title_ja: 電撃オンライン：『ポケットモンスター』最新作に�
 date: 2009-09-18 10:00:00 +0900
 era: '2009'
 era_skin: '2010'
+hero: false
 publication: 電撃オンライン
 original_link: https://dengekionline.com/elem/000/000/193/193021/
 source:
@@ -29,7 +30,7 @@ parallel_items:
   translation: 《宝可梦 心金·魂银》（以下简称《心金·魂银》）已于 9 月 12 日在 Nintendo DS 发售。我们就本作采访了担任总监的 GAME FREAK 的森本茂树先生。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/hgss_pack_silver.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 魂银》游戏包装盒与同捆外设“宝可计步器”
 - original: 『ハートゴールド・ソウルシルバー』は、1999年に発売されたゲームボーイ用ソフト『ポケットモンスター 金・銀（以下、金・銀）』のリメイク作。従来のシリーズに搭載されたさまざまな機能なども踏襲し、ポケモンの連れ歩きや、ポケモンと一緒に遊べる“ポケスロン”、サファリゾーンのカスタマイズなど、新要素もたくさん追加されている。
   translation: 《心金·魂银》是 1999 年发售的 Game Boy 游戏《宝可梦 金·银》（以下简称《金·银》）的重制版。本作承袭了历代系列搭载的诸多功能，还加入了宝可梦跟随行走、能与宝可梦一同游玩的“宝可全能竞技赛”以及狩猎地带自定义等大量新要素。
 - original: 本作の発売にあたり、ディレクターを務める森本さんにインタビューを行った。開発の経緯などはもちろん、同梱される周辺機器“ポケウォーカー”や、公式全国大会“ワールドチャンピオンシップス”などについてもお話を伺ったので、ぜひご覧いただきたい。なお本文の各タイトルの表記は、以下のもので統一する。
@@ -45,6 +46,7 @@ parallel_items:
 - original: ◆◇◆◇◆◇◆◇◆◇◆◇◆◇◆◇◆◇◆
   translation: ◆◇◆◇◆◇◆◇◆◇◆◇◆◇◆◇◆◇◆
 - type: heading
+  hidden: true
   level: 2
   original: 『ハートゴールド・ソウルシルバー』は、これまでの『ポケモン』のいいとこ取り
   translation: 《心金·魂银》博采历代《宝可梦》之长
@@ -98,7 +100,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/hgss_morimoto_03.jpg
-  alt: 游戏画面：对话框「かれこれ 10ねん ちかく スイクンを おいかけてきたが」
+  alt: 游戏画面：米那君与水君对话场景
   caption: 游戏画面：“追着水君已经快十年了……”——《水晶》加入的米那君与水君剧情，本作也收了进来
 - speaker: 电击编辑部
   speaker_orig: ――
@@ -172,7 +174,7 @@ parallel_items:
   translation: 在《皮卡丘》版里可以带着皮卡丘一起走，《钻石·珍珠·白金》中也能在互动广场带部分宝可梦散步。而本作不仅能更自由地带宝可梦同行，还能用“宝可计步器”一起散步。“宝可梦跟随行走”算是本作的一大主题吗？
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/001.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - original: ポケモンを連れて歩くことで、トレーナーがポケモンとどう接しているのかということをよりリアルに表現したいと考えていました。後付けかもしれませんが、『ピカチュウ』バージョンも一緒にリメイクできればいいなと思ったんです（笑）。これをリメイクと言っていいかはわかりませんが……。
   role: answer
   speaker: 森本茂树
@@ -195,16 +197,16 @@ parallel_items:
   translation: 因为一共有 493 只宝可梦，要像当年那样弹出窗口展示特写表情实在有点困难……于是改成了弹出表情气泡。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/002.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/003.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/004.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/005.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
   caption: 在《皮卡丘》版中，向跟在主角身后的皮卡丘搭话会弹出窗口显示它的表情；本作中也能通过表情气泡了解宝可梦的心情。
 - original: ポケモンたちに話し掛けると、場面に合った的確な動きをしてくれてとても驚きました。バリエーションもかなり豊富ですし、パターンはどれくらい用意されているんですか？
   role: question
@@ -224,7 +226,7 @@ parallel_items:
   translation: 是的。有些反应只有在特定地点、带着特定宝可梦时才能看到，请务必带上各种各样的宝可梦，在各种场合、各种地点试着和它们搭话。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/006.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
   caption: 在缘朱市邂逅的“和服女孩”。在《心金·魂银》中，她们被刻画得更具魅力。
 - original: ストーリー面では、今回エンジュシティの“まいこはん”がクローズアップされていましたよね。これにはどういった意図があるのでしょう？
   role: question
@@ -268,13 +270,13 @@ parallel_items:
   translation: 我就是想做出能靠触控轻松操作的体验。不过嘛，纯粹是因为自己想试试，结果把开发团队折腾得够呛……
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/009.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/010.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/011.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
   caption: 在《钻石·珍珠·白金》中，宝可梦与道具列表显示在上屏，而本作改为在下屏直接触控操作，菜单界面布局也随之焕然一新。
 - original: 実際に操作していて、「どうしてこれ今までできなかったんだろう！」と思えるような便利な改善点がたくさんあったのですが、こういったアイデア出しはスタッフの皆さんで行われるのでしょうか。
   role: question
@@ -294,13 +296,13 @@ parallel_items:
   translation: 感觉上确实接近“宝可梦华丽大赛”，但这次我想加入一种上手更轻松的小游戏风玩法。而且本作能让宝可梦跟随行走，宝可梦数量又这么多（笑），正好能让大家用它们来玩，便加了进去。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/012.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/013.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/014.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
   caption: “宝可全能竞技赛”是让培育好的宝可梦挑战各类项目的小游戏风新要素。项目种类丰富，虽说是小游戏，却也颇具钻研空间。
 - original: 気軽に遊べるミニゲームというと『プラチナ』で追加された“Wi-Fiひろば”がありますが、あれは自分のポケモンが使えなくて少し残念でした。『ポケスロン』では自分のポケモンを使って遊べるのはうれしいですよね。
   role: question
@@ -308,7 +310,7 @@ parallel_items:
   translation: 说起轻松游玩的小游戏，《白金》曾加入“Wi-Fi广场”，但那里面不能用自己的宝可梦，略显遗憾。“宝可全能竞技赛”能让自己的宝可梦上场，真让人开心。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/015.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - original: 自分の育てたポケモンを使って遊ぶということが大事なことだと思ったんです。
   role: answer
   speaker: 森本茂树
@@ -339,16 +341,16 @@ parallel_items:
   translation: 会的。所以请大家务必好好培育自己的狩猎地带，和朋友交换着玩。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/016.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/017.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/018.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/019.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
   caption: 狩猎地带也大幅升级。不妨深入钻研，打造专属于自己的狩猎地带吧。
 - original: →あのDSのソフトが“ポケウォーカー”を生み出した!?
   translation: →催生“宝可计步器”的竟是那款 DS 游戏！？
@@ -386,7 +388,7 @@ parallel_items:
   translation: “宝可计步器”的主要玩法，是通过累积步数积攒瓦特，再去捕捉宝可梦或寻找道具吗？
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/022.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - original: そうですね。その他にも、ポケモンをソフトに戻した時に経験値が入ったり、日記が読めたりします。
   role: answer
   speaker: 森本茂树
@@ -401,16 +403,16 @@ parallel_items:
   translation: “口袋皮卡丘”当年也做得很棒呢（笑）。“宝可计步器”的外出路线会随着游戏推进不断解锁，不同路线出现的宝可梦和道具各不相同，想必会让每天散步变得更有趣。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/023.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/024.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/025.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/026.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
   caption: 即便不在玩游戏的时候，只要用“宝可计步器”带着宝可梦外出，送回游戏时便会有各种奖励等着你。正如访谈所说，每天走路或许都会变得充满乐趣！
 - original: この記事が掲載される日（9月18日）から、特別なお出かけコースとして“きいろのもり”が配信されますし、マクドナルドなどでプレゼントされていたジラーチを連れてくると“よぞらのはて”が追加されますよね。こういった追加コースは今後も配信されるのでしょうか？
   role: question
@@ -522,7 +524,7 @@ parallel_items:
   translation: 我觉得看到了非常理想的对战。能见到平时以为比较冷门的宝可梦在赛场上大显身手，真是相当开心。我万万没想到竟能在大赛上看到毒骷蛙在“日照强烈”状态下被一点点扣掉 HP 的场面（笑），太精彩了。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/029.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
   caption: 图为 8 月 14 日至 15 日在美国圣迭戈举行的高级组决赛现场一幕。平时较少活跃在一线的毒骷蛙，凭借特性“干燥皮肤”在受到水属性招式攻击时能够回复体力，因此被用来反制依靠“下雨”天气连发“冲浪”的队伍。
 - type: heading
   level: 2
@@ -558,7 +560,7 @@ parallel_items:
   translation: 最后，请向《宝可梦》的粉丝们说几句话吧。
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/030.jpg
-  alt: 『ポケットモンスター ハートゴールド・ソウルシルバー』
+  alt: 《宝可梦 心金·魂银》访谈配图
 - original: 今回の『ハートゴールド・ソウルシルバー』は、昔『金・銀』を遊んだ人たちも、今回で初めて『金・銀』を遊ぶ人も、さらに『ポケモン』自体を初めてプレイする人たちにも、誰にでも楽しく遊べるように制作しています。
   role: answer
   speaker: 森本茂树

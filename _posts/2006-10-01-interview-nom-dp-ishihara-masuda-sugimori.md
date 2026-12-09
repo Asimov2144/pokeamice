@@ -13,15 +13,18 @@ outlet_url: https://web.archive.org/web/20221026123148/https://www.nintendo.co.j
 original_lang: ja
 era_skin: '2006'
 featured_image: /assets/img/interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori/ph_73.jpg
+hero_image: /assets/img/interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori/ph_73.jpg
 description: 2006年10月任天堂官方网络杂志《N.O.M》第99期专访宝可梦公司社长石原恒和、总监增田顺一与美术总监杉森建。三位主创围绕《宝可梦 钻石·珍珠》“究极”的开发主题，谈及神话要素、招式物理与特殊分类调整、DS画面升级、Wi-Fi对战与语音聊天、全年龄设计理念，以及与Wii《宝可梦对战革命》的联动。
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
+  hidden: true
   image: /assets/img/interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori/header.gif
   caption: 任天堂官方网络杂志《N.O.M》2006年10月号（No.99）专题题图
   alt: Nintendo Online Magazine 2006年10月号 No.99
 - type: image
+  hidden: true
   image: /assets/img/interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori/h_gamen_1.jpg
   caption: 《宝可梦 钻石·珍珠》游戏画面
   alt: 宝可梦 钻石·珍珠 游戏画面
@@ -395,8 +398,8 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori/ph_73.jpg
-  caption: 石原恒和、增田顺一与杉森建合影
-  alt: 石原恒和、增田顺一与杉森建合影
+  caption: 从左至右：杉森建、增田顺一与石原恒和合影
+  alt: 从左至右：杉森建、增田顺一与石原恒和合影
 entities:
   people:
   - "杉森建"

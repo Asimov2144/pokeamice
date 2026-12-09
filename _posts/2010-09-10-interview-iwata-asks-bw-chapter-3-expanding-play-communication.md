@@ -83,7 +83,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication/001.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』3. 通信でひろがる遊び_001
+  alt: 社长问《宝可梦 黑·白》第3章配图 1
 - speaker: 岩田聪
   original: ポケモンはしゃべらない設定ですからね。
   translation: 毕竟设定上宝可梦是不会说人话的嘛。
@@ -120,7 +120,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication/002.jpg
-  alt: ポケモンドリームワールド
+  alt: 宝可梦梦境世界画面
 - speaker: 岩田聪
   original: 具体的にどんなことができるんですか？
   translation: 具体都能玩些什么呢？
@@ -184,7 +184,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication/003.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』3. 通信でひろがる遊び_003
+  alt: 社长问《宝可梦 黑·白》第3章配图 2
 - speaker: 增田顺一
   original: それを説明するのがけっこう大変なんですけど、実際にやってみると、「こういうことなんだ」ということがご理解いただけると思います。あと、これまではポケモンの交換をするときは、まずポケモンセンターのユニオンルームに入って親か子を決める必要がありましたし、しかも手持ちのポケモンだけしか交換できなかったんです。でも今回は、フィールド上どこにいても、友だちと交換したいときに、赤外線でピッとやれば、ボックスのなかにいるポケモンも交換できるフィールド上どこにいても、友だちと交換したいときに、赤外線でピッとやれば、ボックスのなかにいるポケモンも交換できるようになりました。
   translation: 解释起来挺费口舌的，但实际试一次大家马上就能明白。另外，以前交换宝可梦得先跑进宝可梦中心的联盟交谊厅，定好谁当主机、谁当子机，还只能换同行队伍里的宝可梦。而这次不管身处地图何处，想跟朋友交换只要用红外线“哔”一下，连盒子里的宝可梦都能直接换。
@@ -226,7 +226,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication/004.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』3. 通信でひろがる遊び_004
+  alt: 社长问《宝可梦 黑·白》第3章配图 3
 - speaker: 岩田聪
   original: 同じ部屋にいれば直接、増田さんたちの顔が見られるわけですからね。
   translation: 毕竟同处一室，抬头就能直接看见各位的脸了嘛。

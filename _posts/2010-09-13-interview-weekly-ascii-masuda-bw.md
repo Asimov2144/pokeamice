@@ -49,7 +49,7 @@ parallel_items:
   translation: "系列最新作《宝可梦 黑·白》将于9月18日发售。本作加入了专用网站与游戏软件联动等诸多以往系列未曾有过的看点。我们请总监增田顺一结合开发秘闻，讲述这些新要素的诞生经过。本刊第800号未能刊完的访谈内容，将在《周刊ASCII PLUS》独家公开！"
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw/masuda_portrait_2010.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - type: heading
   level: 2
   original: 二元論的な意味合いをより強く！ タイトルはどうやって決まったか？
@@ -77,7 +77,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw/masuda_playing_bw.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - type: heading
   level: 2
   original: 『ポケモン』の新しい楽しみ方を提供する？“ポケモングローバルリンク”とは？
@@ -132,7 +132,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw/castelia_city_scene.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - speaker: 提问
   original: ――ということは、期間限定イベントの“お祭り”が“ポケモングローバルリンク”で予定されている……？
   translation: "——这么说，“宝可梦全球连接”上计划举办期间限定的“祭典”活动……？"
@@ -171,17 +171,17 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw/pgl_dream_world.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw/001.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - type: note
   original: (※１)三枝成彰●作曲家。東京音楽大学教授。社団法人日本音楽著作権協会(JASRAC)の理事・評議員などを務める。クラシックからアニメ・ゲーム音楽、映画音楽に舞台音楽と、幅広いジャンルで作品を手がけている。(※２)ポケモンワールドチャンピオンシップス●ゲームソフトを使った“ポケモンバトル”の世界一を決める公式大会。世界各国で行なわれる予選を勝ち抜いた代表選手が参加できる。なお、会場では“ポケモンカードゲーム”の大会も同時に行なわれる。詳しくは公式ＨＰ「ポケットモンスターオフィシャルサイト」にて。©2010 Pokémon.©1995-2010 Nintendo/Creatures Inc./GAME FREAK inc.ポケットモンスター・ポケモン・Pokémon は任天堂・クリーチャーズ・ゲームフリークの登録商標です。
   translation: (※1)三枝成彰●作曲家。东京音乐大学教授。担任社团法人日本音乐著作权协会(JASRAC)的理事、评议员等职务。创作范围涵盖古典乐、动画与游戏音乐、电影音乐、舞台音乐等广泛领域。(※2)宝可梦世界锦标赛●使用游戏软件决出“宝可梦对战”世界第一的官方大会。通过世界各国预选赛的选手可以参加。此外，会场同时举办“宝可梦卡牌游戏”的大会。详情请参见官方网站“宝可梦官方网站”。©2010 Pokémon. ©1995-2010 Nintendo/Creatures Inc./GAME FREAK inc. 宝可梦、Pokémon是任天堂、Creatures、GAME FREAK的注册商标。
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw/bw_package_black.jpg
-  alt: 『ポケットモンスター ブラック』
+  alt: 《宝可梦 黑》包装盒封面
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw/bw_package_white.jpg
-  alt: 『ポケットモンスター ホワイト』
+  alt: 《宝可梦 白》包装盒封面
 ---

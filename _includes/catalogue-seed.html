@@ -27,14 +27,14 @@ home page, /search/, and the global Ctrl+K search modal share /assets/js/catalog
       The card's picture: a scan's first plate (its cover), else the post's own image, else
       the first picture in a web interview's body. Nothing is fetched at search time.
     {%- endcomment -%}
-    {% assign cover = post.image | default: post.featured_image | default: "" %}
+    {% assign cover = post.image | default: post.featured_image | default: post.hero_image | default: "" %}
     {% assign pages = 0 %}
     {% if post.translation_segments %}
       {% assign plates = post.translation_segments | where: "type", "image" %}
       {% assign pages = plates.size %}
       {% if plates.first.image %}{% assign cover = plates.first.image %}{% endif %}
     {% elsif cover == "" and post.parallel_items %}
-      {% assign pics = post.parallel_items | where: "type", "image" %}
+      {% assign pics = post.parallel_items | where: "type", "image" | where_exp: "i", "i.hidden != true" %}
       {%- comment -%} the picture rows carry their path as image, src or original (parallel-translation.html reads them the same way) {%- endcomment -%}
       {% assign pic = pics.first.image | default: pics.first.src | default: pics.first.original | default: "" %}
       {% if pic != "" %}{% assign cover = pic %}{% endif %}

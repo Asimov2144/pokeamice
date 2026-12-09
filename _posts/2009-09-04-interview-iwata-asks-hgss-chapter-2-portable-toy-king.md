@@ -92,7 +92,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king/001.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』2. “携帯玩具王”_001
+  alt: 社长问《宝可梦 心金·魂银》第2章配图 1
 - speaker: 石原恒和
   original: もともと僕はポータブルなものが好きなんです。携帯できるようなコンパクトさがあって自分が好きなようにカスタマイズできるような。さらに、可能ならば友だちとトレード、つまり交換ができるものも入っていて、その交換によって双方にメリットがある。それによってコミュニケーションの道具にもなる、そんなものをつくりたいという思いが昔からすごく強かったんですね。それを煎じ詰めて考えてみると・・・。
   translation: 我本来就喜欢便携的东西：小巧好带，又能按自己喜好定制；如果可能，还能和朋友互换，而且通过交换双方都能受益，由此变成交流的工具——我从很久以前就强烈想做出这样的东西。把这些要素浓缩到极致……
@@ -112,7 +112,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king/002.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』2. “携帯玩具王”_002
+  alt: 社长问《宝可梦 心金·魂银》第2章配图 2
 - speaker: 石原恒和
   original: そうです。『赤・緑』を出したあとは「究極のポケモンソフトは『金・銀』しかない」そう思ってつくりはじめましたから。
   translation: 没错。推出《红·绿》之后，我们就是抱着“终极宝可梦软件非《金·银》莫属”的想法开始制作的。
@@ -135,7 +135,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king/003.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』2. “携帯玩具王”_003
+  alt: 社长问《宝可梦 心金·魂银》第2章配图 3
 - speaker: 岩田聪
   original: ゴールだった。
   translation: 是终点啊。
@@ -179,7 +179,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king/004.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』2. “携帯玩具王”_004
+  alt: 社长问《宝可梦 心金·魂银》第2章配图 4
 - speaker: 众人
   original: （笑）
   translation: （笑）
@@ -211,7 +211,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king/005.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』2. “携帯玩具王”_005
+  alt: 社长问《宝可梦 心金·魂银》第2章配图 5
 - speaker: 岩田聪
   original: そうでしたね。
   translation: 确实如此。
@@ -227,7 +227,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king/006.jpg
-  alt: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』2. “携帯玩具王”_006
+  alt: 社长问《宝可梦 心金·魂银》第2章配图 6
 - speaker: 众人
   original: （笑）
   translation: （笑）

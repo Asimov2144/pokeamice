@@ -51,7 +51,7 @@ parallel_items:
   translation: "系列最新作《宝可梦 黑·白》终于将在9月18日发售。本作加入了专用网站与游戏软件联动等诸多以往系列未曾有过的看点。我们请总监增田顺一结合开发秘闻，讲述这些新要素的诞生经过。本刊第800号未能刊完的访谈内容，将在《周刊ASCII PLUS》独家公开！"
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/001.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - original: 株式会社ゲームフリーク
   translation: 株式会社GAME FREAK
 - original: 取締役 開発部長
@@ -126,7 +126,7 @@ parallel_items:
   translation: "不过我问过不少住在纽约的人，他们似乎都在忍受各种不便（笑），一边忍耐一边努力生活，想把那儿变得更好。得知这点后，我更觉得把这里当成新作舞台再合适不过了。"
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/002.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - type: heading
   level: 2
   original: ■『ポケモン』の新しい楽しみ方を提供する？“ポケモングローバルリンク”とは？
@@ -211,7 +211,7 @@ parallel_items:
   translation: 宝可梦全球连接
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/003.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - original: ウェブ上で出会ったポケモンをゲーム内に登場させることができるなど、それぞれのプレー結果が深く関係している。
   translation: "在网页上遇到的宝可梦可以带进游戏，两边的游玩成果紧密相连。"
 - original: ※画面は開発中のものです。
@@ -272,7 +272,7 @@ parallel_items:
   translation: "轮盘对战"
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/004.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - original: ３匹のポケモンを出すが、戦うのは１匹のみ。毎ターン戦わせるポケモンを選択することになる。
   translation: "一次派出3只宝可梦，但只有1只参战，每回合都要选择让哪只宝可梦出战。"
 - original: ※画面は開発中のものです。
@@ -281,7 +281,7 @@ parallel_items:
   translation: 三打对战
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/005.jpg
-  alt: ポケットモンスター ブラック・ホワイト
+  alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - original: 右端にいるポケモンは、向かって左端には攻撃できないなど、ポケモンの位置が重要となる。
   translation: "右端的宝可梦无法攻击对面左端等，宝可梦的站位变得十分关键。"
 - original: ※画面は開発中のものです。
@@ -296,12 +296,12 @@ parallel_items:
   translation: 任天堂DS用软件
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/006.jpg
-  alt: 『ポケットモンスター ブラック』
+  alt: 《宝可梦 黑》包装盒封面
 - original: 『ポケットモンスター ブラック』
   translation: 《宝可梦 黑》
 - type: image
   image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/007.jpg
-  alt: 『ポケットモンスター ホワイト』
+  alt: 《宝可梦 白》包装盒封面
 - original: 『ポケットモンスター ホワイト』
   translation: 《宝可梦 白》
 - original: 『ポケットモンスター ブラック』『ポケットモンスター ホワイト』

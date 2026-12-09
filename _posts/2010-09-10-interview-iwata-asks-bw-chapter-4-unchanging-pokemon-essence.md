@@ -98,7 +98,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-4-unchanging-pokemon-essence/001.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』4. 変わらない『ポケモン』らしさ_001
+  alt: 社长问《宝可梦 黑·白》第4章配图 1
 - speaker: 岩田聪
   original: なるほど。増田さんは『ポケモン』で大事にしていることは何ですか？
   translation: 原来如此。那增田先生在《宝可梦》里最看重什么呢？
@@ -158,7 +158,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-4-unchanging-pokemon-essence/002.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』4. 変わらない『ポケモン』らしさ_002
+  alt: 社长问《宝可梦 黑·白》第4章配图 2
 - speaker: 岩田聪
   original: たとえばそれはどんなところですか？
   translation: 比如说哪些地方？

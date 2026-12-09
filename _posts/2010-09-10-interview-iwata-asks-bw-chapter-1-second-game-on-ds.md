@@ -75,7 +75,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/nintendo_bw_photo1.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』1. DSで２作目の完全新作をつくること_nintendo_bw_photo1
+  alt: 社长问《宝可梦 黑·白》第1章访谈现场照片
 - speaker: 岩田聪
   original: 今回、同じDSで出るとはいっても前作の『ダイヤモンド・パール』をつくったときと、今回の『ポケモンブラック・ホワイト』をはじめたときとでは、つくるうえでの基本スタンスが大きく違っていたんじゃないですか？※3
   translation: 虽然同样出在DS上，但比起当年做前作《钻石·珍珠》，这次启动《宝可梦 黑·白》时，创作的基本立场是不是有了很大变化？
@@ -124,7 +124,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/001.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』1. DSで２作目の完全新作をつくること_001
+  alt: 社长问《宝可梦 黑·白》第1章配图 1
 - speaker: 增田顺一
   original: はい、２年間くらい、ずっと考え続けていました。でも『ダイヤモンド・パール』をつくっているときはそこまで深く考えなくても、DSという新しいハードでしたから違いを出すことができたんです。
   translation: 对，足足想了两年左右。做《钻石·珍珠》时倒不用想这么深，因为DS本身是新主机，自然就能做出新意。
@@ -165,7 +165,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/002.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』1. DSで２作目の完全新作をつくること_002
+  alt: 社长问《宝可梦 黑·白》第1章配图 2
 - speaker: 岩田聪
   original: DSでの開発のノウハウという『ダイヤモンド・パール』の開発で培った“資産”を、今回の『ポケモンブラック・ホワイト』に活かせると感じられたんですね。
   translation: 您认为在DS开发《钻石·珍珠》时积攒下来的技术与经验，都能作为“资产”活用到《宝可梦 黑·白》里。
@@ -200,7 +200,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/003.jpg
-  alt: 社長が訊く『ポケットモンスターブラック・ホワイト』1. DSで２作目の完全新作をつくること_003
+  alt: 社长问《宝可梦 黑·白》第1章配图 3
 - speaker: 岩田聪
   original: “所信表明”ですか（笑）。
   translation: “施政演说”吗（笑）。

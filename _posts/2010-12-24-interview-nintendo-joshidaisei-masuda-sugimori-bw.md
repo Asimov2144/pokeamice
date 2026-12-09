@@ -51,6 +51,7 @@ topics:
 - 世界观设定
 parallel_items:
 - type: heading
+  hidden: true
   level: 2
   original: 女子大生が訊く『ポケットモンスターブラック・ホワイト』
   translation: 女大学生询问《宝可梦 黑·白》
@@ -116,17 +117,21 @@ parallel_items:
   speaker: 桐谷美玲
   translation: "是的。我从小学时就开始玩了，之前玩过《红·绿》《蓝》《皮卡丘》和《金·银》。后来中间空了一阵子，不过也玩了《魂银》，现在正在玩《宝可梦 白》。"
 - type: image
+  hidden: true
   image: /assets/img/interviews/2010-12-24-interview-nintendo-joshidaisei-masuda-sugimori-bw/001.jpg
   alt: ポケットモンスター 赤・緑
 - type: image
+  hidden: true
   image: /assets/img/interviews/2010-12-24-interview-nintendo-joshidaisei-masuda-sugimori-bw/002.gif
   alt: '1996.2.27
 
     ポケットモンスター 赤・緑'
 - type: image
+  hidden: true
   image: /assets/img/interviews/2010-12-24-interview-nintendo-joshidaisei-masuda-sugimori-bw/003.jpg
   alt: ポケットモンスター 青
 - type: image
+  hidden: true
   image: /assets/img/interviews/2010-12-24-interview-nintendo-joshidaisei-masuda-sugimori-bw/004.gif
   alt: '1996.10.15
 
@@ -134,6 +139,7 @@ parallel_items:
 
     一部の雑誌等で発売し、その後 一般小売店では1999年 10月10日に発売しました。'
 - type: image
+  hidden: true
   image: /assets/img/interviews/2010-12-24-interview-nintendo-joshidaisei-masuda-sugimori-bw/005.jpg
   alt: ポケットモンスター ピカチュウ
 - original: なんで空いたんですか？
@@ -177,6 +183,7 @@ parallel_items:
   speaker: 桐谷美玲
   translation: 小时候我不太懂给宝可梦携带什么道具能让招式变强、或者多拿经验值之类的，都是迷迷糊糊地玩。长大后弄明白了这些机制，就觉得更有意思了。
 - type: heading
+  hidden: true
   level: 2
   original: 女子大生が訊く『ポケットモンスターブラック・ホワイト』
   translation: 女大学生询问《宝可梦 黑·白》
@@ -243,10 +250,12 @@ parallel_items:
   speaker: 增田顺一
   translation: 正合我意（笑）。
 - type: heading
+  hidden: true
   level: 2
   original: 女子大生が訊く『ポケットモンスターブラック・ホワイト』
   translation: 女大学生询问《宝可梦 黑·白》
 - type: heading
+  hidden: true
   level: 2
   original: “ポケモンの解放”って結構難しいテーマだったんですけど、なんでですか？
   translation: “解放宝可梦”是个相当难的主题，为什么呢？
@@ -287,6 +296,7 @@ parallel_items:
   speaker: 杉森建
   translation: 碰巧去的那家动物园养了鼹鼠。天花板上架着透明的亚克力管道，能看到鼹鼠在里头穿梭。它就像钻头似的，一边旋转一边跑……。
 - type: heading
+  hidden: true
   level: 2
   original: 女子大生が訊く『ポケットモンスターブラック・ホワイト』
   translation: 女大学生询问《宝可梦 黑·白》
@@ -451,6 +461,7 @@ parallel_items:
   speaker: 桐谷美玲
   translation: 放朵花上去……就成妙蛙花了呢（笑）。
 - type: heading
+  hidden: true
   level: 2
   original: 女子大生が訊く『ポケットモンスターブラック・ホワイト』
   translation: 女大学生询问《宝可梦 黑·白》
@@ -672,6 +683,7 @@ parallel_items:
   speaker: 桐谷美玲
   translation: 这么再一看，暖暖猪确实很有中国风呢。
 - type: heading
+  hidden: true
   level: 2
   original: 女子大生が訊く『ポケットモンスターブラック・ホワイト』
   translation: 女大学生询问《宝可梦 黑·白》
@@ -816,6 +828,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 好吧。所以宝可梦的设计我都交给杉森先生了。换作我，可做不出水水獭这样的宝可梦（笑）。
 - type: heading
+  hidden: true
   level: 2
   original: 女子大生が訊く『ポケットモンスターブラック・ホワイト』
   translation: 女大学生询问《宝可梦 黑·白》

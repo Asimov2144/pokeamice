@@ -1,9 +1,9 @@
 {%- assign tep = include.post -%}
 {%- include timeline-kind.html post=tep -%}
 {%- assign te_kind = tl_kind -%}{%- assign te_label = tl_kind_label -%}
-{%- assign te_cover = tep.image | default: tep.featured_image | default: "" -%}
+{%- assign te_cover = tep.image | default: tep.featured_image | default: tep.hero_image | default: "" -%}
 {%- if te_cover == "" -%}
-  {%- assign te_images = tep.translation_segments | default: tep.parallel_items | where: "type", "image" -%}
+  {%- assign te_images = tep.translation_segments | default: tep.parallel_items | where: "type", "image" | where_exp: "i", "i.hidden != true" -%}
   {%- assign te_cover = te_images.first.image | default: te_images.first.src | default: "" -%}
 {%- endif -%}
 {%- comment -%}Only reuse verified local source pages; never substitute a person's portrait for an original scan.{%- endcomment -%}
