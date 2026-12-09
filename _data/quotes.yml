@@ -804,8 +804,8 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: quote
-  hook: 增田：金／银开发约20人，三年前红绿刚完成就启动
-  zh: “大概20人吧。我们是三年前，红绿（美版为蓝）刚完成之后便立刻启动的。初代之后我们还开发了日版蓝版和皮卡丘版，但与此同时，金／银的开发也一直在并行推进。”
+  hook: 增田：《金·银》开发约20人，三年前红绿刚完成就启动
+  zh: “大概20人吧。我们是三年前，红绿（美版为蓝）刚完成之后便立刻启动的。初代之后我们还开发了日版蓝版和皮卡丘版，但与此同时，《金·银》的开发也一直在并行推进。”
   ja: Masuda:“Approximately 20 people, I think. We started three years ago, right after Red and Green (Blue in the U.S.) were finished. We developed the Japanese Blue version and the Yellow version after the original game, too, but we were developing Gold and Silver at the same time.”
   lang: en
   year: 2000
@@ -835,7 +835,7 @@ quotes:
   reported: false
   kind: quote
   hook: 杉森：为平衡对战，构思了数百只新宝可梦，大部分被删
-  zh: “我们构思宝可梦的方式有好几种。有些是从已有的形状、形态或生物中汲取灵感，有些则是去思考什么样的宝可梦在游玩层面会更有趣。举例来说，在《金／银》中，我们引入了新的宝可梦属性。在之前的宝可梦游戏里，超能力属性宝可梦似乎占据了压倒性的优势，所以我们必须设计出新的宝可梦和属性，让《金／银》的对战更加平衡。我们构思了数百只新宝可梦，但其中大部分都在开发过程中被删减掉了。”
+  zh: “我们构思宝可梦的方式有好几种。有些是从已有的形状、形态或生物中汲取灵感，有些则是去思考什么样的宝可梦在游玩层面会更有趣。举例来说，在《金·银》中，我们引入了新的宝可梦属性。在之前的宝可梦游戏里，超能力属性宝可梦似乎占据了压倒性的优势，所以我们必须设计出新的宝可梦和属性，让《金·银》的对战更加平衡。我们构思了数百只新宝可梦，但其中大部分都在开发过程中被删减掉了。”
   ja: Sugimori:“There are several ways we come up with Pokémon. Some are inspired by a shape, figure or creature that already exists. For others, we tried to consider what kind of Pokémon would be interesting in game play. For example, in Gold and Silver, we’ll introduce new Pokémon types. Psychic Pokémon seemed to dominate in the previous Pokémon game, so we needed to come up with new Pokémon and types
   lang: en
   year: 2000
@@ -1698,8 +1698,8 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: quote
-  hook: 增田：两人花两年做《红宝石／蓝宝石》音乐音效
-  zh: 在《宝可梦 红宝石／蓝宝石》开发期间，我们有两个人负责音乐和音效。完成全部工作花了大约两年时间。我们必须收集一些旧的声音，还要制作一些新的宝可梦叫声，另外还要完成整个游戏中的音乐，所以花了大约两年。
+  hook: 增田：两人花两年做《红宝石·蓝宝石》音乐音效
+  zh: 在《宝可梦 红宝石·蓝宝石》开发期间，我们有两个人负责音乐和音效。完成全部工作花了大约两年时间。我们必须收集一些旧的声音，还要制作一些新的宝可梦叫声，另外还要完成整个游戏中的音乐，所以花了大约两年。
   ja: We had two people working on music and sound effects when Pokemon Ruby and Sapphire was in development. It took about two years to finish all the work. We had to collect some older sounds, and also create some new Pokemon sounds, and also we had to do the music overall in the game, so it took about two years.
   lang: en
   year: 2003
@@ -1747,7 +1747,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原恒和：开发约一年，含准备期共三年
-  zh: 如果从作为游戏开始制作算起……大约是一年左右。若把此前的准备期等也算进去，结果大概花了三年左右吧。工作人员在Umbrella有14人，此外还请外部人士帮忙，那些人就更多了。
+  zh: 如果从作为游戏开始制作算起……大约是一年左右。若把此前的准备期等也算进去，结果大概花了三年左右吧。工作人员在Ambrella有14人，此外还请外部人士帮忙，那些人就更多了。
   ja: ゲームとして作り始めた…というと、約一年ほどです。それ以前の準備期間等も含めると、結局三年ほどかかっているんじゃないでしょうか。スタッフはアンブレラに14名、その他にやってもらった外部の人たちなんかは、もっとたくさんいます。
   lang: ja
   year: 2003
