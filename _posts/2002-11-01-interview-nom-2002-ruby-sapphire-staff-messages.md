@@ -22,8 +22,8 @@ publication: 任天堂官网「N.O.M」2002年11月号（No.52）
 source_kind: official_web_magazine
 interviewer: N.O.M 编辑部
 interviewee: 增田顺一、杉森建、石原恒和
-organization: GAME FREAK / 株式会社ポケモン
-translator: PokeAmice（DeepSeek 初译）
+organization: GAME FREAK / 株式会社宝可梦
+translator: PokeAmice（DeepSeek 初译 / 人工精校）
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -34,7 +34,7 @@ source:
   source_type: official_web_magazine
 original_link: https://www.nintendo.co.jp/nom/0211/01/01_05/index.html
 source_url: https://web.archive.org/web/20090715094718/https://www.nintendo.co.jp/nom/0211/01/01_05/index.html
-summary: 增田顺一谈总监工作与展现宝可梦个性的主题，杉森建谈角色监修与GBA带来的表现变化，石原恒和谈宝可梦的跨媒体展开与公司定位，三人并回答最喜欢的宝可梦及给读者的寄语。
+summary: 增田顺一谈总监工作与展现宝可梦个性的主题，杉森建谈角色监修与GBA带来的表现变化，石原恒和谈宝可梦的跨媒体展开与公司定位，三人还各自回答了最喜欢的宝可梦并向读者送上寄语。
 entities:
   people:
   - 增田顺一
@@ -45,7 +45,7 @@ entities:
 workflow:
   fetch: wayback
   translation: deepseek-chat
-  proofreading: pending
+  proofreading: manual-verified
   published: draft
 parallel_items:
 - type: heading
@@ -54,39 +54,39 @@ parallel_items:
   translation: 1-5 来自开发者的寄语
 - type: narrative
   original: 『ポケットモンスタールビー・サファイア』の開発スタッフに、／Ｎ．Ｏ．Ｍがショートインタビューを試みました。／ユーザーさんへのメッセージを、しっかりお聞きしてきましたよ!!／発売日直前のお忙しい中、みなさんありがとうございました!!
-  translation: N.O.M 对《宝可梦 红宝石·蓝宝石》的开发人员进行了简短采访。我们仔细听取了他们给玩家的寄语！！在发售日临近的百忙之中，各位非常感谢！！
+  translation: N.O.M 对《宝可梦 红宝石·蓝宝石》的开发团队进行了简短采访，为大家带回了他们给玩家的寄语！非常感谢各位在发售前夕百忙之中抽空受访！
 - type: image
   image: /assets/img/interviews/nom-0211-rs-2002/b_masu.jpg
-  alt: 株式会社ゲームフリーク 増田順一さん
-  caption: 株式会社ゲームフリーク 増田順一さん
+  alt: 株式会社GAME FREAK 增田顺一
+  caption: 株式会社GAME FREAK 增田顺一
 - type: heading
   level: 3
   original: 增田顺一：『ポケットモンスタールビー・サファイア』ディレクター／ゲームデザイナー
   translation: 增田顺一：《宝可梦 红宝石·蓝宝石》总监／游戏设计师
 - type: narrative
   original: 株式会社ゲームフリーク創立当初からのメンバーで、ゲームディレクター、シナリオ制作を担当。音楽や効果音の制作も担当し、それらの一部はテレビアニメの原曲にもなっている。
-  translation: 株式会社GAME FREAK创立之初的成员，担任游戏总监、剧本制作。也负责音乐和音效的制作，其中一部分还成为了电视动画的原曲。
+  translation: 株式会社GAME FREAK创立初期的成员，担任游戏总监与剧本制作，同时负责音乐与音效创作，其中部分乐曲还成为电视动画的原曲。
   note: GAME FREAK是开发宝可梦系列游戏的日本公司。
 - type: dialogue
   speaker: N.O.M采访者
   original: 増田さんはディレクターというお仕事をされていますが、どのようなお仕事なのでしょうか。
   role: question
-  translation: 增田先生担任的是总监这份工作，具体是怎样的一份工作呢？
+  translation: 增田先生担任游戏总监，具体负责哪些工作呢？
 - type: dialogue
   speaker: 增田顺一
   original: 「このゲームをどのようなものにするのか」というビジョンから全体を考えて最終的な形に完成させる仕事です。アイディアをどのように取り入れるのがよいのか。世界観、操作感などもふくめて全体で判断します。でもシナリオや新しい遊び方、その仕組み、ちょっとした操作感も含めて考えるので作品をより良くするためにはなんでもやりますよ。
   role: answer
-  translation: 这是一份从“要把这款游戏做成什么样”的构想出发思考整体、并将其完成到最终形态的工作。要如何把点子融入其中才好。包括世界观、操作感在内，由整体来判断。不过，剧本、新的玩法及其机制，乃至细微的操作感我都会一并考虑，所以为了把作品做得更好，我什么都会做。
+  translation: 就是从“要把这款游戏做成什么样”的愿景出发统筹全局，将其打磨至最终成品的工作。如何取舍和融入各种创意，包括世界观与操作手感在内，都要从整体视角做出判断。另外，剧本、新玩法及其机制，乃至细微的操作手感我也都会亲自琢磨——只要能让作品更出色，我什么都会做。
 - type: dialogue
   speaker: N.O.M采访者
   original: 「ルビー・サファイア」の制作にあたってはたくさんのテーマがあったと思いますが、その内の１つを教えていただけますか。
   role: question
-  translation: 在制作《红宝石·蓝宝石》时，我想应该有很多主题，能告诉我们其中之一吗？
+  translation: 制作《红宝石·蓝宝石》时想必有很多主题，能分享其中之一吗？
 - type: dialogue
   speaker: 增田顺一
   original: 戦いに特化していくのではなく、１体１体のポケモンの個性を出していくことをテーマとしました。ポケモンコンテストはそうした個体のおもしろさを追求しています。もちろん対戦もこれまで以上にパワーアップしています。また、前作をプレイしていなくても、「ポケモンとは？」に始まりポケモンのつかまえかたなど、細かい情報も、初めてのプレイヤーのためになるべくわかりやすくシンプルに入れました。
   role: answer
-  translation: 我们定的主题不是朝着对战特化发展，而是展现出每一只宝可梦的个性。宝可梦华丽大赛追求的就是这种个体身上的趣味。当然，对战也比以往更加升级。此外，即使没有玩过前作，从“宝可梦是什么？”开始，到宝可梦的捕捉方法等细节信息，我们都尽量为初次游玩的玩家做得简单易懂。
+  translation: 我们的主题并非一味偏向对战特化，而是着力展现每一只宝可梦的个性。宝可梦华丽大赛追求的正是这种个体独有的乐趣。当然，对战系统也比以往更进一步。此外，考虑到初次接触系列的玩家，即使没玩过前作，从“宝可梦是什么？”到捕捉方法等细节指引，我们都力求设计得简明易懂。
 - type: dialogue
   speaker: N.O.M采访者
   original: 一番好きなポケモンはなんですか？
@@ -96,29 +96,28 @@ parallel_items:
   speaker: 增田顺一
   original: うーん。たくさんいるので、決められないんです。すいません。
   role: answer
-  translation: 嗯——因为有很多，所以决定不了。抱歉。
+  translation: 嗯……数量太多了，实在选不出来，不好意思。
 - type: dialogue
   speaker: N.O.M采访者
   original: Ｎ．Ｏ．Ｍ読者にメッセージを一言、お願いします。
   role: question
-  translation: 请给N.O.M的读者说一句话。
+  translation: 请对N.O.M的读者说一句话吧。
 - type: dialogue
   speaker: 增田顺一
   original: ２vs２での勝負はタイプ、技、とくせいを考えると本当にいろいろな遊びができます。またコンテストやひみつきちなど４人で遊べるものを多く入れてあるので、友達といろいろな遊びかたを発見して下さい！ とにかく４人で遊べるハードなので、そのおもしろさも４倍です!!
   role: answer
-  translation: 2对2的对战，只要考虑属性、招式和特性，真的能有各种各样的玩法。另外，我们还加入了很多可以4人一起玩的内容，比如华丽大赛和秘密基地，请和朋友一起发现各种玩法吧！总之这是一台可以4人同乐的机器，乐趣也是4倍!!
+  translation: 2对2对战结合属性、招式与特性，能衍生出极为丰富的战术玩法。此外，本作还收录了华丽大赛、秘密基地等诸多支持4人联机的内容，请和朋友一同发掘各种乐趣吧！毕竟是支持4人同乐的主机，快乐也是4倍！
 - type: image
   image: /assets/img/interviews/nom-0211-rs-2002/b_sugi.jpg
-  alt: 株式会社ゲームフリーク 杉森 建さん
-  caption: 株式会社ゲームフリーク 杉森 建さん
+  alt: 株式会社GAME FREAK 杉森建
+  caption: 株式会社GAME FREAK 杉森建
 - type: heading
   level: 3
   original: 杉森建：『ポケットモンスタールビー・サファイア』アートディレクター
   translation: 杉森建：《宝可梦 红宝石·蓝宝石》艺术总监
 - type: narrative
   original: 株式会社ゲームフリークで制作された数多くのソフトで、主にグラフィック全般を担当する。ポケモンのゲームでは、デザインチームを統括して、全てのキャラクターのディレクションを行なっている。
-  translation: 在株式会社GAME FREAK制作的众多软件中，他主要负责整体的图形部分。在宝可梦游戏中，他统管设计团队，对所有角色进行指导。
-  note: GAME FREAK是开发宝可梦系列游戏的日本公司。
+  translation: 在株式会社GAME FREAK开发的众多作品中主要负责美术视觉整体把控；在宝可梦游戏中统管设计团队，负责所有角色的艺术指导。
 - type: dialogue
   speaker: N.O.M采访者
   original: 杉森さんのお仕事の内容を教えて下さい。
@@ -128,60 +127,60 @@ parallel_items:
   speaker: 杉森建
   original: 主にキャラクターの監修です。ゲームフリークには、自分もふくめてデザイナーが何人もいて、みんなでいろいろなアイディアを出しあいます。そうして生まれてきたデザインを私がチェックして、イメージをあわせていきます。
   role: answer
-  translation: 主要是监修角色。GAME FREAK包括我在内有好几位设计师，大家会一起提出各种点子。我再对这样诞生的设计进行检查，统一形象。
+  translation: 主要是角色监修。GAME FREAK包括我在内有好几位设计师，大家群策群力提出各种点子，再由我审核由此诞生的设计稿，统一整体风格与形象。
 - type: dialogue
   speaker: N.O.M采访者
   original: アドバンスでの初めてのポケモンのゲームソフトで、色数も増えました。デザイン作業をする上で、これまでと変わったところはありましたか？
   role: question
-  translation: 这是Advance上首款宝可梦游戏，颜色数量也增加了。在设计工作上，和以往相比有什么变化吗？
+  translation: 这是Advance上的首款宝可梦游戏，可用色数也增多了。在设计工作上，与以往相比有什么变化吗？
   note: Advance指Game Boy Advance，任天堂2001年发售的掌机。
 - type: dialogue
   speaker: 杉森建
   original: 今までのゲームボーイでは不可能だった公式イラストやＴＶアニメの絵に近い繊細な表現ができるようになりました。一方で、ポケモンらしくない複雑な色や形になりすぎないように気をつけました。
   role: answer
-  translation: 以前在Game Boy上无法实现的、接近官方插画和电视动画画面的细腻表现，现在可以做到了。另一方面，我也注意不让颜色和形状变得过于复杂，以致失去宝可梦的风格。
+  translation: 以往在Game Boy上难以实现的、接近官方插画与电视动画质感的细腻表现，如今都能做到了。但与此同时，我们也刻意避免色彩和造型过于繁复，以免失去宝可梦应有的韵味。
 - type: dialogue
   speaker: N.O.M采访者
   original: 杉森さんの一番のお気に入りのポケモンは、ズバリなんですか？
   role: question
-  translation: 杉森先生最喜欢的一只宝可梦，直截了当地说是什么？
+  translation: 直截了当地问，杉森先生最中意哪一只宝可梦？
 - type: dialogue
   speaker: 杉森建
   original: 一番は決められないのですが、地味であまり人気のなさそうなポケモンほど愛着がわきます。親バカのようなものかも。
   role: answer
-  translation: 虽然没法决定最喜欢哪一只，但越是朴素、看起来不太受欢迎的宝可梦，越让人产生感情。也许就像父母偏爱自己的孩子一样吧。
+  translation: 最喜欢哪一只实在难定，不过越是朴素、看似不起眼的宝可梦，反而越让我心生偏爱，大概就像护短的父母心理吧。
 - type: dialogue
   speaker: N.O.M采访者
   original: Ｎ．Ｏ．Ｍ読者にメッセージを一言、お願いします。
   role: question
-  translation: 请给N.O.M的读者说一句话。
+  translation: 请对N.O.M的读者说一句话吧。
 - type: dialogue
   speaker: 杉森建
   original: 前作同様にかわいいやつ、不気味なやつ、カッコイイやつ。たくさんの新ポケモンをデザインしました。また、「えっ、これがポケモン？」とびっくりしてしまうような姿の新キャラクターもいますので、新作ならではの新鮮さも感じてもらえると思います。 ぜひ全部のポケモンをつかまえてね！
   role: answer
-  translation: 和上一作一样，有可爱的家伙、诡异的家伙、帅气的家伙。我设计了很多新宝可梦。另外，还有一些外形会让人吃惊地想“咦，这也是宝可梦？”的新角色，所以我想大家能感受到新作独有的新鲜感。请一定要把所有的宝可梦都捉住哦！
+  translation: 和前作一样，可爱的、诡异的、帅气的——我们设计了众多新宝可梦。其中还有一些造型会让人惊讶地感叹“咦，这也是宝可梦？”的新角色，相信大家定能体会到新作独有的新鲜感。请务必把所有宝可梦都收服吧！
 - type: image
   image: /assets/img/interviews/nom-0211-rs-2002/b_ishi.jpg
-  alt: 株式会社ポケモン代表取締役社長 石原恒和さん
-  caption: 株式会社ポケモン代表取締役社長 石原恒和さん
+  alt: 株式会社宝可梦代表董事社长 石原恒和
+  caption: 株式会社宝可梦代表董事社长 石原恒和
 - type: heading
   level: 3
   original: 石原恒和：『ポケットモンスター』エグゼクティブプロデューサー
   translation: 石原恒和：《宝可梦》执行制作人
 - type: narrative
   original: 95年に株式会社クリーチャーズを設立し、『ポケットモンスター赤・緑』をプロデュース。現在は、株式会社ポケモンにて、「ポケモンカードゲーム」や、テレビアニメ、劇場映画など全世界でのポケモン全体のブランドマネジメントに携わる。
-  translation: 1995年创立株式会社Creatures，制作了《宝可梦 红·绿》。现在在株式会社宝可梦，参与“宝可梦集换式卡牌游戏”、电视动画、剧场版电影等全世界宝可梦整体的品牌管理。
+  translation: 1995年创立株式会社Creatures，担任《宝可梦 红·绿》制作人。目前在株式会社宝可梦负责“宝可梦集换式卡牌游戏”、电视动画、剧场版电影等宝可梦在全球的整体品牌管理。
   note: 株式会社Creatures是参与宝可梦系列开发与授权的公司。
 - type: dialogue
   speaker: N.O.M采访者
   original: 石原さんのお仕事の内容を教えてください。
   role: question
-  translation: 请告诉我们石原先生的工作内容。
+  translation: 请介绍一下石原先生的工作内容。
 - type: dialogue
   speaker: 石原恒和
   original: ポケモンが、ずーっと長くみんなに遊ばれるためには、なにをすればいいのか？をいつも考えています。ゲームボーイアドバンスやゲームキューブのソフトのことや、カードゲームのこと、ＴＶアニメや映画、そして集めたくなるフィギュアのことなんかも考えています。そして、そういったいろいろなポケモンの遊びが、いろいろとつながったり関係しあったりすると、もっと深くておもしろくなるんじゃないかとか思っています。
   role: answer
-  translation: 我一直在思考，为了让宝可梦能长久地被大家玩下去，该做些什么？我在考虑Game Boy Advance和GameCube的软件、卡牌游戏、电视动画和电影，还有让人想要收集的手办等等。而且我觉得，这些各种各样的宝可梦玩法如果能相互联系、相互关联，会不会变得更深更有趣呢。
+  translation: 我一直在思考：该做些什么，才能让宝可梦长长久久地陪伴大家玩下去？无论是Game Boy Advance和GameCube的游戏、卡牌游戏、电视动画与电影，还是让人忍不住想收藏的手办，全都在我的考量之中。而且我觉得，如果这些五花八门的宝可梦体验能彼此连通、相互呼应，一定会变得更有深度、更加有趣。
 - type: dialogue
   speaker: N.O.M采访者
   original: 株式会社ポケモンってどんな会社でしょうか？
@@ -191,13 +190,13 @@ parallel_items:
   speaker: 石原恒和
   original: Ｑ．１でお答えしたような仕事を全世界で展開することが目的の会社です。今回の「ルビー・サファイア」では発売元として、任天堂さんと協力してみなさんに商品をお届けします。そのほかにもポケモンセンターというお店を運営したり、ポケモンカードも発売しているんです。
   role: answer
-  translation: 是以在全世界开展我在Q.1中回答的那种工作为目的的公司。这次的“红宝石·蓝宝石”，我们作为发行方，与任天堂合作把商品送到大家手中。除此之外，我们还经营着叫宝可梦中心的店铺，也发售宝可梦卡牌。
+  translation: 就是以在全世界推行我刚才在Q.1中提到的那些业务为宗旨的公司。这次的《红宝石·蓝宝石》由我们作为发行方，与任天堂携手呈现给大家。此外，我们还运营名为“宝可梦中心”的官方商店，并负责发售宝可梦卡牌。
   note: 宝可梦中心是销售宝可梦周边商品的官方店铺。
 - type: dialogue
   speaker: N.O.M采访者
   original: お気に入りのポケモンは何ですか？
   role: question
-  translation: 您最喜欢的宝可梦是什么？
+  translation: 您最喜欢的宝可梦是哪一只？
 - type: dialogue
   speaker: 石原恒和
   original: ペリッパーです！
@@ -207,12 +206,12 @@ parallel_items:
   speaker: N.O.M采访者
   original: Ｎ．Ｏ．Ｍ読者へメッセージをお願いします。
   role: question
-  translation: 请给N.O.M的读者说几句话。
+  translation: 请给N.O.M的读者送上寄语。
 - type: dialogue
   speaker: 石原恒和
   original: 「ルビー・サファイア」が発売になり、ホウエン地方という場所で、ポケモンの世界が新しく始まります。ポケモンが初めての人もこれまでにも楽しんでくれた人も、楽しみにしていてくださいね！
   role: answer
-  translation: 《红宝石·蓝宝石》发售了，在丰缘地区这个地方，宝可梦的世界将重新开始。无论是第一次接触宝可梦的人，还是至今一直乐在其中的人，都请期待吧！
+  translation: 随着《红宝石·蓝宝石》的发售，宝可梦的世界将在丰缘地区全新启程。无论是初次接触宝可梦的新朋友，还是陪伴至今的老玩家，都请满怀期待吧！
   note: 丰缘地区是《红宝石·蓝宝石》的舞台，为宝可梦系列第三世代新增的地区。
 interview_id: PKMN-0115
 ---

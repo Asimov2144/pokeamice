@@ -30,7 +30,7 @@ workflow:
   preprocess: done
   ocr: not_applicable
   translation: done
-  proofreading: pending
+  proofreading: manual-verified
   published: done
 entities:
   people:
@@ -46,47 +46,47 @@ parallel_items:
 - type: heading
   level: 2
   original: 「ゲーム会議」 Vol.9 1997年8月20日発行　※２ページ目以降
-  translation: '《游戏会议》 Vol.9 1997年8月20日发行'
+  translation: '《游戏会议》Vol.9 1997年8月20日发行'
   note: '第2页及以后'
 - type: heading
   level: 3
   original: 『ポケモン』が変えたデータトレードゲームの可能性
-  translation: 《宝可梦》改变了数据交换游戏的可能性
+  translation: 《宝可梦》所改变的数据交换游戏的可能性
 - type: paragraph
   original: ポケモンを特集した企画で、ゲームフリークの開発スタッフの座談会や田尻氏へのインタビューをはじめに、
-  translation: 这是以宝可梦为主题的专题企划，内容包括GAME FREAK开发团队的座谈会、对田尻智的采访，
+  translation: 这是宝可梦专题企划，涵盖GAME FREAK开发团队座谈会、田尻智专访，
 - type: paragraph
   original: ネット上のポケモンの情報を扱ったサイトについて、通信システムについて触れたコラムなど内容盛りだくさんで、
-  translation: 以及介绍网络上宝可梦信息网站、探讨通信系统的专栏等，内容十分丰富。
+  translation: 以及网络宝可梦信息网站介绍、通信系统专栏等，内容相当丰富。
 - type: paragraph
   original: それぞれの詳細は以下の通り。
   translation: 各项详情如下。
 - type: paragraph
   original: サイト内リンク： 田尻さんのインタビュー記事
-  translation: 站内链接：田尻智的采访文章
+  translation: 站内链接：田尻先生的访谈文章
   note: 田尻智是宝可梦系列的原案企划者，GAME FREAK的社长。
 - type: heading
   level: 3
   original: これからも、子供が楽しめる親切なゲームを作りたい　4～11ページ
-  translation: 今后也想制作能让孩子们快乐、贴心的游戏 第4～11页
+  translation: 今后也想做出让孩子乐在其中的贴心游戏（第4～11页）
 - type: paragraph
   original: ゲームフリークの杉森建、森本茂樹、増田順一、太田健程の4名による座談会を構成した記事。
-  translation: 这是一篇由GAME FREAK的杉森建、森本茂树、增田顺一、太田健程四人组成的座谈会文章。
+  translation: 这是整理自GAME FREAK杉森建、森本茂树、增田顺一、太田健程四人座谈会的报道。
   note: 杉森建是宝可梦系列的主要画师，增田顺一是作曲家兼游戏设计师，森本茂树和太田健程也是GAME FREAK的开发人员。
 - type: paragraph
   original: 中古の『ポケモン』のソフトを買うのが社内で当時流行っていて、
-  translation: 当时公司内部流行购买二手的《宝可梦》游戏软件，
+  translation: 当时公司内部流行买二手《宝可梦》游戏，
 - type: paragraph
   original: 田尻社長が最初に買ったのがきっかけであることを森本氏が語っていて、
-  translation: 森本先生提到，起因是田尻社长最先买了二手软件。
+  translation: 森本先生在文中提到，起因是田尻社长带头先买的。
   note: 森本茂树在采访中透露了这一趣闻。
 - type: paragraph
   original: ちなみに、森本氏はニョロモやマンキーのデザインを手掛けたことも同取材で明かしている。
-  translation: 顺便一提，森本先生还在同一采访中透露，他参与了蚊香蝌蚪和猴怪的设计。
-  note: 蚊香蝌蚪（ニョロモ）和猴怪（マンキー）是初代宝可梦中的宝可梦。
+  translation: 顺便一提，森本先生也在同次采访中透露，他负责了蚊香蝌蚪和猴怪的设计。
+  note: 蚊香蝌蚪（ニョロモ）和猴怪（マンキー）均为初代登场的宝可梦。
 - type: paragraph
   original: ※ 加筆修正予定
-  translation: ※ 预定补充和修正
+  translation: ※ 预计后续增补修订
   note: 表示该文章内容可能在未来进行更新或修改。
 - type: heading
   level: 3
@@ -94,35 +94,35 @@ parallel_items:
   translation: 在互联网上获取《宝可梦》信息！
 - type: paragraph
   original: 任天堂やゲームフリーク、ポケモンカードの公式サイトと共に、ファンが作った個人サイトも紹介した記事。
-  translation: 这篇文章介绍了任天堂、GAME FREAK、宝可梦卡牌的官方网站，同时也介绍了粉丝制作的个人网站。
+  translation: 本文在介绍任天堂、GAME FREAK、宝可梦卡牌官网的同时，也介绍了粉丝自制的个人网站。
 - type: paragraph
   original: 紹介された3つのファンサイトは現存してないものの、サイトの一部がアーカイブとして残っているので、
-  translation: 虽然介绍的三个粉丝网站现已不存在，但网站的部分内容作为存档保留了下来，
+  translation: 文中介绍的三个粉丝网站虽已不复存在，但部分页面仍有存档保留，
   note: 指这些网站可能通过互联网档案馆（如Wayback Machine）等保存了部分内容。
 - type: paragraph
   original: ポケモンブームを知らない人（筆者もその一人）にとっても当時の雰囲気を知るうえで貴重な存在。
-  translation: 对于不了解宝可梦热潮的人来说（笔者也是其中之一），这也是了解当时氛围的宝贵资料。
+  translation: 对未曾亲历宝可梦热潮的人（笔者也是其一）而言，仍是感受当时氛围的珍贵资料。
 - type: paragraph
   original: メモ:1997年に小学館から発行された文庫本 『ポケモンの秘密』（Amazon） の66～69ページでもファンサイトを紹介
   translation: '备注：1997年小学馆发行的文库本《宝可梦的秘密》（Amazon）第66～69页也介绍了粉丝网站。'
   note: '小学馆：日本出版社，曾出版宝可梦相关书籍。'
 - type: paragraph
   original: 読み物： 「インターネットにおけるポケモンサイト黎明期の記憶」 （かけるのページ）
-  translation: 读物：《互联网上宝可梦网站黎明期的记忆》（出自“かける的页面”）
+  translation: 读物：《互联网上宝可梦网站黎明期的记忆》（かける的页面）
 - type: heading
   level: 3
   original: 連載コラム「田村環のコンピュータゲーム内部事情」のメモ
-  translation: 连载专栏《田村环的电脑游戏内幕》的备注
+  translation: 连载专栏《田村环的电子游戏内部实情》备注
 - type: paragraph
   original: 同号はデータトレードゲーム特集ということから、ポケモン以外にも様々なゲームが紹介されていて、
-  translation: 该期是数据交易游戏特辑，因此除了宝可梦之外，还介绍了各种其他游戏。
+  translation: 本期为数据交换游戏特辑，因此除宝可梦外也介绍了各类其他游戏，
 - type: paragraph
   original: 同誌で連載されていた田村環のコラム（第9回）では「通信ゲームとネットワークゲーム」というタイトルで、
   translation: 该杂志连载的田村环专栏（第9回）以《通信游戏与网络游戏》为题，
 - type: paragraph
   original: ポケモンの交換時に通信ケーブルを使用した際の通信処理について分かりやすく解説している。
-  translation: 通俗易懂地解释了在宝可梦交换时使用通信电缆的通信处理过程。
-  note: 通信电缆：指Game Boy连接线，用于联机对战或交换。
+  translation: 通俗易懂地解说了宝可梦使用连接线交换时的通信处理机制。
+  note: 连接线（通信ケーブル）：指Game Boy联机线，用于联机对战或交换。
 - type: heading
   level: 2
   original: 「コロコロコミック」1998年4月号　498ページ
@@ -130,10 +130,10 @@ parallel_items:
 - type: heading
   level: 3
   original: ポケット・モンスター金・銀　発売延期のお知らせ
-  translation: 宝可梦 金·银 发售延期通知
+  translation: 《宝可梦 金·银》发售延期通知
 - type: paragraph
   original: プロデューサーの石恒恒和氏からのお話という形式で、金・銀の発売延期のお詫びと共に、
-  translation: 以制作人石原恒和先生致辞的形式，对金·银发售延期表示歉意，同时
+  translation: 以制作人石原恒和先生寄语的形式，就《金·银》发售延期致歉，同时
   note: 原文作“石恒恒和”，系来源页笔误，应为石原恒和。
 - type: paragraph
   original: 映画『ミュウツーの逆襲』の公開にあわせて、ピカチュウ版を発売する予定であることを報じた記事。
