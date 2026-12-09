@@ -1,8 +1,8 @@
 ---
 archive_type: scan_translation
 layout: interview-editorial
-title: Nintendo DREAM 2013：增田顺一与森本茂树谈《宝可梦 X・Y》对战
-display_title: 增田顺一与森本茂树谈《宝可梦 X・Y》对战
+title: Nintendo DREAM 2013：增田顺一与森本茂树谈《宝可梦 X·Y》对战
+display_title: 增田顺一与森本茂树谈《宝可梦 X·Y》对战
 title_ja: ポケットモンスター X・Y 増田順一＆森本茂樹インタビュー
 date: 2013-09-21
 era_skin: 2013
@@ -22,8 +22,8 @@ issue: 2013年11月号 別冊付録（Vol.235）
 publisher: 徳間書店
 interviewee: 增田顺一、森本茂树
 interviewer: Nintendo DREAM 編集部
-dek: 《宝可梦 X・Y》发售前夕，GAME FREAK的增田顺一与森本茂树围绕超级进化、妖精属性等对战新要素接受专访。
-summary: 《宝可梦 X・Y》发售前专访。增田顺一与森本茂树围绕超级进化、妖精属性、属性相性调整及培养简化等对战新要素，讲述设计思路与平衡考量。
+dek: 《宝可梦 X·Y》发售前夕，GAME FREAK的增田顺一与森本茂树围绕超级进化、妖精属性等对战新要素接受专访。
+summary: 《宝可梦 X·Y》发售前专访。增田顺一与森本茂树围绕超级进化、妖精属性、属性相性调整及培养简化等对战新要素，讲述设计思路与平衡考量。
 source_pages: P.4–13（10 个印刷页，5 张跨页图）
 source_leaf_range: [1, 5]
 source:
@@ -72,7 +72,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 「ポケットモンスター X・Y」発売直前記念！ 巻頭スペシャルインタビュー
-    translation: 《宝可梦 X・Y》发售前夕纪念！卷首特别访谈
+    translation: 《宝可梦 X·Y》发售前夕纪念！卷首特别访谈
   - type: heading
     kind: text
     region_type: heading
@@ -122,7 +122,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: シリーズの常識を覆す、さまざまな新しい試みが行われている『ポケットモンスター X・Y』。今回は「バトル」に関する新要素を中心に、開発を手掛けた株式会社ゲームフリークの増田順一さん、森本茂樹さんを直撃取材。バトル初心者へのアドバイスからディープな極秘情報まで、たっぷり語っていただきました！
-    translation: 《宝可梦 X・Y》进行了各种颠覆系列常识的新尝试。本次我们直击采访了负责开发的GAME FREAK的增田顺一和森本茂树，重点围绕与“对战”相关的新要素。从给对战初学者的建议到深入的极秘情报，他们畅谈了许多！
+    translation: 《宝可梦 X·Y》进行了各种颠覆系列常识的新尝试。本次我们直击采访了负责开发的GAME FREAK的增田顺一和森本茂树，重点围绕与“对战”相关的新要素。从给对战初学者的建议到深入的极秘情报，他们畅谈了许多！
   - speaker: caption
     type: paragraph
     kind: text
@@ -162,7 +162,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 今回は「ポケットモンスター X・Y」の新要素を中心に「ポケモンバトル」についてお伺いしたいと思います。よろしくお願いします。
-    translation: 本次想以《宝可梦 X・Y》的新要素为中心，请教关于“宝可梦对战”的内容。请多关照。
+    translation: 本次想以《宝可梦 X·Y》的新要素为中心，请教关于“宝可梦对战”的内容。请多关照。
   - speaker: 增田顺一
     type: paragraph
     kind: text

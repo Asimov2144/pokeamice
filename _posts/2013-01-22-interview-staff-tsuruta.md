@@ -41,7 +41,7 @@ parallel_items:
 - type: paragraph
   original: ＨＧ・ＳＳ 語っちゃいます！ その7
   translation: 畅谈心金魂银！第7回
-  note: HG・SS指《宝可梦 心金/魂银》。
+  note: HG·SS指《宝可梦 心金/魂银》。
 - type: paragraph
   original: みなさん、はじめまして！
   translation: 大家好，初次见面！
@@ -116,7 +116,7 @@ parallel_items:
 - type: paragraph
   original: 大事に育てて来たあのポケモンを、HG・SSに連れてきたり。
   translation: 把一直悉心培育的那只宝可梦带到《心金/魂银》里来。
-  note: HG・SS指《宝可梦 心金/魂银》，是《金/银》的重制版。
+  note: HG·SS指《宝可梦 心金/魂银》，是《金/银》的重制版。
 - type: paragraph
   original: いままでのシリーズでもう見慣れているポケモンでも、
   translation: 即使是之前系列中已经看惯了的宝可梦，

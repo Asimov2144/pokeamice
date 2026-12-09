@@ -115,7 +115,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: バトル・世界・ポケモン 秘話
-    translation: 对战・世界・宝可梦 秘话
+    translation: 对战·世界·宝可梦 秘话
     scan_box:
       - 140
       - 432

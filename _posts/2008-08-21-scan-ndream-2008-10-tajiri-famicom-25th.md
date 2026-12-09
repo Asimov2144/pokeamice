@@ -1426,7 +1426,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: FAMILY COMPUTER 25th Anniversary
-    translation: FAMILY COMPUTER 25th Anniversary
+    translation: Family Computer（FC 红白机）25周年纪念
     scan_box:
       - 71
       - 47
@@ -2465,7 +2465,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 【日本版パッケージと海外版パッケージ】杉森建さん（ゲームフリーク取締役・アートディレクター）の手による国内版（右）と比べ、海外版（左）はモンスターの集まりのようになっている。ファミコン時代はまだ「かわいい」ものは海外では受け入れられず、描き直しが行われた
-    translation: "【日本版包装与海外版包装】与杉森建先生（GAME FREAK董事・美术总监）亲手绘制的国内版（右）相比，海外版（左）呈现出怪物聚集的感觉。红白机时代，可爱的东西在海外还难以被接受，因此进行了重绘。"
+    translation: "【日本版包装与海外版包装】与杉森建先生（GAME FREAK董事·美术总监）亲手绘制的国内版（右）相比，海外版（左）呈现出怪物聚集的感觉。红白机时代，可爱的东西在海外还难以被接受，因此进行了重绘。"
     scan_box:
       - 1268
       - 844

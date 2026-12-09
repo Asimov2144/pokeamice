@@ -430,7 +430,7 @@ parallel_items:
   role: "answer"
 - speaker: "NicoNico采访者"
   original: "――ちなみに、『ポケットモンスター 赤・緑』は何人で作ったんですか？"
-  translation: "——顺便问一下，《宝可梦 红・绿》是几个人做的？"
+  translation: "——顺便问一下，《宝可梦 红·绿》是几个人做的？"
   role: "question"
 - speaker: "增田顺一"
   original: "増田：基本的な部分は9人です。『クインティ』もそのくらいですね。まあ、昔はドット絵だったので、それが可能だったのもありますけどね……。"

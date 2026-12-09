@@ -68,8 +68,8 @@ parallel_items:
   speaker: 大森滋
   translation: "当然，在GAME FREAK，我们承认Nintendo Switch是一台主机。我们确实这样定位它，而且从我们的角度来看，这也是第一款在主机上开发的主系列宝可梦RPG。但如你所知，Switch并不是真正传统意义上的主机，你可以随身带着它，也可以选择把它当作便携设备来玩。所以你可以把它带到朋友家，像玩传统宝可梦游戏那样面对面一起玩。所以与传统主机相比，它的定位有些特殊。"
 - original: Obviously, historically you guys have resisted targeting consoles. A lot of people speculated for years wondering when it would happen, and it never did until Switch seems like it almost forced it to happen. Was this inevitable? Say hypothetically Switch never happened. Say Switch was a traditional console that didn’t have a portable component. Do you think you would have gone this direction eventually anyway?
-  role: answer
-  speaker: "Polygon"
+  role: question
+  speaker: Polygon
   translation: 显然，从历史上看，你们一直抗拒以主机为目标平台。很多人多年来一直在猜测这会在什么时候发生，但直到Switch出现，这件事似乎才几乎是被迫发生的。这是不可避免的吗？假设Switch从未出现。假设Switch是一台没有便携部件的传统主机。你觉得你们最终还是会朝这个方向走吗？
 - original: It’s kind of hard to speculate where we would have gone if that were the direction, but I do think it’s fair to say that the Pokémon main series RPGs that we develop have a very strong connection with Nintendo hardware. So whatever they put out, they usually take a pretty unique approach with things and we try to kind of match that uniqueness with the games. But, yeah. That’s all I can really say.
   role: answer
@@ -247,7 +247,5 @@ parallel_items:
   speaker: 大森滋
   translation: 我不会说它受到了球球海狮的影响。这次我们对初始宝可梦采取的方向，确实是把它们当作一个团体或一套来对待，我们想赋予它们各自独特的个性，就像它们是一个团体一样。泪眼蜥更像是那种害羞、胆怯、也许有点悲伤的角色。还有炎兔儿，它非常有活力，但有时也会捣蛋。然后是敲音猴，它算是气氛制造者，几乎是这个团体的领导者，把大家凝聚在一起。所以我们想赋予它们各自独特的个性。
 - original: Vox Media has affiliate partnerships. These do not influence editorial content, though Vox Media may earn commissions for products purchased via affiliate links. For more information, see our ethics policy.
-  role: answer
-  speaker: 大森滋
   translation: Vox Media 有联盟合作伙伴关系。这些不会影响编辑内容，不过 Vox Media 可能会从通过联盟链接购买的产品中获得佣金。更多信息，请参阅我们的道德政策。
 ---

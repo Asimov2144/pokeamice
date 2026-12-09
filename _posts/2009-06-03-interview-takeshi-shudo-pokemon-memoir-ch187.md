@@ -99,7 +99,7 @@ parallel_items:
   translation: "在第183回的专栏里读过《超梦的诞生》大纲的人，我想有人注意到了，大纲里被称为“ミー”的克隆少女的名字，在剧本里变成了“アイ”。"
 - type: "paragraph"
   original: "言うまでもなく、英語の「私」……Ｉ・ＭＹ・ＭＥのＩからＭＥへの変更である。"
-  translation: "不用说，是英语的“我”……I・MY・ME的I到ME的变更。"
+  translation: "不用说，是英语的“我”……I·MY·ME的I到ME的变更。"
 - type: "paragraph"
   original: "ついでだがミーは僕の娘の名・三穂の略称で、いつもは「ミー」と呼んでいる。"
   translation: "顺带一提，ミー是我女儿名字三穗的简称，平时都叫她“ミー”。"

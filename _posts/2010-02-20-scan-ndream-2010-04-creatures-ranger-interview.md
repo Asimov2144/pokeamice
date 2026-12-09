@@ -3214,7 +3214,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: staff Interview ALL ABOUT Pokémon Ranger
-    translation: "staff Interview ALL ABOUT Pokémon Ranger"
+    translation: "员工访谈 关于宝可梦巡护员的一切"
     scan_box:
       - 32
       - 0

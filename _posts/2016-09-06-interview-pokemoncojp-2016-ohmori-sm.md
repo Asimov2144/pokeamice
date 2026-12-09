@@ -50,7 +50,7 @@ parallel_items:
 - type: heading
   level: 3
   original: 『サン・ムーン』という2つのタイトルにした理由
-  translation: 将标题定为《太阳・月亮》这两个的理由
+  translation: 将标题定为《太阳·月亮》这两个的理由
 - original: 私たちの暮らす地球にはたくさんの生命があふれています。
   role: answer
   speaker: 大森滋

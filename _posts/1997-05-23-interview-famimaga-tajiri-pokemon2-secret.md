@@ -95,7 +95,7 @@ parallel_items:
 - type: heading
   level: 3
   original: 「ファミマガ64」1996年8月23日・9月6日合併号　No.4・5　30～31ページ
-  translation: 《FamiMaga64》1996年8月23日・9月6日合并号 No.4・5 第30～31页
+  translation: 《FamiMaga64》1996年8月23日·9月6日合并号 No.4·5 第30～31页
 - type: heading
   level: 3
   original: 制作真っ最中の田尻氏にインタビュー　ポケットモンスター2
@@ -209,7 +209,7 @@ parallel_items:
 - type: heading
   level: 3
   original: お疲れさまインタビュー　『ポケットモンスター金・銀』開発秘話!!
-  translation: 辛苦了采访 《宝可梦 金・银》开发秘话！！
+  translation: 辛苦了采访 《宝可梦 金·银》开发秘话！！
 - type: heading
   level: 3
   original: 「The 64 DREAM」2000年2月号　71～73ページ

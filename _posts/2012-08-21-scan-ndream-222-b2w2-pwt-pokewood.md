@@ -124,7 +124,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 今月は前号で載せきれなかった開発スタッフインタビューに加え、『ポケモンB2・W2』を遊びつくすための攻略をたっぷりとお届け！ もう殿堂入りしている人もそうでない人も楽しめる8ページ特集です！
-    translation: "本月除了上一期未能刊载完的开发人员访谈之外，还为大家带来大量玩透《宝可梦B2・W2》的攻略！这是一期无论是否已经进入名人堂的人都能乐在其中的8页特辑！"
+    translation: "本月除了上一期未能刊载完的开发人员访谈之外，还为大家带来大量玩透《宝可梦B2·W2》的攻略！这是一期无论是否已经进入名人堂的人都能乐在其中的8页特辑！"
   - speaker: note
     type: paragraph
     kind: text
@@ -134,7 +134,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "ポケットモンスター\nブラック2・ホワイト2\nポケモン >> DS\n6月23日発売\n各4800円(込)\nRPG 1~5人プレイ用\nCERO全年齢\n通信:ワイヤレス○ ダウンロード×\nWi-Fiコネクション○\n赤外線通信対応"
-    translation: "宝可梦\n黑2・白2\n宝可梦 >> DS\n6月23日发售\n各4800日元（含税）\nRPG 1~5人游玩用\nCERO全年龄\n通信：无线○ 下载×\nWi-Fi连接○\n支持红外线通信"
+    translation: "宝可梦\n黑2·白2\n宝可梦 >> DS\n6月23日发售\n各4800日元（含税）\nRPG 1~5人游玩用\nCERO全年龄\n通信：无线○ 下载×\nWi-Fi连接○\n支持红外线通信"
   - type: heading
     kind: text
     region_type: heading
@@ -154,7 +154,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: まずは『ポケモンB2・W2』に登場する伝説のポケモンたちの情報をまとめておこう。どのポケモンも、ゲーム中で1匹しか入手できない貴重な存在だ。仲間にできれば、強力な戦力になってくれるだろう。また、特定の場所でのみ入手できる隠れ特性のポケモンも紹介しよう。
-    translation: 首先汇总一下《宝可梦B2・W2》中登场的传说的宝可梦们的信息。无论哪只宝可梦，都是在游戏中只能获得一只的珍贵存在。若能收为伙伴，想必会成为强大的战力。此外，也介绍一下只能在特定地点获得的隐藏特性宝可梦。
+    translation: 首先汇总一下《宝可梦B2·W2》中登场的传说的宝可梦们的信息。无论哪只宝可梦，都是在游戏中只能获得一只的珍贵存在。若能收为伙伴，想必会成为强大的战力。此外，也介绍一下只能在特定地点获得的隐藏特性宝可梦。
   - type: heading
     kind: text
     region_type: heading

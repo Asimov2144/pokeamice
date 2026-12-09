@@ -516,7 +516,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: いちのせ ごう①はなげポケモン♂ ②57m／550t ③娯楽型 ④犬吠岬、東京ジョイポリス、WINS ⑤作曲・アレンジ／ピアノ演奏／年に数回、万馬券をとる／会社にすむ／目ビーム
-    translation: 一之濑 刚①鼻毛宝可梦♂ ②57m／550t ③娱乐型 ④犬吠埼、东京Joypolis、WINS ⑤作曲・编曲／钢琴演奏／每年数次中万马券／住在公司／目光光束
+    translation: 一之濑 刚①鼻毛宝可梦♂ ②57m／550t ③娱乐型 ④犬吠埼、东京Joypolis、WINS ⑤作曲·编曲／钢琴演奏／每年数次中万马券／住在公司／目光光束
     scan_box:
       - 519
       - 725

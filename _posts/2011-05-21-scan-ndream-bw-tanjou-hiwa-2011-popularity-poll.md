@@ -741,7 +741,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: でんきグモポケモン●むし・でんき
-    translation: 电蜘蛛宝可梦●虫・电
+    translation: 电蜘蛛宝可梦●虫·电
     scan_box:
       - 860
       - 434
@@ -801,7 +801,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: こくいんポケモン●ドラゴン・でんき
-    translation: 黑阴宝可梦●龙・电
+    translation: 黑阴宝可梦●龙·电
     scan_box:
       - 116
       - 532
@@ -866,7 +866,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: たいようポケモン●むし・ほのお
-    translation: 太阳宝可梦●虫・火
+    translation: 太阳宝可梦●虫·火
     scan_box:
       - 1084
       - 997
@@ -882,7 +882,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ←むし・どくタイプのポケモンが上位に来るのは珍しい。カッコイイぜ！
-    translation: ←虫・毒属性的宝可梦能进入上位实属罕见。真帅！
+    translation: ←虫·毒属性的宝可梦能进入上位实属罕见。真帅！
     scan_box:
       - 770
       - 827
@@ -980,7 +980,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 76票メガムカデポケモン●むし・どく
-    translation: 76票 巨蜈蚣宝可梦●虫・毒
+    translation: 76票 巨蜈蚣宝可梦●虫·毒
     scan_box:
       - 575
       - 1153
@@ -1040,7 +1040,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: モモンガポケモン●でんき・ひこう
-    translation: 飞鼠宝可梦●电・飞行
+    translation: 飞鼠宝可梦●电·飞行
     scan_box:
       - 119
       - 1427
@@ -1202,7 +1202,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ろうそくポケモン●ゴースト・ほのお
-    translation: 蜡烛宝可梦●幽灵・火
+    translation: 蜡烛宝可梦●幽灵·火
     scan_box:
       - 119
       - 1898
@@ -1235,7 +1235,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: しょうりポケモン●エスパー・ほのお
-    translation: 胜利宝可梦●超能力・火
+    translation: 胜利宝可梦●超能力·火
     scan_box:
       - 585
       - 1898
@@ -1355,7 +1355,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 21位 63票キリキザンとうじんポケモン●あく・はがね
-    translation: 第21名 63票 劈斩司令 刀刃宝可梦●恶・钢
+    translation: 第21名 63票 劈斩司令 刀刃宝可梦●恶·钢
     scan_box:
       - 597
       - 143
@@ -1467,7 +1467,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 53票27位 マッギョトラップポケモン●じめん・でんき
-    translation: 53票第27名 泥巴鱼 陷阱宝可梦●地面・电
+    translation: 53票第27名 泥巴鱼 陷阱宝可梦●地面·电
     scan_box:
       - 1055
       - 760
@@ -2358,7 +2358,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "タイプ:ゴースト・ほのお"
-    translation: 属性：幽灵・火
+    translation: 属性：幽灵·火
     scan_box:
       - 668
       - 424
@@ -3399,7 +3399,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "タイプ:ドラゴン・ほのお"
-    translation: 属性：龙・火
+    translation: 属性：龙·火
     scan_box:
       - 675
       - 1069

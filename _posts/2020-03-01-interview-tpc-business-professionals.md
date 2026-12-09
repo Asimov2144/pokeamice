@@ -23,8 +23,6 @@ parallel_items:
   caption: 宝可梦公司的业务领袖们：早川和湖（Pokémon GO推进室）、松永充代（影像规划部）、大洞翔一（宣发企划部）
 - original: ポケモンのビジネスを内側から見つめるリーダーたちの目線。それぞれの仕事への向き合い方とは。
   translation: 从企业内部审视宝可梦商业版图的业务领袖视角——探寻他们各自面对工作时的哲学与坚守。
-  speaker: The Pokémon Company
-  role: answer
 - type: image
   image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_entry1.png
   alt: 2014年入社 Pokémon GO 推進室マネジャー 早川 和湖

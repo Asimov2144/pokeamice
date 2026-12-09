@@ -501,9 +501,9 @@ parallel_items:
   role: answer
 - type: paragraph
   original: Tiens, Masuda a aussi été en Espagne récemment. Et vu les indices présents dans SoLu, notamment les tapus représentant chacun des régions déjà visitées sauf Tokotoro qui rappelle fortement les régions hispaniques, et l'oiseau d'Ula-Ula représentant le flammenco... Pensez pas qu'il faudrait plutôt regarder dans cette direction?
-  translation: 话说，增田最近也去了西班牙。鉴于《太阳／月亮》中出现的线索，尤其是代表已访问地区的守护神们，除了卡璞・哞哞强烈让人联想到西班牙地区，还有乌拉乌拉岛的鸟代表弗拉门戈……你们不觉得应该朝这个方向看吗？
+  translation: 话说，增田最近也去了西班牙。鉴于《太阳／月亮》中出现的线索，尤其是代表已访问地区的守护神们，除了卡璞·哞哞强烈让人联想到西班牙地区，还有乌拉乌拉岛的鸟代表弗拉门戈……你们不觉得应该朝这个方向看吗？
   speaker: c0mpu73rguy
-  note: Masuda指增田顺一，宝可梦系列游戏总监。SoLu指《宝可梦 太阳／月亮》。Tokotoro是卡璞・哞哞的法语名。Ula-Ula是乌拉乌拉岛。
+  note: Masuda指增田顺一，宝可梦系列游戏总监。SoLu指《宝可梦 太阳／月亮》。Tokotoro是卡璞·哞哞的法语名。Ula-Ula是乌拉乌拉岛。
   role: answer
 - type: paragraph
   original: '+1130000'

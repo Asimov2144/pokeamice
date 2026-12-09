@@ -139,7 +139,8 @@ parallel_items:
   translation: "梦幻是游戏本身中不会出现、而是通过非正规手段获得的宝可梦。不少人为了好玩尝试那个方法并成功捕获了它，然后又试了一次，结果弄坏了自己的游戏。我们担心这种事再次发生，所以这次需要更有系统地处理。梦幻事件的影响比我们最初想象的大得多。这类事情也让前来参加实际活动交换宝可梦的人产生分歧，所以我们正在调整，打算制作一种名为“宝可梦机器”的特殊硬件。另外，虽然和实际游戏性无关，我们也在构思支持其他玩法的方式。"
   note: >-
     译者注（GlitterBerri）：The problem of people using the Mew glitch was so prevalent, Nintendo made an announcement about it, warning Japanese players that attempting the trick might erase their game, corrupt their data, and corrupt the games of others if they attempted to trade with them.
-    中文：使用梦幻漏洞的问题非常普遍，任天堂为此发布了一份公告，警告日本玩家尝试该技巧可能会抹除游戏、损坏数据，并且如果试图与他人交易，还会损坏他人的游戏
+    中文：使用梦幻漏洞的问题非常普遍，任天堂为此发布了一份公告，警告日本玩家尝试该技巧可能会抹除游戏、损坏数据，并且如果试图与他人交易，还会损坏他人的游戏。
+- original: We’re developing the game by gathering suggestions for improvements and recommendations from players. Then we can put everything in. I want there to be answers to the mysteries that players found in the previous games. I want to aim for an even more imaginative game within the confines of the Game Boy hardware, and pay attention to the little details.
   role: answer
   speaker: 田尻智
   translation: 我们通过收集玩家的改进建议和推荐来开发游戏。然后我们可以把所有内容都放进去。我希望玩家在前作中发现的谜团都能有答案。我希望在Game Boy硬件的限制内，打造一款更具想象力的游戏，并关注细节。

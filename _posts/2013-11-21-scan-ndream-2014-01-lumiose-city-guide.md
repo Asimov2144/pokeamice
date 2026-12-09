@@ -2956,7 +2956,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "『ポケモン X・Y』に登場する、さまざまな人物にスポットを当てるコーナー。今回は、ミアレシティで初めて出会うことになる、主人公たちとも縁が深い2人の登場人物を紹介します!"
-    translation: 这是一个聚焦《宝可梦 X・Y》中登场形形色色人物的栏目。本次将介绍在密阿雷市初次相遇、与主角们缘分颇深的两位登场人物！
+    translation: 这是一个聚焦《宝可梦 X·Y》中登场形形色色人物的栏目。本次将介绍在密阿雷市初次相遇、与主角们缘分颇深的两位登场人物！
     scan_box:
       - 395
       - 219
@@ -3417,7 +3417,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 『ポケットモンスター X・Y』のサウンドトラックCDの ごあんないです
-    translation: 《宝可梦 X・Y》原声带CD的介绍
+    translation: 《宝可梦 X·Y》原声带CD的介绍
     scan_box:
       - 828
       - 1028

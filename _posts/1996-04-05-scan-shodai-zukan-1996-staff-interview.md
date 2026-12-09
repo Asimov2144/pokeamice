@@ -2342,7 +2342,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: 企画・構成 陣内 弘之（Creatures inc.）
-    translation: 企划・构成 阵内弘之（Creatures inc.）
+    translation: 企划·构成 阵内弘之（Creatures inc.）
     scan_box:
       - 150
       - 971

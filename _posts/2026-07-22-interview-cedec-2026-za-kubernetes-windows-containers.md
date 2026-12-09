@@ -139,7 +139,7 @@ parallel_items:
 
     2. 采用 Windows 容器和 Kubernetes 的理由
 
-    3. 导入时的课题与对策 ／ 4. 导入成果・总结'
+    3. 导入时的课题与对策 ／ 4. 导入成果·总结'
 - type: heading
   level: 2
   original: Z-A以前のCI/CD ビルド環境の紹介
@@ -207,8 +207,8 @@ parallel_items:
     本番環境のVMを新しいイメージで再作成
 
     保守するCI/CD環境の数が年々増加しており、作業負担が大きくなっていた'
-  translation: "课题①：不定期发生的CI/CD环境更新工作繁杂\n每个项目的语言/SDK/构建工具版本不同\n版本更新每月可能发生数次，每次都要进行以下更新工作\n① 创建机器镜像\n手动创建更新了版本的Azure VM机器镜像\n② 创建验证用VM\n在不会影响生产环境CI/CD的验证环境中，基于①创建的机器镜像创建VM"
-  note: '构建确认和构建产物的动作确认由其他团队负责 ③ 应用到生产环境 用新镜像重新创建生产环境的VM 需要维护的CI/CD环境数量逐年增加，工作负担越来越大'
+  translation: "课题①：不定期发生的CI/CD环境更新工作繁杂\n每个项目的语言/SDK/构建工具版本不同\n版本更新每月可能发生数次，每次都要进行以下更新工作\n① 创建机器镜像\n手动创建更新了版本的Azure VM机器镜像\n② 创建验证用VM\n在不会影响生产环境CI/CD的验证环境中，基于①创建的机器镜像创建VM\n③ 应用到生产环境\n用新镜像重新创建生产环境的VM\n需要维护的CI/CD环境数量逐年增加，工作负担越来越大"
+  note: '构建确认和构建产物的动作确认由其他团队负责'
 - type: image
   image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-12.jpg
   alt: 『Pokémon LEGENDS Z-A』におけるKubernetes × Windowsコンテナを活用したCI/CDの構築事例 - 第12页
@@ -475,8 +475,8 @@ parallel_items:
     ビルド用イメージのベースにはWindows Server Coreを採用
 
     (Nano Serverはビルドツールが動作しない)'
-  translation: "Windows 容器镜像与 Linux 相比，大小相差悬殊\nOS 类型 ／ 镜像大小(解压前) ／ 镜像大小(解压后) ／ Alpine ／ 3.7MB ／ 8.3MB ／ Debian ／ 47MB ／ 106MB ／ Ubuntu ／ 40MB ／ 118MB\nWindows Nano Server\n180MB ／ 450MB\nWindows Server Core\n2GB ／ 4.9GB ／ Windows Server ／ 5.9GB ／ 13.7GB"
-  note: '以 2026 年 6 月时点的最新镜像进行测量 构建用镜像的基础采用 Windows Server Core (Nano Server 无法运行构建工具)'
+  translation: "Windows 容器镜像与 Linux 相比，大小相差悬殊\nOS 类型 ／ 镜像大小(解压前) ／ 镜像大小(解压后) ／ Alpine ／ 3.7MB ／ 8.3MB ／ Debian ／ 47MB ／ 106MB ／ Ubuntu ／ 40MB ／ 118MB\nWindows Nano Server\n180MB ／ 450MB\nWindows Server Core\n2GB ／ 4.9GB ／ Windows Server ／ 5.9GB ／ 13.7GB\n构建用镜像的基础采用 Windows Server Core（Nano Server 无法运行构建工具）"
+  note: '以 2026 年 6 月时点的最新镜像进行测量'
 - type: image
   image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-23.jpg
   alt: 『Pokémon LEGENDS Z-A』におけるKubernetes × Windowsコンテナを活用したCI/CDの構築事例 - 第23页
@@ -855,7 +855,7 @@ parallel_items:
   image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-40.jpg
   alt: 『Pokémon LEGENDS Z-A』におけるKubernetes × Windowsコンテナを活用したCI/CDの構築事例 - 第40页
 - original: "ゲームフリークではアプローチ① DaemonSet + Taintを選択\n観点\nアプローチ① DaemonSet + Taint\nアプローチ② カスタムマシンイメージ\nベンダー依存 ／ なし（標準機能・オンプレ可）\n\nあり（AWS可 / Azure未対応/ GCP未対応）\n\nウォームアップ\n必要（ゲームフリークの場合、30〜45分）\n\n不要 ／ ディスク費用 ／ 停止VM分が常時発生 ／ VM起動中のみ ／ 運用負荷\nKubernetesリソースの管理\nカスタムVMイメージの管理\nマシンイメージをカスタマイズできるオンプレ環境もしくはAWSを\nメインで利用しているならアプローチ②も非常に有力\n- Windowsインスタンスの費用がより安価なAzureのKubernetesサービス(AKS)を採用したため\n- AKSはカスタムマシンイメージ機能は2026年6月時点で未対応\n- ウォームアップ時間については頻繁にVMの再作成を行わないため許容とした"
-  translation: "GAME FREAK 选择了方案① DaemonSet + Taint\n\n| 观点 | 方案① DaemonSet + Taint | 方案② 自定义机器镜像 |\n| --- | --- | --- |\n| 供应商依赖 | 无（标准功能・可本地部署） | 有（AWS 可用 / Azure 不支持 / GCP 不支持） |\n| 预热 | 需要（GAME FREAK 的情况下，30〜45 分钟） | 不需要 |\n| 磁盘费用 | 停止 VM 部分持续产生 | 仅 VM 启动期间产生 |\n| 运维负担 | 管理 Kubernetes 资源 | 管理自定义 VM 镜像 |\n\n如果主要使用可自定义机器镜像的本地环境或 AWS，方案②也非常有潜力\n- 因为采用了 Windows 实例费用更便宜的 Azure 的 Kubernetes 服务（AKS）\n\n- AKS 在 2026 年 6 月时点尚未支持自定义机器镜像功能\n- 关于预热时间，由于不会频繁重建 VM，因此视为可接受"
+  translation: "GAME FREAK 选择了方案① DaemonSet + Taint\n\n| 观点 | 方案① DaemonSet + Taint | 方案② 自定义机器镜像 |\n| --- | --- | --- |\n| 供应商依赖 | 无（标准功能·可本地部署） | 有（AWS 可用 / Azure 不支持 / GCP 不支持） |\n| 预热 | 需要（GAME FREAK 的情况下，30〜45 分钟） | 不需要 |\n| 磁盘费用 | 停止 VM 部分持续产生 | 仅 VM 启动期间产生 |\n| 运维负担 | 管理 Kubernetes 资源 | 管理自定义 VM 镜像 |\n\n如果主要使用可自定义机器镜像的本地环境或 AWS，方案②也非常有潜力\n- 因为采用了 Windows 实例费用更便宜的 Azure 的 Kubernetes 服务（AKS）\n\n- AKS 在 2026 年 6 月时点尚未支持自定义机器镜像功能\n- 关于预热时间，由于不会频繁重建 VM，因此视为可接受"
   note: Taint 是 Kubernetes 中用于排斥 Pod 调度的标记，DaemonSet 配合 Taint 可确保每个节点运行特定 Pod。
 - type: heading
   level: 3
@@ -956,7 +956,7 @@ parallel_items:
   image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-44.jpg
   alt: 『Pokémon LEGENDS Z-A』におけるKubernetes × Windowsコンテナを活用したCI/CDの構築事例 - 第44页
 - original: "① 多層構造で「どの層が原因か」を切り分けにくい\n- Pod → CNIプラグイン → kube-proxy → ホストの\nネットワークと多層\n- WindowsではこれらがHNS/VFP経由でOS内部に隠\n蔽される\n② エラー状態が揮発し、保全・再現が難しい\n- Pod破棄時にHNSエンドポイントが回収され、障害時\nの状態が消える\n- 低頻度とはいえノード単位で発生するため、再現条\n件の特定も難しい\nネットワーク関連のトラブルシューティングの難易度が高い\nアプリ / Pod ／ CNI プラグイン ／ kube-proxy\nHNS / VFP（Windows OS）\n\nホスト NIC・DNS\nオレンジの層は HNS / VFP として OS 内部で処理される\n※ HNS(Host Network Service)：コンテナの仮想ネットワーク・エンドポイント・ポリシーを管理する制御プレーン。APIはHCN(Host Compute Network)\n\n※ VFP(Virtual Filtering Platform)：Hyper-V仮想スイッチ上でNAT・ロードバランシング・ACL等のパケット処理を行うデータプレーン"
-  translation: "① 多层结构导致难以判断“哪一层是原因”\n\n- Pod → CNI 插件 → kube-proxy → 主机的网络，多层结构\n- 在 Windows 中，这些通过 HNS/VFP 被隐藏在 OS 内部\n② 错误状态易失，难以保存和复现\n- Pod 销毁时 HNS 端点被回收，故障时的状态消失\n- 虽然频率低，但以节点为单位发生，因此也难以确定复现条件\n\n网络相关故障排查难度高\n\n应用 / Pod / CNI 插件 / kube-proxy\nHNS / VFP（Windows OS）\n\n主机 NIC・DNS\n橙色层作为 HNS / VFP 在 OS 内部处理"
+  translation: "① 多层结构导致难以判断“哪一层是原因”\n\n- Pod → CNI 插件 → kube-proxy → 主机的网络，多层结构\n- 在 Windows 中，这些通过 HNS/VFP 被隐藏在 OS 内部\n② 错误状态易失，难以保存和复现\n- Pod 销毁时 HNS 端点被回收，故障时的状态消失\n- 虽然频率低，但以节点为单位发生，因此也难以确定复现条件\n\n网络相关故障排查难度高\n\n应用 / Pod / CNI 插件 / kube-proxy\nHNS / VFP（Windows OS）\n\n主机 NIC·DNS\n橙色层作为 HNS / VFP 在 OS 内部处理"
   note: 'HNS(Host Network Service)：管理容器虚拟网络、端点、策略的控制平面。API 为 HCN(Host Compute Network) ※ VFP(Virtual Filtering Platform)：在 Hyper-V 虚拟交换机上进行 NAT、负载均衡、ACL 等数据包处理的数据平面'
 - type: image
   image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-45.jpg
@@ -980,7 +980,7 @@ parallel_items:
     ※ ネットワーク診断ツールはMicrosoft SDN GitHubリポジトリで公開されているものを使用。URLは
 
     本スライドの最後(付録)に記載'
-  translation: '- 虽然进行了 kube-state-metrics・cAdvisor 的监控，但仅此并不充分
+  translation: '- 虽然进行了 kube-state-metrics·cAdvisor 的监控，但仅此并不充分
 
     - 使问题发生时的网络调查成为可能
 
@@ -1037,7 +1037,7 @@ parallel_items:
   image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-50.jpg
   alt: 『Pokémon LEGENDS Z-A』におけるKubernetes × Windowsコンテナを活用したCI/CDの構築事例 - 第50页
 - original: "GitLab Runner マネージャー (Linux)\n\nCIジョブをBuild Podとしてスケジュール\n最終的なアーキテクチャ(全体像)\n\nAWS ／ GitLab サーバー ／ ソースコード管理 ／ CI/CD制御 ／ CodeArtifact ／ ライブラリパッケージ管理 ／ (オリジン) ／ Amazon S3 ／ ビルド成果物の管理 ／ Express ／ Route ／ (閉域網) ／ Direct ／ Connect ／ (閉域網) ／ オフィス拠点 ／ 相互接続拠点DC ／ Azure\nAzure Kubernetes Service\nRouter\nWindowsノードプール (自動スケール)\n\nジョブ需要に応じてノードが増減\nBuild Podでビルドを実行\nキャッシュ制御・監視\nキャッシュ済みノードのみBuild Podを割当\n異常ノードは自動再起動\nAzure Container Registry\nビルド用イメージ管理\nAzure Blob Storage\nライブラリパッケージ管理 ／ (キャッシュ) ／ イメージ pull ／ パッケージ ／ キャッシュ取得 ／ 閉域網"
-  translation: "GitLab Runner 管理器 (Linux)\n\n将CI作业作为Build Pod进行调度\n最终架构(整体图)\n\nAWS ／ GitLab 服务器 ／ 源代码管理 ／ CI/CD控制 ／ CodeArtifact ／ 库包管理 ／ (源) ／ Amazon S3 ／ 构建产物管理 ／ Express ／ Route ／ (封闭网络) ／ Direct ／ Connect ／ (封闭网络) ／ 办公室据点 ／ 互连据点DC ／ Azure\nAzure Kubernetes Service\nRouter\nWindows节点池 (自动伸缩)\n\n根据作业需求增减节点\n在Build Pod中执行构建\n缓存控制・监控\n仅将Build Pod分配给已缓存的节点\n异常节点自动重启\nAzure Container Registry\n构建用镜像管理\nAzure Blob Storage\n库包管理 ／ (缓存) ／ 镜像拉取 ／ 包 ／ 缓存获取 ／ 封闭网络"
+  translation: "GitLab Runner 管理器 (Linux)\n\n将CI作业作为Build Pod进行调度\n最终架构(整体图)\n\nAWS ／ GitLab 服务器 ／ 源代码管理 ／ CI/CD控制 ／ CodeArtifact ／ 库包管理 ／ (源) ／ Amazon S3 ／ 构建产物管理 ／ Express ／ Route ／ (封闭网络) ／ Direct ／ Connect ／ (封闭网络) ／ 办公室据点 ／ 互连据点DC ／ Azure\nAzure Kubernetes Service\nRouter\nWindows节点池 (自动伸缩)\n\n根据作业需求增减节点\n在Build Pod中执行构建\n缓存控制·监控\n仅将Build Pod分配给已缓存的节点\n异常节点自动重启\nAzure Container Registry\n构建用镜像管理\nAzure Blob Storage\n库包管理 ／ (缓存) ／ 镜像拉取 ／ 包 ／ 缓存获取 ／ 封闭网络"
 - type: image
   image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-51.jpg
   alt: 『Pokémon LEGENDS Z-A』におけるKubernetes × Windowsコンテナを活用したCI/CDの構築事例 - 第51页
@@ -1051,7 +1051,7 @@ parallel_items:
 - type: heading
   level: 2
   original: 導入成果・まとめ
-  translation: 导入成果・总结
+  translation: 导入成果·总结
 - type: image
   image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-54.jpg
   alt: 『Pokémon LEGENDS Z-A』におけるKubernetes × Windowsコンテナを活用したCI/CDの構築事例 - 第54页
@@ -1070,7 +1070,7 @@ parallel_items:
 
     - 以往更新CI/CD的构建环境需要1～2天
 
-    - 现在创建・更新Dockerfile后，容器镜像会自动部署到容器注册表
+    - 现在创建·更新Dockerfile后，容器镜像会自动部署到容器注册表
 
     - 在作业侧更新镜像标签即可切换构建环境
 

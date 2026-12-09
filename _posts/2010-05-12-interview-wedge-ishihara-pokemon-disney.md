@@ -200,16 +200,16 @@ parallel_items:
   speaker: 石原恒和
   translation: 1998年就已经有了。然后到99年，在全世界获得了爆发性的人气。
 - original: 司会 当時の印象を思い出していただくとしますと。
-  role: answer
-  speaker: 石原恒和
+  role: question
+  speaker: 主持人
   translation: 主持人 请您回忆一下当时的印象。
 - original: 余りにも爆発的すぎて、全く自分たちでコントロールが出来ないというか、何から手をつけていいかわからないという状況が、世界中で起きているという感じでした。
   role: answer
   speaker: 石原恒和
   translation: 实在太爆发性了，完全无法由我们自己控制，或者说不知道从何下手，这种感觉在全世界都在发生。
 - original: 司会 それでやったことといいますと。
-  role: answer
-  speaker: 石原恒和
+  role: question
+  speaker: 主持人
   translation: 主持人 那么当时做了些什么呢？
 - type: heading
   level: 3
@@ -250,8 +250,8 @@ parallel_items:
   speaker: 石原恒和
   translation: 当然，任天堂开发并销售游戏机，我们销售宝可梦这个软件，所以会产生协同效应。虽然开发日程错开等偶尔也会出现不一致，但总体上，任天堂长期培育并销售宝可梦的姿态也帮助了我们。
 - original: 司会 任天堂経営陣とのご関係は?
-  role: answer
-  speaker: 石原恒和
+  role: question
+  speaker: 主持人
   translation: 主持人：与任天堂经营层的关系如何？
 - original: 岩田聡（さとる）現社長との付き合いは随分と長いですね。
   role: answer
@@ -291,8 +291,6 @@ parallel_items:
   speaker: 石原恒和
   translation: （续见此处）
 - original: （司会・構成＝谷口智彦 明治大学国際日本学部客員教授）
-  role: answer
-  speaker: 石原恒和
   translation: （主持、撰稿：谷口智彦，明治大学国际日本学部客座教授）
 - original: 石原恒和（いしはら・つねかず）
   role: answer
@@ -373,8 +371,8 @@ parallel_items:
   translation: 原来如此。与小学馆合作，小学馆所拥有的经验——长期以来培育《哆啦A梦》并将其推广到世界的经验，发挥了作用，这一点是有的吧。在电影制作上与东宝的合作，也是由此连接起来的吧。
   note: 小学馆是日本出版社，《哆啦A梦》由其旗下杂志连载。
 - original: 司会 小さなお子さんがいないと分からないでしょうが、ポケモンの映画はヒットするんですよね、浜野さん。そして、映画の配給がずっと東宝。
-  role: answer
-  speaker: 石原恒和
+  role: question
+  speaker: 主持人
   translation: 主持人 如果没有小孩子的话可能不会知道，宝可梦的电影是很卖座的，浜野先生。而且，电影的发行一直是东宝。
 - original: 去年なんて、邦画部門興行収入第3位ですよ。
   role: answer
@@ -475,16 +473,16 @@ parallel_items:
   speaker: 石原恒和
   translation: 父亲喜欢围棋将棋。他有时会陪我玩，教我。我对这类游戏，那可是相当沉迷。经常缠着父亲一起玩，但家里经营着钓鱼船旅馆，没那么空闲。所以我买书学习定式。从那时起我就喜欢上了对人型游戏。
 - original: 司会 今でも、ですか?
-  role: answer
-  speaker: 石原恒和
+  role: question
+  speaker: 主持人
   translation: 主持人：现在也是吗？
 - original: 出るゲームは、かなりかたっぱしからやりますね。妻は高校の時の同級生なんですけど、夫婦ともゲーム好きで、新作はほぼ試すという…。
   role: answer
   speaker: 石原恒和
   translation: 出的游戏，我基本上都会挨个玩。妻子是高中时的同班同学，夫妻俩都喜欢游戏，新作几乎都会尝试……。
 - original: 司会 お子さんは? 失礼ながら。
-  role: answer
-  speaker: 石原恒和
+  role: question
+  speaker: 主持人
   translation: 主持人：恕我冒昧，您有孩子吗？
 - original: いません。黒のラブラドール・リトリバーがいて、11歳と、もうおじいちゃんで、毛に白いものがまじってます。だから僕の家内は朝、昼、夕方、晩と、4回も外に連れ出しています。僕は朝1回散歩させるだけなんですが・・・。
   role: answer
@@ -592,8 +590,6 @@ parallel_items:
   speaker: 石原恒和
   translation: （5月14日待续）
 - original: （司会・構成＝谷口智彦 明治大学国際日本学部客員教授）
-  role: answer
-  speaker: 石原恒和
   translation: （主持人、构成＝谷口智彦 明治大学国际日本学部客座教授）
 - original: 石原恒和（いしはら・つねかず）
   role: answer
@@ -656,9 +652,9 @@ parallel_items:
   speaker: 石原恒和
   translation: 石原恒和：现在的游戏机可以通过无线高速互联网连接到服务器。利用这一点，非常遥远的对象，比如葡萄牙的孩子和日本的孩子，正在交换宝可梦。
 - original: 司会 ゲームやカードゲームの「世界大会」もやっていますね。「ポケモン・ワールドチャンピオンシップス」。今年はハワイ開催だと聞きました。いまおっしゃったネット上での国境を越えた交換が、フェイス・トゥ・フェイスでもなされている。
-  role: answer
-  speaker: 石原恒和
-  translation: 石原恒和：主持人：游戏和卡牌游戏的“世界大赛”也在举办呢。“宝可梦世界锦标赛”。听说今年是在夏威夷举办。刚才您提到的网络上跨越国境的交换，也在面对面地进行着。
+  role: question
+  speaker: 主持人
+  translation: 主持人：游戏和卡牌游戏的“世界大赛”也在举办呢。“宝可梦世界锦标赛”。听说今年是在夏威夷举办。刚才您提到的网络上跨越国境的交换，也在面对面地进行着。
 - original: 子供は言葉が通じなくてもいいんですね。ためらいなく、身振り手振りでコミュニケーションを始めたなと思ったら、すぐ友達になっていたり。
   role: answer
   speaker: 石原恒和
@@ -709,12 +705,10 @@ parallel_items:
   speaker: 石原恒和
   translation: 是的。这里是最费工夫的。
 - original: 司会 例えば中国。著作権侵害が目立ちますよね。
-  role: answer
-  speaker: 石原恒和
+  role: question
+  speaker: 主持人
   translation: 主持人 比如中国。侵犯著作权的情况很突出吧。
 - original: （C）2010 Pokémon. （C）1995-2010 Nintendo/Creatures Inc./GAME FREAK inc.
-  role: answer
-  speaker: 石原恒和
   translation: （C）2010 Pokémon. （C）1995-2010 Nintendo/Creatures Inc./GAME FREAK inc.
 - original: 中国にポケモンを持っていくということは、何度も挑戦してきました。残念ながら利益が出るところまではいっていません。でも、日本アニメの上映が難しい状況下で、ポケモンの映画だけは、去年も中国で上映できました。
   role: answer
@@ -786,8 +780,6 @@ parallel_items:
   speaker: 石原恒和
   translation: 比如皮卡丘是电属性的宝可梦。这仅仅是个例子，如果那个商品是摩擦后会产生大量静电的东西，那就和皮卡丘拥有的性质在感觉上是吻合的吧。
 - original: （C）2010 Pokémon. （C）1995-2010 Nintendo/Creatures Inc./GAME FREAK inc.
-  role: answer
-  speaker: 石原恒和
   translation: （C）2010 Pokémon. （C）1995-2010 Nintendo/Creatures Inc./GAME FREAK inc.
 - original: ただ単にお皿に絵が描いてあるというのとは違います。キャラクターがそこでそれ自身の生命を持っているわけですからね。そういうものを世の中に出して欲しいんです、僕らは。
   role: answer
@@ -824,9 +816,9 @@ parallel_items:
   speaker: 石原恒和
   translation: 石原恒和：所以我不认为这是“授予授权”的工作。版权生意，我认为是为了让角色变得更有趣的制作工作。
 - original: 司会 夢への共同参画である、と。
-  role: answer
-  speaker: 石原恒和
-  translation: 石原恒和：主持人：是共同参与梦想，对吧。
+  role: question
+  speaker: 主持人
+  translation: 主持人：是共同参与梦想，对吧。
 - type: heading
   level: 3
   original: 黒澤明、山田洋二を絶賛――続けることの難しさ
@@ -872,8 +864,6 @@ parallel_items:
   translation: 石原恒和：生活在以掌上游戏机为平台的世界里，新东西就会想逐一确认。“Kindle”当然也是刚出就买了（笑）。
   note: Kindle是亚马逊2007年推出的电子书阅读器。
 - original: （司会・構成＝谷口智彦明治大学国際日本学部客員教授）
-  role: answer
-  speaker: 石原恒和
   translation: （主持人、构成＝谷口智彦 明治大学国际日本学部客座教授）
   note: 谷口智彦是日本学者，曾任明治大学国际日本学部客座教授。
 - original: 石原恒和（いしはら・つねかず）

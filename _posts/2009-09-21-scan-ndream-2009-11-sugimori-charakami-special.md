@@ -424,7 +424,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "ポケモンスタジアム 金銀N64:2000年12月14日発売"
-    translation: 宝可梦竞技场 金・银 N64：2000年12月14日发售
+    translation: 宝可梦竞技场 金·银 N64：2000年12月14日发售
     scan_box:
       - 145
       - 528
@@ -969,7 +969,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "DS・GBA:2005年11月17日発売"
-    translation: DS・GBA：2005年11月17日发售
+    translation: DS·GBA：2005年11月17日发售
     scan_box:
       - 442
       - 367
@@ -1244,7 +1244,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: GC・Wiiその他の作品
-    translation: GC・Wii其他作品
+    translation: GC·Wii其他作品
     scan_box:
       - 611
       - 1362

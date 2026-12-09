@@ -151,12 +151,12 @@ parallel_items:
 - type: dialogue
   speaker: GameSpot
   original: Even though held items aren’t in it, we’ve seen that Mega Evolutions are. Can you tell us how that’s going to work? Traditionally, your Pokemon has to hold the right item to Mega Evolve.
-  translation: 尽管本作中没有携带道具，但我们发现超进化（Mega进化）依然存在。能否告诉我们它是如何运作的？传统上，宝可梦必须携带正确的道具才能进行超进化。
+  translation: 尽管本作中没有携带道具，但我们发现超级进化依然存在。能否告诉我们它是如何运作的？传统上，宝可梦必须携带正确的道具才能进行超级进化。
   role: question
 - type: dialogue
   speaker: 增田顺一
   original: No real details, but I can guarantee it’s very simple. We didn’t really think too much about it and just kept it very simple to trigger Mega Evolutions.
-  translation: 没有具体细节，但我可以保证它非常简单。我们没有过多考虑，只是保持非常简单来触发超进化（Mega进化）。
+  translation: 没有具体细节，但我可以保证它非常简单。我们没有过多考虑，只是保持非常简单来触发超级进化。
   role: answer
 - type: dialogue
   speaker: GameSpot
