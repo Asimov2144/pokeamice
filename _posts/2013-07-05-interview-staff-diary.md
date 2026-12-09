@@ -30,11 +30,26 @@ workflow:
   preprocess: done
   ocr: not_applicable
   translation: done
-  proofreading: pending
+  proofreading: manual-verified
   published: done
 entities:
   people:
   - 增田顺一
+  - 海野隆雄
+  - 森本茂树
+  - 中津井优
+  - 藤原基史
+  - 吉田宏信
+  - 一之濑刚
+  - 杉森建
+  - 大村祐介
+  - 松岛贤二
+  works:
+  - 宝可梦 黑·白
+  - 宝可梦 黑2·白2
+  - 宝可梦 红宝石·蓝宝石
+  - 宝可梦 金·银
+  - 宝可梦 红·绿
   organizations:
   - Game Freak
   - Nintendo
@@ -93,7 +108,7 @@ parallel_items:
   translation: 想简单报告一下当时的情况。
 - type: paragraph
   original: まずは、ポケモンセンタートウキョー。
-  translation: 首先是宝可梦中心东京。
+  translation: 首先是东京宝可梦中心。
   note: 宝可梦中心是官方商店和活动场所。
 - type: paragraph
   original: なかなかの混雑ぶり……。もうしばらく開店をお待ち下さい！
@@ -116,8 +131,8 @@ parallel_items:
   translation: 《宝可梦 黑2·白2》的
 - type: paragraph
   original: プロデューサー増田とディレクター海野による作品紹介や、
-  translation: 制作人增田和导演海野进行了作品介绍，
-  note: 增田顺一（增田）是GAME FREAK的创始人之一，海野（海野）是导演。
+  translation: 制作人增田与总监海野带来作品介绍，
+  note: 增田指制作人增田顺一，海野指本作总监海野隆雄。
 - type: paragraph
   original: 『ポケモンARサーチャー』の体験会などが催されました。
   translation: 还举办了《宝可梦AR搜寻器》的体验会等活动。
@@ -127,12 +142,12 @@ parallel_items:
   note: 《宝可梦全国图鉴Pro》是3DS的图鉴应用。
 - type: paragraph
   original: 映画『劇場版ポケットモンスターベストウイッシュ「キュレムVS聖剣士ケルディオ」
-  translation: 电影《宝可梦剧场版 超级愿望「酋雷姆VS圣剑士凯路迪欧」》
-  note: 《酋雷姆VS圣剑士凯路迪欧》是宝可梦系列第15部剧场版，于2012年上映。
+  translation: 电影《剧场版 宝可梦 超级愿望：酋雷姆VS圣剑士 凯路迪欧》
+  note: 《酋雷姆VS圣剑士 凯路迪欧》是宝可梦系列第15部剧场版，于2012年上映。
 - type: paragraph
   original: (同時上映「メロエッタのキラキラリサイタル」)』の公開が控えております！
-  translation: （同时上映《美洛耶塔的闪亮独奏会》）即将上映！
-  note: 《美洛耶塔的闪亮独奏会》是2012年剧场版的短篇附映。
+  translation: （同时上映《美洛耶塔的闪亮音乐会》）即将上映！
+  note: 《美洛耶塔的闪亮音乐会》是2012年剧场版的短篇附映。
 - type: paragraph
   original: また、夏から秋にかけて、上記以外にも皆様に楽しんで頂けるようなイベントが
   translation: 此外，从夏季到秋季，除了上述内容之外，我们还计划举办其他能让各位享受的活动，
@@ -221,15 +236,15 @@ parallel_items:
   translation: 在这次的PRESS START上，有人进行了首次挑战。
 - type: paragraph
   original: サウンドデザイナーの KAGE 。
-  translation: 他就是音效设计师KAGE。
-  note: KAGE是GAME FREAK的音效设计师，负责宝可梦系列游戏的音效。
+  translation: 他就是声音设计师KAGE。
+  note: KAGE是GAME FREAK的声音设计师。
 - type: paragraph
   original: 今回演奏された「ポケットモンスター スペシャルメドレー」、
-  translation: 这次演奏的《宝可梦特别串烧》，
+  translation: 这次演奏的《宝可梦特别组曲》，
 - type: paragraph
   original: その楽譜は全てKAGEが作ったんです。
-  translation: 那些乐谱全都是KAGE创作的。
-  note: KAGE是GAME FREAK的音效设计师，负责宝可梦系列游戏的音效。
+  translation: 总谱全都是KAGE编写的。
+  note: KAGE是GAME FREAK的声音设计师。
 - type: paragraph
   original: オーケストラの楽譜を作るのは、その道のプロにとっても、
   translation: 创作管弦乐乐谱，即便是该领域的专业人士，
@@ -257,7 +272,7 @@ parallel_items:
   translation: 那么，关于“PRESS START 2011”，
 - type: paragraph
   original: 9月19日（月祝）には名古屋公演が開催されます。
-  translation: 9月19日（周一，节假日）将在名古屋举行演出。
+  translation: 9月19日（周一·法定假日）将在名古屋举行演出。
 - type: paragraph
   original: 興味がある方はぜひ行ってみてくださいね！
   translation: 感兴趣的朋友请务必去看看哦！
@@ -278,13 +293,13 @@ parallel_items:
   role: answer
 - type: paragraph
   original: 今回は、 先日、めめたがご紹介した社内ポケモンバトル大会 の
-  translation: 这次，我想向大家汇报一下前几天めめた介绍过的社内宝可梦对战大会的
+  translation: 这次关于前几天めめた介绍过的社内宝可梦对战大会，
   speaker: ほず
-  note: めめた为GAME FREAK员工，可能是开发团队成员。
+  note: めめた为GAME FREAK员工笔名。
   role: answer
 - type: paragraph
   original: その後の様子をお届けしたいと思います！
-  translation: 后续情况！
+  translation: 我想为大家带来它的后续报道！
   speaker: ほず
   role: answer
 - type: paragraph
@@ -301,7 +316,7 @@ parallel_items:
   original: ブラックリーグもホワイトリーグも　大　接　戦　！！！！
   translation: 黑联赛和白联赛都战况激烈！！！！
   speaker: ほず
-  note: 黑联赛和白联赛可能对应游戏版本《黑/白》。
+  note: 黑联赛和白联赛对应游戏版本《黑·白》。
   role: answer
 - type: paragraph
   original: こだわりのポケモンで大健闘をする社員、
@@ -342,15 +357,15 @@ parallel_items:
   role: answer
 - type: paragraph
   original: 相手の手を読み取り、その裏をかく…
-  translation: 预判对手的意图，并加以反制……
+  translation: 预判对手的出招，反将一军……
   speaker: ほず
   role: answer
 - type: paragraph
   original: かと思いきや、更にその裏を読み取る相手…
-  translation: 正当我这么想时，对方却看穿了更深一层……
+  translation: 原以为得手，对手却又看穿了更深一层……
 - type: paragraph
   original: と思わせておいてそれさえもこっちの意図！？
-  translation: 让我以为如此，其实连这也在我的计划之中！？
+  translation: 看似如此，实则连这一步也在己方算计之中！？
 - type: paragraph
   original: 深い、深い読み合いの伴う一手一手には非常に重量感があります。
   translation: 每一步都伴随着深沉的博弈，充满了沉重的分量。
@@ -368,7 +383,7 @@ parallel_items:
   translation: 许多员工被高手的对战深深吸引，
 - type: paragraph
   original: いつの間にかコメットにはこんなに人だかりが！！
-  translation: 不知不觉间，彗星（公司内）已经围了这么多人！！
+  translation: 不知不觉间，“彗星”里已经围了这么多人！！
 - type: paragraph
   original: …そしてついに！
   translation: ……然后，终于！
@@ -383,7 +398,8 @@ parallel_items:
   translation: 凭借卓越的战术、努力与运气，成功夺得第一名的就是——
 - type: paragraph
   original: バトル班の長、もりもと！！！
-  translation: 对战班班长，森本！！！
+  translation: 对战班班长——森本！！！
+  note: もりもと指森本茂树，GAME FREAK核心开发者，长期负责宝可梦对战系统。
 - type: paragraph
   original: ゲーフリ最強の証としてトロフィーと豪華賞品が贈られます。
   translation: 作为GAME FREAK最强的证明，他获得了奖杯和豪华奖品。
@@ -402,7 +418,7 @@ parallel_items:
   translation: 您能体验到与单人游玩时截然不同的乐趣哦！
 - type: paragraph
   original: また、バトルの腕に自信のある方は WCS2011 に参加してみては
-  translation: 另外，对自己的对战技术有信心的人，不妨参加WCS2011（宝可梦世界锦标赛2011）
+  translation: 另外，对对战实力有信心的玩家，不妨参加WCS2011
   note: WCS2011：宝可梦世界锦标赛2011，官方举办的国际赛事。
 - type: paragraph
   original: いかがでしょう？
@@ -419,10 +435,10 @@ parallel_items:
   translation: 2月
 - type: paragraph
   original: '2011'
-  translation: 2011年
+  translation: '2011'
 - type: paragraph
   original: 祝☆500万本！?ケーキうまうま
-  translation: 庆祝☆销量突破500万份！?蛋糕真好吃
+  translation: 祝贺☆突破500万份！蛋糕真好吃
 - type: paragraph
   original: プランナーのカニ子です。
   translation: 我是策划卡妮子。
@@ -438,13 +454,13 @@ parallel_items:
   original: 先日の増田の 「めざめるパワー」 でも書かれていましたが、
   translation: 正如前几天增田在“觉醒力量”中提到的，
   speaker: 卡妮子
-  note: 增田：指增田顺一。「めざめるパワー」（觉醒力量）是GAME FREAK官方博客的栏目名。
+  note: 增田指增田顺一。“觉醒力量”（めざめるパワー）是增田顺一的官方博客专栏。
   role: answer
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト」の販売本数が500万本を突破しました！
-  translation: 《宝可梦 黑／白》的累计销量已突破500万份！
+  translation: 《宝可梦 黑·白》的销量已突破500万份！
   speaker: 卡妮子
-  note: 《宝可梦 黑／白》：2010年发售的NDS游戏，是宝可梦系列第五世代作品。
+  note: 《宝可梦 黑·白》：2010年发售的NDS游戏，是宝可梦系列第五世代作品。
   role: answer
 - type: paragraph
   original: こんなにたくさんの方に遊んでいただいて、本当に嬉しく思います！！
@@ -463,7 +479,7 @@ parallel_items:
 - type: paragraph
   original: 一方は色とりどり、もう一方はブラック・ホワイトの色合いのケーキです。
   translation: 一边是色彩缤纷的蛋糕，另一边则是黑白配色的蛋糕。
-  note: 这里可能指代《宝可梦 黑/白》的主题，黑白配色对应游戏版本。
+  note: 黑白配色对应游戏《宝可梦 黑·白》的主题。
 - type: paragraph
   original: みんなで集まってモグモグ！
   translation: 大家聚在一起大口吃！
@@ -481,10 +497,10 @@ parallel_items:
   translation: 感谢款待！
 - type: paragraph
   original: このケーキと皆様から頂いたお祝いの気持ちを糧に、
-  translation: 我们将以这个蛋糕和大家送来的祝福为动力，
+  translation: 我们将把这份蛋糕和大家送来的祝福化作养分，
 - type: paragraph
   original: より良い作品を創り続けるためのパワーにしたいと思います！
-  translation: 将其化为继续创作更优秀作品的力量！
+  translation: 转化为继续创作更优秀作品的力量！
 - type: paragraph
   original: '28'
   translation: '28'
@@ -501,13 +517,13 @@ parallel_items:
   translation: 社内宝可梦对战大赛 开幕！
 - type: paragraph
   original: みなさんこんにちはー、めめたです！
-  translation: 大家好～我是梅梅塔！
+  translation: 大家好呀，我是めめた！
   speaker: めめた
-  note: めめた是GAME FREAK员工的昵称，具体身份不详。
+  note: めめた是GAME FREAK员工的昵称。
   role: answer
 - type: paragraph
   original: ゲームフリークでは、恒例の
-  translation: 在GAME FREAK，一年一度的
+  translation: 在GAME FREAK，惯例的
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト　社内バトル大会」が始まりました。
   translation: 《宝可梦 黑·白》社内对战大会开始了。
@@ -555,16 +571,16 @@ parallel_items:
 - type: paragraph
   original: 参加者はブラックチーム・ホワイトチームの二つに分かれ、ポイントを競い合います。
   translation: 参赛者将分为黑队和白队两队，竞争积分。
-  note: 黑队和白队对应游戏《宝可梦 黑/白》的版本名称。
+  note: 黑队和白队对应游戏《宝可梦 黑·白》的版本名称。
 - type: paragraph
   original: ついに、バトル開始の合図！
   translation: 终于，战斗开始的信号发出！
 - type: paragraph
   original: 繰り広げられる壮絶なバトル……と思いきや、意外にも？始終なごやかな
-  translation: 本以为会展开一场惨烈的战斗……但出乎意料的是？自始至终都洋溢着和谐的气氛，
+  translation: 本以为会展开一场激战……出乎意料的是？全程竟是一派祥和的
 - type: paragraph
   original: ムードで、時折笑顔を交えながら対戦していました！！
-  translation: 在这样祥和的氛围中，他们时而面带笑容地进行着对战！！
+  translation: 氛围，大家时而面带笑容地进行对战！！
 - type: paragraph
   original: 本気の熱いバトルの中でも、皆お互いに楽しむことを忘れていないようです。
   translation: 即使在认真激烈的战斗中，大家似乎也没有忘记享受彼此的乐趣。
@@ -576,8 +592,8 @@ parallel_items:
   translation: 公司内最强的宝可梦队伍究竟是？？
 - type: paragraph
   original: 応援専門のめめたもバトルの行方にわくわくしています！
-  translation: 专职加油的“めめた”也对战斗的走向兴奋不已！
-  note: めめた可能为GAME FREAK公司内部人员或吉祥物。
+  translation: 专职加油的めめた也对比赛的走向兴奋不已！
+  note: めめた为GAME FREAK员工笔名。
 - type: paragraph
   original: 大会の結果をお楽しみにー！
   translation: 敬请期待大赛的结果！
@@ -608,7 +624,7 @@ parallel_items:
   role: answer
 - type: paragraph
   original: 以前もご紹介しましたが 、ゲームフリーク社内では、有志によるポケモンカードゲームの大会が、たびたび開かれています。
-  translation: 之前也介绍过，在GAME FREAK公司内部，由志愿者组织的宝可梦卡牌游戏大会经常举办。
+  translation: 之前也介绍过，在GAME FREAK公司内部，经常会举办由社内同好自发组织的宝可梦集换式卡牌大会。
   speaker: ナギー
   note: GAME FREAK是宝可梦游戏的开发商。
   role: answer
@@ -637,22 +653,21 @@ parallel_items:
   role: answer
 - type: paragraph
   original: 何と、このセットにはつるの剛士さんと一緒に手順を覚えられる「遊び方DVD」が付いているんです！
-  translation: 令人惊讶的是，这个套装中附带了可以跟着つるの剛士先生一起学习步骤的“玩法DVD”！
+  translation: 令人惊喜的是，这个套装还附带了可以跟着鹤野刚士先生一起学习玩法的“玩法教学DVD”！
   speaker: ナギー
-  note: つるの剛士是日本艺人，曾参与宝可梦相关活动。
+  note: 鹤野刚士（つるの剛士）是日本艺人，曾出演宝可梦卡牌教学DVD。
   role: answer
 - type: paragraph
   original: いつもならば、対戦を後ろで見ながら流れを覚えて貰う、という手順で
-  translation: 通常的做法是让新手在后方观看对战来记住流程，
+  translation: 往常的做法都是让新手在后面观战，边看边记流程，
   speaker: ナギー
-  note: 句子未完结，可能后续内容被截断。
   role: answer
 - type: paragraph
   original: 行っているのですが、今回はDVDを見ながら、カードを触りつつ
-  translation: 我们正在进行中，但这次是边看DVD边接触卡片，
+  translation: 不过这次是让大家一边看DVD、一边亲手摸着卡牌
 - type: paragraph
   original: 手順を覚えてもらいました。
-  translation: 让大家记住操作步骤。
+  translation: 来记住操作步骤。
 - type: paragraph
   original: DVDを見ながら、みんなでルールを覚えたら、初心者＆経験者
   translation: 边看DVD边一起学习规则后，新手和经验玩家
@@ -664,10 +679,10 @@ parallel_items:
   translation: 通常大家会带上各自构筑的卡组，但这次由于
 - type: paragraph
   original: 初心者が多いため、「はじめてセット」の構築済みデッキだけで
-  translation: 新手较多，所以只使用“新手套装”中的预组卡组进行对战。
+  translation: 新手较多，所以只用“新手套装”里的预组卡组进行对战。
 - type: paragraph
   original: 構築済みのため、相性による差が大きいのかな？と思いきや、
-  translation: 因为是预组卡组，本以为属性相性会造成较大差异，但结果并非如此。
+  translation: 因为是预组卡组，本以为属性克制的影响会很大，没想到
 - type: paragraph
   original: エンブオーでダイケンキを一撃で倒す人や、ジャローダで
   translation: 有人用炎武王一击打倒大剑鬼，也有人用君主蛇
@@ -680,50 +695,51 @@ parallel_items:
 - type: paragraph
   original: 中でも一番盛り上がったのが、決勝戦のかつお対エノキの試合。
   translation: 其中气氛最热烈的是决赛中かつお对阵エノキ的比赛。
+  note: かつお、エノキ均为GAME FREAK员工昵称。
 - type: paragraph
   original: この試合は本来やらなかったはずの試合です。
-  translation: 这场比赛原本是不应该进行的。
+  translation: 这场比赛原本是不必进行的。
 - type: paragraph
   original: 二人とも勝利数が同じだったのですが、エノキが1回不戦敗だったため、
-  translation: 两人胜场数相同，但由于榎木有一次因对手弃权而败北，
-  note: 不戦敗指因对手缺席或弃权而自动判负。
+  translation: 两人胜场数相同，但由于エノキ有一次不战而败，
+  note: 不戦敗指因己方缺席或弃权等原因未出赛即判负。
 - type: paragraph
   original: かつおの優勝……としようとしたのですが、かつおの「受けて立つ！」
-  translation: 本打算判定かつお获胜……但かつお却说“我接受挑战！”，
-  note: 受けて立つ意为接受挑战，这里指かつお主动要求加赛。
+  translation: 本打算判定かつお夺冠……但かつお一句“我接受挑战！”
+  note: 受けて立つ意为接受挑战，这里指かつお主动接受加赛。
 - type: paragraph
   original: の一言で、二人は急遽戦うことになったのです。
-  translation: 一言之下，两人便临时展开了对战。
+  translation: 便让两人临时展开了决战。
 - type: paragraph
   original: エノキのジャローダデッキVSかつおのダイケンキデッキ。
-  translation: 榎木的君主蛇卡组VSかつお的大剑鬼卡组。
+  translation: エノキ的君主蛇卡组VSかつお的大剑鬼卡组。
 - type: paragraph
   original: 相性的にはジャローダの有利…と思いきや、実は、ダイケンキの
-  translation: 本以为属性上君主蛇有利……但实际上，大剑鬼的
+  translation: 本以为属性上君主蛇占优……但实际上，大剑鬼的
 - type: paragraph
   original: 弱点は草ではなく電気です！
   translation: 弱点不是草，而是电！
-  note: 大剑鬼是水属性，弱点为草和电，但这里强调其弱点不是草而是电。
+  note: 在宝可梦集换式卡牌游戏中，该张大剑鬼卡牌的弱点为雷（电）属性而非草属性。
 - type: paragraph
   original: いけるか！？　と思ったのですが、ジャローダには水の抵抗があり、
-  translation: 心想“能行吗！？”然而君主蛇对水有抗性，
-  note: 君主蛇是草属性，抵抗水。
+  translation: 心想“有戏吗！？”然而君主蛇对水有抵抗力，
+  note: 君主蛇卡牌具有水属性抵抗力。
 - type: paragraph
   original: うまくダメージを与えることができません。
-  translation: 无法造成有效的伤害。
+  translation: 无法造成有效伤害。
 - type: paragraph
   original: なおかつジャローダがリーフストームで自分を回復をしていって、
-  translation: 而且君主蛇用飞叶风暴不断恢复自己，
-  note: 在宝可梦卡牌游戏中，飞叶风暴可能具有回复效果。
+  translation: 而且君主蛇用飞叶风暴不断回复自身HP，
+  note: 在宝可梦卡牌BW新手套装中，该张君主蛇卡牌的招式“飞叶风暴”具有回复HP的效果。
 - type: paragraph
   original: ダイケンキを倒してしまいました。
   translation: 最终击败了大剑鬼。
 - type: paragraph
   original: 結果、優勝はエノキ！
-  translation: 结果，冠军是榎木！
+  translation: 结果，冠军是エノキ！
 - type: paragraph
   original: エノキに聞いたところ、戦った相手に「ほのおタイプ」はいなかった
-  translation: 据榎木所说，对战的对手中没有“火属性”的卡组。
+  translation: 据エノキ所说，对战过的对手里没有“火属性”卡组。
 - type: paragraph
   original: そうです。優勝するには運も必要なんですねー。
   translation: 看来要夺冠也需要运气呢。
@@ -749,17 +765,17 @@ parallel_items:
   translation: 12月
 - type: paragraph
   original: '2010'
-  translation: 2010年
+  translation: '2010'
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト」のつくりかた　9(最終回)
-  translation: 《宝可梦 黑/白》的开发秘闻 9（最终回）
+  translation: 《宝可梦 黑·白》的制作方法 9（最终回）
 - type: paragraph
   original: こんにちは、にょろリカです。
   translation: 大家好，我是Nyororika。
-  note: にょろリカ为作者笔名，可能为游戏媒体编辑。
+  note: にょろリカ为GAME FREAK负责网站运营的员工笔名。
 - type: paragraph
   original: 10月1日からスタートした「ポケットモンスターブラック・ホワイト」
-  translation: 自10月1日开始的《宝可梦 黑/白》
+  translation: 自10月1日开始的《宝可梦 黑·白》
 - type: paragraph
   original: 開発者インタビューも、今日で最終回となりました。
   translation: 开发者访谈也在今天迎来了最终回。
@@ -774,7 +790,7 @@ parallel_items:
   translation: 无论是已经通关的玩家，还是仍在游玩中的玩家，亦或是即将开始游玩的玩家，
 - type: paragraph
   original: いう方も、「ポケットモンスターブラック・ホワイト」の遊び方の参考に
-  translation: 希望这些感言能成为大家游玩《宝可梦 黑/白》的参考，
+  translation: 希望这些感言能成为大家游玩《宝可梦 黑·白》的参考，
 - type: paragraph
   original: なれば幸いです！
   translation: 那将不胜荣幸！
@@ -783,14 +799,14 @@ parallel_items:
   translation: 【策划篇】
 - type: paragraph
   original: ■プランナーのなかついです。
-  translation: ■我是策划Nakatsui。
-  note: Nakatsui为开发者姓氏。
+  translation: ■我是策划中津井。
+  note: なかつい（中津井）为GAME FREAK的策划人员。
 - type: paragraph
   original: 今回は「世界」（街や道路、ダンジョン）の設計を中心に、
   translation: 这次我主要负责“世界”（城镇、道路、迷宫）的设计，
 - type: paragraph
   original: メインシナリオ以外のメッセージ的な部分や、ジムリーダーの
-  translation: "我负责了主线剧本之外的对话部分以及道馆馆主的"
+  translation: 以及主线剧本之外的对话文本、道馆馆主的
 - type: paragraph
   original: 設定などを担当しました。
   translation: 设定等工作。
@@ -800,7 +816,7 @@ parallel_items:
 - type: paragraph
   original: シキミの部屋でしょうか。
   translation: 婉龙的房间。
-  note: 婉龙（シキミ）是《宝可梦 黑/白》中合众地区四天王之一，擅长幽灵属性。
+  note: 婉龙（シキミ）是《宝可梦 黑·白》中合众地区四天王之一，擅长幽灵属性。
 - type: paragraph
   original: 四天王の部屋はどこも「螺旋（らせん）」というテーマがあるの
   translation: 四天王的房间都有“螺旋”这一主题，
@@ -812,10 +828,10 @@ parallel_items:
   translation: 雷电等演出效果相得益彰。
 - type: paragraph
   original: ここに限らず、今回は、今までにはない表現や仕掛けを
-  translation: 不仅限于此，这次我们还加入了前所未有的表现方式和机关。
+  translation: 不止这里，这次还藏了许多以往没有的表现和机关，
 - type: paragraph
   original: ちりばめています。
-  translation: 遍布于游戏各处。
+  translation: 点缀在游戏各处。
 - type: paragraph
   original: 何気ない道や洞窟、トレーナーが喋る些細な一言のメッセージにも
   translation: 在不起眼的道路、洞穴，以及训练家随口说出的话语中，
@@ -825,10 +841,10 @@ parallel_items:
 - type: paragraph
   original: ■どうも、プランナーのカビです。
   translation: ■大家好，我是策划Kabi。
-  note: カビ为GAME FREAK的开发人员，具体身份未公开。
+  note: カビ（Kabi）为GAME FREAK策划人员笔名。
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト」では、バトル
-  translation: 在《宝可梦 黑/白》中，我负责了战斗
+  translation: 在《宝可梦 黑·白》中，我负责了战斗
 - type: paragraph
   original: ゲームデザインと、ポケモン＆トレーナーのパラメータ
   translation: 游戏设计以及宝可梦和训练家的参数
@@ -864,8 +880,8 @@ parallel_items:
   translation: 【图形设计师篇】
 - type: paragraph
   original: ■グラフィックデザイナーのふじわらもとふみです。
-  translation: ■我是图形设计师ふじわらもとふみ。
-  note: ふじわらもとふみ是GAME FREAK的图形设计师，曾参与多款宝可梦游戏的开发。
+  translation: ■我是图形设计师藤原基史。
+  note: 藤原基史（ふじわらもとふみ）是GAME FREAK的图形设计师，曾参与多款宝可梦游戏的开发。
 - type: paragraph
   original: 今回はバトルのエフェクトをメインで担当しました。
   translation: 这次我主要负责对战特效。
@@ -883,7 +899,8 @@ parallel_items:
   translation: 请开启特效亲自确认一下吧。
 - type: paragraph
   original: ■グラフィックデザイナーのああああです。
-  translation: ■我是图形设计师，啊啊啊。
+  translation: ■我是图形设计师啊啊啊。
+  note: “ああああ”是日文RPG中常见的默认玩家名，此处为员工化名。
 - type: paragraph
   original: 3Dマップ作成を主に担当しました。
   translation: 主要负责3D地图的制作。
@@ -898,10 +915,10 @@ parallel_items:
   translation: 需要调整以减轻数据容量。
 - type: paragraph
   original: また、DSでのポケモン3作目ということで、パワーアップや
-  translation: 此外，作为DS上的第三款宝可梦作品，必须意识到性能提升和差异化，
+  translation: 另外，作为DS上的第3部宝可梦作品，在强化升级与
 - type: paragraph
   original: 差別化なども意識しなくてはならず、実はとっても苦労しました！
-  translation: 实际上为此付出了很多努力！
+  translation: 差异化等方面也必须用心考量，实际上真的吃尽了苦头！
 - type: paragraph
   original: ■グラフィックデザイナーの吉田です。
   translation: ■我是图形设计师吉田。
@@ -934,8 +951,8 @@ parallel_items:
   translation: 我们也投入了充足的时间，使其得以“进化”。
 - type: paragraph
   original: Cギアのカスタムスキンもこれから続々登場の予定です！
-  translation: C齿轮的定制皮肤今后也将陆续推出！
-  note: C齿轮（C-Gear）是《宝可梦 黑/白》中的一种联动功能，其皮肤可自定义。
+  translation: C装置的定制皮肤今后也将陆续推出！
+  note: C装置（C-Gear）是《宝可梦 黑·白》中的通讯联动界面，其皮肤可自定义。
 - type: paragraph
   original: 【プログラマー編】
   translation: 【程序员篇】
@@ -987,7 +1004,7 @@ parallel_items:
 - type: paragraph
   original: ライブキャスターの隠し機能が書かれているので、
   translation: 写着即时通讯器的隐藏功能，
-  note: ライブキャスター：即时通讯器，是《宝可梦 黑/白》中的一种通讯装置。
+  note: ライブキャスター：即时通讯器，是《宝可梦 黑·白》中的一种通讯装置。
 - type: paragraph
   original: こちらも要チェックです。
   translation: 这里也值得一看。
@@ -997,14 +1014,14 @@ parallel_items:
 - type: paragraph
   original: ■ラッペンです。今回はBGMをいくつかと、ほんの少しだけ
   translation: ■我是拉彭。这次负责了几首BGM，还稍微写了一点
-  note: ラッペン：拉彭，GAME FREAK的音效设计师，参与《宝可梦 黑/白》的音乐制作。
+  note: ラッペン：拉彭，GAME FREAK的音效设计师，参与《宝可梦 黑·白》的音乐制作。
 - type: paragraph
   original: シナリオを書きました。
   translation: "剧本。"
 - type: paragraph
   original: おすすめはやはり、イッシュ地方ならではの、様々なテイストの
   translation: 推荐的果然还是合众地区特有的、各种风格的
-  note: イッシュ地方：合众地区，是《宝可梦 黑/白》的冒险舞台。
+  note: イッシュ地方：合众地区，是《宝可梦 黑·白》的冒险舞台。
 - type: paragraph
   original: 音楽です！
   translation: 音乐！
@@ -1013,18 +1030,18 @@ parallel_items:
   translation: 在我负责的曲子中，也融入了阿尔卑斯、阿拉伯、拉丁等风味，
 - type: paragraph
   original: 色々取り入れましたが、何より、以前からずっと作ってみたかった
-  translation: 虽然尝试了各种风格，但最重要的是，终于实现了长久以来一直想创作的
+  translation: 尝试了各种元素，但最让我高兴的，是把一直以来想写的
 - type: paragraph
   original: タイポップスっぽい曲を入れられて嬉しかったです。
-  translation: 泰国流行乐风格的曲子，这让我非常开心。
+  translation: 泰国流行风乐曲放进了游戏里。
   note: タイポップス：泰国流行音乐，以其独特的旋律和节奏著称。
 - type: paragraph
   original: あの、演歌のような巧すぎる歌に、なぜかチープで元気なドラムが
-  translation: 那种像演歌一样过于精巧的歌声，配上不知为何有些廉价却充满活力的鼓点，
+  translation: 那种演歌般高超的唱腔，配上莫名廉价却欢快的鼓点，
   note: 演歌：日本传统流行音乐风格，以情感充沛的演唱为特点。
 - type: paragraph
   original: あわさっている感じ―不思議と日本人の好みにも合いますよね。
-  translation: 这种融合的感觉——不可思议地也很符合日本人的喜好呢。
+  translation: 混搭在一起的感觉——奇妙地很合日本人的胃口呢。
 - type: paragraph
   original: ■サウンドの一之瀬剛です。
   translation: ■我是负责声音的一之濑刚。
@@ -1038,41 +1055,34 @@ parallel_items:
   role: answer
 - type: paragraph
   original: ビレッジブリッジでは、イッシュドリームに破れ黄昏れている4人がいて、話しかけると歌や楽器を奏でてくれます。
-  translation: 在村庄桥，有四位因合众之梦破碎而处于黄昏心境的人，与他们对话，他们会为你唱歌或演奏乐器。
+  translation: 在村庄桥，有4位因合众梦碎而失意消沉的人，搭话后他们会为你唱歌或演奏乐器。
   speaker: 一之濑刚
-  note: 村庄桥是《宝可梦 黑/白》中的地点，这里提到的四位角色是游戏中的NPC，他们会演奏音乐。
+  note: 村庄桥（ビレッジブリッジ）是《宝可梦 黑·白》中的地点，这四位NPC是会随对话加入不同声部的音乐人。
   role: answer
 - type: paragraph
   original: 彼らの名前は、タンボ、ソン、ガッチー、れいぞうです。
-  translation: 他们的名字是タンボ、ソン、ガッチー、れいぞう。
+  translation: 他们的名字分别是坦博、松、加奇和礼藏。
   speaker: 一之濑刚
+  note: 村庄桥四位NPC的日文原名依次为タンボ、ソン、ガッチー、れいぞう。
   role: answer
 - type: paragraph
   original: 彼らを探して一緒に『タソガれ』て下さいね！
-  translation: 请找到他们，一起“黄昏”吧！
+  translation: 请找到他们，一起“感伤发呆”吧！
   speaker: 一之濑刚
-  note: “タソガれ”是“黄昏”的变体，可能指游戏中的黄昏时刻或一种放松的氛围。
+  note: “タソガれ”取自日语“黄昏れる（たそがれる）”，意为陷入感伤、出神发呆。
   role: answer
 - type: paragraph
   original: いかがでしたでしょうか？
   translation: 您觉得如何呢？
-  speaker: 一之濑刚
-  role: answer
 - type: paragraph
   original: まだまだお届けしたい声はたくさんあるのですが、
   translation: 虽然还有很多想传达的声音，
-  speaker: 一之濑刚
-  role: answer
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト」を遊んでいただくことが、私たちの想いが一番伝わる方法ではないかと思います。
-  translation: 但我想，亲自游玩《宝可梦 黑/白》才是最能传达我们心意的方式。
-  speaker: 一之濑刚
-  role: answer
+  translation: 但我想，亲自游玩《宝可梦 黑·白》才是最能传达我们心意的方式。
 - type: paragraph
   original: ぜひ楽しんでくださいね！
   translation: 请务必享受游戏！
-  speaker: 一之濑刚
-  role: answer
 - type: paragraph
   original: '22'
   translation: '22'
@@ -1085,18 +1095,18 @@ parallel_items:
   translation: '2010'
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト」のつくりかた　8
-  translation: 《宝可梦 黑／白》的开发秘闻 8
+  translation: 《宝可梦 黑·白》的制作方法 8
   note: 这是系列访谈的第八篇。
 - type: paragraph
   original: こんにちは、にょろリカです。
   translation: 大家好，我是Nyororika。
-  note: にょろリカ是宝可梦公司官方博客的编辑或写手，具体身份不详。
+  note: にょろリカ是GAME FREAK负责网站运营的员工笔名。
 - type: paragraph
   original: 最近、私の周辺では風邪が蔓延していますが、みなさまは大丈夫ですか？
   translation: 最近，我身边感冒肆虐，大家还好吗？
 - type: paragraph
   original: さて、今回の「ポケットモンスターブラック・ホワイト」開発者インタビューは、
-  translation: 那么，本次《宝可梦 黑／白》开发者访谈，
+  translation: 那么，本次《宝可梦 黑·白》开发者访谈，
 - type: paragraph
   original: 情報管理グループ・ユーリーのお話をお届けします。
   translation: 将为大家带来信息管理组的Yuri的分享。
@@ -1176,30 +1186,30 @@ parallel_items:
   translation: 关于“宝可梦的动作方式”，你们是如何进行监修的呢？
 - type: paragraph
   original: “動き方”に関しては、基本的には「デザイナーが考えた
-  translation: 关于“动作方式”，基本上我们会确认“是否符合设计师所考虑的设定”，
+  translation: 关于“动作方式”，基本是看“是否照着设计师构思的
 - type: paragraph
   original: 設定どおりに動いているか？」というところを確認していますが、
-  translation: 关于“动作方式”，基本上我们会确认“是否符合设计师所考虑的设定”，
+  translation: 设定来动？”这一点进行确认，不过
 - type: paragraph
   original: モチーフが明らかに分かっている場合、たとえばガマガルなら
   translation: 如果原型很明显，比如蓝蟾蜍，
   note: ガマガル：蓝蟾蜍，合众地区宝可梦，原型为蟾蜍。
 - type: paragraph
   original: 「誰が見てもカエルを容易に連想できるかどうか」にポイントを
-  translation: 重点在于“是否能让任何人轻易联想到青蛙”。
+  translation: 重点会放在“能不能让任何人一眼联想到青蛙”
 - type: paragraph
   original: 置いています。
-  translation: 我们重点在于“是否能让任何人轻易联想到青蛙”。
+  translation: 这一点上。
 - type: paragraph
   original: どうしても分からない場合は、デザイナーに「このポケモンって
-  translation: 如果实在不明白，我们会问设计师“这只宝可梦是什么样的生物？”
+  translation: 实在拿不准时，就会去问设计师“这只宝可梦究竟是
 - type: paragraph
   original: どんな生き物なの？」などと確認するのですが、どう動かすのが
-  translation: 如果实在不明白，我们会问设计师“这只宝可梦是什么样的生物？”之类的问题，但关于如何让它动起来最合适，
+  translation: 什么样的生物？”，不过究竟怎样动才
 - type: paragraph
   original: 最適なのかは、情報管理グループ内でもいろいろ意見が分かれました。
-  translation: 在信息管理小组内部也有各种意见分歧。
-  note: 信息管理グループ：指负责宝可梦信息管理的团队，可能指游戏开发中的信息管理部。
+  translation: 最合适，信息管理组内部也有各种意见分歧。
+  note: 情報管理グループ：指GAME FREAK内部负责宝可梦设定与世界观监修的信息管理组。
 - type: paragraph
   original: 細かい部分では、体の動きだけではなく目の動きまで監修しています。
   translation: 在细节方面，我们不仅监修身体动作，连眼睛的动作也进行监修。
@@ -1214,10 +1224,10 @@ parallel_items:
   translation: 我感到很惊讶。
 - type: paragraph
   original: 「まばたき」をするときの目の設定があっても、「ねむり」の表現が
-  translation: 因为即使有“眨眼”时的眼睛设定，也往往没有“睡眠”的表现。
+  translation: 有时虽然有“眨眼”时的眼部设定，却没有“睡眠”的表现
 - type: paragraph
   original: ないこともあって。
-  translation: 因为即使有“眨眼”时的眼睛设定，也往往没有“睡眠”的表现。
+  translation: 的情况。
 - type: paragraph
   original: そういう場合は、アートディレクターの杉森に相談をして、新しい設定を
   translation: "这种情况下，我们会与美术总监杉森商量，并添加新的设定。"
@@ -1251,10 +1261,10 @@ parallel_items:
   translation: 稍后我会确认一下！
 - type: paragraph
   original: それでは、最後にスタッフボイス読者の方にメッセージを
-  translation: 那么，最后请对读者们说几句话吧。
+  translation: 那么，最后请对Staff Voice的读者们
 - type: paragraph
   original: お願いします。
-  translation: 拜托了。
+  translation: 说几句寄语吧。
 - type: paragraph
   original: 開発スタッフが素晴らしい作品をつくってくれましたが、
   translation: 开发团队为我们打造了出色的作品，
@@ -1263,11 +1273,11 @@ parallel_items:
   translation: 我们也参与了监修，这是一款我们满怀信心推出的作品。
 - type: paragraph
   original: 隅々まで見て貰えると、とても嬉しいです！
-  translation: 如果大家能仔细品味每一个细节，我们会非常高兴！
+  translation: 大家若能细看每一处，我会非常开心！
 - type: paragraph
   original: ユーリーでした！
-  translation: 我是ユーリー！
-  note: ユーリー是本文作者或采访者使用的笔名或昵称。
+  translation: 我是Yuri！
+  note: ユーリー（Yuri）是GAME FREAK信息管理组成员的笔名。
 - type: paragraph
   original: '12'
   translation: '12'
@@ -1277,18 +1287,18 @@ parallel_items:
   translation: 11月
 - type: paragraph
   original: '2010'
-  translation: 2010年
+  translation: '2010'
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト」のつくりかた　7
-  translation: 《宝可梦 黑／白》的开发秘闻 7
+  translation: 《宝可梦 黑·白》的制作方法 7
   note: 这是系列访谈的第七回。
 - type: paragraph
   original: こんにちは、にょろリカです。
   translation: 大家好，我是Nyororika。
-  note: にょろリカ（Nyororika）是作者或采访者的笔名。
+  note: にょろリカ（Nyororika）是GAME FREAK负责网站运营的员工笔名。
 - type: paragraph
   original: 10月1日からスタートした「ポケットモンスターブラック・ホワイト」
-  translation: 自10月1日开始的《宝可梦 黑／白》
+  translation: 自10月1日开始的《宝可梦 黑·白》
 - type: paragraph
   original: 開発者インタビューも残すところあと2回となりました。
   translation: 开发者访谈也只剩下最后两回了。
@@ -1341,7 +1351,7 @@ parallel_items:
   role: answer
 - type: paragraph
   original: 被ってしまうなーと思って…個性の強い、イロモノだらけのジムリーダーの中に
-  translation: 我觉得会撞型……在充满个性强烈的奇葩道馆馆主中，
+  translation: 我觉得会撞型……在一群个性强烈、怪咖云集的道馆馆主中，
 - type: paragraph
   original: 女性らしいスタンダードなキャラクターをひとり入れた方が全体のバランスが
   translation: 加入一位具有女性气质的标准角色，整体平衡会更好。
@@ -1379,7 +1389,7 @@ parallel_items:
   translation: 因此，最终角色们呈现出“各民族代表！”的感觉，
 - type: paragraph
   original: 感じの、人間的に強そうなキャラクターに仕上がりました。
-  translation: 成为了在人性上显得很强大的角色。
+  translation: 成为了人格魅力十足、气场很强的角色。
 - type: paragraph
   original: ―今回、すんなり描けたキャラクターや、逆に、
   translation: ——这次有没有画起来很顺利的角色，或者相反，
@@ -1403,41 +1413,40 @@ parallel_items:
   translation: 当策划说“像传道士一样的角色”时，我首先想到的是“圣人”般的形象，结果很长一段时间都被一种超脱世俗的印象所束缚。
 - type: paragraph
   original: それで他の開発スタッフたちとアイデアの相談をしているうちに、「聖人」よりはもう少しやわらかな、「風来坊」のイメージが見えてきて。
-  translation: 于是，在与开发团队其他成员商量想法的过程中，逐渐浮现出比“圣人”更柔和一些的“流浪汉”形象。
+  translation: 于是，在与开发团队其他成员商量想法的过程中，逐渐浮现出比“圣人”更柔和一些的“游侠”形象。
 - type: paragraph
   original: そこからは早かったです。伸びっぱなしの髪型とか、こういう性格だろうな？とか、どんどん浮かびましたね。
   translation: 从那以后就很快了。比如不加打理的头发，还有“他大概是这种性格吧？”之类的想法不断涌现。
 - type: paragraph
   original: ―キャラクターを描くに当たって、誰かモデルがいたり、何かを
-  translation: ——在描绘角色时，是否有以某人为原型，或者参考了什么东西？
-  note: 此句为采访者提问，原文未完整，翻译补全了问句。
+  translation: ——在画角色时，有没有以特定人物为原型，或是会
 - type: paragraph
   original: 参考にすることはありますか？
-  translation: 您会参考什么吗？
+  translation: 参考什么资料吗？
 - type: paragraph
   original: デザイナーによってスタイルが違うと思うんですけど、私の場合は
   translation: 虽然设计师的风格各不相同，但就我而言，
 - type: paragraph
   original: 特定の人をモデルにしたり、資料の類を参考にすることは
-  translation: 几乎不会以特定人物为模特，或参考资料之类的东西。
+  translation: 以特定人物为原型或参考资料之类的做法
 - type: paragraph
   original: ほとんどありません。
   translation: 几乎没有。
 - type: paragraph
   original: 実際にある道具をモチーフにした場合や、「普遍的なデザイン
-  translation: 当以实际道具为原型，或存在“普遍设计模式”时，我会查阅资料；
+  translation: 如果是以现实道具为原型，或者有“通用设计
 - type: paragraph
   original: パターン」のようなものがある場合などは資料を見ますし、
-  translation: 当以实际道具为原型，或存在“普遍设计模式”时，我会查阅资料；
+  translation: 范式”之类的情况，还是会查阅资料；
 - type: paragraph
   original: プランナーからのオーダーでモデルとして挙げられた人物がいた
-  translation: 如果策划方指定了某位人物作为模特，我当然会去了解，
+  translation: 如果策划在需求里举了某位人物作为参考原型，
 - type: paragraph
   original: 場合はもちろんチェックしますが、例えば、衣装の参考として
-  translation: 但比如为了参考服装而翻阅时尚杂志，这种情况几乎没有。
+  translation: 那我当然会去查资料；但比如为了参考服装而
 - type: paragraph
   original: ファッション雑誌を読むようなことはほとんどありません。
-  translation: 但比如为了参考服装而翻阅时尚杂志，这种情况几乎没有。
+  translation: 去翻阅时尚杂志，这种情况几乎没有。
 - type: paragraph
   original: 「世代や時代を問わず、通用するデザイン」を意識しているので、
   translation: 因为我注重“不受世代和时代限制、普遍通用的设计”，
@@ -1446,14 +1455,14 @@ parallel_items:
   translation: 所以对于追逐当下潮流的时尚杂志，我并不太在意。
 - type: paragraph
   original: ―今回のキャラクターで、おおむらさんのお気に入りがいたら
-  translation: ——在这次的角色中，如果您有喜欢的，请告诉我们。
+  translation: ——这次的角色里，如果大村先生有特别中意的，
 - type: paragraph
   original: 教えてください。
-  translation: ——在这次的角色中，如果您有喜欢的，请告诉我们。
+  translation: 请告诉我们。
 - type: paragraph
   original: 四天王のシキミです。
   translation: 是四天王的婉龙。
-  note: 婉龙（シキミ）是《宝可梦 黑/白》中合众地区的四天王之一，擅长幽灵属性。
+  note: 婉龙（シキミ）是《宝可梦 黑·白》中合众地区的四天王之一，擅长幽灵属性。
 - type: paragraph
   original: シキミは大きなメガネをかけていてマンガっぽい風貌なのですが、
   translation: 婉龙戴着大眼镜，外貌很有漫画感，
@@ -1463,7 +1472,7 @@ parallel_items:
 - type: paragraph
   original: シキミの設定は「文学少女」なんです。
   translation: 婉龙的设定是“文学少女”。
-  note: 婉龙（シキミ）是《宝可梦 黑/白》中的合众地区四天王之一，擅长幽灵属性。
+  note: 婉龙（シキミ）是《宝可梦 黑·白》中的合众地区四天王之一，擅长幽灵属性。
 - type: paragraph
   original: デザインをするにあたって女性作家について調べたら、落ち着いた服装を好む、真面目そうな人が多かったのですが、文学賞などの授賞式では皆さんワンポイントのお洒落をしているんですよ。
   translation: 在设计时，我调查了女性作家，发现她们大多喜欢沉稳的服装，看起来比较严肃，但在文学奖等颁奖典礼上，大家都会有一处点睛的时尚打扮。
@@ -1480,7 +1489,7 @@ parallel_items:
 - type: paragraph
   original: それでは、最後になりますが、おおむらさんの「今後やってみたいこと」を教えてください。
   translation: 那么，最后请大村先生告诉我们您“今后想尝试的事情”。
-  note: おおむらさん指大村佑介（大村 祐介），GAME FREAK的设计师，负责宝可梦角色设计。
+  note: おおむらさん指大村祐介，GAME FREAK的设计师，负责宝可梦角色设计。
 - type: paragraph
   original: ポケモン以外の絵も描いてみたいですね。
   translation: 我想尝试画一些宝可梦以外的画。
@@ -1504,13 +1513,13 @@ parallel_items:
   translation: '2010'
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト」のつくりかた　6
-  translation: 《宝可梦 黑／白》的制作方法 6
+  translation: 《宝可梦 黑·白》的制作方法 6
 - type: paragraph
   original: こんにちは、Web担当のにょろリカです。
   translation: 大家好，我是网络负责人Nyororika。
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイトのつくりかた」第6回は
-  translation: 《宝可梦 黑／白》的制作方法第6回，
+  translation: 《宝可梦 黑·白》的制作方法第6回，
 - type: paragraph
   original: プランナー・松島の「ポケモンの設定にまつわる話」を中心にお送りします！
   translation: 主要围绕策划松岛的“关于宝可梦设定的故事”展开！
@@ -1522,22 +1531,22 @@ parallel_items:
   translation: 大家好，我是策划松岛。
 - type: paragraph
   original: 「ポケットモンスターブラック・ホワイト」ではポケモンの設定と
-  translation: 在《宝可梦 黑／白》中，我负责了宝可梦的设定、
+  translation: 在《宝可梦 黑·白》中，我负责了宝可梦的设定、
 - type: paragraph
   original: ネーミング、ポケモン図鑑、それから、伝説のポケモンに関する
   translation: 命名、宝可梦图鉴，以及与传说宝可梦相关的
 - type: paragraph
   original: イベントを担当しました。
-  translation: 事件。
+  translation: 剧情事件。
 - type: paragraph
   original: ―「伝説のポケモンに関するイベント」とは、どういったものでしょうか？
-  translation: ——“与传说宝可梦相关的事件”是指什么样的内容呢？
+  translation: ——“与传说宝可梦相关的剧情事件”是指什么样的内容呢？
   speaker: 提问
   role: question
 - type: paragraph
   original: 例えば、リバティチケットを手に入れてビクティニに出会うくだりなど、
   translation: 例如，获得自由船票并遇见比克提尼的情节，
-  note: 自由船票是《宝可梦 黑/白》中用于前往自由庭园岛的道具，在那里可以遇到幻之宝可梦比克提尼。
+  note: 自由船票是《宝可梦 黑·白》中用于前往自由庭园岛的道具，在那里可以遇到幻之宝可梦比克提尼。
 - type: paragraph
   original: プレイヤーと伝説のポケモンとの出会いに関わるシナリオです。
   translation: "这是与玩家和传说宝可梦相遇相关的剧本。"
@@ -1548,66 +1557,66 @@ parallel_items:
   role: question
 - type: paragraph
   original: 初めて設定を担当したポケモンはセレビィですが、1本のソフトに
-  translation: 我第一次负责设定的宝可梦是时拉比，但真正全面参与一款游戏，
+  translation: 我最早负责设定的宝可梦是时拉比，但就整部作品而言
   speaker: 松岛贤二
-  note: 时拉比是《宝可梦 金/银》中登场的幻之宝可梦。
+  note: 时拉比是《宝可梦 金·银》中登场的幻之宝可梦。
   role: answer
 - type: paragraph
   original: 本格的に関わるようになったのは、
-  translation: 是从《宝可梦 红宝石/蓝宝石》开始的。
+  translation: 真正全面参与进来，
   speaker: 松岛贤二
   role: answer
 - type: paragraph
   original: 「ポケットモンスター ルビー・サファイア」からです。
-  translation: 是从《宝可梦 红宝石/蓝宝石》开始的。
+  translation: 是从《宝可梦 红宝石·蓝宝石》开始的。
   speaker: 松岛贤二
   role: answer
 - type: paragraph
   original: それ以前は、「BUSHI青龍伝?二人の勇者?」や、
-  translation: 在那之前，我负责过《BUSHI青龙传～两人的勇者～》以及
+  translation: 在此之前，我写过《BUSHI青龙传～两人的勇者～》和
   speaker: 松岛贤二
   note: 《BUSHI青龙传～两人的勇者～》是GAME FREAK开发的一款游戏。
   role: answer
 - type: paragraph
   original: 「ポケットモンスター 金・銀」のカントーのシナリオを書いていました。
-  translation: "《宝可梦 金/银》中关都地区的剧本。"
+  translation: "《宝可梦 金·银》中关都地区的剧本。"
   speaker: 松岛贤二
-  note: 关都地区是《宝可梦 红/绿》的舞台，在《金/银》中作为冒险的后半部分登场。
+  note: 关都地区是《宝可梦 红·绿》的舞台，在《金·银》中作为冒险的后半部分登场。
   role: answer
 - type: paragraph
   original: ―ポケモンのキャラクターデザインは、グラフィックデザイナー
-  translation: ——宝可梦的角色设计是由图形设计师们提交各种设计稿，
+  translation: ——宝可梦的角色设计是由图形设计师
   speaker: 提问
   role: question
 - type: paragraph
   original: 全員から様々なデザインが提出されますが、それをもらってから
-  translation: 您是在收到这些设计稿之后，再考虑设定吗？
+  translation: 全员提交各种设计稿，您是在拿到稿子之后才
   speaker: 提问
   role: question
 - type: paragraph
   original: 設定を考えるのでしょうか？
-  translation: 您是在收到这些设计稿之后，再考虑设定吗？
+  translation: 构思设定的吗？
   speaker: 提问
   role: question
 - type: paragraph
   original: そうです。設定は基本的に後付です。
-  translation: 是的。设定基本上是在设计之后追加的。
+  translation: 是的，设定基本上都是后补的。
   speaker: 松岛贤二
   role: answer
 - type: paragraph
   original: とはいえ、グラフィックデザイナーは基本的な設定を考えた上で
-  translation: 不过，图形设计师们是在考虑了基本设定之后进行设计的，
+  translation: 不过，图形设计师们本身也会先构思基本设定
   speaker: 松岛贤二
   role: answer
 - type: paragraph
   original: デザインしているので、それを聞き出してまとめて、最終的に
-  translation: 所以我会听取他们的想法并进行整理，最后与杉森讨论后决定。
+  translation: 再进行设计，所以我会向他们打听并整理汇总，最后
   speaker: 松岛贤二
   note: 杉森指杉森建，宝可梦系列的主要设计师之一。
   role: answer
 - type: paragraph
   original: 杉森と話し合って決めています。
-  translation: 所以我会听取他们的想法并进行整理，最后与杉森讨论后决定。
+  translation: 和杉森商量后敲定。
   speaker: 松岛贤二
   role: answer
 - type: paragraph
@@ -1615,10 +1624,10 @@ parallel_items:
   translation: 宝可梦图鉴的文本，是由我一个人负责的。
 - type: paragraph
   original: ―今回は100種類以上のポケモンが新しく登場したので、名前を
-  translation: ——这次有100多种新的宝可梦登场，光是想想名字就让人头大呢。
+  translation: ——这次新登场的宝可梦有100多种，光是给它们取名
 - type: paragraph
   original: 考えるだけで気が遠くなりそうですね。
-  translation: 光是想想就让人头晕目眩呢。
+  translation: 想想就让人觉得工程浩大呢。
 - type: paragraph
   original: ポケモンの名前や設定はどうやって考えていますか？
   translation: 宝可梦的名字和设定是如何构思的呢？
@@ -1639,19 +1648,19 @@ parallel_items:
   translation: ——在撰写宝可梦图鉴时，有什么特别注意的地方吗？
 - type: paragraph
   original: 今回は100種類以上のポケモンが登場しますが、全体のバランスを
-  translation: 这次有100多种宝可梦登场，我会注意保持整体的平衡。
+  translation: 这次有100多种宝可梦登场，整体平衡
 - type: paragraph
   original: 取るように心がけています。
-  translation: 我会注意保持整体的平衡。
+  translation: 是我格外留心的地方。
 - type: paragraph
   original: 生き物としてリアリティのあるポケモン…たとえば“こんな
-  translation: 作为生物具有真实感的宝可梦……比如“过着这样的生活”或“有这样的行为”，
+  translation: 有生物真实感的宝可梦……比如“过着这样的
 - type: paragraph
   original: 生活をしている”とか、“こんな行動をする”というのがはっきりと
-  translation: 像这样有着明确生态的宝可梦。
+  translation: 生活”或“会有这种举动”，生态十分明确的
 - type: paragraph
   original: しているポケモン。それから伝説系とかの特殊なポケモンは
-  translation: 而传说类等特殊宝可梦，
+  translation: 宝可梦；而传说类等特殊宝可梦，
 - type: paragraph
   original: 設定もファンタジーっぽくしてみたり。
   translation: 设定则会偏向幻想风格。
@@ -1670,10 +1679,10 @@ parallel_items:
   translation: ——您是怎么想到这些的……（笑）。
 - type: paragraph
   original: 私だったら、仮にフンが温かかったとしても、カイロにしようとは
-  translation: 如果是我，就算粪便真的温热，也不会想到拿它当暖手宝吧！
+  translation: 要是换作我，就算粪便温热，拿它当暖手宝这种事我可
 - type: paragraph
   original: 思いません！
-  translation: 绝不会！
+  translation: 想都不会想！
 - type: paragraph
   original: そうですか？
   translation: 是吗？
@@ -1695,7 +1704,7 @@ parallel_items:
 - type: paragraph
   original: そもそも、ポケモン図鑑は「ポケットモンスター 赤・緑」で原型が
   translation: 本来，宝可梦图鉴的原型是在《宝可梦 红·绿》中形成的。
-  note: 《ポケットモンスター 赤·緑》：即《宝可梦 红·绿》，第一世代游戏。
+  note: 《宝可梦 红·绿》：宝可梦系列第一世代游戏。
 - type: paragraph
   original: でき上がっているんです。基本的には、僕はそこに則っている。
   translation: 基本上，我都是遵循那个原型的。
@@ -1710,16 +1719,16 @@ parallel_items:
   translation: 是会捕食独角虫等虫属性宝可梦的。
 - type: paragraph
   original: そういう「捕食をする」などといった、ポケモンの生死に関わる部分は
-  translation: 像这样涉及宝可梦生死，例如“捕食”的部分，
+  translation: 像“捕食”这类涉及宝可梦生死的内容，
 - type: paragraph
   original: アニメでは出していないんです。
   translation: 在动画中并没有表现出来。
 - type: paragraph
   original: だから、僕は敢えて、図鑑には捕食についてなどの記述を必ず
-  translation: 因此，我特意在宝可梦图鉴中必定加入关于捕食等描述。
+  translation: 所以，我特意在图鉴里一定会将捕食之类的描述
 - type: paragraph
   original: 入れるようにしています。
-  translation: 我一直坚持这样做。
+  translation: 写进去。
 - type: paragraph
   original: ポケモンは人畜無害で可愛いだけの存在じゃないんだと。ちゃんと
   translation: 宝可梦并非对人畜无害、仅仅可爱的存在。
@@ -1761,7 +1770,7 @@ parallel_items:
   translation: ——我也是，玩游戏时不知不觉就过了好几个小时，
 - type: paragraph
   original: 珍しくないです。この時間が、自分のプラスになるゲームなら大歓迎です！
-  translation: 这种情况并不少见。如果这段时间能对自己有所增益的游戏，我非常欢迎！
+  translation: 这种情况并不少见。如果是能让这段时间对自己有所增益的游戏，我非常欢迎！
 - type: paragraph
   original: では、最後にスタッフボイス読者のみなさんへ
   translation: 那么，最后请对Staff Voice的读者们
@@ -1780,8 +1789,8 @@ parallel_items:
 - type: paragraph
   original: About
   translation: 关于
-summary: "GAME FREAK 员工博客 2010–2012 年日志合集，记录《宝可梦 黑·白》《黑2·白2》开发与发售。2012 年 6 月 23 日《黑2·白2》发售，主题为“共鸣”，描写两年后故事，同日《宝可梦AR搜寻器》发售，7 月《全国图鉴Pro》与电影《酋雷姆VS圣剑士凯路迪欧》上映。2011 年 2 月《黑·白》销量突破 500 万份。日志还记录社内宝可梦对战大会、卡牌教学与大会、PRESS START 2011 音乐会首次演奏宝可梦乐曲，以及策划松岛贤二、大村祐介、信息管理组 Yuri 等谈设定、角色设计与监修。"
-dek: "GAME FREAK 员工日志：黑2白2发售与开发幕后"
+summary: "GAME FREAK 员工博客 2010–2012 年日志合集，记录《宝可梦 黑·白》《黑2·白2》开发与发售。2012 年 6 月 23 日《黑2·白2》发售，主题为“共鸣”，描写两年后故事，同日《宝可梦AR搜寻器》发售，7 月《全国图鉴Pro》发售、电影《酋雷姆VS圣剑士 凯路迪欧》上映。2011 年 2 月《黑·白》销量突破 500 万份。日志还记录社内宝可梦对战大会、卡牌教学与大会、PRESS START 2011 音乐会首次演奏宝可梦乐曲，以及松岛贤二、大村祐介、信息管理组 Yuri、一之濑刚等开发成员谈设定、角色设计、监修与开发心得。"
+dek: "GAME FREAK 员工日志：《黑2·白2》发售与《黑·白》开发幕后"
 topics:
 - "开发流程"
 - "角色设计"
@@ -1790,12 +1799,16 @@ topics:
 - "卡牌"
 mentions:
   people:
-  - "海野"
-  - "杉森建"
-  - "松岛贤二"
-  - "大村祐介"
+  - "增田顺一"
+  - "海野隆雄"
+  - "森本茂树"
+  - "中津井优"
+  - "藤原基史"
+  - "吉田宏信"
   - "一之濑刚"
-  - "森本"
+  - "杉森建"
+  - "大村祐介"
+  - "松岛贤二"
   works:
   - "宝可梦 黑·白"
   - "宝可梦 黑2·白2"
