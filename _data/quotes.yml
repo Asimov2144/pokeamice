@@ -19481,11 +19481,11 @@ quotes:
 - id: 2019-10-19-interview-gamefreak-rnd-2019#19
   post: 2019-10-19-interview-gamefreak-rnd-2019
   segment: 19
-  speaker: K.K.
+  speaker: R.T.
   reported: false
   kind: quote
-  hook: K.K.：为Switch开发是很大的一步提升
-  zh: 对于一直为便携机开发《宝可梦》系列的GAME FREAK来说，挑战为Nintendo Switch这一家用主机开发，我认为是很大的一步提升。配合这次硬件的切换，要好好看清哪些部分应作为传统经验保留、哪些部分应替换成新的，并整顿出更容易制作、且更不容易出现bug和事故的机制。
+  hook: R.T.：为Switch开发是一次重大跨越
+  zh: 对于一直面向掌机开发《宝可梦》系列的 GAME FREAK 而言，挑战 Nintendo Switch 这款家用主机平台的开发是一次重大的跨越。配合这次硬件换代，我们希望能清晰界定哪些传统经验值得保留、哪些部分需要更新换代，从而搭建出更易于开发、且不易产生 Bug 与事故的机制。
   ja: 『ポケットモンスター』シリーズをずっと携帯機向けに開発してきたゲームフリークにとって、Nintendo Switchという据え置きハードに向けた開発に挑戦することは、大きなステップアップになると思います。このハードの切り替わりに合わせて、伝統的なノウハウとして残すべき部分と、新しく置き換えるべき部分の線引きをしっかりと見極め、より作りやすく、かつ、バグや事故が起こりにくい仕組みを整えていきたいです。
   lang: ja
   year: 2017
@@ -19493,18 +19493,13 @@ quotes:
   publication: Game Freak 採用情報
   title: GAME FREAK 官方专访 研究开发部篇（2019）：引入多种技术，实现“想要精心打磨”（R.T. × Y.Y.）
   score: 4
-  why: GAME FREAK长期为便携机开发《宝可梦》系列，此处说明转向Nintendo Switch这一家用主机时，需要区分保留的传统与替换的新部分。
-  more: 同一受访者K.K.还谈到引入多种技术，推进“解决‘困难’，实现‘想要精心打磨’”的口号。
+  why: GAME FREAK长期面向掌机开发《宝可梦》系列，此处说明转向Nintendo Switch这一家用主机时，需要区分保留的传统与更新的部分。
+  more: 同一受访者R.T.还谈到引入多种技术，推进“解决‘困难’，实现‘想要精心打磨’”的口号。
   people:
   - Y.Y.
   - R.T.
-  - S.T.
-  - K.K.
   works: []
-  links:
-  - type: person
-    name: K.K.
-    slug: k-k
+  links: []
 - id: 2017-05-10-interview-pokemon-recruit-passion#20
   post: 2017-05-10-interview-pokemon-recruit-passion
   segment: 20
@@ -21922,7 +21917,7 @@ quotes:
   reported: false
   kind: question
   hook: 宝可梦卡牌插画师有多少人？
-  zh: 负责宝可梦卡牌游戏插画的公认插画师目前约有80名（※截至2019年2月，下同），首先由Creatures方面分配哪张卡牌由谁来画。在此基础上发来插画制作委托。最初阶段，有时会收到类似草案的点子，或者简单的草图。
+  zh: 目前负责绘制宝可梦卡牌插画的公认插画师约有80名（※截至2019年2月，下同），首先会由Creatures方面分配每张卡牌由谁来画，随后再发来插画制作委托。在最初阶段，有时也会收到类似草案的构思或简略草图。
   ja: ポケモンカードゲームのイラストを手がける公認イラストレーターは現在80名（※2019年2月時点、以下略）ほどいるので、まずクリーチャーズさんのほうで、どのカードを誰に描いてもらうかの振り分けが行われます。そのうえでイラスト制作の依頼がきます。最初の段階で、たたき台のようなアイデア、あるいは簡単なラフをいただくこともあります。
   lang: ja
   year: 2019
@@ -21944,7 +21939,7 @@ quotes:
   reported: false
   kind: quote
   hook: 有田满弘：有人递来一张折弯的旧卡
-  zh: 签名大多签在粉丝带来的卡上，基本上都是热门经典卡或稀有卡。不过以前，在海外的签名会上，有人递来一张两者都不是的卡，而且还稍微折弯了。我问理由，他说：“小时候第一次得到宝可梦卡时，经常用的卡！”他珍惜了20年，这让我非常高兴。
+  zh: 签名大多签在粉丝自带的卡牌上，几乎都是人气经典卡或稀有卡。不过以前在海外签名会上，有位粉丝递过来一张两者都不是、甚至边角都有些折弯的卡牌。我问他缘由，他说：“这是我小时候刚入手宝可梦卡牌时最常用来对战的卡！”这张卡被他珍藏了整整20年，让我非常开心。
   ja: サインはファンが持参したカードに書くことが多く、ほとんどは人気のある定番のカードかレアカードなんですね。でも以前、海外でのサイン会で、そのどちらでもないカード、しかも少し折れ曲がっているものを差し出してきた人がいました。理由を聞くと、「子供のころ、最初にポケモンカードを手にいれたときに、よく使っていたカードなんだ！」って。20年も大事にしてくれたことが、すごく嬉しかったですね。
   lang: ja
   year: 2019
@@ -21965,8 +21960,8 @@ quotes:
   speaker: 有田满弘
   reported: false
   kind: quote
-  hook: 有田满弘：Tag Team卡在铅笔稿阶段就画得细致
-  zh: 最近，出现了在一张卡上画两只宝可梦的新风格卡“Tag Team”。听说这种卡是商品的门面卡，所以通常是用铅笔画线稿再数码上色，但我在上色前，铅笔稿阶段就画得相当细致。我倾向于模拟手法，用铅笔扎实完成，想画出更有手感的画。
+  hook: 有田满弘：TAG TEAM卡在铅笔稿阶段就画得细致
+  zh: 最近推出了在同一张卡牌上描绘两只宝可梦的新风格卡牌“TAG TEAM”。听说这类卡牌是整套商品的门面担当，因此平时我都是用铅笔画好线稿再数码上色，但这次在进入上色之前，特意在铅笔画阶段就做了相当细致的刻画。我想向传统手绘技法靠拢，用铅笔扎扎实实地画出质感，让成品更具触感与肌理。
   ja: 最近、1枚のカードに2体のポケモンが描かれている新しいスタイルのカード「タッグチーム」が登場しました。このカードは商品の顔となるカードだと聞いていたので、通常は鉛筆で線画を描いてデジタルで塗るところを、彩色に移る前、鉛筆画の段階でかなり描き込むようにしたんです。アナログな手法に寄せ、鉛筆でがっちり仕上げることによって、もっと手触り感のある絵にしたいと思ってやっています。
   lang: ja
   year: 2019
@@ -21974,7 +21969,7 @@ quotes:
   publication: JDN
   title: JDN（设计情报网站） 2019：插画师有田满弘谈宝可梦卡牌的余白与玩心
   score: 4
-  why: 谈到新风格卡Tag Team是商品门面卡，有田因此在铅笔稿阶段投入更多。
+  why: 谈到新风格卡TAG TEAM是商品门面担当，有田因此在铅笔稿阶段投入更多。
   more: 第24问的全图卡也涉及构图与文字信息，可对照看不同卡型的处理。
   people:
   - 有田满弘
@@ -21987,8 +21982,8 @@ quotes:
   speaker: 尾上将之
   reported: false
   kind: quote
-  hook: 尾上将之：1组做Gear Project，优先级高于宝可梦
-  zh: 确实如此。我们这里有两个不同的制作团队，简单来说就是第一制作组和第二制作组。1组完全专注于 Gear Project，而2组则负责《宝可梦》业务。这意味着作为一家公司，GAME FREAK 将第一制作组的 Gear Project 置于比《宝可梦》总体上更高的优先地位。
+  hook: 尾上将之：1组做GEAR Project，优先级高于宝可梦
+  zh: 正是如此。我们这里有两个不同的制作团队，直接叫作第一制作组和第二制作组。第一制作组全权负责 GEAR Project，第二制作组则负责《宝可梦》业务。也就是说，GAME FREAK 作为一家公司，把作为第一制作组的 GEAR Project 摆在了比《宝可梦》总体上更优先的位置。
   ja: Exactly. There are two different production teams here, simply named Production Team 1 and Production Team 2. Team 1 is fully dedicated to Gear Project, while Team 2 is for the Pokémon operation. What that means is that Game Freak as a company is prioritising Gear Project, which is production team number one, more than Pokémon in general.
   lang: en
   year: 2019
@@ -21996,7 +21991,7 @@ quotes:
   publication: Video Games Chronicle (VGC)
   title: VGC 专访 GAME FREAK 尾上将之：GEAR PROJECT 机制与第一制作组的原创野心——追求超越宝可梦的冲击力
   score: 5
-  why: 明确说出GAME FREAK内部两个制作组的分工，并把Gear Project置于比宝可梦更高的优先地位，是罕见的公司战略表态。
+  why: 明确说出GAME FREAK内部两个制作组的分工，并把GEAR Project置于比宝可梦更高的优先地位，是罕见的公司战略表态。
   more: 同一访谈中尾上将之还提到1组和2组之间通过混合团队产生协同效应。
   people:
   - 尾上将之
@@ -22013,7 +22008,7 @@ quotes:
   reported: false
   kind: quote
   hook: 尾上将之：做《宝可梦》时只是众多程序员之一
-  zh: 当作为一名程序员开发《宝可梦》时，你只是众多程序员中的一员。然而，作为《千兆破坏者》的总监，这段经历让我看到了游戏创作的其他方面，一直延伸到玩家游玩游戏。指望程序员具备这样的视角确实很难，但作为总监，我学到了如何让游戏对玩家更有吸引力和更容易上手，以及市场营销方面的知识。
+  zh: 在《宝可梦》团队当程序员，你只是众多程序员中的一员。但担任《GIGA WRECKER》总监的经历让我大开眼界，看到了游戏制作的其他各个层面，直至最终交到玩家手里游玩。通常很难要求一名程序员具备这样的视角，但身为总监，我学会了如何让游戏对玩家更具吸引力、更容易上手，同时也了解到了市场营销相关的内容。
   ja: When you’re a programmer working on Pokémon, you’re one of many programmers. However, as a director on Giga Wrecker the experience opened my eyes to the other aspects of game creation, all the way up to users playing the game. It’s really difficult to expect a programmer to have that kind of perspective, but as director I learned how to make a game more appealing and accessible to players, plus as
   lang: en
   year: 2019
@@ -22021,8 +22016,8 @@ quotes:
   publication: Video Games Chronicle (VGC)
   title: VGC 专访 GAME FREAK 尾上将之：GEAR PROJECT 机制与第一制作组的原创野心——追求超越宝可梦的冲击力
   score: 4
-  why: 对比程序员与总监两种视角，说明《千兆破坏者》总监经历让他看到从创作到营销的完整流程。
-  more: 尾上将之在访谈中还提到《千兆破坏者》让他经历了范式的转变。
+  why: 对比程序员与总监两种视角，说明《GIGA WRECKER》总监经历让他看到从创作到营销的完整流程。
+  more: 尾上将之在访谈中还提到《GIGA WRECKER》让他经历了范式的转变。
   people:
   - 尾上将之
   works:
@@ -22038,7 +22033,7 @@ quotes:
   reported: false
   kind: quote
   hook: 尾上将之：新设研发部门创建基础库，提高效率
-  zh: 研发（R&D）是一个新成立的部门，负责创建基础库，而以前我们每次做项目都要创建它。这无疑提高了我们的生产效率。此外，我们从技术角度着眼于未来，这也是我们以前从未有过的。我认为研发部门一定会为 GAME FREAK 的未来做出贡献。
+  zh: 研发（R&D）是新设立的部门，专门负责打造基础程序库——以前我们每开一个新项目，都得把这部分从头重做一遍。这无疑提升了我们的开发效率。此外，我们也会从技术视角去展望未来趋势，这也是公司过去从未有过的机制。我相信研发部门一定会为 GAME FREAK 的未来做出贡献。
   ja: R&D is a newly founded division which is creating the basic library, which used to be created every single time we made a project. That helps the efficiency of our production for sure. Also we are looking at what’s going on in the future, from a technical perspective, and that’s something else that we’ve never had before. I think that R&D division will certainly contribute to the future of Game Fr
   lang: en
   year: 2019
@@ -22064,8 +22059,8 @@ quotes:
   speaker: 大森滋
   reported: false
   kind: quote
-  hook: 大森滋：太阳／月亮时期让全部宝可梦登场已相当吃力
-  zh: 关于这件事，我和增田进行了非常多次深入的研讨。实际上早在《宝可梦 太阳／月亮》开发时期，想要让所有宝可梦全部登场在现实操作层面就已经相当吃力了；而如今平台转移到 Nintendo Switch，硬件性能与画面表现的大幅提升，意味着我们需要彻底重塑并打造更高精度的表现力。此外，在对战平衡性方面，全部宝可梦若同时汇聚，要实现良好的平衡也是极为困难的。综合这些考量，我们判断在这个时间节点做出方向上的转变是必要的。
+  hook: 大森滋：《太阳·月亮》时期让全部宝可梦登场已相当吃力
+  zh: 关于这件事，我和增田反复商讨了很久。其实早在《宝可梦 太阳·月亮》时期，（让所有宝可梦都能带入）实际上就已经相当吃力了；如今硬件过渡到 Nintendo Switch，模型需要从头重做，我们觉得必须做出某种取舍。不过，大家玩过《宝可梦 剑·盾》后应该就会明白，（即便可带入的宝可梦有所限定）旷野地带与故事剧情等游玩内容的体量依然相当充实。
   ja: 今回のことは、増田とともに、かなり協議を重ねました。『ポケットモンスター サン・ムーン』の時点でも、（すべてのポケモンを連れてこられるようにすることは）実際はなかなか厳しい状況だったのですが、ハードがNintendo Switchになって、モデルを最初から作り直すことになり、何かしらの選択をしなければならないと。ただ、『ポケットモンスター ソード・シールド』を遊んでいただけるとわかるかと思うのですが（連れてこられるポケモンに制限があっても）ワイルドエリアやストーリーなど、その遊びの内容はかなりのボリュームになります。
   lang: ja
   year: 2019
@@ -22073,7 +22068,7 @@ quotes:
   publication: ファミ通.com
   title: Fami通 E3 2019 现场直击增田顺一与大森滋：正面回应宝可梦登场方针转变（全国图鉴决策）、极巨团体战与旷野地带革新
   score: 5
-  why: 首次把「全部宝可梦登场困难」的时间点追溯到《太阳／月亮》开发期，说明断代并非Switch世代才出现的问题。
+  why: 首次把“全部宝可梦登场困难”的时间点追溯到《宝可梦 太阳·月亮》开发期，并提到转向Switch后模型需要从头重做。
   more: 增田顺一在同一访谈中把原因归结为Switch高清化带来的工时与时间成本爆发式增长。
   people:
   - 增田顺一
@@ -22091,7 +22086,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：宣传视频里登场的宝可梦，整个进化体系都会登场
-  zh: 目前阶段我们还无法公布具体数字，不过在已公开的宣传视频中出场的宝可梦，其整个进化体系都会登场。例如，冠军丹帝的身后站着喷火龙，这就意味着小火龙和火恐龙也都会在游戏中出现，大致是这种感觉。
+  zh: 现阶段还无法透露具体数字，不过目前已公开的宣传片中出场的宝可梦，它们的进化链都会全部登场。例如冠军丹帝身后站着喷火龙，那就意味着小火龙也会登场，大致是这样。当然，截至目前（2019年6月12日）尚未在宣传片中露面的宝可梦中，也有不少会出现在伽勒尔图鉴里。
   ja: いまの段階では言えないのですが、公開されているPVに出てくるポケモンの進化形はすべて出ます。たとえば、チャンピオン・ダンデの後ろにはリザードンがいましたよね。となると、ヒトカゲも登場するという感じで。もちろん、現在（2019年6月12日現在）PVに登場していないポケモンの中にも、ガラル図鑑に出てくるポケモンたちはいます。
   lang: ja
   year: 2019
@@ -22113,8 +22108,8 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: quote
-  hook: 增田：宝可梦从Pokémon HOME出发去各作「度假」
-  zh: 是的。大家将自己心爱的宝可梦带到《Pokémon HOME》聚集，再从那里前往各个不同的作品中“出门度假／冒险”，会更接近这种感觉。从宝可梦自身的视角来说，它们大概也会觉得“哇，接下来要去这个世界冒险啦！”这样吧（笑）。
+  hook: 增田：宝可梦从Pokémon HOME出发去各作“出门远行”
+  zh: 是的。大家把各自的宝可梦带到《Pokémon HOME》，再从那里前往各部不同作品“出门远行”，会是这样一种感觉。代入宝可梦的心情来说，大概就是“这个地区太冷了，我就在家看家吧”这样的感觉。此外，关于《Pokémon HOME》，我们也打算准备一些游玩要素。
   ja: そうですね。『Pokemon Home』に皆さんのポケモンを連れてきていただいて、そこからいろいろなタイトルにお出かけしていく感覚になると思います。ポケモンの気持ち的に言いますと、「この地方は寒いから、お留守番しているね」という感じですね。また、『Pokemon Home』に関しては、何かしらの遊びを用意したいとも考えています。
   lang: ja
   year: 2019
@@ -22122,8 +22117,8 @@ quotes:
   publication: ファミ通.com
   title: Fami通 E3 2019 现场直击增田顺一与大森滋：正面回应宝可梦登场方针转变（全国图鉴决策）、极巨团体战与旷野地带革新
   score: 4
-  why: 用「出门度假／冒险」的比喻描述了断代之后宝可梦在各作品间流转的新运作模式。
-  more: 这一模式的前提是《Pokémon HOME》作为大本营，与《宝可梦 剑／盾》之间的传送机制相关。
+  why: 用“出门远行”和“太冷了在家看家”的比喻描述宝可梦在各作品间流转的新模式，并透露打算为《Pokémon HOME》准备游玩要素。
+  more: 这一模式的前提是《Pokémon HOME》作为大本营，与《宝可梦 剑·盾》之间的传送机制相关。
   people:
   - 增田顺一
   - 大森滋
@@ -22138,8 +22133,8 @@ quotes:
   speaker: 佐々木悠
   reported: false
   kind: quote
-  hook: 佐佐木悠：同一组拍档的能力和招式固定
-  zh: 不能，本作中每组拍档都有固定的4个招式（加上拍档招式共5个），会随着成长程度逐步学会，因此无法定制招式。《宝可梦》系列中，即使是同一只宝可梦，根据培养方式不同也能拥有不同的能力，但在本作中，同一组拍档必定拥有相同的能力和招式。相应地，希望玩家通过拍档的组合来进行定制。
+  hook: 佐佐木悠：相同拍组的能力和招式固定
+  zh: 不能。本作中每对拍组拥有固定的 4 个招式（含拍组招式共 5 个），会随成长阶段逐步解锁，因此无法自定义招式。《宝可梦》正统系列里，同一只宝可梦因培育方式不同会有各异的能力，但本作中相同的拍组必定拥有一致的能力与招式；相对地，希望大家通过拍组之间的搭配来实现个性化构筑。
   ja: いえ、本作では、バディーズごとに決まった4つのわざ（バディーズわざを含めて5つ）を成長度合いに応じて段階的に覚えますので、わざのカスタマイズはできません。『ポケットモンスター』シリーズでは、同じポケモンでも育てかた次第で違った能力を持つことができますが、本作ではおなじバディーズであれば必ずおなじ能力・わざを持つことになります。そのぶん、バディーズの組み合わせによってカスタマイズを行ってもらえればと。
   lang: ja
   year: 2019
@@ -22147,10 +22142,11 @@ quotes:
   publication: Fami通.com
   title: Fami通.com 2019：宝可梦大师制作人佐佐木悠谈世界观与拍档组合
   score: 5
-  why: 明确本作不能像招式学习器那样定制招式，定制空间转移到拍档组合上，是理解本作对战设计的关键决定。
-  more: 同一访谈第34句提到发售时65组拍档，组合数即战略数。
+  why: 明确本作不能像招式学习器那样自定义招式，构筑空间转移到拍组搭配上，是理解本作对战设计的关键决定。
+  more: 同一访谈第34句提到上线时有65对拍组，组合数即战略数。
   people:
   - 佐々木悠
+  - 杉森建
   works:
   - 宝可梦大师
   links: []
@@ -22160,8 +22156,8 @@ quotes:
   speaker: 佐々木悠
   reported: false
   kind: quote
-  hook: 佐佐木悠：小刚魔法装选班基拉斯因其强力
-  zh: 关于身穿魔法装的拍档，大前提也是设定为带着在《宝可梦》系列中曾经收入队伍里的宝可梦。小刚的魔法装版本，则是从它的队伍中选了在《宝可梦 黑2·白2》中登场的班基拉斯，因为给人留下特别强力的宝可梦的印象，所以让它做了搭档。
+  hook: 佐佐木悠：美极套装小刚选班基拉斯因其强悍
+  zh: 美极套装拍组同样以一个大前提为准则：搭档必须是该训练家在《宝可梦》系列中曾经同行携带过的宝可梦。至于美极套装小刚，在他用过的队伍里，《宝可梦 黑2·白2》中登场的班基拉斯给人以格外强悍的印象，因此选定它作为搭档。
   ja: マジコスバージョンのバディーズについても、大前提として『ポケットモンスター』シリーズで、手持ちに入れていたことのあるポケモンを連れている、という設定です。タケシのマジコスの場合は、手持ちの中でも、『ポケットモンスターブラック2・ホワイト2』で登場したバンギラスが、とくに強力なポケモンというイメージがあるので相棒としました。
   lang: ja
   year: 2019
@@ -22169,10 +22165,11 @@ quotes:
   publication: Fami通.com
   title: Fami通.com 2019：宝可梦大师制作人佐佐木悠谈世界观与拍档组合
   score: 4
-  why: 说明魔法装拍档的选角逻辑：从该训练家在系列中曾收入队伍的宝可梦裡挑，并给出小刚与班基拉斯的具体例子。
-  more: 第43句提到魔法装训练家会带与平常不同的宝可梦，且不止小刚一组。
+  why: 说明美极套装拍组的选角逻辑：从该训练家在系列中曾经同行携带过的宝可梦里挑选，并给出小刚与班基拉斯的具体例子。
+  more: 第43句提到美极套装训练家会带与平常不同的宝可梦，且不止小刚一组。
   people:
   - 佐々木悠
+  - 杉森建
   works:
   - 宝可梦大师
   links:
@@ -22184,8 +22181,8 @@ quotes:
   speaker: 佐々木悠
   reported: false
   kind: quote
-  hook: 佐佐木悠：所有拍档星级都能升到★5
-  zh: 我们正是这样用心设计的。如前所述，通过推进故事，会有很多拍档组合成为伙伴；本作中星级最高到★5（发布时点），而且所有拍档组合的星级也都能提升到★5，所以成为伙伴的拍档组合可以一直用下去。《宝可梦》系列是全世界广泛年龄层喜爱的作品。为了让无论哪个世代的人、所有宝可梦粉丝都能安心地长期享受，我们在开发时进行了充分考虑，力求做到这样的设计。
+  hook: 佐佐木悠：所有拍组星级都能升到★5
+  zh: 我们正是朝这个方向设计的。如前所述，推进主线就能结识大量拍组；本作星级上限为 ★5（上线时），且所有拍组都可以培育升至 ★5，因此一旦成为伙伴，便能一直并肩作战。《宝可梦》系列深受全球各年龄层喜爱，我们在开发中充分考量，力求让不同世代的所有宝可梦粉丝都能安心、长久地享受其中。
   ja: そのように心掛けています。先述のように、ストーリーを進めることにより、仲間になるバディーズもたくさんいますし、本作では星の数が★5まであるのですが（リリース時点）、すべてのバディーズの星の数を★5にすることもできますので、仲間になったバディーズを、ずっと使い続けることも可能です。『ポケットモンスター』シリーズは、世界中で幅広い年代に愛されている作品です。どのような世代の方でも、すべてのポケモンファンが安心して長いあいだ楽しんでいただける設計になるよう、十分考慮して開発を行っています。
   lang: ja
   year: 2019
@@ -22193,10 +22190,11 @@ quotes:
   publication: Fami通.com
   title: Fami通.com 2019：宝可梦大师制作人佐佐木悠谈世界观与拍档组合
   score: 4
-  why: 给出付费抽卡与游戏平衡的具体设计：推进故事可获得大量拍档，且低星拍档也能培养到最高星级长期使用。
-  more: 第50句说明拍档组合搜寻消耗钻石，钻石可付费购买也可游玩获得。
+  why: 给出付费抽卡与游戏平衡的具体设计：推进主线可结识大量拍组，且低星拍组也能培育到最高星级长期使用。
+  more: 第50句说明拍组搜寻消耗钻石，钻石可付费购买也可游玩获得。
   people:
   - 佐々木悠
+  - 杉森建
   works:
   - 宝可梦大师
   links: []
@@ -22207,7 +22205,7 @@ quotes:
   reported: true
   kind: quote
   hook: 小刚的细眼靠粗硬睫毛在3D中表现
-  zh: 于是最终找到的方法，就是使用“睫毛”来表现。通过生长大量粗硬的睫毛，从远处看眼睛就像一条细线，即使拉近特写也不会显得不自然。
+  zh: 最终找到的解法是借助“睫毛”来表现：密植大量粗硬的睫毛，远看便如一条细长眼线，即便拉近特写也毫不违和。
   ja: そうして辿り着いたのが"まつ毛"を使った表現です。剛毛のまつ毛をたくさん生やすことで、遠くからみれば一本線の細い目に見え、アップにしても違和感のない表現を生み出すことができました。
   lang: ja
   year: 2019
@@ -22216,7 +22214,7 @@ quotes:
   title: CGWORLD.jp 2019：OLM Digital谈《超梦的逆袭 EVOLUTION》3DCG制作
   score: 4
   why: 说明2D作画中仅靠线条表现的眼睛，在3DCG立体化时如何用睫毛解决违和感。
-  more: 同篇第22、23句提到“2D的谎言”与多次试错。
+  more: 同篇第22、23句提到“2D 视觉骗术”与多次试错。
   people:
   - 那须基仁
   - 须藤秀希
@@ -22230,7 +22228,7 @@ quotes:
   reported: true
   kind: quote
   hook: 宝可梦骨骼绑定参考现实生物骨骼
-  zh: 宝可梦的骨骼绑定参考了现实中生物的骨骼。在动画中也融入现实生物的元素，同时再现每只宝可梦独特的动作。为了追求符合宝可梦的动作，我们还制作了汇总各自特征的表格。此外，本作还使用了通过计算机运算来赋予动作的模拟技术，来表现头发、衣服、肌肉等的动态。
+  zh: 宝可梦的骨骼绑定参考了现实生物的骨骼结构，动画制作也融入现实生物的运动规律，再现每只宝可梦独特的动作。为了追求贴合每只宝可梦特质的动态，我们还制作了汇总各自特征的设定表。此外，本作还运用计算机物理模拟解算，表现头发、衣物与肌肉的动态。
   ja: ポケモンたちのリグは現実の生き物の骨格を参考にしています。アニメーションにも現実の生き物の要素を取り入れながら、ポケモンごとの独特な動きを再現していきます。ポケモンらしい動きを追求するため、それぞれの特徴をまとめた表も作成しました。また今作では、コンピュータ演算で動きをつけていくシミュレーションを用いて、髪の毛や服、筋肉の動きなどを表現しています。
   lang: ja
   year: 2019
@@ -22252,8 +22250,8 @@ quotes:
   speaker: null
   reported: true
   kind: quote
-  hook: 皮卡丘用类似女演员光的光线消除皱纹
-  zh: 无论制作出多么漂亮的模型，根据表情等有时还是会产生皱纹等。如果产生皱纹或凹凸，作为皮卡丘就不可爱了，所以用类似女演员光的光线来消除。
+  hook: 皮卡丘用类似演员柔光灯的光线柔化褶皱
+  zh: 无论模型做得多么精细，随表情变化仍难免出现褶皱。一旦出现褶皱或凹凸，皮卡丘就会显得不可爱，因此我们像影视拍摄中的演员柔光灯那样，用光线将其柔化抚平。
   ja: どんなにきれいなモデルを作成しても、表情などによってはどうしてもシワ等ができてしまうことがあります。シワや凹凸ができてしまうとピカチュウとしては可愛くないということで、女優ライトのように光で飛ばしています。
   lang: ja
   year: 2019
@@ -22261,8 +22259,8 @@ quotes:
   publication: CGWORLD.jp
   title: CGWORLD.jp 2019：OLM Digital谈《超梦的逆袭 EVOLUTION》3DCG制作
   score: 4
-  why: 具体说明光照如何服务于角色可爱感，避免模型表情产生皱纹凹凸。
-  more: 同篇第47句提到皮卡丘在光照上下了功夫。
+  why: 具体说明灯光如何服务于角色可爱感，避免模型随表情变化产生褶皱与凹凸。
+  more: 同篇第47句提到皮卡丘在灯光上下了功夫。
   people:
   - 那须基仁
   - 须藤秀希
@@ -22276,7 +22274,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：被削减的宝可梦绝对会在未来回归
-  zh: 当我问及未能进入《剑／盾》的宝可梦的具体情况——包括名称和总数——增田没有详细说明。然而，当我问及被削减的宝可梦是否会在未来游戏中回归时，他明确得多。他说：“绝对会。”“你可以期待在这些游戏中没有出现的宝可梦，在未来游戏的不同地区中出现。我认为对许多玩家来说，宝可梦Home将作为一个发射台，把所有宝可梦聚集在那里，然后踏上未来的冒险。”
+  zh: 当我追问未能入选《剑·盾》的宝可梦具体有哪些——包括名单与总数——增田并未详述。不过，当我问及这些宝可梦今后是否会在未来作品中回归时，他的表态则明确得多。“绝对会，”他说，“大家可以期待，本作中未登场的宝可梦将在未来游戏的不同地区再次亮相。我认为对许多玩家而言，《Pokémon HOME》将成为把所有宝可梦汇集于此、再奔赴下一段冒险的起点。”
   ja: When I ask for specifics about the Pokémon that didn't make the cut for Sword and Shield – including names and total number of creatures – Masuda did not elaborate. However, he was much more explicit when I asked if cut Pokémon will return in future games. "Definitely," he says. "You can look forward to seeing Pokémon that don’t appear in these games appearing in different regions in future games.
   lang: en
   year: 2019
@@ -22285,7 +22283,7 @@ quotes:
   title: Game Informer 2019：增田顺一谈《宝可梦 剑·盾》图鉴削减与未来回归
   score: 5
   why: 这是增田对图鉴削减后宝可梦去向最明确的表态，直接回应玩家最关心的问题。
-  more: 同段提到宝可梦Home将作为聚集所有宝可梦的发射台，第8句进一步说明它不只是宝可梦银行。
+  more: 同段提到《Pokémon HOME》将成为汇集所有宝可梦的起点，第8句进一步说明它不只是《宝可梦虚拟银行》。
   people:
   - 增田顺一
   works:
@@ -22298,15 +22296,15 @@ quotes:
   reported: false
   kind: question
   hook: 葱游兵是否基于被取消的大葱鸭旧进化？
-  zh: "[笑] 这是一个全新的设计。我们以英国作为地区来考虑时，觉得这样的进化——像拿剑一样拿着大葱、带着某种盾牌式的设计——和我们正在设计的这个新地区非常契合。所以，是的，这是个新设计。"
+  zh: （笑）这是个彻头彻尾的全新设计。我们在以英国为蓝本构想这个地区时，觉得这种把大葱当长剑挥舞、又配有盾牌造型的进化形态，与我们正在设计的新地区格外契合。所以没错，它确实是全新设计的。
   ja: "[Laughs] It's a completely new design. Really when we're looking at the UK as a region, we thought this kind of evolution, with it holding its leek like a sword and having a kind of shield design, really fit with this new region we were designing. So yeah, it's a new design."
-  lang: ja
+  lang: en
   year: 2019
   date: '2019-10-24'
   publication: Eurogamer
   title: '[访谈翻译] Eurogamer 独家专访：增田顺一与大森滋谈灵感来源、葱游兵与全国图鉴风波下的创作者压力'
   score: 5
-  why: 大森滋明确否认葱游兵与《金／银》试玩版中发现的旧进化形态有关，称其是全新设计，创意来自英国骑士概念。
+  why: 大森滋明确否认葱游兵与《宝可梦 金·银》试玩版中发现的旧进化形态有关，称其是全新设计，创意来自英国骑士概念。
   more: 可结合 i=13 看大森滋补充的英国大葱粗壮、可当长枪的灵感来源。
   people:
   - 增田顺一
@@ -22327,15 +22325,15 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：没有与《Pokémon GO》的直接联动
-  zh: "《宝可梦 剑／盾》与《Pokémon GO》之间没有直接的通信，但你也看到了《Pokémon HOME》的发布消息，计划可以把《Pokémon GO》里的宝可梦送过去，带着它们到处走，这一点我们是有的。"
+  zh: 《宝可梦 剑·盾》本身与《Pokémon GO》之间没有直接通信功能，但你应该也看到《Pokémon HOME》的公布消息了——我们计划支持将《Pokémon GO》中的宝可梦传送到那里，方便大家随身带着它们，这方面是有安排的。
   ja: "In Pokémon Sword and Shield there's no direct communication with Pokémon Go , but you'll have seen the announcement for Pokémon Home, where there are plans to be able to send Pokémon from Pokémon Go, and take them around with you, so that's something we do have."
-  lang: ja
+  lang: en
   year: 2019
   date: '2019-10-24'
   publication: Eurogamer
   title: '[访谈翻译] Eurogamer 独家专访：增田顺一与大森滋谈灵感来源、葱游兵与全国图鉴风波下的创作者压力'
   score: 5
-  why: 明确说明《宝可梦 剑／盾》没有《Pokémon GO》直接联动，但可通过2020年初推出的《Pokémon HOME》带入伽勒尔图鉴中的宝可梦。
+  why: 明确说明《宝可梦 剑·盾》没有《Pokémon GO》直接联动，但可通过2020年初推出的《Pokémon HOME》带入伽勒尔图鉴中的宝可梦。
   more: 可对照 i=24、i=26 看增田顺一与大森滋如何谈《Pokémon GO》玩家进入核心RPG的入口。
   people:
   - 增田顺一
@@ -22362,9 +22360,9 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：看到负面评论作为创作者会沮丧
-  zh: "当然，你知道，看到这类负面评论，作为开发者确实会对某些事情感到有点沮丧。但同时，你必须接受批评。比如《宝可梦 Let's Go》，早期有很多评论说它太简单了，或者有点太“面向儿童”之类的。这样的评论我们会看到，会放在心上，并真正努力根据上一作收到的反馈来改进下一作。"
+  zh: 作为开发者，看到这类负面评论，心里自然会对某些事情感到有些低落。但与此同时，你也必须虚心接受批评。比如《宝可梦 Let's Go!》刚推出时，就有很多意见说它太简单、或者显得有点过于“面向儿童”之类的。这类反馈我们都会看在眼里、记在心上，并努力根据上一作收到的意见去改进下一部作品。
   ja: "Of course, you know, you see these sort of negative comments and it does, as a developer, make you feel a bit down about certain things. But at the same time, you have to take criticism. For example with Pokémon Let's Go, early on there were a lot of comments that it was too easy, or it was kind of a bit too \"kid-focused\" and that sort of thing. That sort of comment is something you see, and you take on board, and really try and base improvements in the next game on the feedback you received from the last one."
-  lang: ja
+  lang: en
   year: 2019
   date: '2019-10-24'
   publication: Eurogamer
@@ -22391,7 +22389,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：卡比兽的日文名来自绰号卡比的西野
-  zh: 不是宝可梦，但卡比和宝可梦之间有一段你可能想不到的渊源。GAME FREAK的西野先生，就是卡比兽的灵感来源……卡比兽的日文名叫卡比兽（Kabigon）……总之，西野这个人总是吃很多、然后就去睡觉，长得也有点像卡比兽，但在开发时我们一直管他叫卡比（Kirby）。所以我们给他起了个绰号叫卡比，后来给卡比兽起名时，日文名就是Kabigon——卡比或者“cubby”……
+  zh: 也不是宝可梦，但卡比和宝可梦之间有一段你可能意想不到的渊源。GAME FREAK 的西野［弘二］先生正是卡比兽的原型……卡比兽的日文名叫 Kabigon……总之，西野这个人一向吃很多、吃完就睡，样子也有点像卡比兽，而开发期间我们一直管他叫“卡比（Kirby）”。我们就这样给他起了个绰号叫卡比，后来给卡比兽命名时，日文名也就成了 Kabigon——来自 Kirby 或“cubby”……
   ja: Not a Pokémon, but there is a connection with Kirby you might not expect. The guy at Game Freak, Mr. [Kōji] Nishino, who was the inspiration for Snorlax… Snorlax’s Japanese name is Kabigon… anyway, Nishino was always someone who ate a lot and would go to sleep, and he kind of resembles Snorlax, but in development we would always call him Kirby. So we nicknamed him Kirby, then when we were naming S
   lang: en
   year: 2019
@@ -22404,9 +22402,10 @@ quotes:
   people:
   - 增田顺一
   - 大森滋
+  - 西野弘二
   works:
   - 宝可梦 剑·盾
-  note: 西野弘一是Game Freak的程序员，卡比兽的日文名Kabigon据称源自他的绰号。
+  note: 西野弘二是 GAME FREAK 的策划与开发者，卡比兽的日文名 Kabigon 源自他的绰号。
   links: []
 - id: 2019-10-24-interview-gi-2019-burning#11
   post: 2019-10-24-interview-gi-2019-burning
@@ -22428,6 +22427,7 @@ quotes:
   people:
   - 增田顺一
   - 大森滋
+  - 西野弘二
   works:
   - 宝可梦 剑·盾
   note: 约翰·卡比是任天堂美国当年的律师，曾帮任天堂打赢环球影业关于大金刚的官司，卡比一角即以他命名。
@@ -22439,7 +22439,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：宝可梦中心的恢复音效是世界内玩家能听到的
-  zh: 我觉得在宝可梦中心算是例外。我认为那里确实在播放。而且比如恢复音效，就是那段小旋律，那绝对是世界里玩家们能听到的东西。
+  zh: 我觉得宝可梦中心是个例外，那里确实在播放背景音乐。比如宝可梦恢复体力时的那段短旋律，就绝对是身处那个世界里的玩家真切听到的声音。
   ja: I think in the Pokémon Center that’s the exception. I think it is playing in there. And for example, the recovery sound, like that little jingle, it’s definitely something that players in the world are hearing.
   lang: en
   year: 2019
@@ -22452,6 +22452,7 @@ quotes:
   people:
   - 增田顺一
   - 大森滋
+  - 西野弘二
   works:
   - 宝可梦 剑·盾
   links: []
@@ -22462,7 +22463,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：宝可梦时间线不严格，大木博士是线索
-  zh: 如果太在意时间线，事情就会变得有点复杂。比如，可能会出现某位博士，要是套用那种时间线逻辑，就完全说不通了。所以我们尽量不把它套得太严格。也许有一个线索是，如果某个角色和大木博士一起出现，那他们就生活在同一个时代。不像某些系列，时间线随作品推进、故事随之演变才说得通，宝可梦采取的做法是扩展世界，比如各个地区是什么样，并随着作品不断让它更丰富。与其说是时间线，不如说是物理空间上的东西。
+  zh: 如果过于较真时间线，事情就会变得有点复杂。比如某位博士出场时，要是硬套严格的时间线逻辑，就完全说不通了。所以我们尽量不把它卡得太死。或许能给的一个提示是：如果某个角色和大木博士同台出现，那他们就生活在同一个时代。与其他那些顺着时间轴推进、让故事不断延续的系列不同，《宝可梦》采取的思路是不断拓展世界版图——描绘各个地区是什么模样，并随着新作让这个世界越来越丰富。与其说是一条时间线，倒不如说更偏向物理空间上的延展。
   ja: It starts to get a little complicated if you pay too much attention to timelines. Like, there might be a professor that appears and it wouldn’t make sense at all if we applied that kind of timeline logic. So we try not to apply it too rigorously. Maybe one hint is that if a character is appearing with Professor Oak, they’re living in the same era. Rather than some series where it makes sense to ha
   lang: en
   year: 2019
@@ -22471,10 +22472,11 @@ quotes:
   title: Game Informer 2019：大森滋与增田顺一谈《宝可梦 剑·盾》
   score: 4
   why: 解释宝可梦系列不套用严格时间线，而是扩展物理空间，角色同现可判断时代。
-  more: 同篇大森滋提到《剑／盾》是《X／Y》《太阳／月亮》传统 RPG 的延续。
+  more: 同篇大森滋提到《宝可梦 剑·盾》是《宝可梦 X·Y》《宝可梦 太阳·月亮》传统 RPG 的延续。
   people:
   - 增田顺一
   - 大森滋
+  - 岩尾和昌
   works:
   - 宝可梦 剑·盾
   links:
@@ -22488,7 +22490,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：团队偏爱伊布，皮卡丘版进度落后
-  zh: 当然，这有时其实会带来问题，因为在正式进入调试流程之前、团队内部试玩的时候，大家会偏爱某个版本。比如《Let's Go，皮卡丘》和《Let's Go，伊布》，团队里很多人更喜欢伊布，总是玩那个版本，那个版本也就打磨得更好、状态更佳。至于皮卡丘版本，我们后来就得把落下的进度补回来。那《剑／盾》呢？大概玩《剑》的人更多吧？是不是《盾》里的bug更多？[笑]
+  zh: 当然，这有时确实会带来点麻烦——在正式进入除错调试流程前，团队内部试玩的时候，大家各自都会偏爱某个版本。比如做《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》时，团队里很多人都更喜欢伊布，老是去玩《伊布》版，结果那个版本就打磨得更完善、状态更好；至于《皮卡丘》版，后来就得赶紧把落下的进度补回来。那《宝可梦 剑·盾》呢？估计玩《剑》的人更多吧？是不是《盾》里的 Bug 比较多？（笑）
   ja: Of course, it can actually be problematic sometimes because the team, when we’re test-playing the games internally before we actually go into the formal debug process, people have their favorites for which version. For example, for Let’s Go, Pikachu and Eevee, a lot of the team preferred Eevee, and they’d always be playing that, and that would be more polished and in a better state. For the Pikach
   lang: en
   year: 2019
@@ -22497,10 +22499,11 @@ quotes:
   title: Game Informer 2019：大森滋与增田顺一谈《宝可梦 剑·盾》
   score: 4
   why: 揭示双版本开发中团队内部偏好导致版本打磨不均衡，皮卡丘版需补进度。
-  more: 同篇增田提到《Let's Go，皮卡丘／伊布》拆分比《剑／盾》更早。
+  more: 同篇增田提到《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》拆分比《宝可梦 剑·盾》更早。
   people:
   - 增田顺一
   - 大森滋
+  - 岩尾和昌
   works:
   - 宝可梦 剑·盾
   links: []
@@ -22511,7 +22514,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田顺一：我们决定取消全国图鉴
-  zh: 因此，作为其中的一部分，我们决定取消全国图鉴，并保持已公布的那些宝可梦。我们面临许多挑战——我们想要实现不同风格的游戏玩法，我们也在开发许多通信功能——当然，我们始终考虑的一件真正重要的事，就是如何努力让游戏对粉丝来说真正有趣。
+  zh: 正是在这样的考量下，我们做出了取消全国图鉴、维持目前所公布宝可梦阵容的决定。开发过程中我们面临着许多挑战——包括想实现不同风格的新玩法，以及正在打磨的大量通信功能——当然，我们始终放在心头最重要的一件事，就是如何努力做出让粉丝真正乐在其中的游戏。
   ja: So as part of that we reached the decision to take out the national pokédex and keep the pokémon the way it’s been announced. There are many challenges we face as we go – different styles of gameplay we want to implement and we’ve got a lot of communications features that we are working on – and of course the one really big thing we always think about is how we can work to make the game really fun
   lang: en
   year: 2019
@@ -22534,7 +22537,7 @@ quotes:
   reported: false
   kind: question
   hook: 限制图鉴是因为宝可梦数量到900只了吗？
-  zh: 并没有一个明确的截止标准，不是说到了900只之类的就停。实际上，这是项目规划阶段决定的，而项目规划显然在游戏发售很久之前就开始了。在进入项目规划时，我们会考虑想要创造什么，以及如何为粉丝打造最好的游戏。
+  zh: 并没有定过什么具体的截止线，不是说满 900 只就一刀切。实际上，这源于早早在游戏发售很久之前就启动的项目企划阶段。在制定企划时，我们会认真思考究竟想创造怎样的作品，以及怎样才能为粉丝打造出最出色的游戏。
   ja: There was no real set decision of where to cut things off, nothing like once we hit 900 or anything like that. Really, it was the project planning, which obviously starts way before the start of the game release. And really, when we go into that project planning we think about what we want to create and how we can create the very best game for the fans.
   lang: en
   year: 2019
@@ -22556,8 +22559,8 @@ quotes:
   speaker: 大森滋
   reported: false
   kind: question
-  hook: 《剑／盾》为什么没有配音？
-  zh: 大致有两个主要原因。首先，这是一款RPG，文本量很大，我们还要进行本地化，并用九种不同的语言同时发售。所以从纯粹实际的角度来看，要组织好这些工作，并在九种语言中完成所有配音录制、修正等等，还要在同一天发售，会极其困难。这就是这次我们没有选择这么做的原因之一。
+  hook: 《宝可梦 剑·盾》为什么没有配音？
+  zh: 这大致出于两方面主要原因。首先，本作是一款文本量极其庞大的 RPG，需要同步完成本地化并以九种语言全球同日发售。单从实际制作层面来说，要统筹安排好九种语言的全部配音录制、校对返修等流程，还要确保同一天准时上市，难度会非常高。这是我们这次选择不加配音的原因之一。
   ja: 'There’s sort of two main reasons, so firstly this is a RPG with a whole lot of text that we’re then localising and releasing in nine different languages at the same time. So from a purely practical point of view actually getting that organised and carrying out all the voice recording, the corrections and so on in nine different languages for release on exactly the same day is something that would '
   lang: en
   year: 2019
@@ -22580,7 +22583,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：人数可能是之前的1.5倍
-  zh: 很难给出一个非常明确的答案，但大致估计的话，人数可能是之前的1.5倍。
+  zh: 很难给出非常精确的数字，但粗略估算的话，参与人数大概是之前的1.5倍。
   ja: It’s hard to give a really clear answer but I’d say maybe 1.5 times the number of people as a general estimate.
   lang: en
   year: 2019
@@ -22608,7 +22611,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：最快也要每个角色至少三个月
-  zh: 这肯定需要相当长的时间。我想说，从想出一个点子到真正在游戏里完全实现，最快也要每个角色至少三个月。你知道，让它们全部并行推进。这不仅仅是创造出宝可梦的外在样子。你还得确保接着建立模型，确保它在多边形数量限制之内，给它绑定骨骼等等，贴图并让它看起来符合我们的设定，然后交给动画师，让他们制作各种不同的动画，审核这些动画以确保它们仍然符合最初的想法，最后把它放进游戏里并确保一切都能正常运作。所以这绝对是一个相当复杂的过程。
+  zh: 这确实需要相当长的时间。如果要从构思点子到完整实装进游戏，即便各项工序并行推进，每只角色最快也至少需要三个月。这不仅仅是设计出宝可梦的外在形象——你还要建立模型并确保控制在多边形数量上限之内，给它绑定骨骼，制作贴图使其符合设定效果，再交给动画师制作各类动作，审核动画以确保依然贴合最初构想，最后实装进游戏并验证一切运行正常。所以这绝对是一个相当繁复的流程。
   ja: It definitely takes a decent amount of time. I’d say the fastest for coming up with an idea and actually implementing it completely in the game would be at least three months per character. You know, having them all move in parallel. It’s not just creating that outward appearance of the Pokémon. You’ve got to make sure that then you build the model and make sure it’s within the limits for the poly
   lang: en
   year: 2019
@@ -22617,7 +22620,7 @@ quotes:
   title: Polygon 2019：增田顺一与大森滋谈《宝可梦 剑·盾》
   score: 5
   why: 给出宝可梦从点子到实装的最短周期，并列出建模、绑定、贴图、动画、审核等环节，是少见的开发流程量化说明。
-  more: 同一访谈中增田顺一提到推特上的「五分钟做一个宝可梦」挑战，可对照阅读。
+  more: 同一访谈中增田顺一提到推特上的“五分钟做一个宝可梦”挑战，可对照阅读。
   people:
   - 增田顺一
   - 大森滋
@@ -22634,7 +22637,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森：英国的大葱比日本大得多、粗得多
-  zh: 伽勒尔地区的灵感实际上来自英国。我们花了大量时间研究和参考英国的各种事物，我也在那里待过。我记得我注意到的一件事是，英国卖的大葱比我在日本看到的要大得多、粗得多。所以看到这个，我有了一个想法：生活在伽勒尔地区的大葱鸭也许会以不同于其他地方所见的方式进化。
+  zh: 伽勒尔地区的灵感原型其实是英国。我们花了很多时间调研并参考英国的各类风物，我自己也在当地待过。我记得当时留意到一件事：英国卖的大葱比我在日本看到的要大得多、粗得多。看到这个之后，我便萌生了一个念头——生活在伽勒尔地区的大葱鸭，或许会以不同于其他地区的方式迎来进化。
   ja: So the Galar region, the inspiration for it is actually the UK. We spent a lot of time researching and kind of referring to different things in the UK and I spent time there. One of the things I remember noticing was that the leeks that they sell in the UK are much bigger and thicker than the ones I see in Japan. So seeing that, I got the idea that the Farfetch’d that lives in the Galar region wou
   lang: en
   year: 2019
@@ -22658,8 +22661,8 @@ quotes:
   speaker: 大森滋
   reported: false
   kind: quote
-  hook: 大森滋：《Let's Go》帮我们摸清Switch能放多少野生宝可梦
-  zh: 首先，制作《Let's Go 皮卡丘／伊布》在首次为Switch开发游戏方面是一次非常好的学习经历，帮助我们走上了开发本作的道路。所以从非常实际的层面来说，一个困难之处是我们不确定在不引发问题的情况下，同时能在场景中让多少只野生宝可梦实际出现。制作《Let's Go》就是发现这一点的方式。
+  hook: 大森滋：《Let's Go!》帮我们摸清Switch能放多少野生宝可梦
+  zh: 首先，制作《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》是我们首次为Switch开发游戏的宝贵学习经历，为本作的开发铺平了道路。从非常实际的层面来说，当时的一大难题是不确定在不引发性能问题的前提下，地图上究竟能同时显示多少只野生宝可梦。制作《Let's Go!》正好让我们摸清了这一点。
   ja: To start with, producing Let's Go Pikachu & Eevee was a really good learning experience in terms of developing for the Switch for the first time, helping us on the way to developing this game. So on a very practical level, one thing that was difficult was we weren't sure how many wild Pokemon you could physically make appear on the overworld at the same time without causing trouble. Producing Let'
   lang: en
   year: 2019
@@ -22667,7 +22670,7 @@ quotes:
   publication: VG247
   title: VG247 2019：增田顺一与大森滋谈《宝可梦 剑·盾》全国图鉴争议
   score: 4
-  why: 说明《Let's Go》作为Switch首次开发经验，直接影响了《剑·盾》可见遭遇的设计。
+  why: 说明《Let's Go!》作为Switch首次开发经验，直接影响了《宝可梦 剑·盾》可见遭遇的设计。
   more: i26大森滋提到粉丝欢迎地图可见遭遇，因此《剑·盾》增加了可见遭遇数量。
   people:
   - 增田顺一
@@ -22686,7 +22689,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：九种语言同步发售，语音不现实
-  zh: 我们能够以远超以往的方式展示细节丰富的场景，甚至包括以前不会动的身体部位——比如你提到的嘴唇。我们确实认为需要不断适应所使用的技术，据此决定加入什么、不加入什么。从实际层面来说，我们正在开发一款规模很大的RPG，文本量巨大，并且同时以九种语言进行开发。所以在这种规模的作品上实现语音，我们必须认真决定这是否是我们想做的事，甚至是否现实。九种语言同步发售是我们非常重视的一点。平衡这类事情对我们来说相当重要。
+  zh: 如今我们能够以远超以往的精细度来呈现画面，甚至细致到过去不会活动的身体部位——比如你提到的嘴唇。我们确实认为需要不断顺应所使用的技术，并据此权衡应当加入什么、舍弃什么。从现实层面来看，这是一款文本量极其庞大的RPG，而且需要九种语言同步开发。在如此规模的作品中实装全程语音，我们必须审慎权衡这是否符合我们的意愿、在操作上是否可行。九种语言全球同步发售是我们高度优先的目标，做好这方面的平衡对我们来说相当重要。
   ja: 'We can display scenes in much more detail than we''ve ever been able to, down to parts of the body moving that wouldn''t before - like the lips, like you mentioned. We do think that we need to continue to adapt to the technology that we''re using, figuring out what to put in and not to put in accordingly. On a practical level, we have a really big RPG with a lot of text that we''re also developing in '
   lang: en
   year: 2019
@@ -22713,7 +22716,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：葱游兵的大葱，参考了英国大葱更粗
-  zh: 另一个想法是，你知道，有葱游兵，它的大葱比原版大葱鸭携带的葱要粗得多……这是受到这里的大葱确实粗很多的启发。所以既要符合地区特色，也要考虑地区形态进化后会怎样，这是我们一直在思考的问题。
+  zh: 另一个思路就是葱游兵——与原本大葱鸭手持的大葱相比，它拿的大葱要粗壮得多……这正是受英国当地大葱粗大不少的启发。因此，既要契合当地风土，又要思考地区形态进化后会变成什么样，这就是我们一直在探索的方向。
   ja: Another idea is, you know, you've got Sirfetch'd, who has a very thick leek compared to the original leek that Farfetch'd carries... and that's inspired by the fact that leeks here are quite a lot thicker. So it's what fits with the region, but also what if a regional form evolved is a question we've been thinking about.
   lang: en
   year: 2019
@@ -22740,7 +22743,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森：光是草丛就反复讨论了半年
-  zh: 比如，光是“草丛”一处，我们就反复讨论了半年左右，直到呈现方式确定下来。
+  zh: 比如，单就“草丛”这一处，我们为了敲定它的呈现方式，就反复讨论了大约半年。
   ja: たとえば、“草むら”ひとつ取ってみても、見せかたが固まるまで半年くらい議論を重ねています。
   lang: ja
   year: 2019
@@ -22763,7 +22766,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森：Switch存档快，所以敢加自动存档
-  zh: 另一个理由是，Nintendo Switch 的存档速度很快。《宝可梦》系列里还有盒子中宝可梦的数据等等，实际上存档容量非常大。不过如果是 Nintendo Switch，就能快速存档，因此我们判断，即使加入自动存档也不会影响游戏体验。
+  zh: 另一个原因是Nintendo Switch的存档速度很快。《宝可梦》系列因为包含宝可梦盒中大量宝可梦的数据，其实存档容量非常大。不过在Nintendo Switch上能够快速完成写入，所以我们判断即便加入自动存档也不会妨碍游戏体验。
   ja: もうひとつの理由は、ニンテンドースイッチのセーブ速度が速いということです。『ポケットモンスター』シリーズは、ボックスにいるポケモンのデータなども多くあるので、じつはセーブ容量がすごく大きいんですね。でも、ニンテンドースイッチであれば、素早くセーブができるため、ゲームプレイに支障をきたすこともなくオートセーブの実装も可能だと判断しました。
   lang: ja
   year: 2019
@@ -22786,7 +22789,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森：本作起招式学习不再需要心之鳞片
-  zh: 《宝可梦 太阳·月亮》中也有过的“金色王冠”、“银色王冠”也依然存在，而关于招式，本作的一大变化是，从游戏前期起，宝可梦中心就会出现能让宝可梦“学会招式”、“忘记招式”的大叔。以往需要用“心之鳞片”交换才能让宝可梦学会招式，但从本作起不再需要这类道具，一旦学会的招式，都可以自由地忘记或回忆起来。
+  zh: 《宝可梦 太阳·月亮》中出现过的“金色王冠”和“银色王冠”依然保留；而在招式方面的一大改动是，本作从游戏前期起，宝可梦中心就会有一位能帮宝可梦“学习招式”和“忘记招式”的大叔。过去需要用“心之鳞片”交换才能回忆招式，从本作起不再需要这类道具，只要曾学会过的招式，都可以自由遗忘或重新回忆。
   ja: 『ポケットモンスター サン・ムーン』でもあった“きんのおうかん”、“ぎんのおうかん”もありますし、わざに関して大きな変更点としては、本作ではポケモンセンターに“わざを覚えさせられる”、“わざを忘れさせられる”おじさんが序盤から登場します。いままでは“ハートのウロコ”と引き換えでわざを覚えさせられましたが、本作からはそうしたどうぐは必要なく、１度覚えたわざは、自由に忘れさせたり、思い出させたりできます。
   lang: ja
   year: 2019
@@ -22809,7 +22812,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：光是草丛就讨论了半年
-  zh: 就拿“草丛”这一个细节来说，光是确定其呈现方式，我们就反复讨论了大约半年时间。
+  zh: 比如，单就“草丛”这一处，我们为了敲定它的呈现方式，就反复讨论了大约半年。
   ja: たとえば、“草むら”ひとつ取ってみても、見せかたが固まるまで半年くらい議論を重ねています。
   lang: ja
   year: 2019
@@ -22837,7 +22840,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：加入改变性格能力倾向的机制
-  zh: 大的方面来说，我们加入了可以改变因“性格”而容易提升的能力的机制。具体细节稍后会公布，但这样一来，无论宝可梦是什么“性格”，都能更容易地培养想要提升的能力了。虽然有点难以理解，但宝可梦的“性格”本身并不会改变。
+  zh: 一大变化是加入了能够更改受“性格”影响的能力成长倾向的机制。具体细节日后会再公布，但借由这一机制，无论宝可梦是什么“性格”，都能更容易地提升想要培育的能力。说起来可能有点绕，不过宝可梦的“性格”本身并不会改变。
   ja: 大きなところでは、“せいかく”によって上がりやすい能力（編注：ポケモンはそれぞれが持つ“せいかく”によって、各種能力の上がりやすさが異なっている）を変更できる仕組みを入れ込んだことですね。詳細は追ってお伝えしますが、これによって、どんな“せいかく”のポケモンでも、育てたい能力を上げやすくなりました。ちょっとわかりにくいのですが、ポケモンの“せいかく”そのものが変わるわけではありません。
   lang: ja
   year: 2019
@@ -22865,8 +22868,8 @@ quotes:
   speaker: 大森滋
   reported: false
   kind: quote
-  hook: 大森滋：本作起回忆招式不再需要心灵鳞片
-  zh: 《宝可梦 太阳·月亮》中的“金色王冠”和“银色王冠”在本作中同样存在。关于招式方面的一大改动是，本作中宝可梦中心里有一位能帮助宝可梦“学习招式”或“忘记招式”的大叔，从游戏初期就会出现。以往需要以“心灵鳞片”为代价才能让宝可梦回忆起招式，但从本作起不再需要这类道具，一旦学会的招式，可以随时自由地忘记或重新回忆起来。
+  hook: 大森滋：本作起回忆招式不再需要心之鳞片
+  zh: 《宝可梦 太阳·月亮》中出现过的“金色王冠”和“银色王冠”依然保留；而在招式方面的一大改动是，本作从游戏前期起，宝可梦中心就会有一位能帮宝可梦“学习招式”和“忘记招式”的大叔。过去需要用“心之鳞片”交换才能回忆招式，从本作起不再需要这类道具，只要曾学会过的招式，都可以自由遗忘或重新回忆。
   ja: 『ポケットモンスター サン・ムーン』でもあった“きんのおうかん”、“ぎんのおうかん”もありますし、わざに関して大きな変更点としては、本作ではポケモンセンターに“わざを覚えさせられる”、“わざを忘れさせられる”おじさんが序盤から登場します。いままでは“ハートのウロコ”と引き換えでわざを覚えさせられましたが、本作からはそうしたどうぐは必要なく、１度覚えたわざは、自由に忘れさせたり、思い出させたりできます。
   lang: ja
   year: 2019
@@ -22874,7 +22877,7 @@ quotes:
   publication: ファミ通.com / 週刊ファミ通 2019年11月28日号
   title: 《宝可梦 剑·盾》增田顺一 × 大森滋发售前夕核心深度专访：极巨化与培育减负的变革之路
   score: 5
-  why: 宝可梦中心的大叔从游戏初期就出现，已学会的招式可随时自由忘记或回忆，不再消耗心灵鳞片这类道具。
+  why: 宝可梦中心的大叔从游戏前期就会出现，已学会的招式可随时自由遗忘或回忆，不再消耗心之鳞片这类道具。
   more: 同段还提到《宝可梦 太阳·月亮》中的金色王冠和银色王冠在本作中同样存在。
   people:
   - 增田顺一
@@ -22893,7 +22896,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森：3DS像素数不足，表现不了巨大物体
-  zh: 这是只有在对应平台变为Nintendo Switch后才得以实现的表达方式。要表现巨大的物体，就必须同时配置微小的物体。在Nintendo 3DS上，用于表现微小物体的像素数不足，画面会显得粗糙。
+  zh: 这是对应平台变为 Nintendo Switch 之后才首次得以实现的表现。要衬托出巨大的物体，就必须同时配置微小的物体。在 Nintendo 3DS 上，用于表现微小物体的像素数不够，画面会变得粗糙。
   ja: 対応機種がNintendo Switchになったことで初めて可能になった表現だったりします。巨大なものを表現するためには，同時に小さなものを配置しないといけません。ニンテンドー3DSの場合，小さなものを表現するための画素数が足りず，荒い画像になってしまうんです。
   lang: ja
   year: 2019
@@ -22902,10 +22905,11 @@ quotes:
   title: '[访谈翻译] 4Gamer《宝可梦 剑·盾》发售纪念专访：大森滋与增田顺一详解“最强”设计哲学、极巨化与伽勒尔生态'
   score: 5
   why: 首次具体解释极巨化为何只能在Switch实现：表现巨大物体需同时配置微小物体，3DS像素数不足。
-  more: 同篇大森提到极巨化源于「利用巨大化，为任何宝可梦创造活跃的舞台」，并催生极巨团体战。
+  more: 同篇大森提到极巨化源于“利用巨大化，为任何宝可梦创造活跃的舞台”，并催生极巨团体战。
   people:
   - 大森滋
   - 增田顺一
+  - James Turner
   works:
   - 宝可梦 剑·盾
   - 宝可梦 太阳·月亮
@@ -22929,10 +22933,11 @@ quotes:
   title: '[访谈翻译] 4Gamer《宝可梦 剑·盾》发售纪念专访：大森滋与增田顺一详解“最强”设计哲学、极巨化与伽勒尔生态'
   score: 5
   why: 披露系列开发方法论转折点：因外部翻译等多方参与，不先定主题就难以做出扎实作品。
-  more: 同篇增田举例《X·Y》主题「美丽」、《黑·白》主题「对立」、《钻石·珍珠》主题「究极」。
+  more: 同篇增田举例《X·Y》主题“美丽”、《黑·白》主题“对立”、《钻石·珍珠》主题“究极”。
   people:
   - 大森滋
   - 增田顺一
+  - James Turner
   works:
   - 宝可梦 剑·盾
   - 宝可梦 太阳·月亮
@@ -22949,7 +22954,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森：葱游兵诞生因英国韭葱粗壮
-  zh: 在近期的作品中，我们会深入调查原型地区的生物和植物，从中获取灵感。例如，“葱游兵”的诞生，正是因为得知英国的葱（韭葱）非常粗壮。我被那种粗壮所震撼，心想如果要以此为题，那非“大葱鸭”莫属了（笑）。
+  zh: 在近期的作品中，我们会彻底调查原型地区的生物与草木，从中获取灵感。例如，“葱游兵”的诞生，正是因为得知英国的葱（韭葱）非常粗壮。我被那种粗壮惊到了，心想既然以葱为题材，那非“大葱鸭”莫属吧（笑）。
   ja: 最近の作品では，モチーフとなった地域の生き物や草花について徹底的に調べ，そこからヒントをもらっていますね。例えば，「ネギガナイト」が誕生したのも，UKのネギ（リーキ）がすごく太いことを知ったのがきっかけです。その太さに驚いて，ネギを題材にするなら「カモネギ」だろうと（笑）。
   lang: ja
   year: 2019
@@ -22958,10 +22963,11 @@ quotes:
   title: '[访谈翻译] 4Gamer《宝可梦 剑·盾》发售纪念专访：大森滋与增田顺一详解“最强”设计哲学、极巨化与伽勒尔生态'
   score: 5
   why: 具体说明近期作品深入调查原型地区生物植物获取灵感，葱游兵设计源于英国韭葱的粗壮。
-  more: 同篇大森提到「双弹瓦斯（伽勒尔的样子）」源于在英国实际参观蒸汽机。
+  more: 同篇大森提到“双弹瓦斯（伽勒尔的样子）”源于在英国实际参观蒸汽机。
   people:
   - 大森滋
   - 增田顺一
+  - James Turner
   works:
   - 宝可梦 剑·盾
   - 宝可梦 太阳·月亮
@@ -22974,7 +22980,7 @@ quotes:
   reported: true
   kind: question
   hook: 《剑·盾》制作人员名单有多少个名字？
-  zh: 工作室规模扩大了，自《太阳／月亮》开发以来核心团队几乎翻倍。拥有180到200名核心成员、数百家外包和外部合作伙伴，以及一个庞大的营销部门，整个团队规模巨大。如果把游戏发售所支持的九种语言的本地化团队也算进去，大森估计《宝可梦 剑·盾》的制作人员名单中会出现大约1000个名字。
+  zh: 工作室规模随之扩大，自开发《宝可梦 太阳·月亮》以来核心团队几乎翻倍。算上 180 到 200 名核心成员、数百名外包与外部合作人员以及庞大的营销部门，整体阵容相当可观。如果再把首发 9 种语言的本地化团队计入其中，大森估计《宝可梦 剑·盾》的制作人员名单中将出现约 1000 个名字。
   ja: The studio grew in size, nearly doubling the core team since the development of Sun and Moon. With 180 to 200 core members, hundreds of outsourced and external partners, and a large marketing department, the full team is massive. When you factor in the localization teams across the nine languages the game is launching in, Ohmori estimates that around 1,000 names will appear in the credits of Pokém
   lang: en
   year: 2019
@@ -22982,8 +22988,8 @@ quotes:
   publication: Game Informer
   title: Game Informer 2019：大森滋与岩尾和昌谈《宝可梦 剑·盾》
   score: 5
-  why: 大森滋给出具体规模：核心团队180到200人，自《太阳／月亮》以来几乎翻倍，算上九种语言本地化后名单约1000个名字。
-  more: 同一段还提到数百家外包与外部合作伙伴，以及庞大的营销部门。
+  why: 大森滋给出具体规模：核心团队180到200人，自《宝可梦 太阳·月亮》以来几乎翻倍，算上九种语言本地化后名单约1000个名字。
+  more: 同一段还提到数百名外包与外部合作人员，以及庞大的营销部门。
   people:
   - James Turner
   - 增田顺一
@@ -22999,7 +23005,7 @@ quotes:
   reported: true
   kind: quote
   hook: 岩尾和昌：四个招式是当前战斗系统的正确数字
-  zh: “如果改成五个甚至更多，那很多宝可梦就真的什么都能做了，而且因为对手可能使用的招式可能性变得更多，你就更难预读对手会做什么，”岩尾说。“我认为那会相当程度地损害游戏平衡。同时，即使减少到三个，你真的会开始看到宝可梦世界里有‘有’和‘没有’的差距。比如，这些宝可梦明显比其他的强得多。我们反复回来，发现四个是当前战斗系统的正确数字，但这是我们不断重新审视的事情。”
+  zh: “如果改成五个甚至更多，许多宝可梦就几乎无所不能，由于对手可能使出的招式变数大增，预判对手的行动也会困难得多，”岩尾说，“我认为这会大幅损害对战平衡。另一方面，哪怕只减少一个变成三个，宝可梦世界里也会立刻出现明显的两极分化——某些宝可梦会显著强于其他宝可梦。我们反复权衡后发现，四个招式仍是当前战斗系统最恰当的数字，但这确实是我们会一再审视的课题。”
   ja: “If you make it five or even more than five, that makes it so a lot of the Pokémon can really do anything, and it becomes a lot harder to read what your opponent might do because there are just that many more possibilities of moves they could use,” Iwao says. “I think that hurts the balance of the gameplay quite a bit. At the same time, even if you reduce it by one to three, you really start seein
   lang: en
   year: 2019
@@ -23023,8 +23029,8 @@ quotes:
   speaker: null
   reported: true
   kind: quote
-  hook: 大森滋：团体战概念早于《Pokémon Go》实装
-  zh: “合作对战宝可梦的最初概念——也就是团体战的想法——早在《Pokémon Go》实装团体战之前就已经存在了，但我们看到《Pokémon Go》实装了团体战功能，以及人们聚在同一个空间享受这种合作体验有多么受欢迎，”大森说。“我觉得确实有一些影响，比如在《Pokémon Go》中，你不需要是一个硬核对战玩家也能享受团体战；邀请朋友非常容易。我们也希望在《剑/盾》的团体战遭遇中加入这种元素。”
+  hook: 大森滋：团体战概念早于《Pokémon GO》实装
+  zh: “合作挑战一只宝可梦的最初概念——也就是团体战的点子——在《Pokémon GO》实装团体战之前就已存在；不过我们看到《Pokémon GO》推出团体战后，大家聚在同一空间享受合作体验有多受欢迎，”大森说，“我认为确实受到了一些影响，比如在《Pokémon GO》中，即便不是硬核对战玩家也能乐在其中，邀请朋友也十分轻松。我们也希望在《剑·盾》的团体战中融入这种体验。”
   ja: “The initial concept of having cooperative battles against a Pokémon – the raid idea – came before raids were even implemented in Pokémon Go, but we saw Pokémon Go implement this raid feature and how popular it was for people to get together in the same space and enjoy these cooperative experiences,” Ohmori says. “I think there was some influence, like how in Pokémon Go, you don’t need to be a har
   lang: en
   year: 2019
@@ -23032,8 +23038,8 @@ quotes:
   publication: Game Informer
   title: Game Informer 2019：大森滋与岩尾和昌谈《宝可梦 剑·盾》
   score: 5
-  why: 大森说合作对战宝可梦的最初概念在《Pokémon Go》实装团体战之前就已存在，同时承认《Pokémon Go》的普及带来了影响。
-  more: 后一段提到 GAME FREAK 最终借用「团体战」这个词，让功能对粉丝群体立刻可识别。
+  why: 大森说合作对战宝可梦的最初概念在《Pokémon GO》实装团体战之前就已存在，同时承认《Pokémon GO》的普及带来了影响。
+  more: 后一段提到 GAME FREAK 最终借用“团体战”这个词，让功能对粉丝群体立刻可识别。
   people:
   - James Turner
   - 增田顺一
@@ -23051,7 +23057,7 @@ quotes:
   reported: false
   kind: quote
   hook: 菜花健作：用汽车套件改出双足行走机器人
-  zh: 菜花健作：说实话细节已经有点记不清了……不过我记得当时系里发给大家的是一套用来制作搭载传感器的汽车模型的套件对吧？我当时心想：“用汽车套件按部就班地做出一辆小汽车，根本一点意思都没有嘛！”于是索性就拿它改造成了一个双足行走的机器人。我之前其实并没有亲手制作机器人的专门经验，纯粹是出于一股‘不想随大流’的叛逆钻研精神。我记得当时自己熬了个通宵，在一遍遍试错摸索中把它给硬拼了出来。这种‘绝不想做理所当然的事’的精神，最终让我在毕业时一头扎进了此前完全没有行业经验的游戏界，并且至今仍在全速奔跑。
+  zh: 说实话我不太记得了……应该是发了一套用来做带传感器小车的套件那次吧？我当时觉得拿汽车套件做汽车一点意思也没有，就做了台双足步行机器人。我原本并没有制作机器人的经验，纯粹凭着一股逆反心理，记得是通宵反复试错才做出来的。这种不愿按常理出牌的精神，让我一毕业就闯进了毫无经验的行业，至今仍在一路狂奔。
   ja: 菜花さん： 正直あまり覚えてないのですが…たしかセンサーを付けた自動車を作るようなキットを貰った時の話ですよね？自動車キットを使って自動車作っても何にも面白くないからと思って、二足歩行ロボットを作ったような気がします。もともとロボットを作った経験があったとかではないので反発精神だけで作ったのですが、徹夜で試行錯誤して作ったような記憶があります。その当たり前のことはしたくない精神は、私を卒業と同時に今まで未経験の業種に就職させてしまって暴走を続けています。
   lang: ja
   year: 2019
@@ -23071,8 +23077,8 @@ quotes:
   speaker: 菜花健作
   reported: false
   kind: quote
-  hook: 菜花健作：拿到机械大厂内定后，把作品全寄给 GAME FREAK
-  zh: 菜花健作：说实话，决定进入 GAME FREAK 是在我整个求职季的最后关头。当时我已经拿到了一家大型机械制造企业的内定录用通知。但我坐在那里陷入了沉思：机械工程设计真的是我这辈子最想燃烧激情的事业吗？我多年来出于热爱自学探索的插画与 3D 设计，难道就真的无法在商业社会立足吗？为了验证这个答案，我把从小最爱的宝可梦缔造者 GAME FREAK 当成了最后的目标，将自己过去制作的所有作品一股脑全打包寄了过去。
+  hook: 菜花健作：拿到机械类企业内定后，把作品寄给 GAME FREAK
+  zh: 说实话，决定去现在这家公司是在求职活动的最后关头。当时我已经拿到了另一家机械类企业的内定，但还是想弄清楚机械设计究竟是不是自己真正想做的事，以及一直当兴趣做的插画和设计在社会上到底行不行得通，于是便把之前创作的作品寄给了制作我从小就喜欢的游戏的 GAME FREAK。
   ja: 菜花さん： 正直、今の会社を決めたのは就職活動の最後の最後でした。別の機械系の会社に内定を頂いていたのですが、本当に機械設計が自分のやりたいことなのか、今まで趣味でやってきたイラスト、デザインは社会で通用しないのかを確かめたくなり、小さいころから好きだったゲームを作っていたゲームフリークに今まで作ったものを送りました。
   lang: ja
   year: 2019
@@ -23080,7 +23086,7 @@ quotes:
   publication: 卒業生に訊く！未来ロボティクス学科1期生 菜花健作さん
   title: 千叶工大特写专访 GAME FREAK 企划总监菜花健作：从机器人学到宝可梦战斗系统构建之道
   score: 5
-  why: 求职季最后关头，他已拿到大型机械制造企业内定，却把多年自学的插画与 3D 设计作品打包寄给 GAME FREAK，作为验证自己能否在商业社会立足的最后目标。
+  why: 求职季最后关头，他已拿到另一家机械类企业内定，却把当兴趣创作的插画与设计作品寄给 GAME FREAK，验证自己在社会上能否行得通。
   more: 他提到同届毕业生大多进入机械制造、电气工程或大型 IT 信息企业。
   people:
   - 菜花健作
@@ -23093,7 +23099,7 @@ quotes:
   reported: false
   kind: quote
   hook: 菜花健作：图形着色器底层就是矩阵运算
-  zh: 菜花健作：坦白说，学生时代我并不擅长整天对着枯燥数字的理论课。但在现代电子游戏中，为了真实呈现 3D 模型的物理质感与光影，编写图形着色器（Shader）底层的本质就是极其复杂的矩阵运算（Matrix Calculations），这恰恰是我在机器人学科所打下的扎实数学与物理基础，在今天得到了无比生动的应用。另外更重要的是，在这个学科里，聚集着大批只要你做出了前所未有的有趣东西、就会毫不吝啬给予赞赏并全力支持你的教授们。这种被鼓励去打破常规的经验，至今仍在我的职业生涯中发挥着不可磨灭的巨大力量。
+  zh: 说实话，学生时代我并不擅长整天对着数字的课，但游戏里用来表现 3D 模型质感的着色器计算属于复杂的矩阵运算，这方面如今派上了用场。另外，这个学科里有很多教授会赞赏并鼓励大家去制作有趣的东西，这段经历至今仍在深深影响着我。
   ja: 菜花さん： 正直、学生の時は数字を眺める授業が得意ではなかったのですが、ゲーム上で3Dモデルの質感を表すシェーダーの計算は複雑な行列計算なので、そこは今に生きています。あと、この学科には面白いものを作るということを褒めて後押ししてくれた教授の方々が多く、その経験はとても強く今に生きています。
   lang: ja
   year: 2019
@@ -23101,8 +23107,8 @@ quotes:
   publication: 卒業生に訊く！未来ロボティクス学科1期生 菜花健作さん
   title: 千叶工大特写专访 GAME FREAK 企划总监菜花健作：从机器人学到宝可梦战斗系统构建之道
   score: 4
-  why: 他说学生时代不擅长理论课，但机器人学科的数学与物理基础，如今用在 3D 模型物理质感与光影的着色器编写上。
-  more: 采访者提到《线性代数》与《机器人机械臂工程》中的坐标三维变换、多关节逆运动学（IK）也是 3D 图形学核心。
+  why: 他说学生时代不擅长整天对着数字的课，但游戏里表现 3D 模型质感的着色器计算属于复杂的矩阵运算，这方面如今派上了用场。
+  more: 同段提到学科里有很多教授赞赏并鼓励大家制作有趣的东西，这段经历至今仍深深影响着他。
   people:
   - 菜花健作
   works: []
@@ -23113,8 +23119,8 @@ quotes:
   speaker: Y.I.
   reported: false
   kind: quote
-  hook: Y.I.：6年沉淀后中途入社，现调任R&D
-  zh: 在历经家用机游戏开发公司与中间件研发公司长达6年的沉淀后中途入社 GAME FREAK。曾隶属于开发二部主导一线研发，现调任至研究开发部（R&D）统筹底层技术。
+  hook: Y.I.：从开发二部调任至研究开发部
+  zh: 曾任职于家用机游戏开发公司与中间件开发公司，随后中途加入 GAME FREAK。曾在开发二部任职，后调入研究开发部。
   ja: コンシューマーゲームの開発会社とミドルウェア開発会社を経て、ゲームフリークに中途入社。開発二部に在籍後、研究開発部へ。
   lang: ja
   year: 2019
@@ -23122,8 +23128,8 @@ quotes:
   publication: Game Freak 採用情報 (Wayback 历史存档)
   title: GAME FREAK 官方专访 程序员特辑：从『日月』自研碰撞引擎到 R&D 前沿技术追求（Y.I.）
   score: 4
-  why: 交代了说话人的职业路径：先在家用机开发与中间件公司待了6年，中途进入GAME FREAK，从开发二部转到研究开发部。
-  more: 访谈标题提到『日月』自研碰撞引擎，可与开发二部的一线研发经历对照看。
+  why: 交代了说话人的职业路径：曾任职于家用机游戏开发公司与中间件开发公司，随后中途加入 GAME FREAK，从开发二部调入研究开发部。
+  more: 访谈标题提到《宝可梦 太阳·月亮》自研碰撞引擎，可与开发二部的一线研发经历对照看。
   people:
   - Y.I.
   works:
@@ -23137,7 +23143,7 @@ quotes:
   reported: false
   kind: quote
   hook: M.Y.：以策划身份入社，非设计师
-  zh: 毕业于日本顶级艺术殿堂武藏野美术大学映像学科。并非以设计师、而是以游戏策划（Planner）身份入社 GAME FREAK。2018年在全社原创孵化“齿轮企划”的社长杯评选中荣获优秀奖。
+  zh: 毕业于武藏野美术大学，并非以设计师、而是以策划身份加入 GAME FREAK。2018年在 GEAR Project 社长杯中获得优秀奖。
   ja: 武蔵野美術大学卒業。デザイナーではなくプランナーとしてゲームフリークに入社。2018年、ギアプロジェクトの社長杯にて優秀賞を受賞。
   lang: ja
   year: 2019
@@ -23146,7 +23152,7 @@ quotes:
   title: GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）
   score: 4
   why: 交代了受访者入社时的岗位选择，说明其并非以美术背景进入开发一线，而是走策划路线。
-  more: 同句提到2018年“齿轮企划”社长杯评选获优秀奖，可延伸看GAME FREAK内部原创提案机制。
+  more: 同句提到2018年 GEAR Project 社长杯获优秀奖，可延伸看 GAME FREAK 内部原创提案机制。
   people:
   - M.Y.
   works:
@@ -23160,8 +23166,8 @@ quotes:
   speaker: T.T.
   reported: false
   kind: quote
-  hook: T.T.：内存64GB、存储SSD 2T，CPU据说是最快
-  zh: 设备方面，我认为无可挑剔。对开发者来说是舒适且高效的环境。使用的CPU，据说“没有比这更快的CPU了”。内存也装了64GB，存储是SSD 2T。对机器的投资不惜成本，备齐了好的东西。（截至2019年12月）
+  hook: T.T.：内存64GB、存储2TB SSD，CPU据说是最快
+  zh: 设备方面我认为无可挑剔，对开发者而言是既舒适又高效的环境。配备的CPU据说“已经没有更快的了”，内存足有64GB，存储则是2TB SSD。公司在机器设备上毫不吝啬投入，配的都是一流配置。（截至2019年12月）
   ja: 機材は、文句のつけようがないと思っています。開発者にとって快適で生産性の高い環境です。使っているCPUは、「これ以上速いCPUはない」と言われているそうです。メモリも64GB積まれていて、ストレージはSSDで2T。マシンへの投資は惜しまず、良いものを揃えています。 （2019年12月現在）
   lang: ja
   year: 2019
@@ -23185,8 +23191,8 @@ quotes:
   speaker: T.T.
   reported: false
   kind: quote
-  hook: T.T.：入职半年的程序员把渲染库引擎彻底换掉
-  zh: 在研究开发部，有入职半年的程序员把渲染库的引擎彻底换掉。只要想做的事和我们的方向一致，就可以改变。希望那些一边尝试自己的技术，一边想向世界问“这样怎么样！”的人来。
+  hook: T.T.：中途入职半年的程序员把渲染库引擎彻底换掉
+  zh: 在研发部，甚至有中途入职才半年的程序员就把渲染库引擎彻底换了一遍。只要你想做的事与我们的方向一致，就能放手去改。我们欢迎那些想一边检验自身技术、一边向世界亮出成果大喊“怎么样！”的人才加入。
   ja: 研究開発部では、中途入社から半年のプログラマが描画ライブラリのエンジンをガラリと変えていたりします。やりたいことが私たちの方向性と合致していれば、変えられる。自分の技術を試しながら、世界に向けて「これでどうだ！」と問いたい人に来てもらいたいですね。
   lang: ja
   year: 2019
@@ -23194,7 +23200,7 @@ quotes:
   publication: Game Freak 採用情報
   title: GAME FREAK 官方对谈 程序员篇（2019 年版）：土生土长的游戏程序员与拥有最新技术的程序员的合作（T.T. × K.I.）
   score: 5
-  why: 具体到入职时长与改动规模，说明研究开发部允许新人直接替换底层渲染库。
+  why: 具体到入职时长与改动规模，说明研发部允许中途入职的新人直接替换底层渲染库。
   more: 同一篇里 T.T. 提到正在开发针对《宝可梦》系列优化的自研引擎。
   people:
   - T.T.
@@ -23211,7 +23217,7 @@ quotes:
   reported: false
   kind: quote
   hook: K.I.：能力评估9级，第9级要全世界知名
-  zh: 如果能展示自己的实力，我认为公司会给予非常好的评价。公司内部能力评估分为9个层级，要成为第9级的程序员，需要达到全世界知名、业界独一无二的水平。希望愿意和我们一起以那里为目标的人来。
+  zh: 我觉得只要能证明自身实力，公司就会给予非常高的评价。社内的能力评估共分9个层级，要升到第9级程序员，要求的是响彻全球、业界独一无二的顶尖水准。真心希望愿意和我们一同朝着那个高度迈进的人加入。
   ja: 自分の実力を示すことができれば、非常に良い評価をしてくれる会社だと思います。社内では能力評価のレイヤーが9段階に分かれていて、9段階目のプログラマになるためは、世界中で名前が知られているような業界唯一無二のレベルを求められるのです。ぜひ、一緒にそこまで目指してくれる人に来てほしいですね。
   lang: ja
   year: 2019
@@ -23236,7 +23242,7 @@ quotes:
   reported: false
   kind: quote
   hook: 小川一美：中途入职后立刻加入已启动的项目
-  zh: 以中途录用方式入职后，立刻加入了已经启动的《GIGA WRECKER》项目。在GAME FREAK，多数人是从《宝可梦》项目起步，这样的经历很少见。
+  zh: 中途入职后便立刻加入已启动的《GIGA WRECKER》项目。在大多从《宝可梦》项目起步的GAME FREAK，这样的履历颇为少见。
   ja: 中途採用で入社後すぐに、始動していた『GIGA WRECKER』プロジェクトに参画。『ポケモン』プロジェクトから始まることが多いゲームフリークでは珍しいキャリア。
   lang: ja
   year: 2019
@@ -23245,7 +23251,7 @@ quotes:
   title: GAME FREAK Project Story《GIGA WRECKER》：从零开始全靠自己打造新IP（尾上将之、伊藤博人、小川一美）
   score: 4
   why: 在GAME FREAK多数人从《宝可梦》项目起步，中途录用直接进入新IP项目是少见的路径。
-  more: 《GIGA WRECKER》由齿轮项目孵化，2016年8月Steam抢先体验，2017年2月正式发行。
+  more: 《GIGA WRECKER》由 GEAR Project 孵化，2016年8月Steam抢先体验，2017年2月正式发行。
   people:
   - 尾上将之
   - 伊藤博人
@@ -23259,8 +23265,8 @@ quotes:
   speaker: 渡边哲也
   reported: false
   kind: quote
-  hook: 渡边哲也：2016年新设研究开发部
-  zh: 所以，我希望员工不要缩手缩脚。想做什么就放手去做。我希望带来更多兴奋、心跳和紧张感。2016年新设的研究开发部，可以说正是为此而设的战略组织。天马行空、以现有技术无法实现的想法，如果能通过尖端技术的研发来实现，那就太美好了。在电影、小说等各种娱乐形式中，游戏的有趣之处在于互动性——自己的行动会得到反应。如果能用还无法想象的新颖而独创的技术，创造出只有在数字游戏中才能诞生的世界，那一定会很有趣。
+  hook: 渡边哲也：2016年新设研发部
+  zh: 因此，我不希望员工画地自限、缩手缩脚，想做什么尽可放手去闯，给我们带来更多雀跃与扣人心弦的惊喜。2016年新设立的研发部，正是为此而建的战略组织。如果能靠前沿技术的研发，将那些天马行空、以当下技术无从落地的创意变为现实，那该多么美妙。在电影、小说等诸多娱乐形式之中，游戏的独特魅力在于交互性——玩家的一举一动都会得到即时回馈。若能用人们尚难想象的新颖原创技术，创造出唯独数字游戏才能承载的世界，定会乐趣无穷。
   ja: だから社員には、小さくまとまってほしくない。何でもやりたい放題やればいい。もっとワクワク、ドキドキハラハラさせてほしいと考えています。2016年に新設した研究開発部はまさにそのための戦略組織だと言えます。荒唐無稽で今の技術では実現できないアイデアを、先端技術のR&Dで実現できたら美しい。映画や小説、いろいろなエンタテインメントがある中で、自分の行動に対してリアクションのあるインタラクティブ性がゲームの面白いところです。デジタルなゲームの中にしか生み出せない世界を、まだ想像すらできないような新しくてオリジナリティある技術でつくり出せたら、きっと楽しいはずです。
   lang: ja
   year: 2019
@@ -23281,7 +23287,7 @@ quotes:
   reported: false
   kind: quote
   hook: 渡边哲也：开发一部要做下一根支柱
-  zh: 另一方面，开发一部则通过Gear Project，以打造与《宝可梦》并列的“下一根支柱”为目标。作为游戏的理想和风格也很重要，但总之希望不择手段地挑战，做出“能让更多人享受的东西”。在怀着梦想和希望进来的年轻人中，一定存在“钻石原石”。我想在自下而上的项目中，把这样的人才发掘出来。另外，对于一直制作《宝可梦》的成员，希望他们能把它作为自由发挥创造力的场所。就这样，开发一部蕴藏着各种可能性。
+  zh: 另一方面，开发一部则以借由GEAR Project打造与《宝可梦》并驾齐驱的“下一根支柱”为目标。作为游戏的理想与格调固然重要，但总之希望大家能放下包袱、全力以赴地去挑战做出“让广大玩家乐在其中的作品”。怀揣梦想与憧憬入职的年轻人中，必定蕴藏着“未琢之玉”，我希望能在这类自下而上的项目中将他们发掘出来。同时，也希望一直开发《宝可梦》的成员能把这里当作自由挥洒创造力的舞台。开发一部正是这样蕴含着无限可能。
   ja: その一方で開発一部では、ギアプロジェクトを通じて『ポケモン』に並ぶ「次の柱」をつくることを目標にしています。ゲームとしての理想やスタイルも大切ですが、とにかく「多くの人々に楽しんでもらえるもの」をつくることになりふり構わず挑戦していってほしいです。夢と希望を描いて入ってきた若者のなかには、「ダイヤの原石」がきっと存在します。そういう人材をボトムアップ型のプロジェクトのなかで、ピックアップしていきたいですね。また、ずっと『ポケモン』をつくってきたメンバーには、クリエイティビティを自由に発揮できる場として活用してほしい。このように開発一部は様々な可能性を秘めています。
   lang: ja
   year: 2019
@@ -23289,7 +23295,7 @@ quotes:
   publication: Game Freak 採用情報
   title: GAME FREAK 开发负责人寄语（2019，渡边哲也）：做出只有 GAME FREAK 才能做出的东西
   score: 4
-  why: 点明开发一部通过Gear Project打造与《宝可梦》并列的支柱，并提到在自下而上的项目中发掘人才。
+  why: 点明开发一部通过 GEAR Project 打造与《宝可梦》并列的支柱，并提到在自下而上的项目中发掘人才。
   more: 开发二部负责《宝可梦》系列，与开发一部并列为开发本部的两个部门。
   people:
   - 渡边哲也
@@ -23302,7 +23308,7 @@ quotes:
   reported: false
   kind: quote
   hook: D.N.：母亲寄来我小学时写的“要成为游戏设计师”的信
-  zh: 工作虽然开心，但英语指导助手的工作是有期限的。正烦恼着为了继续在日本工作该怎么办时，美国的母亲寄来一封信，里面装着小学时的我写的“要成为游戏设计师”的信。我不想放弃儿时的梦想。我想去追。于是进入HAL东京，开始学习编程。与GAME FREAK的第一次接触是实习。因为这是一家制作《宝可梦》系列的历史悠久的公司，最初印象比较刻板。但实际和想象不同。员工们总是把用户放在第一位，非常亲切。我憧憬这种态度，所以现在在这里。
+  zh: 这份工作虽然开心，但英语指导助手的任期是有限的。正当我苦恼着该如何继续留在日本工作时，收到了美国母亲寄来的信——信封里夹着一封小学时的我写下的信，上面写着“我要成为游戏设计师”。我不想放弃儿时的梦想，我想去追寻它。于是我考入HAL东京，开始学习编程。与GAME FREAK的初次结缘是在实习期间。因为是打造《宝可梦》系列的老牌公司，最初我还以为会很严肃刻板，结果现实截然不同。员工们始终把玩家放在第一位，为人也非常和善。正是出于对这种态度的憧憬，我如今站在这里。
   ja: 仕事は楽しかったけれど、英語指導助手の仕事には期限がある。日本で働きつづけるためにどうすべきか悩んでいたとき、アメリカの母から手紙が届き、そこには「ゲームデザイナーになる」と小学生の私が書いた手紙が入っていたのです。子どもの頃からの夢を諦めたくない。追いかけたい。そこからHAL東京に入学し、プログラミングの勉強を始めました。ゲームフリークとの最初の接点はインターンシップ。『ポケモン』シリーズをつくっている歴史ある会社なので、最初はカタいイメージがありました。でも、実際は想像と違った。社員の皆さんは常にユーザーのことを第一に考えていて、とても優しかった。その姿勢に憧れて、私は今ここにいます。
   lang: ja
   year: 2019
