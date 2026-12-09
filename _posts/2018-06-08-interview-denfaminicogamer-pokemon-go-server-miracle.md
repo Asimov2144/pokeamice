@@ -2,9 +2,12 @@
 layout: interview-editorial
 archive_type: interview_translation
 title: 电Fami访谈：石原恒和、川岛优志与增田顺一谈《Pokémon GO》的创作原点与现实体验（第3页）
+display_title: '“我打破了坚持二十多年的铁律”：石原恒和 × 川岛优志 × 增田顺一谈《Pokémon GO》的创作原点与现实体验（第3页）'
 original_title: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】
 date: '2018-06-08'
 era_skin: '2019'
+hero_image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/025.jpg
+dek: 石原恒和为何打破二十余年不让 GAME FREAK 涉足衍生作的铁律？三人畅谈初代《宝可梦 红·绿》512KB 容量极限、媒体艺术与 Pokémon GO Plus，以及增田顺一重写精灵球手感的幕后。
 categories:
 - 访谈翻译
 - 翻译
@@ -19,12 +22,13 @@ tags:
 - 增田顺一
 - Niantic
 - AR
-- 电玩志
-publication: 电玩志（2018-06-08）
+- 电FamiNicoGamer
+publication: 电Fami Nico Gamer（2018-06-08）
 source_kind: media_interview
-interviewer: 电玩志
-interviewee: 增田顺一、川岛优志、石原恒和
-translator: PokeAmice（DeepSeek 初译）
+author: 稻叶帆立、齐藤大地（电FamiNicoGamer）
+interviewer: 电FamiNicoGamer（稻叶帆立、齐藤大地）
+interviewee: 石原恒和、川岛优志、增田顺一
+translator: PokeAmice（DeepSeek 初译·人工精校）
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -35,23 +39,28 @@ source:
 original_link: https://news.denfaminicogamer.jp/interview/180608/3
 entities:
   people:
-  - 增田顺一
-  - 川岛优志
   - 石原恒和
+  - 川岛优志
+  - 增田顺一
   - 约翰·汉克
+  - 田尻智
+  - 岩田聪
   works:
   - Pokémon GO
   - Ingress
+  - 宝可梦 红·绿
+  - 宝可梦探险寻宝
+  - 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
 workflow:
   fetch: live
   translation: deepseek-chat
-  proofreading: pending
+  proofreading: manual-verified
   published: draft
 parallel_items:
 - type: heading
   level: 2
   original: 「鉄の掟を破ってしまった」
-  translation: “我打破了自己坚持多年的规矩”
+  translation: “我打破了铁律”
 - original: ちなみに私が開発スタート時にいちばん迷っていたのは、ゲームフリークのメンバーを開発に入れるべきか……でした。とくに、増田君をどうするかについて悩んでいたんです。
   role: answer
   speaker: 石原恒和
@@ -66,7 +75,7 @@ parallel_items:
   translation: 那就是，除了《宝可梦》正篇系列，不把其他宝可梦项目交给 GAME FREAK。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/011.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_036
+  alt: 石原恒和坐在高层落地窗边托腮思索的近景肖像照片
 - original: いちばん大事なのは、やっぱり本篇です。それを疎かにしてはいけないので、派生物のゲーム開発には本篇開発者であるゲームフリークは一切関わらせたくなかった。とくに増田君は、ゲーム本篇の中核的存在でしたからね。
   role: answer
   speaker: 石原恒和
@@ -77,7 +86,7 @@ parallel_items:
   translation: 但做《Pokémon GO》时，我第一次打破了这条规矩。甚至是我主动劝他说“我想做这样的游戏”，请他也来参与开发。
 - original: プロデューサーとしての二十数年来の「掟」を破ってまで、石原さんが増田さんを開発に引き入れた理由は……なんだったのですか？
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 为什么这一次，您愿意打破坚持了二十多年的规矩，请增田先生加入呢？
 - original: 『ポケモン GO』が──ものすごくオリジンに近いものだったからです。
   role: answer
@@ -93,8 +102,8 @@ parallel_items:
   translation: 这不就像在现实地图上叠加一层幻想世界，让两者联系起来吗？这种感觉后来也一直延续到城都、丰缘等地区，并不断扩展。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/012.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_037
-  caption: 『赤・緑』の舞台となるカントー地方の地図。左の半島の先端の街がマサラタウン
+  alt: 《宝可梦 红·绿》关都地区城镇地图，左下角半岛尖端标有真新镇与红莲岛
+  caption: 《红·绿》舞台关都地区地图，左侧半岛尖端的城镇即真新镇
 - original: そして『ポケモン GO』は、まさにそのコンセプトにおいて、現実世界に新しいレイヤーを生み出している。そうであるからには、ゲームフリークの中核的な存在に入ってもらわないといけない。
   role: answer
   speaker: 石原恒和
@@ -108,11 +117,13 @@ parallel_items:
   speaker: 增田顺一
   translation: 比如小磁怪的设计借用了螺丝，波波则来自鸽子。总之，要让它们和现实中某种见过的东西联系起来。
 - original: コイル（左）とポッポ（右）
-  translation: 小磁怪（左）与波波（右）。
+  translation: 小磁怪（左）与波波（右）
   type: note
+  hidden: true
 - original: （画像はポケモンずかん｜ポケモンだいすきクラブより）
-  translation: 图片来自 Pokémon Daisuki Club 的宝可梦图鉴。
+  translation: （图片来自宝可梦图鉴）
   type: note
+  hidden: true
 - original: だから、気持ち悪い宇宙人みたいなキャラクターはほぼほぼ出てこないでしょう。「伝説のポケモン」という言いかたが解りやすくて、あれは「普段見ないもの」だから伝説なわけですよ。
   role: answer
   speaker: 增田顺一
@@ -139,20 +150,20 @@ parallel_items:
   translation: 初代《宝可梦》背后的开发功夫
 - original: いまのお話は、凄くポケモンというゲームの本質に迫っている気がするんです。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 我觉得刚才这番话，已经谈到了《宝可梦》很核心的东西。
 - original: そこでちょっと伺ってみたいのは、『赤・緑』を作ったときに、あの当時のコンピュータ環境の中で、どうしてあんなゲームが生まれたのかということなんです。
   role: question
-  speaker: 电玩志
-  translation: 所以还想请教一下：制作《红／绿》时，在当年的计算机条件下，你们怎么会做出这样一款游戏？
+  speaker: 电Fami
+  translation: 所以还想请教一下：制作《红·绿》时，在当年的计算机条件下，你们怎么会做出这样一款游戏？
 - original: ARがある現在なら、むしろその発想は大して難しくない気がしますが、当時としては異様な発想ですよね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 现在有了AR技术，再想到这种玩法也许不算难，但放在当时，这个构想相当出人意料吧。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/013.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_040
-  caption: 『ポケットモンスター 赤・緑』 （画像は ポケットモンスター 赤・緑 | ポケットモンスターオフィシャルサイト より）
+  alt: Game Boy 平台《宝可梦 红》与《宝可梦 绿》日版盒装封面并排图
+  caption: 《宝可梦 红·绿》（图片来自宝可梦官方网站）
 - original: 「ポケモンどうしを交換してもらいたい」……というのが、まずはベースにあります。子どもたちのあいだでどのようにポケモンは等価交換されて、そのためにはどう魅力的にしていけばよく、どう価値を高めていけばよいか……。
   role: answer
   speaker: 增田顺一
@@ -176,10 +187,10 @@ parallel_items:
 - original: じつは『赤・緑』って、一本当たりのデータ容量は512キロバイトなんですよ。
   role: answer
   speaker: 川岛优志
-  translation: 《红／绿》每个版本的全部数据，其实只有512KB。
+  translation: 《红·绿》每个版本的全部数据，其实只有 512KB。
 - original: その容量には、ちょっとビックリしますね（笑）。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 这个容量还真让人吃惊（笑）。
 - original: 512キロバイトをいまで言うと、ちょっとした写真も撮れないようなサイズですから。
   role: answer
@@ -188,15 +199,15 @@ parallel_items:
 - original: ちなみに、僕は趣味でファミコンの今まで発売された全ソフトののデータ容量を足す計算をしてみたことがあるのですが（笑）、たぶん1250タイトルくらいで256メガバイトに収まってしまうくらいです。
   role: answer
   speaker: 川岛优志
-  translation: 我还曾出于兴趣，把红白机（Famicom）发售过的全部游戏的数据量加起来算了一遍（笑）。大约一千二百五十款游戏，加起来居然也就能装进256MB。
+  translation: 我还曾出于兴趣，把红白机（Famicom）发售过的全部游戏的数据量加起来算了一遍（笑）。大约 1250 款游戏，加起来居然也就能装进 256MB。
 - original: 僕はたぶんそのうちの15メガバイトくらいしか遊んでいないけど、そこには自分の体験や思い出が凄まじく詰め込まれているんです。
   role: answer
   speaker: 川岛优志
-  translation: 其中我玩过的，大概只有15MB左右。但就是这些数据，装着我那么多体验和回忆。
+  translation: 其中我玩过的，大概只有 15MB 左右。但就是这些数据，装着我那么多体验和回忆。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/014.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_041
-  caption: ファミリーコンピュータ （画像は Wikipedia より）
+  alt: 任天堂红白机（Family Computer）主机与手柄实物图
+  caption: 任天堂红白机（图片来自维基百科）
 - original: そして、あの2次元の小さな容量の中に詰め込まれた体験や物語を、プレイヤーが自分の頭の中で3次元に現実化していく中でリアリティが生まれていったと思うんです。自分で展開していくからこそ、そこにある光景を信じられたというか。
   role: answer
   speaker: 川岛优志
@@ -208,7 +219,7 @@ parallel_items:
 - original: しまいには『赤・緑』ではデバッグするとき、速度を犠牲にして命令を1バイト減らして、その1バイトをいっぱい集めてバグを直すみたいなことをやっていましたから。
   role: answer
   speaker: 增田顺一
-  translation: 到最后，为了修《红／绿》的漏洞，我们甚至会牺牲一点运行速度，让某条指令再省下一字节。这样一字节一字节地凑出空间，才放得下修复用的代码。
+  translation: 到最后，为了修《红·绿》的漏洞，我们甚至会牺牲一点运行速度，让某条指令再省下一字节。这样一字节一字节地凑出空间，才放得下修复用的代码。
 - original: ちなみに僕はプログラマーだったので、『ポケモン』自体のプログラムも書いてたんです。
   role: answer
   speaker: 增田顺一
@@ -219,8 +230,8 @@ parallel_items:
   translation: 声音部分的程序则全是我写的。比如，不让声音按常规方式发出来，而是改变波形来做宝可梦的叫声，用了不少特殊的办法。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/015.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_042
-  caption: 『ポケットモンスター 赤・緑』のなきごえが聴けるウェブサイト （画像は めざせ！なきごえマスター！なきごえ151｜ポケモンだいすきクラブ より）
+  alt: Pokémon Daisuki Club“目标！叫声大师！叫声151”网页截图，收录初代 151 只宝可梦叫声测验
+  caption: 可试听《宝可梦 红·绿》宝可梦叫声的专题网页（图片来自 Pokémon Daisuki Club）
 - original: それにプログラム的には 単純なアセンブリ言語【※】だったんですよ。さまざまな制約があるので、シンプルにしないと上手くいかない。
   role: answer
   speaker: 增田顺一
@@ -238,7 +249,7 @@ parallel_items:
 - original: ミュウの話が有名だけど、『赤・緑』は、容量とスケジュールがみんなパツパツの中でどれだけ工夫できるかが集積されて生まれた作品だと思います。
   role: answer
   speaker: 石原恒和
-  translation: 大家都熟悉梦幻的故事。《红／绿》的容量和开发进度其实都绷得很紧，整个团队想尽办法，才一点点把这款游戏做了出来。
+  translation: 大家都熟悉梦幻的故事。《红·绿》的容量和开发进度其实都绷得很紧，整个团队想尽办法，才一点点把这款游戏做了出来。
 - original: でも、僕は「通信をいかにコンパクトにするか」というナイアンティックさんの技術的な取り組みは、当時の「何バイト、何ビット空いた」を競い合うような工夫と似ている気がしましたよ。
   role: answer
   speaker: 石原恒和
@@ -249,12 +260,12 @@ parallel_items:
   translation: 是的，智能手机也有数据流量的限制。为了少传一些数据，我们也在做类似当年的尝试，新的技术和想法又从这些限制中生长出来。我觉得这是个很有意思的现象。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/016.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_043
+  alt: 川岛优志身穿黑色 Niantic 抓绒外套、双手抬起比划说明的半身照片
 - original: ジョンが「クリエイティブであるためにはどうすればいいのか？」という質問に答えた言葉があって、それは「不自由な制限があること」だったんです。
   role: answer
   speaker: 川岛优志
   translation: 有人曾问约翰，怎样才能保持创造力。他回答，要有一些束缚和限制。
-  note: 约翰指Niantic的约翰·汉克（John Hanke）。
+  note: 约翰指 Niantic 时任 CEO 约翰·汉克（John Hanke）。
 - original: たとえば人数が足りないとか容量が足りないとか……何かが足りないという状況の中で、初めて人は知恵を絞る。そのときに、クリエイティビティやイノベーションが生まれたりするんだと。
   role: answer
   speaker: 川岛优志
@@ -269,7 +280,7 @@ parallel_items:
   translation: 媒体艺术与游戏产业
 - original: 石原さんは以前に取材をさせていただいた際、「メディアアートをやっていたとき、ゲームの人たちの優れた表現技術に驚いた」という話をされていましたよね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 之前采访石原先生时，您提过，自己做媒体艺术时，曾对游戏开发者出色的表现技术感到惊讶。
 - original: ええ。当時私がいたメディアアートの世界では、メインフレームの大型コンピュータを使って、1枚のCG画像を作るのにひと晩かかるような制作の仕方でした。技術的には凄いことをしているのですが、インタラクティブ性が全然なかったんです。
   role: answer
@@ -278,13 +289,13 @@ parallel_items:
 - original: 本当にCGが商用に利用され始めた初期の頃ですね。石原さんもなんだかんだいって，時代の最先端でものづくりをされてきていますね。
   quote: true
   role: commentary
-  speaker: 川上（往期访谈引文）
+  speaker: 川上量生（往期访谈引文）
   translation: 那真是CG刚开始商业应用的年代。回头看，石原先生也一直在用当时最前沿的技术创作。
 - original: ところが，ある時期から田尻さんや岩田さんのような若者たちがどんどん登場してきたんです。彼らは，私たちには，想像もつかないようなことを成し遂げてしまうデザイナーであり，エンジニアでした。
   role: commentary
   speaker: 石原恒和（往期访谈引文）
   translation: 但后来，田尻、岩田这样的年轻人不断出现。他们既做设计，也懂技术，能做出我们根本想象不到的东西。
-  note: 田尻智是GAME FREAK创始人、宝可梦系列原案者；岩田聪当时是HAL研究所程序员，后来任任天堂社长。
+  note: 田尻智是 GAME FREAK 创始人、宝可梦系列原案者；岩田聪当时是 HAL 研究所程序员，后任任天堂社长。
 - original: だって，CGアーティストが1枚の絵を動かすのに24時間かけているときに，彼らは毎フレーム動くキャラクターを100個とか出してくるんですから。しかも，こっちは当時最先端のスーパーハイスペックマシンなのに，彼らは店頭で普通に買える普及機しか使っていない。その環境でインタラクティブに画面を動かしてくるわけです。
   role: commentary
   speaker: 石原恒和（往期访谈引文）
@@ -292,19 +303,19 @@ parallel_items:
 - original: つまり，ゲームクリエイターたちのほうが優れたコンピュータの使い方をしていると見ていたということですか？
   quote: true
   role: commentary
-  speaker: 川上（往期访谈引文）
+  speaker: 川上量生（往期访谈引文）
   translation: 也就是说，您觉得游戏开发者更善于发挥计算机的能力？
 - original: そりゃもう。しかも，それがものすごい速度で進化して，やがて「ゼビウス」のようなゲームが現われ，今度はそれがファミコンに移植されて家庭に入っていく。これって，CGに関わっている側からしたら劇的なまでにショッキングなことでした。当時は「一体，俺たちのやってることはなんだったんだ……」と悩んだものです。
   role: commentary
   speaker: 石原恒和（往期访谈引文）
   translation: 当然。而且他们进步得非常快，很快就有了《铁板阵》这样的游戏，后来还被移植到红白机，走进普通家庭。对我们做CG的人来说，这种冲击太大了。当时甚至会想：“那我们一直做的这些，又算什么呢……”
-  note: 《铁板阵》是1983年南梦宫街机射击游戏，1984年移植到任天堂。
+  note: 《铁板阵》是 1983 年南梦宫推出的街机射击游戏，1984 年移植至任天堂红白机。
 - original: ビジュアルの面でもそうでしたね。こっちがCGで油絵みたいな表現の顔を一生懸命にコンピュータで作ろうとしているのに，ラインプリンタでガーッとあのマリオの顔がプリントアウトされるのを見たら，「なーんだ，こっちの方が面白いじゃん！」ってなるでしょう。
   role: commentary
   speaker: 石原恒和（往期访谈引文）
   translation: 视觉表现也是一样。我们还在拼命用计算机做出油画般的人脸，看到行式打印机哗哗地打印出马力欧的脸，就会觉得：“什么嘛，这样不是更有意思！”
 - original: （引用は4Gamer【岩田 聡氏 追悼企画】岩田さんは最後の最後まで“問題解決”に取り組んだエンジニアだった。「ゲーマーはもっと経営者を目指すべき！」特別編より）
-  translation: 以上引自[4Gamer的岩田聪追悼企划：岩田先生直到最后都在解决问题](http://www.4gamer.net/games/999/G999905/20151225009/)，为往期访谈内容。
+  translation: 引自[4Gamer《岩田聪先生追悼企划》特辑](http://www.4gamer.net/games/999/G999905/20151225009/)。
   type: note
 - original: ところがコンピュータゲームの世界を見てみれば、市販の、いやときには市販以下のパソコンの上で1/60秒だとか1/30秒でフレームが動いてインタラクションができる工夫を、とても深く追求していたんです。もうまったくベースが違う。
   role: answer
@@ -320,12 +331,12 @@ parallel_items:
   translation: 当年的游戏能用极小的数据量，给人留下极深的印象，这种表现力非常惊人。即使和其他创作形式相比，它也显得很不一样。作为媒体艺术来看，也有很大的意义。
 - original: 電ファミで取材をしていると、日本の黎明期ゲーム産業に飛び込んできた人々に、どうもメディアアート出身者の文脈が見えてくるんです。たとえば、武邑ゼミ【※1】出身の水口哲也さん、あるいは『ウゴウゴルーガ』【※2】の森川幸人さん……などですね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 我们在电Fami做采访时，常常会发现，早期投身日本游戏行业的人，与媒体艺术之间有不少联系。比如出身武邑研究班【※1】的水口哲也，以及参与《乌戈乌戈鲁加》【※2】的森川幸人。
-  note: 水口哲也是游戏创作者，代表作有《太空频道5》《俄罗斯方块效应》等；森川幸人是CG创作者、游戏开发者。
+  note: 水口哲也是游戏创作者，代表作有《太空频道5》《Rez》《音乐方块》等；森川幸人是 CG 创作者及游戏开发者。
 - original: 中でも石原さんは、浅田彰さんの番組を手がけられたりして、メディアアート史の書籍に名前が登場するような方です。そんな人物が、ゲームとメディアアートの差をどう捉えてきたのか、とても興味があります。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 石原先生尤其如此。您曾参与浅田彰的节目制作，媒体艺术史的书里也会提到您。所以，我很想知道，您怎么看游戏和媒体艺术之间的区别。
   note: 浅田彰是日本思想家、批评家，曾任京都造形艺术大学教授。
 - original: ※1 武邑光裕
@@ -354,14 +365,14 @@ parallel_items:
   translation: 但媒体艺术虽然技术选择多，真正能接触、欣赏、评价它的观众却很有限，商业规模也比较小。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/017.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_044
+  alt: 石原恒和向对面川岛优志摊开双手阐释观点的现场照片
 - original: それに対してゲームの世界はハードの制約が大きい代わりに、メディアアートの1万倍だとかの人数が接していく。そこでリアルタイムに起きる集合的な繋がりや、そこから生まれる知性のようなもので、新しい世界が誕生する可能性に満ちています。
   role: answer
   speaker: 石原恒和
   translation: 游戏则相反。硬件限制虽然多，接触到的玩家却可能是媒体艺术观众的一万倍。大量玩家实时联系在一起，由此产生群体智慧，这当中有创造新世界的可能。
 - original: まさに『ポケモン』のお話ですよね。では、そういう文脈から『ポケモン』という作品を見ると、どのように見えるのでしょう。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 这不正是《宝可梦》吗？那么从这个角度看，您会怎样理解这款作品？
 - original: まず言えるのは、『ポケモン』だって、いろいろな背景を背負って生まれたものだということです。
   role: answer
@@ -371,24 +382,26 @@ parallel_items:
   role: answer
   speaker: 石原恒和
   translation: 比如《勇者斗恶龙》《MOTHER》，还有《赛文奥特曼》里的胶囊怪兽。
-  note: 《MOTHER》：任天堂1989年发售的RPG，以现代日常为舞台。胶囊怪兽：《奥特赛文》中登场的被收纳在胶囊里的怪兽。
+  note: 《MOTHER》为任天堂 1989 年发售的现代题材 RPG；胶囊怪兽出自特摄剧《赛文奥特曼》，是收纳在胶囊中的怪兽。
 - original: そういういろいろなものの影響の中で、現実世界がモデルとなった仮想の場所を物語の舞台としながら、ポケモンを持ち歩ける設定が生み出されて、自分の知っている空間を旅している感覚を子どもたちが味わえるようになったんです。
   role: answer
   speaker: 石原恒和
   translation: 在这些影响之下，作品以现实世界为原型，创造了一个虚构的舞台，再加上宝可梦可以随身携带的设定，让孩子们觉得，自己正在一个熟悉的世界里旅行。
 - original: 『ポケモン GO』のジムとバトル
-  translation: 《宝可梦 GO》的道馆与对战
+  translation: 《Pokémon GO》的道馆与对战
   type: note
+  hidden: true
 - original: （画像はPokémon GO、いよいよ日本で配信開始！ – Pokémon GOより）
-  translation: 图片来自《Pokémon GO》官方网站的日本上线公告。
+  translation: （图片来自《Pokémon GO》日本上线官方公告）
   type: note
+  hidden: true
 - original: ただ、それとは別にタイミングの問題がありますね。
   translation: 不过，除了这些，还有一个时机的问题。
   speaker: 石原恒和
   role: answer
 - original: タイミング、ですか。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 时机？
 - original: ええ。自分たちが想像していた内容に、技術が追いつくタイミング、技術が普及するタイミングというものがあるんです。
   role: answer
@@ -396,7 +409,7 @@ parallel_items:
   translation: 对。技术什么时候能实现我们的构想，又什么时候能普及，这两件事都有各自的时机。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/018.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_047
+  alt: 石原恒和单手托腮望向镜头思索的正面近景肖像
 - original: 『ポケモン』の場合は、ゲームボーイというみんなが持っているデバイスの中で、これまで体験できなかったものが実現できるようになったタイミングです。
   role: answer
   speaker: 石原恒和
@@ -407,12 +420,12 @@ parallel_items:
   translation: 其实当时做的只是信号的开和关，甚至没有真正称得上通信协议的东西。但在这样的条件下尝试通信，却成了打开新体验的一把钥匙。
 - original: その当時できる技術のギリギリで、演出してみせたところはありますよね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 你们几乎把当时技术能做到的事推到了极限，才实现了那样的表现。
 - original: おそらく「プレイヤーにとって身近な空間」を旅していくような遊び、という発想がまず生まれ、そこに必要な技術的な部分がまとまっていって、やっとそのすべての要素が集結したのが『赤・緑』誕生の96年ごろだったのだと思います。
   role: answer
   speaker: 石原恒和
-  translation: 我想，最先出现的，是让玩家在熟悉的空间里旅行的玩法构想。之后，所需的技术条件逐渐具备，直到1996年前后，也就是《红／绿》诞生时，这些要素才终于汇到了一起。
+  translation: 我想，最先出现的，是让玩家在熟悉的空间里旅行的玩法构想。之后，所需的技术条件逐渐具备，直到 1996 年前后，也就是《红·绿》诞生时，这些要素才终于汇到了一起。
 - original: 『ポケモン GO』もそうです。3年前だったら、バッテリーもGPSの精度もまだ足りなくて、成立しなかった遊びだと思います。だけれども、技術が熟したタイミングで運良く実現させられた。そこが大きかったのだと思います。
   role: answer
   speaker: 石原恒和
@@ -425,7 +438,6 @@ parallel_items:
   role: answer
   speaker: 川岛优志
   translation: 不少爷爷奶奶是为了和孙辈一起玩，才开始接触《Pokémon GO》的。但他们当中很多人，也是最近一两年才有了智能手机。
-  note: 约翰指John Hanke，Niantic的CEO。
 - original: 僕は石原さんとジョンの両方を近くで見ながら、ふたりがいつも未来を見据えながらも、つねに「現実的に、どこで人々に届けられるのか」を意識していることに感銘を受けています。『Ingress』にしても、GPSの精度がスマホでもゲームを遊べる程度になったところで、ちょうど登場したでしょう。
   role: answer
   speaker: 川岛优志
@@ -434,7 +446,6 @@ parallel_items:
   role: answer
   speaker: 川岛优志
   translation: 光看十年、二十年后的远景，想法就很难真正成为大家能体验的东西。但如果只看一年之后，等做出来时可能就已经过时。石原和约翰会找到一个恰好的时机，选定稍微努力一把就能够得着的目标，再把它实现。
-  note: John指John Hanke，Niantic公司CEO，《宝可梦GO》开发方负责人。
 - type: heading
   level: 2
   original: メディアアートとしての「Pokémon GO Plus」
@@ -445,7 +456,7 @@ parallel_items:
   translation: 说到这里，让我印象很深的是 Pokémon GO Plus。其实，是石原主动推动，与任天堂一起做出了这个设备的原型。
 - original: ええっ、そうだったんですか!?
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 原来是这样！
 - original: 発想が非常に「メディアアート」的なデバイスですよね。
   role: answer
@@ -453,7 +464,7 @@ parallel_items:
   translation: 它的构思，确实很有媒体艺术的特点。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/019.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_048
+  alt: 双手握持 Pokémon GO Plus 便携联动装置的近景特写照片
 - original: しかも、石原さんは実際にどう展開されていくのかまで含めて、お話を持ってこられました。
   role: answer
   speaker: 川岛优志
@@ -462,15 +473,14 @@ parallel_items:
   role: answer
   speaker: 川岛优志
   translation: 他看准了蓝牙穿戴设备能被人们自然接受的时机，再把这个东西带来，连约翰都很惊讶。那时，我们感觉和石原的想法特别合拍。
-  note: 约翰指约翰·汉克（John Hanke），Niantic 时任 CEO。
 - original: ARというのは「視覚」の問題として語られがちですが、本当はいろいろなテクノロジーで現実と仮想を繋ぎ、その時々の体験を拡張していくものなんですよ。ですから、そのときに拡張する感覚は、じつは「聴覚」でも「触覚」でもかまわないわけです。
   role: answer
   speaker: 石原恒和
   translation: 人们谈AR，常常只想到视觉。但它其实可以用各种技术连接现实与虚拟，丰富当下的体验。所以，得到扩展的感官也可以是听觉，或者触觉。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/020.png
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_049
-  caption: ※Pokémon GO Plus……スマホの『ポケモン GO』と連動するデバイス。ポケモンが近くに出現すると振動し、ボタンを押すとボールを投げられたり、スマホで『ポケモン GO』を起動していなくとも歩いた距離をカウントしてくれるなど、プレイを楽にするさまざまな機能が搭載されている。 （画像は Pokémon GO Plus｜『Pokémon GO』公式サイト より）
+  alt: Pokémon GO Plus 官方产品图，呈精灵球水滴造型并配蓝红编织腕带
+  caption: ※Pokémon GO Plus：与手机端《Pokémon GO》联动的便携设备。附近出现宝可梦时会振动提示，按下按钮即可投球，且不打开手机也能记录步数与步行距离（图片来自《Pokémon GO》官方网站）
 - original: こういう風に手のひらに持って触覚を感じながらボタンを押すのは、本来なら「パームトップ」と呼ぶべきなんです。パームトップは、まあ、古いコンピュータ用語なんですが（笑）。
   role: answer
   speaker: 石原恒和
@@ -479,21 +489,22 @@ parallel_items:
   role: answer
   speaker: 石原恒和
   translation: 我们很早就和任天堂尝试过这类把振动元件和软件结合起来、利用触觉体验的游戏，比如《转转瓦力欧制造》，再早一些还有 Game Boy Color 的《宝可梦弹珠台》。
-  note: 《转转瓦力欧制造》是2004年GBA游戏；《宝可梦弹珠台》是1999年GBC游戏。
+  note: 《转转瓦力欧制造》是 2004 年 GBA 游戏；《宝可梦弹珠台》是 1999 年 GBC 游戏。
 - original: 『ポケモンピンボール』ゲーム画面
   translation: 《宝可梦弹珠台》游戏画面
   type: note
+  hidden: true
 - original: （画像は『ポケモンピンボール』公式サイトより）
-  translation: 图片来自《宝可梦弹珠台》官方网站。
-  note: 《宝可梦弹珠台》是1999年发售的宝可梦系列弹珠台游戏。
+  translation: （图片来自《宝可梦弹珠台》官方网站）
   type: note
+  hidden: true
 - original: こういうお話を伺うと、いまではポケモンの「ビジネスの人」と思われがちな石原さんが、やはり根っこではメディアアートに出自を持っていらっしゃるのが、非常によくわかりますよね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 听您这么说就很能理解，为什么即使现在常被看作宝可梦业务的经营者，您思考问题时仍带着媒体艺术的底子。
 - original: その嗅覚や柔軟なセンスが、『ポケモン』の優れた二次展開に活かされてきたというのは、非常に納得感があるというか……。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 也就不难理解，您对新事物的敏锐和灵活的想法，是怎样帮助《宝可梦》发展出各种衍生体验的。
 - original: じつは任天堂さんとの長い付き合いの中で、いつもそういうチームが存在していて、ずっと「次は、こういうものを作りたいよね」と話し合いながら、進めてきたんです。
   role: answer
@@ -501,11 +512,11 @@ parallel_items:
   translation: 其实，这么多年和任天堂合作，他们一直有这样的团队。我们总会一起聊“接下来想做点这样的东西”，就这样一步步推进。
 - original: あと、もうひとついまのお話で面白いのが、石原さんのARにまつわる見解ですよね。もちろんGoogleはコンピュータ産業の雄ですし、石原さんはコンピュータ産業の黎明期から活躍する中でゲーム業界に来た人でもある。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 还有一点很有意思，就是您对AR的理解。Google 本来就是计算机行业的巨头，而您从计算机行业的早期就开始创作，后来又进入了游戏行业。
 - original: ARそのものは情報科学では昔からあった話で、先ほどのような、“上っ面ではない見識”のもとで『ポケモン GO』は運営されているのだなと思いました。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: AR在信息科学中并不是新话题。听了刚才的讨论，我感觉《Pokémon GO》的运营背后，确实有一套深入的理解，而不只是停留在表面。
 - original: 私たちナイアンティックも、現実世界にスマホをかざすことそれ自体が「AR」だとは捉えていません。
   role: answer
@@ -525,7 +536,7 @@ parallel_items:
   translation: 大家都感觉同一只宝可梦就在那里。相信那里有一只皮卡丘，就一起举起手机去捕捉它。原本空无一物的地方，因为技术，仿佛真的多出了什么。
 - original: 拡張現実は、ビジュアルとして単に重ねるだけではダメで、本質的にはみんなで「重なったものの実在を信じる」という地点にまで行かないと、本当の意味での「拡張現実」にはならないという話なんでしょうね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 也就是说，增强现实不只是把一幅图叠在画面上。要让大家都相信，叠加上去的东西真的存在，才算达到了你们所说的增强现实。
 - original: 世界中のプレイヤーの、それも何千万人という人が信じることで、本当にそこに存在が現れるという体験はこれまでにないものです。「皆が信じることで生じる現実」という部分が拡張しているんですね。
   role: answer
@@ -533,7 +544,7 @@ parallel_items:
   translation: 对。全世界数以千万计的玩家共同相信，让大家感觉“它真的就在这里”，这是以往没有过的体验。得到扩展的，是这种因共同相信而形成的现实。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/021.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_053
+  alt: 三人围坐对谈的俯角现场照片，川岛优志手势比划发言，石原恒和与增田顺一专注倾听
 - original: ひとりで「テーブルの上に何かがあるぞ」と見ていても、あんまり楽しくないですよね。少なくとも、社会現象を起こすほどの話にはならない。そもそもお金や株式のような社会システムだって、それをみんなが信じることで成立するわけですよ。
   role: answer
   speaker: 川岛优志
@@ -544,26 +555,26 @@ parallel_items:
   translation: 《Pokémon GO》也是因为大家相信宝可梦就在现实中，才有了这样的体验。能用技术促成这件事，我觉得非常有突破性。
 - original: そのあたりは、『ポケモン』とARとの相性の良さもありそうですね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 看来，这也和《宝可梦》特别适合与AR结合有关。
 - original: ええ、『Ingress』のXM（世界に浮かぶHPのような粒子）やポータルにもその要素はあるのですが、やはり『ポケモン』は世界中の人が信じられる力を持つ世界観ですよね。
   role: answer
   speaker: 川岛优志
   translation: 是的。《Ingress》的XM，也就是世界中像生命值一样的粒子，还有传送门，也带有这种特点。但《宝可梦》的世界观确实有力量，让世界各地的人都愿意相信。
-  note: Ingress：Niantic开发的一款基于位置的AR手游，玩家分为两个阵营争夺传送门。
+  note: 《Ingress》为 Niantic 开发运营的位置信息增强现实手游，玩家分阵营争夺现实地标对应的传送门。
 - original: そもそも「ニョロモ」というポケモンが「おたまじゃくし」を観察して生まれたという話を、田尻智さんの本で読んだことがあるんです。
   role: answer
   speaker: 川岛优志
   translation: 我曾在田尻智的书里读过，蚊香蝌蚪这个宝可梦，就是通过观察蝌蚪想出来的。
-  note: 田尻智：GAME FREAK的创始人，宝可梦系列的原案者。
+  note: 田尻智：GAME FREAK 创始人、宝可梦系列原案者。
 - original: もともとはそういう自然への畏敬から生まれてきたような要素が『ポケモン』の中にはあって、いま再び現実世界の中に帰って行ったような感覚があるんです。みんなが信じることで、オリジンの形に生命が吹き込まれたような感じです。
   role: answer
   speaker: 川岛优志
   translation: 《宝可梦》原本就有从敬畏自然中产生的东西。现在，它仿佛又回到了现实世界。大家共同相信，就像让最初的构想真正有了生命。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/022.jpeg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_054
-  caption: 『ポケモンをつくった男 田尻智』書影 （画像は 小学館 より）
+  alt: 小学馆学习漫画《创造宝可梦的男人 田尻智》单行本封面
+  caption: 《创造宝可梦的男人 田尻智》书影（图片来自小学馆）
 - original: こういう鍵になる判断を、増田さんも石原さんもしていく中で、さまざまな点が繋がっていったような気がしています。
   role: answer
   speaker: 川岛优志
@@ -571,10 +582,10 @@ parallel_items:
 - type: heading
   level: 2
   original: 『ポケモン GO』のゲームデザイン
-  translation: 《宝可梦 GO》的游戏设计
+  translation: 《Pokémon GO》的游戏设计
 - original: さて、そんな風にお話が盛り上がっている最中にそろそろ時間が来てしまったのですが、じつは今日はあまり『ポケモン GO』のゲームデザインに議論が踏み込めていなくて……。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 聊得正起劲，时间却差不多了。不过，今天还没来得及深入谈《Pokémon GO》的玩法设计……
 - original: 『ポケモン GO』に関して言うと、あえてポケモン一匹一匹を大事に育てるようにはしなかったんです。
   role: answer
@@ -582,7 +593,7 @@ parallel_items:
   translation: 说到《Pokémon GO》，我们其实刻意没有把它设计成要精心培养每一只宝可梦的游戏。
 - original: それは興味深いですね。なぜでしょうか？
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 这个想法很有意思，为什么呢？
 - original: だって育てるなら、家でじっくりやりたくないですか？
   role: answer
@@ -591,18 +602,19 @@ parallel_items:
 - original: 外を出て歩けば歩くほど育ってもいいけど、なんか「え～っ」てなりませんか？（笑）。
   role: answer
   speaker: 增田顺一
-  translation: 也可以设计成，出门走得越多，宝可梦就成长得越多。但总觉得这样会让人有点犹豫：“啊，要这样吗？”（笑）
+  translation: 出门走得越多长得越快也行，但总让人觉得“咦——”对吧？（笑）
 - original: ちょっとわかります（笑）。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 我有点明白这种感觉（笑）。
 - original: やはり外に出るというアクションに合っているのは、「捕まえる」という行為だと思うんです。だから、なるべく捕まえて集めていく遊びをしていきたいと思いました。
   role: answer
   speaker: 增田顺一
   translation: 我觉得，最适合“走出家门”这个行动的，还是捕捉宝可梦。所以希望游戏尽量围绕捕捉和收集来展开。
 - original: （画像はPokémon GO、いよいよ日本で配信開始！ – Pokémon GOより）
-  translation: 图片来自《Pokémon GO》官方网站的日本上线公告。
+  translation: （图片来自《Pokémon GO》日本上线官方公告）
   type: note
+  hidden: true
 - original: そこは「いろいろなものを見て、体験をして、いろいろな人と出会って欲しい」というナイアンティックさんの思いもあったんですよ。
   role: answer
   speaker: 增田顺一
@@ -611,7 +623,6 @@ parallel_items:
   role: answer
   speaker: 增田顺一
   translation: 我自己玩《Ingress》时，也去看过不少原本不知道的地方，有了很多发现。公司周围都被我玩了个遍，还申请过传送门。四处走走、看看有什么，这份乐趣确实是它的根本。
-  note: 《Ingress》是Niantic于2012年推出的位置信息增强现实游戏，玩家可申请现实地点作为游戏内传送门。
 - original: ナイアンティックでは、「人間をひとりでも多く外に出して、もっと歩いてもらって、交流をしてほしい」という考えかたがあるんですよ。そこは『ポケモン』が目指していた場所に合っていたと思います。
   role: answer
   speaker: 川岛优志
@@ -626,11 +637,11 @@ parallel_items:
   translation: 它鼓励孩子们主动去找别人交流，而不是各自躲在游戏里。这也有AR的意味，和 Niantic 想走的方向很一致。
 - original: どうやら両者は、出会うべくして出会ったんですね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 看来，两边确实是注定要遇上的。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/023.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_057
+  alt: 石原恒和居中双手比划发言、川岛优志与增田顺一分坐两侧微笑倾听的三人对谈现场照片
 - original: 私がゲーム開発の部分で印象深かったのは、増田さんの“モンスターボールでポケモンを捕まえる部分”へのこだわりでした。
   role: answer
   speaker: 川岛优志
@@ -681,7 +692,7 @@ parallel_items:
   translation: Niantic 则把做完游戏当作起点，想的是“先免费让大家玩，之后不断把服务做好”。
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/024.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_058
+  alt: 石原恒和腿放笔记本电脑伸手示意、川岛优志与增田顺一倾听交流的三人现场照片
 - original: だから、そこでの衝突はどうしても起きるんです。ところが、「俺とお前たちは違うんだ」みたいな話にはならなかった。「あ、そんなふうに考えているのね」という発想で、これまでの作法を超えて一緒に良いものを両者が作っていくんです。
   role: answer
   speaker: 石原恒和
@@ -692,7 +703,7 @@ parallel_items:
   translation: 这对我也是个新发现。我觉得，这是这次合作中最可贵的一点。
 - original: 実際、この座組は本来だったら上手くいかないような要素が、じつは山盛りなんですね。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 确实，这几方凑在一起，原本有很多可能导致合作不顺的因素。
 - original: でもジョンや私たちも、石原さんはじめ株式会社ポケモンの方々や増田さんを信じていて、尊敬していましたし。お互いへの敬意が、それを乗り越えさせたように思います。
   role: answer
@@ -712,12 +723,12 @@ parallel_items:
   translation: 结语
 - original: それでは最後に、皆さまから今後の『ポケモン GO』について、ファンの皆さまにコメントをいただければと思います。
   role: question
-  speaker: 电玩志
+  speaker: 电Fami
   translation: 最后，请各位谈谈《Pokémon GO》的未来，也给玩家们说几句话吧。
 - original: 『ポケットモンスター 赤・緑』は「閉じていないゲーム」と考えていました。それは当時、パッケージRPGとしての完成度（つまりは閉じたゲームとしての完成度）と、通信によって拡がる世界（閉じていない部分）の両方を意識したものづくりでした。
   role: answer
   speaker: 石原恒和
-  translation: 当年，我们把《红／绿》看作一款“不完全封闭的游戏”。一方面，要把它作为盒装RPG本身做好；另一方面，也要让它通过通信，延伸出游戏之外的世界。制作时，我们一直兼顾这两点。
+  translation: 当年，我们把《红·绿》看作一款“不完全封闭的游戏”。一方面，要把它作为盒装RPG本身做好；另一方面，也要让它通过通信，延伸出游戏之外的世界。制作时，我们一直兼顾这两点。
 - original: 一方、『ポケモン GO』は「開かれたゲーム」としてスタートして、これからRPGの豊かな物語性を付加しながら世界を発展させていく段階に来ました。
   role: answer
   speaker: 石原恒和
@@ -754,14 +765,15 @@ parallel_items:
   role: answer
   speaker: 增田顺一
   translation: 比如旅行时抓到的波波，在横滨“皮卡丘大量发生中”活动里抓到的皮卡丘，和朋友一起赢下的团体战，以及捕捉到的超梦。它们总和那一天的回忆连在一起。
-  note: 横滨大量出现活动指自2016年起在横滨举办的“皮卡丘大量发生中”活动。
+  note: 指自 2014 年起每年夏季在横滨举办的“皮卡丘大量发生中”主题活动，2017 年曾与《Pokémon GO》展开联动。
 - original: 本篇と近い関係性で生まれた『ポケモン GO』はここからも新たな価値と共に進化していくでしょう。（了）
   role: answer
   speaker: 增田顺一
   translation: 《Pokémon GO》与正篇有着密切联系，今后也会带来新的价值，继续发展下去。（完）
 - type: image
   image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/025.jpg
-  alt: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】_059
+  alt: 三位受访者在高层落地窗前站立合影，左起为川岛优志、手持《创造宝可梦的男人 田尻智》单行本的石原恒和，以及增田顺一
+  caption: 左起：川岛优志、石原恒和、增田顺一（摄影：佐佐木秀二）
 - original: 『ポケモン GO』とは一体、どんな風にして生みだされた企画なのか？
   role: commentary
   speaker: 原文作者
@@ -782,7 +794,6 @@ parallel_items:
   role: commentary
   speaker: 原文作者
   translation: 听着三人的讲述，我越来越觉得，《宝可梦》和《Ingress》的相遇是必然的。
-  note: 《Ingress》是Niantic于2012年推出的位置信息类手机游戏。
 - original: すでに語られてきたように、『ポケモン』は株式会社ゲームフリークの田尻智氏が子ども時代の「虫取り遊び」をヒントにして生みだした作品である。
   role: commentary
   speaker: 原文作者
@@ -818,7 +829,7 @@ parallel_items:
 - original: さる2018年5月30日、ベルサール渋谷にて「ポケモン新作発表会」が開催され、今年～来年にかけての『ポケモンクエスト』などの大型リリースがいくつか発表された。
   role: commentary
   speaker: 原文作者
-  translation: 2018年5月30日，宝可梦新作发布会在涩谷 Bellesalle 举行，公布了《宝可梦 探险寻宝》等多部计划于当年及次年推出的作品。
+  translation: 2018 年 5 月 30 日，宝可梦新作发布会在涩谷 Bellesalle 举行，公布了《宝可梦探险寻宝》等多部计划于当年及次年推出的作品。
 - original: ポケモンswitch版とスマホ版がくる！！！ pic.twitter.com/I8oJvfEyn4
   role: commentary
   speaker: 原文作者
@@ -830,11 +841,11 @@ parallel_items:
 - original: 中でも大きく目を引いたのは、ニンテンドースイッチ初の『ポケットモンスター』シリーズとなる、『ポケットモンスター Let’s Go! ピカチュウ』『ポケットモンスター Let’s Go! イーブイ』の発売において、『ポケモンGO』との連携が発表されたことだ。
   role: commentary
   speaker: 原文作者
-  translation: 其中格外引人注目的，是任天堂 Switch 上首批《宝可梦》正篇作品《Let’s Go! 皮卡丘／Let’s Go! 伊布》，将与《Pokémon GO》联动。
+  translation: 其中格外引人注目的，是 Nintendo Switch 上首款《宝可梦》系列作品《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》宣布将与《Pokémon GO》联动。
 - original: ポケモンLet's GoピカチュウとポケモンLet's Goイーブイ#ポケモン新作 pic.twitter.com/p2Q7dxJXAk
   role: commentary
   speaker: 原文作者
-  translation: '《宝可梦 Let’s Go! 皮卡丘》与《宝可梦 Let’s Go! 伊布》 #宝可梦新作 pic.twitter.com/p2Q7dxJXAk'
+  translation: '《宝可梦 Let''s Go! 皮卡丘》与《宝可梦 Let''s Go! 伊布》 #宝可梦新作 pic.twitter.com/p2Q7dxJXAk'
 - original: 電ファミニコゲーマー (@denfaminicogame)
   role: commentary
   speaker: 原文作者
@@ -842,15 +853,15 @@ parallel_items:
 - original: 果たして、今後ポケモンシリーズ全体の中で『ポケモン GO』が、どんなポジションになっていくのか──両ゲームの発売日は、2018年11月16日。
   role: commentary
   speaker: 原文作者
-  translation: 《Pokémon GO》今后会在整个系列中扮演怎样的角色？两款《Let’s Go》作品的发售日定为2018年11月16日。
+  translation: 《Pokémon GO》今后会在整个系列中扮演怎样的角色？两款《Let's Go》作品的发售日定为 2018 年 11 月 16 日。
 - original: その「進化」の姿を、楽しみに待ちたいと思う。
   role: commentary
   speaker: 原文作者
   translation: 让我们期待这种新的发展。
 - original: ポケットモンスター・ポケモン・Pokémonは任天堂・クリーチャーズ・ゲームフリークの登録商標です。
-  translation: “ポケットモンスター”“ポケモン”及“Pokémon”是任天堂、Creatures、GAME FREAK 的注册商标。
+  translation: “宝可梦”与“Pokémon”均为任天堂、Creatures、GAME FREAK 的注册商标。
   type: note
-summary: 石原恒和、川岛优志与增田顺一讨论《Pokémon GO》与正篇的联系、早期开发的容量限制、媒体艺术与现实互动，以及捕捉玩法和投球手感的打磨。本文对应原访谈第3页，附原作者编后记。
+summary: 2018 年 6 月电FamiNicoGamer 座谈会终篇（对应原访谈第 3 页）。石原恒和、川岛优志与增田顺一深入探讨《Pokémon GO》与正篇的渊源、初代《宝可梦 红·绿》512KB 容量限制下的开发巧思、媒体艺术视角下的增强现实与 Pokémon GO Plus，以及捕捉玩法与精灵球弹跳手感的打磨，文末附作者稻叶帆立编后记。
 era: 2017–2021 · Switch Microsite 触控时代
 toc: true
 toc_sticky: true

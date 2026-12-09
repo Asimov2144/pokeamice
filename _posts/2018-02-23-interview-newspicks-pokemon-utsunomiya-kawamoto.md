@@ -9,7 +9,7 @@ tags:
 - '石原恒和'
 - 'NewsPicks'
 original_title: 「ポケモンだから」面白い。ポケモンにすべてを懸ける2人の挑戦
-subtitle: 跨越商业逻辑与创作者感性：前波士顿咨询与强生跨界骨干解密宝可梦公司的组织哲学与永续闪耀机制
+subtitle: 跨越商业逻辑与创作者感性：前博思艾伦与强生跨界骨干谈宝可梦公司的组织哲学与永续机制
 date: '2018-02-23'
 categories: [访谈翻译, 翻译, 访谈整理]
 permalink: /interview-newspicks-pokemon-utsunomiya-kawamoto/
@@ -19,7 +19,7 @@ interview_id: PKMN-0009
 source_name: NewsPicks
 source_url: https://newspicks.com/news/2836245/
 original_link: https://newspicks.com/news/2836245/
-summary: 日本知名财经商业媒体 NewsPicks 对株式会社宝可梦（The Pokémon Company）代表取缔役最高执行责任者（COO）宇都宫崇人与企划负责人河本拓的深度跨界专访。两人分别来自波士顿咨询集团（BCG）与外资医疗巨头强生，分享了从‘对宝可梦一无所知’到‘将一切押注在宝可梦身上’的心路历程。访谈重点探讨：1. 宝可梦公司的本质是‘让宝可梦这一存在永续闪耀光芒的装置’；2. 娱乐产业不能仅靠逻辑推导，无法被数字量化的‘创作者执念与超出期待的惊喜’才是宝可梦的核心灵魂；3. 《Pokémon GO》立项初期的敏锐直觉与自告奋勇加入团队的幕后；4. 面向‘宝可梦原生世代’打造高度包容的异业人才生态。
+summary: 日本商业媒体 NewsPicks 对株式会社宝可梦（The Pokémon Company）首席运营官（COO）宇都宫崇人与商业合作部执行董事河本拓的专访。两人分别来自博思艾伦咨询公司（Booz Allen Hamilton）与外资医疗厂商强生，分享了从“对宝可梦一无所知”到“将一切押注在宝可梦身上”的心路历程。访谈探讨了：1. 株式会社宝可梦的定位是“让宝可梦永续闪耀光芒的装置”；2. 娱乐产业不能仅靠逻辑推导，无法被数字量化的“创作者执着与超出期待的惊喜”才是宝可梦的核心魅力；3. 主动请缨参与《Pokémon GO》项目的幕后经历；4. 面向“宝可梦原生世代”打造接纳多元背景的人才环境。
 entities:
   people:
   - 宇都宫崇人
@@ -27,20 +27,22 @@ entities:
   - 石原恒和
   works:
   - Pokémon GO
+workflow:
+  proofreading: manual-verified
 speakers:
 - name: 宇都宫崇人
-  role: 株式会社宝可梦 代表取缔役 首席运营官（COO）
-  avatar: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/02_utsunomiya_portrait.jpg
+  role: 株式会社宝可梦 首席运营官（COO）
+  avatar: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/05_discussion_scene.jpg
 - name: 河本拓
-  role: 株式会社宝可梦 企划负责人
+  role: 株式会社宝可梦 商业合作部执行董事
   avatar: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/03_kawamoto_portrait.jpg
 - name: NewsPicks（提问）
   role: NewsPicks 采访编辑部
 parallel_items:
 - type: image
   src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/01_hero_utsunomiya_kawamoto.jpg
-  alt: 宇都宫崇人（左）与 河本拓（右）
-  caption: 株式会社宝可梦（The Pokémon Company）COO 宇都宫崇人（左）与企划负责人 河本拓（右）
+  alt: NewsPicks 专访头图：宇都宫崇人（左）与河本拓（右）与宝可梦玩偶合影
+  caption: NewsPicks 专访头图：株式会社宝可梦 COO 宇都宫崇人（左）与商业合作部执行董事河本拓（右）
 - type: heading
   level: 2
   original: 「ポケモンというビジネス」に挑戦したい
@@ -48,50 +50,50 @@ parallel_items:
 - type: dialogue
   speaker: NewsPicks
   original: お二人は、コンサルと外資という、一見「ポケモン」とは無縁の経歴ですが、転職のきっかけは何だったのでしょうか。
-  translation: 两位的履历分别来自咨询公司及外资企业，乍看之下似乎与“宝可梦”毫无关联，那么是什么契机促使你们转职的呢？
+  translation: 两位的履历分别是咨询与外资企业，乍看之下似乎与“宝可梦”毫无关联，转职的契机是什么呢？
   role: question
 - type: dialogue
   speaker: 宇都宫崇人
   original: コンサル時代、同期が転職活動をしていた際に偶然、株式会社ポケモンを知りました。ゲームも映画も数字はすごいのに、実態がよくわからない。
-  translation: 我在咨询公司工作时，偶然通过同期同事的跳槽活动了解到了株式会社宝可梦。虽然游戏和电影的业绩数字都很惊人，但实际状况却鲜为人知。
+  translation: 我在咨询公司工作时，偶然在同期同事跳槽过程中知道了株式会社宝可梦。游戏和电影的业绩数字都很惊人，实际面貌却鲜为人知。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: 「なんなんだ、この会社は？」と思い、面接に行ったら、現在、最高ビジネス責任者（CBO）を務める伊藤憲二郎から「ポケモンの映画は前売り券を買うと特別なポケモンが（ゲームに）もらえる。映画を見ると、そのポケモンが活躍するからますます好きになって、グッズも売れる」という強烈な話をされたんです。
-  translation: “这到底是一家什么公司？”我怀着这样的疑问去面试，结果当时担任首席商务官（CBO）的伊藤宪二郎对我说了一番令人印象深刻的话：“宝可梦的电影，只要买预售票就能在游戏里获得特别的宝可梦。看了电影，那只宝可梦大显身手，你就会越来越喜欢它，周边商品也就卖得动了。”
+  translation: 我带着“这到底是一家什么公司？”的疑问去面试，结果现任首席商务官（CBO）的伊藤宪二郎对我说了一番冲击力很强的话：“买宝可梦电影预售票就能在游戏里获得特别宝可梦。看了电影，那只宝可梦大显身手，观众就会更喜欢它，周边商品也跟着热卖。”
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: ゲームと映画、グッズ販売をすべて結び付けているなんて、純粋に「すごいな」と感じた。それで、ポケモンのことはまったく知らなかったけど、すぐに入社を決めました。
-  translation: 将游戏、电影与周边商品销售全面打通，我当时纯粹觉得“太厉害了”。于是，尽管我对宝可梦一无所知，还是立刻决定加入公司。
+  translation: 把游戏、电影与周边销售全部串联起来，我当时纯粹觉得“太厉害了”。于是，尽管我对宝可梦一无所知，还是立刻决定入职。
   role: answer
 - type: image
   src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/02_utsunomiya_portrait.jpg
-  alt: 宇都宫崇人 肖像
-  caption: 宇都宫崇人：株式会社宝可梦代表取缔役、最高执行责任者（COO）
+  alt: 《宝可梦 太阳·月亮》电影预售券赠送的“小智的皮卡丘”对战实机画面
+  caption: 凭借剧场版预售票即可在游戏中领取的特别宝可梦“小智的皮卡丘”对战画面
 - type: dialogue
   speaker: 河本拓
   original: 私も似たようなものですよ。前職は外資系の医療系メーカーで、海外のeコマースのサービスを日本に導入するプロジェクトに携わっていました。そのプロジェクトが終わったときに、紹介会社から株式会社ポケモンを薦められたんです。
-  translation: 我也差不多。上一份工作是在外资医疗设备厂商，参与将海外电商服务引入日本的项目。那个项目结束后，猎头公司向我推荐了株式会社宝可梦。
+  translation: 我也差不多。上一份工作是在外资医疗厂商，参与将海外电商服务引入日本的项目。项目结束后，猎头向我推荐了株式会社宝可梦。
   role: answer
 - type: dialogue
   speaker: 河本拓
   original: ポケモンはピカチュウぐらいしか知らないうえに、会社の内容もよくわからなかったので、話を聞くだけのつもりで面接を受けました。でも、面接担当者の「将来的にはソフトを世界同時発売して、世界で広報をしたい」という話にピンときたんです。
-  translation: 我对宝可梦的认知仅限于皮卡丘，对公司的具体情况也知之甚少，所以原本只是抱着听听看的心态去参加了面试。但面试官提到“未来希望实现软件全球同步发售，并在全球范围内进行宣传”的想法，让我一下子产生了共鸣。
+  translation: 我对宝可梦只知道皮卡丘，对公司情况也知之甚少，本来只是抱着听听看的心态去面试。但面试官提到“未来希望实现游戏全球同步发售，并在全球同步宣传”，这句话一下子打动了我。
   role: answer
 - type: dialogue
   speaker: 河本拓
   original: 当時のポケモンは、ゲームに関しては日本国内で先行発売し、その後に海外販売をするビジネス形態だったんですよ。それを世界同時に行うのなら私のこれまでの仕事が生かせるし、まさに自分のやりたい仕事だと思い、その瞬間に入社を決めました。
-  translation: 当时的宝可梦在游戏业务上采取的是先在日本国内发售、再推向海外市场的商业模式。如果要将这一流程改为全球同步进行，那我过去的工作经验就能派上用场，这恰恰就是我想做的事。就在那一刻，我决定加入公司。
+  translation: 当时的宝可梦游戏采取先在日本国内发售、随后再推向海外的商业模式。如果要改为全球同步发售，我过往的经验正好能派上用场，这正是我想做的工作。就在那一刻，我决定入职。
   role: answer
 - type: image
   src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/03_kawamoto_portrait.jpg
-  alt: 河本拓 肖像
-  caption: 河本拓：株式会社宝可梦 战略企划负责人
+  alt: 株式会社宝可梦商业合作部执行董事河本拓的个人履历卡片
+  caption: 河本拓：历任强生电商业务，2008年加入株式会社宝可梦，现任商业合作部执行董事
 - type: dialogue
   speaker: 宇都宫崇人
   original: 二人ともポケモンが好きで入社したわけじゃない。チャレンジや夢を面接で語る人たちがいる会社が面白そうだなと感じ、「ポケモンというビジネス」をしている会社に魅力を感じたってことだよね。
-  translation: 两人都不是因为喜欢宝可梦才入职的。他们觉得，那些在面试中谈论挑战和梦想的人聚集的公司看起来很有趣，并且被从事“宝可梦这项业务”的公司所吸引。
+  translation: 我们俩都不是因为喜欢宝可梦才入职的。只是觉得面试时畅谈挑战与梦想的人所在的公司很有趣，被从事“宝可梦这门生意”的公司吸引了呢。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
@@ -144,41 +146,41 @@ parallel_items:
   role: answer
 - type: image
   src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/04_utsunomiya_speaking.jpg
-  alt: 宇都宫崇人 阐述宝可梦组织哲学
-  caption: “宝可梦公司是让宝可梦这一存在永续闪耀光芒的装置”
+  alt: 《Pokémon GO》首支概念宣传片中皮卡丘现身日本街巷的画面
+  caption: 《Pokémon GO》概念宣传片画面：皮卡丘现身现实世界的日本街巷
 - type: dialogue
   speaker: 宇都宫崇人
   original: 今でこそ「Pokémon GO」はすごいプロジェクトだと世間で言われていますが、当時はまったく未知数のプロジェクトでした。エンターテインメントは何が起こるかわからないので、情熱のある人が携わるのが一番いい。
-  translation: 如今，《Pokémon GO》被世人誉为一项了不起的企划，但在当时，它完全是一个未知数。娱乐行业变幻莫测，因此，最有热情的人参与其中才是最好的。
+  translation: 如今世人都称赞《Pokémon GO》是个了不起的项目，但在当时它完全是个未知数。娱乐行业变幻莫测，由怀抱热情的人来参与才是最好的。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: そういう意味で、河本の行動も、河本を参加させる決断をしたことも、正しかったと思います。
-  translation: 从这个意义上说，无论是河本的行动，还是决定让河本参与其中，我认为都是正确的。
+  translation: 从这个意义上说，无论是河本主动请缨，还是我们决定让他加入，都是正确的。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: 私の場合は、株式会社ポケモンならではの特殊な業態に、前職の経験が生きていると思います。国内の社員は約200人ですが、直営小売りや、ライセンスビジネス、映画、ゲームなど、会社の規模の割に多数の業態やビジネスモデルがあるんです。
-  translation: 就我而言，我认为前一份工作的经验在株式会社宝可梦特有的复杂业态中发挥了作用。虽然国内员工仅约200人，但公司规模虽小，却拥有直营零售、授权业务、电影、游戏等多种业态和商业模式。
+  translation: 就我而言，前一份工作的经验在株式会社宝可梦特有的业态中派上了用场。虽然国内员工仅约200人，但相比公司规模，我们拥有直营零售、授权业务、电影、游戏等众多业态和商业模式。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: コンサルティング会社時代は短いスパンでさまざまな業態を担当していたので、それぞれのビジネス構造や、ビジネスの本質の部分などの課題をすぐにつかむことが必要でした。
-  translation: 在咨询公司时代，由于需要在短时间内负责多种业态，我必须迅速把握各项业务的结构及商业本质等课题。
+  translation: 在咨询公司时，需要在短周期内负责多种业态，必须迅速抓住各项业务的商业结构与核心课题。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: その経験があったので、ポケモンのさまざまな業態においても、何が大事かということが早く頭に入りました。
-  translation: 正因为有了那段经历，我很快就能把握住宝可梦各种业务形态中什么是关键。
+  translation: 正因为有这段经历，面对宝可梦的各种业务形态，我也能很快抓住关键所在。
   role: answer
 - type: image
   src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/05_discussion_scene.jpg
-  alt: 访谈对谈现场
-  caption: 跨越逻辑与感性：用超出期待的惊喜缔造宝可梦的世界
+  alt: 株式会社宝可梦首席运营官（COO）宇都宫崇人的个人履历卡片
+  caption: 宇都宫崇人：大学毕业后于博思艾伦咨询公司任职三年，2005年加入株式会社宝可梦，现任 COO
 - type: dialogue
   speaker: NewsPicks
   original: では、逆にどんなことに苦労されましたか。
-  translation: 那么，反过来说，你们在哪些方面遇到了困难呢？
+  translation: 那么反过来，你们遇到过哪些困难呢？
   role: question
 - type: dialogue
   speaker: 宇都宫崇人
@@ -212,8 +214,8 @@ parallel_items:
   role: answer
 - type: image
   src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/06_kawamoto_smiling.jpg
-  alt: 河本拓 畅谈跨界人才融合
-  caption: 河本拓谈异业人才在宝可梦文化中的化学反应
+  alt: 受访时展露笑容的河本拓
+  caption: 受访中畅谈与创作者沟通心得的河本拓
 - type: dialogue
   speaker: 宇都宫崇人
   original: そういう意味では、入社当初「この企画、面白いからいいね」で話が進むことが不思議でした。「コストが安い」とか「確率が高い」ではなく、判断基準が「面白そう」。
@@ -237,12 +239,12 @@ parallel_items:
 - type: dialogue
   speaker: 河本拓
   original: もちろん、成功の確率を上げるためのロジックは組んでいますけどね。後々、失敗の経験によって新しい商品が生み出されていることもあります。
-  translation: 当然，我们也在构建提高成功概率的逻辑。不过，后来的失败经验有时也会催生出新的商品。
+  translation: 当然，我们也会搭建提升成功概率的逻辑。而且有时，失败的经验反而会在日后催生出新商品。
   role: answer
 - type: heading
   level: 2
   original: 株式会社ポケモンは、ポケモンのためにある
-  translation: 株式会社宝可梦，是为宝可梦而存在的。
+  translation: 株式会社宝可梦为宝可梦而存在
 - type: dialogue
   speaker: NewsPicks
   original: 「ポケモン」というひとつのブランドで、ゲーム、アニメ、映画……とさまざまなエンターテインメントを展開する株式会社ポケモンは、聞けば聞くほど特殊な会社ですね。
@@ -271,7 +273,7 @@ parallel_items:
 - type: dialogue
   speaker: 宇都宫崇人
   original: でも、「私たちはポケモンにすべてを懸ける」という話をされて、「よし、乗った！」と思いました。そして、そういう覚悟を持って働いてきました。
-  translation: 但听到您说“我们要把一切都押在宝可梦上”，我心想“好，我加入！”。之后，我就带着这样的决心投入了工作。
+  translation: 但对方告诉我“我们把一切都押在宝可梦上”，我心想“好，我干了！”，之后便一直怀着这样的觉悟工作至今。
   role: answer
 - type: dialogue
   speaker: 河本拓
@@ -280,8 +282,8 @@ parallel_items:
   role: answer
 - type: image
   src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/07_closing_duo.jpg
-  alt: 宇都宫崇人与河本拓结语合影
-  caption: “正因为唯有宝可梦，所以才有趣。将一切赌在宝可梦身上的挑战者们。”
+  alt: 访谈现场对坐交谈的河本拓（左）与宇都宫崇人（右）
+  caption: 访谈现场对坐交谈的河本拓（左）与宇都宫崇人（右）
 - type: dialogue
   speaker: 宇都宫崇人
   original: 常に前進する技術と社会に合わせて、株式会社ポケモンも変化し続けなければならないとも思っています。それが、「ポケモン」が生き残っていくことにつながる。難しいことですけどね。
@@ -300,32 +302,32 @@ parallel_items:
 - type: dialogue
   speaker: 宇都宫崇人
   original: 今の若手の人たちは、子どものときからポケモンに親しんでいる、いわば「ポケモンネイティブ世代」です。
-  translation: 现在的年轻一代从小便与宝可梦为伴，可谓“宝可梦原生世代”。
+  translation: 现在的年轻一代从小便熟悉宝可梦，可以说是“宝可梦原生世代”。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: 世界中に散らばっているポケモンネイティブの異業種の人たちが、これまでポケモンとは縁がなかった意外なものを掛け合わせてくれると、もっと面白いことが起きるでしょう。予想を超える掛け算を目指してほしいですね。
-  translation: 散布于世界各地的宝可梦原生世代，来自不同行业的人们，若能与我们此前未曾涉足的意外领域相互融合，必将催生更多妙趣横生的创意。我们期待能够见证超越想象的乘法效应。
+  translation: 散布在世界各地、身处各行各业的宝可梦原生世代，如果能把过去与宝可梦毫无渊源的意外元素融合进来，一定会诞生更有趣的事物。期待大家实现超越想象的乘法效应。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: 実際、多様性は受容できる会社なので、ゲームやキャラクターコンテンツ以外からも、多種多様な人材が集まっています。世界中から魅力的な仕事も集まってきます。
-  translation: 实际上，我们公司能够接纳多样性，因此除了游戏和角色内容之外，也汇聚了来自各种背景的人才。世界各地富有吸引力的工作机会也纷至沓来。
+  translation: 实际上，我们公司能够接纳多样性，因此除了游戏和角色内容之外，也汇聚了各种背景的人才，来自世界各地的精彩合作机会也纷至沓来。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: ポケモンに興味がなくても、私たちのように働けますし、入ったら絶対好きになるので安心してください（笑）。
-  translation: 即使对宝可梦没有兴趣，也能像我们一样工作，而且一旦加入，肯定会喜欢上的，所以请放心（笑）。
+  translation: 即使对宝可梦不感兴趣，也能像我们一样工作，而且进来之后肯定会喜欢上的，请放心（笑）。
   role: answer
 - type: dialogue
   speaker: 宇都宫崇人
   original: そうそう、今、河本はみんながわくわくするようなプロジェクトを責任者として進めているので、発表のタイミングをお楽しみに。
-  translation: 是的，目前河本正作为负责人推进一个让大家兴奋不已的项目，敬请期待发布时机。
+  translation: 对了，目前河本正作为负责人推进一个让人兴奋的项目，敬请期待公布之日。
   role: answer
 - type: narrative
   original: （編集：大高志帆　構成：相川いずみ　撮影：露木聡子）
-  translation: （编辑：大高志帆　构成：相川いずみ　摄影：露木聪子）
-interviewee: NewsPicks, 宇都宫崇人, 河本拓
+  translation: （编辑：大高志帆　构成：相川泉　摄影：露木聪子）
+interviewee: 宇都宫崇人, 河本拓
 source:
   title: NewsPicks
   url: https://newspicks.com/news/2836245/

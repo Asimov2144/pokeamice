@@ -20494,8 +20494,8 @@ quotes:
   speaker: 杉中克考
   reported: false
   kind: quote
-  hook: 杉中克考：害羞喊不出Aloha，后来提议引入「阿罗拉！」
-  zh: 游戏中的问候礼仪正是这种执念的体现。经典的“阿罗拉！”问候语，正是我们前往夏威夷实地取材采风时亲身体验到的“Aloha！”演化而来的。一开始我自己因为害羞，怎么也喊不出口（笑）。但一旦习惯了那里的热情氛围，便能极度自然欢快地跟当地人互致“Aloha！”了。我很想把这种纯粹的情感共鸣原汁原味地移植到游戏中，因此极力提议引入了“阿罗拉！”这一问候礼节。
+  hook: 杉中克考：害羞喊不出“阿罗哈”，后来提议引入“阿罗拉！”
+  zh: 游戏内的问候语等处也融入了这样的讲究。“阿罗拉！”这句问候，就是根据去夏威夷取材时体验到的“阿罗哈！”设想出来的。我自己比较腼腆，一开始实在不好意思喊出来（笑）。但习惯之后就能兴致勃勃地喊出“阿罗哈！”了。我想把这种感觉原样放进游戏里，于是提议加入“阿罗拉！”这句问候。
   ja: ゲーム内の挨拶などにも、そうしたこだわりを取り入れました。「アローラ！」という挨拶は、ハワイに取材に行ったときに体験した、「アロハー！」から考案しています。自分は気恥ずかしくて、最初はなかなかできなかったのですけれども（笑）。でも、慣れてくるとノリノリで「アロハー！」と言えるようになって。この感覚をそのままゲームに落とし込みたいと考えまして、「アローラ！」という挨拶を入れ込むことを提案しました。
   lang: ja
   year: 2018
@@ -20519,7 +20519,7 @@ quotes:
   reported: false
   kind: quote
   hook: 杉中克考：露莎米奈因提前遇到究极调查队而改变行动
-  zh: 不仅是前面提到的哈乌，实际上登场人物的原初性格设定我们分毫未改。那么究竟改变的是什么呢？是围绕在他们身旁的客观局势。以露莎米奈为例，正是由于她提前与来自异界的“究极调查队”相遇，其行为准则发生了翻天覆地的转变。在前作中，露莎米奈在孤身接触究极之洞的过程中被虚无伊德的毒素与执念吞噬，引发了灾难性的暴走；而在《US·UM》中，她凭借从究极调查队处获取的前沿知识与光芒丧失的情报，采取了主动守护阿罗拉的决断。只要故乡群岛面临的灭顶之灾迫在眉睫，她便会以守护者的姿态优先挺身对抗危机。
+  zh: 前面提到的哈乌也是如此，其实我们并没有改动登场人物的性格设定，改变的是他们所处的境遇。以露莎米奈为例，与究极调查队的相遇让她的行动理念发生了巨大变化。在《宝可梦 太阳·月亮》中，露莎米奈在接触究极之洞的过程中引发了大麻烦；而在《宝可梦 US·UM》里，她从究极调查队得知了关于究极之洞的知识，从而采取了不同的行动。只要阿罗拉地区迫在眉睫的危机摆在眼前，她就会优先应对这一危机。
   ja: 前述のハウもそうなのですが、じつは登場人物たちの性格付けを変えているわけではないのです。では何が変わったのかというと、彼らを取り巻く状況です。ルザミーネの場合、ウルトラ調査隊との出会いによって行動理念が大きく変化します。『ポケモン サン・ムーン』のルザミーネは、ウルトラホールとの関わりの中で大きなトラブルを引き起こしますが、『ポケモン US・UM』では、ウルトラ調査隊から得られたウルトラホールの知識によって違う行動を取るようになる。アローラ地方に危機が迫っているという事態が間近にある限り、彼女はそちらへの対処を優先します。
   lang: ja
   year: 2018
@@ -20527,8 +20527,8 @@ quotes:
   publication: ファミ通.com
   title: Fami通《宝可梦 究极之日·究极之月》主创剧透解密：总监岩尾和昌与主编剧杉中克考详谈阿罗拉“核心”剧情与平行世界可能性
   score: 4
-  why: 说明US·UM中角色性格未变，改变的是客观局势，露莎米奈从暴走转为主动守护阿罗拉。
-  more: 岩尾和昌在下一句将这一重构称为「另一个可能性的世界」的具象化体现。
+  why: 说明《宝可梦 US·UM》中角色性格未变，改变的是所处境遇：露莎米奈与究极调查队相遇后得知究极之洞的知识，优先应对阿罗拉危机。
+  more: 岩尾和昌在下一句提到，这种对露莎米奈的刻画正体现了“另一个可能性的世界”。
   people:
   - 岩尾和昌
   - 杉中克考
@@ -20545,8 +20545,8 @@ quotes:
   speaker: 杉中克考
   reported: false
   kind: quote
-  hook: 杉中克考：先定主干框架，再像搭积木般编入新玩法
-  zh: 在《宝可梦 US·UM》的开发中，我们是先稳固确立宏观主干框架与世界观底线，随后根据策划与程序部门新研发加入的各种微观趣味玩法，如同搭积木般将其天衣无缝地串联并编织进故事脉络之中。在 GAME FREAK 内部，即便是同属于《宝可梦》正作，各个开发梯队的制作方法论也各具匠心。
+  hook: 杉中克考：先定大框架，再把新玩法串联进剧本
+  zh: 《宝可梦 US·UM》是先定好大的框架，再把陆续追加的各项玩法细节巧妙地串联进去，以此推进剧本创作。不过即便同为《宝可梦》系列，具体做法也因作品而异。
   ja: 『ポケモン US・UM』の場合は、大枠の部分はあらかじめ固めて、そこから新たに追加される細かい遊びをうまくつなげていくという流れでストーリーを決めていきました。そこは、同じ『ポケモン』でも、タイトルによってやりかたはそれぞれですが。
   lang: ja
   year: 2018
@@ -20554,8 +20554,8 @@ quotes:
   publication: ファミ通.com
   title: Fami通《宝可梦 究极之日·究极之月》主创剧透解密：总监岩尾和昌与主编剧杉中克考详谈阿罗拉“核心”剧情与平行世界可能性
   score: 4
-  why: 披露US·UM剧本构建流程：先确立宏观框架与世界观，再根据策划与程序部门的新玩法串联故事。
-  more: 同句提到GAME FREAK内部各开发梯队制作方法论各具匠心。
+  why: 披露《宝可梦 US·UM》剧本构建流程：先定好大框架，再把陆续追加的各项玩法细节巧妙串联进去。
+  more: 同句补充，即便同为《宝可梦》系列，具体剧本做法也因作品而异。
   people:
   - 岩尾和昌
   - 杉中克考
@@ -20646,8 +20646,8 @@ quotes:
   speaker: 宫下尚生
   reported: false
   kind: question
-  hook: 为什么《名侦探皮卡丘》里没有宝可梦球？
-  zh: 宝可梦球在《名侦探皮卡丘》的世界里并非不可思议，但作为侦探故事中的道具，它实在太方便了（笑）。作为诡计来说，简直就成了无所不能……
+  hook: 为什么《名侦探皮卡丘》里没有精灵球？
+  zh: 精灵球在《名侦探皮卡丘》的世界里并非不可思议，但作为侦探故事中的道具，它实在太方便了（笑）。作为诡计来说，简直就成了无所不能……
   ja: モンスターボールは、『名探偵ピカチュウ』の世界にあっても不思議ではないのですが、探偵ものに出てくる道具としてはちょっと便利すぎるのです（笑）。トリックとしては、なんでもありになってしまうといいますか……。
   lang: ja
   year: 2018
@@ -20655,7 +20655,7 @@ quotes:
   publication: ファミ通.com
   title: Fami通专访《名侦探皮卡丘》主创：热爱咖啡的大叔皮卡丘与人类宝可梦共生莱姆市
   score: 5
-  why: 宫下尚生解释宝可梦球在侦探故事中过于方便，会变成无所不能的诡计道具，因此刻意不让它出场。
+  why: 宫下尚生解释精灵球在侦探故事中过于方便，会变成无所不能的诡计道具，因此刻意不让它出场。
   more: 同一段还提到游戏开头的长尾怪手情节用番茄酱代替流血，见第36句。
   people:
   - 阵内弘之
@@ -20693,7 +20693,7 @@ quotes:
   reported: false
   kind: quote
   hook: 宫下：全语音CG动画的宝可梦游戏，本作是首次
-  zh: 是的。作为日语作品也是首次尝试，但有趣的是，英语版的语音也同时进行了全语音收录。字幕切换和语音切换可以分别进行，实际上即使是日语版软件，也能用英语语音来游玩哦。
+  zh: 是的。在日语配音方面也是首次尝试，而有趣的是，我们也同时完整收录了英语版全语音。字幕切换和语音切换可以分开设置，实际上即使是日版游戏，也能用英语语音来游玩哦。
   ja: そうですね。日本語としても初めての試みなのですが、おもしろいのが同時に英語版の音声もフルボイスで収録していることです。字幕の切り替えと音声の切り替えが別々にでき、じつは日本語版のソフトでも英語版音声で遊べるんですよ。
   lang: ja
   year: 2018
@@ -20716,7 +20716,7 @@ quotes:
   reported: false
   kind: quote
   hook: 杉森建：支持Super Game Boy后，每只宝可梦只加一种颜色
-  zh: 在游戏开发末期，决定支持Super Game Boy这台能把Game Boy画面显示在电视机上玩的硬件。使用这台硬件，原本在Game Boy上只能黑白显示的宝可梦，可以只加上一种颜色来显示。于是，我们为每只宝可梦设定了颜色，基本上是按属性色，或者说用容易表现类型的颜色来分配。不只是皮卡丘，《红·绿》当时的官方美术图全都是基于像素图绘制的，所以黄色的皮卡丘官方美术图就诞生了。
+  zh: 游戏开发末期，我们决定支持Super Game Boy——也就是能把Game Boy画面投到电视上玩的外设。有了它，原本在Game Boy上只能黑白显示的宝可梦就能各加上一种颜色。于是我们给每只宝可梦分配了颜色，基本是按属性色、挑一眼就能看出属性的颜色来定。不止皮卡丘，《红·绿》时期的官方插画全都以像素图为蓝本绘制，黄色的皮卡丘官方插画就这样诞生了。
   ja: ゲーム開発末期に、スーパーゲームボーイという、テレビにゲームボーイの画面を映して遊べるハードに対応することになりました。このハードを使うと、ゲームボーイだとモノクロ表示だったポケモンに１色だけ色を付けて表示することができたんです。そこで、それぞれのポケモンに色を設定していったのですが、基本的には属性色というか、タイプを表現するわかりやすい色を当てることになりました。ピカチュウに限らず、『赤・緑』当時の公式アートは、すべてドット絵を元にして描いていましたので、黄色のピカチュウの公式アートが誕生したというわけです。
   lang: ja
   year: 2018
@@ -20744,7 +20744,7 @@ quotes:
   reported: false
   kind: quote
   hook: 杉森建：内部问卷中皮卡丘遥遥领先
-  zh: 把已经完成的像素图宝可梦打印出来，做了个“在这些里面你喜欢哪只宝可梦？”的问卷调查，结果皮卡丘遥遥领先。这个问卷调查是为了在游戏容量限制下筛选要登场的宝可梦。
+  zh: 我们把画好的宝可梦像素图全打印出来，在内部做了一次问卷：“这一排里你最喜欢哪只？”结果皮卡丘一骑绝尘。这份问卷原本是为了在卡带容量有限的情况下，筛选哪些宝可梦能放进游戏。
   ja: 出来上がっていたドット絵のポケモンをプリントして「一覧の中でどのポケモンが好き？」ってアンケートをとったら、ピカチュウが断トツだったんです。このアンケートは、ゲームの容量制限で登場させるポケモンを取捨選択するためのアンケートでした。
   lang: ja
   year: 2018
@@ -20771,7 +20771,7 @@ quotes:
   reported: false
   kind: quote
   hook: 西野弘二：因为太喜欢皮卡丘，把出现率设得很低
-  zh: 其实我太喜欢皮卡丘了，希望玩家“不要轻易找到它”，就把“常青森林”里的出现率设得很低，让它不容易被发现（笑）。
+  zh: 其实我当时太喜欢皮卡丘了，不想让玩家那么轻易就遇到它，就故意把它在常青森林的出现率调得很低，藏得很难找（笑）。
   ja: 実は僕がピカチュウのことが好きすぎたので、プレイヤーの方に「簡単に見つけてほしくない」と思って、「トキワのもり」での出現率を低く設定して、見つかりにくくしたんですよ（笑）。
   lang: ja
   year: 2018
@@ -20822,7 +20822,7 @@ quotes:
   reported: true
   kind: quote
   hook: 彩虹火箭队来自主人公战败的平行世界
-  zh: 他们来自主人公（玩家）不存在，或是主人公战败了的平行世界，因此还设定了各自拥有传说的宝可梦这一背景故事。核心人物是坂木，但其他老大未必都服从他。是各自的思维方式与坂木的邪恶气场产生了共鸣，才结成了这样的组织。
+  zh: 他们来自主角（玩家）不存在、或主角战败的平行世界，因此还设定了各自拥有传说的宝可梦这一背景故事。核心人物是坂木，但其他首领未必都服从他，而是各自的理念与坂木的邪恶气场产生共鸣，才结成了这一组织。
   ja: 彼らは主人公（プレイヤー）が存在しない，あるいは主人公が負けてしまったパラレルワールドからやってきているので，それぞれが伝説のポケモンを持っているというバックストーリーも設定されている。中心的な存在はサカキだが，ほかのボス達は必ずしも彼に従っているわけではない。それぞれの考え方がサカキの悪のオーラに同調したことで，このような組織が結成されたのだ。
   lang: ja
   year: 2018
@@ -20869,11 +20869,11 @@ quotes:
 - id: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music#50
   post: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music
   segment: 50
-  speaker: 增田顺一
-  reported: false
+  speaker: null
+  reported: true
   kind: quote
-  hook: 大森：增田说「那个」我能立刻理解
-  zh: 对于增田先生的这一特点，大森先生表示：“增田先生说的‘那个’指的是什么，我能立刻理解，这是我的特技。”例如，当增田先生在游戏中反复进出房门时，大森先生能马上察觉他在意什么，并将房门切换画面的时间缩短0.1秒，这展示了他们之间的默契配合。他一边说着“这样每个人的生命就能延长0.1秒”，“而且游戏里门也很多”，一边继续解释系统：“《宝可梦》在后台经常预载下一组数据。”
+  hook: 大森：增田说“那个”我能立刻领会
+  zh: 对于增田先生的这一特点，大森先生表示：“增田先生说‘那个’时指代什么，我能立刻领会，这是我的特技。”例如，当增田先生在游戏中反复进出房门时，大森先生能立刻察觉他在意什么，并将房门切换的黑屏时间缩短0.1秒，展现了两人心照不宣的默契。增田先生一边打趣说“这样大家的生命就能多出0.1秒嘛”、“而且游戏里门也多嘛”，一边继续谈起系统机制：“《宝可梦》常常会在后台预载下一批数据。”
   ja: そんな増田氏の特徴に対して大森氏は「増田さんが"アレ”と言ったことがなにか、即座に理解できるのが僕の特技です」と。たとえば、増田氏がゲーム内でドアの出入りを何度も何度もくり返し始めたら、なにを気にしているのかすぐに察してドアの暗転を0.1秒短くするという、ツーカーっぷりの例を教えてくれた。「それでみんなの人生がO.1秒長くなるからね」、「ドアも多いしね」などと言いつつ、「『ポケモン』はバックグラウンドでつぎのデータを読み込んでいることが多い」とシステムについての話を続けた。
   lang: ja
   year: 2018
@@ -20896,8 +20896,8 @@ quotes:
   speaker: null
   reported: true
   kind: question
-  hook: Switch 版今日配信，手机版为何要等到 6 月底？
-  zh: 如前所述，本作将面向Nintendo Switch及智能手机（iOS/Android）平台推出，其中Nintendo Switch版自今日5月30日起已在任天堂eShop开始配信。此外，iOS/Android版计划于6月底配信。需要注意的是，双方的游戏数据无法相互继承，请提前知悉。
+  hook: Switch 版今日开放下载，手机版为何要等到 6 月底？
+  zh: 如前所述，本作将面向 Nintendo Switch 及智能手机（iOS/Android）平台推出，其中 Nintendo Switch 版自今日5月30日起已在任天堂 eShop 开放下载，iOS/Android 版则计划于6月底上线。需要注意的是，两个平台的游戏存档无法互通继承，请提前留意。
   ja: 先述の通り、本作はNintendo Switchおよびスマートフォン（iOS/Android）向けに提供されるが、Nintendo Switch版に関しては本日5月30日よりニンテンドーeショップでの配信がスタート。また、iOS/Android版については6月末に配信予定だ。なお、お互いのプレイデータを引き継ぐことはできない点は予め注意しておこう。
   lang: ja
   year: 2018
@@ -20905,8 +20905,8 @@ quotes:
   publication: Gamer.ne.jp
   title: 《宝可梦 探险寻宝》与《Let's Go！皮卡丘·伊布》新作发布会现场深度全记录与主创访谈
   score: 4
-  why: 《宝可梦 探险寻宝》Switch 版 5 月 30 日起在任天堂 eShop 配信，iOS/Android 版计划 6 月底，且双方数据无法相互继承。
-  more: 本作由 GAME FREAK 为智能手机及 Switch 平台开发，监制为大森滋。
+  why: 《宝可梦探险寻宝》Switch 版 5 月 30 日起在任天堂 eShop 开放下载，iOS/Android 版计划 6 月底上线，且两个平台存档无法互通继承。
+  more: 本作由 GAME FREAK 为智能手机及 Switch 平台开发，监修为大森滋。
   people:
   - 石原恒和
   - 增田顺一
@@ -20932,7 +20932,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田顺一：把《Pokémon GO》投球玩法回馈到系列
-  zh: 本作总监增田顺一首先介绍了《宝可梦 Let’s Go! 皮卡丘／Let’s Go! 伊布》的开发经过。他们把《Pokémon GO》中投球捕捉宝可梦的玩法带回《宝可梦》系列，以1998年在 Game Boy 发售的《宝可梦 皮卡丘》为基础，结合《Pokémon GO》容易上手的特点，再发挥 Nintendo Switch 的独有功能，由此制作出这款游戏。
+  zh: 本作总监增田顺一首先介绍了《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》的开发经过。他们把《Pokémon GO》中投球捕捉宝可梦的玩法带回《宝可梦》系列，以1998年在 Game Boy 发售的《宝可梦 皮卡丘》为基础，结合《Pokémon GO》容易上手的特点，再发挥 Nintendo Switch 的独有功能，由此制作出这款游戏。
   ja: まずは本作のディレクターを務める増田順一氏が、ボールを投げる遊びを取り入れた「Pokémon GO」の要素を、「ポケットモンスター」側に還元させるかたちで作ったと、「ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ」の開発経緯を語る。1998年にゲームボーイソフトとして発売された「ポケットモンスター ピカチュウ」に、「Pokémon GO」が持つ間口の広さ、そしてNintendo Switchならではの機能を活かすという新たな着想を得て作られたのが、本作というわけだ。
   lang: ja
   year: 2018
@@ -20962,7 +20962,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田顺一：还有一款完全新作正在开发中
-  zh: 随后，增田顺一再次登台，提到本作的目标是打造“大家的宝可梦”，并表示“希望众多玩家能够游玩”。接着，他在现场透露，除了此次公布的两款作品外，还有一款完全新作正在开发中，目标是在2019年下半年发售。此次仅报告了该作正在开发中，但据称GAME FREAK正集结创意全力投入开发。
+  zh: 随后，增田顺一再次登台，提到本作的目标是打造“大家的宝可梦”，并表示“希望众多玩家能够游玩”。接着，他在现场透露，除了此次公布的两款作品外，还有一款完全新作正在开发中，目标是在2019年下半年发售。此次仅报告了该作正在开发中，但据称 GAME FREAK 正集结创意全力投入开发。
   ja: その後、再び登壇した増田氏から、本作で目指したのは“みんなのポケットモンスター”であることに触れ、「たくさんの人にプレイしてもらえることを祈っています」とコメント。そしてその場で、今回発表した2タイトルとは別の完全新作を開発中で、2019年後半の発売を目指していることに言及。今回は開発中であることの報告のみということだが、ゲームフリークのクリエイティブを結集して開発に取り組んでいるということだ。
   lang: ja
   year: 2018
@@ -20971,7 +20971,7 @@ quotes:
   title: 《宝可梦 探险寻宝》与《Let's Go！皮卡丘·伊布》新作发布会现场深度全记录与主创访谈
   score: 5
   why: 发布会现场首次透露除已公布两款作品外，GAME FREAK 另有一款完全新作，目标 2019 年下半年发售。
-  more: 同场公布的《宝可梦 探险寻宝》与《Let's Go！皮卡丘·伊布》均由 GAME FREAK 开发。
+  more: 同场公布的《宝可梦探险寻宝》与《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》均由 GAME FREAK 开发。
   people:
   - 石原恒和
   - 增田顺一
@@ -20994,7 +20994,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：澳大利亚一天下载150万
-  zh: 比如说，澳大利亚人口只有2000万，但一天之内下载量就达到了150万。
+  zh: 打个比方，澳大利亚是一个人口 2000 万的地区，结果一天之内就达到了 150 万次下载。
   ja: というのはたとえば、オーストラリアは人口が2000万人の地域なのに、1日で150万ダウンロードという数字なんですよ。
   lang: ja
   year: 2018
@@ -21002,7 +21002,7 @@ quotes:
   publication: 电ファミニコゲーマー (Denfaminicogamer)
   title: '[访谈翻译] 电玩志三巨头对谈：石原恒和 × 川岛优志 × 增田顺一谈《Pokemon GO》奇迹与现实交汇'
   score: 5
-  why: 用具体数字说明《宝可梦GO》上线首日下载量远超预期，是理解后续服务器危机的起点。
+  why: 用具体数字说明《Pokémon GO》上线首日下载量远超预期，是理解后续服务器危机的起点。
   more: 同篇第22句石原提到基于这个数字预测发展是否合适。
   people:
   - 石原恒和
@@ -21023,7 +21023,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：不让飞机着陆，飞行中换引擎
-  zh: 然而，Niantic的工程师们却不这样做——他们持续挑战着一种高难度的做法，即“绝对不让飞机着陆，而是在飞行中更换引擎”。
+  zh: 可 Niantic 的工程师偏不这么做——他们一直坚持着近乎特技般的操作：“绝不让飞机迫降，边飞边换引擎就行了。”
   ja: ところが、ナイアンティックのエンジニアは、そうしない──「絶対に飛行機は着陸させない。運行させながら、エンジンを取り換えればいいんだ」というアクロバティックな取り組みに挑み続けていました。
   lang: ja
   year: 2018
@@ -21052,7 +21052,7 @@ quotes:
   reported: false
   kind: quote
   hook: 石原：愚人节企划播放4500万次
-  zh: 他策划提出的愚人节玩笑“宝可梦挑战”最终播放量达到了约4500万次。这产生了巨大的影响，也正是在这里，首次浮现出“在现实地点捕捉宝可梦”这种玩法的可能性。
+  zh: 他策划提出的愚人节玩笑“宝可梦挑战”最终收获了约 4500 万次播放，反响极大，也正是以此为契机，“在真实地点捕捉宝可梦”的玩法构想才首次浮现出来。
   ja: 彼の企画提案したエイプリルフールジョーク「ポケモンチャレンジ」も、最終的に4500万回ほど再生されました。 それは非常に大きなインパクトで、ここで初めて「実際に現実の場所で、ポケモンを捕まえる」という遊びの可能性が浮上してきました。
   lang: ja
   year: 2018
@@ -21081,7 +21081,7 @@ quotes:
   reported: false
   kind: quote
   hook: 川岛：红白机约1250款游戏合计只有256MB
-  zh: 我还曾出于兴趣，把红白机（Famicom）发售过的全部游戏的数据量加起来算了一遍（笑）。大约一千二百五十款游戏，加起来居然也就能装进256MB。
+  zh: 我还曾出于兴趣，把红白机（Famicom）发售过的全部游戏的数据量加起来算了一遍（笑）。大约 1250 款游戏，加起来居然也就能装进 256MB。
   ja: ちなみに、僕は趣味でファミコンの今まで発売された全ソフトののデータ容量を足す計算をしてみたことがあるのですが（笑）、たぶん1250タイトルくらいで256メガバイトに収まってしまうくらいです。
   lang: ja
   year: 2018
@@ -21144,7 +21144,7 @@ quotes:
   publication: 电玩志
   title: 电ファミ访谈：石原恒和、川岛优志与增田顺一谈《Pokémon GO》的创作原点与现实体验（第3页）
   score: 4
-  why: 石原恒和指出《宝可梦 GO》依赖的技术成熟时机，说明游玩方式成立需要特定条件。
+  why: 石原恒和指出《Pokémon GO》依赖的技术成熟时机，说明游玩方式成立需要特定条件。
   more: 同篇川岛优志提到《Ingress》也是在GPS精度达到能玩游戏的程度时登场。
   people:
   - 增田顺一
@@ -21165,7 +21165,7 @@ quotes:
   reported: false
   kind: quote
   hook: 西田敦子：设计时尽可能减少部件数量
-  zh: 就是“尽可能减少部件数量”吧。不是弄得繁复堆砌，而是只添加一个具有特征性的部件。这样一来，即使在涂成剪影的时候也能通过轮廓辨认出来，不是吗？这一点我是有意识地在做的。
+  zh: 那就是“尽量精简部件”。不要堆砌过多装饰，只加上一个标志性部件。这样一来，就算涂黑成剪影，也能一眼凭轮廓认出来，对吧？这一点我一直很注意。
   ja: 「出来るだけパーツを少なくする」ということですね。ゴテゴテさせるのではなく、特徴的なパーツを一つだけ加えるようにする。そうすると、塗りつぶした時にもちゃんとシルエットで分かるじゃないですか。そういうことは意識していますね。
   lang: ja
   year: 2018
@@ -21174,9 +21174,10 @@ quotes:
   title: FUN'S PROJECT 独家对谈：皮卡丘之母西田敦子 × 中川翔子角色设计特辑——从大福饼、松鼠颊囊到点阵原画与女性创作者心得
   score: 4
   why: 讲出她角色设计的一条具体方法：只添加一个特征性部件，使宝可梦在剪影状态下也能被辨认。
-  more: 第32句中川翔子接话说「只看剪影就能知道是哪只宝可梦」，并提到「剪影猜谜」。
+  more: 第32句中川翔子接话说“只看剪影就能知道是哪只宝可梦”，并提到“剪影猜谜”。
   people:
   - 西田敦子
+  - 中川翔子
   works:
   - 宝可梦 红·绿
   - 宝可梦 X·Y
@@ -21192,7 +21193,7 @@ quotes:
   reported: false
   kind: quote
   hook: 西田敦子：风妖精是从成吉思汗烤肉诞生的
-  zh: 我想应该是的（笑）。另外，说到食物，我特别喜欢成吉思汗烤肉，风妖精就是从那里诞生的（笑）。
+  zh: 应该有写（笑）。说到吃的，我特别爱吃成吉思汗烤羊肉，风妖精就是从那儿诞生的（笑）。
   ja: そうだったと思います（笑）あと、食べ物でいうと私はジンギスカンが大好きで、そこからエルフーンが生まれたり（笑）
   lang: ja
   year: 2018
@@ -21201,9 +21202,10 @@ quotes:
   title: FUN'S PROJECT 独家对谈：皮卡丘之母西田敦子 × 中川翔子角色设计特辑——从大福饼、松鼠颊囊到点阵原画与女性创作者心得
   score: 4
   why: 给出一个具体的设计灵感来源，说明她的宝可梦构思常来自日常食物与家中物品，而非外出取材。
-  more: 第53句她说罗丝雷朵是看着家里的百合花想到的；第59句说六尾、九尾与《小狐狸海伦》有关。
+  more: 第53句她说裙儿小姐是看着家里的百合花想到的；第59句说六尾、九尾与《小狐狸海伦》有关。
   people:
   - 西田敦子
+  - 中川翔子
   works:
   - 宝可梦 红·绿
   - 宝可梦 X·Y
@@ -21216,7 +21218,7 @@ quotes:
   reported: false
   kind: quote
   hook: 西田敦子：进GAME FREAK前画过像素画
-  zh: 于是我开始在广告传单的背面画战队英雄的插画。等回过神来，已经迷上了“像素画”。《勇者斗恶龙》里登场的角色像素画实在太精彩了，我当时想着“要是能画出那样的画就好了”。所以在进入GAME FREAK之前，我也做过绘制像素画的工作。
+  zh: 于是我开始在广告传单背面画战队插画，不知不觉就迷上了“像素画”。《勇者斗恶龙》里的角色像素画实在精彩，让我心生向往：“要是也能画出那样的作品就好了。”所以在加入GAME FREAK之前，我也从事过绘制像素画的工作。
   ja: それで広告チラシの裏などに、戦隊モノのイラストを描くようになって。気がついたら「ドット絵」にハマっていましたね。『ドラゴンクエスト』に登場するキャラの「ドット絵」とか素晴らしくて、「あんな絵が描けたらいいな」と思っていました。なのでゲームフリークに入社する前は、ドット絵を描く業務もやっていたんです。
   lang: ja
   year: 2018
@@ -21225,9 +21227,10 @@ quotes:
   title: FUN'S PROJECT 独家对谈：皮卡丘之母西田敦子 × 中川翔子角色设计特辑——从大福饼、松鼠颊囊到点阵原画与女性创作者心得
   score: 5
   why: 披露西田敦子在加入GAME FREAK之前就做过绘制像素画的工作，把她的职业起点与后来宝可梦的点阵设计连了起来。
-  more: 同一段还提到她因《勇者斗恶龙》的像素画而迷上像素画；后文第87句她称像素画是「用有限颜色和线条创造角色」的原点。
+  more: 同一段还提到她因《勇者斗恶龙》的像素画而迷上像素画；后文第87句她称像素画是“用有限颜色和线条创造角色”的原点。
   people:
   - 西田敦子
+  - 中川翔子
   works:
   - 宝可梦 红·绿
   - 宝可梦 X·Y
@@ -21240,9 +21243,9 @@ quotes:
   reported: false
   kind: quote
   hook: 西田：雷丘之后还有进化形态戈洛丘
-  zh: “不，没有。我被要求让它的最终形态看起来强大。没错，当时雷丘之后还有一个进化形态。它的名字叫戈洛丘。它长着尖牙和角，看起来像雷神。”
+  zh: 没有呢，只是说最终形态要看起来很强。没错，当时雷丘后面还有一个进化形态，名字叫“戈洛丘”。它长着尖牙和角，看上去像雷神一样。
   ja: “No, I wasn't. I was told to make its final form look strong. That's right, there was an evolved form after Raichu at the time. Its name was Gorochu. It had fangs and horns and looked like a god of thunder.”
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-07-26'
   publication: Pokemon.com 官方特辑
@@ -21268,9 +21271,9 @@ quotes:
   reported: false
   kind: quote
   hook: 杉森：内部调查压倒性胜者是皮卡丘
-  zh: “我把完成的宝可梦点阵图打印出来，问大家：‘你最喜欢哪只宝可梦？’这次调查的压倒性胜者是皮卡丘。进行这次调查的原因是为了在游戏容量有限的情况下，筛选出哪些宝可梦会出现在游戏中。”
+  zh: 我把画好的宝可梦点阵图打印出来问大家：“你最喜欢哪只宝可梦？”这次调查的压倒性冠军就是皮卡丘。做这份调查本来是为了在有限的游戏容量里筛选出场宝可梦。
   ja: “I printed out the completed dot drawings of the Pokémon and asked people, ‘Which Pokémon do you like best?' The overwhelming winner of this survey was Pikachu. The reason for this survey was to sort out which Pokémon would appear in the game given its limited capacity.”
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-07-26'
   publication: Pokemon.com 官方特辑
@@ -21296,9 +21299,9 @@ quotes:
   reported: false
   kind: quote
   hook: 西野：我故意降低皮卡丘出现率
-  zh: “说实话，我非常喜欢皮卡丘，不想让玩家轻易找到它。所以我把它放在常青森林，并降低了出现率，让它难以遇到。”
+  zh: 说实话，我太喜欢皮卡丘了，不想让玩家轻易找到它。所以我把它放进常青森林并调低了出现率，让它很难遇到。
   ja: “In truth, I just loved Pikachu so much, I didn't want players to find it easily. So I made it difficult to find, placing it in the Viridian Forest with a low appearance rate.”
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-07-26'
   publication: Pokemon.com 官方特辑
@@ -21325,9 +21328,9 @@ quotes:
   reported: false
   kind: quote
   hook: 杉森建：水水獭的雀斑我强烈坚持保留
-  zh: 没错。那样就仅仅停留在“好酷”的层面。毕竟，作为面向世界的宝可梦，我们希望它们始终令人难忘；然而，我觉得要做到这一点，就必须加上一点“点睛之笔”。例如，看看水水獭的脸颊。它有三颗雀斑，如果去掉它们，水水獭会变得更可爱。但是，去掉它们会让它的脸不那么令人难忘。实际上，很多人跟我说“我希望你去掉雀斑”，但我强烈坚持“有雀斑更好”。按照我的标准，这才是设计宝可梦的正确方式。
+  zh: 没错，只会停留在“好帅啊”就结束了。毕竟是要面向全世界推出的宝可梦，我们希望它们始终留在大家的记忆里；可我觉得要做到这一点，就必须添上一点特别的手笔。举个例子，看看水水獭的脸颊：它长着三颗雀斑，去掉的话水水獭确实会更可爱，可一旦去掉，它的脸就没那么好记了。其实当时有不少人对我说“希望把雀斑去掉”，但我坚决坚持“留着更好”。按照我的标准，这才是设计宝可梦的正确之道。
   ja: Exactly. It simply ends at “that’s cool.” After all, as Pokémon that are being sent out to the world, we want them to always remain memorable; however, I feel that in order to do so you have to add a touch to it. For example, look at Oshawott’s cheeks. It has three freckles, and if you take them away Oshawott becomes cuter. However, taking them away makes its face less memorable. Actually, a lot o
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-07-27'
   publication: 読売新聞 (Yomiuri Shimbun) / Siliconera
@@ -21346,9 +21349,9 @@ quotes:
   reported: true
   kind: question
   hook: 为什么水箭龟的叫声索引编号是35而不是19？
-  zh: 区块1不遵循甚至不使用索引编号。相反，宝可梦被标记了一个带圈的数字，该数字与它们被编程的顺序不同。这些数字反而与游戏中的另一个数据列表相匹配，即叫声数据索引。每个叫声基础（或旋律）在代码中都有不同的十六进制值。例如，尼多兰的是0x00（十进制0），烈雀的是0x10（十进制16），钻角犀兽的是0x11（十进制17）。 请注意，十进制值正好比这些宝可梦在表上标记的数字小一。水箭龟、凯罗斯和蔓藤怪则相差甚远，因为它们被标记为35-37，而不是预期的19-21。
+  zh: 区块1并未遵循、甚至根本没有采用内部索引编号。取而代之的是，每只宝可梦都被标上了一个与程序排布顺序不同的带圈数字。这些数字对应的是游戏里的另一份数据表——叫声数据索引。每种基础叫声（或旋律）在代码中都有对应的十六进制值：例如尼多朗是 0x00（十进制 0），烈雀是 0x10（十进制 16），钻角犀兽是 0x11（十进制 17）。请注意，这些十进制数值恰好比图表上标注的数字少 1。不过水箭龟、凯罗斯与蔓藤怪偏差极大，它们在表上标为 35—37，而非预期的 19—21。
   ja: Block 1 doesn’t follow or even use index numbers. Instead, Pokémon are marked with a circled number that differs from the order in which they were programmed. These numbers instead match up with a different data list in the game, that being the cry data index. Each cry base (or melody) has a different hex value in the code. For example, Nidoran’s is 0x00 (decimal 0), Spearow’s is 0x10 (decimal 16)
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-08-07'
   publication: null
@@ -21356,7 +21359,12 @@ quotes:
   score: 5
   why: 揭示初代宝可梦内部索引与叫声数据索引的对应关系，以及水箭龟、凯罗斯、蔓藤怪编号异常的具体数字。
   more: 可对照本文对区块1的还原，以及文中提到的Game Informer文件分析。
-  people: []
+  people:
+  - 田尻智
+  - 杉森建
+  - James Turner
+  - 森本茂树
+  - とみさわ昭仁
   works:
   - 宝可梦 红·绿
   links: []
@@ -21366,18 +21374,23 @@ quotes:
   speaker: null
   reported: true
   kind: question
-  hook: 三角形△标记的宝可梦为何只有白海狮存活？
-  zh: 区块 3 是我们所拥有的四个区块中最丰富的。其中包含若干早期设计、名称和被砍掉的宝可梦，它也是 2018 年 5 月最早被发布到网上的。值得注意的是，这里有几个点阵图被标记了三角形 △——除了白海狮（Seel）之外，这些宝可梦都没有出现在最终游戏中（因为 △ 意味着“需要改进”），而白海狮的设计则经历了重大修改。
+  hook: 三角形△标记的宝可梦为何只有小海狮存活？
+  zh: 区块3是我们掌握的四块图表中收获最丰富的一块。其中包含多只早期设计、旧称与被删去的宝可梦，也是2018年5月最早流向网络的那一块。尤为值得注意的是，这里有几张点阵图旁标着三角形“△”（意为“需要改进”）——除了小海狮（Seel）之外，它们全都没有出现在最终游戏里，而小海狮的造型随后也经历了脱胎换骨的重绘。
   ja: Block 3 is the most bountiful of the four we have. Several early designs, names, and cut Pokémon are on this one, and it was the first to be posted online in May 2018. Of note here are several sprites that are marked with the triangle △ – none of those Pokémon are in the final game (since it meant “needs improvement”) except for Seel, whose design was overhauled significantly.
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-08-07'
   publication: null
   title: Helix Chamber 深度特写：解读田尻智自传漫画——初代胶囊怪兽草案、1992年内部人气投票与失落原案全考证
   score: 5
-  why: 说明1992年内部投票中△代表“需要改进”，区块3中除白海狮外均未进入最终游戏。
+  why: 说明1992年内部投票中△代表“需要改进”，区块3中除小海狮外均未进入最终游戏。
   more: 可延伸阅读本文对区块3其他被砍设计的描述，以及“失落宝可梦”页面。
-  people: []
+  people:
+  - 田尻智
+  - 杉森建
+  - James Turner
+  - 森本茂树
+  - とみさわ昭仁
   works:
   - 宝可梦 红·绿
   links: []
@@ -21388,9 +21401,9 @@ quotes:
   reported: true
   kind: quote
   hook: 31只被投票，30只有名，剩下一个就是Barunda
-  zh: 将上述两组相加，不计神秘名字和球体宝可梦，我们得到总共30只宝可梦。人气竞赛中总共有31只宝可梦被投票，所以我们剩下一个名字和一个设计无处可放——因此可以安全地假设那个圆形的宝可梦实际上名叫Barunda。 为了加强球体和Barunda是同一只怪物的论点，我们指出以下内容： ⦁ Barunda似乎是气球的双关语，而球体宝可梦看起来确实像一个气球；
+  zh: 将以上两组相加（暂不计神秘名称与球体宝可梦），正好凑成30只宝可梦。而这次人气投票共有31只宝可梦得票，于是只剩下一个名字与一幅造型无处归属——由此足以断定，那只圆形宝可梦正是 Barunda。为进一步佐证球体宝可梦与 Barunda 实为同一物种，我们补充以下几点依据：· “Barunda”显然是气球（balloon）的谐音双关，而这只球体宝可梦的外形正像气球；
   ja: Adding both of the above sets together, not counting the mysterious name and the orb Pokémon, gets us the total number of 30 Pokémon. There were a total of 31 Pokémon voted for in the popularity contest, so we’re left with a name and a design that don’t fit anywhere else – therefore it’s safe to assume that the round Pokémon was in fact named Barunda. To strengthen the argument that the orb and Ba
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-08-07'
   publication: null
@@ -21398,18 +21411,23 @@ quotes:
   score: 4
   why: 通过计数推理将神秘球体宝可梦与投票名Barunda对应，展示内部投票的还原方法。
   more: 可结合本文对Barunda名字双关、ふわふわ注释及《奥特Q》怪兽Barunga的讨论。
-  people: []
+  people:
+  - 田尻智
+  - 杉森建
+  - James Turner
+  - 森本茂树
+  - とみさわ昭仁
   works:
   - 宝可梦 红·绿
   links: []
 - id: 2018-09-12-interview-businesslawyers-pokemon-legal#10
   post: 2018-09-12-interview-businesslawyers-pokemon-legal
   segment: 10
-  speaker: null
-  reported: true
+  speaker: 富田裕介
+  reported: false
   kind: quote
   hook: 富田裕介：法务部门7人，2人合同一般法务，4人知识产权
-  zh: 法务部门内的职责分工基本上是，2名负责合同·一般法务，4名负责知识产权相关业务。法务部门包括我在内共7名，但海外子公司也设有法务部门，日常保持协作。
+  zh: 部门内的分工大致是2人负责合同与一般法务，4人负责知识产权相关业务。算上我在内，法务团队共有7人，此外海外子公司也设有法务部门，彼此每天都会紧密协作。
   ja: 法務部門内の役割分担としては、基本的に、2名で契約・一般法務、4名で知的財産関連の業務を行っています。法務部門は私を含めて7名ですが、海外の子会社にも法務部門があり、日々連携をとっています。
   lang: ja
   year: 2018
@@ -21419,18 +21437,19 @@ quotes:
   score: 4
   why: 给出了宝可梦公司法务团队的具体人数与分工，是少见的组织细节。
   more: 第9回列举了所需法律知识与合同类型，可一并看。
-  people: []
+  people:
+  - 富田裕介
   works:
   - Pokémon GO
   links: []
 - id: 2018-09-12-interview-businesslawyers-pokemon-legal#28
   post: 2018-09-12-interview-businesslawyers-pokemon-legal
   segment: 28
-  speaker: null
-  reported: true
+  speaker: 富田裕介
+  reported: false
   kind: quote
   hook: 富田裕介：印度尼西亚法律规定合同正文必须用印尼语制作
-  zh: 有些国家有难以想象的法律，让人不知所措。例如，印度尼西亚有法律规定合同正文必须用印尼语制作，在考虑持续应对时，我们感到很苦恼。
+  zh: 有些国家还存在超乎想象的法律规定，有时会让人措手不及。例如印度尼西亚法律规定合同正文必须以印尼语拟定，在规划长期合规应对方案时，我们就费了不少心思。
   ja: 国によっては、想像もできないような法律があり面食らうこともあります。たとえばインドネシアには、契約書の正文をインドネシア語で作らなければいけないという法律があり、継続的な対応を考えていくにあたっては苦慮しました。
   lang: ja
   year: 2018
@@ -21440,18 +21459,19 @@ quotes:
   score: 5
   why: 具体披露了海外业务中遇到的反常识法律要求，说明全球法务的本地化难题。
   more: 同段还提到个人信息法规调查与规格构建，可对照第27回。
-  people: []
+  people:
+  - 富田裕介
   works:
   - Pokémon GO
   links: []
 - id: 2018-09-12-interview-businesslawyers-pokemon-legal#35
   post: 2018-09-12-interview-businesslawyers-pokemon-legal
   segment: 35
-  speaker: null
-  reported: true
+  speaker: 富田裕介
+  reported: false
   kind: quote
   hook: 富田裕介：新人先了解持续20年以上的宝可梦历史
-  zh: 虽然也会利用外部培训，但基本上大多数员工都是在上一份工作中积累了法务经验后才来我们公司大显身手的，所以目前OJT（在职培训）的比例较大。 OJT的内容取决于每个人的熟练程度，但首先会从了解持续20年以上的“宝可梦”的历史、经过以及相关人员等，理解内容是如何诞生的背景开始。基本上我们是少数精锐，所以大多数人会尽早进入实际业务。
+  zh: 我们也会利用外部培训，但大多数成员都是在前一份工作中积累了法务经验后加入并发挥所长的，因此目前以 OJT（在职培训）为主。具体内容因个人熟练度而异，但通常会从了解延续二十余年的“宝可梦”历史沿革及相关合作方起步，先理解内容是如何诞生的。由于团队走少数精锐路线，绝大多数人都会较早投入实务。
   ja: 外部の研修も活用していますが、基本的には前職で法務の経験を積んでから当社で活躍してくれている方が大半なので、現在はOJTの割合が大きいです。 OJTの内容は個々の習熟度合いによりますが、まずは20年以上続く「ポケモン」の歴史や経緯、関係者等を知り、コンテンツはどう出来上がってくるのかという背景を理解してもらうところから始めるようにしています。基本的に少数精鋭なので、早い段階で実務に入ってもらうことが大半です。
   lang: ja
   year: 2018
@@ -21461,7 +21481,8 @@ quotes:
   score: 4
   why: 说明法务入职培训从IP历史与背景开始，而非直接做法律业务。
   more: 第37回提到不要过早确定专业领域，可对照阅读。
-  people: []
+  people:
+  - 富田裕介
   works:
   - Pokémon GO
   links: []
@@ -21472,7 +21493,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：发售时觉得能卖一百万份就是梦想成真
-  zh: 我们真的没料到它会在全球取得巨大成功之类的。当时，就连角色扮演游戏——日本那边的想法是它们在海外根本卖不动，所以我们当时甚至没考虑过要在海外发行。我们想的是，如果能卖出一百万份，那就像是梦想成真一样，这就是我们最初发售时的心情。
+  zh: 我们完全没料到它会在全球大获成功。当年，即便是一般的角色扮演游戏，日本业界普遍也认为它们在海外卖不动，所以我们当时甚至没考虑过海外发行。最初发售时，我们的想法是，如果能卖出一百万份，就已经像是梦想成真了。
   ja: 'We really didn’t expect that it would be a massive global success or anything. Back then, even role-playing games — the thinking in Japan was that they really wouldn’t do so well overseas, so we didn’t even think about really releasing it overseas at the time. We were thinking, maybe if we could sell a million units, that would be a great dream-come-true kind of situation, is what we were feeling '
   lang: en
   year: 2018
@@ -21495,7 +21516,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：开发第四年，电脑死机，全部宝可梦数据差点没了
-  zh: 开发进行到中途，大概是第四年左右，我们遇到了一次非常严重的死机，我们没法、也不知道怎么把电脑恢复过来。那台电脑里有游戏的全部数据，所有宝可梦、主角等等一切。当时真的感觉像是“天哪，如果恢复不了这些数据，我们就完了”。我只记得我做了很多不同的研究。我打电话给我以前工作过的公司，看他们有没有恢复数据的建议。
+  zh: 开发进行到中途，大概是第四年左右，我们遇到了一次极其严重的死机，完全不知道怎么把电脑恢复过来。那台机器里存着游戏的全部数据——所有宝可梦、主角，以及一切内容。当时真的觉得：“天哪，要是恢复不了这些数据，我们就彻底完了。”我只记得自己四处想办法研究，还打电话给以前工作过的公司，询问他们有没有恢复数据的建议。
   ja: 'Somewhere midway through the development, maybe in the fourth year or so, we had a really bad crash that we couldn’t, we didn’t know how to recover the computer from. That had all of the data for the game, all of the Pokémon, the main character and everything. It really felt like, “Oh my God, if we can’t recover this data, we’re finished here.” I just remember doing a lot of different research. I '
   lang: en
   year: 2018
@@ -21518,7 +21539,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：初代只有两名程序员，深夜放电子音乐编程
-  zh: 最初的项目里我是两名程序员之一。游戏里的音效和音乐也是我做的，但基本上编程就只有我和另外一个人。我记得我们俩当时都迷电子音乐。所以我们会工作到深夜，就我们两个人，然后放起那种很重的电子音乐——让它感觉像在夜店之类的。我们就那样编程到深夜，所以那是相当不错的回忆。
+  zh: 在最初的项目中，我是两名程序员之一，同时也负责游戏里的音效和音乐，不过编程工作基本上就靠我和另外一位同事。我记得我们俩当时都很迷电子舞曲（Techno）。深夜里公司只剩下我们两个人加班时，我们就会放起节奏很重的电子乐，让工作室听起来像夜店一样。我们就这样听着音乐一路写代码到深夜，那真是相当美好的回忆。
   ja: I was one of two programmers on the initial project. I also did the audio and the music in the game, but it was pretty much that the programming was just me and this one other guy. I just remember we both were into techno music at the time. So we would be working late into the night, it’d just be the two of us, and we would turn on this really heavy techno music — make it feel like it’s like a clu
   lang: en
   year: 2018
@@ -21527,7 +21548,7 @@ quotes:
   title: Polygon 2018：增田顺一谈《宝可梦 红·蓝》的开发
   score: 4
   why: 初代红绿的核心编程只有两人，音效音乐也由增田负责，工作方式像夜店。
-  more: 增田顺一后来成为多部宝可梦作品的导演。
+  more: 增田顺一后来成为多部宝可梦作品的总监。
   people:
   - 增田顺一
   works:
@@ -21544,7 +21565,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：像素时代劲敌才那么讨人厌
-  zh: 我认为，早期劲敌角色之所以更讨人厌，很大程度上是因为当时像素图形的表现力有限。屏幕上那个小小的精灵图，能做的事情不多，所以我们更努力地通过对话来塑造他们的性格，赋予他们鲜明的个性。而且，正因为只有对话，屏幕上没有太多其他内容，即使他们很讨人厌，给人的印象也不会那么强烈。现在，我们有了高清画质，视觉效果更加震撼。如果再把劲敌塑造成讨人厌的角色，给玩家的印象就会强烈得多。另外，就我个人来看，如今这种性格的人似乎不像过去那样容易被玩家接受了。
+  zh: 我认为早期劲敌之所以更讨人厌，最大的原因在于当年像素画面的表现力非常有限。屏幕上那个小小的点阵角色能做的动作不多，所以我们只能更用力地通过对话来塑造他们的性格、凸显个性。而且正因为只有文字对话、画面信息不多，即便他们言行刻薄，留下的观感也不会太刺耳。但现在有了高清画面，视觉表现力强得多，如果再把他写得那么刻薄，给玩家带来的冲击就会强烈得多。另外，就我个人感觉而言，如今玩家对这类性格的角色似乎也不像过去那么容易接受了。
   ja: I think the biggest reason that rivals were more of a jerk in the early days is that we were just limited with what we could express with the pixel graphics. There’s not much you can do with that kind of little sprite on the screen, so we worked harder to characterize them through dialogue and give them certain personalities. Also, because it’s just dialogue and there’s not a whole lot going on on
   lang: en
   year: 2018
@@ -21570,7 +21591,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：红·绿由九人开发了六年
-  zh: 对我来说，《宝可梦 红·绿》绝对是最难忘的。那是一款历时六年、由我们九个人共同开发的作品，所以那段时光给我们留下了许多回忆，有美好的也有艰辛的。另外，当时我们并没有预期这款游戏会被数百万人游玩。我们只是一直在开发它。公司随时都有可能倒闭，游戏也可能无法发布。但没错，那段时期确实留下了许多回忆。
+  zh: 对我来说，最难忘的绝对是《宝可梦 红·绿》。那款游戏由我们九个人花了整整六年才做出来，那段日子留下了太多回忆，有快乐也有艰辛。而且当年我们完全没指望会有几百万人来玩，就只是埋头开发，公司随时可能倒闭，游戏甚至可能根本做不出来。是的，那段时期承载了太多记忆。
   ja: 'Definitely Red and Green for me is the most memorable. It was a six year development with just nine of us, so we have a lot of memories from that time, both good and bad. One of the other things was that we didn’t have much expectation that the game would be played by millions of people at the time. We were just developing it. At any time the company could have gone under and it may not have been '
   lang: en
   year: 2018
@@ -21600,8 +21621,8 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: quote
-  hook: 增田：哥罗丘大概不会出现
-  zh: 你大概不会见到它。我们曾经着手制作、做到某个阶段然后放弃的宝可梦，至今都还没有重新出现过，所以我觉得可能性很低。其中一个原因是，我们在GAME FREAK一直有一个基本标准，就是能够解释某只宝可梦为何存在于这个世界，或为何在那个世界中存在，努力让它在奇幻设定中显得可信。通常被否决的宝可梦，都是我们无法为其找到合理依据的，我想。它们未能被实装通常是有原因的，只要那个原因仍然存在，它们大概就不会被加入游戏中。
+  hook: 增田：戈洛丘大概不会出现
+  zh: 大概不会见到了。我们曾经动手制作、做到一半又废弃掉的宝可梦，至今还从未重新启用过，所以可能性很低。原因之一在于，GAME FREAK 始终秉持一条基本准则：我们必须能够自圆其说，解释清楚某只宝可梦为何存在于这个世界、在这个奇幻设定中如何显得可信。通常被否决的方案，都是因为我们找不到足够合理的存在依据。它们当初没能实装自有原因，只要那个原因还在，它们大概就不会再被放进游戏里。
   ja: You’re probably not going to see it. None of the Pokemon that we worked on, got to a point, and then discarded them have actually ever re-appeared yet, so I would say the chances are low. One of the reasons for that is that we always have this base criteria at Game Freak of being able to explain why a certain Pokemon is in the world or why it exists in that world, trying to make it feel believable
   lang: en
   year: 2018
@@ -21626,17 +21647,17 @@ quotes:
   speaker: 增田顺一
   reported: false
   kind: quote
-  hook: 增田：151种宝可梦各有一位大师级训练家
-  zh: 比如就我个人而言，我最爱的宝可梦是可达鸭（Psyduck）。我就会倾注全部心血把自己的可达鸭特训到极致强悍，随后去挑战关都大陆上的‘可达鸭大师’，夺得‘可达鸭大师’的崇高荣耀头衔！如果你真想给自己找点硬碰硬的自虐式挑战，这绝对能让你耗费大量精力和战术思考。最关键的是，本作中最初的全部 151 种宝可梦，各自都对应有一位专属大师级训练家！如果你立志收集齐全部 151 个大师头衔，那绝对是一场无比硬核、极其震撼的终极考验。
+  hook: 增田：151种宝可梦各有一位大师训练家
+  zh: 拿我来说，我最喜欢的宝可梦是可达鸭，所以我可以把自己的可达鸭培育得无比强大，然后去挑战“可达鸭大师”，赢得“可达鸭大师”的称号。如果想给自己定一个挑战目标，这是非常值得投入时间与精力的玩法——而且游戏里全部 151 种宝可梦都有各自对应的大师训练家，如果你想集齐所有称号，绝对够你好好挑战一番。
   ja: So for me, my favourite Pokémon is Psyduck, so I'd be training my Psyduck amazingly and then would challenge the Psyduck Master, and then gain the Psyduck Master title, and that's something you can put a lot of effort and a lot of time into, if I really wanted to create a challenge for myself - and these Master Trainers exist for all of the 151 Pokémon in the game, so you know, if you want to coll
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-10-26'
   publication: Eurogamer.net (Chris Tapsell 独家专访)
   title: '[访谈翻译] Eurogamer 独家专访：增田顺一谈《Let''s Go！皮卡丘／伊布》降维难度、美录坦解密企划与开放世界愿景'
   score: 5
-  why: 给出大师级训练家系统的具体规模：初代151种宝可梦每种对应一位专属大师，集齐即151场单挑。
-  more: 菜花健作在第19句介绍了大师级训练家需用同种宝可梦一对一单挑、获胜夺得大师头衔的规则。
+  why: 给出大师训练家系统的具体规模：初代151种宝可梦每种对应一位专属大师，集齐即151场单挑。
+  more: 菜花健作在第19句介绍了挑战大师训练家获胜后可赢得对应宝可梦大师称号的规则。
   people:
   - 增田顺一
   - 菜花健作
@@ -21658,9 +21679,9 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：忘了冲浪被困孤岛，这逻辑就乱套了
-  zh: 这其实不是一个单纯的技术问题，而是一个逻辑与游戏体验的经典悖论。你想想看：如果一只宝可梦学会了‘冲浪’，载着你游到了一座与世隔绝的孤岛；接着如果允许遗忘招式，玩家不小心让它把‘冲浪’给忘了，那你整个人就彻底被困死在孤岛上了！【笑】这时候游戏该怎么处理？每次开发都会面对这种啼笑皆非的死局。如果为了避免卡关而允许主角自己跳进海里游回大陆，顺便把宝可梦背在身上——那到底我是宝可梦，还是它是宝可梦？！这逻辑就彻底乱套了！
+  zh: 其实这并不是技术难题，只是举个例子：如果你让宝可梦学会“冲浪”游到一座孤岛上，接着又让它忘掉了“冲浪”，那你就困在岛上回不去了（笑）。这可怎么办？每次面对的都是同类难题，总得想办法解决。总不能让玩家自己抱着宝可梦游过大海吧——那样的话，到底我是宝可梦，还是我的宝可梦才是宝可梦？这就彻底乱套了。
   ja: It's not really like a technical issue that we have with these it's just like you know, if you teach a Pokémon Surf, and then you go out to an island, and then you have your Pokémon forget Surf, and then you're stuck on that island. [Laughs] What are you supposed to do with that? It's just every time it's the same type of problem like how can you solve that issue? So if that were the case then the
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-10-26'
   publication: Eurogamer.net (Chris Tapsell 独家专访)
@@ -21684,9 +21705,9 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：美录坦登场前15分钟我发了条反常推特
-  zh: 通常我很少在 Twitter 上发帖讨论哪天有什么新宝可梦、或者《Pokémon GO》当天有哪只主角宝可梦刷新率提高——但在美录坦登场的那一天，恰逢菊草叶的社群日（Community Day）。就在距离美录坦突袭登场前整整 15 分钟，我特意发了一条推特：‘大家抓紧时间抓菊草叶哦，活动只剩最后 15 分钟啦！’【笑】这在平时是绝对反常的反常举动，其实就是在悄悄给大家打信号！
+  zh: 平时我一般不会在推特上发关于新宝可梦、或者《Pokémon GO》里某些特定日子更容易遇到的宝可梦的内容。但美录坦登场那天正好是“社群日”，当天的主角宝可梦是菊草叶。就在美录坦上线前 15 分钟，我特意发了条推文说：“大家抓紧时间捉菊草叶呀，只剩最后 15 分钟了！”（笑）这对我来说实在很不寻常。
   ja: So normally I don't really post on Twitter things about new Pokémon or Pokémon that are featured or more often encountered in Pokémon Go on specific days - but on the day Meltan was released it was community day and there was Chikorita was the Pokémon of the day, and then 15 minutes before Meltan was set to be released I tweeted "oh, everyone hurry up and catch your Chikorita you've only got 15 mi
-  lang: ja
+  lang: en
   year: 2018
   date: '2018-10-26'
   publication: Eurogamer.net (Chris Tapsell 独家专访)
@@ -21712,9 +21733,9 @@ quotes:
   reported: false
   kind: quote
   hook: 菜花健作：所有精灵球 Plus购买者都能获赠梦幻
-  zh: 我们在开发时还想，如果玩家买了控制器却发现里面空空如也，那一定很失望。所以，所有精灵球 Plus的购买者都能获赠梦幻作为附赠宝可梦。
+  zh: 我们在开发时还想到，如果玩家买回这颗控制器却发现里面空空如也，肯定会很失望。所以，所有购买精灵球 Plus 的玩家都会随附获赠一只“梦幻”。
   ja: Wir haben uns zudem bei der Entwicklung gedacht, es muss doch sehr enttäuschend sein, wenn der Spieler sich den Controller kauft und der ist dann leer. Also bekommen alle Pokéball Plus-Besitzer Mew als Bonus-Pokémon gleich mitgeliefert.
-  lang: en
+  lang: de
   year: 2018
   date: '2018-10-26'
   publication: 'Pokémon: Let''s Go, Pikachu und Evoli: Der lange Weg zum Meister-Trainer'
@@ -21738,9 +21759,9 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：宝可梦可从GO传送到主机，但无法反向传送
-  zh: 那将是一项非常艰巨的任务，因为两者的价值体系截然不同。《Pokémon GO》的核心在于宝可梦在何时何地被捕捉。而《宝可梦 Let's Go！皮卡丘／伊布》的核心在于投入了多少时间进行训练。这也是为什么宝可梦可以从《Pokémon GO》传送到主机，但无法反向传送。将两个世界更紧密地交织在一起，绝对是一个激动人心的想法。但说实话：目前我完全不知道该如何实现。
+  zh: 那会是一项极其艰巨的工程，因为两者的价值体系截然不同。《Pokémon GO》看重的是宝可梦在何时何地被捉到，而《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》看重的则是玩家在培育它上投入了多少时间。这也正是为何宝可梦只能从《Pokémon GO》单向传送至主机，而无法反向传回。让两个世界更紧密地交织当然是个令人兴奋的构想，但老实说，我目前完全想不出该如何实现。
   ja: 'Das wäre ein sehr schwieriges Unterfangen, da diese deutlich unterschiedliche Wertesysteme zur Grundlage haben. In Pokémon GO geht es darum, wo und wann ein Pokémon gefangen wurde. In Pokémon: Let''s Go, Pikachu! und Pokémon: Let''s Go, Evoli! darum, wie viel Zeit mit dem Trainieren verbracht wurde. Das ist auch der Grund, warum Pokémon aus Pokémon GO auf die Konsole übertragen werden können, aber n'
-  lang: en
+  lang: de
   year: 2018
   date: '2018-10-26'
   publication: 'Pokémon: Let''s Go, Pikachu und Evoli: Der lange Weg zum Meister-Trainer'
@@ -21766,9 +21787,9 @@ quotes:
   reported: false
   kind: quote
   hook: 菜花健作：具甲武者花了六个多月才创造出来
-  zh: 这是一个漫长的过程，我对此非常了解。比如我创造了具甲武者，就花了六个多月。这其实是很正常的时间跨度。我们把宝可梦视为生物，确定它生活在哪里，遇到训练家或其他宝可梦时会如何反应，当然还有它如何战斗，拥有哪些攻击或能力。它是否应该看起来可爱，也是我们纳入整体创作的众多参数之一。当然，这并不是我在GAME FREAK的全部工作（笑）。
+  zh: 那是一个相当漫长的过程，我对此再熟悉不过了。比如我设计“具甲武者”就花了六个多月——顺带一提，这其实是很正常的时间跨度。我们把每一只宝可梦都当作鲜活的生物来构思，设定它的栖息地、遇到训练家或其他宝可梦时的反应，当然还有它的战斗方式以及所掌握的招式与能力。外观是否可爱，只是我们融入整体设计中的众多考量维度之一。当然，设计宝可梦并不是我在 GAME FREAK 的全部工作（笑）。
   ja: Das ist ein langwieriger Prozess, da kenne ich mich bestens aus. Ich habe zum Beispiel Tectass kreiert - und das hat mehr als sechs Monate in Anspruch genommen. Ein ganz normaler Zeitrahmen übrigens. Wir betrachten ein Pokémon wie ein Lebewesen und bestimmen, wo es lebt, wie es reagieren wird, wenn es auf einen Trainer oder Pokémon trifft und natürlich, wie es kämpfen würde und über welche Angriff
-  lang: en
+  lang: de
   year: 2018
   date: '2018-10-26'
   publication: 'Pokémon: Let''s Go, Pikachu und Evoli: Der lange Weg zum Meister-Trainer'
@@ -21796,7 +21817,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：程序员参考兔子视频做尼多兰的移动
-  zh: 我把这套规则交给程序员之后，他们又加入了自己的想法，决定每只宝可梦具体怎么移动，从而多了一层个性。让我印象深刻的一件事，是看我们一位负责移动的程序员工作。他在制作尼多兰的移动时，参考了一段兔子走动的视频，这最终影响了那只宝可梦的移动方式。我最后非常喜欢尼多兰的成品动画。
+  zh: 我把这套规则交给程序员后，他们又为每只宝可梦融入了自己的巧思，添上更丰富的个性。让我印象很深的一幕，是看到负责移动程序的一位同事在制作尼多兰的行动时，特意找来兔子蹦跳走路的视频作为参考，最终影响了它的步态表现。成品动画出来后，我非常喜欢尼多兰的动作。
   ja: Once I handed this set of rules over to the programmers, they added their takes on how the individual Pokémon would move for an extra layer of personality. One of the things that was memorable to me was watching one of our movement programmers. He was referring to a video of rabbits walking around when he was creating the movement for Nidoran, which ended up influencing how that Pokémon moves. I w
   lang: en
   year: 2018
@@ -21819,7 +21840,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：这很可能是我最后一次担任总监
-  zh: 但与此同时，让GAME FREAK的年轻一代接手宝可梦系列的发展也很重要。我确实认为，就宝可梦主系列RPG而言，这很可能是我最后一次担任总监。
+  zh: 不过与此同时，让 GAME FREAK 的年轻一代接棒推动《宝可梦》系列的发展同样至关重要。我确实认为，就宝可梦主系列 RPG 而言，这很可能是我最后一次担任总监了。
   ja: But at the same time, it's important to have the younger generation at GAME FREAK take over the development of Pokémon as a series. I do believe this will probably be, in terms of the main Pokémon RPGs, the last time that I work as the director.
   lang: en
   year: 2018
@@ -21827,7 +21848,7 @@ quotes:
   publication: Pokemon.com
   title: Pokemon.com（美国官网）2018：增田顺一与菜花健作谈《宝可梦 Let's Go！皮卡丘·Let's Go！伊布》
   score: 5
-  why: 增田顺一在《宝可梦 Let's Go！皮卡丘·Let's Go！伊布》访谈中明确表示，就宝可梦主系列RPG而言，这很可能是他最后一次担任总监，同时强调让GAME FREAK年轻一代接手的重要性。
+  why: 增田顺一在《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》访谈中明确表示，就宝可梦主系列RPG而言，这很可能是他最后一次担任总监，同时强调让GAME FREAK年轻一代接手的重要性。
   more: 同一访谈中，增田提到自己为《Pokémon GO》编写基础游戏概念文档，并因此觉得可能是执导这两款游戏的最佳人选。
   people:
   - 增田顺一
@@ -21844,7 +21865,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：重混红绿音乐找的是景山将太
-  zh: 我找来负责这件事的人是景山将太。他是一位音乐家，过去曾在GAME FREAK参与过宝可梦游戏。他非常擅长制作戏剧性的音乐，而且交付作品非常稳定且快速。我和他谈了谈，我们共同确定了一种我们认为最适合这些游戏的音乐风格。
+  zh: 我请来担此重任的人是景山将太。他过去曾在 GAME FREAK 参与过多部宝可梦游戏的音乐制作，非常擅长谱写富有戏剧张力的乐曲，而且交稿又快又稳。我与他深入商讨后，共同敲定了我们认为最契合本作的配乐风格。
   ja: The person who I got to handle this was Shota Kageyama. He's a musician who's worked on Pokémon games in the past at GAME FREAK. He's really good at making dramatic music, and he's also very consistent and fast in delivering his work. I talked with him, and we came up with a style of music that we felt would be most appropriate for these games.
   lang: en
   year: 2018
@@ -21852,7 +21873,7 @@ quotes:
   publication: Pokemon.com
   title: Pokemon.com（美国官网）2018：增田顺一与菜花健作谈《宝可梦 Let's Go！皮卡丘·Let's Go！伊布》
   score: 4
-  why: 增田顺一说明《宝可梦 Let's Go！皮卡丘·Let's Go！伊布》配乐重混的人选是景山将太，理由是他曾在GAME FREAK参与过宝可梦游戏，擅长戏剧性音乐且交付稳定快速。
+  why: 增田顺一说明《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》配乐重混的人选是景山将太，理由是他曾在GAME FREAK参与过宝可梦游戏，擅长戏剧性音乐且交付稳定快速。
   more: 同一访谈中，增田提到景山将太在尊重原曲的同时加入自己的变奏，大多数歌曲使用与原版相同的调性和速度。
   people:
   - 增田顺一
@@ -21870,8 +21891,8 @@ quotes:
   speaker: 江上周作
   reported: false
   kind: quote
-  hook: 江上周作：2015年1月起全盘统筹『Pokémon GO』
-  zh: 自2015年1月起全盘统筹负责『Pokémon GO』项目，主导跨国联合研发与全球运营推进。
+  hook: 江上周作：2015年1月起负责《Pokémon GO》项目
+  zh: 自 2015 年 1 月起负责《Pokémon GO》项目。
   ja: 2015年1月から『Pokémon GO』プロジェクトを担当。
   lang: ja
   year: 2018
@@ -21879,8 +21900,8 @@ quotes:
   publication: 株式会社ポケモン 採用サイト (Wayback 历史存档)
   title: 宝可梦公司官方专访 『Pokémon GO』特别篇：以现实为舞台、连接全球人际纽带的沟通奇迹（江上周作）
   score: 4
-  why: 交代了受访者在『Pokémon GO』项目中的角色起点与职责范围，是理解其后续发言的背景。
-  more: 『Pokémon GO』由跨国联合研发并全球运营，江上周作负责统筹推进。
+  why: 交代了江上周作在《Pokémon GO》项目中的起点，是理解其后续访谈的背景。
+  more: 江上周作担任株式会社宝可梦总监兼 Pokémon GO 推进室室长。
   people:
   - 江上周作
   - 增田顺一
