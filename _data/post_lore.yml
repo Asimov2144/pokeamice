@@ -44121,6 +44121,7 @@
     people:
     - name: 中川翔子
       role: speaker
+      slug: nakagawa-shoko
     - name: 西田敦子
       role: speaker
       slug: nishida-atsuko
@@ -44152,8 +44153,8 @@
       ndex: 401
     - name: 音箱蟀
       ndex: 402
-    - name: 罗丝雷朵
-      ndex: 407
+    - name: 裙儿小姐
+      ndex: 549
     - name: 风妖精
       ndex: 547
     - name: 索罗亚
@@ -44177,7 +44178,7 @@
       slug: x-y
     - name: 宝可梦 动画系列
       slug: null
-    - name: 皮卡丘与伊布☆朋友们
+    - name: 皮卡丘与伊布☆好朋友
       slug: null
     - name: 宝可梦Smash！
       slug: null
@@ -44185,11 +44186,11 @@
       slug: null
     - name: 勇者斗恶龙
       slug: null
-    - name: 太阳战队三火鸟
+    - name: 太阳战队太阳火神
       slug: null
-    - name: 黄金战士黄金莱坦
+    - name: 黄金战士
       slug: null
-    - name: 魔法天使奶油咪咪
+    - name: 魔法小天使
       slug: null
   id: interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design
   observations:
@@ -44376,10 +44377,8 @@
       ndex: 83
     - name: 嘟嘟利
       ndex: 85
-    - name: パウワウ
+    - name: 小海狮
       ndex: 86
-    - name: 白海狮
-      ndex: 87
     - name: ベトベター
       ndex: 88
     - name: 大舌贝
@@ -45265,11 +45264,6 @@
       role: speaker
     - name: R.T.
       role: speaker
-    - name: S.T.
-      role: speaker
-    - name: K.K.
-      role: speaker
-      slug: k-k
     places: []
     pokemon: []
     works:
