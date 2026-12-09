@@ -48007,15 +48007,11 @@
     - name: 富江慎一郎
       role: mentioned
       slug: tomie-shinichiro
-    - name: 中村光一
-      role: mentioned
     - name: 卢·拉古斯
       role: mentioned
     - name: Connor
       role: mentioned
     - name: 山本雅康
-      role: mentioned
-    - name: 山本
       role: mentioned
     places: []
     pokemon:
@@ -48030,8 +48026,6 @@
       slug: mystery-dungeon-explorers-of-sky
     - name: 宝可梦不可思议迷宫 极大之门与无限迷宫
       slug: mystery-dungeon-gates-to-infinity
-    - name: 宝可梦超级不可思议迷宫
-      slug: super-mystery-dungeon
     - name: 风来的西林
       slug: null
     - name: 弟切草
@@ -48062,7 +48056,7 @@
       slug: null
     - name: 风来的西林2
       slug: null
-    - name: 西林怪物 网猴
+    - name: 西林怪物 Netsal
       slug: null
   id: interview-seafoam-gaming-pokemon-mystery-dungeon-tomie-yamamoto
   observations:
@@ -49173,8 +49167,8 @@
       ndex: 113
     - name: 暴鲤龙
       ndex: 130
-    - name: 大尾狸
-      ndex: 400
+    - name: 大牙狸
+      ndex: 399
     - name: 阿尔宙斯
       ndex: 493
     works:
@@ -49259,7 +49253,7 @@
 2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv:
   facets:
     people:
-    - name: ファミ通
+    - name: Fami通
       role: speaker
     - name: 武田绫乃
       role: speaker
@@ -49289,7 +49283,7 @@
       ndex: 25
     - name: 水伊布
       ndex: 134
-    - name: ミュウ
+    - name: 梦幻
       ndex: 151
     - name: 阿尔宙斯
       ndex: 493
@@ -49336,13 +49330,13 @@
       slug: area-zero
     - name: 吹响！上低音号
       slug: null
-    - name: 夜に駆ける
+    - name: 向夜晚奔去
       slug: null
     - name: 【我推的孩子】
       slug: null
-    - name: アイドル
+    - name: IDOL
       slug: null
-    - name: 今日、きみと息をする。
+    - name: 今天，与你一同呼吸。
       slug: null
     - name: 即使不被爱也无所谓
       slug: null
@@ -49350,9 +49344,9 @@
       slug: null
     - name: 与你划桨
       slug: null
-    - name: なんやかんや日記 京都と猫と本のこと
+    - name: 杂七杂八日记：京都、猫与书
       slug: null
-    - name: 花は咲く、修羅の如く
+    - name: 花朵绽放、如修罗一般
       slug: null
   id: interview-famitsu-2023-yoasobi-takeda-sv
   observations:
@@ -49361,7 +49355,7 @@
     text: 《宝可梦 朱·紫》2023年11月18日迎来发售1周年，同日《Biri-Biri》发行。
   - anchor: 2
     seg: 1
-    text: 《Biri-Biri》以武田绫乃执笔的短篇小说《与你雨后初晴》为原作。
+    text: 《Biri-Biri》以武田绫乃执笔的短篇小说《你与雨后》为原作。
 2024-01-15-interview-pokemon-center-overseas-taipei-singapore:
   facets:
     people:

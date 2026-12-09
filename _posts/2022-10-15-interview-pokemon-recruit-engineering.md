@@ -21,12 +21,16 @@ tags:
 original_url: https://recruit.pokemon.co.jp/saiyo/interview/engineering.html
 outlet: 株式会社ポケモン 採用情報 Special Interview
 interviewee: 太田（开发支援部技术总监）、小川（Pokémon GO推进室技术总监）
-interviewer: 株式会社ポケモン 招聘专栏
+interviewer: 株式会社宝可梦 招聘专栏
+hero_image: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.jpg
+workflow:
+  proofreading: manual-verified
 parallel_items:
 - type: image
   original: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.jpg
   translation: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.jpg
-  caption: 宝可梦公司官方专访：造物的核心乐趣，或许在于“与谁一同创造”
+  alt: 株式会社宝可梦两位技术总监小川（左，身穿黑色工装衬衫）与太田（右，身穿白色长袖上衣）在办公室内并肩合影
+  caption: 株式会社宝可梦技术总监小川（左）与太田（右）
 - type: heading
   level: 2
   original: 対談メンバー プロフィール
@@ -34,16 +38,20 @@ parallel_items:
 - type: image
   original: /assets/img/interviews/2022-tpc-recruit-engineering/entry1.png
   translation: /assets/img/interviews/2022-tpc-recruit-engineering/entry1.png
-  caption: 太田（Ohta）——开发支援部 技术总监（Technical Director）
+  alt: 开发支援部技术总监太田身穿米白色开衫微笑的圆形半身肖像照
+  caption: 太田　开发支援部 技术总监
 - type: text
+  hidden: true
   speaker_orig: プロフィール
   original: "太田　開発支援部　テクニカルディレクター"
   translation: "太田：开发支援部 技术总监。"
 - type: image
   original: /assets/img/interviews/2022-tpc-recruit-engineering/entry2.png
   translation: /assets/img/interviews/2022-tpc-recruit-engineering/entry2.png
-  caption: 小川（Ogawa）——Pokémon GO推进室 技术总监（Technical Director）
+  alt: Pokémon GO推进室技术总监小川在宝可梦毛绒玩偶展示架前微笑的圆形半身肖像照
+  caption: 小川　Pokémon GO推进室 技术总监
 - type: text
+  hidden: true
   speaker_orig: プロフィール
   original: "小川　Pokémon GO推進室　テクニカルディレクター"
   translation: "小川：Pokémon GO推进室 技术总监。"
@@ -70,7 +78,8 @@ parallel_items:
 - type: image
   original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b1.jpg
   translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b1.jpg
-  caption: 2014年Ingress大会偶遇宇都宫COO，引爆《Pokémon GO》的传奇序幕
+  alt: 会议室对谈现场：小川（右）面带微笑与坐在对面的太田（左，背影）围着笔记本电脑交谈
+  caption: 在会议室中面对面交谈的小川（右）与太田（左）
 - type: text
   speaker: 小川
   speaker_orig: 小川
@@ -81,7 +90,7 @@ parallel_items:
   speaker: 太田
   speaker_orig: 太田
   original: 最初にポケモンの方から声をかけてもらったことが、きっかけです。ただ、当時はいろいろなタイミングが合わずに、転職は見送りました。ずっとその後もポケモンのことは気になっていたのですが、そこから数年経ってから、多くの人に届くものをつくること、手にしてくれた人たちの反応を身近に感じられる仕事に挑戦したくなり、あらためて中途採用に応募しました。
-  translation: "最初是宝可梦方面向我发出了邀请。不过，当时各方面的时机不合适，我没有转职。后来我一直很在意宝可梦。几年后，我想尝试制作能让许多人接触到的产品，做一份能切身感受到使用者反应的工作，于是再次通过社会招聘应聘。"
+  translation: "最初是宝可梦方面向我发出了邀请。不过，当时各方面时机不太合适，我暂缓了跳槽。后来我一直很关注宝可梦。几年后，我想尝试制作能让许多人接触到的产品，做一份能切身感受到使用者反馈的工作，于是再次通过社会招聘应聘。"
   role: answer
 - type: heading
   level: 2
@@ -90,7 +99,8 @@ parallel_items:
 - type: image
   original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b2.jpg
   translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b2.jpg
-  caption: 单身远赴旧金山Niantic总部，与硅谷顶尖技术极客并肩打造《Pokémon GO》
+  alt: 身穿米白色开衫的太田坐在笔记本电脑前开怀大笑的单人访谈照
+  caption: 在访谈中笑着畅谈开发经历的太田
 - type: text
   speaker: 小川
   speaker_orig: 小川
@@ -100,7 +110,8 @@ parallel_items:
 - type: image
   original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b3.jpg
   translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b3.jpg
-  caption: 跨越三大版权方与多平台架构，主导构建汇聚全系列宝可梦的《Pokémon HOME》
+  alt: 会议室对谈现场：小川（右）抬手比划发言，坐在对面的太田（左）微笑倾听
+  caption: 在会议桌前交流技术细节的太田（左）与小川（右）
 - type: text
   speaker: 太田
   speaker_orig: 太田
@@ -126,7 +137,8 @@ parallel_items:
 - type: image
   original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b4.jpg
   translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b4.jpg
-  caption: 终盘果断推翻路线重构《Pokémon GO Plus》，在困难中见证极简哲学
+  alt: 身穿黑色工装衬衫的小川单手轻托下巴、面带微笑的单人访谈照
+  caption: 在访谈中微笑回顾项目历程的小川
 - type: text
   speaker: 小川
   speaker_orig: 小川
@@ -146,7 +158,8 @@ parallel_items:
 - type: image
   original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b5.jpg
   translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b5.jpg
-  caption: 不被代码编辑器所局限：以“工程师+α”的复合姿态推动改变世界的造物事业
+  alt: 小川（左）与太田（右）在办公室绿植前面对面笑着交谈的合影
+  caption: 在办公室内轻松交谈欢笑的小川（左）与太田（右）
 - type: text
   speaker: 太田
   speaker_orig: 太田
@@ -163,7 +176,7 @@ parallel_items:
   speaker: 太田
   speaker_orig: 太田
   original: 社内外問わず仕事で関わる人には、好きなことを突き詰めている人や、強いこだわりを持った人が多いと感じますね。そのような人とご一緒する機会が多いのが魅力的なのはもちろんのこと、自分自身が何にやりがい・モチベーションを感じるのか？ を振り返り、その都度模索・言語化するきっかけにもなっています。モノづくりにこだわり抜きながら、刺激や面白さも感じられる環境だと思うので、引き続き自身のこだわり・尖りも突き詰めていきたいですね。
-  translation: "我觉得，无论公司内外，工作中接触的人往往都在深入钻研自己喜欢的事，也有着强烈的追求。经常有机会与这样的人共事，本身就很有吸引力；同时也促使我回顾自己在什么事情上感到有成就感、有动力，并不断探索，用语言把它说清楚。这里既能让人专心打磨产品，也能带来启发和乐趣，所以我想继续深入探索自己的追求，磨炼自己的长处。"
+  translation: "我觉得，无论公司内外，工作中接触的人往往都在深入钻研自己喜欢的事，也有着强烈的追求。经常有机会与这样的人共事，本身就很有吸引力；同时也促使我回顾自己在什么事情上感到有成就感、有动力，并不断探索，用语言把它说清楚。这里既能让人专心打磨产品，也能带来启发和乐趣，所以我想继续深入探索自己的追求，磨炼自己的锋芒。"
   role: answer
 - type: text
   speaker: 小川
@@ -175,8 +188,7 @@ entities:
   works:
   - Pokémon GO
   - Pokémon HOME
-  - Pokémon GO Plus
-  - 宝可梦虚拟银行
+  - Pokémon Bank
 original_lang: ja
 summary: "宝可梦公司工程开发特别篇对谈，开发支援部技术总监太田与Pokémon GO推进室技术总监小川介绍各自业务。太田谈及与原版权方合作开发、运营《Pokémon HOME》，以及汇集3D模型和各类信息的工具；小川介绍《Pokémon GO》和Pokémon GO Plus相关工作。两人也分享跨平台支持、合作开发和客户支持工作的经验。"
 dek: "宝可梦公司两位技术总监谈《Pokémon GO》与《Pokémon HOME》的开发历程。"
