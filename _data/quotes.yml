@@ -19210,7 +19210,10 @@ quotes:
   reported: false
   kind: quote
   hook: H.I.：人生只有一次，还是想参与游戏
-  zh: 其实，我从应届生的时候就想去游戏行业做图形设计师。挑战过，但当时没有结果，就利用在研究生院学到的信息学，作为程序员就职了。 在前公司工作了4年，一个大项目结束时，我想“人生只有一次，还是想参与游戏！”。 也考虑过作为程序员再次挑战游戏行业，但深入思考后，我意识到自己对游戏的热情很大程度上来源于对角色的热情。所以果断辞职，去了CG学校。
+  zh: |-
+    其实从应届毕业起，我就想以图形设计师的身份进入游戏行业。当时尝试过但没能如愿，于是凭借研究生阶段学的信息学专业，作为程序员就职了。
+    在上一家公司干了4年、一个大项目告一段落后，我心想：“人生只有一次，果然还是想参与游戏！”
+    虽然也考虑过作为程序员再闯游戏行业，但细想之下才发觉，自己对游戏的热情很大程度上源于对角色的热爱。于是我果断辞职，去了CG学校进修。
   ja: 実は、新卒の時からグラフィックデザイナーとしてゲーム業界に就職したかったんです。チャレンジしたのですがその時は結果が出ず、大学院で学んだ情報学を活かして、プログラマとして就職しました。 前職で4年勤めて大きなプロジェクトが終わった時、「一度きりの人生、やっぱりゲームに携わりたい！」と。 プログラマとしてゲーム業界に再チャレンジすることも考えたのですが、突き詰めていくと、自分のゲームへの情熱はキャラクターへの情熱に由来している部分が大きいということに気付きました。だから思い切って仕事を辞めてCGの学校に通いました。
   lang: ja
   year: 2017
@@ -19219,7 +19222,7 @@ quotes:
   title: GAME FREAK 官方专访：跨界英才大展身手！异业种转职加入游戏狂想的先锋们（A.I. × S.A. × H.I.）
   score: 5
   why: 从应届生挑战游戏行业失败，到印刷公司程序员，再到辞职去CG学校，完整呈现一次跨行业转职的决断过程。
-  more: 同篇A.I.从动画行业转行动态设计师，S.A.从SIer转行程序员，三人路径可对照阅读。
+  more: 同篇A.I.从动画行业转行动作设计师，S.A.从SIer转行程序员，三人路径可对照阅读。
   people:
   - A.I.
   - S.A.
@@ -19242,7 +19245,9 @@ quotes:
   reported: false
   kind: quote
   hook: S.A.：最初作为内部SE应聘，最终被录用为研究开发部程序员
-  zh: 我单纯是因为喜欢《宝可梦》系列，所以和WEB系企业一起，轻松地试着应聘了。 应聘GAME FREAK时，最初是作为内部SE应聘的。随着选拔进行，对方说“研究开发部的程序员不是更接近你想做和能做的事吗？”，最终作为研究开发部的程序员被录用了。
+  zh: |-
+    我单纯是因为喜欢《宝可梦》系列，在投Web系企业的同时抱着试试看的心态顺便报了名。
+    应聘GAME FREAK时，最初投的是企业内部SE岗位；随着面试推进，对方提出“研究开发部的程序员是不是更贴近你想做和擅长的事？”，最终以研究开发部程序员的身份被录用了。
   ja: 私は、単純に『ポケットモンスター』シリーズが好きだったので、WEB系企業と並行して軽い気持ちで受けてみただけでした。 ゲームフリークを受けた時、最初は社内SEとして応募していて。選考が進む内に「研究開発のプログラマのほうがやりたいこと、できることに近いんじゃない？」と言われて、最終的に研究開発部のプログラマとして採用されました。
   lang: ja
   year: 2017
@@ -19269,7 +19274,7 @@ quotes:
   reported: false
   kind: quote
   hook: S.A.：在《太阳·月亮》中运用计算机科学知识实现战斗随机数
-  zh: 我负责开发环境的搭建与维护、库的构建和修改等。在《太阳·月亮》中，有人找我商量战斗的随机数问题，我运用计算机科学的知识进行了实现和测试，并对各种规格提出了建议。
+  zh: 我负责开发环境的搭建与维护，以及底层库的构建与改修等工作。在《太阳·月亮》中，有人找我商量对战随机数问题，我运用计算机科学知识完成了实现与测试，并对各项规格提出了建议。
   ja: 開発環境の整備とメンテナンス、ライブラリの構築・改修などを行っています。『サン・ムーン』ではバトルの乱数について相談を受け、計算機科学の知識を活かして実装とテスト、各種仕様への助言を行いました。
   lang: ja
   year: 2017
@@ -19296,7 +19301,7 @@ quotes:
   reported: false
   kind: question
   hook: 为什么《GIGA WRECKER》从动作改成解谜？
-  zh: 改成以解谜为主的游戏，是因为会跟《TEMBO THE BADASS ELEPHANT》相似。连续发售“以破坏东西的快感为卖点的动作游戏”感觉有点没意思。
+  zh: 之所以改成以解谜为主，是因为不然会跟《TEMBO THE BADASS ELEPHANT》撞型。连续推出“以破坏爽快感为卖点的动作游戏”感觉有点没意思。
   ja: パズルメインのゲームに変更したのは、『TEMBO THE BADASS ELEPHANT』と似てしまうから。「物を壊す快感を売りにしたアクションゲーム」を連続で発売するのはちょっとおもしろくないかな、と。
   lang: ja
   year: 2017
@@ -19324,8 +19329,8 @@ quotes:
   speaker: M.O.
   reported: false
   kind: quote
-  hook: M.O.：物理引擎单纯使用容易变成模糊的行为
-  zh: 获得了INDIE STREAM AWARDS 2016的Best of TECHNICAL ARTS奖。物理引擎如果只是单纯使用，容易变成模糊的行为，而这一点我们调整得很好，得到了好评。
+  hook: M.O.：物理引擎直接拿来用，动作反馈容易飘忽不定
+  zh: 我们获得了INDIE STREAM AWARDS 2016的“Best of TECHNICAL ARTS”奖。单纯套用物理引擎往往容易导致动作反馈飘忽不定，但我们把这部分调校得很到位，这一点获得了好评。
   ja: INDIE STREAM AWARDS 2016のBest of TECHNICAL ARTSという賞を頂いています。物理エンジンをただ使うだけだとファジーな挙動になってしまいがちなのですが、そこをきちんと調整できているというところが評価されました。
   lang: ja
   year: 2017
@@ -19354,7 +19359,7 @@ quotes:
   reported: false
   kind: quote
   hook: H.I.：以创造出第二个《宝可梦》系列那样的游戏为目标
-  zh: 我想把原创作品作为业务走上正轨，并系列化。可能听起来像理想论，但我真心以创造出第二个《宝可梦》系列那样的游戏为目标。
+  zh: 我希望让原创作品在商业上步入正轨，并发展成系列。听起来或许有些理想主义，但我真心以打造出第二个《宝可梦》系列那样的游戏为目标。
   ja: 私はオリジナルタイトルをビジネスとして軌道に乗せて、シリーズ化したいです。理想論だと思われるかも知れませんが、第2の『ポケットモンスター』シリーズのようなゲームを創ることを、本気で目指しています。
   lang: ja
   year: 2017
@@ -19379,11 +19384,14 @@ quotes:
 - id: 2017-06-01-interview-gamefreak-rnd-ta-taya-kk#8
   post: 2017-06-01-interview-gamefreak-rnd-ta-taya-kk
   segment: 8
-  speaker: 田谷正夫
+  speaker: S.T.
   reported: false
   kind: question
   hook: 为什么《宝可梦 X·Y》之后要成立研究开发部？
-  zh: 我深切感受到研究开发部的必要性，是在《宝可梦 X·Y》开发的时候。因为全面3D化，开发规模达到过去最大，我切实感到仅靠“全体员工全力投入”已经赶不上开发进度了。 那么该怎么办？如果召集熟悉新表现手法和硬件的程序员，先于项目推进目标硬件的相关研究，应该就能解决《X·Y》时出现的许多问题。于是，我向管理层提议成立研究开发部，2015年4月正式启动。
+  zh: |-
+    我深切感受到研究开发部的必要性，是在开发《宝可梦 X·Y》的时候。由于全面3D化，开发规模创下历史新高，我切实感到仅靠“全体员工全力投入”已经赶不上开发进度了。
+
+    那么该怎么办？如果召集熟悉新表现手法与新硬件的程序员，先于项目推进目标硬件的相关研究，应该就能解决《X·Y》时期出现的许多问题。于是我向管理层提议成立研究开发部，并于2015年4月正式启动。
   ja: 研究開発部の必要性を痛感したのは、『ポケットモンスター X・Y』の開発の時です。フル3D化したために過去最大の開発規模になり、単に「全社員が全力投球する」だけでは、開発が間に合わなくなってきたと実感しました。 ではどうすればいいのか？ 新しい表現・ハードに詳しいプログラマを集め、プロジェクトに先んじてターゲットハードウェアに関する研究を進めて行けば、『X・Y』の時に発生した問題の多くを解決できるはずだ、と。それで、研究開発部の創設を経営陣に提案し、2015年4月に始動しました。
   lang: ja
   year: 2017
@@ -19391,10 +19399,10 @@ quotes:
   publication: Game Freak 採用情報 (Wayback 历史存档)
   title: GAME FREAK 官方专访：面向次世代的挑战！研究开发部与技术美术（TA）的全新合流（田谷正夫 × K.K.）
   score: 5
-  why: 田谷正夫披露研究开发部因《X·Y》全面3D化、开发规模达过去最大而成立，2015年4月启动。
+  why: S.T. 披露研究开发部因《X·Y》全面3D化、开发规模创下历史新高而成立，2015年4月启动。
   more: K.K. 提到研究开发部最初只计划由程序员组成，后来在《太阳·月亮》开发后加入技术美术。
   people:
-  - 田谷正夫
+  - S.T.
   - K.K.
   works:
   - 宝可梦 X·Y
@@ -19411,11 +19419,14 @@ quotes:
 - id: 2017-06-01-interview-gamefreak-rnd-ta-taya-kk#18
   post: 2017-06-01-interview-gamefreak-rnd-ta-taya-kk
   segment: 18
-  speaker: 田谷正夫
+  speaker: S.T.
   reported: false
   kind: quote
-  hook: 田谷正夫：解决「难做」，实现「想做细」
-  zh: 研究开发部从创立之初就提出的口号是“解决‘难做’，实现‘想做细’”。 把没有机制时费工夫、技术上又难做的事情变得简单，把基础打好，等下一个项目进入量产期时，我想让一线的人说：“比《宝可梦 太阳·月亮》的时候好做多了！” 另外，关于 AI、VR 这些，我也想把它做成一个能积累“这样做就能实现这些”的经验、并供公司内部使用的组织。
+  hook: S.T.：解决“难做”，实现“想做细”
+  zh: |-
+    研究开发部从创立之初就提出的口号是“解决‘难做’，实现‘想做细’”。
+    把缺少机制时既费工夫、技术上又棘手的事情变简单，打好底层基础，等下一个项目进入量产期时，我想让一线人员感叹：“比做《宝可梦 太阳·月亮》的时候好做多了！”
+    另外，在AI、VR等领域，我也希望能把部门打造成一个可以积累“这样做就能实现某种效果”的经验并向公司内部输出的组织。
   ja: 研究開発部創設当初から掲げているスローガンは、「“難しい”を解決し、“作りこみたい”を実現する」。 仕組み無しで行うと手間がかかったり技術的に難しかったりすることを簡単にできるように基盤を整えて、次のプロジェクトが量産期に入った時、現場に「『サン・ムーン』の時より作りやすくなりましたね！」と言わせたいです。 加えて、AIやVRなどについても、「こういうことをしたらこういうことを実現できますよ」というノウハウを蓄積して社内に提供できる組織にしていきたいですね。
   lang: ja
   year: 2017
@@ -19424,18 +19435,15 @@ quotes:
   title: GAME FREAK 官方专访：面向次世代的挑战！研究开发部与技术美术（TA）的全新合流（田谷正夫 × K.K.）
   score: 4
   why: 研究开发部创立之初的口号，目标是让下一个项目量产期一线觉得比《太阳·月亮》好做。
-  more: 田谷正夫还提到想积累 AI、VR 的经验供公司内部使用。
+  more: S.T. 还提到想积累 AI、VR 的经验供公司内部使用。
   people:
-  - 田谷正夫
+  - S.T.
   - K.K.
   works:
   - 宝可梦 X·Y
   - 宝可梦 太阳·月亮
   - 宝可梦 蓝
-  links:
-  - type: person
-    name: 田谷正夫
-    slug: taya-masao
+  links: []
 - id: 2017-06-01-interview-gamefreak-rnd-ta-taya-kk#22
   post: 2017-06-01-interview-gamefreak-rnd-ta-taya-kk
   segment: 22
@@ -19443,7 +19451,11 @@ quotes:
   reported: false
   kind: quote
   hook: K.K.：现阶段不需要技术能力特别高
-  zh: 现阶段不需要技术能力特别高。技术能力只要实际感到需要、平时多留意外面的动向，自然会跟上来。 比这更重要的是推进力。 希望下一位入职的技术美术先进入一线，把为项目优化的工作流骨架搭起来，把研究开发部积累的技术落到项目里，这些我想交给他来做。 为此，适合的是能反复调整和判断、不断解决问题并向前推进的人。
+  zh: |-
+    现阶段并不需要技术能力特别高。只要切身感受到需要、平时多留意行业动向，技术能力自然会跟上来。
+    比这更重要的是推进力。
+    我希望下一位入职的技术美术（TA）先深入一线，负责搭建贴合项目的工作流框架，并将研究开发部积累的技术落地到项目中。
+    为此，适合的是能够反复协调与判断、不断解决问题并向前推进的人。
   ja: 現時点で技術力がすごく高い必要はありません。技術力は、必要性を実感し、外にアンテナを張るようにしていれば、自然と付いて来ると思います。 それよりも大切なのは、推進力。 次に入社するテクニカルアーティストの方にはまずは現場に入って頂き、プロジェクトに最適化したワークフローの骨組作りや、研究開発部が蓄積している技術をプロジェクトへ落とし込むといったことをお任せしたいと思っています。 それには、調整と判断を繰り返し、どんどん問題解決をしながら前に進む力のある人が向いていると思います。
   lang: ja
   year: 2017
@@ -19454,7 +19466,7 @@ quotes:
   why: 技术美术招聘中反常识的判断，强调推进力比技术能力更重要。
   more: K.K. 希望下一位技术美术先进入一线，把研究开发部积累的技术落到项目里。
   people:
-  - 田谷正夫
+  - S.T.
   - K.K.
   works:
   - 宝可梦 X·Y
@@ -19500,7 +19512,7 @@ quotes:
   reported: false
   kind: quote
   hook: 小岛彬：以游戏为最初起源的IP几乎唯独宝可梦
-  zh: 其实在进入这家公司之前，我只玩过《宝可梦 绿》和《宝可梦 皮卡丘》。然而即便如此，我也深知宝可梦绝不仅止于游戏本身，它在集换式卡牌、动画、院线电影、衍生周边周边周边、移动应用等极为广阔的领域都有着全方位布局。我怀揣着想要将宝可梦的商业生态在全世界推向更热烈的高潮、让世间所有人绽放笑容的抱负而选择入职。在全世界极具影响力的角色IP固然很多，但绝大多数都是以动画或漫画为母体原作，而以“游戏”作为最初起源的，放眼全球几乎唯独宝可梦一家。我深深被宝可梦这种“独一无二”的本质魅力所吸引。
+  zh: 其实进公司之前，我只玩过《宝可梦 绿》和《宝可梦 皮卡丘》。不过即便如此，我也知道宝可梦在游戏之外还广泛布局了卡牌游戏、动画、电影、周边、应用等领域，我是抱着把宝可梦事业推向全球更大热度、让世人展露笑容的心情入职的。全球走红的角色作品不止宝可梦，但大多源自漫画或动画，以游戏为原作的恐怕唯有宝可梦，这种“宝可梦独有”的特质也吸引了我。
   ja: 実はこの会社に入るまで『ポケットモンスター 緑』と『ポケットモンスター ピカチュウ』しか遊んだことはありませんでした。ただそんな僕も、ポケモンはゲーム以外にもカードゲーム、アニメ、映画、グッズ、アプリなど幅広く展開されているのは知っていたので、そのポケモンビジネスをより世界中で盛り上げていきたい、また世の中の人を笑顔にしたいという気持ちで入社しました。世界で人気のあるキャラクターコンテンツはポケモン以外にもありますが、ほとんどはアニメやマンガが原作で、ゲームが原作というのはポケモンくらいしかないと思っています。そんなポケモン"ならでは"の部分にも惹かれました。
   lang: ja
   year: 2017
@@ -19529,7 +19541,7 @@ quotes:
   reported: false
   kind: quote
   hook: 寺田佑贵：封测反馈尖锐，上线后席卷全球
-  zh: 我在2016年4月刚刚入职的时候，《Pokémon GO》还完全没有推向世人。当时正值7月全球开服的前夕，整个产品还处于紧张的内部封测阶段。而且坦率地说，当时从测试玩家那里反馈回来的评价中，也包含着不少相当尖锐的负面意见。然而，整个团队脚踏实地、日夜兼程地反复改良推敲，最终全球正式上线之后，瞬间引发了席卷全球的狂热轰动……“自己亲身参与的事业，竟然能够如此深刻地震撼并改变整个世界的运转，这简直不可思议！”那一刻，我真真切切被宝可梦这一IP所蕴含的恐怖能量所彻底折服。这是一笔无可替代的人生经历。
+  zh: 2016年4月我刚入职时，《Pokémon GO》还未面世，距离7月上线近在咫尺却仍处于测试阶段，而且测试玩家的反馈中也有不少负面评价。但我们脚踏实地反复改进后正式发布，结果掀起了一阵大热潮……我真切体会到了宝可梦这一内容的力量，心想“自己参与的项目竟然如此推动着世界，太厉害了！”那是一次非常棒的经历。
   ja: 僕が入社した2016年4月には、『Pokémon GO』はまだ世に出ていませんでした。7月の配信開始を目前に、まだテスト段階。しかも、テスターさんからの評判にも良くない部分があったんですね。でも、地道に改善を重ねてリリースした結果、大ブームになって……。「自分が関わっていることがこんなに世界を動かしているなんて、すごい！」と、ポケモンのコンテンツ力を思い知りました。とてもいい経験でした。
   lang: ja
   year: 2017
@@ -19558,7 +19570,7 @@ quotes:
   reported: false
   kind: quote
   hook: 寺田佑贵：父亲说去那个最真正需要你的地方
-  zh: 确实如此。按照我那个专业的主流坦途，绝大多数人都会进入各大电信运营商巨头或大型通信设备商，当时我也已经拿到了通信巨头的内定录用通知。因此，当决定去宝可梦时，无论是我的指导教授还是我母亲，都持极其强烈的反对态度。然而，我父亲却对我说了一句话：“去那个最真正需要你的地方吧。”宝可梦公司内部并没有专门写代码的技术研发岗。但正因如此，我相信凭借自己的理工科底子，必定能干出一番常人无法替代的独特事业，公司也正是看准了这份潜质才向我敞开大门。因此，我下定决心彻底遵循自己内心的“热爱”。
+  zh: 没错。我当时也拿到了本专业最主流去向——通信企业的录用通知，所以决定来宝可梦时，导师和妈妈都强烈反对。不过爸爸对我说：“去需要你的地方吧。”宝可梦公司没有技术岗，但我想，正因为是理工科出身的我，一定有能发挥作用的地方，公司也正是看中这点才录用我的，所以我决定坚持自己的热爱。
   ja: そうだね。僕の学科から進む道としては王道の、通信系企業にも内定をいただいていたんです。だから、ポケモンへの就職は、教授にも母にも猛反対されました。でも、父が「必要とされるとこにいきなよ」と言ってくれて。ポケモンには技術職はありません。でも、理系の自分だからこそできることがきっとあるんだろうなと。だからこそ内定をくれたんだと思ったんです。だから、自分の「好き」を貫くことにしました。
   lang: ja
   year: 2017
@@ -19590,7 +19602,7 @@ quotes:
   speaker: 大森滋
   reported: false
   kind: quote
-  hook: 大森滋：发售第一小时要让网上出现「这和以往不同」的帖子
+  hook: 大森滋：发售第一小时要让网上出现“这和以往不同”的帖子
   zh: 这种现象非常重要。现在，孩子们应该仍会在教室里口口相传，但网上的发帖和讨论也很重要。所以在开发阶段，我们就会想：怎样才能让玩家在发售后的第一个小时，就在网上发出“这次的乐趣和以前不一样！”这样的感想？
   ja: ああいう現象は、すごく大切なんですよ。今でも教室での「口コミ」による伝播はあると思うけど、やはりネットの「書き込み」による伝播は大事ですね。だから、ゲームを作っていく段階で、どうすれば発売日の最初の1時間に「これまでとは違う面白さだ！」という書き込みがネットに出てくるのかは考えました。
   lang: ja
@@ -19599,7 +19611,7 @@ quotes:
   publication: ゲームフリークの伝説と若き才能：大森滋×尾上将之
   title: 电ファミ访谈：大森滋 × 尾上将之谈《太阳／月亮》、齿轮企划与 GAME FREAK 的传承（四页访谈）
   score: 5
-  why: 把发售首小时的网络发帖设为设计目标，是《太阳／月亮》针对互联网时代的具体开发决策。
+  why: 把发售首小时的网络发帖设为设计目标，是《太阳·月亮》针对互联网时代的具体开发决策。
   more: 同一访谈中，大森还提到决定企划名时会选择每个单词都容易搜索的词汇。
   people:
   - 大森滋
@@ -19613,8 +19625,8 @@ quotes:
   speaker: 大森滋
   reported: false
   kind: quote
-  hook: 大森滋：用侧脸做「躲猫猫」，婴儿不会笑
-  zh: 那究竟怎样做，才算是这种蒙脸游戏呢？家里有宝宝的人可以观察一下：如果侧着脸来做，宝宝往往不笑。似乎得正面对着他们，他们才会开心。
+  hook: 大森滋：用侧脸做“躲猫猫”，婴儿不会笑
+  zh: 那究竟做到哪一步，才算“躲猫猫”呢？家里有宝宝的人可以观察一下：其实侧着脸玩“躲猫猫”是不行的，宝宝不会笑。似乎得正面对着他们，婴儿才会开心。
   ja: 一体、どこまでが「いないいない、ばあ」なのか。例えば、子供が産まれた人は観察してみるといいのですが、実は横顔で「いないいない、ばあ」をすると、ダメなんです。笑ってくれない。どうも正面から顔を向けていないと、赤ん坊は喜ばないんです。
   lang: ja
   year: 2017
@@ -19622,8 +19634,8 @@ quotes:
   publication: ゲームフリークの伝説と若き才能：大森滋×尾上将之
   title: 电ファミ访谈：大森滋 × 尾上将之谈《太阳／月亮》、齿轮企划与 GAME FREAK 的传承（四页访谈）
   score: 4
-  why: 用婴儿对躲猫猫的反应解释「想象的东西和出现的东西是否一致」这一根源性乐趣，是GAME FREAK追问游戏本质的具体例子。
-  more: 大森在访谈中还提到策划会读《游戏的人》等游戏学著作，并讨论「这是不是游戏」。
+  why: 用婴儿对躲猫猫的反应解释“想象的东西和出现的东西是否一致”这一根源性乐趣，是GAME FREAK追问游戏本质的具体例子。
+  more: 大森在访谈中还提到策划会读《游戏的人》等游戏学著作，并讨论“这是不是游戏”。
   people:
   - 大森滋
   - 尾上将之
@@ -19636,7 +19648,7 @@ quotes:
   speaker: 大森滋
   reported: false
   kind: quote
-  hook: 大森滋：为平衡，会委托设计师给宝可梦「加上爪子」
+  hook: 大森滋：为平衡，会委托设计师给宝可梦“加上爪子”
   zh: 比如，有时只要请设计师“给它加上爪子”，问题就解决了。也就是说，为了游戏平衡，我们也会反过来修改宝可梦的外形设计。
   ja: 例えば、デザイナーに「爪をつけてくれ」と頼んで解決することもありますよ。つまり、ゲームバランスの要請から、むしろポケモンのデザインを変えるわけです。
   lang: ja
@@ -19646,7 +19658,7 @@ quotes:
   title: 电ファミ访谈：大森滋 × 尾上将之谈《太阳／月亮》、齿轮企划与 GAME FREAK 的传承（四页访谈）
   score: 4
   why: 说明战斗参数调整与角色设定冲突时，GAME FREAK会反过来修改宝可梦的设计。
-  more: 同一段还提到森本负责「策略性」、西野负责「角色性」的分工。
+  more: 同一段还提到森本负责“策略性”、西野负责“角色性”的分工。
   people:
   - 大森滋
   - 尾上将之
@@ -19659,8 +19671,8 @@ quotes:
   speaker: null
   reported: true
   kind: question
-  hook: 为什么《太阳／月亮》不用3DS通用渲染引擎？
-  zh: 《太阳／月亮》有三大特征。第一，为了让世界观更贴近玩家，在战斗中让人物角色和宝可梦显示在同一画面中。由于这预计会提高渲染负荷，因此没有使用任天堂3DS上通用的渲染引擎，而是由GAME FREAK开发了专门针对《太阳／月亮》的自研游戏引擎。实现了10%的处理负荷削减。
+  hook: 为什么《太阳·月亮》不用3DS通用渲染引擎？
+  zh: 《太阳·月亮》有三大特点。首先，为了让玩家更切身地感受世界观，对战画面中让人物角色与宝可梦同屏显示。由此预计会增加渲染负荷，因此 GAME FREAK 并未沿用任天堂3DS上的通用渲染引擎，而是专门为《太阳·月亮》开发了自研游戏引擎，成功削减了 10% 的处理负荷。
   ja: 『サン・ムーン』の特徴は3点ある。第1に世界観をより身近に感じてもらうために、バトル中で人物キャラクターとポケモンを同じ画面で表示させたことだ。これにより描画負荷の向上が予想されたため、従来のニンテンドー3DSで汎用的に使われている描画エンジンではなく、ゲームフリーク側で『サン・ムーン』に特化した内製ゲームエンジンを開発。10％の処理負荷削減が達成された。
   lang: ja
   year: 2017
@@ -19670,7 +19682,13 @@ quotes:
   score: 5
   why: GAME FREAK为让角色与宝可梦同屏而自研引擎，并削减10%处理负荷，是具体的技术决策。
   more: 同篇第29句提到自研引擎还带来Windows模型查看器。
-  people: []
+  people:
+  - 海野隆雄
+  - 大森滋
+  - 氏家淳子
+  - 畠祐贵
+  - 中广健吾
+  - 植松俊介
   works:
   - 宝可梦 太阳·月亮
   links: []
@@ -19681,7 +19699,7 @@ quotes:
   reported: true
   kind: quote
   hook: 单只宝可梦：约1万～2万多边形，关节最多110根
-  zh: 单只宝可梦的3D模型规格与《X·Y》相同，每只约1万～2万多边形，除部分例外，关节最多110根，单张贴图的最大分辨率为256×512（基本为256×256）。贴图的基本套装包括颜色贴图【图上左】、法线贴图【图上右】、阴影颜色贴图【图下左】，为了调整高光效果，还会并用高光贴图【图下右】。贴图的最大数量约为20张，UV集的最大数量为3，动作剪辑数为40。
+  zh: 单只宝可梦的 3D 模型规格与《X·Y》相同：每只约 1 万～2 万多边形，除个别特例外关节上限为 110 根，单张贴图最大分辨率为 256×512（通常为 256×256）。基础贴图组合包括颜色贴图、法线贴图与阴影颜色贴图，并配合高光贴图调整高光效果。单只贴图上限约 20 张，UV 集最多 3 套，动作片段数为 40 个。
   ja: ポケモン1匹の3Dモデルの仕様は『X・Y』と同様で、1匹あたり約1万～2万ポリゴン、一部例外を除いてジョイントは110本まで、テクスチャ1枚の最大解像度は256×512（基本は256×256）だ。テクスチャの基本セットはカラーマップ【画像左上】、ノーマルマップ【画像右上】、影カラーマップ【画像左下】で、ハイライトのかかり方を調整するためにハイライトマップ【画像右下】も併用される。テクスチャの最大数は20枚程度で、UVセットの最大数は3、モーションクリップ数は40となる
   lang: ja
   year: 2017
@@ -19689,9 +19707,15 @@ quotes:
   publication: CGWORLD 独家专访 GAME FREAK × Creatures：〈精灵宝可梦 太阳／月亮〉3D 资产构建工业管线与三社协同革新
   title: CGWORLD 独家专访 GAME FREAK × Creatures：〈精灵宝可梦 太阳／月亮〉3D 资产构建工业管线与三社协同革新
   score: 5
-  why: 给出了《太阳／月亮》单只宝可梦3D模型的具体规格，与《X·Y》相同，是少见的量化数据。
+  why: 给出了《太阳·月亮》单只宝可梦3D模型的具体规格，与《X·Y》相同，是少见的量化数据。
   more: 第127句提到阿罗拉九尾因110关节限制，参考模型与游戏模型采用不同关节结构。
-  people: []
+  people:
+  - 海野隆雄
+  - 大森滋
+  - 氏家淳子
+  - 畠祐贵
+  - 中广健吾
+  - 植松俊介
   works:
   - 宝可梦 太阳·月亮
   links:
@@ -19704,7 +19728,7 @@ quotes:
   reported: true
   kind: quote
   hook: 索尔迦雷欧平时呈略带灰的白，为发光做准备
-  zh: 在本作中，由于需要表现大量宝可梦，着色器仅采用半固定功能的组合，且组合次数也有上限，因此每只宝可梦都需要重新组合着色器。进行卡通着色本身就会消耗一定资源，因此嵌入特殊表现的空间更加狭窄，而随着作品迭代，拥有特殊表现设定的宝可梦比例越来越高，这成为展现技术实力的地方。装饰本作包装的传说的宝可梦·索尔迦雷欧便是其中之一。它被尊为太阳的使者，设定为释放能量时全身会发光。原本白色的身体为了发出白光，平时呈现略带灰色的白色。
+  zh: 本作因需呈现大量宝可梦，着色器仅采用半固定功能组合且组合次数设有上限，因而必须为每只宝可梦单独重组着色器。卡通着色本身就会消耗一定资源，留给特殊表现的余地更为紧张；与此同时，随作品推进，具备特殊表现设定的宝可梦占比越来越高，正成为美术师一展身手的舞台。登上本作封面的传说的宝可梦“索尔迦雷欧”便是其中之一。它被尊为太阳之使者，设定为释放能量时全身发光；为了让原本白色的身躯能呈现白光，常态下的毛色特意调成了略带灰度的白。
   ja: 本作では多数のポケモンを表現する都合上、シェーダは半固定機能の組み合わせのみとし、組み合わせ回数にも上限値が定められたため、ポケモン1匹ごとにシェーダの組み替えが必要となった。トゥーンシェーディングを行うことである程度のリソースを消費するため、特殊な表現を組み込む余地がさらに狭まる一方で、タイトルを追うごとに特殊な表現設定をもつポケモンの比率が高まり、腕の見せどころとなる。本作のパッケージを飾る伝説のポケモン・ソルガレオもそのひとつ。太陽の使者として崇められており、エネルギーを解放すると全身が発光するという設定だ。もともと白い体を白く発光させるために、通常時はグレーがかった白色となっている
   lang: ja
   year: 2017
@@ -19714,18 +19738,24 @@ quotes:
   score: 4
   why: 说明着色器组合受限下，特殊表现宝可梦比例上升，并以索尔迦雷欧为例。
   more: 第87句的露奈雅拉用偏置贴图与多重UV表现变色龙色彩。
-  people: []
+  people:
+  - 海野隆雄
+  - 大森滋
+  - 氏家淳子
+  - 畠祐贵
+  - 中广健吾
+  - 植松俊介
   works:
   - 宝可梦 太阳·月亮
   links: []
 - id: 2017-07-15-interview-cgworld-creatures-3d-character-life#14
   post: 2017-07-15-interview-cgworld-creatures-3d-character-life
   segment: 14
-  speaker: null
+  speaker: 畠祐贵
   reported: true
   kind: quote
   hook: Creatures动作团队经理：每天都要和中广开会
-  zh: 我是动作团队经理。应届进入游戏行业，这是第4家公司。公司很舒适，不知不觉已经第8年了。我们的工作是将宝可梦立体化并注入生命，为此需要建模和动作的协作。每当新的宝可梦设定到来，每天都要和中广开会。从技能和机关设定出发，讨论会做什么动作，为此需要什么样的绑定，一边讨论一边细化并具体化。宝可梦种类繁多，各具个性，因此制作者也需要丰富的创意储备。因此不仅限于游戏，对电影、动画等各种事物感兴趣会更好。我希望能够表现出宝可梦作为战斗对手和作为自己伙伴都充满魅力。如果想参与全世界喜爱的角色制作，我认为这是最合适的环境。
+  zh: 我目前担任动作团队经理。应届进入游戏行业后，Creatures 是我供职的第 4 家公司；这里环境非常舒心，不知不觉已经待到第 8 年了。我们的工作是将宝可梦立体化并赋予生命，为此离不开建模与动作团队的配合。每当收到新宝可梦的设定资料，几乎每天都要和中广开会讨论：从招式和机关设定出发，推敲它该做出怎样的动作、为此需要什么样的骨骼绑定（Rig），边商讨边敲定细节并将其具象化。宝可梦种类繁多、各具个性，因此制作者也需要丰富的创意积累；不仅限于游戏，对电影、动画等各类作品都有所涉猎会更好。我希望把宝可梦无论作为对战对手还是作为搭档伙伴时的魅力都充分展现出来。如果想参与深受全世界喜爱的角色制作，我认为这里是最合适的环境。
   ja: モーションチームのマネージャーをしています。新卒でゲーム業界に入って4社目。居心地の良い会社で、気がついたら8年目になりました。われわれの仕事はポケモンを立体化して命を吹き込むことで、そのためにはモデリングとモーションの連携が必要です。新しいポケモンの設定が届くたびに、中廣とミーティングをする毎日ですね。技やギミックの設定から、どんな動きをするのか、そのためにはどんなリグが必要か、話し合いながら細部を詰め具現化していきます。ポケモンには様々な種類があり、それぞれが個性的ですから、作り手にもアイデアの引き出しの多さが求められます。そのためゲームに限らず、映画やアニメなど、いろいろなものに興味があると良いですね。ポケモンは戦う相手としても自分のパートナーとしても魅力的になるよう表現できたらと思っています。世界中で愛されるキャラクターの制作に携わりたいなら、最適な環境だと思います。
   lang: ja
   year: 2017
@@ -19733,7 +19763,7 @@ quotes:
   publication: CGWorld：ポケモンの設定画に命を吹き込むクリーチャーズの現状と未来
   title: CGWORLD 独家专访 Creatures 核心建模与动画团队：从骨骼绑定、进食动作到宝可梦清爽乐的“生命赋予”技术
   score: 4
-  why: 具体披露了宝可梦立体化流程中建模与动作协作的日常机制，以及从技能、机关设定反推绑定需求的讨论方式。
+  why: 具体披露了宝可梦立体化流程中建模与动作协作的日常机制，以及从招式、机关设定反推绑定需求的讨论方式。
   more: 同一访谈还提到新设“宝可梦CG工作室”与扩充人员的战略。
   people:
   - 氏家淳子
@@ -19801,7 +19831,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：超级瞄准镜难到无法判断电视边界
-  zh: 增田顺一表示：“最初的想法是使用超级任天堂的超级瞄准镜。我当时是这个游戏的程序员，那时我们正在为超级瞄准镜开发这款游戏，但操作起来相当困难。刚开始时，你通过瞄准镜射击并发射网来捕捉怪物，但那时大多数人的电视屏幕都很小，而超级瞄准镜？我们无法准确判断电视的上下边界，所以很多时候它都无法识别网被射出的情况。”
+  zh: 增田顺一表示：“最初的想法是使用超级任天堂的超级瞄准镜（Super Scope）。我当时是这款游戏的程序员，那会儿为超级瞄准镜开发起来相当困难。一开始的设计是用超级瞄准镜射击并发射网来捕捉怪物，但当时大多数人家的电视屏幕都很小，而超级瞄准镜很难准确识别电视画面的上下边界，所以经常出现射出的网无法被识别的情况。”
   ja: “Originally the idea was to use the Super Nintendo Super Scope. I was a programmer on this game and at the time we were making it for the Super Scope and it was pretty difficult to work with,” Masuda says. “When it was first starting out you would shoot the Super Scope and launch nets to catch monsters but back then most people’s TVs were pretty small and the Super Scope? We couldn’t get it to qui
   lang: en
   year: 2017
@@ -19849,7 +19879,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：用钢琴是没法作曲的
-  zh: 「无论是CG还是声音，我都对用电脑能制作出来的东西感兴趣。程序也是，懂逻辑的话，在用电脑制作声音时就能思考能做什么。所以，用钢琴是没法作曲的。」
+  zh: “无论是 CG 还是声音，我都对用电脑能制作出来的东西感兴趣。程序也是，懂逻辑的话，在用电脑制作声音时就能思考能做到什么。所以，我用钢琴是作不了曲的。”
   ja: 「CGでもサウンドでも、コンピューターで作れるものに興味があって。プログラムもロジックを知っていたほうが、コンピューターでサウンドを作るときに何ができるかを考えることができるから。だから、ピアノでは作曲できないね」
   lang: ja
   year: 2017
@@ -19910,7 +19940,7 @@ quotes:
   title: Game Informer 独家特写：Game Freak 是如何设计宝可梦的？——杉森建与增田顺一深度复盘生物设计法则、评审委员会机制与 3D 演进
   score: 4
   why: 说明GAME FREAK在概念阶段就筛掉不合适的方案，而非中途废弃，反映其设计流程的克制。
-  more: 增田顺一提到游戏总监会建议调整而非直接否决，可与第5条关于「当作活生生生物」的设计原则对照。
+  more: 增田顺一提到游戏总监会建议调整而非直接否决，可与第5条关于“当作活生生生物”的设计原则对照。
   people:
   - 增田顺一
   works:
@@ -19926,7 +19956,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：我压力大到去医院，胃出了问题
-  zh: “我压力大到不得不去医院，胃出了问题，得插管检查，他们也不知道是什么——压力非常大，”增田说道。“发售前一晚，我梦见它彻底失败了，完全是一场噩梦。”而另一方面，《太阳／月亮》及《欧米伽红宝石／阿尔法蓝宝石》的总监大森滋则认为，那款游戏是他职业生涯中压力远没有那么大的时期。《红宝石／蓝宝石》是他参与开发的第一批宝可梦游戏，标志着他从粉丝到创作者的身份正式转变。“实际上做起来非常有趣，我能够想着‘这是我在做的’，”大森说道。
+  zh: “我压力大到不得不去医院，胃出了问题，不得不做胃镜检查，医生也查不出是什么毛病——压力实在太大了，”增田说道，“发售前一晚，我梦见它彻底失败了，简直是一场噩梦。”另一方面，《太阳·月亮》及《欧米伽红宝石·阿尔法蓝宝石》的总监大森滋，却把那段时期视作职业生涯中轻松得多的阶段。《红宝石·蓝宝石》是他参与开发的第一部宝可梦作品，标志着他从玩家正式转变为创作者。“实际上做起来非常开心，我当时心里会想：‘这是我在做的游戏。’”大森说道。
   ja: '"I got really stressed out and had to go to the hospital and had some stomach issues and had to get a camera inserted and they didn’t know what it was – very stressful," Masuda says. "The night before release I had a dream that it was a complete failure, a total nightmare." Alternatively, Shigeru Ohmori, director of Sun and Moon and Omega Ruby and Alpha Sapphire, views the game as a far less stres'
   lang: ja
   year: 2017
@@ -19934,10 +19964,11 @@ quotes:
   publication: Game Informer 独家特写
   title: Game Informer 独家专访：为何《红宝石·蓝宝石》是 Game Freak 史上最艰巨的一役？——增田顺一复盘 GBA 转型阵痛、健康危机与破局之道
   score: 4
-  why: 增田顺一回忆《红宝石／蓝宝石》开发期间因压力就医，发售前一晚还梦见游戏彻底失败，是系列史上少见的健康代价记录。
+  why: 增田顺一回忆《红宝石·蓝宝石》开发期间因压力就医，发售前一晚还梦见游戏彻底失败，是系列史上少见的健康代价记录。
   more: 同一段里，大森滋说自己参与这款游戏时反而觉得有趣，两人对同一项目的感受形成对照。
   people:
   - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 黑·白
   - 宝可梦 红宝石·蓝宝石
@@ -19952,7 +19983,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：我很想制作钻角犀兽赛跑
-  zh: 我们还问了增田和大森希望未来看到宝可梦探索哪种尚未涉足的类型。“这算是《X／Y》里的一个彩蛋，但在那个世界里钻角犀兽赛跑是存在的。那里可能有一个信息，就是我真的很想制作钻角犀兽赛跑，”增田说。
+  zh: 我们还问了增田和大森，在宝可梦尚未涉足的类型中，他们未来希望尝试哪一种。“这算是《X·Y》里的一个小彩蛋，那个世界里存在钻角犀兽赛跑。或许这也暗藏着我的心意——我真的很想做一款钻角犀兽赛跑游戏。”增田说道。
   ja: We also asked which genre Pokémon hasn't explored that Masuda and Ohmori would like to see in the future. "It’s kind of an Easter Egg from X and Y, but Rhydon Racing was a thing in that world. There might be a message in there that I really want to create Rhydon racing," Masuda says.
   lang: en
   year: 2017
@@ -19960,8 +19991,8 @@ quotes:
   publication: Game Informer
   title: Game Informer 2017：增田顺一与大森滋谈最喜欢的宝可梦衍生作品
   score: 4
-  why: 增田把《X／Y》里的彩蛋当作真实企划意愿说出来，透露了衍生作品的一个具体方向。
-  more: 《X／Y》中钻角犀兽赛跑作为彩蛋出现；增田顺一同时是GAME FREAK联合创始人、作曲家、制作人兼总监。
+  why: 增田把《X·Y》里的彩蛋当作真实企划意愿说出来，透露了衍生作品的一个具体方向。
+  more: 《X·Y》中钻角犀兽赛跑作为彩蛋出现；增田顺一同时是GAME FREAK联合创始人、作曲家、制作人兼总监。
   people:
   - 增田顺一
   - 大森滋
@@ -19983,7 +20014,7 @@ quotes:
   reported: true
   kind: quote
   hook: 大森：想尝试真正以动作为主的宝可梦游戏
-  zh: “我真的很想尝试制作一款真正以动作为主的游戏，”大森说。“当然，我们已经通过格斗游戏有了类似的东西，所以很难说会是什么。也许像2D横版动作游戏。”
+  zh: “我真的很想尝试制作一款真正以动作为核心的游戏，”大森说，“当然，我们已经有过格斗游戏之类的尝试，所以不好说具体会是什么样子——也许会是一款 2D 横版动作游戏吧。”
   ja: '"I really want to try working on a real action-focused game," Ohmori says. "Of course, we’ve kind of got those already with fighting games as well so it’s hard to say what it would be. Like a 2D side-scrolling action game, maybe."'
   lang: en
   year: 2017
@@ -20012,7 +20043,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：是动画公司提议让皮卡丘当主角搭档
-  zh: “那其实是动画制作公司做出的决定，或者说向我们提出的宝贵提议，”增田先生回忆道，“他们最初带着这个想法来找我们，表示希望能以皮卡丘作为主角的核心伙伴。因为在当时的小学校园里，皮卡丘已经在孩子们之间掀起了一股风潮。它在游戏常青森林里属于稀有、不容易遭遇的宝可梦，正因难以寻觅，孩子们反而在课间互相交流传阅，都对它印象极其深刻。”
+  zh: “那是制作动画的公司的决定，或者说建议，”增田说，“他们最初来找我们，说想让皮卡丘登场，因为当时皮卡丘在学校的孩子们之间非常受欢迎。它是很难找到的宝可梦，所以孩子们都知道它。”
   ja: '"That was a decision, or rather a suggestion, from the company that made the anime," Masuda says, "They originally came to us with the idea that they wanted to feature Pikachu, because Pikachu at the time was really popular amongst kids in school. It is a hard-to-find Pokémon, so kids knew about it."'
   lang: ja
   year: 2017
@@ -20021,7 +20052,7 @@ quotes:
   title: '[访谈翻译] Game Informer 独家专访：增田顺一谈初代动画——“我们起初并不确定它能否成功”与大谷育江皮卡丘之声的诞生'
   score: 4
   why: 皮卡丘成为品牌门面并非 GAME FREAK 主动规划，而是 OLM Inc. 的提议，理由是小学校园里皮卡丘已掀起风潮。
-  more: 同段提到皮卡丘在游戏常青森林里稀有难遇，孩子们课间互相交流传阅。
+  more: 同段提到皮卡丘在游戏里很难遇到，因此孩子们都很了解它。
   people:
   - 增田顺一
   - 大谷育江
@@ -20036,7 +20067,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：大谷育江试音后我们仍心里没底
-  zh: “他们特意请来了皮卡丘的声优大谷育江女士进行试音录制，随后把样片展示给我们看。我们听着试音片段里，大谷女士一遍又一遍用极其软萌治愈的语调呼唤着自己的名字‘皮卡～丘！’，”增田先生说道，“虽然我们一开始确实心里没底、不太确定这种改动是否合适，但事实证明，这个决定取得了绝妙的成功。”
+  zh: “他们请皮卡丘的声优大谷育江女士试录了一段声音，给我们看了片段，我们听着它一遍又一遍用非常可爱的方式说着自己的名字，”增田说，“我们当时不太确定，但结果很成功。”
   ja: '"They actually had [Pikachu''s] voice actress, Ms. Ikue Ōtani, do a take on the voice and they showed us a clip of it and we listened to the sound of it saying its name over and over in a really cute way," Masuda says, "We weren’t really sure about it, but it worked out."'
   lang: ja
   year: 2017
@@ -20045,7 +20076,7 @@ quotes:
   title: '[访谈翻译] Game Informer 独家专访：增田顺一谈初代动画——“我们起初并不确定它能否成功”与大谷育江皮卡丘之声的诞生'
   score: 4
   why: 宝可梦在动画中喊自己名字的设定来自 OLM Inc.，GAME FREAK 起初抱有疑虑，最终被证明成功。
-  more: 大谷育江用软萌语调反复呼唤「皮卡～丘！」的试音片段。
+  more: 大谷育江一遍又一遍用可爱方式喊出自己名字的试音片段。
   people:
   - 增田顺一
   - 大谷育江
@@ -20063,7 +20094,7 @@ quotes:
   reported: true
   kind: quote
   hook: 岩尾和昌：这是我首次担任总监
-  zh: 我们这组宝可梦独家专题报道的最后一篇，是一段展示《宝可梦 究极之日·究极之月》实机内容的视频。探访 GAME FREAK 时，我们来到游戏总监岩尾和昌的工位前，他向我们展示了阿罗拉摄影俱乐部。这是岩尾首次担任总监；他从《宝可梦 黑·白》开发时期起便在 GAME FREAK 工作。观看视频前，先来看看宝可梦公司对这一新模式的介绍。
+  zh: 我们这组宝可梦独家专题报道的最后一篇，是一段展示《宝可梦 究极之日·究极之月》实机内容的视频。探访 Game Freak 时，我们来到游戏总监岩尾和昌的工位前，他向我们展示了阿罗拉摄影俱乐部。这是岩尾首次担任总监；他从《宝可梦 黑·白》开发时期起便在 Game Freak 工作。观看视频前，先来看看宝可梦公司对这一新模式的介绍……
   ja: We're ending our stretch of exclusive features covering Pokémon with a video feature showing off Pokémon Ultra Sun and Ultra Moon in action. While visiting Game Freak, we stopped by the desk of Pokémon Ultra Sun and Ultra Moon's director Kazumasa Iwao and he showed off the Alola Photo Club. The game marks Iwao's directorial debut, and he has been with Game Freak since the development of Pokémon Bl
   lang: en
   year: 2017
@@ -20090,7 +20121,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田：红绿时代用汇编语言，连乘法都没有
-  zh: 此外，增田顺一还回顾并怀念了《红／绿》开发初期的情形：“红绿时代是用汇编语言编写的，那种语言连乘法都没有，所以只能通过反复累加来实现乘法。”
+  zh: 此外，增田顺一怀念起《红·绿》开发初期的情形：“《红·绿》时代是用汇编语言写的，这种语言连乘法都没有，只能靠反复做加法来实现乘法。”
   ja: また、「赤・緑時代はアセンブリ言語で書いてるので、かけ算もない言語なので、足し算を回数することでかけ算にしている」と、赤・緑の開発当初を振り返りながら懐かしむ増田さん。
   lang: ja
   year: 2017
@@ -20098,10 +20129,11 @@ quotes:
   publication: ポケットモンスターがどうやって作られているのかが垣間見えるデザイン・アイデアスケッチなどの貴重な資料＆インタビューが聞けるムービーが公開中
   title: GIGAZINE 独家特写 GAME FREAK 档案库：从《红／绿》到《日月》绝密手稿大公开——增田顺一与大森滋谈初代汇编极限优化与宝可梦设计原案
   score: 5
-  why: 初代《红／绿》用汇编语言编写，语言本身不含乘法，只能靠反复累加实现，是开发极限优化的具体例证。
+  why: 初代《红·绿》用汇编语言编写，语言本身不含乘法，只能靠反复做加法实现，是开发极限优化的具体例证。
   more: 同一访谈中还有正弦波用8字节加1比特表示、宝可梦叫声靠切换波形合成等优化细节。
   people:
   - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 红·绿
   - 宝可梦 太阳·月亮
@@ -20113,7 +20145,7 @@ quotes:
   reported: false
   kind: quote
   hook: 正弦波只用8字节加1比特就能表示
-  zh: 负半部则通过将正半部直接翻转来表示。由此，仅凭8字节加1比特便能掌控整条正弦波曲线。
+  zh: 负半周则通过翻转正半周来表现。由此，仅用 8 字节加 1 比特便能控制整条正弦波曲线。
   ja: マイナス部分はプラス部分を反転させること表現したそうです。これにより、サインカーブを8バイトと1ビットでコントロールできたとのこと。
   lang: ja
   year: 2017
@@ -20122,9 +20154,10 @@ quotes:
   title: GIGAZINE 独家特写 GAME FREAK 档案库：从《红／绿》到《日月》绝密手稿大公开——增田顺一与大森滋谈初代汇编极限优化与宝可梦设计原案
   score: 5
   why: 为压缩数据量，正向部分简化为8个数据点，负半部直接翻转，仅凭8字节加1比特掌控整条正弦波曲线。
-  more: 增田顺一还谈到《红／绿》时代音频驱动由他亲自编写，宝可梦叫声通过合成多种波形实现。
+  more: 增田顺一还谈到《红·绿》时代音频驱动由他亲自编写，宝可梦叫声通过合成多种波形实现。
   people:
   - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 红·绿
   - 宝可梦 太阳·月亮
@@ -20139,7 +20172,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：红绿发售后我们差不多没钱了
-  zh: “红绿发售之后，还有后续作品，我们没多少钱。那时候我们差不多没钱了，因为开发资金什么的都花光了，所以我们需要做点别的游戏来维持经营，”增田说。增田在一款从未在美国发售的游戏《Bazaar de Gosāru no Game de Gosāru》中担任程序员，同时为《金/银》作曲。
+  zh: “《红·绿》以及后续版本发售后，我们手上其实没什么钱。那时候几乎快没钱了，因为开发资金之类全都花光了，所以我们得做些别的游戏来维持公司运转。”增田说道。当时增田在一款从未在北美发售的游戏《Bazaar de Gosāru no Game de Gosāru》中担任程序员，同时兼顾为《金·银》作曲。
   ja: “After Red and Green came out, and the follow-up games, we didn’t have a lot of money. We were kind of out of money at that point because we had spent all the development funds and everything, so we needed to make some other games to stay in business,” Masuda says. Masuda worked as a programmer on a game that never released in America called Bazaar de Gosāru no Game de Gosāru at the same time he c
   lang: en
   year: 2017
@@ -20147,13 +20180,10 @@ quotes:
   publication: Game Informer
   title: Game Informer 2017：增田顺一谈《宝可梦 金·银》的开发困境与京都灵感
   score: 5
-  why: 揭示《金/银》开发前GAME FREAK的财务困境，需靠其他游戏维持经营。
-  more: 增田顺一在《Bazaar de Gosāru no Game de Gosāru》中担任程序员，同时为《金/银》作曲。
+  why: 揭示《金·银》开发前GAME FREAK的财务困境，需靠其他游戏维持经营。
+  more: 增田顺一在《Bazaar de Gosāru no Game de Gosāru》中担任程序员，同时为《金·银》作曲。
   people:
   - 增田顺一
-  - 大森滋
-  - 杉森建
-  - 森本茂树
   works:
   - 宝可梦 金·银
   note: 增田顺一是Game Freak的作曲家、游戏设计师，后来成为宝可梦系列的主要制作人。
@@ -20170,7 +20200,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：以京都为原型后开发快速推进
-  zh: 当他全职转入《金/银》时，游戏还没达到应有的状态。“开发进展不如我们期望的那么顺利。那时候我算是接手了，我们决定以京都为原型来制作游戏，然后[从那时起]我们算是快速地推进了开发，”增田说。
+  zh: 当他全职投入《金·银》时，游戏远未达到理想状态。“开发进展不如我们预期的顺利。那时候我算是接手了项目，大家决定以京都为原型来制作这部作品，并从那时起迅速推进了开发。”增田说道。
   ja: When he moved over to Gold and Silver full time, the game wasn’t where it needed to be. “Development wasn’t going as well as we had hoped it would. At that point I kind of took over and we decided to make the game based on Kyoto, and we sort of rapidly developed the game [from that point on,]” Masuda says.
   lang: en
   year: 2017
@@ -20178,13 +20208,10 @@ quotes:
   publication: Game Informer
   title: Game Informer 2017：增田顺一谈《宝可梦 金·银》的开发困境与京都灵感
   score: 4
-  why: 说明《金/银》开发转折点，京都成为游戏原型并加速了进度。
+  why: 说明《金·银》开发转折点，京都成为游戏原型并加速了进度。
   more: 增田顺一接手开发，此前进展不如期望。
   people:
   - 增田顺一
-  - 大森滋
-  - 杉森建
-  - 森本茂树
   works:
   - 宝可梦 金·银
   links:
@@ -20198,7 +20225,7 @@ quotes:
   reported: true
   kind: quote
   hook: 增田：卡带升级到四兆位，空间翻倍
-  zh: 《金/银》以包含两个地区而闻名：新地区城都，以及《宝可梦 红·绿》的关都。“做红绿的时候，这些素材还是在两兆位卡带上运行的时候，”增田说，“开发到一半我们升级到了四兆位卡带，作为程序员我们就像，‘天哪！空间翻倍了！’”这种容量上的自由让游戏的规模翻倍。
+  zh: 《金·银》以收录两大地区而闻名：全新的城都地区，以及来自《宝可梦 红·绿》的关都地区。“做《红·绿》的时候，这些内容还运行在 2 兆位卡带上，”增田说，“开发到一半我们升级到了 4 兆位卡带，作为程序员大家都在惊叹：‘天哪！容量翻倍了！’”容量上的这份余地，让游戏的规模得以翻倍。
   ja: 'Gold and Silver famously includes two regions: Johto, the new region, and Kanto from Pokémon Red and Green. “With Red and Green, this material was still back when it was running on a two-megabit cartridge,” Masuda says, “And halfway through development we upgraded to a four-megabit cartridge, and as programmers were like, ‘Oh my god! Double the space!’” That freedom in size allowed the game’s scop'
   lang: en
   year: 2017
@@ -20206,13 +20233,10 @@ quotes:
   publication: Game Informer
   title: Game Informer 2017：增田顺一谈《宝可梦 金·银》的开发困境与京都灵感
   score: 5
-  why: 解释《金/银》能包含两个地区的原因，容量翻倍让游戏规模翻倍。
-  more: 《金/银》包含城都和关都两个地区。
+  why: 解释《金·银》能包含两个地区的原因，容量翻倍让游戏规模翻倍。
+  more: 《金·银》包含城都和关都两个地区。
   people:
   - 增田顺一
-  - 大森滋
-  - 杉森建
-  - 森本茂树
   works:
   - 宝可梦 金·银
   links: []
@@ -20232,11 +20256,10 @@ quotes:
   title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
   score: 4
   why: 岩尾和昌首次担任《宝可梦》系列总监，面对世界顶级IP坦言紧张，但当场应下。
-  more: 大森滋在本作中首次担任制作人，此前是《宝可梦 太阳／月亮》的导演。
+  more: 大森滋在本作中首次担任制作人，此前是《宝可梦 太阳·月亮》的总监。
   people:
   - 大森滋
   - 岩尾和昌
-  - 增田顺一
   works:
   - 宝可梦 究极之日·究极之月
   - 宝可梦 太阳·月亮
@@ -20254,7 +20277,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：下一部作品想让他担任总监
-  zh: 在《宝可梦 太阳／月亮》开发中期，我就和岩尾说过，下一部作品想让他担任总监。那是和增田三个人一起去居酒屋喝酒的时候吧？（笑）。
+  zh: 在《宝可梦 太阳·月亮》开发中期，我就和岩尾说过，下一部作品想让他担任总监。那是和增田三个人一起去居酒屋喝酒的时候吧？（笑）。
   ja: 岩尾には、『ポケモン サン・ムーン』開発の中盤ごろに、つぎの作品ではディレクターを任せたい、という話をしました。増田と3人で居酒屋に飲みにいったときだよね？（笑）。
   lang: ja
   year: 2017
@@ -20262,12 +20285,11 @@ quotes:
   publication: 週刊ファミ通
   title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
   score: 4
-  why: 披露岩尾和昌出任《宝可梦 究极之日·究极之月》总监的决定，是在《宝可梦 太阳／月亮》开发中期、与增田顺一三人去居酒屋喝酒时提出的。
-  more: 岩尾和昌在《宝可梦 太阳／月亮》中担任战斗导演，负责整合Ｚ招式、究极异兽等新要素。
+  why: 披露岩尾和昌出任《宝可梦 究极之日·究极之月》总监的决定，是在《宝可梦 太阳·月亮》开发中期、与增田顺一三人去居酒屋喝酒时提出的。
+  more: 岩尾和昌在《宝可梦 太阳·月亮》中担任对战总监，负责整合Z招式、究极异兽等新要素。
   people:
   - 大森滋
   - 岩尾和昌
-  - 增田顺一
   works:
   - 宝可梦 究极之日·究极之月
   - 宝可梦 太阳·月亮
@@ -20283,8 +20305,8 @@ quotes:
   speaker: 岩尾和昌
   reported: false
   kind: quote
-  hook: 岩尾和昌：我最初以游戏设计师身份参与《黑／白》
-  zh: 岩尾和昌先生：我最初以游戏设计师的身份参与了《宝可梦 黑／白》的开发，负责用户界面、对战系统以及宝可梦音乐剧功能。当时我是个完全的新手，对游戏开发知之甚少，但很幸运能接触到游戏如此多的不同方面。
+  hook: 岩尾和昌：我最初以游戏设计师身份参与《黑·白》
+  zh: 岩尾先生：我最初以游戏设计师的身份参与了《宝可梦 黑·白》的开发，负责用户界面、对战系统以及宝可梦音乐剧功能。当时我完全是个新手，对游戏开发知之甚少，但很幸运能接触到游戏中如此多不同的方面。
   ja: 'Mr. Iwao: I first worked on Pokémon Black and Pokémon White as a game designer. I worked on the UI, battle system, and the Pokémon Musical feature. I was a complete beginner and wasn''t knowledgeable about game development, but I was lucky to be able to work on so many different aspects of the game.'
   lang: ja
   year: 2017
@@ -20292,14 +20314,14 @@ quotes:
   publication: An Exclusive Interview with the makers of Pokémon Ultra Sun and Pokémon Ultra Moon!
   title: '[访谈翻译] PocketMonsters 独家专访开发团队：岩尾和昌与大森滋谈《究极之日／究极之月》'
   score: 4
-  why: 披露岩尾和昌入行首作是《宝可梦 黑／白》，负责用户界面、对战系统与宝可梦音乐剧，是了解其开发履历起点的直接材料。
-  more: 同篇大森滋提到自己最初参与的是《宝可梦 红宝石／蓝宝石》，负责游戏环境和通信功能。
+  why: 披露岩尾和昌入行首作是《宝可梦 黑·白》，负责用户界面、对战系统与宝可梦音乐剧，是了解其开发履历起点的直接材料。
+  more: 同篇大森滋提到自己最初参与的是《宝可梦 红宝石·蓝宝石》，负责游戏环境和通信功能。
   people:
   - 岩尾和昌
   - 大森滋
   works:
   - 宝可梦 究极之日·究极之月
-  note: 宝可梦音乐剧是《宝可梦 黑／白》中的一种娱乐活动。
+  note: 宝可梦音乐剧是《宝可梦 黑·白》中的一种娱乐活动。
   links:
   - type: person
     name: 大森滋
@@ -20310,8 +20332,8 @@ quotes:
   speaker: 岩尾和昌
   reported: false
   kind: quote
-  hook: 岩尾和昌：彩虹火箭队起初只打算让关主出现在代理人对战中
-  zh: 岩尾先生：《究极之日／究极之月》可以说是我们迄今为止努力的集大成之作。在开发之初，我们就知道要做一些以其他宝可梦游戏角色为特色的内容。起初，我们只打算让前作中的一些关主训练家出现在代理人对战中，但这些角色个性十足，我们的剧情作者觉得可以构思一个只有《究极之日／究极之月》才能实现的故事来展现他们。于是，通关后的彩虹火箭队剧情就这样开始了。
+  hook: 岩尾和昌：彩虹火箭队起初只打算让历代反派头目出现在对战代理中
+  zh: 岩尾先生：《宝可梦 究极之日·究极之月》可以说是我们迄今为止努力的集大成之作。在开发之初，我们就决定要做一些让其他宝可梦作品角色登场的内容。起初，我们只打算让历代作品中的一些反派头目出现在对战代理中，但这些角色个性十足，我们的剧本作者觉得可以构思一个只有在《究极之日·究极之月》中才能成立的故事来呈现他们。通关后的彩虹火箭队剧情便由此诞生。
   ja: 'Mr. Iwao: Pokémon Ultra Sun and Pokémon Ultra Moon are really kind of a culmination of our efforts up until now, and we knew when setting out on development that we wanted to do something that features haracters from the other Pokémon games. At first, we were planning to just have some of the bosses from previous games appear in the Battle Agency, but these characters have so much personality, and'
   lang: ja
   year: 2017
@@ -20319,7 +20341,7 @@ quotes:
   publication: An Exclusive Interview with the makers of Pokémon Ultra Sun and Pokémon Ultra Moon!
   title: '[访谈翻译] PocketMonsters 独家专访开发团队：岩尾和昌与大森滋谈《究极之日／究极之月》'
   score: 4
-  why: 说明彩虹火箭队剧情并非最初企划，而是剧情作者在开发中提出的方案，是《究极之日／究极之月》通关后内容的来源。
+  why: 说明彩虹火箭队剧情并非最初企划，而是剧本作者在开发中提出的方案，是《宝可梦 究极之日·究极之月》通关后内容的来源。
   more: 同篇岩尾和昌提到古兹马会在剧情中作为盟友帮助你。
   people:
   - 岩尾和昌
@@ -20337,7 +20359,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：杉森建提出用创造新宝可梦时通常会避免的做法设计究极异兽
-  zh: 关于究极异兽，负责宝可梦设计的杉森建先生提出了一个概念，即尝试我们在创造新宝可梦时通常会避免的做法。例如，将水母柔软的质感与玻璃相结合，或者将通常看起来弱小的事物——比如蚊子——变得超级强壮。通过这些概念，我们创造出了与以往宝可梦印象截然不同的究极异兽。
+  zh: 关于究极异兽，负责统筹宝可梦设计的杉森建先生提出了一个概念：去做我们在创作新宝可梦时通常会刻意回避的尝试。例如，将水母柔软的质感与玻璃结合在一起，或者把通常显得弱小的事物——比如蚊子——设计得肌肉发达。借助这些概念，我们创作出了与以往宝可梦印象截然不同的究极异兽。
   ja: With the Ultra Beasts, Ken Sugimori, who oversees the Pokémon designs, came up with the concept of doing things we typically avoid when creating new Pokémon. For example, taking the soft texture of a jellyfish and pairing it with glass, or taking something that normally looks small and weak—like a mosquito—and making it super muscular. With these kind of concepts, we were able to create Ultra Beas
   lang: ja
   year: 2017
@@ -20346,7 +20368,7 @@ quotes:
   title: '[访谈翻译] PocketMonsters 独家专访开发团队：岩尾和昌与大森滋谈《究极之日／究极之月》'
   score: 4
   why: 点出究极异兽的设计方法有别于普通新宝可梦，并举水母质感结合玻璃、把蚊子变得超级强壮为例。
-  more: 同篇岩尾和昌谈到巨翅飞鱼冲浪与皮卡丘的海滩，也是为与《太阳／月亮》有所区别而加入的动作元素。
+  more: 同篇岩尾和昌谈到巨翅飞鱼冲浪与皮卡丘的海滩，也是为与《太阳·月亮》有所区别而加入的动作元素。
   people:
   - 岩尾和昌
   - 大森滋
@@ -20364,7 +20386,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：这是一次以法国洞穴壁画艺术为中心的旅行
-  zh: 在10月31日的一条推文中，大森茂很好地总结了他们此行的目的：“这是一次以法国洞穴壁画艺术为中心的旅行。我们在拉斯科、孔巴海尔、鲁菲尼亚克、丰德戈姆等地发现了独特的洞穴壁画。”
+  zh: 在10月31日的一条推文中，大森滋很好地总结了他们此行的目的：“这是一次以法国洞穴壁画艺术为中心的旅行。我们在拉斯科、孔巴海尔、鲁菲尼亚克、丰德戈姆等地发现了独特的洞穴壁画。”
   ja: Dans un tweet daté du 31 octobre, Shigeru Ohmori résume bien l'objet de leur visite. " C'était un voyage centré sur l'art pariétal français. Nous avons découvert des fresques pariétales uniques dans des sites tels que Lascaux, Combarelles, Rouffignac, Font de Gaume. "
   lang: es
   year: 2017
@@ -20377,10 +20399,11 @@ quotes:
   people:
   - 增田顺一
   - 大森滋
+  - 岩尾和昌
   - 海野隆雄
   works:
   - 宝可梦 X·Y
-  note: 大森茂（Shigeru Ohmori）是 GAME FREAK 的游戏总监，曾担任《宝可梦 太阳／月亮》等作品的导演。
+  note: 大森滋（Shigeru Ohmori）是 GAME FREAK 的游戏总监，曾担任《宝可梦 太阳·月亮》等作品的总监。
   links:
   - type: person
     name: 增田顺一
@@ -20392,7 +20415,7 @@ quotes:
   reported: false
   kind: question
   hook: 岩尾：开发主题是“核心”
-  zh: "我们为游戏的开发定下了“核心”这个主题。我们决定始终专注于核心，也就是作为事物根基的东西，开发这款游戏时始终专注于真正重要的东西，主题就是这样定下来的。宝可梦的“核心”是什么？RPG的“核心”是什么？让一款游戏成其为游戏的“核心”又是什么？为了确保在想新点子、做开发决定时走在正确的路上，我们会不断这样问自己。"
+  zh: 岩尾先生：我们为游戏的开发定下了“核心”这个主题。我们决定始终专注于核心，也就是作为事物根基的东西，开发这款游戏时始终专注于真正重要的东西，主题就是这样定下来的。宝可梦的“核心”是什么？RPG的“核心”是什么？让一款游戏成其为游戏的“核心”又是什么？为了确保在想新点子、做开发决定时走在正确的路上，我们会不断这样问自己。
   ja: "We came up with the theme of “core” for the development of the game. We decided that we wanted to always focus on the core, or what serves as the base of things, and always focus on what is truly important when developing this game, and that's how we landed on the theme. What is the “core” of Pokémon? What is the “core” or an RPG? What is the “core” of what makes a game? We would constantly ask ourselves these kinds of questions to make sure we were on the right track when coming up with new ideas for the game or making development decisions."
   lang: en
   year: 2017
@@ -20400,14 +20423,11 @@ quotes:
   publication: Pokemon.com / PocketMonsters.net
   title: Pokemon.com 官方独家专访：大森滋与岩尾和昌揭秘《宝可梦 究极之日·究极之月》集大成之道
   score: 4
-  why: 岩尾和昌解释双版本是为了让索尔迦雷欧与露奈雅拉获得同等重视，并深入探索它们与奈克洛兹玛的关联。
+  why: 岩尾和昌说明本作开发主题定为“核心”，在构思新点子和做开发决策时不断追问宝可梦、RPG与游戏本身的本质。
   more: 同一访谈中岩尾提到《太阳·月亮》的故事围绕这两只传说宝可梦展开并获好评。
   people:
   - 大森滋
   - 岩尾和昌
-  - 杉森建
-  - 坂木
-  - 古兹马
   works:
   - 宝可梦 究极之日·究极之月
   - 宝可梦 太阳·月亮
@@ -20421,7 +20441,7 @@ quotes:
   reported: false
   kind: quote
   hook: 大森滋：杉森建提出做不像生物的宝可梦
-  zh: "对于究极异兽，负责宝可梦设计的杉森建提出了一个概念：去做那些我们创作新宝可梦时通常会避免的事。比如，把水母的柔软质感和玻璃搭配起来，或者把蚊子这类通常看起来又小又弱的东西做得肌肉发达。借助这样的概念，我们做出了给人的印象与以往的宝可梦大不相同的究极异兽。"
+  zh: 大森先生：对于究极异兽，负责宝可梦设计的杉森建提出了一个概念：去做那些我们创作新宝可梦时通常会避免的事。比如，把水母的柔软质感和玻璃搭配起来，或者把蚊子这类通常看起来又小又弱的东西做得肌肉发达。借助这样的概念，我们做出了给人的印象与以往的宝可梦大不相同的究极异兽。
   ja: "With the Ultra Beasts, Ken Sugimori, who oversees the Pokémon designs, came up with the concept of doing things we typically avoid when creating new Pokémon. For example, taking the soft texture of a jellyfish and pairing it with glass, or taking something that normally looks small and weak—like a mosquito—and making it super muscular. With these kind of concepts, we were able to create Ultra Beasts that give a very different impression to the Pokémon that have been created thus far."
   lang: en
   year: 2017
@@ -20434,9 +20454,6 @@ quotes:
   people:
   - 大森滋
   - 岩尾和昌
-  - 杉森建
-  - 坂木
-  - 古兹马
   works:
   - 宝可梦 究极之日·究极之月
   - 宝可梦 太阳·月亮
@@ -20450,7 +20467,7 @@ quotes:
   reported: false
   kind: question
   hook: 巨翅飞鱼冲浪是在致敬冲浪皮卡丘吗？
-  zh: "有两个原因。一是我们想让这两款游戏与《宝可梦 太阳》《宝可梦 月亮》有所区别，所以想在一定程度上改变玩法的手感，办法之一就是加入一些动作要素（不过不会因为玩法太难而让你无法推进）。另一个原因是，我们想比以前更突出阿罗拉地区的魅力，而我们知道用冲浪这个动作可以做到。我觉得，皮卡丘海滩对于这款作为系列集大成之作的游戏来说，也是一个不错的内容。"
+  zh: 岩尾先生：有两个原因。一是我们想让本作与《宝可梦 太阳·月亮》有所区别，所以想在一定程度上改变玩法的手感，办法之一就是加入一些动作要素（不过不会因为玩法太难而让你无法推进）。另一个原因是，我们想比以前更突出阿罗拉地区的魅力，而我们知道用冲浪这个动作可以做到。我觉得，皮卡丘海滩对于这款作为系列集大成之作的游戏来说，也是一个不错的内容。
   ja: "There were two reasons. One is that we wanted to differentiate the games from Pokémon Sun and Pokémon Moon, so we wanted to change how the gameplay felt to some extent, and one way we accomplished that was by adding some action-based elements (that won't prevent you from progressing if the gameplay is too difficult, though). We also wanted to feature the allure of the Alola region even more than before, and we knew we could accomplish that using surfing as an action. I think Pikachu's Beach was another good feature to go into a game that served as the culmination of its series."
   lang: en
   year: 2017
@@ -20463,9 +20480,6 @@ quotes:
   people:
   - 大森滋
   - 岩尾和昌
-  - 杉森建
-  - 坂木
-  - 古兹马
   works:
   - 宝可梦 究极之日·究极之月
   - 宝可梦 太阳·月亮
