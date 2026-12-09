@@ -17,7 +17,7 @@ interviewee: 杉森建
 original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
-translator: DeepSeek 初译
+translator: PokeAmice（DeepSeek 初译 / 人工精校）
 source:
   title: インタビュー関係 ─ ポケモンBWシリーズ不満点まとめwiki（3代目）
   url: https://w.atwiki.jp/bwhuman2/pages/83.html
@@ -29,124 +29,124 @@ review_scope: 正文是粉丝 wiki 从 2ch 帖子整理的杂志访谈摘录，�
 workflow:
   fetch: fan wiki
   translation: deepseek-machine
-  proofreading: pending
+  proofreading: manual-verified
   published: draft
 entities:
   people:
   - 杉森建
+  - 大村祐介
+  - 景山将太
   works:
   - 宝可梦 黑·白
-pending_review_regions: 87
-display_title: "杉森建谈《宝可梦 黑／白》角色设计"
-dek: "杉森建讲述《宝可梦 黑／白》主人公年龄提升及N等角色设计过程"
-summary: "杉森建在访谈中谈到，增田要求提高主人公年龄，设定为更年长的世代。因N的设计戴着帽子，他考虑让所有角色都戴帽子。合众地区及N、魁奇思、等离子团的设计由女性设计师负责。"
+pending_review_regions: 0
+display_title: "杉森建谈《宝可梦 黑·白》角色设计"
+dek: "杉森建与大村祐介谈《宝可梦 黑·白》主角年龄设定、N与道馆馆主设计，附景山将太谈N的配乐构思。"
+summary: "《Nintendo DREAM》杂志访谈摘录。杉森建与大村祐介谈及《宝可梦 黑·白》提高主角年龄、为N与主角配戴鸭舌帽，以及红豆杉博士、黑连、白露、真菰、魁奇思、等离子队和各道馆馆主的设计经过；末段并收录景山将太关于增田顺一编曲要求与N“八音盒”主题曲构思的发言。"
 topics:
+- 角色设计
 - 地区设定
 - 音乐制作
 parallel_items:
 - type: heading
   original: ニンテンドードリーム 2010年1月号に掲載されたポケモンBWのインタビュー。
-  translation: 刊载于Nintendo DREAM 2010年1月号的宝可梦BW访谈。
+  translation: "刊载于《Nintendo DREAM》2010年1月号的《宝可梦 黑·白》访谈。"
   level: 2
-  note: Nintendo DREAM是日本德间书店发行的游戏杂志。
+  note: "《Nintendo DREAM》是日本德间书店发行的任天堂游戏杂志；原刊实为2011年1月号（Vol. 201），wiki 误记作2010年1月号。"
 - type: heading
   original: ニンドリの杉森が語る主人公(とついでにN)
-  translation: Nintendo DREAM上杉森谈主人公（顺便也谈了N）
+  translation: "《Nintendo DREAM》中杉森谈主角（顺便谈N）"
   level: 3
-  note: 杉森指杉森建，Game Freak董事，宝可梦角色设计核心人物。
 - type: paragraph
   original: 今回は、増田から主人公の年齢を上げてくれというオーダーがありました。
-  translation: 这次增田提出要求，希望把主人公的年龄提高。
+  translation: "这次增田提出要求，希望提高主角的年龄。"
 - type: paragraph
   original: 今までのように10歳とか11歳のイメージではなくて、もっと上の世代にしてくれと。
-  translation: 不是以往那种10岁或11岁的印象，而是要设定成更年长的世代。
+  translation: "不再是过去10岁、11岁那种印象，而是再大一些的年龄层。"
 - type: paragraph
   original: あとポケモンの主人公に必要な要素として帽子とかばんがあって、これがデザインの取っ掛かりなることが意外と多いんです。
-  translation: 另外，宝可梦的主人公需要帽子和包这些要素，这些意外地经常成为设计的切入点。
+  translation: "另外，宝可梦主角不可或缺的元素是帽子和包，这往往意外地成为设计的切入点。"
 - type: paragraph
   original: どうしようかと思っていたら、増田の方から上がってきたNのデザインが、キャップをかぶっていたんです。
-  translation: 我正在想该怎么办的时候，增田那边拿过来的N的设计，是戴着帽子的。
+  translation: "我正琢磨怎么办时，增田那边送来的N的设计稿戴着鸭舌帽。"
 - type: paragraph
   original: Nという キャラクター はまるっきり敵というイメージではなく、割と主人公たちに近い存在だと聞いたので
-  translation: 听说N这个角色并不是纯粹的敌人形象，而是与主人公们比较接近的存在，所以
+  translation: "听说N并非彻底的反派形象，而是比较贴近主角们的存在，"
 - type: paragraph
   original: じゃあ全員キャップをかぶらせたら面白いんじゃないかと。
-  translation: 那不如让所有人都戴上帽子，会不会很有趣呢。
+  translation: "那干脆让全员都戴鸭舌帽，岂不是挺有意思。"
 - type: paragraph
   original: これまでもキャップの男の子主人公はいたんですけど、キャップの女の子主人公はいませんでしたし。
-  translation: 此前虽然也有戴帽子的男主角，但没有戴帽子的女主角。
+  translation: "以前虽然有过戴鸭舌帽的男主角，但戴鸭舌帽的女主角还从未有过。"
 - type: paragraph
   original: 増田のイメージを絵にする部署があって、そこにいる女性デザイナーがイッシュ地方のデザインを始め、Nやゲーチス、プラズマ団をデザインに起こした
-  translation: "有一个部门负责把增田的印象画成图，那里的女性设计师开始设计合众地区，并绘制了N、魁奇思和等离子队的设计稿。"
-  note: 增田指增田顺一，Game Freak 董事，宝可梦系列主要作曲家。
+  translation: "有个部门负责将增田的构想具象成画稿，那里的一位女性设计师以合众地区的设计为首，绘制了N、魁奇思和等离子队的设计稿。"
 - type: heading
   original: 杉森が語るN
   translation: 杉森谈N
   level: 3
 - type: paragraph
   original: Nは増田のイメージが中心ですね。
-  translation: N主要是以增田的印象为核心。
+  translation: "N主要以增田的构想为核心。"
 - type: paragraph
   original: とにかく天才をだしたいというオーダーを、増田の下にいた女性デザイナーが彼女なりに｢天才とは何か｣を考えた結果
-  translation: 总之，接到“想做出一个天才”的要求后，增田手下的女性设计师按自己的方式思考了“天才是怎样的”，结果……
+  translation: "接到“总之想塑造一位天才”的要求后，增田手下那位女性设计师按自己的理解思索“何为天才”，结果"
 - type: paragraph
   original: ちょっと見た目が中性的で、芸術家タイプというか、敵らしかぬデザインが上がってきました。
-  translation: 外观有些中性，算是艺术家类型吧，设计稿出来时不太像敌人。
+  translation: "交上来的设计偏中性、带点艺术家气质，不太像传统反派。"
 - type: paragraph
   original: ストレートにイケメンですが、ポーズを見るとわかるんですけど、ちょっと普通とは違う人です(笑)
-  translation: 直接看是个帅哥，但看姿势就能明白，他有点和普通人不一样（笑）。
+  translation: "单看脸是标准帅哥，但看姿势就知道，他跟普通人不太一样（笑）。"
 - type: paragraph
   original: 天才ならではの危うい感じがあります。
-  translation: 有一种只有天才才有的危险感。
+  translation: "透着天才特有的危险气息。"
 - type: paragraph
   original: ゲーチスに関しても詳細な設定があって、それを基にNを描いたデザイナーがデザインしています。とにかく、ゲーチスに関しては異様な感じにしたいと。
-  translation: 关于魁奇思也有详细的设定，设计N的那位设计师就是基于这些设定来设计的。总之，魁奇思方面是想要做出一种异样的感觉。
+  translation: "魁奇思也有很细致的设定，由画N的那位设计师照着设定完成。总之对魁奇思的要求是要营造诡异感。"
 - type: paragraph
   original: かなり異様な服を着ていて、異様な姿をしています。
-  translation: "他穿着相当奇异的服装，外形也很怪异。"
+  translation: "他穿着相当怪异的服装，外观也很诡异。"
 - type: paragraph
   original: プラズマ団自体は、中世の騎士団みたいなイメージですね。ロゴもそんな感じです。ただしたっぱのデザインは毎回割と悩むんですよ。今回したっぱを描いたのは大村なんですけど。
-  translation: "等离子队本身给人的印象，就像中世纪的骑士团。标志也是那种感觉。不过手下的设计每次都会让我相当头疼。这次画手下的是大村。"
-  note: 大村是宝可梦系列的角色设计师大村祐介。
+  translation: "等离子队本身给人的印象类似中世纪骑士团，队徽也是那种感觉。不过每次设计手下都很让人头疼，这次的手下是由大村画的。"
+  note: 大村指大村祐介，GAME FREAK 角色设计师。
 - type: heading
   original: 大村
   translation: 大村
   level: 3
 - type: paragraph
   original: ｢王を守る騎士団っぽい人｣というイメージでまとめています。
-  translation: 我是以“像是守护国王的骑士团的人”这个印象来归纳设计的。
+  translation: "我是按“守护国王的骑士团成员”的印象来统一设计的。"
 - type: paragraph
   original: 自分としては、この頭の形は冒険でしたね。見方によってはマヌケに見えるかもしれない(笑)
-  translation: 对我自己来说，这个头部的形状算是一次冒险。根据看的角度不同，也许看起来会有点傻（笑）。
+  translation: "对我来说，这个头套造型算是一次冒险。换个角度看，也许会显得有点蠢（笑）。"
 - type: paragraph
   original: でもしたっぱだし、ちょっとマヌケなくらいでいいのかなと。
-  translation: 不过反正只是手下，稍微有点傻乎乎的感觉也许正好。
+  translation: "不过反正只是手下，稍微有点傻气倒也正好。"
 - type: paragraph
   original: あと男女が似てしまうんですよ。そこはちょっとどうかなと思ってたんですけど
-  translation: 还有就是男女会变得很像。这一点我本来觉得有点不太合适。
+  translation: "另外男女造型会很相像，这点我本来也有点犹豫，"
 - type: paragraph
   original: 実際にフィールド上でしたっぱが集団で出てきた時、みんな丸い頭なのが異様な雰囲気を出しているんですよ。
-  translation: 实际上在场景里手下成群出现时，大家都是圆脑袋，反而营造出了一种异样的氛围。
+  translation: "结果手下在地图上成群出现时，满屏的圆脑袋反而营造出一种诡异的氛围。"
 - type: paragraph
   original: 逆によかったかなと思っています。
-  translation: 我反过来觉得这样也许不错。
+  translation: "我反而觉得这样挺好的。"
 - type: heading
   original: Nに関してはこのぐらい
-  translation: 关于N，就说到这个程度。
+  translation: "关于N就说到这儿"
   level: 3
 - type: paragraph
   original: 他にジムリとかポケモンのデザインについてがかなりあるから攻略本よりニンドリ買うのをお勧めする
-  translation: 此外，关于道馆馆主和宝可梦设计的内容也相当多，所以建议买Nintendo DREAM而不是攻略本。
-  note: Nintendo DREAM是日本出版社德间书店发行的任天堂游戏情报杂志。
+  translation: "除此之外，道馆馆主和宝可梦设计的内容也相当丰富，比起攻略本更推荐买《Nintendo DREAM》。"
 - type: paragraph
   original: ただしニンドリはフウロ(とちょっとアデク)までしかイラストが載ってない
-  translation: 不过Nintendo DREAM上只登载到风露（以及一点点阿戴克）的插画。
+  translation: "不过《Nintendo DREAM》只登到风露（外加一点阿戴克）的插画。"
 - type: paragraph
   original: アララギは開発中盤までは太ったおっさんだったとかいろいろ面白いぞ
-  translation: 红豆杉在开发中期之前还是个胖大叔之类的，有很多有趣的内容。
+  translation: "红豆杉在开发中期之前还是个胖大叔，之类的小趣闻挺多的。"
 - type: heading
   original: 各キャラクターのデザインについての要約
-  translation: 各角色设计的摘要
+  translation: "各角色设计要点整理"
   level: 3
 - type: heading
   original: 主人公
@@ -154,83 +154,82 @@ parallel_items:
   level: 3
 - type: paragraph
   original: 今回は今までのように10、11歳ではなくもっと上の世代のイメージ
-  translation: 这次不像以往那样是10、11岁，而是更年长世代的印象。
+  translation: "这次不再是过去的10、11岁，而是更年长的年龄层印象。"
 - type: paragraph
   original: 男主人公はイケメン風に描いた。
-  translation: 男主人公画成了帅哥风格。
+  translation: "男主角画成了帅哥风格。"
 - type: paragraph
   original: しかし杉森は本当はイケメンはあまり好きじゃないので、イケメンはできるだけ描かないようにしている
-  translation: 但杉森其实不太喜欢帅哥，所以尽量不画帅哥。
+  translation: "不过杉森其实不太喜欢帅哥，平时尽量不画帅哥。"
 - type: heading
   original: アララギ博士とパパ
-  translation: 红豆杉博士和爸爸
+  translation: "红豆杉博士与爸爸"
   level: 3
 - type: paragraph
   original: 開発中盤までは男性で、しかも太ったおっさんと老人という杉森いわく最悪の組み合わせ
-  translation: 到开发中期为止是男性，而且是胖大叔和老人，杉森说这是最糟糕的组合。
+  translation: "直到开发中期还是男性，而且是胖大叔配老头，按杉森的话说是最糟组合。"
 - type: paragraph
   original: 杉森が増田に博士を女にしろと文句を言った。アララギはニューヨーク的な働く女性のイメージ
-  translation: 杉森向增田抱怨，要求把博士改成女性。红豆杉的形象是纽约式的职业女性。
-  note: 增田顺一为Game Freak董事，宝可梦系列主要开发者之一。
+  translation: "杉森向增田抗议，要求把博士改成女性。红豆杉的形象设定为纽约式的职场女性。"
 - type: heading
   original: チェレン
   translation: 黑连
   level: 3
 - type: heading
   original: まじめで融通かきかない理知的なイメージ
-  translation: 认真、不知变通、理智的形象
+  translation: "认真、不知变通的理智形象"
   level: 3
 - type: paragraph
   original: 生徒会長やってそうだからジャケットっぽいのを着せている
-  translation: 因为看起来像学生会会长，所以让他穿了类似夹克的外套。
+  translation: "因为看着像学生会长，所以给他穿了类似西装夹克的外套。"
 - type: heading
   original: ベル
   translation: 白露
   level: 3
 - type: paragraph
   original: マイペースな女の子、あまりいけてない感じにしている
-  translation: 我行我素的女孩，刻意做得不太时髦。
+  translation: "我行我素的女孩，刻意打扮得不怎么时髦。"
 - type: paragraph
   original: 今回あんまり丸いラインを持った女の子らしい女の子がいないから、主人公とは逆のイメージに
-  translation: 这次没有太多圆润线条、很有女孩味的女孩，所以做成了与主角相反的形象。
+  translation: "这次缺少线条圆润、很有少女感的女生，所以把她做成与主角相反的印象。"
 - type: heading
   original: マコモ
   translation: 真菰
   level: 3
 - type: paragraph
   original: 見た目よりは年齢は高いけど、自称「夢見る乙女」。アララギとだいたい同い年
-  translation: 年龄比外表看起来大，自称“做梦的少女”。和红豆杉差不多同岁。
+  translation: "实际年龄比外表大，自称“爱做梦的少女”，和红豆杉大致同龄。"
 - type: paragraph
   original: 一般トレーナーの女性研究員のドットをベースに作ったゲームシンク解説要因
-  translation: "以一般训练家的女性研究员的像素图为基础制作的游戏同步解说角色。"
+  translation: "以普通训练家女性研究员的像素画为基础，作为游戏同步解说员设计出来的角色。"
 - type: paragraph
   original: すぐに妄想に走りそうな、ちょっととろんとした目をしている
-  translation: "眼神有些慵懒，似乎随时会陷入妄想。"
+  translation: "长着一双有些迷离、仿佛随时要陷入妄想的眼睛。"
 - type: heading
   original: N
   translation: N
   level: 3
 - type: paragraph
   original: 天才ならではの危うい感じで中性的、芸術家のような感じで主人公に近いデザイン
-  translation: "带着天才特有的危险气质，中性，像艺术家一样，设计上接近主角。"
+  translation: "带有天才特有的危险感，中性、像艺术家，设计上贴近主角。"
 - type: heading
   original: ストレートなイケメンだけどちょっと普通とは違う人
-  translation: 是直率的帅哥，但有些与众不同
+  translation: "标准帅哥，但有点与众不同"
   level: 3
 - type: paragraph
   original: 景山はN＝オルゴールという作曲のテーマをたてている
-  translation: 景山确立了N＝八音盒这一作曲主题
-  note: 景山指景山将太，Game Freak作曲家，曾负责《宝可梦 黑·白》部分乐曲。
+  translation: "景山确立了“N＝八音盒”的作曲主题。"
+  note: 景山指景山将太，GAME FREAK作曲家，负责《宝可梦 黑·白》音频统筹与部分作曲。
 - type: heading
   original: ゲーチス
   translation: 魁奇思
   level: 3
 - type: paragraph
   original: とにかく異様、かなり異様な服を着て、異様な姿をしたデザイン
-  translation: 总之很怪异，穿着相当怪异的服装，外形也很怪异的设计
+  translation: "总之十分诡异，服装和外形都很奇特。"
 - type: paragraph
   original: プラズマ団のしたっぱやロゴは「中世の王を守る騎士」のイメージ
-  translation: "等离子队的手下和标志以“中世纪守护国王的骑士”为意象"
+  translation: "等离子队手下和队徽的意象是“中世纪守护国王的骑士”。"
 - type: heading
   original: サンヨウトリオ
   translation: 三曜三人组
@@ -238,100 +237,100 @@ parallel_items:
   note: 指《宝可梦 黑·白》中三曜市的道馆馆主三人组：天桐、伯特、寇恩。
 - type: paragraph
   original: 三つ子だけど顔が似てたらつまらないから個性を持たせた
-  translation: 虽然是三胞胎，但脸长得像就没意思了，所以赋予了他们个性
+  translation: "虽是三胞胎，但长得一模一样太无聊，于是赋予了各自个性。"
 - type: paragraph
   original: 一見してどのタイプを使うかわかる感じにした、特に髪の毛
-  translation: 做成一目了然地能看出使用哪种属性的感觉，尤其是头发
+  translation: "设计成一眼就能看出擅长哪种属性，尤其是发型。"
 - type: paragraph
   original: ウエーターといおう感じが薄れないように派手にならないようにしている
-  translation: 为了不让服务生的感觉变淡，避免做得太花哨
+  translation: "为了不冲淡服务生的气质，刻意避免太花哨。"
 - type: heading
   original: アロエ
   translation: 芦荟
   level: 3
 - type: heading
   original: 一言で言うと肝っ玉母ちゃん
-  translation: "用一句话来说就是性格豪爽、有魄力的母亲"
+  translation: "一言以蔽之就是豪爽大气的妈妈"
   level: 3
 - type: paragraph
   original: 黒人の女性で、迫力のある体つきというか、母性を込めてほしいというオーダーで作られた
-  translation: 是黑人女性，要求做出有魄力的体型，或者说要带有母性
+  translation: "要求塑造成黑人女性，体型有魄力，并带有母性。"
 - type: paragraph
   original: エプロンは博物館の館長だからフィールドワークで使うワークエプロンと母親の要素を混ぜている
-  translation: 围裙是因为她是博物馆馆长，所以把实地考察时用的工作围裙和母亲的要素混合在一起
+  translation: "因为是博物馆馆长，围裙融合了野外考察的工作围裙与母亲的元素。"
 - type: heading
   original: アーティ
   translation: 亚堤
   level: 3
 - type: paragraph
   original: 芸術家でイケメンというオーダーだったが大村はイケメンをどう描けばいいのかわからなかった
-  translation: 要求是艺术家且是帅哥，但大村不知道该怎样画帅哥
+  translation: "要求是帅哥艺术家，但大村不知该怎么画帅哥。"
 - type: paragraph
   original: イケメンだけど可愛げのあるイメージにしたいから、もじゃもじゃ頭で完璧には決まっていないイメージ
-  translation: 虽然是帅哥，但想做成带点可爱的印象，所以是蓬乱头发、并非完美定型的印象
+  translation: "想做成带点可爱感的帅哥，于是设计成一头蓬松乱发、没怎么刻意打理的样子。"
 - type: paragraph
   original: 女性スタッフに片っ端からイケメンって例えば誰？と聞いて、総合的にタレ目だけど鼻筋は通っている感じに
-  translation: 挨个问女性工作人员帅哥比如说谁，综合起来做成眼角下垂但鼻梁挺直的感觉
+  translation: "挨个问女员工心目中的帅哥是谁，最后综合成了下垂眼配高鼻梁的长相。"
 - type: heading
   original: カミツレ
   translation: 小菊儿
   level: 3
 - type: heading
   original: モデルだから他の人とは一線を画するほど足が長い
-  translation: "因为是模特，所以腿长得和其他人完全不在一个级别"
+  translation: "因为是模特，腿长得远超常人"
   level: 3
 - type: paragraph
   original: モデルはファッションショーで無表情で歩いて、くるっと回って帰るのがロボットみたいだから
-  translation: 模特在时装秀上面无表情地走，转个圈就回去，像机器人一样
+  translation: "模特在T台上面无表情走步、转身就走，像机器人一样，"
 - type: heading
   original: カミツレは少しアンドロイドのようなイメージに
-  translation: 小菊儿就带上了几分人造人的印象
+  translation: "小菊儿便带上了几分仿生人的印象"
   level: 3
 - type: paragraph
   original: よく音楽を聴いているというイメージからヘッドホンをつけて、コードがロボットさを引き出している
-  translation: 从她常听音乐这个印象出发给她戴上了耳机，耳机线更凸显了机器人感
+  translation: "基于常听音乐的印象给她戴上耳机，耳机线进一步凸显了机器人感。"
 - type: heading
   original: ヤーコン
   translation: 菊老大
   level: 3
 - type: paragraph
   original: 鉱山王で会社の社長、日本系でアメリカンドリームを追いかけていった人のイメージ
-  translation: 矿山王兼公司社长，日本裔、一路追逐美国梦的那种人的印象
+  translation: "矿山王兼公司社长，原型是追逐美国梦的日裔人士。"
 - type: heading
   original: 開拓した人だから西部劇のっぽいコスチュームに
-  translation: 因为是开拓者，就给他配了西部片风格的服装
+  translation: "因为是开拓者，穿的是西部片风格的服饰"
   level: 3
 - type: paragraph
   original: 今回はジムリーダーに体格差をつけてほしいといわれたので
-  translation: 这次上面要求道馆馆主之间拉开体格差距
+  translation: "这次上面要求拉开道馆馆主的体格差，"
 - type: paragraph
   original: カミツレとは対照的になるべく背を縮めて、ずんぐりむっくりになるようにしている
-  translation: 于是尽量让他和小菊儿形成对照，把身高压低，做成矮胖敦实的体型
+  translation: "于是与小菊儿形成对比，尽量压低身高，做成矮胖敦实的体型。"
 - type: paragraph
   original: 何でも自分でやらなきゃ気が済まない人という設定なので、忙しそうな雰囲気を出すために電話を持たせている
-  translation: 设定上是个不自己动手就不甘心的人，为了表现出忙碌的感觉，让他拿着电话。
+  translation: "设定上凡事都要亲力亲为，为显忙碌让他拿着电话。"
 - type: heading
   original: フウロ
   translation: 风露
   level: 3
 - type: paragraph
   original: 最初は貨物機を飛ばしたりする男どもをまとめる姉御肌というオーダーだったから顔つきはワイルドだった
-  translation: 最初的要求是让她成为统领那些驾驶货机之类的男人们的御姐型角色，所以面相比较粗犷。
+  translation: "最初要求她是统领货运机师汉子们的大姐头，所以面相偏狂野。"
 - type: paragraph
   original: でも今では姉御肌は古いから、まっすぐスタンダードなかわいらしいお姉さんに変えた
-  translation: 但如今御姐型已经过时了，就改成了直率标准的可爱大姐姐。
+  translation: "不过如今大姐头人设太老套，就改成了直率标准的可爱大姐姐。"
 - type: paragraph
   original: コスチュームは最初のセクシーお姉さんにしてほしいという名残が残っている
-  translation: 服装上还残留着最初希望做成性感大姐姐的痕迹。
+  translation: "服装上还留着最初要求“性感大姐姐”的痕迹。"
 - type: paragraph
   original: 太股のところにある袋にはモンスターボールが入っている
-  translation: 大腿处的袋子里装着精灵球。
+  translation: "大腿处的袋子里装着精灵球。"
 - type: paragraph
   original: マガジンを入れるような袋の中にモンボを入れて、一つ出すとまた次が上がってくるような小物
-  translation: 像装杂志那样的袋子里放入精灵球，取出一个后下一个又会升上来的小道具。
+  translation: "那是像弹匣袋一样的小道具，把精灵球装进去，取出一个后下一个就会顶上来。"
 - type: heading
   original: デザイン解説がしてあったキャラクター
-  translation: 做过设计解说的角色。
+  translation: "做过设计解说的角色"
   level: 3
 - type: heading
   original: ポケモン
@@ -349,53 +348,53 @@ parallel_items:
   level: 3
 - type: paragraph
   original: "主人公、アララギ博士、アララギパパ、チェレン、ベル、マコモ、プラズマ団、ゲーチス、N、もろこし兄弟、アロエ、アーティ、ヤーコン、カミツレ、フウロ"
-  translation: "主人公、红豆杉博士、红豆杉爸爸、黑连、白露、真菰、等离子队、魁奇思、N、玉米兄弟、芦荟、亚堤、菊老大、小菊儿、风露"
-  note: 玉米兄弟指合众地区三曜市道馆的三位馆主，分别使用草、火、水属性。
+  translation: "主角、红豆杉博士、红豆杉爸爸、黑连、白露、真菰、等离子队、魁奇思、N、玉米兄弟、芦荟、亚堤、菊老大、小菊儿、风露"
+  note: "“玉米兄弟”是日本玩家对三曜市三位道馆馆主（天桐、伯特、寇恩）的戏称，源自寇恩之名（コーン，英语 corn）。"
 - type: heading
   original: "影山が語る増田が作るサウンドについて"
-  translation: "景山谈增田制作的音效"
+  translation: "景山谈增田创作的音乐"
   level: 3
 - type: paragraph
   original: 今回のNと勝負する時の曲だと、一つの音や、小節単位に、すべて意味をもたせてある。
-  translation: 这次与N对战时的那首曲子，每一个音、每一小节都被赋予了意义。
+  translation: "这次和N对战的曲子，每个音符、每小节都被赋予了含义。"
 - type: paragraph
   original: この小節からの数小節では、この楽器の音色がNの心情を表していて…とか、
-  translation: 比如从这一小节起的几小节里，这个乐器的音色表现了N的心情……之类的，
+  translation: "像是从这一小节起的几小节，用这种乐器的音色表现N的心情……"
 - type: paragraph
   original: ここの和音の持つ意味はこうで、だから不協和音にはこんな意味があって…、と言った具合。
-  translation: 这里的和弦具有这样的含义，所以不协和音又有这样的含义……诸如此类。
+  translation: "这里的和弦有什么含义，所以不协和音又代表什么……诸如此类。"
 - type: paragraph
   original: その調子で曲ごとに、細かいところまでアレンジ担当者のところに伝えてくる。
-  translation: 就这样，每一首曲子他都会连细节都传达给负责编曲的人。
+  translation: "他就这样一首首曲子，把每处细节都传达给负责编曲的人。"
 - type: heading
   original: Nのテーマとオルゴール
   translation: N的主题曲与八音盒
   level: 3
 - type: paragraph
   original: Nは曲のイメージを考える前に、あのキャラクター自体のイメージのおもしろさに引かれたほとで。
-  translation: 在考虑N的曲子形象之前，我几乎是被那个角色本身的形象的有趣之处所吸引。
+  translation: "在构思N的配乐前，我先被这个角色本身的设定趣味吸引住了。"
 - type: paragraph
   original: Nは数学の天才をイメージして生まれたキャラクターで、腰にはキューブ型のパズルをつけている。
-  translation: N这个角色是以数学天才为意象诞生的，腰间挂着立方体形状的拼图。
+  translation: "N是以数学天才为原型诞生的角色，腰间挂着立方体魔方。"
 - type: paragraph
   original: でも一般的な人から彼を見てみると…奇人変人で面白いじゃないですか(笑)
-  translation: 不过从一般人的角度来看他……是个古怪又奇怪的有趣家伙，不是吗（笑）
+  translation: "不过在常人眼里……他就是个古怪又有趣的怪人吧（笑）。"
 - type: paragraph
   original: そういった設定や、イラストをもらったときに｢数学｣のイメージが引っ掛かったんです。そこからすぐに｢オルゴール｣だな、というイメージが直感的にわいて。
-  translation: 在拿到那些设定和插画的时候，“数学”这个意象让我心里一动。从那里开始，我马上凭直觉冒出了“八音盒”这个意象。
+  translation: "拿到设定和插画时，“数学”这个意象触动了我，直觉立刻浮现出“八音盒”。"
 - type: paragraph
   original: オルゴールは機会仕掛けの楽器で、パンチで刻印された譜面の通りに演奏するじゃないですか。それがどこか数学の規則正しさと繋がったんだと思います。
-  translation: 八音盒是靠机械装置发声的乐器，会按照打孔刻印的乐谱来演奏，不是吗。我觉得那在某处与数学的规律性联系在了一起。
+  translation: "八音盒是机械乐器，照着打孔乐谱演奏，这一点似乎和数学的规律性暗合。"
 - type: paragraph
   original: 冒険の後半では、よりオルゴールを押し出したNにまつわる曲も流れます。
-  translation: 在冒险的后半段，也会播放更突出八音盒的、与N相关的曲子。
+  translation: "冒险后半段，也会响起更突出八音盒音色、与N相关的乐曲。"
 - type: paragraph
   original: 僕の中ではN＝オルゴールという作曲のテーマを立てたんです。でもNって変なんだけど、どこか憎めないじゃないですか。
-  translation: 在我心里，确立了N＝八音盒这个作曲主题。不过N虽然奇怪，却总让人觉得恨不起来，不是吗。
+  translation: "我给自己定下了“N＝八音盒”的作曲主题。不过N虽然古怪，却总让人恨不起来。"
 - type: paragraph
   original: 彼の話はとにかく難しく聞こえるけれど、ちょっと考えさせられ、悩まされる、不思議な人という感じがあるような。
-  translation: 他的话听起来总之很难懂，但会让人稍微思考、为之烦恼，给人一种不可思议之人的感觉。
+  translation: "他的话听着都很深奥，却又让人忍不住思索纠结，透着一股不可思议的感觉。"
 - type: paragraph
   original: 曲調をワルツにしたのは、アイデアが突如ひらめいたからですかね(笑)
-  translation: 把曲调做成华尔兹，是因为灵感突然闪现吧（笑）
+  translation: "至于把曲风做成华尔兹，纯粹是灵光一闪吧（笑）。"
 ---

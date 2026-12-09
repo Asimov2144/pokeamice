@@ -7,6 +7,7 @@
   --jl-text: #f3f1e9;
   --jl-muted: #aaa89f;
   --jl-line: rgba(243, 241, 233, 0.18);
+  --jl-nav-height: 52px;
   --jl-cover-width: clamp(330px, 34vw, 520px);
   --jl-gutter: clamp(28px, 5vw, 78px);
   --accent: #0669a9;
@@ -72,8 +73,90 @@ body.jl-page::selection {
   transform: translateY(0);
 }
 
+.jl-site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 40;
+  min-block-size: var(--jl-nav-height);
+  border-block-end: 1px solid var(--jl-line);
+  background: rgba(16, 16, 15, 0.94);
+  backdrop-filter: blur(10px);
+}
+
+.jl-site-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  min-block-size: var(--jl-nav-height);
+  padding-inline: 22px;
+  padding-block: 8px;
+}
+
+.jl-site-title {
+  flex-shrink: 0;
+  color: var(--jl-text);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.jl-site-nav {
+  min-inline-size: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.jl-site-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.jl-site-nav__list {
+  display: flex;
+  align-items: center;
+  gap: 4px 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.jl-site-nav__list a {
+  display: inline-block;
+  padding-block: 4px;
+  padding-inline: 6px;
+  color: var(--jl-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  transition: color 160ms ease;
+}
+
+.jl-site-nav__list a:hover,
+.jl-site-nav__list a:focus-visible,
+.jl-site-title:hover,
+.jl-site-title:focus-visible {
+  color: var(--jl-text);
+}
+
+.jl-site-nav__list a:focus-visible,
+.jl-site-title:focus-visible,
+.jl-related__link:focus-visible,
+.jl-related__routes a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.jl-site-nav__search {
+  border: 1px solid var(--jl-line);
+  padding-inline: 10px !important;
+  color: var(--jl-text) !important;
+}
+
 .jl-app {
-  min-height: 100dvh;
+  min-height: calc(100dvh - var(--jl-nav-height));
   background:
     linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 72px 72px,
     var(--jl-bg);
@@ -81,12 +164,12 @@ body.jl-page::selection {
 
 .jl-cover {
   position: fixed;
-  inset: 0 auto 0 0;
+  inset: var(--jl-nav-height) auto 0 0;
   z-index: 20;
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
   width: var(--jl-cover-width);
-  min-height: 100dvh;
+  min-height: calc(100dvh - var(--jl-nav-height));
   padding: 22px;
   overflow: hidden;
   background:
@@ -168,7 +251,7 @@ body.jl-page::selection {
   position: relative;
   align-self: center;
   width: min(100%, 390px);
-  max-height: calc(100dvh - 190px);
+  max-height: calc(100dvh - var(--jl-nav-height) - 190px);
   margin: 0 auto;
   overflow: hidden;
   background: #22221f;
@@ -963,6 +1046,83 @@ body.jl-page::selection {
 
 .jl-lightbox__close span::after {
   transform: rotate(-45deg);
+}
+
+.jl-related {
+  position: relative;
+  z-index: 2;
+  margin-block-start: 48px;
+  padding-block: 36px 28px;
+  border-block-start: 1px solid var(--jl-line);
+}
+
+.jl-related__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 14px;
+  margin-block-end: 18px;
+}
+
+.jl-related__head h2 {
+  margin: 0;
+  color: var(--jl-text);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.jl-related__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.jl-related__link {
+  display: block;
+  border: 1px solid var(--jl-line);
+  background: rgba(255, 255, 255, 0.03);
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.jl-related__link:hover {
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.jl-related__card {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+}
+
+.jl-related__kicker {
+  color: var(--jl-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.jl-related__card h3 {
+  margin: 0;
+  color: var(--jl-text);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.jl-related__routes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-block-start: 18px;
+  font-size: 12px;
+  color: var(--jl-muted);
+}
+
+.jl-related__routes a:hover {
+  color: var(--jl-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .jl-image-error {

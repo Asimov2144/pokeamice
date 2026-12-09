@@ -17,6 +17,21 @@
 
     <a class="jl-skip" href="#jl-index">跳到球队索引</a>
 
+    <header class="jl-site-header">
+      <div class="jl-site-header__inner">
+        <a class="jl-site-title" href="{{ '/' | relative_url }}">{{ site.masthead_title | default: site.title }}</a>
+        <nav class="jl-site-nav" aria-label="站点导航">
+          <ul class="jl-site-nav__list">
+            <li><a href="{{ '/en/' | relative_url }}" lang="en" hreflang="en">English</a></li>
+            {%- for link in site.data.navigation.main -%}
+              <li><a href="{{ link.url | relative_url }}"{% if link.target %} target="{{ link.target }}" rel="noopener"{% endif %}>{{ link.title }}</a></li>
+            {%- endfor -%}
+            <li><a class="jl-site-nav__search" href="{{ '/search/' | relative_url }}">站内搜索</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
     <div class="jl-app" data-jl-app style="--accent: {{ first_entry.accent }};">
       <aside class="jl-cover" aria-label="当前球队联动主视觉">
         <div class="jl-cover__topline">
@@ -206,6 +221,44 @@
             </article>
           {% endfor %}
         </div>
+
+        <section class="jl-related" aria-label="延伸阅读" data-pagefind-ignore>
+          <div class="jl-related__head">
+            <span class="jl-section-label">Read on</span>
+            <h2>延伸阅读与站内导航</h2>
+          </div>
+          <div class="jl-related__grid">
+            {%- assign jl_companion = site.posts | where_exp: "p", "p.url contains 'jleague-pokemon-prototypes-j1'" | first -%}
+            {%- if jl_companion -%}
+              <a class="jl-related__link" href="{{ jl_companion.url | relative_url }}">
+                <article class="jl-related__card">
+                  <span class="jl-related__kicker">{{ jl_companion.date | date: "%Y.%m" }} · 配套长文</span>
+                  <h3>{{ jl_companion.display_title | default: jl_companion.title }}</h3>
+                </article>
+              </a>
+            {%- endif -%}
+            {%- assign jl_picks = site.posts | where_exp: "p", "p.layout == 'interview-editorial' or p.layout == 'original-article'" -%}
+            {%- assign jl_shown = 0 -%}
+            {%- for post in jl_picks -%}
+              {%- if jl_companion and post.url == jl_companion.url -%}{% continue %}{%- endif -%}
+              <a class="jl-related__link" href="{{ post.url | relative_url }}">
+                <article class="jl-related__card">
+                  <span class="jl-related__kicker">{{ post.date | date: "%Y.%m" }} · {% if post.layout == 'original-article' %}站主原创{% else %}访谈存档{% endif %}</span>
+                  <h3>{{ post.display_title | default: post.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " }}</h3>
+                </article>
+              </a>
+              {%- assign jl_shown = jl_shown | plus: 1 -%}
+              {%- if jl_shown == 3 %}{% break %}{% endif -%}
+            {%- endfor -%}
+          </div>
+          <nav class="jl-related__routes" aria-label="全站快速入口">
+            <a href="{{ '/' | relative_url }}">返回首页</a>
+            <a href="{{ '/long-analysis/' | relative_url }}">长文分析</a>
+            <a href="{{ '/search/?type=访谈翻译' | relative_url }}">全部访谈</a>
+            <a href="{{ '/timeline/' | relative_url }}">资料时间线</a>
+            <a href="{{ '/search/' | relative_url }}">全站检索</a>
+          </nav>
+        </section>
 
         <footer class="jl-colophon">
           <p>文字与图片依据原稿和整理笔记重新编排。J.LEAGUE、Pokémon 及各俱乐部名称与图像版权归各自权利方所有。</p>

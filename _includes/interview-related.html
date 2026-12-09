@@ -26,6 +26,7 @@ group it qualifies for. Manual relations.related_posts come first.
 {%- assign by_people = "" | split: "" -%}
 {%- assign by_work = "" | split: "" -%}
 {%- assign by_outlet = "" | split: "" -%}
+{%- assign by_era = "" | split: "" -%}
 {%- if page.relations.related_posts -%}
   {%- for related_url in page.relations.related_posts -%}
     {%- assign related_post = site.posts | where: "url", related_url | first -%}
@@ -67,7 +68,7 @@ group it qualifies for. Manual relations.related_posts come first.
   {%- assign hit = "" -%}
   {%- if by_people.size < rel_limit -%}
     {%- for person in rel_people -%}
-      {%- assign person_s = person | strip -%}
+      {%- assign person_s = person | split: "（" | first | split: "(" | first | strip -%}
       {%- assign person_len = person_s | size -%}
       {%- if person_len < 2 -%}{%- continue -%}{%- endif -%}
       {%- if candidate.entities.people contains person_s -%}{%- assign hit = "people" -%}{%- break -%}{%- endif -%}
@@ -89,6 +90,22 @@ group it qualifies for. Manual relations.related_posts come first.
 {%- endfor -%}
 {%- endfor -%}
 {%- assign rel_total = manual.size | plus: by_people.size | plus: by_work.size | plus: by_outlet.size | plus: series_posts.size -%}
+{%- if rel_total < 2 -%}
+  {%- for pass in (1..3) -%}
+    {%- if by_era.size >= rel_limit -%}{% break %}{%- endif -%}
+    {%- for candidate in rel_pool -%}
+      {%- if by_era.size >= rel_limit -%}{% break %}{%- endif -%}
+      {%- if candidate.url == page.url -%}{%- continue -%}{%- endif -%}
+      {%- if series_posts contains candidate or manual contains candidate or by_people contains candidate or by_work contains candidate or by_outlet contains candidate or by_era contains candidate -%}{%- continue -%}{%- endif -%}
+      {%- assign cand_year = candidate.date | date: "%Y" | plus: 0 -%}
+      {%- assign year_gap = cand_year | minus: page_year | abs -%}
+      {%- if pass == 1 and year_gap > 1 -%}{%- continue -%}{%- endif -%}
+      {%- if pass == 2 and year_gap > 3 -%}{%- continue -%}{%- endif -%}
+      {%- assign by_era = by_era | push: candidate -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- assign rel_total = rel_total | plus: by_era.size -%}
+{%- endif -%}
 
 {%- if rel_total > 0 -%}
 <section class="ed-related" aria-label="同类资料">
@@ -112,13 +129,14 @@ group it qualifies for. Manual relations.related_posts come first.
   </div>
   {%- endif -%}
 
-  {%- assign groups = "manual,people,work,outlet" | split: "," -%}
+  {%- assign groups = "manual,people,work,outlet,era" | split: "," -%}
   {%- for group in groups -%}
     {%- case group -%}
       {%- when "manual" -%}{%- assign list = manual -%}{%- assign head = "编者关联" -%}
       {%- when "people" -%}{%- assign list = by_people -%}{%- assign head = "同一人物" -%}
       {%- when "work" -%}{%- assign list = by_work -%}{%- assign head = "同一作品" -%}
-      {%- else -%}{%- assign list = by_outlet -%}{%- assign head = "同一刊物" -%}
+      {%- when "outlet" -%}{%- assign list = by_outlet -%}{%- assign head = "同一刊物" -%}
+      {%- else -%}{%- assign list = by_era -%}{%- assign head = "同期访谈" -%}
     {%- endcase -%}
     {%- if list.size > 0 -%}
     <div class="ed-related__group">

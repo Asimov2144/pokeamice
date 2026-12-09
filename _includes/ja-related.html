@@ -1,0 +1,40 @@
+{%- comment -%}
+Related articles shelf for the Japanese edition (_ja/, ~64 pages).
+Matches same-era / closest-year articles within site.ja so Japanese readers
+also get a Read-on shelf at the bottom of each interview.
+{%- endcomment -%}
+{%- assign ja_pool = site.ja -%}
+{%- assign ja_year = page.date | date: "%Y" | plus: 0 -%}
+{%- assign ja_picks = "" | split: "" -%}
+{%- for pass in (1..3) -%}
+  {%- if ja_picks.size >= 4 -%}{% break %}{%- endif -%}
+  {%- for cand in ja_pool -%}
+    {%- if ja_picks.size >= 4 -%}{% break %}{%- endif -%}
+    {%- if cand.url == page.url or ja_picks contains cand -%}{% continue %}{%- endif -%}
+    {%- assign cy = cand.date | date: "%Y" | plus: 0 -%}
+    {%- assign gap = cy | minus: ja_year | abs -%}
+    {%- if pass == 1 and gap > 2 -%}{% continue %}{%- endif -%}
+    {%- if pass == 2 and gap > 6 -%}{% continue %}{%- endif -%}
+    {%- assign ja_picks = ja_picks | push: cand -%}
+  {%- endfor -%}
+{%- endfor -%}
+
+{%- if ja_picks.size > 0 -%}
+<section class="ed-related" aria-label="関連記事" data-pagefind-ignore>
+  <h2 class="ed-related__title"><span class="ed-related__eyebrow">Read on</span> 関連記事</h2>
+  <div class="ed-related__group">
+    <h3 class="ed-related__head">日本語版アーカイブより</h3>
+    <div class="ed-related__cards">
+      {%- for item in ja_picks -%}
+        {%- assign item_outlet = item.publication | default: item.source_name | default: item.outlet | default: "" | split: "（" | first | split: "(" | first | strip -%}
+        {%- assign item_outlet_len = item_outlet | size -%}
+        {%- if item_outlet_len > 22 -%}{%- assign item_outlet = "" -%}{%- endif -%}
+        <a class="ed-related__card" href="{{ item.url | relative_url }}">
+          <span class="ed-related__kicker">{{ item.date | date: "%Y" }}{% if item_outlet != "" %} · {{ item_outlet }}{% endif %}</span>
+          <strong class="ed-related__name">{{ item.display_title | default: item.title }}</strong>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}

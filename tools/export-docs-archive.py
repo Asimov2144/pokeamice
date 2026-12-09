@@ -602,7 +602,7 @@ def normalize_parallel(items: list, name_to_slug: dict) -> list[dict]:
     """访谈的 parallel_items → 统一的 segments。"""
     out = []
     for raw in items:
-        if not isinstance(raw, dict):
+        if not isinstance(raw, dict) or raw.get("hidden") is True:
             continue
         speaker = clean(raw.get("speaker"))
         kind = SEGMENT_TYPES.get(clean(raw.get("type")))
@@ -814,8 +814,8 @@ def build_posts(people_by_slug: dict, people_by_name: dict, works_by_name: dict,
             if seg.get("speaker_slug"):
                 speakers[seg["speaker_slug"]].append({"post": slug, "n": seg["n"], "year": year, **({"work": first_work["name"]} if first_work else {})})
 
-        # 封面：自己的图（front matter image / 扫描件第一页 / 访谈第一张图），没有就按网页规则借一张
-        own = abs_url(fm.get("image") or fm.get("featured_image")) or next((s["image"] for s in segments if s.get("image")), "")
+        # 封面：自己的图（front matter image / hero_image / 扫描件第一页 / 访谈第一张图），没有就按网页规则借一张
+        own = abs_url(fm.get("image") or fm.get("featured_image") or fm.get("hero_image")) or next((s["image"] for s in segments if s.get("image")), "")
         cover, cover_kind, size = cover_fallback(fm, kind, body_md, own, people, people_by_slug, slug, year)
         if cover and size is None:
             size = covers.get(cover.replace(SITE, "", 1))

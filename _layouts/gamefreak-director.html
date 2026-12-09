@@ -237,6 +237,9 @@ layout: default
               <span class="gf-director-pager__empty gf-director-pager__newer"><small>下一篇</small><strong>已是最新文章</strong></span>
             {% endif %}
           </nav>
+          {%- assign gf_post_year = page.date | date: "%Y" -%}
+          {%- assign gf_post_kind = page.gf_series | default: "director" -%}
+          {% include_cached blog-related-shelf.html year=gf_post_year kind=gf_post_kind %}
         </section>
       {% endcase %}
     </article>

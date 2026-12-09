@@ -121,12 +121,25 @@ same script instead of a copy. It binds to data attributes and the
     try { storedTheme = window.localStorage.getItem(themeStorageKey) || "auto"; } catch (_) {}
     setTheme(storedTheme);
 
-    // 3. Zen / Focus Theater Mode
+    // 3. Zen / Focus Theater Mode (per-page only — never silently hide site nav across navigations)
     var zenBtn = document.getElementById("zenModeToggle");
     var zenStorageKey = "pokeamiceZenMode";
+    var zenExitBtn = null;
+    function ensureZenExit() {
+      if (zenExitBtn) return zenExitBtn;
+      zenExitBtn = document.createElement("button");
+      zenExitBtn.type = "button";
+      zenExitBtn.className = "ed-zen-exit";
+      zenExitBtn.textContent = (zenBtn && zenBtn.getAttribute("data-label-on")) || "退出专注模式";
+      zenExitBtn.setAttribute("aria-label", zenExitBtn.textContent);
+      zenExitBtn.addEventListener("click", function () { toggleZen(false); });
+      document.body.appendChild(zenExitBtn);
+      return zenExitBtn;
+    }
     function toggleZen(force) {
       var active = (typeof force === "boolean") ? force : !document.body.classList.contains("is-zen-mode");
       document.body.classList.toggle("is-zen-mode", active);
+      if (active) ensureZenExit();
       if (zenBtn) {
         zenBtn.classList.toggle("is-zen-active", active);
         zenBtn.setAttribute("aria-pressed", active ? "true" : "false");
@@ -134,15 +147,11 @@ same script instead of a copy. It binds to data attributes and the
         zenBtn.innerHTML = active ? '<i class="fas fa-compress-alt"></i> ' + (zenBtn.getAttribute("data-label-on") || "退出专注")
                                   : '<i class="fas fa-expand-alt"></i> ' + (zenBtn.getAttribute("data-label-off") || "专注模式");
       }
-      try { localStorage.setItem(zenStorageKey, active ? "true" : "false"); } catch (_) {}
+      try { window.localStorage.removeItem(zenStorageKey); } catch (_) {}
     }
     if (zenBtn) {
       zenBtn.addEventListener("click", function () { toggleZen(); });
-      var storedZen = "false";
-      try { storedZen = window.localStorage.getItem(zenStorageKey) || "false"; } catch (_) {}
-      if (storedZen === "true") {
-        toggleZen(true);
-      }
+      try { window.localStorage.removeItem(zenStorageKey); } catch (_) {}
     }
 
     // 4. Interactive Cast Chip Speaker Filtering

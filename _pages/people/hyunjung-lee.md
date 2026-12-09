@@ -5,6 +5,7 @@ person: 李ヒョンジョン
 slug: hyunjung-lee
 permalink: /people/hyunjung-lee/
 aliases:
+- 李贤贞
 - Lee HyunJung
 - HyonJyon Lee
 - Hyunjung Lee

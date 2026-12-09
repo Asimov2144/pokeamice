@@ -66,11 +66,17 @@ $(function() {
 
     // Get instant state
     numOfVisibleItems = $vlinks.children().length;
+    // When era skins place .visible-links on its own full-width row (flex-basis: 100%),
+    // do not subtract the first row's logo, title, and search widths from its capacity.
+    var isWrappedRow = $vlinks.length !== 0 && (
+      $vlinks.css('flex-basis') === '100%' ||
+      ($title.length !== 0 && Math.round($vlinks.position().top) >= Math.round($title.position().top) + Math.max(12, $title.outerHeight() * 0.5))
+    );
     // Decrease the width of visible elements from the nav innerWidth to find out the available space for navItems
     availableSpace = /* nav */ $nav.innerWidth()
-                   - /* logo */ ($logo.length !== 0 ? $logo.outerWidth(true) : 0)
-                   - /* title */ $title.outerWidth(true)
-                   - /* search */ ($search.length !== 0 ? $search.outerWidth(true) : 0)
+                   - (isWrappedRow ? 0 : /* logo */ ($logo.length !== 0 ? $logo.outerWidth(true) : 0))
+                   - (isWrappedRow ? 0 : /* title */ $title.outerWidth(true))
+                   - (isWrappedRow ? 0 : /* search */ ($search.length !== 0 ? $search.outerWidth(true) : 0))
                    - /* toggle */ (numOfVisibleItems !== breakWidths.length ? $btn.outerWidth(true) : 0);
     requiredSpace = breakWidths[numOfVisibleItems - 1];
 
@@ -113,6 +119,18 @@ $(function() {
     // Mouse is back, cancel the timer
     clearTimeout(timer);
   })
+
+  // Re-measure after fonts/images settle so links are never left falsely collapsed
+  $(window).on('load', function() {
+    measureLinks();
+    check();
+  });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function() {
+      measureLinks();
+      check();
+    });
+  }
 
   // check if page has a logo
   if($logoImg.length !== 0){

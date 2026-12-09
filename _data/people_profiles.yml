@@ -1615,7 +1615,7 @@
   - 角色配音
   - 剧场版主演
   - 动画配音
-- name: 小笠原裕
+- name: 小笠原博之
   slug: ogasawara-yutaka
   kind: person
   interviews:
@@ -1624,7 +1624,7 @@
     columns: 0
     first: '2011'
     last: '2011'
-  summary: 小笠原裕在本作中担任把握整体方向的总监，并亲自编写图形渲染相关的核心程序 [1]。他围绕把宝可梦图鉴做成掌上电子书展开设计，参与下载体积与分发方式的方案构思 [1]。在视觉表现上，他推动自投阴影等三维渲染效果，并强调高精度阴影对AR虚实融合的作用 [2]。AR功能的立项源于石原恒和的决断，他随后在底层算法上处理贴墙互动的实现 [3][4]。他还参与多语言系统与招式反向检索等图鉴功能的开发 [2]。
+  summary: 小笠原博之在本作中担任把握整体方向的总监，并亲自编写图形渲染相关的核心程序 [1]。他围绕把宝可梦图鉴做成掌上电子书展开设计，参与下载体积与分发方式的方案构思 [1]。在视觉表现上，他推动自投阴影等三维渲染效果，并强调高精度阴影对AR虚实融合的作用 [2]。AR功能的立项源于石原恒和的决断，他随后在底层算法上处理贴墙互动的实现 [3][4]。他还参与多语言系统与招式反向检索等图鉴功能的开发 [2]。
   citations:
   - n: 1
     post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
@@ -1657,7 +1657,7 @@
   - 下载分发
   - 图鉴功能
   - 多语言系统
-- name: 竹内敦
+- name: 竹内理惠
   slug: takeuchi-atsushi
   kind: person
   interviews:
@@ -1698,7 +1698,7 @@
   - 资产监修
   - 骨骼动画
   - 美术统筹
-- name: 折本哲也
+- name: 折本胜则
   slug: orimoto-tetsuya
   kind: person
   interviews:
@@ -1707,7 +1707,7 @@
     columns: 0
     first: '2011'
     last: '2011'
-  summary: 折本哲也在《宝可梦立体图鉴BW》中与小笠原共同编写程序，核心任务是编写AR相关程序算法，让玩家在现实世界中拍摄到宝可梦，并兼顾UI界面与音频系统的实现 [1]。在AR标记设计上，他采用黑框内4×4共16格的黑白编码，目的是从计算机视觉算法上根绝误识别 [2]。他调用3DS内置的重力/加速度传感器，使贴在墙上的标记能让宝可梦以正面姿态破壁而出 [3]。对于玩家破解AR标记，他表示开发者立场是欢迎破译、解析 [2]。
+  summary: 折本胜则在《宝可梦立体图鉴BW》中与小笠原共同编写程序，核心任务是编写AR相关程序算法，让玩家在现实世界中拍摄到宝可梦，并兼顾UI界面与音频系统的实现 [1]。在AR标记设计上，他采用黑框内4×4共16格的黑白编码，目的是从计算机视觉算法上根绝误识别 [2]。他调用3DS内置的重力/加速度传感器，使贴在墙上的标记能让宝可梦以正面姿态破壁而出 [3]。对于玩家破解AR标记，他表示开发者立场是欢迎破译、解析 [2]。
   citations:
   - n: 1
     post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
@@ -1733,89 +1733,6 @@
   - 音频系统
   - 计算机视觉
   - 传感器应用
-- name: 小泽达雄
-  slug: ozawa-tatsuo
-  kind: person
-  interviews:
-    entries: 4
-    spoken_in: 4
-    columns: 0
-    first: '2011'
-    last: '2011'
-  summary: 小泽达雄在《超级宝可梦乱战》项目中承担统筹协调工作，负责与石原社长及任天堂各方的业务对接，并倾听一线团队意见 [1]。他参与从Wii原型到3DS成品的开发推进，经历了推倒重来与试错过程 [2]。他关注游戏平衡性，会削弱过于高效的必胜套路，并重视马力欧俱乐部测试员的反馈 [3]。他强调作品对新手友好，认为从未接触游戏的人也能体会乐趣 [3]。
-  citations:
-  - n: 1
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第1章：“连我家太太也着迷”（发条玩具设定、捏气泡纸般的爽快感与周末潜行数值大调整）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 承担统筹协调工作，负责与石原社长及任天堂各方业务对接。
-  - n: 2
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第2章：300亿种宝可梦的相遇（600只全员集结、称号与一期一会的组队战术）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 项目早期在Wii上搭建先行测试原型，后移植3DS经历试错。
-  - n: 3
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第3章：“想再玩一次”（马力欧俱乐部测试员的盛赞、Mii擦肩通信与发条玩具纸雕特典）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 会削弱团队成员开发的过于高效的必胜攻关套路。
-  - n: 4
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-4-first-pokemon-title-on-3ds
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第4章：作为3DS首部宝可梦正作（“电车坐过站”沉迷指标、前十分钟黄金律与Super命名哲学）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 以新干线坐过站作比，谈沉迷指标。
-  expertise:
-  - 项目统筹
-  - 业务对接
-  - 开发协调
-  - 平衡性调整
-  - 测试反馈
-- name: 松村直树
-  slug: matsumura-naoki
-  kind: person
-  interviews:
-    entries: 4
-    spoken_in: 4
-    columns: 0
-    first: '2011'
-    last: '2011'
-  summary: 以总监身份主导《超级宝可梦乱战》的研发，前作《乱战！宝可梦乱战》起步时团队理念尚未完全达成共识，新作则在前作基础上投入开发 [1]。专长集中在即时制动作战斗的操控与手感设计，主张用十字键或摇杆加A、B两键的极简操作让谁都能上手 [1]。在内容体量上追求掌机平台的厚重感，将模式从单一擂台赛扩充为三大战斗体系，并纳入600只以上宝可梦与称号等组合 [2]。对数值与套路的处理方法是：破坏游戏寿命的斩草除根，精妙的连招羁绊则原样保留 [3]。重视沉浸感，把让玩家坐过电车坐过站作为衡量作品价值的一个指标 [4]。
-  citations:
-  - n: 1
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第1章：“连我家太太也着迷”（发条玩具设定、捏气泡纸般的爽快感与周末潜行数值大调整）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 以总监身份主导研发，说明本作采用十字键或摇杆移动、A与B键出招的极简操作。
-  - n: 2
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第2章：300亿种宝可梦的相遇（600只全员集结、称号与一期一会的组队战术）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 说明模式由WiiWare版单一擂台赛扩充为擂台赛、团队战、突击战三大体系。
-  - n: 3
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第3章：“想再玩一次”（马力欧俱乐部测试员的盛赞、Mii擦肩通信与发条玩具纸雕特典）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 表示破坏游戏寿命的组合会去除，精妙的连招羁绊则特意保留。
-  - n: 4
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-4-first-pokemon-title-on-3ds
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第4章：作为3DS首部宝可梦正作（“电车坐过站”沉迷指标、前十分钟黄金律与Super命名哲学）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 提出以玩家是否因沉迷而坐过电车站来衡量掌机作品的价值。
-  expertise:
-  - 动作战斗
-  - 操作手感
-  - 游戏模式
-  - 数值调校
-  - 内容体量
-  - 沉浸体验
 - name: 长畑成一郎
   slug: nagahata-seiichiro
   kind: person
@@ -3179,16 +3096,16 @@
   - 震动传感器
   - 输入装置
   - 小型卡带
-- name: 小澤宗明
+- name: 小泽宗明
   slug: ozawa-muneaki
   kind: person
   interviews:
-    entries: 2
-    spoken_in: 2
+    entries: 6
+    spoken_in: 6
     columns: 0
     first: '1999'
-    last: '2003'
-  summary: 小澤宗明是 Ambrella 的代表，开发了号称世界首个搭载语音识别系统的 NINTENDO64 游戏《皮卡丘你好吗》[1]。据访谈报道，他称想做还没有人做过的事，并表示至今没有特别受过哪款游戏的影响[1]。在 GC《宝可梦频道》的开发中，他提到这是首次在 GC 上制作软件，难点在于把 3D 世界与其中电视播放的 2D 动画整合为一个整体[2]。他重视皮卡丘的真实感，加入让玩家感觉皮卡丘真的就在那里的巧思，其中也包含养成要素[2]。他希望做又新又容易玩、好上手又有趣、谁都能很快上手也能很快放下的东西[2]。
+    last: '2011'
+  summary: 小泽宗明是 Ambrella 的代表，开发了号称世界首个搭载语音识别系统的 NINTENDO64 游戏《皮卡丘你好吗》[1]。在 GC《宝可梦频道》开发中，他负责把 3D 世界与其中电视播放的 2D 动画整合为一体，重视皮卡丘的真实感与易上手设计[2]。在 3DS《超级宝可梦乱战》项目中，他承担统筹协调工作，负责与石原恒和及任天堂各方的对接并推进从 Wii 原型到 3DS 成品的开发[3][4]。他注重游戏平衡性与新手友好度，会削弱破坏乐趣的必胜套路，并重视马力欧俱乐部测试员的反馈[5][6]。
   citations:
   - n: 1
     post: 1999-02-10-interview-hobonichi-1999-ambrella-ozawa
@@ -3202,22 +3119,46 @@
     date: '2003-08-01'
     publication: 任天堂官网「N.O.M」2003年8月号
     detail: 他称首次在 GC 上制作软件，难点是把 3D 世界与电视中的 2D 动画整合起来。
+  - n: 3
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
+    title: '[访谈翻译] 社长问《超级宝可梦乱战》第1章：“连我家太太也着迷”（发条玩具设定、捏气泡纸般的爽快感与周末潜行数值大调整）'
+    date: '2011-08-04'
+    publication: 任天堂官网「社長が訊く」
+    detail: 承担统筹协调工作，负责与石原社长及任天堂各方业务对接。
+  - n: 4
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
+    title: '[访谈翻译] 社长问《超级宝可梦乱战》第2章：300亿种宝可梦的相遇（600只全员集结、称号与一期一会的组队战术）'
+    date: '2011-08-04'
+    publication: 任天堂官网「社長が訊く」
+    detail: 项目早期在Wii上搭建原型，后移植3DS经历试错。
+  - n: 5
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again
+    title: '[访谈翻译] 社长问《超级宝可梦乱战》第3章：“想再玩一次”（马力欧俱乐部测试员的盛赞、Mii擦肩通信与发条玩具纸雕特典）'
+    date: '2011-08-04'
+    publication: 任天堂官网「社長が訊く」
+    detail: 会削弱团队成员开发的过于高效的必胜攻关套路。
+  - n: 6
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-4-first-pokemon-title-on-3ds
+    title: '[访谈翻译] 社长问《超级宝可梦乱战》第4章：作为3DS首部宝可梦正作（“电车坐过站”沉迷指标、前十分钟黄金律与Super命名哲学）'
+    date: '2011-08-04'
+    publication: 任天堂官网「社長が訊く」
+    detail: 以新干线坐过站作比，谈沉迷指标。
   expertise:
   - 语音识别
-  - GC 软件开发
+  - 项目统筹
   - 3D 与 2D 整合
-  - 养成要素
   - 易上手设计
-- name: 松村憲男
+  - 平衡性调整
+- name: 松村宪男
   slug: matsumura-norio
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 5
+    spoken_in: 5
     columns: 0
     first: '2003'
-    last: '2003'
-  summary: 松村憲男参与《宝可梦频道》的开发，关注与皮卡丘一起看电视这一体验的呈现方式[1]。他倾向于在作品中加入奇怪、不可思议、以前没见过的要素，而非沿用已有类型[1]。在开发中，他感到想加入的要素不断涌现，导致进度难以提早[1]。他关注开头等具体细节，例如皮卡丘关拉门、撞屏幕、拍打屏幕等表现[1]。他希望玩家先实际看看游戏画面，体验与皮卡丘一起看电视的感觉[1]。
+    last: '2011'
+  summary: 松村宪男参与《宝可梦频道》的开发，关注与皮卡丘一起看电视的体验细节与新奇创意[1]。在《超级宝可梦乱战》中担任总监，主导即时制动作战斗的操控与手感设计，主张以十字键或滑垫加 A、B 两键的极简操作让任何人都能上手[2]。在内容体量上，他将模式由前作单一皇家对战扩充为三种模式，并纳入 600 只以上宝可梦与称号组合[3]。他对平衡性的原则是去除破坏耐玩度的套路、保留精妙的连招组合，并以玩家是否因沉迷坐过电车站来衡量掌机作品的吸引力[4][5]。
   citations:
   - n: 1
     post: 2003-08-01-interview-nom-2003-pokemon-channel-staff
@@ -3225,11 +3166,36 @@
     date: '2003-08-01'
     publication: 任天堂官网「N.O.M」2003年8月号
     detail: 谈《宝可梦频道》开发，称想加入的要素不断冒出，并提到皮卡丘关拉门、撞屏幕等开头表现。
+  - n: 2
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
+    title: '[访谈翻译] 社长问《超级宝可梦乱战》第1章：“连我家太太也着迷”（发条玩具设定、捏气泡纸般的爽快感与周末潜行数值大调整）'
+    date: '2011-08-04'
+    publication: 任天堂官网「社長が訊く」
+    detail: 以总监身份主导研发，说明本作采用十字键或滑垫移动、A与B键出招的极简操作。
+  - n: 3
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
+    title: '[访谈翻译] 社长问《超级宝可梦乱战》第2章：300亿种宝可梦的相遇（600只全员集结、称号与一期一会的组队战术）'
+    date: '2011-08-04'
+    publication: 任天堂官网「社長が訊く」
+    detail: 说明模式由WiiWare版单一皇家对战扩充为皇家对战、团队战、突击战三种模式。
+  - n: 4
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again
+    title: '[访谈翻译] 社长问《超级宝可梦乱战》第3章：“想再玩一次”（马力欧俱乐部测试员的盛赞、Mii擦肩通信与发条玩具纸雕特典）'
+    date: '2011-08-04'
+    publication: 任天堂官网「社長が訊く」
+    detail: 表示破坏耐玩度的组合会去除，精妙的连招组合则特意保留。
+  - n: 5
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-4-first-pokemon-title-on-3ds
+    title: '[访谈翻译] 社长问《超级宝可梦乱战》第4章：作为3DS首部宝可梦正作（“电车坐过站”沉迷指标、前十分钟黄金律与Super命名哲学）'
+    date: '2011-08-04'
+    publication: 任天堂官网「社長が訊く」
+    detail: 提出以玩家是否因沉迷而坐过电车站来衡量掌机作品的价值。
   expertise:
-  - 游戏开发
-  - 内容企划
+  - 动作战斗
+  - 操作手感
   - 体验设计
-  - 细节表现
+  - 数值调校
+  - 内容体量
 - name: 多和田吏
   slug: tawada-tsukasa
   kind: person
@@ -3343,7 +3309,7 @@
   - 单集剧本
   - 文学戏仿
   - 角色设定
-- name: 河内丸武史
+- name: 川内丸武史
   slug: kawachimaru-takeshi
   kind: person
   interviews:
@@ -3365,7 +3331,7 @@
       games: 14
     - cat: 总监/制作人
       games: 2
-  summary: 河内丸武史在《宝可梦 白金》中负责决定游戏方向，将增田顺一提出的反物质、相对论等核心概念落实为视觉与玩法设计 [2][4]。他主导构建了与神奥地区相似却截然不同的反转世界（毁坏的世界），通过天空明暗、植物与水流方向等差异让玩家感到身处对立世界 [2][4]。他也参与对战开拓区的设计，强调其规则、策略与培育方式不同于剧情流程，并希望借此创造家人朋友交流的契机 [2][4]。在开发方法上，他表示自己开工时脑中已有清晰的游戏构想，把构想变为现实的过程需要大量努力，而形成清晰印象是最具挑战的部分 [3]。他还加入了对战视频功能，以便了解世界各地玩家的玩法 [3]。
+  summary: 川内丸武史在《宝可梦 白金》中负责决定游戏方向，将增田顺一提出的反物质、相对论等核心概念落实为视觉与玩法设计 [2][4]。他主导构建了与神奥地区相似却截然不同的毁坏的世界，通过天空明暗、植物与水流方向等差异让玩家感到身处对立世界 [2][4]。他也参与对战开拓区的设计，强调其规则、策略与培育方式不同于剧情流程，并希望借此创造家人朋友交流的契机 [2][4]。在开发方法上，他表示自己开工时脑中已有清晰的游戏构想，把构想变为现实的过程需要大量努力，而形成清晰印象是最具挑战的部分 [3]。他还加入了对战视频功能，以便了解世界各地玩家的玩法 [3]。
   citations:
   - n: 1
     post: 2009-03-23-interview-gamepro-platinum-masuda-kawachimaru
@@ -3378,13 +3344,13 @@
     title: G4TV 专访增田顺一与河内丸武史：解析《宝可梦 白金》粒子物理、反转世界与骑拉帝纳
     date: '2009-03-24'
     publication: Junichi Masuda & Takeshi Kawachimaru Talk 'Pokemon Platinum', Particle Physics, Bridges, And More!
-    detail: 自称是决定《白金》方向的人，把反物质、CP对称性破坏等概念用于反转世界设计。
+    detail: 自称是决定《白金》方向的人，把反物质、CP对称性破坏等概念用于毁坏的世界设计。
   - n: 3
     post: 2009-05-15-interview-nintendoaccion-199-masuda-kawachimaru-platinum
     title: Nintendo Acción No.199：增田顺一、河内丸武史谈《宝可梦 白金》
     date: '2009-05-15'
     publication: Nintendo Acción N° 199「Hablamos con los creadores de Pokémon」
-    detail: 称《白金》开发时间与《钻石／珍珠》一样长，并加入对战视频功能。
+    detail: 称《白金》开发时间与《钻石·珍珠》一样长，并加入对战视频功能。
   - n: 4
     post: 2009-05-17-interview-g4tv-masuda-kawachimaru-platinum-particle-physics
     title: G4tv.com 2009：增田顺一与河内丸武史谈《宝可梦 白金》

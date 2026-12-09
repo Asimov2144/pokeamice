@@ -24,14 +24,14 @@ is a text card. The sizes come from _data/covers.yml (tools/build-cover-dims.py)
 {% elsif cp.layout == "interview-editorial" or cp.layout == "parallel-translation" %}{% assign card_kind = "interview" %}
 {% elsif cp.layout == "gamefreak-director" or cp.layout == "gamefreak-legacy-blog" %}{% assign card_kind = "blog" %}{% endif %}
 {% if cp.categories contains "杂志特辑" %}{% assign card_kind = "feature" %}{% endif %}
-{% assign card_cover = cp.image | default: cp.featured_image | default: "" %}
+{% assign card_cover = cp.image | default: cp.featured_image | default: cp.hero_image | default: "" %}
 {% assign card_pages = 0 %}
 {% if cp.translation_segments %}
   {% assign card_plates = cp.translation_segments | where: "type", "image" %}
   {% assign card_pages = card_plates.size %}
   {% if card_plates.first.image %}{% assign card_cover = card_plates.first.image %}{% endif %}
 {% elsif card_cover == "" and cp.parallel_items %}
-  {% assign card_pics = cp.parallel_items | where: "type", "image" %}
+  {% assign card_pics = cp.parallel_items | where: "type", "image" | where_exp: "i", "i.hidden != true" %}
   {% assign card_pic = card_pics.first.image | default: card_pics.first.src | default: card_pics.first.original | default: "" %}
   {% if card_pic != "" %}{% assign card_cover = card_pic %}{% endif %}
 {% endif %}

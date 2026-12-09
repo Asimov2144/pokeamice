@@ -147,10 +147,46 @@ $tf-mono: "JetBrains Mono", "Cascadia Code", "SF Mono", Consolas, monospace;
   }
 
   .tf-figure figcaption {
-    margin-top: 10px;
+    margin-block-start: 10px;
+    margin-inline: auto;
+    max-inline-size: 62ch;
     font-size: 13px;
     line-height: 1.6;
     color: $tf-ink-soft;
+    text-align: center;
+  }
+
+  .tf-figure-grid {
+    display: grid;
+    gap: 14px;
+    align-items: center;
+    justify-items: center;
+    margin: 32px 0;
+  }
+
+  .tf-figure-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tf-figure-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tf-figure-grid--auto { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+
+  .tf-figure-grid:has(> .tf-figure > figcaption) {
+    align-items: start;
+    row-gap: 24px;
+  }
+
+  @supports not selector(:has(*)) {
+    .tf-figure-grid--captioned {
+      align-items: start;
+      row-gap: 24px;
+    }
+  }
+
+  .tf-figure-grid .tf-figure {
+    margin: 0;
+    inline-size: 100%;
+  }
+
+  .tf-figure-grid img {
+    max-height: min(60vh, 520px);
   }
 
   .tf-figure__num {
@@ -168,9 +204,15 @@ $tf-mono: "JetBrains Mono", "Cascadia Code", "SF Mono", Consolas, monospace;
   .tf-para--statement .ed-orig-toggle { left: -66px; }
 
   @media (max-width: 720px) {
+    .tf-figure-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .tf-contents ol { columns: 1; }
     .tf-para .ed-orig-toggle, .tf-para--statement .ed-orig-toggle { position: static; margin-bottom: 6px; }
     .tf-summary, .tf-contents { margin-left: -16px; margin-right: -16px; border-radius: 0; }
+  }
+
+  @media (max-width: 520px) {
+    .tf-figure-grid--2,
+    .tf-figure-grid--3 { grid-template-columns: 1fr; gap: 20px; }
   }
 }
 

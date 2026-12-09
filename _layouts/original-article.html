@@ -48,6 +48,7 @@ layout: default
 
       <footer class="original-footer">
         <div class="original-footer__trail"><a href="{{ '/search/?type=站主原创' | relative_url }}">更多站主原创</a><a href="{{ '/notes/weibo/' | relative_url }}">微博碎片</a><a href="#page-title">回到篇首 ↑</a></div>
+        {% include resource-related.html limit=4 %}
         {%- if original_posts.size > 1 %}
         <section class="original-next" aria-labelledby="original-next-title">
           <h2 id="original-next-title">接着读</h2>

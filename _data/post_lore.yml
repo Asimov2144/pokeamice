@@ -455,7 +455,7 @@
 1999-02-10-interview-hobonichi-1999-ambrella-ozawa:
   facets:
     people:
-    - name: 小澤宗明
+    - name: 小泽宗明
       role: mentioned
       slug: ozawa-muneaki
     - name: 小泽宗明
@@ -1951,10 +1951,10 @@
     - name: 石原恒和
       role: speaker
       slug: ishihara-tsunekazu
-    - name: 小澤宗明
+    - name: 小泽宗明
       role: speaker
       slug: ozawa-muneaki
-    - name: 松村憲男
+    - name: 松村宪男
       role: speaker
       slug: matsumura-norio
     - name: 大谷育江
@@ -27475,13 +27475,13 @@
     - name: 石原恒和
       role: speaker
       slug: ishihara-tsunekazu
-    - name: 小笠原裕
+    - name: 小笠原博之
       role: speaker
       slug: ogasawara-yutaka
-    - name: 竹内敦
+    - name: 竹内理惠
       role: speaker
       slug: takeuchi-atsushi
-    - name: 折本哲也
+    - name: 折本胜则
       role: speaker
       slug: orimoto-tetsuya
     places:
@@ -27540,13 +27540,13 @@
     - name: 石原恒和
       role: speaker
       slug: ishihara-tsunekazu
-    - name: 竹内敦
+    - name: 竹内理惠
       role: speaker
       slug: takeuchi-atsushi
-    - name: 小笠原裕
+    - name: 小笠原博之
       role: speaker
       slug: ogasawara-yutaka
-    - name: 折本哲也
+    - name: 折本胜则
       role: mentioned
       slug: orimoto-tetsuya
     places: []
@@ -27564,10 +27564,10 @@
   observations:
   - anchor: 12
     seg: 11
-    text: 竹内敦说3D建模师约30人，骨骼动画约5人。
+    text: 竹内理惠说3D建模师约30人，骨骼动画约5人。
   - anchor: 20
     seg: 19
-    text: 小笠原裕举例：大耳朵遮挡光线产生的阴影投在宝可梦自己的后背与肩膀上。
+    text: 小笠原博之举例：大耳朵遮挡光线产生的阴影投在宝可梦自己的后背与肩膀上。
   relations:
   - id: interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
     kind: continues
@@ -27593,16 +27593,16 @@
     - name: 岩田聪
       role: speaker
       slug: iwata-satoru
-    - name: 小笠原裕
+    - name: 小笠原博之
       role: speaker
       slug: ogasawara-yutaka
     - name: 石原恒和
       role: speaker
       slug: ishihara-tsunekazu
-    - name: 折本哲也
+    - name: 折本胜则
       role: speaker
       slug: orimoto-tetsuya
-    - name: 竹内敦
+    - name: 竹内理惠
       role: speaker
       slug: takeuchi-atsushi
     places: []
@@ -27620,7 +27620,7 @@
   observations:
   - anchor: 14
     seg: 13
-    text: 折本哲也说AR标记为4×4共16格，用黑白两色填涂组合编码
+    text: 折本胜则说AR标记为4×4共16格，用黑白两色填涂组合编码
   - anchor: 48
     seg: 47
     text: 石原恒和说收集贴纸印章后AR同屏上限可增至12只
@@ -27649,16 +27649,16 @@
     - name: 岩田聪
       role: speaker
       slug: iwata-satoru
-    - name: 小笠原裕
+    - name: 小笠原博之
       role: speaker
       slug: ogasawara-yutaka
     - name: 石原恒和
       role: speaker
       slug: ishihara-tsunekazu
-    - name: 折本哲也
+    - name: 折本胜则
       role: speaker
       slug: orimoto-tetsuya
-    - name: 竹内敦
+    - name: 竹内理惠
       role: speaker
       slug: takeuchi-atsushi
     places:
@@ -27679,7 +27679,7 @@
   observations:
   - anchor: 9
     seg: 8
-    text: 折本哲也说实现机制是调用3DS内置的重力/加速度传感器。
+    text: 折本胜则说实现机制是调用3DS内置的重力/加速度传感器。
   - anchor: 52
     seg: 51
     text: 涂色册只有前10张左右是默认填好黑色的范例。
@@ -27800,12 +27800,12 @@
     - name: 石原恒和
       role: speaker
       slug: ishihara-tsunekazu
-    - name: 松村直树
+    - name: 松村宪男
       role: speaker
-      slug: matsumura-naoki
-    - name: 小泽达雄
+      slug: matsumura-norio
+    - name: 小泽宗明
       role: speaker
-      slug: ozawa-tatsuo
+      slug: ozawa-muneaki
     places: []
     pokemon:
     - name: 皮卡丘
@@ -27832,7 +27832,7 @@
     text: 岩田聪就发售日突发延期致歉，并说明访谈在决定延期前收录
   - anchor: 58
     seg: 57
-    text: 松村直树称周末独自潜回公司，通宵调整技能前后摇与判定
+    text: 松村宪男称周末独自潜回公司，通宵调整技能前后摇与判定
   relations:
   - id: interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
     kind: continues
@@ -27861,12 +27861,12 @@
     - name: 石原恒和
       role: speaker
       slug: ishihara-tsunekazu
-    - name: 小泽达雄
+    - name: 小泽宗明
       role: speaker
-      slug: ozawa-tatsuo
-    - name: 松村直树
+      slug: ozawa-muneaki
+    - name: 松村宪男
       role: speaker
-      slug: matsumura-naoki
+      slug: matsumura-norio
     places: []
     pokemon:
     - name: 喷火龙
@@ -27913,12 +27913,12 @@
     - name: 岩田聪
       role: speaker
       slug: iwata-satoru
-    - name: 小泽达雄
+    - name: 小泽宗明
       role: speaker
-      slug: ozawa-tatsuo
-    - name: 松村直树
+      slug: ozawa-muneaki
+    - name: 松村宪男
       role: speaker
-      slug: matsumura-naoki
+      slug: matsumura-norio
     - name: 众人
       role: speaker
     - name: 石原恒和
@@ -27939,7 +27939,7 @@
   observations:
   - anchor: 18
     seg: 17
-    text: 小泽达雄说测试员表示发售后想自费买一张再通关一遍
+    text: 小泽宗明说测试员表示发售后想自费买一张再通关一遍
   - anchor: 45
     seg: 44
     text: 石原恒和说实体纸雕作为早期购入特典免费赠给预购玩家
@@ -27968,12 +27968,12 @@
     - name: 岩田聪
       role: speaker
       slug: iwata-satoru
-    - name: 松村直树
+    - name: 松村宪男
       role: speaker
-      slug: matsumura-naoki
-    - name: 小泽达雄
+      slug: matsumura-norio
+    - name: 小泽宗明
       role: speaker
-      slug: ozawa-tatsuo
+      slug: ozawa-muneaki
     - name: 众人
       role: speaker
     - name: 石原恒和
@@ -27998,7 +27998,7 @@
   observations:
   - anchor: 8
     seg: 7
-    text: 松村直树称掌机作品价值取决于有多少乘客因沉迷而坐过站
+    text: 松村宪男称掌机作品价值取决于有多少乘客因沉迷而坐过站
   - anchor: 25
     seg: 24
     text: 石原恒和称便携掌机时代决胜窗口压缩到开局前10分钟

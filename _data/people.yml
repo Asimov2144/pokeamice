@@ -649,10 +649,11 @@
   avatar_source: Wikimedia Commons File:Ichimura Masachika from "The Man Who Invented
     Christmas" at Opening Ceremony of the Tokyo International Film Festival 2018 (45619249711).jpg
     · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0
-- name: 小笠原裕
+- name: 小笠原博之
   slug: ogasawara-yutaka
   aliases:
   - 小笠原裕
+  - Hiroyuki Ogasawara
   portraits:
   - image: /assets/img/people/ogasawara-yutaka-2011-3b77.jpg
     year: 2011
@@ -664,10 +665,12 @@
     post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
   avatar: /assets/img/people/ogasawara-yutaka.jpg
   avatar_source: 社長が訊く『ポケモン立体図鑑BW』第1章 photo2
-- name: 竹内敦
+- name: 竹内理惠
   slug: takeuchi-atsushi
   aliases:
+  - 竹内理恵
   - 竹内敦
+  - Rie Takeuchi
   portraits:
   - image: /assets/img/people/takeuchi-atsushi-2011-3b77.jpg
     year: 2011
@@ -683,10 +686,12 @@
     post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
   avatar: /assets/img/people/takeuchi-atsushi.jpg
   avatar_source: 社長が訊く『ポケモン立体図鑑BW』第1章 photo3
-- name: 折本哲也
+- name: 折本胜则
   slug: orimoto-tetsuya
   aliases:
+  - 折本勝則
   - 折本哲也
+  - Katsunori Orimoto
   portraits:
   - image: /assets/img/people/orimoto-tetsuya-2011-ff65.jpg
     year: 2011
@@ -698,40 +703,6 @@
     post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
   avatar: /assets/img/people/orimoto-tetsuya.jpg
   avatar_source: 社長が訊く『ポケモン立体図鑑BW』第1章 photo4
-- name: 小泽达雄
-  slug: ozawa-tatsuo
-  aliases:
-  - 小澤達雄
-  portraits:
-  - image: /assets/img/people/ozawa-tatsuo-2011-7ace.jpg
-    year: 2011
-    source: 社長が訊く『スーパーポケモンスクランブル』第3章 photo13
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again
-  - image: /assets/img/people/ozawa-tatsuo-2011-acb8.jpg
-    year: 2011
-    source: 社長が訊く『スーパーポケモンスクランブル』第2章 photo7
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
-  - image: /assets/img/people/ozawa-tatsuo-2011.jpg
-    year: 2011
-    source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo3
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
-  avatar: /assets/img/people/ozawa-tatsuo.jpg
-  avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo3
-- name: 松村直树
-  slug: matsumura-naoki
-  aliases:
-  - 松村直樹
-  portraits:
-  - image: /assets/img/people/matsumura-naoki-2011-acb8.jpg
-    year: 2011
-    source: 社長が訊く『スーパーポケモンスクランブル』第2章 photo8
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
-  - image: /assets/img/people/matsumura-naoki-2011.jpg
-    year: 2011
-    source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
-  avatar: /assets/img/people/matsumura-naoki.jpg
-  avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
 - name: 长畑成一郎
   slug: nagahata-seiichiro
   aliases:
@@ -1187,26 +1158,55 @@
     post: 2001-11-01-interview-nom-2001-pokemon-mini-developers
   avatar: /assets/img/people/jiu-xu-mei-long-tai.jpg
   avatar_source: N.O.M 2001-11 ポケモンミニ開発者インタビュー（久須美龍太さん）
-- name: 小澤宗明
+- name: 小泽宗明
   slug: ozawa-muneaki
   credits_key: muneaki ozawa
   aliases:
+  - 小澤宗明
   - 小澤
   - 小沢宗明
+  - 小泽达雄
+  - 小澤達雄
   - Muneaki Ozawa
   portraits:
   - image: /assets/img/people/ozawa-muneaki-1999.jpg
     year: 1999
     source: ほぼ日刊イトイ新聞 1999-02-10「樹の上の秘密基地」第3回 · 图 alt「小澤宗明氏」
     post: 1999-02-10-interview-hobonichi-1999-ambrella-ozawa
-  avatar: /assets/img/people/ozawa-muneaki.jpg
-  avatar_source: ほぼ日刊イトイ新聞 1999-02-10「樹の上の秘密基地」第3回 · 图 alt「小澤宗明氏」
-- name: 松村憲男
+  - image: /assets/img/people/ozawa-tatsuo-2011-7ace.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第3章 photo13
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again
+  - image: /assets/img/people/ozawa-tatsuo-2011-acb8.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第2章 photo7
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
+  - image: /assets/img/people/ozawa-tatsuo-2011.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo3
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
+  avatar: /assets/img/people/ozawa-tatsuo.jpg
+  avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo3
+- name: 松村宪男
   slug: matsumura-norio
   credits_key: matsumura norio
   aliases:
+  - 松村憲男
   - 松村
+  - 松村直树
+  - 松村直樹
   - Norio Matsumura
+  portraits:
+  - image: /assets/img/people/matsumura-naoki-2011-acb8.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第2章 photo8
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
+  - image: /assets/img/people/matsumura-naoki-2011.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
+  avatar: /assets/img/people/matsumura-naoki.jpg
+  avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
 - name: 多和田吏
   slug: tawada-tsukasa
   credits_key: tawada tsukasa
@@ -1317,16 +1317,19 @@
 - name: 手冢治虫
   slug: shou-zhong-zhi-chong
   kind: figure
-- name: 河内丸武史
+- name: 川内丸武史
   slug: kawachimaru-takeshi
+  aliases:
+  - 河内丸武史
+  - Takeshi Kawachimaru
   credits_key: kawachimaru takeshi
   portraits:
   - image: /assets/img/people/kawachimaru-takeshi-2009.jpg
     year: 2009
-    source: G4TV 2009-03-24 白金专访：增田顺一（左）与河内丸武史（右）· 摄影 Raymond Padilla
+    source: G4TV 2009-03-24 白金专访：增田顺一（左）与川内丸武史（右）· 摄影 Raymond Padilla
     post: 2009-03-24-interview-g4tv-platinum-masuda-kawachimaru
   avatar: /assets/img/people/kawachimaru-takeshi.jpg
-  avatar_source: G4TV 2009-03-24 白金专访：增田顺一（左）与河内丸武史（右）· 摄影 Raymond Padilla
+  avatar_source: G4TV 2009-03-24 白金专访：增田顺一（左）与川内丸武史（右）· 摄影 Raymond Padilla
 - name: 小建
   slug: xiao-jian
   kind: character
@@ -2687,6 +2690,7 @@
   kind: staff
   credits_key: hyonjyon lee
   aliases:
+  - 李贤贞
   - Lee HyunJung
   - HyonJyon Lee
   - Hyunjung Lee
