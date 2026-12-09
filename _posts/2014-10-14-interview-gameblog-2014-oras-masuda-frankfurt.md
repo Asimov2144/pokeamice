@@ -63,7 +63,7 @@ entities:
     - Gameblog
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
   - type: paragraph
@@ -83,7 +83,7 @@ parallel_items:
     original: |-
       Il s'agit bien de remakes, bénéficiant de nouveautés apparues depuis et bien entendu d'une réalisation toute en 3D, comme celle de Pokémon X et Pokémon Y , sortis en octobre 2013 sur 3DS. On retrouve ainsi la région d'Hoenn à explorer, Groudon et Kyogre en Pokémon stars.
     translation: |-
-      它们确实属于重制版，不仅融入了系列此后陆续加入的诸多新要素，自然也采用了与 2013 年 10 月发售的 3DS 作品《宝可梦 X》和《宝可梦 Y》一脉相承的全 3D 画面表现。因此，玩家将再度踏上丰缘地区的探索之旅，固拉多与盖欧卡也依然作为封面主角登场。
+      它们确实属于重制版，不仅融入了系列此后陆续加入的诸多新要素，自然也采用了与 2013 年 10 月发售的 3DS 作品《宝可梦 X》和《宝可梦 Y》一脉相承的全 3D 画面表现。因此，玩家将再度踏上丰缘地区的探索之旅，固拉多与盖欧卡也依然作为主打宝可梦登场。
   - type: heading
     level: 2
     original: |-
@@ -144,5 +144,5 @@ parallel_items:
     original: |-
       Le retour en Hoenn se fait de la plus belle des façons avec ces remakes Pokémon Saphir Alpha et Pokémon Rubis Oméga, avec les bouleversements graphiques 3D de Pokémon X et Pokémon Y, et la somme de nouveautés qu'avait apporté le duo sur GBA. Rendez-vous fixé au 28 novembre sur 3DS.
     translation: |-
-      凭借《宝可梦 阿尔法蓝宝石》与《宝可梦 欧米伽红宝石》这两部重制之作，重返丰缘之旅以极佳的面貌呈现在玩家眼前：它们既承袭了《宝可梦 X·Y》的 3D 画面进步，又汇聚了当年 GBA 双版本所带来的丰富新要素。11 月 28 日，3DS 平台不见不散。
+      凭借《宝可梦 阿尔法蓝宝石》与《宝可梦 欧米伽红宝石》这两部重制之作，重返丰缘之旅以极佳的面貌呈现在玩家眼前：它们既承袭了《宝可梦 X·Y》的 3D 画面革新，又汇聚了当年 GBA 双版本所带来的丰富新要素。11 月 28 日，3DS 平台不见不散。
 ---

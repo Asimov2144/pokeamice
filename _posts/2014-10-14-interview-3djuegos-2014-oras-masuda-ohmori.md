@@ -4,7 +4,7 @@ archive_type: interview_translation
 interview_id: PKMN-1609
 title: '3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版'
 display_title: '不只是重制版——法兰克福试玩与增田顺一、大森滋访谈'
-dek: '2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及自由飞翔与竞技环境平衡。'
+dek: '2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。'
 original_title: "Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!"
 date: '2014-10-14'
 dateline: 法兰克福
@@ -63,7 +63,7 @@ entities:
     - 3DJuegos
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
   - type: paragraph
@@ -77,7 +77,7 @@ parallel_items:
     original: |-
       Estamos hartos de escuchar lo sobreexplotada que está la serie Pokémon, pero resulta curioso que, a pesar de todos los títulos lanzados hasta la fecha, cuando aparece uno nuevo es imposible desengancharse una vez lo pruebas. Esta sensación volvió a recorrer nuestros pulgares en el reciente evento que Nintendo celebró en sus oficinas centrales de Frankfurt, con motivo del estreno el próximo 28 de noviembre de Pokémon Rubí Omega y Pokémon Zafiro Alfa .
     translation: |-
-      我们早已听腻了关于《宝可梦》系列被“过度开发”的议论，但耐人寻味的是，尽管迄今为止已推出无数作品，每当新作问世，只要一上手便让人欲罢不能。日前，任天堂在法兰克福欧洲总部举办媒体活动，为将于 11 月 28 日发售的《宝可梦 欧米伽红宝石·阿尔法蓝宝石》造势，而那种熟悉的着迷感也再度回到了我们的拇指间。
+      我们早已听腻了关于《宝可梦》系列被“过度开发”的议论，但耐人寻味的是，尽管迄今为止已推出这么多部作品，每当新作问世，只要一上手便让人欲罢不能。日前，任天堂在法兰克福欧洲总部举办媒体活动，为将于 11 月 28 日发售的《宝可梦 欧米伽红宝石·阿尔法蓝宝石》造势，而那种熟悉的着迷感也再度回到了我们的拇指间。
   - type: paragraph
     role: narration
     original: |-

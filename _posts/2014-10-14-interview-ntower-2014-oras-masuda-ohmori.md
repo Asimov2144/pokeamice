@@ -69,7 +69,7 @@ entities:
     - Nintendo of Europe
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
   - role: question
@@ -108,7 +108,7 @@ parallel_items:
   - role: answer
     speaker: 大森滋
     original: "Ohmori: Diese Spiele wurden darauf ausgerichtet, so kompatibel wie möglich mit Pokémon X & Y zu sein. Daher sind die Touchscreen-Features von X & Y, das PSS, PokéMonAmi, in dem ihr mit euren Pokémon interagieren könnt, und auch das Supertraining weiterhin in Omega Rubin & Alpha Saphir enthalten. Alle Funktionen zur Kommunikation der Spieler untereinander sind weiterhin verfügbar. Darauf bezogen sind allerdings die Geheimbasen neu, welche wir verbessert haben. Früher gab es nur das Linkkabel für den GBA, heute könnt ihr die Geheimbasen sogar über StreetPass unterwegs austauschen oder euch mit dem Internet verbinden und sie online erhalten. Ihr könnt sogar QR-Codes generieren, die ihr fotografieren oder scannen und über die Sozialen Medien teilen könnt (Anm. d. Redaktion: Über ntower könnt ihr sie dann natürlich auch austauschen). Sie [die Geheimbasen] sind wirklich spaßig, da ihr sie sehr individuell gestalten und zum Beispiel sogar eine Art Arena aus ihnen machen könnt, um sie danach weltweit mit anderen Spielern teilen zu können."
-    translation: "这两款新作的设计目标，就是尽可能与《宝可梦 X·Y》保持兼容。因此，《X·Y》的下屏触控功能——PSS、能让玩家与宝可梦互动的宝可友友乐，以及超级训练——都依然收录在《欧米伽红宝石·阿尔法蓝宝石》中。所有面向玩家间交流的通信功能也都继续保留。在此基础上新增的，则是经过我们强化的秘密基地。过去 GBA 上只有连接线可用，而如今即便出门在外，大家也能通过擦肩通信交换秘密基地，或者连接互联网在线获取。大家甚至可以生成二维码，拍照或扫描后分享到社交媒体上（编者按：大家当然也可以通过 ntower 来互相交换）。秘密基地玩起来非常有意思，你可以按个人喜好自由布置，比如甚至能把它打造成类似道馆的空间，再分享给全世界的其他玩家。"
+    translation: "这两款新作的设计目标，就是尽可能与《宝可梦 X·Y》保持兼容。因此，《X·Y》的下屏触控功能——PSS、能让玩家与宝可梦互动的宝可梦友友乐，以及超级训练——都依然收录在《欧米伽红宝石·阿尔法蓝宝石》中。所有面向玩家间交流的通信功能也都继续保留。在此基础上新增的，则是经过我们强化的秘密基地。过去 GBA 上只有连接线可用，而如今即便出门在外，大家也能通过擦肩通信交换秘密基地，或者连接互联网在线获取。大家甚至可以生成二维码，拍照或扫描后分享到社交媒体上（编者按：大家当然也可以通过 ntower 来互相交换）。秘密基地玩起来非常有意思，你可以按个人喜好自由布置，比如甚至能把它打造成类似道馆的空间，再分享给全世界的其他玩家。"
   - role: question
     chapter: 兼顾新玩家入门与老玩家挑战
     original: "Mit jeder neuen Veröffentlichung werden noch mehr, meist junge Spieler, mit der Pokémon-Reihe vertraut. Wie gelingt es Ihnen, sowohl neue Spieler an die Spiele heranzuführen als auch erfahrenen Spielern genügend Herausforderung zu bieten?"
@@ -140,7 +140,7 @@ parallel_items:
   - role: answer
     speaker: 大森滋
     original: "Ohmori: Zudem haben wir einen Vierspieler-Multiplayer hinzugefügt. Das ist ebenfalls ein neues Feature."
-    translation: "此外，我们还加入了四人多人联机模式，这也是本作新增的特色功能。"
+    translation: "此外，我们还加入了四人联机模式，这也是本作新增的特色功能。"
   - role: question
     chapter: 与《X·Y》的兼容性及更新计划
     original: "Wie weit sind Pokémon Omega Rubin & Alpha Saphir mit den Spielen Pokémon X & Y kompatibel? Können die neuen Mega-Entwicklungen auch in der Kalos-Region ausgelöst werden (zum Beispiel mithilfe eines Updates)?"
@@ -201,8 +201,8 @@ parallel_items:
   - role: answer
     speaker: 大森滋
     original: "Ohmori: Ich denke, Spieler werden nach Abschluss der Story in Omega Rubin & Alpha Saphir noch einiges finden können. Wir haben eben ja schon über die Geheimbasen und die Pokémon-Wettbewerbe gesprochen. Diese haben wir wirklich deutlich erweitert, sodass mit ihnen auch nach der Hauptstory noch einiges zu erleben ist. Durch das Fliegen im Himmel über Hoenn können auch viele weitere Orte erkundet und neue Dinge entdeckt werden, nachdem die Story abgeschlossen ist. Wir haben zudem das Video-Navi, welches Bestandteil des Poké-Multi-Navi ist und anzeigt, was eure Freunde im Moment in den Spielen so treiben. Mit diesem Feature könnt ihr eure Abenteuer mit anderen teilen. Ein weiterer wichtiger Aspekt der Geschichte sind die Mega-Entwicklungen bzw. deren Geheimnisse und Ursprünge, die es zu entdecken gilt. Auch nach der Hauptstory werdet ihr zu diesem Thema einiges herauszufinden haben."
-    translation: "我觉得玩家在通关《欧米伽红宝石·阿尔法蓝宝石》主线剧情后，依然能发掘到相当丰富的内容。我们刚才已经谈到了秘密基地和宝可梦华丽大赛——我们对这两项玩法做了大幅扩充，即便在主线结束后也仍有大量内容可以体验。通过翱翔于丰缘地区的上空，大家在通关后还能探索更多新地点、发现新事物。此外，我们还加入了隶属于宝可多功能导航的电视导航，它可以实时播报朋友们眼下在游戏里的动向，借助这项功能，你可以与他人分享自己的冒险经历。故事中的另一大核心则是超级进化的秘密与起源——围绕这一主题，主线通关之后同样还有诸多谜团等待着大家去揭晓。"
-    note: "德文版中的“Video-Navi”与“Poké-Multi-Navi”分别对应本作中文译名中的“电视导航”（英文 BuzzNav）与“宝可多功能导航”（英文 PokéNav Plus）。"
+    translation: "我觉得玩家在通关《欧米伽红宝石·阿尔法蓝宝石》主线剧情后，依然能发掘到相当丰富的内容。我们刚才已经谈到了秘密基地和宝可梦华丽大赛——我们对这两项玩法做了大幅扩充，即便在主线结束后也仍有大量内容可以体验。通过翱翔于丰缘地区的上空，大家在通关后还能探索更多新地点、发现新事物。此外，我们还加入了隶属于宝可梦多功能导航器的电视导航，它可以实时播报朋友们眼下在游戏里的动向，借助这项功能，你可以与他人分享自己的冒险经历。故事中的另一大核心则是超级进化的秘密与起源——围绕这一主题，主线通关之后同样还有诸多谜团等待着大家去揭晓。"
+    note: "德文版中的“Video-Navi”与“Poké-Multi-Navi”分别对应本作中文译名中的“电视导航”（英文 BuzzNav）与“宝可梦多功能导航器”（英文 PokéNav Plus）。"
   - role: question
     chapter: 换装皮卡丘、图鉴导航与全国图鉴
     original: "Gibt es zum Abschluss des Interviews noch etwas Besonderes bezüglich Pokémon Omega Rubin & Alpha Saphir, das Sie unseren Zuschauern und Lesern mitteilen wollen?"
@@ -222,7 +222,7 @@ parallel_items:
   - role: answer
     speaker: 大森滋
     original: "Um dieses Gefühl noch zu verstärken, haben wir das Pokédex-Navi hinzugefügt, welches ebenfalls Teil des Poké-Multi-Navi ist. Es zeigt euch auf dem unteren Bildschirm Informationen zu Pokémon an, die sich in eurer Umgebung befinden. Wenn ihr euch also in der Nähe eines Pokémon befindet, zeigt es diverse Statistiken. Zum Beispiel, ob ihr das Pokémon schon gefangen habt. Außerdem haben wir die Spiele so entwickelt, dass, je öfter ihr ein spezielles Pokémon fangt, die Chance umso höher ist, dass ihr auf ein Pokémon dieser Art trefft, welches beispielsweise bessere Werte hat. Dieses Tool hilft euch also wirklich, all diese Pokémon zu sammeln und genau das Pokémon zu fangen, das ihr auch haben wollt."
-    translation: "为了进一步强化这种实感，我们加入了同样隶属于宝可多功能导航的图鉴导航。它会在下屏显示周边区域宝可梦的信息：当你靠近某只宝可梦时，界面上会呈现各类数据，比如你是否已经收服过这只宝可梦。此外，我们还做了这样的设计——某种特定宝可梦你抓得越多，再遇到同种宝可梦时，碰上能力值更出色个体的几率就越高。所以这项工具能切实帮大家收集各类宝可梦，抓到自己心仪的那一只。"
+    translation: "为了进一步强化这种实感，我们加入了同样隶属于宝可梦多功能导航器的图鉴导航。它会在下屏显示周边区域宝可梦的信息：当你靠近某只宝可梦时，界面上会呈现各类数据，比如你是否已经收服过这只宝可梦。此外，我们还做了这样的设计——某种特定宝可梦你抓得越多，再遇到同种宝可梦时，碰上能力值更出色个体的几率就越高。所以这项工具能切实帮大家收集各类宝可梦，抓到自己心仪的那一只。"
   - role: answer
     speaker: 增田顺一
     original: "Masuda: Eine weitere tolle Sache an Pokémon Omega Rubin & Alpha Saphir ist, dass ihr darin wirklich sehr viele Pokémon finden werdet. Ihr könnt in diesen Editionen zum Beispiel sehr viele legendäre Pokémon aus anderen Regionen antreffen. Wir haben es so eingerichtet, dass ihr, solltet ihr X & Y sowie Omega Rubin & Alpha Saphir haben, alle existierenden Pokémon fangen und somit den Nationaldex vervollständigen könnt. Und das nur mit den 3DS-Spielen. Ich hoffe also wirklich, dass die Spieler die Region erkunden und einige dieser coolen legendären Pokémon und auch andere Taschenmonster finden und ihr Wissen mit anderen Spielern teilen werden, um sich gemeinsam darüber freuen zu können."
