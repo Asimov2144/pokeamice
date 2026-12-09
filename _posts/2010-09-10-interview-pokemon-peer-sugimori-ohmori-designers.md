@@ -47,6 +47,8 @@ entities:
   - 宝可梦 黑·白
   - 宝可梦 白金
   - 宝可梦 心金·魂银
+workflow:
+  proofreading: manual-verified
 parallel_items:
 - type: heading
   level: 2
@@ -58,18 +60,15 @@ parallel_items:
   role: question
 - speaker: 杉森建
   original: I’m in charge as the 2D art director.  The GM of design.  I supervise the dot art (sprite graphics displayed on the game screen). I’ve been involved with the Pocket Monsters series since its inception, so I also supervised the design of the original human and Pokemon characters.  This time I was slightly less involved, but I did work on the hero and Pokemon designs.
-  translation: "我担任2D美术总监，也就是设计方面的总负责人，负责把关像素画，也就是游戏画面里显示的图像。我从系列最初就参与其中，也负责过人类角色和宝可梦的原始设计。这次参与得稍微少一些，但也做了主角和宝可梦的设计。"
-  note: 点阵图指像素画，是早期游戏的主要图形形式。
+  translation: "我担任2D美术总监，也就是设计方面的总负责人，负责监修像素画（游戏画面里显示的图像）。我从系列初代就参与其中，也监修过最初的人类角色和宝可梦设计。这次直接参与得比以往少一些，但也负责了主角和宝可梦的设计。"
   role: answer
 - speaker: 大村祐介
   original: I’m in charge of 2D graphics. I started with Pocket Monsters Diamond and Pearl, and this time I worked on the designs of the human characters and Pokemon such as Mijumaru.
   translation: "我负责2D美术，从《宝可梦 钻石·珍珠》开始参与系列制作。这次负责了人类角色，以及水水獭等宝可梦的设计。"
-  note: 水水獭是《宝可梦 黑／白》的初学者宝可梦之一。
   role: answer
 - speaker: 杉森建
   original: Ibe and Tagami came on board at Game Freak when we were working on Pocket Monsters Platinum.  This is the first time they’ve made a game from scratch.
   translation: "井部和田上是在我们开发《宝可梦 白金》时加入GAME FREAK的。这是他们第一次从零开始制作游戏。"
-  note: Game Freak是宝可梦系列的主要开发商。
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/victini.png
@@ -77,8 +76,7 @@ parallel_items:
   alt: 比克提尼官方立绘
 - speaker: 井部真那
   original: Right.  The Pokemon I was in charge of designing was Victini.  Aside from that, I designed about 10 other Pokemon.
-  translation: 是的。我负责设计的宝可梦是比克提尼。除此之外，我还设计了大约10只其他宝可梦。
-  note: 比克提尼是《宝可梦 黑／白》中的幻之宝可梦。
+  translation: "是的。我负责设计的宝可梦是比克提尼，除此之外还设计了大约10只其他宝可梦。"
   role: answer
 - type: image
   image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/pidove.png
@@ -86,12 +84,11 @@ parallel_items:
   alt: 豆豆鸽官方立绘
 - speaker: 田上怜子
   original: I designed Tsutaaja. After that, the Little Pigeon Pokemon Mamepato, and a Bug-type Pokemon called Kurumiru, for example.  I worked on about 10 Pokemon.
-  translation: "我设计了藤藤蛇，还有小豆鸽、虫属性的虫宝包等，总共负责了大约10只宝可梦。"
-  note: 藤藤蛇是《宝可梦 黑／白》的初学者宝可梦之一。
+  translation: "我设计了藤藤蛇，还有小鸽宝可梦豆豆鸽，以及虫属性的虫宝包等，总共负责了大约10只宝可梦。"
   role: answer
 - speaker: 提问
   original: Between the 4 of you are everything from veterans to newcomers, but how many designers worked on Pocket Monsters Black and White in total?
-  translation: 你们四位中既有老手也有新人，那么总共有多少设计师参与了《宝可梦 黑／白》的开发？
+  translation: "你们四位中既有资深成员也有新人，那么总共有多少设计师参与了《宝可梦 黑·白》的开发？"
   role: question
 - speaker: 杉森建
   original: 'There were 17 people total.  Each person designed about 10 Pokemon. [Note: 17x10 = 170!]'
@@ -112,7 +109,7 @@ parallel_items:
   role: answer
 - speaker: 提问
   original: Then, you started from nothing in the true sense of the word.  What kind of Pokemon did you think of?
-  translation: 那么，你们真的是从零开始的。你们当时想到了什么样的宝可梦？
+  translation: "那么，你们真是名副其实地从零开始。当时都构思了什么样的宝可梦？"
   role: question
 - speaker: 杉森建
   original: At first I told the designers, “You can draw freely; draw things you like.” Gradually, the number of Pokemon was decided, and the instructions became more concrete, such as, “We don’t have enough of this Type, can you try to draw some?”  By the end they were directly ordered, “Draw this Pokemon!”
@@ -120,7 +117,7 @@ parallel_items:
   role: answer
 - speaker: 井部真那
   original: I like dogs, so I submitted a dog-like Pokemon.
-  translation: 我喜欢狗，所以我提交了一只类似狗的宝可梦。
+  translation: "我喜欢狗，所以提交了一只像狗的宝可梦。"
   role: answer
 - speaker: 杉森建
   original: Right. She likes dogs.  The Pokemon designs are a collection of the individual designers’ emotional attachments.  That’s why I originally said, “Why don’t you draw the things you like?”
@@ -128,7 +125,7 @@ parallel_items:
   role: answer
 - speaker: 田上怜子
   original: In my case, it’s bugs.  There really is an insect that wads up leaves, called an Otoshibumi.  I thought that behavior was fascinating, so I tried to design a Pokemon based on it.
-  translation: "我喜欢的是虫子。现实中有一种叫作“Otoshibumi”的昆虫，会把叶片卷起来。我觉得这种行为很有趣，就试着以它为基础设计宝可梦。"
+  translation: "我喜欢的是虫子。现实中有一种叫作卷叶象甲（Otoshibumi）的昆虫，会把叶片卷起来。我觉得这种习性很有趣，就试着以它为原型设计宝可梦。"
   role: answer
 - speaker: 大村祐介
   original: I looked at the lineup of Pokemon that everyone had submitted to me, and designed whatever was missing.  Piplup from Pocket Monsters Diamond and Pearl was embraced, and this time I was once again designing Water-type Pokemon.  Not to suggest that Water-types are my specialty.
@@ -152,16 +149,15 @@ parallel_items:
   alt: 水水獭官方立绘
 - speaker: 提问
   original: Mr. Oumura was Mijumaru, Mr. Tagami was Tsutaaja.  You designed the 3 Starter Pokemon.
-  translation: "大村负责水水獭，田上负责藤藤蛇。说到这三只初始伙伴，它们是怎样设计出来的呢？"
-  note: Mijumaru 即水水獭，Tsutaaja 即藤藤蛇。
+  translation: "大村负责水水獭，田上负责藤藤蛇，两位参与了三只初始伙伴的设计。"
   role: question
 - speaker: 杉森建
   original: The 3 Starter Pokemon and the Legendary Pokemon were a lot of trouble.
-  translation: 三只初始宝可梦和传说中的宝可梦费了不少功夫。
+  translation: "三只初始伙伴和传说的宝可梦费了不少功夫。"
   role: answer
 - speaker: 田上怜子
   original: A lot of trouble.  I think of Tsutaaja all the time.
-  translation: "确实费了很多功夫。我总是在想藤藤蛇的事情。"
+  translation: "确实费了不少功夫，我满脑子都在想藤藤蛇。"
   role: answer
 - speaker: 杉森建
   original: 'Of course, it was determined that the 3 Starters would be Grass, Fire, and Water-type Pokemon.  We’ll combine the shared horror of our experiences up until now.  The Water-type and dog weren’t cute, the Grass-type and ??? looked scary [note: we''ll fix this sentence later]. (laughs).  This time, a designer who isn’t here presented the Fire-type as a pig, and Mr. Tagami  presented the Grass-type Pokemon as a snake.  I decided it was an interesting combination.'
@@ -179,7 +175,6 @@ parallel_items:
 - speaker: 田上怜子
   original: But being discomforting is a snake’s most important trait.  I was conscious of that with Tsutaaja as well.
   translation: "但这种让人不舒服的感觉，也是蛇很重要的特征。我设计藤藤蛇时也有意识地保留了这一点。"
-  note: Tsutaaja是藤藤蛇的日文名。
   role: answer
 - speaker: 杉森建
   original: Since it was discomforting, if we took that away, it would become a character without any personality.
@@ -187,7 +182,7 @@ parallel_items:
   role: answer
 - speaker: 提问
   original: You combined the elements of the Grass-type and the snake to create a Pokemon.
-  translation: 你们将草属性和蛇的元素结合起来创造了一只宝可梦。
+  translation: "于是把草属性和蛇的元素结合起来，创造出了这只宝可梦。"
   role: question
 - speaker: 杉森建
   original: Next we needed to give it a personality.  It will be boring if all 3 Starters have the same personality, so we pick a direction for the personality, such as Naughty or Gentle.  This time, the pig Pokemon was Naughty,  and it had a reckless feel.  Tsutaaja was aristocratic….for example like “The Rose of Versailles”. (laughs)
@@ -228,29 +223,28 @@ parallel_items:
   role: answer
 - speaker: 提问
   original: 'In order to design Pokemon you even visited an aquarium.  Did you go out to research often?'
-  translation: 为了设计宝可梦，你甚至去了水族馆。你经常外出考察吗？
+  translation: "为了设计宝可梦甚至去了水族馆。各位经常外出取材吗？"
   role: question
 - speaker: 杉森建
   original: At the beginning of development, the entire team went to the zoo.  In this case it was the Tama Zoo that we visited. We each went our own way to watch the animals.  The mole exhibit was really interesting.  Tubes were connected through the ceiling, and the moles ran through them at incredible speeds.  I was shocked.
-  translation: 在开发初期，整个团队去了动物园。这次我们去的是多摩动物园。我们各自分头去观察动物。鼹鼠展区非常有趣。管子连接在天花板上，鼹鼠在管子里以惊人的速度奔跑。我很震惊。
+  translation: "开发初期，整个团队一起去了多摩动物园，各自分头观察动物。鼹鼠展区非常有意思，天花板上连着管道，鼹鼠在管子里跑得飞快，让我大吃一惊。"
   note: 多摩动物园（Tama Zoo）是位于东京都日野市的多摩动物公园，以展示动物自然行为著称。
   role: answer
 - speaker: 田上怜子
   original: Usually I look at picture books and nature programs on television.  When I heard about Mr. Oomura’s trip to the aquarium, I also went to the zoo to observe the snakes.  But I watched the snakes for about 30 minutes, and they didn’t move at all. (laughs)
   translation: "平时我会看动物图鉴和电视上的自然节目。听说大村去了水族馆，我也去动物园观察蛇。不过看了大约30分钟，蛇完全没动（笑）。"
-  note: 大村先生指大村祐介，此处提到他去了水族馆。
   role: answer
 - speaker: 井部真那
   original: I also went to zoos and pet shops where I could actually touch the animals.  I checked where the joints met and watched how the birds folded their wings. (laughs)
-  translation: 我也去了动物园和宠物店，在那里我可以实际触摸动物。我检查了关节的连接处，观察了鸟类如何折叠翅膀。（笑）
+  translation: "我也去了动物园和能实际摸到动物的宠物店，观察关节是怎么衔接的、鸟类又是怎么收起翅膀的（笑）。"
   role: answer
 - speaker: 提问
   original: That’s interesting.  What ended up being your best reference?
-  translation: 真有趣。最终对你们来说最好的参考是什么？
+  translation: "真有意思。最后对各位帮助最大的参考是什么？"
   role: question
 - speaker: 大村祐介
   original: Actually observing living animals, of course.  As the game’s development grew more hectic we couldn’t go out to research, but we’d come to understand how the animals moved, captured prey, etc., and that made drawing easier.
-  translation: 当然是实际观察活的动物。随着游戏开发变得越来越繁忙，我们无法外出调研，但我们已经了解了动物如何移动、捕猎等，这让绘画变得更容易。
+  translation: "当然是实际观察活生生的动物。到了开发后期忙起来，就没法外出取材了，但因为之前已经了解动物如何移动、捕猎，画起来也顺手多了。"
   role: answer
 - speaker: 田上怜子
   original: When the development was hectic, I would reference the people walking around town.  People’s hairstyles and so on.  It was interesting. (laughs)

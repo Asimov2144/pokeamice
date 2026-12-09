@@ -1317,16 +1317,19 @@
 - name: 手冢治虫
   slug: shou-zhong-zhi-chong
   kind: figure
-- name: 河内丸武史
+- name: 川内丸武史
   slug: kawachimaru-takeshi
+  aliases:
+  - 河内丸武史
+  - Takeshi Kawachimaru
   credits_key: kawachimaru takeshi
   portraits:
   - image: /assets/img/people/kawachimaru-takeshi-2009.jpg
     year: 2009
-    source: G4TV 2009-03-24 白金专访：增田顺一（左）与河内丸武史（右）· 摄影 Raymond Padilla
+    source: G4TV 2009-03-24 白金专访：增田顺一（左）与川内丸武史（右）· 摄影 Raymond Padilla
     post: 2009-03-24-interview-g4tv-platinum-masuda-kawachimaru
   avatar: /assets/img/people/kawachimaru-takeshi.jpg
-  avatar_source: G4TV 2009-03-24 白金专访：增田顺一（左）与河内丸武史（右）· 摄影 Raymond Padilla
+  avatar_source: G4TV 2009-03-24 白金专访：增田顺一（左）与川内丸武史（右）· 摄影 Raymond Padilla
 - name: 小建
   slug: xiao-jian
   kind: character

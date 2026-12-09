@@ -3343,7 +3343,7 @@
   - 单集剧本
   - 文学戏仿
   - 角色设定
-- name: 河内丸武史
+- name: 川内丸武史
   slug: kawachimaru-takeshi
   kind: person
   interviews:
@@ -3365,7 +3365,7 @@
       games: 14
     - cat: 总监/制作人
       games: 2
-  summary: 河内丸武史在《宝可梦 白金》中负责决定游戏方向，将增田顺一提出的反物质、相对论等核心概念落实为视觉与玩法设计 [2][4]。他主导构建了与神奥地区相似却截然不同的反转世界（毁坏的世界），通过天空明暗、植物与水流方向等差异让玩家感到身处对立世界 [2][4]。他也参与对战开拓区的设计，强调其规则、策略与培育方式不同于剧情流程，并希望借此创造家人朋友交流的契机 [2][4]。在开发方法上，他表示自己开工时脑中已有清晰的游戏构想，把构想变为现实的过程需要大量努力，而形成清晰印象是最具挑战的部分 [3]。他还加入了对战视频功能，以便了解世界各地玩家的玩法 [3]。
+  summary: 川内丸武史在《宝可梦 白金》中负责决定游戏方向，将增田顺一提出的反物质、相对论等核心概念落实为视觉与玩法设计 [2][4]。他主导构建了与神奥地区相似却截然不同的毁坏的世界，通过天空明暗、植物与水流方向等差异让玩家感到身处对立世界 [2][4]。他也参与对战开拓区的设计，强调其规则、策略与培育方式不同于剧情流程，并希望借此创造家人朋友交流的契机 [2][4]。在开发方法上，他表示自己开工时脑中已有清晰的游戏构想，把构想变为现实的过程需要大量努力，而形成清晰印象是最具挑战的部分 [3]。他还加入了对战视频功能，以便了解世界各地玩家的玩法 [3]。
   citations:
   - n: 1
     post: 2009-03-23-interview-gamepro-platinum-masuda-kawachimaru
@@ -3378,13 +3378,13 @@
     title: G4TV 专访增田顺一与河内丸武史：解析《宝可梦 白金》粒子物理、反转世界与骑拉帝纳
     date: '2009-03-24'
     publication: Junichi Masuda & Takeshi Kawachimaru Talk 'Pokemon Platinum', Particle Physics, Bridges, And More!
-    detail: 自称是决定《白金》方向的人，把反物质、CP对称性破坏等概念用于反转世界设计。
+    detail: 自称是决定《白金》方向的人，把反物质、CP对称性破坏等概念用于毁坏的世界设计。
   - n: 3
     post: 2009-05-15-interview-nintendoaccion-199-masuda-kawachimaru-platinum
     title: Nintendo Acción No.199：增田顺一、河内丸武史谈《宝可梦 白金》
     date: '2009-05-15'
     publication: Nintendo Acción N° 199「Hablamos con los creadores de Pokémon」
-    detail: 称《白金》开发时间与《钻石／珍珠》一样长，并加入对战视频功能。
+    detail: 称《白金》开发时间与《钻石·珍珠》一样长，并加入对战视频功能。
   - n: 4
     post: 2009-05-17-interview-g4tv-masuda-kawachimaru-platinum-particle-physics
     title: G4tv.com 2009：增田顺一与河内丸武史谈《宝可梦 白金》

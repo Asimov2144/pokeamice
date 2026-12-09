@@ -47,7 +47,7 @@ SLUGS = {
     "西田敦子": "nishida-atsuko", "三浦昌幸": "miura-masayuki", "林原惠美": "hayashibara-megumi", "三木真一郎": "miki-shinichiro",
     "犬山犬子": "inuyama-inuko", "James Turner": "james-turner", "田谷正夫": "taya-masao", "太田哲司": "ota-tetsuji", "水口舞": "mizuguchi-mai",
     "足立美奈子": "adachi-minako", "中津井优": "nakatsui-yu", "宇都宫崇人": "utsunomiya-takato", "川岛优志": "kawashima-masashi",
-    "菜花健作": "nabana-kensaku", "藤原": "fujiwara", "河内丸武史": "kawachimaru-takeshi", "田中宏和": "tanaka-hirokazu",
+    "菜花健作": "nabana-kensaku", "藤原": "fujiwara", "川内丸武史": "kawachimaru-takeshi", "田中宏和": "tanaka-hirokazu",
     "江上周作": "egami-shusaku", "中川翔子": "nakagawa-shoko", "苍井优": "aoi-yu", "桐谷美玲": "kiritani-mirei",
     "横井军平": "yokoi-gunpei", "宫本茂": "miyamoto-shigeru", "廣部圭太": "hirobe-keita", "橘庆太": "tachibana-keita", "木村KAELA": "kimura-kaela",
     "三枝成彰": "saegusa-shigeaki", "松本梨香": "matsumoto-rica", "松岛贤二": "matsushima-kenji", "小林幸子": "kobayashi-sachiko", "远藤雅伸": "endo-masanobu",
@@ -78,6 +78,7 @@ ALIASES = {
     "松岛贤二": ["松島賢二", "Kenji Matsushima"], "高桥伸也": ["高橋伸也", "Shinya Takahashi"], "廣部圭太": ["廣部圭太", "Keita Hirobe"], "野村达雄": ["野村達雄", "Tatsuo Nomura"],
     "村田佳奈子": ["村田佳奈子", "Kanako Murata"], "枝川拓人": ["枝川拓人", "Takuto Edagawa"], "绫野万里奈": ["綾野万里奈", "Marina Ayano"],
     "阵内弘之": ["陣内弘之", "Hiroyuki Jinnai"], "宫下尚生": ["宮下尚生", "Naoki Miyashita"],
+    "川内丸武史": ["河内丸武史", "Takeshi Kawachimaru"],
 }
 # not people: the anime's cast, who the memoir chapters tag as if they were
 CHARACTERS = {"超梦", "小智", "小次郎", "武藏", "梦幻", "小刚", "喵喵", "皮卡丘", "小霞", "大木博士", "N", "火箭队", "萨卡基", "乔伊", "小爱", "小建", "盖奇斯", "AZ", "布拉塔诺博士", "弗拉达利", "莎娜", "坂木", "古兹马", "花子", "正辉"}
@@ -428,7 +429,7 @@ PORTRAITS = [
     dict(name="中广健吾", year=2017, main=True, src=_IA + "2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_creatures_02.jpg", source="CGWORLD 2017-07 クリーチャーズ 取材写真（中廣健吾氏 见出し后）", post="2017-07-15-interview-cgworld-creatures-3d-character-life"),
     dict(name="畠祐贵", year=2017, main=True, src=_IA + "2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_creatures_03.jpg", source="CGWORLD 2017-07 クリーチャーズ 取材写真（畠 祐貴氏 见出し后）", post="2017-07-15-interview-cgworld-creatures-3d-character-life"),
     dict(name="冈崎体育", main=True, src="bulba:File:Taiiku Okazaki.png", source="Bulbagarden Archives"),
-    dict(name="河内丸武史", year=2009, main=True, src=_IA + "2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.jpg", box=(330, 30, 130, 140), source="G4TV 2009-03-24 白金专访：增田顺一（左）与河内丸武史（右）· 摄影 Raymond Padilla", post="2009-03-24-interview-g4tv-platinum-masuda-kawachimaru"),
+    dict(name="川内丸武史", year=2009, main=True, src=_IA + "2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.jpg", box=(330, 30, 130, 140), source="G4TV 2009-03-24 白金专访：增田顺一（左）与川内丸武史（右）· 摄影 Raymond Padilla", post="2009-03-24-interview-g4tv-platinum-masuda-kawachimaru"),
     # 2026-09-17 第五批：另一会话占着的帖子补图后新收的个人照（2014 领导层访谈的名片式照片、N.O.M 2001 卡片e）
     dict(name="河本拓", year=2014, main=True, src=_IA + "2014-05-01-interview-tpc-leaders-challenge/001.jpg", source="株式会社ポケモン 採用情報 2014 リーダーズ（河本拓）", post="2014-05-01-interview-tpc-leaders-challenge"),
     dict(name="福嶋ゆかり", year=2014, main=True, src=_IA + "2014-05-01-interview-tpc-leaders-challenge/003.jpg", source="株式会社ポケモン 採用情報 2014 リーダーズ（福嶋ゆかり）", post="2014-05-01-interview-tpc-leaders-challenge"),
