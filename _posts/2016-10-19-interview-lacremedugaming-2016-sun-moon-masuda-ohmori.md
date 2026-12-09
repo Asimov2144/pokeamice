@@ -37,7 +37,7 @@ source:
   language: fr
   source_type: media_interview
 original_link: https://www.lacremedugaming.fr/non-classe/pokemon-soleil-lune-junichi-masuda-et-shigeru-ohmori-nous-donnent-un-max-de-details-50171.html
-summary: 2016 年 10 月 19 日，法国游戏媒体 La Crème du Gaming 发布《宝可梦 太阳·月亮》主创专访（署名 robinsabb）。在九组问答中，增田顺一与大森滋分别分享最喜爱的初始宝可梦（增田选火稚鸡与火斑喵，大森选小火龙与木木枭）及最看重的新功能（大森钟意 Z招式的策略拓展，增田偏爱宝可寻像器与皇家对战）；两人谈及放大人物比例、展示对战场景与细化表情动作以增强沉浸感与情感共鸣，确认取消宝可梦跟随并以宝可清爽乐加深羁绊；大森回顾首次执导非重制正作时围绕“自然中的鲜活生灵”主题选定夏威夷作为阿罗拉原型；两人明确表示并未跳过《宝可梦 Z》，《X·Y》之后原定便开启《太阳·月亮》新篇，并说明以考验取代道馆的难度平衡思路、通关后的多样对战与拍照玩法，以及各自偏爱《月亮》与《太阳》的缘由。
+summary: 2016 年 10 月 19 日，法国游戏媒体 La Crème du Gaming 发布《宝可梦 太阳·月亮》主创专访（署名 robinsabb）。在九组问答中，增田顺一与大森滋分别分享最喜爱的初始宝可梦（增田选火稚鸡与火斑喵，大森选小火龙与木木枭）及最看重的新功能（大森钟意 Z招式的策略拓展，增田偏爱宝可寻像器与皇家对战）；两人谈及放大人物比例、展示对战场景与细化表情动作以增强沉浸感与情感共鸣，确认本作无法让宝可梦跟在身后行走，并以宝可梦清爽乐加深羁绊；大森回顾首次执导非重制正作时围绕“自然中的鲜活生灵”主题选定夏威夷作为阿罗拉原型；两人明确表示并未跳过《宝可梦 Z》，《X·Y》之后原定便开启《太阳·月亮》新篇，并说明以考验取代道馆的难度平衡思路、通关后的多样对战与拍照玩法，以及各自偏爱《月亮》与《太阳》的缘由。
 entities:
   people:
   - 增田顺一
@@ -51,7 +51,7 @@ entities:
   - La Crème du Gaming
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
 - original: "Nous avons eu l’immense chance de pouvoir interviewer Junichi Masuda, Producteur de Soleil & Lune ainsi que leur Directeur Shigeru Ohmori. Venez découvrir tous les détails des jeux."
@@ -95,7 +95,7 @@ parallel_items:
   translation: 本作是否重新加入了让心仪宝可梦跟在身后的功能？
 - role: answer
   original: "Masuda et Ohmori : Cette fois-ci, il est impossible qu’un Pokemon ne vous suive, mais pour avoir plus de complicité avec votre Pokemon, il est possible d’utiliser la fonction du Pokemon Refresh qui vous donne la sensation de vraiment vivre des aventures uniques avec vos Pokemon."
-  translation: 增田顺一与大森滋：这一次无法让宝可梦跟在身后行走，但为了增进与宝可梦之间的默契，玩家可以使用“宝可清爽乐”功能，它能让你真切感受到与自己的宝可梦共同经历独一无二冒险的氛围。
+  translation: 增田顺一与大森滋：这一次无法让宝可梦跟在身后行走，但为了增进与宝可梦之间的默契，玩家可以使用“宝可梦清爽乐”功能，它能让你真切感受到与自己的宝可梦共同经历独一无二冒险的氛围。
 - type: heading
   level: 2
   original: "Pourquoi avoir choisi Hawaï comme source d’inspiration pour la région d’Alola ?"
@@ -110,7 +110,7 @@ parallel_items:
   translation: 为什么《宝可梦 Z》被《太阳·月亮》取代了？
 - role: answer
   original: "Masuda et Ohmori : Nous n’avons pas passé Pokemon Z, après X & Y, cela a toujours fait partie du plan de raconter une nouvelle histoire qui est celle de Soleil & Lune."
-  translation: 增田顺一与大森滋：我们并没有跳过《宝可梦 Z》；在《宝可梦 X·Y》之后，原本就一直在计划之中要讲述一段全新的故事，也就是《太阳·月亮》的故事。
+  translation: 增田顺一与大森滋：我们并没有跳过《宝可梦 Z》；在《宝可梦 X·Y》之后，原本就一直计划要讲述一段全新的故事，也就是《太阳·月亮》的故事。
 - type: heading
   level: 2
   original: "Comment décrivez-vous la difficulté de Soleil & Lune ?"
@@ -137,5 +137,5 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: "Ohmori : J’aime Soleil pour les mêmes raisons que M.Masuda au niveau des différences de fuseaux horaires. Je préféré également cette version étant donné les Pokemon exclusifs à chaque version."
-  translation: 就时差这一点来说，我和增田先生的想法一样，但我更喜欢《太阳》；另外，综合两个版本各自登场的限定宝可梦来看，我也更偏爱《太阳》。
+  translation: 我喜欢《太阳》，在时差设定方面和增田先生有着同样的理由；另外，考虑到两个版本各自限定的宝可梦，我也更偏爱这一版本。
 ---

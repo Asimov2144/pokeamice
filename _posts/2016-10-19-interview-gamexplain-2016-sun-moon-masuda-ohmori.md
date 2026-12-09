@@ -54,7 +54,7 @@ entities:
   - GameXplain
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
 - role: narration
@@ -219,7 +219,7 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: 'A: So I really can’t say too much about the post game content because I want people to enjoy that and discover it for themselves, but I can say that the team put in their all with this game, each individual feature we really fleshed them out to make sure they have a lot of depth whether it’s the Poke Finder where you go around taking photos, the festival plaza we announced this morning, and even the battle system which has added so many things. We really want this to be a gamer that people enjoy for a long time so that’s all I can really say on that.'
-  translation: 关于通关后内容，我现在实在不便透露太多，因为我希望玩家能亲自去享受、自己去发掘。但我可以说的是，整个开发团队为这款游戏倾注了全部心血，每一项独立玩法我们都力求打磨充实、做出足够的深度——无论是四处拍照的宝可寻像器、今天早上公布的圆庆广场，还是加入诸多新要素的对战系统。我们真心希望这是一款能让玩家长久乐在其中的游戏，目前能说的就这么多。
+  translation: 关于通关后内容，我现在实在不便透露太多，因为我希望玩家能亲自去享受、自己去发掘。但我可以说的是，整个开发团队在这款游戏上倾尽了全力，每一项独立玩法我们都力求打磨充实、做出足够的深度——无论是四处拍照的宝可寻像器、今天早上公布的圆庆广场，还是加入诸多新要素的对战系统。我们真心希望这是一款能让玩家长久乐在其中的游戏，目前能说的就这么多。
   note: 原文将 “a game” 误拼作 “a gamer”；发言者据配套视频摘要（“Mr. Ohmori did elaborate”）核定为大森滋。
 - role: question
   chapter: 战斗曲与夏威夷风格原声配乐
@@ -253,7 +253,7 @@ parallel_items:
   translation: 来自《X·Y》的德克希欧和吉娜在本作中回归了——我们还有机会见到更多回归角色吗？
 - role: answer
   original: 'A: So yeah you’ve got Dexio and Sina, as well as professor Oak’s cousin n the game, and I think this being the 20th anniv. Project, I’ve definitely tried to make sure there’s a lot of things--a lot of surprises or fun things in here for fans of each of the different generations.'
-  translation: 是的，游戏里既有德克希欧和吉娜，也有大木博士的堂兄。而且我觉得，既然这是系列 20 周年的企划，我确实尽力在其中准备了许多内容——为一路走来各个世代的粉丝都埋下了不少惊喜和有趣的彩蛋。
+  translation: 是的，游戏里既有德克希欧和吉娜，也有大木博士的堂兄弟。而且我觉得，既然这是系列 20 周年的企划，我确实尽力在其中准备了许多内容——为一路走来各个世代的粉丝都埋下了不少惊喜和有趣的彩蛋。
   note: 原文将 “in the game” 误作 “n the game”；配套视频摘要仅作 “they simply said”，未具名，故保留不署名。
 - role: question
   chapter: 骷髅队的造型与动作设计

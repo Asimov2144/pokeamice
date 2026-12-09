@@ -55,7 +55,7 @@ entities:
   - TIME
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
 - role: narration
@@ -63,7 +63,7 @@ parallel_items:
   translation: 你还没有把它们全部收服：就在《Pokémon GO》大幅重塑这一系列格局、意外掀起一场全方位的宝可梦热潮之后，长期负责开发的 GAME FREAK 即将带来最新一部核心系列角色扮演游戏。《宝可梦 太阳·月亮》将于 11 月 18 日登陆 Nintendo 3DS。
 - role: narration
   original: "TIME spoke with Pokémon Sun and Moon producer (and composer) Junichi Masuda alongside director Shigeru Ohmori about the game’s inception and tonally distinct titles. Here’s a lightly edited transcript of the interview."
-  translation: 《时代》（TIME）专访了《宝可梦 太阳·月亮》制作人（兼作曲）增田顺一与总监大森滋，聊了聊这款作品的构思缘起与风格鲜明的新作副标题。以下为经过轻度整理编辑的访谈实录。
+  translation: 《时代》（TIME）专访了《宝可梦 太阳·月亮》制作人（兼作曲）增田顺一与总监大森滋，聊了聊这款作品的构思缘起与风格迥异的作品标题。以下为经过轻度整理编辑的访谈实录。
 - role: question
   original: "TIME: Did Pokémon Go’s meteoric success alter the development of the game or the pressure you felt given the resurgence of interest in the Pokémon franchise and presumptively higher powered microscope that maybe puts Pokémon Sun and Moon under?"
   translation: 《Pokémon GO》的迅速走红是否改变了本作的开发方向？随着外界对宝可梦系列的关注度再度高涨，《宝可梦 太阳·月亮》难免会被置于更严苛的放大镜下审视，这有没有给你们带来更大的压力？
@@ -88,7 +88,7 @@ parallel_items:
   translation: 我觉得两个角色都很有意思，也各自提供了为《宝可梦》留下个人印记的独特方式。不过，即便现在身为制作人，我也不想就此放弃亲手创作。我想，如今能参与游戏里一部分音乐的创作，正好解了我的手痒。
 - role: question
   original: "You’re anticipating my next question! As the game’s composer, what styles and motifs were you going for this time?"
-  translation: 您抢先猜到我的下一个问题了！作为本作的作曲之一，这一次您在音乐风格和主题动机上追求的是怎样的方向？
+  translation: 您抢先猜到我的下一个问题了！作为本作的作曲，这一次您在音乐风格和主题动机上追求的是怎样的方向？
 - role: answer
   speaker: 增田顺一
   original: "Masuda: We took inspiration from Hawaii specifically, but we wanted to do more than just copy the sort of music you’d hear there. The Alola region in Pokémon Sun and Moon is definitely its own thing, but also obviously inspired by traditional Hawaiian music styles."
@@ -140,7 +140,7 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: "Ohmori: Quite a lot of thought went into the titles of Pokémon Sun and Moon, actually. I think when we first set out on this project, we knew it was going to be released on the 20th anniversary of Pokémon. I knew as the director, I really wanted to focus on Pokémon as these living creatures, so really focusing on them being alive. I kind of wanted this project to be a celebration of that life, and to really express this respect for life. When thinking of life in general, how does life come about on our planet, for example. One of the most influential objects on life here is the sun. The light and everything we get from the sun allows life here to happen in the first place."
-  translation: 其实我们在《宝可梦 太阳·月亮》的标题上花了不少心思。最初启动这个项目时，我们就知道它将在《宝可梦》20 周年之际发售。作为总监，我很清楚自己想把焦点放在“宝可梦是活生生的生物”这一点上，也就是真正着力刻画它们鲜活的生命状态。我希望这部作品能成为一场对生命的礼赞，真切表达对生命的敬意。泛泛去思考生命本身时——比如，地球上的生命究竟是如何诞生的？对这里的生命影响最深远的天体之一就是太阳。正是来自太阳的光照与一切恩泽，才让地球上的生命得以孕育而生。
+  translation: 其实我们在《宝可梦 太阳·月亮》的标题上花了不少心思。最初启动这个项目时，我们就知道它将在《宝可梦》20 周年之际发售。作为总监，我很清楚自己想把焦点放在“宝可梦是活生生的生物”这一点上，也就是真正着力刻画它们鲜活的生命状态。我希望这部作品能成为一场对生命的礼赞，真切表达对生命的敬意。当总体上思考生命本身时——比如，地球上的生命究竟是如何诞生的？对这里的生命影响最深远的天体之一就是太阳。正是来自太阳的光照与一切恩泽，才让地球上的生命得以孕育而生。
 - role: answer
   speaker: 大森滋
   original: "At the same time, the moon also dramatically affects our lives here. Gravity and the tides turn. It affects when certain species will mate and have offspring and whatnot. The moon and the sun both dramatically affect life here on earth, and I thought that would be a cool way to express that, in the titles, since I wanted to focus on this concept of expressing Pokémon as living creatures, celebrating life."

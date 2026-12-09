@@ -4,7 +4,7 @@ archive_type: interview_translation
 interview_id: PKMN-1595
 title: Game Informer 2016：增田顺一与大森滋《宝可梦 太阳·月亮》焦点问答
 display_title: 《宝可梦 太阳·月亮》焦点问答：阿罗拉、Pokémon GO 与开发幕后
-dek: 2016 年 10 月《宝可梦 太阳·月亮》发售前夕，Game Informer 与增田顺一、大森滋展开快节奏问答，聊及猫鼬少／猫鼬探长撞脸传闻、夏威夷灵感、关都地区阿罗拉的样子、Pokémon GO 联动设想、超级进化与 Z招式、开发代号，以及宝可梦为何只喊自己名字等话题。
+dek: 2016 年 10 月《宝可梦 太阳·月亮》发售前夕，Game Informer 与增田顺一、大森滋展开快节奏问答，聊及猫鼬少与猫鼬探长撞脸传闻、夏威夷灵感、关都地区阿罗拉的样子、《Pokémon GO》联动设想、超级进化与 Z招式、开发代号，以及宝可梦为何只喊自己名字等话题。
 original_title: "Burning Questions For Pokémon Sun & Moon"
 date: '2016-10-19'
 era_skin: '2016'
@@ -39,7 +39,7 @@ source:
   language: en
   source_type: media_interview
 original_link: https://gameinformer.com/b/features/archive/2016/10/19/burning-questions-for-pokemon-sun-and-moon
-summary: 2016 年 10 月 19 日 Game Informer 刊发的旧金山现场专访，由 Kyle Hilliard 采访《宝可梦 太阳·月亮》制作人增田顺一与总监大森滋。两人回应了猫鼬少／猫鼬探长外形撞脸的巧合、以夏威夷诠释“太阳、月亮与生命”的 20 周年立意、仅选取关都地区宝可梦设计阿罗拉的样子的考量，以及成也·大木、宝可骑行、取代翱翔天际的岛屿巡游体验；同时谈及《Pokémon GO》的意外流行与未来联动构想、百变怪、NX 平台时机、同人作《Pokémon Uranium》、3DS 立体 3D 取舍、Z招式与通关后解锁超级进化的安排、“水太多”的梗、实景对战、好胜蟹的开发代号，以及主系列与动画中宝可梦叫声的差异。
+summary: 2016 年 10 月 19 日 Game Informer 刊发的专访，由 Kyle Hilliard 采访《宝可梦 太阳·月亮》制作人增田顺一与总监大森滋。两人回应了猫鼬少与猫鼬探长外形撞脸的巧合、以夏威夷诠释“太阳、月亮与生命”的 20 周年立意、仅选取关都地区宝可梦设计阿罗拉的样子的考量，以及成也·大木、宝可骑行、取代翱翔天际的岛屿巡游体验；同时谈及《Pokémon GO》的意外流行与未来联动构想、百变怪、NX 平台时机、同人作《Pokémon Uranium》、3DS 立体 3D 取舍、Z招式与通关后解锁超级进化的安排、“水太多”的梗、实景对战、好胜蟹的开发代号，以及主系列与动画中宝可梦叫声的差异。
 entities:
   people:
   - 增田顺一
@@ -54,7 +54,7 @@ entities:
   - Game Informer
 workflow:
   translation: human-checked
-  proofreading: source-checked
+  proofreading: manual-verified
   published: imported
 parallel_items:
 - role: narration
@@ -62,7 +62,7 @@ parallel_items:
   translation: 下个月《宝可梦 太阳·月亮》的发售，将结束宝可梦主系列作品之间一段颇为罕见的漫长空窗期。距《宝可梦 欧米伽红宝石·阿尔法蓝宝石》推出已有两年，这也给了我们充足的时间，去攒下关于系列新作以及更广阔的宝可梦世界的种种疑问。每当有机会与长期担任系列制作人、总监兼作曲家的增田顺一对话时，我们总会专门向他抛出一些关键的“宝可梦拷问”——比如神奇糖果吃起来是什么味道、精灵球里面到底发生了什么，以及钥圈儿究竟是怎么回事？这次采访也不例外，同时你还能从中了解到关于《宝可梦 太阳·月亮》的一些新细节。
 - role: question
   original: "Game Informer: Is Yungoos/Gumshoos modeled after Donald Trump?"
-  translation: 猫鼬少／猫鼬探长是以唐纳德·特朗普为原型设计的吗？
+  translation: 猫鼬少和猫鼬探长是以唐纳德·特朗普为原型设计的吗？
 - role: answer
   speaker: 增田顺一
   original: "Junichi Masuda: It’s a very American-centric question I think, and actually a lot of people sent me comparison photos on Twitter pointing out the resemblance. But we had started the design of this Pokémon a long time back, and we didn’t have any intention to make it look like Donald Trump."
@@ -73,14 +73,14 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: "Shigeru Ohmori: We don’t really look at current events that are going on, but one thing we do do sometimes when designing Pokémon is kind of see what kids of that era might like. Like for example maybe if there’s like a popular animal as a pet in a certain era then we might wanna try to come up with a certain Pokémon based off of that, to kind of really just focus on what kids of this era might like."
-  translation: 我们并不会刻意去参考正在发生的时事，不过在设计宝可梦时，我们有时确实会留意那个时代的孩子们可能会喜欢什么。比如说，如果某个时期有一种特别受欢迎的宠物动物，我们就可能会试着以它为原型创作一只宝可梦，核心还是聚焦在当下孩子们会喜欢的东西上。
+  translation: 我们并不会刻意去参考正在发生的时事，不过在设计宝可梦时，我们有时确实会留意那个时代的孩子们可能会喜欢什么。比如说，如果某个时期有某种特别受欢迎的宠物，我们就可能会试着以它为原型创作一只宝可梦，核心还是聚焦在当下孩子们会喜欢的东西上。
 - role: question
   original: "You can at least admit that the resemblance is pretty uncanny, right?"
   translation: 不过你至少得承认，两者长得确实像得不可思议吧？
 - role: answer
   speaker: 增田顺一
   original: "Junichi Masuda: Yeah, we were really surprised when I saw those photos. I can see why people would think it would look similar, especially the hair style."
-  translation: 是啊，我看到那些照片的时候也大吃一惊。我完全能理解大家为什么会觉得像，尤其是那个发型。
+  translation: 是啊，我看到那些照片的时候，我们都大吃一惊。我完全能理解大家为什么会觉得像，尤其是那个发型。
 - role: question
   original: "Why Hawaii for Sun and Moon?"
   translation: 为什么《太阳·月亮》会选择以夏威夷为舞台原型？
@@ -108,11 +108,11 @@ parallel_items:
   translation: 这其实是我第一次以总监身份负责一部完全新作；上一次的《欧米伽红宝石·阿尔法蓝宝石》算是旧作的重制版。再加上今年恰逢 20 周年，我心想我们有那么多从最初一路玩过来的老粉丝，很想为这些玩家准备一份特别的惊喜。此外，来自初代关都地区的宝可梦，在老粉丝心目中大概也是辨识度最高的。所以我很想以它们为重心，在外观上给出全新演绎，给老玩家带来惊喜；与此同时，换上新外貌的它们，对许多刚刚开始接触宝可梦的新玩家来说也就像全新的宝可梦一样。这就是我们决定聚焦关都地区宝可梦的原因。
 - role: question
   original: "We saw Professor Oak’s cousin in a recent trailer. Are we going to see more of Professor Oak’s extended family in the game?"
-  translation: 我们在最近的一支预告片里见到了大木博士的堂弟。游戏里还会出现大木博士大家族的其他成员吗？
+  translation: 我们在最近的一支预告片里见到了大木博士的堂兄弟。游戏里还会出现大木博士大家族的其他成员吗？
 - role: answer
   speaker: 增田顺一
   original: "Junichi Masuda: The cousin character, Samson Oak – we actually put that guy in the game to represent the Alola variants. He’s kind of an Alola variant himself, and that’s kind of his goal in the Alola region: to research these Pokémon that have adapted to the Alolan environment and changed how they appear. There are some other characters that may show up and may be recognized by fans of the previous games. So there’s some characters recurring, and maybe they show up with a different look than they had before. But in terms of Oak’s extended family, I think this is the only guy in Sun and Moon."
-  translation: 那位堂弟角色成也·大木——我们把他放进游戏里，其实就是为了代表“阿罗拉的样子”。他本人也算是一种“阿罗拉的样子”吧，而他在阿罗拉地区的目标，就是研究这些适应了阿罗拉环境、外观随之发生变化的宝可梦。游戏中确实还会有一些前作粉丝可能会认出的老面孔登场，有些熟人会再度现身，而且或许会以不同于以往的造型亮相。不过就大木家族而言，在《太阳·月亮》里应该就只有他这一位了。
+  translation: 那位堂兄弟角色成也·大木——我们把他放进游戏里，其实就是为了代表“阿罗拉的样子”。他本人也算是一种“阿罗拉的样子”吧，而他在阿罗拉地区的目标，就是研究这些适应了阿罗拉环境、外观随之发生变化的宝可梦。游戏中确实还会有一些前作粉丝可能会认出的老面孔登场，有些熟人会再度现身，而且或许会以不同于以往的造型亮相。不过就大木家族而言，在《太阳·月亮》里应该就只有他这一位了。
 - role: question
   original: "In Omega Ruby and Alpha Sapphire, you could soar over the top of the map? Are you going to be able to do that in Sun and Moon?"
   translation: 在《欧米伽红宝石·阿尔法蓝宝石》里，玩家可以在地图上空“翱翔天际”。在《太阳·月亮》里还能这么做吗？
@@ -172,7 +172,7 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: "Shigeru Ohmori: With Pokémon Sun and Moon, we wanted to focus on a new addition to the battles, and that's what we put in as the Z moves. The basic concept is that each Pokémon in the game will be able to use one of these Z moves once per battle to unleash a really powerful move. We felt that really increases the range of Pokémon that can be viable in a battle from a strategy perspective. That really allows people to use a lot of different Pokémon. We really wanted to have people kind of get used to this new idea, this new strategic element. So over the course of the main scenario of the main game, Mega Evolutions don't appear. But once you finish the story, you unlock the access to Mega Evolve Pokémon. You run through the main game learning about these new Z moves, and after the game you unlock more strategic depth by combining Z move with mega-evolve Pokémon."
-  translation: 在《宝可梦 太阳·月亮》中，我们希望把重心放在对战系统的新要素上，也就是我们加入的 Z招式。它的基本理念是：游戏中的每一只宝可梦，在每场对战里都能使用一次 Z招式，施放出威力极其强大的攻击。我们觉得这从策略角度大大拓宽了能在对战中活跃的宝可梦范围，让玩家可以去使用各式各样的宝可梦。我们很希望玩家能先熟悉这个新概念、这项新的策略要素，因此在游戏主线剧情的推进过程中，超级进化并不会登场；但在通关主线故事之后，玩家就会解锁让宝可梦超级进化的能力。你在主线流程中先一步步掌握全新的 Z招式，等通关后再把 Z招式与超级进化宝可梦结合起来，解锁更深层次的策略空间。
+  translation: 在《宝可梦 太阳·月亮》中，我们希望把重心放在对战系统的新要素上，也就是我们加入的 Z招式。它的基本理念是：游戏中的每一只宝可梦，在每场对战里都能使用一次 Z招式，施放出威力极其强大的招式。我们觉得这从策略角度大大拓宽了能在对战中活跃的宝可梦范围，让玩家可以去使用各式各样的宝可梦。我们很希望玩家能先熟悉这个新概念、这项新的策略要素，因此在游戏主线剧情的推进过程中，超级进化并不会登场；但在通关主线故事之后，玩家就会解锁让宝可梦超级进化的能力。你在主线流程中先一步步掌握全新的 Z招式，等通关后再把 Z招式与超级进化宝可梦结合起来，解锁更深层次的策略空间。
 - role: question
   original: "A criticism of Omega Ruby and Alpha Sapphire here in America that became an internet meme is that the game had too much water. Will Sun and Moon also have too much water or will there be less water?"
   translation: 在美国这边，针对《欧米伽红宝石·阿尔法蓝宝石》有一条批评还成了网络热梗，说这游戏“水太多”。《太阳·月亮》也会“水太多”吗，还是说水域会少一些？
@@ -183,7 +183,7 @@ parallel_items:
 - role: answer
   speaker: 大森滋
   original: "As I mentioned earlier, in Pokémon Sun and Moon one of the core ideas is that you’re going across all these different islands completing these challenges as a rite of passage type of thing. You go around conquering each of the different islands, and then there's new excitement and new unique features awaiting you on the next island. So that was one of the things we wanted to focus on and really make it look different than before."
-  translation: 正如我刚才提到的，《宝可梦 太阳·月亮》的核心理念之一，就是玩家像经历成年礼那样巡游一座又一座岛屿、完成各项考验。你逐一攻略每一座不同的岛屿，而下一座岛上又有全新的惊喜和独特的风貌在等着你。这正是我们想要重点刻画的内容，也让它看起来与以往截然不同。
+  translation: 正如我刚才提到的，《宝可梦 太阳·月亮》的核心理念之一，就是玩家像经历成长仪式那样巡游一座又一座岛屿、完成各项考验。你逐一攻略每一座不同的岛屿，而下一座岛上又有全新的惊喜和独特的风貌在等着你。这正是我们想要重点刻画的内容，也让它看起来与以往截然不同。
 - role: question
   original: "Battles in the game look like they take place in the true environment for the first time. It looks like your opposing Trainer actually appears in the battlefield now for the first time, too. Is there a reason it’s taken so long for the combat setting to look like this? Or has it been simply a technical restriction?"
   translation: 本作的对战看起来首次真正发生在所处的实景环境里，对手训练家似乎也头一回直接出现在战场上。为什么花了这么久才把战斗场景做成这样？仅仅是因为过去受限于技术吗？
