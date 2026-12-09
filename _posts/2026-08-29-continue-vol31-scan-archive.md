@@ -340,7 +340,7 @@ translation_segments:
   review_status: ready
   comment: 未发现明确OCR修正
   original: 公開1話つけてDVD発売決定! 来年は「やわらか戦車」ですよ! 兄者一っ!! (編集部・野口) 「やわらか戦車」第1巻 販売元:ジェネオン エンタテインメント 発売日:2007.03.22 定価:2940円(税込)
-  translation: 公开第1话并附带DVD发售决定！明年是《柔软战车》哦！大哥一！！（编辑部・野口）《柔软战车》第1卷 销售方：Geneon Entertainment 发售日：2007.03.22 定价：2940日元（含税）
+  translation: 公开第1话并附带DVD发售决定！明年是《柔软战车》哦！大哥一！！（编辑部·野口）《柔软战车》第1卷 销售方：Geneon Entertainment 发售日：2007.03.22 定价：2940日元（含税）
 - speaker: note
   type: paragraph
   kind: text
@@ -549,7 +549,7 @@ translation_segments:
     バンド結成から現在に至る30年の軌跡を追った映画『PASSION MANIACS マニアの受難』は、日本最長寿バンドの歴史を振り返るというよりも、化粧をしていないスッピンの東京を、そして、「スカンピン」の東京を伝えてくれる映画だ。12月16日(土)より、テアトル新宿にてレイトショー開始。夜更しもまた、東京かと。
 
     (結城昌弘)'
-  translation: '不是大都市・东京，而是自己从小用皮肤感受到的、没有闪闪发光的感觉、相当悠闲的东京。
+  translation: '不是大都市·东京，而是自己从小用皮肤感受到的、没有闪闪发光的感觉、相当悠闲的东京。
 
     追踪乐队从结成到现在的30年轨迹的电影《PASSION MANIACS 受难》与其说是回顾日本最长寿乐队的历史，不如说是传达素颜的东京，以及“赤裸”的东京的电影。12月16日（周六）起，在新宿剧场开始深夜放映。熬夜也是东京吧。
 
@@ -2277,7 +2277,7 @@ translation_segments:
   review_status: ready
   comment: 未发现明确 OCR 修正
   original: 赤・緑・青・ピカチュウ
-  translation: 红・绿・蓝・皮卡丘
+  translation: 红·绿·蓝·皮卡丘
 - speaker: image
   type: image
   kind: image
@@ -3197,7 +3197,7 @@ translation_segments:
   review_status: ready
   comment: 未发现明确 OCR 修正
   original: ルビー・サファイア・エメラルド
-  translation: 红宝石・蓝宝石・绿宝石
+  translation: 红宝石·蓝宝石·绿宝石
 - speaker: image
   type: image
   kind: image

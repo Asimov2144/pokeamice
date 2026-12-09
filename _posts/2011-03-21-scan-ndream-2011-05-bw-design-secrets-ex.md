@@ -1073,7 +1073,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ランドロスほうじょうポケモン●じめん・ひこう
-    translation: 土地云 丰饶宝可梦●地面・飞行
+    translation: 土地云 丰饶宝可梦●地面·飞行
     scan_box:
       - 0
       - 784
@@ -1089,7 +1089,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ボルトロスらいげきポケモン●でんき・ひこう
-    translation: 雷电云 雷电宝可梦●电・飞行
+    translation: 雷电云 雷电宝可梦●电·飞行
     scan_box:
       - 418
       - 864
@@ -1140,7 +1140,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: モノズそぼうポケモン●あく・ドラゴン
-    translation: 单首龙 粗暴宝可梦●恶・龙
+    translation: 单首龙 粗暴宝可梦●恶·龙
     scan_box:
       - 444
       - 1184
@@ -1300,7 +1300,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ゴルーグゴーレムポケモン●じめん・ゴースト
-    translation: 泥偶巨人 魔像宝可梦●地面・幽灵
+    translation: 泥偶巨人 魔像宝可梦●地面·幽灵
     scan_box:
       - 65
       - 662
@@ -1316,7 +1316,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ゴビットゴーレムポケモン●じめん・ゴースト
-    translation: "泥偶小人 魔像宝可梦●地面・幽灵"
+    translation: "泥偶小人 魔像宝可梦●地面·幽灵"
     scan_box:
       - 829
       - 526
@@ -1471,7 +1471,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: アイアントてつアリポケモン●むし・はがね
-    translation: 铁蚁 铁蚁宝可梦●虫・钢
+    translation: 铁蚁 铁蚁宝可梦●虫·钢
     scan_box:
       - 71
       - 1686
@@ -1822,7 +1822,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: これも開発後半に、くさ・はがねタイプのポケモンを作ってくれというオーダーがあったパターンですね。電気石の洞穴に出ることも決まっていました。草の中を歩くと、服にくっついてくる実があるじゃないですか。ああいうふうにくっつく感じはどうかと企画側から提案され、そこから「鉄のトゲで岩壁にたくさんくっついている」というイメージが湧いてきました。割とシンプルな見た目なんですけど、ポケモンらしいフォルムに落ち着きましたね。
-    translation: 这也是开发后期接到“做一个草・钢属性的宝可梦”这一需求的情况。当时也已经决定让它出现在电气石洞穴里。走在草丛里时，不是会有果实粘在衣服上吗。企划方提出那种粘附的感觉怎么样，由此我脑中浮现出“用铁刺大量附着在岩壁上”的形象。虽然外观比较简单，但最终落到了很有宝可梦风格的造型上。
+    translation: 这也是开发后期接到“做一个草·钢属性的宝可梦”这一需求的情况。当时也已经决定让它出现在电气石洞穴里。走在草丛里时，不是会有果实粘在衣服上吗。企划方提出那种粘附的感觉怎么样，由此我脑中浮现出“用铁刺大量附着在岩壁上”的形象。虽然外观比较简单，但最终落到了很有宝可梦风格的造型上。
     scan_box:
       - 799
       - 1104

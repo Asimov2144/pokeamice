@@ -3,7 +3,7 @@ layout: interview-editorial
 archive_type: interview_translation
 title: CEDEC 2026：GAME FREAK 讲《Pokémon LEGENDS Z-A》密阿雷市渲染与绑定技术
 display_title: 《Z-A》密阿雷市渲染技术
-dek: 从《朱・紫》的广阔自然转向都市空间，GAME FREAK 详解高效渲染、景观表现与骨骼绑定。
+dek: 从《朱·紫》的广阔自然转向都市空间，GAME FREAK 详解高效渲染、景观表现与骨骼绑定。
 original_title: ミアレシティがメガシンカ!? 『Pokémon LEGENDS Z-A』の描画技術
 date: '2026-07-23'
 era_skin: '2026'
@@ -91,7 +91,7 @@ parallel_items:
   image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-02.jpg
   alt: ミアレシティがメガシンカ!? 『Pokémon LEGENDS Z-A』の描画技術 - 第2页
 - original: "おことわり\n1. 本講演では、紙面の都合等により以下の省略表記を使用しています。\n\n2. 使用しているゲーム画面は開発機で撮影したものです。\n\n『ポケットモンスター』シリーズ\n→ポケモン\n『Pokémon LEGENDS Z-A』\n\n→Z-A ／ 『ポケットモンスターX・Y』 ／ →X・Y\n『ポケットモンスタースカーレット・バイオレット』\n\n→スカーレット・バイオレット"
-  translation: "声明\n1. 本演讲中，出于篇幅等考虑，使用以下省略表述。\n\n2. 使用的游戏画面是在开发机上拍摄的。\n\n《宝可梦》系列\n→宝可梦\n《Pokémon LEGENDS Z-A》\n→Z-A ／ 《宝可梦X・Y》 ／ →X・Y\n《宝可梦 朱・紫》\n→朱・紫"
+  translation: "声明\n1. 本演讲中，出于篇幅等考虑，使用以下省略表述。\n\n2. 使用的游戏画面是在开发机上拍摄的。\n\n《宝可梦》系列\n→宝可梦\n《Pokémon LEGENDS Z-A》\n→Z-A ／ 《宝可梦X·Y》 ／ →X·Y\n《宝可梦 朱·紫》\n→朱·紫"
 - type: image
   image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-03.jpg
   alt: ミアレシティがメガシンカ!? 『Pokémon LEGENDS Z-A』の描画技術 - 第3页
@@ -112,11 +112,11 @@ parallel_items:
 
     挑战作品
 
-    - 以《X・Y》中登场的城市之一
+    - 以《X·Y》中登场的城市之一
 
     『密阿雷市』为舞台
 
-    - 从《朱・紫》的广阔
+    - 从《朱·紫》的广阔
 
     自然环境一变，转向都市空间
 
@@ -695,7 +695,7 @@ parallel_items:
   image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-53.jpg
   alt: ミアレシティがメガシンカ!? 『Pokémon LEGENDS Z-A』の描画技術 - 第53页
 - original: "キャラクターの描画の仕組み\n- GIの合成\n- ポイントライト・スポットライト（LambertDiffuseのみ）\n\n- ディファードで計算"
-  translation: "角色绘制的机制\n- GI的合成\n- 点光源・聚光灯（仅LambertDiffuse）\n\n- 在延迟渲染中计算"
+  translation: "角色绘制的机制\n- GI的合成\n- 点光源·聚光灯（仅LambertDiffuse）\n\n- 在延迟渲染中计算"
 - type: image
   image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-54.jpg
   alt: ミアレシティがメガシンカ!? 『Pokémon LEGENDS Z-A』の描画技術 - 第54页
@@ -988,7 +988,7 @@ parallel_items:
 
     – 配置Switch 2版的库
 
-    – 转换・替换系统用纹理
+    – 转换·替换系统用纹理
 
     – 为防止误push，设置gitignore
 

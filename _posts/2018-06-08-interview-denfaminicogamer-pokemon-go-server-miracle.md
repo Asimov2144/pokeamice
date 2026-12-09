@@ -1,7 +1,7 @@
 ---
 layout: interview-editorial
 archive_type: interview_translation
-title: 电ファミ访谈：石原恒和、川岛优志与增田顺一谈《Pokémon GO》的创作原点与现实体验（第3页）
+title: 电Fami访谈：石原恒和、川岛优志与增田顺一谈《Pokémon GO》的创作原点与现实体验（第3页）
 original_title: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】
 date: '2018-06-08'
 era_skin: '2019'
@@ -321,7 +321,7 @@ parallel_items:
 - original: 電ファミで取材をしていると、日本の黎明期ゲーム産業に飛び込んできた人々に、どうもメディアアート出身者の文脈が見えてくるんです。たとえば、武邑ゼミ【※1】出身の水口哲也さん、あるいは『ウゴウゴルーガ』【※2】の森川幸人さん……などですね。
   role: question
   speaker: 电玩志
-  translation: 我们在电ファミ做采访时，常常会发现，早期投身日本游戏行业的人，与媒体艺术之间有不少联系。比如出身武邑研究班【※1】的水口哲也，以及参与《乌戈乌戈鲁加》【※2】的森川幸人。
+  translation: 我们在电Fami做采访时，常常会发现，早期投身日本游戏行业的人，与媒体艺术之间有不少联系。比如出身武邑研究班【※1】的水口哲也，以及参与《乌戈乌戈鲁加》【※2】的森川幸人。
   note: 水口哲也是游戏创作者，代表作有《太空频道5》《俄罗斯方块效应》等；森川幸人是CG创作者、游戏开发者。
 - original: 中でも石原さんは、浅田彰さんの番組を手がけられたりして、メディアアート史の書籍に名前が登場するような方です。そんな人物が、ゲームとメディアアートの差をどう捉えてきたのか、とても興味があります。
   role: question
@@ -777,7 +777,7 @@ parallel_items:
 - original: 『ポケモン』という作品シリーズをめぐる関係者の「愛」が、ただひたすらにドリブンしていった企画……としか言いようがないものだったように思う。その光景は、電ファミで聞いてきた数多の伝説的なゲーム開発の舞台裏と変わることがなかった。自分が「面白い」と信じるもののためなら、どんな苦労をもいとわない熱量に溢れた人々の奮闘によって、この世に生まれた作品であった。
   role: commentary
   speaker: 原文作者
-  translation: 推动这个企划一路走下去的，说到底就是参与者对《宝可梦》的热爱。这和我们在电ファミ听过的许多经典游戏的开发故事并没有什么不同：一群人坚信自己想做的东西有趣，于是不惜付出各种努力，最后把它带到了这个世界上。
+  translation: 推动这个企划一路走下去的，说到底就是参与者对《宝可梦》的热爱。这和我们在电Fami听过的许多经典游戏的开发故事并没有什么不同：一群人坚信自己想做的东西有趣，于是不惜付出各种努力，最后把它带到了这个世界上。
 - original: 取材中、三人の話を聞きながら思ったのは、『ポケモン』と『Ingress』はきっと出会うべくして出会ったのだろう、ということだった。
   role: commentary
   speaker: 原文作者
@@ -826,7 +826,7 @@ parallel_items:
 - original: 電ファミニコゲーマー (@denfaminicogame)
   role: commentary
   speaker: 原文作者
-  translation: 电ファミニコゲーマー（@denfaminicogame）
+  translation: 电FamiNicoGamer（@denfaminicogame）
 - original: 中でも大きく目を引いたのは、ニンテンドースイッチ初の『ポケットモンスター』シリーズとなる、『ポケットモンスター Let’s Go! ピカチュウ』『ポケットモンスター Let’s Go! イーブイ』の発売において、『ポケモンGO』との連携が発表されたことだ。
   role: commentary
   speaker: 原文作者
@@ -838,7 +838,7 @@ parallel_items:
 - original: 電ファミニコゲーマー (@denfaminicogame)
   role: commentary
   speaker: 原文作者
-  translation: 电ファミニコゲーマー（@denfaminicogame）
+  translation: 电FamiNicoGamer（@denfaminicogame）
 - original: 果たして、今後ポケモンシリーズ全体の中で『ポケモン GO』が、どんなポジションになっていくのか──両ゲームの発売日は、2018年11月16日。
   role: commentary
   speaker: 原文作者

@@ -9,7 +9,7 @@ tags:
 - '大森滋'
 - 'Let''s Go'
 original_title: 「ポケモンクエスト」「ポケモン Let's Go! ピカチュウ・Let's Go! イーブイ」、そしてSwitch向け完全新作にも言及したポケモン新作発表会をレポート
-subtitle: 石原恒和、增田顺一、高桥伸也、大森滋齐聚东京：全面揭秘方块RPG、客厅体感革命与2019年完全正统续作规划
+subtitle: 石原恒和、增田顺一、高桥伸也、大森滋等登台：公布《宝可梦探险寻宝》《Let's Go！皮卡丘·伊布》与2019年完全新作规划
 date: '2018-05-30'
 categories: [访谈翻译, 翻译, 访谈整理]
 permalink: /interview-gamer-pokemon-press-conference-2018/
@@ -20,7 +20,7 @@ interview_id: PKMN-0008
 source_name: Gamer.ne.jp
 source_url: https://www.gamer.ne.jp/news/201805300063/
 original_link: https://www.gamer.ne.jp/news/201805300063/
-summary: 2018年5月30日东京涩谷，宝可梦公司举办划时代的‘宝可梦新作发布会’。石原恒和、增田顺一、高桥伸也、大森滋等全明星开发团队悉数登台：1. 监制大森滋携手松崎翼、齐田和生发布首款登陆NS与移动端的方块探险RPG《宝可梦 探险寻宝》（方可乐岛与料理系统）；2. 总监增田顺一深度解密《宝可梦 Let's Go！皮卡丘·Let's Go！伊布》如何融入《Pokémon GO》体感投球乐趣与分享Joy-Con双人同屏冒险；3. 任天堂常务执行役员高桥伸也正式公开体感周边‘精灵球 Plus’（Poké Ball Plus）；4. Niantic野村达雄宣布手机与Switch跨端生态互通；5. 增田顺一与石原恒和重磅确认：面向核心玩家的全新世代完全正统续作（第八世代）将于2019年下半年登陆Nintendo Switch。
+summary: 2018年5月30日，宝可梦公司在东京举办新作发布会。石原恒和、增田顺一、高桥伸也、大森滋、松崎翼、齐田和生及Niantic的野村达雄依次登台：介绍登陆Nintendo Switch与移动端的《宝可梦探险寻宝》，公布融入《Pokémon GO》体感投球与双人分享游玩的《宝可梦 Let's Go！皮卡丘·Let's Go！伊布》及周边“精灵球 Plus”，说明手机与Switch的联动构想，并确认面向核心玩家的主系列完全新作将于2019年下半年登陆Nintendo Switch。
 entities:
   people:
   - 石原恒和

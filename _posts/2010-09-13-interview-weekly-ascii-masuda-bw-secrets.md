@@ -296,7 +296,7 @@ parallel_items:
 - original: (※２)ポケモンワールドチャンピオンシップス●ゲームソフトを使った“ポケモンバトル”の世界一を決める公式大会。世界各国で行なわれる予選を勝ち抜いた代表選手が参加できる。なお、会場では“ポケモンカードゲーム”の大会も同時に行なわれる。詳しくは公式ＨＰ「ポケットモンスターオフィシャルサイト」にて。
   translation: (※2)宝可梦世界锦标赛●使用游戏软件决定“宝可梦对战”世界第一的官方大会。在各国举办的预选中获胜的代表选手可以参加。此外，会场同时举办“宝可梦卡牌游戏”的大会。详情请见官方网站“宝可梦官方网站”。
 - original: ポケットモンスター・ポケモン・Pokémon は任天堂・クリーチャーズ・ゲームフリークの登録商標です。
-  translation: "Pocket Monsters・宝可梦・Pokémon 是任天堂、Creatures、GAME FREAK的注册商标。"
+  translation: "Pocket Monsters·宝可梦·Pokémon 是任天堂、Creatures、GAME FREAK的注册商标。"
 - original: ニンテンドーDS用ソフト
   translation: 任天堂DS用软件
 - type: image

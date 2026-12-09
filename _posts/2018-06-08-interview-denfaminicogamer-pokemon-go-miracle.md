@@ -5,7 +5,7 @@ original_title: 【ポケモンGOの奇跡】石原恒和×川島優志×増田�
 date: '2018-06-08'
 era: 2017–2021 · Switch Microsite 触控时代
 era_skin: '2019'
-publication: 电ファミニコゲーマー (Denfaminicogamer)
+publication: 电FamiNicoGamer (Denfaminicogamer)
 source_kind: web_magazine
 author: 稲葉ほたて, 斉藤大地 (Denfaminicogamer)
 translator: Poke Amice Studio
@@ -83,8 +83,8 @@ parallel_items:
   translation: 《宝可梦 GO》所引发的种种社会现象，即便从游戏史的角度来看，也是前所未有的景象。但令人意外的是，从开发到发布的幕后故事，至今却鲜有提及。
 - speaker: ''
   original: そこで今回、電ファミは『ポケモン GO』開発に携わった、ナイアンティック、株式会社ポケモン、そして『ポケットモンスター』シリーズを手がける株式会社ゲームフリークの三社の主要人物を招いて座談会を開催することにした。
-  translation: 因此，这次电ファミ邀请了参与《宝可梦 GO》开发的Niantic、宝可梦公司，以及负责《宝可梦》系列的GAME FREAK三家公司的核心人物，举办了一场座谈会。
-  note: 电ファミ是日本游戏媒体；Niantic为《宝可梦 GO》开发商；株式会社ポケモン即The Pokémon Company；ゲームフリーク即GAME FREAK。
+  translation: 因此，这次电Fami邀请了参与《宝可梦 GO》开发的Niantic、宝可梦公司，以及负责《宝可梦》系列的GAME FREAK三家公司的核心人物，举办了一场座谈会。
+  note: 电Fami（電ファミニコゲーマー）是日本游戏媒体；Niantic为《宝可梦 GO》开发商；株式会社ポケモン即The Pokémon Company；ゲームフリーク即GAME FREAK。
 - speaker: ''
   original: あの瞬間、彼らが目撃した光景はどんなものだったのか？ 前代未聞の、リアルを舞台にした大規模ゲームの舞台裏を訊いた。
   translation: 那一刻，他们目睹了怎样的景象？我们询问了这场史无前例、以现实世界为舞台的大型游戏背后的故事。
@@ -563,7 +563,7 @@ parallel_items:
 - speaker: 石原恒和
   original: そもそも彼はプログラムにハマった最初のきっかけが、『赤・緑』でのチートだったそうです。　そこから、彼はコンピュータの中身を掘り下げていく中で、「コンピュータがこんな仕組みで動いている」と理解し、そういう興味から遂にはソフトだけでなくハードまで叩くようになったんです。
   translation: 说起来，他最初迷上编程的契机，据说是在《红·绿》中使用作弊手段。从那以后，他在深入探究计算机内部的过程中，理解了“计算机是这样运作的”，出于这种兴趣，最终不仅钻研软件，连硬件也一并研究起来。
-  note: 《赤・緑》指《宝可梦 红·绿》，是宝可梦系列最初的作品。
+  note: 《赤·緑》指《宝可梦 红·绿》，是宝可梦系列最初的作品。
   role: answer
 - speaker: 提问
   original: 『赤・緑』のチートから……というのは、なかなかドキッとするエピソードですが（笑） 、そういうコンピュータへのハマりかたは、なかなか本格派ですね。

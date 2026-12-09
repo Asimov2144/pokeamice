@@ -1047,7 +1047,7 @@ parallel_items:
   speaker: 電ファミ
   translation: 近年来，在游戏实况中《风来的西林》也很受欢迎。前几天见到有名的游戏实况者时，还被说“希望Spike Chunsoft能想办法重新发售《阿斯卡见参》（※）呢”（笑）。
 - original: ※『アスカ見参』『不思議のダンジョン 風来のシレン外伝 女剣士アスカ見参!』（ドリームキャスト/Windows・2002年）。
-  translation: ※《阿斯卡见参》《不可思议的迷宫 风来西林外传 女剑士阿斯卡见参！》（Dreamcast/Windows・2002年）。
+  translation: ※《阿斯卡见参》《不可思议的迷宫 风来西林外传 女剑士阿斯卡见参！》（Dreamcast/Windows·2002年）。
   speaker: 编者注
   role: answer
 - original: 『アスカ』をいまだに遊んでいてくださる人が結構いるらしいとは聞くんですね。ありがたい話です。それにしても、ゲーム実況で人気というのは初めて聞きました。

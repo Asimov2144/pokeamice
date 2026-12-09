@@ -1,7 +1,7 @@
 ---
 archive_type: scan_translation
 layout: interview-editorial
-title: Nintendo DREAM 2012：《宝可梦 黑2・白2》GAME FREAK开发访谈
+title: Nintendo DREAM 2012：《宝可梦 黑2·白2》GAME FREAK开发访谈
 display_title: 只有《2》才能做到的冒险
 title_ja: 『ポケットモンスターブラック2・ホワイト2』開発スタッフインタビュー 「2」だからできる冒険を！！
 date: 2012-07-21
@@ -213,7 +213,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "ポケットモンスターブラック2・ホワイト2■ポケモン ■6月23日発売■各4800円(込) ■RPG■1～5人プレイ用 ■CERO全年齢■通信:ワイヤレス○ ダウンロード× Wi-Fiコネクション○■赤外線通信対応» DS"
-    translation: 宝可梦 黑2・白2■宝可梦 ■6月23日发售■各4800日元（含税） ■RPG ■1～5人游玩用 ■CERO全年龄■通信：无线○ 下载× Wi-Fi连接○■支持红外线通信» DS
+    translation: 宝可梦 黑2·白2■宝可梦 ■6月23日发售■各4800日元（含税） ■RPG ■1～5人游玩用 ■CERO全年龄■通信：无线○ 下载× Wi-Fi连接○■支持红外线通信» DS
     scan_box:
       - 500
       - 684
@@ -293,7 +293,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "あのアイリスがチャンピオンに!!このイラストに注目！ なんと!! 『ポケモンB2・W2』ではアイリスがチャンピオンになっていたのだ!! 彼女とポケモンリーグで戦うまでにどんなドラマが待っているのか…。攻略はP17からだ!!"
-    translation: 那位艾莉丝成为了冠军！！请关注这张插图！没想到！！在《宝可梦B2・W2》中，艾莉丝成为了冠军！！在和她于宝可梦联盟对战之前，会有怎样的剧情等待着我们……攻略从P17开始！！
+    translation: 那位艾莉丝成为了冠军！！请关注这张插图！没想到！！在《宝可梦B2·W2》中，艾莉丝成为了冠军！！在和她于宝可梦联盟对战之前，会有怎样的剧情等待着我们……攻略从P17开始！！
     comment: 艾莉丝在《黑2・白2》中取代阿戴克成为合众地区冠军。
     scan_box:
       - 412
@@ -2790,7 +2790,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ニンテンドーDS ポケモンブラック2・ホワイト2 スーパーミュージックコンプリート
-    translation: "任天堂DS 宝可梦 黑2・白2 超级音乐全集"
+    translation: "任天堂DS 宝可梦 黑2·白2 超级音乐全集"
     scan_box:
       - 135
       - 1675

@@ -309,5 +309,5 @@ parallel_items:
   translation: ・宝可梦将现实世界与虚拟世界连接起来，第20年的挑战……株式会社宝可梦代表董事社长石原恒和访谈
   note: 石原恒和是株式会社宝可梦的代表董事社长，长期参与宝可梦系列的制作与统筹。
 - original: ポケットモンスター・ポケモン・Pokemon・ポッ拳・POKKEN TOURNAMENTは、任天堂・クリーチャーズ・ゲームフリークの登録商標です。
-  translation: 宝可梦・Pokemon・Pokken・POKKEN TOURNAMENT是任天堂、Creatures、GAME FREAK的注册商标。
+  translation: 宝可梦·Pokemon·Pokken·POKKEN TOURNAMENT是任天堂、Creatures、GAME FREAK的注册商标。
 ---

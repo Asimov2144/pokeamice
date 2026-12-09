@@ -496,7 +496,7 @@ parallel_items:
 - original: ポケットモンスター・ポケモン・Pokemon・ポッ拳・POKKEN TOURNAMENTは、任天堂・クリーチャーズ・ゲームフリークの登録商標です。
   translation: 《精灵宝可梦》《宝可梦》《Pokemon》《宝可拳》《POKKÉN TOURNAMENT》均为任天堂、Creatures、GAME FREAK的注册商标。
 - original: Wii Uのロゴ・Wii Uは任天堂の商標です。
-  translation: Wii U标志・Wii U为任天堂的商标。
+  translation: Wii U标志·Wii U为任天堂的商标。
 source:
   title: Inside Games 独家专访《宝可梦 铁拳锦标赛》开发核心：星野正昭 × 须崎春树 × 宇都宫崇人 × 桥本拓也详解动作格斗化革新、招式还原与竞技平衡
   url: https://www.inside-games.jp/article/2016/05/12/98566_2.html

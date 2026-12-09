@@ -639,7 +639,7 @@ parallel_items:
   original: THE FIRST POPULARITY POLL (October 1992)
   translation: 第一次人气投票（1992年10月）
 - original: '“Looking at the November 1992 Game Freak internal bulletin, we can see that the first popularity vote was held in October that year.  The top 3 favourite Pokémon were chosen from the about 80 monsters created at the time. We’ll report the surprising result here. “Pocket monster” popularity vote result announcement! As a result of voting by all participants, the most popular monsters are the following: 1st place, Exeggutor 2nd place, Slowbro 3rd place, Clefairy following, Grimer, Exeggcute, Cubone, Nidoran (female), Ivysaur … … etc. Judging by the results, it seems that popularity has concentrated on cute monsters such as Clefairy, Cubone etc —-. By this time, although Pikachu and Meowth were not yet there, it can be said that it is a very surprising result, I do not know why Exeggutor won first place. (…) After that, the same popularity vote was repeated several times.”'
-  translation: “查看1992年11月的GAME FREAK内部刊物，我们可以看到第一次人气投票是在那年10月举行的。当时从大约80只被创作出来的怪兽中选出了前三名最受欢迎的宝可梦。 我们将在此报告令人惊讶的结果。“口袋妖怪”人气投票结果公布！ 根据所有参与者的投票结果，最受欢迎的怪兽如下： 第一名，椰蛋树 第二名，呆壳兽 第三名，皮皮 接下来是，臭泥，蛋蛋，卡拉卡拉，尼多兰（雌性），妙蛙草……等等。 从结果来看，人气似乎集中在皮皮、卡拉卡拉等可爱的怪兽上——。此时，虽然皮卡丘和喵喵还没有出现，但可以说这是一个非常令人惊讶的结果，我不知道为什么椰蛋树赢得了第一名。（……）之后，同样的人气投票又重复了几次。”
+  translation: “查看1992年11月的GAME FREAK内部刊物，我们可以看到第一次人气投票是在那年10月举行的。当时从大约80只被创作出来的怪兽中选出了前三名最受欢迎的宝可梦。 我们将在此报告令人惊讶的结果。“宝可梦（Pocket Monsters）”人气投票结果公布！ 根据所有参与者的投票结果，最受欢迎的怪兽如下： 第一名，椰蛋树 第二名，呆壳兽 第三名，皮皮 接下来是，臭泥，蛋蛋，卡拉卡拉，尼多兰（雌性），妙蛙草……等等。 从结果来看，人气似乎集中在皮皮、卡拉卡拉等可爱的怪兽上——。此时，虽然皮卡丘和喵喵还没有出现，但可以说这是一个非常令人惊讶的结果，我不知道为什么椰蛋树赢得了第一名。（……）之后，同样的人气投票又重复了几次。”
 - type: heading
   level: 3
   original: SOURCES, NOTES AND MEDIA

@@ -25,10 +25,8 @@ parallel_items:
   level: 2
   original: ""
   translation: 序言：走入 GAME FREAK 声音创作的最前线
-- speaker: Steinberg 編集部
-  original: 1996年のゲームボーイ版「ポケットモンスター 赤・緑」の発売以降、世界中で爆発的にヒットを続ける「ポケットモンスター」シリーズの開発・制作を手がける 株式会社ゲームフリーク。サウンド開発では現在 Cubase を使用しているという。2010年 ニンテンドーDS 版の最新作「ポケットモンスターブラック・ホワイト」においてサウンドプロジェクトリーダーを務めた 景山将太 氏に、ゲームフリークにおける音楽制作、そして Cubase について話をうかがった。
-  translation: 自1996年Game Boy版《宝可梦 红／绿》发售以来，《宝可梦》系列便在全世界持续爆发式地走红。负责该系列开发与制作的GAME FREAK，据说目前在声音开发中使用的是Cubase。我们采访了在2010年任天堂DS最新作《宝可梦 黑／白》中担任声音项目领队的景山将太先生，请他谈谈GAME FREAK的音乐制作以及Cubase的使用情况。
-  role: question
+- original: 1996年のゲームボーイ版「ポケットモンスター 赤・緑」の発売以降、世界中で爆発的にヒットを続ける「ポケットモンスター」シリーズの開発・制作を手がける 株式会社ゲームフリーク。サウンド開発では現在 Cubase を使用しているという。2010年 ニンテンドーDS 版の最新作「ポケットモンスターブラック・ホワイト」においてサウンドプロジェクトリーダーを務めた 景山将太 氏に、ゲームフリークにおける音楽制作、そして Cubase について話をうかがった。
+  translation: 自1996年Game Boy版《宝可梦 红·绿》发售以来，《宝可梦》系列便在全世界持续爆发式地走红。负责该系列开发与制作的GAME FREAK，据说目前在声音开发中使用的是Cubase。我们采访了在2010年任天堂DS最新作《宝可梦 黑·白》中担任声音项目领队的景山将太先生，请他谈谈GAME FREAK的音乐制作以及Cubase的使用情况。
 - type: image
   image: /assets/img/interviews/2015-11-20-interview-steinberg-gamefreak-sound-cubase/gamefreaktop.jpg
   caption: GAME FREAK 声音工作室：顶尖软硬件工作站与宝可梦手办环绕的创作环境。
@@ -37,14 +35,10 @@ parallel_items:
   level: 2
   original: ""
   translation: 第1章：四人声音战队与全员 Cubase 工作流的标准化
-- speaker: 景山将太
-  original: Creativity First
+- original: Creativity First
   translation: 创意优先
-  role: answer
-- speaker: 景山将太
-  original: 聞き手：ヤマハ 青木インストラクター
+- original: 聞き手：ヤマハ 青木インストラクター
   translation: 提问者：Yamaha 青木讲师
-  role: answer
 - speaker: Steinberg
   original: 景山さんがこれまで携わったゲーム音楽を教えてください。
   translation: 请介绍一下景山先生迄今为止参与过的游戏音乐作品。

@@ -273,7 +273,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェック『ダイヤモンド・パール』はなんとDSソフト。おなじみの2タイトル同時発売だ!!"
-    translation: コロコロ确认 《钻石·珍珠》竟然是DS软件。熟悉的双版本同时发售！！
+    translation: CoroCoro Check：《钻石·珍珠》竟然是DS软件。熟悉的双版本同时发售！！
   - speaker: caption
     type: paragraph
     kind: text
@@ -363,7 +363,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェックかなりの数の新ポケモンが登場するようだぞ。杉森氏らのデザインに期待大だ!!"
-    translation: コロコロ确认 似乎会有相当数量的新宝可梦登场。杉森等人的设计值得期待！！
+    translation: CoroCoro Check：似乎会有相当数量的新宝可梦登场。杉森等人的设计值得期待！！
   - type: heading
     kind: text
     region_type: heading
@@ -464,7 +464,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: R・S
-    translation: R・S
+    translation: R·S
     comment: 指《宝可梦 红宝石·蓝宝石》。
   - speaker: caption
     type: paragraph
@@ -526,7 +526,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェックおなじみのWAが進化して多人数通信が実現しそうだ。ユニオンルームFR・LG無線通信もDSでさり進化!?"
-    translation: Corocoro Check 大家熟悉的无线适配器进化后，多人通信似乎就要实现了。联盟交谊厅、FR・LG的无线通信也会在DS上进一步进化！？
+    translation: Corocoro Check 大家熟悉的无线适配器进化后，多人通信似乎就要实现了。联盟交谊厅、FR·LG的无线通信也会在DS上进一步进化！？
     comment: "图中是《火红·叶绿》的联盟交谊厅，用于玩家交流与无线联机。"
   - type: heading
     kind: text
@@ -567,7 +567,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: Q9 『D・P』以外の新作はある?
-    translation: Q9 除了《D・P》还有新作吗？
+    translation: Q9 除了《D·P》还有新作吗？
   - speaker: 石原恒和
     type: paragraph
     kind: text

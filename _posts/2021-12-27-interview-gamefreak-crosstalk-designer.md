@@ -49,7 +49,7 @@ parallel_items:
 - type: image
   original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/member-so.jpg
   translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/member-so.jpg
-  caption: S.O.（大森 滋 / Shigeru Ohmori）——GAME FREAK 取缔役・游戏总监
+  caption: S.O.（大森 滋 / Shigeru Ohmori）——GAME FREAK 取缔役·游戏总监
 - type: text
   speaker_orig: プロフィール
   original: 『ポケットモンスター ルビー・サファイア』から『ポケットモンスター』シリーズの制作に携わり、以後、数々の作品でディレクターを務める。株式会社ゲームフリーク・取締役。

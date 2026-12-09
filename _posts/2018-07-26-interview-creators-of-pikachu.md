@@ -33,7 +33,7 @@ source:
   language: en
   source_type: web_interview
 original_link: https://www.pokemon.com/us/pokemon-news/creator-profile-the-creators-of-pikachu/
-summary: 2018 年宝可梦官方发布的重磅创作者档案。皮卡丘的原案设计师西田敦子、艺术总监杉森建以及数值策划西野弘二，首次完整复盘皮卡丘的诞生全过程：从最初类似‘和菓子大福饼’的圆滚滚构想、以松鼠为灵感的蓄电脸颊，到西野弘二因‘舍不得被别人捉到’而调低野外遭遇率的开发秘闻。
+summary: 2018年宝可梦官方发布的创作者专访。皮卡丘原案设计师西田敦子、艺术总监杉森建与策划西野弘二共同回顾皮卡丘的诞生过程：从最初类似和菓子“大福”的圆润轮廓、以松鼠为灵感的蓄电脸颊，到西野弘二因偏爱而调低皮卡丘野外遭遇率的开发往事。
 entities:
   people:
   - 杉森建
@@ -111,7 +111,7 @@ parallel_items:
   role: question
 - speaker: 杉森建
   original: “It involves not only character design but the design of the game itself. Pokémon, as its [Japanese] title ‘Pocket Monsters' suggests, is a game in which monsters battle each other. At the time, I figured that since they were monsters, they should have a tough look, but midway through I thought, ‘I'd like some cute ones, too.' There weren't many designers in the company at the time and I was doing most of it, and since I was designing from the perspective of a man, I hadn't thought of creating a cute Pokémon. That is why I asked some of our female staff, like Nishida, to join.”
-  translation: “这不仅仅涉及角色设计，还涉及游戏本身的设计。宝可梦，正如其日文原名‘Pocket Monsters’（宝可梦／Pocket Monsters，早期曾译口袋妖怪）的字面涵义所示，是一款怪物之间互相战斗的游戏。当时，我认为既然是怪物，就应该看起来强悍，但中途我想到，‘我也想要一些可爱的。’当时公司里设计师不多，大部分设计都由我负责，而且我是从男性的视角出发，没有想过要创造可爱的宝可梦。因此，我邀请了一些女性员工，比如西田，加入进来。”
+  translation: “这不仅仅涉及角色设计，还涉及游戏本身的设计。宝可梦，正如其日文原名‘Pocket Monsters’（直译“口袋里的怪兽”）的字面涵义所示，是一款怪物之间互相战斗的游戏。当时，我认为既然是怪物，就应该看起来强悍，但中途我想到，‘我也想要一些可爱的。’当时公司里设计师不多，大部分设计都由我负责，而且我是从男性的视角出发，没有想过要创造可爱的宝可梦。因此，我邀请了一些女性员工，比如西田，加入进来。”
   role: answer
 - type: image
   image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_early_sprites.jpg

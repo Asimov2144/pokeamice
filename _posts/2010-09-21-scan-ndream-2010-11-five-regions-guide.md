@@ -215,7 +215,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ©2010 Pokémon ©1995-2010 Nintendo / Creatures inc. / GAME FREAK inc.ポケットモンスター・ポケモン・Pokémonは任天堂・クリーチャーズ・ゲームフリークの登録商標です。
-    translation: ©2010 Pokémon ©1995-2010 Nintendo / Creatures inc. / GAME FREAK inc. 宝可梦・Pokémon是任天堂・Creatures・GAME FREAK的注册商标。
+    translation: ©2010 Pokémon ©1995-2010 Nintendo / Creatures inc. / GAME FREAK inc. 宝可梦·Pokémon是任天堂·Creatures·GAME FREAK的注册商标。
     scan_box:
       - 736
       - 1839
@@ -940,7 +940,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 『ポケモンFR・LG』の舞台となるカントー地方。西側はジョウト地方とつながっており、『ポケモンHG・SS』では殿堂入り後に行き来できる。気の向くまま、カントー地方の名所を訪ね歩こう！
-    translation: "作为《宝可梦FR・LG》舞台的关都地方。西侧与城都地方相连，在《宝可梦HG・SS》中登入殿堂后便可往来。随心所欲地走访关都地方的名胜吧！"
+    translation: "作为《宝可梦FR·LG》舞台的关都地方。西侧与城都地方相连，在《宝可梦HG·SS》中登入殿堂后便可往来。随心所欲地走访关都地方的名胜吧！"
     scan_box:
       - 33
       - 379
@@ -1780,7 +1780,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "『ポケモンFR・LG』なら、クチバシティの港から「ナナシマ」という島々へ行ける。ナナシマはその名のとおり、「1のしま」から「7のしま」までの7つの島々で成り立っており、カントーとはまた違った自然や施設がめじろ押し! その見どころをいくつかピックアップしよう。"
-    translation: 在《宝可梦FR・LG》中，可以从枯叶市的港口前往名为“七之岛”的群岛。七之岛正如其名，由“1之岛”到“7之岛”共七座岛屿组成，与关都截然不同的自然风光和设施琳琅满目！这里挑出几处看点介绍。
+    translation: 在《宝可梦FR·LG》中，可以从枯叶市的港口前往名为“七之岛”的群岛。七之岛正如其名，由“1之岛”到“7之岛”共七座岛屿组成，与关都截然不同的自然风光和设施琳琅满目！这里挑出几处看点介绍。
     comment: 枯叶市在术语表中未列出，此处按通行译名处理。
     scan_box:
       - 104
@@ -2366,7 +2366,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: "ジョウト地方\nサファリゾーン\nエンジュシティ\nやけたとう・スズのとう\nしぜんこうえん\nマダツボミのとう\nポケスロンドーム\nアルフのいせき\nうずもれのとう\nジョウト地方\n観光マップ"
-    translation: "城都地区\n狩猎地带\n圆朱市\n烧焦塔・铃铛塔\n自然公园\n喇叭芽之塔\n宝可全能竞技赛巨蛋\n阿露福遗迹\n埋藏之塔\n城都地区\n观光地图"
+    translation: "城都地区\n狩猎地带\n圆朱市\n烧焦塔·铃铛塔\n自然公园\n喇叭芽之塔\n宝可全能竞技赛巨蛋\n阿露福遗迹\n埋藏之塔\n城都地区\n观光地图"
     scan_box:
       - 26
       - 1161

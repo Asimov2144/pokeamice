@@ -739,7 +739,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "覚えられるわざ・その1 リーフストーム"
-    translation: 可学会的招式・其1 飞叶风暴
+    translation: 可学会的招式·其1 飞叶风暴
     scan_box:
       - 557
       - 193
@@ -836,7 +836,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "覚えられるわざ・その2 シードフレア"
-    translation: 可学会的招式・其2 种子闪光
+    translation: 可学会的招式·其2 种子闪光
     scan_box:
       - 545
       - 760
@@ -885,7 +885,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "覚えられるわざ・その3 エアスラッシュ"
-    translation: "可学会的招式・其3 空气斩"
+    translation: "可学会的招式·其3 空气斩"
     scan_box:
       - 890
       - 760
@@ -934,7 +934,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "覚えられるわざ・その4 でんこうせっか"
-    translation: 可学会的招式・其四 电光一闪
+    translation: 可学会的招式·其四 电光一闪
     scan_box:
       - 1222
       - 760
@@ -1064,7 +1064,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "あいての シェイミの シードフレア! ダイヤモンド パール D・P"
-    translation: 对手的谢米使出了种子闪光！钻石 珍珠 D・P
+    translation: 对手的谢米使出了种子闪光！钻石 珍珠 D·P
     scan_box:
       - 53
       - 1835
@@ -1096,7 +1096,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: あいての シェイミは ぐうぐう ねむっている ダイヤモンド パール D・P
-    translation: 对手的谢米正在呼呼大睡 钻石·珍珠 D・P
+    translation: 对手的谢米正在呼呼大睡 钻石·珍珠 D·P
     scan_box:
       - 440
       - 1892
@@ -1128,7 +1128,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "せつめい\n492シェイミ\nかんしゃポケモン\nくさ\nダイヤモンド パール D・P\nたかさ 0.2m\nおもさ 2.1kg\nはなばたけの なかで くらしているが からだを まるめると はなのように みえるため だれも きづかないのだ。\nUpper screen\n←とくせいの「しぜんかいふく」は、バトルから引っこむと状態異常を回復できる"
-    translation: "说明\n492谢米\n感谢宝可梦\n草\n钻石·珍珠 D・P\n身高 0.2m\n体重 2.1kg\n生活在花田之中，但身体蜷缩起来时看起来就像花朵一样，所以谁都没有注意到。\n上屏幕\n←特性的「自然回复」，从战斗中替换下场即可回复异常状态"
+    translation: "说明\n492谢米\n感谢宝可梦\n草\n钻石·珍珠 D·P\n身高 0.2m\n体重 2.1kg\n生活在花田之中，但身体蜷缩起来时看起来就像花朵一样，所以谁都没有注意到。\n上屏幕\n←特性的「自然回复」，从战斗中替换下场即可回复异常状态"
     scan_box:
       - 782
       - 1653
@@ -1222,7 +1222,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 『プラチナ』では、ストーリーだけでなく、各地のポケモンジムの仕掛けも一新されている。手ごわいトレーナーたちとのバトルに加え、頭を使った謎解きも要求されるのだ。『D・P』を遊んだことのある人も、新たな気持ちでジムにチャレンジできるぞ。
-    translation: 在《白金》中，不仅是剧情，各地宝可梦道馆的机关也焕然一新。除了与难缠的训练家们对战之外，还要求动脑解谜。玩过《D・P》的人也能以全新的心情挑战道馆。
+    translation: 在《白金》中，不仅是剧情，各地宝可梦道馆的机关也焕然一新。除了与难缠的训练家们对战之外，还要求动脑解谜。玩过《D·P》的人也能以全新的心情挑战道馆。
     scan_box:
       - 96
       - 211

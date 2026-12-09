@@ -1466,7 +1466,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: ニンテンドーDS ポケモンブラック2・ホワイト2 スーパーミュージックコンプリート
-    translation: 任天堂DS 宝可梦 黑2・白2 超级音乐全集
+    translation: 任天堂DS 宝可梦 黑2·白2 超级音乐全集
   - speaker: note
     type: paragraph
     kind: text

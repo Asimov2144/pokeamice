@@ -457,7 +457,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "トレーナー です!よろしくおねがいします・おいわいをうけた かいすう 2かい"
-    translation: 我是训练家！请多关照・收到庆祝的次数 2次
+    translation: 我是训练家！请多关照·收到庆祝的次数 2次
     scan_box:
       - 135
       - 1333
@@ -731,7 +731,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 『劇場版ポケットモンスター ダイヤモンド・パール 幻影の覇者 ゾロアーク』メディアファクトリー 4179円 12月17日発売
-    translation: 《剧场版宝可梦 钻石・珍珠 幻影的霸者 索罗亚克》Media Factory 4179日元 12月17日发售
+    translation: 《剧场版宝可梦 钻石·珍珠 幻影的霸者 索罗亚克》Media Factory 4179日元 12月17日发售
     scan_box:
       - 120
       - 1616
@@ -780,7 +780,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 『ポケットモンスター ブラック・ホワイト 公式完全ぼうけんクリアガイド』メディアファクトリー 830円
-    translation: 《宝可梦 黑・白 官方完全冒险通关指南》Media Factory 830日元
+    translation: 《宝可梦 黑·白 官方完全冒险通关指南》Media Factory 830日元
     scan_box:
       - 371
       - 1616
@@ -796,7 +796,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 『ポケットモンスターブラック・ホワイト』の公式完全攻略本。冒険のはじまり・カノコタウンから、各地のジム、チャンピオンロード、ポケモンリーグまではもちろんのこと、エンディング後に行けるようになる世界やおこるイベント、そして殿堂入りまで。ストーリーのすべてをだれにでもわかりやすく紹介した全プレイヤー必携の書。
-    translation: "《宝可梦 黑・白》的官方完全攻略本。从冒险起点鹿子镇，到各地道馆、冠军之路、宝可梦联盟自不必说，还包括通关后能前往的世界与发生的事件，直至登入殿堂。本书将故事的全部内容以任何人都能轻松理解的方式介绍，是所有玩家必备之书。"
+    translation: "《宝可梦 黑·白》的官方完全攻略本。从冒险起点鹿子镇，到各地道馆、冠军之路、宝可梦联盟自不必说，还包括通关后能前往的世界与发生的事件，直至登入殿堂。本书将故事的全部内容以任何人都能轻松理解的方式介绍，是所有玩家必备之书。"
     scan_box:
       - 371
       - 1704
@@ -812,7 +812,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 『ポケットモンスター ブラック・ホワイト 公式イッシュ図鑑完成ガイド』メディアファクトリー 935円
-    translation: 《宝可梦 黑・白 官方合众图鉴完成指南》Media Factory 935日元
+    translation: 《宝可梦 黑·白 官方合众图鉴完成指南》Media Factory 935日元
     scan_box:
       - 613
       - 1616
@@ -908,7 +908,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ©2010 Pokémon. ©1995-2010 Nintendo/Creatures Inc./GAME FREAK inc.©Nintendo・Creatures・GAME FREAK・TV Tokyo・ShoPro・JR Kikaku ©Pokémon ©2010 ピカチュウプロジェクトポケットモンスター・ポケモン・Pokémonは任天堂・クリーチャーズ・ゲームフリークの登録商標です。ニンテンドーDSは任天堂の登録商標です。ニンテンドーWi-Fiコネクション・Nintendo Wi-Fi Connectionは任天堂の登録商標です。
-    translation: ©2010 Pokémon. ©1995-2010 Nintendo/Creatures Inc./GAME FREAK inc.©Nintendo・Creatures・GAME FREAK・TV Tokyo・ShoPro・JR Kikaku ©Pokémon ©2010 皮卡丘计划 宝可梦・Pokémon是任天堂・Creatures・GAME FREAK的注册商标。任天堂DS是任天堂的注册商标。任天堂Wi-Fi连接・Nintendo Wi-Fi Connection是任天堂的注册商标。
+    translation: ©2010 Pokémon. ©1995-2010 Nintendo/Creatures Inc./GAME FREAK inc.©Nintendo·Creatures·GAME FREAK·TV Tokyo·ShoPro·JR Kikaku ©Pokémon ©2010 皮卡丘计划 宝可梦·Pokémon是任天堂·Creatures·GAME FREAK的注册商标。任天堂DS是任天堂的注册商标。任天堂Wi-Fi连接·Nintendo Wi-Fi Connection是任天堂的注册商标。
     scan_box:
       - 125
       - 1944
@@ -985,7 +985,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 取材・文＝野本由起 写真＝森 栄喜
-    translation: 采访・撰文＝野本由起 摄影＝森荣喜
+    translation: 采访·撰文＝野本由起 摄影＝森荣喜
     scan_box:
       - 584
       - 334

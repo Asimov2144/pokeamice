@@ -412,7 +412,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "DATA 7月16日(土)公開■'11年・日本 ■東宝"
-    translation: "DATA 7月16日（周六）上映■'11年・日本 ■东宝"
+    translation: "DATA 7月16日（周六）上映■'11年·日本 ■东宝"
   - speaker: caption
     type: paragraph
     kind: text

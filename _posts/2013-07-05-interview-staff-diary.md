@@ -1695,7 +1695,7 @@ parallel_items:
 - type: paragraph
   original: そもそも、ポケモン図鑑は「ポケットモンスター 赤・緑」で原型が
   translation: 本来，宝可梦图鉴的原型是在《宝可梦 红·绿》中形成的。
-  note: 《ポケットモンスター 赤・緑》：即《宝可梦 红·绿》，第一世代游戏。
+  note: 《ポケットモンスター 赤·緑》：即《宝可梦 红·绿》，第一世代游戏。
 - type: paragraph
   original: でき上がっているんです。基本的には、僕はそこに則っている。
   translation: 基本上，我都是遵循那个原型的。

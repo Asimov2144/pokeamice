@@ -63,7 +63,7 @@ parallel_items:
   role: answer
 - type: image
   image: /assets/img/interviews/2000-07-01-interview-nom-gold-silver-gamefreak/m080.jpg
-  caption: 杉森建（董事・艺术总监）：充分发挥Game Boy Color的表现力，追求能够激发宝可梦全新魅力的图形表现。
+  caption: 杉森建（董事·艺术总监）：充分发挥Game Boy Color的表现力，追求能够激发宝可梦全新魅力的图形表现。
   alt: 杉森建谈彩色化美术与宝可梦设计
 - speaker: 杉森建
   original: 僕の場合は、グラフィックの完成度をあげることが目標でした。カラーになったというのもありますけど、せっかくポケモンというものがみんなに浸透したので、もっと違うポケモンの魅力を見せようと思いました。
@@ -155,7 +155,7 @@ parallel_items:
   role: question
 - type: image
   image: /assets/img/interviews/2000-07-01-interview-nom-gold-silver-gamefreak/m074.jpg
-  caption: 增田顺一（董事・开发部长）：追求彻底的执着与人人皆可享受的趣味性，畅谈制作超越宝可梦的全新游戏的抱负。
+  caption: 增田顺一（董事·开发部长）：追求彻底的执着与人人皆可享受的趣味性，畅谈制作超越宝可梦的全新游戏的抱负。
   alt: 增田顺一谈 Game Freak 的开发理念
 - speaker: 增田顺一
   original: ゲームフリークの開発のポリシーは「おもしろいもの、だれでも遊べるものをこだわりを持って作る」ということです。このポリシーがパチッとハマるもの、そして、ポケモンを超えるものを作りたいですね。
