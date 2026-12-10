@@ -1,0 +1,692 @@
+{
+ "id": "interview-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh",
+ "stem": "2026-10-08-interview-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh",
+ "rev": 1,
+ "built": "2026-12-10",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 102
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     2,
+     18,
+     19,
+     28,
+     30,
+     31
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鲤鱼王",
+    "ndex": 129,
+    "seg": [
+     26,
+     27
+    ],
+    "as": [
+     "鲤鱼王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "ルギア",
+    "ndex": 249,
+    "seg": [
+     0,
+     45
+    ],
+    "as": [
+     "ルギア",
+     "洛奇亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "奈克洛兹玛",
+    "ndex": 800,
+    "seg": [
+     23
+    ],
+    "as": [
+     "奈克洛兹玛"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "捷拉奥拉",
+    "ndex": 807,
+    "seg": [
+     44,
+     45,
+     46
+    ],
+    "as": [
+     "捷拉奥拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "敲音猴",
+    "ndex": 810,
+    "seg": [
+     60
+    ],
+    "as": [
+     "敲音猴"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炎兔儿",
+    "ndex": 813,
+    "seg": [
+     60
+    ],
+    "as": [
+     "炎兔儿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "泪眼蜥",
+    "ndex": 816,
+    "seg": [
+     60,
+     91
+    ],
+    "as": [
+     "泪眼蜥"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "熊徒弟",
+    "ndex": 891,
+    "seg": [
+     86
+    ],
+    "as": [
+     "熊徒弟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "武道熊师",
+    "ndex": 892,
+    "seg": [
+     86
+    ],
+    "as": [
+     "武道熊师"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 究极之日·究极之月",
+    "slug": "usum",
+    "seg": [
+     10,
+     21
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 Let's Go！皮卡丘·Let's Go！伊布",
+    "slug": "lets-go",
+    "seg": [
+     36
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [
+     56,
+     60,
+     69,
+     78,
+     85,
+     92
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可拳 POKKÉN TOURNAMENT",
+    "slug": "pokken-tournament",
+    "seg": [
+     11
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦探险寻宝",
+    "slug": "quest",
+    "seg": [
+     39,
+     41
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦大师",
+    "slug": null,
+    "seg": [
+     66,
+     67,
+     68
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon HOME",
+    "slug": null,
+    "seg": [
+     80
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦不可思议迷宫",
+    "slug": "mystery-dungeon-red-rescue-team-and-blue-rescue-team",
+    "seg": [
+     81,
+     82,
+     83,
+     84
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [],
+  "places": [],
+  "concepts": [
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     1,
+     47
+    ],
+    "as": [
+     "试玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "handheld",
+    "name": "掌机这件事",
+    "facet": "tech",
+    "seg": [
+     6,
+     7
+    ],
+    "as": [
+     "掌机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     10,
+     14,
+     57,
+     69
+    ],
+    "as": [
+     "系列最新作",
+     "续作",
+     "完全新作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "distribution-gift",
+    "name": "配信与赠送",
+    "facet": "system",
+    "seg": [
+     11,
+     87
+    ],
+    "as": [
+     "配信"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     14,
+     45,
+     81,
+     82,
+     83,
+     84
+    ],
+    "as": [
+     "路线",
+     "迷宫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "version-pair",
+    "name": "两个版本",
+    "facet": "system",
+    "seg": [
+     14,
+     70
+    ],
+    "as": [
+     "双版本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     17,
+     18,
+     19,
+     43,
+     44,
+     45
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     18,
+     45,
+     64,
+     72,
+     73,
+     96
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     18,
+     37,
+     38,
+     64,
+     68
+    ],
+    "as": [
+     "联动",
+     "携手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     18,
+     37
+    ],
+    "as": [
+     "为蓝本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "overseas",
+    "name": "海外发行",
+    "facet": "business",
+    "seg": [
+     21,
+     61
+    ],
+    "as": [
+     "全球同步发售"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     22,
+     31,
+     70,
+     82
+    ],
+    "as": [
+     "卡带"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     23
+    ],
+    "as": [
+     "反派"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     25
+    ],
+    "as": [
+     "通关"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sales",
+    "name": "销量",
+    "facet": "business",
+    "seg": [
+     25
+    ],
+    "as": [
+     "销量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     26
+    ],
+    "as": [
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     26,
+     87
+    ],
+    "as": [
+     "手机游戏",
+     "手机应用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     26
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     32
+    ],
+    "as": [
+     "前作的"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "ui-operation",
+    "name": "界面与操作",
+    "facet": "system",
+    "seg": [
+     37,
+     38
+    ],
+    "as": [
+     "手感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     47,
+     49,
+     52,
+     53,
+     54
+    ],
+    "as": [
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     52
+    ],
+    "as": [
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     56,
+     59
+    ],
+    "as": [
+     "新世代",
+     "世代交替"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     58
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     60
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     71
+    ],
+    "as": [
+     "品质"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     78,
+     79,
+     85
+    ],
+    "as": [
+     "付费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     79
+    ],
+    "as": [
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "remake",
+    "name": "复刻与重制",
+    "facet": "process",
+    "seg": [
+     83
+    ],
+    "as": [
+     "重制版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     87
+    ],
+    "as": [
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "education",
+    "name": "教育与育儿",
+    "facet": "audience",
+    "seg": [
+     87
+    ],
+    "as": [
+     "教育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     89
+    ],
+    "as": [
+     "升级"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "delay",
+    "name": "延期",
+    "facet": "process",
+    "seg": [
+     94
+    ],
+    "as": [
+     "推迟"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "localization",
+    "name": "本地化",
+    "facet": "business",
+    "seg": [],
+    "as": [
+     "翻译"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

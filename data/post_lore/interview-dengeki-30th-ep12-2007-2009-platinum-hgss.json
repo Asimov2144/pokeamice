@@ -1,0 +1,792 @@
+{
+ "id": "interview-dengeki-30th-ep12-2007-2009-platinum-hgss",
+ "stem": "2026-06-06-interview-dengeki-30th-ep12-2007-2009-platinum-hgss",
+ "rev": 1,
+ "built": "2026-12-10",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 137
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     40,
+     41,
+     73,
+     92,
+     93,
+     105
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "ルギア",
+    "ndex": 249,
+    "seg": [
+     0,
+     31
+    ],
+    "as": [
+     "ルギア",
+     "洛奇亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉洛克",
+    "ndex": 377,
+    "seg": [
+     66
+    ],
+    "as": [
+     "雷吉洛克"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉艾斯",
+    "ndex": 378,
+    "seg": [
+     66
+    ],
+    "as": [
+     "雷吉艾斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉斯奇鲁",
+    "ndex": 379,
+    "seg": [
+     66
+    ],
+    "as": [
+     "雷吉斯奇鲁"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "代欧奇希斯",
+    "ndex": 386,
+    "seg": [
+     20,
+     21
+    ],
+    "as": [
+     "代欧奇希斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "利欧路",
+    "ndex": 447,
+    "seg": [
+     56
+    ],
+    "as": [
+     "利欧路"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洛托姆",
+    "ndex": 479,
+    "seg": [
+     75
+    ],
+    "as": [
+     "洛托姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "帝牙卢卡",
+    "ndex": 483,
+    "seg": [
+     18,
+     25,
+     26,
+     111
+    ],
+    "as": [
+     "帝牙卢卡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "帕路奇亚",
+    "ndex": 484,
+    "seg": [
+     18,
+     25,
+     26,
+     111
+    ],
+    "as": [
+     "帕路奇亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉奇卡斯",
+    "ndex": 486,
+    "seg": [
+     48,
+     60,
+     61,
+     63,
+     64,
+     66
+    ],
+    "as": [
+     "雷吉奇卡斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "骑拉帝纳",
+    "ndex": 487,
+    "seg": [
+     65,
+     67,
+     70,
+     71,
+     75
+    ],
+    "as": [
+     "骑拉帝纳"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "玛纳霏",
+    "ndex": 490,
+    "seg": [
+     56
+    ],
+    "as": [
+     "玛纳霏"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "达克莱伊",
+    "ndex": 491,
+    "seg": [
+     18,
+     25,
+     26,
+     28,
+     29,
+     51
+    ],
+    "as": [
+     "达克莱伊"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "谢米",
+    "ndex": 492,
+    "seg": [],
+    "as": [
+     "谢米"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "阿尔宙斯",
+    "ndex": 493,
+    "seg": [
+     90,
+     110,
+     111,
+     112,
+     114,
+     115
+    ],
+    "as": [
+     "阿尔宙斯"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 白金",
+    "slug": "platinum",
+    "seg": [
+     65,
+     73,
+     74
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 心金·魂银",
+    "slug": "heartgold-soulsilver",
+    "seg": [
+     99,
+     118,
+     119
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦不可思议迷宫 时之探险队·暗之探险队",
+    "slug": "mystery-dungeon-explorers-of-time-and-explorers-of-darkness",
+    "seg": [
+     42,
+     44
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦不可思议迷宫 空之探险队",
+    "slug": "mystery-dungeon-explorers-of-sky",
+    "seg": [
+     88,
+     94,
+     96,
+     98
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "大家的宝可梦牧场",
+    "slug": "my-pokemon-ranch",
+    "seg": [
+     58,
+     84,
+     85
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦乱战",
+    "slug": "rumble",
+    "seg": [
+     107,
+     108
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [],
+  "places": [
+   {
+    "name": "宝可梦中心东京",
+    "id": null,
+    "entity": "pokemon_center_tokyo",
+    "category": "pc",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     40
+    ],
+    "via": "gazetteer"
+   },
+   {
+    "name": "日本桥",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     40
+    ],
+    "via": "extra",
+    "what": "初代宝可梦中心所在"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "sales",
+    "name": "销量",
+    "facet": "business",
+    "seg": [
+     9,
+     11,
+     22,
+     23,
+     72
+    ],
+    "as": [
+     "销量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     13
+    ],
+    "as": [
+     "联网"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     14
+    ],
+    "as": [
+     "智能手机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     15,
+     108
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sound-hardware",
+    "name": "音源与机能",
+    "facet": "audio",
+    "seg": [
+     17
+    ],
+    "as": [
+     "音源"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     18,
+     22,
+     25,
+     26,
+     30,
+     31
+    ],
+    "as": [
+     "剧场版",
+     "动画电影"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     22,
+     61,
+     65,
+     121,
+     131
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     24,
+     42,
+     44,
+     45,
+     46,
+     57
+    ],
+    "as": [
+     "迷宫",
+     "关卡",
+     "洞窟"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     27
+    ],
+    "as": [
+     "为蓝本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "distribution-gift",
+    "name": "配信与赠送",
+    "facet": "system",
+    "seg": [
+     28,
+     56,
+     62,
+     124
+    ],
+    "as": [
+     "神秘礼物",
+     "配信",
+     "赠送活动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     28,
+     44,
+     55,
+     74,
+     82,
+     96
+    ],
+    "as": [
+     "卡带",
+     "机能"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "wireless",
+    "name": "无线与擦肩",
+    "facet": "tech",
+    "seg": [
+     28,
+     46
+    ],
+    "as": [
+     "无线通信"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     30,
+     44,
+     55,
+     72,
+     74,
+     79
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     33,
+     34,
+     39,
+     129
+    ],
+    "as": [
+     "儿童",
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     45,
+     97
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     45,
+     56
+    ],
+    "as": [
+     "主线剧情",
+     "通关"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "version-pair",
+    "name": "两个版本",
+    "facet": "system",
+    "seg": [
+     45
+    ],
+    "as": [
+     "两个版本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "community",
+    "name": "玩家社群",
+    "facet": "audience",
+    "seg": [
+     49
+    ],
+    "as": [
+     "社交网络"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "ui-operation",
+    "name": "界面与操作",
+    "facet": "system",
+    "seg": [
+     54,
+     120
+    ],
+    "as": [
+     "手感",
+     "菜单"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "postgame",
+    "name": "通关之后",
+    "facet": "system",
+    "seg": [
+     56
+    ],
+    "as": [
+     "通关后"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     57
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     68
+    ],
+    "as": [
+     "运气"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     76,
+     105
+    ],
+    "as": [
+     "升级",
+     "经验值"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     83
+    ],
+    "as": [
+     "属性相克"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     86
+    ],
+    "as": [
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     89
+    ],
+    "as": [
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     90
+    ],
+    "as": [
+     "全国图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     93,
+     130
+    ],
+    "as": [
+     "声优"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "remake",
+    "name": "复刻与重制",
+    "facet": "process",
+    "seg": [
+     100,
+     118
+    ],
+    "as": [
+     "重制版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     116
+    ],
+    "as": [
+     "系列最新作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     120
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     129
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     130
+    ],
+    "as": [
+     "动画版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     130
+    ],
+    "as": [
+     "沿用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "localization",
+    "name": "本地化",
+    "facet": "business",
+    "seg": [],
+    "as": [
+     "翻译"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}
