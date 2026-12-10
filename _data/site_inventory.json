@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1398,
+   "value": 1405,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 588,
+   "value": 595,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 644,
+   "value": 651,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1398,
+   "value": 1405,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -200,7 +200,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_en": {
-   "value": 78,
+   "value": 81,
    "label": "原文英语",
    "label_en": "English sources",
    "group": "source_lang",
@@ -232,7 +232,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_ja": {
-   "value": 552,
+   "value": 556,
    "label": "原文日语",
    "label_en": "Japanese sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1395,
+   "value": 1402,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1395,
+   "value": 1402,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2338,
+   "value": 2345,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -906,6 +906,7 @@
   "_posts/2010-09-13-interview-weekly-ascii-masuda-bw-secrets.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2010},
   "_posts/2010-09-13-interview-weekly-ascii-masuda-bw.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2010},
   "_posts/2010-09-16-gamefreak-director-176.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2010},
+  "_posts/2010-09-16-interview-cesa-2010-hgss-morimoto-award-comment.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2010},
   "_posts/2010-09-16-scan-famitsu-1137-bw-launch-interview.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2010, "scan_type": "magazine_interview"},
   "_posts/2010-09-17-gamefreak-director-177.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2010},
   "_posts/2010-09-17-gamefreak-staff-199.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2010},
@@ -1112,13 +1113,17 @@
   "_posts/2014-05-01-interview-tpc-global-business-hirobe.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2014-05-01-interview-tpc-leaders-challenge.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2014-05-01-interview-tpc-youth-roundtable.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
+  "_posts/2014-05-13-interview-gameinformer-2014-05-13-masuda-music-master.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2014},
   "_posts/2014-05-14-interview-pokemoncom-2014-maestro.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2014},
   "_posts/2014-07-02-interview-gamewatch-quinty-gamefreak-origins-sugimori-masuda-morimoto.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2014-07-18-interview-cinra-2014-tanaka-hirokazu-de-de-mouse.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2014-08-22-interview-niconico-gamefreak-origins-masuda.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
+  "_posts/2014-09-18-interview-cesa-2014-09-18-xy-masuda-ohmori-speeches.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
+  "_posts/2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2014-10-14-interview-3djuegos-2014-oras-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "es", "year": 2014},
   "_posts/2014-10-14-interview-gameblog-2014-oras-masuda-frankfurt.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "fr", "year": 2014},
+  "_posts/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2014},
   "_posts/2014-10-14-interview-multiplayer-it-2014-oras-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "it", "year": 2014},
   "_posts/2014-10-14-interview-ntower-2014-oras-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "de", "year": 2014},
   "_posts/2014-10-31-gamefreak-director-242.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2014},
@@ -1126,7 +1131,9 @@
   "_posts/2014-11-01-interview-elpais-oras-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "es", "year": 2014},
   "_posts/2014-11-01-interview-topofarmer-ideame-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "es", "year": 2014},
   "_posts/2014-11-10-gamefreak-director-243.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2014},
+  "_posts/2014-11-11-interview-nintendolife-2014-11-oras-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2014},
   "_posts/2014-11-20-scan-famitsu-1355-supp-oras-masuda-ohmori.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014, "scan_type": "magazine_scan"},
+  "_posts/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2014-11-22-scan-overlap-oras-guidebook-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2014-12-03-scan-overlap-oras-super-music-roundtable.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2014},
   "_posts/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2015},
