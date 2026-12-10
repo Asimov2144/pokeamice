@@ -29,7 +29,7 @@ publisher: 太田出版
 interviewee: 杉森建、吉田宏信
 interviewer: CONTINUE 編集部
 dek: GAME FREAK久违原创2D动作游戏，杉森建与吉田宏信谈开发经纬。
-summary: 2005年《CONTINUE》杂志对GAME FREAK的采访，总监杉森建与图形设计吉田宏信谈原创新作《螺旋破坏者 轰振钻头乐园》。该作约两年前《宝可梦 红宝石·蓝宝石》完成后启动，是GBA平台2D动作游戏，任天堂发行、GAME FREAK开发，预定2005年9月22日发售。杉森称自己是3D难民，想做玩起来开心的2D游戏，因原作角色持枪持刀会限定玩法，故采用钻头攻击。企划成形后向任天堂汇报，岩田聪与宫本茂试玩时他极为紧张。吉田负责像素图形，谈自机动作与少帧数表现。
+summary: 2005年《CONTINUE》杂志对GAME FREAK的采访，总监杉森建与图像设计吉田宏信谈原创新作《螺旋破坏者 轰振钻钻乐乐》。该作约两年前《宝可梦 红宝石·蓝宝石》完成后启动，是GBA平台2D动作游戏，任天堂发行、GAME FREAK开发，预定2005年9月22日发售。杉森称自己是3D难民，想做玩起来开心的2D游戏，因原作角色持枪持刀会限定玩法，故采用钻头攻击。企划成形后向任天堂汇报，岩田聪与宫本茂试玩时他极为紧张。吉田负责像素美术，谈主角机体动作与少帧数表现。
 source_pages: "P.71–72（2个印刷页；排除误收录的下一栏目目录页）"
 source:
   title: スクリューブレイカー 轟振どりるれろ 開発者インタビュー
@@ -42,12 +42,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: "manual-proofread"
+  translation_proofread_date: "2026-12-10"
   proofreading: "source-checked-with-gaps"
   published: online
 review_scope: "2026-11-12 对照原刊页图复核正文、图注、附栏及阅读顺序；封面按图版保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -85,7 +86,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "ゲームフリークが新作を出す!? しかもアクションゲームだって!! ああ、このときをどれだけ待っていたか! いてもたってもいられなくなった編集部は、さっそくゲームフリークの門を叩き、本作のディレクターである杉森さんとグラフィックデザインを勤めた吉田さんにお話をうかがった!"
-    translation: GAME FREAK要出新作了！？而且还是动作游戏！！啊啊，这一刻我们等了多久！编辑部坐不住了，立刻登门拜访GAME FREAK，采访了本作总监杉森先生和负责图形设计的吉田先生！
+    translation: "GAME FREAK要出新作了！？而且还是动作游戏！！啊，这一刻我们究竟等了多久！按捺不住的编辑部立刻登门拜访GAME FREAK，采访了本作总监杉森先生和负责图像设计的吉田先生！"
     scan_box:
       - 869
       - 115
@@ -117,7 +118,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ゲームフリーク久々のオリジナル新作ということで、さっそく取材にうかがったわけですが、どれくらい前から制作されてたんですか?
-    translation: GAME FREAK久违的原创新作，我们马上就来采访了，请问是从多久以前开始制作的？
+    translation: "听说这是GAME FREAK久违的原创新作，我们立刻赶来采访了。请问本作是从多久以前开始制作的？"
     scan_box:
       - 681
       - 119
@@ -149,7 +150,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 『ポケモン』の『ルビー』『サファイア』が終わって、すぐですね。比較的最近です。
-    translation: 《宝可梦》的《红宝石》《蓝宝石》做完之后，马上就开始了。算是比较近的事。
+    translation: "《宝可梦》的《红宝石》《蓝宝石》做完之后，紧接着就开始了。算是比较近的事。"
     scan_box:
       - 467
       - 119
@@ -165,7 +166,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "今年のE3会場で触らせてもらったんですが、もうバリバリの2Dアクションで。「久々の新作なのにコレか!?」と思ったんですが(笑)。"
-    translation: "今年在E3试玩时，发现它是一款货真价实的2D动作游戏。我还想：“难得推出原创新作，居然选这个类型！？”（笑）"
+    translation: "今年我在E3现场试玩了一下，结果是一款彻头彻尾的2D动作游戏，当时还心想：“久违的新作居然做这个！？”（笑）"
     scan_box:
       - 295
       - 121
@@ -181,7 +182,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 僕は3D難民なんですよ。嫌いというわけじゃなくて、すぐ酔っちゃうんですよね。これを作りたいと思った動機のひとつでもあるんですけど、自分が遊んで楽しい2Dのゲームが作りたくて。あと2Dアクションって、キャラクターゲームでは、いまでも多いですけど、それだとどうしてもキャラクターが出発点になってしまう。原作のキャラが銃を持っていたら、銃を撃つゲームになるし、刀を持っていたら刀で斬るゲームになるんですよね。で、「オリジナルをやるんだったら何か新しい攻撃方法を考えないと」と思って、ドリルのアイデアを持ってきたんですけども。
-    translation: "我算是个“3D难民”。并不是不喜欢3D，而是一玩就容易晕。这也是我想做这款游戏的原因之一：想做一个连自己都能玩得开心的2D游戏。现在改编自现成角色的2D动作游戏也不少，但那样总会先从角色出发：原作角色拿枪，就做射击；拿刀，就做劈砍。所以我想，既然做原创，就得想一种新的攻击方式，于是提出了钻头这个点子。"
+    translation: "我算是个“3D难民”。倒不是讨厌3D，就是一玩马上会晕。这也是我想做这款游戏的动机之一——想做一款我自己玩起来也开心的2D游戏。另外，现在的2D动作游戏里，角色改编作品依然很多，但那样总归得从角色出发：原作角色拿枪，就做成开枪的游戏；拿刀，就做成挥刀斩击的游戏。所以我就想，“既然要做原创，总得想出一种新的攻击方式才行”，于是拿出了钻头这个点子。"
     scan_box:
       - 120
       - 121
@@ -208,7 +209,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: とはいえ、このご時世ではなかなか成立しにくい企画なんじゃないかと思うんですが。
-    translation: "不过放在现在，这样的企划恐怕不太容易通过吧？"
+    translation: "不过放在如今这个年头，这样的企划恐怕很难立项吧？"
     scan_box:
       - 681
       - 563
@@ -224,7 +225,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "うん、難しいでしょうね（笑）。"
-    translation: "嗯，确实不容易吧（笑）。"
+    translation: "嗯，确实挺难的吧（笑）。"
     scan_box:
       - 595
       - 563
@@ -248,7 +249,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 不安はすごくありました。でも、ウチはもともとアクションゲームから出発した会社だし、自分たちで作った『クインティ』をナムコさんに持ち込んで、ウチの会社の基礎ができたってこともあるわけで。そういう意味で原点回帰というか、こっそりと作って。で、あらカタできあがったところで、任天堂さんに持ち込んでっていう……。
-    translation: 非常不安。不过我们本来就是从动作游戏起家的公司，把自己做的《Quinty》拿给南梦宫，才打下了公司的基础。从这个意义上说是回归原点，就悄悄做了。等大致成形之后，再拿给任天堂……
+    translation: "当然非常不安。不过我们本来就是从动作游戏起家的公司，当年也是把自己做出来的《Quinty》直接带去向南梦宫毛遂自荐，才打下了公司的基础。从这个意义上说也算是回归原点，所以我们就悄悄做了起来，等大致成形之后，再拿去给任天堂看……"
     comment: 《Quinty》是GAME FREAK早期作品，日版名为クインティ，海外版名为Mendel Palace。
     scan_box:
       - 120
@@ -297,7 +298,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 『ポケモン』の隙間でちょこっとやろうというのが発端で。
-    translation: "最初是想趁着《宝可梦》项目之间的空档，做一点别的东西。"
+    translation: "最初就是想着趁《宝可梦》开发的空档，抽空顺手做一点东西。"
     scan_box:
       - 753
       - 1008
@@ -313,7 +314,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ダメになったらどうしよう、とは思わなかったんですか?(笑)
-    translation: 您没想过万一做不成怎么办吗？（笑）
+    translation: "您没想过万一泡汤了怎么办吗？（笑）"
     scan_box:
       - 667
       - 1008
@@ -329,7 +330,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: いや、責任問題になってたと思います(笑)。だから、京都(の任天堂)に行ったときはものすごい緊張して……。
-    translation: "真做不成的话，恐怕就要追究责任了（笑）。所以去京都的任天堂时，我紧张得不得了……"
+    translation: "那恐怕就成责任问题了（笑）。所以去京都（的任天堂）时，我紧张得要命……"
     scan_box:
       - 582
       - 1008
@@ -345,7 +346,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 横で見てても伝わってきましたよ。
-    translation: 在旁边看着都能感受到。
+    translation: "我在旁边看着都能真切感受到。"
     scan_box:
       - 496
       - 1008
@@ -361,7 +362,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 生涯で一番緊張しましたね。僕はずっとここ(ゲームフリーク)にいるんで、入社試験とか面接とか、そういうものを受けたことがないんですよ。
-    translation: 那是我这辈子最紧张的一次。我一直待在这里（GAME FREAK），从来没参加过入职考试或面试之类的。
+    translation: "简直是我这辈子最紧张的一次。我一直待在这里（GAME FREAK），从来没参加过入职考试或面试之类的场合。"
     scan_box:
       - 409
       - 1008
@@ -388,7 +389,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: スーツでビシッと決めて。
-    translation: 穿着西装，打扮得整整齐齐。
+    translation: "穿着一身笔挺的西装。"
     scan_box:
       - 839
       - 1450
@@ -404,7 +405,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: はい。いきなりは行けないですから、アポイントを取って。岩田社長と宮本(茂)さんにプレイしていただいたんですけど、その間はずっと「本当に大丈夫なのか?」と。胃が痛くなるような。
-    translation: 是的。不能突然跑去，所以先约了时间。岩田社长和宫本（茂）先生试玩的时候，我一直都在想“真的没问题吗？”，紧张得胃都疼了。
+    translation: "是的。总不能贸然登门，所以提前约了时间。请岩田社长和宫本（茂）先生试玩的那段时间里，我心里一直打鼓：“真的没问题吗？”紧张得胃都要疼了。"
     scan_box:
       - 753
       - 1450
@@ -436,7 +437,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: だから、みんな企画書を出すんだと思います(笑)。それじゃ、一番最初に提案したのは杉森さんなんですね。
-    translation: 所以大家才会提交企划书吧（笑）。那么，最初提出方案的是杉森先生您了。
+    translation: "所以大家平时才都要先交企划书嘛（笑）。那么，最先提出这个企划的是杉森先生您吧。"
     scan_box:
       - 582
       - 1450
@@ -452,7 +453,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: そうですね。「アクションゲームをやりたいね」っていうのは、もう何年も雑談とかでよく話していることなんですけど、なかなか実現しなかったんですよ。で『ルビー』『サファイア』のあとにちょっと余裕ができたんで「やりたいんだけど……」って話を社内でしたら「やってみたら?」みたいな感じで。
-    translation: 是的。“想做动作游戏”这件事，已经在闲聊之类的场合说了好几年，但一直没能实现。后来《红宝石》《蓝宝石》之后稍微有了点余裕，就在公司内部提了“我想做……”，结果大家说“那就试试看？”这样的感觉。
+    translation: "是的。“好想做动作游戏啊”这话我们平时闲聊已经念叨好几年了，可一直没能成行。后来做完《红宝石》《蓝宝石》稍微空出一点余力，我就在公司内部提了一句“我想做个动作游戏……”，结果大家回我一句“那你试试看呗？”，差不多就是这样开始的。"
     scan_box:
       - 496
       - 1450
@@ -468,7 +469,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: そんなゆるいノリで決まるんですか?
-    translation: 就这么轻松地决定了吗？
+    translation: "就这么随性地敲定了吗？"
     scan_box:
       - 409
       - 1450
@@ -484,7 +485,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: そうですね、ウチの会社は比較的ユルいんで。ドリルを使ったアクションゲームっていうアイデア
-    translation: "是啊，我们公司这方面比较随意。用钻头做动作游戏的想法……"
+    translation: "是啊，我们公司氛围比较宽松随性。其实用钻头做动作游戏的点子……"
     scan_box:
       - 120
       - 1450
@@ -528,7 +529,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: で、吉田さんはそこに巻き込まれた？
-    translation: 于是，吉田先生就被卷进去了？
+    translation: "于是，吉田先生就这样被卷进来了？"
     scan_box:
       - 1187
       - 119
@@ -544,7 +545,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 『ルビー』『サファイア』のあとに、次の『ポケモン』をやるかコレをやるか、どっちにするか選べ、と（笑）。「じゃあ、僕はアクションゲームのほうをやります」って手を挙げたんですけど、最初は「本当に出るのかな？」っていう感じで。
-    translation: 在《红宝石》《蓝宝石》之后，是继续做下一款《宝可梦》还是做这个，上面让我选一个（笑）。我说“那我就做动作游戏那边吧”，举了手，但一开始感觉是“真的会出吗？”。
+    translation: "做完《红宝石》《蓝宝石》之后，公司让我二选一：是继续做下一款《宝可梦》，还是做这款新作（笑）。我举手说“那我选动作游戏这边”，但一开始心里也在犯嘀咕：“这游戏真的能发售吗？”"
     scan_box:
       - 982
       - 119
@@ -586,7 +587,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: やっぱり最初の頃は、あまり面白くない時期もあったんですよ。ボタンでドリルの回転を上げていくってアイデアは最初からあったんですけど、いざ作ってみるとどうもあまり面白くない。で、そのとき、吉田がポロッと「突き刺さったままでいられたら、いいんじゃないですか？」と。で、実際にやってみたら、かなりいい感じになってきた。
-    translation: "初期确实有过不太好玩的阶段。按按钮提高钻头转速的想法从一开始就有，但做出来却不怎么有趣。这时吉田随口说：“让钻头一直插在里面，怎么样？”实际试了之后，手感一下就好了很多。"
+    translation: "早期确实有过一段怎么玩都不太有趣的时期。按键提升钻头转速的点子从一开始就有，可真做出来之后总觉得不够好玩。就在那时，吉田随口提了一句：“如果钻头能一直扎在里面不停下来，是不是会更好？”实际试做之后，手感一下子就好了起来。"
     scan_box:
       - 776
       - 119
@@ -628,7 +629,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 試行錯誤の中から作っていく、みたいな。
-    translation: 就是在反复试错中做出来，这种感觉。
+    translation: "就像是在反复试错中一点点摸索着做出来的。"
     scan_box:
       - 735
       - 119
@@ -686,7 +687,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "吉田さんはどの辺で苦労しました？"
-    translation: "吉田先生，您在哪些地方费了功夫？"
+    translation: "吉田先生，您是在哪些地方最费功夫？"
     scan_box:
       - 489
       - 119
@@ -702,7 +703,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: やはり自機の動きですね。パターンをたくさん用意しておけば、いくらでも滑らかにできるんですけど、なるべく少ない枚数で動いてるように見せなきゃいけなくて。
-    translation: "主要是玩家操纵的角色动作。只要准备足够多的动画帧，想做多流畅都可以，但我们得用尽可能少的帧数表现出动作。"
+    translation: "果然还是主角机体的动作表现。只要准备足够多的动画帧，想做多流畅都可以，但我们必须用尽可能少的帧数让它看起来动得很自然。"
     scan_box:
       - 612
       - 569
@@ -734,7 +735,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: たとえば、主人公の髪の毛が2本ツノみたいに立ってて、移動とともにアニメーションするとか、非常にゲームフリークっぽいなぁと思ったんです。そこは師匠の教えで？
-    translation: 比如，主角的头发有两根像角一样立着，随着移动会有动画，我觉得这非常像GAME FREAK的风格。这方面是师傅的教导吗？
+    translation: "比如主角头上那两撮像犄角一样翘起的头发，会随着移动一晃一晃地做出动画，我觉得这特别有GAME FREAK的味道。这是师父传授的技巧吗？"
     scan_box:
       - 366
       - 569
@@ -781,7 +782,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: そうです（笑）。でも、あの髪の毛に至るまでに何種類もボツになったのがあって、けっこう時間がかかったんですよ。最初はなんか、耳から毛が生えているような髪型の
-    translation: "是的（笑）。不过最终采用这种发型之前，否决过好几种方案，花了不少时间。最开始甚至有过像是从耳朵里长出头发一样的发型……"
+    translation: "没错（笑）。不过最终敲定那种发型之前，其实毙掉过好几种方案，花了不少时间。最早甚至画过像是从耳朵里长出头发似的发型……"
     scan_box:
       - 66
       - 569
@@ -844,7 +845,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: こうして2Dのアクションゲームを作ってみて、ドット独特の面白味は、やっぱりまだありますか？
-    translation: 这样试着做了2D动作游戏之后，像素特有的趣味，果然还是有的吗？
+    translation: "实际做完这款2D动作游戏后，您觉得像素画独有的魅力，现在依然存在吗？"
     scan_box:
       - 1187
       - 1008
@@ -860,7 +861,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: そう思いますね、2Dのほうがゲーム性が緻密というか。3Dだと、多少アバウトにしておかないと、敵に攻撃が当たらなかったり、イライラする要素が多いんですけど、逆に2Dはそこをすごく緻密に作れる。
-    translation: "我觉得有。2D能把玩法打磨得更精确。3D如果不适当放宽判定，可能会出现怎么都打不中敌人等令人烦躁的情况；而2D可以把这些地方做得非常细致。"
+    translation: "我觉得依然在，应该说2D能把玩法打磨得更精密。3D如果不把判定做得宽泛些，就很容易出现打不中敌人之类让人烦躁的问题；反过来，2D就能把这些细节打磨得极其精准。"
     scan_box:
       - 982
       - 1008
@@ -944,7 +945,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: いや、すごいテクニカルです。『どりるれろ』とかダジャレを言ってる裏に、マニア向けの姿を隠している（笑）。
-    translation: "对，它其实很讲究操作技巧。名字叫“どりるれろ”，像是在说谐音笑话，骨子里却是面向资深玩家的（笑）。"
+    translation: "不，其实非常讲究操作技巧。表面上起着“Dorirurero（钻钻乐乐）”这样谐音梗似的名字，骨子里却藏着面向核心玩家的硬核一面（笑）。"
     scan_box:
       - 694
       - 1008
@@ -971,7 +972,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: そういう意味では、非常に杉森さんらしいゲームだな、と。吉田さんはどうですか？
-    translation: 从这个意义上说，是非常有杉森先生风格的游戏。吉田先生怎么看？
+    translation: "从这个意义上说，这确实是非常有杉森先生风格的游戏。吉田先生您怎么看？"
     scan_box:
       - 489
       - 1008
@@ -1013,7 +1014,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ドットって正解があるんですよ。たとえば、このサイズで女の子の顔を描くっていうときに、ベストな目の位置というのがやっぱりあって。そこをひたすら追求していく。修行僧みたいな感じですね。
-    translation: 像素画是有正确答案的。比如，在这个尺寸下画女孩的脸时，眼睛的最佳位置是确实存在的。然后就是一味地追求那个位置。感觉就像修行僧一样。
+    translation: "像素画其实是有“正确答案”的。比如，要在这个尺寸里画女孩子的脸，眼睛的最佳位置终归只有一个，我就只管一门心思去寻找那个位置，感觉就像修行僧一样。"
     scan_box:
       - 230
       - 1008
@@ -1060,7 +1061,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ドットって面白いんですよ。1ドット上げただけで大人の顔になったり、怒ってる顔になる。ただ今回は、僕はまったく絵を描かないっていうルールだったんで、爆発の絵
-    translation: "像素很有意思。只移动一个像素，就能让脸显得成熟，或者变成生气的表情。不过这次我给自己立了条规矩：完全不画图。因此除了爆炸画面……"
+    translation: "像素画确实很有意思，哪怕只往上挪一个像素，就能让人脸显出大人模样，或者变成生气的表情。不过这次我给自己定下了“完全不画图”的规矩，所以除了爆炸画面……"
     scan_box:
       - 25
       - 1008
@@ -1119,7 +1120,7 @@ translation_segments:
     review_status: "verified"
     original: あの『タイムボカン』みたいな爆発（笑）。
     translation: "就是那种像《时间飞船》一样的爆炸（笑）。"
-    comment: 《泰姆波坎》是龙之子制作公司1975年起播出的动画系列，以夸张的爆炸作画著称。
+    comment: 《时间飞船》（Time Bokan）是龙之子工作室1975年起播出的经典动画系列，以夸张的爆炸作画著称。
     scan_box:
       - 1105
       - 1446
@@ -1193,7 +1194,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 『スクリューブレイカー 轟振どりるれろ』
-    translation: "《螺旋破坏者 轰振どりるれろ》"
+    translation: "《螺旋破坏者 轰振钻钻乐乐》"
     scan_box:
       - 34
       - 1618
