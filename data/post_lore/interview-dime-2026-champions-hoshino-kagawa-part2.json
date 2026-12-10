@@ -1,0 +1,311 @@
+{
+ "id": "interview-dime-2026-champions-hoshino-kagawa-part2",
+ "stem": "2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2",
+ "rev": 1,
+ "built": "2026-12-11",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 38
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "巨钳螳螂",
+    "ndex": 212,
+    "seg": [
+     3,
+     6,
+     7,
+     9,
+     31
+    ],
+    "as": [
+     "巨钳螳螂"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "阿勃梭鲁",
+    "ndex": 359,
+    "seg": [
+     3,
+     9,
+     10
+    ],
+    "as": [
+     "阿勃梭鲁"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "帕奇利兹",
+    "ndex": 417,
+    "seg": [
+     27
+    ],
+    "as": [
+     "帕奇利兹"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雪妖女",
+    "ndex": 478,
+    "seg": [
+     25,
+     26
+    ],
+    "as": [
+     "雪妖女"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "铝钢桥龙",
+    "ndex": 1018,
+    "seg": [
+     17
+    ],
+    "as": [
+     "铝钢桥龙"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "Pokémon Champions",
+    "slug": "champions",
+    "seg": [
+     1,
+     11,
+     15,
+     22,
+     24,
+     29
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 金·银",
+    "slug": "gold-silver",
+    "seg": [
+     5,
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦对战革命",
+    "slug": "battle-revolution",
+    "seg": [
+     5
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [
+     9
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "星野正昭",
+    "slug": "hoshino-masaaki",
+    "role": "speaker",
+    "seg": [
+     4,
+     9,
+     12,
+     15,
+     17,
+     18
+    ],
+    "kind": "staff"
+   },
+   {
+    "name": "香川爱生",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     5,
+     7,
+     8,
+     11,
+     14,
+     16
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     1,
+     5,
+     15,
+     21,
+     24,
+     25
+    ],
+    "as": [
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "distribution-gift",
+    "name": "配信与赠送",
+    "facet": "system",
+    "seg": [
+     1
+    ],
+    "as": [
+     "配信"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     1,
+     14
+    ],
+    "as": [
+     "智能手机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     2
+    ],
+    "as": [
+     "游戏平衡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     2
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     7
+    ],
+    "as": [
+     "钢属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     17
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "competitive",
+    "name": "竞技与官方大赛",
+    "facet": "system",
+    "seg": [
+     22,
+     34
+    ],
+    "as": [
+     "世界锦标赛",
+     "世界大赛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     29
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     31,
+     32
+    ],
+    "as": [
+     "超级进化"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     33
+    ],
+    "as": [
+     "免费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     34
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

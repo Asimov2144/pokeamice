@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1371,
+   "value": 1377,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 562,
+   "value": 568,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 617,
+   "value": 623,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1371,
+   "value": 1377,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -192,7 +192,7 @@
    "definition_en": "English research pages (layout english-discovery, /en/ and its subpages)."
   },
   "source_lang_de": {
-   "value": 3,
+   "value": 4,
    "label": "原文德语",
    "label_en": "German sources",
    "group": "source_lang",
@@ -200,7 +200,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_en": {
-   "value": 69,
+   "value": 71,
    "label": "原文英语",
    "label_en": "English sources",
    "group": "source_lang",
@@ -232,7 +232,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_ja": {
-   "value": 535,
+   "value": 538,
    "label": "原文日语",
    "label_en": "Japanese sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1368,
+   "value": 1374,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1368,
+   "value": 1374,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2311,
+   "value": 2317,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -355,6 +355,8 @@
  "posts": {
   "_posts/1996-04-05-scan-shodai-zukan-1996-pokemon-journal.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1996, "scan_type": "magazine_feature"},
   "_posts/1996-04-05-scan-shodai-zukan-1996-staff-interview.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1996, "scan_type": "magazine_interview"},
+  "_posts/1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 1996},
+  "_posts/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 1996},
   "_posts/1997-05-23-interview-famimaga-tajiri-pokemon2-secret.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1997},
   "_posts/1997-10-16-interview-gamefreak-official-red-green-staff.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1997},
   "_posts/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 1997},
@@ -1677,6 +1679,7 @@
   "_posts/2026-03-11-interview-dengeki-30th-ep04-1997-part2.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-03-17-interview-dengeki-30th-ep05-1998-pikachu-mewtwo.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-03-24-interview-dengeki-30th-ep06-1999-snap-lugia-gold-silver.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-03-25-interview-eurogamer-de-2026-champions-hoshino.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "de", "year": 2026},
   "_posts/2026-03-25-interview-famitsu-2026-champions-hoshino-1.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-03-26-interview-sankei-ishihara-pokemon-30th.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-04-02-interview-dengeki-30th-ep07-2000-crystal-stadium-gs.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
@@ -1698,6 +1701,8 @@
   "_posts/2026-06-25-interview-dengeki-30th-ep13-2010-2011-bw-zoroark.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-07-17-interview-dengeki-30th-ep14-2012-2013-b2w2-xy.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-07-22-interview-cedec-2026-battle-system-deck.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-07-22-interview-denfami-2026-cedec-battle.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
@@ -1723,6 +1728,7 @@
   "_posts/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-11-02-interview-dengeki-30th-ep17-1996-2026-finale.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
-  "_posts/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026}
+  "_posts/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026}
  }
 }

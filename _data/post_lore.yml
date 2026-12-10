@@ -196,6 +196,72 @@
     title: 增田顺一谈宝可梦与游戏音乐
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gameatsumaru-masuda-indie-gamefreak-origins/
     why: 增田顺一后谈红绿6年开发、核心9人，补充本篇说法
+1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design:
+  facets:
+    people:
+    - name: 小岛秀夫
+      role: speaker
+    - name: 中村光一
+      role: speaker
+    - name: 田尻智
+      role: speaker
+      slug: tajiri-satoshi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 斯纳彻（Snatcher）
+      slug: null
+    - name: 宇宙骑警（Policenauts）
+      slug: null
+    - name: 潜龙谍影（Metal Gear Solid）
+      slug: null
+    - name: 弟切草
+      slug: null
+    - name: 风来的西林
+      slug: null
+    - name: 勇者斗恶龙
+      slug: null
+  id: interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
+  observations: []
+1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets:
+  facets:
+    people:
+    - name: 问
+      role: speaker
+    - name: 田尻智
+      role: speaker
+      slug: tajiri-satoshi
+    - name: 串田理子
+      role: speaker
+    - name: 铃木裕
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 孟德尔宫（Quinty）
+      slug: null
+    - name: 玛利欧与瓦利欧
+      slug: null
+    - name: Hang On
+      slug: null
+    - name: Space Harrier
+      slug: null
+    - name: Midnight Landing
+      slug: null
+    - name: Pole Position
+      slug: null
+    - name: Space Invaders
+      slug: null
+    - name: TX-1
+      slug: null
+    - name: Wyvern F-0
+      slug: null
+    - name: Darius
+      slug: null
+  id: interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets
+  observations: []
 1997-05-23-interview-famimaga-tajiri-pokemon2-secret:
   facets:
     people:
@@ -51523,6 +51589,41 @@
       slug: null
   id: interview-dengeki-30th-ep06-1999-snap-lugia-gold-silver
   observations: []
+2026-03-25-interview-eurogamer-de-2026-champions-hoshino:
+  facets:
+    people:
+    - kind: staff
+      name: 星野正昭
+      role: speaker
+      slug: hoshino-masaaki
+    - name: 森本茂树
+      role: mentioned
+      slug: morimoto-shigeki
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 喷火龙
+      ndex: 6
+    - name: 阿勃梭鲁
+      ndex: 359
+    - name: 甲贺忍蛙
+      ndex: 658
+    works:
+    - name: Pokémon Champions
+      slug: champions
+    - name: 宝可梦竞技场
+      slug: stadium
+    - name: 宝可梦圆形竞技场
+      slug: colosseum
+    - name: 宝可拳 POKKÉN TOURNAMENT
+      slug: pokken-tournament
+    - name: 宝可梦大集结
+      slug: null
+    - name: Pokémon HOME
+      slug: null
+  id: interview-eurogamer-de-2026-champions-hoshino
+  observations: []
 2026-03-25-interview-famitsu-2026-champions-hoshino-1:
   facets:
     people:
@@ -52185,6 +52286,62 @@
     - name: Pokémon Bank
       slug: null
   id: interview-dengeki-30th-ep14-2012-2013-b2w2-xy
+  observations: []
+2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1:
+  facets:
+    people:
+    - name: 香川爱生
+      role: speaker
+    - kind: staff
+      name: 星野正昭
+      role: speaker
+      slug: hoshino-masaaki
+    places: []
+    pokemon:
+    - name: 铁哑铃
+      ndex: 374
+    - name: 巨金怪
+      ndex: 376
+    - name: 仙子伊布
+      ndex: 700
+    works:
+    - name: Pokémon Champions
+      slug: champions
+    - name: Pokémon HOME
+      slug: null
+  id: interview-dime-2026-champions-hoshino-kagawa-part1
+  observations: []
+2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2:
+  facets:
+    people:
+    - kind: staff
+      name: 星野正昭
+      role: speaker
+      slug: hoshino-masaaki
+    - name: 香川爱生
+      role: speaker
+    places: []
+    pokemon:
+    - name: 巨钳螳螂
+      ndex: 212
+    - name: 阿勃梭鲁
+      ndex: 359
+    - name: 帕奇利兹
+      ndex: 417
+    - name: 雪妖女
+      ndex: 478
+    - name: 铝钢桥龙
+      ndex: 1018
+    works:
+    - name: Pokémon Champions
+      slug: champions
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦对战革命
+      slug: battle-revolution
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+  id: interview-dime-2026-champions-hoshino-kagawa-part2
   observations: []
 2026-07-22-interview-cedec-2026-battle-system-deck:
   facets:
@@ -53450,3 +53607,25 @@
     title: 实录《宝可乐园 关东》的体验设计
     url: /%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/event-toradfes-2026-pokepark-kanto-experience-design/
     why: 同一场虎之门广告祭 2026 座谈的官方节目介绍与现场报道
+2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th:
+  facets:
+    people:
+    - name: 问
+      role: speaker
+    - name: 藤原聪
+      role: speaker
+    - name: 小笹大辅
+      role: speaker
+    - name: 松浦匡希
+      role: speaker
+    - name: 楢崎诚
+      role: speaker
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+  id: interview-billboard-japan-2026-higedan-evergreen-pokemon-30th
+  observations: []
