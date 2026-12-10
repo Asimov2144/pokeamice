@@ -34946,6 +34946,33 @@
     title: GAME FREAK 官方访谈 齿轮企划特别篇：『TEMBO THE BADASS ELEPHANT』横版动作爆破开发秘话（James Turner × T.M.）
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-gear-tembo-turner/
     why: 坏象坦博专访述XY收尾后开发环境背景
+2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 约翰·汉克
+      role: mentioned
+      slug: john-hanke
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 宫本茂
+      role: mentioned
+      slug: miyamoto-shigeru
+    - name: 岩田聪
+      role: mentioned
+      slug: iwata-satoru
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: Pokémon GO
+      slug: null
+  id: interview-gamewatch-2015-09-10-pokemongo-press-conference
+  observations: []
 2015-09-11-gamefreak-director-244:
   facets:
     people:
@@ -39160,6 +39187,26 @@
     text: 增田顺一称L.A.的交响乐团太棒了
   - seg: 11
     text: 增田在舞台侧边紧张不已
+2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori:
+  facets:
+    people:
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 大森滋
+      role: mentioned
+      slug: ohmori-shigeru
+    places: []
+    pokemon:
+    - name: 洛托姆
+      ndex: 479
+    - name: 基格尔德
+      ndex: 718
+    works:
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+  id: interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori
+  observations: []
 2016-06-16-gamefreak-lineblog-4216408:
   facets:
     people:
@@ -40147,6 +40194,32 @@
     text: 正文写「听到的、看到的」「绝对不许说出去」
   - seg: 1
     text: 正文问正中间的是冲之岛，看得出来吗
+2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke:
+  facets:
+    people:
+    - name: 约翰·汉克
+      role: mentioned
+      slug: john-hanke
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 岩田聪
+      role: mentioned
+      slug: iwata-satoru
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+  id: interview-businessinsider-2016-07-11-pokemongo-john-hanke
+  observations: []
 2016-07-12-gamefreak-lineblog-4893300:
   facets:
     people:
@@ -41695,6 +41768,32 @@
     - name: 宝可梦 太阳·月亮
       slug: sun-moon
   id: gamefreak-lineblog-9242607
+  observations: []
+2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event:
+  facets:
+    people:
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 大森滋
+      role: mentioned
+      slug: ohmori-shigeru
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 玛力露丽
+      ndex: 184
+    - name: 露力丽
+      ndex: 298
+    - name: 谜拟丘
+      ndex: 778
+    works:
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-gamewatch-2016-11-18-sunmoon-launch-event
   observations: []
 2016-11-30-gamefreak-lineblog-9245991:
   facets:
@@ -44588,6 +44687,38 @@
     title: 究极日月开发秘话
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-2018-usum-fanmeeting/
     why: 同为2018年5月12日USUM粉丝见面会的报道
+2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto:
+  facets:
+    people:
+    - name: 宫本茂
+      role: mentioned
+      slug: miyamoto-shigeru
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 横井军平
+      role: mentioned
+      slug: yokoi-gunpei
+    - name: 杉森建
+      role: mentioned
+      slug: sugimori-ken
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    places: []
+    pokemon:
+    - name: 妙蛙花
+      ndex: 3
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦竞技场
+      slug: stadium
+  id: message-tajiri-manga-2018-shigeru-miyamoto
+  observations: []
 2018-05-30-interview-gamer-pokemon-press-conference-2018:
   facets:
     people:
