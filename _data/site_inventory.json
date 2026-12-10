@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1405,
+   "value": 1410,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 595,
+   "value": 600,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 651,
+   "value": 656,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1405,
+   "value": 1410,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -200,7 +200,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_en": {
-   "value": 81,
+   "value": 83,
    "label": "原文英语",
    "label_en": "English sources",
    "group": "source_lang",
@@ -232,7 +232,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_ja": {
-   "value": 556,
+   "value": 559,
    "label": "原文日语",
    "label_en": "Japanese sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1402,
+   "value": 1407,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1402,
+   "value": 1407,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2345,
+   "value": 2350,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -1143,6 +1143,7 @@
   "_posts/2015-07-30-scan-pokemon-life-2015-07-ohmori-oras.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2015, "scan_type": "magazine_feature"},
   "_posts/2015-08-01-interview-gamefreak-gear-tembo-turner.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2015},
   "_posts/2015-09-01-interview-gamefreak-rnd-launch-taya-mi.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2015},
+  "_posts/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2015},
   "_posts/2015-09-11-gamefreak-director-244.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2015},
   "_posts/2015-10-01-interview-gamefreak-recruit-designers.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2015},
   "_posts/2015-10-01-interview-gamefreak-recruit-planners.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2015},
@@ -1288,6 +1289,7 @@
   "_posts/2016-06-15-gamefreak-lineblog-4186463.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-06-15-gamefreak-lineblog-4191291.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-06-15-gamefreak-lineblog-4198886.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
+  "_posts/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2016},
   "_posts/2016-06-16-gamefreak-lineblog-4216408.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-06-16-gamefreak-lineblog-4220652.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-06-16-gamefreak-lineblog-4229496.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
@@ -1323,6 +1325,7 @@
   "_posts/2016-07-09-gamefreak-lineblog-4849768.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-07-10-gamefreak-lineblog-4885238.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-07-11-gamefreak-lineblog-4891939.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
+  "_posts/2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2016},
   "_posts/2016-07-12-gamefreak-lineblog-4893300.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-07-13-gamefreak-lineblog-4948340.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-07-22-gamefreak-lineblog-5162122.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
@@ -1385,6 +1388,7 @@
   "_posts/2016-11-14-source-repubblica-2016-sun-moon-masuda-ohmori.md": {"kind": "other", "type_label": "文章", "listed": true, "indexed": true, "source_lang": "it", "year": 2016},
   "_posts/2016-11-15-gamefreak-lineblog-9241915.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-11-18-gamefreak-lineblog-9242607.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
+  "_posts/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2016},
   "_posts/2016-11-30-gamefreak-lineblog-9245991.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
   "_posts/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2016},
   "_posts/2016-12-02-gamefreak-lineblog-9246403.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2016},
@@ -1470,6 +1474,7 @@
   "_posts/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2018},
   "_posts/2018-05-12-interview-4gamer-2018-usum-fanmeeting.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2018},
   "_posts/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2018},
+  "_posts/2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2018},
   "_posts/2018-05-30-interview-gamer-pokemon-press-conference-2018.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2018},
   "_posts/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2018},
   "_posts/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2018},
