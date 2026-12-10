@@ -46641,6 +46641,42 @@
   - anchor: 2
     seg: 1
     text: 每次任天堂推出新主机，公司内部都会讨论是否做《宝可梦快照》新作
+2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology:
+  facets:
+    people:
+    - name: 相场大佑
+      role: mentioned
+    places:
+    - id: venue_22a2d60d7e
+      name: 三笠市立博物馆
+      world: real
+    - id: venue_ed45f4c724
+      name: 国立科学博物馆
+      world: real
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 菊石兽
+      ndex: 138
+    works: []
+  id: corporate-topic-05-pokemon-fossil-museum-paleontology
+  observations: []
+2021-05-27-corporate-topic-06-taiwan-7-eleven-pokemon-theme-store:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 无极汰那
+      ndex: 890
+    works:
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: corporate-topic-06-taiwan-7-eleven-pokemon-theme-store
+  observations: []
 2021-07-01-interview-gamewatch-2021-pokemon-wonder-press:
   facets:
     people:
@@ -49142,6 +49178,16 @@
     title: 社长问《宝可梦 心金·魂银》第1章：岩田聪 × 石原恒和 × 森本茂树——赶上末班车的赤绿与偷塞“梦幻”的真相
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-iwata-asks-hgss-chapter-1-red-green-mew/
     why: 同谈1996年《红·绿》发售与开发期回忆
+2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works: []
+  id: corporate-topic-10-my-pikachu-plush-pokemon-center
+  observations: []
 2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years:
   facets:
     people:
@@ -49402,6 +49448,20 @@
   - anchor: 23
     seg: 22
     text: 新员工培训约3周，含远程和店铺培训
+2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 怪力
+      ndex: 68
+    - name: 卡比兽
+      ndex: 143
+    works:
+    - name: Pokémon GO
+      slug: null
+  id: corporate-topic-12-pokemon-go-asakusa-official-routes
+  observations: []
 2024-02-13-interview-gamefreak-message-ohmori:
   facets:
     people:
@@ -50426,6 +50486,24 @@
   - anchor: 12
     seg: 11
     text: 怪力因体型无法容纳经济舱座位，改在商务舱担任安装肩带
+2025-02-20-corporate-topic-32-pokemon-kids-sports-project:
+  facets:
+    people:
+    - name: 松冈修造
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 闪焰王牌
+      ndex: 815
+    - name: 新叶喵
+      ndex: 906
+    works:
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+  id: corporate-topic-32-pokemon-kids-sports-project
+  observations: []
 2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china:
   facets:
     people: []
