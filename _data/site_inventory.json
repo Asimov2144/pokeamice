@@ -72,7 +72,7 @@
    "definition_en": "Original long-form analyses (category 长文分析)."
   },
   "kind_scan": {
-   "value": 55,
+   "value": 56,
    "label": "扫描翻译",
    "label_en": "Magazine scans",
    "group": "kind",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 568,
+   "value": 567,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -144,7 +144,7 @@
    "definition_en": "Scans whose source_kind is magazine_feature; scan types add up to all scans."
   },
   "scan_magazine_interview": {
-   "value": 35,
+   "value": 36,
    "label": "杂志访谈",
    "label_en": "Magazine interviews",
    "group": "scan",
@@ -358,6 +358,7 @@
   "_posts/1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 1996},
   "_posts/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 1996},
   "_posts/1997-05-23-interview-famimaga-tajiri-pokemon2-secret.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1997},
+  "_posts/1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1997, "scan_type": "magazine_interview"},
   "_posts/1997-10-16-interview-gamefreak-official-red-green-staff.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1997},
   "_posts/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 1997},
   "_posts/1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1998},
@@ -366,7 +367,6 @@
   "_posts/1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 1999},
   "_posts/1999-12-01-scan-gs-guidebook-1999-developer-interview.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1999, "scan_type": "magazine_interview"},
   "_posts/1999-12-01-scan-gs-guidebook-1999-staff-zukan-journal.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1999, "scan_type": "magazine_feature"},
-  "_posts/2000-01-01-interview-2000-01-01-sunanohi-pokemon-game-kaigi.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2000},
   "_posts/2000-05-01-interview-2000-05-01-kakeru-pokemon-site-dawn.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2000},
   "_posts/2000-06-01-interview-nom-2000-kubo-masakazu-pokemon-hit.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2000},
   "_posts/2000-07-01-interview-nintendopower-gold-silver-roundtable.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2000},
