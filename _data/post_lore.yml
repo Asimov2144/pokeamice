@@ -49572,32 +49572,32 @@
       name: 七条甘春堂
       world: real
     - name: 七条甘春堂总店
-      what: 和菓子老字号总店
+      what: 和果子老字号总店
       world: real
-    - name: 京都市東山区七条
+    - name: 京都市东山区七条
       what: 总店所在地
       world: real
     - name: 京都
-      what: 京菓子产地
+      what: 京果子产地
       world: real
     pokemon:
     - name: 皮卡丘
       ndex: 25
-    - name: ピッピ
+    - name: 皮皮
       ndex: 35
     - name: 冰鬼护
       ndex: 362
-    - name: オドリドリ
+    - name: 花舞鸟
       ndex: 741
     works: []
   id: corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo
   observations:
   - anchor: 3
     seg: 2
-    text: 七条甘春堂是自江户时代起在京都设总店的老字号和菓子店
+    text: 七条甘春堂是自江户时代起在京都设总店的老字号和果子店
   - anchor: 4
     seg: 3
-    text: 京菓子分上生菓子、半生菓子、干菓子等种类
+    text: 京果子分上生果子、半生果子、干果子等种类
 2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support:
   facets:
     people: []
@@ -49646,7 +49646,7 @@
       what: 附设宝可梦咖啡馆
       world: real
     pokemon:
-    - name: チャデス
+    - name: 斯魔茶
       ndex: 1012
     - name: 来悲粗茶
       ndex: 1013
@@ -49657,10 +49657,10 @@
   observations:
   - anchor: 13
     seg: 12
-    text: 主打小物件主题是茶入和茶碗，均采用陶器制作
+    text: 主打周边主题是茶罐和茶碗，均采用陶器制作
   - anchor: 17
     seg: 16
-    text: 来悲粗茶有「凡作的样子」和「杰作的样子」两种形态
+    text: 来悲粗茶有“凡作的样子”和“杰作的样子”两种形态
   relations:
   - id: corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo
     kind: background
@@ -49704,17 +49704,15 @@
     places: []
     pokemon: []
     works:
-    - name: 宝可梦Frienda
+    - name: Pokémon FRIENDA
       slug: null
-    - name: 宝可梦战斗
+    - name: 宝可梦 战记
       slug: null
-    - name: 宝可梦战斗三连
+    - name: 宝可梦 翠欧
       slug: null
-    - name: 宝可梦三重
+    - name: 宝可梦 加傲乐
       slug: null
-    - name: 宝可梦加奥乐
-      slug: null
-    - name: 宝可梦名侦探
+    - name: Pokémon MEZASTAR
       slug: null
   id: corporate-topic-20-pokemon-frienda-arcade-history
   observations:
@@ -49727,25 +49725,25 @@
 2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos:
   facets:
     people:
-    - name: ファミ通
+    - name: Fami通
       role: speaker
-    - name: ハラ ヒュウマ
+    - name: Hyuma Hara
       role: mentioned
     - name: 竹内白州
       role: mentioned
-    - name: エンドウ キワム
+    - name: Kiwamu Endo
       role: mentioned
-    - name: イシガキ ユウタ
+    - name: Yuta Ishigaki
       role: mentioned
-    - name: タカヤナギ ヨウスケ
+    - name: Yosuke Takayanagi
       role: mentioned
-    - name: アリイ カイト
+    - name: Kaito Arii
       role: mentioned
     - name: Marco Hemantha Kaludura Silva
       role: mentioned
-    - name: キムラ ヒロフミ
+    - name: Hirofumi Kimura
       role: mentioned
-    - name: キヌガワ ユウマ
+    - name: Yuma Kinugawa
       role: mentioned
     places:
     - name: 横滨国际平和会议场
@@ -50123,17 +50121,11 @@
     - name: 竹内白州
       role: mentioned
     places:
-    - name: 天青石湖畔
+    - name: 宝蓝湖畔
       what: 新增场地
       world: game
     - name: 黄金旧发电厂
       what: 新增场地
-      world: game
-    - name: 拉普拉斯湖畔
-      what: 场地夜晚时段
-      world: game
-    - name: 黄金旧港
-      what: 一周年新营地
       world: game
     - name: 涩谷
       what: Ingress线下活动
@@ -50143,12 +50135,8 @@
       ndex: 1
     - name: 皮卡丘
       ndex: 25
-    - name: スリープ
-      ndex: 96
     - name: 鲤鱼王
       ndex: 129
-    - name: 拉普拉斯
-      ndex: 131
     - name: 卡比兽
       ndex: 143
     - name: 雷公
@@ -50160,8 +50148,6 @@
     works:
     - name: Pokémon GO
       slug: null
-    - name: 宝可梦 红·绿
-      slug: red-green
     - name: Pokémon Sleep
       slug: sleep
     - name: 跳跃吧！鲤鱼王
