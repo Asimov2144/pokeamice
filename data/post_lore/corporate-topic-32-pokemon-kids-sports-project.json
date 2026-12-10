@@ -1,0 +1,145 @@
+{
+ "id": "corporate-topic-32-pokemon-kids-sports-project",
+ "stem": "2025-02-20-corporate-topic-32-pokemon-kids-sports-project",
+ "rev": 1,
+ "built": "2026-12-11",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 26
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "闪焰王牌",
+    "ndex": 815,
+    "seg": [
+     9,
+     10,
+     17
+    ],
+    "as": [
+     "闪焰王牌"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "新叶喵",
+    "ndex": 906,
+    "seg": [
+     13,
+     14,
+     17
+    ],
+    "as": [
+     "新叶喵"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 朱·紫",
+    "slug": "scarlet-violet",
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "松冈修造",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     13
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     1,
+     3,
+     5,
+     6,
+     8,
+     10
+    ],
+    "as": [
+     "孩子们",
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     2
+    ],
+    "as": [
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     10,
+     13
+    ],
+    "as": [
+     "携手",
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     17
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     17
+    ],
+    "as": [
+     "配色"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

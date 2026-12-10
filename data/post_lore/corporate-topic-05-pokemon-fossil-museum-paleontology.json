@@ -1,0 +1,115 @@
+{
+ "id": "corporate-topic-05-pokemon-fossil-museum-paleontology",
+ "stem": "2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology",
+ "rev": 1,
+ "built": "2026-12-11",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 13
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     5
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "菊石兽",
+    "ndex": 138,
+    "seg": [
+     7
+    ],
+    "as": [
+     "菊石兽"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [],
+  "people": [
+   {
+    "name": "相场大佑",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     3,
+     5,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "三笠市立博物馆",
+    "id": "venue_22a2d60d7e",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     3,
+     4
+    ],
+    "via": "gazetteer"
+   },
+   {
+    "name": "国立科学博物馆",
+    "id": "venue_ed45f4c724",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     3
+    ],
+    "via": "gazetteer",
+    "when": "before"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     3
+    ],
+    "as": [
+     "携手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     3
+    ],
+    "as": [
+     "大主题"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

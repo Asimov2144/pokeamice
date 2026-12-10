@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1366,
+   "value": 1371,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 557,
+   "value": 562,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 612,
+   "value": 617,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1366,
+   "value": 1371,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -232,7 +232,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_ja": {
-   "value": 530,
+   "value": 535,
    "label": "原文日语",
    "label_en": "Japanese sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1363,
+   "value": 1368,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1363,
+   "value": 1368,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2306,
+   "value": 2311,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -1507,6 +1507,8 @@
   "_posts/2021-02-28-pla-first-reveal-frame-notes.md": {"kind": "long", "type_label": "文章", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2021},
   "_posts/2021-04-30-interview-famitsu-new-pokemon-snap-ishihara-suzaki.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2021},
   "_posts/2021-05-05-source-bunshun-new-pokemon-snap-suzaki.md": {"kind": "other", "type_label": "文章", "listed": true, "indexed": true, "source_lang": "ja", "year": 2021},
+  "_posts/2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2021},
+  "_posts/2021-05-27-corporate-topic-06-taiwan-7-eleven-pokemon-theme-store.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2021},
   "_posts/2021-06-12-pla-first-reveal-analysis.md": {"kind": "long", "type_label": "文章", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2021},
   "_posts/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2021},
   "_posts/2021-07-02-interview-4gamer-2021-pokemon-wonder-press.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2021},
@@ -1585,6 +1587,7 @@
   "_posts/2023-09-25-interview-tsukuba-newspaper-2023-ishihara-tsunekazu.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2023},
   "_posts/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2023},
   "_posts/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2023},
+  "_posts/2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2023},
   "_posts/2023-11-16-interview-johtotimes-2023-craig-turvey-snorlax-contest.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2023},
   "_posts/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2023},
   "_posts/2023-11-20-interview-pokemon-recruit-it.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2023},
@@ -1592,6 +1595,7 @@
   "_posts/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2023},
   "_posts/2023-12-26-interview-famitsu-project-voltage-matoba-sasaki.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2023},
   "_posts/2024-01-15-interview-pokemon-center-overseas-taipei-singapore.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
+  "_posts/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
   "_posts/2024-02-13-interview-gamefreak-message-ohmori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
   "_posts/2024-02-15-interview-pokemon-recruit-designer.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
   "_posts/2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
@@ -1624,6 +1628,7 @@
   "_posts/2024-12-30-[站点]-2025-新年快乐.md": {"kind": "other", "type_label": "文章", "listed": true, "indexed": false, "source_lang": "unknown", "year": 2024},
   "_posts/2025-01-01-[整理]-GameFreak-Development-TimeLine.md": {"kind": "other", "type_label": "文章", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2025},
   "_posts/2025-01-31-corporate-topic-31-ana-in-flight-safety-video.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
+  "_posts/2025-02-20-corporate-topic-32-pokemon-kids-sports-project.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
   "_posts/2025-02-27-kanto-trip-game-freak-pilgrimage.md": {"kind": "long", "type_label": "文章", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2025},
   "_posts/2025-03-01-za-pv2-frame-analysis.md": {"kind": "long", "type_label": "文章", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2025},
   "_posts/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
