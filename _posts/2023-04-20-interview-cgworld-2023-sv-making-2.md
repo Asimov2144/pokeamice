@@ -2,8 +2,8 @@
 layout: interview-editorial
 archive_type: interview_translation
 title: CGWORLD.jp 2023：Creatures动画师谈《宝可梦 朱·紫》动作制作
-display_title: 宝可梦朱紫动作制作幕后
-dek: Creatures动画师讲述《宝可梦 朱·紫》中宝可梦动作与表情的制作难点。
+display_title: 《宝可梦 朱·紫》动作制作幕后（Part 2）
+dek: Creatures 动画师与建模师详解《宝可梦 朱·紫》用关节还原贴图表情、60fps 重制、攻击重心转移与 360 度待机轮廓调整。
 original_title: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
 date: '2023-04-20'
 era_skin: '2026'
@@ -19,6 +19,7 @@ tags:
 - Creatures
 - 动作设计
 - 技术专题
+hero_image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/004.jpg
 publication: CGWORLD.jp（2023-04-20）
 source_kind: media_interview
 author: 若杉（CGWORLD）
@@ -44,40 +45,45 @@ entities:
 workflow:
   fetch: live
   translation: deepseek-chat
-  proofreading: pending
+  proofreading: manual-verified
   published: draft
 parallel_items:
 - original: 『ポケットモンスター スカーレット』、『ポケットモンスター バイオレット』（以下、『ポケモン S・V』）は『ポケットモンスター』シリーズの完全新作で、シリーズ初のオープンワールドを採用しています。『ポケモン S・V』の舞台であるパルデア地方に生息するたくさんのポケモンに生命を吹き込んだクリーチャーズのアニメーターの仕事を全3回にわたって若杉編集長が深掘りします。
-  translation: 《宝可梦 朱》《宝可梦 紫》（以下简称《宝可梦 朱·紫》）是《宝可梦》系列的全新作品，采用了系列首个开放世界。若杉主编将分三期深入挖掘Creatures的动画师为栖息在《宝可梦 朱·紫》舞台帕底亚地区的众多宝可梦注入生命的工作。
-  note: Creatures是一家参与宝可梦相关游戏开发与CG制作的公司。
+  translation: 《宝可梦 朱》《宝可梦 紫》（以下简称《宝可梦 朱·紫》）是《宝可梦》系列的完全新作，也是系列首次采用开放世界形式。由若杉主编执访，本系列将分三期深入探讨为帕底亚地区众多宝可梦注入生命的Creatures动画师的工作。
+  note: Creatures是一家参与宝可梦系列3D模型与动画制作等工作的公司。
 - original: ※本記事は月刊『CGWORLD + digital video』vol.296（2023年4月号）掲載の「とことん深掘り！ゲームのアニメーション PART02 ポケットモンスター スカーレット・バイオレット」を再編集したものです。
-  translation: '※本文是对月刊《CGWORLD + digital video》vol.296（2023年4月号）刊登的《彻底深挖！游戏动画 PART02 宝可梦 朱·紫》进行重新编辑后的内容。'
+  translation: '※本文重新编辑自月刊《CGWORLD + digital video》vol.296（2023年4月号）刊载的特辑《彻底深挖！游戏的动画 PART02 宝可梦 朱·紫》。'
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/001.jpeg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
+  alt: CGWORLD 远程办公创作者订阅优惠广告横幅
+  hidden: true
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/002.jpg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
+  alt: 《宝可梦 朱》《宝可梦 紫》任天堂 Switch 日版实体包装盒封面（故勒顿与密勒顿）
+  caption: 《宝可梦 朱》《宝可梦 紫》日版实体包装盒封面
 - original: 『ポケットモンスター スカーレット』
   translation: 《宝可梦 朱》
+  hidden: true
 - original: 『ポケットモンスター バイオレット』
   translation: 《宝可梦 紫》
+  hidden: true
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/003.png
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
-  caption: クリーチャーズ https://www.pokemon.co.jp/ex/sv/ja/
+  alt: Creatures 公司蓝色英文徽标
+  caption: Creatures（www.creatures.co.jp）
+  hidden: true
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/004.jpg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
-  caption: 左から、米谷由貴さん（アートチームサブマネージャー）、小野寺 瞬さん（アートチームマネージャー）、深谷 卓さん（アートチームマネージャー）
+  alt: 从左至右：Creatures 美术团队副经理米谷由贵（怀抱新叶喵玩偶）、美术团队经理小野寺瞬（怀抱润水鸭玩偶）、美术团队经理深谷卓（怀抱呆火鳄玩偶）
+  caption: 从左至右：米谷由贵（美术团队副经理）、小野寺瞬（美术团队经理）、深谷卓（美术团队经理）
 - type: heading
   level: 2
   original: テクスチャで表現していた表情を、ジョイントで再現する
-  translation: 用关节再现过去靠纹理表现的表情
+  translation: 用关节再现过去靠贴图表现的表情
 - original: テクスチャとジョイントとではフェイシャルのつくり方がけっこうちがいますよね。難しかったことはありますか？
   role: question
   speaker: CGWORLD
-  translation: 纹理和关节在面部表情的制作方式上差别很大吧。有什么困难的地方吗？
+  translation: 用贴图和用关节制作面部表情的方式差别很大吧，其中有哪些难点？
 - original: ポケモンが400種類以上もいるので、担当アニメーターによるテイストのバラツキが出ないようにするため、表情設定を参考にしながらモデラーが表情のプリセットをつくり、それを使ってもらいました。
   role: answer
   speaker: 小野寺瞬
@@ -101,30 +107,30 @@ parallel_items:
 - original: マンガやアニメ的な「く」の字型の目もジョイントだけだと再現が難しく、別の手段を考える必要がありました。
   role: answer
   speaker: 深谷卓
-  translation: 漫画、动画里那种「く」字形眼睛，仅靠关节也很难还原，必须考虑别的办法。
+  translation: 漫画和动画中常见的折线形闭眼（“＞＜”状），仅靠关节也很难还原，必须另寻办法。
 - original: 『ポケットモンスター』シリーズでは各ポケモンの個性をすごく大事にしているので、お馴染みの表情はなるべく残したくて、（株）ポケモンさんやゲームフリークさんと一緒に話し合いを重ねました。それからテクスチャで描いた「ニッコリ目」がなくなると、同じモーションでも印象がちがって見えることが多々あって、モーションをつくり直したりもしました。
   role: answer
   speaker: 米谷由贵
-  translation: 在《宝可梦》系列中，每只宝可梦的个性都备受重视，所以我们希望尽量保留大家熟悉的表情，与宝可梦公司和GAME FREAK反复进行了商讨。另外，贴图绘制的「笑眯眯眼」一旦去掉，同样的动作看起来印象也常常不同，因此我们还重做了动作。
+  translation: 在《宝可梦》系列中，每只宝可梦的个性都备受重视，所以我们希望尽量保留大家熟悉的表情，为此与株式会社宝可梦和GAME FREAK反复商讨。另外，贴图绘制的“笑眯眯眼”取消后，同样的动作往往会给人截然不同的印象，因此我们也重做了一些动作。
 - original: ヌメラとプリンのフェイシャル
   translation: 黏黏宝与胖丁的面部表情
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/005.png
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
+  alt: 黏黏宝 3D 面部表情关节绑定正面视图，显示眼部与嘴部周围的骨骼连线
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/006.png
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
-  caption: ヌメラのフェイシャル用ジョイント。目の全体を動かせるRootジョイントを設定し、目の周辺のウェイトを固めることで、全身をスケールしても目の形状が破綻しないしくみになっている
+  alt: 黏黏宝 3D 面部表情关节绑定侧面视图，展示眼周权重与 Root 关节结构
+  caption: 黏黏宝的面部表情关节（正面与侧面视图）。通过设置可整体移动眼部的 Root 关节并固定眼周权重，确保全身缩放时眼部造型也不会崩坏。
 - original: ヌメラの表情変化
   translation: 黏黏宝的表情变化
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/007.jpg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
-  caption: ダメージを受けたときのヌメラとプリンの表情。「く」の字型の目はジョイントとUVスクロールの併用で表現している。テクスチャで表現していた時代は、段階的な表情の切り替えしかできなかったが、ジョイントに変わったことで自然な目や口の開閉が可能になった。フェイシャルのジョイントを設定する際には、ポケモンごとに以下のやり取りが行われる ① ポケモンにどのような動きをさせたいのか、モーション班がモデル班に伝える。このとき、全身をスケールさせるのか、部分的にスケールさせるのか、口を大きく開けたときに身体を激しく動かすのか、といった詳細まで共有する。 ② 共有された情報を基に、モデル班がジョイントやウェイトを設定する。目の全体を動かせるRootジョイントを親にして、付けたい表情や形状に合わせ、ポケモンごとに設定内容を変えている。 ③ これまでのタイトルに登場したポケモンは、モーション班が既存のフェイシャルデータをながし込んで破綻や貫通が起こっていないかを確認し、不具合を取り除く。 ④ 完成した表情をプリセット化し、内製ツールに登録する。
+  alt: 黏黏宝与胖丁受到伤害时的 3D 面部表情渲染图，双眼均呈现折线形闭眼
+  caption: 受到伤害时黏黏宝与胖丁的表情。折线形闭眼（“＞＜”状）通过关节与 UV 滚动结合实现。过去用贴图表现表情时只能分阶段切换，改用关节后便能自然开合双眼与嘴巴。配置面部表情关节时，每只宝可梦都会按以下流程协作：① 动作组向模型组说明希望实现的动态细节（如全身缩放还是局部缩放、大张嘴时身体是否剧烈晃动等）；② 模型组据此配置关节与权重，以可整体移动眼部的 Root 关节为父级，按表情与造型逐只调整；③ 对于以往作品登场过的宝可梦，动作组会导入既有表情数据排查崩坏或穿模并修复问题；④ 将完成的表情制作成预设，登记到内部专用工具中。
 - original: 『ポケモン S・V』ではポケモンのルックも一新しており、それに伴ってシェーダも全て新しくなっています。発光ギミックや体表の模様が流動するギミックのしくみもガラッと変わっているので、そのモーションも付け直してもらいました。これまでのタイトル以上にモーション班の負荷が高いプロジェクトだったと思います。
   role: answer
   speaker: 小野寺瞬
-  translation: 《宝可梦 朱·紫》中宝可梦的外观也焕然一新，随之而来的是着色器全部更新。发光机关和体表花纹流动机关的机制也发生了巨大变化，因此这些动作也请人重新制作了。我认为这是一个比以往任何作品都给动作组带来更大负荷的项目。
+  translation: 《宝可梦 朱·紫》中宝可梦的画面风格全面更新，着色器也随之全部重写。发光特效与体表花纹流动特效的机制截然不同，因此相关动作也请动作组重新制作。我认为这是比以往作品都更考验动作组负荷的项目。
 - original: 『ポケモン S・V』の四足歩行のポケモンはこれまで以上に動きがリアルで、骨格の動きが見えるような走り方をしている点が印象的でした。これまでのタイトルに登場したポケモンの走りモーションも調整したのでしょうか？
   role: question
   speaker: CGWORLD
@@ -132,7 +138,7 @@ parallel_items:
 - original: そう感じてもらえたなら嬉しいです。本作ではオープンワールドを採用しており、シンボルエンカウントでポケモンと遭遇します。フィールド上のポケモンを遠目から確認できるので、生息している感じや、自然な動きを意識しながら仕様に合わせて調整しました。これまでのタイトルのモーションの中には30fps時代のデータもあったので、60fpsでつくり直したりもしています。
   role: answer
   speaker: 深谷卓
-  translation: 如果能有这样的感受，我很高兴。本作采用了开放世界，通过符号遭遇与宝可梦相遇。由于能在远处确认场地上的宝可梦，我们一边意识到它们栖息的感觉和自然的动作，一边配合规格进行了调整。以往作品的动作中也有30fps时代的数据，所以我们也按60fps重新制作了。
+  translation: 能有这样的感受让我很高兴。本作采用开放世界，通过明雷遇敌与宝可梦相遇。玩家从远处就能观察到场地上的宝可梦，所以我们一边注重营造栖息感与自然动态，一边按新规格做了调整。以往作品的部分动作还是30fps时代的数据，我们也以60fps重新制作了。
 - original: ナゲツケサルのモーション変更
   translation: 投掷猴的动作变更
 - original: ナゲツケサルは待機モーション時に木の実を手で持っている
@@ -172,11 +178,11 @@ parallel_items:
 - original: ニャローテの攻撃モーションから待機モーションへの遷移
   translation: 从蒂蕾喵的攻击动作到待机动作的过渡
 - original: ヒットして離脱した後、待機に戻るまでの体重移動がしっかり表現されている。この動きが入ることで、攻撃と待機のモーションの切れ目が目立たなくなるという効果もある
-  translation: 击中并离开后，直到回到待机状态为止的体重移动被很好地表现了出来。加入这个动作后，攻击与待机动作之间的衔接也变得不那么显眼。
+  translation: 命中并撤回后，直到回到待机状态为止的重心转移都表现得非常扎实。加入这一动作后，攻击与待机动作之间的衔接也显得更加自然。
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/008.png
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
-  caption: アニメーションステートの遷移を調整している専用ツールの作業画面
+  alt: 动画状态机专用工具界面截图：左侧为触发参数与开关列表，右侧为动画节点列表及下方密集的网状状态过渡关系图
+  caption: 用于调整动画状态切换的专用工具作业界面。
 - original: バトルが始まるとプレイヤーは自分のポケモンを斜め後ろから見続けることが多いですよね。退屈な画になったり、どのポケモンなのか見分けがつかなくなったりしそうで、難しいだろうと昔から思っています。
   role: question
   speaker: CGWORLD
@@ -212,59 +218,75 @@ parallel_items:
 - original: 揺れものがいっぱい付いているポケモンは難しいですね。例えばクワッスの最終進化形のウェーニバルは羽の装飾が付いていて、シルエットがゴチャゴチャしがちで苦労しました。
   role: answer
   speaker: 米谷由贵
-  translation: 有很多摇摆部件的宝可梦很难处理。比如润水鸭的最终进化形狂欢浪舞鸭带有羽毛装饰，轮廓容易变得杂乱，我们费了不少功夫。
+  translation: 带有大量摆动部件的宝可梦很难处理。比如润水鸭的最终进化形狂欢浪舞鸭带有羽毛装饰，轮廓容易显得杂乱，让我们费了不少功夫。
 - original: 正面から見ても複雑なデザインなので、後ろから見た場合の調整はかなり難しそうですね。
   role: question
   speaker: CGWORLD
-  translation: 从正面看设计也很复杂，所以从背面看时的调整应该相当困难吧。
+  translation: 从正面看设计就很复杂，从背面看时的调整想必相当困难吧。
 - original: 何回も薄目で見て、シルエットを整理していきました。
   role: answer
   speaker: 米谷由贵
-  translation: 我多次眯着眼睛看，逐步整理轮廓。
+  translation: 我多次眯起眼睛审视，一点点梳理出清晰的轮廓。
 - original: 揺れものも手付けですか？
   role: question
   speaker: CGWORLD
-  translation: 摇摆部件也是手动制作的吗？
+  translation: 摆动部件也是手动调帧制作的吗？
 - original: 手付けです。シミュレーション用のスクリプトもありますが、ほとんど使っていません。自動化も試みてはみましたが、最終的には手で見映えを調整する必要があって、導入は見送りました。
   role: answer
   speaker: 深谷卓
-  translation: 是手动制作的。虽然也有用于模拟的脚本，但几乎没用。我们也尝试过自动化，但最终需要手动调整外观，所以没有采用。
+  translation: 是手动制作的。虽然也有用于物理模拟的脚本，但几乎没用。我们也尝试过自动化，但最终仍需手工打磨视觉效果，所以没有采用。
 - original: ウェルカモとウェーニバルの待機モーション
   translation: 涌跃鸭和狂欢浪舞鸭的待机动作
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/009.jpg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
+  pair: start
+  alt: 《宝可梦 朱·紫》对战画面：从斜后方视角呈现己方涌跃鸭面对迷你芙时的待机动作
+  caption: 战斗中己方涌跃鸭的待机动作
 - original: バトル時の自分のウェルカモの待機モーション
-  translation: 战斗时己方涌跃鸭的待机动作
+  translation: 战斗中己方涌跃鸭的待机动作
+  hidden: true
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/010.jpg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける
+  pair: end
+  alt: 《宝可梦 朱·紫》对战画面：己方烈箭鹰视角下呈现对手涌跃鸭的正面待机动作
+  caption: 战斗中对手涌跃鸭的待机动作
 - original: バトル時の相手のウェルカモの待機モーション
-  translation: 战斗时对手涌跃鸭的待机动作
+  translation: 战斗中对手涌跃鸭的待机动作
+  hidden: true
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/011.jpg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける_011
+  pair: start
+  alt: 《宝可梦 朱·紫》对战画面：从斜后方视角呈现己方狂欢浪舞鸭面对雪绒蛾时的待机动作
+  caption: 战斗中己方狂欢浪舞鸭的待机动作
 - original: バトル時の自分のウェーニバルの待機モーション
-  translation: 战斗时己方狂欢浪舞鸭的待机动作
+  translation: 战斗中己方狂欢浪舞鸭的待机动作
+  hidden: true
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/012.jpg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける_012
+  pair: end
+  alt: 《宝可梦 朱·紫》对战画面：己方烈箭鹰视角下呈现对手狂欢浪舞鸭张开尾羽的正面待机动作
+  caption: 战斗中对手狂欢浪舞鸭的待机动作
 - original: バトル時の相手のウェーニバルの待機モーション
-  translation: 战斗时对手狂欢浪舞鸭的待机动作
+  translation: 战斗中对手狂欢浪舞鸭的待机动作
+  hidden: true
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/013-s.png
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける_013
+  pair: start
+  alt: 黑底渲染的狂欢浪舞鸭 3D 待机姿态正面与左侧视图，展示展开的羽饰剪影
+  caption: 狂欢浪舞鸭待机动作的正面与左侧剪影。
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/014-s.png
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける_014
-  caption: 四方向から見たウェーニバルの待機モーション。どの角度から見ても画になるよう、入念にシルエットを整理している
+  pair: end
+  alt: 黑底渲染的狂欢浪舞鸭 3D 待机姿态背面与右侧视图，展示羽饰层次与轮廓整理效果
+  caption: 从四个方向审视狂欢浪舞鸭的待机动作：团队仔细梳理了轮廓剪影，确保从任何角度看都足够上镜。
 - type: image
   image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/015.jpg
-  alt: 『ポケットモンスター スカーレット・バイオレット』メイキング［PART2］360度、どの角度から見ても画になるモーションを心がける_015
+  alt: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）杂志封面，刊载“彻底深挖！游戏的动画”特辑
+  caption: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）封面，本篇连载取材自本期游戏动画特辑。
 - original: 月刊『CGWORLD +digitalvideo』vol.296（2023年4月号）
   translation: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）
 - original: 特集：とことん深掘り！ゲームのアニメーション
-  translation: 特集：彻底深挖！游戏的动画
+  translation: 特辑：彻底深挖！游戏的动画
 - original: INTERVIEWER＿若杉 遼（CGWORLD）／Ryo Wakasugi
   translation: 采访＿若杉辽（CGWORLD）／Ryo Wakasugi
 - original: TEXT＿尾形美幸（CGWORLD）／Miyuki Ogata
@@ -274,7 +296,7 @@ parallel_items:
 - original: EDIT＿尾形美幸（CGWORLD）／Miyuki Ogata、中川裕介（CGWORLD）／Yusuke Nakagawa
   translation: 编辑＿尾形美幸（CGWORLD）／Miyuki Ogata、中川裕介（CGWORLD）／Yusuke Nakagawa
 - original: PHOTO ＿弘田 充／Mitsuru Hirota
-  translation: 摄影 ＿弘田 充／Mitsuru Hirota
+  translation: 摄影＿弘田充／Mitsuru Hirota
 series: 『ポケットモンスター スカーレット・バイオレット』メイキング
 series_part: 2
 ---

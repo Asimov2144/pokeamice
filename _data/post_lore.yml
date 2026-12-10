@@ -48007,15 +48007,11 @@
     - name: 富江慎一郎
       role: mentioned
       slug: tomie-shinichiro
-    - name: 中村光一
-      role: mentioned
     - name: 卢·拉古斯
       role: mentioned
     - name: Connor
       role: mentioned
     - name: 山本雅康
-      role: mentioned
-    - name: 山本
       role: mentioned
     places: []
     pokemon:
@@ -48030,8 +48026,6 @@
       slug: mystery-dungeon-explorers-of-sky
     - name: 宝可梦不可思议迷宫 极大之门与无限迷宫
       slug: mystery-dungeon-gates-to-infinity
-    - name: 宝可梦超级不可思议迷宫
-      slug: super-mystery-dungeon
     - name: 风来的西林
       slug: null
     - name: 弟切草
@@ -48062,7 +48056,7 @@
       slug: null
     - name: 风来的西林2
       slug: null
-    - name: 西林怪物 网猴
+    - name: 西林怪物 Netsal
       slug: null
   id: interview-seafoam-gaming-pokemon-mystery-dungeon-tomie-yamamoto
   observations:
@@ -49024,8 +49018,8 @@
     works: []
   id: interview-pokemon-recruit-data
   observations:
-  - anchor: 4
-    seg: 1
+  - anchor: 15
+    seg: 9
     text: 寺田属于应用游戏部门，并以兼任形式参加经营企划部的数据团队。
   - anchor: 16
     seg: 10
@@ -49173,8 +49167,8 @@
       ndex: 113
     - name: 暴鲤龙
       ndex: 130
-    - name: 大尾狸
-      ndex: 400
+    - name: 大牙狸
+      ndex: 399
     - name: 阿尔宙斯
       ndex: 493
     works:
@@ -49259,7 +49253,7 @@
 2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv:
   facets:
     people:
-    - name: ファミ通
+    - name: Fami通
       role: speaker
     - name: 武田绫乃
       role: speaker
@@ -49289,7 +49283,7 @@
       ndex: 25
     - name: 水伊布
       ndex: 134
-    - name: ミュウ
+    - name: 梦幻
       ndex: 151
     - name: 阿尔宙斯
       ndex: 493
@@ -49336,13 +49330,13 @@
       slug: area-zero
     - name: 吹响！上低音号
       slug: null
-    - name: 夜に駆ける
+    - name: 向夜晚奔去
       slug: null
     - name: 【我推的孩子】
       slug: null
-    - name: アイドル
+    - name: IDOL
       slug: null
-    - name: 今日、きみと息をする。
+    - name: 今天，与你一同呼吸。
       slug: null
     - name: 即使不被爱也无所谓
       slug: null
@@ -49350,9 +49344,9 @@
       slug: null
     - name: 与你划桨
       slug: null
-    - name: なんやかんや日記 京都と猫と本のこと
+    - name: 杂七杂八日记：京都、猫与书
       slug: null
-    - name: 花は咲く、修羅の如く
+    - name: 花朵绽放、如修罗一般
       slug: null
   id: interview-famitsu-2023-yoasobi-takeda-sv
   observations:
@@ -49361,7 +49355,7 @@
     text: 《宝可梦 朱·紫》2023年11月18日迎来发售1周年，同日《Biri-Biri》发行。
   - anchor: 2
     seg: 1
-    text: 《Biri-Biri》以武田绫乃执笔的短篇小说《与你雨后初晴》为原作。
+    text: 《Biri-Biri》以武田绫乃执笔的短篇小说《你与雨后》为原作。
 2024-01-15-interview-pokemon-center-overseas-taipei-singapore:
   facets:
     people:
@@ -49578,32 +49572,32 @@
       name: 七条甘春堂
       world: real
     - name: 七条甘春堂总店
-      what: 和菓子老字号总店
+      what: 和果子老字号总店
       world: real
-    - name: 京都市東山区七条
+    - name: 京都市东山区七条
       what: 总店所在地
       world: real
     - name: 京都
-      what: 京菓子产地
+      what: 京果子产地
       world: real
     pokemon:
     - name: 皮卡丘
       ndex: 25
-    - name: ピッピ
+    - name: 皮皮
       ndex: 35
     - name: 冰鬼护
       ndex: 362
-    - name: オドリドリ
+    - name: 花舞鸟
       ndex: 741
     works: []
   id: corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo
   observations:
   - anchor: 3
     seg: 2
-    text: 七条甘春堂是自江户时代起在京都设总店的老字号和菓子店
+    text: 七条甘春堂是自江户时代起在京都设总店的老字号和果子店
   - anchor: 4
     seg: 3
-    text: 京菓子分上生菓子、半生菓子、干菓子等种类
+    text: 京果子分上生果子、半生果子、干果子等种类
 2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support:
   facets:
     people: []
@@ -49652,7 +49646,7 @@
       what: 附设宝可梦咖啡馆
       world: real
     pokemon:
-    - name: チャデス
+    - name: 斯魔茶
       ndex: 1012
     - name: 来悲粗茶
       ndex: 1013
@@ -49663,10 +49657,10 @@
   observations:
   - anchor: 13
     seg: 12
-    text: 主打小物件主题是茶入和茶碗，均采用陶器制作
+    text: 主打周边主题是茶罐和茶碗，均采用陶器制作
   - anchor: 17
     seg: 16
-    text: 来悲粗茶有「凡作的样子」和「杰作的样子」两种形态
+    text: 来悲粗茶有“凡作的样子”和“杰作的样子”两种形态
   relations:
   - id: corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo
     kind: background
@@ -49710,17 +49704,15 @@
     places: []
     pokemon: []
     works:
-    - name: 宝可梦Frienda
+    - name: Pokémon FRIENDA
       slug: null
-    - name: 宝可梦战斗
+    - name: 宝可梦 战记
       slug: null
-    - name: 宝可梦战斗三连
+    - name: 宝可梦 翠欧
       slug: null
-    - name: 宝可梦三重
+    - name: 宝可梦 加傲乐
       slug: null
-    - name: 宝可梦加奥乐
-      slug: null
-    - name: 宝可梦名侦探
+    - name: Pokémon MEZASTAR
       slug: null
   id: corporate-topic-20-pokemon-frienda-arcade-history
   observations:
@@ -49733,25 +49725,25 @@
 2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos:
   facets:
     people:
-    - name: ファミ通
+    - name: Fami通
       role: speaker
-    - name: ハラ ヒュウマ
+    - name: Hyuma Hara
       role: mentioned
     - name: 竹内白州
       role: mentioned
-    - name: エンドウ キワム
+    - name: Kiwamu Endo
       role: mentioned
-    - name: イシガキ ユウタ
+    - name: Yuta Ishigaki
       role: mentioned
-    - name: タカヤナギ ヨウスケ
+    - name: Yosuke Takayanagi
       role: mentioned
-    - name: アリイ カイト
+    - name: Kaito Arii
       role: mentioned
     - name: Marco Hemantha Kaludura Silva
       role: mentioned
-    - name: キムラ ヒロフミ
+    - name: Hirofumi Kimura
       role: mentioned
-    - name: キヌガワ ユウマ
+    - name: Yuma Kinugawa
       role: mentioned
     places:
     - name: 横滨国际平和会议场
@@ -50129,17 +50121,11 @@
     - name: 竹内白州
       role: mentioned
     places:
-    - name: 天青石湖畔
+    - name: 宝蓝湖畔
       what: 新增场地
       world: game
     - name: 黄金旧发电厂
       what: 新增场地
-      world: game
-    - name: 拉普拉斯湖畔
-      what: 场地夜晚时段
-      world: game
-    - name: 黄金旧港
-      what: 一周年新营地
       world: game
     - name: 涩谷
       what: Ingress线下活动
@@ -50149,12 +50135,8 @@
       ndex: 1
     - name: 皮卡丘
       ndex: 25
-    - name: スリープ
-      ndex: 96
     - name: 鲤鱼王
       ndex: 129
-    - name: 拉普拉斯
-      ndex: 131
     - name: 卡比兽
       ndex: 143
     - name: 雷公
@@ -50166,8 +50148,6 @@
     works:
     - name: Pokémon GO
       slug: null
-    - name: 宝可梦 红·绿
-      slug: red-green
     - name: Pokémon Sleep
       slug: sleep
     - name: 跳跃吧！鲤鱼王
@@ -50442,7 +50422,7 @@
   observations:
   - anchor: 4
     seg: 3
-    text: ANA自2023年3月起参与“飞行的皮卡丘计划”
+    text: ANA自2023年3月起参与“飞翔皮卡丘计划”
   - anchor: 12
     seg: 11
     text: 怪力因体型无法容纳经济舱座位，改在商务舱担任安装肩带
@@ -50499,7 +50479,7 @@
       ndex: 4
     - name: 杰尼龟
       ndex: 7
-    - name: ピカチュウ
+    - name: 皮卡丘
       ndex: 25
     - name: 米立龙
       ndex: 978
@@ -50508,8 +50488,8 @@
     works:
     - name: 宝可梦 红·绿
       slug: red-green
-    - name: ポケットモンスター X・Y
-      slug: null
+    - name: 宝可梦 X·Y
+      slug: x-y
   id: corporate-topic-34-pokemon-cafe-hospitality-experience
   observations:
   - anchor: 4
@@ -50547,14 +50527,14 @@
     text: 资格制度与考试始于2015年
   - anchor: 19
     seg: 18
-    text: 2024年此类活动在全国举办2000次以上，累计超1万名官方评定参与
+    text: 2024年此类活动在全国举办2000次以上，累计超1万名公认裁判参与
 2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video:
   facets:
     people:
     - name: 下川尚子
       role: mentioned
     places:
-    - name: 久留米大学医学部脳神経外科講座
+    - name: 久留米大学医学部脑神经外科教研室
       what: 提供评论的机构
       world: real
     pokemon:
@@ -50567,9 +50547,7 @@
     - name: 树才怪
       ndex: 185
     works:
-    - name: POKETOON
-      slug: null
-    - name: 儿童MRI检查说明视频宝可梦版「和宝可梦一起看看MRI检查吧！」
+    - name: 儿童MRI检查说明视频宝可梦版“和宝可梦一起看看MRI检查吧！”
       slug: null
   id: corporate-topic-37-pediatric-mri-pokemon-preparation-video
   observations:
@@ -50584,7 +50562,7 @@
     people: []
     places:
     - name: 宝可梦公园
-      what: 期间限定的主题乐园
+      what: 常设社区主题公园
       world: real
     - name: 福岛县
       what: 吉利蛋公园所在地
@@ -50608,15 +50586,15 @@
       ndex: 74
     - name: 呆呆兽
       ndex: 79
-    - name: イワーク
+    - name: 大岩蛇
       ndex: 95
     - name: 吉利蛋
       ndex: 113
-    - name: プテラ
+    - name: 化石翼龙
       ndex: 142
     - name: 水水獭
       ndex: 501
-    - name: チゴラス
+    - name: 宝宝暴龙
       ndex: 696
     works: []
   id: corporate-topic-38-pokemon-parks-community-playground
@@ -50630,7 +50608,7 @@
 2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda:
   facets:
     people:
-    - name: 読売新聞
+    - name: 读卖新闻
       role: speaker
     - name: 增田顺一
       role: speaker
@@ -50645,7 +50623,7 @@
     - name: 宝可梦森林
       what: 园区区域
       world: real
-    - name: 卡雅茨利镇
+    - name: 草纱镇
       what: 园区区域
       world: real
     - name: 友好商店
@@ -50697,7 +50675,7 @@
     pokemon:
     - name: 皮卡丘
       ndex: 25
-    - name: ラプラス
+    - name: 拉普拉斯
       ndex: 131
     - name: 百变怪
       ndex: 132
@@ -50755,17 +50733,17 @@
     people:
     - name: 米原善成
       role: mentioned
-    - name: きのしたちひろ
+    - name: 木下千寻
       role: mentioned
     places: []
     pokemon:
     - name: 妙蛙种子
       ndex: 1
-    - name: ナッシー
+    - name: 椰蛋树
       ndex: 103
     - name: 小笃儿
       ndex: 731
-    - name: 卡璞・哞哞
+    - name: 卡璞·哞哞
       ndex: 787
     works:
     - name: 宝可梦生态图鉴
@@ -50776,8 +50754,6 @@
       slug: red-green
     - name: 宝可梦 朱·紫
       slug: scarlet-violet
-    - name: ポケットモンスター スカーレット
-      slug: null
   id: corporate-topic-41-pokemon-ecology-illustrated-book
   observations:
   - anchor: 5
@@ -50789,10 +50765,6 @@
 2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin:
   facets:
     people:
-    - name: 莉可
-      role: mentioned
-    - name: 罗伊
-      role: mentioned
     - name: 林宥嘉
       role: mentioned
     places:
@@ -50844,8 +50816,6 @@
     pokemon:
     - name: 呆呆兽
       ndex: 79
-    - name: クラブ
-      ndex: 98
     - name: 基拉祈
       ndex: 385
     works:
@@ -50862,14 +50832,14 @@
 2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii:
   facets:
     people:
-    - name: 森井ユカ
+    - name: 森井由佳
       role: mentioned
     places: []
     pokemon:
     - name: 百变怪
       ndex: 132
-    - name: 胖丁
-      ndex: 39
+    - name: 皮皮
+      ndex: 35
     works:
     - name: 宝可梦卡牌
       slug: null
@@ -50946,8 +50916,6 @@
       slug: trading-card-game-pocket
     - name: 宝可梦 钻石·珍珠
       slug: diamond-pearl
-    - name: ポケポケ
-      slug: null
   id: interview-creatures-recruit-sound-creator
   observations:
   - anchor: 2
@@ -51125,28 +51093,22 @@
   facets:
     people: []
     places:
-    - name: 新镇
+    - name: 思巧镇
       what: 游戏舞台
       world: game
     pokemon:
-    - name: ピカチュウ
+    - name: 皮卡丘
       ndex: 25
     - name: 海豹球
       ndex: 363
-    - name: ニャビー
+    - name: 火斑喵
       ndex: 725
-    - name: 伽勒尔喵喵
-      ndex: 52
     works:
     - name: Pokémon Friends
       slug: friends
     - name: Pokémon Smile
       slug: smile
-    - name: Think!Think!（シンクシンク）
-      slug: null
-    - name: 宝可梦朋友
-      slug: null
-    - name: ニャビーのぼうけん
+    - name: Think!Think!
       slug: null
   id: corporate-topic-48-pokemon-friends-brain-training-wonderlab
   observations:
@@ -51217,7 +51179,7 @@
 2026-02-16-interview-famitsu-2026-pokopia:
   facets:
     people:
-    - name: ファミ通
+    - name: Fami通
       role: speaker
     - name: 大森滋
       role: speaker
@@ -51290,7 +51252,7 @@
       what: 宝可梦中心东北所在地
       world: real
     pokemon:
-    - name: ピカチュウ
+    - name: 皮卡丘
       ndex: 25
     - name: 电龙
       ndex: 181
@@ -51312,7 +51274,7 @@
 2026-03-25-interview-famitsu-2026-champions-hoshino-1:
   facets:
     people:
-    - name: 質問者
+    - name: 提问者
       role: speaker
     - kind: staff
       name: 星野正昭
@@ -51446,9 +51408,7 @@
       ndex: 5
     - name: 喷火龙
       ndex: 6
-    - name: クラブ
-      ndex: 98
-    - name: ミュウ
+    - name: 梦幻
       ndex: 151
     - name: 洛奇亚
       ndex: 249
@@ -51623,7 +51583,7 @@
       slug: sword-shield
     - name: 宝可梦 朱·紫
       slug: scarlet-violet
-    - name: 宝可梦 风与浪
+    - name: 宝可梦 风与波
       slug: null
     - name: 宝可梦 红宝石·蓝宝石
       slug: ruby-sapphire
@@ -51663,9 +51623,6 @@
     places:
     - name: 棱镜塔
       what: 阴影被排除的建筑
-      world: game
-    - name: 皇家骑士
-      what: 夜间出入的场所
       world: game
     - name: 密阿雷市
       what: 游戏舞台城市
@@ -51803,7 +51760,7 @@
 2026-08-20-interview-famitsu-2026-champions-hoshino-2:
   facets:
     people:
-    - name: 質問者
+    - name: Fami通
       role: speaker
     - kind: staff
       name: 星野正昭
@@ -51819,7 +51776,7 @@
       role: mentioned
     - name: 白秋
       role: mentioned
-    - name: 桃月なしこ
+    - name: 桃月梨子
       role: mentioned
     - name: 小杉怜子
       role: mentioned
@@ -52219,19 +52176,17 @@
     people: []
     places:
     - name: 能登町宇出津
-      what: ごいた发祥地
+      what: Goita发祥地
       world: real
     - name: 石川县
-      what: ごいた诞生地
+      what: Goita诞生地
       world: real
     - name: 能登
-      what: ごいた流传地区
+      what: Goita流传地区
       world: real
     pokemon: []
     works:
-    - name: 宝可梦ごいた
-      slug: null
-    - name: 宝可梦 ごいた
+    - name: Pokémon GOITA
       slug: null
   id: corporate-topic-54-noto-goita-traditional-game-revival
   observations:
@@ -52355,9 +52310,7 @@
       slug: null
     - name: 伊哈托夫物语
       slug: null
-    - name: 宝可梦XD 暗之旋风黑暗洛奇亚
-      slug: null
-    - name: 宝可梦特罗泽
+    - name: 宝可梦益智方块
       slug: null
     - name: 黄铁镇
       slug: null
@@ -52439,28 +52392,26 @@
 2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori:
   facets:
     people:
-    - name: 電ファミ
+    - name: 电Fami
       role: speaker
     - name: 大森滋
       role: speaker
       slug: ohmori-shigeru
-    - name: 南野（あき）
+    - name: 南野Aki
       role: mentioned
-    - name: 田尻
+    - name: 田尻智
       role: mentioned
-    - name: 增田（顺一）
+    - name: 增田顺一
       role: mentioned
     - name: TAITAI
       role: mentioned
-    - name: ジスロマ
+    - name: 吉斯洛马
       role: mentioned
     places:
     - name: 北海道
       what: 游戏内派遣雨女的地区
       world: game
-    pokemon:
-    - name: プリン
-      ndex: 39
+    pokemon: []
     works:
     - name: Pokémon Pokopia
       slug: pokopia
@@ -52468,7 +52419,7 @@
       slug: oras
     - name: 宝可梦 红·绿
       slug: red-green
-    - name: 雨のちハレ女
+    - name: 雨后晴女
       slug: null
     - name: 美少女梦工场
       slug: null
@@ -52488,7 +52439,7 @@
   observations:
   - anchor: 20
     seg: 19
-    text: 大森滋称《ぽこ あ ポケモン》与《雨のちハレ女》是同时推进开发的作品
+    text: 大森滋称《Pokémon Pokopia》与《雨后晴女》是同时推进开发的作品
   - anchor: 150
     seg: 149
     text: 大森滋称把魔法少女称为“晴女”时，企划成形，一切统合起来

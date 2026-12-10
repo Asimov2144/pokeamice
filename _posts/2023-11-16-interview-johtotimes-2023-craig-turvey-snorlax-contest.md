@@ -26,7 +26,7 @@ publication: Johto Times（2023-11-16）
 source_kind: media_interview
 interviewer: Johto Times
 interviewee: Craig Turvey（威世智宣传卡 No.49 卡比兽插画作者）；另有 SailorClef、Khym Villacrusis
-translator: PokeAmice（对照英文原文逐段翻译，待人工校对）
+translator: PokeAmice（对照英文原文逐段翻译并人工校对）
 original_lang: en
 translation_lang: zh-CN
 source:
@@ -47,7 +47,7 @@ entities:
 workflow:
   fetch: live
   translation: manual
-  proofreading: pending
+  proofreading: manual-verified
   published: draft
 parallel_items:
 - original: Between February 10th and March 21st 2002, Wizards of the Coast held a contest where Pokémon League participants could create a Snorlax card and submit it for consideration. The winning entry would be produced as an official Pokémon promo card and given out to all Pokémon TCG League participants in its eighth season. From around April 8th 2002, twenty entries were randomly selected and added to the Wizards of the Coast website, where web users could vote on their favourite card, based on specific criteria, such as originality, creativity, overall presentation and drawing ability. The winner of that contest was Craig Turvey, who we are delighted to be interviewing here on Johto Times!
@@ -199,14 +199,14 @@ parallel_items:
   translation: 我觉得我的作品并不算好，而且是截止前一晚用一元店买的彩色铅笔画的。我记得另一张真的画得不错、我觉得有希望夺冠的，是两只卡比兽在相扑。我记得好像每天可以投一次票，因为我还在自己的网站上发帖求大家去给我投票。那时我大概 15 岁？看到自己的作品在名单上时，我真的哭了。印象中投票更像是打分，不是“这张该不该赢”，而是从 1 到 5 打分。投票页面总是加载不出下面的那些作品，而最后获胜的那张就排在最上面。
 - original: I also spoke to Khym Villacrusis (also known as Gym Leader Khym), who ran a Pokémon TCG League in 2002 and participated in the Create-a-Snorlax Pokémon Card Contest, along with his brother Bryan and his now wife, but didn’t qualify as finalists. He told me that inside one of the monthly league kits, there were materials for the Snorlax Create-a-Card Contest for League members. It came with an oversized blank Pokémon card frame to use for submissions. He handed them out to other members of the League, and a handful of them showed interest.
   speaker: Johto Times
-  translation: 我还采访了 Khym Villacrusis（又名“道馆馆主 Khym”）。2002 年他在主持一个宝可梦集换式卡牌联盟，和弟弟 Bryan、以及现在的妻子一起参加了这次比赛，但都没能入围。他告诉我，某一期每月寄来的联盟物资包里附有给联盟成员的“设计你的卡比兽卡”比赛材料，还配了一张放大的空白宝可梦卡框用来投稿。他把材料分给联盟里的其他成员，有几个人表示了兴趣。
+  translation: 我还采访了 Khym Villacrusis（又名“道馆馆主 Khym”）。2002 年他在主持一个宝可梦集换式卡牌联盟，和兄弟 Bryan、以及现在的妻子一起参加了这次比赛，但都没能入围。他告诉我，某一期每月寄来的联盟物资包里附有给联盟成员的“设计你的卡比兽卡”比赛材料，还配了一张放大的空白宝可梦卡框用来投稿。他把材料分给联盟里的其他成员，有几个人表示了兴趣。
 - original: Khym expressed how interested he was in drawing, but until this point only his family had seen his creations. At the time, he thought to himself how amazing it would be to have an actual Pokémon card with his name on it, and so he entered the contest along with his brother and his friend at the time. He wasn't sure what the judges would be looking for in an entry, so he just focused on what would make sense for Snorlax. Kyhm drew Snorlax using an Earthquake attack, because he thought it would be cool if the card art portrayed the listed card attack. He also made one of Snorlax sleeping and one of him eating. The final card he drew was in the spirit of the Imakuni? cards, with a Snorlax strategising over his hand playing the actual Pokémon TCG, breaking the fourth wall.
   speaker: Johto Times
-  translation: Khym 说他一直很喜欢画画，但在那之前只有家人看过他的作品。当时他心想，要是能有一张印着自己名字的真正宝可梦卡该多棒，于是和弟弟、还有当时的女朋友一起参加了比赛。他不知道评委会看重什么，就只专注于怎样画才符合卡比兽。他画了卡比兽使出“地震”的样子，因为他觉得卡面插画如果能表现卡上写的招式会很酷。他还画了一张卡比兽睡觉的、一张卡比兽吃东西的。他画的最后一张则是今国？卡的路数：一只卡比兽对着手里的牌冥思苦想，在玩真正的宝可梦卡牌，打破了第四面墙。
+  translation: Khym 说他一直很喜欢画画，但在那之前只有家人看过他的作品。当时他心想，要是能有一张印着自己名字的真正宝可梦卡该多棒，于是和兄弟、还有当时的朋友一起参加了比赛。他不知道评委会看重什么，就只专注于怎样画才符合卡比兽。他画了卡比兽使出“地震”的样子，因为他觉得卡面插画如果能表现卡上写的招式会很酷。他还画了一张卡比兽睡觉的、一张卡比兽吃东西的。他画的最后一张则是今国？卡的路数：一只卡比兽对着手里的牌冥思苦想，在玩真正的宝可梦卡牌，打破了第四面墙。
   note: 今国？（イマクニ？）是宝可梦卡牌早期的搞笑系卡牌角色，卡面常以打破常规的方式出现。原文 Khym 与 Kyhm 两种拼法混用，指同一人。
 - original: Kyhm's wife submitted a Snorlax holding a parasol under a sakura tree, and his brother submitted some art of Snorlax taking a swim. Since each art piece had to be mailed in to Wizards of the Coast, photographs of the art were taken with a digital camera. Khym didn't hear anything about the contest until league kits arrived with Craig Turvey's winning card as the league promo.
   speaker: Johto Times
-  translation: Khym 的妻子投的是一只在樱花树下撑着阳伞的卡比兽，他弟弟投的是卡比兽游泳的画。因为每件作品都得邮寄给威世智，他们先用数码相机给原画拍了照。此后 Khym 一直没听到比赛的消息，直到联盟物资包寄到，里面的联盟宣传卡正是 Craig Turvey 的获胜作品。
+  translation: Khym 的妻子投的是一只在樱花树下撑着阳伞的卡比兽，他兄弟投的是卡比兽游泳的画。因为每件作品都得邮寄给威世智，他们先用数码相机给原画拍了照。此后 Khym 一直没听到比赛的消息，直到联盟物资包寄到，里面的联盟宣传卡正是 Craig Turvey 的获胜作品。
 - original: Kyhm was able to send over all six of the art pieces that he still has, but unfortunately the Snorlax with the parasol was only a thumbnail. I was able to locate the sixth image through my research.
   speaker: Johto Times
   translation: Khym 把他手上还留着的六件作品都发给了我，可惜撑阳伞的那张卡比兽只有一张缩略图。第六张图是我在调查中另外找到的。
