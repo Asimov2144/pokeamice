@@ -65,7 +65,7 @@
     color: var(--form-soft);
     font-weight: 600;
   }
-  .ed-topic-nav > summary span { margin-left: 6px; font-size: 11px; }
+  .ed-topic-nav > summary span { margin-left: 6px; font-size: 12px; }
   .ed-topic-nav ol {
     display: flex;
     flex-wrap: wrap;
@@ -87,6 +87,11 @@
     outline: 2px solid var(--form-accent);
     outline-offset: 4px;
   }
+
+  /* A chapter with a title is the only signpost in an interview, so it stands
+     well clear of the 22-24px between turns. A question without one is a turn
+     and keeps the closer spacing each form sets below. */
+  &:not(.ed--form-narrative) .ed-chapter:has(.ed-chapter__title) { margin-top: 48px; }
 
   /* Single-speaker conversation: the question is a turn, not a chapter banner. */
   &.ed--form-conversation {

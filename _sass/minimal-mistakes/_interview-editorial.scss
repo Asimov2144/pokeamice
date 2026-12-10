@@ -18,10 +18,12 @@
 
 $ed-ink: #14171c;
 $ed-ink-soft: #4b535e;
-$ed-ink-faint: #8b929c;
+$ed-ink-faint: #5b6470;      /* small text: 6:1 on paper */
+$ed-grey: #8b929c;           /* 3.1:1 on paper: lines and marks, and small text on the dark ground */
 $ed-rule: #e2e5ea;
 $ed-paper: #ffffff;
-$ed-sun: #ff6a1f;          /* Solgaleo's cover orange */
+$ed-sun: #ff6a1f;          /* Solgaleo's cover orange: bars and rules, and text on the dark ground */
+$ed-sun-text: #c2410c;     /* the same orange where it is read on paper, 5.2:1 */
 $ed-moon: #3b5bdb;         /* Lunala's cover blue */
 $ed-display: "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
 $ed-text: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
@@ -136,23 +138,23 @@ $ed-measure: 704px;
     flex-wrap: wrap;
     gap: 0 10px;
     margin: 0 0 22px;
-    color: $ed-sun;
+    color: $ed-sun-text;
     font-family: $ed-display;
     font-size: 12px;
     font-weight: 700;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
   }
 
-  .ed-kicker > span + span::before { content: "/"; margin-right: 10px; color: $ed-ink-faint; font-weight: 400; }
+  .ed-kicker > span + span::before { content: "/"; margin-right: 10px; color: $ed-grey; font-weight: 400; }
 
   .ed-title {
     margin: 0 0 18px;
     font-family: $ed-display;
-    font-size: clamp(30px, 4.2vw, 46px);
+    font-size: clamp(28px, 4.2vw, 40px);
     font-weight: 800;
-    letter-spacing: -0.015em;
-    line-height: 1.15;
+    letter-spacing: 0;           /* a Han glyph fills its box; tightening only suits Latin */
+    line-height: 1.32;
     color: $ed-ink;
   }
 
@@ -215,6 +217,9 @@ $ed-measure: 704px;
   .ed-meta a { color: $ed-moon; text-decoration: none; }
   .ed-meta a:hover { text-decoration: underline; }
 
+  /* a guest's romanised name is 0.88em of whatever line it sits in; not under 12px */
+  .person-romanized { font-size: max(12px, 0.88em); }
+
   /* ---- hero ----------------------------------------------------------- */
   .ed-hero {
     display: block;
@@ -238,8 +243,8 @@ $ed-measure: 704px;
     margin-block-start: 9px;
     margin-inline: auto;
     max-inline-size: 62ch;
-    font-size: 11px;
-    line-height: 1.5;
+    font-size: 13px;
+    line-height: 1.6;
     color: $ed-ink-faint;
     text-align: center;
   }
@@ -333,6 +338,8 @@ $ed-measure: 704px;
     font-size: 17px;
   }
 
+  .ed[data-era-skin="2014"]:not(.ed--scan, .ed--technical) .ed-body { line-height: 1.8; }   /* the other eras state their own */
+
   /* The turns keep .parallel-text__cell* for the shared script, and the
      other layout's stylesheet has unscoped base rules on those classes -
      0.72rem type, its own ink, a hidden toggle. Two classes here outrank
@@ -418,7 +425,7 @@ $ed-measure: 704px;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.08em;
-    color: $ed-sun;
+    color: $ed-sun-text;
   }
 
   .ed-chapter__title {
@@ -426,8 +433,8 @@ $ed-measure: 704px;
     font-family: $ed-display;
     font-size: 23px;
     font-weight: 800;
-    letter-spacing: -0.01em;
-    line-height: 1.25;
+    letter-spacing: 0;
+    line-height: 1.4;
     color: $ed-ink;
   }
 
@@ -446,7 +453,7 @@ $ed-measure: 704px;
     font-weight: 800;
     letter-spacing: 0.04em;
     line-height: 1.2;
-    color: $ed-sun;
+    color: $ed-sun-text;
   }
 
   .ed-turn__who::before {
@@ -479,7 +486,7 @@ $ed-measure: 704px;
     font-size: 21px;
     font-weight: 700;
     line-height: 1.4;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
   }
 
   /* ---- original text: a tag in the margin, opening under the paragraph */
@@ -501,12 +508,12 @@ $ed-measure: 704px;
     min-width: 24px;
     min-height: 24px;
     padding: 2px 5px;
-    border: 1px solid $ed-ink-faint;
+    border: 1px solid $ed-grey;
     border-radius: 3px;
     background: $ed-paper;
     color: $ed-ink-soft;
     font-family: $ed-display;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.06em;
     line-height: 1;
@@ -547,7 +554,7 @@ $ed-measure: 704px;
     font-family: $ed-display;
     font-size: clamp(24px, 3.4vw, 36px);
     font-weight: 800;
-    letter-spacing: -0.015em;
+    letter-spacing: 0;
     line-height: 1.25;
     color: $ed-ink;
   }
@@ -567,7 +574,7 @@ $ed-measure: 704px;
     padding: 3px 4px;
     border: 0;
     background: none;
-    color: $ed-sun;
+    color: $ed-sun-text;
     font-size: 0.85em;
     vertical-align: super;
     line-height: 1.15;
@@ -598,7 +605,7 @@ $ed-measure: 704px;
   .ed-epilogue h2 {
     margin: 0 0 10px;
     font-family: $ed-display;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -634,7 +641,7 @@ $ed-measure: 704px;
 
   .ed-appendix__eyebrow {
     font-family: $ed-display;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -719,7 +726,7 @@ $ed-measure: 704px;
     border: 1px solid $ed-rule;
     border-radius: 999px;
     font-family: $ed-display;
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.5;
     color: $ed-ink-soft;
   }
@@ -750,7 +757,7 @@ $ed-measure: 704px;
   }
 
   .ed-archive__record > summary::-webkit-details-marker { display: none; }
-  .ed-archive__record > summary::after { content: " ▸"; color: $ed-ink-faint; }
+  .ed-archive__record > summary::after { content: " ▸"; color: $ed-grey; }
   .ed-archive__record[open] > summary::after { content: " ▾"; }
 
   .ed-archive .parallel-archive-record__grid {
@@ -760,7 +767,7 @@ $ed-measure: 704px;
     margin: 16px 0 0;
   }
 
-  .ed-archive dt { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: $ed-ink-faint; }
+  .ed-archive dt { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: $ed-ink-faint; }
   .ed-archive dd { margin: 2px 0 0; color: $ed-ink; }
   .ed-archive .resource-card { margin-top: 16px; }
   .ed-archive .parallel-archive-route { margin-top: 19px; display: flex; gap: 16px; flex-wrap: wrap; }
@@ -790,16 +797,16 @@ $ed-measure: 704px;
   }
 
   .ed-contents__summary::-webkit-details-marker { display: none; }
-  .ed-contents__summary::after { content: "▸"; margin-left: auto; color: $ed-ink-faint; }
+  .ed-contents__summary::after { content: "▸"; margin-left: auto; color: $ed-grey; }
   .ed-contents[open] .ed-contents__summary::after { content: "▾"; }
 
   .ed-contents__eyebrow,
   .ed-related__eyebrow {
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: $ed-sun;
+    color: $ed-sun-text;
   }
 
   .ed-contents__list {
@@ -830,7 +837,7 @@ $ed-measure: 704px;
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 0.06em;
-    color: $ed-sun;
+    color: $ed-sun-text;
   }
 
   .ed-contents__list a { color: $ed-ink; text-decoration: none; }
@@ -857,10 +864,10 @@ $ed-measure: 704px;
     display: block;
     margin-bottom: 4px;
     font-family: $ed-display;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.1em;
-    color: $ed-sun;
+    color: $ed-sun-text;
   }
 
   .ed-series-nav__title {
@@ -877,7 +884,7 @@ $ed-measure: 704px;
 
   .ed-series-nav__pos {
     font-family: $ed-display;
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     white-space: nowrap;
     color: $ed-ink-faint;
@@ -899,7 +906,7 @@ $ed-measure: 704px;
     font-family: $ed-display;
     font-size: 18px;
     font-weight: 800;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     color: $ed-ink;
   }
 
@@ -915,7 +922,7 @@ $ed-measure: 704px;
     color: $ed-ink-soft;
   }
 
-  .ed-related__head small { margin-left: 6px; font-size: 11px; font-weight: 400; letter-spacing: 0.02em; text-transform: none; color: $ed-ink-faint; }
+  .ed-related__head small { margin-left: 6px; font-size: 12px; font-weight: 400; letter-spacing: 0.02em; text-transform: none; color: $ed-ink-faint; }
 
   .ed-series {
     margin: 0;
@@ -947,8 +954,8 @@ $ed-measure: 704px;
   }
 
   .ed-series__item.is-current { font-weight: 700; }
-  .ed-series__item.is-current::before { color: $ed-sun; }
-  .ed-series__item.is-current .ed-series__link::after { content: " · 本篇"; font-weight: 400; font-size: 11px; color: $ed-sun; }
+  .ed-series__item.is-current::before { color: $ed-sun-text; }
+  .ed-series__item.is-current .ed-series__link::after { content: " · 本篇"; font-weight: 400; font-size: 12px; color: $ed-sun-text; }
   .ed-series__link { color: $ed-ink; text-decoration: none; }
   a.ed-series__link:hover { color: $ed-moon; text-decoration: underline; }
 
@@ -977,11 +984,11 @@ $ed-measure: 704px;
 
   .ed-related__kicker {
     font-family: $ed-display;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: $ed-sun;
+    color: $ed-sun-text;
   }
 
   .ed-related__name {
@@ -989,7 +996,7 @@ $ed-measure: 704px;
     font-size: 14px;
     font-weight: 700;
     line-height: 1.4;
-    letter-spacing: -0.005em;
+    letter-spacing: 0;
     overflow: hidden;
     display: -webkit-box;
     -webkit-line-clamp: 3;
@@ -1078,6 +1085,9 @@ $ed-measure: 704px;
     .ed-em--green { color: #6be074; }
     .ed-em--navy { color: #93b4ff; }
     .ed-em--orange { color: #ff965a; }
+    /* the paper-side greys and oranges are too dark here */
+    .ed-tools__label, .ed-meta, .ed-hero figcaption, .ed-figure figcaption, .ed-pull footer, .ed-epilogue h2, .ed-appendix__eyebrow, .ed-appendix__intro a, .ed-appendix__source, .ed-appendix__meta, .ed-archive dt, .ed-series-nav__pos, .ed-related__head small, .ed-series__item::before { color: $ed-grey; }
+    .ed-kicker, .ed-chapter__num, .ed-turn__who, .ed-note, .ed-contents__eyebrow, .ed-related__eyebrow, .ed-contents__list li::before, .ed-series-nav__label, .ed-series__item.is-current::before, .ed-series__item.is-current .ed-series__link::after, .ed-related__kicker { color: $ed-sun; }
   }
 
   &:has(.ed[data-reading-theme="dark"]) { background: #0f1115; }
@@ -1109,7 +1119,7 @@ $ed-measure: 704px;
     display: block;
     margin-top: 2px;
     opacity: 0.62;
-    font-size: 0.92em;
+    font-size: max(12px, 0.92em);
     line-height: 1.5;
   }
 
