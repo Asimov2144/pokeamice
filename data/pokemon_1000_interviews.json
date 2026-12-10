@@ -34590,5 +34590,54 @@
     "status": "imported",
     "era_skin": "1999",
     "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1651",
+    "title": "ゲーム会議 1997：GAME FREAK 四人座谈——为交换而生的《宝可梦》与《宝可梦2》的构想",
+    "original_title": "『ポケットモンスター』開発者インタビュー — これからも、子供が楽しめる親切なゲームを作りたい（特集「ポケモン」が変えたデータトレードゲームの可能性）",
+    "url": "https://x.com/moa151/status/1613490934079160326",
+    "archive_url": "https://gallery.pokeamice.com/scan-archive/game-kaigi-1997-09-gamefreak-roundtable/pages/Cover.jpg",
+    "date": "1997-08-20",
+    "people": [
+      "杉森建",
+      "森本茂树",
+      "增田顺一",
+      "太田健程"
+    ],
+    "interviewees": [
+      "杉森建",
+      "森本茂树",
+      "增田顺一",
+      "太田健程"
+    ],
+    "generation": "Gen 1",
+    "language": "JA",
+    "outlet": "ゲーム会議 1997年8月号 Vol.9（新紀元社）",
+    "type": "magazine_scan",
+    "tags": [
+      "访谈",
+      "Game Freak",
+      "ゲーム会議",
+      "宝可梦 红·绿",
+      "宝可梦 金·银",
+      "杉森建",
+      "森本茂树",
+      "增田顺一",
+      "太田健程",
+      "系统设计",
+      "通信功能",
+      "角色设计",
+      "音乐制作",
+      "开发流程",
+      "扫描存档"
+    ],
+    "summary": "1997年8月《游戏会议》座谈，GAME FREAK的杉森建、森本茂树、增田顺一、太田健程回顾《宝可梦 红·绿》的开发：为促成交换而分《红》《绿》两版、二选一事件与伊布进化、交换后经验值1.5倍、图鉴需保留两段进化的中间形态；杉森谈按属性与现实中生物设计角色，增田称作曲45首并谈叫声制作；还谈及《宝可梦2》的雌雄与生蛋、盒子管理与《1》数据联动，以及64与64DD的可能性。",
+    "post_file": "_posts/1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable.md",
+    "imported_post_path": "_posts/1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable.md",
+    "file_path": "_posts/1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable.md",
+    "imported_post_slug": "scan-game-kaigi-1997-09-gamefreak-roundtable",
+    "status": "imported",
+    "era_skin": "1997",
+    "content_tier": "verbatim_bilingual"
   }
 ]

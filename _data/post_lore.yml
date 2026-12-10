@@ -345,11 +345,11 @@
     title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
     url: //interview-gamefreak-official-red-green-staff/
     why: 同为1997年GAME FREAK初代主创访谈，田尻智谈宝可梦2构想
-  - id: interview-2000-01-01-sunanohi-pokemon-game-kaigi
+  - id: scan-game-kaigi-1997-09-gamefreak-roundtable
     kind: same-occasion
     label: 同一件事的另一种说法
-    title: 《游戏会议》Vol.9（1997年8月）宝可梦特辑纪要：GAME FREAK 座谈会、田尻智访谈与通信专栏
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-2000-01-01-sunanohi-pokemon-game-kaigi/
+    title: ゲーム会議 1997：GAME FREAK 四人座谈——为交换而生的《宝可梦》与《宝可梦2》的构想
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-game-kaigi-1997-09-gamefreak-roundtable/
     why: 同为1997年杂志宝可梦特辑，含GAME FREAK座谈与田尻访谈
   - id: scan-shodai-zukan-1996-staff-interview
     kind: background
@@ -363,6 +363,48 @@
     title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
     url: //interview-nom-genesis-gamefreak/
     why: 同为初代红绿开发秘史访谈，杉森增田回顾
+1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable:
+  facets:
+    people:
+    - name: 森本茂树
+      role: speaker
+      slug: morimoto-shigeki
+    - name: 杉森建
+      role: speaker
+      slug: sugimori-ken
+    - name: 太田健程
+      role: speaker
+      slug: ota-takenori
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 皮卡丘
+      ndex: 25
+    - name: 尼多兰
+      ndex: 29
+    - name: 蚊香蝌蚪
+      ndex: 60
+    - name: 霹雳电球
+      ndex: 100
+    - name: 飞腿郎
+      ndex: 106
+    - name: 快拳郎
+      ndex: 107
+    - name: 吉利蛋
+      ndex: 113
+    - name: 卡比兽
+      ndex: 143
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 金·银
+      slug: gold-silver
+  id: scan-game-kaigi-1997-09-gamefreak-roundtable
+  observations: []
 1997-10-16-interview-gamefreak-official-red-green-staff:
   facets:
     people:
@@ -460,11 +502,11 @@
     title: 初代宝可梦黎明期杂志报道整理（1995–2000）：田尻智谈〈宝可梦2〉早期构想、红绿开发秘话与裕木奈江特别对谈
     url: /developer-interviews/official-archives/interview-famimaga-tajiri-pokemon2-secret/
     why: 同为1997年前后杂志对初代主创的访谈整理
-  - id: interview-2000-01-01-sunanohi-pokemon-game-kaigi
+  - id: scan-game-kaigi-1997-09-gamefreak-roundtable
     kind: same-occasion
     label: 同一件事的另一种说法
-    title: 《游戏会议》Vol.9（1997年8月）宝可梦特辑纪要：GAME FREAK 座谈会、田尻智访谈与通信专栏
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-2000-01-01-sunanohi-pokemon-game-kaigi/
+    title: ゲーム会議 1997：GAME FREAK 四人座谈——为交换而生的《宝可梦》与《宝可梦2》的构想
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-game-kaigi-1997-09-gamefreak-roundtable/
     why: 同为1997年GAME FREAK主创访谈，含杉森建座谈
 1997-11-27-interview-spaceworld-tajiri-miyamoto-ishihara-pokemon2:
   facets:
@@ -506,11 +548,11 @@
     title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
     url: //interview-gamefreak-official-red-green-staff/
     why: 同为1997年GF官网访谈，田尻谈尚在开发的宝可梦2构想
-  - id: interview-2000-01-01-sunanohi-pokemon-game-kaigi
+  - id: scan-game-kaigi-1997-09-gamefreak-roundtable
     kind: background
     label: 为这篇提供背景
-    title: 《游戏会议》Vol.9（1997年8月）宝可梦特辑纪要：GAME FREAK 座谈会、田尻智访谈与通信专栏
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-2000-01-01-sunanohi-pokemon-game-kaigi/
+    title: ゲーム会議 1997：GAME FREAK 四人座谈——为交换而生的《宝可梦》与《宝可梦2》的构想
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-game-kaigi-1997-09-gamefreak-roundtable/
     why: 同为1997年GF座谈会与田尻访谈，涉金·银开发期
   - id: interview-nom-special-dialogue-tajiri-ishihara
     kind: background
@@ -951,49 +993,6 @@
     title: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金／银》百余只废案重构与千禧年全员座谈会
     url: /developer-interviews/official-archives/interview-nintendopower-gold-silver-roundtable/
     why: 同列增田、杉森、森本、一之濑等金·银开发成员
-2000-01-01-interview-2000-01-01-sunanohi-pokemon-game-kaigi:
-  facets:
-    people:
-    - name: 田尻智
-      role: mentioned
-      slug: tajiri-satoshi
-    - name: 杉森建
-      role: mentioned
-      slug: sugimori-ken
-    - name: 森本茂树
-      role: mentioned
-      slug: morimoto-shigeki
-    - name: 增田顺一
-      role: mentioned
-      slug: masuda-junichi
-    - name: 太田健程
-      role: mentioned
-      slug: ota-takenori
-    - name: 田村环
-      role: mentioned
-    - name: 石原恒和
-      role: mentioned
-      slug: ishihara-tsunekazu
-    places: []
-    pokemon:
-    - name: 皮卡丘
-      ndex: 25
-    - name: 蚊香蝌蚪
-      ndex: 60
-    - name: 猴怪
-      ndex: 56
-    works:
-    - name: 宝可梦 金·银
-      slug: gold-silver
-    - name: 超梦的逆袭
-      slug: null
-  id: interview-2000-01-01-sunanohi-pokemon-game-kaigi
-  observations:
-  - seg: 0
-    text: 《游戏会议》Vol.9 于1997年8月20日发行
-  - anchor: 11
-    seg: 10
-    text: 森本茂树透露他参与了蚊香蝌蚪和猴怪的设计
 2000-05-01-interview-2000-05-01-kakeru-pokemon-site-dawn:
   facets:
     people:
@@ -1086,11 +1085,11 @@
     title: 初代宝可梦黎明期杂志报道整理（1995–2000）：田尻智谈〈宝可梦2〉早期构想、红绿开发秘话与裕木奈江特别对谈
     url: /developer-interviews/official-archives/interview-famimaga-tajiri-pokemon2-secret/
     why: 同为1995–2000年杂志报道整理，涉红绿发售前
-  - id: interview-2000-01-01-sunanohi-pokemon-game-kaigi
+  - id: scan-game-kaigi-1997-09-gamefreak-roundtable
     kind: background
     label: 为这篇提供背景
-    title: 《游戏会议》Vol.9（1997年8月）宝可梦特辑纪要：GAME FREAK 座谈会、田尻智访谈与通信专栏
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-2000-01-01-sunanohi-pokemon-game-kaigi/
+    title: ゲーム会議 1997：GAME FREAK 四人座谈——为交换而生的《宝可梦》与《宝可梦2》的构想
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-game-kaigi-1997-09-gamefreak-roundtable/
     why: 同为sunanohi站整理，涉1997年宝可梦报道
   - id: interview-gamefreak-official-red-green-staff
     kind: background
