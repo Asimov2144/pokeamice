@@ -14,18 +14,18 @@ categories:
 tags:
 - 访谈
 - 株式会社宝可梦
-- 集英社オンライン
+- 集英社 Online
 - 鹿瀬島英介
-- 藤原ヒロシ
+- 藤原浩
 - fragment design
 - THUNDERBOLT PROJECT
 - 联名
 - 授权
-publication: 集英社 Online（2025-05-03〜06 四篇连载；藤原ヒロシ《FRAGMENT UNIVERSITY 藤原ヒロシの特殊講義 非言語マーケティング》书摘，讲座于 2023 年 12 月）
+publication: 集英社 Online（2025-05-03～06 四篇连载；摘自藤原浩《FRAGMENT UNIVERSITY 特别讲义：非语言营销》，讲座于 2023 年 12 月举行）
 source_kind: media_interview
 interviewer: 皆川壮一郎
-interviewee: 藤原ヒロシ、鹿瀬島英介
-translator: PokeAmice（DeepSeek 初译）
+interviewee: 藤原浩、鹿瀬島英介
+translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -34,7 +34,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://shueisha.online/articles/-/253622
-summary: 藤原浩与宝可梦执行役员鹿濑岛英介对谈，回顾「THUNDERBOLT PROJECT」从2018年起步的经过：以「From Japan to The World」和不受既有粉丝束缚为约定，从黑色皮卡丘的构思到纽约展出，再到与Moncler、任天堂等品牌的联名。
+summary: 藤原浩与株式会社宝可梦执行役员鹿濑岛英介对谈，回顾“THUNDERBOLT PROJECT”从2018年起步的经过：以“From Japan to The World”和不受既有粉丝束缚为约定，从黑色皮卡丘的构思到纽约展出，再到与Moncler、任天堂、巴卡拉、Fendi等品牌的联名。
 entities:
   people:
   - 皆川壮一郎
@@ -45,24 +45,24 @@ entities:
 workflow:
   fetch: live
   translation: deepseek-chat
-  proofreading: pending
+  proofreading: manual-verified
   published: draft
 parallel_items:
 - type: heading
   level: 2
   original: ポケモン×フラグメント誕生秘話「始まりは税金対策でいいんです」
-  translation: 宝可梦×Fragment诞生秘话「开端说是税对策就好」
+  translation: 宝可梦×Fragment诞生秘话：“起步当作税务对策就好”
 - original: 藤原ヒロシ（以下藤原） デザイン集団「フラグメント fragment design」主宰。世界中の企業とのコラボレーションを手がけている
-  translation: 藤原浩（以下藤原） 设计团体「Fragment fragment design」主宰。与全世界的企业开展联名合作
+  translation: 藤原浩（以下简称藤原）：设计团队“fragment design”主理人，与全球各地企业开展联名合作。
 - original: 皆川壮一郎（以下皆川） クリエイティブディレクター。株式会社みんな代表（2023年時点では博報堂ケトル所属）
-  translation: 皆川壮一郎（以下皆川） 创意总监。株式会社Minna代表（2023年时隶属于博报堂Kettle）
+  translation: 皆川壮一郎（以下简称皆川）：创意总监，株式会社Minna代表（2023年时隶属于博报堂Kettle）。
   note: 博报堂Kettle是日本广告公司博报堂旗下的创意团队。
 - original: 鹿瀬島英介（以下鹿瀬島） 株式会社ポケモン執行役員
-  translation: 鹿濑岛英介（以下鹿濑岛） 株式会社宝可梦执行役员
+  translation: 鹿濑岛英介（以下简称鹿濑岛）：株式会社宝可梦执行役员。
 - type: heading
   level: 2
   original: ポケモンに無関心だったファッション業界
-  translation: 曾对宝可梦漠不关心的时尚业界
+  translation: 曾对宝可梦漠不关心的时尚行业
 - original: ではここからはゲストを一人お招きしたいと思います。株式会社ポケモンの鹿瀬島英介さんです。
   role: answer
   speaker: 皆川壮一郎
@@ -74,7 +74,7 @@ parallel_items:
 - original: 結構長いんですよね、この「THUNDERBOLT PROJECT BY FRGMT & POKÉMON」のプロジェクトは。
   role: answer
   speaker: 皆川壮一郎
-  translation: 这个「THUNDERBOLT PROJECT BY FRGMT & POKÉMON」项目，持续时间相当长呢。
+  translation: 这个“THUNDERBOLT PROJECT BY FRGMT & POKÉMON”项目，持续时间相当长呢。
 - original: 2018年から今年（2023年）で5年ほど続いているので、長いですね。
   role: answer
   speaker: 鹿瀬島英介
@@ -82,7 +82,7 @@ parallel_items:
 - original: すべての始まりは「ポケモンGO」だったわけですよね。「ポケモンGO」を知らない人はこの中にはいないと思いますが、これでポケモンの認知が広がった、ターゲットが広がった。数字的にはどれぐらいですか？
   role: answer
   speaker: 皆川壮一郎
-  translation: 一切的起点都是「Pokémon GO」吧。我想在座没有人不知道「Pokémon GO」，它扩大了宝可梦的认知度，也扩大了目标人群。从数字上看大概是多少？
+  translation: 一切的起点都是《Pokémon GO》吧。我想在座没有人不知道《Pokémon GO》，它扩大了宝可梦的认知度，也拓宽了受众群。从数据来看大概是什么规模？
 - original: 10億ダウンロードを超えているような状況です。ちょっと正確な数字は言えないんですが。
   role: answer
   speaker: 鹿瀬島英介
@@ -93,16 +93,16 @@ parallel_items:
   translation: 藤原先生，《Pokémon GO》呢？
 - original: 僕はポケモン世代じゃないのでやっていなかったんですけど、周りがみんなやっていたので、どんなものかと思って始めてみました。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 我不是宝可梦世代的人，所以一直没玩，但周围人都在玩，我就想看看它到底是什么样的，于是开始玩了。
 - original: 鹿瀬島さんはその頃、次は何を仕掛けようかと考えていて、出した戦略がファッションだったということですよね。
   role: answer
   speaker: 皆川壮一郎
-  translation: 鹿濑岛先生当时在想下一步要做什么，而拿出的战略就是时尚，对吧。
+  translation: 鹿濑岛先生当时在思考下一步该布局什么，拿出的战略就是时尚，对吧。
 - original: そうですね。「ポケモンGO」によって初めてポケモンに触れたという人がかなり多くいらっしゃったと思うんですよ。なので、僕らの感覚としてはポケモンファンが多様化したし、さらに多層化した。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是的。我想有不少人是通过《Pokémon GO》第一次接触宝可梦的。所以在我们看来，宝可梦粉丝变得多样化了，而且进一步多层化。
+  translation: 是的。我想有相当多的人是通过《Pokémon GO》第一次接触宝可梦的。所以在我们看来，宝可梦粉丝变得更多元，也更加多层次了。
 - original: 「ポケモンGO」って50代、60代の方もプレーされていたので、一気にタッチポイントが広がったという実感はありました。そして次の一手として、いろいろなファッションブランドの方々にお会いして、「何かやりませんか」という話をしていました。
   role: answer
   speaker: 鹿瀬島英介
@@ -114,11 +114,11 @@ parallel_items:
 - original: ポケモンって子ども向けだよね、ということは結構言われましたし、話は聞いてくださるんですけど、「じゃあ、何をやるの？」っていうところがイメージできなかったみたいで。話は聞いてくれるけれども、そこから先に進まない、そんな感じでした。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 我们经常被说宝可梦是给小孩子玩的。对方愿意听我们说，但似乎想象不出“那具体要做什么？”。感觉就是愿意听，但谈不下去。
+  translation: 常听人说“宝可梦是给小孩子玩的吧”，对方虽然愿意听我们讲，但似乎想象不出“那具体要做什么？”。给人的感觉就是愿意听，但没法再往深处推进。
 - original: ポケモンとファッションで何をやるの？という感じですか。
   role: answer
   speaker: 皆川壮一郎
-  translation: 就是那种“宝可梦和时尚能做什么？”的感觉吗。
+  translation: 就是那种“宝可梦和时尚能一起做什么？”的感觉吗？
 - original: そうですね。
   role: answer
   speaker: 鹿瀬島英介
@@ -126,7 +126,7 @@ parallel_items:
 - original: 鹿瀬島さんは（藤原）ヒロシさんのことよくご存じだったんですか？
   role: answer
   speaker: 皆川壮一郎
-  translation: 鹿濑岛先生原本就很了解（藤原）藤原先生吗？
+  translation: 鹿濑岛先生原本就很了解藤原浩先生吗？
 - original: そうですね。10代、20代でファッションにのめり込んで、いろいろな雑誌でヒロシさんのことを目にしていたし、さっきグッドイナフの話が出ましたけど、自分もものすごく影響を受けていた人間なので、ファッションをやるなら誰だろうと考えたときに、実は真っ先に浮かんでいたのはヒロシさんでした（笑）。
   role: answer
   speaker: 鹿瀬島英介
@@ -138,7 +138,7 @@ parallel_items:
   translation: 于是下定决心发出了邀约。
 - original: 僕はポケモン世代じゃないので、ほとんど知らなかったんです。最初は宝島社の知り合い経由できた話でしたよね。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 我不是宝可梦世代，几乎不了解。最初是通过宝岛社的熟人找过来的吧。
   note: 宝岛社是日本出版社，曾发行多本时尚与流行文化杂志。
 - original: そうです。
@@ -147,8 +147,8 @@ parallel_items:
   translation: 是的。
 - original: 宝島社の知り合いが「興味ありますか？」と聞いてきて、友達とうーんと考えているうちに、ポケモンのしっぽにフラグメントの稲妻マークをそのままつけたらいけるんじゃない？ という話になって。英語だとあれはサンダーボルト、何でしたっけ。ピカチュウのことをそういう…。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 宝岛社的熟人问我“有兴趣吗？”，我和朋友琢磨着琢磨着，就想到把Fragment的闪电标志直接加到宝可梦的尾巴上，说不定行得通？英语里那个叫thunderbolt，是什么来着。皮卡丘就是那种……
+  speaker: 藤原浩
+  translation: 宝岛社的熟人问我“有兴趣吗？”，我和朋友琢磨着琢磨着，就聊到把Fragment的闪电标志直接加到宝可梦尾巴上，说不定行得通？英语里那个叫Thunderbolt，是什么来着……皮卡丘好像就叫那个……
   note: Fragment是藤原浩创立的品牌，其标志为闪电图案。
 - original: そうですね。しっぽがサンダーの形で、英語名で〝Thunderbolt〞というポケモンの技もあったりするので、そういう連想だと思います。
   role: answer
@@ -156,7 +156,7 @@ parallel_items:
   translation: 是的。尾巴是闪电的形状，英文名里也有叫“Thunderbolt”的宝可梦招式，所以我想是那种联想。
 - original: 「そういう親和性もあるし、できるんじゃないの？」と言われて、手描きしてみて、これならいけるかもね、となりました。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 对方说“也有这种亲和性，应该能做吧？”，我就手绘了一下，觉得这或许可行。
 - type: heading
   level: 2
@@ -165,15 +165,15 @@ parallel_items:
 - original: ヒロシさんとお仕事で対峙したことのある貴重な存在として、第一印象はどういった感じだったんでしょうか。
   role: answer
   speaker: 皆川壮一郎
-  translation: 作为曾与藤原先生在工作上正面交锋的珍贵存在，第一印象是怎样的呢？
+  translation: 作为曾在工作上与藤原先生正面打交道的难得人选，您对他的第一印象是怎样的呢？
 - original: ずっと憧れの人でしたし、まさか一緒に仕事ができると思っていなかったので、絶対に失礼のないようにしようと思って、すごく緊張しながらお会いしました。緊張していたことぐらいしか覚えていない。
   role: answer
   speaker: 鹿瀬島英介
   translation: 他一直是我憧憬的人，而且我从没想过能和他一起工作，所以想着绝对不能失礼，非常紧张地去见了他。我只记得自己当时很紧张。
 - original: 鹿瀬島君の緊張はまったく感じませんでした（笑）。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 我完全没感觉到鹿瀬島君的紧张（笑）。
+  speaker: 藤原浩
+  translation: 我完全没感觉到鹿濑岛君的紧张（笑）。
 - original: それはヒロシさんがすごくいい雰囲気をつくってくださったからだと思います。
   role: answer
   speaker: 鹿瀬島英介
@@ -221,22 +221,22 @@ parallel_items:
 - original: そうですね。正直、ヒロシさんのことを知っている人はうちの会社にはほとんどいなかったですし…。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是啊。说实话，我们公司里几乎没人知道藤原先生。
+  translation: 是啊。说实话，我们公司里几乎没人知道藤原先生……
 - original: 僕はいつも大きい企業だったり、レコード会社と仕事をしていて思うんですけど、始まりは税金対策でいいんです。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 我跟大企业、唱片公司合作时总是这么想，起因是税务对策也无妨。
+  speaker: 藤原浩
+  translation: 我跟大企业、唱片公司合作时总是这么想，起步当作税务对策也无妨。
 - original: どういうことですか。
   role: answer
   speaker: 皆川壮一郎
-  translation: 这是什么意思。
+  translation: 这是什么意思？
 - original: もし企業にお金が余っているんだったら「いつもと違うことをやっているな」と思ってもらえるくらいの規模感で僕と何かやるくらいがいちばんいいと思うんです。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 如果企业有闲钱，以能让人觉得“他们在做和平时不一样的事”的规模跟我做点什么，我觉得是最好的。
+  speaker: 藤原浩
+  translation: 如果企业有余钱，以能让人觉得“他们在做和平时不一样的事”的规模跟我做点什么，我觉得是最好的。
 - original: 最初から僕が出ていって、「これをやったらめちゃくちゃ売れますよ」とか「今までのファンと全然違う層がとれますよ」とか言うんじゃなくて、小さく、小さく。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 不是一开始我就跳出来说“做这个会卖得超好”“能获取和以往粉丝完全不同的群体”，而是小小地、小小地来。
 - type: heading
   level: 2
@@ -245,11 +245,11 @@ parallel_items:
 - original: ただ、鹿瀬島さんが心配していたのが、「オリジナルポケモンつくりたい問題」です。確かにクリエイターであれば、誰だって世の中にないキャラクターを生み出したいという願望は強いと思います。
   role: answer
   speaker: 皆川壮一郎
-  translation: 不过，鹿濑岛先生担心的是“想创作原创宝可梦问题”。确实，只要是创作者，谁都会有强烈的愿望，想创造出世上没有的角色。
+  translation: 不过，鹿濑岛先生担心的是“想创作原创宝可梦的问题”。确实，只要是创作者，谁都会有强烈的愿望，想创造出世上没有的角色。
 - original: はい。たまにあるんです。ゼロから新しいポケモンを生み出したい、というようなことを大御所であればあるほどおっしゃいますね。そうじゃなくても、著名な方とお仕事をするときって、既存のポケモンをゼロから描き起こしてアートワークをつくりたいというのが普通なので、当然、ヒロシさんもそのようにリクエストされるんだろうなと思っていました。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是的。偶尔会有这种情况。越是地位高的人，越会说想从零开始创造一只全新的宝可梦。即便不是这样，和知名人士合作时，通常对方都会想从零开始绘制一只已有的宝可梦来制作插画，所以我当时也理所当然地认为，藤原先生应该也会提出这样的要求。
+  translation: 是的。偶尔会有这种情况。越是大牌创作者，越会说想从零开始创造一只全新的宝可梦。即便不是这样，和知名人士合作时，通常对方都会想从零开始重新绘制既有宝可梦来制作插画，所以我当时也理所当然地认为，藤原先生应该也会提出这样的要求。
 - original: これが問題になるということは、現実的にハードルが高いということですか？
   role: answer
   speaker: 皆川壮一郎
@@ -276,8 +276,8 @@ parallel_items:
   translation: 藤原先生是不是不太会想要大刀阔斧地改呢？
 - original: それってやっぱり、コラボレーションの話から外れちゃいますよね。できる部分にアドオンしていって、なおかつ色だけ変えるとかではなくて、何かを変える。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 那样的话，终究就偏离合作这件事了。是在能做的部分上做加法，而且不是只改颜色，而是要改变某些东西。
+  speaker: 藤原浩
+  translation: 那样的话，终究就偏离联名合作这件事了。是在能做的部分上做加法，而且不是只改颜色，而是要改变某些东西。
 - original: でも、ゼロからつくりたい人が多いんですよね、やっぱり。
   role: answer
   speaker: 皆川壮一郎
@@ -291,13 +291,13 @@ parallel_items:
   original: 「黒いピカチュウ」はいかにして生まれたか
   translation: “黑色皮卡丘”是如何诞生的
 - original: 藤原ヒロシ（以下藤原） デザイン集団「フラグメント fragment design」主宰。世界中の企業とのコラボレーションを手がけている
-  translation: 藤原浩（以下简称藤原） 设计团体“fragment design”的主持人。与全世界的企业开展联名合作。
+  translation: 藤原浩（以下简称藤原）：设计团队“fragment design”主理人，与全球各地企业开展联名合作。
   note: 藤原浩是日本设计师、音乐人，fragment design 是他创立的设计品牌。
 - original: 皆川壮一郎（以下皆川） クリエイティブディレクター。株式会社みんな代表（2023年時点では博報堂ケトル所属）
-  translation: 皆川壮一郎（以下简称皆川） 创意总监。株式会社みんな代表（2023年时隶属于博报堂Kettle）。
+  translation: 皆川壮一郎（以下简称皆川）：创意总监，株式会社Minna代表（2023年时隶属于博报堂Kettle）。
   note: 博报堂Kettle是日本广告公司博报堂旗下的创意团队。
 - original: 鹿瀬島英介（以下鹿瀬島） 株式会社ポケモン執行役員
-  translation: 鹿濑岛英介（以下简称鹿濑岛） 株式会社宝可梦执行役员。
+  translation: 鹿濑岛英介（以下简称鹿濑岛）：株式会社宝可梦执行役员。
 - type: heading
   level: 2
   original: 最大のタブーだった体色変更
@@ -305,14 +305,14 @@ parallel_items:
 - original: 見慣れたピカチュウの見たことない黒い姿というのは、どのタイミングで出てきたんですか？
   role: answer
   speaker: 皆川壮一郎
-  translation: 那个看惯了的皮卡丘从未见过的黑色姿态，是在哪个阶段出现的？
+  translation: 看惯了的皮卡丘那副从未见过的黑色模样，是在哪个阶段出现的？
 - original: 初めの頃に打ち合わせして、すぐ出てきた案だと思います。
   role: answer
   speaker: 鹿瀬島英介
   translation: 我觉得是初期碰头讨论时很快就提出的方案。
 - original: 何ができるかを僕らも探りながらやったので。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 因为我们也是一边摸索能做出什么一边推进的。
 - original: ただ、体色変更は最大のタブーだった、と。
   role: answer
@@ -336,15 +336,15 @@ parallel_items:
   translation: 藤原先生，这是出于什么样的灵感呢？
 - original: 僕は最大のタブーっていうことを知らなかったので、服をつくったときに胸に黄色いピカチュウがあるよりは、黒でラインだけで描かれているほうがいいなと思って。普通に黒いのにしましょう、みたいな。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 我并不知道这是最大的禁忌，所以做衣服的时候，我觉得比起胸前有一只黄色的皮卡丘，用黑色只勾勒出线条更好。就想着干脆做成黑色的吧。
+  speaker: 藤原浩
+  translation: 我并不知道这是最大的禁忌，所以做衣服的时候，我觉得比起胸前印一只黄色的皮卡丘，只用黑色勾勒线条更好。就想着干脆做成黑色的吧。
 - original: コラボレーションでは設けられた制約から大きく逸脱することはやらないけれど、ギリギリを攻める、という話を以前にされていましたが、そういう気持ちもあったんですかね。
   role: answer
   speaker: 皆川壮一郎
   translation: 在联名合作中，虽然不会大幅偏离设定的限制，但您以前说过要逼近极限，当时是不是也有这种想法呢？
 - original: そうですね。ただ、その境界線がわからなかったので、自分でできる範囲で、なおかつ、しっかりピカチュウであることがわかるものに。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 是的。不过，因为我不知道那条边界线在哪里，所以就在自己能做的范围内，同时又要让人清楚地看出是皮卡丘。
 - original: ということですね。ここで鹿瀬島さんが「暗闇にいるだけで、体色が変わったわけではない」と言い張った。
   role: answer
@@ -365,7 +365,7 @@ parallel_items:
 - original: はい。その解釈で設定をつくり、ステークホルダーを説得して回りました。本当はもうちょっといろいろあったんですけど、突破したという感じですね。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是的。按照这个解释设定世界观，然后四处说服相关人士。其实本来还有各种各样的情况，但感觉算是突破过去了。
+  translation: 是的。按照这个解释做出设定，然后四处说服相关人士。其实本来还有不少波折，但总算是闯过来了。
 - original: 鹿瀬島さんがすごいのは、ヒロシさんから提案されたアイデアの許可をその都度、ステークホルダーにとっていたということです。
   role: answer
   speaker: 皆川壮一郎
@@ -376,8 +376,8 @@ parallel_items:
   translation: 当然有被交给我自行处理的部分，但对于打破本该有的规则这件事，我们都会好好取得共识后再推进。
 - original: ファッション業界だと、僕を言い訳にするというか、免罪符にして、「藤原ヒロシが言うんだったら仕方ない、やるしかないか」とか、「藤原ヒロシがわがままで、これができないならやらないと言うんです」となることが多いんですよ（笑）。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 在时尚业界，很多时候会拿我当借口，或者说当免罪符，比如“既然是藤原浩说的那也没办法，只能做了”，或者“藤原浩很任性，说做不到这个就不做”（笑）。
+  speaker: 藤原浩
+  translation: 在时尚行业，很多时候会拿我当借口，或者说当免罪符，比如“既然是藤原浩说的那也没办法，只能做了”，或者“藤原浩很任性，说做不到这个就不做”（笑）。
 - original: あとは、このプロジェクトが世の中に出たときに、その反響を見てみんな納得するだろうという。その算段だけでやっていきました。
   role: answer
   speaker: 鹿瀬島英介
@@ -389,7 +389,7 @@ parallel_items:
 - original: このプロジェクトについては僕も知らないことがたくさんあったので、ちょっとお二人に解説していただきながら進めていきたいと思います。まずは2018年の秋にインスタグラムの投稿が始まりました。
   role: answer
   speaker: 皆川壮一郎
-  translation: 关于这个项目，我也有很多不知道的事，所以想请两位一边解说一边往下进行。首先是2018年秋天，Instagram的投稿开始了。
+  translation: 关于这个项目，我也有很多不知道的事，所以想请两位一边解说一边往下推进。首先是2018年秋天，Instagram的发帖开始了。
 - original: そうですね。このためだけにアカウントをつくったんですが、素材が何もないので、ヒロシさんにいろいろ写真を撮っていただいてポストしていました。
   role: answer
   speaker: 鹿瀬島英介
@@ -437,16 +437,16 @@ parallel_items:
   note: HYPEFEST是2018年10月在纽约举办的活动，由Hypebeast主办。
 - original: タイミングがよかった。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 时机很好。
 - original: タイミングをすごく重視されますよね、いつも。流れが単によかっただけですか？
   role: answer
   speaker: 皆川壮一郎
-  translation: 您总是非常重视时机呢。只是单纯因为潮流好吗？
+  translation: 您总是非常重视时机呢。只是单纯因为走势顺畅吗？
 - original: はい、本当にそれだけだと思います。ただ、最初から海外をとりたいという話だったので、ここだったら勝負できるかなと。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 是的，我想真的就只是这样。不过，因为一开始就说过想走向海外，所以觉得在这里的话应该能一搏。
+  speaker: 藤原浩
+  translation: 是的，我想真的就只是这样。不过，因为一开始就说过想开拓海外，所以觉得在这里的话应该能一搏。
 - original: 反響はどうだったんですか。
   role: answer
   speaker: 皆川壮一郎
@@ -458,15 +458,15 @@ parallel_items:
 - original: トラヴィス・スコット※も来たらしいですね。
   role: answer
   speaker: 皆川壮一郎
-  translation: 听说特拉维斯·斯科特也来了。
+  translation: 听说特拉维斯·斯科特※也来了。
 - original: ふらっと来たんです。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 他是随便过来的。
+  speaker: 藤原浩
+  translation: 他是随便逛过来的。
 - original: そう、ふらっと。僕らが誰もいなくて、現地のスタッフだけのときに来て、「このぬいぐるみが欲しい」と言って断られたらしいんです。その後にヒロシさんに連絡がいったようで、「トラヴィスが黒いピカチュウを欲しがっているよ」と僕に連絡がきました。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 对，随便过来的。他来的时候我们都不在，只有当地的工作人员，据说他说想要这个毛绒玩偶，被拒绝了。之后好像联系到了藤原先生，我接到联络说“特拉维斯想要黑色的皮卡丘”。
+  translation: 对，随便逛过来的。他来的时候我们都不在，只有当地的工作人员，据说他说想要这个毛绒玩偶，结果被拒绝了。之后好像联系到了藤原先生，我接到联络说“特拉维斯想要黑色的皮卡丘”。
 - original: 2017年の時点では、ファッションの人は誰もポケモンに見向きもしなかったのに。
   role: answer
   speaker: 皆川壮一郎
@@ -477,28 +477,28 @@ parallel_items:
   translation: 是啊。我们也没想到。
 - original: ちなみに僕もその頃、トラヴィスのことは知らなかったんです。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 顺便说，我当时也不知道特拉维斯。
 - original: あっ、カツアゲされるのかと思ったら、お辞儀をされて、〝I am Travis.〞って。突然そう言われても誰かわからなかったんだけど、隣にいた人に「知らないんですか？トラヴィス・スコットですよ」って。ピカチュウの話もちょっとして、じゃあという感じで。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 啊，我还以为要被敲诈了，结果他向我鞠躬，说“I am Travis.”。突然这么一说我也不知道是谁，旁边的人说“您不知道吗？是特拉维斯·斯科特啊”。也稍微聊了聊皮卡丘，就顺势那样了。
 - original: ※トラヴィス・スコット
   translation: ※特拉维斯·斯科特
   note: 美国说唱歌手、音乐制作人。
 - original: ラッパー・プロデューサー・ソングライター・デザイナー・ファッション・アイコン 藤原と同じく数多くのブランドとのコラボレーションを手がける
-  translation: 与身兼说唱歌手、制作人、词曲作者、设计师、时尚偶像的藤原一样，与众多品牌展开合作
+  translation: 说唱歌手、制作人、词曲作者、设计师、时尚偶像。与藤原一样，与众多品牌展开联名合作。
 - type: heading
   level: 2
   original: メゾンからホテル、アイスキャンデーまで。今だから明かせる奇跡のコラボの舞台裏
-  translation: 从时装屋到酒店，再到冰棍。如今才能公开的奇迹联动的幕后故事
+  translation: 从奢侈时装屋到酒店，再到冰棍。如今才能公开的奇迹联名幕后故事
 - original: 藤原ヒロシ（以下藤原） デザイン集団「フラグメント fragment design」主宰。世界中の企業とのコラボレーションを手がけている
-  translation: 藤原浩（以下简称藤原） 设计团体“fragment fragment design”主理人。与全世界的企业开展合作
+  translation: 藤原浩（以下简称藤原）：设计团队“fragment design”主理人，与全球各地企业开展联名合作。
 - original: 皆川壮一郎（以下皆川） クリエイティブディレクター。株式会社みんな代表（2023年時点では博報堂ケトル所属）
-  translation: 皆川壮一郎（以下简称皆川） 创意总监。株式会社みんな代表（2023年时隶属于博报堂Kettle）
+  translation: 皆川壮一郎（以下简称皆川）：创意总监，株式会社Minna代表（2023年时隶属于博报堂Kettle）。
   note: 博报堂Kettle是日本广告公司博报堂旗下的创意团队。
 - original: 鹿瀬島英介（以下鹿瀬島） 株式会社ポケモン執行役員
-  translation: 鹿濑岛英介（以下简称鹿濑岛） 株式会社宝可梦执行役员
+  translation: 鹿濑岛英介（以下简称鹿濑岛）：株式会社宝可梦执行役员。
 - type: heading
   level: 2
   original: 快進撃は止まらず
@@ -506,15 +506,15 @@ parallel_items:
 - original: 「流れ」と「タイミング」という話はこの後もたびたび出てくるんですけど、「ポケモンGO」と取り組めたのもすごいですよね。
   role: answer
   speaker: 皆川壮一郎
-  translation: 关于“潮流”和“时机”的话题之后还会多次出现，不过能跟《Pokémon GO》合作也很厉害啊。
+  translation: 关于“顺势”和“时机”的话题之后还会多次出现，不过能跟《Pokémon GO》合作也很厉害啊。
 - original: あれは本当によくできたなと思います。ヒロシさんから「ポケモンGO」で何かできないの？ と言われて、ダメ元でナイアンティックという開発をしている会社にコンタクトをとったら、わりと短いリードタイムで実装してもらえました。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 那个我觉得真是做得很好。藤原先生问能不能在《Pokémon GO》里做点什么，我就抱着试试看的心态联系了做开发的Niantic公司，结果他们用相当短的周期就帮我们实现了。
+  translation: 那个我觉得真是做得很好。藤原先生问能不能在《Pokémon GO》里做点什么，我就抱着试试看的心态联系了负责开发的Niantic公司，结果他们用相当短的周期就帮我们实现了。
 - original: 簡単だったんですか。
   role: answer
   speaker: 皆川壮一郎
-  translation: 那么简单吗。
+  translation: 那么简单吗？
 - original: いやいや、簡単じゃなかったと思います。あんまり記憶がないですけど、何とかやってもらったという感じですかね。
   role: answer
   speaker: 鹿瀬島英介
@@ -542,7 +542,7 @@ parallel_items:
   translation: 在亚马逊时装周上
 - original: アマゾンに関してはポケモン社のほうからやりましょう、という感じでしたね。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 亚马逊那边，感觉是宝可梦公司方面提出要做的。
 - original: ここから先は全部、ディスカッションしながら決まっていくことが多かったです。
   role: answer
@@ -555,33 +555,33 @@ parallel_items:
 - original: そうですね。やることありきにするとよくないかなと。これはヒロシさんにも共通するところじゃないかなと思います。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是的。以“要做”为前提就不太好了。我觉得这一点和藤原先生也有共通之处。
+  translation: 是的。为了做而做就不太好了。我觉得这一点和藤原先生也有共通之处。
 - original: これもまたタイミングなのかもしれないんですけど、モンクレールとのコラボはどういう展開だったんですか？
   role: answer
   speaker: 皆川壮一郎
-  translation: 这也可能是时机的问题，和Moncler的联名是怎样展开的？
+  translation: 这或许也是时机使然，和Moncler的联名是怎样展开的？
   note: Moncler是意大利奢侈羽绒服品牌。
 - original: モンクレールの仕事は常に何か新しいアイデアを、と言われていて、ポケモンを描いたらどうと言ったら、ぜひやりたいということになって。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 盟可睐那边的工作总是要求我们拿出些新点子，我说画宝可梦怎么样，对方就说非常想试试。
+  speaker: 藤原浩
+  translation: Moncler那边的工作总是要求我们拿出些新点子，我说画宝可梦怎么样，对方就说非常想试试。
 - original: ぜひやりたい、となるのがすごいですけどね。その次はドーバーストリートマーケット※2、さらに伊勢丹新宿店とのコラボがあって、このあたりから徐々にウェア以外のコラボが始まるんですね。
   role: answer
   speaker: 皆川壮一郎
-  translation: 一句“非常想试试”就答应了，这本身就很厉害。接着是Dover Street Market※2，再往后是和伊势丹新宿店的联名，大概从这时期开始，服装以外的联名也渐渐多了起来。
+  translation: 一句“非常想试试”就答应了，这本身就很厉害。接着是Dover Street Market※2，再往后是和伊势丹新宿店的联名，大概从这时期开始，服装以外的联名也渐渐开始了。
   note: Dover Street Market是川久保玲主导的时尚买手店。
 - original: Nintendo Switchのフラグメント、サンダーボルトバージョンですね。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是Nintendo Switch的Fragment，Thunderbolt版本。
+  translation: 是Nintendo Switch的Fragment、Thunderbolt版本。
 - original: 任天堂って結構ハードルが高いんです。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 任天堂的门槛是相当高的。
 - original: 本当に、そこはダメ元で。でも、すぐOKしてくれました。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 真的是抱着试试看、不行就算的心态去的。不过对方马上就答应了。
+  translation: 当时真只是碰碰运气，没想到对方立刻就答应了。
 - original: バカラとのコラボはいくらでしたっけ。
   role: answer
   speaker: 皆川壮一郎
@@ -589,7 +589,7 @@ parallel_items:
   note: 巴卡拉（Baccarat）是法国水晶制品品牌。
 - original: 308万円ですよね。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 308万日元吧。
 - original: 308万円ですね。
   role: answer
@@ -606,15 +606,15 @@ parallel_items:
   translation: 这是叫波加曼的宝可梦，这一年它会有主角级的活跃表现。
 - original: ポッチャマ推しで何かやりたいということになって、ペンギンだからアイスでいけるんじゃない、みたいな感じになりました。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 因为想以波加曼为主角做点什么，而它是企鹅，所以就觉得用冰来表现应该行得通。
+  speaker: 藤原浩
+  translation: 因为想主推波加曼做点什么，而它是企鹅，就觉得做冰棍应该行得通。
 - original: これは僕は知らなかった。北極のアイスって有名なんですか？
   role: answer
   speaker: 皆川壮一郎
-  translation: 这个我之前不知道。北极的冰很有名吗？
+  translation: 这个我之前不知道。北极的冰棍很有名吗？
 - original: 関西では有名です。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 在关西很有名。
 - original: 国内とグローバルの振り幅もすごいし、ハイ＆ローもすごい。そして2020年には「sequence MIYASHITA PARK」というホテルとコラボレーションしました。これはどういう経緯で？
   role: answer
@@ -627,7 +627,7 @@ parallel_items:
   translation: 因为我们一直在做商品销售，所以就觉得也想做点别的。
 - original: 物をつくって、ポップアップストアをやって、その次に何ができるのかというので、僕がホテルのワンフロアを使ってポップアップする案を出して、ホテルを探してきたんです。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 做出东西、开快闪店，接下来还能做什么呢，于是我就提出用酒店的一整层来做快闪的方案，然后去找了酒店。
 - original: ゲームの世界観の再現性とかアメニティにすごくこだわったので、相当大変でした。
   role: answer
@@ -643,19 +643,19 @@ parallel_items:
   translation: 房间，还有公共区域也是。
 - original: そうです。だから、エレベーターを降りるとグリーンの人工芝が敷いてあって、壁紙も全部貼ったんですね。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 对。所以一出电梯就铺着绿色的人工草坪，墙纸也全都贴上了。
 - original: すさまじい人気だったと聞いたんですけど、宿泊者だけが手に入れられるアイテムがあったんですよね。
   role: answer
   speaker: 皆川壮一郎
-  translation: 听说当时人气非常惊人，而且还有只有住宿客人才能获得的道具呢。
+  translation: 听说当时人气非常惊人，而且还有只有住客才能获得的单品呢。
 - original: 宿泊フロアにお店がありまして。
   role: answer
   speaker: 鹿瀬島英介
   translation: 住宿楼层里有一家店。
 - original: キオスクです。「ふしぎなアメ」とか、実際にゲームの中で出てくるものをつくったほうが面白いんじゃないかと思って。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 是售货亭。我想，做“神奇糖果”之类实际在游戏里出现的东西，会不会更有趣。
 - original: 「おいしいみず」もそうですね。
   role: answer
@@ -664,14 +664,14 @@ parallel_items:
 - type: heading
   level: 2
   original: 「塗りつぶしたらいいじゃん」
-  translation: “涂满不就行了嘛”
+  translation: “涂掉不就行了嘛”
 - original: ヒロシさんはもうポケモンに関しては詳しいんですか。
   role: answer
   speaker: 皆川壮一郎
   translation: 藤原先生对宝可梦已经相当了解了吗？
 - original: 全然詳しくない。でも「ポケモンGO」は結構やったので、そのあたりは。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 完全不了解。不过《Pokémon GO》我玩得挺多的，这方面还算知道一些。
 - original: 素人のスタンスを貫き通しているところもさすがだなと思うんですが、ごく最近(講義は2023年の12月に実施)だとフェンディ※3とのコラボが発表されましたね。
   role: answer
@@ -697,7 +697,7 @@ parallel_items:
 - original: そうですね。いちばん最初のNYのハイプフェストのときにつくったアイテムなんですけど、袖のところのサンダーボルトのロゴの一部、〝FRAGMENT〞の文字が白く塗りつぶされているんです。これ、実は商標の問題でこうせざるを得なかったという裏事情がありました。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是的。那是最早纽约Hypefest时制作的单品，袖子处闪电标志的一部分，也就是“FRAGMENT”的文字被涂成了白色。这其实是出于商标问题不得不这么做，背后有这样的内情。
+  translation: 是的。那是最早纽约Hypefest时制作的单品，袖子处Thunderbolt标志的一部分，也就是“FRAGMENT”的文字被涂成了白色。这其实是出于商标问题不得不这么做，背后有这样的内情。
   note: Hypefest是纽约举办的街头文化潮流活动。
 - original: でも商品はつくっちゃってたんですよね。
   role: answer
@@ -722,7 +722,7 @@ parallel_items:
   translation: 于是我们想“啊，原来这样也行”，东西虽然已经做好了，但还是把“FRAGMENT”的部分整个重新涂了一遍。经历了这样一番浩大的工序，才终于得以推向市场。
 - original: 確かに、〝FRAGMENT〞の社名が入らなかったら、これはもうコラボじゃなくなるので。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 确实，如果不带“FRAGMENT”的公司名，这就不算联名了。
 - original: 僕はこういうデザインだと思っていました（笑）。
   role: answer
@@ -743,57 +743,57 @@ parallel_items:
 - type: heading
   level: 2
   original: 「みんなが認識しているものだから、ちょっと変えるだけ」藤原ヒロシのコラボレーションのルール
-  translation: “因为是大家都认识的东西，所以只需稍作改变”藤原浩的合作规则
+  translation: “因为是大家都认识的东西，所以只需稍作改变”——藤原浩的联名法则
 - original: 藤原ヒロシ（以下藤原） デザイン集団「フラグメント fragment design」主宰。世界中の企業とのコラボレーションを手がけている
-  translation: 藤原浩（以下简称藤原） 设计团体“Fragment fragment design”主理人。与全球各地企业开展合作。
+  translation: 藤原浩（以下简称藤原）：设计团队“fragment design”主理人，与全球各地企业开展联名合作。
 - original: 皆川壮一郎（以下皆川） クリエイティブディレクター。株式会社みんな代表（2023年時点では博報堂ケトル所属）
-  translation: 皆川壮一郎（以下简称皆川） 创意总监。株式会社Minna代表（2023年时隶属于博报堂Kettle）。
+  translation: 皆川壮一郎（以下简称皆川）：创意总监，株式会社Minna代表（2023年时隶属于博报堂Kettle）。
 - original: 鹿瀬島英介（以下鹿瀬島） 株式会社ポケモン執行役員
-  translation: 鹿濑岛英介（以下简称鹿濑岛） 株式会社宝可梦执行役员。
+  translation: 鹿濑岛英介（以下简称鹿濑岛）：株式会社宝可梦执行役员。
 - type: heading
   level: 2
   original: 「監修」は「校閲」ではない
-  translation: 「监修」不是「校阅」
+  translation: “监修”不是“校阅”
 - original: 最後に、ここからがいちばん大事なんですけど、ヒロシさん、このチームのことを「新しいことを探し続けている最高のチーム」とおっしゃっています。素晴らしい姿勢ですよね、これは。
   role: answer
   speaker: 皆川壮一郎
-  translation: 最后这一点是最重要的。藤原先生，您说过这个团队是「不断探索新事物的最棒的团队」。这种姿态非常出色。
+  translation: 最后这一点是最重要的。藤原先生，您说过这个团队是“不断探索新事物的最棒团队”。这种姿态非常出色。
 - original: 僕が言ったことをまとめて形にしてくれる。ホテルのワンフロアでやろうとか、そういうことも笑い話ですませずに、最後まで付き合ってくれる。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 他们会把我说的想法归纳成形。比如在酒店的一层楼里办活动之类的，这些事他们不会当成玩笑一笑而过，而是会一直陪我做到最后。
+  speaker: 藤原浩
+  translation: 他们会把我说的想法整理成形。比如在酒店包下一层楼之类的事，他们不会当成玩笑一笑而过，而是会一直陪我做到最后。
 - original: あと、「無理してやらない」というルールも素晴らしいと思います。「4月がきたから何かやらなきゃ」で始まる仕事って結構多いんですけど、いいことが思いつかなかったらやらない。定期的なミーティングは組んでいるんですか？
   role: answer
   speaker: 皆川壮一郎
-  translation: 另外，「不勉强去做」这条规则我也觉得很出色。很多工作都是从「4月到了，总得做点什么」开始的，但如果想不出好点子就不做。你们会安排定期会议吗？
+  translation: 另外，“不勉强去做”这条规则我也觉得很出色。很多工作都是从“4月到了，总得做点什么”开始的，但如果想不出好点子就不做。你们会安排定期会议吗？
 - original: そうですね。たまにお会いして、そこからもう一回、ゼロベースでディスカッションをするみたいな形ですね。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是的。偶尔见面，然后从那里再一次从零开始讨论，大概就是这种形式。
+  translation: 是的。偶尔见面，然后从零开始重新讨论，大概就是这种形式。
 - original: ヒロシさんが「アイデンティティが強ければ強いほど、いじりがいがある」という話をされていたんですけど、ポケモンはその最たるものということですかね？ 確立されている。
   role: answer
   speaker: 皆川壮一郎
-  translation: 藤原先生说过「认同感越强，就越有改造的余地」，宝可梦可以说是最典型的例子吧？它已经确立起来了。
+  translation: 藤原先生说过“辨识度越强，就越有发挥改造的余地”，宝可梦可以说是最典型的例子吧？它的形象已经非常稳固了。
 - original: すでにある、みんなが認識しているものだから、ちょっと変えるだけ。むしろそのくらいのほうが面白みが出せると思います。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 正因为是已经存在、大家都认识的东西，所以只要稍微改动一下。反倒这种程度更能做出趣味来。
+  speaker: 藤原浩
+  translation: 正因为是已经存在、大家都认识的东西，所以只要稍微改动一下就好。反倒这种程度更能做出趣味来。
 - original: 「素人であることも大切だ」とおっしゃっていましたよね。
   role: answer
   speaker: 皆川壮一郎
-  translation: 您还说过「保持外行身份也很重要」。
+  translation: 您还说过“保持外行身份也很重要”。
 - original: 外部の目線で仕事をするということ、それが醍醐味でもあるんです。僕が自分からどんどんやって、ポケモンの社員みたいに染まってしまったら、意味がないかなって。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 以外部视角去做工作，这也是其中的乐趣所在。如果我自己一个劲地做，完全染上宝可梦公司员工的样子，那就没意义了。
+  speaker: 藤原浩
+  translation: 以外部视角去做工作，这也是其中的乐趣所在。如果我自己一个劲地投入，完全染上宝可梦公司员工的气息，那就没意义了。
 - original: そこは鹿瀬島さんがサポートしているということなんですか？
   role: answer
   speaker: 皆川壮一郎
-  translation: 这方面是由鹿瀬島先生来支持的吗？
+  translation: 这方面是由鹿濑岛先生来支持的吗？
 - original: そうですね。ヒロシさんがポケモンに詳しくない部分で、ポケモンのポケモンらしさみたいなものの担保は、僕ら側でしっかりやろうという、そういう連携の仕方ですね。
   role: answer
   speaker: 鹿瀬島英介
-  translation: 是的。在藤原先生不太了解宝可梦的部分，由我们这边来切实保证宝可梦之所以像宝可梦的东西，就是这种合作方式。
+  translation: 是的。在藤原先生不太了解宝可梦的部分，由我们这边切实守护宝可梦之所以为宝可梦的特质，就是这种配合方式。
 - original: 今日はブランドサイドの人もたくさんいらしてるんですけど、いつも広告会社でクライアントワークをやっている立場として、とても勉強になりました。
   role: answer
   speaker: 皆川壮一郎
@@ -832,7 +832,7 @@ parallel_items:
   translation: 对藤原先生来说，客户方的这种姿态怎么样？
 - original: あまり気にしたことがないんですけど、いいこともあれば、悪いこともあるのかな。これをあまり大きな声で言っちゃうと、断りづらいことがたくさん出てくる。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 我其实不太在意这些，不过大概有好的方面，也有不好的方面吧。要是把这事太大声说出去，就会冒出很多难以拒绝的事。
 - original: そうですね。
   role: answer
@@ -852,7 +852,7 @@ parallel_items:
   translation: 最后，请谈谈这个项目里双方各自得到了什么。
 - original: 僕はファミリー層だったり子どもだったり、自分の認知度がよくも悪くもすごく高くなりました。
   role: answer
-  speaker: 藤原ヒロシ
+  speaker: 藤原浩
   translation: 我这边，在家庭层和孩子当中，不管好坏，我的知名度都变得非常高。
 - original: 鹿瀬島さんは？
   role: answer
@@ -877,7 +877,7 @@ parallel_items:
 - original: 門前払いしてしまう立場に（笑）。
   role: answer
   speaker: 皆川壮一郎
-  translation: （笑）我们处在不得不把人拒之门外的立场。
+  translation: 反而变成把别人拒之门外的立场了（笑）。
 - original: いえいえ、どういう面白いことができそうかは、どの相手であっても考えていますよ。とりあえずお会いするだけでもすごく楽しいので。
   role: answer
   speaker: 鹿瀬島英介
@@ -885,7 +885,7 @@ parallel_items:
 - original: 今日は貴重なお話をありがとうございました。
   role: answer
   speaker: 皆川壮一郎
-  translation: 今天谢谢您讲了这么宝贵的内容。
+  translation: 今天谢谢您分享了这么宝贵的内容。
 - original: ありがとうございました。
   role: answer
   speaker: 鹿瀬島英介
@@ -896,12 +896,13 @@ parallel_items:
   translation: 联名的话题一个半小时完全不够。本来还有很多想介绍的案例，不过今天的内容对我自己来说也很有收获。
 - original: コラボレーションって簡単に始まるけど、先に進むのと同時に考え方が深く深くいく、というのが面白み。大変かもしれないですけど、それをやらないと意味がないということですね。
   role: answer
-  speaker: 藤原ヒロシ
-  translation: 联名这件事开始起来很简单，但在推进的同时想法会越来越深入，这正是它的有趣之处。虽然可能会很辛苦，但不这么做就没有意义。
+  speaker: 藤原浩
+  translation: 联名这件事开始起来很简单，但在推进的同时思考会越走越深，这正是它的有趣之处。虽然可能会很辛苦，但不这么做就没有意义。
 - original: ただ組むだけじゃ意味がない、というのがいちばんの示唆でした。なので、これは繰り返しなんですけど、とにかく何でも知りたがるというか、深く掘ることで面白いものが見えてくるというのがヒロシさんの教えだと思います。
   role: answer
   speaker: 皆川壮一郎
-  translation: 只是凑在一起没有意义，这是最大的启发。所以，虽然这是重复，但总之对什么都要想知道、要深挖，才能看到有趣的东西，我想这就是藤原先生的教诲。
+  translation: “只是凑在一起没有意义”，这是最大的启发。所以虽然有些重复，但总之对什么都要抱有好奇心、不断深挖，才能看到有趣的东西，我想这就是藤原先生给我们的启示。
 - original: 写真／shutterstock
-  translation: 图片／shutterstock
+  translation: 供图：Shutterstock
+  hidden: true
 ---

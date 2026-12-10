@@ -50422,7 +50422,7 @@
   observations:
   - anchor: 4
     seg: 3
-    text: ANA自2023年3月起参与“飞行的皮卡丘计划”
+    text: ANA自2023年3月起参与“飞翔皮卡丘计划”
   - anchor: 12
     seg: 11
     text: 怪力因体型无法容纳经济舱座位，改在商务舱担任安装肩带
@@ -50479,7 +50479,7 @@
       ndex: 4
     - name: 杰尼龟
       ndex: 7
-    - name: ピカチュウ
+    - name: 皮卡丘
       ndex: 25
     - name: 米立龙
       ndex: 978
@@ -50488,8 +50488,8 @@
     works:
     - name: 宝可梦 红·绿
       slug: red-green
-    - name: ポケットモンスター X・Y
-      slug: null
+    - name: 宝可梦 X·Y
+      slug: x-y
   id: corporate-topic-34-pokemon-cafe-hospitality-experience
   observations:
   - anchor: 4
@@ -50527,14 +50527,14 @@
     text: 资格制度与考试始于2015年
   - anchor: 19
     seg: 18
-    text: 2024年此类活动在全国举办2000次以上，累计超1万名官方评定参与
+    text: 2024年此类活动在全国举办2000次以上，累计超1万名公认裁判参与
 2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video:
   facets:
     people:
     - name: 下川尚子
       role: mentioned
     places:
-    - name: 久留米大学医学部脳神経外科講座
+    - name: 久留米大学医学部脑神经外科教研室
       what: 提供评论的机构
       world: real
     pokemon:
@@ -50547,9 +50547,7 @@
     - name: 树才怪
       ndex: 185
     works:
-    - name: POKETOON
-      slug: null
-    - name: 儿童MRI检查说明视频宝可梦版「和宝可梦一起看看MRI检查吧！」
+    - name: 儿童MRI检查说明视频宝可梦版“和宝可梦一起看看MRI检查吧！”
       slug: null
   id: corporate-topic-37-pediatric-mri-pokemon-preparation-video
   observations:
@@ -50564,7 +50562,7 @@
     people: []
     places:
     - name: 宝可梦公园
-      what: 期间限定的主题乐园
+      what: 常设社区主题公园
       world: real
     - name: 福岛县
       what: 吉利蛋公园所在地
@@ -50588,15 +50586,15 @@
       ndex: 74
     - name: 呆呆兽
       ndex: 79
-    - name: イワーク
+    - name: 大岩蛇
       ndex: 95
     - name: 吉利蛋
       ndex: 113
-    - name: プテラ
+    - name: 化石翼龙
       ndex: 142
     - name: 水水獭
       ndex: 501
-    - name: チゴラス
+    - name: 宝宝暴龙
       ndex: 696
     works: []
   id: corporate-topic-38-pokemon-parks-community-playground
@@ -50610,7 +50608,7 @@
 2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda:
   facets:
     people:
-    - name: 読売新聞
+    - name: 读卖新闻
       role: speaker
     - name: 增田顺一
       role: speaker
@@ -50625,7 +50623,7 @@
     - name: 宝可梦森林
       what: 园区区域
       world: real
-    - name: 卡雅茨利镇
+    - name: 草纱镇
       what: 园区区域
       world: real
     - name: 友好商店
@@ -50677,7 +50675,7 @@
     pokemon:
     - name: 皮卡丘
       ndex: 25
-    - name: ラプラス
+    - name: 拉普拉斯
       ndex: 131
     - name: 百变怪
       ndex: 132
@@ -50735,17 +50733,17 @@
     people:
     - name: 米原善成
       role: mentioned
-    - name: きのしたちひろ
+    - name: 木下千寻
       role: mentioned
     places: []
     pokemon:
     - name: 妙蛙种子
       ndex: 1
-    - name: ナッシー
+    - name: 椰蛋树
       ndex: 103
     - name: 小笃儿
       ndex: 731
-    - name: 卡璞・哞哞
+    - name: 卡璞·哞哞
       ndex: 787
     works:
     - name: 宝可梦生态图鉴
@@ -50756,8 +50754,6 @@
       slug: red-green
     - name: 宝可梦 朱·紫
       slug: scarlet-violet
-    - name: ポケットモンスター スカーレット
-      slug: null
   id: corporate-topic-41-pokemon-ecology-illustrated-book
   observations:
   - anchor: 5
@@ -50769,10 +50765,6 @@
 2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin:
   facets:
     people:
-    - name: 莉可
-      role: mentioned
-    - name: 罗伊
-      role: mentioned
     - name: 林宥嘉
       role: mentioned
     places:
@@ -50824,8 +50816,6 @@
     pokemon:
     - name: 呆呆兽
       ndex: 79
-    - name: クラブ
-      ndex: 98
     - name: 基拉祈
       ndex: 385
     works:
@@ -50842,14 +50832,14 @@
 2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii:
   facets:
     people:
-    - name: 森井ユカ
+    - name: 森井由佳
       role: mentioned
     places: []
     pokemon:
     - name: 百变怪
       ndex: 132
-    - name: 胖丁
-      ndex: 39
+    - name: 皮皮
+      ndex: 35
     works:
     - name: 宝可梦卡牌
       slug: null
@@ -50926,8 +50916,6 @@
       slug: trading-card-game-pocket
     - name: 宝可梦 钻石·珍珠
       slug: diamond-pearl
-    - name: ポケポケ
-      slug: null
   id: interview-creatures-recruit-sound-creator
   observations:
   - anchor: 2
