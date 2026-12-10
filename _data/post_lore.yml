@@ -51093,28 +51093,22 @@
   facets:
     people: []
     places:
-    - name: 新镇
+    - name: 思巧镇
       what: 游戏舞台
       world: game
     pokemon:
-    - name: ピカチュウ
+    - name: 皮卡丘
       ndex: 25
     - name: 海豹球
       ndex: 363
-    - name: ニャビー
+    - name: 火斑喵
       ndex: 725
-    - name: 伽勒尔喵喵
-      ndex: 52
     works:
     - name: Pokémon Friends
       slug: friends
     - name: Pokémon Smile
       slug: smile
-    - name: Think!Think!（シンクシンク）
-      slug: null
-    - name: 宝可梦朋友
-      slug: null
-    - name: ニャビーのぼうけん
+    - name: Think!Think!
       slug: null
   id: corporate-topic-48-pokemon-friends-brain-training-wonderlab
   observations:
@@ -51185,7 +51179,7 @@
 2026-02-16-interview-famitsu-2026-pokopia:
   facets:
     people:
-    - name: ファミ通
+    - name: Fami通
       role: speaker
     - name: 大森滋
       role: speaker
@@ -51258,7 +51252,7 @@
       what: 宝可梦中心东北所在地
       world: real
     pokemon:
-    - name: ピカチュウ
+    - name: 皮卡丘
       ndex: 25
     - name: 电龙
       ndex: 181
@@ -51280,7 +51274,7 @@
 2026-03-25-interview-famitsu-2026-champions-hoshino-1:
   facets:
     people:
-    - name: 質問者
+    - name: 提问者
       role: speaker
     - kind: staff
       name: 星野正昭
@@ -51414,9 +51408,7 @@
       ndex: 5
     - name: 喷火龙
       ndex: 6
-    - name: クラブ
-      ndex: 98
-    - name: ミュウ
+    - name: 梦幻
       ndex: 151
     - name: 洛奇亚
       ndex: 249
@@ -51591,7 +51583,7 @@
       slug: sword-shield
     - name: 宝可梦 朱·紫
       slug: scarlet-violet
-    - name: 宝可梦 风与浪
+    - name: 宝可梦 风与波
       slug: null
     - name: 宝可梦 红宝石·蓝宝石
       slug: ruby-sapphire
@@ -51631,9 +51623,6 @@
     places:
     - name: 棱镜塔
       what: 阴影被排除的建筑
-      world: game
-    - name: 皇家骑士
-      what: 夜间出入的场所
       world: game
     - name: 密阿雷市
       what: 游戏舞台城市
@@ -51771,7 +51760,7 @@
 2026-08-20-interview-famitsu-2026-champions-hoshino-2:
   facets:
     people:
-    - name: 質問者
+    - name: Fami通
       role: speaker
     - kind: staff
       name: 星野正昭
@@ -51787,7 +51776,7 @@
       role: mentioned
     - name: 白秋
       role: mentioned
-    - name: 桃月なしこ
+    - name: 桃月梨子
       role: mentioned
     - name: 小杉怜子
       role: mentioned
@@ -52187,19 +52176,17 @@
     people: []
     places:
     - name: 能登町宇出津
-      what: ごいた发祥地
+      what: Goita发祥地
       world: real
     - name: 石川县
-      what: ごいた诞生地
+      what: Goita诞生地
       world: real
     - name: 能登
-      what: ごいた流传地区
+      what: Goita流传地区
       world: real
     pokemon: []
     works:
-    - name: 宝可梦ごいた
-      slug: null
-    - name: 宝可梦 ごいた
+    - name: Pokémon GOITA
       slug: null
   id: corporate-topic-54-noto-goita-traditional-game-revival
   observations:
@@ -52323,9 +52310,7 @@
       slug: null
     - name: 伊哈托夫物语
       slug: null
-    - name: 宝可梦XD 暗之旋风黑暗洛奇亚
-      slug: null
-    - name: 宝可梦特罗泽
+    - name: 宝可梦益智方块
       slug: null
     - name: 黄铁镇
       slug: null
@@ -52407,28 +52392,26 @@
 2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori:
   facets:
     people:
-    - name: 電ファミ
+    - name: 电Fami
       role: speaker
     - name: 大森滋
       role: speaker
       slug: ohmori-shigeru
-    - name: 南野（あき）
+    - name: 南野Aki
       role: mentioned
-    - name: 田尻
+    - name: 田尻智
       role: mentioned
-    - name: 增田（顺一）
+    - name: 增田顺一
       role: mentioned
     - name: TAITAI
       role: mentioned
-    - name: ジスロマ
+    - name: 吉斯洛马
       role: mentioned
     places:
     - name: 北海道
       what: 游戏内派遣雨女的地区
       world: game
-    pokemon:
-    - name: プリン
-      ndex: 39
+    pokemon: []
     works:
     - name: Pokémon Pokopia
       slug: pokopia
@@ -52436,7 +52419,7 @@
       slug: oras
     - name: 宝可梦 红·绿
       slug: red-green
-    - name: 雨のちハレ女
+    - name: 雨后晴女
       slug: null
     - name: 美少女梦工场
       slug: null
@@ -52456,7 +52439,7 @@
   observations:
   - anchor: 20
     seg: 19
-    text: 大森滋称《ぽこ あ ポケモン》与《雨のちハレ女》是同时推进开发的作品
+    text: 大森滋称《Pokémon Pokopia》与《雨后晴女》是同时推进开发的作品
   - anchor: 150
     seg: 149
     text: 大森滋称把魔法少女称为“晴女”时，企划成形，一切统合起来
