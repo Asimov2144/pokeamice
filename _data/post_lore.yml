@@ -23085,6 +23085,23 @@
     title: 社长问《宝可梦 黑·白》第4章：未曾改变的“宝可梦本质”（等离子队、哲学反思与永不毕业的乐趣）
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-iwata-asks-bw-chapter-4-unchanging-pokemon-essence/
     why: 社长问问BW版已公开，本篇提及该采访
+2010-09-16-interview-cesa-2010-hgss-morimoto-award-comment:
+  facets:
+    people:
+    - name: 森本茂树
+      role: speaker
+      slug: morimoto-shigeki
+    places: []
+    pokemon:
+    - name: 洛奇亚
+      ndex: 249
+    works:
+    - name: 宝可梦 心金·魂银
+      slug: heartgold-soulsilver
+    - name: 宝可梦 金·银
+      slug: gold-silver
+  id: interview-cesa-2010-hgss-morimoto-award-comment
+  observations: []
 2010-09-16-interview-famitsu-1137-ishihara-masuda-bw-launch:
   facets:
     people:
@@ -33925,6 +33942,33 @@
     title: 宝可梦公司官方专访 领袖篇：支撑全球事业的核心管理者谈职业轨迹与挑战志向（河本拓 × 鹿瀬岛英介 × 福嶋ゆかり）
     url: /developer-interviews/pokemon-company-recruit/interview-tpc-leaders-challenge/
     why: 同为2014-05-01宝可梦公司官方专访
+2014-05-13-interview-gameinformer-2014-05-13-masuda-music-master:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 黑2·白2
+      slug: black2-white2
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦 心金·魂银
+      slug: heartgold-soulsilver
+    - name: 宝可梦竞技场
+      slug: stadium
+  id: interview-gameinformer-2014-05-13-masuda-music-master
+  observations: []
 2014-05-14-interview-pokemoncom-2014-maestro:
   facets:
     people:
@@ -34192,6 +34236,79 @@
     title: Game Freak’s Origins And Its Pre-Pokémon Games
     url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E7%BA%A2%E7%BB%BF/game%20freak/interview-game-informer-game-freak-origins-pre-pokemon/
     why: 同述GAME FREAK由同人志起步及《Quinty》南梦宫发行
+2014-09-18-interview-cesa-2014-09-18-xy-masuda-ohmori-speeches:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 大森滋
+      role: speaker
+      slug: ohmori-shigeru
+    - name: 伊集院光
+      role: speaker
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+  id: interview-cesa-2014-09-18-xy-masuda-ohmori-speeches
+  observations: []
+2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken:
+  facets:
+    people:
+    - name: 4Gamer
+      role: speaker
+    - name: 原田胜弘
+      role: speaker
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon:
+    - name: 鲤鱼王
+      ndex: 129
+    works:
+    - name: 宝可拳 POKKÉN TOURNAMENT
+      slug: pokken-tournament
+    - name: 宝可梦 X·Y
+      slug: x-y
+  id: interview-4gamer-2014-10-08-tgs-harada-pokken
+  observations: []
+2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori:
+  facets:
+    people:
+    - name: 大森滋
+      role: speaker
+      slug: ohmori-shigeru
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 烈空坐
+      ndex: 384
+    - name: 甲贺忍蛙
+      ndex: 658
+    works:
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 火红·叶绿
+      slug: firered-leafgreen
+    - name: 宝可梦 心金·魂银
+      slug: heartgold-soulsilver
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+  id: interview-gamesradar-2014-10-oras-masuda-ohmori
+  observations: []
 2014-10-31-gamefreak-director-242:
   facets:
     people:
@@ -34456,6 +34573,59 @@
     title: “为全世界所有孩子创造喜爱的作品，让人既感动又心怀敬畏”——西班牙《国家报》专访增田顺一与大森滋
     url: //interview-elpais-oras-masuda-ohmori/
     why: 同在巴塞罗那，增田顺一接受采访与演讲
+2014-11-11-interview-nintendolife-2014-11-oras-masuda-ohmori:
+  facets:
+    people:
+    - name: 大森滋
+      role: speaker
+      slug: ohmori-shigeru
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    places: []
+    pokemon:
+    - name: 盖欧卡
+      ndex: 382
+    - name: 好啦鱿
+      ndex: 686
+    - name: 仙子伊布
+      ndex: 700
+    works:
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 X·Y
+      slug: x-y
+  id: interview-nintendolife-2014-11-oras-masuda-ohmori
+  observations: []
+2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown:
+  facets:
+    people:
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 大森滋
+      role: mentioned
+      slug: ohmori-shigeru
+    - name: 森本茂树
+      role: mentioned
+      slug: morimoto-shigeki
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 呆呆兽
+      ndex: 79
+    - name: 火稚鸡
+      ndex: 255
+    works:
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+  id: interview-famitsu-2014-11-21-oras-nicofarre-countdown
+  observations: []
 2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino:
   facets:
     people:
