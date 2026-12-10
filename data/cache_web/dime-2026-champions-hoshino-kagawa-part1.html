@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+        <script>
+            (() => {
+                const abTestPatterns = {"default":{"from":0,"to":0.97},"a":{"from":0.97,"to":0.98},"b":{"from":0.98,"to":0.99},"c":{"from":0.99,"to":1}};
+                const validateAbTestPatternCookie = (abtCookie) => {
+                    if(!abtCookie.indexOf("_debug_")) return true;
+                    for(const [key, _] of Object.entries(abTestPatterns)) {
+                        if(key === abtCookie) {
+                            return true;
+                        }
+                    }
+                    return false;
+                }
+                const getAbTestPatternCookie = () => {
+                    const abTestCookie = "sgk_ab_test_pattern=";
+                    const decodedCookies = decodeURIComponent(document.cookie);
+                    const ca = decodedCookies.split(";");
+                    for(let i = 0; i <ca.length; i++) {
+                        let c = ca[i];
+                        while (c.charAt(0) === " ") {
+                            c = c.substring(1);
+                        }
+                        if (c.indexOf(abTestCookie) === 0) {
+                            return c.substring(abTestCookie.length, c.length);
+                        }
+                    }
+                    return null;
+                }
+                const setAbTestPatternCookie = () => {
+                    const rand = Math.random();
+                    let cookie = "";
+                    for(const [key, value] of Object.entries(abTestPatterns)) {
+                        if(value.from <= rand && rand < value.to) {
+                            cookie = key;
+                            break;
+                        }
+                    }
+                    if(!cookie) return false;
+                    const d = new Date();
+                    d.setTime(d.getTime() + (1800000 ) );
+                    const exp = "expires="+ d.toUTCString();
+                    const maxAge = "Max-Age=" + (1800000 / 1000);
+                    document.cookie = "sgk_ab_test_pattern=" + cookie + ";" + exp + ";" + maxAge + ";path=/";
+                }
+        
+                const abTestPatternCookie = getAbTestPatternCookie();
+                if(abTestPatternCookie) {
+                    const isValid = validateAbTestPatternCookie(abTestPatternCookie);
+                    if(!isValid) {
+                        setAbTestPatternCookie();
+                        if (document.referrer) {
+                          sessionStorage.setItem("original_referrer", document.referrer);
+                        }
+                        location.reload();
+                    } else {
+                      window["sgk_ab_test_pattern"] = abTestPatternCookie;
+                      const d = new Date();
+                      d.setTime(d.getTime() + (1800000 ) );
+                      const exp = "expires="+ d.toUTCString();
+                      const maxAge = "Max-Age=" + (1800000 / 1000);
+                      document.cookie = "sgk_ab_test_pattern=" + abTestPatternCookie + ";" + exp + ";" + maxAge + ";path=/";
+                    }
+                } else {
+                    setAbTestPatternCookie();
+                    if (document.referrer) {
+                      sessionStorage.setItem("original_referrer", document.referrer);
+                    }
+                    location.reload();
+                }
+                
+            })();
+        </script>
+        <script>window.device_type='PC';</script><script class="set-shogakukan-id-login-state">
+  window.is_login_shogakukan_id_=false;
+  window.user_info_shogakukan_id_=null;
+</script>
+<script class="shogakukan_utility_load_article_info_dataLayer">
+window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({'post_id_sgk': '2133382'});
+window.dataLayer.push({'post_date_sgk': '2026-07-17 17:00:06'});
+window.dataLayer.push({'post_title_sgk': 'ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！'});
+window.dataLayer.push({'post_modified_sgk': '2026-07-17 17:30:42'});
+window.dataLayer.push({'post_type_sgk': 'post'});
+window.dataLayer.push({'post_status_sgk': 'publish'});
+window.dataLayer.push({'term_sgk': 'category::エンタメ,category::エンタメニュース,post_tag::ポケモン'});
+window.dataLayer.push({'postmeta_sgk': 'analysis_post_type::編集記事_編集記事'});
+window.dataLayer.push({'category_sgk': 'エンタメ,エンタメニュース'});
+window.dataLayer.push({'tag_sgk': 'ポケモン'});
+window.dataLayer.push({'analysis_post_type_postmeta_sgk': '編集記事_編集記事'});
+ </script> <!-- TDにテストパターン送信 -->
+<script>
+window.custom_type=window.sgk_ab_test_pattern;
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W6XRWNT');</script>
+<!-- End Google Tag Manager -->
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+<script>
+  var googletag = googletag || {};
+  googletag.cmd = googletag.cmd || [];
+
+  var abtest = Math.random() * 10;
+
+  if (abtest >= 1) {
+    (function(){
+      var dmads = document.createElement('script');
+      dmads.async = true;
+      dmads.src = 'https://micro.rubiconproject.com/prebid/dynamic/20316.js';
+
+      var node = document.getElementsByTagName('script')[0];
+      node.parentNode.insertBefore(dmads, node);
+    })();
+
+    var pbjs = pbjs || {};
+    pbjs.que = pbjs.que || [];
+    var failSafeTimeout = 3000;
+  }
+</script>
+
+<script>
+
+  if (abtest < 1) {
+
+    googletag.cmd.push(function() {
+      googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-mainleft_300x250_article', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-0').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-mainright_300x250_article', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-1').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-middleleft_300x250_article', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-2').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-middleright_300x250_article', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-3').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-rightcolumnfooter_300x250_all', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-4').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc//rectangle-premium_300x250_all', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-5').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc//billboard-header_970x250_all', [[1,1],[970, 250]], 'div-gpt-ad-1530076736689-6').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc//rectangle-footerleft_300x250_all', [[1,1],[300, 250]], 'div-gpt-ad-1533179984405-0').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc//rectangle-footerright_300x250_all',[[1,1], [300, 250]], 'div-gpt-ad-1533179984405-1').addService(googletag.pubads());
+      googletag.defineSlot('/18319668/dime-pc//wipe-banner_1x1_article', [1, 1], 'div-gpt-ad-1739941863347-0').addService(googletag.pubads());
+
+      googletag.pubads().setTargeting('demandmanager', 'no');
+
+      googletag.pubads().setTargeting("url_dime", location.href);
+
+
+      googletag.pubads().collapseEmptyDivs();
+      googletag.pubads().enableSingleRequest();
+      googletag.enableServices();
+    });
+
+  } else {
+
+    googletag.cmd.push(function() {
+      if ( location.pathname.match(/^\/$/) ) { //Top Page
+        googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-rightcolumnfooter_300x250_all', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-4').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc//rectangle-premium_300x250_all', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-5').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc//billboard-header_970x250_all', [[1,1],[970, 250]], 'div-gpt-ad-1530076736689-6').addService(googletag.pubads());
+      } else {
+        googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-mainleft_300x250_article', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-0').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-mainright_300x250_article', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-1').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-middleleft_300x250_article', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-2').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-middleright_300x250_article', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-3').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc/dime-pc//rectangle-rightcolumnfooter_300x250_all', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-4').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc//rectangle-premium_300x250_all', [[1,1],[300, 600], [300, 250]], 'div-gpt-ad-1530076736689-5').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc//billboard-header_970x250_all',[[1,1], [970, 250]], 'div-gpt-ad-1530076736689-6').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc//rectangle-footerleft_300x250_all', [[1,1],[300, 250]], 'div-gpt-ad-1533179984405-0').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc//rectangle-footerright_300x250_all',[[1,1], [300, 250]], 'div-gpt-ad-1533179984405-1').addService(googletag.pubads());
+        googletag.defineSlot('/18319668/dime-pc//wipe-banner_1x1_article', [1, 1], 'div-gpt-ad-1739941863347-0').addService(googletag.pubads());
+      }
+
+      googletag.pubads().setTargeting('demandmanager', 'yes');
+
+      googletag.pubads().setTargeting("url_dime", location.href);
+
+
+      googletag.pubads().disableInitialLoad();
+      googletag.pubads().collapseEmptyDivs();
+      googletag.pubads().enableSingleRequest();
+      googletag.enableServices();
+
+      pbjs.que.push(function () {
+        pbjs.rp.requestBids({
+          callback: sendAdServerRequest
+        });
+      });
+    });
+
+  }
+
+  var adunits = document.querySelectorAll('div[id^="div-gpt-ad-"]');
+  for (var i = 0; i < adunits.length; i++) {
+    var myad = adunits[i].getAttribute('id');
+    console.log('Ads : '+myad);
+    googletag.cmd.push(function(){googletag.display(myad);});
+  }
+ </script>
+
+<script>
+  if (abtest >= 1) {
+    pbjs.adserverRequestSent = false;
+    var sendAdServerRequest = function() {
+      googletag.cmd.push(function() {
+        if (pbjs.adserverRequestSent) {
+          return;
+        }
+        pbjs.adserverRequestSent = true;
+        googletag.pubads().refresh();
+      });
+    };
+
+    setTimeout(function() {
+      sendAdServerRequest();
+    }, failSafeTimeout);
+  }
+</script>
+	<meta charset="utf-8">
+	<meta name="robots" content="index,follow,max-image-preview:large">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+	<meta name="format-detection" content="telephone=no">
+	<meta http-equiv="imagetoolbar" content="no">
+	<meta name="author" content="Shogakukan Inc.">
+	<meta name="copyright" content="Shogakukan Inc.">
+	<meta name="viewport" content="width=device-width">
+
+	<meta name="description" content="Nintendo Switch、スマートフォンで配信中の『Pok&eacute;mon Champions（ポケモンチャンピオンズ）』が全世界1000万DLを突破した。本作を機にポケモンバトルの面白さ・奥深さ・戦略性に改めて気づかされたプレイヤーも...">
+	<meta name="keywords" content="@DIME,アットダイム,DIME,ダイム,スマホ,クルマ,クレジットカード,家電,レビュー,評価,仕事術,トレンド,ライフハック">
+	<title>ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！｜@DIME アットダイム</title>
+
+		<link rel="canonical" href="https://dime.jp/genre/2133382/">
+	<link href="/assets/img/favicon.ico" rel="shortcut icon" type="image/ico">
+	<link href="/assets/img/favicon.ico" rel="icon" type="image/ico">
+	<link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+				<link rel="preload" as="image" href="https://dime.jp/wp-content/uploads/2026/07/2-18-770x433.jpg" type="image/jpeg" fetchpriority="high" />
+			
+	<link rel="stylesheet" href="/assets/css/styles.css?v=20250423" media="all">
+	<link rel="stylesheet" href="/assets/css/single.css?20241205" media="all"><link rel="stylesheet" href="/assets/css/toc.css" media="all"><link rel="stylesheet" href="/assets/css/description.css" media="all"><link rel="stylesheet" href="/assets/css/single-secondstage.css" media="all"><link rel="stylesheet" href="/assets/css/balloon.css" media="all"><link rel="stylesheet" href="/assets/css/color-linkbutton.css" media="all">	
+	<meta name="item-title" content="ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！｜@DIME アットダイム">
+	<meta name="item-image" content="https://dime.jp/wp-content/uploads/2026/07/2-18-770x433.jpg">
+	
+	<meta property="fb:app_id" content="147197858732632">
+	<meta property="og:title" content="ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！｜@DIME アットダイム">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://dime.jp/genre/2133382/">
+	<meta property="og:site_name" content="@DIME アットダイム">
+	<meta property="og:description" content="Nintendo Switch、スマートフォンで配信中の『Pok&eacute;mon Champions（ポケモンチャンピオンズ）』が全世界1000万DLを突破した。本作を機にポケモンバトルの面白さ・奥深さ・戦略性に改めて気づかされたプレイヤーも...">
+	<meta property="og:image" content="https://dime.jp/wp-content/uploads/2026/07/2-18-770x433.jpg">
+	
+	<link rel="stylesheet" href="/assets/css/colorbox.css" media="all">
+	
+	<meta name="twitter:card" value="summary_large_image">
+	<meta name="twitter:site" value="@DIME_HACKS">
+	<meta name="twitter:creator" value="@DIME_HACKS">
+	<meta name="twitter:title" value="ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！">
+	<meta name="twitter:description" value="Nintendo Switch、スマートフォンで配信中の『Pok&eacute;mon Champions（ポケモンチャンピオンズ）』が全世界1000万DLを突破した。本作を機にポケモンバトルの面白さ・奥深さ・戦略性に改めて気づかされたプレイヤーも...">
+	<meta name="twitter:image" value="https://dime.jp/wp-content/uploads/2026/07/2-18-770x433.jpg">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+	<!-- Rtoaster -->
+	<script type="text/javascript">
+			var category = "エンタメ";
+			(function(w,d,s){
+			var f=d.getElementsByTagName(s)[0],j=d.createElement(s);
+			j.async=true;j.src='//dmp.im-apps.net/js/9534/0001/itm.js';
+			f.parentNode.insertBefore(j, f);
+		})(window,document,'script');
+	</script>
+		<script type="text/javascript" src="//js.rtoaster.jp/Rtoaster.js"></script>
+	<script type="text/javascript">
+		(function(w, d, s) {
+		Rtoaster.init("RTA-4c13-9d9942de0674");
+		Rtoaster.item("DIME_2133382");
+		var t = 'NXOXe5JGQJYxiIkb8Mzm7Q',
+		appkeys = {},
+		recommend = function() { if(d.readyState === 'complete') {
+		Rtoaster.recommendNow("dime_pc", "dime_sp");
+		return; }
+		setTimeout(recommend, 100); };
+		Rtoaster._imTrack = function(res) {
+		if(typeof res.segment_eids === 'object' && res.segment_eids.length > 0) appkeys.itm_sids = res.segment_eids.join(','); 
+		Rtoaster.track(appkeys);
+		recommend();
+		}
+		var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s); j.async=true;j.src='//sync.im-apps.net/imid/segment?token='+t+'&callback=Rtoaster._imTrack'; f.parentNode.insertBefore(j, f);
+		j.onerror = Rtoaster._imTrack;
+		})(window, document, 'script');
+	</script>
+	<!-- //Rtoaster -->
+
+<script class="set-shogakukan-id-login-state">
+  window.is_login_shogakukan_id_=false;
+  window.user_info_shogakukan_id_=null;
+</script>
+<script class="set-shogakukan-id-favorite-and-history-post-list">
+  window.shogakukan_id_history_post_list = [];
+  window.shogakukan_id_favorite_post_list = [];
+</script>
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://dime.jp/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports ((-webkit-mask-image:none) or (mask-image:none)) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;-webkit-mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-mode:alpha;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container img:hover+button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:rgba(90,90,90,.25);border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto rgba(90,90,90,.25);outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:rgba(90,90,90,.25);border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(-50%,-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+/*# sourceURL=https://dime.jp/wp-includes/blocks/image/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://dime.jp/wp-includes/blocks/paragraph/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='toc-screen-css' href='https://dime.jp/wp-content/plugins/table-of-contents-plus/assets/screen.min.css?ver=202609.1' media='all' />
+<style id="toc-screen-inline-css">
+div#toc_container {width: 95%;}div#toc_container ul li {font-size: 100%;}
+/*# sourceURL=toc-screen-inline-css */
+</style>
+<link rel='stylesheet' id='shogakukan-utility-style-css' href='https://dime.jp/wp-content/plugins/20-shogakukan-id-paywall/static/shogakukan-utility-essential/shogakukan-utility-style.css?ver=1.24.0' media='all' />
+<script id="js.cookie-js" src="https://dime.jp/wp-content/plugins/00-shogakukan-id/static/vendor/js.cookie/js.cookie.min.js?ver=1.14.0"></script>
+<script id="shogakukan-id-js-extra">
+var _sgkIdConfig = {"shogakukan_id_root_url":"https://id.shogakukan.co.jp","rest_api_root":"https://dime.jp/wp-json/shogakukan_id","client_id":"38","redirect_uri":"https://dime.jp/wp-json/shogakukan_id/authorize_redirect","register_redirect_url":"https://dime.jp/wp-json/shogakukan_id/register_callback","service_name":"dime","key_prefix":"wp_","key_suffix":"_shogakukan_id_"};
+//# sourceURL=shogakukan-id-js-extra
+</script>
+<script id="shogakukan-id-js" src="https://dime.jp/wp-content/plugins/00-shogakukan-id/static/shogakukan-id.js?ver=1.14.0"></script>
+<script id="shogakukan-id-recommend-js" src="https://dime.jp/wp-content/plugins/10-shogakukan-id-recommend/static/shogakukan-id-recommend.js?ver=1.2.7"></script>
+<script id="micromodal-js" src="https://dime.jp/wp-content/plugins/20-shogakukan-id-paywall/static/shogakukan-utility-essential/micromodal/micromodal.min.js?ver=1.24.0"></script>
+<script id="shogakukan-utility-script-js" src="https://dime.jp/wp-content/plugins/20-shogakukan-id-paywall/static/shogakukan-utility-essential/shogakukan-utility-script.js?ver=1.24.0"></script>
+<script id="shogakukan-id-paywall-js-extra">
+var _sgkIdPaywallConfig = {"postListModal":{"styleTag":false,"headerTemplate":"\u003Cspan class=\"modal__title\" id=\"{{modalId}}-title\"\u003E{{sho_name}}\uff08\u5168{{post_num}}\u4ef6\uff09\u003C/span\u003E\r\n\u003Cbutton id=\"{{modalId}}-modal-close-btn\" class=\"modal__close\" aria-label=\"Close modal\" data-micromodal-close\u003E\u003C/button\u003E\r\n","itemTemplate":false,"footerTemplate":"","defaultPostThumbnailSize":"thumbnail"},"couponModal":{"styleTag":false,"headerTemplate":false,"bodyTemplate":false,"footerTemplate":false},"streaming":{"domain":false,"page":false,"rootPath":false}};
+//# sourceURL=shogakukan-id-paywall-js-extra
+</script>
+<script id="shogakukan-id-paywall-js" src="https://dime.jp/wp-content/plugins/20-shogakukan-id-paywall/static/shogakukan-id-paywall.js?ver=1.24.0"></script>
+      <script class="admgr-variables">
+        window.admgr_ad_pattern =1;
+        window.admgr_is_ad_disabled =false;
+      </script>
+    <script src="/wp-content/common/visitdata.js"></script>
+<script>
+  (() => {
+    if (!document.referrer.includes(location.hostname)) {
+      visitData.setOption('cache', false)
+    }
+    window.visitData = visitData.get() || {};
+    if (window.visitData.source && !window.visitData.medium) {
+      window.visitData.medium = 'referral';
+    }
+    const refDomain = document.referrer ? ((new URL(document.referrer) || {}).hostname) : null;
+    if (refDomain && window.visitData.source === 'ne.jp') {
+      window.visitData.source = refDomain;
+    }
+  })();
+</script><style id="wp-custom-css">
+.white-button {
+  display: block; /* ブロック要素指定 */
+  width: 240px; /* 横幅を240pxに */
+  box-sizing: border-box; /* 要素の幅と高さの計算にパディングとボーダーを含める */
+  padding: 1rem 1rem; /* パディングを1remに */
+  margin: 20px auto; /* 上下のマージンを20px、左右のマージンを自動で中央揃えに */
+  border: 2px solid #222222; /* 細い境界線 */
+  background-color: transparent; /* 背景色を透明に */
+  color: #000000 !important; /* テキスト色 */
+  font-weight: bold; /* テキストを太字に */
+  border-radius: 4px; /* 角の丸み */
+  text-align: center; /* テキストを中央配置に */
+  transition: all 0.1s ease; /* 背景色と境界線の色の変化にアニメーションを設定 */
+}
+
+.ghost-button:hover {
+  background-color: #222222; /* ホバー時の背景色 */
+  color: white !important; /* ホバー時のテキスト色 */
+}
+
+.blue-button {
+  display: block; /* ブロック要素指定 */
+  width: 240px; /* 横幅を240pxに */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15); /* 影を薄く（透明度15%）追加 */
+  box-sizing: border-box; /* 要素の幅と高さの計算にパディングとボーダーを含める */
+  text-align: center; /* テキストを中央配置に */
+  margin: 20px auto; /* 上下のマージンを20px、左右のマージンを自動で中央揃えに */
+  padding: 1rem 1rem; /* パディングを1remに */
+  background-color: #4169e1; /* 背景色を青に */
+  color: white !important; /* テキスト色を白に強制指定 */
+  font-weight: bold; /* テキストを太字に */
+  border: none; /* 境界線なし */
+}
+
+.red-button {
+  display: block; /* ブロック要素指定 */
+  width: 240px; /* 横幅を240pxに */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15); /* 影を薄く（透明度15%）追加 */
+  box-sizing: border-box; /* 要素の幅と高さの計算にパディングとボーダーを含める */
+  text-align: center; /* テキストを中央配置に */
+  margin: 20px auto; /* 上下のマージンを20px、左右のマージンを自動で中央揃えに */
+  padding: 1rem 1rem; /* パディングを1remに */
+  background-color: #b22222; /* 背景色を赤に */
+  color: white !important; /* テキスト色を白に強制指定 */
+  font-weight: bold; /* テキストを太字に */
+  border: none; /* 境界線なし */
+}
+
+.green-button {
+  display: block; /* ブロック要素指定 */
+  width: 240px; /* 横幅を240pxに */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15); /* 影を薄く（透明度15%）追加 */
+  box-sizing: border-box; /* 要素の幅と高さの計算にパディングとボーダーを含める */
+  text-align: center; /* テキストを中央配置に */
+  margin: 20px auto; /* 上下のマージンを20px、左右のマージンを自動で中央揃えに */
+  padding: 1rem 1rem; /* パディングを1remに */
+  background-color: #7cfc00; /* 背景色を緑に */
+  color: white !important; /* テキスト色を白に強制指定 */
+  font-weight: bold; /* テキストを太字に */
+  border: none; /* 境界線なし */
+
+</style>
+<style id='shogakukan-id-paywall-style'>.shogakukan-id-paywall-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-title {
+    padding: 1em;
+    font-size: .875rem;
+    text-align: center;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-button {
+    width: 18rem;
+    border: none;
+    font-weight: bold;
+    padding: 0.5em;
+    border-radius: 0.5em;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-register-button {
+    color: #FFFFFF;
+    background-color: #f58700;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-login-button {
+    color: #FFFFFF;
+    background-color: #0019f5;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-single-charge-button {
+    width: 20rem;
+    color: #FFFFFF;
+    background-color: #0019f5;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-group-charge-button {
+    width: 20rem;
+    color: #FFFFFF;
+    background-color: #0019f5;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-term-charge-button {
+    width: 20rem;
+    color: #FFFFFF;
+    background-color: #0019f5;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-subscription-button {
+    width: 20rem;
+    color: #FFFFFF;
+    background-color: #0019f5;
+}
+
+#shogakukan-id-paywall .shogakukan-id-paywall-space-between-button {
+    height: 0.5em
+}
+    </style>
+        <style id='shogakukan-id-paywall-preview-style'>
+            .shogakukan-id-paywall-preview {
+                font-weight: 700;
+                font-size: 14px;
+                display: -webkit-box;
+                display: -ms-flexbox;
+                display: flex;
+                -webkit-box-align: center;
+                -ms-flex-align: center;
+                align-items: center;
+                color: #97a0ae;
+                margin-top: 24px;
+                margin-bottom: 8px;
+            }
+            .shogakukan-id-paywall-preview:after,.shogakukan-id-paywall-preview:before {
+                content: "";
+                -webkit-box-flex: 1;
+                -ms-flex-positive: 1;
+                flex-grow: 1;
+                height: 1px;
+                background: #ebedf0;
+                display: block
+            }
+            .shogakukan-id-paywall-preview:before {
+                margin-right: 16px
+            }
+            .shogakukan-id-paywall-preview:after {
+                margin-left: 16px
+            }
+        </style><script id='shogakukan-id-paywall-info'>window.shogakukan_id_paywall_info={"show_control":"false","is_login":false,"paywall_html":false,"term_html":false,"subscription_html":false,"billing_control":{"setting":{"post_id":2133382,"billing_types":["single"],"exclude_term_billing":false,"exclude_subscription":false},"class_define":{"target_class":"shogakukan-id-paywall-show-control","billing_type_class_map":{"single":"shogakukan-id-paywall-single-charge","group":"shogakukan-id-paywall-group-charge","term":"shogakukan-id-paywall-term-charge","subscription":"shogakukan-id-paywall-subscription"}}},"dkm":[]};</script><script id='shogakukan-id-paywall-check-query-exec-param'>SgkId.check_shogakukan_id_paywall_exec_param();</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-10571426-16"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  gtag('js', new Date());
+  gtag('config', 'UA-10571426-16', {
+    'custom_map': {
+      'dimension1': 'is_login_shogakukan_id',
+      'dimension2': 'user_key_shogakukan_id',
+      'dimension3': 'demandmanager',
+    },
+    'is_login_shogakukan_id': window.is_login_shogakukan_id_ ? 'true' : 'false',
+    'user_key_shogakukan_id': (window.user_info_shogakukan_id_ && user_info_shogakukan_id_.id) || '_not_login_',
+    'demandmanager': window.abtest >= 5 ? 'yes' : (window.abtest < 5 ? 'no' : 'undefined')
+  });
+  // GA 本体
+  gtag('config', 'UA-90741779-6', {
+    'custom_map': {
+      'dimension1': 'is_login_shogakukan_id',
+      'dimension2': 'user_key_shogakukan_id'
+    },
+    'is_login_shogakukan_id': window.is_login_shogakukan_id_ ? 'true' : 'false',
+    'user_key_shogakukan_id': (window.user_info_shogakukan_id_ && user_info_shogakukan_id_.id) || '_not_login_'
+  });
+</script>
+<!-- Geniee Wrapper Head Tag -->
+<script>
+  window.gnshbrequest = window.gnshbrequest || {cmd:[]};
+  window.gnshbrequest.cmd.push(function(){
+    window.gnshbrequest.forceInternalRequest();
+  });
+</script>
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+<script async src="https://cpt.geniee.jp/hb/v1/218566/1775/wrapper.min.js"></script>
+<!-- /Geniee Wrapper Head Tag -->
+
+</head>
+<body id="top">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W6XRWNT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<script type="text/javascript" async="async" src="//widgets.outbrain.com/outbrain.js"></script>
+	
+	<div id="fb-root"></div>
+	<script>(function(d, s, id) {
+	var js, fjs = d.getElementsByTagName(s)[0];
+	if (d.getElementById(id)) return;
+	js = d.createElement(s); js.id = id;
+	js.src = "//connect.facebook.net/ja_JP/sdk.js#xfbml=1&version=v2.3";
+	fjs.parentNode.insertBefore(js, fjs);
+	}(document, 'script', 'facebook-jssdk'));</script>
+
+	<header class="gHeader">
+		<div class="container">
+			<div class="gHeader_inner">
+				
+									<div class="gHeader_logo">
+						<a href="https://dime.jp/">
+							<img src="/assets/img/logo_dime_white.png" alt="@DIME" width="143" height="44">
+						</a>
+					</div>
+				
+				<div class="pcHeaderMenu">
+					<ul class="mainMenu">
+						<li class="mainMenu_link js-pcMainCat">
+							<a href="/genre/technology/">
+								<img class="mainMenu_link_img mainMenu_link_img-technology" src="/assets/img/ico_technology.svg" alt="" width="92" height="79" />
+								<span>TECHNOLOGY</span>
+							</a>
+							<div class="subMenu js-pcSubCat active">
+								<div class="subMenuCat">
+									<div class="subMenuCat_name">TECHNOLOGY</div>
+									<a href="/genre/technology/" class="subMenuCat_link">記事一覧へ　&gt;</a>
+									<ul class="subCat"><li class="subCat_link"><a href="https://dime.jp/genre/technology/av/">AV・デジカメ</a></li><li class="subCat_link"><a href="https://dime.jp/genre/technology/mobile/">モバイル・通信</a></li><li class="subCat_link"><a href="https://dime.jp/genre/technology/kaden/">家電</a></li><li class="subCat_link"><a href="https://dime.jp/genre/technology/gadget/">ガジェット</a></li><li class="subCat_link"><a href="https://dime.jp/genre/technology/pc/">PC・周辺機器</a></li><li class="subCat_link"><a href="https://dime.jp/genre/technology/technology_news/">テクノロジーニュース</a></li></ul>								</div>
+							</div>
+						</li>
+						<li class="mainMenu_link js-pcMainCat">
+							<a href="/genre/business/">
+								<img class="mainMenu_link_img mainMenu_link_img-business" src="/assets/img/ico_business.svg" alt="" width="41" height="92" />
+								<span>BUSINESS</span>
+							</a>
+							<div class="subMenu js-pcSubCat">
+								<div class="subMenuCat">
+									<div class="subMenuCat_name">BUSINESS</div>
+									<a href="/genre/business/" class="subMenuCat_link">記事一覧へ　&gt;</a>
+									<ul class="subCat"><li class="subCat_link"><a href="https://dime.jp/genre/business/career/">キャリア</a></li><li class="subCat_link"><a href="https://dime.jp/genre/business/company/">企業</a></li><li class="subCat_link"><a href="https://dime.jp/genre/business/hit_item/">ヒット商品</a></li><li class="subCat_link"><a href="https://dime.jp/genre/business/interview/">インタビュー</a></li><li class="subCat_link"><a href="https://dime.jp/genre/business/business_news/">ビジネスニュース</a></li></ul>								</div>
+							</div>
+						</li>
+						<li class="mainMenu_link js-pcMainCat">
+							<a href="/genre/special/dime_money/">
+								<img class="mainMenu_link_img mainMenu_link_img-money" src="/assets/img/ico_money.svg" alt="" width="70" height="84" />
+								<span>MONEY</span>
+							</a>
+							<div class="subMenu js-pcSubCat">
+								<div class="subMenuCat">
+									<div class="subMenuCat_name">MONEY</div>
+									<a href="/genre/money/" class="subMenuCat_link">記事一覧へ　&gt;</a>
+									<ul class="subCat"><li class="subCat_link"><a href="https://dime.jp/genre/money/investment/">投資</a></li><li class="subCat_link"><a href="https://dime.jp/genre/money/saving/">節約・お得</a></li><li class="subCat_link"><a href="https://dime.jp/genre/money/creditcard/">クレカ・ポイント</a></li><li class="subCat_link"><a href="https://dime.jp/genre/money/money_news/">マネーニュース</a></li></ul>								</div>
+							</div>
+						</li>
+						<li class="mainMenu_link js-pcMainCat">
+							<a href="/genre/lifestyle/">
+								<img class="mainMenu_link_img mainMenu_link_img-lifestyle" src="/assets/img/ico_lifestyle.svg" alt="" width="85" height="84" />
+								<span>LIFESTYLE</span>
+							</a>
+							<div class="subMenu js-pcSubCat">
+								<div class="subMenuCat">
+									<div class="subMenuCat_name">LIFESTYLE</div>
+									<a href="/genre/lifestyle/" class="subMenuCat_link">記事一覧へ　&gt;</a>
+									<ul class="subCat"><li class="subCat_link"><a href="https://dime.jp/genre/lifestyle/car/">クルマ・ビークル</a></li><li class="subCat_link"><a href="https://dime.jp/genre/lifestyle/gourmet/">グルメ</a></li><li class="subCat_link"><a href="https://dime.jp/genre/lifestyle/travel/">トラベル</a></li><li class="subCat_link"><a href="https://dime.jp/genre/lifestyle/stationery/">文具・雑貨</a></li><li class="subCat_link"><a href="https://dime.jp/genre/lifestyle/watch/">時計・ファッション</a></li><li class="subCat_link"><a href="https://dime.jp/genre/lifestyle/healthcare/">ヘルスケア・ビューティー</a></li><li class="subCat_link"><a href="https://dime.jp/genre/lifestyle/pet/">ペット</a></li><li class="subCat_link"><a href="https://dime.jp/genre/lifestyle/lifestyle_news/">ライフスタイルニュース</a></li></ul>								</div>
+							</div>
+						</li>
+						<li class="mainMenu_link js-pcMainCat">
+							<a href="/genre/entertainment/">
+								<img class="mainMenu_link_img mainMenu_link_img-entertainment" src="/assets/img/ico_entertainment.svg" alt="" width="77" height="83" />
+								<span>ENTERTAINMENT</span>
+							</a>
+							<div class="subMenu js-pcSubCat">
+								<div class="subMenuCat">
+									<div class="subMenuCat_name">ENTERTAINMENT</div>
+									<a href="/genre/entertainment/" class="subMenuCat_link">記事一覧へ　&gt;</a>
+									<ul class="subCat"><li class="subCat_link"><a href="https://dime.jp/genre/entertainment/spot/">スポット</a></li><li class="subCat_link"><a href="https://dime.jp/genre/entertainment/culture/">カルチャー</a></li><li class="subCat_link"><a href="https://dime.jp/genre/entertainment/hobby/">ホビー</a></li><li class="subCat_link"><a href="https://dime.jp/genre/entertainment/entertainment_news/">エンタメニュース</a></li></ul>								</div>
+							</div>
+						</li>
+						<li class="mainMenu_link js-pcMainCat">
+							<a href="/genre/info/">
+								<img class="mainMenu_link_img mainMenu_link_img-info" src="/assets/img/ico_info.svg" alt="" width="89" height="89" />
+								<span>INFORMATION</span>
+							</a>
+							<div class="subMenu js-pcSubCat">
+								<div class="subMenuCat">
+									<div class="subMenuCat_name">INFORMATION</div>
+									<a href="/genre/info/" class="subMenuCat_link">記事一覧へ　&gt;</a>
+									<ul class="subCat"><li class="subCat_link"><a href="https://dime.jp/genre/info/announcement/">DIME告知</a></li><li class="subCat_link"><a href="https://dime.jp/genre/info/present/">プレゼント</a></li></ul>								</div>
+							</div>
+						</li>
+						<li class="mainMenu_link js-pcMainCat">
+							<a href="/genre/special/">
+								<img class="mainMenu_link_img mainMenu_link_img-special" src="/assets/img/ico_special.svg" alt="" width="29" height="27" />
+								<span>SPECIAL</span>
+							</a>
+							<div class="subMenu js-pcSubCat">
+								<div class="subMenuCat">
+									<div class="subMenuCat_name">SPECIAL</div>
+									<a href="/genre/special/" class="subMenuCat_link">記事一覧へ　&gt;</a>
+									<ul class="subCat">
+										<li class="subCat_linkimg"><a href="/genre/special/sumailab/"><img src="/assets/img/bnr_sumailab.jpg" alt="DIME sumaiLAB"></a></li>
+										<li class="subCat_linkimg"><a href="/genre/special/petomorrow/"><img src="/assets/img/bnr_petomorrow.png" alt="PETomorrow"></a></li>
+										<li class="subCat_linkimg"><a href="/genre/special/bi-nnovation/"><img src="/assets/img/bnr_bi-nnovation.png" alt="美-nnovation"></a></li>
+									</ul>
+								</div>
+							</div></li>
+					</ul>
+				</div>
+						<div class="gHeader_loginBtn" id="js-login"><a href="javascript:void(0)"><img class="js-loginIcon" src="/assets/img/ico_login.png" alt="ログイン" width="25" height="25"></a></div>
+				<div class="gHeader_searchBtn" id="js-search"><a href="javascript:void(0)"><img src="/assets/img/ico_search.png" alt="検索" width="25" height="25"></a></div>
+				<div class="gHeader_menuBtn" id="js-menu">
+					<a href="javascript:void(0)">
+						<span></span>
+						<span></span>
+						<span></span>
+					</a>
+				</div>
+			</div>
+		</div>
+		<div class="spSearch">
+			<form method="get" action="/" class="searchBox">
+				<input class="searchBox_input" type="text" name="s" value="" placeholder="キーワードを入力してください">
+			</form>
+		</div>
+		<div class="spLogin">
+		<div class="spLogin_block spLogin_block-before">
+			<div class="spLogin_block_heading">小学館IDをお持ちの方はこちらから</div>
+			<a href="javascript:SgkId.tranLoginPage();" class="spLogin_block_button">ログイン</a>
+			
+			<div class="spLogin_block_heading">初めてご利用の方</div>
+			<div class="spLogin_block_text">小学館IDにご登録いただくと限定イベントへの参加や読者プレゼントにお申し込み頂くことができます。また、定期にメールマガジンでお気に入りジャンルの最新情報をお届け致します。</div>
+			<a href="javascript:SgkId.tranRegisterPage();" class="spLogin_block_button">新規登録</a>
+		</div>
+</div>		<div class="spMenu">
+			<div class="spMenu_block spMenu_block-cat">
+				<ul class="catMenu">
+					<li class="catMenu_link">
+						<a href="javascript:void(0)" class="catMenu_link_topCat js-spSubCat"><img class="catMenu_link_img catMenu_link_img-technology" src="/assets/img/ico_technology.svg" alt=""><span>TECHNOLOGY</span></a>
+						<div class="catMenu_sub">
+							<ul class="catSubMenu"><li class="catSubMenu_link"><a href="https://dime.jp/genre/technology/av/">AV・デジカメ</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/technology/mobile/">モバイル・通信</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/technology/kaden/">家電</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/technology/gadget/">ガジェット</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/technology/pc/">PC・周辺機器</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/technology/technology_news/">テクノロジーニュース</a></li></ul>							<a href="/genre/technology/" class="catMenu_link_all">記事一覧へ</a>
+						</div>
+					</li>
+					<li class="catMenu_link">
+						<a href="javascript:void(0)" class="catMenu_link_topCat js-spSubCat"><img class="catMenu_link_img catMenu_link_img-business" src="/assets/img/ico_business.svg" alt=""><span>BUSINESS</span></a>
+						<div class="catMenu_sub">
+							<ul class="catSubMenu"><li class="catSubMenu_link"><a href="https://dime.jp/genre/business/career/">キャリア</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/business/company/">企業</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/business/hit_item/">ヒット商品</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/business/interview/">インタビュー</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/business/business_news/">ビジネスニュース</a></li></ul>							<a href="/genre/business/" class="catMenu_link_all">記事一覧へ</a>
+						</div>
+					</li>
+					<li class="catMenu_link">
+						<a href="javascript:void(0)" class="catMenu_link_topCat js-spSubCat"><img class="catMenu_link_img catMenu_link_img-money" src="/assets/img/ico_money.svg" alt=""><span>MONEY</span></a>
+						<div class="catMenu_sub">
+							<ul class="catSubMenu"><li class="catSubMenu_link"><a href="/genre/special/dime_money/">DIME MONEY</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/money/investment/">投資</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/money/saving/">節約・お得</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/money/creditcard/">クレカ・ポイント</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/money/money_news/">マネーニュース</a></li></ul>							<a href="/genre/money/" class="catMenu_link_all">記事一覧へ</a>
+						</div>
+					</li>
+					<li class="catMenu_link">
+						<a href="javascript:void(0)" class="catMenu_link_topCat js-spSubCat"><img class="catMenu_link_img catMenu_link_img-lifestyle" src="/assets/img/ico_lifestyle.svg" alt=""><span>LIFESTYLE</span></a>
+						<div class="catMenu_sub">
+							<ul class="catSubMenu"><li class="catSubMenu_link"><a href="https://dime.jp/genre/lifestyle/car/">クルマ・ビークル</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/lifestyle/gourmet/">グルメ</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/lifestyle/travel/">トラベル</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/lifestyle/stationery/">文具・雑貨</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/lifestyle/watch/">時計・ファッション</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/lifestyle/healthcare/">ヘルスケア・ビューティー</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/lifestyle/pet/">ペット</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/lifestyle/lifestyle_news/">ライフスタイルニュース</a></li></ul>							<a href="/genre/lifestyle/" class="catMenu_link_all">記事一覧へ</a>
+						</div>
+					</li>
+					<li class="catMenu_link">
+						<a href="javascript:void(0)" class="catMenu_link_topCat js-spSubCat"><img class="catMenu_link_img catMenu_link_img-entertainment" src="/assets/img/ico_entertainment.svg" alt=""><span>ENTERTAINMENT</span></a>
+						<div class="catMenu_sub">
+							<ul class="catSubMenu"><li class="catSubMenu_link"><a href="https://dime.jp/genre/entertainment/spot/">スポット</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/entertainment/culture/">カルチャー</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/entertainment/hobby/">ホビー</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/entertainment/entertainment_news/">エンタメニュース</a></li></ul>							<a href="/genre/entertainment/" class="catMenu_link_all">記事一覧へ</a>
+						</div>
+					</li>
+					<li class="catMenu_link"><a href="javascript:void(0)" class="catMenu_link_topCat js-spSubCat"><img class="catMenu_link_img catMenu_link_img-info" src="/assets/img/ico_info.svg" alt=""><span>INFORMATION</span></a>
+						<div class="catMenu_sub">
+							<ul class="catSubMenu"><li class="catSubMenu_link"><a href="https://dime.jp/genre/info/announcement/">DIME告知</a></li><li class="catSubMenu_link"><a href="https://dime.jp/genre/info/present/">プレゼント</a></li></ul>							<a href="/genre/info/" class="catMenu_link_all">記事一覧へ</a>
+						</div>
+					</li>
+					<li class="catMenu_link">
+						<a href="javascript:void(0)" class="catMenu_link_topCat js-spSubCat"><img class="catMenu_link_img catMenu_link_img-special" src="/assets/img/ico_special.svg" alt=""><span>SPECIAL</span></a>
+						<div class="catMenu_sub">
+							<ul class="catSubMenu">
+								<li class="catSubMenu_linkimg"><a href="/genre/special/sumailab/"><img src="/assets/img/bnr_sumailab.jpg" alt="DIME sumaiLAB"></a></li>
+								<li class="catSubMenu_linkimg"><a href="/genre/special/petomorrow/"><img src="/assets/img/bnr_petomorrow.png" alt="PETomorrow"></a></li>
+								<li class="catSubMenu_linkimg"><a href="/genre/special/dime_money/"><img src="/assets/img/bnr_dimemoney.png" alt="DIME MONEY"></a></li>
+								<li class="catSubMenu_linkimg"><a href="/genre/special/bi-nnovation/"><img src="/assets/img/bnr_bi-nnovation.png" alt="美-nnovation"></a></li>
+							</ul>
+							<a href="/genre/special/" class="catMenu_link_all">記事一覧へ</a>
+						</div>
+					</li>
+					<li class="catMenu_link"><a href="/magazine/" class="catMenu_link_notCat"><img class="catMenu_link_img catMenu_link_img-dime" src="/assets/img/ico_dime.svg" alt=""><span><img class="catMenu_link_img-publication" src="/assets/img/logo3_white.png" alt="DIME">DIME MAGAZINE</span></a></li>
+				</ul>
+			</div>
+			
+								<dl class="spMenu_block spMenu_block-tag">
+						<dt class="spMenu_block_title">人気のタグ</dt>
+						<dd class="spMenu_block_content">
+							<ul class="tagList">
+							<li class="tagList_link tagList_link-white"><a href="/genre/tag/0729/">#立原尚子</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/1991/">#自動車業界ニュース</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/general_knowledge/">#一般常識</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/0011/">#AI</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/0057/">#iPhone</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/2006/">#ヘルスデーニュース</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/1261/">#データ</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/0672/">#石原亜香利</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/1969/">#Google</a></li><li class="tagList_link tagList_link-white"><a href="/genre/tag/1479/">#ペットゥモロー</a></li>							</ul>
+							<div class="tagList_more"><a href="/genre/tag/">すべてのタグを見る</a></div>
+						</dd>
+					</dl>
+						
+			<dl class="spMenu_block spMenu_block-site">
+				<dt class="spMenu_block_title">おすすめのサイト</dt>
+				<dd class="spMenu_block_content">
+					<ul class="relationSite">
+						<li class="relationSite_item"><a href="https://www.youtube.com/@DIME-TV" target="_blank"><img src="/assets/img/logo_dime-tv.png" alt="DIME TV" class="over"><span>話題のガジェットを動画で検証</span></a></li>
+						<li class="relationSite_item"><a href="https://lifetunes-mall.jp/shop/c/c1040/?utm_source=dime.jp&utm_medium=inside_link&utm_campaign=dime" target="_blank"><img src="/assets/img/bnr_ltm_sp.png" alt="小学館百貨店" class="over"><span>ココでしか買えないDIMEコラボ通販！</span></a></li>
+						<li class="relationSite_item"><a href="https://automotive-quantum.jp/" target="_blank"><img src="/assets/img/bnr_aq2_sp.png" alt="AQ" class="over"><span>ラグジュアリーなクルマのある暮らし</span></a></li>
+						<li class="relationSite_item"><a href="https://dime.jp/genre/special/sumailab/"><img src="/assets/img/bnr_sumailab.jpg" alt="SumaiLAB" class="over""><span>暮らしを究める住まいづくり</span></a></li>
+						<li class="relationSite_item"><a href="https://dime.jp/genre/special/petomorrow/"><img src="/assets/img/logo_petomorrow.png" alt="ペットゥモロー" class="over"><span>ペットと暮らす情報サイト</span></a></li>
+						<li class="relationSite_item"><a href="https://www.biteki.com/biteki-men" target="_blank"><img src="/assets/img/logo_beauty_white.png" alt="美的MEN" class="over"><span></span></a></li>
+						<li class="relationSite_item"><a href="https://www.bepal.net/" target="_blank"><img src="/assets/img/logo_bepal.png" alt="ビーパル（BE-PAL）" class="over"><span></span></a></li>
+						<li class="relationSite_item"><a href="https://serai.jp/" target="_blank"><img src="/assets/img/logo_serai_white.png" alt="サライ" class="over"><span></span></a></li>
+						<li class="relationSite_item"><a href="https://realkitchen-interior.com/" target="_blank"><img src="/assets/img/logo_realkitchen_white.png" alt="リアルキッチン＆インテリア" class="over"><span></span></a></li>
+					</ul>
+				</dd>
+			</dl>
+			
+			<dl class="spMenu_block spMenu_block-companynews">
+				<dt class="spMenu_block_title">企業ニュース</dt>
+				<dd class="spMenu_block_content">
+					<ul class="textList">
+						<li class="textList_link textList_link-white"><a href="/company_news/">一覧を見る</a></li>
+					</ul>
+				</dd>
+			</dl>
+			
+			<div class="spMenu_block spMenu_block-supplement">
+					<a href="/member/" class="over"><div class="mailMagazine mailMagazine-sp">
+						<span class="mailMagazine_description">メルマガに登録すると、お得な情報が届きます！</span>
+						<div class="mailMagazine_head mailMagazine_head-sp">メールマガジンに登録する</div>
+					</div></a>
+				
+				<ul class="snsBlock snsBlock-sp">
+					<li class="snsBlock_item"><a href="https://www.facebook.com/atdime" target="_blank"><img src="/assets/img/btn_facebook.png" alt="" class="over"></a></li>
+					<li class="snsBlock_item"><a href="https://x.com/DIME_HACKS" target="_blank"><img src="/assets/img/btn_x_white.png" alt="" class="over"></a></li>
+					<li class="snsBlock_item"><a href="https://www.youtube.com/user/DIME" target="_blank"><img src="/assets/img/btn_youtube.png" alt="" class="over"></a></li>
+				</ul>
+				
+				<ul class="textList">
+					<li class="textList_link textList_link-white"><a href="/whats-dime/">@DIMEについて</a></li>
+					<li class="textList_link textList_link-white"><a href="/sitemap/">サイトマップ</a></li>
+					<li class="textList_link textList_link-white"><a href="https://www.shogakukan.co.jp/privacy_policy/cookie" target="_blank">インフォマティブデータガイドライン</a></li>
+					<li class="textList_link textList_link-white"><a href="https://www.shogakukan.co.jp/inquiry" target="_blank">お問い合わせ</a></li>
+					<li class="textList_link textList_link-white"><a href="/dime-quiz/">プレゼント応募</a></li>
+					<li class="textList_link textList_link-white"><a href="https://www.shogakukan.co.jp/" target="_blank">小学館</a></li>
+					<li class="textList_link textList_link-white"><a href="http://skygarden.shogakukan.co.jp/sol/magazines/" target="_blank">雑誌定期購読</a></li>
+					<li class="textList_link textList_link-white"><a href="https://www.shogakukan.co.jp/privacy_policy" target="_blank">小学館のプライバシーステートメント</a></li>
+					<li class="textList_link textList_link-white"><a href="https://adpocket.shogakukan.co.jp/" target="_blank">広告掲載について</a></li>
+					<li class="textList_link textList_link-white"><a href="https://adpocket.shogakukan.co.jp/external-transmission/" target="_blank">利用者情報の外部送信について</a></li>
+				</ul>
+			</div>
+		</div>
+	</header>
+	<div class="breadcrumb">
+		<ol class="breadcrumbList container">
+			<li class="breadcrumbList_item"><a href="/">TOP</a></li>
+			<li class="breadcrumbList_item"><a href="https://dime.jp/genre/entertainment/">エンタメ</a></li><li class="breadcrumbList_item"><a href="https://dime.jp/genre/entertainment/entertainment_news/">エンタメニュース</a></li>			<li class="breadcrumbList_item">ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川…</li>
+		</ol>
+	</div>
+	
+<div class="pcOnly add_area add_area-center">
+<!-- /18319668/dime-pc//billboard-header_970x250_all -->
+<div class="add_headarea"><div id='div-gpt-ad-1530076736689-6' style='text-align:center;'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1530076736689-6'); });
+</script>
+</div></div>
+</div>	
+	<div class="mainContent container clearfix">
+		<div class="pc_contents">
+			<section class="detailMeta contentHeader">
+				<div class="detailMeta_inner">
+					<h1 class="detailMeta_title">ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！</h1>
+					<span class="detailMeta_date">2026.07.17</span>
+					<div class="detailMeta_cat catIcon_black-entertainment"><a href="/genre/entertainment/">エンタメ</a></div>
+
+					<div class="detailMeta_author"><a href="https://dime.jp/genre/author/2076598/">峯亮佑 (＠DIME編集者)</a></div>					
+					<ul class="tagList"><li class="tagList_link"><a href="/genre/tag/0489/">#ポケモン</a></li></ul>				</div>
+				
+										<div class="detailMeta_eyecatch">
+							<img src="https://dime.jp/wp-content/uploads/2026/07/2-18-770x433.jpg" alt="" width="770" height="433">
+						</div>
+									</section>
+			<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1047782165869605"
+     crossorigin="anonymous"></script>
+<div class="pcOnly add_area add_area-center">
+<div style="min-height:270px;">
+<!-- /18319668/dime-pc//wipe-banner_1x1_article -->
+<div id='div-gpt-ad-1739941863347-0'>
+  <script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1739941863347-0'); });
+  </script>
+</div>
+</div>
+</div>			<div class="articleBlock">
+				<div class="entryBody js-article clearfix">
+					
+<p class="wp-block-paragraph">Nintendo Switch、スマートフォンで配信中の『Pokémon Champions（ポケモンチャンピオンズ）』が全世界1000万DLを突破した。本作を機にポケモンバトルの面白さ・奥深さ・戦略性に改めて気づかされたプレイヤーも多いだろう。全世界1000万DL突破を記念して実現した今回の特別対談では、『ポケモンチャンピオンズ』のプロデューサー・星野正昭さんと、大のポケモンバトル好きとして知られる日本将棋連盟所属の女流棋士・香川愛生さんが、ポケモンバトルの魅力について語り合った。</p>
+
+
+
+
+<h2 class="wp-block-heading">『ポケモンチャンピオンズ』では、ポケモンの「育成」が快適に</h2>
+
+
+
+<p class="wp-block-paragraph">香川：まずは全世界1000万DLおめでとうございます！　私の周りにもポケモンバトルデビューをした方々がたくさんいて、本当に多くの方が遊んでいるなと実感しています。</p>
+
+
+
+<p class="wp-block-paragraph">星野：ありがとうございます。ユーザーの皆様からも非常に高い評価をいただいており開発チーム一同、感謝の気持ちでいっぱいです。</p>
+
+
+<div class="wp-caption image-block-caption-wrap"><div class="wp-block-image">
+<figure class="aligncenter size-large"><img fetchpriority="high" decoding="async" width="770" height="513" src="https://dime.jp/wp-content/uploads/2026/07/DR79861-770x513.jpg" alt="" class="wp-image-2133428"/><figcaption class="wp-element-caption">『ポケモンチャンピオンズ』プロデューサー・星野正昭さん</figcaption></figure>
+</div></div>
+
+
+<p class="wp-block-paragraph">香川：6月17日にスマートフォン版がリリースされて以降、私も自宅以外でも移動中やお仕事の合間にポケモンバトルを楽しんでいます。最近は「将棋」か「ポケモンバトル」かという生活を送っています。</p>
+
+
+
+<p class="wp-block-paragraph">星野：（笑）。</p>
+
+
+
+<p class="wp-block-paragraph">香川：ゲームをダウンロードしてすぐにポケモンバトルができて、感激しました。いつでもどこでも遊べる手軽さも良いですよね。</p>
+
+
+
+<p class="wp-block-paragraph">星野：はい。そこは私もこだわったところなんです。手軽さに加えてユーザーの快適性のために搭載した機能はたくさんあります。例えば、「バトルへの復帰機能」はスマートフォン版のために搭載したような機能です。外で遊んでいるときに一時的に電波が途切れてしまっても「負け」になるではなく、バトルを再開できるようにしています。</p>
+
+
+
+<p class="wp-block-paragraph">香川：技の選択中に通信が切れてしまっても、一番上の技が自動で選ばれるようになっていますよね。</p>
+
+
+<div class="wp-caption image-block-caption-wrap"><div class="wp-block-image">
+<figure class="aligncenter size-large"><img decoding="async" width="770" height="513" src="https://dime.jp/wp-content/uploads/2026/07/DR79669_01-770x513.jpg" alt="" class="wp-image-2134347"/><figcaption class="wp-element-caption">日本将棋連盟所属の女流棋士・香川愛生さん</figcaption></figure>
+</div></div>
+
+
+<p class="wp-block-paragraph">快適さで言うと、私はポケモンの「育成」がすごく快適になったと感じます。スカウト機能のおかげで、ポケモンを捕まえたり、ポケモンのタマゴをかえす必要がなくなりました。「メガメタグロスを使ってみたい！」と思っても、もうダンバルのタマゴをかえさなくても良いんですよね……。感慨深いです。</p>
+
+
+
+<p class="wp-block-paragraph">星野：私も『Pokémon HOME』にはダンバルがたくさんいるので、その気持ちはよく分かりますよ。</p>
+
+
+
+<p class="wp-block-paragraph">香川：トレーニング機能も使いやすくて、今まで以上にバトルの準備がスムーズにできて助かってます。</p>
+
+
+
+
+<h2 class="wp-block-heading">こだわりは「テンポ感」と「エフェクトの豪華さ」のバランス</h2>
+
+
+
+<p class="wp-block-paragraph">香川：せっかくですので、星野さんのこだわった点をぜひお伺いしたいです。</p>
+
+
+
+<p class="wp-block-paragraph">星野：バトルの「テンポ感」にはかなりこだわっています。マッチング時間もそうですが、特に力を入れたのがバトル中のエフェクトです。</p>
+
+
+
+<p class="wp-block-paragraph">例えば、ダブルバトルで「いかく」が発動した時、従来であれば1匹ごとにピロリロン、ピロリロンと2回エフェクトが発動していたところ、『ポケモンチャンピオンズ』では2匹同時にエフェクトが発動するようにしています。</p>
+
+
+
+<p class="wp-block-paragraph">他にもターンの合間の「すなあらし」や「どく」のダメージなど本当に細かいところで時間短縮をしています。</p>
+
+
+<div class="wp-caption image-block-caption-wrap"><div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img decoding="async" width="770" height="433" src="https://dime.jp/wp-content/uploads/2026/07/a4fcdd827df2a02a49f9c2c870635583-770x433.jpg" alt="" class="wp-image-2134350" style="width:770px;height:auto" srcset="https://dime.jp/wp-content/uploads/2026/07/a4fcdd827df2a02a49f9c2c870635583-770x433.jpg 770w, https://dime.jp/wp-content/uploads/2026/07/a4fcdd827df2a02a49f9c2c870635583-365x205.jpg 365w, https://dime.jp/wp-content/uploads/2026/07/a4fcdd827df2a02a49f9c2c870635583-632x355.jpg 632w, https://dime.jp/wp-content/uploads/2026/07/a4fcdd827df2a02a49f9c2c870635583.jpg 1920w" sizes="(max-width: 770px) 100vw, 770px" /><figcaption class="wp-element-caption">『ポケモンチャンピオンズ』では2匹同時にエフェクトが発動する</figcaption></figure>
+</div></div>
+
+
+<p class="wp-block-paragraph">香川：言われてみれば！ それでいてエフェクトが物足りないとは全く感じないのは流石です。</p>
+
+
+
+<p class="wp-block-paragraph">星野：エフェクトも私がすべて監修しているんですよ。ポケモンバトルは、「ポケモン」という生き物が活躍できる場所ですから、エフェクトはしっかりと豪華にしたかったんです。</p>
+
+
+
+<p class="wp-block-paragraph">SNSでも技のエフェクトは評判が良く、「はかいこうせんは史上最高！」とか見ると開発者冥利につきます。</p>
+
+
+
+<p class="wp-block-paragraph">香川：先日行なわれた「ポケモンジャパンチャンピオンシップス2026（PJCS2026）」でもニンフィアが使っていて盛り上がりましたよね。</p>
+
+
+
+<p class="wp-block-paragraph">星野：私はポケモンバトルは見るだけでも楽しいものであってほしいと考えています。ポケモンの動きや技のエフェクトひとつで、ポケモンはさらに魅力的になります。「観戦機能」を搭載したのも、ポケモンバトルを見て楽しんで欲しかったからです。</p>
+
+
+
+
+<h2 class="wp-block-heading">「バトルデータ」は「定跡」の宝庫</h2>
+
+
+
+<p class="wp-block-paragraph">香川：先ほど「SNSでも〜」とおっしゃていましたが、星野さんもSNSをチェックされるんですか？</p>
+
+
+
+<p class="wp-block-paragraph">星野：実は、かなりチェックしています（笑）。ユーザーが投稿している&nbsp;”最強”のバトルチームも自分でコーディネートコードを入力して試しています。中には、感心するようなバトルチームもあったりして驚いています。</p>
+
+
+
+<p class="wp-block-paragraph">香川：ユーザーの皆さんもまさか星野さんに使ってもらえているとは思ってもいないでしょうね（笑）。</p>
+
+
+
+<p class="wp-block-paragraph">SNSを見ていると「久しぶりにポケモンバトルに復帰しました！」とか「はじめてポケモンバトルやります」といった声も多くお見かけします。初心者の方がポケモンバトルを楽しめる工夫や上達するコツがあれば教えてください。個人的には「バトルデータ」はかなり有用な機能だと感じています。</p>
+
+
+
+<p class="wp-block-paragraph">星野：意外にも『ポケモンチャンピオンズ』は既存プレイヤーよりも新規プレイヤーの方が多く、10〜20代前半のプレイヤーがかなりの割合を占めています。年齢的にも、過去のポケモンバトルをほとんど知らずに始めた方が多いはずなんですよ。</p>
+
+
+
+<p class="wp-block-paragraph">細かな工夫で言うと、これまではポケモンの世界観を重視していた「持ち物」のテキストを誰でも分かるテキスト内容に書き換えています。</p>
+
+
+
+<p class="wp-block-paragraph">香川：「いのちのたま」とかが分かりやすいですね。</p>
+
+
+<div class="wp-caption image-block-caption-wrap"><div class="wp-block-image">
+<figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="770" height="355" src="https://dime.jp/wp-content/uploads/2026/07/IMG_2638-770x355.jpg" alt="" class="wp-image-2133548"/><figcaption class="wp-element-caption">テキストを読めば持ち物の効果が一目瞭然</figcaption></figure>
+</div></div>
+
+
+<p class="wp-block-paragraph">星野：はい。</p>
+
+
+
+<p class="wp-block-paragraph">香川さんが先ほどおっしゃった「バトルデータ」も、これまでは『Pokémon HOME』では見られたのですが、ゲーム内では確認できませんでました。けれど、ゲーム内で見られた方が便利だと思って導入しています。「ポケモンの使用率」「持ち物」「覚えている技」「トレーニング」など、初心者がポケモンやバトルチームを決める上で重要な情報が確認できますので、初心者の方はぜひ使ってほしい機能の一つです。</p>
+
+
+
+<p class="wp-block-paragraph">香川：将棋で言うところの「定跡」が学べますからね。やっぱり勝利を目指すなら、いま流行っているポケモンは何か、みんなが使っている技や育て方は何か知れるのはありがたいポイントです。</p>
+
+
+
+<p class="wp-block-paragraph">星野：ポケモンバトルは試行錯誤を重ねて上手くいった時が一番面白いところだと私は考えていますので、ユーザーの皆さんにはぜひ試行錯誤の段階も楽しんでもらえればと思います。</p>
+
+
+
+<p class="wp-block-paragraph">香川：ポケモンバトルも将棋も、プレイヤーが自分で「選択」を積み重ねていくところが共通点です。</p>
+
+
+
+<p class="wp-block-paragraph">どのポケモンを使うのか、どのように育てるのか、4つの技からどれを選ぶのか、交代をするのか、メガシンカをするのかしないのか……自分で一手一手を選択するからこそ達成感もあり、後悔もする。だからポケモンバトルで負けることは、将棋で負けた時と同じくらい悔しいんですよ。</p>
+
+
+
+<p class="wp-block-paragraph">星野：勝負師ならではの視点ですね（笑）</p>
+
+
+<div class="wp-caption image-block-caption-wrap"><div class="wp-block-image">
+<figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="770" height="355" src="https://dime.jp/wp-content/uploads/2026/07/621450205292397191-770x355.jpg" alt="" class="wp-image-2133432" srcset="https://dime.jp/wp-content/uploads/2026/07/621450205292397191-770x355.jpg 770w, https://dime.jp/wp-content/uploads/2026/07/621450205292397191.jpg 1884w" sizes="auto, (max-width: 770px) 100vw, 770px" /><figcaption class="wp-element-caption">日々、ランクバトルに挑戦する香川さん。レートは1900を超える実力者だ。</figcaption></figure>
+</div></div>
+
+
+<p class="wp-block-paragraph"><strong>＞＞＞『ポケモンチャンピオンズ』プロデューサー・星野正昭さんと女流棋士・香川愛生さんの対談後半は<a href="https://dime.jp/genre/2133384/">こちら</a></strong></p>
+
+
+
+<!-- outsidelink -->
+<style type="text/css">.blogCard {  border: 1px solid #ddd;  border-radius: 3px;  padding: 12px;  margin-bottom: 1.6rem;}.blogCardCont {  position: relative;  margin-bottom: 5px;  min-height: 100px;}.blogCardCont p {  font-size: 12px;  overflow: hidden;  margin: 0;}.blogCardTxt {  margin-right: 110px;}.blogCardTxt p {  display: -webkit-box;  -webkit-box-orient: vertical;  -webkit-line-clamp: 3;}.blogCardTitle {  margin-bottom: 5px;  overflow: hidden;  -webkit-line-clamp: 2 !important;}.blogCardTitle a {  font-size: 17px;  line-height: 1.4;  color: #3d3f44;  font-weight: bold;  text-decoration: none;}.blogCardTitle a:hover {  text-decoration: underline;}.blogCardImg {  position: absolute;  top: 0;  right: 0;}.blogCardImg__wrap {  float: right;  width: 15%;  min-width: 100px;  height: 100px;  overflow: hidden;  position: relative;}.blogCardImg__wrap img {  position: absolute;  top: 50%;  left: 50%;  max-width: none;  max-height: 100%;  transform: translateY(-50%) translateX(-50%);  -webkit-transform: translateY(-50%) translateX(-50%);}.blogCardFooter {  font-size: 12px;}.blogCardFooter a {  color: #9aa5ab;}.blogCardFooter a img {  margin-right: 5px;}.blogCardTitle a i,.blog article .blogCardFooter a i {  display: none;}.blogCard.blogCard--noimg .blogCardCont {  min-height: auto;}blogCard.blogCard--noimg .blogCardTxt {  margin-right: 0;}</style>
+
+<div class="blogCard" data-no-auto-ads="inside"><div class="blogCardCont"><div class="blogCardTxt"><p class="blogCardTitle"><a href="https://dime.jp/genre/2133384/?rl_id=blogcard" class="button">2人が感動した「PJCS2026」の神試合とは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！</a></p><p>Nintendo Switch、スマートフォンで配信中の『Pokémon Champions（ポケモンチャンピオンズ）』が全世界1000万DLを突破した。本作を&#8230;</p></div><div class="blogCardImg"><div class="blogCardImg__wrap"><a href="https://dime.jp/genre/2133384/?rl_id=blogcard" class="button"><img decoding="async" src="https://dime.jp/wp-content/uploads/2026/07/1-17-770x433.jpg" alt=""></a></div></div></div></div>
+<!-- /outsidelink -->
+
+
+
+<p class="wp-block-paragraph">©Pokémon/Nintendo/Creatures/GAME FREAK<br>ポケットモンスター・ポケモン・Pokémonは任天堂・クリーチャーズ・ゲームフリークの商標です。<br>Nintendo Switchのロゴ・Nintendo Switchは任天堂の商標です。</p>
+
+
+
+<p class="wp-block-paragraph">取材・文／峯亮佑　撮影／干川修</p>
+<div id="finish_reading_sgk" style="height:1px;width:1px;"></div>				</div>
+				
+								
+				<div class="detailMeta_authorDetail"><div class="detailMeta_authorThumbnail"><a href="https://dime.jp/genre/author/2076598/" class="button"><img src="https://dime.jp/wp-content/themes/dime/img/author/author_dammy.jpg" alt="Author"></a></div><div class="detailMeta_authorDetailR"><div class="detailMeta_authorJob"><a href="https://dime.jp/genre/author/2076598/">＠DIME編集者</a></div><div class="detailMeta_authorName"><a href="https://dime.jp/genre/author/2076598/">峯亮佑</a></div><div class="detailMeta_authorCareer">大学卒業後、『週刊ポスト』で週刊誌記者としてキャリアを始める。医療、芸能、政治、社会問題などを担当し現場取材を中心に経験を積む。2023年からは＠DIMEで編集者兼ライターを務め、ビジネスからエンタメまで幅広く取材・執筆を行なう。取材・執筆した企画（一例）／「ポケモン超進化論」（「DIME 2023年9・10月合併号」）、「ガンプラ45年の軌跡」（「DIME 2025年9・10月合併号」）</div></div></div>						<div style="margin-top:30px;">
+											<div class="add_area">
+					<a href="https://dime.jp/genre/2165814" class="button">
+						<img src="https://dime.jp/wp-content/uploads/2026/10/burnner1.jpg" alt="" class="over banner" width="770" height="100" />
+					</a>
+				</div>
+										</div>
+									</div>
+			
+			
+							<div class="add_frame">
+					<div class="pcOnly add_area">
+<!-- LOGLY_DIME_PC_記事下 -->
+<div id="logly-lift-4330368"></div>
+<script charset="UTF-8">
+  (function(){
+    var _lgy_lw = document.createElement("script");
+    _lgy_lw.type = "text/javascript";
+    _lgy_lw.charset = "UTF-8";
+    _lgy_lw.async = true;
+    _lgy_lw.src= "https://l.logly.co.jp/lift_widget.js?adspot_id=4330368";
+    var _lgy_lw_0 = document.getElementsByTagName("script")[0];
+    _lgy_lw_0.parentNode.insertBefore(_lgy_lw, _lgy_lw_0);
+  })();
+</script>
+</div>				</div>
+							<ul class="shareList">
+				<li class="shareList_link shareList_link-facebook"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdime.jp%2Fgenre%2F2133382%2F" target="_blank" class="over popupLink">facebook Share</a></li>
+				<li class="shareList_link shareList_link-twitter"><a href="https://x.com/intent/post?via=DIME_HACKS&amp;url=https%3A%2F%2Fdime.jp%2Fgenre%2F2133382%2F&amp;text=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%90%E3%83%88%E3%83%AB%E3%81%AB%E5%BC%B7%E3%81%8F%E3%81%AA%E3%82%8B%E3%82%B3%E3%83%84%E3%81%AF%EF%BC%9F%E3%80%8C%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%BA%E3%80%8D%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B5%E3%83%BC%E3%83%BB%E6%98%9F%E9%87%8E%E6%AD%A3%E6%98%AD%E3%81%A8%E5%A5%B3%E6%B5%81%E6%A3%8B%E5%A3%AB%E3%83%BB%E9%A6%99%E5%B7%9D%E6%84%9B%E7%94%9F%E3%81%AE%E7%89%B9%E5%88%A5%E5%AF%BE%E8%AB%87%E3%81%8C%E5%AE%9F%E7%8F%BE%EF%BC%81" target="_blank" class="over popupLink">Post</a></li>
+				<li class="shareList_link shareList_link-line"><a href="http://line.me/R/msg/text/?%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%90%E3%83%88%E3%83%AB%E3%81%AB%E5%BC%B7%E3%81%8F%E3%81%AA%E3%82%8B%E3%82%B3%E3%83%84%E3%81%AF%EF%BC%9F%E3%80%8C%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%BA%E3%80%8D%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B5%E3%83%BC%E3%83%BB%E6%98%9F%E9%87%8E%E6%AD%A3%E6%98%AD%E3%81%A8%E5%A5%B3%E6%B5%81%E6%A3%8B%E5%A3%AB%E3%83%BB%E9%A6%99%E5%B7%9D%E6%84%9B%E7%94%9F%E3%81%AE%E7%89%B9%E5%88%A5%E5%AF%BE%E8%AB%87%E3%81%8C%E5%AE%9F%E7%8F%BE%EF%BC%81｜https%3A%2F%2Fdime.jp%2Fgenre%2F2133382%2F" target="_blank" class="over popupLink">LINE シェア</a></li>
+			</ul>
+							<div class="add_frame">
+					<div class="pcOnly add_area add_area-center">
+<!-- /18319668/dime-pc//rectangle-middleleft_300x250_article -->
+<div id='div-gpt-ad-1530076736689-2'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1530076736689-2'); });
+</script>
+</div>
+</div><div class="pcOnly add_area add_area-center">
+<!-- /18319668/dime-pc//rectangle-middleright_300x250_article -->
+<div id='div-gpt-ad-1530076736689-3'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1530076736689-3'); });
+</script>
+</div>
+</div>				</div>
+							<section class="snsFollow">
+				<h2 class="snsFollow_title">@DIMEのSNSアカウントをフォローしよう！</h2>
+				<ul class="snsFollow_list clearfix">
+					<li class="snsFollow_list_btn snsFollow_list_btn-facebook "><a href="https://facebook.com/atdime" target="_blank" class="over" onClick="javascript: _gaq.push(['_trackEvent','フォローボタン', 'click', 'pc_facebook'])"><span class="snsFollow_list_btn_icon"></span>@atdime</a></li>
+					<li class="snsFollow_list_btn snsFollow_list_btn-twitter"><a href="https://x.com/intent/follow?screen_name=DIME_HACKS" target="_blank" class="over" onClick="javascript: _gaq.push(['_trackEvent','フォローボタン', 'click', 'pc_twitter'])"><span class="snsFollow_list_btn_icon"></span>@DIME_HACKS</a></li>
+					<li class="snsFollow_list_btn snsFollow_list_btn-instagram"><a href="https://www.instagram.com/dime_hacks/" target="_blank" class="over" onClick="javascript: _gaq.push(['_trackEvent','フォローボタン', 'click', 'pc_instagram'])"><span class="snsFollow_list_btn_icon"></span>@dime_hacks</a></li>
+				</ul>
+			</section>
+			
+						
+			<div class="pcOnly add_area add_area-center">
+<!-- /18319668/dime-pc//rectangle-mainleft_300x250_article -->
+<div id='div-gpt-ad-1530076736689-0'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1530076736689-0'); });
+</script>
+</div>
+</div><div class="pcOnly add_area add_area-center">
+<!-- /18319668/dime-pc//rectangle-mainright_300x250_article -->
+<div id='div-gpt-ad-1530076736689-1'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1530076736689-1'); });
+</script>
+</div>
+</div><div class="add_area">
+<div id="_popIn_recommend_footer_2"></div>
+</div>
+<div class="pcOnly add_area">
+<div class="add_frame">
+<div class="pcOnly add_area add_area-center">
+
+<!-- /18319668/dime-pc//rectangle-footerleft_300x250_all -->
+<div id='div-gpt-ad-1533179984405-0' style='height:250px; width:300px;'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1533179984405-0'); });
+</script>
+</div>
+
+</div>
+<div class="pcOnly add_area add_area-center">
+
+<!-- /18319668/dime-pc//rectangle-footerright_300x250_all -->
+<div id='div-gpt-ad-1533179984405-1' style='height:250px; width:300px;'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1533179984405-1'); });
+</script>
+</div>
+
+</div>
+</div>
+</div>		</div>
+		
+		<div class="pc_sidebar">
+			<div class="pcOnly add_area add_area-center">
+<!-- /18319668/dime-pc//rectangle-premium_300x250_all -->
+<div id='div-gpt-ad-1530076736689-5'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1530076736689-5'); });
+</script>
+</div>
+</div><div class="add_area">
+<div class="sidebarRanking">
+<div id="_popIn_recommend_ranking"></div>
+</div>
+</div>
+				<section class="publication side-widget">
+					<h2 class="publication_title">
+						<img src="/assets/img/logo3.png" alt="DIME" width="120" height="36">最新号
+					</h2>
+					<a href="https://dime.jp/magazine/" class="publication_body clearfix">
+						<div class="publication_img">
+							<img src="https://dime.jp/wp-content/uploads/2026/11/dime202701.jpg" alt="最新号" width="430" height="583">
+						</div>
+						<div class="publication_date">
+							2026年11月16日(月) 発売
+						</div>
+						<p class="publication_text">
+							今月のDIMEは25周年を迎えたSuicaを大特集！来年3月に卒業を迎える「Suicaのペンギン」、そして新キャラ誕生の舞台裏も徹底取材。通常版にはDIMEだけの特別付録「Suicaのペンギンのありがとうミニショルダーバッグ」が付いてきます！第2特集では最新アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』の制作裏を識者が分析。次なるヒットの予測につながる次代を先取る1冊です！						</p>
+					</a>
+				</section>
+							<section class="listBlock listBlock-sideTag side-widget pcOnly">
+				<h2 class="listBlock_title">人気のタグ</h2>
+				<ul class="tagList">
+											<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/general_knowledge/">
+								#一般常識							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/0530/">
+								#メルカリ							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/0304/">
+								#鈴木拓也							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/2073/">
+								#DIY							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/1954/">
+								#100円ショップ							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/2165/">
+								#プチプラ							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/2069/">
+								#ダイソー							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/business_manners/">
+								#ビジネスマナー							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/1559/">
+								#メール							</a>
+						</li>
+												<li class="tagList_link">
+							<a href="https://dime.jp/genre/tag/1261/">
+								#データ							</a>
+						</li>
+										</ul>
+				<div class="tagList_more">
+					<a href="/genre/tag/category/entertainment/">すべてのタグを見る</a>
+				</div>
+			</section>
+					<section class="listBlock side-widget listBlock-relationSite pcOnly">
+			<h2 class="listBlock_title">おすすめのサイト</h2>
+			<ul class="relationSite relationSite-1col">
+				<li class="relationSite_item"><a href="https://www.youtube.com/@DIME-TV" target="_blank"><img src="/assets/img/logo_dime-tv.png" alt="DIME TV" class="over" width="216" height="47"><span>話題のガジェットを動画で検証</span></a></li>
+				<li class="relationSite_item"><a href="https://lifetunes-mall.jp/shop/c/c1040/?utm_source=dime.jp&utm_medium=inside_link&utm_campaign=dime" target="_blank"><img src="/assets/img/logo_lounge.png" alt="小学館百貨店" class="over" width="247" height="40"><span>ココでしか買えないDIMEコラボ通販！</span></a></li>
+				<li class="relationSite_item"><a href="https://automotive-quantum.jp/" target="_blank"><img src="/assets/img/logo_aq-2.png" alt="AQ" class="over" width="216" height="47"><span>ラグジュアリーなクルマのある暮らし</span></a></li>
+				<li class="relationSite_item"><a href="https://dime.jp/genre/special/sumailab/"><img src="/assets/img/logo_sumailab.png" alt="SumaiLAB" class="over" width="216" height="42"><span>暮らしを究める住まいづくり</span></a></li>
+				<li class="relationSite_item"><a href="https://dime.jp/genre/special/petomorrow/"><img src="/assets/img/logo_petomorrow.png" alt="ペットゥモロー" class="over" width="268" height="41"><span>ペットと暮らす情報サイト</span></a></li>
+				<li class="relationSite_item"><a href="https://www.biteki.com/biteki-men" target="_blank"><img src="/assets/img/logo_bi-men.jpg" alt="美的MEN" class="over" width="132" height="54"><span></span></a></li>
+				<li class="relationSite_item"><a href="https://www.bepal.net/" target="_blank"><img src="/assets/img/logo_bepal.png" alt="ビーパル（BE-PAL）" class="over" width="216" height="47"><span></span></a></li>
+				<li class="relationSite_item"><a href="https://serai.jp/" target="_blank"><img src="/assets/img/logo_serai.png" alt="サライ" class="over" width="536" height="82"><span></span></a></li>
+				<li class="relationSite_item"><a href="https://realkitchen-interior.com/" target="_blank"><img src="/assets/img/logo_realkitchen.png" alt="リアルキッチン＆インテリア" class="over" width="536" height="82"><span></span></a></li>
+			</ul>
+		</section>
+<div class="pcOnly add_area add_area-center">
+<!-- /18319668/dime-pc//rectangle-rightcolumnfooter_300x250_all -->
+<div id='div-gpt-ad-1530076736689-4'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1530076736689-4'); });
+</script>
+</div>
+</div>		</div>
+	</div>
+
+
+	<div class="pagetop">
+		<a href="#top">ページトップへ</a>
+	</div>
+	
+	<footer class="gFooter">
+		<div class="container">
+			<div class="pcFooterMenu">
+				<div class="aboutDIME clearfix">
+					<div class="aboutDIME_logo">
+						<img src="/assets/img/logo_dime_white.png" alt="@DIME" width="512" height="157" />
+					</div>
+					<p class="aboutDIME_text">小学館ダイム公式サイト「@DIMEアットダイム」。<br>
+					最新の家電、スマホ、クレジットカード、クルマ、アプリ、日用品、各種トレンド情報、仕事術からグルメまで、すぐに使える情報が満載のライフハックマガジンです。</p>
+				</div>
+				
+				<ul class="allMenu">
+					<li class="allMenu_link">
+						<span class="allMenu_link_head">
+							<a href="/genre/technology/"><img class="allMenu_link_img allMenu_link_img-technology" src="/assets/img/ico_technology.svg" alt="" width="92" height="79" />TECHNOLOGY</a>
+						</span>
+						<ul><li><a href="https://dime.jp/genre/technology/av/">AV・デジカメ</a></li><li><a href="https://dime.jp/genre/technology/mobile/">モバイル・通信</a></li><li><a href="https://dime.jp/genre/technology/kaden/">家電</a></li><li><a href="https://dime.jp/genre/technology/gadget/">ガジェット</a></li><li><a href="https://dime.jp/genre/technology/pc/">PC・周辺機器</a></li><li><a href="https://dime.jp/genre/technology/technology_news/">テクノロジーニュース</a></li></ul>					</li>
+					<li class="allMenu_link">
+						<span class="allMenu_link_head">
+							<a href="/genre/business/"><img class="allMenu_link_img allMenu_link_img-business" src="/assets/img/ico_business.svg" alt="" width="41" height="92" />BUSINESS</a>
+						</span>
+						<ul><li><a href="https://dime.jp/genre/business/career/">キャリア</a></li><li><a href="https://dime.jp/genre/business/company/">企業</a></li><li><a href="https://dime.jp/genre/business/hit_item/">ヒット商品</a></li><li><a href="https://dime.jp/genre/business/interview/">インタビュー</a></li><li><a href="https://dime.jp/genre/business/business_news/">ビジネスニュース</a></li></ul>					</li>
+					<li class="allMenu_link">
+						<span class="allMenu_link_head">
+							<a href="/genre/money/"><img class="allMenu_link_img allMenu_link_img-money" src="/assets/img/ico_money.svg" alt="" width="70" height="84" />MONEY</a>
+						</span>
+						<ul><li><a href="/genre/special/dime_money/">DIME MONEY</a></li><li><a href="https://dime.jp/genre/money/investment/">投資</a></li><li><a href="https://dime.jp/genre/money/saving/">節約・お得</a></li><li><a href="https://dime.jp/genre/money/creditcard/">クレカ・ポイント</a></li><li><a href="https://dime.jp/genre/money/money_news/">マネーニュース</a></li></ul>					</li>
+					<li class="allMenu_link">
+						<span class="allMenu_link_head">
+							<a href="/genre/lifestyle/"><img class="allMenu_link_img allMenu_link_img-lifestyle" src="/assets/img/ico_lifestyle.svg" alt="" width="85" height="84" />LIFESTYLE</a>
+						</span>
+						<ul><li><a href="https://dime.jp/genre/lifestyle/car/">クルマ・ビークル</a></li><li><a href="https://dime.jp/genre/lifestyle/gourmet/">グルメ</a></li><li><a href="https://dime.jp/genre/lifestyle/travel/">トラベル</a></li><li><a href="https://dime.jp/genre/lifestyle/stationery/">文具・雑貨</a></li><li><a href="https://dime.jp/genre/lifestyle/watch/">時計・ファッション</a></li><li><a href="https://dime.jp/genre/lifestyle/healthcare/">ヘルスケア・ビューティー</a></li><li><a href="https://dime.jp/genre/lifestyle/pet/">ペット</a></li><li><a href="https://dime.jp/genre/lifestyle/lifestyle_news/">ライフスタイルニュース</a></li></ul>					</li>
+					<li class="allMenu_link">
+						<span class="allMenu_link_head">
+							<a href="/genre/entertainment/"><img class="allMenu_link_img allMenu_link_img-entertainment" src="/assets/img/ico_entertainment.svg" alt="" width="77" height="83" />ENTERTAINMENT</a>
+						</span>
+						<ul><li><a href="https://dime.jp/genre/entertainment/spot/">スポット</a></li><li><a href="https://dime.jp/genre/entertainment/culture/">カルチャー</a></li><li><a href="https://dime.jp/genre/entertainment/hobby/">ホビー</a></li><li><a href="https://dime.jp/genre/entertainment/entertainment_news/">エンタメニュース</a></li></ul>					</li>
+					<li class="allMenu_link">
+						<span class="allMenu_link_head">
+							<a href="/genre/info/"><img class="allMenu_link_img allMenu_link_img-info" src="/assets/img/ico_info.svg" alt="" width="89" height="89" />INFORMATION</a>
+						</span>
+						<ul><li><a href="https://dime.jp/genre/info/announcement/">DIME告知</a></li><li><a href="https://dime.jp/genre/info/present/">プレゼント</a></li></ul>
+						<span class="allMenu_link_head">
+							<a href="/company_news/"><img class="allMenu_link_img allMenu_link_img-company" src="/assets/img/ico_company.svg" alt="" width="87" height="93" />企業ニュース</a>
+						</span>
+
+						<span class="allMenu_link_head">
+							<a href="/genre/special/"><img class="allMenu_link_img allMenu_link_img-special" src="/assets/img/ico_special.svg" alt="" width="29" height="27" />SPECIAL</a>
+						</span>
+						<ul class="allMenu_link allMenu_link-sub">
+							<li><a href="/genre/special/secondstage/">SecondStage</a></li>
+							<li><a href="/genre/special/wellbeing/">WELLBEING</a></li>
+							<li><a href="/genre/special/petomorrow/">PETomorrow</a></li>
+							<li><a href="/genre/special/beauty-men/">美的HEN</a></li>
+						</ul>
+					</li>
+				</ul>
+				<div class="pcFooterSub">
+					<div class="pcFooterSub_col">
+						<a href="/member/" class="over"><div class="mailMagazine">
+							<span class="mailMagazine_description">メルマガに登録すると、お得な情報が届きます！</span>
+							<div class="mailMagazine_head">メールマガジンに登録する</div>
+						</div></a>
+					</div>
+					<div class="pcFooterSub_col">
+						<ul class="snsBlock">
+							<li class="snsBlock_item">
+								<a href="https://www.facebook.com/atdime" target="_blank">
+									<img src="/assets/img/btn_facebook.png" alt="" class="over" width="104" height="105" />
+								</a>
+							</li>
+							<li class="snsBlock_item">
+								<a href="https://x.com/DIME_HACKS" target="_blank">
+									<img src="/assets/img/btn_x_white.png" alt="" class="over" width="104" height="105" />
+								</a>
+							</li>
+							<li class="snsBlock_item">
+								<a href="https://www.youtube.com/user/DIME" target="_blank">
+									<img src="/assets/img/btn_youtube.png" alt="" class="over" width="104" height="105" />
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="pcFooterSub_col">
+						<ul class="supplementList">
+							<li class="supplementList_item"><a href="/whats-dime/">@DIMEについて</a></li>
+							<li class="supplementList_item"><a href="/sitemap/">サイトマップ</a></li>
+							<li class="supplementList_item"><a href="https://www.shogakukan.co.jp/privacy_policy/cookie" target="_blank">インフォマティブデータガイドライン</a></li>
+							<li class="supplementList_item"><a href="https://www.shogakukan.co.jp/inquiry" target="_blank">お問い合わせ</a></li>
+							<li class="supplementList_item"><a href="/dime-quiz/">プレゼント応募</a></li>
+							<li class="supplementList_item"><a href="https://www.shogakukan.co.jp/" target="_blank">小学館</a></li>
+							<li class="supplementList_item"><a href="http://skygarden.shogakukan.co.jp/sol/magazines/" target="_blank">雑誌定期購読</a></li>
+							<li class="supplementList_item"><a href="https://www.shogakukan.co.jp/privacy_policy" target="_blank">小学館のプライバシーステートメント</a></li>
+							<li class="supplementList_item"><a href="https://adpocket.shogakukan.co.jp/" target="_blank">広告掲載について</a></li>
+							<li class="supplementList_item"><a href="https://adpocket.shogakukan.co.jp/external-transmission/" target="_blank">利用者情報の外部送信について</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="gFooter_copyright">&copy; Shogakukan Inc. 2026　All rights reserved.<br class="spOnly">
+				No reproduction or republication without written permission.</div>
+			<div class="gFooter_notes">掲載の記事・写真・イラスト等のすべてのコンテンツの無断複写・転載を禁じます。</div>
+		</div>
+	</footer>
+	
+	<div class="footerABJ">
+		<div class="container">
+			<div class="footerABJ_logo"><img src="/assets/img/logo_abj.png" alt="ABJ 10401024" width="134" height="111"></div>
+			<p class="footerABJ_txt">ABJマークは、この電子書店・電子書籍配信サービスが、著作権者からコンテンツ使用許諾を得た正規版配信サービスであることを示す登録商標（登録番号 第6091713号）です。詳しくは［ABJマーク］または［電子出版制作・流通協議会］で検索してください。</p>
+		</div>
+	</div>
+
+	<div class="add_footOverlay spOnly">
+			</div>
+	<script src="/assets/js/jquery.colorbox-min.js"></script>
+
+<script type="application/ld+json">[
+    {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://dime.jp/genre/2133382/"
+        },
+        "headline": "ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://dime.jp/wp-content/uploads/2026/07/2-18-770x433.jpg",
+            "width": 770,
+            "height": 433
+        },
+        "datePublished": "2026-07-17",
+        "dateModified": "2026-07-17",
+        "author": [
+            {
+                "@type": "Organization",
+                "name": "Shogakukan Inc."
+            },
+            {
+                "@type": "Person",
+                "name": "峯亮佑"
+            }
+        ],
+        "publisher": {
+            "@type": "Organization",
+            "name": "Shogakukan Inc.",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://dime.jp/assets/img/logo290x50.png",
+                "width": 290,
+                "height": 50
+            }
+        },
+        "description": "Nintendo Switch、スマートフォンで配信中の『Pok&amp;eacute;mon Champions（ポケモンチャンピオンズ）』が全世界1000万DLを突破した。本作を機にポケモンバトルの面白さ・奥深さ・戦略性に改めて気づかされたプレイヤーも..."
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                    "@id": "https://dime.jp/",
+                    "name": "@DIME アットダイム"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                    "@id": "https://dime.jp/genre/entertainment/",
+                    "name": "エンタメ"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                    "@id": "https://dime.jp/genre/entertainment/entertainment_news/",
+                    "name": "エンタメニュース"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                    "@id": "https://dime.jp/genre/2133382/",
+                    "name": "ポケモンバトルに強くなるコツは？「ポケモンチャンピオンズ」プロデューサー・星野正昭と女流棋士・香川愛生の特別対談が実現！"
+                }
+            }
+        ]
+    }
+]</script>
+
+<script src="/assets/js/libs.min.js"></script>
+
+<script type="text/javascript">
+(function() {
+var pa = document.createElement('script'); pa.type = 'text/javascript'; pa.charset = "utf-8"; pa.async = true;
+pa.src = window.location.protocol + "//api.popin.cc/searchbox/dime.js";
+var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(pa, s);
+})();
+</script>
+
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/dime/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script>SgkId.setCookieAccessPostId('2133382:1', 1796919420);</script><script id="toc-front-js-extra">
+var tocplus = {"smooth_scroll":"1","visibility_show":"\u76ee\u6b21","visibility_hide":"\u975e\u8868\u793a","toggle_style":"brackets","width":"95%","smooth_scroll_offset":"52"};
+//# sourceURL=toc-front-js-extra
+</script>
+<script id="toc-front-js" src="https://dime.jp/wp-content/plugins/table-of-contents-plus/assets/front.min.js?ver=202609.1"></script>
+
+</body>
+</html>
