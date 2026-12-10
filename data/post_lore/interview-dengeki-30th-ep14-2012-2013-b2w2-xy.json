@@ -1,0 +1,998 @@
+{
+ "id": "interview-dengeki-30th-ep14-2012-2013-b2w2-xy",
+ "stem": "2026-07-17-interview-dengeki-30th-ep14-2012-2013-b2w2-xy",
+ "rev": 1,
+ "built": "2026-12-10",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 162
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     138
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小火龙",
+    "ndex": 4,
+    "seg": [
+     138
+    ],
+    "as": [
+     "小火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     76
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "杰尼龟",
+    "ndex": 7,
+    "seg": [
+     138
+    ],
+    "as": [
+     "杰尼龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     13,
+     80,
+     93,
+     124,
+     133,
+     134
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛力露",
+    "ndex": 183,
+    "seg": [
+     121
+    ],
+    "as": [
+     "玛力露"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "ルギア",
+    "ndex": 249,
+    "seg": [
+     0
+    ],
+    "as": [
+     "ルギア"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火焰鸡",
+    "ndex": 257,
+    "seg": [
+     129
+    ],
+    "as": [
+     "火焰鸡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙奈朵",
+    "ndex": 282,
+    "seg": [
+     121
+    ],
+    "as": [
+     "沙奈朵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "烈空坐",
+    "ndex": 384,
+    "seg": [
+     12
+    ],
+    "as": [
+     "烈空坐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "路卡利欧",
+    "ndex": 448,
+    "seg": [
+     129
+    ],
+    "as": [
+     "路卡利欧"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "阿尔宙斯",
+    "ndex": 493,
+    "seg": [
+     30
+    ],
+    "as": [
+     "阿尔宙斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "藤藤蛇",
+    "ndex": 495,
+    "seg": [
+     80
+    ],
+    "as": [
+     "藤藤蛇"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "暖暖猪",
+    "ndex": 498,
+    "seg": [
+     80
+    ],
+    "as": [
+     "暖暖猪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水水獭",
+    "ndex": 501,
+    "seg": [
+     80
+    ],
+    "as": [
+     "水水獭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "龙卷云",
+    "ndex": 641,
+    "seg": [
+     53
+    ],
+    "as": [
+     "龙卷云"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷电云",
+    "ndex": 642,
+    "seg": [
+     53
+    ],
+    "as": [
+     "雷电云"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "莱希拉姆",
+    "ndex": 643,
+    "seg": [
+     13,
+     23
+    ],
+    "as": [
+     "莱希拉姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "捷克罗姆",
+    "ndex": 644,
+    "seg": [
+     23
+    ],
+    "as": [
+     "捷克罗姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "土地云",
+    "ndex": 645,
+    "seg": [
+     53
+    ],
+    "as": [
+     "土地云"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "酋雷姆",
+    "ndex": 646,
+    "seg": [
+     14,
+     23,
+     44,
+     55,
+     56
+    ],
+    "as": [
+     "酋雷姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "凯路迪欧",
+    "ndex": 647,
+    "seg": [
+     14,
+     17,
+     38,
+     55,
+     71
+    ],
+    "as": [
+     "凯路迪欧"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美洛耶塔",
+    "ndex": 648,
+    "seg": [
+     25,
+     35,
+     36,
+     37,
+     39,
+     55
+    ],
+    "as": [
+     "美洛耶塔"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盖诺赛克特",
+    "ndex": 649,
+    "seg": [
+     68,
+     71,
+     73,
+     74,
+     110,
+     124
+    ],
+    "as": [
+     "盖诺赛克特"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "哈力栗",
+    "ndex": 650,
+    "seg": [
+     93,
+     138
+    ],
+    "as": [
+     "哈力栗"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火狐狸",
+    "ndex": 653,
+    "seg": [
+     93,
+     138
+    ],
+    "as": [
+     "火狐狸"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "妖火红狐",
+    "ndex": 655,
+    "seg": [
+     147
+    ],
+    "as": [
+     "妖火红狐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呱呱泡蛙",
+    "ndex": 656,
+    "seg": [
+     93,
+     138
+    ],
+    "as": [
+     "呱呱泡蛙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "烈箭鹰",
+    "ndex": 663,
+    "seg": [
+     147
+    ],
+    "as": [
+     "烈箭鹰"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "花洁夫人",
+    "ndex": 671,
+    "seg": [
+     147
+    ],
+    "as": [
+     "花洁夫人"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "超能妙喵",
+    "ndex": 678,
+    "seg": [
+     147
+    ],
+    "as": [
+     "超能妙喵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "仙子伊布",
+    "ndex": 700,
+    "seg": [
+     89,
+     99,
+     100,
+     103,
+     120
+    ],
+    "as": [
+     "仙子伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "哲尔尼亚斯",
+    "ndex": 716,
+    "seg": [
+     94
+    ],
+    "as": [
+     "哲尔尼亚斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "伊裴尔塔尔",
+    "ndex": 717,
+    "seg": [
+     94
+    ],
+    "as": [
+     "伊裴尔塔尔"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蒂安希",
+    "ndex": 719,
+    "seg": [
+     147
+    ],
+    "as": [
+     "蒂安希"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "波尔凯尼恩",
+    "ndex": 721,
+    "seg": [
+     147
+    ],
+    "as": [
+     "波尔凯尼恩"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 黑2·白2",
+    "slug": "black2-white2",
+    "seg": [
+     18,
+     41
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 X·Y",
+    "slug": "x-y",
+    "seg": [
+     91,
+     140
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦+信长的野望",
+    "slug": "conquest",
+    "seg": [
+     25,
+     26,
+     27,
+     29
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦AR搜寻器",
+    "slug": "dream-radar",
+    "seg": [
+     48,
+     49,
+     52,
+     54
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦全国图鉴专业版",
+    "slug": "pokedex-3d-pro",
+    "seg": [
+     59,
+     61
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦不可思议迷宫 极大之门与无限迷宫",
+    "slug": "mystery-dungeon-gates-to-infinity",
+    "seg": [
+     78,
+     79
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦乱战",
+    "slug": "rumble",
+    "seg": [
+     105,
+     106,
+     107,
+     109
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon Bank",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [],
+  "places": [
+   {
+    "name": "东京塔",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     7
+    ],
+    "via": "extra",
+    "what": "多次办宝可梦活动"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     3,
+     34,
+     41,
+     47,
+     91,
+     106
+    ],
+    "as": [
+     "正统续作",
+     "续作",
+     "系列最新作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     9
+    ],
+    "as": [
+     "智能手机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     9
+    ],
+    "as": [
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "handheld",
+    "name": "掌机这件事",
+    "facet": "tech",
+    "seg": [
+     10,
+     86
+    ],
+    "as": [
+     "掌机",
+     "带出门"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     14,
+     55,
+     57,
+     124,
+     126
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     15,
+     102,
+     104,
+     116,
+     127,
+     128
+    ],
+    "as": [
+     "形态变化",
+     "超级进化"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     22,
+     37
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "version-pair",
+    "name": "两个版本",
+    "facet": "system",
+    "seg": [
+     22
+    ],
+    "as": [
+     "双版本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     26,
+     28,
+     31,
+     85
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     27,
+     42,
+     70,
+     79,
+     141
+    ],
+    "as": [
+     "卡带",
+     "容量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     27,
+     57
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     32,
+     111,
+     113
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "distribution-gift",
+    "name": "配信与赠送",
+    "facet": "system",
+    "seg": [
+     48,
+     59,
+     62,
+     132,
+     157
+    ],
+    "as": [
+     "配信"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     58
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     59,
+     61
+    ],
+    "as": [
+     "全国图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     64,
+     65,
+     67,
+     131
+    ],
+    "as": [
+     "儿童",
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     78,
+     79,
+     80,
+     81
+    ],
+    "as": [
+     "迷宫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "wireless",
+    "name": "无线与擦肩",
+    "facet": "tech",
+    "seg": [
+     82
+    ],
+    "as": [
+     "擦肩通信"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sales",
+    "name": "销量",
+    "facet": "business",
+    "seg": [
+     87
+    ],
+    "as": [
+     "销量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     94,
+     139
+    ],
+    "as": [
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "overseas",
+    "name": "海外发行",
+    "facet": "business",
+    "seg": [
+     97,
+     98,
+     142
+    ],
+    "as": [
+     "全球同步发售"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     101,
+     118
+    ],
+    "as": [
+     "龙属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     104
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     106
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     112
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     112
+    ],
+    "as": [
+     "为原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     117,
+     122
+    ],
+    "as": [
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     129
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     132
+    ],
+    "as": [
+     "免费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     144
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "three-d",
+    "name": "3D 与建模",
+    "facet": "tech",
+    "seg": [
+     145
+    ],
+    "as": [
+     "3D化"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "naming",
+    "name": "命名",
+    "facet": "design",
+    "seg": [
+     147
+    ],
+    "as": [
+     "命名"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [],
+    "as": [
+     "新世代"
+    ],
+    "via": "title"
+   },
+   {
+    "id": "localization",
+    "name": "本地化",
+    "facet": "business",
+    "seg": [],
+    "as": [
+     "翻译"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}
