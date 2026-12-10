@@ -1,0 +1,165 @@
+{
+ "id": "interview-gamefreak-1998-01-koji-nishino",
+ "stem": "1998-01-21-interview-gamefreak-1998-01-koji-nishino",
+ "rev": 1,
+ "built": "2026-12-11",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 44
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     1,
+     23,
+     28,
+     29,
+     30,
+     31
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "卡比兽",
+    "ndex": 143,
+    "seg": [
+     1,
+     3,
+     8,
+     11,
+     14,
+     17
+    ],
+    "as": [
+     "卡比兽"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 金·银",
+    "slug": "gold-silver",
+    "seg": [
+     38
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "皮卡丘",
+    "slug": "pi-ka-qiu",
+    "role": "speaker",
+    "seg": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "kind": "character"
+   },
+   {
+    "name": "西野弘二",
+    "slug": "nishino-koji",
+    "role": "speaker",
+    "seg": [
+     3,
+     6,
+     9,
+     12,
+     15,
+     18
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     1,
+     9
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     6
+    ],
+    "as": [
+     "劲敌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     30
+    ],
+    "as": [
+     "运气"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     39
+    ],
+    "as": [
+     "收集宝可梦"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     39
+    ],
+    "as": [
+     "培育宝可梦"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}
