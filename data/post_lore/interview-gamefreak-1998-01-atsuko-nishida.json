@@ -1,0 +1,321 @@
+{
+ "id": "interview-gamefreak-1998-01-atsuko-nishida",
+ "stem": "1998-01-21-interview-gamefreak-1998-01-atsuko-nishida",
+ "rev": 1,
+ "built": "2026-12-11",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 30
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "小火龙",
+    "ndex": 4,
+    "seg": [
+     6
+    ],
+    "as": [
+     "小火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     6
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "杰尼龟",
+    "ndex": 7,
+    "seg": [
+     6
+    ],
+    "as": [
+     "杰尼龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡咪龟",
+    "ndex": 8,
+    "seg": [
+     6
+    ],
+    "as": [
+     "卡咪龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "独角虫",
+    "ndex": 13,
+    "seg": [
+     6
+    ],
+    "as": [
+     "独角虫"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大针蜂",
+    "ndex": 15,
+    "seg": [
+     6
+    ],
+    "as": [
+     "大针蜂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     13
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "走路草",
+    "ndex": 43,
+    "seg": [
+     6
+    ],
+    "as": [
+     "走路草"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "霸王花",
+    "ndex": 45,
+    "seg": [
+     6
+    ],
+    "as": [
+     "霸王花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "喇叭芽",
+    "ndex": 69,
+    "seg": [
+     6
+    ],
+    "as": [
+     "喇叭芽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大食花",
+    "ndex": 71,
+    "seg": [
+     6
+    ],
+    "as": [
+     "大食花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小火马",
+    "ndex": 77,
+    "seg": [
+     10
+    ],
+    "as": [
+     "小火马"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "烈焰马",
+    "ndex": 78,
+    "seg": [
+     10
+    ],
+    "as": [
+     "烈焰马"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "迷你龙",
+    "ndex": 147,
+    "seg": [
+     6
+    ],
+    "as": [
+     "迷你龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "哈克龙",
+    "ndex": 148,
+    "seg": [
+     6
+    ],
+    "as": [
+     "哈克龙"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 金·银",
+    "slug": "gold-silver",
+    "seg": [
+     27
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "皮卡丘",
+    "slug": "pi-ka-qiu",
+    "role": "speaker",
+    "seg": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "kind": "character"
+   },
+   {
+    "name": "西田敦子",
+    "slug": "nishida-atsuko",
+    "role": "speaker",
+    "seg": [
+     3,
+     6,
+     9,
+     12,
+     15,
+     17
+    ]
+   },
+   {
+    "name": "西野弘二",
+    "slug": "nishino-koji",
+    "role": "mentioned",
+    "seg": []
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     3
+    ],
+    "as": [
+     "平衡性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     3
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     3
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     19,
+     20
+    ],
+    "as": [
+     "画材",
+     "铅笔"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     19,
+     28
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [],
+    "as": [
+     "角色设计"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}
