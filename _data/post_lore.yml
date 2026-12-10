@@ -3990,6 +3990,23 @@
     title: 第36回
     url: /gamefreak-director/entry-036/
     why: 第36回为第35回后一篇同系列专栏
+2005-04-01-interview-nom-2005-04-pokepark-producer-saito:
+  facets:
+    people:
+    - name: 斋藤信和
+      role: mentioned
+    places:
+    - name: 宝可梦乐园
+      what: 期间限定的主题乐园
+      world: real
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 水跃鱼
+      ndex: 258
+    works: []
+  id: interview-nom-2005-04-pokepark-producer-saito
+  observations: []
 2005-04-28-gamefreak-director-036:
   facets:
     people:
@@ -5874,6 +5891,29 @@
     text: 《耀西的蛋》由 GAME FREAK 于1991年制作。
   - seg: 9
     text: 增田顺一为《耀西的蛋》做了音乐。
+2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel:
+  facets:
+    people:
+    - name: 週刊ファミ通
+      role: speaker
+    - name: 石原恒和
+      role: speaker
+      slug: ishihara-tsunekazu
+    - name: 中村光一
+      role: speaker
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦不可思议迷宫
+      slug: mystery-dungeon-red-rescue-team-and-blue-rescue-team
+    - name: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+      slug: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+  id: interview-famitsu-2007-04-06-ishihara-pmd-sequel
+  observations: []
 2007-04-16-gamefreak-director-077:
   facets:
     people:
@@ -6739,6 +6779,19 @@
     text: 德科从今年2月开始练习自由攀岩
   - seg: 6
     text: 上周休息日与年轻员工一起去攀岩馆爬墙
+2007-09-20-interview-cesa-2007-dp-masuda-award-comment:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+  id: interview-cesa-2007-dp-masuda-award-comment
+  observations: []
 2007-09-21-gamefreak-director-104:
   facets:
     people:
@@ -8662,6 +8715,52 @@
     text: えるかつ今年4月刚入社，自称新手策划
   - seg: 31
     text: 千里浜渚驾车道可开私家车在海岸沙滩行驶
+2008-04-20-interview-explorers-guide-2008-shinichiro-tomie:
+  facets:
+    people:
+    - name: 富江慎一郎
+      role: speaker
+      slug: tomie-shinichiro
+    places: []
+    pokemon:
+    - name: 胖可丁
+      ndex: 40
+    - name: 森林蜥蜴
+      ndex: 253
+    - name: 大牙狸
+      ndex: 399
+    - name: 聒噪鸟
+      ndex: 441
+    - name: 黑夜魔灵
+      ndex: 477
+    works:
+    - name: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+      slug: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
+  id: interview-explorers-guide-2008-shinichiro-tomie
+  observations: []
+2008-04-20-interview-explorers-guide-2008-tsunekazu-ishihara:
+  facets:
+    people:
+    - name: 石原恒和
+      role: speaker
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon:
+    - name: 小火焰猴
+      ndex: 390
+    - name: 波加曼
+      ndex: 393
+    - name: 帝牙卢卡
+      ndex: 483
+    - name: 帕路奇亚
+      ndex: 484
+    - name: 达克莱伊
+      ndex: 491
+    works:
+    - name: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+      slug: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
+  id: interview-explorers-guide-2008-tsunekazu-ishihara
+  observations: []
 2008-04-23-interview-takeshi-shudo-pokemon-memoir-ch145:
   facets:
     people:
@@ -12860,6 +12959,32 @@
     text: 前些天举行了GAME FREAK的公司说明会
   - seg: 34
     text: 座谈会时间只有短短的30分钟
+2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru:
+  facets:
+    people:
+    - name: IGN
+      role: speaker
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 河内丸武史
+      role: speaker
+      slug: kawachimaru-takeshi
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 皮卡丘
+      ndex: 25
+    - name: 骑拉帝纳
+      ndex: 487
+    works:
+    - name: 宝可梦 白金
+      slug: platinum
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+  id: interview-ign-2009-02-23-platinum-masuda-kawachimaru
+  observations: []
 2009-02-27-gamefreak-staff-115:
   facets:
     people:
@@ -13786,6 +13911,24 @@
     text: 自称是平面设计师おにいさん（哥哥）
   - seg: 19
     text: 十年前游戏店橱窗里一字排开的是高价游戏
+2009-04-03-interview-gamasutra-2009-04-03-masuda-art-of-balance:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 河内丸武史
+      role: speaker
+      slug: kawachimaru-takeshi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 白金
+      slug: platinum
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+  id: interview-gamasutra-2009-04-03-masuda-art-of-balance
+  observations: []
 2009-04-08-interview-takeshi-shudo-pokemon-memoir-ch180:
   facets:
     people:
@@ -14056,6 +14199,87 @@
     text: 入职转眼已经两周
   - seg: 16
     text: 正值应届毕业生招聘期间，偶尔看到穿西装的学生
+2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft:
+  facets:
+    people:
+    - name: 川村久仁美
+      role: speaker
+    - name: 富江慎一郎
+      role: speaker
+      slug: tomie-shinichiro
+    - name: 众人
+      role: speaker
+    - name: 石神宏纪
+      role: speaker
+    - name: 长畑成一郎
+      role: speaker
+      slug: nagahata-seiichiro
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 中村光一
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 胖可丁
+      ndex: 40
+    - name: 嘎啦嘎啦
+      ndex: 105
+    - name: 拉普拉斯
+      ndex: 131
+    - name: 向日花怪
+      ndex: 192
+    - name: 小小象
+      ndex: 231
+    - name: 木守宫
+      ndex: 252
+    - name: 森林蜥蜴
+      ndex: 253
+    - name: 火稚鸡
+      ndex: 255
+    - name: 沙奈朵
+      ndex: 282
+    - name: 勾魂眼
+      ndex: 302
+    - name: 晃晃斑
+      ndex: 327
+    - name: 草苗龟
+      ndex: 387
+    - name: 大牙狸
+      ndex: 399
+    - name: 小猫怪
+      ndex: 403
+    - name: 帕奇利兹
+      ndex: 417
+    - name: 卷卷耳
+      ndex: 427
+    - name: 小卡比兽
+      ndex: 446
+    - name: 利欧路
+      ndex: 447
+    - name: 路卡利欧
+      ndex: 448
+    - name: 不良蛙
+      ndex: 453
+    - name: 黑夜魔灵
+      ndex: 477
+    - name: 帝牙卢卡
+      ndex: 483
+    - name: 帕路奇亚
+      ndex: 484
+    - name: 骑拉帝纳
+      ndex: 487
+    works:
+    - name: 宝可梦不可思议迷宫 空之探险队
+      slug: mystery-dungeon-explorers-of-sky
+    - name: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+      slug: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
+    - name: 宝可梦不可思议迷宫
+      slug: mystery-dungeon-red-rescue-team-and-blue-rescue-team
+  id: interview-ndream-2009-04-issue181-pmd-sky-chunsoft
+  observations: []
 2009-04-22-interview-takeshi-shudo-pokemon-memoir-ch182:
   facets:
     people:

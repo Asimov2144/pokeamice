@@ -35133,5 +35133,332 @@
     "status": "imported",
     "era_skin": "2003",
     "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1665",
+    "title": "N.O.M 2005年4月号：PokéPark 2005内览会游客采访与综合制作人斋藤信和寄语",
+    "original_title": "来園者インタビュー＆総合プロデューサーより",
+    "url": "http://www.nintendo.co.jp/nom/0504/3/index.html",
+    "archive_url": "https://web.archive.org/web/20140817143310/http://www.nintendo.co.jp/nom/0504/3/index.html",
+    "date": "2005-04-01",
+    "people": [
+      "斋藤信和"
+    ],
+    "interviewees": [
+      "斋藤信和"
+    ],
+    "generation": "Gen 3",
+    "language": "JA",
+    "outlet": "任天堂官网「N.O.M」2005年4月号（No.81）",
+    "type": "official_web_magazine",
+    "tags": [
+      "访谈",
+      "N.O.M",
+      "任天堂",
+      "斋藤信和",
+      "PokéPark 2005",
+      "De La Fantasia 事务局",
+      "爱知世博会",
+      "主题乐园",
+      "皮卡丘",
+      "水跃鱼"
+    ],
+    "summary": "任天堂官方网络杂志「N.O.M」2005 年 4 月号（No.81）《Pokémon The Park 2005》特集第三部分，现场采访了参加抽选内览会的五组来自京都、大阪、神奈川与岐阜的亲子及青少年游客，记录了他们在《宝可梦欢欣狩猎地带》《水跃鱼的飞溅大冒险》《宝可梦旋转木马》《对战过山车 裂空》《皮卡丘之森》与《舞动宝可梦迷你之旅》等设施的游玩感受。篇末刊载 2005 年日本国际博览会笹岛卫星会场事业 De La Fantasia 事务局综合制作人斋藤信和的寄语，阐明希望借全球首座以 3D 形式再现宝可梦世界的主题乐园，将日本最前沿的游戏与动画文化推向世界，并透露园内摩天轮附近藏有宝可梦脚印与叫声彩蛋。",
+    "post_file": "_posts/2005-04-01-interview-nom-2005-04-pokepark-producer-saito.md",
+    "imported_post_path": "_posts/2005-04-01-interview-nom-2005-04-pokepark-producer-saito.md",
+    "file_path": "_posts/2005-04-01-interview-nom-2005-04-pokepark-producer-saito.md",
+    "imported_post_slug": "interview-nom-2005-04-pokepark-producer-saito",
+    "status": "imported",
+    "era_skin": "2003",
+    "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1666",
+    "title": "《周刊 Fami通》（2007年4月6日号）：石原恒和 × 中村光一对谈——《宝可梦不可思议迷宫》全球突破550万份与任天堂 DS 双版本续作首度披露",
+    "original_title": "Weekly Famitsu (April 6, 2007) — Tsunekazu Ishihara & Chunsoft on Pokémon Mystery Dungeon",
+    "url": "https://www.pmd-archive.com/interviews.html#famitsu-2007-04-06",
+    "archive_url": "https://www.pmd-archive.com/interviews.html#famitsu-2007-04-06",
+    "date": "2007-04-06",
+    "people": [
+      "石原恒和",
+      "中村光一"
+    ],
+    "interviewees": [
+      "石原恒和",
+      "中村光一"
+    ],
+    "generation": "Gen 4",
+    "language": "EN",
+    "outlet": "週刊ファミ通（2007年4月6日号／PMD Archive 英译存档）",
+    "type": "magazine_interview",
+    "tags": [
+      "访谈",
+      "开发者访谈",
+      "二手英译",
+      "ファミ通",
+      "宝可梦不可思议迷宫",
+      "时之探险队",
+      "暗之探险队",
+      "石原恒和",
+      "中村光一",
+      "Chunsoft",
+      "任天堂DS"
+    ],
+    "summary": "刊载于《周刊 Fami通》2007年4月6日号的石原恒和与中村光一对谈（据 PMD Archive 英文转译存档全文译校）。在《宝可梦不可思议迷宫》初代全球销量突破550万份之际，两人回顾了以“日本：北美：欧洲 = 1:1:1”起步的全球畅销规律、核心共通与地区差异的平衡，以及将《宝可梦》与《不可思议迷宫》两大传统玩法结构相乘的理念；中村光一亦谈及“让每个玩家都以为只有自己能打通，但人人其实都能通关”的理想难度平衡。访谈后半首度披露了两部面向任天堂 DS 平台、目标2007年内发售的续作，透露新作将充分利用双屏与 Wi-Fi 联机、收录《钻石·珍珠》宝可梦、以道具获取差异强化双版本区别，并吸取前作通关后搭档感略显淡化的经验，打磨更宏大扎实的剧情。",
+    "post_file": "_posts/2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel.md",
+    "imported_post_path": "_posts/2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel.md",
+    "file_path": "_posts/2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel.md",
+    "imported_post_slug": "interview-famitsu-2007-04-06-ishihara-pmd-sequel",
+    "status": "imported",
+    "era_skin": "2006",
+    "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1667",
+    "title": "日本游戏大赏 2007（CESA 官方页）：《宝可梦 钻石·珍珠》获奖评语与增田顺一感言",
+    "original_title": "日本ゲーム大賞2007 — ポケットモンスター ダイヤモンド・パール",
+    "url": "https://awards.cesa.or.jp/2007/yaer_09.html",
+    "archive_url": "https://awards.cesa.or.jp/2007/yaer_09.html",
+    "date": "2007-09-20",
+    "people": [
+      "增田顺一"
+    ],
+    "interviewees": [
+      "增田顺一"
+    ],
+    "generation": "Gen 4",
+    "language": "JA",
+    "outlet": "日本ゲーム大賞 2007（CESA 官方网站）",
+    "type": "official_web",
+    "tags": [
+      "访谈",
+      "官方获奖感言",
+      "日本游戏大赏",
+      "CESA",
+      "宝可梦 钻石·珍珠",
+      "增田顺一",
+      "GAME FREAK",
+      "株式会社ポケモン",
+      "任天堂",
+      "任天堂DS",
+      "Wi-Fi通信"
+    ],
+    "summary": "2007 年日本游戏大赏（CESA 官方页面）《宝可梦 钻石·珍珠》获奖作品专题页完整译校。页面记录了本作在评选期内售出 493 万份、截至 2007 年 7 月底全球累计销量突破 1,000 万份的亮眼成绩，以及评选委员会就其不断拓宽受众、跃升国民级作品并广受儿童支持的获奖理由；随后介绍本作作为系列首款任天堂 DS 正统作品所主打的“究极之作”定位与任天堂 Wi-Fi 连接对战交换机制。在获奖感言中，GAME FREAK 董事兼开发部长、本作总监增田顺一回顾了以“打造究极的宝可梦软件”为起点展开神话剧情构筑与全球交换设计的过程，坦言活用触摸屏、双屏幕、Wi-Fi 通信、麦克风与双卡槽等 DS 新机能的研发难度远超预期，并向支持本作的玩家致谢。",
+    "post_file": "_posts/2007-09-20-interview-cesa-2007-dp-masuda-award-comment.md",
+    "imported_post_path": "_posts/2007-09-20-interview-cesa-2007-dp-masuda-award-comment.md",
+    "file_path": "_posts/2007-09-20-interview-cesa-2007-dp-masuda-award-comment.md",
+    "imported_post_slug": "interview-cesa-2007-dp-masuda-award-comment",
+    "status": "imported",
+    "era_skin": "2006",
+    "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1668",
+    "title": "《宝可梦不可思议迷宫》北美官方攻略本（2008）：富江慎一郎十问——谈《时之探险队·暗之探险队》的友情主题、关键角色与写到落泪的结局",
+    "original_title": "Pokémon Mystery Dungeon: Explorers of Time & Darkness Explorer's Guide (2008) — 10 Questions With Shinichiro Tomie",
+    "url": "https://www.pmd-archive.com/interviews.html#guide-2008-tomie",
+    "archive_url": "https://www.pmd-archive.com/interviews.html#guide-2008-tomie",
+    "date": "2008-04-20",
+    "people": [
+      "富江慎一郎"
+    ],
+    "interviewees": [
+      "富江慎一郎"
+    ],
+    "generation": "Gen 4",
+    "language": "EN",
+    "outlet": "Pokémon Mystery Dungeon Explorer's Guide（2008年北美官方攻略本／PMD Archive 存档）",
+    "type": "official_mook",
+    "tags": [
+      "访谈",
+      "开发者访谈",
+      "官方攻略本",
+      "宝可梦不可思议迷宫",
+      "时之探险队",
+      "暗之探险队",
+      "富江慎一郎",
+      "Chunsoft"
+    ],
+    "summary": "收录于2008年北美官方攻略本《Pokémon Mystery Dungeon Explorer's Guide》的编剧富江慎一郎十问专访。富江表示《时之探险队·暗之探险队》延续前作“主角与搭档之间的友情”这一主旨，点名森林蜥蜴、黑夜魔灵、胖可丁、大牙狸与聒噪鸟为剧情关键角色，并回忆起首次触发“时空叫喊”、公会远征归来以及令自己写到落泪的结局场景。此外，他还笑称最想变成“天才”胖可丁，回应了前作玩家来信促成续作的幕后反响，并称本作是他迄今执笔过的最出色游戏故事。",
+    "post_file": "_posts/2008-04-20-interview-explorers-guide-2008-shinichiro-tomie.md",
+    "imported_post_path": "_posts/2008-04-20-interview-explorers-guide-2008-shinichiro-tomie.md",
+    "file_path": "_posts/2008-04-20-interview-explorers-guide-2008-shinichiro-tomie.md",
+    "imported_post_slug": "interview-explorers-guide-2008-shinichiro-tomie",
+    "status": "imported",
+    "era_skin": "2007",
+    "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1669",
+    "title": "《宝可梦不可思议迷宫》北美官方攻略本（2008）：石原恒和十问——谈“时”与“暗”副标题深意、DS 双版通信救助与最想变成的宝可梦",
+    "original_title": "Pokémon Mystery Dungeon: Explorers of Time & Darkness Explorer's Guide (2008) — 10 Questions With Tsunekazu Ishihara",
+    "url": "https://www.pmd-archive.com/interviews.html#guide-2008-ishihara",
+    "archive_url": "https://www.pmd-archive.com/interviews.html#guide-2008-ishihara",
+    "date": "2008-04-20",
+    "people": [
+      "石原恒和"
+    ],
+    "interviewees": [
+      "石原恒和"
+    ],
+    "generation": "Gen 4",
+    "language": "EN",
+    "outlet": "Pokémon Mystery Dungeon Explorer's Guide（2008年北美官方攻略本／PMD Archive 存档）",
+    "type": "official_mook",
+    "tags": [
+      "访谈",
+      "开发者访谈",
+      "官方攻略本",
+      "宝可梦不可思议迷宫",
+      "时之探险队",
+      "暗之探险队",
+      "石原恒和",
+      "株式会社ポケモン"
+    ],
+    "summary": "收录于2008年北美官方攻略本《Pokémon Mystery Dungeon Explorer's Guide》的执行制作人石原恒和十问专访。石原解读了《时之探险队》与《暗之探险队》副标题背后的时间齿轮与“黑暗”意象，介绍了双任天堂 DS 版本之间稀有道具互换、跨版本迷宫救助（SOS Mail）以及手机短信救助通知机制；他也分享了自己想化身波加曼品尝橙橙果、使出“玩水”并与小火焰猴搭档的趣谈，最后将本作的魅力概括为“触动人心深处的元逻辑”。",
+    "post_file": "_posts/2008-04-20-interview-explorers-guide-2008-tsunekazu-ishihara.md",
+    "imported_post_path": "_posts/2008-04-20-interview-explorers-guide-2008-tsunekazu-ishihara.md",
+    "file_path": "_posts/2008-04-20-interview-explorers-guide-2008-tsunekazu-ishihara.md",
+    "imported_post_slug": "interview-explorers-guide-2008-tsunekazu-ishihara",
+    "status": "imported",
+    "era_skin": "2007",
+    "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1670",
+    "title": "IGN 2009：专访《宝可梦 白金》主创增田顺一与河内丸武史——从骑拉帝纳“反转世界”到“玩”的哲学与行星会议室",
+    "original_title": "Pokemon Creators on Platinum",
+    "url": "https://www.ign.com/articles/2009/02/23/pokemon-creators-on-platinum",
+    "archive_url": "https://www.ign.com/articles/2009/02/23/pokemon-creators-on-platinum",
+    "date": "2009-02-23",
+    "people": [
+      "增田顺一",
+      "河内丸武史"
+    ],
+    "interviewees": [
+      "增田顺一",
+      "河内丸武史"
+    ],
+    "generation": "Gen 4",
+    "language": "EN",
+    "outlet": "IGN（2009-02-23）",
+    "type": "media_interview",
+    "tags": [
+      "访谈",
+      "IGN",
+      "增田顺一",
+      "河内丸武史",
+      "宝可梦 白金",
+      "宝可梦 钻石·珍珠",
+      "骑拉帝纳",
+      "毁坏的世界",
+      "全球贸易站",
+      "GAME FREAK",
+      "Nintendo DS"
+    ],
+    "summary": "2009 年 2 月 23 日 IGN 刊载的《宝可梦 白金》北美发售前专访，由记者 Craig Harris 对话 GAME FREAK 总监增田顺一与《宝可梦 白金》总监河内丸武史。增田顺一回顾了以骑拉帝纳意象构思“反转世界”（毁坏的世界）、“E=mc²”与反物质及“究极”概念的企划新方法，阐述了以“玩”为本、兼顾宏观构想与“石头剪刀布”般简单乐趣的创作哲学，并谈及从 GB 声音驱动程序起步的入行往事、偏爱杉森建设计的皮丘，以及亲自操刀设计的太阳系行星主题新办公室（入口旋转地球仪与火星、金星、地球、太阳、木星会议室）。河内丸武史则分享了掌机专属感、全球贸易站（GTS）带来的跨地域连接体验、海外本地化统筹，以及从《宝可梦 绿》便一见钟情的妙蛙种子。",
+    "post_file": "_posts/2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru.md",
+    "imported_post_path": "_posts/2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru.md",
+    "file_path": "_posts/2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru.md",
+    "imported_post_slug": "interview-ign-2009-02-23-platinum-masuda-kawachimaru",
+    "status": "imported",
+    "era_skin": "2007",
+    "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1671",
+    "title": "Gamasutra 2009：平衡的艺术——增田顺一与河内丸武史谈《宝可梦》的复杂与简约",
+    "original_title": "The Art of Balance: Pokémon's Masuda on Complexity and Simplicity",
+    "url": "https://www.gamedeveloper.com/design/the-art-of-balance-pok-mon-s-masuda-on-complexity-and-simplicity",
+    "archive_url": "https://www.gamedeveloper.com/design/the-art-of-balance-pok-mon-s-masuda-on-complexity-and-simplicity",
+    "date": "2009-04-03",
+    "people": [
+      "增田顺一",
+      "河内丸武史"
+    ],
+    "interviewees": [
+      "增田顺一",
+      "河内丸武史"
+    ],
+    "generation": "Gen 4",
+    "language": "EN",
+    "outlet": "Gamasutra / Game Developer（2009-04-03）",
+    "type": "media_interview",
+    "tags": [
+      "访谈",
+      "Gamasutra",
+      "Game Developer",
+      "增田顺一",
+      "河内丸武史",
+      "宝可梦 白金",
+      "宝可梦 钻石·珍珠",
+      "对战开拓区",
+      "全球贸易站",
+      "游戏平衡",
+      "2D像素",
+      "GAME FREAK"
+    ],
+    "summary": "2009 年 4 月 3 日 Gamasutra（现 Game Developer）刊载的深度专访，由特约撰稿人 Christian Nutt 于任天堂旧金山湾区总部采访增田顺一与河内丸武史。增田顺一回溯了自 1989 年加入 GAME FREAK 担任作曲与程序起步的经历、田尻智构想连接线交换怪兽与宫本茂建议分版本发售的起源，指出团队从九人成长至六十余人；他强调《宝可梦》面向所有人而非专为儿童打造，在 3D 与 2D 的取舍上珍惜 2D 如画般的韵味并顾及新手认知负担，并阐释了因发售期限将未尽创意沉淀至第三版本、专人实测把控对战平衡，以及用循序渐进的简单要素叠砌出深邃体验（并在通关后开放对战开拓区）的设计哲学。河内丸武史则分享了刚跑完《钻石·珍珠》马拉松便接力执导《宝可梦 白金》的历程，以及在故事剧情之外另设“功能路线”编排系统投放节奏的独家经验。",
+    "post_file": "_posts/2009-04-03-interview-gamasutra-2009-04-03-masuda-art-of-balance.md",
+    "imported_post_path": "_posts/2009-04-03-interview-gamasutra-2009-04-03-masuda-art-of-balance.md",
+    "file_path": "_posts/2009-04-03-interview-gamasutra-2009-04-03-masuda-art-of-balance.md",
+    "imported_post_slug": "interview-gamasutra-2009-04-03-masuda-art-of-balance",
+    "status": "imported",
+    "era_skin": "2007",
+    "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1672",
+    "title": "《Nintendo DREAM》Vol.181（2009年春）：《宝可梦不可思议迷宫》的过去、现在与未来——长畑成一郎 × 富江慎一郎 × 石神宏纪 × 川村久仁美长篇座谈",
+    "original_title": "Nintendo DREAM Issue #181 (Spring 2009) — Special Interview: The Past, Present, and Future of Pokémon Mystery Dungeon",
+    "url": "https://www.pmd-archive.com/interviews.html#ndream-181",
+    "archive_url": "https://www.pmd-archive.com/interviews.html#ndream-181",
+    "date": "2009-04-21",
+    "people": [
+      "长畑成一郎",
+      "富江慎一郎",
+      "石神宏纪",
+      "川村久仁美",
+      "石原恒和",
+      "中村光一"
+    ],
+    "interviewees": [
+      "长畑成一郎",
+      "富江慎一郎",
+      "石神宏纪",
+      "川村久仁美",
+      "石原恒和",
+      "中村光一"
+    ],
+    "generation": "Gen 4",
+    "language": "EN",
+    "outlet": "Nintendo DREAM Vol.181（2009年春／PMD Archive 英译存档）",
+    "type": "magazine_interview",
+    "tags": [
+      "访谈",
+      "开发者访谈",
+      "二手英译",
+      "Nintendo DREAM",
+      "宝可梦不可思议迷宫",
+      "空之探险队",
+      "时之探险队",
+      "暗之探险队",
+      "赤之救助队",
+      "青之救助队",
+      "长畑成一郎",
+      "富江慎一郎",
+      "石神宏纪",
+      "川村久仁美",
+      "Chunsoft",
+      "株式会社ポケモン"
+    ],
+    "summary": "刊载于《Nintendo DREAM》Vol.181（2009年春）的《宝可梦不可思议迷宫 空之探险队》开发团队四人长篇座谈（据 PMD Archive 英文转译存档全文译校），受访者为 Chunsoft 的长畑成一郎、富江慎一郎、石神宏纪与株式会社宝可梦的川村久仁美。座谈前半围绕《空之探险队》展开，详述先《时／暗》后《空》的副标题巧思、利欧路／小猫怪／伊布／小小象／六尾五只新增主角的遴选内幕（包含法国女粉丝请愿加入伊布、以及卷卷耳因“笨拙”特性落选）、以“特别篇”而非改动主线来回应玩家对森林蜥蜴的牵挂，以及晃晃斑咖啡馆、回收商店、秘密集市、仿冒道具（如假复活种子）、新增近400种专属道具与石原恒和提议的 Wi-Fi 试玩迷宫。座谈后半纵览系列发展，回顾石原恒和向中村光一发起合作的渊源、“无人类、全宝可梦开口说话”的世界观抉择、石原主张“王道经典”促成海岸泡沫意象与友情主线，以及耿鬼通关后救赎（“世上没有坏宝可梦”）、胖可丁由“炒地皮店主”升格为天才公会会长、森林蜥蜴替代路卡利欧出任通缉犯与异色粉色雪拉比的塑造过程，最后分享了点阵演出细节与四位开发者最喜爱的宝可梦。",
+    "post_file": "_posts/2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft.md",
+    "imported_post_path": "_posts/2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft.md",
+    "file_path": "_posts/2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft.md",
+    "imported_post_slug": "interview-ndream-2009-04-issue181-pmd-sky-chunsoft",
+    "status": "imported",
+    "era_skin": "2007",
+    "content_tier": "verbatim_bilingual"
   }
 ]

@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1390,
+   "value": 1398,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 580,
+   "value": 588,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 636,
+   "value": 644,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1390,
+   "value": 1398,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -200,7 +200,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_en": {
-   "value": 72,
+   "value": 78,
    "label": "原文英语",
    "label_en": "English sources",
    "group": "source_lang",
@@ -232,7 +232,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_ja": {
-   "value": 550,
+   "value": 552,
    "label": "原文日语",
    "label_en": "Japanese sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1387,
+   "value": 1395,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1387,
+   "value": 1395,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2330,
+   "value": 2338,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -441,6 +441,7 @@
   "_posts/2005-03-01-gamefreak-director-033.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2005},
   "_posts/2005-03-14-gamefreak-director-034.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2005},
   "_posts/2005-03-18-gamefreak-director-035.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2005},
+  "_posts/2005-04-01-interview-nom-2005-04-pokepark-producer-saito.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2005},
   "_posts/2005-04-28-gamefreak-director-036.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2005},
   "_posts/2005-05-30-gamefreak-director-037.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2005},
   "_posts/2005-05-31-gamefreak-director-038.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2005},
@@ -493,6 +494,7 @@
   "_posts/2007-02-01-gamefreak-director-074.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
   "_posts/2007-02-28-gamefreak-director-075.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
   "_posts/2007-03-16-gamefreak-director-076.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
+  "_posts/2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2007},
   "_posts/2007-04-16-gamefreak-director-077.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
   "_posts/2007-04-17-gamefreak-director-078.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
   "_posts/2007-04-18-gamefreak-director-079.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
@@ -528,6 +530,7 @@
   "_posts/2007-09-05-gamefreak-director-103.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
   "_posts/2007-09-06-gamefreak-staff-24.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
   "_posts/2007-09-13-gamefreak-staff-26.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
+  "_posts/2007-09-20-interview-cesa-2007-dp-masuda-award-comment.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2007},
   "_posts/2007-09-21-gamefreak-director-104.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
   "_posts/2007-09-21-gamefreak-staff-30.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
   "_posts/2007-09-26-gamefreak-staff-33.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2007},
@@ -593,6 +596,8 @@
   "_posts/2008-04-11-gamefreak-staff-66.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2008},
   "_posts/2008-04-16-interview-takeshi-shudo-pokemon-memoir-ch144.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2008},
   "_posts/2008-04-18-gamefreak-staff-67.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2008},
+  "_posts/2008-04-20-interview-explorers-guide-2008-shinichiro-tomie.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2008},
+  "_posts/2008-04-20-interview-explorers-guide-2008-tsunekazu-ishihara.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2008},
   "_posts/2008-04-23-interview-takeshi-shudo-pokemon-memoir-ch145.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2008},
   "_posts/2008-04-25-gamefreak-staff-68.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2008},
   "_posts/2008-04-30-interview-takeshi-shudo-pokemon-memoir-ch146.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2008},
@@ -689,6 +694,7 @@
   "_posts/2009-02-18-interview-takeshi-shudo-pokemon-memoir-ch175.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2009},
   "_posts/2009-02-19-gamefreak-director-140.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
   "_posts/2009-02-23-gamefreak-staff-114.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
+  "_posts/2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2009},
   "_posts/2009-02-27-gamefreak-staff-115.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
   "_posts/2009-03-06-gamefreak-staff-116.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
   "_posts/2009-03-11-interview-takeshi-shudo-pokemon-memoir-ch176.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2009},
@@ -708,12 +714,14 @@
   "_posts/2009-04-01-interview-takeshi-shudo-pokemon-memoir-ch179.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2009},
   "_posts/2009-04-01-interview-tsukucomm-2009-ishihara-tsunekazu.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2009},
   "_posts/2009-04-03-gamefreak-staff-120.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
+  "_posts/2009-04-03-interview-gamasutra-2009-04-03-masuda-art-of-balance.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2009},
   "_posts/2009-04-08-interview-takeshi-shudo-pokemon-memoir-ch180.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2009},
   "_posts/2009-04-10-gamefreak-staff-121.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
   "_posts/2009-04-15-interview-takeshi-shudo-pokemon-memoir-ch181.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2009},
   "_posts/2009-04-16-gamefreak-director-146.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
   "_posts/2009-04-17-gamefreak-director-147.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
   "_posts/2009-04-17-gamefreak-staff-122.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
+  "_posts/2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 2009},
   "_posts/2009-04-22-interview-takeshi-shudo-pokemon-memoir-ch182.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2009},
   "_posts/2009-04-27-gamefreak-staff-123.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
   "_posts/2009-04-28-gamefreak-director-148.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2009},
