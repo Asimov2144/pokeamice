@@ -49018,8 +49018,8 @@
     works: []
   id: interview-pokemon-recruit-data
   observations:
-  - anchor: 4
-    seg: 1
+  - anchor: 15
+    seg: 9
     text: 寺田属于应用游戏部门，并以兼任形式参加经营企划部的数据团队。
   - anchor: 16
     seg: 10
