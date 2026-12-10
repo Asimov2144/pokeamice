@@ -193,6 +193,7 @@
   .lore__rel-kind,
   .lore__rel-why,
   .lore__more { color: rgba(235, 238, 243, 0.45); }
+  .lore__game::after { color: $ed-grey; }
   .lore__rel { border-top-color: rgba(255, 255, 255, 0.14); }
 }
 

@@ -19,6 +19,9 @@
     --form-soft: #b5b8bd;
     --form-rule: #3b4147;
     --form-accent: #d4bb91;
+
+    /* each era states a caption ink for paper, and that ink is 2-3:1 here */
+    .ed-hero figcaption, .ed-figure figcaption { color: $ed-grey; }
   }
 
   .ed-context-note {
