@@ -11,14 +11,14 @@ supplies portrait(s), aliases and role. Characters and merely-cited figures
 carry a `kind` in the registry and never appear as co-interviewees.
 {%- endcomment -%}
 {% assign who = page.person %}
-{% assign me = site.data.people | where: "slug", page.slug | first %}
+{% assign me = site.data.person_records[page.slug] %}
 {% if me.kind == "staff" %}
-  {%- comment -%} credits-only people are never tagged in a post (the registry holds every tagged name), so skip the post scans: 500+ such pages {%- endcomment -%}
+  {%- comment -%} credits-only people are never tagged in a post (the registry holds every tagged name), so skip the post lists: 500+ such pages {%- endcomment -%}
   {% assign mine = "" | split: "" %}
   {% assign mentions = "" | split: "" %}
 {% else %}
-  {% assign mine = site.posts | where_exp: "p", "p.entities.people contains who" %}
-  {% assign mentions = site.posts | where_exp: "p", "p.mentions.people contains who" %}
+  {% assign mine = who | person_posts %}
+  {% assign mentions = who | person_mentions %}
 {% endif %}
 {% assign by_year = mine | group_by_exp: "p", "p.date | date: '%Y'" | sort: "name" %}
 {% assign years_first = by_year | first %}
@@ -111,11 +111,17 @@ carry a `kind` in the registry and never appear as co-interviewees.
 {%- comment -%} game credits (tools/build-credits-site.py), keyed by slug; a staff-only person (kind: staff) has these and no posts {%- endcomment -%}
 {% assign cr = site.data.credits_people[page.slug] %}
 {%- comment -%} the profile (tools/build-people-profiles.py): expertise chips, the credits line, the summary and its citations {%- endcomment -%}
-{% assign pf = site.data.people_profiles | where: "slug", page.slug | first %}
+{% assign pf = site.data.person_profiles[page.slug] %}
 {%- comment -%} the person's own accounts, each checked to be theirs (_data/people_social.yml); a social avatar stands in only where there is no photograph {%- endcomment -%}
 {% assign social = site.data.people_social[page.slug] %}
+{%- comment -%} curated quotes spoken by this person (_data/quotes.yml), highest-scored first; skip staff-only pages {%- endcomment -%}
+{% assign my_quotes = "" | split: "" %}
+{% if me.kind != "staff" and docs.size > 0 %}
+  {% assign my_quotes = who | person_quotes %}
+{% endif %}
 {%- comment -%} a jump line only where the page is long enough to get lost in, and has somewhere to jump to {%- endcomment -%}
 {% assign jump_sections = 0 %}
+{% if my_quotes.size > 0 %}{% assign jump_sections = jump_sections | plus: 1 %}{% endif %}
 {% if cr %}{% assign jump_sections = jump_sections | plus: 1 %}{% endif %}
 {% if docs.size > 0 %}{% assign jump_sections = jump_sections | plus: 1 %}{% endif %}
 {% if blogs.size > 0 %}{% assign jump_sections = jump_sections | plus: 1 %}{% endif %}
@@ -141,7 +147,7 @@ carry a `kind` in the registry and never appear as co-interviewees.
             <h1 class="person__name">{{ who }}</h1>
             {% assign person_identity = me.slug | person_identity %}{% if person_identity %}<p class="person__aliases">{{ person_identity.aliases | join: " · " }}</p>{% endif %}
             {% if me.role or me.org %}<p class="person__role">{{ me.org }}{% if me.org and me.role %} · {% endif %}{{ me.role }}</p>
-            {% elsif cr.latest_role %}{% assign lg = site.data.credits_games | where: "slug", cr.latest_game | first %}<p class="person__role">{{ lg.title_zh }} · {{ cr.latest_role }}</p>{% endif %}
+            {% elsif cr.latest_role %}{% assign lg = site.data.credits_games_by_slug[cr.latest_game] %}<p class="person__role">{{ lg.title_zh }} · {{ cr.latest_role }}</p>{% endif %}
             {% if topics_u.size > 0 %}
             <p class="person__topics">
               {% for t in topics_u limit: 8 %}<a href="{{ '/search/?q=' | append: t | relative_url }}">{{ t }}</a>{% endfor %}
@@ -171,6 +177,7 @@ carry a `kind` in the registry and never appear as co-interviewees.
 
         {% if jump_sections >= 2 and jump_rows >= 40 %}
         <nav class="person__jump" aria-label="本页目录" data-person-jump>
+          {% if my_quotes.size > 0 %}<a href="#person-quotes">代表语录<b>{{ my_quotes.size }}</b></a>{% endif %}
           {% if cr %}<a href="#person-credits">参与作品<b>{{ cr.games }}</b></a>{% endif %}
           {% if docs.size > 0 %}<a href="#person-docs">{% if blogs.size > 0 %}访谈与文献{% else %}收录条目{% endif %}<b>{{ docs.size }}</b></a>{% endif %}
           {% if blogs.size > 0 %}<a href="#person-blogs">开发者博客<b>{{ blogs.size }}</b></a>{% endif %}
@@ -181,7 +188,7 @@ carry a `kind` in the registry and never appear as co-interviewees.
 
         {% if pf and pf.expertise %}
         <section class="person__section person__profile" aria-label="开发专长">
-          <h2>开发专长{% if pf.credits %} <small>{{ pf.credits.games }} 作署名{% if pf.interviews.spoken_in > 0 %} · {{ pf.interviews.spoken_in }} 篇访谈发言{% endif %}</small>{% endif %}</h2>
+          <h2>开发专长{% if pf.credits %} <small>{{ pf.credits.games }} 作署名{% if pf.interviews.spoken_in > 0 %} · {{ pf.interviews.spoken_in }} 篇访谈发言{% endif %}</small>{% elsif pf.interviews.spoken_in > 0 %} <small>{{ pf.interviews.spoken_in }} 篇访谈发言</small>{% endif %}</h2>
           <ul class="person__chips person__profile-chips">
             {% for e in pf.expertise %}<li><span>{{ e }}</span></li>{% endfor %}
           </ul>
@@ -201,12 +208,12 @@ carry a `kind` in the registry and never appear as co-interviewees.
           {% if pf.citations and pf.citations.size > 0 %}
           <ol class="person__cites">
             {% for c in pf.citations %}
-              {% assign cp = site.posts | where_exp: "p", "p.path contains c.post" | first %}
+              {% assign cp = c.post | post_by_stem %}
               <li id="cite-{{ c.n }}"><b>[{{ c.n }}]</b> {% if c.detail %}<span class="person__cite-detail">{{ c.detail }}</span> — {% endif %}{% if cp %}<a href="{{ cp.url | relative_url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}<small>{% if c.publication %}{{ c.publication }} · {% endif %}{{ c.date }}</small></li>
             {% endfor %}
           </ol>
           {% endif %}
-          <p class="person__profile-note">履历由制作名单归纳；专长与要点由本站访谈译文中本人的发言归纳（DeepSeek 初稿，仅引用站内条目），编号即出处。</p>
+          <p class="person__profile-note">履历由制作名单归纳；专长与要点仅依据本站访谈译文与档案整理，编号即出处。</p>
           </details>
           {% endif %}
         </section>
@@ -217,10 +224,48 @@ carry a `kind` in the registry and never appear as co-interviewees.
           <h2>不同时期</h2>
           <ul>
             {% for ph in portraits %}
-              {% assign from_post = nil %}{% if ph.post %}{% assign from_post = site.posts | where_exp: "p", "p.path contains ph.post" | first %}{% endif %}
+              {% assign from_post = ph.post | post_by_stem %}
               <li>{% if from_post %}<a href="{{ from_post.url | relative_url }}" title="{{ ph.source }} — {{ from_post.title }}">{% endif %}<img src="{{ ph.image | relative_url }}" alt="" loading="lazy" width="64" height="64" title="{{ ph.source }}">{% if from_post %}</a>{% endif %}<span>{{ ph.year | default: "—" }}</span></li>
             {% endfor %}
           </ul>
+        </section>
+        {% endif %}
+
+        {% if my_quotes.size > 0 %}
+        <section class="person__pubs person__quotes" id="person-quotes" aria-label="代表语录">
+          <div class="person__pubs-head">
+            <h2>代表语录 <small>{{ my_quotes.size }}</small></h2>
+            <a class="person__credits-all" href="{{ '/quotes/' | relative_url }}">全部句库</a>
+          </div>
+          <ol class="person__quotes-list">
+            {% for q in my_quotes limit: 4 %}
+              {% assign q_url = "" %}{% if q.post_url %}{% assign q_url = q.post_url | relative_url | append: "#segment-" | append: q.segment %}{% endif %}
+              <li>
+                <figure class="person__quote">
+                  {% if q_url != "" %}<a class="person__quote-hook" href="{{ q_url }}">{{ q.hook }}</a>{% else %}<span class="person__quote-hook">{{ q.hook }}</span>{% endif %}
+                  <blockquote class="person__quote-zh"{% if q_url != "" %} cite="{{ q_url }}"{% endif %}><p>{{ q.zh }}</p></blockquote>
+                  <figcaption class="person__quote-meta">{% if q_url != "" %}<a href="{{ q_url }}"><cite>{{ q.title }}</cite></a>{% else %}<cite>{{ q.title }}</cite>{% endif %}{% if q.publication %} · {{ q.publication }}{% endif %} · {{ q.year }}{% if q.reported %} <span>（报道文字）</span>{% endif %}</figcaption>
+                </figure>
+              </li>
+            {% endfor %}
+          </ol>
+          {% if my_quotes.size > 4 %}
+          <details class="person__quotes-fold">
+            <summary>其余 {{ my_quotes.size | minus: 4 }} 条语录</summary>
+            <ol class="person__quotes-list person__quotes-list--rest">
+              {% for q in my_quotes offset: 4 %}
+                {% assign q_url = "" %}{% if q.post_url %}{% assign q_url = q.post_url | relative_url | append: "#segment-" | append: q.segment %}{% endif %}
+                <li>
+                  <figure class="person__quote">
+                    {% if q_url != "" %}<a class="person__quote-hook" href="{{ q_url }}">{{ q.hook }}</a>{% else %}<span class="person__quote-hook">{{ q.hook }}</span>{% endif %}
+                    <blockquote class="person__quote-zh"{% if q_url != "" %} cite="{{ q_url }}"{% endif %}><p>{{ q.zh }}</p></blockquote>
+                    <figcaption class="person__quote-meta">{% if q_url != "" %}<a href="{{ q_url }}"><cite>{{ q.title }}</cite></a>{% else %}<cite>{{ q.title }}</cite>{% endif %}{% if q.publication %} · {{ q.publication }}{% endif %} · {{ q.year }}{% if q.reported %} <span>（报道文字）</span>{% endif %}</figcaption>
+                  </figure>
+                </li>
+              {% endfor %}
+            </ol>
+          </details>
+          {% endif %}
         </section>
         {% endif %}
 
@@ -238,8 +283,8 @@ carry a `kind` in the registry and never appear as co-interviewees.
               {% assign cr_core_seen = false %}
               {% assign cr_spin_marked = false %}
               {% for cg in cr_by_game %}
-                {% assign gi = site.data.credits_games | where: "slug", cg.name | first %}
-                {% assign wi = nil %}{% if gi.work %}{% assign wi = site.data.works | where: "name", gi.work | first %}{% endif %}
+                {% assign gi = site.data.credits_games_by_slug[cg.name] %}
+                {% assign wi = nil %}{% if gi.work %}{% assign wi = site.data.works_by_name[gi.work] %}{% endif %}
                 {% if gi.core %}
                   {% assign cr_core_seen = true %}
                 {% elsif cr_core_seen and cr_spin_marked == false %}
@@ -298,7 +343,7 @@ carry a `kind` in the registry and never appear as co-interviewees.
                       {% assign others = others | uniq %}
                       {% if others.size > 0 %}<span class="person__pub-with">与 {% for slug in others %}{% assign companion = slug | person_identity %}<a href="{{ companion.url | relative_url }}">{% include person-name.html person=slug %}</a>{% unless forloop.last %}、{% endunless %}{% endfor %}</span>{% endif %}
                       <span class="person__pub-src">{{ card_type }}{% if pub_short != "" %} · {{ pub_short }}{% endif %}{% if p.issue %} {{ p.issue | split: "（" | first }}{% endif %}</span>
-                      {% if p.entities.works %}<span class="person__pub-works">{% for w in p.entities.works limit: 2 %}{% assign wi = site.data.works | where: "name", w | first %}<span class="is-work{% if wi.icon %} has-icon{% elsif wi.color %} has-swatch{% endif %}">{% if wi.icon %}<img src="{{ wi.icon }}" alt="" loading="lazy">{% elsif wi.color %}<i class="work-swatch" style="background: linear-gradient(90deg, {{ wi.color }} 50%, {{ wi.color2 | default: wi.color }} 50%)"></i>{% endif %}{{ w }}{% if wi.icon2 %}<img src="{{ wi.icon2 }}" alt="" loading="lazy">{% endif %}</span>{% endfor %}</span>{% endif %}
+                      {% if p.entities.works %}<span class="person__pub-works">{% for w in p.entities.works limit: 2 %}{% assign wi = site.data.works_by_name[w] %}<span class="is-work{% if wi.icon %} has-icon{% elsif wi.color %} has-swatch{% endif %}">{% if wi.icon %}<img src="{{ wi.icon }}" alt="" loading="lazy">{% elsif wi.color %}<i class="work-swatch" style="background: linear-gradient(90deg, {{ wi.color }} 50%, {{ wi.color2 | default: wi.color }} 50%)"></i>{% endif %}{{ w }}{% if wi.icon2 %}<img src="{{ wi.icon2 }}" alt="" loading="lazy">{% endif %}</span>{% endfor %}</span>{% endif %}
                     </div>
                   </td>
                   <td class="is-num">{% if pages > 0 %}{{ pages }}{% else %}–{% endif %}</td>
@@ -418,7 +463,8 @@ carry a `kind` in the registry and never appear as co-interviewees.
               {% assign companion = c | person_identity %}
               <li>
                 <a href="{{ companion.url | relative_url }}">
-                  {% if ce.avatar %}<img src="{{ ce.avatar | relative_url }}" alt="" loading="lazy" width="36" height="36">{% else %}<span class="person__co-blank" aria-hidden="true">{{ ce.name | slice: 0, 1 }}</span>{% endif %}
+                  {% assign ce_av = ce.avatar | default: site.data.people_social[c].avatar %}
+                  {% if ce_av %}<img src="{{ ce_av | relative_url }}" alt="" loading="lazy" width="36" height="36">{% else %}<span class="person__co-blank" aria-hidden="true">{{ ce.name | slice: 0, 1 }}</span>{% endif %}
                   <span class="person__co-name">{% include person-name.html person=c %}</span>
                   <b>{{ n }}</b>
                 </a>
@@ -434,7 +480,7 @@ carry a `kind` in the registry and never appear as co-interviewees.
           <ul class="person__chips">
             {% for w in works_u %}
               {% assign n = 0 %}{% for x in works_all %}{% if x == w %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
-              {% assign wi = site.data.works | where: "name", w | first %}
+              {% assign wi = site.data.works_by_name[w] %}
               <li><a class="is-work{% if wi.icon %} has-icon{% elsif wi.color %} has-swatch{% endif %}" href="{{ '/search/?work=' | append: w | relative_url }}">{% if wi.icon %}<img src="{{ wi.icon }}" alt="" loading="lazy">{% elsif wi.color %}<i class="work-swatch" style="background: linear-gradient(90deg, {{ wi.color }} 50%, {{ wi.color2 | default: wi.color }} 50%)"></i>{% endif %}{{ w }}{% if wi.icon2 %}<img src="{{ wi.icon2 }}" alt="" loading="lazy">{% endif %}<b>{{ n }}</b></a></li>
             {% endfor %}
           </ul>

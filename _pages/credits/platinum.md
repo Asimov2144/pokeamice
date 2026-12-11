@@ -102,7 +102,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/sato-hitomi/">Hitomi Sato</a> <small>さとう ひとみ</small></li>
 <li class="credits__name"><a href="/people/nakatsui-yu/">Suguru Nakatsui</a> <small>中津井優 · なかつい すぐる</small></li>
 <li class="credits__name"><a href="/people/nakamura-hiro-noa/">Hiro Nakamura</a> <small>ひろ なかむら</small></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/morimoto-shigeki/">Shigeki Morimoto</a> <small>もりもと しげき</small></li>
 <li class="credits__name"><a href="/people/matsushima-kenji/">Kenji Matsushima</a> <small>松島賢二 · まつしま けんじ</small></li>
 <li class="credits__name"><a href="/people/shimoyamada-teruyuki/">Teruyuki Shimoyamada</a> <small>下山田照幸 · しもやまだ てるゆき</small></li>
@@ -113,7 +113,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Plot Scenario<span class="credits__zh-role">（剧情剧本）</span><span class="credits__ja-role">シナリオ プロット</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/kawachimaru-takeshi/">Takeshi Kawachimaru</a> <small>川内丸武史 · かわちまる たけし</small></li>
 <li class="credits__name"><a href="/people/masuda-junichi/">Junichi Masuda</a> <small>ますだ じゅんいち</small></li>
 <li class="credits__name"><a href="/people/nishino-koji/">Kouji Nishino</a> <small>にしの こうじ</small></li>
@@ -122,7 +122,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Game Scenario<span class="credits__zh-role">（游戏剧本）</span><span class="credits__ja-role">シナリオ</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/sato-hitomi/">Hitomi Sato</a> <small>さとう ひとみ</small></li>
 <li class="credits__name"><a href="/people/nakatsui-yu/">Suguru Nakatsui</a> <small>なかつい すぐる</small></li>
 <li class="credits__name"><a href="/people/tomisawa-akihito/">Akihito Tomisawa</a> <small>とみさわ あきひと</small></li>
@@ -141,7 +141,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Pokédex Text<span class="credits__zh-role">（图鉴文本）</span><span class="credits__ja-role">ずかん テキスト</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/matsushima-kenji/">Kenji Matsushima</a> <small>まつしま けんじ</small></li>
 </ul></section>
 <section class="credits__section">

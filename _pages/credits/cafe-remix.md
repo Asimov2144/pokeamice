@@ -261,7 +261,7 @@ gf_count: 7
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/utsunomiya-takato/">Takato Utsunomiya</a></li>
 <li class="credits__name">Kazunori Sugiura</li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 <li class="credits__name"><a href="/people/uwai-shin/">Shin Uwai</a></li>
 </ul></section>
 <section class="credits__section">
@@ -294,9 +294,9 @@ gf_count: 7
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Legal<span class="credits__zh-role">（法务）</span><span class="credits__ja-role">The Pokémon Company / Legal</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yusuke Tomita</li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
 <li class="credits__name">Maiko Usami</li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a></li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a></li>
@@ -484,7 +484,7 @@ gf_count: 7
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a></li>
 <li class="credits__name"><a href="/people/sowa-takanori/">Takanori Sowa</a></li>
 <li class="credits__name"><a href="/people/fukunaga-sususmu/">Susumu Fukunaga</a> <small>福永晋</small></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name"><a href="/people/yoshimoto-sho/">Sho Yoshimoto</a></li>
 <li class="credits__name">Manami Tate</li>
 <li class="credits__name">Nana Otsuka</li>
@@ -496,7 +496,7 @@ gf_count: 7
 <li class="credits__name"><a href="/people/mochida-keiko/">Keiko Mochida</a></li>
 <li class="credits__name"><a href="/people/nomoto-retsuji/">Retsuji Nomoto</a></li>
 <li class="credits__name"><a href="/people/ota-nobuyuki/">Nobuyuki Ohta</a></li>
-<li class="credits__name">Kagekatsu Izawa</li>
+<li class="credits__name"><a href="/people/yi-ze-jing-sheng/">Kagekatsu Izawa</a></li>
 <li class="credits__name">Yoko Onoda</li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a></li>
 <li class="credits__name">Takeyoshi Ninomiya</li>
@@ -507,7 +507,7 @@ gf_count: 7
 <li class="credits__name"><a href="/people/susai-gaku/">Gaku Susai</a></li>
 <li class="credits__name"><a href="/people/lim-jaiboem/">Jaiboem Lim</a></li>
 <li class="credits__name"><a href="/people/lee-jihye/">Jihye Lee</a></li>
-<li class="credits__name">Satoru Nagaya</li>
+<li class="credits__name"><a href="/people/zhang-wu-wu/">Satoru Nagaya</a></li>
 <li class="credits__name">Urara Nishizaki</li>
 <li class="credits__name">Seiya Nomoto</li>
 </ul></section>

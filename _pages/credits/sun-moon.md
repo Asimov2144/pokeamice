@@ -54,14 +54,14 @@ sitemap: true
 <section class="credits__section">
 <h3>Scenario<span class="credits__zh-role">（剧本）</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Pokémon Concept &amp; Pokédex Text<span class="credits__zh-role">（宝可梦概念与图鉴文本）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/nakatsui-yu/">Suguru Nakatsui</a> <small>中津井優</small></li>
 <li class="credits__name"><a href="/people/matsushima-kenji/">Kenji Matsushima</a> <small>松島賢二</small></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a></li>
 <li class="credits__name"><a href="/people/nukita-masafumi/">Masafumi Nukita</a> <small>貫田将文</small></li>
 </ul></section>
 <section class="credits__section">
@@ -175,7 +175,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/imaizumi-hitomi/">Hitomi Imaizumi</a></li>
 <li class="credits__name"><a href="/people/mizutani-megumi/">Megumi Mizutani</a></li>
 <li class="credits__name"><a href="/people/take/">take</a></li>
-<li class="credits__name">Naoki Saito <small>さいとうなおき</small></li>
+<li class="credits__name"><a href="/people/saito-naoki/">Naoki Saito</a> <small>さいとうなおき</small></li>
 <li class="credits__name">Sanosuke Sakuma <small>佐久間さのすけ</small></li>
 <li class="credits__name">TOKIYA SAKBA</li>
 <li class="credits__name">Nagimiso <small>なぎみそ</small></li>
@@ -354,7 +354,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name is-lead"><b>Lead</b> <a href="/people/nakatsui-yu/">Suguru Nakatsui</a></li>
 <li class="credits__name"><a href="/people/matsushima-kenji/">Kenji Matsushima</a></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a></li>
 <li class="credits__name"><a href="/people/nukita-masafumi/">Masafumi Nukita</a></li>
 <li class="credits__name">Takashi Hino</li>
 </ul></section>
@@ -478,7 +478,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/zhong-guang-jian-wu/">Kengo Nakahiro</a></li>
 <li class="credits__name">Mai Ueda</li>
 <li class="credits__name"><a href="/people/wakamatsu-koichiro/">Kouichiro Wakamatsu</a></li>
-<li class="credits__name"><a href="/people/watanabe-atsushi/">Atsushi Watanabe</a></li>
+<li class="credits__name"><a href="/people/du-bian-dun/">Atsushi Watanabe</a></li>
 <li class="credits__name">Yoshinobu Maezawa</li>
 <li class="credits__name">Yuichi Komagata</li>
 <li class="credits__name">Takaya Shinkai</li>
@@ -499,7 +499,7 @@ sitemap: true
 <li class="credits__name">Orie Watanabe</li>
 <li class="credits__name"><a href="/people/koizumi-takahiro/">Takahiro Koizumi</a></li>
 <li class="credits__name">Keiko Kato</li>
-<li class="credits__name"><a href="/people/fukaya-suguru/">Suguru Fukaya</a></li>
+<li class="credits__name"><a href="/people/fukaya-taku/">Suguru Fukaya</a></li>
 <li class="credits__name"><a href="/people/takahashi-yousuke/">Yosuke Takahashi</a></li>
 <li class="credits__name">Akira Sakawa</li>
 <li class="credits__name">Yuichi Ishizaki</li>
@@ -924,16 +924,16 @@ sitemap: true
 <li class="credits__name"><a href="/people/arai-kenichi/">Kenichi Arai</a></li>
 <li class="credits__name"><a href="/people/orikata-takashi/">Takashi Orikata</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a></li>
 <li class="credits__name"><a href="/people/yanagisawa-kenji/">Kenji Yanagisawa</a></li>
-<li class="credits__name">Yukari Fukushima</li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a></li>
 <li class="credits__name"><a href="/people/kanayama-misuzu/">Misuzu Kanayama</a></li>
 <li class="credits__name">Emiko Yoshino</li>
 <li class="credits__name">Akie Fujimoto</li>
 <li class="credits__name">Yukie Funakubo</li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name">Arata Sato</li>
 <li class="credits__name">Madoka Nishizawa</li>
 <li class="credits__name"><a href="/people/koyama-takashi/">Takashi Koyama</a></li>

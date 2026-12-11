@@ -160,7 +160,7 @@ def main():
                         break
                 if hit:
                     break
-        if hit and not hit.get("credits_key"):
+        if hit and not hit.get("credits_key") and not hit.get("credits_exclude"):
             hit["credits_key"] = p["key"]
             matched[p["key"]] = hit
     print(f"登记表里对上 {len(matched)} 人")

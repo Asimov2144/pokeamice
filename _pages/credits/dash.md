@@ -27,7 +27,7 @@ gf_count: 2
 <li class="credits__name">Shin Obata</li>
 <li class="credits__name">Yoshihiro Hatta <small>はった よしひろ</small></li>
 <li class="credits__name">Nario Matsumura</li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Programmers<span class="credits__zh-role">（程序员）</span><span class="credits__ja-role">プログラム</span></h3>
@@ -157,7 +157,7 @@ gf_count: 2
 <section class="credits__section">
 <h3>Producers<span class="credits__zh-role">（制作人）</span><span class="credits__ja-role">プロデューサー</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 <li class="credits__name"><a href="/people/yamagami-hitoshi/">Hitoshi Yamagami</a> <small>山上仁志 · やまがみ ひとし</small></li>
 </ul></section>
 <section class="credits__section">

@@ -58,6 +58,14 @@ SLUGS = {
     "村井由美子": "murai-yumiko", "Dimitrios Chamouratidis": "dimitrios-chamouratidis", "保谷千佳": "hoya-chika",
     "青海亮太": "aomi-ryota", "横山志织": "yokoyama-shiori", "齐藤正刚": "saito-masataka", "原田胜弘": "harada-katsuhiro",
     "相场大佑": "aiba-daisuke", "香川爱生": "kagawa-manao",
+    "的场昴树": "de-chang-ang-shu", "糸井重里": "itoi-shigesato", "元宫秀介": "motomiya-shusuke", "佐佐木涉": "sasaki-wataru",
+    "小宫智和": "komiya-tomokazu", "齐藤光辉": "saito-kouki", "斋藤直葵": "saito-naoki", "川村久仁美": "kawamura-kunimi",
+    "姬野影丸": "himeno-kagemaru", "山下清悟": "yamashita-shingo", "大山功一": "oyama-koichi", "渡部恭己": "watanabe-yasuki",
+    "中野悟史": "nakano-satoshi", "富田裕介": "tomita-yusuke", "落合阳一": "ochiai-yoichi", "长岛敦": "nagashima-atsushi",
+    "近藤孝直": "kondo-takanao", "铃木庆一": "suzuki-keiichi", "齐藤优史": "saito-masafumi", "黑田英明": "kuroda-hideaki",
+    "李贤贞": "hyunjung-lee", "星野正昭": "hoshino-masaaki", "川口孝司": "kawaguchi-takashi", "三津原敏": "mitsuhara-satoshi",
+    "植松俊介": "uematsu-shunsuke", "伊藤博人": "ito-hiroto", "伊藤憲二郎": "ito-kenijro", "江尾可奈子": "eo-kanako",
+    "つるたさや": "tsuruta-saya",
 }
 # JA / EN spellings, so a search for either finds the person
 ALIASES = {
@@ -90,6 +98,15 @@ ALIASES = {
     "Dimitrios Chamouratidis": ["Dimitrios Chamouratidis"], "保谷千佳": ["保谷千佳", "Chika Hoya"], "青海亮太": ["青海亮太", "Ryota Aomi"],
     "横山志织": ["横山志織", "Shiori Yokoyama"], "齐藤正刚": ["斉藤正剛", "Masataka Saito"], "原田胜弘": ["原田勝弘", "Katsuhiro Harada"],
     "相场大佑": ["相場大佑", "Daisuke Aiba"], "香川爱生": ["香川愛生", "Manao Kagawa"],
+    "的场昴树": ["的場昴樹", "的场昂树", "Koki Matoba"], "糸井重里": ["糸井重里", "Shigesato Itoi"],
+    "元宫秀介": ["元宮秀介", "Shusuke Motomiya"], "佐佐木涉": ["佐々木渉", "Wataru Sasaki"],
+    "小宫智和": ["こみやトモカズ", "Tomokazu Komiya"], "齐藤光辉": ["斉藤コーキ", "齐藤Kouki", "Kouki Saitou"],
+    "斋藤直葵": ["さいとうなおき", "Naoki Saito"], "川村久仁美": ["川村久仁美", "Kunimi Kawamura"],
+    "姬野影丸": ["姫野かげまる", "Kagemaru Himeno"], "山下清悟": ["山下清悟", "Shingo Yamashita"],
+    "大山功一": ["大山功一", "Kouichi Ooyama"], "渡部恭己": ["渡部恭己", "Yasuki Watanabe"],
+    "中野悟史": ["中野悟史", "Satoshi Nakano"], "富田裕介": ["富田裕介", "Yusuke Tomita"],
+    "落合阳一": ["落合陽一", "Yoichi Ochiai"], "长岛敦": ["長島敦", "Atsushi Nagashima"],
+    "近藤孝直": ["近藤孝直", "Takanao Kondo"], "铃木庆一": ["鈴木慶一", "Keiichi Suzuki"],
 }
 # not people: the anime's cast, who the memoir chapters tag as if they were
 CHARACTERS = {"超梦", "小智", "小次郎", "武藏", "梦幻", "小刚", "喵喵", "皮卡丘", "小霞", "大木博士", "N", "火箭队", "萨卡基", "乔伊", "小爱", "小建", "盖奇斯", "AZ", "布拉塔诺博士", "弗拉达利", "莎娜", "坂木", "古兹马", "花子", "正辉"}
@@ -643,7 +660,7 @@ PORTRAITS = [
     dict(name="须贺健人", year=2016, main=True, box=(40, 44, 31, 31), src=_IA + "2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446175.JPG", source="GNN 2016-09-30《Pokémon GO》东京圆桌合影（左1：Niantic 须贺健人）", post="2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable"),
     dict(name="髙草真生", year=2017, main=True, src=_IA + "2017-05-10-interview-pokemon-recruit-passion/002.jpg", source="株式会社ポケモン 2017-05 员工座谈会（髙草真生）", post="2017-05-10-interview-pokemon-recruit-passion"),
     dict(name="寺田佑贵", year=2017, main=True, src=_IA + "2017-05-10-interview-pokemon-recruit-passion/004.jpg", source="株式会社ポケモン 2017-05 员工座谈会（寺田佑贵）", post="2017-05-10-interview-pokemon-recruit-passion"),
-    dict(name="的场昂树", year=2017, main=True, src=_IA + "2017-05-10-interview-pokemon-recruit-passion/006.jpg", source="株式会社ポケモン 2017-05 员工座谈会（的场昂树）", post="2017-05-10-interview-pokemon-recruit-passion"),
+    dict(name="的场昴树", year=2017, main=True, src=_IA + "2017-05-10-interview-pokemon-recruit-passion/006.jpg", source="株式会社ポケモン 2017-05 员工座谈会（的场昴树）", post="2017-05-10-interview-pokemon-recruit-passion"),
     dict(name="林祐衣", year=2017, main=True, src=_IA + "2017-05-10-interview-pokemon-recruit-passion/008.jpg", source="株式会社ポケモン 2017-05 员工座谈会（林祐衣）", post="2017-05-10-interview-pokemon-recruit-passion"),
     dict(name="小岛彬", year=2017, main=True, box=(90, 65, 130, 145), src=_IA + "2017-05-10-interview-pokemon-recruit-passion/009.jpg", source="株式会社ポケモン 2017-05 员工座谈会（小岛彬）", post="2017-05-10-interview-pokemon-recruit-passion"),
     dict(name="齐田和生", year=2018, main=True, box=(170, 150, 75, 80), src=_IA + "2018-05-30-interview-gamer-pokemon-press-conference-2018/017.jpg", source="Gamer 2018-05-30《宝可梦探险寻宝》主创合影（左1：齐田和生）", post="2018-05-30-interview-gamer-pokemon-press-conference-2018"),

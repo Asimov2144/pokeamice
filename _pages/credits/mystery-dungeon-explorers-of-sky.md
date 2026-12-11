@@ -10,7 +10,7 @@ gf_count: 4
 <section class="credits__section">
 <h3>Producer<span class="credits__zh-role">（制作人）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Koichi Nakamura <small>中村光一</small></li>
+<li class="credits__name"><a href="/people/nakamura-koichi/">Koichi Nakamura</a> <small>中村光一</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Directors<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">Director</span></h3>
@@ -27,7 +27,7 @@ gf_count: 4
 <section class="credits__section">
 <h3>Game Planning<span class="credits__zh-role">（游戏企划）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 <li class="credits__name">Hideyuki Shibamoto</li>
 <li class="credits__name">Yoriki Daigo</li>
 <li class="credits__name">Shonosuke Morisue</li>
@@ -60,7 +60,7 @@ gf_count: 4
 <li class="credits__name">Mei Seto</li>
 <li class="credits__name">Emi Bota</li>
 <li class="credits__name">Kazuto Misawa</li>
-<li class="credits__name">Kouki Saitou <small>斉藤コーキ</small></li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saitou</a> <small>斉藤コーキ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Design Directors<span class="credits__zh-role">（设计总监）</span></h3>
@@ -318,7 +318,7 @@ gf_count: 4
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/tsuru-hiroaki/">Hiroaki Tsuru</a></li>
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohashi</a></li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name"><a href="/people/yamagami-hitoshi/">Hitoshi Yamagami</a> <small>山上仁志</small></li>
 </ul></section>
 <section class="credits__section">

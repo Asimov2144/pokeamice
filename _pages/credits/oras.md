@@ -213,7 +213,7 @@ sitemap: true
 <h3>Game UI System Design<span class="credits__zh-role">（游戏界面系统设计）</span><span class="credits__ja-role">ユーザーインターフェイス システム ゲームデザイン</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/ota-tetsuji/">Tetsuji Ohta</a> <small>太田哲司 · おおた てつじ</small></li>
-<li class="credits__name">Mai Mizuguchi <small>みずぐち まい</small></li>
+<li class="credits__name"><a href="/people/mizuguchi-mai/">Mai Mizuguchi</a> <small>みずぐち まい</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Game Dialogue Design<span class="credits__zh-role">（游戏对白设计）</span><span class="credits__ja-role">シナリオ ゲームデザイン</span></h3>
@@ -282,7 +282,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/uematsu-shunsuke/">Shunsuke Uematsu</a> <small>うえまつ しゅんすけ</small></li>
 <li class="credits__name"><a href="/people/zhong-guang-jian-wu/">Kengo Nakahiro</a> <small>なかひろ けんご</small></li>
 <li class="credits__name">Takashi Nagashima <small>ながしま たかし</small></li>
-<li class="credits__name"><a href="/people/watanabe-atsushi/">Atsushi Watanabe</a> <small>わたなべ あつし</small></li>
+<li class="credits__name"><a href="/people/du-bian-dun/">Atsushi Watanabe</a> <small>わたなべ あつし</small></li>
 <li class="credits__name">Yasuhisa Sakamoto <small>さかもと やすひさ</small></li>
 <li class="credits__name"><a href="/people/wakamatsu-koichiro/">Kouichiro Wakamatsu</a> <small>わかまつ こういちろう</small></li>
 <li class="credits__name">Yuri Suga <small>すが ゆり</small></li>
@@ -677,9 +677,9 @@ sitemap: true
 <li class="credits__name">Chiharu Unno <small>うんの ちはる</small></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>たきざわ みちこ</small></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a> <small>古賀次郎 · こが じろう</small></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a> <small>うえごう よりおみ</small></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a> <small>うえごう よりおみ</small></li>
 <li class="credits__name"><a href="/people/yanagisawa-kenji/">Kenji Yanagisawa</a> <small>やなぎさわ けんじ</small></li>
-<li class="credits__name">Yukari Fukushima <small>ふくしま ゆかり</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a> <small>ふくしま ゆかり</small></li>
 <li class="credits__name"><a href="/people/kanayama-misuzu/">Misuzu Kanayama</a> <small>かなやま みすず</small></li>
 <li class="credits__name">Emiko Yoshino <small>よしの えみこ</small></li>
 <li class="credits__name">Daiki Nagao <small>ながお だいき</small></li>

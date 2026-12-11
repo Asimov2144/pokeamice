@@ -40,7 +40,7 @@ gf_count: 1
 <section class="credits__section">
 <h3>Game Design Assistant<span class="credits__zh-role">（游戏设计助理）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Ryota Aomi</li>
+<li class="credits__name"><a href="/people/aomi-ryota/">Ryota Aomi</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Programming<span class="credits__zh-role">（程序）</span></h3>
@@ -73,7 +73,7 @@ gf_count: 1
 <section class="credits__section">
 <h3>Sound Effects<span class="credits__zh-role">（音效）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Masataka Saito</li>
+<li class="credits__name"><a href="/people/saito-masataka/">Masataka Saito</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Data Manager<span class="credits__zh-role">（数据经理）</span></h3>
@@ -206,7 +206,7 @@ gf_count: 1
 <section class="credits__section">
 <h3>Producers<span class="credits__zh-role">（制作人）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 <li class="credits__name"><a href="/people/yamagami-hitoshi/">Hitoshi Yamagami</a> <small>山上仁志</small></li>
 </ul></section>
 <section class="credits__section">

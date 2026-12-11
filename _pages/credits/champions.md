@@ -315,7 +315,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/takahashi-tomoya/">Tomoya Takahashi</a></li>
 <li class="credits__name"><a href="/people/obata-toshihiro/">Toshihiro Obata</a></li>
-<li class="credits__name"><a href="/people/munakata-kai-2/">Kai Munakata</a></li>
+<li class="credits__name"><a href="/people/munakata-kai/">Kai Munakata</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Planning &amp; Supervision / </small>Environment Development Support<span class="credits__zh-role">（环境开发支持）</span></h3>
@@ -489,7 +489,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Marketing<span class="credits__zh-role">（市场）</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name">Kazuki Hayakawa</li>
 <li class="credits__name">Yuma Hon</li>
 <li class="credits__name">Keiya Nakahara</li>
@@ -498,7 +498,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Customer Service<span class="credits__zh-role">（客户服务）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yui Hayashi</li>
+<li class="credits__name"><a href="/people/lin-you-yi/">Yui Hayashi</a></li>
 <li class="credits__name">Kazunori Sugiura</li>
 <li class="credits__name">Yosuke Senoo</li>
 <li class="credits__name">Yohei Yamamoto</li>

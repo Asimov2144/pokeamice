@@ -15,7 +15,7 @@ gf_count: 8
 <section class="credits__section">
 <h3><small>BANDAI NAMCO Studios Inc. / </small>Director<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">BANDAI NAMCO Studios Inc. / Director</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Haruki Suzaki</li>
+<li class="credits__name"><a href="/people/xu-qi-chun-shu/">Haruki Suzaki</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>BANDAI NAMCO Studios Inc. / </small>Battle Director<span class="credits__zh-role">（对战总监）</span><span class="credits__ja-role">BANDAI NAMCO Studios Inc. / Battle Director</span></h3>
@@ -483,7 +483,7 @@ gf_count: 8
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Development Producer<span class="credits__zh-role">（开发制作人）</span><span class="credits__ja-role">The Pokémon Company / Development Producer</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Development Support<span class="credits__zh-role">（开发支持）</span><span class="credits__ja-role">The Pokémon Company / Development Support</span></h3>
@@ -508,7 +508,7 @@ gf_count: 8
 <section class="credits__section">
 <h3>Special Thanks<span class="credits__zh-role">（特别感谢）</span><span class="credits__ja-role">The Pokémon Company / Special Thanks</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yukari Fukushima</li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a></li>
 <li class="credits__name"><a href="/people/nomoto-gakuji/">Gakuji Nomoto</a> <small>野本岳志</small></li>
 <li class="credits__name">Ryohei Itakura</li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>

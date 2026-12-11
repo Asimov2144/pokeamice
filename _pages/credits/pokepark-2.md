@@ -10,7 +10,7 @@ gf_count: 19
 <section class="credits__section">
 <h3>Director<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">ディレクター</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Planning<span class="credits__zh-role">（企划）</span><span class="credits__ja-role">プランニング</span></h3>
@@ -30,7 +30,7 @@ gf_count: 19
 <li class="credits__name">Sayoko Yanamoto <small>やまもと さよこ</small></li>
 <li class="credits__name">Takeo Yagi <small>やぎ たけお</small></li>
 <li class="credits__name">Hirofumi Matsuoka <small>まつおか ひろふみ</small></li>
-<li class="credits__name">Hiroshi Igarashi <small>いがらし ひろし</small></li>
+<li class="credits__name"><a href="/people/wu-shi-lan-kuan/">Hiroshi Igarashi</a> <small>いがらし ひろし</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Scenario<span class="credits__zh-role">（剧本）</span><span class="credits__ja-role">シナリオ</span></h3>
@@ -85,7 +85,7 @@ gf_count: 19
 <ul class="credits__names">
 <li class="credits__name is-gf"><a href="/people/hata-masataka/">Masataka Hata</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 6 部 GF 自研作品里有开发职务署名，最早 2013）"> <small>はた まさたか</small></li>
 <li class="credits__name">Eri Harata <small>はらた えり</small></li>
-<li class="credits__name is-gf"><a href="/people/fukaya-suguru/">Suguru Fukaya</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 6 部 GF 自研作品里有开发职务署名，最早 2013）"> <small>ふかや すぐる</small></li>
+<li class="credits__name is-gf"><a href="/people/fukaya-taku/">Suguru Fukaya</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 6 部 GF 自研作品里有开发职务署名，最早 2013）"> <small>ふかや すぐる</small></li>
 <li class="credits__name is-gf"><a href="/people/inoue-natsumi/">Natsumi Inoue</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 5 部 GF 自研作品里有开发职务署名，最早 2013）"> <small>いのうえ なつみ</small></li>
 <li class="credits__name">Hiroyuki Takahashi <small>たかはし ひろゆき</small></li>
 <li class="credits__name">Tessyu Abe <small>あべ てっしゅう</small></li>
@@ -561,7 +561,7 @@ gf_count: 19
 <li class="credits__name">Osamu Suzuki <small>すずき おさむ</small></li>
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a> <small>かわもと たく</small></li>
 <li class="credits__name"><a href="/people/sawabe-nobuhiro/">Nobuhiro Sawabe</a> <small>さわべ のぶひろ</small></li>
-<li class="credits__name">Yukari Fukushima <small>ふくしま ゆかり</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a> <small>ふくしま ゆかり</small></li>
 <li class="credits__name">Ryohei Itakura <small>いたくら りょうへい</small></li>
 <li class="credits__name">Yukiko Kanagawa <small>かながわ ゆきこ</small></li>
 <li class="credits__name">Nobue Kamikawabata <small>かみかわばた のぶえ</small></li>
@@ -572,7 +572,7 @@ gf_count: 19
 <li class="credits__name">Kazuyoshi Kojima <small>こじま かずよし</small></li>
 <li class="credits__name">Akihito Tamura <small>たむら あきひと</small></li>
 <li class="credits__name"><a href="/people/suenaga-yasunori/">Yasunori Suenaga</a> <small>すえなが やすのり</small></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a> <small>おおぼら しょういち</small></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a> <small>おおぼら しょういち</small></li>
 <li class="credits__name">Yukie Funakubo</li>
 <li class="credits__name"><a href="/people/okubo-kenji/">Kenji Okubo</a></li>
 <li class="credits__name"><a href="/people/susai-gaku/">Gaku Susai</a></li>
@@ -600,7 +600,7 @@ gf_count: 19
 <section class="credits__section">
 <h3>Development Producers<span class="credits__zh-role">（开发制作人）</span><span class="credits__ja-role">かいはつプロデューサー</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 <li class="credits__name"><a href="/people/yamagami-hitoshi/">Hitoshi Yamagami</a> <small>山上仁志 · やまがみ ひとし</small></li>
 </ul></section>
 <section class="credits__section">

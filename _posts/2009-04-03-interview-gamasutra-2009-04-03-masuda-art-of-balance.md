@@ -43,7 +43,7 @@ summary: 2009 年 4 月 3 日 Gamasutra（现 Game Developer）刊载的深度�
 entities:
   people:
   - 增田顺一
-  - 河内丸武史
+  - 川内丸武史
   works:
   - 宝可梦 白金
   - 宝可梦 钻石·珍珠

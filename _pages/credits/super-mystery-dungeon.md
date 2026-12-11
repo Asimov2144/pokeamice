@@ -10,7 +10,7 @@ gf_count: 4
 <section class="credits__section">
 <h3>Producer<span class="credits__zh-role">（制作人）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Koichi Nakamura <small>中村光一</small></li>
+<li class="credits__name"><a href="/people/nakamura-koichi/">Koichi Nakamura</a> <small>中村光一</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Directors<span class="credits__zh-role">（总监）</span></h3>
@@ -36,7 +36,7 @@ gf_count: 4
 <section class="credits__section">
 <h3>Game Planners<span class="credits__zh-role">（游戏企划）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 <li class="credits__name">Akihiro Kaneko</li>
 <li class="credits__name">Jun Tomizawa</li>
 <li class="credits__name">Susumu Kotegawa</li>
@@ -279,7 +279,7 @@ gf_count: 4
 <li class="credits__name"><a href="/people/lu-lai-dao-ying-jie/">Eisuke Kasejima</a></li>
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a></li>
 <li class="credits__name"><a href="/people/sawabe-nobuhiro/">Nobuhiro Sawabe</a></li>
-<li class="credits__name">Yukari Fukushima</li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a></li>
 <li class="credits__name">Ryohei Itakura</li>
 <li class="credits__name"><a href="/people/kawaguchi-rui/">Rui Kawaguchi</a></li>
 <li class="credits__name"><a href="/people/hanawa-ryosuke/">Ryosuke Hanawa</a></li>
@@ -334,7 +334,7 @@ gf_count: 4
 <h3>Producers<span class="credits__zh-role">（制作人）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/utsunomiya-takato/">Takato Utsunomiya</a> <small>宇都宮崇人</small></li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name"><a href="/people/yamagami-hitoshi/">Hitoshi Yamagami</a> <small>山上仁志</small></li>
 </ul></section>
 <section class="credits__section">

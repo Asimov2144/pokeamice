@@ -71,7 +71,7 @@ gf_count: 2
 <li class="credits__name"><a href="/people/mima-masafumi/">Masafumi Mima</a> <small>みま まさふみ</small></li>
 <li class="credits__name"><a href="/people/komura-tomotaka/">Tomotaka Komura</a> <small>こむら ともたか</small></li>
 <li class="credits__name"><a href="/people/ito-kenijro/">Kenjiro Ito</a> <small>いとう けんじろう</small></li>
-<li class="credits__name">Takanao Kondo <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a> <small>こんどう たかなお</small></li>
 <li class="credits__name"><a href="/people/kawaguchi-rui/">Rui Kawaguchi</a> <small>かわぐち るい</small></li>
 <li class="credits__name">Gail Tilden</li>
 <li class="credits__name">Melinda Porter</li>

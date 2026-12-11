@@ -2,281 +2,467 @@
 # 只收能确认是本人的账号——简介写到宝可梦 / GAME FREAK / 本站资料里的同一份工作，或 artofpkm 画师页、同一 Wikidata 条目直接链到它；
 # 同名而对不上的不收（竹 @takegarou、渡辺哲也 @tetsuyashow 等）。official: true = 工作人员运营的官方账号。
 # avatar 只给没有照片的人：X 的 400×400 头像存在 assets/img/people/social/，多是插画或图标，不算照片、不进 people.yml。
-# 2026-10-04 核对。
+# 2026-10-04 初次核对，2026-12-12 增补核对。
 
 ariga-hitoshi:
   accounts:
-    - site: X
-      handle: "ariga_megamix"
-      url: https://x.com/ariga_megamix
+  - site: X
+    handle: ariga_megamix
+    url: https://x.com/ariga_megamix
   avatar: /assets/img/people/social/ariga-hitoshi.jpg
   artofpkm: https://www.artofpkm.com/illustrators/hitoshi-ariga
-  checked: "X 简介写「ポケモン製作のお手伝い」"
-  found_via: "artofpkm 画师页 + Wikidata Q11516671"
+  checked: X 简介写「ポケモン製作のお手伝い」
+  found_via: artofpkm 画师页 + Wikidata Q11516671
+ayase:
+  accounts:
+  - site: X
+    handle: Ayase_0404
+    url: https://x.com/Ayase_0404
+  - site: Instagram
+    handle: ayase_0404
+    url: https://www.instagram.com/ayase_0404/
+  checked: YOASOBI 作曲制作人 Ayase 本人账号，与 Wikidata 登记一致
+  found_via: Wikidata Q96713094
 edagawa-takuto:
   accounts:
-    - site: X
-      handle: "takeda2007"
-      url: https://x.com/takeda2007
-  checked: "X 简介写「ぽこ あ ポケモン(Director)」"
-  found_via: "Wikidata Q138313835"
+  - site: X
+    handle: takeda2007
+    url: https://x.com/takeda2007
+  checked: X 简介写「ぽこ あ ポケモン(Director)」
+  found_via: Wikidata Q138313835
 endo-masanobu:
   accounts:
-    - site: X
-      handle: "evezoo"
-      url: https://x.com/evezoo
-    - site: Instagram
-      handle: "endohmasanobu"
-      url: https://www.instagram.com/endohmasanobu/
-  checked: "X 简介写游戏作家、东京工艺大学教授（XEVIOUS 作者）"
-  found_via: "Wikidata Q6782573"
+  - site: X
+    handle: evezoo
+    url: https://x.com/evezoo
+  - site: Instagram
+    handle: endohmasanobu
+    url: https://www.instagram.com/endohmasanobu/
+  checked: X 简介写游戏作家、东京工艺大学教授（XEVIOUS 作者）
+  found_via: Wikidata Q6782573
+fujiwara-hiroshi:
+  accounts:
+  - site: Instagram
+    handle: fujiwarahiroshi
+    url: https://www.instagram.com/fujiwarahiroshi/
+  checked: fragment design 主宰藤原ヒロシ本人 Instagram，与 Wikidata 登记一致
+  found_via: Wikidata Q5970511
 habuka-yuri:
   accounts:
-    - site: X
-      handle: "habukayuri"
-      url: https://x.com/habukayuri
+  - site: X
+    handle: habukayuri
+    url: https://x.com/habukayuri
   avatar: /assets/img/people/social/habuka-yuri.jpg
-  checked: "X 简介写「#PokemonSV メインテーマ」"
-  found_via: "Wikidata Q17220237"
+  checked: X 简介写「#PokemonSV メインテーマ」
+  found_via: Wikidata Q17220237
+harada-katsuhiro:
+  accounts:
+  - site: X
+    handle: Harada_TEKKEN
+    url: https://x.com/Harada_TEKKEN
+  checked: 《铁拳》《宝可拳》制作人原田胜弘本人 X 账号，与 Wikidata 登记一致
+  found_via: Wikidata Q4495690
 hayashibara-megumi:
   accounts:
-    - site: X
-      handle: "MHayashibara_PR"
-      url: https://x.com/MHayashibara_PR
+  - site: X
+    handle: MHayashibara_PR
+    url: https://x.com/MHayashibara_PR
   official: true
-  checked: "林原めぐみ 公式账号，简介说明由工作人员发布"
-  found_via: "Wikidata Q266670"
+  checked: 林原めぐみ 公式账号，简介说明由工作人员发布
+  found_via: Wikidata Q266670
 higa-romanov:
   accounts:
-    - site: X
-      handle: "romanovh"
-      url: https://x.com/romanovh
+  - site: X
+    handle: romanovh
+    url: https://x.com/romanovh
   avatar: /assets/img/people/social/higa-romanov.jpg
-  checked: "X 简介写「ポケモン S・V」イベントコンテ"
-  found_via: "Wikidata Q11350684"
+  checked: X 简介写「ポケモン S・V」イベントコンテ
+  found_via: Wikidata Q11350684
+himeno-kagemaru:
+  accounts:
+  - site: X
+    handle: xxhimemaruxx
+    url: https://x.com/xxhimemaruxx
+  artofpkm: https://www.artofpkm.com/illustrators/kagemaru-himeno
+  checked: 宝可梦卡牌初代插画师姫野かげまる本人账号，与 artofpkm 画师页及 Wikidata 登记一致
+  found_via: artofpkm 画师页 + Wikidata Q11447590
+ichimura-masachika:
+  accounts:
+  - site: Instagram
+    handle: ich__74
+    url: https://www.instagram.com/ich__74/
+  checked: 演员市村正亲（《超梦的逆袭》超梦配音）本人 Instagram，与 Wikidata 登记一致
+  found_via: Wikidata Q1752331
 ichinose-go:
   accounts:
-    - site: X
-      handle: "GoIchinose"
-      url: https://x.com/GoIchinose
-  checked: "X 简介写 GameFreak 所属、ポケモン金銀〜SV 音乐"
-  found_via: "Wikidata Q11352362"
+  - site: X
+    handle: GoIchinose
+    url: https://x.com/GoIchinose
+  checked: X 简介写 GameFreak 所属、ポケモン金銀〜SV 音乐
+  found_via: Wikidata Q11352362
+ikura:
+  accounts:
+  - site: X
+    handle: ikutalilas
+    url: https://x.com/ikutalilas
+  - site: Instagram
+    handle: lilasikuta
+    url: https://www.instagram.com/lilasikuta/
+  checked: 幾田りら（YOASOBI 主唱 ikura）本人账号，与 Wikidata 登记一致
+  found_via: Wikidata Q96711898
 inuyama-inuko:
   accounts:
-    - site: X
-      handle: "inuko55inuyama"
-      url: https://x.com/inuko55inuyama
-  checked: "X 简介写「犬だけどニャース！」"
-  found_via: "Wikidata Q3800820"
+  - site: X
+    handle: inuko55inuyama
+    url: https://x.com/inuko55inuyama
+  checked: X 简介写「犬だけどニャース！」
+  found_via: Wikidata Q3800820
+itoi-shigesato:
+  accounts:
+  - site: X
+    handle: itoi_shigesato
+    url: https://x.com/itoi_shigesato
+  checked: ほぼ日代表、《MOTHER》生父糸井重里本人 X 账号，与 Wikidata 登记一致
+  found_via: Wikidata Q2844009
 james-turner:
   accounts:
-    - site: X
-      handle: "jamesturner_42"
-      url: https://x.com/jamesturner_42
-    - site: Instagram
-      handle: "jamesturner_42"
-      url: https://www.instagram.com/jamesturner_42/
+  - site: X
+    handle: jamesturner_42
+    url: https://x.com/jamesturner_42
+  - site: Instagram
+    handle: jamesturner_42
+    url: https://www.instagram.com/jamesturner_42/
   artofpkm: https://www.artofpkm.com/illustrators/james-turner
-  checked: "X 简介写「Pokémon @ TPCi」"
-  found_via: "artofpkm 画师页 + Wikidata Q44784855"
+  checked: X 简介写「Pokémon @ TPCi」
+  found_via: artofpkm 画师页 + Wikidata Q44784855
+kagawa-manao:
+  accounts:
+  - site: X
+    handle: MNO_shogi
+    url: https://x.com/MNO_shogi
+  checked: 日本将棋联盟女流棋士香川爱生本人 X 账号，与 Wikidata 登记一致
+  found_via: Wikidata Q11667294
 kageyama-shota:
   accounts:
-    - site: X
-      handle: "shotakageyama"
-      url: https://x.com/shotakageyama
-  checked: "X 简介列 Pokémon / Sleep / BDSP / ORAS 等"
-  found_via: "Wikidata Q11514653"
+  - site: X
+    handle: shotakageyama
+    url: https://x.com/shotakageyama
+  checked: X 简介列 Pokémon / Sleep / BDSP / ORAS 等
+  found_via: Wikidata Q11514653
 kimura-kaela:
   accounts:
-    - site: X
-      handle: "kaela_staff"
-      url: https://x.com/kaela_staff
-    - site: Instagram
-      handle: "kaela_official"
-      url: https://www.instagram.com/kaela_official/
+  - site: X
+    handle: kaela_staff
+    url: https://x.com/kaela_staff
+  - site: Instagram
+    handle: kaela_official
+    url: https://www.instagram.com/kaela_official/
   official: true
-  checked: "木村カエラ公式スタッフ账号"
-  found_via: "Wikidata Q1342823"
+  checked: 木村カエラ公式スタッフ账号
+  found_via: Wikidata Q1342823
 kitamura-kazuki:
   accounts:
-    - site: X
-      handle: "CompAudio"
-      url: https://x.com/CompAudio
-  checked: "本站资料写他以 CONNECT+ECHO 身份做宝可梦声音；X 简介即 CONNECT+ECHO 北村一樹"
-  found_via: "Wikidata Q102246593"
+  - site: X
+    handle: CompAudio
+    url: https://x.com/CompAudio
+  checked: 本站资料写他以 CONNECT+ECHO 身份做宝可梦声音；X 简介即 CONNECT+ECHO 北村一樹
+  found_via: Wikidata Q102246593
 kobayashi-sachiko:
   accounts:
-    - site: X
-      handle: "Sachiko_5884"
-      url: https://x.com/Sachiko_5884
-    - site: Instagram
-      handle: "megasachiko"
-      url: https://www.instagram.com/megasachiko/
-  checked: "显示名小林幸子、简介写歌手"
-  found_via: "Wikidata Q440472"
+  - site: X
+    handle: Sachiko_5884
+    url: https://x.com/Sachiko_5884
+  - site: Instagram
+    handle: megasachiko
+    url: https://www.instagram.com/megasachiko/
+  checked: 显示名小林幸子、简介写歌手
+  found_via: Wikidata Q440472
+kojima-hideo:
+  accounts:
+  - site: X
+    handle: Kojima_Hideo
+    url: https://x.com/Kojima_Hideo
+  - site: Instagram
+    handle: hideo_kojima
+    url: https://www.instagram.com/hideo_kojima/
+  checked: 游戏监督小岛秀夫本人账号，与 Wikidata 登记一致
+  found_via: Wikidata Q315577
+komiya-tomokazu:
+  accounts: []
+  artofpkm: https://www.artofpkm.com/illustrators/tomokazu-komiya
+  checked: artofpkm 收录宝可梦集换式卡牌公认插画师こみやトモカズ完整卡牌作品集
+  found_via: artofpkm 画师页
 kubo-masakazu:
   accounts:
-    - site: X
-      handle: "Mskz_Kubo"
-      url: https://x.com/Mskz_Kubo
-  checked: "X 简介写电影与电视节目制作人，与本站资料（宝可梦影视执行制片）一致"
-  found_via: "Wikidata Q11369186"
+  - site: X
+    handle: Mskz_Kubo
+    url: https://x.com/Mskz_Kubo
+  checked: X 简介写电影与电视节目制作人，与本站资料（宝可梦影视执行制片）一致
+  found_via: Wikidata Q11369186
 masuda-junichi:
   accounts:
-    - site: X
-      handle: "Junichi_Masuda"
-      url: https://x.com/Junichi_Masuda
-    - site: Instagram
-      handle: "pokemon_masuda"
-      url: https://www.instagram.com/pokemon_masuda/
-  checked: "X 简介写ポケモン プロデューサー・ディレクター・作曲家"
-  found_via: "Wikidata Q1190425"
+  - site: X
+    handle: Junichi_Masuda
+    url: https://x.com/Junichi_Masuda
+  - site: Instagram
+    handle: pokemon_masuda
+    url: https://www.instagram.com/pokemon_masuda/
+  checked: X 简介写ポケモン プロデューサー・ディレクター・作曲家
+  found_via: Wikidata Q1190425
+matsumaru-ryogo:
+  accounts:
+  - site: X
+    handle: ryogomatsumaru
+    url: https://x.com/ryogomatsumaru
+  - site: Instagram
+    handle: ryogomatsumaru
+    url: https://www.instagram.com/ryogomatsumaru/
+  checked: RIDDLER 代表松丸亮吾本人账号，与 Wikidata 登记一致
+  found_via: Wikidata Q76970625
 matsumoto-rica:
   accounts:
-    - site: X
-      handle: "rica_matsumoto3"
-      url: https://x.com/rica_matsumoto3
-    - site: Instagram
-      handle: "rica.matsumoto"
-      url: https://www.instagram.com/rica.matsumoto/
-  checked: "X 简介写「ポケモンOP🎤サトシ」"
-  found_via: "Wikidata Q943714"
+  - site: X
+    handle: rica_matsumoto3
+    url: https://x.com/rica_matsumoto3
+  - site: Instagram
+    handle: rica.matsumoto
+    url: https://www.instagram.com/rica.matsumoto/
+  checked: X 简介写「ポケモンOP🎤サトシ」
+  found_via: Wikidata Q943714
 miki-shinichiro:
   accounts:
-    - site: X
-      handle: "miki_shin318"
-      url: https://x.com/miki_shin318
-  checked: "显示名三木眞一郎、简介写声优，Wikidata 记为声优"
-  found_via: "Wikidata Q719326"
+  - site: X
+    handle: miki_shin318
+    url: https://x.com/miki_shin318
+  checked: 显示名三木眞一郎、简介写声优，Wikidata 记为声优
+  found_via: Wikidata Q719326
 mima-masafumi:
   accounts:
-    - site: X
-      handle: "Sunma47"
-      url: https://x.com/Sunma47
+  - site: X
+    handle: Sunma47
+    url: https://x.com/Sunma47
   avatar: /assets/img/people/social/mima-masafumi.jpg
-  checked: "X 简介写音响监督、动画『ポケットモンスター』"
-  found_via: "Wikidata Q9098791"
+  checked: X 简介写音响监督、动画『ポケットモンスター』
+  found_via: Wikidata Q9098791
 mizutani-megumi:
   accounts:
-    - site: X
-      handle: "megtany"
-      url: https://x.com/megtany
+  - site: X
+    handle: megtany
+    url: https://x.com/megtany
   avatar: /assets/img/people/social/mizutani-megumi.jpg
   artofpkm: https://www.artofpkm.com/illustrators/megumi-mizutani
-  checked: "artofpkm 画师页（241 张卡）直接链到该账号；简介写角色设计与插画"
-  found_via: "artofpkm 画师页"
+  checked: artofpkm 画师页（241 张卡）直接链到该账号；简介写角色设计与插画
+  found_via: artofpkm 画师页
 nakagawa-shoko:
   accounts:
-    - site: X
-      handle: "shoko55mmts"
-      url: https://x.com/shoko55mmts
-    - site: Instagram
-      handle: "shoko55mmts"
-      url: https://www.instagram.com/shoko55mmts/
-  checked: "Wikidata 条目（照片也取自同一条目）记这两个账号"
-  found_via: "Wikidata Q685028"
+  - site: X
+    handle: shoko55mmts
+    url: https://x.com/shoko55mmts
+  - site: Instagram
+    handle: shoko55mmts
+    url: https://www.instagram.com/shoko55mmts/
+  checked: Wikidata 条目（照片也取自同一条目）记这两个账号
+  found_via: Wikidata Q685028
 nishida-atsuko:
   accounts:
-    - site: X
-      handle: "atsuko_nishida"
-      url: https://x.com/atsuko_nishida
-    - site: Instagram
-      handle: "coloatsu"
-      url: https://www.instagram.com/coloatsu/
+  - site: X
+    handle: atsuko_nishida
+    url: https://x.com/atsuko_nishida
+  - site: Instagram
+    handle: coloatsu
+    url: https://www.instagram.com/coloatsu/
   artofpkm: https://www.artofpkm.com/illustrators/atsuko-nishida
-  checked: "artofpkm 画师页直接链到这两个账号，Wikidata Q11274757 记同一 X 账号"
-  found_via: "artofpkm 画师页 + Wikidata"
+  checked: artofpkm 画师页直接链到这两个账号，Wikidata Q11274757 记同一 X 账号
+  found_via: artofpkm 画师页 + Wikidata
 nomura-tatsuo:
   accounts:
-    - site: X
-      handle: "nomtats"
-      url: https://x.com/nomtats
-  checked: "显示名「Tatsuo Nomura/野村達雄」，Wikidata 记为软件开发者，与本站资料（Pokémon GO）一致"
-  found_via: "Wikidata Q30925288"
+  - site: X
+    handle: nomtats
+    url: https://x.com/nomtats
+  checked: 显示名「Tatsuo Nomura/野村達雄」，Wikidata 记为软件开发者，与本站资料（Pokémon GO）一致
+  found_via: Wikidata Q30925288
+ochiai-yoichi:
+  accounts:
+  - site: X
+    handle: ochyai
+    url: https://x.com/ochyai
+  - site: Instagram
+    handle: ochyai
+    url: https://www.instagram.com/ochyai/
+  checked: 媒体艺术家、筑波大学准教授落合阳一本人账号，与 Wikidata 登记一致
+  found_via: Wikidata Q16265041
 ohmori-shigeru:
   accounts:
-    - site: X
-      handle: "shigeru_ohmori"
-      url: https://x.com/shigeru_ohmori
-  checked: "X 简介写ポケットモンスターシリーズ ディレクター、Gamefreak 開発本部長"
-  found_via: "Wikidata Q47525608"
+  - site: X
+    handle: shigeru_ohmori
+    url: https://x.com/shigeru_ohmori
+  checked: X 简介写ポケットモンスターシリーズ ディレクター、Gamefreak 開発本部長
+  found_via: Wikidata Q47525608
 ohmura-yusuke:
   accounts:
-    - site: X
-      handle: "yusuke_omura"
-      url: https://x.com/yusuke_omura
-    - site: pixivFANBOX
-      handle: "yusuke-omura"
-      url: https://yusuke-omura.fanbox.cc/
+  - site: X
+    handle: yusuke_omura
+    url: https://x.com/yusuke_omura
+  - site: pixivFANBOX
+    handle: yusuke-omura
+    url: https://yusuke-omura.fanbox.cc/
   artofpkm: https://www.artofpkm.com/illustrators/yusuke-ohmura
-  checked: "X 简介写『ポケットモンスター』系列里设计了ポッチャマ、マリィ等"
-  found_via: "artofpkm 画师页"
+  checked: X 简介写『ポケットモンスター』系列里设计了ポッチャマ、マリィ等
+  found_via: artofpkm 画师页
 okazaki-taiiku:
   accounts:
-    - site: X
-      handle: "okazaki_taiiku"
-      url: https://x.com/okazaki_taiiku
-    - site: Instagram
-      handle: "okazaki_taiiku"
-      url: https://www.instagram.com/okazaki_taiiku/
-  checked: "显示名岡崎体育、简介写音乐人"
-  found_via: "Wikidata Q24868534"
+  - site: X
+    handle: okazaki_taiiku
+    url: https://x.com/okazaki_taiiku
+  - site: Instagram
+    handle: okazaki_taiiku
+    url: https://www.instagram.com/okazaki_taiiku/
+  checked: 显示名岡崎体育、简介写音乐人
+  found_via: Wikidata Q24868534
+saito-kouki:
+  accounts:
+  - site: X
+    handle: Kouglof0513
+    url: https://x.com/Kouglof0513
+  - site: Instagram
+    handle: kouglof0513
+    url: https://www.instagram.com/kouglof0513/
+  artofpkm: https://www.artofpkm.com/illustrators/kouki-saitou
+  checked: 宝可梦卡牌公认插画师斉藤コーキ本人账号，与 artofpkm 画师页及 Wikidata 登记一致
+  found_via: artofpkm 画师页 + Wikidata Q11500190
+saito-naoki:
+  accounts:
+  - site: X
+    handle: _NaokiSaito
+    url: https://x.com/_NaokiSaito
+  - site: Instagram
+    handle: _naokisaito
+    url: https://www.instagram.com/_naokisaito/
+  artofpkm: https://www.artofpkm.com/illustrators/naoki-saito
+  checked: 宝可梦卡牌公认插画师さいとうなおき本人账号，与 artofpkm 画师页及 Wikidata 登记一致
+  found_via: artofpkm 画师页 + Wikidata Q87866165
+sasaki-wataru:
+  accounts:
+  - site: X
+    handle: vocaloid_cv_cfm
+    url: https://x.com/vocaloid_cv_cfm
+  checked: Crypton Future Media 初音未来企划制作人佐々木渉（wat）本人 X 账号，与 Wikidata 登记一致
+  found_via: Wikidata Q131557723
 sato-hitomi:
   accounts:
-    - site: X
-      handle: "musashino_alps"
-      url: https://x.com/musashino_alps
-  checked: "X 简介写 Game designer & Composer，与本站资料（GAME FREAK 由策划转作曲）一致"
-  found_via: "Wikidata Q79018857"
+  - site: X
+    handle: musashino_alps
+    url: https://x.com/musashino_alps
+  checked: X 简介写 Game designer & Composer，与本站资料（GAME FREAK 由策划转作曲）一致
+  found_via: Wikidata Q79018857
+shi-cun-long-tai-lang:
+  accounts:
+  - site: X
+    handle: ryutaroichimura
+    url: https://x.com/ryutaroichimura
+  checked: 《勇者斗恶龙》系列制作人市村龙太郎本人 X 账号，与 Wikidata 登记一致
+  found_via: Wikidata Q16264150
 sugimori-ken:
   accounts:
-    - site: X
-      handle: "SUPER_32X"
-      url: https://x.com/SUPER_32X
+  - site: X
+    handle: SUPER_32X
+    url: https://x.com/SUPER_32X
   artofpkm: https://www.artofpkm.com/illustrators/ken-sugimori
-  checked: "artofpkm 画师页直接链到该账号，Wikidata Q457871 记同一账号；显示名「杉森 建」"
-  found_via: "artofpkm 画师页 + Wikidata"
+  checked: artofpkm 画师页直接链到该账号，Wikidata Q457871 记同一账号；显示名「杉森 建」
+  found_via: artofpkm 画师页 + Wikidata
+suzuki-keiichi:
+  accounts:
+  - site: X
+    handle: keiichi_suzuki
+    url: https://x.com/keiichi_suzuki
+  checked: 音乐人、《MOTHER》系列作曲家铃木庆一本人 X 账号，与 Wikidata 登记一致
+  found_via: Wikidata Q924491
+tachibana-keita:
+  accounts:
+  - site: X
+    handle: Official_KEITA
+    url: https://x.com/Official_KEITA
+  - site: Instagram
+    handle: keita_tachibana_1985
+    url: https://www.instagram.com/keita_tachibana_1985/
+  checked: w-inds. 成员橘庆太本人账号，与 Wikidata 登记一致
+  found_via: Wikidata Q1323486
 tanaka-hirokazu:
   accounts:
-    - site: X
-      handle: "tanac2e"
-      url: https://x.com/tanac2e
-    - site: Instagram
-      handle: "chiptanaka"
-      url: https://www.instagram.com/chiptanaka/
-  checked: "X 简介列「めざポケ」「ニャースのうた」等，并自链 Instagram"
-  found_via: "Wikidata Q2521353"
+  - site: X
+    handle: tanac2e
+    url: https://x.com/tanac2e
+  - site: Instagram
+    handle: chiptanaka
+    url: https://www.instagram.com/chiptanaka/
+  checked: X 简介列「めざポケ」「ニャースのうた」等，并自链 Instagram
+  found_via: Wikidata Q2521353
 tawada-tsukasa:
   accounts:
-    - site: X
-      handle: "TsukasaTawada"
-      url: https://x.com/TsukasaTawada
-  checked: "X 简介写ポケモンコロシアム(XD)、ポケとる等作曲"
-  found_via: "Wikidata Q11430643"
+  - site: X
+    handle: TsukasaTawada
+    url: https://x.com/TsukasaTawada
+  checked: X 简介写ポケモンコロシアム(XD)、ポケとる等作曲
+  found_via: Wikidata Q11430643
 tochigi-haruka:
   accounts:
-    - site: X
-      handle: "tinyharuru"
-      url: https://x.com/tinyharuru
-  checked: "X 简介写 Game Director、Works: Pokémon series"
-  found_via: "Wikidata Q137869893"
+  - site: X
+    handle: tinyharuru
+    url: https://x.com/tinyharuru
+  checked: 'X 简介写 Game Director、Works: Pokémon series'
+  found_via: Wikidata Q137869893
 tomisawa-akihito:
   accounts:
-    - site: X
-      handle: "hitoqui_ponko"
-      url: https://x.com/hitoqui_ponko
+  - site: X
+    handle: hitoqui_ponko
+    url: https://x.com/hitoqui_ponko
   avatar: /assets/img/people/social/tomisawa-akihito.jpg
-  checked: "X 简介履历写「ゲームフリーク」、关联词ポケモン"
-  found_via: "Wikidata Q11273358"
+  checked: X 简介履历写「ゲームフリーク」、关联词ポケモン
+  found_via: Wikidata Q11273358
 tsuruta-saya:
   accounts:
-    - site: X
-      handle: "saya_tsuruta"
-      url: https://x.com/saya_tsuruta
-    - site: Instagram
-      handle: "saya_tsuruta"
-      url: https://www.instagram.com/saya_tsuruta/
+  - site: X
+    handle: saya_tsuruta
+    url: https://x.com/saya_tsuruta
+  - site: Instagram
+    handle: saya_tsuruta
+    url: https://www.instagram.com/saya_tsuruta/
   avatar: /assets/img/people/social/tsuruta-saya.jpg
   artofpkm: https://www.artofpkm.com/illustrators/saya-tsuruta
-  checked: "X 简介写「ポケモンカード・ピカチュウスイーツ・ポケふた」，并自链 Instagram"
-  found_via: "artofpkm 画师页"
+  checked: X 简介写「ポケモンカード・ピカチュウスイーツ・ポケふた」，并自链 Instagram
+  found_via: artofpkm 画师页
+wu-gui-song-ben:
+  accounts:
+  - site: Instagram
+    handle: tortoise_matsumoto_official
+    url: https://www.instagram.com/tortoise_matsumoto_official/
+  checked: Ulfuls 主唱トータス松本官方 Instagram，与 Wikidata 登记一致
+  found_via: Wikidata Q3550850
+wu-tian-ling-nai:
+  accounts:
+  - site: X
+    handle: ayanotakeda
+    url: https://x.com/ayanotakeda
+  - site: Instagram
+    handle: ayanooo_w
+    url: https://www.instagram.com/ayanooo_w/
+  checked: 小说家武田绫乃（《与你雨后初晴》作者）本人账号，与 Wikidata 登记一致
+  found_via: Wikidata Q20041193
+yamashita-shingo:
+  accounts:
+  - site: X
+    handle: yama_ic
+    url: https://x.com/yama_ic
+  checked: 动画监督山下清悟（《薄明之翼》《POKÉTOON》监督）本人 X 账号，与 Wikidata 登记一致
+  found_via: Wikidata Q138419864
+you-tian-man-hong:
+  accounts:
+  - site: X
+    handle: MitsuhiroArita
+    url: https://x.com/MitsuhiroArita
+  - site: Instagram
+    handle: mitsuhiro_arita
+    url: https://www.instagram.com/mitsuhiro_arita/
+  artofpkm: https://www.artofpkm.com/illustrators/mitsuhiro-arita
+  checked: 宝可梦卡牌初代公认插画师有田满弘本人账号，与 artofpkm 画师页及 Wikidata 登记一致
+  found_via: artofpkm 画师页 + Wikidata Q130955086

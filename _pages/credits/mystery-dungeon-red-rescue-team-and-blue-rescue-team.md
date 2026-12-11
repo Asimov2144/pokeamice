@@ -10,7 +10,7 @@ gf_count: 2
 <section class="credits__section">
 <h3>Producer<span class="credits__zh-role">（制作人）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Koichi Nakamura</li>
+<li class="credits__name"><a href="/people/nakamura-koichi/">Koichi Nakamura</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Director<span class="credits__zh-role">（总监）</span></h3>
@@ -26,7 +26,7 @@ gf_count: 2
 <section class="credits__section">
 <h3>Game Planning<span class="credits__zh-role">（游戏企划）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 <li class="credits__name">Shonosuke Morisue</li>
 <li class="credits__name">Jiro Ishii</li>
 </ul></section>
@@ -243,7 +243,7 @@ gf_count: 2
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/tsuru-hiroaki/">Hiroaki Tsuru</a></li>
 <li class="credits__name"><a href="/people/sugimoto-atsushi/">Atsushi Sugimoto</a></li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name"><a href="/people/yamagami-hitoshi/">Hitoshi Yamagami</a></li>
 </ul></section>
 <section class="credits__section">

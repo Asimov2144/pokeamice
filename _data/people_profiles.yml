@@ -3,11 +3,11 @@
   slug: masuda-junichi
   kind: person
   interviews:
-    entries: 133
-    spoken_in: 123
+    entries: 183
+    spoken_in: 170
     columns: 507
     first: '1996'
-    last: '2025'
+    last: '2026'
   credits:
     games: 67
     core_games: 28
@@ -36,87 +36,74 @@
       games: 3
     - cat: 管理/协调
       games: 2
-  summary: 增田顺一长期在 GAME FREAK 担任总监与制作人，同时从系列初期起负责音乐与音效，并参与编程、剧本和世界观设定 [3][6][7]。他重视玩家之间的交流，把交换与沟通视为宝可梦的基本理念，并据此设计通信与多人游玩功能 [2][9][12]。在创作方法上，他先考虑游玩内容与新元素，再规划地区、城镇、道馆和宝可梦 [5]；他也从对战平衡出发调整系统，例如加入妖精属性 [8]。近年他参与策划线下常设设施，强调让宝可梦“真实存在、能够触摸” [12]。
+  summary: 增田顺一自《宝可梦 红·绿》起在 GAME FREAK 担任音效编程与作曲，后历任主系列总监、制作人，现任株式会社宝可梦首席创意院士 [1][4][9]。初代阶段他独立编写声音驱动、创作 45 首曲目与 151 只宝可梦叫声，并提出以“仅限 4 招”和起昵称凸显伙伴个性，为交换玩法奠基 [2][3][4]。执导主系列期间，他坚持先构思核心玩法与交流机制再搭建地区与宝可梦，并在《X·Y》中从观赛平衡出发增设妖精属性 [5][6][7]。转任株式会社宝可梦后，他主导策划常设户外设施《宝可乐园·关东》，强调让宝可梦在现实空间中可触可感 [8][9]。
   citations:
   - n: 1
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
     title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
     date: '1996-04-05'
     publication: ポケットモンスター図鑑
-    detail: 回忆6年前制作的宝可梦叫声仍在使用，并称最后加入通信对战最费苦功。
+    detail: 回忆初代叫声制作与开发末期攻克通信对战的过程。
   - n: 2
-    post: 2003-05-30-interview-cvg-ruby-sapphire-gamefreak-masuda-sugimori-morimoto
-    title: CVG 2003：Game Freak 增田顺一、森本茂树、杉森建谈宝可梦
-    date: '2003-05-30'
-    publication: CVG
-    detail: 说明GBA版实现四人同时传输，并称交流是宝可梦背后的基本理念。
+    post: 1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable
+    title: ゲーム会議 1997：GAME FREAK 四人座谈——为交换而生的《宝可梦》与《宝可梦2》的构想
+    date: '1997-08-20'
+    publication: ゲーム会議
+    detail: 披露初代 45 首配乐与避免 151 只宝可梦叫声雷同的苦功。
   - n: 3
+    post: 2000-07-01-interview-nom-genesis-gamefreak
+    title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
+    date: '2000-07-01'
+    publication: 『ポケットモンスター』を生んだ男たち
+    detail: 说明宝可梦从宠物转向伙伴、以四招限制培养个性的核心设计。
+  - n: 4
     post: 2009-04-01-interview-nintendo-power-masuda-gens-1-4
     title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
     date: '2009-04-01'
     publication: 'Nintendo power Interview: Masuda on Developing Gens 1-4'
-    detail: 21岁受田尻智邀请入行作曲，开发“声音驱动”程序并负责宝可梦叫声。
+    detail: 回顾 21 岁受田尻智邀约入行，从声音驱动程序起步成长为系列总监。
   - n: 5
     post: 2011-03-01-interview-eurogamer-masuda-sugimori-black-white-brains
     title: '[访谈翻译] Eurogamer 独家专访：增田顺一与杉森建谈《宝可梦 黑·白》幕后心智（纽约曼哈顿采风、156只全新宝可梦大换血的决断与成熟叙事）'
     date: '2011-03-01'
     publication: Eurogamer
-    detail: 称新作先考虑游玩内容与新元素，再规划地区、城镇、道馆与宝可梦。
+    detail: 阐述先定游玩新元素、再建地区与道馆的创作方法。
   - n: 6
-    post: 2012-08-05-interview-famitsu-b2w2-fanmeeting-masuda-unno
-    title: '[访谈翻译] 周刊 Fami通 独家专访：增田顺一与海野隆雄《黑2·白2》发售纪念展会（N与盖奇斯的早期废案设定草图解密）'
-    date: '2012-08-05'
-    publication: 週刊ファミ通 (Famitsu.com)
-    detail: 表示自己参与作曲、剧本与整体执导等多项工作，不限定于单一领域。
-  - n: 7
-    post: 2013-10-04-interview-nwr-xy-masuda-yoshida
-    title: Nintendo World Report 独家专访增田顺一与吉田宏信：从3D全面进化到超级超级特训
-    date: '2013-10-04'
-    publication: Nintendo World Report
-    detail: 称任总监后作曲减少，但在《X／Y》仍创作野生、训练家、道馆馆主与四天王战斗音乐。
-  - n: 8
     post: 2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama
     title: '[访谈翻译] 周刊 Fami通 独家专访：增田顺一与景山将太谈《宝可梦 X·Y》音频制作秘辛与卡洛斯法兰西音乐美学'
     date: '2013-11-16'
     publication: 週刊ファミ通 (Famitsu.com)
-    detail: 称因观赛感到对战平衡失衡而决定加入妖精属性。
-  - n: 9
+    detail: 说明观摩比赛后为改善对战平衡决定新增妖精属性。
+  - n: 7
     post: 2016-12-12-interview-meristation-sun-moon-switch-masuda-ohmori
     title: MeriStation 独家深度专访增田顺一与大森滋：“Nintendo Switch 就是未来”
     date: '2016-12-12'
     publication: MeriStation
-    detail: 称宝可梦是沟通工具，将根据当时主机技术考量如何维持人们聚在一起游玩。
-  - n: 10
-    post: 2018-05-12-interview-4gamer-2018-usum-fanmeeting
-    title: 4Gamer.net 2018：Game Freak谈《宝可梦 究极之日·究极之月》秘话
-    date: '2018-05-12'
-    publication: 4Gamer.net
-    detail: 据4Gamer.net报道，他在活动中透露为奈克洛兹玛战斗BGM作曲，主题为“未完成”。
-  - n: 11
-    post: 2019-10-01-interview-gi-2019-dexit
-    title: Game Informer 2019：增田顺一谈《宝可梦 剑·盾》图鉴削减与未来回归
-    date: '2019-10-01'
-    publication: Game Informer
-    detail: 据Game Informer报道，他解释《剑／盾》削减宝可梦是为优先新的玩法构想。
-  - n: 12
+    detail: 强调宝可梦本质是沟通工具，随硬件演进维系玩家聚在一起的体验。
+  - n: 8
     post: 2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda
     title: 读卖新闻 2025：增田顺一谈宝可乐园 关东的构想与讲究
     date: '2025-07-22'
     publication: 读卖新闻
-    detail: 称从制作首作起就重视通过宝可梦让人交流，并策划可随时相聚的线下设施。
+    detail: 谈及策划《宝可乐园·关东》，致力于让宝可梦真实存在并可触摸。
+  - n: 9
+    post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
+    title: Gamer 2026：《宝可乐园 关东》盛大开业典礼实录——伊藤宪二郎、沟口烈、增田顺一登台致辞
+    date: '2026-02-05'
+    publication: Gamer
+    detail: 以首席创意院士身份出席《宝可乐园·关东》开业典礼致辞。
   expertise:
   - 总监/制作人
   - 音乐
   - 企划
-  - 音效程序
-  - 战斗系统
-  - 世界观设定
+  - 通信交流设计
+  - 线下体验
 - name: 杉森建
   slug: sugimori-ken
   kind: person
   interviews:
-    entries: 54
-    spoken_in: 44
+    entries: 63
+    spoken_in: 50
     columns: 19
     first: '1996'
     last: '2019'
@@ -139,87 +126,55 @@
       games: 1
     - cat: 本地化/海外QA
       games: 1
-  summary: 杉森建长期负责宝可梦的视觉定稿与官方插画，并统管绘画团队以维持整体统一感 [4]。他参与新宝可梦的构思与选拔，从草图到三视图誊清形成官方插画 [9]。在系列重启等方向性决策中，他常扮演把过火部分拉回《宝可梦》范畴的角色 [5]。他重视设计多样性，誊清时注意不抹掉各设计师的个性 [9]。
+  summary: 杉森建是 GAME FREAK 创始元老与长期艺术总监，负责《宝可梦》全系列视觉定稿与官方插画统筹 [1][3][5]。初代筹备时，他以特摄怪兽为切入点率先画出钻角犀兽、尼多王等早期形象，随后带领约十人团队从三百余稿中精选 151 只，并在全员集思广益中确立图鉴收集目标 [2][3]。在《金·银》至《黑·白》《X·Y》等历代开发中，他既在全员更新等重大决断中扮演“拉回宝可梦范畴”的把关者，又在誊清三视图时刻意保留每位设计师的独特个性，并曾以手绘水彩质感奠定系列视觉基调 [1][4][5][6]。
   citations:
   - n: 1
-    post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
-    title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
-    date: '1996-04-05'
-    publication: ポケットモンスター図鑑
-    detail: 称从6年前就开始制作，站在角色设计师立场看旧画会觉得不好意思。
+    post: 1997-10-16-interview-gamefreak-official-red-green-staff
+    title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+    date: '1997-10-16'
+    publication: GAME FREAK 官方网站 (web.archive.org)
+    detail: 披露早期水彩画材习惯（荷尔拜因墨水与康颂纸）及钟爱耿鬼的理由。
   - n: 2
-    post: 2000-07-01-interview-nintendopower-gold-silver-roundtable
-    title: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金／银》百余只废案重构与千禧年全员座谈会
-    date: '2000-07-01'
-    publication: Nintendo Power Chats with Pokémon Bigwigs (Nintendo Power Vol. 134)
-    detail: 称保持游戏新鲜感最困难，咕咕灵感来自小时候养的鸟单脚站立。
+    post: 2000-01-01-interview-shmuplations-2000-ken-sugimori
+    title: Shmuplations 2000年杉森建专访：从特摄怪兽与通信线构想、300余案精选151只到欧洲之星列车名场面与像素艺术坚守
+    date: '2000-01-01'
+    publication: Shmuplations
+    detail: 回顾从特摄怪兽起手创作钻角犀兽与尼多王、从三百余案精选 151 只的过程。
   - n: 3
-    post: 2003-02-21-scan-ndream-084-ruby-sapphire-interview
-    title: Nintendo DREAM 2003：增田顺一、杉森建谈《红宝石·蓝宝石》
-    date: '2003-02-21'
-    publication: Nintendo DREAM
-    detail: 称《红宝石·蓝宝石》决定序盘只放新宝可梦，并做出刺尾虫。
+    post: 2000-07-01-interview-nom-genesis-gamefreak
+    title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
+    date: '2000-07-01'
+    publication: 『ポケットモンスター』を生んだ男たち
+    detail: 说明初代十人团队跨工种互提意见、以图鉴收集为轴心的开发氛围。
   - n: 4
-    post: 2006-10-01-interview-nom-2006-diamond-pearl-ishihara-masuda-sugimori
-    title: N.O.M 2006年10月号：宝可梦 钻石·珍珠开发访谈
-    date: '2006-10-01'
-    publication: 任天堂官网「N.O.M」2006年10月号
-    detail: 称自己是美术总监，负责统管绘画团队并整合画风营造统一感。
-  - n: 5
     post: 2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world
     title: '[访谈翻译] 社长问《宝可梦 黑·白》第2章：焕然一新的宝可梦世界（为什么要把舞台搬到海外大都会曼哈顿）'
     date: '2010-09-10'
-    publication: 任天堂官网「社長が訊く」
-    detail: 称把做得过火的部分巧妙淡化是自己的职责，设计由17人参与。
-  - n: 6
-    post: 2010-10-15-scan-dengeki-games-vol14-bw-gamefreak-interview
-    title: 電撃GAMES 2010：GAME FREAK谈宝可梦 黑·白 改变与不变
-    date: '2010-10-15'
-    publication: 電撃GAMES
-    detail: 称御三家定为蛇、猪、水獭，分别以西方贵族、中国武将、日本武士为原型。
-  - n: 7
-    post: 2010-12-20-interview-otonafami-sugimori-starters-victini
-    title: オトナファミ 杉森建インタビュー（摘录）
-    date: '2010-12-20'
-    publication: オトナファミ
-    detail: 据该篇报道，他曾以“要不要只换一半”表示抗拒，但被断言绝不让步。
-  - n: 8
-    post: 2011-03-04-interview-spong-bw-launch-masuda-sugimori
-    title: SPOnG 专访增田顺一与杉森建：伦敦首发夜谈《宝可梦 黑／白》重启原点、掌机社交哲学与比克提尼之爱
-    date: '2011-03-04'
-    publication: SPOnG
-    detail: 据该篇报道，他与增田顺一在伦敦首发活动上接受采访谈《黑／白》重启。
-  - n: 9
+    publication: 任天堂官网《社长问》
+    detail: 讲述《黑·白》全员焕新时把握宝可梦视觉底线的监修角色。
+  - n: 5
     post: 2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon
     title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
     date: '2011-05-21'
     publication: Nintendo DREAM 特別付録
-    detail: 称设计由17人分工，集中草图选拔后由他绘制三视图并誊清。
-  - n: 10
+    detail: 详述从草图选拔到三视图誊清并保留各设计师个性的流程。
+  - n: 6
     post: 2013-10-24-interview-onm-xy-sugimori
     title: 任天堂官方杂志ONM专访杉森建：《宝可梦 X／Y》开发期间遭遇“画师瓶颈”与封面神兽诞生秘辛
     date: '2013-10-24'
     publication: Ken Sugimori got 'artist's block' during Pokemon X and Y development
-    detail: 称设计哲尔尼亚斯和伊裴尔塔尔时遭遇创作瓶颈，曾交给大村祐介推进。
-  - n: 11
-    post: 2019-05-18-interview-siliconera-harmoknight-drill-dozer
-    title: '[访谈翻译] Siliconera 专访 Game Freak 插画视频系列：《节奏骑士》与《钻地少女》开发揭秘'
-    date: '2019-05-18'
-    publication: Game Freak Illustration Video Series Tackles The Making Of HarmoKnight And Drill Dozer
-    detail: 据该篇报道，海野隆雄谈及决定宝可梦角色设计师的多种模式。
+    detail: 分享向 3D 时代过渡时的美术指导思路与设计多样性原则。
   expertise:
   - 美术
   - 总监/制作人
-  - 宝可梦设计
-  - 官方插画
-  - 角色定稿
-  - 世界观构筑
+  - 官方插画定稿
+  - 宝可梦视觉监修
 - name: 大森滋
   slug: ohmori-shigeru
   kind: person
   interviews:
-    entries: 38
-    spoken_in: 37
+    entries: 72
+    spoken_in: 67
     columns: 3
     first: '2010'
     last: '2026'
@@ -241,45 +196,50 @@
       games: 7
     - cat: 管理/协调
       games: 1
-  summary: 大森滋从地区地图设计与游戏设计起步，逐步承担企划、美术与总监/制作人等职责，长期参与主系列宝可梦的开发。他关注玩家与宝可梦的日常陪伴体验，并以降低通信玩法门槛为设计考量 [1][2]。在《太阳／月亮》中，他围绕自然与人与宝可梦的联系选择夏威夷作为舞台，并用四座岛屿维持冒险的新鲜感 [4]。他强调从大量提案中筛选可行想法，认为最终总会有内容未能实现 [3]。在《剑·盾》中，他重视分辨率提升带来的大小表现与草丛等细节对游戏性的影响，并引入自动保存以适配 Switch 的游玩习惯 [10]。
+  summary: 大森滋 2002 年加入 GAME FREAK，从《宝可梦 红宝石·蓝宝石》的地区地图设计与通信功能起步，历任企划总监、主系列总监与开发本部长 [1][3][5]。他重视日常陪伴感与低门槛连接体验，在《心金·魂银》与《黑·白》中参与推动宝可计步器、黑色市／白森林与擦肩通信等设计 [1][2]。升任总监后，他在《欧米伽红宝石·阿尔法蓝宝石》中以 3D 重塑日本夏日感的丰缘，在《太阳·月亮》中以四岛结构营造阿罗拉冒险新鲜感，在《剑·盾》中注重体格比例表现与自动存档适配 [3][4][5]。近年他亦以总监／制作人身份推动与光荣特库摩三社合研新作《Pokémon Pokopia》 [6]。
   citations:
   - n: 1
-    post: 2010-03-19-interview-gameinformer-masuda-morimoto-hgss
-    title: '[访谈翻译] Game Informer 专访《心金·魂银》开发团队：增田顺一与森本茂树揭秘重制哲学与十周年进化'
-    date: '2010-03-19'
-    publication: Game Informer
-    detail: 谈宝可步频器让玩家随时与宝可梦相伴，并提到宝可梦跟随与宝可全能竞技赛。
+    post: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto
+    title: 走入幕后对话 GAME FREAK 的宝可梦大师：《心金／魂银》十周年重塑·六位核心主创深度圆桌访谈
+    date: '2010-03-31'
+    publication: Go Behind the Scenes with the Pokémon Masters at GAME FREAK, inc.!
+    detail: 谈及学生时代游玩《金·银》的记忆，以及宝可计步器日常陪伴理念。
   - n: 2
-    post: 2011-01-06-interview-famitsu-1153-ota-ohmori-c-gear
-    title: 週刊ファミ通 No.1153「通信開発のウラ側を公開！！」太田哲司・大森滋インタビュー（摘录）
-    date: '2011-01-06'
-    publication: 週刊ファミ通 No.1153「通信開発のウラ側を公開！！」
-    detail: 称擦肩通信反响超出预期，希望以低门槛通信引导玩家尝试其他通信功能。
+    post: 2010-10-15-scan-dengeki-games-vol14-bw-gamefreak-interview
+    title: 電撃GAMES 2010：GAME FREAK谈宝可梦 黑·白 改变与不变
+    date: '2010-10-15'
+    publication: 電撃GAMES
+    detail: 解析黑色市与白森林的跨机联入及擦肩一体感设计。
   - n: 3
-    post: 2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon
-    title: Official Nintendo Magazine 西班牙版 2016：大森滋与增田顺一谈《太阳／月亮》、《宝可梦Z》与《圆形竞技场》续作
-    date: '2016-12-01'
-    publication: Official Nintendo Magazine 西班牙版
-    detail: 谈《太阳／月亮》成功因素，并说开发中会筛选想法、舍弃不可行内容。
+    post: 2014-10-14-interview-ntower-2014-oras-masuda-ohmori
+    title: ntower.de 2014：增田顺一与大森滋谈《宝可梦 欧米伽红宝石·阿尔法蓝宝石》——3D 丰缘、原始回归、翱翔天际与管乐重录
+    date: '2014-10-14'
+    publication: ntower.de
+    detail: 回顾首作《红宝石·蓝宝石》入行经历及 3D 丰缘夏日氛围重塑。
   - n: 4
     post: 2016-12-12-interview-reportajes
     title: '[访谈翻译] Entrevista Masuda y Ohmori, padres de Pokémon: "Nintendo Switch es el futuro"'
     date: '2016-12-12'
-    publication: 'Entrevista Masuda y Ohmori, padres de Pokémon: "Nintendo Switch es el futuro"'
-    detail: 说明因人与自然关系紧密而选夏威夷，并采用四座岛屿保持冒险新鲜感。
-  - n: 10
+    publication: MeriStation
+    detail: 说明《太阳·月亮》围绕人与自然选定夏威夷及四岛结构。
+  - n: 5
     post: 2019-10-25-interview-famitsu-sword-shield-masuda-ohmori
     title: 《宝可梦 剑·盾》增田顺一 × 大森滋发售前夕核心深度专访：极巨化与培育减负的变革之路
     date: '2019-10-25'
     publication: ファミ通.com / 週刊ファミ通 2019年11月28日号
-    detail: 称仅确定草丛呈现方式就反复讨论约半年，并说明采用自动保存的考量。
+    detail: 谈及《剑·盾》分辨率提升后的尺寸表现与 Switch 自动存档。
+  - n: 6
+    post: 2026-02-16-interview-famitsu-2026-pokopia
+    title: Fami通.com 2026：《ぽこ あ ポケモン》开发访谈——大森滋谈从「放草丛」的原体验到三社共同开发
+    date: '2026-02-16'
+    publication: Fami通.com
+    detail: 讲述《Pokémon Pokopia》从“放置草丛”原体验到三社合研的立项经过。
   expertise:
   - 总监/制作人
   - 企划
   - 美术
-  - 游戏设计
-  - 通信玩法
-  - 画面表现
+  - 地图与通信设计
+  - 跨社协作
 - name: 太田哲司
   slug: ota-tetsuji
   kind: person
@@ -338,6 +298,18 @@
     columns: 0
     first: '2010'
     last: '2010'
+  credits:
+    games: 4
+    core_games: 4
+    span: 2010–2014
+    line: 署名 4 作，2010–2014：企划 4 作（2010–2014）、美术 1 作（2010）。
+    expertise:
+    - 企划
+    categories:
+    - cat: 企划
+      games: 4
+    - cat: 美术
+      games: 1
   summary: 水口舞在访谈中谈到宝可梦同步与联动功能的体验设计，关注把在游戏同步中变得亲密的宝可梦带回DS侧后，收集与对战如何变得更充实[1]。她参与讨论让DS与电脑数据联动时的世界观设定，认为单纯上传存档、再用电脑下载难以在世界观上被接受，因此采用睡着的宝可梦出现在梦中、梦中所获在DS侧变成现实的设定[1]。她也提到从一开始就预计人数会很多，因此持续考虑打造即使彼此不认识也能交流、游玩并立刻连接起来的环境[1]。
   citations:
   - n: 1
@@ -347,6 +319,7 @@
     publication: 電撃GAMES
     detail: 谈到同步中变亲密的宝可梦带回DS侧可充实收集与对战，并说明梦与DS联动的世界观设定。
   expertise:
+  - 企划
   - 联动功能
   - 世界观设定
   - 交流环境
@@ -355,11 +328,11 @@
   slug: kageyama-shota
   kind: person
   interviews:
-    entries: 7
-    spoken_in: 7
+    entries: 11
+    spoken_in: 10
     columns: 2
     first: '2010'
-    last: '2013'
+    last: '2023'
   credits:
     games: 13
     core_games: 8
@@ -376,64 +349,44 @@
       games: 1
     - cat: 美术
       games: 1
-  summary: 景山将太以游戏声音制作为主要领域，长期负责《宝可梦》系列背景音乐与音效，并担任声音总监统括整体声音制作 [2][3]。他主张在继承系列既有声音特色的同时追求新的“宝可梦之声”，并重视玩家游玩时的舒适感与战斗中的情绪高涨 [1][5][6]。在团队管理上，他根据成员个性安排分工，并推动公司内部统一使用 Cubase 以共享工程数据 [2]。在《宝可梦 X·Y》中，他从项目初期即独自构思声音方向，并赴法国取材 [7]。
+  summary: 景山将太曾在 GAME FREAK 担任作曲家与声音总监，主导《心金·魂银》《黑·白》《X·Y》等作品的声音制作，独立成立公司后仍以音频经理身份持续参与《欧米伽红宝石·阿尔法蓝宝石》《Pokémon Sleep》等系列项目 [1][2][4]。他主张在继承系列基因的基础上探索新的“宝可梦之声”，任声音总监期间推动团队统一采用 Cubase 共享工程以提升协作效率 [1][2]。在《X·Y》中他远赴法国采风确立卡洛斯音乐基调；在《ORAS》中他以怀旧与崭新“共存”为主题，借助 3DS 流媒体音源对原作乐曲进行华丽重编并坚持陪伴项目直至完工 [3][4]。
   citations:
   - n: 1
     post: 2010-10-20-interview-bw-music-collection-liner-notes
     title: 《宝可梦 黑／白 超级音乐集》官方原声带 Liner Notes 专访：增田顺一、景山将太、一之濑刚、佐藤仁美与足立美奈子详谈合众动态音效与世界音乐构建
     date: '2010-10-20'
-    publication: 『ポケットモンスターブラック・ホワイト スーパーミュージックコレクション』CDブックレット
-    detail: 首次担任音频负责人的作品是完全新作《宝可梦 黑白》，称开发每天快乐充实。
+    publication: 《宝可梦 黑·白 超级音乐收藏集》CD 内页
+    detail: 阐述《黑·白》兼顾系列传统与崭新“宝可梦之声”的作曲方向。
   - n: 2
     post: 2010-11-20-interview-steinberg-gamefreak-sound-cubase
     title: Steinberg 深度专访 GAME FREAK 声音团队：走进《宝可梦 黑／白》音频工作流与叫声设计幕后
-    date: '2010-11-20'
+    date: '2011-02-21'
     publication: Steinberg 深度专访 GAME FREAK 声音团队：走进《宝可梦 黑／白》音频工作流与叫声设计幕后
-    detail: 2007年加入GAME FREAK，在《黑／白》中统括游戏声音制作并安排四人分工。
+    detail: 介绍依成员个性分工、推动团队统一使用 Cubase 共享工程数据的管理经验。
   - n: 3
-    post: 2010-11-20-scan-ndream-2011-01-bw-sound-gakkyoku-damashii
-    title: Nintendo DREAM 2010：宝可梦 黑·白 声音总监景山将太访谈
-    date: '2010-11-20'
-    publication: Nintendo DREAM
-    detail: 称没想到声音总监工作会交给刚加入的自己，并提及爱用YAMAHA S90 ES键盘。
-  - n: 4
-    post: 2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama
-    title: 4Gamer 现场直击：增田顺一与景山将太谈《宝可梦 X·Y》音乐制作秘辛、布拉塔诺博士设定与横滨粉丝见面会全记录
-    date: '2013-11-16'
-    publication: 4Gamer.net
-    detail: 据4Gamer报道，他称与音频团队反复探讨何为具有宝可梦灵魂的音乐。
-  - n: 5
-    post: 2013-11-16-interview-dengeki-xy-masuda-kageyama-setting-art
-    title: 电击Online 现场直击：增田顺一与景山将太谈《宝可梦 X·Y》未公开设定资料、弗拉达利装甲设计与卡洛斯音乐盛典
-    date: '2013-11-16'
-    publication: 电击Online
-    detail: 称自己多在放松时创作，更多是在被逼到绝境时对着钢琴创作。
-  - n: 6
-    post: 2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama
-    title: '[访谈翻译] 周刊 Fami通 独家专访：增田顺一与景山将太谈《宝可梦 X·Y》音频制作秘辛与卡洛斯法兰西音乐美学'
-    date: '2013-11-16'
-    publication: 週刊ファミ通 (Famitsu.com)
-    detail: 据Fami通报道，他承认《卡洛斯的主题》与研究所曲为同一曲子的变奏。
-  - n: 7
     post: 2013-11-21-scan-ndream-2014-01-xy-sound-team-interview
     title: Nintendo DREAM 2013：《宝可梦 X·Y》声音团队访谈「乐曲魂」特别篇
     date: '2013-11-21'
     publication: Nintendo DREAM
-    detail: 称《X·Y》开发周期近3年，启动之初声音方面只有他一人。
+    detail: 回顾《X·Y》初期独自构思声音蓝图并赴法国实地采风的过程。
+  - n: 4
+    post: 2014-12-03-scan-overlap-oras-super-music-roundtable
+    title: 《宝可梦 欧米伽红宝石·阿尔法蓝宝石 超级音乐全集》官方小册子：创作者特别座谈会、专栏与附加曲解说
+    date: '2014-12-03'
+    publication: OVERLAP《ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート》付属ブックレット
+    detail: 讲述在《ORAS》中确立“怀旧与崭新共存”方向及离职独立后坚持完结项目的经过。
   expertise:
   - 音乐
   - 声音总监
-  - 音效设计
-  - 音频工作流
-  - 团队统筹
+  - 编曲与制作流程
 - name: 海野隆雄
   slug: unno-takao
   kind: person
   interviews:
-    entries: 26
+    entries: 29
     spoken_in: 25
     columns: 3
-    first: '2005'
+    first: '2004'
     last: '2019'
   credits:
     games: 23
@@ -455,81 +408,50 @@
       games: 2
     - cat: 程序
       games: 1
-  summary: 海野隆雄长期从事图形与美术工作，并逐步承担总监、制作人等职责，参与宝可梦的总体设计方向、2D/3D图形与用户界面制作，本人也设计宝可梦 [10]。在宝可梦设计上，他参与由杉森建主持的设计会议，与图形设计师共同提出、讨论并打磨创意，也会根据策划需求设计特定类型的宝可梦 [2]。他重视角色眼睛的特征、避免统一CG感，并尽量保留杉森上色的风格与各角色的质感 [3]。在《黑2·白2》中他以「共鸣」为关键词推进联合任务、钥匙系统与回忆链接等设计，并首次担任总监 [8]。据访谈报道，他说明宝可梦设计先向全体员工收集想法，再按故事、地区与游戏平衡筛选，并据此决定由谁绘制 [12]。
+  summary: 海野隆雄 2002 年在《红宝石·蓝宝石》开发中途加入 GAME FREAK，从图形美术起步历任美术总监，并在《宝可梦 黑2·白2》首次出任主系列总监 [1][4][5]。他在《心金·魂银》中力主在项目伊始即打造 3D 标题画面以确立怀旧与惊喜并存的视觉方向 [2]；在宝可梦设计上，他参与杉森建主持的设计会议并创作了圣剑士三剑客（勾帕路翁、代拉基翁、毕力吉翁）与勇士雄鹰等形象，注重保留手绘质感而非生硬 CG 感 [3]。升任《黑2·白2》总监后，他以“共鸣”为核心推进汇合任务、钥匙系统等联机拓展 [4][5]。
   citations:
   - n: 1
-    post: 2005-08-18-scan-continue-vol23-gamefreak-special
-    title: CONTINUE 2005：GAME FREAK 众人谈像素玩具《DOTZ》
-    date: '2005-08-18'
-    publication: CONTINUE
-    detail: 据该篇报道，海野以图形设计师身份参加《DOTZ》体验，作品名为「INN GAME FREAK钻头」。
+    post: 2004-03-21-scan-ndream-108-frlg-developer-interview
+    title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+    date: '2004-03-21'
+    publication: Nintendo DREAM
+    detail: 自述因《绿》版封面妙蛙花入坑，并在《红宝石·蓝宝石》中途入社担任美术负责人。
   - n: 2
-    post: 2010-03-19-interview-gameinformer-masuda-morimoto-hgss
-    title: '[访谈翻译] Game Informer 专访《心金·魂银》开发团队：增田顺一与森本茂树揭秘重制哲学与十周年进化'
-    date: '2010-03-19'
-    publication: Game Informer
-    detail: 他描述新宝可梦由多位图形设计师在杉森建主持的设计会议上提出并打磨。
+    post: 2009-09-21-scan-ndream-2009-11-hgss-developer-interview
+    title: Nintendo DREAM 2009：心金·魂银 GAME FREAK 特别访谈
+    date: '2009-09-21'
+    publication: Nintendo DREAM
+    detail: 讲述提出《心金·魂银》开场 3D 标题画面、在怀旧构图中制造新惊喜的思路。
   - n: 3
-    post: 2010-11-20-scan-ndream-2011-01-bw-design-secrets
-    title: Nintendo DREAM 2010：宝可梦 黑·白 美术与插画诞生秘闻
-    date: '2010-11-20'
+    post: 2011-02-21-scan-ndream-2011-04-bw-design-secrets-part2
+    title: Nintendo DREAM 2011：宝可梦黑·白开发者访谈 宝可梦与角色诞生秘话
+    date: '2011-02-21'
     publication: Nintendo DREAM
-    detail: 他提到提交设计时首先注意让「眼睛」有特征，并注意避免太有CG感。
+    detail: 揭秘以《三剑客》为蓝本设计勾帕路翁、代拉基翁与毕力吉翁的造型巧思。
+  - n: 4
+    post: 2012-06-15-interview-iwata-asks-b2w2-chapter-1-two-sequels-two-years-later
+    title: '[访谈翻译] 社长问《宝可梦 黑2·白2》第1章：为何打破传统做正统数字续篇（“两部续篇”与“两年之后”）'
+    date: '2012-06-15'
+    publication: 任天堂官网“社长问”
+    detail: 回顾入职十年后首次出任《黑2·白2》总监统领开发根基的心路。
   - n: 5
-    post: 2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon
-    title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
-    date: '2011-05-21'
-    publication: Nintendo DREAM 特別付録
-    detail: 他说明花椰猴、爆香猴、冷水猴三只设计由他构思，从道馆舞台设定出发创作。
-  - n: 6
-    post: 2012-06-15-interview-iwata-asks-b2w2-chapter-2-100-player-co-op
-    title: '[访谈翻译] 社长问《宝可梦 黑2·白2》第2章：百人实时同屏的庆典任务与遗迹通信挑战'
-    date: '2012-06-15'
-    publication: 任天堂官网「社長が訊く」
-    detail: 他提到自己曾早上5点排队买《金·银》，并因视察宝可梦世界锦标赛而想发展通信功能。
-  - n: 7
-    post: 2012-06-15-interview-iwata-asks-b2w2-chapter-4-staying-on-ds-three-sacred-treasures
-    title: '[访谈翻译] 社长问《宝可梦 黑2·白2》第4章：为什么在3DS已上市时坚守NDS硬件（桧扇市全新开局、宝可梦本质与三神器联动）'
-    date: '2012-06-15'
-    publication: 任天堂官网「社長が訊く」
-    detail: 他说明续作以新主人公、新城镇、新故事三个新要素为核心，并从不同视角描绘故事。
-  - n: 8
-    post: 2012-07-21-scan-ndream-221-b2w2-developer-interview
-    title: Nintendo DREAM 2012：宝可梦 黑2·白2 开发者访谈
-    date: '2012-07-21'
-    publication: Nintendo DREAM
-    detail: 他提到自己原本负责图形，在《黑·白》完成后向增田提出想担任总监，总监是第一次做。
-  - n: 9
     post: 2012-08-05-interview-famitsu-b2w2-fanmeeting-masuda-unno
     title: '[访谈翻译] 周刊 Fami通 独家专访：增田顺一与海野隆雄《黑2·白2》发售纪念展会（N与盖奇斯的早期废案设定草图解密）'
     date: '2012-08-05'
-    publication: 週刊ファミ通 (Famitsu.com)
-    detail: 他说明将手、脸等部位作为独立部件，通过活动关节制作动画，工作相当辛苦。
-  - n: 10
-    post: 2012-10-01-interview-pokemon-com-b2w2-masuda-unno
-    title: Pokémon.com 官方专访增田顺一与海野隆雄：《宝可梦 黑2／白2》双续篇革新、好莱坞之星与合众两年变迁
-    date: '2012-10-01'
-    publication: Pokémon.com
-    detail: 他说明自己作为艺术总监参与决定宝可梦总体设计方向，并参与2D、3D图形与用户界面。
-  - n: 12
-    post: 2019-05-18-interview-siliconera-harmoknight-drill-dozer
-    title: '[访谈翻译] Siliconera 专访 Game Freak 插画视频系列：《节奏骑士》与《钻地少女》开发揭秘'
-    date: '2019-05-18'
-    publication: Game Freak Illustration Video Series Tackles The Making Of HarmoKnight And Drill Dozer
-    detail: 据该篇报道，他透露宝可梦设计先向全体员工收集想法，再按故事、地区与游戏平衡筛选。
+    publication: 周刊Fami通
+    detail: 阐释围绕“共鸣”主题统筹续篇新要素与系列美术传承的理念。
   expertise:
   - 美术
   - 总监/制作人
   - 企划
   - 宝可梦设计
-  - 图形制作
-  - 用户界面
+  - 项目管理
 - name: 一之濑刚
   slug: ichinose-go
   kind: person
   interviews:
-    entries: 15
-    spoken_in: 13
+    entries: 18
+    spoken_in: 17
     columns: 4
     first: '2000'
     last: '2023'
@@ -549,56 +471,61 @@
       games: 1
     - cat: 特别感谢
       games: 1
-  summary: 一之濑刚是GAME FREAK的声音工程师，自《宝可梦 金·银》起参与系列音乐制作，负责作曲、编曲与整体音效 [2][10]。他参与确立各地区音乐理念，如神奥地区的成熟酷感、城都地区的和风意象，并推动环境音与互动音乐的引入 [2][5]。在《黑2・白2》中，他提议并重新编曲历代战斗曲，用于宝可梦世界锦标赛设施 [6]。他也发起《ソリティ馬》企划，并负责游戏内整体音效 [7][10]。据2023年报道，他在CEDEC讲解《宝可梦》世界环境叫声与环境音的制作与效率化 [11]。
+  summary: 一之濑刚自《宝可梦 金·银》起加入 GAME FREAK 声音团队，长期负责作曲、编曲与宝可梦叫声制作，并升任声音部门总监 [1][2][5]。他在历代作品中为不同地区确立鲜明音乐气质——如城都的和风意象、神奥的成熟酷感与合众的世界音乐互动演出，并结合硬件特性研究 PSG 与 PCM 混合音色的听觉记忆 [2][3][5]。在《黑2·白2》中，他与松宫稔展共同提议宝可梦世界锦标赛（PWT）并亲自重编历代经典战斗曲 [4]；此外他还通过公司内部机制发起《纸牌马》企划，并在 CEDEC 2023 详解开放世界生态音响与自研引擎技术 [6][7]。
   citations:
+  - n: 1
+    post: 2000-07-01-interview-nintendopower-gold-silver-roundtable
+    title: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金／银》百余只废案重构与千禧年全员座谈会
+    date: '2000-07-01'
+    publication: Nintendo Power Chats with Pokémon Bigwigs (Nintendo Power Vol. 134)
+    detail: 回顾首次参与《金·银》时理解并承继初代氛围的挑战。
   - n: 2
-    post: 2009-09-21-scan-ndream-2009-11-hgss-developer-interview
-    title: Nintendo DREAM 2009：心金·魂银 GAME FREAK 特别访谈
-    date: '2009-09-21'
-    publication: Nintendo DREAM
-    detail: 谈《心金·魂银》更换音源、提高采样率，并重新编曲关都道馆馆主曲
-  - n: 5
-    post: 2012-07-21-scan-ndream-2012-09-b2w2-developer-interview
-    title: Nintendo DREAM 2012：《宝可梦 黑2・白2》GAME FREAK开发访谈
-    date: '2012-07-21'
-    publication: Nintendo DREAM
-    detail: 负责酋雷姆叫声，因设定要求重做为偏弱版本
-  - n: 6
-    post: 2012-08-21-scan-ndream-2012-10-b2w2-pickup-secrets
-    title: Nintendo DREAM 2012：黑2白2庆典任务与宝可坞开发秘闻
+    post: 2010-08-04-interview-cd-anime-ost-miyazaki-soundteam
+    title: 动画作曲家宫崎慎二 × GAME FREAK声音团队圆桌座谈：宝可梦交响改编、游戏原声与旋律之魂
+    date: '2010-08-04'
+    publication: Shinji Miyazaki × Game Freak Sound Team “Talk about Pokémon Music”
+    detail: 自述早年学琴与痴迷街机音乐的经历，畅谈宝可梦旋律创作。
+  - n: 3
+    post: 2010-10-20-interview-bw-music-collection-liner-notes
+    title: 《宝可梦 黑／白 超级音乐集》官方原声带 Liner Notes 专访：增田顺一、景山将太、一之濑刚、佐藤仁美与足立美奈子详谈合众动态音效与世界音乐构建
+    date: '2010-10-20'
+    publication: 《宝可梦 黑·白 超级音乐收藏集》CD 内页
+    detail: 介绍《黑·白》融合世界音乐与互动打击乐的团队创作氛围。
+  - n: 4
+    post: 2012-08-21-scan-ndream-222-b2w2-pwt-pokewood
+    title: Nintendo DREAM 2012：宝可梦 黑2·白2 开发者访谈（PWT·宝可好莱坞）
     date: '2012-08-21'
     publication: Nintendo DREAM
-    detail: 提议WCS优胜者登场设施，并重新编曲历代战斗曲
-  - n: 7
+    detail: 讲述提议宝可梦世界锦标赛并揽下历代战斗曲重编工作的幕后。
+  - n: 5
+    post: 2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras
+    title: 2083WEB 专访 GAME FREAK 声音团队：传承十八载的宝可梦音乐接力棒——从《红·绿》芯片音到《欧米伽红宝石·阿尔法蓝宝石》
+    date: '2014-10-31'
+    publication: 2083WEB
+    detail: 剖析从 Game Boy PSG 音源到 GBA 混合音色跨越十八年的音乐传承。
+  - n: 6
     post: 2013-08-14-interview-famitsu-2013-solitiba
     title: Fami通.com 2013：GAME FREAK谈《纸牌马》为何是赛马加纸牌
     date: '2013-08-14'
     publication: Fami通.com
-    detail: 从《纸牌高尔夫》获得灵感，发起《纸牌马》企划
-  - n: 10
-    post: 2016-04-18-interview-denfami-sonobe-gamefreak-morimoto
-    title: Denfami 独家专访 GAME FREAK 铁三角 × 薗部博之：森本茂树 × 田谷正夫 × 一之濑刚大谈赛马游戏精髓与独创游戏研发经
-    date: '2016-04-18'
-    publication: ダービースタリオンとポケモンの知られざる関係：森本茂樹×田谷正夫×一之瀬剛
-    detail: 自述为声音工程师，与田谷等发起《ソリティ馬》企划并负责音效
-  - n: 11
+    detail: 介绍发起自主发行作品《纸牌马》企划并负责整体音效的经历。
+  - n: 7
     post: 2023-08-24-interview-famitsu-2023-cedec-sound
     title: Fami通.com 2023：一之濑刚等谈宝可梦环境叫声与环境音的制作
     date: '2023-08-24'
     publication: Fami通.com
-    detail: 据Fami通报道，他在CEDEC2023讲解环境叫声与环境音制作
+    detail: 在 CEDEC 2023 讲解《朱·紫》开放世界环境叫声与环境音高效制作方案。
   expertise:
   - 音乐
-  - 编曲
-  - 音响设计
-  - 环境音
-  - 企划
+  - 声音总监
+  - 互动音乐与环境音
+  - 自主企划
 - name: 佐藤仁美
   slug: sato-hitomi
   kind: person
   interviews:
-    entries: 8
-    spoken_in: 8
+    entries: 11
+    spoken_in: 11
     columns: 0
     first: '2010'
     last: '2014'
@@ -676,11 +603,11 @@
   slug: tajiri-satoshi
   kind: person
   interviews:
-    entries: 25
-    spoken_in: 19
+    entries: 39
+    spoken_in: 26
     columns: 4
     first: '1996'
-    last: '2016'
+    last: '2021'
   credits:
     games: 66
     core_games: 29
@@ -699,66 +626,59 @@
       games: 6
     - cat: 其他
       games: 3
-  summary: 田尻智长期担任《宝可梦》系列的总监／制作人，并逐步转为部门总监与执行制作人，署名覆盖总监、企划与美术等多个领域。他自述《宝可梦》企划始于 GAME FREAK 刚公司化之时，完成历时约 6 年，实际作业约第一年与最后 3 年 [1]。他重视“有趣又新颖”的出发点，最初构想是做出在战斗场景等地方尽量不使用数字、有触感的 RPG，后来才回到兼顾不用数字的新颖与用数字带来的游戏深度的位置 [1]。在续作开发中，他谈到先开发想做的东西、之后再削减装不下的宝可梦，并希望借内存增加让玩家更细致地理解游戏世界 [2]。他也自述以昼夜颠倒的作息获取游戏设计灵感，并认为制作游戏与制作动画在技术与概念上有共通之处 [3]。
+  summary: 田尻智是 GAME FREAK 创始人兼社长、《宝可梦》系列原案与初代总监，作品署名自 1996 年延续至今。他自述在 GAME FREAK 成立之初写下企划书，将童年于东京町田捕虫、交换的记忆与 Game Boy 通信线结合，历时六年（实际投入约四年）完成《红·绿》 [1][5][6]。在设计理念上，他强调“规则即游戏的命脉”，认为仅有背景故事不算游戏设计，真正的新作常源于对既有规则的重组，并最初尝试打造尽量不依赖数字的触感型 RPG [1][2]。他也深受街机文化与体感框体演进影响，在续作《金·银》开发中着力借助更大容量细腻呈现世界观 [3][4]。
   citations:
   - n: 1
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
     title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
     date: '1996-04-05'
     publication: ポケットモンスター図鑑
-    detail: 称企划始于 GAME FREAK 公司化之初，完成花 6 年，实际作业约第一年与最后 3 年。
+    detail: 回顾《红·绿》六年历程（实际作业四年）及兼顾非数字触感与数字深度的取舍。
   - n: 2
+    post: 1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
+    title: ゲーム批評 1996：什么是游戏设计？——小岛秀夫 × 中村光一 × 田尻智三视角访谈
+    date: '1996-07-01'
+    publication: ゲーム批評
+    detail: 提出“规则是游戏的命脉，游戏设计即搭建规则与既有规则的重组”。
+  - n: 3
+    post: 1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets
+    title: Arcade Game Magazine 1996：体感框体回望录——田尻智 × 串田理子街机访谈
+    date: '1996-08-01'
+    publication: Arcade Game Magazine
+    detail: 与串田理子追溯日本街机体感框体史，展现其深厚街机素养。
+  - n: 4
     post: 1997-11-27-interview-glitterberri-spaceworld-pokemon2-en
     title: GlitterBerri（英译） 1997：宫本茂、田尻智、石原恒和谈《宝可梦2》
     date: '1997-11-27'
     publication: GlitterBerri
-    detail: 称先开发想做的东西，之后再削减装不下的宝可梦。
-  - n: 3
+    detail: 谈及《宝可梦2》先扩展构想再精简收录、借助容量细腻塑造世界。
+  - n: 5
     post: 1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak
     title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
     date: '1999-11-22'
     publication: 《时代周刊》(TIME Magazine) 1999年11月22日号
-    detail: 自述睡 12 小时、工作 24 小时，靠昼夜颠倒获取设计灵感。
-  - n: 5
-    post: 2005-08-18-scan-continue-vol23-gamefreak-special
-    title: CONTINUE 2005：GAME FREAK 众人谈像素玩具《DOTZ》
-    date: '2005-08-18'
-    publication: CONTINUE
-    detail: 据该报道，田尻智以 GAME FREAK 董事长身份参与《DOTZ》体验，并提到同人志时期。
+    detail: 向《时代周刊》自述町田捕虫童年、创办《GAME FREAK》同人志及无暴力哲学。
   - n: 6
-    post: 2026-08-29-continue-vol32-scan-archive
-    title: CONTINUE 2007：田尻智×中川翔子特别对谈
-    date: '2007-02-24'
-    publication: CONTINUE
-    detail: 自述初代发售延期 6 个月，那半年通宵改台词并当场交给程序员。
-  - n: 11
-    post: 2008-08-21-scan-ndream-2008-10-tajiri-famicom-25th
-    title: Nintendo DREAM 2008：田尻智回顾与任天堂的相遇
-    date: '2008-08-21'
-    publication: Nintendo DREAM
-    detail: 自述 16 岁报名世嘉游戏创意大奖获优秀奖，并曾去世嘉展示厅玩。
-  - n: 12
-    post: 2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo
-    title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
-    date: '2016-02-17'
-    publication: 电ファミニコゲーマー
-    detail: 自述常去千代田区游戏中心，并与杉森建通信后见面。
+    post: 2018-09-03-interview-sankei-2018-tajiri-portrait
+    title: 产经新闻【话的肖像画】游戏创作者·田尻智（全5回完结）：从町田昆虫采集、同人志《GAME FREAK》与《Quinty》到六年磨一剑的《宝可梦》
+    date: '2018-09-03'
+    publication: 産経新聞 朝刊【話の肖像画】
+    detail: 在《产经新闻》长篇连载中系统回顾从昆虫采集、《Quinty》到《宝可梦》的轨迹。
   expertise:
   - 总监/制作人
   - 企划
   - 美术
-  - RPG设计
-  - 宝可梦设计
-  - 图鉴功能
+  - 游戏规则设计
+  - 系列原案
 - name: 森本茂树
   slug: morimoto-shigeki
   kind: person
   interviews:
-    entries: 22
-    spoken_in: 20
+    entries: 31
+    spoken_in: 25
     columns: 19
     first: '1996'
-    last: '2017'
+    last: '2018'
   credits:
     games: 28
     core_games: 21
@@ -780,81 +700,62 @@
       games: 6
     - cat: 管理/协调
       games: 3
-  summary: 森本茂树长期参与《宝可梦》系列的战斗系统设计与程序实现，早期在图形和程序两方面都是第一次做游戏，并参与过宝可梦设计 [1][3]。他主张因为开发期限不确定，所以把觉得不错的点子几乎全都放进去，并反复打磨细节 [1]。在战斗方面，他从最初只能观看的对战做起，经历任天堂反馈后改为可输入指令的通信对战，并持续调整招式与平衡 [1][2]。他多次负责重制作品，强调兼顾老玩家的怀旧感与新玩家的初次体验 [8][9]。在系列对战接近完成形后，他仍以新增玩法与平衡调整作为主题 [10]。
+  summary: 森本茂树自《宝可梦 红·绿》起在 GAME FREAK 横跨程序、图形与战斗企划，历任战斗总监及《绿宝石》《心金·魂银》总监 [1][4][5]。初代开发末期，他在移除调试程序腾出的 300 字节缝隙中亲手加入了第 151 只宝可梦“梦幻”，并与团队在任天堂反馈后将通信对战改为可输入指令的对抗玩法 [1][2][4]。长期主掌对战平衡期间，他在《黑·白》引入三打、轮转对战与隐藏特性，在《心金·魂银》中注重平衡老玩家怀旧感与新玩家初体验 [5][6]。近年他继续在《Pokémon Champions》等作品中担任战斗总监 [7]。
   citations:
   - n: 1
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
     title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
     date: '1996-04-05'
     publication: ポケットモンスター図鑑
-    detail: 称《宝可梦》在图形和程序两方面都是自己的第一部作品，并参与把观战式对战改为可输入指令的对战。
+    detail: 回顾首次参与游戏开发的图形与程序历程，以及把好点子尽量塞入卡带的做法。
   - n: 2
-    post: 1999-12-01-scan-gs-guidebook-1999-developer-interview
-    title: 《宝可梦 金·银》官方攻略本 1999：开发人员直击采访「金·银的这些想知道！」
-    date: '1999-12-01'
-    publication: 任天堂公式ガイドブック ポケットモンスター 金・銀
-    detail: 提到战斗招式增加后清除bug花了一年半以上，并参与「守住」等招式的设定调整。
+    post: 1997-10-16-interview-gamefreak-official-red-green-staff
+    title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+    date: '1997-10-16'
+    publication: GAME FREAK 官方网站 (web.archive.org)
+    detail: 谈及通信功能开发之艰辛，以及对临门塞入的梦幻的特殊感情。
   - n: 3
-    post: 1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable
-    title: ゲーム会議 1997：GAME FREAK 四人座谈——为交换而生的《宝可梦》与《宝可梦2》的构想
-    date: '1997-08-20'
-    publication: ゲーム会議
-    detail: 据该篇报道，森本在座谈会上透露自己参与了蚊香蝌蚪和猴怪的设计。
-  - n: 4
-    post: 2000-07-01-interview-nom-genesis-gamefreak
-    title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
+    post: 2000-07-01-interview-nintendopower-gold-silver-roundtable
+    title: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金／银》百余只废案重构与千禧年全员座谈会
     date: '2000-07-01'
-    publication: 『ポケットモンスター』を生んだ男たち
-    detail: 提到剧本负责人有时会委托设计师制作挡路角色这类内容。
-  - n: 5
-    post: 2003-05-30-interview-cvg-ruby-sapphire-gamefreak-masuda-sugimori-morimoto
-    title: CVG 2003：Game Freak 增田顺一、森本茂树、杉森建谈宝可梦
-    date: '2003-05-30'
-    publication: CVG
-    detail: 称自己担任《Bat Wing》的导演，为战斗加入许多新要素，并主要关注一对一战斗。
-  - n: 7
-    post: 2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium
-    title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
+    publication: Nintendo Power Chats with Pokémon Bigwigs (Nintendo Power Vol. 134)
+    detail: 详解开发结束前两周利用 300 字节空隙加入梦幻的经过。
+  - n: 4
+    post: 2009-09-04-interview-iwata-asks-hgss-chapter-1-red-green-mew
+    title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第1章：岩田聪 × 石原恒和 × 森本茂树——赶上末班车的赤绿与偷塞“梦幻”的真相'
     date: '2009-09-04'
     publication: 任天堂官网「社長が訊く」
-    detail: 回忆《赤·绿》时程序员大约只有4人，战斗程序花了很长时间才做出来。
-  - n: 8
-    post: 2009-09-18-interview-dengeki-hgss-shigeki-morimoto
-    title: 电击独家专访《心金·魂银》总监森本茂树：集大成之作与梦幻诞生秘辛
-    date: '2009-09-18'
-    publication: 電撃オンライン
-    detail: 作为《心金·魂银》总监，提到制作时把重点放在下屏幕触控，并需从零制作城都与关都地图。
-  - n: 9
+    detail: 与岩田聪、石原恒和复盘梦幻诞生的“恶作剧”幕后。
+  - n: 5
     post: 2010-03-19-interview-gameinformer-masuda-morimoto-hgss
     title: '[访谈翻译] Game Informer 专访《心金·魂银》开发团队：增田顺一与森本茂树揭秘重制哲学与十周年进化'
     date: '2010-03-19'
     publication: Game Informer
-    detail: 表示借鉴了与《金·银》同期发售的「宝可梦皮卡丘」的元素，为老玩家带来怀旧感。
-  - n: 10
+    detail: 阐述重制《心金·魂银》时兼顾怀旧记忆与新手体验的总监思路。
+  - n: 6
     post: 2011-01-20-interview-famitsu-1155-morimoto-taya-iwao-battle-secrets
     title: 週刊Fami通 No.1155「比克提尼也大吃一惊！开发团队讲述对战的秘密」：森本茂树、田谷正夫、岩尾和昌谈三打对战、轮转对战、大爆炸削弱与梦特性
     date: '2011-01-20'
-    publication: 週刊ファミ通 2011年2月3日号
-    detail: 谈到本作削弱大爆炸威力、调整招式平衡，并扩展增田提出的三打对战想法。
-  - n: 11
+    publication: 周刊Fami通 No.1155
+    detail: 与田谷正夫、岩尾和昌详解《黑·白》三打、轮转与梦特性设计。
+  - n: 7
     post: 2013-09-21-scan-ndream-235-xy-developer-interview
-    title: Nintendo DREAM 2013：增田顺一与森本茂树谈《宝可梦 X・Y》对战
+    title: Nintendo DREAM 2013：增田顺一与森本茂树谈《宝可梦 X·Y》对战
     date: '2013-09-21'
     publication: Nintendo DREAM
-    detail: 说明超级进化宝可梦的选择会考虑视觉表现、人气与战斗平衡，并有意识地达到传说的宝可梦级别强度。
+    detail: 探讨系列对战体系成熟后持续引入新玩法与维持平衡的课题。
   expertise:
   - 总监/制作人
   - 企划
   - 美术
   - 程序
-  - 战斗系统
-  - 宝可梦设计
+  - 战斗系统设计
 - name: 西野弘二
   slug: nishino-koji
   kind: person
   interviews:
-    entries: 9
-    spoken_in: 8
+    entries: 14
+    spoken_in: 9
     columns: 0
     first: '1996'
     last: '2018'
@@ -873,69 +774,62 @@
       games: 6
     - cat: 本地化/海外QA
       games: 1
-  summary: 西野弘二长期在 GAME FREAK 担任策划，负责地图以及宝可梦出现率、强度等数据设计 [7]。他参与宝可梦的稀有度与获得难度设定，并据此调整具体出现率 [3][7]。在《宝可梦 火红·叶绿》中他负责整体企划，从剧本到系统相关均有参与，并着力于表达的易懂性 [5]。他也参与对战平衡调整，如《白金》中降低「催眠术」命中率、加入「戏法空间」等 [6]。
+  summary: 西野弘二自《宝可梦 红·绿》起长期在 GAME FREAK 担任企划与企划组长，负责地图布局、宝可梦出现率、稀有度与强度数值等核心数据设计 [1][4][7]。初代开发中，他不仅是卡比兽的现实原型，还因私心想独自占有皮卡丘而刻意调低其在常磐森林的出现率，并曾向西田敦子提议把皮卡丘改得更加可爱 [2][3][7]。在《宝可梦 火红·叶绿》中，他从剧本到系统统筹整体企划并注重表达易懂性 [5]；在《宝可梦 白金》等后续作品中亦参与对战平衡调整，包括下调「催眠术」命中率与引入「戏法空间」 [6]。
   citations:
   - n: 1
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
     title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
     date: '1996-04-05'
     publication: ポケットモンスター図鑑
-    detail: 称自己也是第一次做这种工作，顺势就做了。
+    detail: 初代开发团队访谈中与田尻智等人回顾《红·绿》制作与系统设计。
   - n: 2
-    post: 1999-12-01-scan-gs-guidebook-1999-developer-interview
-    title: 《宝可梦 金·银》官方攻略本 1999：开发人员直击采访「金·银的这些想知道！」
-    date: '1999-12-01'
-    publication: 任天堂公式ガイドブック ポケットモンスター 金・銀
-    detail: 为金·银安排只在早上或晚上出现的宝可梦，并加入恶、钢属性。
+    post: 1998-01-21-interview-gamefreak-1998-01-koji-nishino
+    title: GAME FREAK 官网 1998：皮卡丘特派记者专访西野弘二——“卡比兽原型”自述把皮卡丘藏在常磐森林的私心
+    date: '1998-01-21'
+    publication: GAME FREAK 官方网站
+    detail: 官网专访中自述作为卡比兽原型的趣闻，以及把皮卡丘藏在常磐森林的私心。
   - n: 3
+    post: 1998-01-21-interview-gamefreak-1998-01-atsuko-nishida
+    title: GAME FREAK 官网 1998：皮卡丘特派记者专访西田敦子——皮卡丘“变可爱”的诞生秘话与初代角色设计
+    date: '1998-01-21'
+    publication: GAME FREAK 官方网站
+    detail: 西田敦子回忆西野弘二提出想要更可爱的皮卡丘，促成现行造型定稿。
+  - n: 4
     post: 2000-07-01-interview-nom-genesis-gamefreak
     title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
     date: '2000-07-01'
     publication: 『ポケットモンスター』を生んだ男たち
-    detail: 基础设定由田尻负责，细微平衡性调整由他把握，反复测试调整。
-  - n: 4
-    post: 2000-07-01-interview-nom-gold-silver-gamefreak
-    title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
-    date: '2000-07-01'
-    publication: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
-    detail: 提到训练家也有细致设定，如「补习班归来的学生」长大后变成「理科系男子」。
+    detail: 回顾初代稀有度与获取难度的设计取舍。
   - n: 5
     post: 2004-03-21-scan-ndream-108-frlg-developer-interview
     title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
     date: '2004-03-21'
     publication: Nintendo DREAM
-    detail: 负责火红·叶绿整体企划，从剧本到系统，并按增田要求追求易懂性。
+    detail: 说明在《火红·叶绿》中统筹企划、兼顾剧本与系统易懂性。
   - n: 6
     post: 2008-10-21-scan-ndream-2008-12-game-freak-interview
     title: Nintendo DREAM 2008：GAME FREAK谈《宝可梦 白金》对战与世界
     date: '2008-10-21'
     publication: Nintendo DREAM
-    detail: 从钻石·珍珠起加入「戏法空间」，并在白金把「催眠术」命中率从70降到60。
+    detail: 谈及《白金》中调整催眠术命中率与引入戏法空间等对战平衡改动。
   - n: 7
     post: 2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa
     title: 株式会社宝可梦 官方网站 2018：皮卡丘诞生秘话——杉森建、西野弘二、西田敦子访谈
     date: '2018-05-02'
     publication: 株式会社宝可梦 官方网站
-    detail: 在红·绿中主要负责地图及宝可梦出现率、强度等数据设计。
-  - n: 8
-    post: 2018-07-26-interview-creators-of-pikachu
-    title: '[访谈翻译] 宝可梦官方专访：皮卡丘诞生秘辛 —— 专访杉森建、西田敦子与西野弘二'
-    date: '2018-07-26'
-    publication: Pokemon.com 官方特辑
-    detail: 称因喜欢皮卡丘而降低常青森林出现率，结果事与愿违。
+    detail: 详述负责宝可梦出现率、强度数据与皮卡丘稀有度设定的经过。
   expertise:
   - 企划
   - 管理/协调
-  - 地图关卡
-  - 出现率设计
-  - 数值平衡
-  - 对战平衡
+  - 地图与出现率设计
+  - 宝可梦数值平衡
+  - 初代开发
 - name: 太田健程
   slug: ota-takenori
   kind: person
   interviews:
     entries: 4
-    spoken_in: 3
+    spoken_in: 4
     columns: 0
     first: '1996'
     last: '2000'
@@ -985,8 +879,8 @@
   slug: ishihara-tsunekazu
   kind: person
   interviews:
-    entries: 67
-    spoken_in: 63
+    entries: 96
+    spoken_in: 86
     columns: 3
     first: '1997'
     last: '2026'
@@ -1006,72 +900,70 @@
       games: 1
     - cat: 调试
       games: 1
-  summary: 石原恒和长期以总监、制作人或执行制作人的身份参与宝可梦系列，从最初《红·绿》企划启动时便作为制作人与GAME FREAK共同开发 [4]。他的工作覆盖统筹制作、跨平台新作推进与跨媒体展开，主张让宝可梦渗透到日常生活的各种媒介中 [6]。在具体项目上，他既参与决定作品方向，也介入与外部开发商的合作与请求 [7][9]。他多次谈到以新平台、新形式带来与以往不同维度的体验 [2][10]。
+  summary: 石原恒和在筑波大学研习现代艺术与动态雕塑，1980 年代因制作游戏电视节目结识田尻智，自《宝可梦 红·绿》立项起即以制作人身份与 GAME FREAK 协同推进开发，2000 年创立株式会社宝可梦并长期任代表取缔役社长 CEO [1][2][3]。他主张让宝可梦以多元形态渗透日常生活，从宝可梦迷你、集换式卡牌游戏、剧场版电影到《不可思议迷宫》《名侦探皮卡丘》均亲自把关方向并促成外部工作室合作 [4][5][6][8]。在《Pokémon GO》等跨界项目中，他打破“不让 GAME FREAK 涉足衍生作”的惯例，联手 Niantic 与任天堂开创现实位置信息体验 [7]。
   citations:
+  - n: 1
+    post: 2000-07-01-interview-nom-special-dialogue-tajiri-ishihara
+    title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
+    date: '2000-07-01'
+    publication: 任天堂官网「N.O.M」(No.23)
+    detail: 与田尻智对谈 1980 年代六本木初遇及六年开发长征。
   - n: 2
-    post: 2003-08-01-interview-nom-2003-pokemon-channel-staff
-    title: N.O.M 2003年8月号：GC《宝可梦频道》开发访谈——石原恒和、小澤、松村
-    date: '2003-08-01'
-    publication: 任天堂官网「N.O.M」2003年8月号
-    detail: 谈GC《宝可梦频道》时称这是宝可梦首款GC软件，并提到原创动画与卡片e扩展。
+    post: 2000-12-10-scan-pokemon-story-chinese-genesis
+    title: 《口袋中的秘密 POKEMON STORY》（日经BP原著／《口袋迷》十周年中文选译本）：宝可梦创世与集换式卡牌崛起纪实
+    date: '2000-12-10'
+    publication: 日经BP社《ポケモン・ストーリー》
+    detail: 阐述将计算机游戏视为 1/60 秒精度动态艺术的创作观。
+  - n: 3
+    post: 2009-04-01-interview-tsukucomm-2009-ishihara-tsunekazu
+    title: 《筑波通信》2009年4月号：石原恒和专访——在筑波大学初遇计算机、1991年着手制作初代《宝可梦》与打磨“最有趣”的坚持
+    date: '2009-04-01'
+    publication: 筑波大学宣传刊物《筑波通信》
+    detail: 回顾筑波大学求学、出任 APE 副社长及 1991 年启动《宝可梦》的经过。
   - n: 4
-    post: 2009-09-04-interview-iwata-asks-hgss-chapter-1-red-green-mew
-    title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第1章：岩田聪 × 石原恒和 × 森本茂树——赶上末班车的赤绿与偷塞“梦幻”的真相'
-    date: '2009-09-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 称最初《宝可梦》企划启动时自己作为制作人与GAME FREAK参与《红·绿》开发。
+    post: 2001-11-01-interview-nom-2001-ishihara-tsunekazu-pokemon-world
+    title: N.O.M 2001年11月号：宝可梦社长石原恒和谈宝可梦迷你与卡牌e
+    date: '2001-11-01'
+    publication: 任天堂官网「N.O.M」2001年11月号
+    detail: 谈及宝可梦迷你反其道而行的低规格硬件巧思与卡牌e构想。
+  - n: 5
+    post: 2002-11-01-interview-nom-2002-ruby-sapphire-staff-messages
+    title: N.O.M 2002年：增田顺一、杉森建、石原恒和谈《红宝石·蓝宝石》
+    date: '2002-11-01'
+    publication: 任天堂官网「N.O.M」2002年11月号
+    detail: 阐明株式会社宝可梦联动游戏、卡牌、动画与官方商店的跨媒介愿景。
   - n: 6
-    post: 2010-09-16-scan-famitsu-1137-bw-launch-interview
-    title: 週刊ファミ通 2010：石原恒和谈《宝可梦 黑·白》
-    date: '2010-09-16'
-    publication: 週刊ファミ通
-    detail: 谈《黑·白》时表示希望宝可梦成为全世界所有世代平等游玩的作品，并提到PGL联动。
-  - n: 7
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第1章：“连我家太太也着迷”（发条玩具设定、捏气泡纸般的爽快感与周末潜行数值大调整）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 为把《乱战！宝可梦乱战》搬上3DS，亲自向Ambrella请求制作。
-  - n: 9
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination
     title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第1章：不可思议的组合（石原恒和千次游玩之缘与醒来变成宝可梦的原点）'
     date: '2012-11-22'
-    publication: 任天堂官网「社長が訊く」
-    detail: 称自己玩《特鲁尼克大冒险》超过1000次，并由此推动《宝可梦不可思议迷宫》诞生。
-  - n: 10
-    post: 2013-10-10-interview-iwata-asks-xy-chapter-2-reborn-pokemon-3d-amie
-    title: '[访谈翻译] 社长问《宝可梦 X·Y》第2章：焕然一新的宝可梦与全3D建模（皮卡丘大谷育江原声录制与生动表情）'
-    date: '2013-10-10'
-    publication: 任天堂官网「社長が訊く」
-    detail: 谈《X·Y》全3D建模时提到因变成3D而发现以往没注意的细节。
-  - n: 11
-    post: 2018-06-08-interview-denfaminicogamer-pokemon-go-miracle
-    title: '[访谈翻译] 电玩志三巨头对谈：石原恒和 × 川岛优志 × 增田顺一谈《Pokemon GO》奇迹与现实交汇'
+    publication: 任天堂官网《社长问》
+    detail: 回顾因沉迷《风来的西林》而与中村光一促成《宝可梦不可思议迷宫》合作。
+  - n: 7
+    post: 2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle
+    title: 电Fami访谈：石原恒和、川岛优志与增田顺一谈《Pokémon GO》的创作原点与现实体验（第3页）
     date: '2018-06-08'
-    publication: 电ファミニコゲーマー (Denfaminicogamer)
-    detail: 谈《Pokemon GO》时提到澳大利亚一天下载量达150万，并设定超过《Ingress》1400万次下载的目标。
-  - n: 12
+    publication: 电Fami Nico Gamer
+    detail: 披露为打造《Pokémon GO》首次破例邀请增田顺一跨界参与。
+  - n: 8
     post: 2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai
     title: Famitsu 专访《名侦探皮卡丘 归来》：石原恒和×阵内弘之——大叔皮卡丘是“会说人类语言的宝可梦”的终点，兼谈《赤·绿》诞生秘话与《Pokémon Sleep》
     date: '2023-10-19'
-    publication: 『帰ってきた 名探偵ピカチュウ』陣内弘之氏＆石原恒和氏インタビュー。おっさんピカチュウは、人の言葉をしゃべるポケモンのひとつの到達点。『ポケモン 赤・緑』開発時の想い出話も
-    detail: 谈《名侦探皮卡丘》时称最初觉得皮卡丘说人话不太好，后经反复试验到达该作。
+    publication: ファミ通.com
+    detail: 与阵内弘之探讨《名侦探皮卡丘 归来》与《Pokémon Sleep》的体验拓展。
   expertise:
   - 总监/制作人
-  - 统筹制作
-  - 跨平台开发
-  - 跨媒体展开
-  - 外部合作
-  - 系列企划
+  - 品牌战略
+  - 跨媒介统筹
+  - 外部合作监修
 - name: 首藤刚志
   slug: shudo-takeshi
   kind: person
   interviews:
-    entries: 87
-    spoken_in: 87
+    entries: 89
+    spoken_in: 88
     columns: 0
     first: '2008'
-    last: '2010'
+    last: '2019'
   summary: 首藤刚志以系列构成（总编剧）身份受邀参与《宝可梦》电视动画，从第一话起执笔剧本，并在剧场版系列中统领第1部至第3部的编剧创作 [1]。他主张在交代宏观骨架后放手让其他编剧按自己想表达的方式写作，不居高临下涂改初稿 [2]。在创作中他关注“自我存在”与“万物共存”等母题，并让火箭队三人组成为点化共存主题的关键 [5][7][8]。他也曾构思以霸王龙化石为核心的幻之剧场版第三弹大纲 [10]。
   citations:
   - n: 1
@@ -1156,11 +1048,11 @@
   slug: yuyama-kunihiko
   kind: person
   interviews:
-    entries: 56
-    spoken_in: 55
+    entries: 58
+    spoken_in: 56
     columns: 0
     first: '2008'
-    last: '2015'
+    last: '2023'
   summary: 汤山邦彦在《宝可梦》动画中担任总监督、总导演一职，参与电视系列与剧场版的执导工作 [8][12]。据首藤刚志转述，汤山邦彦曾致电力荐首藤刚志担任《宝可梦》动画的系列构成 [1]。在电视系列开播初期，他决定让所有宝可梦都有各自的叫声并由配音演员发声，并由此萌生用这些叫声创作音乐的想法 [12]。他推动以宝可梦叫声构成音乐剧的短片企划，为此先录制演唱小样、再据此编写剧本，并采用先录音后作画的方式制作 [12]。
   citations:
   - n: 1
@@ -1191,11 +1083,11 @@
   slug: iwata-satoru
   kind: person
   interviews:
-    entries: 33
-    spoken_in: 32
+    entries: 41
+    spoken_in: 37
     columns: 3
     first: '1999'
-    last: '2013'
+    last: '2016'
   credits:
     games: 55
     core_games: 15
@@ -1212,131 +1104,91 @@
       games: 1
     - cat: 美术
       games: 1
-  summary: 岩田聪在宝可梦相关作品中长期担任总监、制作人与执行制作人，并亲自参与程序与解析工作。他曾阅读《红·绿》程序源代码，向任天堂负责部门提出海外版本地化的实现建议 [2]。在《金·银》开发遇到困难时，他提供了压缩工具 [2]。他参与解析《红·绿》的对战逻辑，用于NINTENDO 64上的《宝可梦竞技场》 [2]。在访谈中，他多以提问与追问的方式，围绕新作如何改变与如何保持《宝可梦》本色展开讨论 [3][4]。
+  summary: 岩田聪早年任 HAL 研究所社长、后任任天堂第 4 任社长，在 55 部宝可梦作品中担任制作人或执行制作人，并在关键节点亲自下场编写程序与解决工程难题 [1][2]。他曾通读《红·绿》源码协助海外版本地化，只用一周解析战斗逻辑促成 N64《宝可梦竞技场》诞生，又在《金·银》卡带容量告急时提供图形压缩工具使关都地区得以装入 [2][3]。任任天堂社长后，他积极推动《火红·叶绿》无线适配器与《心金·魂银》宝可计步器等外设尝试，并通过《社长问》系列访谈系统记录了正作与外传的核心开发思想 [3][4][5]。
   citations:
   - n: 1
     post: 1999-05-13-interview-hobonichi-1999-jack-and-beans-snap
     title: ほぼ日 1999：岩田聪、宫本茂与 Jack and Beans 团队谈《宝可梦随乐拍》的诞生
     date: '1999-05-13'
     publication: ほぼ日刊イトイ新聞「樹の上の秘密基地」第 5 弹
-    detail: 说明让ほぼ日介绍Jack团队的原因，讲述《宝可梦随乐拍》三年半的开发过程。
+    detail: 以 HAL 研究所社长身份与宫本茂、糸井重里回顾《宝可梦随乐拍》诞生。
   - n: 2
     post: 2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium
     title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
     date: '2009-09-04'
     publication: 任天堂官网「社長が訊く」
-    detail: 阅读《红·绿》源代码并提出海外版本地化建议，为《金·银》提供压缩工具，解析对战逻辑用于《宝可梦竞技场》。
+    detail: 亲述解析《红·绿》代码助推《竞技场》及提供《金·银》压缩工具的往事。
   - n: 3
-    post: 2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world
-    title: '[访谈翻译] 社长问《宝可梦 黑·白》第2章：焕然一新的宝可梦世界（为什么要把舞台搬到海外大都会曼哈顿）'
-    date: '2010-09-10'
+    post: 2009-09-04-interview-iwata-asks-hgss-chapter-4-pokewalker-493-following
+    title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第4章：Pokéwalker软硬件开发、全493只宝可梦跟随与十周年致玩家'
+    date: '2009-09-04'
     publication: 任天堂官网「社長が訊く」
-    detail: 就《黑·白》以纽约为原型、新地区与完全新作程度向增田、杉森提问。
+    detail: 回忆向石原恒和推介无线适配器及推动宝可计步器开发的幕后。
   - n: 4
     post: 2010-09-10-interview-iwata-asks-bw-chapter-4-unchanging-pokemon-essence
     title: '[访谈翻译] 社长问《宝可梦 黑·白》第4章：未曾改变的“宝可梦本质”（等离子队、哲学反思与永不毕业的乐趣）'
     date: '2010-09-10'
-    publication: 任天堂官网「社長が訊く」
-    detail: 追问《黑·白》中哪些部分不能改变，以及“从三只中选择”等传统开场。
+    publication: 任天堂官网《社长问》
+    detail: 在《社长问》中与主创深挖系列在革新中保持“宝可梦本色”的准则。
   - n: 5
-    post: 2011-04-21-interview-iwata-asks-pokemon-typing-ds-vol2-genius-sonority-yamana
-    title: 社长问《宝可梦打字DS》软件篇：石原恒和、山名学谈用宝可梦学打字
-    date: '2011-04-21'
-    publication: 任天堂官网「社長が訊く」
-    detail: 谈《宝可梦打字DS》企划，称石原是最初商量“想用键盘做这样的事情”的人。
-  - n: 6
-    post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-3-obvious-animation
-    title: '[访谈翻译] 社长问《宝可梦立体图鉴BW》第3章：“一目了然被看穿也无妨”（石原恒和现场手绘比克提尼AR码、开发者直呼“欢迎破解”与可成长的图鉴）'
-    date: '2011-06-16'
-    publication: 任天堂官网「社長が訊く」
-    detail: 询问《宝可梦立体图鉴BW》AR功能是否在企划阶段确定，并谈及自制AR标记。
-  - n: 7
-    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
-    title: '[访谈翻译] 社长问《超级宝可梦乱战》第2章：300亿种宝可梦的相遇（600只全员集结、称号与一期一会的组队战术）'
-    date: '2011-08-04'
-    publication: 任天堂官网「社長が訊く」
-    detail: 询问《超级宝可梦乱战》在3DS上作为实体包装作品推出的契机。
-  - n: 8
-    post: 2012-06-15-interview-iwata-asks-b2w2-chapter-1-two-sequels-two-years-later
-    title: '[访谈翻译] 社长问《宝可梦 黑2·白2》第1章：为何打破传统做正统数字续篇（“两部续篇”与“两年之后”）'
-    date: '2012-06-15'
-    publication: 任天堂官网「社長が訊く」
-    detail: 就《黑2·白2》首次“两部续作”与“两年之后”的设定向石原、增田提问。
-  - n: 9
-    post: 2012-06-15-interview-iwata-asks-b2w2-chapter-4-staying-on-ds-three-sacred-treasures
-    title: '[访谈翻译] 社长问《宝可梦 黑2·白2》第4章：为什么在3DS已上市时坚守NDS硬件（桧扇市全新开局、宝可梦本质与三神器联动）'
-    date: '2012-06-15'
-    publication: 任天堂官网「社長が訊く」
-    detail: 询问以“两年后”为设定时，如何平衡初次游玩与长期游玩玩家的导入说明。
-  - n: 10
-    post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
-    title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第2章：系统本身成为戏剧（Rogue机制与王道物语的共生、AR圆环与现实连接）'
-    date: '2012-11-22'
-    publication: 社长问
-    detail: 向富江询问迷宫RPG剧本如何在玩家体验不固定的前提下写作。
-  - n: 11
-    post: 2013-10-10-interview-iwata-asks-xy-chapter-1-global-simultaneous-release
-    title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
-    date: '2013-10-10'
-    publication: 任天堂官网「社長が訊く」
-    detail: 谈《X·Y》七国语言同步与全球同日发售，称最初听到计划时也曾反问。
-  - n: 12
-    post: 2013-10-10-interview-iwata-asks-xy-chapter-4-closer-bonds-mega-evolution
-    title: '[访谈翻译] 社长问《宝可梦 X·Y》第4章：让宝可梦变得更加亲近（宝可友友乐、超级进化与致玩家信）'
-    date: '2013-10-10'
-    publication: 任天堂官网「社長が訊く」
-    detail: 询问“宝可友友乐”名称含义，以及是否配合每只宝可梦分别制作。
+    post: 2015-12-26-interview-4gamer-2015-iwata-memorial-ishihara-tanaka
+    title: 4Gamer 2015【岩田聪氏追悼企划】岩田先生是战斗到最后一刻的“问题解决型”工程师——石原恒和 × 田中宏和 × 三津原敏 × 川上量生三万六千字长篇座谈
+    date: '2015-12-26'
+    publication: 4Gamer.net
+    detail: 石原恒和、田中宏和与三津原敏追忆其“问题解决型”工程师生涯。
   expertise:
   - 总监/制作人
-  - 程序开发
-  - 本地化
-  - 压缩工具
-  - 对战逻辑解析
-  - 制作统筹
+  - 执行制作人
+  - 程序优化
+  - 社长问访谈主持
 - name: 久保雅一
   slug: kubo-masakazu
   kind: person
   interviews:
-    entries: 11
-    spoken_in: 11
+    entries: 13
+    spoken_in: 12
     columns: 0
     first: '2000'
     last: '2021'
-  summary: 久保雅一在宝可梦相关业务中担任电视与电影的执行制片人，并负责《龙漫CORO-CORO》和《GOTTA》两本杂志，统筹包括宝可梦卡牌在内的多种媒体展开 [1]。他参与调整动画播出集数以配合游戏进度与发售日，并统筹整个系列构成 [1]。据首藤刚志报道，他最初一手策划了宝可梦动画企划，并在企划会议上以强势姿态否决他人方案，要求拿出更有趣的点子 [6]。据首藤刚志报道，他主张宝可梦TV动画步入正轨后立即推出剧场版，并曾就剧场版向动画制作公司放下激励性狠话 [9]。
+  summary: 久保雅一是小学馆《月刊 CoroCoro Comic》与《GOTTA》负责人，同时担任《宝可梦》电视动画与剧场版电影的执行制片人，在系列早期统筹漫画、卡牌与影视等跨媒介协同 [1]。他在《N.O.M》专访中说明如何统筹动画播出集数与游戏发售档期联动，并记录了宝可梦卡牌热卖到屡屡跻身伊藤洋华堂全品类销量前十的盛况 [1][2]。据首藤刚志手记记载，久保一手发起并强势推动了《宝可梦》TV 动画企划，且在动画步入正轨后力主迅速推出首部剧场版，对打开宝可梦全民化局面起了关键作用 [3][4]。
   citations:
   - n: 1
     post: 2000-06-01-interview-nom-2000-kubo-masakazu-pokemon-hit
     title: N.O.M 2000年6月号：久保雅一谈宝可梦的媒体展开
     date: '2000-06-01'
     publication: 任天堂官网「N.O.M」2000年6月号
-    detail: 自述担任电视和电影执行制片人，负责《龙漫CORO-CORO》与《GOTTA》两本杂志
-  - n: 6
+    detail: 详解统筹《CoroCoro》、卡牌与影视档期协同推进宝可梦跨媒介爆发的策略。
+  - n: 2
+    post: 2000-12-10-scan-pokemon-story-chinese-genesis
+    title: 《口袋中的秘密 POKEMON STORY》（日经BP原著／《口袋迷》十周年中文选译本）：宝可梦创世与集换式卡牌崛起纪实
+    date: '2000-12-10'
+    publication: 日经BP社《ポケモン・ストーリー》
+    detail: 回顾宝可梦卡牌在商超渠道销售额紧随生鲜蔬果跻身前十的现象级热潮。
+  - n: 3
     post: 2008-11-12-interview-takeshi-shudo-pokemon-memoir-ch163
     title: '[访谈翻译] 首藤刚志动画创作手记 第163回：《宝可梦》动画陷入窘境的策划人'
     date: '2008-11-12'
     publication: WEBアニメスタイル「シナリオえーだば創作術」
-    detail: 据首藤刚志报道，他一手策划宝可梦动画企划，在会上否决他人方案
-  - n: 9
+    detail: 首藤刚志追述其发起动画企划并在企划会上高标准推动创意的作风。
+  - n: 4
     post: 2008-12-03-interview-takeshi-shudo-pokemon-memoir-ch166
     title: '[访谈翻译] 首藤刚志动画创作手记 第166回：宝可梦《超梦的逆袭》的主题'
     date: '2008-12-03'
     publication: WEBアニメスタイル「シナリオえーだば創作術」
-    detail: 据首藤刚志报道，他主张TV动画步入正轨后立即推出剧场版
+    detail: 首藤刚志记述其力主 TV 动画走红后立即推出剧场版电影的决断。
   expertise:
-  - 媒体展开
-  - 动画企划
-  - 执行制片
-  - 系列构成
-  - 杂志编辑
+  - 跨媒介执行制片
+  - 漫画杂志统筹
+  - 动画与电影企划
 - name: 大村祐介
   slug: ohmura-yusuke
   kind: person
   interviews:
-    entries: 9
-    spoken_in: 9
+    entries: 14
+    spoken_in: 14
     columns: 2
     first: '2010'
-    last: '2013'
+    last: '2021'
   credits:
     games: 13
     core_games: 12
@@ -1347,69 +1199,54 @@
     categories:
     - cat: 美术
       games: 13
-  summary: 大村祐介在《宝可梦》系列中长期负责2D图形与宝可梦设计，自《宝可梦 黑·白》起担任组长并承担人物角色设计[1][6]。他设计宝可梦时重视实际观察动物，如为水水獭去水族馆看海獭、受海狮表演启发形成大剑鬼形象[1][8]。人物设计上他依据企划与剧本给出的设定，并尽量为每个角色设计最能凸显其特点的姿势[2][7]。他也注重成对角色之间的对比与关系，如夏加与艾莉丝、越橘与婉龙[3][5]。
+  summary: 大村祐介自《宝可梦 钻石·珍珠》起在 GAME FREAK 担任 2D 图形与宝可梦设计师，于《宝可梦 黑·白》起担任训练家主设计组长 [1][3]。他先后设计了波加曼、水水獭、大剑鬼等代表性宝可梦，强调通过实地观察动物（如赴水族馆观察海獭与海狮表演）来打破进化形态瓶颈，并在《黑·白》中结合和风概念完成水水獭一系 [1][5]。在人物设计方面，他依企划与剧本设定塑造道馆馆主与四天王，善于通过成对角色对比（如夏加与艾莉丝、风露与芦荟）及标志性动作姿势鲜明立住人物 [2][4][6]。
   citations:
   - n: 1
-    post: 2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers
-    title: Pokémon Pia 官方特刊专访：杉森建、大村祐介、井部真那与田上玲子详谈《宝可梦 黑／白》156只新宠设计秘辛
+    post: 2010-09-10-scan-pokepia-2010-designers-roundtable
+    title: 《宝可梦 Pia》（2010）：GAME FREAK 四位设计师座谈——《宝可梦的画法》
     date: '2010-09-10'
-    publication: Pokemon Peer (ポケモン ピア) / Pokebeach
-    detail: 负责2D图形，从《钻石／珍珠》起参与，设计人类角色与水水獭等宝可梦。
+    publication: PIA MOOK『ポケモンぴあ』
+    detail: 详述从波加曼到水水獭的设计历程，以及和、洋、中三风构想。
   - n: 2
     post: 2010-11-20-scan-ndream-2011-01-bw-design-secrets
     title: Nintendo DREAM 2010：宝可梦 黑·白 美术与插画诞生秘闻
     date: '2010-11-20'
     publication: Nintendo DREAM
-    detail: 为OL设计蹲姿，最终改为球掉了去捡的姿势。
+    detail: 说明依据企划与剧本设定为角色设计凸显个性姿势的方法。
   - n: 3
-    post: 2011-02-21-scan-ndream-2011-04-bw-design-secrets-part2
-    title: Nintendo DREAM 2011：宝可梦黑·白开发者访谈 宝可梦与角色诞生秘话
-    date: '2011-02-21'
-    publication: Nintendo DREAM
-    detail: 将夏加与艾莉丝按成对关系设计，颜色上白与黑形成对比。
-  - n: 5
-    post: 2011-03-21-scan-ndream-2011-05-bw-design-secrets-ex
-    title: Nintendo DREAM 2011：宝可梦 黑·白 宝可梦与角色诞生秘话EX
-    date: '2011-03-21'
-    publication: Nintendo DREAM
-    detail: 四天王配色原打算用黑与白统一，越橘与婉龙为一组。
-  - n: 6
     post: 2011-03-21-scan-ndream-2011-05-ohmura-character-making
     title: Nintendo DREAM 2011：大村祐介谈《宝可梦 黑·白》人物设计
     date: '2011-03-21'
     publication: Nintendo DREAM
-    detail: 据该篇报道，他2005年入职GAME FREAK，在《黑·白》负责人物角色设计。
-  - n: 7
-    post: 2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-characters
-    title: Nintendo DREAM 特別付録 2011：宝可梦诞生秘话 完全总集版 登场人物篇
-    date: '2011-05-21'
-    publication: Nintendo DREAM 特別付録
-    detail: 真菰原不存在，以已有的一般训练家女性研究员像素图为基础设计。
-  - n: 8
-    post: 2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon
-    title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
-    date: '2011-05-21'
-    publication: Nintendo DREAM 特別付録
-    detail: 电鳗怪形象由他构思，并实际调查鳗鱼幼鱼构思出电电虫。
-  - n: 9
+    detail: 展示《黑·白》角色设计的成稿思路与成对人物对比手法。
+  - n: 4
+    post: 2013-07-05-interview-staff-diary
+    title: '[访谈翻译] GAME FREAK STAFF 日记'
+    date: '2013-07-05'
+    publication: GAME FREAK STAFF 日记
+    detail: 在官方员工日记中回顾道馆馆主风露避免与芦荟撞型的调整经过。
+  - n: 5
     post: 2013-10-21-scan-ndream-2013-12-xy-character-design-interview
     title: Nintendo DREAM 2013：GAME FREAK谈宝可梦X·Y人物设计
     date: '2013-10-21'
     publication: Nintendo DREAM
-    detail: 为《X·Y》人物设计赴法国巴黎等地取材，迷你裙以增田所说的巴黎女孩为原型。
+    detail: 谈及《X·Y》角色造型与海狮表演启发大剑鬼等观察积累。
+  - n: 6
+    post: 2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-characters
+    title: Nintendo DREAM 特別付録 2011：宝可梦诞生秘话 完全总集版 登场人物篇
+    date: '2011-05-21'
+    publication: Nintendo DREAM 特別付録
+    detail: 补充解析合众地区主要人物的关系对比与视觉统一。
   expertise:
   - 美术
-  - 2D图形
   - 宝可梦设计
-  - 人物角色设计
-  - 姿势设计
-  - 成对角色设计
+  - 训练家角色设计
 - name: 岩尾和昌
   slug: iwao-kazumasa
   kind: person
   interviews:
-    entries: 11
-    spoken_in: 10
+    entries: 15
+    spoken_in: 12
     columns: 0
     first: '2011'
     last: '2019'
@@ -1432,78 +1269,52 @@
       games: 1
     - cat: 特别感谢
       games: 1
-  summary: 岩尾和昌从《宝可梦 黑·白》起参与系列开发，最初以游戏设计师身份负责用户界面、对战系统与对战设施等内容 [4][5]。此后他长期负责战斗设计，在《宝可梦 太阳·月亮》中担任战斗导演，并参与地图、用户界面制作 [3]。担任总监后，他主导《宝可梦 究极之日·究极之月》的整体开发，提出以「核心」为主题的开发方针 [4][5]。他重视在加入新要素时与既有要素保持平衡，避免破坏系列积累的战斗深度 [3]。在舞台塑造上，他主张踏实细致地描绘冒险舞台，让玩家沉浸于宝可梦世界 [6]。
+  summary: 岩尾和昌自《宝可梦 黑·白》起在 GAME FREAK 担任游戏企划，早期负责界面、三打／轮转对战及对战设施设计，后在《欧米伽红宝石·阿尔法蓝宝石》中参与超级进化能力定位调整，并在《太阳·月亮》任战斗部门总监 [1][2][4]。2017 年他首次挑大梁出任《究极之日·究极之月》总监，在被大森滋严厉要求“从序盘就要让玩家感到变化”后回归系列原点重新打磨，确立以“核心”为主题的阿罗拉新展开 [3][4]。此后他在《剑·盾》出任企划部门总监并与大森共同推进策划流程革新，现亦兼任概念与视觉工作室管理 [5]。
   citations:
   - n: 1
     post: 2011-01-20-interview-famitsu-1155-morimoto-taya-iwao-battle-secrets
     title: 週刊Fami通 No.1155「比克提尼也大吃一惊！开发团队讲述对战的秘密」：森本茂树、田谷正夫、岩尾和昌谈三打对战、轮转对战、大爆炸削弱与梦特性
     date: '2011-01-20'
-    publication: 週刊ファミ通 2011年2月3日号
-    detail: 谈三打对战、轮转对战与梦特性，称构思招式和特性很辛苦，需反复试玩微调强度。
+    publication: 周刊Fami通 No.1155
+    detail: 与森本茂树、田谷正夫解析《黑·白》新对战规则与隐藏特性机制。
   - n: 2
-    post: 2017-08-18-interview-gi-2017-usum-mode
-    title: Game Informer 视频专题：独家展示《宝可梦 究极之日·究极之月》阿罗拉摄影俱乐部
-    date: '2017-08-18'
-    publication: Game Informer
-    detail: 据 Game Informer 报道，其工位展示阿罗拉摄影俱乐部，这是他首次担任总监。
+    post: 2015-04-21-scan-ndream-254-oras-ohmori-sugimori-morimoto-iwao
+    title: Nintendo DREAM：《宝可梦 欧米伽红宝石·阿尔法蓝宝石》开发者访谈——连续两期剧透企划
+    date: '2015-04-21'
+    publication: Nintendo DREAM 2015年6月号
+    detail: 详述调整超级暴飞龙与超级艾路雷朵能力定位及战术空间的平衡思路。
   - n: 3
-    post: 2017-10-19-interview-famitsu-usum-ohmori-iwao-director
-    title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
-    date: '2017-10-19'
-    publication: 週刊ファミ通
-    detail: 称从《宝可梦 黑·白》起参与系列，在《太阳·月亮》任战斗导演，首次做总监时很紧张。
+    post: 2017-12-06-scan-overlap-usum-guidebook-ohmori-iwao
+    title: OVERLAP 官方攻略本：《宝可梦 究极之日·究极之月》官方创作者访谈（大森滋 × 岩尾和昌）
+    date: '2017-12-06'
+    publication: OVERLAP《ポケットモンスター ウルトラサン・ウルトラムーン 公式ガイドブック 完全ストーリー攻略＋アローラ図鑑》卷末特别对谈
+    detail: 回忆接任《究极之日·究极之月》总监的压力，以及反复推翻重构游戏序盘的经过。
   - n: 4
-    post: 2017-10-19-interview-pocketmonsters-usum-iwao-ohmori
-    title: '[访谈翻译] PocketMonsters 独家专访开发团队：岩尾和昌与大森滋谈《究极之日／究极之月》'
-    date: '2017-10-19'
-    publication: An Exclusive Interview with the makers of Pokémon Ultra Sun and Pokémon Ultra Moon!
-    detail: 称最初以游戏设计师身份参与《黑／白》，负责用户界面、对战系统与宝可梦音乐剧。
-  - n: 5
-    post: 2017-11-09-interview-pokemon-com-usum-ohmori-iwao
-    title: Pokemon.com 官方独家专访：大森滋与岩尾和昌揭秘《宝可梦 究极之日·究极之月》集大成之道
-    date: '2017-11-09'
-    publication: Pokemon.com / PocketMonsters.net
-    detail: 称因玩《钻石·珍珠》受感动而投身游戏行业，入职 GAME FREAK 后负责战斗系统与对战地铁设计。
-  - n: 6
     post: 2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets
     title: Fami通《宝可梦 究极之日·究极之月》主创剧透解密：总监岩尾和昌与主编剧杉中克考详谈阿罗拉“核心”剧情与平行世界可能性
     date: '2018-01-02'
     publication: ファミ通.com
-    detail: 称阿罗拉以夏威夷为原型，在《US·UM》中以巨翅飞鱼冲浪等机制释放地域魅力。
-  - n: 7
-    post: 2018-05-12-interview-4gamer-2018-usum-fanmeeting
-    title: 4Gamer.net 2018：Game Freak谈《宝可梦 究极之日·究极之月》秘话
-    date: '2018-05-12'
-    publication: 4Gamer.net
-    detail: 据 4Gamer 报道，他在粉丝见面会上称呈现究极奈克洛兹玛需前作两倍以上篇幅的剧本。
-  - n: 8
-    post: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music
-    title: 増田順一氏作曲のバトル曲が判明！『ポケットモンスター ウルトラサン・ウルトラムーン』の制作秘話が語られたファンミーティングの様子をレポート
-    date: '2018-05-15'
-    publication: ファミ通.com (Famitsu)
-    detail: 称究极奈克洛兹玛必须超越霸主宝可梦，并希望玩家能凭宝可梦特色找到制胜之道。
-  - n: 9
-    post: 2019-11-13-interview-gi-2019-going-big
-    title: Game Informer 2019：大森滋与岩尾和昌谈《宝可梦 剑·盾》
-    date: '2019-11-13'
-    publication: Game Informer
-    detail: 据 Game Informer 报道，该文走访 GAME FREAK 东京总部，谈《剑·盾》新增内容与进步。
+    detail: 与杉中克考详谈阿罗拉“核心”剧情主线与细致描绘舞台的执念。
+  - n: 5
+    post: 2019-12-11-interview-gamefreak-projectstory-sword-shield
+    title: GAME FREAK Project Story《宝可梦 剑／盾》：从策划流程开始，改变过去的《宝可梦》（大森滋、岩尾和昌）
+    date: '2019-12-11'
+    publication: Game Freak 採用情報
+    detail: 说明作为《剑·盾》企划部门总监携手大森滋革新策划流程的举措。
   expertise:
   - 企划
   - 总监/制作人
-  - 战斗系统
-  - 对战设施
-  - 用户界面
-  - 地图设计
+  - 战斗与地图系统
+  - 世界观概念
 - name: 吉田宏信
   slug: yoshida-hironobu
   kind: person
   interviews:
-    entries: 5
-    spoken_in: 5
+    entries: 9
+    spoken_in: 7
     columns: 2
     first: '2005'
-    last: '2013'
+    last: '2019'
   credits:
     games: 30
     core_games: 24
@@ -1516,53 +1327,51 @@
       games: 29
     - cat: 企划
       games: 1
-  summary: 吉田宏信长期从事《宝可梦》系列的美术与图形设计工作，从像素画时代起参与宝可梦设计，并负责设定稿制作与最终调整[5]。他参与过《宝可梦 红宝石·蓝宝石》之后的动作游戏项目，在有限帧数下处理自机动作与角色发型方案[1]。在《宝可梦 X·Y》中，他负责宝可梦图鉴 App 的制作，并参与传说宝可梦与超级进化的设计尝试[3][4]。他提到宝可梦设计需考虑其所在环境的合理性，团队通过内部服务器共享设计以避免想法重叠[4][5]。
+  summary: 吉田宏信 1998 年起长期在 GAME FREAK 担任美术、宝可梦设计师及 UI 图形设计部门总监，最早设计的宝可梦包括果然翁、土龙弟弟与时拉比 [2]。他在《红宝石·蓝宝石》之后也曾主动选择加入原创动作游戏《螺旋破坏者》，在严格帧数限制下反复推敲主角动作与发型方案 [1]。在《宝可梦 X·Y》中，他负责 3D 化的宝可梦图鉴界面制作，并参与传说宝可梦与超级进化的筛选设计 [3][5]；他披露每代被淘汰的设计构想约为入选数的五至十倍，团队通过内部服务器共享草图以避免撞车并互相启发 [4][5]。
   citations:
   - n: 1
     post: 2005-08-18-scan-continue-vol23-drill-dozer
     title: CONTINUE 2005：GAME FREAK《螺旋破坏者》杉森建、吉田宏信访谈
     date: '2005-08-18'
     publication: CONTINUE
-    detail: 谈《红宝石·蓝宝石》后转做动作游戏，在少帧数下处理自机动作与发型方案。
+    detail: 回顾开发《螺旋破坏者》时在极少动画帧数内打磨自然动作的经历。
   - n: 2
     post: 2006-04-24-interview-gpara-2006-yoshida
     title: Gpara.com 2006：Game Freak吉田宏信谈对作品的执着
     date: '2006-04-24'
     publication: Gpara.com
-    detail: 称首次设计的宝可梦是果然翁、土龙弟弟和时拉比三只。
+    detail: 自述跨界入行契机及最早设计果然翁、土龙弟弟与时拉比的往事。
   - n: 3
-    post: 2013-09-19-interview-jv-2013-xy
-    title: 法国 jeuxvideo.com 2013：增田顺一与吉田宏信谈《宝可梦 X·Y》
-    date: '2013-09-19'
-    publication: 法国 jeuxvideo.com
-    detail: 谈超级进化设计并非所有设想都可行，做了很多尝试。
-  - n: 4
     post: 2013-09-21-interview-nintendolife-2013-xy
     title: Nintendo Life 2013：增田顺一与吉田宏信谈《宝可梦 X·Y》
     date: '2013-09-21'
     publication: Nintendo Life
-    detail: 负责《X·Y》宝可梦图鉴 App，并称设计需考虑环境合理性。
+    detail: 谈及负责《X·Y》3D 宝可梦图鉴制作与传说宝可梦远景剪影设计方向。
+  - n: 4
+    post: 2013-10-04-interview-nwr-xy-masuda-yoshida
+    title: Nintendo World Report 独家专访增田顺一与吉田宏信：从3D全面进化到超级超级特训
+    date: '2013-10-04'
+    publication: Nintendo World Report
+    detail: 说明每代点子淘汰率高达十比一且落选案通常不跨代复用。
   - n: 5
     post: 2013-10-10-interview-gamasutra-xy-monster-design
     title: '[访谈翻译] Gamasutra 专访吉田宏信与增田顺一：宝可梦是如何诞生的？标志性生物的设计哲学'
     date: '2013-10-10'
     publication: Gamasutra / Game Developer
-    detail: 称被否决的创意数量约为最终入选设计的5到10倍。
+    detail: 详解 20 人设计团队借助内部服务器共享草图与把关生态合理性的流程。
   expertise:
   - 美术
+  - UI 设计总监
   - 宝可梦设计
-  - 图形设计
-  - UI 设计
-  - 设定稿制作
-  - 动作表现
+  - 像素动画
 - name: 大谷育江
   slug: otani-ikue
   kind: person
   interviews:
-    entries: 4
-    spoken_in: 1
+    entries: 5
+    spoken_in: 2
     columns: 0
-    first: '2008'
+    first: '1998'
     last: '2008'
   credits:
     games: 22
@@ -1592,10 +1401,10 @@
   slug: ichimura-masachika
   kind: person
   interviews:
-    entries: 6
-    spoken_in: 6
+    entries: 7
+    spoken_in: 7
     columns: 0
-    first: '2008'
+    first: '1998'
     last: '2010'
   summary: 市村正亲在《超梦的逆袭》中为超梦配音，据访谈转述，他是由汤山监督郑重推荐进入该角色的 [2]。据同一访谈报道，制作委员会起初并不知晓他，原本倾向从当红影视或综艺中物色偶像明星来配音 [2]。相关访谈还提到，该片开场以超梦在漆黑深海中的独白直接抛出全片哲学母题 [3]。
   citations:
@@ -1624,6 +1433,16 @@
     columns: 0
     first: '2011'
     last: '2011'
+  credits:
+    games: 7
+    core_games: 1
+    span: 2006–2012
+    line: 署名 7 作（核心 1 作），2006–2012：程序 7 作（2006–2012）；2011 年《宝可梦立体图鉴BW》起任部门总监（Director/Software Engineering）。
+    expertise:
+    - 程序
+    categories:
+    - cat: 程序
+      games: 7
   summary: 小笠原博之在本作中担任把握整体方向的总监，并亲自编写图形渲染相关的核心程序 [1]。他围绕把宝可梦图鉴做成掌上电子书展开设计，参与下载体积与分发方式的方案构思 [1]。在视觉表现上，他推动自投阴影等三维渲染效果，并强调高精度阴影对AR虚实融合的作用 [2]。AR功能的立项源于石原恒和的决断，他随后在底层算法上处理贴墙互动的实现 [3][4]。他还参与多语言系统与招式反向检索等图鉴功能的开发 [2]。
   citations:
   - n: 1
@@ -1651,6 +1470,7 @@
     publication: 任天堂官网「社長が訊く」
     detail: 为让AR标记贴墙互动，在底层算法上做了苛刻处理。
   expertise:
+  - 程序
   - 图形渲染
   - 总监统筹
   - AR实现
@@ -1666,6 +1486,19 @@
     columns: 0
     first: '2011'
     last: '2011'
+  credits:
+    games: 5
+    core_games: 1
+    span: 2006–2012
+    line: 署名 5 作（核心 1 作），2006–2012：美术 3 作（2006–2012）、程序 2 作（2009–2012）；2011 年《宝可梦立体图鉴BW》起任组长（Development Art Lead）。
+    expertise:
+    - 美术
+    - 程序
+    categories:
+    - cat: 美术
+      games: 3
+    - cat: 程序
+      games: 2
   summary: 在《宝可梦立体图鉴BW》中担任设计师，主要与小笠原一起负责宝可梦的3D表现渲染，并向外部团队提出3D建模与骨骼动画数据的制作规格，对交付资产进行统筹监修与验收 [1]。熟悉美术团队的分工机制，按设计师特长分派复杂曲面拓扑或萌态表现等任务 [2]。主张为每一只宝可梦定制专属动画，不设资源复用或动作时长的死板限制 [2]。关注3DS上可编程着色器带来的光影表现，认为借此营造出宝可梦伫立眼前的临场感 [2]。
   citations:
   - n: 1
@@ -1693,6 +1526,8 @@
     publication: 任天堂官网「社長が訊く」
     detail: 该篇中其发言仅为一句应答，未提供具体开发信息。
   expertise:
+  - 美术
+  - 程序
   - 3D渲染
   - 建模规格
   - 资产监修
@@ -1707,6 +1542,16 @@
     columns: 0
     first: '2011'
     last: '2011'
+  credits:
+    games: 6
+    core_games: 1
+    span: 2011–2023
+    line: 署名 6 作（核心 1 作），2011–2023：程序 6 作（2011–2023）。
+    expertise:
+    - 程序
+    categories:
+    - cat: 程序
+      games: 6
   summary: 折本胜则在《宝可梦立体图鉴BW》中与小笠原共同编写程序，核心任务是编写AR相关程序算法，让玩家在现实世界中拍摄到宝可梦，并兼顾UI界面与音频系统的实现 [1]。在AR标记设计上，他采用黑框内4×4共16格的黑白编码，目的是从计算机视觉算法上根绝误识别 [2]。他调用3DS内置的重力/加速度传感器，使贴在墙上的标记能让宝可梦以正面姿态破壁而出 [3]。对于玩家破解AR标记，他表示开发者立场是欢迎破译、解析 [2]。
   citations:
   - n: 1
@@ -1728,6 +1573,7 @@
     publication: 任天堂官网「社長が訊く」
     detail: 调用3DS内置重力/加速度传感器，使墙上标记的宝可梦正面破壁而出。
   expertise:
+  - 程序
   - AR程序算法
   - UI界面
   - 音频系统
@@ -1737,95 +1583,103 @@
   slug: nagahata-seiichiro
   kind: person
   interviews:
-    entries: 5
-    spoken_in: 5
+    entries: 6
+    spoken_in: 6
     columns: 0
-    first: '2012'
+    first: '2009'
     last: '2016'
-  summary: 长畑成一郎在《宝可梦不可思议迷宫》系列中负责整体企划与总监工作，并参与从GBA到DS、3DS的平台切换与设备功能运用[1][2]。他重视剧本与像素绘图对引导玩家进入迷宫机制的作用，认为富江的剧本和像素绘图是作品被接受的关键[1]。在开发方法上，他主张先按想法做出原型，再根据员工游玩反馈实时调整难度，并搭建能实时修改的开发环境[4]。他关注Rogue类游戏的难度平衡，认为增加选项可以缓和单一路线带来的卡关问题[3]。他自述与中村光一在同一所大学迷上《Rogue》，进入Chunsoft后第一个提议将其做在家用机上[5]。
+  summary: 长畑成一郎与中村光一毕业于同一所大学，在研究室迷上纯字符界面游戏《Rogue》，入职 Chunsoft 后率先提议将其搬上家用机，成为《不可思议的迷宫》系列核心缔造者 [5]。在《宝可梦不可思议迷宫》全系列中，他负责整体企划与总监工作，率队跨越 GBA、DS 与 3DS 平台，将 AR 玛格纳门、秘密集市与随机奖池等要素融入迷宫生态 [1][2][3]。在方法上，他坚持先做可玩原型、搭建可实时微调参数的开发环境，并观察员工试玩神态反复打磨“落空与期待仅一纸之隔”的随机数平衡 [4]。
   citations:
   - n: 1
+    post: 2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft
+    title: 《Nintendo DREAM》Vol.181（2009年春）：《宝可梦不可思议迷宫》的过去、现在与未来——长畑成一郎 × 富江慎一郎 × 石神宏纪 × 川村久仁美长篇座谈
+    date: '2009-04-21'
+    publication: Nintendo DREAM Vol.181
+    detail: 谈及《空之探险队》隐藏楼梯秘密集市、奖池调校与贴近前作的难度把握。
+  - n: 2
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination
     title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第1章：不可思议的组合（石原恒和千次游玩之缘与醒来变成宝可梦的原点）'
     date: '2012-11-22'
-    publication: 任天堂官网「社長が訊く」
-    detail: 自述继续负责整体企划与总监，并称富江剧本与像素绘图是作品被接受的关键。
-  - n: 2
+    publication: 任天堂官网《社长问》
+    detail: 肯定富江慎一郎剧本与点阵图在引导玩家接受类 Rogue 玩法上的关键作用。
+  - n: 3
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
     title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第2章：系统本身成为戏剧（Rogue机制与王道物语的共生、AR圆环与现实连接）'
     date: '2012-11-22'
-    publication: 社长问
-    detail: 自述第二作从GBA切换到DS，第三作用尽3DS设备，AR圆环由圆形物体生成迷宫。
-  - n: 3
-    post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-3-definitive-edition
-    title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第3章：“决定版”（单一包装的魄力、Chunsoft自DQ时代传承的亲切感与难度哲学）'
-    date: '2012-11-22'
-    publication: 社长问
-    detail: 自述游戏因玩家不同玩法大相径庭，增加选项可缓和单一路线导致的卡关。
+    publication: 任天堂官网《社长问》
+    detail: 回顾跨越三代掌机硬件特性、在 3DS 引入 AR 玛格纳门与多人讨伐的思路。
   - n: 4
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-4-random-numbers
     title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第4章：“随机数”的魔法（背叛与期待的一纸之隔、硬派游戏哲学与土龙弟弟的执念）'
     date: '2012-11-22'
-    publication: 社长问
-    detail: 自述先按想法做出原型，再根据员工游玩反馈实时调整难度，并搭建可实时修改的开发环境。
+    publication: 任天堂官网《社长问》
+    detail: 详述搭建实时调参开发环境与通过试玩反馈微调随机数难度的工作法。
   - n: 5
     post: 2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata
     title: 电Fami Nico Gamer 2016：中村光一与长畑成一郎谈《不可思议的迷宫》的数值调整与游戏「编辑」
     date: '2016-03-07'
     publication: 电Fami Nico Gamer
-    detail: 自述与中村光一在同一所大学迷上《Rogue》，进入Chunsoft后第一个提议做家用机版。
+    detail: 与中村光一长篇回溯大学迷上《Rogue》及在 Chunsoft 提出家用机化的原点。
   expertise:
-  - 整体企划
-  - 总监
-  - 迷宫RPG
-  - 难度调整
-  - 设备功能运用
+  - 总监/制作人
+  - 迷宫RPG企划
+  - 实时难度调校
 - name: 富江慎一郎
   slug: tomie-shinichiro
   kind: person
   interviews:
-    entries: 5
-    spoken_in: 4
+    entries: 8
+    spoken_in: 8
     columns: 0
-    first: '2012'
-    last: '2012'
-  summary: 富江慎一郎此前负责《风来的西林》系列的剧本与分镜绘制，在《宝可梦不可思议迷宫 极大之门与∞迷宫》中主要担任剧本工作 [1]。他主张剧本不应破坏「系统本身成为剧情」的特性，注意改变与保留的取舍，同时守住主人公与伙伴友情的王道部分 [2]。他认为王道故事即容易理解的故事，难点在于不让玩家预测到展开并让人感觉故事也许真的存在 [2]。他写作时以让玩过的人觉得明天起要努力工作或学习为目标 [3]。他也从玩家角度谈《Rogue》需要转换思路，并希望新手不要气馁、听着曲子走到结局 [4]。
+    first: '2008'
+    last: '2022'
+  summary: 富江慎一郎 1992 年左右加入 Chunsoft，长期负责《风来的西林》及《宝可梦不可思议迷宫》全系列剧本创作 [4][6]。他最早向石原恒和递交了“早上醒来发现自己变成了宝可梦”的备选案并一举获批，奠定了《不可思议迷宫》系列以主角与搭档友情为核心的王道叙事 [1][3][4]。他主张剧本不应破坏类《Rogue》游戏“系统本身化作戏剧”的随机乐趣，既在《时之探险队·暗之探险队》中以多重谜团与写到落泪的结局打动玩家，又致力于让通关后的玩家生出“明天起好好努力”的温暖力量 [1][2][5]。
   citations:
   - n: 1
+    post: 2008-04-20-interview-explorers-guide-2008-shinichiro-tomie
+    title: 《宝可梦不可思议迷宫》北美官方攻略本（2008）：富江慎一郎十问——谈《时之探险队·暗之探险队》的友情主题、关键角色与写到落泪的结局
+    date: '2008-04-20'
+    publication: Pokémon Mystery Dungeon Explorer's Guide
+    detail: 十问专访中回顾《时·暗探险队》的友情主题、关键角色及写到落泪的结局。
+  - n: 2
+    post: 2008-07-09-source-jeuxvideo-pokemon-mystery-dungeon-explorers-kawamura-tomie
+    title: Jeuxvideo.com 2008（法语专访）：川村久仁美 × 富江慎一郎谈《宝可梦不可思议迷宫 时之探险队·暗之探险队》——Wi-Fi 全球救助、独立叙事与面向更广受众的考量
+    date: '2008-07-09'
+    publication: Jeuxvideo.com
+    detail: 与川村久仁美谈及《时·暗探险队》的独立叙事与 Wi-Fi 全球救助。
+  - n: 3
+    post: 2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft
+    title: 《Nintendo DREAM》Vol.181（2009年春）：《宝可梦不可思议迷宫》的过去、现在与未来——长畑成一郎 × 富江慎一郎 × 石神宏纪 × 川村久仁美长篇座谈
+    date: '2009-04-21'
+    publication: Nintendo DREAM Vol.181
+    detail: 详述由系统决定变身宝可梦的代入感设计及主角选角幕后。
+  - n: 4
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination
     title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第1章：不可思议的组合（石原恒和千次游玩之缘与醒来变成宝可梦的原点）'
     date: '2012-11-22'
-    publication: 任天堂官网「社長が訊く」
-    detail: 此前负责《风来的西林》系列剧本与分镜绘制，本作主要担任剧本。
-  - n: 2
+    publication: 任天堂官网《社长问》
+    detail: 回顾将“变成宝可梦”备选案交予石原恒和当场拍板的立项瞬间。
+  - n: 5
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
     title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第2章：系统本身成为戏剧（Rogue机制与王道物语的共生、AR圆环与现实连接）'
     date: '2012-11-22'
-    publication: 社长问
-    detail: 认为《不可思议的迷宫》是系统本身成为剧情，剧本注意不破坏这一点。
-  - n: 3
-    post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-3-definitive-edition
-    title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第3章：“决定版”（单一包装的魄力、Chunsoft自DQ时代传承的亲切感与难度哲学）'
-    date: '2012-11-22'
-    publication: 社长问
-    detail: 以让玩过的人觉得明天起要努力工作或学习为目标来写。
-  - n: 4
-    post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-4-random-numbers
-    title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第4章：“随机数”的魔法（背叛与期待的一纸之隔、硬派游戏哲学与土龙弟弟的执念）'
-    date: '2012-11-22'
-    publication: 社长问
-    detail: 谈初次玩《Rogue》需转换思路，并希望新手听着曲子迎来结局。
+    publication: 任天堂官网《社长问》
+    detail: 阐释“系统本身化作戏剧”与王道剧本并存的创作方法。
+  - n: 6
+    post: 2022-04-17-interview-seafoam-gaming-pokemon-mystery-dungeon-tomie-yamamoto
+    title: Seafoam Gaming 2022：Spike Chunsoft 富江慎一郎访谈
+    date: '2022-04-17'
+    publication: Seafoam Gaming
+    detail: 回顾入职 Chunsoft 担纲编剧的缘起及跨类型游戏的沉浸观。
   expertise:
-  - 剧本
-  - 分镜绘制
-  - 迷宫RPG
-  - 王道叙事
-  - 玩家体验
+  - 剧本写作
+  - 迷宫RPG叙事
+  - 角色选角与分镜
 - name: 前泽圭一
   slug: maezawa-keiichi
   kind: person
   interviews:
-    entries: 6
+    entries: 7
     spoken_in: 6
     columns: 0
     first: '2022'
@@ -1883,7 +1737,7 @@
   kind: person
   interviews:
     entries: 4
-    spoken_in: 3
+    spoken_in: 4
     columns: 0
     first: '2010'
     last: '2011'
@@ -1944,19 +1798,29 @@
   slug: john-hanke
   kind: person
   interviews:
-    entries: 3
-    spoken_in: 1
+    entries: 5
+    spoken_in: 3
     columns: 0
-    first: '2018'
+    first: '2015'
     last: '2018'
-  summary: 现有材料中没有约翰·汉克的游戏署名记录，也没有其本人发言的原文摘录。关于他的信息仅见于一篇发布会报道，其中提到发布会由株式会社宝可梦代表董事社长石原恒和致辞，并由监制大森滋宣布新作，未出现约翰·汉克本人的发言或具体职责。[1]
+  summary: 约翰·汉克是 Niantic 创始人兼 CEO，主导开发了以现实世界地图与 AR 技术为舞台的《Pokémon GO》 [1][2]。2015 年 9 月他与石原恒和、增田顺一、宫本茂在东京联合发布该企划，将 2014 年 Google 地图愚人节《宝可梦挑战赛》的创意延伸为历时两年筹备的全球化位置信息游戏 [1]。在 2016 年爆红后的专访中，他明确指出《Pokémon GO》的核心用意并非让玩家困守屏幕，而是借助宝可梦激励人们走出家门步行探索、在现实生活中结识同好 [2]。
   citations:
   - n: 1
-    post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
-    title: 《宝可梦 探险寻宝》与《Let's Go！皮卡丘·伊布》新作发布会现场深度全记录与主创访谈
-    date: '2018-05-30'
-    publication: Gamer.ne.jp
-    detail: 据该篇报道，发布会由石原恒和致辞、大森滋宣布新作，未提及约翰·汉克。
+    post: 2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference
+    title: GAME Watch 2015：《Pokémon GO》东京新事业发布会实录——石原恒和、约翰·汉克、增田顺一与宫本茂联袂揭晓
+    date: '2015-09-10'
+    publication: GAME Watch
+    detail: 出席东京新事业发布会，与石原恒和、增田顺一、宫本茂共同揭晓《Pokémon GO》。
+  - n: 2
+    post: 2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke
+    title: Business Insider 2016：专访 Niantic CEO 约翰·汉克——《Pokémon GO》现象级爆红背后的三大目标、脱离谷歌与宝可梦合作内幕
+    date: '2016-07-11'
+    publication: Business Insider
+    detail: 阐述《Pokémon GO》脱离谷歌独立研发的背景及促成现实步行社交的核心目标。
+  expertise:
+  - 位置信息游戏
+  - AR 现实交互
+  - 跨国项目合作
 - name: 小野寺瞬
   slug: onodera-shun
   kind: person
@@ -1966,6 +1830,19 @@
     columns: 0
     first: '2023'
     last: '2023'
+  credits:
+    games: 5
+    core_games: 5
+    span: 2019–2025
+    line: 署名 5 作，2019–2025：美术 5 作（2019–2025）、总监/制作人 2 作（2023–2025）；2022 年《宝可梦传说 阿尔宙斯》起任组长（Pokémon 3D Modeling / Pokémon Character Modeling），2023 年《宝可梦 朱·紫 零之秘宝》起任部门总监（Pokémon 3D Modeling / Project Director）。
+    expertise:
+    - 美术
+    - 总监/制作人
+    categories:
+    - cat: 美术
+      games: 5
+    - cat: 总监/制作人
+      games: 2
   summary: 小野寺瞬在《宝可梦 朱·紫》中担任建模负责人，负责以GAME FREAK提供的设定资料和动作指示书为基础制作宝可梦3D模型，并与动作组、绑定师、动画师保持高频沟通 [1]。他参与关节追加、面部表情规格变更等工作，将原本用纹理滚动表现的表情改为关节动画 [1]。他还为动画师制作表情预设以避免风格差异，并研究用关节还原贴图表情的可行程度 [2]。在着色器机关方面，他所在模型组再现设定资料中的发光与粒子机关，并特意开放全部参数供动画师微调 [3]。他关注可动范围、干涉范围与动作数量之间的平衡，并与GAME FREAK共同寻找现实的落脚点 [3]。
   citations:
   - n: 1
@@ -1987,6 +1864,8 @@
     publication: CGWORLD.jp
     detail: 模型组再现设定资料中的发光与粒子机关，并特意开放全部参数供动画师微调。
   expertise:
+  - 美术
+  - 总监/制作人
   - 3D建模
   - 宝可梦模型
   - 关节设计
@@ -2002,6 +1881,16 @@
     columns: 0
     first: '2023'
     last: '2023'
+  credits:
+    games: 10
+    core_games: 6
+    span: 2011–2025
+    line: 署名 10 作（核心 6 作），2011–2025：美术 10 作（2011–2025）；2023 年《宝可梦 朱·紫 零之秘宝》起任组长（Pokémon 3D Modeling / Pokémon Character Motion）。
+    expertise:
+    - 美术
+    categories:
+    - cat: 美术
+      games: 10
   summary: 在株式会社宝可梦（Creatures）负责《宝可梦》系列宝可梦3D资产与动作制作的管理和指导，参与《宝可梦 剑·盾》之后的系列作品 [1]。工作涵盖宝可梦动作的方向确认、生态与性格表现的推敲，以及关节可动范围等设定磨合 [1]。在制作中重视统一风格，限制动画师直接操作关节的自由度，并注意镜头切换与360度观感下的动作整合性 [2]。对传说宝可梦、机械特征宝可梦等设定复杂或可动范围受限的对象，需在理解设定的前提下制作 [3]。与各合作公司动画师不直接沟通，而是通过各公司负责人统括并保持密切沟通 [3]。
   citations:
   - n: 1
@@ -2023,6 +1912,7 @@
     publication: CGWORLD.jp
     detail: 不与合作公司动画师直接沟通，由各公司负责人统括并密切沟通。
   expertise:
+  - 美术
   - 宝可梦3D资产
   - 动作制作
   - 动画指导
@@ -2072,6 +1962,16 @@
     columns: 0
     first: '2026'
     last: '2026'
+  credits:
+    games: 7
+    core_games: 7
+    span: 2017–2026
+    line: 署名 7 作，2017–2026：程序 7 作（2017–2026）；2022 年《宝可梦传说 阿尔宙斯》起任组长（System Programming Section / Pokémon Battle System Team）。
+    expertise:
+    - 程序
+    categories:
+    - cat: 程序
+      games: 7
   summary: 宗像快是GAME FREAK研究开发部「宝可梦・战斗系统团队」的程序员，据4Gamer.net报道，他自2016年入职后从《宝可梦 究极之日・究极之月》起参与系列开发，目前担任该团队首席程序员，并负责与演示场景及招式演出相关的时间轴程序[3]。他在演讲中把宝可梦对战的特征归纳为设定数据繁多、被动技能需要复杂的处理顺序控制、以及对战中参数动态变化三点[1]。他所在的团队参与所有宝可梦项目，为对战及宝可梦部分的实现提供支持，以在系统高度复杂的情况下保证品质[1]。据电Fami Nico Gamer报道，他与小幡敏宏在CEDEC 2026讲述了原本以扩展前作方式构建的战斗系统如何以《太阳／月亮》为契机走向全面重构[2]。
   citations:
   - n: 1
@@ -2093,6 +1993,7 @@
     publication: 4Gamer.net
     detail: 据该篇报道，他2016年入职，任团队首席程序员，负责时间轴程序
   expertise:
+  - 程序
   - 战斗系统
   - 对战逻辑
   - 时间轴程序
@@ -2154,8 +2055,8 @@
   slug: watanabe-tetsuya
   kind: person
   interviews:
-    entries: 7
-    spoken_in: 7
+    entries: 8
+    spoken_in: 8
     columns: 0
     first: '1996'
     last: '2019'
@@ -2185,53 +2086,65 @@
       games: 3
     - cat: 本地化/海外QA
       games: 1
-  summary: 渡边哲也长期在 GAME FREAK 担任程序工作，并逐步承担程序组负责人、部门总监与总监/制作人等职责。他参与《宝可梦》系列时重视在硬件限制下实现更多内容，曾表示不愿以「因为是 Game Boy 做到这种程度就行」妥协 [2]。在《金／银》中，他提到彩色化后需在城镇入口等环节处理地图与宝可梦数据的读取，让玩家察觉不到切换 [3]。他也参与公司内部新制度「GEAR」的说明，该制度允许员工提出企划并在获得赞同后用 3 个月制作试作 [5]。
+  summary: 渡边哲也 1994 年入职 GAME FREAK，从《宝可梦 红·绿》底层程序起步，历任主程序、程序总监、开发本部长与总制作人，署名覆盖 56 部作品 [1][6]。初代开发中他负责 Super Game Boy 配色、部分招式特效及正收益老虎机等细节，立志不以“只是 Game Boy”为借口妥协品质；在《金·银》彩色化时则设计关卡缓冲读取，令城镇屋顶换色切换毫无察觉 [2][3][4]。此后他一方面在《火红·叶绿》攻克前情回顾与无线适配器等硬核难题，另一方面统管开发一部与二部，力推内部提案制度 GEAR Project 鼓励员工实现原创构想 [5][6][7]。
   citations:
   - n: 1
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
     title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
     date: '1996-04-05'
     publication: ポケットモンスター図鑑
-    detail: 谈到宝可梦改名机制，只有原本的父母（玩家）才能更改名字。
+    detail: 谈及初代“亲名”与姓名鉴定师设定背后的玩家情感考量。
   - n: 2
+    post: 1998-06-13-interview-gamefreak-1998-06-tetsuya-watanabe
+    title: GAME FREAK 官网 1998：皮卡丘特派记者专访渡边哲也——Super Game Boy 配色、招式特效与老虎机正收益秘密
+    date: '1998-06-13'
+    publication: GAME FREAK 官方网站
+    detail: 专访中披露负责 Super Game Boy 配色、十万伏特等招式演出及老虎机正收益设定。
+  - n: 3
     post: 2000-07-01-interview-nom-genesis-gamefreak
     title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
     date: '2000-07-01'
     publication: 『ポケットモンスター』を生んだ男たち
-    detail: 称初代开发靠蛮力硬撑，不愿以 Game Boy 规格妥协。
-  - n: 3
+    detail: 表明不向 Game Boy 机能妥协、立志做出超越 SFC 品质的工程态度。
+  - n: 4
     post: 2000-07-01-interview-nom-gold-silver-gamefreak
     title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
     date: '2000-07-01'
     publication: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
-    detail: 说明彩色化后需在城镇入口读取下一城镇图形与宝可梦数据。
-  - n: 4
+    detail: 解析《金·银》彩色化后借由城镇入口关卡无缝预载地图与屋顶色板的技巧。
+  - n: 5
     post: 2004-03-21-scan-ndream-108-frlg-developer-interview
     title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
     date: '2004-03-21'
     publication: Nintendo DREAM
-    detail: 提到《红宝石·蓝宝石》起程序语言由汇编改为 C 语言。
-  - n: 5
+    detail: 回顾以程序组长身份攻克“前情回顾”存档开销与无线适配器适配的经过。
+  - n: 6
     post: 2013-10-08-interview-4gamer-2013-solitiba
     title: 4Gamer.net 2013：Game Freak杉森建与渡边哲也谈原点回归与自主发行
     date: '2013-10-08'
     publication: 4Gamer.net
-    detail: 说明公司内部 GEAR 制度：3 人赞同可用 3 个月制作试作。
+    detail: 与杉森建详解内部原创孵化制度 GEAR Project 的三个月试作与评审机制。
+  - n: 7
+    post: 2019-12-11-interview-gamefreak-recruit-message-watanabe
+    title: GAME FREAK 开发负责人寄语（2019，渡边哲也）：做出只有 GAME FREAK 才能做出的东西
+    date: '2019-12-11'
+    publication: Game Freak 採用情報
+    detail: 以开发本部长身份阐明统筹双开发部、不画地自限打造独创作品的理念。
   expertise:
   - 程序
   - 美术
   - 总监/制作人
-  - 企划
-  - 硬件适配
+  - 程序总监
+  - GEAR 企划与开发管理
 - name: 西田敦子
   slug: nishida-atsuko
   kind: person
   interviews:
-    entries: 4
-    spoken_in: 4
+    entries: 9
+    spoken_in: 6
     columns: 0
     first: '1996'
-    last: '2018'
+    last: '2021'
   credits:
     games: 29
     core_games: 20
@@ -2242,36 +2155,42 @@
     categories:
     - cat: 美术
       games: 29
-  summary: 西田敦子长期在 GAME FREAK 担任美术，署名作品覆盖 1996 至 2025 年。她参与宝可梦的角色设计，包括皮卡丘、雷丘、妙蛙种子、小火龙与杰尼龟等，并说明设计常从最终形态倒推 [3]。她以点阵直接在电脑屏幕上作画，注重减少部件数量、只添加一个特征性部件 [2][3]。她认为属性会影响设计方向，如超能力属性需营造神秘氛围，妖精属性则用柔和温馨、现实中不存在的颜色表现 [2]。她也提到自己绘制非本人设计的宝可梦时，眼睛间距等习惯会不自觉流露 [2]。
+  summary: 西田敦子自初代《宝可梦 红·绿》起长期担任宝可梦角色设计与插画绘制，署名作品横跨 1996 至 2025 年，参与创作了皮卡丘、雷丘、妙蛙种子、小火龙、杰尼龟与仙子伊布等经典宝可梦 [1][3][4]。她回忆皮卡丘原为满足“电属性且进化两次”规格而设计，最初偏近普通鼠兔与大福饼质感，后应西野弘二“更可爱”的请求反复打磨定型，且原本在雷丘之后还构思过名为“戈洛丘”的进化形态 [2][3][4]。在方法上，她习惯直接在电脑屏幕上以点阵作画、从最终形态倒推并精简部件，同时依属性赋予独特的色彩气质 [4]。
   citations:
   - n: 1
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
     title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
     date: '1996-04-05'
     publication: ポケットモンスター図鑑
-    detail: 称怪兽的帅气是后来才明白，小时候讨厌坏蛋、更喜欢英雄。
+    detail: 初代开发访谈中回忆以偏爱可爱与英雄视角切入怪兽设计。
   - n: 2
+    post: 1998-01-21-interview-gamefreak-1998-01-atsuko-nishida
+    title: GAME FREAK 官网 1998：皮卡丘特派记者专访西田敦子——皮卡丘“变可爱”的诞生秘话与初代角色设计
+    date: '1998-01-21'
+    publication: GAME FREAK 官方网站
+    detail: 亲述因西野弘二请求而把皮卡丘改得更可爱的幕后及电气袋设定由来。
+  - n: 3
+    post: 2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa
+    title: 株式会社宝可梦 官方网站 2018：皮卡丘诞生秘话——杉森建、西野弘二、西田敦子访谈
+    date: '2018-05-02'
+    publication: 株式会社宝可梦 官方网站
+    detail: 披露“电属性、两段进化”原始需求、未采用进化“戈洛丘”及命名语感。
+  - n: 4
     post: 2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design
     title: FUN'S PROJECT 独家对谈：皮卡丘之母西田敦子 × 中川翔子角色设计特辑——从大福饼、松鼠颊囊到点阵原画与女性创作者心得
     date: '2018-06-25'
     publication: DNP 大日本印刷 FUN'S PROJECT
-    detail: 谈妖精属性委托时先想到小叮当式形象，并选择柔和温馨的色彩。
-  - n: 3
-    post: 2018-07-26-interview-creators-of-pikachu
-    title: '[访谈翻译] 宝可梦官方专访：皮卡丘诞生秘辛 —— 专访杉森建、西田敦子与西野弘二'
-    date: '2018-07-26'
-    publication: Pokemon.com 官方特辑
-    detail: 说皮卡丘名字取自「皮卡」的光闪烁拟声与发音好听的「丘」。
+    detail: 与中川翔子详谈大福饼与松鼠颊囊灵感、点阵精简法则及仙子伊布设计。
   expertise:
   - 美术
   - 宝可梦设计
-  - 角色设计
-  - 属性表现
+  - 点阵原画
+  - 角色与卡牌插画
 - name: 三浦昌幸
   slug: miura-masayuki
   kind: person
   interviews:
-    entries: 2
+    entries: 3
     spoken_in: 2
     columns: 0
     first: '2001'
@@ -2300,11 +2219,11 @@
   slug: hayashibara-megumi
   kind: person
   interviews:
-    entries: 3
-    spoken_in: 2
+    entries: 9
+    spoken_in: 8
     columns: 0
-    first: '2008'
-    last: '2008'
+    first: '1998'
+    last: '2019'
   summary: 林原惠美在动画版《宝可梦》中担纲火箭队武藏、小次郎与喵喵的配音，据首藤刚志报道，她在开播誓师酒会上与三木真一郎、犬山犬子一同展现出斗志昂扬的气场[2]。据同一报道，火箭队三人组是动画原创的固定班底角色，拥有复杂身世与鲜明性格，承担着让成年观众也能品味人生滋味的叙事功能[2]。给出的材料未记录她在游戏制作名单中的署名。
   citations:
   - n: 2
@@ -2321,11 +2240,11 @@
   slug: miki-shinichiro
   kind: person
   interviews:
-    entries: 4
-    spoken_in: 4
+    entries: 6
+    spoken_in: 6
     columns: 0
-    first: '2008'
-    last: '2010'
+    first: '1998'
+    last: '2019'
   summary: 三木真一郎在动画版《宝可梦》中为火箭队的小次郎配音，属于动画配音领域，制作名单中无游戏署名记录。据访谈报道，他与林原惠美、犬山犬子三人被首藤刚志视为火箭队这一原创铁三角的配音担当，其斗志昂扬的气场在开播誓师酒会上留下深刻印象 [2]。据同一系列访谈报道，火箭队承担着为成年观众呈现沧桑离合与荒诞幽默的功能，是让作品超越幼教片层次的重要角色群 [2]。
   citations:
   - n: 2
@@ -2342,11 +2261,11 @@
   slug: inuyama-inuko
   kind: person
   interviews:
-    entries: 4
-    spoken_in: 4
+    entries: 6
+    spoken_in: 6
     columns: 0
-    first: '2008'
-    last: '2010'
+    first: '1998'
+    last: '2019'
   credits:
     games: 3
     core_games: 1
@@ -2410,8 +2329,8 @@
   slug: james-turner
   kind: person
   interviews:
-    entries: 3
-    spoken_in: 2
+    entries: 6
+    spoken_in: 4
     columns: 2
     first: '2015'
     last: '2019'
@@ -2472,11 +2391,11 @@
   slug: taya-masao
   kind: person
   interviews:
-    entries: 4
-    spoken_in: 4
+    entries: 3
+    spoken_in: 3
     columns: 0
     first: '2011'
-    last: '2017'
+    last: '2016'
   credits:
     games: 12
     core_games: 12
@@ -2678,8 +2597,8 @@
   slug: k-k
   kind: person
   interviews:
-    entries: 3
-    spoken_in: 3
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2017'
     last: '2024'
@@ -2862,7 +2781,7 @@
   kind: person
   interviews:
     entries: 2
-    spoken_in: 1
+    spoken_in: 2
     columns: 0
     first: '2023'
     last: '2023'
@@ -2894,10 +2813,20 @@
   kind: person
   interviews:
     entries: 2
-    spoken_in: 1
+    spoken_in: 2
     columns: 0
     first: '2023'
     last: '2023'
+  credits:
+    games: 4
+    core_games: 4
+    span: 2022–2025
+    line: 署名 4 作，2022–2025：音乐 4 作（2022–2025）。
+    expertise:
+    - 音乐
+    categories:
+    - cat: 音乐
+      games: 4
   summary: 岩本翔以自由职业者身份参与《宝可梦传说 阿尔宙斯》和《宝可梦 朱·紫》的声音制作，属于声音设计领域[1]。据Fami通.com报道，他在CEDEC2023与一之濑刚、北村一树共同登台，讲解《宝可梦》世界的环境叫声与环境音制作[1]。据该报道，会议内容涵盖为不存在鸟、虫等一般生物的宝可梦世界制作环境音与作为环境音的叫声，以及开放世界化后环境音的高效实现方法[1]。据该报道，发表按环境叫声、环境音、效率化·最优化三个项目进行，并涉及各种调试与作业效率化的解说[1]。
   citations:
   - n: 1
@@ -2907,6 +2836,7 @@
     publication: Fami通.com
     detail: 据Fami通.com报道，他参与《宝可梦传说 阿尔宙斯》《宝可梦 朱·紫》声音制作，并在CEDEC2023登台讲解环境音。
   expertise:
+  - 音乐
   - 声音设计
   - 环境音
   - 环境叫声
@@ -2916,11 +2846,11 @@
   slug: miyamoto-shigeru
   kind: person
   interviews:
-    entries: 4
-    spoken_in: 3
+    entries: 9
+    spoken_in: 7
     columns: 3
     first: '1997'
-    last: '2013'
+    last: '2018'
   credits:
     games: 11
     core_games: 5
@@ -2933,31 +2863,36 @@
       games: 10
     - cat: 调试
       games: 1
-  summary: 宫本茂在《宝可梦 蓝》起以总监/制作人身份参与该系列，此前长期投入任天堂64与《马力欧64》等自家平台作品的制作 [2]。他提出把游戏分成两个版本，出发点不是提高同款销量，而是让拥有不同版本的兄弟姐妹各自持有独有内容并互相交流 [1][3]。他关注跨公司创作者在组织内难以按自己满意品质做游戏的处境，并参与推动任天堂以非中途录用的形式支持外部团队 [2]。他也设想用N64作品补充角色肖像与记忆容量，甚至认为仅做美化版宝可梦图鉴可能就足够 [1]。
+  summary: 宫本茂以任天堂制作人身份深度参与初代《宝可梦》立项与商业化成型，并署名至 2003 年的多款主机及衍生作品 [1][3]。他提出将初代拆分为《红》《绿》双版本的构想，初衷并非增加重复销量，而是让兄弟姐妹与朋友各自拥有独有宝可梦、从选购卡带那一刻起便开启交流 [1][3]。在《宝可梦随乐拍》项目中，他与岩田聪共同推动以非挖角方式扶持外部独立团队 Jack and Beans，并设想借助 N64 主机补足掌机在角色造型与容量上的局限 [1][2]。他亦在 2018 年田尻智传记漫画解说中肯定了田尻童年捕虫体验作为系列根源的价值 [4]。
   citations:
   - n: 1
     post: 1997-11-27-interview-glitterberri-spaceworld-pokemon2-en
     title: GlitterBerri（英译） 1997：宫本茂、田尻智、石原恒和谈《宝可梦2》
     date: '1997-11-27'
     publication: GlitterBerri
-    detail: 称自己尚未真正参与《宝可梦2》，因第一代发售后忙于任天堂64制作。
+    detail: 阐明建议拆分为双版本旨在促进交流，并构想以 N64 作品补足角色展示。
   - n: 2
     post: 1999-05-13-interview-hobonichi-1999-jack-and-beans-snap
     title: ほぼ日 1999：岩田聪、宫本茂与 Jack and Beans 团队谈《宝可梦随乐拍》的诞生
     date: '1999-05-13'
     publication: ほぼ日刊イトイ新聞「樹の上の秘密基地」第 5 弹
-    detail: 以任天堂情报开发部长身份谈Jack and Beans项目缘起与外部创作者处境。
+    detail: 回顾与岩田聪、糸井重里扶持外部开发团队完成《宝可梦随乐拍》的经过。
   - n: 3
-    post: 2013-05-29-interview-glitterberri-early-concept-art
-    title: GlitterBerri 2013：田尻智与杉森建谈宝可梦早期概念设计
-    date: '2013-05-29'
-    publication: GlitterBerri
-    detail: 再次说明分版本是为让兄弟姐妹各有独有内容并互相交流，非为提销量。
+    post: 2005-10-14-interview-famitsu-880-2005-ishihara-nakamura-miyamoto-pmd
+    title: 《周刊 Fami通》No.880（2005）：石原恒和 × 中村光一 × 宫本茂三人对谈——《宝可梦不可思议迷宫 青之救助队·赤之救助队》如何融合两大系列、双平台发售与让宝可梦开口说话
+    date: '2005-10-14'
+    publication: 週刊ファミ通 No.880
+    detail: 重述“游戏从在店里买下时便已开始”的初代双版本交流理念。
+  - n: 4
+    post: 2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto
+    title: 【署名寄语】宫本茂 2018：小学馆传记漫画《创造宝可梦的男人 田尻智》书末解说——游戏是动词，亦是志同道合的战友
+    date: '2018-05-16'
+    publication: 小学馆学习漫画特别篇《创造宝可梦的男人 田尻智》书末解说
+    detail: 撰文剖析田尻智町田捕虫童年如何孕育《宝可梦》，寄语年轻创作者走向户外。
   expertise:
   - 总监/制作人
-  - 版本设计
-  - 跨公司协作
-  - 平台开发
+  - 双版本交流构想
+  - 外部团队扶持
 - name: 蒂姆·拉里默
   slug: di-mu-la-li-mo
   kind: person
@@ -2985,6 +2920,21 @@
     columns: 0
     first: '2001'
     last: '2010'
+  credits:
+    games: 13
+    core_games: 1
+    span: 1999–2023
+    line: 署名 13 作（核心 1 作），1999–2023：总监/制作人 8 作（1999–2023）、管理/协调 3 作（2006–2012）；1999 年《宝可梦绘图方块（GBC，未发售）》起任总监/制作人（Director），2003 年《宝可梦圆形竞技场》起任部门总监（Card-e Supervisors）。
+    expertise:
+    - 总监/制作人
+    - 管理/协调
+    categories:
+    - cat: 总监/制作人
+      games: 8
+    - cat: 管理/协调
+      games: 3
+    - cat: 其他
+      games: 2
   summary: 入江胜义参与宝可梦卡牌e与卡牌e读取器的开发，涉及读取代码长度与读取边数的方案取舍，并说明e应用涵盖小游戏、短片、e工具等类型 [1]。他关注在e应用的动作表现上呈现宝可梦的动作，并把企划比作先提供玩具、再追加零件 [1]。在《宝可梦巡护员 光之轨迹》中，他自述为资历最老者，参与从DS发售时起的企划提出与概念讨论 [2]。他参与确定以触摸屏为前提，并经历套圈、网兜、泡泡等多种捕获方案的试作，最终形成一圈圈围住宝可梦的捕获方式 [2]。
   citations:
   - n: 1
@@ -3000,6 +2950,8 @@
     publication: Nintendo DREAM
     detail: 自述资历最老，参与巡护员企划提出与画圈捕获方案试作
   expertise:
+  - 总监/制作人
+  - 管理/协调
   - 卡牌读取
   - e应用
   - 触摸操作
@@ -3055,26 +3007,36 @@
   slug: chi-yu-zhuo-mei
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 4
+    spoken_in: 4
     columns: 0
     first: '2001'
-    last: '2001'
-  summary: 赤羽卓美在Creatures参与宝可梦卡牌游戏的企划与制作，并由此推动卡牌玩法向新阶段进化[1]。其专长集中在集换式卡牌游戏及其与硬件的结合，构想将数据以看不见的形式埋入卡牌，使卡牌拥有肉眼不可见的价值[1]。为实现这一构想，他与HAL研究所探讨透明墨水、热改写印刷面、磁性改变图案等技术，并最终采用奥林巴斯的技术[1]。在设备选择上，他倾向使用Game Boy Advance这类能普及到孩子中间的便携设备，而非连接电脑的设备[1]。
+    last: '2002'
+  summary: 赤羽卓美是 Creatures 宝可梦集换式卡牌游戏的核心企划与制作者，主导推动了卡牌玩法向软硬件联动演进 [1]。为赋予实体卡牌“肉眼不可见的价值”，他联合 HAL 研究所与奥林巴斯多方测试隐形存储技术，最终将点阵代码与 Game Boy Advance 结合推出《宝可梦卡牌e》 [1]。在长期赛事运营与环境规划上，他早年刻意避免成人赛事以保护中小学生按自身节奏消化玩法；随着初代玩家步入成年，他顺应世代更迭推动分层联赛体系与卡牌e“神秘大陆”系列规则调整 [2][3]。
   citations:
   - n: 1
     post: 2001-11-01-interview-nom-2001-pokemon-card-e-creatures
     title: N.O.M 2001年11月号：宝可梦卡牌e与卡牌e读取器开发者访谈
     date: '2001-11-01'
     publication: 任天堂官网「N.O.M」2001年11月号
-    detail: 从构想到实现约2年，在宝可梦卡牌neo推出前后项目开始运作。
+    detail: 详述赋予卡牌“看不见的价值”、联合 HAL 与奥林巴斯研发卡牌e读取器的经过。
+  - n: 2
+    post: 2002-09-05-scan-card-trainers-akabane-production-notes
+    title: 《Pokémon Card Trainers》赤羽卓美访谈与专栏：宝可梦卡牌 e 环境调整、谜之大陆与 GBA 新时代
+    date: '2002-09-05'
+    publication: 株式会社ポケモン／メディアファクトリー『Pokémon Card Trainers』Vol.15
+    detail: 阐明早年保护中小学生游玩节奏的赛事理念，以及因玩家成长转向分龄联赛的调整。
+  - n: 3
+    post: 2002-09-05-scan-card-trainers-deck-card-e-anatomy
+    title: 《Pokémon Card Trainers》宝可梦卡牌e系统与卡组解体新书特辑：赤羽卓美专访、e码迷你游戏与特殊能量机制解析
+    date: '2002-09-05'
+    publication: Pokémon Card Trainers Vol.14
+    detail: 解析宝可梦卡牌e系统机制与 GBA 新时代卡牌环境规划。
   expertise:
-  - 卡牌企划
-  - 集换式卡牌
-  - 卡牌数据化
-  - 硬件联动
-  - 技术选型
-- name: 久須美龍太
+  - 集换式卡牌设计
+  - 实体与硬件联动
+  - 赛事与环境调整
+- name: 久须美龙太
   slug: jiu-xu-mei-long-tai
   kind: person
   interviews:
@@ -3280,13 +3242,29 @@
   slug: matsumoto-rica
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 1
-    first: '2008'
+    first: '1998'
     last: '2008'
-  summary: 现有材料中没有松本梨香参与游戏开发的署名记录，也没有其本人发言的访谈摘录。
-  citations: []
+  summary: 松本梨香是日本资深声优、歌手与演员，在《宝可梦》电视动画及剧场版系列中长期为主角小智配音，并演唱经典主题曲。1998 年东宝剧场版首作《超梦的逆袭》官方小册子收录了其饰演小智的官方演职档案，记录她横跨动画配音、海外译制、舞台与唱片的多栖履历 [1]；首藤刚志动画创作手记亦在回顾《宝可梦》开播开机派对时提及主角一行声优班底的初建情景 [2]。
+  citations:
+  - n: 1
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+    title: 1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子：监修石原恒和首映寄语、1996诞生解说、故事导读与演职员全录
+    date: '1998-07-18'
+    publication: 東宝株式会社 劇場版『ポケットモンスター ミュウツーの逆襲／ピカチュウのなつやすみ』公式劇場パンフレット
+    detail: 东宝剧场版首作公式小册子收录其饰演小智的声优简介与履历。
+  - n: 2
+    post: 2008-04-23-interview-takeshi-shudo-pokemon-memoir-ch145
+    title: '[访谈翻译] 首藤刚志动画创作手记 第145回：在《宝可梦》的开机派对上……'
+    date: '2008-04-23'
+    publication: WEBアニメスタイル「シナリオえーだば創作術」
+    detail: 首藤刚志回顾《宝可梦》开播派对及主角组与火箭队声优阵容确立。
+  expertise:
+  - 动画配音
+  - 主题曲演唱
+  - 声优演艺
 - name: 武上纯希
   slug: takegami-junki
   kind: person
@@ -3313,10 +3291,10 @@
   slug: kawachimaru-takeshi
   kind: person
   interviews:
-    entries: 5
-    spoken_in: 4
+    entries: 10
+    spoken_in: 9
     columns: 0
-    first: '2009'
+    first: '2008'
     last: '2009'
   credits:
     games: 14
@@ -3331,48 +3309,52 @@
       games: 14
     - cat: 总监/制作人
       games: 2
-  summary: 川内丸武史在《宝可梦 白金》中负责决定游戏方向，将增田顺一提出的反物质、相对论等核心概念落实为视觉与玩法设计 [2][4]。他主导构建了与神奥地区相似却截然不同的毁坏的世界，通过天空明暗、植物与水流方向等差异让玩家感到身处对立世界 [2][4]。他也参与对战开拓区的设计，强调其规则、策略与培育方式不同于剧情流程，并希望借此创造家人朋友交流的契机 [2][4]。在开发方法上，他表示自己开工时脑中已有清晰的游戏构想，把构想变为现实的过程需要大量努力，而形成清晰印象是最具挑战的部分 [3]。他还加入了对战视频功能，以便了解世界各地玩家的玩法 [3]。
+  summary: 川内丸武史自《红宝石·蓝宝石》起长期在 GAME FREAK 担任企划，先后出任《宝可梦 白金》总监、《黑·白》企划总监及《Pokémon Champions》首席游戏设计师 [1][3][5]。执导《白金》时，他将增田顺一提出的反物质与粒子物理“CP 对称性破坏”概念落实为颠覆重力与视觉的“毁坏的世界”，并力主回归对战开拓区、增设双人合作挑战与全球对战视频上传功能 [1][4][5]。他认为掌机独有的专属归属感与宝可梦天然契合，并在开发《白金》中着重复盘前作遗憾以打磨出毫不雷同的新体验 [2][3]。
   citations:
   - n: 1
-    post: 2009-03-23-interview-gamepro-platinum-masuda-kawachimaru
-    title: GamePro 2009：增田顺一与河内丸武史谈《宝可梦 白金》
-    date: '2009-03-23'
-    publication: GamePro
-    detail: 说明《白金》中设计了骑拉帝纳作为帝牙卢卡与帕路奇亚的对立面，并以此构思剧情。
+    post: 2008-10-21-scan-ndream-2008-12-game-freak-interview
+    title: Nintendo DREAM 2008：GAME FREAK谈《宝可梦 白金》对战与世界
+    date: '2008-10-21'
+    publication: Nintendo DREAM
+    detail: 谈及《白金》力主加入对战开拓区并支持全设施双人挑战的意图。
   - n: 2
-    post: 2009-03-24-interview-g4tv-platinum-masuda-kawachimaru
-    title: G4TV 专访增田顺一与河内丸武史：解析《宝可梦 白金》粒子物理、反转世界与骑拉帝纳
-    date: '2009-03-24'
-    publication: Junichi Masuda & Takeshi Kawachimaru Talk 'Pokemon Platinum', Particle Physics, Bridges, And More!
-    detail: 自称是决定《白金》方向的人，把反物质、CP对称性破坏等概念用于毁坏的世界设计。
+    post: 2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru
+    title: IGN 2009：专访《宝可梦 白金》主创增田顺一与河内丸武史——从骑拉帝纳“反转世界”到“玩”的哲学与行星会议室
+    date: '2009-02-23'
+    publication: IGN
+    detail: 阐述掌机的个人专属归属感与 GTS 全球联机对宝可梦系列的意义。
   - n: 3
+    post: 2009-04-03-interview-gamasutra-2009-04-03-masuda-art-of-balance
+    title: Gamasutra 2009：平衡的艺术——增田顺一与河内丸武史谈《宝可梦》的复杂与简约
+    date: '2009-04-03'
+    publication: Gamasutra / Game Developer
+    detail: 回忆刚结束《钻·珍》便马不停蹄接手《白金》、复盘并实现未竟构想的过程。
+  - n: 4
     post: 2009-05-15-interview-nintendoaccion-199-masuda-kawachimaru-platinum
     title: Nintendo Acción No.199：增田顺一、河内丸武史谈《宝可梦 白金》
     date: '2009-05-15'
-    publication: Nintendo Acción N° 199「Hablamos con los creadores de Pokémon」
-    detail: 称《白金》开发时间与《钻石·珍珠》一样长，并加入对战视频功能。
-  - n: 4
+    publication: Nintendo Acción No.199
+    detail: 说明加入对战视频功能以观察全球玩家战术与玩法的考量。
+  - n: 5
     post: 2009-05-17-interview-g4tv-masuda-kawachimaru-platinum-particle-physics
     title: G4tv.com 2009：增田顺一与河内丸武史谈《宝可梦 白金》
     date: '2009-05-17'
     publication: G4tv.com
-    detail: 称自己为《白金》定方向，主导毁坏的世界与对战开拓区的设计。
+    detail: 详解以粒子物理 CP 破坏与反物质概念打造“毁坏的世界”的经过。
   expertise:
   - 企划
   - 总监/制作人
-  - 世界观设计
-  - 剧情设计
-  - 对战设施
-  - 玩法设计
+  - 对战设施与联机设计
+  - 世界观落地
 - name: 松岛贤二
   slug: matsushima-kenji
   kind: person
   interviews:
-    entries: 3
-    spoken_in: 3
+    entries: 5
+    spoken_in: 5
     columns: 2
     first: '2009'
-    last: '2010'
+    last: '2013'
   credits:
     games: 25
     core_games: 23
@@ -3395,42 +3377,54 @@
       games: 1
     - cat: 管理/协调
       games: 1
-  summary: 松岛贤二长期参与宝可梦系列的企划工作，并涉足美术、本地化与海外QA、总监/制作人等领域。在《心金·魂银》中，他作为企划成员参与剧本，并负责调整序盘城镇与开头流程的结构，让玩家更容易进入故事导入部分[1]。他关注玩家个性与游玩广度，认为让玩家派出多只宝可梦、同时操作3只，能体现个性并提升耐玩度[1]。在重制时，他重视补回原版因容量被砍掉的内容，如常青森林[1]。他也参与宝可梦命名工作，先寻找描述该宝可梦的词汇，再改写或添加词汇以确定名字[2]。
+  summary: 松岛贤二自 1996 年起长期在 GAME FREAK 担任企划与世界观设定，历任《金·银》关都剧本编写及《心金·魂银》企划组长，参与 25 部系列作品 [2][5]。他在《心金·魂银》重制时直面玩家“记忆会随时间不断美化”的挑战，既补回原版因容量删减的常青森林、重写优化序盘结构与触屏操作手感，也着力在地图原野中融入海浪与风车等环境音效 [1][2]。他从时拉比起便深度参与宝可梦背景设定与命名工作，先汇总设计师的基础设定、与杉森建商定后再反复组合贴切词汇敲定名称 [3][5]。
   citations:
   - n: 1
+    post: 2009-09-17-scan-famitsu-1085-hgss-morimoto-developers
+    title: 周刊Fami通 No.1085：《宝可梦 心金·魂银》GAME FREAK 开发者专访
+    date: '2009-09-17'
+    publication: 週刊ファミ通 No.1085
+    detail: 谈及重制必须超越被美化的童年记忆，并细致打磨触屏界面与原野环境音。
+  - n: 2
     post: 2009-09-21-scan-ndream-2009-11-hgss-developer-interview
     title: Nintendo DREAM 2009：心金·魂银 GAME FREAK 特别访谈
     date: '2009-09-21'
     publication: Nintendo DREAM
-    detail: 他提到《HG·SS》中改动序盘城镇与开头流程，并补回原版被砍的常青森林。
-  - n: 2
+    detail: 回顾早年与增田顺一通宵拟定《金·银》关都剧情及《心金·魂银》序盘重构。
+  - n: 3
     post: 2010-03-19-interview-gameinformer-masuda-morimoto-hgss
     title: '[访谈翻译] Game Informer 专访《心金·魂银》开发团队：增田顺一与森本茂树揭秘重制哲学与十周年进化'
     date: '2010-03-19'
     publication: Game Informer
-    detail: 他表示重现《金·银》剧情并增加阶段，命名时先找描述词汇再改写或添加。
-  - n: 3
+    detail: 说明依据设计草图敲定宝可梦设定、通过关键词组合完成命名的流程。
+  - n: 4
     post: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto
     title: 走入幕后对话 GAME FREAK 的宝可梦大师：《心金／魂银》十周年重塑·六位核心主创深度圆桌访谈
     date: '2010-03-31'
     publication: Go Behind the Scenes with the Pokémon Masters at GAME FREAK, inc.!
-    detail: 他称宝可梦世界独特之处在于宝可梦的鲜活生命力，并提到从动画获得灵感。
+    detail: 强调捕捉、培育与对战核心不变，但为多元玩法风格拓展体验路径。
+  - n: 5
+    post: 2013-07-05-interview-staff-diary
+    title: '[访谈翻译] GAME FREAK STAFF 日记'
+    date: '2013-07-05'
+    publication: GAME FREAK STAFF 日记
+    detail: 在官方日记中自述从时拉比起负责设定、自《红蓝宝石》全面投入系列。
   expertise:
   - 企划
   - 美术
   - 本地化/海外QA
-  - 剧本
-  - 游戏设计
+  - 剧情与世界观设定
   - 宝可梦命名
+  - 重制流程打磨
 - name: 田上怜子
   slug: tian-shang-lian-zi
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 0
+    entries: 2
+    spoken_in: 2
     columns: 0
-    first: null
-    last: null
+    first: '2010'
+    last: '2010'
   credits:
     games: 5
     core_games: 5
@@ -3445,6 +3439,22 @@
       games: 1
   expertise:
   - 美术
+  - 宝可梦设计
+  - 昆虫与自然生态取材
+  summary: 田上怜子曾在 GAME FREAK 担任图形与宝可梦设计师，在 2008 至 2014 年间署名 5 部系列作品，于《宝可梦 黑·白》中负责设计了藤藤蛇、豆豆鸽与虫宝包等约 10 只宝可梦 [1][2]。她善于从动物图鉴、生态节目与昆虫习性中寻找灵感——以卷叶象鼻虫为原型构思虫宝包，受“形似常春藤的蛇”启发创作藤藤蛇，并刻意保留蛇类微带距离感的特质与宛如置身冬宫博物馆般的高雅气质 [2]。
+  citations:
+  - n: 1
+    post: 2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers
+    title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+    date: '2010-09-10'
+    publication: Pokémon Pia / PokeBeach 英译
+    detail: 据 PokeBeach 英译转译记录其负责藤藤蛇、豆豆鸽、虫宝包等约 10 只宝可梦的经过。
+  - n: 2
+    post: 2010-09-10-scan-pokepia-2010-designers-roundtable
+    title: 《宝可梦 Pia》（2010）：GAME FREAK 四位设计师座谈——《宝可梦的画法》
+    date: '2010-09-10'
+    publication: PIA MOOK『ポケモンぴあ』
+    detail: 《宝可梦 Pia》原刊扫描全文中详述藤藤蛇的图鉴灵感、虫宝包原型与美术馆气质设想。
 - name: 后藤宏典
   slug: hou-teng-hong-dian
   kind: person
@@ -3485,7 +3495,7 @@
   slug: nakatsui-yu
   kind: person
   interviews:
-    entries: 3
+    entries: 4
     spoken_in: 2
     columns: 0
     first: '2008'
@@ -3555,8 +3565,8 @@
   slug: adachi-minako
   kind: person
   interviews:
-    entries: 3
-    spoken_in: 3
+    entries: 4
+    spoken_in: 4
     columns: 0
     first: '2010'
     last: '2014'
@@ -3600,11 +3610,11 @@
   slug: hirobe-keita
   kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2014'
+    last: '2014'
   credits:
     games: 13
     core_games: 9
@@ -3619,6 +3629,16 @@
       games: 1
   expertise:
   - 总监/制作人
+  - 全球同步发售统筹
+  - 跨国项目管理
+  summary: 廣部圭太长期任职于株式会社宝可梦，署名覆盖 13 部作品，早年隶属社长室统筹《宝可梦 X·Y》史上首次全球同步发售项目管理，近年出任《宝可梦集换式卡牌游戏 Pocket》制作人 [1]。他在 2014 年专访中回顾，自发售前两年起便作为各部门与海外据点之间的协调中枢，将游戏本体、全球同步宣发（自 2013 年 1 月 Pokémon Direct 起）、集换式卡牌与动画等庞大周边排期梳理成切实可行的全球同步方案 [1]。
+  citations:
+  - n: 1
+    post: 2014-05-01-interview-tpc-global-business-hirobe
+    title: 宝可梦公司 招聘信息 2014：广部圭太谈全球同步发售
+    date: '2014-05-01'
+    publication: 宝可梦公司 招聘信息
+    detail: 详述提前两年统筹《X·Y》全球同步发售与多语种宣传、卡牌、动画联动排期的经过。
 - name: T.W.
   slug: t-w
   kind: person
@@ -3711,11 +3731,35 @@
   slug: yokoi-gunpei
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 0
+    entries: 3
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2018'
+    last: '2018'
+  summary: 横井军平是任天堂传奇硬件设计师与开发第一部部长，缔造了孕育《宝可梦》的掌机平台 Game Boy 及其联机通信线生态 [1]。站内多篇创世史料与宫本茂、石原恒和的回顾均指出，1989 年春季 Game Boy 的问世与通信联机设计，直接激发了田尻智“以通信线交换怪兽”的灵感原点 [1][2][3]。
+  citations:
+  - n: 1
+    post: 2000-12-10-scan-pokemon-story-chinese-genesis
+    title: 《口袋中的秘密 POKEMON STORY》（日经BP原著／《口袋迷》十周年中文选译本）：宝可梦创世与集换式卡牌崛起纪实
+    date: '2000-12-10'
+    publication: 日经BP社《ポケモン・ストーリー》
+    detail: 记述 1989 年 Game Boy 与联机通信线催生《胶囊怪兽》企划的历史背景。
+  - n: 2
+    post: 2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto
+    title: 【署名寄语】宫本茂 2018：小学馆传记漫画《创造宝可梦的男人 田尻智》书末解说——游戏是动词，亦是志同道合的战友
+    date: '2018-05-16'
+    publication: 小学馆学习漫画特别篇《创造宝可梦的男人 田尻智》书末解说
+    detail: 宫本茂在田尻智传记漫画解说中回溯初代开发时代任天堂的创作土壤。
+  - n: 3
+    post: 2021-10-20-scan-switch-2021-ishihara-ochiai-future
+    title: 《SWITCH》宝可梦25周年特别对谈：石原恒和 × 落合阳一「娱乐的未来」
+    date: '2021-10-20'
+    publication: SWITCH Vol.39 No.11
+    detail: 石原恒和与落合阳一对谈中追溯任天堂硬件与交互娱乐的演进脉络。
+  expertise:
+  - 硬件设计哲学
+  - Game Boy 缔造
+  - 成熟技术的水平思考
 - name: M.O.
   slug: m-o
   kind: person
@@ -3796,7 +3840,7 @@
   slug: shi-jia-chun-zi
   kind: person
   interviews:
-    entries: 2
+    entries: 3
     spoken_in: 2
     columns: 0
     first: '2017'
@@ -3839,8 +3883,8 @@
   slug: zhong-guang-jian-wu
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2017'
     last: '2017'
@@ -3878,8 +3922,8 @@
   slug: tian-you-gui
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2017'
     last: '2017'
@@ -4291,13 +4335,28 @@
   slug: kobayashi-sachiko
   kind: person
   interviews:
-    entries: 2
-    spoken_in: 1
+    entries: 3
+    spoken_in: 2
     columns: 0
-    first: '2009'
+    first: '1998'
     last: '2009'
-  summary: 现有材料中没有小林幸子的游戏制作署名记录，也没有其本人发言的原文摘录。
-  citations: []
+  summary: 小林幸子是日本知名歌手与演员，在 1998 年宝可梦首部剧场版电影《超梦的逆袭》中担纲客串角色波伊杰的配音，并献唱片尾主题曲《与风同行》 [1]。东宝公式剧场小册子完整收录了她的演职简介与代表作记录，其后亦在相关剧场版与媒体回顾文章中被提及 [1][2]。
+  citations:
+  - n: 1
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+    title: 1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子：监修石原恒和首映寄语、1996诞生解说、故事导读与演职员全录
+    date: '1998-07-18'
+    publication: 東宝株式会社 劇場版『ポケットモンスター ミュウツーの逆襲／ピカチュウのなつやすみ』公式劇場パンフレット
+    detail: 公式剧场小册子记载其为《超梦的逆袭》波伊杰配音并演唱片尾曲《与风同行》。
+  - n: 2
+    post: 2009-12-09-interview-takeshi-shudo-pokemon-memoir-ch205
+    title: '[访谈翻译] 首藤刚志动画创作手记 第205回：“其实只是想出风头”'
+    date: '2009-12-09'
+    publication: WEBアニメスタイル「シナリオえーだば創作術」
+    detail: 首藤刚志回忆录在回顾早期剧场版制作脉络时提及相关演职背景。
+  expertise:
+  - 剧场版主题曲演唱
+  - 客串配音
 - name: 大洞翔一
   slug: da-dong-xiang-yi
   kind: person
@@ -4307,6 +4366,20 @@
     columns: 0
     first: '2020'
     last: '2021'
+  credits:
+    games: 19
+    core_games: 10
+    span: 2011–2026
+    line: 署名 19 作（核心 10 作），2011–2026：美术 2 作（2019–2021）、管理/协调 1 作（2026）。
+    expertise:
+    - 美术
+    categories:
+    - cat: 特别感谢
+      games: 16
+    - cat: 美术
+      games: 2
+    - cat: 管理/协调
+      games: 1
   summary: 大洞翔一作为执行董事负责宣传策划部，统管自有媒体运营以及游戏和应用的推广 [1]。其经手领域包括官方网站、SNS、YouTube频道、地面电视节目等自有媒体，并推动开设面向亚洲地区的TikTok官方账号 [1]。在游戏推广上，他从全球展开的基本概念制定到年度具体日程与单个企划的实施和反馈运用，参与全过程 [1]。他强调推广的目标是让尽可能多的人觉得“想试试”，并创造出实际游玩时能获得最高乐趣的环境 [1]。他还提到在传达信息与保留游戏体验之间需要保持平衡感，由不同价值观和优势的成员彻底交换意见、在摩擦中反复思考来推进 [1]。
   citations:
   - n: 1
@@ -4322,6 +4395,7 @@
     publication: NewsPicks Brand Design
     detail: 称公司约300名员工却有30个左右部门，部门构成与负责高管不断变化。
   expertise:
+  - 美术
   - 宣传策划
   - 自有媒体运营
   - 游戏推广
@@ -4336,14 +4410,30 @@
     columns: 0
     first: '2021'
     last: '2021'
-  summary: 今村啓太在制作名单中没有游戏署名记录。他在访谈中提及自己以前在经济产业省工作 [1]。现有材料只包含这一条本人发言，未涉及其经手的开发领域、做事方法或具体观点，因此无法概括其开发专长。
+  credits:
+    games: 3
+    core_games: 3
+    span: 2021–2022
+    line: 署名 3 作，2021–2022：管理/协调 2 作（2022）。
+    expertise:
+    - 管理/协调
+    categories:
+    - cat: 管理/协调
+      games: 2
+    - cat: 特别感谢
+      games: 1
+  summary: 今村啓太原任职于日本经济产业省，后因认同株式会社宝可梦作为非上市企业能够不受短期季度业绩束缚、专注打磨单一品牌的长期主义文化而跨界加入，在《晶灿钻石·明亮珍珠》《宝可梦传说 阿尔宙斯》《宝可梦 朱·紫》中担任制作协调与项目协力 [1]。在 NewsPicks 专访中，他与大洞翔一共同探讨了公司如何通过跨部门轮岗培养员工“应对变化的能力” [1]。
   citations:
   - n: 1
     post: 2021-11-29-interview-newspicks-pokemon-job-rotation
     title: ㈱宝可梦式轮岗机制带来的“应对变化的能力”是什么
     date: '2021-11-29'
     publication: NewsPicks Brand Design
-    detail: 本人称以前在经济产业省工作。
+    detail: 讲述从经济产业省转战株式会社宝可梦的三大动因及轮岗机制体会。
+  expertise:
+  - 管理/协调
+  - 跨部门轮岗
+  - 长远品牌经营
 - name: 松本理恵
   slug: matsumoto-rie
   kind: person
@@ -4713,6 +4803,18 @@
     columns: 0
     first: '2026'
     last: '2026'
+  credits:
+    games: 4
+    core_games: 4
+    span: 2022–2025
+    line: 署名 4 作，2022–2025：程序 3 作（2022–2025）。
+    expertise:
+    - 程序
+    categories:
+    - cat: 程序
+      games: 3
+    - cat: 其他
+      games: 1
   summary: 髙山玲央名在 GAME FREAK 研究开发部环境组任职，横向参与《宝可梦》系列开发的 CI/CD 构建与工具开发 [1]。其工作涉及将《宝可梦》系列开发的 CI/CD 构建环境从公有云虚拟机迁移到 Windows 容器与 Kubernetes [1]。他关注迁移的经过、课题与成果，并指出 Windows 容器实践案例并不多，希望讲演能作为参考 [1]。目前主要负责开发基础设施的服务水平改善、安全强化和成本优化 [1]。
   citations:
   - n: 1
@@ -4722,6 +4824,7 @@
     publication: CEDEC 2026 講演資料
     detail: 2020 年作为构建工程师入职 GAME FREAK，横向参与《宝可梦》系列 CI/CD 构建与工具开发。
   expertise:
+  - 程序
   - CI/CD 构建
   - 开发基础设施
   - Windows 容器
@@ -4817,6 +4920,17 @@
     columns: 0
     first: '2017'
     last: '2023'
+  credits:
+    games: 3
+    core_games: 2
+    span: 2022–2023
+    line: 署名 3 作（核心 2 作），2022–2023：企划 1 作（2023）。
+    expertise: []
+    categories:
+    - cat: 特别感谢
+      games: 2
+    - cat: 企划
+      games: 1
   summary: 寺田佑贵在移动应用游戏部门负责已上线游戏的研发迭代与全球营销统筹，并参与新作孵化 [4]。他曾在Pokémon GO推进室工作，后调至商品部负责宝可梦中心与宝可梦商店所售商品的企划与制作，提出「墨绘列传系列」[2]。他具备大学院电子信息与计算机系统的背景，能以技术语言与开发团队沟通 [1]。他还以兼任形式加入经营企划部数据战略团队，从数据关联中提炼洞见并俯瞰整体商业大盘 [4]。在《Pokémon Sleep》相关工作中，他参与说明睡眠类型与属性的对应及「Pokémon GO Plus +」的联动设计 [3]。
   citations:
   - n: 1
@@ -4938,6 +5052,18 @@
     columns: 0
     first: '2017'
     last: '2022'
+  credits:
+    games: 3
+    core_games: 2
+    span: 2017–2019
+    line: 署名 3 作（核心 2 作），2017–2019：管理/协调 2 作（2018–2019）、美术 1 作（2017）。
+    expertise:
+    - 管理/协调
+    categories:
+    - cat: 管理/协调
+      games: 2
+    - cat: 美术
+      games: 1
   summary: 小岛彬在宝可梦公司先后经历三个部门，最初负责面向日本国内流通与零售法人的营业企划，之后转向面对游戏开发公司，目前负责东南亚市场 [2]。他参与统筹游戏卡带与集换式卡牌的销售战略，并跟进大型商品从企划到上市后运营的完整周期 [1]。在东南亚，他策划了2021年泰国宝可梦卡牌25周年展，并认为在多元文化环境中推广宝可梦品牌需要符合各地区特色的企划 [2]。他自认行动力强，主动举手参加公司内部项目，并注重拓宽工作范围与公司内人脉 [2]。
   citations:
   - n: 1
@@ -4953,41 +5079,58 @@
     publication: 株式会社ポケモン 採用情報 Special Interview
     detail: 他策划2021年泰国宝可梦卡牌25周年展，并称泰语版卡牌发布仅2年。
   expertise:
+  - 管理/协调
   - 营业企划
   - 销售战略
   - 渠道拓展
   - 卡牌推广
   - 海外市场
-- name: 的场昂树
+- name: 的场昴树
   slug: de-chang-ang-shu
   kind: person
   interviews:
-    entries: 2
-    spoken_in: 2
+    entries: 6
+    spoken_in: 6
     columns: 0
     first: '2017'
-    last: '2022'
-  summary: 的场昂树在宝可梦公司主要负责宝可梦中心官方原创商品的全生命周期统筹，从企划立项、样品校对、打样测试、量产进度到宣发、配货入库及售后复盘均有涉及 [1]。他也曾在宣传企划部参与《宝可梦》系列正篇的公关日程制定与推广企划，包括《宝可梦 Let's Go! 皮卡丘·伊布》和《宝可梦 剑·盾》 [2]。其方法上注重捕捉时尚审美与生活方式，并融入游戏新作与大型庆典亮点 [1]；对《宝可梦 剑·盾》的推广，他以提升玩家对伽勒尔地区的期待为最优先，并追求游玩体验与发售前后氛围的衔接 [2]。他认为公司内调动有助于从多种切入点理解宝可梦魅力的呈现与接受方式，且各部门共有“为宝可梦做有益之事”的思想 [2]。
+    last: '2026'
+  summary: 的场昴树 2016 年应届入职株式会社宝可梦，早期负责宝可梦中心原创商品全周期统筹，后转入宣传企划部主导《Let's Go！皮卡丘·伊布》与《宝可梦 剑·盾》的公关日程与发售后热度衔接 [1][2]。此后他立足自身对 Vocaloid 文化的深厚热爱，亲自立案并作为制作领队与 Crypton Future Media 联合发起《宝可梦 feat. 初音未来 Project VOLTAGE（PokéMiku）》跨界音乐企划 [3]。在粉丝与创作者的持续呼声下，他将原定 18 曲的企划一路拓展至《Project VOLTAGE High↑》、愚人节重音 Teto 联动及筹备逾年的首场实体演唱会《VOLTAGE Live!》 [4][5]。
   citations:
   - n: 1
     post: 2017-05-10-interview-pokemon-recruit-passion
-    title: 宝可梦公司官方专访 青年员工座谈：凝聚无尽可能，我们将改变未来（林祐衣 × 髙草真生 × 的场昂树 × 寺田佑贵 × 小岛彬）
+    title: 宝可梦公司官方专访 青年员工座谈：凝聚无尽可能，我们将改变未来（林祐衣 × 髙草真生 × 的场昴树 × 寺田佑贵 × 小岛彬）
     date: '2017-05-10'
     publication: 株式会社ポケモン 採用情報 Special Interview
-    detail: 负责宝可梦中心原创商品从企划到售后复盘的全流程
+    detail: 回顾入职初期统筹宝可梦中心原创商品企划、打样与宣发的全流程工作。
   - n: 2
     post: 2022-04-10-interview-pokemon-recruit-growth
-    title: 宝可梦公司官方专访 职场成长特别篇：自那时起五年——我们在千亿舞台上的当下坐标（林祐衣 × 髙草真生 × 的场昂树 × 寺田佑贵 × 小岛彬）
+    title: 宝可梦公司官方专访 职场成长特别篇：自那时起五年——我们在千亿舞台上的当下坐标（林祐衣 × 髙草真生 × 的场昴树 × 寺田佑贵 × 小岛彬）
     date: '2022-04-10'
     publication: 株式会社ポケモン 採用情報 Special Interview
-    detail: 2018年起连续负责《宝可梦》系列正篇推广，含《剑·盾》
+    detail: 总结在宣传企划部负责《Let's Go》与《剑·盾》发售前后推广节奏的经验。
+  - n: 3
+    post: 2023-12-26-interview-famitsu-project-voltage-matoba-sasaki
+    title: Fami通.com 2023：《宝可梦 feat. 初音未来 Project VOLTAGE》企划团队专访（上）——的场昴树 × 佐佐木涉谈 18 属性企划、虚拟歌姬与跨界音乐
+    date: '2023-12-26'
+    publication: Fami通.com
+    detail: 讲述起草企划案对接 Crypton、推动 18 属性初音联动企划落地的始末。
+  - n: 4
+    post: 2025-05-30-interview-famitsu-2025-project-voltage-high-teto
+    title: Fami通.com 2025：《宝可梦 feat. 初音未来 Project VOLTAGE High↑》企划团队专访——的场昴树与佐佐木涉揭秘重音 Teto 愚人节联动幕后及新曲展望
+    date: '2025-05-30'
+    publication: ファミ通.com
+    detail: 回顾企划跨过 18 曲终点延续至《High↑》及重音 Teto 联动的创作反响。
+  - n: 5
+    post: 2026-10-09-interview-famitsu-2026-project-voltage-live-retrospective
+    title: Fami通.com 2026：《宝可梦 feat. 初音未来 VOLTAGE Live!》企划团队长篇专访——的场昴树与佐佐木涉复盘首场实体演唱会、会场游戏 BGM 选曲与全 27 曲演出幕后
+    date: '2026-10-09'
+    publication: ファミ通.com
+    detail: 与佐佐木涉长篇复盘筹备一年多的首场线下实体演唱会及全 27 曲编排幕后。
   expertise:
-  - 商品企划
-  - 量产统筹
-  - 宣传推广
-  - 公关日程
-  - 市场配货
-  - 销售复盘
+  - 跨界音乐企划
+  - 宣传企划
+  - 原创商品统筹
+  - 现场演出制作
 - name: 髙草真生
   slug: gao-cao-zhen-sheng
   kind: person
@@ -4997,6 +5140,20 @@
     columns: 0
     first: '2017'
     last: '2022'
+  credits:
+    games: 5
+    core_games: 4
+    span: 2017–2023
+    line: 署名 5 作（核心 4 作），2017–2023：管理/协调 3 作（2021–2023）、美术 1 作（2017）。
+    expertise:
+    - 管理/协调
+    categories:
+    - cat: 管理/协调
+      games: 3
+    - cat: 美术
+      games: 1
+    - cat: 特别感谢
+      games: 1
   summary: 髙草真生从初代玩到《宝可梦 红宝石／蓝宝石》，因感受到宝可梦跨越世代与国界的感染力而入职 [1]。学生时代参与过大型活动的组织运营与影像制作，入职后参与“次世代世界嗜好博览会”宝可梦展区的实战，与上司从零自研将游戏招式在现实展台再现的体感系统，并从辅助协力转为现场总负责人 [1]。他负责2021年度发售的《宝可梦 晶灿钻石·明亮珍珠》与《宝可梦传说 阿尔宙斯》两款正传作品的制作人业务，着力打造意识到作品间联动的机制 [2]。其工作方式是从企划到开发、制作、宣传、销售、运营纵观整个过程，并在各部门工作中加深对产品附加价值的理解 [2]。他也重视在执着与优势相互碰撞时站在中间进行调整，看清对项目整体而言的最佳方案 [2]。
   citations:
   - n: 1
@@ -5012,6 +5169,7 @@
     publication: 株式会社ポケモン 採用情報 Special Interview
     detail: 负责2021年度《宝可梦 晶灿钻石·明亮珍珠》与《宝可梦传说 阿尔宙斯》两款正传制作人业务。
   expertise:
+  - 管理/协调
   - 活动展区统筹
   - 体感交互装置
   - 游戏制作人
@@ -5026,6 +5184,18 @@
     columns: 0
     first: '2017'
     last: '2022'
+  credits:
+    games: 4
+    core_games: 1
+    span: 2015–2026
+    line: 署名 4 作（核心 1 作），2015–2026：管理/协调 3 作（2015–2026）、美术 1 作（2023）。
+    expertise:
+    - 管理/协调
+    categories:
+    - cat: 管理/协调
+      games: 3
+    - cat: 美术
+      games: 1
   summary: 林祐衣没有游戏署名记录，其工作以跨国多方协调为主，统筹外部技术开发公司、海外本地化翻译团队与国内外法务部门之间的协作，确保各国家和地区发行宝可梦移动应用时获得同等品质与同步的内容服务[1]。她曾负责法人销售，为《宝可梦 剑·盾》的游戏软件与宝可梦卡牌预约数、销售量，与流通、零售各公司共同实施措施[2]。在《Pokémon UNITE》中，她除从中文进行本地化外，还负责此前未曾处理过的语言的本地化项目[2]。她认为即使对宝可梦并不算了如指掌，也能在广阔舞台上找到施展空间，并习惯在未曾涉足的领域中不畏惧地投入、想办法解决[1][2]。
   citations:
   - n: 1
@@ -5041,6 +5211,7 @@
     publication: 株式会社ポケモン 採用情報 Special Interview
     detail: 《宝可梦 剑·盾》发售时负责法人销售，与流通、零售公司共同推动预约与销量。
   expertise:
+  - 管理/协调
   - 跨国协调
   - 本地化
   - 法人销售
@@ -5098,10 +5269,10 @@
   slug: sen-zhang-ren
   kind: person
   interviews:
-    entries: 2
-    spoken_in: 2
+    entries: 4
+    spoken_in: 4
     columns: 0
-    first: '2010'
+    first: '2009'
     last: '2010'
   credits:
     games: 11
@@ -5166,6 +5337,15 @@
     columns: 0
     first: '2012'
     last: '2012'
+  credits:
+    games: 2
+    core_games: 1
+    span: 2015–2017
+    line: 署名 2 作（核心 1 作），2015–2017。
+    expertise: []
+    categories:
+    - cat: 特别感谢
+      games: 2
   summary: 大日向俊长期参与宝可梦中心自营官方直营店的运营工作，先后历练一线门店实务、商品与活动策划，并统筹过门店移迁重装项目 [1]。他担任宝可梦中心东京店长，全权掌管预算管理、销售策略与现场把控等门店经营全局 [1]。其做事方法强调向店员清晰传递每项举措的目的与效果，即重视“赋予意义”，以达成团队意识共鸣 [1]。他认为宝可梦最美好的特质是仿佛时刻陪伴身边的亲切感 [1]。
   citations:
   - n: 1
@@ -5185,8 +5365,8 @@
   slug: lu-lai-dao-ying-jie
   kind: person
   interviews:
-    entries: 4
-    spoken_in: 4
+    entries: 5
+    spoken_in: 5
     columns: 0
     first: '2014'
     last: '2026'
@@ -5247,6 +5427,15 @@
     columns: 0
     first: '2014'
     last: '2014'
+  credits:
+    games: 19
+    core_games: 3
+    span: 2011–2017
+    line: 署名 19 作（核心 3 作），2011–2017。
+    expertise: []
+    categories:
+    - cat: 特别感谢
+      games: 19
   summary: 福嶋ゆかり在株式会社宝可梦品牌管理部负责管理宝可梦品牌，主要工作是在守护宝可梦世界观的同时，为新的挑战提供支持 [1]。她的工作范围包括信息管理、游戏开发素材的确认，其中一项重要业务是监修，即检查企划、商品的概念和设计，防止与宝可梦形象不符或品质低下的东西流向社会 [1]。品牌管理部隶属于开发总部，除守护世界观外，也会为提供新的游玩方式确认游戏开发所需素材，并与其他部门咨询的企划者一起思考如何在不破坏世界观的前提下实现构想 [1]。她入职前从事外国电影的推广工作，认为那份工作很少能在制作现场工作，而在株式会社宝可梦则从开发到推广都参与其中 [1]。
   citations:
   - n: 1
@@ -5316,6 +5505,18 @@
     columns: 0
     first: '2016'
     last: '2016'
+  credits:
+    games: 18
+    core_games: 5
+    span: 2014–2026
+    line: 署名 18 作（核心 5 作），2014–2026：管理/协调 7 作（2015–2024）。
+    expertise:
+    - 管理/协调
+    categories:
+    - cat: 特别感谢
+      games: 11
+    - cat: 管理/协调
+      games: 7
   summary: 早川裕崇在宝可梦公司从事法务工作，入职时预判公司将进入智能手机移动应用领域，并选择在此变革节点担纲法务护航 [1]。他经手的核心业务包括围绕《宝可梦》正统续作中全新宝可梦名称、角色译名与道具外观造型，开展先导性的知识产权与商标权全球确权调查与合规取得 [1]。他强调这些名称与符号将跨越数十年长久传承使用，因此需在游戏研发早期阶段推演未来数十年的全球商业衍生路径 [1]。面对法律解释暧昧不明的新型前沿案件，他主张抽丝剥茧梳理矛盾并给出合规破局方案 [1]。此外，他还针对全线自营原创周边的品名与包装标注开展排他性调查以杜绝侵权风险 [1]。
   citations:
   - n: 1
@@ -5325,6 +5526,7 @@
     publication: 株式会社ポケモン 採用情報 Pokémon Business Professionals
     detail: 入职时预判公司将进军智能手机移动应用，并选择在此节点担纲法务护航。
   expertise:
+  - 管理/协调
   - 知识产权
   - 商标确权
   - 法务合规
@@ -5357,11 +5559,11 @@
   slug: xiao-shan-yao
   kind: person
   interviews:
-    entries: 2
-    spoken_in: 2
+    entries: 3
+    spoken_in: 3
     columns: 0
     first: '2016'
-    last: '2023'
+    last: '2024'
   summary: 小杉要长期从事全社战略经营计划与年度预算的编制、月度预算执行与业绩差异分析、海外关联子公司经营管控及最高经营会议统筹等经营管理工作 [1]。他主张在经营提案中从推动公司基业与事业长效发展的宏观全局视角进行论证，并重视跨部门协同与跨界专项攻坚 [1]。在游戏项目方面，他基于对睡眠计测技术的了解发起并推进了《Pokémon Sleep》的制作，将睡眠娱乐化、可视化作为核心思路 [2]。他选择与曾开发《跳跃吧！鲤鱼王》的团队合作，看重其对宝可梦的理解以及反复游玩型玩法与每日睡眠记录的相配性 [2]。
   citations:
   - n: 1
@@ -5430,7 +5632,7 @@
   slug: he-he-jing-yi
   kind: person
   interviews:
-    entries: 1
+    entries: 2
     spoken_in: 1
     columns: 0
     first: '2016'
@@ -5518,11 +5720,11 @@
   slug: xu-qi-chun-shu
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 0
+    entries: 3
+    spoken_in: 2
     columns: 0
-    first: null
-    last: null
+    first: '2016'
+    last: '2021'
   summary: 须崎春树担任《New 宝可梦随乐拍》总监，参与拍照游戏的续作开发。[1]他重视宝可梦种类繁多这一魅力，在《宝可拳》中为让更多宝可梦登场，除对战外也在背景上投入精力。[1]面对时隔二十余年的新作，他通过聆听当年开发团队的心血，决定不改变根本概念，再讨论顺应时代的扩展方向。[1]在具体设计上，他坚持保留拍摄张数限制，并顺应时代加入照片后期加工与简化拍摄操作。[1]
   citations:
   - n: 1
@@ -5541,10 +5743,10 @@
   slug: tanaka-hirokazu
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 5
+    spoken_in: 4
     columns: 0
-    first: '2021'
+    first: '2003'
     last: '2021'
   credits:
     games: 21
@@ -5564,25 +5766,43 @@
       games: 1
     - cat: 音乐
       games: 1
-  summary: 田中宏和以音乐为起点参与宝可梦相关开发，曾负责宝可梦主题曲，并为此自购人声录音器材与合成器 [1]。他在制作名单中担任过总监、制作人、程序与音乐等不同岗位，涉足部门管理与企划开发。他自认不是经营者类型，却因石原恒和的邀请进入经营与公司管理层面 [1]。他把与石原恒和在居酒屋的对话视为关于自己未来的决断，并称石原恒和是给自己契机的“第二个生身之父” [1]。他认为 Creatures 与石原恒和方向相同，但在视线高度、讲究之处与在意的部分上完全不同 [1]。
+  summary: 田中宏和早年以任天堂作曲家身份操刀《MOTHER》等经典配乐，后受石原恒和邀约负责《宝可梦》动画主题曲，并为此自购录音器材与合成器迎来人生转折，此后加入并长期出任株式会社 Creatures 社长与会长 [1][2][4]。他跨越一线音乐创作与企业经营两重身份，在《宝可梦频道》《宝可乐园Wii》等 21 部作品中担任制作人与监修，同时保持个人音乐与实验应用创作 [2][4]。在 2015 年岩田聪追悼座谈与 Creatures 25 周年对谈中，他亦深入回顾了与石原恒和、岩田聪自 APE 时代起的协作情谊 [3][4]。
   citations:
   - n: 1
+    post: 2003-05-29-interview-hobonichi-2003-mother-music-suzuki-tanaka-itoi
+    title: 几乎日刊糸井新闻 2003：《MOTHER 的音乐太魔鬼了》（全 13 回完结）——铃木庆一 × 田中宏和 × 糸井重里五万字长篇座谈与致玩家书
+    date: '2003-05-29'
+    publication: ほぼ日刊イトイ新聞
+    detail: 与铃木庆一、糸井重里长篇回顾《MOTHER》系列音乐创作往事。
+  - n: 2
+    post: 2014-07-18-interview-cinra-2014-tanaka-hirokazu-de-de-mouse
+    title: CINRA 2014：大热名作的意外共通点——田中宏和 × DE DE MOUSE 对谈任天堂声源、口袋相机与创作本心
+    date: '2014-07-18'
+    publication: CINRA
+    detail: 与 DE DE MOUSE 对谈任天堂声源、口袋相机及兼任经营者与创作者的本心。
+  - n: 3
+    post: 2015-12-26-interview-4gamer-2015-iwata-memorial-ishihara-tanaka
+    title: 4Gamer 2015【岩田聪氏追悼企划】岩田先生是战斗到最后一刻的“问题解决型”工程师——石原恒和 × 田中宏和 × 三津原敏 × 川上量生三万六千字长篇座谈
+    date: '2015-12-26'
+    publication: 4Gamer.net
+    detail: 与石原恒和、三津原敏追忆岩田聪作为“问题解决型”工程师的往事。
+  - n: 4
     post: 2021-11-08-interview-creatures-history-special-ishihara-tanaka
     title: Creatures 25周年纪念巨匠对谈：石原恒和 × 田中宏和——从 APE 独立、宝可梦卡牌e到“后事由它去”的造物哲学
     date: '2021-11-08'
     publication: Creatures 官网
-    detail: 自购人声录音器材与合成器制作宝可梦主题曲，并称石原恒和是“第二个生身之父”。
+    detail: 与石原恒和回顾自 APE 独立、接手宝可梦主题曲到出任 Creatures 社长的经历。
   expertise:
   - 总监/制作人
-  - 音乐作曲
-  - 程序
-  - 部门管理
+  - 音乐
+  - 企业经营
+  - 声源与音效
 - name: K.I.
   slug: k-i
   kind: person
   interviews:
-    entries: 2
-    spoken_in: 2
+    entries: 3
+    spoken_in: 3
     columns: 0
     first: '2019'
     last: '2024'
@@ -5710,13 +5930,13 @@
   - 本地化/海外QA
 - name: 伊藤憲二郎
   slug: ito-kenijro
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2026'
+    last: '2026'
   credits:
     games: 52
     core_games: 20
@@ -5735,6 +5955,17 @@
       games: 1
   expertise:
   - 美术
+  - 品牌首席官（CBO）
+  - 线下常设设施统筹
+  - 跨事业管理
+  summary: 伊藤憲二郎长期在株式会社宝可梦担任核心管理要职，署名贯穿 2003 至 2026 年间 52 部作品，现任株式会社宝可梦 CBO 执行役员兼合同会社宝可乐园·关东会长 [1]。2026 年 2 月 5 日，他与沟口烈、增田顺一共同出席宝可梦 30 周年首座常设户外设施《宝可乐园·关东》开业剪彩典礼并致辞，表达为全球训练家打造独一无二实地互动体验的愿景 [1]。
+  citations:
+  - n: 1
+    post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
+    title: Gamer 2026：《宝可乐园 关东》盛大开业典礼实录——伊藤宪二郎、沟口烈、增田顺一登台致辞
+    date: '2026-02-05'
+    publication: Gamer
+    detail: 以株式会社宝可梦 CBO 兼合同会社宝可乐园·关东会长身份在开业典礼致辞。
 - name: 大橋美紀子
   slug: oohashi-mikiko
   kind: staff
@@ -5766,7 +5997,7 @@
   slug: fujiwara-motofumi
   kind: person
   interviews:
-    entries: 1
+    entries: 3
     spoken_in: 1
     columns: 0
     first: '1996'
@@ -5793,35 +6024,6 @@
   - 美术
   - 怪兽造型
   - 视觉设计
-- name: 松宮稔展
-  slug: matsumiya-toshinobu
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 20
-    core_games: 18
-    span: 1998–2025
-    line: 署名 20 作（核心 18 作），1998–2025：企划 18 作（1998–2025）、美术 6 作（2010–2017）、本地化/海外QA 1 作（2017）；2013 年《宝可梦 X·Y》起任组长（Game Dialogue Design）。
-    expertise:
-    - 企划
-    - 美术
-    categories:
-    - cat: 企划
-      games: 18
-    - cat: 美术
-      games: 6
-    - cat: 本地化/海外QA
-      games: 1
-    - cat: 特别感谢
-      games: 1
-  expertise:
-  - 企划
-  - 美术
 - name: 冨永兼司
   slug: tominaga-kenji
   kind: staff
@@ -7300,11 +7502,11 @@
   slug: mizutani-megumi
   kind: staff
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2021'
+    last: '2021'
   credits:
     games: 13
     core_games: 12
@@ -7578,13 +7780,13 @@
   - 本地化/海外QA
 - name: 江尾可奈子
   slug: eo-kanako
-  kind: staff
+  kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2005'
-    last: '2005'
+    last: '2021'
   credits:
     games: 15
     core_games: 11
@@ -8215,24 +8417,6 @@
       games: 14
   expertise:
   - 本地化/海外QA
-- name: Yoriomi Uego
-  slug: uego-yoriomi
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 13
-    core_games: 11
-    span: 2014–2026
-    line: 署名 13 作（核心 11 作），2014–2026。
-    expertise: []
-    categories:
-    - cat: 特别感谢
-      games: 13
 - name: Souichi Yamamoto
   slug: yamamoto-soichi
   kind: staff
@@ -8312,15 +8496,15 @@
       games: 1
   expertise:
   - 美术
-- name: 李ヒョンジョン
+- name: 李贤贞
   slug: hyunjung-lee
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2010'
+    last: '2010'
   credits:
     games: 10
     core_games: 10
@@ -8337,6 +8521,15 @@
       games: 1
   expertise:
   - 美术
+  - 宝可梦与角色设计
+  summary: 李贤贞（李ヒョンジョン）在 GAME FREAK 担任图形与角色设计师，2006 至 2019 年间署名 10 部主系列作品，其中 8 部担任美术岗位 [1]。在 2010 年 1UP.com 关于《宝可梦 黑·白》设计团队的专题报道中，她作为杉森建麾下约 17 人核心设计团队代表之一，参与分享了合众地区宝可梦与角色的设计分工及小组评审流程 [1]。
+  citations:
+  - n: 1
+    post: 2011-03-05-interview-1up-black-white-how-pokemon-get-made
+    title: 1UP.com 2010：Game Freak谈《黑／白》主角设计
+    date: '2010-11-03'
+    publication: 1UP.com
+    detail: 1UP.com 报道记录其与杉森建、海野隆雄、大村祐介共同参与《黑·白》角色与宝可梦设计。
 - name: Nagaaki Fukase
   slug: fukase-nagaaki
   kind: staff
@@ -8614,31 +8807,6 @@
       games: 19
     - cat: 管理/协调
       games: 1
-- name: Shoichi Obora
-  slug: obora-shoichi
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 19
-    core_games: 10
-    span: 2011–2026
-    line: 署名 19 作（核心 10 作），2011–2026：美术 2 作（2019–2021）、管理/协调 1 作（2026）。
-    expertise:
-    - 美术
-    categories:
-    - cat: 特别感谢
-      games: 16
-    - cat: 美术
-      games: 2
-    - cat: 管理/协调
-      games: 1
-  expertise:
-  - 美术
 - name: Nob Ogasawara
   slug: ogasawara-nob
   kind: staff
@@ -8913,11 +9081,11 @@
   slug: tomisawa-akihito
   kind: staff
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2018'
+    last: '2018'
   credits:
     games: 9
     core_games: 9
@@ -9922,15 +10090,15 @@
     categories:
     - cat: 特别感谢
       games: 8
-- name: 斉藤優史
+- name: 齐藤优史
   slug: saito-masafumi
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2012'
+    last: '2012'
   credits:
     games: 8
     core_games: 8
@@ -9947,6 +10115,16 @@
       games: 1
   expertise:
   - 企划
+  - 企划总监
+  - 联机玩法与设施统筹
+  summary: 齐藤优史长期在 GAME FREAK 担任游戏企划，署名 8 部系列作品，在《宝可梦 黑2·白2》出任企划总监，随后在《X·Y》任全盘游戏设计组长 [1]。在 2012 年《周刊 Fami通》专访中，他系统揭秘了 GAME FREAK 跨部门汇集“闪光点子”的创作机制——如 PWT 源自松宫稔展与一之濑刚的提议、宝可好莱坞因策划联合设计师绘制 UFO 概念扉页而获采纳，并详述了汇合任务、汇合大道、钥匙系统与回忆连接等强化玩家“共鸣”交流的新要素由来 [1]。
+  citations:
+  - n: 1
+    post: 2012-07-19-scan-famitsu-1233-b2w2-interview
+    title: 週刊ファミ通 2012：《宝可梦 黑2·白2》企划总监齐藤优史访谈
+    date: '2012-07-19'
+    publication: 週刊ファミ通
+    detail: 专访详解跨部门创意征集、宝可好莱坞企划书扉页及 PWT、汇合大道等系统开发经过。
 - name: Koji Kawada
   slug: kawada-koji
   kind: staff
@@ -11185,13 +11363,13 @@
   - 企划
 - name: つるたさや
   slug: tsuruta-saya
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2021'
+    last: '2021'
   credits:
     games: 7
     core_games: 7
@@ -11206,6 +11384,16 @@
       games: 1
   expertise:
   - 美术
+  - 宝可梦卡牌插画
+  - 宝可梦角色设计
+  summary: つるたさや曾参与 2006 至 2019 年间 7 部宝可梦游戏美术开发，后转为自由插画师，持续活跃于宝可梦集换式卡牌与各地“宝可梦井盖”等官方插画项目 [1]。在《illustration》No.229 特辑中，她亲选自己设计的宝可梦“黏美龙”作为最喜爱卡牌，分享将黏美龙虽无利爪獠牙却为守护伙伴挥舞触角战斗的温柔设定与当年草稿速写姿态直接融入独立后首张卡牌插画的深厚感情 [1]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+    title: 《illustration》No.229 特辑：20位宝可梦卡牌公认插画师亲选“我最喜爱的一张卡”
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 自选代表作黏美龙卡牌，回忆设计草稿速写化为自由插画师首张卡牌作品的幕后。
 - name: Hironori Ichibayashi
   slug: ichibayashi-hironori
   kind: staff
@@ -11262,7 +11450,7 @@
   - 美术
 - name: 伊藤博人
   slug: ito-hiroto
-  kind: staff
+  kind: person
   interviews:
     entries: 1
     spoken_in: 1
@@ -11287,6 +11475,16 @@
   expertise:
   - 企划
   - 美术
+  - 捕获与对战系统设计
+  - 原创 IP 开发
+  summary: 伊藤博人 2010 年起在 GAME FREAK 参与《宝可梦》系列企划与美术开发，署名 7 部作品，在《宝可梦 Let's Go！皮卡丘·伊布》中担任捕获与对战游戏设计组长 [1]。他在官方 Project Story 访谈中回顾了自己与同期入职的尾上将之主动报名内部制度 GEAR Project，将“想做一款有机器人登场的游戏”的念头一步步打磨成原创动作游戏《GIGA WRECKER》的曲折历程 [1]。
+  citations:
+  - n: 1
+    post: 2019-12-11-interview-gamefreak-projectstory-giga-wrecker
+    title: GAME FREAK Project Story《GIGA WRECKER》：从零开始全靠自己打造新IP（尾上将之、伊藤博人、小川一美）
+    date: '2019-12-11'
+    publication: Game Freak 採用情報
+    detail: 与尾上将之、小川一美讲述借 GEAR Project 从零打造原创 IP《GIGA WRECKER》的经历。
 - name: Siyoung An
   slug: an-siyoung
   kind: staff
@@ -11520,27 +11718,6 @@
       games: 7
   expertise:
   - 音乐
-- name: Kai Munakata
-  slug: munakata-kai-2
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 7
-    core_games: 7
-    span: 2017–2026
-    line: 署名 7 作，2017–2026：程序 7 作（2017–2026）；2022 年《宝可梦传说 阿尔宙斯》起任组长（System Programming Section / Pokémon Battle System Team）。
-    expertise:
-    - 程序
-    categories:
-    - cat: 程序
-      games: 7
-  expertise:
-  - 程序
 - name: Yutan Cheng
   slug: cheng-yutan
   kind: staff
@@ -11759,11 +11936,11 @@
   slug: yamauchi-hiroshi
   kind: staff
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 3
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2015'
+    last: '2015'
   credits:
     games: 15
     core_games: 6
@@ -11778,13 +11955,13 @@
   - 总监/制作人
 - name: 三津原敏
   slug: mitsuhara-satoshi
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2015'
+    last: '2015'
   credits:
     games: 14
     core_games: 6
@@ -11799,6 +11976,16 @@
       games: 4
   expertise:
   - 程序
+  - HAL 研究所管理
+  - 跨社技术协作
+  summary: 三津原敏是 HAL 研究所资深程序员及原社长，在 2002 至 2021 年间署名 14 部宝可梦相关作品，早期深度参与《宝可梦竞技场》等主机衍生作的程序协力 [1]。2015 年底在 4Gamer.net 岩田聪逝世半年特别追悼座谈中，他与石原恒和、田中宏和及川上量生齐聚一堂，以老同事视角详实追忆了岩田聪作为“问题解决型”工程师在《MOTHER 2》《宝可梦》等项目中的雷霆手腕与处世风范 [1]。
+  citations:
+  - n: 1
+    post: 2015-12-26-interview-4gamer-2015-iwata-memorial-ishihara-tanaka
+    title: 4Gamer 2015【岩田聪氏追悼企划】岩田先生是战斗到最后一刻的“问题解决型”工程师——石原恒和 × 田中宏和 × 三津原敏 × 川上量生三万六千字长篇座谈
+    date: '2015-12-26'
+    publication: 4Gamer.net
+    detail: 与石原恒和、田中宏和、川上量生长篇追忆岩田聪在 HAL 研究所与任天堂时期的工程师往事。
 - name: Junko Tamura
   slug: tamura-junko
   kind: staff
@@ -12239,27 +12426,6 @@
       games: 1
     - cat: 管理/协调
       games: 1
-- name: Suguru Fukaya
-  slug: fukaya-suguru
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 10
-    core_games: 6
-    span: 2011–2025
-    line: 署名 10 作（核心 6 作），2011–2025：美术 10 作（2011–2025）；2023 年《宝可梦 朱·紫 零之秘宝》起任组长（Pokémon 3D Modeling / Pokémon Character Motion）。
-    expertise:
-    - 美术
-    categories:
-    - cat: 美术
-      games: 10
-  expertise:
-  - 美术
 - name: Eunbi Jo
   slug: eunbi-jo
   kind: staff
@@ -13299,7 +13465,7 @@
   slug: take
   kind: staff
   interviews:
-    entries: 0
+    entries: 1
     spoken_in: 0
     columns: 0
     first: null
@@ -14144,13 +14310,13 @@
   - 本地化/海外QA
 - name: 川口孝司
   slug: kawaguchi-takashi
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 3
+    spoken_in: 2
     columns: 0
-    first: null
-    last: null
+    first: '2000'
+    last: '2000'
   credits:
     games: 8
     core_games: 5
@@ -14167,6 +14333,22 @@
       games: 1
   expertise:
   - 总监/制作人
+  - 任天堂项目立项推进
+  - 早期宣发与活动统筹
+  summary: 川口孝司长期任职于任天堂开发部与公关室企划部，是自《宝可梦》最初企划诞生起便一路守望的任天堂方制作人 [1][2]。1990 年秋田尻智携《胶囊怪兽》草图到访任天堂东京事务所时，川口与石原恒和当场赞叹“用 GB 通信线做交换”的构想，随后由川口回公司汇报争取立项出资，使项目得以获批启动 [2]。在 2000 年《N.O.M》专访与《POKEMON STORY》中，他亦详细追述了 APE 成立背景、初代三年波折、首批发售出货量拍板及七万八千封梦幻应募信的诞生秘话 [1][2]。
+  citations:
+  - n: 1
+    post: 2000-07-01-interview-nom-2000-07-takashi-kawaguchi
+    title: N.O.M 2000年7月号：任天堂川口孝司专访——从 APE 聚会立项、三年搁置到七万八千封梦幻应募信的诞生秘话
+    date: '2000-07-01'
+    publication: 任天堂官网「N.O.M」2000年7月号
+    detail: 专访追述任天堂与糸井重里共创 APE 的渊源、自身企划部职责及梦幻应募信热潮。
+  - n: 2
+    post: 2000-12-10-scan-pokemon-story-chinese-genesis
+    title: 《口袋中的秘密 POKEMON STORY》（日经BP原著／《口袋迷》十周年中文选译本）：宝可梦创世与集换式卡牌崛起纪实
+    date: '2000-12-10'
+    publication: 日经BP社《ポケモン・ストーリー》
+    detail: 亲述 1990 年秋听取田尻智《胶囊怪兽》提案并向任天堂汇报促成出资立项的关键现场。
 - name: Antoin Johnson
   slug: johnson-antoin
   kind: staff
@@ -14192,27 +14374,6 @@
       games: 1
   expertise:
   - 本地化/海外QA
-- name: Atsushi Watanabe
-  slug: watanabe-atsushi
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 8
-    core_games: 5
-    span: 2012–2023
-    line: 署名 8 作（核心 5 作），2012–2023：美术 8 作（2012–2023）。
-    expertise:
-    - 美术
-    categories:
-    - cat: 美术
-      games: 8
-  expertise:
-  - 美术
 - name: Yasuko Motoki
   slug: motoki-yasuko
   kind: staff
@@ -15508,31 +15669,6 @@
       games: 5
   expertise:
   - 美术
-- name: Shun Onodera
-  slug: onodera-shun-2
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 5
-    core_games: 5
-    span: 2019–2025
-    line: 署名 5 作，2019–2025：美术 5 作（2019–2025）、总监/制作人 2 作（2023–2025）；2022 年《宝可梦传说 阿尔宙斯》起任组长（Pokémon 3D Modeling / Pokémon Character Modeling），2023 年《宝可梦 朱·紫 零之秘宝》起任部门总监（Pokémon 3D Modeling / Project Director）。
-    expertise:
-    - 美术
-    - 总监/制作人
-    categories:
-    - cat: 美术
-      games: 5
-    - cat: 总监/制作人
-      games: 2
-  expertise:
-  - 美术
-  - 总监/制作人
 - name: Takuto Takabe
   slug: takabe-takuto
   kind: staff
@@ -15685,13 +15821,13 @@
   - 管理/协调
 - name: 植松俊介
   slug: uematsu-shunsuke
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2017'
+    last: '2017'
   credits:
     games: 9
     core_games: 4
@@ -15706,6 +15842,16 @@
       games: 1
   expertise:
   - 美术
+  - 3D 资产工业管线
+  - 技术美术主管
+  summary: 植松俊介在 Creatures 担任宝可梦 3D 美术与技术美术主管，2009 至 2017 年间署名 9 部作品，自《宝可梦立体图鉴BW》起担任宝可梦美术组组长 [1]。在 2017 年《CGWORLD》独家专访中，他与 GAME FREAK 及 Creatures 团队成员共同详解了面向 3DS 掌机处理海量《宝可梦 太阳·月亮》3D 资产的分布式工业管线与三社协同革新 [1]。
+  citations:
+  - n: 1
+    post: 2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline
+    title: CGWORLD 独家专访 GAME FREAK × Creatures：〈精灵宝可梦 太阳／月亮〉3D 资产构建工业管线与三社协同革新
+    date: '2017-07-10'
+    publication: CGWORLD 独家专访 GAME FREAK × Creatures：〈精灵宝可梦 太阳／月亮〉3D 资产构建工业管线与三社协同革新
+    detail: 与海野隆雄、大森滋、氏家淳子等人详解《太阳·月亮》3D 资产管线与三社协同体系。
 - name: Tetsuya Nakajima
   slug: nakajima-tetsuya
   kind: staff
@@ -16901,33 +17047,6 @@
       games: 2
   expertise:
   - 管理/协调
-- name: Katsuyoshi Irie
-  slug: irie-katsuyoshi
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 13
-    core_games: 1
-    span: 1999–2023
-    line: 署名 13 作（核心 1 作），1999–2023：总监/制作人 8 作（1999–2023）、管理/协调 3 作（2006–2012）；1999 年《宝可梦绘图方块（GBC，未发售）》起任总监/制作人（Director），2003 年《宝可梦圆形竞技场》起任部门总监（Card-e Supervisors）。
-    expertise:
-    - 总监/制作人
-    - 管理/协调
-    categories:
-    - cat: 总监/制作人
-      games: 8
-    - cat: 管理/协调
-      games: 3
-    - cat: 其他
-      games: 2
-  expertise:
-  - 总监/制作人
-  - 管理/协调
 - name: 大和聡
   slug: yamato-satoshi
   kind: staff
@@ -17003,10 +17122,10 @@
   - 管理/协调
 - name: 星野正昭
   slug: hoshino-masaaki
-  kind: staff
+  kind: person
   interviews:
-    entries: 3
-    spoken_in: 3
+    entries: 8
+    spoken_in: 8
     columns: 0
     first: '2015'
     last: '2026'
@@ -17025,32 +17144,54 @@
       games: 1
     - cat: 特别感谢
       games: 1
-  summary: 星野正昭长期参与格斗游戏与宝可梦对战类作品的开发，在《宝可拳 POKKÉN TOURNAMENT DX》中担任部门总监，负责技术方向。他关注降低动作游戏与对战玩法的入门门槛，例如让不擅长动作游戏的宝可梦粉丝也能上手，并通过匹配与成长要素的设计兼顾公平性 [1]。在《Pokémon Champions》中，他以制作人身份提出让宝可梦对战永远留存的目标，把系列以往对战内容集大成地呈现 [2]。他重视跨平台发布节奏，认为手机版与 Switch 版发售间隔过大会形成先行有利的壁垒，并以《宝可梦大集结》的经验作为参照 [3]。他也注意削减培养成本、明确说明文字，同时不失去对战深度 [2]。
+  summary: 星野正昭原任职于万代南梦宫工作室，因兼具格斗游戏开发经验与宝可梦对战热爱，自《宝可拳 POKKÉN TOURNAMENT》起担纲开发制作人与技术总监，着力让不擅长动作游戏的粉丝也能凭手柄和公平匹配畅享对战 [1][2]。加入株式会社宝可梦后，他出任《Pokémon Champions》制作人，以“让经典回合制宝可梦对战永远留存”为目标，集大成承接传统对战生态 [3][4]。他高度重视跨平台节奏与对战手感，借鉴《宝可梦大集结》经验压缩 Switch 与手机版上线间隔，并打磨断线重连、演出节奏、全招式 PP 调整与培育减负设计 [5][6][7]。
   citations:
   - n: 1
     post: 2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino
     title: 4Gamer.net 2015：宝可拳试玩与原田胜弘、星野正昭访谈
     date: '2015-02-16'
     publication: 4Gamer.net
-    detail: 谈宝可拳概念是让喜欢宝可梦但不擅长动作游戏的人也能玩，并说明等级相近匹配。
+    detail: 说明《宝可拳》采用手柄与全国通信匹配、兼顾新手上手与公平性的设计。
   - n: 2
+    post: 2016-05-12-interview-inside-pokken-tournament-developers
+    title: Inside Games 独家专访《宝可梦 铁拳锦标赛》开发核心：星野正昭 × 须崎春树 × 宇都宫崇人 × 桥本拓也详解动作格斗化革新、招式还原与竞技平衡
+    date: '2016-05-12'
+    publication: Inside Games 独家专访《宝可梦 铁拳锦标赛》开发核心：星野正昭 × 须崎春树 × 宇都宫崇人 × 桥本拓也详解动作格斗化革新、招式还原与竞技平衡
+    detail: 讲述自身作为宝可梦粉丝与格斗游戏开发者接手《宝可拳》的契机。
+  - n: 3
+    post: 2026-03-25-interview-eurogamer-de-2026-champions-hoshino
+    title: Eurogamer.de 2026：制作人星野正昭专访——《Pokémon Champions》回合制对战的集大成之作
+    date: '2026-03-25'
+    publication: Eurogamer.de
+    detail: 阐述在正作探索实时战斗之际，以《Pokémon Champions》延续回合制传统的定位。
+  - n: 4
     post: 2026-03-25-interview-famitsu-2026-champions-hoshino-1
     title: Fami通.com 2026：制作人星野正昭谈《Pokémon Champions》39问，目标让宝可梦对战永远留存
     date: '2026-03-25'
     publication: Fami通.com
-    detail: 提出让宝可梦对战永远留存，称本作是系列以往内容的集大成之作。
-  - n: 3
+    detail: 39 问详谈让宝可梦对战永续留存的愿景与降低培育门槛的思路。
+  - n: 5
+    post: 2026-05-13-interview-famitsu-2026-champions-hoshino-may
+    title: Fami通.com 2026年5月：星野正昭谈《Pokémon Champions》超时平局、单打官方大赛与全招式PP重构
+    date: '2026-05-13'
+    publication: Fami通.com
+    detail: 解读《Pokémon Champions》超时平局规则、单打官方赛与全招式 PP 重构。
+  - n: 6
+    post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1
+    title: '@DIME 2026：《Pokémon Champions》星野正昭 × 香川爱生特别对谈 第1章（前篇）：变强的秘诀与对战数据“定式”'
+    date: '2026-07-17'
+    publication: '@DIME'
+    detail: 与香川爱生对谈手机版断线重连回归功能及对战演出节奏打磨。
+  - n: 7
     post: 2026-08-20-interview-famitsu-2026-champions-hoshino-2
     title: Fami通.com 2026：星野正昭谈《Pokémon Champions》手机版与PJCS2026
     date: '2026-08-20'
     publication: Fami通.com
-    detail: 称最重视手机版与 Switch 版发售间隔，参照大集结约两个月的节奏。
+    detail: 结合《宝可梦大集结》经验解释手机版快速跟进上线与 PJCS2026 衔接。
   expertise:
-  - 对战设计
-  - 格斗游戏
-  - 跨平台发行
-  - 入门门槛
-  - 技术统筹
+  - 总监/制作人
+  - 格斗与对战系统
+  - 跨平台竞技运营
 - name: Masahiko Ota
   slug: oota-masahiko
   kind: staff
@@ -17635,29 +17776,6 @@
   expertise:
   - 本地化/海外QA
   - 管理/协调
-- name: Hirotaka Hayakawa
-  slug: hayakawa-hirotaka
-  kind: staff
-  interviews:
-    entries: 0
-    spoken_in: 0
-    columns: 0
-    first: null
-    last: null
-  credits:
-    games: 18
-    core_games: 5
-    span: 2014–2026
-    line: 署名 18 作（核心 5 作），2014–2026：管理/协调 7 作（2015–2024）。
-    expertise:
-    - 管理/协调
-    categories:
-    - cat: 特别感谢
-      games: 11
-    - cat: 管理/协调
-      games: 7
-  expertise:
-  - 管理/协调
 - name: Kensuke Arai
   slug: arai-kensuke
   kind: staff
@@ -18103,6 +18221,18 @@
     columns: 0
     first: '2010'
     last: '2010'
+  credits:
+    games: 7
+    core_games: 1
+    span: 2006–2023
+    line: 署名 7 作（核心 1 作），2006–2023：企划 6 作（2006–2023）。
+    expertise:
+    - 企划
+    categories:
+    - cat: 企划
+      games: 6
+    - cat: 特别感谢
+      games: 1
   summary: 五十岚宽参与《宝可梦巡护员》系列开发，关注玩家在街上的游玩状况与操作方式，并由此反思难度对年幼孩子的影响[1]。他谈到公司体质对开发的影响，认为若不把控制做扎实，游戏会变得不可收拾[1]。在伙伴皮丘的设计上，他参与寻找与普通皮丘不同的要素，最终采用乌克丽丽皮丘，因为乌克丽丽能通过声音传达心情并适合捕捉[1]。他还提到事件演出中乌克丽丽要素的运用，以及双人配合操作中难以默契的问题[1]。
   citations:
   - n: 1
@@ -18112,6 +18242,7 @@
     publication: Nintendo DREAM
     detail: 谈到在街上看到孩子玩《宝可梦巡护员》，并反思难度对年幼孩子太难。
   expertise:
+  - 企划
   - 操作设计
   - 难度调整
   - 伙伴设计
@@ -18149,6 +18280,15 @@
     columns: 0
     first: '2023'
     last: '2023'
+  credits:
+    games: 13
+    core_games: 11
+    span: 2014–2026
+    line: 署名 13 作（核心 11 作），2014–2026。
+    expertise: []
+    categories:
+    - cat: 特别感谢
+      games: 13
   summary: 上乡赖臣在株式会社宝可梦中心担任代表取缔役社长，负责把宝可梦的商品和服务直接送到顾客手中的业务 [1]。他经手的领域包括国内外宝可梦中心店铺、宝可梦中心线上商城与宝可梦咖啡馆等多种形式 [1]。在方法上，他重视通过顾客反应来推动业务，认为许多举措来自光靠销售数据无法衡量的顾客反应 [1]。他强调全体员工共有“为了宝可梦”的意识，并认同公司“让顾客带走宝可梦的商品和回忆”的使命 [1]。他还提出想提升店铺特有的体验价值、打磨发挥各地区特色的店铺建设，并把宝可梦送到亚洲地区更多地方 [1]。
   citations:
   - n: 1
@@ -18195,6 +18335,23 @@
     columns: 0
     first: '2010'
     last: '2010'
+  credits:
+    games: 20
+    core_games: 18
+    span: 1998–2025
+    line: 署名 20 作（核心 18 作），1998–2025：企划 18 作（1998–2025）、美术 6 作（2010–2017）、本地化/海外QA 1 作（2017）；2013 年《宝可梦 X·Y》起任组长（Game Dialogue Design）。
+    expertise:
+    - 企划
+    - 美术
+    categories:
+    - cat: 企划
+      games: 18
+    - cat: 美术
+      games: 6
+    - cat: 本地化/海外QA
+      games: 1
+    - cat: 特别感谢
+      games: 1
   summary: 松宫稔展在《宝可梦 黑／白》中担任剧本负责人，负责故事主题的设定与整体叙事方向 [1]。他主张不把故事做成善恶分明、劝善惩恶的框架，而是让玩家在两方主张看似都正确时自行思考相信什么 [1]。在创作时他有意不抱有“必须做成小孩子也能懂的简单故事”的固定观念，认为孩子会因被小看而不满 [1]。他参与讨论演出层面的处理，并指出本作在音乐与影像上投入较多，使高潮部分更具戏剧性 [1]。他还谈到主角青梅竹马黑连与白露的作用安排，与担任对手角色的N相区分 [1]。
   citations:
   - n: 1
@@ -18204,6 +18361,8 @@
     publication: 週刊ファミ通 2010年12月16日号
     detail: 称“解放宝可梦”是主要主题之一，N的构想由增田顺一先提出。
   expertise:
+  - 企划
+  - 美术
   - 剧本构成
   - 故事主题
   - 角色设定
@@ -18212,11 +18371,11 @@
   slug: nakagawa-shoko
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 3
+    spoken_in: 3
     columns: 4
     first: '2007'
-    last: '2007'
+    last: '2026'
   summary: 中川翔子在制作名单中没有游戏署名记录，本站收录的访谈中她以玩家身份发言。她讲述了自己在小学高年级时于旅行当天在机场购买《宝可梦》的经历，并称《宝可梦 绿》改变了自己的人生 [1]。她关注宝可梦的背影表现，认为大嘴雀的背影可爱、闪电鸟的背影棱角分明，让人感觉和宝可梦在一起 [1]。她也谈到在《宝可梦 珍珠》中带着水箭龟使用水炮，并留意到音效的表现 [1]。此外，她提到身边的女孩子开始玩《宝可梦》是在动画版播出之后，第1集播出时全班像过节一样 [1]。
   citations:
   - n: 1
@@ -18279,7 +18438,7 @@
   slug: ji-tian-zhi-shu
   kind: person
   interviews:
-    entries: 1
+    entries: 2
     spoken_in: 1
     columns: 0
     first: '2010'
@@ -18300,8 +18459,8 @@
   slug: shi-cun-long-tai-lang
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2010'
     last: '2010'
@@ -18322,24 +18481,29 @@
   slug: you-tian-man-hong
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 6
+    spoken_in: 4
     columns: 0
     first: '2019'
-    last: '2019'
-  summary: 有田满弘是宝可梦卡牌游戏的公认插画师，负责卡牌插画制作，从Creatures分配卡牌与委托开始，经草图、线稿、上色到交付，周期约2个月 [1]。他直到线稿都用铅笔在纸上画，上色则导入电脑进行数字上色 [1]。为提高表现力，他长期写生日常所见，把画材和小速写本放在裤兜里随时作画 [1]。他认为勉强去画并不好，不设“一天几张”的指标，只在想画时写生 [1]。
+    last: '2021'
+  summary: 有田满弘自 1996 年《宝可梦集换式卡牌游戏》第 1 弹起担任公认插画师，迄今已绘制超过 550 张卡牌（含初代喷火龙与大量 TAG TEAM GX 卡面） [2]。他原本在大学攻读电子工程并计划从事软件开发，后因作品集获业内赏识而走上职业插画道路 [2]。其标准流程约耗时两个月，坚持在线稿阶段以铅笔在纸上绘制，再扫描入电脑完成数码上色，并随身携带小速写本在有兴致时写生日常所见以锤炼表现力 [1][2]。
   citations:
   - n: 1
     post: 2019-02-12-interview-jdn-arita-pokemon-card-illustrator
     title: JDN（设计情报网站） 2019：插画师有田满弘谈宝可梦卡牌的余白与玩心
     date: '2019-02-12'
     publication: JDN
-    detail: 称截至2019年2月公认插画师约80名，由Creatures分配卡牌并委托，周期约2个月。
+    detail: 详述从 Creatures 委托到草图、纸上铅笔线稿与数码上色的两月周期及写生习惯。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-mitsuhiro-arita
+    title: 《illustration》No.229 专访有田满弘：从初代至今描绘超550张宝可梦卡牌的创作历程
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 回顾从电子工程学生转行插画、自 1996 年绘制逾 550 张宝可梦卡牌的历程。
   expertise:
-  - 卡牌插画
-  - 草图线稿
-  - 数字上色
-  - 日常写生
+  - 宝可梦卡牌插画
+  - 手绘线稿与数码上色
+  - 日常速写训练
 - name: 那须基仁
   slug: na-xu-ji-ren
   kind: person
@@ -18389,8 +18553,18 @@
     entries: 1
     spoken_in: 1
     columns: 0
-    first: '2023'
-    last: '2023'
+    first: '2019'
+    last: '2019'
+  credits:
+    games: 8
+    core_games: 5
+    span: 2012–2023
+    line: 署名 8 作（核心 5 作），2012–2023：美术 8 作（2012–2023）。
+    expertise:
+    - 美术
+    categories:
+    - cat: 美术
+      games: 8
   summary: 渡边敦在Creatures株式会社的动作团队担任设计负责人 [1]。据IMAGICA GEEQ报道，Creatures在《宝可梦 X・Y》之后的正篇系列中负责宝可梦的建模和动作制作，并制作提供用于《Pokémon GO》等作品及宣传影像、手办原型的宝可梦模型数据 [1]。其经手的领域涉及宝可梦的3D建模与动作制作 [1]。
   citations:
   - n: 1
@@ -18400,6 +18574,7 @@
     publication: IMAGICA GEEQ
     detail: 据IMAGICA GEEQ报道，渡边敦在动作团队担任设计负责人。
   expertise:
+  - 美术
   - 3D建模
   - 动作制作
   - 设计负责
@@ -18470,11 +18645,23 @@
   slug: zhang-wu-wu
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 3
+    spoken_in: 2
     columns: 0
-    first: '2025'
+    first: '2021'
     last: '2025'
+  credits:
+    games: 6
+    core_games: 1
+    span: 2016–2024
+    line: 署名 6 作（核心 1 作），2016–2024：美术 5 作（2016–2024）；2024 年《宝可梦集换式卡牌游戏 Pocket》起任部门总监（Apps Planning / Senior Art Director）。
+    expertise:
+    - 美术
+    categories:
+    - cat: 美术
+      games: 5
+    - cat: 特别感谢
+      games: 1
   summary: 长屋悟在《Pokémon TCG Pocket》相关会议上以Creatures美术开发部部长、高级美术总监身份出席，介绍宝可梦卡牌游戏的整体概念与移动游戏版的概念 [1]。据该篇报道，他讲解了卡牌收藏性的设计思路，包括按稀有度变化全息图种类、发光方式与UV印刷等特殊加工，从视觉上呈现稀有度层级 [1]。报道还提到，AR与SAR卡牌描绘能让人感受到宝可梦生态的插画，设计时会兼顾插画易看性来施加加工 [1]。其专长集中于卡牌视觉表现与稀有度加工设计。
   citations:
   - n: 1
@@ -18484,6 +18671,7 @@
     publication: ゲームメーカーズ
     detail: 据该篇报道，他以Creatures美术开发部部长、高级美术总监身份登台介绍卡牌概念。
   expertise:
+  - 美术
   - 卡牌视觉设计
   - 稀有度表现
   - 全息加工
@@ -18537,8 +18725,8 @@
   slug: ono-tatsuya
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 4
+    spoken_in: 4
     columns: 0
     first: '2026'
     last: '2026'
@@ -18561,8 +18749,8 @@
   slug: kogure-natsuki
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2026'
     last: '2026'
@@ -18584,31 +18772,35 @@
   slug: motoyama-keiichi
   kind: person
   interviews:
-    entries: 2
-    spoken_in: 2
+    entries: 7
+    spoken_in: 7
     columns: 0
     first: '2021'
     last: '2026'
-  summary: 本山敬一参与策划以“惊奇之心”为主题的宝可梦体验项目，主张让宝可梦像自然的一部分那样融入森林场景，而非单纯藏匿玩偶或手办 [1]。他重视通过试作品与儿童试玩反复验证，逐步确立让宝可梦自然融入及玩家寻找宝可梦的方法 [1]。在谜题设计上，他记录了围绕“观察自然即可明白”的方向与解谜取向之间的讨论，并将其视为项目的转折点 [1]。他还参与整体体验流程与基本游戏循环的构建，并组织每周会议汇集超过登场数量的宝可梦点子 [1]。据虎之门广告祭2026的节目介绍，他作为执行创意总监SIX参与该场实录对谈 [2]。
+  summary: 本山敬一是创意机构 SIX 的创办人兼执行创意总监，长期与株式会社宝可梦合作打造跨媒介与实体空间体验 [1][2]。在读卖乐园森林自然探索项目《Pokémon WONDER》中，他以蕾切尔·卡森的“惊奇之心（Sense of Wonder）”为轴心，主张拒绝简单藏匿玩偶，而是通过反复试制与儿童试玩让宝可梦作为自然的一部分融入森林生态，并组织周会汇集大量登场构想 [1]。此后他再度领衔 SIX 团队深度参与常设园区《宝可乐园·关东》的体验设计，在虎之门广告祭 2026 中系统复盘了如何在紧凑空间里营造让游客流连一整天的“宝可梦真实世界” [2][3]。
   citations:
   - n: 1
     post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
     title: Fami通.com 2021：宝可梦WONDER策划者访谈——宝可梦×自然×冒险的新玩法
     date: '2021-07-17'
     publication: Fami通.com
-    detail: 谈以“惊奇之心”为主题，主张宝可梦像自然一部分般融入森林，并组织每周会议汇集点子。
+    detail: 详述以“惊奇之心”打造《Pokémon WONDER》、结合自然探索与儿童试玩验证的过程。
   - n: 2
     post: 2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design
     title: 虎之门广告祭 2026：实录《宝可乐园 关东》的体验设计（鹿濑岛英介 × 大野达也 × SIX）
     date: '2026-10-12'
-    publication: 虎ノ門広告祭 2026 官方网站 节目介绍
-    detail: 据节目介绍，他以执行创意总监SIX身份参与《宝可乐园 关东》体验设计实录对谈。
+    publication: 虎之门广告祭 2026 官方网站 节目介绍
+    detail: 作为 SIX 执行创意总监主持虎之门广告祭《宝可乐园·关东》体验设计专场。
+  - n: 3
+    post: 2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design
+    title: MarkeZine 2026：为何游客会待上一整天？从《宝可乐园 关东》的体验设计看价值营造
+    date: '2026-11-27'
+    publication: MarkeZine
+    detail: 与小暮菜月、鹿濑岛英介拆解《宝可乐园·关东》高满意度背后的真实体验决策。
   expertise:
-  - 体验策划
-  - 自然融合设计
-  - 试玩验证
-  - 谜题设计
-  - 游戏循环
+  - 线下体验设计
+  - 创意总监
+  - 自然与空间叙事
 - name: 齋藤精一
   slug: saito-seiichi
   kind: person
@@ -18656,25 +18848,44 @@
   slug: jin-tian-ming-zi
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 3
+    spoken_in: 3
     columns: 0
     first: '2021'
-    last: '2021'
-  summary: 津田明子是「宝可梦WONDER」的策划者，专长在于把宝可梦与户外自然体验结合，设计让参与者在自然中寻找宝可梦的游玩方式[1]。她以「惊奇之感」×宝可梦为主题，出发点是想让大家通过宝可梦感受与自然接触的喜悦[1]。在企划中她主导引入解谜元素，并邀请RIDDLER协助，看重对方对宝可梦的理解与热情[1]。她重视在自然中表现宝可梦的平衡，认为宝可梦太显眼就无法成立为寻找宝可梦的游玩，过于融入自然又会找不到[1]。
+    last: '2022'
+  credits:
+    games: 3
+    core_games: 2
+    span: 2023–2025
+    line: 署名 3 作（核心 2 作），2023–2025。
+    expertise: []
+    categories:
+    - cat: 特别感谢
+      games: 3
+  summary: 津田明子任职于株式会社宝可梦，历任直营店、商品开发、海内外宣传及大型卡牌活动企划，是读卖乐园森林自然探索项目《Pokémon WONDER》的企划负责人 [1][3]。继 2014–2019 年都市型活动“皮卡丘大量发生中”之后，她提出走向真实山林、以“惊奇之心 × 宝可梦”回归自然原体验的构想，并邀请 RIDDLER 参与融入自然线索的解谜设计 [1][2]。在富士台《7 Rules》专访中，她以“绝不称宝可梦为‘角色’”等原则阐释对宝可梦生命感与自然融合平衡的坚持 [1][3]。
   citations:
   - n: 1
     post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
     title: Fami通.com 2021：宝可梦WONDER策划者访谈——宝可梦×自然×冒险的新玩法
     date: '2021-07-17'
     publication: Fami通.com
-    detail: 说明「宝可梦WONDER」以惊奇之感×宝可梦为主题，并请RIDDLER协助加入解谜元素。
+    detail: 详述从都市活动转向自然森林策划《Pokémon WONDER》、把握显眼与隐蔽平衡的思路。
+  - n: 2
+    post: 2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure
+    title: 株式会社宝可梦 官方专题 07：津田明子谈《Pokémon WONDER》与自然体验
+    date: '2021-08-13'
+    publication: 株式会社宝可梦 官方网站“注目话题”
+    detail: 讲述回归昆虫采集原点、在 4500 平方米“稻城之森”展开实地调查的企划初心。
+  - n: 3
+    post: 2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko
+    title: めざましmedia 2022：富士台『7 Rules』密着《Pokémon WONDER》制作人津田明子——“绝不称宝可梦为‘角色’”的 7 条法则
+    date: '2022-03-03'
+    publication: めざましmedia
+    detail: 《7 Rules》节目密着呈现其跨部门历练及“绝不称宝可梦为‘角色’”的 7 条工作法则。
   expertise:
-  - 企划策划
-  - 户外活动
-  - 自然体验
-  - 解谜玩法
-  - 跨方协作
+  - 户外自然企划
+  - 线下活动统筹
+  - 品牌世界观表达
 - name: 藤本海右
   slug: teng-ben-hai-you
   kind: person
@@ -18701,11 +18912,11 @@
   slug: zhong-tian-hu-ye
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2023'
-    last: '2023'
+    last: '2024'
   summary: 中畑虎也在《Pokémon Sleep》开发中负责统筹睡眠测量工具与游戏性之间的平衡，提出有意设置“收手的时机”，把让用户热衷的要素集中在起床时段 [1]。他关注睡眠习惯与社会性时差问题，将每周重置的游戏周期与周一早上的睡眠节奏评价相结合，使规律睡眠获得更高评价与报酬 [1]。在开发管理上，他说明发售推迟的原因包括与“Pokémon GO Plus +”同步对应、全球同步发布，以及上述平衡调整所耗费的劳力 [1]。他主张睡眠测量需长期持续才有价值，并希望玩家在白天无事可做时去玩其他游戏 [1]。
   citations:
   - n: 1
@@ -18724,11 +18935,11 @@
   slug: zhong-tian-tuo-shi
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2023'
-    last: '2023'
+    last: '2024'
   summary: 塚田拓実在《Pokémon Sleep》开发中负责2D动画制作，采用在自动补间基础上逐帧手动调整的方式，追求没有既视感的画面 [1]。他为每个睡姿加入揉眼、打哈欠等小动作，并参与昼夜表现与Unity 2D光照功能的试错和实装 [1]。在演出层面，他根据试作阶段反馈调整动画速度、加入一键跳过与“稍后查看功能”，以减轻早晨游玩负担 [1]。他还参与UI风格在睡眠测量工具与游戏之间的平衡取舍 [1]。
   citations:
   - n: 1
@@ -18747,11 +18958,11 @@
   slug: gong-chuan-jia-you
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2023'
-    last: '2023'
+    last: '2024'
   summary: 宮川佳祐参与《Pokémon Sleep》开发，经手设备与游戏同步推出的工作，并处理由此产生的故障与功能追加需求 [1]。他重视逐一梳理使用模式并反复验证实现，在测试中尽量让参与者真实入睡以发现预想不到的情况 [1]。他参与睡眠测量与评价机制的相关工作，说明系统利用智能手机加速度传感器检测身体活动，并在积累数据后改为与自身过去睡眠对比 [1]。他关注维护期间仍能测量睡眠等使用场景，并希望玩家通过连续一周拿100分的玩法感受睡眠的重要性 [1]。
   citations:
   - n: 1
@@ -18920,15 +19131,15 @@
       games: 1
   expertise:
   - 音乐
-- name: 黒田英明
+- name: 黑田英明
   slug: kuroda-hideaki
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 1
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2014'
+    last: '2014'
   credits:
     games: 3
     core_games: 3
@@ -18941,6 +19152,16 @@
       games: 3
   expertise:
   - 音乐
+  - 作曲与编曲
+  - 音效与叫声制作
+  summary: 黑田英明在 GAME FREAK 担任声音创作者，2013 至 2016 年间参与《X·Y》《欧米伽红宝石·阿尔法蓝宝石》与《太阳·月亮》的音乐、音效与宝可梦叫声制作 [1]。在《ORAS 超级音乐全集》官方小册子专栏中，他自述因未曾玩过原版《红宝石·蓝宝石》而从头补玩原作，一边与大森滋总监充分对齐原作忠实度与创新比例，一边完成了乘烈空坐升空迎战陨石等关键桥段的原创配乐《per aspera ad astra!》 [1]。
+  citations:
+  - n: 1
+    post: 2014-12-03-scan-overlap-oras-super-music-roundtable
+    title: 《宝可梦 欧米伽红宝石·阿尔法蓝宝石 超级音乐全集》官方小册子：创作者特别座谈会、专栏与附加曲解说
+    date: '2014-12-03'
+    publication: OVERLAP《ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート》付属ブックレット
+    detail: 在官方小册子专栏中回顾补玩原作及为烈空坐升空场景创作原创配乐的经过。
 - name: 橘田拓人
   slug: kitsuta-takuto
   kind: staff
@@ -18985,6 +19206,69 @@
       games: 3
   expertise:
   - 音乐
+- name: H.T.（2015策划访谈）
+  slug: gf-ht-planners-2015
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2015'
+    last: '2015'
+- name: H.T.（2019设计师特写）
+  slug: gf-ht-designer-2019
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2019'
+    last: '2019'
+- name: H.T.（2020程序员特写）
+  slug: gf-ht-programmer-2020
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2020'
+    last: '2020'
+- name: H.T.（系统程序员对谈）
+  slug: gf-ht-system-crosstalk
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2024'
+    last: '2024'
+- name: T.K.（技术美术特写）
+  slug: gf-tk-technical-artist
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+- name: T.K.（程序员特写）
+  slug: gf-tk-programmer
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2025'
+    last: '2025'
+- name: T.K.（新卒程序员对谈）
+  slug: gf-tk-new-programmer-crosstalk
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
 - name: 前馬宏充
   slug: maeba-hiromitsu
   kind: staff
@@ -19163,3 +19447,1099 @@
   expertise:
   - 音乐
   - 企划
+- name: 松丸亮吾
+  slug: matsumaru-ryogo
+  kind: person
+  interviews:
+    entries: 5
+    spoken_in: 4
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 松丸亮吾是解谜创作公司 RIDDLER 代表取缔役社长，在 2021 年读卖乐园森林自然探索项目《Pokémon WONDER》中受津田明子与本山敬一邀请担纲解谜玩法设计，并在 7 月 1 日发布会上与石原恒和、本山敬一同台亮相 [1][2][3]。团队摒弃常规纸笔谜题，将其团队对宝可梦生态的热爱转化为“调查队笔记”与自然线索观察，引导参与者在 4500 平方米原生态林地中凭直觉搜寻隐藏的宝可梦 [3][4]。
+  citations:
+  - n: 1
+    post: 2021-07-01-interview-gamewatch-2021-pokemon-wonder-press
+    title: GAME Watch 2021：森林各处都藏着宝可梦！《Pokémon WONDER》发布会与抢先体验报告
+    date: '2021-07-01'
+    publication: GAME Watch
+    detail: 与石原恒和、本山敬一同台出席《Pokémon WONDER》发布会并介绍活动构想。
+  - n: 2
+    post: 2021-07-02-interview-4gamer-2021-pokemon-wonder-press
+    title: 4Gamer 2021：《Pokémon WONDER》发布会与先行体验报告——在读卖乐园广阔森林中重温“宝可梦的原点”
+    date: '2021-07-02'
+    publication: 4Gamer.net
+    detail: 发布会现场报告记录 RIDDLER 参与自然探索体验的共创背景。
+  - n: 3
+    post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
+    title: Fami通.com 2021：宝可梦WONDER策划者访谈——宝可梦×自然×冒险的新玩法
+    date: '2021-07-17'
+    publication: Fami通.com
+    detail: 主创访谈中津田明子与团队详述邀请 RIDDLER 将解谜融入自然线索的考量。
+  - n: 4
+    post: 2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure
+    title: 株式会社宝可梦 官方专题 07：津田明子谈《Pokémon WONDER》与自然体验
+    date: '2021-08-13'
+    publication: 株式会社宝可梦 官方网站“注目话题”
+    detail: 官方专题呈现“调查笔记”引导玩家在森林中循迹寻找宝可梦的玩法设计。
+  expertise:
+  - 解谜设计
+  - 实景探索活动
+  - 跨界企划合作
+- name: 曾原俊雄
+  slug: sohara-toshio
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 曾原俊雄担任读卖乐园（よみうりランド）项目负责人，参与推动 2021 年自然冒险企划《Pokémon WONDER》在园区深处约 20 年未曾开发、面积达 4500 平方米的原生林地落地运营，在先行体验会期间向媒体介绍了与自然生态共存的场地维护趣闻 [1]。
+  citations:
+  - n: 1
+    post: 2021-07-02-interview-denfami-2021-pokemon-wonder-preview
+    title: 電ファミニコゲーマー 2021：《Pokémon WONDER》发布会与先行体验报告——自然素材宝可梦也会遭野生狸猫与蚂蚁啃食？
+    date: '2021-07-02'
+    publication: 電ファミニコゲーマー
+    detail: 电Fami先行体验报告记录读卖乐园开放 4500 平方米原生态林地与自然素材维护细节。
+  expertise:
+  - 主题乐园运营
+  - 原生林地场地协作
+- name: 中谷芙二子
+  slug: nakaya-fujiko
+  kind: person
+  interviews:
+    entries: 4
+    spoken_in: 2
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 中谷芙二子是国际知名的日本环境艺术家（雾之雕塑家），在 2021 年读卖乐园森林自然探索项目《Pokémon WONDER》中受邀参与自然环境艺术呈现，将纯净水雾装置与原生林地生态融合，烘托“不借助数字设备、以五感亲近自然与宝可梦”的沉浸氛围 [1][2][3]。
+  citations:
+  - n: 1
+    post: 2021-07-01-interview-gamewatch-2021-pokemon-wonder-press
+    title: GAME Watch 2021：森林各处都藏着宝可梦！《Pokémon WONDER》发布会与抢先体验报告
+    date: '2021-07-01'
+    publication: GAME Watch
+    detail: 发布会与体验报告记录《Pokémon WONDER》在读卖乐园森林引入自然雾境体验。
+  - n: 2
+    post: 2021-07-02-interview-denfami-2021-pokemon-wonder-preview
+    title: 電ファミニコゲーマー 2021：《Pokémon WONDER》发布会与先行体验报告——自然素材宝可梦也会遭野生狸猫与蚂蚁啃食？
+    date: '2021-07-02'
+    publication: 電ファミニコゲーマー
+    detail: 先行体验报告详述原生林地环境装置与自然素材宝可梦的实景融合。
+  - n: 3
+    post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
+    title: Fami通.com 2021：宝可梦WONDER策划者访谈——宝可梦×自然×冒险的新玩法
+    date: '2021-07-17'
+    publication: Fami通.com
+    detail: 主创访谈记述项目邀请各领域创作者共筑自然“惊奇之心”体验的幕后。
+  expertise:
+  - 雾之雕塑
+  - 环境艺术装置
+  - 自然空间协同
+- name: 松尾谦二郎
+  slug: matsuo-kenjiro
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+- name: 濵野峻行
+  slug: hamano-takayuki
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+- name: 畠山洋一郎
+  slug: hatakeyama-yoichiro
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+- name: 米田望
+  slug: yoneda-nozomi
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+- name: 长嶋海里
+  slug: nagashima-kairi
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+- name: 高木公知
+  slug: takagi-masatomo
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+- name: 前川贵行
+  slug: maekawa-takayuki
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 1
+    columns: 0
+    first: '2026'
+    last: '2026'
+  summary: 前川贵行是日本知名野生动物摄影师，受邀担任常设户外设施《宝可乐园·关东》官方生态视觉摄影师，用真实野生动物摄影手法拍摄园区内 600 余只宝可梦 [1][2]。在 2026 年专访中，他分享了自己如何凌晨五点半即进场蹲守冬日 6:20 逆光日出拍摄大岩蛇与大钢蛇、又在傍晚柔光下捕捉喵喵熟睡的惬意神态，依每只宝可梦的性格与时段规划快门以赋予雕塑般的“野生生命感” [2]。
+  citations:
+  - n: 1
+    post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
+    title: Gamer 2026：《宝可乐园 关东》盛大开业典礼实录——伊藤宪二郎、沟口烈、增田顺一登台致辞
+    date: '2026-02-05'
+    publication: Gamer
+    detail: 《宝可乐园·关东》开业典礼报道记录设施官方生态视觉企划背景。
+  - n: 2
+    post: 2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa
+    title: 宝可梦发烧友俱乐部 2026：专访野生动物摄影师前川贵行——如何拍出《宝可乐园 关东》600 余只宝可梦的“野生生命感”
+    date: '2026-07-01'
+    publication: ポケモンだいすきクラブ
+    detail: 详述凌晨蹲守日出逆光与傍晚柔光拍摄园区 600 余只宝可梦生命感的创作过程。
+  expertise:
+  - 野生动物摄影
+  - 户外生态布光
+  - 线下设施视觉记录
+- name: 沟口烈
+  slug: mizoguchi-retsu
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2026'
+    last: '2026'
+  summary: 沟口烈担任株式会社读卖乐园社长兼合同会社宝可乐园·关东社长，负责统筹位于读卖乐园森林中的全球首座宝可梦常设户外设施《宝可乐园·关东》的建设与运营 [1]。2026 年 2 月 5 日在宝可梦 30 周年开业典礼上，他与伊藤憲二郎、增田顺一同台致辞，承诺以读卖乐园全体员工的诚挚款待迎接来自世界各地的宝可梦粉丝 [1]。
+  citations:
+  - n: 1
+    post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
+    title: Gamer 2026：《宝可乐园 关东》盛大开业典礼实录——伊藤宪二郎、沟口烈、增田顺一登台致辞
+    date: '2026-02-05'
+    publication: Gamer
+    detail: 在《宝可乐园·关东》盛大开业典礼上代表合同会社与读卖乐园登台致辞。
+  expertise:
+  - 主题乐园经营
+  - 常设设施运营管理
+- name: 中村光一
+  slug: nakamura-koichi
+  kind: person
+  interviews:
+    entries: 6
+    spoken_in: 5
+    columns: 0
+    first: '1996'
+    last: '2016'
+  summary: 中村光一是 Chunsoft（现 Spike Chunsoft）创始人兼会长，也是《宝可梦不可思议迷宫》全系列制作人，在 1996 年《游戏批评》中与田尻智、小岛秀夫同场探讨“何谓游戏设计”，指出以视听价值感承载阅读乐趣、确立核心概念的重要性 [1]。他与石原恒和相交十余年，N64《风来的西林2》“魔物王国”本就受《宝可梦》启发，因而欣然接下合作并推动了“玩家变成宝可梦、让宝可梦开口说话”的大胆跨界，初代《赤·青救助队》全球销量突破 550 万份 [2][3]。2016 年他与长畑成一郎深度复盘了《不可思议的迷宫》系列数值调校与游戏“编辑”方法论 [4]。
+  citations:
+  - n: 1
+    post: 1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
+    title: ゲーム批評 1996：什么是游戏设计？——小岛秀夫 × 中村光一 × 田尻智三视角访谈
+    date: '1996-07-01'
+    publication: ゲーム批評
+    detail: 以《弟切草》为例阐释核心概念确立与核心玩法纯粹性的设计观。
+  - n: 2
+    post: 2005-10-14-interview-famitsu-880-2005-ishihara-nakamura-miyamoto-pmd
+    title: 《周刊 Fami通》No.880（2005）：石原恒和 × 中村光一 × 宫本茂三人对谈——《宝可梦不可思议迷宫 青之救助队·赤之救助队》如何融合两大系列、双平台发售与让宝可梦开口说话
+    date: '2005-10-14'
+    publication: 週刊ファミ通 No.880
+    detail: 与石原恒和、宫本茂对谈两大系列融合、双平台开发及宝可梦开口说话的抉择。
+  - n: 3
+    post: 2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel
+    title: 《周刊 Fami通》（2007年4月6日号）：石原恒和 × 中村光一对谈——《宝可梦不可思议迷宫》全球突破550万份与任天堂 DS 双版本续作首度披露
+    date: '2007-04-06'
+    publication: 週刊ファミ通
+    detail: 回顾首作全球突破 550 万份，称赞石原恒和始终把“游戏好玩”置于首位。
+  - n: 4
+    post: 2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata
+    title: 电Fami Nico Gamer 2016：中村光一与长畑成一郎谈《不可思议的迷宫》的数值调整与游戏「编辑」
+    date: '2016-03-07'
+    publication: 电Fami Nico Gamer
+    detail: 与长畑成一郎长篇回顾《不可思议的迷宫》诞生原点与数值平衡编辑之道。
+  expertise:
+  - 总监/制作人
+  - 类Rogue迷宫开发
+  - 游戏编辑与核心玩法
+- name: 小岛秀夫
+  slug: kojima-hideo
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '1996'
+    last: '1996'
+  summary: 小岛秀夫是知名游戏监督（时任 Konami），在 1996 年日本评论杂志《游戏批评》经典企划中与田尻智、中村光一同场受访探讨“何谓游戏设计” [1]。他指出作品的“主题”与玩法本身同等重要，开发中最具挑战的正是构筑足以激活玩法的主题，并以《斯纳彻》《宇宙骑警》中对话时仍手持配枪扣住扳机的设计为例，阐释如何为静态指令冒险游戏注入“实时感”与电影化张力 [1]。
+  citations:
+  - n: 1
+    post: 1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
+    title: ゲーム批評 1996：什么是游戏设计？——小岛秀夫 × 中村光一 × 田尻智三视角访谈
+    date: '1996-07-01'
+    publication: ゲーム批評
+    detail: 与田尻智、中村光一三视角探讨游戏设计，阐述主题统御玩法与“实时感”手法。
+  expertise:
+  - 游戏监督
+  - 主题驱动与实时交互设计
+- name: 串田理子
+  slug: kushida-riko
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '1996'
+    last: '1996'
+  summary: 串田理子是日本资深游戏撰稿人，1996 年在软银旗下《Arcade Game Magazine》中与 GAME FREAK 社长田尻智展开街机“体感框体”回望对谈 [1]。两人从百货屋顶电动木马一路追忆至《Pole Position》全舱框体等 1980 年代大型街机浪潮，留下了珍贵的初代宝可梦发售同年田尻智街机思想史料 [1]。
+  citations:
+  - n: 1
+    post: 1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets
+    title: Arcade Game Magazine 1996：体感框体回望录——田尻智 × 串田理子街机访谈
+    date: '1996-08-01'
+    publication: Arcade Game Magazine
+    detail: 与田尻智共话日本大型街机体感框体演进史及个人追寻《Pole Position》机台的往事。
+  expertise:
+  - 街机史撰稿
+  - 体感框体对谈
+- name: 土屋润一郎
+  slug: tsuchiya-junichiro
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2000'
+    last: '2000'
+  summary: 土屋润一郎任职于小学馆Production 媒体事业部授权部二课，2000 年在任天堂官网《N.O.M》专访中与国际部同事共同揭秘宝可梦角色版权管理幕后 [1]。团队不仅统筹着日本国内逾 4000 种角色周边及航空、铁路等大型跨界宣传企划，还坚持召开每周六小时的版权监修会议以严守世界观与商品品质底线 [1]。
+  citations:
+  - n: 1
+    post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
+    title: N.O.M 2000年6月号：小学馆Production版权团队专访——4000余种周边、每周六小时版权会议与全球授权幕后
+    date: '2000-06-01'
+    publication: 任天堂官网「N.O.M」2000年6月号
+    detail: 《N.O.M》专访详述小学馆Production 管理 4000 余种宝可梦周边及全球授权体系。
+  expertise:
+  - 角色版权管理
+  - 周边商品授权监修
+- name: 斋藤清美
+  slug: saito-kiyomi
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2000'
+    last: '2000'
+  summary: 斋藤清美任职于小学馆Production 媒体事业部国际部，在 2000 年《N.O.M》专访中与土屋润一郎、伏见明音共同介绍了宝可梦在全球 400 余家授权厂商、八种语言市场中推进周边授权与版权统一监修的实务体系 [1]。
+  citations:
+  - n: 1
+    post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
+    title: N.O.M 2000年6月号：小学馆Production版权团队专访——4000余种周边、每周六小时版权会议与全球授权幕后
+    date: '2000-06-01'
+    publication: 任天堂官网「N.O.M」2000年6月号
+    detail: 参与《N.O.M》版权团队专访，介绍宝可梦海外角色授权与跨语种监修幕后。
+  expertise:
+  - 国际角色授权
+  - 海外版权监修
+- name: 伏见明音
+  slug: fushimi-akane
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2000'
+    last: '2000'
+  summary: 伏见明音任职于小学馆Production 媒体事业部国际部，在 2000 年《N.O.M》专访中与土屋润一郎、斋藤清美共同受访，分享了宝可梦商品化热潮下国际授权协作与严格版权把关的一线运作 [1]。
+  citations:
+  - n: 1
+    post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
+    title: N.O.M 2000年6月号：小学馆Production版权团队专访——4000余种周边、每周六小时版权会议与全球授权幕后
+    date: '2000-06-01'
+    publication: 任天堂官网「N.O.M」2000年6月号
+    detail: 参与《N.O.M》版权团队专访，分享国际部推进宝可梦海外授权的实务经验。
+  expertise:
+  - 国际角色授权
+  - 海外版权监修
+- name: 清水朋子
+  slug: shimizu-tomoko
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2000'
+    last: '2000'
+  summary: 清水朋子任职于株式会社 Media Factory 宝可梦集换式卡牌游戏事业部，在 2000 年《N.O.M》专访中系统回顾了宝可梦卡牌自 1996 年 10 月首发后三年半内累计出货达 18.5 亿张、日本小学生认知度高达约 97% 且以 8 种语言风靡海外的爆发历程，并介绍了迎接《★neo》新世代系列的企划动向 [1]。
+  citations:
+  - n: 1
+    post: 2000-06-01-interview-nom-2000-06-media-factory-ptcg
+    title: N.O.M 2000年6月号：Media Factory清水朋子谈宝可梦集换式卡牌游戏——累计出货18.5亿张与★neo新世界热潮
+    date: '2000-06-01'
+    publication: 任天堂官网「N.O.M」2000年6月号
+    detail: 《N.O.M》专访披露宝可梦卡牌累计出货 18.5 亿张及日本小学生 97% 认知度的热潮数据。
+  expertise:
+  - 集换式卡牌发行
+  - 市场推广与海外拓展
+- name: 长田牧子
+  slug: osada-makiko
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+  summary: 长田牧子担任宝可梦中心株式会社公关负责人，2000 年在《N.O.M》7 月号专访中与村井由美子及东京店店员共同分享了宝可梦中心东京店与大阪店的 1600 余种原创周边、卡牌道馆交流空间及避开周末一小时排队高峰的暑期逛店攻略，阐释了门店“赋予活力”的服务理念 [1]。
+  citations:
+  - n: 1
+    post: 2000-07-01-interview-nom-2000-07-pokemon-center-pr
+    title: N.O.M 2000年7月号：宝可梦中心公关长田牧子、村井由美子与东京店员访谈——2000年暑期攻略与“赋予活力”的服务理念
+    date: '2000-07-01'
+    publication: 任天堂官网「N.O.M」2000年7月号
+    detail: 《N.O.M》专访介绍宝可梦中心东京与大阪两店特色、限定周边及服务理念。
+  expertise:
+  - 宝可梦中心公关
+  - 直营门店服务理念
+- name: 村井由美子
+  slug: murai-yumiko
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+  summary: 村井由美子担任宝可梦中心株式会社公关负责人（并曾于《宝可梦频道》动画单元任协调），在 2000 年《N.O.M》专访中与长田牧子共同介绍了宝可梦中心东京店的错峰游览建议、限定铜锣烧与二楼卡牌道馆的粉丝互动生态 [1]。
+  citations:
+  - n: 1
+    post: 2000-07-01-interview-nom-2000-07-pokemon-center-pr
+    title: N.O.M 2000年7月号：宝可梦中心公关长田牧子、村井由美子与东京店员访谈——2000年暑期攻略与“赋予活力”的服务理念
+    date: '2000-07-01'
+    publication: 任天堂官网「N.O.M」2000年7月号
+    detail: 《N.O.M》专访分享宝可梦中心东京店错峰购物攻略与“赋予活力”的待客哲学。
+  expertise:
+  - 宝可梦中心公关
+  - 门店运营与动画协力
+- name: Dimitrios Chamouratidis
+  slug: dimitrios-chamouratidis
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2003'
+    last: '2003'
+  summary: Dimitrios Chamouratidis 在希腊攻读物理与计算机科学、曾任职英国赛车游戏公司负责动力学引擎与粒子特效，因向往日本游戏的高品质视觉与叙事而加入初创期的 Genius Sonority，先后在《宝可梦圆形竞技场》《XD 暗之旋风》《宝可梦对战革命》中负责战斗与系统程序及 3D 视觉特效 [1]。他表示之所以选择规模尚小的初创团队，正是看重每位成员意见都容易获采纳、能够主动而非被动投入创作的氛围 [1]。
+  citations:
+  - n: 1
+    post: 2003-12-24-interview-genius-sonority-2003-12-programmer
+    title: Genius Sonority 官网 2003：程序员 Dimitrios Chamouratidis 专访——在初创团队做“不再被动”的《宝可梦圆形竞技场》开发
+    date: '2003-12-24'
+    publication: Genius Sonority 官方网站
+    detail: 官网专访讲述从希腊与英国转战日本、在 Genius Sonority 负责视觉特效与 3D 引擎开发的经历。
+  expertise:
+  - 3D 引擎与特效程序
+  - 战斗系统编程
+- name: 保谷千佳
+  slug: hoya-chika
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2003'
+    last: '2003'
+  summary: 保谷千佳是 Genius Sonority 开发部 CG 设计师，在《宝可梦圆形竞技场》开发中一人横跨角色建模、场景物件制作、片头影片剪辑、过场演示与片尾职员表影像等多项任务 [1]。她以极度审慎的工作态度著称，力求在有限工期内忠实还原需求，并通过反复核对最终数据将潜在 Bug 隐患降至最低，同时高度评价各工种齐聚一室的高效协作环境 [1]。
+  citations:
+  - n: 1
+    post: 2003-12-30-interview-genius-sonority-2003-12-graphic
+    title: Genius Sonority 官网 2003：CG 设计师保谷千佳专访——从角色建模到片头片尾影像，《宝可梦圆形竞技场》的细密打磨
+    date: '2003-12-30'
+    publication: Genius Sonority 官方网站
+    detail: 官网专访回顾负责《宝可梦圆形竞技场》角色建模与片头片尾影像制作及严密质检心得。
+  expertise:
+  - 3D 角色与场景建模
+  - 片头片尾影像剪辑
+  - 数据质检
+- name: 青海亮太
+  slug: aomi-ryota
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2003'
+    last: '2003'
+  summary: 青海亮太早年出身玩具厂商企划开发岗位，后转入 Genius Sonority 企划室，参与《宝可梦圆形竞技场》《宝可梦方块》《XD 暗之旋风》的游戏设计 [1]。在《圆形竞技场》中，他负责撰写统筹全作流程的规格说明书与菜单界面设计，力求向程序与美术清晰传达数据需求；他提出“游戏归根结底应当是让玩家乐在其中的‘玩具（TOY）’，而非强加给玩家的‘作品’”的设计主张 [1]。
+  citations:
+  - n: 1
+    post: 2003-12-30-interview-genius-sonority-2003-12-planning
+    title: Genius Sonority 官网 2003：企划青海亮太专访——“不是制作‘作品’，游戏归根结底应当是‘玩具（TOY）’”
+    date: '2003-12-30'
+    publication: Genius Sonority 官方网站
+    detail: 官网专访阐释从玩具业转战游戏的“TOY”哲学及统筹全作规格书的实践。
+  expertise:
+  - 游戏企划
+  - 规格书与菜单设计
+  - 玩具化游戏理念
+- name: 横山志织
+  slug: yokoyama-shiori
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2003'
+    last: '2003'
+  summary: 横山志织在初创期的 Genius Sonority 担任总务部职员，致力于以细致观察与主动关怀为《宝可梦圆形竞技场》开发团队营造顺畅舒适的工作环境 [1]。她提到公司不局限于既定手册、鼓励自主摸索最佳做法并一管到底，并在《圆形竞技场》制作期间破例参与了部分开发侧工作（署名剧本管理），切身体验了团队协作打造一款游戏的乐趣与艰辛 [1]。
+  citations:
+  - n: 1
+    post: 2003-12-30-interview-genius-sonority-2003-12-secretary
+    title: Genius Sonority 官网 2003：总务部横山志织专访——以自主创新的后台支撑护航《宝可梦圆形竞技场》开发团队
+    date: '2003-12-30'
+    publication: Genius Sonority 官方网站
+    detail: 官网专访分享以自主创新后台服务护航《圆形竞技场》并跨界体验开发实务的经历。
+  expertise:
+  - 开发团队总务支持
+  - 脚本与制作协力
+- name: 齐藤正刚
+  slug: saito-masataka
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2004'
+    last: '2004'
+  summary: 齐藤正刚是 Genius Sonority 开发部音效设计师，2003 至 2011 年间连续负责《宝可梦圆形竞技场》《宝可梦方块》《XD》《对战革命》及《宝可梦打字冒险》全部 5 作的音效制作 [1]。在《圆形竞技场》中，他独自一人打磨了涵盖宝可梦叫声、招式与拿手碎裂爆炸声在内的约 2000 种音效，竭力避免声音雷同，并盛赞全工种同层办公带来的即时沟通优势 [1]。
+  citations:
+  - n: 1
+    post: 2004-02-25-interview-genius-sonority-2004-02-masataka-saito
+    title: Genius Sonority 官网 2004：音效设计师齐藤正刚专访——独自打造《宝可梦圆形竞技场》约 2000 种音效的幕后
+    date: '2004-02-25'
+    publication: Genius Sonority 官方网站
+    detail: 官网专访讲述独自创作《圆形竞技场》约 2000 种音效与打磨张扬破坏系音效的幕后。
+  expertise:
+  - 音效设计
+  - 宝可梦叫声与破坏系音效
+- name: 原田胜弘
+  slug: harada-katsuhiro
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 2
+    columns: 0
+    first: '2014'
+    last: '2015'
+  summary: 原田胜弘是万代南梦宫娱乐《铁拳》系列制作人，并与株式会社宝可梦联合担纲《宝可拳 POKKÉN TOURNAMENT》制作人 [1]。他在 2014 年 TGS 专访中披露，当初万代南梦宫本携其他联动案洽谈，石原恒和却当场提议借《铁拳》开发新作并钦定片名“宝可拳” [1]。在 2015 年场测访谈中，他与星野正昭分享了力主引入跨店全国联机匹配、消除街机厅当面乱入心理门槛的设计思路，让宝可梦粉丝能像家用机联网一样轻松投入格斗对战 [2]。
+  citations:
+  - n: 1
+    post: 2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken
+    title: 4Gamer.net 2014（TGS 2014 专访节选）：原田胜弘谈《宝可拳 POKKÉN TOURNAMENT》——石原恒和钦点片名、远近双模式切换与街机“虎穴”的觉悟
+    date: '2014-10-08'
+    publication: 4Gamer.net
+    detail: 揭秘石原恒和当场拍板联动《铁拳》并钦定“宝可拳”片名的立项始末。
+  - n: 2
+    post: 2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino
+    title: 4Gamer.net 2015：宝可拳试玩与原田胜弘、星野正昭访谈
+    date: '2015-02-16'
+    publication: 4Gamer.net
+    detail: 与星野正昭解读全国店铺间通信对战与专用手柄降低街机入门门槛的考量。
+  expertise:
+  - 格斗游戏制作人
+  - 跨社联合开发
+  - 街机对战体验
+- name: 相场大佑
+  slug: aiba-daisuke
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 2
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 相场大佑是北海道三笠市立博物馆主任研究员兼策展员，自幼因喜爱“化石宝可梦”菊石兽而走上古生物学研究之路，并亲自向株式会社宝可梦提交企划原案，携手日本国立科学博物馆促成全国巡回特展《宝可梦化石博物馆》 [1]。他以“观察与比较”这一科学基本方法贯穿展览设计，引导观众将怪颚龙与带羽霸王龙复原争议、盾甲龙／护城龙与角龙类化石对照研读，在趣味体验中架起虚拟世界与真实古生物学的桥梁 [1][2]。
+  citations:
+  - n: 1
+    post: 2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology
+    title: 株式会社宝可梦 官方专题 05：《宝可梦化石博物馆》——深不可测的宝可梦世代之力
+    date: '2021-05-11'
+    publication: 株式会社ポケモン コーポレートサイト 注目の話題
+    detail: 讲述因热爱菊石兽走上科研之路并主动提案促成《宝可梦化石博物馆》的缘起。
+  - n: 2
+    post: 2021-10-20-scan-switch-2021-aiba-daisuke-fossil-museum
+    title: SWITCH 2021年11月号“宝可梦化石博物馆”特辑与相场大佑专访：连接现实化石与宝可梦化石
+    date: '2021-10-20'
+    publication: SWITCH Vol.39 No.11
+    detail: 在《SWITCH》专访中以怪颚龙、护城龙对照真实恐龙化石，阐释科学观察比较法。
+  expertise:
+  - 古生物学研究
+  - 博物馆策展
+  - 化石科普跨界企划
+- name: 香川爱生
+  slug: kagawa-manao
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 2
+    columns: 0
+    first: '2026'
+    last: '2026'
+  summary: 香川爱生是日本将棋联盟女流四段棋士，同时是自《宝可梦 金·银》入坑、自 Wii《宝可梦对战革命》起痴迷竞技对战的资深玩家 [2]。2026 年在纪念《Pokémon Champions》全球突破 1,000 万下载的 @DIME 上下篇特别对谈中，她与制作人星野正昭从棋手视角切入，高度评价手机版随时开局、断线重连及招募培育减负的便利性，并以本命宝可梦巨钳螳螂为例探讨读心博弈与对战环境定式 [1][2]。
+  citations:
+  - n: 1
+    post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1
+    title: '@DIME 2026：《Pokémon Champions》星野正昭 × 香川爱生特别对谈 第1章（前篇）：变强的秘诀与对战数据“定式”'
+    date: '2026-07-17'
+    publication: '@DIME'
+    detail: 与星野正昭对谈《Pokémon Champions》便捷开局、招募育成及对战数据“定式”。
+  - n: 2
+    post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2
+    title: '@DIME 2026：《Pokémon Champions》星野正昭 × 香川爱生特别对谈 第2章（后篇）：PJCS 2026 神仙局、平衡调整与太晶化展望'
+    date: '2026-07-17'
+    publication: '@DIME'
+    detail: 回顾自《金·银》与《对战革命》入坑经历，以巨钳螳螂谈竞技读心与 PJCS 2026。
+  expertise:
+  - 将棋女流棋士
+  - 宝可梦竞技对战视角
+  - 跨界对谈嘉宾
+- name: 糸井重里
+  slug: itoi-shigesato
+  kind: person
+  interviews:
+    entries: 7
+    spoken_in: 4
+    columns: 0
+    first: '1999'
+    last: '2018'
+  summary: 糸井重里是日本知名文案撰稿人、株式会社ほぼ日社长及《MOTHER》系列生父，1989 年与任天堂联合创立 APE 公司，邀请石原恒和出任副社长并汇聚了跨界创作者，为早期宝可梦企划落地提供了关键土壤 [2][3][4]。他在ほぼ日《树上的秘密基地》中与宫本茂、岩田聪深度对谈《宝可梦随乐拍》开发幕后，以“解决问题的快感”与明确目标剖析创作团队的内驱力 [1]；2003 年亦与铃木庆一、田中宏和长篇追忆《MOTHER》音乐诞生秘话 [5]。
+  citations:
+  - n: 1
+    post: 1999-05-13-interview-hobonichi-1999-jack-and-beans-snap
+    title: ほぼ日 1999：岩田聪、宫本茂与 Jack and Beans 团队谈《宝可梦随乐拍》的诞生
+    date: '1999-05-13'
+    publication: ほぼ日刊イトイ新聞「樹の上の秘密基地」第 5 弹
+    detail: 与岩田聪、宫本茂对谈《宝可梦随乐拍》，阐释目标明确团队的创作动机。
+  - n: 2
+    post: 2000-07-01-interview-nom-2000-07-takashi-kawaguchi
+    title: N.O.M 2000年7月号：任天堂川口孝司专访——从 APE 聚会立项、三年搁置到七万八千封梦幻应募信的诞生秘话
+    date: '2000-07-01'
+    publication: 任天堂官网「N.O.M」2000年7月号
+    detail: 川口孝司追述任天堂与糸井重里共创 APE 及早期宝可梦结缘经过。
+  - n: 3
+    post: 2000-12-10-scan-pokemon-story-chinese-genesis
+    title: 《口袋中的秘密 POKEMON STORY》（日经BP原著／《口袋迷》十周年中文选译本）：宝可梦创世与集换式卡牌崛起纪实
+    date: '2000-12-10'
+    publication: 日经BP社《ポケモン・ストーリー》
+    detail: 记述 APE 聚会与初代《胶囊怪兽》提案的早期历史背景。
+  - n: 4
+    post: 2009-04-01-interview-tsukucomm-2009-ishihara-tsunekazu
+    title: 《筑波通信》2009年4月号：石原恒和专访——在筑波大学初遇计算机、1991年着手制作初代《宝可梦》与打磨“最有趣”的坚持
+    date: '2009-04-01'
+    publication: 筑波大学宣传刊物《筑波通信》
+    detail: 石原恒和回顾出任糸井重里所创 APE 副社长的渊源。
+  - n: 5
+    post: 2003-05-29-interview-hobonichi-2003-mother-music-suzuki-tanaka-itoi
+    title: 几乎日刊糸井新闻 2003：《MOTHER 的音乐太魔鬼了》（全 13 回完结）——铃木庆一 × 田中宏和 × 糸井重里五万字长篇座谈与致玩家书
+    date: '2003-05-29'
+    publication: ほぼ日刊イトイ新聞
+    detail: 与铃木庆一、田中宏和五万字长谈《MOTHER》系列音乐创作秘辛。
+  expertise:
+  - 文案与游戏企划
+  - APE 联合创立
+  - 团队动机与创作对谈
+- name: 元宫秀介
+  slug: motomiya-shusuke
+  kind: person
+  interviews:
+    entries: 6
+    spoken_in: 5
+    columns: 0
+    first: '2002'
+    last: '2022'
+  summary: 元宫秀介是编辑制作公司 One-Up 代表，长期担任《宝可梦》官方攻略本、图鉴与原声带小册子的资深主编与采访撰稿人 [1][3][4]。自 2002 年《Pokémon Card Trainers》专题探访宝可梦卡牌e“神秘大陆”与赤羽卓美专访起，他持续在一线深度采写核心开发者，包括 OVERLAP《ORAS 超级音乐全集》创作者座谈、《究极之日·究极之月》大森滋与岩尾和昌对谈、《Let's Go》增田顺一完全版攻略本专访以及 PTCGIC 插画师对谈专栏，为系列留下了大量高密度一手史料 [1][2][3][4][5]。
+  citations:
+  - n: 1
+    post: 2002-09-05-scan-card-trainers-motomiya-mysterious-continent
+    title: 《Pokémon Card Trainers》Vol.14–18 特辑：元宫秀介探寻宝可梦卡牌 e“神秘大陆”的秘密
+    date: '2002-09-05'
+    publication: 株式会社ポケモン／メディアファクトリー『Pokémon Card Trainers』Vol.14
+    detail: 执笔《Pokémon Card Trainers》特辑，专访赤羽卓美探秘宝可梦卡牌e。
+  - n: 2
+    post: 2014-12-03-scan-overlap-oras-super-music-roundtable
+    title: 《宝可梦 欧米伽红宝石·阿尔法蓝宝石 超级音乐全集》官方小册子：创作者特别座谈会、专栏与附加曲解说
+    date: '2014-12-03'
+    publication: OVERLAP《ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート》付属ブックレット
+    detail: 负责《ORAS 超级音乐全集》官方小册子音频主创座谈会采写。
+  - n: 3
+    post: 2017-12-06-scan-overlap-usum-guidebook-ohmori-iwao
+    title: OVERLAP 官方攻略本：《宝可梦 究极之日·究极之月》官方创作者访谈（大森滋 × 岩尾和昌）
+    date: '2017-12-06'
+    publication: OVERLAP《ポケットモンスター ウルトラサン・ウルトラムーン 公式ガイドブック 完全ストーリー攻略＋アローラ図鑑》卷末特别对谈
+    detail: 主持 OVERLAP 官方攻略本大森滋 × 岩尾和昌卷末长篇对谈。
+  - n: 4
+    post: 2018-12-01-scan-overlap-lgpe-guidebook-masuda
+    title: OVERLAP 官方完全版攻略本专访：增田顺一谈《宝可梦 Let's Go！皮卡丘·Let's Go！伊布》的客厅同乐设计与本篇定位
+    date: '2018-12-01'
+    publication: OVERLAP《ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ “完全版”公式ガイドブック》
+    detail: 在 OVERLAP 完全版攻略本中专访增田顺一解析《Let's Go》客厅同乐定位。
+  - n: 5
+    post: 2022-04-19-interview-ptcgic-2022-col06-saito-koki-komiya-tomokazu
+    title: 'PTCGIC 官方专栏 #6：传奇公认插画师对谈 齐藤光辉 × 小宫智和——截然不同的创作风格与二十年宝可梦卡牌艺术深境'
+    date: '2022-04-19'
+    publication: Pokémon Trading Card Game イラストレーションコンテスト 官网
+    detail: 参与采写宝可梦卡牌插画大赛官方专栏齐藤光辉 × 小宫智和对谈。
+  expertise:
+  - 官方攻略与图鉴主编
+  - 开发者访谈采写
+  - 宝可梦卡牌专题
+- name: 佐佐木涉
+  slug: sasaki-wataru
+  kind: person
+  interviews:
+    entries: 4
+    spoken_in: 4
+    columns: 0
+    first: '2023'
+    last: '2026'
+  summary: 佐佐木涉是 Crypton Future Media 的初音未来企划制作人（wat），作为联合核心负责人与株式会社宝可梦的的场昴树共同统筹《宝可梦 feat. 初音未来 Project VOLTAGE》系列企划 [1]。他将初音未来与多元创作者共生共荣的生态比作脆弱的“珊瑚礁”，起初担忧企业联动过度商业化，却被宝可梦方纯粹致敬创作者与游戏音乐的诚意打动而全力促成合作 [1]。此后他一路参与推动 18 曲完结、《High↑》延续及重音 Teto 愚人节联动，并在首场实体演唱会《VOLTAGE Live!》彩排中与团队极限冲刺打磨舞台编排与全 27 曲演出细节 [2][3][4]。
+  citations:
+  - n: 1
+    post: 2023-12-26-interview-famitsu-project-voltage-matoba-sasaki
+    title: Fami通.com 2023：《宝可梦 feat. 初音未来 Project VOLTAGE》企划团队专访（上）——的场昴树 × 佐佐木涉谈 18 属性企划、虚拟歌姬与跨界音乐
+    date: '2023-12-26'
+    publication: Fami通.com
+    detail: 提出“初音未来生态如珊瑚礁般脆弱”，讲述被宝可梦方非功利诚意打动的合作缘起。
+  - n: 2
+    post: 2024-03-13-interview-famitsu-2024-project-voltage-planners-part2
+    title: Fami通.com 2024：《宝可梦 feat. 初音未来 Project VOLTAGE》企划团队专访（下）——回顾半年轨迹、创作热忱与追加新曲及CD专辑展望
+    date: '2024-03-13'
+    publication: ファミ通.com
+    detail: 回顾首期 18 曲公开轨迹与“创作连锁”反响，展望追加曲与专辑化。
+  - n: 3
+    post: 2025-05-30-interview-famitsu-2025-project-voltage-high-teto
+    title: Fami通.com 2025：《宝可梦 feat. 初音未来 Project VOLTAGE High↑》企划团队专访——的场昴树与佐佐木涉揭秘重音 Teto 愚人节联动幕后及新曲展望
+    date: '2025-05-30'
+    publication: ファミ通.com
+    detail: 阐释初音未来作为互联网共同孕育的概念，以及 PokéMiku 激发创作者灵感接力的魅力。
+  - n: 4
+    post: 2026-10-09-interview-famitsu-2026-project-voltage-live-retrospective
+    title: Fami通.com 2026：《宝可梦 feat. 初音未来 VOLTAGE Live!》企划团队长篇专访——的场昴树与佐佐木涉复盘首场实体演唱会、会场游戏 BGM 选曲与全 27 曲演出幕后
+    date: '2026-10-09'
+    publication: ファミ通.com
+    detail: 复盘首场线下实体演唱会开演前的高强度彩排冲刺与舞台声光融合。
+  expertise:
+  - 虚拟歌姬企划制作
+  - 音乐创作者生态统筹
+  - 跨界演唱会制作
+- name: 小宫智和
+  slug: komiya-tomokazu
+  kind: person
+  interviews:
+    entries: 5
+    spoken_in: 4
+    columns: 0
+    first: '2021'
+    last: '2022'
+  summary: 小宫智和是自 1990 年代末持续为《宝可梦集换式卡牌游戏》供稿的传奇公认插画师，以极具辨识度的素朴派手绘笔触与鲜明构图闻名 [2]。在玄光社《illustration》No.229 特辑中，他自选最爱的“地鼠”卡面，解释自己刻意舍弃梦幻可爱路线、去描绘简朴小宝可梦在风景中“宛如赴死决战前”的静默野心 [1]。在 2022 年 PTCGIC 官方专栏对谈中，他与齐藤光辉深入交流了二十余年卡牌插画创作心得，坦承甘当区别于正统派的“古怪画风”以拓展宝可梦艺术表现的多样性 [2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+    title: 《illustration》No.229 特辑：20位宝可梦卡牌公认插画师亲选“我最喜爱的一张卡”
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 自选最爱代表作地鼠卡牌，阐述以“忠臣藏”气概反衬简朴造型的构图巧思。
+  - n: 2
+    post: 2022-04-19-interview-ptcgic-2022-col06-saito-koki-komiya-tomokazu
+    title: 'PTCGIC 官方专栏 #6：传奇公认插画师对谈 齐藤光辉 × 小宫智和——截然不同的创作风格与二十年宝可梦卡牌艺术深境'
+    date: '2022-04-19'
+    publication: Pokémon Trading Card Game イラストレーションコンテスト 官网
+    detail: 与齐藤光辉对谈二十年宝可梦卡牌创作，分享独树一帜画风的自我定位。
+  expertise:
+  - 宝可梦卡牌插画
+  - 素朴派手绘风格
+  - 独特视觉叙事
+- name: 齐藤光辉
+  slug: saito-kouki
+  kind: person
+  interviews:
+    entries: 3
+    spoken_in: 3
+    columns: 0
+    first: '2021'
+    last: '2022'
+  summary: 齐藤光辉（斉藤コーキ）自 2002 年起担任宝可梦集换式卡牌游戏公认插画师，游戏相关署名亦覆盖 12 部作品 [1][2]。他在《illustration》No.229 四人座谈会上自述因结识皮卡丘设计师西田敦子获荐，向 Creatures 寄送自绘四格漫画后开启卡牌插画生涯，并借此拓展至宝可梦中心周边与“穿着斗篷的皮卡丘”等企划视觉 [1][2]。他擅长随卡牌主题灵活驾驭鲜活多变的笔触，并在 PTCGIC 官方专栏中与小宫智和对谈二十年卡牌创作的深厚积淀 [2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-four-illustrators-roundtable
+    title: 《illustration》No.229 宝可梦集换式卡牌游戏公认插画师四人座谈会
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 回顾经西田敦子引荐、凭四格漫画敲开 Creatures 大门的入行经历及与家人游玩卡牌的往事。
+  - n: 2
+    post: 2022-04-19-interview-ptcgic-2022-col06-saito-koki-komiya-tomokazu
+    title: 'PTCGIC 官方专栏 #6：传奇公认插画师对谈 齐藤光辉 × 小宫智和——截然不同的创作风格与二十年宝可梦卡牌艺术深境'
+    date: '2022-04-19'
+    publication: Pokémon Trading Card Game イラストレーションコンテスト 官网
+    detail: 与小宫智和对谈二十年卡牌与周边插画创作历程。
+  expertise:
+  - 宝可梦卡牌插画
+  - 周边视觉美术
+  - 多画风切换
+- name: 斋藤直葵
+  slug: saito-naoki
+  kind: person
+  interviews:
+    entries: 3
+    spoken_in: 2
+    columns: 0
+    first: '2021'
+    last: '2021'
+  credits:
+    games: 2
+    core_games: 1
+    span: 2010–2016
+    line: 署名 2 作（核心 1 作），2010–2016：美术 2 作（2010–2016）。
+    expertise:
+    - 美术
+    categories:
+    - cat: 美术
+      games: 2
+  expertise:
+  - 美术
+  - 宝可梦卡牌插画
+  - 动态构图与角色表现
+  summary: 斋藤直葵（さいとうなおき）自 2010 年起担任宝可梦集换式卡牌游戏公认插画师，同时在 2 部相关游戏制作名单中留下美术署名 [1][2]。在玄光社《illustration》No.229 特辑中，他亲选莱希拉姆与捷克罗姆卡牌作为最爱代表作，提到自己平时多画可爱画风，而该作着力将双龙的威严魄力与帅气推向极致，并难忘在涩谷 Mark City 入口携孩子观看巨幅展示卡面的记忆 [1]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+    title: 《illustration》No.229 特辑：20位宝可梦卡牌公认插画师亲选“我最喜爱的一张卡”
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 自选莱希拉姆与捷克罗姆代表作，谈及平衡巨型身姿魄力与突破常规可爱画风的心得。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊：点缀宝可梦集换式卡牌游戏的插画作品
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 作为宝可梦集换式卡牌 25 年代表画师入选《illustration》特辑画廊。
+- name: 川村久仁美
+  slug: kawamura-kunimi
+  kind: person
+  interviews:
+    entries: 4
+    spoken_in: 2
+    columns: 0
+    first: '2008'
+    last: '2009'
+  credits:
+    games: 31
+    core_games: 2
+    span: 1998–2023
+    line: 署名 31 作（核心 2 作），1998–2023：总监/制作人 12 作（1999–2020）、企划 8 作（2003–2015）、本地化/海外QA 2 作（1999–2000）；1999 年《宝可梦弹珠台》起任总监/制作人（Producers）。
+    expertise:
+    - 总监/制作人
+    - 企划
+    - 本地化/海外QA
+    categories:
+    - cat: 其他
+      games: 13
+    - cat: 总监/制作人
+      games: 12
+    - cat: 企划
+      games: 8
+    - cat: 特别感谢
+      games: 6
+    - cat: 本地化/海外QA
+      games: 2
+  expertise:
+  - 总监/制作人
+  - 企划
+  - 本地化/海外QA
+  - 开发管理与监修
+  summary: 川村久仁美长期任职于株式会社宝可梦，担任开发管理部部长与开发总监修，署名覆盖 1998 至 2023 年间 31 部宝可梦作品，横跨《宝可梦弹珠台》《宝可梦频道》与《宝可梦不可思议迷宫》全系列 [1][2]。在《时·暗探险队》与《空之探险队》访谈中，她阐述了借由《不可思议迷宫》主动面向略年长受众、试验 Wi-Fi 全球救助与玩家互动反馈的战略意图，并亲自把关主角候选宝可梦人气选角及“空”之副标题蕴含天空、空间与决定版的多重寓意 [1][2]。
+  citations:
+  - n: 1
+    post: 2008-07-09-source-jeuxvideo-pokemon-mystery-dungeon-explorers-kawamura-tomie
+    title: Jeuxvideo.com 2008（法语专访）：川村久仁美 × 富江慎一郎谈《宝可梦不可思议迷宫 时之探险队·暗之探险队》——Wi-Fi 全球救助、独立叙事与面向更广受众的考量
+    date: '2008-07-09'
+    publication: Jeuxvideo.com
+    detail: 与富江慎一郎受访说明《不可思议迷宫》拓展年长受众及试验 Wi-Fi 联机互动的定位。
+  - n: 2
+    post: 2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft
+    title: 《Nintendo DREAM》Vol.181（2009年春）：《宝可梦不可思议迷宫》的过去、现在与未来——长畑成一郎 × 富江慎一郎 × 石神宏纪 × 川村久仁美长篇座谈
+    date: '2009-04-21'
+    publication: Nintendo DREAM Vol.181
+    detail: 详述《时·暗》定名规避剧透的巧思、“空”之多重含义及《空之探险队》决定版理念。
+- name: 姬野影丸
+  slug: himeno-kagemaru
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 2
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 姬野影丸（姫野かげまる）是自 1996–1997 年初代阶段便加入《宝可梦集换式卡牌游戏》的元老级公认插画师，资历仅次于有田满弘，并在 2 部早期游戏中留有署名 [1][2]。她在《illustration》No.229 四人座谈会中回忆，自己早年在《月刊 Fami通 Bros.》绘制宝可梦报道配图与漫画时获卡牌制作方发掘，由此开启逾二十年的卡牌插画生涯，擅长以温暖柔和的笔触刻画宝可梦神韵 [1]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-four-illustrators-roundtable
+    title: 《illustration》No.229 宝可梦集换式卡牌游戏公认插画师四人座谈会
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 回顾早年为《月刊 Fami通 Bros.》作画获邀入行宝可梦卡牌的经过与创作心得。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊：点缀宝可梦集换式卡牌游戏的插画作品
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 作为初代核心画师收录于宝可梦集换式卡牌 25 周年特辑画廊。
+  expertise:
+  - 宝可梦卡牌插画
+  - 温暖水彩风格
+  - 漫画与衍生视觉
+- name: 山下清悟
+  slug: yamashita-shingo
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 2
+    columns: 0
+    first: '2020'
+    last: '2021'
+  summary: 山下清悟是动画监督，执导了《宝可梦 剑·盾》网络动画《薄明之翼》，并自第 2 话起担任短片企划《POKÉTOON》总导演 [1][2]。他在《薄明之翼》访谈中阐释监督职责在于定准方向、明确要求并信任团队落地，在每集仅五分钟的篇幅里果断舍弃常规立人设套路，以群像结构串联全篇 [1]。参与《POKÉTOON》时，他吸纳前作收到的粉丝细节反馈，负责与宝可梦公司对接企划、配置各话导演班底并在分镜之后充分放权发挥创作者个性 [2]。
+  citations:
+  - n: 1
+    post: 2020-08-07-interview-pokemon-2020-twilight-wings-04-yamashita-watanabe
+    title: 宝可梦官网 2020：网络动画《薄明之翼》主创专访最终回——监督山下清悟、助监督渡边叶谈群像构思与最终集看点
+    date: '2020-08-07'
+    publication: 『ポケットモンスター ソード・シールド』公式サイト
+    detail: 与助监督渡边叶畅谈《薄明之翼》五分钟短片群像结构及监督职责定位。
+  - n: 2
+    post: 2021-10-20-scan-switch-2021-poketoon-directors
+    title: 《SWITCH》2021年11月号 POKÉTOON 动画导演访谈特辑：七部短片的创意与表达
+    date: '2021-10-20'
+    publication: SWITCH Vol.39 No.11
+    detail: 在《SWITCH》特辑中讲述出任《POKÉTOON》总导演统筹企划与分镜放权的实践。
+  expertise:
+  - 动画监督
+  - 网络短片群像叙事
+  - 团队统筹与制片企划
+- name: 大山功一
+  slug: oyama-koichi
+  kind: person
+  interviews:
+    entries: 3
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 大山功一是株式会社 Creatures 创始期核心成员，参与了 1996 年初代《宝可梦集换式卡牌游戏》的规则构筑与早期视觉开发，并在 3 部宝可梦相关游戏中留有制作署名 [1][2]。玄光社《illustration》No.229 特辑回顾宝可梦卡牌 25 年历程与有田满弘入行经历时，记录了其作为初代卡牌奠基者之一的历史坐标 [1][2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-mitsuhiro-arita
+    title: 《illustration》No.229 专访有田满弘：从初代至今描绘超550张宝可梦卡牌的创作历程
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 有田满弘专访中提及 1996 年卡牌第 1 弹草创时期 Creatures 团队的协作背景。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊：点缀宝可梦集换式卡牌游戏的插画作品
+    date: '2021-01-18'
+    publication: 玄光社『illustration
+    detail: 《illustration》25 周年特辑梳理初代宝可梦卡牌创设与画师阵容渊源。
+  expertise:
+  - 初代卡牌游戏设计
+  - Creatures 创始研发
+  - 美术与规则统筹
+- name: 渡部恭己
+  slug: watanabe-yasuki
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2022'
+    last: '2022'
+  summary: 渡部恭己（フツララ）2005 年春至 2022 年 8 月任职于株式会社 Creatures 逾十七年，参与《宝可梦对战革命》《宝可乐园Wii》等作品的 3DCG 模型开发，后离职投身独立游戏创作 [1]。在 2022 年离职长篇回忆录中，他详实记录了早期与同事三人手动迁移前三代宝可梦模型、攻克未知图腾难题以及在神保町租借办公室率领 20 名外派成员赶制 107 只宝可梦模型的一线史料 [1]。
+  citations:
+  - n: 1
+    post: 2022-09-20-memoir-note-2022-watanabe-yasuki-creatures-pokepark
+    title: 【开发者自述】渡部恭己（フツララ）2022：离开株式会社 Creatures，成为（自称）独立游戏创作者——十七年《宝可乐园Wii》与 Creatures 开发回顾
+    date: '2022-09-20'
+    publication: note
+    detail: 十七年 Creatures 离职长篇自述，揭秘《对战革命》《宝可乐园Wii》3D 模型攻坚往事。
+  expertise:
+  - 3D 建模与动作管理
+  - 宝可梦资产迁移
+  - 独立游戏开发
+- name: 中野悟史
+  slug: nakano-satoshi
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2023'
+    last: '2023'
+  summary: 中野悟史是日本动画师，曾在 OLM 担任 TV 动画《宝可梦 太阳＆月亮》总作画监督，后参与 BUG FILMS 与汤浅政明剧场版《犬王》等制作 [1]。他在 2023 年 Full Frontal 长篇专访中自述因大学偶遇《心灵游戏》而爱上动画并入行，深入剖析了总作画监督把五六十分原画修正至八十分的一线职责，以及《太阳＆月亮》大胆革新小智画风、以流畅肢体与夸张表情回归动画跃动表现力的创作幕后 [1]。
+  citations:
+  - n: 1
+    post: 2023-08-27-interview-fullfrontal-2023-satoshi-nakano-sun-moon
+    title: fullfrontal.moe 2023：动画师中野悟史长篇专访——《宝可梦 太阳＆月亮》人设革新、OLM 到 BUG FILMS 历程与《犬王》幕后
+    date: '2023-08-27'
+    publication: fullfrontal.moe
+    detail: 长篇专访详解受《心灵游戏》启蒙入行及《宝可梦 太阳＆月亮》画风革新与总作监工作法。
+  expertise:
+  - 动画总作画监督
+  - 角色设计与作画革新
+- name: 富田裕介
+  slug: tomita-yusuke
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2018'
+    last: '2018'
+  credits:
+    games: 10
+    core_games: 2
+    span: 2012–2020
+    line: 署名 10 作（核心 2 作），2012–2020：管理/协调 5 作（2015–2020）。
+    expertise:
+    - 管理/协调
+    categories:
+    - cat: 管理/协调
+      games: 5
+    - cat: 特别感谢
+      games: 5
+  expertise:
+  - 管理/协调
+  - 知识产权法务
+  - 跨国合规与合同审查
+  summary: 富田裕介担任株式会社宝可梦法务部门负责人，署名亦见于 2012 至 2020 年间 10 部系列作品的协调与支持名单 [1]。在 2018 年 Business Lawyers 深度专访中，他阐述了“作为制作人支撑品牌的法务哲学”，介绍由合同一般法务与知识产权专家构成的精干团队如何在游戏、卡牌、影像、实体店与手游等多元业态中应对民法、景品表示法乃至各国强制本地语合同等跨国合规挑战 [1]。
+  citations:
+  - n: 1
+    post: 2018-09-12-interview-businesslawyers-pokemon-legal
+    title: Business Lawyers 独家专访宝可梦公司法务总监富田裕介：支撑全球千亿IP的法务制片人哲学
+    date: '2018-09-12'
+    publication: 第21回 「ポケモン」を支えるプロデューサーとしての法務 - 株式会社ポケモン
+    detail: 深度专访阐释“法务制片人”定位、7 人法务团队分工与跨国知识产权合规实务。
+- name: 落合阳一
+  slug: ochiai-yoichi
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 落合阳一是日本媒体艺术家与筑波大学准教授，同为石原恒和在筑波大学艺术学群脉络下的后辈 [1]。2021 年《SWITCH》宝可梦 25 周年特别对谈中，他作为自幼伴随初代《宝可梦》交换对战长大的“宝可梦世代”，与石原恒和围绕山口胜弘媒体艺术源流、“游戏即综合艺术”的演进以及现实与数字融合的未来娱乐形态展开深度思辨 [1]。
+  citations:
+  - n: 1
+    post: 2021-10-20-scan-switch-2021-ishihara-ochiai-future
+    title: 《SWITCH》宝可梦25周年特别对谈：石原恒和 × 落合阳一「娱乐的未来」
+    date: '2021-10-20'
+    publication: SWITCH Vol.39 No.11
+    detail: 与石原恒和在《SWITCH》对谈“娱乐的未来”，从宝可梦世代视角剖析综合艺术演进。
+  expertise:
+  - 媒体艺术
+  - 数字自然美学
+  - 跨界对话嘉宾
+- name: 长岛敦
+  slug: nagashima-atsushi
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 长岛敦在株式会社 Creatures 担任《宝可梦集换式卡牌游戏》总监，亦在 2 部相关作品中留有署名 [1]。在 2021 年宝可梦卡牌 25 周年官方开发者访谈中，他总结宝可梦卡牌长盛不衰的关键在于二十五年来核心基础玩法一脉相承，使暂别的老玩家能轻松回归、当年玩卡的孩子成为父母后得以与下一代站在同一视角共享对战乐趣，并分享了 25 周年纪念弹精选历代标志性宝可梦与角色的心意 [1]。
+  citations:
+  - n: 1
+    post: 2021-11-05-interview-pokemon-card-25th-nagashima
+    title: 宝可梦卡牌 25 周年纪念网站：长岛敦谈宝可梦卡牌的 25 年
+    date: '2021-11-05'
+    publication: 宝可梦卡牌 25 周年纪念网站“开发者访谈”
+    detail: 25 周年官方访谈阐述基础规则稳定传承、亲子跨世代共乐及纪念商品阵容构思。
+  expertise:
+  - 宝可梦卡牌游戏总监
+  - 规则传承与纪念企划
+- name: 近藤孝直
+  slug: kondo-takanao
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 0
+    columns: 0
+    first: null
+    last: null
+  credits:
+    games: 15
+    core_games: 4
+    span: 2000–2020
+    line: 署名 15 作（核心 4 作），2000–2020：美术 4 作（2008–2020）、管理/协调 1 作（2006）。
+    expertise:
+    - 美术
+    categories:
+    - cat: 特别感谢
+      games: 10
+    - cat: 美术
+      games: 4
+    - cat: 管理/协调
+      games: 1
+  expertise:
+  - 美术
+  - 品牌宣传
+  - 媒体采访协同
+  - 游戏美术与协调
+  summary: 近藤孝直长期任职于株式会社宝可梦宣传与业务协力岗位，2000 至 2020 年间署名 15 部系列作品 [1]。2004 年《Nintendo DREAM》赴下北泽 GAME FREAK 采访《宝可梦 火红·叶绿》开发团队时，他作为株式会社宝可梦宣传担当全程陪同并参与互动，记录了系列初代重制时期的宣发协同现场 [1]。
+  citations:
+  - n: 1
+    post: 2004-03-21-scan-ndream-108-frlg-developer-interview
+    title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+    date: '2004-03-21'
+    publication: Nintendo DREAM
+    detail: 以株式会社宝可梦宣传担当身份出席《Nintendo DREAM》《火红·叶绿》开发者访谈。
+- name: 铃木庆一
+  slug: suzuki-keiichi
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2003'
+    last: '2003'
+  summary: 铃木庆一是日本传奇音乐人（Moonriders），与田中宏和联手创作了由糸井重里主导的《MOTHER》系列经典原声 [1]。2003 年他在《几乎日刊糸井新闻》长达 13 回的五万字座谈中，与田中宏和、糸井重里深度回顾了《八支旋律》跨入现代音乐领域的创作难度、远赴伦敦录音创下日本音乐人纪录的幕后，呈现出孕育 APE 与 Creatures 音乐基因的重要历史脉络 [1]。
+  citations:
+  - n: 1
+    post: 2003-05-29-interview-hobonichi-2003-mother-music-suzuki-tanaka-itoi
+    title: 几乎日刊糸井新闻 2003：《MOTHER 的音乐太魔鬼了》（全 13 回完结）——铃木庆一 × 田中宏和 × 糸井重里五万字长篇座谈与致玩家书
+    date: '2003-05-29'
+    publication: ほぼ日刊イトイ新聞
+    detail: 与田中宏和、糸井重里十三回长篇座谈，揭秘《MOTHER》作曲与伦敦录音往事。
+  expertise:
+  - 游戏与流行作曲
+  - 声音编曲
+  - 唱片录音制作

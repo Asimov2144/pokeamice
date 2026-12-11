@@ -76,7 +76,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Programming Section / </small>Battle System Programming<span class="credits__zh-role">（对战系统程序）</span><span class="credits__ja-role">プログラムセクション / バトルシステムプログラム</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/munakata-kai-2/">Kai Munakata</a> <small>むなかた かい</small></li>
+<li class="credits__name"><a href="/people/munakata-kai/">Kai Munakata</a> <small>むなかた かい</small></li>
 <li class="credits__name"><a href="/people/obata-toshihiro/">Toshihiro Obata</a> <small>おばた としひろ</small></li>
 <li class="credits__name">Tsuyoshi Watanabe <small>わたなべ つよし</small></li>
 <li class="credits__name">Tadashi Ito <small>いとう ただし</small></li>
@@ -369,7 +369,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Planning Section / </small>Main Scenario<span class="credits__zh-role">（主线剧本）</span><span class="credits__ja-role">プランニングセクション / メインシナリオ</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Planning Section / </small>Story Planning<span class="credits__zh-role">（故事企划）</span><span class="credits__ja-role">プランニングセクション / ストーリー プランニング</span></h3>
@@ -1003,10 +1003,10 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name is-lead"><b>Lead</b> <a href="/people/zhong-guang-jian-wu/">Kengo Nakahiro</a> <small>なかひろ けんご</small></li>
 <li class="credits__name"><a href="/people/wakamatsu-koichiro/">Koichiro Wakamatsu</a> <small>わかまつ こういちろう</small></li>
-<li class="credits__name"><a href="/people/onodera-shun-2/">Shun Onodera</a> <small>おのでら しゅん</small></li>
+<li class="credits__name"><a href="/people/onodera-shun/">Shun Onodera</a> <small>おのでら しゅん</small></li>
 <li class="credits__name">Marie Okada <small>おかだ まりえ</small></li>
 <li class="credits__name"><a href="/people/suzuki-hitomi/">Hitomi Suzuki</a> <small>すずき ひとみ</small></li>
-<li class="credits__name"><a href="/people/watanabe-atsushi/">Atsushi Watanabe</a> <small>わたなべ あつし</small></li>
+<li class="credits__name"><a href="/people/du-bian-dun/">Atsushi Watanabe</a> <small>わたなべ あつし</small></li>
 <li class="credits__name">Hidenori Fujita <small>ふじた ひでのり</small></li>
 <li class="credits__name">Mai Ueda <small>うえだ まい</small></li>
 <li class="credits__name"><a href="/people/soma-akiko/">Akiko Soma</a> <small>そうま あきこ</small></li>
@@ -1071,7 +1071,7 @@ sitemap: true
 <li class="credits__name is-lead"><b>Lead</b> <a href="/people/hata-masataka/">Masataka Hata</a> <small>はた まさたか</small></li>
 <li class="credits__name"><a href="/people/sakuma-tomomi/">Tomomi Sakuma</a> <small>さくま ともみ</small></li>
 <li class="credits__name"><a href="/people/yoneya-yuki/">Yuki Yoneya</a> <small>よねや ゆき</small></li>
-<li class="credits__name"><a href="/people/fukaya-suguru/">Suguru Fukaya</a> <small>ふかや すぐる</small></li>
+<li class="credits__name"><a href="/people/fukaya-taku/">Suguru Fukaya</a> <small>ふかや すぐる</small></li>
 <li class="credits__name"><a href="/people/ogino-yoshihisa/">Yoshihisa Ogino</a> <small>おぎの よしひさ</small></li>
 <li class="credits__name">Sae Matsumoto <small>まつもと さえ</small></li>
 <li class="credits__name"><a href="/people/takahashi-yousuke/">Yosuke Takahashi</a> <small>たかはし ようすけ</small></li>
@@ -1138,14 +1138,14 @@ sitemap: true
 <li class="credits__name"><a href="/people/ito-kenijro/">Kenjiro Ito</a> <small>いとう けんじろう</small></li>
 <li class="credits__name"><a href="/people/sugimoto-atsushi/">Atsushi Sugimoto</a> <small>すぎもと あつし</small></li>
 <li class="credits__name"><a href="/people/miyahara-toshio/">Toshio Miyahara</a> <small>みやはら としお</small></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a> <small>うえごう よりおみ</small></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a> <small>うえごう よりおみ</small></li>
 <li class="credits__name"><a href="/people/lu-lai-dao-ying-jie/">Eisuke Kasejima</a> <small>かせじま えいすけ</small></li>
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a> <small>かわもと たく</small></li>
 <li class="credits__name"><a href="/people/suenaga-yasunori/">Yasunori Suenaga</a> <small>すえなが やすのり</small></li>
 <li class="credits__name"><a href="/people/tanaka-masami/">Masami Tanaka</a> <small>たなか まさみ</small></li>
 <li class="credits__name"><a href="/people/hirobe-keita/">Keita Hirobe</a> <small>ひろべ けいた</small></li>
 <li class="credits__name"><a href="/people/fukunaga-sususmu/">Susumu Fukunaga</a> <small>福永晋 · ふくなが すすむ</small></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a> <small>おおぼら しょういち</small></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a> <small>おおぼら しょういち</small></li>
 <li class="credits__name"><a href="/people/yoshimoto-sho/">Sho Yoshimoto</a> <small>よしもと しょう</small></li>
 <li class="credits__name">Yutaka Kiyama <small>きやま ゆたか</small></li>
 <li class="credits__name">Aimi Kobayashi <small>こばやし あいみ</small></li>
@@ -1162,7 +1162,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a> <small>こが じろう</small></li>
 <li class="credits__name"><a href="/people/yanagisawa-kenji/">Kenji Yanagisawa</a> <small>やなぎさわ けんじ</small></li>
 <li class="credits__name">Yasuto Nishida <small>にしだ やすと</small></li>
-<li class="credits__name">Yusuke Tomita <small>とみた ゆうすけ</small></li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a> <small>とみた ゆうすけ</small></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>たきざわ みちこ</small></li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a> <small>たむら じゅんこ</small></li>
 <li class="credits__name"><a href="/people/arai-kenichi/">Kenichi Arai</a> <small>あらい けんいち</small></li>
@@ -1195,7 +1195,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/hsu-minyu/">Minyu Hsu</a></li>
 <li class="credits__name"><a href="/people/endo-kenji/">Kenji Endo</a> <small>えんどう けんじ</small></li>
 <li class="credits__name"><a href="/people/furuta-shohei/">Shohei Furuta</a> <small>ふるた しょうへい</small></li>
-<li class="credits__name">Akira Kojima <small>こじま あきら</small></li>
+<li class="credits__name"><a href="/people/xiao-dao-bin/">Akira Kojima</a> <small>こじま あきら</small></li>
 <li class="credits__name"><a href="/people/koyama-takashi/">Takashi Koyama</a> <small>こやま たかし</small></li>
 <li class="credits__name"><a href="/people/watanabe-izumi/">Izumi Watanabe</a> <small>わたなべ いずみ</small></li>
 </ul></section>

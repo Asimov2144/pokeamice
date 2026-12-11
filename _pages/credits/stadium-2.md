@@ -363,7 +363,7 @@ gf_count: 18
 <ul class="credits__names">
 <li class="credits__name">Katsuhito Yamauchi <small>山内克仁 · やまうち かつひと</small></li>
 <li class="credits__name">Kenji Saiki <small>さいき けんじ</small></li>
-<li class="credits__name">Takanao Kondo <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a> <small>こんどう たかなお</small></li>
 <li class="credits__name is-gf"><a href="/people/murakawa-teruki/">Teruki Murakawa</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 7 部 GF 自研作品里有开发职务署名，最早 1998）"> <small>むらかわ てるき</small></li>
 <li class="credits__name">Minoru Narita <small>なりた みのる</small></li>
 <li class="credits__name">Ai Mashima <small>間島藍 · ましま あい</small></li>

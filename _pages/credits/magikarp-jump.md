@@ -10,17 +10,17 @@ gf_count: 0
 <section class="credits__section">
 <h3>Director<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">Developed by SELECT BUTTON / Director</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Koya Nakahata</li>
+<li class="credits__name"><a href="/people/zhong-tian-hu-ye/">Koya Nakahata</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Programmer<span class="credits__zh-role">（程序员）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Keisuke Miyagawa</li>
+<li class="credits__name"><a href="/people/gong-chuan-jia-you/">Keisuke Miyagawa</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Designer<span class="credits__zh-role">（设计）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Takumi Tsukada</li>
+<li class="credits__name"><a href="/people/zhong-tian-tuo-shi/">Takumi Tsukada</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Assistant Director<span class="credits__zh-role">（助理总监）</span></h3>
@@ -91,9 +91,9 @@ gf_count: 0
 <section class="credits__section">
 <h3>Legal<span class="credits__zh-role">（法务）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yusuke Tomita</li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a></li>
 </ul></section>
 <section class="credits__section">
@@ -190,7 +190,7 @@ gf_count: 0
 <h3>Promotion Assistant Producers<span class="credits__zh-role">（宣传助理制作人）</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Wako Hayakawa</li>
-<li class="credits__name">Masao Takakusa</li>
+<li class="credits__name"><a href="/people/gao-cao-zhen-sheng/">Masao Takakusa</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Special Thanks<span class="credits__zh-role">（特别感谢）</span></h3>
@@ -203,8 +203,8 @@ gf_count: 0
 <li class="credits__name"><a href="/people/hanawa-ryosuke/">Ryosuke Hanawa</a></li>
 <li class="credits__name">Daigorotoyohide Suga</li>
 <li class="credits__name"><a href="/people/uwai-shin/">Shin Uwai</a></li>
-<li class="credits__name">Yukari Fukushima</li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 <li class="credits__name">Akihito Tamura</li>
 <li class="credits__name">Takahiro Oguri</li>
 <li class="credits__name">Masafumi Nakamura</li>

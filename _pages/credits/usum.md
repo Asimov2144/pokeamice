@@ -50,7 +50,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/ariizumi-nobuhiko/">Nobuhiko Ariizumi</a></li>
 <li class="credits__name">Takumi Harada</li>
-<li class="credits__name"><a href="/people/munakata-kai-2/">Kai Munakata</a></li>
+<li class="credits__name"><a href="/people/munakata-kai/">Kai Munakata</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Communication Features UI Programming<span class="credits__zh-role">（通信功能界面程序）</span></h3>
@@ -134,13 +134,13 @@ sitemap: true
 <section class="credits__section">
 <h3>Scenario<span class="credits__zh-role">（剧本）</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Sub Scenario<span class="credits__zh-role">（副剧本）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/muranaka-ryota/">Ryota Muranaka</a></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a></li>
 <li class="credits__name"><a href="/people/sato-hitomi/">Hitomi Satō</a> <small>佐藤仁美</small></li>
 <li class="credits__name">Mutsuki</li>
 </ul></section>
@@ -157,7 +157,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/shan-zhong-ke-kao/">Katsunori Suginaka</a></li>
 <li class="credits__name"><a href="/people/muranaka-ryota/">Ryota Muranaka</a></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Storyboard Design<span class="credits__zh-role">（分镜设计）</span></h3>
@@ -176,7 +176,7 @@ sitemap: true
 <h3>Game Text Localization Support<span class="credits__zh-role">（游戏文本本地化支持）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/shan-zhong-ke-kao/">Katsunori Suginaka</a></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Field System Design<span class="credits__zh-role">（场景系统设计）</span></h3>
@@ -693,7 +693,7 @@ sitemap: true
 <h3>Artwork<span class="credits__zh-role">（美术素材）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/koga-kenichi/">Kenichi Koga</a></li>
-<li class="credits__name">Satoru Nagaya</li>
+<li class="credits__name"><a href="/people/zhang-wu-wu/">Satoru Nagaya</a></li>
 <li class="credits__name">Ikumi Fujishiro</li>
 <li class="credits__name">Chiaki Shinkai</li>
 </ul></section>
@@ -768,10 +768,10 @@ sitemap: true
 <li class="credits__name"><a href="/people/nomoto-retsuji/">Retsuji Nomoto</a></li>
 <li class="credits__name">Hidenaga Katakami</li>
 <li class="credits__name">Chiharu Unno</li>
-<li class="credits__name">Shun Ohinata</li>
+<li class="credits__name"><a href="/people/da-ri-xiang-jun/">Shun Ohinata</a></li>
 <li class="credits__name"><a href="/people/orikata-takashi/">Takashi Orikata</a></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a></li>
 <li class="credits__name"><a href="/people/yanagisawa-kenji/">Kenji Yanagisawa</a></li>
 <li class="credits__name"><a href="/people/arai-kenichi/">Kenichi Arai</a></li>
 <li class="credits__name"><a href="/people/kanayama-misuzu/">Misuzu Kanayama</a></li>

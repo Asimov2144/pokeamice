@@ -81,7 +81,7 @@ gf_count: 4
 <h3>Card Game Production<span class="credits__zh-role">（卡牌游戏制作）</span><span class="credits__ja-role">カードゲームせいさく</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/chi-yu-zhuo-mei/">Takumi Akabane</a> <small>赤羽卓美 · あかばね たくみ</small></li>
-<li class="credits__name">Kouichi Ooyama <small>大山功一 · おおやま こういち</small></li>
+<li class="credits__name"><a href="/people/oyama-koichi/">Kouichi Ooyama</a> <small>大山功一 · おおやま こういち</small></li>
 <li class="credits__name">Akihiko Miura <small>三浦明彦 · みうら あきひこ</small></li>
 </ul></section>
 <section class="credits__section">
@@ -92,13 +92,13 @@ gf_count: 4
 <li class="credits__name is-gf"><a href="/people/nishida-atsuko/">Atsuko Nishida</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 20 部 GF 自研作品里有开发职务署名，最早 1996）"> <small>にしだあつこ · にしだ あつこ</small></li>
 <li class="credits__name"><a href="/people/you-tian-man-hong/">Mitsuhiro Arita</a> <small>有田満弘 · ありた みつひろ</small></li>
 <li class="credits__name">Keiji Kinebuchi <small>杵淵敬二 · きねぶち けいじ</small></li>
-<li class="credits__name">Kagemaru Himeno <small>姫野かげまる · ひめの かげまる</small></li>
+<li class="credits__name"><a href="/people/himeno-kagemaru/">Kagemaru Himeno</a> <small>姫野かげまる · ひめの かげまる</small></li>
 <li class="credits__name">Miki Tanaka <small>田中未樹 · たなか みき</small></li>
 <li class="credits__name">Sumiyoshi Kizuki <small>木月すみよし · きづき すみよし</small></li>
 <li class="credits__name">Shin-ichi Yoshida <small>吉田振一 · よしだ しんいち</small></li>
 <li class="credits__name">Naoyo Kimura <small>木村直代 · きむら なおよ</small></li>
 <li class="credits__name">Aya Kusube <small>楠部文 · くすべ あや</small></li>
-<li class="credits__name">Tomokazu Komiya <small>こみやトモカズ · こみや ともかず</small></li>
+<li class="credits__name"><a href="/people/komiya-tomokazu/">Tomokazu Komiya</a> <small>こみやトモカズ · こみや ともかず</small></li>
 <li class="credits__name">Hikaru Koike <small>小池光 · こいけ ひかる</small></li>
 <li class="credits__name">Nobuyuki Habu <small>羽生信之 · はぶ のぶゆき</small></li>
 <li class="credits__name">Yukiko Baba <small>馬場由起子 · ばば ゆきこ</small></li>
@@ -116,7 +116,7 @@ gf_count: 4
 <h3>Guest Appearances<span class="credits__zh-role">（客座出演）</span><span class="credits__ja-role">しゅつえん きょうりょく</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Imakuni? <small>イマクニ? · イマクニ？</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 <li class="credits__name">Ryuutarou Yamaguchi <small>やまぐち りゅうたろう</small></li>
 <li class="credits__name">Yusuke Kurushima <small>くるしま ゆうすけ</small></li>
 </ul></section>
@@ -134,7 +134,7 @@ gf_count: 4
 <section class="credits__section">
 <h3>Manual Illustrations<span class="credits__zh-role">（说明书插画）</span><span class="credits__ja-role">マニュアル イラスト</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kagemaru Himeno <small>ひめの かげまる</small></li>
+<li class="credits__name"><a href="/people/himeno-kagemaru/">Kagemaru Himeno</a> <small>ひめの かげまる</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Package Artwork<span class="credits__zh-role">（包装美术素材）</span><span class="credits__ja-role">パッケージ アートワーク</span></h3>

@@ -334,11 +334,11 @@ gf_count: 14
 <section class="credits__section">
 <h3><small>Very Special Thanks / </small>Special Thanks<span class="credits__zh-role">（特别感谢）</span><span class="credits__ja-role">Very Special Thanks / Special Thanks</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name">Chihiro Hirose</li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a></li>
 <li class="credits__name">Sahoko Morotsuki</li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a></li>
 <li class="credits__name">Yohei Matori</li>
 <li class="credits__name">Nao Tajima</li>

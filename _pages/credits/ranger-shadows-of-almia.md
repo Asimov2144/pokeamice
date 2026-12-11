@@ -10,7 +10,7 @@ gf_count: 12
 <section class="credits__section">
 <h3>Director<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">ディレクター</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Game Design<span class="credits__zh-role">（游戏设计）</span><span class="credits__ja-role">ゲームデザイン</span></h3>
@@ -33,7 +33,7 @@ gf_count: 12
 <ul class="credits__names">
 <li class="credits__name">Dai Sato <small>さとう だい</small></li>
 <li class="credits__name is-gf">Daisuke Hoshino<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 2 部 GF 自研作品里有开发职务署名，最早 2004）"> <small>ほしの だいすけ</small></li>
-<li class="credits__name">Hiroyuki Ogasawara <small>おがさわら ひろゆき</small></li>
+<li class="credits__name"><a href="/people/ogasawara-yutaka/">Hiroyuki Ogasawara</a> <small>おがさわら ひろゆき</small></li>
 <li class="credits__name">Hitoshi Matsui <small>まつい ひとし</small></li>
 <li class="credits__name is-gf">Nobuhiro Seya<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 1998）"> <small>せや のぶひろ</small></li>
 <li class="credits__name">Takashi Yonemori <small>よねもり たかし</small></li>
@@ -82,7 +82,7 @@ gf_count: 12
 <li class="credits__name">Hidefumi Ide <small>いで ひでふみ</small></li>
 <li class="credits__name"><a href="/people/koga-kenichi/">Kenichi Koga</a> <small>こが けんいち</small></li>
 <li class="credits__name"><a href="/people/itani-kiyomi/">Kiyomi Itani</a> <small>いたに きよみ</small></li>
-<li class="credits__name">Kouki Saito <small>斉藤コーキ · さいとう こーき</small></li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saito</a> <small>斉藤コーキ · さいとう こーき</small></li>
 <li class="credits__name">Kyoko Yoshida <small>よしだ きょうこ</small></li>
 <li class="credits__name"><a href="/people/nakamichi-sachiko/">Sachiko Nakamichi</a> <small>なかみち さちこ</small></li>
 <li class="credits__name">Sakae Kimura <small>きむら さかえ</small></li>
@@ -215,7 +215,7 @@ gf_count: 12
 <li class="credits__name"><a href="/people/susai-gaku/">Gaku Susai</a> <small>すさい がく</small></li>
 <li class="credits__name"><a href="/people/nomoto-gakuji/">Gakuji Nomoto</a> <small>野本岳志 · のもと がくじ</small></li>
 <li class="credits__name"><a href="/people/tanaka-hirokazu/">Hirokazu Tanaka</a> <small>田中宏和 · たなか ひろかず</small></li>
-<li class="credits__name">Hiroshi Igarashi <small>いがらし ひろし</small></li>
+<li class="credits__name"><a href="/people/wu-shi-lan-kuan/">Hiroshi Igarashi</a> <small>いがらし ひろし</small></li>
 <li class="credits__name">Jeff Miller</li>
 <li class="credits__name">Kaoru Kobayashi <small>こばやし かおる</small></li>
 <li class="credits__name"><a href="/people/arai-kenichi/">Kenichi Arai</a> <small>あらい けんいち</small></li>

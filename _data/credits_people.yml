@@ -5709,7 +5709,7 @@ fujiwara-motofumi:
     role_zh: 宝可梦角色设计
   latest_role: Planning & Supervision / Pokémon Icon Design
   latest_game: champions
-matsumiya-toshinobu:
+song-gong-ren-zhan:
   name: Toshinobu Matsumiya
   kanji: 松宮稔展
   kana: まつみや としのぶ
@@ -19557,7 +19557,7 @@ nakai-yuta:
     role_zh: 信息协调
   latest_role: Information Management
   latest_game: legends-za
-uego-yoriomi:
+shang-xiang-lai-chen:
   name: Yoriomi Uego
   kanji: null
   kana: うえごう よりおみ
@@ -21227,7 +21227,7 @@ cuadra-jesus-gutierrez:
     role_zh: Nintendo of Europe GmbH / 欧洲品质保证
   latest_role: QA Coordination (Europe)
   latest_game: legends-za
-obora-shoichi:
+da-dong-xiang-yi:
   name: Shoichi Obora
   kanji: null
   kana: おおぼら しょういち
@@ -33470,7 +33470,7 @@ okamoto-hitoshi:
     role_zh: 音效
   latest_role: Sound Effects
   latest_game: legends-za
-munakata-kai-2:
+munakata-kai:
   name: Kai Munakata
   kanji: null
   kana: むなかた かい
@@ -35510,7 +35510,7 @@ ito-nobue:
     role_zh: 特别感谢 / 宝可梦公司
   latest_role: Special Thanks
   latest_game: sword-shield
-fukaya-suguru:
+fukaya-taku:
   name: Suguru Fukaya
   kanji: null
   kana: ふかや すぐる
@@ -38494,7 +38494,7 @@ koga-kenichi:
     role_zh: 宝可梦集换式卡牌游戏开发 / 应用企划 / 资深美术总监
   latest_role: Artwork
   latest_game: usum
-hayakawa-hirotaka:
+zao-chuan-yu-chong:
   name: Hirotaka Hayakawa
   kanji: null
   kana: はやかわ ひろたか
@@ -40562,7 +40562,7 @@ johnson-antoin:
     role_zh: 本地化 / 本地化支持
   latest_role: English & European Localization Support
   latest_game: oras
-watanabe-atsushi:
+du-bian-dun:
   name: Atsushi Watanabe
   kanji: null
   kana: わたなべ あつし
@@ -43084,7 +43084,7 @@ kutsuma-sayaka:
     role_zh: 宝可梦角色建模
   latest_role: Pokémon Character Modeling
   latest_game: legends-za
-onodera-shun-2:
+onodera-shun:
   name: Shun Onodera
   kanji: null
   kana: おのでら しゅん
@@ -43490,6 +43490,88 @@ ito-yuko:
     role_zh: 宝可梦公司国际 / 英语本地化
   latest_role: The Pokémon Company International / English Localization
   latest_game: champions
+kondo-takanao:
+  name: Takanao Kondo
+  kanji: null
+  kana: こんどう たかなお
+  games: 15
+  core_games: 4
+  first: 2000
+  last: 2020
+  credits:
+  - game: ruby-sapphire
+    year: 2002
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: firered-leafgreen
+    year: 2004
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: emerald
+    year: 2004
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: diamond-pearl
+    year: 2006
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: stadium-2
+    year: 2000
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: channel
+    year: 2003
+    role: Pokémon Channel Staff / Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 宝可梦频道人员 / 特别感谢
+  - game: colosseum
+    year: 2003
+    role: Special Thanks to
+    role_zh: 特别感谢
+  - game: pinball-ruby-sapphire
+    year: 2003
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: xd
+    year: 2005
+    role: Special Thanks To
+    role_zh: 特别感谢
+  - game: battle-revolution
+    year: 2006
+    role: Special Thanks To
+    role_zh: 特别感谢
+  - game: ranger
+    year: 2006
+    role: Assistance
+    role_ja: きょうりょく
+    role_zh: 协助
+  - game: my-pokemon-ranch
+    year: 2008
+    role: Artwork
+    role_ja: アートワーク
+    role_zh: 美术素材
+  - game: mystery-dungeon-wiiware
+    year: 2009
+    role: Artwork
+    role_ja: アートワーク
+    role_zh: 美术素材
+  - game: rumble
+    year: 2009
+    role: Artwork
+    role_ja: アートワーク
+    role_zh: 美术素材
+  - game: mystery-dungeon-rescue-team-dx
+    year: 2020
+    role: Artwork
+    role_zh: 美术素材
+  latest_role: Special Thanks
+  latest_game: diamond-pearl
 uematsu-shunsuke:
   name: Shunsuke Uematsu
   kanji: 植松俊介
@@ -43684,6 +43766,80 @@ nakajima-tetsuya:
     role_zh: 技术支持
   latest_role: Pokémon 3D Modeling / Pokémon Model Quality Assurance
   latest_game: area-zero
+gao-cao-zhen-sheng:
+  name: Masao Takakusa
+  kanji: null
+  kana: たかくさ まさお
+  games: 5
+  core_games: 4
+  first: 2017
+  last: 2023
+  credits:
+  - game: bdsp
+    year: 2021
+    role: Coordinators
+    role_zh: 协调
+  - game: legends-arceus
+    year: 2022
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: scarlet-violet
+    year: 2022
+    role: Coordinators
+    role_ja: コーディネーター
+    role_zh: 协调
+  - game: area-zero
+    year: 2023
+    role: Coordinators
+    role_ja: コーディネーター
+    role_zh: 协调
+  - game: magikarp-jump
+    year: 2017
+    role: Promotion Assistant Producers
+    role_zh: 宣传助理制作人
+  latest_role: Coordinators
+  latest_game: area-zero
+mizuguchi-mai:
+  name: Mai Mizuguchi
+  kanji: null
+  kana: みずぐち まい
+  games: 4
+  core_games: 4
+  first: 2010
+  last: 2014
+  credits:
+  - game: black-white
+    year: 2010
+    role: Action Script Design
+    role_ja: スクリプト ゲームデザイン
+    role_zh: 动作脚本设计
+  - game: black-white
+    year: 2010
+    role: Linked Website Design
+    role_ja: れんどう Webサイト せっけい
+    role_zh: Linked Website 设计
+  - game: black2-white2
+    year: 2012
+    role: Game Design
+    role_ja: ゲームデザイン
+    role_zh: 游戏设计
+  - game: black2-white2
+    year: 2012
+    role: Action Script
+    role_ja: スクリプトせってい
+    role_zh: 动作脚本
+  - game: x-y
+    year: 2013
+    role: Game UI System Design
+    role_ja: ユーザーインターフェイス システム ゲームデザイン
+    role_zh: 游戏界面系统设计
+  - game: oras
+    year: 2014
+    role: Game UI System Design
+    role_ja: ユーザーインターフェイス システム ゲームデザイン
+    role_zh: 游戏界面系统设计
+  latest_role: Game UI System Design
+  latest_game: oras
 nukita-masafumi:
   name: Masafumi Nukita
   kanji: 貫田将文
@@ -44345,6 +44501,71 @@ sano-ota:
     role_zh: 基础技术部 / 部门总监
   latest_role: Base Technology Section / Section Director
   latest_game: legends-za
+gao-shan-ling-yang-ming:
+  name: Reona Takayama
+  kanji: null
+  kana: たかやま れおな
+  games: 4
+  core_games: 4
+  first: 2022
+  last: 2025
+  credits:
+  - game: legends-arceus
+    year: 2022
+    role: Environment Section / Operations Team
+    role_zh: 环境部 / 运营组
+  - game: scarlet-violet
+    year: 2022
+    role: System Programming Section / Environment Programming
+    role_ja: かんきょうプログラム
+    role_zh: 系统程序部 / 环境程序
+  - game: scarlet-violet
+    year: 2022
+    role: Environment Programming Section / Operations Team
+    role_ja: うんようとうかつチーム
+    role_zh: 环境程序部 / 运营组
+  - game: area-zero
+    year: 2023
+    role: Pipeline Team
+    role_ja: パイプラインチーム
+    role_zh: 管线组
+  - game: legends-za
+    year: 2025
+    role: Environment Development Section / Pipeline Team
+    role_ja: パイプラインチーム
+    role_zh: 环境开发部 / 管线组
+  latest_role: Environment Development Section / Pipeline Team
+  latest_game: legends-za
+iwamoto-sho:
+  name: Sho Iwamoto
+  kanji: null
+  kana: いわもと しょう
+  games: 4
+  core_games: 4
+  first: 2022
+  last: 2025
+  credits:
+  - game: legends-arceus
+    year: 2022
+    role: Planning Section / Sound Programming
+    role_zh: 企划部 / 音响程序
+  - game: scarlet-violet
+    year: 2022
+    role: Sound / Sound Programming
+    role_ja: サウンドプログラミング
+    role_zh: 音响 / 音响程序
+  - game: area-zero
+    year: 2023
+    role: Sound Team / Sound Programming
+    role_ja: サウンドプログラミング
+    role_zh: 音响组 / 音响程序
+  - game: legends-za
+    year: 2025
+    role: Sound Programming
+    role_ja: サウンドプログラミング
+    role_zh: 音响程序
+  latest_role: Sound Programming
+  latest_game: legends-za
 shinohara-yasuki:
   name: Yasuki Shinohara
   kanji: null
@@ -44375,6 +44596,103 @@ shinohara-yasuki:
     role_zh: 3D 视觉部 / 模型组
   latest_role: 3D Visual Section / Model Team
   latest_game: legends-za
+fu-dao:
+  name: Yukari Fukushima
+  kanji: null
+  kana: ふくしま ゆかり
+  games: 19
+  core_games: 3
+  first: 2011
+  last: 2017
+  credits:
+  - game: x-y
+    year: 2013
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: oras
+    year: 2014
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: sun-moon
+    year: 2016
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: pokedex-3d
+    year: 2011
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: pokepark-2
+    year: 2011
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: rumble-blast
+    year: 2011
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: conquest
+    year: 2012
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: mystery-dungeon-gates-to-infinity
+    year: 2012
+    role: Special thanks
+    role_zh: 特别感谢
+  - game: rumble-u
+    year: 2013
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: art-academy
+    year: 2014
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: battle-trozei
+    year: 2014
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: the-thieves-and-the-1000-pokemon
+    year: 2014
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: picross
+    year: 2015
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: pokken-tournament
+    year: 2015
+    role: Special Thanks
+    role_ja: The Pokémon Company / Special Thanks
+    role_zh: 特别感谢
+  - game: rumble-world
+    year: 2015
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: super-mystery-dungeon
+    year: 2015
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: detective-pikachu-birth-of-a-new-duo
+    year: 2016
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: duel
+    year: 2016
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: magikarp-jump
+    year: 2017
+    role: Special Thanks
+    role_zh: 特别感谢
+  latest_role: Special Thanks
+  latest_game: sun-moon
 murata-kanako:
   name: Kanako Murata
   kanji: null
@@ -44678,6 +44996,30 @@ murase-yuichi:
     role_zh: 企划部 / 故事组
   latest_role: Planning Section / Story Team
   latest_game: legends-za
+jin-cun-qi-tai:
+  name: Keita Imamura
+  kanji: null
+  kana: いまむら けいた
+  games: 3
+  core_games: 3
+  first: 2021
+  last: 2022
+  credits:
+  - game: bdsp
+    year: 2021
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: legends-arceus
+    year: 2022
+    role: Coordinators
+    role_zh: 协调
+  - game: scarlet-violet
+    year: 2022
+    role: Coordinators
+    role_ja: コーディネーター
+    role_zh: 协调
+  latest_role: Coordinators
+  latest_game: scarlet-violet
 soeda-haruka:
   name: Haruka Soeda
   kanji: null
@@ -44931,6 +45273,211 @@ moriguchi-shota:
     role_zh: GAME FREAK Inc. / Media 组组长
   latest_role: GAME FREAK Inc. / Media Team Lead
   latest_game: pokopia
+kawamura-kunimi:
+  name: Kunimi Kawamura
+  kanji: 川村久仁美
+  kana: かわむら くにみ
+  games: 31
+  core_games: 2
+  first: 1998
+  last: 2023
+  credits:
+  - game: gold-silver
+    year: 1999
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: gold-silver
+    year: 1999
+    role: US Version Staff / Special Thanks
+    role_zh: 美版人员 / 特别感谢
+  - game: gold-silver
+    year: 1999
+    role: European Version Staff / European Coordination
+    role_zh: 欧版人员 / 欧洲协调
+  - game: gold-silver
+    year: 1999
+    role: European Version Staff / Special Thanks
+    role_zh: 欧版人员 / 特别感谢
+  - game: crystal
+    year: 2000
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: crystal
+    year: 2000
+    role: US Version Staff / Special Thanks
+    role_zh: 美版人员 / 特别感谢
+  - game: crystal
+    year: 2000
+    role: European Version Staff / European Coordination
+    role_zh: 欧版人员 / 欧洲协调
+  - game: hey-you-pikachu
+    year: 1998
+    role: Special Thanks
+    role_ja: スペシャルサンクス / にんてんどうスタッフ / スーパーマリオクラブ
+    role_zh: 特别感谢
+  - game: trading-card-game
+    year: 1998
+    role: Special Appearances By
+    role_ja: しゅつえん きょうりょく
+    role_zh: 特别出演
+  - game: pinball
+    year: 1999
+    role: Producers
+    role_ja: せいさくきょうりょく
+    role_zh: 制作人
+  - game: trading-card-game-2-the-invasion-of-team-gr
+    year: 2001
+    role: Guest Appearances
+    role_ja: しゅつえん きょうりょく
+    role_zh: 客座出演
+  - game: tetris
+    year: 2002
+    role: Pokémon mini Project (TPC)
+    role_zh: 宝可梦迷你项目（TPC）
+  - game: channel
+    year: 2003
+    role: Pokémon Channel Staff / Planners
+    role_ja: プランニング
+    role_zh: 宝可梦频道人员 / 企划
+  - game: channel
+    year: 2003
+    role: Pokémon Channel Staff / Producers
+    role_ja: プロデューサー
+    role_zh: 宝可梦频道人员 / 制作人
+  - game: colosseum
+    year: 2003
+    role: Special Thanks to
+    role_zh: 特别感谢
+  - game: dash
+    year: 2004
+    role: Planners and Direction
+    role_ja: プランニング・ディレクション
+    role_zh: 企划与指导
+  - game: dash
+    year: 2004
+    role: Producers
+    role_ja: プロデューサー
+    role_zh: 制作人
+  - game: mystery-dungeon-red-rescue-team-and-blue-rescue-team
+    year: 2005
+    role: Game Planning
+    role_zh: 游戏企划
+  - game: mystery-dungeon-red-rescue-team-and-blue-rescue-team
+    year: 2005
+    role: Producers
+    role_zh: 制作人
+  - game: trozei
+    year: 2005
+    role: Producers
+    role_zh: 制作人
+  - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
+    year: 2007
+    role: Game Planning
+    role_zh: 游戏企划
+  - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
+    year: 2007
+    role: Producers
+    role_zh: 制作人
+  - game: mystery-dungeon-explorers-of-sky
+    year: 2009
+    role: Game Planning
+    role_zh: 游戏企划
+  - game: mystery-dungeon-explorers-of-sky
+    year: 2009
+    role: Producers
+    role_zh: 制作人
+  - game: mystery-dungeon-wiiware
+    year: 2009
+    role: Game Planning
+    role_ja: ゲームプランニング
+    role_zh: 游戏企划
+  - game: mystery-dungeon-wiiware
+    year: 2009
+    role: Producers
+    role_ja: プロデューサー
+    role_zh: 制作人
+  - game: pokepark-wii
+    year: 2009
+    role: Development Producers
+    role_ja: かいはつプロデューサー
+    role_zh: 开发制作人
+  - game: rumble
+    year: 2009
+    role: Development Producers
+    role_ja: かいはつプロデューサー
+    role_zh: 开发制作人
+  - game: pokepark-2
+    year: 2011
+    role: Development Producers
+    role_ja: かいはつプロデューサー
+    role_zh: 开发制作人
+  - game: rumble-blast
+    year: 2011
+    role: Development Producers
+    role_ja: かいはつプロデューサー
+    role_zh: 开发制作人
+  - game: conquest
+    year: 2012
+    role: Development Producer
+    role_ja: かいはつ プロデューサー
+    role_zh: 开发制作人
+  - game: mystery-dungeon-gates-to-infinity
+    year: 2012
+    role: Game planning
+    role_zh: 游戏企划
+  - game: mystery-dungeon-gates-to-infinity
+    year: 2012
+    role: Producers
+    role_zh: 制作人
+  - game: art-academy
+    year: 2014
+    role: Pokémon / The Pokémon Company / Development Consultants
+    role_zh: 宝可梦 / 宝可梦公司 / 开发顾问
+  - game: pokken-tournament
+    year: 2015
+    role: The Pokémon Company / Development Producer
+    role_zh: 宝可梦公司 / 开发制作人
+  - game: super-mystery-dungeon
+    year: 2015
+    role: Game Planners
+    role_zh: 游戏企划
+  - game: super-mystery-dungeon
+    year: 2015
+    role: Producers
+    role_zh: 制作人
+  - game: magikarp-jump
+    year: 2017
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: pokken-tournament-dx
+    year: 2017
+    role: The Pokémon Company / Development Producer
+    role_zh: 宝可梦公司 / 开发制作人
+  - game: rumble-rush
+    year: 2019
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: cafe-remix
+    year: 2020
+    role: General Producers
+    role_ja: The Pokémon Company / Special Thanks
+    role_zh: 总制作人
+  - game: mystery-dungeon-rescue-team-dx
+    year: 2020
+    role: Producers
+    role_zh: 制作人
+  - game: new-pokemon-snap
+    year: 2021
+    role: The Pokémon Company / Development Producer
+    role_zh: 宝可梦公司 / 开发制作人
+  - game: detective-pikachu-returns
+    year: 2023
+    role: The Pokémon Company / Development Producer
+    role_zh: 宝可梦公司 / 开发制作人
+  latest_role: European Version Staff / European Coordination
+  latest_game: crystal
 kitsuta-takuto:
   name: Takuto Kitsuta
   kanji: 橘田拓人
@@ -45009,6 +45556,71 @@ kitsuta-takuto:
     role_zh: 宝可梦集换式卡牌游戏开发 / 应用企划 / 音乐
   latest_role: Sound
   latest_game: dream-radar
+tomita-yusuke:
+  name: Yusuke Tomita
+  kanji: null
+  kana: とみた ゆうすけ
+  games: 10
+  core_games: 2
+  first: 2012
+  last: 2020
+  credits:
+  - game: lets-go
+    year: 2018
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: sword-shield
+    year: 2019
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: conquest
+    year: 2012
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: shuffle
+    year: 2015
+    role: Credits for Pokémon Shuffle (3DS) / Pokémon Produced By The Pokémon Company / Legal
+    role_zh: Credits for Pokémon Shuffle (3DS) / 宝可梦制作宝可梦公司 / 法务
+  - game: shuffle
+    year: 2015
+    role: Credits for Pokémon Shuffle Mobile / Pokémon Produced By The Pokémon Company / Legal
+    role_zh: Credits for Pokémon Shuffle Mobile / 宝可梦制作宝可梦公司 / 法务
+  - game: duel
+    year: 2016
+    role: Pokémon produced by The Pokémon Company / Legal
+    role_zh: 宝可梦制作宝可梦公司 / 法务
+  - game: duel
+    year: 2016
+    role: Pokémon produced by The Pokémon Company / Legal
+    role_zh: 宝可梦制作宝可梦公司 / 法务
+  - game: duel
+    year: 2016
+    role: Pokémon produced by The Pokémon Company / Legal
+    role_zh: 宝可梦制作宝可梦公司 / 法务
+  - game: magikarp-jump
+    year: 2017
+    role: Legal
+    role_zh: 法务
+  - game: quest
+    year: 2018
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: rumble-rush
+    year: 2019
+    role: Legal
+    role_zh: 法务
+  - game: cafe-remix
+    year: 2020
+    role: The Pokémon Company / Legal
+    role_zh: 宝可梦公司 / 法务
+  - game: mystery-dungeon-rescue-team-dx
+    year: 2020
+    role: Special Thanks
+    role_zh: 特别感谢
+  latest_role: Special Thanks
+  latest_game: sword-shield
 shindo-maiko:
   name: Maiko Shindo
   kanji: null
@@ -45271,6 +45883,30 @@ iwamoto-yuya:
     role_zh: 特别感谢
   latest_role: Associate Producers
   latest_game: champions
+xiao-dao-bin:
+  name: Akira Kojima
+  kanji: null
+  kana: こじま あきら
+  games: 3
+  core_games: 2
+  first: 2017
+  last: 2019
+  credits:
+  - game: lets-go
+    year: 2018
+    role: Coordinators
+    role_zh: 协调
+  - game: sword-shield
+    year: 2019
+    role: Coordinators
+    role_ja: コーディネーター
+    role_zh: 协调
+  - game: pokken-tournament-dx
+    year: 2017
+    role: The Pokémon Company / Sales & Promotion
+    role_zh: 宝可梦公司 / 销售与宣传
+  latest_role: Coordinators
+  latest_game: sword-shield
 imura-atsushi:
   name: Atsushi Imura
   kanji: null
@@ -45321,6 +45957,58 @@ numata-atsushi:
     role_zh: 产品管理
   latest_role: Art Section Manager
   latest_game: champions
+si-tian-you-gui:
+  name: Yuki Terada
+  kanji: null
+  kana: てらだ ゆうき
+  games: 3
+  core_games: 2
+  first: 2022
+  last: 2023
+  credits:
+  - game: scarlet-violet
+    year: 2022
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: area-zero
+    year: 2023
+    role: Special Thanks / Partners
+    role_ja: きょうりょくがいしゃ
+    role_zh: 特别感谢 / 合作方
+  - game: sleep
+    year: 2023
+    role: Planning & Direction / The Pokémon Company
+    role_ja: Planning & Direction
+    role_zh: 企划与指导 / 宝可梦公司
+  latest_role: Special Thanks / Partners
+  latest_game: area-zero
+jin-tian-ming-zi:
+  name: Akiko Tsuda
+  kanji: null
+  kana: つだ あきこ
+  games: 3
+  core_games: 2
+  first: 2023
+  last: 2025
+  credits:
+  - game: area-zero
+    year: 2023
+    role: Special Thanks / Partners
+    role_ja: きょうりょくがいしゃ
+    role_zh: 特别感谢 / 合作方
+  - game: legends-za
+    year: 2025
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: detective-pikachu-returns
+    year: 2023
+    role: Special Thanks
+    role_ja: Chinese Translation & Editing
+    role_zh: 特别感谢
+  latest_role: Special Thanks
+  latest_game: legends-za
 oga-tomoaki:
   name: Tomoaki Oga
   kanji: 大賀智章
@@ -45587,7 +46275,7 @@ asano-yoji:
     role_zh: 项目经理
   latest_role: Project Managers
   latest_game: legends-za
-irie-katsuyoshi:
+ru-jiang-sheng-yi:
   name: Katsuyoshi Irie
   kanji: null
   kana: いりえ かつよし
@@ -45656,6 +46344,186 @@ irie-katsuyoshi:
     role_zh: Creatures Inc. / 总监
   latest_role: Supervisors
   latest_game: dream-radar
+wu-shi-lan-kuan:
+  name: Hiroshi Igarashi
+  kanji: null
+  kana: いがらし ひろし
+  games: 7
+  core_games: 1
+  first: 2006
+  last: 2023
+  credits:
+  - game: dream-radar
+    year: 2012
+    role: Planning
+    role_ja: プランニング
+    role_zh: 企划
+  - game: ranger
+    year: 2006
+    role: Map design
+    role_ja: マップ せっけい
+    role_zh: 地图设计
+  - game: ranger-shadows-of-almia
+    year: 2008
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  - game: ranger-guardian-signs
+    year: 2010
+    role: Game Design
+    role_ja: ゲームデザイン
+    role_zh: 游戏设计
+  - game: pokepark-2
+    year: 2011
+    role: Planning
+    role_ja: プランニング
+    role_zh: 企划
+  - game: detective-pikachu
+    year: 2016
+    role: Game Design
+    role_zh: 游戏设计
+  - game: detective-pikachu-returns
+    year: 2023
+    role: Creatures Inc. / Game Design
+    role_zh: Creatures Inc. / 游戏设计
+  latest_role: Planning
+  latest_game: dream-radar
+ogasawara-yutaka:
+  name: Hiroyuki Ogasawara
+  kanji: null
+  kana: おがさわら ひろゆき
+  games: 7
+  core_games: 1
+  first: 2006
+  last: 2012
+  credits:
+  - game: dream-radar
+    year: 2012
+    role: Technical Support
+    role_ja: テクニカルサポート
+    role_zh: 技术支持
+  - game: battle-revolution
+    year: 2006
+    role: Pokémon 3-D Modeling and Animation / Tool Programming and Support
+    role_ja: Pokémon 3D Modeling & Animation
+    role_zh: 宝可梦 3D 建模与动画 / 工具程序与支持
+  - game: ranger
+    year: 2006
+    role: Technical assistance
+    role_ja: ぎじゅつ きょうりょく
+    role_zh: 技术协助
+  - game: ranger-shadows-of-almia
+    year: 2008
+    role: Programming
+    role_ja: プログラム
+    role_zh: 程序
+  - game: pokepark-wii
+    year: 2009
+    role: Technical Support
+    role_ja: テクニカルサポート
+    role_zh: 技术支持
+  - game: pokedex-3d
+    year: 2011
+    role: Director/Software Engineering
+    role_zh: 总监/软件工程
+  - game: pokedex-3d
+    year: 2011
+    role: Pokémon Art Team / Software Development Engineering
+    role_zh: 宝可梦美术组 / 软件开发工程
+  - game: pokedex-3d-pro
+    year: 2012
+    role: Director/Software Engineering
+    role_zh: 总监/软件工程
+  - game: pokedex-3d-pro
+    year: 2012
+    role: Pokémon Art Team / Software Development Engineering
+    role_zh: 宝可梦美术组 / 软件开发工程
+  latest_role: Technical Support
+  latest_game: dream-radar
+orimoto-tetsuya:
+  name: Katsunori Orimoto
+  kanji: null
+  kana: おりもと かつのり
+  games: 6
+  core_games: 1
+  first: 2011
+  last: 2023
+  credits:
+  - game: dream-radar
+    year: 2012
+    role: Technical Support
+    role_ja: テクニカルサポート
+    role_zh: 技术支持
+  - game: pokedex-3d
+    year: 2011
+    role: Software Development Engineering
+    role_zh: 软件开发工程
+  - game: pokedex-3d
+    year: 2011
+    role: Pokémon Art Team / Software Development Engineering
+    role_zh: 宝可梦美术组 / 软件开发工程
+  - game: pokedex-3d-pro
+    year: 2012
+    role: Software Development Engineering
+    role_zh: 软件开发工程
+  - game: pokedex-3d-pro
+    year: 2012
+    role: Pokémon Art Team / Software Development Engineering
+    role_zh: 宝可梦美术组 / 软件开发工程
+  - game: detective-pikachu
+    year: 2016
+    role: Programming
+    role_zh: 程序
+  - game: detective-pikachu-birth-of-a-new-duo
+    year: 2016
+    role: Programming
+    role_zh: 程序
+  - game: detective-pikachu-returns
+    year: 2023
+    role: Creatures Inc. / Programming Support
+    role_zh: Creatures Inc. / 程序支持
+  latest_role: Technical Support
+  latest_game: dream-radar
+zhang-wu-wu:
+  name: Satoru Nagaya
+  kanji: null
+  kana: null
+  games: 6
+  core_games: 1
+  first: 2016
+  last: 2024
+  credits:
+  - game: usum
+    year: 2017
+    role: Artwork
+    role_zh: 美术素材
+  - game: detective-pikachu
+    year: 2016
+    role: Artwork
+    role_zh: 美术素材
+  - game: quest
+    year: 2018
+    role: Artwork
+    role_zh: 美术素材
+  - game: rumble-rush
+    year: 2019
+    role: Logo designed by Creatures Inc.
+  - game: cafe-remix
+    year: 2020
+    role: Special Thanks
+    role_ja: The Pokémon Company / Special Thanks
+    role_zh: 特别感谢
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Pokémon Trading Card Game Development / Apps Planning / Senior Art Director
+    role_ja: Senior Art Directors
+    role_zh: 宝可梦集换式卡牌游戏开发 / 应用企划 / 资深美术总监
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Pokémon Trading Card Game Development / Apps Planning / Senior Art Directors
+    role_zh: 宝可梦集换式卡牌游戏开发 / 应用企划 / 资深美术总监
+  latest_role: Artwork
+  latest_game: usum
 yamato-satoshi:
   name: Satoshi Yamato
   kanji: 大和聡
@@ -45690,6 +46558,48 @@ yamato-satoshi:
     role_zh: 宝可梦迷你组 / 制作人
   latest_role: Producers
   latest_game: crystal
+takeuchi-atsushi:
+  name: Rie Takeuchi
+  kanji: null
+  kana: たけうち りえ
+  games: 5
+  core_games: 1
+  first: 2006
+  last: 2012
+  credits:
+  - game: dream-radar
+    year: 2012
+    role: Technical Support
+    role_ja: テクニカルサポート
+    role_zh: 技术支持
+  - game: battle-revolution
+    year: 2006
+    role: Pokémon 3-D Modeling and Animation / Modeling Management
+    role_ja: Pokémon 3D Modeling & Animation
+    role_zh: 宝可梦 3D 建模与动画 / 建模管理
+  - game: pokepark-wii
+    year: 2009
+    role: Technical Support
+    role_ja: テクニカルサポート
+    role_zh: 技术支持
+  - game: pokedex-3d
+    year: 2011
+    role: Development Art Lead
+    role_zh: 开发美术组长
+  - game: pokedex-3d
+    year: 2011
+    role: Pokémon Art Team / Technical Art
+    role_zh: 宝可梦美术组 / 技术美术
+  - game: pokedex-3d-pro
+    year: 2012
+    role: Development Art Lead
+    role_zh: 开发美术组长
+  - game: pokedex-3d-pro
+    year: 2012
+    role: Pokémon Art Team / Technical Art
+    role_zh: 宝可梦美术组 / 技术美术
+  latest_role: Technical Support
+  latest_game: dream-radar
 shimizu-takae:
   name: Takao Shimizu
   kanji: 清水隆雄
@@ -45781,6 +46691,38 @@ hoshino-masaaki:
     role_zh: 特别感谢
   latest_role: Development Director
   latest_game: champions
+lin-you-yi:
+  name: Yui Hayashi
+  kanji: null
+  kana: null
+  games: 4
+  core_games: 1
+  first: 2015
+  last: 2026
+  credits:
+  - game: champions
+    year: 2026
+    role: The Pokémon Company / Customer Service
+    role_zh: 宝可梦公司 / 客户服务
+  - game: shuffle
+    year: 2015
+    role: Credits for Pokémon Shuffle (3DS) / Pokémon Produced By The Pokémon Company / Coordinators
+    role_zh: Credits for Pokémon Shuffle (3DS) / 宝可梦制作宝可梦公司 / 协调
+  - game: shuffle
+    year: 2015
+    role: Credits for Pokémon Shuffle Mobile / Pokémon Produced By The Pokémon Company / Coordinators
+    role_zh: Credits for Pokémon Shuffle Mobile / 宝可梦制作宝可梦公司 / 协调
+  - game: duel
+    year: 2016
+    role: Pokémon produced by The Pokémon Company / Coordinators
+    role_zh: 宝可梦制作宝可梦公司 / 协调
+  - game: sleep
+    year: 2023
+    role: Artwork / Viracocha Inc.
+    role_ja: Artwork
+    role_zh: 美术素材 / Viracocha Inc.
+  latest_role: The Pokémon Company / Customer Service
+  latest_game: champions
 inuyama-inuko:
   name: Inuko Inuyama
   kanji: 犬山イヌコ
@@ -45854,6 +46796,46 @@ oota-masahiko:
     role_zh: 特别感谢
   latest_role: Mechanical Director
   latest_game: heartgold-soulsilver
+saito-naoki:
+  name: Naoki Saito
+  kanji: さいとうなおき
+  kana: さいとう なおき
+  games: 2
+  core_games: 1
+  first: 2010
+  last: 2016
+  credits:
+  - game: sun-moon
+    year: 2016
+    role: Trainer Graphics Design
+    role_zh: 训练家图形设计
+  - game: ranger-guardian-signs
+    year: 2010
+    role: Artwork
+    role_ja: アートワーク
+    role_zh: 美术素材
+  latest_role: Trainer Graphics Design
+  latest_game: sun-moon
+da-ri-xiang-jun:
+  name: Shun Ohinata
+  kanji: null
+  kana: おおひなた しゅん
+  games: 2
+  core_games: 1
+  first: 2015
+  last: 2017
+  credits:
+  - game: usum
+    year: 2017
+    role: Special Thanks
+    role_zh: 特别感谢
+  - game: picross
+    year: 2015
+    role: Special Thanks
+    role_ja: スペシャルサンクス
+    role_zh: 特别感谢
+  latest_role: Special Thanks
+  latest_game: usum
 hosoe-shinji:
   name: Shinji Hosoe
   kanji: null
@@ -46356,6 +47338,70 @@ igarashi-yuji:
     role_zh: 副制作人
   latest_role: Associate Producers
   latest_game: champions
+saito-kouki:
+  name: Kouki Saitou
+  kanji: 斉藤コーキ
+  kana: さいとう こーき
+  games: 12
+  core_games: 0
+  first: 2006
+  last: 2019
+  credits:
+  - game: ranger
+    year: 2006
+    role: Special thanks
+    role_ja: スペシャル サンクス
+    role_zh: 特别感谢
+  - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
+    year: 2007
+    role: BG Illustration
+    role_zh: BG 插画
+  - game: ranger-shadows-of-almia
+    year: 2008
+    role: Artwork
+    role_ja: アートワーク
+    role_zh: 美术素材
+  - game: mystery-dungeon-explorers-of-sky
+    year: 2009
+    role: BG Illustration
+    role_zh: BG 插画
+  - game: ranger-guardian-signs
+    year: 2010
+    role: Artwork
+    role_ja: アートワーク
+    role_zh: 美术素材
+  - game: learn-with-pokemon-typing-adventure
+    year: 2011
+    role: Character Design
+    role_zh: 角色设计
+  - game: rumble-blast
+    year: 2011
+    role: Artwork
+    role_ja: アートワーク
+    role_zh: 美术素材
+  - game: rumble-u
+    year: 2013
+    role: Illustration
+    role_ja: イラストレーション
+    role_zh: 插画
+  - game: art-academy
+    year: 2014
+    role: Pokémon / Creatures Inc. / Pokémon Trading Card Game Illustrators
+    role_zh: 宝可梦 / Creatures Inc. / 宝可梦集换式卡牌游戏插画
+  - game: picross
+    year: 2015
+    role: Illustration
+    role_ja: イラストレーション
+    role_zh: 插画
+  - game: rumble-world
+    year: 2015
+    role: Illustration
+    role_ja: イラストレーション
+    role_zh: 插画
+  - game: rumble-rush
+    year: 2019
+    role: Illustration
+    role_zh: 插画
 ozawa-muneaki:
   name: Muneaki Ozawa
   kanji: 小沢宗明
@@ -46745,6 +47791,44 @@ tawada-tsukasa:
     role: Genius Sonority Inc / Sound
     role_ja: Genius Sonority Inc. / Sound
     role_zh: Genius Sonority Inc / 音响
+nakamura-koichi:
+  name: Koichi Nakamura
+  kanji: 中村光一
+  kana: なかむら こういち
+  games: 7
+  core_games: 0
+  first: 2005
+  last: 2020
+  credits:
+  - game: mystery-dungeon-red-rescue-team-and-blue-rescue-team
+    year: 2005
+    role: Producer
+    role_zh: 制作人
+  - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
+    year: 2007
+    role: Producer
+    role_zh: 制作人
+  - game: mystery-dungeon-explorers-of-sky
+    year: 2009
+    role: Producer
+    role_zh: 制作人
+  - game: mystery-dungeon-wiiware
+    year: 2009
+    role: Producer
+    role_ja: プロデューサー
+    role_zh: 制作人
+  - game: mystery-dungeon-gates-to-infinity
+    year: 2012
+    role: Producer
+    role_zh: 制作人
+  - game: super-mystery-dungeon
+    year: 2015
+    role: Producer
+    role_zh: 制作人
+  - game: mystery-dungeon-rescue-team-dx
+    year: 2020
+    role: Very Special Thanks
+    role_zh: 特别鸣谢
 nagahata-seiichiro:
   name: Seiichiro Nagahata
   kanji: 長畑成一郎
@@ -46870,6 +47954,35 @@ jiu-xu-mei-long-tai:
     role: Pokémon Channel Staff / Development Support
     role_ja: かいはつ・サポート
     role_zh: 宝可梦频道人员 / 开发支持
+saito-masataka:
+  name: Masataka Saito
+  kanji: null
+  kana: null
+  games: 5
+  core_games: 0
+  first: 2003
+  last: 2011
+  credits:
+  - game: colosseum
+    year: 2003
+    role: Sound Effects
+    role_zh: 音效
+  - game: trozei
+    year: 2005
+    role: Sound Effects
+    role_zh: 音效
+  - game: xd
+    year: 2005
+    role: Sound Effects
+    role_zh: 音效
+  - game: battle-revolution
+    year: 2006
+    role: Sound Effects
+    role_zh: 音效
+  - game: learn-with-pokemon-typing-adventure
+    year: 2011
+    role: Sound Effects
+    role_zh: 音效
 hayashibara-megumi:
   name: Megumi Hayashibara
   kanji: 林原めぐみ
@@ -46899,6 +48012,45 @@ hayashibara-megumi:
     role: Voice Actors (alphabetical order)
     role_ja: こえのしゅつえん(ごじゅうおんじゅん)
     role_zh: 配音演员（alphabetical order）
+oyama-koichi:
+  name: Kouichi Ooyama
+  kanji: 大山功一
+  kana: おおやま こういち
+  games: 3
+  core_games: 0
+  first: 1998
+  last: 2016
+  credits:
+  - game: trading-card-game
+    year: 1998
+    role: Card Game Creator
+    role_ja: カードゲームせいさく
+    role_zh: 卡牌游戏 Creator
+  - game: trading-card-game-2-the-invasion-of-team-gr
+    year: 2001
+    role: Card Game Production
+    role_ja: カードゲームせいさく
+    role_zh: 卡牌游戏制作
+  - game: duel
+    year: 2016
+    role: Pokémon Figure Game developed by Kouichi Ooyama and Masayuki Miura / Game Advisor
+    role_zh: 宝可梦 Figure 游戏开发 Kouichi Ooyama 与 Masayuki Miura / 游戏顾问
+  - game: duel
+    year: 2016
+    role: Pokémon Figure Game developed by Kouichi Ooyama and Masayuki Miura / Original Game Designer
+    role_zh: 宝可梦 Figure 游戏开发 Kouichi Ooyama 与 Masayuki Miura / 原作游戏设计
+  - game: duel
+    year: 2016
+    role: Pokémon Figure Game developed by Kouichi Ooyama and Masayuki Miura / Game Advisor
+    role_zh: 宝可梦 Figure 游戏开发 Kouichi Ooyama 与 Masayuki Miura / 游戏顾问
+  - game: duel
+    year: 2016
+    role: Pokémon Figure Game developed by Kouichi Ooyama and Masayuki Miura / Original Game Designer
+    role_zh: 宝可梦 Figure 游戏开发 Kouichi Ooyama 与 Masayuki Miura / 原作游戏设计
+  - game: duel
+    year: 2016
+    role: Original game system developer
+    role_zh: 原作游戏系统开发
 chi-yu-zhuo-mei:
   name: Takumi Akabane
   kanji: 赤羽卓美
@@ -46922,6 +48074,28 @@ chi-yu-zhuo-mei:
     year: 2003
     role: Card-e Supervisors
     role_zh: Card-e 监修
+dimitrios-chamouratidis:
+  name: Dimitrios Chamouratidis
+  kanji: null
+  kana: null
+  games: 3
+  core_games: 0
+  first: 2003
+  last: 2006
+  credits:
+  - game: colosseum
+    year: 2003
+    role: Battle Unit Programming
+    role_zh: 对战组程序
+  - game: xd
+    year: 2005
+    role: System Programming
+    role_zh: 系统程序
+  - game: battle-revolution
+    year: 2006
+    role: Programming / System
+    role_ja: Programming
+    role_zh: 程序 / 系统
 yuyama-kunihiko:
   name: Kunihiko Yuyama
   kanji: 湯山邦彦
@@ -46946,6 +48120,27 @@ yuyama-kunihiko:
     role: Artwork / OLM team Kato
     role_ja: Artwork
     role_zh: 美术素材 / OLM 组 Kato
+aomi-ryota:
+  name: Ryota Aomi
+  kanji: null
+  kana: null
+  games: 3
+  core_games: 0
+  first: 2003
+  last: 2005
+  credits:
+  - game: colosseum
+    year: 2003
+    role: Game Design
+    role_zh: 游戏设计
+  - game: trozei
+    year: 2005
+    role: Game Design Assistant
+    role_zh: 游戏设计助理
+  - game: xd
+    year: 2005
+    role: Game Design
+    role_zh: 游戏设计
 miki-shinichiro:
   name: Shinichiro Miki
   kanji: 三木眞一郎
@@ -46970,6 +48165,56 @@ miki-shinichiro:
     role: Voice Actors (alphabetical order)
     role_ja: こえのしゅつえん(ごじゅうおんじゅん)
     role_zh: 配音演员（alphabetical order）
+xu-qi-chun-shu:
+  name: Haruki Suzaki
+  kanji: 須崎春樹
+  kana: null
+  games: 3
+  core_games: 0
+  first: 2015
+  last: 2021
+  credits:
+  - game: pokken-tournament
+    year: 2015
+    role: BANDAI NAMCO Studios Inc. / Director
+    role_zh: BANDAI NAMCO Studios Inc. / 总监
+  - game: pokken-tournament-dx
+    year: 2017
+    role: BANDAI NAMCO Studios Inc. / Game Producer / Director
+    role_zh: BANDAI NAMCO Studios Inc. / 游戏制作人 / 总监
+  - game: new-pokemon-snap
+    year: 2021
+    role: BANDAI NAMCO Studios Inc. / Director
+    role_zh: BANDAI NAMCO Studios Inc. / 总监
+ji-yuan-you-xiang:
+  name: Yuka Yoshihara
+  kanji: null
+  kana: null
+  games: 3
+  core_games: 0
+  first: 2015
+  last: 2019
+  credits:
+  - game: shuffle
+    year: 2015
+    role: Credits for Pokémon Shuffle (3DS) / Pokémon Produced By The Pokémon Company / Pokémon Brand Management
+    role_zh: Credits for Pokémon Shuffle (3DS) / 宝可梦制作宝可梦公司 / 宝可梦品牌管理
+  - game: shuffle
+    year: 2015
+    role: Credits for Pokémon Shuffle Mobile / Pokémon Produced By The Pokémon Company / Pokémon Brand Management
+    role_zh: Credits for Pokémon Shuffle Mobile / 宝可梦制作宝可梦公司 / 宝可梦品牌管理
+  - game: duel
+    year: 2016
+    role: Pokémon produced by The Pokémon Company / Pokémon Brand Management
+    role_zh: 宝可梦制作宝可梦公司 / 宝可梦品牌管理
+  - game: duel
+    year: 2016
+    role: Pokémon produced by The Pokémon Company / Pokémon Brand Management
+    role_zh: 宝可梦制作宝可梦公司 / 宝可梦品牌管理
+  - game: rumble-rush
+    year: 2019
+    role: Pokémon Brand Management
+    role_zh: 宝可梦品牌管理
 miyashita-naoki:
   name: Naoki Miyashita
   kanji: null
@@ -46999,6 +48244,35 @@ miyashita-naoki:
     year: 2023
     role: Special Thanks
     role_zh: 特别感谢
+himeno-kagemaru:
+  name: Kagemaru Himeno
+  kanji: 姫野かげまる
+  kana: ひめの かげまる
+  games: 2
+  core_games: 0
+  first: 1998
+  last: 2001
+  credits:
+  - game: trading-card-game
+    year: 1998
+    role: Card Illustrations
+    role_ja: カード・イラストレーター
+    role_zh: 卡牌插画
+  - game: trading-card-game
+    year: 1998
+    role: Manual Illustrations
+    role_ja: マニュアル イラスト
+    role_zh: 说明书插画
+  - game: trading-card-game-2-the-invasion-of-team-gr
+    year: 2001
+    role: Card Illustrators
+    role_ja: カード・イラストレーター
+    role_zh: 卡牌插画
+  - game: trading-card-game-2-the-invasion-of-team-gr
+    year: 2001
+    role: Manual Illustrations
+    role_ja: マニュアル イラスト
+    role_zh: 说明书插画
 you-tian-man-hong:
   name: Mitsuhiro Arita
   kanji: 有田満弘
@@ -47039,6 +48313,128 @@ orio-kazunori:
     year: 2005
     role: Scenario Written By
     role_zh: 剧本 Written
+watanabe-yasuki:
+  name: Yasuki Watanabe
+  kanji: null
+  kana: わたなべ やすき
+  games: 2
+  core_games: 0
+  first: 2006
+  last: 2009
+  credits:
+  - game: battle-revolution
+    year: 2006
+    role: Pokémon 3-D Modeling and Animation / Director
+    role_ja: Pokémon 3D Modeling & Animation
+    role_zh: 宝可梦 3D 建模与动画 / 总监
+  - game: pokepark-wii
+    year: 2009
+    role: Planning
+    role_ja: プランニング
+    role_zh: 企划
+nagashima-atsushi:
+  name: Atsushi Nagashima
+  kanji: 長島敦
+  kana: null
+  games: 2
+  core_games: 0
+  first: 2014
+  last: 2024
+  credits:
+  - game: art-academy
+    year: 2014
+    role: Pokémon / Creatures Inc. / Pokémon Trading Card Development
+    role_zh: 宝可梦 / Creatures Inc. / 宝可梦集换式卡牌开发
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Pokémon Trading Card Game Development / Apps Planning / Senior Creative Directors
+    role_zh: 宝可梦集换式卡牌游戏开发 / 应用企划 / 资深创意总监
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Pokémon Trading Card Game Development / Apps Planning / Senior Creative Directors
+    role_zh: 宝可梦集换式卡牌游戏开发 / 应用企划 / 资深创意总监
+gong-chuan-jia-you:
+  name: Keisuke Miyagawa
+  kanji: null
+  kana: null
+  games: 2
+  core_games: 0
+  first: 2017
+  last: 2023
+  credits:
+  - game: magikarp-jump
+    year: 2017
+    role: Programmer
+    role_zh: 程序员
+  - game: sleep
+    year: 2023
+    role: Client Engineering / SELECT BUTTON
+    role_ja: Client Engineering
+    role_zh: 客户端工程 / SELECT BUTTON
+zhong-tian-hu-ye:
+  name: Koya Nakahata
+  kanji: null
+  kana: null
+  games: 2
+  core_games: 0
+  first: 2017
+  last: 2023
+  credits:
+  - game: magikarp-jump
+    year: 2017
+    role: Director
+    role_ja: Developed by SELECT BUTTON / Director
+    role_zh: 总监
+  - game: sleep
+    year: 2023
+    role: Planning & Direction / SELECT BUTTON
+    role_ja: Planning & Direction
+    role_zh: 企划与指导 / SELECT BUTTON
+zhong-tian-tuo-shi:
+  name: Takumi Tsukada
+  kanji: null
+  kana: null
+  games: 2
+  core_games: 0
+  first: 2017
+  last: 2023
+  credits:
+  - game: magikarp-jump
+    year: 2017
+    role: Designer
+    role_zh: 设计
+  - game: sleep
+    year: 2023
+    role: Artwork / SELECT BUTTON
+    role_ja: Artwork
+    role_zh: 美术素材 / SELECT BUTTON
+tsuchiya-junichiro:
+  name: Junichiro Tsuchiya
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2000
+  last: 2000
+  credits:
+  - game: puzzle-league
+    year: 2000
+    role: Special Thanks
+    role_zh: 特别感谢
+komiya-tomokazu:
+  name: Tomokazu Komiya
+  kanji: こみやトモカズ
+  kana: こみや ともかず
+  games: 1
+  core_games: 0
+  first: 2001
+  last: 2001
+  credits:
+  - game: trading-card-game-2-the-invasion-of-team-gr
+    year: 2001
+    role: Card Illustrators
+    role_ja: カード・イラストレーター
+    role_zh: 卡牌插画
 takegami-junki:
   name: Junki Takegami
   kanji: 武上純希
@@ -47067,3 +48463,175 @@ kubo-masakazu:
     role: Executive Producer
     role_ja: エグゼクティブ・プロデューサー
     role_zh: 执行制作人
+yokoyama-shiori:
+  name: Shiori Yokoyama
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2003
+  last: 2003
+  credits:
+  - game: colosseum
+    year: 2003
+    role: Script Manager
+    role_zh: 脚本经理
+murai-yumiko:
+  name: Yumiko Murai
+  kanji: null
+  kana: むらい ゆみこ
+  games: 1
+  core_games: 0
+  first: 2003
+  last: 2003
+  credits:
+  - game: channel
+    year: 2003
+    role: '"PICHU BROS. IN PARTY PANIC!" Animation Unit / Coordinator'
+    role_ja: コーディネーター
+    role_zh: '"PICHU BROS. PARTY PANIC!" 动画组 / 协调'
+yi-ze-jing-sheng:
+  name: Kagekatsu Izawa
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2020
+  last: 2020
+  credits:
+  - game: cafe-remix
+    year: 2020
+    role: Special Thanks
+    role_ja: The Pokémon Company / Special Thanks
+    role_zh: 特别感谢
+shan-gang-shao:
+  name: Kozue Yamaoka
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2020
+  last: 2020
+  credits:
+  - game: mystery-dungeon-rescue-team-dx
+    year: 2020
+    role: Special Thanks
+    role_zh: 特别感谢
+teng-ben-hai-you:
+  name: Kaiyu Fujimoto
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2023
+  last: 2023
+  credits:
+  - game: detective-pikachu-returns
+    year: 2023
+    role: Special Thanks
+    role_zh: 特别感谢
+xiao-shan-yao:
+  name: Kaname Kosugi
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2023
+  last: 2023
+  credits:
+  - game: sleep
+    year: 2023
+    role: Produce / The Pokémon Company
+    role_ja: Producers
+    role_zh: Produce / 宝可梦公司
+xu-he-jian-ren:
+  name: Kento Suga
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2023
+  last: 2023
+  credits:
+  - game: sleep
+    year: 2023
+    role: Promotion / Freelance
+    role_ja: Promotion
+    role_zh: 宣传 / Freelance
+shou-teng-jiang:
+  name: Marie Shuto
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2023
+  last: 2023
+  credits:
+  - game: sleep
+    year: 2023
+    role: Artwork / The Pokémon Company
+    role_ja: Artwork
+    role_zh: 美术素材 / 宝可梦公司
+ono-tatsuya:
+  name: Tatsuya Ono
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2023
+  last: 2023
+  credits:
+  - game: detective-pikachu-returns
+    year: 2023
+    role: The Pokémon Company / Development Support
+    role_zh: 宝可梦公司 / 开发支持
+guang-tian-long-zai:
+  name: Takaya Hirota
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2024
+  last: 2024
+  credits:
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Developed by / Art and Design / Technical Artists
+    role_ja: Art and Design
+    role_zh: 开发 / 美术与设计 / 技术美术
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Developed by / Art and Design / Technical Artists
+    role_zh: 开发 / 美术与设计 / 技术美术
+ban-tian-you-ma:
+  name: Yuma Handa
+  kanji: null
+  kana: null
+  games: 1
+  core_games: 0
+  first: 2024
+  last: 2024
+  credits:
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Developed by / Client Engineers / Graphics Engineers
+    role_ja: Client Engineers
+    role_zh: 开发 / 客户端工程师 / 图形工程师
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Developed by / Client Engineers / Visual Engineer
+    role_ja: Art and Design
+    role_zh: 开发 / 客户端工程师 / 视觉工程师
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Developed by / Art and Design / Technical Artists
+    role_ja: Art and Design
+    role_zh: 开发 / 美术与设计 / 技术美术
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Developed by / Client Engineers / Graphics Engineers
+    role_zh: 开发 / 客户端工程师 / 图形工程师
+  - game: trading-card-game-pocket
+    year: 2024
+    role: Developed by / Art and Design / Technical Artists
+    role_zh: 开发 / 美术与设计 / 技术美术

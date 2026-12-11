@@ -652,7 +652,7 @@ gf_count: 15
 <section class="credits__section">
 <h3><small>&quot;PICHU BROS. IN PARTY PANIC!&quot; Animation Unit / </small>Coordinator<span class="credits__zh-role">（协调）</span><span class="credits__ja-role">コーディネーター</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yumiko Murai <small>むらい ゆみこ</small></li>
+<li class="credits__name"><a href="/people/murai-yumiko/">Yumiko Murai</a> <small>むらい ゆみこ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>&quot;Meowth&#x27;s Party&quot; CG Unit / </small>Director<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">「ニャースのパーティ」 CG ユニット / ディレクター</span></h3>
@@ -705,7 +705,7 @@ gf_count: 15
 <li class="credits__name"><a href="/people/ozawa-muneaki/">Muneaki Ozawa</a> <small>おざわ むねあき</small></li>
 <li class="credits__name">Miki Obata <small>おばた みき</small></li>
 <li class="credits__name"><a href="/people/matsumura-norio/">Norio Matsumura</a> <small>まつむら のりお</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon Channel Staff / </small>Programmers<span class="credits__zh-role">（程序员）</span><span class="credits__ja-role">プログラム</span></h3>
@@ -1072,7 +1072,7 @@ gf_count: 15
 <li class="credits__name"><a href="/people/tanaka-masami/">Masami Tanaka</a> <small>たなか まさみ</small></li>
 <li class="credits__name">Makiko Takada <small>たかだ まきこ</small></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>たきざわ みちこ</small></li>
-<li class="credits__name">Takanao Kondo <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a> <small>こんどう たかなお</small></li>
 <li class="credits__name"><a href="/people/kajiwara-ayako/">Ayako Kajiwara</a> <small>かじわら あやこ</small></li>
 <li class="credits__name">Mika Kurosawa</li>
 <li class="credits__name">Daisuke Hara</li>
@@ -1105,7 +1105,7 @@ gf_count: 15
 <h3><small>Pokémon Channel Staff / </small>Producers<span class="credits__zh-role">（制作人）</span><span class="credits__ja-role">プロデューサー</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Tatsuya Hishida <small>菱田達也 · ひしだ たつや</small></li>
-<li class="credits__name">Kunimi Kawamura <small>かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>かわむら くにみ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon Channel Staff / </small>General Producers<span class="credits__zh-role">（总制作人）</span><span class="credits__ja-role">ゼネラル・プロデューサー</span></h3>

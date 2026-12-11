@@ -64,7 +64,7 @@ gf_count: 2
 <h3>Card Game Creator<span class="credits__zh-role">（卡牌游戏 Creator）</span><span class="credits__ja-role">カードゲームせいさく</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/chi-yu-zhuo-mei/">Takumi Akabane</a> <small>赤羽卓美 · あかばね たくみ</small></li>
-<li class="credits__name">Kouichi Oyama <small>大山功一 · おおやま こういち</small></li>
+<li class="credits__name"><a href="/people/oyama-koichi/">Kouichi Oyama</a> <small>大山功一 · おおやま こういち</small></li>
 <li class="credits__name">Akihiko Miura <small>三浦明彦 · みうら あきひこ</small></li>
 </ul></section>
 <section class="credits__section">
@@ -73,7 +73,7 @@ gf_count: 2
 <li class="credits__name is-gf"><a href="/people/sugimori-ken/">Ken Sugimori</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 18 部 GF 自研作品里有开发职务署名，最早 1996）"> <small>杉森建 · すぎもり けん</small></li>
 <li class="credits__name"><a href="/people/you-tian-man-hong/">Mitsuhiro Arita</a> <small>有田満弘 · ありた みつひろ</small></li>
 <li class="credits__name">Keiji Kinebuchi <small>杵淵敬二 · きねぶち けいじ</small></li>
-<li class="credits__name">Kagemaru Himeno <small>姫野かげまる · ひめの かげまる</small></li>
+<li class="credits__name"><a href="/people/himeno-kagemaru/">Kagemaru Himeno</a> <small>姫野かげまる · ひめの かげまる</small></li>
 <li class="credits__name">Tomoaki Imakuni <small>イマクニ? · いまくに ともあき</small></li>
 <li class="credits__name">Miki Tanaka <small>田中未樹 · たなか みき</small></li>
 <li class="credits__name">Toshinao Aoki <small>青木俊直 · あおき としなお</small></li>
@@ -84,7 +84,7 @@ gf_count: 2
 <ul class="credits__names">
 <li class="credits__name">Hiroko Ohashi <small>大橋ひろこ · おおはし ひろこ</small></li>
 <li class="credits__name">Masako Uchiyama <small>内山雅子 · うちやま まさこ</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 <li class="credits__name">Imakumi?</li>
 <li class="credits__name">Ryuutarou Yamaguchi <small>やまぐち りゅうたろう</small></li>
 <li class="credits__name">Souta Abe <small>あべ そうた</small></li>
@@ -154,7 +154,7 @@ gf_count: 2
 <section class="credits__section">
 <h3>Manual Illustrations<span class="credits__zh-role">（说明书插画）</span><span class="credits__ja-role">マニュアル イラスト</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kagemaru Himeno <small>ひめの かげまる</small></li>
+<li class="credits__name"><a href="/people/himeno-kagemaru/">Kagemaru Himeno</a> <small>ひめの かげまる</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>パッケージ アートワーク</h3>

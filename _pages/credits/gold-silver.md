@@ -73,7 +73,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Game Scenario<span class="credits__zh-role">（游戏剧本）</span><span class="credits__ja-role">シナリオ</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/matsushima-kenji/">Kenji Matsushima</a> <small>まつしま けんじ</small></li>
 </ul></section>
 <section class="credits__section">
@@ -133,7 +133,7 @@ sitemap: true
 <li class="credits__name">Takahiro Harada <small>はらだ たかひろ</small></li>
 <li class="credits__name"><a href="/people/iwata-satoru/">Satoru Iwata</a> <small>岩田聡 · いわた さとる</small></li>
 <li class="credits__name"><a href="/people/jinnai-hiroyuki/">Hiroyuki Zinnai</a> <small>陣内弘之 · じんない ひろゆき</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>US Version Staff / </small>US Coordination<span class="credits__zh-role">（美国协调）</span></h3>
@@ -177,7 +177,7 @@ sitemap: true
 <li class="credits__name">Takahiro Harada</li>
 <li class="credits__name"><a href="/people/iwata-satoru/">Satoru Iwata</a></li>
 <li class="credits__name"><a href="/people/jinnai-hiroyuki/">Hiroyuki Zinnai</a></li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name"><a href="/people/nakamichi-kimiko/">Kimiko Nakamichi</a></li>
 </ul></section>
 <section class="credits__section">
@@ -187,7 +187,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/uesugi-hiroyuki/">Hiroyuki Uesugi</a></li>
 <li class="credits__name"><a href="/people/masuda-junichi/">Junichi Masuda</a></li>
 <li class="credits__name">Naoko Kawakami</li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name">Tanja Baar</li>
 <li class="credits__name">Kai Neumann</li>
 </ul></section>
@@ -277,7 +277,7 @@ sitemap: true
 <li class="credits__name">Takahiro Harada</li>
 <li class="credits__name"><a href="/people/iwata-satoru/">Satoru Iwata</a></li>
 <li class="credits__name"><a href="/people/jinnai-hiroyuki/">Hiroyuki Zinnai</a></li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name"><a href="/people/nakamichi-kimiko/">Kimiko Nakamichi</a></li>
 </ul></section>
 <section class="credits__section">

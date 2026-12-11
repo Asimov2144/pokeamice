@@ -270,7 +270,7 @@ gf_count: 5
 <h3><small>Pokémon / The Pokémon Company / </small>Development Consultants<span class="credits__zh-role">（开发顾问）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/utsunomiya-takato/">Takato Utsunomiya</a></li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name">Takuya Hashimoto</li>
 <li class="credits__name">Naoki Suzuki</li>
 </ul></section>
@@ -279,7 +279,7 @@ gf_count: 5
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohashi</a></li>
 <li class="credits__name"><a href="/people/egami-shusaku/">Shusaku Egami</a></li>
-<li class="credits__name">Yukari Fukushima</li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a></li>
 <li class="credits__name">Ryohei Itakura</li>
 <li class="credits__name is-gf"><a href="/people/matsunaga-mitsuyo/">Mitsuyo Matsunaga</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 2010）"></li>
 <li class="credits__name">Etsuya Hattori</li>
@@ -307,7 +307,7 @@ gf_count: 5
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/tanaka-hirokazu/">Hirokazu Tanaka</a></li>
 <li class="credits__name">Yuji Kitano</li>
-<li class="credits__name">Atsushi Nagashima</li>
+<li class="credits__name"><a href="/people/nagashima-atsushi/">Atsushi Nagashima</a></li>
 <li class="credits__name"><a href="/people/koga-kenichi/">Kenichi Koga</a></li>
 <li class="credits__name">Kota Okamoto</li>
 <li class="credits__name">Chiaki Shinkai</li>
@@ -320,7 +320,7 @@ gf_count: 5
 <li class="credits__name">MAHOU</li>
 <li class="credits__name is-gf"><a href="/people/nishida-atsuko/">Atsuko Nishida</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 20 部 GF 自研作品里有开发职务署名，最早 1996）"></li>
 <li class="credits__name is-gf"><a href="/people/toyama-kenchi/">Kenkichi Toyama</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 8 部 GF 自研作品里有开发职务署名，最早 2004）"></li>
-<li class="credits__name">Kouki Saitou</li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saitou</a></li>
 <li class="credits__name">Takashi Yamaguchi</li>
 <li class="credits__name">Hajime Kusajima</li>
 <li class="credits__name">TOKIYA</li>

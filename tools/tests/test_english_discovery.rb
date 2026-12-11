@@ -85,4 +85,28 @@ class EnglishDiscoveryTest < Minitest::Test
     assert_includes rendered, '>Unregistered Person</a>'
     assert_equal '増田順一', @site.data['person_identities']['masuda-junichi']['name_ja']
   end
+
+  def test_person_lookup_indexes_posts_mentions_stems_and_sorted_quotes
+    older = Post.new({ 'title' => '旧访谈', 'entities' => { 'people' => ['增田顺一'] } },
+                     '/interview/older/', Time.new(2010, 1, 1), '_posts/2010-01-01-older.md')
+    newer = Post.new({ 'title' => '新访谈', 'entities' => { 'people' => ['增田顺一'] },
+                       'mentions' => { 'people' => ['杉森建'] } },
+                     '/interview/newer/', Time.new(2013, 10, 12), '_posts/2013-10-12-newer.md')
+    @site.posts.docs.concat([older, newer])
+    @site.data['quotes'] = {
+      'quotes' => [
+        { 'speaker' => '增田顺一', 'score' => 4, 'hook' => '低分', 'post' => '2010-01-01-older', 'segment' => '1' },
+        { 'speaker' => '增田顺一', 'score' => 5, 'hook' => '高分', 'post' => '2013-10-12-newer', 'segment' => '2' }
+      ]
+    }
+    PersonIdentityGenerator.new.generate(@site)
+    tpl = Liquid::Template.parse(
+      '{% assign ps = "增田顺一" | person_posts %}{% for p in ps %}{{ p.url }},{% endfor %}|' \
+      '{% assign ms = "杉森建" | person_mentions %}{{ ms.size }}|' \
+      '{% assign s = "2010-01-01-older" | post_by_stem %}{{ s.url }}|' \
+      '{% assign qs = "增田顺一" | person_quotes %}{% for q in qs %}{{ q.hook }}:{{ q.post_url }}#{{ q.segment }};{% endfor %}'
+    )
+    rendered = tpl.render!({}, registers: { site: @site })
+    assert_equal '/interview/newer/,/interview/older/,|1|/interview/older/|高分:/interview/newer/#2;低分:/interview/older/#1;', rendered
+  end
 end
