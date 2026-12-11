@@ -1,0 +1,437 @@
+/* ==========================================================================
+   Quote and cite (assets/js/cite.js)
+   The "引用" button in an article's meta line, the bar over a selection, the
+   dialog with the reference styles and the quote card, and the copy toast.
+   ========================================================================== */
+
+$cite-ink: #14171c;
+$cite-soft: #4b535e;
+$cite-faint: #5b6470;
+$cite-rule: #e2e5ea;
+$cite-sun: #ff6a1f;
+$cite-moon: #3b5bdb;
+$cite-sans: "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$cite-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+/* the button sits in a meta line and reads as one of its links */
+.ed-cite,
+.gf-cite,
+.original-cite {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: $cite-moon;
+  cursor: pointer;
+}
+.ed-cite:hover,
+.gf-cite:hover,
+.original-cite:hover { text-decoration: underline; }
+.ed-cite[hidden], .gf-cite[hidden], .original-cite[hidden] { display: none; }
+.gf-cite { margin-left: 10px; font-size: 0.85em; }
+
+/* ---- the bar over a selection ------------------------------------------- */
+$cite-spring: cubic-bezier(0.2, 0.9, 0.25, 1.05);
+
+.cite-bar {
+  position: absolute;
+  z-index: 1200;
+  display: flex;
+  gap: 1px;
+  padding: 3px;
+  border-radius: 9px;
+  background: $cite-ink;
+  box-shadow: 0 6px 20px rgba(20, 23, 28, 0.22);
+  font-family: $cite-sans;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.12s ease, visibility 0s linear 0.12s;
+
+  &.is-on { visibility: visible; opacity: 1; transition: opacity 0.12s ease; }
+
+  button {
+    margin: 0;
+    padding: 6px 11px;
+    border: 0;
+    border-radius: 6px;
+    background: none;
+    color: #f1f2f4;
+    font: 500 13px/1.2 $cite-sans;
+    white-space: nowrap;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  button[hidden] { display: none; }
+  button:hover, button:focus-visible { background: rgba(255, 255, 255, 0.12); outline: none; }
+  [data-act="copy"] { color: #fff; }
+  [data-act="copy"]::before {
+    content: "";
+    display: inline-block;
+    width: 3px;
+    height: 11px;
+    margin-right: 7px;
+    vertical-align: -1px;
+    background: $cite-sun;
+  }
+}
+
+/* on a touch screen: docked at the foot, thumb-sized, sliding in rather than following the handles */
+.cite-bar.cite-bar--dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: auto;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto;
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  max-width: calc(100vw - 20px);
+  gap: 2px;
+  padding: 5px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(20, 23, 28, 0.32);
+  opacity: 1;
+  transform: translateY(calc(100% + 30px));
+  transition: transform 0.2s cubic-bezier(0.4, 0, 1, 1), visibility 0s linear 0.2s;
+
+  &.is-on { transform: none; transition: transform 0.28s $cite-spring; }
+  &.is-top { top: calc(10px + env(safe-area-inset-top)); bottom: auto; transform: translateY(calc(-100% - 30px)); }
+  &.is-top.is-on { transform: none; }
+
+  button {
+    flex: 1 1 auto;
+    min-height: 46px;
+    padding: 0 clamp(10px, 3.4vw, 17px);
+    border-radius: 12px;
+    font-size: 15px;
+    transition: background 0.1s ease, transform 0.1s ease;
+  }
+  button:active { background: rgba(255, 255, 255, 0.16); transform: scale(0.96); }
+  [data-act="whole"] { color: #ffb48f; }
+  [data-act="copy"]::before { height: 13px; vertical-align: -2px; }
+}
+
+/* ---- toast ---------------------------------------------------------------- */
+.cite-toast {
+  position: fixed;
+  left: 0;
+  right: 0;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  z-index: 1300;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: calc(100vw - 32px);
+  padding: 9px 14px;
+  border-radius: 10px;
+  background: $cite-ink;
+  color: #f1f2f4;
+  font: 500 13px/1.3 $cite-sans;
+  box-shadow: 0 8px 24px rgba(20, 23, 28, 0.25);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 0.18s ease, transform 0.22s $cite-spring, bottom 0.2s ease;
+
+  &.is-on { opacity: 1; transform: none; }
+  &.is-on.has-act { pointer-events: auto; }
+  &.is-raised { bottom: calc(86px + env(safe-area-inset-bottom)); }
+}
+.cite-toast__act {
+  margin: -6px -6px -6px 0;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: #ffb48f;
+  font: 600 13px/1.3 $cite-sans;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  &:active { background: rgba(255, 255, 255, 0.14); }
+}
+@media (pointer: coarse) {
+  .cite-toast { padding: 11px 16px; font-size: 14px; }
+  .cite-toast__act { padding: 10px 10px; margin: -10px -8px -10px 0; font-size: 14px; }
+  /* the meta line's 12px "引用" needs a thumb-sized target without moving the line */
+  .ed-cite, .gf-cite, .original-cite { padding: 9px 7px; margin: -9px -7px; }
+}
+
+/* ---- dialog --------------------------------------------------------------- */
+.cite-dlg {
+  width: min(640px, calc(100vw - 24px));
+  max-height: calc(100vh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  color: $cite-ink;
+  box-shadow: 0 24px 60px rgba(20, 23, 28, 0.28);
+  font-family: $cite-sans;
+
+  overscroll-behavior: contain;
+
+  &::backdrop { background: rgba(20, 23, 28, 0.45); }
+  &.has-card { width: min(1040px, calc(100vw - 24px)); }
+}
+
+.cite-dlg__inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 28px;
+  padding: 18px 22px 20px;
+
+  .has-card & {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-areas: "head head" "card refs" "card pref";
+    align-items: start;
+  }
+}
+
+.cite-dlg__head {
+  grid-area: head;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.cite-dlg__grab, .cite-refs__toggle { display: none; }
+.cite-dlg__title { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.02em; outline: none; }
+.cite-dlg__x {
+  width: 32px;
+  height: 32px;
+  margin: -6px -8px -6px 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: $cite-faint;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  &:hover { background: #f1f2f4; color: $cite-ink; }
+}
+
+/* the card: a preview at its own proportions, the toggles, the actions */
+.cite-card { grid-area: card; &[hidden] { display: none; } }
+.cite-card__stage {
+  display: flex;
+  justify-content: center;
+  padding: 14px;
+  border-radius: 10px;
+  background: #eeede8;
+
+  /* while the picture draws: a sheet of card-shaped paper, so nothing jumps when it lands */
+  &.is-empty { min-height: 260px; align-items: center; }
+  &.is-empty .cite-card__img { display: none; }
+  &.is-empty::before {
+    content: "";
+    width: min(62%, 300px);
+    aspect-ratio: 4 / 5;
+    border-radius: 2px;
+    background: linear-gradient(100deg, #f7f6f2 40%, #fff 50%, #f7f6f2 60%) 0 0 / 260% 100%;
+    box-shadow: 0 2px 10px rgba(20, 23, 28, 0.1);
+    animation: cite-paper 1.1s linear infinite;
+  }
+  &.is-busy:not(.is-empty) .cite-card__img { opacity: 0.55; transition: opacity 0.12s ease; }
+}
+@keyframes cite-paper { to { background-position: -160% 0; } }
+.cite-card__img {
+  display: block;
+  transition: opacity 0.18s ease;
+  max-width: 100%;
+  max-height: 62vh;
+  height: auto;
+  box-shadow: 0 2px 10px rgba(20, 23, 28, 0.14);
+}
+.cite-card__opts,
+.cite-card__acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+.cite-chip {
+  padding: 5px 12px;
+  border: 1px solid $cite-rule;
+  border-radius: 999px;
+  background: #fff;
+  color: $cite-soft;
+  font: 500 13px/1.2 $cite-sans;
+  cursor: pointer;
+  &[hidden] { display: none; }
+  &[aria-pressed="true"] { border-color: $cite-ink; background: $cite-ink; color: #fff; }
+}
+
+.cite-btn {
+  padding: 8px 16px;
+  border: 1px solid $cite-rule;
+  border-radius: 8px;
+  background: #fff;
+  color: $cite-ink;
+  font: 600 14px/1.2 $cite-sans;
+  cursor: pointer;
+  &[hidden] { display: none; }
+  &:hover { border-color: $cite-ink; }
+}
+.cite-btn--main { border-color: $cite-ink; background: $cite-ink; color: #fff; &:hover { background: #000; } }
+
+/* the reference styles: one per row, the one a copy uses marked by the orange rule */
+.cite-refs { grid-area: refs; min-width: 0; }
+.cite-ref {
+  position: relative;
+  padding: 11px 0 12px 12px;
+  border-top: 1px solid $cite-rule;
+
+  &:first-of-type { border-top: 0; padding-top: 2px; }
+  &.is-default::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 13px;
+    bottom: 14px;
+    width: 3px;
+    background: $cite-sun;
+  }
+  &:first-of-type.is-default::before { top: 4px; }
+}
+.cite-ref__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.cite-ref__name { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: $cite-faint; }
+.cite-ref__copy {
+  padding: 2px 4px;
+  border: 0;
+  background: none;
+  color: $cite-moon;
+  font: 600 12px/1.2 $cite-sans;
+  cursor: pointer;
+  &:hover { text-decoration: underline; }
+}
+.cite-ref__text {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: $cite-ink;
+  overflow-wrap: anywhere;
+  -webkit-user-select: text;
+  user-select: text;
+}
+pre.cite-ref__text {
+  max-height: 168px;
+  overflow: auto;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #f6f7f9;
+  font: 12px/1.55 $cite-mono;
+  white-space: pre-wrap;
+}
+
+.cite-dlg__pref {
+  grid-area: pref;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid $cite-rule;
+  font-size: 12px;
+  color: $cite-faint;
+  cursor: pointer;
+  input { margin: 0; }
+}
+
+@media (max-width: 760px) {
+  /* a sheet from the foot of the screen: the card first, the styles behind one line, dragged down to close */
+  .cite-dlg,
+  .cite-dlg.has-card {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 92vh;
+    max-height: 92dvh;
+    margin: auto 0 0;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -8px 40px rgba(20, 23, 28, 0.25);
+  }
+  html.cite-lock { overflow: hidden; } /* the page behind a sheet stays put (no scrollbar to lose at this width) */
+  .cite-dlg[open] { animation: cite-sheet-in 0.3s cubic-bezier(0.2, 0.9, 0.25, 1); }
+  .cite-dlg[open]::backdrop { animation: cite-fade-in 0.3s ease; }
+  .cite-dlg.is-closing { animation: cite-sheet-out 0.18s cubic-bezier(0.4, 0, 1, 1) forwards; }
+  .cite-dlg.is-closing::backdrop { animation: cite-fade-out 0.18s ease forwards; }
+
+  .cite-dlg__inner,
+  .has-card .cite-dlg__inner {
+    grid-template-columns: 1fr;
+    grid-template-areas: "head" "card" "refs" "pref";
+    padding: 0 16px calc(16px + env(safe-area-inset-bottom));
+  }
+  .cite-dlg__head {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    margin: 0 -16px 6px;
+    padding: 18px 16px 8px;
+    background: #fff;
+    touch-action: none;
+    cursor: grab;
+  }
+  .cite-dlg__grab {
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 7px;
+    width: 38px;
+    height: 4px;
+    margin-left: -19px;
+    border-radius: 2px;
+    background: #d5d8dd;
+  }
+  .cite-dlg__x { width: 44px; height: 44px; margin: -10px -12px -10px 0; }
+
+  .cite-card { margin-bottom: 6px; }
+  .cite-card__stage { padding: 10px; }
+  .cite-card__stage.is-empty { min-height: calc(46vh + 20px); }
+  .cite-card__img { max-height: 46vh; }
+  .cite-chip { min-height: 36px; padding: 0 15px; font-size: 14px; }
+  .cite-card__acts { flex-wrap: nowrap; }
+  .cite-btn { flex: 1 1 0; min-height: 46px; padding: 0 10px; border-radius: 12px; font-size: 15px; }
+  .cite-btn:active, .cite-chip:active { transform: scale(0.97); }
+
+  .cite-refs__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 48px;
+    margin: 6px 0 0;
+    padding: 0 2px;
+    border: 0;
+    border-top: 1px solid $cite-rule;
+    background: none;
+    color: $cite-ink;
+    font: 600 14px/1.2 $cite-sans;
+    cursor: pointer;
+    &::after { content: ""; width: 8px; height: 8px; margin-right: 6px; border: solid $cite-faint; border-width: 0 2px 2px 0; transform: translateY(2px) rotate(-135deg); transition: transform 0.2s ease; }
+    &[aria-expanded="false"]::after { transform: translateY(-2px) rotate(45deg); }
+  }
+  .cite-refs.is-folded .cite-ref { display: none; }
+  .cite-dlg:not(.has-card) .cite-refs__toggle { display: none; }
+  .cite-ref:first-of-type { border-top: 0; }
+  .cite-ref__copy { min-height: 40px; margin: -10px -4px -10px 0; padding: 0 10px; font-size: 14px; }
+  .cite-ref__text { font-size: 14px; }
+  .cite-dlg__pref { min-height: 44px; font-size: 13px; input { width: 18px; height: 18px; } }
+}
+@keyframes cite-sheet-in { from { transform: translateY(100%); } }
+@keyframes cite-sheet-out { to { transform: translateY(100%); } }
+@keyframes cite-fade-in { from { opacity: 0; } }
+@keyframes cite-fade-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .cite-dlg[open], .cite-dlg[open]::backdrop, .cite-dlg.is-closing, .cite-dlg.is-closing::backdrop,
+  .cite-card__stage.is-empty::before { animation: none; }
+  .cite-bar.cite-bar--dock, .cite-toast { transition: opacity 0.12s ease, visibility 0s; }
+}
+
+@media print {
+  .cite-bar, .cite-toast, .cite-dlg, .ed-cite, .gf-cite, .original-cite { display: none !important; }
+}

@@ -26,6 +26,11 @@
 
 {%- comment -%} tooltips and the person / game hover cards, on every page {%- endcomment -%}
 <script src="{{ '/assets/js/tip.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
+{%- comment -%} quote and cite an article: a long copy carries its source, a selection becomes a quotation or a quote card {%- endcomment -%}
+{% if page.collection == "posts" or page.collection == "ja" %}
+  {% include cite-data.html %}
+  <script src="{{ '/assets/js/cite.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
+{% endif %}
 {%- comment -%} the button on a catalogue card's footer rule: tap for a quick look, long press to share {%- endcomment -%}
 <script src="{{ '/assets/js/pb-button.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
 

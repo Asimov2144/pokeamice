@@ -190,6 +190,7 @@ layout: default
             {% if page.gf_series == 'lineblog' %}<span class="gf-director-post__series">増田順一 公式ブログ · LINE BLOG</span>{% endif %}
             <h1>{% if page.gf_entry_no %}・第{{ page.gf_entry_no }}回・{% else %}{{ page.title }}{% endif %}</h1>
             {% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% endif %}
+            <button type="button" class="gf-cite" data-cite-open hidden>引用</button>
           </header>
           {% if page.gf_entry_title and page.gf_series != 'lineblog' %}<p class="gf-director-post__lead">{{ page.gf_entry_title }}</p>{% endif %}
           <div class="gf-director-language-switcher" data-gf-language-switcher data-gf-default-language="{% if page.translation_available == false %}ja{% else %}zh{% endif %}" data-gf-show-english="{% if page.gf_series == 'lineblog' %}false{% else %}true{% endif %}" aria-label="阅读语言"></div>

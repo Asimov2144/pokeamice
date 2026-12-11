@@ -61,3 +61,5 @@ search: false
 @import "minimal-mistakes/site-inventory";
 /* 来源登记卷宗页：source_record: true 条目的档案馆双栏书目排版 */
 @import "minimal-mistakes/source-record";
+/* 引用与引文图：文章的「引用」按钮、选中文字上的小条、引用格式对话框与引文卡片（assets/js/cite.js） */
+@import "minimal-mistakes/cite";

@@ -1,0 +1,61 @@
+{%- comment -%}
+  The citation record for one article page, read by assets/js/cite.js: who said it, where and
+  when it first ran, and where this translation lives. A long copy from the page carries it, the
+  selection bar quotes with it, and the quote card prints it. Values are kept raw here; cite.js
+  cleans them (strips "[访谈翻译]" prefixes, dates in an outlet's brackets, roles after a name).
+
+  Who the words belong to, by page kind:
+    interviews       interviewee, else author
+    GF director blog 增田顺一 (the column and the LINE BLOG are both his)
+    GF legacy blogs  the blog's author, or the staff writers who signed the entry
+{%- endcomment -%}
+{% include interview-source.html %}
+{% assign c_people = page.interviewee | default: "" %}
+{% assign c_author = page.author | default: "" %}
+{% assign c_outlet = outlet | default: "" %}
+{% assign c_orig_title = page.original_title | default: page.gf_original_title | default: page.title_ja | default: "" %}
+{% assign c_title = page.display_title | default: page.title %}
+{% if page.layout == "gamefreak-director" %}
+  {% assign c_author = "增田顺一" %}
+  {% assign c_title = page.gf_translation_title | default: page.gf_entry_title | default: page.title %}
+  {% if page.gf_series == "lineblog" %}{% assign c_outlet = "増田順一 公式ブログ（LINE BLOG）" %}{% else %}{% assign c_outlet = "増田部長のめざめるパワー（GAME FREAK 官网）" %}{% endif %}
+  {% assign c_orig_title = page.gf_original_title | default: page.source.title | split: " · " | last | strip %}
+{% elsif page.layout == "gamefreak-legacy-blog" %}
+  {% assign c_blog = site.data.gamefreak_legacy_blogs[page.gf_legacy_blog] %}
+  {% if page.gf_writers.size > 0 %}{% assign c_author = page.gf_writers | map: "ja" | join: "、" %}{% else %}{% assign c_author = c_blog.author | remove: " " %}{% endif %}
+  {% assign c_title = page.gf_translation_title | default: page.title %}
+  {% assign c_outlet = c_blog.title | append: "（GAME FREAK 官网）" %}
+{% endif %}
+{% assign c_issue = page.issue | default: page.source.issue | default: "" %}
+{% assign c_pages = page.source.pages | default: "" %}
+{% if c_pages == "" and page.source_pages %}{% assign c_pages = page.source_pages | join: "、" %}{% endif %}
+{% assign c_approx = false %}
+{% if page.recruit.date_basis or page.date_note contains "不晚于" or page.date_note contains "Wayback" %}{% assign c_approx = true %}{% endif %}
+<script type="application/json" id="cite-data">{
+  "lang": {% if page.lang == "ja" %}"ja"{% else %}"zh"{% endif %},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "title": {{ c_title | strip_html | strip | jsonify }},
+  "fullTitle": {{ page.title | strip_html | strip | jsonify }},
+  "origTitle": {{ c_orig_title | strip_html | strip | jsonify }},
+  "people": {{ c_people | jsonify }},
+  "author": {{ c_author | jsonify }},
+  "interviewer": {{ page.interviewer | default: "" | jsonify }},
+  "outlet": {{ c_outlet | strip_html | strip | jsonify }},
+  "issue": {{ c_issue | append: "" | jsonify }},
+  "pages": {{ c_pages | append: "" | jsonify }},
+  "pageLabels": {% if page.scan_page_labels %}{{ page.scan_page_labels | jsonify }}{% else %}[]{% endif %},
+  "publisher": {{ page.publisher | default: page.source.publisher | default: "" | jsonify }},
+  "date": {{ page.date | date: "%Y-%m-%d" | jsonify }},
+  "dateApprox": {{ c_approx }},
+  "srcUrl": {{ source_url | jsonify }},
+  "archiveUrl": {{ page.source.archive_url | default: "" | jsonify }},
+  "translated": {% if page.layout == "original-article" %}false{% else %}true{% endif %},
+  "translator": {{ page.translator | default: "" | jsonify }},
+  "origLang": {{ page.original_lang | default: page.source.language | default: "" | jsonify }},
+  "kind": {{ page.archive_type | default: "" | jsonify }},
+  "sourceKind": {{ page.source_kind | default: page.source.source_type | default: "" | jsonify }},
+  "id": {{ page.interview_id | default: page.gf_archive_id | default: "" | append: "" | jsonify }},
+  "slug": {{ page.slug | default: "" | jsonify }},
+  "site": {{ site.title | jsonify }},
+  "logo": {{ site.logo | relative_url | jsonify }}
+}</script>
