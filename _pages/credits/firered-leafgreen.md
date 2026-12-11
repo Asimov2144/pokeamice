@@ -156,7 +156,7 @@ sitemap: true
 <li class="credits__name">Makiko Takada <small>たかだ まきこ</small></li>
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohashi</a> <small>おおはし みきこ</small></li>
 <li class="credits__name"><a href="/people/egami-shusaku/">Shusaku Egami</a> <small>江上周作 · えがみ しゅうさく</small></li>
-<li class="credits__name">Takanao Kondo <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a> <small>こんどう たかなお</small></li>
 <li class="credits__name"><a href="/people/kawaguchi-rui/">Rui Kawaguchi</a> <small>かわぐち るい</small></li>
 </ul></section>
 <section class="credits__section">

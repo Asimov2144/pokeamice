@@ -10,7 +10,7 @@ gf_count: 3
 <section class="credits__section">
 <h3><small>Planning &amp; Direction / </small>SELECT BUTTON<span class="credits__ja-role">Planning &amp; Direction</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Koya Nakahata</li>
+<li class="credits__name"><a href="/people/zhong-tian-hu-ye/">Koya Nakahata</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Planning &amp; Direction / </small>ILCA,Inc.<span class="credits__ja-role">Planning &amp; Direction</span></h3>
@@ -23,14 +23,14 @@ gf_count: 3
 <section class="credits__section">
 <h3><small>Planning &amp; Direction / </small>The Pokémon Company<span class="credits__zh-role">（宝可梦公司）</span><span class="credits__ja-role">Planning &amp; Direction</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yuki Terada</li>
+<li class="credits__name"><a href="/people/si-tian-you-gui/">Yuki Terada</a></li>
 <li class="credits__name">Yoshinari Yonehara</li>
 <li class="credits__name">Chihiro Ito</li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Client Engineering / </small>SELECT BUTTON<span class="credits__ja-role">Client Engineering</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Keisuke Miyagawa</li>
+<li class="credits__name"><a href="/people/gong-chuan-jia-you/">Keisuke Miyagawa</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Client Engineering / </small>ILCA,Inc.<span class="credits__ja-role">Client Engineering</span></h3>
@@ -62,12 +62,12 @@ gf_count: 3
 <section class="credits__section">
 <h3><small>Artwork / </small>SELECT BUTTON<span class="credits__ja-role">Artwork</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Takumi Tsukada</li>
+<li class="credits__name"><a href="/people/zhong-tian-tuo-shi/">Takumi Tsukada</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Artwork / </small>The Pokémon Company<span class="credits__zh-role">（宝可梦公司）</span><span class="credits__ja-role">Artwork</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Marie Shuto</li>
+<li class="credits__name"><a href="/people/shou-teng-jiang/">Marie Shuto</a></li>
 <li class="credits__name">Misaki Kamimura</li>
 <li class="credits__name">Naho Ozawa</li>
 <li class="credits__name">Mitsuki Kamiya</li>
@@ -91,7 +91,7 @@ gf_count: 3
 <li class="credits__name">Rino Abe</li>
 <li class="credits__name">Ryota Yoshihama</li>
 <li class="credits__name">Ryuji Kojima</li>
-<li class="credits__name">Yui Hayashi</li>
+<li class="credits__name"><a href="/people/lin-you-yi/">Yui Hayashi</a></li>
 <li class="credits__name">Mizuki Osawa</li>
 <li class="credits__name">Ryo Kajigaki</li>
 <li class="credits__name">Shiori Kamikubo</li>
@@ -414,7 +414,7 @@ gf_count: 3
 <section class="credits__section">
 <h3><small>Legal / </small>The Pokémon Company<span class="credits__zh-role">（宝可梦公司）</span><span class="credits__ja-role">Legal</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name">Asako Yamazaki</li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a></li>
 <li class="credits__name">Misako Fujitaka</li>
@@ -434,14 +434,14 @@ gf_count: 3
 <section class="credits__section">
 <h3><small>Promotion / </small>Freelance<span class="credits__ja-role">Promotion</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kento Suga</li>
+<li class="credits__name"><a href="/people/xu-he-jian-ren/">Kento Suga</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Produce / </small>The Pokémon Company<span class="credits__zh-role">（宝可梦公司）</span><span class="credits__ja-role">Producers</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/ishihara-tsunekazu/">Tsunekazu Ishihara</a> <small>石原恒和</small></li>
 <li class="credits__name"><a href="/people/utsunomiya-takato/">Takato Utsunomiya</a> <small>宇都宮崇人</small></li>
-<li class="credits__name">Kaname Kosugi</li>
+<li class="credits__name"><a href="/people/xiao-shan-yao/">Kaname Kosugi</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Special Thanks / </small>The Pokémon Company<span class="credits__zh-role">（宝可梦公司）</span><span class="credits__ja-role">Special Thanks</span></h3>

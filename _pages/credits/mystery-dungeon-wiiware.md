@@ -10,7 +10,7 @@ gf_count: 3
 <section class="credits__section">
 <h3>Producer<span class="credits__zh-role">（制作人）</span><span class="credits__ja-role">プロデューサー</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Koichi Nakamura <small>中村光一 · なかむら こういち</small></li>
+<li class="credits__name"><a href="/people/nakamura-koichi/">Koichi Nakamura</a> <small>中村光一 · なかむら こういち</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Directors<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">ディレクター</span></h3>
@@ -26,7 +26,7 @@ gf_count: 3
 <section class="credits__section">
 <h3>Game Planning<span class="credits__zh-role">（游戏企划）</span><span class="credits__ja-role">ゲームプランニング</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 <li class="credits__name">Shonosuke Morisue <small>もりすえ しょうのすけ</small></li>
 <li class="credits__name">Tomohide Okaizumi <small>おかいずみ ともひで</small></li>
 </ul></section>
@@ -129,7 +129,7 @@ gf_count: 3
 <h3>Artwork<span class="credits__zh-role">（美术素材）</span><span class="credits__ja-role">アートワーク</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Yasuo Inoue <small>いのうえ やすお</small></li>
-<li class="credits__name">Takanao Kondo <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a> <small>こんどう たかなお</small></li>
 <li class="credits__name"><a href="/people/itani-kiyomi/">Kiyomi Itani</a> <small>いたに きよみ</small></li>
 <li class="credits__name">Yoshinori Oda <small>おだ よしのり</small></li>
 </ul></section>
@@ -159,7 +159,7 @@ gf_count: 3
 <li class="credits__name"><a href="/people/tsuru-hiroaki/">Hiroaki Tsuru</a> <small>つる ひろあき</small></li>
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohashi</a> <small>おおはし みきこ</small></li>
 <li class="credits__name"><a href="/people/miyahara-toshio/">Toshio Miyahara</a> <small>みやはら としお</small></li>
-<li class="credits__name">Kunimi Kawamura <small>かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>かわむら くにみ</small></li>
 <li class="credits__name"><a href="/people/yamagami-hitoshi/">Hitoshi Yamagami</a> <small>山上仁志 · やまがみ ひとし</small></li>
 </ul></section>
 <section class="credits__section">

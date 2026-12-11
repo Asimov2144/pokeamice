@@ -29,7 +29,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Scenario<span class="credits__zh-role">（剧本）</span><span class="credits__ja-role">シナリオ</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Programming<span class="credits__zh-role">（程序）</span><span class="credits__ja-role">プログラム</span></h3>
@@ -107,7 +107,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/song-qi-yi/">Tsubasa Matsuzaki</a> <small>まつざき つばさ</small></li>
 <li class="credits__name">Yukiko Shiiyama <small>しいやま ゆきこ</small></li>
 <li class="credits__name">Yuichiro Takao <small>たかお ゆういちろう</small></li>
-<li class="credits__name"><a href="/people/watanabe-atsushi/">Atsushi Watanabe</a> <small>わたなべ あつし</small></li>
+<li class="credits__name"><a href="/people/du-bian-dun/">Atsushi Watanabe</a> <small>わたなべ あつし</small></li>
 <li class="credits__name is-lead"><b>リーダー</b> <a href="/people/ookubo-tomohiko/">Tomohiko Ookubo</a> <small>おおくぼ ともひこ</small></li>
 </ul></section>
 <section class="credits__section">
@@ -154,7 +154,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Pokémon Concept &amp; Pokédex Text<span class="credits__zh-role">（宝可梦概念与图鉴文本）</span><span class="credits__ja-role">ポケモン せってい &amp; ずかん テキスト</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Music<span class="credits__zh-role">（音乐）</span><span class="credits__ja-role">おんがく</span></h3>
@@ -195,9 +195,9 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/shimoyamada-teruyuki/">Teruyuki Shimoyamada</a> <small>下山田照幸 · しもやまだ てるゆき</small></li>
 <li class="credits__name"><a href="/people/nakatsui-yu/">Suguru Nakatsui</a> <small>中津井優 · なかつい すぐる</small></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/nishino-koji/">Kōji Nishino</a> <small>西野弘二 · にしの こうじ</small></li>
-<li class="credits__name">Mai Mizuguchi <small>みずぐち まい</small></li>
+<li class="credits__name"><a href="/people/mizuguchi-mai/">Mai Mizuguchi</a> <small>みずぐち まい</small></li>
 <li class="credits__name"><a href="/people/shan-zhong-ke-kao/">Katsunori Suginaka</a> <small>すぎなか かつのり</small></li>
 <li class="credits__name"><a href="/people/nakamura-akira/">Akira Nakamura</a> <small>なかむら あきら</small></li>
 <li class="credits__name"><a href="/people/ito-hiroto/">Hiroto Itō</a> <small>いとう ひろと</small></li>
@@ -206,7 +206,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Text<span class="credits__zh-role">（文本）</span><span class="credits__ja-role">テキスト</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/nakatsui-yu/">Suguru Nakatsui</a> <small>なかつい すぐる</small></li>
 <li class="credits__name"><a href="/people/ito-hiroto/">Hiroto Ito</a> <small>いとう ひろと</small></li>
 <li class="credits__name">Hikaru Yoshikawa <small>よしかわ ひかる</small></li>
@@ -214,7 +214,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Action Script<span class="credits__zh-role">（动作脚本）</span><span class="credits__ja-role">スクリプトせってい</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Mai Mizuguchi <small>みずぐち まい</small></li>
+<li class="credits__name"><a href="/people/mizuguchi-mai/">Mai Mizuguchi</a> <small>みずぐち まい</small></li>
 <li class="credits__name"><a href="/people/shan-zhong-ke-kao/">Katsunori Suginaka</a> <small>すぎなか かつのり</small></li>
 <li class="credits__name">Soichiro Fujimura <small>ふじむら そういちろう</small></li>
 </ul></section>
@@ -243,7 +243,7 @@ sitemap: true
 <h3>Pokémon World Tournament Design<span class="credits__zh-role">（宝可梦世界观 Tournament 设计）</span><span class="credits__ja-role">ポケモンワールドトーナメント せっけい</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/shan-zhong-ke-kao/">Katsunori Suginaka</a> <small>すぎなか かつのり</small></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Funfest Mission Design<span class="credits__zh-role">（Funfest Mission 设计）</span><span class="credits__ja-role">ハイリンクフェス せっけい</span></h3>

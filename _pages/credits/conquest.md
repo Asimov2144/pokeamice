@@ -219,12 +219,12 @@ gf_count: 5
 <li class="credits__name">Ryohei Itakura <small>イタクラ リョウヘイ</small></li>
 <li class="credits__name">Nobue Kamikawabata <small>カミカワバタ ノブエ</small></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>タキザワ ミチコ</small></li>
-<li class="credits__name">Yusuke Tomita <small>トミタ ユウスケ</small></li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a> <small>トミタ ユウスケ</small></li>
 <li class="credits__name"><a href="/people/kawaguchi-rui/">Rui Kawaguchi</a> <small>カワグチ ルイ</small></li>
 <li class="credits__name"><a href="/people/hanawa-ryosuke/">Ryosuke Hanawa</a> <small>ハナワ リョウスケ</small></li>
 <li class="credits__name">Takuya Hashimoto</li>
 <li class="credits__name"><a href="/people/komura-tomotaka/">Tomotaka Komura</a> <small>コムラ トモタカ</small></li>
-<li class="credits__name">Yukari Fukushima <small>フクシマ ユカリ</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a> <small>フクシマ ユカリ</small></li>
 <li class="credits__name">Etsuya Hattori <small>ハットリ エツヤ</small></li>
 <li class="credits__name">Yuuma Oochi <small>オオチ ユウマ</small></li>
 <li class="credits__name">Miku Maruoka <small>マルオカ ミク</small></li>
@@ -272,7 +272,7 @@ gf_count: 5
 <section class="credits__section">
 <h3>Development Producer<span class="credits__zh-role">（开发制作人）</span><span class="credits__ja-role">かいはつ プロデューサー</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · カワムラ クニミ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · カワムラ クニミ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Producer<span class="credits__zh-role">（制作人）</span><span class="credits__ja-role">プロデューサー</span></h3>

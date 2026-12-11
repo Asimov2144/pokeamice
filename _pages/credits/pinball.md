@@ -82,7 +82,7 @@ gf_count: 9
 <h3>Producers<span class="credits__zh-role">（制作人）</span><span class="credits__ja-role">せいさくきょうりょく</span></h3>
 <ul class="credits__names">
 <li class="credits__name is-gf"><a href="/people/jinnai-hiroyuki/">Hiroyuki Jinnai</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 1996）"> <small>陣内弘之 · じんない ひろゆき</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Special Thanks<span class="credits__zh-role">（特别感谢）</span><span class="credits__ja-role">スペシャルサンクス</span></h3>

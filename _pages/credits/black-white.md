@@ -34,7 +34,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Scenario<span class="credits__zh-role">（剧本）</span><span class="credits__ja-role">シナリオ</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Online, Wireless and IR Programming<span class="credits__zh-role">（在线、无线与 IR 程序）</span><span class="credits__ja-role">つうしん プログラム</span></h3>
@@ -242,7 +242,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Dialogue Design<span class="credits__zh-role">（对白设计）</span><span class="credits__ja-role">シナリオ ゲームデザイン</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/nakatsui-yu/">Suguru Nakatsui</a> <small>中津井優 · なかつい すぐる</small></li>
 <li class="credits__name"><a href="/people/shan-zhong-ke-kao/">Katsunori Suginaka</a> <small>すぎなか かつのり</small></li>
 <li class="credits__name">Yukiko Hozumi <small>ほずみ ゆきこ</small></li>
@@ -251,7 +251,7 @@ sitemap: true
 <h3>Action Script Design<span class="credits__zh-role">（动作脚本设计）</span><span class="credits__ja-role">スクリプト ゲームデザイン</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/saito-masafumi/">Masafumi Saitō</a> <small>斉藤優史 · さいとう まさふみ</small></li>
-<li class="credits__name">Mai Mizuguchi <small>みずぐち まい</small></li>
+<li class="credits__name"><a href="/people/mizuguchi-mai/">Mai Mizuguchi</a> <small>みずぐち まい</small></li>
 <li class="credits__name"><a href="/people/shan-zhong-ke-kao/">Katsunori Suginaka</a> <small>すぎなか かつのり</small></li>
 <li class="credits__name">Naoto Murakami <small>むらかみ なおと</small></li>
 </ul></section>
@@ -332,7 +332,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Linked Website Design<span class="credits__zh-role">（Linked Website 设计）</span><span class="credits__ja-role">れんどう Webサイト せっけい</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Mai Mizuguchi <small>みずぐち まい</small></li>
+<li class="credits__name"><a href="/people/mizuguchi-mai/">Mai Mizuguchi</a> <small>みずぐち まい</small></li>
 <li class="credits__name">Makiko Takahashi <small>たかはし まきこ</small></li>
 <li class="credits__name"><a href="/people/orikata-takashi/">Takashi Orikata</a> <small>おりかた たかし</small></li>
 <li class="credits__name"><a href="/people/matsunaga-mitsuyo/">Mitsuyo Matsunaga</a> <small>まつなが みちよ</small></li>

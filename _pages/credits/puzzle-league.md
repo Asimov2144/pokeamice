@@ -323,7 +323,7 @@ gf_count: 1
 <li class="credits__name">Masaru Tajima</li>
 <li class="credits__name">Yoshiyuki Kato</li>
 <li class="credits__name">Genyou Takeda</li>
-<li class="credits__name">Junichiro Tsuchiya</li>
+<li class="credits__name"><a href="/people/tsuchiya-junichiro/">Junichiro Tsuchiya</a></li>
 <li class="credits__name">Takemoto Mori</li>
 <li class="credits__name">Sara Osborne</li>
 <li class="credits__name"><a href="/people/okubo-kenji/">Kenji Okubo</a></li>

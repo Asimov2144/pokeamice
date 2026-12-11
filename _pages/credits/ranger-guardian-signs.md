@@ -15,7 +15,7 @@ gf_count: 21
 <section class="credits__section">
 <h3>Game Design<span class="credits__zh-role">（游戏设计）</span><span class="credits__ja-role">ゲームデザイン</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Hiroshi Igarashi <small>いがらし ひろし</small></li>
+<li class="credits__name"><a href="/people/wu-shi-lan-kuan/">Hiroshi Igarashi</a> <small>いがらし ひろし</small></li>
 <li class="credits__name">Yasuhiro Ito <small>いとう やすひろ</small></li>
 <li class="credits__name">Satoko Harigaya <small>はりがや さとこ</small></li>
 <li class="credits__name">Hiroshi Munekiyo <small>むねきよ ひろし</small></li>
@@ -110,8 +110,8 @@ gf_count: 21
 <li class="credits__name"><a href="/people/itani-kiyomi/">Kiyomi Itani</a> <small>いたに きよみ</small></li>
 <li class="credits__name"><a href="/people/nakamichi-sachiko/">Sachiko Nakamichi</a> <small>なかみち さちこ</small></li>
 <li class="credits__name">Kyoko Yoshida <small>よしだ きょうこ</small></li>
-<li class="credits__name">Kouki Saitou <small>斉藤コーキ · さいとう こーき</small></li>
-<li class="credits__name">Naoki Saito <small>さいとうなおき · さいとう なおき</small></li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saitou</a> <small>斉藤コーキ · さいとう こーき</small></li>
+<li class="credits__name"><a href="/people/saito-naoki/">Naoki Saito</a> <small>さいとうなおき · さいとう なおき</small></li>
 <li class="credits__name">Shizuka Numata <small>ぬまた しずか</small></li>
 </ul></section>
 <section class="credits__section">
@@ -294,7 +294,7 @@ gf_count: 21
 <section class="credits__section">
 <h3>Supervisor<span class="credits__zh-role">（监修）</span><span class="credits__ja-role">スーパーバイザー</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Product Coordinator<span class="credits__zh-role">（产品协调）</span><span class="credits__ja-role">プロダクションコーディネーター</span></h3>

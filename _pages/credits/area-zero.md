@@ -78,7 +78,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Pokémon &amp; Battle System Team<span class="credits__zh-role">（宝可梦与对战系统组）</span><span class="credits__ja-role">ポケモン・バトルシステムチーム</span></h3>
 <ul class="credits__names">
-<li class="credits__name is-lead"><b>Lead</b> <a href="/people/munakata-kai-2/">Kai Munakata</a> <small>むなかた かい</small></li>
+<li class="credits__name is-lead"><b>Lead</b> <a href="/people/munakata-kai/">Kai Munakata</a> <small>むなかた かい</small></li>
 <li class="credits__name">Takaaki Oki <small>おおき たかあき</small></li>
 </ul></section>
 <section class="credits__section">
@@ -148,7 +148,7 @@ sitemap: true
 <h3>Pipeline Team<span class="credits__zh-role">（管线组）</span><span class="credits__ja-role">パイプラインチーム</span></h3>
 <ul class="credits__names">
 <li class="credits__name is-lead"><b>Lead</b> <a href="/people/kanamaru-masanori/">Masanori Kanamaru</a> <small>かなまる まさのり</small></li>
-<li class="credits__name">Reona Takayama <small>たかやま れおな</small></li>
+<li class="credits__name"><a href="/people/gao-shan-ling-yang-ming/">Reona Takayama</a> <small>たかやま れおな</small></li>
 <li class="credits__name"><a href="/people/iwasawa-miyuki/">Miyuki Iwasawa</a> <small>いわさわ みゆき</small></li>
 </ul></section>
 <section class="credits__section">
@@ -452,7 +452,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Sound Team / </small>Sound Programming<span class="credits__zh-role">（音响程序）</span><span class="credits__ja-role">サウンドプログラミング</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Sho Iwamoto <small>いわもと しょう</small></li>
+<li class="credits__name"><a href="/people/iwamoto-sho/">Sho Iwamoto</a> <small>いわもと しょう</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Sound Team / </small>Sound Effects<span class="credits__zh-role">（音效）</span><span class="credits__ja-role">サウンドエフェクト</span></h3>
@@ -508,7 +508,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/matsushima-kenji/">Kenji Matsushima</a> <small>松島賢二 · まつしま けんじ</small></li>
 <li class="credits__name"><a href="/people/hayashi-chihiro/">Chihiro Hayashi</a> <small>林千尋 · はやし ちひろ</small></li>
 <li class="credits__name"><a href="/people/iwao-kazumasa/">Kazumasa Iwao</a> <small>いわお かずまさ</small></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Concept &amp; Visual Studio / Concept Art / </small>Pokémon &amp; Character Design<span class="credits__zh-role">（宝可梦与角色设计）</span><span class="credits__ja-role">コンセプトアート / ポケモン&amp;じんぶつデザイン</span></h3>
@@ -973,7 +973,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Pokémon 3D Modeling / </small>Project Director<span class="credits__zh-role">（项目总监）</span><span class="credits__ja-role">プロジェクトディレクター</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/onodera-shun-2/">Shun Onodera</a> <small>おのでら しゅん</small></li>
+<li class="credits__name"><a href="/people/onodera-shun/">Shun Onodera</a> <small>おのでら しゅん</small></li>
 <li class="credits__name"><a href="/people/zhong-guang-jian-wu/">Kengo Nakahiro</a> <small>中廣健吾 · なかひろ けんご</small></li>
 </ul></section>
 <section class="credits__section">
@@ -999,7 +999,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Pokémon 3D Modeling / </small>Pokémon Character Modeling<span class="credits__zh-role">（宝可梦角色建模）</span><span class="credits__ja-role">ポケモン キャラクターモデリング</span></h3>
 <ul class="credits__names">
-<li class="credits__name is-lead"><b>Lead</b> <a href="/people/onodera-shun-2/">Shun Onodera</a> <small>おのでら しゅん</small></li>
+<li class="credits__name is-lead"><b>Lead</b> <a href="/people/onodera-shun/">Shun Onodera</a> <small>おのでら しゅん</small></li>
 <li class="credits__name"><a href="/people/fujiwara-hiroki/">Hiroki Fujiwara</a> <small>ふじわら ひろき</small></li>
 <li class="credits__name"><a href="/people/toda-nozomi/">Nozomi Toda</a> <small>とだ のぞみ</small></li>
 <li class="credits__name"><a href="/people/suzuki-hitomi/">Hitomi Suzuki</a> <small>すずき ひとみ</small></li>
@@ -1101,7 +1101,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Pokémon 3D Modeling / </small>Pokémon Character Motion<span class="credits__zh-role">（宝可梦角色动作）</span><span class="credits__ja-role">ポケモン キャラクターモーション</span></h3>
 <ul class="credits__names">
-<li class="credits__name is-lead"><b>Lead</b> <a href="/people/fukaya-suguru/">Suguru Fukaya</a> <small>ふかや すぐる</small></li>
+<li class="credits__name is-lead"><b>Lead</b> <a href="/people/fukaya-taku/">Suguru Fukaya</a> <small>ふかや すぐる</small></li>
 <li class="credits__name"><a href="/people/yoneya-yuki/">Yuki Yoneya</a> <small>よねや ゆき</small></li>
 <li class="credits__name"><a href="/people/koizumi-takahiro/">Takahiro Koizumi</a> <small>こいずみ たかひろ</small></li>
 <li class="credits__name"><a href="/people/ogino-yoshihisa/">Yoshihisa Ogino</a> <small>おぎの よしひさ</small></li>
@@ -1251,11 +1251,11 @@ sitemap: true
 <li class="credits__name"><a href="/people/ito-kenijro/">Kenjiro Ito</a> <small>いとう けんじろう</small></li>
 <li class="credits__name"><a href="/people/hirobe-keita/">Keita Hirobe</a> <small>ひろべ けいた</small></li>
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohashi</a> <small>おおはし みきこ</small></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a> <small>おおぼら しょういち</small></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a> <small>おおぼら しょういち</small></li>
 <li class="credits__name"><a href="/people/tanaka-masami/">Masami Tanaka</a> <small>たなか まさみ</small></li>
 <li class="credits__name"><a href="/people/sugimoto-atsushi/">Atsushi Sugimoto</a> <small>すぎもと あつし</small></li>
 <li class="credits__name">Masao Iuchi <small>いうち まさお</small></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a> <small>うえごう よりおみ</small></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a> <small>うえごう よりおみ</small></li>
 <li class="credits__name"><a href="/people/lu-lai-dao-ying-jie/">Eisuke Kasejima</a> <small>かせじま えいすけ</small></li>
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a> <small>かわもと たく</small></li>
 <li class="credits__name">Chie Shinno <small>しんの ちえ</small></li>
@@ -1269,13 +1269,13 @@ sitemap: true
 <li class="credits__name"><a href="/people/lim-jaiboem/">Jaiboem Lim</a> <small>イム ジェボム</small></li>
 <li class="credits__name"><a href="/people/lee-jihye/">Jihye Lee</a> <small>イ ジヘ</small></li>
 <li class="credits__name">Takuya Ishizuki <small>いしずき たくや</small></li>
-<li class="credits__name">Yuki Terada <small>てらだ ゆうき</small></li>
+<li class="credits__name"><a href="/people/si-tian-you-gui/">Yuki Terada</a> <small>てらだ ゆうき</small></li>
 <li class="credits__name"><a href="/people/gu-gu-xiang/">Sho Furutani</a> <small>ふるたに しょう</small></li>
 <li class="credits__name"><a href="/people/kanayama-misuzu/">Misuzu Kanayama</a> <small>かなやま みすず</small></li>
 <li class="credits__name">Sakika Kikuchi <small>きくち さきか</small></li>
 <li class="credits__name">Yuki Nakagawa <small>なかがわ ゆき</small></li>
 <li class="credits__name">Keito Kojima <small>こじま けいと</small></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a> <small>はやかわ ひろたか</small></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a> <small>はやかわ ひろたか</small></li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a> <small>あらい けんすけ</small></li>
 <li class="credits__name">Akifumi Shiobara <small>しおばら あきふみ</small></li>
 <li class="credits__name">Yohei Matori <small>まとり ようへい</small></li>
@@ -1306,7 +1306,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/yoshimoto-sho/">Sho Yoshimoto</a> <small>よしもと しょう</small></li>
 <li class="credits__name">Rikiya Watanabe <small>わたなべ りきや</small></li>
 <li class="credits__name">Daisuke Kobayashi <small>こばやし だいすけ</small></li>
-<li class="credits__name">Akiko Tsuda <small>つだ あきこ</small></li>
+<li class="credits__name"><a href="/people/jin-tian-ming-zi/">Akiko Tsuda</a> <small>つだ あきこ</small></li>
 <li class="credits__name">Atsuko Yamamoto <small>やまもと あつこ</small></li>
 <li class="credits__name">Takeru Kuwano <small>くわの たける</small></li>
 </ul></section>
@@ -1317,7 +1317,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/fukushima-tomoki/">Tomoki Fukushima</a> <small>ふくしま ともき</small></li>
 <li class="credits__name"><a href="/people/nakagawa-noriko/">Noriko Nakagawa</a> <small>なかがわ のりこ</small></li>
 <li class="credits__name">Yuki Kimoto <small>きもと ゆうき</small></li>
-<li class="credits__name">Masao Takakusa <small>たかくさ まさお</small></li>
+<li class="credits__name"><a href="/people/gao-cao-zhen-sheng/">Masao Takakusa</a> <small>たかくさ まさお</small></li>
 <li class="credits__name"><a href="/people/togashi-hiroki/">Hiroki Togashi</a> <small>とがし ひろき</small></li>
 <li class="credits__name">Arisa Konno <small>こんの ありさ</small></li>
 <li class="credits__name">Shin-ichi Watanabe <small>わたなべ しんいち</small></li>

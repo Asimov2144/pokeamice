@@ -10,7 +10,7 @@ gf_count: 26
 <section class="credits__section">
 <h3><small>BANDAI NAMCO Studios Inc. / </small>Director<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">BANDAI NAMCO Studios Inc. / Director</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Haruki Suzaki <small>須崎春樹</small></li>
+<li class="credits__name"><a href="/people/xu-qi-chun-shu/">Haruki Suzaki</a> <small>須崎春樹</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>BANDAI NAMCO Studios Inc. / </small>Lead Game Design<span class="credits__zh-role">（组长游戏设计）</span></h3>
@@ -519,7 +519,7 @@ gf_count: 26
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Development Producer<span class="credits__zh-role">（开发制作人）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimu Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimu Kawamura</a> <small>川村久仁美</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Development Support<span class="credits__zh-role">（开发支持）</span></h3>
@@ -577,7 +577,7 @@ gf_count: 26
 <li class="credits__name"><a href="/people/iwamoto-yuya/">Yuya Iwamoto</a></li>
 <li class="credits__name">Mana Wakiyama</li>
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohashi</a></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name">Kazuyoshi Kojima</li>
 <li class="credits__name"><a href="/people/matsuzaki-junpei/">Junpei Matsuzaki</a></li>
 <li class="credits__name"><a href="/people/ito-nobue/">Nobue Ito</a></li>
@@ -590,7 +590,7 @@ gf_count: 26
 <ul class="credits__names">
 <li class="credits__name">Maiko Isami</li>
 <li class="credits__name">Marie Higuchi</li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a></li>
 <li class="credits__name">Akifumi SHiobara</li>

@@ -58,7 +58,7 @@ entities:
   - 马场由起子
   - 山下雅子
   - 大村祐介
-  - 水谷惠
+  - 水谷恵
   - 江尾可奈子
   - 长泽真
   - 川洋
@@ -71,8 +71,8 @@ entities:
   - 筒井海砂
   - 根本绘梨子
   - KirisAki
-  - Kouki Saitou
-  - Tomokazu Komiya
+  - 齐藤光辉
+  - 小宫智和
   - Akira Egawa
   works:
   - 宝可梦集换式卡牌游戏

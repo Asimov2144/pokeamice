@@ -36,7 +36,7 @@ gf_count: 25
 <h3>Game Design<span class="credits__zh-role">（游戏设计）</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Sui Hotate</li>
-<li class="credits__name">Ryota Aomi</li>
+<li class="credits__name"><a href="/people/aomi-ryota/">Ryota Aomi</a></li>
 <li class="credits__name">Kouji Oono</li>
 <li class="credits__name">Koichi Iwata</li>
 <li class="credits__name">Kuniko Kobashi</li>
@@ -73,7 +73,7 @@ gf_count: 25
 <h3>System Programming<span class="credits__zh-role">（系统程序）</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Michael Tedder</li>
-<li class="credits__name">Dimitrios Chamouratidis</li>
+<li class="credits__name"><a href="/people/dimitrios-chamouratidis/">Dimitrios Chamouratidis</a></li>
 <li class="credits__name">Mitsunobu Koyama</li>
 </ul></section>
 <section class="credits__section">
@@ -201,7 +201,7 @@ gf_count: 25
 <section class="credits__section">
 <h3>Sound Effects<span class="credits__zh-role">（音效）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Masataka Saito</li>
+<li class="credits__name"><a href="/people/saito-masataka/">Masataka Saito</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Sound Manager<span class="credits__zh-role">（音响经理）</span></h3>
@@ -361,7 +361,7 @@ gf_count: 25
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
 <li class="credits__name">Makiko Takada</li>
 <li class="credits__name">Osamu Suzuki</li>
-<li class="credits__name">Takanao Kondo</li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a></li>
 <li class="credits__name"><a href="/people/arai-kenichi/">Kenichi Arai</a></li>
 <li class="credits__name"><a href="/people/sugimoto-atsushi/">Atsushi Sugimoto</a></li>
 <li class="credits__name">Tomoko Yoshimura</li>

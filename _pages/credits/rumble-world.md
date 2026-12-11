@@ -200,7 +200,7 @@ gf_count: 6
 <section class="credits__section">
 <h3>Illustration<span class="credits__zh-role">（插画）</span><span class="credits__ja-role">イラストレーション</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouki Saitou <small>さいとう こーき</small></li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saitou</a> <small>さいとう こーき</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Artwork<span class="credits__zh-role">（美术素材）</span><span class="credits__ja-role">アートワーク</span></h3>
@@ -267,7 +267,7 @@ gf_count: 6
 <li class="credits__name"><a href="/people/yoshimoto-sho/">Sho Yoshimoto</a> <small>よしもと しょう</small></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>たきざわ みちこ</small></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a> <small>こが じろう</small></li>
-<li class="credits__name">Yukari Fukushima <small>ふくしま ゆかり</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a> <small>ふくしま ゆかり</small></li>
 <li class="credits__name">Daiki Nagao <small>ながお だいき</small></li>
 <li class="credits__name is-gf"><a href="/people/matsunaga-mitsuyo/">Mitsuyo Matsunaga</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 2010）"> <small>まつなが みつよ</small></li>
 <li class="credits__name">Mitsunori Matsunaga <small>まつなが みつのり</small></li>

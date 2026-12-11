@@ -128,7 +128,7 @@ gf_count: 4
 <li class="credits__name"><a href="/people/itani-kiyomi/">Kiyomi Itani</a> <small>いたに きよみ</small></li>
 <li class="credits__name">Yoshinori Oda <small>おだ よしのり</small></li>
 <li class="credits__name">Yurie Sato <small>さとう ゆりえ</small></li>
-<li class="credits__name">Takanao Kondo <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a> <small>こんどう たかなお</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>English-Version Graphic Design<span class="credits__zh-role">（英语版图形设计）</span></h3>
@@ -170,7 +170,7 @@ gf_count: 4
 <h3>Development Producers<span class="credits__zh-role">（开发制作人）</span><span class="credits__ja-role">かいはつプロデューサー</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/hanawa-ryosuke/">Ryosuke Hanawa</a> <small>はなわ りょうすけ</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Producers<span class="credits__zh-role">（制作人）</span><span class="credits__ja-role">プロデューサー</span></h3>

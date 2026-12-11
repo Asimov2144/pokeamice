@@ -63,7 +63,7 @@ gf_count: 24
 <h3>Battle Unit Programming<span class="credits__zh-role">（对战组程序）</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Makoto Hirashima</li>
-<li class="credits__name">Dimitrios Chamouratidis</li>
+<li class="credits__name"><a href="/people/dimitrios-chamouratidis/">Dimitrios Chamouratidis</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Battle Unit Programming Assistants<span class="credits__zh-role">（对战组程序助理）</span></h3>
@@ -91,7 +91,7 @@ gf_count: 24
 <li class="credits__name"><a href="/people/nomoto-gakuji/">Gakuji Nomoto</a> <small>野本岳志</small></li>
 <li class="credits__name">Akihiko Miura</li>
 <li class="credits__name">Sayaka Yamazaki</li>
-<li class="credits__name">Ryota Aomi</li>
+<li class="credits__name"><a href="/people/aomi-ryota/">Ryota Aomi</a></li>
 <li class="credits__name">Chiharu Sugaya</li>
 </ul></section>
 <section class="credits__section">
@@ -237,7 +237,7 @@ gf_count: 24
 <section class="credits__section">
 <h3>Sound Effects<span class="credits__zh-role">（音效）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Masataka Saito</li>
+<li class="credits__name"><a href="/people/saito-masataka/">Masataka Saito</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Sound Crew<span class="credits__zh-role">（音响 Crew）</span></h3>
@@ -274,7 +274,7 @@ gf_count: 24
 <section class="credits__section">
 <h3>Script Manager<span class="credits__zh-role">（脚本经理）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Shiori Yokoyama</li>
+<li class="credits__name"><a href="/people/yokoyama-shiori/">Shiori Yokoyama</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Battle Data Design<span class="credits__zh-role">（对战数据设计）</span></h3>
@@ -292,7 +292,7 @@ gf_count: 24
 <h3>Card-e Supervisors<span class="credits__zh-role">（Card-e 监修）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/chi-yu-zhuo-mei/">Takumi Akabane</a></li>
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a></li>
 <li class="credits__name">Masato Ishii</li>
 </ul></section>
 <section class="credits__section">
@@ -463,8 +463,8 @@ gf_count: 24
 <li class="credits__name"><a href="/people/ito-kenijro/">Kenjiro Ito</a></li>
 <li class="credits__name"><a href="/people/fukunaga-sususmu/">Susumu Fukunaga</a> <small>福永晋</small></li>
 <li class="credits__name"><a href="/people/komura-tomotaka/">Tomotaka Komura</a></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
-<li class="credits__name">Takanao Kondo</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a></li>
 <li class="credits__name">Makiko Takada</li>
 <li class="credits__name">Hizuki Misono</li>
 <li class="credits__name">Yoshiaki Iwasawa</li>

@@ -104,8 +104,8 @@ gf_count: 3
 <li class="credits__name"><a href="/people/nomoto-retsuji/">Retsuji Nomoto</a> <small>のもと れつじ</small></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jirō Koga</a> <small>こが じろうう</small></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>たきざわ みちこ</small></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a> <small>はやかわ ひろたか</small></li>
-<li class="credits__name">Yukari Fukushima <small>ふくしま ゆかり</small></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a> <small>はやかわ ひろたか</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a> <small>ふくしま ゆかり</small></li>
 <li class="credits__name">Ryōhei Itakura <small>いたくうら りょうへい</small></li>
 <li class="credits__name">Chisato Hanazawa <small>はなざわ ちさと</small></li>
 <li class="credits__name">Hirofumi Hasegawa <small>はせがわ ひろふみ</small></li>

@@ -103,7 +103,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/tomisawa-akihito/">Akihito Tomisawa</a> <small>とみさわ あきひと</small></li>
 <li class="credits__name"><a href="/people/sato-hitomi/">Hitomi Sato</a> <small>さとう ひとみ</small></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Script Designers<span class="credits__zh-role">（脚本设计）</span><span class="credits__ja-role">スクリプト せってい</span></h3>
@@ -191,7 +191,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>たきざわ みちこ</small></li>
 <li class="credits__name">Makiko Takada <small>たかだ まきこ</small></li>
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohhashi</a> <small>おおはし みきこ</small></li>
-<li class="credits__name">Takanao Kondo <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a> <small>こんどう たかなお</small></li>
 <li class="credits__name"><a href="/people/kawaguchi-rui/">Rui Kawaguchi</a> <small>かわぐち るい</small></li>
 <li class="credits__name"><a href="/people/onishi-takahiro/">Takahiro Onishi</a> <small>おおにし たかひろ</small></li>
 <li class="credits__name">Norihide Okamura <small>おかむら のりひで</small></li>

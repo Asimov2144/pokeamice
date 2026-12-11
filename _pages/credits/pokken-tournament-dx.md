@@ -10,7 +10,7 @@ gf_count: 9
 <section class="credits__section">
 <h3><small>BANDAI NAMCO Studios Inc. / </small>Game Producer / Director<span class="credits__zh-role">（游戏制作人 / 总监）</span><span class="credits__ja-role">BANDAI NAMCO Studios Inc. / Game Producer / Director</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Haruki Suzaki</li>
+<li class="credits__name"><a href="/people/xu-qi-chun-shu/">Haruki Suzaki</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>BANDAI NAMCO Studios Inc. / </small>Technical Director<span class="credits__zh-role">（技术总监）</span><span class="credits__ja-role">BANDAI NAMCO Studios Inc. / Technical Director</span></h3>
@@ -383,7 +383,7 @@ gf_count: 9
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Development Producer<span class="credits__zh-role">（开发制作人）</span><span class="credits__ja-role">The Pokémon Company / Development Producer</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 <li class="credits__name">Takuya Hashimoto</li>
 </ul></section>
 <section class="credits__section">
@@ -403,7 +403,7 @@ gf_count: 9
 <li class="credits__name"><a href="/people/nomoto-retsuji/">Retsuji Nomoto</a></li>
 <li class="credits__name">Shinsuke Kato</li>
 <li class="credits__name"><a href="/people/gu-gu-xiang/">Sho Furutani</a></li>
-<li class="credits__name">Akira Kojima</li>
+<li class="credits__name"><a href="/people/xiao-dao-bin/">Akira Kojima</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Special Thanks<span class="credits__zh-role">（特别感谢）</span><span class="credits__ja-role">The Pokémon Company / Special Thanks</span></h3>

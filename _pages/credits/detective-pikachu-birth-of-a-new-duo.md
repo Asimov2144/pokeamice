@@ -44,7 +44,7 @@ gf_count: 28
 <section class="credits__section">
 <h3>Programming<span class="credits__zh-role">（程序）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Katsunori Orimoto</li>
+<li class="credits__name"><a href="/people/orimoto-tetsuya/">Katsunori Orimoto</a></li>
 <li class="credits__name">Jun Kanda</li>
 <li class="credits__name">Tomofusa Shimamura</li>
 </ul></section>
@@ -57,7 +57,7 @@ gf_count: 28
 <h3>Character Modeling<span class="credits__zh-role">（角色建模）</span></h3>
 <ul class="credits__names">
 <li class="credits__name is-gf">Hidenori Fujita<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 2 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
-<li class="credits__name is-gf"><a href="/people/watanabe-atsushi/">Atsushi Watanabe</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 5 部 GF 自研作品里有开发职务署名，最早 2012）"></li>
+<li class="credits__name is-gf"><a href="/people/du-bian-dun/">Atsushi Watanabe</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 5 部 GF 自研作品里有开发职务署名，最早 2012）"></li>
 <li class="credits__name is-gf"><a href="/people/soma-akiko/">Akiko Soma</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 5 部 GF 自研作品里有开发职务署名，最早 2017）"></li>
 <li class="credits__name is-gf">Mai Ueda<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 2016）"></li>
 <li class="credits__name is-gf">Yuichi Komagata<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 2 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
@@ -71,7 +71,7 @@ gf_count: 28
 <li class="credits__name is-gf"><a href="/people/hata-masataka/">Masataka Hata</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 6 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
 <li class="credits__name is-gf">Keiichi Nagao<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 2 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
 <li class="credits__name">Yuya Hirota</li>
-<li class="credits__name is-gf"><a href="/people/fukaya-suguru/">Suguru Fukaya</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 6 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
+<li class="credits__name is-gf"><a href="/people/fukaya-taku/">Suguru Fukaya</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 6 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
 <li class="credits__name">Ron Kaneko</li>
 <li class="credits__name">Fumie Tomono</li>
 <li class="credits__name">Katsuji Yamaguchi</li>
@@ -286,7 +286,7 @@ gf_count: 28
 <li class="credits__name">Kenichi Higeta</li>
 <li class="credits__name">Kaori Abe</li>
 <li class="credits__name">Keigo Matsuhashi</li>
-<li class="credits__name is-gf"><a href="/people/watanabe-atsushi/">Atsushi Watanabe</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 5 部 GF 自研作品里有开发职务署名，最早 2012）"></li>
+<li class="credits__name is-gf"><a href="/people/du-bian-dun/">Atsushi Watanabe</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 5 部 GF 自研作品里有开发职务署名，最早 2012）"></li>
 <li class="credits__name is-gf">Keiichi Nagao<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 2 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
 <li class="credits__name">Yuka Ogura</li>
 <li class="credits__name is-gf"><a href="/people/sugiyama-masafumi/">Masafumi Sugiyama</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 7 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
@@ -316,7 +316,7 @@ gf_count: 28
 <li class="credits__name">Nana Otsuka</li>
 <li class="credits__name"><a href="/people/sawabe-nobuhiro/">Nobuhiro Sawabe</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name">Yukari Fukushima</li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a></li>
 <li class="credits__name"><a href="/people/nomoto-gakuji/">Gakuji Nomoto</a> <small>野本岳志</small></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a></li>
 <li class="credits__name"><a href="/people/okubo-kenji/">Kenji Okubo</a></li>
@@ -351,7 +351,7 @@ gf_count: 28
 <section class="credits__section">
 <h3>Development Producers<span class="credits__zh-role">（开发制作人）</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a></li>
 <li class="credits__name"><a href="/people/uwai-shin/">Shin Uwai</a></li>
 <li class="credits__name is-gf"><a href="/people/matsunaga-mitsuyo/">Mitsuyo Matsunaga</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 2010）"></li>
 </ul></section>

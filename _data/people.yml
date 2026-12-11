@@ -2,6 +2,7 @@
 # portraits 是不同时期的照片（image / year / source），avatar_source 记主头像出处；aliases 供检索；
 # kind=character 是动画角色、kind=figure 是只被引述的人物，都不建人物页。由 tools/build-people.py 维护：registry 只添加不覆盖，
 # harvest 按脚本里 PORTRAITS 表（已核对过身份的照片）裁头像；portraits 里的 post 是照片所在的条目，该条目优先显示这张。
+# kind=staff 是只出现在游戏 staff 名单里的人（tools/build-credits-site.py 按门槛追加，credits_key 对 archive/credits/index.yml），建页但不进受访者目录。
 - name: 增田顺一
   slug: masuda-junichi
   aliases:
@@ -165,6 +166,8 @@
     source: Gamer 2026-02-05《宝可乐园 关东》开业典礼致辞（Photo by 前川贵行）
     post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
   credits_key: junichi masuda
+  org: 株式会社宝可梦（原 GAME FREAK）
+  role: 首席创意院士（原系列总监·制作人·作曲）
 - name: 杉森建
   slug: sugimori-ken
   aliases:
@@ -218,6 +221,8 @@
     source: 宝可梦官网 2018-05-02《皮卡丘诞生秘话》杉森建受访照片
     post: 2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa
   credits_key: ken sugimori
+  org: GAME FREAK
+  role: 艺术总监／宝可梦视觉定稿与官方插画
 - name: 大森滋
   slug: ohmori-shigeru
   aliases:
@@ -298,10 +303,14 @@
     source: ファミ通.com 2026-02-16『ぽこ あ ポケモン』開発インタビュー（サムネイル左から2人目）
     post: 2026-02-16-interview-famitsu-2026-pokopia
   credits_key: omori shigeru
+  org: GAME FREAK
+  role: 系列总监·制作人（开发本部长）
 - name: 太田哲司
   slug: ota-tetsuji
   aliases:
   - 太田哲司
+  - Tetsuji Oota
+  - Tetsuji Ota
   avatar: /assets/img/people/ota-tetsuji.jpg
   avatar_source: 電撃GAMES Vol.14 P.252
   portraits:
@@ -317,16 +326,22 @@
     year: 2010
     source: 電撃GAMES Vol.14（2010）P.252
   credits_key: ota tetsuji
+  org: GAME FREAK
+  role: 资深企划／UI 与系统设计组长
 - name: 水口舞
   slug: mizuguchi-mai
   aliases:
   - 水口舞
+  - Mai Mizuguchi
   avatar: /assets/img/people/mizuguchi-mai.jpg
   avatar_source: 電撃GAMES Vol.14 P.252
   portraits:
   - image: /assets/img/people/mizuguchi-mai-2010.jpg
     year: 2010
     source: 電撃GAMES Vol.14（2010）P.252
+  credits_key: mai mizuguchi
+  org: GAME FREAK
+  role: 企划／UI 与联动系统设计
 - name: 景山将太
   slug: kageyama-shota
   aliases:
@@ -353,6 +368,8 @@
   - image: /assets/img/people/kageyama-shota-shota-kageyama.jpg
     source: Nintendo Wiki (Fandom) File:Shota_Kageyama.jpg
   credits_key: kageyama shota
+  org: SPICA MUSICA（原 GAME FREAK）
+  role: 作曲家／原《宝可梦》系列声音总监
 - name: 海野隆雄
   slug: unno-takao
   aliases:
@@ -381,6 +398,8 @@
   - image: /assets/img/people/unno-takao-takao-unno.jpg
     source: Bulbapedia File:Takao_Unno.png
   credits_key: takao unno
+  org: GAME FREAK
+  role: 美术总监／《宝可梦 黑2·白2》总监
 - name: 一之濑刚
   slug: ichinose-go
   aliases:
@@ -422,6 +441,8 @@
   - image: /assets/img/people/ichinose-go-go-ichinose.jpg
     source: Nintendo Wiki (Fandom) File:Go_Ichinose.png
   credits_key: go ichinose
+  org: GAME FREAK
+  role: 声音部门总监／作曲家
 - name: 佐藤仁美
   slug: sato-hitomi
   aliases:
@@ -441,6 +462,8 @@
     source: 2083WEB 2014-10 GAME FREAK サウンドチーム インタビュー（左）
     post: 2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras
   credits_key: hitomi sato
+  org: GAME FREAK
+  role: 作曲家／剧本企划
 - name: 田尻智
   slug: tajiri-satoshi
   aliases:
@@ -473,6 +496,8 @@
     source: Nintendo DREAM 2008年10月号 P.36 FC诞生25周年田尻智专访
     post: 2008-08-21-scan-ndream-2008-10-tajiri-famicom-25th
   credits_key: satoshi tajiri
+  org: GAME FREAK
+  role: 创始人·代表取缔役社长（《宝可梦》生父）
 - name: 森本茂树
   slug: morimoto-shigeki
   aliases:
@@ -522,6 +547,8 @@
   - image: /assets/img/people/morimoto-shigeki-shigeki-morimoto-0.jpg
     source: Nintendo Wiki (Fandom) File:Shigeki_Morimoto-0.jpg
   credits_key: morimoto shigeki
+  org: GAME FREAK
+  role: 战斗总监／《绿宝石》《心金·魂银》总监
 - name: 西野弘二
   slug: nishino-koji
   aliases:
@@ -562,6 +589,8 @@
     source: 宝可梦官网 2018-05-02《皮卡丘诞生秘话》西野弘二怀抱皮卡丘玩偶肖像
     post: 2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa
   credits_key: koji nishino
+  org: GAME FREAK
+  role: 资深企划／地图与宝可梦出现率设计
 - name: 太田健程
   slug: ota-takenori
   aliases:
@@ -582,6 +611,8 @@
     source: Nintendo Power 2000-07《金·银》六人座谈合影（左6：太田健程）
     post: 2000-07-01-interview-nintendopower-gold-silver-roundtable
   credits_key: ota takenori
+  org: GAME FREAK
+  role: 创始期程序员／主程序
 - name: 石原恒和
   slug: ishihara-tsunekazu
   aliases:
@@ -682,6 +713,8 @@
     source: 产经新闻 2026-03-26 石原恒和社长访谈 · 图注「…と振り返る石原恒和社長」
     post: 2026-03-26-interview-sankei-ishihara-pokemon-30th
   credits_key: ishihara tsunekazu
+  org: 株式会社宝可梦
+  role: 代表取缔役社长 CEO（原 Creatures 社长）
 - name: 首藤刚志
   slug: shudo-takeshi
   aliases:
@@ -693,6 +726,8 @@
   - image: /assets/img/people/shudo-takeshi.jpg
     year: null
     source: Wikimedia Commons File:Takeshinoshasin.JPG · Takeshi8 · CC BY-SA 3.0
+  org: 动画编剧
+  role: TV动画《宝可梦》初代系列构成／剧场版前三作编剧
 - name: 汤山邦彦
   slug: yuyama-kunihiko
   aliases:
@@ -708,6 +743,8 @@
   avatar: /assets/img/people/yuyama-kunihiko.jpg
   avatar_source: Nintendo Wiki (Fandom) File:Kunihiko_Yuyama.png
   credits_key: kuniko yuyama
+  org: 动画监督
+  role: TV动画与剧场版《宝可梦》总监督
 - name: 岩田聪
   slug: iwata-satoru
   aliases:
@@ -736,6 +773,8 @@
     source: 社長が訊く『ポケモン不思議のダンジョン マグナゲートと∞迷宮』第1章 photo4
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination
   credits_key: iwata satoru
+  org: 任天堂（原 HAL 研究所）
+  role: 第4任社长／《宝可梦》系列执行制作人
 - name: 久保雅一
   slug: kubo-masakazu
   aliases:
@@ -753,6 +792,8 @@
   avatar: /assets/img/people/kubo-masakazu.jpg
   avatar_source: ほぼ日刊イトイ新聞「編集とは何か。12 小学館 久保雅一さん」（2021）
   credits_key: kubo masakazu
+  org: 小学馆／小学馆集英社制作
+  role: 执行制片人（原《CoroCoro》主编·影视制作统筹）
 - name: 超梦
   slug: chao-meng
   kind: character
@@ -774,6 +815,8 @@
   avatar: /assets/img/people/ohmura-yusuke.jpg
   avatar_source: Bulbapedia File:Yusuke_Ohmura.jpg
   credits_key: omura yusuke
+  org: 自由插画师（原 GAME FREAK）
+  role: 角色设计师／宝可梦与训练家主设
 - name: 小次郎
   slug: xiao-ci-lang
   kind: character
@@ -814,6 +857,8 @@
   avatar: /assets/img/people/iwao-kazumasa.jpg
   avatar_source: 日本ゲーム大賞2022 優秀賞 受賞コメントページ
   credits_key: iwao kazumasa
+  org: GAME FREAK
+  role: 《究极之日·究极之月》总监／开发二部副部长
 - name: 吉田宏信
   slug: yoshida-hironobu
   aliases:
@@ -833,6 +878,8 @@
   avatar: /assets/img/people/yoshida-hironobu.jpg
   avatar_source: Bulbapedia File:Hironobu_Yoshida.jpg
   credits_key: hironobu yoshida
+  org: GAME FREAK
+  role: 图形美术与 UI 设计部门总监／宝可梦设计师
 - name: 大谷育江
   slug: otani-ikue
   aliases:
@@ -844,6 +891,8 @@
   avatar: /assets/img/people/otani-ikue.jpg
   avatar_source: Bulbapedia File:Ikue_Otani.jpg
   credits_key: ikue otani
+  org: 声优
+  role: 皮卡丘配音（1997–）
 - name: 市村正亲
   slug: ichimura-masachika
   aliases:
@@ -855,6 +904,8 @@
     source: Wikimedia Commons File:Ichimura Masachika from "The Man Who Invented Christmas" at Opening Ceremony of the Tokyo International Film Festival 2018 (45619249711).jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0
   avatar: /assets/img/people/ichimura-masachika.jpg
   avatar_source: Wikimedia Commons File:Ichimura Masachika from "The Man Who Invented Christmas" at Opening Ceremony of the Tokyo International Film Festival 2018 (45619249711).jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0
+  org: 演员
+  role: 剧场版《超梦的逆袭》超梦配音
 - name: 小笠原博之
   slug: ogasawara-yutaka
   aliases:
@@ -871,6 +922,9 @@
     post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
   avatar: /assets/img/people/ogasawara-yutaka.jpg
   avatar_source: 社長が訊く『ポケモン立体図鑑BW』第1章 photo2
+  credits_key: hiroyuki ogasawara
+  org: Creatures
+  role: 《宝可梦立体图鉴BW》总监／图形程序
 - name: 竹内理惠
   slug: takeuchi-atsushi
   aliases:
@@ -892,6 +946,9 @@
     post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
   avatar: /assets/img/people/takeuchi-atsushi.jpg
   avatar_source: 社長が訊く『ポケモン立体図鑑BW』第1章 photo3
+  credits_key: rie takeuchi
+  org: Creatures
+  role: 《宝可梦立体图鉴BW》3D 美术与技术美术主管
 - name: 折本胜则
   slug: orimoto-tetsuya
   aliases:
@@ -909,10 +966,14 @@
     post: 2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download
   avatar: /assets/img/people/orimoto-tetsuya.jpg
   avatar_source: 社長が訊く『ポケモン立体図鑑BW』第1章 photo4
+  credits_key: katsunori orimoto
+  org: Creatures
+  role: 程序员（AR 算法与软件工程）
 - name: 长畑成一郎
   slug: nagahata-seiichiro
   aliases:
   - 長畑成一郎
+  - Seiichiro Nagahata
   portraits:
   - image: /assets/img/people/nagahata-seiichiro-2012-82ef.jpg
     year: 2012
@@ -929,6 +990,8 @@
   avatar: /assets/img/people/nagahata-seiichiro.jpg
   avatar_source: 社長が訊く『ポケモン不思議のダンジョン マグナゲートと∞迷宮』第1章 photo1
   credits_key: nagahata seichiro
+  org: Spike Chunsoft（原 Chunsoft）
+  role: 《宝可梦不可思议迷宫》系列总监
 - name: 富江慎一郎
   slug: tomie-shinichiro
   aliases:
@@ -946,6 +1009,8 @@
   avatar: /assets/img/people/tomie-shinichiro.jpg
   avatar_source: 社長が訊く『ポケモン不思議のダンジョン マグナゲートと∞迷宮』第1章 photo2
   credits_key: shinichiro tomie
+  org: Spike Chunsoft（原 Chunsoft）
+  role: 《宝可梦不可思议迷宫》系列编剧
 - name: H.T.
   slug: h-t
   kind: disambiguation
@@ -982,6 +1047,8 @@
   avatar: /assets/img/people/maezawa-keiichi.jpg
   avatar_source: CEDiL 講演者プロフィール（CEDEC 2026 セッション 3366）
   credits_key: keichi maezawa
+  org: GAME FREAK
+  role: CG 技术部门总监／《Pokémon LEGENDS Z-A》总监
 - name: 小刚
   slug: xiao-gang
   kind: character
@@ -1002,6 +1069,8 @@
   avatar: /assets/img/people/ibe-mana.jpg
   avatar_source: Bulbapedia File:Mana_Ibe.jpg
   credits_key: ibe mana
+  org: GAME FREAK
+  role: 3D 美术总监／宝可梦设计师
 - name: 野村达雄
   slug: nomura-tatsuo
   aliases:
@@ -1014,6 +1083,8 @@
     post: 2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable
   avatar: /assets/img/people/nomura-tatsuo.jpg
   avatar_source: GNN 2016-09-30 Pokémon GO 东京圆桌：Niantic 野村达雄
+  org: Niantic（原 Google）
+  role: 《Pokémon GO》高级产品经理／研发核心
 - name: 约翰·汉克
   slug: john-hanke
   aliases:
@@ -1036,10 +1107,14 @@
     year: 2018
     source: Gamer 2018-05-30 宝可梦新作战略发布会（视频致辞：约翰·汉克）
     post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
+  org: Niantic
+  role: 创始人兼 CEO（《Pokémon GO》合作发起人）
 - name: 小野寺瞬
   slug: onodera-shun
   aliases:
   - 小野寺瞬
+  - Shun Onodera
+  - おのでら しゅん
   portraits:
   - image: /assets/img/people/onodera-shun-2023-c47f.jpg
     year: 2023
@@ -1051,10 +1126,15 @@
     post: 2023-04-19-interview-cgworld-2023-sv-making-1
   avatar: /assets/img/people/onodera-shun.jpg
   avatar_source: CGWORLD 2023-04『ポケットモンスター スカーレット・バイオレット』メイキング PART3（左から米谷由貴、小野寺瞬、深谷卓）
+  credits_key: onodera shun
+  org: Creatures
+  role: 宝可梦 CG 工作室美术团队经理／项目总监
 - name: 深谷卓
   slug: fukaya-taku
   aliases:
   - 深谷卓
+  - Suguru Fukaya
+  - ふかや すぐる
   portraits:
   - image: /assets/img/people/fukaya-taku-2023-c47f.jpg
     year: 2023
@@ -1066,10 +1146,14 @@
     post: 2023-04-19-interview-cgworld-2023-sv-making-1
   avatar: /assets/img/people/fukaya-taku.jpg
   avatar_source: CGWORLD 2023-04『ポケットモンスター スカーレット・バイオレット』メイキング PART3（左から米谷由貴、小野寺瞬、深谷卓）
+  credits_key: fukaya suguru
+  org: Creatures
+  role: 宝可梦 3D 动作设计管理与指导
 - name: 米谷由贵
   slug: yonetani-yuki
   aliases:
   - 米谷由貴
+  - Yuki Yonetani
   portraits:
   - image: /assets/img/people/yonetani-yuki-2023-c47f.jpg
     year: 2023
@@ -1081,10 +1165,14 @@
     post: 2023-04-19-interview-cgworld-2023-sv-making-1
   avatar: /assets/img/people/yonetani-yuki.jpg
   avatar_source: CGWORLD 2023-04『ポケットモンスター スカーレット・バイオレット』メイキング PART3（左から米谷由貴、小野寺瞬、深谷卓）
+  org: Creatures
+  role: 宝可梦 CG 工作室美术团队副经理／动画师
 - name: 宗像快
   slug: munakata-kai
   aliases:
   - 宗像快
+  - Kai Munakata
+  - むなかた かい
   portraits:
   - image: /assets/img/people/munakata-kai-2026.jpg
     year: 2026
@@ -1092,10 +1180,14 @@
     post: 2026-07-22-interview-cedec-2026-battle-system-deck
   avatar: /assets/img/people/munakata-kai.jpg
   avatar_source: CEDiL 講演者プロフィール（CEDEC 2026 セッション 3390）
+  credits_key: kai munakata
+  org: GAME FREAK
+  role: 研究开发部 宝可梦·战斗系统团队首席程序员
 - name: 小幡敏宏
   slug: obata-toshihiro
   aliases:
   - 小幡敏宏
+  - Toshihiro Obata
   portraits:
   - image: /assets/img/people/obata-toshihiro-2013.jpg
     year: 2013
@@ -1110,6 +1202,8 @@
   avatar: /assets/img/people/obata-toshihiro.jpg
   avatar_source: CEDiL 講演者プロフィール（CEDEC 2026 セッション 3390）
   credits_key: obata toshihiro
+  org: GAME FREAK
+  role: 战斗系统程序员（《纸牌马》程序）
 - name: 渡边哲也
   slug: watanabe-tetsuya
   aliases:
@@ -1137,6 +1231,8 @@
   avatar: /assets/img/people/watanabe-tetsuya.jpg
   avatar_source: Bulbapedia File:Tetsuya_Watanabe.png
   credits_key: tetsuya watanabe
+  org: GAME FREAK
+  role: 执行役员·总制作人（原程序总监）
 - name: 西田敦子
   slug: nishida-atsuko
   aliases:
@@ -1152,10 +1248,13 @@
   avatar: /assets/img/people/nishida-atsuko.jpg
   avatar_source: Nintendo Wiki (Fandom) File:Atsuko_Nishida.jpg
   credits_key: atsuko nishida
+  org: 自由角色设计师（原 GAME FREAK）
+  role: 皮卡丘等初代宝可梦主设计师／插画师
 - name: 三浦昌幸
   slug: miura-masayuki
   aliases:
   - 三浦昌幸
+  - Masayuki Miura
   credits_key: masayuki miura
   portraits:
   - image: /assets/img/people/miura-masayuki-2001.jpg
@@ -1164,6 +1263,8 @@
     post: 2001-11-01-interview-nom-2001-pokemon-mini-developers
   avatar: /assets/img/people/miura-masayuki.jpg
   avatar_source: N.O.M 2001-11 ポケモンミニ開発者インタビュー（三浦昌幸さん）
+  org: 株式会社宝可梦
+  role: 制作人（《宝可梦迷你》《圆形竞技场》等）
 - name: 林原惠美
   slug: hayashibara-megumi
   aliases:
@@ -1175,6 +1276,8 @@
   avatar: /assets/img/people/hayashibara-megumi.jpg
   avatar_source: Bulbapedia File:Megumi_Hayashibara.jpg
   credits_key: hayashibara megumi
+  org: 声优
+  role: 火箭队武藏配音
 - name: 三木真一郎
   slug: miki-shinichiro
   aliases:
@@ -1186,6 +1289,8 @@
   avatar: /assets/img/people/miki-shinichiro.jpg
   avatar_source: Wikimedia Commons File:Shin-ichiro Miki.jpg · Liverpool Official YouTube channel · CC BY 3.0
   credits_key: miki shinichiro
+  org: 声优
+  role: 火箭队小次郎配音
 - name: 犬山犬子
   slug: inuyama-inuko
   aliases:
@@ -1197,6 +1302,8 @@
   avatar: /assets/img/people/inuyama-inuko.jpg
   avatar_source: Bulbapedia File:Inuko_Inuyama.jpg
   credits_key: inuko inuyama
+  org: 声优
+  role: 火箭队喵喵配音
 - name: 大木博士
   slug: da-mu-bo-shi
   kind: character
@@ -1205,6 +1312,8 @@
   kind: character
 - name: F.K.
   slug: f-k
+  org: GAME FREAK
+  role: 动作组组长／概念原画师（官方招聘受访者）
 - name: James Turner
   slug: james-turner
   aliases:
@@ -1220,12 +1329,17 @@
   avatar: /assets/img/people/james-turner.jpg
   avatar_source: Bulbapedia File:James_Turner_2019.jpg
   credits_key: james tsurner
+  org: All Possible Futures（原 GAME FREAK）
+  role: 美术总监／宝可梦设计师（《剑·盾》美术总监）
 - name: T.M.
   slug: t-m
+  org: GAME FREAK
+  role: 3D 图形设计师／应届开发者（官方招聘受访者）
 - name: 田谷正夫
   slug: taya-masao
   aliases:
   - 田谷正夫
+  - Masao Taya
   credits_key: masao taya
   portraits:
   - image: /assets/img/people/taya-masao-2013.jpg
@@ -1238,22 +1352,38 @@
     post: 2016-04-18-interview-denfami-sonobe-gamefreak-morimoto
   avatar: /assets/img/people/taya-masao.jpg
   avatar_source: ファミ通.com 2013-08-14『ソリティ馬』の開発者に聞く！（▲田谷正夫氏）
+  org: GAME FREAK
+  role: 程序员／《纸牌马》总监／《Pokémon Pokopia》叙事总监
 - name: M.I.
   slug: m-i
+  org: GAME FREAK
+  role: 图形渲染程序员／研究开发部（官方招聘受访者）
 - name: A.I.
   slug: a-i
+  org: GAME FREAK
+  role: 动态设计师（官方招聘受访者）
 - name: R.M.
   slug: r-m
+  org: GAME FREAK
+  role: 场景与事件策划（《剑·盾 扩充票》组长，官方招聘受访者）
 - name: Y.I.
   slug: y-i
+  org: GAME FREAK
+  role: 场地内容与研发程序员（官方招聘受访者）
 - name: H.I.
   slug: h-i
+  org: GAME FREAK
+  role: 角色建模师／《GIGA WRECKER》策划（官方招聘受访者）
 - name: K.K.
   slug: k-k
+  org: GAME FREAK
+  role: 动作与技术美术（研究开发部，官方招聘受访者）
 - name: 凯尔·希利亚德
   slug: kai-er-xi-li-ya-de
   aliases:
   - Kyle Hilliard
+  org: Game Informer
+  role: 游戏编辑／采访记者
 - name: 川岛优志
   slug: kawashima-masashi
   aliases:
@@ -1266,6 +1396,8 @@
     post: 2018-06-08-interview-denfaminicogamer-pokemon-go-miracle
   avatar: /assets/img/people/kawashima-masashi.jpg
   avatar_source: 電ファミニコゲーマー 2018-06-08 ポケモン GO 座談会 川島優志氏（DSC1458）
+  org: Niantic
+  role: 亚太区副社长／《Pokémon GO》上线统筹
 - name: 菜花健作
   slug: nabana-kensaku
   aliases:
@@ -1290,12 +1422,18 @@
   avatar: /assets/img/people/nabana-kensaku.jpg
   avatar_source: Bulbapedia File:Kensaku_Nabana_2018.png
   credits_key: kensaku nabana
+  org: GAME FREAK
+  role: 3D 地图美术组长／宝可梦与场景概念设计
 - name: 克里斯·塔普塞尔
   slug: ke-li-si-ta-pu-sai-er
   aliases:
   - Chris Tapsell
+  org: Eurogamer
+  role: 资深编辑／采访记者
 - name: K.M.
   slug: k-m
+  org: GAME FREAK
+  role: 研究开发部副部长／CG 技术实验室统管（官方招聘受访者）
 - name: T.K.
   slug: t-k
   kind: disambiguation
@@ -1318,10 +1456,13 @@
   avatar: /assets/img/people/kitamura-kazuki.jpg
   avatar_source: CEDiL 講演者プロフィール（CEDEC 2023 セッション 2819）
   credits_key: kazuki kitamura
+  org: CONNECT+ECHO
+  role: 声音设计师（《宝可梦》环境音响制作）
 - name: 岩本翔
   slug: iwamoto-sho
   aliases:
   - 岩本翔
+  - Sho Iwamoto
   portraits:
   - image: /assets/img/people/iwamoto-sho-2023.jpg
     year: 2023
@@ -1329,6 +1470,9 @@
     post: 2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea
   avatar: /assets/img/people/iwamoto-sho.jpg
   avatar_source: CEDiL 講演者プロフィール（CEDEC 2023 セッション 2819）
+  credits_key: iwamoto sho
+  org: 自由声音设计师
+  role: 《阿尔宙斯》《朱·紫》声音编程与环境音制作
 - name: 宫本茂
   slug: miyamoto-shigeru
   aliases:
@@ -1341,12 +1485,18 @@
   avatar: /assets/img/people/miyamoto-shigeru.jpg
   avatar_source: Wikimedia Commons File:Shigeru Miyamoto 20150610 (cropped).jpg · Minister's Secretariat Personnel Division · CC BY 4.0
   credits_key: miyamoto shigeru
+  org: 任天堂
+  role: 代表取缔役院士／初代《宝可梦》制作人
 - name: 蒂姆·拉里默
   slug: di-mu-la-li-mo
   aliases:
   - Tim Larimer
+  org: 《时代周刊》(TIME)
+  role: 驻东京记者（1999 田尻智专访作者）
 - name: 横田孝司
   slug: heng-tian-xiao-si
+  org: 媒体采访记录
+  role: 访谈相关人物
 - name: 入江胜义
   slug: ru-jiang-sheng-yi
   portraits:
@@ -1356,10 +1506,26 @@
     post: 2001-11-01-interview-nom-2001-pokemon-card-e-creatures
   avatar: /assets/img/people/ru-jiang-sheng-yi.jpg
   avatar_source: N.O.M 2001年11月号 宝可梦卡牌e 开发者访谈（入江胜义）
+  credits_key: irie katsuyoshi
+  org: Creatures
+  role: 制作人／《宝可梦卡牌e》《宝可梦巡护员》统筹
+  aliases:
+  - 入江勝義
+  - Katsuyoshi Irie
 - name: 吉野元文
   slug: ji-ye-yuan-wen
+  org: 任天堂
+  role: 卡牌e读取器硬件与印刷工艺负责
+  aliases:
+  - 吉野元文
+  - Motofumi Yoshino
 - name: 福田和彦
   slug: fu-tian-he-yan
+  org: HAL 研究所
+  role: 卡牌e读取器硬件试制与工程负责
+  aliases:
+  - 福田和彦
+  - Kazuhiko Fukuda
 - name: 赤羽卓美
   slug: chi-yu-zhuo-mei
   credits_key: akabane takumi
@@ -1370,7 +1536,12 @@
     post: 2001-11-01-interview-nom-2001-pokemon-card-e-creatures
   avatar: /assets/img/people/chi-yu-zhuo-mei.jpg
   avatar_source: N.O.M 2001-11 ポケモンカードe 開発者インタビュー（赤羽卓美さん）
-- name: 久須美龍太
+  org: Creatures
+  role: 宝可梦集换式卡牌游戏联合创始人／企划制作
+  aliases:
+  - 赤羽卓美
+  - Takumi Akabane
+- name: 久须美龙太
   slug: jiu-xu-mei-long-tai
   credits_key: kusumi ryuta
   portraits:
@@ -1380,6 +1551,11 @@
     post: 2001-11-01-interview-nom-2001-pokemon-mini-developers
   avatar: /assets/img/people/jiu-xu-mei-long-tai.jpg
   avatar_source: N.O.M 2001-11 ポケモンミニ開発者インタビュー（久須美龍太さん）
+  org: 株式会社宝可梦
+  role: 《宝可梦迷你》软硬件开发负责
+  aliases:
+  - 久須美龍太
+  - Ryuta Kusumi
 - name: 小泽宗明
   slug: ozawa-muneaki
   credits_key: muneaki ozawa
@@ -1421,6 +1597,8 @@
     post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
   avatar: /assets/img/people/ozawa-muneaki.jpg
   avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo3
+  org: Ambrella
+  role: 代表（《皮卡丘你好吗》《宝可梦频道》制作统筹）
 - name: 松村宪男
   slug: matsumura-norio
   credits_key: matsumura norio
@@ -1449,6 +1627,8 @@
     post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
   avatar: /assets/img/people/matsumura-norio.jpg
   avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
+  org: Ambrella
+  role: 总监（《超级宝可梦乱战》《宝可梦频道》）
 - name: 多和田吏
   slug: tawada-tsukasa
   credits_key: tawada tsukasa
@@ -1462,6 +1642,8 @@
     post: 2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority
   avatar: /assets/img/people/tawada-tsukasa.jpg
   avatar_source: Couch Co-op with Dr. Pez 2026-09-21 · 图注「Tawada in front of a poster for Pokemon XD」
+  org: 作曲家
+  role: 《宝可梦圆形竞技场》《XD》《宝可消消乐》作曲
 - name: 山名学
   slug: shan-ming-xue
   credits_key: manabu yamana
@@ -1472,11 +1654,19 @@
     post: 2011-04-21-interview-iwata-asks-pokemon-typing-ds-vol2-genius-sonority-yamana
   avatar: /assets/img/people/shan-ming-xue.jpg
   avatar_source: 社長が訊く『バトル&ゲット！ポケモンタイピングDS』第2回（山名学）
+  org: Genius Sonority
+  role: 代表取缔役社长（《圆形竞技场》《打字DS》制作人）
+  aliases:
+  - 山名学
+  - Manabu Yamana
 - name: 折尾
   slug: orio-kazunori
   credits_key: kazunori orio
   aliases:
   - Kazunori Orio
+  - 折尾一則
+  org: Genius Sonority
+  role: 企划／《宝可梦圆形竞技场》世界观设定
 - name: 松本梨香
   slug: matsumoto-rica
   aliases:
@@ -1487,6 +1677,8 @@
     source: Bulbapedia File:Rica_Matsumoto.jpg
   avatar: /assets/img/people/matsumoto-rica.jpg
   avatar_source: Bulbapedia File:Rica_Matsumoto.jpg
+  org: 声优／歌手
+  role: 小智配音·《目标是宝可梦大师》演唱者
 - name: 武上纯希
   slug: takegami-junki
   aliases:
@@ -1498,6 +1690,8 @@
   avatar: /assets/img/people/takegami-junki.jpg
   avatar_source: Bangumi 番组计划 person/294
   credits_key: junki takegami
+  org: 动画编剧
+  role: TV动画《宝可梦》编剧
 - name: 正辉
   slug: zheng-hui
   kind: character
@@ -1585,6 +1779,8 @@
     post: 2009-03-24-interview-g4tv-platinum-masuda-kawachimaru
   avatar: /assets/img/people/kawachimaru-takeshi.jpg
   avatar_source: G4TV 2009-03-24 白金专访：增田顺一（左）与川内丸武史（右）· 摄影 Raymond Padilla
+  org: GAME FREAK
+  role: 《白金》总监／《黑·白》企划总监／《Champions》主企划
 - name: 小建
   slug: xiao-jian
   kind: character
@@ -1620,11 +1816,20 @@
   avatar: /assets/img/people/matsushima-kenji.jpg
   avatar_source: Bulbapedia File:Kenji_Matsushima.jpg
   credits_key: kenji matsushima
+  org: GAME FREAK
+  role: 资深企划／概念与视觉工作室（《心金·魂银》企划组长）
 - name: 田上怜子
   slug: tian-shang-lian-zi
   credits_key: reiko tanoe
+  org: GAME FREAK
+  role: 图形与宝可梦设计师（《黑·白》参与设计）
+  aliases:
+  - 田上怜子
+  - Reiko Tagami
 - name: 后藤宏典
   slug: hou-teng-hong-dian
+  org: 媒体采访记录
+  role: 采访撰稿人
 - name: 三枝成彰
   slug: saegusa-shigeaki
   aliases:
@@ -1636,10 +1841,14 @@
     source: Wikimedia Commons File:Shigeaki Saegusa 20100124 1.jpg · Joi / Joi Ito · CC BY 2.0
   avatar: /assets/img/people/saegusa-shigeaki.jpg
   avatar_source: Wikimedia Commons File:Shigeaki Saegusa 20100124 1.jpg · Joi / Joi Ito · CC BY 2.0
+  org: 作曲家
+  role: 音乐家（《周刊ASCII》提及受访背景）
 - name: 韦斯利·尹-普尔
   slug: wei-si-li-yin-pu-er
   aliases:
   - Wesley Yin-Poole
+  org: Eurogamer / IGN
+  role: 游戏编辑／采访记者
 - name: N
   slug: n
   kind: character
@@ -1648,10 +1857,13 @@
   kind: character
 - name: Christian Nutt
   slug: christian-nutt
+  org: Gamasutra
+  role: 资深编辑／采访记者
 - name: 中津井优
   slug: nakatsui-yu
   aliases:
   - 中津井優
+  - Yu Nakatsui
   portraits:
   - image: /assets/img/people/nakatsui-yu-2008.jpg
     year: 2008
@@ -1662,8 +1874,12 @@
   avatar: /assets/img/people/nakatsui-yu.jpg
   avatar_source: PocketMonsters.Net スタッフページ 10488（雑誌掲載のプランナー紹介写真）
   credits_key: nakatsui suguru
+  org: GAME FREAK
+  role: 地图总监／《朱·紫》《Z-A》高级企划与制作
 - name: T.O.
   slug: t-o
+  org: GAME FREAK
+  role: 《X·Y》角色 3D 模型团队组长（官方招聘受访者）
 - name: 足立美奈子
   slug: adachi-minako
   aliases:
@@ -1679,6 +1895,8 @@
   avatar: /assets/img/people/adachi-minako.jpg
   avatar_source: Bulbapedia File:Minako_Adachi.png
   credits_key: adachi minako
+  org: GAME FREAK
+  role: 作曲家／声音设计师
 - name: AZ
   slug: az
   kind: character
@@ -1705,12 +1923,20 @@
   avatar: /assets/img/people/hirobe-keita.jpg
   avatar_source: 株式会社ポケモン 採用サイト インタビュー（2014）
   credits_key: hirobe keita
+  org: 株式会社宝可梦
+  role: 制作人（《Pokémon TCG Pocket》制作人／原社长室）
 - name: T.W.
   slug: t-w
+  org: GAME FREAK
+  role: UI 设计师（官方招聘受访者）
 - name: T.A.
   slug: t-a
+  org: GAME FREAK
+  role: 特效设计师（官方招聘受访者）
 - name: M.K.
   slug: m-k
+  org: GAME FREAK
+  role: 场地环境与管线程序员（官方招聘受访者）
 - name: 远藤雅伸
   slug: endo-masanobu
   aliases:
@@ -1721,6 +1947,8 @@
     source: X @evezoo プロフィール写真（2026-09 取得）
   avatar: /assets/img/people/endo-masanobu.jpg
   avatar_source: X @evezoo プロフィール写真（2026-09 取得）
+  org: 游戏设计师
+  role: 《铁板阵》作者／东京工艺大学教授
 - name: 横井军平
   slug: yokoi-gunpei
   aliases:
@@ -1731,8 +1959,12 @@
     source: Nintendo Wiki (Fandom) File:Gunpei_Yokoi.jpg
   avatar: /assets/img/people/yokoi-gunpei.jpg
   avatar_source: Nintendo Wiki (Fandom) File:Gunpei_Yokoi.jpg
+  org: 任天堂（原）
+  role: Game Boy 发明者／任天堂开发第一部部长
 - name: M.O.
   slug: m-o
+  org: GAME FREAK
+  role: 开发一部程序部门总监／《GIGA WRECKER》主创（官方招聘受访者）
 - name: 尾上将之
   slug: wei-shang-jiang-zhi
   credits_key: masayuki onoe
@@ -1747,6 +1979,11 @@
     post: 2019-05-09-interview-vgc-gamefreak-gear-project
   avatar: /assets/img/people/wei-shang-jiang-zhi.jpg
   avatar_source: VGC 2019-05-09 GAME FREAK 专访：程序员兼总监 尾上将之
+  org: GAME FREAK
+  role: 程序部门总监／《GIGA WRECKER》总监
+  aliases:
+  - 尾上将之
+  - Masayuki Onoue
 - name: 氏家淳子
   slug: shi-jia-chun-zi
   credits_key: atsuko ujie
@@ -1761,6 +1998,11 @@
     post: 2025-12-06-interview-creatures-recruit-director
   avatar: /assets/img/people/shi-jia-chun-zi.jpg
   avatar_source: CGWORLD 2017-07 クリーチャーズ 取材写真（氏家淳子氏 见出し后）
+  org: Creatures
+  role: 董事／宝可梦 CG 工作室统括·3D 美术总监
+  aliases:
+  - 氏家淳子
+  - Atsuko Ujiie
 - name: 中广健吾
   slug: zhong-guang-jian-wu
   credits_key: kengo nakahiro
@@ -1771,6 +2013,11 @@
     post: 2017-07-15-interview-cgworld-creatures-3d-character-life
   avatar: /assets/img/people/zhong-guang-jian-wu.jpg
   avatar_source: CGWORLD 2017-07 クリーチャーズ 取材写真（中廣健吾氏 见出し后）
+  org: Creatures
+  role: 宝可梦 3D 建模项目总监
+  aliases:
+  - 中廣健吾
+  - Kengo Nakahiro
 - name: 畠祐贵
   slug: tian-you-gui
   portraits:
@@ -1780,14 +2027,25 @@
     post: 2017-07-15-interview-cgworld-creatures-3d-character-life
   avatar: /assets/img/people/tian-you-gui.jpg
   avatar_source: CGWORLD 2017-07 クリーチャーズ 取材写真（畠 祐貴氏 见出し后）
+  org: Creatures
+  role: 宝可梦 CG 工作室 3D 美术师
+  aliases:
+  - 畠祐貴
+  - Yuki Hata
 - name: 小野宪史
   slug: xiao-ye-xian-shi
+  org: 游戏评论家
+  role: 资深游戏记者／撰稿人
 - name: 本·里夫斯
   slug: ben-li-fu-si
   aliases:
   - Ben Reeves
+  org: Game Informer
+  role: 资深编辑／采访记者
 - name: S.A.
   slug: s-a
+  org: GAME FREAK
+  role: 研究开发部程序员（官方招聘受访者）
 - name: 坂木
   slug: ban-mu
   kind: character
@@ -1821,6 +2079,8 @@
   avatar: /assets/img/people/utsunomiya-takato.jpg
   avatar_source: Bulbapedia File:Takato_Utsunomiya.png
   credits_key: takato utsunomiya
+  org: 株式会社宝可梦
+  role: 代表取缔役 COO（原开发本部长·制作人）
 - name: 河本拓
   slug: he-ben-tuo
   credits_key: kawamoto taku
@@ -1831,12 +2091,19 @@
     post: 2014-05-01-interview-tpc-leaders-challenge
   avatar: /assets/img/people/he-ben-tuo.jpg
   avatar_source: 株式会社ポケモン 採用情報 2014 リーダーズ（河本拓）
+  org: 株式会社宝可梦
+  role: 执行役员（营销·媒体企划·Local Acts 统筹）
+  aliases:
+  - 河本拓
+  - Taku Kawamoto
 - name: 高桥伸也
   slug: takahashi-shinya
   aliases:
   - 高橋伸也
   - Shinya Takahashi
   credits_key: shinya takahashi
+  org: 任天堂
+  role: 取缔役专务执行役员／企划制作本部长
 - name: 松崎翼
   slug: song-qi-yi
   credits_key: matsuzaki tsubasa
@@ -1847,6 +2114,11 @@
     post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
   avatar: /assets/img/people/song-qi-yi.jpg
   avatar_source: Gamer 2018-05-30《宝可梦探险寻宝》主创合影（左4：松崎翼）
+  org: GAME FREAK
+  role: 美术总监（《宝可梦探险寻宝》艺术总监）
+  aliases:
+  - 松崎翼
+  - Tsubasa Matsuzaki
 - name: 齐田和生
   slug: qi-tian-he-sheng
   credits_key: kazuki saita
@@ -1857,6 +2129,11 @@
     post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
   avatar: /assets/img/people/qi-tian-he-sheng.jpg
   avatar_source: Gamer 2018-05-30《宝可梦探险寻宝》主创合影（左1：齐田和生）
+  org: GAME FREAK
+  role: AI 部门总监／程序员（《探险寻宝》程序主创）
+  aliases:
+  - 斉田和生
+  - Kazuo Saita
 - name: 江上周作
   slug: egami-shusaku
   credits_key: egami shusaku
@@ -1867,8 +2144,15 @@
     post: 2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable
   avatar: /assets/img/people/egami-shusaku.jpg
   avatar_source: GNN 2016-09-30 Pokémon GO 东京圆桌：The Pokémon Company 江上周作
+  org: 株式会社宝可梦
+  role: 制作人（《Pokémon GO》日方项目统筹）
+  aliases:
+  - 江上周作
+  - Shusaku Egami
 - name: M.Y.
   slug: m-y
+  org: GAME FREAK
+  role: 游戏策划（《Let's Go》团队，官方招聘受访者）
 - name: 冈崎体育
   slug: okazaki-taiiku
   aliases:
@@ -1879,8 +2163,15 @@
     source: Bulbagarden Archives
   avatar: /assets/img/people/okazaki-taiiku.jpg
   avatar_source: Bulbagarden Archives
+  org: 音乐人
+  role: 《剧场版 宝可梦 可可》音乐总监
 - name: 乌龟松本
   slug: wu-gui-song-ben
+  org: 音乐人（Ulfuls）
+  role: 《剧场版 宝可梦 可可》客座演唱
+  aliases:
+  - トータス松本
+  - Tortoise Matsumoto
 - name: 木村KAELA
   slug: kimura-kaela
   aliases:
@@ -1892,6 +2183,8 @@
     source: Wikimedia Commons File:Kaela Kimura MTV VMAJ 2014.jpg · Norio NAKAYAMA from saitama, japan · CC BY-SA 2.0
   avatar: /assets/img/people/kimura-kaela.jpg
   avatar_source: Wikimedia Commons File:Kaela Kimura MTV VMAJ 2014.jpg · Norio NAKAYAMA from saitama, japan · CC BY-SA 2.0
+  org: 歌手
+  role: 《剧场版 宝可梦 可可》客座演唱
 - name: 橘庆太
   slug: tachibana-keita
   aliases:
@@ -1903,6 +2196,8 @@
     source: Wikimedia Commons File:Keita Tachibana SOS47 20201222.jpg · 警察庁 · CC BY 4.0
   avatar: /assets/img/people/tachibana-keita.jpg
   avatar_source: Wikimedia Commons File:Keita Tachibana SOS47 20201222.jpg · 警察庁 · CC BY 4.0
+  org: 歌手（w-inds.）
+  role: 音乐人（冈崎体育访谈提及）
 - name: 小林幸子
   slug: kobayashi-sachiko
   aliases:
@@ -1914,6 +2209,8 @@
     source: Wikimedia Commons File:Sachiko Kobayashi 2017 (35361318945).jpg · Tomohiro Ohtake · CC BY-SA 2.0
   avatar: /assets/img/people/kobayashi-sachiko.jpg
   avatar_source: Wikimedia Commons File:Sachiko Kobayashi 2017 (35361318945).jpg · Tomohiro Ohtake · CC BY-SA 2.0
+  org: 歌手
+  role: 《超梦的逆袭》主题曲《与风同行》演唱者
 - name: 大洞翔一
   slug: da-dong-xiang-yi
   portraits:
@@ -1923,8 +2220,20 @@
     post: 2020-03-01-interview-tpc-business-professionals
   avatar: /assets/img/people/da-dong-xiang-yi.jpg
   avatar_source: 株式会社ポケモン 採用情報 2020「Business Professionals」大洞翔一
+  credits_key: obora shoichi
+  org: 株式会社宝可梦
+  role: 执行役员／宣传企划部负责人
+  aliases:
+  - 大洞翔一
+  - Shoichi Obora
 - name: 今村啓太
   slug: jin-cun-qi-tai
+  credits_key: imamura keita
+  org: 株式会社宝可梦
+  role: 游戏制作协调（原经济产业省出身）
+  aliases:
+  - 今村啓太
+  - Keita Imamura
 - name: 川村元気
   slug: chuan-cun-yuan-qi
   kind: figure
@@ -1933,32 +2242,60 @@
   aliases:
   - 松本理恵
   - Rie Matsumoto
+  org: 动画监督
+  role: MV《GOTCHA!》监督
 - name: R.S.
   slug: r-s
+  org: GAME FREAK
+  role: 应届新人开发者（2024 官方招聘对谈受访者）
 - name: A.T.
   slug: a-t
+  org: GAME FREAK
+  role: 应届新人开发者（2024 官方招聘对谈受访者）
 - name: I.F.
   slug: i-f
+  org: GAME FREAK
+  role: 应届新人开发者（2024 官方招聘对谈受访者）
 - name: R.N.
   slug: r-n
+  org: GAME FREAK
+  role: 应届新人开发者（2024 官方招聘对谈受访者）
 - name: E.K.
   slug: e-k
+  org: GAME FREAK
+  role: UI 设计组长（《太阳·月亮》UI，官方招聘受访者）
 - name: K.N.
   slug: k-n
+  org: GAME FREAK
+  role: 3D 场景设计师（《Let's Go》场景组长，官方招聘受访者）
 - name: K.F.
   slug: k-f
+  org: GAME FREAK
+  role: 游戏策划／《Pokémon HOME》总监（官方招聘受访者）
 - name: K.O.
   slug: k-o
+  org: GAME FREAK
+  role: 开发二部系统程序员（官方招聘受访者）
 - name: 町田
   slug: ting-tian
+  org: 株式会社宝可梦
+  role: 开发制作部经理／艺术设计指导（2024 设计师对谈）
 - name: 李
   slug: li
+  org: 株式会社宝可梦
+  role: 品牌管理部经理／原创美术与卡牌艺术指导（2024 设计师对谈）
 - name: 川島
   slug: chuan-dao
+  org: 株式会社宝可梦
+  role: 卡牌事业统括部 赛事主视觉与空间设计师（2024 设计师对谈）
 - name: 永山
   slug: yong-shan
+  org: 株式会社宝可梦
+  role: 开发制作部 地图美术与 Local Acts 设计师（2024 设计师对谈）
 - name: 為藤
   slug: wei-teng
+  org: 株式会社宝可梦
+  role: 商品部 宝可梦中心原创商品设计师（2024 设计师对谈）
 - name: 村田佳奈子
   slug: murata-kanako
   aliases:
@@ -1972,6 +2309,8 @@
   avatar: /assets/img/people/murata-kanako.jpg
   avatar_source: ファミ通.com 2026-02-16『ぽこ あ ポケモン』開発インタビュー（サムネイル左から1人目）
   credits_key: kanako murata
+  org: 株式会社宝可梦
+  role: 制作人（《跳跃吧！鲤鱼王》《Pokémon Pokopia》）
 - name: 枝川拓人
   slug: edagawa-takuto
   aliases:
@@ -1985,6 +2324,8 @@
   avatar: /assets/img/people/edagawa-takuto.jpg
   avatar_source: ファミ通.com 2026-02-16『ぽこ あ ポケモン』開発インタビュー（サムネイル左から3人目）
   credits_key: edagawa takuto
+  org: 光荣特库摩游戏（ω-Force）
+  role: 《Pokémon Pokopia》首席总监
 - name: 绫野万里奈
   slug: ayano-marina
   aliases:
@@ -1998,6 +2339,8 @@
   avatar: /assets/img/people/ayano-marina.jpg
   avatar_source: ファミ通.com 2026-02-16『ぽこ あ ポケモン』開発インタビュー（サムネイル左から4人目）
   credits_key: ayano marina
+  org: 光荣特库摩游戏（ω-Force）
+  role: 《Pokémon Pokopia》美术总监
 - name: 髙山玲央名
   slug: gao-shan-ling-yang-ming
   portraits:
@@ -2010,6 +2353,12 @@
     post: 2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers
   avatar: /assets/img/people/gao-shan-ling-yang-ming.jpg
   avatar_source: CEDiL 講演者プロフィール（CEDEC 2023 セッション 2792）
+  credits_key: reona takayama
+  org: GAME FREAK
+  role: 研究开发部环境组／CI/CD 基础设施工程师
+  aliases:
+  - 髙山玲央名
+  - Reona Takayama
 - name: Alfredo Spadafina
   slug: alfredo-spadafina
   portraits:
@@ -2024,10 +2373,15 @@
   avatar: /assets/img/people/alfredo-spadafina.jpg
   avatar_source: CEDiL 講演者プロフィール（CEDEC 2026 セッション 3366）
   credits_key: alfredo spadafina
+  org: GAME FREAK
+  role: 基础技术部 图形程序团队组长
+  aliases:
+  - Alfredo Spadafina
 - name: 赤木达也
   slug: chi-mu-da-ye-2
   aliases:
   - 赤木達也
+  - Tatsuya Akagi
   portraits:
   - image: /assets/img/people/chi-mu-da-ye-2-2026-2745.jpg
     year: 2026
@@ -2039,10 +2393,13 @@
     post: 2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck
   avatar: /assets/img/people/chi-mu-da-ye-2.jpg
   avatar_source: CEDiL 講演者プロフィール（CEDEC 2026 セッション 3366）
+  org: GAME FREAK
+  role: 工作流部门总监（渲染与技术美术管线）
 - name: 寺田佑贵
   slug: si-tian-you-gui
   aliases:
   - 寺田佑貴
+  - Yuki Terada
   portraits:
   - image: /assets/img/people/si-tian-you-gui-2017.jpg
     year: 2017
@@ -2054,8 +2411,13 @@
     post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
   avatar: /assets/img/people/si-tian-you-gui.jpg
   avatar_source: 株式会社ポケモン 2017-05 员工座谈会（寺田佑贵）
+  credits_key: terada yuki
+  org: 株式会社宝可梦
+  role: 移动应用制作与数据战略（《Pokémon Sleep》企划）
 - name: T.T.
   slug: t-t
+  org: GAME FREAK
+  role: 原野系统与底层技术程序员（官方招聘受访者）
 - name: 古谷翔
   slug: gu-gu-xiang
   credits_key: furutani sho
@@ -2066,6 +2428,11 @@
     post: 2014-05-01-interview-tpc-youth-roundtable
   avatar: /assets/img/people/gu-gu-xiang.jpg
   avatar_source: 株式会社ポケモン 採用情報 2014 若手座談会（catch_img5）
+  org: 株式会社宝可梦
+  role: 制作人／游戏与移动应用统筹协调
+  aliases:
+  - 古谷翔
+  - Sho Furuya
 - name: 小岛彬
   slug: xiao-dao-bin
   portraits:
@@ -2075,15 +2442,27 @@
     post: 2017-05-10-interview-pokemon-recruit-passion
   avatar: /assets/img/people/xiao-dao-bin.jpg
   avatar_source: 株式会社ポケモン 2017-05 员工座谈会（小岛彬）
-- name: 的场昂树
+  credits_key: akira kojima
+  org: 株式会社宝可梦
+  role: 法人营业企划／东南亚市场拓展
+  aliases:
+  - 小島彬
+  - Akira Kojima
+- name: 的场昴树
   slug: de-chang-ang-shu
   portraits:
   - image: /assets/img/people/de-chang-ang-shu-2017.jpg
     year: 2017
-    source: 株式会社ポケモン 2017-05 员工座谈会（的场昂树）
+    source: 株式会社ポケモン 2017-05 员工座谈会（的场昴树）
     post: 2017-05-10-interview-pokemon-recruit-passion
   avatar: /assets/img/people/de-chang-ang-shu.jpg
-  avatar_source: 株式会社ポケモン 2017-05 员工座谈会（的场昂树）
+  avatar_source: 株式会社ポケモン 2017-05 员工座谈会（的场昴树）
+  aliases:
+  - 的場昴樹
+  - 的场昂树
+  - Koki Matoba
+  org: 株式会社宝可梦
+  role: 《Project VOLTAGE》立案与制作领队（原商品·宣传企划）
 - name: 髙草真生
   slug: gao-cao-zhen-sheng
   portraits:
@@ -2093,6 +2472,12 @@
     post: 2017-05-10-interview-pokemon-recruit-passion
   avatar: /assets/img/people/gao-cao-zhen-sheng.jpg
   avatar_source: 株式会社ポケモン 2017-05 员工座谈会（髙草真生）
+  credits_key: masao takakusa
+  org: 株式会社宝可梦
+  role: 游戏制作人·协调（《晶灿钻石·明亮珍珠》《阿尔宙斯》）
+  aliases:
+  - 髙草真生
+  - Masao Takakusa
 - name: 林祐衣
   slug: lin-you-yi
   portraits:
@@ -2102,6 +2487,12 @@
     post: 2017-05-10-interview-pokemon-recruit-passion
   avatar: /assets/img/people/lin-you-yi.jpg
   avatar_source: 株式会社ポケモン 2017-05 员工座谈会（林祐衣）
+  credits_key: hayashi yui
+  org: 株式会社宝可梦
+  role: 海外本地化与跨国发行统筹（《Pokémon UNITE》等）
+  aliases:
+  - 林祐衣
+  - Yui Hayashi
 - name: 阵内弘之
   slug: jinnai-hiroyuki
   aliases:
@@ -2119,12 +2510,15 @@
   avatar: /assets/img/people/jinnai-hiroyuki.jpg
   avatar_source: ファミ通.com 2018-03-30『名探偵ピカチュウ』開発陣インタビュー（プロフィール写真）
   credits_key: hiroyuki jinnai
+  org: Creatures
+  role: 董事／制作人·编剧（《宝可梦弹珠台》《名侦探皮卡丘》）
 - name: 森彰人
   slug: sen-zhang-ren
   credits_key: akito mori
   aliases:
   - 森昭人
   - Akito Mori
+  - 森彰人
   portraits:
   - image: /assets/img/people/sen-zhang-ren-2010.jpg
     year: 2010
@@ -2132,10 +2526,23 @@
     post: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto
   avatar: /assets/img/people/sen-zhang-ren.jpg
   avatar_source: Pokemon.com 2010-03-31 HGSS 开发者访谈 森彰人（Programming Lead）
+  org: GAME FREAK
+  role: 主程序员（《心金·魂银》程序组长）
 - name: 诸月纱保子
   slug: zhu-yue-sha-bao-zi
+  org: Pokémon Communications
+  role: 授权企划部经理
+  aliases:
+  - 諸月紗保子
+  - Sahoko Morozuki
 - name: 大日向俊
   slug: da-ri-xiang-jun
+  credits_key: ohinata shun
+  org: 株式会社宝可梦中心
+  role: 宝可梦中心东京店长
+  aliases:
+  - 大日向俊
+  - Shun Ohinata
 - name: 鹿瀬島英介
   slug: lu-lai-dao-ying-jie
   org: 株式会社宝可梦 执行役员
@@ -2168,6 +2575,12 @@
     post: 2014-05-01-interview-tpc-leaders-challenge
   avatar: /assets/img/people/fu-dao.jpg
   avatar_source: 株式会社ポケモン 採用情報 2014 リーダーズ（福嶋ゆかり）
+  credits_key: fukushima yukari
+  org: 株式会社宝可梦
+  role: 品牌管理部经理（世界观监修与品牌管理）
+  aliases:
+  - 福嶋ゆかり
+  - Yukari Fukushima
 - name: 大奈路まりな
   slug: da-nai-lu
   portraits:
@@ -2177,6 +2590,11 @@
     post: 2014-05-01-interview-tpc-youth-roundtable
   avatar: /assets/img/people/da-nai-lu.jpg
   avatar_source: 株式会社ポケモン 採用情報 2014 若手座談会（catch_img1）
+  org: 株式会社宝可梦
+  role: 商品部原创周边企划研发
+  aliases:
+  - 大奈路まりな
+  - Marina Onaro
 - name: 菅野隼人
   slug: jian-ye-sun-ren
   portraits:
@@ -2186,10 +2604,27 @@
     post: 2014-05-01-interview-tpc-youth-roundtable
   avatar: /assets/img/people/jian-ye-sun-ren.jpg
   avatar_source: 株式会社ポケモン 採用情報 2014 若手座談会「ポケモン→現実世界へ」（goal_img2）
+  org: 株式会社宝可梦
+  role: 人事部招聘与培训负责
+  aliases:
+  - 菅野隼人
+  - Hayato Kanno
 - name: 早川裕崇
   slug: zao-chuan-yu-chong
+  credits_key: hayakawa hirotaka
+  org: 株式会社宝可梦
+  role: 法务部知识产权与全球商标确权
+  aliases:
+  - 早川裕崇
+  - Hirotaka Hayakawa
 - name: 伊泽景胜
   slug: yi-ze-jing-sheng
+  credits_key: izawa kagekatsu
+  org: 株式会社宝可梦
+  role: 卡牌事业部 宝可梦卡牌统筹制作人
+  aliases:
+  - 伊澤景勝
+  - Kagekatsu Izawa
 - name: 小杉要
   slug: xiao-shan-yao
   portraits:
@@ -2199,8 +2634,20 @@
     post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
   avatar: /assets/img/people/xiao-shan-yao.jpg
   avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（前排中：小杉要）
+  credits_key: kaname kosugi
+  org: 株式会社宝可梦
+  role: 集团统括部／《Pokémon Sleep》制作人
+  aliases:
+  - 小杉要
+  - Kaname Kosugi
 - name: 吉原有香
   slug: ji-yuan-you-xiang
+  credits_key: yoshihara yuka
+  org: 株式会社宝可梦
+  role: 品牌管理部 衍生品监修与食品品质管理
+  aliases:
+  - 吉原有香
+  - Yuka Yoshihara
 - name: 须贺健人
   slug: xu-he-jian-ren
   portraits:
@@ -2210,6 +2657,12 @@
     post: 2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable
   avatar: /assets/img/people/xu-he-jian-ren.jpg
   avatar_source: GNN 2016-09-30《Pokémon GO》东京圆桌合影（左1：Niantic 须贺健人）
+  credits_key: kento suga
+  org: Niantic（原 Google）
+  role: 《Pokémon GO》立项推动与市场宣传制作
+  aliases:
+  - 須賀健人
+  - Kento Suga
 - name: 河合敬一
   slug: he-he-jing-yi
   portraits:
@@ -2219,9 +2672,19 @@
     post: 2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable
   avatar: /assets/img/people/he-he-jing-yi.jpg
   avatar_source: GNN 2016-09-30 Pokémon GO 东京圆桌：Niantic 产品本部长 河合敬一
+  org: Niantic
+  role: 《Pokémon GO》日本上线与服务器运营负责
+  aliases:
+  - 河合敬一
+  - Keiichi Kawai
 - name: 杉中克考
   slug: shan-zhong-ke-kao
   credits_key: katsunori suginaka
+  org: GAME FREAK
+  role: 剧本企划部门总监（《究极之日·究极之月》主编剧）
+  aliases:
+  - 杉中克考
+  - Katsunori Suginaka
 - name: 宫下尚生
   slug: miyashita-naoki
   aliases:
@@ -2235,6 +2698,8 @@
   avatar: /assets/img/people/miyashita-naoki.jpg
   avatar_source: ファミ通.com 2018-03-30『名探偵ピカチュウ』開発陣インタビュー（プロフィール写真）
   credits_key: miyashita naoki
+  org: Creatures
+  role: 创意总监／《名侦探皮卡丘》游戏总监
 - name: 须崎春树
   slug: xu-qi-chun-shu
   portraits:
@@ -2244,6 +2709,12 @@
     post: 2016-05-12-interview-inside-pokken-tournament-developers
   avatar: /assets/img/people/xu-qi-chun-shu.jpg
   avatar_source: INSIDE 2016-05-12《宝可拳》开发团队专访（右：须崎春树）
+  credits_key: haruki suzaki
+  org: 万代南梦宫工作室
+  role: 游戏总监（《宝可拳》《New 宝可梦随乐拍》）
+  aliases:
+  - 須崎春樹
+  - Haruki Suzaki
 - name: 田中宏和
   slug: tanaka-hirokazu
   credits_key: hirokazu tanaka
@@ -2254,11 +2725,24 @@
     post: 2021-11-08-interview-creatures-history-special-ishihara-tanaka
   avatar: /assets/img/people/tanaka-hirokazu.jpg
   avatar_source: Creatures 公司史特别访谈 2021：田中宏和（代表取締役会長／社長）
+  org: Creatures
+  role: 原代表取缔役社长·现任会长／作曲家
+  aliases:
+  - 田中宏和
+  - Hirokazu Tanaka
+  - Chip Tanaka
 - name: K.I.
   slug: k-i
+  org: GAME FREAK
+  role: 游戏程序员／总监（官方招聘受访者）
 - name: 谷博行
   slug: gu-bo-xing
   credits_key: hiroyuki tani
+  org: GAME FREAK
+  role: 企划部门总监（《剑·盾 扩展票》总监／《朱·紫》企划总监）
+  aliases:
+  - 谷博行
+  - Hiroyuki Tani
 - name: 玉田荘介
   slug: tamada-sosuke
   kind: staff
@@ -2277,7 +2761,6 @@
   - きなし あきら
 - name: 伊藤憲二郎
   slug: ito-kenijro
-  kind: staff
   credits_key: ito kenjiro
   aliases:
   - Kenjiro Ito
@@ -2295,6 +2778,8 @@
     year: 2026
     source: Gamer 2026-02-05《宝可乐园 关东》开业典礼致辞（Photo by 前川贵行）
     post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
+  org: 株式会社宝可梦／宝可乐园·关东
+  role: CBO 执行役员 兼 合同会社宝可乐园·关东会长
 - name: 大橋美紀子
   slug: oohashi-mikiko
   kind: staff
@@ -2327,13 +2812,8 @@
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
   avatar: /assets/img/people/fujiwara-motofumi.jpg
   avatar_source: ポケットモンスター図鑑 1996 P.141（藤原基史）
-- name: 松宮稔展
-  slug: matsumiya-toshinobu
-  kind: staff
-  credits_key: matsumiya toshinobu
-  aliases:
-  - Toshinobu Matsumiya
-  - まつみや としのぶ
+  org: GAME FREAK
+  role: 创始期图形美术主管（《绿宝石》首席美术师）
 - name: 冨永兼司
   slug: tominaga-kenji
   kind: staff
@@ -2818,11 +3298,12 @@
   - よしだ まや
 - name: 江尾可奈子
   slug: eo-kanako
-  kind: staff
   credits_key: eo kanako
   aliases:
   - Kanako Eo
   - えお かなこ
+  org: GAME FREAK
+  role: 图形设计师／宝可梦与卡牌插画设计
 - name: Suirei Okata
   slug: okata-suirei
   kind: staff
@@ -3001,12 +3482,6 @@
   credits_key: eodo lee
   aliases:
   - イ オド
-- name: Yoriomi Uego
-  slug: uego-yoriomi
-  kind: staff
-  credits_key: uego yoriomi
-  aliases:
-  - うえごう よりおみ
 - name: Souichi Yamamoto
   slug: yamamoto-soichi
   kind: staff
@@ -3031,18 +3506,23 @@
   aliases:
   - Emi Ando
   - あんどう えみ
-- name: 李ヒョンジョン
+- name: 李贤贞
   slug: hyunjung-lee
-  kind: staff
   credits_key: hyonjyon lee
   aliases:
+  - 李ヒョンジョン
   - 李贤贞
   - Lee HyunJung
   - HyonJyon Lee
   - Hyunjung Lee
   - HyunJung Lee
   - リ ヒョンジョン
+  - Hyonjyon Lee
+  - Hyun-Jung Lee
+  - い ひょんじょん
   bulbapedia: Lee HyunJung
+  org: GAME FREAK
+  role: 角色与宝可梦设计师（《黑·白》起参与系列美术）
 - name: Nagaaki Fukase
   slug: fukase-nagaaki
   kind: staff
@@ -3129,12 +3609,6 @@
   - Jirou Koga
   - こが じろう
   - こが じろうう
-- name: Shoichi Obora
-  slug: obora-shoichi
-  kind: staff
-  credits_key: obora shoichi
-  aliases:
-  - おおぼら しょういち
 - name: Nob Ogasawara
   slug: ogasawara-nob
   kind: staff
@@ -3503,14 +3977,16 @@
   aliases:
   - Emi Endō
   - えんどう えみ
-- name: 斉藤優史
+- name: 齐藤优史
   slug: saito-masafumi
-  kind: staff
   credits_key: masafumi saito
   aliases:
+  - 斉藤優史
   - Masafumi Saito
   - Masafumi Saitō
   - さいとう まさふみ
+  org: GAME FREAK
+  role: 《宝可梦 黑2·白2》企划总监
 - name: Koji Kawada
   slug: kawada-koji
   kind: staff
@@ -3864,11 +4340,12 @@
   - おおた ともみち
 - name: つるたさや
   slug: tsuruta-saya
-  kind: staff
   credits_key: saya tsuruta
   aliases:
   - Saya Tsuruta
   - つるた さや
+  org: 自由插画师
+  role: 宝可梦集换式卡牌公认插画师／宝可梦井盖画师
 - name: Hironori Ichibayashi
   slug: ichibayashi-hironori
   kind: staff
@@ -3883,12 +4360,13 @@
   - なかむら あきら
 - name: 伊藤博人
   slug: ito-hiroto
-  kind: staff
   credits_key: hiroto ito
   aliases:
   - Hiroto Ito
   - Hiroto Itō
   - いとう ひろと
+  org: GAME FREAK
+  role: 企划／《Let's Go》捕获与对战设计组长·《GIGA WRECKER》主创
 - name: Siyoung An
   slug: an-siyoung
   kind: staff
@@ -3915,6 +4393,7 @@
     post: 2021-12-27-interview-gamefreak-crosstalk-designer
   avatar: /assets/img/people/tochigi-haruka.jpg
   avatar_source: GAME FREAK 採用 Crosstalk「デザイナー対談」2021 member-ht
+  org: GAME FREAK
 - name: Masanori Kanamaru
   slug: kanamaru-masanori
   kind: staff
@@ -3958,12 +4437,6 @@
   credits_key: hitoshi okamoto
   aliases:
   - おかもと ひとし
-- name: Kai Munakata
-  slug: munakata-kai-2
-  kind: staff
-  credits_key: kai munakata
-  aliases:
-  - むなかた かい
 - name: Yutan Cheng
   slug: cheng-yutan
   kind: staff
@@ -4032,11 +4505,12 @@
   - やまうち ひろし
 - name: 三津原敏
   slug: mitsuhara-satoshi
-  kind: staff
   credits_key: mitsuhara satoshi
   aliases:
   - Satoshi Mitsuhara
   - みつはら さとし
+  org: HAL 研究所
+  role: 原社长／程序员（《宝可梦竞技场》等合作开发）
 - name: Junko Tamura
   slug: tamura-junko
   kind: staff
@@ -4163,12 +4637,6 @@
   credits_key: ito nobue
   aliases:
   - いとう のぶえ
-- name: Suguru Fukaya
-  slug: fukaya-suguru
-  kind: staff
-  credits_key: fukaya suguru
-  aliases:
-  - ふかや すぐる
 - name: Eunbi Jo
   slug: eunbi-jo
   kind: staff
@@ -4696,7 +5164,6 @@
   - リナ エメリッヒ
 - name: 川口孝司
   slug: kawaguchi-takashi
-  kind: staff
   credits_key: kawaguchi takashi
   aliases:
   - Takashi Kawaguchi
@@ -4708,17 +5175,13 @@
     post: 2000-07-01-interview-nom-2000-07-takashi-kawaguchi
   avatar: /assets/img/people/kawaguchi-takashi.jpg
   avatar_source: N.O.M 2000年7月号 任天堂广报室企画部部长 川口孝司
+  org: 任天堂
+  role: 初代《宝可梦》任天堂方制作人（原开发部）
 - name: Antoin Johnson
   slug: johnson-antoin
   kind: staff
   credits_key: antoin jonson
   aliases: []
-- name: Atsushi Watanabe
-  slug: watanabe-atsushi
-  kind: staff
-  credits_key: atsushi watanabe
-  aliases:
-  - わたなべ あつし
 - name: Yasuko Motoki
   slug: motoki-yasuko
   kind: staff
@@ -5086,12 +5549,6 @@
   credits_key: kutsuma sayaka
   aliases:
   - くつま さやか
-- name: Shun Onodera
-  slug: onodera-shun-2
-  kind: staff
-  credits_key: onodera shun
-  aliases:
-  - おのでら しゅん
 - name: Takuto Takabe
   slug: takabe-takuto
   kind: staff
@@ -5136,11 +5593,12 @@
   - たばた ななえ
 - name: 植松俊介
   slug: uematsu-shunsuke
-  kind: staff
   credits_key: shunsuke uematsu
   aliases:
   - Shunsuke Uematsu
   - うえまつ しゅんすけ
+  org: Creatures
+  role: 宝可梦 3D 美术主管／技术美术管线负责人
 - name: Tetsuya Nakajima
   slug: nakajima-tetsuya
   kind: staff
@@ -5452,12 +5910,6 @@
   aliases:
   - Yoji Asano
   - あさの ようじ
-- name: Katsuyoshi Irie
-  slug: irie-katsuyoshi
-  kind: staff
-  credits_key: irie katsuyoshi
-  aliases:
-  - いりえ かつよし
 - name: 大和聡
   slug: yamato-satoshi
   kind: staff
@@ -5482,10 +5934,10 @@
   - おおさわ とおる
 - name: 星野正昭
   slug: hoshino-masaaki
-  kind: staff
   credits_key: hoshino masaaki
   aliases:
   - Masaaki Hoshino
+  - ほしの まさあき
   portraits:
   - image: /assets/img/people/hoshino-masaaki-2015.jpg
     year: 2015
@@ -5509,6 +5961,8 @@
     post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1
   avatar: /assets/img/people/hoshino-masaaki.jpg
   avatar_source: ファミ通.com 2026-08-20《Pokémon Champions》制作人星野正昭专访
+  org: 株式会社宝可梦（原万代南梦宫工作室）
+  role: 《Pokémon Champions》制作人（原《宝可拳》总监）
 - name: Masahiko Ota
   slug: oota-masahiko
   kind: staff
@@ -5671,12 +6125,6 @@
   credits_key: hiro nakamura (NOA)
   aliases:
   - Hiro Nakamura
-- name: Hirotaka Hayakawa
-  slug: hayakawa-hirotaka
-  kind: staff
-  credits_key: hayakawa hirotaka
-  aliases:
-  - はやかわ ひろたか
 - name: Kensuke Arai
   slug: arai-kensuke
   kind: staff
@@ -5796,10 +6244,24 @@
   - いとう ゆうこ
 - name: 鸟居廉功
   slug: niao-ju-lian-gong
+  org: Creatures
+  role: 《宝可梦巡护员》系列核心开发
+  aliases:
+  - 鳥居廉功
 - name: 五十岚宽
   slug: wu-shi-lan-kuan
+  credits_key: hiroshi igarashi
+  org: Creatures
+  role: 《宝可梦巡护员》系列企划与地图设计
+  aliases:
+  - 五十嵐寛
+  - Hiroshi Igarashi
 - name: 渔康智
   slug: yu-kang-zhi
+  org: Creatures
+  role: 《宝可梦巡护员 光之轨迹》系统与通信设计
+  aliases:
+  - 漁康智
 - name: 上乡赖臣
   slug: shang-xiang-lai-chen
   portraits:
@@ -5809,6 +6271,12 @@
     post: 2023-03-01-interview-pokemon-center-president-kamigo-yamaoka
   avatar: /assets/img/people/shang-xiang-lai-chen.jpg
   avatar_source: 宝可梦中心社长专访 2023-03-01（左：代表取缔役社长上乡赖臣）
+  credits_key: uego yoriomi
+  org: 株式会社宝可梦中心
+  role: 代表取缔役社长
+  aliases:
+  - 上郷頼臣
+  - Yoriomi Uego
 - name: 山冈梢
   slug: shan-gang-shao
   portraits:
@@ -5818,8 +6286,20 @@
     post: 2023-03-01-interview-pokemon-center-president-kamigo-yamaoka
   avatar: /assets/img/people/shan-gang-shao.jpg
   avatar_source: 宝可梦中心社长专访 2023-03-01（右：执行役员山冈梢）
+  credits_key: kozue yamaoka
+  org: 株式会社宝可梦中心
+  role: 执行役员（线上商城运营统筹）
+  aliases:
+  - 山岡梢
+  - Kozue Yamaoka
 - name: 松宫稔展
   slug: song-gong-ren-zhan
+  credits_key: matsumiya toshinobu
+  org: GAME FREAK
+  role: 《宝可梦》系列核心剧本负责人（《黄》至《朱·紫》）
+  aliases:
+  - 松宮稔展
+  - Toshinobu Matsumiya
 - name: 中川翔子
   slug: nakagawa-shoko
   avatar: /assets/img/people/nakagawa-shoko.jpg
@@ -5833,10 +6313,22 @@
     year: 2018
     source: FUN'S PROJECT 2018-06-25 流行文化实验室对谈 · 中川翔子
     post: 2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design
+  org: 艺人／歌手／插画家
+  role: 《宝可梦》节目常驻主持与联动创作者
+  aliases:
+  - 中川翔子
+  - Shoko Nakagawa
 - name: D.N.
   slug: d-n
+  org: GAME FREAK
+  role: 场景程序员（官方招聘受访者）
 - name: 小川一美
   slug: ogawa-kazumi
+  org: GAME FREAK
+  role: 《GIGA WRECKER》开发成员
+  aliases:
+  - 小川一美
+  - Kazumi Ogawa
 - name: 吉田直树
   slug: ji-tian-zhi-shu
   aliases:
@@ -5849,6 +6341,8 @@
     post: 2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura
   avatar: /assets/img/people/ji-tian-zhi-shu.jpg
   avatar_source: 4Gamer 2010-09-03 CEDEC 2010 特别讲座（吉田直树）
+  org: 史克威尔艾尼克斯
+  role: 制作人·总监（CEDEC 2010 特别对谈主持）
 - name: 市村龙太郎
   slug: shi-cun-long-tai-lang
   aliases:
@@ -5861,6 +6355,8 @@
     post: 2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura
   avatar: /assets/img/people/shi-cun-long-tai-lang.jpg
   avatar_source: 4Gamer 2010-09-03 CEDEC 2010 特别讲座（市村龙太郎）
+  org: 史克威尔艾尼克斯（原）
+  role: 《勇者斗恶龙》系列制作人（CEDEC 2010 对谈嘉宾）
 - name: 有田满弘
   slug: you-tian-man-hong
   aliases:
@@ -5874,10 +6370,13 @@
     post: 2019-02-12-interview-jdn-arita-pokemon-card-illustrator
   avatar: /assets/img/people/you-tian-man-hong.jpg
   avatar_source: JDN 2019-02-12 宝可梦卡牌公认插画师有田满弘专访
+  org: 自由插画师
+  role: 宝可梦集换式卡牌初代公认插画师（绘制逾 550 张）
 - name: 那须基仁
   slug: na-xu-ji-ren
   aliases:
   - 那須基仁
+  - Motohito Nasu
   portraits:
   - image: /assets/img/people/na-xu-ji-ren-2019.jpg
     year: 2019
@@ -5885,14 +6384,20 @@
     post: 2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm
   avatar: /assets/img/people/na-xu-ji-ren.jpg
   avatar_source: CGWORLD 2019-08-29《超梦的逆袭 EVOLUTION》CGI 监修那须基仁专访
+  org: OLM Digital
+  role: 《超梦的逆袭 EVOLUTION》CGI 监修
 - name: 须藤秀希
   slug: xu-teng-xiu-xi
   aliases:
   - 須藤秀希
+  - Hideki Sudo
+  org: OLM Digital
+  role: 《超梦的逆袭 EVOLUTION》构图监修
 - name: 渡边敦
   slug: du-bian-dun
   aliases:
   - 渡辺敦
+  - Atsushi Watanabe
   portraits:
   - image: /assets/img/people/du-bian-dun-2023.jpg
     year: 2023
@@ -5900,10 +6405,14 @@
     post: 2023-03-24-interview-geeq-creatures-design-leader-watanabe
   avatar: /assets/img/people/du-bian-dun.jpg
   avatar_source: IMAGICA GEEQ 2023-03-24 Creatures 设计负责人访谈 · 图注「デザインリーダー渡辺敦（ワタナベ アツシ）氏」
+  credits_key: atsushi watanabe
+  org: Creatures
+  role: 动作团队设计负责人／3D 角色建模师
 - name: 半田佑马
   slug: ban-tian-you-ma
   aliases:
   - 半田佑馬
+  - Yuma Handa
   portraits:
   - image: /assets/img/people/ban-tian-you-ma-2025.jpg
     year: 2025
@@ -5911,6 +6420,9 @@
     post: 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards
   avatar: /assets/img/people/ban-tian-you-ma.jpg
   avatar_source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左3：半田佑马）
+  credits_key: handa yuma
+  org: DeNA
+  role: 视觉工程师／技术美术（《Pokémon TCG Pocket》）
 - name: 山本真史
   slug: shan-ben-zhen-shi
   portraits:
@@ -5920,10 +6432,16 @@
     post: 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards
   avatar: /assets/img/people/shan-ben-zhen-shi.jpg
   avatar_source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左1：山本真史）
+  org: DeNA
+  role: 图形工程师（《Pokémon TCG Pocket》）
+  aliases:
+  - 山本真史
+  - Masashi Yamamoto
 - name: 广田隆哉
   slug: guang-tian-long-zai
   aliases:
   - 廣田隆哉
+  - Takaya Hirota
   portraits:
   - image: /assets/img/people/guang-tian-long-zai-2025.jpg
     year: 2025
@@ -5931,10 +6449,14 @@
     post: 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards
   avatar: /assets/img/people/guang-tian-long-zai.jpg
   avatar_source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左2：广田隆哉）
+  credits_key: hirota takaya
+  org: DeNA
+  role: 技术美术（《Pokémon TCG Pocket》）
 - name: 长屋悟
   slug: zhang-wu-wu
   aliases:
   - 長屋悟
+  - Satoru Nagaya
   portraits:
   - image: /assets/img/people/zhang-wu-wu-2025.jpg
     year: 2025
@@ -5942,6 +6464,9 @@
     post: 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards
   avatar: /assets/img/people/zhang-wu-wu.jpg
   avatar_source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左4：长屋悟）
+  credits_key: nagaya satoru
+  org: Creatures
+  role: 美术开发部部长／高级艺术总监（宝可梦卡牌）
 - name: 藤原ヒロシ
   slug: fujiwara-hiroshi
   org: fragment design
@@ -5974,6 +6499,7 @@
     post: 2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design
   avatar: /assets/img/people/ono-tatsuya.jpg
   avatar_source: 虎ノ門広告祭 2026 登壇者紹介（大野達也）
+  credits_key: ono tatsuya
 - name: 小暮菜月
   slug: kogure-natsuki
   org: 博报堂 创意局／SIX
@@ -6021,10 +6547,16 @@
   - 齋藤 精一
 - name: 佐々木悠
   slug: zuo-mu-you
+  org: DeNA
+  role: 《宝可梦大师 EX》制作人
+  aliases:
+  - 佐佐木悠
+  - Yu Sasaki
 - name: 津田明子
   slug: jin-tian-ming-zi
   aliases:
   - Akiko Tsuda
+  - 津田明子
   portraits:
   - image: /assets/img/people/jin-tian-ming-zi-2021.jpg
     year: 2021
@@ -6032,6 +6564,9 @@
     post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
   avatar: /assets/img/people/jin-tian-ming-zi.jpg
   avatar_source: ファミ通.com 2021-07-17《Pokémon WONDER》企划负责人津田明子专访
+  credits_key: akiko tsuda
+  org: 株式会社宝可梦
+  role: 《Pokémon WONDER》企划负责人
 - name: 藤本海右
   slug: teng-ben-hai-you
   portraits:
@@ -6041,6 +6576,12 @@
     post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
   avatar: /assets/img/people/teng-ben-hai-you.jpg
   avatar_source: ファミ通.com 2021-07-17《Pokémon WONDER》主创专访（藤本海右）
+  credits_key: fujimoto kaiyu
+  org: 株式会社宝可梦
+  role: 《Pokémon WONDER》主创策划
+  aliases:
+  - 藤本海右
+  - Kaiyu Fujimoto
 - name: 中畑虎也
   slug: zhong-tian-hu-ye
   portraits:
@@ -6054,6 +6595,12 @@
     post: 2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata
   avatar: /assets/img/people/zhong-tian-hu-ye.jpg
   avatar_source: ファミ通.com 2024-11-20《Pokémon Sleep》一周年专访（中畑虎也）
+  credits_key: koya nakahata
+  org: SELECT BUTTON
+  role: 代表取缔役社长（《跳跃吧！鲤鱼王》《Pokémon Sleep》总监）
+  aliases:
+  - 中畑虎也
+  - Koya Nakahata
 - name: 塚田拓実
   slug: zhong-tian-tuo-shi
   portraits:
@@ -6063,6 +6610,11 @@
     post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
   avatar: /assets/img/people/zhong-tian-tuo-shi.jpg
   avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（后排左1：冢田拓实）
+  credits_key: takumi tsukada
+  org: SELECT BUTTON
+  role: 设计师／2D 动画师（《Pokémon Sleep》）
+  aliases:
+  - Takumi Tsukada
 - name: 宮川佳祐
   slug: gong-chuan-jia-you
   portraits:
@@ -6072,6 +6624,11 @@
     post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
   avatar: /assets/img/people/gong-chuan-jia-you.jpg
   avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（后排右：宫川佳祐）
+  credits_key: keisuke miyagawa
+  org: SELECT BUTTON
+  role: 客户端工程师（《Pokémon Sleep》）
+  aliases:
+  - Keisuke Miyagawa
 - name: 首藤まり江
   slug: shou-teng-jiang
   portraits:
@@ -6081,8 +6638,15 @@
     post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
   avatar: /assets/img/people/shou-teng-jiang.jpg
   avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（前排左：首藤まり江）
+  credits_key: marie shuto
+  org: 株式会社宝可梦
+  role: 《Pokémon Sleep》宝可梦睡脸图鉴内容企划
+  aliases:
+  - Marie Shuto
 - name: Chris Brown
   slug: chris-brown
+  org: The Pokémon Company International
+  role: 全球电竞与活动总监（WCS 2023 统筹）
 - name: Ayase
   slug: ayase
   portraits:
@@ -6092,6 +6656,8 @@
     post: 2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv
   avatar: /assets/img/people/ayase.jpg
   avatar_source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（右：Ayase）
+  org: YOASOBI
+  role: 音乐制作人·作曲（《朱·紫》1周年联动曲《Biri-Biri》）
 - name: ikura
   slug: ikura
   portraits:
@@ -6101,6 +6667,8 @@
     post: 2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv
   avatar: /assets/img/people/ikura.jpg
   avatar_source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（ikura）
+  org: YOASOBI
+  role: 主唱（《朱·紫》1周年联动曲《Biri-Biri》）
 - name: 武田绫乃
   slug: wu-tian-ling-nai
   portraits:
@@ -6110,6 +6678,11 @@
     post: 2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv
   avatar: /assets/img/people/wu-tian-ling-nai.jpg
   avatar_source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（武田绫乃）
+  org: 小说家
+  role: 《朱·紫》官方短篇小说《与你雨后初晴》作者
+  aliases:
+  - 武田綾乃
+  - Ayano Takeda
 - name: 青木森一
   slug: aoki-morikazu
   kind: staff
@@ -6126,15 +6699,17 @@
   aliases:
   - Tomoaki Oga
   - 大贺智章
-- name: 黒田英明
+- name: 黑田英明
   slug: kuroda-hideaki
-  kind: staff
   credits_key: hideaki kuroda
   pinned: true
   aliases:
+  - 黒田英明
   - Hideaki Kuroda
   - くろだ ひであき
   - 黑田英明
+  org: GAME FREAK
+  role: 作曲家（《X·Y》《ORAS》《太阳·月亮》音乐）
 - name: 橘田拓人
   slug: kitsuta-takuto
   kind: staff
@@ -6319,6 +6894,8 @@
   aliases:
   - 前川貴行
   - Takayuki Maekawa
+  org: 野生动物摄影师
+  role: 《宝可乐园·关东》官方生态视觉摄影师
 - name: 沟口烈
   slug: mizoguchi-retsu
   aliases:
@@ -6331,6 +6908,8 @@
     year: 2026
     source: Gamer 2026-02-05《宝可乐园 关东》开业典礼致辞（Photo by 前川贵行）
     post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
+  org: 读卖乐园／宝可乐园·关东
+  role: 读卖乐园社长 兼 合同会社宝可乐园·关东社长
 - name: 中村光一
   slug: nakamura-koichi
   aliases:
@@ -6347,6 +6926,9 @@
     post: 2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata
   avatar: /assets/img/people/nakamura-koichi.jpg
   avatar_source: 電ファミニコゲーマー 2016-03-07 不可思议的迷宫对谈（中村光一）
+  credits_key: koichi nakamura
+  org: Spike Chunsoft（原 Chunsoft）
+  role: 创始人·会长／《宝可梦不可思议迷宫》制作人
 - name: 小岛秀夫
   slug: kojima-hideo
   aliases:
@@ -6359,6 +6941,9 @@
     post: 1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
   avatar: /assets/img/people/kojima-hideo.jpg
   avatar_source: ゲーム批評 1996年7月号 三人鼎谈肖像（中：小岛秀夫）
+  credits_exclude: true
+  org: 小岛工作室（原 Konami）
+  role: 游戏监督（1996《游戏批评》与田尻智鼎谈嘉宾）
 - name: 串田理子
   slug: kushida-riko
   aliases:
@@ -6371,6 +6956,8 @@
     post: 1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets
   avatar: /assets/img/people/kushida-riko.jpg
   avatar_source: Arcade Game Magazine 1996年8月号 对谈肖像（右：串田理子）
+  org: 游戏撰稿人
+  role: 1996《Arcade Game Magazine》田尻智街机对谈嘉宾
 - name: 土屋润一郎
   slug: tsuchiya-junichiro
   aliases:
@@ -6383,6 +6970,9 @@
     post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
   avatar: /assets/img/people/tsuchiya-junichiro.jpg
   avatar_source: N.O.M 2000年6月号 小学馆 Production 土屋润一郎
+  credits_key: junichiro tsuchiya
+  org: 小学馆Production
+  role: 角色版权管理负责人（2000 N.O.M 专访）
 - name: 斋藤清美
   slug: saito-kiyomi
   aliases:
@@ -6395,6 +6985,8 @@
     post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
   avatar: /assets/img/people/saito-kiyomi.jpg
   avatar_source: N.O.M 2000年6月号 小学馆 Production 斋藤清美
+  org: 小学馆Production
+  role: 角色版权管理团队成员（2000 N.O.M 专访）
 - name: 伏见明音
   slug: fushimi-akane
   aliases:
@@ -6407,6 +6999,8 @@
     post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
   avatar: /assets/img/people/fushimi-akane.jpg
   avatar_source: N.O.M 2000年6月号 小学馆 Production 伏见あかね
+  org: 小学馆Production
+  role: 角色版权管理团队成员（2000 N.O.M 专访）
 - name: 清水朋子
   slug: shimizu-tomoko
   aliases:
@@ -6419,6 +7013,8 @@
     post: 2000-06-01-interview-nom-2000-06-media-factory-ptcg
   avatar: /assets/img/people/shimizu-tomoko.jpg
   avatar_source: N.O.M 2000年6月号 Media Factory 宝可梦卡牌事业部 清水朋子
+  org: Media Factory
+  role: 宝可梦集换式卡牌游戏事业部负责人（2000 N.O.M 专访）
 - name: 长田牧子
   slug: osada-makiko
   aliases:
@@ -6431,6 +7027,8 @@
     post: 2000-07-01-interview-nom-2000-07-pokemon-center-pr
   avatar: /assets/img/people/osada-makiko.jpg
   avatar_source: N.O.M 2000年7月号 宝可梦中心株式会社 长田牧子
+  org: 宝可梦中心株式会社
+  role: 公关负责人（2000 N.O.M 专访）
 - name: 村井由美子
   slug: murai-yumiko
   aliases:
@@ -6443,6 +7041,9 @@
     post: 2000-07-01-interview-nom-2000-07-pokemon-center-pr
   avatar: /assets/img/people/murai-yumiko.jpg
   avatar_source: N.O.M 2000年7月号 宝可梦中心株式会社 村井由美子
+  credits_key: murai yumiko
+  org: 宝可梦中心株式会社
+  role: 公关负责人（2000 N.O.M 专访）
 - name: Dimitrios Chamouratidis
   slug: dimitrios-chamouratidis
   aliases:
@@ -6454,6 +7055,9 @@
     post: 2003-12-24-interview-genius-sonority-2003-12-programmer
   avatar: /assets/img/people/dimitrios-chamouratidis.jpg
   avatar_source: Genius Sonority 官网 2003-12 员工专访（Dimitrios Chamouratidis）
+  credits_key: chamorachidis dimitrios
+  org: Genius Sonority
+  role: 开发部程序员（《宝可梦圆形竞技场》《XD》《对战革命》）
 - name: 保谷千佳
   slug: hoya-chika
   aliases:
@@ -6466,6 +7070,8 @@
     post: 2003-12-30-interview-genius-sonority-2003-12-graphic
   avatar: /assets/img/people/hoya-chika.jpg
   avatar_source: Genius Sonority 官网 2003-12 员工专访（保谷千佳）
+  org: Genius Sonority
+  role: 开发部 CG 设计师（《宝可梦圆形竞技场》）
 - name: 青海亮太
   slug: aomi-ryota
   aliases:
@@ -6478,6 +7084,9 @@
     post: 2003-12-30-interview-genius-sonority-2003-12-planning
   avatar: /assets/img/people/aomi-ryota.jpg
   avatar_source: Genius Sonority 官网 2003-12 员工专访（青海亮太）
+  credits_key: aomi ryota
+  org: Genius Sonority
+  role: 企划室策划（《宝可梦圆形竞技场》《XD》）
 - name: 横山志织
   slug: yokoyama-shiori
   aliases:
@@ -6490,6 +7099,9 @@
     post: 2003-12-30-interview-genius-sonority-2003-12-secretary
   avatar: /assets/img/people/yokoyama-shiori.jpg
   avatar_source: Genius Sonority 官网 2003-12 员工专访（横山志织）
+  credits_key: shiori yokoyama
+  org: Genius Sonority
+  role: 总务部职员（《宝可梦圆形竞技场》后台支撑）
 - name: 齐藤正刚
   slug: saito-masataka
   aliases:
@@ -6502,6 +7114,9 @@
     post: 2004-02-25-interview-genius-sonority-2004-02-masataka-saito
   avatar: /assets/img/people/saito-masataka.jpg
   avatar_source: Genius Sonority 官网 2004-02 员工专访（齐藤正刚）
+  credits_key: masataka saito
+  org: Genius Sonority
+  role: 开发部音效设计师（《圆形竞技场》至《打字冒险》）
 - name: 原田胜弘
   slug: harada-katsuhiro
   aliases:
@@ -6514,6 +7129,8 @@
     post: 2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino
   avatar: /assets/img/people/harada-katsuhiro.jpg
   avatar_source: 4Gamer 2015-02-16 JAEPO 2015《宝可拳》专访（左：原田胜弘）
+  org: 万代南梦宫娱乐
+  role: 《铁拳》系列制作人／《宝可拳》联合制作人
 - name: 相场大佑
   slug: aiba-daisuke
   aliases:
@@ -6526,6 +7143,8 @@
     post: 2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology
   avatar: /assets/img/people/aiba-daisuke.jpg
   avatar_source: 宝可梦企业专栏 2021-05-11《宝可梦化石博物馆》相场大佑
+  org: 北海道三笠市立博物馆
+  role: 主任研究员（《宝可梦化石博物馆》企划发起人）
 - name: 香川爱生
   slug: kagawa-manao
   aliases:
@@ -6542,3 +7161,135 @@
     post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1
   avatar: /assets/img/people/kagawa-manao.jpg
   avatar_source: '@DIME 2026-07-17《Pokémon Champions》对谈前篇（香川爱生）'
+  org: 日本将棋联盟
+  role: 女流四段棋士（《Pokémon Champions》@DIME 对谈嘉宾）
+- name: 糸井重里
+  slug: itoi-shigesato
+  aliases:
+  - 糸井重里
+  - Shigesato Itoi
+  org: 株式会社ほぼ日
+  role: 社长／文案撰稿人（《MOTHER》系列生父）
+- name: 元宫秀介
+  slug: motomiya-shusuke
+  aliases:
+  - 元宮秀介
+  - Shusuke Motomiya
+  org: One-Up
+  role: 代表（宝可梦官方图鉴与攻略主编）
+- name: 佐佐木涉
+  slug: sasaki-wataru
+  aliases:
+  - 佐々木渉
+  - Wataru Sasaki
+  org: Crypton Future Media
+  role: 初音未来企划制作人（Project VOLTAGE 联合统筹）
+- name: 小宫智和
+  slug: komiya-tomokazu
+  credits_key: komiya tomokazu
+  aliases:
+  - こみやトモカズ
+  - Tomokazu Komiya
+  org: 自由插画师
+  role: 宝可梦集换式卡牌公认插画师
+- name: 齐藤光辉
+  slug: saito-kouki
+  credits_key: koki saito
+  aliases:
+  - 斉藤コーキ
+  - 齐藤Kouki
+  - Kouki Saitou
+  org: 自由插画师
+  role: 宝可梦集换式卡牌公认插画师
+- name: 斋藤直葵
+  slug: saito-naoki
+  credits_key: naoki saito
+  aliases:
+  - さいとうなおき
+  - Naoki Saito
+  org: 自由插画师
+  role: 宝可梦集换式卡牌公认插画师
+- name: 川村久仁美
+  slug: kawamura-kunimi
+  credits_key: kawamura kunimi
+  aliases:
+  - 川村久仁美
+  - Kunimi Kawamura
+  org: 株式会社宝可梦
+  role: 开发管理部部长／游戏制作与开发总监修
+- name: 姬野影丸
+  slug: himeno-kagemaru
+  credits_key: himeno kagemaru
+  aliases:
+  - 姫野かげまる
+  - Kagemaru Himeno
+  org: 自由插画师
+  role: 宝可梦集换式卡牌初代公认插画师
+- name: 山下清悟
+  slug: yamashita-shingo
+  aliases:
+  - 山下清悟
+  - Shingo Yamashita
+  org: 动画监督／Studio Colorido
+  role: 《薄明之翼》《POKÉTOON》监督
+- name: 大山功一
+  slug: oyama-koichi
+  credits_key: koichi oyama
+  aliases:
+  - 大山功一
+  - Kouichi Ooyama
+  org: Creatures（原）
+  role: 创始成员／初代宝可梦集换式卡牌游戏设计
+- name: 渡部恭己
+  slug: watanabe-yasuki
+  credits_key: watanabe yasuki
+  aliases:
+  - 渡部恭己
+  - Yasuki Watanabe
+  org: Creatures（原）
+  role: 3D 建模负责人（《宝可梦对战革命》《宝可乐园Wii》）
+- name: 中野悟史
+  slug: nakano-satoshi
+  aliases:
+  - 中野悟史
+  - Satoshi Nakano
+  org: 动画师
+  role: TV动画《宝可梦 太阳＆月亮》总作画监督
+- name: 富田裕介
+  slug: tomita-yusuke
+  aliases:
+  - 富田裕介
+  - Yusuke Tomita
+  org: 株式会社宝可梦
+  role: 法务部门律师（知识产权与国际法务）
+  credits_key: tomita yusuke
+- name: 落合阳一
+  slug: ochiai-yoichi
+  aliases:
+  - 落合陽一
+  - Yoichi Ochiai
+  org: 筑波大学／媒体艺术家
+  role: 准教授（《SWITCH》25周年对谈嘉宾）
+- name: 长岛敦
+  slug: nagashima-atsushi
+  credits_key: atsushi nagashima
+  aliases:
+  - 長島敦
+  - Atsushi Nagashima
+  org: Creatures
+  role: 宝可梦集换式卡牌游戏总监
+- name: 近藤孝直
+  slug: kondo-takanao
+  credits_key: kondo takanao
+  aliases:
+  - 近藤孝直
+  - Takanao Kondo
+  org: 株式会社宝可梦
+  role: 宣传负责
+- name: 铃木庆一
+  slug: suzuki-keiichi
+  aliases:
+  - 鈴木慶一
+  - Keiichi Suzuki
+  org: Moonriders / 音乐人
+  role: 作曲家（《MOTHER》系列音乐）

@@ -25,6 +25,16 @@ module PokeAmice
         [record['slug'], identity]
       end
     end
+
+    # Keep Jekyll::Document indexes outside site.data so Liquid drops do not
+    # carry live document arrays inside site.data on every page render.
+    def self.store_index(site, index)
+      @indexes = { site.object_id => index }
+    end
+
+    def self.index_for(site)
+      (@indexes || {})[site.object_id] || {}
+    end
   end
 
   module PersonIdentityFilters
@@ -41,6 +51,24 @@ module PokeAmice
 
       # Portraits of characters/cited figures can still appear without a profile link.
       Array(data['people']).find { |record| record['name'] == value }
+    end
+
+    def person_posts(name)
+      (PokeAmice::PersonIdentity.index_for(@context.registers[:site])[:posts] || {})[name] || []
+    end
+
+    def person_mentions(name)
+      (PokeAmice::PersonIdentity.index_for(@context.registers[:site])[:mentions] || {})[name] || []
+    end
+
+    def person_quotes(name)
+      (@context.registers[:site].data['person_quotes'] || {})[name] || []
+    end
+
+    def post_by_stem(stem)
+      return nil if stem.nil? || stem.to_s.empty?
+
+      (PokeAmice::PersonIdentity.index_for(@context.registers[:site])[:stems] || {})[stem.to_s]
     end
 
     # Staff rolls are generated HTML. Enrich their existing links at render time
@@ -65,9 +93,50 @@ class PersonIdentityGenerator < Jekyll::Generator
   def generate(site)
     site.data['person_identities'] = PokeAmice::PersonIdentity.records(site)
     site.data['person_records'] = Array(site.data['people']).to_h { |record| [record['slug'], record] }
+    site.data['person_profiles'] = Array(site.data['people_profiles']).to_h { |record| [record['slug'], record] }
+    site.data['credits_games_by_slug'] = Array(site.data['credits_games']).to_h { |record| [record['slug'], record] }
+    site.data['works_by_name'] = Array(site.data['works']).to_h { |record| [record['name'], record] }
     site.data['person_identity_aliases'] = {}
     site.data['person_identities'].each do |slug, identity|
       identity['aliases'].each { |name| site.data['person_identity_aliases'][name] ||= slug }
+    end
+
+    posts_by_stem = {}
+    posts_by_person = Hash.new { |hash, key| hash[key] = [] }
+    mentions_by_person = Hash.new { |hash, key| hash[key] = [] }
+    docs = site.respond_to?(:posts) && site.posts ? Array(site.posts.docs) : []
+    docs.reverse_each do |post|
+      stem = File.basename(post.path.to_s, File.extname(post.path.to_s))
+      posts_by_stem[stem] = post unless stem.empty?
+      entities = post.data['entities']
+      if entities.is_a?(Hash)
+        Array(entities['people']).uniq.each { |name| posts_by_person[name] << post }
+      end
+      mentions = post.data['mentions']
+      if mentions.is_a?(Hash)
+        Array(mentions['people']).uniq.each { |name| mentions_by_person[name] << post }
+      end
+    end
+    posts_by_person.default_proc = nil
+    mentions_by_person.default_proc = nil
+    PokeAmice::PersonIdentity.store_index(
+      site,
+      stems: posts_by_stem,
+      posts: posts_by_person,
+      mentions: mentions_by_person
+    )
+
+    quotes_by_speaker = Hash.new { |hash, key| hash[key] = [] }
+    raw_quotes = site.data['quotes']
+    Array(raw_quotes.is_a?(Hash) ? raw_quotes['quotes'] : raw_quotes).each_with_index do |quote, idx|
+      speaker = quote['speaker']
+      next if speaker.nil? || speaker.empty?
+
+      post = posts_by_stem[quote['post'].to_s]
+      quotes_by_speaker[speaker] << [quote['score'].to_i, idx, quote.merge('post_url' => post&.url)]
+    end
+    site.data['person_quotes'] = quotes_by_speaker.transform_values do |items|
+      items.sort_by { |score, idx, _| [-score, idx] }.map(&:last)
     end
   end
 end

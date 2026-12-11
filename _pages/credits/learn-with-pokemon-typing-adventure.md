@@ -101,7 +101,7 @@ gf_count: 7
 <section class="credits__section">
 <h3>Sound Effects<span class="credits__zh-role">（音效）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Masataka Saito</li>
+<li class="credits__name"><a href="/people/saito-masataka/">Masataka Saito</a></li>
 <li class="credits__name">Kiyoto Ohtani</li>
 </ul></section>
 <section class="credits__section">
@@ -117,7 +117,7 @@ gf_count: 7
 <section class="credits__section">
 <h3>Character Design<span class="credits__zh-role">（角色设计）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouki Saitou <small>斉藤コーキ</small></li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saitou</a> <small>斉藤コーキ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Games Original DirectorJP / Pokémon Games Original DirectorEU<span class="credits__zh-role">（游戏原作 DirectorJP / 宝可梦游戏原作 DirectorEU）</span><span class="credits__ja-role">Games Original Director</span></h3>

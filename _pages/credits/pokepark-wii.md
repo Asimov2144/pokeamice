@@ -20,7 +20,7 @@ gf_count: 18
 <li class="credits__name">Yota Hirano <small>ひらの ようた</small></li>
 <li class="credits__name">Kazuyoshi Isari <small>いさり かずよし</small></li>
 <li class="credits__name">Norihide Okamura <small>おかむら のりひで</small></li>
-<li class="credits__name">Yasuki Watanabe <small>わたなべ やすき</small></li>
+<li class="credits__name"><a href="/people/watanabe-yasuki/">Yasuki Watanabe</a> <small>わたなべ やすき</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Scenario<span class="credits__zh-role">（剧本）</span><span class="credits__ja-role">シナリオ</span></h3>
@@ -54,7 +54,7 @@ gf_count: 18
 <section class="credits__section">
 <h3>Technical Support<span class="credits__zh-role">（技术支持）</span><span class="credits__ja-role">テクニカルサポート</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Hiroyuki Ogasawara <small>おがさわら ひろゆき</small></li>
+<li class="credits__name"><a href="/people/ogasawara-yutaka/">Hiroyuki Ogasawara</a> <small>おがさわら ひろゆき</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Graphic Director<span class="credits__zh-role">（图形总监）</span><span class="credits__ja-role">グラフィックディレクション</span></h3>
@@ -101,7 +101,7 @@ gf_count: 18
 <section class="credits__section">
 <h3>Technical Support<span class="credits__zh-role">（技术支持）</span><span class="credits__ja-role">テクニカルサポート</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Rie Takeuchi <small>たけうち りえ</small></li>
+<li class="credits__name"><a href="/people/takeuchi-atsushi/">Rie Takeuchi</a> <small>たけうち りえ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Sound Direction<span class="credits__zh-role">（音响指导）</span><span class="credits__ja-role">サウンドディレクション</span></h3>
@@ -489,7 +489,7 @@ gf_count: 18
 <section class="credits__section">
 <h3>Supervisor<span class="credits__zh-role">（监修）</span><span class="credits__ja-role">スーパーバイザー</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Production Management<span class="credits__zh-role">（制作管理）</span><span class="credits__ja-role">プロダクションマネジメント</span></h3>
@@ -500,7 +500,7 @@ gf_count: 18
 <section class="credits__section">
 <h3>Development Producers<span class="credits__zh-role">（开发制作人）</span><span class="credits__ja-role">かいはつプロデューサー</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 <li class="credits__name"><a href="/people/yamagami-hitoshi/">Hitoshi Yamagami</a> <small>山上仁志 · やまがみ ひとし</small></li>
 </ul></section>
 <section class="credits__section">
