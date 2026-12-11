@@ -1,0 +1,9 @@
+{
+ "model": "qwen3.8-max",
+ "seconds": 94.1,
+ "image_tokens": 7178,
+ "completion_tokens": 1272,
+ "finish": "stop",
+ "file": "P09",
+ "image_md5": "66d4abb4adee8504551a5ee7291b5900"
+}

@@ -1,6 +1,3 @@
-# 每篇文章的图鉴条目：提到的宝可梦 / 作品 / 地点 / 人（带段号），一两条带段号的观察，与别的文章的关系。
-# 由 tools/build-post-lore.py 生成（规则 + DeepSeek，data/post_lore/<id>.json 是单篇的原件，可手改）。
-# 表：宝可梦写法 2026-09-23 / 旅图地点 2026-09-23
 1996-04-05-scan-shodai-zukan-1996-pokemon-journal:
   facets:
     people:
@@ -405,6 +402,84 @@
       slug: gold-silver
   id: scan-game-kaigi-1997-09-gamefreak-roundtable
   observations: []
+1997-09-30-scan-famimaga64-1997-11-tajiri-interview:
+  facets:
+    people:
+    - name: 裕木奈江
+      role: speaker
+    - name: 田尻智
+      role: speaker
+      slug: tajiri-satoshi
+    - name: 宫本茂
+      role: mentioned
+      slug: miyamoto-shigeru
+    - name: 本乡好尾
+      role: mentioned
+    - name: 糸井重里
+      role: mentioned
+    - name: 尤里·盖勒
+      role: mentioned
+    places:
+    - name: 常青森林
+      what: 皮卡丘栖息地
+      world: game
+    - name: 玉虹市游戏城
+      what: 兑换多边兽处
+      world: game
+    - name: 南美洲
+      what: 梦幻栖息地
+      world: real
+    - name: 东京多摩地区
+      what: 田尻智成长地
+      world: real
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 小火龙
+      ndex: 4
+    - name: 杰尼龟
+      ndex: 7
+    - name: 铁甲蛹
+      ndex: 11
+    - name: 铁壳蛹
+      ndex: 14
+    - name: 皮卡丘
+      ndex: 25
+    - name: 蚊香君
+      ndex: 61
+    - name: 勇基拉
+      ndex: 64
+    - name: 小拳石
+      ndex: 74
+    - name: 呆壳兽
+      ndex: 80
+    - name: 卡拉卡拉
+      ndex: 104
+    - name: 百变怪
+      ndex: 132
+    - name: 多边兽
+      ndex: 137
+    - name: 卡比兽
+      ndex: 143
+    - name: 急冻鸟
+      ndex: 144
+    - name: 梦幻
+      ndex: 151
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 大家的声音！皮卡丘
+      slug: hey-you-pikachu
+    - name: 俄罗斯方块
+      slug: null
+  id: scan-famimaga64-1997-11-tajiri-interview
+  observations:
+  - seg: 9
+    text: N64版名为《皮卡丘你好吗》，以151只中人气最高的皮卡丘为主角，画面为全3D多边形。
+  - seg: 120
+    text: 原想做每人森林地形与野生分布各异，技术难实现，与宫本茂商量后改为按GB机身颜色分红绿版。
 1997-10-16-interview-gamefreak-official-red-green-staff:
   facets:
     people:

@@ -1,6 +1,6 @@
 ---
 layout: interview-editorial
-title: "[访谈翻译] 首藤刚志动画创作手记 第190回：或者说番外篇　再次为休载道歉……然后"
+title: "[访谈翻译] 首藤刚志动画创作手记 第190回：或者说番外篇 再次为休载致歉……以及"
 original_title: 第190回　というか番外編　休載のお詫び再び……そして
 date: '2009-07-15'
 era: 2007–2010 · DS & Worldwide / 全球拓荒时代
@@ -25,6 +25,9 @@ tags:
 - "不知战争的孩子们"
 - "休载致歉"
 archive_type: interview_translation
+workflow:
+  translation: manual-proofread
+  proofreading: manual-verified
 source:
   title: WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第190回
   url: http://www.style.fm/as/05_column/shudo190.shtml
@@ -32,8 +35,8 @@ source:
   source_type: official_web
 original_link: http://www.style.fm/as/05_column/shudo190.shtml
 original_lang: ja
-summary: "番外篇，先为再次休载道歉并说明身体状况。随后谈到一位读者通过アニメスタイル来信，就《洛奇亚爆诞》片名中的“爆诞”一词提出意见，首藤回应自己不知战争，对广岛、长崎的事只是偶尔思考几分钟。"
-lead: 靠着每日在医院静脉输液维持生机的首藤刚志，在病榻上收到了一封来自广岛核爆幸存者后代的读者来信。信中虽然安慰他“别为造出‘爆诞’一词过度自责”，却也道出了令人胆寒的社会现实：在东京，年轻一代对原爆历史早已茫然反问“那是啥？”首藤怀着复杂的刺痛感，写下了这篇令人深思的番外心声。
+summary: "本回作为番外篇，首藤刚志先为接连休载致歉，坦言因食欲全无正频繁往返医院输液。随后谈及一位据推测为核爆间接幸存者后代的读者通过WEB Anime Style来信，劝慰他不必为《洛奇亚爆诞》片名中的“爆诞”一词自责，却也道出东京年轻人对广岛、长崎原爆已然陌生的现实；首藤由此在字里行间品出淡淡的无奈，反躬自省自己这位“不知战争的孩子们”的处境。"
+lead: "因食欲全无而频繁往返医院输液的首藤刚志，在再次致歉休载的番外篇里，收到了一封通过WEB Anime Style转交的读者来信。这位疑似核爆间接幸存者后代的读者宽慰他不必为《洛奇亚爆诞》片名中的“爆诞”一词过度自责，却也提到如今在东京谈起广岛、长崎与原子弹，许多人的反应已是“那是什么？”。面对信中温和的劝慰，首藤却隐约读出一丝近乎放弃的无奈，也为自己终究只是“不知战争的孩子们”之一而久久思索。"
 entities:
   people:
   - 首藤刚志
@@ -46,75 +49,75 @@ parallel_items:
 - type: heading
   level: 2
   original: 第190回　というか番外編　休載のお詫び再び……そして
-  translation: "第190回　或者说番外篇　再次为休载道歉……然后"
+  translation: "第190回 或者说番外篇 再次为休载致歉……以及"
 - type: paragraph
   original: このコラムの再開を約束しながら、またまた休載が続き申し訳ありません。
-  translation: "明明约好了恢复这个专栏，却又接连休载，很抱歉。"
+  translation: "明明约好了恢复连载，却又接连休载，实在万分抱歉。"
 - type: paragraph
   original: 体調が悪く、かといって入院するほど緊急を要する重病でもないらしく（もっとも入院すればかえって気がめいるのも確かです）、食欲ゼロで、点滴のため通院している現状です。
-  translation: "身体状况不好，但似乎也没有到需要住院的紧急重病的程度（不过住院的话反而心情更低落也是确实的），食欲为零，现状是为了打点滴而去医院。"
+  translation: "近来身体抱恙，倒好像也没重到非得紧急住院的地步（话虽如此，真住进医院反而更让人心情压抑也是事实），如今食欲全无，只能靠往返医院打点滴度日。"
 - type: paragraph
   original: 元気になるまで、今しばらくお待ちいただければ幸いです。
-  translation: "到恢复精神为止，如果能再稍等一会儿，我会很高兴。"
+  translation: "在我恢复元气之前，若蒙各位再稍候片刻，不胜感激。"
 - type: heading
   level: 3
   original: ""
-  translation: "读者来信，与“爆诞”这个词"
+  translation: "读者来信，与“爆诞”一词"
 - type: paragraph
   original: 先日、アニメスタイル付で、ある方から「爆誕」という言葉についてのご意見をいただきました。
-  translation: "前几天，通过アニメスタイル，收到了某位关于“爆诞”这个词的意见。"
+  translation: "前些日子，有一位读者通过WEB Anime Style转交来信，就“爆诞”一词谈了谈自己的看法。"
 - type: paragraph
   original: 間接被爆者ともいえる方から生まれた方のお子さんのようです。
-  translation: "似乎是由可以说是间接被爆者的人所生的人的孩子。"
+  translation: "来信者似乎是一位堪称“间接被爆者”之人的子女所生的孩子。"
 - type: paragraph
   original: 「爆誕」という言葉から体内被曝をイメージするのは意識しすぎだからあまり気にしないでください……ただの派手好みの題名としか思っていませんから……という内容でした。
-  translation: "内容是：从“爆诞”这个词联想到体内被爆是太过在意了，请不要太放在心上……我只是认为这是个喜欢华丽的标题……"
+  translation: "信中写道：从“爆诞”一词联想到体内被爆，未免想得太多了，请别太介意……我只当它是个图个响亮的片名罢了……"
 - type: paragraph
   original: そうかもしれません。
-  translation: "也许是这样。"
+  translation: "或许真是如此吧。"
 - type: paragraph
   original: 僕だって、原爆どころか戦争も知りません。
-  translation: "我也是，别说原子弹了，连战争都不知道。"
+  translation: "连我自己，别说原子弹，就连战争也一无所知。"
 - type: paragraph
   original: 夏のある日、ふと、広島、長崎で起きた見ず知らずのことに、ほんの数分間思いをめぐらせるにすぎません。
-  translation: "夏天的某一天，只是忽然对在广岛、长崎发生的素不相识的事，思考短短几分钟而已。"
+  translation: "不过是在夏日的某一天，偶有片刻，对广岛、长崎曾发生过的、素未谋面的往事，短短默想上几分钟罢了。"
 - type: paragraph
   original: その方も書かれていましたが、今東京で、広島、長崎、原爆のことを知らせようとしても「なに？　それ？」という反応が多いそうです。
-  translation: "那位也写了，现在在东京，想让人知道广岛、长崎、原子弹的事，似乎很多反应是“什么？那个？”。"
+  translation: "那位读者也在信中提到，如今在东京，即便想向人提起广岛、长崎和原子弹的事，收到的反应大多也只是“啊？那是什么？”。"
 - type: paragraph
   original: なんだかんだ言ったところで、僕もその１人なんですよね。
-  translation: "说来说去，我也是其中之一啊。"
+  translation: "说来说去，我自己不也正是其中一员嘛。"
 - type: paragraph
   original: 「爆誕」という言葉を使ったご自分や、スタッフを責めないでください……と、その方の文章は結ばれていました。
-  translation: "那位的文章以“请不要责备使用了‘爆诞’这个词的您自己和工作人员……”作结。"
+  translation: "“请不要责怪使用了‘爆诞’一词的您自己，也不要责怪工作人员……”——那封信便是以这样一句话作结的。"
 - type: heading
   level: 3
   original: ""
   translation: "历史的风化与“不知战争的孩子们”"
 - type: paragraph
   original: この方の文面どおり、僕は受け取っていいのでしょうか。
-  translation: "我可以照这位的文面来接受吗？"
+  translation: "我真的可以照着字面意思，去接受这番话吗？"
 - type: paragraph
   original: この方の真意は文面どおりなのでしょうか。
-  translation: "这位的真意，是文面所写的那样吗？"
+  translation: "这位来信者的真意，果真如字面所写的那样吗？"
 - type: paragraph
   original: なんだか、あきらめのようなものを感じるのは僕だけでしょうか？
-  translation: "不知为何，感觉到类似放弃的东西的，只有我吗？"
+  translation: "字里行间透出的那股近乎放弃的无奈，难道只有我一个人感觉到了吗？"
 - type: paragraph
   original: 気がつけばお隣の国は、原爆とミサイルをちらつかせています。
-  translation: "回过神来，邻国正在晃动着原子弹和导弹。"
+  translation: "回过神来，隔壁的邻国正不时亮出核弹与导弹相威胁。"
 - type: paragraph
   original: もっとも、そのことに僕だって１週間に１度、ほんの数分、思いを巡らせるだけなのですが……。
-  translation: "不过，对这件事，我也只是一周一次，思考短短几分钟而已……"
+  translation: "话虽如此，对于这件事，我自己也不过是每周想上一次、短短几分钟罢了……"
 - type: paragraph
   original: 「戦争を知らない子供たち」の一員である僕は、世界中で一番幸せな一生を送れる人間なのかもしれません。
-  translation: "作为“不知战争的孩子们”的一员，我也许是能度过全世界最幸福的一生的人。"
+  translation: "身为“不知战争的孩子们”中的一员，我或许正是这世上能度过最幸福一生的人吧。"
 - type: paragraph
   original: 今回は、これで失礼させていただきます。
-  translation: "这一回，就此失陪。"
+  translation: "这一回，便就此告辞了。"
 - type: paragraph
   original: 申し訳ありません。
-  translation: "很抱歉。"
+  translation: "深表歉意。"
 ---
 
 {%- comment -%}

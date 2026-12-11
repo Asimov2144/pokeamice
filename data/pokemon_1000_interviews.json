@@ -36009,5 +36009,44 @@
     "status": "imported",
     "era_skin": "2017",
     "content_tier": "verbatim_bilingual"
+  },
+  {
+    "id": "PKMN-1685",
+    "title": "ファミマガ64 1997：田尻智独占专访——《宝可梦2》开发秘话、红绿设计原点与《皮卡丘你好吗》初公开",
+    "original_title": "第2次『ポケモン』ビッグウェーブ!! 特報①『ピカチュウ げんきでちゅう（仮称）』＆特報②『ポケモン2』制作中の田尻智氏独占インタビュー（裕木奈江プロジェクト）",
+    "url": "https://archive.org/details/famimaga-64-issue-26-november-1997-600dpi-ozidual",
+    "archive_url": "https://gallery.pokeamice.com/scan-archive/famimaga64-1997-11-tajiri-interview/pages/TOC.jpg",
+    "date": "1997-09-30",
+    "people": [
+      "田尻智"
+    ],
+    "interviewees": [
+      "田尻智"
+    ],
+    "generation": "Gen 1",
+    "language": "JA",
+    "outlet": "ファミマガ64 1997年11月号（Issue 26，徳間書店インターメディア）",
+    "type": "magazine_scan",
+    "tags": [
+      "访谈",
+      "Game Freak",
+      "ファミマガ64",
+      "宝可梦 红·绿",
+      "宝可梦 金·银",
+      "皮卡丘你好吗",
+      "田尻智",
+      "裕木奈江",
+      "开发秘话",
+      "系统设计",
+      "通信功能",
+      "角色设计",
+      "开发流程",
+      "扫描存档"
+    ],
+    "summary": "1997年11月号《Famimaga 64》刊登“第2次宝可梦大浪潮”8页特辑：特报①首次公开N64新作《皮卡丘你好吗（暂定名）》实机画面与GB/N64通信联动计划，并附田尻智两段独家点评；特报②由裕木奈江独家专访田尻智，畅谈男女玩家玩法差异、私藏二手红版卡带与自制百变怪贴纸蓝版、以童年多摩捕虫经历塑造“捕虫少年”、放弃赌宝可梦与花钱交换试作版、在理发店被嘲笑“做GB游戏太落伍”后与宫本茂定下红绿双版本、带讽刺意味命名“多边兽”、勇基拉与牛磺酸等“智力定时装置”、4招式上限设计，以及《宝可梦2》公司内部300只宝可梦人气投票、新增属性构想、糸井重里鼓励逸闻与新旧版本通信联动。",
+    "post_file": "_posts/1997-09-30-scan-famimaga64-1997-11-tajiri-interview.md",
+    "status": "imported",
+    "era_skin": "1997",
+    "content_tier": "verbatim_bilingual"
   }
 ]
