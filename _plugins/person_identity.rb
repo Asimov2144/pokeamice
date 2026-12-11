@@ -25,6 +25,16 @@ module PokeAmice
         [record['slug'], identity]
       end
     end
+
+    # Keep Jekyll::Document indexes outside site.data so Liquid drops do not
+    # carry live document arrays inside site.data on every page render.
+    def self.store_index(site, index)
+      @indexes = { site.object_id => index }
+    end
+
+    def self.index_for(site)
+      (@indexes || {})[site.object_id] || {}
+    end
   end
 
   module PersonIdentityFilters
@@ -44,11 +54,11 @@ module PokeAmice
     end
 
     def person_posts(name)
-      (@context.registers[:site].data['person_posts'] || {})[name] || []
+      (PokeAmice::PersonIdentity.index_for(@context.registers[:site])[:posts] || {})[name] || []
     end
 
     def person_mentions(name)
-      (@context.registers[:site].data['person_mentions'] || {})[name] || []
+      (PokeAmice::PersonIdentity.index_for(@context.registers[:site])[:mentions] || {})[name] || []
     end
 
     def person_quotes(name)
@@ -58,7 +68,7 @@ module PokeAmice
     def post_by_stem(stem)
       return nil if stem.nil? || stem.to_s.empty?
 
-      (@context.registers[:site].data['person_posts_by_stem'] || {})[stem.to_s]
+      (PokeAmice::PersonIdentity.index_for(@context.registers[:site])[:stems] || {})[stem.to_s]
     end
 
     # Staff rolls are generated HTML. Enrich their existing links at render time
@@ -109,9 +119,12 @@ class PersonIdentityGenerator < Jekyll::Generator
     end
     posts_by_person.default_proc = nil
     mentions_by_person.default_proc = nil
-    site.data['person_posts_by_stem'] = posts_by_stem
-    site.data['person_posts'] = posts_by_person
-    site.data['person_mentions'] = mentions_by_person
+    PokeAmice::PersonIdentity.store_index(
+      site,
+      stems: posts_by_stem,
+      posts: posts_by_person,
+      mentions: mentions_by_person
+    )
 
     quotes_by_speaker = Hash.new { |hash, key| hash[key] = [] }
     raw_quotes = site.data['quotes']
