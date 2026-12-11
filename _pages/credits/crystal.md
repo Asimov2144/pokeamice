@@ -87,13 +87,13 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/masuda-junichi/">Junichi Masuda</a> <small>ますだ じゅんいち</small></li>
 <li class="credits__name"><a href="/people/nishino-koji/">Kohji Nishino</a> <small>にしの こうじ</small></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/matsushima-kenji/">Kenji Matsushima</a> <small>まつしま けんじ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Pokédex Text<span class="credits__zh-role">（图鉴文本）</span><span class="credits__ja-role">ずかんテキスト</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Tool Programming<span class="credits__zh-role">（工具程序）</span><span class="credits__ja-role">ツールプログラム</span></h3>
@@ -182,7 +182,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/sen-zhang-ren/">Akito Mori</a> <small>森昭人 · もり あきと</small></li>
 <li class="credits__name"><a href="/people/nomoto-gakuji/">Gakuzi Nomoto</a> <small>野本岳志 · のもと がくじ</small></li>
 <li class="credits__name">Ai Mashima <small>間島藍 · ましま あい</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 <li class="credits__name"><a href="/people/ishikawa-mikihiro/">Mikihiro Ishikawa</a> <small>いしかわ みきひろ</small></li>
 <li class="credits__name">Hideyuki Hashimoto <small>はしもと ひでゆき</small></li>
 </ul></section>
@@ -232,7 +232,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/sen-zhang-ren/">Akito Mori</a></li>
 <li class="credits__name"><a href="/people/nomoto-gakuji/">Gakuzi Nomoto</a></li>
 <li class="credits__name">Ai Mashima</li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name"><a href="/people/ishikawa-mikihiro/">Mikihiro Ishikawa</a></li>
 <li class="credits__name">Hideyuki Hashimoto</li>
 </ul></section>
@@ -243,7 +243,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/uesugi-hiroyuki/">Hiroyuki Uesugi</a></li>
 <li class="credits__name"><a href="/people/masuda-junichi/">Junichi Masuda</a></li>
 <li class="credits__name"><a href="/people/nishino-koji/">Kohji Nishino</a></li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name">Tanja Baar</li>
 <li class="credits__name">Kai Neumann</li>
 </ul></section>

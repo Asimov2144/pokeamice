@@ -95,7 +95,7 @@ gf_count: 1
 <li class="credits__name">Hiroko Sugino</li>
 <li class="credits__name is-gf"><a href="/people/jinnai-hiroyuki/">Hiroyuki Jinnai</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 1996）"> <small>陣内弘之 · じんない ひろゆき</small></li>
 <li class="credits__name">Jun Fujimoto <small>富士本淳 · ふじもと じゅん</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 <li class="credits__name">Manabu &quot;Mike&quot; Fukuda</li>
 <li class="credits__name">Minoru Arakawa</li>
 <li class="credits__name"><a href="/people/iwata-satoru/">Satoru Iwata</a> <small>岩田聡 · いわた さとる</small></li>

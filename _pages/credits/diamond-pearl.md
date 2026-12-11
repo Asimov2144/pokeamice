@@ -132,14 +132,14 @@ sitemap: true
 <h3>Plot Scenario<span class="credits__zh-role">（剧情剧本）</span><span class="credits__ja-role">シナリオ プロット</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/masuda-junichi/">Junichi Masuda</a> <small>ますだ じゅんいち</small></li>
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/nishino-koji/">Kouji Nishino</a> <small>にしの こうじ</small></li>
 <li class="credits__name"><a href="/people/ohmori-shigeru/">Shigeru Ohmori</a> <small>おおもり しげる</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Game Scenario<span class="credits__zh-role">（游戏剧本）</span><span class="credits__ja-role">シナリオ</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/sato-hitomi/">Hitomi Sato</a> <small>さとう ひとみ</small></li>
 <li class="credits__name"><a href="/people/tomisawa-akihito/">Akihito Tomisawa</a> <small>とみさわ あきひと</small></li>
 <li class="credits__name"><a href="/people/nakatsui-yu/">Suguru Nakatsui</a> <small>なかつい すぐる</small></li>
@@ -243,7 +243,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a> <small>古賀次郎 · こが じろう</small></li>
 <li class="credits__name">Norihide Okamura <small>おかむら のりひで</small></li>
 <li class="credits__name"><a href="/people/kohori-shunsuke/">Shunsuke Kohori</a> <small>こほり しゅんすけ</small></li>
-<li class="credits__name">Takanao Kondo <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a> <small>こんどう たかなお</small></li>
 <li class="credits__name"><a href="/people/uesugi-hiroyuki/">Hiroyuki Uesugi</a> <small>うえすぎ ひろゆき</small></li>
 <li class="credits__name"><a href="/people/murakawa-teruki/">Teruki Murakawa</a> <small>むらかわ てるき</small></li>
 <li class="credits__name"><a href="/people/nakamichi-kimiko/">Kimiko Nakamichi</a> <small>なかみち きみこ</small></li>

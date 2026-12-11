@@ -116,7 +116,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>System Programming Section / </small>Pokémon Battle System Team<span class="credits__zh-role">（宝可梦对战系统组）</span></h3>
 <ul class="credits__names">
-<li class="credits__name is-lead"><b>Lead</b> <a href="/people/munakata-kai-2/">Kai Munakata</a></li>
+<li class="credits__name is-lead"><b>Lead</b> <a href="/people/munakata-kai/">Kai Munakata</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>CG Technology Section / </small>Section Director<span class="credits__zh-role">（部门总监）</span><span class="credits__ja-role">CG Technology Section / Section Director</span></h3>
@@ -172,7 +172,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name is-lead"><b>Lead</b> <a href="/people/tachihara-haruki/">Haruki Tachihara</a></li>
 <li class="credits__name"><a href="/people/iwasawa-miyuki/">Miyuki Iwasawa</a></li>
-<li class="credits__name">Reona Takayama</li>
+<li class="credits__name"><a href="/people/gao-shan-ling-yang-ming/">Reona Takayama</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Environment Section / </small>Research &amp; Development Partners<span class="credits__zh-role">（研发合作方）</span></h3>
@@ -311,7 +311,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Planning Section / </small>Main Scenario<span class="credits__zh-role">（主线剧本）</span><span class="credits__ja-role">Planning Section / Main Scenario</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Planning Section / </small>Story Team<span class="credits__zh-role">（故事组）</span></h3>
@@ -368,7 +368,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Planning Section / </small>Sound Programming<span class="credits__zh-role">（音响程序）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Sho Iwamoto</li>
+<li class="credits__name"><a href="/people/iwamoto-sho/">Sho Iwamoto</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Planning Section / </small>Composers<span class="credits__zh-role">（作曲）</span></h3>
@@ -558,7 +558,7 @@ sitemap: true
 <section class="credits__section">
 <h3><small>Pokémon 3D Modeling / </small>Pokémon Character Modeling<span class="credits__zh-role">（宝可梦角色建模）</span></h3>
 <ul class="credits__names">
-<li class="credits__name is-lead"><b>Lead</b> <a href="/people/onodera-shun-2/">Shun Onodera</a></li>
+<li class="credits__name is-lead"><b>Lead</b> <a href="/people/onodera-shun/">Shun Onodera</a></li>
 <li class="credits__name">Marie Okada</li>
 <li class="credits__name"><a href="/people/suzuki-hitomi/">Hitomi Suzuki</a></li>
 <li class="credits__name">Takuya Endo</li>
@@ -1032,8 +1032,8 @@ sitemap: true
 <li class="credits__name"><a href="/people/sugimoto-atsushi/">Atsushi Sugimoto</a></li>
 <li class="credits__name"><a href="/people/hirobe-keita/">Keita Hirobe</a></li>
 <li class="credits__name"><a href="/people/miyahara-toshio/">Toshio Miyahara</a></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name"><a href="/people/lu-lai-dao-ying-jie/">Eisuke Kasejima</a></li>
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a></li>
 <li class="credits__name"><a href="/people/suenaga-yasunori/">Yasunori Suenaga</a></li>
@@ -1071,7 +1071,7 @@ sitemap: true
 <li class="credits__name">Junichiro Matsumoto</li>
 <li class="credits__name"><a href="/people/ota-nobuyuki/">Nobuyuki Ohta</a></li>
 <li class="credits__name"><a href="/people/kohori-shunsuke/">Shunsuke Kohori</a></li>
-<li class="credits__name">Masao Takakusa</li>
+<li class="credits__name"><a href="/people/gao-cao-zhen-sheng/">Masao Takakusa</a></li>
 <li class="credits__name"><a href="/people/togashi-hiroki/">Hiroki Togashi</a></li>
 <li class="credits__name"><a href="/people/onishi-takahiro/">Takahiro Ohnishi</a></li>
 <li class="credits__name">Rieko Kuji</li>
@@ -1098,7 +1098,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/okada-yuki/">Yuki Okada</a></li>
 <li class="credits__name"><a href="/people/nakagawa-noriko/">Noriko Nakagawa</a></li>
 <li class="credits__name">Yoshiharu Negishi</li>
-<li class="credits__name">Keita Imamura</li>
+<li class="credits__name"><a href="/people/jin-cun-qi-tai/">Keita Imamura</a></li>
 <li class="credits__name">Yoshinari Yonehara</li>
 <li class="credits__name">Karen Yu</li>
 <li class="credits__name"><a href="/people/watanabe-izumi/">Izumi Watanabe</a></li>

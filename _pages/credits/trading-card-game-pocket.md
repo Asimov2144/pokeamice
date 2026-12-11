@@ -131,14 +131,14 @@ gf_count: 5
 <section class="credits__section">
 <h3><small>Developed by / Client Engineers / </small>Graphics Engineers<span class="credits__zh-role">（图形工程师）</span><span class="credits__ja-role">Client Engineers</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yuma Handa</li>
+<li class="credits__name"><a href="/people/ban-tian-you-ma/">Yuma Handa</a></li>
 <li class="credits__name">Masaki Iwasaki</li>
 <li class="credits__name">Yuma Kasahara</li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Developed by / Client Engineers / </small>Visual Engineer<span class="credits__zh-role">（视觉工程师）</span><span class="credits__ja-role">Art and Design</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yuma Handa</li>
+<li class="credits__name"><a href="/people/ban-tian-you-ma/">Yuma Handa</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Developed by / Client Engineers / </small>Lead Release Engineer<span class="credits__zh-role">（组长 Release 工程师）</span><span class="credits__ja-role">Client Engineers</span></h3>
@@ -439,8 +439,8 @@ gf_count: 5
 <section class="credits__section">
 <h3><small>Developed by / Art and Design / </small>Technical Artists<span class="credits__zh-role">（技术美术）</span><span class="credits__ja-role">Art and Design</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Takaya Hirota</li>
-<li class="credits__name">Yuma Handa</li>
+<li class="credits__name"><a href="/people/guang-tian-long-zai/">Takaya Hirota</a></li>
+<li class="credits__name"><a href="/people/ban-tian-you-ma/">Yuma Handa</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Developed by / Game Design / </small>Game Design Managers<span class="credits__zh-role">（游戏设计经理）</span><span class="credits__ja-role">Game Design</span></h3>
@@ -809,7 +809,7 @@ gf_count: 5
 <h3>Special Thanks<span class="credits__zh-role">（特别感谢）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/sowa-takanori/">Takanori Sowa</a></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name">Chie Shinno</li>
 <li class="credits__name">Kenji Masaki</li>
 <li class="credits__name">Tomoe Naganuma</li>
@@ -1103,7 +1103,7 @@ gf_count: 5
 <section class="credits__section">
 <h3><small>Pokémon Trading Card Game Development / Apps Planning / </small>Senior Creative Directors<span class="credits__zh-role">（资深创意总监）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Atsushi Nagashima <small>長島敦</small></li>
+<li class="credits__name"><a href="/people/nagashima-atsushi/">Atsushi Nagashima</a> <small>長島敦</small></li>
 <li class="credits__name">Hirofumi Matsuoka <small>松岡洋史</small></li>
 </ul></section>
 <section class="credits__section">
@@ -1114,7 +1114,7 @@ gf_count: 5
 <section class="credits__section">
 <h3><small>Pokémon Trading Card Game Development / Apps Planning / </small>Senior Art Director<span class="credits__zh-role">（资深美术总监）</span><span class="credits__ja-role">Senior Art Directors</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Satoru Nagaya</li>
+<li class="credits__name"><a href="/people/zhang-wu-wu/">Satoru Nagaya</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon Trading Card Game Development / Apps Planning / </small>Senior Illustration Director<span class="credits__zh-role">（资深插画总监）</span><span class="credits__ja-role">Illustration Director</span></h3>
@@ -1371,7 +1371,7 @@ gf_count: 5
 <section class="credits__section">
 <h3><small>Developed by / Client Engineers / </small>Graphics Engineers<span class="credits__zh-role">（图形工程师）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yuma Handa</li>
+<li class="credits__name"><a href="/people/ban-tian-you-ma/">Yuma Handa</a></li>
 <li class="credits__name">Masafumi Yamamoto</li>
 </ul></section>
 <section class="credits__section">
@@ -1646,8 +1646,8 @@ gf_count: 5
 <section class="credits__section">
 <h3><small>Developed by / Art and Design / </small>Technical Artists<span class="credits__zh-role">（技术美术）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Takaya Hirota</li>
-<li class="credits__name">Yuma Handa</li>
+<li class="credits__name"><a href="/people/guang-tian-long-zai/">Takaya Hirota</a></li>
+<li class="credits__name"><a href="/people/ban-tian-you-ma/">Yuma Handa</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Developed by / Game Design / </small>Game Design Managers<span class="credits__zh-role">（游戏设计经理）</span></h3>
@@ -1873,7 +1873,7 @@ gf_count: 5
 <h3><small>Pokémon Trading Card Game Development / Apps Planning / </small>Senior Creative Directors<span class="credits__zh-role">（资深创意总监）</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Hirofumi Matsuoka</li>
-<li class="credits__name">Atsushi Nagashima</li>
+<li class="credits__name"><a href="/people/nagashima-atsushi/">Atsushi Nagashima</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon Trading Card Game Development / Apps Planning / </small>Creative Director<span class="credits__zh-role">（创意总监）</span></h3>
@@ -1884,7 +1884,7 @@ gf_count: 5
 <h3><small>Pokémon Trading Card Game Development / Apps Planning / </small>Senior Art Directors<span class="credits__zh-role">（资深美术总监）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/koga-kenichi/">Kenichi Koga</a></li>
-<li class="credits__name">Satoru Nagaya</li>
+<li class="credits__name"><a href="/people/zhang-wu-wu/">Satoru Nagaya</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon Trading Card Game Development / Apps Planning / </small>Planning Directors<span class="credits__zh-role">（企划总监）</span></h3>
@@ -2108,7 +2108,7 @@ gf_count: 5
 <section class="credits__section">
 <h3><small>Pokémon Produced by / </small>Legal<span class="credits__zh-role">（法务）</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name">Maiko Usami</li>
 <li class="credits__name">Daigorotoyohide Suga</li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a></li>
@@ -2135,7 +2135,7 @@ gf_count: 5
 <h3><small>Pokémon Produced by / </small>Special Thanks<span class="credits__zh-role">（特别感谢）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/sowa-takanori/">Takanori Sowa</a></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name">Chie Shinno</li>
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a></li>
 <li class="credits__name">Kenji Masaki</li>

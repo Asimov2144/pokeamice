@@ -255,7 +255,7 @@ gf_count: 12
 <li class="credits__name">Chitose Kawakami</li>
 <li class="credits__name">Takumi Hashimoto</li>
 <li class="credits__name">Makoto Higashi</li>
-<li class="credits__name">Yuui Hayashi</li>
+<li class="credits__name"><a href="/people/lin-you-yi/">Yuui Hayashi</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Credits for Pokémon Shuffle (3DS) / Pokémon Produced By The Pokémon Company / </small>Assistants<span class="credits__zh-role">（助理）</span></h3>
@@ -278,13 +278,13 @@ gf_count: 12
 <ul class="credits__names">
 <li class="credits__name">Ryohei Itakura</li>
 <li class="credits__name">Rieko Kuji</li>
-<li class="credits__name">Yuka Yoshihara</li>
+<li class="credits__name"><a href="/people/ji-yuan-you-xiang/">Yuka Yoshihara</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Credits for Pokémon Shuffle (3DS) / Pokémon Produced By The Pokémon Company / </small>Legal<span class="credits__zh-role">（法务）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yusuke Tomita</li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
 </ul></section>
 <section class="credits__section">
@@ -548,7 +548,7 @@ gf_count: 12
 <li class="credits__name">Chitose Kawakami</li>
 <li class="credits__name">Takumi Hashimoto</li>
 <li class="credits__name">Makoto Higashi</li>
-<li class="credits__name">Yui Hayashi</li>
+<li class="credits__name"><a href="/people/lin-you-yi/">Yui Hayashi</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Credits for Pokémon Shuffle Mobile / Pokémon Produced By The Pokémon Company / </small>Assistants<span class="credits__zh-role">（助理）</span></h3>
@@ -571,13 +571,13 @@ gf_count: 12
 <ul class="credits__names">
 <li class="credits__name">Ryohei Itakura</li>
 <li class="credits__name">Rieko Kuji</li>
-<li class="credits__name">Yuka Yoshihara</li>
+<li class="credits__name"><a href="/people/ji-yuan-you-xiang/">Yuka Yoshihara</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Credits for Pokémon Shuffle Mobile / Pokémon Produced By The Pokémon Company / </small>Legal<span class="credits__zh-role">（法务）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yusuke Tomita</li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
 </ul></section>
 <section class="credits__section">

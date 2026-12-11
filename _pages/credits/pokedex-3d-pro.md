@@ -10,12 +10,12 @@ gf_count: 33
 <section class="credits__section">
 <h3>Director/Software Engineering<span class="credits__zh-role">（总监/软件工程）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Hiroyuki Ogasawara</li>
+<li class="credits__name"><a href="/people/ogasawara-yutaka/">Hiroyuki Ogasawara</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Software Development Engineering<span class="credits__zh-role">（软件开发工程）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Katsunori Orimoto</li>
+<li class="credits__name"><a href="/people/orimoto-tetsuya/">Katsunori Orimoto</a></li>
 <li class="credits__name">Maximilien Dagois</li>
 </ul></section>
 <section class="credits__section">
@@ -26,7 +26,7 @@ gf_count: 33
 <section class="credits__section">
 <h3>Development Art Lead<span class="credits__zh-role">（开发美术组长）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Rie Takeuchi</li>
+<li class="credits__name"><a href="/people/takeuchi-atsushi/">Rie Takeuchi</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Graphic Design<span class="credits__zh-role">（图形设计）</span></h3>
@@ -109,13 +109,13 @@ gf_count: 33
 <section class="credits__section">
 <h3><small>Pokémon Art Team / </small>Software Development Engineering<span class="credits__zh-role">（软件开发工程）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Hiroyuki Ogasawara</li>
-<li class="credits__name">Katsunori Orimoto</li>
+<li class="credits__name"><a href="/people/ogasawara-yutaka/">Hiroyuki Ogasawara</a></li>
+<li class="credits__name"><a href="/people/orimoto-tetsuya/">Katsunori Orimoto</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon Art Team / </small>Technical Art<span class="credits__zh-role">（技术美术）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Rie Takeuchi</li>
+<li class="credits__name"><a href="/people/takeuchi-atsushi/">Rie Takeuchi</a></li>
 <li class="credits__name">Masahiko Ishii</li>
 </ul></section>
 <section class="credits__section">
@@ -408,7 +408,7 @@ gf_count: 33
 <h3>Product Coordinators<span class="credits__zh-role">（产品协调）</span></h3>
 <ul class="credits__names">
 <li class="credits__name is-gf"><a href="/people/anazawa-masamichi/">Masamichi Anazawa</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 4 部 GF 自研作品里有开发职务署名，最早 2013）"></li>
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a></li>
 <li class="credits__name"><a href="/people/kohori-shunsuke/">Shunsuke Kohori</a></li>
 <li class="credits__name"><a href="/people/egami-shusaku/">Shusaku Egami</a></li>
 <li class="credits__name is-gf"><a href="/people/kinashi-akira/">Akira Kinashi</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 2002）"></li>

@@ -39,7 +39,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Scenario<span class="credits__zh-role">（剧本）</span><span class="credits__ja-role">メイン シナリオ</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Pokémon Concept and Pokédex Text<span class="credits__zh-role">（宝可梦概念与图鉴文本）</span><span class="credits__ja-role">ポケモン せってい &amp; ずかん テキスト</span></h3>
@@ -186,7 +186,7 @@ sitemap: true
 <li class="credits__name is-lead"><b>Lead</b> <a href="/people/ookubo-tomohiko/">Tomohiko Ohkubo</a> <small>おおくぼ ともひこ</small></li>
 <li class="credits__name"><a href="/people/hyunjung-lee/">Hyunjung Lee</a> <small>リ ヒョンジョン</small></li>
 <li class="credits__name"><a href="/people/nabana-kensaku/">Kensaku Nabana</a> <small>菜花健作 · なばな けんさく</small></li>
-<li class="credits__name"><a href="/people/watanabe-atsushi/">Atsushi Watanabe</a> <small>わたなべ あつし</small></li>
+<li class="credits__name"><a href="/people/du-bian-dun/">Atsushi Watanabe</a> <small>わたなべ あつし</small></li>
 <li class="credits__name">Tomoko Watanabe <small>わたなべ ともこ</small></li>
 <li class="credits__name">Youko Miyaguchi <small>みやぐち ようこ</small></li>
 <li class="credits__name">Makoto Arai <small>あらい まこと</small></li>
@@ -198,7 +198,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name is-lead"><b>Lead</b> <a href="/people/kajita-futoshi/">Futoshi Kajita</a> <small>かじた ふとし</small></li>
 <li class="credits__name"><a href="/people/inoue-natsumi/">Natsumi Inoue</a> <small>いのうえ なつみ</small></li>
-<li class="credits__name"><a href="/people/fukaya-suguru/">Suguru Fukaya</a> <small>ふかや すぐる</small></li>
+<li class="credits__name"><a href="/people/fukaya-taku/">Suguru Fukaya</a> <small>ふかや すぐる</small></li>
 <li class="credits__name">Mariko Yoshida <small>よしだ まりこ</small></li>
 <li class="credits__name">Takeshi Otaki <small>おおたき たけし</small></li>
 </ul></section>
@@ -274,7 +274,7 @@ sitemap: true
 <h3>Game UI System Design<span class="credits__zh-role">（游戏界面系统设计）</span><span class="credits__ja-role">ユーザーインターフェイス システム ゲームデザイン</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/ota-tetsuji/">Tetsuji Ohta</a> <small>おおた てつじ</small></li>
-<li class="credits__name">Mai Mizuguchi <small>みずぐち まい</small></li>
+<li class="credits__name"><a href="/people/mizuguchi-mai/">Mai Mizuguchi</a> <small>みずぐち まい</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>All-Round Game Design<span class="credits__zh-role">（All-Round 游戏设计）</span><span class="credits__ja-role">なんでも ゲームデザイン</span></h3>
@@ -301,7 +301,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Game Dialogue Design<span class="credits__zh-role">（游戏对白设计）</span><span class="credits__ja-role">シナリオ ゲームデザイン</span></h3>
 <ul class="credits__names">
-<li class="credits__name is-lead"><b>Lead</b> <a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
+<li class="credits__name is-lead"><b>Lead</b> <a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>まつみや としのぶ</small></li>
 <li class="credits__name"><a href="/people/nukita-masafumi/">Masafumi Nukita</a> <small>貫田将文 · ぬきた まさふみ</small></li>
 <li class="credits__name"><a href="/people/nakatsui-yu/">Suguru Nakatsui</a> <small>なかつい すぐる</small></li>
 </ul></section>
@@ -852,7 +852,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/masuda-takeshi/">Takeshi Masuda</a> <small>増田武 · ますだ たけし</small></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>たきざわ みちこ</small></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a> <small>古賀次郎 · こが じろう</small></li>
-<li class="credits__name">Yukari Fukushima <small>ふくしま ゆかり</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a> <small>ふくしま ゆかり</small></li>
 <li class="credits__name">Yukiko Kanagawa <small>かながわ ゆきこ</small></li>
 <li class="credits__name">Nobue Kamikawabata <small>かみかわばた のぶえ</small></li>
 <li class="credits__name">Ryohei Itakura <small>いたくら りょうへい</small></li>

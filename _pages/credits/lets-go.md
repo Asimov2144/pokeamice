@@ -727,7 +727,7 @@ sitemap: true
 <li class="credits__name"><a href="/people/fukunaga-sususmu/">Susumu Fukunaga</a> <small>福永晋</small></li>
 <li class="credits__name"><a href="/people/hirobe-keita/">Keita Hirobe</a></li>
 <li class="credits__name"><a href="/people/suenaga-yasunori/">Yasunori Suenaga</a></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name"><a href="/people/yoshimoto-sho/">Sho Yoshimoto</a></li>
 <li class="credits__name">Shinsuke Kato</li>
 <li class="credits__name">Seiji Iwata</li>
@@ -740,11 +740,11 @@ sitemap: true
 <li class="credits__name">Hidenaga Katakami</li>
 <li class="credits__name"><a href="/people/nomoto-gakuji/">Gakuji Nomoto</a></li>
 <li class="credits__name"><a href="/people/orikata-takashi/">Takashi Orikata</a></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a></li>
 <li class="credits__name"><a href="/people/yanagisawa-kenji/">Kenji Yanagisawa</a></li>
 <li class="credits__name">Yasuto Nishida</li>
-<li class="credits__name">Yusuke Tomita</li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a></li>
 <li class="credits__name"><a href="/people/arai-kenichi/">Kenichi Arai</a></li>
@@ -805,7 +805,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/kohori-shunsuke/">Shunsuke Kohori</a> <small>小堀俊介</small></li>
 <li class="credits__name"><a href="/people/hsu-minyu/">Minyu Hsu</a></li>
-<li class="credits__name">Akira Kojima</li>
+<li class="credits__name"><a href="/people/xiao-dao-bin/">Akira Kojima</a></li>
 <li class="credits__name">Hayato Yoshimura</li>
 <li class="credits__name"><a href="/people/okada-yuki/">Yuki Okada</a></li>
 <li class="credits__name"><a href="/people/ninomiya-kei/">Kei Ninomiya</a></li>

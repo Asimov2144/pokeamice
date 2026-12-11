@@ -164,7 +164,7 @@ gf_count: 3
 <li class="credits__name">Yasuko Suglyama</li>
 <li class="credits__name"><a href="/people/nakamichi-sachiko/">Sachiko Nakamichi</a> <small>なかみち さちこ</small></li>
 <li class="credits__name">Etsuya Hattori <small>はっとり えつや</small></li>
-<li class="credits__name">Kouki Saitou <small>さいとう こーき</small></li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saitou</a> <small>さいとう こーき</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>English-Version Graphic Design<span class="credits__zh-role">（英语版图形设计）</span><span class="credits__ja-role">かいはつサポート</span></h3>
@@ -185,7 +185,7 @@ gf_count: 3
 <li class="credits__name"><a href="/people/fukunaga-sususmu/">Susumu Fukunaga</a> <small>福永晋 · ふくなが すすむ</small></li>
 <li class="credits__name">Osamu Suzuki <small>すずき おさむ</small></li>
 <li class="credits__name"><a href="/people/sawabe-nobuhiro/">Nobuhiro Sawabe</a> <small>さわべ のぶひろ</small></li>
-<li class="credits__name">Yukari Fukushima <small>ふくしま ゆかり</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a> <small>ふくしま ゆかり</small></li>
 <li class="credits__name">Toshivuku Inoko <small>いのこ としゆき</small></li>
 <li class="credits__name">Rui Kawaguci <small>かわぐち るい</small></li>
 <li class="credits__name">Kazuyoshi Kojima <small>こじま かずよし</small></li>
@@ -206,7 +206,7 @@ gf_count: 3
 <h3>Development Producers<span class="credits__zh-role">（开发制作人）</span><span class="credits__ja-role">かいはつプロデューサー</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/hanawa-ryosuke/">Ryosuke Hanawa</a> <small>はなわ りょうすけ</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美 · かわむら くにみ</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美 · かわむら くにみ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Producers<span class="credits__zh-role">（制作人）</span><span class="credits__ja-role">プロデューサー</span></h3>

@@ -239,7 +239,7 @@ gf_count: 10
 <li class="credits__name"><a href="/people/masuda-takeshi/">Takeshi Masuda</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a></li>
-<li class="credits__name">Yukari Fukushima</li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a></li>
 <li class="credits__name">Emi Yoshino</li>
 <li class="credits__name">Ryohei Itakura</li>
 <li class="credits__name is-gf"><a href="/people/matsunaga-mitsuyo/">Mitsuyo Matsunaga</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 2010）"></li>

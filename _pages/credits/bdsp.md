@@ -799,8 +799,8 @@ gf_count: 14
 <li class="credits__name"><a href="/people/sugimoto-atsushi/">Atsushi Sugimoto</a></li>
 <li class="credits__name"><a href="/people/hirobe-keita/">Keita Hirobe</a></li>
 <li class="credits__name"><a href="/people/miyahara-toshio/">Toshio Miyahara</a></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name"><a href="/people/lu-lai-dao-ying-jie/">Eisuke Kasejima</a></li>
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a></li>
 <li class="credits__name"><a href="/people/suenaga-yasunori/">Yasunori Suenaga</a></li>
@@ -830,7 +830,7 @@ gf_count: 14
 <li class="credits__name">Aya Sasagawa</li>
 <li class="credits__name">Yumiko Ohnuma</li>
 <li class="credits__name">Keisuke Matsunobu</li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a></li>
 <li class="credits__name">Akifumi Shiobara</li>
@@ -841,7 +841,7 @@ gf_count: 14
 <li class="credits__name"><a href="/people/togashi-hiroki/">Hiroki Togashi</a></li>
 <li class="credits__name"><a href="/people/onishi-takahiro/">Takahiro Ohnishi</a></li>
 <li class="credits__name">Yoshiharu Negishi</li>
-<li class="credits__name">Keita Imamura</li>
+<li class="credits__name"><a href="/people/jin-cun-qi-tai/">Keita Imamura</a></li>
 <li class="credits__name">Yoshinari Yonehara</li>
 <li class="credits__name is-gf"><a href="/people/matsunaga-mitsuyo/">Mitsuyo Matsunaga</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 2010）"></li>
 <li class="credits__name"><a href="/people/aota-yoshiko/">Yoshiko Aota</a></li>
@@ -875,7 +875,7 @@ gf_count: 14
 <li class="credits__name"><a href="/people/nakagawa-noriko/">Noriko Nakagawa</a></li>
 <li class="credits__name">Masahiro Shiotani</li>
 <li class="credits__name"><a href="/people/okada-yuki/">Yuki Okada</a></li>
-<li class="credits__name">Masao Takakusa</li>
+<li class="credits__name"><a href="/people/gao-cao-zhen-sheng/">Masao Takakusa</a></li>
 <li class="credits__name">Rieko Kuji</li>
 <li class="credits__name">Karen Yu</li>
 <li class="credits__name"><a href="/people/hsu-minyu/">Minyu Hsu</a></li>

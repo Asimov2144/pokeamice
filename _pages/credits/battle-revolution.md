@@ -76,7 +76,7 @@ gf_count: 25
 <section class="credits__section">
 <h3><small>Programming / </small>System<span class="credits__zh-role">（系统）</span><span class="credits__ja-role">Programming</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Dimitrios Chamouratidis</li>
+<li class="credits__name"><a href="/people/dimitrios-chamouratidis/">Dimitrios Chamouratidis</a></li>
 <li class="credits__name">Mitsunobu Koyama</li>
 <li class="credits__name">Ryo Shimizu</li>
 </ul></section>
@@ -165,7 +165,7 @@ gf_count: 25
 <section class="credits__section">
 <h3><small>Pokémon 3-D Modeling and Animation / </small>Director<span class="credits__zh-role">（总监）</span><span class="credits__ja-role">Pokémon 3D Modeling &amp; Animation</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yasuki Watanabe</li>
+<li class="credits__name"><a href="/people/watanabe-yasuki/">Yasuki Watanabe</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon 3-D Modeling and Animation / </small>Lead Modeling and Animation<span class="credits__zh-role">（组长建模与动画）</span><span class="credits__ja-role">Pokémon 3D Modeling &amp; Animation</span></h3>
@@ -186,12 +186,12 @@ gf_count: 25
 <section class="credits__section">
 <h3><small>Pokémon 3-D Modeling and Animation / </small>Tool Programming and Support<span class="credits__zh-role">（工具程序与支持）</span><span class="credits__ja-role">Pokémon 3D Modeling &amp; Animation</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Hiroyuki Ogasawara</li>
+<li class="credits__name"><a href="/people/ogasawara-yutaka/">Hiroyuki Ogasawara</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon 3-D Modeling and Animation / </small>Modeling Management<span class="credits__zh-role">（建模管理）</span><span class="credits__ja-role">Pokémon 3D Modeling &amp; Animation</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Rie Takeuchi</li>
+<li class="credits__name"><a href="/people/takeuchi-atsushi/">Rie Takeuchi</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon 3-D Modeling and Animation / </small>Product Management<span class="credits__zh-role">（产品管理）</span><span class="credits__ja-role">Pokémon 3D Modeling &amp; Animation</span></h3>
@@ -242,7 +242,7 @@ gf_count: 25
 <section class="credits__section">
 <h3>Sound Effects<span class="credits__zh-role">（音效）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Masataka Saito</li>
+<li class="credits__name"><a href="/people/saito-masataka/">Masataka Saito</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Script Editors<span class="credits__zh-role">（脚本编辑）</span><span class="credits__ja-role">Script Editing</span></h3>
@@ -413,7 +413,7 @@ gf_count: 25
 <section class="credits__section">
 <h3>Special Thanks To<span class="credits__zh-role">（特别感谢）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Takanao Kondo</li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a></li>
 <li class="credits__name">Nicola Wright</li>
 <li class="credits__name">Hitomi Ross</li>
 <li class="credits__name">Silke Sczyrba</li>

@@ -18,7 +18,7 @@ gf_count: 10
 <section class="credits__section">
 <h3>Map design<span class="credits__zh-role">（地图设计）</span><span class="credits__ja-role">マップ せっけい</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Hiroshi Igarashi <small>いがらし ひろし</small></li>
+<li class="credits__name"><a href="/people/wu-shi-lan-kuan/">Hiroshi Igarashi</a> <small>いがらし ひろし</small></li>
 <li class="credits__name">Yasuhiro Itō <small>いとう やすひろ</small></li>
 </ul></section>
 <section class="credits__section">
@@ -29,7 +29,7 @@ gf_count: 10
 <section class="credits__section">
 <h3>Base scenario<span class="credits__zh-role">（基础剧本）</span><span class="credits__ja-role">ベース シナリオ</span></h3>
 <ul class="credits__names">
-<li class="credits__name is-gf"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 18 部 GF 自研作品里有开发职务署名，最早 1998）"> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name is-gf"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 18 部 GF 自研作品里有开发职务署名，最早 1998）"> <small>松宮稔展 · まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Dialog<span class="credits__ja-role">ダイアローグ クリエイト</span></h3>
@@ -56,7 +56,7 @@ gf_count: 10
 <section class="credits__section">
 <h3>Technical assistance<span class="credits__zh-role">（技术协助）</span><span class="credits__ja-role">ぎじゅつ きょうりょく</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Hiroyuki Ogasawara <small>おがさわら ひろゆき</small></li>
+<li class="credits__name"><a href="/people/ogasawara-yutaka/">Hiroyuki Ogasawara</a> <small>おがさわら ひろゆき</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Script<span class="credits__zh-role">（脚本）</span><span class="credits__ja-role">スクリプト</span></h3>
@@ -109,7 +109,7 @@ gf_count: 10
 <li class="credits__name">Chiaki Shinkai <small>しんかい ちあき</small></li>
 <li class="credits__name">Kyōko Yoshida <small>よしだ きょうこ</small></li>
 <li class="credits__name">Emi Miwa <small>みわ えみ</small></li>
-<li class="credits__name">Kōki Saitō</li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kōki Saitō</a></li>
 <li class="credits__name">Nobuto Kuroki <small>くろき のぶと</small></li>
 <li class="credits__name">Tadashi Ikegami <small>いけがみ ただし</small></li>
 <li class="credits__name">Kazuyuki Nakamura <small>なかむら かずゆき</small></li>
@@ -151,14 +151,14 @@ gf_count: 10
 <li class="credits__name">Norihide Okamura <small>おかむら のりひで</small></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jirō Koga</a> <small>こが じろう</small></li>
 <li class="credits__name"><a href="/people/kohori-shunsuke/">Shunsuke Kohori</a> <small>こほり しゅんすけ</small></li>
-<li class="credits__name">Takanao Kondō <small>こんどう たかなお</small></li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondō</a> <small>こんどう たかなお</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Production management<span class="credits__zh-role">（制作管理）</span><span class="credits__ja-role">プロダクション マネジメント</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Tetsuo Kujiraoka <small>くじらおか てつお</small></li>
 <li class="credits__name">Masaaki Fukunaga <small>ふくなが まさあき</small></li>
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
 <li class="credits__name">Yoshiharu Tsukuda <small>つくだ よしはる</small></li>
 </ul></section>
 <section class="credits__section">

@@ -20,7 +20,7 @@ gf_count: 18
 <section class="credits__section">
 <h3><small>Creatures Inc. / </small>Director<span class="credits__zh-role">（总监）</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Creatures Inc. / </small>Creative Director<span class="credits__zh-role">（创意总监）</span></h3>
@@ -41,7 +41,7 @@ gf_count: 18
 <li class="credits__name">Kenichi Higeta</li>
 <li class="credits__name">Miki Obata</li>
 <li class="credits__name">Hisasto Matsumoto</li>
-<li class="credits__name">Hiroshi Igarashi</li>
+<li class="credits__name"><a href="/people/wu-shi-lan-kuan/">Hiroshi Igarashi</a></li>
 <li class="credits__name">Hajime Kuroyanagi</li>
 <li class="credits__name">Akira Kurasawa</li>
 <li class="credits__name is-gf">Takahiro Ogino<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 3 部 GF 自研作品里有开发职务署名，最早 2022）"></li>
@@ -81,7 +81,7 @@ gf_count: 18
 <section class="credits__section">
 <h3><small>Creatures Inc. / </small>Programming Support<span class="credits__zh-role">（程序支持）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Katsunori Orimoto</li>
+<li class="credits__name"><a href="/people/orimoto-tetsuya/">Katsunori Orimoto</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Creatures Inc. / </small>CG Engineer<span class="credits__zh-role">（CG 工程师）</span></h3>
@@ -91,7 +91,7 @@ gf_count: 18
 <section class="credits__section">
 <h3><small>Creatures Inc. / </small>Art Direction<span class="credits__zh-role">（美术指导）</span></h3>
 <ul class="credits__names">
-<li class="credits__name is-gf"><a href="/people/watanabe-atsushi/">Atsushi Watanabe</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 5 部 GF 自研作品里有开发职务署名，最早 2012）"></li>
+<li class="credits__name is-gf"><a href="/people/du-bian-dun/">Atsushi Watanabe</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 5 部 GF 自研作品里有开发职务署名，最早 2012）"></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Creatures Inc. / </small>Art Support<span class="credits__zh-role">（美术支持）</span></h3>
@@ -310,7 +310,7 @@ gf_count: 18
 <li class="credits__name">Midori Morita</li>
 <li class="credits__name">Tsuyoshi Takahisa</li>
 <li class="credits__name">Shinichiro Kameoka</li>
-<li class="credits__name">Kaiyu Fujimoto</li>
+<li class="credits__name"><a href="/people/teng-ben-hai-you/">Kaiyu Fujimoto</a></li>
 <li class="credits__name is-company">RIDDLER, Inc.</li>
 </ul></section>
 <section class="credits__section">
@@ -326,12 +326,12 @@ gf_count: 18
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Development Producer<span class="credits__zh-role">（开发制作人）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>The Pokémon Company / </small>Development Support<span class="credits__zh-role">（开发支持）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Tatsuya Ono</li>
+<li class="credits__name"><a href="/people/ono-tatsuya/">Tatsuya Ono</a></li>
 <li class="credits__name">Makoto Higashi</li>
 <li class="credits__name">Yuma Ochi</li>
 </ul></section>
@@ -377,13 +377,13 @@ gf_count: 18
 <li class="credits__name"><a href="/people/nomoto-retsuji/">Retsuji Nomoto</a></li>
 <li class="credits__name">Gen Fujii</li>
 <li class="credits__name">Kaisei Okuyama</li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name">Rikiya Watanabe</li>
 <li class="credits__name">Kazuki Konishi</li>
 <li class="credits__name">Mizuki Watanabe</li>
 <li class="credits__name">Mari Tomioka</li>
 <li class="credits__name">Daisuke Kobayashi</li>
-<li class="credits__name">Akiko Tsuda</li>
+<li class="credits__name"><a href="/people/jin-tian-ming-zi/">Akiko Tsuda</a></li>
 <li class="credits__name">Shinsuke Kato</li>
 <li class="credits__name">Takahiro Shimoyama</li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a></li>

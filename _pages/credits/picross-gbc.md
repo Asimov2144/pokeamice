@@ -22,7 +22,7 @@ gf_count: 3
 <section class="credits__section">
 <h3>Director<span class="credits__zh-role">（总监）</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Main Programmer<span class="credits__zh-role">（主程序）</span></h3>
@@ -91,7 +91,7 @@ gf_count: 3
 <li class="credits__name">Hatao Ogata</li>
 <li class="credits__name is-gf">Noriaki Teramoto<img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 2 部 GF 自研作品里有开发职务署名，最早 1999）"></li>
 <li class="credits__name">Masaru Kuribayashi</li>
-<li class="credits__name is-gf"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 18 部 GF 自研作品里有开发职务署名，最早 1998）"></li>
+<li class="credits__name is-gf"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 18 部 GF 自研作品里有开发职务署名，最早 1998）"></li>
 </ul></section>
 <section class="credits__section">
 <h3>Chief Debugger<span class="credits__zh-role">（主任 Debugger）</span></h3>

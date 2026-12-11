@@ -11,7 +11,7 @@ gf_count: 6
 <h3>Producers<span class="credits__zh-role">（制作人）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/nagahata-seiichiro/">Seiichiro Nagahata</a> <small>長畑成一郎</small></li>
-<li class="credits__name">Kunimi Kawamura <small>川村久仁美</small></li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a> <small>川村久仁美</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Directors<span class="credits__zh-role">（总监）</span></h3>
@@ -219,7 +219,7 @@ gf_count: 6
 <section class="credits__section">
 <h3>Artwork<span class="credits__zh-role">（美术素材）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Takanao Kondo</li>
+<li class="credits__name"><a href="/people/kondo-takanao/">Takanao Kondo</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Package Designers / </small>QBIST Inc.<span class="credits__ja-role">Package Designers</span></h3>
@@ -439,7 +439,7 @@ gf_count: 6
 <li class="credits__name"><a href="/people/matsuzaki-junpei/">Junpei Matsuzaki</a></li>
 <li class="credits__name">Kimi Omori</li>
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohashi</a></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name"><a href="/people/yoshimoto-sho/">Sho Yoshimoto</a></li>
 <li class="credits__name">Kazuyoshi Kojima</li>
 <li class="credits__name"><a href="/people/mochida-keiko/">Keiko Mochida</a></li>
@@ -447,12 +447,12 @@ gf_count: 6
 <li class="credits__name">Daisuke Matsubara</li>
 <li class="credits__name"><a href="/people/arai-kenichi/">Kenichi Arai</a></li>
 <li class="credits__name">Ryohie Itakura</li>
-<li class="credits__name">Yusuke Tomita</li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a></li>
 <li class="credits__name"><a href="/people/koga-jirou/">Jiro Koga</a></li>
-<li class="credits__name">Kozue Yamaoka</li>
+<li class="credits__name"><a href="/people/shan-gang-shao/">Kozue Yamaoka</a></li>
 <li class="credits__name"><a href="/people/yanagisawa-kenji/">Kenji Yanagisawa</a></li>
 <li class="credits__name">Yasuto Nishida</li>
 <li class="credits__name">Ryoichi Miki</li>
@@ -492,7 +492,7 @@ gf_count: 6
 <ul class="credits__names">
 <li class="credits__name is-company">GAME FREAK Inc.</li>
 <li class="credits__name is-company">Creatures Inc.</li>
-<li class="credits__name">Koichi Nakamura <small>中村光一</small></li>
+<li class="credits__name"><a href="/people/nakamura-koichi/">Koichi Nakamura</a> <small>中村光一</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Pokémon Original Director<span class="credits__zh-role">（宝可梦原作总监）</span></h3>

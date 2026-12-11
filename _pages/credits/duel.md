@@ -71,12 +71,12 @@ gf_count: 9
 <section class="credits__section">
 <h3><small>Pokémon Figure Game developed by Kouichi Ooyama and Masayuki Miura / </small>Game Advisor<span class="credits__zh-role">（游戏顾问）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouichi Ooyama</li>
+<li class="credits__name"><a href="/people/oyama-koichi/">Kouichi Ooyama</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon Figure Game developed by Kouichi Ooyama and Masayuki Miura / </small>Original Game Designer<span class="credits__zh-role">（原作游戏设计）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouichi Ooyama</li>
+<li class="credits__name"><a href="/people/oyama-koichi/">Kouichi Ooyama</a></li>
 <li class="credits__name"><a href="/people/miura-masayuki/">Masayuki Miura</a></li>
 </ul></section>
 <section class="credits__section">
@@ -126,14 +126,14 @@ gf_count: 9
 <h3><small>Pokémon produced by The Pokémon Company / </small>Pokémon Brand Management<span class="credits__zh-role">（宝可梦品牌管理）</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Ryohei Itakura</li>
-<li class="credits__name">Yuka Yoshihara</li>
+<li class="credits__name"><a href="/people/ji-yuan-you-xiang/">Yuka Yoshihara</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon produced by The Pokémon Company / </small>Legal<span class="credits__zh-role">（法务）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yusuke Tomita</li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a></li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a></li>
 <li class="credits__name">Maiko Usami</li>
@@ -292,12 +292,12 @@ gf_count: 9
 <section class="credits__section">
 <h3><small>Pokémon Figure Game developed by Kouichi Ooyama and Masayuki Miura / </small>Game Advisor<span class="credits__zh-role">（游戏顾问）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouichi Ooyama</li>
+<li class="credits__name"><a href="/people/oyama-koichi/">Kouichi Ooyama</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon Figure Game developed by Kouichi Ooyama and Masayuki Miura / </small>Original Game Designer<span class="credits__zh-role">（原作游戏设计）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouichi Ooyama</li>
+<li class="credits__name"><a href="/people/oyama-koichi/">Kouichi Ooyama</a></li>
 <li class="credits__name"><a href="/people/miura-masayuki/">Masayuki Miura</a></li>
 </ul></section>
 <section class="credits__section">
@@ -337,7 +337,7 @@ gf_count: 9
 <ul class="credits__names">
 <li class="credits__name">Chitose Kawakami</li>
 <li class="credits__name">Takumi Hashimoto</li>
-<li class="credits__name">Yui Hayashi</li>
+<li class="credits__name"><a href="/people/lin-you-yi/">Yui Hayashi</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon produced by The Pokémon Company / </small>Assistant<span class="credits__zh-role">（助理）</span></h3>
@@ -353,14 +353,14 @@ gf_count: 9
 <h3><small>Pokémon produced by The Pokémon Company / </small>Pokémon Brand Management<span class="credits__zh-role">（宝可梦品牌管理）</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Ryohei Itakura</li>
-<li class="credits__name">Yuka Yoshihara</li>
+<li class="credits__name"><a href="/people/ji-yuan-you-xiang/">Yuka Yoshihara</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon produced by The Pokémon Company / </small>Legal<span class="credits__zh-role">（法务）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yusuke Tomita</li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a></li>
 </ul></section>
 <section class="credits__section">
@@ -507,7 +507,7 @@ gf_count: 9
 <section class="credits__section">
 <h3>Original game system developer<span class="credits__zh-role">（原作游戏系统开发）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouichi Ooyama</li>
+<li class="credits__name"><a href="/people/oyama-koichi/">Kouichi Ooyama</a></li>
 <li class="credits__name"><a href="/people/miura-masayuki/">Masayuki Miura</a></li>
 </ul></section>
 <section class="credits__section">
@@ -678,8 +678,8 @@ gf_count: 9
 <h3><small>Pokémon produced by The Pokémon Company / </small>Legal<span class="credits__zh-role">（法务）</span></h3>
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name">Yusuke Tomita</li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 </ul></section>
 <section class="credits__section">
 <h3><small>Pokémon produced by The Pokémon Company / </small>Customer Support<span class="credits__zh-role">（客户支持）</span></h3>
@@ -698,7 +698,7 @@ gf_count: 9
 <li class="credits__name"><a href="/people/sugimoto-atsushi/">Atsushi Sugimoto</a></li>
 <li class="credits__name"><a href="/people/he-ben-tuo/">Taku Kawamoto</a></li>
 <li class="credits__name"><a href="/people/lu-lai-dao-ying-jie/">Eisuke Kasejima</a></li>
-<li class="credits__name">Yukari Fukushima</li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Very Special Thanks<span class="credits__zh-role">（特别鸣谢）</span></h3>

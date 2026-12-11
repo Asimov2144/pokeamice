@@ -114,8 +114,14 @@ carry a `kind` in the registry and never appear as co-interviewees.
 {% assign pf = site.data.people_profiles | where: "slug", page.slug | first %}
 {%- comment -%} the person's own accounts, each checked to be theirs (_data/people_social.yml); a social avatar stands in only where there is no photograph {%- endcomment -%}
 {% assign social = site.data.people_social[page.slug] %}
+{%- comment -%} curated quotes spoken by this person (_data/quotes.yml), highest-scored first; skip staff-only pages {%- endcomment -%}
+{% assign my_quotes = "" | split: "" %}
+{% if me.kind != "staff" and docs.size > 0 %}
+  {% assign my_quotes = site.data.quotes.quotes | where: "speaker", who | sort: "score" | reverse %}
+{% endif %}
 {%- comment -%} a jump line only where the page is long enough to get lost in, and has somewhere to jump to {%- endcomment -%}
 {% assign jump_sections = 0 %}
+{% if my_quotes.size > 0 %}{% assign jump_sections = jump_sections | plus: 1 %}{% endif %}
 {% if cr %}{% assign jump_sections = jump_sections | plus: 1 %}{% endif %}
 {% if docs.size > 0 %}{% assign jump_sections = jump_sections | plus: 1 %}{% endif %}
 {% if blogs.size > 0 %}{% assign jump_sections = jump_sections | plus: 1 %}{% endif %}
@@ -171,6 +177,7 @@ carry a `kind` in the registry and never appear as co-interviewees.
 
         {% if jump_sections >= 2 and jump_rows >= 40 %}
         <nav class="person__jump" aria-label="本页目录" data-person-jump>
+          {% if my_quotes.size > 0 %}<a href="#person-quotes">代表语录<b>{{ my_quotes.size }}</b></a>{% endif %}
           {% if cr %}<a href="#person-credits">参与作品<b>{{ cr.games }}</b></a>{% endif %}
           {% if docs.size > 0 %}<a href="#person-docs">{% if blogs.size > 0 %}访谈与文献{% else %}收录条目{% endif %}<b>{{ docs.size }}</b></a>{% endif %}
           {% if blogs.size > 0 %}<a href="#person-blogs">开发者博客<b>{{ blogs.size }}</b></a>{% endif %}
@@ -181,7 +188,7 @@ carry a `kind` in the registry and never appear as co-interviewees.
 
         {% if pf and pf.expertise %}
         <section class="person__section person__profile" aria-label="开发专长">
-          <h2>开发专长{% if pf.credits %} <small>{{ pf.credits.games }} 作署名{% if pf.interviews.spoken_in > 0 %} · {{ pf.interviews.spoken_in }} 篇访谈发言{% endif %}</small>{% endif %}</h2>
+          <h2>开发专长{% if pf.credits %} <small>{{ pf.credits.games }} 作署名{% if pf.interviews.spoken_in > 0 %} · {{ pf.interviews.spoken_in }} 篇访谈发言{% endif %}</small>{% elsif pf.interviews.spoken_in > 0 %} <small>{{ pf.interviews.spoken_in }} 篇访谈发言</small>{% endif %}</h2>
           <ul class="person__chips person__profile-chips">
             {% for e in pf.expertise %}<li><span>{{ e }}</span></li>{% endfor %}
           </ul>
@@ -206,7 +213,7 @@ carry a `kind` in the registry and never appear as co-interviewees.
             {% endfor %}
           </ol>
           {% endif %}
-          <p class="person__profile-note">履历由制作名单归纳；专长与要点由本站访谈译文中本人的发言归纳（DeepSeek 初稿，仅引用站内条目），编号即出处。</p>
+          <p class="person__profile-note">履历由制作名单归纳；专长与要点仅依据本站访谈译文与档案整理，编号即出处。</p>
           </details>
           {% endif %}
         </section>
@@ -221,6 +228,48 @@ carry a `kind` in the registry and never appear as co-interviewees.
               <li>{% if from_post %}<a href="{{ from_post.url | relative_url }}" title="{{ ph.source }} — {{ from_post.title }}">{% endif %}<img src="{{ ph.image | relative_url }}" alt="" loading="lazy" width="64" height="64" title="{{ ph.source }}">{% if from_post %}</a>{% endif %}<span>{{ ph.year | default: "—" }}</span></li>
             {% endfor %}
           </ul>
+        </section>
+        {% endif %}
+
+        {% if my_quotes.size > 0 %}
+        <section class="person__pubs person__quotes" id="person-quotes" aria-label="代表语录">
+          <div class="person__pubs-head">
+            <h2>代表语录 <small>{{ my_quotes.size }}</small></h2>
+            <a class="person__credits-all" href="{{ '/quotes/' | relative_url }}">全部句库</a>
+          </div>
+          <ol class="person__quotes-list">
+            {% for q in my_quotes limit: 4 %}
+              {% assign qp = mine | where_exp: "p", "p.path contains q.post" | first %}
+              {% if qp == nil %}{% assign qp = site.posts | where_exp: "p", "p.path contains q.post" | first %}{% endif %}
+              {% assign q_url = "" %}{% if qp %}{% assign q_url = qp.url | relative_url | append: "#segment-" | append: q.segment %}{% endif %}
+              <li>
+                <figure class="person__quote">
+                  {% if q_url != "" %}<a class="person__quote-hook" href="{{ q_url }}">{{ q.hook }}</a>{% else %}<span class="person__quote-hook">{{ q.hook }}</span>{% endif %}
+                  <blockquote class="person__quote-zh"{% if q_url != "" %} cite="{{ q_url }}"{% endif %}><p>{{ q.zh }}</p></blockquote>
+                  <figcaption class="person__quote-meta">{% if q_url != "" %}<a href="{{ q_url }}"><cite>{{ q.title }}</cite></a>{% else %}<cite>{{ q.title }}</cite>{% endif %}{% if q.publication %} · {{ q.publication }}{% endif %} · {{ q.year }}{% if q.reported %} <span>（报道文字）</span>{% endif %}</figcaption>
+                </figure>
+              </li>
+            {% endfor %}
+          </ol>
+          {% if my_quotes.size > 4 %}
+          <details class="person__quotes-fold">
+            <summary>其余 {{ my_quotes.size | minus: 4 }} 条语录</summary>
+            <ol class="person__quotes-list person__quotes-list--rest">
+              {% for q in my_quotes offset: 4 %}
+                {% assign qp = mine | where_exp: "p", "p.path contains q.post" | first %}
+                {% if qp == nil %}{% assign qp = site.posts | where_exp: "p", "p.path contains q.post" | first %}{% endif %}
+                {% assign q_url = "" %}{% if qp %}{% assign q_url = qp.url | relative_url | append: "#segment-" | append: q.segment %}{% endif %}
+                <li>
+                  <figure class="person__quote">
+                    {% if q_url != "" %}<a class="person__quote-hook" href="{{ q_url }}">{{ q.hook }}</a>{% else %}<span class="person__quote-hook">{{ q.hook }}</span>{% endif %}
+                    <blockquote class="person__quote-zh"{% if q_url != "" %} cite="{{ q_url }}"{% endif %}><p>{{ q.zh }}</p></blockquote>
+                    <figcaption class="person__quote-meta">{% if q_url != "" %}<a href="{{ q_url }}"><cite>{{ q.title }}</cite></a>{% else %}<cite>{{ q.title }}</cite>{% endif %}{% if q.publication %} · {{ q.publication }}{% endif %} · {{ q.year }}{% if q.reported %} <span>（报道文字）</span>{% endif %}</figcaption>
+                  </figure>
+                </li>
+              {% endfor %}
+            </ol>
+          </details>
+          {% endif %}
         </section>
         {% endif %}
 
@@ -418,7 +467,8 @@ carry a `kind` in the registry and never appear as co-interviewees.
               {% assign companion = c | person_identity %}
               <li>
                 <a href="{{ companion.url | relative_url }}">
-                  {% if ce.avatar %}<img src="{{ ce.avatar | relative_url }}" alt="" loading="lazy" width="36" height="36">{% else %}<span class="person__co-blank" aria-hidden="true">{{ ce.name | slice: 0, 1 }}</span>{% endif %}
+                  {% assign ce_av = ce.avatar | default: site.data.people_social[c].avatar %}
+                  {% if ce_av %}<img src="{{ ce_av | relative_url }}" alt="" loading="lazy" width="36" height="36">{% else %}<span class="person__co-blank" aria-hidden="true">{{ ce.name | slice: 0, 1 }}</span>{% endif %}
                   <span class="person__co-name">{% include person-name.html person=c %}</span>
                   <b>{{ n }}</b>
                 </a>

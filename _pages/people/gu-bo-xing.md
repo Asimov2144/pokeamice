@@ -4,7 +4,9 @@ title: 谷博行
 person: 谷博行
 slug: gu-bo-xing
 permalink: /people/gu-bo-xing/
-aliases: []
+aliases:
+- 谷博行
+- Hiroyuki Tani
 avatar: ''
 avatar_source: ''
 search: false

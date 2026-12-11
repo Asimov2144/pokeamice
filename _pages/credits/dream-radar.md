@@ -26,7 +26,7 @@ sitemap: true
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/isari-yasunori/">Yasunori Isari</a> <small>いさり やすのり</small></li>
 <li class="credits__name">Yasuhiro Ito <small>いとう やすひろ</small></li>
-<li class="credits__name">Hiroshi Igarashi <small>いがらし ひろし</small></li>
+<li class="credits__name"><a href="/people/wu-shi-lan-kuan/">Hiroshi Igarashi</a> <small>いがらし ひろし</small></li>
 <li class="credits__name"><a href="/people/unno-takao/">Takao Unno</a> <small>うんの たかお</small></li>
 <li class="credits__name"><a href="/people/saito-masafumi/">Masafumi Saito</a> <small>さいとう まさふみ</small></li>
 </ul></section>
@@ -57,14 +57,14 @@ sitemap: true
 <section class="credits__section">
 <h3>Concept Design<span class="credits__zh-role">（概念设计）</span><span class="credits__ja-role">せってい</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/matsumiya-toshinobu/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
+<li class="credits__name"><a href="/people/song-gong-ren-zhan/">Toshinobu Matsumiya</a> <small>松宮稔展 · まつみや としのぶ</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Technical Support<span class="credits__zh-role">（技术支持）</span><span class="credits__ja-role">テクニカルサポート</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Hiroyuki Ogasawara <small>おがさわら ひろゆき</small></li>
-<li class="credits__name">Katsunori Orimoto <small>おりもと かつのり</small></li>
-<li class="credits__name">Rie Takeuchi <small>たけうち りえ</small></li>
+<li class="credits__name"><a href="/people/ogasawara-yutaka/">Hiroyuki Ogasawara</a> <small>おがさわら ひろゆき</small></li>
+<li class="credits__name"><a href="/people/orimoto-tetsuya/">Katsunori Orimoto</a> <small>おりもと かつのり</small></li>
+<li class="credits__name"><a href="/people/takeuchi-atsushi/">Rie Takeuchi</a> <small>たけうち りえ</small></li>
 <li class="credits__name"><a href="/people/ichibayashi-hironori/">Hironori Ichibayashi</a> <small>いちばやし ひろのり</small></li>
 <li class="credits__name"><a href="/people/furukawa-shuhei/">Shuhei Furukawa</a> <small>ふるかわ しゅうへい</small></li>
 </ul></section>
@@ -323,7 +323,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Supervisors<span class="credits__zh-role">（监修）</span><span class="credits__ja-role">スーパーバイザー</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/irie-katsuyoshi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
+<li class="credits__name"><a href="/people/ru-jiang-sheng-yi/">Katsuyoshi Irie</a> <small>いりえ かつよし</small></li>
 <li class="credits__name"><a href="/people/masuda-junichi/">Junichi Masuda</a> <small>増田順一 · ますだ じゅんいち</small></li>
 </ul></section>
 <section class="credits__section">

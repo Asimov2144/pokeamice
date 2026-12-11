@@ -65,14 +65,14 @@ gf_count: 0
 <section class="credits__section">
 <h3>Logo designed by Creatures Inc.</h3>
 <ul class="credits__names">
-<li class="credits__name">Satoru Nagaya</li>
+<li class="credits__name"><a href="/people/zhang-wu-wu/">Satoru Nagaya</a></li>
 <li class="credits__name">Ikumi Fujishiro</li>
 <li class="credits__name">Chiaki Shinkai</li>
 </ul></section>
 <section class="credits__section">
 <h3>Illustration<span class="credits__zh-role">（插画）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouki Saitou</li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saitou</a></li>
 </ul></section>
 <section class="credits__section">
 <h3>Pokémon produced by<span class="credits__zh-role">（宝可梦制作）</span></h3>
@@ -127,15 +127,15 @@ gf_count: 0
 <h3>Pokémon Brand Management<span class="credits__zh-role">（宝可梦品牌管理）</span></h3>
 <ul class="credits__names">
 <li class="credits__name">Ryohei Itakura</li>
-<li class="credits__name">Yuka Yoshihara</li>
+<li class="credits__name"><a href="/people/ji-yuan-you-xiang/">Yuka Yoshihara</a></li>
 <li class="credits__name">Rieko Kuji</li>
 </ul></section>
 <section class="credits__section">
 <h3>Legal<span class="credits__zh-role">（法务）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Yusuke Tomita</li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name"><a href="/people/arai-kensuke/">Kensuke Arai</a></li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a></li>
 </ul></section>
@@ -149,7 +149,7 @@ gf_count: 0
 <section class="credits__section">
 <h3>Promotion<span class="credits__zh-role">（宣传）</span></h3>
 <ul class="credits__names">
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name"><a href="/people/mochida-keiko/">Keiko Mochida</a></li>
 <li class="credits__name">Kaoru Kashiba</li>
 <li class="credits__name">Morito Iwanaga</li>
@@ -159,7 +159,7 @@ gf_count: 0
 <ul class="credits__names">
 <li class="credits__name"><a href="/people/suenaga-yasunori/">Yasunori Suenaga</a></li>
 <li class="credits__name"><a href="/people/sowa-takanori/">Takanori Sowa</a></li>
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name"><a href="/people/arai-kenichi/">Kenichi Arai</a></li>
 <li class="credits__name">Daigorotoyohide Suga</li>
 <li class="credits__name">Yoshitaka Fujiwara</li>

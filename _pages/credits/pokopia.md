@@ -735,17 +735,17 @@ gf_count: 35
 <li class="credits__name"><a href="/people/oohashi-mikiko/">Mikiko Ohashi</a> <small>おおはし みきこ</small></li>
 <li class="credits__name"><a href="/people/tanaka-masami/">Masami Tanaka</a> <small>たなか まさみ</small></li>
 <li class="credits__name"><a href="/people/sugimoto-atsushi/">Atsushi Sugimoto</a> <small>すぎもと あつし</small></li>
-<li class="credits__name"><a href="/people/uego-yoriomi/">Yoriomi Uego</a> <small>うえごう よりおみ</small></li>
+<li class="credits__name"><a href="/people/shang-xiang-lai-chen/">Yoriomi Uego</a> <small>うえごう よりおみ</small></li>
 <li class="credits__name">Chie Shinno <small>しんの ちえ</small></li>
 <li class="credits__name"><a href="/people/hanawa-ryosuke/">Ryosuke Hanawa</a> <small>はなわ りょうすけ</small></li>
 <li class="credits__name"><a href="/people/fukunaga-sususmu/">Susumu Fukunaga</a> <small>福永晋 · ふくなが すすむ</small></li>
 <li class="credits__name"><a href="/people/hirobe-keita/">Keita Hirobe</a> <small>ひろべ けいた</small></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a> <small>おおぼら しょういち</small></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a> <small>おおぼら しょういち</small></li>
 <li class="credits__name is-gf"><a href="/people/masuda-junichi/">Junichi Masuda</a><img class="credits__gf" src="/assets/img/works/gamefreak-mark.svg" alt="Game Freak" title="Game Freak 成员（按名单推断：在 20 部 GF 自研作品里有开发职务署名，最早 1996）"> <small>増田順一 · ますだ じゅんいち</small></li>
 <li class="credits__name">Masao Iuchi <small>いうち まさお</small></li>
 <li class="credits__name"><a href="/people/lu-lai-dao-ying-jie/">Eisuke Kasejima</a> <small>かせじま えいすけ</small></li>
 <li class="credits__name"><a href="/people/suenaga-yasunori/">Yasunori Suenaga</a> <small>すえなが やすのり</small></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a> <small>はやかわ ひろたか</small></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a> <small>はやかわ ひろたか</small></li>
 <li class="credits__name"><a href="/people/miyahara-toshio/">Toshio Miyahara</a> <small>みやはら としお</small></li>
 <li class="credits__name"><a href="/people/kawaguchi-rui/">Rui Kawaguchi</a> <small>かわぐち るい</small></li>
 <li class="credits__name">Sakura Tomono <small>ともの さくら</small></li>

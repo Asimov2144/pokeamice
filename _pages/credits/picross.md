@@ -47,7 +47,7 @@ gf_count: 4
 <section class="credits__section">
 <h3>Illustration<span class="credits__zh-role">（插画）</span><span class="credits__ja-role">イラストレーション</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kouki Saitou <small>斉藤コーキ · さいとう こーき</small></li>
+<li class="credits__name"><a href="/people/saito-kouki/">Kouki Saitou</a> <small>斉藤コーキ · さいとう こーき</small></li>
 </ul></section>
 <section class="credits__section">
 <h3>Logo Design<span class="credits__zh-role">（标志设计）</span><span class="credits__ja-role">ロゴデザイン</span></h3>
@@ -230,10 +230,10 @@ gf_count: 4
 <li class="credits__name">Madoka Nishizawa <small>にしざわ まどか</small></li>
 <li class="credits__name">Eriko Suzuki <small>すずき えりこ</small></li>
 <li class="credits__name"><a href="/people/sawabe-nobuhiro/">Nobuhiro Sawabe</a> <small>さわべ のぶひろ</small></li>
-<li class="credits__name">Shun Ohinata <small>おおひなた しゅん</small></li>
+<li class="credits__name"><a href="/people/da-ri-xiang-jun/">Shun Ohinata</a> <small>おおひなた しゅん</small></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a> <small>たきざわ みちこ</small></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a> <small>はやかわ ひろたか</small></li>
-<li class="credits__name">Yukari Fukushima <small>ふくしま ゆかり</small></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a> <small>はやかわ ひろたか</small></li>
+<li class="credits__name"><a href="/people/fu-dao/">Yukari Fukushima</a> <small>ふくしま ゆかり</small></li>
 <li class="credits__name">Dario De Leo <small>ダリオ デレオ</small></li>
 <li class="credits__name">Lubov Blaesing <small>ルボフ ブレージング</small></li>
 <li class="credits__name"><a href="/people/sawabe-ryoko/">Ryoko Sawabe</a> <small>さわべ りょうこ</small></li>

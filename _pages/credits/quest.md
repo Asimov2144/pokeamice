@@ -313,7 +313,7 @@ sitemap: true
 <section class="credits__section">
 <h3>Artwork<span class="credits__zh-role">（美术素材）</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Nagaya Satoru</li>
+<li class="credits__name"><a href="/people/zhang-wu-wu/">Nagaya Satoru</a></li>
 <li class="credits__name">Shinpo Ayano</li>
 <li class="credits__name">Suzuki Akiyo</li>
 <li class="credits__name">Shinkai Chiaki</li>
@@ -348,16 +348,16 @@ sitemap: true
 <li class="credits__name"><a href="/people/fukunaga-sususmu/">Susumu Fukunaga</a> <small>福永晋</small></li>
 <li class="credits__name"><a href="/people/sawabe-nobuhiro/">Nobuhiro Sawabe</a></li>
 <li class="credits__name"><a href="/people/nomoto-retsuji/">Retsuji Nomoto</a></li>
-<li class="credits__name"><a href="/people/obora-shoichi/">Shoichi Obora</a></li>
+<li class="credits__name"><a href="/people/da-dong-xiang-yi/">Shoichi Obora</a></li>
 <li class="credits__name">Kazuyoshi Kojima</li>
 <li class="credits__name"><a href="/people/mochida-keiko/">Keiko Mochida</a></li>
 <li class="credits__name">Kaoru Kashiba</li>
 <li class="credits__name">Tatsuro Takahashi</li>
 <li class="credits__name">Momoko Yoshida</li>
 <li class="credits__name">Daisuke Takami</li>
-<li class="credits__name">Yusuke Tomita</li>
+<li class="credits__name"><a href="/people/tomita-yusuke/">Yusuke Tomita</a></li>
 <li class="credits__name"><a href="/people/takizawa-michiko/">Michiko Takizawa</a></li>
-<li class="credits__name"><a href="/people/hayakawa-hirotaka/">Hirotaka Hayakawa</a></li>
+<li class="credits__name"><a href="/people/zao-chuan-yu-chong/">Hirotaka Hayakawa</a></li>
 <li class="credits__name">Maiko Usami</li>
 <li class="credits__name"><a href="/people/tamura-junko/">Junko Tamura</a></li>
 <li class="credits__name"><a href="/people/okubo-kenji/">Kenji Okubo</a></li>

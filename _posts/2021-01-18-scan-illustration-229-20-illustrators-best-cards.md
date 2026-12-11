@@ -67,7 +67,7 @@ entities:
   - Shibuzoh
   - SUI
   - chibi
-  - Saya Tsuruta
+  - つるたさや
   - 长泽真
   - nagimiso
   - 马场由起子

@@ -221,6 +221,85 @@
   .person__profile-note { margin: 0; color: $muted-text-color; font-size: 0.7rem; }
 }
 
+/* ---- 代表语录: restrained editorial typography, hairline dividers, no card boxes ---- */
+.person__quotes { margin-bottom: 24px; }
+
+.person__quotes-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid mix(#fff, $border-color, 40%);
+  }
+
+  &--rest > li:first-child { border-top: 1px solid mix(#fff, $border-color, 40%); }
+}
+
+.person__quote {
+  margin: 0;
+  padding: 0;
+}
+
+.person__quote-hook {
+  display: inline-block;
+  margin: 0 0 4px;
+  color: $text-color;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: none;
+
+  &:hover { color: $primary-color; }
+}
+
+.person__quote-zh {
+  margin: 0 0 5px;
+  border: 0;
+  padding: 0;
+  font-style: normal;
+
+  p {
+    margin: 0;
+    color: mix(#000, $muted-text-color, 45%);
+    font-size: 0.84rem;
+    line-height: 1.7;
+  }
+}
+
+.person__quote-meta {
+  margin: 0;
+  color: $muted-text-color;
+  font-size: 0.73rem;
+  line-height: 1.5;
+
+  cite { font-style: normal; }
+  a { color: $muted-text-color; text-decoration: none; &:hover { color: $primary-color; text-decoration: underline; } }
+}
+
+.person__quotes-fold {
+  margin-top: 6px;
+
+  > summary {
+    display: inline-block;
+    padding: 4px 0;
+    color: $muted-text-color;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker { display: none; }
+    &::before { content: "▸"; display: inline-block; width: 1em; transition: transform 0.15s; }
+    &:hover { color: $primary-color; }
+  }
+
+  &[open] > summary { margin-bottom: 2px; }
+  &[open] > summary::before { transform: rotate(90deg); }
+}
+
 .person__mentions {
   margin: 0;
   padding: 0;
@@ -505,6 +584,7 @@
 
 /* where a section lands under the jump line */
 .person__pubs,
+.person__quotes,
 .person__mentions-sec,
 .person__stream { scroll-margin-top: 48px; }
 
@@ -669,10 +749,13 @@ body.theme-bg-black:not(.archive-reproduction-theme):not([data-era]) .person--pr
   --pn-mute: #a6afb9;
   --pn-rule: #3a424c;
 
-  .person__pub-title, .person__jump a[aria-current], .person__src li > a, .person__stream-list a, .person__co a { color: var(--pn-text) !important; }
-  .person__jump a, .person__stream-all a { color: var(--pn-mute) !important; }
-  .person__pub-title:hover, .person__jump a:hover, .person__src li > a:hover span, .person__stream-list a:hover, .person__stream-all a:hover { color: #7cc4ea !important; }
-  .person__profile-fold summary { color: #7cc4ea; small { color: var(--pn-mute); } }
+  .person__pub-title, .person__quote-hook, .person__jump a[aria-current], .person__src li > a, .person__stream-list a, .person__co a { color: var(--pn-text) !important; }
+  .person__jump a, .person__stream-all a, .person__quote-meta a { color: var(--pn-mute) !important; }
+  .person__pub-title:hover, .person__quote-hook:hover, .person__quote-meta a:hover, .person__jump a:hover, .person__src li > a:hover span, .person__stream-list a:hover, .person__stream-all a:hover { color: #7cc4ea !important; }
+  .person__profile-fold summary, .person__quotes-fold > summary:hover { color: #7cc4ea; small { color: var(--pn-mute); } }
+  .person__quotes-list > li, .person__quotes-list--rest > li:first-child { border-color: var(--pn-rule); }
+  .person__quote-zh p { color: #d3d9e0; }
+  .person__quote-meta, .person__quotes-fold > summary { color: var(--pn-mute); }
 
   .person__head { border-bottom-color: var(--pn-rule); }
   .person__role, .person__credit, .person__social-label, .person__social small,

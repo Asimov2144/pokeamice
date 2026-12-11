@@ -75,7 +75,7 @@ gf_count: 3
 <section class="credits__section">
 <h3>Pokémon mini Project (TPC)<span class="credits__zh-role">（宝可梦迷你项目（TPC））</span></h3>
 <ul class="credits__names">
-<li class="credits__name">Kunimi Kawamura</li>
+<li class="credits__name"><a href="/people/kawamura-kunimi/">Kunimi Kawamura</a></li>
 <li class="credits__name"><a href="/people/jiu-xu-mei-long-tai/">Ryuta Kusumi</a></li>
 <li class="credits__name"><a href="/people/uesugi-hiroyuki/">Hiroyuki Uesugi</a></li>
 </ul></section>
