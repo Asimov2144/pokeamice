@@ -67,7 +67,7 @@ parallel_items:
 - original: 株式会社ポケモンが、7月17日よりよみうりランド内にオープンするネイチャーアドベンチャー**『Pokémon WONDER（ポケモンワンダー）』**。そのオープンに先駆けて、メディア向け発表会＆先行体験会が7月1日に開催された。本稿ではその中から、主に先行体験会の模様を中心にレポートする。
   translation: 株式会社宝可梦将于 7 月 17 日在读卖乐园内开放自然冒险项目**《Pokémon WONDER（宝可梦WONDER）》**。开幕前夕，7 月 1 日举办了面向媒体的发布会与先行体验会。本文主要聚焦先行体验会的现场情况进行报道。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/001.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/001.webp
   alt: 自然素材で作られたポケモンがタヌキやアリに食べられてしまうことも!? 大自然の中でポケモンを探すアトラクション「ポケモンワンダー」にさっそく行ってみた！_001
 - original: 取材・文／高島おしゃむ
   translation: 采访・撰文／高岛おしゃむ
@@ -97,7 +97,7 @@ parallel_items:
   - navy
   - navy
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/002.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/002.webp
   alt: 宝可梦公司社长石原恒和。
   caption: 宝可梦公司社长石原恒和。
   caption_original: ポケモン代表取締役の石原恒和氏。
@@ -108,7 +108,7 @@ parallel_items:
 - original: 自然に興味はあるが、一歩ためらってしまう子供が増えてきている。そうした子供たちに、どうやって自然の中に飛び込んでもらうのかが本イベントの最大の課題だった。もっとも重視したのが、ポケモンをどこにどのように隠すかということで、何が何でも自然に飛び込ませるような仕掛けを考えている。
   translation: 如今对自然感兴趣却不敢迈出一步的孩子越来越多，如何让他们主动投身自然，是本次活动最大的课题。团队最看重的是把宝可梦藏在何处、如何隐藏，千方百计设计出能促使孩子走进自然的机关。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/003.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/003.webp
   alt: SIX INC. 的本山敬一。
   caption: SIX INC. 的本山敬一。
   caption_original: SIX INC.の本山敬一氏
@@ -119,7 +119,7 @@ parallel_items:
 - original: そこで、もっと高次元の自分で考えることを楽しめるようにしたいとという想いを石原恒和氏に伝えたのがきかっけで、今回の企画がスタートしている。
   translation: 因此，他向石原恒和提出“想做出更高层次、让玩家享受自主思考乐趣的体验”，这一想法便成了本次企划的起点。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/004.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/004.webp
   alt: RIDDLER 社长松丸亮吾。
   caption: RIDDLER 社长松丸亮吾。
   caption_original: RIDDLER代表取締役の松丸亮吾氏
@@ -144,12 +144,12 @@ parallel_items:
   em_tones:
   - navy
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/005.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/005.webp
   alt: 研究员大厅建筑，同时也用作发布会场地。
   caption: 研究员大厅建筑，同时也用作发布会场地。
   caption_original: リサーチャーロビーの建物。発表会の会場としても使われた。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/006.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/006.webp
   alt: 研究员大厅内部似乎陈列着关于宝可梦的各种情报……！？
   caption: 研究员大厅内部似乎陈列着关于宝可梦的各种情报……！？
   caption_original: リサーチャーロビーの中には、なにやらポケモンたちに関する様々な情報が……!?
@@ -161,7 +161,7 @@ parallel_items:
 - original: ちなみに、今回は「古代の石垣コース」をメインにエリアの探索が行われた。
   translation: 本次体验以“古代石垣路线”为主展开探索。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/007.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/007.webp
   alt: クレソ博士（CV：坂本真绫）与皮卡丘（CV：大谷育江）登场，行前说明随之开始。
   caption: クレソ博士（CV：坂本真绫）与皮卡丘（CV：大谷育江）登场，行前说明随之开始。
   caption_original: クレソ博士（CV:坂本真綾さん）とピカチュウ（CV:大谷育江さん）が登場し、オリエンテーションが開始される。
@@ -175,7 +175,7 @@ parallel_items:
   em_tones:
   - navy
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/008.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/008.webp
   alt: 亲身体验时，或许会惊讶于“雾居然这么浓！？”
   caption: 亲身体验时，或许会惊讶于“雾居然这么浓！？”
   caption_original: 実際に体験してみると、こんなに霧が濃いの!? と驚くかもしれない。
@@ -193,7 +193,7 @@ parallel_items:
   caption: 这就是“Wonder Field”。遗憾的是当天从早上下起的雨影响了场地状况，此次体验会未能入内调查。
   caption_original: こちらが「ワンダーフィールド」。残念ながらこの日は、朝から続いた雨の影響で今回の体験会では調査を行うことができなかった。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/010.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/010.webp
   alt: 探索过程中发给参加者的小册子。体验会时一次发了 3 册，正式活动则会按顺序逐册发放。“古代石垣路线”为橙色封面，“低语竹林路线”为绿色封面，以此作区分。至于里面的内容，欢迎亲自参加活动一探究竟。
   caption: 探索过程中发给参加者的小册子。体验会时一次发了 3 册，正式活动则会按顺序逐册发放。“古代石垣路线”为橙色封面，“低语竹林路线”为绿色封面，以此作区分。至于里面的内容，欢迎亲自参加活动一探究竟。
   caption_original: これが探索中に渡される冊子。3冊同時に渡されたが、実際のイベントではひとつずつ順番に渡される。「古代の石垣コース」は表紙がオレンジ、「ささやきの竹林コース」は表紙が緑と色分けも行われているそうだ。中身がどうなっているかについては、実際にイベントに参加して確かめてみてほしい。
@@ -217,7 +217,7 @@ parallel_items:
   caption: 先人书斋。建筑外墙缠满藤蔓，看上去颇有年代感。
   caption_original: 先人の書斎。建物の外観にはツタが絡まりついており、昔に建てられた場所のようだ。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/012.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/012.webp
   alt: 这里似乎也进行过宝可梦研究……不过目前仍在开发阶段，正式开放时可能还会有所调整。
   caption: 这里似乎也进行过宝可梦研究……不过目前仍在开发阶段，正式开放时可能还会有所调整。
   caption_original: こちらでもポケモンの研究が行われていたようだが……。こちらはまだまだ開発段階にあるそうで、実際のサービス開始時にはまた変わっている可能性もある。
@@ -235,12 +235,12 @@ parallel_items:
   caption: 这就是“林隙空地”。左后方似乎延伸着一条兽道般的小径。
   caption_original: こちらが「こもれびあきち」。左奥には、なにやらけもの道のようなものが続いている。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/014.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/014.webp
   alt: 孩子们找到的是藏在树叶上的绿毛虫。
   caption: 孩子们找到的是藏在树叶上的绿毛虫。
   caption_original: 子どもたちが見つけたのは、葉っぱに隠れていたキャタピーだ。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/015.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/015.webp
   alt: 这是绿毛虫的特写。要找出它恐怕相当不易？
   caption: 这是绿毛虫的特写。要找出它恐怕相当不易？
   caption_original: こちらがキャタピーのアップ。これを見つけるのは、なかなか至難の業か？
@@ -279,7 +279,7 @@ parallel_items:
   caption: “古代石垣路线”的高潮探索区域——“古代石垣”。
   caption_original: 「古代の石垣コース」のクライマックスである、探索エリアの「古代の石垣」。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/020.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/020.webp
   alt: 试着摇晃树木……
   caption: 试着摇晃树木……
   caption_original: 木を揺すってみると……。
@@ -289,7 +289,7 @@ parallel_items:
   caption: 结草儿从树上垂落下来！
   caption_original: ミノムッチが上から落ちてきた！
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/022.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/022.webp
   alt: 草木间藏着铁甲蛹的身影。它是用一整片棕榈叶编织成形，再以胡颓子叶点缀双眼制作而成的。
   caption: 草木间藏着铁甲蛹的身影。它是用一整片棕榈叶编织成形，再以胡颓子叶点缀双眼制作而成的。
   caption_original: 草の合間には、トランセルの姿が。こちらは、棕櫚の葉を1枚使って織り込んでいき、グミの葉を目に付いて作られている。
@@ -301,7 +301,7 @@ parallel_items:
 - original: 3つのエリアすべてで調査が終わると、最後にクレス博士に調査報告を行い、イベントは終了となる。イベント終了時には探索中に使用した冊子とは別に、表紙に厚紙を使用した冊子をもらうことができる。
   translation: 完成全部 3 个区域的调查后，最后向クレソ博士提交报告，活动便告一段落。结束时除了探索用的册子外，还会获赠一本硬卡纸封面的纪念册。
 - type: image
-  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/024.jpg
+  image: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/024.webp
   alt: 活动结束时获赠的纪念册。旁边的黄色数码相机是用来拍摄所发现宝可梦的租借设备。
   caption: 活动结束时获赠的纪念册。旁边的黄色数码相机是用来拍摄所发现宝可梦的租借设备。
   caption_original: 終了後にもらえる冊子。黄色いデジカメは、見つけたポケモンを撮影するために貸し出されるものだ。

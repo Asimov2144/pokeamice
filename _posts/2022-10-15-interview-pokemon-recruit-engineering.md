@@ -22,13 +22,13 @@ original_url: https://recruit.pokemon.co.jp/saiyo/interview/engineering.html
 outlet: 株式会社ポケモン 採用情報 Special Interview
 interviewee: 太田（开发支援部技术总监）、小川（Pokémon GO推进室技术总监）
 interviewer: 株式会社宝可梦 招聘专栏
-hero_image: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.jpg
+hero_image: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-engineering/engineering_img.webp
   alt: 株式会社宝可梦两位技术总监小川（左，身穿黑色工装衬衫）与太田（右，身穿白色长袖上衣）在办公室内并肩合影
   caption: 株式会社宝可梦技术总监小川（左）与太田（右）
 - type: heading
@@ -36,8 +36,8 @@ parallel_items:
   original: 対談メンバー プロフィール
   translation: "对谈成员简介"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-engineering/entry1.png
-  translation: /assets/img/interviews/2022-tpc-recruit-engineering/entry1.png
+  original: /assets/img/interviews/2022-tpc-recruit-engineering/entry1.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-engineering/entry1.webp
   alt: 开发支援部技术总监太田身穿米白色开衫微笑的圆形半身肖像照
   caption: 太田　开发支援部 技术总监
 - type: text
@@ -46,8 +46,8 @@ parallel_items:
   original: "太田　開発支援部　テクニカルディレクター"
   translation: "太田：开发支援部 技术总监。"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-engineering/entry2.png
-  translation: /assets/img/interviews/2022-tpc-recruit-engineering/entry2.png
+  original: /assets/img/interviews/2022-tpc-recruit-engineering/entry2.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-engineering/entry2.webp
   alt: Pokémon GO推进室技术总监小川在宝可梦毛绒玩偶展示架前微笑的圆形半身肖像照
   caption: 小川　Pokémon GO推进室 技术总监
 - type: text
@@ -76,8 +76,8 @@ parallel_items:
   original: 株式会社ポケモンに入社した、きっかけを教えてください。
   translation: "请谈谈加入株式会社宝可梦的契机。"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b1.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b1.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b1.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b1.webp
   alt: 会议室对谈现场：小川（右）面带微笑与坐在对面的太田（左，背影）围着笔记本电脑交谈
   caption: 在会议室中面对面交谈的小川（右）与太田（左）
 - type: text
@@ -97,8 +97,8 @@ parallel_items:
   original: これまでで特にやりがいを感じた業務について、教えてください。
   translation: "迄今为止，哪项工作让您特别有成就感？"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b2.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b2.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b2.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b2.webp
   alt: 身穿米白色开衫的太田坐在笔记本电脑前开怀大笑的单人访谈照
   caption: 在访谈中笑着畅谈开发经历的太田
 - type: text
@@ -108,8 +108,8 @@ parallel_items:
   translation: "是与Niantic的各位一起开发《Pokémon GO》。开发一款兼具新意和独特性的全新手机游戏，本身就很有成就感。当时，我独自前往美国旧金山，在Niantic的办公室与他们的工程师并排而坐，一起推进开发。Niantic的工程师技术水平很高，能与他们一边交流想法、一边开发，让我很受启发，也学到了很多，这是我印象很深的经历。当然，我们也遇到了各种问题。正因如此，游戏发布后的反响超出想象，看到用户玩得开心时，我感受到了很大的成就感。"
   role: answer
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b3.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b3.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b3.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b3.webp
   alt: 会议室对谈现场：小川（右）抬手比划发言，坐在对面的太田（左）微笑倾听
   caption: 在会议桌前交流技术细节的太田（左）与小川（右）
 - type: text
@@ -135,8 +135,8 @@ parallel_items:
   original: 大変だった点はありますか？
   translation: "工作中有哪些困难？"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b4.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b4.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b4.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b4.webp
   alt: 身穿黑色工装衬衫的小川单手轻托下巴、面带微笑的单人访谈照
   caption: 在访谈中微笑回顾项目历程的小川
 - type: text
@@ -156,8 +156,8 @@ parallel_items:
   original: 株式会社ポケモンならではの、モノづくりの面白さを教えてください。
   translation: "在株式会社宝可梦制作产品，有哪些独特的乐趣？"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b5.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b5.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-engineering/img_b5.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-engineering/img_b5.webp
   alt: 小川（左）与太田（右）在办公室绿植前面对面笑着交谈的合影
   caption: 在办公室内轻松交谈欢笑的小川（左）与太田（右）
 - type: text

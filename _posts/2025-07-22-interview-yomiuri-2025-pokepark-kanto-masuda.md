@@ -26,7 +26,7 @@ interviewee: 增田顺一
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/001.jpg
+hero_image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/001.webp
 source:
   title: 「いつでもポケモンに会える」「手をのばせば実際に触れる」場所にこだわり…増田順一・チーフ・クリエイティブ・フェロー
   url: https://www.yomiuri.co.jp/national/20250715-OYT1T50180/
@@ -50,7 +50,7 @@ parallel_items:
 - original: ２０２６年春、よみうりランド遊園地（東京都稲城市、川崎市）内に「ポケパーク カントー」がオープンする。プロジェクトの陣頭指揮を執るポケモン社の増田順一・チーフ・クリエイティブ・フェロー（５７）に、施設に込めた思いや見どころを聞いた。
   translation: 2026年春季，“宝可乐园 关东”将在读卖乐园（东京都稻城市、川崎市）内开业。我们就寄托在设施中的想法与看点，采访了负责该项目总指挥的宝可梦公司首席创意研究员增田顺一（57岁）。
 - type: image
-  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/001.jpg
+  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/001.webp
   alt: “宝可乐园 关东”官方主视觉插画：郁郁葱葱的森林小径上聚集着皮卡丘、伊布、妙蛙种子、杰尼龟、小火龙、波波等众多关都地区宝可梦，上方醒目标注“PokéPark KANTO”标志，远处林间可见草纱镇的宝可梦中心与友好商店
   caption: “宝可乐园 关东”官方主视觉图（文中所有配图均为概念示意图）
 - original: 「ポケパーク カントー」を作ろうと思ったきっかけは。
@@ -62,7 +62,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 宝可梦首款电子游戏《宝可梦 红·绿》于1996年发售，到明年就是30周年了。这期间，以游戏为核心，动画、卡牌游戏等相继展开，全世界的粉丝得以乐在其中。我在国内外活动中见到粉丝，觉得通过宝可梦让人与人连接起来的感觉非常好。
 - type: image
-  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/002.jpg
+  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/002.webp
   alt: 宝可梦公司首席创意研究员增田顺一身穿黑色短袖衬衫坐在桌前接受采访，双手托起一只皮卡丘毛绒玩偶，桌面上并排摆着伊布、走路草、喇叭芽、尼多朗与尼多兰毛绒玩偶
   caption: 接受读卖新闻专访的增田顺一首席创意研究员
 - original: 作り手としては、最初のゲームを作っていた頃から、ポケモンを通じてコミュニケーションを取ってもらうことを大事にしていたんです。人と人とが出会い、ポケモンを交換して、友だちができていく、ということを意識していました。
@@ -82,7 +82,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 它由“宝可梦森林”和“草纱镇”两个区域构成。在游戏里，也有在野生宝可梦潜伏的森林和草丛中冒险、穿过那里抵达安全城镇后松一口气的感觉。我想大家在这里能体验到同样的感受。
 - type: image
-  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/003.jpg
+  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/003.webp
   alt: “宝可乐园 关东”园区鸟瞰示意图：白色实线将园区清晰划分为左上方的“草纱镇”区域（含广场、商店与旋转木马）以及右下方的“宝可梦森林”林间步道区域
   caption: “宝可乐园 关东”园区导览示意图：由草纱镇（左上）与宝可梦森林（右下）两大区域构成
 - original: ポケモンフォレストは、ポケモンたちが生活している自然豊かな森です。きのみがいっぱいあって、ポケモンが集まっています。フォレストを歩いて行くと、たくさんのポケモンがいますが、ほとんどが野生です。訪れた人には、ポケモントレーナーの気分になって冒険してほしいですね。
@@ -90,7 +90,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 宝可梦森林是宝可梦们栖息的自然丰饶之森。那里有很多树果，吸引着宝可梦聚集。走在森林里会看到许多宝可梦，而且几乎都是野生的。希望来访的人能怀着宝可梦训练家的心情去冒险。
 - type: image
-  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/004.jpg
+  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/004.webp
   alt: “草纱镇”概念插画：中央为西狮海壬雕像喷泉广场，左右两侧分别是红顶宝可梦中心与蓝顶友好商店，远处为红顶市集摊位街道、皮卡丘游乐设施与旋转木马
   caption: “草纱镇”概念图：包含西狮海壬喷泉、宝可梦中心、友好商店、宝可梦训练家市集与游乐设施
 - original: カヤツリタウンは、ポケモントレーナーズマーケットを中心にして、色々な買い物ができます。みんなでお祭りのように楽しんでもらいたいと思っていて、パレードや、ポケモンたちとのグリーティングも予定しています。アトラクションも二つあるので、楽しんでもらいたいですね。
@@ -110,12 +110,12 @@ parallel_items:
   speaker: 增田顺一
   translation: 这次我刻意与数字技术保持距离，把重点放在“宝可梦真实存在的世界”和“能触摸到”这两点上。在《Pokémon GO》里，举起智能手机，就能看到宝可梦仿佛出现在现实世界中。但伸出手去，它并不在那里。让宝可梦真实存在、并且能触摸到，这是此前没有做过的尝试，所以我想挑战一下。
 - type: image
-  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/005.jpg
+  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/005.webp
   pair: start
   alt: 林间落叶地上的一只紫色尼多朗与一只淡蓝色尼多兰实体雕塑在阳光与灌木丛间彼此对望
   caption: 宝可梦森林概念示意：在林间枯叶丛中彼此张望的尼多朗与尼多兰
 - type: image
-  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/006.jpg
+  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/006.webp
   pair: end
   alt: 阳光斑驳的草丛中，一只蓝色走路草面向镜头伫立，后方林木间隐约可见两只喇叭芽探出身影
   caption: 宝可梦森林概念示意：栖息在林下草丛中的走路草与后方的喇叭芽
@@ -132,12 +132,12 @@ parallel_items:
   speaker: 增田顺一
   translation: 宝可梦是生物，就像没有两个相同的人一样，每一只的性格也各不相同。“宝可乐园 关东”里有超过600只宝可梦，每一只我都构思了故事。比如因为害羞，所以视线稍微朝下之类。希望大家也能关注那只宝可梦在看什么，留意它的视线。
 - type: image
-  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/007.jpg
+  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/007.webp
   pair: start
   alt: 明媚阳光照耀的茂密绿草丛中，两只伊布实体雕塑前后错落，前景伊布回头张望，后景伊布伫立草间
   caption: 宝可梦森林概念示意：穿梭于阳光草丛中的两只伊布
 - type: image
-  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/008.jpg
+  image: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/008.webp
   pair: end
   alt: 林间绿叶与树干掩映之下，一只树才怪实体雕塑高举双臂模仿树木姿态立于草地中央
   caption: 宝可梦森林概念示意：隐藏在树木花草间的树才怪

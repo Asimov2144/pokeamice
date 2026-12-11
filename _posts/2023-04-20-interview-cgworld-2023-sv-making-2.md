@@ -19,7 +19,7 @@ tags:
 - Creatures
 - 动作设计
 - 技术专题
-hero_image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/004.jpg
+hero_image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/004.webp
 publication: CGWORLD.jp（2023-04-20）
 source_kind: media_interview
 author: 若杉（CGWORLD）
@@ -54,11 +54,11 @@ parallel_items:
 - original: ※本記事は月刊『CGWORLD + digital video』vol.296（2023年4月号）掲載の「とことん深掘り！ゲームのアニメーション PART02 ポケットモンスター スカーレット・バイオレット」を再編集したものです。
   translation: '※本文重新编辑自月刊《CGWORLD + digital video》vol.296（2023年4月号）刊载的特辑《彻底深挖！游戏的动画 PART02 宝可梦 朱·紫》。'
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/001.jpeg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/001.webp
   alt: CGWORLD 远程办公创作者订阅优惠广告横幅
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/002.jpg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/002.webp
   alt: 《宝可梦 朱》《宝可梦 紫》任天堂 Switch 日版实体包装盒封面（故勒顿与密勒顿）
   caption: 《宝可梦 朱》《宝可梦 紫》日版实体包装盒封面
 - original: 『ポケットモンスター スカーレット』
@@ -73,7 +73,7 @@ parallel_items:
   caption: Creatures（www.creatures.co.jp）
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/004.jpg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/004.webp
   alt: 从左至右：Creatures 美术团队副经理米谷由贵（怀抱新叶喵玩偶）、美术团队经理小野寺瞬（怀抱润水鸭玩偶）、美术团队经理深谷卓（怀抱呆火鳄玩偶）
   caption: 从左至右：米谷由贵（美术团队副经理）、小野寺瞬（美术团队经理）、深谷卓（美术团队经理）
 - type: heading
@@ -115,16 +115,16 @@ parallel_items:
 - original: ヌメラとプリンのフェイシャル
   translation: 黏黏宝与胖丁的面部表情
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/005.png
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/005.webp
   alt: 黏黏宝 3D 面部表情关节绑定正面视图，显示眼部与嘴部周围的骨骼连线
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/006.png
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/006.webp
   alt: 黏黏宝 3D 面部表情关节绑定侧面视图，展示眼周权重与 Root 关节结构
   caption: 黏黏宝的面部表情关节（正面与侧面视图）。通过设置可整体移动眼部的 Root 关节并固定眼周权重，确保全身缩放时眼部造型也不会崩坏。
 - original: ヌメラの表情変化
   translation: 黏黏宝的表情变化
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/007.jpg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/007.webp
   alt: 黏黏宝与胖丁受到伤害时的 3D 面部表情渲染图，双眼均呈现折线形闭眼
   caption: 受到伤害时黏黏宝与胖丁的表情。折线形闭眼（“＞＜”状）通过关节与 UV 滚动结合实现。过去用贴图表现表情时只能分阶段切换，改用关节后便能自然开合双眼与嘴巴。配置面部表情关节时，每只宝可梦都会按以下流程协作：① 动作组向模型组说明希望实现的动态细节（如全身缩放还是局部缩放、大张嘴时身体是否剧烈晃动等）；② 模型组据此配置关节与权重，以可整体移动眼部的 Root 关节为父级，按表情与造型逐只调整；③ 对于以往作品登场过的宝可梦，动作组会导入既有表情数据排查崩坏或穿模并修复问题；④ 将完成的表情制作成预设，登记到内部专用工具中。
 - original: 『ポケモン S・V』ではポケモンのルックも一新しており、それに伴ってシェーダも全て新しくなっています。発光ギミックや体表の模様が流動するギミックのしくみもガラッと変わっているので、そのモーションも付け直してもらいました。これまでのタイトル以上にモーション班の負荷が高いプロジェクトだったと思います。
@@ -180,7 +180,7 @@ parallel_items:
 - original: ヒットして離脱した後、待機に戻るまでの体重移動がしっかり表現されている。この動きが入ることで、攻撃と待機のモーションの切れ目が目立たなくなるという効果もある
   translation: 命中并撤回后，直到回到待机状态为止的重心转移都表现得非常扎实。加入这一动作后，攻击与待机动作之间的衔接也显得更加自然。
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/008.png
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/008.webp
   alt: 动画状态机专用工具界面截图：左侧为触发参数与开关列表，右侧为动画节点列表及下方密集的网状状态过渡关系图
   caption: 用于调整动画状态切换的专用工具作业界面。
 - original: バトルが始まるとプレイヤーは自分のポケモンを斜め後ろから見続けることが多いですよね。退屈な画になったり、どのポケモンなのか見分けがつかなくなったりしそうで、難しいだろうと昔から思っています。
@@ -238,7 +238,7 @@ parallel_items:
 - original: ウェルカモとウェーニバルの待機モーション
   translation: 涌跃鸭和狂欢浪舞鸭的待机动作
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/009.jpg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/009.webp
   pair: start
   alt: 《宝可梦 朱·紫》对战画面：从斜后方视角呈现己方涌跃鸭面对迷你芙时的待机动作
   caption: 战斗中己方涌跃鸭的待机动作
@@ -246,7 +246,7 @@ parallel_items:
   translation: 战斗中己方涌跃鸭的待机动作
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/010.jpg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/010.webp
   pair: end
   alt: 《宝可梦 朱·紫》对战画面：己方烈箭鹰视角下呈现对手涌跃鸭的正面待机动作
   caption: 战斗中对手涌跃鸭的待机动作
@@ -254,7 +254,7 @@ parallel_items:
   translation: 战斗中对手涌跃鸭的待机动作
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/011.jpg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/011.webp
   pair: start
   alt: 《宝可梦 朱·紫》对战画面：从斜后方视角呈现己方狂欢浪舞鸭面对雪绒蛾时的待机动作
   caption: 战斗中己方狂欢浪舞鸭的待机动作
@@ -262,7 +262,7 @@ parallel_items:
   translation: 战斗中己方狂欢浪舞鸭的待机动作
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/012.jpg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/012.webp
   pair: end
   alt: 《宝可梦 朱·紫》对战画面：己方烈箭鹰视角下呈现对手狂欢浪舞鸭张开尾羽的正面待机动作
   caption: 战斗中对手狂欢浪舞鸭的待机动作
@@ -270,17 +270,17 @@ parallel_items:
   translation: 战斗中对手狂欢浪舞鸭的待机动作
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/013-s.png
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/013-s.webp
   pair: start
   alt: 黑底渲染的狂欢浪舞鸭 3D 待机姿态正面与左侧视图，展示展开的羽饰剪影
   caption: 狂欢浪舞鸭待机动作的正面与左侧剪影。
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/014-s.png
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/014-s.webp
   pair: end
   alt: 黑底渲染的狂欢浪舞鸭 3D 待机姿态背面与右侧视图，展示羽饰层次与轮廓整理效果
   caption: 从四个方向审视狂欢浪舞鸭的待机动作：团队仔细梳理了轮廓剪影，确保从任何角度看都足够上镜。
 - type: image
-  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/015.jpg
+  image: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/015.webp
   alt: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）杂志封面，刊载“彻底深挖！游戏的动画”特辑
   caption: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）封面，本篇连载取材自本期游戏动画特辑。
 - original: 月刊『CGWORLD +digitalvideo』vol.296（2023年4月号）

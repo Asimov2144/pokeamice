@@ -59,7 +59,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken/000.jpg
+  image: /assets/img/interviews/2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken/000.webp
   alt: 4Gamer 2014 年东京电玩展原田胜弘专访配图：《宝可拳》路卡利欧与怪力对战开发画面。
   caption: 《宝可拳（POKKÉN TOURNAMENT）》早期公布画面
 - byline: true
@@ -163,7 +163,7 @@ parallel_items:
   original: 一つ気になっているのは，本作がアーケード用のタイトルだということなんです。ポケモンというと，どうしてもファミリー向けなイメージがあるのですが，なぜアーケードを選んだのですか？
   translation: 有一点我很在意，就是本作是一款面向街机的作品。一提到宝可梦，人们难免会觉得它偏向合家欢定位，为什么会选择街机平台呢？
 - type: image
-  image: /assets/img/interviews/2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken/001.jpg
+  image: /assets/img/interviews/2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken/001.webp
   alt: 4Gamer 2014 年东京电玩展原田胜弘专访配图：《宝可拳》街机对决视觉。
 - role: answer
   speaker: 原田胜弘

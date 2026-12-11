@@ -70,7 +70,7 @@ parallel_items:
   original: A Living World
   translation: 生きている世界
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/002.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/002.webp
 - original: The world of Pokémon feels more active than ever in these games, giving the sense of a living, breathing place. Was that a priority during development, and if so, why did you feel it was important?
   role: question
   speaker: Pokemon.com
@@ -80,7 +80,7 @@ parallel_items:
   speaker: 増田順一
   translation: 本作では野生のポケモンとバトルしないので、プレイヤーが自ら駆け出して、出会いたいポケモンを探しに行きたくなるような仕掛けを作りたいと思っていました。ポケモンがフィールドに直接現れることで、捕まえたいポケモンを目で見て選べるようになりますし、そうすることで、おっしゃっていただいたように、世界がより生き生きと、豊かに感じられるようになったと思います。
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/003.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/003.webp
 - original: A lot of personality shines through in the way each Pokémon moves and acts. Were there any Pokémon that proved especially challenging in this regard? And do any Pokémon stand out to you as favorites in the way they animate?
   role: question
   speaker: Pokemon.com
@@ -94,7 +94,7 @@ parallel_items:
   speaker: 増田順一
   translation: このルールをプログラマーに渡したあと、彼らがそれぞれのポケモンの動きに自分なりの解釈を加えて、さらに個性を積み重ねてくれました。印象に残っているのは、動きを担当していたプログラマーのひとりが、ニドランの動きを作るときにウサギが歩き回っている動画を参考にしていて、それがニドランの動きに影響を与えていたことです。結果的に、ニドランの最終的なアニメーションがすごく気に入りました。
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/004.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/004.webp
 - original: There's a lot of focus on the two main Pokémon in these games—they're featured on the cover, they boast unique moves, and players have new ways to interact with them. Is this bond between Trainer and first Pokémon something you've always wanted to emphasize more?
   role: question
   speaker: Pokemon.com
@@ -138,7 +138,7 @@ parallel_items:
   speaker: 菜花健作
   translation: 特に見栄えがよかったり、面白いと感じたりした場所についてですが、今回はすべての街を見直して、デザインし直しました。それぞれの街に個性を持たせたんです。場所がどう変わったのかを発見する楽しさもあると思います。
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/006.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/006.webp
 - original: 'Mr. Masuda, you previously directed another pair of games set in the Kanto region with Pokémon FireRed and Pokémon LeafGreen on the Game Boy Advance. What lessons did you learn from that experience that you were able to bring to these games? And what different goals did you have in mind for the Pokémon: Let''s Go, Pikachu! and Pokémon: Let''s Go, Eevee! video games?'
   role: question
   speaker: Pokemon.com
@@ -156,7 +156,7 @@ parallel_items:
   original: Behind the Scenes
   translation: 舞台裏
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/007.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/007.webp
 - original: It's been five years since you last served as director—on Pokémon X and Pokémon Y. Why were these the right games for you to return to that role?
   role: question
   speaker: Pokemon.com
@@ -202,7 +202,7 @@ parallel_items:
   original: Parting Words
   translation: 最後のメッセージ
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/008.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/008.webp
 - original: What do you hope new Pokémon players get out of these games? How about longtime fans?
   role: question
   speaker: Pokemon.com
@@ -216,7 +216,7 @@ parallel_items:
   speaker: 増田順一
   translation: そしてもうひとつ大きな要素は、やはりモンスターボール PlusやJoy-Conを使って、実際にモンスターボールを投げるつもりでポケモンを捕まえられることです。これは『Pokémon GO』の捕まえ方に似ていますが、さらに没入感のある体験へと進化させています。まるで自分がトレーナーになって、ゲームの中で本当にポケモンを捕まえているような感覚を味わえるんです。これはすべてのプレイヤーにとって、すごく楽しいものになると思います。僕としては、ひとりだけで遊ぶだけでなく、友達や家族も2人プレイで一緒に加わって、みんなで楽しんでもらえたら嬉しいですね。
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/009.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/009.webp
 - original: As a fan of the original Pokémon RPGs, I want first-time players to get to know the setting and world of Pokémon and what it's like to be a Pokémon Trainer. I want them to go out and catch, train, and battle Pokémon—to enjoy all the different elements of the Pokémon RPGs.
   role: answer
   speaker: 菜花健作

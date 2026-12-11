@@ -32,15 +32,15 @@ workflow:
 speakers:
 - name: 增田顺一
   role: GAME FREAK 常务董事 / 《宝可梦 剑·盾》制作人
-  avatar: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/05_masuda_portrait.jpg
+  avatar: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/05_masuda_portrait.webp
 - name: 大森滋
   role: GAME FREAK 开发二部长 / 《宝可梦 剑·盾》总监
-  avatar: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/06_ohmori_portrait.jpg
+  avatar: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/06_ohmori_portrait.webp
 - name: Fami通
   role: Fami通 采访记者
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/01_hero_masuda_ohmori.jpg
+  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/01_hero_masuda_ohmori.webp
   alt: GAME FREAK总监大森滋（左）与制作人增田顺一（右）在印有宝可梦公司标志的白墙前合影，身前依次摆放着敲音猴、炎兔儿与泪眼蜥玩偶
   caption: GAME FREAK 大森滋（左）与增田顺一（右）接受Fami通专访
 - type: narrative
@@ -53,7 +53,7 @@ parallel_items:
   translation: 此外，在《宝可梦 剑·盾》发售前一天上市（部分地区发售日不同）的《周刊Fami通》2019年11月28日号（2019年11月14日发售）中，还将推出大篇幅专题，刊载包含本文摘录在内的长篇访谈。其中将揭示各项新要素的实装意图与开发幕后，也请务必关注。
   original: ちなみに、『ポケットモンスター ソード・シールド』がリリースされる前日の発売（一部地域では発売日が異なります）となる週刊ファミ通2019年11月28日号（2019年11月14日発売）では、同作に関する特集を大ボリュームでお届け。本記事で抜粋した内容を含むロングインタビューを掲載予定だ。各種の新要素を実装した意図や、ゲーム開発の裏側が垣間見える内容となっているので、そちらもぜひチェックしてほしい。
 - type: image
-  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/02_sword_shield_art.jpg
+  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/02_sword_shield_art.webp
   alt: Fami通刊载的受访者简介卡片，附有增田顺一（GAME FREAK常务董事、《宝可梦 剑·盾》制作人）与大森滋（GAME FREAK开发二部长、总监）的圆形头像与日文职务介绍
   caption: Fami通原文中的增田顺一与大森滋受访者简介卡片
 - speaker: Fami通
@@ -73,7 +73,7 @@ parallel_items:
   original: はい。画面内に複数のトレーナーを登場させられるようにもなり、より本格的な協力プレイも実装できるかもしれないと、アイデアが膨らんでいきました。当然ながら、ニンテンドースイッチは大きなテレビモニターで遊べるので、携帯ゲーム機の画面で見るよりもモノの大小の違いがわかりやすいんですよね。ダイマックスに関しては、せっかくなので大きなモニターで大きなポケモンを見てほしいという想いもあります。
   role: answer
 - type: image
-  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/03_wild_area_screenshot.jpg
+  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/03_wild_area_screenshot.webp
   alt: 《宝可梦 剑·盾》极巨团体战游戏画面：巨大的极巨化雷丘与极巨化暴鲤龙在紫色巢穴中对峙，地面上可见四名身形渺小的训练家
   caption: 《宝可梦 剑·盾》极巨化对战画面：极巨化雷丘与极巨化暴鲤龙的庞大身躯与训练家形成鲜明大小对比
 - speaker: Fami通
@@ -113,7 +113,7 @@ parallel_items:
   original: 『ポケモン』の世界における草むらとは、ユーザーとポケモンが出会う場所なんです。ゲーム的には、「草むらがあるからポケモンがいるかもしれない。あそこに行ってみよう」といった遊びの核になるわけで、とても大事なんですね。それをどれくらいの距離、どれだけの間隔、どれほどのグラフィックで表示するべきなのか。ゲーム性に関わる部分なので、この点は本当に時間をかけて作りました。
   role: answer
 - type: image
-  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/04_dynamax_battle.jpg
+  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/04_dynamax_battle.webp
   alt: 《宝可梦 剑·盾》1号道路游戏画面：身穿针织帽与棕色背包的主角沿土路走向前方砖瓦小镇，左侧立着蓝色“01”路牌，右侧围栏草丛中有一只毛辫羊
   caption: 《宝可梦 剑·盾》1号道路实机画面：道路两旁细致描绘的草丛与远方城镇景观
 - speaker: Fami通
@@ -146,7 +146,7 @@ parallel_items:
   original: 『ポケットモンスター』シリーズで、欲しかったポケモンを捕まえたのに、レポートを書く前にバッテリーが切れてしまったときの衝撃たるや……。
   role: answer
 - type: image
-  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/05_masuda_portrait.jpg
+  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/05_masuda_portrait.webp
   alt: GAME FREAK制作人增田顺一在采访现场微笑端坐，桌前摆放着多只炎兔儿与泪眼蜥玩偶
   caption: GAME FREAK 增田顺一（制作人）
 - speaker: Fami通
@@ -187,7 +187,7 @@ parallel_items:
   original: 『ポケットモンスター サン・ムーン』でもあった“きんのおうかん”、“ぎんのおうかん”もありますし、わざに関して大きな変更点としては、本作ではポケモンセンターに“わざを覚えさせられる”、“わざを忘れさせられる”おじさんが序盤から登場します。いままでは“ハートのウロコ”と引き換えでわざを覚えさせられましたが、本作からはそうしたどうぐは必要なく、１度覚えたわざは、自由に忘れさせたり、思い出させたりできます。
   role: answer
 - type: image
-  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/06_ohmori_portrait.jpg
+  src: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/06_ohmori_portrait.webp
   alt: GAME FREAK总监大森滋在采访现场面带微笑端坐，桌前摆放着一只敲音猴玩偶
   caption: GAME FREAK 大森滋（总监）
 - speaker: Fami通

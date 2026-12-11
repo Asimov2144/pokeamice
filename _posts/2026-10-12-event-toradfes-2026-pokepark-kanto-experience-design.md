@@ -31,7 +31,7 @@ source:
   language: ja
   source_type: event_listing
 original_link: https://toradfes.com/s26/session-3099/
-hero_image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/kv.jpg
+hero_image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/kv.webp
 review_scope: 官方网站的节目介绍与登台者简介（取自站点公开的 sessions.json / creators.json），不是座谈的文字记录；座谈本身的现场报道见 MarkeZine 2026-11-27 专题。
 summary: 虎之门广告祭 2026 于 10 月 12 日举办座谈《实录〈宝可乐园 关东〉的体验设计》：株式会社宝可梦执行役员、合同会社宝可乐园 关东副社长兼 COO 鹿濑岛英介，宝可乐园 关东 GM 大野达也，与创意公司 SIX 的本山敬一、小暮菜月一起，回顾开业不到一年的《宝可乐园 关东》从提问到取舍的四年筹建。官方简介写明：鹿濑岛 2007 年加入宝可梦公司，2014 年任执行役员，历任卡牌、宣传、商品化授权、宝可梦中心商品开发等负责人，2025 年起负责《宝可乐园 关东》的开业与运营。
 entities:
@@ -52,7 +52,7 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/kv.jpg
+  image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/kv.webp
   alt: 虎之门广告祭 2026《实录〈宝可乐园 关东〉的体验设计》主视觉横幅：户外草地与树荫间的两只皮卡丘立体雕塑之间，印有白色日文讲座标题与 10 月 12 日场次时间
   caption: 虎之门广告祭 2026 本场座谈主视觉
 - original: ポケモンが実在する世界を、どうつくるか
@@ -82,7 +82,7 @@ parallel_items:
   type: heading
   level: 3
 - type: image
-  image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/speaker-kasejima.jpg
+  image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/speaker-kasejima.webp
   alt: 鹿濑岛英介半身肖像：短发微笑，身穿浅色多彩格纹衬衫站在灰绿色背景墙前
   caption: 鹿濑岛英介（虎之门广告祭 2026 登台嘉宾）
 - original: 執行役員｜副社長 最高執行責任者（COO）　ポケモン｜ポケパーク・カントー
@@ -100,7 +100,7 @@ parallel_items:
   type: heading
   level: 3
 - type: image
-  image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/speaker-ohno.jpg
+  image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/speaker-ohno.webp
   alt: 大野达也户外半身肖像：身穿黑色休闲外套与白色内搭、左胸佩戴海刺龙圆形徽章，站在黄绿配色的宝可乐园关东户外标志前微笑
   caption: 大野达也（虎之门广告祭 2026 登台嘉宾）
 - original: ディレクター｜GM　ポケモン｜ポケパーク・カントー
@@ -118,7 +118,7 @@ parallel_items:
   type: heading
   level: 3
 - type: image
-  image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/speaker-kogure.jpg
+  image: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/speaker-kogure.webp
   alt: 小暮菜月半身肖像：留着橙棕色齐肩短发、身穿宝蓝色衬衫，在纯白简约背景前面向镜头微笑
   caption: 小暮菜月（虎之门广告祭 2026 登台嘉宾）
 - original: チーフアートディレクター ／クリエイティブディレクター　博報堂　クリエイティブ局

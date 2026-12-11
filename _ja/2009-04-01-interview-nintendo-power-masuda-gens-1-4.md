@@ -32,7 +32,7 @@ speaker_zh:
   増田順一: 增田顺一
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.webp
 - type: paragraph
   original: 'Interview: Masuda on Developing Gens 1-4 – Lava Cut Content'
   translation: インタビュー：増田順一氏、第1〜4世代の開発を語る – Lava Cut Content
@@ -48,7 +48,7 @@ parallel_items:
   original: I’ve added some of my own commentary to provide additional information and context — it’ll be clearly labeled so it’s clear who’s saying what. Okay, without further adieu, here’s the interview.
   translation: 追加の情報や背景を提供するため、私自身の解説をいくつか加えた。誰が何を言っているのか分かるように明確に表記してある。それでは前置きはこのくらいにして、インタビューをお届けしよう。
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/003.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/003.webp
 - type: paragraph
   original: “How did you get your start working on video games?”
   translation: 「ゲーム開発の仕事には、どのように携わるようになったのですか？」
@@ -58,14 +58,14 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/004.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/004.webp
 - type: paragraph
   original: “My background is similar to Masuda’s. I’ve always loved games since I was little and I also started to go to arcades in high school. One big difference from Masuda is that he grew up in an inner-city area of Yokohama, but I grew up in the country side of Kyushu (including Fukuoka and Nagasaki prefectures). I never had a chance to meet any game developers, and I was about ready to give up and took another job that didn’t relate to game development. At that time, there was a convenient online message board called “PC Communication (PC Tsu-shin)”, where I got an opportunity to meet game developers. I saw a posting for a position, so I decided to apply for it as a last chance. I quit the job and moved out to Tokyo and eventually came to work for GAME FREAK, which wasn’t called GAME FREAK at the time. I was 24 years old.”
   translation: 「僕の経歴は増田さんと似ています。小さい頃からずっとゲームが好きで、僕も高校生の頃にゲームセンターに通うようになりました。増田さんとの大きな違いは、彼が横浜の市街地で育ったのに対し、僕は九州（福岡県や長崎県を含む）の田舎で育ったことです。ゲーム開発者に会う機会なんてまったくなくて、もう諦めかけて、ゲーム開発とは関係のない別の仕事に就こうとしていました。その頃、『PC通信』という便利なオンライン掲示板があって、そこでゲーム開発者と出会うチャンスを得たんです。求人の書き込みを見つけたので、これが最後のチャンスだと思って応募しました。仕事を辞めて東京に出て、最終的にはゲームフリークで働くことになったんですが、当時はまだゲームフリークという名前ではありませんでした。そのとき僕は24歳でした。」
   speaker: 河内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/005.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/005.webp
 - type: paragraph
   original: 'Dr Lava’s notes: Action-puzzler Mendel Palace was the first game Game Freak ever produced. It released under the title “Quinty” on the Famicom in 1989, then was localized as “Mendel Palace” when it released stateside on the NES one year later. At the time, Game Freak’s core developers were Satoshi Tajiri, the company’s founder; Ken Sugimori, who later became the Pokemon series’ art director; and Junichi Masuda, who composed and programmed for Gen 1, then became the series’ director.'
   translation: Dr. Lavaの注釈：アクションパズルゲーム『クインティ』は、ゲームフリークが初めて制作したゲームだ。1989年にファミコン向けに発売され、1年後にアメリカでNES向けにローカライズされた。当時のゲームフリークの中核となる開発者は、創業者である田尻智氏、後にポケモンシリーズのアートディレクターとなる杉森建氏、そして第1世代で作曲とプログラミングを担当し、後にシリーズのディレクターとなった増田順一氏だった。
@@ -92,7 +92,7 @@ parallel_items:
   speaker: 河内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/007.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/007.webp
 - type: paragraph
   original: “How did you come to work on the original Pokemon games, and what was your first reaction when you learned of the Pokemon concepts?”
   translation: 「初代ポケモンの開発にはどのように関わることになったのですか？ また、ポケモンのコンセプトを知ったときの最初の反応はどうでしたか？」
@@ -102,7 +102,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/008.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/008.webp
 - type: paragraph
   original: “How did you approach creating music for the series? Did you find that composing for handheld systems was limiting or inspiring?”
   translation: 「シリーズの音楽を作る際、どのようなアプローチをとられたのですか？ 携帯機向けの作曲は制限が多いと感じましたか、それとも刺激になりましたか？」
@@ -112,7 +112,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/009.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/009.webp
 - type: paragraph
   original: “What kinds of music do you enjoy listening to or performing, and have any music styles influenced your work on Pokemon?”
   translation: 「普段どのような音楽を聴いたり演奏されたりしていますか？ また、ポケモンの制作に影響を与えた音楽ジャンルはありますか？」
@@ -127,19 +127,19 @@ parallel_items:
   speaker: 河内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/010.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/010.webp
 - type: paragraph
   original: 'Masuda: “And I don’t really play any instruments. I played trombone in high school, but I gave up on piano. It was impossible (laughs). As for the style of music that inspires me, people have told me — and I think they’re right — that Stravinsky is my favorite classical music composer, and then Shostakovich, Hoist, and Ravel. I think some of the sound from these composers can be heard in my music, too. You might especially be able to hear Stravinsky and Hoist in the battle scenes. Adding beats or crashing sounds like Stravinsky and Hoist is difficult for video games, though you can still hear their influence in the rhythm.”'
   translation: 増田氏：「それに、僕は楽器をほとんど弾けないんです。高校でトロンボーンはやっていましたけど、ピアノは挫折しました。無理でしたね（笑）。影響を受けた音楽スタイルについてですが、よく人から言われるし僕もそう思うんですが、好きなクラシック作曲家はストラヴィンスキーで、あとはショスタコーヴィチ、ホルスト、ラヴェルですね。彼らのサウンドは、僕の曲にも少し入っていると思います。特にバトルシーンでは、ストラヴィンスキーやホルストの影響が聴き取れるかもしれませんよ。ただ、彼らのようにビートやぶつかり合うような音をゲームで再現するのは難しくて、それでもリズムの中に影響は感じてもらえると思います。」
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/011.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/011.webp
 - type: paragraph
   original: 'Dr Lava’s notes: Igor Stravinsky was a Russian composer most famous for “The Rite of Spring,” a piece of music so unnerving it caused a riot the first time it was performed, although details of the riot have been in dispute ever since. If you’re fan of classical music, I encourage you to listen to Stravinsky’s compositions — like Masuda said, you can hear its influence on Pokemon’s battle themes. If it wasn’t for Masuda’s love of Stravinsky — who performed and eventually died in New York — Gen 5’s Unova region might not have been based on New York… which would’ve made Unova and its Pokemon completely different. But that’s too long a story to cover here — but if you wanna hear it, check out this video I wrote about the history of Gen 5.'
   translation: Dr. Lava氏の注記：イーゴリ・ストラヴィンスキーはロシアの作曲家で、代表作『春の祭典』はあまりに衝撃的だったため初演時に暴動が起きたことで有名である（ただし暴動の詳細については当時から議論がある）。クラシック音楽のファンであれば、ぜひストラヴィンスキーの作品を聴いてみてほしい。増田氏が言うように、ポケモンのバトルテーマへの影響が聴き取れるはずだ。ニューヨークで活動し、同地で亡くなったストラヴィンスキーを増田氏が愛していなければ、第5世代のイッシュ地方がニューヨークをモチーフにすることはなかったかもしれない……そうなれば、イッシュ地方とそのポケモンたちはまったく違うものになっていただろう。だが、ここで語るには長すぎる話なので、詳しく知りたい人は第5世代の歴史について書いたこちらの動画を観てほしい。
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/012.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/012.webp
 - type: paragraph
   original: “Mr Masuda, what was it like to move from music composer to director of Pokemon Diamond & Pokemon Pearl?”
   translation: 「増田さん、音楽担当から『ポケットモンスター ダイヤモンド・パール』のディレクターへ移行した際、どのようなご経験でしたか？」
@@ -149,7 +149,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/013.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/013.webp
 - type: paragraph
   original: “What do you feel is the main theme, or ‘spirit,’ of the Pokemon series, and how did you embody this in both your music compositions and as a director?”
   translation: 「ポケモンシリーズのメインテーマ、あるいは『精神』とは何だとお考えですか？ また、それを音楽制作やディレクターとしてどのように形にされたのでしょうか？」
@@ -159,7 +159,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/014.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/014.webp
 - type: paragraph
   original: “When you first began work on Pokemon Diamond & Pokemon Pearl, what were your main goals? What do you think were the key elements to those games?”
   translation: 「『ポケットモンスター ダイヤモンド・パール』の開発を始めた当初、主な目標は何でしたか？ また、あの作品の重要な要素は何だったとお考えですか？」
@@ -169,7 +169,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/015.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/015.webp
 - type: paragraph
   original: “As the series progresses, how do you manage to keep the games accessible to new users while also appealing to core Pokemon fans?”
   translation: 「シリーズが進むにつれて、新規ユーザーにとって遊びやすくしつつ、コアなポケモンファンにも満足してもらえるよう、どのように調整されているのですか？」
@@ -179,7 +179,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/016.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/016.webp
 - type: paragraph
   original: 'Kawachimaru: “One of the key ideas that I value is the sense of ‘play control’ in the game. Through the game screens and game buttons, I pay attention to how I can feel that I’m doing something in the Pokemon world. It should be instinctive. It should show how easily you can get into the game. If you’re a huge Pokemon fan, you’ll be willing to get into the world more and more, so I think that’s where the hook is. So for example, when you stored your Pokemon in the PC in the Ruby & Sapphire versions, we wanted to make it so that you could literally pull out your Pokemon and store them in a box, thinking that it would help by visualizing your Pokemon being organized in a box.”'
   translation: 河内丸氏：「僕が大切にしている考え方のひとつに、ゲーム内の『操作感』があります。ゲーム画面やボタンを通して、ポケモンの世界で自分が実際に何かをしていると感じられるかどうかを意識しているんです。直感的であるべきですし、どれだけ簡単にゲームに入り込めるかを示すべきだと思います。大のポケモンファンなら、どんどん世界に入り込んでくれるでしょうから、そこに引き込むポイントがあると思うんですよ。たとえば『ルビー・サファイア』でポケモンをパソコンに預けるとき、文字通りポケモンを引っ張り出してボックスにしまうような操作にしたかったんです。ボックスの中でポケモンが整理されていく様子を視覚化することで、わかりやすくなると思ったからです。」
@@ -191,7 +191,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/017.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/017.webp
 - type: paragraph
   original: “Thanks to the Wi-Fi capabilities introduced in Pokemon Diamond & Pokemon Pearl, an amazing community has sprung up around those games. Has anything surprised you with regards to how players use the online functionality?”
   translation: 『ポケットモンスター ダイヤモンド・パール』で導入されたWi-Fi機能のおかげで、あの2作を中心に素晴らしいコミュニティが生まれました。プレイヤーによるオンライン機能の使われ方で、何か驚いたことはありますか？
@@ -211,7 +211,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/018.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/018.webp
 - type: paragraph
   original: 'Kawachimaru: “I think things are going in the direction I want them to.”'
   translation: 河内丸氏：「僕が望んでいた方向に進んでいると思います。」
@@ -228,7 +228,7 @@ parallel_items:
   speaker: 河内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/019.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/019.webp
 - type: paragraph
   original: “Do you ever have time to compete online yourself? If so, which Pokemon do you use?”
   translation: ご自身でオンライン対戦をする時間はありますか？ もしあるなら、どのポケモンを使っていますか？
@@ -253,7 +253,7 @@ parallel_items:
   speaker: 河内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/020.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/020.webp
 - type: paragraph
   original: “Pokemon Platinum appears to add some significant new features. What new aspects of the game do you think are the most exciting?”
   translation: 『ポケットモンスター プラチナ』では、いくつか大きな新要素が追加されたようです。ゲームの新しい部分で、最もワクワクするのはどんなところだと思いますか？
@@ -263,7 +263,7 @@ parallel_items:
   speaker: 河内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/021.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/021.webp
 - type: paragraph
   original: “Are there new battle aspects to Pokemon Platinum that top competitive players should be sure to take note of?”
   translation: 「『ポケットモンスター プラチナ』には、対戦に力を入れているプレイヤーがぜひ注目すべき新しいバトル要素はありますか？」
@@ -273,7 +273,7 @@ parallel_items:
   speaker: 河内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/022.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/022.webp
 - type: paragraph
   original: “Did you have the ideas for Pokemon Platinum in mind while working on Pokemon Diamond & Pokemon Pearl, or did they come about later?”
   translation: 「『ポケットモンスター プラチナ』のアイデアは、『ポケットモンスター ダイヤモンド・パール』の開発中から考えていたんですか？ それとも後から出てきたものですか？」
@@ -283,7 +283,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/023.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/023.webp
 - type: paragraph
   original: “I was not aware of any of that during the Diamond & Pearl’s development. Masuda told me about it when we started developing Platinum. So it was after Diamond & Pearl for me (laughs). I normally receive key terms from Masuda in the first stage of development, but there were many random terms like ‘antimatter’ and ‘e=mc2,’ ‘Reversed Mt. Fuji’ (‘Sakasa Fuji’) and so on. He explained that ‘Sakasa Fuji’ is the reflection of Mt Fuji on the lake, and it’s the antimatter world. It was challenging to put that concept into the game, so we did extensive research. I didn’t know what exactly ‘antimatter’ was either. I personally think I comprehend it well, but I wonder….
   translation: 「僕は『ダイヤモンド・パール』の開発中は、そのことはまったく知らなかったんです。『プラチナ』の開発が始まったときに増田さんから聞いて。だから僕にとっては『ダイヤモンド・パール』の後なんですよ（笑）。普段は開発の最初の段階で増田さんからキーワードをもらうんですけど、今回は“反物質”とか“e=mc2”、“逆さ富士”みたいな、なんだかバラバラな言葉がたくさんあって。“逆さ富士”というのは湖に映った富士山のことなんですが、それが反物質の世界だという説明を受けました。その概念をゲームに落とし込むのはすごく大変で、かなり調べましたよ。僕自身、“反物質”が何なのかよくわかっていなかったですし。個人的にはちゃんと理解できたと思っているんですが、どうでしょうね……」
@@ -295,7 +295,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/024.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/024.webp
 - type: paragraph
   original: “With so many passionate fans to please with each new installment, does the development team feel a lot of pressure when working on new Pokemon titles?”
   translation: 「新作が出るたびに熱心なファンを満足させなければなりませんが、開発チームは新しいポケモンタイトルを作るときに大きなプレッシャーを感じますか？」
@@ -315,14 +315,14 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/025.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/025.webp
 - type: paragraph
   original: 'Doctor Lava’s notes: Masuda’s controversial strategy of focusing on attracting new fans at the expense of series veterans hasn’t earned him a lot of love in recent years. Dissatisfaction with Masuda’s directorship gradually increased over the generations, finally coming to a head in the Let’s Go Pikachu era. Many longtime fans weren’t happy that so many classic features were cut from Let’s Go — for example, the lack of a breeding mechanic. One month before the games’ release, Masuda addressed the controversy by saying: “I know that a lot of people and fans have spent a lot of time hatching eggs, they’ve hatched… a lot of eggs, but we want them to kind of discover new ways to enjoy Pokémon games, you know I’d be really sad to think that for them, Pokémon is hatching eggs, so with this one we’re trying to show them a different side of the game.” Fans slammed Masuda for his perceived condescension and being “out of touch” — that was the point when backlash reached its climax, and two weeks later Masuda announced he’d no longer serve as the series’ director. Nowadays he’s much less hands-on with the franchise, serving instead as one of several producers.'
   translation: Dr. Lavaのメモ：シリーズのベテラン層を犠牲にして新規ファンの獲得に注力するという増田氏の賛否両論の方針は、近年あまり支持を得られていない。増田氏のディレクションに対する不満は世代を重ねるごとに少しずつ高まっていき、『Let's Go! ピカチュウ』の時代にとうとう爆発することになった。多くの長年のファンが、『Let's Go!』から定番要素が数多く削られたことに不満を抱いていたのだ。例えば、タマゴを孵す仕組みがないといった点である。発売の1ヶ月前、増田氏はこの騒動について次のように語っている。「たくさんの方やファンの方が時間をかけてタマゴを孵してきたことはわかっています。本当にたくさんの……タマゴを孵してきたと思うんですけど、僕らはポケモンゲームの新しい楽しみ方を見つけてほしいんです。彼らにとってポケモンがタマゴを孵すことだけになってしまうのはすごく悲しいので、今回の作品ではゲームの違う側面を見せてあげたいと思っています」。ファンは、上から目線だと受け取られた増田氏の態度や、ファンの感覚から「ズレている」ところを激しく批判した。これが反発のピークとなり、その2週間後、増田氏はシリーズのディレクターを退くことを発表した。現在、彼はフランチャイズの制作に直接携わることは少なくなり、複数いるプロデューサーの一人として活動している。
   speaker: Dr. Lava
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/026.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/026.webp
 - type: paragraph
   original: “Do you have a favorite Pokemon?”
   translation: 「好きなポケモンはいますか？」
@@ -342,14 +342,14 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/027.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/027.webp
 - type: paragraph
   original: The idea of “the next Pikachu” obviously continued into future generations — Plusle, Minun, Pachirisu, Emolga, etc. Interestingly, Game Freak almost made White Pichu a special event Pokemon for HeartGold & SoulSilver, but ended up replacing it with Spiky-eared Pichu. You can read that full story here .
   translation: 「次のピカチュウ」というコンセプトは、その後の世代にも受け継がれていきました。プラスル、マイナン、パチリス、エモンガなどがそうですね。興味深いことに、ゲームフリークは『ハートゴールド・ソウルシルバー』の特別なイベントポケモンとして白いピチューを用意しかけていたのですが、最終的にはギザみみピチューに差し替えられました。その全貌はこちらの記事で読むことができます。
   speaker: Dr. Lava
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/028.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/028.webp
 - type: paragraph
   original: I like Bulbasaur. Before I started to work for GAME FREAK, I purchased Pokemon Green Version and I chose it as my starter. It was love at first sight. It’s four-legged and stubby. It’s the same for dogs. I like Corgis because of their stubby legs.
   translation: 僕はフシギダネが好きなんです。ゲームフリークで働き始める前に『ポケットモンスター 緑』を買ったとき、最初のパートナーとして選びました。ひと目見た瞬間に好きになりましたね。四つ足でずんぐりしているところがいいんです。犬も同じで、僕がコーギーを好きなのも足が短いからなんですよ。
@@ -366,7 +366,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/029.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/029.webp
 - type: paragraph
   original: Why do you think that the Pokemon series continues to receive so much fan support and enthusiasm after more than a decade since its introduction?
   translation: 発売から10年以上が経っても、『ポケットモンスター』シリーズがこれほど多くのファンから支持され、熱狂を集め続けているのはなぜだと思いますか？
@@ -383,7 +383,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/030.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/030.webp
 - type: paragraph
   original: In general terms, what do you think will be the key to ensuring that the Pokemon series continues to excite and engage its millions of fans for years to come?
   translation: 今後何年にもわたって、『ポケットモンスター』シリーズが何百万人ものファンをワクワクさせ、夢中にさせ続けるための鍵は何だと思いますか？
@@ -417,7 +417,7 @@ parallel_items:
   speaker: 河内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/032.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/032.webp
 - type: heading
   level: 3
   original: Closing Comments

@@ -62,7 +62,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2000-01-01-interview-shmuplations-2000-ken-sugimori/000.jpg
+  image: /assets/img/interviews/2000-01-01-interview-shmuplations-2000-ken-sugimori/000.webp
   alt: Shmuplations 归档《宝可梦》2000 年开发者访谈题图：初代宝可梦主视觉与官方原画拼图。
 - type: heading
   level: 2
@@ -106,7 +106,7 @@ parallel_items:
   original: I wasn’t the only person creating pokémon—there were 5 or 6 other designers working on them, too. As you can imagine, each designer had a certain style or type of pokémon that was their “specialty”—one of them was great at making cute pokémon, another one was all about the weird pokémon, and so forth. So no, we didn’t intentionally set out to make a certain variety, but just by mixing all of our styles, we were able to achieve a natural balance. I don’t think that would have been possible if I had tried to design them all myself. We designed over 300 in total, but only used 151 in the end.
   translation: 创作宝可梦的并不是只有我一个人——除此之外还有五六位设计师一起参与。可想而知，每位设计师都有自己最拿手的风格或宝可梦类型：有人特别擅长画可爱的宝可梦，有人专攻古怪奇特的宝可梦，不一而足。所以我们并没有刻意去规划某种固定比例的多样性，只是把大家各自的风格融汇在一起，就自然而然地达成了平衡。如果当初全靠我一个人来画，我想绝不可能做到这种效果。我们总共设计了超过 300 只，最后只采用了其中的 151 只。
 - type: image
-  image: /assets/img/interviews/2000-01-01-interview-shmuplations-2000-ken-sugimori/001.jpg
+  image: /assets/img/interviews/2000-01-01-interview-shmuplations-2000-ken-sugimori/001.webp
   alt: 2000 年受访时的 GAME FREAK 美术总监杉森建肖像。
   caption: 杉森建（2000 年）
   caption_original: Ken Sugimori (2000)

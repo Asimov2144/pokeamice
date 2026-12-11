@@ -62,7 +62,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/000.jpg
+  image: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/000.webp
   alt: GamesRadar 2014 年专访题图：《宝可梦 欧米茄红宝石·阿尔法蓝宝石》主视觉。
 - original: After making Pokemon X and Y the most technologically advanced entry in the series, the developers at Game Freak are looking back to 2002 to craft the follow-up. Like previous remakes FireRed/LeafGreen and HeartGold/SoulSilver, Omega Ruby and Alpha Sapphire updates a classic generation for new hardware, reintroducing the Hoenn region to players old and new.
   translation: 在把《宝可梦 X·Y》打造成系列技术最为先进的一代之后，GAME FREAK 的开发者们回望 2002 年，着手雕琢下一部作品。正如过往的重制版《火红·叶绿》与《心金·魂银》一样，《欧米伽红宝石·阿尔法蓝宝石》面向新硬件焕新了一代经典，将丰缘地区重新呈现在新老玩家面前。
@@ -104,7 +104,7 @@ parallel_items:
   original: I think players will see a big difference in the Contest feature [a collection of cute talent shows as minigames]. It was 2D in the original games, so they're going to look completely different on the 3DS. Even compared to X and Y, there will be a lot cool, unique visuals and impactful, dynamic camera angles. And Mega Evolutions can be used in the contests now, which I think will look great. We've also gone back and added a story to [Contest mode] to make it even easier for players to engage with.
   translation: 我想玩家们会在华丽大赛玩法［一组可爱的才艺表演小游戏］中看到巨大的变化。它在原版里是 2D 呈现，到了 3DS 上则会焕然一新。哪怕与《X·Y》相比，里面也会有大量酷炫独特的视觉演出，以及极具冲击力的动感运镜。而且现在华丽大赛中也可以使出超级进化了，画面效果想必会非常出彩。我们还重新梳理并为［华丽大赛模式］加入了剧情线，让玩家能够更加轻松自然地投入其中。
 - type: image
-  image: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/001.jpg
+  image: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/001.webp
   alt: 《宝可梦 欧米茄红宝石·阿尔法蓝宝石》实机画面截图 1。
 - role: question
   speaker: GamesRadar+
@@ -147,7 +147,7 @@ parallel_items:
   original: The sound team tried to stay true to the originals, so you'll feel a lot of nostalgia if you played Ruby/Sapphire. But we took care on the 3DS to make [the songs] attractive to new players too, so they could be eased into the game.
   translation: 音效与音乐团队力求忠实于原版风味，所以玩过《红宝石·蓝宝石》的玩家一定会涌起满满的怀旧情怀。但我们在 3DS 上也格外用心，确保［这些乐曲］对新玩家同样富有吸引力，让他们能轻松融入游戏的世界。
 - type: image
-  image: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/002.jpg
+  image: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/002.webp
   alt: 《宝可梦 欧米茄红宝石·阿尔法蓝宝石》实机画面截图 2。
 - role: question
   speaker: GamesRadar+
@@ -181,7 +181,7 @@ parallel_items:
   original: Following X and Y, the Pokedex has over 700 entries. Do you worry about a day when there will be too many Pokemon?
   translation: 继《X·Y》之后，宝可梦图鉴的收录数量已经超过 700 种。你们会担心有朝一日宝可梦数量变得太多吗？
 - type: image
-  image: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/003.jpg
+  image: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/003.webp
   alt: 《宝可梦 欧米茄红宝石·阿尔法蓝宝石》实机画面截图 3。
 - role: answer
   speaker: 增田顺一

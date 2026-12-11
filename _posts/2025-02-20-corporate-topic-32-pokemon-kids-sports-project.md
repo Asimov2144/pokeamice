@@ -73,7 +73,7 @@ parallel_items:
 - original: こうして始まったのが、「ポケモンキッズスポーツプロジェクト」。スポーツとポケモンを通じて、子どもたちにかけがえのない体験を届けるために発足しました。
   translation: 由此诞生的，便是“宝可梦儿童体育项目”。该项目旨在借由体育运动与宝可梦，为孩子们送去无可替代的珍贵体验。
 - type: image
-  image: /assets/img/interviews/2025-02-20-corporate-topic-32-pokemon-kids-sports-project/001.jpg
+  image: /assets/img/interviews/2025-02-20-corporate-topic-32-pokemon-kids-sports-project/001.webp
   alt: 相扑部屋室内土俵场内，两名年轻力士在土俵中央俯身对峙，皮卡丘人偶站在土俵后方挥手观摩。
   caption: 2021 年：与公益财团法人日本相扑协会等的合作案例
   caption_original: 2021年：公益財団法人日本相撲協会などとの事例
@@ -88,7 +88,7 @@ parallel_items:
 - original: このプロジェクトの目標は、**スポーツを通じてポケモンに親しんでもらうだけでなく、ポケモンを通じてスポーツの普及に貢献すること。そして、子どもたちの思い出に長く残るようないい経験を提供すること**です。スポーツ、ポケモン、子どもの三方に利があるよう、数々のスポーツ協会や関係者と議論を重ねました。
   translation: 这个项目的目标，**不仅在于通过体育运动让孩子们亲近宝可梦，更在于借由宝可梦助力体育运动的普及，同时为孩子们留下长久铭记于心的美好经历**。为了实现体育、宝可梦与孩子三方共赢，团队与多家体育协会及相关各方展开了反复深入的探讨。
 - type: image
-  image: /assets/img/interviews/2025-02-20-corporate-topic-32-pokemon-kids-sports-project/002.jpg
+  image: /assets/img/interviews/2025-02-20-corporate-topic-32-pokemon-kids-sports-project/002.webp
   alt: 绿茵球场上，“UNIQLO SOCCER KIDS”红白巨型充气拱门下方，闪焰王牌人偶挥手致意，背后是正在球场上分组热身的孩子们。
   caption: 前锋宝可梦——闪焰王牌
   caption_original: ストライカーポケモンのエースバーン
@@ -102,7 +102,7 @@ parallel_items:
 - original: テニスとのコラボレーションでは、ジュニア世代向けの使用球「グリーンボール」にちなみ、緑色の見た目が特徴的なポケモンのニャオハをキッズアンバサダーとして起用。有明テニスの森で開催された「テニスの日 有明メインイベント」では、元プロテニスプレーヤーの松岡修造さんとともに、子どもから大人まで参加できるテニス体験会を開きました。
   translation: 在与网球的联动合作中，团队呼应青少年专用网球“绿色球”，选用以翠绿外形著称的宝可梦新叶喵担任儿童大使。在有明网球森林公园举办的“网球日 有明主会场活动”上，新叶喵还携手前职业网球选手松冈修造，共同举办了老少皆宜的网球体验会。
 - type: image
-  image: /assets/img/interviews/2025-02-20-corporate-topic-32-pokemon-kids-sports-project/003.jpg
+  image: /assets/img/interviews/2025-02-20-corporate-topic-32-pokemon-kids-sports-project/003.webp
   alt: 室内蓝色网球场上，“Kids & Junior Tennis Carnival（儿童与青少年网球嘉年华）”粉色横幅前，网球儿童大使新叶喵人偶向镜头挥手致意。
   caption: 网球儿童大使——新叶喵
   caption_original: テニスキッズアンバサダーのニャオハ
@@ -115,7 +115,7 @@ parallel_items:
 - original: 「たとえば、ニャオハなら『グリーンボール』と色が近いことだけでなく、進化の過程で『葉』『蕾』『花』へと変化していく様子が、テニスを新しくはじめた子どもたちの成長と重なります。サッカーでも、エースバーンがボールを巧みに操る姿を目の当たりにしたら、リアルな感動につながるはずです」
   translation: “比如说新叶喵，不仅配色与‘绿色球’相近，它在进化过程中依次历经‘嫩叶’‘花蕾’再到‘绽放花朵’的蜕变姿态，也与刚刚接触网球的孩子们一步步成长的轨迹高度契合；而在足球场上，当孩子们亲眼见到闪焰王牌灵巧控球的英姿时，也一定会收获发自内心的真实感动。”
 - type: image
-  image: /assets/img/interviews/2025-02-20-corporate-topic-32-pokemon-kids-sports-project/004.jpg
+  image: /assets/img/interviews/2025-02-20-corporate-topic-32-pokemon-kids-sports-project/004.webp
   alt: 有明网球场观众席蓝色座椅上的专属椅套特写，网球底纹中央印有绿色圆形徽章“Pokémon Nyahoja Tennis”与新叶喵笑脸，远景可见下方正在进行比赛的蓝色网球赛场。
 - type: heading
   level: 2

@@ -31,7 +31,7 @@ speaker_zh:
   増田順一: 增田顺一
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/001.jpg
+  image: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/001.webp
 - original: Pokémon Black and White 2 are less than a month away so we decided to chat with the games' producer about the franchise’s first numbered sequels. Junichi Masuda has been with Game Freak since the company’s inception, and he is the producer on Black and White 2.
   translation: 『ポケットモンスター ブラック2・ホワイト2』の発売まで1カ月を切った。そこで、シリーズ初のナンバリング続編となる本作について、プロデューサーに話を聞くことにした。増田順一氏はゲームフリークの創業時から在籍しており、『ブラック2・ホワイト2』ではプロデューサーを務めている。
 - original: What was the reasoning behind doing a sequel to Black and White opposed to doing something like Pokémon Gray?
@@ -51,7 +51,7 @@ parallel_items:
   speaker: 増田順一
   translation: まず、『ポケットモンスター ブラック』『ポケットモンスター ホワイト』の直接的な続編ということで、前作を遊んでくれたプレイヤーが必ず続編も遊べるようにしたかったんです。全員がニンテンドー3DSを持っているとは限りませんが、前作を遊んだ人なら確実にニンテンドーDSは持っていますよね。それに、ニンテンドーDSというプラットフォームは、世界中でもっとも多くの人に持っていただいているハードなんです。世界中のたくさんの子どもたちやプレイヤーがニンテンドーDSを持っているので、できるだけ多くの人に遊んでもらいたいと考えたら、ニンテンドーDSで出すのが自然でした。ただ、前作のプレイヤーに遊んでもらうことだけを考えたわけではないんです。新しく遊ぶ人にとっても楽しめるものにしたいと思っていましたし、前作の『ブラック』『ホワイト』と通信できることをすごく重視していたので、今回はニンテンドーDSで出すのがいちばん理にかなっていました。とはいえ、ニンテンドー3DSをお持ちの方にも嬉しい驚きを用意したくて、ニンテンドーeショップで配信する『ポケモンドリームレーダー』というアプリを開発しました。ニンテンドー3DSのジャイロセンサーやAR機能を使ってポケモンを捕まえられる、アクション性の高い補足的なゲームですね。ニンテンドー3DSはニンテンドーDSのソフトも遊べるので、『ポケットモンスター ブラック2』か『ポケットモンスター ホワイト2』を本体に入れておけば、『ポケモンドリームレーダー』で捕まえたポケモンをDSのソフトに送ることができるんです。これはすごく面白い仕組みだと思いましたね。
 - type: image
-  image: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/002.jpg
+  image: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/002.webp
 - original: In Pokémon Black and White, there are sprites and polygonal characters. Are you interested in a fully polygonal Pokémon game in the future?
   role: question
   speaker: Game Informer

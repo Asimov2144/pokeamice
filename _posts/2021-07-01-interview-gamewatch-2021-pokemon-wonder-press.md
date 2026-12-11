@@ -68,7 +68,7 @@ parallel_items:
   byline: true
   align: right
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/001.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/001.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 01
 - original: 20年手つかずの森のなかに入り、ポケモンを探すネイチャーアドベンチャー「Pokemon WONDER（ポケモンワンダー）」が発表となった。
   translation: 深入 20 年未曾开发过的森林寻找宝可梦的自然冒险项目《Pokémon WONDER（宝可梦WONDER）》正式公布。
@@ -83,7 +83,7 @@ parallel_items:
 - original: 石原氏は、「ポケモンワンダー」を「デジタルデバイスは一切使わないでポケモンを探す遊び。汗もかくし、手足はドロドロになる。自然をかきわけながら、自ら歩いてその魅力を感じられるものになる」と紹介。さらに「ポケモン」の原点が、原作者である田尻智氏の少年時代に熱中した虫取りにあることに触れると、「田尻さんが育った町田市は、ここから南西に10キロほどのところにある。その原点の体験に最も近いものを味わえるのが『ポケモンワンダー』と言えるのかも」と述べた。
   translation: 石原恒和介绍道：“《Pokémon WONDER》是一项完全不用数字设备来寻找宝可梦的玩法。会出汗，手脚也会沾满泥巴，让大家在拨开自然草木、亲自行走的过程中感受它的魅力。”提及《宝可梦》源自原作者田尻智少年时代热衷的捕虫经历时，他说道：“田尻先生长大的町田市就在这里西南约 10 公里处。最贴近那份原点体验的，或许就是《Pokémon WONDER》了。”
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/002.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/002.webp
   alt: 宝可梦公司社长石原恒和
   caption: 宝可梦公司社长石原恒和
   caption_original: ポケモン代表取締役社長の石原恒和氏
@@ -92,19 +92,19 @@ parallel_items:
 - original: 本山氏は、本アトラクションを通して「自然に飛び込むこと、あえて色々なものに触ってもらうこと」を味わってもらいたいとした。「現代の子どもはなかなか虫などに触れたがらないが、ポケモンの力を借りると自ら草むらに飛び込んでいく。自然で遊ぶ喜びを子どもたちに知ってもらいたい」と話した。
   translation: 本山敬一表示，希望借由这一项目让大家体会“投身自然、刻意去触碰各种事物”的乐趣，并谈道：“现代的孩子大多不太敢碰虫子之类的东西，但借着宝可梦的力量，他们就会主动钻进草丛。我想让孩子们体会到在大自然中玩耍的喜悦。”
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/003.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/003.webp
   alt: SIX INC. 创意总监本山敬一
   caption: SIX INC. 创意总监本山敬一
   caption_original: SIX INC.クリエイティブディレクターの本山敬一氏
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/004.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/004.webp
   alt: 手持结草儿讲解的本山敬一
   caption: 手持结草儿讲解的本山敬一
   caption_original: ミノムッチを手に持って説明する本山氏
 - original: 謎解きクリエイターとしても知られる松丸氏は、「ポケモンワンダー」では「ポケモンを見つけるためのヒント制作」を主に担当している。「ポケモンワンダー」でとくにこだわっているのは、「自分で考えること」を重視し、謎解きらしい謎解きにはしていないことという。
   translation: 以解谜创作者闻名的松丸亮吾在本项目中主要负责“寻找宝可梦的提示设计”。据他介绍，《Pokémon WONDER》最讲究的是重视“自主思考”，刻意不把它做成套路化的解谜。
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/005.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/005.webp
   alt: RIDDLER 社长松丸亮吾
   caption: RIDDLER 社长松丸亮吾
   caption_original: RIDDLER代表取締役の松丸亮吾氏
@@ -115,25 +115,25 @@ parallel_items:
 - original: ポケモンと謎を作る上では、森の環境からその場にふさわしいポケモンを選んで考えることもあれば、謎から発想してポケモンを決めることもあった。ポケモンが自然に溶け込めていなければ、どんなに謎のアイデアが素晴らしくてもボツになったそうで、「ヒントをヒントと思わせないようなプロセスづくり」はとくに苦労したポイントだとした。
   translation: 构思宝可梦与谜题时，有时会先根据森林环境挑选契合的宝可梦，有时也会先有谜题点子再定宝可梦。据悉，只要宝可梦没能自然融入环境，哪怕谜题构想再精彩也会被毙掉，“打造出让人不觉得是提示的引导流程”尤其费尽心思。
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/006.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/006.webp
   alt: 活动入口处的招牌
   caption: 活动入口处的招牌
   caption_original: アトラクション入り口の看板
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/007.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/007.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 07
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/008.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/008.webp
   alt: 皮卡丘连背面都制作精良，踮脚仰望的姿态和脚底沾泥的细节堪称一绝
   caption: 皮卡丘连背面都制作精良，踮脚仰望的姿态和脚底沾泥的细节堪称一绝
   caption_original: ピカチュウは裏側までよくできている。背伸びした感じと、足裏の土の汚れ具合がすばらしい
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/009.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/009.webp
   alt: 听取活动说明的“研究员大厅”
   caption: 听取活动说明的“研究员大厅”
   caption_original: アトラクションの説明を受ける「リサーチャーロビー」
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/010.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/010.webp
   alt: 大厅内还陈列着地图
   caption: 大厅内还陈列着地图
   caption_original: ロビー内には地図もある
@@ -148,12 +148,12 @@ parallel_items:
 - original: アトラクション内はさらにいくつかのエリアにわかれていて、2つあるコースによって巡るエリアが変化する。参加者には地図とヒントとなる調査報告、そしてポケモン撮影用のカメラが渡される。
   translation: 场内划分出多个区域，两条路线经过的区块各不相同。参加者会领到地图、充当线索的调查报告，以及拍摄宝可梦用的相机。
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/011.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/011.webp
   alt: 发给参加者的部分装备
   caption: 发给参加者的部分装备
   caption_original: 参加者に渡されるアイテムの一部
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/012.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/012.webp
   alt: 区域入口设有喷雾演出，以“雾之雕塑”闻名的中谷芙二子工作室参与了制作
   caption: 区域入口设有喷雾演出，以“雾之雕塑”闻名的中谷芙二子工作室参与了制作
   caption_original: エリアへの入り口には霧がかかる演出が。演出には、霧の彫刻で知られる中谷芙二子氏のスタジオが参加しているという
@@ -162,22 +162,22 @@ parallel_items:
   caption: 【《Pokémon WONDER》演示：在雾中前行】
   caption_original: 【「Pokemon WONDER」デモ：霧のなかを歩く】
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/013.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/013.webp
   alt: 走入雾中后视野会一度完全白茫茫一片，图为雾气渐散时的状态，无需言语便营造出“踏入宝可梦世界”的氛围
   caption: 走入雾中后视野会一度完全白茫茫一片，图为雾气渐散时的状态，无需言语便营造出“踏入宝可梦世界”的氛围
   caption_original: 霧に入ると一度完全にホワイトアウトする。こちらは霧が晴れてきた状態。「ポケモンのいる世界に入った感じ」が説明なしに演出される
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/014.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/014.webp
   alt: 两条路线都会最先抵达的“Wonder Field”，四处可见引人注目的装置。因雨后地面状况不佳未能下去，但正式体验时会先在这里开始第一轮探索。画面中看到的轨道属于过山车“Bandit”
   caption: 两条路线都会最先抵达的“Wonder Field”，四处可见引人注目的装置。因雨后地面状况不佳未能下去，但正式体验时会先在这里开始第一轮探索。画面中看到的轨道属于过山车“Bandit”
   caption_original: 2つのコースどちらも最初に訪れることになる「ワンダーフィールド」。気になるモチーフがいくつもある。雨上がりで地面の状態が悪く降りることはできなかったが、ここでまず最初の探索ができるそう。見えている線路はジェットコースター「バンデット」のもの
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/015.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/015.webp
   alt: 通往竹林的小路
   caption: 通往竹林的小路
   caption_original: 竹林を進む道
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/016.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/016.webp
   alt: 名为“古代石垣”的区域。周围布置了扬声器，将实地录制的环境音与宝可梦叫声混合播放，甚至会引来林间真鸟回应扬声器里的鸟鸣，让人体会到虚构与现实界线交融的氛围
   caption: 名为“古代石垣”的区域。周围布置了扬声器，将实地录制的环境音与宝可梦叫声混合播放，甚至会引来林间真鸟回应扬声器里的鸟鸣，让人体会到虚构与现实界线交融的氛围
   caption_original: 「古代の石垣」と呼ばれる場所。周囲にはスピーカーも設定されており、フィールドレコーディングされた環境音にポケモンの声などが混ぜられている。スピーカーの鳥の音に実際の鳥が反応するなどして、フィクションとリアルの境界が溶けたような雰囲気を味わえる
@@ -186,15 +186,15 @@ parallel_items:
 - original: 痕跡はあくまでヒントなので、そこから先は草むらをかきわけたり、土を掘ったり、怪しい穴に手を突っ込んだりしないといけない。参加者には軍手も渡されて、むしろ「何でも試すこと推奨」となっている。
   translation: 痕迹终归只是提示，接下来就得自己拨开草丛、翻动泥土，或是把手伸进可疑的洞穴里探查。现场也会分发劳保手套，反倒鼓励大家“什么都动手试一试”。
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/017.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/017.webp
   alt: 做出特定举动后就会现身眼前的结草儿。顺带一提，宝可梦们尽可能采用自然素材制作，贴在结草儿身上的树叶便是从周边林地实际采来的
   caption: 做出特定举动后就会现身眼前的结草儿。顺带一提，宝可梦们尽可能采用自然素材制作，贴在结草儿身上的树叶便是从周边林地实际采来的
   caption_original: あることをすると目の前に現われるミノムッチ。ちなみに、ポケモンたちはできる限り自然のものを使って作られている。ミノムッチの体に貼っている葉は、実際に周囲から採取したもの
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/018.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/018.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 18
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/019.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/019.webp
   alt: 散落着橡果的地方，仔细寻找就能发现橡实果
   caption: 散落着橡果的地方，仔细寻找就能发现橡实果
   caption_original: どんぐりが転がっている場所、よく探すとタネボーがいる
@@ -203,33 +203,33 @@ parallel_items:
 - original: ポケモンの痕跡は目立つものもあれば、よく注目しないとわからないものまで様々だ。ヒントを頼りに根気よく目の前のものに注目することで、「ポケモンワンダー」はどこまでも奥深い体験となる。頭と体を目一杯使うポケモン探索を楽しみたいなら、ぜひおすすめしたいアトラクションだ。
   translation: 宝可梦留下的痕迹有的显眼，有的则须仔细端详才能察觉。循着线索耐心观察眼前的一草一木，《Pokémon WONDER》便会展现出愈发深厚的乐趣。想痛快动脑又动身体验寻找宝可梦的人，绝对值得一试。
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/020.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/020.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 20
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/021.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/021.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 21
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/022.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/022.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 22
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/023.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/023.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 23
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/024.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/024.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 24
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/025.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/025.webp
   alt: 每个区域都很有探索价值，看到可疑之处就大胆上手摸摸看吧
   caption: 每个区域都很有探索价值，看到可疑之处就大胆上手摸摸看吧
   caption_original: エリアはどれも探索しがいのあるものばかり。怪しい場所をどんどん触って確かめていきたい
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/026.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/026.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 26
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/027.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/027.webp
   alt: 《Pokémon WONDER》GAME Watch 现场图片 27
 - type: image
-  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/028.jpg
+  image: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/028.webp
   alt: 此外还有铁甲蛹、木木枭与绿毛虫。它们藏在哪里、要怎么才能找到，就留待亲自参加活动时揭晓了
   caption: 此外还有铁甲蛹、木木枭与绿毛虫。它们藏在哪里、要怎么才能找到，就留待亲自参加活动时揭晓了
   caption_original: ほかにもトランセル、モクロー、キャタピーもいた。どこにいるか、どうやったら見つかるかはアトラクションに参加してのお楽しみだ

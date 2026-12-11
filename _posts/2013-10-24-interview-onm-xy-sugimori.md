@@ -17,7 +17,7 @@ outlet: Official Nintendo Magazine
 outlet_url: http://www.officialnintendomagazine.co.uk/55616/ken-sugimori-got-artists-block-during-pokemon-x-and-y-development/
 original_lang: en
 era_skin: '2013'
-featured_image: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.jpg
+featured_image: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.webp
 description: 2013年《宝可梦 X·Y》发售之际，任天堂官方杂志（ONM）援引《Fami通》访谈，报道艺术总监杉森建谈及本作角色设计的幕后故事。杉森坦言在设计封面传说的宝可梦哲尔尼亚斯与伊裴尔塔尔时陷入“画师瓶颈”，最终请同僚大村祐介接力推进后再由自己收尾；同时提到妖精属性招牌宝可梦仙子伊布由西田敦子设计，他收到原稿后当即拍板通过。
 workflow:
   proofreading: manual-verified
@@ -25,7 +25,7 @@ parallel_items:
 - type: image
   caption: 任天堂官方杂志（Official Nintendo Magazine）专题报道配图：《宝可梦 X·Y》封面传说的宝可梦哲尔尼亚斯与伊裴尔塔尔（左上角为超级超梦Y）
   original_caption: 'Official Nintendo Magazine feature: Ken Sugimori got ''artist''s block'' during Pokemon X and Y development'
-  image: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.jpg
+  image: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.webp
   alt: 《宝可梦 X·Y》官方插图：鹿角绽放彩光的哲尔尼亚斯在前方奔跑，后方云雾中盘踞着伊裴尔塔尔，左上角暗空中悬浮着超级超梦Y
 - speaker: Official Nintendo Magazine (Thomas East)
   original: Pokemon designer Ken Sugimori has admitted that he struggled to create Xerneas and Yveltal, the two main legendary Pokemon in Pokemon X and Y. Speaking with Japanese magazine Famitsu, Sugimori said that he had to work with another artist at Game Freak to complete the designs of the Pokemon who adorn the front covers of Pokemon X and Pokemon Y.

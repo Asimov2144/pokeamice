@@ -29,7 +29,7 @@ entities:
 speakers:
 - name: 增田顺一
   role: GAME FREAK 取缔役 / 游戏总监
-  avatar: /assets/img/interviews/2018-05-30-interview-gamer-pokemon-press-conference-2018/08_masuda_director_presentation.jpg
+  avatar: /assets/img/interviews/2018-05-30-interview-gamer-pokemon-press-conference-2018/08_masuda_director_presentation.webp
 - name: 菜花健作
   role: GAME FREAK 概念与环境设计师
   avatar: /assets/img/people/nabana-kensaku.jpg
@@ -37,7 +37,7 @@ speakers:
   role: GameSpot 资深编辑 Kevin Knezevic
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/01_hero_lets_go_vs_yellow.jpg
+  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/01_hero_lets_go_vs_yellow.webp
   alt: 《宝可梦 Let's Go! 皮卡丘》主角与搭档皮卡丘立绘叠加在初代像素地图上的对比合成图
   caption: 从 Game Boy 点阵像素到 Nintendo Switch 高清画面：《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》重塑《宝可梦 皮卡丘》
 - type: narrative
@@ -80,7 +80,7 @@ parallel_items:
   translation: "另外，我也觉得如果那些当年喜欢过原版游戏的玩家——他们现在大多已经三十多岁了——能和自己的孩子或者身边正在玩本作的小朋友一起互动，那一定会很有趣。他们本来就熟悉故事的大致流程，还能指点孩子下一步该去哪里。至于火箭队，由于动画在超过 85 个国家播出、非常受欢迎，我想很多年纪较小的孩子即便没玩过游戏，也看过动画。所以我们加入这类元素，也是为了让他们更容易融入这个世界、认出熟悉的设定。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/02_team_rocket_encounter.jpg
+  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/02_team_rocket_encounter.webp
   alt: 月见山洞窟内火箭队武藏、小次郎与喵喵拦住主角与搭档皮卡丘的游戏画面
   caption: 动画中的火箭队武藏、小次郎与喵喵在《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》中拥有更多主线出场戏份
 - type: dialogue
@@ -170,7 +170,7 @@ parallel_items:
   translation: "让它在《Pokémon GO》中首次亮相，确实是从最开始就定好的计划。甚至在《Pokémon GO》开发初期，我们就聊过想在里面首发一只新宝可梦，并与 Niantic 一起研究过相关功能。我从最初就参与了《Pokémon GO》的开发，所以这个念头一直记在心里。不过角色设计完全是在 GAME FREAK 内部完成的。我把具体的设定方向交给了一位设计师——他小时候也玩过初代游戏、是原作粉丝，所以非常明白我想要那种造型简洁的金属螺母设计。他在构思时肯定也想着关都初代宝可梦的风格，尽量做得简洁——毕竟与后来的现代设计相比，初代宝可梦的造型更加质朴基础。设计完成后，我们把全部素材交付给 Niantic，策划好活动并由他们执行上线，最终效果非常成功。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/03_meltan_and_joycon_play.jpg
+  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/03_meltan_and_joycon_play.webp
   alt: 幻之宝可梦美录坦在《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》对战场景中释放攻击光效的游戏画面
   caption: 在《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》中登场的幻之宝可梦“美录坦”
 - type: dialogue
@@ -224,7 +224,7 @@ parallel_items:
   translation: "不过站在开发者的角度，能够亲手参与这两款游戏的制作、将它们为现代重新打磨，并担任团队负责人，大概是我迄今为止最喜欢的一次经历。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/04_slowpoke_overworld.jpg
+  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/04_slowpoke_overworld.webp
   alt: 头顶搭档伊布的主角在关都城镇草坪旁与呆呆兽互动的游戏画面
   caption: 在关都地区城镇中与呆呆兽互动的画面（主角头顶着搭档伊布）
 - type: dialogue

@@ -10,7 +10,7 @@ source_kind: magazine
 author: Nintendo Power (Steve Thomason)
 translator: Poke Amice Studio
 interviewee: 增田顺一、杉森建
-hero_image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/masuda_and_sugimori.jpg
+hero_image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/masuda_and_sugimori.webp
 toc: true
 toc_sticky: true
 parallel_view: translation
@@ -48,15 +48,15 @@ topics:
 - 海外媒体专访
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.webp
   alt: 《Nintendo Power》第265期封面
   caption: 《Nintendo Power》第265期封面（2011年3月号）
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/masuda_and_sugimori.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/masuda_and_sugimori.webp
   alt: 增田顺一与杉森建合影
   caption: 增田顺一（左）与杉森建（右）
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/002.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/002.webp
   alt: Dr. Lava 网站配图
   hidden: true
 - type: heading
@@ -76,7 +76,7 @@ parallel_items:
   translation: 我们选定标题是为了传达每款作品的主题。例如钻石是世上最坚硬的物质，契合《宝可梦 钻石·珍珠》“终极”的主题。这次我们追求的是“两极对立”，即互相对立、彼此成就的事物。比如天使与恶魔、光与影——缺了任何一方，另一方都会失去意义。“白”如一张白纸，蕴含化作万物的可能；而“黑”则是完备且不变的。因此我们的初衷并非回归质朴，而是体现这一特定主题。
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/bw_boxes.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/bw_boxes.webp
   alt: 《宝可梦 黑·白》日版任天堂DS盒装封面
   caption: 《宝可梦 黑·白》日版盒装封面
 - speaker: Nintendo Power
@@ -98,7 +98,7 @@ parallel_items:
   note: 宝可梦全球连接（Pokémon Global Link）为官方译名。
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/003.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/003.webp
   alt: 宝可梦全球连接上线宣传页
   caption: 宝可梦全球连接（含宝可梦梦境世界与全球对战联盟）上线宣传页
 - speaker: Dr. Lava
@@ -140,7 +140,7 @@ parallel_items:
   translation: 有这么多年长玩家回归，与前几代相比确实是个很大的变化。
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/005.png
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/005.webp
   alt: 《宝可梦 黑·白》任天堂 Wi-Fi 连接菜单画面
   caption: 《宝可梦 黑·白》宝可梦中心的任天堂 Wi-Fi 连接菜单
 - speaker: Nintendo Power
@@ -157,7 +157,7 @@ parallel_items:
   translation: 正如我先前所说，我们还加入了各种前沿的通信功能，部分原因就是为了让成年人更轻松地与其他玩家互动。小孩子随时都能凑在一起玩，但年长玩家对此往往有点不好意思。因此我们引入红外线技术，让联机变得更简单直观，也加入了网络功能，使玩家足不出户、不必碰面就能交换或对战宝可梦。
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/006.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/006.webp
   alt: Mobile Adapter GB 配件与 Game Boy Color 连接手机示意图
   caption: Mobile Adapter GB 配件示意图（Dr. Lava 第二世代考据视频截图）
 - speaker: Dr. Lava
@@ -202,7 +202,7 @@ parallel_items:
   translation: 这真是个重磅信息——第五世代设计的宝可梦里只有三分之一进入了成品。既然合众图鉴包含156只新宝可梦，杉森建的团队想必提交了400到500份方案供他审批。这与杉森建在2000年7月《Nintendo Power》采访中的说法颇为相似：“我们（为第二世代）构思了数百只新宝可梦，但大多数都在开发过程中被砍掉了。”
   role: commentary
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/008.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/008.webp
   alt: 百合根娃娃、废案中间进化型与裙儿小姐对比图
   caption: 百合根娃娃、废案中间进化型与裙儿小姐（Dr. Lava 第五世代废案视频截图）
 - speaker: Dr. Lava
@@ -214,7 +214,7 @@ parallel_items:
   translation: 不过这引出了一个问题——究竟什么才算“失落的宝可梦”？大家大概都同意，《金·银》1997年试玩版中未启用的点阵图属于失落的宝可梦。那么，杉森建批准后又在开发后期废弃的方案算不算？还是必须已经画成点阵图，甚至被写进某个试玩版或测试版才算数？这值得另写一篇文章探讨，归根结底大概取决于各人的判断。
   role: commentary
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/009.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/009.webp
   alt: 火焰鸟与鬼斯的初代点阵图及杉森建官方立绘对比
   caption: 火焰鸟与鬼斯的初代点阵图与官方立绘差异对比
 - speaker: Dr. Lava
@@ -238,7 +238,7 @@ parallel_items:
   translation: （笑）我认为宝可梦的一大乐趣，就是能把你从《蓝·红》版起最喜欢的宝可梦一路带到最新作中继续使用。所以不行，我想我们不能这么做。
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/010.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/010.webp
   alt: “Bring Back National Dex”玩家请愿海报
   caption: 《宝可梦 剑·盾》发售前的“#BringBackNationalDex”玩家请愿图
 - speaker: Dr. Lava
@@ -280,7 +280,7 @@ parallel_items:
   note: 宝可梦全球连接（Pokémon Global Link）是第五世代配套的在线服务，允许玩家同步游戏数据并参与网页活动。
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/011.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/011.webp
   alt: GBA 游戏《螺旋破坏者 轰振钻钻乐乐》美版封面
   caption: GAME FREAK 开发的 GBA 横版动作游戏《螺旋破坏者 轰振钻钻乐乐》（Drill Dozer）美版封面
 - speaker: Nintendo Power
@@ -309,7 +309,7 @@ parallel_items:
   translation: 这篇2011年3月的访谈到此告一段落。顺带一提，《螺旋破坏者 轰振钻钻乐乐》是一款由杉森建担任总监、增田顺一担任制作人的 GBA 横版动作平台游戏，2005年发售，平均媒体评分达8/10。如果想阅读更多宝可梦访谈，欢迎访问本站首页。
   role: commentary
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/012.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/012.webp
   alt: Dr. Lava 的 Patreon 赞助页面
   caption: Dr. Lava 原站赞助宣传图
   hidden: true

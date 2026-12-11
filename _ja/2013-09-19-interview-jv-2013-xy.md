@@ -34,7 +34,7 @@ parallel_items:
 - original: Accusée à juste titre de ne pas assez se renouveler, la série Pokémon a entamé sa mue depuis quelques années déjà. Depuis 2011 pour être précis, avec l'arrivée des versions Blanche et Noire. Pokémon X et Pokémon Y, les premiers épisodes exclusifs à la 3DS, marquent quant à eux le passage à l'étape supérieure. Voici venue l'ère de la 3D généralisée. Junichi Masuda, le boss de Game Freak, et Hironobu Yoshida, graphic designer au sein du studio japonais, ont accepté de répondre à nos questions à propos du jeu, dont la sortie est prévue pour le 12 octobre prochain.
   translation: 正当にも、十分に新機軸を打ち出せていないと指摘されてきた『ポケモン』シリーズだが、ここ数年ですでに変わり始めている。正確には2011年、『ポケットモンスター ブラック・ホワイト』の登場からだ。そして『ポケットモンスター X・Y』は、初の3DS専用タイトルとして、シリーズを次の段階へと進める作品になっている。いよいよ本格的な3D時代の到来だ。今回は、ゲームフリークのボスである増田順一氏と、同スタジオのグラフィックデザイナーである吉田宏信氏に、10月12日に発売予定の本作についてお話をうかがった。
 - type: image
-  image: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.jpg
+  image: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.webp
 - original: Pouvez-vous expliquer le nom du jeu ? Pourquoi Pokémon X et Y ?
   role: question
   speaker: jeuxvideo.com

@@ -17,14 +17,14 @@ outlet: NicoNico Blomaga
 outlet_url: https://web.archive.org/web/20230204141619/https://sp.ch.nicovideo.jp/indies-game/blomaga/ar604905?s=09
 original_lang: ja
 era_skin: '2014'
-featured_image: /assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_portrait.jpg
-hero_image: /assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/quinty_fc_board.jpg
+featured_image: /assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_portrait.webp
+hero_image: /assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/quinty_fc_board.webp
 description: "2014年8月NicoNico“自制游戏节”创作者应援企划访谈。增田顺一回顾GAME FREAK早期与《Quinty》、入职公司的经过，谈及《宝可梦》“交换”构想、151只宝可梦叫声的制作、游戏音乐的作用、罗歇·凯卢瓦的“游玩”四分类，以及对自制游戏创作者的寄语。"
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: "image"
-  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_portrait.jpg"
+  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_portrait.webp"
   caption: "红白机游戏《Quinty》实机画面"
   alt: "红白机游戏《Quinty》实机画面截图，7×5绿色面板、星星面板与角色"
 - original: "80 年代末に発売された『クインティ』というファミコンソフトをご存知だろうか？"
@@ -38,7 +38,7 @@ parallel_items:
 - original: "ゲーム業界が驚異的な勢いで伸びはじめたこの時代、ゲームの周りには続々と才能も熱意もあふれる若者が集結してきていた。しかしさすがに、そんな話はこの『クインティ』以外には後にも先にもなかった。このゲームを売り込まれたナムコの担当者も、版権を獲得する際に、あわよくばこれに続く若者がいれば……と思ったというが、当然ながらそんな連中が現れることは二度となかったのだ。"
   translation: "在游戏行业开始迅猛增长的那个年代，才华与热情兼备的年轻人纷纷聚拢在游戏周围。可即便如此，像《Quinty》这样的传奇也仅此一例、绝无仅有。据说接洽本作并买下版权的南梦宫负责人当年也曾暗自期盼，若能再有后来者接棒就好了……结果自然是再也没有出现过这样一群年轻人。"
 - type: "image"
-  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/quinty_fc_board.jpg"
+  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/quinty_fc_board.webp"
   caption: "增田顺一（株式会社GAME FREAK 董事兼开发本部长）"
   alt: "接受采访的GAME FREAK董事兼开发本部长增田顺一肖像（背景为公司陈列柜，2014年）"
 - original: "その後、この『クインティ』の制作者たちは会社を立ち上げて、本格的にゲーム制作に乗り出していく。その名は「ゲームフリーク」 ―― そう、誰もが知るあの『ポケットモンスター』シリーズの開発元である。"
@@ -192,7 +192,7 @@ parallel_items:
   original: "ポケモンの音楽はどのように生み出されたか"
   translation: "宝可梦的音乐是如何诞生的"
 - type: "image"
-  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/pokemon_sound_waveform.jpg"
+  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/pokemon_sound_waveform.webp"
   caption: "增田顺一在访谈中用手指敲击桌面演示音效构思"
   alt: "增田顺一在访谈中面带微笑、用手指轻敲会议桌演示拟音效果"
 - speaker: "NicoNico采访者"
@@ -264,7 +264,7 @@ parallel_items:
   translation: "确实如此。所以凡是我负责的作品，都会先把世界观和氛围写成文字，这样开发过程中才不会跑偏。而且游戏的迷人之处，就在于能创造原本不存在的东西，对我来说，这正是做游戏的一大乐趣。"
   role: "answer"
 - type: "image"
-  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_interview_1.jpg"
+  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_interview_1.webp"
   caption: "《宝可梦 红》日版Game Boy封面"
   alt: "《宝可梦 红》日版Game Boy包装封面（喷火龙）"
 - type: "heading"
@@ -324,7 +324,7 @@ parallel_items:
   original: "テレビゲームは「遊び」の一種にすぎない"
   translation: "电子游戏不过是“游玩”的一种"
 - type: "image"
-  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_interview_3.jpg"
+  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_interview_3.webp"
   caption: "罗歇·凯卢瓦《游戏与人》日文版封面"
   alt: "罗歇·凯卢瓦《游戏与人》日文版封面（讲谈社学术文库）"
 - speaker: "NicoNico采访者"
@@ -383,7 +383,7 @@ parallel_items:
   original: "『ポケットモンスター 赤・緑』はたったの9人で作られた"
   translation: "《宝可梦 红·绿》仅由9人打造"
 - type: "image"
-  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_interview_4.jpg"
+  image: "/assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_interview_4.webp"
   caption: "“NicoNico自制游戏节4”活动宣传横幅"
   alt: "“NicoNico自制游戏节4”活动宣传横幅"
   hidden: true

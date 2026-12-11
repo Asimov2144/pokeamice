@@ -23,23 +23,23 @@ interviewee: 小岛彬、髙草真生、寺田佑贵、林祐衣、的场昴树�
 interviewer: 株式会社ポケモン 招聘专栏
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2017-tpc-recruit-passion/topimg.jpg
-  translation: "/assets/img/interviews/2017-tpc-recruit-passion/topimg.jpg"
+  original: /assets/img/interviews/2017-tpc-recruit-passion/topimg.webp
+  translation: "/assets/img/interviews/2017-tpc-recruit-passion/topimg.webp"
   alt: 宝可梦公司五位2016年入职青年员工手持宝可梦玩偶并排合影，从左至右依次为寺田佑贵、的场昴树、林祐衣、髙草真生、小岛彬
   caption: 宝可梦公司青年员工座谈会：我们将改变未来
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/001.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/001.webp
   alt: 五位青年员工围坐在摆有木木枭、火斑喵、球球海狮、伊布与皮卡丘玩偶的蓝色会议桌旁座谈，背后屏幕展示宝可梦公司官网介绍页面
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/002.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/002.webp
   alt: 营销本部宣传企划部员工髙草真生身穿深蓝西装外套与灰色毛衣，在座谈中微笑的特写照
 - type: heading
   level: 2
   original: 座談会メンバー プロフィール
   translation: "座谈会成员简介"
 - type: image
-  original: /assets/img/interviews/2017-tpc-recruit-passion/entry1.jpg
-  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry1.jpg"
+  original: /assets/img/interviews/2017-tpc-recruit-passion/entry1.webp
+  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry1.webp"
   alt: 小岛彬怀抱喷火龙玩偶的圆形头像照，身穿棕色针织开衫
   caption: 小岛彬（Akira Ojima）——营销本部 营业企划部
 - type: text
@@ -47,8 +47,8 @@ parallel_items:
   original: 小島 彬（おじま あきら）：2016年4月入社。マーケティング本部 営業企画部。早稲田大学 文化構想学部 文化構想学科 卒業。
   translation: "小岛彬（Akira Ojima）：2016年4月入职，隶属营销本部营业企划部，毕业于早稻田大学文化构想学部文化构想学科。"
 - type: image
-  original: /assets/img/interviews/2017-tpc-recruit-passion/entry2.jpg
-  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry2.jpg"
+  original: /assets/img/interviews/2017-tpc-recruit-passion/entry2.webp
+  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry2.webp"
   alt: 髙草真生手持虫电宝玩偶的圆形头像照，身穿深蓝西装外套与灰色毛衣
   caption: 髙草真生（Mao Takakusa）——营销本部 宣传企划部
 - type: text
@@ -56,8 +56,8 @@ parallel_items:
   original: 髙草 真生（たかくさ まお）：2016年4月入社。マーケティング本部 宣伝企画部。慶應義塾大学 環境情報学部 環境情報学科 卒業。
   translation: "髙草真生（Mao Takakusa）：2016年4月入职，隶属营销本部宣传企划部，毕业于庆应义塾大学环境信息学部环境信息学科。"
 - type: image
-  original: /assets/img/interviews/2017-tpc-recruit-passion/entry3.jpg
-  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry3.jpg"
+  original: /assets/img/interviews/2017-tpc-recruit-passion/entry3.webp
+  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry3.webp"
   alt: 寺田佑贵怀抱快龙玩偶的圆形头像照，身穿深蓝针织开衫与条纹衬衫
   caption: 寺田佑贵（Yuki Terada）——Pokémon GO 推进室
 - type: text
@@ -65,8 +65,8 @@ parallel_items:
   original: 寺田 佑貴（てらだ ゆうき）：2016年4月入社。Pokémon GO 推進室。名古屋大学大学院 工学研究科 電子情報システム専攻 修了。
   translation: "寺田佑贵（Yuki Terada）：2016年4月入职，隶属Pokémon GO推进室，毕业于名古屋大学研究生院工学研究科电子信息系统专业。"
 - type: image
-  original: /assets/img/interviews/2017-tpc-recruit-passion/entry4.jpg
-  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry4.jpg"
+  original: /assets/img/interviews/2017-tpc-recruit-passion/entry4.webp
+  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry4.webp"
   alt: 林祐衣怀抱四种风格花舞鸟玩偶的圆形头像照，身穿白色毛绒高领毛衣
   caption: 林祐衣（Yui Hayashi）——开发本部 应用事业部
 - type: text
@@ -74,8 +74,8 @@ parallel_items:
   original: 林 祐衣（はやし ゆい）：2016年4月入社。開発本部 アプリ事業部。名古屋大学大学院 工学研究科 分子化学工学専攻 工学博士。
   translation: "林祐衣（Yui Hayashi）：2016年4月入职，隶属开发本部应用事业部，名古屋大学研究生院工学研究科分子化学工学专业工学博士。"
 - type: image
-  original: /assets/img/interviews/2017-tpc-recruit-passion/entry5.jpg
-  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry5.jpg"
+  original: /assets/img/interviews/2017-tpc-recruit-passion/entry5.webp
+  translation: "/assets/img/interviews/2017-tpc-recruit-passion/entry5.webp"
   alt: 的场昴树怀抱皮皮玩偶的圆形头像照，身穿灰蓝拼接针织衫
   caption: 的场昴树（Koki Matoba）——零售本部 商品部
 - type: text
@@ -123,10 +123,10 @@ parallel_items:
   translation: "我也是小时候之后几乎没再玩过宝可梦。开始求职时，我想投递那些不拘泥于过往履历、而是挑选与公司契合之人的企业。找工作时我没限定领域，心想最终可能从事与研究生所学相关的工作，转去完全不同的领域也挺有意思。当时应聘宝可梦必须提交企划书，我觉得这家公司或许会靠这份内容来评判应聘者，这就是投简历的契机。至今我也觉得他们确实看重这一点。面试时当然也问到了大学里学的内容，但我感到面试官在意的并不是研究成果本身多出众，而是我的思维方式和个人特质。既然在公司工作的前辈们判断我适合这里，那即便不太了解宝可梦，我也许也能在这里找到施展才能的舞台——这就是我决定入职的关键。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/003.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/003.webp
   alt: 寺田佑贵（前左）在蓝色会议桌前伸手发言，身旁坐着倾听的髙草真生（中）与的场昴树（后），桌上摆着木木枭与伊布等玩偶
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/004.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/004.webp
   alt: Pokémon GO推进室员工寺田佑贵身穿深蓝针织开衫与蓝白条纹衬衫，在座谈中开怀大笑的特写照
 - type: heading
   level: 2
@@ -151,10 +151,10 @@ parallel_items:
   translation: "我也一样，正如入职前期待的“能尝试很多事”，能够跨部门推进企划与制作真的非常开心。工作之余也常和前辈们一起玩，当然还有同期和后辈，甚至还会叫上有往来的合作公司伙伴一起打游戏！"
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/005.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/005.webp
   alt: 小岛彬（左）在蓝色会议桌前与林祐衣（右）交谈，桌角摆放着球球海狮与睡姿皮卡丘玩偶
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/006.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/006.webp
   alt: 零售本部商品部员工的场昴树身穿灰蓝拼接针织衫，在座谈中认真发言的特写照
 - type: heading
   level: 2
@@ -209,13 +209,13 @@ parallel_items:
   translation: "我在参与应用项目时，也体会到过去所学的专业知识派上了用场。因为研究生阶段学的是信息工程相关专业，我懂应用的数据结构；提意见时结合技术细节去沟通，开发方的工程师也渐渐信任了我，彼此建立起了会主动向我征求意见的合作关系。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/007.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/007.webp
   alt: 五位青年员工围坐在蓝色会议桌旁开怀大笑的座谈全景照，桌上摆放着多只宝可梦玩偶，背后屏幕显示宝可梦公司官网
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/008.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/008.webp
   alt: 开发本部应用事业部员工林祐衣身穿白色毛绒高领毛衣，在木墙背景前微笑的特写照
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/009.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/009.webp
   alt: 营销本部营业企划部员工小岛彬身穿棕色针织开衫，在座谈中侧头发言的特写照
 - type: heading
   level: 2
@@ -264,7 +264,7 @@ parallel_items:
   translation: "我的目标大概是亲手触摸到宝可梦吧。究竟是让宝可梦来到现实世界，还是由我们走进虚拟世界，方法还在摸索中。我从小一直憧憬、最令我心动的梦想就是和宝可梦一起去旅行——让皮卡丘趴在肩头、骑着拉普拉斯出海，亲身感受宝可梦的身高、体重、体温与气味。要是能和心爱的宝可梦相伴每一天，那岂不是太棒了？如今现实与虚拟的界限越来越模糊，我想以自己的方式将公司宗旨“通过宝可梦这一存在，让现实世界与虚拟世界双方都变得丰富”贯彻到底，总有一天跨越那道界线！"
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/010.jpg
+  image: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/010.webp
   alt: 五位青年员工站在精灵球图案的红黑地毯上搭肩微笑合影，从左至右依次为小岛彬、髙草真生、林祐衣、的场昴树、寺田佑贵
 entities:
   people:

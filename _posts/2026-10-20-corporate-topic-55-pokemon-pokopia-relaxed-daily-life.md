@@ -60,7 +60,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/000.jpg
+  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/000.webp
   alt: 《Pokémon Pokopia》游戏画面，变身成人类模样的百变怪坐在树桩上，周围围绕着皮丘、青绵鸟、皮卡丘、布拨、六尾、波波、可达鸭与鲤鱼王。
 - type: heading
   level: 2
@@ -73,7 +73,7 @@ parallel_items:
 - original: 『ポケットモンスター』シリーズにおける遊びの軸は「収集」「育成」「交換」「対戦」です。しかし、『ぽこ あ ポケモン』にはバトルがありません。**「ポケモンと一緒に生活すること」そのものを、じっくり体験できる新しい作品なのです。**
   translation: 《宝可梦》系列一贯的玩法核心在于“收集”“培育”“交换”与“对战”。然而《Pokémon Pokopia》中并不存在战斗，**这是一部让玩家静下心来细细体验“与宝可梦共同生活”本身的全新作品**。
 - type: image
-  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/001.jpg
+  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/001.webp
   alt: 海滨木栈道场景中，化作人类模样的百变怪与妙蛙种子、呆呆兽及掠空飞过的波波结伴漫步。
 - original: 本作は、株式会社ゲームフリーク、株式会社コーエーテクモゲームス、そして株式会社ポケモンの3社による共同開発タイトルです。ゲームフリークの企画原案をもとに、これまでサンドボックスゲーム ※ を手掛けてきたコーエーテクモゲームスが開発を担当。株式会社ポケモンは、より多くのお客様へゲームの魅力を届けるため、プロデュース担当として開発サポートや監修、ローカライズやプロモーションを担いました。初めて原案を見た時の印象を、ポケモンの担当者はこう振り返ります。
   translation: 本作由株式会社 Game Freak、株式会社光荣特库摩游戏与株式会社宝可梦三社联合开发。基于 Game Freak 的企划原案，拥有丰富沙盒游戏※开发经验的光荣特库摩游戏负责实际开发；株式会社宝可梦则作为制作方，承担开发支援、内容监修、本地化及宣传推广工作，力求将游戏魅力传递给更多玩家。回忆起初次见到原案时的印象，宝可梦负责人如此说道：
@@ -95,7 +95,7 @@ parallel_items:
 - original: そんな「ポケモン目線」を体感できる象徴的なシーンが、ポケモン同士の会話です。何気ないやりとりだからこそ、ポケモンの存在がぐっと身近に感じられるはず。私たちもセリフの原案を作成し、3社で協力して多彩な掛け合いを用意しました。これらの要素はファンからの人気も高く、SNSでも大きな話題になりました。
   translation: 最能体现这种“宝可梦视角”的标志性场景，正是宝可梦之间的对话。正因为是再自然不过的闲聊，宝可梦的存在才显得格外真切亲近。我们也参与撰写了台词原案，三社携手准备了丰富多彩的互动对白。这些细节深受粉丝喜爱，在社交媒体上也引发了热烈讨论。
 - type: image
-  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/002.jpg
+  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/002.webp
   alt: 《Pokémon Pokopia》对话场景，妙蛙种子兴高采烈地对派拉斯说道“人家背上的种子长大了也会开花哦！”。
 - type: heading
   level: 2
@@ -106,7 +106,7 @@ parallel_items:
 - original: 「画面に表示されるボタンをひとつでも減らすなど、誰もが**『自分にもできそう、やってみたい』と思えるようにしようと、チーム全体で意識していました**」（ポケモン担当者）
   translation: “哪怕是在屏幕上尽量少放一个按钮，**整个团队都在齐心追求让任何人看了都会觉得‘我也能行，我想试试’**。”（宝可梦负责人）
 - type: image
-  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/003.jpg
+  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/003.webp
   alt: 英文版《Pokémon Pokopia》游戏画面，戴着眼镜的巨蔓藤与杰尼龟在草地上向百变怪搭话，体现多语种本地化成果。
 - original: 『ぽこ あ ポケモン』を世界各国に広げるためのローカライズも、重要な仕事のひとつです。開発チームと協力して整備を進めたレギュレーションをもとに、海外拠点のポケモングループが、それぞれの言語への翻訳を行いました。
   translation: 将《Pokémon Pokopia》推向全球各地的本地化工作同样举足轻重。依托与开发团队协作制定的规范准则，宝可梦集团设在海外的各地分支负责了对应语种的翻译工作。
@@ -125,7 +125,7 @@ parallel_items:
 - original: 本作のコイキングが、陸地をピチピチと跳ねて移動するのもユニークなポイントです。一方、追加有料コンテンツで訪れることができる「ブクブクうみぞこの街」では水中をすいすいと泳ぐなど、さまざまな姿を見せてくれます。
   translation: 本作中鲤鱼王在陆地上活蹦乱跳赶路的模样颇具喜感；而在付费新增内容里可前往的“冒泡泡海底的城镇”中，它又能在水下悠然畅游，呈现出丰富多样的姿态。
 - type: image
-  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/004.jpg
+  image: /assets/img/interviews/2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life/004.webp
   alt: 《Pokémon Pokopia》新增内容“冒泡泡海底的城镇”水下画面，戴着气泡头罩的主角与水中畅游的鲤鱼王面对面相遇。
 - original: 作品が発売されて早数カ月。プレイヤーからは、「これまでにないポケモンの意外な魅力に気づいた」「推しのポケモンが増えた」といった声が届いています。なかには、**本作で初めてポケモンに触れ、そこから『ポケットモンスター』シリーズを遊び始めた人もいるようです**。
   translation: 作品发售转眼已过数月，玩家们纷纷反馈“发现了宝可梦前所未见的意外魅力”“心爱的宝可梦又变多了”。其中，**似乎还有人借由本作初次接触宝可梦，进而开始游玩《宝可梦》系列正作**。

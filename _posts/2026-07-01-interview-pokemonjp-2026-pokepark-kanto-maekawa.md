@@ -72,12 +72,12 @@ parallel_items:
 - original: そんな『ポケパーク カントー』のエントランスエリアには、オリジナルグッズが多数販売されている、「ポケモンだいすきショップ」があります！
   translation: 在《宝可乐园 关东》的入口区域，设有一家贩售众多原创周边的“宝可梦发烧友商店”！
 - type: image
-  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/001.jpg
+  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/001.webp
   alt: 《宝可乐园 关东》入口区域的“宝可梦发烧友商店”建筑外观。
 - original: ショップに足を踏み入れると、壁一面にたくさんのポケモンたちの写真が！
   translation: 踏入商店，整面墙上挂满了众多宝可梦的照片！
 - type: image
-  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/002.jpg
+  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/002.webp
   alt: 宝可梦发烧友商店内部陈列与背景墙上的宝可梦摄影作品。
 - original: 実はこれらの写真は、「ポケモンフォレスト」や「カヤツリタウン」にいるポケモンたちの魅力を最大限に引き出すために、野生動物の撮影を専門とするプロカメラマン・前川貴行さん（※）に撮影をしていただきました。
   translation: 其实，为了将“宝可梦森林”与“草纱镇”中宝可梦们的魅力发挥到极致，这些照片特意邀请了专攻野生动物拍摄的专业摄影师前川贵行先生（※）掌镜。
@@ -111,7 +111,7 @@ parallel_items:
 
     相反，喵喵拍的是它睡觉的模样。沐浴在傍晚柔和光线里的喵喵看起来特别惬意，神情非常迷人。喵喵最出彩的时段就是傍晚。'
 - type: image
-  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/003.jpg
+  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/003.webp
   alt: 沐浴在傍晚金色光影中熟睡的喵喵。
   caption: Photo by Takayuki Maekawa
   caption_original: Photo by Takayuki Maekawa
@@ -141,7 +141,7 @@ parallel_items:
 
     大牙狸每一只都露出非常开心的表情，我就想着一定要把那份神态充分呈现出来。皮卡丘和伊布无论怎么拍都稳稳地可爱。'
 - type: image
-  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/004.jpg
+  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/004.webp
   alt: 林间草丛中依偎在一起眨眼微笑的伊布与皮卡丘。
   caption: Photo by Takayuki Maekawa
   caption_original: Photo by Takayuki Maekawa
@@ -154,7 +154,7 @@ parallel_items:
   original: おおげさではなく、どのポケモンにも、それぞれの魅力があります。各ポケモンを撮影するために向き合っていると、そのポケモンが持っている魅力に引き込まれる。それはどのポケモンに対しても感じました。それが面白かったですね。
   translation: 毫不夸张，每只宝可梦都有各自独特的魅力。为了拍摄而静心面对每一只时，都会被它自身的魅力吸引进去——对每只宝可梦都有这种感受，这正是乐趣所在。
 - type: image
-  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/005.jpg
+  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/005.webp
   alt: 晴空下振翅高鸣的大嘴雀。
   caption: Photo by Takayuki Maekawa
   caption_original: Photo by Takayuki Maekawa
@@ -182,7 +182,7 @@ parallel_items:
 
     比如皮卡丘有很多只，并非全都性格相同。观察细微的表情差异与动作，会想“啊，这只是主打可爱的孩子”“这只表情很调皮”，再结合各自所处的情境去构思拍法。
 - type: image
-  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/006.jpg
+  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/006.webp
   alt: 秋日落叶与林间小花旁神态各异的皮卡丘们。
   caption: Photo by Takayuki Maekawa
   caption_original: Photo by Takayuki Maekawa
@@ -210,7 +210,7 @@ parallel_items:
 
     虽然没法让每只宝可梦的眼睛都映进光线，但我仍尽量为它们创造进光的条件，用心拍出灵动的眼神。大家只要留意它们的眼睛，就能感受到眼神与姿态都栩栩如生。
 - type: image
-  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/007.jpg
+  image: /assets/img/interviews/2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa/007.webp
   alt: 晴空下站在红色屋顶上手握麦克风欢唱的胖丁，眼中映出清澈高光。
   caption: Photo by Takayuki Maekawa
   caption_original: Photo by Takayuki Maekawa

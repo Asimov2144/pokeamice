@@ -18,7 +18,7 @@ source_kind: official_corporate_topic
 interview_id: PKMN-1105
 organization: 株式会社宝可梦 / 株式会社瑞穗金融集团 / 损害保险日本株式会社 / 明治安田生命保险 / 第一生命保险
 author: 株式会社宝可梦 企业官网编辑部
-hero_image: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/000.jpg
+hero_image: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/000.webp
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
@@ -44,7 +44,7 @@ topics:
 - 线下活动
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/000.jpg
+  image: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/000.webp
   alt: 别有“黄色‘皮卡丘’徽章”的两顶日本小学生通学帽：浅蓝色背景上摆放着一顶深蓝色通学帽与一顶黄色通学帽，帽檐上方均别着印有斑马线儿童与皮卡丘剪影标志的黄色交通安全徽章
 - type: heading
   level: 2
@@ -90,7 +90,7 @@ parallel_items:
 - original: こうして動き出した「黄色い“ピカチュウ”ワッペン」プロジェクト。伝統的なデザインにピカチュウのシルエットが加わった新しい「黄色いワッペン」が誕生しました。ワッペンを入れる封筒にもピカチュウを印刷し、子どもたちが手にした瞬間から幸せな気持ちになれるよう工夫しています。
   translation: "“黄色‘皮卡丘’徽章”项目就此启动，在传统样式上融入皮卡丘剪影的新版“黄色徽章”随之诞生。盛装徽章的信封上同样印有皮卡丘，力求让孩子们从拿到手的那一刻起便满怀喜悦。"
 - type: image
-  image: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/005.jpg
+  image: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/005.webp
   alt: “黄色‘皮卡丘’徽章”正反面及专用信封展示：浅蓝色底面上从左至右依次摆放印有皮卡丘插画与 60 周年寄语的橙色信封、正面带有皮卡丘剪影斑马线标志的徽章，以及背面印有皮卡丘线稿与交通事故伤害保险说明的徽章
   caption: "经株式会社宝可梦的设计师提议，正面的斑马线标志中也加入了皮卡丘设计"
   caption_original: "株式会社ポケモンのデザイナーからの発案で、表側の横断歩道の標識にもピカチュウをデザインした"
@@ -103,7 +103,7 @@ parallel_items:
 - original: 小学1年生の子どもを持つ保護者からは、「子どもがピカチュウのワッペンを喜んでつけている」「ピカチュウと一緒に学校に行けると張り切っている」といったうれしい声が届いています。
   translation: "不少一年级新生家长也发来令人欣喜的反馈：“孩子特别开心地戴着皮卡丘徽章”、“孩子兴致勃勃地说要和皮卡丘一起去上学”。"
 - type: image
-  image: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/006.jpg
+  image: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/006.webp
   alt: 60 周年“黄色徽章”赠送仪式现场合影：印有 60 周年纪念标志与日文活动名称的舞台背景前，佩戴徽章的新入学一年级儿童与主办方代表整齐列队，左侧站着警视厅吉祥物，右侧则是惊喜现身的皮卡丘
   caption: "纪念 60 周年的“黄色徽章”赠送仪式现场"
   caption_original: "60周年を記念した黄色いワッペン贈呈式の様子"

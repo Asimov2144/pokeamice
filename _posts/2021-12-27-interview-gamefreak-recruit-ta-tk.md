@@ -34,7 +34,7 @@ interviewee: T.K.（技术美术特写）
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方技术美术（TA）员工介绍：历经 10 年 PC 游戏开发与影像公司历练、因童年钟爱《耀西的蛋》而加入 GAME FREAK 的技术美术 T.K.（技术美术特写），介绍其在 3D 模型部门担任程序与美术桥梁、同时在研发部推进 Houdini 与动作捕捉等工具技术导入的广泛职责；回顾在《宝可梦 剑·盾》中整备逾 1,000 只宝可梦模型制作环境、破解广阔场景数据过重难题并将经验反哺《宝可梦传说 阿尔宙斯》的过程；并分享“预判创作者需求、不被固有观念束缚”的 TA 理念。
-hero_image: /assets/img/interviews/gamefreak-recruit-ta-tk/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-ta-tk/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -47,7 +47,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ta-tk/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ta-tk/mv.webp
   alt: 身穿深蓝牛仔衬衫、戴眼镜的 GAME FREAK 技术美术 T.K.（技术美术特写）侧身立于高楼落地窗前，剪影映衬着窗外现代都市建筑群
   caption: GAME FREAK 技术美术 T.K.（技术美术特写）：预判创作者需求，开拓崭新开发环境
 - type: heading
@@ -55,7 +55,7 @@ parallel_items:
   original: ゲームフリークのTAの仕事は、本当に幅広い。
   translation: GAME FREAK 的 TA 工作，覆盖面真的非常广。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ta-tk/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ta-tk/img-01.webp
   alt: T.K.（技术美术特写）坐在白色桌前，右手握黑色圆珠笔在摊开的空白素描本上绘制技术流程与草图
   caption: 在笔记本上梳理开发流程与技术方案草图
 - type: text
@@ -75,7 +75,7 @@ parallel_items:
   original: キャラクター1000体のモデルを管理する、大冒険。
   translation: 管理 1,000 只角色的模型，宛如一场大冒险。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ta-tk/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ta-tk/img-02.webp
   alt: T.K.（技术美术特写）坐在双屏工作站前操作键盘与鼠标，左侧显示器正运行 3D 制作软件界面，屏上方隐约可见小巧的宝可梦摆件
   caption: 在双屏工作站前调试 3D 模型制作与管线工具环境
 - type: text
@@ -95,7 +95,7 @@ parallel_items:
   original: 「固定観念に縛られない人」と働きたい。
   translation: 想和“不被固有观念束缚的人”共事。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ta-tk/img-03.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ta-tk/img-03.webp
   alt: 俯拍 T.K.（技术美术特写）双手翻阅刊登《宝可梦 剑·盾》伽勒尔地区背景与特效制作解析专题的 CG 专业杂志跨页
   caption: 翻阅刊载《宝可梦 剑·盾》伽勒尔地区背景与特效制作解析的技术杂志
 - type: text

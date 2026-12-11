@@ -21,7 +21,7 @@ author: 株式会社宝可梦 企业官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/000.jpg
+hero_image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/000.webp
 source:
   title: ポケモンの力で、インドに笑顔を
   url: https://corporate.pokemon.co.jp/topics/detail/t-30/
@@ -46,7 +46,7 @@ topics:
 - 影像与动画
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/000.jpg
+  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/000.webp
   alt: 暖色灯笼映照下并肩站立的两只皮卡丘人偶，左侧皮卡丘身着粉金配色印度传统纱丽，右侧皮卡丘身着白蓝缀饰印度传统库尔塔
 - type: heading
   level: 2
@@ -66,7 +66,7 @@ parallel_items:
   translation: 次年即2024年，新系列电视动画正式开播，成为宝可梦印度布局的重大转折点。我们邀请印度知名作曲家维沙尔与谢卡尔操刀主题曲，并由实力派歌手阿尔曼·马利克与雪莉·塞蒂亚分别献唱片头曲和片尾曲。
   note: 维沙尔与谢卡尔为印度知名音乐创作组合（Vishal-Shekhar）；阿尔曼·马利克与雪莉·塞蒂亚均为印度人气歌手。
 - type: image
-  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/001.jpg
+  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/001.webp
   alt: 印度孟买《宝可梦 地平线》新系列动画播出发布会舞台合影：润水鸭、新叶喵、莉可、船长皮卡丘、罗伊与呆火鳄人偶与印度主题曲创作者及演唱嘉宾同台亮相
   caption: "在印度孟买举行的新系列动画播出发布会现场"
   caption_original: "インド・ムンバイで行われた、新シリーズアニメ放映発表会見の様子"
@@ -81,7 +81,7 @@ parallel_items:
 - original: メラ：ヒンディー語で「お祭り」のこと
   translation: 梅拉（Mela）：印地语中意为“庆典、集市”。
 - type: image
-  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/002.jpg
+  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/002.webp
   alt: 印度购物中心内五只身着红白圣诞老人服饰与圣诞帽的皮卡丘人偶列队巡游，大批当地民众围观并举起手机合影
   caption: "身穿圣诞老人服饰的皮卡丘巡游队伍"
   caption_original: "サンタクロースの衣装を着たピカチュウたちの行進"
@@ -92,7 +92,7 @@ parallel_items:
 - original: ポケモンのステッカーやキーチェーンを配布するキャンペーンほか、特別なチームユニフォームをまとったピカチュウとのグリーティングブースを設置。「キッズデー」には約1万5000人もの子どもたちが集まり、ピカチュウとの触れ合いに歓声が上がりました。
   translation: 除了派发宝可梦贴纸与钥匙扣，现场还设有由身穿特别款队服的皮卡丘驻场的互动展位。“儿童日”当天吸引了约1.5万名孩子到场，与皮卡丘的亲密互动引来阵阵欢呼。
 - type: image
-  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/003.jpg
+  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/003.webp
   alt: 身穿孟买印度人队深蓝球衣的皮卡丘人偶在球场走廊与一群同样穿着蓝色队服的印度孩子热情互动，孩子们笑逐颜开
 - type: heading
   level: 2
@@ -103,7 +103,7 @@ parallel_items:
 - original: 伝統衣装をまとったピカチュウは、インドでも馴染みのある乳酸菌飲料「ヤクルト」のパッケージや、チャットアプリで使えるスタンプにも登場。地元の人々にとってピカチュウは、より身近な存在となっていきました。
   translation: 身穿印度传统服饰的皮卡丘还登上了当地家喻户晓的乳酸菌饮料“养乐多”的包装，以及聊天应用表情包，在当地人心目中变得愈发亲切。
 - type: image
-  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/004.jpg
+  image: /assets/img/interviews/2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion/004.webp
   alt: 印度节日季“养乐多×宝可梦”联名宣传视觉图：左侧展示三款节日纹样养乐多排装，右侧礼盒印有身穿印度传统纱丽与库尔塔的皮卡丘插画
 - type: heading
   level: 2

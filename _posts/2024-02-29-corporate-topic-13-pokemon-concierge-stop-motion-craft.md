@@ -19,7 +19,7 @@ interview_id: PKMN-1074
 organization: 株式会社宝可梦 / Netflix / dwarf studios
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft/000.jpg
+hero_image: /assets/img/interviews/2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -43,7 +43,7 @@ topics:
 - 艺术与工艺
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft/000.jpg
+  image: /assets/img/interviews/2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft/000.webp
   alt: Netflix 定格动画《宝可梦礼宾部》主视觉图：阳光明媚的南国度假村泳池畔，主角春绘、同事泰勒与爱丽莎站在开满鲜花的花架下，身旁簇拥着可达鸭、快龙、水跃鱼、小海狮、大尾立以及跃出水面的鲤鱼王等定格人偶宝可梦
 - type: heading
   level: 2
@@ -89,7 +89,7 @@ parallel_items:
 - original: たとえば、コンシェルジュがいる受付の柱や衣装のテキスタイルは、新規にデザインされたもの。ポケモンの形をしたランプも、まるでガラス製であるかのように加工されています。
   translation: 例如，礼宾员前台的立柱与服装面料均为全新设计，宝可梦造型的台灯也经过特殊加工，呈现宛如玻璃般的质感。
 - type: image
-  image: /assets/img/interviews/2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft/001.jpg
+  image: /assets/img/interviews/2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft/001.webp
   alt: 《宝可梦礼宾部》两幅定格动画剧照拼图：左图为前台彩绘立柱前，接待员与立于柜台上的小拉达正迎候佩戴花环的客人；右图为暖色客房内，春绘坐在右侧执笔记录，对面藤编沙发上坐着小客人、皮卡丘与可达鸭
   caption: "背景与道具的每一处细节都装点着《宝可梦礼宾部》的世界，成就了富有魅力的演出"
   caption_original: "背景やアイテムの一つひとつが「ポケモンコンシェルジュ」の世界を彩り、魅力的な演出に"

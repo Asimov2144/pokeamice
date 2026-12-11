@@ -6,7 +6,7 @@ display_title: '“我打破了坚持二十多年的铁律”：石原恒和 × 
 original_title: 「あの瞬間」何が起きていたのか？ キーマンたちが初めて語るポケモン GOリリース直後の熱狂、その舞台裏【ポケモン石原恒和×ナイアンティック川島優志×ゲームフリーク増田順一】
 date: '2018-06-08'
 era_skin: '2019'
-hero_image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/025.jpg
+hero_image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/025.webp
 dek: 石原恒和为何打破二十余年不让 GAME FREAK 涉足衍生作的铁律？三人畅谈初代《宝可梦 红·绿》512KB 容量极限、媒体艺术与 Pokémon GO Plus，以及增田顺一重写精灵球手感的幕后。
 categories:
 - 访谈翻译
@@ -74,7 +74,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 那就是，除了《宝可梦》正篇系列，不把其他宝可梦项目交给 GAME FREAK。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/011.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/011.webp
   alt: 石原恒和坐在高层落地窗边托腮思索的近景肖像照片
 - original: いちばん大事なのは、やっぱり本篇です。それを疎かにしてはいけないので、派生物のゲーム開発には本篇開発者であるゲームフリークは一切関わらせたくなかった。とくに増田君は、ゲーム本篇の中核的存在でしたからね。
   role: answer
@@ -101,7 +101,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 这不就像在现实地图上叠加一层幻想世界，让两者联系起来吗？这种感觉后来也一直延续到城都、丰缘等地区，并不断扩展。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/012.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/012.webp
   alt: 《宝可梦 红·绿》关都地区城镇地图，左下角半岛尖端标有真新镇与红莲岛
   caption: 《红·绿》舞台关都地区地图，左侧半岛尖端的城镇即真新镇
 - original: そして『ポケモン GO』は、まさにそのコンセプトにおいて、現実世界に新しいレイヤーを生み出している。そうであるからには、ゲームフリークの中核的な存在に入ってもらわないといけない。
@@ -205,7 +205,7 @@ parallel_items:
   speaker: 川岛优志
   translation: 其中我玩过的，大概只有 15MB 左右。但就是这些数据，装着我那么多体验和回忆。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/014.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/014.webp
   alt: 任天堂红白机（Family Computer）主机与手柄实物图
   caption: 任天堂红白机（图片来自维基百科）
 - original: そして、あの2次元の小さな容量の中に詰め込まれた体験や物語を、プレイヤーが自分の頭の中で3次元に現実化していく中でリアリティが生まれていったと思うんです。自分で展開していくからこそ、そこにある光景を信じられたというか。
@@ -229,7 +229,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 声音部分的程序则全是我写的。比如，不让声音按常规方式发出来，而是改变波形来做宝可梦的叫声，用了不少特殊的办法。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/015.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/015.webp
   alt: Pokémon Daisuki Club“目标！叫声大师！叫声151”网页截图，收录初代 151 只宝可梦叫声测验
   caption: 可试听《宝可梦 红·绿》宝可梦叫声的专题网页（图片来自 Pokémon Daisuki Club）
 - original: それにプログラム的には 単純なアセンブリ言語【※】だったんですよ。さまざまな制約があるので、シンプルにしないと上手くいかない。
@@ -259,7 +259,7 @@ parallel_items:
   speaker: 川岛优志
   translation: 是的，智能手机也有数据流量的限制。为了少传一些数据，我们也在做类似当年的尝试，新的技术和想法又从这些限制中生长出来。我觉得这是个很有意思的现象。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/016.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/016.webp
   alt: 川岛优志身穿黑色 Niantic 抓绒外套、双手抬起比划说明的半身照片
 - original: ジョンが「クリエイティブであるためにはどうすればいいのか？」という質問に答えた言葉があって、それは「不自由な制限があること」だったんです。
   role: answer
@@ -364,7 +364,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 但媒体艺术虽然技术选择多，真正能接触、欣赏、评价它的观众却很有限，商业规模也比较小。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/017.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/017.webp
   alt: 石原恒和向对面川岛优志摊开双手阐释观点的现场照片
 - original: それに対してゲームの世界はハードの制約が大きい代わりに、メディアアートの1万倍だとかの人数が接していく。そこでリアルタイムに起きる集合的な繋がりや、そこから生まれる知性のようなもので、新しい世界が誕生する可能性に満ちています。
   role: answer
@@ -408,7 +408,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 对。技术什么时候能实现我们的构想，又什么时候能普及，这两件事都有各自的时机。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/018.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/018.webp
   alt: 石原恒和单手托腮望向镜头思索的正面近景肖像
 - original: 『ポケモン』の場合は、ゲームボーイというみんなが持っているデバイスの中で、これまで体験できなかったものが実現できるようになったタイミングです。
   role: answer
@@ -463,7 +463,7 @@ parallel_items:
   speaker: 川岛优志
   translation: 它的构思，确实很有媒体艺术的特点。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/019.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/019.webp
   alt: 双手握持 Pokémon GO Plus 便携联动装置的近景特写照片
 - original: しかも、石原さんは実際にどう展開されていくのかまで含めて、お話を持ってこられました。
   role: answer
@@ -478,7 +478,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 人们谈AR，常常只想到视觉。但它其实可以用各种技术连接现实与虚拟，丰富当下的体验。所以，得到扩展的感官也可以是听觉，或者触觉。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/020.png
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/020.webp
   alt: Pokémon GO Plus 官方产品图，呈精灵球水滴造型并配蓝红编织腕带
   caption: ※Pokémon GO Plus：与手机端《Pokémon GO》联动的便携设备。附近出现宝可梦时会振动提示，按下按钮即可投球，且不打开手机也能记录步数与步行距离（图片来自《Pokémon GO》官方网站）
 - original: こういう風に手のひらに持って触覚を感じながらボタンを押すのは、本来なら「パームトップ」と呼ぶべきなんです。パームトップは、まあ、古いコンピュータ用語なんですが（笑）。
@@ -543,7 +543,7 @@ parallel_items:
   speaker: 川岛优志
   translation: 对。全世界数以千万计的玩家共同相信，让大家感觉“它真的就在这里”，这是以往没有过的体验。得到扩展的，是这种因共同相信而形成的现实。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/021.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/021.webp
   alt: 三人围坐对谈的俯角现场照片，川岛优志手势比划发言，石原恒和与增田顺一专注倾听
 - original: ひとりで「テーブルの上に何かがあるぞ」と見ていても、あんまり楽しくないですよね。少なくとも、社会現象を起こすほどの話にはならない。そもそもお金や株式のような社会システムだって、それをみんなが信じることで成立するわけですよ。
   role: answer
@@ -640,7 +640,7 @@ parallel_items:
   speaker: 电Fami
   translation: 看来，两边确实是注定要遇上的。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/023.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/023.webp
   alt: 石原恒和居中双手比划发言、川岛优志与增田顺一分坐两侧微笑倾听的三人对谈现场照片
 - original: 私がゲーム開発の部分で印象深かったのは、増田さんの“モンスターボールでポケモンを捕まえる部分”へのこだわりでした。
   role: answer
@@ -691,7 +691,7 @@ parallel_items:
   speaker: 石原恒和
   translation: Niantic 则把做完游戏当作起点，想的是“先免费让大家玩，之后不断把服务做好”。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/024.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/024.webp
   alt: 石原恒和腿放笔记本电脑伸手示意、川岛优志与增田顺一倾听交流的三人现场照片
 - original: だから、そこでの衝突はどうしても起きるんです。ところが、「俺とお前たちは違うんだ」みたいな話にはならなかった。「あ、そんなふうに考えているのね」という発想で、これまでの作法を超えて一緒に良いものを両者が作っていくんです。
   role: answer
@@ -771,7 +771,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 《Pokémon GO》与正篇有着密切联系，今后也会带来新的价值，继续发展下去。（完）
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/025.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/025.webp
   alt: 三位受访者在高层落地窗前站立合影，左起为川岛优志、手持《创造宝可梦的男人 田尻智》单行本的石原恒和，以及增田顺一
   caption: 左起：川岛优志、石原恒和、增田顺一（摄影：佐佐木秀二）
 - original: 『ポケモン GO』とは一体、どんな風にして生みだされた企画なのか？

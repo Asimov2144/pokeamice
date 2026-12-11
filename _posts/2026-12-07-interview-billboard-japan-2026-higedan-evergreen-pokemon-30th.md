@@ -67,7 +67,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th/000.jpg
+  image: /assets/img/interviews/2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th/000.webp
   alt: Official髭男dism 四位成员的宝可梦 30 周年专访主视觉横幅，画框四周饰有红、蓝、绿油画笔触，左下角为乐队标志与木木枭，右下角印有“Pokémon Since 1996”30 周年纪念徽标。
 - original: 'Interview & Text: 森朋之'
   translation: '采访与撰文：森朋之'
@@ -218,7 +218,7 @@ parallel_items:
   original: リリース情報
   translation: 发行信息
 - type: image
-  image: /assets/img/interviews/2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th/001.jpg
+  image: /assets/img/interviews/2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th/001.webp
   alt: Official髭男dism 数字单曲《Evergreen》封面视觉：透明玻璃板上以红、蓝、绿油画颜料绘出运动鞋与手写“Ever Green”字样。
 - original: '**シングル「エバーグリーン」** ／ Official髭男dism ／ 2026/12/1 DIGITAL RELEASE'
   translation: '**单曲《Evergreen（エバーグリーン）》** ／ Official髭男dism ／ 2026 年 12 月 1 日 数字发行'

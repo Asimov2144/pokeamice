@@ -76,22 +76,22 @@ parallel_items:
   translation: 特别乐队演奏落幕后，同样以《宝可梦》系列作曲家身份广为人知的增田顺一感慨万分地说道：“在 Game Boy Advance 版的时候，我是以总监的身份参与开发的。听着这段演奏，当年的一切都浮现在眼前了，真怀念啊……说真的，我差点都要哭出来了（笑）。”
   pull: “在 Game Boy Advance 版的时候，我是以总监的身份参与开发的。当年的一切都浮现在眼前了，真怀念啊……说真的，我差点都要哭出来了（笑）。”——增田顺一
 - type: image
-  image: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/000.jpg
+  image: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/000.webp
   alt: 增田顺一。
   caption: 增田顺一。
   caption_original: 増田順一氏
 - type: image
-  image: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/001.jpg
+  image: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/001.webp
   alt: 大森滋。
   caption: 大森滋。
   caption_original: 大森滋氏
 - type: image
-  image: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/002.jpg
+  image: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/002.webp
   alt: 担任主持人的天野先生。
   caption: 担任主持人的天野先生。
   caption_original: 司会の天野さん
 - type: image
-  image: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/003.jpg
+  image: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/003.webp
   alt: 椿姬彩菜。
   caption: 椿姬彩菜。
   caption_original: 椿姫彩菜さん

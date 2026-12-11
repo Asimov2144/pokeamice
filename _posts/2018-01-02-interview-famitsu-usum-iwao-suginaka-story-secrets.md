@@ -34,12 +34,12 @@ cast:
 - name: Fami通
   role: Fami通取材班 采访编辑
   avatar: /assets/img/default-avatar.png
-hero_image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/03_5a39ff72557da.jpg
+hero_image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/03_5a39ff72557da.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/01_5a3a002c3f158.jpg
+  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/01_5a3a002c3f158.webp
   alt: 《宝可梦 究极之日》官方日文标志
   caption: 《宝可梦 究极之日》官方标志
 - original: 2017年11月17日の発売から好調なセールスが続いている『ポケットモンスター ウルトラサン・ウルトラムーン』（以下、『ポケモン US・UM』）。本作の物語は、『ポケットモンスター サン・ムーン』で描かれたストーリーをベースにしながらも、後半に向けて異なる展開を見せる。
@@ -47,11 +47,11 @@ parallel_items:
 - original: この変化は、どのような意図で作られたものなのだろうか。本作でディレクターを務めたゲームフリークの岩尾和昌氏と、ゲームフリークの松宮稔展氏とともにシナリオを担当した杉中克考氏に、ストーリーの制作秘話を聞いた。
   translation: "这一变化是出于怎样的意图而设计的呢？我们采访了担任本作总监的 GAME FREAK 岩尾和昌先生，以及与松宫稔展先生共同负责剧本的杉中克考先生，听他们讲述了剧情制作的幕后故事。"
 - type: image
-  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/02_5a3a002c47df8.jpg
+  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/02_5a3a002c47df8.webp
   alt: 《宝可梦 究极之月》官方日文标志
   caption: 《宝可梦 究极之月》官方标志
 - type: image
-  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/03_5a39ff72557da.jpg
+  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/03_5a39ff72557da.webp
   alt: 《宝可梦 究极之日·究极之月》主角与木木枭、火斑喵、球球海狮相遇的实机画面
   caption: 主角与阿罗拉地区最初的伙伴——木木枭、火斑喵、球球海狮相遇的场景
 - type: heading
@@ -103,7 +103,7 @@ parallel_items:
   translation: "夏威夷随处可见以彩虹为意象的设计。我们既想活用这一点，又想赋予它连接人与人的桥梁这一层含义，才定下了这个动作。这句问候能在玩家们之间流传开来，我非常开心。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/04_5a39ff72459ed.jpg
+  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/04_5a39ff72459ed.webp
   alt: 《宝可梦 究极之日·究极之月》巨翅飞鱼冲浪玩法的实机画面
   caption: 本作新增的“巨翅飞鱼冲浪”玩法，尽显阿罗拉地区的海洋魅力
 - type: heading
@@ -167,7 +167,7 @@ parallel_items:
   translation: "《宝可梦 US·UM》是先定好大的框架，再把陆续追加的各项玩法细节巧妙地串联进去，以此推进剧本创作。不过即便同为《宝可梦》系列，具体做法也因作品而异。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/05_5a39ff724dad6.jpg
+  image: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/05_5a39ff724dad6.webp
   alt: 《宝可梦 究极之日·究极之月》中哈乌说出“你想赢的心意……就由我来帮你实现吧！”的对话画面
   caption: 成长后的哈乌向主角诉说心意：“你想赢的心意……就由我来帮你实现吧！”
 interviewee: 岩尾和昌, 杉中克考

@@ -33,7 +33,7 @@ source:
   source_type: media_interview
 original_link: https://www.polygon.com/interviews/2018/9/27/17909916/pokemon-red-blue-junichi-masuda-interview/
 summary: Polygon 2018年采访增田顺一，他回忆初代《宝可梦 红·蓝》约六年的开发、GAME FREAK 早期如大学社团般的氛围、Unix 工作站数据丢失危机，以及系列成功后的变化与《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》的重新构想。
-hero_image: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.jpg
+hero_image: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.webp
 entities:
   people:
   - 增田顺一
@@ -87,7 +87,7 @@ parallel_items:
   speaker: 增田顺一
   translation: "我们完全没料到它会在全球大获成功。当年，即便是一般的角色扮演游戏，日本业界普遍也认为它们在海外卖不动，所以我们当时甚至没考虑过海外发行。最初发售时，我们的想法是，如果能卖出一百万份，就已经像是梦想成真了。"
 - type: image
-  image: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.jpg
+  image: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.webp
   alt: 放置在红色背景上的初代 Nintendo Game Boy 掌机实拍图
   caption: “你们在做 Game Boy 游戏？那应该卖不动吧，你们不觉得吗？”
 - original: What are some of the best memories that you can recall from making the original game back then?

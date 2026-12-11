@@ -93,7 +93,7 @@ parallel_items:
 - original: スクウェア・エニックスがサントリーと共に開発した清涼飲料「ドラゴンクエスト とろとろスライム」
   translation: 史克威尔艾尼克斯与三得利共同开发的清凉饮料“勇者斗恶龙 黏糊糊史莱姆”
 - type: image
-  image: /assets/img/interviews/2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura/013.jpg
+  image: /assets/img/interviews/2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura/013.webp
   alt: CEDEC 2010 石原恒和与市村龙太郎特别讲座现场配图 4
 - type: heading
   level: 2
@@ -109,7 +109,7 @@ parallel_items:
 - original: それに対して市村氏は，「正直な話をすると，すれ違い通信の機能は，そんなに力を入れて作ったわけではありませんでした」としながらも，「ただ，ドラクエにおける昔ながらのコミュニケーションって，おまえどこまで進んだ？とかそういう部分。だから，そういう要素を踏まえたうえで，mixiでマイミクが増えていくような感覚を盛り込みたいと考えていました」と返答。
   translation: 市村则回应道：“说实话，瞬间交错通信并不是我们下了多大血本才做出来的功能。只是《勇者斗恶龙》骨子里的交流本来就是‘你打到哪儿了？’这种感觉，所以结合这一点，我们想做出类似在mixi上好友不断增加的体验。”
 - type: image
-  image: /assets/img/interviews/2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura/015.jpg
+  image: /assets/img/interviews/2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura/015.webp
   alt: CEDEC 2010 石原恒和与市村龙太郎特别讲座现场配图 6
 - original: ただ，ドラクエ9におけるすれ違い通信の大流行については，石原氏はすでに分析済みのようで，「ポケモンは，その売れ方やプレイヤー層の問題から，ある時期に，沢山の人が一気に遊ぶという環境を構築できませんでした。またドラクエの方が比較的年齢層が高いので，声の大きいプレイヤーさんが多かった」と，その違いを比較分析する。
   translation: 不过，关于《勇者斗恶龙IX》瞬间交错通信爆红的原因，石原显然早已剖析透彻。他对比道：“受限于销售模式与玩家结构，《宝可梦》很难在某个时间点聚起大量玩家一口气同时开玩；而且《勇者斗恶龙》的玩家年龄层偏高，在社区里声量大的玩家也更多。”

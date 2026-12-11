@@ -33,7 +33,7 @@ source:
   source_type: media_interview
 original_link: https://www.4gamer.net/games/271/G027121/20150216076/
 summary: 本文介绍 JAEPO 2015 展出的《宝可拳》试玩体验，解析场地与决斗双阶段及抓取、通常、格挡三者相克的战斗设计，并采访原田胜弘与星野正昭，谈及店铺间通信对战、成长要素与皮卡丘风神拳等细节。
-hero_image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/006.jpg
+hero_image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/006.webp
 entities:
   people:
   - 原田胜弘
@@ -62,21 +62,21 @@ parallel_items:
 - original: ステージイベントでは原田勝弘氏（上写真中央）と星野正昭氏（上写真右），そしてスペシャルMCの椿姫彩菜さん（上写真左）が登壇。ポッ拳のゲーム内容の紹介や，割とガチンコなエキシビションマッチが行われた
   translation: "舞台活动上，原田胜弘（照片中央）、星野正昭（照片右）与特别主持人椿姬彩菜（照片左）共同登台。现场不仅介绍了《宝可拳》的游戏内容，还上演了一场相当认真的表演赛。"
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/002.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/002.webp
   alt: JAEPO 2015《宝可拳》舞台活动现场，左起为特别主持人椿姬彩菜、身穿皮卡丘连体衣的原田胜弘与星野正昭
 - type: image
   image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/003.jpg
   alt: JAEPO 2015 舞台大屏幕上的《宝可拳》表演赛画面，路卡利欧登场对战，右下角显示台上嘉宾实时画面
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/004.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/004.webp
   alt: JAEPO 2015《宝可拳》舞台活动上登台的皮卡丘人偶与特别主持人椿姬彩菜
 - original: ステージにはピカチュウも登壇し，可愛らしさを振りまいていた
   translation: 皮卡丘也登上了舞台，尽情散发可爱气息。
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/005.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/005.webp
   alt: 舞台上皮卡丘人偶与身穿皮卡丘连体衣的原田胜弘面对面互动
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/006.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/006.webp
   alt: 舞台上身穿皮卡丘连体衣的原田胜弘微笑着拥抱皮卡丘人偶
 - type: heading
   level: 2
@@ -87,7 +87,7 @@ parallel_items:
 - original: まず，これまでの情報で判明しているように，本作のバトルは2つのフェイズによって構成されている。いわゆるTPS的な視点で遠距離での駆け引きを楽しむ「フィールドフェイズ」と，格闘ゲームライクな横視点で接近戦を行う「デュエルフェイズ」だ。このフェイズの移行は，特定の攻撃をヒットさせたり，一定以上のダメージを蓄積させるなどで発生するようだ。こうして2つのフェイズを行ったり来たりしながら，本作のバトルは進行していくことになる。
   translation: 首先，正如之前公布的情报所示，本作的战斗由两个阶段构成：一是以类似 TPS 视角展开远距离博弈的“场地阶段”，二是以格斗游戏般的横向视角进行近身战的“决斗阶段”。阶段切换似乎通过命中特定攻击或累积一定伤害来触发。本作的战斗正是在这两个阶段之间来回切换、不断推进的。
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/007.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/007.webp
   alt: 《宝可拳》街机专用手柄操作说明图，标注十字键移动、援助宝可梦（L）、防御（R）以及弱攻击、强攻击、跳跃和宝可梦招式（A）键位
 - original: フィールドフェイズでは，お互いに飛び道具でけん制しつつ，相手のスキをついて強攻撃（［X］ボタン）やポケモンわざ（［A］ボタン）でダメージを与えていくのがセオリーだが，ここでのダメージは全体的に抑え目に調整されている印象を受けた。
   translation: 在场地阶段，双方一边用飞行道具牵制，一边抓准对手破绽以强攻击（X键）或宝可梦招式（A键）打伤害是基本套路，但给人的印象是这里的伤害整体调得较为克制。
@@ -96,7 +96,7 @@ parallel_items:
 - original: 円形のフィールドを自由に動き回れるフィールドフェイズ。このときは，弱攻撃が飛び道具になり，ポケモンわざにも遠距離で使いやすい性質――例えば追尾性能が付与されたりする
   translation: 可在圆形场地上自由移动的场地阶段。此时弱攻击会变为飞行道具，宝可梦招式也会附带便于远距离使用的特性——例如追踪性能。
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/008.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/008.webp
   alt: 《宝可拳》场地阶段实机截图，路卡利欧在圆形对战场地中施放远程波导攻击牵制怪力
 - original: 対するデュエルフェイズでは，相手を浮かせて連続技が狙えるため，攻撃ヒット時のリターンが大きくなる。積極的にダメージを取りに行きたいところだが，ここでポイントとなるのが本作における「3すくみ」の構造だ。
   translation: "相对地，决斗阶段可以将对手打浮空并衔接连续技，攻击命中后的收益大幅提高。虽然很想积极抢攻打伤害，但关键在于本作的“三者相克”机制。"
@@ -107,7 +107,7 @@ parallel_items:
 - original: ブロック攻撃は，相手の攻撃を防ぎながら攻撃する技で，通常技に一方的に勝つことができる。格闘ゲーム風に言えば「ガードポイントのある打撃技」といったところで，通常技に比べ若干発生が遅いようだ。そしてここまで来れば想像がつくように，この行動はつかみ攻撃には一方的に負けてしまう。
   translation: "格挡攻击是一边招架对手攻击一边反击的招式，能够单方面胜过通常技。用格斗游戏的说法，大概就是“带防御判定的打击技”，发生速度似乎略慢于通常技。说到这里大家也能猜到，这一招式会单方面输给抓取攻击。"
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/009.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/009.webp
   alt: 《宝可拳》游戏内教学画面，图示通常攻击、抓取攻击与格挡攻击的三者相克关系及对应按键
 - original: この“つかみ攻撃”“通常攻撃”“ブロック攻撃”の3つが，本作における「3すくみ」を形作っている。この構造自体はフェイズを問わないので，例えばフィールドフェイズであってもつかみ攻撃を決めることは可能だ。いわゆる“投げ間合い”はかなり広いのでまったく不可能ではないのだが，空振り時のスキも大きい。つまりリスク＆リターンを考えるなら，デュエルフェイズへ移行してから狙った方がお得感がある。
   translation: "“抓取攻击”“通常攻击”“格挡攻击”三者共同构成了本作的“三者相克”。这一结构本身不分阶段，哪怕在场地阶段也能使出抓取攻击。由于“投技距离”相当宽裕，并非无法命中，但落空后的破绽也很大。权衡风险与回报，还是等切换至决斗阶段后再伺机出手更为划算。"
@@ -118,7 +118,7 @@ parallel_items:
 - original: 格闘ゲーム風味のデュエルフェイズ。弱攻撃が打撃技になるほか，浮かせ効果を持つ技もあって空中連続技が狙いやすい
   translation: "带有格斗游戏风味的决斗阶段。弱攻击会变为近身打击技，同时还有附带浮空效果的招式，易于衔接空中连续技。"
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/010.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/010.webp
   alt: 《宝可拳》决斗阶段实机截图，沙奈朵在横向视角近身战中命中怪力
 - original: ここまでが本作における駆け引きの基本だが，先にも述べたとおり使用するポケモンの個性によって得手不得手はある。
   translation: "以上是本作博弈的基本框架，但如前所述，不同宝可梦各有所长，也各有短板。"
@@ -129,15 +129,15 @@ parallel_items:
 - original: 共鳴ゲージは，格闘ゲームでいうところの必殺技ゲージにあたるもの。ゲージが溜まるとキャラクターが大幅に強化される「共鳴バースト」が発動でき，そこから超強力な「バーストアタック」を繰り出せる
   translation: 共鸣槽相当于格斗游戏的必杀技槽。蓄满后可发动大幅强化角色的“共鸣爆发”，并借此施展威力惊人的“爆发攻击”。
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/011.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/011.webp
   alt: 《宝可拳》共鸣爆发实机截图，超级沙奈朵施展华丽的范围爆发攻击
 - original: サポートゲージは時間によって回復する。選んだサポートポケモンによって回復スピードは異なるようだ
   translation: 援助槽会随时间恢复，恢复速度似乎因所选援助宝可梦而异。
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/012.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/012.webp
   alt: 《宝可拳》实机战斗截图，援助宝可梦火狐狸跃向空中施放火焰攻击路卡利欧
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/013.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/013.webp
   alt: 《宝可拳》作战时间援助宝可梦选择界面，展示电飞鼠（电击波）与火狐狸（火花）的性能说明
 - type: heading
   level: 2
@@ -334,9 +334,9 @@ parallel_items:
 - original: 2015年夏の稼働が決まった「ポッ拳POKKÉN TOURNAMENT」。今回の出展バージョンはまだまだ開発中のものではあるが，筆者としては，本作のバトルデザインに制作者達の“思惑”を感じられたのが収穫だったといえる。「間口は広く，奥は深く」とは言うものの，それを実現するのは容易なことではない。しかし本作にはその可能性がある。そう感じさせられただけでも，今は十分だろう。間もなくのリリースとなる鉄拳7に続き，稼働が楽しみなタイトルだ。
   translation: "《宝可拳 POKKÉN TOURNAMENT》已定于2015年夏季正式运营。此次展出版本虽仍在开发中，但对笔者而言，能从战斗设计中真切感受到制作者们的“意图”已是一大收获。虽说“门槛低、深度足”知易行难，但本作确实展现出了这种潜力，单是这份体验目前便已足够令人满足。继即将登场的《铁拳7》之后，这又是一款令人期待运营的作品。"
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/020.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/020.webp
   alt: 《宝可拳 POKKÉN TOURNAMENT》官方主视觉宣传海报，呈现皮卡丘与超级路卡利欧激战的画面
 - type: image
-  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/021.jpg
+  image: /assets/img/interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino/021.webp
   alt: 《宝可拳 POKKÉN TOURNAMENT》两台并排街机框体官方效果图，机身顶部饰有路卡利欧与皮卡丘主视觉立绘
 ---

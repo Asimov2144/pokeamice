@@ -18,7 +18,7 @@ outlet: Pokémon.com Official
 outlet_url: http://assets17.pokemon.com/news/gamefreak_interview.html
 original_lang: en
 era_skin: '2006'
-featured_image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.jpg
+featured_image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.webp
 description: 2010 年《宝可梦 心金·魂银》北美发售之际，Pokémon.com 专访了 GAME FREAK 六位核心开发者（增田顺一、森本茂树、松岛贤二、大森滋、森彰人、海野隆雄）。六人围绕《金·银》发售十年来的开发变迁、宝可梦跨越国界的核心魅力、宝可计步器的构思、本作引以为傲的地点与环境音效、宝可全能竞技赛，以及动画与集换式卡牌对游戏开发的启发展开对谈。
 workflow:
   proofreading: manual-verified
@@ -26,7 +26,7 @@ parallel_items:
 - type: image
   caption: Pokémon.com 官方特别专题：走入幕后对话 GAME FREAK 的六位宝可梦大师（2010年3月31日）
   original_caption: Go Behind the Scenes with the Pokémon Masters at GAME FREAK, inc.! (Pokemon.com Official, March 31, 2010)
-  image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.jpg
+  image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.webp
   alt: Pokémon.com 官方特别专题：走入幕后对话 GAME FREAK 的六位宝可梦大师（2010年3月31日）
 - speaker: Pokemon.com
   original: 'Meet the Pokémon developers and learn what goes into making such incredible games! Recently, we had the rare opportunity to discuss Pokémon HeartGold and SoulSilver Versions with some very knowledgable people: the developers at GAME FREAK, inc. The six developers took time out to provide some insight into topics surrounding the games.'
@@ -34,7 +34,7 @@ parallel_items:
 - type: image
   caption: NDS《宝可梦 心金》与《宝可梦 魂银》北美发售包装盒封面与同捆的宝可计步器（Pokéwalker）
   original_caption: Pokémon HeartGold and SoulSilver Versions box arts with bundled Pokéwalker
-  image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/boxart.png
+  image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/boxart.webp
   alt: NDS《宝可梦 心金》与《宝可梦 魂银》北美发售包装盒封面与同捆的宝可计步器（Pokéwalker）
 - speaker: Pokemon.com
   original: It has been ten years since the original Pokémon Gold and Silver versions. What has changed in that time with regards to your approach to game design and what has remained the same?

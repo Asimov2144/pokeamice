@@ -18,22 +18,22 @@ parallel_items:
   original: 株式会社ポケモン 採用サイト Pokémon Business Professionals 特集インタビュー「リーダーが語る、仕事との向き合い方」
   translation: 株式会社宝可梦招聘官网专题访谈：“团队负责人谈如何面对工作”
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_topimg.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_topimg.webp
   alt: 株式会社宝可梦三位受访业务负责人的三联肖像：左为怀抱精灵球玩偶的早川和湖，中为怀抱大侦探皮卡丘玩偶的松永充代，右为手捧火球鼠玩偶的大洞翔一
   caption: 株式会社宝可梦的三位业务负责人（左起）：早川和湖（Pokémon GO推进室）、松永充代（影视企划部）、大洞翔一（宣传企划部）
 - original: ポケモンのビジネスを内側から見つめるリーダーたちの目線。それぞれの仕事への向き合い方とは。
   translation: 从内部审视宝可梦业务的负责人们有着怎样的视角？他们又各自如何面对工作？
 - type: image
   hidden: true
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_entry1.png
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_entry1.webp
   alt: 早川和湖访谈入口导航卡（2014年入职、Pokémon GO推进室经理）
 - type: image
   hidden: true
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_entry2.png
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_entry2.webp
   alt: 松永充代访谈入口导航卡（2006年入职、影视本部影视企划部总监）
 - type: image
   hidden: true
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_entry3.png
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_entry3.webp
   alt: 大洞翔一访谈入口导航卡（2009年入职、产品本部宣传企划部执行董事）
 - type: heading
   level: 2
@@ -44,7 +44,7 @@ parallel_items:
   original: ポケモンのプロデューサーであるということを、忘れたくない
   translation: 不想忘记自己是一名宝可梦制作人
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont1_topimg.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont1_topimg.webp
   alt: 早川和湖面带微笑接受采访，身后屏幕播放着《Pokémon GO》户外步行的宣传画面
   caption: 早川和湖（2014年入职 / Pokémon GO推进室 经理）
 - type: heading
@@ -60,7 +60,7 @@ parallel_items:
   speaker: 早川和湖
   role: answer
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont1_middleimg1.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont1_middleimg1.webp
   alt: 《Pokémon GO》三联游戏截图，左为团体战备战组队界面，中右两图为训练家换装界面
   caption: 《Pokémon GO》团体战备战界面与游戏内训练家换装道具展示
 - type: heading
@@ -112,7 +112,7 @@ parallel_items:
   original: ポケモンのクリエイティブを、世界中に届ける
   translation: 将宝可梦的创意传递至全世界
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont2_topimg.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont2_topimg.webp
   alt: 松永充代身穿米色衬衫微笑受访，身前桌上放着大侦探皮卡丘毛绒玩偶
   caption: 松永充代（2006年入职 / 影视本部 影视企划部 总监）
 - type: heading
@@ -128,7 +128,7 @@ parallel_items:
   speaker: 松永充代
   role: answer
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont2_middleimg1.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont2_middleimg1.webp
   alt: 真人电影《大侦探皮卡丘》双联剧照，左为霓虹闪烁的莱姆市海报画面，右为头戴猎鹿帽的皮卡丘特写
   caption: 真人电影《大侦探皮卡丘》宣传海报与影片剧照
 - type: heading
@@ -180,7 +180,7 @@ parallel_items:
   original: ポケモンの力を借りるだけじゃなくて、自分の仕事でポケモンに価値を与えることが大事
   translation: 不能只借助宝可梦的力量，更要以自己的工作为宝可梦赋予价值
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont3_topimg.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont3_topimg.webp
   alt: 大洞翔一身穿深蓝色针织衫微笑受访，身后大屏幕展示着《宝可梦传说 阿尔宙斯》主视觉图
   caption: 大洞翔一（2009年入职 / 宣传企划部）
 - type: heading
@@ -196,7 +196,7 @@ parallel_items:
   speaker: 大洞翔一
   role: answer
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont3_middleimg1.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont3_middleimg1.webp
   alt: 《宝可梦传说 阿尔宙斯》洗翠索罗亚与索罗亚克宣发影像双联截图，左为雪原伪纪录片雪花画面，右为两只宝可梦现身镜头
   caption: 《宝可梦传说 阿尔宙斯》“洗翠的样子”索罗亚与索罗亚克神秘影像企划画面
 - type: heading
@@ -212,7 +212,7 @@ parallel_items:
   speaker: 大洞翔一
   role: answer
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont3_middleimg2.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont3_middleimg2.webp
   alt: 大洞翔一在《宝可梦传说 阿尔宙斯》标题画面屏幕前接受采访并讲述入职经历
   caption: 分享入职契机与宣发理念的大洞翔一
 - type: heading
@@ -228,7 +228,7 @@ parallel_items:
   speaker: 大洞翔一
   role: answer
 - type: image
-  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont3_middleimg3.jpg
+  image: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_cont3_middleimg3.webp
   alt: 网络动画《破晓之翼》双联剧照，左为病房中的约翰与汤米，右为怀抱毛辫羊的赫普
   caption: 由宣传企划部统筹制作的网络动画《破晓之翼》剧照
 - type: heading

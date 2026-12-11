@@ -27,7 +27,7 @@ translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
 summary: T.T. 从《宝可梦 钻石·珍珠》起参与系列开发，担任程序员部门总监并隶属研发部；K.I. 因儿时接触《宝可梦 红·绿》立志成为游戏程序员，入职后一直参与系列开发，兼任团队负责人与招聘负责人。两人谈到 GAME FREAK 融合了土生土长的游戏程序员与掌握前沿技术的专业人才，重视自主管理且不设项目经理，配备顶级开发机并自研引擎、设立研发部，公司内部能力评估共分 9 级，最高级面向世界知名的业界顶尖水平。
 dek: 土生土长的游戏程序员与掌握前沿技术的专业程序员，在 GAME FREAK 展开协作。
-hero_image: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -46,7 +46,7 @@ recruit:
   date_basis: 2019 年 12 月招聘站改版时上线（Wayback 首见 2019-12-11）；2022-10-15 仍是这一版，2024-02 整页换成 T.T. × M.O.
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/mv.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/mv.webp
   alt: GAME FREAK 程序员T.T.（左，穿白色衬衫）与K.I.（右，戴眼镜穿黑色外套）坐在靠窗的深色木桌前微笑合影
 - type: profile
   speaker: T.T.
@@ -95,7 +95,7 @@ parallel_items:
   role: answer
   translation: 无论哪个部门都非常重视自我管理，这也是公司的一大特色。GAME FREAK没有项目经理，任务管理全凭个人负责。正因如此，大家的判断水平得以提升，各自能独当一面的范围也随之扩大。既然全权托付给了你，就必须作为负责人自立起来，与其他岗位的成员协作推进。虽有辛苦之处，但这里确实是能做出自己真正想做的东西的环境。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/img-01.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/img-01.webp
   alt: 程序员对谈现场：T.T.（左）与K.I.（右）在靠窗的深色木桌前面对面交谈
 - type: heading
   level: 3
@@ -114,7 +114,7 @@ parallel_items:
   role: answer
   translation: 大家全都有双显示器，办公桌也宽达160厘米。平台换到Nintendo Switch后，还有人多摆一台电视凑成三屏使用。GAME FREAK的经营层大多是开发出身，所以想尝试新技术时，公司不仅反应敏捷地放手让你挑战，预算也能批下来。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/img-02-01.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/img-02-01.webp
   alt: 过肩特写镜头：T.T.身穿白衬衫认真发言，右侧前景为戴眼镜倾听的K.I.侧影
 - type: text
   speaker: T.T.
@@ -147,7 +147,7 @@ parallel_items:
   role: answer
   translation: 为开发新作完善环境固然是首要任务，但如果只止步于此，就无从开展新挑战和新技术研发。所以部门内部会定期探讨：如何把看似天方夜谭的构想变得切实可行且高效。我们希望能结出足以对外发布的成果。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/img-02-02.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/img-02-02.webp
   alt: 过肩特写镜头：K.I.面带微笑抬手交谈，左侧前景为身穿白衬衫的T.T.背影
 - type: heading
   level: 3
@@ -178,7 +178,7 @@ parallel_items:
   role: answer
   translation: 我觉得只要能证明自身实力，公司就会给予非常高的评价。社内的能力评估共分9个层级，要升到第9级程序员，要求的是响彻全球、业界独一无二的顶尖水准。真心希望愿意和我们一同朝着那个高度迈进的人加入。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/img-03.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-programmer-2019/img-03.webp
   alt: T.T.（左）与K.I.（右）在摆满宝可梦历代作品与周边商品的玻璃展示柜前微笑畅谈
 era_skin: '2019'
 ---

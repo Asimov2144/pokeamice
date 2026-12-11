@@ -29,7 +29,7 @@ interviewee: K.N.
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方设计师员工介绍：工学部研究生阶段专攻机器人工程的 K.N.，分享因难以割舍绘画热爱而跨界加入 GAME FREAK、以逻辑思维赋能美术设计的经历；回顾在系列首款 Nintendo Switch 作品《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》中首次担任场景组长，果断返工修正数千棵树木违和感，并倾听团队创意实现骑乘同行宝可梦飞翔于天空的经过；并探讨以逻辑清晰地阐释并传承“宝可梦独有韵味”的使命。
-hero_image: /assets/img/interviews/gamefreak-recruit-kn/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-kn/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -41,7 +41,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-kn/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-kn/mv.webp
   alt: 身穿浅蓝色短袖 T 恤、戴黑框眼镜的 GAME FREAK 场景设计师 K.N. 站在摆满多台显示器与参考书的办公区内微笑留影
   caption: GAME FREAK 3D 场景设计师 K.N.：凝聚大家的声音，打造深受喜爱的游戏
 - type: heading
@@ -49,7 +49,7 @@ parallel_items:
   original: 工学部出身。そんな経歴も、デザイナーとしての強みになる。
   translation: 工学部出身。这样的经历，同样能成为设计师的优势。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-kn/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-kn/img-01.webp
   alt: K.N. 背影侧拍，他正面对双屏显示器检视左侧画面中的《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》风格宝可梦中心 3D 场景模型
   caption: 在双屏工作站前查看宝可梦中心的 3D 场景模型
 - type: text
@@ -69,7 +69,7 @@ parallel_items:
   original: 微差にこだわる。みんなに頼る。それが、自分らしいリーダー像。
   translation: 苛求毫厘微差，信赖并依靠大家——这就是我的组长风格。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-kn/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-kn/img-02.webp
   alt: K.N. 在办公桌前双手翻阅一本厚实的英文图文百科参考书，面带专注微笑浏览书中插图
   caption: 在工位翻阅图文百科参考书汲取场景与细节灵感
 - type: text
@@ -89,7 +89,7 @@ parallel_items:
   original: 『ポケモン』らしさを、次の世代に伝えたい。
   translation: 想把“宝可梦的韵味”传承给下一代。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-kn/img-03.jpg
+  src: /assets/img/interviews/gamefreak-recruit-kn/img-03.webp
   alt: K.N. 坐在明亮窗边的木桌旁，双手交握微笑着与对面同事交谈
   caption: 在会议桌旁与同事轻松交流设计想法
 - type: text

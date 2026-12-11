@@ -34,7 +34,7 @@ speaker_zh: {}
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/004.jpg
+  image: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/004.webp
 - original: Earlier this year, we traveled to Japan to visit Game Freak and learn all about the history of Pokémon. The result was a large feature all about the franchise that you can read in the September issue of Game Informer magazine, the one with Call of Duty WWII on the cover. Today, Pokémon Gold and Silver released on the 3DS Virtual Console, so we decided to post an excerpt from that feature covering those games.
   translation: 今年初め、私たちはゲームフリークを訪ね、ポケモンの歴史について詳しく話を聞くために日本へ渡った。その成果は『Game Informer』誌9月号（表紙が『Call of Duty WWII』の号）に掲載された、シリーズ全体を網羅した大規模な特集記事だ。本日、『ポケットモンスター 金・銀』が3DSのバーチャルコンソールで配信開始となったので、その中から同作を取り上げた部分を抜粋して掲載することにした。
 - original: Despite the massive success of Pokémon Red and Green (and Blue), Game Freak struggled with the development of Gold and Silver. The studio was feeling the effects of a six-year development cycle.
@@ -42,13 +42,13 @@ parallel_items:
 - original: “After Red and Green came out, and the follow-up games, we didn’t have a lot of money. We were kind of out of money at that point because we had spent all the development funds and everything, so we needed to make some other games to stay in business,” Masuda says. Masuda worked as a programmer on a game that never released in America called Bazaar de Gosāru no Game de Gosāru at the same time he composed music for Gold and Silver.
   translation: 「『赤・緑』が出て、その後の関連タイトルを出した後も、僕らにはあまりお金がなかったんです。開発資金を使い切ってしまっていたので、その時点ではもうほとんど資金が尽きていて、会社を存続させるために別のゲームを作らなければなりませんでした」と増田氏は語る。増田氏は『ポケットモンスター 金・銀』の音楽を手がけるのと同時に、アメリカでは発売されなかった『バザールでござーるのゲームでござーる』というゲームでプログラマーとして働いていた。
 - type: image
-  image: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/001.jpg
+  image: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/001.webp
 - original: When he moved over to Gold and Silver full time, the game wasn’t where it needed to be. “Development wasn’t going as well as we had hoped it would. At that point I kind of took over and we decided to make the game based on Kyoto, and we sort of rapidly developed the game [from that point on,]” Masuda says.
   translation: 彼がフルタイムで『ポケットモンスター 金・銀』に移ったとき、ゲームはまだあるべき姿に達していなかった。「開発は僕らが望んでいたほどうまく進んでいなかったんです。そこで僕が引き取るような形になって、京都をベースにしたゲームを作ることに決めて、そこから一気に開発を進めていきました」と増田氏は言う。
 - original: “We still didn’t have a formal development style at the time. It was a more gradual process.” Despite the financial and development issues, the game’s scope was never scaled back, for better or worse. “That was all of us just us trying our best, I guess,” Masuda says with a laugh.
   translation: 「当時はまだちゃんとした開発スタイルが決まっていなくて、もっと手探りで少しずつ進めていく感じだったんです」。資金面でも開発面でも課題を抱えていたが、良くも悪くもゲームの規模が縮小されることはなかった。「まあ、みんなで必死に頑張った結果だと思います」と増田氏は笑って語った。
 - type: image
-  image: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/002.jpg
+  image: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/002.webp
 - original: The game still didn’t have a setting locked down. All that was in place were the names Gold and Silver. Masuda wanted the games to reflect old Japanese cities, and started researching the regions of Kyoto and Nara. “I knew I wanted to focus on towers, and those cities had those old kind of Japanese towers and that’s where the inspiration came from.”
   translation: ゲームの舞台はまだ決まっていなかった。確定していたのは『金』『銀』という名前だけだった。増田氏は日本の古い街並みをゲームに反映させたいと考え、京都や奈良の地域について調べ始めた。「塔をテーマにしたいと思っていたんですが、あの辺りには昔ながらの日本の塔があって、そこからインスピレーションを得たんです」
 - original: Masuda recalls riding in a cab around the region talking to drivers to learn about the Toji tower of the east, and the sister tower to the west that had burned down. “In that sense, it was a different approach for what we did in Red and Green, caring about the setting,” Masuda says.

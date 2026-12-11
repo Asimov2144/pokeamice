@@ -19,7 +19,7 @@ interview_id: PKMN-1095
 organization: 株式会社宝可梦
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/000.jpg
+hero_image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 经营与管理
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/000.jpg
+  image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/000.webp
   alt: 2024宝可梦日本锦标赛公认裁判大合影：在悬挂“Pokémon JAPAN CHAMPIONSHIPS 2024”标志的大型赛事场馆红毯上，数十名身穿黑白条纹“JUDGE”制服的公认裁判齐聚微笑留影
 - type: heading
   level: 2
@@ -56,7 +56,7 @@ parallel_items:
 - original: この制度は、大会を開催・運営する「イベントオーガナイザー」と、公式大会の審判を務める「公認ジャッジ」を認定するものです。
   translation: 该制度涵盖两类资格认证：负责筹办和运营活动的“活动主办者”，以及担任官方赛事裁判的“宝可梦卡牌公认裁判”。
 - type: image
-  image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/001.jpg
+  image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/001.webp
   alt: 宝可梦卡牌官方资格认证徽章实物展示：左侧为颁给公认裁判的蓝金盾形“RULES EXPERT”徽章，右侧为颁给活动主办者的褐金八角形月桂纹“EVENT ORGANIZER”徽章，均饰有精灵球与能量标志
   caption: "公认裁判（左）与活动主办者获颁的徽章"
   caption_original: "公認ジャッジ（左）とイベントオーガナイザーに配られるバッジ"
@@ -75,7 +75,7 @@ parallel_items:
 - original: 「プレイ経験のある人なら十分チャレンジできる内容ですが、知識だけで合格できるわけではありません。ポケカをもっと広めたいという受験者の想いを大切にしています」と担当者は説明します。
   translation: 负责人说明道：“只要有游玩经验就足以迎接挑战，但光靠规则知识并不足以过关。我们尤为看重考生希望进一步推广宝可梦卡牌的热忱。”
 - type: image
-  image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/002.jpg
+  image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/002.webp
   alt: 活动主办者举办的社区宝可梦卡牌对战体验活动现场：明亮的会议室内，多名儿童围坐长桌展开卡牌对局，身穿深蓝工作人员T恤的主办者们在桌旁巡视指导
 - original: イベントオーガナイザーに認定された人は、ポケモンカードゲームの自主イベントを“公認イベント”として開催できます。主催者のなかには「初めてのポケカ対戦会」や「ティーチングイベント」など、初心者向けのイベントから活動をスタートする人も。公認イベントを開催する際、ポケモン側からはプレイマットや遊び方ガイドなどを提供します。
   translation: 获认定的活动主办者可将自主策划的宝可梦卡牌活动作为“公认活动”举办。不少主办者会从“初次宝可梦卡牌对战会”“新手教学活动”等入门项目起步；举办公认活动时，官方也会提供对战垫与玩法指南等物资支持。
@@ -96,7 +96,7 @@ parallel_items:
 - original: 毎年5回ほど開催され、7000人以上のプレイヤーが集う大型公式大会「チャンピオンズリーグ」では、1大会あたり200人以上の公認ジャッジが大会の運営を支えています。
   translation: "而在每年举办约5场、汇聚逾7000名选手的大型官方赛事“冠军联赛”中，单场便需要200余名公认裁判合力支撑运营。"
 - type: image
-  image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/003.jpg
+  image: /assets/img/interviews/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification/003.webp
   alt: 大型官方卡牌赛事对局裁决现场：熙攘的赛场内，三名身着黑白条纹“JUDGE”制服的公认裁判俯身围在牌桌旁，细心查验场面卡牌并协助两名选手处理规则判定
 - original: 全国大会や世界大会をめざして対戦する“競技”としてのポケカは、公正公平に運営される必要があります。公認ジャッジは、より多くのプレイヤーが安全に遊べるようサポートしているのです。「競技から離れてしまったけれど、公式ジャッジとして参加しポケカを支えていきたい」と、ジャッジを志す人もいるそうです。
   translation: "以全国赛乃至世界赛为目标的“竞技”宝可梦卡牌，离不开公正公平的赛事运营。公认裁判正是为了让更多玩家安心竞技而保驾护航。据悉，也有人怀着“虽然退出了竞技一线，仍想以公认裁判身份参与并支持宝可梦卡牌”的心愿投身裁判行列。"

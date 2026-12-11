@@ -19,7 +19,7 @@ interview_id: PKMN-1110
 organization: 株式会社宝可梦 / Wonderfy株式会社
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/000.jpg
+hero_image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -44,7 +44,7 @@ topics:
 - 品牌与设计
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/000.jpg
+  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/000.webp
   alt: 《Pokémon Friends》官方主视觉图：画面中央为游戏标志与宣传语，四周环绕着毛线质感的新叶喵、炎兔儿、波加曼与皮卡丘布偶，背景融入一笔画点亮灯泡等益智解谜元素
 - type: heading
   level: 2
@@ -57,7 +57,7 @@ parallel_items:
 - original: 「ポケモンと一緒に「むしばきん」と戦う歯みがき習慣化アプリ『ポケモンスマイル』をリリースした際、歯みがきのようなちょっと面倒なことも、ゲームと掛け合わせることで無理なく続けてもらえることがわかりました。そこで今回も、 自然に思考力を鍛えるゲームをつくりたい、ポケモンを通して子どもの成長に貢献したいと考えたのです。」
   translation: “此前推出与宝可梦一起对抗‘蛀牙菌’的刷牙习惯养成应用《Pokémon Smile》时，我们发现即便是刷牙这样略显麻烦的事，只要与游戏结合，就能让人轻松坚持下来。因此这次也想做一款能在不知不觉中锻炼思考力的游戏，借由宝可梦助力孩子成长。”
 - type: image
-  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/001.jpg
+  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/001.webp
   alt: 《Pokémon Friends》关卡“一笔皮卡丘”实机截图：蓝色背景的方格棋盘中分布着多枚灯泡，皮卡丘沿黄色电流路径一笔画依次串联灯泡，上方显示“一笔画连接灯泡”提示与倒计时
   caption: "一笔皮卡丘"
   caption_original: "ひとふでピカチュウ"
@@ -73,7 +73,7 @@ parallel_items:
 - original: そうして完成したのが、でんきタイプのピカチュウの電気を一筆でつなぐ「ひとふでピカチュウ」や、まんまるなボディが特徴のタマザラシを転がす「ころころタマザラシ」などの、ひらめき問題です。
   translation: 由此诞生的，便是利用电属性皮卡丘的电力一笔连通的“一笔皮卡丘”、滚动圆滚滚海豹球的“滚滚海豹球”等灵感题。
 - type: image
-  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/002.jpg
+  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/002.webp
   alt: 《Pokémon Friends》关卡“滚滚海豹球”实机截图：冰海背景中央为多层同心圆迷宫，玩家需倾斜画面引导圆滚滚的海豹球滚过迷宫通道抵达左下角红旗终点
 - original: さらに「ひらめき問題を解いて頭をほぐす」というテーマから着想を得て、「イトダマをほぐしてぬいぐるみをつくる」要素も盛り込みました。ひらめき問題を解くと手に入る「イトダマ（糸玉）」を「ぬいマシン」に入れることで、ポケモンのぬいぐるみをつくることができます。
   translation: 此外，团队还从“解开灵感题来舒活脑筋”这一主题获得启发，融入了“解开线团制作布偶”的玩法。将解题获得的“线团”投入“布偶机”，就能制作出宝可梦布偶。
@@ -82,7 +82,7 @@ parallel_items:
 - original: 集めたぬいぐるみは「ぬい部屋」に飾ったり、ゲームの舞台である「シンクタウン」の住人に渡したりすることも可能です。
   translation: "收集到的布偶既可以摆进“布偶房”装点房间，也可以赠送给游戏舞台“思巧镇”的居民。"
 - type: image
-  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/003.jpg
+  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/003.webp
   alt: 《Pokémon Friends》游戏内布偶图鉴界面截图：活页本样式的图鉴展示着“特大”尺寸的喷火龙毛线布偶，左侧列出持有数量、简介与所需线团配方，右下角设有制作与查看按钮
   caption: "游戏内登场的布偶图鉴"
   caption_original: "ゲーム内に登場するぬいぐるみカタログ"
@@ -97,7 +97,7 @@ parallel_items:
 - original: 「保護者やきょうだいで遊ぶと、年齢の低い子のほうが直感的にひらめいて速く解けるなんてこともありますよ。ぜひ、いっしょに遊んでみてほしいですね」（開発担当者）
   translation: “家长和兄弟姐妹一起玩时，有时年纪小的孩子反而能凭直觉灵光一闪，解得更快。请大家一定要一起玩玩看。”（开发负责人）
 - type: image
-  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/004.jpg
+  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/004.webp
   alt: 《Pokémon Friends》关卡“火斑喵的大冒险”难度对比双联截图：左图为结构简洁的等级1小阶梯，右图为层数密集、路径复杂的等级9立体阶梯，火斑喵需按方向键登顶抵达红旗终点
   caption: "“火斑喵的大冒险”等级1（左）与等级9（右）"
   caption_original: "「ニャビーのぼうけん」レベル1（左）とレベル9（右）"
@@ -108,7 +108,7 @@ parallel_items:
 - original: ついやってしまいがちな「考える機会が減ってしまう生活行動・意識調査」より
   translation: 摘自《不自觉间“减少思考机会的生活行为与意识调查”》
 - type: image
-  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/005.jpg
+  image: /assets/img/interviews/2026-02-06-corporate-topic-48-pokemon-friends-brain-training-wonderlab/005.webp
   alt: 《Pokémon Friends》游戏内“布偶房”实机截图：铺着格纹地毯、饰有树枝墙贴的房间内，摆放着皮卡丘、新叶喵、可达鸭、伊布、布拨、喷火龙、呆火鳄等众多宝可梦毛线布偶以及红色玩具车等家具
 - original: リリースから1カ月で100万ダウンロードを突破した『ポケモンフレンズ』。9言語に対応していることもあり、欧米やアジアなど幅広くダウンロードされています。SNSでは、ひらめき問題への手応えや、思い思いのぬいぐるみコレクションなどが投稿されています。
   translation: "《Pokémon Friends》上线仅1个月下载量便突破100万。得益于支持9种语言，它在欧美及亚洲等地均收获了广泛下载。社交平台上，不少玩家分享了解答灵感题的成就感，以及随心搭配的布偶收藏。"

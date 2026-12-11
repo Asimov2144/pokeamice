@@ -18,7 +18,7 @@ source_kind: official_corporate_topic
 interview_id: PKMN-1081
 organization: 株式会社宝可梦 / 日本环球影城（USJ）
 author: 株式会社宝可梦 企业官网编辑部
-hero_image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/000.jpg
+hero_image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/000.webp
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
@@ -45,7 +45,7 @@ topics:
 - 餐饮体验
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/000.jpg
+  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/000.webp
   alt: 日本环球影城“NO LIMIT! 夏日泼水游行”现场：前景中身穿红衣的小女孩笑容灿烂地举起大型彩色水枪喷水，身旁父母开怀大笑，水花飞溅的后方可见载有喷火龙与皮卡丘的宝可梦花车及穿红衣的表演者
 - type: heading
   level: 2
@@ -60,7 +60,7 @@ parallel_items:
 - original: 2024年夏に開催するウォーターパレード「NO LIMIT! サマー・スプラッシュ・パレード」では、そのテーマに合わせてみずタイプのポケモンたちが集結。ポケモントレーナーに扮するエンターテイナーたちがオリジナルのウォーターシューターで水をかけまくり、会場のボルテージを高めます。
   translation: 在 2024 年夏季举办的泼水游行“NO LIMIT! 夏日泼水游行”中，水属性宝可梦紧扣主题齐聚一堂。装扮成宝可梦训练家的表演者们手持原创水枪尽情喷水，瞬间点燃全场气氛。
 - type: image
-  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/001.jpg
+  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/001.webp
   alt: 宝可梦夏日泼水游行演出现场：头戴红白遮阳帽、身穿红色服装的表演者手抱可达鸭与玛力露，在挂满水属性宝可梦与巨大精灵球、顶端矗立着喷火龙与皮卡丘的花车旁行进互动
 - original: さらに、エンターテイナーの相棒となるポケモンたちがみずタイプのわざ「みずでっぽう」を繰り出し、ゲストをびしょ濡れにする場面に観客も大興奮。夏にぴったりのパレードとなりました。
   translation: 此外，作为表演者搭档的宝可梦们使出水属性招式“水枪”，让游客全身湿透的桥段也引得观众欢呼雀跃，成就了一场极具夏日气息的游行。
@@ -73,12 +73,12 @@ parallel_items:
 - original: たとえば、「NO LIMIT! サマー・スプラッシュ・パレード」で初登場したポケモンのギャラドス。ギャラドスの魅力である「勇ましさ」を表現するため、3人のエンターテイナーがお互いに協力し合い、息をあわせてダイナミックな動きをつくり出しました。
   translation: 例如，在“NO LIMIT! 夏日泼水游行”中首次登场的暴鲤龙。为了展现它极具魅力的“威猛气势”，三名表演者彼此配合、步调一致，共同操控出充满张力的动态演出。
 - type: image
-  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/002.jpg
+  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/002.webp
   alt: “NO LIMIT! 夏日泼水游行”中首次登场的暴鲤龙演出：蔚蓝天空下，三名身穿红衣、头戴遮阳帽的表演者手持撑杆默契配合，操控巨型暴鲤龙人偶在空中蜿蜒跃动
 - original: フロート車の一番上では、リザードンが羽ばたいています。口から出す白煙ひとつをとっても、ボリュームや角度をどうすればリザードンらしくなるのか。風の影響なども考えながら、何度も試行錯誤を重ねて動きを決めました。
   translation: 花车最高处，喷火龙正展翅翱翔。哪怕只是口中喷出的一缕白烟，团队也反复斟酌烟量与角度怎样才最符合喷火龙的形象，并结合风向等因素不断试错，最终敲定了动作细节。
 - type: image
-  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/003.jpg
+  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/003.webp
   alt: 日本环球影城“NO LIMIT! 游行”宝可梦主题花车全景：花车顶端振翅的喷火龙正口吐白烟，下方环绕着皮卡丘、耿鬼、木木枭、图图犬与巨型精灵球，舞者怀抱妙蛙种子在街道两侧观众的注视下行进演出
 - original: ほかにも挙げればきりがないほど、「ポケモンらしさ」を一匹一匹細部まで追求し、臨場感とリアリティをつくり上げています。
   translation: 类似细节不胜枚举，团队对每一只宝可梦的“神韵”都精益求精，从而营造出强烈的临场感与真实感。
@@ -103,7 +103,7 @@ parallel_items:
 - original: 夏はどのようなドリンクが人気なのか、どのような味が良いのか。USJの知見がポケモンと見事にマッチし、夏にぴったりのドリンクができあがりました。
   translation: 夏季怎样的饮品更受欢迎、何种风味更受青睐？USJ 的经验积累与宝可梦巧妙契合，最终诞生出这款非常适合夏日的特饮。
 - type: image
-  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/004.jpg
+  image: /assets/img/interviews/2024-08-01-corporate-topic-22-usj-no-limit-parade-entertainment/004.webp
   alt: USJ 限定饮品“暴鲤龙的旋涡！冰沙～苏打&菠萝”宣传图：碎冰背景上摆放着盛有蓝色苏打冰沙、金黄菠萝果肉与奶油的饮品杯，杯身套着园区史上最大尺寸的咆哮暴鲤龙造型立体杯套
 - original: 「非日常的でワクワク感に満ちたUSJで、来場者のみなさまにはポケモンとの思い出をつくってもらいたいですね」と、ポケモンの担当者は話します。
   translation: “希望各位游客能在充满非日常感与雀跃氛围的 USJ，留下与宝可梦相伴的美好回忆。”宝可梦负责人如是说。

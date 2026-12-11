@@ -15,7 +15,7 @@ original_lang: en
 translation_lang: zh-CN
 era: '2023'
 era_skin: '2023'
-hero_image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.jpg
+hero_image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.webp
 workflow:
   proofreading: manual-verified
 categories:
@@ -41,7 +41,7 @@ cast:
   avatar: /assets/img/default-avatar.png
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.jpg
+  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.webp
   caption: 株式会社宝可梦首席运营官（COO）宇都宫崇人
   alt: 坐在白色桌前的株式会社宝可梦首席运营官宇都宫崇人，身着深色西装与宝可梦图案浅蓝衬衫，身后货架陈列着卡比兽、喷火龙与故勒顿等宝可梦玩偶及手办
 - speaker: ''
@@ -61,7 +61,7 @@ parallel_items:
   original: During this year’s Pokémon world championships – the 18th such event – the entire port city of Yokohama was overtaken by Pikachu parades and art installations, as 2,000 competitors and 10,000 fans made the pilgrimage during a particularly humid August, children and adults alike. “I think in the past, we had two separate audiences – younger kids and adults – but now we’re starting to see a family audience where they’re enjoying the experiences together,” says Utsunomiya.
   translation: 在今年举办的第 18 届宝可梦世界锦标赛期间，整个港口城市横滨都被皮卡丘游行与艺术装置装点一新；在这个格外闷热潮湿的八月，2000 名选手与 1 万名粉丝——无论孩童还是成人——纷纷前来朝圣。“我觉得过去我们有两类彼此分离的受众：年纪较小的孩子与成年人；但现在我们开始看到家庭受众，一家人共同享受这些体验。”宇都宫崇人说。
 - type: image
-  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/wcs_family.jpg
+  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/wcs_family.webp
   caption: “我们开始看到家庭受众，一家人共同享受这些体验”——宝可梦世界锦标赛现场。摄影：Eric Thayer
   alt: 横滨宝可梦世界锦标赛“宝可梦夏日祭公园”活动现场：皮卡丘人偶在挂满灯笼与巨型精灵球装饰的木制祭典高台前表演
 - speaker: 宇都宫崇人
@@ -93,7 +93,7 @@ parallel_items:
   translation: “无论我们是否公开回应，我们始终在密切关注玩家社区中的反馈与讨论，”宇都宫崇人说，“在某些方面，我们想提供的内容未必能与部分社区玩家的诉求百分之百契合。但我们所做的一切，都是为了能让宝可梦非常长久地走下去；我相信在这一点上，粉丝与玩家和我们是目标一致的。”
   role: answer
 - type: image
-  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/scarlet_violet.jpg
+  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/scarlet_violet.webp
   caption: 粉丝对《宝可梦 朱·紫》发售初期的技术表现感到失望。供图：任天堂
   alt: 《宝可梦 朱·紫》实机画面：主角在帕底亚地区土路上与幕下力士、花舞鸟（热辣热辣风格）同行，前方是一群野生戴鲁比
 - speaker: The Guardian
@@ -101,7 +101,7 @@ parallel_items:
   translation: 在电子游戏之外，宝可梦近年推出的新作越来越多地延伸到现实生活中，包括颇令人意外的睡眠监测应用《Pokémon Sleep》，以及帮助养成刷牙习惯的伴侣应用《Pokémon Smile》。人们越来越觉得，宝可梦正逐渐从对战怪兽，转变为融入我们日常生活的吉祥物。
   role: question
 - type: image
-  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/wcs_visitor.jpg
+  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/wcs_visitor.webp
   caption: 融入我们的生活——宝可梦世界锦标赛上的一名小观众。摄影：Eric Thayer
   alt: 横滨宝可梦世界锦标赛现场，一名小女孩坐在铺着红布的桌前专注游玩支架上的 Nintendo Switch，前景摆放着新叶喵毛绒玩偶
 - speaker: 宇都宫崇人

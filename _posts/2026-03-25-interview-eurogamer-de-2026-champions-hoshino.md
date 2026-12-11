@@ -75,7 +75,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/000.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/000.webp
   alt: Eurogamer.de 专访头图拼图：左侧为《Pokémon Champions》对战胜出结算画面，右侧为肩上伏着迷你阿勃梭鲁公仔的制作人星野正昭。
 - original: 'Von Ana Kudinov (Eurogamer.de, 25. März 2026)'
   translation: '**采访／撰文**：Ana Kudinov（Eurogamer.de，2026 年 3 月 25 日）'
@@ -91,7 +91,7 @@ parallel_items:
   original: Warum habt ihr euch dazu entschieden, Champions zu entwickeln, obwohl die Pokémon-Meisterschaften schon so viele Rubriken haben? Warum wolltet ihr ein rein wettkampforientiertes Kampfspiel-Erlebnis schaffen?
   translation: 尽管宝可梦官方锦标赛旗下已经有这么多竞赛项目了，你们为何仍决定开发《Pokémon Champions》？为什么要打造一款纯粹以竞技对战为核心的游戏体验？
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/001.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/001.webp
   alt: 《Pokémon Champions》双打对战实机画面，双方场地各派出两只宝可梦展开竞技对决。
   caption: 这便是竞技对战的模样：己方派出两只宝可梦，与对手的两只宝可梦展开对决。
   caption_original: 'So sieht der kompetitive Kampf aus: Zwei Pokémon auf deiner Seite und zwei auf der deines Gegners.'
@@ -109,10 +109,10 @@ parallel_items:
   original: Ja, Pokémon Stadium ist ein Spiel, von dem wir uns inspirieren lassen haben, aber auch von Pokémon Colosseum. Wir betrachten Pokémon Champions gewissermaßen als eine Art Krönung all der Pokémon-Kampfsysteme, die wir bisher in verschiedenen Spielen gesehen haben. Es wird nicht einfach nur ein neues Pokémon Stadium sein, sondern ein Rundumschlag von dem, was in all diesen verschiedenen Spielen gut war. Und daraus versuchen wir die beste Version von Pokémon Champions zu entwickeln.
   translation: 是的，《宝可梦竞技场》确实启发了我们，除此之外还有《宝可梦圆形竞技场》。在某种意义上，我们将《Pokémon Champions》视为迄今历代作品中各种宝可梦对战系统的集大成之作。它并不只是单纯的“新版《宝可梦竞技场》”，而是广泛汇集了过往各款作品中的精华所在，并在此基础上力求打磨出最理想的《Pokémon Champions》。
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/002.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/002.webp
   alt: 1999 年任天堂 64 平台经典作品《宝可梦竞技场》官方主视觉图。
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/003.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/003.webp
   alt: 2003 年任天堂 GameCube 平台作品《宝可梦圆形竞技场》官方主视觉图。
   caption: 《宝可梦竞技场》（1999）与《宝可梦圆形竞技场》（2003）均为《Pokémon Champions》提供了灵感。
   caption_original: Pokémon Stadium (1999) und Pokémon Colosseum (2003) dienten beide als Inspiration für Pokémon Champions.
@@ -129,7 +129,7 @@ parallel_items:
   original: Beim Spielen kam mir Champions ziemlich wettbewerbsorientiert vor. Ich sehe total, wie Trainer der EUIC oder anderer Meisterschaften Champions strategisch nutzen, aber was ist mit Gelegenheitsspielern? Gibt es Elemente, die sich besonders bemühen, auch diese Spieler zu fesseln, oder habt ihr Casual-Gamer für Champions aufgegeben?
   translation: 试玩下来我觉得《Pokémon Champions》的竞技味相当浓厚。我完全能想象 EUIC 或其他官方赛事的选手会如何从策略层面钻研本作，但轻度玩家呢？游戏里有没有专门照顾并吸引轻度玩家的机制，还是说本作已经放弃了休闲玩家？
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/004.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/004.webp
   alt: 制作人星野正昭的肖像照，他身穿深蓝色衬衫，左肩上伏着一只迷你阿勃梭鲁毛绒玩偶。
   caption: 在我们通过试玩版亲身感受《Pokémon Champions》后，星野正昭在伦敦 EUIC 现场向我们讲述了本作的开发幕后。
   caption_original: Masaaki Hoshino erzählte uns in London bei der EUIC über die Entwicklung von Pokémon Champions. Nachdem wir uns selbst ein Bild von Champions bei einer spielbaren Demo gemacht hatten.
@@ -161,7 +161,7 @@ parallel_items:
   original: Ja, als Pokémon-Fan verstehe ich natürlich die verschiedenen Diskussionen, die aktuell in der Fan-Community geführt werden. Ich kann das alles total nachvollziehen. Was die Grafik und das Gameplay angeht, haben wir wirklich versucht, in beiden Bereichen unser Bestes zu geben. Das Kampfsystem ist ein riesiger Schwerpunkt. Und worauf wir uns wirklich konzentrieren, ist sicherzustellen, dass es – da es ja ein so wettbewerbsorientiertes Kampfspiel ist – Fairness gibt und das traditionelle Spielsystem funktioniert und dass wir das primär fest im Griff haben. Aber was die visuelle Seite, die Grafik angeht, habe ich Erfahrung aus der Arbeit am Pokkén Tournament, und eines meiner Ziele für das Spiel damals war es tatsächlich, das Pokémon-Spiel mit der damals besten Grafik zu machen.
   translation: 是的，作为一名宝可梦粉丝，我自然很理解目前玩家社群里围绕画面的种种讨论，我完全能感同身受。就画面与玩法而言，我们在两个维度上都确实竭尽了全力。战斗系统无疑是重中之重——既然是一款高度竞技化的对战游戏，我们首要确保的便是公平性、传统规则的严密运转，先把根基牢牢握在手里。不过谈到视觉与画面，我有过参与开发《宝可拳》的经验，当年我给自己定下的目标之一，确实就是做出当时画面最顶尖的宝可梦游戏。
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/005.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/005.webp
   alt: 《Pokémon Champions》对战实机画面，展示赛场光影与宝可梦地面投影细节。
   caption: 这么说吧：我觉得画面方面仍有进一步打磨的空间。
   caption_original: "Also ich sag's mal so: Ich sehe noch bei der Grafik noch Raum für Politur."
@@ -174,7 +174,7 @@ parallel_items:
   original: Warum habt ihr euch für dieses zufällige Rekrutierungssystem zur Erstellung des eigenen Pokémon-Teams entschieden?
   translation: 在组建个人宝可梦队伍方面，你们为何决定采用这种随机招募机制？
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/006.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/006.webp
   alt: 《Pokémon Champions》对战队伍整备与主菜单界面截图。
   caption: 这个界面各位之后大概会经常看到。
   caption_original: Diesen Bildschirm werdet ihr wahrscheinlich recht häufig sehen.
@@ -187,7 +187,7 @@ parallel_items:
   original: 'Aber für Leute, die zum Beispiel kein Pokémon HOME nutzen und noch kein Team haben: Gibt es innerhalb der Erwerbungsmechanismen Systeme, die sicherstellen, dass Spieler immer strategisch relevante Pokémon erhalten, zum Beispiel ein ausgewogenes Verhältnis von Kraft, Verteidigung und Geschwindigkeit?'
   translation: 不过对于没有使用《Pokémon HOME》、手头也还没有现成队伍的玩家而言，获取机制中是否设有某种保底，确保他们总能拿到具备战术价值的宝可梦，比如攻防速相对均衡的配置？
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/007.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/007.webp
   alt: 《Pokémon Champions》每日随机招募界面截图，展示可供挑选的一组候选宝可梦。
   caption: 不，这不是问答测验——随机登场的宝可梦就是这样迎接各位的。
   caption_original: Nein, das ist kein Quiz. So werden euch zufällige Pokémon begrüßen.
@@ -208,7 +208,7 @@ parallel_items:
   original: Können Sie uns verraten, in welcher Entwicklungsphase Sie sich derzeit befinden?
   translation: 您能透露一下目前游戏处于哪个开发阶段吗？
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/008.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/008.webp
   alt: 《Pokémon Champions》多模式对战入口画面，展示自由对战、好友对战与单打挑战等选项。
   caption: 除了竞技排位挑战外，自然也有与好友、NPC 或轻松的一对一休闲对战模式。
   caption_original: Neben kompetitiven Herausforderungen gibt es natürlich auch Gelegenheitskämpfe mit Freunden, NPCs oder einfach 1-gegen-1-Runden.
@@ -237,7 +237,7 @@ parallel_items:
   original: Ihr macht jedes einzelne Element – wie die Fähigkeiten und Werte der Pokémon – für die Trainer anpassbar. Warum? Und wolltet ihr ein derart offenes System überhaupt schaffen?
   translation: 你们让训练家可以对宝可梦的特性、能力值等几乎每一个要素进行自由定制。为何要这样做？你们一开始就打算打造如此高度开放的系统吗？
 - type: image
-  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/009.jpg
+  image: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/009.webp
   alt: 《Pokémon Champions》中喷火龙、阿勃梭鲁与甲贺忍蛙等宝可梦施展超级进化的战斗演出画面。
   caption: 无论是喷火龙、阿勃梭鲁还是甲贺忍蛙，超级进化都至关重要！
   caption_original: 'Egal ob Glurak, Absol oder Quajutsu: Mega-Entwicklungen sind mega wichtig!'

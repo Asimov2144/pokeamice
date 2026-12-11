@@ -19,7 +19,7 @@ interview_id: PKMN-1106
 organization: 株式会社宝可梦 / 株式会社宝可梦中心
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/000.jpg
+hero_image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -50,7 +50,7 @@ topics:
 - 品牌与设计
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/000.jpg
+  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/000.webp
   alt: “宝可梦中心出张所”快闪店室内全景：左前方柜台立着皮卡丘立体店招与“宝可梦中心出张所”红色标牌，中央陈列满载毛绒玩偶与周边的货架，后方收银区墙面绘有皮卡丘与快龙等宝可梦装饰壁画
 - type: heading
   level: 2
@@ -72,21 +72,21 @@ parallel_items:
   translation: "“例如2025年9月至10月入驻茨城县永旺梦乐城水户内原时，正值整个商场布置万圣节装饰的时期。因此我们提供的装饰也以相应色彩为基调，并挑选了与这种氛围相契合的宝可梦。”（负责人）"
   note: 永旺梦乐城水户内原是位于茨城县水户市的大型购物中心。
 - type: image
-  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/001.jpg
+  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/001.webp
   alt: 商场中庭高空悬挂的万圣节主题紫、绿、橙三色串旗与吊幅实拍：旗面印有皮卡丘、菊草叶、暖暖猪、小锯鳄、耿鬼、谜拟丘等宝可梦图案及出张所标志
   caption: "设施内悬挂的万圣节配色彩旗"
   caption_original: "施設内に張られたハロウィンカラーのガーランド"
 - original: 単なる物販イベントとして終わらせるのではなく、告知、店舗外の装飾、販促、接客までをトータルプロデュースすることによって、 その場所や時期ならではの特別な「場」をつくり出していく。そこにポケモンセンター出張所の魅力と強みがあります。
   translation: 不止步于单纯的商品展销活动，而是将宣传预告、店外装饰、促销策划乃至门店接待统筹规划，从而打造出唯有此时此地才有的特别“场域”。这正是宝可梦中心出张所的魅力与优势所在。
 - type: image
-  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/002.jpg
+  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/002.webp
   alt: 大型购物中心多层环形中庭内高悬着的巨型皮卡丘笑脸气球实拍，下方可见扶梯与各楼层护栏
   caption: "巨大的皮卡丘气球"
   caption_original: "巨大なピカチュウバルーン"
 - original: さらに、店内には2025年10月発売のゲーム最新作『Pokémon LEGENDS Z-A』で登場するポケモンの装飾も施しました。「ポケモンセンターと同じ雰囲気で気分が上がった」「ゲームの発売日がさらに楽しみになった」などの声がお客さまから寄せられ、商業施設にとっても集客のきっかけになっています。
   translation: 此外，店内还布置了2025年10月发售的游戏新作《Pokémon LEGENDS Z-A》中登场的宝可梦装饰。顾客纷纷反馈“和宝可梦中心一样的氛围让人兴致高涨”“更加期待游戏发售了”，对商业设施而言也成了吸引客流的契机。
 - type: image
-  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/003.jpg
+  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/003.webp
   alt: 永旺梦乐城水户内原“宝可梦中心出张所”店内实拍：货架摆满伊布、皮卡丘等宝可梦毛绒玩偶，墙面与天花板点缀着《Pokémon LEGENDS Z-A》相关宝可梦立绘与皮卡丘吊饰
   caption: "永旺梦乐城水户内原“宝可梦中心出张所”的店内景象"
   caption_original: "イオンモール水戸内原で開催されたポケモンセンター出張所の様子"
@@ -99,7 +99,7 @@ parallel_items:
   translation: "此外，2025年夏季举办的“宝可梦中心东北出张所”，以宝可梦中心东北重装开业为起点，开展了用宝可梦串联东北6县的企划。身着象征东北地区六大代表性祭典服饰的皮卡丘相继亮相，不仅在粉丝间广受好评，也在当地居民中引发热议。"
   note: 宝可梦中心东北是位于宫城县仙台市的常设门店。
 - type: image
-  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/004.jpg
+  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/004.webp
   alt: 东北六大祭典主题皮卡丘拍照打卡区实拍：印有精灵球灯笼与烟花的深蓝祭典幕布前，红色展台上错落立着六块身着仙台七夕、青森睡魔、秋田竿灯等东北代表祭典服饰的皮卡丘立牌
   caption: "以东北地区代表性祭典为灵感的皮卡丘服饰拍照点"
   caption_original: "東北地方を代表するお祭りをイメージした衣装のピカチュウのフォトスポット"
@@ -111,7 +111,7 @@ parallel_items:
   translation: "入驻长崎体育场城时，店铺与贝内克斯恐龙博物馆举办的企划展“宝可梦化石博物馆”联动，精心布置了“长崎未来应援宝可梦”电龙的等身大模型以及铺满整面墙的装饰。"
   note: 贝内克斯恐龙博物馆（长崎市恐龙博物馆）位于长崎县长崎市。
 - type: image
-  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/005.jpg
+  image: /assets/img/interviews/2026-02-24-corporate-topic-50-pokemon-center-pop-up-store-nationwide/005.webp
   alt: 长崎体育场城北馆“宝可梦中心出张所”建筑外立面实拍：一二层转角落地玻璃幕墙铺满巨幅皮卡丘、电龙、菊草叶、暖暖猪、小锯鳄等宝可梦彩绘贴膜与活动日期标牌
 - type: heading
   level: 2

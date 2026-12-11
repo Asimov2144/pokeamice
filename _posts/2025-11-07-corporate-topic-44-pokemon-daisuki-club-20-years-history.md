@@ -19,7 +19,7 @@ interview_id: PKMN-1091
 organization: 株式会社宝可梦
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/000.jpg
+hero_image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 地方振兴
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/000.jpg
+  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/000.webp
   alt: 初代任天堂Game Boy掌机特写：黑白点阵屏幕上正显示《宝可梦 红·绿》中宝可梦爱好者俱乐部室内的场景，对话框写着“我就是宝可梦爱好者俱乐部的会长！”
 - type: heading
   level: 2
@@ -56,14 +56,14 @@ parallel_items:
 - original: ポケモンを愛する人々が集まる「ポケモンだいすきクラブ」。これは、1996年発売のビデオゲーム『ポケットモンスター 赤・緑』からゲームに出てくるコミュニティです。
   translation: 热爱宝可梦的人们汇聚于“宝可梦爱好者俱乐部”——它最早是1996年发售的电子游戏《宝可梦 红·绿》中登场的虚拟社群。
 - type: image
-  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/001.jpg
+  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/001.webp
   alt: 《宝可梦 红·绿》游戏画面截图：主角立于枯叶市宝可梦爱好者俱乐部建筑门前的告示牌旁，对话框显示“这里是宝可梦爱好者俱乐部，喜欢宝可梦的人一律欢迎！”
 - original: 初登場から約8年後の2004年。ポケモンの公式ファンクラブとして、現実世界にも「ポケモンだいすきクラブ（以下、だいすきクラブ）」が誕生しました。
   translation: 首次登场约8年后的2004年，作为宝可梦官方粉丝俱乐部，现实世界中的“宝可梦爱好者俱乐部”（以下简称“爱好者俱乐部”）正式诞生。
 - original: ゲームから飛び出しただいすきクラブは、ポケモンの関連商品を買ってポイントを貯めるWebサイトからスタート。同年末からは、会員制の子ども向けファンコミュニティとして運営を始めます。
   translation: 走出游戏的爱好者俱乐部，最初是一个通过购买宝可梦相关商品攒积分的网站；同年年底起，转型为面向儿童的会员制粉丝社区。
 - type: image
-  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/002.jpg
+  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/002.webp
   alt: 2004年底改版后的“宝可梦爱好者俱乐部”粉丝社区主页截图：页面中央聚集皮卡丘、果然翁、火稚鸡、六尾等宝可梦，右侧设有显示会员昵称与积分的会员卡状态栏
   caption: "改版为粉丝社区网站的“宝可梦爱好者俱乐部”主页"
   caption_original: "ファンコミュニティサイトとしてリニューアルした「ポケモンだいすきクラブ」ホームページ"
@@ -82,7 +82,7 @@ parallel_items:
 - original: 代表例が、夏季限定でインターネット上に開設していた「ポケモンだいすきクラブ 夏休み大作戦！（以下、夏休み大作戦）」です。夏休み中の子どもたちに向け、ミニゲームや、その結果に準じて応募できるプレゼント企画などを用意しました。
   translation: 最具代表性的便是夏季限定开设的线上企划“宝可梦爱好者俱乐部 暑假大作战！”（以下简称“暑假大作战”），为放暑假的孩子们准备了迷你游戏，以及可依据游玩成绩参与抽奖的赠礼活动。
 - type: image
-  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/003.jpg
+  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/003.webp
   alt: “宝可梦爱好者俱乐部 暑假大作战！2005”夏季限定网页截图：海岛地图四周绘有梦幻、雷吉洛克、雷吉艾斯、雷吉斯奇鲁、拉帝欧斯、拉帝亚斯与皮卡丘等宝可梦，底部展示奖品应募入口
 - original: ミニゲーム結果のランキングがリアルタイムで更新されたり、簡単なチャットができたり。夏休み大作戦では、会員同士のコミュニケーションをうながす仕組みを採用しました。
   translation: 迷你游戏的成绩排行榜实时更新，还支持简单的在线聊天。“暑假大作战”引入了诸多促进会员间互动交流的机制。
@@ -93,7 +93,7 @@ parallel_items:
 - original: たとえば、会員から願いごとを募り、選ばれた願いを叶える七夕の特別企画「ジラーチに願いを…」。スタッフがポケモンたちと一緒に子どもたちのもとへ実際に足を運び、夢を実現するお手伝いをしました。
   translation: 例如面向会员征集心愿、为幸运儿圆梦的七夕特别企划“向基拉祈许愿……”，工作人员会带着宝可梦们亲自奔赴孩子身边，帮他们实现梦想。
 - type: image
-  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/004.jpg
+  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/004.webp
   alt: 七夕特别企划“向基拉祈许愿……”活动页面截图：深蓝星空背景上绘有基拉祈插画，星形气泡中列举着“想要《宝可梦 黑·白》”“想做宝可梦玩具”“想学会游25米”等儿童愿望示例
   caption: "由许愿宝可梦基拉祈为孩子们实现心愿的特别企划"
   caption_original: "ねがいごとポケモンのジラーチが、子どもたちの願いを叶える特別企画"
@@ -106,7 +106,7 @@ parallel_items:
 - original: それから時は過ぎ、一家に一台のパソコンから、一人に一台のスマートフォンが広まる時代へと移り変わります。この流れに沿って2012年、だいすきクラブはサイトを大幅リニューアル。クローズドな会員制を廃止し、誰でもアクセスできるオープンサイトに一新しました。
   translation: 随着时光推移，社会从“一家一台电脑”迈入了“一人一部智能手机”的时代。顺应这一变迁，2012年爱好者俱乐部迎来大幅改版，废除封闭的会员制，焕新为任何人都能自由访问的开放式网站。
 - type: image
-  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/005.jpg
+  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/005.webp
   alt: 2012年改版后的“宝可梦爱好者俱乐部”开放式网站截图：采用清爽的蓝白横向滚动卡片式排版，集中展示《宝可梦 黑2·白2》、盖诺赛克特、凯路迪欧与宝可梦卡牌等专题卡片
   caption: "为便于移动设备浏览而采用横向滚动的杂志风设计，从官方粉丝俱乐部转型为更接近自有媒体的平台"
   caption_original: "モバイルデバイスで読みやすいよう、横スクロールの雑誌風デザインに。公式ファンクラブから、オウンドメディアに近い存在へ"
@@ -130,7 +130,7 @@ parallel_items:
 - original: これを契機に、ヤドンと香川県がつながることに。そして2018年に開催されたのが、だいすきクラブが2014年に公開した特集ページ「ヤドンパラダイス」とのコラボ企画「ヤドンパラダイス in 香川」です。同年12月には、ヤドンが「うどん県PR団」に任命されました。
   translation: 以此为契机，呆呆兽与香川县结下了不解之缘。2018年，结合爱好者俱乐部2014年推出的专题页面“呆呆兽天堂”，当地举办了联动企划“呆呆兽天堂 in 香川”；同年12月，呆呆兽正式获任“乌冬县宣传队”成员。
 - type: image
-  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/007.jpg
+  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/007.webp
   alt: “呆呆兽天堂”专题网站主页截图：两株棕榈树间趴着神情悠闲的呆呆兽，下方以粉色大字展示原创曲“呆呆兽之歌”及四格漫画、小游戏等栏目入口
   caption: "聚焦呆呆兽的专题页面，除制作原创歌曲外，还收录了四格漫画与小游戏等内容"
   caption_original: "ヤドンにフォーカスした特集ページ。オリジナルソングの制作をはじめ、4コマ漫画やミニゲームなども"
@@ -147,7 +147,7 @@ parallel_items:
 - original: 北海道、岩手県、宮城県、福島県、福井県、三重県、鳥取県、香川県、高知県、長崎県、宮崎県、沖縄県
   translation: ※注：北海道、岩手县、宫城县、福岛县、福井县、三重县、鸟取县、香川县、高知县、长崎县、宫崎县、冲绳县。
 - type: image
-  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/008.jpg
+  image: /assets/img/interviews/2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history/008.webp
   alt: “宝可梦地方应援”各地应援宝可梦人偶大合影：红白双层舞台前排依次站着阿罗拉椰蛋树、水水獭、拉普拉斯、吉利蛋与快龙，后排汇聚六尾、穿山鼠、电龙、呆呆兽、小拳石等各道县代表
 - original: 「2004年に現実世界に登場しただいすきクラブは、私たちにとってとても大切なもの。時代が変わっても、ポケモンとファンをつなぐ原点として残していきたいですね」
   translation: “2004年在现实世界诞生的爱好者俱乐部，对我们而言无比珍贵。即便时代变迁，我们也希望将它作为连接宝可梦与粉丝的原点延续下去。”

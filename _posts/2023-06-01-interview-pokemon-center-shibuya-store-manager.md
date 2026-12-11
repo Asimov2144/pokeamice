@@ -33,7 +33,7 @@ source_kind: official_interview
 interviewer: 株式会社宝可梦中心 招聘团队
 interviewee: S.O（宝可梦中心涩谷店长）
 organization: 株式会社ポケモンセンター / 株式会社ポケモン
-hero_image: /assets/img/interviews/pokemoncenter-02/img_mainB1cLK4jB.jpg
+hero_image: /assets/img/interviews/pokemoncenter-02/img_mainB1cLK4jB.webp
 source:
   title: ポケモンセンターシブヤ店長 S.O｜株式会社ポケモンセンター 採用サイト
   url: https://recruit.pokemon.co.jp/pokemoncenter/interview/02/
@@ -53,7 +53,7 @@ topics:
 - 海外拓展
 parallel_items:
 - type: image
-  image: /assets/img/interviews/pokemoncenter-02/img_mainB1cLK4jB.jpg
+  image: /assets/img/interviews/pokemoncenter-02/img_mainB1cLK4jB.webp
   caption: 宝可梦中心涩谷（Pokémon Center SHIBUYA）店长 S.O
   alt: 身穿白色短袖制服衬衫、系紫色领带的宝可梦中心涩谷店长 S.O 在店内展墙前边做手势边交谈
 - type: heading

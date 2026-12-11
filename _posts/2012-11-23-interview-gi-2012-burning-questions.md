@@ -50,14 +50,14 @@ topics:
 - 海外媒体专访
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.jpg
+  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.webp
   alt: 《宝可梦 蓝》与《宝可梦 红》美版游戏包装封面
 - original: What’s really going in inside of a Pokéball? Can humans eat Rare Candy? Is everyone in the world of Pokémon a vegetarian? We asked Pokémon Black and White 2’s director and producer all the questions you’ve always wanted the answers to.
   translation: 精灵球里面究竟是什么样子？人类能吃神奇糖果吗？宝可梦世界的人类都是素食者吗？我们向《宝可梦 黑2·白2》的总监与制作人抛出了那些大家一直想求个答案的问题。
 - original: Takao Unno has been with Gamefreak for a decade. Typically, he serves as art director, but for Black and White 2, he is the overall director. Junichi Masuda (pictured below) has been with Gamefreak since the company’s inception, and he is the producer on Black and White 2.
   translation: 海野隆雄已在 GAME FREAK 任职十年。他平时担任美术总监，而在《宝可梦 黑2·白2》中出任总控总监。增田顺一（见下图）自公司创立伊始便效力于 GAME FREAK，担任《宝可梦 黑2·白2》制作人。
 - type: image
-  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/002.jpg
+  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/002.webp
   alt: 《宝可梦 黑2·白2》制作人增田顺一肖像
 - original: What exactly happens inside of a Pokéball? Is there a home in there? Is there food in there? And can humans go in a Pokéball?
   role: question
@@ -131,7 +131,7 @@ parallel_items:
   hidden: true
   translation: （原文分页导语：继续阅读，了解电视动画如何与游戏衔接，以及住在世界另一端的训练家会怎样。）
 - type: image
-  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/003.jpg
+  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/003.webp
   alt: 《宝可梦 金》与《宝可梦 银》美版游戏包装封面
 - original: So, there isn’t war in the world of Pokémon where armies of Pokémon are fighting for the ideals of their leaders?
   role: question

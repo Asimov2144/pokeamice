@@ -43,7 +43,7 @@ topics:
 - 线下活动
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2020-11-30-corporate-topic-04-harapeko-betbeter-ai-recycling/000.jpg
+  image: /assets/img/interviews/2020-11-30-corporate-topic-04-harapeko-betbeter-ai-recycling/000.webp
   alt: 张大嘴巴等待投入空瓶的紫色“贪吃臭泥”AI回收箱装置，旁侧放置着常规饮料分类回收箱
 - type: heading
   level: 2
@@ -68,7 +68,7 @@ parallel_items:
 - original: 2019年7月には、この企画に賛同した日本コカ・コーラ社員が米国本社主催の社内ハッカソンに応募。これをきっかけに、3社有志の共同プロジェクトがスタートしました。2020年11月に初めて東京、池袋のサンシャインシティに設置され、以降は各地への設置を検討しています。
   translation: 2019年7月，赞同该构想的日本可口可乐员工将其申报至美国总部主办的内部黑客松，由此促成了三家公司志愿团队的联合项目。该装置于2020年11月首次投放于东京池袋阳光城，此后正计划逐步推广至更多地区。
 - type: image
-  image: /assets/img/interviews/2020-11-30-corporate-topic-04-harapeko-betbeter-ai-recycling/001.jpg
+  image: /assets/img/interviews/2020-11-30-corporate-topic-04-harapeko-betbeter-ai-recycling/001.webp
   alt: 三家公司志愿成员围坐在会议室长桌旁讨论方案，桌上摆着笔记本电脑、纸板回收箱模型与小型臭泥手办
 - type: heading
   level: 2

@@ -95,7 +95,7 @@ parallel_items:
   translation: 「キャラクターデザインだけでなく、ゲームそのものの設計にも関わってくるんです。『ポケットモンスター』は、そのタイトルどおり、モンスター同士が戦うゲームです。当時は、モンスターなんだからいかつい見た目にすべきだと思っていたんですが、途中で『かわいいのも欲しいな』と思うようになったんです。当時は社内のデザイナーも少なくて、ほとんど僕が手がけていたんですが、男性の視点でデザインしていたので、かわいいポケモンを作ろうとは考えていなかったんです。それで、西田さんをはじめとする女性のスタッフにも参加してもらうことにしたんです」
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_early_sprites.jpg
+  image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_early_sprites.webp
 - speaker: 聞き手
   original: What was the reason behind why you wanted not only tough Pokémon but cute ones as well?
   translation: いかついポケモンだけでなく、かわいいポケモンも欲しいと思われたのは、なぜだったのでしょうか。
@@ -271,7 +271,7 @@ parallel_items:
   original: “I just loved Pikachu so much…”
   translation: 「僕は、ピカチュウが本当に大好きだったんです……」
 - type: image
-  image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_daifuku_concept.jpg
+  image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_daifuku_concept.webp
 - speaker: ''
   original: Seen here are a New Year's card and its original artwork from prior to the 1996 release of Pokémon Red and Pokémon Green. The design for Pikachu is slightly different.
   translation: ここに写っているのは、1996年の『ポケットモンスター 赤・緑』発売前に作られた年賀状と、その原画です。ピカチュウのデザインが、今とは少し違っています。

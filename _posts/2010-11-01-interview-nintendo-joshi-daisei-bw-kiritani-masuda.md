@@ -11,7 +11,7 @@ outlet: 任天堂官网特别企划 (Nintendo Official)
 outlet_url: https://web.archive.org/web/20101227010653/http://www.nintendo.co.jp/ds/interview/irbj/sp/index.html
 original_lang: ja
 era_skin: '2010'
-featured_image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/masuda_and_sugimori.jpg
+featured_image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/masuda_and_sugimori.webp
 description: 任天堂官网特别企划，由社长岩田聪促成，现役女大学生兼演员桐谷美玲造访宝可梦中心TOKYO，专访《宝可梦 黑·白》总监增田顺一与美术总监杉森建。双方围绕N与“解放宝可梦”的主题构思、17人团队赴动物园取材设计全数新宝可梦、最初的伙伴（藤藤蛇、水水獭、暖暖猪）的区域意象与“扇太刀”由来展开对谈，并在现场手持DSi实机演示C装置的瞬间交错日志、连入与即时通讯器涂鸦功能。
 categories:
 - 开发者访谈
@@ -67,7 +67,7 @@ parallel_items:
   original: 第1回：女子大生が訊く――桐谷美玲さんの『ポケモン』歴
   translation: "第1回：女大学生问——桐谷美玲小姐的《宝可梦》经历"
 - type: image
-  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/masuda_and_sugimori.jpg
+  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/masuda_and_sugimori.webp
   caption: 受访者：增田顺一（左，《宝可梦 黑·白》总监）与杉森建（右，《宝可梦 黑·白》美术总监）
   alt: 增田顺一与杉森建
 - speaker: 桐谷美玲
@@ -91,7 +91,7 @@ parallel_items:
   original: はい。小学生のときからやっていて、 今まで『赤・緑』、『青』、『ピカチュウ』、 『金・銀』をやっていました。 あとはちょっと期間が空いちゃったんですけど、 『ソウルシルバー』もやって、 今は『ポケモンホワイト』をやっています。
   translation: "是的。我从小学时就开始玩了，之前玩过《红·绿》《蓝》《皮卡丘》和《金·银》。后来中间空了一阵子，不过也玩了《魂银》，现在正在玩《宝可梦 白》。"
 - type: image
-  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/rby_boxes.jpg
+  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/rby_boxes.webp
   caption: 桐谷美玲童年时期玩过的GB版《宝可梦 红·绿·蓝·皮卡丘》与《金·银》
   alt: 初代与二代卡带盒
 - speaker: 增田顺一
@@ -224,7 +224,7 @@ parallel_items:
   original: 第4回：好きなポケモンは？
   translation: "第4回：喜欢的宝可梦是？"
 - type: image
-  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/oshawott.png
+  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/oshawott.webp
   caption: 桐谷美玲的最爱——水属性最初的伙伴“水水獭”（ミジュマル / Oshawott）
   alt: 水水獭官方立绘
 - speaker: 杉森建
@@ -297,7 +297,7 @@ parallel_items:
   original: 今は、 ピチュー ですねぇ。 最近は ビクティニ とか。 やっぱり苦労した子がかわいいんです。 ピチューは一生懸命、悩んで悩んでつくったんですよ。 ピカチュウの進化前なので、 ピカチュウのようにかわいく、でもピカチュウではなく・・・ っていうのがすごく難しくて。 杉森さんが悩んでいるのをずっと横で見ていたので、 少しずつ自分のなかで思い入れができてくるというか。 ビクティニは女性スタッフに描いてもらったんですけど、 “男性が考えるかわいさ”ではなく“女性が考えるかわいさ” にしてほしいと頼みました。これも悩んだんですよ。 男性から見たらあんまりかわいくなくても、 女性から見たら、かわいいってことはありますよね。
   translation: "现在喜欢的是皮丘吧，最近还有比克提尼。果然费尽心思的孩子最让人疼爱。皮丘当初真是绞尽脑汁做出来的。因为是皮卡丘的进化前形态，要像皮卡丘一样可爱，却又不能就是皮卡丘……这点太难拿捏了。我一直在旁边看着杉森先生发愁，不知不觉自己心里也就生出了感情。比克提尼则是请女性员工画的，我拜托她不要做成“男性眼中的可爱”，而是“女性眼中的可爱”。这只也让我们伤透了脑筋。有些东西在男性看来不算特别可爱，但在女性眼里就觉得很可爱，确实有这种情况吧。"
 - type: image
-  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/victini.png
+  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/victini.webp
   caption: 增田顺一倾注心血的幻之宝可梦“比克提尼”（ビクティニ / Victini）
   alt: 比克提尼官方立绘
 - speaker: 桐谷美玲
@@ -374,7 +374,7 @@ parallel_items:
   original: 第5回：おすすめの遊び方は？
   translation: "第5回：推荐的玩法是？"
 - type: image
-  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/bw_package_white.jpg
+  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/bw_package_white.webp
   caption: 桐谷美玲正在游玩的《宝可梦 白》游戏包装
   alt: 宝可梦白包装盒
 - speaker: 桐谷美玲
@@ -451,7 +451,7 @@ parallel_items:
   original: すごく大変です。同じポケモンでも 国によって呼ばれ方が違うものがあるんですが、 とくに伝説のポケモンである レシラム と ゼクロム は、 全世界共通でそのまま呼ばれても 問題のない名前にしたかったので 決めるのに今回も数カ月ほどかかりました。
   translation: "非常费劲。同一只宝可梦在不同国家的叫法往往不一样，尤其是传说的宝可梦莱希拉姆和捷克罗姆，我们希望能定成全世界直接通用也没问题的名字，所以这次也花了好几个月才敲定。"
 - type: image
-  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/reshiram.png
+  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/reshiram.webp
   caption: 追求全球发音通用的传说的宝可梦“莱希拉姆”（Reshiram）
   alt: 莱希拉姆官方立绘
 - speaker: 桐谷美玲
@@ -474,7 +474,7 @@ parallel_items:
   original: ツタージャは、“ツタのようなヘビ”なので“ツタージャ”。 じつは、全体的にツタージャとツタージャの進化形は、 ヨーロピアンな感じの名前にしたかったんです。
   translation: "藤藤蛇（Tsutarja）是“像藤蔓（Tsuta）一样的蛇（Ja）”，所以叫“藤藤蛇（Tsutarja）”。其实我们原本想把藤藤蛇和它的进化形整体取成带点欧洲风格的名字。"
 - type: image
-  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/snivy.png
+  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/snivy.webp
   caption: 带有欧洲风格气质的草属性最初的伙伴“藤藤蛇”（Tsutarja / Snivy）
   alt: 藤藤蛇官方立绘
 - speaker: 桐谷美玲
@@ -568,7 +568,7 @@ parallel_items:
   original: ポカブは、中国とかアジアをイメージしています。 最終進化は三国志の武将みたいにしようということで、 恰幅（かっぷく）がいいヤツになるんですよ。
   translation: "暖暖猪是以中国和亚洲为意象设计的。因为想让它的最终进化像《三国志》的武将一样，所以成了体格魁梧的家伙。"
 - type: image
-  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/tepig.png
+  image: /assets/img/interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda/tepig.webp
   caption: 以中国与亚洲及三国武将为意象的火属性最初的伙伴“暖暖猪”（Tepig）
   alt: 暖暖猪官方立绘
 - speaker: 桐谷美玲

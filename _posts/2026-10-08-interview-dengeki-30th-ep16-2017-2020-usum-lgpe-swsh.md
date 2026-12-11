@@ -84,7 +84,7 @@ parallel_items:
 - original: さらに、9月22日にはSwitchで初となるポケモンのゲーム『ポッ拳　POKKÉN TOURNAMENT DX』が発売。そして同日に、3DSバーチャルコンソール版『金・銀』の配信が開始されるという情報も発表されました。
   translation: 同时公布的还有：9月22日发售Switch首款宝可梦游戏《宝可拳 POKKÉN TOURNAMENT DX》，以及同日配信3DS虚拟主机版《金·银》。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/002.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/002.webp
   alt: Pokémon Direct 2017.6.6直面会四张画面拼图
   caption: ▲“Pokémon Direct 2017.6.6”直面会画面，节选自当时报道中的4张。
   caption_original: ▲“Pokémon Direct 2017.6.6”からの画像。当時の記事より4枚ピックアップ。
@@ -104,7 +104,7 @@ parallel_items:
 - original: 本作は、アニメ『ポケットモンスター』サトシとピカチュウの出会いと旅立ちの物語をベースにしたオリジナルストーリーとなっており、映画公開時期に放送されているテレビアニメとリンクするこれまでの劇場版とは一線を画し、20周年にふさわしい作品となっています。
   translation: 本作以动画《宝可梦》中小智与皮卡丘的相遇与启程为蓝本创作原创故事，一改往年剧场版与同期电视动画联动的模式，堪称不负20周年的诚意之作。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/004.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/004.webp
   alt: 《剧场版宝可梦 就决定是你了！》场刊、预售特典皮卡丘挂件、Ga-Olé卡盘与集章卡
   caption: ▲《剧场版宝可梦 就决定是你了！》场刊、预售特典皮卡丘挂件、入场特典Ga-Olé卡盘与集章卡。
   caption_original: ▲『劇場版ポケットモンスター キミにきめた!』パンフレット、前売り特典ピカチュウストラップ、入場特典ガオーレディスク、スタンプシート。
@@ -126,7 +126,7 @@ parallel_items:
 - original: このほか、2017年には世界一高くはねるコイキングを育てるという、一風変わったスマホタイトル『はねろコイキング』も配信されています。
   translation: 除此之外，2017年还推出了一款画风清奇的手机游戏《跳跃吧！鲤鱼王》，目标竟是培育出跳得世界第一高的鲤鱼王。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/006.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/006.webp
   alt: 《跳跃吧！鲤鱼王》三张游戏实机画面拼图
   caption: ▲《跳跃吧！鲤鱼王》游戏画面，节选自当时报道（并排3张）。
   caption_original: ▲『はねろコイキング』ゲーム画像。当時の記事より抜粋（3枚並べています）。
@@ -139,7 +139,7 @@ parallel_items:
 - original: そして3月23日には、ニンテンドー3DS『名探偵ピカチュウ』が発売。
   translation: 3月23日，任天堂3DS游戏《名侦探皮卡丘》正式发售。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/007.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/007.webp
   alt: 3DS《名侦探皮卡丘》卡带、包装盒、橡胶钥匙扣与宝可梦中心特典绘本
   caption: ▲《名侦探皮卡丘》卡带、包装盒、早期购入特典橡胶钥匙扣及宝可梦中心早期购入特典故事绘本。
   caption_original: ▲『名探偵ピカチュウ』ソフト、パッケージ、早期購入特典ラバーキーホルダー、ポケモンセンター早期購入特典ストーリーブック。
@@ -162,7 +162,7 @@ parallel_items:
 - original: Switch専用ダウンロード版が即日配信開始され、iOS/Android版が6月末に配信開始されることになりました。
   translation: Switch下载版于发布会当日即刻上线，iOS／Android版则在6月底跟进。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/008.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/008.webp
   alt: 《宝可梦探险寻宝》官方宣传图与实机画面四张拼图
   caption: ▲《宝可梦探险寻宝》视觉图与游戏画面，节选自当时报道（并排4张）。
   caption_original: ▲『ポケモンクエスト』ビジュアル画像＆ゲーム画像。当時の記事より抜粋（4枚並べています）。
@@ -178,7 +178,7 @@ parallel_items:
 - original: 前作からつづいて、放映中のテレビアニメシリーズとはリンクしないオリジナルストーリーとなっており、劇場版第2作『劇場版ポケットモンスター 幻のポケモン ルギア爆誕』以来となるルギアが登場。さらに、幻のポケモンとしてゼラオラが初登場し、映画館のスクリーンから配信され『ウルトラサン・ウルトラムーン』で受け取ることができました。
   translation: 本作延续前作路线，讲述独立于同期电视动画的原创故事，不仅迎来第2部剧场版《幻之宝可梦 洛奇亚爆诞》以来久违登场的洛奇亚，还首度公开了幻之宝可梦捷拉奥拉，观众可在影院银幕将其领入《究极之日·究极之月》。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/010.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/010.webp
   alt: 影院银幕配发的捷拉奥拉游戏截图，初训家名风来城、贵重球装
   caption: ▲从影院银幕领取的捷拉奥拉。初训家名：风来城、IDNo.180713，装在贵重球中。
   caption_original: ▲スクリーンから受けとったゼラオラ。おや名：フウラシティ IDNo.180713、プレシャスボール入り。
@@ -237,7 +237,7 @@ parallel_items:
 - original: つづく8月29日には、ポケモンとディー・エヌ・エーの共同プロジェクトとなるiOS/Androidアプリ『ポケモンマスターズ』（現『ポケモンマスターズEX』）の配信を開始。
   translation: 紧接着8月29日，由宝可梦公司与DeNA联合打造的iOS／Android手游《宝可梦大师》（现《宝可梦大师 EX》）正式上线。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/014.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/014.webp
   alt: 《宝可梦大师》三张实机游戏画面拼图
   caption: ▲《宝可梦大师》游戏画面，节选自当时报道（并排3张）。
   caption_original: ▲『ポケモンマスターズ』ゲーム画面。当時の記事より抜粋（写真3枚並べています）。
@@ -246,7 +246,7 @@ parallel_items:
 - original: そして……11月15日。第8世代となるシリーズ完全新規 Nintendo Switch専用タイトル『ポケットモンスター ソード・シールド』が発売。
   translation: 终于来到11月15日，第8世代完全新作、Nintendo Switch专用游戏《宝可梦 剑·盾》正式发售。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/015.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/015.webp
   alt: 《宝可梦 剑·盾》双版本包装盒、卡带、附带折页与双版本特装外盒
   caption: ▲《剑·盾》包装盒、卡带、附带折页以及双版本特装盒。
   caption_original: ▲『ソード・シールド』パッケージ、ソフト、付属リーフレット類。ダブルパック特装ボックス。
@@ -295,7 +295,7 @@ parallel_items:
 - original: さらに6月24日。Switch／iOS／Android用パズルゲーム『Pokémon Café Mix（ポケモンカフェミックス）』（現『ようこそ！ポケモンカフェ ～まぜまぜパズル～』）の配信を開始しています。
   translation: 随后的6月24日，登陆Switch／iOS／Android的益智游戏《Pokémon Café Mix》（现《欢迎光临！宝可梦咖啡店 ～拌拌拼图～》）开启运营。
 - type: image
-  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/018.jpg
+  image: /assets/img/interviews/2026-10-08-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/018.webp
   alt: 《欢迎光临！宝可梦咖啡店 ～拌拌拼图～》官方视觉图与游戏画面
   caption: ▲本作现已升级更名为《欢迎光临！宝可梦咖啡店 ～拌拌拼图～》，至今仍可游玩。
   caption_original: ▲現在はアップデートされ『ようこそ！ポケモンカフェ ～まぜまぜパズル～』として遊ぶことができます。

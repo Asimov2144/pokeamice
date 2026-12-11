@@ -37,7 +37,7 @@ parallel_items:
   translation: というのも昨日、僕は任天堂のオフィスへ赴き、ゲームフリークのディレクターである増田順一氏と、ゲームデザイナーの河内丸武史氏に話を聞いたのだ。増田氏は同社の創業当初から在籍しており、初代『ポケットモンスター』のRPG制作に携わってきた人物である。僕が人生の何百時間（いや何千時間？）をポケモンに費やしてしまった大きな理由の一つが、彼なのだ。河内丸氏も長年にわたってポケモンのゲーム作りに貢献してきた人物であり、（来週いよいよ発売となる！）『ポケットモンスター プラチナ』ではスポットライトを浴びている。僕は2人に『プラチナ』のこと、素粒子物理学のこと、ポケモンという現象、シリーズの意外な奥深さ、今後のポケモン作品、そして増田氏が橋に魅せられている理由について尋ねた。さらに僕はすっかりファンになってしまい、持っていたポケモングッズにサインをお願いしたり、ポケモンのおもちゃと一緒に写真を撮ってもらったりまでした。以下が、ゲームフリークから来たこの素晴らしいお二人へのインタビューだ。
   role: question
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.webp
   caption: 発売を控えた北米版『ポケットモンスター プラチナ』のパッケージを手にポーズを取る増田順一（左）と河内丸武史（右）（撮影：Raymond Padilla / G4TV）
 - speaker: G4記者
   original: Pokemon Platinum's concept is based on some heady things like Einstein's theory of relativity, matter, and antimatter. Would you kindly expand on that for the G4 audience?
@@ -48,7 +48,7 @@ parallel_items:
   translation: 『プラチナ』の方向性を決めたのは僕なんです。増田さんが僕のところにやってきて、ギラティナというポケモンの元のコンセプトを説明してくれたんですよ。反物質というのは、そこにあるけれど目には見えないものだと話してくれました。増田さんはデザインを進めるためのキーコンセプトをたくさん提示してくれて——物質、反物質、アインシュタインの相対性理論といったものです。それらのコンセプトを、ビジュアル面でも、プレイヤーに二極性を感じさせるような仕掛けを実装するという意味でも、ポケモンのゲームとして形にするのが僕の仕事でした。素粒子物理学にはCP対称性の破れという概念があって、これが物質と反物質の関係性を説明するのに役立つんです。その関係は二極的なんですね。実際のところ、反物質というのはすごくすごく壊れやすいものです。このコンセプトが、『プラチナ』の「やぶれた世界」を考えるうえで大きな比重を占めているんですよ。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/001.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/001.webp
 - speaker: G4記者
   original: How are some of these concepts realized? What will gamers see and feel when they're in Distortion World?
   translation: そうしたコンセプトはどのように実現されているのでしょうか？プレイヤーが「やぶれた世界」に入ったとき、何を見て、何を感じるのでしょうか？
@@ -66,10 +66,10 @@ parallel_items:
   translation: バトルフロンティアでのバトルは、ストーリー中で行うバトルとは全然違うものなんです。ルールが違いますし、使う戦略も変わってきます。ポケモンの育て方も変えたくなると思いますよ。バトルフロンティアのトレーナーたちに立ち向かうには、ポケモンとその技についての幅広い知識が必要になります。ストーリーを遊ぶときは、基本的に一人でプレイしてゲームをクリアしていきますよね。でもバトルフロンティアでは、友達や兄弟、親や子どもと一緒に遊べるんです。家族や友達が使える戦略について語り合えるように、コミュニケーションのきっかけを作りたかったんですよ。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/02_photo_2.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/02_photo_2.webp
   caption: 任天堂オブアメリカのオフィスで『ポケットモンスター プラチナ』の公式ポスターを指さす増田順一と河内丸武史（撮影：Raymond Padilla / G4TV）
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/002.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/002.webp
 - speaker: G4記者
   original: Legendary Pokemon have been getting more powerful since gamers encountered Articuno, Moltres, and Zapdos in Kanto. Giratina, the cover Pokemon for Platinum, is ridiculously powerful. Arceus is like the god of all Pokemon. Will there be anything more powerful than Arceus in future games?
   translation: カントー地方でフリーザー、ファイヤー、サンダーに出会って以来、伝説のポケモンはどんどん強くなってきました。『プラチナ』のパッケージを飾るギラティナは、信じられないほど強力です。アルセウスはすべてのポケモンの神のような存在ですよね。今後の作品で、アルセウスより強いものは登場するのでしょうか？
@@ -147,7 +147,7 @@ parallel_items:
   translation: ぜひ『ポケットモンスター プラチナ』のバトルフロンティアを遊んでみてほしいですね。ストーリー中でもトレーナーや野生のポケモンとバトルはできますけど、バトルフロンティアはバトルを極めるための場所というか、バトルの奥深さを一番楽しめる場所なんです。さっき挙げていただいた個体値や努力値のように、バトルに向けてポケモンを育てる部分はゲームの中でもかなり複雑なところなんですが、その高いレベルのバトルを楽しんで、育てたポケモンの力を最大限に引き出すには、バトルフロンティアが一番いい場所だと思いますよ。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/03_photo_3.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/03_photo_3.webp
   caption: インタビュー用のテーブル前で笑顔を見せる増田順一。手元には北米版ニンテンドーDSとポケモングッズが置かれている（撮影：Raymond Padilla / G4TV）
 - speaker: G4記者
   original: Masuda-san, I read on your blog that you're excited to see the Golden Gate Bridge. Why are you fascinated with bridges?

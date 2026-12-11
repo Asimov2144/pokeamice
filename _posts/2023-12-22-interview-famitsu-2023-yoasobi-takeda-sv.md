@@ -24,7 +24,7 @@ source_kind: media_interview
 interviewer: Fami通
 interviewee: Ayase、ikura、武田绫乃
 translator: PokeAmice（人工校译）
-hero_image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/007.jpg
+hero_image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/007.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -97,10 +97,10 @@ parallel_items:
   speaker: ikura
   translation: 我也早就听说过合作的事，但没想到会是游戏《宝可梦》系列的《宝可梦 朱·紫》，所以真的非常高兴。我从没想过人生中会有机会和宝可梦携手合作！
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/001.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/001.webp
   alt: 武田绫乃在采访中面带笑容、双手微抬讲话，身着米白与橄榄黄拼接上衣配黑色长袖内搭，身后展架上摆满宝可梦玩偶
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/002.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/002.webp
   alt: YOASOBI 两人在白色会议桌前开怀微笑，左为身穿灰色千鸟格双排扣西装、扎着双马尾的 ikura，右为身穿深绿色外套的 Ayase，桌上摆有精灵球造型装饰与《你与雨后》小册子
 - original: とくに思い入れのある『ポケットモンスター』シリーズのタイトルや、ポケモンとの思い出をお聞かせください。
   role: question
@@ -158,7 +158,7 @@ parallel_items:
   speaker: Ayase
   translation: 我是梦幻。外观当然不用说，作为幻之宝可梦，它的存在本身也像梦一样，我很喜欢。
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/003.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/003.webp
   alt: 对谈室全景照，从左至右依次坐着武田绫乃、ikura 与 Ayase，背景是摆满宝可梦玩偶与“Pokémon”标志的整面展示墙，Ayase 与 ikura 正仰头望向展示架最顶端的梦幻玩偶
   caption: 看着展示架最顶端的梦幻玩偶感叹“不愧是顶点！”的 Ayase
 - original: ここからは今回のプロジェクトについてのお話になります。武田先生とYOASOBIさんの、お互いの今回の作品への印象をお伺いしてもよろしいでしょうか？
@@ -186,7 +186,7 @@ parallel_items:
   speaker: 武田绫乃
   translation: 还有，因为一直为这部小说研究妮莫，所以看MV时能伴随着音乐的起伏享受“原来妮莫是这样的表情”之类的发现，这点也很好。心情也高涨起来了。
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/004.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/004.webp
   alt: 《Biri-Biri》3DCG 音乐视频画面，身穿橘子学院制服的妮莫在岩壁背景前右手举起精灵球，露出自信微笑
 - original: YOASOBIのおふたりは武田先生の原作小説を読まれたときに、どのように感じられましたか。
   role: question
@@ -205,7 +205,7 @@ parallel_items:
   speaker: ikura
   translation: 是的。另外，对战是认真决胜负，但一起冒险也很开心！这种轻快感、对冒险的兴奋感我也意识到了。
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/005.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/005.webp
   alt: ikura 竖版采访单人照，身穿灰色千鸟格西装外套配黑色高领内搭，双手张开比画、笑容灿烂，前方桌上摆着红色精灵球装饰
 - original: 僕もそもそも『ポケモン S・V』のストーリー自体に、本当に感動したんですよ。めっちゃいいゲームだな、と。そして今回武田先生に書いていただいた小説を読むことで『ポケモン S・V』の物語をより楽しめるようになるのかなと個人的には感じました。
   role: answer
@@ -232,7 +232,7 @@ parallel_items:
   speaker: 武田绫乃
   translation: 游戏本身的故事已经很有趣，为了让它作为小说同样引人入胜，我写作时特别留意语感和“身处宝可梦世界的体验”，尽量把游戏里不太描写的普通人与宝可梦的日常、气味及触感融入文体。我反复摸索，心想如果能再现自己置身宝可梦世界时眼中所见的一切，就最理想了。
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/006.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/006.webp
   alt: 武田绫乃竖版采访单人照，双手合拢于胸前微笑面对镜头，身后展架上整齐摆放着皮卡丘等多只宝可梦玩偶
 - original: 先ほどikuraさんも仰っていましたが、バトルの描写の躍動感が素晴らしく、ポケモンバトルの魅力を文字で感じられました。バトルシーンの描写のこだわりについてお話をお聞かせください。
   role: question
@@ -255,7 +255,7 @@ parallel_items:
   speaker: 众人
   translation: （笑）
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/007.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/007.webp
   alt: 三人围坐于宝可梦玩偶展示墙前的对谈全景照：左侧武田绫乃正双手比画侃侃而谈，右侧的 ikura（中右）与 Ayase（最右）微笑倾听
 - original: 書いているときには、キャラクターが勝手に動いて話し出してくれるんです。とくに今回はネモという、すでに存在するキャラクターでしたので、自分の中で出てくるセリフが“ネモっぽい”のかどうか、試行錯誤をくり返しました。後半は自然にネモがしゃべるようになってきてくれて、テンポよく書けたと思います。監修していただくなかでもたくさんの発見があり、どんどん私の中のネモが育っていったのかなと。
   role: answer
@@ -294,13 +294,13 @@ parallel_items:
   speaker: Ayase
   translation: 是的，全都埋进去了。不过其实“赤青绿五颜六色”最初并没有这层打算，单纯是顺着音韵契合随口想出来的，但既然有了开头，干脆把其余作品也全塞进去，过程还挺费劲的（笑）。尤其是把“白金”（日语古读 shirogane）藏进“有趣之事沉睡其中”一句的手法非常隐蔽，本以为没人会察觉，结果几秒钟内就在社交平台和 YouTube 评论里被找出来了，吓了我一跳！
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/008.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/008.webp
   alt: 《Biri-Biri》MV 画面，霓虹渐变柔光中呈现安娜（左）与妮莫（右）并肩前行的剪影，背景浮现雄伟牙、下石鸟等巨大宝可梦剪影，下方配有对应“赤青绿五颜六色”一句的歌词字幕
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/009.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/009.webp
   alt: 《Biri-Biri》MV 3DCG 画面，短篇小说《你与雨后》主角安娜身着橘子学院制服、背着双肩包站在璀璨太晶结晶体前，面带微笑
 - type: image
-  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/010.jpg
+  image: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/010.webp
   alt: 《Biri-Biri》MV 画面，万花筒般的彩色太晶光芒中央浮现发光的白色精灵球图案，对应歌词中“苍天之下 跨越绿宝石之海”一幕
 - original: なんと、最初は想定されていなかったのですね。
   role: question

@@ -45,7 +45,7 @@ parallel_items:
 - original: 本作のディレクターを務める、株式会社ゲームフリーク 大森滋氏からの、『ポケットモンスター サン・ムーン』2つのソフトに込めた想いについて、コメントを紹介するぞ！
   translation: 下面为大家带来本作总监、株式会社GAME FREAK的大森滋关于《宝可梦 太阳·月亮》双版本所寄托的想法！
 - type: image
-  image: /assets/img/interviews/2016-09-06-interview-pokemoncojp-2016-ohmori-sm/001.png
+  image: /assets/img/interviews/2016-09-06-interview-pokemoncojp-2016-ohmori-sm/001.webp
   alt: 《宝可梦 太阳·月亮》总监大森滋佩戴黑框眼镜、身着深色衬衫在室内的半身肖像
   caption: 《宝可梦 太阳·月亮》总监大森滋（GAME FREAK）
 - type: heading
@@ -89,7 +89,7 @@ parallel_items:
   speaker: 大森滋
   translation: 对夜晚与黄昏表现的讲究——为了描绘阿罗拉地区丰饶的自然与优美的街景，我们在光影刻画上煞费苦心。无论是温柔环抱的月色，还是落日染红的海面，同一地点在不同时段都会呈现截然不同的风貌。即便是同一场事件，也有只在《太阳》或只在《月亮》中才能见到的自然景致，两相对照也别有一番乐趣。我们细致打磨，力求让玩家真切感受到仿佛置身阿罗拉地区的临场感与空气感。
 - type: image
-  image: /assets/img/interviews/2016-09-06-interview-pokemoncojp-2016-ohmori-sm/002.png
+  image: /assets/img/interviews/2016-09-06-interview-pokemoncojp-2016-ohmori-sm/002.webp
   alt: 《宝可梦 太阳·月亮》官网相关专题缩略图，展示阿罗拉地区同一座房屋在白天与夜晚的画面对比
   hidden: true
 - original: 2つの異なる

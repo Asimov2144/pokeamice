@@ -38,7 +38,7 @@ parallel_items:
 - type: image
   caption: Pokemon.com公式特集：ゲームフリークの6人のポケモンマスターたちの舞台裏に迫る（2010年3月31日）
   original_caption: Go Behind the Scenes with the Pokémon Masters at GAME FREAK, inc.! (Pokemon.com Official, March 31, 2010)
-  image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.jpg
+  image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.webp
 - speaker: Pokemon.com
   original: 'Meet the Pokémon developers and learn what goes into making such incredible games! Recently, we had the rare opportunity to discuss Pokémon HeartGold and SoulSilver Versions with some very knowledgable people: the developers at GAME FREAK, inc. The six developers took time out to provide some insight into topics surrounding the games.'
   translation: ポケモンの開発者たちに会い、これほど素晴らしいゲームがどのように作られているのかを学ぼう！ 先日、我々は非常に貴重な機会を得て、『ポケットモンスター ハートゴールド・ソウルシルバー』について、とても詳しい人物たち——ゲームフリークの開発スタッフに話を聞くことができた。6名の開発者が時間を割き、本作をめぐるさまざまな話題について見解を語ってくれたのである。
@@ -46,7 +46,7 @@ parallel_items:
 - type: image
   caption: ニンテンドーDS用ソフト『ポケットモンスター ハートゴールド』および『ポケットモンスター ソウルシルバー』北米版パッケージアートと、同梱されたポケウォーカー
   original_caption: Pokémon HeartGold and SoulSilver Versions box arts with bundled Pokéwalker
-  image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/boxart.png
+  image: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/boxart.webp
 - speaker: Pokemon.com
   original: It has been ten years since the original Pokémon Gold and Silver versions. What has changed in that time with regards to your approach to game design and what has remained the same?
   translation: オリジナルの『ポケットモンスター 金・銀』から10年が経ちました。その間で、ゲームデザインに対するアプローチにおいて何が変わり、そして何が変わらずに残っているのでしょうか？

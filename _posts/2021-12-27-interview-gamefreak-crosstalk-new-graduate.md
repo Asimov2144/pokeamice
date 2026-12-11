@@ -35,7 +35,7 @@ translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
 summary: GAME FREAK 六位年轻员工谈入职理由、新人培训和成长环境。有人因面试时策划的建议决定入职，有人想发挥 AI 研究专长，有人被 GEAR Project 吸引。培训后他们便被委以重要工作，涵盖机器学习应用于角色动作、UI 设计、《宝可梦 朱·紫》调试等。公司重视主动性，具备只要逻辑站得住脚即可踊跃提案的文化。
 dek: 入职理由、新人培训、成长环境，6位年轻员工坦率交谈。
-hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/mv.jpg
+hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -55,7 +55,7 @@ recruit:
   date_basis: 页面素材批次 ?20240213；Wayback 首见 2024-02-29，2022-10-15 的招聘首页还没有这一篇
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/mv.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/mv.webp
   alt: 6位 GAME FREAK 年轻员工在落地窗前并排站立微笑合影，从左至右依次为 I.F.、R.N.、K.K.、A.T.、R.S.、T.M.
 - type: profile
   speaker: I.F.
@@ -65,7 +65,7 @@ parallel_items:
   role: answer
   translation: 负责动画、物理模拟等基础开发。
   role_zh: 2022年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-if.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-if.webp
 - type: profile
   speaker: T.M.
   speaker_orig: T.M.
@@ -74,7 +74,7 @@ parallel_items:
   role: answer
   translation: 从事将机器学习应用于游戏开发的应用研究与开发。
   role_zh: 2022年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-tm.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-tm.webp
 - type: profile
   speaker: A.T.
   speaker_orig: A.T.
@@ -83,7 +83,7 @@ parallel_items:
   role: answer
   translation: 负责游戏的 UI 设计与资源编排制作。
   role_zh: 2023年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-at.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-at.webp
 - type: profile
   speaker: R.N.
   speaker_orig: R.N.
@@ -101,7 +101,7 @@ parallel_items:
   role: answer
   translation: 负责游戏企划、规格制定与实装推进。
   role_zh: 2022年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-rs.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-rs.webp
 - type: profile
   speaker: K.K.
   speaker_orig: K.K.
@@ -110,7 +110,7 @@ parallel_items:
   role: answer
   translation: 在人事与招聘部门主要负责应届生招聘。
   role_zh: 2022年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-kk.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/member-kk.webp
 - type: heading
   level: 3
   original: 『ポケモン』シリーズが好き。研究を活かしたい。ギアプロジェクトに興味あり。入社の理由はさまざま。
@@ -153,7 +153,7 @@ parallel_items:
 
     我从小就喜欢日本游戏，因此一直打算赴日留学并进入游戏行业工作。之所以选定 GAME FREAK，是因为要为《宝可梦》系列超过1000种角色全部制作动画的系统开发极具吸引力。每只宝可梦的外形和想表现的动作各不相同，我觉得极具挑战性，希望把自己的技术发挥在这里。'
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/img-01.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/img-01.webp
   alt: 5位年轻员工围坐在深色会议桌旁热切交谈，正面可见左起 I.F.、K.K.、R.S.，前景右侧为两名女员工侧影
 - type: heading
   level: 3
@@ -214,10 +214,10 @@ parallel_items:
 
     在 GAME FREAK，新人很早就能独当一面。我一入职便担任了策划岗应届生招聘的主负责人。虽然才第一年，但我已经一边向部长和总监请教，一边负责实习项目从策划到落地的全流程。居然能放手交给我这么多任务，和入职前的想象相比，算是一种令人惊喜的反差。'
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/img-02-01.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/img-02-01.webp
   alt: R.N.（左，手持超级球）、R.S.（中，戴眼镜、手持精灵球）与 T.M.（右，手持高级球）坐在绿植墙前的灰色沙发上围着圆桌微笑交谈
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/img-02-02.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/img-02-02.webp
   alt: T.M.（中左，穿米白色衬衫）与 A.T.（右，穿黑色长袖上衣）坐在落地窗旁的会议桌边微笑交流，前景左侧为 I.F. 与 R.S. 背影
 - type: heading
   level: 3
@@ -278,7 +278,7 @@ parallel_items:
 
     尊重员工的主动性，正是 GAME FREAK 的一大优点。只要逻辑站得住脚，这里就有鼓励大家踊跃提案的文化。我个人的目标是让 GAME FREAK 的人才招聘实力更上一层楼。对渴望迎接新挑战的人来说，GAME FREAK 是个非常好的地方。心里有想做之事的你，请一定来投递应聘吧。'
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/img-03.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-new-graduate/img-03.webp
   alt: 6位年轻员工围坐在落地窗旁的深色会议桌四周热烈交谈，左起依次为 I.F.、K.K.、R.S.、T.M.、A.T.、R.N.
 era_skin: '2019'
 ---

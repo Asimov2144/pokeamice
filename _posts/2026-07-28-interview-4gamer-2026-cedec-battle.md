@@ -35,7 +35,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://www.4gamer.net/games/897/G089789/20260728007/
-hero_image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/020.jpg
+hero_image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/020.webp
 summary: GAME FREAK 的宗像快与小幡敏宏在 CEDEC 2026 介绍宝可梦战斗系统的基础设计。该系统以 Section（区段）划分游戏逻辑，以 Event（事件）与 EventHandler（事件处理器）分离个别规格，在维持系列品质与一致性的同时兼顾持续扩展，并同样支撑起了《宝可梦传说 Z-A》的实时对战。
 entities:
   people:
@@ -61,7 +61,7 @@ parallel_items:
 - original: 小幡氏は2009年に入社し，「ポケットモンスター ブラック・ホワイト」からシリーズ開発に携わってきた。現在はプロジェクト横断で，バトルロジック関連データの保守・開発を担う
   translation: 小幡于 2009 年入职，自《宝可梦 黑·白》起投身系列开发。目前跨项目负责战斗逻辑相关数据的维护与开发。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/020.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/020.webp
   alt: CEDEC 2026 演讲封面幻灯片，左上角为 CEDEC 2026 徽标，右上角为 Co-CREATE 标语，标题为“支撑宝可梦对战进化的战斗系统基础设计与运用案例”，署名株式会社 GAME FREAK 研究开发部 宝可梦战斗系统 宗像快、小幡敏宏
   caption: 演讲封面：支撑宝可梦对战进化的战斗系统基础设计与运用案例
 - type: heading
@@ -71,7 +71,7 @@ parallel_items:
 - original: まず宗像氏は，ポケモンバトルの特徴を3つ挙げた。1つめは，バトルシステムが扱う設定データの多さだ。総数は2400種類を超え，新作のたびにポケモンや技などが合計200種類以上追加される。この膨大なデータがバトルの多様性を生む一方，品質の維持を難しくしている。
   translation: 首先，宗像列举了宝可梦对战的 3 个特征。第一是战斗系统处理的设定数据极其庞大：总数超过 2400 种，每推出一部新作还会合计追加 200 种以上的宝可梦与招式等。如此庞大的数据在造就对战多样性的同时，也加大了品质维护的难度。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/021.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/021.webp
   alt: 幻灯片“宝可梦对战介绍：宝可梦对战的特征”，列出三项特征：①设定数据庞大、战斗系统内处理的信息量也多；②被动技能（特性等）；③对战中的参数变化
   caption: 宝可梦对战的三大核心特征概览
   pair: start
@@ -97,7 +97,7 @@ parallel_items:
 - original: では，リザードンに道具「クラボのみ」を持たせ，ピカチュウに特性「せいでんき」を付与し，さらに天気を「晴れ」にすると，結果はどう変わるのか。
   translation: 那么，如果让喷火龙携带道具“樱子果”，给皮卡丘赋予特性“静电”，再把天气设为“晴天”，结果又会如何变化？
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/024.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/024.webp
   alt: 幻灯片“战斗系统的介绍”进阶条件示意图，顶部烈日图标表示天气“晴天”，左侧喷火龙携带红色树果“樱子果”，右侧皮卡丘标注特性“静电”，中央橙色箭头标注“火焰拳”
   caption: 进阶示例条件：天气“晴天”、喷火龙携带“樱子果”、皮卡丘拥有“静电”
 - original: 結果は大きく変わった。「晴れ」の効果でほのおタイプの技によるダメージが増え，ピカチュウの特性「せいでんき」が発動すると，攻撃したリザードンが「まひ」状態に陥る。続いて，持たせていた「クラボのみ」が発動し，その「まひ」を回復。同じ「ほのおのパンチ」でも，状況次第で複数の事象が連鎖していく。
@@ -105,7 +105,7 @@ parallel_items:
 - original: 小幡氏は，バトルシステムを，「だれが，何をする」という行動データを受け取り，特性や道具，天気などの状況を加味して，「なにが起こるか」を決める仕組みと定義した。
   translation: 小幡将战斗系统定义为：接收“谁、做什么”的行动数据，并综合考量特性、道具、天气等状况，决定“会发生什么”的机制。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/025.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/025.webp
   alt: 幻灯片“什么是战斗系统”案例拆解图，展示输入“喷火龙使出‘火焰拳’”经“事象计算”后依次输出伤害、灼伤、静电发动、麻痹、樱子果发动、麻痹回复六步连锁结果
   caption: 战斗系统的输入输出拆解：同一招式在不同状况下引发六步连锁事象
 - original: 実際のバトルでは，相手の行動やバフ・デバフも介入し，事象はさらに複雑になる。技・特性・道具はシリーズを重ねるごとに増えるうえ，過去に登場した仕様は後続タイトルでも同じ挙動を担保しなければならない。ポケモンシリーズのバトルロジックには，作品をまたいで品質と整合性を保つことが求められる。
@@ -119,13 +119,13 @@ parallel_items:
 - original: 大きな転機となったのが，2016年の「ポケットモンスター サン・ムーン」だ。バトルロイヤルの登場を皮切りに，従来の枠組みでは対応しきれない多様なバトルルールの実装が求められるようになった。
   translation: 重大转折点出现在 2016 年的《宝可梦 太阳·月亮》。以皇家对战的登场为开端，开发团队开始面临需要实现传统框架难以承载的多样化对战规则的要求。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/026.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/026.webp
   alt: 幻灯片“战斗系统的设计思想：背景”时间轴后半段，高亮标注 2016 年《太阳·月亮》皇家对战为转折点，续列 2019 年《剑·盾》极巨团体战、2022 年《宝可梦传说 阿尔宙斯》脱离回合制、2022 年《朱·紫》太晶团体战与 2025 年《宝可梦传说 Z-A》高动作性对战
   caption: 以 2016 年《太阳·月亮》为转折，系列对多样化对战规则的需求日益增长
 - original: バトルの進化に合わせてプログラムも拡張を重ね，ファイルの肥大化，クラスの責務過多，密結合，関数の巨大化といった問題が生じていた。これらが絡み合った結果，新しい仕様を安全に追加しにくくなり，バトルシステムの保守性と拡張性が損なわれていた。
   translation: 伴随对战玩法不断进化，程序也在反复扩建中滋生了文件肥大化、类职责过多、紧密耦合、函数巨大化等问题。这些问题相互缠绕，导致难以安全地追加新规格，损害了战斗系统的可维护性与扩展性。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/027.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/027.webp
   alt: 幻灯片“战斗系统的设计思想：当时的课题”，上方四个深红方框并列显示“文件肥大化”“类职责过多”“紧密耦合”“函数巨大化”，下方醒目红框总结“亦即在可维护性与扩展性上存在严重课题！”
   caption: 系统重构前暴露出的四大代码课题
 - original: 「サン・ムーン」の開発終了時，このままでは今後のバトルの進化に対応できない――そう判断したチーム（宗像氏らのバトルシステムチーム）は，現行システムを明快で柔軟な構造に作り替えることを決めた。こうしてポケモン・バトルシステムチームが結成され，「ポケットモンスター ソード・シールド」の開発時にシステムの再構築が進められた。
@@ -133,7 +133,7 @@ parallel_items:
 - original: 新たなバトルシステムには，だれが実装しても同じ構造になる「構造化」，既存コードを変えずに技や特性を追加できる「拡張性」，少ない修正で仕様変更に対応する「柔軟性」，理解や修正，デバッグがしやすい「保守性」という4つの要件が設けられた。柔軟性と保守性は，構造化と拡張性を実現した結果として得られる場合が多いため，講演では前者の2点に焦点が当てられた。
   translation: 新战斗系统确立了 4 项要件：无论由谁实现都能形成一致结构的“结构化”、不改动既有代码即可追加招式与特性的“扩展性”、以少量修改应对规格变更的“灵活性”，以及易于理解、修改和调试的“可维护性”。由于灵活性与可维护性往往是达成前两项后水到渠成的结果，演讲将重点放在了前两点上。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/028.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/028.webp
   alt: 幻灯片“战斗系统的设计思想：重构的设计要件”四宫格卡片图，以蓝底突出“结构化（Structuring）”与“扩展性（Extensibility）”，下方列出“灵活性（Flexibility）”与“可维护性（Maintainability）”
   caption: 重构确立的四大设计要件，本次演讲聚焦“结构化”与“扩展性”
 - original: 最初に着手したのはゲームロジックの構造化だ。ここで導入されたのが「Section」（セクション）という機構である。再び「ほのおのパンチ」を例に取ると，処理は攻撃力の決定，防御力の決定，ダメージの算出，HPの減少という順に進み，攻撃力には天気「晴れ」の補正も加わる。
@@ -141,7 +141,7 @@ parallel_items:
 - original: 流れ自体は単純だが，大量の技・特性・道具をそのまま組み込めば，ゲームロジックは複雑化していく。そこで，「何をどの順番で計算するか」を定義する部分を「ゲームロジック」，技・特性・道具ごとの処理を「個別仕様」として切り分けた。この例では，天気「晴れ」の効果が個別仕様に当たる。
   translation: 流程本身并不复杂，但若把海量招式、特性与道具直接塞入其中，游戏逻辑便会迅速复杂化。因此，他们将定义“计算什么、按何种顺序计算”的部分划归“游戏逻辑”，将各招式、特性与道具的独立处理划归“个别规格”。在此例中，天气“晴天”的效果便属于个别规格。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/029.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/029.webp
   alt: 幻灯片“战斗系统的设计：结构化”职责分类图，以黄色竖框圈定“攻击力决定→防御力决定→伤害算出→HP 减少”为“游戏逻辑”，以蓝色框将“考虑天气变为 1.5 倍”剥离为“个别规格”
   caption: 将处理流程清晰划分为“游戏逻辑”与“个别规格”
 - original: ゲームロジックの最小単位には，「Section」という名称が与えられた。攻撃力決定Sectionや防御力決定Sectionをつなぎ，処理の流れを表現する仕組みだ。
@@ -151,7 +151,7 @@ parallel_items:
 - original: Sectionは階層構造にも対応する。攻撃力決定・防御力決定・ダメージ算出を「ダメージ計算」Sectionとしてまとめ，そこにHP減少を加えた単位を「ダメージ付与」Sectionとする。さらに上位の「技効果」Sectionが一連の処理を束ね，「ほのおのパンチ」のように追加効果を持つ技では，「状態異常付与」Sectionも組み込まれる。
   translation: Section 同样支持层级结构：将攻击力决定、防御力决定与伤害算出整合为“伤害计算 Section”，再合并 HP 减少构成“伤害赋予 Section”。更上层的“招式效果 Section”统筹整套流程，对于“火焰拳”这类附带追加效果的招式，还会纳入“异常状态赋予 Section”。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/030.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/030.webp
   alt: 幻灯片“战斗系统的设计：结构化”完整层级树状图，呈现喷火龙“火焰拳”由“招式效果”统筹“伤害赋予”（含“伤害计算”与“HP 减少”）及并列“异常状态赋予”的清晰结构
   caption: Section 的层级封装结构：完整梳理“火焰拳”的游戏逻辑
 - original: 続いて説明されたのが拡張性だ。ポケモンのバトルシステムでは，既存コードを変えずに技や特性を追加できること，さらに不要な仕様をビルドから除外できることを拡張性と定義している。
@@ -159,19 +159,19 @@ parallel_items:
 - original: 攻撃力決定Sectionを例にすると，天気「晴れ」のほか，特性「もうか」「ちからもち」「こんじょう」，道具「こだわりハチマキ」「でんきだま」「ふといほね」など，多数の補正要因が存在する。これらをSectionへ直接積み上げれば，保守性は低下してしまう。
   translation: 以“攻击力决定 Section”为例，除了天气“晴天”，还存在特性“猛火”“大力士”“毅力”，以及道具“讲究头带”“电气球”“粗骨头”等众多补正因素。若把这些全部硬塞进 Section，可维护性势必下滑。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/031.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/031.webp
   alt: 幻灯片“战斗系统的设计：扩展性”多因素列举图，左侧为“攻击力决定 Section”，右侧黄色气泡列举天气“晴天”、特性“猛火”“大力士”“毅力”、道具“讲究头带”“电气球”“粗骨头”等众多补正因素
   caption: “攻击力决定 Section”面临海量天气、特性与道具补正项
 - original: 拡張性を担うのが「Event」と「EventHandler」である。SectionがEventを発火すると，対応するEventHandlerが反応し，計算結果に補正を加える。Eventは，個別仕様がSectionの処理へ介入するための接点であり，ゲームロジック本体を変えずに新たな効果を追加できる。
   translation: 支撑扩展性的是“Event（事件）”与“EventHandler（事件处理器）”。当 Section 触发 Event 时，对应的 EventHandler 作出响应并对计算结果施加补正。Event 是个别规格介入 Section 处理的接点，使团队无需改动游戏逻辑本体即可追加新效果。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/032.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/032.webp
   alt: 幻灯片“战斗系统的设计：扩展性”核心交互模型图，展示“Section（游戏逻辑）”触发黄色菱形“Event（个别规格可介入的点）”，由“EventHandler（个别规格）”响应并沿弧形箭头影响 Section 计算结果
   caption: Event 与 EventHandler 交互模型：解耦主逻辑与个别规格
 - original: 攻撃力決定Sectionが攻撃力補正Eventを発火すると，天気「晴れ」のEventHandlerが反応し，攻撃力に1.5倍の補正をかける。特性「もうか」や道具「こだわりハチマキ」のEventHandlerも条件に応じて介入し，複数の効果を重ねたうえで最終的な攻撃力を算出する。
   translation: 当“攻击力决定 Section”触发“攻击力补正 Event”时，天气“晴天”的 EventHandler 会响应并对攻击力施加 1.5 倍补正。特性“猛火”与道具“讲究头带”的 EventHandler 也会按条件介入，叠加多重效果后算出最终攻击力。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/033.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/033.webp
   alt: 幻灯片“战斗系统的设计：扩展性”多处理器叠加图，“攻击力决定 Section”触发“攻击力补正 Event”，并行连接特性“猛火”、天气“晴天”与道具“讲究头带”三个 1.5 倍 EventHandler
   caption: 多个 EventHandler 同时响应“攻击力补正 Event”并叠加倍率
 - original: 1つのEventHandlerが複数のEventに反応することもある。天気「晴れ」は，ほのおタイプの技の威力を1.5倍にする一方，みずタイプの技から受けるダメージを0.5倍にするため，晴れのEventHandlerは攻撃力補正Eventと防御力補正Eventの両方に対応する。
@@ -187,7 +187,7 @@ parallel_items:
 - original: 技効果Sectionの最後に技効果後処理Sectionを置き，そこからリアクションEventを発火する。反応した「せいでんき」のEventHandlerが状態異常付与Sectionを呼ぶと，リザードンは「まひ」状態になる。さらに，状態異常Eventを受けた「クラボのみ」のEventHandlerが状態異常回復Sectionを呼び，所有者の「まひ」を治す。
   translation: 团队在“招式效果 Section”末尾设置“招式效果后处理 Section”，由此触发“反应 Event”。响应的“静电”EventHandler 调用“异常状态赋予 Section”后，喷火龙陷入“麻痹”状态；随后收到“异常状态 Event”的“樱子果”EventHandler 调用“异常状态回复 Section”，治愈持有者的“麻痹”。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/034.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/034.webp
   alt: 幻灯片“战斗系统的设计：插入 / 连锁（静电 + 樱子果）”递归链路图，呈现“招式效果后处理→反应 Event→静电 Handler→异常状态赋予→异常状态 Event→樱子果 Handler→异常状态回复”完整连锁过程
   caption: 递归结构“Section → Event → EventHandler → Section”实现插入与连锁
 - original: SectionがEventを発火し，EventHandlerが別のSectionを呼び出す。この再帰構造により，複雑な割り込みと連鎖を共通の仕組みで処理できる。
@@ -199,7 +199,7 @@ parallel_items:
 - original: ゲームロジックをSectionに分割し，個別仕様をEvent/EventHandlerで切り離す。この構造により，再利用性と拡張性を確保しながら，シリーズを通したバトルの品質と整合性を維持できる。
   translation: 将游戏逻辑拆分为 Section，以 Event / EventHandler 剥离个别规格——这套结构在确保复用性与扩展性的同时，维持了贯穿整个系列的对战品质与一致性。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/035.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/035.webp
   alt: 幻灯片“战斗系统的设计总结”架构图，上下两栏归纳“结构化（Section）”与“扩展性（Event / EventHandler）”，汇入底部“构建贯穿系列保障对战品质与一致性的基础”
   caption: 基础设计总结：以结构化与扩展性保障系列品质与一致性
 - type: heading
@@ -221,7 +221,7 @@ parallel_items:
 - original: リアルタイム制では状況が刻々と変わるため，1ターン単位で処理する行動実行Sectionと技効果Sectionは使われない。命中判定もコリジョン同士の衝突，いわゆる当たり判定に置き換えられた一方，発動判定Sectionとダメージ付与Sectionは，仕様を変えずに再利用できた。
   translation: 实时对战中战况瞬息万变，因此按单回合整体处理的“行动执行 Section”与“招式效果 Section”不再使用；原本的命中判定也改为碰撞体之间的碰撞检测（即俗称的“碰撞判定”）。另一方面，“发动判定 Section”与“伤害赋予 Section”则无需改动规格即可直接复用。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/037.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/037.webp
   alt: 幻灯片“已发售作品中的运用案例”回合制流程图，框图呈现以往回合制对战的简化 Section 层级：“行动执行”→“招式效果”→并列的“发动判定”“命中判定”“伤害赋予”
   caption: 以往回合制对战的简化 Section 层级结构
 - original: 「セクション視点で見ると，ターン制バトルで使っていたセクションの中にも再利用可能なものがたくさんあり，まったく異なるバトルとは言えませんでした」と宗像氏は語る。仕様に合わせてSectionの呼び出し順や内部処理を変え，必要なものだけを選べるのは，基盤設計が構造化されているからだ。
@@ -233,7 +233,7 @@ parallel_items:
 - original: この違いに対応するため，ターン制用のEventHandlerを削除し，ダメージ付与SectionのEventに反応してダメージを0にする処理を新たに作成した。技の効果を変える際は，不要なEventHandlerを外し，必要に応じて新しいものへ差し替えればよい。既存のEventHandlerを再利用できる点も利点である。
   translation: 为适配这一差异，团队移除了回合制专用的 EventHandler，新建了响应“伤害赋予 Section”的 Event、将伤害归零的处理。调整招式效果时，只需摘除不需要的 EventHandler，按需替换为新实现即可；既有的 EventHandler 同样可以复用也是一大优势。
 - type: image
-  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/038.jpg
+  image: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/038.webp
   alt: 幻灯片“已发售作品中的运用案例”招式“守住”处理器对比图，上方“以往的回合制对战”中“发动判定→守住 Handler”被红色叉号划除，下方“Z-A 的对战”替换为“伤害赋予→守住 Handler”
   caption: 招式“守住”的跨体制适配：替换不同 Event 上的 EventHandler
 - original: 構造化と拡張性を軸にした設計により，共通のバトルシステムでターン制とリアルタイム制の双方に対応できた。コードの再利用性を高めたことが，開発効率の改善と品質の安定化に結びついたと宗像氏はまとめる。

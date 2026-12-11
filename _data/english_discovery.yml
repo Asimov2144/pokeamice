@@ -11,7 +11,7 @@ collections:
   - title: Game Freak recruitment interviews
     img: recruit
     kind: Archive
-    pics: [/assets/img/interviews/2015-gamefreak-recruit-designers/keyvisual.jpg, /assets/img/interviews/2019-gamefreak-recruit-pg-yi/img-01.jpg, /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/pic_01.png]
+    pics: [/assets/img/interviews/2015-gamefreak-recruit-designers/keyvisual.jpg, /assets/img/interviews/2019-gamefreak-recruit-pg-yi/img-01.jpg, /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/pic_01.webp]
     url: /keys/gamefreak-recruit-archive/
     summary: Compare archived versions of recruitment pages. The same URL can hold different interviewees and text in different years; version records preserve that context.
   - title: Japanese interview translations

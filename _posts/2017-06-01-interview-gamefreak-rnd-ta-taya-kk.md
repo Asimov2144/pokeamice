@@ -54,7 +54,7 @@ recruit:
   date_basis: 同一网址 2016-03-30 的快照仍是 2015 年的研究开发部访谈，2017-03-29 已是这一篇
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-rnd-ta/keyvisual.png
+  src: /assets/img/interviews/2017-gamefreak-rnd-ta/keyvisual.webp
   alt: 访谈主视觉横幅：左为戴眼镜、穿暗红波纹衬衫的研究开发部部长S.T.，右为穿黑白条纹长袖衫的技术美术（TA）K.K.，下方标注“GAME FREAK，向技术开发发起挑战”
 - type: text
   original: '常にゲームプレイヤーの期待を超え続けるには、技術を発展させることが不可欠。
@@ -81,7 +81,7 @@ parallel_items:
   role: answer
   translation: 我是研究开发部部长S.T.。自1996年入职以来，从《宝可梦 蓝》起一直参与系列作品开发，主要负责系统与内部设计。
   role_zh: 研究开发部部长
-  avatar: /assets/img/interviews/2017-gamefreak-rnd-ta/profile_01.png
+  avatar: /assets/img/interviews/2017-gamefreak-rnd-ta/profile_01.webp
 - type: profile
   speaker: K.K.
   speaker_orig: テクニカルアーティスト K.K.
@@ -92,7 +92,7 @@ parallel_items:
   role: answer
   translation: 我是2014年入职、隶属研究开发部的技术美术（TA）K.K.。出身于动作设计师，在《宝可梦 太阳·月亮》中还负责了动作团队的管理工作。
   role_zh: 技术美术（TA）
-  avatar: /assets/img/interviews/2017-gamefreak-rnd-ta/profile_02.png
+  avatar: /assets/img/interviews/2017-gamefreak-rnd-ta/profile_02.webp
   note: 原网页该头像的替代文字误沿用了2015年版的“M.I. 程序员”，按正文自我介绍校订为K.K.。
 - type: heading
   level: 2
@@ -141,7 +141,7 @@ parallel_items:
   role: answer
   translation: 我在人才中介公司拿到了GAME FREAK的招聘信息，才知道原本给人像素画印象的《宝可梦》系列已经3D化了。我想，如果是一家刚转向3D不久的公司，就有机会从零搭建开发环境，于是投了简历。
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-rnd-ta/photo_01.png
+  src: /assets/img/interviews/2017-gamefreak-rnd-ta/photo_01.webp
   alt: 技术美术（TA）K.K.身穿黑白条纹长袖衫，坐在明亮办公区的桌前双手比划着接受采访
 - type: heading
   level: 2
@@ -152,7 +152,7 @@ parallel_items:
   original: これから取り組みたいことは何ですか？
   translation: 今后想着手推进哪些工作？
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-rnd-ta/photo_02.png
+  src: /assets/img/interviews/2017-gamefreak-rnd-ta/photo_02.webp
   alt: 研究开发部部长S.T.戴眼镜、身穿暗红波纹衬衫，在书架前的办公区抬手讲述部门构想
 - type: text
   speaker: S.T.
@@ -207,7 +207,7 @@ parallel_items:
 
     为此，适合的是能够反复协调与判断、不断解决问题并向前推进的人。'
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-rnd-ta/photo_03.png
+  src: /assets/img/interviews/2017-gamefreak-rnd-ta/photo_03.webp
   alt: 技术美术（TA）K.K.身穿黑白条纹长袖衫，在办公区微笑着接受采访
 interview_id: PKMN-1029
 ---

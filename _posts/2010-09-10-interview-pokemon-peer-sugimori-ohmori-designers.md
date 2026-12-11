@@ -71,7 +71,7 @@ parallel_items:
   translation: "井部和田上是在我们开发《宝可梦 白金》时加入GAME FREAK的。这是他们第一次从零开始制作游戏。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/victini.png
+  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/victini.webp
   caption: "比克提尼官方立绘，本站补充配图；下文提到井部真那负责其设计。"
   alt: 比克提尼官方立绘
 - speaker: 井部真那
@@ -79,7 +79,7 @@ parallel_items:
   translation: "是的。我负责设计的宝可梦是比克提尼，除此之外还设计了大约10只其他宝可梦。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/pidove.png
+  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/pidove.webp
   caption: 豆豆鸽（Pidove）：取材于城市公园与广场中随处可见的鸽子。
   alt: 豆豆鸽官方立绘
 - speaker: 田上怜子
@@ -136,15 +136,15 @@ parallel_items:
   original: ""
   translation: "初始伙伴的造型与个性"
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/snivy.png
+  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/snivy.webp
   caption: "藤藤蛇官方立绘，本站补充配图。"
   alt: 藤藤蛇官方立绘
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/tepig.png
+  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/tepig.webp
   caption: "暖暖猪官方立绘，本站补充配图。"
   alt: 暖暖猪官方立绘
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/oshawott.png
+  image: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/oshawott.webp
   caption: "水水獭官方立绘，本站补充配图。"
   alt: 水水獭官方立绘
 - speaker: 提问

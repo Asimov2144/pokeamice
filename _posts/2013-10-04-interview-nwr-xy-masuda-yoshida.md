@@ -23,7 +23,7 @@ tags:
 - '天界之笛'
 - '任天堂明星大乱斗'
 - '访谈'
-hero_image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/004.jpg
+hero_image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/004.webp
 intro: '2013年秋，在《宝可梦 X·Y》即将于任天堂3DS平台全球同步发售之际，北美任天堂媒体 Nintendo World Report（NWR）专访了 GAME FREAK 的《宝可梦 X·Y》总监增田顺一与首席设计师吉田宏信。
 
 
@@ -44,7 +44,7 @@ parallel_items:
   original: 'NWR: The Pokémon franchise has taken such strides in connecting the world through its games. Where does the online connectivity in the series go from here? Junichi Masuda (JM): This time around since the games are coming out at the same time around the world on October 12, right on the release day, there will be a lot more people on a global scale connecting, battling and trading with each other. Up until now, games that come out in Japan first have a lot of information about them, including story details, up on the internet before international players have a chance to even get a hold of the game. But this time, there is not going to be any information on the internet, so players are going to have to connect and communicate amongst themselves.'
   translation: "NWR：《宝可梦》系列借由游戏在连接世界方面取得了长足进步。该系列的在线联机功能接下来将走向何方？\n\n增田顺一（JM）：这一次，由于游戏将于10月12日在全球同步发售，从发售当天起，全球范围内就会有更多玩家彼此联机、对战与交换。以往作品总是先在日本发售，海外玩家还没拿到游戏，网上就已经满是剧情细节等各类情报了。但这一次网上不会提前有现成攻略信息，因此玩家们必须彼此联系、相互交流。"
 - type: image
-  image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/001.png
+  image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/001.webp
   alt: 《宝可梦+信长之野望》游戏截图：主角与伊布发动技能画面
 - type: dialogue
   speaker: NWR
@@ -88,7 +88,7 @@ parallel_items:
   translation: 总体而言，在《宝可梦 X·Y》中我们努力让培育宝可梦变得轻松了许多。游戏里汇集了大量旧宝可梦和新宝可梦，我们秉持的理念是希望玩家在对战中能派出丰富多样的宝可梦，挑自己喜欢的去上场。借助“超级训练”，我们让部分数据变得更加可视化，也让培育轻松了一些。我常喜欢举兄弟俩的例子：哥哥总是很擅长对战，弟弟却屡战屡败。有了超级训练，弟弟就能通过这些运动类小游戏作为提升宝可梦能力的另一种途径，从而更有机会与哥哥一较高下。不过，把宝可梦视作活生生的生物来看，我们认为个体之间存在差异是很重要的。在比赛里，胜负取决于方方面面的要素，比如你如何培育宝可梦、让它学会什么招式，以及怎样把这些组合融入战术之中。如果像奥运会一样，满场全是一模一样的克隆选手，我想那样也未必有趣。正是这些多元要素的组合，再加上一点点运气，才让比赛变得更加精彩刺激。
   role: answer
 - type: image
-  image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/002.png
+  image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/002.webp
   alt: 《宝可梦 X·Y》游戏截图：超级超梦Y
 - type: dialogue
   speaker: NWR
@@ -119,7 +119,7 @@ parallel_items:
   original: 'NWR: On average how many Pokémon designs get thrown out over the development of the game? Have any rejected designs come back in subsequent generations and if so, which ones? Hironobu Yoshida (HY): With each game we are always working with a different theme with the Pokémon for the generation. And the designers themselves, depending on the time, they’ll have different things they’re passionate about and different things they want to try. Although we come up with ten times the amount of ideas for Pokémon that make it into a game, even the ones that get rejected don’t typically come back in future games because we’re trying new things and match the theme of the new game. The things we’re passionate about are different than they were in the past. Also, in terms of the design process, even once an idea is selected, even from that point the design changes quite a bit since it takes about six months to a year to finalize a Pokémon design.'
   translation: "NWR：在游戏开发过程中，平均有多少宝可梦设计会被淘汰？有没有被否决的方案在后来的世代里重新启用？如果有的话，是哪些？\n\n吉田宏信（HY）：每一代作品，我们都会围绕不同的主题来构思该世代的宝可梦。设计师们自己也会随着时间推移，对不同的事物燃起热情、想要尝试不同的方向。虽然我们构思出的宝可梦点子数量大约是最终入选作品的十倍，但那些落选的方案通常也不会在后续世代重新启用，因为我们总在尝试新东西，而且设计必须契合新作的主题——如今让我们充满热忱的事物已经和过去不一样了。另外从设计流程来说，即便某个点子入选了，定案之后外形也还会历经大幅修改，因为一只宝可梦从立项到最终定稿大约需要半年到一年的时间。"
 - type: image
-  image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/003.png
+  image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/003.webp
   alt: 《宝可梦 X·Y》游戏截图：妖精属性新宝可梦仙子伊布
 - type: dialogue
   speaker: 吉田宏信
@@ -182,7 +182,7 @@ parallel_items:
     talk to us; we’re both huge fans since the beginning! Masuda: Thank you!'
   translation: "NWR：最后一个收尾问题——我们俩都对本作充满期待。不知在座二位有没有什么想亲自对粉丝说的话？有什么值得留意的细节，或者彩蛋之类的吗？\n\n增田顺一（JM）：有几件事想分享。首先在剧情方面，这次我们打造了一段与四位伙伴结伴同行的冒险，你会在旅途中真正了解他们，由衷希望大家期待并喜欢我们用心构筑的故事。另一个希望大家乐在其中的特色是超级进化——这次你会从博士手中获赠初代《红·蓝》的初始宝可梦，并让它们进行超级进化，大家应该会很喜欢。博士一直在研究所谓“卡洛斯地区最大的谜团”，也就是超级进化，这正是他送给你这三只初代初始宝可梦之一的原因。此外，10月12日的全球同步发售将是全世界玩家第一次真正借由《宝可梦》紧密相连，我想把这一天视作全球性的“宝可梦日”，真切希望大家拿起游戏，彼此交换、切磋对战。另外，这次我们还为宝可梦图鉴加入了多语言条目——只要通过交换获得来自其他语言版本的宝可梦，就能解锁对应语言的图鉴说明，这也为交换增添了另一重乐趣。\n\n吉田宏信（HY）：从图形设计的角度来说，我们在超级进化上投入了大量时间。把这些原本就已打磨成熟的设计进一步推向极致，是一次莫大的挑战。此外，全面转向3D后，本作的画面呈现焕然一新，相信玩家一定会非常喜欢。但与此同时，GAME FREAK的成员同样深爱着2D画面，因此游戏里也融入了一些想必能让2D爱好者会心一笑的元素。\n\nNWR：非常感谢二位拨冗接受采访；我们俩从系列初代起就是铁杆粉丝！\n\n增田顺一：谢谢你们！"
 - type: image
-  image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/004.jpg
+  image: /assets/img/interviews/2013-10-04-interview-nwr-xy-masuda-yoshida/004.webp
   alt: 《宝可梦 X·Y》超级喷火龙Y官方立绘
 source:
   title: Nintendo World Report

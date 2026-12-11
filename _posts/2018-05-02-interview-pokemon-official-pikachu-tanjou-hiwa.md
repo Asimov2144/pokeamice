@@ -40,7 +40,7 @@ source:
   source_type: official_web
 original_link: http://web.archive.org/web/20180530085007/http://www.pokemon.co.jp/corporate/pikachu/
 summary: 1996年《宝可梦 红·绿》发售，皮卡丘最初只是野生宝可梦之一。本文采访杉森建、西野弘二、西田敦子三位创作者，回顾皮卡丘从“大福”和松鼠构想诞生的过程、被删去的第三阶段进化形态“戈洛丘”、命名与配色由来，以及它如何走向世界。
-hero_image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/005.png
+hero_image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/005.webp
 entities:
   people:
   - 杉森建
@@ -121,7 +121,7 @@ parallel_items:
   original: 『かわいいのもほしい』
   translation: “也想要可爱的”
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/004.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/004.webp
   alt: 杉森建在访谈现场挥手讲述皮卡丘开发往事，身后架子上摆满皮卡丘玩偶
 - original: まず、「ピカチュウがどうやって生まれたか、あるいは、誰がデザインしたのか」ということについて、なぜこれまで語られてこなかったのでしょうか？
   role: question
@@ -141,7 +141,7 @@ parallel_items:
   translation: 这不仅关乎角色设计，也与游戏设计本身紧密相连。“Pocket Monsters”正如标题字面意思，是让“能装进口袋的怪兽”互相对战的游戏。当时我总觉得既然叫“怪兽”，就该长得粗犷威猛，但做到中途大家觉得“也想要可爱的宝可梦啊”。那时公司里设计师不多，主要由我来画，但我是从男性视角出发的，根本想不到可爱系宝可梦的点子。于是就请西田女士这样的女性员工也加入进来了。
   note: 西田女士指西田敦子，GAME FREAK的设计师，皮卡丘的设计者之一。
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/005.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/005.webp
   alt: 三位创作者围坐沙发接受采访：左起为西野弘二、怀抱巨型皮卡丘玩偶的西田敦子、杉森建
   caption: 左起：西野弘二、怀抱巨型皮卡丘玩偶的西田敦子、杉森建
 - original: 「いかついポケモンだけでなく、かわいいポケモンも」となった理由は、何かあったんですか？
@@ -157,7 +157,7 @@ parallel_items:
   original: 『その名も「ゴロチュウ」です』
   translation: “它的名字就叫‘戈洛丘’”
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/006.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/006.webp
   alt: 《宝可梦 红·绿》时期圆胖造型的初代皮卡丘官方水彩插画
 - original: ピカチュウを作るにあたって、何かオーダーはあったんですか？
   role: question
@@ -215,7 +215,7 @@ parallel_items:
   original: 『本当になんでもやっていました』
   translation: “真的什么都做”
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/008.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/008.webp
   alt: 妙蛙种子、小火龙与杰尼龟三只关都地区初始宝可梦的初代官方水彩插画
 - original: ところで、最初に主人公が選ぶ３匹は、どなたがデザインされたのでしょう？
   role: question
@@ -262,7 +262,7 @@ parallel_items:
   original: 『閃いたんです』
   translation: “我灵光一闪”
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/009.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/009.webp
   alt: 西田敦子在办公室内怀抱巨型皮卡丘玩偶的半身照
 - original: そういった状況の中で、ゲームの中にピカチュウを登場させるためには、実際にどんなことをされていたのでしょうか？
   role: question
@@ -329,7 +329,7 @@ parallel_items:
   original: 『ピカチュウのことが好きすぎたので』
   translation: “因为太喜欢皮卡丘了”
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/011.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/011.webp
   alt: 1996年《宝可梦 红·绿》发售前的Game Freak贺年卡与手绘原画，展示站在精灵球上的早期造型皮卡丘
   caption: 1996年，《宝可梦 红·绿》发售前的贺年卡（左下）及其原画。皮卡丘的设计略有不同。
 - original: 開発段階におけるゲームフリーク社内での評判は、どうだったのでしょうか？
@@ -389,7 +389,7 @@ parallel_items:
   original: 『鋭い読み』
   translation: “看得很准”
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/012.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/012.webp
   alt: 访谈桌前，怀抱巨型皮卡丘玩偶的西田敦子（左）与侧头交谈的杉森建（右）
 - original: ポケモンはゲームだけではなく、アニメやグッズなど、さまざまなクロスメディア展開によって広がっていきました。
   role: question
@@ -409,7 +409,7 @@ parallel_items:
   translation: 那是动画的汤山导演拍板决定的。如果像游戏那样选妙蛙种子、小火龙、杰尼龟中的一只当搭档，没选那一只的观众就会觉得有落差，所以他想选一只游戏里开局选不到的宝可梦。那时皮卡丘人气的热度，我们在身边已经多少能感受到了，所以最后选中了它。不过当年互联网几乎还不普及，玩家的具体反馈其实没法直接传到我们耳中。
   note: 汤山导演指汤山邦彦，他是电视动画《宝可梦》的导演。
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/013.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/013.webp
   alt: 访谈桌前，西野弘二（左）面带微笑看向怀抱巨型皮卡丘玩偶的西田敦子（右）
 - original: アニメでサトシのパートナーに選ばれたときの感想は、いかがでしたか？
   role: question
@@ -449,7 +449,7 @@ parallel_items:
   original: 『かわいいポケモンの代表格』
   translation: “可爱宝可梦的代表”
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/014.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/014.webp
   alt: 卡比兽、喷火龙、皮卡丘与皮皮四只初代宝可梦的官方水彩插画合影
 - original: それぞれ３人の方の思う、ピカチュウのかわいい部分ってどこですか？
   role: question
@@ -488,7 +488,7 @@ parallel_items:
   original: 『じゃあゲームもやってみよう』
   translation: “那我也来玩玩游戏吧”
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/015.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/015.webp
   alt: 西野弘二在访谈现场面带笑容的特写照
 - original: おととしの夏に出た「ポケモンGO」で、さらに裾野が広がったような気がします。
   role: question
@@ -507,7 +507,7 @@ parallel_items:
   speaker: 杉森建
   translation: 或许也多亏了《红·绿》开发当年把宝可梦设计得足够简洁，“一眼就能看懂”这份特质，也传达到了平时不太热衷游戏的人们心中吧。
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/016.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/016.webp
   alt: 访谈木桌旁的三位创作者合影：左为西野弘二，中为怀抱巨型皮卡丘玩偶的西田敦子，右为杉森建
 - original: 今やピカチュウは世界的にも有名ですよね。
   role: question
@@ -533,7 +533,7 @@ parallel_items:
   speaker: 西田敦子
   translation: 希望大家通过游玩《宝可梦》系列，变得更加喜欢皮卡丘。
 - type: image
-  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/017.png
+  image: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/017.webp
   alt: 木桌上并排摆放的五只不同尺寸与时期的皮卡丘毛绒玩偶，正中为初代圆胖造型
 - original: 『ポケットモンスター』もシリーズを重ねて、ポケモンの種類がすごいことになっていますよね。
   role: question

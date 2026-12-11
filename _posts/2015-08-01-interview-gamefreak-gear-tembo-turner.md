@@ -55,7 +55,7 @@ recruit:
   date_basis: 招聘首页 2015-09-15 的快照还没有编号访谈、2015-10-21 的已有（这一页 Wayback 首见 2015-10-12）；2017-01 起同一网址换成《GIGA WRECKER》的访谈
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-gear-tembo/keyvisual.png
+  src: /assets/img/interviews/2015-gamefreak-gear-tembo/keyvisual.webp
   alt: Gear Project《TEMBO THE BADASS ELEPHANT》开发秘话主视觉图：左为设计师James Turner（J.T.），中为戴红头带的大象坦博插画，右为身穿黑色重金属乐队T恤的3D图形设计师T.M.
 - type: text
   original: '2015年7月にPS4／Xbox One／Steam向けに同時リリースされた、『TEMBO THE BADASS ELEPHANT』。
@@ -84,7 +84,7 @@ parallel_items:
 
     我喜欢披萨、电影和设计！每个月要看10部以上电影。设计方面不限于游戏，我也喜欢工业产品设计等，每天都会浏览设计博客。'
   role_zh: 设计师
-  avatar: /assets/img/interviews/2015-gamefreak-gear-tembo/profile_01.png
+  avatar: /assets/img/interviews/2015-gamefreak-gear-tembo/profile_01.webp
 - type: profile
   speaker: T.M.
   speaker_orig: T.M. 3Dグラフィックデザイナー
@@ -103,7 +103,7 @@ parallel_items:
 
     游戏之外我最喜欢重金属音乐。'
   role_zh: 3D图形设计师
-  avatar: /assets/img/interviews/2015-gamefreak-gear-tembo/profile_02.png
+  avatar: /assets/img/interviews/2015-gamefreak-gear-tembo/profile_02.webp
 - type: heading
   level: 2
   original: 『TEMBO THE BADASS ELEPHANT』、最初のイメージ
@@ -129,7 +129,7 @@ parallel_items:
   role: answer
   translation: 大象有长长的鼻子，能做出很多独特的动作，比如用鼻子抓东西、喷水之类。而且大象集帅气、可爱和喜感于一身。相比之下，换成马就很难做出这种喜剧感。
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-gear-tembo/photo_01.png
+  src: /assets/img/interviews/2015-gamefreak-gear-tembo/photo_01.webp
   alt: 访谈现场双人照：左侧的James Turner（J.T.）正在发言，右侧身穿黑色重金属乐队T恤的T.M.在一旁倾听
 - type: heading
   level: 3
@@ -164,7 +164,7 @@ parallel_items:
   original: 開発の際、一番大切にしていたことは何ですか？
   translation: 开发时最重视的是什么？
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-gear-tembo/photo_02.png
+  src: /assets/img/interviews/2015-gamefreak-gear-tembo/photo_02.webp
   alt: 设计师James Turner（J.T.）在访谈中抬手比划，讲述《TEMBO THE BADASS ELEPHANT》的开发构思
 - type: text
   speaker: James Turner
@@ -237,7 +237,7 @@ parallel_items:
 
     另外，比起大规模项目，这里更能强烈体会到“在做游戏”的实感。向公司内部征集投稿、获批后投入开发，直到发售全程负责到底。从游戏玩法、美术定位到怎么卖，整套流程都能亲身走完。没有哪件事是在你不知情的情况下被擅自拍板的，所以真切地觉得“这是我们亲手做出来的游戏”。对渴望这种体验的人而言，我认为这是极具吸引力的制度。'
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-gear-tembo/photo_03.png
+  src: /assets/img/interviews/2015-gamefreak-gear-tembo/photo_03.webp
   alt: 3D图形设计师T.M.戴眼镜身穿黑色重金属乐队T恤，在访谈中微笑发言
 interview_id: PKMN-1023
 ---

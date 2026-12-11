@@ -169,7 +169,7 @@ parallel_items:
   translation: 没错。没体验过那一步，总觉得还没品出全味儿、还不够透彻，没法底气十足地评头论足——本作就有这么厚重的分量。希望大家务必尽情往深处品味。
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-5-new-world-new-encounters/003.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-5-new-world-new-encounters/003.webp
   alt: 社长问《宝可梦 黑·白》第5章配图 3
 - speaker: 岩田聪
   original: かんたんに遊びつくすことなんかできっこない感じがわたしにもしているんです。
@@ -201,7 +201,7 @@ parallel_items:
   translation: 感觉这次的《宝可梦 黑·白》，正是“连接”理念的一种极致形态。石原先生自己玩了三遍还觉得只触及五分之一，是因为《宝可梦》固然可以独自享受主线剧情，但那不过是全部乐趣的冰山一角；一旦身边涌现大批同好并彼此连接起来，乐趣就会滚雪球般不断放大，绝不是通关即止的游戏。今天听完对谈，我更深感这一切都源于你们对“连接”的矢志不渝。另外，杉森先生那句“起跑时迈得越胆大，踩下同样力度的刹车也能滑得更远；栏杆越高，就越能跳得高”，也让我印象极深。这真是一支顶着重重难题却依然乐在其中的优秀团队。非常期待发售后的反响，各位真的辛苦了。
   role: question
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-5-new-world-new-encounters/004.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-5-new-world-new-encounters/004.webp
   alt: 社长问《宝可梦 黑·白》第5章配图 4
 - speaker: 众人
   original: ありがとうございました。

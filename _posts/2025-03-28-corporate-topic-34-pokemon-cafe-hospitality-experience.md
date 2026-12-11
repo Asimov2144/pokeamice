@@ -19,7 +19,7 @@ interview_id: PKMN-1090
 organization: 株式会社宝可梦 / 株式会社SLD
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/000.jpg
+hero_image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -48,7 +48,7 @@ topics:
 - 经营与管理
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/000.jpg
+  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/000.webp
   alt: 宝可梦咖啡馆明亮的木质店内空间全景：靠窗长桌中央依次陈列着皮卡丘、新叶喵、呆火鳄、润水鸭与伊布的立体雕像，后方玻璃窗印有“Pokémon Cafe”标志
 - type: heading
   level: 2
@@ -67,7 +67,7 @@ parallel_items:
 - original: 「ポケモンカフェ」が最も大切にしているのは、食事とともに最大限の「体験価値」を提供することです。限られた時間のなかで、かけがえのない思い出を持ち帰ってもらえるよう、ポケモンの世界にたっぷり浸れる演出を随所に散りばめています。
   translation: “宝可梦咖啡馆”最为看重的，是在美食之外提供极致的“体验价值”。为了让顾客在有限的用餐时光里带走无可替代的回忆，店内随处融入了令人沉浸于宝可梦世界的巧思设计。
 - type: image
-  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/001.jpg
+  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/001.webp
   alt: 宝可梦咖啡馆皮卡丘迎宾互动实景：身着白色厨师服、红围裙的皮卡丘人偶正热情挥手，身旁戴红色贝雷帽与精灵球围裙的店员俯身互动
   caption: "正在迎宾互动的皮卡丘"
   caption_original: "グリーティング中のピカチュウ"
@@ -87,24 +87,24 @@ parallel_items:
 - original: ピカチュウの特製カレープレートは、ビデオゲーム『ポケットモンスター 赤・緑』で初めての相棒となるフシギダネ、ヒトカゲ、ゼニガメをあしらった3種類を用意。冒険の最初にパートナーとなるポケモンを選ぶワクワク感を、メニュー選びでも体験してもらうという遊び心を忍ばせました。
   translation: 皮卡丘特制咖喱拼盘共推出三款，分别点缀了电子游戏《宝可梦 红·绿》中的最初伙伴妙蛙种子、小火龙与杰尼龟。这份巧妙玩心旨在让顾客点餐时，也能重温冒险之初挑选伙伴宝可梦的雀跃感。
 - type: image
-  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/002.jpg
+  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/002.webp
   alt: 三款皮卡丘特制咖喱拼盘俯拍实景：黄色皮卡丘造型餐盘内盛有咖喱饭，分别以妙蛙种子（上）、小火龙（左下）与杰尼龟（右下）及精灵球配菜作为点缀
 - original: さらに、複数の進化形をもつポケモンのイーブイをテーマにした混ぜご飯には、それぞれの進化後の姿を表現したカラフルなおかずを添えています。
   translation: 此外，以拥有多种进化形的伊布为主题的拌饭，还配上了分别象征其各进化形态的缤纷配菜。
 - type: image
-  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/003.jpg
+  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/003.webp
   alt: 伊布主题拌饭配菜官方图解：中央为伊布造型餐碗盛装的木鱼花拌饭，四周以箭头标出菠菜、腌紫洋葱、蛋丝、塔可肉酱等八种配菜，分别对应叶伊布、太阳伊布、冰伊布、雷伊布、火伊布、月亮伊布、水伊布与仙子伊布八种进化形
 - original: ピカチュウやイーブイなど、広く知られているポケモンをグランドメニューで用意する一方、より多様なポケモンに光を当てたメニューも展開しています。
   translation: 在常规菜单中主打皮卡丘、伊布等人气宝可梦的同时，门店也推出让更多元宝可梦大放异彩的餐品。
 - original: たとえば、特別メニューとして登場した「だいスシ！シャリタツづくしの彩り押し寿司セット」。このメニューは、ぎたいポケモンのシャリタツをカラフルな押し寿司で表現し、ユニークな鳴き声の吹き出しプレートをランダムに乗せています。
   translation: "例如作为限定菜品推出的“大寿司！米立龙什锦彩饰押寿司套餐”，便以五彩押寿司还原拟态宝可梦米立龙的模样，并随机插上印有其独特叫声的气泡装饰板。"
 - type: image
-  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/004.jpg
+  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/004.webp
   alt: “大寿司！米立龙什锦彩饰押寿司套餐”实拍近景：方形彩饰押寿司以虾肉、火腿与玉子烧拼出米立龙三种形态及精灵球图案，一侧插有印着日文叫声的白色气泡装饰板
 - original: 好きなポケモンをラテアートで描く「選べるポケモンラテ」では、現時点でなんと818種類のポケモンから選ぶことができます。ライトなファンから、コアなファンまで、誰もが楽しめるようなラインアップをめざし、今後も随時種類を増やしていく予定です。
   translation: "可将喜爱的宝可梦绘成拉花的“可选宝可梦拿铁”，目前竟有多达818种宝可梦可供挑选。为了打造令轻度爱好者与核心粉丝皆能尽兴的阵容，今后还将持续扩充种类。"
 - type: image
-  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/005.jpg
+  image: /assets/img/interviews/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience/005.webp
   alt: 木桌上摆放的五杯“可选宝可梦拿铁”：红白精灵球造型马克杯的绵密奶泡上，分别绘制了妙蛙种子、小火龙、杰尼龟、皮卡丘与伊布的精致拉花图案
   caption: "收录了截至电子游戏《宝可梦 X·Y》登场的历代宝可梦"
   caption_original: "ビデオゲーム『ポケットモンスター X・Y』までに登場したポケモンをそろえる"

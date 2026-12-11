@@ -43,7 +43,7 @@ parallel_items:
   original: 'Petite piqûre de rappel, tu dois savoir que chaque région des jeux Pokémon est basée sur une zone réelle. Pour les quatre premières générations, les développeurs ne sont pas allés très loin puisqu''ils se sont focus sur le Japon. Kanto trouve ses sources... dans une région portant le même nom. Johto est calquée sur le Kansai. Hoenn est tirée de Kyushu, et Sinnoh s''inspire de l''île d''Hokkaido. Globalement, les maps sont un calque (à quelques rotations près) des régions réelles. Cette carte te permettra d''en juger :'
   translation: おさらいとして知っておいてほしいのは、『ポケモン』シリーズの各地方は、それぞれ実在する地域をモデルにしているということだ。第4世代までの開発チームは、日本からあまり離れず、日本国内に注目していた。カントー地方は……同名の関東地方が由来だ。ジョウト地方は関西地方をモデルにしている。ホウエン地方は九州から、シンオウ地方は北海道からインスピレーションを得ている。全体的に、マップは実際の地域を（多少回転させつつも）なぞった形になっている。このマップを見れば、それがわかるはずだ：
 - type: image
-  image: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.png
+  image: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.webp
 - type: paragraph
   original: Après la 4G, les choses se bousculent puisque les Japonais s'intéressent à d'autres parties du Monde. Pour les versions Noire et Blanche, on a New York City et Manhattan ; avec X et Y, la map est un calque parfait de la partie Nord de la France ; Alola, quant à elle, reprend les îles d'Hawaii. Pourquoi rappeler tout ça ? Pour la simple et bonne raison, chère loque, qu'un calque d'idéalisme, ça ne se sort pas du fion de ta mère et que les développeurs passent par une phase de recherche/repérage qui les a amenés à quitter le Japon depuis la 5G. Et en grattant un peu de ce côté, on peut faire quelques découvertes intéressantes.
   translation: 第4世代以降、状況は大きく動き出す。日本の開発チームが、世界の他の地域にも目を向け始めたからだ。『ブラック・ホワイト』ではニューヨーク市とマンハッタン、『X・Y』ではフランス北部をほぼそのままなぞったマップ、そしてアローラはハワイ諸島をモデルにしている。なぜこんなことを改めて確認するのかって？ それはね、理想を形にするための下敷きは、何の根拠もなく生まれるものではなく、開発チームはリサーチやロケハンを経ているからなんだ。第5世代以降、彼らは日本を離れて現地を訪れている。このあたりを少し掘り下げてみると、いくつか面白い発見があるんだ。
@@ -71,7 +71,7 @@ parallel_items:
   original: 'Un rassemblement comme celui qu''on vient de vivre n''était pas arrivé en France depuis la phase de repérage pour X et Y, en 2011. On a droit à un putain de CREW venu fouler le sol français, et dont les membres ont séjourné à l''hôtel-restaurant de Bouilhac . De cette résidence cinq étoiles ont émergé deux photos. La première, tu l''as vue dans ma news précédente. Il est temps de dévoiler la seconde :'
   translation: 今回のような集まりは、2011年の『X・Y』のロケハン以来、フランスではなかったことだ。まさにすごいスタッフがフランスの地を踏み、ブイヤックのホテル・レストランに滞在したんだ。この五つ星ホテルから、2枚の写真が出てきた。1枚目は、前のニュースで見たと思う。そろそろ2枚目を公開しよう：
 - type: image
-  image: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/002.jpg
+  image: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/002.webp
 - type: paragraph
   original: 'La carte du restaurant rassemble douze signatures et une dédicace à Christophe Maury (le chef cuisinier, en haut à gauche). Trois de ces signatures me sont difficiles d''accès. Il pourrait s''agir de Sawada Misako et Tonaga Kenji ou Tominaga Kenji, mais pas sûr. Attardons-nous sur le reste. Il est temps d''étudier le CREW :'
   translation: レストランのメニューには12人のサインと、クリストフ・モーリーさん（料理長、左上）への寄せ書きが書かれている。そのうち3つのサインは判読が難しい。サワダ・ミサコさんとトナガ・ケンジさん、あるいはトミナガ・ケンジさんかもしれないが、確証はない。残りの部分に注目しよう。いよいよこのスタッフたちを詳しく見ていく時間だ：

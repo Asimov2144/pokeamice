@@ -19,7 +19,7 @@ interview_id: PKMN-1107
 organization: 株式会社宝可梦 / Ash Concept 株式会社 / 森井由佳
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/000.jpg
+hero_image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 粉丝社群
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/000.jpg
+  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/000.webp
   alt: 白底静物实拍：一只手轻提起淡紫色“百变怪杯”，下方露出一只晶莹剔透、刚脱模成型的红色果冻百变怪，周围还摆有数只同款果冻
 - type: heading
   level: 2
@@ -56,7 +56,7 @@ parallel_items:
 - original: 開発のきっかけは、ライセンスプロデュース部の担当者がアッシュコンセプトの「ネコカップ」と「コネコカップ」を目にしたこと。これは、ごはんやゼリー、砂、雪など、さまざまなものをネコ型にできるカップです。
   translation: 开发的契机，是授权制作部负责人注意到了Ash Concept推出的“猫杯”与“小猫杯”——两款能把米饭、果冻、细沙、白雪等万物都塑成猫咪造型的模具杯。
 - type: image
-  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/001.jpg
+  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/001.webp
   alt: 沐浴在自然光下的木桌上并排摆放着Ash Concept旗下的两款深灰黑色模具杯：左侧为伏卧造型的“猫杯”，右侧为端坐造型的“小猫杯”
   caption: "“猫杯”（左）与“小猫杯”"
   caption_original: "「ネコカップ」（左）と「コネコカップ」"
@@ -65,7 +65,7 @@ parallel_items:
 - original: 「きっと面白いものができるはず！」と、すぐさまアッシュコンセプトへ協業を打診しました。
   translation: “一定能做出好玩的产品！”负责人当即向Ash Concept发出了合作邀约。
 - type: image
-  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/002.jpg
+  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/002.webp
   alt: 餐桌上的脱模瞬间实拍：双手将米白色“小猫杯”垂直向上提起，白瓷盘中现出一只光亮Q弹的琥珀色小猫造型布丁
 - original: また、コラボレーションを打診した背景には、企業姿勢への共感があったといいます。
   translation: 此外，促成这次合作邀约的背后，还有对其企业理念的深切共鸣。
@@ -83,7 +83,7 @@ parallel_items:
 - original: 偶然にも、今回の「ネコカップ」「コネコカップ」の原型を担当していたのが森井さんその人だったのです。ポケモンの担当者は、おもしろい縁を感じたと笑います。
   translation: "巧合的是，此前“猫杯”“小猫杯”的原型设计正是出自森井之手。宝可梦的负责人笑着说，这真是一段奇妙的缘分。"
 - type: image
-  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/003.jpg
+  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/003.webp
   alt: 森井由佳担任卡面立体造型创作的三张宝可梦集换式卡牌并列展示：从左至右依次为燃烧虫、皮皮与美录坦的黏土实景摄影卡面
   caption: "森井由佳创作的宝可梦卡牌立体造型艺术"
   caption_original: "森井さんが手掛けたポケモンカードの立体造形のアート"
@@ -95,7 +95,7 @@ parallel_items:
   translation: "终于迎来了试作品验收日。在Ash Concept的巧妙安排下，盛满果冻的百变怪杯呈现在众人眼前。"
   note: Ash Concept是日本一家从事创意杂货与生活用品企划开发的企业。
 - type: image
-  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/004.jpg
+  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/004.webp
   alt: 白色反光台面上并列展示的晶莹红色百变怪果冻（左）与淡紫色“百变怪杯”本体（右），两者轮廓与微笑表情如出一辙
 - original: 「お皿に置かれたカップから、“ぷるん”とゼリーのメタモンが現れたんです。まさに私が思い描いていたメタモンのイメージそのものでした。『これは多くの人に楽しんでもらえる』。もう、試作品を見た瞬間に確信しましたね」と担当者は興奮気味に話します。
   translation: “从倒扣在盘中的杯子里，一只果冻百变怪‘噗噜’一下弹了出来。那正是我脑海里描绘的百变怪模样。‘这一定会让很多人乐在其中。’看到试作品的瞬间，我就笃定了。”负责人难掩兴奋地说道。
@@ -112,7 +112,7 @@ parallel_items:
 - original: 「『何にでもなれる』というコンセプトが、ユーザーのみなさんの創造力によってさらに拡張されていくのを見て、本当にうれしくなりました」（担当者）
   translation: “看到‘能变成万物’这一概念因大家的创造力而不断延展，我由衷感到喜悦。”（负责人）
 - type: image
-  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/005.jpg
+  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/005.webp
   alt: 白底美食创意示例：白瓷小盘中盛着以“百变怪杯”压制塑形的白米饭百变怪，正面用海苔点缀出标志性的豆豆眼与微笑
 - type: heading
   level: 2
@@ -125,7 +125,7 @@ parallel_items:
 - original: 「スーパーマーケットや雑貨店といった日常の中にライセンス商品が存在することで、ポケモンを知らない人にも興味を持ってもらうきっかけが生まれます。こうして新たなファンが生まれることが、ポケモンを数百年続く存在にするという、私たちの大きな目標につながっていくと考えています」
   translation: “当授权商品出现在超市、杂货店等日常角落，原本不了解宝可梦的人便有了产生兴趣的契机。我们相信，新粉丝的不断加入，终将通往让宝可梦延续数百年这一宏大目标。”
 - type: image
-  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/006.jpg
+  image: /assets/img/interviews/2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii/006.webp
   alt: 室内茶几一角的生活陈设照：米灰色圆托盘上错落摆放着透明白、烟灰紫与淡紫三款“百变怪杯”作为摆件，旁侧衬以陶艺花瓶与棕色沙发
 - original: ポケモンと、すばらしいものづくりが出会うことで生まれた「メタモンカップ」。手にとった人たちの数だけ、メタモンは「へんしん」を遂げました。
   translation: 宝可梦与匠心工艺相遇，催生了这款“百变怪杯”。有多少人将它捧在手中，百变怪便完成了多少次“变身”。

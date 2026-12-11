@@ -71,7 +71,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/000.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/000.webp
   alt: 香川爱生怀抱超级雷丘 Y 毛绒玩偶、星野正昭怀抱超级雷丘 X 毛绒玩偶的灿烂合影。
 - original: Nintendo Switch、スマートフォンで配信中の『Pokémon Champions（ポケモンチャンピオンズ）』が全世界1000万DLを突破した。本作を機にポケモンバトルの面白さ・奥深さ・戦略性に改めて気づかされたプレイヤーも多いだろう。全世界1000万DL突破を記念して実現した今回の特別対談では、『ポケモンチャンピオンズ』のプロデューサー・星野正昭さんと、大のポケモンバトル好きとして知られる日本将棋連盟所属の女流棋士・香川愛生さんが、ポケモンバトルの魅力について語り合った。
   translation: 正在 Nintendo Switch 与智能手机平台配信的《Pokémon Champions》全球下载量已突破 1,000 万次。想必有不少玩家借由本作，重新领略到了宝可梦对战的趣味、深度与策略魅力。为纪念全球下载突破 1,000 万次而促成的本次特别对谈，邀请到《Pokémon Champions》制作人星野正昭先生，与素以宝可梦对战铁杆爱好者闻名的日本将棋联盟女流棋士香川爱生女士，共同畅谈宝可梦对战的迷人之处。
@@ -90,7 +90,7 @@ parallel_items:
   original: 私がはじめて遊んだのは『ポケットモンスター 金・銀』です。ポケモンバトルにハマったのは『ポケモンバトルレボリューション』（Wii、2006年）の頃からです。その頃から大会やポケモンバトル動画も見るようになって、バトル熱に火がつきました。自分だと思いもつかないような戦術を見るのも楽しかったですし、大会で人間同士の気持ちのぶつかり合いも見ていて熱くなりました。
   translation: 我玩的第一部作品是《宝可梦 金·银》，而真正迷上宝可梦对战则是从《宝可梦对战革命》（Wii，2006 年）时期开始的。从那时起我开始追看比赛和对战视频，对战之魂一下子就被点燃了。看到自己完全想不到的奇思战术固然过瘾，而在大赛舞台上目睹人与人心念激烈交锋的瞬间，更让我看得热血沸腾。
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/001.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/001.webp
   alt: 对谈现场神采飞扬讲述自己喜爱巨钳螳螂缘由的香川爱生。
   caption: 香川女士最喜欢的宝可梦是巨钳螳螂
   caption_original: 香川さんの好きなポケモンはハッサム
@@ -154,7 +154,7 @@ parallel_items:
   original: みんな「ノーガード」ででんじほうを使いたいんだと思います（笑）。
   translation: 大家肯定是冲着“无防守”必中电磁炮去的吧（笑）。
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/003.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/003.webp
   alt: 《Pokémon Champions》赛季 M-3 对战数据界面截图，展示雷丘两种超级石的使用占比统计。
   caption: 查看对战数据即可直观确认哪一块超级石占据主流（图示为赛季 M-3 数据）
   caption_original: バトルデータを確認すると、どちらのメガストーンが主流か確認できる（画像はシーズンM-3のもの）
@@ -167,7 +167,7 @@ parallel_items:
   original: 先日、「ポケモンジャパンチャンピオンシップス2026（PJCS2026）」がありましたが、8月には「ポケモンワールドチャンピオンシップス2026（ポケモンWCS2026）」があります。ますます『ポケモンチャンピオンズ』が盛り上がることが期待されますね！
   translation: 前不久刚举办了“宝可梦日本锦标赛 2026（PJCS 2026）”，8 月还有“宝可梦世界锦标赛 2026（WCS 2026）”。看来《Pokémon Champions》的热度还会一路攀升呢！
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/004.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/004.webp
   alt: 表达对亲临 WCS 赛场观战憧憬之情的香川爱生。
   caption: 直言“真想亲临现场观战宝可梦 WCS”的香川女士
   caption_original: 「ポケモンWCS」を「現地で観戦したかった」と語る香川さん
@@ -180,7 +180,7 @@ parallel_items:
   original: トレーナーの数だけバトルチームや戦略があるところがポケモンバトルの魅力ですから、ユーザーが増えたことは大会を観る側としても楽しいですよね。「PJCS2026」でも様々な名勝負が生まれて印象的でした。個人的にはメガユキメノコの「あまごい」が活躍した試合は伝説級の試合だと感じます！　1ターンの間に、あんなに目まぐるしく天気が変わる試合は見たことがありませんでした。
   translation: 有多少位训练家，就有多少套对战队伍与奇谋战术，这正是宝可梦对战的魅力所在——玩家变多了，对我们这些观赛的人来说也更过瘾。PJCS 2026 上也诞生了许多令人难忘的名局。就我个人而言，那场超级雪妖女凭一招“求雨”大放异彩的对局堪称传说级神仙局！我这辈子还没见过在一回合之内天气如此眼花缭乱来回反转的比赛。
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/005.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/005.webp
   alt: PJCS 2026 比赛录像截图，超级雪妖女使出“求雨”扭转场上天气战局的瞬间。
   caption: 令星野先生与香川女士双双惊叹的超级雪妖女“求雨”一幕（图片截自宝可梦官方 YouTube 频道视频）
   caption_original: 星野さんと香川さんも驚いたメガユキメノコの「あまごい」（画像はポケモン公式YouTubeチャンネルの動画よりスクリーンショットしたもの）

@@ -38,7 +38,7 @@ source:
   access: CEDiL 免费注册后可下载
   text_is: 讲者备注稿（発表原稿）
 original_link: https://cedil.cesa.or.jp/cedil_sessions/view/3390
-hero_image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-01.jpg
+hero_image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-01.webp
 summary: 宝可梦战斗系统随系列扩展而日趋复杂，在开发效率、可维护性与扩展性上面临瓶颈。讲者以《宝可梦 剑·盾》期间的系统重构为例，介绍通过 Section（区段）结构化游戏逻辑、通过 Event（事件）与 EventHandler（事件处理器）分离个别规格的基础设计，并分享这套共通架构在《宝可梦传说 Z-A》实时对战中的运用案例。
 session_abstract: '『ポケットモンスター』シリーズのバトルシステムは、シリーズを重ねるとともに拡張が繰り返し行われてきました。
 
@@ -75,11 +75,11 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-01.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-01.webp
   alt: CEDEC 2026 演讲封面页幻灯片，左上角为 CEDEC 2026 徽标，右上角为 Co-CREATE 标语，主体文字为“支撑宝可梦对战进化的战斗系统基础设计与运用案例”，署名株式会社 GAME FREAK 研究开发部 宝可梦战斗系统 宗像快、小幡敏宏
   caption: 演讲封面：支撑宝可梦对战进化的战斗系统基础设计与运用案例（宗像快、小幡敏宏）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-04.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-04.webp
   alt: 幻灯片“宝可梦对战介绍 ① 设定数据庞大，战斗系统内处理的信息量也多”，左侧展示密布的宝可梦图标网格，右侧列出数据规模：宝可梦 1000 种以上、招式 900 种以上、特性 300 种以上、道具 200 种以上，下方附讲者备注稿
   caption: 宝可梦对战特征 ①：超过 2400 种设定数据与持续增长的信息量
 - original: 'まずポケモンバトルに関して紹介させていただきます
@@ -110,7 +110,7 @@ parallel_items:
 
     这庞大的数据量造就了宝可梦对战的乐趣，但战斗系统需要处理的信息量也随之增大，维护品质十分艰难。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-05.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-05.webp
   alt: 幻灯片“宝可梦对战介绍 ② 被动技能（特性等）：只要满足条件就会随时发动的处理”，画面嵌入《宝可梦 朱·紫》蓝色对战场实机视频帧，展示卡比兽与钻角犀兽对战场景，下方附讲者备注稿
   caption: 宝可梦对战特征 ②：满足条件即自动触发的被动技能（以特性“威吓”为例）
 - original: '２つ目は、パッシブスキルです
@@ -132,7 +132,7 @@ parallel_items:
 
     特性“威吓”的发动条件是出场进入对战场，发动效果则是使对手的攻击能力等级下降 1 级。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-06.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-06.webp
   alt: 幻灯片“宝可梦对战介绍 ③ 对战中的参数变化：1 回合内处理的参数大多会动态变化”，画面嵌入《宝可梦 朱·紫》对战场实机视频帧，展示 Lv.50 甲贺忍蛙面对 Lv.50 蜥蜴王并展开对战指令菜单，下方附讲者备注稿
   caption: 宝可梦对战特征 ③：对战中动态变化的参数（以甲贺忍蛙的特性“变幻自如”为例）
 - original: '３つ目は、バトル中のパラメータ変化です
@@ -172,7 +172,7 @@ parallel_items:
 
     像这样，参数会随着对战状况不断变化。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-07.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-07.webp
   alt: 幻灯片“宝可梦对战介绍：宝可梦对战的特征”小结页，条列总结①设定数据庞大、②被动技能（特性等）、③对战中的参数变化三项核心特征，下方附讲者备注稿
   caption: 宝可梦对战三大核心特征小结与战斗系统专职团队职责
 - original: 'この３つの要素が、組み合わさり、相互に影響し合う非常に複雑なシステムが、ポケモンのバトルシステムです
@@ -197,13 +197,13 @@ parallel_items:
   original: ポケモンバトルシステムの基盤設計
   translation: 宝可梦战斗系统的基础设计
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-08.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-08.webp
   alt: CEDEC 2026 章节过渡页幻灯片，中央大字标题为“战斗系统的基础设计”，右上角为 Co-CREATE 标语，下方附讲者备注稿
   caption: 章节页：战斗系统的基础设计
 - original: ここからは、ポケモンバトルシステムの基盤設計について説明します。
   translation: 接下来，说明宝可梦战斗系统的基础设计。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-09.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-09.webp
   alt: 幻灯片“战斗系统的介绍”，嵌入《宝可梦 朱·紫》对战场实机视频帧，Lv.50 喷火龙与 Lv.50 皮卡丘正面对峙，右侧显示“战斗／宝可梦／包包／逃跑”指令菜单，下方附讲者备注稿
   caption: 演示视频 1：喷火龙对皮卡丘使出“火焰拳”的基础场景
 - original: '最初に、本セッションで紹介するバトルシステムとは何か、について説明します。
@@ -219,7 +219,7 @@ parallel_items:
     请先观看视频。'
   note: 原稿标注此处现场播放演示视频。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-10.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-10.webp
   alt: 幻灯片“战斗系统的介绍”示意图，左侧为喷火龙、右侧为皮卡丘，中间以橙色箭头标注“火焰拳”（火属性攻击招式，10% 概率使对手陷入灼伤），皮卡丘上方标注“伤害”与“灼伤”气泡，下方附讲者备注稿
   caption: “火焰拳”基础结果示意：皮卡丘受到伤害并陷入灼伤
 - original: '先ほどの動画では、プレイヤーが「ほのおのパンチ」を選択し、リザードンが技を放ちました。
@@ -243,7 +243,7 @@ parallel_items:
 
     喷火龙使出“火焰拳”后，对手的皮卡丘受到伤害，并陷入了“灼伤”状态。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-11.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-11.webp
   alt: 幻灯片“战斗系统的介绍”进阶条件示意图，上方加入烈日图标表示天气“晴天”，左侧喷火龙携带红色树果“樱子果”，右侧皮卡丘标注特性“静电”，中央为“火焰拳”橙色箭头，下方附讲者备注稿
   caption: 进阶条件设定：天气“晴天”、喷火龙携带“樱子果”、皮卡丘具备“静电”
 - original: 'もう少し複雑なケースを見てみましょう。
@@ -267,7 +267,7 @@ parallel_items:
 
     在这种情况下使出“火焰拳”，会发生什么呢？'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-12.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-12.webp
   alt: 幻灯片“战斗系统的介绍”进阶演示视频帧，嵌入《宝可梦 朱·紫》对战场画面，Lv.50 喷火龙与 Lv.50 皮卡丘在附加晴天、樱子果与静电条件下对战，下方附讲者备注稿
   caption: 演示视频 2：叠加天气、特性与道具条件后的“火焰拳”对战实机演示
 - original: 'では、実際の動画をご覧ください。
@@ -288,7 +288,7 @@ parallel_items:
     由此可见，即便同样使出“火焰拳”，随着宝可梦参数与对战场地状况的不同，所发生的事象也会随之变化。'
   note: 原稿标注此处现场播放演示视频。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-13.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-13.webp
   alt: 幻灯片“什么是战斗系统”输入输出概念图，左侧灰色方框标示“谁、做什么（输入）”，经箭头指向中央“计算事象（战斗系统）”，再输出至右侧“会发生什么？（输出）”，下方附讲者备注稿
   caption: 战斗系统的定义：由行动输入计算对战事象并输出结果
 - original: '本セッションで紹介するバトルシステムとは、バトルにおいて発生する事象を決定するシステムです。
@@ -319,7 +319,7 @@ parallel_items:
 
     换言之，战斗系统就是基于“谁、做什么”的输入数据，计算“会发生什么？”的系统。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-14.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-14.webp
   alt: 幻灯片“什么是战斗系统”案例拆解图，顶部输入为喷火龙使出“火焰拳”，经“事象计算”输出六步连锁结果：伤害、灼伤、静电发动、麻痹、樱子果发动、麻痹回复，下方附讲者备注稿
   caption: 进阶案例输入输出拆解：一次“火焰拳”引发的六步连锁事象
 - original: '先ほどの動画に当てはめてみましょう。
@@ -381,7 +381,7 @@ parallel_items:
 
     此时，喷火龙的“樱子果”发动。“樱子果”是在陷入“麻痹”状态时自动发动、用于治愈“麻痹”的道具。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-15.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-15.webp
   alt: 第 14 页讲者备注稿溢出续页（纯文字空白页，无幻灯片画面，正文已完整收录于后续段落）
   hidden: true
 - original: '★「クラボのみ」が発動した結果、リザードンの「まひ」状態が治りました。
@@ -408,7 +408,7 @@ parallel_items:
 
     像这样，即使选择的行动完全相同，发生的事象与计算结果也会随携带物品等状况而变化。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-16.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-16.webp
   alt: 幻灯片“战斗系统所处的环境”总结图，上方为输入、战斗系统、输出框图，下方三条橙色标签标注“结果随状况变化”“更复杂的事象介入”“招式·特性·道具持续增加”，汇入底部“贯穿系列保障对战品质与一致性”
   caption: 战斗系统所处的环境：在持续增长与复杂交互中保障系列品质与一致性
 - original: '繰り返しになりますが、ユーザーが選択した行動から、特性や道具、天気などの状況を加味したうえで、発生する事象を決定することがバトルシステムの役割です。
@@ -456,7 +456,7 @@ parallel_items:
 
     接下来，我将结合课题解决案例，介绍为实现这一目标而打造的基础设计。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-17.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-17.webp
   alt: CEDEC 2026 章节过渡页幻灯片，中央大字标题为“战斗系统设计的背景”，右上角为 Co-CREATE 标语，下方附讲者备注稿
   caption: 章节页：战斗系统设计的背景
 - original: 'これからバトルシステムの設計思想を紹介するのですが、設計の話に入る前に、当時のバトル開発の背景をお話しします。
@@ -468,7 +468,7 @@ parallel_items:
 
     因为这一背景对设计思想产生了深远影响。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-18.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-18.webp
   alt: 幻灯片“战斗系统的设计思想：背景”时间轴前半段，纵向列举 1996 年《红·绿》、1999 年《金·银》（追加属性与天气）、2002 年《红宝石·蓝宝石》（特性与双打）、2006 年《钻石·珍珠》（扩充招式特性道具）、2010 年《黑·白》（三打对战）、2013 年《X·Y》（超级进化），右侧蓝色竖向大箭头标注“既有系统的扩展”
   caption: 宝可梦对战演变史（1996—2013）：长期通过扩展既有系统应对新规格
 - original: '簡単にですが、ポケモンバトルの進化の歴史を簡単に振り返ります。
@@ -504,7 +504,7 @@ parallel_items:
 
     宝可梦对战虽一路演进至此，但从实现角度看，这些仍处于既有系统的扩展范围之内。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-19.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-19.webp
   alt: 幻灯片“战斗系统的设计思想：背景”时间轴后半段，黄点高亮标注 2016 年《太阳·月亮》（皇家对战）为转折点，续列 2019 年《剑·盾》（极巨团体战）、2022 年《宝可梦传说 阿尔宙斯》（脱离回合制）、2022 年《朱·紫》（太晶团体战）、2025 年《宝可梦传说 Z-A》（高动作性对战），均以橙色标签标示
   caption: 宝可梦对战演变史（2016—2025）：以《太阳·月亮》为转折迈向多样化对战规则
 - original: '転機となったのは、2016年の『ポケットモンスターサン・ムーン』でした。
@@ -516,7 +516,7 @@ parallel_items:
 
     以《太阳·月亮》中登场的特殊对战“皇家对战”为开端，开发团队开始面临需要实现传统框架难以承载的多样化对战规则的需求。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-20.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-20.webp
   alt: 幻灯片“战斗系统的设计思想：当时的课题”，上方四个深红色方框并列显示“文件肥大化”“类职责过多”“紧密耦合”“函数巨大化”，下方醒目红框总结“亦即在可维护性与扩展性上存在严重课题！”，下方附讲者备注稿
   caption: 重构前的核心痛点：文件肥大、职责过多、紧耦合与函数巨大化
 - original: 'このように、シリーズを重ねるごとに進化してきたポケモンバトルです
@@ -566,13 +566,13 @@ parallel_items:
   original: バトルシステムの設計思想
   translation: 战斗系统的设计思想
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-22.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-22.webp
   alt: CEDEC 2026 章节过渡页幻灯片，中央大字标题为“战斗系统的设计思想”，下方附讲者备注稿
   caption: 章节页：战斗系统的设计思想
 - original: ここからは、バトルシステムの設計思想を紹介していきます。
   translation: 接下来，介绍战斗系统的设计思想。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-23.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-23.webp
   alt: 幻灯片“战斗系统的设计思想：重构的设计要件”四宫格卡片图，以蓝底高亮上方“结构化（Structuring）”与“扩展性（Extensibility）”，下方为“灵活性（Flexibility）”与“可维护性（Maintainability）”，每项附要点说明
   caption: 系统重构的四大设计要件：聚焦“结构化”与“扩展性”
 - original: '先ほど紹介した課題を解消すべく、新しいバトルシステムには、図に示した4つの要件を定義しました。
@@ -619,25 +619,25 @@ parallel_items:
 
     本次演讲将聚焦于“结构化”与“扩展性”。灵活性与可维护性大多是实现前两项后水到渠成的成果，因此会在说明过程中适时提及。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-24.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-24.webp
   alt: CEDEC 2026 章节过渡页幻灯片，中央大字标题为“战斗系统的设计”，下方附讲者备注稿
   caption: 章节页：战斗系统的具体设计
 - original: では、具体的な設計について紹介していきます。
   translation: 那么，下面介绍具体的系统设计。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-25.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-25.webp
   alt: 幻灯片“战斗系统的设计：结构化”定义页，左侧圆角框标示“结构化（Structuring）”，右侧列举三项要点：明确类职责分担使任何人实现皆结构一致、消除实现者差异、制定编写规则
   caption: 设计原则 1：结构化的定义与目标
 - original: まず着手したのは、ゲームロジックの構造化です。
   translation: 我们首先着手的是游戏逻辑的结构化。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-26.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-26.webp
   alt: 幻灯片“战斗系统的设计：结构化”核心公式页，中央醒目展示“结构化（Structuring）= Section”，下方附讲者备注稿
   caption: 引入 Section 机制实现游戏逻辑的结构化
 - original: ゲームロジックを簡潔に表すための設計として、Sectionという機構を導入しました。
   translation: 为了简洁地表达游戏逻辑，我们引入了名为 Section（区段）的机制。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-27.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-27.webp
   alt: 幻灯片“战斗系统的设计：结构化”复杂度示意页，左侧为喷火龙“火焰拳”的纵向四步流程（含晴天 1.5 倍的攻击力决定→防御力决定→伤害算出→HP 减少），右侧黑框列举 900 余种招式、300 余种特性、200 余种道具并指向红色爆炸图标“复杂化”
   caption: 直接向主流程堆叠海量招式、特性与道具将导致逻辑迅速复杂化
 - original: 'ゲームロジックの構造化について、具体例で説明します。
@@ -687,7 +687,7 @@ parallel_items:
 
     因此，如果照直逐一实现，游戏逻辑必然会愈发复杂。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-28.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-28.webp
   alt: 幻灯片“战斗系统的设计：结构化”职责分类图，以黄色竖框将攻击力决定、防御力决定、伤害算出、HP 减少圈定为“游戏逻辑”，以蓝色方框将右侧“考虑天气变为 1.5 倍”分离标注为“个别规格”
   caption: 按处理性质拆分为“游戏逻辑”与“个别规格”
 - original: 'そこで、処理の「種類」に着目し、
@@ -709,7 +709,7 @@ parallel_items:
 
     而个别规格，则是指招式、特性、道具等各自的具体实现。在此例中，天气“晴天”的效果就属于个别规格。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-29.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-29.webp
   alt: 幻灯片“战斗系统的设计：结构化”Section 命名规则图，底部将黄色主流程标示为“游戏逻辑 = Section”，右侧橙色警示框在“个别规格”下方强调“个别规格不写入 Section”
   caption: 将游戏逻辑最小单元命名为 Section，并严禁混入个别规格
 - original: 'そして、これらのゲームロジックの最小単位を
@@ -754,13 +754,13 @@ parallel_items:
 
     顺带一提，个别规格部分会在稍后的“扩展性”章节详述。为便于讲解，这里先暂时隐去 Section 以外的部分。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-30.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-30.webp
   alt: 幻灯片“战斗系统的设计：结构化”精简流程图，隐去个别规格后仅保留纵向排列的四个白框：攻击力决定→防御力决定→伤害算出→HP 减少
   caption: 剥离个别规格后的纯 Section 基础流程
 - original: そして、Sectionの話に戻ります。
   translation: 现在回到 Section 的话题。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-31.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-31.webp
   alt: 幻灯片“战斗系统的设计：结构化”层级封装第 1 步，左侧为“伤害计算→HP 减少”，右侧以黄色高亮区域展开“伤害计算”内部包含的“攻击力决定→防御力决定→伤害算出”三个子 Section
   caption: Section 层级结构 ①：将三项基础步骤封装为“伤害计算 Section”
 - original: 'Sectionは階層構造を持つことができます。
@@ -783,7 +783,7 @@ parallel_items:
     其内部构成即表现为：“伤害计算 Section”下辖“攻击力决定”“防御力决定”“伤害算出”三个子 Section。'
   note: 讲者原稿此处笔误将最内层的“伤害算出”重复写作“伤害计算 Section”，据幻灯片图示校为“伤害算出”。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-32.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-32.webp
   alt: 幻灯片“战斗系统的设计：结构化”层级封装第 2 步，左侧将整体归纳为单个“伤害赋予”框，右侧以黄色高亮区域展示其内部包含“伤害计算”与“HP 减少”两层子结构
   caption: Section 层级结构 ②：封装为“伤害赋予 Section”
 - original: '次に、ダメージ計算、HP減少の処理、
@@ -793,7 +793,7 @@ parallel_items:
     Sectionとしてまとめることができます。'
   translation: 接着，伤害计算与 HP 减少这两项处理合起来便是造成伤害的完整流程，因此可以归拢为“伤害赋予 Section”。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-33.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-33.webp
   alt: 幻灯片“战斗系统的设计：结构化”层级封装第 3 步，最左侧新增顶层“招式效果”框，右侧以黄色高亮区域展开其下辖的“伤害赋予”及子级 Section
   caption: Section 层级结构 ③：顶层封装为“招式效果 Section”
 - original: 'さらに、
@@ -803,13 +803,13 @@ parallel_items:
     「ほのおのパンチ」という技の効果を計算する処理なので、「技効果Section」と名付けることができます。'
   translation: 更进一步，这整个流程是在计算“火焰拳”这一招式的效果，因此可以命名为“招式效果 Section”。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-34.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-34.webp
   alt: 幻灯片“战斗系统的设计：结构化”净版树状图，清晰展示喷火龙“火焰拳”从“招式效果→伤害赋予→伤害计算／HP 减少→攻击力决定／防御力决定／伤害算出”的完整层级调用链
   caption: “火焰拳”造成伤害处理的完整 Section 层级树
 - original: これで、「ほのおのパンチ」でダメージを与える処理のゲームロジックが完成しました。
   translation: 至此，“火焰拳”造成伤害处理的游戏逻辑就搭建完成了。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-35.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-35.webp
   alt: 幻灯片“战斗系统的设计：结构化”追加效果扩展图，黄色高亮标出“招式效果”下方新增并列的“异常状态赋予”Section，左侧附注火焰拳偶尔使对手陷入灼伤的说明
   caption: 在“招式效果 Section”内并列加入“异常状态赋予 Section”
 - original: 'しかし、
@@ -827,7 +827,7 @@ parallel_items:
 
     为了实现这一点，我们在“招式效果 Section”内再加入“异常状态赋予 Section”。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-36.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-36.webp
   alt: 幻灯片“战斗系统的设计：结构化”最终完整树状图，以简洁清晰的黑白框图呈现包含伤害赋予与异常状态赋予的“火焰拳”完整游戏逻辑结构
   caption: 整理完成的“火焰拳”Section 完整游戏逻辑图
 - original: 'これで、「ほのおのパンチ」のゲームロジックを整理することができました。
@@ -851,7 +851,7 @@ parallel_items:
 
     此外，在游戏逻辑的结构化中，核心在于“明确职责与规则”。将个别规格排除出 Section，能够抑制 Section 的复杂化，让游戏逻辑的整体脉络一目了然。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-37.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-37.webp
   alt: 幻灯片“战斗系统的设计：扩展性”定义页，左侧圆角框标示“扩展性（Extensibility）”，右侧列举两项定义：不修改既有代码即可追加招式与特性、可将不需要的规格从构建中删除
   caption: 设计原则 2：扩展性的定义与目标
 - original: '次に拡張性について説明します。
@@ -878,13 +878,13 @@ parallel_items:
 
     因此，让游戏逻辑具备经得起持续扩展的设计至关重要。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-38.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-38.webp
   alt: 幻灯片“战斗系统的设计：扩展性”核心公式页，中央醒目展示“扩展性（Extensibility）= Event / EventHandler”，下方附讲者备注稿
   caption: 引入 Event 与 EventHandler 机制实现系统扩展性
 - original: この課題に対応するため、「Event」と「EventHandler」という機構を設計しました。
   translation: 为应对这一课题，我们设计了“Event（事件）”与“EventHandler（事件处理器）”机制。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-39.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-39.webp
   alt: 幻灯片“战斗系统的设计：扩展性”定位图，在完整的“火焰拳”Section 层级树中以亮黄色高亮标出右侧的“攻击力决定”Section 作为后续剖析焦点
   caption: 聚焦“火焰拳”流程中的“攻击力决定 Section”
 - original: 'EventとEventHandlerを説明するために、「ほのおのパンチ」のゲームフローに戻ります。
@@ -896,7 +896,7 @@ parallel_items:
 
     这里聚焦于“攻击力决定 Section”。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-40.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-40.webp
   alt: 幻灯片“战斗系统的设计：扩展性”多因素列举图，左侧为“攻击力决定 Section”，右侧黄色气泡列举影响攻击力的多项规格：天气“晴天”、特性“猛火”“大力士”“毅力”、道具“讲究头带”“电气球”“粗骨头”等
   caption: “攻击力决定 Section”需要考量的众多天气、特性与道具补正因素
 - original: '例えば「攻撃力を決定するSection」では、
@@ -931,7 +931,7 @@ parallel_items:
 
     因此，我们引入了 Event 与 EventHandler，作为实现招式、特性、道具等个别规格的机制。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-41.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-41.webp
   alt: 幻灯片“战斗系统的设计：扩展性”核心交互模型图，自左向右为“Section（游戏逻辑）”触发黄色菱形“Event（个别规格可介入的点）”，右侧黄色框“EventHandler（个别规格）”响应 Event 并沿顶部弧形箭头“影响 Section 的计算结果”
   caption: Event 与 EventHandler 的核心交互模型
 - original: 'EventとEventHandlerについて説明します。
@@ -962,7 +962,7 @@ parallel_items:
 
     通过这一结构，个别规格的实现得以从 Section 中剥离；由此便可在不改动游戏逻辑本体的前提下追加个别规格。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-42.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-42.webp
   alt: 幻灯片“战斗系统的设计：扩展性”多处理器叠加图，由“攻击力决定 Section”触发“攻击力补正 Event”，右侧并行连接特性“猛火”、天气“晴天”、道具“讲究头带”三个 1.5 倍 EventHandler 共同参与补正
   caption: 多个 EventHandler 并行响应“攻击力补正 Event”并叠加效果
 - original: '例えば、攻撃力を決定するSectionに当てはめてみます。
@@ -998,13 +998,13 @@ parallel_items:
 
     由此形成的结构是：综合考量多个因素的补正后，算出最终的攻击力。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-43.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-43.webp
   alt: 幻灯片“战斗系统的设计：扩展性”套用前总览图，呈现包含伤害赋予与异常状态赋予的完整“火焰拳”Section 树状图，准备接入 EventHandler
   caption: 将 Event 与 EventHandler 套用回“火焰拳”完整流程
 - original: 「ほのおのパンチ」の例に当てはめてみます。
   translation: 现在将其套用回“火焰拳”的例子。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-44.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-44.webp
   alt: 幻灯片“战斗系统的设计：扩展性”接入示意图，在完整“火焰拳”流程中以黄色高亮标出“攻击力决定”→“攻击力补正 Event”→“天气‘晴天’ Handler”的串联链路
   caption: “攻击力决定 Section”经由“攻击力补正 Event”触发“晴天 Handler”
 - original: 'さきほど紹介したように、
@@ -1014,7 +1014,7 @@ parallel_items:
     ★天気「晴れ」のEventHandlerが攻撃力を1.5倍にします。'
   translation: 如刚才所介绍的，由“攻击力决定 Section”发出“攻击力补正 Event”，再由天气“晴天”的 EventHandler 将攻击力提升至 1.5 倍。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-45.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-45.webp
   alt: 幻灯片“战斗系统的设计：扩展性”多节点处理器网络图，在“攻击力补正 Event”与“防御力补正 Event”旁以淡灰圆角框展开众多 Handler（猛火、讲究头带、大力士、反射壁、毛皮大衣、巧可果），凸显扩展数量之庞大
   caption: 实际对战中各 Section 背后挂载着海量 EventHandler
 - original: 'また、実際には、
@@ -1036,7 +1036,7 @@ parallel_items:
 
     若把这些全部写进 Section，Section 会不断肥大化是不言而喻的。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-46.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-46.webp
   alt: 幻灯片“战斗系统的设计：扩展性”单处理器响应多事件图，同一“天气‘晴天’ Handler”同时连接至“攻击力补正 Event”（红框标注火属性 1.5 倍）与“防御力补正 Event”（蓝框标注水属性 0.5 倍）
   caption: 单个 EventHandler 同时响应多个 Event（以天气“晴天”为例）
 - original: 'また、同じHandlerは複数のEventに反応することができます。
@@ -1073,7 +1073,7 @@ parallel_items:
 
     如果把这段逻辑写在 Section 一侧，“晴天”的相关实现就会分散到多个 Section 中；而集中到 EventHandler 内部后，相关实现得以归拢于一处，有效提升了可维护性。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-47.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-47.webp
   alt: 幻灯片“战斗系统的设计：扩展性”三栏总结图，标题为“Event / EventHandler 的优点”，并列三项优势：不改主逻辑即可追加个别规格、可将不需要的规格排除出构建、可将作品固有规格从游戏逻辑中分离
   caption: Event / EventHandler 机制的三大核心优点
 - original: 'まとめると、EventとEventHandlerには、次の３つの利点があります。
@@ -1106,7 +1106,7 @@ parallel_items:
 
     第三，能够分离作品固有规格的实现。例如超级进化、太晶化这类大型机制并非贯穿全系列登场；将它们同样实现为 EventHandler，便可在不改动游戏逻辑本体的情况下完成接入。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-48.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-48.webp
   alt: 幻灯片“战斗系统的设计：结构化 + 扩展性”主题引出页，中央大字显示“插入 / 连锁”，下方附讲者备注稿
   caption: 结构化与扩展性的延伸功能：实现“插入”与“连锁”
 - original: 'さらに、このEvent/EventHandlerの仕組みには、もう1つ重要な機能があります。
@@ -1115,7 +1115,7 @@ parallel_items:
     それは、ポケモンバトル特有の「割り込み」と「連鎖」の実現です。'
   translation: 不仅如此，Event / EventHandler 机制还承担着另一项重要功能——实现宝可梦对战特有的“插入”与“连锁”。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-49.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-49.webp
   alt: 幻灯片“战斗系统的设计：插入 / 连锁”复盘视频帧，再次展示《宝可梦 朱·紫》中喷火龙与皮卡丘的实机对战画面，用于回顾“静电”插入与“樱子果”连锁触发过程
   caption: 复盘演示视频：解析“静电”插入与“樱子果”连锁的触发过程
 - original: 'ここで、割り込み、連鎖とは何か説明します。
@@ -1145,7 +1145,7 @@ parallel_items:
     下面说明这些行为是如何实现的。'
   note: 原稿标注此处现场播放演示视频。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-50.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-50.webp
   alt: 幻灯片“战斗系统的设计：插入 / 连锁”聚焦图，在“火焰拳”树状流程左下角加入带“静电”标签的皮卡丘图标，准备剖析静电效果的实现方式
   caption: 在“火焰拳”流程中考虑皮卡丘特性“静电”的实现
 - original: '「ほのおのパンチ」のゲームロジックに戻ります。
@@ -1160,7 +1160,7 @@ parallel_items:
 
     这里思考如何实现皮卡丘的特性“静电”。为便于说明，先暂时隐藏无关的 Section。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-51.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-51.webp
   alt: 幻灯片“战斗系统的设计：插入 / 连锁”反例示意图，演示若直接把静电的“异常状态赋予”硬编码塞入主流程，底部黄色警示框提示“需要扩展游戏逻辑！”
   caption: 反例：将“静电”直接写入主流程将导致游戏逻辑持续膨胀
 - original: '「せいでんき」でリザードンを「まひ」にする処理を追加したいのです
@@ -1187,7 +1187,7 @@ parallel_items:
 
     我们先把游戏流程复原。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-52.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-52.webp
   alt: 幻灯片“战斗系统的设计：插入 / 连锁”递归调用第 1 步，在“招式效果”末尾新增“招式效果后处理”Section 并触发“反应 Event”，由“静电 Handler”反过来调用“异常状态赋予”Section 使喷火龙陷入麻痹
   caption: 赋予 EventHandler 调用任意 Section 的能力：实现“静电”插入发动
 - original: 'そこで、EventHandlerに、任意のSectionを呼び出せる機能を追加しました
@@ -1227,7 +1227,7 @@ parallel_items:
 
     此前介绍的 EventHandler 仅影响 Section 的计算结果，而赋予其开启新游戏流程的能力后，响应“反应 Event”的“静电”EventHandler 即可调用“异常状态赋予 Section”来扩展游戏逻辑，最终令喷火龙陷入“麻痹”状态。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-53.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-53.webp
   alt: 幻灯片“战斗系统的设计：插入 / 连锁”完整递归链路图，在“静电 Handler”调用的“异常状态赋予”之后继续触发“异常状态 Event”，激活“樱子果 Handler”并调用“异常状态回复”Section 治愈喷火龙麻痹
   caption: 递归链条延伸：“异常状态 Event”触发“樱子果 Handler”实现连锁治愈
 - original: 'さらに、リザードンが持つ「クラボのみ」の発動まで見てみましょう。
@@ -1264,7 +1264,7 @@ parallel_items:
 
     既能在不修改主流程的前提下扩展游戏流程，也能通过增删 EventHandler 灵活适配各部作品的定制需求。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-54.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-54.webp
   alt: 幻灯片“战斗系统的设计：插入 / 连锁”递归复用标注图，用灰底高亮框出流程中两次出现的“异常状态赋予”Section，左侧标注“同一个 Section 被递归调用”，说明分别用于皮卡丘灼伤与喷火龙麻痹
   caption: 递归复用机制：同一“异常状态赋予 Section”在连锁中被多次调用
 - original: 'ここでポイントとなるのは、この一連の流れの中で同じSectionが再帰的に呼ばれ得る、ということです。
@@ -1304,7 +1304,7 @@ parallel_items:
 
     正是这种结构，支撑起了宝可梦对战中被动技能带来的插入与连锁行为。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-55.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-55.webp
   alt: 幻灯片“战斗系统的设计：插入 / 连锁”最终全链路全景图，完整整合喷火龙“火焰拳”的招式效果、伤害赋予、晴天补正、皮卡丘灼伤、招式效果后处理、静电插入致麻痹与樱子果连锁回复全过程
   caption: “火焰拳”叠加晴天、静电与樱子果的完整 Section / Event / EventHandler 执行全景
 - original: '以上で、リザードンの「ほのおのパンチ」の実行フローを図のように整理できました。
@@ -1339,7 +1339,7 @@ parallel_items:
 
     依靠这套结构，我们能够在不修改主游戏逻辑的前提下，令各类事象彼此连锁，实现游戏逻辑的灵活扩展。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-56.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-56.webp
   alt: 幻灯片“战斗系统的设计总结”架构总览图，上方归纳“结构化（Section）”与“扩展性（Event / EventHandler）”两层要点，汇入底部“构建贯穿系列保障对战品质与一致性的基础”
   caption: 战斗系统基础设计总结：以结构化与扩展性保障系列品质与一致性
 - original: 'ここまでに紹介した設計についてまとめます。
@@ -1392,7 +1392,7 @@ parallel_items:
 - original: これまでの運用事例とともに紹介します
   translation: 下面结合迄今的运用案例作一介绍。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-58.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-58.webp
   alt: CEDEC 2026 章节过渡页幻灯片，顶部标题为“已发售作品中的运用案例”，下方附讲者关于《宝可梦传说 Z-A》实时对战的备注稿
   caption: 章节页：已发售作品中的运用案例——以《宝可梦传说 Z-A》为例
 - original: 'ここからは、発売済みタイトルでの運用事例に関して説明させていただきます
@@ -1428,7 +1428,7 @@ parallel_items:
 
     下面说明我们是如何复用同一套战斗系统的。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-59.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-59.webp
   alt: 幻灯片“已发售作品中的运用案例”回合制流程图，展示以往回合制对战的 Section 层级：“行动执行”→“招式效果”→纵向并列的“发动判定”“命中判定”“伤害赋予”
   caption: 以往回合制对战（《剑·盾》《朱·紫》）的 Section 简化层级结构
 - original: 'まずは構造化がどのように役だったのか説明させていただきます
@@ -1472,7 +1472,7 @@ parallel_items:
 
     其中，“发动判定 Section”负责检查是否因冰冻状态而无法行动等条件。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-60.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-60.webp
   alt: 第 59 页讲者备注稿溢出续页（纯文字空白页，无幻灯片画面，正文已完整收录于后续段落）
   hidden: true
 - original: '命中判定セクションでは、技の命中率、対象の回避率等を元に命中するかの計算処理を行っています
@@ -1488,7 +1488,7 @@ parallel_items:
 
     作为回合制对战核心的“行动执行 Section”需要输出一回合内发生的所有事象，本页幻灯片虽作了简化，但实际执行着数量众多的 Section。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-61.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-61.webp
   alt: 幻灯片“已发售作品中的运用案例”实时制取舍对比图，在回合制 Section 结构上以红色叉号划掉“行动执行”“招式效果”与“命中判定”，保留可原样复用的“发动判定”与“伤害赋予”
   caption: 《宝可梦传说 Z-A》实时对战对既有 Section 的取舍与复用
 - original: '続きましてZAのバトルを説明させていただきます
@@ -1509,7 +1509,7 @@ parallel_items:
 
     能够依据规格调整 Section 的调用顺序与内部处理，并灵活进行取舍，正是得益于基础设计的结构化。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-62.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-62.webp
   alt: 幻灯片“已发售作品中的运用案例”实机演示画面，展示《宝可梦传说 Z-A》密阿雷市石板广场的实时对战：主角指挥 Lv.10 小锯鳄迎战 Lv.10 暖暖猪，右侧提示暖暖猪使出“滚动”，右下角显示十字键位招式界面
   caption: 《宝可梦传说 Z-A》实时对战演示：小锯鳄对战暖暖猪
 - original: 'ZAバトルでどのようにセクションが使われたのか、具体的に説明させていただきます
@@ -1520,7 +1520,7 @@ parallel_items:
 
     请再次观看《Z-A》的实际对战视频。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-63.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-63.webp
   alt: 幻灯片“已发售作品中的运用案例”实时制执行映射图，左侧为游戏行为“选择招式→出招→招式命中”，分别通过箭头映射到右侧切分出的“发动判定”Section、碰撞体“命中判定”以及“伤害赋予”Section
   caption: 《宝可梦传说 Z-A》实时对战对既有 Section 的切分与调用方式
 - original: 'このバトルでは、技のボタンが押されると技発動できるか判定セクションが呼ばれます★その後は、判定結果に応じたリアクションを行います
@@ -1543,7 +1543,7 @@ parallel_items:
 
     像这样，在《Z-A》的对战中，我们从战斗系统里切分出“发动判定 Section”和“伤害赋予 Section”，按契合实时玩法的方式加以运用。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-64.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-64.webp
   alt: 幻灯片“已发售作品中的运用案例”招式“守住”实机演示画面，展示《宝可梦传说 Z-A》对战场中 Lv.38 路卡利欧面对 Lv.36 粉香香使出的“月亮之力”，右下角招式键位包含子弹拳、守住、龙之波动与波导弹
   caption: 《宝可梦传说 Z-A》招式规格变更实例：路卡利欧使用“守住”
 - original: '続いては、拡張性がどのように役だったのか説明させていただきます
@@ -1572,7 +1572,7 @@ parallel_items:
 
     回合制对战中的“守住”是在该回合内不受对手招式影响的规格；而在《Z-A》中，改为在一定时间内进入“守住”状态、抵挡对手招式的规格。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-65.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-65.webp
   alt: 幻灯片“已发售作品中的运用案例”招式“守住”处理器替换对比图，上方“以往的回合制对战”中“发动判定→守住 Handler”被红色叉号划除，下方“Z-A 的对战”改为“伤害赋予→守住 Handler”
   caption: “守住”实现对比：移除回合制 Handler，替换为响应“伤害赋予”的实时制 Handler
 - original: 'ターン制のまもるハンドラは、発動判定セクションで呼ばれるイベントに反応し、発動を失敗させる処理でしたが
@@ -1595,7 +1595,7 @@ parallel_items:
 
     此外，已经制作完成的效果 EventHandler 可以反复复用，也是一大优势。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-66.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-66.webp
   alt: 幻灯片“已发售作品中的运用案例”总结框图，标题为“通过基础的结构化与扩展性，以共通的战斗系统应对多样对战形式”，上方并列“回合制对战”与“实时对战”两个方框，下方由共通的“战斗系统”支撑
   caption: 运用案例总结：同一套共通战斗系统同时支撑回合制与实时对战
 - original: '運用事例のまとめです
@@ -1616,7 +1616,7 @@ parallel_items:
 
     我们认为，能够在共通战斗系统之上构建不同形态的对战，对改善开发效率与稳定品质作出了重要贡献。'
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-67.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-battle-system-deck/slide-67.webp
   alt: CEDEC 2026 演讲结语幻灯片“最后”，列出两大核心要点：1. 将游戏逻辑按“可复用的单位”分割；2. 将个别规格“从主逻辑中分离”，下方附讲者结束语备注稿
   caption: 演讲总结：拆分可复用逻辑单元与分离个别规格的两大设计原则
 - original: 'さいごに、本セッションのまとめです

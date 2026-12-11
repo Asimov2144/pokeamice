@@ -25,7 +25,7 @@ source_kind: media_interview
 author: 野泽慧（撰文）
 interviewer: 野泽慧（撰文）
 interviewee: 那须基仁、须藤秀希
-hero_image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/014.jpg
+hero_image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/014.webp
 translator: PokeAmice（DeepSeek 初译）
 original_lang: ja
 translation_lang: zh-CN
@@ -63,14 +63,14 @@ parallel_items:
 - original: 今回解説いただいたのは、本作のCGIスーパーバイザーを務めた那須基仁氏と、レイアウトスーパーバイザーを務めた須藤秀希氏。CGチームを取りまとめている二人は、本作をどのように捉えているのだろうか。
   translation: 本次为我们解说的是担任本作 CGI 监修的那须基仁与担任布局监修的须藤秀希。统领 CG 团队的两位负责人是如何看待这部作品的？
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/001.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/001.webp
   alt: 《超梦的逆袭 EVOLUTION》CGI 监修那须基仁（OLM Digital）身穿砖红色开衫接受采访的肖像
 - original: 那須基仁氏
   translation: 那须基仁
 - original: （CGIスーパーバイザー）
   translation: （CGI 监修）
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/002.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/002.webp
   alt: 《超梦的逆袭 EVOLUTION》布局监修须藤秀希（OLM Digital）头戴米色鸭舌帽、身穿浅色条纹短袖衬衫在桌前比划讲解
 - original: 須藤秀希氏
   translation: 须藤秀希
@@ -87,7 +87,7 @@ parallel_items:
   original: 01：モデリング
   translation: 01：建模
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/003.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/003.webp
   alt: 《超梦的逆袭 EVOLUTION》小智 3D 角色模型多角度转面图：上排为全身四视图，下排为头部特写四视图
 - original: モデリングは、2Dのデザインから3Dモデルを作成する工程です。ゲームなどで3D化されているポケモンとは違い、サトシやタケシなど人間のキャラクターは、初めての3D化でした。TVアニメシリーズは、無印篇から始まり現在放送されている『サン&ムーン』で6作目ですが、各シリーズによってキャラクターの描かれ方が違います。
   translation: 建模是将 2D 设计转化为 3D 模型的工序。与早已在游戏等作品中 3D 化的宝可梦不同，小智和小刚等人类角色还是首次 3D 化。电视动画系列从无印篇算起，到目前播出的《太阳&月亮》已是第 6 部，各系列对角色的画风刻画各不相同。
@@ -106,10 +106,10 @@ parallel_items:
 - original: まつ毛で表現したタケシの目
   translation: 用睫毛表现的小刚双眼
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/004.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/004.webp
   alt: 《超梦的逆袭 EVOLUTION》小刚全身 3D 角色模型正面渲染图（A-pose，身着绿色背心与褐色长裤）
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/005.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/005.webp
   alt: 《超梦的逆袭 EVOLUTION》小刚面部 3D 模型特写：以密集粗短的睫毛立体呈现其标志性的眯眯眼
   caption: 小刚 3D 全身模型（左）与面部特写（右）：团队在眼睑密集植入粗硬的短睫毛，远景镜头下呈现类似手绘动画的线条感；同时依循真实人眼的生长位置排布，向眼尾自然收淡以兼顾写实质感。
 - original: ■モデラーを目指す若手へのアドバイス
@@ -135,10 +135,10 @@ parallel_items:
 - original: キャラクターの表情を作る仕組み
   translation: 制作角色表情的机制
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/006.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/006.webp
   alt: Maya 视口中的小智头部 3D 面部绑定界面：面部布满黄色表情控制器点位，呈皱眉坚毅神情
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/007.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/007.webp
   alt: Maya 视口中的小智头部 3D 面部绑定界面：通过调节面部控制器切换为瞪眼张嘴的惊讶表情
   caption: 为了做出丰富的神态，角色面部配备了可操控眉毛、嘴唇、瞳孔等各部位的控制器。动画师通过调节各项参数塑造喜悦、悲伤、惊讶等表情，这本身也非常考验动画师的“表演功力”。
 - original: ポケモンたちのリグは現実の生き物の骨格を参考にしています。アニメーションにも現実の生き物の要素を取り入れながら、ポケモンごとの独特な動きを再現していきます。ポケモンらしい動きを追求するため、それぞれの特徴をまとめた表も作成しました。また今作では、コンピュータ演算で動きをつけていくシミュレーションを用いて、髪の毛や服、筋肉の動きなどを表現しています。
@@ -146,10 +146,10 @@ parallel_items:
 - original: ポケモンの動きを作る仕組み(ドンファン）
   translation: 制作宝可梦动作的机制（顿甲）
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/008.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/008.webp
   alt: 顿甲动作与变形设定表：列出重量感、肌肉与皮肤松弛等绑定要求，下方以绿、红两色标注3D模型的肌肉与脂肪晃动区域及动作草图
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/009.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/009.webp
   alt: Maya 视口中的顿甲 3D 骨骼绑定与次级晃动控制器界面，右侧显示 Channel Box 弹簧阻尼与重力参数
   caption: 团队为每只宝可梦都以文字梳理了晃动、肌肉、重量感、柔软度等动态特征（如“弯腿时产生自然褶皱”），动画师与绑定师据此沟通，决定在哪些部位加入晃动控制器与肌肉变形，打造自然动态。
 - original: ■アニメーターを目指す若手へのアドバイス
@@ -178,10 +178,10 @@ parallel_items:
 - original: ライティングによって空気感を演出する
   translation: 通过灯光营造氛围
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/012.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/012.webp
   alt: 新岛对战场地俯视 3D 灯光渲染图：明亮的白暖色聚光灯照亮中央竞技台
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/013.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/013.webp
   alt: 同一俯视视角下切换为幽暗青绿色环境灯光的新岛对战场地 3D 渲染图
   caption: 对战场地布景灯光对比：追求自然光效的本作在 Maya 中布设了多套场景灯光方案，只需勾选即可一键切换不同氛围的照明模式。
 - original: ■ライティングアーティストを目指す若手へのアドバイス
@@ -196,7 +196,7 @@ parallel_items:
   original: 04：エフェクト
   translation: 04：特效
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/014.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/014.webp
   alt: 《超梦的逆袭 EVOLUTION》高潮场景 3DCG 剧照：石化倒在对战场地精灵球图案上的小智与身旁哭泣的皮卡丘，周遭漂浮着蓝色发光泪珠粒子
 - original: 「爆発、水しぶきや光などの特殊効果や自然現象を作り出し、物語に臨場感を与える」のがエフェクトの役目です。エフェクトには大きく分けて、現実世界に起こる現象を再現するものと、非現実的な超常現象を表現するものとの2つがあります。
   translation: 特效的职责在于“创造爆炸、水花、光线等特殊效果与自然现象，为故事赋予临场感”。特效大致分为两类：再现现实世界的自然现象，以及表现非现实的超自然现象。
@@ -207,19 +207,19 @@ parallel_items:
 - original: リアリティあふれる嵐の再現
   translation: 充满真实感的暴风雨再现
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/015.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/015.webp
   alt: Maya 暴风雨海面镜头布局预览截图（MTTM01_SCN021003_LOscenes.w10.ma）：显示起伏的蓝色海浪基础模型与风暴云层结构
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/016.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/016.webp
   alt: 《超梦的逆袭 EVOLUTION》暴风雨海面最终 3DCG 渲染画面：翻涌的惊涛白浪、弥漫的水雾与乌云间的闪电
   caption: 暴风雨海面镜头对比（左为 Maya 布局阶段，右为最终渲染效果）：还原现实自然现象需要遵循物理规律。团队围绕客船停航时的浪高、船只颠簸幅度及积雨云高度等做了大量考据，以严谨调研营造出令人畏惧的狂涛气势。
 - original: 作画的エフェクト
   translation: 手绘风格的特效
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/017.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/017.webp
   alt: 《超梦的逆袭 EVOLUTION》皮卡丘在蓝天白云间跃起施放“十万伏特”的最终 3DCG 渲染画面，金色粗大电弧贯空而出
 - type: image
-  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/018.jpg
+  image: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/018.webp
   alt: Houdini FX 16.5 中的“十万伏特”特效制作界面：左侧视口显示皮卡丘灰色模型与黄色闪电样条网格，右侧为程序化节点网络
   caption: 皮卡丘招牌招式“十万伏特”最终渲染画面（左）与 Houdini FX 制作界面（右）：宝可梦招式特效是制作中的一大难点，既要忠实于多年来电视动画观众熟悉的经典印象，又要以全 3DCG 呈现逼真而富有魄力的视觉效果。
 - original: ■エフェクトアーティストを目指す若手へのアドバイス

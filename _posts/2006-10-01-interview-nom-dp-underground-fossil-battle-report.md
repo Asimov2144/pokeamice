@@ -107,7 +107,7 @@ parallel_items:
   original: 全部遊びつくせるのか？　ものすごいボリューム！
   translation: 真的能全部玩透吗？惊人的内容量！
 - type: image
-  image: /assets/img/interviews/2006-10-01-dp/ph_3.jpg
+  image: /assets/img/interviews/2006-10-01-dp/ph_3.webp
   caption: 游戏画面
   alt: 游戏画面
 - type: paragraph

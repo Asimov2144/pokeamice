@@ -29,7 +29,7 @@ parallel_items:
 - type: image
   caption: Official Nintendo Magazineの特集記事：『ポケットモンスター X・Y』のアートディレクターを務める杉森建が、アーティストとしての創作の壁に直面した経験を語る
   original_caption: 'Official Nintendo Magazine feature: Ken Sugimori got ''artist''s block'' during Pokemon X and Y development'
-  image: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.jpg
+  image: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.webp
 - speaker: Official Nintendo Magazine（Thomas East）
   original: Pokemon designer Ken Sugimori has admitted that he struggled to create Xerneas and Yveltal, the two main legendary Pokemon in Pokemon X and Y. Speaking with Japanese magazine Famitsu, Sugimori said that he had to work with another artist at Game Freak to complete the designs of the Pokemon who adorn the front covers of Pokemon X and Pokemon Y.
   translation: ポケモンのデザイナーである杉森建氏は、『ポケットモンスター X・Y』の2体のメインとなる伝説のポケモン、ゼルネアスとイベルタルの制作に苦労したことを明かした。日本の雑誌「ファミ通」のインタビューで杉森氏は、『ポケットモンスター X』と『ポケットモンスター Y』のパッケージを飾るこれらのポケモンのデザインを完成させるため、ゲームフリークの別のアーティストと協力する必要があったと語っている。

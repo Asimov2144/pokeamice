@@ -15,7 +15,7 @@ permalink: /interview-corocoro-coco-okazaki-taiiku/
 era_skin: '2019'
 original_lang: ja
 interview_id: PKMN-0019
-hero_image: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/02_bacb2978e5bc8a012f26a57fbb76b0b7.jpg
+hero_image: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/02_bacb2978e5bc8a012f26a57fbb76b0b7.webp
 source_name: コロコロオンライン（CoroCoro Online）
 source_url: https://corocoro.jp/special/152162/
 original_link: https://corocoro.jp/special/152162/
@@ -36,7 +36,7 @@ entities:
 speakers:
 - name: 冈崎体育
   role: 音乐总监 / 创作歌手
-  avatar: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/02_bacb2978e5bc8a012f26a57fbb76b0b7.jpg
+  avatar: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/02_bacb2978e5bc8a012f26a57fbb76b0b7.webp
 - name: CoroCoro Online
   role: 采访记者
 parallel_items:
@@ -44,14 +44,14 @@ parallel_items:
   translation: 宝可梦电影最新作《宝可梦：皮卡丘和可可的冒险》正在热映！为纪念影片公映，CoroCoro Online特别推出主创与声优系列专访。本期为您带来音乐总监冈崎体育的采访，满载歌曲创作幕后秘闻，精彩不容错过！
   original: ポケモン映画最新作『劇場版ポケットモンスター ココ』絶賛上映中！コロコロオンラインでは、映画の公開を記念してスタッフ・キャストインタビューを実施!! 本記事では、音楽プロデュースを務める岡崎体育さんへのインタビューをお届け！ 岡崎さんが手掛ける楽曲の制作に関する経緯など、見逃せないお話が盛りだくさんの内容となっているぞ！
 - type: image
-  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/01_441a608629850219a6353b411ae6ac43.jpg
+  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/01_441a608629850219a6353b411ae6ac43.webp
   alt: CoroCoro Online专访头图横幅，画面中身穿灰色西装的冈崎体育开怀畅谈，左侧印有日文专访标题
   caption: CoroCoro Online《宝可梦：皮卡丘和可可的冒险》音乐总监冈崎体育专访头图
 - type: narrative
   translation: 【个人简介】冈崎体育，生于京都府。2016年凭专辑《BASIN TECHNO》正式主流出道，如今活跃于音乐界一线。在《宝可梦：皮卡丘和可可的冒险》中首次担任音乐总监。
   original: 【プロフィール概要】岡崎体育京都府出身。2016年、アルバム『BASIN TECHNO』でメジャーデビュー。現在、音楽業界の第一線で活躍中のアーティスト。「劇場版ポケットモンスター ココ」では、自身初となる音楽プロデュースを担当している。
 - type: image
-  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/02_bacb2978e5bc8a012f26a57fbb76b0b7.jpg
+  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/02_bacb2978e5bc8a012f26a57fbb76b0b7.webp
   alt: 身穿灰色西装、打圆点领带的冈崎体育手捧头戴探险帽的皮卡丘毛绒玩偶，面露微笑直视镜头
   caption: 首次担任宝可梦电影音乐总监的冈崎体育手捧探险皮卡丘玩偶留影
 - type: heading
@@ -63,7 +63,7 @@ parallel_items:
   original: 本日はよろしくお願いいたします！先日、「岡崎体育探検隊」と称した企画を『月刊コロコロコミック』に3号連続（10～12月号）で連載させていただきました。本当にありがとうございました。
   role: question
 - type: image
-  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/03_745b47cbbeab25cc8299dbb4164974df.jpg
+  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/03_745b47cbbeab25cc8299dbb4164974df.webp
   alt: “冈崎体育探险队”连载企划横幅，身穿卡其色探险服的冈崎体育在白板前举起萨戮德插画与编辑部成员互动
   caption: 《月刊CoroCoro Comic》连载企划“冈崎体育探险队”宣传图
 - speaker: 冈崎体育
@@ -84,7 +84,7 @@ parallel_items:
   original: お世話になりました(笑)。本当にありがとうございました！
   role: question
 - type: image
-  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/04_697cbba659dd555fee0996fdd45b6c16.jpg
+  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/04_697cbba659dd555fee0996fdd45b6c16.webp
   alt: “冈崎体育探险队”森林秘境特辑横幅，手提红色油灯的冈崎体育在树林中露出惊愕神情，身后现出萨戮德身影
   caption: CoroCoro Online“冈崎体育探险队”秘境目击萨戮德企划宣传图
 - type: heading
@@ -96,7 +96,7 @@ parallel_items:
   original: では、本題に入りたいと思います。まずは、テーマソング「ふしぎなふしぎな生きもの」についてお伺いします。この曲は“父親”目線で歌われている楽曲ですが、前回のインタビューでは岡崎さんは父親の心情を理解するために、実際にご友人たちにお話を聞いたと伺いました。
   role: question
 - type: image
-  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/05_0aaff8723ff36f8603ec70ec1b95f782.jpg
+  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/05_0aaff8723ff36f8603ec70ec1b95f782.webp
   alt: 冈崎体育前期专访横幅，他身穿卡其色衬衫坐在摆满《CoroCoro Comic》杂志的书架前开怀大笑
   caption: CoroCoro Online前期刊载的冈崎体育音乐制作专访宣传图
 - speaker: CoroCoro Online
@@ -152,7 +152,7 @@ parallel_items:
   original: 今後はよりいっそう表現の幅が広がりそうですね！また、同じく前回のインタビューでは、「ふしぎなふしぎな生きもの」は制作初期からトータス松本（ウルフルズ）さんの声をイメージしてつくられた曲だということもお伺いしました。今回、試写会で実際に聴いて、冈崎さんの「この曲はトータス松本さんの声しか考えられない」という言葉はその通りだったと思います！
   role: question
 - type: image
-  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/06_74d05e8b078fa0f38ca4faa273e5daa9.jpg
+  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/06_74d05e8b078fa0f38ca4faa273e5daa9.webp
   alt: 冈崎体育坐在木质会议桌前伸出双手侃侃而谈，桌面上摆着探险皮卡丘毛绒玩偶
   caption: 在采访现场畅谈与乌龟松本合作录歌幕后故事的冈崎体育
 - speaker: CoroCoro Online
@@ -248,7 +248,7 @@ parallel_items:
   original: たしかに最高でした！
   role: question
 - type: image
-  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/07_742a57ca63e3d94ed54f1d4ab6dea121.jpg
+  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/07_742a57ca63e3d94ed54f1d4ab6dea121.webp
   alt: 冈崎体育面向镜头、举起双手认真阐述创作心得，身旁木桌上坐着探险皮卡丘玩偶
   caption: 分享插曲与片尾曲构思细节时的冈崎体育
 - type: heading
@@ -293,7 +293,7 @@ parallel_items:
   original: 今回の楽曲、本当に最高でした!! 本当にありがとうございました！
   role: question
 - type: image
-  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/08_727410cefce0504b72b48fafa4fb4c18.jpg
+  src: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/08_727410cefce0504b72b48fafa4fb4c18.webp
   alt: 冈崎体育笑得眉眼弯弯、高举着探险皮卡丘毛绒玩偶的受访留影
   caption: 采访结束时手捧探险皮卡丘玩偶开怀大笑的冈崎体育
 - type: narrative

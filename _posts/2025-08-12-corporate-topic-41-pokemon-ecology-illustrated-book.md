@@ -19,7 +19,7 @@ interview_id: PKMN-1084
 organization: 株式会社宝可梦 / 株式会社小学馆
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/000.jpg
+hero_image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -47,7 +47,7 @@ topics:
 - 艺术与工艺
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/000.jpg
+  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/000.webp
   alt: 明黄色背景上斜放的精装书《宝可梦生态图鉴》（小学馆出版）实拍图：封面绘满皮卡丘、莱希拉姆、吼鲸王、土台龟等众多宝可梦在陆地、海洋与天空中栖息互动的生态群像
 - type: heading
   level: 2
@@ -62,7 +62,7 @@ parallel_items:
 - original: 生息する地域によって異なるポケモンの姿のこと
   translation: ※注：指因栖息地区不同而各异的宝可梦形态。
 - type: image
-  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/001.jpg
+  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/001.webp
   alt: 《宝可梦生态图鉴》插画：烈日与彩虹映照的碧空绿岛上，多只脖颈修长高耸的阿罗拉椰蛋树与身形矮壮的普通椰蛋树并立，直观展现光照环境对形态的影响
   caption: "因环境而改变外观的椰子宝可梦——椰蛋树（摘自《宝可梦生态图鉴》）"
   caption_original: "環境によって見た目が変わるやしのみポケモン、ナッシー（『ポケモン生態図鑑』より抜粋）"
@@ -71,7 +71,7 @@ parallel_items:
 - original: ビデオゲーム『ポケットモンスター』シリーズでは、ゲーム内でポケモンを捕まえるとその詳しい情報がポケモン図鑑に登録されます。あるシリーズでは生息環境、別のシリーズでは採餌など、その内容はゲームのタイトルごとに少しずつ異なります。
   translation: 在电子游戏《宝可梦》系列中，玩家捕捉到宝可梦后，其详细信息就会被收录进宝可梦图鉴。不同作品的记载侧重各有差异，有的写栖息环境，有的写觅食方式。
 - type: image
-  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/002.jpg
+  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/002.webp
   alt: 《宝可梦 红·绿》（左）与《宝可梦 朱》（右）中妙蛙花图鉴界面对比截图：左侧为黑白像素图鉴，记载其花香能抚平斗志；右侧为彩色图鉴，记载其吸收阳光化作能量、夏季更强
   caption: "《宝可梦 红·绿》（左）与《宝可梦 朱》（右）的图鉴。同一只宝可梦也写着不同的说明"
   caption_original: "『ポケットモンスター 赤・緑』（左）と『ポケットモンスター スカーレット』（右）の図鑑。同じポケモンでも別の説明が書かれている"
@@ -99,7 +99,7 @@ parallel_items:
 - original: また、本書では、生き物の生態について子どもたち自身に考えてもらえるような工夫を加えました。冒頭で「ポケモンの生態の調べ方」ページを作り、後半には自分の観察結果を書き込める「ふしぎ発見シート」を用意しています。
   translation: 此外，本书还融入了引导孩子们自主思考生物生态的巧思：开篇设有“宝可梦生态的调查方法”页面，书末则附有可填写观察记录的“奇趣发现表”。
 - type: image
-  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/004.jpg
+  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/004.webp
   alt: 《宝可梦生态图鉴》实践篇跨页内文图：左页以口呆花、树才怪、巨翅飞鱼为例讲解观察思路并附范例卡片，右页为空白的“宝可梦奇趣发现表”供小读者填写观察心得
   caption: "书中也解说了观察宝可梦的视角（摘自《宝可梦生态图鉴》）"
   caption_original: "ポケモンを観察する視点についても解説（ポケモン生態図鑑』より抜粋）"
@@ -117,7 +117,7 @@ parallel_items:
 - original: 本書では、きのしたさんの専門知識が活かされた場面が少なくありません。例えば、きつつきポケモンのツツケラが、えさをしまうために木に穴をあけるこのシーン。
   translation: 书中处处可见木下专业知识的闪光之处。比如，啄木鸟宝可梦小笃儿为储藏食物而在树干上凿洞的这一幕。
 - type: image
-  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/005.jpg
+  image: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/005.webp
   alt: 《宝可梦生态图鉴》树洞贮食生态插画：右侧树干上一只小笃儿将尾羽牢牢抵在树皮上稳住身形啄洞，旁有同伴与迷你芙、电飞鼠；左侧两只帕奇利兹正将树果藏进树洞中
   caption: "小笃儿将尾羽根部抵在树干上稳住身形的模样（摘自《宝可梦生态图鉴》）"
   caption_original: "ツツケラが尾根を木に当ててふんばるようす（『ポケモン生態図鑑』より抜粋）"

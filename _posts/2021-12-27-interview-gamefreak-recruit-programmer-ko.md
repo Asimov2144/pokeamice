@@ -30,7 +30,7 @@ interviewee: K.O.
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方程序员员工介绍：研究生阶段钻研 3D 性能分析可视化工具、出于对《宝可梦》系列的热爱加入 GAME FREAK 的系统程序员 K.O.，回顾入职 3 个月培训后配属开发二部、从试错中领悟通用数据编辑工具快速迭代之道的经历；讲述将云技术引入开发环境以集中管理分散数据、大幅压缩开发耗时与成本的成就感，以及秉持“哪怕千万分之一概率的漏洞也绝不放过”的严谨态度、依托研发部用最新技术从底层支撑全社开发的志向。
-hero_image: /assets/img/interviews/gamefreak-recruit-ko/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-ko/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -42,7 +42,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ko/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ko/mv.webp
   alt: 身穿白色短袖 Polo 衫、戴细框眼镜的 GAME FREAK 系统程序员 K.O. 站在玻璃隔断与开发工位林立的办公区内微笑合影
   caption: GAME FREAK 系统程序员 K.O.：坚信自身成长必将带动公司整体进步
 - type: heading
@@ -90,7 +90,7 @@ parallel_items:
   original: 最新技術で、開発環境の改善に貢献したい。
   translation: 希望借由最新技术，为改善开发环境贡献力量。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ko/img-03.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ko/img-03.webp
   alt: K.O. 坐在双屏开发工作站前敲击键盘编码，显示器旁摆放着水伊布与火伊布毛绒玩偶
   caption: 在摆有水伊布与火伊布玩偶的双屏工位前专注开发
 - type: text

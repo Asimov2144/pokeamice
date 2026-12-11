@@ -44,7 +44,7 @@ parallel_items:
   original: ""
   translation: "序章：《Nintendo Power》与宝可梦大人物们的对谈（第134期）"
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.webp
   caption: 《Nintendo Power》第134期封面（2000年7月号），刊载《金·银》北美发售前对核心主创的圆桌访谈。
   alt: Nintendo Power 134期封面
 - type: heading
@@ -52,7 +52,7 @@ parallel_items:
 - original: Normally, I only publish Pokemon interviews that I’ve paid to have translated from their original Japanese texts. Like this2011 interviewwhere Ken Sugimori explains the origin stories of Gen 5’s Starter Pokemon. But the interview you’ll be reading below was actually published in English, in the July 2000 issue of Nintendo Power Magazine. But since the magazine is defunct, and the interview is almost two decades of old, I thought it would be a good idea to archive it here and add some commentary based on what we’ve learned in the 20 years since.
   translation: 通常，我只发布付费请人从日文原文翻译的宝可梦专访，比如2011年杉森建讲述第五世代初始宝可梦起源的这篇采访。但下面这篇专访原本就是以英文刊登在2000年7月号《Nintendo Power》杂志上的。鉴于该杂志现已停刊，且这篇采访距今已近二十年，我觉得将它归档于此，并结合二十年来陆续披露的信息添上一些评注，会是个不错的主意。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Photo.png
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Photo.webp
   caption: GAME FREAK与Creatures六位受访主创合影（左起）：增田顺一、石原恒和、杉森建、森本茂树、太田健程、一之濑刚。
   alt: 主创全明星合影
 - type: heading
@@ -76,14 +76,14 @@ parallel_items:
   original: Composer for Gold & Silver
   translation: 《金·银》作曲
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/001.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/001.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_001
 - type: heading
   level: 2
   original: ""
   translation: "第1章：超越红蓝——《金·银》三年开发"
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/RBY.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/RBY.webp
   caption: 北美版初代《宝可梦 红·蓝·皮卡丘》三作包装。
   alt: 初代游戏包装
 - speaker: Nintendo Power
@@ -111,15 +111,15 @@ parallel_items:
   translation: 依然是同一个宝可梦世界，但故事完全不同，还会见到许多新宝可梦。眼下我还不能透露更多。
   role: answer
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/JP-Gold.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/JP-Gold.webp
   caption: 《宝可梦 金》日版包装盒，封面绘有凤王。
   alt: 宝可梦金包装
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/002.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/002.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_002
   caption: '日本第一世代发售期：1996年2月–1998年9月'
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/003.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/003.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_003
   caption: '北美《金·银》发售：2000年10月'
 - type: heading
@@ -155,17 +155,17 @@ parallel_items:
   translation: 我负责程序，试着搭建一套更顺手的开发体系。虽然做了一些改进，但因为日程很紧，没能全部实现。
   role: answer
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Iwata.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Iwata.webp
   caption: 时任HAL研究所社长岩田聪协助编写数据压缩程序，帮助团队解决了《金·银》的容量难题。
   alt: 岩田聪压缩代码历史
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/004.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/004.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_004
   caption: 转载者“第一世代废案”视频截图
 - original: And as I explained in my video aboutGen 2’s cut content, Satoru Iwata even volunteered to help Game Freak with their programming problems in Gold & Silver. This is despite the fact Iwata was actually president of HAL Laboratories at the time, not a member of Game Freak — he just helped out with their data compression issues for the fun of it.
   translation: 正如我在第二世代废案视频里提到的，岩田聪甚至主动协助GAME FREAK解决《金·银》的编程难题。当时他身为HAL研究所社长，并非GAME FREAK员工——只是出于兴趣顺手帮他们解决了数据压缩问题。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/005.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/005.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_005
   caption: 转载者“第二世代废案”视频截图
 - type: heading
@@ -173,7 +173,7 @@ parallel_items:
   original: ""
   translation: "第3章：数百只被删减的宝可梦——杉森建谈设计构想"
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/SW-Intro.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/SW-Intro.webp
   caption: 1997年任天堂Space World展会公开的《宝可梦 金·银》早期试玩版标题画面。
   alt: Space World 1997开场画面
 - speaker: Nintendo Power
@@ -199,15 +199,15 @@ parallel_items:
 - original: But here, Sugimori’s saying they created HUNDREDS of new Pokemon for Gen 2. Most of these Pokemon ended up getting scrapped, with only 100 making their way into the final product. We know at least 40-70 were cut from the Spaceworld build, but it sounds like an even larger number of Pokemon were cut either before Spaceworld, or after — in the two years between the Spaceworld ’97 demo and the games’ 1999 launch in Japan.
   translation: 但杉森在这里提到，他们为第二世代构思了数百只新宝可梦，最终绝大多数被废弃，只有100只进入正式版。已知Space World试玩版里至少砍掉了40到70只，不过听起来还有更多宝可梦是在Space World之前，或在1997年Space World试玩版与1999年日本发售之间的两年里被删减的。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/006.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/006.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_006
   caption: 转载者关于《金·银》试玩版废案设计的推文
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/007.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/007.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_007
   caption: 2018年田尻智传记漫画封面
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Satoshi-Manga.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Satoshi-Manga.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_Satoshi-Manga
   caption: 2018年田尻智传记漫画中公开的早期点阵图
 - type: heading
@@ -231,7 +231,7 @@ parallel_items:
   translation: 咕咕，它只有一只脚。小时候我养过一只宠物鸟，有天惊讶地看到它竟单脚站着。后来我才知道那种鸟本来如此，但当时给我留下极深印象，久久难忘，于是以此为灵感创作了咕咕。
   role: answer
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Hoot.png
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Hoot.webp
   caption: 咕咕（Hoothoot）官方立绘：设计灵感源自杉森建童年所养单脚站立的宠物鸟。
   alt: 咕咕设计概念
 - speaker: 太田健程
@@ -243,7 +243,7 @@ parallel_items:
   translation: 梦幻。我在初代《宝可梦》开发结束前两周创造了它，我欠梦幻太多了。
   role: answer
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Shigeki.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Shigeki.webp
   caption: 森本茂树与梦幻：他在初代除错功能移除后腾出的约300字节空间中加入了梦幻。
   alt: 森本茂树与梦幻
 - speaker: 森本茂树
@@ -259,7 +259,7 @@ parallel_items:
   original: ""
   translation: "第5章：面向未来——第三世代的早期动向"
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Sap.png
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Sap.webp
   caption: 石原恒和在2000年夏提及的《金·银》后续新作，即2002年登陆GBA的《宝可梦 红宝石·蓝宝石》。
   alt: 红蓝宝石早期暗示
 - speaker: Nintendo Power
@@ -273,7 +273,7 @@ parallel_items:
 - original: The “new Pokémon game” mentioned by Ishihara is of course Ruby & Sapphire, which launched on the Gameboy Advance in 2002. Selling over 16 million units combined, Ruby & Sapphire were the best-selling games to ever land on the GBA. What’s more, Ishihara’s goal of “a world without language barriers” was achieved — Ruby & Sapphire were the first games in the series to allow for trading between different language versions.
   translation: 石原口中的“新宝可梦游戏”自然是2002年登陆Game Boy Advance的《红宝石·蓝宝石》。两作合计销量突破1600万套，成为GBA史上最畅销的游戏。更重要的是，石原“消除语言障碍”的目标得以实现——《红宝石·蓝宝石》首次在系列中支持不同语言版本间互相交换。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/008.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/008.webp
   alt: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金·银》百余只废案重构与千禧年全员座谈会_008
   caption: 转载源网站（Lava Cut Content）的Patreon赞助横幅
 interviewee: 一之濑刚, 增田顺一, 太田健程, 杉森建, 森本茂树, 石原恒和

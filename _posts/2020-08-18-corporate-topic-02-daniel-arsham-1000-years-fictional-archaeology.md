@@ -42,7 +42,7 @@ topics:
 - 艺术与工艺
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/000.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/000.webp
   alt: 丹尼尔·阿尔轩创作的浅粉白色结晶风化风格“Pokémon”立体标志雕塑
 - type: heading
   level: 2
@@ -72,14 +72,14 @@ parallel_items:
 - original: こうして、ポケモンの彫刻作品シリーズ「Relics of Kanto Through Time（西暦3020年に発掘したポケットモンスター 赤・緑の世界）」の制作が決定。異能な現代アーティストとポケモンのコラボレーションにより、かつてみたことのないアート作品が制作されていきました。
   translation: 宝可梦雕塑系列“Relics of Kanto Through Time（公元3020年发掘的《宝可梦 红·绿》世界）”就此敲定。这位才华独具的当代艺术家与宝可梦携手，创作出别开生面的艺术作品。
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/001.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/001.webp
   alt: 丹尼尔·阿尔轩创作的白色结晶风化皮卡丘雕塑，耳部、面部与胸口呈现石英结晶蚀洞
 - original: また、ポケモン好きなダニエルさんは、作品の制作中も自身のインスタグラムでピカチュウのスケッチを披露。アート界隈の人々やポケモンファンたちを驚かせました。
   translation: 此外，热爱宝可梦的丹尼尔在创作期间还在个人Instagram上晒出皮卡丘素描，令艺术界人士与宝可梦粉丝大为惊喜。
 - original: 「なぜ、ダニエル・アーシャムがポケモンを？」「新たなプロジェクトが始動しているのか？」など、さまざまな推測が飛び交い、SNS上で大きな話題となりました。
   translation: “丹尼尔·阿尔轩怎么会画宝可梦？”“难道有新企划要启动了？”种种猜测在社交媒体上不胫而走，引发广泛热议。
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/002.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/002.webp
   alt: 丹尼尔·阿尔轩在Instagram公开的两幅结晶风化宝可梦铅笔素描，左为绘制中的皮卡丘，右为完成的小火龙
   caption: "丹尼尔·阿尔轩发布在Instagram上的宝可梦素描"
   caption_original: "ダニエル・アーシャムさんのInstagramにアップされたポケモンのスケッチ"

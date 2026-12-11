@@ -12,7 +12,7 @@ outlet: G4TV
 outlet_url: http://www.g4tv.com/thefeed/blog/post/694186/junichi-masuda--takeshi-kawachimaru-talk-pokemon-platinum-particle-physics-bridges-and-more/
 original_lang: en
 era_skin: '2006'
-featured_image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.jpg
+featured_image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.webp
 description: 2009年《宝可梦 白金》北美发售前夕，G4TV专访制作人增田顺一与总监川内丸武史。两人谈及以相对论、物质与反物质、CP对称性破坏为灵感设计的毁坏的世界，对战开拓区的规则与家庭交流初衷，皮丘与晃晃斑的构思，第四世代物理与特殊招式分类调整，以及增田顺一借金门大桥结构对《宝可梦》所作的比喻。
 workflow:
   proofreading: manual-verified
@@ -22,7 +22,7 @@ parallel_items:
 - original: You see, yesterday, I went to Nintendo's office to chat with GameFreak director Junichi Masuda and game designer Takeshi Kawachimaru. Masuda-san has been with the company since its inception, working on the original Pokemon role-playing games. He's one of the big reasons I've lost hundreds (thousands?) of hours of my life to Pokemon. Kawachimaru has also been contributing to Pokemon games for a long time, as well getting the spotlight in Pokemon Platinum (due out next week!). I chatted with the two about Platinum, particle physics, the Pokemon phenomenon, the surprising complexity of the series, future Pokemon games, and Masuda-san's fascination with bridges. I also turned into a total fan, asking them to sign some of my Pokemon goods and pose with some of my Pokemon toys. Here's my interview with these distinguished gentlemen from GameFreak.
   translation: 昨天我前往任天堂办公室，与GAME FREAK董事增田顺一及游戏设计师川内丸武史聊了聊。增田先生自公司创立起便在其中效力，参与过初代《宝可梦》RPG的开发，也是让我把人生中数百（或许数千？）小时耗在宝可梦上的“罪魁祸首”之一。川内丸先生同样长期为宝可梦系列出力，并在（下周即将发售的！）《宝可梦 白金》中走到台前。我们谈了《白金》、粒子物理学、宝可梦现象、系列出人意料的深度、未来新作，以及增田先生对桥梁的痴迷。我还彻底化身粉丝，请他们在我的宝可梦周边上签名，并和我的玩具合影。以下是与两位GAME FREAK绅士的访谈实录。
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.webp
   caption: 增田顺一（左）与川内丸武史（右）手持即将发售的北美版《宝可梦 白金》实体卡带合影（摄影：Raymond Padilla / G4TV）
   alt: 增田顺一与川内丸武史手持《宝可梦 白金》卡带
 - speaker: G4记者
@@ -34,7 +34,7 @@ parallel_items:
   translation: 决定《白金》大方向的是我。增田先生来找我，讲了他对宝可梦骑拉帝纳的最初构想，提到了“反物质”——确实存在，却看不见的东西。增田先生给了我不少核心概念作为设计出发点：物质、反物质、爱因斯坦相对论。我的任务就是把这些概念在宝可梦游戏里化为现实——无论在视觉呈现上，还是在玩法中融入巧妙机关，让玩家体会到一种正反对立的感觉。粒子物理学里有个概念叫CP对称性破坏，它用来解释物质与反物质的关系，二者正是两极对立的；而现实中的反物质又极其脆弱。这一概念在我们构思《宝可梦 白金》的“毁坏的世界”时占据了核心分量。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/001.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/001.webp
   alt: 北美版《宝可梦 白金》游戏封面（骑拉帝纳·起源形态）
 - speaker: G4记者
   original: How are some of these concepts realized? What will gamers see and feel when they're in Distortion World?
@@ -53,11 +53,11 @@ parallel_items:
   translation: 在对战开拓区里的对战，和主线剧情中的对战截然不同。这里的规则不一样，你得变换战术，也得换种方式培育宝可梦。要迎战对战开拓区的训练家，必须对宝可梦和它们的招式有广泛深入的了解。打主线时，你基本是一个人单打独斗通关；但在对战开拓区，你可以和朋友、兄弟姐妹、父母或孩子并肩作战、一起游玩。我们希望能借此创造交流的契机，让家人和朋友一起探讨可以采用哪些不同策略。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/02_photo_2.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/02_photo_2.webp
   caption: 增田顺一与川内丸武史在任天堂北美办公室指着《宝可梦 白金》官方宣传海报（摄影：Raymond Padilla / G4TV）
   alt: 增田顺一与川内丸武史指着《宝可梦 白金》海报
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/002.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/002.webp
   alt: 帝牙卢卡、帕路奇亚与骑拉帝纳
 - speaker: G4记者
   original: Legendary Pokemon have been getting more powerful since gamers encountered Articuno, Moltres, and Zapdos in Kanto. Giratina, the cover Pokemon for Platinum, is ridiculously powerful. Arceus is like the god of all Pokemon. Will there be anything more powerful than Arceus in future games?
@@ -138,7 +138,7 @@ parallel_items:
   translation: 我推荐各位读者试试《宝可梦 白金》里的对战开拓区。虽然主线流程中也能和训练家、野生宝可梦对战，但对战开拓区才是对战的终极舞台——最能让人领略对战的精深之处。就像你提到的个体值与努力值，培育对战用宝可梦正是游戏最富深度的玩法之一。对战开拓区就是体验高水准对决、让你悉心培育的宝可梦尽展身手的绝佳去处。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/03_photo_3.jpg
+  image: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/03_photo_3.webp
   caption: 增田顺一在受访桌前微笑留影，手边放着北美版任天堂DS与宝可梦周边（摄影：Raymond Padilla / G4TV）
   alt: 增田顺一在采访桌前微笑留影
 - speaker: G4记者

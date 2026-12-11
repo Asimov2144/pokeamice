@@ -18,7 +18,7 @@ source_kind: official_corporate_topic
 interview_id: PKMN-1096
 organization: 株式会社宝可梦 / Culture Convenience Club 株式会社
 author: 株式会社宝可梦 企业官网编辑部
-hero_image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/000.jpg
+hero_image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/000.webp
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
@@ -44,7 +44,7 @@ topics:
 - 周边商品
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/000.jpg
+  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/000.webp
   alt: SHIBUYA TSUTAYA 五楼 POKÉMON CARD LOUNGE 入口墙面：暖色调间接照明映出草、火、水、雷、超、无色等宝可梦卡牌能量标志浮雕，中央悬挂白色发光字样“POKÉMON CARD LOUNGE”
 - type: heading
   level: 2
@@ -67,7 +67,7 @@ parallel_items:
 - original: ポケモンの担当者は「ポケモンカードの魅力をよく知っている彼らとなら、新たな価値を引き出すことができると感じたんです」と振り返ります。
   translation: 宝可梦方面的负责人回顾道：“他们深知宝可梦卡牌的魅力，我觉得与他们合作一定能发掘出新的价值。”
 - type: image
-  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/001.jpg
+  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/001.webp
   alt: POKÉMON CARD LOUNGE 对战实景近景：两名玩家在印有“POKÉMON CARD LOUNGE”字样的灰白色对战垫上展开宝可梦卡牌对战，前景玩家手持含钢能量牌的手牌，桌面上摆放卡盒、伤害指示物与出战卡牌
 - type: heading
   level: 2
@@ -80,7 +80,7 @@ parallel_items:
 - original: こうして完成したのが、従来の賑やかなカードゲームの遊び場とは全く異なる、エグゼクティブなラウンジ空間です。
   translation: 由此诞生的，便是与传统热闹的卡牌游戏场所截然不同的行政酒廊式空间。
 - type: image
-  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/002.jpg
+  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/002.webp
   alt: POKÉMON CARD LOUNGE 内部空间全景：整齐排列着带隔板的浅灰色特制对战桌与高背深灰色对战椅，上方垂落细长吊灯，后方可见吧台区与能量标志墙面装饰
   caption: "包含包间（PRIVATE ROOM）在内共有 82 个座位，进入休息区需付费"
   caption_original: "個室（PRIVATE ROOM）も合わせ、席数は合計82席。ラウンジエリアへの入場は有料"
@@ -97,7 +97,7 @@ parallel_items:
 - original: 1996年に発売された「ポケットモンスターカードゲーム 第1弾 拡張パック」と同じイラストのカードや、この商品のためにデザインされたカードを収録したデッキと、デザイン性に富んだツールがセットになった商品
   translation: 将收录与 1996 年发售的《宝可梦集换式卡牌游戏 第1弹 扩充包》同款插画卡牌及本作专属设计卡牌的牌组，与富于设计感的对战道具组合成套的商品。
 - type: image
-  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/003.jpg
+  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/003.webp
   alt: 《宝可梦集换式卡牌游戏 Classic》实物展示：展开的哑光黑色折叠对战板绘有极简白色区域标线，两侧放置卡组，右侧配套黑色收纳盒内整齐排列着彩色圆锥形伤害指示物与状态标记
   caption: "由设计事务所 nendo、株式会社 Creatures、株式会社宝可梦三方共同开发的“宝可梦集换式卡牌游戏 Classic”"
   caption_original: "デザインオフィスnendo、株式会社クリーチャーズ、株式会社ポケモンの三社が共同開発した「ポケモンカードゲーム Classic」"
@@ -111,7 +111,7 @@ parallel_items:
 - original: 「『こんなバッグが欲しかった』という声をもらったときは、嬉しかったですね」と担当者たちは笑顔を見せます。
   translation: “听到大家说‘一直想要这样的包’时，真的很开心。”负责人们笑着说。
 - type: image
-  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/004.jpg
+  image: /assets/img/interviews/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge/004.webp
   alt: POKÉMON CARD LOUNGE 原创周边俯拍合集：白色底面上整齐陈列着印有能量标志的米色与黑色T恤、白色连帽卫衣、棒球帽、托特包、双肩包、毛巾、随行杯、笔记本、对战垫收纳筒、长袜及文具配饰
   caption: "原创周边上印有草、火、水等“能量标志”"
   caption_original: "オリジナルグッズには、草、炎、水などの「エネルギーマーク」が描かれている"

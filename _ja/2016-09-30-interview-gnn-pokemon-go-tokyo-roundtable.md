@@ -44,7 +44,7 @@ parallel_items:
   translation: この会議には、Nianticとポケモンの2社から合計8名の開発スタッフが出席。野村氏と江上周作氏を中心に、開発の経緯や発売前の状況が語られ、今後の展望についても多くの話が聞けた。本記事では当日の様子を紹介していくので、興味のある方はぜひご覧いただきたい。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446175.JPG
+  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446175.webp
   caption: ラウンドテーブルに出席した両社のコアチーム集合写真（左から：Niantic 須賀健人、村井説人、河合敬一、野村達雄、ポケモン 江上周作、吉川佳一、遠藤憲司、小川慧）
 - type: heading
   level: 3
@@ -113,7 +113,7 @@ parallel_items:
   translation: 『Pokemon GO』の企画が進んでいた当時、『Ingress』は英語版しかなく、日本のユーザーにとっては少し不親切な面があった。加えてSF寄りの世界観やデザインもあり、プレイヤーにとって心理的なハードルが高く感じられていたという。江上氏は、『Ingress』のヘビープレイヤーでもある石原氏も「このハードルさえ越えられれば、『Ingress』はとても面白いのに、本当にもったいない」と話していたと振り返る。そうした『Ingress』での経験を踏まえ、『Pokemon GO』では「ライトゲーム」というイメージと、「すぐにでも始められる」低いハードルを方針として定めることになった。
   role: question
 - type: image
-  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446178.JPG
+  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446178.webp
   caption: NianticがGoogleから独立した重要な局面について、江上周作は当時チームが共に不安を乗り越え、信頼関係を築いていった過程を振り返った
 - speaker: GNN取材班
   original: 2016 年 3 月所進行的場測中，野村一邊看著玩家的回饋意見一邊調整 UI 跟遊戲性。測試開始時還沒有道館的戰鬥要素，玩家只需要在地圖上移動丟球來捕捉寶可夢，是以非常單純的遊戲系統來開始的。正因為採用這樣單純的設計，在測試時有許多玩家質疑「這是遊戲嗎？」，當中也有「這樣根本不有趣吧？」的嚴厲意見，就這樣帶著時喜時憂的感覺進行測試與開發。筆者也是參加場測的其中一人，對當時遊戲的單純程度到現在仍然印象深刻。
@@ -154,7 +154,7 @@ parallel_items:
   image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446180.JPG
   caption: 『Pokémon GO』フィールド探索、ポケモン捕獲、ポケストップの実機画面
 - type: image
-  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446181.JPG
+  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446181.webp
   caption: 『Pokémon GO』ルアーモジュールによるポケモンとプレイヤーを集めるコミュニティ機能のデモ
 - type: heading
   level: 3
@@ -222,6 +222,6 @@ parallel_items:
   translation: 最後に江上氏は、『Pokemon GO』を通じて、家庭用ゲーム機が普及していない地域にもこのブランドを広めていきたいと強調した。『Pokemon GO』と『Ingress』、そして家庭用ゲーム機版の『ポケットモンスター』シリーズがうまく共存共栄していくことを願うという展望を示し、今回の座談会は幕を閉じた。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446185.JPG
+  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446185.webp
   caption: 周辺機器「Pokémon GO Plus」の実機展示と携帯操作デザイン
 ---

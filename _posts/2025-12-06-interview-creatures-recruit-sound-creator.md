@@ -30,7 +30,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/digitalgame_sound_creator_mh/
-hero_image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/002.jpg
+hero_image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/002.webp
 summary: 声音创作者 M.H. 自幼学习钢琴与竖琴，因热爱游戏音乐进入专门学校钻研音响设计，于 2023 年入职 Creatures。她参与《宝可梦集换式卡牌游戏 Pocket》实境卡 BGM 与音效制作，秉持以宝可梦为主角表现世界观的理念，并分享了团队协作、远程办公与日常安排。
 entities:
   people: []
@@ -65,7 +65,7 @@ parallel_items:
   speaker: M.H.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/001.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/001.webp
   alt: M.H. 全身竖幅肖像：身穿全黑长袖服装与厚底黑鞋，盘腿坐在明黄绿色摄影棚背景前，微笑怀抱一只大型电肚蛙毛绒玩偶
   caption: M.H.｜数字游戏开发 声音创作者（2023 年入职；所载职种与经历为采访当时信息）
 - original: M.H.　デジタルゲーム開発　サウンドクリエイター 2023年入社
@@ -89,7 +89,7 @@ parallel_items:
   speaker: M.H.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/002.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/002.webp
   alt: M.H. 坐在办公室明亮落地窗边的小圆桌前，面前摆着银色笔记本电脑，双手举起头戴式监听耳机面向镜头微笑，窗外可见城市与绿树
   caption: 在窗边办公桌前手持监听耳机与笔记本电脑的 M.H.
 - type: heading
@@ -105,7 +105,7 @@ parallel_items:
   speaker: M.H.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/003.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/003.webp
   alt: M.H. 身穿黑色上衣站在白色现代感办公区走廊中，身旁是弧形格栅隔断，双手轻握监听耳机面向镜头微笑
   caption: 在办公区走廊手持监听耳机留影的 M.H.
 - type: heading
@@ -157,7 +157,7 @@ parallel_items:
   original: Holiday Schedule
   translation: 假日安排
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/004.png
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-sound-creator/004.webp
   alt: M.H. 圆形头像照：在明黄绿色背景前身穿黑色上衣，头顶一只电肚蛙毛绒玩偶露出灿烂笑容
   caption: 头顶电肚蛙毛绒玩偶微笑的 M.H.
 - original: 良いサウンドを生み出すために、休日にもライブで重低音を感じたり、コンサートで美しいハーモニーを聴いたり、旅行に出かけて自然の音に耳をすませたり・・・・・・と、インスピレーションを養うことを心掛けています。音楽も出かけることも好きなので、趣味を楽しむことが自然と勉強にも繋がっているようなイメージですね。ゲームも好きなので、本当に時間が足りません！（笑）

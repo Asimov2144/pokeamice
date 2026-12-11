@@ -19,7 +19,7 @@ tags:
 - Creatures
 - 动作设计
 - 技术专题
-hero_image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/004.jpg
+hero_image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/004.webp
 publication: CGWORLD.jp（2023-04-21）
 source_kind: media_interview
 author: 若杉（CGWORLD）
@@ -55,11 +55,11 @@ parallel_items:
 - original: ※本記事は月刊『CGWORLD + digital video』vol.296（2023年4月号）掲載の「とことん深掘り！ゲームのアニメーション PART02 ポケットモンスター スカーレット・バイオレット」を再編集したものです。
   translation: '※本文重新编辑自月刊《CGWORLD + digital video》vol.296（2023年4月号）刊载的特辑《彻底深挖！游戏的动画 PART02 宝可梦 朱·紫》。'
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/001.jpeg
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/001.webp
   alt: CGWORLD 远程办公创作者订阅优惠广告横幅
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/002.jpg
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/002.webp
   alt: 《宝可梦 朱》《宝可梦 紫》任天堂 Switch 日版实体包装盒封面（故勒顿与密勒顿）
   caption: 《宝可梦 朱》《宝可梦 紫》日版实体包装盒封面
 - original: 『ポケットモンスター スカーレット』
@@ -74,7 +74,7 @@ parallel_items:
   caption: Creatures（www.creatures.co.jp）
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/004.jpg
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/004.webp
   alt: 从左至右：Creatures 美术团队副经理米谷由贵（怀抱新叶喵玩偶）、美术团队经理小野寺瞬（怀抱润水鸭玩偶）、美术团队经理深谷卓（怀抱呆火鳄玩偶）
   caption: 从左至右：米谷由贵（美术团队副经理）、小野寺瞬（美术团队经理）、深谷卓（美术团队经理）
 - type: heading
@@ -220,27 +220,27 @@ parallel_items:
 - original: テツノイバラの攻撃モーション。膝関節のジョイントがないため、動きを成立させるのが困難だった
   translation: 铁荆棘的攻击动作。由于没有膝关节，要让动作合理成立非常困难。
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/005.png
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/005.webp
   pair: start
   alt: 铁包袱 3D 角色模型正面视图，可见无膝关节结构的短后肢与冰蓝色尾囊
   caption: 铁包袱同样没有膝关节，而且后肢比铁荆棘更短。
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/006.png
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/006.webp
   pair: end
   alt: 噗隆隆 3D 角色模型斜侧面视图，展示单缸发动机与金属排气管造型
   caption: 噗隆隆以单缸发动机为原型，因此很难统一动作印象。
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/007.png
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/007.webp
   pair: start
   alt: 轰鸣月 3D 角色模型展翼正面视图，可见修长的前肢利爪与宽大红色羽翼
   caption: 轰鸣月的 3D 模型正面视图（前肢与爪部较长，后肢相对短小）。
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/008.jpg
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/008.webp
   pair: end
   alt: 黑底渲染的轰鸣月低姿步行 3D 模型，展示前爪与羽翼避开躯干和地面穿模的姿态调整
   caption: 轰鸣月前肢和爪子较长、后肢却较短，制作行走动作时很容易穿模。“我们反复微调全身各个关节，才避免了穿进躯干或地面。”（米谷）
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/009.png
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/009.webp
   alt: 古剑豹 3D 角色模型侧身视图，展示口中垂至前肢下方的长剑状獠牙
   caption: 古剑豹口中的剑非常长。“一不小心低头，剑就会插进地面，需要顾及的细节非常多。为了做出兼具观感的动作，我们反复试错了不少次。”（米谷）
 - type: heading
@@ -392,7 +392,7 @@ parallel_items:
   speaker: CGWORLD
   translation: 听完各位的分享，我更加体会到宝可梦动画的乐趣所在了，非常感谢！
 - type: image
-  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/010.jpg
+  image: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/010.webp
   alt: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）杂志封面，刊载“彻底深挖！游戏的动画”特辑
   caption: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）封面，本篇连载取材自本期游戏动画特辑。
 - original: 月刊『CGWORLD +digitalvideo』vol.296（2023年4月号）

@@ -55,10 +55,10 @@ parallel_items:
   original: セッションで公開されたムービーで，ポケモンに乗って移動する姿を確認
   translation: 活动公开的影片中展现了骑乘宝可梦移动的画面
 - type: image
-  image: /assets/img/interviews/2013-06-12-interview-4gamer-e3-2013-xy-developer-discussion/001.jpg
+  image: /assets/img/interviews/2013-06-12-interview-4gamer-e3-2013-xy-developer-discussion/001.webp
   alt: 北美版任天堂3DS《宝可梦 X》盒装封面（封绘为传说的宝可梦哲尔尼亚斯）
 - type: image
-  image: /assets/img/interviews/2013-06-12-interview-4gamer-e3-2013-xy-developer-discussion/002.jpg
+  image: /assets/img/interviews/2013-06-12-interview-4gamer-e3-2013-xy-developer-discussion/002.webp
   alt: 北美版任天堂3DS《宝可梦 Y》盒装封面（封绘为传说的宝可梦伊裴尔塔尔）
 - original: 新情報のメインとなったのは，ローカル通信とWi-Fi通信の両方でほかのプレイヤーと対戦や交換ができる「PSS」，新たな形式のバトルとなる「群れバトル」や「スカイバトル」など。といっても，これらの情報はDeveloper discussion終了後に公開されているので，詳しくは記事を確認してほしい。
   translation: 新情报的主角，是支持本地通信与Wi-Fi通信、能与其他玩家对战及交换的“PSS”（玩家搜索系统），以及新对战形式“群聚对战”与“空中对战”等。不过这些情报在讨论会结束后均已公布，详情请查阅另文报道。

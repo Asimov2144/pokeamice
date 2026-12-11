@@ -14,7 +14,7 @@ interviewee: 石原恒和、小笠原博之、竹内理惠、折本胜则
 toc: true
 toc_sticky: true
 parallel_view: translation
-featured_image: /assets/img/interviews/2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-4/mainvisual4.jpg
+featured_image: /assets/img/interviews/2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-4/mainvisual4.webp
 categories:
 - 访谈翻译
 - 翻译
@@ -56,7 +56,7 @@ workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-4/mainvisual4.jpg
+  image: /assets/img/interviews/2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-4/mainvisual4.webp
   caption: 任天堂官网《社长问》：《宝可梦立体图鉴 BW》第4章卷首题图
   alt: 社长问《宝可梦立体图鉴 BW》第4章卷首题图
 - type: heading

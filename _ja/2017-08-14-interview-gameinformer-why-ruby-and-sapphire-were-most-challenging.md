@@ -31,7 +31,7 @@ speaker_zh:
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.jpg
+  image: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.webp
   caption: 2002年に発売されたGBA版『ポケットモンスター ルビー・サファイア』のパッケージに描かれた伝説のポケモン、グラードンとカイオーガ
 - type: paragraph
   original: The Pokémon series has transitioned between three different handheld generations comfortably (four if you count Game Boy to Game Boy Color), but there is one one in particular that proved more difficult than the rest. Pokémon X and Y may have marked the series' biggest graphical upgrade, but according to Game Freak co-founder and Pokémon director, producer, and composer Junichi Masuda, the most difficult Pokémon to bring across the finish line were the games that brought the series to the Game Boy Advance.

@@ -52,7 +52,7 @@ topics:
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.jpg
+  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.webp
   caption: Game Freak 内部保存的《宝可梦》开发企划活页夹与早期设计草图
   alt: Game Freak 办公桌上摊开的《宝可梦》初代开发程序任务清单活页夹与早期概念草图
 - type: paragraph
@@ -65,7 +65,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_02.jpg
+  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_02.webp
   caption: Game Freak 室内陈列的《宝可梦 太阳·月亮》游戏包装盒与阿罗拉御三家、索尔迦雷欧等模型
   alt: 《宝可梦 太阳·月亮》包装盒前陈列的小智、皮卡丘、木木枭、火斑喵、球球海狮与索尔迦雷欧模型
 - type: paragraph
@@ -74,7 +74,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_03.jpg
+  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_03.webp
   caption: 增田顺一在白板上随手画出的三颗猫头草图（红圈处），用以说明进化设计不能只是简单增加头部数量
   alt: Game Freak 会议室白板上用红圈标出的三颗猫头进化示意图草图
 - type: paragraph
@@ -88,7 +88,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_04.jpg
+  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_04.webp
   caption: 第一世代超梦锐利棱角分明的眼睛与第七世代球球海狮圆润柔和眼睛的对比
   alt: 第一世代超梦与第七世代球球海狮官方立绘的眼部造型对比图
 - type: paragraph
@@ -100,7 +100,7 @@ parallel_items:
   original: The design and process of creating new Pokémon will likely shift and change as the series moves forward, adapting to who is working in the studio and what ideas the studio wants to convey. It’s reassuring to know, however, that nearly no idea is out of bounds.
   translation: 随着系列不断向前发展，创作新宝可梦的设计与流程很可能会发生转变与变化，以适应工作室中参与创作的人员以及工作室想要传达的理念。然而，令人安心的是，几乎没有任何创意会被视为禁区。
   speaker: null
-image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.jpg
+image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.webp
 entities:
   people:
   - "增田顺一"

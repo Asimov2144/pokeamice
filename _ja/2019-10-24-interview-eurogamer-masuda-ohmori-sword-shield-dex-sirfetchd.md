@@ -96,7 +96,7 @@ parallel_items:
   translation: ネギガナイトをたくさん捕まえて、『シールド』を遊んでいる人と交換を楽しんでくださいね！
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.jpg
+  image: /assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.webp
 - speaker: Eurogamer
   original: How do you go about researching a region like the UK for games like Sword and Shield? Do you base it on your idea of what a place is like, or do you research it in-depth?
   translation: 『ソード・シールド』のようなゲームを作るために、イギリスのような地域はどのようにリサーチするのでしょうか？ その土地に対するイメージをベースにするのか、それとも深く調査をするのですか？

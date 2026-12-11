@@ -46,7 +46,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2019-gamefreak-recruit-pg-yi/mv.jpg
+  src: /assets/img/interviews/2019-gamefreak-recruit-pg-yi/mv.webp
   alt: 身穿深橄榄色T恤的 GAME FREAK 程序员 Y.I. 站在摆满宝可梦周边玩偶与皮卡丘黄色双肩包的办公展示架前微笑合影
   caption: GAME FREAK 官方招聘专访：程序员 Y.I.
 - type: heading
@@ -85,7 +85,7 @@ parallel_items:
   original: 『ポケモン』が持つ膨大なデータ量に、チームで挑む。
   translation: "以团队之力，挑战《宝可梦》庞大的数据量"
 - type: image
-  src: /assets/img/interviews/2019-gamefreak-recruit-pg-yi/img-02.jpg
+  src: /assets/img/interviews/2019-gamefreak-recruit-pg-yi/img-02.webp
   alt: Y.I. 在办公桌前打开笔记本电脑，与两名同事面带笑容讨论开发工作
   caption: 与团队成员交流开发工作（Y.I. 曾在《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》中担任程序分部总监）
 - type: text
@@ -99,7 +99,7 @@ parallel_items:
   original: 尖った技術や最新技術を持った人と働きたい。
   translation: "想和掌握专精技术或前沿技术的人共事"
 - type: image
-  src: /assets/img/interviews/2019-gamefreak-recruit-pg-yi/img-03.jpg
+  src: /assets/img/interviews/2019-gamefreak-recruit-pg-yi/img-03.webp
   alt: 程序员 Y.I. 专注地看着贴有贴纸的笔记本电脑屏幕进行研发工作
   caption: 调任研究开发部后从事新引擎研发与管理工作的 Y.I.
 - type: text

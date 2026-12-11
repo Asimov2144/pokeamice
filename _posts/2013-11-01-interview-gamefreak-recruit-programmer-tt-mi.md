@@ -31,13 +31,13 @@ workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/top_image.png
-  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/top_image.png
+  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/top_image.webp
+  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/top_image.webp
   caption: GAME FREAK 招聘专访《最近怎么样？》程序员篇 vol.1：“环境构筑”与“玩法创造”
   alt: GAME FREAK 员工访谈《最近怎么样？》程序员篇第一期横幅：左侧为四名开发者围坐在绿植环绕的木桌前座谈交流，右侧深蓝底上印有“程序员 vol.1 / 机会就在这里”日文标题
 - type: image
-  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/profile.png
-  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/profile.png
+  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/profile.webp
+  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/profile.webp
   caption: 受访员工档案：程序员组长 T.T. 与 3D 程序员 M.I.
   alt: 受访程序员介绍卡片：浅灰斜纹背景左上角标有“受访者”，左侧为身穿浅蓝衬衫的程序员组长 T.T.，右侧为戴眼镜、身穿白衬衫的 3D 程序员 M.I.
 - type: heading
@@ -49,8 +49,8 @@ parallel_items:
   original: ―　お二人のことを教えてください。
   translation: ——能向我们介绍一下两位吗？
 - type: image
-  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_01.png
-  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_01.png
+  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_01.webp
+  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_01.webp
   caption: 受访程序员 M.I.（左）与 T.T.（右）合影
   alt: 受访的两位 GAME FREAK 程序员在白墙前的双人正面合影：左侧为戴眼镜、身穿白色短袖衬衫的 M.I.，右侧为身穿浅蓝色长袖衬衫的 T.T.
 - type: text
@@ -94,8 +94,8 @@ parallel_items:
   translation: "说到底还是平衡的问题吧。今后我也打算把环境建设好好抓起来，不然用来把游戏内容打磨得更有趣的时间就没了，那太可惜。确实，GAME FREAK 里有很多人更热衷于钻研“玩法”，连令人惊讶的细微之处都会反复抠细节，但我个人很喜欢“搭建环境”。在出色的环境中充分发挥各自实力、做出漂亮的工作成果，我觉得那样非常帅气（笑）。"
   role: answer
 - type: image
-  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_02.png
-  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_02.png
+  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_02.webp
+  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_02.webp
   caption: 在多屏工位前编写程序的 3D 程序员 M.I.
   alt: GAME FREAK 3D程序员 M.I. 坐在明亮工位前的侧面工作照：身穿白衬衫、戴眼镜的他微笑着操作鼠标与键盘，面对三台显示器编写代码，身后架上摆满专业参考书籍
 - type: heading
@@ -141,8 +141,8 @@ parallel_items:
   translation: 确实如此。怎么说呢，希望大家不要以为现在市面上发售的产品就是我们的理想形态（笑）。我相信我们还能把它做得越来越好，所以希望能扎实补足欠缺之处，稳步提升游戏的品质。
   role: answer
 - type: image
-  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_03.png
-  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_03.png
+  original: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_03.webp
+  translation: /assets/img/interviews/2013-gamefreak-recruit-programmer/pic_03.webp
   caption: GAME FREAK 开放办公区一角，开发者们围坐圆桌讨论方案
   alt: GAME FREAK 开放式办公休息区实景：三名开发者围坐在白色小圆桌旁低头讨论资料，桌上放着纸杯，背景可见整洁明亮的书架与办公工位
 - type: heading

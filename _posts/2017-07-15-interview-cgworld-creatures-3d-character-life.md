@@ -23,7 +23,7 @@ categories:
 - official-archives
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_main_creatures-thumb-1000x488-7230.jpg
+  image: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_main_creatures-thumb-1000x488-7230.webp
   alt: Creatures标志、皮卡丘3D模型与《名侦探皮卡丘～新组合诞生～》主视觉拼图
   caption: Creatures 标志、皮卡丘 3D 模型与自主开发作品《名侦探皮卡丘～新组合诞生～》主视觉
 - type: heading
@@ -40,7 +40,7 @@ parallel_items:
 - original: プラットフォームを超えて拡大を続ける『ポケットモンスター』シリーズ。今や携帯ゲーム機を飛び出して、据え置き型ゲーム機、スマートフォンアプリ、ブラウザゲーム、アーケードなど、様々なハードで展開されている。こうしたコンテンツのグラフィックス面で中核を担うのがクリーチャーズだ。原作権を保有するライセンサー3社のうちの1社で、ポケモンの3DCGアセットの制作を一手に引き受けている。他社開発の関連ゲームでも、同社のリファレンスが使用されるしくみだ。また同社では、『ポケモンレンジャー』、『ポケパーク』シリーズや『名探偵ピカチュウ～新コンビ誕生～』など、自社開発も進めてきた。アナログゲームの『ポケモンカードゲーム』も同社の開発で、現在も社内の半数が制作に携わっている。このようにポケモンと共に成長を続けながら、デジタルからアナログ、ハイエンドCGからローエンドCGまで、様々な遊びを作り上げてきたクリーチャーズ。今後も世界中のファンに向けて、様々な体験を提供していくという。
   translation: 跨越平台持续扩展的《宝可梦》系列，如今早已走出掌机领域，在家用主机、智能手机应用、网页游戏、街机等多种硬件上全面展开。在这些内容的图形表现上承担核心重任的正是 Creatures。作为持有原作版权的三家授权方之一，该公司一手承担宝可梦 3DCG 资产制作；即便是由其他公司开发的相关游戏，也会采用 Creatures 提供的参考资产。此外，该公司也自主开发了《宝可梦巡护员》《宝可梦乐园》系列以及《名侦探皮卡丘～新组合诞生～》等作品。实体游戏《宝可梦集换式卡牌游戏》同样出自 Creatures 之手，目前公司内半数员工参与其中。一路与宝可梦共同成长，从数字游戏到实体卡牌、从高端 CG 到低规格 CG，Creatures 打造了各式各样的游玩体验，今后也将继续面向全球粉丝提供多元体验。
 - type: image
-  image: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_creatures_01.jpg
+  image: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_creatures_01.webp
   alt: Creatures董事氏家淳子在办公桌前微笑受访的肖像
   caption: Creatures 董事 氏家淳子
 - original: こうしたポケモンの広がりを受けて、社内に新設されたのがポケモンCGスタジオだ。取締役の氏家淳子氏は「スタジオ所属の3DCGアーティストは22名で、今後数年間かけて倍増させたい」と語る。リーダー職をはじめ、幅広い経験・職種で人材を募集中だ。アセットの外注化が世界規模で進む中、同社では一貫して内製を保ってきた。開発の進捗に合わせて派遣社員や出向社員を柔軟に受け入れ、ピーク時には100名規模の開発体制が組まれたこともあるという。にもかかわらず、案件増加で嬉しい悲鳴を上げているのが現状だ。4K・8K映像時代をひかえ、さらなるリソースの増加も予測される。そこでポケモン専用のスタジオを設立。将来に向けてスタッフを増加し、基礎体力の強化に努めようというわけだ。もっともゲーム業界の変化は非常に早く、未来は常に不鮮明だ。氏家氏も「ポケモンに対する興味や知識の有無に限らず、ものづくり全般に興味がある人に来てほしいですね。デフォルメ的な表現が苦手でなければ、トゥーンレンダリングの未経験者でもかまいません」と語る。マネージャーの中廣健吾氏と畠 祐貴氏も「そこまでポケモンに対する深い知識はありませんでした」と明かしたほど。それよりも3DCGアーティストとしての基礎的な素養や問題設定・解決能力などを注視したいという。
@@ -52,7 +52,7 @@ parallel_items:
   original: 2Dの絵にリアリティを付与し自分なりの解釈で3D化
   translation: 为 2D 设定画赋予真实感，以自己的理解将其 3D 化
 - type: image
-  image: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_creatures_02.jpg
+  image: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_creatures_02.webp
   alt: Creatures建模团队经理中广健吾戴帽佩戴眼镜受访的肖像
   caption: 建模团队经理 中广健吾
 - speaker: 中广健吾
@@ -63,7 +63,7 @@ parallel_items:
   original: 世界中で愛されるキャラに命を吹き込む仕事
   translation: 为深受全世界喜爱的角色注入生命的工作
 - type: image
-  image: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_creatures_03.jpg
+  image: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_creatures_03.webp
   alt: Creatures动作团队经理畠祐贵身着白衬衫在桌前受访的肖像
   caption: 动作团队经理 畠祐贵
 - speaker: 畠祐贵

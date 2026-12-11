@@ -178,7 +178,7 @@ parallel_items:
   note: ※13：《青》即《宝可梦 青》。作为《红·绿》的不同颜色版本，于1996年10月15日以限定形式发售，1999年10月10日转为一般销售。（任天堂官方注：※13：『青』＝『ポケットモンスター 青』。『赤・緑』の色違いバージョンとして、１９９６年１０月１５日限定品として発売を開始し、１９９９年１０月１０日に一般販売。）
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king/004.jpg
+  image: /assets/img/interviews/2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king/004.webp
   alt: 社长问《宝可梦 心金·魂银》第2章配图 4
 - speaker: 众人
   original: （笑）

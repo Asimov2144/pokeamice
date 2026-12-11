@@ -26,13 +26,13 @@ original_url: https://www.gamefreak.co.jp/recruit/crosstalk-scenario/
 outlet: Game Freak 株式会社ゲームフリーク 官方招聘专栏 Crosstalk
 interviewee: K.I.（岩尾和昌 / 开发二部副部长 兼 概念与视觉工作室）、K.M.（松岛贤二 / 概念与视觉工作室）
 interviewer: Game Freak 官方招聘团队
-hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/mv.jpg
+hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/mv.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/mv.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/mv.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/mv.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/mv.webp"
   alt: 一双手在活页速写本上用红笔绘制皮卡丘三格分镜草图，左侧标有“行走”“摔倒”“哭泣”字样
   caption: GAME FREAK 编剧与世界观设定官方对谈：真诚推敲创意的执着，与随时能够舍弃的轻盈
 - type: heading
@@ -40,8 +40,8 @@ parallel_items:
   original: 対談メンバー プロフィール
   translation: "对谈成员简介"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/member-ki.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/member-ki.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/member-ki.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/member-ki.webp"
   alt: 宝可梦风速狗官方立绘（用作 K.I. 头像）
   caption: K.I.（岩尾和昌）——开发二部副部长 兼 概念与视觉工作室世界概念团队
 - type: text
@@ -62,8 +62,8 @@ parallel_items:
   original: 『ポケットモンスター』シリーズの世界観を、大切に守りながら、新たに作る。
   translation: "珍视并守护《宝可梦》系列的世界观，同时不断推陈出新。"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-01.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-01.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-01.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-01.webp"
   alt: 两位戴眼镜、穿深色上衣的开发者背对镜头站在白板前，白板上画有地下巢穴示意图与红蓝手绘世界观草图
   caption: 两位成员在画满创意草图与地下巢穴示意图的白板前讨论设定
 - type: text
@@ -95,8 +95,8 @@ parallel_items:
   original: 1つの絵を、1人で描くのではなく、皆で描くような仕事。
   translation: "不是独自绘就一幅画，而是大家协力共绘的工作。"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-02-01.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-02-01.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-02-01.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-02-01.webp"
   alt: 银色笔记本电脑屏幕展示《宝可梦 朱·紫》设定原画：上方为学院“校长室”室内立体布局与道具注释图，右下角窗口为劲敌“妮莫”多角度角色立绘与表情设定
   caption: 笔记本电脑屏幕上展示的《宝可梦 朱·紫》学院“校长室”布置与劲敌“妮莫”设定图
 - type: text
@@ -124,8 +124,8 @@ parallel_items:
   translation: "即便作品开发组提上来的企划与自己构想的世界观有所出入，我们也不会正面冲突，而是思考“赋予怎样的故事才能自然融合？”。毕竟大家想把游戏做得更好的初衷完全一致。最近令我印象深刻的一个例子，就是把现实世界里所谓“自拍杆”的概念融入手机洛托姆的点子。"
   role: answer
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-02-02.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-02-02.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-02-02.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-02-02.webp"
   alt: 背对镜头穿深灰色连帽衫、戴眼镜的开发者站在白板前抬手比划，白板上画有标注“飞行距离、效果、轨迹、价值、解锁”的参数对比表与右侧手绘道具草图
   caption: 成员在白板前对照“飞行距离、效果、轨迹、价值、解锁”等参数表梳理设定
 - type: text
@@ -145,8 +145,8 @@ parallel_items:
   original: 舞台設定やシナリオありきでなく、すべては『ポケモン』シリーズというゲームのために。
   translation: "不以舞台设定和剧本为前提，一切只为《宝可梦》系列这款游戏。"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-03.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-03.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-03.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-scenario/img-03.webp"
   alt: 俯拍白色会议桌面上数双手正拿着笔在纸页旁指点、批注，一旁放有翻开的资料本
   caption: 团队成员围在会议桌前手写并讨论设定资料
 - type: text

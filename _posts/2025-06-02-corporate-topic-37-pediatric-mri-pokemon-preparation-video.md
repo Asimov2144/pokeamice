@@ -19,7 +19,7 @@ interview_id: PKMN-1104
 organization: 株式会社宝可梦 / 佳能医疗系统株式会社
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/000.jpg
+hero_image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 健康与生活
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/000.jpg
+  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/000.webp
   alt: 儿童 MRI 核磁共振检查引导视频主视觉图：明黄波点背景上，右侧眨眼微笑的皮卡丘、左下角的帕奇利兹与波加曼环绕着中央的白色佳能 MRI 检查设备，左上角印有视频日文标题
 - type: heading
   level: 2
@@ -76,7 +76,7 @@ parallel_items:
 - original: 「検査に使う製品を提供している当社だからこそ、プレパレーションの課題を解決するための支援ができないかと考えました。特に日本では、さまざまな理由でプレパレーション動画が海外よりも普及していません。小児医療に携わる人たちからの熱い要望もあり、動画制作に踏み切りました」
   translation: "“正因为检查设备由本公司提供，我们便思考能否为解决检查前心理准备难题提供助力。尤其在日本，受诸多因素影响，此类引导视频的普及程度不及海外。加之儿科医护人员呼声强烈，我们最终决定启动制作。”"
 - type: image
-  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/001.jpg
+  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/001.webp
   alt: 检查引导视频开篇画面：浅蓝精灵球底纹中央框出白色佳能 MRI 扫描仪实景照，左右两侧配有活泼的皮卡丘插画，下方以粉边日文字幕介绍这就是 MRI 检查
 - original: このような状況を知り、「医療現場で何か貢献できることはないだろうか」とキヤノンメディカルシステムズに話を持ちかけたのが株式会社ポケモンでした。
   translation: 得知这一现状后，主动向佳能医疗系统抛出橄榄枝、询问“能否为医疗一线贡献绵薄之力”的，正是株式会社宝可梦。
@@ -99,14 +99,14 @@ parallel_items:
 - original: ポケモンたちは、文字やイラストで説明するシーンに登場しています。どのポケモンをどの場面に登場させるのか、表情やポーズはどうするか、丁寧に協議を重ねて決めていきました。
   translation: 宝可梦们亮相于图文讲解环节。哪个场景安排哪只宝可梦登场、呈现怎样的表情与动作，均由团队反复细致商议敲定。
 - type: image
-  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/002.jpg
+  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/002.webp
   alt: 提示保持静止的视频画面：浅蓝精灵球背景下方绘有肚皮上趴着小皮卡丘的瞌睡卡比兽与静立如树的树才怪，上方柔和日文字幕提示“设备会边发声边拍照，请放松不要动哦！”
 - original: 「うごかないでね」と伝える場面では、いねむりポケモンのカビゴンや、いつも木のふりをして動かないまねポケモンのウソッキーを選定。また、磁場を利用するMRI検査室に持ち込めないものを紹介する際は、じしゃくポケモンのコイルが登場しています。
   translation: 在提醒“不要动哦”的片段中，选用了瞌睡宝可梦卡比兽，以及总扮成树木一动不动的模仿宝可梦树才怪；而在介绍利用磁场的 MRI 检查室禁带物品时，则请出了磁铁宝可梦小磁怪。
 - original: このほか、MRIの大きな音を紹介する場面では、驚いているような表情のピカチュウを見せるなど、ポケモンたちの姿や表情から言葉のニュアンスを伝えられるよう意識しました。
   translation: 此外，在介绍 MRI 巨大声响时配上皮卡丘惊讶的神情等，团队刻意借由宝可梦的姿态与表情传递言语间的细微情感。
 - type: image
-  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/003.jpg
+  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/003.webp
   alt: 介绍检查声响的视频画面：浅蓝精灵球底纹上，皮卡丘睁大双眼、张嘴举爪露出惊讶神情，左侧竖排日文字幕标示“这就是 MRI 的声音哦”，右下角附有音质与音量因检查方式而异的小字提示
 - original: 検査の際に聞こえる音を子どもたちに伝えることも、この動画において重要なポイントです。動画の音声にきちんと耳を傾けてもらえるように、ピカチュウの鳴き声が動画の最初から最後まで聞こえてくるようにしました。
   translation: 让孩子提前熟悉检查声响同样是视频的重中之重。为了吸引孩子们专注聆听音频，视频从头至尾都穿插了皮卡丘的叫声。
@@ -124,7 +124,7 @@ parallel_items:
 - original: また、鎮静剤なしでMRI検査ができるケースも少しずつ増えると、子どもたちの治療に対する意識の変化が見られるようになりました。
   translation: 随着无需使用镇静剂便能完成 MRI 检查的案例日渐增多，孩子们对待治疗的心态也悄然发生变化。
 - type: image
-  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/004.jpg
+  image: /assets/img/interviews/2025-06-02-corporate-topic-37-pediatric-mri-pokemon-preparation-video/004.webp
   alt: 医院诊室检查前引导实景照片：电脑屏幕显示着脑部核磁共振影像，身着白大褂、佩戴口罩的女性医生正手持印有皮卡丘与 MRI 设备的宣传单页，耐心地向怀抱年幼女儿的母亲讲解检查流程
   caption: 供图：久留米大学医学部脑神经外科教研室 下川尚子医生
 - original: 鎮静剤を打つと寝ているうちに検査が終わるため、子どもたちは治療に対して受け身の姿勢になってしまいがちです。しかし、鎮静剤なしで検査を受けられるようになると「自分で頑張って検査を受けるんだ！」といった前向きな意欲を持って治療に臨めるようになるそうです。

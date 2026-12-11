@@ -34,13 +34,13 @@ speaker_zh:
   増田順一: 增田顺一
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.jpg
+  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.webp
 - original: What’s really going in inside of a Pokéball? Can humans eat Rare Candy? Is everyone in the world of Pokémon a vegetarian? We asked Pokémon Black and White 2’s director and producer all the questions you’ve always wanted the answers to.
   translation: モンスターボールの中身は、いったいどうなっているのか？ 人間が「ふしぎなアメ」を食べることはできるのか？ ポケモンの世界では、みんなベジタリアンなのだろうか？ 『ポケットモンスター ブラック2・ホワイト2』のディレクターとプロデューサーに、誰もが一度は答えを知りたかった疑問の数々をぶつけてみた。
 - original: Takao Unno has been with Gamefreak for a decade. Typically, he serves as art director, but for Black and White 2, he is the overall director. Junichi Masuda (pictured below) has been with Gamefreak since the company’s inception, and he is the producer on Black and White 2.
   translation: 海野隆雄氏はゲームフリークに入社して10年になる。普段はアートディレクターを務めているが、『ポケットモンスター ブラック2・ホワイト2』では全体のディレクターを担当した。増田順一氏（写真下）は同社の創業時からゲームフリークに在籍しており、『ポケットモンスター ブラック2・ホワイト2』ではプロデューサーを務めている。
 - type: image
-  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/002.jpg
+  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/002.webp
 - original: What exactly happens inside of a Pokéball? Is there a home in there? Is there food in there? And can humans go in a Pokéball?
   role: question
   speaker: Game Informer
@@ -114,7 +114,7 @@ parallel_items:
   speaker: Game Informer
   translation: 続きでは、テレビアニメとゲームが実際にはどう関わっているのか、そして世界の裏側に住むトレーナーはどうなるのかについて紹介する。
 - type: image
-  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/003.jpg
+  image: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/003.webp
 - original: So, there isn’t war in the world of Pokémon where armies of Pokémon are fighting for the ideals of their leaders?
   role: question
   speaker: Game Informer

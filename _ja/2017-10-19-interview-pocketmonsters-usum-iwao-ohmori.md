@@ -31,7 +31,7 @@ parallel_items:
   original: An Exclusive Interview with the makers of Pokémon Ultra Sun and Pokémon Ultra Moon! - PocketMonsters.Net
   translation: 『ポケットモンスター ウルトラサン・ウルトラムーン』開発者独占インタビュー - PocketMonsters.Net
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.jpg
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.webp
 - type: paragraph
   original: The following Interview was originally posted on Pokemon.com on November 9th, 2017.
   translation: 本インタビューは、2017年11月9日にPokemon.comで掲載されたものです。
@@ -43,7 +43,7 @@ parallel_items:
   original: Know Your History
   translation: 歴史を知っておこう
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/002.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/002.webp
 - type: paragraph
   original: 'Pokemon.com: What were your first experiences with the Pokémon brand as players? How did you end up working at GAME FREAK?'
   translation: お二人がプレイヤーとして初めてポケモンというブランドに触れたのはどのような体験でしたか？ また、どのようにしてゲームフリークで働くことになったのでしょうか？
@@ -70,7 +70,7 @@ parallel_items:
   speaker: Pokemon.com
   role: question
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/003.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/003.webp
 - type: paragraph
   original: 'Mr. Iwao: I first worked on Pokémon Black and Pokémon White as a game designer. I worked on the UI, battle system, and the Pokémon Musical feature. I was a complete beginner and wasn''t knowledgeable about game development, but I was lucky to be able to work on so many different aspects of the game.'
   translation: 岩尾和昌：最初に携わったのは『ポケットモンスター ブラック・ホワイト』で、ゲームデザイナーとして参加しました。UIやバトルシステム、ポケモンミュージカルなどの機能を手がけました。僕はまったくの初心者で、ゲーム開発について詳しいわけではありませんでしたが、ゲームのさまざまな側面に携わることができて幸運でした。
@@ -96,7 +96,7 @@ parallel_items:
   speaker: 岩尾和昌
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/004.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/004.webp
 - type: paragraph
   original: 'Pokemon.com: Bringing back so many characters from previous games with Team Rainbow Rocket unifies the Pokémon universe in a way we haven''t quite seen before. What was the impetus for that idea?'
   translation: これまでの作品から多くのキャラクターを登場させ、レインボーロケット団として集結させたことで、ポケモンの世界がこれまでになかった形でひとつにまとまりました。このアイデアのきっかけは何だったのでしょうか？
@@ -125,7 +125,7 @@ parallel_items:
   speaker: 岩尾和昌
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/005.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/005.webp
 - type: paragraph
   original: 'Pokemon.com: How did you decide which characters to bring back? And were there any challenges in figuring out how to have these characters work together?'
   translation: 復活させるキャラクターはどのように決めたのでしょうか？ また、これらのキャラクターたちをどのように共演させるかについて、難しかった点はありましたか？
@@ -170,7 +170,7 @@ parallel_items:
   original: Unleash the Ultra Beasts
   translation: ウルトラビーストを解き放て
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/006.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/006.webp
 - type: paragraph
   original: Do you take a different approach when it comes to designing Ultra Beasts than you would with a new Pokémon?
   translation: ウルトラビーストのデザインにあたっては、新しいポケモンをデザインするときとは異なるアプローチを取っているのでしょうか？
@@ -242,7 +242,7 @@ parallel_items:
   speaker: 岩尾和昌
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/008.jpg
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/008.webp
 - type: paragraph
   original: With these games, what new features are you most excited for Pokémon Sun and Pokémon Moon players to experience?
   translation: 本作において、『ポケットモンスター サン・ムーン』をプレイしてきたみなさんに体験してほしい、新しい要素は何でしょうか？

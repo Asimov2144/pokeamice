@@ -84,7 +84,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/000.jpg
+  image: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/000.webp
   alt: 1996 年《Arcade Game Magazine》刊载的田尻智（左）与串田理子（右）黑白杂志跨页访谈照片。
 - original: '*Originally appearing in the short-lived Arcade Game Magazine published by Softbank, this interview with Game Freak founder Satoshi Tajiri and gaming writer Riko Kushida is a nostalgic look back at "taikan" game cabinets--those large, full-body immersion cabinets first popularized by Sega in classics like Hang On and Space Harrier.*'
   translation: '*本篇访谈原载于软银（SoftBank）出版的短命刊物《Arcade Game Magazine》（1996 年）。GAME FREAK 创始人田尻智与游戏撰稿人串田理子怀着怀旧之情，共同回望了“体感（Taikan）”游戏框体——即由世嘉借《Hang On》《Space Harrier》等经典作品率先推向风潮的大型全身沉浸式街机框体。（本译文据 Shmuplations 英文归档本对照翻译。）*'
@@ -112,7 +112,7 @@ parallel_items:
   original: 'At the time, Japan had just revised the Entertainment Establishments Control Law, and the industry as a whole was in a depressed mood. Meanwhile, the quality of home video game consoles was rising, and I think there was a sense of crisis on the arcade game side, a feeling that they needed to differentiate themselves from consumers at all costs.'
   translation: '那时候日本刚刚修订了《风俗营业法》（新风营法），整个街机行业都笼罩在一片低迷气氛之中。与此同时，家用游戏机的素质正在节节攀升，我觉得街机阵营当时产生了一种强烈的危机感——觉得无论如何都必须和家用消费级市场拉开决定性的差距。'
 - type: image
-  image: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/001.jpg
+  image: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/001.webp
   alt: 世嘉经典摩托骑乘式体感街机框体《Hang On》（铃木裕监制），红色流线型 7 号车体配备可左右倾斜的底座与车载屏幕。
   caption: “体感”街机游戏的开山鼻祖——铃木裕打造的《Hang On》。
   caption_original: 'The original "taikan" arcade game, Yu Suzuki''s Hang On.'
@@ -178,7 +178,7 @@ parallel_items:
   original: 'Pole Position would be one, for sure. I loved that game, and back then I would go all over town searching for a store that had a Pole Position cabinet with the full cockpit. But even when I found one, there would always be a boy or group of boys dominating the cabinet and I would never get to play. I reallyyyy wanted to play it though so I would venture to these places way out in the boonies… well, I was a kid, so maybe it wasn''t that far off in reality, but still. Anyway, after all that searching, I''d look into the window and see the Pole Position cabinet there, and it was like, "Yes! Finally!" But when I got closer I''d find an entirely different game installed in the cabinet…!'
   translation: '《Pole Position》肯定算一个。我当年超级喜欢那款游戏，满城到处找摆着全舱版《Pole Position》框体的游戏厅。可就算好不容易找到一家，机台前面也总有个男孩或一群男生霸着不走，我根本排不上号。但我实在太太太想玩了，甚至不惜跑到极其偏僻的郊外去……好吧，那时候年纪小，真要算起来也许也没那么远，但对我来说真是大老远跑一趟。结果费劲千辛万苦，隔着橱窗一眼望见里面摆着《Pole Position》的框体，心里欢呼“太好了！总算找到了！”——走近一看，里面装的居然是完全不相干的另一款游戏……！'
 - type: image
-  image: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/002.jpg
+  image: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/002.webp
   alt: 1973 年株式会社中村制作所（南梦宫前身）推出的大型机电立体宽屏赛车框体《Formula-X》日文宣传折页。
   caption: 1982 年的《Pole Position》虽是南梦宫首款“准体感”电子赛车游戏，但早在九年前（1973 年），中村制作所就曾推出过大型机电游戏《Formula-X》，同样怀揣着令人惊叹的沉浸式设计目标。
   caption_original: 'While 1982''s Pole Position was Namco''s first "proto-taikan" style video game racer, nine years earlier they had released Formula-X. an impressive electro-mechanical game with many of the same immersive design goals.'
@@ -236,7 +236,7 @@ parallel_items:
   original: 'There was also Taito''s shooting game Wyvern F-0. It used half-mirrors to connect two screens. In vertical orientation, too.'
   translation: '另外还有太东（Taito）的射击游戏《Wyvern F-0》。它用半透镜把两块屏幕拼接起来——而且居然还是纵向排列的。'
 - type: image
-  image: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/003.jpg
+  image: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/003.webp
   alt: 1985 年太东（Taito）出品的纵向双屏半透镜立式射击街机《Wyvern F-0》官方框体照片。
   caption: 太东 1985 年出品的《Wyvern F-0》官方立式框体实拍（原 Shmuplations 文中以文字外链附注，本档案就地收录）。
   caption_original: 'Taito''s 1985 Wyvern F-0 upright dual-screen half-mirror cabinet (linked inline in the original Shmuplations archive).'

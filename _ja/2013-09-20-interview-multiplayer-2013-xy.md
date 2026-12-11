@@ -47,7 +47,7 @@ parallel_items:
   speaker: 増田順一
   translation: シリーズの各作品は、複数のメインテーマを念頭に置いて開発されていて、僕たちはそのテーマにタイトルを結びつけようとしているんです。『ポケモン X・Y』では、異なる人々の間で共通点を見つけるという考え方がテーマのひとつになっています。Xの腕がすべて中心で交わるように、さまざまな考え方もひとつの共通点で出会うんです。
 - type: image
-  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/002.jpg
+  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/002.webp
 - original: Con Bianco e Nero 2 avete compiuto l'insolita scelta di sviluppare dei seguiti diretti di giochi precedenti. Come mai? E possiamo aspettarci lo stesso anche da X e Y?
   role: question
   speaker: Multiplayer.it
@@ -65,7 +65,7 @@ parallel_items:
   speaker: 増田順一
   translation: 今のところ、登場するポケモンの正確な数は言わないでおきたいんです。違いについては、いちばんわかりやすいのは各バージョンを象徴する2匹の伝説のポケモンですね。ゼルネアスは永遠の象徴で、イベルタルは破壊を表していて、この2つのテーマが物語を少しずつ変えているんです。シリーズの初期から、僕らが複数のバージョンを作ってきたのは、プレイヤー同士で体験を交換し合うことを促すためでした。『X・Y』でもそれは同じで、違いはぜひプレイヤー自身に遊んで見つけてほしいと思っています。
 - type: image
-  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/003.jpg
+  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/003.webp
 - original: Tornando al cuore del gameplay, a cosa è dovuto l'arrivo delle Megaevoluzioni?
   role: question
   speaker: Multiplayer.it
@@ -103,7 +103,7 @@ parallel_items:
   speaker: 増田順一
   translation: ポケモンバンクは、最大3000匹のポケモンを預けられるクラウドサービスで、ゲーム内のパソコンのボックスがいっぱいになったときにすごく便利なんです。クラウドになっていることで交換もスムーズになりますし、たとえば両バージョンを買った場合に、自分のコレクションを2つのバージョン間で共有することもできます。ポケモンバンクと一緒にポケムーバーというアプリも用意していて、これまでのシリーズで育てたポケモンをポケモンバンクに送れるようになっています。ニンテンドーDSとニンテンドー3DSではWi-Fiの規格が違っていて互換性がないので、これはどうしても必要な機能だったんです。プレイヤーの皆さんが、せっかく育てたポケモンを失ってしまうようなことは許せませんでしたからね。
 - type: image
-  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/004.jpg
+  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/004.webp
 - original: Come abbiamo più volte notato durante questa intervista, il mondo dei Pokémon si sviluppa anche nella vita reale. Quella di dare Pokémon speciali a determinati eventi è una tradizione storica per la serie, ma ultimamente sembra che sia diventato molto più facile ottenerli e alcuni giocatori rimpiangono i vecchi tempi. Hai qualche commento a riguardo?
   role: question
   speaker: Multiplayer.it
@@ -129,7 +129,7 @@ parallel_items:
   speaker: 増田順一
   translation: ローラースケートは、アナログスティックで可能になった斜め移動を意識して作ったんです。これまでの作品では十字キーでグリッドに沿った移動でしたが、そちらのほうが簡単だという人も確かにいると思います。でも今は斜め移動によって新しい可能性が開けていて、操作に慣れれば、ローラースケートが探索に一番適した道具になりますよ。
 - type: image
-  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/005.jpg
+  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/005.webp
 - original: 'Ora una domanda sul sonoro: molti giocatori vorrebbero ritrovare le voci dei Pokémon che hanno imparato a conoscere guardando la serie animata. E'' un''opzione che avete preso in considerazione?'
   role: question
   speaker: Multiplayer.it

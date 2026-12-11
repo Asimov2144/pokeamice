@@ -58,7 +58,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/000.jpg
+  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/000.webp
   alt: 能登里山 Pokémon with You 机场挑高中庭全景，中央悬挂乘机飞翔的皮卡丘装置，四面墙体绘满全部 111 种飞行属性宝可梦。
 - type: heading
   level: 2
@@ -73,7 +73,7 @@ parallel_items:
 - original: なぜ空港のリニューアルを行ったのか、財団担当者は次のように話します。「のと里山空港を何度も利用するなかで、東京から飛行機で約50～60分と、その利便性を強く実感しました。能登半島の玄関口としての立地の良さを生かし、より多くの方に利用してもらえるようになればと考えました」
   translation: 谈及为何选择对机场进行焕新改造，财团负责人表示：“在反复搭乘航班往返能登里山机场的过程中，我深切体会到从东京飞过来只要约 50 至 60 分钟的便利之处。我们心想，若能充分发挥它作为能登半岛门户的区位优势，就能让更多人前来利用这座机场。”
 - type: image
-  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/001.jpg
+  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/001.webp
   alt: 能登里山 Pokémon with You 机场航站楼外观，屋顶挂有新爱称标牌，门廊立柱饰有时拉比、皮卡丘、波加曼等宝可梦彩绘。
 - original: 能登の空港に見い出した震災復興の鍵。そして、「被災地に対してポケモンに何ができるのか」という問いが重なったとき、**観光に直結する空港との取り組みという案が浮上したのです**。
   translation: 当团队从能登机场望见震后复兴的破局之钥，并与“宝可梦能为灾区做些什么”的追问交汇时，**与旅游直接相连的机场联动方案便浮出水面**。
@@ -92,14 +92,14 @@ parallel_items:
 - original: 到着ロビーを飾るのは、2024年7月の連携協定締結時に発表された復興応援アート「あかるいみらい」。能登の豊かな自然や輪島市の千枚田を思わせる棚田が描かれた、旅の始まりにふさわしいメインビジュアルです。
   translation: 装点到达大厅的，是 2024 年 7 月签署合作协议时发布的复兴应援插画《明亮的未来》。画面绘有能登丰饶的自然风光与宛若轮岛市千枚田的梯田景致，作为旅程起点的主视觉再契合不过。
 - type: image
-  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/002.jpg
+  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/002.webp
   alt: 机场到达大厅墙面上的复兴应援插画《明亮的未来》，美纳斯、时拉比与众多宝可梦齐聚能登梯田风光之中。
   caption: 到达大厅
   caption_original: 到着ロビー
 - original: オリジナルショート動画『空港サイドストーリー』をスマートフォンで楽しめる仕掛けも用意しました。これは、空港内3カ所にあるオブジェから流れる「なきごえ」をスマートフォンのマイクでキャッチすると、動画が見られるというもの。その中の1本「とべ！タツベイ」は、空に憧れるタツベイのお話です。
   translation: 机场还准备了可用智能手机观看原创短片《机场番外物语》的互动机关：只要用手机麦克风捕捉馆内 3 处雕塑发出的“叫声”，即可解锁影片。其中一部《飞吧！宝贝龙》，讲述的正是憧憬蓝天的宝贝龙的故事。
 - type: image
-  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/003.jpg
+  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/003.webp
   alt: 原创短片《飞吧！宝贝龙》插画画面，机场工作人员、孩子与伊布、新叶喵、皮卡丘为向岩石冲锋练习飞翔的宝贝龙鼓劲加油。
   caption: 《飞吧！宝贝龙》
   caption_original: 「とべ！タツベイ」
@@ -108,7 +108,7 @@ parallel_items:
 - original: ボーマンダを中心に、たくさんのポケモンたちが大空へ飛び立つ姿を描いたオリジナルアート「きぼうのそら」。このアートは、ラッピングバスやオリジナルグッズに活用されています。
   translation: 以暴飞龙为中心、描绘众多宝可梦展翅飞向辽阔蓝天的原创插画《希望的天空》，也被广泛运用于彩绘巴士与原创周边之中。
 - type: image
-  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/004.jpg
+  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/004.webp
   alt: 原创插画《希望的天空》，暴飞龙驮着皮卡丘与伊布，和喷火龙、快龙、钢铠鸦出租车与客机并肩翱翔在能登机场上空。
   caption: 原创插画《希望的天空》
   caption_original: オリジナルアート「きぼうのそら」
@@ -121,19 +121,19 @@ parallel_items:
 - original: 「震災の影響で、人口流出が深刻化しています。観光協会の方たちから『人が減って悲しい』という声を直接聞いていました。**能登半島に賑わいを取り戻すために、空港と観光スポットをつなぐ仕組みづくりも進めています**」（財団担当者）
   translation: “受地震影响，当地人口外流日趋严峻，我亲耳听过观光协会的朋友倾诉‘人变少了真令人难过’。**为了帮能登半岛重拾往日热闹，我们也正同步搭建连接机场与周边景点的联动机制**。”（财团负责人）
 - type: image
-  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/005.jpg
+  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/005.webp
   alt: 临海木质和仓宝可梦足汤亭，水伊布、可达鸭、暴鲤龙与皮卡丘雕塑陪伴在温泉足汤池畔，窗格绘有水属性宝可梦。
   caption: 和仓宝可梦足汤
   caption_original: わくらポケモン足湯
 - original: 県と財団は、空港をハブに観光客が各市町を楽しく回るさまざまな施策を準備しました。空港から外に出てみると、観光スポットを巡る周遊バスや、モニュメントの設置、スタンプラリーなど、能登のあちこちにポケモンたちと会えるスポットが点在しています。
   translation: 石川县与财团以机场为枢纽，筹备了多样举措让游客乐于走遍沿线各市町。走出航站楼，串联各处景点的周游巴士、主题雕塑与集章活动遍布能登各地，处处都能邂逅宝可梦的身影。
 - type: image
-  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/006.jpg
+  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/006.webp
   alt: 珠洲市结缘海滩草坪上的粉色“LOVE”纪念雕塑，仙子伊布坐于心形之中，背景远眺见附岛海景。
   caption: 设于珠洲市地标“结缘海滩”的“仙子伊布 with LOVE”纪念雕塑
   caption_original: 珠洲市のシンボル「えんむすびーち」に設置された「ニンフィア with LOVE」モニュメント
 - type: image
-  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/007.jpg
+  image: /assets/img/interviews/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport/007.webp
   alt: 临海广场上的粉色爱心鱼造型长椅，后方斜拉钢索间悬垂着成群爱心鱼与精灵球风铃饰片。
   caption: 爱心鱼长椅
   caption_original: ラブカスベンチ

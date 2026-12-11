@@ -35,7 +35,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://news.denfaminicogamer.jp/kikakuthetower/2607224z
-hero_image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/001.jpg
+hero_image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/001.webp
 summary: 本文报道 CEDEC 2026 上 GAME FREAK 程序员宗像快、小幡敏宏的演讲，讲述宝可梦战斗系统因数据膨胀而日趋复杂，并以《宝可梦 太阳·月亮》为契机组建专职团队，在《宝可梦 剑·盾》中通过 Section（区段）、Event（事件）与 EventHandler（事件处理器）完成结构化重构，使采用实时对战的《宝可梦传说 Z-A》与回合制对战运行于同一套系统之上。
 entities:
   people:
@@ -55,7 +55,7 @@ parallel_items:
 - original: 『赤・緑』から始まった『ポケモン』シリーズは、スピンオフ作品なども挟みつつも記事執筆時点で9つのシリーズ（俗にいう“世代”）が展開されている。それだけのシリーズが出ているということはもちろん、登場するポケモンや「わざ」「どうぐ」の数も膨大だ。
   translation: 从《红·绿》起步的《宝可梦》系列，其间穿插了各类衍生作品，截至本文执笔时已推出 9 个正统系列（俗称“世代”）。历经如此多代作品，登场的宝可梦以及“招式”“道具”的数量自然也极为庞大。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/001.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/001.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“宝可梦对战介绍 ① 设定数据庞大，战斗系统内处理的信息量也多”幻灯片（宝可梦 1000 种以上、招式 900 种以上、特性 300 种以上、道具 200 种以上），右侧小窗为身穿白色条纹衬衫、戴眼镜的讲者宗像快
   caption: 宗像快介绍宝可梦对战特征 ①：超过 2400 种设定数据与持续膨胀的信息量
 - original: 2026年現在、ポケモンは1000匹以上、わざは900種類以上、どうぐは200種類以上がそれぞれ存在している。ここにポケモンたちの「とくせい」（300種類以上）も加わる。
@@ -67,7 +67,7 @@ parallel_items:
 - original: その答えはズバリ「複雑化！」したというものだった。
   translation: 答案干脆利落——“复杂化！”
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/002.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/002.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计：结构化”幻灯片，展示喷火龙“火焰拳”基础流程旁堆叠 900 余种招式、300 余种特性与 200 余种道具并指向红色爆炸图形“复杂化”，右侧小窗为身穿浅蓝衬衫的讲者小幡敏宏
   caption: 若将海量招式、特性与道具直接写入流程，战斗系统便会迅速复杂化
 - original: さらに恐ろしいことには、『ポケモン』というタイトルは、続編でも前作や前々作に登場したポケモン、わざ、どうぐなどがほぼそのまま引き継がれるのが一種のお約束になっている。
@@ -86,7 +86,7 @@ parallel_items:
   original: そもそもなぜ「バトル専門チーム」が必要になったのか？ A.データが膨大すぎたから
   translation: 最初为何需要组建“对战专职团队”？答：因为数据过于庞大
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/003.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/003.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的介绍”演示视频帧，展示《宝可梦 朱·紫》对战场中 Lv.50 喷火龙与 Lv.50 皮卡丘正面对峙，右侧小窗为讲者小幡敏宏
   caption: 小幡敏宏以《宝可梦 朱·紫》中喷火龙对战皮卡丘的实机画面引入战斗系统说明
 - original: 本講演では、まずポケモンのバトルシステムの紹介がおこなわれた。開発の現場において、ポケモンのバトルシステムとは「バトルにおける事象を決定するシステム」を指すものなのだとか。
@@ -94,7 +94,7 @@ parallel_items:
 - original: 「プレイヤーが何をする？（入力）」と「入力に対して何が起きる？（出力）」の中間に位置する存在である。
   translation: 它正位于“玩家要做什么？（输入）”与“针对该输入会发生什么？（输出）”之间的核心位置。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/004.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/004.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“什么是战斗系统”输入输出概念图（左侧“谁、做什么（输入）”→中央“计算事象（战斗系统）”→右侧“会发生什么？（输出）”），右侧小窗为讲者小幡敏宏
   caption: 战斗系统的核心定位：接收行动输入、计算对战事象并输出结果
 - original: バトルシステムの定義が紹介されたところで、そもそもなぜ「バトルシステム専任のチーム」が組まれたのか？ へと話題が移った。結論から言えば、データ量の肥大化とシステムの複雑化が、限界を迎えてしまったのが原因だ。
@@ -104,7 +104,7 @@ parallel_items:
 - original: 前述したように現在の『ポケモン』シリーズには1000種類以上のポケモン、900種類以上のわざ、200種類以上のどうぐ、そして300種類以上のとくせいという非常に多くの設定データが存在している。『ポケモン』はデジタルゲームなので、当然ながらそれらをプログラムコード上で扱うことになる。
   translation: 如前所述，如今的《宝可梦》系列拥有 1000 种以上宝可梦、900 种以上招式、200 种以上道具以及 300 种以上特性，设定数据极其庞大。作为电子游戏，这些数据自然都要在程序代码中加以处理。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/005.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/005.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“什么是战斗系统”进阶案例图，展示喷火龙携带樱子果使出“火焰拳”后依次引发伤害、灼伤、静电发动、麻痹、樱子果发动与麻痹回复的六步连锁，右侧小窗为讲者小幡敏宏
   caption: 叠加晴天、静电与樱子果条件后，一次“火焰拳”触发的六步连锁事象
 - original: しかも「とくせい」については、ポケモンの一体「ギャラドス」の「いかく」、「ピカチュウ」の「せいでんき」を例に出すように、プレイヤーの操作を介さず、条件が揃うと自動的に発動する仕組みになっている。
@@ -116,7 +116,7 @@ parallel_items:
 - original: これらの要素が絡み合うことから、現在における『ポケモン』のバトルシステムは非常に入り組んだものになっている。
   translation: 正是由于这些要素彼此交织，如今《宝可梦》的战斗系统变得极其错综复杂。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/006.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/006.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计思想：背景”时间轴前半段，列举 1996 年《红·绿》至 2013 年《X·Y》历代追加要素，右侧蓝色竖向大箭头标注“既有系统的扩展”，右侧小窗为讲者小幡敏宏
   caption: 1996 至 2013 年的宝可梦对战演进均在既有系统扩展框架内完成
 - original: 初代『赤・緑』の時はここまで複雑なシステムではなく、もっとシンプルなものだった。
@@ -124,7 +124,7 @@ parallel_items:
 - original: だが続く『金・銀』から数多くの新要素などが足され、バトルシステムは拡張に次ぐ拡張を重ねていった。制作に当たっても、既存のシステムを拡張させていく手法が取られたという。
   translation: 但从随后的《金·银》起陆续加入了大量新要素，战斗系统也随之不断扩建。据介绍，当时的开发一直沿用“在既有系统上继续扩展”的做法。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/007.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/007.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计思想：背景”时间轴后半段，高亮标注 2016 年《太阳·月亮》皇家对战为转折点，并列举至 2025 年《宝可梦传说 Z-A》高动作性对战，右侧小窗为讲者小幡敏宏
   caption: 以 2016 年《太阳·月亮》的皇家对战为转折，系列迈向多样化对战规则
 - original: その手法が限界に達したのが『サン・ムーン』だった。同作で追加された新ルール「バトルロイヤル」【※】で、従来の拡張型の枠組みでは多様なルールへのオーダーに応じにくく、今後の新しい仕様の追加も大変なことになる課題が見えたとのことだ。
@@ -134,13 +134,13 @@ parallel_items:
 - original: ※バトルロイヤル……4人のプレイヤーがそれぞれの陣営に分かれ、1対1対1対1でのポケモンバトルを行う乱戦形式のルール。
   translation: ※皇家对战……4 名玩家各成阵营，展开 1 对 1 对 1 对 1 宝可梦对战的混战规则。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/008.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/008.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计思想：当时的课题”幻灯片，深红方框列出“文件肥大化”“类职责过多”“紧密耦合”“函数巨大化”并总结可维护性与扩展性面临严峻课题，右侧小窗为讲者小幡敏宏
   caption: 重构前暴露出的四大代码痛点：文件肥大、职责过多、紧耦合与函数巨大化
 - original: これを受け、2019年発売の『ソード・シールド』では、バトルシステムの基盤に関する全面的な再構築が実施された。
   translation: 有鉴于此，在 2019 年发售的《剑·盾》开发期间，团队对战斗系统的底层基础实施了全面重构。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/009.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/009.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计思想：重构的设计要件”四宫格卡片图，高亮“结构化”与“扩展性”，下方列示“灵活性”与“可维护性”，右侧小窗为讲者小幡敏宏
   caption: 《剑·盾》期间确立的重构四大设计要件，本次聚焦“结构化”与“扩展性”
 - type: heading
@@ -152,7 +152,7 @@ parallel_items:
 - original: 構造化においては「Section」（セクション）という考え方が用いられた。セクションとはわざ、とくせいといった個別の仕様を含まず「何をどの順番で計算するか」という処理の流れのみを定義した単位である。
   translation: 在结构化方面，团队引入了“Section（区段）”的概念。所谓 Section，是不包含招式、特性等个别规格，仅定义“计算什么、按何种顺序计算”这一处理流程的单位。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/010.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/010.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计：结构化”职责分类图，以黄色竖框标定“攻击力决定→防御力决定→伤害算出→HP 减少”为“游戏逻辑”，以蓝色框将“考虑天气变为 1.5 倍”分离为“个别规格”，右侧小窗为讲者小幡敏宏
   caption: 将战斗流程拆分为“游戏逻辑”与“个别规格”，严禁在 Section 中混入个别规格
 - original: 攻撃力を例に出すと「天気」【※】のように、特定のわざの威力を1.5倍にするといった、データ調整のための特別な計算ルールを持たせない。あくまでも“攻撃力を出すための計算をする”セクションにする感じだ。
@@ -160,7 +160,7 @@ parallel_items:
 - original: ※天気……天候とも。バトル中にポケモンのわざの効果、威力が変わるなどの影響を及ぼすシステム。天気そのものを変えられるわざもある。『ポケットモンスター 金・銀』に一部のわざ限定の仕組みとして導入され、続く『ポケットモンスター ルビー・サファイア』にて独立したシステムとして導入。
   translation: ※天气……又称天候，是在对战中影响招式效果与威力等变化的系统，部分招式还可主动改变天气。该机制最初于《宝可梦 金·银》中作为部分招式的限定效果引入，并在随后的《宝可梦 红宝石·蓝宝石》中确立为独立系统。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/011.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/011.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计：结构化”层级封装图，展示“招式效果”下辖“伤害赋予”（含“伤害计算”与“HP 减少”）以及并列的“异常状态赋予”嵌套结构，右侧小窗为讲者小幡敏宏
   caption: Section 的层级封装示意：自底向上组合出“伤害计算”“伤害赋予”与“招式效果”
 - original: セクションは階層構造を持ち、攻撃力に防御力、ダメージ算出をまとめて「ダメージ計算セクション」とし、そこに体力（HP）の減少処理を加えた「ダメージ付与セクション」を置くなど、再利用可能な単位へと積み上げながら全体構造の見通しの良さを担保していった。
@@ -168,15 +168,15 @@ parallel_items:
 - original: ここに「わざ」「とくせい」「どうぐ」などの新作のたびに増え続ける要素を直接加えてしまうと、保守性が急激に悪化する。そこでチームが導入したのが「イベント」と「イベントハンドラー」である。
   translation: 如果把“招式”“特性”“道具”这些每出新作都在增长的要素直接写入其中，可维护性便会急剧恶化。为此，团队引入了“Event（事件）”与“EventHandler（事件处理器）”。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/012.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/012.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计：扩展性”核心模型图，描绘“Section（游戏逻辑）”触发黄色菱形“Event”并由“EventHandler（个别规格）”响应以影响计算结果，右侧小窗为讲者小幡敏宏
   caption: Event 与 EventHandler 交互模型：以事件为接点分离主逻辑与个别规格
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/013.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/013.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计：扩展性”多处理器叠加图，“攻击力决定 Section”触发“攻击力补正 Event”，并行连接特性“猛火”、天气“晴天”与道具“讲究头带”三个 1.5 倍 EventHandler，右侧小窗为讲者小幡敏宏
   caption: 多个 EventHandler 同时响应“攻击力补正 Event”并叠加补正倍率
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/014.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/014.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计：扩展性”处理器网络图，在“火焰拳”完整树状流程右侧展示“攻击力补正 Event”与“防御力补正 Event”挂载众多 Handler，右侧小窗为讲者小幡敏宏
   caption: 实际对战中各 Section 的 Event 上挂载着大量独立的 EventHandler
 - original: 各セクションは計算の要所でイベントを発生（発火）させる。それに「天気」「とくせい」「どうぐ」などのイベントハンドラーが反応し、出された結果に補正を加えるというものだ。
@@ -186,12 +186,12 @@ parallel_items:
 - original: また、特定のタイトルに登場しない仕様はイベントハンドラーを登録しなければ自然に除外されるため、「メガシンカ」、「テラスタル」のようなタイトルごとの独自要素も同じ仕組みで分離・実装でき、開発効率と品質の安定化にも貢献しているようだ。
   translation: 此外，未在某部作品中登场的规格只需不注册对应 EventHandler 便会自动排除；因此像“超级进化”“太晶化”这类各作品独有的机制也能以同样方式分离实现，有力促进了开发效率提升与品质稳定。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/015.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/015.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“插入 / 连锁”反例示意图，展示若将皮卡丘“静电”硬编码加入主流程会导致底部黄色警示“需要扩展游戏逻辑！”，右侧小窗为讲者小幡敏宏
   caption: 反例：直接向主流程写入“静电”处理会导致游戏逻辑不断膨胀
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/016.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/016.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“插入 / 连锁”递归方案图，完整展示“招式效果后处理→反应 Event→静电 Handler→异常状态赋予→异常状态 Event→樱子果 Handler→异常状态回复”链条，右侧小窗为讲者小幡敏宏
   caption: 递归方案：借助 EventHandler 调用任意 Section，规整实现插入与连锁
   pair: end
@@ -200,7 +200,7 @@ parallel_items:
 - original: そして、それに反応した「クラボのみ」のイベントハンドラーが麻痺の治療を実施するという具合に、「割り込み」と「連鎖」の挙動を再帰的に絡み合わせることで実現させている。
   translation: 接着，作出响应的“樱子果”EventHandler 再执行麻痹治疗——正是通过这种递归交织的结构，实现了“插入”与“连锁”的行为。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/017.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/017.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“战斗系统的设计总结”幻灯片，归纳“结构化（Section）”与“扩展性（Event / EventHandler）”两层设计共同构筑保障系列品质与一致性的基础，右侧小窗为讲者小幡敏宏
   caption: 基础设计总结：通过结构化与扩展性保障贯穿系列的对战品质与一致性
 - type: heading
@@ -210,14 +210,14 @@ parallel_items:
 - original: このように「構造化」「拡張性」が確立されれば、残る2つの「柔軟性」「保守性」も自然に満たされるのだという。
   translation: 据介绍，只要确立了“结构化”与“扩展性”，其余两项“灵活性”与“可维护性”也会水到渠成。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/018.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/018.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“已发售作品中的运用案例”《宝可梦传说 Z-A》实机画面，主角在密阿雷市石板广场指挥 Lv.10 小锯鳄迎战 Lv.10 暖暖猪，右侧小窗切换为讲者宗像快
   caption: 宗像快展示《宝可梦传说 Z-A》实时对战实例：复用与回合制共通的战斗系统
 - original: その設計効果を裏付ける実例として、リアルタイム形式のバトルシステムを採用した『Pokémon LEGENDS Z-A』も紹介された。実は同作のバトルシステム、内部では『ポケモン』シリーズお馴染みのターン制バトルシステムと全く同じ構造の処理が走っているそうだ。
   translation: 作为印证这套设计成效的实例，演讲还介绍了采用实时对战系统的《宝可梦传说 Z-A》。实际上，该作战斗系统底层运行的处理结构，与《宝可梦》系列人们熟知的回合制战斗系统完全一致。
   note: 《宝可梦传说 Z-A》为 2025 年发售的宝可梦系列作品，首次采用实时对战而非传统回合制。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/019.jpg
+  image: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/019.webp
   alt: CEDEC 2026 演讲直播画面，左侧为“已发售作品中的运用案例”《宝可梦传说 Z-A》实机画面，对战场中 Lv.38 路卡利欧正施展“守住”抵御 Lv.36 粉香香的“月亮之力”，右侧小窗为讲者宗像快
   caption: 《宝可梦传说 Z-A》中路卡利欧使用“守住”的实机画面，展示 EventHandler 的灵活替换
 - original: 講演ではほかにも、わざの仕組みにおいて、前述したイベントとイベントハンドラーの仕組みが拡張性に寄与していることも紹介されている。

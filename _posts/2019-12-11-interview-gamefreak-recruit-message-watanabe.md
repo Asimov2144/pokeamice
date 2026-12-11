@@ -27,7 +27,7 @@ translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
 summary: 渡边哲也 1994 年入职，自《宝可梦 红·绿》起作为程序员参与多部系列作品开发，现任开发本部长，统管由开发一部和开发二部组成的开发本部。他在寄语中谈及 2016 年设立的研发部、负责《宝可梦》系列的开发二部，以及借由 GEAR Project 打造下一根支柱的开发一部，并表示期待能带来惊喜、富有驱动力且积极主动的人才加入。
 dek: 开发本部负责人渡边哲也谈研发部与两个开发部的分工，以及他希望招到什么样的人。
-hero_image: /assets/img/interviews/gamefreak-recruit-message-watanabe/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-message-watanabe/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -44,7 +44,7 @@ recruit:
   date_basis: 2019 年 12 月招聘站改版时上线（Wayback 首见 2019-12-11，末次 2022-05-29）；现址 /message/ 已换成大森滋的寄语
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-message-watanabe/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-message-watanabe/mv.webp
   alt: GAME FREAK 董事兼开发本部长渡边哲也身穿白底红叶印花短袖衬衫，站在纯橙色背景墙前直视镜头
 - type: profile
   speaker: 渡边哲也
@@ -70,7 +70,7 @@ parallel_items:
   role: answer
   translation: 能做出自己喜欢的东西，能去做自己想做的事——这正是GAME FREAK追求的理想形态。通过《宝可梦》系列等作品，我们在三十年间构筑起了坚实基础。虽只是一家开发公司，但为了追求我们心目中的趣味性，并为此完善所需的制作环境，我们愿不惜进行大规模投入。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-message-watanabe/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-message-watanabe/img-01.webp
   alt: 渡边哲也在办公工位前手握鼠标与键盘，神情专注地注视显示器屏幕，身旁摆有数位屏与多台显示屏
 - type: text
   original: だから社員には、小さくまとまってほしくない。何でもやりたい放題やればいい。もっとワクワク、ドキドキハラハラさせてほしいと考えています。2016年に新設した研究開発部はまさにそのための戦略組織だと言えます。荒唐無稽で今の技術では実現できないアイデアを、先端技術のR&Dで実現できたら美しい。映画や小説、いろいろなエンタテインメントがある中で、自分の行動に対してリアクションのあるインタラクティブ性がゲームの面白いところです。デジタルなゲームの中にしか生み出せない世界を、まだ想像すらできないような新しくてオリジナリティある技術でつくり出せたら、きっと楽しいはずです。
@@ -87,7 +87,7 @@ parallel_items:
   role: answer
   translation: 当今游戏界正力图以远超以往的高维度形态，构筑虚拟空间与虚拟体验。即便在这样的时代，依然有着唯有GAME FREAK才能做出的东西。例如，开发二部负责的《宝可梦》系列，便以交流工具的身份与现实世界相连而大获成功，我们自豪地视其为世界屈指可数的IP内容。我们希望把这套引以为傲的交流工具，与全新的创意巧妙融合，从而创造出令玩家更加沉浸其中的空间与体验。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-message-watanabe/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-message-watanabe/img-02.webp
   alt: 渡边哲也（右）与两位同事站在绿植墙旁的显示屏前合影，屏幕正展示带有炎兔儿、泪眼蜥与敲音猴的《宝可梦 剑·盾》页面
 - type: text
   original: その一方で開発一部では、ギアプロジェクトを通じて『ポケモン』に並ぶ「次の柱」をつくることを目標にしています。ゲームとしての理想やスタイルも大切ですが、とにかく「多くの人々に楽しんでもらえるもの」をつくることになりふり構わず挑戦していってほしいです。夢と希望を描いて入ってきた若者のなかには、「ダイヤの原石」がきっと存在します。そういう人材をボトムアップ型のプロジェクトのなかで、ピックアップしていきたいですね。また、ずっと『ポケモン』をつくってきたメンバーには、クリエイティビティを自由に発揮できる場として活用してほしい。このように開発一部は様々な可能性を秘めています。
@@ -104,7 +104,7 @@ parallel_items:
   role: answer
   translation: 我平时常向成员传达公司的游戏愿景以及《宝可梦》系列的未来蓝图。我希望新加入的伙伴，具备《宝可梦》乃至GAME FREAK未来所需的技术实力。不过，如今市面上的游戏风格给人一种日趋模板化的印象，或许换个方向掌舵也未尝不可。正因如此，我渴望遇见总能带来惊喜的人，希望他们能做出令人意想不到的好点子。不怕招致误解地说，我觉得甚至喊出“不是游戏的事我也想做！”这样的人，反而更能带来意想不到的惊喜。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-message-watanabe/img-03.jpg
+  src: /assets/img/interviews/gamefreak-recruit-message-watanabe/img-03.webp
   alt: 渡边哲也坐在红色网背办公椅上的侧面特写，神情沉静地望向画面右侧
 - type: text
   original: 正直、私のなかに具体的なイメージとして「理想の開発チーム」のようなものはありませんが、ドライブ感のある人と少数精鋭で開発をしたいという気持ちを強く持っています。自分の作業範囲を限定せず、仕様書を待つくらいなら一緒に作ってしまうような人が欲しいです。受け身ではなくエンジンになってくれる人がいれば、事業は広がっていきます。「こんなこと面白そうなんだけど、どうかな？」という主体的な気持ちが、いつもスタート地点。良い意味で思いもよらないこと、驚きがあることなど、まずはリスクを恐れずやってみてほしい。『ポケモン』シリーズをつくってきた私たちには、つくれないものをつくってほしいですね。

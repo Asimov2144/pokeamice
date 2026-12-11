@@ -14,7 +14,7 @@ translator: Poke Amice Studio
 interviewee: 石原恒和、川岛优志、增田顺一
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/008.jpg
+hero_image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/008.webp
 dek: 宝可梦公司石原恒和、Niantic 川岛优志与 GAME FREAK 增田顺一同台回顾《Pokémon GO》上线初期的服务器攻坚、日本延期风波，以及与《Ingress》结缘并果断做减法的立项始末。
 toc: true
 toc_sticky: true
@@ -76,7 +76,7 @@ parallel_items:
   translation: 这是一款运用 AR 技术的位置信息游戏，一经上线便迅速席卷全球各大应用商店榜单，创下惊人的下载量。
   note: AR 为增强现实（Augmented Reality）的缩写。
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/001.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/001.webp
   alt: 《Pokémon GO》官方网站宣传图，展示拉普拉斯、妙蛙种子、小火龙、杰尼龟、伊布、卡比兽、波波与鲤鱼王，并附应用商店下载标识
   caption: （图片来自《Pokémon GO》官方网站）
 - speaker: ''
@@ -106,7 +106,7 @@ parallel_items:
   original: 聞き手／稲葉ほたて、斉藤大地文／稲葉ほたて写真／佐々木秀二
   translation: 采访／稻叶帆立、齐藤大地　文／稻叶帆立　摄影／佐佐木秀二
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/010.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/010.webp
   alt: 三人座谈会现场全景，左起为川岛优志、石原恒和与增田顺一，围坐在高层写字楼窗边沙发旁对谈
   caption: 左起为川岛优志、石原恒和、增田顺一
 - type: heading
@@ -123,7 +123,7 @@ parallel_items:
   note: 石原恒和为宝可梦公司（The Pokémon Company）社长。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/011.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/011.webp
   alt: 宝可梦公司社长石原恒和托腮倾听的侧脸近景照片
   caption: 石原恒和
 - speaker: 石原恒和
@@ -152,7 +152,7 @@ parallel_items:
   translation: 我们当时觉得这是个非常出色的数字。不过在这个时间点，对我们来说，怎么说呢……还处在“令人欣喜的误算”范围内。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/012.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/012.webp
   alt: Niantic 亚太区总监川岛优志身穿黑色抓绒外套、手势比划发言的现场照片
   caption: 川岛优志
 - speaker: 川岛优志
@@ -177,7 +177,7 @@ parallel_items:
   translation: 大家都在说：“情况好像不太对劲。”
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/002.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/002.webp
   alt: 川岛优志张开五指高举比划、形容《Pokémon GO》上线初期服务器负载远超预期的现场照片
 - speaker: 川岛优志
   original: 事前にサーバー負荷の、想定のラインと最悪のラインを示したグラフを準備していたのですが、（手を上に少しだけ上げながら）事前の見通しのラインが「このへん」だとすると、もう（手を大きく上にあげて）こんな感じのグラフになっていたんです。完全に予想を超える数字になっていました……。
@@ -223,7 +223,7 @@ parallel_items:
   translation: 毕竟很快就能看出，美国的数据按人口比例算下来，和澳大利亚竟是同样的比率。那一刻我才真正意识到：“这可非同小可。”
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/013.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/013.webp
   alt: 石原恒和坐在窗边沙发上双手比划、向对面川岛优志讲述上线初期盛况的现场照片
 - speaker: 石原恒和
   original: かつて1990年代では2〜3年かかったものが、7日間で達成されました。じつに100倍以上の速度で世界全体に広がっていったわけです。　もちろんその速度は、技術的にはいまのインターネットの時代が可能にしたものだと思いますが、それだけでは説明がつかないものでした。
@@ -242,7 +242,7 @@ parallel_items:
   translation: 哎呀，我当时看着 Twitter 就在想：“我这下摊上大事了”（笑）。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/003.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/003.webp
   alt: GAME FREAK 董事增田顺一双手交叠、微笑着参与对谈的半身照
   caption: 增田顺一
 - speaker: 石原恒和
@@ -263,7 +263,7 @@ parallel_items:
   translation: 我也开始觉得“弄不好真要出危险的事了”。起初我还安慰增田说：“上线日期的公布必须慎之又慎，在那之前只能先忍一忍了。”可后来局势紧张到连这种安慰话都说不出口了……
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/004.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/004.webp
   alt: 石原恒和（左）与增田顺一（右）坐在高层落地窗前开怀大笑的对谈现场照片
 - speaker: 增田顺一
   original: 僕も、リリースされたら、ファンの皆さんと一緒に遊びたかったんですよ！
@@ -331,7 +331,7 @@ parallel_items:
   translation: 可 Niantic 的工程师偏不这么做——他们一直坚持着近乎特技般的操作：“绝不让飞机迫降，边飞边换引擎就行了。”
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/005.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/005.webp
   alt: 石原恒和腿上放着笔记本电脑、手势比划讲述服务器不停机维护经历，前景背影为川岛优志
 - speaker: 石原恒和
   original: 私は、エンジニアの皆さんの「動き始めたサービスは絶対に止めない」という“意地”をそこに感じましたね。　それから半年くらいの期間、彼らは「遅延はあっても絶対にシステムは落とさない」という思いを守り抜いてくださいました。
@@ -350,7 +350,7 @@ parallel_items:
   translation: 我们一边运转一边微调方案，可各项指标转眼又冲破了新预期。就这样不停地制定方案、推翻重改（笑）。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/006.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/006.webp
   alt: 川岛优志身穿 Niantic 黑色抓绒外套、双手在胸前比划阐述的正面近景照片
 - speaker: 川岛优志
   original: ただ、ナイアンティックは、Google マップを作っていたチームが主体だったんです。ですから大規模アクセスに対しての知見は積み重ねられています。　最初の設計段階で、すでに通信量が少なくなるようなプログラム上の工夫があって、そもそもサーバーが落ちにくい効率的な設計にしてあるんです。
@@ -378,7 +378,7 @@ parallel_items:
   translation: 于是大清早在金泽站，我想着“不知道有没有人在玩呢”，自己也顺手打开了游戏。结果突然有人上来搭话：“不好意思！请问您用的是 Android 手机吗？”
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/007.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/007.webp
   alt: 川岛优志微倾身体、摊开双手补充讲述日本上线当日趣事的现场照片
 - speaker: 川岛优志
   original: 「はいそうです」と答えると、『ポケモン GO』ってダウンロードしましたか？」と訊いてくる。どうやらその人は地元の新聞記者の方で、最初に話しかけたのがたまたま僕だったみたいなんです。
@@ -410,7 +410,7 @@ parallel_items:
   translation: 我们公司有个叫“Pokémon GO 推进室”的部门，但上线后的核心课题却是“如何不推进《Pokémon GO》”（笑）。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/008.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/008.webp
   alt: 三人围坐畅谈的高清现场合照，左起为 Niantic 川岛优志、宝可梦公司石原恒和与 GAME FREAK 增田顺一，桌上摆着采访提纲与矿泉水
   caption: 左起：川岛优志、石原恒和、增田顺一（摄影：佐佐木秀二）
 - speaker: 石原恒和
@@ -458,7 +458,7 @@ parallel_items:
   translation: 刚才提到因为宝可梦扎堆导致公园人满为患，就是其中之一。不过这在海外反倒不太成问题——因为海外的公园不像日本这么小。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/009.jpg
+  image: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/009.webp
   alt: 增田顺一身穿深色衬衫、用手势细致比划说明的正面近景照片
 - speaker: 电Fami
   original: それは、それぞれの国の事情によるところでしょうね。その国のパブリックスペースが、どういう思想で作られているのかが、ゲームに反映されてしまうわけですね。

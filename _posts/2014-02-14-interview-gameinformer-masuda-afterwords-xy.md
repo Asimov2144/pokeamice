@@ -48,7 +48,7 @@ topics:
 - 海外媒体专访
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/001.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/001.webp
   alt: 超级超梦Y与超级路卡利欧对战的《宝可梦 X·Y》插图
 - original: '[This feature originally appeared abridged in Game Informer issue #250.]'
   translation: '[本文最初以删节版形式刊登于《Game Informer》第250期。]'
@@ -84,7 +84,7 @@ parallel_items:
   translation: 在《宝可梦 黑·白》中，等离子队的理念基调比较严肃。而对于闪焰队，我想让他们跳出某种宏大理念，变得更滑稽有趣一些。
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/003.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/003.webp
   alt: 主角踩着轮滑鞋穿行在密阿雷市街道上，远处可见棱镜塔
 - speaker: 提问
   original: The legacy of this gigantic war that raged 3,000 years ago is important to the story of the game. Was this inspired by the impact of World War II on France today?
@@ -105,7 +105,7 @@ parallel_items:
 - original: Read on for details on the immortal character AZ to find out why he's so tall.
   translation: 继续往下阅读，了解不死人物AZ的详情，看看他为何如此高大。
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/004.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/004.webp
   alt: 《宝可梦 X·Y》中巨人AZ登场的游戏画面，对话框显示“那只宝可梦……那只花之宝可梦……”
 - speaker: 提问
   original: The giant man named AZ was a surprising addition to the story of the game. Was everybody from 3,000 years ago on the Pokémon planet as big as him? What story was the team trying to express by including this character?
@@ -124,7 +124,7 @@ parallel_items:
   translation: 这些旅人扮演的是来自其他地区的角色。我们在游戏中加入他们，是为了让大家知道这个新地区与世界其他地方是彼此相连的。
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/005.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/005.webp
   alt: GBA《宝可梦 红宝石·蓝宝石》美版游戏包装封面
 - speaker: 提问
   original: In our Pokemon's Burning Questions interview in 2012, you said "Humans are definitely separate from Pokémon. The way you think about it is different than how we think about animals in relation to humans on Earth." But then in Pokémon X&Y a character says, "They say that in the ancient days, man and Pokémon were the same." I'm curious if you and the team changed your mind on this topic.
@@ -143,7 +143,7 @@ parallel_items:
   translation: 俯视视角能让玩家根据角色与草丛的相对位置，更容易判断该往哪儿走。比如更容易看清站在哪里会被其他训练家发现，或者穿过一片草丛的最短路线是什么。我们采用俯视镜头，更多是出于玩法考量，而不是视觉原因。
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/006.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/006.webp
   alt: 《宝可梦 X·Y》中主角站在镜子前照镜子的游戏画面
 - speaker: 提问
   original: Which Pokémon proved to be the most difficult to take from a 2D sprite to a 3D model? Were any Pokémon’s inclusions removed because it didn’t seem like they would work as 3D models?
@@ -190,7 +190,7 @@ parallel_items:
   original: For more answers from Masuda, including his personal choice of starters and details on Klefki and what Espurr has seen to affect his facial expressions, head to page two.
   translation: 更多来自增田的解答——包括他个人对最初的伙伴的选择、钥圈儿的幕后故事，以及究竟是什么让妙喵露出那副表情——请翻至第二页。
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/008.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/008.webp
   alt: 路卡利欧与超级路卡利欧官方立绘对比
 - speaker: 提问
   original: Do you worry the small number of Mega Evolutions will limit competitive Pokémon in official tournaments? Do you see Mega Evolutions as a mainstay of the series moving forward?

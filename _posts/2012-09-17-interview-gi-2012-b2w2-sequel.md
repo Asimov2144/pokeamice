@@ -45,7 +45,7 @@ topics:
 - 海外媒体专访
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/001.jpg
+  image: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/001.webp
   alt: 《宝可梦 黑2·白2》制作人增田顺一肖像
 - original: Pokémon Black and White 2 are less than a month away so we decided to chat with the games' producer about the franchise’s first numbered sequels. Junichi Masuda has been with Game Freak since the company’s inception, and he is the producer on Black and White 2.
   translation: 距离《宝可梦 黑2·白2》发售还有不到一个月，我们决定与本作制作人聊聊系列首款编号续作。增田顺一自 GAME FREAK 创立之初便在公司任职，也是《宝可梦 黑2·白2》的制作人。
@@ -68,7 +68,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 首先，作为《宝可梦 黑·白》的直接续作，我们希望玩过前作的玩家都能顺利玩到续篇。他们未必人人都有任天堂 3DS，但既然玩过前作，就一定有任天堂 DS。此外，任天堂 DS 在全球的普及量几乎是最高的，世界各地有无数孩子和玩家手头都有这台掌机，为了让尽可能多的人玩到本作，放在 DS 上合情合理。当然我们并非只顾及《黑·白》老玩家，也希望新玩家同样玩得开心；同时很看重本作能与原版《宝可梦 黑·白》通信联动，因此这次继续留在 DS 平台最为合适。不过，我们也想给任天堂 3DS 玩家留一份惊喜，便在任天堂 eShop 推出了《宝可梦雷达》（英文版名 Pokémon Dream Radar）。这是一款颇具动作要素的配套软件，可以利用 3DS 的陀螺仪传感器与 AR 功能捕捉宝可梦；由于 3DS 兼容 DS 游戏，只要把《宝可梦 黑2》或《宝可梦 白2》插进 3DS，就能把在《宝可梦雷达》里抓到的宝可梦传进 DS 游戏里，我们觉得这样很有意思。
 - type: image
-  image: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/002.jpg
+  image: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/002.webp
   alt: 《宝可梦 黑2·白2》日版双版本包装封面
 - original: In Pokémon Black and White, there are sprites and polygonal characters. Are you interested in a fully polygonal Pokémon game in the future?
   role: question

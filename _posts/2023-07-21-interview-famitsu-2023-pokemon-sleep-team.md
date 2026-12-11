@@ -27,7 +27,7 @@ publication: Fami通.com（2023-07-21）
 source_kind: media_interview
 interviewer: Fami通
 interviewee: 中畑虎也、塚田拓実、宮川佳祐、寺田佑贵、小杉要、首藤まり江
-hero_image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/002.jpg
+hero_image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/002.webp
 translator: PokeAmice（DeepSeek 初译）
 original_lang: ja
 translation_lang: zh-CN
@@ -58,7 +58,7 @@ parallel_items:
 - original: 2023年7月20日にリリースされたスマートフォン向けアプリ『Pokémon Sleep』（以下、『ポケモンスリープ』）は、睡眠をエンターテインメント化することで朝起きるのが楽しみになる睡眠ゲームアプリ。
   translation: 2023年7月20日上线的智能手机应用《Pokémon Sleep》，是一款将睡眠娱乐化、让人期待清晨起床的睡眠游戏应用。
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/001.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/001.webp
   alt: 《Pokémon Sleep》主界面手机截图：卡比兽肚子上睡着皮卡丘，草地周围散落着皮丘、小拉达与喵喵的睡姿
 - original: App Storeでダウンロード
   translation: 在App Store下载
@@ -74,7 +74,7 @@ parallel_items:
 - original: 今回は本作の開発陣にインタビューを実施。構想からじつに5年半もの年月を費やした本作にかける想いやこだわりなど、これまで語られてこなかった『ポケモンスリープ』の開発秘話をお届けする。
   translation: 本次我们采访了开发团队，为您带来此前未曾公开的《Pokémon Sleep》开发幕后，畅谈他们从构想到完成历时五年半的心意与坚持。
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/002.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/002.webp
   alt: 《Pokémon Sleep》开发团队六位受访者合影，手抱菊草叶、皮卡丘、呆呆兽、卡比兽与卡拉卡拉毛绒玩偶
   caption: 画面后排左起为冢田拓实、中畑虎也、宫川佳祐；前排左起为首藤まり江、小杉要、寺田佑贵
 - original: 中畑虎也（なかはた こうや）
@@ -114,7 +114,7 @@ parallel_items:
   speaker: 小杉要
   translation: 大约五年半前，我有机会接触到睡眠测量技术。睡眠是每个人都会做的事，数据也会不断积累。我觉得将其与游戏结合，能做出过去没有过的有趣作品，于是启动了制作。
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/003.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/003.webp
   alt: 《Pokémon Sleep》主视觉插画：卡比兽仰卧在阳光洒落的林间草地，皮卡丘趴在它肚子上安睡，妙蛙种子、杰尼龟与小火龙在身旁入眠
 - original: そもそも睡眠に焦点を当てられたのはなぜだったのでしょうか。
   role: question
@@ -157,10 +157,10 @@ parallel_items:
   speaker: 小杉要
   translation: 本作归根结底是一款以轻松有趣的方式将睡眠可视化的应用，并不能直接改善睡眠质量或解决失眠困扰。但我们怀着这样的心愿在制作：哪怕只是成为大家关注睡眠的契机，能带来一点正向改变就好了。
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/004.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/004.webp
   alt: 《Pokémon Sleep》游戏循环示意图：白天培育卡比兽、夜晚测量睡眠、清晨观察宝可梦睡姿
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/005.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/005.webp
   alt: 《Pokémon Sleep》睡眠规律周报界面截图：显示本周综合评价“S”与周一至周日睡眠时段柱状图
 - original: そんな『ポケモンスリープ』の開発は、『はねろ！コイキング』でもおなじみのSELECT BUTTONが担当されています。これはどのように決まったのでしょうか。
   role: question
@@ -183,7 +183,7 @@ parallel_items:
   speaker: 宮川佳祐
   translation: 把硬件设备与游戏同步推出对我们还是头一次，吃了很多苦头。我们会把各种可能的使用场景逐一列出来反复验证、开发，可刚觉得没问题，又会冒出意想不到的故障。结果所需功能不断增加，有时还得请对方为“Pokémon GO Plus +”追加功能。
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/006.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/006.webp
   alt: “Pokémon GO Plus +”标志与精灵球造型实体设备宣传图，背景饰有卡比兽与皮卡丘等宝可梦剪影
 - original: もうひとつは、全世界同時リリースの対応です。ポケモン関連の作品だと当たり前のようになってきていますが、じつはかなりたいへんなことでして。日本のスマートフォン向けゲームで同じことをしているものは少ないのです。ポケモンさんの協力があったとはいえ、想定以上に労力がかかってしまいました。
   role: answer
@@ -226,7 +226,7 @@ parallel_items:
   speaker: 中畑虎也
   translation: 剩下就只有睡前开启睡眠测量了，所以白天自然没什么事可做，玩家也就顺理成章地关掉应用。要是觉得没玩够，去玩《Pokémon GO》等其他游戏就好。睡眠测量贵在日复一日坚持，希望大家能长久地玩下去。
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/007.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/007.webp
   alt: 《Pokémon Sleep》营地界面手机截图：卡比兽能量为36,392，旁有妙蛙种子、皮卡丘及树果篮
 - type: heading
   level: 2
@@ -245,10 +245,10 @@ parallel_items:
   speaker: 首藤まり江
   translation: “宝可梦睡姿图鉴”用于重新调查并记录此前未曾揭晓的宝可梦睡眠生态。有的边吃爱吃的东西边睡，有的梦见和伙伴待在一起，有时还会露出不像野生宝可梦那样毫无防备的一面，大家能邂逅各式各样的睡姿。这次我们连同说明文本在内，专门打造了聚焦睡姿信息的全新宝可梦图鉴。
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/008.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/008.webp
   alt: 《Pokémon Sleep》宝可梦睡姿图鉴界面截图：左为图鉴总览列表，右为编号0001妙蛙种子的“光合作用睡”详情页
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/009.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/009.webp
   alt: 六种宝可梦睡姿展示图：皮卡丘蜷缩睡、雷丘尾巴接地睡、喷火龙抱臂睡、铁甲蛹变硬睡、卡拉卡拉骨头枕睡与百变怪原样睡
 - original: 図鑑テキストには重要な情報が書かれていそうですが、原作のゲームフリークさんによる監修も行われているのでしょうか？
   role: question
@@ -267,7 +267,7 @@ parallel_items:
   speaker: 寺田佑贵
   translation: 宝可梦的睡眠类型与其属性有关。比如火属性宝可梦体温较高，担任本作监修的世界睡眠学权威柳泽正史教授告诉我们，体温高时睡眠容易偏浅，所以火属性划为“安然入睡”型；相反，体温较低的冰属性宝可梦睡得更深，属于“深深入眠”型。
 - type: image
-  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/010.jpg
+  image: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/010.webp
   alt: 三种睡眠类型插画示意图：浅浅入梦（绿毛虫、妙蛙种子）、安然入睡（小拉达、小火龙）与深深入眠（皮丘、杰尼龟）
 - original: 基本はタイプによって決まっているのですが、中には例外もいます。
   role: answer

@@ -21,7 +21,7 @@ author: 株式会社宝可梦 企业官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/000.jpg
+hero_image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/000.webp
 source:
   title: デジタルで広がる　ポケモンカードゲームの世界
   url: https://corporate.pokemon.co.jp/topics/detail/t-28/
@@ -45,7 +45,7 @@ topics:
 - 系统设计
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/000.jpg
+  image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/000.webp
   alt: 《宝可梦集换式卡牌游戏 Pocket》主视觉图：智能手机屏幕上超梦主题扩充包正被沿着顶部封口撕开并绽放紫蓝光芒，左下角为应用标志
 - type: heading
   level: 2
@@ -68,7 +68,7 @@ parallel_items:
 - original: ポケポケのゲーム演出は「フィジカルの再現（“もの”としてのカードの再現）」と「デジタルならではの表現」の2つを軸に考案しました。たとえば、パック開封時の演出。パッケージ上部を指でなぞって「シュパーン」と封を切る爽快感にこだわっています。
   translation: 《宝可梦卡牌 Pocket》的游戏演出围绕“实体质感再现（还原卡牌作为‘实物’的触感）”与“数字独有的表现力”两大轴心构思。例如开包演出，我们便十分讲究用手指划过包装顶部、“唰”地一声撕开封口的畅快手感。
 - type: image
-  image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/001.jpg
+  image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/001.webp
   alt: 三幅并列的手机游戏界面截图，依次展示选择扩充包、“最强的基因 皮卡丘”卡包正面与划开卡包顶部封口的开包动态演出
   caption: "卡牌插画阵容丰富，既收录了过往发售过的怀旧插画，也囊括了专为本作全新绘制的作品"
   caption_original: "カードのイラストは、実際に過去発売されていた懐かしのものから、ポケポケのために描き下ろされたものまで広くラインアップ"
@@ -94,7 +94,7 @@ parallel_items:
 - original: このように、質感や演出を洗練したポケポケには、「デジタル上のカードを、本当に手元にあるように感じてほしい。“自分の宝物”として大事にしてもらいたい」という開発チームの願いが込められています。
   translation: 如此精雕细琢质感与演出的《宝可梦卡牌 Pocket》，寄托着开发团队的心愿：“希望玩家感受到数字卡牌宛如真实握在手中，并将其视为‘自己的宝物’加以珍藏。”
 - type: image
-  image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/003.jpg
+  image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/003.webp
   alt: 两幅并列的游戏收藏展示截图：左图为置于金属展示框内的“皮卡丘 ex”实境卡，右图为带有水伊布、雷伊布、火伊布与伊布插画主题的“伊布伙伴们”收藏板
 - type: heading
   level: 2
@@ -111,7 +111,7 @@ parallel_items:
 - original: ポケポケ配信後、プレイヤーからは開封時の気持ちよさやカードイラストの凝った演出に感動の声があがりました。SNS上では、コレクションしたカードを見せ合ったり、バトルやデッキ構成の様子を公開したりと、それぞれのプレイヤーが楽しむ様子が投稿されています。
   translation: 上线之后，玩家们对开包的畅快手感与卡牌插画的精巧演出反响热烈。社交平台上，大家纷纷晒出珍藏卡牌，分享对战实况与牌组构筑，呈现出一派各得其乐的景象。
 - type: image
-  image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/004.jpg
+  image: /assets/img/interviews/2024-11-28-corporate-topic-28-pokemon-trading-card-game-pocket/004.webp
   alt: 试玩展台前一位佩戴彩色手环的小女孩正兴奋地握紧拳头，在展示架手机上体验《宝可梦集换式卡牌游戏 Pocket》
   caption: "今后还计划加入以卡牌“交换”功能为代表的新要素，并定期推出新扩充包"
   caption_original: "今後は、カードの「トレード」機能をはじめとする新要素の追加や、定期的な新パックの配信も予定している"

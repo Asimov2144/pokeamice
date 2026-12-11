@@ -42,7 +42,7 @@ cast:
   avatar: /assets/img/default-avatar.png
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/contentsTitle.jpg
+  image: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/contentsTitle.webp
   alt: 2083WEB 专题头图：GAME FREAK 声音团队一之濑刚、佐藤仁美、足立美奈子与增田顺一围坐会议桌受访，背景摆放着皮卡丘、火狐狸、呱呱泡蛙与鲤鱼王毛绒玩偶
   caption: 《宝可梦》传承的音乐接力棒——GAME FREAK 声音团队特别访谈（左起：一之濑刚、佐藤仁美、足立美奈子、增田顺一）
 - type: heading
@@ -290,7 +290,7 @@ parallel_items:
   speaker: 一之濑刚
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/ORAS_logo.jpg
+  image: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/ORAS_logo.webp
   alt: 《宝可梦 欧米伽红宝石》与《宝可梦 阿尔法蓝宝石》日文版官方标志并排展示
   caption: 《宝可梦 欧米伽红宝石·阿尔法蓝宝石》日文版官方标志
 - type: heading
@@ -354,7 +354,7 @@ parallel_items:
   speaker: 2083取材班
   role: question
 - type: image
-  image: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/ORAS_logo.jpg
+  image: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/ORAS_logo.webp
   alt: 《宝可梦 欧米伽红宝石》与《宝可梦 阿尔法蓝宝石》日文版官方标志
   caption: 《宝可梦 欧米伽红宝石·阿尔法蓝宝石》日文版官方标志
 - type: heading
@@ -362,7 +362,7 @@ parallel_items:
   original: 【ポケモン関連情報！】「『ポケットモンスター オメガルビー・アルファサファイア』発売前日　ニコニコ カウントダウンイベント＠ニコファーレ」開催！
   translation: 【宝可梦相关情报！】《宝可梦 欧米伽红宝石·阿尔法蓝宝石》发售前日“Niconico 倒计时活动＠NicoFarre”即将举办！
 - type: image
-  image: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/contentsTitle_solitiba.jpg
+  image: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/contentsTitle_solitiba.webp
   alt: 2083WEB 特别篇专题头图：身穿灰色西装外套的一之濑刚在会议桌前打着手势受访，桌上放有马匹玩偶与原声带光盘，配以《纸牌赛马》标志与获奖祝贺标题
   caption: 特别篇：祝贺荣获日本游戏大赏 2014 特别奖！一之濑刚访谈《纸牌赛马》
 - type: heading

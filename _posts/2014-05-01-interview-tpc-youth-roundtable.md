@@ -25,8 +25,8 @@ interviewee: 大奈路まりな、菅野隼人、古谷翔
 interviewer: 株式会社ポケモン 招聘团队
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2014-05-01-tpc-youth-roundtable/topimg.jpg
-  translation: "/assets/img/interviews/2014-05-01-tpc-youth-roundtable/topimg.jpg"
+  original: /assets/img/interviews/2014-05-01-tpc-youth-roundtable/topimg.webp
+  translation: "/assets/img/interviews/2014-05-01-tpc-youth-roundtable/topimg.webp"
   alt: 株式会社宝可梦三位青年员工在明亮的玻璃幕墙大厅内促膝交谈，左起为古谷翔、大奈路まりな、菅野隼人
   caption: 株式会社宝可梦青年员工座谈会：由我们来改变未来
 - type: text
@@ -69,8 +69,8 @@ parallel_items:
   original: 現在の業務内容について
   translation: "关于目前的业务内容"
 - type: image
-  original: /assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b1.jpg
-  translation: "/assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b1.jpg"
+  original: /assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b1.webp
+  translation: "/assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b1.webp"
   alt: 古谷翔、大奈路まりな与菅野隼人在摆满宝可梦玩偶的书架前展开座谈
   caption: 三位来自商品部、人事部与开发统括部的青年骨干展开对谈
 - type: text
@@ -174,8 +174,8 @@ parallel_items:
   original: 入社後の驚き：若手への権限移譲と「守り」と「攻め」の極致
   translation: "入职后的惊讶：向年轻人充分放权，以及极致的“守”与“攻”"
 - type: image
-  original: /assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b2.jpg
-  translation: "/assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b2.jpg"
+  original: /assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b2.webp
+  translation: "/assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b2.webp"
   alt: 古谷翔在会议桌前侃侃而谈，一旁的大奈路まりな专注聆听
   caption: 古谷翔分享入职初期便被委以大型项目时的感受
 - type: text
@@ -283,8 +283,8 @@ parallel_items:
   original: 座談会メンバーが描く「5年後の未来と目標」
   translation: "座谈会成员描绘的“5年后的未来与目标”"
 - type: image
-  original: /assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b4.jpg
-  translation: "/assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b4.jpg"
+  original: /assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b4.webp
+  translation: "/assets/img/interviews/2014-05-01-tpc-youth-roundtable/img_b4.webp"
   alt: 古谷翔、大奈路まりな与菅野隼人在会议桌旁畅谈大笑
   caption: 三位青年员工在座谈会上轻松畅谈未来目标
 - type: heading

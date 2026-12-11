@@ -28,7 +28,7 @@ interviewee: F.K.
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方设计师员工介绍：因热爱生物设计与游戏世界而加入 GAME FREAK 的概念原画师 F.K.，回顾入社考试时考官针对原创怪物食性、栖息地与动作细节接连追问的经历；讲述刚入职便参与《宝可梦 究极之日·究极之月》异星世界概念美术创作的挑战与成就感；以及在公司主办电影观赏会、每年赴秘鲁、墨西哥、埃及与南非实地考察遗迹与街景尺度，以拓宽创作视野的日常积累。
-hero_image: /assets/img/interviews/gamefreak-recruit-fk/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-fk/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -40,7 +40,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-fk/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-fk/mv.webp
   alt: 身穿黑白圆点长袖衬衫的 GAME FREAK 概念原画师 F.K. 站在明亮开放式办公区内微笑合影，身后同事正坐在电脑前工作
   caption: GAME FREAK 概念原画师 F.K.：刚入职不久便参与《宝可梦》的概念美术创作
 - type: heading
@@ -72,7 +72,7 @@ parallel_items:
   original: 見えない設定まで、カタチにする難しさ。
   translation: 连看不见的设定也要化为具象的难度。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-fk/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-fk/img-02.webp
   alt: 俯拍 F.K. 双手特写，她正用自动铅笔在白色草稿纸上绘制圆润角色与不同头饰造型的线稿草图
   caption: 在纸面草稿上绘制角色与造型设定的手绘草图
 - type: text

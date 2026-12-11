@@ -36,7 +36,7 @@ parallel_items:
   original: 'Pokémon''s Creators On The Anime: ''We Weren’t Really Sure About It'''
   translation: ポケモンの生みの親が語るアニメ化：「正直、僕らもよくわからなかったんです」
 - type: image
-  image: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.jpg
+  image: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.webp
   caption: 1997年に放送を開始した『ポケットモンスター』初代アニメ：サトシとピカチュウの旅立ちは、ゲームブームを世界的な社会現象へと押し上げたメディアミックスの奇跡となった
 - speaker: Game Informer
   original: Pokémon Red and Blue (and Green in Japan) were highly successful. They are quality games that are well loved, but there was another factor that undeniably bolstered the success of the games and helped skyrocket the franchise to the juggernaut it is today. Our focus while visiting Game Freak in Japan was to learn the history of the video games, but we did have a few questions about the anime for Junichi Masuda.

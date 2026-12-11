@@ -35,7 +35,7 @@ translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
 summary: GAME FREAK 研发部三位总监（K.M.、J.I.、H.T.（系统程序员对谈））展开对谈。三人分别出身大型游戏公司、自由职业及 AI 初创企业，分管渲染与图形、AI 及基础设施环境方向，介绍系统程序员如何进化开发环境、面向 5～10 年跨度推进研发，并谈及公司决策果断、提案门槛低、因事设岗的企业文化。
 dek: 来自不同行业的系统程序员，讲述为打造全新游戏体验而不断进化开发环境的工作。
-hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/mv.jpg
+hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -53,7 +53,7 @@ recruit:
   date_basis: 页面素材批次 ?20240213；Wayback 首见 2024-02-29，2022-10-15 的招聘首页还没有这一篇
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/mv.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/mv.webp
   alt: H.T.（系统程序员对谈）（左，穿深色西装外套配灰色高领衫）与 K.M.（右，白发、穿深绿色长袖卫衣）并肩站在泛着虹彩光泽的墙面前微笑合影
 - type: profile
   speaker: K.M.
@@ -63,7 +63,7 @@ parallel_items:
   role: answer
   translation: 曾在大型游戏公司担任渲染程序员，探索技术研究之路时结识 GAME FREAK。现任研发部副部长，兼任统管渲染、动画与技术美术的 CG 技术实验室总监。
   role_zh: 2018年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/member-km.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/member-km.webp
 - type: profile
   speaker: J.I.
   speaker_orig: J.I.
@@ -82,7 +82,7 @@ parallel_items:
   role: answer
   translation: 应届毕业进入游戏公司，此后独立为自由职业者，参与多家公司的手游开发，并在担任 AI 初创企业 COO 后加入 GAME FREAK。现任研发部环境部门总监。
   role_zh: 2019年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/member-ht.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/member-ht.webp
 - type: heading
   level: 3
   original: 最高のゲームを作るための、最高の開発環境を作る。異業種からの挑戦も、大歓迎。
@@ -120,7 +120,7 @@ parallel_items:
   removed_on: '2025-06-15'
   translation: 具体作品开发需要按 2～3 年的周期运转，而我们必须以 5～10 年的跨度来布局思考。能够挑战短期内难以落地的技术与构想，我想这正是研发部独立设立的意义所在。
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/img-01.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/img-01.webp
   alt: H.T.（系统程序员对谈）（左，穿深色西装外套与灰色高领衫）与 K.M.（右，穿深绿色长袖卫衣）坐在头顶垂落绿植的明亮办公区微笑对谈
 - type: heading
   level: 3
@@ -160,10 +160,10 @@ parallel_items:
   removed_on: '2025-06-15'
   translation: 组织架构也并非一成不变。比如来了具备领军潜质的人才，完全可以由他带队组建新团队。只要有助于解决公司课题，岗位完全可以按需增设。绝不会出现“上面坑位满了所以升不上去”的情况，注重职业发展的朋友尽可放心。
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/img-02-01.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/img-02-01.webp
   alt: K.M.（左，穿深绿色长袖卫衣）在白色白板前执笔绘制方框架构图，H.T.（系统程序员对谈）（右，穿深色西装外套、手持黄色皮卡丘玩偶）站在右侧倾听交流
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/img-02-02.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/img-02-02.webp
   alt: H.T.（系统程序员对谈）（右，穿深色西装外套）面带微笑在蓝色交互大屏上手绘系统框图，前景左侧为面向屏幕的 K.M. 背影
 - type: heading
   level: 3
@@ -208,7 +208,7 @@ parallel_items:
   role: answer
   translation: 无论应届还是社招，也不论入职资历，只要提案有说服力就会当即采纳。在 GAME FREAK，每个人都能成为变革的亲历者。我们期待乐于享受瞬息万变、并对其蕴藏的可能性感到兴奋的人加入，与我们携手塑造 10 年后的 GAME FREAK。
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/img-03.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-system-programmer/img-03.webp
   alt: H.T.（系统程序员对谈）（左，穿深色西装外套）与 K.M.（右，穿深绿色长袖卫衣）隔着白色会议桌坐在泛着虹彩光泽的墙前微笑交谈
 era_skin: '2019'
 ---

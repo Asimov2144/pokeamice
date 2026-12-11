@@ -90,7 +90,7 @@ parallel_items:
 - original: また、前年8月に発売されたApple社のパソコン“iMac”人気の影響で、いろいろな機器がスケルトンカラーで発売されるのがブームとなっています。
   translation: 此外，受前年8月苹果公司电脑“iMac”热销的影响，各类电子产品纷纷推出半透明配色，蔚然成风。
 - type: image
-  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/002.jpg
+  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/002.webp
   alt: 陷入苦战的Dreamcast主机与2000年发售的千禧青柠绿半透明配色手柄
   caption: ▲陷入苦战的“Dreamcast”，我个人其实很喜欢这台主机。手柄是2000年发售的千禧版“青柠绿”款式，果然还是当年最流行的半透明配色。
   caption_original: ▲苦戦を強いられた“ドリームキャスト”。個人的には好きなハードでした。コントローラーは2000年に発売されたミレニアム“ライムグリーン”モデル。やっぱりこの時代に人気のスケルトンカラーなのです。
@@ -112,7 +112,7 @@ parallel_items:
 - original: 1月21日には、“ニンテンドウ64”タイトル『ニンテンドウオールスター! 大乱闘スマッシュブラザーズ』（略称『スマブラ』）が発売されます。このゲームは、いまでも人気のシリーズで、さまざまなゲームのキャラクターが登場し乱闘をくり広げて勝負するアクションゲームです。このときは、ピカチュウとプリンがキャラクター参戦しました。
   translation: 1月21日，Nintendo 64游戏《任天堂明星大乱斗》（简称《大乱斗》）发售。这个如今依然备受欢迎的系列，是让各路游戏角色同台混战一决胜负的动作游戏，当时皮卡丘和胖丁作为参战角色登场。
 - type: image
-  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/004.jpg
+  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/004.webp
   alt: 《任天堂明星大乱斗》游戏画面四联图，包含皮卡丘与隐藏角色胖丁
   caption: ▲《任天堂明星大乱斗》游戏画面（四张并排）。皮卡丘默认可用，胖丁则是隐藏角色。在VERY EASY及以上难度通关1P模式后，胖丁会出现在奖励关卡（NORMAL及以上会优先出现对应难度的其他隐藏角色），击败它即可解锁使用。
   caption_original: ▲『ニンテンドウオールスター! 大乱闘スマッシュブラザーズ』ゲーム画面（4枚並べています）。ピカチュウはデフォルトで使えますが、プリンは隠しキャラです。VERY EASY以上で１Pモードクリアするとボーナスステージにプリンが出現（NORMAL以上は、先にNORMAL以上の隠しキャラが優先で出現します）。倒すと使えるようになります。
@@ -151,12 +151,12 @@ parallel_items:
 - original: また、ピンボール台で条件を満たすとポケモンを進化させることができます。
   translation: 此外，在弹珠台上达成特定条件还能让宝可梦进化。
 - type: image
-  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/007.jpg
+  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/007.webp
   alt: 《宝可梦弹珠台》震动卡带、包装盒与说明书
   caption: ▲《宝可梦弹珠台》卡带、包装盒与说明书。往卡带装入一节七号电池，并在游戏选项里开启震动功能后即可震动。
   caption_original: ▲『ポケモンピンボール』カセットとパッケージ、説明書。カセットに単四電池を入れてゲームのオプション設定で振動機能をオンにすると振動します。
 - type: image
-  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/008.jpg
+  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/008.webp
   alt: 《宝可梦弹珠台》游戏画面四联图，展示上下切换的弹珠台界面
   caption: ▲《宝可梦弹珠台》游戏画面（四张并排）。弹珠台分为上下两屏，随弹珠移动自动切换。让宝可梦出现后，先撞击3次点亮“GET”字样，再撞击1次即可收服成功。
   caption_original: ▲『ポケモンピンボール』ゲーム画面（4枚並べています）。ピンボール台は上部と下部に分かれて表示され、ボール移動で切り替わるスタイルです。ポケモンを出現させたら、“3回ボールを当ててGET”の文字を点灯。そのあとにもう1度ボールを当てると捕獲成功です。
@@ -207,7 +207,7 @@ parallel_items:
 - original: いまでも名作と言われる洋画タイトルが並ぶなか、日本においてどれだけ『ポケモン』の人気が上がっているのかが分かる結果となっています。
   translation: 在一众至今仍被称作名作的引进片中间取得这样的成绩，足以看出《宝可梦》在日本的人气攀升到了何种高度。
 - type: image
-  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/011.jpg
+  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/011.webp
   alt: 《洛奇亚爆诞》录像带、DVD包装、剧场版场刊及海外版海报
   caption: ▲《洛奇亚爆诞》录像带与DVD包装、剧场场刊（前景左侧）以及DVD附赠的海外版海报。
   caption_original: ▲『ルギア爆誕』ビデオパッケージとDVDパッケージ。劇場パンフレット（手前向かって左）とDVD付録の海外版ポスター。
@@ -276,7 +276,7 @@ parallel_items:
 - original: 真似して“ヤドンのいど”に籠ったのですが、出る気がせず途中で諦めました（笑）。
   translation: 我也学着前辈蹲守在“呆呆兽之井”，可总觉得刷不出来，中途就放弃了（笑）。
 - type: image
-  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/014.jpg
+  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/014.webp
   alt: 《宝可梦 金·银》游戏画面四联图，包含劲敌战败后的对话画面
   caption: ▲《金·银》游戏画面（四张并排）。对战输掉后劲敌嘴硬放出的狠话，总让人忍不住想吐槽。
   caption_original: ▲『金・銀』ゲーム画面（4枚並べています）。バトルに負けたライバルが言い放つ負け惜しみには突っ込みを入れたくなります。
@@ -287,7 +287,7 @@ parallel_items:
 - original: 1996年振り返りコラム後編にも記載しましたが、『赤・緑』の発売初週の出荷は約23万本と聞いています。そのことを思えば、どれだけこの『ポケモン』人気が成長したのかが分かります。
   translation: 我在1996年回顾专栏后篇里提到过，听说《红·绿》首周出货量约为23万套。两相对比，就能看出《宝可梦》的人气成长到了何等地步。
 - type: image
-  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/015.jpg
+  image: /assets/img/interviews/2026-03-24-dengeki-30th-ep06-1999-snap-lugia-gold-silver/015.webp
   alt: 《宝可梦 银》卡带、包装盒、说明书及附带折页资料
   caption: ▲《银》的卡带与包装盒，以及说明书和附带的宣传折页。
   caption_original: ▲『銀』のカセットとパッケージ。説明書と付属のリーフレット類。

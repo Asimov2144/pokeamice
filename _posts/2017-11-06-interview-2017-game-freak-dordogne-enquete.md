@@ -65,7 +65,7 @@ parallel_items:
   original: 'Petite piqûre de rappel, tu dois savoir que chaque région des jeux Pokémon est basée sur une zone réelle. Pour les quatre premières générations, les développeurs ne sont pas allés très loin puisqu''ils se sont focus sur le Japon. Kanto trouve ses sources... dans une région portant le même nom. Johto est calquée sur le Kansai. Hoenn est tirée de Kyushu, et Sinnoh s''inspire de l''île d''Hokkaido. Globalement, les maps sont un calque (à quelques rotations près) des régions réelles. Cette carte te permettra d''en juger :'
   translation: 先简单回顾一下：你应该知道，《宝可梦》游戏中的每个地区都以现实中的某片地域为原型。前四个世代里，开发者们没走太远，目光一直聚焦在日本本土。关都地区源自……同名地区；城都地区以关西为蓝本；丰缘地区取自九州；神奥地区则以北海道为原型。总体而言，游戏地图基本就是现实地域的直接临摹（只是偶尔旋转一下角度）。看这张地图你就能自己判断：
 - type: image
-  image: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.png
+  image: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.webp
   alt: 日本现实地理与《宝可梦》前四个世代地区（关都、城都、丰缘、神奥、七之岛）对照示意图
   caption: 《宝可梦》前四个世代地区与日本现实地理对照图
 - type: paragraph
@@ -99,7 +99,7 @@ parallel_items:
   translation: 像眼下这样规模的集结，自2011年《宝可梦 X·Y》实地取材以来，法国再未见过。一支阵容相当豪华的团队踏上了法国土地，成员们下榻在布亚克酒店餐厅。从这家五星级酒店流出了两张照片——第一张你在我之前的新闻里已经见过，现在是时候揭晓第二张了：
   note: 布亚克酒店餐厅（Hôtel de Bouilhac）位于法国多尔多涅省蒙蒂尼亚克-拉斯科（Montignac-Lascaux）。
 - type: image
-  image: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/002.jpg
+  image: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/002.webp
   alt: 法国多尔多涅布亚克酒店餐厅秋季菜单，上面留有增田顺一、大森滋、岩尾和昌、海野隆雄、玉田荘介、寺地惇、高桥知也、今泉宜子等十二人的签名与皮卡丘手绘题词
   caption: 布亚克酒店餐厅秋季菜单上的 GAME FREAK 团队签名与皮卡丘手绘题词
 - type: paragraph

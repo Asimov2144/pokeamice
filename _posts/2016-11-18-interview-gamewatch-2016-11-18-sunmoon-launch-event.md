@@ -78,7 +78,7 @@ parallel_items:
 - original: ニンテンドー3DS用RPG「ポケットモンスター サン・ムーン」の発売記念イベントが、発売当日となる11月18日に開催された。場所は池袋のサンシャインシティ 噴水広場。
   translation: Nintendo 3DS 平台 RPG《宝可梦 太阳·月亮》的发售纪念活动，于发售当日 11 月 18 日在东京池袋太阳城（Sunshine City）喷水广场举行。
 - type: image
-  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/000.jpg
+  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/000.webp
   alt: 【宝可梦中心 MEGA TOKYO】位于太阳城二层的宝可梦中心 MEGA TOKYO 于当日早晨 8 点率先启动预约取货销售。为了购入《宝可梦 太阳·月亮》，现场排起了超过 200 人的长队。
   caption: 【宝可梦中心 MEGA TOKYO】位于太阳城二层的宝可梦中心 MEGA TOKYO 于当日早晨 8 点率先启动预约取货销售。为了购入《宝可梦 太阳·月亮》，现场排起了超过 200 人的长队。
   caption_original: '【ポケモンセンターメガトウキョー】
@@ -86,17 +86,17 @@ parallel_items:
 
     サンシャインシティ2階にあるポケモンセンターメガトウキョーでは、当日8時より予約者向けの販売を開始。「ポケットモンスター サン・ムーン」購入のため、200人以上が待機列を作った'
 - type: image
-  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/001.jpg
+  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/001.webp
   alt: 店内装潢也已全面换上《太阳·月亮》主题，毛绒玩偶等新品已抢先上架。
   caption: 店内装潢也已全面换上《太阳·月亮》主题，毛绒玩偶等新品已抢先上架。
   caption_original: 店内の装飾も「サン・ムーン」仕様に。さっそくぬいぐるみなどの新商品が展開されていた
 - type: image
-  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/002.jpg
+  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/002.webp
   alt: GAME FREAK《宝可梦 太阳·月亮》制作人增田顺一。
   caption: GAME FREAK《宝可梦 太阳·月亮》制作人增田顺一。
   caption_original: ゲームフリーク「ポケットモンスター サン・ムーン」プロデューサーの増田順一氏
 - type: image
-  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/003.jpg
+  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/003.webp
   alt: GAME FREAK《宝可梦 太阳·月亮》总监大森滋。
   caption: GAME FREAK《宝可梦 太阳·月亮》总监大森滋。
   caption_original: ゲームフリーク「ポケットモンスター サン・ムーン」ディレクターの大森滋氏
@@ -115,12 +115,12 @@ parallel_items:
   original: 小島瑠璃子さん、ゼンリョクポーズを決める！
   translation: 小岛瑠璃子帅气摆出全力姿势！
 - type: image
-  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/004.jpg
+  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/004.webp
   alt: 小岛瑠璃子。
   caption: 小岛瑠璃子。
   caption_original: 小島瑠璃子さん
 - type: image
-  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/005.jpg
+  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/005.webp
   alt: 当天小岛的着装以《太阳·月亮》女主角为灵感。她打趣说：“要是没人认出来，我可就成了个纯粹没有季节感的人啦。”
   caption: 当天小岛的着装以《太阳·月亮》女主角为灵感。她打趣说：“要是没人认出来，我可就成了个纯粹没有季节感的人啦。”
   caption_original: この日の衣装は「サン・ムーン」の女の子主人公をイメージ。「気付かれなかったらただの季節感ないやつになっちゃいます」と小島さん
@@ -137,7 +137,7 @@ parallel_items:
 - original: 小島さんは、「プレイさせてもらったが、アローラ地方は独特で、のびのび、のどかな雰囲気。アローラ地方ならではのポケモンがいたり、ジムが島めぐりに変化していたり、ほかにもスタッフの方が作り込んだ細かい部分を見つけられるように、これからプレイしていきたい」と話した。
   translation: 小岛也分享了试玩感受：“我提前体验了一下，阿罗拉地区有着独一无二、自由舒展又悠然惬意的氛围。这里不仅栖息着阿罗拉地区独有的宝可梦，道馆也改为了诸岛巡礼；接下来我也要好好游玩，去把开发团队倾心雕琢的每一处细节都找出来。”
 - type: image
-  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/006.jpg
+  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/006.webp
   alt: 【小岛的全力姿势！】获增田盛赞“完美”的小岛瑠璃子全力姿势。“终极伏特狂雷闪”发动瞬间，由增田亲手替她戴在手腕上的 Z手环也随即亮起灯光作出联动反应。
   caption: 【小岛的全力姿势！】获增田盛赞“完美”的小岛瑠璃子全力姿势。“终极伏特狂雷闪”发动瞬间，由增田亲手替她戴在手腕上的 Z手环也随即亮起灯光作出联动反应。
   caption_original: '【小島さんのゼンリョクポーズ！】
@@ -145,7 +145,7 @@ parallel_items:
 
     増田氏が「完璧」と評価した小島さんのゼンリョクポーズ。「スパーキングギガボルト」が発動すると、増田氏より腕に装着してもらったZリングが光って反応していた'
 - type: image
-  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/007.jpg
+  image: /assets/img/interviews/2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event/007.webp
   alt: 【《谜拟丘之歌》首次现场献唱】此外，活动现场还由音乐人 YUPPA 登台，首度现场演唱了在 YouTube 上播放量已突破 200 万次的《谜拟丘之歌》。
   caption: 【《谜拟丘之歌》首次现场献唱】此外，活动现场还由音乐人 YUPPA 登台，首度现场演唱了在 YouTube 上播放量已突破 200 万次的《谜拟丘之歌》。
   caption_original: '【「ミミッキュのうた」初ライブ】

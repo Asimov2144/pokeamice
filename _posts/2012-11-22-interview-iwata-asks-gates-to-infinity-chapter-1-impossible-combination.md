@@ -14,7 +14,7 @@ interviewee: 石原恒和、长畑成一郎、富江慎一郎
 toc: true
 toc_sticky: true
 parallel_view: translation
-featured_image: /assets/img/interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1/mainvisual1.jpg
+featured_image: /assets/img/interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1/mainvisual1.webp
 categories:
 - 访谈翻译
 - 翻译
@@ -51,7 +51,7 @@ workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1/mainvisual1.jpg
+  image: /assets/img/interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1/mainvisual1.webp
   caption: 任天堂官网《社长问》：《宝可梦不可思议迷宫 玛格纳门与无限迷宫》卷首题图
   alt: 社长问《宝可梦不可思议迷宫 玛格纳门与无限迷宫》卷首合影
 - type: heading

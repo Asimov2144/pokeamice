@@ -32,7 +32,7 @@ speaker_zh:
   宇都宮崇人: 宇都宫崇人
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.jpg
+  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.webp
   caption: 株式会社ポケモン代表取締役COOの宇都宮崇人。
 - speaker: The Guardian
   original: Not content with a billion fans, The Pokémon Company’s COO Takato Utsunomiya talks about his plan to catch the rest of humanity – and for the far-reaching franchise to outlive us all.
@@ -55,7 +55,7 @@ parallel_items:
   translation: 今年開催されたポケモン世界選手権（第18回大会）の期間中、港町・横浜はピカチュウのパレードやアートインスタレーションに埋め尽くされた。特に湿度の高かった8月、2000人の出場者と1万人のファンが、子どもも大人も一緒にこの地へ巡礼に訪れたのだ。「以前は、小さな子どもと大人という2つの別々の層がいたと思うんです。でも今は、家族みんなで一緒に体験を楽しんでくださるようになってきました」と宇都宮氏は話す。
   role: question
 - type: image
-  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/wcs_family.jpg
+  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/wcs_family.webp
   caption: 「家族で一緒に体験を楽しんでいる姿が見られるようになってきました」——ポケモンワールドチャンピオンシップスにて。写真：Eric Thayer
 - speaker: 宇都宮崇人
   original: '“It’s easy to just focus on adults: they have a lot of disposable income, you can see their reactions in real time on social media … But we need to make sure that we are still keeping the younger kids interested,” he continues, “Kids are very honest – they won’t play something they don’t like. If your brand feels old or boring, they will immediately dismiss it.”'
@@ -86,14 +86,14 @@ parallel_items:
   translation: 「公にお答えするかどうかにかかわらず、僕たちはコミュニティで起きているご意見や議論を、いつもすごく注意深く見ているんです」と宇都宮氏は語る。「コミュニティの一部の方が求めていることと、僕たちが提供したいことのすべてを、常に100%一致させられるわけではありません。でも僕たちは、ポケモンを本当に長い間続けていきたいという思いでやっているんです。その点については、ファンやプレイヤーの皆さんも僕たちと同じ気持ちでいてくださると信じています」。
   role: answer
 - type: image
-  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/scarlet_violet.jpg
+  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/scarlet_violet.webp
   caption: 『ポケットモンスター スカーレット・バイオレット』は発売当初の技術的なパフォーマンスにファンが落胆した。写真：任天堂
 - speaker: The Guardian
   original: Outside the games, Pokémon’s recent releases have been spilling over more and more into real life with the eyebrow-raising sleep-tracking app, Pokémon Sleep, and a dental hygiene companion app called Pokémon Smile. It increasingly feels as if Pokémon are positioned less as battling monsters and more as mascots that slot into our day to day lives.
   translation: ゲーム以外の分野でも、最近のポケモンは現実生活へとますます進出している。睡眠を記録するアプリ『Pokémon Sleep』や、歯磨きをサポートするアプリ『Pokémon Smile』などがそうだ。ポケモンは、戦うモンスターというよりも、私たちの日常に入り込むマスコットとして位置づけられつつあるように感じる。
   role: question
 - type: image
-  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/wcs_visitor.jpg
+  image: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/wcs_visitor.webp
   caption: 生活に溶け込むポケモン——ポケモンワールドチャンピオンシップスを訪れた若い観客。写真：Eric Thayer
 - speaker: 宇都宮崇人
   original: “Everyone has to sleep. If we can add a bit of entertainment to an aspect of daily life you have to do anyway, there’s an opportunity there,” laughs Utsunomiya, when I put this to him. “Pokémon is at its most popular in the Americas, Europe and Japan – and if you combine all those populations, it’s around a billion people. So, there are still more than seven billion or so people outside those territories. We really want to have the rest of the world become passionate Pokémon fans. So we need to learn to incorporate those values and cultures around the world.”

@@ -57,7 +57,7 @@ recruit:
   date_basis: 同一网址 2016-11-22 的快照仍是《TEMBO》的访谈，2017-01-28 已是这一篇
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/keyvisual.png
+  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/keyvisual.webp
   alt: 访谈主视觉横幅：左为戴眼镜的程序员M.O.，右为戴有色眼镜的策划H.I.，中央圆形为《GIGA WRECKER》主角插画，下方标注“Gear Project《GIGA WRECKER》开发秘话”
 - type: text
   original: '2016年8月にSteamで早期アクセス版を配信開始した『GIGA WRECKER』。
@@ -69,11 +69,11 @@ parallel_items:
   original: 社員紹介
   translation: 员工介绍
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/profile_01.png
+  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/profile_01.webp
   caption: M.O. 程序员
   alt: 程序员M.O.的受访者头像名片，戴眼镜、穿深蓝色连帽衫，右侧标注“M.O. 程序员”
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/profile_02.png
+  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/profile_02.webp
   caption: H.I. 策划
   alt: 策划H.I.的受访者头像名片，戴有色眼镜、穿灰白连帽衫，右侧标注“H.I. 策划”
 - type: text
@@ -112,7 +112,7 @@ parallel_items:
 
     我一直很想用物理引擎做出一款扎实的游戏。学生时代我就接触过物理引擎，不过那时的习作当然达不到商业成品的水准，所以很想重新做出一款真正完成的作品。'
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/photo_01.png
+  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/photo_01.webp
   alt: 程序员M.O.（左）与策划H.I.（右）在贴满《GIGA WRECKER》角色与概念设定画的白板前并肩合影，两人均佩戴公司工牌
 - type: text
   speaker: H.I.
@@ -129,7 +129,7 @@ parallel_items:
   original: どのような経緯で今の形になったのですか？
   translation: 游戏是怎样一步步变成现在这个样子的？
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/photo_02.png
+  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/photo_02.webp
   alt: 程序员M.O.身穿深蓝色连帽衫，坐在办公室木桌前抬手比划着接受采访
 - type: text
   speaker: H.I.
@@ -196,7 +196,7 @@ parallel_items:
 
     难点则顺理成章在于完全没有知名度，所以我们正尝试在游戏内加入有助于提升知名度的机制。我们对靠广告投放做营销不太在行，只能靠游戏内容本身打响名气——比如这次加入地图编辑器，就是出于这个目的。营销思路回流到游戏内容与功能设计中的这种体验，是只作为《宝可梦》系列的一名策划做游戏时体会不到的。'
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/photo_03.png
+  src: /assets/img/interviews/2017-gamefreak-gear-gigawrecker/photo_03.webp
   alt: 策划H.I.戴有色眼镜、穿酒红色开衫与灰白连帽衫，坐在办公区抬手比划着受访
 - type: heading
   level: 3

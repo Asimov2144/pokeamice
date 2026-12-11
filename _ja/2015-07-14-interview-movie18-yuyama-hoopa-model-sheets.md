@@ -72,9 +72,9 @@ parallel_items:
   original: '"Barza"''s Model Sheets Appear! (2015/4/17)'
   translation: 「バルザ」の設定画を公開！（2015年4月17日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.webp
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/002.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/002.webp
 - original: A young man who discovered the "Prison Bottle" said to have sealed Hoopa's powers one hundred years ago.
   translation: 100年前にフーパの力を封印したと言われる「いましめのツボ」を発見した青年。
 - original: Mary's older brother, featuring very dignified and manly facial expressions. He is played by Tatsuya Fujiwara!
@@ -84,7 +84,7 @@ parallel_items:
   original: '"Désser City" Concept Art Appears! (2015/4/24)'
   translation: 「デセールシティ」のコンセプトアートを公開！（2015年4月24日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/003.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/003.webp
 - original: Désser City (Distant View)
   translation: デセールシティ（遠景）
 - type: image
@@ -100,9 +100,9 @@ parallel_items:
   original: '"Mary"''s Model Sheets Appear! (2015/5/1)'
   translation: 「メアリ」の設定画を公開！（2015年5月1日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/005.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/005.webp
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/006.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/006.webp
 - original: Mary, the girl who grew up together with Hoopa. Barza's younger sister.
   translation: フーパと一緒に育った少女・メアリ。バルザの妹。
 - original: She is played by Shoko Nakagawa.
@@ -112,9 +112,9 @@ parallel_items:
   original: '"Désser Tower" Concept Art Appears! (2015/5/8)'
   translation: 「デセールタワー」のコンセプトアートを公開！（2015年5月8日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/007.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/007.webp
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/008.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/008.webp
 - original: The story is set in "Désser City", a city located in the middle of a desert.
   translation: 物語の舞台は、砂漠の真ん中にある街「デセールシティ」。
 - original: In the outskirts of the city stands "Désser Tower", a tower closely related to mythical Pokémon!
@@ -124,9 +124,9 @@ parallel_items:
   original: '"The Traveler"''s Model Sheets Appear! (2015/5/15)'
   translation: 「旅人」のモデルシートを公開！（2015年5月15日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/009.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/009.webp
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/010.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/010.webp
 - original: A traveler with an incredibly majestic feel to him. He is the person that sealed Hoopa (Unbound Form) in the "Prison Bottle" when it went on a rampage 100 years ago!
   translation: なんとも威厳あふれる旅人。100年前に暴走した「ときはなたれしフーパ」を「いましめのツボ」に封じた人物だ！
 - type: heading
@@ -134,11 +134,11 @@ parallel_items:
   original: Concept Art for "The Short's Setting" Appear! (2015/5/22)
   translation: 「短編の舞台」のコンセプトアートを公開！（2015年5月22日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/011.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/011.webp
 - original: Main Stage
   translation: メインステージ
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/012.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/012.webp
 - original: Beast Road
   translation: ビーストロード
 - original: This is the setting of the short "Pikachu and the Pokémon Musicians"!
@@ -154,7 +154,7 @@ parallel_items:
 - original: Arkhē Valley
   translation: アルケ谷
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/014.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/014.webp
 - original: The Inhabitants of Arkhē Valley
   translation: アルケ谷の住人たち
 - original: This is Arkhē Valley, where Barza and Mary grew up together with Hoopa!
@@ -166,7 +166,7 @@ parallel_items:
   original: The "Prison Bottle"'s Model Sheets Appear! (2015/6/12)
   translation: 「いましめのツボ」のモデルシートを公開！（2015年6月12日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/015.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/015.webp
 - original: This the the "Prison Bottle", which was used to confine Hoopa (Unbound Form) when it went on a rampage 100 years ago. It's an important item that's very crucial to the story!
   translation: これは「いましめのツボ」。100年前に暴走した「ときはなたれしフーパ」を封じるために使われたもので、物語の鍵を握る重要なアイテムだ！
 - type: heading
@@ -174,7 +174,7 @@ parallel_items:
   original: 'A Special Movie Pre-Premiere Interview with Director Yuyama #1 (2015/7/14)'
   translation: '湯山邦彦監督 映画公開直前スペシャルインタビュー #1（2015年7月14日）'
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/016.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/016.webp
 - original: '"Pokémon the movie XY: The Archdjinni of Rings - Hoopa/Pikachu and the Pokémon Musicians" finally premieres this weekend!'
   translation: 『ポケモン・ザ・ムービーXY 光輪の超魔神 フーパ／ピカチュウとポケモンおんがくたい』が、いよいよ今週末に公開されます！
 - original: To commemmorate this, we will hold a special interview with Director Yuyama about the movies' highlights, subjects, etc. There will be four parts in all!
@@ -182,7 +182,7 @@ parallel_items:
 - original: The two first parts of the interview will focus on the short, "Pikachu and the Pokémon Musicians"!
   translation: インタビューの前半2回は、同時上映作品『ピカチュウとポケモンおんがくたい』についてのお話です！
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/017.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/017.webp
 - original: The story is described as "For the first time ever! A musical performance using Pokémon cries!", so it's obvious it has a music theme. What kind of movie is it?
   role: question
   speaker: PocketMonsters.net
@@ -204,7 +204,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: とはいえ、アイデアは浮かんだものの、具体的にどうやって形にするのがいいのかは、まったく分かりませんでした。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/018.png
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/018.webp
 - original: As such, it wasn't until this year I decided to finally do this thing.
   role: answer
   speaker: 湯山邦彦
@@ -222,7 +222,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: 最初にアイデアを思い浮かんだときから数えると、この作品は19年（？）越しということになりますね（笑）。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/019.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/019.webp
 - original: This short has a somewhat different feel to it than previous shorts! Could you tell us some details about the production and the trial-and-error process it went through?
   role: question
   speaker: PocketMonsters.net
@@ -240,7 +240,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: いつもなら、ほかの作業がすべて終わったいちばん最後にアフレコを行うのですが、今回はまず歌の収録から始めて、最初のテンプレートとなるデモを作り、さらにそのデモ版を作る必要がありました。しかも収録は一度きりではなく、少なくとも3回は行い、その録音を使ってデモ用のテンプレートを作成したんです……。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/020.png
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/020.webp
 - original: This time we made songs for the short itself, ones that went with the scenario.
   role: answer
   speaker: 湯山邦彦
@@ -272,7 +272,7 @@ parallel_items:
   original: 'A Special Movie Pre-Premiere Interview with Director Yuyama #2 (2015/7/15)'
   translation: '湯山邦彦監督による映画公開直前スペシャルインタビュー #2（2015年7月15日）'
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/021.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/021.webp
 - original: 'We are interviewing Director Yuyama about "Pokémon the movie XY: The Archdjinni of Rings - Hoopa/Pikachu and the Pokémon Musicians", which premieres this weekend!'
   translation: 今週末に公開される『ポケモン・ザ・ムービーXY 光輪の超魔神 フーパ／ピカチュウとポケモンおんがくたい』について、湯山監督にお話をうかがっています！
 - original: In this second part, we ask him about production secrets regarding "Pikachu and the Pokémon Musicians"!
@@ -302,7 +302,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: 効果音はありますけどね。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/022.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/022.webp
 - original: What kind of story is "Pikachu and the Pokémon Musicians"?
   role: question
   speaker: PocketMonsters.net
@@ -316,7 +316,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: 物語の途中で歌が歌われるので、ミュージカルとして楽しめます。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/023.png
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/023.webp
 - original: This short seems packed with new things you're trying out, and it's really something to look forward to. Can you say a few words to the audience that are going to be watching "Pikachu and the Pokémon Musicians" in the theater?
   role: question
   speaker: PocketMonsters.net
@@ -342,7 +342,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: 懐かしいポケモンたちもたくさん登場するので、そこも楽しみにしてください！
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/024.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/024.webp
 - original: 'In part 3, we''ll ask about the highlights of the feature film, "The Archdjinni of Rings: Hoopa"!'
   role: answer
   speaker: 湯山邦彦
@@ -352,7 +352,7 @@ parallel_items:
   original: 'A Special Movie Pre-Premiere Interview with Director Yuyama #3 (2015/7/16)'
   translation: 湯山邦彦監督 映画公開直前スペシャルインタビュー 第3回（2015年7月16日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/025.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/025.webp
 - original: 'Only two days remain until the movie premieres! We''re interviewing Director Yuyama about the movies'' highlights and subjects, and in this third part, we''ll be asking about the feature film, "The Archdjinni of Rings: Hoopa"!'
   translation: 映画の公開まであと2日！ 湯山監督に映画の見どころやテーマをうかがうこのインタビュー、第3回となる今回は、長編映画『光輪の超魔神 フーパ』についてお聞きします！
 - original: 'What kind of movie is the feature film "The Archdjinni of Rings: Hoopa"?'
@@ -384,7 +384,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: この力は、伝説のポケモンたちをずらりと勢ぞろいさせるのに、まさにうってつけでした。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/026.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/026.webp
 - original: So this star Pokémon with this special power, Hoopa, what kind of Pokémon is it?
   role: question
   speaker: PocketMonsters.net
@@ -406,7 +406,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: そんなポケモンが、気持ちは同じまま、こんなに小さな姿になったものですから、いたずら好きではあるものの、とても無邪気で素直な性格で、単純な楽しさが大好きなんです。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/027.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/027.webp
 - original: However, what's been confined in the Prison Bottle, the "Unbound Form" of Hoopa, acts as Satoshi and his friends' enemy, right?
   role: question
   speaker: PocketMonsters.net
@@ -428,7 +428,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: そしてサトシと本物のフーパがそれと戦うことになり、大きな対決へとつながっていきます。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/028.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/028.webp
 - original: The small Hoopa meets Satoshi and they have an adventure together, so what's the relationship between Satoshi, Pikachu and Hoopa like?
   role: question
   speaker: PocketMonsters.net
@@ -462,7 +462,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: フーパが大切なものを見つけられるかどうかは、劇場で映画を見ればわかります。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/029.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/029.webp
 - original: In part 4, we will ask for details about the movie's setting and the battle between legendary Pokémon that unfolds there!
   role: answer
   speaker: 湯山邦彦
@@ -472,7 +472,7 @@ parallel_items:
   original: 'A Special Movie Pre-Premiere Interview with Director Yuyama #4 (2015/7/17)'
   translation: 湯山邦彦監督 映画公開直前スペシャルインタビュー 第4回（2015年7月17日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/030.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/030.webp
 - original: We're interviewing Director Yuyama about the movie's highlights!
   translation: 映画の見どころについて、湯山監督にお話をうかがっています！
 - original: Tomorrow is finally the movie's premiere day!
@@ -506,7 +506,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: 映画では、フーパがかつて引き起こした大暴れの詳細が描かれ、100年という長い時間にわたる物語が展開します。そこで、デザールシティは異なる時代が入り混じる場所としてデザインしました。歴史的な部分と現代的な部分が同居する、伝説のポケモンたちが現れるにふさわしい場所になっています。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/031.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/031.webp
 - original: And what is the city's iconic building, Désser Tower, based on?
   role: question
   speaker: PocketMonsters.net
@@ -574,7 +574,7 @@ parallel_items:
   speaker: 湯山邦彦
   translation: ぜひ劇場で映画を観て、楽しんでください。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/033.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/033.webp
 - original: 'Pokémon the Movie XY: The Archdjinni of Rings: Hoopa/Pikachu and the Pokémon Musicians finally premieres tomorrow, Saturday July 18th!'
   role: answer
   speaker: 湯山邦彦
@@ -592,7 +592,7 @@ parallel_items:
   original: '"Barza: Young"''s Model Sheets Appear! (2015/7/31)'
   translation: 「バルザ（幼少期）」の設定画を公開！（2015年7月31日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/034.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/034.webp
 - original: Barza grew up in Arkhē Valley together with Hoopa after its true powers had been confined.
   translation: バルザは、本当の力を封印されたフーパとともに、アルケー渓谷で育ちました。
 - original: Here we're presenting the model sheets for him at that age.
@@ -602,7 +602,7 @@ parallel_items:
   original: '"Mary: Young"''s Model Sheets Appear! (2015/8/7)'
   translation: 「メアリ（幼少期）」の設定画を公開！（2015年8月7日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/035.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/035.webp
 - original: Mary grew up in Arkhē Valley together with Hoopa after its true powers had been confined.
   translation: メアリは、本当の力が封じられた後のフーパといっしょに、アルケーの谷で育ちました。
 - original: Here we're presenting the model sheets for her at that age.
@@ -622,7 +622,7 @@ parallel_items:
 - original: '#1: A Special Movie Pre-Premiere Interview with Director Yuyama'
   translation: 第1回：湯山監督による映画公開直前スペシャルインタビュー
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/036.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/036.webp
 - original: A personal interview with Director Yuyama about the movie's highlights.
   translation: 映画の見どころについて、湯山監督に直接うかがったインタビューです。
 - original: He goes deeply in detail about both this year's movies' thematics and the less glamorous bits of their production.
@@ -680,7 +680,7 @@ parallel_items:
 - original: '#3: Various event reports focusing on the guest voice actors'
   translation: 第3弾：ゲスト声優陣に注目したイベントレポートいろいろ
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/038.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/038.webp
 - original: The Pokémon movie has a variety of guest voice actors creating an extravagant lineup this year as well!
   translation: ポケモン映画では、今年も豪華なゲスト声優陣が多数参加しています！
 - original: We have lots of detailed reports from the events that hyped up the Pokémon movie, such as the pre-premiere and the premiere day stage greetings! Those of you who didn't attend, make sure to check these out!
@@ -696,7 +696,7 @@ parallel_items:
 - original: '#4: Have fun looking at the model sheets!'
   translation: 第4弾：設定資料を楽しもう！
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/039.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/039.webp
 - original: We've presented model sheets for the movie in "Appear! Movie Information"!
   translation: 「映画情報コーナー」で、本作の設定資料を公開しています！
 - original: It's a good idea to take a second look at the model sheets after you've watched the movie, too!
@@ -730,7 +730,7 @@ parallel_items:
   original: '"The Aged Traveler"''s Model Sheets Appear! (2015/8/14)'
   translation: 「年老いた旅人」の設定資料が公開！（2015年8月14日）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/040.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/040.webp
 - original: Barza and Mary's great-grandfather.
   translation: バルザとメアリの曾祖父。
 - original: He's the person who sealed Hoopa's true power in the "Prison Bottle" when it went on a rampage in Désser City 100 years ago, but his story continued after that!

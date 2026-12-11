@@ -32,7 +32,7 @@ speaker_zh:
   増田順一: 增田顺一
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/01_hero_lets_go_vs_yellow.jpg
+  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/01_hero_lets_go_vs_yellow.webp
   caption: ゲームボーイのドット絵からNintendo Switchの高精細な立体世界へ：『Let's Go! ピカチュウ・Let's Go! イーブイ』が『ポケットモンスター ピカチュウ』を全面的に再構築
 - type: narrative
   original: 'Barring a small handful of spin-offs, the Pokemon series is making its proper debut on Nintendo Switch next month with the release of Pokemon: Let’s Go Pikachu and Let’s Go Eevee. Based largely on the classic Pokemon Yellow version, the Let’s Go games return the franchise to its roots in many ways. As in the original, the story is once again set in the Kanto region, and you’ll only encounter the first 151 Pokemon (plus the newly revealed Meltan) during your adventure.'
@@ -74,7 +74,7 @@ parallel_items:
   translation: それから、オリジナル版を楽しんでくれたプレイヤー——今はもう大人になって、おそらく30代くらいだと思いますが——その人たちが、このゲームを遊んでいる自分の子どもや知り合いの子どもたちと交流できたら面白いだろうなとも思いました。親御さんならストーリーの大まかな流れを知っていますから、「次はどこに行けばいいよ」といったアドバイスもできますよね。ロケット団については、アニメが85以上の国や地域で放送されるほど人気なので、ゲームを遊んだことがなくてもアニメは観ている小さな子どもたちが多いと思うんです。だから、そういう要素を取り入れることで、子どもたちが世界に入りやすくなって、設定を理解しやすくしようとしているんですよ。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/02_team_rocket_encounter.jpg
+  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/02_team_rocket_encounter.webp
   caption: アニメでおなじみの悪役、ロケット団のムサシ、コジロウ、ニャースが『Let's Go!』ではよりドラマチックにメインストーリーへ登場する
 - type: dialogue
   speaker: GameSpot
@@ -162,7 +162,7 @@ parallel_items:
   translation: 『Pokémon GO』で最初に公開することは、本当に最初から決めていました。『GO』の開発のかなり早い段階から、「新しいポケモンを出したいね」という話はしていて、その機能面をどうするかNianticと一緒に考えていったんです。僕も『GO』の開発には最初から関わっていたので、ずっと頭のなかにありましたね。ただ、デザインはゲームフリークの社内で行いました。社内のデザイナーのひとりに、具体的な設定の方向性を伝えたんですけど、彼自身も初代のファンで子どもの頃に遊んでいたので、こういうすごくシンプルな金属のナットのデザインをベースに、僕が求めているものをよく理解してくれていたんです。やっぱり、初代のカントー地方のポケモンのデザインが頭にあって、できるだけシンプルにしようとしたんだと思います。最近のデザインと比べると、当時のほうがもっと基本的な形でしたからね。彼がデザインを進めて、完成したあとにすべての素材をNianticに渡して、イベントの企画をして実行してもらい、うまくいきました。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/03_meltan_and_joycon_play.jpg
+  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/03_meltan_and_joycon_play.webp
   caption: 幻のポケモン「メルタン」とJoy-Conを振る没入型の捕獲体験
 - type: dialogue
   speaker: GameSpot
@@ -215,7 +215,7 @@ parallel_items:
   translation: ただ、開発者としては、こうした作品に関わって、現代に合わせてアップデートしようと試み、チームリーダーとして制作できたことが、これまでの経験で一番好きなことかもしれません。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/04_slowpoke_overworld.jpg
+  src: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/04_slowpoke_overworld.webp
   caption: カントー地方に息づく生態系：シンボルエンカウントとなった野生ポケモンと相棒ポケモンの連れ歩きシステム
 - type: dialogue
   speaker: GameSpot

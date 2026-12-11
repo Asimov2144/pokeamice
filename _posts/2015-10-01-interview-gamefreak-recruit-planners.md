@@ -53,7 +53,7 @@ recruit:
   date_basis: 招聘首页 2015-09-15 的快照还没有编号访谈、2015-10-21 的已有
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-recruit-planners/keyvisual.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-planners/keyvisual.webp
   alt: GAME FREAK《我加入GAME FREAK的理由 策划篇》主视觉图：左为地图策划H.T.，右为事件策划R.M.
 - type: text
   original: '昨年度入社し、既に活躍中の若手プランナー、R.M.とH.T.。
@@ -80,7 +80,7 @@ parallel_items:
 
     此前在九州的一家游戏公司当了3年程序员，主要负责战斗系统和UI模块。'
   role_zh: 策划
-  avatar: /assets/img/interviews/2015-gamefreak-recruit-planners/profile_01.png
+  avatar: /assets/img/interviews/2015-gamefreak-recruit-planners/profile_01.webp
 - type: profile
   speaker: R.M.
   speaker_orig: R.M. プランナー
@@ -95,7 +95,7 @@ parallel_items:
 
     上一份工作从2011年起干了4年，一直在大型游戏公司参与某动作冒险游戏系列，负责支线事件策划、配套文本撰写、镜头演出以及小游戏方案设计等主线剧情以外的内容。'
   role_zh: 策划
-  avatar: /assets/img/interviews/2015-gamefreak-recruit-planners/profile_02.png
+  avatar: /assets/img/interviews/2015-gamefreak-recruit-planners/profile_02.webp
 - type: heading
   level: 2
   original: 人を楽しませる才能、使わないともったいない
@@ -117,7 +117,7 @@ parallel_items:
   role: answer
   translation: 我大学主修英国文学，原本模模糊糊打算当个英语老师。学生时代偶然结识了一位会作曲的朋友，有机会给他的曲子填词。没想到做出来的歌在某次比赛里拿了特等奖，传到视频网站上也收获了热烈反响。能得到这么多人回应让我乐在其中，之后便开始定期发表作品。看着无数听众因为自己写的歌词、世界观和故事而感到欣喜，我心想：“原来我这么有让人开心的天赋！不用起来太可惜了！”于是决定投身从小喜爱的游戏行业。
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-recruit-planners/photo_01.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-planners/photo_01.webp
   alt: 策划R.M.（左，竖起大拇指微笑）与H.T.（右，抱臂抬手摆姿）在红色隔断与挂钟前的办公休息区合影
 - type: heading
   level: 2
@@ -128,7 +128,7 @@ parallel_items:
   original: 今回転職先としてゲームフリークを選んだ理由は何だったんですか？
   translation: 这次为什么选择跳槽到GAME FREAK？
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-recruit-planners/photo_02.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-planners/photo_02.webp
   alt: 地图策划H.T.身穿深灰色连帽衫，在绿色懒人沙发前的休息区接受访谈
 - type: text
   speaker: R.M.
@@ -192,7 +192,7 @@ parallel_items:
   role: answer
   translation: 不管哪家公司大概都一样，得是聪明人吧，而且懂得把这份聪明用在维系融洽的人际关系上。脑子转得快的人聊天风趣，光是听他说话本身就是种享受；又懂得察言观色，能敏锐察觉对方爱聊什么、忌讳什么。如果能这样得体大方地赢得大家喜爱，当新人时容易受前辈关照，工作上偶尔拜托别人帮点棘手的忙，对方也会笑着说“真拿你没办法”然后爽快答应。策划这行免不了经常得向人赔礼，懂人情世故的人干起活来会顺手得多。
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-recruit-planners/photo_03.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-planners/photo_03.webp
   alt: 事件策划R.M.身穿带条纹胸袋的白色短袖衬衫，在红色背景前开怀大笑
 interview_id: PKMN-1026
 ---

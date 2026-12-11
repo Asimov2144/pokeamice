@@ -54,7 +54,7 @@ parallel_items:
   original: Pokémon Sword and Shield Junichi Masuda interview – ‘it really is gameplay first’
   translation: 《宝可梦 剑·盾》增田顺一专访——“一切真的是玩法优先”
 - type: image
-  image: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/001.jpg
+  image: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/001.webp
   alt: 视频连线采访现场合影：屏幕中为身处东京的《宝可梦 剑·盾》总监大森滋（左），屏幕前为手抱敲音猴、炎兔儿与泪眼蜥玩偶的制作人增田顺一（右）
   caption: 《宝可梦 剑·盾》的两位主创——大森滋（左，视频连线）与增田顺一（右）配合默契
 - original: GameCentral speaks to the creators of the new Pokémon Sword/Shield about graphics, voice-acting, AI, and… Downton Abbey.
@@ -122,7 +122,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 在推进这一切工作的过程中，我们最终决定让图鉴呈现如今的面貌。从开发者的立场来看，这是每一作都必须做出的权衡，而我们在做出这些决定时投入了大量的思考与努力。
 - type: image
-  image: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/002.jpg
+  image: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/002.webp
   alt: 《宝可梦 剑·盾》对战实机画面：35 级伽勒尔形态小火马与 16 级腕力在草坡上对阵，右侧展开对战指令菜单
   caption: 《宝可梦 剑·盾》——伽勒尔小火马是 24 小时直播中的主角
 - original: I imagine it’s a decision you’ve known was inevitable for a long time now but was there a specific cut off in terms of the number of pokémon you were waiting for – like when it reached 900 or something? Or was it just because of the more complex graphics on the Switch?
@@ -215,7 +215,7 @@ parallel_items:
   speaker: 大森滋
   translation: 当然，我们完全可以把 AI 做得聪明得多，让对手变得极难对付；但这么一来，游戏反而可能变得索然无味，沦为单纯的“难”。因此，与其一味纠结 AI 是强还是弱，我们更注重让它的对战方式对玩家而言充满趣味，既能让玩家玩得开心，又能收获成就感。这才是我们在设计 AI 时真正看重的目标，而不仅仅是难易度本身。这背后需要耗费大量功夫，找到恰当的平衡点确实很棘手。
 - type: image
-  image: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/003.jpg
+  image: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/003.webp
   alt: 《宝可梦 剑·盾》城镇街道实机画面：女主角走在红顶宝可梦中心旁的石板路上，左下角显示正在运行中的 YY 通信交换完成提示与贴纸通知
   caption: 《宝可梦 剑·盾》——画面左下角即是运行中的 YY 通信（Y-Comm）界面
 - original: Since the demo was offline I’m still not clear how online works and how it takes advantage of the Switch? Because I think the last game was criticised for downplaying that aspect a bit.
@@ -321,7 +321,7 @@ parallel_items:
   speaker: 大森滋
   translation: （用英语）谢谢！
 - type: image
-  image: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/004.jpg
+  image: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/004.webp
   alt: 增田顺一坐在桌后托腮微笑，面前的木桌上并排摆放着敲音猴、泪眼蜥与炎兔儿三只最初的伙伴玩偶
   caption: 增田顺一正在思考“选哪一只最初的伙伴”这一难题
 display_title: 增田顺一谈《宝可梦 剑·盾》：玩法优先

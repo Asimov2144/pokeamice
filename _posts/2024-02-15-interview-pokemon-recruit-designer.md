@@ -27,7 +27,7 @@ interviewer: 株式会社宝可梦 招聘团队
 interviewee: 町田（开发制作部经理）、李（品牌管理部经理）、川岛（卡牌事业统括部）、永山（开发制作部）、为藤（商品部）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/pokemon-recruit-designer/topimg.jpg
+hero_image: /assets/img/interviews/pokemon-recruit-designer/topimg.webp
 dek: 株式会社宝可梦开发制作、品牌管理、卡牌与商品部门的五位设计师，分享游戏美术、地方应援、赛事视觉与周边研发的一线体会。
 summary: 株式会社宝可梦官方招聘专题访谈，聚焦开发制作部、品牌管理部、卡牌事业统括部与商品部的5位设计师。他们分别介绍了游戏宣传物料、宝可梦地方应援（Local Acts）、原创美术图、卡牌大型赛事视觉、游戏地图插画与宝可梦中心周边研发等多元业务，并分享了入职契机、跨部门轮岗体会以及各自对未来的目标。
 workflow:
@@ -53,7 +53,7 @@ entities:
   - ポケモンセンター株式会社
 parallel_items:
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/topimg.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/topimg.webp
   caption: 株式会社宝可梦招聘专题访谈“设计师的工作与视角”（左起：町田、李、川岛、永山、为藤）
   alt: 株式会社宝可梦五位受访设计师的五格横幅肖像拼图，左起依次为町田、李、川岛、永山与为藤
 - type: heading
@@ -70,7 +70,7 @@ parallel_items:
   original: 町田｜開発プロデュース部 マネジャー（2019年新卒入社）
   translation: 町田｜开发制作部 经理（2019年应届入职）
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/machida-prof.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/machida-prof.webp
   caption: 町田｜开发制作部 经理
   alt: 町田肖像照：身穿米色高领针织衫坐在会议室圆桌旁，面对镜头微笑
 - type: text
@@ -86,7 +86,7 @@ parallel_items:
   translation: 在游戏相关业务中，我负责美术图的监修指导与调整，以及鼓励玩家持续游玩的各类活动Logo和宣传物料设计。依托身处游戏制作与运营部门的优势，我每天都在努力，力求充分展现宝可梦的独特韵味与游戏世界观的魅力。
   role: answer
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa1-pic01.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa1-pic01.webp
   caption: 宝可梦地方应援（Local Acts）沼王主题涂装路面电车与活动登场的皮卡丘民族服饰造型
   alt: 左右双图拼图：左图为蓝白底色沼王主题涂装的路面电车，右图为身着粉色纱丽与蓝白传统服饰的两只皮卡丘人偶
 - type: text
@@ -114,7 +114,7 @@ parallel_items:
   translation: Q3. 经历了轮岗之后，您有什么感想？
   role: question
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa1-pic02.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa1-pic02.webp
   caption: 手捧月月熊毛绒玩偶站在皮卡丘展示架前的町田
   alt: 身穿米色高领毛衣的町田手捧月月熊毛绒玩偶，面带微笑站在陈列各式皮卡丘玩偶的白色展架前
 - type: text
@@ -146,7 +146,7 @@ parallel_items:
   original: 李｜ブランド管理部 マネジャー（2020年新卒入社）
   translation: 李｜品牌管理部 经理（2020年应届入职）
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/ri-prof.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/ri-prof.webp
   caption: 李｜品牌管理部 经理
   alt: 李肖像照：佩戴细框眼镜、身穿白色蕾丝领衬衫坐在会议室圆桌旁，右手轻托下巴微笑看向镜头
 - type: text
@@ -190,7 +190,7 @@ parallel_items:
   translation: Q3. 经历了轮岗之后，您有什么感想？
   role: question
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa2-pic02.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa2-pic02.webp
   caption: 手捧阿罗拉六尾毛绒玩偶站在最初的伙伴玩偶展示架前的李
   alt: 身穿白色衬衫的李双手托着阿罗拉六尾毛绒玩偶，微笑站在摆满历代最初的伙伴宝可梦玩偶的展示架前
 - type: text
@@ -216,7 +216,7 @@ parallel_items:
   original: 川島｜カード事業統括部（2021年新卒入社）
   translation: 川岛｜卡牌事业统括部（2021年应届入职）
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/kawashima-prof.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/kawashima-prof.webp
   caption: 川岛｜卡牌事业统括部 设计师
   alt: 川岛肖像照：佩戴黑框眼镜、身穿印有绿色线条笑脸图案黑色连帽卫衣坐在会议室圆桌旁微笑
 - type: text
@@ -232,7 +232,7 @@ parallel_items:
   translation: 我主要负责日本国内宝可梦集换式卡牌游戏大型活动的相关设计。为了让每位到场玩家都能充分感受宝可梦卡牌的魅力，我参与制作活动主视觉图、场馆导视标牌以及现场演出视觉等各类平面物料。
   role: answer
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa3-pic01.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa3-pic01.webp
   caption: 宝可梦集换式卡牌游戏冠军联赛大阪站（Champions League 2025 OSAKA）主舞台视觉与会场实景
   alt: 宝可梦卡牌冠军联赛2025大阪站主舞台实景：上方蓝底大屏展示“CHAMPIONS LEAGUE 2025 OSAKA”标志，舞台背景呈现太晶化皮卡丘与伊布等视觉画面，台下坐满观赛玩家
 - type: text
@@ -254,7 +254,7 @@ parallel_items:
   translation: Q3. 经历了轮岗之后，您有什么感想？
   role: question
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa3-pic02.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa3-pic02.webp
   caption: 手捧力士围裙造型皮卡丘毛绒玩偶站在皮卡丘展示架前的川岛
   alt: 身穿黑色连帽卫衣的川岛双手托着佩戴红金色相扑围裙的皮卡丘毛绒玩偶，笑容满面站在摆满皮卡丘玩偶的展示架前
 - type: text
@@ -280,7 +280,7 @@ parallel_items:
   original: 永山｜開発プロデュース部（2021年新卒入社）
   translation: 永山｜开发制作部（2021年应届入职）
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/nagayama-prof.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/nagayama-prof.webp
   caption: 永山｜开发制作部 设计师
   alt: 永山肖像照：束起深色长发、身穿印有骨纹巨声鳄图案黑色卫衣坐在会议室圆桌旁，双手交握看向镜头
 - type: text
@@ -296,7 +296,7 @@ parallel_items:
   translation: 我负责制作向玩家传达《宝可梦》游戏乐趣的视觉素材，比如展现冒险舞台风貌的地图插画等。通过亲身游玩与研读设定资料加深对作品的理解，每天都在思考如何在游戏之外的媒介上通过设计再现这份魅力。工作标准很高，正因如此也极具成就感。
   role: answer
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa4-pic01.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa4-pic01.webp
   caption: 车身涂满风速狗、卡蒂狗与扶桑花图案的冲绳单轨电车彩绘列车（宝可梦地方应援合作设计）
   alt: 蓝天高架轨道上行驶的彩绘单轨列车，车身印满风速狗、卡蒂狗与彩色扶桑花涂装
 - type: text
@@ -324,7 +324,7 @@ parallel_items:
   translation: Q3. 经历了轮岗之后，您有什么感想？
   role: question
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa4-pic02.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa4-pic02.webp
   caption: 手持铳嘴大鸟周边站在最初的伙伴玩偶展示架前的永山
   alt: 身穿黑色卫衣的永山手持铳嘴大鸟造型收纳包，神情沉稳地站在摆满历代最初的伙伴宝可梦毛绒玩偶的展示架前
 - type: text
@@ -350,7 +350,7 @@ parallel_items:
   original: 為藤｜商品部（2022年新卒入社）
   translation: 为藤｜商品部（2022年应届入职）
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/tameto-prof.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/tameto-prof.webp
   caption: 为藤｜商品部 设计师
   alt: 为藤肖像照：佩戴细圆框眼镜、身穿浅蓝色麻花针织毛衣坐在会议室圆桌旁，神情温和地看向镜头
 - type: text
@@ -366,7 +366,7 @@ parallel_items:
   translation: 我主要负责宝可梦中心与宝可梦商店发售商品的设计。门店是玩家与宝可梦世界相连的重要纽带，因此我每天都在潜心发掘每只宝可梦的独特个性，力求打造出让到访顾客满心欢喜的魅力周边。我自己也深知捧起游戏搭档周边时的那份喜悦；加上设计师有机会从企划提案、插画开发到单品制作全流程深度参与，这份工作令我倍感充实。
   role: answer
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa5-pic01.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa5-pic01.webp
   caption: 宝可梦中心“Jirachi - HOSHI-Tsunagi”基拉祈主题系列插画与周边商品
   alt: 宝可梦中心基拉祈主题“Jirachi - HOSHI-Tsunagi”系列主视觉与商品陈列图，中央为基拉祈插画，周围环绕毛绒挂件、玻璃杯、餐具与收纳袋等周边
 - type: text
@@ -388,7 +388,7 @@ parallel_items:
   translation: Q3. 经历了轮岗之后，您有什么感想？
   role: question
 - type: image
-  src: /assets/img/interviews/pokemon-recruit-designer/qa5-pic02.jpg
+  src: /assets/img/interviews/pokemon-recruit-designer/qa5-pic02.webp
   caption: 手捧拎袋皮卡丘毛绒玩偶站在皮卡丘展示架前的为藤
   alt: 身穿浅蓝色针织毛衣的为藤双手抱着提着迷你皮卡丘小袋的皮卡丘毛绒玩偶，站在陈列各式皮卡丘玩偶的白色展架前
 - type: text

@@ -29,13 +29,13 @@ original_url: https://www.gamefreak.co.jp/recruit/crosstalk-designer/
 outlet: Game Freak 株式会社ゲームフリーク 官方招聘专栏 Crosstalk
 interviewee: 栃木遥（原页署名 H.T.）、大森滋
 interviewer: Game Freak 官方招聘团队
-hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-designer/mv.jpg
+hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-designer/mv.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/mv.jpg
-  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/mv.jpg
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/mv.webp
+  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/mv.webp
   alt: 栃木遥（左，身穿黑色长袖上衣）与大森滋（右，戴眼镜、穿浅灰短袖衬衫）并肩站在浅色格纹墙面前微笑合影
   caption: GAME FREAK 设计师官方对谈：作为游戏创作者的 GAME FREAK 设计师
 - type: heading
@@ -65,8 +65,8 @@ parallel_items:
   original: デザイナーという職種を、超えよう。「絵」ではなく、「ゲーム」をつくるために。
   translation: 超越“设计师”的职种界限。不是为了“画”，而是为了做“游戏”。
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-01.jpg
-  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-01.jpg
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-01.webp
+  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-01.webp
   alt: 栃木遥（左，穿黑衣）与大森滋（右，穿浅灰衬衫）并排坐在绿植环绕的明亮休息区里，各自手持 Nintendo Switch 微笑交流
   caption: 栃木遥与大森滋在休息区手持 Nintendo Switch 微笑交流
 - type: text
@@ -99,8 +99,8 @@ parallel_items:
   original: スペシャリストでも、ゼネラリストでもいい。自分のやりたいことを、追求してほしい。
   translation: 专才也好，通才也罢。希望你去追求自己真正想做的事。
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-02-01.jpg
-  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-02-01.jpg
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-02-01.webp
+  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-02-01.webp
   alt: 大森滋（中，戴眼镜、穿浅灰短袖衬衫）站在白板前手持蓝色白板笔边比划边讲解，前景右侧为栃木遥侧影
   caption: 大森滋手持蓝色白板笔在白板旁向栃木遥讲解构思
 - type: text
@@ -122,8 +122,8 @@ parallel_items:
   translation: "只要始终坚持“打造好游戏本身”，既可以作为设计专才深耕专业领域，也可以学习偏程序向的知识，成为像 TA（技术美术）那样的多面手。在 GAME FREAK，只要心里有想做的事并积极行动，工作范围自然会越拓越宽。反过来说，主动规划自身职业道路的态度不可或缺。"
   role: answer
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-02-02.jpg
-  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-02-02.jpg
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-02-02.webp
+  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-02-02.webp
   alt: 栃木遥（右，穿黑色长袖上衣）坐在俯瞰都市高楼的落地窗边面带微笑发言，前景左侧为大森滋侧影
   caption: 栃木遥在落地窗旁微笑与大森滋交谈
 - type: text
@@ -149,8 +149,8 @@ parallel_items:
   original: 新しい『ポケットモンスター』をつくる。ゲームが大好きな人と、ともに。
   translation: 创造全新的《宝可梦》。与打心底热爱游戏的伙伴同行。
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-03.jpg
-  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-03.jpg
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-03.webp
+  translation: /assets/img/interviews/2021-gamefreak-crosstalk-designer/img-03.webp
   alt: 大森滋（左，穿浅灰短袖衬衫）与栃木遥（右，穿黑色长袖上衣）隔着木桌坐在落地窗前微笑对谈
   caption: 大森滋与栃木遥在会议室窗前面对面畅谈
 - type: text

@@ -20,13 +20,13 @@ original_url: https://recruit.pokemon.co.jp/saiyo/interview/it.html
 outlet: 株式会社宝可梦 招聘官网 Special Interview
 interviewee: "铃木（内部技术支持）、新井（信息安全经理）、中野（网站建设与运维经理）、柴山（业务效率提升经理）"
 interviewer: 株式会社宝可梦 招聘专栏
-hero_image: /assets/img/interviews/2023-tpc-recruit-it/topimg.jpg
+hero_image: /assets/img/interviews/2023-tpc-recruit-it/topimg.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/topimg.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/topimg.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/topimg.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/topimg.webp
   alt: 株式会社宝可梦IT部门专题访谈四人横幅合影，左起为铃木、新井、中野与柴山
   caption: "株式会社宝可梦招聘专题“在株式会社宝可梦工作的IT部门员工”（左起：铃木、新井、中野、柴山）"
 - type: heading
@@ -34,8 +34,8 @@ parallel_items:
   original: システム部 / システムヘルプデスク担当：鈴木
   translation: "系统部／内部技术支持：铃木"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/suzuki-prof.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/suzuki-prof.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/suzuki-prof.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/suzuki-prof.webp
   alt: 铃木肖像照：面带微笑站在陈列各式皮卡丘毛绒玩偶的办公室展示架前
   caption: "铃木｜系统部 内部技术支持"
 - type: heading
@@ -53,8 +53,8 @@ parallel_items:
   original: Q2.やりがいを感じる瞬間について教えてください。
   translation: "Q2. 什么样的时刻让您感到有成就感？"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/qa1-pic01.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/qa1-pic01.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/qa1-pic01.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/qa1-pic01.webp
   alt: 铃木受访现场照：身穿蓝色针织开衫坐在白色背景前，面带灿烂笑容回答提问
   caption: 铃木谈系统技术支持台的日常工作
 - type: text
@@ -68,8 +68,8 @@ parallel_items:
   original: システム部 / 情報セキュリティ担当：マネジャー新井
   translation: "系统部／信息安全：经理 新井"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/arai-prof.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/arai-prof.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/arai-prof.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/arai-prof.webp
   alt: 新井肖像照：身穿黑色连帽卫衣站在陈列凤王、帝牙卢卡、帕路奇亚与骑拉帝纳等传说宝可梦玩偶的展示架前
   caption: "新井｜系统部 信息安全经理"
 - type: heading
@@ -87,8 +87,8 @@ parallel_items:
   original: Q2.やりがいを感じる瞬間について教えてください。
   translation: "Q2. 什么样的时刻让您感到有成就感？"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/qa2-pic01.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/qa2-pic01.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/qa2-pic01.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/qa2-pic01.webp
   alt: 新井受访现场照：坐在白色背景前认真思考并阐述信息安全工作心得
   caption: 新井谈信息安全与跨部门沟通
 - type: text
@@ -102,8 +102,8 @@ parallel_items:
   original: システム部 / Webサイト構築・運用担当：マネジャー中野
   translation: "系统部／网站建设与运维：经理 中野"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/nakano-prof.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/nakano-prof.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/nakano-prof.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/nakano-prof.webp
   alt: 中野肖像照：身穿黑色衬衫站在陈列小火龙、杰尼龟、藤藤蛇、暖暖猪与木木枭等最初伙伴玩偶的展示架前
   caption: "中野｜系统部 网站建设与运维经理"
 - type: heading
@@ -121,8 +121,8 @@ parallel_items:
   original: Q2.やりがいを感じる瞬間について教えてください。
   translation: "Q2. 什么样的时刻让您感到有成就感？"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/qa3-pic01.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/qa3-pic01.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/qa3-pic01.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/qa3-pic01.webp
   alt: 中野受访现场照：坐在白色背景前面带笑容分享网站运维经验
   caption: 中野谈连接全球粉丝的官方网站运维
 - type: text
@@ -136,8 +136,8 @@ parallel_items:
   original: システム部 / 事業部の業務効率化担当：マネジャー柴山
   translation: "系统部／业务效率提升：经理 柴山"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/shibayama-prof.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/shibayama-prof.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/shibayama-prof.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/shibayama-prof.webp
   alt: 柴山肖像照：身穿灰色西装外套抱臂微笑，站在陈列伊布与进化形毛绒玩偶的展示架前
   caption: "柴山｜系统部 业务效率提升经理"
 - type: heading
@@ -155,8 +155,8 @@ parallel_items:
   original: Q2.やりがいを感じる瞬間について教えてください。
   translation: "Q2. 什么样的时刻让您感到有成就感？"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-it/qa4-pic01.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-it/qa4-pic01.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-it/qa4-pic01.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-it/qa4-pic01.webp
   alt: 柴山受访现场照：坐在白色背景前专注讲述以IT改善业务效率的经历
   caption: 柴山谈深入业务一线推进效率提升
 - type: text

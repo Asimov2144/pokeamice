@@ -19,7 +19,7 @@ interview_id: PKMN-1082
 organization: 株式会社宝可梦 / 全日本空输株式会社（ANA）
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/000.jpg
+hero_image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 品牌与设计
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/000.jpg
+  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/000.webp
   alt: 全日空（ANA）机上安全须知视频宝可梦特别版画面：机舱靠窗蓝色座椅上的皮卡丘端坐系好安全带，底部配英文安全提示字幕，右下角圆框内为身着西装的男性手语译员
 - type: heading
   level: 2
@@ -56,7 +56,7 @@ parallel_items:
 - original: この「ANA機内安全ビデオ ポケモン特別版」制作のきっかけは、株式会社ポケモンが展開する「そらとぶピカチュウプロジェクト」です。ANAは2023年3月よりこのプロジェクトに参画し、これまで国際線特別塗装機「ピカチュウジェットNH」「イーブイジェットNH」の2機を運航しました。
   translation: "这部“ANA机上安全须知视频 宝可梦特别版”的制作契机，是株式会社宝可梦开展的“飞翔皮卡丘计划”。全日空（ANA）自2023年3月起加入该计划，迄今已执飞“皮卡丘彩绘机NH”与“伊布彩绘机NH”两架国际航线特别涂装机。"
 - type: image
-  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/001.jpg
+  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/001.webp
   alt: 机上安全须知视频救生衣说明画面：紧急出口旁的男性乘客穿着充气黄色救生衣演示吹气管，右侧的泳圈鼬同步示范充气，底部为英文提示字幕与右下角女性手语译员
   caption: "起飞前播放的“全日空（ANA）机上安全须知视频 宝可梦特别版”"
   caption_original: "離陸前に放映される「ANA機内安全ビデオ ポケモン特別版」"
@@ -71,7 +71,7 @@ parallel_items:
 - original: とはいえ、機内安全ビデオの制作は簡単なものではありません。機内での安全啓発は、国土交通省が定めた指針に沿って、必ず表現しなければいけないポイントがあります。それらをしっかりと伝えながら、どうポケモンを溶け込ませていくのか。そのバランスに細心の注意を払いました。
   translation: 话虽如此，制作机上安全须知视频并非易事。机舱安全宣导必须遵循国土交通省制定的指针，包含若干必须呈现的要点。如何在切实传达这些信息的同时自然融入宝可梦，团队对这一平衡倾注了格外细致的心思。
 - type: image
-  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/002.jpg
+  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/002.webp
   alt: 商务舱座椅肩带演示画面：四条手臂的怪力坐在宽敞的深灰色商务舱座位上，正拉动黑色斜挎肩带示范扣合方式，下方配有英文提示与右下角手语译员
 - original: 登場するポケモンの選定では「ポケモンそれぞれの個性と、伝えるべき事項が違和感なくマッチするかどうか」という視点で知恵を絞りました。
   translation: 在挑选登场宝可梦时，团队围绕“每只宝可梦的个性能否与须传达的事项自然契合”这一视角集思广益。
@@ -80,7 +80,7 @@ parallel_items:
 - original: そのほかにも、緊急時に衝撃に備える姿勢を説明するシーンでは、身を守るために体を丸めるサンドや、硬くなるトランセルが選ばれました。
   translation: 此外，在说明紧急防冲击姿势的场景中，还选用了会蜷缩护身的穿山鼠，以及能使身体变硬的铁甲蛹。
 - type: image
-  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/003.jpg
+  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/003.webp
   alt: 紧急防冲击姿势演示画面：经济舱蓝色座椅上的多名乘客弯腰抱腿做出防冲击姿势，左后座的穿山鼠蜷缩起身体、右前座的铁甲蛹保持僵直，下方附英文提示与手语译员
 - original: このビデオには、より多くの人々に親しみを感じてもらえるよう、シリーズの原点である『ポケットモンスター 赤・緑』から、最新作『ポケットモンスター スカーレット・バイオレット』まで、歴代作品に登場するポケモンたちが出演しています。
   translation: 为了让更多人感到亲切，视频中汇聚了从系列原点《宝可梦 红·绿》到最新作《宝可梦 朱·紫》等历代作品登场的宝可梦。
@@ -93,7 +93,7 @@ parallel_items:
 - original: 空港の至る所に溶け込んでいるポケモンたちの様子と合わせて、ANAで働く人々のチームワークやおもてなしの心を表現しました。
   translation: 视频结合融入机场各处的宝可梦身影，展现了全日空工作人员的团队协作与待客之心。
 - type: image
-  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/004.jpg
+  image: /assets/img/interviews/2025-01-31-corporate-topic-31-ana-in-flight-safety-video/004.webp
   alt: 下机视频机场实景画面：明亮的国内线航站楼大厅内，拖着行李箱前行的旅客身旁融入了水伊布、紧跟脚步的皮卡丘以及空中飞过的木木枭，呈现宝可梦就在机场般的真实感
 - original: リアリティを追求するため、機内シーンは実機を使って撮影しています。さらに、実際の客室乗務員をはじめ、ANAのさまざまな部署のスタッフたちがビデオ制作に関わりました。ANA社員から「こんなワクワクするプロジェクトに関われてよかった」といった声もあったそうです。
   translation: 为追求真实感，机舱镜头均采用真实客机实拍。此外，包括现役空乘在内，ANA多个部门的员工都参与了制作。据称也有ANA员工表示“很高兴能参与这样令人兴奋的项目”。

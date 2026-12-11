@@ -73,7 +73,7 @@ parallel_items:
   original: Life Before Pokémon
   translation: 宝可梦诞生之前
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/001.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/001.webp
   alt: 同人志《GAME FREAK》第15期封面（1985年，杉森建绘）
 - original: In 1989, two events happened that were important for the development of Pokémon. First off, Nintendo released the Game Boy. 5 days later, future Pokémon developers Satoshi Tajiri and Ken Sugimori turned Game Freak, their self-published gaming fanzine, into a video game company.
   translation: 1989年发生了两件对宝可梦开发至关重要的事。首先，任天堂推出了Game Boy。5天后，未来的宝可梦开发者田尻智和杉森建将他们自行出版的游戏同人志Game Freak变成了一家电子游戏公司。
@@ -84,7 +84,7 @@ parallel_items:
   translation: Game Boy最初被视为一款主打益智与动作游戏的平台。事实上，这款掌机上确实推出了许多属于这些类别的作品。后来，Square推出了一款英文名为《The Final Fantasy Legend》的RPG。当田尻智看到它大获成功时，他意识到即使在便携主机上，非动作游戏也同样可行。
   note: The Final Fantasy Legend即《最终幻想传奇》，在日本名为《魔界塔士Sa·Ga》。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/003.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/003.webp
   alt: 《奥特赛文》胶囊怪兽米克拉斯模型玩具
 - original: What Tajiri really had his eye on, however, was the Game Boy’s linking functionality. This data transfer system inspired the developer to dream up a game in which players would be able to trade with each other. Tajiri was also a fan of Ultra Seven, a TV fantasy series that was a followup to Ultraman, from which he got the idea of capsule monsters. He adopted the name Capsule Monsters for the RPG he set out to plan. The game, he imagined, would have monsters in containers similar to capsule toys travelling back and forth via the Game Link Cable. In the fall of 1990, Tajiri brought the project proposal he’d created to Nintendo, who decided to fund its development.
   translation: 然而，田尻智真正看中的是Game Boy的联机功能。这种数据传输机制激发了他的构想：制作一款能让玩家彼此交换的游戏。田尻智也是《奥特赛文》的粉丝，这部作为《奥特曼》续作的电视奇幻剧带给了他“胶囊怪兽”的灵感。他为自己着手策划的RPG取名为《胶囊怪兽》。他设想，游戏中的怪兽会像扭蛋玩具一样装在胶囊容器里，通过Game Boy通信线来回传输。1990年秋天，田尻智带着这份项目企划书来到任天堂，任天堂决定出资支持其开发。
@@ -101,7 +101,7 @@ parallel_items:
 - original: 'So, just what did that original project proposal for Pokémon look like? In 2009, a book was released in Japan that provided us with a glimpse. Known as Satoshi Tajiri: The Man who Created Pokémon (ISBN: 4840127751), it covered the development history of a number of Game Freak games, including the early Pokémon titles.'
   translation: '那么，宝可梦最初的那份项目企划书到底是什么样的呢？2009年，日本出版了一本书，让我们得以一窥究竟。这本书名为《田尻智：创造宝可梦的男人》（ISBN: 4840127751），书中涵盖了许多Game Freak游戏的开发历史，包括早期的宝可梦作品。'
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/005.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/005.webp
   alt: 书籍《田尻智：创造宝可梦的男人》日版封面
 - original: I initially found a cache of images from this book on an alternative gaming news site called Tikisaurus. I searched around the web to find a couple more, and combined it with previously-translated developer interviews to bring you a look at Pokémon’s early history!
   translation: 我最初是在一个名为Tikisaurus的另类游戏新闻网站上发现了这本书中的一批图片。我在网上四处搜索，又找到了几张，并将其与之前翻译过的开发者访谈结合起来，为您呈现宝可梦的早期历史！
@@ -114,7 +114,7 @@ parallel_items:
   original: The Title Page
   translation: 标题页
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/006.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/006.webp
   alt: 1990年《胶囊怪兽》企划书标题页草图（策划：田尻智）
 - type: heading
   level: 3
@@ -140,7 +140,7 @@ parallel_items:
   original: Design Premise
   translation: 设计前提
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/007.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/007.webp
   alt: 《胶囊怪兽》企划书前言：田尻智撰写的假想未来故事
   caption: 初代企划书中，《宝可梦》原本定名为《胶囊怪兽》。文件中包含田尻智以故事形式撰写的假想，预测游戏发售后的反响与玩法。
 - original: A (Hypothetical) Story Set in the Not-So-Distant Future…
@@ -196,11 +196,11 @@ parallel_items:
   original: Adventuring With Pokémon
   translation: 与宝可梦一起冒险
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/008.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/008.webp
   alt: 早期概念图：主角与钻角犀兽在洞穴中探险
   caption: 这幅插画表明，宝可梦并非仅供交换与战斗的道具，而是陪伴玩家冒险的伙伴。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/009.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/009.webp
   alt: 早期概念图：乘着拉普拉斯前往港口
   caption: 乘着拉普拉斯前往港口。
 - type: heading
@@ -220,7 +220,7 @@ parallel_items:
   speaker: 杉森建
   translation: 最早创作的宝可梦是钻角犀兽、皮皮和拉普拉斯。起初，我们计划让宝可梦与人类共同生活，让人类生活更便利。因此在开发早期，我们构想的许多角色都有明确分工，比如搬运物品，或是背着人横渡大海。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/010.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/010.webp
   alt: 拉普拉斯正式版官方立绘
 - original: Lapras was obviously an example of the latter. The idea of Pokémon living and working alongside humans isn’t really fully fleshed out in the first generation of games. The only Pokémon seen performing a role other than that of a battling monster or pet is the Machop helping out with construction in Vermillion City. Lapras’ design also went through some minor changes, with the Pokémon gaining ears and losing some of its resemblance to the Loch Ness monster.
   translation: 拉普拉斯显然是后者的例子。宝可梦与人类共同生活和工作的构想，在第一世代游戏中并未充分展开。除了战斗怪兽或宠物之外，唯一能看到担任其他工作的宝可梦，就是在枯叶市帮忙整地建设的腕力。拉普拉斯的设计也经历过小幅改动，长出了耳朵，不再那么像尼斯湖水怪。
@@ -229,7 +229,7 @@ parallel_items:
   original: A Battle Between Trainers
   translation: 训练家之间的战斗
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/011.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/011.webp
   alt: 早期概念图：鬼斯与呆壳兽（早期名Yadon）的训练家对战
   caption: 鬼斯（Gousu）对战呆呆兽（Yadon）：描绘对战场景的概念图，展现了宝可梦独具特色的视角。
 - type: heading
@@ -254,7 +254,7 @@ parallel_items:
   original: A Battle Between Pokémon
   translation: 宝可梦之间的战斗
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/013.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/013.webp
   alt: 早期概念图：卡拉瓦乔（水箭龟早期设计）与Mimii（海星星早期设计）对战
   caption: 卡拉瓦乔（Karabajio）对战Mimii：宝可梦之间的战斗。杉森建笔下生动活泼的插画，忠实呈现了田尻智的游戏构想。
 - type: heading
@@ -262,12 +262,12 @@ parallel_items:
   original: Translator’s Notes
   translation: 译者注
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/014.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/014.webp
   alt: 水箭龟正式版官方立绘
 - original: The Japanese name for Blastoise is Kamekkusu, but this picture calls him Karabajio. This is romanized to Caravaggio, the name of a famous painter who lived in Italy during the Renaissance. The Blastoise in this picture lacks shoulder cannons.
   translation: 水箭龟的日文名是 Kamekkusu，但这张图里却叫它 Karabajio。罗马化后即 Caravaggio，也就是文艺复兴时期意大利著名画家卡拉瓦乔的名字。这张图里的水箭龟还没有肩炮。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/015.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/015.webp
   alt: 海星星正式版官方立绘
 - original: Likewise, Staryu’s Japanese name is Hitodeman, but here it is called Mimii. The origin of this name is unknown. The Staryu in this picture is missing its gold enameling.
   translation: 同样，海星星的日文名是 Hitodeman，但这里叫它 Mimii，名称来源不明。这张图里的海星星缺少金色珐琅饰面。
@@ -276,7 +276,7 @@ parallel_items:
   original: A Day in the Life
   translation: 生活中的一天
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/016.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/016.webp
   alt: 早期概念图：人与宝可梦在城镇中共同生活的日常景象
   caption: 画面中可以看到宝可梦搬运行李、与人类并肩同行，以及待在笼中。绘制这幅插画是为了让观者一眼就能感受到宝可梦与人类之间的关系。
 - type: heading
@@ -293,7 +293,7 @@ parallel_items:
   translation: 在《红·蓝》中，所有宝可梦在游戏ROM中都有一个隐藏的索引编号，与它们在宝可梦图鉴中的编号不同。这套编号系统似乎与宝可梦的创作顺序有一定关联。不过列表中存在一些不规则之处，比如某些宝可梦被移除后留下的空位，如今会导致MissingNo.出现。最后才加入游戏的梦幻编号为#21，正是因为它被塞进了其中一个空位。
   note: MissingNo.是《红·绿·蓝》中因内部索引空缺而出现的故障宝可梦。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/017.png
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/017.webp
   alt: 袋兽正式版官方立绘
 - original: 'Rhydon, Clefairy, and Lapras, who Sugimori previously mentioned were the first Pokémon to be created, are #1, #4, and #19, respectively. Other Pokémon whose early conception is evidenced by their appearance in this planning document are Nidoran ♂ (#3), Slowbro (#8), Gengar (#14), Gastly (#25), Staryu (#27), and Blastoise (#28). While only some of these Pokémon could be said to be similar to dinosaurs, many other early-numbered creatures such as Kangaskhan (#2), Nidoking (#7), Ivysaur (#9), Nidoqueen (#16), and Gyarados (#22) seem to adhere to this principle.'
   translation: 杉森建之前提到最早创作出的宝可梦——钻角犀兽、皮皮和拉普拉斯，内部编号分别是#1、#4和#19。其他因出现在这份企划书中而证实构思甚早的宝可梦，还有尼多朗♂（#3）、呆壳兽（#8）、耿鬼（#14）、鬼斯（#25）、海星星（#27）和水箭龟（#28）。虽然其中只有一部分算得上像恐龙，但许多编号同样靠前的生物，如袋兽（#2）、尼多王（#7）、妙蛙草（#9）、尼多后（#16）和暴鲤龙（#22），似乎也符合这一规律。
@@ -302,7 +302,7 @@ parallel_items:
   original: Trading Pokémon
   translation: 交换宝可梦
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/018.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/018.webp
   alt: 早期概念图：两名训练家商议交换宝可梦
   caption: 这幅概念图以幽默的方式描绘了宝可梦最核心的特色：商议交换。
 - original: “Wanna trade for this guy?”
@@ -318,21 +318,21 @@ parallel_items:
 - original: Pokémon trades using the Link Cable were the main reason that Pokémon became such an explosive hit. These early storyboards show the trade screen, including a unique intake pipe.
   translation: 使用通信线进行的宝可梦交换，是宝可梦得以爆发式走红的主要原因。这些早期分镜展示了交换画面，其中包括一根独特的吸入管道。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/019.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/019.webp
   alt: 联机传输动画分镜稿（第1页）
 - original: Link Transfer Animation Storyboard (2)
   translation: 联机传输动画分镜（2）
 - original: By examining this illustration of a trade taking place on the Game Boy, one can see the importance the developers put on aspects such as ease of comprehension, as well as how the process of trading would be conveyed on-screen.
   translation: 从这幅展示在Game Boy上进行交换的插图可以看出，开发者非常重视直观易懂，以及如何在屏幕上呈现交换过程。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/020.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/020.webp
   alt: 联机传输动画分镜稿（第2页）
 - original: Link Transfer Animation Storyboard (3)
   translation: 联机传输动画分镜（3）
 - original: A document illustrating the concept of sending messages to your trade partner, as well as ways in which the developers would encourage players to see Pokémon as living beings, rather than simply data.
   translation: 这份文档阐述了向交换对象发送消息的构想，也展现了开发者如何引导玩家将宝可梦视为活生生的生物，而非单纯的数据。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/021.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/021.webp
   alt: 联机传输动画分镜稿（第3页）
 - type: heading
   level: 3
@@ -341,7 +341,7 @@ parallel_items:
 - original: As you can see, these storyboards feature a few differences from the final trading sequence, such as the Pokéball rolling towards the intake pipe, and the ability to manually send messages to the trainer on the receiving end of the trade.
   translation: 如你所见，这些分镜与最终版的交换动画有几处不同，例如精灵球会滚向吸入管道，以及玩家可以手动向对方训练家发送消息。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/022.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/022.webp
   alt: 鸭嘴宝宝官方立绘
 - original: Due to the simplicity of their illustrations, and the fact that no Pokémon share many similarities in name or appearance to Papyou and Buhii, one can hypothesize that they were just joke Pokémon meant for illustrative purposes. The one exception is Magby, which is called Bubii in Japanese.
   translation: 由于插图简单，且没有哪只宝可梦在名称或外观上与Papyou和Buhii有太多相似之处，可以推测它们只是用于示意的玩笑宝可梦。唯一的例外是鸭嘴宝宝（Magby），它的日文名就叫Bubii。
@@ -351,11 +351,11 @@ parallel_items:
   original: At the Pokémon Hotel
   translation: 在宝可梦旅馆
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/023.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/023.webp
   alt: 早期概念图：宝可梦旅馆前台办理入住
   caption: 旅馆入住：这幅珍贵的概念图揭示了早期开发中曾存在旅馆的设定。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/024.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/024.webp
   alt: 早期概念图：旅馆房间内女孩使用回复装置治疗宝可梦
   caption: 旅馆房间内景：女孩使用回复装置为宝可梦恢复体力等细节，让观者感受到科技如何与人类和宝可梦共存。
 - type: heading
@@ -363,7 +363,7 @@ parallel_items:
   original: Translator’s Notes
   translation: 译者注
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/025.png
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/025.webp
   alt: 初代《宝可梦 红·绿》宝可梦中心室内地图对比
 - original: Pokémon Centers may have originally been conceptualized as hotels. This is supported by the fact that that, in the anime, the centers provide lodging for Pokémon trainers.
   translation: 宝可梦中心最初可能就是按旅馆来构思的。动画中宝可梦中心为训练家提供住宿这一点，也能佐证这种说法。
@@ -382,7 +382,7 @@ parallel_items:
   original: Catching Pokémon
   translation: 捕捉宝可梦
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/028.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/028.webp
   alt: 精灵球（便携式怪兽胶囊）早期设计草图
   caption: 取自精灵球设计文档的宝可梦捕获道具草图，连产品编号等最细微之处都已规划妥当。
 - original: The capsule is opened and closed by a button on the back.
@@ -398,14 +398,14 @@ parallel_items:
 - original: $198.00
   translation: $198.00
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/029.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/029.webp
   alt: 胶囊捕获动画分镜稿（第1页）
 - original: Capsule Capture Animation Storyboard (1)
   translation: 胶囊捕获动画分镜（1）
 - original: A storyboard depicting the sequence of animations covering a Pokémon encounter, using a Pokéball, and capturing a Pokémon. The illustration goes into detail about how Pokémon are caught using Pokéballs.
   translation: 描绘遭遇宝可梦、使用精灵球以及捕获宝可梦一系列动画的分镜图，详细展示了如何用精灵球捕捉宝可梦。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/030.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/030.webp
   alt: 胶囊捕获动画分镜稿（第2页）
 - original: Capsule Capture Animation Storyboard (2)
   translation: 胶囊捕获动画分镜（2）
@@ -432,7 +432,7 @@ parallel_items:
   original: At the Pokémart
   translation: 在宝可梦友好商店
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/034.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/034.webp
   alt: 早期概念图：商店柜台前购买宝可梦的场景
   caption: 这幅图揭示了交换与捕获并非当时获得宝可梦的唯一途径——早期开发中曾存在购买生物的构想。
 - original: “Hey, Mister, I’ll take this one, please.”
@@ -509,16 +509,16 @@ parallel_items:
   translation: 这些取自《宝可梦 红·绿》的开场动画分镜。画面描绘了一只宝可梦背对玩家、另一只宝可梦低头俯视玩家，这是开发者运用田尻智所提“有说服力的氛围”的又一例证。初代重制版《宝可梦 火红·叶绿》的开场动画正是以此场景为基础制作的。
   note: 田尻智是宝可梦的创造者。
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/040.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/040.webp
   alt: 《宝可梦 红·绿》开场动画分镜稿（第1页）
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/041.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/041.webp
   alt: 《宝可梦 红·绿》开场动画分镜稿（第2页）
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/042.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/042.webp
   alt: 《宝可梦 红·绿》开场动画分镜稿（第3页）
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/043.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/043.webp
   alt: 《宝可梦 红·绿》开场动画分镜稿（第4页）
 - type: heading
   level: 3
@@ -537,7 +537,7 @@ parallel_items:
   original: Overworld
   translation: 大地图
 - type: image
-  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/044.jpg
+  image: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/044.webp
   alt: 《胶囊怪兽》时期大地图（关都地区雏形）设计草图
 - type: heading
   level: 3

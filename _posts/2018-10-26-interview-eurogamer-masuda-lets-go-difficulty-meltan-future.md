@@ -15,7 +15,7 @@ original_lang: en
 translation_lang: zh-CN
 display_title: 增田顺一与菜花健作谈《Let's Go!》难度、美录坦与系列未来
 dek: 增田顺一与菜花健作谈《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》的难度设计、大师训练家、美录坦惊喜登场与系列未来。
-hero_image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/kanto_map.jpg
+hero_image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/kanto_map.webp
 toc: true
 toc_sticky: true
 parallel_view: translation
@@ -64,7 +64,7 @@ parallel_items:
   original: '"I''d be really sad to think that for fans, Pokémon is just hatching eggs."'
   translation: “如果对粉丝而言宝可梦就只剩下孵蛋，我会非常难过。”
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.webp
   hidden: true
   alt: 《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》关都地区全景地图插画（横幅裁切版）
   caption: 《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》关都地区全景地图（横幅裁切版）
@@ -87,7 +87,7 @@ parallel_items:
   translation: "而且当年当然只有黑白单色的像素画面，但到了这次的新作，在电视上游玩成了主要方式之一，玩家会近距离欣赏到精致的高清画面。所以我们也希望大家能切身感受到初代质朴的像素画面与如今大电视高清画质之间的鲜明对比。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/kanto_map.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/kanto_map.webp
   alt: 《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》关都地区全景地图插画
   caption: 以明快夏日色调重新绘制的《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》关都地区全景地图（四角绘有急冻鸟、闪电鸟、火焰鸟与超梦）
 - speaker: Eurogamer
@@ -112,7 +112,7 @@ parallel_items:
   translation: "当我们思考如今的孩子平时怎么玩游戏时，脑海里最先浮现的其实是手机游戏——每次只玩很短时间，很快就会在不同游戏之间切换。所以如果一款游戏要花大约两小时才能进入状态，我们担心玩家可能会觉得无聊，转而去玩别的。以前哪怕是玩 Virtual Console 版的原版《宝可梦 皮卡丘》，也往往要花上三四十个小时才能通关或推进到大后期。而在如今游戏选择如此丰富的时代，我们更倾向于把流程做得顺畅好上手，让节奏契合这些年来游玩方式的演变以及当代孩子的游戏习惯。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/riding_arcanine.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/riding_arcanine.webp
   alt: 主角携搭档皮卡丘在华蓝道馆内与道馆馆主小霞对峙的游戏画面
   caption: 在高清 3D 化的华蓝道馆中，主角与搭档皮卡丘面对道馆馆主小霞
 - speaker: 增田顺一
@@ -188,7 +188,7 @@ parallel_items:
   translation: "至于是谁拍板的，当时是 TPCi 的公关团队、Niantic 还有我自己聚在一起讨论的。我们当时一直在思考，怎样让人们第一眼看到美录坦，怎样让它一出场就显得可爱。因为如果呈现方式不对，有些人看到它可能会觉得“哎呀，这宝可梦有点古怪吓人”；但如果让它直接出现在《Pokémon GO》里，活蹦乱跳、自顾自地活动，大家反而会惊呼“咦，这是什么新家伙？！”我们觉得，这就是让美录坦首次面向世界亮相的最佳方式。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/meltan_battle.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/meltan_battle.webp
   alt: 《宝可梦 Let's Go! 皮卡丘》搭档互动界面中站在玩家手掌上的搭档皮卡丘特写画面
   caption: 《宝可梦 Let's Go! 皮卡丘》中可以近距离互动的搭档皮卡丘
 - speaker: Eurogamer

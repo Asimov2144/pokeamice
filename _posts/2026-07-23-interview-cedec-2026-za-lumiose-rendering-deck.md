@@ -39,7 +39,7 @@ source:
   access: CEDiL 免费注册后可下载
   text_is: 幻灯片文字
 original_link: https://cedil.cesa.or.jp/cedil_sessions/view/3366
-hero_image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-01.jpg
+hero_image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-01.webp
 summary: 本场讲座由 GAME FREAK 的前泽圭一、Alfredo Spadafina、赤木达也主讲，介绍《宝可梦传说 Z-A》中以密阿雷市为舞台的都市空间实现方案。内容涵盖实例化绘制与剔除等高效渲染机制、天空与水面及烘焙阴影等景观表现、角色渲染与超级进化表现、PokeRig 的模块化构建与动作重定向举措，以及 Nintendo Switch 2 Edition 的开发适配工作。
 session_abstract: '『Pokémon LEGENDS Z-A』で生まれ変わった"ミアレシティ"。
 
@@ -87,7 +87,7 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-01.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-01.webp
   alt: CEDEC 2026 讲座封面幻灯片：标题“密阿雷市超级进化！？《宝可梦传说 Z-A》的渲染技术”，署名 GAME FREAK 前泽圭一、Alfredo Spadafina、赤木达也
 - original: 'ミアレシティがメガシンカ!?
 
@@ -102,7 +102,7 @@ parallel_items:
 
     株式会社 GAME FREAK ／ 前泽圭一 ／ Alfredo Spadafina ／ 赤木达也'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-02.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-02.webp
   alt: 讲座声明幻灯片：红框内列明宝可梦、Z-A、X·Y、朱·紫等简称对照，并注明画面均摄于开发机
 - original: 'おことわり
 
@@ -145,7 +145,7 @@ parallel_items:
 
     →朱·紫'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-03.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-03.webp
   alt: 《Z-A》简介幻灯片：以密阿雷市俯瞰插图为背景，说明本作从《朱·紫》广阔自然环境转向都市空间
 - original: '- 『ポケットモンスター』シリーズの新たな
 
@@ -168,7 +168,7 @@ parallel_items:
 
     关于《Z-A》'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-04.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-04.webp
   alt: 讲座目录幻灯片：分列都市空间（高效渲染机制、景观表现）、角色（渲染机制、骨骼绑定）及 Nintendo Switch 2 支持三大议题
 - original: '- 都市空間について
 
@@ -203,12 +203,12 @@ parallel_items:
   original: 都市空間を効率的に描画
   translation: 高效渲染都市空间
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-06.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-06.webp
   alt: “地图特征”幻灯片（其一）：密阿雷市街道与庭院的俯瞰实机截图，展现成排重复的欧式建筑群
 - original: マップの特徴 ／ [降り立ちのスクショ]
   translation: 地图特征 ／ [初抵街区截图]
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-07.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-07.webp
   alt: “地图特征”幻灯片（其二）：俯瞰截图上以黄圈标出大量同模型实例、红圈标出被建筑遮挡的区域
 - original: 'マップの特徴 ／ [降り立ちのスクショ]
 
@@ -223,7 +223,7 @@ parallel_items:
 
     - 因属都市空间，被遮挡的渲染物体很多'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-08.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-08.webp
   alt: “地图特征”总结幻灯片：指出 InstancedDraw 与剔除机制是高效渲染的关键，右下角附爆香猴插图
 - original: '- 効率的な描画を行うにはこの点が重要となる
 
@@ -238,7 +238,7 @@ parallel_items:
 
     – 剔除机制 ／ 地图特征'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-09.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-09.webp
   alt: “实例化”幻灯片：密阿雷市商业街实机画面，主角站在路灯、花坛与店铺之间，左下角注明按实例模型种类大量运用 InstancedDraw
 - original: 'インスタンシング
 
@@ -251,7 +251,7 @@ parallel_items:
 
     大量使用 InstancedDraw'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-10.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-10.webp
   alt: “剔除”概览幻灯片：划分视锥剔除（视野外）与遮挡剔除（被遮挡物）两类，右下角附月亮伊布插图
 - original: '- フラスタムカリング
 
@@ -276,7 +276,7 @@ parallel_items:
 
     剔除'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-11.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-11.webp
   alt: “视锥剔除”机制幻灯片：对比独立模型在 CPU 侧执行与实例模型分 CPU 组粒度及 GPU 实例粒度（IndirectDraw）执行的差异
 - original: '- ユニークモデル
 
@@ -303,12 +303,12 @@ parallel_items:
 
     – 在 GPU 侧以实例粒度执行（IndirectDraw） ／ 视锥剔除'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-12.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-12.webp
   alt: “视锥剔除”实机调试俯瞰图：画面中仅保留相机视锥内的密阿雷市街区建筑，视野外区域已被剔除留白
 - original: フラスタムカリング
   translation: 视锥剔除
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-13.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-13.webp
   alt: “遮挡剔除”DepthPrePass 说明幻灯片：灰阶深度缓冲画面上方列出复用阴影贴图网格作遮挡体并控制其不超出渲染网格的要点
 - original: 'オクルージョンカリング
 
@@ -340,7 +340,7 @@ parallel_items:
 - original: オクルージョンカリング
   translation: 遮挡剔除
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-15.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-15.webp
   alt: “遮挡剔除”Hierarchical-Z 金字塔示意图：四幅递减分辨率灰阶深度图演示层级 Z 缓冲 Mipmap 的生成流程
 - original: '- Hierarchical-Z カリング用のミップマップを作成
 
@@ -350,7 +350,7 @@ parallel_items:
 
     遮挡剔除'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-16.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-16.webp
   alt: “遮挡剔除”渲染通道流程图：DepthPrePass 分别接入独立模型 OcclusionQuery 与实例模型 ComputeCulling，再进入 GBuffer 绘制
 - original: '- パス構成
 
@@ -360,7 +360,7 @@ parallel_items:
 
     遮挡剔除 ／ DepthPrePass ／ OcclusionQuery ／ ComputeCulling ／ GBuffer 绘制等 ／ 独立模型 ／ 实例模型'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-17.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-17.webp
   alt: 独立模型遮挡剔除管线图：从四分之一分辨率 Mip 经 AABB 测试与 OcclusionQuery 输出至 GPU Counter 驱动 DrawConditional，无需 CPU 与 GPU 同步
 - original: '- ユニークモデル
 
@@ -386,7 +386,7 @@ parallel_items:
     （无需 CPU 与 GPU 同步）'
   note: OcclusionQuery 是 GPU 查询遮挡的机制；AABB 为轴对齐包围盒。
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-18.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-18.webp
   alt: 实例模型遮挡剔除管线图：从 Hi-Z Mip 经球体测试与 ComputeCulling 输出至 IndirectDraw，并标注 Nintendo Switch 2 上采用 AsyncCompute 执行
 - original: '- インスタンスモデル
 
@@ -404,7 +404,7 @@ parallel_items:
     使用 AsyncCompute 执行'
   note: Hi-Z 为层次 Z 缓冲；AsyncCompute 指异步计算。
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-19.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-19.webp
   alt: 角色遮挡剔除调试截图：密阿雷市街道上一名 NPC 外围包覆留有动作余量的白色线框包围盒
 - original: 'オクルージョンカリング
 
@@ -417,7 +417,7 @@ parallel_items:
 
     使用留有余量的包围体'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-20.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-20.webp
   alt: “点光源剔除”距离淡出示意图：傍晚密阿雷市运河街道与远景棱镜塔画面，沿街排列的暖色路灯随距离逐步淡出
 - original: 'ポイントライトのカリング
 
@@ -427,7 +427,7 @@ parallel_items:
 
     - 点光源随距离淡出'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-21.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-21.webp
   alt: “点光源剔除”模板遮罩对比图：左为红圈标出墙后光源的夜间街景，右为对应生成的黑白模板遮罩轮廓
 - original: 'ポイントライトのカリング
 
@@ -443,7 +443,7 @@ parallel_items:
     – 对隐藏在墙壁后的光源尤为有效'
   note: Stencil 遮罩即模板缓冲遮罩。
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-22.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-22.webp
   alt: “点光源剔除”模板遮罩流程幻灯片：说明分两次批量绘制点光源包围体生成 StencilMask，随后启用模板测试计算光照，配黑白遮罩结果图
 - original: 'ポイントライトのカリング
 
@@ -470,7 +470,7 @@ parallel_items:
   original: 都市空間の景観表現
   translation: 都市空间的景观表现
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-24.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-24.webp
   alt: “天空表现”天球模型对比图：左右并列展示天空着色器驱动下的暖色黄昏天球（左）与深蓝夜空天球（右）
 - original: '空の表現
 
@@ -483,7 +483,7 @@ parallel_items:
 
     - 通过天空着色器实现各种表现'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-25.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-25.webp
   alt: “天空表现”动态时段实机对比图：左侧为晴朗白昼云空下的棱镜塔，右侧为深蓝星空笼罩的夜晚棱镜塔
 - original: '- 動的時間帯や天候に対応
 
@@ -492,7 +492,7 @@ parallel_items:
 
     天空的表现'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-26.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-26.webp
   alt: “天空表现”云层合成示意图：展示 RGB 云纹理乘以灰阶噪声生成自然云团的过程，右侧附相机视线投射至云平面的球面网格示意
 - original: '- 雲表現
 
@@ -513,7 +513,7 @@ parallel_items:
 
     – 进一步叠加噪声 ／ 天空的表现'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-27.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-27.webp
   alt: “天空表现”米氏散射对比幻灯片：并排对比密阿雷市屋顶日落画面在“无米氏散射”（左）与“有米氏散射”（右）下的晚霞光晕差异
 - original: '- Precomputed Atmospheric Scattering (Bruneton08)を参考に
 
@@ -528,7 +528,7 @@ parallel_items:
 
     天空的表现 ／ 无米氏散射 ／ 有米氏散射'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-28.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-28.webp
   alt: “水面表现”实机特写截图：运河水体呈现流向贴图驱动的波纹流动与屏幕空间折射，水中可见游动的鲤鱼王
 - original: '- 水面の描画
 
@@ -548,7 +548,7 @@ parallel_items:
 
     - 屏幕空间折射'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-29.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-29.webp
   alt: “水面表现”反射对比幻灯片：左右对比运河水面开启 SSPR 前（左，无倒影）与开启后（右，清晰映出棱镜塔与沿岸建筑倒影）的差异
 - original: '- 水面の反射
 
@@ -567,7 +567,7 @@ parallel_items:
 
     水面的表现 ／ 无 ／ 有'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-30.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-30.webp
   alt: “水面表现”SSPR 特性幻灯片：归纳无需光线步进、不重绘场景的低成本优势及固定水面高度限制，右下角附呱呱泡蛙插图
 - original: '- SSPRの特徴
 
@@ -594,7 +594,7 @@ parallel_items:
 
     水面的表现'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-31.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-31.webp
   alt: “水面表现”SSPR 条件与课题幻灯片：说明密阿雷市河流与池塘高度各异导致难以满足固定高度限制，右下角附妙喵插图
 - original: '- SSPRの条件
 
@@ -615,7 +615,7 @@ parallel_items:
 
     → 无法满足条件 ／ 水面的表现'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-32.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-32.webp
   alt: “水面表现”三纹理分组规避方案：圆形密阿雷市俯瞰地图以红箭标出各处厘米级水面高度，示意按高度相近程度共用 3 张 SSPR 纹理
 - original: '- 回避策
 
@@ -638,7 +638,7 @@ parallel_items:
 
     – 虽增加处理负载，但仍比 SSR 轻得多 ／ 水面的表现 ／ 高度以 cm 为单位'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-33.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-33.webp
   alt: “水面表现”SSPR 合成管线幻灯片：左侧为黑底半分辨率 SSPR 计算结果，右侧为经水面着色器合成并用周边像素补全缺失倒影后的夜景运河
 - original: '水面の表現
 
@@ -658,7 +658,7 @@ parallel_items:
     无法获取反射的区域以周边像素颜色补全'
   note: SSPR 即屏幕空间平面反射（Screen Space Planar Reflection）。
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-34.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-34.webp
   alt: “阴影”概览幻灯片：白昼密阿雷市广场上主角与菊草叶同框，要点说明近至中景采用 CSM、中至远景采用烘焙阴影
 - original: '影
 
@@ -674,12 +674,12 @@ parallel_items:
     - 中远景用烘焙阴影表现'
   note: CSM 即级联阴影贴图（Cascaded Shadow Maps）。
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-35.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-35.webp
   alt: “阴影”分区示意幻灯片：广场画面以蓝色覆层标出前景“CSM 阴影”区域，以红色覆层标出远景建筑的“烘焙阴影”区域
 - original: 影 ／ CSM影 ／ ベイク影
   translation: 阴影 ／ CSM 阴影 ／ 烘焙阴影
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-36.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-36.webp
   alt: 远景烘焙阴影关闭时的街道实机截图：前景主角与菊草叶站立于广场，远处街道与楼宇立面缺乏阴影层次
   pair: start
   caption: 远景烘焙阴影：关闭（街道视角）
@@ -687,7 +687,7 @@ parallel_items:
   translation: 烘焙阴影（远景） ／ 无烘焙阴影
   hidden: true
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-37.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-37.webp
   alt: 远景烘焙阴影开启时的街道实机截图：同一视角下远处建筑立面与路面增添清晰投射阴影，立体感明显增强
   pair: end
   caption: 远景烘焙阴影：开启（街道视角）
@@ -695,7 +695,7 @@ parallel_items:
   translation: 烘焙阴影（远景） ／ 有烘焙阴影
   hidden: true
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-38.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-38.webp
   alt: 远景烘焙阴影关闭时的密阿雷市俯瞰全景：高空视角下广场、穹顶建筑与远景街区缺少整体建筑投影
   pair: start
   caption: 远景烘焙阴影：关闭（俯瞰视角）
@@ -703,7 +703,7 @@ parallel_items:
   translation: 烘焙阴影（远景） ／ 无烘焙阴影
   hidden: true
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-39.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-39.webp
   alt: 远景烘焙阴影开启时的密阿雷市俯瞰全景：同一高空视角下成排楼宇在街道与广场上投下连贯长影
   pair: end
   caption: 远景烘焙阴影：开启（俯瞰视角）
@@ -711,7 +711,7 @@ parallel_items:
   translation: 烘焙阴影（远景） ／ 有烘焙阴影
   hidden: true
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-40.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-40.webp
   alt: “烘焙阴影（远景）”技术原理幻灯片：列明复用雨水遮蔽用 Y 轴深度离线烘焙 4 个太阳方向、存入 RGBA 纹理动态混合并自 Y 轴投影的方案
 - original: '- ベイク手法
 
@@ -748,12 +748,12 @@ parallel_items:
 
     烘焙阴影（远景）'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-41.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-41.webp
   alt: “烘焙阴影”RGBA 通道烘焙流程图：左侧红色 Y+ 城市深度图生成 4 张圆形方向阴影图，分别写入 R、G、B、A 通道并按时间轴混合
 - original: ベイク影 ／ Y+デプス ／ 影ベイク ／ 4方向ベイク結果 ／ R ／ G ／ B ／ A ／ 時間
   translation: 烘焙阴影 ／ Y+深度 ／ 阴影烘焙 ／ 4方向烘焙结果 ／ R ／ G ／ B ／ A ／ 时间
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-42.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-42.webp
   alt: “烘焙阴影”昼夜分图与棱镜塔除外说明：右侧并列展示白天用与夜晚用圆形烘焙阴影图，注明因月亮轨迹不同而分图且排除棱镜塔阴影
 - original: '- ロワイヤルナイト（夜）
 
@@ -785,7 +785,7 @@ parallel_items:
     – 因其体量过大 ／ 烘焙阴影 ／ （白天用） ／ （夜晚用）'
   note: 登峰战之夜（Royale Night）指《宝可梦传说 Z-A》夜间在密阿雷市开启“ZA登峰战”对战特区的时段。
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-43.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-43.webp
   alt: “烘焙阴影”Y 轴投影伪影说明幻灯片：右侧建筑屋顶红圈标出垂直墙面上的锯齿状投影伪影，左下附黑白阴影像素锯齿特写
 - original: '- Y軸投影によるアーティファクト
 
@@ -807,7 +807,7 @@ parallel_items:
 
     烘焙阴影'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-44.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-44.webp
   alt: “烘焙阴影”工具端滤波方案图：左侧圆形深度图以绿色检测墙壁区域作为遮罩，右侧流程图示意结合周边像素明确阴影并柔化边缘
 - original: '- ベイクツール側でフィルタリングして緩和
 
@@ -821,7 +821,7 @@ parallel_items:
 
     烘焙阴影 ／ 从深度检测墙壁等（绿色） ／ 作为遮罩使用 ／ 滤波处理 ／ 柔化边缘 ／ 结合周边像素明确阴影有无 ＋'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-45.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-45.webp
   alt: “烘焙阴影”滤波前后对比图：同一建筑外墙在“改善前”（左）的锯齿阴影伪影经滤波后在“改善后”（右）变得干净平滑
 - original: '- ベイクツール側でフィルタリングして緩和
 
@@ -831,7 +831,7 @@ parallel_items:
 
     烘焙阴影 ／ 改善前 ／ 改善后'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-46.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-46.webp
   alt: “烘焙阴影”Y 轴投影高度层限制示意：左侧阴影图与右侧实机画面均以红圈标出桥体阴影穿透至下方通道的现象
 - original: '- Y軸投影による制限：高さレイヤーに対応できない
 
@@ -848,7 +848,7 @@ parallel_items:
 
     烘焙阴影 ／ 桥'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-47.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-47.webp
   alt: “路灯表现”夜景实机图集：左右两幅密阿雷市夜间街景展现装饰路灯照亮咖啡馆门面与对战特区入口的氛围
 - original: '- 夜の絵作りに重要な街灯
 
@@ -858,7 +858,7 @@ parallel_items:
 
     路灯表现'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-48.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-48.webp
   alt: “路灯表现”公告板光源幻灯片：夜间街景中以红圈标出路灯灯头的发光光晕，左列公告板、深度淡出与距离淡出要点，左下附红花花叶蒂插图
 - original: '- 光源部分はビルボード
 
@@ -878,7 +878,7 @@ parallel_items:
 
     路灯表现'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-49.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-49.webp
   alt: “路灯表现”聚光灯体积光幻灯片：夜间街道右侧红框标出路灯下方的半透明光锥，说明以半透明圆锥模型近似体积光，左下附花叶蒂插图
 - original: '- スポットライトのボリューム表現
 
@@ -890,7 +890,7 @@ parallel_items:
 
     - 用半透明圆锥模型进行近似表现 ／ 路灯表现'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-50.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-50.webp
   alt: “路灯表现”光锥模型与着色器代码幻灯片：左侧为三维视口中的半透明圆锥光束模型，右侧列出基于法线、顶点距离与深度距离的 Alpha 淡出代码
 - original: '- 法線によるαフェード
 
@@ -915,7 +915,7 @@ parallel_items:
 - original: キャラクターの描画の仕組み ／ （ちょっとだけ）
   translation: 角色渲染机制 ／ （简要介绍）
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-52.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-52.webp
   alt: “角色渲染机制”前向渲染示意幻灯片：三幅不同时段下的路卡利欧画面并排展示主光源与边缘光通过前向计算输入至 Emission 的效果
 - original: '- 背景は全ディファード
 
@@ -930,7 +930,7 @@ parallel_items:
 
     – 主光源成分 ／ – 边缘光表现 ／ 角色渲染机制 ／ 时间段'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-53.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-53.webp
   alt: “角色渲染机制”延迟渲染示意幻灯片：夜间广场中的路卡利欧实机截图与暗景小图，说明全局光照合成及点光源、聚光灯在延迟阶段计算
 - original: 'キャラクターの描画の仕組み
 
@@ -949,7 +949,7 @@ parallel_items:
 
     - 在延迟渲染中计算'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-54.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-54.webp
   alt: “超级进化表现”幻灯片：右侧展示周身泛起彩光波纹的超级耿鬼，左下为彩虹色图加噪声纹理示意 Triplanar 滚动叠加与体型分组参数
 - original: 'メガシンカの表現
 
@@ -980,7 +980,7 @@ parallel_items:
   original: リグの取り組み
   translation: 骨骼绑定的举措
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-56.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-56.webp
   alt: 绑定部分目录幻灯片：列出宝可梦作品制作课题、PokeRig 介绍、课题解决方式、《Z-A》实施内容与今后计划五项议程
 - original: '目次(リグパート)
 
@@ -1009,7 +1009,7 @@ parallel_items:
 
     - 今后的计划'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-57.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-57.webp
   alt: “宝可梦作品制作课题”总览幻灯片：标明“1000 种以上宝可梦 + 人物”的庞大体量，并映射至 PokeRig 三大支柱，左上附妙喵插图
 - original: '総数1000種以上のポケモン+ 人物
 
@@ -1066,7 +1066,7 @@ parallel_items:
 
     动作重定向 ／ 绑定系统整合 ／ 降低学习与运维成本 ／ 分阶段导入'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-58.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-58.webp
   alt: “PokeRig：绑定模块与构建系统”幻灯片：左侧为 Maya 界面的 PokeRig Builder 面板与 T-Pose 女主角绑定视图，右侧为绑定生成流程图
 - original: 'ポケリグ：リグモジュール・ビルドシステム
 
@@ -1081,7 +1081,7 @@ parallel_items:
 
     务必在绑定生成流程内完成全部处理！'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-59.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-59.webp
   alt: “PokeRig：动作重定向”幻灯片：左侧流程图演示快龙动作经重映射与转换场景迁移至喷火龙，右侧为 Maya 动作转换器中两只宝可梦的灰模视口
 - original: 'ポケリグ：モーションリターゲット
 
@@ -1125,7 +1125,7 @@ parallel_items:
 
     - 借由转换场景支持大批量重定向 ／ 动作'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-60.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-60.webp
   alt: “PokeRig 分阶段导入”对照图：对比前作《宝可梦 朱·紫》（仅部分宝可梦导入）与本作《宝可梦传说 Z-A》（扩展至部分宝可梦与人物角色）
 - original: '前作：『ポケットモンスタースカーレット・バイオレット』
 
@@ -1150,12 +1150,12 @@ parallel_items:
 
     支持人物角色是一大重点'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-61.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-61.webp
   alt: “《Z-A》实施内容”架构幻灯片：橙色卡片汇总 PokeRig 面向人物角色扩展的三大方向——角色编辑、人物动作捕捉与旧作动作重定向
 - original: 『Z-A』で取り組んだ内容 ／ キャラクタエディット ／ 過去作からの ／ モーションリターゲット ／ 人物への ／ モーションキャプチャ ／ ポケリグを拡張し ／ 人物キャラクタに対応する
   translation: 《Z-A》中实施的内容 ／ 角色编辑 ／ 旧作动作重定向 ／ 人物动作捕捉 ／ 扩展 PokeRig 以支持人物角色
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-62.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-62.webp
   alt: “应对方针”幻灯片：两张白色要点卡片阐述“不针对宝可梦与人物分别单独适配”与“建立共通工作流与数据流”的原则
 - original: '対応の方針
 
@@ -1180,7 +1180,7 @@ parallel_items:
 
     不分别针对宝可梦与人物的绑定做独立处理。'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-63.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-63.webp
   alt: “角色编辑”多阶段绑定构建幻灯片：左侧 Maya 视口陈列女主角可替换发型、面容、帽饰与外套，右侧流程图示意服装与面部模块合成为单一绑定场景
 - original: 'キャラクタエディット
 
@@ -1200,7 +1200,7 @@ parallel_items:
 
     通过扩展绑定构建系统应对'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-64.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-64.webp
   alt: “人物动作捕捉支持”流程图幻灯片：展示 T-Pose 动捕数据在重映射处理中分支经 HumanIK 输出至控制器，人物共用骨骼因而跳过转换场景
 - original: '人物へのモーションキャプチャ対応
 
@@ -1224,7 +1224,7 @@ parallel_items:
 
     - 输入动捕数据时切换'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-65.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-65.webp
   alt: “旧作动作重定向支持”流程图幻灯片：展示旧作绑定与动作在重映射处理中弥补规格差异后经 HumanIK 转换为 PokeRig 控制器动作
 - original: '過去作からのリターゲット対応
 
@@ -1250,7 +1250,7 @@ parallel_items:
 
     - 每套绑定系统仅有一套人物规格，因此通过专门处理弥补旧作绑定的规格差异 ／ 重映射处理 ／ HumanIK'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-66.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-66.webp
   alt: “今后计划”幻灯片：三项要点规划全宝可梦 PokeRig 化、引入中间结构提升抽象度，以及不依赖绑定结构的动作重定向
 - original: '⚫全ポケモンのポケリグ化
 
@@ -1274,7 +1274,7 @@ parallel_items:
   original: Nintendo Switch 2 対応
   translation: Nintendo Switch 2 支持
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-68.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-68.webp
   alt: Nintendo Switch 2 适配“课题”幻灯片：标注“保密要求”与“品质提升”双标签，概括知情人员有限与版本差异化两大课题，右下带宝可梦 30 周年水印
 - original: '- 情報開示者が限られている
 
@@ -1308,7 +1308,7 @@ parallel_items:
 
     课题 ／ 保密要求 ／ 品质提升'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-69.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-69.webp
   alt: “开发准备”幻灯片（保密要求）：记录独占可上锁会议室、4 人常驻、配设 2 台 LED 投光灯及以 Slack 集中沟通的保密措施
 - original: '- 作業場所として施錠可能な会議室を占有
 
@@ -1335,7 +1335,7 @@ parallel_items:
 
     – 因 Confluence / Jira 管理员中包含未获披露权限的人员（日后解决） ／ 开发准备 ／ 保密要求'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-70.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-70.webp
   alt: “Switch 2 版自动生成”幻灯片（保密要求）：列举转换脚本对 sln/vcxproj 字符串替换、配置 Switch 2 库、替换系统纹理与 gitignore 防误推要点
 - original: '- Switch 版のソリューションをSwitch 2 版に
 
@@ -1372,7 +1372,7 @@ parallel_items:
 
     保密要求'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-71.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-71.webp
   alt: “源代码管理与构建”幻灯片（保密要求）：列出基于 Switch 版新建并解除 Fork 关系的验证用 GitLab 项目，以及专用 IncrediBuild 构建组
 - original: '- GitLab プロジェクト（検証用）
 
@@ -1399,7 +1399,7 @@ parallel_items:
 
     源代码管理与构建 ／ 保密要求'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-72.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-72.webp
   alt: “CI/CD 环境建设”幻灯片（保密要求）：说明双套 Jenkins 环境、p4 protect 隔离工作区，以及每日基于 Switch 版生成高分辨率 Switch 2 版的流水线
 - original: '- Jenkins 環境を二重化
 
@@ -1431,7 +1431,7 @@ parallel_items:
 
     – 纹理保持高分辨率 ／ CI/CD 环境建设 ／ 保密要求'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-73.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-73.webp
   alt: “纹理分辨率分支”幻灯片（品质提升）：对比母版高分辨率纹理在 Switch 版转换时降分辨率、在 Switch 2 版通过参数分支原样输出的策略
 - original: '- テクスチャのマスターデータは高解像度
 
@@ -1450,7 +1450,7 @@ parallel_items:
 
     - Switch 2 版则通过参数分支按原分辨率直接转换 ／ 纹理分辨率分支 ／ 品质提升'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-74.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-74.webp
   alt: “60 fps 支持”幻灯片（品质提升）：列举跑通 60 fps 后逐一修复的 4 个 Bug——爬梯登顶掉落、UI 列表光标打滑、消息音效连播两次与投球一投减两颗
 - original: '- 試してみたら、そこそこ動いた
 
@@ -1487,7 +1487,7 @@ parallel_items:
 
     60 fps 支持 ／ 品质提升'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-75.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-75.webp
   alt: Nintendo Switch 版 DLSS 关闭实机截图：密阿雷市公园广场画面及右上角黄框放大特写，远处建筑栏杆与树叶边缘呈现较明显锯齿
   pair: start
   caption: DLSS 关闭（Nintendo Switch）
@@ -1501,7 +1501,7 @@ parallel_items:
     品质提升'
   hidden: true
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-76.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-76.webp
   alt: Nintendo Switch 2 版 DLSS 开启实机截图：同一公园广场视角及右上角黄框放大特写，建筑栏杆线条与植被轮廓明显更清晰锐利
   pair: end
   caption: DLSS 开启（Nintendo Switch 2）
@@ -1515,7 +1515,7 @@ parallel_items:
     品质提升'
   hidden: true
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-77.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-77.webp
   alt: Nintendo Switch 版 SSAO 关闭实机截图：欧式建筑拱门与庭院角落缺乏环境光遮蔽，墙角与门洞过渡显得较为平淡
   pair: start
   caption: SSAO 关闭（Nintendo Switch）
@@ -1529,7 +1529,7 @@ parallel_items:
     品质提升'
   hidden: true
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-78.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-78.webp
   alt: Nintendo Switch 2 版 SSAO 开启实机截图：同一拱门与庭院视角在开启 SSAO 后，墙角、门廊凹槽及花盆底部呈现自然柔和的接触阴影
   pair: end
   caption: SSAO 开启（Nintendo Switch 2）
@@ -1547,7 +1547,7 @@ parallel_items:
   original: まとめ
   translation: 总结
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-80.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-80.webp
   alt: 讲座“总结”幻灯片：回顾都市空间高效渲染与景观表现、角色渲染与骨骼绑定以及 Nintendo Switch 2 支持四大板块
 - original: '- 都市空間について
 
@@ -1578,6 +1578,6 @@ parallel_items:
 
     总结'
 - type: image
-  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-81.jpg
+  image: /assets/img/interviews/2026-07-23-interview-cedec-2026-za-lumiose-rendering-deck/slide-81.webp
   alt: 致谢尾页幻灯片“非常感谢各位聆听！”：中央配《宝可梦传说 Z-A》昼夜斜分主视觉图（男女主角、菊草叶、暖暖猪、小锯鳄、比雕与宝石海星等），左下附版权声明
 ---

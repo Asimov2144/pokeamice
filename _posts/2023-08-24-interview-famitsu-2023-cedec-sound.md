@@ -34,7 +34,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://www.famitsu.com/news/202308/24314405.html
-hero_image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/004.jpg
+hero_image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/004.webp
 summary: CEDEC 2023 演讲报道：一之濑刚、北村一树、岩本翔回顾《宝可梦》系列环境叫声从《红宝石·蓝宝石》到《朱·紫》的演进，详解如何在没有鸟虫等现实动物的世界中用宝可梦叫声构建自然环境音，以及点云自动配置与调试效率化方案。
 entities:
   people:
@@ -66,20 +66,20 @@ parallel_items:
 - original: 登壇したのは、『ポケットモンスター 金・銀』からシリーズのサウンドデザイナーとして活躍する一之瀬剛氏（ゲームフリーク）、『ポケットモンスター』シリーズのみならず多くのゲームサウンドに携わってきた北村一樹氏（コネクテコ）、そして『Pokémon LEGENDS アルセウス』や『ポケットモンスター スカーレット・バイオレット』のサウンド制作に関わった岩本翔氏（フリーランス）の3名。
   translation: 登台演讲的有三位开发者：自《宝可梦 金·银》起便担任系列音效设计师的一之濑刚（GAME FREAK）、除《宝可梦》系列外还参与众多游戏音效制作的北村一树（CONNECTECHO），以及参与《宝可梦传说 阿尔宙斯》与《宝可梦 朱·紫》音效开发的岩本翔（自由职业者）。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/001.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/001.webp
   alt: 讲师自我介绍幻灯片：GAME FREAK 一之濑刚履历（1993 年入社，参与《宝可梦 金·银》至历代正作与《阿尔宙斯》等）
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/002.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/002.webp
   alt: 讲师自我介绍幻灯片：CONNECTECHO 代表董事北村一树履历及过往 CEDEC 演讲记录
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/003.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/003.webp
   alt: 讲师自我介绍幻灯片：自由职业音效程序员岩本翔履历（参与《宝可梦传说 阿尔宙斯》与《宝可梦 朱·紫》）
 - original: 発表は“1.環境鳴き声”、“2.環境音”、“3.効率化・最適化”の3項目に沿って行われ、『ポケットモンスター』シリーズにおける環境音の進化が語られた。
   translation: 演讲围绕“1. 环境叫声”“2. 环境音”“3. 效率化·最优化”三大板块展开，系统回顾了《宝可梦》系列环境音的演进历程。
 - original: 開発者目線に限らず、ユーザーから見ても興味深い話が披露されているので、ぜひ最後まで目を通してほしい。
   translation: 分享内容不仅对开发者颇具启发，从玩家视角来看同样趣味盎然，推荐大家读到最后。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/004.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/004.webp
   alt: 讲座议程幻灯片：呆火鳄、新叶喵与润水鸭图标并列“1. 环境叫声”“2. 环境音”“3. 效率化·最优化”三大章节
 - type: heading
   level: 2
@@ -90,23 +90,23 @@ parallel_items:
 - original: シリーズで初めて環境鳴き声が取り入れられたのは、『ポケットモンスター ルビー・サファイア』（2002年／GBA）でのこと。当時はエンカウントテーブル、その場に出現するポケモンのリストからランダムに選ばれたものの鳴き声を再生するというシンプルなものだった。1体につき1種類の鳴き声しかなかったため、どのポケモンが鳴いているかの判別は簡単な一方で、情緒感のある環境音には聞こえなかった、と一之瀬氏は語っている。
   translation: 系列首次引入环境叫声是在《宝可梦 红宝石·蓝宝石》（2002年／GBA）。当时的机制十分简洁：从该区域的遭遇表（出现宝可梦列表）中随机挑选一只播放其叫声。一之濑回忆道，由于每只宝可梦只有一种叫声，虽然很容易分辨是谁在叫，却听不出富有自然氛围感的环境音韵味。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/005.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/005.webp
   alt: 讲座幻灯片“环境叫声的历史（《红宝石·蓝宝石》）”：以 GBA 地图画面示意从遭遇表随机播放图鉴叫声
   caption: 当时环境叫声所用的音频与对战出场时的叫声完全相同。
 - original: 『ポケットモンスター サン・ムーン』（2016年）はニンテンドー3DSの表現力で自然の豊かさを出すことがテーマになっており、環境鳴き声もバトルと同じものではなく、専用の鳴き声を作成されるといった進化を見せている。
   translation: 到了《宝可梦 太阳·月亮》（2016年），游戏以借助任天堂 3DS 的表现力展现丰饶自然为主题，环境叫声也不再直接套用对战音频，而是进化为专门制作环境专用叫声。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/006.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/006.webp
   alt: 讲座幻灯片“环境叫声的历史（《太阳·月亮》）”：说明“1 只仅 1 种叫声缺乏氛围感”，在《太阳·月亮》地鼠隧道与花田引入场景专用环境叫声
 - original: その後シリーズはさらに進化を遂げ、『ポケットモンスター ソード・シールド』（2019年／Switch）ではカメラも固定ではなくなり、マップもより広大になっていった。それに合わせて環境音も進化させていかなければというタイミングで一之瀬は北村氏に出会い、次世代の環境音制作が始まる。
   translation: 此后系列持续进化，到了《宝可梦 剑·盾》（2019年／Switch），镜头不再固定，地图也变得更加辽阔。正值环境音亟需同步升级的节点，一之濑结识了北村，次世代环境音的研发就此拉开序幕。
 - original: 北村氏は『ポケットモンスター ソード・シールド』から『ポケットモンスター スカーレット・バイオレット』までの音響空間で、“生物がポケモンしか存在しない自然環境音をリアルに表現する”ことを目標にした。リアルな空間でポケモンの鳴き声はどのように聞こえるのか、それを調べるために北村氏は実際に山へと足を運ぶ。
   translation: 从《宝可梦 剑·盾》到《宝可梦 朱·紫》，北村为音响空间定下了“真实表现只有宝可梦存在的自然环境音”的目标。为了探究宝可梦叫声在真实空间中究竟会呈现何种听感，北村亲自走进了山林。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/007.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/007.webp
   alt: 讲座幻灯片“宝可梦环境叫声（出发去山里）”：提出“空间中宝可梦叫声实际听起来如何”的疑问并决定进山调研
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/008.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/008.webp
   alt: 讲座幻灯片“宝可梦环境叫声（山林实录）”：音响录音团队在横须贺山林中架设话筒与电脑进行实地录音的现场照
   caption: 为了解开真实环境音的奥秘，录音团队深入山林之中……
 - original: 横須賀の山奥にある公園に出向き実際の自然環境音を収録したわけだが、ここで行われたのはそれだけではない。5センチ程度の小型スピーカーを草むらなどに配置し、そこからポケモンの鳴き声を再生することで、リアルな環境音のなかで鳴き声がどのように聞こえるかを調べたのだ。
@@ -116,17 +116,17 @@ parallel_items:
 - original: そして「それならば電子音で作っているポケモンの鳴き声も、草木の回折（音波が障害物を回り込むこと）や遮蔽をシミュレートすればリアルになるのでは」という着想を得ていく。
   translation: 由此他灵光一闪：“既然如此，用电子音制作的宝可梦叫声，只要模拟出草木造成的衍射（声波绕过障碍物传播）与遮蔽效果，不就能变得无比真实吗？”
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/009.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/009.webp
   alt: 讲座幻灯片“山林实录的发现（其一）”：指出录音虽品质极高却会混入真实鸟虫声，并发现自然界虫鸣接近合成器电子音
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/010.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/010.webp
   alt: 讲座幻灯片“山林实录的发现（其二）”：提出模拟空间混响与草木衍射、遮蔽即可让宝可梦叫声变得真实，附帕路奇亚插图
 - original: その後、北村氏は社内のスタジオでスピーカーを約4メートル間隔にランダムな向きで配置し、さらに約4メートルの高さにマイクの指向性を天井に向けて鳴き声の収録を行った。これにより、床や壁を反射した音が収録でき、よりリアルな聞こえかたにでの収録に成功したという。なお、ビデオテープをほぐす音で草むらの音を演出するといった手法も試したようだが、そちらはやや過剰になっていたため不採用になったそうだ。
   translation: 随后，北村在公司录音棚内以约 4 米间距、随机朝向摆放扬声器，并将麦克风架设在约 4 米高处、指向性朝向天花板来收录叫声。这样便能拾取经地面与墙面反射后的空间声响，成功录得更真实的听感。此外，他们还尝试过用搓揉录像带磁带的声音来模拟草丛声，但因效果略显刻意而未获采用。
 - original: 『ポケットモンスター ソード・シールド』では昼と夜、そしてウールーがいるエリアの昼用アセットを作成し、それらを上記の方法で再録音したものを環境鳴き声として利用。これにより過去の作品よりも臨場感のある音が生まれたが、容量の関係もありステージごとの差分を用意することはできなかった。
   translation: 在《宝可梦 剑·盾》中，团队准备了白天通用、夜晚通用以及毛辫羊栖息区域的白天专用素材，经上述方法重放拾音（Re-amp）后作为环境叫声使用。虽然由此获得了超越前作的临场感，但受容量限制，尚无法为各个区域单独准备差异版本。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/011.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/011.webp
   alt: 讲座幻灯片“空间重录实验成果”：总结“重放拾音叫声 + 基础环境音 = 听感自然”，附《宝可梦 剑·盾》主角与轰擂金刚猩插图
 - original: 続く『Pokémon LEGENDS アルセウス』（2022年／Switch）では、登場する全ポケモンの鳴き声を、各バリエーションについて遠距離、中距離、近距離のタイプに分けて用意することで、ステージごとの差異も含めた高いクオリティを実現する。しかしアセット数が膨大になってしまうため、登場するポケモンの数が多い完全新作ではこの手法を使うことができなかった。
   translation: 随后的《宝可梦传说 阿尔宙斯》（2022年／Switch）为登场的所有宝可梦的每种叫声变体均准备了远、中、近距离三个版本，借此实现了涵盖区域差异的高品质声景。但由于音频素材体量过于庞大，这套方案无法直接照搬到登场宝可梦数量众多的完全新作中。
@@ -134,7 +134,7 @@ parallel_items:
   translation: 因此到了《宝可梦 朱·紫》（2022年／Switch），团队不再按距离拆分音频素材，而是改用音频中间件 Wwise 的实时效果器来营造距离感，成功攻克了素材数量膨胀的难题。
   note: Wwise 是 Audiokinetic 公司开发的游戏音频中间件。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/012.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/012.webp
   alt: 讲座幻灯片“《朱·紫》的环境叫声方案”：说明在 Wwise 中为基础叫声叠加效果营造距离感，并按刷新点抽选结合习性播放
 - type: heading
   level: 2
@@ -148,14 +148,14 @@ parallel_items:
   translation: 北村向曾参与制作《宝可梦 红·绿》音效的增田顺一与一之濑请教，并列举了两人话语中尤其令他印象深刻的两句：“有创作巧思介入其中很重要”，以及“做成那样的声音后，玩家会不会开心很重要”。
   note: 增田顺一是 GAME FREAK 的作曲家与游戏设计师，长期主导《宝可梦》系列的音乐与开发工作。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/013.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/013.webp
   alt: 讲座幻灯片“增田顺一与一之濑刚的寄语”：引用“宝可梦不是动物而是不可思议的生物”“有创作巧思介入与让玩家开心很重要”等五句话，附银伴战兽插图
 - original: そこで北村氏は、改めてボイス作りにおける4つの方針を固める。
   translation: 于是，北村重新确立了叫声制作的四项方针。
 - original: まずはボイスのバリエーションを増やし、ポケモンの表現力を上げること。つぎに、オリジナルのニュアンスを残しつつバリエーションを増やすこと。そして、大量のアセットを効率的に生成し、初代から最新作までを同じようなフローワークで作れるようにする、ということだ。
   translation: 首先是丰富叫声变体、提升宝可梦的表现力；其次是在保留原始韵味的前提下拓展变化；此外还要高效生成海量素材，并让从初代到最新作的叫声都能沿用同一套工作流来制作。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/014.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/014.webp
   alt: 讲座幻灯片“我们的目标”：列举增加叫声变体、保留原始韵味、高效批量生成与统一全世代工作流四项原则
 - original: そこで白羽の矢が立ったのがゲーム効果音生成ツールのGameSynth（ゲームシンセ）などを提供しているtsugiだ。同社の技術協力のもと、GameSynthをベースにした開発が進められ、線形を描くストロークや人間の声を使ってオリジナルのボイスを変調させ、さらにその処理をバッチ機能で一括処理できるツール“PokeSynth（ポケシンセ）”が開発されることとなる。
   translation: 由此受到青睐的，是开发游戏程序化音效工具 GameSynth 的 Tsugi 公司。在对方的技术协助下，团队基于 GameSynth 推进定制研发，打造出专用工具“PokeSynth”——不仅能用鼠标绘制曲线笔触或导入人声来调制原始叫声，还支持通过批处理功能一键批量生成。
@@ -163,10 +163,10 @@ parallel_items:
 - original: これにより、限られた鳴き声から自由にバリュエーションが生成できるようになり、カットシーンに専用のボイスを用意することでポケモンの感情表現も可能になった。実際、『ポケットモンスター スカーレット・バイオレット』のミライドンやコライドンのカットシーン中の鳴き声は、その場面専用のものが使用されているという。
   translation: 借助这一工具，团队得以从有限的原始叫声中自由衍生出丰富变体，还能为过场动画量身定制专用叫声来传达宝可梦的情感。实际上，《宝可梦 朱·紫》中密勒顿与故勒顿在过场动画里的叫声，便都是针对具体场景专门制作的。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/015.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/015.webp
   alt: 讲座幻灯片“PokeSynth 工具界面（曲线调制）”：展示以皮卡丘叫声为素材，在中央控制区手绘上扬线条实时调制音调的界面
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/016.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/016.webp
   alt: 讲座幻灯片“PokeSynth 工具界面（人声输入）”：展示载入人声波形对皮卡丘叫声施加节奏与强弱调制的界面
   caption: 现场演示了根据画面中央控制区绘制的线条形状改变叫声，以及导入人声来调整强弱变化的效果，还可对多条叫声批量执行同一处理。
 - type: heading
@@ -180,11 +180,11 @@ parallel_items:
 - original: モンスターボールが届く範囲の30メートルまでを近距離、モデルのカリング（簡易表示）が始まる70メートルまでの範囲を中距離、それ以降を遠距離と定義しており、近距離では各ポケモンのアニメーションに仕込まれた鳴き声が聞こえるようになっていたとのことだ。
   translation: 精灵球投掷可达的 30 米以内被定义为近距离，模型开始剔除与简化显示（Culling）的 70 米以内为中距离，更远处则为远距离；近距离内玩家听到的正是绑定在各宝可梦动作动画里的叫声。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/017.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/017.webp
   alt: 讲座幻灯片“《阿尔宙斯》环境叫声判定图”：图示以主角为中心划分为前后左右 4 区、中远距离共 8 个独立判定点向左右声源抽选播放的机制
   caption: 以主角为中心划分前后左右 4 个区域进行判定，分别在中距离与远距离抽选并播放对应宝可梦的叫声。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/018.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/018.webp
   alt: 讲座幻灯片“《阿尔宙斯》距离区间定义”：在洗翠野外画面上标示 0–30 米近距离、30–70 米中距离、70–200 米远距离及 200 米以上探测外区域
 - original: これにより訪れる場所ごとに異なる鳴き声が聞こえるようにはなったものの「あくまでランダムに鳴き声を鳴らすに留まり、天候や時間帯と結びついた生態については表現しきれなかった」と北村氏は語る。それを受け、『ポケットモンスター スカーレット・バイオレット』ではそのポケモンが活動するであろう場所や時間帯、天候などを定義することで環境鳴き声をコントロールすることになる。
   translation: 北村表示，尽管由此实现了不同地点响起不同叫声，但“终究停留在随机播放层面，未能充分体现与天气、时间段相连的生态习性”。有鉴于此，《宝可梦 朱·紫》转而通过定义每种宝可梦可能活动的地点、时间段与天气等条件来统筹控制环境叫声。
@@ -192,20 +192,20 @@ parallel_items:
   translation: 为此必须先弄清现实自然界究竟能听到什么声音，调研舞台于是再度回到真实的山林。团队在山中从早到晚追踪声景变化，还专程前往东武动物公园观察各类动物的鸣叫习惯。
   note: 东武动物公园是位于日本埼玉县宫代町的综合动物园。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/019.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/019.webp
   alt: 讲座幻灯片“山林全天音频调研”：在林间架设防风毛套话筒从早到晚记录真实自然声景的两张现场照片
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/020.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/020.webp
   alt: 讲座幻灯片“动物园实地采风”：在东武动物公园近距离观察猎豹与火烈鸟等动物鸣叫习性的两张现场照片
 - original: 観察の結果、まず時間帯による変化としては、夜は虫の鳴き声が中心であり、朝を迎えると鳥の声が混ざりはじめ、日が昇るにつれて鳥の鳴き声の割合が高くなっていくことが判明。また、動物園での観察からは体が小さければ小さいほど鳴く頻度が高い、哺乳類は一定の大きさを超えると鼻を鳴らすなどの鳴きかたも増えてくる、といったことがわかったという。
   translation: 观察发现，在时间段变化上，夜间以虫鸣为主，清晨开始混入鸟声，随着日照升高鸟鸣比例逐渐占优；动物园的观察则表明，体型越小鸣叫频率越高，而哺乳动物超过一定体型后，哼鼻之类的发声方式也会随之增多。
 - original: ここから、北村氏はバトルで使われるタイプとは別に、鳴きかたに応じたポケモンのタイプ分けを行った。鳥ポケモン系、虫ポケモン系、大型、小型、夜行型……といった分類を行うことで時間帯などに沿った環境鳴き声を鳴らそうという取り組みだ。
   translation: 基于这些观察，北村在对战属性之外另行建立了按鸣叫方式划分的宝可梦分类体系——如鸟类宝可梦系、虫类宝可梦系、大型、小型、夜行型等——借此驱动贴合时间段等规律的环境叫声。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/021.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/021.webp
   alt: 讲座幻灯片“实地观察结论”：总结昼夜鸟虫鸣叫比例演变，以及体型越小鸣叫越频密、大型哺乳动物另有发声特征的规律
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/022.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/022.webp
   alt: 讲座幻灯片“《朱·紫》叫声系统概要”：列出鸟类系、虫类系、大型宝可梦系等“鸣叫方式分类”，及链（呼应）与序列（节奏模式）双层结构
 - original: また、自然界では動物どうしのコール＆レスポンスなども観測されたため、それも表現できないか、という話が持ち上がる。
   translation: 此外，团队在自然界中还观察到动物之间一唱一和的鸣叫呼应（Call & Response），于是萌生了将其引入游戏的想法。
@@ -213,25 +213,25 @@ parallel_items:
   translation: 要实现更丰富的声景表现，就不能仅靠随机播放，而需要一定的节奏模式与序列。岩本坦言，自己起初也曾考虑在 Wwise 中搭建叫声音序器，但单靠 Wwise 难以做出足够完善的效果。
   note: Wwise 是音频中间件，常用于游戏音效与互动音乐的集成及播放控制。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/023.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/023.webp
   alt: 讲座幻灯片“能否用 Wwise 搭建叫声音序器”：展示 Wwise Sequence Container 与 Event Delay 界面，说明上千种 Switch 难以仅靠 Wwise 维护
 - original: そこで岩本氏は虫系、鳥系といった種類に応じた鳴きかたの特徴を表すようなシーケンスを定義した。
   translation: 于是，岩本针对虫系、鸟系等不同类别分别定义了体现其鸣叫特征的序列（Sequence）。
 - original: 一連の鳴き声に起点や鳴き声に含める感情、そして固定値+ランダム値のインターバルを設定され、同じシーケンスにも揺らぎが生まれるようになった。そのシーケンスどうしをつなげるチェインを作成することで、鳴き声に反応して鳴き声を返す、コール＆レスポンスを再現したという。
   translation: 在一连串叫声中，通过设定起点、情感类别以及“固定值 + 随机值”的间隔，让同一序列也能产生自然起伏；再将不同序列串联为“链（Chain）”，便再现了此起彼伏的鸣叫呼应（Call & Response）。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/024.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/024.webp
   alt: 讲座幻灯片“用叫声音序器构建‘乐句’”：附参数表展示按虫系、鸟系等特征定义序列起点、情感类别与固定加随机间隔的结构
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/025.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/025.webp
   alt: 讲座幻灯片“用叫声链构建‘呼应’”：附概率分布表展示将多个序列串联实现宝可梦间一唱一和呼应的链式配置
 - original: 鳴きかたのタイプ分けや時間帯、エリアに合わせた鳴き声が聞こえるようになったことで、環境音としてのクオリティはさらに高いものとなった。『ポケットモンスター スカーレット・バイオレット』では、プレイヤーキャラクターを中心にした半径約100メートルの範囲でポケモンを抽選し、鳴きかたのタイプごとに違ったシーケンスを出すことで、いまプレイヤーが歩いている環境に合わせた鳴き声が聞こえるようになっているという。
   translation: 结合鸣叫分类、时间段与地域条件后，环境叫声的品质迈上了新台阶。在《宝可梦 朱·紫》中，系统会以主角为中心在半径约 100 米范围内抽选宝可梦，并按鸣叫类别驱动对应序列，确保玩家随时听到与脚下环境相吻合的生态声景。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/026.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/026.webp
   alt: 讲座实机调试画面“白天环境叫声时间轴”：帕底亚白昼野外场景中 EnvPokeVoice 调试面板显示鸟类系叫声密集触发
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/027.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/027.webp
   alt: 讲座实机调试画面“夜晚环境叫声时间轴”：帕底亚夜晚野外场景中 EnvPokeVoice 调试面板显示虫类系与其他类别叫声显著增加
   caption: 可以看出，白天（前图）以鸟类宝可梦系叫声居多，而夜晚（本图）则转为虫系及其他分类的叫声增多。
 - type: heading
@@ -245,54 +245,54 @@ parallel_items:
 - original: マスで区切られていたグリッド表現から滑らかな3D表現に変化した『ポケットモンスター サン・ムーン』ではさらに細かな環境音の設定が行われたが、いずれにしても手作業でサウンドを配置しており、マップが変更されるたびに手作業で修正するなど、作業コストも大きかったという。
   translation: 从方格地图迈向流畅 3D 表现的《宝可梦 太阳·月亮》进一步细化了环境音设定，但无论哪一作都依赖手工配置声源，每逢地图微调就得人工返工，人力成本居高不下。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/028.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/028.webp
   alt: 讲座幻灯片“环境音的历史（《心金·魂银》）”：以 DS 画面与铃铛小径截图回顾系列首次正式引入环境音与脚步声
 - original: 『ポケットモンスター ソード・シールド』以降はより広大なフィールドになることもあり環境音制作の進化や作業の効率化は避けられない課題だった。
   translation: 《宝可梦 剑·盾》之后场景愈发辽阔，推进环境音演进与制作流程效率化成为势在必行的课题。
 - original: 『ポケットモンスター』シリーズのリアリティを構成するのは、ポケモンの環境鳴き声やフィールドのテーマに沿った環境音、絵としては表現されない、洞窟で滴る水の音といった画面外の音など、サウンドの構成要素は多岐に渡る。ただでさえ広いフィールドにこれだけの要素を手作業で配置する、というのは想像するだけで途方もない話だ。
   translation: 构筑《宝可梦》世界真实感的声音要素林林总总，包括宝可梦环境叫声、贴合区域主题的环境音，以及画面里并未画出却真实可感的洞窟滴水声等画外音。要在如此广袤的场景中逐一手动布置这些声源，光是想想便是一项浩大工程。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/029.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/029.webp
   alt: 讲座幻灯片“宝可梦与人类共存世界的真实感”：列出环境叫声、场景氛围音、画外音、旅途感定点音与天气环境音五大构成要素
 - original: そこで環境音の自動配置が実施されその方法も進化していくこととなる。
   translation: 于是，团队开始推进环境音的自动配置，相关技术也随之不断迭代。
 - original: まず『Pokémon LEGENDS アルセウス』では、球体やボックス型のエリアを使い、エリアに入ったら発音する、エリアに近づくと発音するといった仕組みが試された。この手法はある程度の範囲をカバーできるとはいえ、やはり配置コストは高く、地形の変化や川のように複雑な地形をカバーしきれないという問題があった。
   translation: 首先在《宝可梦传说 阿尔宙斯》中，团队尝试使用球体或盒状区域，实现“进入区域即发声”与“靠近区域即发声”两种机制。该方法虽能覆盖一定范围，但配置成本依然偏高，且难以契合地形变化或蜿蜒河流等复杂地貌。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/030.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/030.webp
   alt: 讲座幻灯片“基于基础几何体的发声方式（《阿尔宙斯》）”：图示球体、盒体等区域进入发声与靠近外缘发声两种模式及其配置成本高、难贴合河流等局限
 - original: 『ポケットモンスター スカーレット・バイオレット』では、Wwiseの機能を利用し、点群データ（一座標）を使って環境音配置の自動化が行われている。プレイヤーの可聴範囲にある点群をWwiseに送り、発音すべき点が1個以上あれば音を出し、0個になれば音を停止させるという仕組みだ。
   translation: 到了《宝可梦 朱·紫》，团队利用 Wwise 的功能，基于点云数据（单点坐标集合）实现了环境音自动配置：系统将玩家可听范围内的点云发送给 Wwise，只要待发声点数不少于 1 个即播放声音，归零时则自动停止。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/031.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/031.webp
   alt: 讲座幻灯片“基于点云数据的发声方式（《朱·紫》）”：说明利用 Wwise MultiPosition（MultiDirection）类型，多坐标共用单声道实现环境音自动配置
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/032.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/032.webp
   alt: 讲座幻灯片“EnvSound 系统机制”：概括接收发声点云候选列表、将可听范围内点云发送至 Wwise 并依点数自动启停声音的流程
 - original: ここで問題になるのは、Wwiseに送る点群の候補をどう集めるか、というポイント。環境音として大きいのは、草の音、水の音、そして木が出す音だ。草については音がどこから聞こえるか、よりも音から伝わる密度感が重要であり、逆に川などが出す水の音はどの方向から聞こえるかが重要になる。木については、シンプルに見えている場所から聞こえる定位感が重要だ。
   translation: 接下来的关键在于如何采集发送给 Wwise 的候选点云。环境音的三大主力是草声、水声与树声：对于草地，比起具体声源方向，整体传达出的密度感更为重要；河流等水声则重在清晰的方位感；至于树木，单纯让声音从肉眼可见的位置传来、确保精准定位感最为关键。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/033.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/033.webp
   alt: 讲座幻灯片“各类环境音点云的听感需求”：列出“草：密度感”“水：方位感”“木：定位感”三大环境音分类原则
   caption: 演讲时，岩本先用“在《宝可梦》里说完‘草’和‘水’，下一个大家肯定知道吧”引导听众联想到火属性，再揭晓第三项其实是“树的声音”，引得全场发笑。
 - original: このうち、木についてはオブジェクト自体が位置情報を持っているため、近づくと自動的に発音点に追加されるよう設定をするだけで対応できたという。水の音に関してはテクニカルアーティストの協力により、自動判定が実現した。自動判定により、水と陸地の境目を5メートルごとにプロットし、さらに川、海、湖のいずれかなのかも判別されるようになったとのこと。
   translation: 其中，树木对象本身已具备坐标信息，只需设定靠近时自动加入发声点即可解决；水声则在技术美术（TA）的协助下实现了自动判定——沿水陆交界每隔 5 米自动布点，同时辨别其属于河流、海洋还是湖泊。
   note: 技术美术（Technical Artist，简称 TA）：游戏开发中衔接技术与美术管线的专业岗位。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/034.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/034.webp
   alt: 讲座幻灯片“树木音源自动配置”：附帕底亚树林调试视图，说明树木物体自带坐标信息、只需挂载 EnvSoundComponent 即可自动注册发声点
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/035.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/035.webp
   alt: 讲座幻灯片“水体环境音自动配置”：附帕底亚全图水陆边界点云图，说明由技术美术借助 Houdini 每隔 5 米布点并区分河、海、湖（瀑布手动配置）
   caption: 此外，瀑布的水声作为特例采用了手动配置。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/036.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/036.webp
   alt: 讲座幻灯片“水体音源自动配置实机视图”：展示河岸沿线自动生成的蓝色水声发声点云调试画面
   caption: 得益于河流与海洋的自动判别，顺着河流走向海边时，水声也会随之自然过渡。
 - original: 最後に残されたのが草の音だが、草は木のように位置情報を持っているわけでもなく、生えている範囲が広大なだけに水のように自動生成をするわけにもいかなかった。そこで、プレイヤーキャラクターを中心としてグリッド上に草地の情報を収集し、配置された草の情報に応じて音を出すという対応がなされた。
   translation: 最后剩下的草声最为棘手：草既不像树木那样自带对象坐标，又因分布面积过于辽阔而无法像水体那样预先生成点云。为此，团队改为以主角为中心按网格实时采集周围草地信息，再依据分布密度触发对应声响。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/037.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/037.webp
   alt: 讲座幻灯片“草地音源自动配置”：图示以听者为中心在网格内采集草地候选点、分帧控制负载并设宽于加载范围的卸载缓冲区
 - original: これらの自動判定により、オープンワールドとなった作品でも効率的に環境音を発生させることができ、よりリアリティのある世界を作ることができたというわけだ。
   translation: 依托这套自动判定体系，即便在广袤的开放世界作品中也能高效部署环境音，从而塑造出更具真实感的帕底亚世界。
@@ -304,35 +304,35 @@ parallel_items:
   translation: 最后的“效率化·最优化”板块介绍了开发团队自研的音效调试工具。岩本曾尝试仅靠 Wwise Profiler 完成调试，但发现它无法覆盖全部需求，尤其缺乏在游戏画面内直接叠加显示调试信息的关键效率功能。为此，团队引入了 Gizmo、Objects、BGMManager 与 History 四款专用调试器。
   note: 岩本：指本场讲师之一、自由职业音效程序员岩本翔。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/038.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/038.webp
   alt: 讲座实机调试画面“音效调试器 Gizmo”：帕底亚草地上咩利羊群脚下以红圈标示当前发声点、事件名与距主角的距离
   caption: Gizmo 会标明发声位置（咩利羊脚下的红圈），同时显示该处正在播放的音效名称及其与听者（主角）的距离。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/039.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/039.webp
   alt: 讲座幻灯片“音效调试器 Objects（2/4）”：附两张实机调试截图，说明可视化 GameSync 状态、动作自动触发音效与定点环境音触发范围
   caption: Objects 用于可视化脚步声等随动作自动触发的音效，以及场景中风车等定点环境音的触发范围。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/040.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/040.webp
   alt: 讲座幻灯片“音效调试器 BGMManager（3/4）”：附时间轴实机画面，说明精细调控前后 BGM 淡入淡出与续播过渡并排查瞬响故障
   caption: BGMManager 会以时间轴显示 BGM 播放状态，并可细致调整切歌后返回同一首 BGM 时是从头播放还是续播等过渡设置。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/041.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/041.webp
   alt: 讲座幻灯片“音效调试器 History（4/4）”：附事件历史列表实机截图，说明按事件或对象筛选 PostEvent 记录及未送达 Wwise 即被取消的原因
   caption: History 会列出未能播放的音效，并显示播放被取消的具体原因。
 - original: 音の発生点を明示化するGizmoで見える場合はWwiseの設定を、Gizmoで見えなければHistoryにあるかどうかを確認、といった具合に、どの段階でミスが起きているのかが切り分けやすくなり、音が鳴らない場合の確認フローが確立され、作業の効率も上がったそうだ。
   translation: 若在标明发声点的 Gizmo 中能看到记录就去查 Wwise 配置，若看不到则查看 History 是否留有取消记录——由此团队能够迅速定位故障环节，建立起“听不到声音”时的标准排查流程，大幅提升了开发效率。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/042.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/042.webp
   alt: 讲座幻灯片“听不到声音时的排查流程”：图示先看 Gizmo 再查 History、按距离与失败原因快速定位 Wwise 配置或游戏程序问题的步骤
 - original: また、発音制御に関しては、『ポケットモンスター』シリーズの場合同じポケモンの同じ音であっても、自分のポケモンと野生のポケモン、あるいはバトル中のポケモンとで優先度を変化させる必要があるため、通常の仕組みでは管理が難しかったとのこと。
   translation: 此外在发声优先级控制方面，《宝可梦》系列即便面对同种宝可梦的同一条音效，也需要区分己方宝可梦、野生宝可梦与对战中宝可梦来动态调整优先级，常规机制难以胜任管理。
 - original: そこでプレイヤーに属する音、フィールドに属する音、バトルに属する音、といったグループ分けがなされ、そのなかでさらに音の種類を階層的に分けることで優先度を設定しやすくし、処理の最適化が行われたという。
   translation: 为此，团队将音效按归属划分为玩家、场景与对战等分组（AudioGroup），并在各组内部进一步按音效类别分层级管理，既便于灵活配置优先级，又实现了运算性能优化。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/043.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/043.webp
   alt: 讲座幻灯片“通过 AudioGroup 优化（课题）”：说明针对同种宝可梦在己方、野生与对战中不同优先级需求，设计按 GameObject 分组与层级管理机制
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/044.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/044.webp
   alt: 讲座幻灯片“通过 AudioGroup 优化（层级结构）”：附 Root → Player/Field/Battle 分组树状图，展示各组播放上限、先后发优先与距离优先级偏移配置
 - type: heading
   level: 2
@@ -347,7 +347,7 @@ parallel_items:
 - original: そして最後に一之瀬氏は、ハードが進化していくなかで困っている開発者も多いと思うが、困ったときは外に足を向けて情報を得たり、識者に相談したりし、自分ひとりで悩まず周りに話していく姿勢がユーザーに喜んでもらえるものを作ることにつながる、とセッションを締めくくった。
   translation: 临近尾声，一之濑寄语道：硬件不断演进的过程中，想必不少开发者都会遇到难题；但陷入困境时不妨走出去获取新知、向专家请教，切忌独自苦闷，积极与周围交流的态度终将化作让玩家由衷喜爱的作品。讲座至此圆满落幕。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/045.jpg
+  image: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/045.webp
   alt: 讲座总结幻灯片“总结”：归纳环境音拆解与创作理念、点云与调试器效率化成果，以及遇到难题多向外交流请教的开发态度
 - original: 環境音というのはある種BGMの裏側に流れる音であるぶん、意識的に聞かなければとくに聞き流してしまうことも多いだろう。しかし今回のセッションを見てもわかる通り、そこには制作陣のこだわりと努力が詰め込まれている。たまには敢えてBGMの音量を下げ、環境音に耳を傾けてみるのもおもしろいだろう。
   translation: 环境音在某种意义上流淌在 BGM 背后，若不留心聆听往往容易一耳带过。但从本场讲座也能看出，其中凝聚着开发团队的执着与心血。偶尔不妨刻意调低 BGM 音量，静下心来细细聆听环境音，想必也别有一番趣味。

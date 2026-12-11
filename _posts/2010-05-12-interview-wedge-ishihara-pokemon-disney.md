@@ -578,10 +578,10 @@ parallel_items:
   speaker: 石原恒和
   translation: 深受老少喜爱的宝可梦里确实没有那类场景，但若问是不是连一丝邪气或“毒”都荡然无存，我反倒认为，适度保留一些是必不可少的。
 - type: image
-  image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/008.jpg
+  image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/008.webp
   alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - type: image
-  image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/009.jpg
+  image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/009.webp
   alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 1996年に発売されたゲームボーイソフト
   translation: 1996 年发售的 Game Boy 软件
@@ -802,7 +802,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 第二阶段则是每周召开的版权会议，我们在这上面投入了大量时间。
 - type: image
-  image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/012.jpg
+  image: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/012.webp
   alt: 石原恒和社长谈“宝可梦持续受到喜爱的理由”配图
 - original: 愛らしいポケモン「ピカチュウ」
   translation: 惹人喜爱的宝可梦“皮卡丘”

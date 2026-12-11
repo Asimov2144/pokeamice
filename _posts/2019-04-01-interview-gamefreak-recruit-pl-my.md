@@ -46,7 +46,7 @@ entities:
   - 武蔵野美術大学
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2019-gamefreak-recruit-pl-my/mv.jpg
+  src: /assets/img/interviews/2019-gamefreak-recruit-pl-my/mv.webp
   alt: 身穿黑色短袖上衣与红格纹半身裙的 GAME FREAK 策划 M.Y. 站在亮着白色“BEYOND”霓虹灯牌的墙前微笑合影
   caption: GAME FREAK 官方招聘专访：策划 M.Y.
 - type: heading
@@ -85,7 +85,7 @@ parallel_items:
   original: 大好きな『ポケモン』に、私の意見が反映されていく。
   translation: "我的想法被融入了最喜爱的《宝可梦》之中"
 - type: image
-  src: /assets/img/interviews/2019-gamefreak-recruit-pl-my/img-02.jpg
+  src: /assets/img/interviews/2019-gamefreak-recruit-pl-my/img-02.webp
   alt: 策划 M.Y. 在办公桌前与另一名女性同事对照笔记与资料讨论游戏规格
   caption: 与同事沟通规格方案（M.Y. 曾在《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》中主负责“同行”企划）
 - type: text
@@ -99,7 +99,7 @@ parallel_items:
   original: 社長杯で優秀賞！いつか自分の企画を、プロジェクトに。
   translation: 社长杯荣获优秀奖！终有一天要把自己的企划做成正式项目
 - type: image
-  src: /assets/img/interviews/2019-gamefreak-recruit-pl-my/img-03.jpg
+  src: /assets/img/interviews/2019-gamefreak-recruit-pl-my/img-03.webp
   alt: M.Y. 坐在白色书桌前手持画笔翻阅摊开的速写本与笔记，露出会心笑容
   caption: 翻阅企划笔记的 M.Y.（2018年 GEAR Project 社长杯优秀奖得主）
 - type: text

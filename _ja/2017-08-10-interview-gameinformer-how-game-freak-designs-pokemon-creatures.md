@@ -31,7 +31,7 @@ speaker_zh:
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.jpg
+  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.webp
   caption: ゲームフリーク内部の開発企画資料とデザインラフ
 - type: paragraph
   original: Between all the different Pokémon games that have released over the last 20 years, taking into account Mega Evolutions and new wrinkles like the Alola forms in Sun and Moon, there are 802 Pokémon. The creatures vary in design to an incredible degree, covering strange influences like keys and piles of garbage to less surprising designs based on cute animals like cats and koalas. While visiting Japan to explore Game Freak’s development studio, we spoke with Pokémon director, producer, and composer Junichi Masuda about what the process of designing a Pokémon looks like, whether they have ever encountered an internal pitch that was immediately turned down, and what has happened to their eyes over the years.
@@ -43,7 +43,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_02.jpg
+  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_02.webp
   caption: ゲームフリークの会議室の陳列棚に並べられた全世代のポケモン公式フィギュア
 - type: paragraph
   original: There are few, if any, hard and fast rules about what a Pokémon can and cannot be. “One thing we always really pay attention to is treating them like living creatures so you have to try and imagine where it would live in the environment and why it looks the way it does, what would it eat? For example,” Masuda says. “When designing Pokémon, and not just from a graphic design perspective, there must be a reason for why it looks the way it does and you have to think about why it might live in the Pokémon world.”
@@ -51,7 +51,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_03.jpg
+  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_03.webp
   caption: 「進化は単なる器官の足し算では成り立たない」という論理を説明するため、増田順一がホワイトボードに描いた「三つ首の猫」のラフスケッチ
 - type: paragraph
   original: Pokémon designs rarely get cancelled, so to speak. If a new Pokémon weren’t going to fit in the game or world, Game Freak doesn’t let them get far past the conceptual stages. “Once you’re in the middle of creating it and someone were to say, ‘No!, that’s not a Pokémon,’ and the design process gets killed? That doesn’t really happen that much,” Masuda says. “Usually, instead, maybe the person who is directing the game might say it won’t work in its current form, but maybe if you did this and adding ideas onto it might make it work better.” For this reason, ideas for new Pokémon rarely get thrown away.
@@ -64,7 +64,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_04.jpg
+  image: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_04.webp
   caption: 第1世代の鋭く角張った目と、第7世代のアシレーヌの丸く柔和な目の変遷の比較
 - type: paragraph
   original: The design process over the years has not remained totally consistent, however, and the community does notice when it shifts. Recently,Reddit user IanMazgeliscreated a post that gained popularity specifically pointing out the way Pokémon’s eyes have changed over the years. Early Pokémon designs feature sharp eyes that were more angular, while later designs round the eyes for a generally softer look. We showed Masuda IanMazgelis’ post in order to find out why the eyes have changed. “It’s definitely conscious of the evolving design, but some of the reason behind that, for example, is in the beginning, the Game Boy had a really limited palette and a very small amount of pixels to express the designs,” Masuda says. “It was hard to make circles so that was one reason a lot of them had a similar look. As the technology evolved we had more options for expression with different shapes and more variety, so I think we’ve focused on trying to have a lot of variety in the eyes, for example.”

@@ -65,7 +65,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke/000.jpg
+  image: /assets/img/interviews/2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke/000.webp
   alt: Niantic 首席执行官约翰·汉克。（图源：Niantic）
   caption: Niantic 首席执行官约翰·汉克。（图源：Niantic）
   caption_original: 'Niantic CEO John Hanke.
@@ -92,7 +92,7 @@ parallel_items:
 - original: 'Breaking the ice: All over the world, players are organizing "Pokémon Go" outings, cruising around their area, and trawling for Pokémon. At higher levels, players need to team up with fellow players to conquer those gyms. This is by design: Hanke describes "Pokémon Go" as an "icebreaker" that "gives people a reason to spend time together."'
   translation: 打破社交坚冰：世界各地的玩家都在自发组织《Pokémon GO》结伴出行，在街区四周漫游搜寻宝可梦；到了更高等级，玩家还需要与同伴联手攻占道馆。这一切都是有意为之：汉克将《Pokémon GO》形容为一块“破冰器”，它“给了人们相聚共度时光的理由”。
 - type: image
-  image: /assets/img/interviews/2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke/001.jpg
+  image: /assets/img/interviews/2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke/001.webp
   alt: 在一场高档晚宴上偶遇皮卡丘。（图源：Matt Weinberger / Business Insider）
   caption: 在一场高档晚宴上偶遇皮卡丘。（图源：Matt Weinberger / Business Insider）
   caption_original: 'Encountering a Pikachu at a nice dinner.

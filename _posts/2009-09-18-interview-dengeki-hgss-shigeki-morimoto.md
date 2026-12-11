@@ -196,7 +196,7 @@ parallel_items:
   speaker: 森本茂树
   translation: 因为一共有 493 只宝可梦，要像当年那样弹出窗口展示特写表情实在有点困难……于是改成了弹出表情气泡。
 - type: image
-  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/002.jpg
+  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/002.webp
   alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/003.jpg
@@ -269,7 +269,7 @@ parallel_items:
   speaker: 森本茂树
   translation: 我就是想做出能靠触控轻松操作的体验。不过嘛，纯粹是因为自己想试试，结果把开发团队折腾得够呛……
 - type: image
-  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/009.jpg
+  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/009.webp
   alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/010.jpg
@@ -343,13 +343,13 @@ parallel_items:
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/016.jpg
   alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
-  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/017.jpg
+  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/017.webp
   alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
-  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/018.jpg
+  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/018.webp
   alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
-  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/019.jpg
+  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/019.webp
   alt: 《宝可梦 心金·魂银》访谈配图
   caption: 狩猎地带也大幅升级。不妨深入钻研，打造专属于自己的狩猎地带吧。
 - original: →あのDSのソフトが“ポケウォーカー”を生み出した!?
@@ -402,16 +402,16 @@ parallel_items:
   speaker: 森本茂树
   translation: “口袋皮卡丘”当年也做得很棒呢（笑）。“宝可计步器”的外出路线会随着游戏推进不断解锁，不同路线出现的宝可梦和道具各不相同，想必会让每天散步变得更有趣。
 - type: image
-  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/023.jpg
+  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/023.webp
   alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
   image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/024.jpg
   alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
-  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/025.jpg
+  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/025.webp
   alt: 《宝可梦 心金·魂银》访谈配图
 - type: image
-  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/026.jpg
+  image: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/026.webp
   alt: 《宝可梦 心金·魂银》访谈配图
   caption: 即便不在玩游戏的时候，只要用“宝可计步器”带着宝可梦外出，送回游戏时便会有各种奖励等着你。正如访谈所说，每天走路或许都会变得充满乐趣！
 - original: この記事が掲載される日（9月18日）から、特別なお出かけコースとして“きいろのもり”が配信されますし、マクドナルドなどでプレゼントされていたジラーチを連れてくると“よぞらのはて”が追加されますよね。こういった追加コースは今後も配信されるのでしょうか？

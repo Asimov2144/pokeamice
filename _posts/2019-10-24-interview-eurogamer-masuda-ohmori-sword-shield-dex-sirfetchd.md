@@ -117,7 +117,7 @@ parallel_items:
   translation: "请大家多多捕捉葱游兵，和游玩《宝可梦 盾》的玩家交换吧。"
   role: "answer"
 - type: "image"
-  image: "/assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.jpg"
+  image: "/assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.webp"
   hidden: true
   alt: "《宝可梦 剑·盾》官方预告片视频封面图，展示超极巨化伊布、超极巨化喵喵与超极巨化皮卡丘"
 - type: "heading"

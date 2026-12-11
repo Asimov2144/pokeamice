@@ -35,7 +35,7 @@ parallel_items:
   original: 'Chavales como el centenar largo que les ovacionó a rabiar desde las butacas del auditorio del colegio Lestonnac, una de las paradas de su visita a Barcelona que los homenajea en el 20 aniversario de su Salón del Manga. Masuda, emocionado, con una visera de Pikachu por sombrero, lo resumió en una frase: “Crear algo que todos los niños aman, abruma”. Pero a ello se debe en cuerpo y alma.'
   translation: 就像在莱斯托纳克学校礼堂座位上向二人报以热烈欢呼的百余名少年一样。这是他们访问巴塞罗那的其中一站——巴塞罗那国际漫画展（Salón del Manga）值此二十周年之际特别向他们致敬。头戴一顶皮卡丘遮阳帽的增田顺一难掩激动，用一句话概括了这一切：“创造出所有孩子都喜爱的作品，让人既感动又心怀敬畏。”而他也为此全身心投入，矢志不渝。
 - type: image
-  src: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/01_hero_masuda_ohmori_barcelona.jpg
+  src: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/01_hero_masuda_ohmori_barcelona.webp
   alt: 增田顺一（左，身穿深灰西装外套手持固拉多毛绒玩偶）与大森滋（右，戴眼镜穿深色针织开衫手持盖欧卡毛绒玩偶）在灰白石墙前合影
   caption: 增田顺一（左，手持固拉多玩偶）与大森滋（右，手持盖欧卡玩偶）到访西班牙巴塞罗那接受《国家报》专访时留影。
 - type: narrative
@@ -63,7 +63,7 @@ parallel_items:
   original: 'Si se le aprieta en la cuestión, recordándole su amor por Stravinsky y Shostakovich y su labor también como compositor de las bandas sonoras de sus juegos, cede: “Sí. Es obvio que en un videojuego hay elementos artísticos y estéticos que se dirigen al adulto. Es inevitable. Pero para nosotros es secundario. Lo importante es que los niños disfruten”.'
   translation: 当被继续追问、提及他对斯特拉文斯基和肖斯塔科维奇的热爱以及他同时身为游戏配乐作曲家的身份时，他让步道：“是的。电子游戏中显然包含面向成年人的艺术和美学元素，这是不可避免的。但对我们来说，这是次要的。重要的是让孩子们享受其中。”
 - type: image
-  src: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/02_pokemon_719_poster.jpg
+  src: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/02_pokemon_719_poster.webp
   alt: 按色系渐变排列的截至《宝可梦 X·Y》世代全 719 只宝可梦群像拼图
   caption: 截至《宝可梦 X·Y》世代全 719 只宝可梦按色系排列的群像海报。
 - type: narrative

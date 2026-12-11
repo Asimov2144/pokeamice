@@ -11,7 +11,7 @@ author: ゆーみん17 / 竹内白州
 publication: Fami通.com（2024-11-20）
 interviewer: Fami通
 interviewee: 宇都宫崇人、中畑虎也、宮川佳祐、塚田拓実
-hero_image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/001.jpg
+hero_image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/001.webp
 source_url: https://www.famitsu.com/article/202411/23904
 original_link: https://www.famitsu.com/article/202411/23904
 source:
@@ -88,7 +88,7 @@ cast:
   avatar: /assets/img/default-avatar.png
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/001.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/001.webp
   caption: 《Pokémon Sleep》一周年专访合影：左起为宫川佳祐、冢田拓实、中畑虎也（以上为SELECT BUTTON）与株式会社宝可梦COO宇都宫崇人
   alt: 《Pokémon Sleep》一周年专访主图，四位受访者围着巨型卡比兽玩偶在宝可梦标志墙前合影，左起为宫川佳祐、冢田拓实、中畑虎也与宇都宫崇人
 - original: 2023年7月20日にリリースされたスマートフォン向けアプリ『
@@ -106,18 +106,18 @@ parallel_items:
 - original: 』）は、睡眠をエンターテインメント化することで朝起きるのが楽しみになる睡眠ゲームアプリ。
   translation: 2023年7月20日上线的智能手机应用《Pokémon Sleep》，是一款将睡眠娱乐化、让人期待清晨起床的睡眠游戏应用。
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/002.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/002.webp
   caption: 《Pokémon Sleep》官方主视觉图
   alt: 《Pokémon Sleep》官方主视觉插画，卡比兽仰卧在草地上，皮卡丘趴在卡比兽肚皮上熟睡，周围还有入眠的妙蛙种子、杰尼龟与小火龙
 - original: 寝るときにスマートフォンやデバイスを枕元に置いておくと、睡眠を計測。その結果によって目覚めたときにポケモンたちの寝顔が見られる、といった遊びとなっている。リリースから世界中で大きな話題となり、2024年6月には全世界で累計2000万ダウンロードを達成。定期的にイベントや追加要素などを実装しながら、ユーザーの生活に根付きつつある。そんな本作のリリースから1年と少しが経ち、先日開発主軸がSELECT BUTTONと株式会社ポケモンの2社から株式会社ポケモンと株式会社ポケモンワークスの2社に徐々に移管していくことが発表された。本インタビューでは開発の核となったSELECT BUTTONの3名と、株式会社ポケモンCOOの宇都宮崇人氏に、本作の誕生から現在にいたるまでの振り返りについて、そして今後の『ポケモンスリープ』がどうなっていくのかを訊く。
   translation: 入睡时只需将智能手机或专用设备放在枕边即可测量睡眠，次日醒来便能根据测量结果看到宝可梦们各式各样的睡脸，这就是本作的核心玩法。自上线以来，本作在全球引发热烈反响，并于2024年6月达成全球累计2000万次下载。在定期推出活动与新要素的同时，本作也正逐渐融入玩家的日常生活。如今上线已满一年有余，官方近日宣布，开发主轴将从SELECT BUTTON与株式会社宝可梦两家公司，逐步移交至株式会社宝可梦与株式会社宝可梦 Works（Pokémon Works）两家公司。本次访谈中，我们邀请担任开发核心的SELECT BUTTON三位成员，与株式会社宝可梦COO宇都宫崇人先生一道，回顾本作从诞生至今的历程，并探讨《Pokémon Sleep》今后的去向。
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/003.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/003.webp
   caption: 白天在营地培育卡比兽的日常画面
   alt: 《Pokémon Sleep》营地主界面手机截图，卡比兽躺在草地软垫上，身旁有皮卡丘与妙蛙种子，顶部显示卡比兽总能量36,392
   pair: start
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/004.png
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/004.webp
   caption: 晨间生成的睡眠波形与各睡眠阶段统计报告
   alt: 《Pokémon Sleep》2024年2月27日睡眠报告界面手机截图，展示浅浅入梦27%、安然入睡27%、深深入眠46%的睡眠波形图与入睡耗时数据
   pair: end
@@ -178,7 +178,7 @@ parallel_items:
   translation: 。
   hidden: true
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/005.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/005.webp
   caption: 株式会社宝可梦 COO 宇都宫崇人
   alt: 株式会社宝可梦COO宇都宫崇人受访时的单人半身照，身穿深蓝西装外套与浅蓝印花衬衫，举起右手娓娓道来
 - original: まさか『Ingress』からここまでつながるとは。『はねろ！コイキング』 もかなり人気でしたね。
@@ -190,12 +190,12 @@ parallel_items:
   speaker: 宇都宫崇人
   role: answer
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/006.png
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/006.webp
   caption: SELECT BUTTON 此前开发的《跳跃吧！鲤鱼王》实机画面
   alt: 《跳跃吧！鲤鱼王》鱼池界面截图，第2代鲤鱼王（Lv.12/13，跳跃力3.49k）在水中游动，岸边有木木枭、喷火龙与皮卡丘
   pair: start
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/007.png
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/007.webp
   caption: 《跳跃吧！鲤鱼王》中培育多代不同花纹鲤鱼王的鱼池场景
   alt: 《跳跃吧！鲤鱼王》鱼池界面截图，第5代鲤鱼王（Lv.13/15，跳跃力5.20k）与此前培育的斑点花纹鲤鱼王在池中同游
   pair: end
@@ -308,12 +308,12 @@ parallel_items:
 - original: ※アニメーションのこだわりについては前回のインタビューを参照
   translation: ※关于动画制作的讲究，请参阅上次专访。
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/009.png
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/009.webp
   caption: 登录至睡姿图鉴的皮卡丘一星睡姿“蜷缩睡”
   alt: 《Pokémon Sleep》睡姿图鉴登录画面截图，卡片展示编号25皮卡丘的安然入睡型一星睡姿“蜷缩睡”
   pair: start
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/010.png
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/010.webp
   caption: 清晨睡眠研究画面：卡比兽周围聚集着呈不同睡姿的宝可梦
   alt: 《Pokémon Sleep》晨间睡眠研究营地截图，卡比兽肚皮上睡着皮卡丘（肚皮上睡），草地上还有小火龙、小拉达与喵喵各自的睡姿
   pair: end
@@ -358,12 +358,12 @@ parallel_items:
   speaker: 中畑虎也
   role: answer
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/012.png
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/012.webp
   caption: 烹饪完成的“豆制肉排咖喱”结算界面
   alt: 《Pokémon Sleep》料理完成结算画面截图，盘中盛着“豆制肉排咖喱”，上方显示料理最终能量为1,165
   pair: start
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/013.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/013.webp
   caption: 卡比兽与帮手宝可梦们一同享用料理的营地场景
   alt: 《Pokémon Sleep》营地用餐俯视画面截图，卡比兽在中央软垫上享用大盘咖喱，周围餐桌旁有伊布与小拉达一同进餐
   pair: end
@@ -388,15 +388,15 @@ parallel_items:
   speaker: 中畑虎也
   role: answer
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/014.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/014.webp
   caption: 传说的宝可梦“炎帝”活动主视觉图
   alt: 《Pokémon Sleep》炎帝研究活动官方宣传插画，炎帝威武伫立在岩浆翻涌、火星四溅的火山地形中
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/015.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/015.webp
   caption: 传说的宝可梦“雷公”活动主视觉图
   alt: 《Pokémon Sleep》雷公研究活动官方宣传插画，雷公在草地上低伏蓄力，周身环绕耀眼的金色闪电
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/016.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/016.webp
   caption: 传说的宝可梦“水君”活动主视觉图
   alt: 《Pokémon Sleep》水君研究活动官方宣传插画，水君伫立在薄雾缭绕的蓝色湖畔水面之上，水流与光粒环绕周身
 - original: 今後、ほかにも伝説のポケモンは登場しますか？　『ポケモンスリープ』に登場するポケモンについて何か言えることがあれば教えてください。
@@ -416,12 +416,12 @@ parallel_items:
   speaker: 塚田拓実
   role: answer
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/017.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/017.webp
   caption: 夜间呈现深蓝色调的新研究场地“宝蓝湖畔”
   alt: 《Pokémon Sleep》夜间“宝蓝湖畔”营地手机截图，幽蓝湖水与木栈道前，卡比兽（总能量97,031）周围聚着月桂叶、猴怪、果然翁与路卡利欧
   pair: start
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/018.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/018.webp
   caption: 散落着铁丝网与旧设备等人工物的新研究场地“黄金旧发电厂”
   alt: 《Pokémon Sleep》“黄金旧发电厂”营地手机截图，暖金色草地旁可见铁丝网与旧油桶等人工物，卡比兽（总能量160,567）身旁有三合一磁怪、电龙与诅咒娃娃
   pair: end
@@ -450,7 +450,7 @@ parallel_items:
   speaker: 宮川佳祐
   role: answer
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/019.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/019.webp
   caption: SELECT BUTTON CTO 兼首席客户端工程师宫川佳祐
   alt: SELECT BUTTON首席技术官宫川佳祐受访时的半身照，留短发、戴圆形细框眼镜并身穿印花外套配白T恤，左手腕佩戴着Apple Watch
 - original: Apple Watchで計測をされる方は増加傾向にあります。社内でも結構ユーザーがいるのですが、睡眠計測に使ってしまうと充電する時間がないという声は挙がっていますね。こればかりは私どもですぐ解決できるものではないのですが……。
@@ -486,7 +486,7 @@ parallel_items:
   speaker: 宇都宫崇人
   role: answer
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/020.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/020.webp
   caption: 谈及与 SELECT BUTTON 交接及长期运营体制的宇都宫崇人
   alt: 株式会社宝可梦COO宇都宫崇人双手合掌放于胸前、神情诚恳地谈及开发移交与长期运营体制
 - original: 僕たちはいまなお100%の情熱を『ポケモンスリープ』に注ぎ続けています。移管が完了する最後の最後まで、それは変わりません！
@@ -508,7 +508,7 @@ parallel_items:
 - original: ※3 Unity Studio Productions チーム。プロジェクトの最適化、共同開発など実践的なサービスを提供する。
   translation: ※3　Unity Studio Productions团队。提供项目优化、联合开发等实战型技术支持服务。
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/021.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/021.webp
   caption: 访谈现场欢笑的 SELECT BUTTON 三位创始人：左起为宫川佳祐、冢田拓实、中畑虎也
   alt: SELECT BUTTON三位创始人围坐于会议桌笔记本电脑前开怀大笑的合影，左起为宫川佳祐、冢田拓实与中畑虎也
 - original: 誰よりもUnityに詳しいプロたちのバックアップがあるのは安心感がありますね！　それでは最後に、読者の皆さんにおひとりずつメッセージをお願いします。
@@ -532,7 +532,7 @@ parallel_items:
   speaker: 宇都宫崇人
   role: answer
 - type: image
-  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/022.jpg
+  image: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/022.webp
   alt: 《周刊Fami通》杂志封面推广图（非本篇配图）
   hidden: true
 ---

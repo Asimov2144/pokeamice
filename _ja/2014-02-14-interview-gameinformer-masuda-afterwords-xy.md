@@ -30,7 +30,7 @@ speaker_zh:
   増田順一: 增田顺一
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/001.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/001.webp
 - speaker: 聞き手
   original: '[This feature originally appeared abridged in Game Informer issue #250.]'
   translation: 【本記事は、Game Informer誌250号に掲載された記事の完全版です。】
@@ -70,7 +70,7 @@ parallel_items:
   translation: 『ポケットモンスター ブラック・ホワイト』では、プラズマ団の思想にもう少しシリアスなトーンがありました。フレア団については、そうした思想から切り離して、もう少しとぼけた、面白い雰囲気にしたいと考えたんです。
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/003.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/003.webp
 - speaker: 聞き手
   original: The legacy of this gigantic war that raged 3,000 years ago is important to the story of the game. Was this inspired by the impact of World War II on France today?
   translation: 3000年前に起きたこの大きな戦争の遺産は、本作の物語にとって重要なものです。これは、第二次世界大戦が今日のフランスに与えた影響から着想を得たのでしょうか？
@@ -92,7 +92,7 @@ parallel_items:
   translation: 続けて、不死身のキャラクターであるAZについて、なぜあそこまで背が高いのか、その詳細もお届けします。
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/004.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/004.webp
 - speaker: 聞き手
   original: The giant man named AZ was a surprising addition to the story of the game. Was everybody from 3,000 years ago on the Pokémon planet as big as him? What story was the team trying to express by including this character?
   translation: AZという巨大な男は、物語において驚くべき存在でした。3000年前のポケモンの星では、誰もが彼のように大きかったのでしょうか？ このキャラクターを加えることで、開発チームはどんな物語を表現しようとしたのでしょうか？
@@ -110,7 +110,7 @@ parallel_items:
   translation: 旅人たちは、他の地方からやってきたキャラクターという役割を持たせています。新しい地方が、ポケモンの世界のほかの地域とちゃんとつながっていることを知ってもらうために登場させたんです。
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/005.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/005.webp
 - speaker: 聞き手
   original: In our Pokemon's Burning Questions interview in 2012, you said "Humans are definitely separate from Pokémon. The way you think about it is different than how we think about animals in relation to humans on Earth." But then in Pokémon X&Y a character says, "They say that in the ancient days, man and Pokémon were the same." I'm curious if you and the team changed your mind on this topic.
   translation: 2012年の『Pokemon's Burning Questions』インタビューで、増田さんは「人間はポケモンとは明確に別の存在です。その考え方は、地球上で人間と動物の関係をどう捉えるかとは違うんです」とおっしゃっていました。ですが、『ポケットモンスター X・Y』では、あるキャラクターが「大昔 人とポケモンは 同じだったと いわれている」と言っています。このテーマについて、増田さんやチームの考えが変わったのか気になっています。
@@ -128,7 +128,7 @@ parallel_items:
   translation: 見下ろし視点にすることで、プレイヤーは自分のキャラクターが世界のどこにいるのか、草むらがどこにあるのかを基準にして、どこへ向かえばいいのかを理解しやすくなります。たとえば、他のトレーナーに見つかるためにはどこに立てばいいのか、草むらを抜ける最短ルートはどこなのか、といったことがわかりやすくなるんです。見下ろしカメラは、見た目上の理由というよりも、ゲームプレイ上の理由で導入しているんです。
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/006.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/006.webp
 - speaker: 聞き手
   original: Which Pokémon proved to be the most difficult to take from a 2D sprite to a 3D model? Were any Pokémon’s inclusions removed because it didn’t seem like they would work as 3D models?
   translation: 2Dのドット絵から3Dモデルにするにあたって、最も大変だったポケモンはどれですか？ 3Dモデルとしてうまくいかないと感じて、登場を見送ったポケモンはいましたか？
@@ -172,7 +172,7 @@ parallel_items:
   translation: 増田さんのさらなる回答は、次ページでお届けする。彼自身が最初に選んだポケモンや、クレッフィ、そしてニャスパーの表情に影響を与えた“見てきたもの”についての詳細も明かされているので、ぜひチェックしてほしい。
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/008.jpg
+  image: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/008.webp
 - speaker: 聞き手
   original: Do you worry the small number of Mega Evolutions will limit competitive Pokémon in official tournaments? Do you see Mega Evolutions as a mainstay of the series moving forward?
   translation: 公式大会において、メガシンカできるポケモンの数が少ないことで、対戦環境が制限されてしまう心配はありませんか？ また、今後のシリーズにおいて、メガシンカを定番要素として続けていくお考えはありますか？

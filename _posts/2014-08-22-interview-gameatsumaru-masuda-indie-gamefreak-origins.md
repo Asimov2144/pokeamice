@@ -20,7 +20,7 @@ publication: NicoNico自制游戏节（2014-08-22）
 source_kind: media_interview
 interviewer: NicoNico采访者
 interviewee: 增田顺一
-hero_image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/003.jpg
+hero_image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/003.webp
 translator: PokeAmice（DeepSeek 初译 / 人工精校）
 original_lang: ja
 translation_lang: zh-CN
@@ -54,7 +54,7 @@ parallel_items:
 - original: 80年代末に発売された『クインティ』というファミコンソフトをご存知だろうか？
   translation: "你知道80年代末发售的红白机游戏《Quinty》吗？"
 - type: image
-  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/001.jpg
+  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/001.webp
   alt: 红白机游戏《Quinty》实机画面截图，7×5绿色面板、星星面板与角色
   caption: 红白机游戏《Quinty》实机画面
 - original: このゲームの開発には、一つの伝説がある。それは、当時日本中のゲーマーの間で話題だった、超マニアックなゲーム攻略情報のミニコミ誌を作っていたアマチュア連中が、あまりにゲーム熱が嵩じたあげくに自ら勝手にファミコンソフトを、それもパーツから「自作」してしまったというのである。
@@ -71,7 +71,7 @@ parallel_items:
 - original: 今回のインタビューでは、そんな株式会社ゲームフリークに初期から関わってきて、現在は同社取締役開発本部長を務めながら、『ポケットモンスター』シリーズのディレクターを務める増田順一氏にお話をうかがった。当時の思い出とともに、サウンドエンジニアでもある同氏には、ゲームの中における音楽の役割についても聞いている。『ポケットモンスター 赤・緑』のポケモン151体のすべての鳴き声を考案し、あのいまも語り草となるシオンタウンなどの印象深いBGMを生み出してきた増田氏の語る、少々珍しい「ゲームミュージック論」にも注目してほしい。
   translation: 本次专访请到了自草创期便参与株式会社GAME FREAK、现任董事兼开发本部长并担任《宝可梦》系列总监的增田顺一。在回顾往昔之余，我们也就“音乐在游戏中的作用”采访了同样身为声音工程师的他。增田曾构思出《宝可梦 红·绿》全部151只宝可梦的叫声，并创作了至今仍为玩家津津乐道的紫苑镇等经典BGM，他颇具一格的“游戏音乐论”同样值得关注。
 - type: image
-  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/003.jpg
+  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/003.webp
   alt: 接受采访的GAME FREAK董事兼开发本部长增田顺一肖像（背景为公司陈列柜，2014年）
   caption: 增田顺一（株式会社GAME FREAK 董事兼开发本部长）
 - type: note
@@ -100,7 +100,7 @@ parallel_items:
   translation: 将近30年前，社长田尻智创办了一份登载游戏攻略信息的自办小刊，名字就叫《GAME FREAK》。那时还没有游戏杂志和攻略本，所以很快在玩家圈里出了名。我自己也在《微机BASIC杂志》等刊物上见过GAME FREAK的名字，早就知道撰稿人田尻智。
   note: 同人志《GAME FREAK》创办于1983年；《微机BASIC杂志》是日本当年颇具影响力的电脑程序与游戏杂志。
 - type: image
-  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/004.jpg
+  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/004.webp
   alt: 田尻智首部随笔集《在吃豆人乐园里守望：电子游戏的青春物语》封面
   caption: 田尻智随笔集《在吃豆人乐园里守望：电子游戏的青春物语》封面
 - original: それを会社名にしたのは、『クインティ』を作り終えた後のことです。僕はその制作中に入ったので、ミニコミ誌時代のことは体験していないのですが、そういう経緯だと聞いています。
@@ -188,11 +188,11 @@ parallel_items:
   speaker: 增田顺一
   translation: 不过我可不是等田尻邀请才去的，反倒是抱着“让我过去吧”的劲头加入的。进公司后，我先跟着程序员学做《俄罗斯方块》练手，就在这期间，宝可梦的开发启动了。
 - type: image
-  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/005.jpg
+  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/005.webp
   alt: 《宝可梦 红》日版Game Boy包装封面（喷火龙）
   caption: 《宝可梦 红》日版Game Boy封面
 - type: image
-  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/006.jpg
+  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/006.webp
   alt: 《宝可梦 绿》日版Game Boy包装封面（妙蛙花）
   caption: 《宝可梦 绿》日版Game Boy封面
 - type: heading
@@ -361,7 +361,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 也许吧。我自己每次也都会花不少时间打磨，毕竟一直得在汇编语言层面调数字，一天也就只能做出几个。
 - type: image
-  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/008.jpg
+  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/008.webp
   alt: 增田顺一在访谈中面带微笑、用手指轻敲会议桌演示拟音效果
   caption: 增田顺一在访谈中用手指敲击桌面演示音效构思
 - original: 昔は、自分のマンションの隣で工事していた音を録音して、BGMや効果音に使ったりもしましたよ。世の中にはたくさん音があるから、探してみるといいです。雪の音だって、こう、片栗粉をすりこぎで擦れば出せますし、こういうふうな音でも（テーブルを指でトントンと叩きながら）、録音して音程を下げていけば「ドーン、ドーン」みたいな衝撃音になります。
@@ -395,7 +395,7 @@ parallel_items:
   translation: "确实如此。比如罗歇·凯卢瓦在《游戏与人》中，把游戏分成“竞争”“偶然”“模仿”“眩晕”四类。这几乎就能涵盖所有“游玩”的本质，我个人也觉得，电子游戏里少了这四项中的哪一样，都会变得不够好玩。"
   note: 罗歇·凯卢瓦是法国社会学家、思想家，著有经典游戏学著作《游戏与人》。
 - type: image
-  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/009.jpg
+  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/009.webp
   alt: 罗歇·凯卢瓦《游戏与人》日文版封面（讲谈社学术文库）
   caption: 罗歇·凯卢瓦《游戏与人》日文版封面
 - type: note
@@ -505,7 +505,7 @@ parallel_items:
   speaker: NicoNico采访者
   translation: 果然伙伴很重要啊（笑）。
 - type: image
-  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/010.jpg
+  image: /assets/img/interviews/2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins/010.webp
   alt: “NicoNico自制游戏节4”活动宣传横幅
   hidden: true
 - original: そうそう。でもね、そうやって議論するときも生真面目にやらなくてよくて、テキトーでいいんですよ（笑）。僕たちは、ゲームという「遊び」を作っているんですから。

@@ -108,7 +108,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 是啊，很期待。手机版发布后不久的6月底举办的线上大赛“月度挑战系列 2026.06”，竟然有超过130万人参加，大赛圈子的热情之高连我自己都感到惊讶。
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/001.jpg
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/001.webp
   alt: 《Pokémon Champions》官方线上大赛“月度挑战系列 2026.06”黑金蓝徽章主视觉图
 - original: 4月に開催された“ウォームアップチャレンジ”の参加者数が約72万人で、それでもとんでもない規模だと思っていましたが、さらにその倍近くのプレイヤーが参加していたなんてすごすぎます。
   role: question
@@ -142,7 +142,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 我个人最讲究的是画面上的电池剩余电量显示。把那个图标做成虫电宝是我的提议。说到电池就是虫电宝，这在《宝可梦》系列自不必说，玩过宝可梦卡牌游戏等的玩家也能立刻反应过来，是大家的共同认知！
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/003.png
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/003.webp
   alt: 《Pokémon Champions》智能手机版主大厅界面截图，顶部状态栏可见虫电宝造型电量图标，右侧排列对战、盒子、训练、招募与商店入口
 - original: また、UIの面では技選択の仕様に最後まで頭を悩ませました。技選択の際にシングルタップにするかダブルタップにするかなど、操作感については何度も試行錯誤を重ねました。
   role: answer
@@ -165,7 +165,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 是的。这一点我们也认识到了，正在研究能让众多玩家满意的改善方法。关于UI，我认为还有很多可以打磨的地方，敬请期待今后的更新。
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/004.jpg
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/004.webp
   alt: 星野正昭在采访现场的竖构图半身坐姿照，他身穿黑色西装外套与宝可梦图案T恤微笑看向镜头
 - original: ほかにもこだわられたところがあればお聞かせください。
   role: question
@@ -224,7 +224,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 规则更新刚结束后，我看到很多标题为“超级姆克鹰最强！”的视频被投稿时，稍微有些不安，想着“是不是做得太强了……？”。不过玩家们也扎实地研究了对策，看到现状是虽然活跃但并不过强、落在了不错的位置，我松了一口气。
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/005.png
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/005.webp
   alt: 《Pokémon Champions》规则M-B新增宝可梦超级姆克鹰的实机对战登场画面，通体雪白羽翼配红蓝羽冠展开双翅
 - original: いまのところは概ね想定通りの環境になっているのでしょうか。
   role: question
@@ -243,7 +243,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 与上一规则相同，对于新手来说稍难使用的“讲究头带”和“讲究眼镜”，我们暂缓追加。另一方面，为了产生与上一环境的变化、扩展对战的多样性，我们解禁了“生命宝珠”。在单打对战中，携带“生命宝珠”的谜拟丘已经崭露头角，我感到环境开始变动，形成了非常有趣的局面。
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/006.png
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/006.webp
   alt: 《Pokémon Champions》对战数据统计界面截图：展示排名第2位的谜拟丘（No.778）携带道具使用率，生命宝珠以87.0%高居第一
 - original: ほかには、“リフレクター”や“ひかりのかべ”などの効果ターン数を伸ばす“ひかりのねんど”、 特定の天気の持続ターン数を伸ばす“あついいわ”や“しめったいわ”などの道具も追加されました。これらの追加はどんな意図があるのでしょうか。
   role: question
@@ -258,7 +258,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 另外，对于第一次尝试对战的玩家来说，让宝可梦携带“光之黏土”并最先出场，使用“反射壁”和“光墙”的战术也比较容易上手。如果是同时追加的长毛巨魔，使用上述招式后还能用“抛下狠话”与同伴替换，所以战斗推进起来会比较顺畅。
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/007.png
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/007.webp
   alt: 《Pokémon Champions》对战实机画面：长毛巨魔在霓虹竞技场中使出招式“抛下狠话”，身旁弹出漫画风格的怒骂气泡特效
 - original: シーズンM-3は期間が約20日間と短く、プレイヤーからは驚きの声があがっていました。こちらの期間の意図についてお聞きできますか？
   role: question
@@ -347,7 +347,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 其中若要举出个人心目中的最佳对局，是第一天佐佐木雄一选手对阵涩谷亚纪选手的那一战。直到最后一刻都看不出胜负走向的戏剧性展开，无论回看多少次都会起鸡皮疙瘩。还没看过的人，绝对应该去看看这场经典名局。
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/008.png
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/008.webp
   alt: PJCS2026大师组正赛第1轮主舞台直播画面：左方佐佐木雄一派出雄性幽尾玄鱼与超级快龙，对阵右方涩谷亚纪的异色超级耿鬼，PBS形势判断87%比13%
 - original: アーカイブ視聴はこちら↓
   translation: 赛事回放观看请点击此处↓
@@ -357,7 +357,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 说起来就没完没了了，不过再提一场（笑）。少年组的决赛也同样极具戏剧性、非常值得一看。整场比赛都被概率折磨的小野龙生选手，即便如此也绝不放弃、持续寻找胜机，在最后关头用超级化石翼龙的“岩崩”让北泽苍真选手的宝可梦畏缩了……。让人情绪起伏、忍不住惊呼出声的场面一个接一个。
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/009.png
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/009.webp
   alt: PJCS2026少年组决赛直播画面：左方小野龙生的超级化石翼龙使出“岩崩”砸向对手，对阵右方北泽苍真的超级花叶蒂，PBS形势判断19%比81%
 - original: アーカイブ視聴はこちら↓
   translation: 赛事回放观看请点击此处↓
@@ -443,7 +443,7 @@ parallel_items:
   speaker: 星野正昭
   translation: 而在“宝可梦WCS2026”结束后紧接着到来的新赛季，我们正在暗中筹备各种各样的企划。请大家一边磨练身手，一边满怀期待地等待吧！
 - type: image
-  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/010.jpg
+  image: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/010.webp
   alt: 星野正昭在采访室内的竖构图站姿肖像照，他双手自然垂落微笑望向镜头
 - type: heading
   level: 2

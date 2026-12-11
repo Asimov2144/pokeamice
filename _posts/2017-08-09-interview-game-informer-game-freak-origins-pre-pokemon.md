@@ -42,7 +42,7 @@ parallel_items:
   translation: 我们最近有幸拜访了《宝可梦》系列开发商GAME FREAK的办公室，就这一系列作品、其影响力及其未来进行了探讨。然而，这家工作室的成就远不止于《宝可梦》，我们还与他们聊了聊公司的起步历程，以及那些不涉及宝可梦世界的游戏作品。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610.webp
   caption: 《宝可梦 太阳·月亮》总监大森滋（左）与 Game Freak 联合创始人增田顺一（右）在工作室回顾草创历史。
   alt: 大森滋（左）与增田顺一（右）坐在《Quinty》展示牌与卡带包装盒后方接受采访
 - speaker: Game Informer
@@ -50,7 +50,7 @@ parallel_items:
   translation: "GAME FREAK 起初是日本的一本杂志，或者用宝可梦制作人、作曲家兼 GAME FREAK 联合创始人增田顺一的话来说，是一本迷你漫画。被誉为宝可梦创始人的田尻智，会去逛街机厅，与店主交流，获取游戏技巧，这些内容会被收录进杂志中，但制作电子游戏始终是他们的目标。作为一个由电子游戏爱好者组成的小团体，他们原本认为自己无法制作街机游戏，但随着 FC红白机（在美国称为 NES）的发布，GAME FREAK 觉得他们或许终于能够制作出一些东西了。"
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/mendelpalace_610.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/mendelpalace_610.webp
   caption: 《Quinty》（美版名为《Mendel Palace》）是 Game Freak 开发的首款商业电子游戏。
   alt: Game Freak 首款商业游戏《Quinty》的美版 NES 卡带《Mendel Palace》
 - speaker: 增田顺一
@@ -78,7 +78,7 @@ parallel_items:
   translation: 在《Quinty》之后，GAME FREAK 与索尼合作，为超级任天堂打造了《Jerry Boy》（美版名《Smart Ball》），这是一款玩家扮演名为 Jerry 的果冻豆进行平台跳跃的游戏。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/smartball_610.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/smartball_610.webp
   caption: 《Jerry Boy》（美版名为《Smart Ball》）是为索尼开发的 SFC 平台动作游戏。
   alt: Game Freak 为索尼开发的 SNES 平台动作游戏《Smart Ball》（日版名《Jerry Boy》）美版封面
 - speaker: Game Informer
@@ -94,7 +94,7 @@ parallel_items:
   translation: 正是在这一时期，田尻智与GAME FREAK与宫本茂及已故的横井军平建立了合作关系，后者是十字键以及《光神话》和《银河战士》系列的创造者。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/yoshi_610.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/yoshi_610.webp
   caption: 《耀西的蛋》（Yoshi）建立了 Game Freak 与任天堂之间的直接合作纽带。
   alt: Game Freak 与任天堂首次合作开发的 NES 游戏《耀西的蛋》（Yoshi）美版卡带
 - speaker: Game Informer
@@ -118,7 +118,7 @@ parallel_items:
   translation: 正是这一难关，促使该游戏改用 SFC 专用鼠标。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610a.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610a.webp
   caption: 增田顺一与 Game Freak 早期开发的《耀西的蛋》及《马力欧与瓦力欧》盒装作品。
   alt: 增田顺一坐在 Game Boy 与 FC 版《耀西的蛋》及附带鼠标的 SFC 版《马力欧与瓦力欧》包装盒后方
 - speaker: Game Informer

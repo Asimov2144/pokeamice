@@ -32,7 +32,7 @@ speaker_zh:
   増田順一: 增田顺一
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.webp
 - original: On 12th October budding Pokémon masters will be able to explore first-hand the beautiful polygonal 3D environments of the French-inspired region of Kalos, where trainers rush around on roller-skates and a giant Ryhorn snoozes outside your front door. We caught up with Pokémon X and Y's Director Junichi Masuda and Chief Designer Hironobu Yoshida to find out more about the development and features of the upcoming title.
   translation: 10月12日、未来のポケモンマスターたちは、フランスをモチーフにしたカロス地方の美しい3Dポリゴン環境を、自分の目で確かめられるようになる。トレーナーたちがローラースケートで駆け回り、家の前では巨大なサイホーンが居眠りしている世界だ。今回は『ポケットモンスター X・Y』のディレクターである増田順一氏と、チーフデザイナーの吉田宏信氏に、本作の開発や新要素について話をうかがった。
 - original: It's lovely to meet you both today. Thank you very much for letting us play X & Y, we really enjoyed our time with the game. Let’s have a quick ice-breaker question, out of the three new starter Pokémon (Fennekin, Chespin and Froakie) which one would you pick?
@@ -48,7 +48,7 @@ parallel_items:
   speaker: 吉田宏信
   translation: うーん……僕はカエルが好きなので、いつもケロマツを選んでいます。[笑]
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/002.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/002.webp
 - original: We're big Froakie fans too! Sorry Chespin, no love for you here today. So, why did you decide to name this generation ‘X’ and ‘Y’? Do they hold any significance beyond the design of legendary Pokémon Xerneas and Yvetal?
   role: question
   speaker: Nintendo Life
@@ -140,7 +140,7 @@ parallel_items:
   speaker: 吉田宏信
   translation: グラフィックデザイナーの立場から言うと、僕は『ポケットモンスター X・Y』で図鑑の制作を担当したので、図鑑が一番のお気に入りです。今回は3Dになったことで、図鑑の画面にポケモンのモデルが表示されて、自由に動かしながら、あらゆる角度から見られるようになったんです。
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/004.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/004.webp
 - original: Were there any extra features that you wanted to put in X & Y that didn’t quite make the final cut?
   role: question
   speaker: Nintendo Life
@@ -180,7 +180,7 @@ parallel_items:
 - original: Fri 20th Sep 2013
   translation: 2013年9月20日（金）
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/005.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/005.webp
 - original: Nintendo’s new 2DS console is launching on the same day as Pokémon X & Y, was this always planned?
   role: question
   speaker: Nintendo Life
@@ -202,7 +202,7 @@ parallel_items:
   speaker: 増田順一
   translation: もちろん、ポケモンは現実には存在しない、僕らの想像の中から生まれたものですけど [笑]、それでも現実世界にいてもおかしくないと感じてもらえるような、説得力のある生き物にしたいと思っているんです。そのポケモンに付随する要素には、きちんと理由が必要なんです。たとえば、そのポケモンに口は必要なのか？ 食べるのか？ 呼吸はどうするのか？ そういういろいろなことを、新しいポケモンを作るときはいつも考えています。
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/006.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/006.webp
 - original: Speaking of new Pokémon, the new Fairy type is the first new Pokémon type addition since Pokémon Gold & Silver. Was it challenging creating and inserting a new type into the game?
   role: question
   speaker: Nintendo Life
@@ -250,7 +250,7 @@ parallel_items:
   speaker: 増田順一
   translation: ポケモンバンクとポケムーバーを使うことで、『ポケットモンスター ブラック・ホワイト』や『ポケットモンスター ブラック2・ホワイト2』からポケモンを連れてくることができるようになり、ポケモンバンクには最大3000匹まで預けることができます。ポケモンバンクはニンテンドー3DS本体と紐づいているので、自分のポケモンバンクに預けたポケモンをダウンロードして、自分のニンテンドー3DSに友達の『ポケットモンスター X・Y』のカセットを差し込むことで、友達の『ポケットモンスター X・Y』にポケモンを移動させることもできます。ヨーロッパでは12月27日にポケモンバンクをリリース予定ですが、詳しい仕組みなどについては、また後日改めてお知らせします。
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/008.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/008.webp
 - original: 'Fantastic, I''m sure fans will be pleased to hear that they can access their friend''s Pokémon Bank account easily for trading. One final question: we’ve spotted a certain video on the internet from an event in Japan showing a short clip of Lucario fighting Blaziken on a street scene, which looks suspiciously like Wii U graphics... Was this a teaser for a true Pokémon title for the Wii U?'
   role: question
   speaker: Nintendo Life

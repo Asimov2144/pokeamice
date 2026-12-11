@@ -30,7 +30,7 @@ interviewee: M.I.
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方设计师员工介绍：因渴望不局限于图形制作、而是从企划起全盘参与游戏开发而加入 GAME FREAK 的设计师 M.I.，讲述在企业说明会上对跨工种协作氛围一见钟情的求职经历；回顾新人培训中与同期程序员组队制作迷你游戏、所做角色动作获认可并直接实装进正作的惊喜；以及配属第一年便独立负责剧情事件企划与动作设计、在“对产出严格、沟通坦率”的扁平氛围中立志将来通过 GEAR Project 打造原创作品的心声。
-hero_image: /assets/img/interviews/gamefreak-recruit-mi/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-mi/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -42,7 +42,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-mi/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-mi/mv.webp
   alt: 身穿深蓝色西装外套与黑色高领内搭、佩戴长项链的 GAME FREAK 设计师 M.I. 站在绿植与原木展示架前的办公空间中微笑留影
   caption: GAME FREAK 设计师 M.I.：不仅做图形美术，更想全盘参与游戏制作
 - type: heading
@@ -50,7 +50,7 @@ parallel_items:
   original: 『ポケモン』シリーズよりも、働き方に一目惚れ。
   translation: 比起《宝可梦》系列，我先对这里的工作方式一见钟情。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-mi/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-mi/img-01.webp
   alt: M.I. 坐在原木阶梯墙面前的椅子上，侧身面带爽朗笑容接受采访
   caption: 受访谈及选择 GAME FREAK 与新人培训中的收获
 - type: text

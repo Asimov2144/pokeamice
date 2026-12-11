@@ -60,7 +60,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology/000.jpg
+  image: /assets/img/interviews/2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology/000.webp
   alt: 《宝可梦化石博物馆》展出的怪颚龙复原骨骼大模型，呈现逼真的远古骨骼形态与肌理质感。
 - type: heading
   level: 2
@@ -73,7 +73,7 @@ parallel_items:
 - original: 本展示の特徴は「観察・比較」という科学の基本的な手法を体験しながら、楽しく古生物学を学べること。企画展は、北海道三笠市博物館をはじめ、複数の博物館で開催されました。
   translation: 本次展览的一大特色，在于让观众亲身体验“观察与比较”这一科学基本方法，在愉快的氛围中学习古生物学。该企划展自北海道三笠市立博物馆起，已在多家博物馆巡回举办。
 - type: image
-  image: /assets/img/interviews/2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology/001.jpg
+  image: /assets/img/interviews/2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology/001.webp
   alt: 在《宝可梦化石博物馆》主题背景板前，身着西装的相场大佑与头戴探险帽、身着蓝背心与精灵球红领巾的“发掘皮卡丘”携手合影。
   caption: 相场大佑与发掘皮卡丘
   caption_original: 相場大佑さんと発掘ピカチュウ

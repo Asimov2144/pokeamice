@@ -40,7 +40,7 @@ parallel_items:
 - original: 宇都宮専務はリリース直前、「自信がなくて、へこんでいた」という意外なエピソードから披瀝してくれた。（聞き手は井上 理）
   translation: 采访一开始，宇都宫专务便聊起了一段出人意料的往事——上线前夕，他曾因“缺乏信心而情绪低落”。（采访：井上理）
 - type: image
-  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p1_p1.jpg
+  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p1_p1.webp
   alt: 宝可梦公司专务执行董事宇都宫崇人戴眼镜身穿深灰西装，在摆满宝可梦玩偶的木架前伸手比划接受采访
   caption: 宝可梦公司专务执行董事宇都宫崇人。兼任统管《宝可梦》系列软件开发的开发本部长，自《Pokémon GO》起步便担任日方窗口（摄影：陶山勉，下同）
 - type: heading
@@ -82,7 +82,7 @@ parallel_items:
 - original: あと、公園に人が行くようにと考えて開発していたのですが、皆さんが、ちゃんとそういうふうに遊んでくださっているというのが一つひとつ伝わってくるにつれ、「嬉しいね。けれども、とんでもないことになったね」という話をしていたのを記憶しています。
   translation: 另外，我们开发时就设想让大家去公园，当一条条消息传回来，证明大家真的按这种方式玩起来时，我记得我们当时还聊着：“真高兴啊，但这事也闹太大了。”
 - type: image
-  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p1_p2.jpg
+  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p1_p2.webp
   alt: 8月上旬周末的东京代代木公园，前景玩家手持运行《Pokémon GO》的手机，背景林荫道与长椅上坐满低头游玩的训练家
   caption: 8月上旬的周末，东京代代木公园里随处可见畅玩《Pokémon GO》的“训练家”身影
 - original: そもそも、ナイアンティックとの協業がなぜ始まったのか。ポケモンGOが生まれた経緯を教えていただけますか。
@@ -148,7 +148,7 @@ parallel_items:
   original: 「とんでもないことになったぞ」
   translation: “这下可不得了了”
 - type: image
-  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p1_p4.jpg
+  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p1_p4.webp
   alt: 2015年9月《Pokémon GO》发布会上，胸前佩戴精灵球徽章的宝可梦社长石原恒和在活动标志前致辞
   caption: 宝可梦社长石原恒和在去年9月的《Pokémon GO》发布会上表示：“岩田先生比任何人都更强烈地希望实现这个项目，是最主要的推动者。”
 - original: 石原は、「敷居を下げて間口を広くする」「ポケモンを捕まえるだけでいい」と最初からずっと言い続けていました。石原から見ると、ポケモンGOは「ポケモンチャレンジ」の延長線上であり、ポケモンを現実世界で捕まえるということ自体が面白い、それで十分なんだ、というところから始まっている。
@@ -190,7 +190,7 @@ parallel_items:
   speaker: 日経ビジネス
   role: question
 - type: image
-  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p1_p5.jpg
+  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p1_p5.webp
   alt: 宝可梦公司专务执行董事宇都宫崇人站在摆满宝可梦毛绒玩偶的展架前，怀抱皮卡丘毛绒玩偶微笑留影
   caption: 站在宝可梦玩偶展架前怀抱皮卡丘留影的宇都宫崇人专务
 - original: ハンケさんとしては、これからどうなるか正直、自分たちも分からないけれど、ただ、前向きに捉えていると。僕らとしても、独立したとしてもポケモンGOはやりたいと思っていたので、じゃあ、そこはうちが引き受けますとか、いろんな面でサポートをしていこうと。
@@ -225,7 +225,7 @@ parallel_items:
   original: 「なるべく、かわいく」「自然を感じられるように」
   translation: “尽可能可爱”“让人感受到自然”
 - type: image
-  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p2_p1.jpg
+  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p2_p1.webp
   alt: 宇都宫崇人专务坐在摆有皮卡丘玩偶与精灵球模型的桌前，面带微笑伸手讲解接受采访
   caption: 宝可梦公司专务执行董事宇都宫崇人。兼任统管《宝可梦》系列软件开发的开发本部长，自《Pokémon GO》起步便担任日方窗口（摄影：陶山勉，下同）
 - original: ここからはポケモンGOというプロダクトがどう出来上がっていったのか、具体的な開発秘話を聞いていきたいと思います。
@@ -441,7 +441,7 @@ parallel_items:
 - original: 僕はずっとそのことを、自分たちを鼓舞するために、社内にもナイアンティックにも言っていましたが、何かそういう方向にプロダクトを発展させていけたら嬉しいなと、ポケモン側からはそう願っています。
   translation: 为了给自己打气，我一直把这件事挂在嘴边，不管在公司内部还是对Niantic都反复提起。宝可梦这边衷心希望，产品能一直朝着这个方向演进下去。
 - type: image
-  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p2_p6.jpg
+  image: /assets/img/interviews/2016-08-25-interview-nikkei-utsunomiya-pokemon-go/nikkei_go_p2_p6.webp
   alt: 宝可梦公司专务执行董事宇都宫崇人在摆满各世代宝可梦毛绒玩偶的白色展架前，怀抱皮卡丘微笑合影
   caption: 在宝可梦玩偶展架前怀抱皮卡丘合影的宇都宫崇人专务
 - original: ＊当連載は、日経ビジネス2016年8月22日号特集「世界を変えるポケモンGO これから起こる革新の本質」との連動企画です。併せてこちらもご覧ください。

@@ -88,7 +88,7 @@ parallel_items:
 - original: その勢いにのったまま7月10日には『妖怪ウォッチ2 元祖／本家』が発売され、初週販売本数128万本を記録。一気にスターダムにのし上がり、結果年間売り上げトップの座を獲得することになります。
   translation: 乘着这股热潮，7月10日发售的《妖怪手表2 元祖／本家》首周便卖出128万套，一跃跻身顶流并夺得年度销量桂冠。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/002.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/002.webp
   alt: 《妖怪手表2 元祖／本家》与《真打》实体包装盒合影
   caption: ▲《妖怪手表2 元祖／本家》与《真打》大红大紫！
   caption_original: ▲『妖怪ウォッチ2 元祖／本家』『真打』は大ブレーク！
@@ -147,7 +147,7 @@ parallel_items:
 - original: 6月19日。派生タイトルでこれまでにないエデュケーションタイプのゲームとして、3DS専用タイトル『ポケモンアートアカデミー』が発売。
   translation: 6月19日，在衍生作品中颇为少见的教育类3DS游戏《宝可梦绘心教室》正式发售。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/005.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/005.webp
   alt: 《宝可梦绘心教室》实体包装盒与标题画面
   caption: ▲《宝可梦绘心教室》包装盒与标题画面。
   caption_original: ▲『ポケモンアートアカデミー』パッケージとタイトル画面。
@@ -175,7 +175,7 @@ parallel_items:
 - original: この“おおぞらをとぶ”で行くことができる場所には“マボロシのばしょ”があり、そこでは条件を満たすと歴代の伝説ポケモンを捕まえることができるようになるとのことでした。
   translation: 通过“翱翔天际”还能抵达名为“幻影场所”的区域，满足条件便可收服历代传说宝可梦。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/007.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/007.webp
   alt: 2014年公布的超级烈空坐与超级拉帝欧斯、拉帝亚斯四张官方宣传图拼图
   caption: ▲当时公开的超级烈空坐与拉帝欧斯、拉帝亚斯图片（并排4张，节选自当时报道）。
   caption_original: ▲当時公開されたメガレックウザ、ラティオス・ラティアスの画像（写真4枚並べています。当時の記事より抜粋）
@@ -219,7 +219,7 @@ parallel_items:
 - original: 2月18日。3DSダウンロード先行でパズルゲーム『ポケとる』の配信がスタート。決められた手数のなかでステージクリアを目指す、同じポケモンを3匹以上そろえて消すタイプのパズルゲームです。
   translation: 2月18日，益智消除游戏《宝可梦消消乐》率先在3DS开启下载配信，玩法是在限定步数内将3只及以上相同宝可梦连线消除以通关。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/009.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/009.webp
   alt: 《宝可梦消消乐》标题画面与实机消除画面两张拼图
   caption: ▲《宝可梦消消乐》标题与游戏画面（并排2张，节选自当时报道）。
   caption_original: ▲『ポケとる』タイトルとゲーム画面。（写真2枚並べています。当時の記事より抜粋）
@@ -228,7 +228,7 @@ parallel_items:
 - original: 4月8日。3DSダウンロード配信で『みんなのポケモンスクランブル』が基本無料（アイテム課金あり）でリリース。本作はおもちゃのポケモンを題材にした『ポケモンスクランブル』シリーズの最新作として、『オメガルビー・アルファサファイア』までに登場する719種類のおもちゃのポケモンを集めることができるようになりました。
   translation: 4月8日，免费游玩（含道具内购）的3DS下载游戏《大家的宝可梦乱战》上线。作为玩具宝可梦题材《宝可梦乱战》系列新作，本作可收集截至《欧米伽红宝石·阿尔法蓝宝石》登场的719种玩具宝可梦。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/010.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/010.webp
   alt: 《大家的宝可梦乱战》标题与实机画面四张拼图
   caption: ▲《大家的宝可梦乱战》标题与游戏画面（并排4张，节选自当时报道）。
   caption_original: ▲『みんなのポケモンスクランブル』タイトルとゲーム画面（写真4枚並べています。当時の記事より抜粋）
@@ -265,7 +265,7 @@ parallel_items:
 - original: 9月17日。『ポケモン不思議のダンジョン』シリーズ最新作『ポケモン超不思議のダンジョン』が発売。定評のあるシリーズで世代ごとにリリースされており、『オメガルビー・アルファサファイア』まで登場する720種のポケモンが登場する作品になっています。
   translation: 9月17日，《宝可梦不可思议迷宫》系列新作《宝可梦超级不可思议迷宫》发售。作为每代必出的口碑衍生线，本作收录了截至《欧米伽红宝石·阿尔法蓝宝石》登场的720种宝可梦。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/012.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/012.webp
   alt: 《宝可梦超级不可思议迷宫》包装盒与标题画面
   caption: ▲《宝可梦超级不可思议迷宫》包装盒与标题画面。
   caption_original: ▲『ポケモン超不思議のダンジョン』パッケージとタイトル画面。
@@ -276,7 +276,7 @@ parallel_items:
 - original: 12月2日。3DSダウンロード専用『ポケモンピクロス』がリリース。基本無料でプレイすることができ、課金アイテムで攻略進行を早めることができる作品となっています。
   translation: 12月2日，3DS下载专用《宝可梦绘图方块》发售。游戏本体免费，亦可通过内购道具加快攻略进度。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/013.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/013.webp
   alt: 《宝可梦绘图方块》标题与实机解谜画面两张拼图
   caption: ▲《宝可梦绘图方块》标题与游戏画面（并排2张，节选自当时报道）。
   caption_original: ▲『ポケモンピクロス』タイトルとゲーム画面（写真2枚並べています。当時の記事より抜粋）
@@ -295,7 +295,7 @@ parallel_items:
 - original: 渋いオッサン声でしゃべるピカチュウとコンビを組んで事件を解決するシネマティックアドベンチャーゲーム、ニンテンドー3DSダウンロード専用『名探偵ピカチュウ ～新コンビ誕生～』の配信が2月3日より開始されると電撃発表されました。
   translation: 1月26日，任天堂3DS下载专用电影式冒险游戏《名侦探皮卡丘 ～新搭档诞生～》突击公布，宣布2月3日开启配信——玩家将与操着低沉大叔嗓音说话的皮卡丘搭档破案。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/014.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/014.webp
   alt: 《名侦探皮卡丘 ～新搭档诞生～》主视觉图与实机画面三张拼图
   caption: ▲《名侦探皮卡丘 ～新搭档诞生～》主视觉与游戏画面（并排3张，节选自当时报道）。
   caption_original: ▲『名探偵ピカチュウ ～新コンビ誕生～』メインビジュアルとゲーム画面（写真3枚並べています。当時の記事より抜粋）
@@ -331,7 +331,7 @@ parallel_items:
 - original: また、アーケード版の筐体コントローラーは据置型ゲーム機のパッドタイプを採用し、十字キー／ABXYボタン／LRボタンで構成され、これまでゲームセンターに馴染みの薄いプレイヤーにも扱いやすいように設計されています。
   translation: 街机框体手柄还特意采用家用机样式的手柄布局，配置十字键、ABXY键与LR键，让不太熟悉街机摇杆的玩家也能轻松上手。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/016.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/016.webp
   alt: 《宝可拳 POKKÉN TOURNAMENT》四张实机对战画面拼图
   caption: ▲《宝可拳 POKKÉN TOURNAMENT》游戏画面（并排4张，节选自当时报道）。
   caption_original: ▲『ポッ拳 POKKÉN TOURNAMENT』ゲーム画面（写真4枚並べています。当時の記事より抜粋）
@@ -344,7 +344,7 @@ parallel_items:
 - original: つづく6月2日には、主人公と主要キャラクターのビジュアル、パッケージを飾る伝説ポケモンのソルガレオとルナアーラの詳細が紹介され、さらに冒険となる舞台“アローラ地方”の全体ビジュアルも公開されました。
   translation: 随后的6月2日，主角与主要角色视觉图、封面传说宝可梦索尔迦雷欧与露奈雅拉详情以及冒险舞台“阿罗拉地区”全景图接连揭晓。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/017.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/017.webp
   alt: 2016年公开的阿罗拉地区全景图与男女主角官方视觉图
   caption: ▲当时公开的“阿罗拉地区”与主角视觉图。
   caption_original: ▲当時公開された“アローラ地方”と主人公のビジュアル。
@@ -355,7 +355,7 @@ parallel_items:
 - original: また同時期に、マギアナの入手方法は、この年の夏に『ポケモントレッタ』から代替わりして稼働するキッズ用アミューズメントゲームマシン『ポケモンガオーレ』専用の“ガオーレディスク”が映画館の入場特典として配布され、そのディスクのQRコードを『サン・ムーン』で読み取ると入手できるようになることが判明します。
   translation: 同期也揭晓了玛机雅娜的获取方式：作为当年夏天接替《宝可梦Tretta》投入运营的儿童街机《宝可梦Ga-Olé》专用“Ga-Olé卡盘”随影院入场特典赠送，在《太阳·月亮》中扫描卡盘上的二维码即可领取。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/018.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/018.webp
   alt: 扫描电影入场特典Ga-Olé卡盘二维码领取的玛机雅娜游戏截图
   caption: ▲通过扫描电影入场特典Ga-Olé卡盘二维码获得的玛机雅娜，初训家名为玩家本人。
   caption_original: ▲映画入場特典のガオーレディスクにあるQRで入手したマギアナ。おや名は自分になります。
@@ -387,7 +387,7 @@ parallel_items:
 - original: 簡単に言えば、その現在いる自分の近くに出現するポケモンを捕まえることができるゲームで、まさに現実の世界でポケモンを捕まえる感覚を味わうことができます。
   translation: 简单来说，玩家能捕捉出现在自己身旁的宝可梦，真切体会到在现实世界收服宝可梦的乐趣。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/020.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/020.webp
   alt: 《Pokémon GO》开服初期实机截图，显示作者最初收服的杰尼龟与房间里出现的妙蛙花
   caption: ▲开服初期的《Pokémon GO》实机截图。我第一只抓到的是杰尼龟，光是房间里冒出一只妙蛙花就让我兴奋不已。
   caption_original: ▲サービスイン直後の『ポケモンGO』ゲーム写真。最初に捕まえたのはゼニガメでした。部屋にフシギバナが出現しただけで大興奮でした。
@@ -411,7 +411,7 @@ parallel_items:
 - original: 発売より1ヶ月前となる10月18日。『サン・ムーン』特別体験版の配信がスタートします。『オメガルビー・アルファサファイア』特別体験版のときのように特別にチューンナップされた仕様で無料配信されました。
   translation: 发售前一个月的10月18日，《太阳·月亮》特别体验版开启免费配信，与《欧米伽红宝石·阿尔法蓝宝石》一样采用专门调校的独立内容。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/021.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/021.webp
   alt: 《宝可梦 太阳·月亮》特别体验版四张游戏画面拼图
   caption: ▲《太阳·月亮》特别体验版游戏画面（并排4张，节选自当时报道）。
   caption_original: ▲『サン・ムーン』特別体験版のゲーム画面（写真4枚並べています。当時の記事より抜粋）
@@ -447,7 +447,7 @@ parallel_items:
 - original: この『サン・ムーン』発売と同日に、“Newニンテンドー3DS LL”に“ソルガレオ・ルナアーラ【ブラック】”と“ピカチュウ【イエロー】”の2種類が全国のゲーム取扱店で販売されています。
   translation: 与《太阳·月亮》发售同日，“New任天堂3DS LL”还推出了“索尔迦雷欧·露奈雅拉【黑】”与“皮卡丘【黄】”两款限定机型，在全国游戏门店发售。
 - type: image
-  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/023.jpg
+  image: /assets/img/interviews/2026-08-31-dengeki-30th-ep15-2014-2016-oras-go-sm/023.webp
   alt: New任天堂3DS LL皮卡丘黄限定主机实拍
   caption: ▲我当时购入的是“皮卡丘【黄】”。
   caption_original: ▲私はこのとき“ピカチュウ【イエロー】”を購入しました。

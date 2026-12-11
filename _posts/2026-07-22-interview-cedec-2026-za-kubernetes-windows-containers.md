@@ -36,7 +36,7 @@ source:
   file: 『Pokémon LEGENDS Z-A』におけるKubernetes × Windowsコンテナを活用したCI_CDの構築事例.pdf
   access: CEDiL 免费注册后可下载
 original_link: https://cedil.cesa.or.jp/cedil_sessions/view/3341
-hero_image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-01.jpg
+hero_image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-01.webp
 summary: 过去《宝可梦》系列的 CI/CD 依赖公有云 Windows Server 虚拟机，存在环境更新繁琐、状态难以保障、费用高昂与运行时间受限等问题。在《宝可梦传说 Z-A》开发中，团队引入 Kubernetes 与 Windows 容器，实现按作业需求自动扩缩容、环境代码化与安全隔离，并克服容器镜像拉取耗时、网络稳定性及网络费用翻倍等导入难题，最终稳定运维至发售并显著改善了原有瓶颈。
 session_abstract: |-
   過去のポケモンシリーズの開発ではCI/CDをパブリッククラウドの仮想マシン(Windows Server)で構築していましたが、費用とビルド環境の並列化で課題がありました。
@@ -63,7 +63,7 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-01.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-01.webp
   alt: CEDEC 2026 讲演封面幻灯片，黑底配红蓝橙几何色块，白色标题写有《宝可梦传说 Z-A》基于 Kubernetes 与 Windows 容器的 CI/CD 构建实例，右下标注 GAME FREAK 髙山玲央名
 - original: |-
     『Pokémon LEGENDS Z-A』における
@@ -77,7 +77,7 @@ parallel_items:
 
     株式会社 GAME FREAK 髙山玲央名
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-02.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-02.webp
   alt: 讲演须知幻灯片，列出可拍照与发社交平台、设有 Ask the Speaker 环节及计划在 CEDiL 公开资料，下方配有绿色相机“摄影 OK”与橙色对话气泡“社交平台投稿 OK”图标
 - original: |-
     本講演について
@@ -91,7 +91,7 @@ parallel_items:
     - 设有 Ask the Speaker 环节
     - 资料计划在 CEDiL 上公开
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-03.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-03.webp
   alt: 引言幻灯片，分三条说明将《宝可梦》系列 CI/CD 构建环境从公有云虚拟机迁移至 Kubernetes Windows 容器的背景，底部蓝框注明本讲演以 Z-A 简称《宝可梦传说 Z-A》
 - original: |-
     はじめに
@@ -115,7 +115,7 @@ parallel_items:
 
     本讲演中，为表述方便，将《宝可梦传说 Z-A》简称为 Z-A。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-04.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-04.webp
   alt: 讲者自我介绍幻灯片，列出髙山玲央名 2020 年作为构建工程师加入 GAME FREAK 研究开发部环境组及负责开发基础设施改善、安全强化与成本优化的履历
 - original: |-
     - 所属：研究開発部 環境セクション
@@ -131,7 +131,7 @@ parallel_items:
     - 横向参与《宝可梦》系列开发的 CI/CD 构建与工具开发
     - 目前主要负责开发基础设施的服务水平改善、安全强化与成本优化
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-05.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-05.webp
   alt: 讲演目录幻灯片，列举四章结构：Z-A 之前的 CI/CD 构建环境介绍与课题、采用 Windows 容器与 Kubernetes 的理由、导入时的课题与对策、导入成果与总结
 - original: |-
     目次
@@ -150,7 +150,7 @@ parallel_items:
   original: Z-A以前のCI/CD ビルド環境の紹介
   translation: Z-A 之前的 CI/CD 构建环境介绍
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-07.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-07.webp
   alt: Z-A 之前 CI/CD 构建环境示意图，左侧展示 GitLab CI 下按项目 A、项目 B 与引擎开发团队划分的约 90 台 Windows VM 节点池，右侧说明使用 Azure Windows VM 且仅在工作时间运行，底部绿框注明必须使用 Windows 环境
 - original: |-
     CI/CDにおけるビルド環境 (Z-A以前)
@@ -184,7 +184,7 @@ parallel_items:
     ［节点池示意图］项目 A（Windows VM…）｜项目 B（Windows VM…）｜引擎开发团队（Windows VM…）——合计约 90 台 Windows VM
     因开发环境与平台要求，必须使用 Windows 构建环境
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-08.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-08.webp
   alt: Z-A 之前混合云构建架构图，展示办公据点的 GitLab 服务器经专网与互连据点路由器，分别通过 Direct Connect 连接 AWS（CodeArtifact、Amazon S3）与通过 ExpressRoute 连接 Azure Virtual Machine Scale Sets 中的 Windows VM 构建节点
 - original: |-
     CI/CDにおけるビルド環境 (Z-A以前)
@@ -206,7 +206,7 @@ parallel_items:
     办公据点：GitLab 服务器（源代码管理 / CI/CD 控制）
     网络链路：办公据点 ── 私有专网 ── 互连据点 DC（Router）── Direct Connect（私有专网）接 AWS ／ ExpressRoute（私有专网）接 Azure
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-09.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-09.webp
   alt: CI/CD 规模统计幻灯片，列出单次构建耗时约 20 至 30 分钟、日均执行 1200 至 1800 次，折合每日约 625 小时构建需求，平时由 90 台工作时间 8 小时节点勉强支撑
 - original: |-
     CI/CDの規模
@@ -228,7 +228,7 @@ parallel_items:
   original: Z-A以前のCI/CD ビルド環境の課題
   translation: Z-A 之前 CI/CD 构建环境的课题
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-11.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-11.webp
   alt: 课题一幻灯片，蓝框流程列出环境更新的三个手动步骤：创建 Azure VM 机器镜像、部署验证用 VM、重建生产环境 VM，底部红框强调维护负担逐年加重
 - original: |-
     課題①：不定期に発生するCI/CD環境の更新作業が煩雑
@@ -254,7 +254,7 @@ parallel_items:
 
     需要维护的 CI/CD 环境数量逐年增加，作业负担越来越重
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-12.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-12.webp
   alt: 课题二幻灯片，以红字箭头指出手动管理 VM 镜像难以保障环境状态而沦为“秘传酱汁”、残留上次作业结果影响构建稳定性，以及遗忘清理认证信息带来安全风险
 - original: |-
     課題②：ビルド環境の状態を担保しづらい
@@ -275,7 +275,7 @@ parallel_items:
     - 若在 Post 处理中忘记清理认证信息，可能被其他作业误用 → 安全风险
   note: “秘传酱汁”是日本 IT 圈常用比喻，指历经多年手动修补叠加、无人说清内部具体配置且难以复现的“祖传环境”。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-13.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-13.webp
   alt: 课题三幻灯片，以红字标注工作时间常驻约 90 台固定节点在空闲时段造成浪费、更新时增设验证 VM 增加开支，灰框附注尝试过竞价实例但中断恢复不稳定
 - original: |-
     課題③：クラウド費用の負担が大きくなっていた
@@ -297,7 +297,7 @@ parallel_items:
     削减计算费用一直步履维艰。
     ※ 也尝试过竞价实例（Spot Instance），但构建中发生中断时的恢复不够稳定，判断无法满足现场要求的服务水平
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-14.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-14.webp
   alt: 课题四幻灯片，说明因成本限制仅在工作时间开启 CI/CD、周末或夜间运行需事先协调，红框指出成本与开发者便利性形成权衡并损害开发体验
 - original: |-
     課題④：CI/CD稼働時間の制限
@@ -315,7 +315,7 @@ parallel_items:
 
     成本制约成为损害开发者体验的因素
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-15.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-15.webp
   alt: 过渡总结幻灯片，以两句设问“能否灵活切换构建环境”“能否按作业需求自动扩缩 VM”经向下箭头引出底部蓝框结论：开始探讨 CI/CD 环境的容器化与 Kubernetes 化
 - original: |-
     仮想マシンベースのビルド環境に限界を感じた
@@ -336,7 +336,7 @@ parallel_items:
   original: WindowsコンテナとKubernetesを採用した理由
   translation: 采用 Windows 容器与 Kubernetes 的理由
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-17.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-17.webp
   alt: 采用容器的理由第一页，以蓝字小节列举单主机安全共存多版本、用 Dockerfile 以代码定义构建环境以及利用镜像标签轻松并行运行与回滚三大优势
 - original: |-
     コンテナを採用した理由 - 1 / 2
@@ -365,7 +365,7 @@ parallel_items:
 
     通过容器化解决“繁琐的环境更新作业”与“环境状态保障”难题
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-18.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-18.webp
   alt: 采用容器的理由第二页，说明容器相比 VM 更易按作业快速创建与销毁干净的运行环境，避免作业残留与凭证泄漏，底部蓝框总结其对安全与稳定性的改善
 - original: |-
     - クリーンな実行環境を担保しやすい
@@ -383,7 +383,7 @@ parallel_items:
 
     通过容器化改善安全性与稳定性课题
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-19.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-19.webp
   alt: 采用 Kubernetes 的理由幻灯片，分两大蓝字要点阐述支持主流 CI 工具联动并按需自动扩缩容 VM，以及基于开源标准与多云托管服务可复用配置并避免供应商锁定
 - original: |-
     Kubernetesを採用した理由
@@ -410,7 +410,7 @@ parallel_items:
       - 主流云厂商均提供托管服务
       - 迁移至其他托管服务或本地环境时，Kubernetes 的 Manifest 清单文件大部分可直接复用
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-20.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-20.webp
   alt: 导入验证结果幻灯片，蓝字指出在 AWS 与 Azure 混合云各自的托管 Kubernetes 服务中均验证了不降性能的自动扩缩容，红字引出镜像拉取耗时、容器网络稳定性与意外网络费用三大新课题
 - original: |-
     - ゲームフリークではAWSとAzureをハイブリッドで運用
@@ -441,7 +441,7 @@ parallel_items:
   original: コンテナイメージの取得時間
   translation: 容器镜像的拉取耗时
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-22.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-22.webp
   alt: 容器镜像体积对比表，列出 Alpine、Debian、Ubuntu 与红框标出的三种 Windows 镜像解压前后体积，其中 Windows Server Core 解压后达 4.9GB，底部说明因 Nano Server 无法运行构建工具而选用 Windows Server Core
 - original: |-
     WindowsのコンテナイメージはLinuxと比べて桁違いにサイズが大きい
@@ -469,7 +469,7 @@ parallel_items:
 
     构建用镜像的基础镜像选用 Windows Server Core（Nano Server 无法运行构建工具）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-23.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-23.webp
   alt: 作业耗时流程图，以绿黄红蓝四段横向箭头对比作业启动各阶段耗时：节点分配在 1 分钟内，镜像拉取却耗时 15 至 20 分钟，几乎与 20 至 30 分钟的构建本身相当，下方红字指出其无法满足实用需求
 - original: |-
     ジョブ開始時のイメージ取得時間が最大の課題
@@ -495,7 +495,7 @@ parallel_items:
 
     这是 VM 时代不存在的开销，这样无法满足实用需求
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-24.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-24.webp
   alt: 镜像耗时改善方案对比页，先以红字否决仅靠优化镜像体积的方案一，再以蓝字提出作为核心对策的方案二——仅将作业调度至已缓存镜像的节点，并引出两种实现方法
 - original: |-
     改善案
@@ -539,7 +539,7 @@ parallel_items:
 
     方法① - 活用 Kubernetes 的 DaemonSet 与 Taint
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-26.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-26.webp
   alt: Kubernetes 术语预告页，简洁列出接下来说明将用到的三个核心概念：Pod、DaemonSet 与 Taint/Toleration
 - original: |-
     登場するKubernetes用語
@@ -555,7 +555,7 @@ parallel_items:
     - DaemonSet
     - Taint / Toleration
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-27.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-27.webp
   alt: Pod 概念图解页，左侧文字说明 Pod 为最小运行单元及按作业启停机制，右侧嵌套框图展示 Windows Node 内单个 Pod 包含通过 localhost 通信的 Build Container 与 Helper Container
 - original: |-
     Pod（ポッド） ／ Windows Node ／ Pod
@@ -580,7 +580,7 @@ parallel_items:
 
     ［图解］Windows Node → Pod（localhost 通信）：Build Container（执行实际构建处理的容器）｜Helper Container（负责与 GitLab 服务器通信的容器）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-28.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-28.webp
   alt: DaemonSet 概念图解页，左侧说明其在符合条件的每个节点上自动部署单个 Pod，右侧连线图示意橙色 DaemonSet 向三个 Windows Node 各分发一个 Pod 并对紫色 Linux Node 标红叉排除
 - original: |-
     DaemonSet（デーモンセット）
@@ -601,7 +601,7 @@ parallel_items:
 
     ［图解］DaemonSet → 3 个 Windows Node（各部署 1 个 Pod），排除 Linux Node
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-29.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-29.webp
   alt: Taint 与 Toleration 机制图解页，左侧定义节点拒绝标记与 Pod 容忍标记，右侧上下两组示意图分别展示无 Toleration 的 Pod 被带 Taint 节点拒绝、而携带匹配 Toleration 的 Pod 获准调度至 SSD 节点
 - original: |-
     あるNodeに特定のPodのみスケジュールする仕組み
@@ -631,7 +631,7 @@ parallel_items:
 
     ［图解］无 Toleration 的 Pod 无法调度至带 Disk=SSD:NoSchedule 的 Windows Node；带对应 Toleration 的 Pod 可调度至 SSD 节点，仍被 HDD 节点拒绝
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-30.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-30.webp
   alt: 组合实现流程页，以三层向下箭头的矩形框概括方案步骤：步骤一用 DaemonSet 部署缓存 Pod、步骤二对非 Running 节点添加 Taint、最终目标实现仅向已缓存节点调度作业
 - original: |-
     これらの機能を組み合わせて実現
@@ -645,7 +645,7 @@ parallel_items:
     STEP②　对缓存 Pod 处于非 Running 状态的节点添加 Taint
     GOAL　仅将作业调度到已缓存镜像的节点
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-31.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-31.webp
   alt: 步骤一图解页，左侧说明用 DaemonSet 在所有 Windows 节点常驻 Sleep 状态的缓存 Pod 以触发镜像拉取，右侧架构图展示橙色 DaemonSet 向三个 Windows 节点分发 Cache Pod 并跳过 Linux 节点
 - original: |-
     - DaemonSetを使って全てのWindowsノード
@@ -667,7 +667,7 @@ parallel_items:
     确保所有 Windows 节点都拉取（缓存）了构建用镜像
     ［图解］DaemonSet → 3 个 Windows Node（各部署 Cache Pod），排除 Linux Node
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-32.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-32.webp
   alt: 步骤二图解页，左侧说明以独立监控 Pod 依据缓存 Pod 状态动态增删 Taint，右侧架构图展示处于 Pending 的 Windows Node 1 被添加 Cache=false:NoSchedule 污点，已 Running 的 Node 2 则解除污点
 - original: |-
     - DaemonSetでイメージを取得している間にジョブが
@@ -699,7 +699,7 @@ parallel_items:
     防止作业被分配到尚未拉取完镜像的节点
     ［图解］状态监控 / Taint 管理 Pod → Windows Node 1（Cache Pod Pending… → 添加 Taint：Cache=false:NoSchedule）｜Windows Node 2（Cache Pod Running → 解除 Taint）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-33.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-33.webp
   alt: 调度目标达成图解页，右侧架构图显示不带 Toleration 的 Build Pod 被绿圈准入已缓存的 Windows Node 2，同时被红叉阻挡在带 Taint 的未缓存 Node 1 之外，实现免等待拉取立即构建
 - original: |-
     GOAL  イメージキャッシュ済みノードにのみジョブをスケジュールする
@@ -721,7 +721,7 @@ parallel_items:
     无需等待镜像 pull 即可立即开始构建
     ［图解］Build Pod（无 Toleration）→ 调度至 Windows Node 2（Cache Pod Running），跳过 Windows Node 1（Cache Pod Pending… / Cache=false:NoSchedule）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-34.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-34.webp
   alt: 节点生命周期图解第一页，分三栏横向流程展示步骤一 Cluster AutoScaler 扩容空节点、步骤二启动即自动加 Taint 并部署 Pending 缓存 Pod、步骤三缓存 Pod 就绪后自动解除 Taint 开放调度
 - original: |-
     ノードライフサイクル 1/2 ／ ① スケールアウト ／ (ノード作成) ／ Windows Node
@@ -744,7 +744,7 @@ parallel_items:
     ② 部署 Cache Pod 与自动添加 Taint：节点启动后立即自动添加 Taint（Cache=false:NoSchedule），并通过 DaemonSet 部署 Cache Pod（Pending…），此时构建 Pod 不会被调度。
     ③ 解除 Taint：当 Cache Pod 状态变为 Running 时自动解除 Taint，构建 Pod 变为可调度状态。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-35.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-35.webp
   alt: 节点生命周期图解第二页，左侧两栏接续展示步骤四构建作业作为 Build Pod 即时拉起执行、步骤五空闲后缩容停机，右侧要点以红字强调缩容必须选择“停止”而非“销毁”以保留镜像缓存磁盘
 - original: |-
     ノードライフサイクル 2/2 ／ ④ ビルドジョブ実行
@@ -767,7 +767,7 @@ parallel_items:
     - 若选“销毁”，已缓存镜像的磁盘也会一并销毁
     - 缩容务必选择“停止”模式
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-36.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-36.webp
   alt: 方法一利弊分析页，上方蓝栏列出不依赖特定云厂商、标准 Kubernetes 功能可复用于本地集群的优点，下方红栏指出新建节点需 30 至 45 分钟预热且停机保留磁盘持续产生费用的缺点
 - original: |-
     このアプローチのメリット・デメリット
@@ -799,7 +799,7 @@ parallel_items:
 
     方法② - 活用自定义机器镜像
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-38.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-38.webp
   alt: 自定义机器镜像方案图解页，左侧说明先将构建镜像预拉取进节点镜像，右侧流程图展示从容器镜像仓库拉取镜像制作包含 Image cache 的自定义镜像，再由其向 Kubernetes 集群批量启动预缓存 Windows 节点
 - original: |-
     イメージpull
@@ -828,7 +828,7 @@ parallel_items:
 
     ［图解］容器镜像仓库（Container Image）── 镜像 pull ── Windows Node 自定义机器镜像（System Volume / Image cache）── 启动节点 ── Kubernetes 集群（各 Windows Node 自带 image cache）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-39.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-39.webp
   alt: 方法二利弊分析页，上方蓝栏强调无预热时间可瞬时扩容且无需维护自定义调度资源，下方红栏指出截至 2026 年 6 月仅 AWS 支持而 Azure 与 GCP 尚未支持，且需维护自定义镜像
 - original: |-
     このアプローチのメリット・デメリット
@@ -855,7 +855,7 @@ parallel_items:
       - GCP：未支持
     - 需要管理自定义机器镜像
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-40.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-40.webp
   alt: 方法选型对比页，上方四行表格从供应商依赖、预热时间、磁盘费用与运维负担四维度对比方法一与方法二，下方说明因选用 Windows 实例更便宜但暂不支持自定义镜像的 AKS 而选定方法一，绿框补充本地或 AWS 环境可优先考虑方法二
 - original: |-
     ゲームフリークではアプローチ① DaemonSet + Taintを選択
@@ -898,7 +898,7 @@ parallel_items:
   original: Windowsコンテナネットワークの安定性
   translation: Windows 容器网络的稳定性
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-42.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-42.webp
   alt: 实际网络故障说明页，以红字突出特定节点偶发无法解析 GitLab 服务器 DNS 导致作业必败，重启节点即可恢复，底部红框备注发生频率低且难以定位复现条件
 - original: |-
     実際に発生した問題：GitLabサーバーのDNS名前解決に失敗
@@ -917,7 +917,7 @@ parallel_items:
 
     虽然发生频率较低，但呈不定期出现，难以定位复现条件
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-43.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-43.webp
   alt: 网络故障临时对策架构图，右侧展示 DaemonSet 在三个 Windows 节点部署 Liveness Pod，当 Node 3 出现 CrashLoopBackOff 时，经由 Kubernetes 日志送往 Azure Monitor Log Analytics 触发警报规则，调用 Azure Functions 自动重启异常 VM
 - original: |-
     暫定対処：DaemonSetで疎通監視 → 問題ノードを自動再起動
@@ -949,7 +949,7 @@ parallel_items:
     ［图解］Kubernetes 集群（Node 1/2 Running，Node 3 CrashLoopBackOff）→ ① 发送 Kubernetes 日志至 Azure Monitor Log Analytics → ② 日志监控触发警报规则 → ③ 触发事件调用 Azure Functions → ④ 自动重启异常 VM
   note: CrashLoopBackOff 是 Kubernetes 中 Pod 反复启动失败并进入退避重启循环的状态。
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-44.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-44.webp
   alt: Windows 容器网络排障难点图解页，左侧列出多层封装难定界与 Pod 销毁导致故障状态挥发两大原因，右侧五层堆叠图以醒目橙块标出隐藏在 OS 内部的 HNS/VFP 层，底部附注 HNS 与 VFP 定义
 - original: |-
     ① 多層構造で「どの層が原因か」を切り分けにくい
@@ -985,7 +985,7 @@ parallel_items:
     ※ HNS（Host Network Service）：管理容器虚拟网络、端点与策略的控制平面，API 为 HCN（Host Compute Network）
     ※ VFP（Virtual Filtering Platform）：在 Hyper-V 虚拟交换机上执行 NAT、负载均衡、ACL 等数据包处理的数据平面
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-45.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-45.webp
   alt: 后续监控强化规划页，说明在 kube-state-metrics 与 cAdvisor 基础上引入 windows_exporter 以 HostProcess 容器记录 HNS 与 HCS 时序状态，并以 CrashLoop 自动触发 Microsoft SDN 诊断脚本保存日志至持久存储
 - original: |-
     - kube-state-metrics・cAdvisorによる監視は行っていたが、これだけでは不十
@@ -1013,7 +1013,7 @@ parallel_items:
   original: 想定外のネットワーク費用の増加
   translation: 意料之外的网络费用增加
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-47.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-47.webp
   alt: 云成本变化对比柱状图页，文字指出引入自动扩缩容后计算费用下降 50% 但网络费用却翻倍，下方柱状对比图直观呈现迁移前后计算柱减半、网络柱增加 100% 及磁盘费用略升的趋势
 - original: |-
     コンピューティング費用は削減できたが、別の費用が増えた
@@ -1031,7 +1031,7 @@ parallel_items:
 
     ［成本对比图］Before vs After：计算减少 50%、网络增加 100%、磁盘略有上升
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-48.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-48.webp
   alt: 网络费用翻倍原因对比图，左侧文字与右侧双栏架构图并列对比迁移前后：VM 时代下载一次依赖包即可本地缓存复用，容器化后每个 Build Pod 在作业结束即销毁，导致每次构建都需跨云从 AWS CodeArtifact 重新拉取
 - original: |-
     コンテナ移行後、パッケージダウンロードの通信量が急増
@@ -1057,7 +1057,7 @@ parallel_items:
     - 已下载的依赖包也随之消失
     - 每次执行构建作业都必须重新跨云拉取（Build Pod 1/2 每次构建均重新从 AWS CodeArtifact 下载）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-49.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-49.webp
   alt: 依赖包缓存对策说明页，阐述利用 GitLab CI 缓存功能将依赖包以 Git 锁定文件为键存至同区域 Azure Blob Storage，命中即免费内网读取，未命中才回源 AWS CodeArtifact 并回写缓存，蓝框注明网络费用已回落至 VM 时代水平
 - original: |-
     対策：パッケージキャッシュの仕組みを導入
@@ -1087,7 +1087,7 @@ parallel_items:
 
     成功将网络费用压回 VM 时代水平
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-50.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-50.webp
   alt: 最终混合云整体架构图，展示办公据点 GitLab 经互连据点专网对接 AWS（CodeArtifact 源站与 S3 构建产物）及 Azure Kubernetes Service，AKS 内含自动扩缩容 Windows 节点池、Linux Runner 管理器、缓存与监控机制及 ACR 和 Blob Storage
 - original: |-
     GitLab Runner マネージャー (Linux)
@@ -1120,7 +1120,7 @@ parallel_items:
       - 缓存控制与监控：仅向已缓存节点分配 Build Pod，异常节点自动重启
     - Azure 配套服务：Azure Container Registry（构建用镜像管理·镜像拉取）、Azure Blob Storage（依赖库与包管理·缓存读取）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-51.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-51.webp
   alt: 最终 Azure 内部详细架构图，精细绘出 AKS 中 Windows 用户节点池三个节点各自运行 Cache Pod、Build Pod 与 Liveness Pod 的 Taint 与异常重启状态，以及 Linux 节点池的 Runner 管理器、缓存控制 Pod、ACR、Blob Storage、Log Analytics 与 Azure Functions 的交互链路
 - original: |-
     最終的なアーキテクチャ(Azure内部)
@@ -1153,7 +1153,7 @@ parallel_items:
       - Linux 用户节点池：GitLab Runner 管理器、缓存控制 Pod（Taint 控制）
     - 异常自愈链路：Kubernetes 日志 → Azure Monitor / Log Analytics（日志监控·警报规则）→ 事件触发 → Azure Functions（异常节点自动重启）
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-52.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-52.webp
   alt: Azure 架构迁移前后对比图，左右两框并置 Before（Virtual Machine Scale Sets 定时调度 Windows VM 机器镜像）与 After（Azure Kubernetes Service 按需自动扩缩容 Windows 容器 Pod，并配合 ACR 拉取镜像与 Blob Storage 读取依赖包缓存）
 - original: |-
     Azure構成のBefore & After
@@ -1192,7 +1192,7 @@ parallel_items:
   original: 導入成果・まとめ
   translation: 导入成果·总结
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-54.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-54.webp
   alt: 导入成果一幻灯片，列出以 Dockerfile 自动构建并推送镜像至仓库、作业侧改标签即可切换环境的改进，底部蓝字总结环境更新耗时从原本 1 至 2 天缩短至约 2 小时
 - original: |-
     成果① ビルド環境の更新作業にかかる時間が大幅短縮
@@ -1210,7 +1210,7 @@ parallel_items:
 
     原本耗时 1～2 天的作业，如今约 2 小时即可完成
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-55.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-55.webp
   alt: 导入成果二幻灯片，说明计算费用削减 50% 及免去验证用 VM 开销，并列出控制平面、停机 OS 磁盘、镜像仓库与包缓存等预期内新增支出，底部蓝字亮出 Azure 整体成本削减 35% 的总成果
 - original: |-
     成果② クラウド費用の削減効果
@@ -1237,7 +1237,7 @@ parallel_items:
 
     Azure 整体费用削减 35%
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-56.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-56.webp
   alt: 导入成果三幻灯片，回顾过去因成本限制仅在工作时间运行 CI/CD 需提前申请加班构建的痛点，展示按需自动扩缩容后取消时段限制，底部蓝字突出周末与夜间均可随时使用
 - original: |-
     成果③ CI/CD稼働時間の制限撤廃による開発体験の向上
@@ -1255,7 +1255,7 @@ parallel_items:
 
     CI/CD 在周末与夜间也可随时使用
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-57.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-57.webp
   alt: 讲演总结幻灯片，红字坦承容器化后尤其在网络方面的排障难度高于 VM 时代，蓝字汇总三大硬成果（更新缩至 2 小时、Azure 降本 35%、取消运行时间限制），末尾强调将持续强化监控以改善排障课题
 - original: |-
     まとめ
@@ -1280,7 +1280,7 @@ parallel_items:
       - 取消按工作时间限制 CI/CD 运行：显著改善开发体验
     - 今后将继续强化监控环境，持续改进故障排查方面的课题
 - type: image
-  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-59.jpg
+  image: /assets/img/interviews/2026-07-22-interview-cedec-2026-za-kubernetes-windows-containers/slide-59.webp
   alt: 附录参考资料幻灯片，列出七条官方与开源技术文档链接，涵盖微软 Windows 容器排障与性能调优指南、Microsoft SDN 诊断脚本、已知问题追踪，以及 GitLab Runner、GitHub Actions 与 Jenkins 的 Kubernetes Windows 支持文档
 - original: |-
     - Kubernetes / Windowsコンテナのトラブルシューティング

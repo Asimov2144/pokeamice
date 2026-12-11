@@ -35,7 +35,7 @@ parallel_items:
   original: Son palabras del veteranísimo productor Junichi Masuda (que también es el responsable de la música desde los inicios, incluyendo la de ‘Pokémon Go’) y del actual director, Shigeru Ohmori, a los que hemos tenido el placer de entrevistar para repasar dos décadas de historia inamovible del videojuego.
   translation: 这是资深制作人增田顺一（他同时也是自系列伊始便负责音乐的制作人，包括《Pokémon GO》的音乐）与现任总监大森滋的原话。我们有幸采访了他们，一同回顾了电子游戏史上不可动摇的二十年历程。
 - type: image
-  src: /assets/img/interviews/2016-12-05-interview-gq-spain-sun-moon-masuda-ohmori/01_hero_masuda_ohmori_gq.jpg
+  src: /assets/img/interviews/2016-12-05-interview-gq-spain-sun-moon-masuda-ohmori/01_hero_masuda_ohmori_gq.webp
   alt: 大森滋与增田顺一怀抱小火龙与皮卡丘玩偶合影
   caption: 大森滋（左，《宝可梦 太阳·月亮》总监）与增田顺一（右，制作人兼系列作曲家）在接受专访期间的合影。
 - type: dialogue

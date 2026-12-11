@@ -31,7 +31,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/nzih4t8lw3xy/
-hero_image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-cg-animator/002.jpg
+hero_image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-cg-animator/002.webp
 summary: Creatures 动画师 I.K. 2024 年入职，在宝可梦 CG 工作室负责为宝可梦添加动作。他谈到了解宝可梦个性、以严格标准打磨品质，以及团队中互相启发的氛围与今后的成长目标。
 entities:
   people: []
@@ -60,7 +60,7 @@ parallel_items:
   speaker: I.K.
   role: answer
 - type: image
-  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-cg-animator/001.jpg
+  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-cg-animator/001.webp
   alt: I.K. 全身竖幅肖像：身穿蓝白条纹长袖衬衫内搭白色T恤、浅蓝牛仔裤与蓝白运动鞋，双手叉腰站在明亮天蓝色摄影棚背景前微笑
   caption: I.K.｜宝可梦 CG 工作室 数字开发本部第 5 美术团队 动画师（2024 年入职；所载职种与经历为采访当时信息）
 - original: I.K.　ポケモンCGスタジオ　デジタル開発本部 第5アートチーム　アニメーター 2024年入社
@@ -96,7 +96,7 @@ parallel_items:
   speaker: I.K.
   role: answer
 - type: image
-  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-cg-animator/002.jpg
+  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-cg-animator/002.webp
   alt: I.K. 横幅半身肖像：身穿蓝白条纹衬衫与白色T恤站在明亮天蓝色背景前，双手将一只小小象毛绒玩偶举在头顶，面向镜头开怀微笑
   caption: 头顶小小象毛绒玩偶留影的动画师 I.K.
 - type: heading
@@ -152,7 +152,7 @@ parallel_items:
   original: Holiday Schedule
   translation: 假日安排
 - type: image
-  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-cg-animator/003.png
+  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-cg-animator/003.webp
   alt: I.K. 圆形头像照：在天蓝色背景前身穿蓝白条纹衬衫与白T恤微笑，左肩上立着一只小小象毛绒玩偶
   caption: 肩头带着小小象毛绒玩偶的 I.K.
 - original: サッカー観戦が趣味で、深夜に生放送している海外チームの試合をよく観ています。日中は映画を観に行くことが多く、のんびり過ごしています。

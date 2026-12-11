@@ -59,7 +59,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2014-11-11-interview-nintendolife-2014-11-oras-masuda-ohmori/000.jpg
+  image: /assets/img/interviews/2014-11-11-interview-nintendolife-2014-11-oras-masuda-ohmori/000.webp
   alt: Nintendo Life 2014 年专访题图：《宝可梦 欧米茄红宝石·阿尔法蓝宝石》宣传视觉。
 - original: Pokémon Omega Ruby & Alpha Sapphire are the dominant arrival on the Holiday horizon for 3DS, making this the second year running — after X & Y in the same period during 2013 — that the franchise has led the way for Nintendo's portable. Pre-order numbers have been impressive, which Nintendo is linking to a mix of current day fans and those that enjoyed the GBA originals 12 years ago and are now keen to return — these are games that should have little trouble succeeding.
   translation: 《宝可梦 欧米伽红宝石·阿尔法蓝宝石》是 3DS 年末假日档期当之无愧的重磅主角——继 2013 年同期《X·Y》之后，该系列已连续第二年为任天堂掌机领衔挂帅。本作预售数据十分亮眼，任天堂将其归功于当下活跃粉丝与 12 年前喜爱 GBA 原版、如今踊跃回归的老玩家的双重汇流——这两部作品大获成功几乎毫无悬念。
@@ -82,7 +82,7 @@ parallel_items:
   translation: 关都和城都更多是以东京、京都、大阪这些日本大都市为意象蓝本，整体上带有更浓厚的都市生活气息。到了丰缘地区，我则想呈现丰饶的大自然风貌，所以设计了许多高山与森林。我小时候，外公外婆住在九州，我常去探望他们；每次去那儿，我都整天捉虫子、在河里嬉戏、抓小鱼，过着这样的日子，所以我很想把那份置身自然的感受带进游戏里。
   pull: 关都和城都更多带有东京、京都、大阪般的都市气息；到了丰缘地区，我想把童年去九州探望外公外婆时捉虫戏水的那份自然感受带进游戏里。
 - type: image
-  image: /assets/img/interviews/2014-11-11-interview-nintendolife-2014-11-oras-masuda-ohmori/001.jpg
+  image: /assets/img/interviews/2014-11-11-interview-nintendolife-2014-11-oras-masuda-ohmori/001.webp
   alt: 《宝可梦 欧米茄红宝石》与《阿尔法蓝宝石》双版本包装盒绘。
   caption: 《宝可梦 欧米茄红宝石·阿尔法蓝宝石》双版本包装
   caption_original: Both Boxes

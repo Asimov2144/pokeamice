@@ -51,7 +51,7 @@ topics:
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.jpg
+  image: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.webp
   alt: 任天堂 64《宝可梦随乐拍》（Pokémon Snap）美版游戏包装封面
 - original: 'During our time at Game Freak we spoke with studio co-founder, composer, producer, and director Junichi Masuda and director Shigeru Ohmori extensively about the core Pokémon RPGs, but we did sneak in one question about the Pokémon spin-offs. The franchise has found the most success as an RPG, but it has explored nearly every genre on nearly every platform. Our question for Masuda and Ohmori was simple: what''s your favorite one?'
   translation: "在 Game Freak 探访期间，我们与工作室联合创始人、作曲家、制作人兼总监增田顺一以及总监大森滋就《宝可梦》核心 RPG 展开了深入交谈，同时也趁机追问了一个关于宝可梦衍生作品的问题。该系列作为 RPG 取得了最大成功，但它也几乎在各大平台上涉足了几乎所有游戏类型。我们向增田和大森提出的问题很简单：你们最喜欢哪一款？"

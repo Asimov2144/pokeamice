@@ -10,7 +10,7 @@ source_kind: media_interview
 author: 周刊 Fami通 采访组
 translator: Poke Amice Studio
 interviewee: 增田顺一、景山将太
-hero_image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_05.jpg
+hero_image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_05.webp
 toc: true
 toc_sticky: true
 parallel_view: translation
@@ -54,31 +54,31 @@ parallel_items:
   translation: 2013年11月16日（周六），在宝可梦中心横滨举办了由 GAME FREAK 总监增田顺一与声音总监景山将太主讲的对谈活动——“《宝可梦 X·Y》粉丝见面会 in 宝可梦中心横滨”。本次活动以“音乐”为主题，现场特别准备了合成器，两位嘉宾围绕点缀任天堂3DS 游戏《宝可梦 X·Y》的配乐、自《宝可梦 红·绿》延续至今的音乐编曲，以及11月13日刚刚发售的原声带《任天堂3DS 宝可梦 X·Y 超级音乐合辑》等话题展开畅谈。活动当天共举办三场，下文将报道压轴的第三场实况。
   note: 宝可梦中心横滨是官方直营店，常举办各类活动；《任天堂3DS 宝可梦 X·Y 超级音乐合辑》为官方原声带名称。
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_01.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_01.webp
   alt: 宝可梦中心横滨张贴的《宝可梦 X·Y》粉丝见面会活动海报、入场受理牌与原声带购入特典告示
   caption: 上午10点30分起发放抽签券，共150名幸运观众（每场50人）得以参加粉丝见面会。
   caption_original: ▲午前10時30分に抽選券が配布され、運がよかった計150名（各回50名）がファンミーティングに参加できた。
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527c334c9.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527c334c9.webp
   alt: 小朋友在工作人员处领取《宝可梦 X·Y》粉丝见面会入场券与纪念卡片
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_03.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_03.webp
   alt: 到场粉丝手提黄色皮卡丘造型帆布袋
   caption: 热情的粉丝赶到会场。
   caption_original: ▲熱心なファンが会場に駆け付けた
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527cc8f42.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527cc8f42.webp
   alt: 前排小粉丝在雅马哈 MOTIF8 合成器前举起任天堂 3DS 拍摄舞台画面
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_05.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_05.webp
   alt: 增田顺一与景山将太在宝可梦中心横滨联谊大厅向台下挥手致意，全场粉丝举手回应
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/001.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/001.webp
   alt: 在粉丝见面会舞台上手持麦克风发言的增田顺一
   caption: 增田顺一（GAME FREAK 总监）：《宝可梦 X·Y》总监。作为 GAME FREAK 创始成员之一，他参与了至今全部《宝可梦》系列作品的开发，职务涵盖统筹指导、游戏设计、作曲与剧本创作等诸多领域。
   caption_original: 増田順一氏（ゲームフリーク・ディレクター） 『ポケットモンスター Ｘ・Ｙ』ディレクター 株式会社ゲームフリーク創立メンバーの一員として、これまでの『ポケットモンスター』シリーズ全作品の開発に携わってきた。職務内容はディレクションを中心に、ゲームデザイン、作曲、シナリオ創作など、多岐に渡る。
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527ca31cb.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527ca31cb.webp
   alt: 在粉丝见面会舞台上面带微笑手持麦克风发言的景山将太
 - type: dialogue
   speaker: 增田顺一
@@ -96,38 +96,38 @@ parallel_items:
   note: 《卡洛斯的主题》与《布拉塔诺宝可梦研究所》为同旋律改编，通过改变拍子和调性呼应博士与地区的关联。
   role: answer
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/002.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/002.webp
   alt: 聚集在宝可梦中心横滨入口玻璃门外围观活动的大批粉丝
   caption: 还有许多粉丝未能进入会场。
   caption_original: ▲会場に入りきれないファンも多数。
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527e07d3e.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527e07d3e.webp
   alt: 从宝可梦中心横滨联谊大厅入口望向座无虚席的会场与舞台上的增田顺一、景山将太
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/003.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/003.webp
   alt: 工作人员在会场举起展示的布拉塔诺博士人物设定资料板
   caption: 现场公开了设定资料。在游戏开发中，音乐制作往往早于游戏画面完成，因此能帮助作曲者展开音乐想象的设定资料十分重要。
   caption_original: ▲設定資料も公開された。ゲーム制作の場合、音楽作りの前にゲーム画面が完成していることはあまりなく、どんな音楽にしたらいいかイメージを膨らませられる設定資料は、かなり重要だという。
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527d88bcd.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527d88bcd.webp
   alt: 现场展示的弗拉达利专用护目镜与墨镜展开结构设定资料板
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/004.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/004.webp
   alt: 工作人员同时展示弗拉达利背部昆虫侦察机械与手臂机械装置两张设定资料板
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/005.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/005.webp
   alt: 现场展示的《宝可梦 X·Y》主角住宅一、二层俯视设定资料板
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527ebf2bd.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527ebf2bd.webp
   alt: 现场展示的闪焰队男女队员服装、精灵球收纳箱与队徽设定资料板
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/006.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/006.webp
   alt: 现场展示的密阿雷市地标棱镜塔设定插画板
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527f5a17a.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/source-l_5287527f5a17a.webp
   alt: 现场展示的密阿雷市“世界最美城市”星形放射状都市规划设定资料板
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/007.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/007.webp
   alt: 在粉丝见面会舞台上谈笑风生的增田顺一与景山将太及满座观众
 - type: dialogue
   speaker: 增田顺一
@@ -141,10 +141,10 @@ parallel_items:
   translation: 本作的片尾曲加入了歌词。对此增田表示，他在《宝可梦 X·Y》中有几段想要传达给玩家的寄语，其中一部分已借由剧情等方式加以表现；但他接着说道：“凭借自己创作音乐的经验，我深知把（寄语）融入音乐所带来的传递力量与魅力。因此，我也决定通过为乐曲填词的方式，把这份心意传达出去。”（增田）顺带一提，海外版本也请当地团队将这份寄语译成了贴合各国语言习惯的歌词。
   role: answer
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/008.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/008.webp
   alt: 景山将太在雅马哈 MOTIF8 合成器前现场演奏，增田顺一在左侧静坐聆听
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/009.jpg
+  image: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/009.webp
   alt: 活动尾声，会场内外众多粉丝面向镜头微笑合影留念
   caption: 为了纪念原本素昧平生的人们因生于同一时代、喜爱同一款游戏而在此相聚的奇迹，全场共同合影留念。
   caption_original: ▲知らない者どうしが、この時代に、このゲームのファンであることで、イベントに集まって出会えた奇跡を記念し、写真撮影。

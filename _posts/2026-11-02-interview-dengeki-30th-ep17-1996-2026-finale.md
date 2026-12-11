@@ -102,7 +102,7 @@ parallel_items:
 - original: 1998年。ピカチュウ人気はとどまるところを知らず、携帯デバイス『ポケットピカチュウ』が3月に発売。つづく4月にはアニメの放送が再開され、さらにその地位を不動のものにしていきます。
   translation: 1998年，皮卡丘热潮势不可挡：3月推出便携计步玩具《口袋皮卡丘》，4月动画复播，进一步稳固了其国民级地位。
 - type: image
-  image: /assets/img/interviews/2026-11-02-dengeki-30th-ep17-1996-2026-finale/003.jpg
+  image: /assets/img/interviews/2026-11-02-dengeki-30th-ep17-1996-2026-finale/003.webp
   alt: 1998年发售的便携计步玩具《口袋皮卡丘》实拍
   caption: ▲《口袋皮卡丘》，像素画面十分可爱。
   caption_original: ▲『ポケットピカチュウ』。ピクセルアートがとても可愛らしいです。
@@ -344,7 +344,7 @@ parallel_items:
 - original: そして2022年11月18日。第9世代のポケモン『ポケットモンスター スカーレット・バイオレット』が発売。本作は、それまでどのシリーズも抜くことができなかった、初代ポケモン『赤・緑』が打ち立てた国内累計販売本数の金字塔を打ち破り、シリーズ国内最高830万本（2024年11月時点）を更新したことは、この30周年記念コラムの第1回目にお伝えしたとおりです。
   translation: 2022年11月18日，第9世代《宝可梦 朱·紫》正式发售。正如本30周年专栏第1回所述，本作一举攻克了此前从未被超越的初代《红·绿》日本累计销量高墙，将系列国内最高纪录改写至830万套（截至2024年11月）。
 - type: image
-  image: /assets/img/interviews/2026-11-02-dengeki-30th-ep17-1996-2026-finale/019.jpg
+  image: /assets/img/interviews/2026-11-02-dengeki-30th-ep17-1996-2026-finale/019.webp
   alt: Switch《宝可梦 朱·紫》双版本实体包装盒与附带属性相克表折页合影
 - original: 本作は、このあと2023年にエキスパンションパス（有料追加コンテンツ）『ゼロの秘宝』の『前編・碧の仮面』が9月13日に……『後編・藍の円盤』が12月14日に配信され、さらに番外編が2024年1月11日に配信されています。
   translation: 此后，本作的付费扩展票《零之秘宝》于2023年9月13日上线《前篇：碧之假面》、12月14日上线《后篇：蓝之圆盘》，并于2024年1月11日追加了番外篇。
@@ -355,14 +355,14 @@ parallel_items:
 - original: ときは流れて2026年……ポケモン30周年となるこの年2月27日の“Pokémon Presents 2026.2.27”の配信では、ついに第10世代となるポケモン『ポケットモンスター ウインド・ウェーブ』が2027年に世界同時発売されることが発表されました。
   translation: 时光流转至2026年——迎来宝可梦30周年的2月27日“Pokémon Presents 2026.2.27”上，第10世代新作《宝可梦 风·浪》正式公布，定于2027年全球同步发售。
 - type: image
-  image: /assets/img/interviews/2026-11-02-dengeki-30th-ep17-1996-2026-finale/020.jpg
+  image: /assets/img/interviews/2026-11-02-dengeki-30th-ep17-1996-2026-finale/020.webp
   alt: 第10世代新作《宝可梦 风·浪》官方预告标题画面，标注2027年全球同步发售与Nintendo Switch 2标志
 - original: 現時点（2026年10月末時点）で発売日の発表がないところを考えると、来年の“Pokémon Day”で発売日が発表されるのだろうと踏んでいます。筆者の予想では、これまでの本シリーズの発売日が集中する9月か11月の発売になるのではないかと思っているのですが……この予想を覆してもっと早く出てほしい！という想いは強いです。
   translation: 截至目前（2026年10月底）尚未公布具体发售日，我估摸着会在明年的“Pokémon Day”揭晓。按历代正统作多集中在9月或11月的规律，我猜或许会落在这两个月……当然，我打心底盼着它能打破预测，越早发售越好！
 - original: 2025年10月15日に発売された『Pokémon LEGENDS Z-A（レジェンズZ-A）』、そしてまだまだ最近の記憶……任天堂最新ゲーム機となる“Nintendo Switch2”タイトルの『ぽこ あ ポケモン』（2026年3月5日発売）。両タイトルとも現役でプレイ中です。
   translation: 2025年10月15日发售的《Pokémon LEGENDS Z-A》，以及记忆犹新的任天堂最新主机“Nintendo Switch 2”作品《Pokémon Pokopia》（2026年3月5日发售），这两部我眼下都还在持续游玩中。
 - type: image
-  image: /assets/img/interviews/2026-11-02-dengeki-30th-ep17-1996-2026-finale/021.jpg
+  image: /assets/img/interviews/2026-11-02-dengeki-30th-ep17-1996-2026-finale/021.webp
   alt: Nintendo Switch 2版《Pokémon LEGENDS Z-A》与《Pokémon Pokopia》实体包装盒及百变怪、菊草叶、暖暖猪、小锯鳄特典周边合影
 - original: このほかにもスマホアプリ『Pokémon Sleep』（2023年7月20日サービス開始）、同じくスマホアプリ『Pokémon Trading Card Game Pocket』（2024年10月30日サービス開始）。
   translation: 此外，手游领域也接连推出了《Pokémon Sleep》（2023年7月20日上线）以及《宝可梦集换式卡牌游戏 Pocket》（2024年10月30日上线）。

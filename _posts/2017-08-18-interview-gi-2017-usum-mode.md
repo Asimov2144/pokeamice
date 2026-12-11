@@ -44,7 +44,7 @@ topics:
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-08-18-interview-gi-2017-usum-mode/001.jpg
+  image: /assets/img/interviews/2017-08-18-interview-gi-2017-usum-mode/001.webp
   alt: 《宝可梦 究极之日·究极之月》阿罗拉摄影俱乐部实机截图：女主角站在众多皮卡丘之间摆姿势，画面装饰着爱心与闪光贴纸
 - original: We're ending our stretch of exclusive features covering Pokémon with a video feature showing off Pokémon Ultra Sun and Ultra Moon in action. While visiting Game Freak, we stopped by the desk of Pokémon Ultra Sun and Ultra Moon's director Kazumasa Iwao and he showed off the Alola Photo Club. The game marks Iwao's directorial debut, and he has been with Game Freak since the development of Pokémon Black and White. For more information on the new mode before you watch the video, here's how the The Pokémon Company is explaining it...
   translation: "我们这组宝可梦独家专题报道的最后一篇，是一段展示《宝可梦 究极之日·究极之月》实机内容的视频。探访 Game Freak 时，我们来到游戏总监岩尾和昌的工位前，他向我们展示了阿罗拉摄影俱乐部。这是岩尾首次担任总监；他从《宝可梦 黑·白》开发时期起便在 Game Freak 工作。观看视频前，先来看看宝可梦公司对这一新模式的介绍……"

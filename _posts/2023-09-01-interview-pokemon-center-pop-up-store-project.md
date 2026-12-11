@@ -35,7 +35,7 @@ source_kind: official_interview
 interviewer: 株式会社宝可梦中心 招聘团队
 interviewee: K.K（活动企划部 项目经理）
 organization: 株式会社ポケモンセンター / 株式会社ポケモン
-hero_image: /assets/img/interviews/pokemoncenter-03/img_mainDw9s218G.jpg
+hero_image: /assets/img/interviews/pokemoncenter-03/img_mainDw9s218G.webp
 source:
   title: ポケモンセンター出張所ができるまで K.K｜株式会社ポケモンセンター 採用サイト
   url: https://recruit.pokemon.co.jp/pokemoncenter/interview/03/
@@ -54,7 +54,7 @@ topics:
 - 人才招聘
 parallel_items:
 - type: image
-  image: /assets/img/interviews/pokemoncenter-03/img_mainDw9s218G.jpg
+  image: /assets/img/interviews/pokemoncenter-03/img_mainDw9s218G.webp
   caption: 株式会社宝可梦中心活动企划部项目经理 K.K
   alt: 佩戴黑框圆眼镜、身穿深橄榄色双排扣西装的宝可梦中心活动企划部项目经理 K.K 在明亮办公室内站立留影
 - type: heading

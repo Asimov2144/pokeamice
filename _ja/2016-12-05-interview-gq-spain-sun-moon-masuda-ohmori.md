@@ -40,7 +40,7 @@ parallel_items:
   original: Son palabras del veteranísimo productor Junichi Masuda (que también es el responsable de la música desde los inicios, incluyendo la de ‘Pokémon Go’) y del actual director, Shigeru Ohmori, a los que hemos tenido el placer de entrevistar para repasar dos décadas de historia inamovible del videojuego.
   translation: そう語るのは、大ベテランのプロデューサーであり（『Pokémon GO』を含む初期からの音楽担当でもある）増田順一氏と、現ディレクターの大森滋氏だ。今回は両名にインタビューを行い、揺るぎないビデオゲーム史の20年を振り返る貴重な機会を得た。
 - type: image
-  src: /assets/img/interviews/2016-12-05-interview-gq-spain-sun-moon-masuda-ohmori/01_hero_masuda_ohmori_gq.jpg
+  src: /assets/img/interviews/2016-12-05-interview-gq-spain-sun-moon-masuda-ohmori/01_hero_masuda_ohmori_gq.webp
   caption: 大森滋（左、『ポケットモンスター サン・ムーン』ディレクター）と増田順一（右、プロデューサー兼シリーズ作曲家）がマドリードでスペイン版『GQ』のインタビューに応じた。
 - type: dialogue
   original: 'GQ: ‘Pokémon Sol y Luna’ nos pareció “pura alegría de vivir”. ¿Cómo se mantiene la ilusión durante dos décadas de Pokémon? JUNICHI MASUDA: Porque es como un hijo. Es fácil mantener el amor al proyecto desde el principio hasta ahora, en parte por los jugadores de Pokémon. Que se definen a sí mismos como "primera generación", "segunda generación", y nos dejan ver desde cuándo están con nostros.'

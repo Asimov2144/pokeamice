@@ -19,7 +19,7 @@ interview_id: PKMN-1102
 organization: 株式会社宝可梦 / Pokémon Korea, Inc. / 韩国乐天集团
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-07-25-corporate-topic-40-seoul-jamsil-pokemon-town-lotte/000.jpg
+hero_image: /assets/img/interviews/2025-07-25-corporate-topic-40-seoul-jamsil-pokemon-town-lotte/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 品牌与设计
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-07-25-corporate-topic-40-seoul-jamsil-pokemon-town-lotte/000.jpg
+  image: /assets/img/interviews/2025-07-25-corporate-topic-40-seoul-jamsil-pokemon-town-lotte/000.webp
   alt: 首尔蚕室石村湖湖面上漂浮着的巨型拉普拉斯与皮卡丘充气气球，背景为绿意盎然的湖畔林木与高耸的现代都市建筑
 - type: heading
   level: 2
@@ -82,7 +82,7 @@ parallel_items:
 - original: その翌年、2025年の第2回ポケモンタウンは、へんしんポケモンのメタモンが主人公です。「韓国では『ポケモンといえばピカチュウ』といった印象を持つ人たちが少なくありません。もっとたくさんのポケモンを韓国のみなさんに知ってもらうにはどうすればいいのだろうか。検討を重ねた結果、 さまざまな姿に変身できるメタモンを起用することに決めました」とポケモンコリアの担当者は話します。
   translation: 次年，即2025年的第二届“宝可梦小镇”，由变身宝可梦百变怪担纲主角。“在韩国，不少人仍抱有‘提到宝可梦就是皮卡丘’的印象。怎样才能让韩国大众认识更多宝可梦呢？经过反复商讨，我们决定起用能够变身成各种形态的百变怪。”宝可梦韩国的负责人说道。
 - type: image
-  image: /assets/img/interviews/2025-07-25-corporate-topic-40-seoul-jamsil-pokemon-town-lotte/003.jpg
+  image: /assets/img/interviews/2025-07-25-corporate-topic-40-seoul-jamsil-pokemon-town-lotte/003.webp
   alt: 晴空下漂浮于首尔石村湖面的巨型充气气球：化身为拉普拉斯与皮卡丘的百变怪顶着标志性的豆豆眼与微笑，后方映衬着蚕室高楼与乐天世界塔一角
   caption: "漂浮在石村湖上的巨型气球，造型为变身成拉普拉斯与皮卡丘的百变怪"
   caption_original: "石村（ソクチョン）湖に浮かぶ、ラプラスとピカチュウに変身したメタモンのバルーン"
@@ -110,7 +110,7 @@ parallel_items:
 - original: コンビニやデパート、飲食チェーン店など、どの世代にも身近な事業を数多くプロデュースするロッテグループとのコラボだったからこそ、日常生活のなかにポケモンを溶け込ませ、その魅力を来場者に届けることが叶いました。
   translation: "正因为合作方是旗下拥有便利店、百货商场、连锁餐饮等众多贴近各世代日常业务的乐天集团，才得以让宝可梦自然融入生活，向到场者传递它的魅力。"
 - type: image
-  image: /assets/img/interviews/2025-07-25-corporate-topic-40-seoul-jamsil-pokemon-town-lotte/005.jpg
+  image: /assets/img/interviews/2025-07-25-corporate-topic-40-seoul-jamsil-pokemon-town-lotte/005.webp
   alt: 从高层俯拍乐天世界购物中心中庭内的2025年百变怪主题快闪店：淡紫色弧形围墙绘满百变怪插画，店内人头攒动，大批顾客正在选购周边商品
   caption: "设在乐天世界购物中心内的快闪店（2025年）"
   caption_original: "ロッテワールドモール内に設置されたポップアップストア（2025年）"

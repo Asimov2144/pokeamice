@@ -56,7 +56,7 @@ parallel_items:
 - original: 「ポケットモンスター」シリーズの最新作「・」が本日（2019年11月15日）発売された。Nintendo Switchの「ポケットモンスター」シリーズとしては初の完全新作となり，ガラル地方を舞台に新たな冒険が始まる。ポケモンが巨大化する「ダイマックス」や，野生のダイマックスポケモンに4人で挑む「マックスレイドバトル」，広大な自然が広がる「ワイルドエリア」など，さまざまな新要素も見どころだ。今回4Gamerでは，発売直前のタイミングで，開発を担当するゲームフリークのプロデューサーである増田順一氏，そしてディレクターの大森 滋氏にインタビューを行った。本作は，どういったコンセプトで作られたタイトルなのだろうか。
   translation: 《宝可梦》系列最新作《宝可梦 剑·盾》于今日（2019年11月15日）正式发售。作为 Nintendo Switch 平台首款《宝可梦》系列完全新作，本作将以伽勒尔地区为舞台展开全新冒险。宝可梦巨大化的“极巨化”、4人合力挑战野生极巨化宝可梦的“极巨团体战”、辽阔自然风光绵延的“旷野地带”等新要素都是看点所在。本次 4Gamer 在发售前夕，专访了负责开发的 GAME FREAK 制作人增田顺一先生与总监大森滋先生。本作究竟是秉持着怎样的理念打造而成的呢？
 - type: image
-  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/001.jpg
+  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/001.webp
   alt: 采访桌上的敲音猴、炎兔儿与泪眼蜥三只初始宝可梦毛绒玩偶
   caption: 摆放在采访桌上的伽勒尔地区三只初始宝可梦毛绒玩偶：敲音猴（左）、炎兔儿（中）、泪眼蜥（右）
 - type: heading
@@ -88,11 +88,11 @@ parallel_items:
   translation: 苍响口中衔着“类似剑的东西”，藏玛然特则被“类似盾的东西”覆盖，这设计挺有意思。姑且不论剧情设定，剑和盾通常是拿在手里的东西，你们却刻意让四足行走的宝可梦来使用呢。
   role: question
 - type: image
-  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/011.jpg
+  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/011.webp
   alt: 口中衔剑的传说宝可梦苍响（剑之王）官方立绘
   caption: 传说宝可梦“苍响”（剑之王）
 - type: image
-  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/012.jpg
+  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/012.webp
   alt: 身覆护盾的传说宝可梦藏玛然特（盾之王）官方立绘
   caption: 传说宝可梦“藏玛然特”（盾之王）
 - speaker: 大森滋
@@ -184,7 +184,7 @@ parallel_items:
   translation: 当然，我们自己也玩过各种开放世界游戏作为参考。在此基础上，我们思考了在《宝可梦》系列中该如何打造广阔原野，最终得出的答案是“借助通信功能，做成恰能让大家相遇、具有《宝可梦》特色的广阔空间”。
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/010.jpg
+  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/010.webp
   alt: 《宝可梦 剑·盾》旷野地带实机画面，男主角在草地上奔跑躲避野生蜂女王，远景为机擎市红砖城墙与时钟塔
   caption: 《宝可梦 剑·盾》“旷野地带”实机画面：野生蜂女王在草地上追逐主角，远方是机擎市
 - speaker: 4Gamer
@@ -225,7 +225,7 @@ parallel_items:
   translation: 那就是伽勒尔地区独有的文化了（笑）。
   role: question
 - type: image
-  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/004.jpg
+  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/004.webp
   alt: 大森滋（左）与增田顺一（右）坐在摆满初始宝可梦玩偶的采访桌前微笑对谈
   caption: 在采访现场相视而笑的大森滋（左）与增田顺一（右）
 - type: heading
@@ -285,7 +285,7 @@ parallel_items:
   translation: 在近期的作品中，我们会彻底调查原型地区的生物与草木，从中获取灵感。例如，“葱游兵”的诞生，正是因为得知英国的葱（韭葱）非常粗壮。我被那种粗壮惊到了，心想既然以葱为题材，那非“大葱鸭”莫属吧（笑）。
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/006.jpg
+  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/006.webp
   alt: 《宝可梦 剑·盾》日文版对战实机画面，60级葱游兵手持长葱与葱叶盾牌迎战流氓熊猫
   caption: 《宝可梦 剑·盾》对战画面中登场的“葱游兵”
 - speaker: 4Gamer
@@ -489,7 +489,7 @@ parallel_items:
   translation: 我们结合时代特征让培育变得更容易上手。过去游戏不能随便买很多，大家往往会长时间专注于一款游戏。但如今手机上的免费游戏等娱乐五花八门，在这样的环境下要让玩家游玩《宝可梦》，我认为投入的时间必须尽快转化为有价值的回报。
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/008.jpg
+  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/008.webp
   alt: 托腮思考的大森滋，身旁和桌前摆放着敲音猴、炎兔儿与泪眼蜥毛绒玩偶
   caption: 思考培育系统与玩家体验的大森滋
 - speaker: 4Gamer
@@ -549,7 +549,7 @@ parallel_items:
   translation: 非常感谢。
   role: question
 - type: image
-  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/009.jpg
+  image: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/009.webp
   alt: 大森滋（左，怀抱敲音猴）与增田顺一（右，怀抱炎兔儿与泪眼蜥）在《宝可梦 剑·盾》海报前站立合影
   caption: 采访结束后的合影：总监大森滋（左）与制作人增田顺一（右）
 ---

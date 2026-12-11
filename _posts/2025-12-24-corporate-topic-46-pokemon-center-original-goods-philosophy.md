@@ -21,7 +21,7 @@ author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/000.jpg
+hero_image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/000.webp
 source:
   title: ファンの心に響くものづくりを　ポケモンセンターオリジナルグッズ開発の想い
   url: https://corporate.pokemon.co.jp/topics/detail/t-46/
@@ -45,7 +45,7 @@ topics:
 - 粉丝社群
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/000.jpg
+  image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/000.webp
   alt: 木纹桌面上平铺陈列的宝可梦中心原创商品合影：左侧为“OTENKI TEAM”大嘴鸥糖果收纳摆件、印有六尾与叶伊布以及固拉多与喷火龙“大晴天”插画的两件白色T恤；右侧为“破坏光线”刺绣黑色棒球帽、快龙与多边兽立体手办及两幅赛博波普风艺术画板
   caption: “OTENKI TEAM”与“破坏光线”系列宝可梦中心原创商品实拍
 - type: heading
@@ -69,7 +69,7 @@ parallel_items:
 - original: そうして生まれた企画のひとつが、2023年11月に発売した「はかいこうせん」です。はかいこうせんとは、ポケモンが繰り出す強力なわざのこと。そのわざひとつにフィーチャーして、アパレルグッズからフィギュアまでさまざまな商品を開発しました。
   translation: 由此诞生的企划之一，便是2023年11月发售的“破坏光线”。“破坏光线”是宝可梦使出的强力招式。我们聚焦于这一单个招式，开发了从服饰配件到模型手办在内的各式商品。
 - type: image
-  image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/001.jpg
+  image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/001.webp
   alt: 宝可梦中心“破坏光线”企划宣传视觉图：左侧黑底上排列着快龙、卡比兽、多边兽、暴鲤龙、化石翼龙与肯泰罗蓄力释放破坏光线的六幅荧光故障风插画；右侧陈列长条毛巾、亚克力钥匙扣、抱枕、双肩包、黑色连帽卫衣与棒球帽等系列商品
   caption: 2023年11月发售的“破坏光线”系列主视觉与商品阵容
 - original: 企画担当者は『ポケットモンスター 赤・緑』発売当時からのプレイヤーでした。自身の原体験が、この企画の出発点になったと話します。
@@ -96,13 +96,13 @@ parallel_items:
 - original: 2025年6月に発売されたオリジナルグッズ「OTENKI TEAM」では、天気にまつわる「とくせい」や「わざ」を持つポケモンたちにフォーカスしたアイテムを開発しました。バトルの最中に天候を変化させたり、特定の天候で力を強めたりするポケモンといっしょに戦うプレイヤーから着想を得た企画です。
   translation: 2025年6月发售的原创商品“OTENKI TEAM”，开发了聚焦于拥有天气相关“特性”与“招式”的宝可梦的系列单品。这个企划的灵感，来源于与那些在对战中改变天气或在特定天气下增强实力的宝可梦并肩作战的玩家。
 - type: image
-  image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/003.jpg
+  image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/003.webp
   alt: “OTENKI TEAM”主视觉插画：白底中央为融合漂浮泡泡剪影与气象冷暖锋符号的企划标志，四角分绘雨天（盖欧卡、大嘴鸥、雷丘等）、晴天（固拉多、喷火龙、煤炭龟、六尾、叶伊布）、沙暴（班基拉斯、沙河马、圆陆鲨、穿山鼠等）与雪天（雪笠怪、冰伊布、阿罗拉六尾、阿罗拉九尾、迷你冰等）四组天气主题宝可梦场景
   caption: “OTENKI TEAM”系列四大气象主题主视觉插画
 - original: 「ゲーム中での出来事を、いかに現実世界の商品で表現するかを重視した」と担当者は語ります。たとえば、Tシャツのプリントには、紫外線に当たると色が変わる特殊な加工を採用。これは、ポケモンバトル中に天気が晴れる「にほんばれ」でポケモンの能力が変化する様子を再現する試みでした。
   translation: 负责人谈道：“我们非常重视如何用现实世界的商品来表现游戏中的情景。”例如，T恤印花采用了遇紫外线会变色的特殊工艺，正是为了再现宝可梦对战中天气放晴的“大晴天”令宝可梦能力发生变化的过程。
 - type: image
-  image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/004.jpg
+  image: /assets/img/interviews/2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy/004.webp
   alt: “OTENKI TEAM”紫外线变色T恤说明图：左侧展示固拉多与喷火龙款、六尾与叶伊布款两件白色短袖T恤；右侧放大框标出经日光照射后画面中太阳光线显现色彩的变色效果，中央印有日文说明“照射日光后太阳会上色”
   caption: "※图片仅供参考。"
   caption_original: "※画像はイメージです。"

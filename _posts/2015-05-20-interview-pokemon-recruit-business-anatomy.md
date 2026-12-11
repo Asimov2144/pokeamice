@@ -28,8 +28,8 @@ workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2015-05-20-tpc-business-anatomy/topimg.jpg
-  translation: "/assets/img/interviews/2015-05-20-tpc-business-anatomy/topimg.jpg"
+  original: /assets/img/interviews/2015-05-20-tpc-business-anatomy/topimg.webp
+  translation: "/assets/img/interviews/2015-05-20-tpc-business-anatomy/topimg.webp"
   alt: 宝可梦公司官方招聘专题页头图“GAME × LICENSE × CHARACTER”，左起为长田英树、陆川和男、藤井健三人肖像与职衔
   caption: 宝可梦商业彻底解剖：游戏 × 授权 × 角色
 - type: text
@@ -75,8 +75,8 @@ parallel_items:
   original: 「収集・育成・交換・対戦」という画期的なシステムが子どもたちのライフスタイルをも変えた
   translation: "“收集·培育·交换·对战”这一开创性的系统，甚至改变了孩子们的生活方式"
 - type: image
-  original: /assets/img/interviews/2015-05-20-tpc-business-anatomy/cont1_img.jpg
-  translation: "/assets/img/interviews/2015-05-20-tpc-business-anatomy/cont1_img.jpg"
+  original: /assets/img/interviews/2015-05-20-tpc-business-anatomy/cont1_img.webp
+  translation: "/assets/img/interviews/2015-05-20-tpc-business-anatomy/cont1_img.webp"
   alt: 接受采访时的长田英树近景，一边手势比划一边讲解宝可梦游戏设计
   caption: 受访谈及《宝可梦》游戏系统的长田英树
 - type: text
@@ -156,8 +156,8 @@ parallel_items:
   original: 国境を越えて受け入れられた、ポケモンの展開
   translation: "跨越国界广受认可的宝可梦海外展开"
 - type: image
-  original: /assets/img/interviews/2015-05-20-tpc-business-anatomy/cont3_img.jpg
-  translation: "/assets/img/interviews/2015-05-20-tpc-business-anatomy/cont3_img.jpg"
+  original: /assets/img/interviews/2015-05-20-tpc-business-anatomy/cont3_img.webp
+  translation: "/assets/img/interviews/2015-05-20-tpc-business-anatomy/cont3_img.webp"
   alt: 接受采访时的藤井健近景，在摆满书籍的书架前侃侃而谈
   caption: 在研究室书架前受访分析宝可梦海外展开的藤井健
 - type: text

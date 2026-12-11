@@ -86,7 +86,7 @@ parallel_items:
   original: A Living World
   translation: 鲜活的世界
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/002.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/002.webp
   alt: 主角骑乘拉普拉斯在海面上航行、周围有野生鲤鱼王与玛瑙水母游动的游戏画面
 - original: The world of Pokémon feels more active than ever in these games, giving the sense of a living, breathing place. Was that a priority during development, and if so, why did you feel it was important?
   role: question
@@ -97,7 +97,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 由于这两款游戏里没有野生宝可梦对战，我们想设计一种机制，鼓励玩家主动跑上前去寻找自己想遇见的宝可梦。让宝可梦直接现身在地图上，不仅能让玩家一眼看到目标、激发捕捉欲望，正如你所说，也让整个世界显得更有生气、更加丰满。
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/003.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/003.webp
   alt: 头顶伊布玩偶、抬头望向玩偶的增田顺一肖像照
 - original: A lot of personality shines through in the way each Pokémon moves and acts. Were there any Pokémon that proved especially challenging in this regard? And do any Pokémon stand out to you as favorites in the way they animate?
   role: question
@@ -112,7 +112,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 我把这套规则交给程序员后，他们又为每只宝可梦融入了自己的巧思，添上更丰富的个性。让我印象很深的一幕，是看到负责移动程序的一位同事在制作尼多兰的行动时，特意找来兔子蹦跳走路的视频作为参考，最终影响了它的步态表现。成品动画出来后，我非常喜欢尼多兰的动作。
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/004.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/004.webp
   alt: 搭档互动界面中抬起前爪向玩家挥手打招呼的搭档伊布画面
 - original: There's a lot of focus on the two main Pokémon in these games—they're featured on the cover, they boast unique moves, and players have new ways to interact with them. Is this bond between Trainer and first Pokémon something you've always wanted to emphasize more?
   role: question
@@ -159,7 +159,7 @@ parallel_items:
   speaker: 菜花健作
   translation: 至于我觉得特别出彩或有趣的地点，这次我们把所有城镇都重新审视并翻新了一遍，几乎进行了全面重新设计，赋予每座城镇独有的个性。相信玩家在发掘这些熟悉地点的新变化时，会收获很多乐趣。
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/006.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/006.webp
   alt: 双人同屏模式下两名训练家携妙蛙草与杰尼龟在城镇街道奔跑、草坪旁有呆呆兽的游戏画面
 - original: 'Mr. Masuda, you previously directed another pair of games set in the Kanto region with Pokémon FireRed and Pokémon LeafGreen on the Game Boy Advance. What lessons did you learn from that experience that you were able to bring to these games? And what different goals did you have in mind for the Pokémon: Let''s Go, Pikachu! and Pokémon: Let''s Go, Eevee! video games?'
   role: question
@@ -178,7 +178,7 @@ parallel_items:
   original: Behind the Scenes
   translation: 幕后故事
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/007.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/007.webp
   alt: 主角身旁的搭档皮卡丘在对战中召下雷电发动专属招式“闪闪雷光”的游戏画面
 - original: It's been five years since you last served as director—on Pokémon X and Pokémon Y. Why were these the right games for you to return to that role?
   role: question
@@ -226,7 +226,7 @@ parallel_items:
   original: Parting Words
   translation: 寄语玩家
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/008.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/008.webp
   alt: 双人同屏模式下两名玩家在洞窟中同时投出精灵球捕捉野生皮皮的游戏画面
 - original: What do you hope new Pokémon players get out of these games? How about longtime fans?
   role: question
@@ -241,7 +241,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 另一大亮点显然是用精灵球 Plus 或 Joy-Con 做出投掷精灵球的动作来捕捉宝可梦。它与《Pokémon GO》的捕捉方式一脉相承，但我们将其进一步演化，带来了更富沉浸感的体验，让你宛如一名真正的训练家在游戏里捕捉宝可梦。我相信所有玩家都会乐在其中。我也希望大家不只是独自游玩，还能叫上亲朋好友，通过双人同乐模式一起分享这份快乐。
 - type: image
-  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/009.jpg
+  image: /assets/img/interviews/2018-11-01-interview-pokemoncom-2018-letsgo-makers/009.webp
   alt: 肩头放着皮卡丘玩偶、面带微笑望向皮卡丘的菜花健作肖像照
 - original: As a fan of the original Pokémon RPGs, I want first-time players to get to know the setting and world of Pokémon and what it's like to be a Pokémon Trainer. I want them to go out and catch, train, and battle Pokémon—to enjoy all the different elements of the Pokémon RPGs.
   role: answer

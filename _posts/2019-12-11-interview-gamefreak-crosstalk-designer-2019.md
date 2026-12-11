@@ -27,7 +27,7 @@ translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
 summary: GAME FREAK 设计师对谈。T.U. 曾任《宝可梦 黑2·白2》总监，J.K. 任角色模型与动作组长。两人谈到团队中主动获取信息的人多，设计师除画功外还需懂流程、演出、设定与玩法契合；公司支持跨岗位发声，希望招到能独立思考行动、灵活摸索实现方式的人。
 dek: GAME FREAK 的设计师不只做设计，还追求整个游戏是否好玩。
-hero_image: /assets/img/interviews/gamefreak-crosstalk-designer-2019/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-crosstalk-designer-2019/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -45,7 +45,7 @@ recruit:
   date_basis: 2019 年 12 月招聘站改版时上线（Wayback 首见 2019-12-11）；2022-04-25 仍是这一版，2022-10-15 已整页换成 S.O. × H.T.
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/mv.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/mv.webp
   alt: GAME FREAK 3D图形设计师T.U.（左，戴眼镜穿蓝白格子衬衫）与J.K.（右，穿浅蓝条纹衬衫）站在带圆形镂空的白墙前微笑合影
 - type: profile
   speaker: T.U.
@@ -55,7 +55,7 @@ parallel_items:
   role: answer
   translation: 曾任自由职业角色设计师与游戏设计师，之后入职GAME FREAK。在《宝可梦 黑2·白2》中担任总监。
   role_zh: 3D图形设计师 2002年中途入职
-  avatar: /assets/img/interviews/gamefreak-crosstalk-designer-2019/member-tu.jpg
+  avatar: /assets/img/interviews/gamefreak-crosstalk-designer-2019/member-tu.webp
 - type: profile
   speaker: J.K.
   speaker_orig: J.K.
@@ -100,7 +100,7 @@ parallel_items:
   role: answer
   translation: 规格书的细节自不必说，图形设计师同样需要关心整体开发进度。虽说通常是策划先出方案、图形设计师制作画面，之后再进入程序与音效工序，但针对策划的方案，设计师和程序员也会提出意见并推动修改，因此要求大家带着全局视野去行动。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/img-01.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/img-01.webp
   alt: 设计师对谈现场：J.K.（左）伸出双手比划着发言，T.U.（右）双手交叠放在白色弧形会议桌上倾听
 - type: heading
   level: 3
@@ -119,7 +119,7 @@ parallel_items:
   role: answer
   translation: 对我而言，进入GAME FREAK后才第一次觉得自己想做的事得以实现。即便超出本职范围，只要有想做的事，公司就有支持你的环境。这是一家绝不会对想做的事说“不”的公司，我说“想参与经营”，结果真的加入了经营层面；也曾获任《宝可梦》系列的总监。我觉得在这里能规划出不受岗位束缚的职业生涯。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/img-02-01.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/img-02-01.webp
   alt: 过肩特写镜头：J.K.抬手侃侃而谈，右侧前景为身穿蓝白格子衬衫的T.U.侧背影
 - type: text
   speaker: J.K.
@@ -134,7 +134,7 @@ parallel_items:
   role: answer
   translation: 不论部门、上下级还是岗位，大家都会认真倾听。我觉得GAME FREAK已经建立起一套跨岗位畅通交流的体制。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/img-02-02.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/img-02-02.webp
   alt: 过肩特写镜头：T.U.双手交握于桌面认真发言，左侧前景为侧身倾听的J.K.
 - type: heading
   level: 3
@@ -171,7 +171,7 @@ parallel_items:
   role: answer
   translation: 渴望自我成长、希望凭借自身影响力把所在团队变得更好的人，这家公司绝不会辜负你的期待。只要心怀想要实现的目标，我们就会为你搭建施展才华的舞台。欢迎大家来敲响GAME FREAK的大门。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/img-03.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-designer-2019/img-03.webp
   alt: 对谈结束后，J.K.（左）与T.U.（右）并排坐在白色弧形会议桌前，面向镜头微笑合影
 era_skin: '2019'
 ---

@@ -32,7 +32,7 @@ source:
   source_type: media_interview
 original_link: https://www.pocketmonsters.net/content/Pokemon_movie_channel_Movie_Details
 summary: PocketMonsters.net 2015年收录宝可梦电影频道的汤山邦彦导演上映前四部分专访与官方设定画，谈及短片《皮卡丘与宝可梦音乐队》用宝可梦叫声谱曲的尝试，以及《光轮的超魔神 胡帕》的传说宝可梦大战、胡帕设定与迪拜取景。
-hero_image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/016.jpg
+hero_image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/016.webp
 entities:
   people:
   - 汤山邦彦
@@ -98,10 +98,10 @@ parallel_items:
   original: '"Barza"''s Model Sheets Appear! (2015/4/17)'
   translation: “巴尔扎”设定画公开！（2015/4/17）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.webp
   alt: 《光轮的超魔神 胡帕》角色“巴尔扎”全身彩色三视图官方设定画（正面、侧面、背面）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/002.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/002.webp
   alt: 《光轮的超魔神 胡帕》角色“巴尔扎”六种面部表情线稿设定画
 - original: A young man who discovered the "Prison Bottle" said to have sealed Hoopa's powers one hundred years ago.
   translation: 一位发现了据说在百年前封印胡帕力量的“惩戒之壶”的年轻人。
@@ -113,7 +113,7 @@ parallel_items:
   original: '"Désser City" Concept Art Appears! (2015/4/24)'
   translation: “荒漠市”概念图公开！（2015/4/24）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/003.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/003.webp
   alt: 《光轮的超魔神 胡帕》荒漠市白昼市区远景彩色概念美术图，前景为古城街区，远方为现代化摩天大楼群
 - original: Désser City (Distant View)
   translation: 荒漠市（远景）
@@ -131,10 +131,10 @@ parallel_items:
   original: '"Mary"''s Model Sheets Appear! (2015/5/1)'
   translation: “梅雅利”设定画公开！（2015/5/1）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/005.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/005.webp
   alt: 《光轮的超魔神 胡帕》角色“梅雅利”全身彩色三视图官方设定画（正面手持甜甜圈）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/006.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/006.webp
   alt: 《光轮的超魔神 胡帕》角色“梅雅利”六种面部表情线稿设定画
 - original: Mary, the girl who grew up together with Hoopa. Barza's younger sister.
   translation: 梅雅利，与胡帕一同长大的少女，也是巴尔扎的妹妹。
@@ -146,10 +146,10 @@ parallel_items:
   original: '"Désser Tower" Concept Art Appears! (2015/5/8)'
   translation: “荒漠塔”概念图公开！（2015/5/8）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/007.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/007.webp
   alt: 《光轮的超魔神 胡帕》地标建筑“荒漠塔”正面全景线稿概念图，塔顶矗立着巨大圆环
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/008.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/008.webp
   alt: 《光轮的超魔神 胡帕》“荒漠塔”顶部巨大圆环结构仰视特写线稿概念图
 - original: The story is set in "Désser City", a city located in the middle of a desert.
   translation: 故事以位于沙漠正中央的城市“荒漠市”为舞台。
@@ -160,10 +160,10 @@ parallel_items:
   original: '"The Traveler"''s Model Sheets Appear! (2015/5/15)'
   translation: “旅人”设定画公开！（2015/5/15）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/009.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/009.webp
   alt: 《光轮的超魔神 胡帕》角色“旅人”全身彩色三视图官方设定画，身着长袍并戴白色头巾
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/010.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/010.webp
   alt: 《光轮的超魔神 胡帕》角色“旅人”六种面部表情线稿设定画
 - original: A traveler with an incredibly majestic feel to him. He is the person that sealed Hoopa (Unbound Form) in the "Prison Bottle" when it went on a rampage 100 years ago!
   translation: 一位气质极其威严的旅人。100年前，当解放胡帕失控暴走时，正是他将其封印进了“惩戒之壶”！
@@ -172,12 +172,12 @@ parallel_items:
   original: Concept Art for "The Short's Setting" Appear! (2015/5/22)
   translation: “短片舞台”概念图公开！（2015/5/22）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/011.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/011.webp
   alt: 短片《皮卡丘与宝可梦音乐队》森林“主舞台”彩色背景概念图，中央矗立着参天大树
 - original: Main Stage
   translation: 主舞台
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/012.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/012.webp
   alt: 短片《皮卡丘与宝可梦音乐队》“兽径”林间小道彩色背景概念图
 - original: Beast Road
   translation: 兽径
@@ -195,7 +195,7 @@ parallel_items:
 - original: Arkhē Valley
   translation: 阿尔凯谷
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/014.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/014.webp
   alt: 《光轮的超魔神 胡帕》“阿尔凯谷居民”男女老少人物线稿设定画
 - original: The Inhabitants of Arkhē Valley
   translation: 阿尔凯谷的居民们
@@ -208,7 +208,7 @@ parallel_items:
   original: The "Prison Bottle"'s Model Sheets Appear! (2015/6/12)
   translation: “惩戒之壶”设定画公开！（2015/6/12）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/015.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/015.webp
   alt: 《光轮的超魔神 胡帕》关键道具“惩戒之壶”多角度彩色官方设定画（含开盖分解图）
 - original: This the the "Prison Bottle", which was used to confine Hoopa (Unbound Form) when it went on a rampage 100 years ago. It's an important item that's very crucial to the story!
   translation: 这就是“惩戒之壶”，100年前解放胡帕大肆破坏时曾用它来封印其力量，是关乎剧情发展的关键道具！
@@ -218,7 +218,7 @@ parallel_items:
   translation: '电影上映前特别企划：汤山导演专访 #1（2015/7/14）'
   note: 汤山邦彦是《宝可梦》动画系列多部剧场版的总监督。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/016.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/016.webp
   alt: 电影上映前特别企划“汤山导演专访 #1”专题题图：汤山邦彦在录音棚调音台前微笑受访，台面摆有皮卡丘与胡帕玩偶
 - original: '"Pokémon the movie XY: The Archdjinni of Rings - Hoopa/Pikachu and the Pokémon Musicians" finally premieres this weekend!'
   translation: 《宝可梦剧场版XY 光轮的超魔神 胡帕》与短片《皮卡丘与宝可梦音乐队》本周末终于要上映了！
@@ -227,7 +227,7 @@ parallel_items:
 - original: The two first parts of the interview will focus on the short, "Pikachu and the Pokémon Musicians"!
   translation: 专访的前两部分将聚焦短片《皮卡丘与宝可梦音乐队》！
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/017.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/017.webp
   alt: 短片《皮卡丘与宝可梦音乐队》剧照：手持指挥棒的皮卡丘欢快跃起，身后为果然翁、长尾火狐、摔角鹰人、火稚鸡与咚咚鼠等宝可梦
 - original: The story is described as "For the first time ever! A musical performance using Pokémon cries!", so it's obvious it has a music theme. What kind of movie is it?
   role: question
@@ -250,7 +250,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 虽然心里萌生了这个念头，但当时实在想不出最合适的实现方法。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/018.png
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/018.webp
   alt: 短片《皮卡丘与宝可梦音乐队》官方插画：停在蓝色音符上的火箭雀与咚咚鼠
 - original: As such, it wasn't until this year I decided to finally do this thing.
   role: answer
@@ -269,7 +269,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 要是从我最初冒出这个念头算起，这部片子到现在怕是酝酿了19（？）年了（笑）。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/019.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/019.webp
   alt: 短片《皮卡丘与宝可梦音乐队》林间小道“兽径”无字版背景美术图
 - original: This short has a somewhat different feel to it than previous shorts! Could you tell us some details about the production and the trial-and-error process it went through?
   role: question
@@ -288,7 +288,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 通常我们是在画面等所有工序全部完成后，最后才进棚配音；但这次必须从一开始就录制演唱，先做出初始模板小样，再录示范版本。而且绝非一次搞定，至少录了3回，再拿这些录音制作演示用的模板……
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/020.png
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/020.webp
   alt: 短片《皮卡丘与宝可梦音乐队》官方插画：系着红领结、手持指挥棒的喵喵
 - original: This time we made songs for the short itself, ones that went with the scenario.
   role: answer
@@ -321,7 +321,7 @@ parallel_items:
   original: 'A Special Movie Pre-Premiere Interview with Director Yuyama #2 (2015/7/15)'
   translation: '电影上映前特别企划：汤山导演专访 #2（2015/7/15）'
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/021.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/021.webp
   alt: 电影上映前特别企划“汤山导演专访 #2”专题题图：森林中伦琴猫、呱头蛙、皮卡丘、火箭雀等宝可梦齐聚
 - original: 'We are interviewing Director Yuyama about "Pokémon the movie XY: The Archdjinni of Rings - Hoopa/Pikachu and the Pokémon Musicians", which premieres this weekend!'
   translation: 我们正在就本周末上映的《宝可梦剧场版XY 光轮的超魔神 胡帕》与《皮卡丘与宝可梦音乐队》专访汤山导演！
@@ -353,7 +353,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 不过音效还是有的。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/022.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/022.webp
   alt: 短片《皮卡丘与宝可梦音乐队》剧照：皮卡丘、长尾火狐、果然翁、喵喵、卡比兽、顽皮熊猫、摔角鹰人、呱头蛙等众多宝可梦在森林草地欢唱合影
 - original: What kind of story is "Pikachu and the Pokémon Musicians"?
   role: question
@@ -368,7 +368,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 歌声贯穿整个故事，可以当作一部音乐剧来欣赏。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/023.png
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/023.webp
   alt: 短片《皮卡丘与宝可梦音乐队》官方插画：踩在紫色音符上的摔角鹰人
 - original: This short seems packed with new things you're trying out, and it's really something to look forward to. Can you say a few words to the audience that are going to be watching "Pikachu and the Pokémon Musicians" in the theater?
   role: question
@@ -396,7 +396,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 短片里还会出现不少令人怀念的宝可梦，同样值得期待！
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/024.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/024.webp
   alt: 短片《皮卡丘与宝可梦音乐队》森林“主舞台”参天大树无字版背景美术图
 - original: 'In part 3, we''ll ask about the highlights of the feature film, "The Archdjinni of Rings: Hoopa"!'
   translation: 第3部分中，我们将聚焦长片剧场版《光轮的超魔神 胡帕》的精彩看点！
@@ -405,7 +405,7 @@ parallel_items:
   original: 'A Special Movie Pre-Premiere Interview with Director Yuyama #3 (2015/7/16)'
   translation: '电影上映前特别企划：汤山导演专访 #3（2015/7/16）'
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/025.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/025.webp
   alt: 电影上映前特别企划“汤山导演专访 #3”专题题图：晴空下的荒漠塔全景
 - original: 'Only two days remain until the movie premieres! We''re interviewing Director Yuyama about the movies'' highlights and subjects, and in this third part, we''ll be asking about the feature film, "The Archdjinni of Rings: Hoopa"!'
   translation: 距离电影上映只剩两天！我们继续就电影的看点与主题专访汤山导演，第3部分将围绕长片《光轮的超魔神 胡帕》展开提问！
@@ -438,7 +438,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 这种力量与召集一整批传说宝可梦的设想天衣无缝。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/026.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/026.webp
   alt: 《光轮的超魔神 胡帕》剧照：面带调皮笑容的惩戒胡帕正面特写
 - original: So this star Pokémon with this special power, Hoopa, what kind of Pokémon is it?
   role: question
@@ -461,7 +461,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 所以当它变成如今这个模样——气质相仿却小巧得多——虽然爱恶作剧，但性格依旧天真直率，喜欢纯粹的玩乐。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/027.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/027.webp
   alt: 《光轮的超魔神 胡帕》剧照：笼罩在暗紫色能量与红光双眸中的解放胡帕之影
 - original: However, what's been confined in the Prison Bottle, the "Unbound Form" of Hoopa, acts as Satoshi and his friends' enemy, right?
   role: question
@@ -484,7 +484,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 随后小智和真正的胡帕与它展开对抗，构成了这场声势浩大的对决。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/028.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/028.webp
   alt: 《光轮的超魔神 胡帕》剧照：高举圆环的惩戒胡帕与小智、皮卡丘初次相遇
 - original: The small Hoopa meets Satoshi and they have an adventure together, so what's the relationship between Satoshi, Pikachu and Hoopa like?
   role: question
@@ -520,7 +520,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 胡帕最终能否找到那份珍贵之物，还请各位在影院亲自见证。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/029.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/029.webp
   alt: 《光轮的超魔神 胡帕》剧照：夕阳映照下巴尔扎与怀抱惩戒胡帕的梅雅利
 - original: In part 4, we will ask for details about the movie's setting and the battle between legendary Pokémon that unfolds there!
   translation: 第4部分中，我们将深入探讨电影的舞台设定以及在那里上演的传说宝可梦大战！
@@ -529,7 +529,7 @@ parallel_items:
   original: 'A Special Movie Pre-Premiere Interview with Director Yuyama #4 (2015/7/17)'
   translation: '电影上映前特别企划：汤山导演专访 #4（2015/7/17）'
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/030.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/030.webp
   alt: 电影上映前特别企划“汤山导演专访 #4”专题题图：天空异象下的解放胡帕之影
 - original: We're interviewing Director Yuyama about the movie's highlights!
   translation: 我们将继续就电影的精彩看点专访汤山导演！
@@ -564,7 +564,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 电影会细述胡帕过去引发的那场大暴走，跨越整整百年时光，因此我们将荒漠市设计成不同时代交错融合的都市，让传说宝可梦在这座古今交汇的舞台上登场。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/031.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/031.webp
   alt: 《光轮的超魔神 胡帕》荒漠市白昼远景无字版概念美术图，近景为沙漠古城、远景为现代摩天楼群
 - original: And what is the city's iconic building, Désser Tower, based on?
   role: question
@@ -635,7 +635,7 @@ parallel_items:
   speaker: 汤山邦彦
   translation: 请各位务必走进影院，尽情欣赏这部电影。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/033.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/033.webp
   alt: 《光轮的超魔神 胡帕》剧照：张开双臂微笑的惩戒胡帕特写
 - original: 'Pokémon the Movie XY: The Archdjinni of Rings: Hoopa/Pikachu and the Pokémon Musicians finally premieres tomorrow, Saturday July 18th!'
   translation: 《宝可梦剧场版XY 光轮的超魔神 胡帕》与《皮卡丘与宝可梦音乐队》明天（7月18日星期六）终于正式公映！
@@ -648,7 +648,7 @@ parallel_items:
   original: '"Barza: Young"''s Model Sheets Appear! (2015/7/31)'
   translation: “巴尔扎：幼年时期”设定画公开！（2015/7/31）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/034.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/034.webp
   alt: 《光轮的超魔神 胡帕》“巴尔扎（幼年时期）”彩色官方设定画，含正面、侧面全身及三种表情特写
 - original: Barza grew up in Arkhē Valley together with Hoopa after its true powers had been confined.
   translation: 巴尔扎在阿尔凯谷陪伴着真实力量被封印后的胡帕一同长大。
@@ -659,7 +659,7 @@ parallel_items:
   original: '"Mary: Young"''s Model Sheets Appear! (2015/8/7)'
   translation: “梅雅利：幼年时期”设定画公开！（2015/8/7）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/035.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/035.webp
   alt: 《光轮的超魔神 胡帕》“梅雅利（幼年时期）”彩色官方设定画，含正面、背面全身及三种表情特写
 - original: Mary grew up in Arkhē Valley together with Hoopa after its true powers had been confined.
   translation: 梅雅利同样在阿尔凯谷与真实力量被封印后的胡帕一起长大。
@@ -682,7 +682,7 @@ parallel_items:
   translation: '#1：电影上映前特别企划：汤山导演专访'
   note: 汤山邦彦是《宝可梦》系列多部剧场版的总监督。
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/036.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/036.webp
   alt: 盂兰盆节导览指南配图：汤山邦彦导演在录音棚调音台前与皮卡丘、胡帕玩偶合影（专访 #1 题图）
 - original: A personal interview with Director Yuyama about the movie's highlights.
   translation: 围绕电影看点对汤山导演进行的独家专访。
@@ -746,7 +746,7 @@ parallel_items:
 - original: '#3: Various event reports focusing on the guest voice actors'
   translation: '#3：聚焦特邀配音嘉宾的各类活动报道'
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/038.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/038.webp
   alt: 《光轮的超魔神 胡帕》首映舞台见面会大合影：身穿浴衣的藤原龙也、山本美月、中川翔子手持“夏天就是宝可梦”标牌，后排为山寺宏一、筱原信一、松本梨香与汤山邦彦等，两侧为皮卡丘与胡帕人偶
 - original: The Pokémon movie has a variety of guest voice actors creating an extravagant lineup this year as well!
   translation: 今年的宝可梦剧场版同样请来众多特邀配音嘉宾，阵容十分豪华！
@@ -763,7 +763,7 @@ parallel_items:
 - original: '#4: Have fun looking at the model sheets!'
   translation: '#4：尽情欣赏官方设定画！'
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/039.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/039.webp
   alt: 盂兰盆节导览指南“官方设定画”栏目配图：巴尔扎全身彩色三视图设定画
 - original: We've presented model sheets for the movie in "Appear! Movie Information"!
   translation: 我们在“出现吧！电影情报”栏目中公开了多组电影设定画！
@@ -798,7 +798,7 @@ parallel_items:
   original: '"The Aged Traveler"''s Model Sheets Appear! (2015/8/14)'
   translation: “年迈的旅人”设定画公开！（2015/8/14）
 - type: image
-  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/040.jpg
+  image: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/040.webp
   alt: 《光轮的超魔神 胡帕》“年迈的旅人”彩色官方设定画，含正面、背面全身及两种面部特写
 - original: Barza and Mary's great-grandfather.
   translation: 巴尔扎和梅雅利的曾祖父。

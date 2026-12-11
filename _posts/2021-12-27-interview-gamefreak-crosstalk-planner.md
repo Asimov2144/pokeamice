@@ -27,13 +27,13 @@ original_url: https://www.gamefreak.co.jp/recruit/crosstalk-planner/
 outlet: Game Freak 株式会社ゲームフリーク 官方招聘专栏 Crosstalk
 interviewee: K.F.（《Pokémon HOME》总监）、谷博行（H.T. / 《宝可梦 剑·盾 扩展票》总监）
 interviewer: Game Freak 官方招聘团队
-hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-planner/mv.jpg
+hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-planner/mv.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-planner/mv.jpg
-  translation: /assets/img/interviews/2021-gamefreak-crosstalk-planner/mv.jpg
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-planner/mv.webp
+  translation: /assets/img/interviews/2021-gamefreak-crosstalk-planner/mv.webp
   alt: 谷博行（左，留齐肩长发、穿格纹西装外套）与 K.F.（右，戴黑框眼镜、穿黑色西装外套）并排坐在明亮窗前的会议桌旁微笑合影
   caption: GAME FREAK 策划官方对谈：首先请让我们大吃一惊，招募能带动周围人的破局者
 - type: heading
@@ -63,8 +63,8 @@ parallel_items:
   original: とにかく、キャラが濃い！ゲーム好きでタフ。個が立ったチームです。
   translation: "总之，个个性格鲜明！热爱游戏又极具韧性，是一支个性突出的团队。"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-planner/img-01.jpg
-  translation: /assets/img/interviews/2021-gamefreak-crosstalk-planner/img-01.jpg
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-planner/img-01.webp
+  translation: /assets/img/interviews/2021-gamefreak-crosstalk-planner/img-01.webp
   alt: K.F.（中左，穿黑色西装外套）手持蓝色白板笔指向贴有便签的白板讲解，前景右侧为谷博行背影
   caption: K.F. 手持白板笔在贴满便签的白板前与谷博行讨论
 - type: text
@@ -102,8 +102,8 @@ parallel_items:
   original: 開発環境も、勤務体系も。クオリティが上がるなら、何でも取り入れる文化。
   translation: 开发环境也好，工作制度也罢。只要能提升品质，什么都敢引入的文化。
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-planner/img-02-01.jpg
-  translation: /assets/img/interviews/2021-gamefreak-crosstalk-planner/img-02-01.jpg
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-planner/img-02-01.webp
+  translation: /assets/img/interviews/2021-gamefreak-crosstalk-planner/img-02-01.webp
   alt: 谷博行（左，穿格纹西装外套、双手交握桌面）在明亮窗边专注讲述，前景右侧为倾听的 K.F. 侧影
   caption: 谷博行与 K.F. 在窗前会议桌旁深入交流
 - type: text

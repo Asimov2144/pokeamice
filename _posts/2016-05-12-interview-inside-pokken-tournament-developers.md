@@ -7,7 +7,7 @@ subtitle: 万代南梦宫 × 宝可梦公司跨界对谈：石原恒和的突发
 date: 2016-05-12 18:00:00 +0900
 author: すしし / Inside Games (インサイド)
 interviewer: Inside Games
-hero_image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/661991.jpg
+hero_image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/661991.webp
 source_url: https://www.inside-games.jp/article/2016/05/12/98566.html
 categories:
 - developer-interviews
@@ -33,7 +33,7 @@ parallel_items:
   original: ""
   translation: 序章：《宝可拳》开发幕后——重温90年代格斗游戏的狂热与心跳
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/661991.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/661991.webp
   caption: 主创团队合影（左起：须崎春树、桥本拓也、宇都宫崇人、星野正昭）。
   alt: 《宝可拳 POKKÉN TOURNAMENT》主创团队四人合影，左起依次为须崎春树、桥本拓也、宇都宫崇人、星野正昭，手持游戏宣传展板与皮卡丘玩偶
 - original: ポケモンたちが“対戦アクションゲーム”として戦いを繰り広げる『ポッ拳　POKKEN TOURNAMENT（以下、ポッ拳）』、発表当時は大きな衝撃を与えました。まずはアーケード版として展開し、その後にWii U版も登場、今や世界大会も開かれるタイトルになっています。
@@ -42,7 +42,7 @@ parallel_items:
   translation: 本次我们采访了参与开发本作的宝可梦公司与万代南梦宫工作室成员，请他们畅谈对《宝可拳》寄托的心意与本作魅力。
 - type: image
   hidden: true
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/661991.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/661991.webp
   caption: ''
   alt: 《宝可拳 POKKÉN TOURNAMENT》主创团队合影（与首图重复）
 - type: heading
@@ -78,7 +78,7 @@ parallel_items:
   translation: 原本万代南梦宫的另一款作品曾有过与宝可梦联动的提案，但遗憾的是最终未能实现。不过，以此为契机我们与几位负责人建立了联系，后来我与其中几人以及石原（宝可梦公司代表董事社长石原恒和）进行了一次洽谈。会上石原突然问“能不能做这样的游戏？”，并拿出了《宝可拳》的企划书，这便是项目的起点。顺带一提，那时“宝可拳”这个名字在石原心中就已经定好了。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660611.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660611.webp
   caption: 宝可梦公司制作人宇都宫崇人。
   alt: 接受采访的宝可梦公司制作人宇都宫崇人，身后摆放着皮卡丘玩偶与怪力立牌
 - speaker: 宇都宫崇人
@@ -98,7 +98,7 @@ parallel_items:
   translation: 突然看到《宝可拳》的企划书，想必您一定很吃惊吧。
   role: question
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660613.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660613.webp
   caption: 万代南梦宫工作室开发制作人星野正昭。
   alt: 接受采访的万代南梦宫工作室开发制作人星野正昭，身后是皮卡丘玩偶与怪力立牌
 - speaker: 星野正昭
@@ -114,7 +114,7 @@ parallel_items:
   translation: 我个人本来就是宝可梦粉丝，也曾写过企划书，想着要是能推出一款相关动作游戏应该会很有趣。就在那时，恰好收到了宝可梦与《铁拳》结合的提案，于是我便决定把自己积累的格斗游戏经验和对宝可梦的热爱全部投入进去。那大概是3年……差不多4年前的事了吧。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660590.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660590.webp
   caption: 决斗阶段实机画面：皮卡丘对战水君。
   alt: 《宝可拳》决斗阶段实机对战截图，皮卡丘与水君在竞技场近身交锋
 - speaker: 宇都宫崇人
@@ -176,7 +176,7 @@ parallel_items:
   translation: 虽然可操作的宝可梦数量不多，但我们通过“援助宝可梦”这一要素，让玩家在游戏中见到的宝可梦种类得以增加。而且像“地鼠”和“鲤鱼王”这样的宝可梦，要作为对战宝可梦推出本身就很困难。初期我们也考虑过只做格斗属性的宝可梦，但最终还是决定体现出多样性。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660597.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660597.webp
   caption: 援助宝可梦系统实机画面：召唤风妖精协助作战。
   alt: 《宝可拳》援助宝可梦实机截图，风妖精登场支援并提示可按L键发动援助
 - speaker: Inside Games
@@ -192,7 +192,7 @@ parallel_items:
   translation: 说到“预想不到”这一点，老实说，我们确实拿“不是巨沼怪”来当借口了（笑）。粉丝们心中应该都有各自希望登场的宝可梦，但我们还是想尽可能推出更多样化的宝可梦，所以像水晶灯火灵这样让人好奇“到底要怎么打？”的宝可梦，优先度会更高一些。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660601.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660601.webp
   caption: 雪镇场地实机画面：路卡利欧与玛狃拉对战，背景矗立着巨大的暴雪王雪雕。
   alt: 《宝可拳》雪镇场地实机截图，路卡利欧与玛狃拉在决斗阶段对战，背景为巨型暴雪王雪雕与雪童子
 - speaker: 桥本拓也
@@ -220,7 +220,7 @@ parallel_items:
   translation: 回到游戏整体的话题，《宝可拳》的目标是打造一款面向平时不玩格斗游戏的人群的作品，对吧。
   role: question
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660604.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660604.webp
   caption: 决斗阶段实机画面：超梦与长尾火狐展开近距离攻防。
   alt: 《宝可拳》决斗阶段实机对战截图，超梦与长尾火狐在夜间城市场地近身交锋
 - speaker: 宇都宫崇人
@@ -248,7 +248,7 @@ parallel_items:
   translation: 就我而言，最初是从重新审视此前开发《铁拳》等作品所积累的感觉开始的。先确认格斗游戏包含哪些要素、对平时不太玩这类游戏的人来说哪里会感到困难，然后在此基础上进行重构。简化操作是绝对前提，除此之外我还特别注意要让观战者也觉得有趣。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660612.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660612.webp
   caption: 万代南梦宫工作室的星野正昭（左）与须崎春树（右）。
   alt: 受访交谈中的万代南梦宫工作室开发制作人星野正昭（左）与总监须崎春树（右）
 - speaker: 须崎春树
@@ -256,7 +256,7 @@ parallel_items:
   translation: 格斗游戏往往给人一种印象：高手才能打出帅气的操作。而在《宝可拳》中，我们希望玩家只要打得爽快，看起来就很帅，同时又要经得起竞技层面的考验——正是带着这样的意识，我们才逐一敲定了各项要素。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660616.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660616.webp
   caption: 游戏内三者相克教学界面：通常攻击克抓取攻击、抓取攻击克格挡攻击、格挡攻击克通常攻击。
   alt: 《宝可拳》三者相克教学界面截图，图示通常攻击、抓取攻击与格挡攻击之间的循环克制关系
 - speaker: 星野正昭
@@ -272,7 +272,7 @@ parallel_items:
   translation: 话说回来，我个人很喜欢将棋，但那种游戏，新手根本不可能赢过高手。作为竞技项目来说这本身没错，但从受众入口的角度来看，这一点还是让人有些在意。所以要想办法解决这个问题，类似运气这样的波动要素就变得很重要了。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660596.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660596.webp
   caption: 决斗阶段实机画面：水晶灯火灵对战喷火龙。
   alt: 《宝可拳》决斗阶段实机对战截图，水晶灯火灵与喷火龙在夜晚舞台激战
 - speaker: 宇都宫崇人
@@ -292,7 +292,7 @@ parallel_items:
   translation: 在《宝可拳》中，“共鸣爆发”是逆转局势的一大关键要素。只要攒满能量槽，任何人都能轻松变强，再按一次相同按键还能释放出强力的“爆发攻击”，在这一点上也兼顾了直观易懂。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660592.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660592.webp
   caption: 共鸣爆发实机画面：火焰鸡集满共鸣槽，触发共鸣爆发并超级进化。
   alt: 《宝可拳》场地阶段实机截图，共鸣槽已满，画面展示火焰鸡发动共鸣爆发并超级进化为超级火焰鸡
 - type: heading
@@ -316,7 +316,7 @@ parallel_items:
   translation: 爆发攻击一旦使出就会非常显眼，所以关注“何时使用”这一博弈层面的内容，会更容易理解比赛，也能感受到对战的精髓所在。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660614.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660614.webp
   caption: 宝可梦公司的桥本拓也（左）与宇都宫崇人（右）。
   alt: 受访中的宝可梦公司监修桥本拓也（左）与制作人宇都宫崇人（右），中间摆放着皮卡丘玩偶
 - speaker: 桥本拓也
@@ -344,7 +344,7 @@ parallel_items:
   translation: 就是那样经常玩着玩着就睡着了（笑）。像那种“培育屋”的梗一样，对于那些懂的人会心一笑的细节，我们也下了不少功夫。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660610.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660610.webp
   caption: 自由训练模式场地阶段实机画面：水君与火焰鸡在广场远距离对峙。
   alt: 《宝可拳》自由训练模式场地阶段实机截图，水君与火焰鸡在室外广场场地对峙
 - speaker: Inside Games
@@ -356,7 +356,7 @@ parallel_items:
   translation: 呈现出一种淑女般的形象呢。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660608.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660608.webp
   caption: 自由训练模式场地阶段实机画面：两只沙奈朵在竞技场内交锋。
   alt: 《宝可拳》自由训练模式场地阶段实机截图，两只沙奈朵在绿色竞技场内对峙
 - speaker: 须崎春树
@@ -379,7 +379,7 @@ parallel_items:
   role: answer
 - type: image
   hidden: true
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660596.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660596.webp
   caption: ''
   alt: 《宝可拳》水晶灯火灵对战喷火龙实机截图（与前图重复）
 - speaker: 宇都宫崇人
@@ -395,7 +395,7 @@ parallel_items:
   translation: 宝可梦是奇幻世界中的生物，所以就算100%追求真实感，也不会让人感到快乐。因此，奇幻与真实之间的界限划分非常重要，而我认为万代南梦宫在这方面处理得非常好。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660589.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660589.webp
   caption: 场地阶段实机画面：面罩摔角手皮卡丘与皮卡丘展开电击对战。
   alt: 《宝可拳》场地阶段实机对战截图，面罩摔角手皮卡丘与皮卡丘在森林场地施放电击招式
 - speaker: 宇都宫崇人
@@ -427,7 +427,7 @@ parallel_items:
   translation: 各种人提出了各种各样的意见，须崎先生要把这些意见归纳统合起来，想必是费了不少功夫。双方对“格斗游戏”这个词的理解存在差异，在最终定型为对战动作游戏之前，也经历了诸多曲折。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660602.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660602.webp
   caption: 实机演出画面：长尾火狐发动招式时的特写。
   alt: 《宝可拳》实机画面特写，长尾火狐在星光特效中发动招式
 - speaker: 星野正昭
@@ -451,7 +451,7 @@ parallel_items:
   translation: 阶段系统说白了就像回合制一样。通过阶段的切换，战斗会重新调整节奏，从而避免出现被逼到墙角后一口气被打败的情况。我们也着力妥善处理了这类容易让玩家望而却步的要素。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660609.jpg
+  image: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/660609.webp
   caption: 自由训练模式实机画面：水君与火焰鸡在场地阶段触发阶段切换。
   alt: 《宝可拳》自由训练模式实机截图，水君与火焰鸡在广场场地触发阶段切换，空中可见热气球
 - speaker: Inside Games

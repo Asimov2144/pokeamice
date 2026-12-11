@@ -36,14 +36,14 @@ parallel_items:
   translation: 先日、『ポケットモンスター』シリーズの生みの親であるゲームフリークのオフィスを訪れ、シリーズの歩みや影響、そして未来について話をうかがう機会があった。しかし、このスタジオの魅力は『ポケモン』だけにとどまらない。今回はその原点と、『ポケットモンスター』の世界とは異なるタイトルについてもお話をうかがった。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610.webp
   caption: 『ポケットモンスター サン・ムーン』ディレクターの大森滋（左）と、ゲームフリーク共同創設者の増田順一（右）がスタジオの歴史を振り返る。
 - speaker: Game Informer
   original: Game Freak began as a magazine in Japan, or as Pokémon producer and composer and Game Freak co-founder Junichi Masuda refers to it, a mini comic. Satoshi Tajiri, who is credited as Pokémon’s creator, would visit arcades, talk to their owners and get tips for the games that would be included in the magazine, but making video games was always its goal. As a small group of video game fans, they didn’t think they could make an arcade game, but with the release of the Famicom (the Nintendo Entertainment System in America) Game Freak thought it might finally be able to make something.
   translation: ゲームフリークは日本で雑誌としてスタートした。『ポケモン』のプロデューサーであり作曲家、そしてゲームフリークの共同創業者でもある増田順一氏は、それを「ミニコミ誌」と呼んでいる。『ポケモン』の生みの親としてクレジットされている田尻智氏は、ゲームセンターに足を運んではオーナーに話を聞き、誌面に載せるゲームの攻略情報を集めていたが、当初から目標はビデオゲームを作ることだった。少人数のゲームファン集団だった彼らは、アーケードゲームを作れるとは考えていなかったが、ファミコン（海外ではNES）の登場をきっかけに、ゲームフリークはいよいよ自分たちでも何か作れるかもしれないと考えたのだ。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/mendelpalace_610.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/mendelpalace_610.webp
   caption: 『クインティ』（北米版タイトル『Mendel Palace』）は、ゲームフリークが開発した初の商業ビデオゲームである。
 - speaker: 増田順一
   original: “When we first decided we wanted to make a game for the Famicom, that’s when we started development on Quinty [Mendel Palace in America], and we were really true indies at the time,” Masuda says, “We were just friends doing a hobby as we built this game.”
@@ -70,7 +70,7 @@ parallel_items:
   translation: 『クインティ』のあと、ゲームフリークはソニーと組んでスーパーファミコン用ソフト『ジェリーボーイ』を制作した。ジェリーという名のゼリービーンズを操作するアクションゲームだ。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/smartball_610.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/smartball_610.webp
   caption: 『ジェリーボーイ』（北米版タイトル『Smart Ball』）は、ソニー向けに開発されたスーパーファミコン用アクションゲームである。
 - speaker: Game Informer
   original: Tajiri did, however, open the door with Nintendo in those early days, even if it didn’t publish Game Freak’s first two games, which lead to Yoshi. Yoshi is a falling block puzzle game where players have to match pictures of familiar Mario enemies.
@@ -85,7 +85,7 @@ parallel_items:
   translation: この時期、田尻氏とゲームフリークは、宮本茂氏や、十字キーの生みの親であり『光神話 パルテナの鏡』や『メトロイド』シリーズを手がけた故・横井軍平氏とも関係を築いていった。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/yoshi_610.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/yoshi_610.webp
   caption: 『ヨッシーのたまご』によって、ゲームフリークと任天堂の直接的な協力関係が築かれた。
 - speaker: Game Informer
   original: After Yoshi, Game Freak released a Sega Genesis game based on a popular manga and anime, Magical Taluluto, that never made its way to America. It wasn’t Game Freak’s last non-Nintendo game as later, even after it found success with Pokémon, games like Pulseman, Tembo the Badass Elephant, and most recently Giga Wrecker, released on other consoles and platforms.
@@ -108,7 +108,7 @@ parallel_items:
   translation: そのハードルがあったからこそ、スーパーファミコン用マウスを使う形になったのだ。
   role: question
 - type: image
-  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610a.jpg
+  image: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610a.webp
   caption: 初期のゲーム開発における技術的な困難について語り合う増田順一と大森滋。
 - speaker: Game Informer
   original: In 1996, Game Freak finally released Pokémon Red and Green in Japan — a game that the studio had quietly been working on for six years.

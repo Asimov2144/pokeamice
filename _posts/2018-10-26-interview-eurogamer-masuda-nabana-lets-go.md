@@ -31,7 +31,7 @@ parallel_items:
 - original: Ich habe mich in Nintendos Deutschland-Zentrale in Frankfurt mit dem Managing Director Junichi Masuda und dem 3D Map Design Leader Kensaku Nabana von Game Freak getroffen und über die Gegenwart und Zukunft von Pokémon geplaudert.
   translation: 我在法兰克福的任天堂德国总部会见了 GAME FREAK 的常务董事增田顺一与 3D 地图设计主管菜花健作，与两人畅谈了宝可梦的现在与未来。
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.webp
   alt: GAME FREAK 3D 地图设计主管菜花健作（左）与总监增田顺一（右）怀抱皮卡丘、伊布与关都初始宝可梦玩偶的合影
   caption: GAME FREAK 3D 地图设计主管菜花健作（左）与总监增田顺一（右）与宝可梦玩偶合影。
 - original: 'Anstatt die JoyCon zu nutzen, können Pokémon: Let''s Go, Pikachu! und Pokémon: Let''s Go, Evoli! auch komplett mit dem Pokéball Plus gesteuert werden. Welche Vorteile bietet der optionale Controller für Trainer?'
@@ -47,7 +47,7 @@ parallel_items:
   speaker: 菜花健作
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_04_gf06.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_04_gf06.webp
   alt: 《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》关都地区全景地图插画
   caption: 重返关都地区。
 - original: Die Grafik der Spiele erinnert mit der bunten Cartoon-Optik an die Animationsfilme. Wie ist es zu dieser Design-Entscheidung gekommen?
@@ -71,7 +71,7 @@ parallel_items:
   speaker: 菜花健作
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_05_gf04.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_05_gf04.webp
   alt: 附带腕带与指环的精灵球 Plus 控制器官方产品图
   caption: 搭配可选配的精灵球 Plus 控制器，捕捉宝可梦的体验更添乐趣。
 - original: Wie schwer ist es, nach all den Jahren immer wieder eine neue Generation an Spielern für Pokémon zu begeistern?
@@ -95,7 +95,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_06_gf05.png
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_06_gf05.webp
   alt: 由菜花健作设计的宝可梦“具甲武者”官方立绘
   caption: 菜花健作耗时约半年设计出宝可梦“具甲武者”（德文名 Tectass）。
 - original: Wie wird eigentlich ein neues Pokémon erschaffen - spielt der Faktor "Niedlichkeit" hier eine wichtige Rolle?
@@ -122,7 +122,7 @@ publication: Eurogamer.de（2018-10-26）
 interviewer: Eurogamer.de
 interviewee: 增田顺一、菜花健作
 display_title: 《宝可梦 Let's Go!》：通往大师训练家的漫长之路
-hero_image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.jpg
+hero_image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.webp
 entities:
   people:
   - "增田顺一"

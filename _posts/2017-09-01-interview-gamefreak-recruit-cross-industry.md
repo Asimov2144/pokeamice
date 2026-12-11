@@ -53,7 +53,7 @@ recruit:
   date_basis: 招聘首页 2016-11-20 的快照还没有、2017-01-19 的已有（这一页 Wayback 首见 2017-02-12）
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/keyvisual.png
+  src: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/keyvisual.webp
   alt: 访谈主视觉横幅：从左至右依次为动作设计师A.I.、程序员S.A.与角色建模师H.I.三人交谈合影，下方标注“来自其他行业的员工活跃中！”
 - type: text
   original: 'ゲームフリークの中途採用では、必ずしも「コンシューマゲーム開発経験者」のみを採用しているわけではありません。
@@ -72,7 +72,7 @@ parallel_items:
   role: answer
   translation: 我是2014年作为动作设计师入职的A.I.，上一份工作是在动画行业担任动画师。
   role_zh: 动作设计师
-  avatar: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/profile_01.png
+  avatar: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/profile_01.webp
 - type: profile
   speaker: S.A.
   speaker_orig: S.A. プログラマ
@@ -82,7 +82,7 @@ parallel_items:
   translation: 我是2015年社招入职的程序员S.A.，隶属研究开发部，上一份工作在SIer担任开发岗。
   role_zh: 程序员
   note: SIer指系统集成商，即承接信息系统构建的企业。
-  avatar: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/profile_02.png
+  avatar: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/profile_02.webp
 - type: profile
   speaker: H.I.
   speaker_orig: H.I. キャラクターモデラー
@@ -91,7 +91,7 @@ parallel_items:
   role: answer
   translation: 我是2015年入职的角色建模师H.I.，此前在印刷公司的CG部门担任程序员。
   role_zh: 角色建模师
-  avatar: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/profile_03.png
+  avatar: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/profile_03.webp
 - type: heading
   level: 2
   original: 三者三様の経歴
@@ -120,7 +120,7 @@ parallel_items:
   role: answer
   translation: 我出身于印刷公司。印刷企业有时也会为了发挥印刷中积累的输入输出技术而涉足CG制作。我当时所在的正是负责这方面研发的部门，作为程序员参与了自研CG引擎开发与CG内容制作。
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/photo_01.png
+  src: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/photo_01.webp
   alt: 角色建模师H.I.身穿黑白条纹长袖上衣、佩戴工牌，坐在木桌前微笑着双手比划发言
 - type: heading
   level: 2
@@ -131,7 +131,7 @@ parallel_items:
   original: なぜゲーム業界に転職することにしたのですか？
   translation: 为什么决定转行进入游戏行业？
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/photo_02.png
+  src: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/photo_02.webp
   alt: 动作设计师A.I.戴眼镜、穿格子针织上衣，坐在桌前微笑着抬手掩嘴交谈
 - type: text
   speaker: A.I.
@@ -220,7 +220,7 @@ parallel_items:
   role: answer
   translation: 我负责开发环境的搭建与维护，以及底层库的构建与改修等工作。在《太阳·月亮》中，有人找我商量对战随机数问题，我运用计算机科学知识完成了实现与测试，并对各项规格提出了建议。
 - type: image
-  src: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/photo_03.png
+  src: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/photo_03.webp
   alt: 程序员S.A.身穿灰色衬衫、佩戴工牌，在绿植背景前侧身受访发言
 - type: heading
   level: 3

@@ -32,7 +32,7 @@ cast:
   avatar: /assets/img/default-avatar.png
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2019-05-09-interview-vgc-gamefreak-gear-project/onoue.jpg
+  image: /assets/img/interviews/2019-05-09-interview-vgc-gamefreak-gear-project/onoue.webp
   alt: 戴眼镜、身着深色外套的 GAME FREAK 程序员兼总监尾上将之站在红色“GAME FREAK”公司标志墙前留影
   caption: GAME FREAK 程序员兼总监 尾上将之（Masayuki Onoue）
 - original: Pokémon developer Game Freak is increasingly prioritising original game creation as part of its Gear Project initiative.
@@ -88,7 +88,7 @@ parallel_items:
   translation: "第一制作组和第二制作组之间的人员流动很频繁。有趣的一点在于，专注于《宝可梦》的第二制作组通常只了解特定平台；通过两个团队的交叉合作，第二制作组的工程师们就能接触并学习到过去未曾涉足的其他平台。因此，通过混编团队，我们能够激发出这种有趣的协同效应。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-05-09-interview-vgc-gamefreak-gear-project/Capture2-1.jpg
+  image: /assets/img/interviews/2019-05-09-interview-vgc-gamefreak-gear-project/Capture2-1.webp
   alt: GAME FREAK 原创 Switch RPG《Town》（后定名《小镇英雄》）游戏画面：红发主角背着盾牌奔跑在木栅栏与绵羊旁的乡间小路上，远景为瀑布与山崖城堡
   caption: 计划于 2019 年登陆 Nintendo Switch 的原创 RPG《Town》（后定名为《小镇英雄》）游戏画面
 - speaker: VGC

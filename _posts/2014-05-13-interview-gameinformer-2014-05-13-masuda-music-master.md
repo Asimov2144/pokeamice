@@ -189,7 +189,7 @@ parallel_items:
   original: Is it difficult capturing the essence of Pokémon music on modern platforms, considering the technological limitations that shaped the sound of the early games are mostly absent?
   translation: 考虑到当年塑造早期作品音色的技术限制如今大多已不复存在，在现代硬件平台上捕捉《宝可梦》音乐的精髓是否变得更困难了？
 - type: image
-  image: /assets/img/interviews/2014-05-13-interview-gameinformer-2014-05-13-masuda-music-master/002.jpg
+  image: /assets/img/interviews/2014-05-13-interview-gameinformer-2014-05-13-masuda-music-master/002.webp
   alt: 任天堂 3DS《宝可梦 X·Y》实机画面。
   caption: 《宝可梦 X·Y》游戏画面
 - role: answer

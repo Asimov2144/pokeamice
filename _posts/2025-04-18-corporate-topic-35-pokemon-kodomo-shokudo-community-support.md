@@ -19,7 +19,7 @@ interview_id: PKMN-1103
 organization: 株式会社宝可梦 / 一般财团法人宝可梦·与你基金会
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/000.jpg
+hero_image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -44,7 +44,7 @@ topics:
 - 联名合作
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/000.jpg
+  image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/000.webp
   alt: 皮卡丘探访儿童食堂合影实景：木质墙面的活动室内，皮卡丘人偶与两名女孩亲密合影，女孩们开心地举起亲手涂绘新叶喵图案的白色环保布袋，右侧女孩头戴皮卡丘纸帽
 - type: heading
   level: 2
@@ -61,7 +61,7 @@ parallel_items:
 - original: 「こども食堂は、貧困などの事情がある子どもたちに、無料で食事を提供するだけの場所というイメージを持たれがちです。しかし実際に足を運んでみると、会話を楽しんだり、いっしょに遊んだり、宿題をしたり。子どもたちの“居場所”として機能していることに気づかされました」
   translation: “人们往往以为儿童食堂只是为贫困等困境儿童免费供餐的地方。但实地探访后我才发现，孩子们在这里畅快聊天、结伴玩耍、一起写作业，它正发挥着孩子们‘归属空间’的作用。”
 - type: image
-  image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/001.jpg
+  image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/001.webp
   alt: 儿童食堂环保袋手作工作坊现场：两名头戴“POKÉMON with YOU”皮卡丘纸帽的孩童围坐木桌，正手持画笔专注地在白色帆布袋上为新叶喵等宝可梦线稿填色
 - original: ポケモンが関わることで、団らんの場に花を添える居場所づくりのお手伝いをしていきたい。そして、ちょっと足を運びづらいようなイメージを払拭したい。この２つの目標を両輪に「ポケモン こども食堂応援隊！」を開始しました。
   translation: 借由宝可梦的参与，为欢聚时光增添亮色、助力营造温暖的归属空间；同时打破人们觉得“不太好意思踏入”的刻板印象——围绕这两大目标，“宝可梦 儿童食堂应援队！”就此启航。
@@ -72,7 +72,7 @@ parallel_items:
 - original: 物資支援では、各地のこども食堂が抱える課題に寄り添った支援品を企画・制作し、全国に発送しています。特に力を入れているのが、季節のイベントに合わせたアイテムです。
   translation: 在物资支援方面，团队贴合各地儿童食堂的实际需求，策划制作支援品并寄往日本全国，其中尤为重视契合季节活动的物品。
 - type: image
-  image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/002.jpg
+  image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/002.webp
   alt: 圣诞主题儿童食堂探访合影：雪景圣诞树与宝可梦背景板前，身穿红白圣诞装的皮卡丘人偶与两名头戴皮卡丘纸帽、手提手绘环保袋的孩子并肩微笑合影
 - original: 「たとえば、こども食堂を訪れる子どもたちの中には、クリスマスの団らんを知らない子もいます。こども食堂を運営する方々からは、“少しでもクリスマスの楽しさを感じさせてあげたい”という想いをうかがいました」（担当者）
   translation: “例如来到儿童食堂的孩子中，有些人从未体验过圣诞节的家庭团聚。运营方告诉我们，‘希望能让孩子们哪怕多感受一点圣诞节的快乐’。”（负责人）
@@ -83,7 +83,7 @@ parallel_items:
 - original: その1つが、ポケモンのイラストが入ったピカチュウカラーのエプロンです。実際に着用された方々からは「ポケモンの存在が、私たちのモチベーションになっています」といううれしい声が届きました。
   translation: 其中之一便是印有宝可梦插画的皮卡丘黄围裙。实际穿戴过的工作人员纷纷反馈“宝可梦的存在给了我们很大动力”，令团队备感欣慰。
 - type: image
-  image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/003.jpg
+  image: /assets/img/interviews/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support/003.webp
   alt: 儿童食堂志愿者试穿应援围裙实景：铺设榻榻米的日式房间内，四位面带笑容的女性工作人员正相互帮忙系上印有宝可梦插画的亮黄色皮卡丘配色围裙
 - original: ピカチュウのこども食堂訪問活動にも力を入れています。訪問先では、ピカチュウとのふれあいに加え、エコバッグづくりなどのワークショップも開いています。
   translation: 基金会同样着力开展皮卡丘探访儿童食堂活动。每到一处，除了与皮卡丘亲密互动外，还会举办制作环保袋等手工工作坊。

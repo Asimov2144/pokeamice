@@ -32,7 +32,7 @@ speaker_zh: {}
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.jpg
+  image: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.webp
 - original: 'During our time at Game Freak we spoke with studio co-founder, composer, producer, and director Junichi Masuda and director Shigeru Ohmori extensively about the core Pokémon RPGs, but we did sneak in one question about the Pokémon spin-offs. The franchise has found the most success as an RPG, but it has explored nearly every genre on nearly every platform. Our question for Masuda and Ohmori was simple: what''s your favorite one?'
   translation: ゲームフリークを取材した際、同社の共同創設者であり、作曲家、プロデューサー、ディレクターでもある増田順一氏と、ディレクターの大森滋氏には、ポケモンの本編RPGについてじっくりと話を聞いた。だがその中で、ポケモンのスピンオフ作品についての質問もひとつ挟ませてもらった。本シリーズはRPGとして最大の成功を収めてきたが、ほぼすべてのプラットフォームで、ほぼあらゆるジャンルに挑戦してきた歴史がある。増田氏と大森氏への質問はシンプルなものだ。お気に入りの作品はどれですか？
 - original: Masuda was quick to offer an unsurprising answer, especially if you've been following him on twitter lately.

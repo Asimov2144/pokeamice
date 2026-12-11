@@ -18,7 +18,7 @@ source_kind: official_corporate_topic
 interview_id: PKMN-1078
 organization: 株式会社宝可梦 / 株式会社 Marvelous / 株式会社 Takara Tomy Arts
 author: 株式会社宝可梦 企业官网编辑部
-hero_image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/000.jpg
+hero_image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/000.webp
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
@@ -44,7 +44,7 @@ topics:
 - 亲子同乐
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/000.jpg
+  image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/000.webp
   alt: 《Pokémon FRIENDA》机台实景近景：一名身穿浅黄绿色长袖上衣的儿童双手扶在红蓝配色操作台上，正按下发光的橙色圆形按键
 - type: heading
   level: 2
@@ -57,7 +57,7 @@ parallel_items:
 - original: これらは、株式会社ポケモンのプロデュースのもと、株式会社マーベラスがゲーム開発と筐体の製造を手がけ、株式会社タカラトミーアーツがプロモーションや配出物の製造を担当しています。
   translation: 该系列由株式会社宝可梦担任企划监制，株式会社 Marvelous 负责游戏开发与机台制造，株式会社 Takara Tomy Arts 负责宣传推广及配出物生产。
 - type: image
-  image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/001.jpg
+  image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/001.webp
   alt: 《Pokémon FRIENDA》双联机台实物展示：白底上并排展示两台相连的红白黑配色街机，上方竖屏呈现水箭龟等宝可梦对战界面，下方倾斜触控屏显示皮卡丘与滑动操作提示，机台正面印有游戏标志
   caption: "《Pokémon FRIENDA》之名源于“触摸”“连打”与“朋友（一同游玩）”"
   caption_original: "「ポケモンフレンダ」の名前の由来は「触れる」「連打」「フレンド（といっしょに）」"
@@ -74,7 +74,7 @@ parallel_items:
 - original: システムをシンプルにする一方で、ゲームの操作方法にも、子どもたちが喜ぶ仕組みをも取り入れました。「『ルーレットでわざの威力が変わる』『ボタンの連打でポケモンを応援する』など、ランダムで戦況に変化をもたらす要素を盛り込みました」と、ゲームシステムを開発したマーベラスの担当者は説明します。
   translation: 在简化系统的同时，操作方式中也融入了令孩子们雀跃的设计。负责游戏系统开发的 Marvelous 负责人介绍：“我们加入了‘通过轮盘决定招式威力’、‘连按按键为宝可梦加油’等能够随机改变战局的要素。”
 - type: image
-  image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/002.jpg
+  image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/002.webp
   alt: 四枚《Pokémon FRIENDA》实体配出物“Frienda Pick”展示：白色背景上陈列着蓝色边框的皮卡丘卡匣与紫色边框的厄诡椪、故勒顿、密勒顿三枚星光闪烁的卡匣
   caption: "将《Pokémon FRIENDA》的配出物“Frienda Pick”放置于机台卡槽，即可把对应宝可梦召唤至游戏中"
   caption_original: "「ポケモンフレンダ」の排出物「フレンダピック」は、筐体にセットすることでポケモンをゲーム内に呼び出すことができる"
@@ -99,7 +99,7 @@ parallel_items:
 - original: また、これまでに稼動したポケモンAMマシンの魅力を引き継ぎ、子どもたちを魅了する新たな仕かけを用意したのが、2024年7月に登場する「ポケモンフレンダ」です。
   translation: 而在承袭历代宝可梦 AM 机台魅力的基础上，进一步准备了吸引儿童的新机制的，正是 2024 年 7 月登场的《Pokémon FRIENDA》。
 - type: image
-  image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/003.jpg
+  image: /assets/img/interviews/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history/003.webp
   alt: 《Pokémon FRIENDA》四联竖屏游戏截图：从左至右依次为 3D 主角形象自定义界面，以及皮卡丘释放雷电、故勒顿发动火焰漩涡、密勒顿降下蓝色雷击的战斗演出画面
   caption: "《Pokémon FRIENDA》的 3D 主角形象与极具张力的对战画面"
   caption_original: "ポケモンフレンダ3Dアバターと迫力のあるバトル画面の数々"

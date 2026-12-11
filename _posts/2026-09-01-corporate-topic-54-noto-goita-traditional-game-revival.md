@@ -19,7 +19,7 @@ interview_id: PKMN-1099
 organization: 株式会社宝可梦 / 能登Goita保存会
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/000.jpg
+hero_image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 教育与科普
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/000.jpg
+  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/000.webp
   alt: 和风桌游《Pokémon GOITA》实拍俯视图：右下角摆放印有标志的包装盒，周围铺满印有梦幻、超梦、喷火龙、快龙、雷丘、皮卡丘、小火马、小拉达与波波插画及黑色素面背面的五边形棋子
 - type: heading
   level: 2
@@ -59,7 +59,7 @@ parallel_items:
 - original: かつては、世代間の交流の中で、子どもから子どもへ遊びの楽しさやルールが受け継がれていたと言います。しかし、現代ではこうした習慣が失われつつありました。そこで、1999年には地元有志による「能登ごいた保存会」が発足。小学生を対象とした「ごいた教室」や各地での大会を通じ、次世代への継承活動を続け、現在は全国に8支部が設立されています。
   translation: "据说过去在代际交流之中，这款游戏的乐趣与规则会在孩子们之间口耳相传。但在现代，这样的习俗日渐式微。于是1999年，当地有志之士发起成立了“能登Goita保存会”，通过面向小学生的“Goita教室”与各地赛事持续面向下一代开展传承活动，目前已在日本全国设立了8个支部。"
 - type: image
-  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/001.jpg
+  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/001.webp
   alt: 能登Goita保存会线下大会活动现场：宽敞的礼堂内摆满方桌，男女老少四人为一组围坐对弈，前景中四名棋手正专注出牌，其中一人身着亮黄色活动法被
 - original: そんな長い歴史を持つ伝承娯楽の完成度の高さにポケモンの担当者が着目したことがきっかけで、『ポケモンごいた』は誕生しました。
   translation: 宝可梦的负责人注意到这项历史悠久的传统娱乐极高的玩法完成度，由此促成了《Pokémon GOITA》的诞生。
@@ -86,12 +86,12 @@ parallel_items:
 - original: 駒の背景には元の「ごいた」の駒の名称をさりげなく溶け込ませ、形も伝統的な駒形を踏襲しています。
   translation: 棋子背景里还巧妙融入了原版“Goita”的棋子字样，外形也沿袭了传统的五边形棋子轮廓。
 - type: image
-  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/002.jpg
+  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/002.webp
   alt: 《Pokémon GOITA》全部9种棋子牌面一览图：依分值与精灵球配色分三行排列，分别为50分的梦幻（玉）与超梦（王）、40分的喷火龙（飞）与快龙（角）、30分的雷丘（金）与皮卡丘（银）、20分的小火马（马）与小拉达（香），以及10分的波波（步）
 - original: 「手に取ったときのサイズ・厚み・形状は、試作を30パターンほど重ねました。元の『ごいた』の駒は一辺が数センチ程度と小さいため、これをどのくらいサイズアップするか、子どもの手でも馴染むベストな大きさはどのくらいかを探りました」
   translation: “关于握在手中的尺寸、厚度与轮廓，我们反复制作了约30版试样。原版‘Goita’棋子每边仅有几厘米，相对小巧，所以我们不断摸索应当放大多少，才能找到连孩子的小手也能顺手握持的最佳尺寸。”
 - type: image
-  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/003.jpg
+  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/003.webp
   alt: 《Pokémon GOITA》棋子尺寸与外形试作样板对比图：左侧上下两排陈列6枚不同大小与倒角的灰色3D打印试模，右侧上方为最终定型的皮卡丘30分棋子正面，下方为光滑黑色棋子背面
 - original: 本作を監修した能登ごいた保存会の皆さんからは、「駒のデザインは、ポケモンと『ごいた』の両方を活かしたつくりになっていて、さすがだなと。発祥の地・能登への配慮が感じられる出来栄えでした」と、その仕上がりを評価いただきました。
   translation: "负责监修本作的能登Goita保存会成员们对成品给予了高度评价：“棋子设计兼顾了宝可梦与‘Goita’双方的特色，不愧是专业水准，能从中感受到对发源地能登的尊重与用心。”"
@@ -102,14 +102,14 @@ parallel_items:
 - original: 「ポケモンごいた」は、「ごいた」のルールを変えない方針を貫きつつ、初めて遊ぶ人が迷わないような工夫が随所に施されています。
   translation: 《Pokémon GOITA》在恪守不改动“Goita”原有规则方针的同时，处处融入了让初次游玩者不会迷茫的贴心设计。
 - type: image
-  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/004.jpg
+  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/004.webp
   alt: 《Pokémon GOITA》附带游戏垫实拍俯视图：四周印有10分至150分计分轨，四角对角排布圆形棋子与役种速查说明，中央摆放游戏外盒，四边演示了四人各自出牌与伏牌的摆放布局
 - original: 付属のプレイマットには基本ルール以外の手役や駒の説明を記載し、4人のどの席からでも同じ情報が見えるよう対角に配置。プレイマットは駒を出す位置など、直感的に理解できる設計を追求しました。
   translation: 随附的游戏垫上不仅印有基本规则以外的特殊牌型与棋子说明，还采用对角排布，确保4名玩家无论坐在哪个方位都能看到相同信息。游戏垫力求让出牌位置等一目了然、直观易懂。
 - original: さらに、ルールの習得を後押しするために、スマートフォン用の無料チュートリアルアプリをリリース。チュートリアルと対戦を通じて、ゲームの流れを楽しみながら学べるようにすることで、ボードゲーム版『ポケモンごいた』への入り口を広げています。
   translation: 此外，为助力玩家更快上手规则，官方还推出了智能手机免费教程应用。通过教学关卡与实战演练，让玩家在轻松体验游戏节奏的同时掌握规则，进一步拓宽了接触实体桌游版《Pokémon GOITA》的入口。
 - type: image
-  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/005.jpg
+  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/005.webp
   alt: 《Pokémon GOITA》手机免费教程应用主界面竖屏截图：金黄色传统棋字底纹上呈现皮卡丘与超梦棋子及游戏标志，下方设有“锦标赛模式”“连胜挑战”与指南、设置等功能按钮
 - type: heading
   level: 2
@@ -133,7 +133,7 @@ parallel_items:
   translation: 为了配合这类活动的举办，宝可梦负责人还专门制作了《Pokémon GOITA》原创法被。孩子们大老远就能一眼认出“啊，是宝可梦！”，为活跃现场气氛出了一份力。
   note: 法被是日本传统的一种宽松短外衣，常在祭典或线下活动时统一穿着。
 - type: image
-  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/006.jpeg
+  image: /assets/img/interviews/2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival/006.webp
   alt: 《Pokémon GOITA》原创活动法被背面平铺实拍：橙黄色传统棋字暗纹布料配黑色领口与袖边，背部中央印有黑底“Pokémon GOITA”六角徽标，四周环绕梦幻、超梦、皮卡丘、喷火龙等七枚棋子图案
 - original: 伝統的な遊びとポケモンを掛け合わせ、間口を広げた『ポケモンごいた』。シンプルなルールで誰もが味わえる楽しさ、面白さをこれからも伝えていきます。
   translation: 将传统游戏与宝可梦巧妙融合、拓宽受众面的《Pokémon GOITA》，今后也将继续把这份规则简单、人人都能体会的乐趣与魅力传递下去。

@@ -38,7 +38,7 @@ parallel_items:
   original: 'Chavales como el centenar largo que les ovacionó a rabiar desde las butacas del auditorio del colegio Lestonnac, una de las paradas de su visita a Barcelona que los homenajea en el 20 aniversario de su Salón del Manga. Masuda, emocionado, con una visera de Pikachu por sombrero, lo resumió en una frase: “Crear algo que todos los niños aman, abruma”. Pero a ello se debe en cuerpo y alma.'
   translation: バルセロナのレストナック校の講堂で、100人余りの子どもたちが大喝采を送った。ここは彼らのバルセロナ訪問における立ち寄り先の一つであり、マンガサロン（Salón del Manga）20周年を記念して彼らを称えるものだった。ピカチュウのバイザーを帽子のようにかぶり、感動した様子の増田氏はこう一言でまとめた。「世界中の子どもたちに愛されるものを作るのは、圧倒されるような気持ちになります」。それでも、彼らは全身全霊でその使命に向き合っている。
 - type: image
-  src: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/01_hero_masuda_ohmori_barcelona.jpg
+  src: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/01_hero_masuda_ohmori_barcelona.webp
   caption: 増田順一（左、ピカチュウのサンバイザー着用）と大森滋（右）がスペイン・バルセロナを訪れ、第20回バルセロナ国際マンガ展に出席。学校で現地のファンと交流した。
 - type: narrative
   original: Solo en España, esta franquicia de 18 años que engloba más de 800 capítulos televisivos, 17 películas y más de 60 videojuegos ha vendido más de siete millones de copias.
@@ -65,7 +65,7 @@ parallel_items:
   original: 'Si se le aprieta en la cuestión, recordándole su amor por Stravinsky y Shostakovich y su labor también como compositor de las bandas sonoras de sus juegos, cede: “Sí. Es obvio que en un videojuego hay elementos artísticos y estéticos que se dirigen al adulto. Es inevitable. Pero para nosotros es secundario. Lo importante es que los niños disfruten”.'
   translation: ストラヴィンスキーやショスタコーヴィチへの愛情、そして自身のゲームのサウンドトラックを手がける作曲家としての仕事について指摘されると、増田氏はこう認める。「そうですね。ゲームには大人に向けた芸術的・美的な要素があるのは明らかです。それは避けられません。でも僕らにとっては二の次なんです。大事なのは、子どもたちが楽しんでくれることですから」。
 - type: image
-  src: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/02_pokemon_719_poster.jpg
+  src: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/02_pokemon_719_poster.webp
   caption: バルセロナマンガ展の会場に展示された、『ポケットモンスター X・Y』までの全世代719匹のポケモンが集結したポスター。
 - type: narrative
   original: Eso no le impide afirmar que en todos los títulos de la saga subyace una simbología. Por ejemplo, Pokémon X Y, bautizado en honor a los ejes de coordenadas horizontal y vertical, habla de “cómo las personas piensan y actúan de manera distinta, pero siempre existen puntos en común”. En Perla y Diamante quiso expresar “lo complementario” y en Blanco y Negro, “lo opuesto”.
