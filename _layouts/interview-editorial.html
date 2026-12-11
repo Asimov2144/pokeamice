@@ -272,6 +272,7 @@ kept on the turns even though the presentation around them is new.
         <span>{% if page.recruit.date_basis %}<a href="#recruit-version" data-tip="{{ page.recruit.date_basis | escape }}">约 {{ page.date | date: "%Y.%m" }}</a>{% else %}{{ page.date | date: "%Y.%m.%d" }}{% endif %}</span>
         <span data-tip="{{ ui.read_tip }}">{{ ui.read_a }}{{ reading_minutes }}{{ ui.read_b }}</span>
         {% if source_url != "" %}<a href="{{ source_url | escape }}" target="_blank" rel="noopener" data-tip="{{ ui.src_tip }}{% if record_language != "" %}（{{ record_language | upcase }}）{% endif %}">{% if source_is_archive %}{% if ja %}原文のアーカイブ{% else %}原文存档{% endif %}{% else %}{{ ui.src_link }}{% endif %}</a>{% endif %}
+        <button type="button" class="ed-cite" data-cite-open hidden>引用</button>
         {% if ja %}<a class="ed-lang" href="{{ page.zh_url | relative_url }}" hreflang="zh-CN" lang="zh-CN" data-tip="同一篇的中文版">中文</a>{% elsif ja_url %}<a class="ed-lang" href="{{ ja_url | relative_url }}" hreflang="ja" lang="ja" data-tip="同一篇的日文版（AI 翻译）">日本語</a>{% endif %}
       </p>
       {% if ja %}<aside class="ed-digest-note ed-ai-note" role="note"><b>AI翻訳</b>この記事は、{{ outlet_short }}に{{ page.original_lang_name }}で掲載されたインタビューを、AI（機械翻訳）で日本語に訳したものです。人による校正は行っていません。発言は日本語で語られたものではなく、表現や細部が原文と異なる場合があります。正確な内容は{% if source_url != "" %}<a href="{{ source_url | escape }}" target="_blank" rel="noopener">原文</a>{% else %}原文{% endif %}をご確認ください。</aside>{% endif %}

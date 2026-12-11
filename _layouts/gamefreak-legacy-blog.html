@@ -106,6 +106,7 @@ layout: default
             <span>阅读语言{% unless page.translation_available %} · 中文翻译准备中{% endunless %}</span>
             <button type="button" data-language="zh-CN" aria-pressed="true"{% unless page.translation_available %} disabled title="中文翻译准备中"{% endunless %}>中文译文</button>
             <button type="button" data-language="ja" aria-pressed="false">日文原文</button>
+            <button type="button" class="gf-cite" data-cite-open hidden>引用</button>
           </div>
           <div class="gf-legacy-post__body">{{ content }}</div>
           <details class="gf-legacy-source">
