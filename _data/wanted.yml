@@ -119,13 +119,13 @@ items:
   - id: famimaga64-26
     era: early
     pub: ファミマガ64
-    issue: Issue 26
+    issue: Issue 26（1997年11月号）
     date: "1997-11"
-    title: 田尻智谈《宝可梦2》长访谈
-    people: [田尻智]
-    status: found
-    known: 原刊扫描在 Internet Archive 上（600dpi）。本站现有的一篇是后人整理的摘要，之后照原刊重收。
-    post: 1997-05-23-interview-famimaga-tajiri-pokemon2-secret
+    title: 第2次《宝可梦》大浪潮：N64《皮卡丘你好吗》首曝＆裕木奈江独家专访田尻智
+    people: [田尻智, 裕木奈江]
+    status: scan
+    known: 本站已收录原刊目次与 P.6–P.13 完整 8 页 300dpi 实扫页图与人工精校日中对照译文（含特报①《皮卡丘你好吗》田尻智寄语与特报②裕木奈江 6 页独家专访）；页图经 PokeAmiceScanner 实扫导出并托管至 COS 图床。
+    post: 1997-09-30-scan-famimaga64-1997-11-tajiri-interview
     sources:
       - {label: Internet Archive 扫描, url: "https://archive.org/details/famimaga-64-issue-26-november-1997-600dpi-ozidual"}
   - id: famimaga64-28

@@ -1,0 +1,865 @@
+{
+ "id": "scan-famimaga64-1997-11-tajiri-interview",
+ "stem": "1997-09-30-scan-famimaga64-1997-11-tajiri-interview",
+ "rev": 1,
+ "built": "2026-12-12",
+ "kind": "scan",
+ "body": {
+  "kind": "segments",
+  "n": 185
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     114,
+     115
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小火龙",
+    "ndex": 4,
+    "seg": [
+     114,
+     115
+    ],
+    "as": [
+     "小火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "杰尼龟",
+    "ndex": 7,
+    "seg": [
+     114,
+     115
+    ],
+    "as": [
+     "杰尼龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "铁甲蛹",
+    "ndex": 11,
+    "seg": [
+     46
+    ],
+    "as": [
+     "铁甲蛹"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "铁壳蛹",
+    "ndex": 14,
+    "seg": [
+     46,
+     47
+    ],
+    "as": [
+     "铁壳蛹"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "ピカチュウ",
+    "ndex": 25,
+    "seg": [
+     5,
+     8,
+     12,
+     17,
+     20,
+     21,
+     9,
+     10,
+     11,
+     13,
+     14,
+     25
+    ],
+    "as": [
+     "ピカチュウ",
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蚊香君",
+    "ndex": 61,
+    "seg": [
+     43
+    ],
+    "as": [
+     "蚊香君"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "勇基拉",
+    "ndex": 64,
+    "seg": [
+     129,
+     131
+    ],
+    "as": [
+     "勇基拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小拳石",
+    "ndex": 74,
+    "seg": [
+     106
+    ],
+    "as": [
+     "小拳石"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呆壳兽",
+    "ndex": 80,
+    "seg": [
+     82
+    ],
+    "as": [
+     "呆壳兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡拉卡拉",
+    "ndex": 104,
+    "seg": [
+     88,
+     89
+    ],
+    "as": [
+     "卡拉卡拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "百变怪",
+    "ndex": 132,
+    "seg": [
+     74
+    ],
+    "as": [
+     "百变怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "ポリゴン",
+    "ndex": 137,
+    "seg": [
+     121,
+     122,
+     123
+    ],
+    "as": [
+     "ポリゴン",
+     "多边兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡比兽",
+    "ndex": 143,
+    "seg": [
+     182,
+     183
+    ],
+    "as": [
+     "卡比兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "急冻鸟",
+    "ndex": 144,
+    "seg": [
+     136
+    ],
+    "as": [
+     "急冻鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "梦幻",
+    "ndex": 151,
+    "seg": [
+     173
+    ],
+    "as": [
+     "梦幻"
+    ],
+    "via": "llm"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     36
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 金·银",
+    "slug": "gold-silver",
+    "seg": [
+     36
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "大家的声音！皮卡丘",
+    "slug": "hey-you-pikachu",
+    "seg": [
+     5,
+     9
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "俄罗斯方块",
+    "slug": null,
+    "seg": [
+     95
+    ],
+    "via": "llm"
+   }
+  ],
+  "people": [
+   {
+    "name": "裕木奈江",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     46,
+     49,
+     51,
+     53,
+     58,
+     60
+    ]
+   },
+   {
+    "name": "田尻智",
+    "slug": "tajiri-satoshi",
+    "role": "speaker",
+    "seg": [
+     47,
+     50,
+     52,
+     54,
+     57,
+     59
+    ]
+   },
+   {
+    "name": "宫本茂",
+    "slug": "miyamoto-shigeru",
+    "role": "mentioned",
+    "seg": [
+     120
+    ],
+    "via": "llm"
+   },
+   {
+    "name": "本乡好尾",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     143
+    ],
+    "via": "llm"
+   },
+   {
+    "name": "糸井重里",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     167
+    ],
+    "via": "llm"
+   },
+   {
+    "name": "尤里·盖勒",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     131
+    ],
+    "via": "llm"
+   }
+  ],
+  "places": [
+   {
+    "name": "常青森林",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "game",
+    "scale": "spot",
+    "seg": [
+     9
+    ],
+    "what": "皮卡丘栖息地",
+    "via": "llm"
+   },
+   {
+    "name": "玉虹市游戏城",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "game",
+    "scale": "spot",
+    "seg": [
+     123
+    ],
+    "what": "兑换多边兽处",
+    "via": "llm"
+   },
+   {
+    "name": "南美洲",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     174
+    ],
+    "what": "梦幻栖息地",
+    "via": "llm"
+   },
+   {
+    "name": "东京多摩地区",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "real",
+    "scale": "area",
+    "seg": [
+     99
+    ],
+    "what": "田尻智成长地",
+    "via": "llm"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     9,
+     34
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "three-d",
+    "name": "3D 与建模",
+    "facet": "tech",
+    "seg": [
+     9,
+     121,
+     122
+    ],
+    "as": [
+     "多边形",
+     "ポリゴン"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     13
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     22,
+     131
+    ],
+    "as": [
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     25
+    ],
+    "as": [
+     "沟通"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     27
+    ],
+    "as": [
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     44
+    ],
+    "as": [
+     "舞台剧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     49
+    ],
+    "as": [
+     "劲敌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     50,
+     99,
+     100,
+     107,
+     109
+    ],
+    "as": [
+     "捕虫",
+     "昆虫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     52,
+     53,
+     95,
+     106,
+     109,
+     176
+    ],
+    "as": [
+     "收集宝可梦",
+     "集齐",
+     "宝可梦图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     59,
+     60,
+     61,
+     70,
+     72,
+     74
+    ],
+    "as": [
+     "卡带"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "data-management",
+    "name": "数据与存档",
+    "facet": "tech",
+    "seg": [
+     69,
+     72
+    ],
+    "as": [
+     "存档"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "schedule",
+    "name": "日程与期限",
+    "facet": "process",
+    "seg": [
+     84
+    ],
+    "as": [
+     "截止"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "life-and-death",
+    "name": "生死的表述",
+    "facet": "design",
+    "seg": [
+     87,
+     88
+    ],
+    "as": [
+     "不会死"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     88,
+     102
+    ],
+    "as": [
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "trade",
+    "name": "通信交换",
+    "facet": "system",
+    "seg": [
+     92,
+     95,
+     97,
+     105,
+     171,
+     179
+    ],
+    "as": [
+     "交換",
+     "通信交换",
+     "交换宝可梦"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "cable-link",
+    "name": "通信线缆",
+    "facet": "tech",
+    "seg": [
+     93,
+     97,
+     171,
+     172
+    ],
+    "as": [
+     "通信线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     98,
+     99,
+     126,
+     127,
+     128,
+     140
+    ],
+    "as": [
+     "子供",
+     "孩子们",
+     "小孩子",
+     "小学生"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     99
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     101,
+     103
+    ],
+    "as": [
+     "原型",
+     "试作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     101
+    ],
+    "as": [
+     "为原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     111
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "distribution-gift",
+    "name": "配信与赠送",
+    "facet": "system",
+    "seg": [
+     111
+    ],
+    "as": [
+     "分发"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     114,
+     115
+    ],
+    "as": [
+     "火属性",
+     "水属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     128,
+     147
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "naming",
+    "name": "命名",
+    "facet": "design",
+    "seg": [
+     129
+    ],
+    "as": [
+     "名字的由来"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "education",
+    "name": "教育与育儿",
+    "facet": "audience",
+    "seg": [
+     130
+    ],
+    "as": [
+     "教育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     141,
+     176
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     143,
+     145
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     148,
+     151
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "programming",
+    "name": "程序实现",
+    "facet": "tech",
+    "seg": [
+     149
+    ],
+    "as": [
+     "プログラム"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     176
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     179
+    ],
+    "as": [
+     "联机对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     179
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [],
+    "as": [
+     "角色设计"
+    ],
+    "via": "tag"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [],
+    "as": [
+     "续作"
+    ],
+    "via": "title"
+   }
+  ]
+ },
+ "observations": [
+  {
+   "seg": 9,
+   "text": "N64版名为《皮卡丘你好吗》，以151只中人气最高的皮卡丘为主角，画面为全3D多边形。"
+  },
+  {
+   "seg": 120,
+   "text": "原想做每人森林地形与野生分布各异，技术难实现，与宫本茂商量后改为按GB机身颜色分红绿版。"
+  }
+ ],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": "deepseek-chat",
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

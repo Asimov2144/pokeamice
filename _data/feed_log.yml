@@ -1,15 +1,33 @@
 # 由 tools/build-feed.py 生成：每篇条目首次进入 git 的日期，按天分组（新在前）；每天只留最新 8 篇的 stem，count 是当天总数，types 是当天按类型的篇数
-- date: '2026-12-08'
-  count: 5
+- date: '2026-12-11'
+  count: 61
   types:
-    访谈翻译: 3
-    文章: 2
+    访谈翻译: 59
+    署名寄语: 1
+    扫描翻译: 1
   posts:
-  - 2021-08-13-source-invisi-2021-pokemon-wonder-sound-credits
-  - 2021-07-07-source-bijutsutecho-2021-pokemon-wonder-nakaya-fog
-  - 2021-07-02-interview-denfami-2021-pokemon-wonder-preview
-  - 2021-07-02-interview-4gamer-2021-pokemon-wonder-press
-  - 2021-07-01-interview-gamewatch-2021-pokemon-wonder-press
+  - 2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th
+  - 2026-11-02-interview-dengeki-30th-ep17-1996-2026-finale
+  - 2026-10-08-interview-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh
+  - 2026-08-31-interview-dengeki-30th-ep15-2014-2016-oras-go-sm
+  - 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2
+  - 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1
+  - 2026-07-17-interview-dengeki-30th-ep14-2012-2013-b2w2-xy
+  - 2026-06-25-interview-dengeki-30th-ep13-2010-2011-bw-zoroark
+- date: '2026-12-08'
+  count: 13
+  types:
+    访谈翻译: 10
+    文章: 3
+  posts:
+  - 2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport
+  - 2026-10-20-corporate-topic-55-pokemon-pokopia-relaxed-daily-life
+  - 2026-10-06-source-kukan-design-2026-pokepark-kanto-credits
+  - 2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles
+  - 2026-07-01-interview-pokemonjp-2026-pokepark-kanto-maekawa
+  - 2026-02-16-corporate-topic-49-line-stickers-unique-cuteness
+  - 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
+  - 2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko
 - date: '2026-12-02'
   count: 1
   types:
@@ -248,9 +266,9 @@
   - 2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea
   - 2023-08-25-interview-cedec-2023-paldea-rendering-pipeline-maeza
 - date: '2026-09-05'
-  count: 41
+  count: 40
   types:
-    访谈翻译: 41
+    访谈翻译: 40
   posts:
   - 2019-05-18-interview-siliconera-harmoknight-drill-dozer
   - 2019-05-09-interview-vgc-gamefreak-gear-project

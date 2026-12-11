@@ -574,8 +574,23 @@ def dump_yaml(obj, indent=0):
 # live in the Tencent COS bucket the app already serves its sprites from
 # (gallery.pokeamice.com; see data-center/scripts/upload-cdn-assets.mjs),
 # under scan-archive/<feature>/pages/, and the posts point at the CDN URL.
-# The bucket credentials come from event/.env and are never printed.
+# The bucket credentials come from environment variables or event/.env and are never printed.
 COS_ENV = ROOT.parent.parent / "pokeamice" / "event" / ".env"
+
+
+def resolve_cos_env(root=ROOT):
+    """Locate event/.env across both main checkouts and nested git worktrees."""
+    for key in ("POKEAMICE_COS_ENV", "COS_ENV"):
+        val = (os.environ.get(key) or "").strip()
+        if val:
+            p = Path(val)
+            if p.exists():
+                return p
+    for base in (root, *root.parents):
+        cand = base / "pokeamice" / "event" / ".env"
+        if cand.exists():
+            return cand
+    return COS_ENV
 
 
 def image_base(s):
@@ -584,15 +599,20 @@ def image_base(s):
 
 def cos_client():
     from qcloud_cos import CosConfig, CosS3Client
-    conf = {}
-    for line in COS_ENV.read_text(encoding="utf-8").splitlines():
-        line = line.strip()
-        if line and not line.startswith("#") and "=" in line:
-            k, v = line.split("=", 1)
-            conf[k.strip()] = v.strip().strip('"').strip("'")
-    for k in ("TENCENT_COS_SECRET_ID", "TENCENT_COS_SECRET_KEY", "TENCENT_COS_BUCKET", "TENCENT_COS_REGION"):
+    required = ("TENCENT_COS_SECRET_ID", "TENCENT_COS_SECRET_KEY", "TENCENT_COS_BUCKET", "TENCENT_COS_REGION")
+    conf = {k: (os.environ.get(k) or "").strip() for k in required if os.environ.get(k)}
+    env_path = resolve_cos_env(ROOT)
+    if len(conf) < len(required) and env_path.exists():
+        for line in env_path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                k, v = line.split("=", 1)
+                k = k.strip()
+                if k not in conf:
+                    conf[k] = v.strip().strip('"').strip("'")
+    for k in required:
         if not conf.get(k):
-            raise SystemExit(f"{COS_ENV} lacks {k}")
+            raise SystemExit(f"{env_path} lacks {k}")
     client = CosS3Client(CosConfig(Region=conf["TENCENT_COS_REGION"], SecretId=conf["TENCENT_COS_SECRET_ID"], SecretKey=conf["TENCENT_COS_SECRET_KEY"]))
     return client, conf["TENCENT_COS_BUCKET"]
 
