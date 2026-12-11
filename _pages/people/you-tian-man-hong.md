@@ -7,8 +7,8 @@ permalink: /people/you-tian-man-hong/
 aliases:
 - 有田満弘
 - Mitsuhiro Arita
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/you-tian-man-hong.jpg
+avatar_source: JDN 2019-02-12 宝可梦卡牌公认插画师有田满弘专访
 search: false
 sitemap: true
 ---

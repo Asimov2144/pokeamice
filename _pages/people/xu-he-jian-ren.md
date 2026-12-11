@@ -5,8 +5,8 @@ person: 须贺健人
 slug: xu-he-jian-ren
 permalink: /people/xu-he-jian-ren/
 aliases: []
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/xu-he-jian-ren.jpg
+avatar_source: GNN 2016-09-30《Pokémon GO》东京圆桌合影（左1：Niantic 须贺健人）
 search: false
 sitemap: true
 ---

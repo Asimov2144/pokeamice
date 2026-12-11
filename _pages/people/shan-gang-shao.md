@@ -5,8 +5,8 @@ person: 山冈梢
 slug: shan-gang-shao
 permalink: /people/shan-gang-shao/
 aliases: []
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/shan-gang-shao.jpg
+avatar_source: 宝可梦中心社长专访 2023-03-01（右：执行役员山冈梢）
 search: false
 sitemap: true
 ---
