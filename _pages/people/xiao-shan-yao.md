@@ -5,8 +5,8 @@ person: 小杉要
 slug: xiao-shan-yao
 permalink: /people/xiao-shan-yao/
 aliases: []
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/xiao-shan-yao.jpg
+avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（前排中：小杉要）
 search: false
 sitemap: true
 ---

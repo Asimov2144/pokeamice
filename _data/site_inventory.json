@@ -272,7 +272,7 @@
    "definition_en": "Published posts left out of the sitemap (sitemap: false or category Sites)."
   },
   "people": {
-   "value": 207,
+   "value": 224,
    "label": "人物",
    "label_en": "people",
    "group": "entity",
@@ -312,7 +312,7 @@
    "definition_en": "Equals the posts submitted to search engines."
   },
   "sitemap_people": {
-   "value": 775,
+   "value": 792,
    "label": "sitemap · 人物页",
    "label_en": "sitemap · people pages",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2350,
+   "value": 2367,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",

@@ -10,7 +10,7 @@ aliases:
 - 松村直树
 - 松村直樹
 - Norio Matsumura
-avatar: /assets/img/people/matsumura-naoki.jpg
+avatar: /assets/img/people/matsumura-norio.jpg
 avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
 search: false
 sitemap: true

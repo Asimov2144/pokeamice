@@ -1,3 +1,7 @@
+# 人物库：站内 entities.people 的每个名字一条。slug 定 URL（/people/<slug>/），avatar 是主头像，
+# portraits 是不同时期的照片（image / year / source），avatar_source 记主头像出处；aliases 供检索；
+# kind=character 是动画角色、kind=figure 是只被引述的人物，都不建人物页。由 tools/build-people.py 维护：registry 只添加不覆盖，
+# harvest 按脚本里 PORTRAITS 表（已核对过身份的照片）裁头像；portraits 里的 post 是照片所在的条目，该条目优先显示这张。
 - name: 增田顺一
   slug: masuda-junichi
   aliases:
@@ -18,8 +22,7 @@
     source: ポケットモンスター 金・銀 公式ガイドブック（1999）P.193
   - image: /assets/img/people/masuda-junichi-2000-d261.jpg
     year: 2000
-    source: 2000-07-01-interview-nom-gold-silver-gamefreak · 增田顺一（董事・开发部长）：追求彻底的执着与人人皆可享受的趣味性，畅谈制作超越宝可梦的全新游戏的抱负。
-      增田顺一谈 Ga
+    source: 2000-07-01-interview-nom-gold-silver-gamefreak · 增田顺一（董事・开发部长）：追求彻底的执着与人人皆可享受的趣味性，畅谈制作超越宝可梦的全新游戏的抱负。 增田顺一谈 Ga
     post: 2000-07-01-interview-nom-gold-silver-gamefreak
   - image: /assets/img/people/masuda-junichi-2000.jpg
     year: 2000
@@ -31,16 +34,26 @@
     post: 2002-11-01-interview-nom-2002-ruby-sapphire-staff-messages
   - image: /assets/img/people/masuda-junichi-2006.jpg
     year: 2006
-    source: 2006-10-01-interview-nom-dp-ishihara-masuda-sugimori · 增田顺一（株式会社GAME FREAK
-      董事·开发部长／总监）：继红蓝宝石后再次执掌正作总监，负责神奥世界观、DS双屏系
+    source: 2006-10-01-interview-nom-dp-ishihara-masuda-sugimori · 增田顺一（株式会社GAME FREAK 董事·开发部长／总监）：继红蓝宝石后再次执掌正作总监，负责神奥世界观、DS双屏系
     post: 2006-10-01-interview-nom-dp-ishihara-masuda-sugimori
+  - image: /assets/img/people/masuda-junichi-2008.jpg
+    year: 2008
+    source: Nintendo DREAM 2008年12月号 Vol.176 P.76（プロデューサー 増田順一さん）
+    post: 2008-10-21-scan-ndream-2008-12-game-freak-interview
+  - image: /assets/img/people/masuda-junichi-2009-a71f.jpg
+    year: 2009
+    source: G4TV 2009-03-24《宝可梦 白金》专访（左：增田顺一）
+    post: 2009-03-24-interview-g4tv-platinum-masuda-kawachimaru
+  - image: /assets/img/people/masuda-junichi-2009.jpg
+    year: 2009
+    source: IGN 2009-02-23《宝可梦 白金》专访（左：增田顺一）
+    post: 2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru
   - image: /assets/img/people/masuda-junichi-2010-b.jpg
     year: 2010
     source: ダ・ヴィンチ 2011年1月号 P.133
   - image: /assets/img/people/masuda-junichi-2010-ce7c.jpg
     year: 2010
-    source: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 增田顺一（Junichi Masuda，制作总监
-      / Director） 增田顺一（Junichi Masuda，制作总
+    source: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 增田顺一（Junichi Masuda，制作总监 / Director） 增田顺一（Junichi Masuda，制作总
     post: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto
   - image: /assets/img/people/masuda-junichi-2010.jpg
     year: 2010
@@ -67,14 +80,45 @@
     year: 2013
     source: 2013-09-21-interview-nintendolife-2013-xy · Junichi Masuda
     post: 2013-09-21-interview-nintendolife-2013-xy
+  - image: /assets/img/people/masuda-junichi-2014-5c9c.jpg
+    year: 2014
+    source: ファミ通.com 2014-11-21 ORAS 发售倒计时活动（増田順一氏）
+    post: 2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown
+  - image: /assets/img/people/masuda-junichi-2014-80ea.jpg
+    year: 2014
+    source: Game Informer 2014-05-13 增田顺一音乐专访特写
+    post: 2014-05-13-interview-gameinformer-2014-05-13-masuda-music-master
+  - image: /assets/img/people/masuda-junichi-2014-ef55.jpg
+    year: 2014
+    source: 日本游戏大赏 2014（CESA）《宝可梦 X·Y》获奖致辞（增田顺一）
+    post: 2014-09-18-interview-cesa-2014-09-18-xy-masuda-ohmori-speeches
   - image: /assets/img/people/masuda-junichi-2014.jpg
     year: 2014
     source: 2083WEB 2014-10 GAME FREAK サウンドチーム インタビュー
     post: 2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras
+  - image: /assets/img/people/masuda-junichi-2015.jpg
+    year: 2015
+    source: GAME Watch 2015-09-10《Pokémon GO》东京发布会（增田顺一）
+    post: 2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference
+  - image: /assets/img/people/masuda-junichi-2016-9b54.jpg
+    year: 2016
+    source: GAME Watch 2016-11-18《太阳·月亮》发售纪念活动（增田顺一）
+    post: 2016-11-18-interview-gamewatch-2016-11-18-sunmoon-launch-event
+  - image: /assets/img/people/masuda-junichi-2016-fd44.jpg
+    year: 2016
+    source: 西班牙《官方任天堂杂志》2016-12《太阳·月亮》专访（右：增田顺一）
+    post: 2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon
+  - image: /assets/img/people/masuda-junichi-2016.jpg
+    year: 2016
+    source: GAME Watch 2016-06-15 E3 2016《太阳·月亮》专访（左：增田顺一）
+    post: 2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori
+  - image: /assets/img/people/masuda-junichi-2017-0af3.jpg
+    year: 2017
+    source: Game Informer 2017-08-15 增田顺一专访
+    post: 2017-08-15-interview-gi-2017-spinoffs
   - image: /assets/img/people/masuda-junichi-2017.jpg
     year: 2017
-    source: 2017-09-05-interview-gigazine-gamefreak-sketches-masuda · 增田顺一谈及早期档案管理：在传真与纸质办公的红绿时代，从未想过未来会向公众展示这些草稿。
-      增田顺一受访微笑
+    source: 2017-09-05-interview-gigazine-gamefreak-sketches-masuda · 增田顺一谈及早期档案管理：在传真与纸质办公的红绿时代，从未想过未来会向公众展示这些草稿。 增田顺一受访微笑
     post: 2017-09-05-interview-gigazine-gamefreak-sketches-masuda
   - image: /assets/img/people/masuda-junichi-2018-5385.jpg
     year: 2018
@@ -82,13 +126,19 @@
     post: 2018-06-08-interview-denfaminicogamer-pokemon-go-miracle
   - image: /assets/img/people/masuda-junichi-2018-7e79.jpg
     year: 2018
-    source: 2018-10-26-interview-eurogamer-masuda-nabana-lets-go · Director Junichi
-      Masuda und 3D Map Design Leader Kensaku Nab
+    source: 2018-10-26-interview-eurogamer-masuda-nabana-lets-go · Director Junichi Masuda und 3D Map Design Leader Kensaku Nab
     post: 2018-10-26-interview-eurogamer-masuda-nabana-lets-go
+  - image: /assets/img/people/masuda-junichi-2018-93f0.jpg
+    year: 2018
+    source: 4Gamer 2018-05-12《究极之日·究极之月》粉丝见面会（右：增田顺一）
+    post: 2018-05-12-interview-4gamer-2018-usum-fanmeeting
+  - image: /assets/img/people/masuda-junichi-2018-a64d.jpg
+    year: 2018
+    source: Pokemon.com 2018-11-01《Let's Go!》开发者访谈（增田顺一）
+    post: 2018-11-01-interview-pokemoncom-2018-letsgo-makers
   - image: /assets/img/people/masuda-junichi-2018.jpg
     year: 2018
-    source: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music · 增田顺一详解为何《宝可梦》系列从不出现“Now
-      Loading”读盘黑屏 增田顺一详解为何《宝可梦》系列从不出现“Now
+    source: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music · 增田顺一详解为何《宝可梦》系列从不出现“Now Loading”读盘黑屏 增田顺一详解为何《宝可梦》系列从不出现“Now
     post: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music
   - image: /assets/img/people/masuda-junichi-2019-2e01.jpg
     year: 2019
@@ -96,18 +146,15 @@
     post: 2019-10-24-interview-vg247-2019-swsh
   - image: /assets/img/people/masuda-junichi-2019-ca2e.jpg
     year: 2019
-    source: 2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest · 《宝可梦
-      剑·盾》制作人 增田顺一（Junichi Masuda） Game Freak 制作人增田顺一
+    source: 2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest · 《宝可梦 剑·盾》制作人 增田顺一（Junichi Masuda） Game Freak 制作人增田顺一
     post: 2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest
   - image: /assets/img/people/masuda-junichi-2019-d026.jpg
     year: 2019
-    source: '2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori · The creators
-      of Pokémon Sword and Shield: Junichi Masuda and Shigeru Ohmori（右：增田顺一）'
+    source: '2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori · The creators of Pokémon Sword and Shield: Junichi Masuda and Shigeru Ohmori（右：增田顺一）'
     post: 2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori
   - image: /assets/img/people/masuda-junichi-2019.jpg
     year: 2019
-    source: 2019-10-24-interview-polygon-2019-swsh · Shigeru Ohmori (left) and Junichi
-      Masuda (right) Shigeru Ohm
+    source: 2019-10-24-interview-polygon-2019-swsh · Shigeru Ohmori (left) and Junichi Masuda (right) Shigeru Ohm
     post: 2019-10-24-interview-polygon-2019-swsh
   - image: /assets/img/people/masuda-junichi-2025.jpg
     year: 2025
@@ -136,15 +183,17 @@
   - image: /assets/img/people/sugimori-ken-1999.jpg
     year: 1999
     source: ポケットモンスター 金・銀 公式ガイドブック（1999）P.193
+  - image: /assets/img/people/sugimori-ken-2000-7ff6.jpg
+    year: 2000
+    source: Shmuplations 2000 杉森建专访肖像照
+    post: 2000-01-01-interview-shmuplations-2000-ken-sugimori
   - image: /assets/img/people/sugimori-ken-2000-d261.jpg
     year: 2000
-    source: 2000-07-01-interview-nom-gold-silver-gamefreak · 杉森建（董事・艺术总监）：充分发挥Game
-      Boy Color的表现力，追求能够激发宝可梦全新魅力的图形表现。 杉森建谈
+    source: 2000-07-01-interview-nom-gold-silver-gamefreak · 杉森建（董事・艺术总监）：充分发挥Game Boy Color的表现力，追求能够激发宝可梦全新魅力的图形表现。 杉森建谈
     post: 2000-07-01-interview-nom-gold-silver-gamefreak
   - image: /assets/img/people/sugimori-ken-2000.jpg
     year: 2000
-    source: 2000-07-01-interview-nom-genesis-gamefreak · 杉森建（董事・艺术总监）：负责角色设计、背景等所有图形相关工作。
-      杉森建肖像（2000年）
+    source: 2000-07-01-interview-nom-genesis-gamefreak · 杉森建（董事・艺术总监）：负责角色设计、背景等所有图形相关工作。 杉森建肖像（2000年）
     post: 2000-07-01-interview-nom-genesis-gamefreak
   - image: /assets/img/people/sugimori-ken-2002.jpg
     year: 2002
@@ -152,8 +201,7 @@
     post: 2002-11-01-interview-nom-2002-ruby-sapphire-staff-messages
   - image: /assets/img/people/sugimori-ken-2006.jpg
     year: 2006
-    source: 2006-10-01-interview-nom-dp-ishihara-masuda-sugimori · 杉森建（株式会社GAME FREAK
-      董事·艺术总监）：统领美术团队，负责新宝可梦生态构想、主角与登场人物设计、以及世界
+    source: 2006-10-01-interview-nom-dp-ishihara-masuda-sugimori · 杉森建（株式会社GAME FREAK 董事·艺术总监）：统领美术团队，负责新宝可梦生态构想、主角与登场人物设计、以及世界
     post: 2006-10-01-interview-nom-dp-ishihara-masuda-sugimori
   - image: /assets/img/people/sugimori-ken-2010.jpg
     year: 2010
@@ -165,6 +213,10 @@
     year: 2013
     source: 2013-10-08-interview-4gamer-2013-solitiba · 画像ギャラリー No.010のサムネイル画像 / ゲーム制作集団「ゲームフリーク」が試みる“原点回帰”という挑戦――初の
     post: 2013-10-08-interview-4gamer-2013-solitiba
+  - image: /assets/img/people/sugimori-ken-2018.jpg
+    year: 2018
+    source: 宝可梦官网 2018-05-02《皮卡丘诞生秘话》杉森建受访照片
+    post: 2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa
   credits_key: ken sugimori
 - name: 大森滋
   slug: ohmori-shigeru
@@ -180,30 +232,62 @@
     post: 2009-10-09-gamefreak-staff-148
   - image: /assets/img/people/ohmori-shigeru-2010-ce7c.jpg
     year: 2010
-    source: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 大森滋（Shigeru Ohmori，策划·游戏设计
-      / Planner） 大森滋（Shigeru Ohmori，策划·
+    source: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 大森滋（Shigeru Ohmori，策划·游戏设计 / Planner） 大森滋（Shigeru Ohmori，策划·
     post: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto
   - image: /assets/img/people/ohmori-shigeru-2010.jpg
     year: 2010
     source: 電撃GAMES Vol.14（2010）P.252
+  - image: /assets/img/people/ohmori-shigeru-2014.jpg
+    year: 2014
+    source: 日本游戏大赏 2014（CESA）《宝可梦 X·Y》获奖致辞（大森滋）
+    post: 2014-09-18-interview-cesa-2014-09-18-xy-masuda-ohmori-speeches
+  - image: /assets/img/people/ohmori-shigeru-2016-5848.jpg
+    year: 2016
+    source: GAME Watch 2016-06-15 E3 2016《太阳·月亮》专访（中：大森滋）
+    post: 2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori
+  - image: /assets/img/people/ohmori-shigeru-2016-fd44.jpg
+    year: 2016
+    source: 西班牙《官方任天堂杂志》2016-12《太阳·月亮》专访（左：大森滋）
+    post: 2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon
   - image: /assets/img/people/ohmori-shigeru-2016.jpg
     year: 2016
     source: 2016-09-06-interview-pokemoncojp-2016-ohmori-sm · ディレクター・大森滋氏が語る、2つのソフトに込めた想いとは？
     post: 2016-09-06-interview-pokemoncojp-2016-ohmori-sm
+  - image: /assets/img/people/ohmori-shigeru-2017-5668.jpg
+    year: 2017
+    source: ファミ通 2017-10-19《究极之日·究极之月》专访（大森滋）
+    post: 2017-10-19-interview-famitsu-usum-ohmori-iwao-director
+  - image: /assets/img/people/ohmori-shigeru-2017-6c29.jpg
+    year: 2017
+    source: CGWORLD 2017-07《太阳·月亮》3D 制作管线专访合影（右2：大森滋）
+    post: 2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline
+  - image: /assets/img/people/ohmori-shigeru-2017-98fe.jpg
+    year: 2017
+    source: 宝可梦官网 2017-10-19《究极之日·究极之月》对谈（左：大森滋）
+    post: 2017-10-19-interview-pocketmonsters-usum-iwao-ohmori
+  - image: /assets/img/people/ohmori-shigeru-2017.jpg
+    year: 2017
+    source: 電ファミニコゲーマー 2017-07-03 新世代に訊く（大森滋）
+    post: 2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage
+  - image: /assets/img/people/ohmori-shigeru-2018-b72f.jpg
+    year: 2018
+    source: Gamer 2018-05-30 宝可梦新作战略发布会（左3：大森滋）
+    post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
+  - image: /assets/img/people/ohmori-shigeru-2018.jpg
+    year: 2018
+    source: 4Gamer 2018-05-12《究极之日·究极之月》粉丝见面会（左：大森滋）
+    post: 2018-05-12-interview-4gamer-2018-usum-fanmeeting
   - image: /assets/img/people/ohmori-shigeru-2019-ca2e.jpg
     year: 2019
-    source: 2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest · 《宝可梦
-      剑·盾》总监 大森滋（Shigeru Ohmori） Game Freak 游戏总监大森滋
+    source: 2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest · 《宝可梦 剑·盾》总监 大森滋（Shigeru Ohmori） Game Freak 游戏总监大森滋
     post: 2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest
   - image: /assets/img/people/ohmori-shigeru-2019-d026.jpg
     year: 2019
-    source: '2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori · The creators
-      of Pokémon Sword and Shield: Junichi Masuda and Shigeru Ohmori（左：视频连线的大森滋）'
+    source: '2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori · The creators of Pokémon Sword and Shield: Junichi Masuda and Shigeru Ohmori（左：视频连线的大森滋）'
     post: 2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori
   - image: /assets/img/people/ohmori-shigeru-2019.jpg
     year: 2019
-    source: 2019-10-24-interview-polygon-2019-swsh · Shigeru Ohmori (left) and Junichi
-      Masuda (right) Shigeru Ohm
+    source: 2019-10-24-interview-polygon-2019-swsh · Shigeru Ohmori (left) and Junichi Masuda (right) Shigeru Ohm
     post: 2019-10-24-interview-polygon-2019-swsh
   - image: /assets/img/people/ohmori-shigeru-2026-b34a.jpg
     year: 2026
@@ -221,6 +305,10 @@
   avatar: /assets/img/people/ota-tetsuji.jpg
   avatar_source: 電撃GAMES Vol.14 P.252
   portraits:
+  - image: /assets/img/people/ota-tetsuji-2008-3866.jpg
+    year: 2008
+    source: Nintendo DREAM 2008年12月号 Vol.176 P.76（プランナー 太田哲司さん）
+    post: 2008-10-21-scan-ndream-2008-12-game-freak-interview
   - image: /assets/img/people/ota-tetsuji-2008.jpg
     year: 2008
     source: Game Freak 员工博客 2008-10-03「プラチナここだけの話 第2回」
@@ -253,8 +341,7 @@
     post: 2009-11-06-gamefreak-staff-153
   - image: /assets/img/people/kageyama-shota-2010-3008.jpg
     year: 2010
-    source: 2010-11-20-interview-steinberg-gamefreak-sound-cubase · 景山将太的个人 DAW 编曲工作台：运行着最新版的
-      Cubase 工程。 编曲工作台实况
+    source: 2010-11-20-interview-steinberg-gamefreak-sound-cubase · 景山将太的个人 DAW 编曲工作台：运行着最新版的 Cubase 工程。 编曲工作台实况
     post: 2010-11-20-interview-steinberg-gamefreak-sound-cubase
   - image: /assets/img/people/kageyama-shota-2010.jpg
     year: 2010
@@ -280,12 +367,15 @@
     post: 2009-11-20-gamefreak-staff-155
   - image: /assets/img/people/unno-takao-2010.jpg
     year: 2010
-    source: '2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 海野隆雄（Takao Unno，艺术总监
-      / Art Director） 海野隆雄（Takao Unno，艺术总监 / '
+    source: '2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 海野隆雄（Takao Unno，艺术总监 / Art Director） 海野隆雄（Takao Unno，艺术总监 / '
     post: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto
   - image: /assets/img/people/unno-takao-2012.jpg
     year: 2012
     source: Nintendo DREAM 2012年9月号 P.13
+  - image: /assets/img/people/unno-takao-2017.jpg
+    year: 2017
+    source: CGWORLD 2017-07《太阳·月亮》3D 制作管线专访合影（右1：海野隆雄）
+    post: 2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline
   - image: /assets/img/people/unno-takao-takao-unno-0.jpg
     source: Nintendo Wiki (Fandom) File:Takao_Unno-0.jpg
   - image: /assets/img/people/unno-takao-takao-unno.jpg
@@ -299,6 +389,10 @@
   avatar: /assets/img/people/ichinose-go.jpg
   avatar_source: Nintendo DREAM 2012年9月号 P.13
   portraits:
+  - image: /assets/img/people/ichinose-go-2000.jpg
+    year: 2000
+    source: Nintendo Power 2000-07《金·银》六人座谈合影（左1：一之濑刚）
+    post: 2000-07-01-interview-nintendopower-gold-silver-roundtable
   - image: /assets/img/people/ichinose-go-2009.jpg
     year: 2009
     source: Game Freak 员工博客 2009-10-27「ＨＧ・ＳＳ 語っちゃいます！ その3」
@@ -315,9 +409,12 @@
     post: 2013-08-14-interview-famitsu-2013-solitiba
   - image: /assets/img/people/ichinose-go-2014.jpg
     year: 2014
-    source: 2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras · 特别篇：祝贺荣获日本游戏大赏
-      2014 特别奖！一之濑刚访谈《纸牌跑马》
+    source: 2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras · 特别篇：祝贺荣获日本游戏大赏 2014 特别奖！一之濑刚访谈《纸牌跑马》
     post: 2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras
+  - image: /assets/img/people/ichinose-go-2016.jpg
+    year: 2016
+    source: 電ファミニコゲーマー 2016-04-18 园部博之×GAME FREAK 对谈（一之濑刚）
+    post: 2016-04-18-interview-denfami-sonobe-gamefreak-morimoto
   - image: /assets/img/people/ichinose-go-2023.jpg
     year: 2023
     source: CEDiL 講演者プロフィール（CEDEC 2023 セッション 2819）
@@ -352,9 +449,25 @@
   avatar: /assets/img/people/tajiri-satoshi.jpg
   avatar_source: ポケットモンスター図鑑 1996 P.137
   portraits:
+  - image: /assets/img/people/tajiri-satoshi-1996-25d4.jpg
+    year: 1996
+    source: Arcade Game Magazine 1996年8月号 田尻智对谈肖像（左）
+    post: 1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets
+  - image: /assets/img/people/tajiri-satoshi-1996-a49e.jpg
+    year: 1996
+    source: ゲーム批評 1996年7月号 三人鼎谈肖像（右：田尻智）
+    post: 1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
   - image: /assets/img/people/tajiri-satoshi-1996.jpg
     year: 1996
     source: ポケットモンスター図鑑（1996）P.137
+  - image: /assets/img/people/tajiri-satoshi-2007.jpg
+    year: 2007
+    source: CONTINUE Vol.32（2007）P.100 田尻智×中川翔子特别对谈（左：田尻智）
+    post: 2026-08-29-continue-vol32-scan-archive
+  - image: /assets/img/people/tajiri-satoshi-2008.jpg
+    year: 2008
+    source: Nintendo DREAM 2008年10月号 P.36 FC诞生25周年田尻智专访
+    post: 2008-08-21-scan-ndream-2008-10-tajiri-famicom-25th
   credits_key: satoshi tajiri
 - name: 森本茂树
   slug: morimoto-shigeki
@@ -376,22 +489,32 @@
     source: ポケットモンスター 金・銀 公式ガイドブック（1999）P.193
   - image: /assets/img/people/morimoto-shigeki-2000.jpg
     year: 2000
-    source: 2000-07-01-interview-nom-genesis-gamefreak · 森本茂树（程序员・策划）：负责程序、策划。在宝可梦中主要担任战斗程序。
-      森本茂树肖像（2000年）
+    source: 2000-07-01-interview-nom-genesis-gamefreak · 森本茂树（程序员・策划）：负责程序、策划。在宝可梦中主要担任战斗程序。 森本茂树肖像（2000年）
     post: 2000-07-01-interview-nom-genesis-gamefreak
+  - image: /assets/img/people/morimoto-shigeki-2009-f638.jpg
+    year: 2009
+    source: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』第3章（森本茂樹）
+    post: 2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium
   - image: /assets/img/people/morimoto-shigeki-2009.jpg
     year: 2009
     source: Game Freak 员工博客 2009-09-11
     post: 2009-09-11-gamefreak-staff-142
   - image: /assets/img/people/morimoto-shigeki-2010-ce7c.jpg
     year: 2010
-    source: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 森本茂树（Shigeki Morimoto，游戏总监
-      / Game Director） 森本茂树（Shigeki Mor
+    source: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 森本茂树（Shigeki Morimoto，游戏总监 / Game Director） 森本茂树（Shigeki Mor
     post: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto
   - image: /assets/img/people/morimoto-shigeki-2010.jpg
     year: 2010
     source: Game Freak 员工博客 2010-05-14
     post: 2010-05-14-gamefreak-staff-182
+  - image: /assets/img/people/morimoto-shigeki-2014.jpg
+    year: 2014
+    source: ファミ通.com 2014-11-21 ORAS 发售倒计时活动（森本茂樹氏）
+    post: 2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown
+  - image: /assets/img/people/morimoto-shigeki-2016.jpg
+    year: 2016
+    source: 電ファミニコゲーマー 2016-04-18 园部博之×GAME FREAK 对谈（森本茂树）
+    post: 2016-04-18-interview-denfami-sonobe-gamefreak-morimoto
   - image: /assets/img/people/morimoto-shigeki-shigeki-morimoto-0.jpg
     source: Nintendo Wiki (Fandom) File:Shigeki_Morimoto-0.jpg
   credits_key: morimoto shigeki
@@ -416,14 +539,24 @@
     source: ポケットモンスター 金・銀 公式ガイドブック（1999）P.193
   - image: /assets/img/people/nishino-koji-2000-d261.jpg
     year: 2000
-    source: 2000-07-01-interview-nom-gold-silver-gamefreak · 西野弘二（策划）：不仅构建了地图上的生息分布与出现率，还构筑了每位训练家的隐藏设定与成长谱系。
-      西野弘二谈训练家职业与内
+    source: 2000-07-01-interview-nom-gold-silver-gamefreak · 西野弘二（策划）：不仅构建了地图上的生息分布与出现率，还构筑了每位训练家的隐藏设定与成长谱系。 西野弘二谈训练家职业与内
     post: 2000-07-01-interview-nom-gold-silver-gamefreak
   - image: /assets/img/people/nishino-koji-2000.jpg
     year: 2000
-    source: 2000-07-01-interview-nom-genesis-gamefreak · 西野弘二（策划）：负责企划、数据管理。负责宝可梦出现率的设定以及世界观设定。
-      西野弘二肖像（2000年）
+    source: 2000-07-01-interview-nom-genesis-gamefreak · 西野弘二（策划）：负责企划、数据管理。负责宝可梦出现率的设定以及世界观设定。 西野弘二肖像（2000年）
     post: 2000-07-01-interview-nom-genesis-gamefreak
+  - image: /assets/img/people/nishino-koji-2008.jpg
+    year: 2008
+    source: Nintendo DREAM 2008年12月号 Vol.176 P.76（プランナー 西野弘二さん）
+    post: 2008-10-21-scan-ndream-2008-12-game-freak-interview
+  - image: /assets/img/people/nishino-koji-2013.jpg
+    year: 2013
+    source: GlitterBerri 2013-05-29 早期概念设定整理 · Game Freak 开发者西野弘二照片
+    post: 2013-05-29-interview-glitterberri-early-concept-art
+  - image: /assets/img/people/nishino-koji-2018.jpg
+    year: 2018
+    source: 宝可梦官网 2018-05-02《皮卡丘诞生秘话》西野弘二怀抱皮卡丘玩偶肖像
+    post: 2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa
   credits_key: koji nishino
 - name: 太田健程
   slug: ota-takenori
@@ -440,6 +573,10 @@
     year: 1997
     source: ゲーム会議 1997年8月号 Vol.9 P.6（太田健程氏）
     post: 1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable
+  - image: /assets/img/people/ota-takenori-2000.jpg
+    year: 2000
+    source: Nintendo Power 2000-07《金·银》六人座谈合影（左6：太田健程）
+    post: 2000-07-01-interview-nintendopower-gold-silver-roundtable
   credits_key: ota takenori
 - name: 石原恒和
   slug: ishihara-tsunekazu
@@ -449,6 +586,10 @@
   avatar: /assets/img/people/ishihara-tsunekazu.jpg
   avatar_source: 社長が訊く『スーパーポケモンスクランブル』photo17（按人脸核对）
   portraits:
+  - image: /assets/img/people/ishihara-tsunekazu-2000.jpg
+    year: 2000
+    source: Nintendo Power 2000-07《金·银》六人座谈合影（左3：石原恒和）
+    post: 2000-07-01-interview-nintendopower-gold-silver-roundtable
   - image: /assets/img/people/ishihara-tsunekazu-2001.jpg
     year: 2001
     source: N.O.M 2001-11 石原恒和氏
@@ -461,15 +602,21 @@
     year: 2006
     source: 2006-10-01-interview-nom-dp-ishihara-masuda-sugimori · 石原恒和（株式会社宝可梦 代表取缔役社长／制作人）：统筹宝可梦品牌的整体战略规划，在《钻石·珍珠》中作为制作人把控硬件联
     post: 2006-10-01-interview-nom-dp-ishihara-masuda-sugimori
+  - image: /assets/img/people/ishihara-tsunekazu-2009.jpg
+    year: 2009
+    source: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』第2章（石原恒和）
+    post: 2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king
+  - image: /assets/img/people/ishihara-tsunekazu-2010-1bff.jpg
+    year: 2010
+    source: 4Gamer 2010-09-03 CEDEC 2010 特别讲座（石原恒和）
+    post: 2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura
   - image: /assets/img/people/ishihara-tsunekazu-2010.jpg
     year: 2010
-    source: 2010-05-12-interview-wedge-ishihara-pokemon-disney · 石原恒和（宝可梦公司代表取缔役社长）：手持初代iPad接受WEDGE专访，探讨横跨15年的世界级商业奇迹。
-      石原恒和受访
+    source: 2010-05-12-interview-wedge-ishihara-pokemon-disney · 石原恒和（宝可梦公司代表取缔役社长）：手持初代iPad接受WEDGE专访，探讨横跨15年的世界级商业奇迹。 石原恒和受访
     post: 2010-05-12-interview-wedge-ishihara-pokemon-disney
   - image: /assets/img/people/ishihara-tsunekazu-2011-7e48.jpg
     year: 2011
-    source: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
-      · 石原 恒和（株式会社宝可梦 代表取缔役社长） 石原恒和肖像
+    source: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife · 石原 恒和（株式会社宝可梦 代表取缔役社长） 石原恒和肖像
     post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
   - image: /assets/img/people/ishihara-tsunekazu-2011-ff65.jpg
     year: 2011
@@ -484,27 +631,48 @@
     source: 社長が訊く『スーパーポケモンスクランブル』photo17（按人脸核对）
   - image: /assets/img/people/ishihara-tsunekazu-2012-82ef.jpg
     year: 2012
-    source: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
-      · 石原 恒和（株式会社宝可梦 代表取缔役社长） 石原恒和肖像
+    source: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama · 石原 恒和（株式会社宝可梦 代表取缔役社长） 石原恒和肖像
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
   - image: /assets/img/people/ishihara-tsunekazu-2012.jpg
     year: 2012
     source: 社長が訊く『ポケモン不思議のダンジョン マグナゲートと∞迷宮』第1章 photo3
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination
+  - image: /assets/img/people/ishihara-tsunekazu-2015.jpg
+    year: 2015
+    source: GAME Watch 2015-09-10《Pokémon GO》东京发布会（石原恒和）
+    post: 2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference
+  - image: /assets/img/people/ishihara-tsunekazu-2016-48ba.jpg
+    year: 2016
+    source: 产经新闻 2016-05-24 石原恒和专访
+    post: 2016-05-24-interview-sankei-ishihara-smartphone-global-ai
+  - image: /assets/img/people/ishihara-tsunekazu-2016.jpg
+    year: 2016
+    source: INSIDE 2016-02-27 宝可梦20周年石原恒和专访
+    post: 2016-02-27-interview-inside-2016-ishihara-20th
+  - image: /assets/img/people/ishihara-tsunekazu-2018-b72f.jpg
+    year: 2018
+    source: Gamer 2018-05-30 宝可梦新作战略发布会（左2：石原恒和）
+    post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
   - image: /assets/img/people/ishihara-tsunekazu-2018.jpg
     year: 2018
     source: 電ファミニコゲーマー 2018-06-08 ポケモン GO 座談会 石原恒和氏（DSC1438）
     post: 2018-06-08-interview-denfaminicogamer-pokemon-go-miracle
   - image: /assets/img/people/ishihara-tsunekazu-2020.jpg
     year: 2020
-    source: 2020-12-21-interview-nikkei-ishihara-go-boardgames · 株式会社宝可梦代表取缔役社长石原恒和
-      / Tsunekazu Ishihara, President and CEO o
+    source: 2020-12-21-interview-nikkei-ishihara-go-boardgames · 株式会社宝可梦代表取缔役社长石原恒和 / Tsunekazu Ishihara, President and CEO o
     post: 2020-12-21-interview-nikkei-ishihara-go-boardgames
+  - image: /assets/img/people/ishihara-tsunekazu-2021-1722.jpg
+    year: 2021
+    source: 電ファミニコゲーマー 2021-07-02《Pokémon WONDER》媒体发布会（石原恒和）
+    post: 2021-07-02-interview-denfami-2021-pokemon-wonder-preview
   - image: /assets/img/people/ishihara-tsunekazu-2021.jpg
     year: 2021
-    source: 2021-11-08-interview-creatures-history-special-ishihara-tanaka · 石原恒和（Tsunekazu
-      Ishihara）：株式会社 The Pokémon Company 代表取缔役社长、株式
+    source: 2021-11-08-interview-creatures-history-special-ishihara-tanaka · 石原恒和（Tsunekazu Ishihara）：株式会社 The Pokémon Company 代表取缔役社长、株式
     post: 2021-11-08-interview-creatures-history-special-ishihara-tanaka
+  - image: /assets/img/people/ishihara-tsunekazu-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-10-19《名侦探皮卡丘 闪电回归》对谈（左：石原恒和）
+    post: 2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai
   - image: /assets/img/people/ishihara-tsunekazu-2026.jpg
     year: 2026
     source: 产经新闻 2026-03-26 石原恒和社长访谈 · 图注「…と振り返る石原恒和社長」
@@ -516,8 +684,7 @@
   - 首藤剛志
   - Takeshi Shudo
   avatar: /assets/img/people/shudo-takeshi.jpg
-  avatar_source: Wikimedia Commons File:Takeshinoshasin.JPG · Takeshi8 · CC BY-SA
-    3.0
+  avatar_source: Wikimedia Commons File:Takeshinoshasin.JPG · Takeshi8 · CC BY-SA 3.0
   portraits:
   - image: /assets/img/people/shudo-takeshi.jpg
     year: null
@@ -528,6 +695,10 @@
   - 湯山邦彦
   - Kunihiko Yuyama
   portraits:
+  - image: /assets/img/people/yuyama-kunihiko-2015.jpg
+    year: 2015
+    source: 剧场版《光轮的超魔神 胡帕》2015-07-14 汤山邦彦导演专访
+    post: 2015-07-14-interview-movie18-yuyama-hoopa-model-sheets
   - image: /assets/img/people/yuyama-kunihiko-kunihiko-yuyama.jpg
     source: Nintendo Wiki (Fandom) File:Kunihiko_Yuyama.png
   avatar: /assets/img/people/yuyama-kunihiko.jpg
@@ -541,6 +712,10 @@
   avatar: /assets/img/people/iwata-satoru.jpg
   avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo6（原帖图注错位，按人脸核对）
   portraits:
+  - image: /assets/img/people/iwata-satoru-2009.jpg
+    year: 2009
+    source: 社長が訊く『ポケットモンスター ハートゴールド・ソウルシルバー』第2章（岩田聡）
+    post: 2009-09-04-interview-iwata-asks-hgss-chapter-2-portable-toy-king
   - image: /assets/img/people/iwata-satoru-2011-0ed2.jpg
     year: 2011
     source: 社長が訊く『ポケモン立体図鑑BW』第4章 photo17
@@ -610,10 +785,21 @@
   - 岩尾和昌
   - Kazumasa Iwao
   portraits:
+  - image: /assets/img/people/iwao-kazumasa-2017-98fe.jpg
+    year: 2017
+    source: 宝可梦官网 2017-10-19《究极之日·究极之月》对谈（右：岩尾和昌）
+    post: 2017-10-19-interview-pocketmonsters-usum-iwao-ohmori
+  - image: /assets/img/people/iwao-kazumasa-2017.jpg
+    year: 2017
+    source: ファミ通 2017-10-19《究极之日·究极之月》专访（岩尾和昌）
+    post: 2017-10-19-interview-famitsu-usum-ohmori-iwao-director
+  - image: /assets/img/people/iwao-kazumasa-2018-93f0.jpg
+    year: 2018
+    source: 4Gamer 2018-05-12《究极之日·究极之月》粉丝见面会（中：岩尾和昌）
+    post: 2018-05-12-interview-4gamer-2018-usum-fanmeeting
   - image: /assets/img/people/iwao-kazumasa-2018.jpg
     year: 2018
-    source: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music · 增田顺一详解为何《宝可梦》系列从不出现“Now
-      Loading”读盘黑屏 增田顺一详解为何《宝可梦》系列从不出现“Now
+    source: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music · 增田顺一详解为何《宝可梦》系列从不出现“Now Loading”读盘黑屏 增田顺一详解为何《宝可梦》系列从不出现“Now
     post: 2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music
   - image: /assets/img/people/iwao-kazumasa-2022.jpg
     year: 2022
@@ -662,13 +848,9 @@
   portraits:
   - image: /assets/img/people/ichimura-masachika-2018.jpg
     year: 2018
-    source: Wikimedia Commons File:Ichimura Masachika from "The Man Who Invented Christmas"
-      at Opening Ceremony of the Tokyo International Film Festival 2018 (45619249711).jpg
-      · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0
+    source: Wikimedia Commons File:Ichimura Masachika from "The Man Who Invented Christmas" at Opening Ceremony of the Tokyo International Film Festival 2018 (45619249711).jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0
   avatar: /assets/img/people/ichimura-masachika.jpg
-  avatar_source: Wikimedia Commons File:Ichimura Masachika from "The Man Who Invented
-    Christmas" at Opening Ceremony of the Tokyo International Film Festival 2018 (45619249711).jpg
-    · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0
+  avatar_source: Wikimedia Commons File:Ichimura Masachika from "The Man Who Invented Christmas" at Opening Ceremony of the Tokyo International Film Festival 2018 (45619249711).jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0
 - name: 小笠原博之
   slug: ogasawara-yutaka
   aliases:
@@ -730,13 +912,16 @@
   portraits:
   - image: /assets/img/people/nagahata-seiichiro-2012-82ef.jpg
     year: 2012
-    source: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
-      · 长畑 成一郎（株式会社Spike Chunsoft 开发制作人） 长畑成一郎肖像
+    source: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama · 长畑 成一郎（株式会社Spike Chunsoft 开发制作人） 长畑成一郎肖像
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
   - image: /assets/img/people/nagahata-seiichiro-2012.jpg
     year: 2012
     source: 社長が訊く『ポケモン不思議のダンジョン マグナゲートと∞迷宮』第1章 photo1
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination
+  - image: /assets/img/people/nagahata-seiichiro-2016.jpg
+    year: 2016
+    source: 電ファミニコゲーマー 2016-03-07 不可思议的迷宫对谈（长畑成一郎）
+    post: 2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata
   avatar: /assets/img/people/nagahata-seiichiro.jpg
   avatar_source: 社長が訊く『ポケモン不思議のダンジョン マグナゲートと∞迷宮』第1章 photo1
   credits_key: nagahata seichiro
@@ -748,8 +933,7 @@
   portraits:
   - image: /assets/img/people/tomie-shinichiro-2012-82ef.jpg
     year: 2012
-    source: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
-      · 富江 慎一郎（株式会社Spike Chunsoft 总监／剧本） 富江慎一郎肖像
+    source: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama · 富江 慎一郎（株式会社Spike Chunsoft 总监／剧本） 富江慎一郎肖像
     post: 2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama
   - image: /assets/img/people/tomie-shinichiro-2012.jpg
     year: 2012
@@ -831,13 +1015,23 @@
   aliases:
   - John Hanke
   avatar: /assets/img/people/john-hanke.jpg
-  avatar_source: Wikimedia Commons File:John Hanke by Gage Skidmore.jpg · Gage Skidmore
-    · CC BY-SA 3.0
+  avatar_source: Wikimedia Commons File:John Hanke by Gage Skidmore.jpg · Gage Skidmore · CC BY-SA 3.0
   portraits:
+  - image: /assets/img/people/john-hanke-2015.jpg
+    year: 2015
+    source: GAME Watch 2015-09-10《Pokémon GO》东京发布会（左：约翰·汉克）
+    post: 2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference
+  - image: /assets/img/people/john-hanke-2016.jpg
+    year: 2016
+    source: Business Insider 2016-07-11 Niantic CEO 约翰·汉克专访
+    post: 2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke
   - image: /assets/img/people/john-hanke.jpg
     year: 2016
-    source: Wikimedia Commons File:John Hanke by Gage Skidmore.jpg · Gage Skidmore
-      · CC BY-SA 3.0
+    source: Wikimedia Commons File:John Hanke by Gage Skidmore.jpg · Gage Skidmore · CC BY-SA 3.0
+  - image: /assets/img/people/john-hanke-2018.jpg
+    year: 2018
+    source: Gamer 2018-05-30 宝可梦新作战略发布会（视频致辞：约翰·汉克）
+    post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
 - name: 小野寺瞬
   slug: onodera-shun
   aliases:
@@ -845,8 +1039,7 @@
   portraits:
   - image: /assets/img/people/onodera-shun-2023-c47f.jpg
     year: 2023
-    source: 2023-04-20-interview-cgworld-2023-sv-making-2 · 左から、米谷由貴さん（アートチームサブマネージャー）、小野寺
-      瞬さん（アートチームマネージャー）、深谷 卓さん（アートチ
+    source: 2023-04-20-interview-cgworld-2023-sv-making-2 · 左から、米谷由貴さん（アートチームサブマネージャー）、小野寺 瞬さん（アートチームマネージャー）、深谷 卓さん（アートチ
     post: 2023-04-20-interview-cgworld-2023-sv-making-2
   - image: /assets/img/people/onodera-shun-2023.jpg
     year: 2023
@@ -861,8 +1054,7 @@
   portraits:
   - image: /assets/img/people/fukaya-taku-2023-c47f.jpg
     year: 2023
-    source: 2023-04-20-interview-cgworld-2023-sv-making-2 · 左から、米谷由貴さん（アートチームサブマネージャー）、小野寺
-      瞬さん（アートチームマネージャー）、深谷 卓さん（アートチ
+    source: 2023-04-20-interview-cgworld-2023-sv-making-2 · 左から、米谷由貴さん（アートチームサブマネージャー）、小野寺 瞬さん（アートチームマネージャー）、深谷 卓さん（アートチ
     post: 2023-04-20-interview-cgworld-2023-sv-making-2
   - image: /assets/img/people/fukaya-taku-2023.jpg
     year: 2023
@@ -877,8 +1069,7 @@
   portraits:
   - image: /assets/img/people/yonetani-yuki-2023-c47f.jpg
     year: 2023
-    source: 2023-04-20-interview-cgworld-2023-sv-making-2 · 左から、米谷由貴さん（アートチームサブマネージャー）、小野寺
-      瞬さん（アートチームマネージャー）、深谷 卓さん（アートチ
+    source: 2023-04-20-interview-cgworld-2023-sv-making-2 · 左から、米谷由貴さん（アートチームサブマネージャー）、小野寺 瞬さん（アートチームマネージャー）、深谷 卓さん（アートチ
     post: 2023-04-20-interview-cgworld-2023-sv-making-2
   - image: /assets/img/people/yonetani-yuki-2023.jpg
     year: 2023
@@ -927,13 +1118,11 @@
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
   - image: /assets/img/people/watanabe-tetsuya-2000-d261.jpg
     year: 2000
-    source: 2000-07-01-interview-nom-gold-silver-gamefreak · 渡边哲也（程序员）：当初连爆发式走红这种事都做梦也不敢想，只是在一味追求自己所喜爱的东西——他如此说道。
-      渡边哲也谈最初
+    source: 2000-07-01-interview-nom-gold-silver-gamefreak · 渡边哲也（程序员）：当初连爆发式走红这种事都做梦也不敢想，只是在一味追求自己所喜爱的东西——他如此说道。 渡边哲也谈最初
     post: 2000-07-01-interview-nom-gold-silver-gamefreak
   - image: /assets/img/people/watanabe-tetsuya-2000.jpg
     year: 2000
-    source: 2000-07-01-interview-nom-genesis-gamefreak · 渡边哲也（程序员）：在《红／绿》中负责演出方面的程序，在《金／银》中负责系统程序及声音驱动等。
-      渡边哲也肖像（2000年
+    source: 2000-07-01-interview-nom-genesis-gamefreak · 渡边哲也（程序员）：在《红／绿》中负责演出方面的程序，在《金／银》中负责系统程序及声音驱动等。 渡边哲也肖像（2000年
     post: 2000-07-01-interview-nom-genesis-gamefreak
   - image: /assets/img/people/watanabe-tetsuya-2013.jpg
     year: 2013
@@ -989,11 +1178,9 @@
   - Shin-ichiro Miki
   portraits:
   - image: /assets/img/people/miki-shinichiro-shin-ichiro-miki.jpg
-    source: Wikimedia Commons File:Shin-ichiro Miki.jpg · Liverpool Official YouTube
-      channel · CC BY 3.0
+    source: Wikimedia Commons File:Shin-ichiro Miki.jpg · Liverpool Official YouTube channel · CC BY 3.0
   avatar: /assets/img/people/miki-shinichiro.jpg
-  avatar_source: Wikimedia Commons File:Shin-ichiro Miki.jpg · Liverpool Official
-    YouTube channel · CC BY 3.0
+  avatar_source: Wikimedia Commons File:Shin-ichiro Miki.jpg · Liverpool Official YouTube channel · CC BY 3.0
   credits_key: miki shinichiro
 - name: 犬山犬子
   slug: inuyama-inuko
@@ -1041,6 +1228,10 @@
     year: 2013
     source: ファミ通.com 2013-08-14『ソリティ馬』の開発者に聞く！（▲田谷正夫氏）
     post: 2013-08-14-interview-famitsu-2013-solitiba
+  - image: /assets/img/people/taya-masao-2016.jpg
+    year: 2016
+    source: 電ファミニコゲーマー 2016-04-18 园部博之×GAME FREAK 对谈（田谷正夫）
+    post: 2016-04-18-interview-denfami-sonobe-gamefreak-morimoto
   avatar: /assets/img/people/taya-masao.jpg
   avatar_source: ファミ通.com 2013-08-14『ソリティ馬』の開発者に聞く！（▲田谷正夫氏）
 - name: M.I.
@@ -1079,16 +1270,18 @@
   portraits:
   - image: /assets/img/people/nabana-kensaku-2018-7e79.jpg
     year: 2018
-    source: 2018-10-26-interview-eurogamer-masuda-nabana-lets-go · Director Junichi
-      Masuda und 3D Map Design Leader Kensaku Nab
+    source: 2018-10-26-interview-eurogamer-masuda-nabana-lets-go · Director Junichi Masuda und 3D Map Design Leader Kensaku Nab
     post: 2018-10-26-interview-eurogamer-masuda-nabana-lets-go
+  - image: /assets/img/people/nabana-kensaku-2018-a64d.jpg
+    year: 2018
+    source: Pokemon.com 2018-11-01《Let's Go!》开发者访谈（菜花健作）
+    post: 2018-11-01-interview-pokemoncom-2018-letsgo-makers
   - image: /assets/img/people/nabana-kensaku-2018.jpg
     year: 2018
     source: Bulbapedia File:Kensaku_Nabana_2018.png
   - image: /assets/img/people/nabana-kensaku-2019.jpg
     year: 2019
-    source: 2019-11-20-interview-cit-kensaku-nabana-robotics · 菜花健作入职 GAME FREAK 后的工作环境与
-      3DCG 开发工作流 / Kensaku Nabana's crea
+    source: 2019-11-20-interview-cit-kensaku-nabana-robotics · 菜花健作入职 GAME FREAK 后的工作环境与 3DCG 开发工作流 / Kensaku Nabana's crea
     post: 2019-11-20-interview-cit-kensaku-nabana-robotics
   avatar: /assets/img/people/nabana-kensaku.jpg
   avatar_source: Bulbapedia File:Kensaku_Nabana_2018.png
@@ -1140,11 +1333,9 @@
   portraits:
   - image: /assets/img/people/miyamoto-shigeru-2015.jpg
     year: 2015
-    source: Wikimedia Commons File:Shigeru Miyamoto 20150610 (cropped).jpg · Minister's
-      Secretariat Personnel Division · CC BY 4.0
+    source: Wikimedia Commons File:Shigeru Miyamoto 20150610 (cropped).jpg · Minister's Secretariat Personnel Division · CC BY 4.0
   avatar: /assets/img/people/miyamoto-shigeru.jpg
-  avatar_source: Wikimedia Commons File:Shigeru Miyamoto 20150610 (cropped).jpg ·
-    Minister's Secretariat Personnel Division · CC BY 4.0
+  avatar_source: Wikimedia Commons File:Shigeru Miyamoto 20150610 (cropped).jpg · Minister's Secretariat Personnel Division · CC BY 4.0
   credits_key: miyamoto shigeru
 - name: 蒂姆·拉里默
   slug: di-mu-la-li-mo
@@ -1154,6 +1345,13 @@
   slug: heng-tian-xiao-si
 - name: 入江胜义
   slug: ru-jiang-sheng-yi
+  portraits:
+  - image: /assets/img/people/ru-jiang-sheng-yi-2001.jpg
+    year: 2001
+    source: N.O.M 2001年11月号 宝可梦卡牌e 开发者访谈（入江胜义）
+    post: 2001-11-01-interview-nom-2001-pokemon-card-e-creatures
+  avatar: /assets/img/people/ru-jiang-sheng-yi.jpg
+  avatar_source: N.O.M 2001年11月号 宝可梦卡牌e 开发者访谈（入江胜义）
 - name: 吉野元文
   slug: ji-ye-yuan-wen
 - name: 福田和彦
@@ -1193,6 +1391,18 @@
     year: 1999
     source: ほぼ日刊イトイ新聞 1999-02-10「樹の上の秘密基地」第3回 · 图 alt「小澤宗明氏」
     post: 1999-02-10-interview-hobonichi-1999-ambrella-ozawa
+  - image: /assets/img/people/ozawa-muneaki-2011-7ace.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第3章 photo13
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3-want-to-play-again
+  - image: /assets/img/people/ozawa-muneaki-2011-acb8.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第2章 photo7
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
+  - image: /assets/img/people/ozawa-muneaki-2011.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo3
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
   - image: /assets/img/people/ozawa-tatsuo-2011-7ace.jpg
     year: 2011
     source: 社長が訊く『スーパーポケモンスクランブル』第3章 photo13
@@ -1205,7 +1415,7 @@
     year: 2011
     source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo3
     post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
-  avatar: /assets/img/people/ozawa-tatsuo.jpg
+  avatar: /assets/img/people/ozawa-muneaki.jpg
   avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo3
 - name: 松村宪男
   slug: matsumura-norio
@@ -1225,7 +1435,15 @@
     year: 2011
     source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
     post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
-  avatar: /assets/img/people/matsumura-naoki.jpg
+  - image: /assets/img/people/matsumura-norio-2011-acb8.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第2章 photo8
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-2-30-billion-combinations
+  - image: /assets/img/people/matsumura-norio-2011.jpg
+    year: 2011
+    source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
+    post: 2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife
+  avatar: /assets/img/people/matsumura-norio.jpg
   avatar_source: 社長が訊く『スーパーポケモンスクランブル』第1章 photo2
 - name: 多和田吏
   slug: tawada-tsukasa
@@ -1236,15 +1454,20 @@
   portraits:
   - image: /assets/img/people/tawada-tsukasa-2026.jpg
     year: 2026
-    source: Couch Co-op with Dr. Pez 2026-09-21 · 图注「Tawada in front of a poster for
-      Pokemon XD」
+    source: Couch Co-op with Dr. Pez 2026-09-21 · 图注「Tawada in front of a poster for Pokemon XD」
     post: 2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority
   avatar: /assets/img/people/tawada-tsukasa.jpg
-  avatar_source: Couch Co-op with Dr. Pez 2026-09-21 · 图注「Tawada in front of a poster
-    for Pokemon XD」
+  avatar_source: Couch Co-op with Dr. Pez 2026-09-21 · 图注「Tawada in front of a poster for Pokemon XD」
 - name: 山名学
   slug: shan-ming-xue
   credits_key: manabu yamana
+  portraits:
+  - image: /assets/img/people/shan-ming-xue-2011.jpg
+    year: 2011
+    source: 社長が訊く『バトル&ゲット！ポケモンタイピングDS』第2回（山名学）
+    post: 2011-04-21-interview-iwata-asks-pokemon-typing-ds-vol2-genius-sonority-yamana
+  avatar: /assets/img/people/shan-ming-xue.jpg
+  avatar_source: 社長が訊く『バトル&ゲット！ポケモンタイピングDS』第2回（山名学）
 - name: 折尾
   slug: orio-kazunori
   credits_key: kazunori orio
@@ -1344,6 +1567,14 @@
   - Takeshi Kawachimaru
   credits_key: kawachimaru takeshi
   portraits:
+  - image: /assets/img/people/kawachimaru-takeshi-2008.jpg
+    year: 2008
+    source: Nintendo DREAM 2008年12月号 Vol.176 P.76（ディレクター 川内丸武史さん）
+    post: 2008-10-21-scan-ndream-2008-12-game-freak-interview
+  - image: /assets/img/people/kawachimaru-takeshi-2009-39b4.jpg
+    year: 2009
+    source: IGN 2009-02-23《宝可梦 白金》专访（右：川内丸武史）
+    post: 2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru
   - image: /assets/img/people/kawachimaru-takeshi-2009.jpg
     year: 2009
     source: G4TV 2009-03-24 白金专访：增田顺一（左）与川内丸武史（右）· 摄影 Raymond Padilla
@@ -1374,8 +1605,7 @@
     post: 2009-12-18-gamefreak-staff-160
   - image: /assets/img/people/matsushima-kenji-2010-ce7c.jpg
     year: 2010
-    source: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 松岛贤二（Kenji Matsushima，策划
-      / Planner） 松岛贤二（Kenji Matsushima，策划
+    source: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto · 松岛贤二（Kenji Matsushima，策划 / Planner） 松岛贤二（Kenji Matsushima，策划
     post: 2010-03-31-interview-pokemon-com-hgss-masuda-morimoto
   - image: /assets/img/people/matsushima-kenji-2010.jpg
     year: 2010
@@ -1399,11 +1629,9 @@
   portraits:
   - image: /assets/img/people/saegusa-shigeaki-2010.jpg
     year: 2010
-    source: Wikimedia Commons File:Shigeaki Saegusa 20100124 1.jpg · Joi / Joi Ito
-      · CC BY 2.0
+    source: Wikimedia Commons File:Shigeaki Saegusa 20100124 1.jpg · Joi / Joi Ito · CC BY 2.0
   avatar: /assets/img/people/saegusa-shigeaki.jpg
-  avatar_source: Wikimedia Commons File:Shigeaki Saegusa 20100124 1.jpg · Joi / Joi
-    Ito · CC BY 2.0
+  avatar_source: Wikimedia Commons File:Shigeaki Saegusa 20100124 1.jpg · Joi / Joi Ito · CC BY 2.0
 - name: 韦斯利·尹-普尔
   slug: wei-si-li-yin-pu-er
   aliases:
@@ -1421,6 +1649,10 @@
   aliases:
   - 中津井優
   portraits:
+  - image: /assets/img/people/nakatsui-yu-2008.jpg
+    year: 2008
+    source: Nintendo DREAM 2008年12月号 Vol.176 P.76（プランナー 中津井優さん）
+    post: 2008-10-21-scan-ndream-2008-12-game-freak-interview
   - image: /assets/img/people/nakatsui-yu-main.jpg
     source: PocketMonsters.Net スタッフページ 10488（雑誌掲載のプランナー紹介写真）
   avatar: /assets/img/people/nakatsui-yu.jpg
@@ -1434,6 +1666,10 @@
   - 足立美奈子
   - Minako Adachi
   portraits:
+  - image: /assets/img/people/adachi-minako-2014.jpg
+    year: 2014
+    source: 2083WEB 2014-10 GAME FREAK 音效团队专访横幅（中：足立美奈子）
+    post: 2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras
   - image: /assets/img/people/adachi-minako-minako-adachi.jpg
     source: Bulbapedia File:Minako_Adachi.png
   avatar: /assets/img/people/adachi-minako.jpg
@@ -1515,6 +1751,10 @@
     year: 2017
     source: CGWORLD 2017-07 クリーチャーズ 取材写真（氏家淳子氏 见出し后）
     post: 2017-07-15-interview-cgworld-creatures-3d-character-life
+  - image: /assets/img/people/shi-jia-chun-zi-2025.jpg
+    year: 2025
+    source: Creatures 2025-12 校招总监访谈（氏家淳子）
+    post: 2025-12-06-interview-creatures-recruit-director
   avatar: /assets/img/people/shi-jia-chun-zi.jpg
   avatar_source: CGWORLD 2017-07 クリーチャーズ 取材写真（氏家淳子氏 见出し后）
 - name: 中广健吾
@@ -1556,20 +1796,21 @@
   - 宇都宮崇人
   - Takato Utsunomiya
   portraits:
+  - image: /assets/img/people/utsunomiya-takato-2016-5348.jpg
+    year: 2016
+    source: 产经新闻 2016-09-09《Pokémon GO》宇都宫崇人专访
+    post: 2016-09-09-interview-sankei-pokemon-go-utsunomiya-kawashima
   - image: /assets/img/people/utsunomiya-takato-2016.jpg
     year: 2016
-    source: 2016-08-25-interview-nikkei-utsunomiya-pokemon-go · 宝可梦的宇都宫崇人专务执行董事。兼任统管游戏软件《宝可梦》系列开发的开发本部长，在Pokémon
-      GO中也从最初就作为日
+    source: 2016-08-25-interview-nikkei-utsunomiya-pokemon-go · 宝可梦的宇都宫崇人专务执行董事。兼任统管游戏软件《宝可梦》系列开发的开发本部长，在Pokémon GO中也从最初就作为日
     post: 2016-08-25-interview-nikkei-utsunomiya-pokemon-go
   - image: /assets/img/people/utsunomiya-takato-2023.jpg
     year: 2023
-    source: 2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years
-      · Takato Utsunomiya, COO of The Pokémon Company.（株式会社宝可梦代表取缔役首
+    source: 2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years · Takato Utsunomiya, COO of The Pokémon Company.（株式会社宝可梦代表取缔役首
     post: 2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years
   - image: /assets/img/people/utsunomiya-takato-2024.jpg
     year: 2024
-    source: 2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata
-      · 宇都宫崇人 COO 谈及从《Ingress》《Pokémon GO》到生活健康题材的演进 宇都宫崇人 COO 谈及从《I
+    source: 2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata · 宇都宫崇人 COO 谈及从《Ingress》《Pokémon GO》到生活健康题材的演进 宇都宫崇人 COO 谈及从《I
     post: 2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata
   - image: /assets/img/people/utsunomiya-takato-takato-utsunomiya.jpg
     source: Bulbapedia File:Takato_Utsunomiya.png
@@ -1595,9 +1836,23 @@
 - name: 松崎翼
   slug: song-qi-yi
   credits_key: matsuzaki tsubasa
+  portraits:
+  - image: /assets/img/people/song-qi-yi-2018.jpg
+    year: 2018
+    source: Gamer 2018-05-30《宝可梦探险寻宝》主创合影（左4：松崎翼）
+    post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
+  avatar: /assets/img/people/song-qi-yi.jpg
+  avatar_source: Gamer 2018-05-30《宝可梦探险寻宝》主创合影（左4：松崎翼）
 - name: 齐田和生
   slug: qi-tian-he-sheng
   credits_key: kazuki saita
+  portraits:
+  - image: /assets/img/people/qi-tian-he-sheng-2018.jpg
+    year: 2018
+    source: Gamer 2018-05-30《宝可梦探险寻宝》主创合影（左1：齐田和生）
+    post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
+  avatar: /assets/img/people/qi-tian-he-sheng.jpg
+  avatar_source: Gamer 2018-05-30《宝可梦探险寻宝》主创合影（左1：齐田和生）
 - name: 江上周作
   slug: egami-shusaku
   credits_key: egami shusaku
@@ -1630,11 +1885,9 @@
   portraits:
   - image: /assets/img/people/kimura-kaela-2014.jpg
     year: 2014
-    source: Wikimedia Commons File:Kaela Kimura MTV VMAJ 2014.jpg · Norio NAKAYAMA
-      from saitama, japan · CC BY-SA 2.0
+    source: Wikimedia Commons File:Kaela Kimura MTV VMAJ 2014.jpg · Norio NAKAYAMA from saitama, japan · CC BY-SA 2.0
   avatar: /assets/img/people/kimura-kaela.jpg
-  avatar_source: Wikimedia Commons File:Kaela Kimura MTV VMAJ 2014.jpg · Norio NAKAYAMA
-    from saitama, japan · CC BY-SA 2.0
+  avatar_source: Wikimedia Commons File:Kaela Kimura MTV VMAJ 2014.jpg · Norio NAKAYAMA from saitama, japan · CC BY-SA 2.0
 - name: 橘庆太
   slug: tachibana-keita
   aliases:
@@ -1643,11 +1896,9 @@
   portraits:
   - image: /assets/img/people/tachibana-keita-2020.jpg
     year: 2020
-    source: Wikimedia Commons File:Keita Tachibana SOS47 20201222.jpg · 警察庁 · CC BY
-      4.0
+    source: Wikimedia Commons File:Keita Tachibana SOS47 20201222.jpg · 警察庁 · CC BY 4.0
   avatar: /assets/img/people/tachibana-keita.jpg
-  avatar_source: Wikimedia Commons File:Keita Tachibana SOS47 20201222.jpg · 警察庁 ·
-    CC BY 4.0
+  avatar_source: Wikimedia Commons File:Keita Tachibana SOS47 20201222.jpg · 警察庁 · CC BY 4.0
 - name: 小林幸子
   slug: kobayashi-sachiko
   aliases:
@@ -1656,11 +1907,9 @@
   portraits:
   - image: /assets/img/people/kobayashi-sachiko-2017.jpg
     year: 2017
-    source: Wikimedia Commons File:Sachiko Kobayashi 2017 (35361318945).jpg · Tomohiro
-      Ohtake · CC BY-SA 2.0
+    source: Wikimedia Commons File:Sachiko Kobayashi 2017 (35361318945).jpg · Tomohiro Ohtake · CC BY-SA 2.0
   avatar: /assets/img/people/kobayashi-sachiko.jpg
-  avatar_source: Wikimedia Commons File:Sachiko Kobayashi 2017 (35361318945).jpg ·
-    Tomohiro Ohtake · CC BY-SA 2.0
+  avatar_source: Wikimedia Commons File:Sachiko Kobayashi 2017 (35361318945).jpg · Tomohiro Ohtake · CC BY-SA 2.0
 - name: 大洞翔一
   slug: da-dong-xiang-yi
   portraits:
@@ -1790,6 +2039,17 @@
   slug: si-tian-you-gui
   aliases:
   - 寺田佑貴
+  portraits:
+  - image: /assets/img/people/si-tian-you-gui-2017.jpg
+    year: 2017
+    source: 株式会社ポケモン 2017-05 员工座谈会（寺田佑贵）
+    post: 2017-05-10-interview-pokemon-recruit-passion
+  - image: /assets/img/people/si-tian-you-gui-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（前排右：寺田佑贵）
+    post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
+  avatar: /assets/img/people/si-tian-you-gui.jpg
+  avatar_source: 株式会社ポケモン 2017-05 员工座谈会（寺田佑贵）
 - name: T.T.
   slug: t-t
 - name: 古谷翔
@@ -1804,12 +2064,40 @@
   avatar_source: 株式会社ポケモン 採用情報 2014 若手座談会（catch_img5）
 - name: 小岛彬
   slug: xiao-dao-bin
+  portraits:
+  - image: /assets/img/people/xiao-dao-bin-2017.jpg
+    year: 2017
+    source: 株式会社ポケモン 2017-05 员工座谈会（小岛彬）
+    post: 2017-05-10-interview-pokemon-recruit-passion
+  avatar: /assets/img/people/xiao-dao-bin.jpg
+  avatar_source: 株式会社ポケモン 2017-05 员工座谈会（小岛彬）
 - name: 的场昂树
   slug: de-chang-ang-shu
+  portraits:
+  - image: /assets/img/people/de-chang-ang-shu-2017.jpg
+    year: 2017
+    source: 株式会社ポケモン 2017-05 员工座谈会（的场昂树）
+    post: 2017-05-10-interview-pokemon-recruit-passion
+  avatar: /assets/img/people/de-chang-ang-shu.jpg
+  avatar_source: 株式会社ポケモン 2017-05 员工座谈会（的场昂树）
 - name: 髙草真生
   slug: gao-cao-zhen-sheng
+  portraits:
+  - image: /assets/img/people/gao-cao-zhen-sheng-2017.jpg
+    year: 2017
+    source: 株式会社ポケモン 2017-05 员工座谈会（髙草真生）
+    post: 2017-05-10-interview-pokemon-recruit-passion
+  avatar: /assets/img/people/gao-cao-zhen-sheng.jpg
+  avatar_source: 株式会社ポケモン 2017-05 员工座谈会（髙草真生）
 - name: 林祐衣
   slug: lin-you-yi
+  portraits:
+  - image: /assets/img/people/lin-you-yi-2017.jpg
+    year: 2017
+    source: 株式会社ポケモン 2017-05 员工座谈会（林祐衣）
+    post: 2017-05-10-interview-pokemon-recruit-passion
+  avatar: /assets/img/people/lin-you-yi.jpg
+  avatar_source: 株式会社ポケモン 2017-05 员工座谈会（林祐衣）
 - name: 阵内弘之
   slug: jinnai-hiroyuki
   aliases:
@@ -1820,6 +2108,10 @@
     year: 2018
     source: ファミ通.com 2018-03-30『名探偵ピカチュウ』開発陣インタビュー（プロフィール写真）
     post: 2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita
+  - image: /assets/img/people/jinnai-hiroyuki-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-10-19《名侦探皮卡丘 闪电回归》对谈（右：阵内弘之）
+    post: 2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai
   avatar: /assets/img/people/jinnai-hiroyuki.jpg
   avatar_source: ファミ通.com 2018-03-30『名探偵ピカチュウ』開発陣インタビュー（プロフィール写真）
   credits_key: hiroyuki jinnai
@@ -1853,6 +2145,10 @@
     year: 2014
     source: 株式会社ポケモン 採用情報 2014 リーダーズ（鹿瀬島英介）
     post: 2014-05-01-interview-tpc-leaders-challenge
+  - image: /assets/img/people/lu-lai-dao-ying-jie-2026-9f59.jpg
+    year: 2026
+    source: MarkeZine 2026-11-27《宝可乐园·关东》体验设计演讲（鹿瀬島英介）
+    post: 2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design
   - image: /assets/img/people/lu-lai-dao-ying-jie-2026.jpg
     year: 2026
     source: 虎ノ門広告祭 2026 登壇者紹介（鹿瀬島英介）
@@ -1892,10 +2188,24 @@
   slug: yi-ze-jing-sheng
 - name: 小杉要
   slug: xiao-shan-yao
+  portraits:
+  - image: /assets/img/people/xiao-shan-yao-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（前排中：小杉要）
+    post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
+  avatar: /assets/img/people/xiao-shan-yao.jpg
+  avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（前排中：小杉要）
 - name: 吉原有香
   slug: ji-yuan-you-xiang
 - name: 须贺健人
   slug: xu-he-jian-ren
+  portraits:
+  - image: /assets/img/people/xu-he-jian-ren-2016.jpg
+    year: 2016
+    source: GNN 2016-09-30《Pokémon GO》东京圆桌合影（左1：Niantic 须贺健人）
+    post: 2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable
+  avatar: /assets/img/people/xu-he-jian-ren.jpg
+  avatar_source: GNN 2016-09-30《Pokémon GO》东京圆桌合影（左1：Niantic 须贺健人）
 - name: 河合敬一
   slug: he-he-jing-yi
   portraits:
@@ -1923,6 +2233,13 @@
   credits_key: miyashita naoki
 - name: 须崎春树
   slug: xu-qi-chun-shu
+  portraits:
+  - image: /assets/img/people/xu-qi-chun-shu-2016.jpg
+    year: 2016
+    source: INSIDE 2016-05-12《宝可拳》开发团队专访（右：须崎春树）
+    post: 2016-05-12-interview-inside-pokken-tournament-developers
+  avatar: /assets/img/people/xu-qi-chun-shu.jpg
+  avatar_source: INSIDE 2016-05-12《宝可拳》开发团队专访（右：须崎春树）
 - name: 田中宏和
   slug: tanaka-hirokazu
   credits_key: hirokazu tanaka
@@ -2000,7 +2317,11 @@
     year: 1996
     source: ポケットモンスター図鑑 1996 P.141（藤原基史）
     post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
-  avatar: /assets/img/people/fujiwara.jpg
+  - image: /assets/img/people/fujiwara-motofumi-1996.jpg
+    year: 1996
+    source: ポケットモンスター図鑑 1996 P.141（藤原基史）
+    post: 1996-04-05-scan-shodai-zukan-1996-staff-interview
+  avatar: /assets/img/people/fujiwara-motofumi.jpg
   avatar_source: ポケットモンスター図鑑 1996 P.141（藤原基史）
 - name: 松宮稔展
   slug: matsumiya-toshinobu
@@ -4376,6 +4697,13 @@
   aliases:
   - Takashi Kawaguchi
   - かわぐち たかし
+  portraits:
+  - image: /assets/img/people/kawaguchi-takashi-2000.jpg
+    year: 2000
+    source: N.O.M 2000年7月号 任天堂广报室企画部部长 川口孝司
+    post: 2000-07-01-interview-nom-2000-07-takashi-kawaguchi
+  avatar: /assets/img/people/kawaguchi-takashi.jpg
+  avatar_source: N.O.M 2000年7月号 任天堂广报室企画部部长 川口孝司
 - name: Antoin Johnson
   slug: johnson-antoin
   kind: staff
@@ -5154,6 +5482,29 @@
   credits_key: hoshino masaaki
   aliases:
   - Masaaki Hoshino
+  portraits:
+  - image: /assets/img/people/hoshino-masaaki-2015.jpg
+    year: 2015
+    source: 4Gamer 2015-02-16 JAEPO 2015《宝可拳》专访（右：星野正昭）
+    post: 2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino
+  - image: /assets/img/people/hoshino-masaaki-2016.jpg
+    year: 2016
+    source: INSIDE 2016-05-12《宝可拳》开发团队专访（左：星野正昭）
+    post: 2016-05-12-interview-inside-pokken-tournament-developers
+  - image: /assets/img/people/hoshino-masaaki-2026-0182.jpg
+    year: 2026
+    source: ファミ通.com 2026-08-20《Pokémon Champions》制作人星野正昭专访
+    post: 2026-08-20-interview-famitsu-2026-champions-hoshino-2
+  - image: /assets/img/people/hoshino-masaaki-2026-a0a2.jpg
+    year: 2026
+    source: '@DIME 2026-07-17《Pokémon Champions》对谈后篇（星野正昭）'
+    post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2
+  - image: /assets/img/people/hoshino-masaaki-2026.jpg
+    year: 2026
+    source: '@DIME 2026-07-17《Pokémon Champions》对谈前篇（星野正昭）'
+    post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1
+  avatar: /assets/img/people/hoshino-masaaki.jpg
+  avatar_source: ファミ通.com 2026-08-20《Pokémon Champions》制作人星野正昭专访
 - name: Masahiko Ota
   slug: oota-masahiko
   kind: staff
@@ -5447,16 +5798,37 @@
   slug: yu-kang-zhi
 - name: 上乡赖臣
   slug: shang-xiang-lai-chen
+  portraits:
+  - image: /assets/img/people/shang-xiang-lai-chen-2023.jpg
+    year: 2023
+    source: 宝可梦中心社长专访 2023-03-01（左：代表取缔役社长上乡赖臣）
+    post: 2023-03-01-interview-pokemon-center-president-kamigo-yamaoka
+  avatar: /assets/img/people/shang-xiang-lai-chen.jpg
+  avatar_source: 宝可梦中心社长专访 2023-03-01（左：代表取缔役社长上乡赖臣）
 - name: 山冈梢
   slug: shan-gang-shao
+  portraits:
+  - image: /assets/img/people/shan-gang-shao-2023.jpg
+    year: 2023
+    source: 宝可梦中心社长专访 2023-03-01（右：执行役员山冈梢）
+    post: 2023-03-01-interview-pokemon-center-president-kamigo-yamaoka
+  avatar: /assets/img/people/shan-gang-shao.jpg
+  avatar_source: 宝可梦中心社长专访 2023-03-01（右：执行役员山冈梢）
 - name: 松宫稔展
   slug: song-gong-ren-zhan
 - name: 中川翔子
   slug: nakagawa-shoko
   avatar: /assets/img/people/nakagawa-shoko.jpg
-  avatar_source: Wikimedia Commons File:Rogue One- A Star Wars Story Japan Premiere
-    Red Carpet- Nakagawa Shoko (35629525582).jpg · Dick Thomas Johnson from Tokyo,
-    Japan · CC BY 2.0
+  avatar_source: Wikimedia Commons File:Rogue One- A Star Wars Story Japan Premiere Red Carpet- Nakagawa Shoko (35629525582).jpg · Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0
+  portraits:
+  - image: /assets/img/people/nakagawa-shoko-2007.jpg
+    year: 2007
+    source: CONTINUE Vol.32（2007）P.100 田尻智×中川翔子特别对谈（右：中川翔子）
+    post: 2026-08-29-continue-vol32-scan-archive
+  - image: /assets/img/people/nakagawa-shoko-2018.jpg
+    year: 2018
+    source: FUN'S PROJECT 2018-06-25 流行文化实验室对谈 · 中川翔子
+    post: 2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design
 - name: D.N.
   slug: d-n
 - name: 小川一美
@@ -5466,21 +5838,49 @@
   aliases:
   - 吉田直樹
   - Naoki Yoshida
+  portraits:
+  - image: /assets/img/people/ji-tian-zhi-shu-2010.jpg
+    year: 2010
+    source: 4Gamer 2010-09-03 CEDEC 2010 特别讲座（吉田直树）
+    post: 2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura
+  avatar: /assets/img/people/ji-tian-zhi-shu.jpg
+  avatar_source: 4Gamer 2010-09-03 CEDEC 2010 特别讲座（吉田直树）
 - name: 市村龙太郎
   slug: shi-cun-long-tai-lang
   aliases:
   - 市村龍太郎
   - Ryutaro Ichimura
+  portraits:
+  - image: /assets/img/people/shi-cun-long-tai-lang-2010.jpg
+    year: 2010
+    source: 4Gamer 2010-09-03 CEDEC 2010 特别讲座（市村龙太郎）
+    post: 2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura
+  avatar: /assets/img/people/shi-cun-long-tai-lang.jpg
+  avatar_source: 4Gamer 2010-09-03 CEDEC 2010 特别讲座（市村龙太郎）
 - name: 有田满弘
   slug: you-tian-man-hong
   aliases:
   - 有田満弘
   - Mitsuhiro Arita
   credits_key: arita mitsuhiro
+  portraits:
+  - image: /assets/img/people/you-tian-man-hong-2019.jpg
+    year: 2019
+    source: JDN 2019-02-12 宝可梦卡牌公认插画师有田满弘专访
+    post: 2019-02-12-interview-jdn-arita-pokemon-card-illustrator
+  avatar: /assets/img/people/you-tian-man-hong.jpg
+  avatar_source: JDN 2019-02-12 宝可梦卡牌公认插画师有田满弘专访
 - name: 那须基仁
   slug: na-xu-ji-ren
   aliases:
   - 那須基仁
+  portraits:
+  - image: /assets/img/people/na-xu-ji-ren-2019.jpg
+    year: 2019
+    source: CGWORLD 2019-08-29《超梦的逆袭 EVOLUTION》CGI 监修那须基仁专访
+    post: 2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm
+  avatar: /assets/img/people/na-xu-ji-ren.jpg
+  avatar_source: CGWORLD 2019-08-29《超梦的逆袭 EVOLUTION》CGI 监修那须基仁专访
 - name: 须藤秀希
   slug: xu-teng-xiu-xi
   aliases:
@@ -5500,16 +5900,44 @@
   slug: ban-tian-you-ma
   aliases:
   - 半田佑馬
+  portraits:
+  - image: /assets/img/people/ban-tian-you-ma-2025.jpg
+    year: 2025
+    source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左3：半田佑马）
+    post: 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards
+  avatar: /assets/img/people/ban-tian-you-ma.jpg
+  avatar_source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左3：半田佑马）
 - name: 山本真史
   slug: shan-ben-zhen-shi
+  portraits:
+  - image: /assets/img/people/shan-ben-zhen-shi-2025.jpg
+    year: 2025
+    source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左1：山本真史）
+    post: 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards
+  avatar: /assets/img/people/shan-ben-zhen-shi.jpg
+  avatar_source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左1：山本真史）
 - name: 广田隆哉
   slug: guang-tian-long-zai
   aliases:
   - 廣田隆哉
+  portraits:
+  - image: /assets/img/people/guang-tian-long-zai-2025.jpg
+    year: 2025
+    source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左2：广田隆哉）
+    post: 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards
+  avatar: /assets/img/people/guang-tian-long-zai.jpg
+  avatar_source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左2：广田隆哉）
 - name: 长屋悟
   slug: zhang-wu-wu
   aliases:
   - 長屋悟
+  portraits:
+  - image: /assets/img/people/zhang-wu-wu-2025.jpg
+    year: 2025
+    source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左4：长屋悟）
+    post: 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards
+  avatar: /assets/img/people/zhang-wu-wu.jpg
+  avatar_source: Game Makers 2025-08-04 CEDEC 2025《PTCG Pocket》演讲（左4：长屋悟）
 - name: 藤原ヒロシ
   slug: fujiwara-hiroshi
   org: fragment design
@@ -5532,6 +5960,10 @@
   - 大野 達也
   - 大野达也
   portraits:
+  - image: /assets/img/people/ono-tatsuya-2026-9f59.jpg
+    year: 2026
+    source: MarkeZine 2026-11-27《宝可乐园·关东》体验设计演讲（大野達也）
+    post: 2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design
   - image: /assets/img/people/ono-tatsuya-2026.jpg
     year: 2026
     source: 虎ノ門広告祭 2026 登壇者紹介（大野達也）
@@ -5545,6 +5977,10 @@
   aliases:
   - 小暮 菜月
   portraits:
+  - image: /assets/img/people/kogure-natsuki-2026-9f59.jpg
+    year: 2026
+    source: MarkeZine 2026-11-27《宝可乐园·关东》体验设计演讲（小暮菜月）
+    post: 2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design
   - image: /assets/img/people/kogure-natsuki-2026.jpg
     year: 2026
     source: 虎ノ門広告祭 2026 登壇者紹介（小暮菜月）
@@ -5558,6 +5994,14 @@
   aliases:
   - 本山 敬一
   portraits:
+  - image: /assets/img/people/motoyama-keiichi-2021.jpg
+    year: 2021
+    source: ファミ通.com 2021-07-17《Pokémon WONDER》主创专访（本山敬一）
+    post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
+  - image: /assets/img/people/motoyama-keiichi-2026-9f59.jpg
+    year: 2026
+    source: MarkeZine 2026-11-27《宝可乐园·关东》体验设计演讲（本山敬一）
+    post: 2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design
   - image: /assets/img/people/motoyama-keiichi-2026.jpg
     year: 2026
     source: 虎ノ門広告祭 2026 登壇者紹介（本山敬一）
@@ -5577,24 +6021,91 @@
   slug: jin-tian-ming-zi
   aliases:
   - Akiko Tsuda
+  portraits:
+  - image: /assets/img/people/jin-tian-ming-zi-2021.jpg
+    year: 2021
+    source: ファミ通.com 2021-07-17《Pokémon WONDER》企划负责人津田明子专访
+    post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
+  avatar: /assets/img/people/jin-tian-ming-zi.jpg
+  avatar_source: ファミ通.com 2021-07-17《Pokémon WONDER》企划负责人津田明子专访
 - name: 藤本海右
   slug: teng-ben-hai-you
+  portraits:
+  - image: /assets/img/people/teng-ben-hai-you-2021.jpg
+    year: 2021
+    source: ファミ通.com 2021-07-17《Pokémon WONDER》主创专访（藤本海右）
+    post: 2021-07-17-interview-famitsu-2021-pokemon-wonder
+  avatar: /assets/img/people/teng-ben-hai-you.jpg
+  avatar_source: ファミ通.com 2021-07-17《Pokémon WONDER》主创专访（藤本海右）
 - name: 中畑虎也
   slug: zhong-tian-hu-ye
+  portraits:
+  - image: /assets/img/people/zhong-tian-hu-ye-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（后排中：中畑虎也）
+    post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
+  - image: /assets/img/people/zhong-tian-hu-ye-2024.jpg
+    year: 2024
+    source: ファミ通.com 2024-11-20《Pokémon Sleep》一周年专访（中畑虎也）
+    post: 2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata
+  avatar: /assets/img/people/zhong-tian-hu-ye.jpg
+  avatar_source: ファミ通.com 2024-11-20《Pokémon Sleep》一周年专访（中畑虎也）
 - name: 塚田拓実
   slug: zhong-tian-tuo-shi
+  portraits:
+  - image: /assets/img/people/zhong-tian-tuo-shi-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（后排左1：冢田拓实）
+    post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
+  avatar: /assets/img/people/zhong-tian-tuo-shi.jpg
+  avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（后排左1：冢田拓实）
 - name: 宮川佳祐
   slug: gong-chuan-jia-you
+  portraits:
+  - image: /assets/img/people/gong-chuan-jia-you-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（后排右：宫川佳祐）
+    post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
+  avatar: /assets/img/people/gong-chuan-jia-you.jpg
+  avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（后排右：宫川佳祐）
 - name: 首藤まり江
   slug: shou-teng-jiang
+  portraits:
+  - image: /assets/img/people/shou-teng-jiang-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（前排左：首藤まり江）
+    post: 2023-07-21-interview-famitsu-2023-pokemon-sleep-team
+  avatar: /assets/img/people/shou-teng-jiang.jpg
+  avatar_source: ファミ通.com 2023-07-21《Pokémon Sleep》开发团队合影（前排左：首藤まり江）
 - name: Chris Brown
   slug: chris-brown
 - name: Ayase
   slug: ayase
+  portraits:
+  - image: /assets/img/people/ayase-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（右：Ayase）
+    post: 2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv
+  avatar: /assets/img/people/ayase.jpg
+  avatar_source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（右：Ayase）
 - name: ikura
   slug: ikura
+  portraits:
+  - image: /assets/img/people/ikura-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（ikura）
+    post: 2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv
+  avatar: /assets/img/people/ikura.jpg
+  avatar_source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（ikura）
 - name: 武田绫乃
   slug: wu-tian-ling-nai
+  portraits:
+  - image: /assets/img/people/wu-tian-ling-nai-2023.jpg
+    year: 2023
+    source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（武田绫乃）
+    post: 2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv
+  avatar: /assets/img/people/wu-tian-ling-nai.jpg
+  avatar_source: ファミ通.com 2023-12-22 YOASOBI×武田绫乃《Biri-Biri》对谈（武田绫乃）
 - name: 青木森一
   slug: aoki-morikazu
   kind: staff
@@ -5737,6 +6248,10 @@
   - 松丸 亮吾
   - Ryogo Matsumaru
   portraits:
+  - image: /assets/img/people/matsumaru-ryogo-2021-0be8.jpg
+    year: 2021
+    source: 4Gamer 2021-07-02《Pokémon WONDER》媒体发布会（右：松丸亮吾）
+    post: 2021-07-02-interview-4gamer-2021-pokemon-wonder-press
   - image: /assets/img/people/matsumaru-ryogo-2021.jpg
     year: 2021
     source: GAME Watch 2021-07-01《Pokémon WONDER》发布会：RIDDLER 社长松丸亮吾
@@ -5812,3 +6327,214 @@
     year: 2026
     source: Gamer 2026-02-05《宝可乐园 关东》开业典礼致辞（Photo by 前川贵行）
     post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
+- name: 中村光一
+  slug: nakamura-koichi
+  aliases:
+  - 中村光一
+  - Koichi Nakamura
+  portraits:
+  - image: /assets/img/people/nakamura-koichi-1996.jpg
+    year: 1996
+    source: ゲーム批評 1996年7月号 三人鼎谈肖像（左：中村光一）
+    post: 1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
+  - image: /assets/img/people/nakamura-koichi-2016.jpg
+    year: 2016
+    source: 電ファミニコゲーマー 2016-03-07 不可思议的迷宫对谈（中村光一）
+    post: 2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata
+  avatar: /assets/img/people/nakamura-koichi.jpg
+  avatar_source: 電ファミニコゲーマー 2016-03-07 不可思议的迷宫对谈（中村光一）
+- name: 小岛秀夫
+  slug: kojima-hideo
+  aliases:
+  - 小島秀夫
+  - Hideo Kojima
+  portraits:
+  - image: /assets/img/people/kojima-hideo-1996.jpg
+    year: 1996
+    source: ゲーム批評 1996年7月号 三人鼎谈肖像（中：小岛秀夫）
+    post: 1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
+  avatar: /assets/img/people/kojima-hideo.jpg
+  avatar_source: ゲーム批評 1996年7月号 三人鼎谈肖像（中：小岛秀夫）
+- name: 串田理子
+  slug: kushida-riko
+  aliases:
+  - 串田理子
+  - Riko Kushida
+  portraits:
+  - image: /assets/img/people/kushida-riko-1996.jpg
+    year: 1996
+    source: Arcade Game Magazine 1996年8月号 对谈肖像（右：串田理子）
+    post: 1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets
+  avatar: /assets/img/people/kushida-riko.jpg
+  avatar_source: Arcade Game Magazine 1996年8月号 对谈肖像（右：串田理子）
+- name: 土屋润一郎
+  slug: tsuchiya-junichiro
+  aliases:
+  - 土屋潤一郎
+  - Junichiro Tsuchiya
+  portraits:
+  - image: /assets/img/people/tsuchiya-junichiro-2000.jpg
+    year: 2000
+    source: N.O.M 2000年6月号 小学馆 Production 土屋润一郎
+    post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
+  avatar: /assets/img/people/tsuchiya-junichiro.jpg
+  avatar_source: N.O.M 2000年6月号 小学馆 Production 土屋润一郎
+- name: 斋藤清美
+  slug: saito-kiyomi
+  aliases:
+  - 斎藤清美
+  - Kiyomi Saito
+  portraits:
+  - image: /assets/img/people/saito-kiyomi-2000.jpg
+    year: 2000
+    source: N.O.M 2000年6月号 小学馆 Production 斋藤清美
+    post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
+  avatar: /assets/img/people/saito-kiyomi.jpg
+  avatar_source: N.O.M 2000年6月号 小学馆 Production 斋藤清美
+- name: 伏见明音
+  slug: fushimi-akane
+  aliases:
+  - 伏見あかね
+  - Akane Fushimi
+  portraits:
+  - image: /assets/img/people/fushimi-akane-2000.jpg
+    year: 2000
+    source: N.O.M 2000年6月号 小学馆 Production 伏见あかね
+    post: 2000-06-01-interview-nom-2000-06-shogakukan-production-licensing
+  avatar: /assets/img/people/fushimi-akane.jpg
+  avatar_source: N.O.M 2000年6月号 小学馆 Production 伏见あかね
+- name: 清水朋子
+  slug: shimizu-tomoko
+  aliases:
+  - 清水朋子
+  - Tomoko Shimizu
+  portraits:
+  - image: /assets/img/people/shimizu-tomoko-2000.jpg
+    year: 2000
+    source: N.O.M 2000年6月号 Media Factory 宝可梦卡牌事业部 清水朋子
+    post: 2000-06-01-interview-nom-2000-06-media-factory-ptcg
+  avatar: /assets/img/people/shimizu-tomoko.jpg
+  avatar_source: N.O.M 2000年6月号 Media Factory 宝可梦卡牌事业部 清水朋子
+- name: 长田牧子
+  slug: osada-makiko
+  aliases:
+  - 長田牧子
+  - Makiko Osada
+  portraits:
+  - image: /assets/img/people/osada-makiko-2000.jpg
+    year: 2000
+    source: N.O.M 2000年7月号 宝可梦中心株式会社 长田牧子
+    post: 2000-07-01-interview-nom-2000-07-pokemon-center-pr
+  avatar: /assets/img/people/osada-makiko.jpg
+  avatar_source: N.O.M 2000年7月号 宝可梦中心株式会社 长田牧子
+- name: 村井由美子
+  slug: murai-yumiko
+  aliases:
+  - 村井由美子
+  - Yumiko Murai
+  portraits:
+  - image: /assets/img/people/murai-yumiko-2000.jpg
+    year: 2000
+    source: N.O.M 2000年7月号 宝可梦中心株式会社 村井由美子
+    post: 2000-07-01-interview-nom-2000-07-pokemon-center-pr
+  avatar: /assets/img/people/murai-yumiko.jpg
+  avatar_source: N.O.M 2000年7月号 宝可梦中心株式会社 村井由美子
+- name: Dimitrios Chamouratidis
+  slug: dimitrios-chamouratidis
+  aliases:
+  - Dimitrios Chamouratidis
+  portraits:
+  - image: /assets/img/people/dimitrios-chamouratidis-2003.jpg
+    year: 2003
+    source: Genius Sonority 官网 2003-12 员工专访（Dimitrios Chamouratidis）
+    post: 2003-12-24-interview-genius-sonority-2003-12-programmer
+  avatar: /assets/img/people/dimitrios-chamouratidis.jpg
+  avatar_source: Genius Sonority 官网 2003-12 员工专访（Dimitrios Chamouratidis）
+- name: 保谷千佳
+  slug: hoya-chika
+  aliases:
+  - 保谷千佳
+  - Chika Hoya
+  portraits:
+  - image: /assets/img/people/hoya-chika-2003.jpg
+    year: 2003
+    source: Genius Sonority 官网 2003-12 员工专访（保谷千佳）
+    post: 2003-12-30-interview-genius-sonority-2003-12-graphic
+  avatar: /assets/img/people/hoya-chika.jpg
+  avatar_source: Genius Sonority 官网 2003-12 员工专访（保谷千佳）
+- name: 青海亮太
+  slug: aomi-ryota
+  aliases:
+  - 青海亮太
+  - Ryota Aomi
+  portraits:
+  - image: /assets/img/people/aomi-ryota-2003.jpg
+    year: 2003
+    source: Genius Sonority 官网 2003-12 员工专访（青海亮太）
+    post: 2003-12-30-interview-genius-sonority-2003-12-planning
+  avatar: /assets/img/people/aomi-ryota.jpg
+  avatar_source: Genius Sonority 官网 2003-12 员工专访（青海亮太）
+- name: 横山志织
+  slug: yokoyama-shiori
+  aliases:
+  - 横山志織
+  - Shiori Yokoyama
+  portraits:
+  - image: /assets/img/people/yokoyama-shiori-2003.jpg
+    year: 2003
+    source: Genius Sonority 官网 2003-12 员工专访（横山志织）
+    post: 2003-12-30-interview-genius-sonority-2003-12-secretary
+  avatar: /assets/img/people/yokoyama-shiori.jpg
+  avatar_source: Genius Sonority 官网 2003-12 员工专访（横山志织）
+- name: 齐藤正刚
+  slug: saito-masataka
+  aliases:
+  - 斉藤正剛
+  - Masataka Saito
+  portraits:
+  - image: /assets/img/people/saito-masataka-2004.jpg
+    year: 2004
+    source: Genius Sonority 官网 2004-02 员工专访（齐藤正刚）
+    post: 2004-02-25-interview-genius-sonority-2004-02-masataka-saito
+  avatar: /assets/img/people/saito-masataka.jpg
+  avatar_source: Genius Sonority 官网 2004-02 员工专访（齐藤正刚）
+- name: 原田胜弘
+  slug: harada-katsuhiro
+  aliases:
+  - 原田勝弘
+  - Katsuhiro Harada
+  portraits:
+  - image: /assets/img/people/harada-katsuhiro-2015.jpg
+    year: 2015
+    source: 4Gamer 2015-02-16 JAEPO 2015《宝可拳》专访（左：原田胜弘）
+    post: 2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino
+  avatar: /assets/img/people/harada-katsuhiro.jpg
+  avatar_source: 4Gamer 2015-02-16 JAEPO 2015《宝可拳》专访（左：原田胜弘）
+- name: 相场大佑
+  slug: aiba-daisuke
+  aliases:
+  - 相場大佑
+  - Daisuke Aiba
+  portraits:
+  - image: /assets/img/people/aiba-daisuke-2021.jpg
+    year: 2021
+    source: 宝可梦企业专栏 2021-05-11《宝可梦化石博物馆》相场大佑
+    post: 2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology
+  avatar: /assets/img/people/aiba-daisuke.jpg
+  avatar_source: 宝可梦企业专栏 2021-05-11《宝可梦化石博物馆》相场大佑
+- name: 香川爱生
+  slug: kagawa-manao
+  aliases:
+  - 香川愛生
+  - Manao Kagawa
+  portraits:
+  - image: /assets/img/people/kagawa-manao-2026-a0a2.jpg
+    year: 2026
+    source: '@DIME 2026-07-17《Pokémon Champions》对谈后篇（香川爱生）'
+    post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2
+  - image: /assets/img/people/kagawa-manao-2026.jpg
+    year: 2026
+    source: '@DIME 2026-07-17《Pokémon Champions》对谈前篇（香川爱生）'
+    post: 2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1
+  avatar: /assets/img/people/kagawa-manao.jpg
+  avatar_source: '@DIME 2026-07-17《Pokémon Champions》对谈前篇（香川爱生）'
