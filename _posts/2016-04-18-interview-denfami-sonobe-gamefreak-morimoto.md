@@ -22,7 +22,7 @@ tags:
 interviewer: 稻叶ほたて、TAITAI（Denfaminicogamer）
 interviewee: 薗部博之、森本茂树、田谷正夫、一之濑刚
 outlet: Denfaminicogamer
-hero_image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_239.jpg
+hero_image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_239.webp
 source_url: https://news.denfaminicogamer.jp/projectbook/dabisuta
 toc: true
 parallel_view: true
@@ -33,7 +33,7 @@ parallel_items:
 - original: そんな『ソリティ馬』に、競馬ゲームで一山当てて馬主になったという人物が登場する。この人物は、競馬好きのゲームファンならピンと来る人も多いかもしれない。そう、ダビスタこと『ダービースタリオン』シリーズ（以下、ダビスタ）の開発者であり、パリティビット代表取締役の薗部博之氏である。
   translation: 在这款《纸牌赛马》中，出现了一位靠赛马游戏大赚一笔、成为马主的人物。对于喜欢赛马的玩家来说，很多人或许立刻就能想到原型。没错，他就是《德比骏马》系列（以下简称《德比骏马》）的开发者、ParityBit代表董事薗部博之先生。
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/DMA-DEC-YU50-001-e1458128892934.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/DMA-DEC-YU50-001-e1458128892934.webp
   caption: ''
   alt: FC版《最佳赛马·德比骏马》（1991年，ASCII）游戏包装封面
 - original: 『ベスト競馬・ダービースタリオン』（1991・アスキー）を皮切りにした、競馬シミュレーションゲームの草分け的な大人気作品。通称『ダビスタ』。競走馬の生産に注目した内容で、馬の掛け合わせの戦略を書いた本が年間ベストセラー上位に食い込むほどの社会現象を巻き起こした。
@@ -47,7 +47,7 @@ parallel_items:
 - original: 聞き手／稲葉ほたて、TAITAI文／稲葉ほたてカメラマン／増田雄介
   translation: 采访／稻叶ほたて、TAITAI 文／稻叶ほたて 摄影／增田雄介
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_239.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_239.webp
   caption: ''
   alt: 座谈会四位受访者合影，左起依次为森本茂树、薗部博之、田谷正夫、一之濑刚
 - hidden: true
@@ -66,7 +66,7 @@ parallel_items:
   speaker: 田谷正夫
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_057.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_057.webp
   caption: ''
   alt: 接受采访的《纸牌赛马》总监田谷正夫
 - original: 『ダビスタ』そのものとの出会いは……すいません、実は中古でした（笑）。当時、僕はプータローをしていたのでゲームソフト一本買うのも辛いくらいの時期だったんです。そんなときに近所のゲーム屋に行ったら、なぜか300円くらいの値付けで中古の『ダビスタ』を売っていて「もうこのチャンスを逃す訳にはいかない」と思って購入しました（笑）。もちろん、競馬そのものも高学生の頃にメジロマックイーンやトウカイテイオーが盛り上がっていて、ずっと好きでした。
@@ -136,7 +136,7 @@ parallel_items:
   speaker: 一之濑刚
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_007.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_007.webp
   caption: ''
   alt: 接受采访的GAME FREAK作曲家兼《纸牌赛马》主创一之濑刚
 - type: heading
@@ -154,7 +154,7 @@ parallel_items:
 - original: 僕は「ゲームフリーク」ではずっと『ポケモン』に携わっていて、特にバトルをメインに制作してきました。ただ、いま一之瀬が言ったように競馬が昔から好きだったのですが、『ソリティ馬』のチームには入らなかったんです。
   translation: 我在GAME FREAK一直参与《宝可梦》的开发，尤其以战斗系统为主。不过，正如一之濑刚才所说，我虽然一直很喜欢赛马，但并没有加入《纸牌赛马》的团队。
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/solitiba.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/solitiba.webp
   caption: ''
   alt: 任天堂3DS游戏《纸牌赛马》比赛实机画面截图，多名骑师与赛马在草地赛道竞逐
 - original: その場で『ソリティ馬』を薗部氏に見せるゲームフリークの面々。薗部氏はソリティアが得意で、「スパイダー」は勝率100％とのこと。「なんでソリティアと組み合わせたの？」（薗部氏）「『ゴルフ』（※ ソリティアの一種で『ソリティ馬』に採用されている）の素早く判断する楽しさと、ソリティアの整頓欲求を満たす楽しさが競馬と合っている気がして……」（一之瀬氏）「だいぶ強引じゃない（笑）？」（薗部氏）「まあ……競馬ゲームを作りたかったんです」（一之瀬氏）
@@ -191,7 +191,7 @@ parallel_items:
   speaker: 薗部博之
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_107.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_107.webp
   caption: ''
   alt: 面对薗部博之面露笑容的GAME FREAK战斗设计师森本茂树
 - original: ――薗部さんも、ゲームの自作はされていましたか？
@@ -237,7 +237,7 @@ parallel_items:
 - original: 『ダビスタ』は最初の頃、数が少なかったのであっという間になくなっちゃいましたよね。なにせ最初は初回出荷5万本でしたから。それでも、どうにか最終的には15万本くらいになったので、全国版を作ろうという話になったんですよ。
   translation: 《德比骏马》最初的时候，因为数量很少，转眼就卖光了。毕竟最初首批出货只有5万份。即便如此，最终好歹达到了15万份左右，所以才有了做全国版的打算。
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_214.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_214.webp
   caption: ''
   alt: 坐在沙发上微笑畅谈的《德比骏马》开发者薗部博之
 - type: heading
@@ -301,7 +301,7 @@ parallel_items:
   speaker: 众人
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_098.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_098.webp
   caption: ''
   alt: 座谈会现场全景，森本茂树、田谷正夫、一之濑刚与薗部博之围坐交流
 - original: しかも、当時アスキーは会社がどんどん大きくなっていて、半年に一度くらい引っ越すんです。もうこりゃキツいし、やめちゃおうかなと思っちゃって。
@@ -361,7 +361,7 @@ parallel_items:
   speaker: 薗部博之
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_132.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_132.webp
   caption: ''
   alt: 托腮思考的薗部博之特写
 - type: heading
@@ -455,7 +455,7 @@ parallel_items:
   speaker: 众人
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_170.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_170.webp
   caption: ''
   alt: 座谈会中并肩而坐、开怀交谈的田谷正夫（左）与一之濑刚（右）
 - original: ――実況と解説の「言葉」こそが“スポーツ観戦”を盛り上げていると喝破したということでしょうか。でも、それが解答だと決めたら一気にゴリゴリとそこから作りこんで、最初の一年を費やしてしまう判断力に驚きます。
@@ -513,7 +513,7 @@ parallel_items:
   speaker: 森本茂树
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_061.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_061.webp
   caption: ''
   alt: 微笑倾听的森本茂树近景肖像
 - original: でも、それでは競馬の知識がなければ楽しめないゲームになってしまうと思い、考え直しました。まあ、出来上がった製品は結局、競馬の知識なしに楽しめないゲームそのものだったんで、いい加減な話ですが（笑）。当時、ノーザンテーストという馬が一番の種牡馬で、それをオールAにして基準に決めました。ただ、牝馬の方は作る時間がなくて、種牡馬のゲームになったわけですよ。
@@ -583,7 +583,7 @@ parallel_items:
   speaker: 薗部博之
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_028.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_028.webp
   caption: ''
   alt: 在播放《德比骏马》实况画面的屏幕前抬手讲解的薗部博之
 - type: heading
@@ -649,7 +649,7 @@ parallel_items:
   speaker: Denfami
   role: question
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_103.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_103.webp
   caption: ''
   alt: 座谈会中认真发言的一之濑刚
 - type: heading
@@ -757,7 +757,7 @@ parallel_items:
   speaker: 田谷正夫
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_180.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_180.webp
   caption: ''
   alt: 座谈会中发言阐述算法观点的田谷正夫
 - original: 例えば、スタミナもスピードもMAXの馬がいたと仮定しましょう。すると、その馬は1200M〜3600Mまで全部走れてしまうわけで、距離適性は消えています。逆に言えば、ここに距離適性の本質が隠れていそうだと見えてきますよね。
@@ -839,7 +839,7 @@ parallel_items:
   caption: ''
   alt: 《电击PlayStation》1999年10月8日号《德比骏马99》薗部博之专访专题扫描页（第1页）
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/ef4ec3523ae891ec5e09fbbc66c49582.jpeg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/ef4ec3523ae891ec5e09fbbc66c49582.webp
   caption: ''
   alt: 《电击PlayStation》1999年10月8日号《德比骏马99》薗部博之直击访谈扫描页（第2页）
 - original: 『ダービースタリオン99』発売当時から、薗部氏はスピードとスタミナの関連性について言及していた（『電撃PlayStation』1999年10月8日発売号より）。
@@ -881,7 +881,7 @@ parallel_items:
   speaker: 森本茂树
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_228.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_228.webp
   caption: ''
   alt: 露出轻松笑容的森本茂树特写
 - original: いや、だからそれをやっちゃうとね……本当に面白くないっていうかね。
@@ -941,7 +941,7 @@ parallel_items:
 - original: ただ、何周目にこの条件のときには、セリフがどうこうなっていて……みたいな分析が出てくると、僕も自分でソースコードを見てみるんです。すると、確かに特定の条件でそういうことが起きてしまうプログラムになっている。そして、そんなものを発見してくるユーザーさんは、実に凄いものだと驚くわけです。
   translation: 不过，当出现“第几周目、在这个条件下，台词会变成怎样怎样……”之类的分析时，我自己也会去看源代码。然后发现，确实在特定条件下程序会变成那样。而能发现这些东西的用户，真是让人惊叹，太厉害了。
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_202.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_202.webp
   caption: ''
   alt: 侧身倚靠沙发微笑倾听的薗部博之
 - type: heading
@@ -971,7 +971,7 @@ parallel_items:
 - original: 『ダビスタ』のあとにたくさん出てきた競馬ゲームの中には、プログラム内部の調整の過程が見えちゃって、ゴールするよりだいぶ前に、自分の馬が3着以内に入るかどうかが判ってしまうものもありました。これじゃつまらないなと思ったのは事実ですね。
   translation: 在《德比骏马》之后出现的众多赛马游戏里，有些能让人看出程序内部调整的过程，在冲线之前很久，就能知道自己马能不能进前三名。我觉得这样就没意思了，这是事实。
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_064.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_064.webp
   caption: ''
   alt: 座谈会中倾听薗部博之发言的田谷正夫
 - original: まあ現実的には、要所要所で制御すべきポイントはあると思いますよ。でも、そこで言う制御というのは、例えば100万回まわしたらロードカナロアが10回中9回は勝って、１回はホエールキャプチャが勝つだろうというバランスで作るということですよね。もし、そこでレース前に機械がサイコロを振って、9が出たらロードカナロアの勝ち、1が出たらホエールキャプチャの勝ちとしてしまうと、面白くはならないですね。
@@ -1085,7 +1085,7 @@ parallel_items:
   speaker: 薗部博之
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/DMA-DEC-YU50-002-e1457063999150.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/DMA-DEC-YU50-002-e1457063999150.webp
   caption: © ParityBit
   alt: FC版《德比骏马》比赛实机画面，下方显示实况解说员像素头像与冲刺解说台词
 - original: つまり、ワザと完璧じゃない予測を……。
@@ -1109,7 +1109,7 @@ parallel_items:
   speaker: 一之濑刚
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_188.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_188.webp
   caption: ''
   alt: 边比划手势边讨论验证程序的一之濑刚
 - original: そこまで機械的にはやらないかな。僕の場合は、自分でライバル馬を走らせてみるんです。すると、「短距離はパラメーター上ではこいつが絶対に強くなる。しかしなぜか勝たない」みたいな問題が出てくるんです。そこを、程よく勝てる程度に何度も繰り返しながら調整していく感じですね。その辺は、もう自分の印象でやってます。
@@ -1161,7 +1161,7 @@ parallel_items:
   speaker: 薗部博之
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_038.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_038.webp
   caption: ''
   alt: 俯拍座谈会现场，薗部博之与GAME FREAK三人围坐在摆满资料与零食的茶几旁讨论
 - type: heading
@@ -1209,7 +1209,7 @@ parallel_items:
   speaker: 薗部博之
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_017.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_017.webp
   caption: ''
   alt: 在《德比骏马》实况画面电视屏幕前发言的薗部博之
 - type: heading
@@ -1233,7 +1233,7 @@ parallel_items:
   speaker: 薗部博之
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_173.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_173.webp
   caption: ''
   alt: 举手讲解《生命游戏》与算法原理的薗部博之
 - original: 【ニコニコ動画】ライフゲームの世界１【複雑系】
@@ -1277,7 +1277,7 @@ parallel_items:
 - original: まあ、それが２年で死んだりするのも、『ダビスタ』なんですけど（笑）。
   translation: 不过，它两年就死了，这也是《德比骏马》的常态就是了（笑）。
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_207.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_207.webp
   caption: ''
   alt: 并排而坐听讲的GAME FREAK三人，左起依次为森本茂树、田谷正夫、一之濑刚
 - type: heading
@@ -1353,7 +1353,7 @@ parallel_items:
   speaker: 一之濑刚
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_116.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_116.webp
   caption: ''
   alt: 听到薗部博之趣事后掩面大笑的一之濑刚
 - original: 色んな人に怒られるけど、「まあ大丈夫だから」と言って、やっちゃうんです。
@@ -1405,7 +1405,7 @@ parallel_items:
   speaker: 森本茂树
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_232.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_232.webp
   caption: ''
   alt: 座谈会尾声面带笑意的森本茂树侧影
 - type: heading
@@ -1449,7 +1449,7 @@ parallel_items:
   speaker: 薗部博之
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_138.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_138.webp
   caption: ''
   alt: 座谈会尾声微笑交流的薗部博之特写
 - original: （笑）
@@ -1497,7 +1497,7 @@ parallel_items:
   speaker: 田谷正夫
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_200.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/20150730_200.webp
   caption: ''
   alt: 座谈会宽景现场，采访者、薗部博之与GAME FREAK三人在《德比骏马》演示大屏前畅谈
 - original: 薗部氏の、独自のゲームへの考えが語られたこのインタビュー、皆さんはどうだっただろうか。
@@ -1517,19 +1517,19 @@ parallel_items:
   original: PC-9800シリーズ版『ダービースタリオン』についての記事を公開
   translation: 公开了关于PC-9800系列版《德比骏马》的文章
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/2c47f7445208ab74931171bdb8cd6eaf.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/2c47f7445208ab74931171bdb8cd6eaf.webp
   caption: ''
   alt: 《Comptiq》1993年11月号PC-9800版《德比骏马》近亲配种专题扫描页（第1页）
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/ec5bcf66f9ee110ddebc5f7d71fe6195.jpeg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/ec5bcf66f9ee110ddebc5f7d71fe6195.webp
   caption: ''
   alt: 《Comptiq》1993年11月号第2届撰稿人对抗赛结果发表扫描页（第2页）
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/f571a69013f03cf573af06f524478d45.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/f571a69013f03cf573af06f524478d45.webp
   caption: ''
   alt: 《Comptiq》1993年11月号赛马新手近亲配种入门攻略扫描页（第3页）
 - type: image
-  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/1ef35e66e3b409b3c0cfca5e972b1dea.jpg
+  image: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/1ef35e66e3b409b3c0cfca5e972b1dea.webp
   caption: ''
   alt: 《Comptiq》1993年11月号读者对抗赛开幕公告与报名表扫描页（第4页）
 - original: 『ダービースタリオン』の人気には、色んな雑誌で配合理論などが掲載され、それがファンの間で口コミによって広がっていったという背景がある。当時は、育成した馬を持ち寄る読者参加型の企画も各紙で開催された（『コンプティーク』1993年11月号より）。

@@ -27,13 +27,13 @@ original_url: https://www.gamefreak.co.jp/recruit/crosstalk-programmer/
 outlet: Game Freak 株式会社ゲームフリーク 官方招聘专栏 Crosstalk
 interviewee: T.T.、M.O.
 interviewer: Game Freak 官方招聘团队
-hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/mv.jpg
+hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/mv.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/mv.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/mv.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/mv.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/mv.webp"
   alt: T.T.（左，穿深棕色格纹衬衫）与 M.O.（右，戴眼镜、穿深蓝色拉链外套）并肩站在摆满绿植的明亮办公区微笑合影
   caption: GAME FREAK 程序员官方对谈：创造“崭新玩法”永无止境，程序员是其真正的原动力
 - type: heading
@@ -41,8 +41,8 @@ parallel_items:
   original: 対談メンバー プロフィール
   translation: "对谈成员简介"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/member-tt.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/member-tt.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/member-tt.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/member-tt.webp"
   alt: T.T. 半身肖像照，身穿深棕色格纹衬衫面带微笑
   caption: T.T.——研发部部长 兼 开发二部程序部门总监
 - type: text
@@ -50,8 +50,8 @@ parallel_items:
   original: 『ポケットモンスター ダイヤモンド・パール』から開発に参画。様々なプロジェクトでプログラマの組織全体をマネジメントし、現在は研究開発部長と開発二部プログラマのセクションディレクターを務める。
   translation: "T.T.：自《宝可梦 钻石·珍珠》起参与开发，在多个项目中负责整个程序员团队的管理，现任研发部部长兼开发二部程序部门总监。"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/member-mo.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/member-mo.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/member-mo.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/member-mo.webp"
   alt: M.O. 半身肖像照，戴黑框眼镜、穿深蓝色拉链外套微笑面对镜头
   caption: M.O.——开发一部程序部门总监 兼 程序员招聘负责人
 - type: text
@@ -63,8 +63,8 @@ parallel_items:
   original: 2タイプのプログラマが生み出すサイクルで、ゲームを進化させていく。
   translation: "借由两类程序员形成的良性循环，推动游戏不断进化。"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/img-01.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/img-01.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/img-01.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/img-01.webp"
   alt: T.T.（右，穿深棕色格纹衬衫）手持触控笔指向交互大屏上的圆形交集示意图讲解，前景左侧为倾听的 M.O. 背影
   caption: T.T. 在交互大屏前向 M.O. 讲解技术与开发的协同循环
 - type: text
@@ -96,8 +96,8 @@ parallel_items:
   original: 技術力を用いて、新しいことにチャレンジしたい。そんな想いを実現できる環境が、ここにはある。
   translation: "想凭借技术实力挑战新事物——能圆这个梦想的环境，就在这里。"
 - type: image
-  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/img-02-01.jpg
-  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/img-02-01.jpg"
+  original: /assets/img/interviews/2021-gamefreak-crosstalk-programmer/img-02-01.webp
+  translation: "/assets/img/interviews/2021-gamefreak-crosstalk-programmer/img-02-01.webp"
   alt: M.O.（右，戴眼镜、穿深蓝色拉链外套）双手握着 Nintendo Switch 隔桌开怀微笑，前景左侧为 T.T. 背影与白色笔记本电脑
   caption: M.O. 手持 Nintendo Switch 与 T.T. 隔桌畅谈
 - type: text

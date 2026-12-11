@@ -20,13 +20,13 @@ interviewer: 千叶工业大学 未来机器人学科（CIT）
 interviewee: 菜花健作
 outlet: 千叶工业大学 未来机器人学科
 source_url: https://www.robotics.it-chiba.ac.jp/j/?p=484
-hero_image: /assets/img/interviews/2019-11-20-interview-cit-kensaku-nabana-robotics/c8856789ec11ab8b1013037cef6929f9-300x225.png
+hero_image: /assets/img/interviews/2019-11-20-interview-cit-kensaku-nabana-robotics/c8856789ec11ab8b1013037cef6929f9-300x225.webp
 toc: true
 parallel_view: true
 description: 千叶工业大学未来机器人学科对第一期毕业生、GAME FREAK 开发者菜花健作的校友专访。回顾其大一改装双足步行机器人、设计学科宣传册并接触 3DCG 的经历，讲述他在《宝可梦》系列中负责原野概念设计、宝可梦设计与 3DCG 制作的工作内容，以及机器人学矩阵运算与游戏着色器计算的联系。
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2019-11-20-interview-cit-kensaku-nabana-robotics/795316b92fc766b0181f6fef074f03fa-300x224.png
+  image: /assets/img/interviews/2019-11-20-interview-cit-kensaku-nabana-robotics/795316b92fc766b0181f6fef074f03fa-300x224.webp
   caption: 菜花健作大一时用汽车套件改装制作的双足步行机器人
   alt: 实验室地板上连着电路板与电池包的红黑双足步行机器人，菜花健作大一时用汽车套件改装而成
 - original: 聞き手：　社会で活躍している未来ロボの卒業生に様々なお話を伺う「卒業生に訊く！」、久しぶりのシリーズ第11回ですが、今日は一期生の菜花さんに来ていただきました。卒業後の将来像を描いてもらう3年生の授業「キャリアデザイン3」にたまたま来て頂いた関係で、今回のインタビューと相成りました。現在就活中の後輩たちに先輩としてエールをお願いしたいと思っております。では、まず、自己紹介からお願いします。
@@ -46,7 +46,7 @@ parallel_items:
   speaker: 菜花健作
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-11-20-interview-cit-kensaku-nabana-robotics/2b530e80c7d0de90885e285c5d798063-300x211.png
+  image: /assets/img/interviews/2019-11-20-interview-cit-kensaku-nabana-robotics/2b530e80c7d0de90885e285c5d798063-300x211.webp
   caption: 菜花健作在大学期间设计的千叶工业大学工学部未来机器人学科宣传册
   alt: 菜花健作设计的千叶工业大学工学部未来机器人学科招生宣传册展开页，深色背景上展示多款机器人照片与学科介绍
 - original: 聞き手：　教員一同活躍を期待していましたが、その後はどのような学生生活でしたか。
@@ -66,7 +66,7 @@ parallel_items:
   speaker: 菜花健作
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-11-20-interview-cit-kensaku-nabana-robotics/c8856789ec11ab8b1013037cef6929f9-300x225.png
+  image: /assets/img/interviews/2019-11-20-interview-cit-kensaku-nabana-robotics/c8856789ec11ab8b1013037cef6929f9-300x225.webp
   caption: 手捧具甲武者毛绒玩偶与迷你展示盒的菜花健作
   alt: 戴着眼镜与浅棕色礼帽的菜花健作面带微笑，左手抱着具甲武者毛绒玩偶、右手托着小型透明展示盒
 - original: 聞き手：　懐かしいですね。その後は、日本設計工学会の学会誌の年間表紙デザインに採用されたり、日本ロボット学会の学会誌の表紙を書いてもらったりと大活躍でした。さて、そんな菜花さんですが、現在は、会社ではどのような仕事をされているのでしょうか。

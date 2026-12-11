@@ -58,13 +58,13 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon/001.jpg
+  image: /assets/img/interviews/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon/001.webp
   alt: 西班牙版《官方任天堂杂志》第292期封面，主打《宝可梦 太阳·月亮》主创专访
 - original: 'The following interview was originally published in late 2016, in the Spanish edition of Official Nintendo Magazine. The interview was conducted shortly after the worldwide release of Pokemon Sun & Moon, and featured Sun & Moon’s director Shigeru Ohmori, and the games’ producer Junichi Masuda. It’s a pretty short interview but includes some interesting quotes, including brief references to Pokemon Gray, Pokemon Z, and the prospect of new Pokemon Colosseum. A big thanks to Feroz El Mejor for submitting magazine photos, so this interview can be preserved and translated into English. Here’s the interview:'
   translation: 以下访谈最初发表于2016年底的西班牙版《官方任天堂杂志》。访谈在《宝可梦 太阳·月亮》全球发售不久后进行，受访者为该作总监大森滋与制作人增田顺一。访谈篇幅不长，但包含不少有趣的发言，其中简要提到了《宝可梦 灰》《宝可梦Z》以及新《宝可梦圆形竞技场》的可能性。非常感谢 Feroz El Mejor 提供杂志照片，使这篇访谈得以保存并译成英文。以下是访谈内容：
   note: Feroz El Mejor 是提供杂志照片的读者。
 - type: image
-  image: /assets/img/interviews/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon/002.jpg
+  image: /assets/img/interviews/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon/002.webp
   alt: 大森滋（左）与增田顺一（右）怀抱皮卡丘玩偶接受采访
 - type: heading
   level: 2

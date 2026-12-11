@@ -31,7 +31,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/3dcg_environment_artist_tt/
-hero_image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-environment-artist/002.jpg
+hero_image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-environment-artist/002.webp
 summary: Creatures 背景模型师 T.T. 讲述在《名侦探皮卡丘》完结篇项目中担任背景首席美术师的经历，谈及在虚拟与现实边界间拿捏背景风格的挑战、公司扁平灵活且积极引入新工具的氛围，以及推动经验共享、壮大背景团队的目标。
 entities:
   people: []
@@ -60,7 +60,7 @@ parallel_items:
   speaker: T.T.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-environment-artist/001.jpg
+  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-environment-artist/001.webp
   alt: T.T. 全身竖幅肖像：佩戴眼镜、留着络腮胡，身穿米色敞开衬衫夹克、黑色 T 恤、深灰长裤与荧光黄运动鞋，在橄榄褐色摄影棚背景前双臂抱胸直立凝视镜头
   caption: T.T.｜宝可梦 CG 工作室 背景模型师（所载职种与经历为采访当时信息）
 - original: T.T.　ポケモンCGスタジオ　背景モデラー
@@ -98,7 +98,7 @@ parallel_items:
   speaker: T.T.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-environment-artist/002.jpg
+  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-environment-artist/002.webp
   alt: T.T. 横幅全身肖像：佩戴眼镜、身穿米色衬衫夹克、深灰长裤与荧光黄运动鞋，盘腿坐在橄榄褐色背景前的地面上，左手举至眉梢作远眺状
   caption: 席地而坐、手搭凉棚远望的背景模型师 T.T.
 ---

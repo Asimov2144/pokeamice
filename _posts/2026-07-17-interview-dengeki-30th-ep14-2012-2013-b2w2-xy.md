@@ -94,7 +94,7 @@ parallel_items:
 - original: また、入手方法も不明のままでしたが、発表のタイミング的に特別前売り券での引き換えになるのだろうと予想がつきました。（実際に引換券での入手でした）
   translation: 虽然当时获取方式尚未明朗，但从公布时机来看，便能猜到大概会通过特别预售票兑换（实际也确为凭兑换券领取）。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/002.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/002.webp
   alt: 配发的“凯路迪欧”（觉悟的样子）游戏截图，等级15、初训家名Shokotan、贵重球装
   caption: ▲配发的“凯路迪欧”为Lv15、初训家名：Shokotan、IDNo：06232，装在贵重球中（图示为“觉悟的样子”）。
   caption_original: ▲配布された“ケルディオ”はLv15、おや名：しょこたん、IDNo：06232、プレシャスボール入りでした。（画像は“かくごのすがた”）
@@ -126,7 +126,7 @@ parallel_items:
 - original: 本作はコーエーテクモゲームスの人気シミュレーションゲーム『信長の野望』シリーズとのコラボ作品で、ブショー（いわゆる武将）リーダーとなり相性のいいポケモンと一緒に国盗り合戦をしながらエピソードを進めるゲームです。
   translation: 本作是与光荣特库摩旗下人气模拟游戏《信长之野望》系列的联动作品，玩家扮演武将领袖，与契合的宝可梦并肩征战乱世、推进各篇剧情。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/004.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/004.webp
   alt: 《宝可梦+信长的野望》标题画面（左）与两张实机画面（右）
   caption: ▲《宝可梦+信长的野望》标题画面（左）与实机画面（右，上下并排两张，节选自当时报道）。
   caption_original: ▲『ポケモン＋ノブナガの野望』タイトル画面（向かって左）。ゲーム中の画面（向かって右、上下に2枚並べています。※当時の記事より抜粋）。
@@ -143,7 +143,7 @@ parallel_items:
 - original: 5月になると、夏の映画で幻のポケモン“メロエッタ”がスクリーンから配信されることが発表されます。
   translation: 进入5月，官方宣布暑期电影将通过影院银幕配发幻之宝可梦“美洛耶塔”。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/005.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/005.webp
   alt: 影院配发的“美洛耶塔”游戏界面，等级15、初训家名电影院、贵重球装
   caption: ▲配发的“美洛耶塔”为Lv15、初训家名：电影院、IDNo：07142，装在贵重球中。
   caption_original: ▲配布された“メロエッタ”はLv15、おや名：えいがかん、IDNo：07142、プレシャスボール入りです。
@@ -167,7 +167,7 @@ parallel_items:
 - original: 前述のとおり、2年後のイッシュ地方のストーリーが描かれており、前作からリンクする出来事が多く紡がれています。
   translation: 如前所述，本作讲述两年后的合众地区故事，编织了大量与前作紧密呼应的情节。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/007.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/007.webp
   alt: 《宝可梦 黑2·白2》三张实机画面拼图，含作者亲手遭遇的异色酋雷姆
   caption: ▲《黑2·白2》游戏画面（并排3张）。我从《白2》开玩，竟亲手刷出异色“酋雷姆”，差点激动晕过去……毫不犹豫扔出大师球收服。
   caption_original: ▲『ブラック2・ホワイト2』ゲーム画面（3枚並べています）。私は『ホワイト2』ではじめたのですが、“キュレム”の色違いを自引きしてしまい卒倒しそうになりました……迷わずマスターボールを投げて捕獲。
@@ -189,7 +189,7 @@ parallel_items:
 - original: 捕まえたポケモンはドリームボールに入っており、とくせいが“隠れ特性（夢特性）”で『ブラック2・ホワイト2』へと送ることができます。
   translation: 捕获的宝可梦均装在梦境球中、拥有“隐藏特性（梦特性）”，并可传送至《黑2·白2》。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/009.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/009.webp
   alt: 《宝可梦AR搜寻器》四张游戏实机画面拼图
   caption: ▲《宝可梦AR搜寻器》游戏画面（并排4张，节选自当时报道）。
   caption_original: ▲『ポケモンARサーチャー』ゲーム画面（4枚並べています ※当時の記事より抜粋）。
@@ -213,7 +213,7 @@ parallel_items:
 - original: このタイトルは、昨年（2011年）より配信された『ポケモン立体図鑑BW』の機能をパワーアップした完全版として配信され、『ブラック2・ホワイト2』までのポケモン649匹が収録されています。
   translation: 本作是前一年（2011年）推出的《宝可梦立体图鉴BW》的功能强化完全版，收录了截至《黑2·白2》的全部649只宝可梦。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/011.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/011.webp
   alt: 《宝可梦全国图鉴专业版》两张游戏画面拼图
   caption: ▲《宝可梦全国图鉴专业版》游戏画面（并排2张，节选自当时报道），还能用拍摄的照片制作专属图鉴。
   caption_original: ▲『ポケモン全国図鑑Pro』ゲーム画面（2枚並べています※当時の記事より抜粋）。写した写真でオリジナルの図鑑にすることもできました。
@@ -247,7 +247,7 @@ parallel_items:
 - original: “ゲノセクト”は3億年前のカセキをプラズマ団が復元して改造したポケモンという紹介でした。
   translation: 官方介绍称，“盖诺赛克特”是由等离子队将3亿年前的化石复原并改造而成的宝可梦。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/013.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/013.webp
   alt: Wi-Fi配发的“盖诺赛克特”游戏画面，等级50、初训家名等离子队、贵重球装
   caption: ▲当时配发的“盖诺赛克特”为Lv.50、初训家名：等离子队、IDNo：08112，装在贵重球中。
   caption_original: ▲このとき配布された“ゲノセクト”はLv.50、おや名：プラズマ、IDNo：08112、プレシャスボール入りです。
@@ -273,7 +273,7 @@ parallel_items:
 - original: 12月8日。家庭用据え置きゲーム機“Wii”の後継機となる“Wii U”が発売。日本に先駆け北米では11月18日に販売されており、メキシコやブラジルなどで順次発売されてからのリリースでした。
   translation: 12月8日，家用主机“Wii”的继任机“Wii U”在日本发售。此前它已于11月18日在北美率先上市，并陆续登陆墨西哥、巴西等地。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/015.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/015.webp
   alt: Wii U主机与Wii U GamePad手柄实拍
   caption: ▲“Wii U”主机与“Wii U GamePad”。从包装上看，总觉得Gamepad更像主机本身。
   caption_original: ▲“Wii U”本体と“Wii U GamePad”。パッケージにもあるように、ゲームパットが本体のように思えます。
@@ -300,7 +300,7 @@ parallel_items:
 - original: さらに、これまでとあきらかに違う“3DS”での立体的なバトルシーンやポケモンジムへとシーンが切り替わっていき、そして最後には……伝説のポケモンと思われる2匹のポケモンの姿（のちに“イベルタル”と“ゼルネアス”と判明）が……。
   translation: 随后画面切换至与以往截然不同的“3DS”立体对战场景与宝可梦道馆，最后现身的……正是两只看似传说宝可梦的身影（后来揭晓为“伊裴尔塔尔”与“哲尔尼亚斯”）……
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/016.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/016.webp
   alt: Pokémon Direct 2013.1.8直面会画面截图拼图
   caption: ▲“Pokémon Direct 2013.1.8”截图（节选自当时报道）。
   caption_original: ▲“Pokémon Direct 2013.1.8”キャプチャー画像。※当時の記事より抜粋
@@ -313,7 +313,7 @@ parallel_items:
 - original: つづく2月15日にはイーブイの新たな進化系“ニンフィア”が発表され、“？？？タイプ”とタイプが伏せられており、“フェアリータイプ”が登場することを知らないファンのあいだでは、いろいろな憶測が飛び交いました。
   translation: 紧接着2月15日，伊布的新进化形“仙子伊布”正式公布，但属性栏标为“？？？属性”；当时还不知道“妖精属性”即将登场的粉丝们纷纷展开热议。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/017.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/017.webp
   alt: 当时首次公开的仙子伊布官方插画
   caption: ▲当时公开的仙子伊布图片（节选自当时报道）。
   caption_original: ▲公開されたニンフィアの画像。※当時の記事より抜粋
@@ -330,7 +330,7 @@ parallel_items:
 - original: 本作は、シンプル操作で群がるおもちゃのポケモンを蹴散らしながら気持ちよくステージを進むアクションゲーム『ポケモンスクランブル』シリーズの最新作で、『ブラック2・ホワイト２』までの649種類のおもちゃのポケモンが登場。
   translation: 本作是操作简洁、横扫成群玩具宝可梦爽快闯关的动作游戏《宝可梦乱战》系列最新作，收录截至《黑2·白2》的649种玩具宝可梦。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/018.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/018.webp
   alt: 《宝可梦乱战U》四张实机画面拼图
   caption: ▲《宝可梦乱战U》游戏画面（并排4张，节选自当时报道）。
   caption_original: ▲『ポケモンスクランブルU』ゲーム画面（4枚並べています）。※当時の記事より抜粋
@@ -345,7 +345,7 @@ parallel_items:
 - original: のちにカロス地方のモチーフはフランスだということが明言されますが、このとき紹介された“ミアレシティ”のイメージイラストはパリの街並みを連想させ、フランスがモデルだろうと多くの人が予想しました。
   translation: 虽然卡洛斯地区以法国为原型是后来才正式明言的，但当时公布的“密阿雷市”概念图令人一眼联想到巴黎街景，许多人都猜到了原型正是法国。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/019.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/019.webp
   alt: 2013年公布的卡洛斯地区密阿雷市概念插画
   caption: ▲当时公开的“密阿雷市”概念插画。
   caption_original: ▲当時公開された“ミアレシティ”のイメージイラスト。
@@ -398,7 +398,7 @@ parallel_items:
 - original: 8月25日。ポケモンセンター限定で“ニンテンドー3DSLL ピカチュウイエロー”が、全額前金制での予約を開始。
   translation: 8月25日，宝可梦中心限定的“任天堂3DS LL 皮卡丘黄”开启全额预付款预约。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/022.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/022.webp
   alt: 任天堂3DS LL皮卡丘黄限定主机实拍
   caption: ▲我在预约首日就顺利订到并购入了“任天堂3DS LL 皮卡丘黄”。
   caption_original: ▲“ニンテンドー3DSLL ピカチュウイエロー”は予約受付開始日に予約できて購入しました。
@@ -424,7 +424,7 @@ parallel_items:
 - original: 新しく“3DS”へとプラットフォームを移し、初の世界同時発売、そして数々の新要素が生まれたタイトルです。
   translation: 本作全新移师“3DS”平台，实现了首次全球同步发售，并催生了众多崭新要素。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/024.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/024.webp
   alt: 《宝可梦 X》与《宝可梦 Y》双版本标题画面拼图
   caption: ▲《X·Y》标题画面（并排2张）。
   caption_original: ▲『X・Y』タイトル画面（2枚並べています）
@@ -437,7 +437,7 @@ parallel_items:
 - original: このとき、6文字で命名されたポケモンは“マフォクシー”、“ファイアロー”、“フラージェス”、“ニャオニクス”、“ディアンシー”、“ボルケニオン”の6匹です。
   translation: 当时率先用满6个字符命名的宝可梦，共有“妖火红狐”“烈箭鹰”“花洁夫人”“超能妙喵”“蒂安希”“波尔凯尼恩”这6只。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/025.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/025.webp
   alt: 《宝可梦 X·Y》两张实机冒险与对战画面拼图
   caption: ▲《X·Y》游戏画面（并排2张）。
   caption_original: ▲『X・Y』ゲーム画面（2枚並べています）
@@ -450,7 +450,7 @@ parallel_items:
 - original: この年の締めくくりとなる、12月25日。前述した、“3DS”ダウンロード専用ポケモンユーティリティ系ソフト『ポケモンバンク』（および『ポケムーバー』）の配信が開始されました。（現在、新規ダウンロードの配信サービスは終了しています）
   translation: 为这一年收尾的12月25日，前述“3DS”下载专用宝可梦工具软件《宝可梦虚拟银行》（以及《宝可梦虚拟传送》）正式上线（目前已停止新用户下载）。
 - type: image
-  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/026.jpg
+  image: /assets/img/interviews/2026-07-17-dengeki-30th-ep14-2012-2013-b2w2-xy/026.webp
   alt: 《宝可梦虚拟银行》标题画面
   caption: ▲《宝可梦虚拟银行》标题画面。
   caption_original: ▲『ポケモンバンク』タイトル画面。

@@ -50,7 +50,7 @@ parallel_items:
   original: 私なら、『ポケモン』をもっと良くできる。
   translation: 换作是我，能让《宝可梦》变得更出色。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-km/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-km/img-01.webp
   alt: K.M. 坐在浅色木会议桌前，右手托腮面带微笑接受采访，桌上摆着皮卡丘与火斑喵的小玩偶
   caption: 在会议室谈及跳槽加入 GAME FREAK 与追求渲染表现的契机
 - type: text
@@ -70,7 +70,7 @@ parallel_items:
   original: 5年後のゲームフリークを、つくっています。
   translation: 我们正在打造五年后的 GAME FREAK。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-km/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-km/img-02.webp
   alt: K.M. 在简洁明亮的办公室内注视着面前的银色笔记本电脑屏幕，神情专注地思考研发课题
   caption: 专注思考面向五年后的研发部技术路线规划
 - type: text
@@ -90,7 +90,7 @@ parallel_items:
   original: 発展途上の環境を楽しみ、みずから変えていく。
   translation: 享受发展中的环境，并亲手去改变它。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-km/img-03.jpg
+  src: /assets/img/interviews/gamefreak-recruit-km/img-03.webp
   alt: K.M. 坐在会议桌前，双手各举起一只皮卡丘和火斑喵小玩偶端详，面露欣喜笑容
   caption: 端详皮卡丘与火斑喵玩偶，畅想借助新技术实现与宝可梦鲜活互动的未来
 - type: text

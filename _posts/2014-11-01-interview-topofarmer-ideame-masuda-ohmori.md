@@ -14,7 +14,7 @@ date: 2014-11-01 10:00:00 +0900
 era: '2013'
 original_lang: es
 interviewee: 增田顺一、大森滋
-hero_image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_10_2014-10-31-11.46.42_lzn-700x466.jpg
+hero_image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_10_2014-10-31-11.46.42_lzn-700x466.webp
 source:
   title: 增田顺一与大森滋与iDÉAME的孩子们
   url: https://www.topofarmer.com/2014/11/01/cronica-ideame-kids-con-junichi-masuda-y-shigeru-ohmori/
@@ -28,7 +28,7 @@ parallel_items:
   original: 'Crónica: iDÉAME Kids con Junichi Masuda y Shigeru Ohmori en Barcelona'
   translation: 现场报道：增田顺一与大森滋在巴塞罗那的 iDÉAME Kids 活动
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_01_2014-10-31-12.31.35_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_01_2014-10-31-12.31.35_lzn-700x466.webp
   alt: 活动现场前排一只巨大的皮卡丘纸质遮阳帽挡住镜头中央，背景昏暗处隐约可见增田顺一与大森滋坐在讲台桌后
   caption: 前排高举的皮卡丘纸质遮阳帽几乎挡住整个画面，背景桌后隐约可见增田顺一与大森滋。
 - original: WHO’S THAT POKEMÓN?
@@ -38,7 +38,7 @@ parallel_items:
   alt: Topofarmer 记者所穿红色宝可梦主题T恤的方形缩略图
   hidden: true
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/001.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/001.webp
   alt: Topofarmer 记者身穿的红色宝可梦主题T恤，胸前印有精灵球、关都徽章花环及“MASTER”“EVOLVE OR DIE”“96”字样
   caption: 记者当日穿去报道活动的红色宝可梦主题T恤。
 - original: 'Este fin de semana es el XX’avo Salón del Mangui Manga en BCN. Para esta 20º cumpleaños se han elegido unos protagonistas muy conocidos: los Pokémon. Y dentro de los eventos de promoción de Rubí Omega y Zafiro Alfa hay una serie de actividades dentro y fuera del salón. Y unos invitados muy especiales: Junichi Masuda y Shigeru Ohmori ¡en persona! La mañana del 31 en un privado  céntrico colegio de la capital estos respondieron algunas preguntas preparadas por los alumnos.'
@@ -48,7 +48,7 @@ parallel_items:
 - original: Poco antes de las 10:30 aparecía la comitiva del equipo de Nintendo al completo, discretamente, y les presentaban al personal del colegio Lestonnac en el interior.
   translation: 10 点 30 分前不久，任天堂随行团队全员低调现身，在室内由校方引荐给莱斯托纳克学校（Colegio Lestonnac）的教职人员。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_03_2014-10-31-10.23.03_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_03_2014-10-31-10.23.03_lzn-700x466.webp
   alt: 增田顺一（中）与大森滋（右）抵达莱斯托纳克学校，在橙色“CASTANYADA”栗子节展板前与校方人员及装扮成“栗子婆婆”的女士交谈
   caption: 增田顺一与大森滋抵达莱斯托纳克学校，在加泰罗尼亚栗子节（Castanyada）展板前听取校方人员介绍。
 - original: Duru Duru Duru. Moshi moshi? Duru? Uguu! Valors!
@@ -56,7 +56,7 @@ parallel_items:
 - original: Mientras los presentaban me dieron la acreditación de «visitante» (quedarme atrapado en un instituto/cole de primaria es peligroso y es una pesadilla que a veces tengo) y me condujeron a una sala para encuentros informales, reuniones, etc… que tiene el colegio Lestonnac.
   translation: 在引荐寒暄的同时，校方发给我一张“访客”证（被困在中学或小学里挺危险的，我偶尔还真会做这种噩梦），随后带我走进莱斯托纳克学校的一间非正式会客与会议室。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_04_2014-10-31-10.30.02_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_04_2014-10-31-10.30.02_lzn-700x466.webp
   alt: 莱斯托纳克学校非正式会客室内部，墙上挂有“LESTONNAC de TROBADA”标牌，室内设有木质楼梯及摆有茶点的彩桌
   caption: 莱斯托纳克学校用于非正式会谈与茶歇的会客室。
 - original: '¡Comida y asiento! 😀 Para los invitados D:'
@@ -64,7 +64,7 @@ parallel_items:
 - original: Para llenar un poco el rato hasta el evento  y apartarlos un poco de la entrada Masuda y Ohmori fueron conducidos a esta sala. Les presentaron la figura «típica» de «la castanyera» y les dieron a probar unos panellets.
   translation: 为了在活动开场前打发一会儿时间，也让两人暂避入口处的人流，增田和大森被请进了这间会客室。校方向他们介绍了加泰罗尼亚传统节日形象“栗子婆婆”（la castanyera），还请他们品尝了当地传统松子杏仁点心“帕内莱特”（panellets）。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_05_2014-10-31-10.34.04-525x700.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_05_2014-10-31-10.34.04-525x700.webp
   alt: 增田顺一（中，正面）与大森滋（左，背影）在红色立柱旁，由装扮成加泰罗尼亚“栗子婆婆”的女士捧盘奉上传统点心帕内莱特
   caption: “栗子婆婆”向增田顺一与大森滋奉上加泰罗尼亚传统点心帕内莱特（panellets）。
 - original: «Oye Shigeru, se me acaban de ocurrir unas ideas para pokemóns»
@@ -74,7 +74,7 @@ parallel_items:
 - original: El evento tuvo lugar en la sala de Actos de Lestonnac. Bonita, grande. La prensa y bachillerato al fondo gallinero. Por que claro, es iDeame Kids y el público que iba a copar las localidades eran niños de 4º de primaria.
   translation: 活动在莱斯托纳克学校的礼堂举行，场地宽敞漂亮。媒体记者与高中生被安排在后排角落，毕竟这是 iDÉAME Kids，坐满全场主座位的自然是小学四年级的孩子们。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_06_2014-10-31-10.45.26_lzn-525x700.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_06_2014-10-31-10.45.26_lzn-525x700.webp
   alt: 活动开场前的莱斯托纳克学校礼堂，暗红色座椅排列整齐，舞台上方悬挂两台投影仪，银幕显示增田顺一与大森滋的名字及《宝可梦 欧米伽红宝石·阿尔法蓝宝石》画面
   caption: 开场前的莱斯托纳克学校礼堂，大银幕已打出增田顺一与大森滋的欢迎画面。
 - original: Más cómodo, más amplio y con más proyectores que vuestras casas.
@@ -82,7 +82,7 @@ parallel_items:
 - original: Después de llenar el auditorio con un montoncito de gente pequeña y alegre enanos de circo hobbits enanos gnomos empezó el evento. Una presentación iba mostrando las preguntas que los alumnos habían preparado de antemano y Ohmori y/o Shigeru las respondían.
   translation: 等礼堂坐满一群兴高采烈的小家伙（马戏团小矮人、霍比特人、矮人、侏儒）之后，活动正式开场。大银幕上的幻灯片依次展示学生们事先准备的问题，由增田和大森轮流作答。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_07_2014-10-31-11.13.42_lzn-700x467.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_07_2014-10-31-11.13.42_lzn-700x467.webp
   alt: 从礼堂后排拍摄的舞台全景：主持人持话筒立于左侧，大森滋（中）与增田顺一（右）并肩站立，左侧竖有蓝色“COL·LEGI LESTONNAC”校旗
   caption: 活动开场时，大森滋（中）与增田顺一（右）在主持人陪同下登台面向满场学生。
 - original: Foto patrocinada por los autores de Song 2y Motorola MotoG
@@ -246,7 +246,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_08_250px-255Torchic.png
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_08_250px-255Torchic.webp
   alt: 火稚鸡（Torchic）官方立绘
   caption: 火稚鸡（Torchic）官方立绘。
 - original: Cuando salió Rubí y Zafiro éste era uno de los tres iniciales. Al ver ese pollito tipo fuego nos es familiar, en todos los países. Además salía en la introducción de X/Y.
@@ -258,7 +258,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_09_250px-383Groudon.png
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_09_250px-383Groudon.webp
   alt: 固拉多（Groudon）官方立绘
   caption: 固拉多（Groudon）官方立绘。
 - original: A mi me gustan los Pokémon chulos e imponentes. Este ya tiene 12 años, pero en Omega Rubí y Alfa Zafiro se podrá ver su verdadera forma forma mediante la regresión primigenia (a.k.a la preevolución supongo)
@@ -272,11 +272,11 @@ parallel_items:
 - original: (Shigeru, y más tarde cuatro estudiantes del centro suben al escenario)
   translation: （大森滋率先登台，随后四名该校学生也走上舞台）
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_10_2014-10-31-11.46.42_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_10_2014-10-31-11.46.42_lzn-700x466.webp
   alt: 莱斯托纳克学校礼堂舞台现场：大森滋背对观众在白色画板上现场手绘固拉多，增田顺一抱臂微笑观摩，大银幕投影着请主创手绘宝可梦的提问
   caption: 互动环节中，大森滋在舞台画板上现场手绘固拉多，增田顺一在一旁含笑观摩。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_11_2014-10-31-12.25.18_lzn-700x536.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_11_2014-10-31-12.25.18_lzn-700x536.webp
   alt: 活动现场画纸全景：中上方为大森滋亲绘的固拉多线稿及日英双语签名，中下方为增田顺一用蓝笔画的皮卡丘头像与音符签名，四周为学生们绘制的皮卡丘等宝可梦画作
   caption: 舞台画纸全貌：大森滋手绘的固拉多（中上）、增田顺一绘制的皮卡丘与签名（中下）以及学生们的现场画作。
 - original: El Groudon de Shigeru, la firma de Masuda y el resto de dibujos
@@ -312,7 +312,7 @@ parallel_items:
 - original: Mención especial al Pikachu Kawaii
   translation: 特别表扬这只超可爱的皮卡丘
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_16_2014-10-31-12.25.44_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_16_2014-10-31-12.25.44_lzn-700x466.webp
   alt: 增田顺一在画纸上用蓝笔手绘的皮卡丘头像及带有音符与星星装饰的“MASUDA”签名特写
   caption: 增田顺一现场手绘的可爱皮卡丘头像及带音符的专属签名特写。
 summary: "2014年巴塞罗那国际漫画展期间，GAME FREAK 的增田顺一与大森滋在莱斯托纳克学校（Colegio Lestonnac）的 iDÉAME Kids 活动上，面向小学四年级学生与高中生回答提问。两人介绍了童年经历与开发分工，指出团队包含程序员、作曲家、策划、美术设计师四类岗位。增田顺一阐述了《宝可梦 X·Y》以 X、Y 轴象征不同观点与交集、全球七语同步发售及约 500 人参与制作的背景，提及《宝可梦 欧米伽红宝石·阿尔法蓝宝石》同样支持七种语言，并介绍了火稚鸡作为《宝可梦 红宝石·蓝宝石》最初伙伴之一且亮相《宝可梦 X·Y》开场以及皮卡丘、固拉多全球通用译名的故事；大森滋则谈及合理控制游戏时间，介绍诞生 12 年的固拉多将在《宝可梦 欧米伽红宝石·阿尔法蓝宝石》中借原始回归展现真姿，并在舞台现场手绘固拉多与孩子们互动签名。"

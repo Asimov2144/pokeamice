@@ -18,7 +18,7 @@ source_kind: official_corporate_topic
 interview_id: PKMN-1073
 organization: 株式会社宝可梦 / 株式会社 S'UIMIN / 株式会社 SELECT BUTTON
 author: 株式会社宝可梦 企业官网编辑部
-hero_image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/000.jpg
+hero_image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/000.webp
 translator: PokeAmice（DeepSeek 初译）
 original_lang: ja
 translation_lang: zh-CN
@@ -47,7 +47,7 @@ topics:
 - 数字与科技
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/000.jpg
+  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/000.webp
   alt: 《Pokémon Sleep》真人宣传剧照：一位年轻人在晨光中趴在床上，面带微笑望向身旁入睡的皮卡丘毛绒玩偶
 - type: heading
   level: 2
@@ -72,7 +72,7 @@ parallel_items:
 - original: 育て屋さん：ゲーム『ポケットモンスター』シリーズでポケモンを預かってレベルを上げてくれる施設
   translation: 培育屋：在《宝可梦》系列游戏中寄放宝可梦以提升等级的设施
 - type: image
-  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/001.jpg
+  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/001.webp
   alt: 《Pokémon Sleep》游戏循环示意图：白天培育卡比兽、夜晚测量睡眠、清晨观察宝可梦睡姿
 - original: 検討を重ねた末、動画は二度寝につながり、寝起きには向かないことがわかり、ポケモンの寝顔を撮影して収集する形になりました。
   translation: 经过反复探讨，我们发现看视频容易让人睡回笼觉，并不适合刚睡醒时体验，最终改成了拍摄并收集宝可梦睡姿的形式。
@@ -103,7 +103,7 @@ parallel_items:
 - original: さらに、8言語にローカライズするため、世界中の人たちが共通のポケモンの世界観を楽しめる工夫を凝らしています。
   translation: 此外，为适配8种语言的本地化，我们也花了不少心思，让世界各地的玩家都能共享同一份宝可梦世界观。
 - type: image
-  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/002.jpg
+  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/002.webp
   alt: 六种宝可梦睡姿展示图：皮卡丘蜷缩睡、雷丘尾巴接地睡、喷火龙抱臂睡、铁甲蛹变硬睡、卡拉卡拉骨头枕睡与百变怪原样睡
   caption: "为从未有人见过的宝可梦睡姿构思名称并加以翻译，需要独创性与创造力"
   caption_original: "まだ誰も見たことのない寝顔のネーミングを考えて翻訳する作業には、独創性や創造性が求められる"
@@ -127,7 +127,7 @@ parallel_items:
 - original: このような設計には、良い睡眠によってより多様なポケモンが集まる仕組みにすることで、睡眠を楽しみ、良い睡眠のリズムをつかむお手伝いをしたいという想いが込められています。
   translation: 这样的设计寄托着我们的心意：借由良好睡眠吸引更多样的宝可梦，帮助大家享受睡眠、养成规律作息。
 - type: image
-  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/003.jpg
+  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/003.webp
   alt: 《Pokémon Sleep》真人宣传剧照：暖色夜灯下，一位女性在被窝中安睡，身旁被面上蜷睡着一只喵喵与几枚金币
 - original: 『Pokémon Sleep』を使うと、朝起きるたびに、ポケモンがどんな睡眠を取っているのか、どんな寝顔なのか、さまざまな姿に遭遇することができます。もしかすると、すでに夢の中でもポケモンに出会っているのかもしれません。
   translation: 使用《Pokémon Sleep》，每天清晨醒来，都能邂逅宝可梦各式各样的睡眠方式与睡姿。说不定，你早已在梦中与宝可梦相遇了。
@@ -135,7 +135,7 @@ parallel_items:
   translation: 官方网站《Pokémon Sleep》
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/004.jpg
+  image: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/004.webp
   alt: 《Pokémon Sleep》官方标志：蓝白字样上方趴着一只熟睡的卡比兽
   hidden: true
 ---

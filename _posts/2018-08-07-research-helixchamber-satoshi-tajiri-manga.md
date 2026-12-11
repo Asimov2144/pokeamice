@@ -19,13 +19,13 @@ categories:
 - research-archives
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_01_DgOpSuJX4AAn9Hp.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_01_DgOpSuJX4AAn9Hp.webp
   alt: 小学馆《田尻智：创造宝可梦的男人》漫画内页画格（画格B）：展示GAME FREAK内部《POCKET MONSTERS》角色人气投票表、结果公布单与多张宝可梦参选点阵表
   caption: 小学馆学习漫画《田尻智：创造宝可梦的男人》中展示的 GAME FREAK 内部人气投票单与参选点阵表（画格 B）
 - original: On May 17th, 2018, Game Freak designer James Turner (the creator of Pokémon like Vanillite, Golurk, and Poipole) tweeted pictures of a few excerpts from the then-recently published manga about Satoshi Tajiri’s life and the creation of Game Freak. Interestingly enough, despite claims from the developers that most of the documentation about the first two Pokémon games either never existed or was lost to time, one of the panels in this manga contains a look at an internal poll during development. Our curiosity piqued, the Helix Chamber team – made up of translators, coders, people who know random trivia about the franchise, nerds, magnification wizards, you name it – gathered together, obtained a copy of the manga, scanned everything, and were able to unearth quite a lot of information.
   translation: 2018年5月17日，GAME FREAK 设计师詹姆斯·特纳（James Turner，曾设计迷你冰、泥偶巨人、毒贝比等宝可梦）在推特上晒出了几张当时刚出版、讲述田尻智生平与 GAME FREAK 创立历程的传记漫画节选图。耐人寻味的是，尽管开发者们曾声称关于最初两款《宝可梦》游戏的大部分资料要么从未留存、要么早已散佚，这部漫画的其中一格却赫然展示了开发期间的一次内部投票。这勾起了我们的好奇心，于是 Helix Chamber 团队——集结了译者、程序员、熟知系列冷知识的考据党、极客、图像放大高手等各路同好——齐心协力入手了一本漫画，将全书扫描下来，并从中发掘出相当可观的珍贵信息。
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_02_tajiri5.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_02_tajiri5.webp
   alt: 小学馆传记漫画第122至123页跨页扫描图，红框标出画格A（员工围观参选宝可梦墙热烈讨论）与画格B（内部人气投票文件），上方绘有椰蛋树、吉利蛋、皮皮前三名点阵及存档上限由30只扩充至240只的说明，左下角为杉森建作画场景
   caption: 小学馆学习漫画《田尻智：创造宝可梦的男人》第122—123页跨页（红框标出画格 A 与画格 B）
 - original: At first glance, this is a chart with a few things that aren’t found in the first Pokémon games (B), and a bunch of mysterious, warped monsters peering out from a skewed grid in the bottom panel (A). Along with the Pokémon charts, there’s also a table with votes and a results sheet (B). All three of these documents were made for one of the several popularity polls (人気投票) that Game Freak held periodically in order to rate their Pokémon designs and help decide which monsters would be in the final game.
@@ -39,7 +39,7 @@ parallel_items:
 - original: On the left side of panel B, we can see a page titled “Popularity Poll Results Announcement” (人気投票結果発表);  this piece of paper covering up the grid is the internal poll results, listing the winners and the number of votes that each one got. We’ve also been able to guess the top 31 by cross-referencing the material, albeit restoring the exact 11-20 order is not possible, unfortunately.
   translation: 在画格 B 的左侧，可以看到一张题为“人气投票结果公布”的纸页；这张压在网格上的文件正是内部投票结果单，列出了上榜宝可梦及各自得票数。通过交叉比对资料，我们还推测出了前31名阵容，只是遗憾的是，第11至20名的确切排位已无法复原。
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_03_02_poll_results_translate-700x506.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_03_02_poll_results_translate-700x506.webp
   alt: Helix Chamber制作的1992年内部人气投票英文译注复原图：左侧还原田尻智、杉森建、富泽昭仁、增田顺一、森本茂树与藤原基史等人的投票明细，右侧译注前31名结果公布单
   caption: Helix Chamber 复原并译注的内部人气投票明细表（左）与前 31 名结果公布单（右）
 - original: Even on the surface level, this manga is a revealing look inside the development of Game Freak’s hit franchise.
@@ -51,7 +51,7 @@ parallel_items:
 - original: Here’s what we’ve got out of the four panels used for the internal poll, complete with a thorough restoration of panel A. Please note that in the actual manga, these images are super small and warped, We’re talking less than 5cm for every table.
   translation: 以下是我们从用于内部投票的四张图表中整理出的内容，并附有对画格 A 的彻底复原。请注意，在漫画原书中，这些图像都非常微小且严重变形，每张表格的实际尺寸还不到 5 厘米。
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_04_03_pokemon_chart_dec2018-700x306.png
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_04_03_pokemon_chart_dec2018-700x306.webp
   alt: Helix Chamber整理的四张内部人气投票参选点阵表完整彩色编码复原总图，以黑色标示原扫描图、灰色标示叠加最终版点阵、青色标示推测补位，下方附编号可信度图例
   caption: 四张内部人气投票参选点阵表（区块 1—4）的彩色编码复原总图
 - original: (A full hi-res raw restoration of the tables is available for download here )
@@ -122,7 +122,7 @@ parallel_items:
   alt: 区块1参选表被严重遮挡的局部扫描：废案宝可梦欧米茄仅露出底部脚爪与划掉画格的斜线
   caption: No. B 废案“欧米茄”在参选表中的残缺局部（被划掉）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_10_Omega-235x300.png
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_10_Omega-235x300.webp
   alt: 2018年底公开的废案宝可梦欧米茄（Omega）完整机械怪兽造型点阵图，下方标注编号20与21
   caption: 2018 年底公开的废案宝可梦“欧米茄”完整点阵图
 - original: An unused Pokémon; revealed in late 2018 and it’s crossed off with an X. Check out our Lost Pokémon page for more.
@@ -132,7 +132,7 @@ parallel_items:
   original: No. 29 ゴースト GHOST - GASTLY NOT RANKED.
   translation: No. 29 ゴースト（GHOST）— 鬼斯（未入榜）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_11_mqx76zxdvhm9oqqzg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_11_mqx76zxdvhm9oqqzg.webp
   alt: 区块1参选表局部扫描：编号29的鬼斯早期点阵图，烟雾之中隐约可见嘴巴，底部标注早期名称Ghost
   caption: No. 29 鬼斯（早期标注 Ghost，可见嘴巴，未入榜）
 - original: It’s a bit difficult to make out, but Gastly does have a mouth here. Has Haunter’s Japanese name, ゴースト “Ghost” , while surprisingly in the 1990 Capsule Monsters pitch it used to be called  ゴース “Ghos”, which ended up being its final Japanese name.
@@ -172,7 +172,7 @@ parallel_items:
   original: No. C ギャオーン /  ギャース GYAOON /  GYARTH - NOT RANKED.
   translation: No. C ギャオーン（原名ギャース，GYAOON／GYARTH）— 嘎奥恩（未入榜）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_15_mwz6a56ha0f7479zg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_15_mwz6a56ha0f7479zg.webp
   alt: 区块1参选表局部扫描：废案怪兽型宝可梦嘎奥恩（Gyaoon）张口咆哮的点阵图，底部原名中间有划掉涂改痕迹
   caption: No. C 废案“嘎奥恩”（Gyaoon，原名经涂改，未入榜）
 - original: Gyaoon is interesting. Its name is the onomatopoeia for Godzilla’s roar, and it has elements that later would be incorporated into strong, kaiju-like Pokémon such as Tyranitar, Charizard, and even Feraligatr. Although sporting a fairly different design, it can be identified with No.1 on the Capumon sprite sheet mainly because of its open mouth and pose. It might even share some pixels in the head/mouth region with its former sprite. In the poll, they scratched out the ース” (a)su ” in its name, which means its name was Gyaasu or “Gyarth” at some point. It was likely cut for not being very distinct, although it lives on through the Pokémon that inherited its design elements. Its number is too blurry to identify or even guess, and it’s not featured in the final cry list. The new Game Informer document might have revealed its original placement to be 16, thus revealing its cry. Check out our Lost Pokémon page for more.
@@ -212,7 +212,7 @@ parallel_items:
   original: No. 13 ベロリンガ BERORINGA - LICKITUNG CIRCLED.
   translation: No. 13 ベロリンガ（BERORINGA）— 大舌头（被圈出）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_19_oauq5k0bcssolc3zg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_19_oauq5k0bcssolc3zg.webp
   alt: 区块1参选表局部扫描：编号13的大舌头点阵图，外围画有圆圈，右侧可见带圈数字2
   caption: No. 13 大舌头（标注 Beroringa，已圈出）
 - original: Its sprite is very similar to the final, but still shows some remnants of the original Capumon sprite‘s shading on the tail. Despite its usual nightmarish appearance, it placed 22 in the poll.
@@ -248,7 +248,7 @@ parallel_items:
   original: No. 40 ラッキー LUCKY - CHANSEY TOP 3.
   translation: No. 40 ラッキー（LUCKY）— 吉利蛋（前三名）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_22_id4uo2zql566qzuzg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_22_id4uo2zql566qzuzg.webp
   alt: 漫画前三名展示格中的编号40吉利蛋早期点阵图，在内部人气投票中位列第二
   caption: No. 40 吉利蛋（标注 Lucky，投票第 2 名）
 - original: Won 2nd place on the poll. Its sprite seems to be identical to the final, with the possible exceptions of the egg pouch’s shading as well as the arms’ shape.
@@ -392,7 +392,7 @@ parallel_items:
   original: No. 56 ディアー DEER - △ NEEDS IMPROVEMENT
   translation: No. 56 ディアー（DEER）— 废案鹿（△ 需要改进）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_34_961hxai9n4kjforzg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_34_961hxai9n4kjforzg.webp
   alt: 区块3参选表局部扫描：编号56的废案鹿形宝可梦Deer，四足长有分叉鹿角，右下角标有三角形待改进记号，右侧鹿角处有修改圈痕
   caption: No. 56 废案 Deer（标记 △ 待改进）
 - original: Deer was not long for this world, unfortunately. Elements may have gone into several Pokémon later though, some even surviving through decades of separation. Its final design and name might have changed if it had made it to the 190 cut. Seemingly, there’s already a fix proposed for one of its antlers on this sheet.
@@ -422,7 +422,7 @@ parallel_items:
   original: No. 59 ディグダ DIGUDA - DIGLETT ◎ PERFECT and CIRCLED.
   translation: No. 59 ディグダ（DIGUDA）— 地鼠（◎ 完美，并被圈出）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_37_ewsovig99zic7erzg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_37_ewsovig99zic7erzg.webp
   alt: 区块3参选表局部扫描：编号59的地鼠点阵图，外围画有大圆圈，右侧标有带圈排名31及双圆圈完美记号
   caption: No. 59 地鼠（标记 ◎ 完美，圈注第 31 名）
 - original: The last place winner of the top 31 and has a circle mark next to it. I guess somebody really liked it. Morimoto, you’re not fooling anybody.
@@ -444,7 +444,7 @@ parallel_items:
   original: No. 62 クロッキー CROCKY - △ NEEDS IMPROVEMENT
   translation: No. 62 クロッキー（CROCKY）— 废案鳄鱼（△ 需要改进）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_39_aabva7lsftqmf7xzg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_39_aabva7lsftqmf7xzg.webp
   alt: 区块3参选表局部扫描：编号62的废案鳄鱼Crocky，凸眼驼背且毛发凌乱，左侧手绘有双尖鳞片修改痕，右下角标有三角形记号
   caption: No. 62 废案 Crocky（手绘鳞片修改痕，标记 △ 待改进）
 - original: A bug-eyed, hunchbacked, bipedal crocodile with wild hair that says “Marty! We gotta go to 2015!”. We hope it returns someday. Its final design and name might’ve changed if it had made it to the 190 cut. A sharp double pointed scale has been physically drawn onto its sprite.
@@ -488,7 +488,7 @@ parallel_items:
   original: No. 68 ジャッグ JAGG - NOT RANKED.
   translation: No. 68 ジャッグ（JAGG）— 废案鲨鱼（未入榜）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_43_0pa448hde5e1ex7zg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_43_0pa448hde5e1ex7zg.webp
   alt: 区块3参选表局部扫描：编号68的废案鲨鱼宝可梦Jagg，形似哥布林鲨，大眼阔口并露出锯齿利齿
   caption: No. 68 废案 Jagg（哥布林鲨造型，未入榜）
 - original: Resembling something like a goblin shark with big eyes and incredibly sharp teeth, Jagg was designed in a style that seems fairly alien to Pokémon. We wouldn’t have a shark Pokémon for years after it was cut – and never one so ferocious as this. Its final design and name might’ve changed if it had made it to the 190 cut. It may have inspired Ikari and Manbo1 in the Gold and Silver prototypes. Its name might be a pun on “jagged” and  shark “シャーク”.
@@ -580,7 +580,7 @@ parallel_items:
   original: No. 78 ?? クラブ ???CRAB - KRABBY
   translation: No. 78 ?? クラブ（???CRAB）— 大钳蟹
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_51_mjrlps8gpmp6batzg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_51_mjrlps8gpmp6batzg.webp
   alt: 区块4参选表局部扫描：编号78的大体型早期大钳蟹点阵图，后被改作巨钳蟹点阵，底部名称模糊疑似Onicrab
   caption: No. 78 大钳蟹（早期大体型原型，疑似标注 Onicrab）
 - original: A much larger Krabby sprite than in the final, that was reworked into Kingler’s. Sadly, the name is a little too blurry to make out, but it may be called “Onikurabu” (Onicrab).
@@ -596,7 +596,7 @@ parallel_items:
   original: No. 81 バルンダ (A) BARUNDA (A) - CIRCLED.
   translation: No. 81 バルンダ (A)（BARUNDA (A)）— 巴伦达(A)（被圈出）
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_52_e55jrgg5n6dzy45zg.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_52_e55jrgg5n6dzy45zg.webp
   alt: 区块4参选表局部扫描：编号81的球状气球废案宝可梦Barunda(A)，圆球内部隐约有细小五官点阵，底部文字模糊
   caption: No. 81 废案 Barunda(A)（气球球体造型，已圈出）
 - original: An orb that looks a lot like a certain character from Kirby Star Allies. This one has been our personal fixation for a long time. It has a cry that survived in the final which is very similar to Poliwhirl and Ditto’s, so I really wanted to find out what this thing’s name was, but it’s just too blurry. This didn’t really stop us, though. Ranked 29 in the poll. Its final design and name might’ve changed if it had made it to the 190 cut, more so because it looks like they had two designs to choose from. if you’re interested to know how we matched the name with that design, be sure to read our identification process below.
@@ -610,7 +610,7 @@ parallel_items:
 - original: What’s notable is that Pokémon named in the voting documents are also circled in the sprite chart. As thus, we can assume that all circled Pokémon are present in the table and the results sheet, albeit some of their names are obscured. The circles were mostly edited out by the mangaka in the zoomed out picture, but we can still see traces of them around some of the designs.
   translation: 值得注意的是，凡在投票文档中出现的宝可梦，在点阵图表上也都被画上了圆圈。由此可以推断，所有被圈出的宝可梦均列在投票明细表与结果公布单上，只是部分名称被遮挡了。在远景画格里，漫画家虽将大部分圆圈修掉了，但部分造型周围仍留有蛛丝马迹。
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_53_Top31_1_deletion_proof-262x300.png
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_53_Top31_1_deletion_proof-262x300.webp
   alt: 四格数字比对图：对比画格B与画格A中编号59地鼠外围投票圆圈被抹除前后的差异，下方叠加图以橙色标出网格边线上残留的圆圈笔迹
   caption: 画格 A 与画格 B 中地鼠投票圆圈被抹除及残留痕迹的叠加比对图
 - original: 'taking both versions of the sprite sheet into consideration, we can see that the following Pokémon were circled: Magneton, Mankey, Seel, Diglett, Cactus, Tangela, Pinsir, Scyther, Voltorb, Grimer, Lickitung, Psyduck, Jynx, Articuno, Zapdos, the mysterious orb in question, and probably others which are obscured.'
@@ -618,13 +618,13 @@ parallel_items:
 - original: 'We can safely assume that all of the aforementioned Pokémon were voted for, and their names are present in the voting table and the results sheet. Pokémon whose names appear on the voting documents, but are heavily obscured or nowhere to be seen on the sprite chart, are as follows: Exeggutor, Chansey, Clefairy, Kadabra, “Sleeper” (Drowzee), “Maiko” (Nidoking), “Buu” (Magmar), Poliwag, Hitmonlee, Slowbro, Cubone, “Fungus” (Parasect), Ditto, Baririna (probably connected to Mr. Mime), Exeggcute (its name is mostly obscured but it’s the only one that has “ma” as a final kana). There’s one mysterious name, Barunda(A), in the results sheet.'
   translation: 我们可以放心推断，上述所有宝可梦均获得了选票，名字也都在投票表与结果单里。另一方面，名字出现在投票文件中、但在点阵图表上被严重遮挡或不见踪影的宝可梦有：椰蛋树、吉利蛋、皮皮、勇吉拉、“Sleeper”（催眠貘）、“Maiko”（尼多王）、“Buu”（鸭嘴火兽）、蚊香蝌蚪、飞腿郎、呆壳兽、卡拉卡拉、“Fungus”（派拉斯特）、百变怪、Baririna（可能与魔墙人偶相关），以及蛋蛋（名字大多被遮住，但它是唯一以“マ”［ma］结尾的宝可梦）。此外，结果单里还剩下一个神秘名字：Barunda(A)。
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_54_Top31_3_crossreference-700x672.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_54_Top31_3_crossreference-700x672.webp
   alt: 投票表（左）与四张参选点阵表（右）交叉核对着色图：粉色标出前三名，橙色标出第4至20名，青色标出第21至31名，绿色标出唯一余项Barunda
   caption: 投票表与参选点阵表的交叉核对着色图（绿色为唯一余项 Barunda）
 - original: 'Adding both of the above sets together, not counting the mysterious name and the orb Pokémon, gets us the total number of 30 Pokémon. There were a total of 31 Pokémon voted for in the popularity contest, so we’re left with a name and a design that don’t fit anywhere else – therefore it’s safe to assume that the round Pokémon was in fact named Barunda. To strengthen the argument that the orb and Barunda are the same monster, we point out the following: ⦁ Barunda seems to be a pun on balloons, and the orb Pokémon does look like one;'
   translation: 将以上两组相加（暂不计神秘名称与球体宝可梦），正好凑成30只宝可梦。而这次人气投票共有31只宝可梦得票，于是只剩下一个名字与一幅造型无处归属——由此足以断定，那只圆形宝可梦正是 Barunda。为进一步佐证球体宝可梦与 Barunda 实为同一物种，我们补充以下几点依据：· “Barunda”显然是气球（balloon）的谐音双关，而这只球体宝可梦的外形正像气球；
 - type: image
-  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_55_Top31_5_barunda-700x566.jpg
+  image: /assets/img/interviews/2018-08-07-research-helixchamber-satoshi-tajiri-manga/helix_tajiri_55_Top31_5_barunda-700x566.webp
   alt: 编号81底部模糊假名字距分析图：以橙色叠加假想字样并与编号65毛球字距对照，演示文字如何随投票圆圈一并被部分擦除
   caption: 编号 81 模糊假名字距与编号 65 毛球字距的叠加比对图
 - original: The name of the monster, however blurry, seems to be partly legible. The kana for “ba” バ and “n” ン seem to be in exact spots where they would be if the name was truly “Barunda”;

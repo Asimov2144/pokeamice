@@ -25,7 +25,7 @@ interviewee: 大森滋
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/001.jpg
+hero_image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/001.webp
 source:
   title: 『雨のちハレ女』大森滋インタビュー：『ポケモン』タイトルを作りながら、美少女ゲーム作ってました…ってどういうこと！？
   url: https://news.denfaminicogamer.jp/interview/261012a
@@ -62,7 +62,7 @@ parallel_items:
 - original: そんな今作のディレクター／プロデューサーを務めているのは、ゲームフリークの大森滋氏。
   translation: 担任本作总监兼制作人的，是GAME FREAK的大森滋。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/001.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/001.webp
   alt: 大森滋身穿印有《雨后晴女》吉祥物库莫林图案的浅蓝色短袖衬衫，双手交叠端坐于木桌前接受采访，桌旁摆着GAME FREAK透明标志立牌
   caption: 大森滋。仔细看的话，他的衬衫上印着《晴女》的吉祥物“库莫林”。
 - original: 大森氏は、長年ゲームフリークで『ポケットモンスター』シリーズの開発に携わり続け、近年の『ポケットモンスター ソード・シールド』や『ポケットモンスター スカーレット・バイオレット』などのディレクターも務めていた。まさに、「新時代のポケモンの担い手」と言えるクリエイターだ。
@@ -120,7 +120,7 @@ parallel_items:
   speaker: 大森滋
   translation: 对我自己来说，最初是抱着“想拓宽《宝可梦》广度”的想法，顺着这个方向又去想“那像《Pokémon Pokopia》这样的作品怎么样”……也就是说，曾有一段时期，我朝着“不只局限于《宝可梦》，把各种游玩创意都拓展出去”的方向行动着。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/002.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/002.webp
   alt: 《宝可梦 朱·紫》官方双版本拼接主视觉图，左侧为故勒顿与朱版标志，右侧为密勒顿与紫版标志
   caption: 《宝可梦 朱·紫》主视觉图（©2022 Pokémon / Nintendo / Creatures / GAME FREAK）
 - original: 【※1】『ポケットモンスター スカーレット・バイオレット』
@@ -128,7 +128,7 @@ parallel_items:
 - original: 2022年に発売された、当時の『ポケットモンスター』シリーズ完全新作タイトル。「パルデア地方」での冒険が描かれる。大森氏がディレクターを務めていた。
   translation: 2022年发售的、当时《宝可梦》系列的全新作品。描写了在“帕底亚地区”的冒险。大森担任总监。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/003.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/003.webp
   alt: 《Pokémon Pokopia》官方主视觉图，俯视角方块风慢生活小镇与农田上方印有游戏标志，四周分布着妙蛙种子、杰尼龟、卡比兽等宝可梦
   caption: 《Pokémon Pokopia》主视觉图（©2026 Pokémon / Nintendo / Creatures / GAME FREAK / KOEI TECMO GAMES）
 - original: 【※2】『ぽこ あ ポケモン』
@@ -152,11 +152,11 @@ parallel_items:
   speaker: 大森滋
   translation: 那就是现在的“随处可见的东西”，我一直在想能不能利用它来做游戏。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/004.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/004.webp
   alt: 《雨后晴女》玩法宣传图：左侧标语“明天的天气化作魔法”下方展示晴女发动晴雨云气象魔法的画面，右侧为竖屏手机实机界面
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/005.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/005.webp
   alt: 《雨后晴女》敌方怪物“暗云怪”设定展示图，淡蓝阴云背景上排列着牛奶盒、残缺草莓蛋糕、电饭煲、低分试卷与破损闹钟等化为怪物的日常废弃物
   pair: end
 - original: では、改めて大森さんに『雨のちハレ女』のゲームサイクルがどういったものになっているのか、お聞きできればと思います。
@@ -177,7 +177,7 @@ parallel_items:
   speaker: 大森滋
   translation: 晴女们会以“巡逻”的名义，把这样的街道打扫干净。感觉就像是“清扫垃圾”一样。而这种清扫，被做成了“使用天气预报符号的魔法卡牌对战”的形式。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/006.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/006.webp
   alt: 《雨后晴女》“战斗”系统解说图：左侧漫画展示一周天气预报转化为天气力并施放气象魔法的机制，右侧为商店街场景中的竖屏手机战斗界面
 - original: そして街が段々キレイになっていき、みんなが晴れやかになることで、ハレ女たちもパワーアップして強くなっていきます。基本的には、これをずっと繰り返していくゲームですね。
   role: answer
@@ -239,7 +239,7 @@ parallel_items:
   speaker: 大森滋
   translation: 可以说是“把游戏融入生活的节奏”吧。在其中加入了“捡垃圾→巡逻→洗衣服”这样的游戏循环。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/007.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/007.webp
   alt: 《雨后晴女》“游戏流程”解说图：左侧循环漫画图解“清扫→变干净→衣物弄脏→洗衣恢复”四步日常循环，右侧为银蓝发晴女变身立绘
 - original: 「天気アプリの代わりになるゲーム」とは、すごい着眼点ですね。
   role: question
@@ -270,7 +270,7 @@ parallel_items:
   speaker: 大森滋
   translation: 这和刚才说的“用大家都知道的词来做游戏”的想法也很接近，我果然还是觉得“把人平时在做的事情变成游戏会很有趣”。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/008.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/008.webp
   alt: 大森滋在采访中抬起双手比划手势，身穿浅蓝色库莫林印花短袖衬衫，面带专注神情讲解游戏创意
 - original: ちなみに、ゲーム内に出てくる天気の情報は、どのくらい詳細なものなのでしょう。
   role: question
@@ -290,7 +290,7 @@ parallel_items:
   speaker: 大森滋
   translation: 启动应用后，会出现“今天要去哪个地区”的关卡选择画面……那个画面就像电视上常见的“全国天气预报”一样。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/009.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/009.webp
   alt: 《雨后晴女》“巡逻”系统解说图：左侧为晴女立绘与分时天气栏，右侧竖屏手机界面呈现标满各地晴雨图标的日本全国地图关卡选择画面
   caption: 右侧为本作的“关卡选择画面”，宛如电视上常见的“全国天气预报”。
 - original: その画面を見ると、まず日本各地の「ここは雨が降っている、ここは晴れている」という天気の情報がわかります。その時点で、その情報が現実で役に立つ可能性もあるから、イヤじゃないんですよ。
@@ -310,7 +310,7 @@ parallel_items:
   speaker: 大森滋
   translation: 这样也能连接到“了解日本”这件事上，营造出“在旅行”的感觉。这部分是和旅行社JTB合作制作的，所以加入了很多地方性事件。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/010.png
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/010.webp
   alt: 《雨后晴女》竖屏手机实机剧情截图：顶部显示实时天气栏与24度气温，穿水手服的女主角与红色狸猫吉祥物库莫林在晴朗街区对话，介绍暗云怪的来历
 - type: heading
   level: 2
@@ -333,7 +333,7 @@ parallel_items:
   speaker: 大森滋
   translation: 所以，GAME FREAK原本就是一家可以自由思考的游戏公司，在资本上也是独立的。我觉得实际上，这是一家可以在相当广阔的范围内思考游戏的公司。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/011.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/011.webp
   alt: 大森滋采访近景照：他身穿浅蓝色短袖衬衫，双手合拢于胸前，目光望向右侧并陷入思索
 - original: もうひとつは、「ポケモンからポケモンを考えてはいけない」ということです。そうすると、ゲームの幅が広がっていかないんですよ。
   role: answer
@@ -368,7 +368,7 @@ parallel_items:
   speaker: 大森滋
   translation: 最近推出《Beast of Reincarnation》【※】，也是因为觉得“可以做《宝可梦》系列以外的游戏，而且从中可能还会产生新的想法”，高层也有“想继续做原创游戏”的意愿。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/012.png
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/012.webp
   alt: GAME FREAK动作RPG《Beast of Reincarnation》游戏截图：头戴斗笠的主角艾玛与白色巨犬搭档库并肩立于藤蔓垂挂的废墟峡谷石道上
   caption: 《Beast of Reincarnation》游戏画面（© 2026 GAME FREAK inc. Published by Fictions, Inc.）
 - original: 【※】『ビースト・オブ・リンカネーション』
@@ -392,7 +392,7 @@ parallel_items:
   speaker: 大森滋
   translation: 最初的出发点始终围绕着“怎样才能让人开心”……所以，不局限于《宝可梦》系列、去制作这类作品，在GAME FREAK看来并不奇怪。这算不算DNA层面的东西我不清楚，但这种氛围从一开始就在。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/013.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/013.webp
   alt: 大森滋侧面采访照：背靠木质墙面与会议室白板，微微前倾身姿讲述GAME FREAK的开发理念
 - original: ちょっと特殊だなと思うのは、「人を喜ばせよう」ということ自体は、どの会社もそうしていると思うんですよ。ただ、その喜ばせるためのあとづけに対して、「そのアイデアをちゃんと世界観に落とし込みましょう」ということに、ものすごく力を入れているんです。
   role: answer
@@ -455,7 +455,7 @@ parallel_items:
   speaker: 大森滋
   translation: 于是，在“大家都懂、而且底子扎实的东西”这一点上，我感觉到日本这个国家所拥有的东方韵味里，或许存在着某种共通的主题性。我打算利用这个前提。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/014.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/014.webp
   alt: 《雨后晴女》角色搭档设定卡片：左侧为冲绳出身的天宫野乃与绿色库莫林狛云，背景为阳春若夏学校；右侧为英国出身的艾玛·阿丽安与黑猫库莫林巴特勒，背景为欧式哥特学园
 - original: ただ、これは結果そうなっただけで、もともと「服をたくさん集める」というアイデアがあり、そこの理由として「なぜ服がたくさんほしくなるんだろう」「ゲームギミック的に服を変えたくなる理由をちゃんと作るにはどうすればいいだろう」と考えていたんです。
   role: answer
@@ -478,7 +478,7 @@ parallel_items:
   speaker: 大森滋
   translation: 我想，如果能巧妙利用这种“大家不知为何都知道的信息”，做成一款利用它的游戏，说不定能成为一种新的玩法。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/015.png
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/015.webp
   alt: 《雨后晴女》竖屏实机对话截图：顶部天气栏显示12时20度与转晴预报，两位变身后的晴女与各自库莫林并肩立于街头准备出发
 - original: 『雨のちハレ女』の「人間が普段やっていることをゲームに取り入れる」というコンセプトを含め、ゲーム制作では「ゲームからゲームを作るな」と言われがちだとは思うんです。この時代における、「ゲームからゲームを作らないこと」の大切さや難しさがあれば、お聞きしてみたいです。
   role: question
@@ -521,7 +521,7 @@ parallel_items:
   speaker: 大森滋
   translation: 结果却变成了一款奇怪的游戏（笑）。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/016.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/016.webp
   alt: 大森滋在采访中开怀大笑的近景照，他侧身望向左侧采访者，神情轻松愉悦
 - type: heading
   level: 2
@@ -558,7 +558,7 @@ parallel_items:
   speaker: 大森滋
   translation: 反过来，在年轻人当中，也有人惊讶地说“这个要在GAME FREAK出吗！？”（笑）。那也算是符合预期，而且能自己说出“做到这个程度也可以”，这一点意义非常大。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/017.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/017.webp
   alt: 大森滋端坐会议室中朗声大笑的半身照，浅蓝色短袖衬衫胸口印着红色库莫林图案
 - original: ちなみに、大森さんがおひとりで考えられているときは、どんな風にアイデア出しなどをされているのでしょう？ なにかメモとして残していたりするのでしょうか。
   role: question
@@ -597,7 +597,7 @@ parallel_items:
   speaker: 大森滋
   translation: 比如，本作中会出现“晴装”和“晴女”这样的词，灵感就源于我查证了自己心里一直在意的疑问：“所谓‘晴’到底是什么”“为什么日本有这么多与天气相关的词语和观念”。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/018.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/018.webp
   alt: 《雨后晴女》变身对比设定图：左侧为水手服日常形态的晴渡向日葵，经箭头变为中央元气动感的晴女变身形态，右侧为搭档红色库莫林
 - original: それで言うと、明確に「企画としてまとまったな」と思った瞬間は、魔法少女を「ハレ女」と呼んだことですね。これがいちばんの、すべてがまとまったアイデアでした。
   role: answer
@@ -650,7 +650,7 @@ parallel_items:
   speaker: 大森滋
   translation: 就像我自己在GAME FREAK的YouTube频道视频里说明过的《Pokémon Pokopia》试作那样，这边也是先做了一个“至少能跑起来的东西”。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/019.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/019.webp
   alt: GAME FREAK官方YouTube视频截图：左上方展示《Pokémon Pokopia》早期方块试作版实机画面，右侧小窗为大森滋出镜讲解，下方字幕说明在试作初期便已敲定主角
   caption: 截图出自GAME FREAK官方YouTube频道节目《Pokémon Pokopia》开发秘话前篇（#58）。
 - original: そのころは、もうちょっとゲームシステム的には『プリンセスメーカー』【※】などに近かったんですよね。成長していくと学力が上がり、なにかの職業になって、その服がまた自分のストックになって……といった感じで、現在の形とはぜんぜん違うゲームを作っていたんです。
@@ -686,7 +686,7 @@ parallel_items:
   speaker: 大森滋
   translation: 然后以“晴女”为基础，带谐音意味的“晴装”和“晴姿”等要素也定了下来。从思考“所谓‘晴’究竟是什么”出发，各种词语和想法涌现出来，我就想把它们做成游戏循环应该会很有趣。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/020.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/020.webp
   alt: 《雨后晴女》主角晴渡向日葵角色介绍图：标注声优河野日和、出身千叶县松户市与“晴天”气象属性，配有水手服半身立绘与头顶库莫林的全身立绘
 - type: heading
   level: 2
@@ -746,7 +746,7 @@ parallel_items:
   speaker: 大森滋
   translation: 从组合上来说这是一款奇怪的游戏，但其实最根本的基础是由“大家都知道的东西”构成的。“打扫垃圾把衣服弄脏了，就会洗衣服吧”，这是很普通的事。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/021.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/021.webp
   alt: 《雨后晴女》“洗衣”系统介绍图：左侧呈现蓝天白云下晴女使用泡泡水流清洗晾衣架晴装的演出画面，右侧为竖屏手机洗衣对话界面
 - original: たしかに、その土台は「みんなが知っているもの」になりますよね。
   role: question
@@ -789,7 +789,7 @@ parallel_items:
   speaker: 大森滋
   translation: 我想提供的是玩法，并不是想提供世界观。所以，只要能把“作为玩法它是什么样”传达出去，什么样的世界观都行……而且，用“大家都懂的东西”来构建，绝对更容易理解不是吗。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/022.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/022.webp
   alt: 《雨后晴女》“丰富的晴装”系统解说图：左侧漫画描绘在洗衣服间隙试穿其他晴装的桥段，右侧展示三套风格各异的晴女战斗服装
 - original: その点で、今作は「ハレ着」という言葉が、最もすべての要素を内包しているんです。
   role: answer
@@ -836,7 +836,7 @@ parallel_items:
   speaker: 大森滋
   translation: 正因为是由这种“已知的主题”构成的，玩家才能自行预测“自己接下来必须采取的行动”，并让想象膨胀起来。比如说“图鉴”的话，就会想“必须完成它，所以去收集宝可梦吧”……那里也真的是“动词”在连接起来。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/023.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/023.webp
   alt: 大森滋在采访中神情认真地正面端坐，微微侧头望向右方阐述游戏设计原则
 - original: さらに、『ポケモン』シリーズには『ポケットモンスター 赤・緑』のころから「デザインの力」というものがあると思っていて……本来は別々だったものや、複数の意味合いを内包して、ひとつのアイコンにする。
   role: answer
@@ -887,7 +887,7 @@ parallel_items:
   speaker: 大森滋
   translation: 与其说是着眼点，不如说能否找到“把这个符号化，游戏就能顺利运转”的关键点，正是考验游戏设计师能力的地方吧。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/024.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/024.webp
   alt: 《雨后晴女》吉祥物“库莫林”双人组宣传图：左侧为银发晴女与手捧书本的白色狐狸库莫林，右侧为晴渡向日葵与红色狸猫库莫林
 - original: そこの必然性や意味まで含めて、記号としてデザインするのが重要なんですね。
   role: question
@@ -928,7 +928,7 @@ parallel_items:
   speaker: 大森滋
   translation: 不过，只要用标题来宣告“这是这样一款游戏”，让人理解这一点，剩下的部分就可以用“已知的事物”来构成。如果在那之后说谎，果然还是会给人“这是一款很难的游戏”的印象。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/025.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/025.webp
   alt: 《雨后晴女》“晴女部变身”机制解说图：左侧漫画拆解“穿上晴装→发动变身→化作晴姿”三步流程，右侧为手持茶具的粉白女仆风晴装全身立绘
 - original: 記号化なども含めて、大森さんはゲームを作るうえで「言葉の精度」はかなり重要視されているのでしょうか。「晴れ」の語源を調べていた話を含め、言葉からさまざまなアイデアを広げている印象を受けます。
   role: question
@@ -999,7 +999,7 @@ parallel_items:
   speaker: 大森滋
   translation: 在海外语言里绝对连不到一块的词，在日语里却被统合进同一个符号里了。如果把这一点符号化、做出富有日本特色的游戏，对日本玩家来说一定会非常亲切——我当时是这么想的。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/026.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/026.webp
   alt: 大森滋采访特写镜头：他托腮举手置于嘴边，目光望向右上方，神态生动地谈论汉字与“气”的概念
 - original: たしかに、「晴れ」という日本語に含まれた多くの情報を含め、海外では伝わりづらい感覚かもしれないですね。
   role: question
@@ -1094,7 +1094,7 @@ parallel_items:
   speaker: 大森滋
   translation: 气枯竭了、变脏了；对此通过“拂”来找回元气。“拂”这个行为，就是让它重新变“晴”……像这样了解每个词背后的含义后，就能以此为线索思考各种设计。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/027.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/027.webp
   alt: 大森滋侧身半身采访照：背对木色墙板与白板，面朝左侧侃侃而谈
 - type: heading
   level: 2
@@ -1127,7 +1127,7 @@ parallel_items:
 - original: イラストレーター、キャラクターデザイナー。本作のキャラクターデザインを務めている。『学園アイドルマスター』のキャラクター原案なども担当。
   translation: 插画师、角色设计师。担任本作的角色设计。也负责《学园偶像大师》的角色原案等。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/028.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/028.webp
   alt: 大森滋亲手绘制的《雨后晴女》官方战斗机制解说漫画，以Q版角色演示一周天气预报如何转化为天气力与气象魔法
   caption: 官方用于宣传的这幅解说插画，其实正是由大森滋亲手绘制。
 - original: 逆に、今作以外では大森さんは絵を描いていないんですか？
@@ -1251,7 +1251,7 @@ parallel_items:
   speaker: 大森滋
   translation: 不过，在做《雨后晴女》的时候，我也一直觉得“做个能让人积极向上的游戏比较好”。这一点我是下定决心“一定要这么做”的。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/029.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/029.webp
   alt: 大森滋在谈及个人喜好的美少女角色时露出略带腼腆笑意的近景肖像照
 - type: heading
   level: 2
@@ -1290,7 +1290,7 @@ parallel_items:
   speaker: 大森滋
   translation: 在这一点上，主机游戏的开发经验发挥了非常大的作用。我想，在其他开发者看来，我们的做法大概会让人吃惊。我们并不是直来直去地做的。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/030.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/030.webp
   alt: 角色设计师南野Aki绘制的深紫发双马尾少女设定稿：方格纸背景上并列展示两幅彩色水手服表情立绘与一幅戴兽耳兜帽的黑白线稿
 - original: この規模感のタイトルとしては、かなり短めの期間で作られているということなのでしょうか。
   role: question
@@ -1337,7 +1337,7 @@ parallel_items:
   speaker: 大森滋
   translation: 在考虑资源上如何下功夫的同时，该投入的地方就投入……我就是以这样的思路在做东西。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/031.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/031.webp
   alt: 《雨后晴女》“战斗”主题动态宣传插画：变身后的晴渡向日葵腾空施展彩虹飞踢击向电器造型暗云怪，身后同伴晴女们共同释放雷电与水流魔法
 - type: heading
   level: 2
@@ -1360,7 +1360,7 @@ parallel_items:
   speaker: 大森滋
   translation: 所以，GAME FREAK是一家有“先在日本做出有意思的东西不就好了吗？”这种经营判断的公司。说到底，“推出有意思的东西”是最重要的，如何推广可以之后再想。不是从一开始就以“推广方式”为前提来考虑，而是从“先试着做出有意思的东西吧”这一点开始。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/032.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/032.webp
   alt: 大森滋面朝镜头露出温和笃定微笑的正面半身采访照，右手微抬置于桌前
 - original: そこの「天気データを使って、洗濯したりしながら戦うゲーム」は、見たことがないゲームだし、まずおもしろいものになっている……社内でもそう判断してもらい、意外とそんなに壁もなく進んでいきました。
   role: answer
@@ -1395,7 +1395,7 @@ parallel_items:
   speaker: 大森滋
   translation: 不过，这件事本身不是很有趣吗。我正是瞄准了这一点，觉得“我们要是推出这种东西，光是这样就很有趣，也能受欢迎吧”。希望能把“这可不普通哦”这一点传达出去。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/033.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/033.webp
   alt: 《雨后晴女》“洗衣”主题宣传插画：晴朗樱花季的阳台上，水手服晴渡向日葵与同伴们正欢快地晾晒刚洗净的各色晴装，一旁漂浮着微笑的红色库莫林
 - original: 『ハレ女』は、みんなのなかにある「スマホの美少女ゲーム」という共通認識をうまく使っているような印象も受けます。ちょっと「こういう美少女ゲームのパロディっぽい」と言いますか。
   role: question
@@ -1410,7 +1410,7 @@ parallel_items:
   speaker: 大森滋
   translation: 我自己也觉得“市面上出了各种各样的美少女游戏”，所以为了在其中不被埋没，其实相当认真地考虑过“要如何把我们设计的优点融入进去”。于是我就想，“光靠美少女是不行的”。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/034.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/034.webp
   alt: 《雨后晴女》狸猫库莫林“洗井蓬”角色设定卡：标注声优长野佑纪、爱好洗衣与出身东京都奥多摩町，展示尾端长有绿叶的红毛狸猫吉祥物立绘
 - original: そこで、「クモリン」と呼ばれるマスコットキャラクターを考えました。あれは、ゲームフリークのデザイナーの絶対的な強みだと思います。その「マスコット」要素を取り入れて、必ず「ハレ女」とセットで出す。そうすれば、美少女ゲームとして埋もれないんじゃないかと。
   role: answer
@@ -1433,12 +1433,12 @@ parallel_items:
   speaker: 大森滋
   translation: 我隐约有种“没能把南野老师的画很好地展现出来”的感觉，于是想“既然要用南野老师的画来推出，那就得是更明快的主题才行”。为“要怎样才能做成更明快的主题”而苦恼这件事也成了构思的契机，我就想，像“晴女”这样晴朗的东西应该会非常相配。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/035.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/035.webp
   alt: 南野Aki绘制的晴渡向日葵表情设定稿：米黄色方格纸上呈现期待、惊讶、眨眼微笑与元气呐喊四种生动神态草图
   caption: 南野Aki绘制的角色设定稿。
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/036.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/036.webp
   alt: 《雨后晴女》宣传动画静帧：晴渡向日葵高举右拳欢呼，身旁并肩站着红色库莫林、银蓝发变身晴女与白色库莫林搭档
   pair: end
 - original: それとは別に、マスコットキャラもずっと描いてもらっていて、「この美少女とマスコットをいかに融合させるか」ということも調整を重ねていました。
@@ -1504,7 +1504,7 @@ parallel_items:
   speaker: 大森滋
   translation: 这话……倒也不算假！
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/037.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/037.webp
   alt: 大森滋面对镜头展露爽朗笑容的采访半身照，浅蓝色短袖衬衫上的吉祥物印花清晰可见
 - type: heading
   level: 2
@@ -1565,7 +1565,7 @@ parallel_items:
 - original: （笑）。
   translation: （笑）。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/038.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/038.webp
   alt: 大森滋在采访后半段转向左侧开怀发笑的半身照，神态轻松自然
 - original: それで言うと、日本のゲームはけっこう行き詰まっていると思うんですよね。
   role: answer
@@ -1604,7 +1604,7 @@ parallel_items:
   speaker: 大森滋
   translation: 不过，从某种意义上说，日本游戏也变成了按“格式”来制作，我觉得结果就造成了如今的局面。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/039.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/039.webp
   alt: 《雨后晴女》日常剧情动画静帧：银发少女与晴渡向日葵坐在阳光洒入的课桌前共同翻阅杂志，两只库莫林在桌间欢快漂浮互动
 - original: ただ、大森さんが話されていた「記号化」のような考え方が、日本独自の作り方として、勝ち残っていくような感じもしているんです。
   role: question
@@ -1683,7 +1683,7 @@ parallel_items:
   speaker: 大森滋
   translation: 我想要的不是那种玩法，而是“因为玩了游戏，人生变得更丰富”的东西……能借此遇到人，让日常生活稍微过得更开心一些，我希望游戏是这样的。希望大家能这样去玩游戏。
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/040.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/040.webp
   alt: 《雨后晴女》四格拼贴宣传视觉图，汇集课桌读刊、乘车出行与变身晴女搭档登场等场景，右下角附有游戏标志
 - original: それこそ、「日常って、本当はもうちょっと遊べるよね」ということに気づいてもらえるというか……雨の日に「今日はおっくうだな」という気分だったけど、ゲームで「じゃあこのキャラが使えるじゃん」と思えると、少し前向きに天気を捉えられるようになる。
   role: answer
@@ -1720,7 +1720,7 @@ parallel_items:
   speaker: 大森滋
   translation: 我就是从这种地方出发，一边想着“要是能在游戏里学到洗衣服的方法，说不定挺有意思”，一边做着这个游戏。（完）
 - type: image
-  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/041.jpg
+  image: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/041.webp
   alt: 大森滋站在绿植环绕的GAME FREAK暗木标志墙前微笑留影，双手交叠于身前，身穿浅蓝色库莫林印花短袖衬衫
 - original: 大森さんの趣味で作ったゲームでありながらも、プレイヤーには豊かになってもらい、ゲームフリーク……ひいてはゲーム業界全体に、「ハレ」の空気を作りたい。
   translation: 虽然这是大森先生凭个人爱好做出的游戏，但他希望玩家能因此变得充实，也想在GAME FREAK……乃至整个游戏业界，营造出一种“晴”的氛围。

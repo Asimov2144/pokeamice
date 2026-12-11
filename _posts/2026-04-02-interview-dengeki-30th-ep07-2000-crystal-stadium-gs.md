@@ -106,7 +106,7 @@ parallel_items:
 - original: 3月4日。世界で史上最も売れた（2026年2月時点）ゲーム機 “プレイステーション２”が発売されます。発売後3日で販売台数98万台を売り上げ、その月には125万台を達成。まさに飛ぶ鳥を落とす勢いでした。
   translation: 3月4日，全球史上销量最高（截至2026年2月）的游戏主机“PlayStation 2”发售。上市三天便卖出98万台，当月突破125万台，势头如日中天。
 - type: image
-  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/003.jpg
+  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/003.webp
   alt: PlayStation 2游戏主机本体
   caption: ▲那一代玩家再熟悉不过的“PlayStation 2”，当年可没少承蒙它的关照。
   caption_original: ▲この世代のゲーマーならお馴染みの“プレイステーション２”。とてもお世話になった機種です。
@@ -157,7 +157,7 @@ parallel_items:
 - original: 新たに女の子キャラ（のちに主人公で、性別が選べることが判明）のビジュアルや、バトルシーンでポケモンがアニメーションして登場するという新情報が飛び交い、映画熱からまだ冷めてないこの時期に、いやがおうにも『クリスタル』への期待が高まります。
   translation: 新公开的女性角色形象（后来得知玩家可自由选择主角性别），以及对战中宝可梦登场动画等新情报不断传来，让刚看完电影余温未散的粉丝对《水晶》充满期待。
 - type: image
-  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/006.jpg
+  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/006.webp
   alt: 《宝可梦 水晶版》新增女性主角选择界面画面
   caption: ▲从《水晶》开始，玩家可以选择女性角色作为主角了。
   caption_original: ▲『クリスタル』から女の子キャラを選べるようになりました。
@@ -170,7 +170,7 @@ parallel_items:
 - original: このジムリーダーと戦っているときに、ある一定の条件（例えば、６個同時消しなど）を満たして倒すと、その成功した条件によって挑戦者が現れます。その挑戦者を倒すと、挑戦者が使っていたポケモンを使えるようになります。
   translation: 与道馆馆主交手时，只要达成特定条件（例如6连同时消除）取胜，便会有挑战者根据条件现身；击败挑战者后，就能使用对方持有的宝可梦。
 - type: image
-  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/007.jpg
+  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/007.webp
   alt: 《宝可梦面板碰》游戏画面四联图，展示触发挑战者解锁皮卡丘的流程
   caption: ▲《宝可梦面板碰》游戏画面（四张并排）。在“VS COM”模式达成6个同时消除并战胜馆主，带着皮卡丘的绅士便会作为挑战者登场，打败他就能把皮卡丘收入队伍。
   caption_original: ▲『ポケモンでパネポン』ゲーム画像（4枚並べています）。“VS COM”モードで6個同時消しを達成してジムリーダーを倒すと、ピカチュウを持ったジェントルマンが挑戦者で登場します。倒すと手持ちにピカチュウが加わります。
@@ -198,7 +198,7 @@ parallel_items:
 - original: またバトルでのポケモン登場時やステータス画面でポケモンがアニメーション演出されるようになっています。
   translation: 此外，对战出场和状态画面中，宝可梦也新增了动态动画演出。
 - type: image
-  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/009.jpg
+  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/009.webp
   alt: 《宝可梦 水晶版》游戏画面四联图，展示水君剧情等新增要素
   caption: ▲《水晶》的游戏画面（四张并排）。除了强化水君传说的剧情外，相比《金·银》还有许多改动之处。
   caption_original: ▲『クリスタル』のゲーム画面（4枚並べてあります）。スイクン伝説のストーリー強化など、『金・銀』からいろいろと変更された点が多いです。
@@ -227,7 +227,7 @@ parallel_items:
 - original: このほかにも、ポケモン講座にある“しりょうしつ”ではポケモンのさまざまな資料を覗くことができます。この資料は……進化や生息地、出現率や出現時間などはもとより、タマゴグループやタマゴわざなどといった普通では知りえないことまで載っており、痒いところに手が届く圧巻の情報量となっています。
   translation: 不仅如此，宝可梦讲座里的“资料室”还收录了海量宝可梦资料：从进化、栖息地、出现率与出现时段，到蛋群、遗传招式等平时无从得知的细节应有尽有，体贴周到，信息量惊人。
 - type: image
-  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/012.jpg
+  image: /assets/img/interviews/2026-04-02-dengeki-30th-ep07-2000-crystal-stadium-gs/012.webp
   alt: 《宝可梦竞技场 金·银》的盒子整理与“资料室”界面画面
   caption: ▲整理历代系列的宝可梦盒子时帮了大忙。“资料室”记载详尽且检索方便，非常实用。《宝可梦竞技场 金·银》当年几乎是游玩历代《宝可梦》不可或缺的帮手。
   caption_original: ▲これまでのシリーズのボックス整理に重宝しました。“しりょうしつ”は細かいところまで掲載されており、検索性にも優れていてかなり役立ちます。『ポケモンスタジアム金・銀』は、これまで出た『ポケモン』シリーズをプレイするのに欠かせないものでした。

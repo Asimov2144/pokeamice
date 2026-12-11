@@ -19,7 +19,7 @@ interview_id: PKMN-1085
 organization: 株式会社宝可梦 / 株式会社七条甘春堂
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/000.jpg
+hero_image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -44,7 +44,7 @@ topics:
 - 餐饮体验
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/000.jpg
+  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/000.webp
   alt: 红色茶席布上，木盘内摆放着以谢米为原型精制而成的绿白配色上生果子与竹制果子签，左上角配有一碗盛满翠绿抹茶的绘花茶碗
 - type: heading
   level: 2
@@ -60,7 +60,7 @@ parallel_items:
 - original: 一方、ポケモンのなかには、四季をイメージさせる生きものがいます。季節の移り変わりを表現する京菓子とポケモンの共通点をうまく表現できれば、双方の新たな魅力を引き出せるかもしれない――。伝統的かつ革新的な京菓子をつくる七條甘春堂と私たちはその想いが重なり、「ポケモン京菓子」の商品化に向けたチャレンジが始まりました。
   translation: 另一方面，宝可梦之中也有许多令人联想到四季的生物。若能巧妙展现映照季节更迭的京果子与宝可梦之间的共通之处，或许便能发掘出双方全新的魅力——秉持传统而又勇于革新的七条甘春堂与我们一拍即合，“宝可梦京果子”商品化的挑战就此展开。
 - type: image
-  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/001.jpg
+  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/001.webp
   alt: 坐落于京都街头的七条甘春堂总店外景，传统木造二层町家建筑前矗立着青松与黑瓦门廊
   caption: "位于京都市东山区七条的七条甘春堂总店"
   caption_original: "京都市東山区七条にある七條甘春堂の本店"
@@ -84,7 +84,7 @@ parallel_items:
   translation: 例如，最具代表性的京果子品类之一便是上生果子。它以抽象手法表现应季或应节主题，妙处在于刻意留白、不尽言明的含蓄韵味。
   note: 上生果子指以豆沙等原料手工制成、含水量较高的高档生和果子。
 - type: image
-  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/002.jpg
+  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/002.webp
   alt: 七条甘春堂三款传统上生果子并排展示图：左为鹅黄色折扇状“胡蝶”，中为翠绿卷叶包馅“落文”，右为淡青紫色团簇状“紫阳花”
   caption: "七条甘春堂的上生果子，从左至右依次为胡蝶、落文、紫阳花"
   caption_original: "七條甘春堂の上生菓子 左から胡蝶、落とし文、紫陽花"
@@ -108,7 +108,7 @@ parallel_items:
 - original: 実際に、職人からは「ポケモン好きの孫に自分の仕事を見せられるのが嬉しい」といった声もあったそうです。このように、双方が協力し合いながら、前向きに和菓子製作を進めることができました。
   translation: 实际上，还有工匠欣喜地表示“能让喜欢宝可梦的孙子看到自己的手艺，真高兴”。就这样，双方同心协力，满怀热忱地推进了和果子研发。
 - type: image
-  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/004.jpg
+  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/004.webp
   alt: 和果子工匠双手托持雕刻着皮卡丘纹样的木模，正细心将红色豆沙点入面颊凹槽的制作特写
   caption: "工匠制作上生果子的情景"
   caption_original: "職人が上生菓子を作る様子"
@@ -132,7 +132,7 @@ parallel_items:
 - original: 「黒豆を使ったこの表現は、七條甘春堂さんからの提案です。私たちだけでは考えつかない京菓子ならではのアイデアのおかげで、とてもユニークなポケモン京菓子が完成しました」と、当時の感動を明かします。
   translation: “用黑豆呈现质感是七条甘春堂提出的点子。多亏了这种唯有京果子才能想到的创意，才诞生出如此别具一格的宝可梦京果子。”他回想起当时的感动说道。
 - type: image
-  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/006.jpg
+  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/006.webp
   alt: 对照展示图：左侧为以黑豆与淡雪羹塑形、点缀黑色尖角的圆润鹿子上生果子，右侧为冰鬼护官方立绘
   caption: "以淡雪羹收尾的鹿子上生果子“冰鬼护”"
   caption_original: "淡雪羹で仕上げた上生菓子（かのこ）のオニゴーリ"
@@ -145,7 +145,7 @@ parallel_items:
 - original: いかに京菓子が季節や行事に紐づいており、人々の生活に身近なものなのか。これは、ポケモンを通じて伝えたかった京菓子の魅力のひとつでもあります。
   translation: 京果子如何与季节、节令紧密相连，又如何贴近人们的日常生活——这正是我们希望借助宝可梦传递的京果子魅力之一。
 - type: image
-  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/007.jpg
+  image: /assets/img/interviews/2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo/007.webp
   alt: 铺展于红布上的“宝可梦京果子”随附解说折页，图文并茂地介绍京果子与桃花节、端午节等季节习俗的渊源，并印有皮卡丘、谢米等果子照片
 - original: ポケモンファンの子どもとその家族、孫へのお土産を求めるご年配の方々、さらには海外からの観光客たち。発売初日の七條甘春堂本店前には、まだかまだかと待ちわびながら列をなす多くの人々の姿が見られました。
   translation: 带着小粉丝前来的家庭、为孙辈挑选伴手礼的长者，乃至远道而来的海外游客——发售首日，七条甘春堂总店门前排起长龙，众人翘首以盼。

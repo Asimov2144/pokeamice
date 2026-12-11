@@ -72,7 +72,7 @@ parallel_items:
 - original: 能作社内にはポケモンファンも多く、今回の製品案を募ったところ、なんと120個近くものアイデアが集まりました。メタモントレーのアイデアも、その中から生まれたもののひとつです。
   translation: 能作公司内部本就有不少宝可梦粉丝，此次征集产品构想时竟收到了近 120 个创意，“百变怪托盘”便是其中之一。
 - type: image
-  image: /assets/img/interviews/2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship/001.jpg
+  image: /assets/img/interviews/2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship/001.webp
   alt: 能作纯锡“百变怪托盘”及礼盒实物图：白底上展示盛放在白色内盒中的银灰色磨砂质感百变怪纯锡托盘，左上方为印有“NOUSAKU”字样与精灵球标志的朱红色盒盖
   caption: "“可随心弯折造型的百变怪托盘”"
   caption_original: "「好きな形に曲げて楽しむメタモントレー」"
@@ -94,7 +94,7 @@ parallel_items:
 - original: 能作の鋳物職人は、「モンスターボールの器」の製作工程が特に大変だったと振り返ります。ボールの上下をしっかりと重ねるには、精密な技術が求められるからです。
   translation: 能作的铸造工匠回忆，“精灵球容器”的制作尤为不易——要让球体上下两半严丝合缝地扣合，需要极其精密的技艺。
 - type: image
-  image: /assets/img/interviews/2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship/002.jpg
+  image: /assets/img/interviews/2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship/002.webp
   alt: 能作纯锡“精灵球容器”开盖特写：白色背景上展示银灰色纯锡铸造的球形容器，上半球盖子斜靠在一旁，敞开的碗底中央浮雕着一枚皮卡丘剪影
   caption: "打开盒盖，碗底便会浮现皮卡丘剪影的巧思设计"
   caption_original: "蓋を開けると底面にピカチュウのシルエットが現れる仕掛け"
@@ -109,7 +109,7 @@ parallel_items:
 - original: ポケモンとのコラボをきっかけに、これまで鋳物に触れたことのない人にも鋳物に親しんでもらいたい。そんな思いから、この体験型企画が実現しました。
   translation: 希望以与宝可梦的联名为契机，让此前从未接触过铸造的人也能亲近这项工艺——怀着这份心意，这一体验活动得以落地。
 - type: image
-  image: /assets/img/interviews/2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship/003.jpg
+  image: /assets/img/interviews/2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship/003.webp
   alt: 能作总公司工坊“宝可梦铸造制作体验”制模现场：标有“A-5”的工作台上摆放着木制型框，框内嵌有风铃铃造型的灰白色铸造原型，左上方可见红褐色铸型砂，右侧放置着金属筛网
 - original: 型のデザインに選ばれたのは、前出のメタモンを含む鋳物を想起させる4匹のポケモンたち。能作の代表的なプロダクトでもある「風鈴」は、風鈴の音のような鳴き声を出すふうりんポケモンのチリーンです。
   translation: 入选模具设计的，是包含前文百变怪在内、令人联想到铸造工艺的四只宝可梦。对应能作代表产品“风铃”的，是叫声宛如铃音的风铃宝可梦——风铃铃。
@@ -118,7 +118,7 @@ parallel_items:
 - original: 実際に鋳物製作体験には、近隣に住む子どもたちや家族連れだけはもちろん、県外や海外からも多くのお客様が訪れました。鋳物に馴染みがなかった参加者にとって、伝統的な技法や、工芸の世界に触れるきっかけになったようです。
   translation: 铸造制作体验不仅吸引了周边的孩子与亲子家庭，还迎来众多日本县外乃至海外游客。对于原本不熟悉铸造的参与者而言，这成为了接触传统技法与工艺世界的一扇窗口。
 - type: image
-  image: /assets/img/interviews/2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship/004.jpg
+  image: /assets/img/interviews/2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship/004.webp
   alt: “宝可梦铸造制作体验”砂型制作过程：佩戴白色手套的体验者正将筛好的红褐色铸型砂仔细填入木制型框并压实，前方可见沾有细砂的圆形金属筛网
 - type: heading
   level: 2

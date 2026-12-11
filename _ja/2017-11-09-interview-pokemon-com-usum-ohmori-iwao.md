@@ -31,7 +31,7 @@ people_ja:
 speaker_zh: {}
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.jpg
+  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.webp
   caption: プロデューサーの大森滋（左）とディレクターの岩尾和昌（右）がゲームフリークで公式インタビューに応じた
 - type: dialogue
   speaker: Pokemon.com
@@ -67,7 +67,7 @@ parallel_items:
   translation: 僕が最初に携わったのは『ポケットモンスター ブラック・ホワイト』で、ゲームデザイナーとして参加しました。バトルシステムを担当して、バトルシステムのUIデザインも任されていました。あとは、バトルサブウェイのようなゲーム内のバトル施設にも関わっています。
   role: answer
 - type: image
-  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/ruby_sapphire.png
+  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/ruby_sapphire.webp
   caption: 大森滋がゲームフリーク入社後に初めて携わった作品：GBA『ポケットモンスター ルビー・サファイア』
 - type: dialogue
   speaker: 大森滋
@@ -83,7 +83,7 @@ parallel_items:
   translation: 今回の作品は、『ポケットモンスター ピカチュウ』や『ポケットモンスター エメラルド』といった、1本の新作として発売されていたこれまでの派生タイトルとは少し趣が異なります。今回は2本の新作として発売するというコンセプトに至った経緯を教えてください。
   role: question
 - type: image
-  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/battle_screen.png
+  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/battle_screen.webp
   caption: 3DSハードの限界に挑み、全面的に刷新された『ウルトラサン・ウルトラムーン』のバトルUIとダイナミックな演出
 - type: dialogue
   speaker: 岩尾和昌
@@ -99,7 +99,7 @@ parallel_items:
   translation: レインボーロケット団によって過去の作品から多くのキャラクターが再登場し、ポケモンの世界観がひとつにまとまりましたね。これほど多くの歴代の悪役を集めるという決断には、どのような背景があったのでしょうか。
   role: question
 - type: image
-  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/rainbow_rocket.png
+  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/rainbow_rocket.webp
   caption: 歴代の悪の組織のボスがパラレルワールドから集結：レインボーロケット団
 - type: dialogue
   speaker: 岩尾和昌
@@ -122,7 +122,7 @@ parallel_items:
   translation: どのキャラクターを再登場させるかは、どのように決められたのでしょうか。また、これほど多くのキャラクターのバランスを取りながら、それぞれに見せ場を与えるのは大変でしたか。
   role: question
 - type: image
-  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/guzma.png
+  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/guzma.webp
   caption: プレイヤーから愛されるスカル団のボス・グズマ：物語の中で主人公とともにレインボーロケット団と戦う
 - type: dialogue
   speaker: 岩尾和昌
@@ -166,7 +166,7 @@ parallel_items:
   translation: ウルトラビーストをデザインするときと、新しいポケモンをデザインするときでは、アプローチに違いはあるのでしょうか。
   role: question
 - type: image
-  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/ultra_beast.png
+  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/ultra_beast.webp
   caption: 杉森建自身が「異質感と反常識」というコンセプトを打ち立てた新たなウルトラビーストたち
 - type: dialogue
   speaker: 大森滋
@@ -192,7 +192,7 @@ parallel_items:
   translation: ネクロズマ、レインボーロケット団、新たなウルトラビースト、スカル団など、『ポケットモンスター ウルトラサン・ウルトラムーン』には多くの敵対勢力が登場します。ストーリーの中でこれほど多くの敵対勢力のバランスを取るのは難しかったですか。
   role: question
 - type: image
-  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/necrozma_art.jpg
+  src: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/necrozma_art.webp
   caption: アローラの光を奪うコアとなる悪役と伝説のポケモン：ネクロズマ
 - type: dialogue
   speaker: 岩尾和昌

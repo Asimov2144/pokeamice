@@ -79,7 +79,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design/000.jpg
+  image: /assets/img/interviews/1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design/000.webp
   alt: Shmuplations 归档题图三联拼图：左为 Chunsoft《弟切草》（SFC），中为 Konami《宇宙骑警（Policenauts）》（PC-9821），右为 Game Freak《宝可梦》（皮卡丘封面）。
 - original: '*This interview originally appeared in Game Hihyou. Designers Kojima, Nakamura, and Tajiri were at full-stride in their careers, and each shares a very different perspective: the emphasis on cinematic devices and themes from Kojima (who was working on Metal Gear Solid at the time) contrasts sharply with Tajiri and Nakamura’s more “traditional” conception of design as rules and gameplay.*'
   translation: '*本篇访谈原载于日本游戏评论杂志《ゲーム批評》（1996 年）。受访之际，小岛秀夫、中村光一与田尻智三位设计师正值职业生涯全盛期，各自道出了大相径庭的见解：当时正投身开发《潜龙谍影（Metal Gear Solid）》的小岛秀夫强调电影化表现手法与作品主题，这与田尻智、中村光一将设计视作“规则与玩法本身”的偏传统理念形成了鲜明对比。（本译文据 Shmuplations 英文归档本对照翻译。）*'
@@ -104,7 +104,7 @@ parallel_items:
   original: 'What kind of story is going to make the gameplay come alive? Likewise, what kind of gameplay is necessary to advance the story? I think “game design” is the practical work of reconciling and combining these two elements in a game.'
   translation: '怎样的故事才能让玩法鲜活起来？反过来，又需要怎样的玩法才能推动故事向前发展？我认为，把这两大要素在作品中调和并融为一体的实际工作，就是所谓的“游戏设计”。'
 - type: image
-  image: /assets/img/interviews/1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design/001.jpg
+  image: /assets/img/interviews/1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design/001.webp
   alt: 1996 年《ゲーム批評》刊载的三位游戏设计师黑白半身肖像拼图：左起依次为中村光一、小岛秀夫与田尻智。
   caption: 左起：中村光一、小岛秀夫与田尻智。
   caption_original: 'L-R: Koichi Nakamura, Hideo Kojima, and Satoshi Tajiri.'

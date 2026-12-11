@@ -21,7 +21,7 @@ author: 株式会社宝可梦 企业官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/000.jpg
+hero_image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/000.webp
 source:
   title: 「ポケモンとの出会い」を世界へ インドネシア地域での挑戦
   url: https://corporate.pokemon.co.jp/topics/detail/t-26/
@@ -46,7 +46,7 @@ topics:
 - 粉丝社群
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/000.jpg
+  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/000.webp
   alt: 雅加达活动舞台上并排站立的四只皮卡丘人偶，分别身穿绘有宝可梦与精灵球纹样的四款印度尼西亚巴迪克传统蜡染衬衫
 - type: heading
   level: 2
@@ -61,7 +61,7 @@ parallel_items:
 - original: 地元への深い理解と、「自分が生まれ育った地にポケモンを広めたい」という強い意欲が、アジアにおけるポケモンのプレゼンス向上に大きく寄与しています。
   translation: 对当地的深入了解，以及“想在自己生于斯长于斯的土地上推广宝可梦”的强烈意愿，为提升宝可梦在亚洲的影响力作出了重要贡献。
 - type: image
-  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/001.jpg
+  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/001.webp
   alt: 香港线下活动现场，一只皮卡丘人偶被大批手持手机拍照的当地观众团团围住，周围布满宝可梦主题红色展板
 - type: heading
   level: 2
@@ -76,7 +76,7 @@ parallel_items:
 - original: そうして始動したのが、2024年より本格的に展開している横断型イベント「Pikachu's Indonesia Journey」です。
   translation: 由此启动的，便是自2024年起全面展开的跨领域活动“Pikachu's Indonesia Journey”。
 - type: image
-  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/002.jpg
+  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/002.webp
   alt: 翱翔在蓝天云海之上的印度尼西亚鹰航“皮卡丘彩绘机 GA”，波音客机机身绘有杰尼龟、墨海马、巨翅飞鱼、巴大蝶、伊布、皮卡丘与胖丁等宝可梦图案
 - original: きっかけとなったのは、社内の有志たちが2020年に立ち上げた「そらとぶピカチュウプロジェクト」でした。これは、「人と人、人と地域をつなぐことで、旅の楽しみを届ける」ことをテーマに、さまざまな国と地域で、ポケモンがデザインされた飛行機「ピカチュウジェット」を就航する取り組みです。
   translation: 契机是公司内部志愿成员于2020年发起的“飞翔皮卡丘计划”。该计划以“连接人与人、人与地区，传递旅行的乐趣”为主题，在多个国家和地区执飞绘有宝可梦涂装的“皮卡丘彩绘机”。
@@ -92,14 +92,14 @@ parallel_items:
   translation: 打头阵的是今年3月在巴厘岛举办的活动。当地人气偶像团体JKT48与皮卡丘的联袂合作、皮卡丘与舞者们的精彩表演等极具凝聚力的舞台令现场气氛高涨。尤其是皮卡丘登场那一刻，全场孩子们更是发出了清脆热烈的欢呼声。
   note: JKT48是以印度尼西亚雅加达为活动据点的偶像团体，为AKB48的海外姐妹团。
 - type: image
-  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/003.jpg
+  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/003.webp
   alt: 巴厘岛“Pikachu's Indonesia Journey”夜间露天主舞台，四只皮卡丘与舞者同台演出，台下人头攒动并点缀着巨型精灵球气球
 - original: 5月にはスラバヤ、8月にはジョグジャカルタでも、ショッピングモールを中心としたイベントをそれぞれ開催。吹き抜けを活用したダンスステージほか、ポケモンカードの体験コーナーなどを用意しました。
   translation: 5月在泗水、8月在日惹也分别举办了以购物中心为主会场的活动，除了利用中庭空间搭建舞蹈舞台，还设置了宝可梦卡牌体验区等。
 - original: また、アジアで人気の高いマラソンをかけ合わせた「ポケモンRUN」や、2022年にインドネシア語対応を開始したスマートフォン向けゲーム『Pokémon GO』の関連イベントを実施。ゲーム内イベントとリアルイベントを連動させることで、より臨場感のある体験をつくり上げることができました。
   translation: 此外，我们还结合亚洲颇受欢迎的马拉松项目举办了“宝可梦RUN”，并开展了于2022年支持印尼语的智能手机游戏《Pokémon GO》的联动活动。通过将游戏内活动与线下活动相结合，打造出更具临场感的体验。
 - type: image
-  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/004.jpg
+  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/004.webp
   alt: 印度尼西亚“宝可梦RUN”路跑活动现场，身着统一黄蓝配色印号活动衫的跑者们沿着橙色锥筒赛道奔跑
 - original: ジャカルタでは、インドネシア史上最大となる1600機のドローンを使ったスペシャルライブを開催。前例のない取り組みだけに、実現に向けた準備過程では数々の困難に直面しました。しかし、現地パートナー企業の協力によってイベントは成功し、ライブ会場は大きな歓声に包まれました 。
   translation: 在雅加达，我们举办了动用1600架无人机、创印度尼西亚史上最大规模的特别演出。正因这是尚无先例的尝试，筹备过程中面临了重重困难；但在当地合作伙伴的鼎力协助下，活动圆满成功，演出现场被热烈欢呼声所包围。
@@ -110,7 +110,7 @@ parallel_items:
 - original: 「今回のイベントは、アジア事業本部にとって、これまでにない規模の挑戦でした。アジア事業本部の枠を超え、社内のあらゆる部門の協力を得ながら柔軟でチャレンジングな取り組みができたことが、今回の成功要因の一つです」と、担当者は振り返ります。
   translation: 负责人回顾道：“本次活动对亚洲事业本部而言是一次规模空前的挑战。我们打破部门壁垒，在公司各个部门的协助下灵活推进富于挑战性的方案，这是本次取得成功的重要原因之一。”
 - type: image
-  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/005.jpg
+  image: /assets/img/interviews/2024-10-16-corporate-topic-26-indonesia-pikachu-jet-garuda-journey/005.webp
   alt: 雅加达夜空中由1600架无人机拼出的发光字样“Pikachu's Indonesia Journey”与精灵球图案，下方观众纷纷举起手机拍摄
 - original: 担当者の心に強く残っているのは、インドネシアの伝統衣装であるバティックを着たピカチュウがライブに登場したときのこと。現地の方々が「ポケモンがインドネシアにちゃんと向き合ってくれているのがわかって嬉しい」と喜んでくれました。
   translation: 令负责人印象尤为深刻的，是身穿印度尼西亚传统服饰巴迪克的皮卡丘登上舞台的那一刻。当地观众欣喜地表示：“能感受到宝可梦是在认真对待印度尼西亚的，我们非常开心。”

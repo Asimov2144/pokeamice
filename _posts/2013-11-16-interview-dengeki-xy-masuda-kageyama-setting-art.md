@@ -205,7 +205,7 @@ parallel_items:
   image: /assets/img/interviews/2013-11-16-interview-dengeki-xy-masuda-kageyama-setting-art/011.jpg
   alt: 《宝可梦 X·Y》女主角房间与自家住宅一、二层俯视设定资料
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-dengeki-xy-masuda-kageyama-setting-art/012.jpg
+  image: /assets/img/interviews/2013-11-16-interview-dengeki-xy-masuda-kageyama-setting-art/012.webp
   alt: 密阿雷市地标棱镜塔设定插画
 - type: image
   image: /assets/img/interviews/2013-11-16-interview-dengeki-xy-masuda-kageyama-setting-art/013.jpg

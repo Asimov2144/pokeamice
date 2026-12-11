@@ -55,7 +55,7 @@ recruit:
 parallel_items:
 - type: image
   hidden: true
-  src: /assets/img/interviews/2015-gamefreak-recruit-designers/keyvisual.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-designers/keyvisual.webp
   alt: 误采自2017年版图形设计师访谈（J.K.、Y.U.、H.O.）的主视觉横幅，与2015年版受访者不符
 - type: text
   original: 'ここ1年、多種多様な経歴の人達が入社してきてくれているグラフィックセクション。
@@ -88,7 +88,7 @@ parallel_items:
 
     我的目标是一边品尝各地特产，一边走遍日本所有的名城古堡。'
   role_zh: UI设计师
-  avatar: /assets/img/interviews/2015-gamefreak-recruit-designers/profile_01.png
+  avatar: /assets/img/interviews/2015-gamefreak-recruit-designers/profile_01.webp
 - type: profile
   speaker: A.I.
   speaker_orig: A.I. モーションデザイナー
@@ -103,7 +103,7 @@ parallel_items:
 
     游戏之外我最喜欢的娱乐项目是过山车！日本国内只差最后一处就全制霸了，下一步打算去美国挑战。'
   role_zh: 动作设计师
-  avatar: /assets/img/interviews/2015-gamefreak-recruit-designers/profile_02.png
+  avatar: /assets/img/interviews/2015-gamefreak-recruit-designers/profile_02.webp
 - type: profile
   speaker: T.A.
   speaker_orig: T.A. エフェクトデザイナー
@@ -118,7 +118,7 @@ parallel_items:
 
     最近迷上了看《海绵宝宝》动画，那种没正经、随性展开的剧情特别治愈人心。'
   role_zh: 特效设计师
-  avatar: /assets/img/interviews/2015-gamefreak-recruit-designers/profile_03.png
+  avatar: /assets/img/interviews/2015-gamefreak-recruit-designers/profile_03.webp
 - type: heading
   level: 2
   original: ソーシャルゲーム業界やアニメーション業界からの転職
@@ -165,7 +165,7 @@ parallel_items:
     不过实习时阴差阳错进了一家动画公司，觉得那里的工作挺有意思，结果就顺势入职了。'
 - type: image
   hidden: true
-  src: /assets/img/interviews/2015-gamefreak-recruit-designers/photo_01.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-designers/photo_01.webp
   alt: 误采自2017年版访谈的J.K.单人照，与2015年版受访者不符
 - type: text
   speaker: T.A.
@@ -247,7 +247,7 @@ parallel_items:
   translation: 实际入职之后感觉如何？
 - type: image
   hidden: true
-  src: /assets/img/interviews/2015-gamefreak-recruit-designers/photo_02.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-designers/photo_02.webp
   alt: 误采自2017年版访谈的H.O.单人照，与2015年版受访者不符
 - type: text
   speaker: A.I.
@@ -309,7 +309,7 @@ parallel_items:
     以前在动画行业时，从定构图、设运镜到调角色动作，一整个镜头全由我一人包办，很想把那段经验用在这里。'
 - type: image
   hidden: true
-  src: /assets/img/interviews/2015-gamefreak-recruit-designers/photo_03.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-designers/photo_03.webp
   alt: 误采自2017年版访谈的Y.U.单人照，与2015年版受访者不符
 interview_id: PKMN-1025
 ---

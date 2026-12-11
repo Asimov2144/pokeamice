@@ -62,10 +62,10 @@ parallel_items:
 - original: 遊び始めると，いつの間にか時間が過ぎてしまう，不思議な中毒性がある「ソリティ馬」
   translation: 《纸牌赛马》有种让人停不下来的吸引力，一玩起来，不知不觉时间就过去了。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/002.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/002.webp
   alt: 《纸牌赛马》比赛上屏实机截图（平均步速，剩余1800米）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/003.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/003.webp
   alt: 《纸牌赛马》马匹属性界面截图（火球小子，等级1，下一场皋月赏）
 - original: しかも話を聞けば，ゲームフリークでは，「GEAR」という制度を社内で設けてオリジナルタイトルの開発を強化，今後も続々とオリジナルタイトルを発表していく予定なのだという。ポケモンの開発会社として知られる同社が，今このタイミングでオリジナルのゲーム開発に注力する意味，そして“自社パブリッシング”というチャレンジに踏み出した理由とはなんなのだろうか。
   translation: 听他们介绍，GAME FREAK 还在公司内部设立了名为 GEAR 的制度，加强原创游戏开发，并计划今后陆续推出更多原创作品。以《宝可梦》开发商闻名的他们，为什么选择在这个时候投入原创游戏，又为什么决定尝试自己发行？
@@ -123,7 +123,7 @@ parallel_items:
   translation: 渡边哲也：GAME FREAK 董事兼开发一部部长。从公司草创时期便在此工作，以程序员身份参与多部《宝可梦》作品，负责过游戏核心部分的设计和构建。目前担任主要负责原创作品的开发一部部长兼董事，统筹公司的整体开发工作。
   type: note
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/005.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/005.webp
   alt: 接受采访的GAME FREAK董事兼开发一部部长渡边哲也
 - original: まず「GEAR」という取り組みについてご説明しますと，これは，プログラマーだろうがデザイナーだろうが，企画書を書いて，それに賛同する人が自分を含めて3人以上集められれば，3か月間そのゲームを作ってよいという，ゲームフリーク社内の新しい制度です。新しいといっても，もう3年くらい前からやっているんですけど。
   role: answer
@@ -170,7 +170,7 @@ parallel_items:
   translation: 杉森建：GAME FREAK 董事、美术总监。在公司开始制作游戏之前，从小众杂志《GAME FREAK》创刊时起便参与其中，曾与田尻智一同构思《宝可梦》，并负责 GAME FREAK 多部作品的角色设计。他也曾是一名职业漫画家。
   type: note
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/006.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/006.webp
   alt: 接受采访的GAME FREAK董事兼美术总监杉森建
 - original: 最近になってようやくそういう形になった，ということですね。以前は，「ポケットモンスター」に掛かり切りで，事実上，他のラインを持つというのが無理だったんですけど，「難しいですね」って言ってるだけだと何もできないので，「無理矢理にでもやってみようじゃないか」っていうのが，今回の「GEAR」って取り組みなんです。そもそもウチは，そんなに大きな会社じゃありませんから，複数のラインを動かすこと自体が難しかったんですよ。
   role: answer
@@ -245,7 +245,7 @@ parallel_items:
   speaker: 杉森建
   translation: 对。我们本来就是一群兴趣比较专的人，一旦想做自己喜欢的游戏，往往就会做得比较小众，所以很多企划不容易被发行商看中。《宝可梦》会加入通信功能，也只是因为这款游戏需要它，仅此而已，和当时什么东西流行没有关系。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/007.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/007.webp
   alt: 讲述自主发行构想的渡边哲也
 - original: 正直な話，例えば「ソリティ馬」だって，これをどこかのパブリッシャさんに売り込んでこいって言われたら，僕は途方に暮れますよ（笑）。
   role: answer
@@ -324,7 +324,7 @@ parallel_items:
   speaker: 渡边哲也
   translation: 心里总有点不是滋味，对吧（苦笑）。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/008.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/008.webp
   alt: 谈及原创角色设计与开发环境的杉森建
 - original: 一所懸命にキャラクターを作ってる人間からすると，ちょっときついなあと。やっぱりショックだったりする。そういう思いは，あんまり今の現場にはさせたくないなって気持ちもあって。できる限り，自由に作れるって部分を尊重したいとは思っています。
   role: answer
@@ -349,34 +349,34 @@ parallel_items:
   image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/010.jpg
   alt: 宝可梦官方立绘：火恐龙（2003年3月28日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/011.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/011.webp
   alt: 宝可梦官方立绘：喷火龙（2003年4月3日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/012.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/012.webp
   alt: 宝可梦官方立绘：杰尼龟（2003年3月24日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/013.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/013.webp
   alt: 宝可梦官方立绘：卡咪龟（2003年3月25日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/014.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/014.webp
   alt: 宝可梦官方立绘：水箭龟（2003年4月4日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/015.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/015.webp
   alt: 宝可梦官方立绘：妙蛙种子（2003年3月10日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/016.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/016.webp
   alt: 宝可梦官方立绘：妙蛙草（2003年3月10日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/017.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/017.webp
   alt: 宝可梦官方立绘：妙蛙花（2003年3月10日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/018.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/018.webp
   alt: 宝可梦官方立绘：火稚鸡（2002年7月25日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/019.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/019.webp
   alt: 宝可梦官方立绘：力壮鸡（2002年10月17日）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/020.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/020.webp
   alt: 宝可梦官方立绘：火焰鸡（2002年10月18日）
 - type: heading
   level: 2
@@ -387,7 +387,7 @@ parallel_items:
   speaker: 4Gamer
   translation: 听两位介绍 GEAR，我还想问问，公司里是否另有培养新人、传授经验之类的制度？
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-011.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-011.webp
   alt: 谈及新人培养与社内氛围的渡边哲也
 - original: もちろん，社内に教育担当みたいな人間はいますし，何かしら次の世代に伝えようって動きはやってます。ただ，一口に教育といっても，担当する職務によっていろいろと変わって来ますから，会社全体で一貫性がある取り込みをやれているかっていうと，なかなか難しいですね。でも，ウチの古参の考え方というか，彼らの持つ“空気感”みたいなものは，一緒に仕事をしていくなかで受け継がれていると思いますよ。
   role: answer
@@ -434,7 +434,7 @@ parallel_items:
   speaker: 渡边哲也
   translation: 是的。开发《纸牌赛马》时，我们几乎没有干涉，完全交给他们，最后就做出了这款游戏。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-038.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-038.webp
   alt: 谈及游戏世界观自洽的杉森建
 - original: 彼らは，逆に「こんなことやっていいのか？」という心配をずっとしていたみたいだけどね。ゲームフリークって，割とゲームの世界観の“整合性”だったり，“理屈”みたいな部分を大事にしている会社なんですけど，「ソリティアをやると馬が走る……みたいなことをやっていいんでしょうか？」っていうのを，彼らはとても心配していた。まぁ僕的には，「劇中でちゃんと突っ込んでれば大丈夫だよ」って言って，背中を押していたぐらいだったんですけど。
   role: answer
@@ -478,7 +478,7 @@ parallel_items:
   speaker: 杉森建
   translation: 是的。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/023.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/023.webp
   alt: 《纸牌赛马》官方主视觉图（骑手策马竞逐与飞舞的扑克牌）
 - type: heading
   level: 2
@@ -506,7 +506,7 @@ parallel_items:
   speaker: 渡边哲也
   translation: 智能手机出现以后，接触游戏的人确实更多了，我觉得这是件好事。市场上有了新的活力，对开发者来说就是机会。不过……
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-009.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-009.webp
   alt: 谈及智能手机时代游戏市场变化的渡边哲也
 - original: ただ一方では，「ゲームを遊ぶ」って行為そのものの価値は失われないようにしないといけない，とも思っています。業界全体でそれなりのクオリティのものをちゃんと作って，お客さんに満足してもらうようにしていかないと。あんまり“焼き畑的”なものばかりが溢れちゃうのは，やっぱり心配なんです。その辺は，うまいこと業界のみんなでやっていきたいですよね。あ，僕らも頑張りますんで（笑）。
   role: answer
@@ -551,7 +551,7 @@ parallel_items:
   speaker: 杉森建
   translation: 《龙之皇冠》这款游戏，也像是把那股热情全凝聚在里面了。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-020.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-020.webp
   alt: 与渡边哲也对谈中的杉森建
 - type: heading
   level: 2
@@ -600,7 +600,7 @@ parallel_items:
   speaker: 4Gamer
   translation: 而两位担心的，更多是这样做会消耗掉游戏本身的价值，是吗？
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-015.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-015.webp
   alt: 谈及创作与商业平衡的杉森建
 - original: そこは両方ですね。これは別にゲーム業界に限らないと思うんですけど，やっぱり自制心みたいなものって，僕は大事だと思うんです。えげつなかったり，それは不健康だろうっていうものに対しては，やっぱりどこかでブレーキをかけていかないといけない。
   role: answer
@@ -655,7 +655,7 @@ parallel_items:
   speaker: 4Gamer
   translation: 您说“前后讲得通”，具体是指什么？
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-019.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-019.webp
   alt: 讲解精灵球设定与世界观结合的杉森建
 - original: ゲームの仕様でいえば，例えば「モンスターをボールに入れて持ち歩く」という設定がなぜ出来たかというと，自分のキャラクターの後ろに“モンスターをぞろぞろ歩かせる表現”が，ゲームボーイというハードウェアでは性能的に難しかったからなんですね。でも，何の理屈もなしに後ろに誰もいなかったら，それは変だろうってことで，じゃあ「ポケットに入ってるってことにしよう！」みたいな設定が生まれたわけです。ゲームの仕組みと世界観が密接に結びついてるのが，ウチのやり方といいますか。
   role: answer
@@ -687,7 +687,7 @@ parallel_items:
   speaker: 渡边哲也
   translation: 这个点子很有趣。把付费这件事本身做成玩法，成为游戏的卖点，我觉得是个很好的尝试。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-018.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-018.webp
   alt: 访谈中认真倾听与发言的杉森建（左）与渡边哲也（右）
 - type: heading
   level: 2
@@ -730,7 +730,7 @@ parallel_items:
   speaker: 杉森建
   translation: 不过，大家好像反而太刻意了，拿出来的东西总有点像已经存在的作品。结果我们就一个接一个地给否了。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-021.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-021.webp
   alt: 谈及手机游戏企划与GEAR定位的渡边哲也
 - original: 内容そのものがまったく悪いわけじゃないんですけど，ちょっとこう，なんだろうな。それこそさっきお話した後追いに近いビジネスモデルの企画だったりすると，あえて僕らがチャレンジする必要があるのかなって思っちゃう。「GEAR」のコンセプトと照らし合わせると，どうしても優先度としては低めの企画になっちゃうんですよね。
   role: answer
@@ -768,7 +768,7 @@ parallel_items:
   image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/030.jpg
   alt: 《纸牌赛马》赛马比赛上屏截图（慢步速，剩余1800米）
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/031.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/031.webp
   alt: 《纸牌赛马》商店上屏截图（店员燕与扭蛋机器人）
 - original: ああ，僕が「ソリティ馬」に感じた凄さも，まさにそういう部分なんです。表面的なアイデアの良し悪しではなくて，“ゲームデザイン全体の整合性”とでも言うんでしょうか。とにかく，そういう部分が本当に凄いなと思って。
   role: question
@@ -831,7 +831,7 @@ parallel_items:
   speaker: 4Gamer
   translation: 是这样吗？
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-022.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-022.webp
   alt: 回忆出道作《Quinty》开发思路的杉森建
 - original: 当時は，画面がスクロールしていくゲームが一番はやっていて，最後に巨大なボスキャラが出る――みたいなものが主流だったんですけれど，仲間と集まっては「なんで，そうなんだろうね？」っていう話をよくしていたんですね。そして僕ら自身がゲームを作るときには，「じゃあもう，画面は固定にしよう！」とか「ボスキャラは大きくしない！」とか，全部その当時の逆張りでやろうと決めた。
   role: answer
@@ -928,7 +928,7 @@ parallel_items:
   speaker: 杉森建
   translation: 当然，正因为《宝可梦》取得了成功，我们才有条件这样做。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-035.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-035.webp
   alt: 对谈中的杉森建（左）与渡边哲也（右）
 - type: heading
   level: 2
@@ -947,7 +947,7 @@ parallel_items:
   speaker: 杉森建
   translation: 是啊，以前特别随意，基本上还保留着学生社团的作风。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-014.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-014.webp
   alt: 回忆《宝可梦 红·绿》开发时期趣事的渡边哲也
 - original: 「赤・緑」を作っていたときなんかは，PCが足りないからっていって，一台のPCを僕ともう一人で使い回していたんですよ。彼が朝方から夕方まで使って，僕が夕方に出社してきて朝までやるみたいな，そんな仕事のしかたでしたからね。もう，労働基準法とかそういう体裁がまったくなくて，会社としてどうなんだって感じで。
   role: answer
@@ -994,7 +994,7 @@ parallel_items:
   speaker: 4Gamer
   translation: 我总觉得，要做出真正好玩的游戏，也需要一点像学校文化节前夜那样，大家一起热火朝天准备的劲头。光是坐在一本正经的工作会议里，真的能做出有趣的东西吗？我有点怀疑。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-013.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-013.webp
   alt: 笑着分享创作心得的杉森建
 - original: そうですねぇ。その意味で言うと，僕は今でも「良いアイデアの8割ぐらいはバカ話から生まれる」と思っているんですよ。だから，すごくクソ真面目に会議を仕切ったりするような人がいると，僕はちょっと「おい！」って言いたくなるっていうか（笑）。
   role: answer
@@ -1044,7 +1044,7 @@ parallel_items:
   speaker: 杉森建
   translation: 不过，创造新东西这件事，确实有不能只按生意来算的部分。至少我觉得，这些东西还是值得珍惜的。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-016.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-016.webp
   alt: 谈及GEAR项目现状与盈利课题的渡边哲也
 - original: まぁ結局のところ，僕らは純粋にゲームが好きで，自分達が好きに作ったものをみんなに遊んでもらいたい――ということを，延々と学生のようにやっているに過ぎないのかもしれませんね。
   role: answer
@@ -1075,7 +1075,7 @@ parallel_items:
   speaker: 杉森建
   translation: 毕竟，我们是一群爱唱反调的人嘛。
 - type: image
-  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-036.jpg
+  image: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/source-036.webp
   alt: 访谈尾声相视谈笑的杉森建（左）与渡边哲也（右）
 - original: 「ソリティ馬」という作品，そして「GEAR」という取り組みについての話を切り口に，ゲームフリークという会社のあり方や考え方を探ってみた今回のインタビュー。「ポケットモンスター」という大ヒットシリーズを手がけながらも，彼らの考え方や方向性は，むしろインディーズにも似通っており，今なお衰えない反骨精神こそが“ゲームフリークらしさ”の原点なのかもしれない――そんな印象を受けた取材であった。
   role: commentary

@@ -63,7 +63,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 系列的每一作在开发时都会确立几个核心主题，我们也会设法让标题与这些主题相呼应。在《宝可梦 X·Y》中，一条重要主线就是在不同人之间寻找共同点：正如字母X的线条都会汇聚于中心一样，各种不同的观念也能在某个共同点上相遇。
 - type: image
-  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/002.jpg
+  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/002.webp
   alt: GAME FREAK 总监增田顺一接受采访时的近景肖像照
 - original: Con Bianco e Nero 2 avete compiuto l'insolita scelta di sviluppare dei seguiti diretti di giochi precedenti. Come mai? E possiamo aspettarci lo stesso anche da X e Y?
   role: question
@@ -82,7 +82,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 目前我暂不方便透露登场宝可梦的确切数量；至于版本差异，最明显的便是各自代表的传说的宝可梦：哲尔尼亚斯象征永恒，伊裴尔塔尔则代表毁灭，这两个主题也会在剧情中带来细微区别。从系列初代起，我们就推出多个版本以鼓励玩家分享彼此的体验；《X·Y》的目标同样如此，我们希望由玩家自己在游玩中亲自发掘这些不同。
 - type: image
-  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/003.jpg
+  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/003.webp
   alt: 妙蛙种子、小火龙与杰尼龟围着 Game Boy 游玩的同人插画（上方以未知图腾拼出 POCKET MONSTERS 字样）
 - original: Tornando al cuore del gameplay, a cosa è dovuto l'arrivo delle Megaevoluzioni?
   role: question
@@ -119,7 +119,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 宝可梦虚拟银行是一项云端服务，最多可存放三千只不同的宝可梦，当游戏内电脑盒子的空位用尽时会非常实用。此外，依托云端也让交换体验变得格外流畅——比如如果你同时购买了两个版本，就能在两作之间共享自己的收藏。随宝可梦虚拟银行一同推出的还有“宝可梦虚拟传送”，这款应用可以将前作中的宝可梦上传至宝可梦虚拟银行：由于任天堂DS与任天堂3DS的Wi-Fi通信协议互不兼容，我们绝不能让玩家就此失去自己所有的宝可梦，因此这是一项必不可少的配套工具。
 - type: image
-  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/004.jpg
+  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/004.webp
   alt: 《宝可梦 X·Y》新宝可梦冰雪巨龙官方立绘
 - original: Come abbiamo più volte notato durante questa intervista, il mondo dei Pokémon si sviluppa anche nella vita reale. Quella di dare Pokémon speciali a determinati eventi è una tradizione storica per la serie, ma ultimamente sembra che sia diventato molto più facile ottenerli e alcuni giocatori rimpiangono i vecchi tempi. Hai qualche commento a riguardo?
   role: question
@@ -147,7 +147,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 轮滑鞋正是着眼于类比摇杆带来的斜向移动而设计的：过去玩家只能用十字键按网格移动，那套方式对部分人而言或许更简单，而如今斜向移动打开了全新的探索体验——只要熟悉了新操作，轮滑鞋就是探索世界的最佳工具。
 - type: image
-  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/005.jpg
+  image: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/005.webp
   alt: 《宝可梦 X·Y》卡洛斯地区官方全貌地图插画
 - original: 'Ora una domanda sul sonoro: molti giocatori vorrebbero ritrovare le voci dei Pokémon che hanno imparato a conoscere guardando la serie animata. E'' un''opzione che avete preso in considerazione?'
   role: question

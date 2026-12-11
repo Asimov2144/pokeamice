@@ -499,7 +499,7 @@ parallel_items:
   original: 第3回：森本茂樹 バトルプログラマー編（ミュウ誕生の真実と通信対戦の苦闘）
   translation: 第3回：森本茂树 战斗程序员篇（梦幻诞生的真相与通信对战的苦斗）
 - type: image
-  src: /assets/img/interviews/1997-10-16-interview-gamefreak-official-red-green-staff/05_morimoto.jpg
+  src: /assets/img/interviews/1997-10-16-interview-gamefreak-official-red-green-staff/05_morimoto.webp
   alt: 森本茂树（GAME FREAK程序员 / 宝可梦设计师）
   caption: 森本茂树（GAME FREAK程序员 / 宝可梦设计师）
 - type: dialogue
@@ -666,7 +666,7 @@ parallel_items:
   original: 第4回：太田健程 プログラマー編（空手王と林原めぐみさんへの熱き想い）
   translation: 第4回：太田健程 程序员篇（空手王与对林原惠美的炽热情愫）
 - type: image
-  src: /assets/img/interviews/1997-10-16-interview-gamefreak-official-red-green-staff/06_ohta.png
+  src: /assets/img/interviews/1997-10-16-interview-gamefreak-official-red-green-staff/06_ohta.webp
   alt: 太田健程（GAME FREAK程序员 / 空手王）
   caption: 太田健程（GAME FREAK程序员 / 空手王）
 - type: dialogue
@@ -1027,7 +1027,7 @@ parallel_items:
   translation: 呼啊呼啊呼啊……调整一下心情。
   role: question
 - type: image
-  src: /assets/img/interviews/1997-10-16-interview-gamefreak-official-red-green-staff/04_pikachu.png
+  src: /assets/img/interviews/1997-10-16-interview-gamefreak-official-red-green-staff/04_pikachu.webp
   alt: 皮卡丘记者（GAME FREAK初代吉祥物记者）
   caption: 皮卡丘记者插图（GAME FREAK早期官网采访栏目）
 interviewee: 田尻智, 杉森建, 森本茂树, 太田健程, 增田顺一

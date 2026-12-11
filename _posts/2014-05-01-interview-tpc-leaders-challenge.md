@@ -26,8 +26,8 @@ interviewee: 河本拓、鹿瀬島英介、福嶋ゆかり
 interviewer: 株式会社ポケモン 招聘团队
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2014-05-01-tpc-leaders-interview/topimg.jpg
-  translation: /assets/img/interviews/2014-05-01-tpc-leaders-interview/topimg.jpg
+  original: /assets/img/interviews/2014-05-01-tpc-leaders-interview/topimg.webp
+  translation: /assets/img/interviews/2014-05-01-tpc-leaders-interview/topimg.webp
   alt: 株式会社宝可梦三位部门部长合影：左起为河本拓、鹿瀬島英介、福嶋ゆかり
   caption: 株式会社宝可梦核心管理者专访：左起为河本拓、鹿瀬島英介、福嶋ゆかり
 - type: text
@@ -51,8 +51,8 @@ parallel_items:
   original: 宣伝の視点　携われる領域は、企画から販売まで。ポケモンで身につくプロデュース力とは ｜ 河本 拓
   translation: "宣传视角：从企划到销售全面参与，在宝可梦历练出的制作统筹力 ｜ 河本拓"
 - type: image
-  original: /assets/img/interviews/2014-05-01-tpc-leaders-interview/cont1_topimg.jpg
-  translation: /assets/img/interviews/2014-05-01-tpc-leaders-interview/cont1_topimg.jpg
+  original: /assets/img/interviews/2014-05-01-tpc-leaders-interview/cont1_topimg.webp
+  translation: /assets/img/interviews/2014-05-01-tpc-leaders-interview/cont1_topimg.webp
   alt: 市场营销本部媒体企划部部长河本拓接受专访
   caption: 河本拓（Taku Kawamoto）——市场营销本部 媒体企划部部长
 - type: image
@@ -273,8 +273,8 @@ parallel_items:
   original: ブランド管理の視点 ポケモンの価値を守りながら、よりおもしろいものを 部署を変わるごとに獲得した、それぞれの視点 ｜ 福嶋 ゆかり
   translation: "品牌管理视角：守护宝可梦价值的同时创造更多趣味——历次轮岗沉淀的多元视野 ｜ 福嶋ゆかり"
 - type: image
-  original: /assets/img/interviews/2014-05-01-tpc-leaders-interview/cont3_topimg.jpg
-  translation: /assets/img/interviews/2014-05-01-tpc-leaders-interview/cont3_topimg.jpg
+  original: /assets/img/interviews/2014-05-01-tpc-leaders-interview/cont3_topimg.webp
+  translation: /assets/img/interviews/2014-05-01-tpc-leaders-interview/cont3_topimg.webp
   alt: 开发本部品牌管理部部长福嶋ゆかり接受专访
   caption: 福嶋ゆかり（Yukari Fukushima）——开发本部 品牌管理部部长
 - type: text

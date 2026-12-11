@@ -41,14 +41,14 @@ parallel_items:
   original: 'Prologue: Nintendo Power Chats with Pokémon Bigwigs (Issue 134)'
   translation: プロローグ：Nintendo Powerがポケモンの重鎮たちに直撃インタビュー（第134号）
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.webp
   caption: 『Nintendo Power』第134号表紙（2000年7月号）：北米発売直前にゲームフリークの中核開発陣へ迫る。
 - type: heading
   translation: 転載元サイトによる前書き
 - original: Normally, I only publish Pokemon interviews that I’ve paid to have translated from their original Japanese texts. Like this2011 interviewwhere Ken Sugimori explains the origin stories of Gen 5’s Starter Pokemon. But the interview you’ll be reading below was actually published in English, in the July 2000 issue of Nintendo Power Magazine. But since the magazine is defunct, and the interview is almost two decades of old, I thought it would be a good idea to archive it here and add some commentary based on what we’ve learned in the 20 years since.
   translation: 普段、私は日本語の原文から有料で翻訳してもらったポケモンのインタビュー記事だけを掲載している。たとえば2011年に杉森建氏が第5世代の最初のパートナーとなるポケモンの誕生秘話を語ったインタビューのようなものだ。だが、これから読んでいただくインタビューは、実は2000年7月号の『Nintendo Power』誌に英語で掲載されたものなのである。とはいえ、同誌はすでに休刊しており、このインタビューも20年近く前のものになるため、ここにアーカイブとして残し、この20年間で明らかになった情報をもとにいくつか解説を加えておくのは良い考えだと思った。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Photo.png
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Photo.webp
   caption: ゲームフリークとクリーチャーズの6名の主創による貴重な集合写真（左から）：増田順一、石原恒和、杉森建、森本茂樹、太田健程、一之瀬剛。
 - type: heading
   translation: 転載者による補足：人物紹介（2019年時点の情報）
@@ -71,13 +71,13 @@ parallel_items:
   original: Composer for Gold & Silver
   translation: 『ポケットモンスター 金・銀』の作曲家。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/001.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/001.webp
 - type: heading
   level: 2
   original: 'Chapter 1: Evolving Beyond Red & Blue — The 3.5-Year Development of Gold & Silver'
   translation: 第1章：『赤・緑』からの進化——3年半に及んだ『金・銀』の開発
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/RBY.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/RBY.webp
   caption: 赤・青・黄の3色に彩られた初代の伝説が、『金・銀』の革新にとって最も堅固かつ挑戦的な土台となった。
 - speaker: Nintendo Power
   original: 'Nintendo Power: The first Pokémon games came in three colors: Red, Blue and Yellow. Is there any reason you chose Gold and Silver for the new Pokémon games?'
@@ -104,13 +104,13 @@ parallel_items:
   translation: 増田氏：「これまでと同じポケモンの世界なんですが、物語は別のものになっています。新しいポケモンもたくさん登場しますよ。現時点ではこれ以上はお話しできないんです」。
   role: answer
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/JP-Gold.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/JP-Gold.webp
   caption: 『ポケットモンスター 金』日本版パッケージ：ホウオウが羽ばたく姿は、携帯型RPGが新たな技術的時代へ突入したことを示している。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/002.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/002.webp
   caption: 'Japanese Gen 1: Feb 1996 – Sep 1998'
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/003.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/003.webp
   caption: 'North American Gold & Silver: October 2000'
 - type: heading
   level: 2
@@ -145,20 +145,20 @@ parallel_items:
   translation: 太田氏：「僕はプログラミングを担当していました。もっと使いやすいプログラムシステムを作ろうとしたんです。いくつかは変更できたんですけど、スケジュールがすごくタイトだったので、全部とはいきませんでした」。
   role: answer
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Iwata.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Iwata.webp
   caption: 当時HAL研究所の社長であった岩田聡が自ら画像圧縮ツールを作成し、容量が限界に達していた『金・銀』を救い、完全なカントー地方のマップをカートリッジに収めることを可能にした。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/004.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/004.webp
 - original: And as I explained in my video aboutGen 2’s cut content, Satoru Iwata even volunteered to help Game Freak with their programming problems in Gold & Silver. This is despite the fact Iwata was actually president of HAL Laboratories at the time, not a member of Game Freak — he just helped out with their data compression issues for the fun of it.
   translation: そして、第2世代の没データについて解説した私の動画でも説明したように、岩田聡氏は『金・銀』のプログラミングの問題を手伝うために自ら名乗り出て、ゲームフリークを支援してくれたのだ。当時、岩田氏はHAL研究所の社長であり、ゲームフリークのメンバーではなかったにもかかわらずである。彼はただ純粋に楽しむために、データ圧縮の問題を手伝ってくれたのである。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/005.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/005.webp
 - type: heading
   level: 2
   original: 'Chapter 3: Hundreds of Scrapped Pokemon — Ken Sugimori on Spaceworld 1997 & Hoothoot'
   translation: 第3章：数百の没ポケモン——杉森建氏が語るスペースワールド1997とホーホー
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/SW-Intro.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/SW-Intro.webp
   caption: 1997年の任天堂スペースワールドで公開された『ポケットモンスター 金・銀』初期体験版のオープニング画面には、後に完全に再構築される膨大な幻の設定が込められていた。
 - speaker: Nintendo Power
   original: Nintendo Power:Are there any new Pokémon like Mew in Gold and Silver?
@@ -182,12 +182,12 @@ parallel_items:
 - original: But here, Sugimori’s saying they created HUNDREDS of new Pokemon for Gen 2. Most of these Pokemon ended up getting scrapped, with only 100 making their way into the final product. We know at least 40-70 were cut from the Spaceworld build, but it sounds like an even larger number of Pokemon were cut either before Spaceworld, or after — in the two years between the Spaceworld ’97 demo and the games’ 1999 launch in Japan.
   translation: しかしここで杉森氏は、第2世代のために何百匹もの新しいポケモンを作ったと語っている。その大半は結局没となり、最終的な製品に残ったのは100匹だけだった。スペースワールド版から少なくとも40〜70匹がカットされたことはわかっているが、どうやらそれ以上の数のポケモンが、スペースワールドの前、あるいは後にカットされたようだ。つまり、1997年のスペースワールドでのデモから、1999年の日本発売までの2年間の間に、である。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/006.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/006.webp
   caption: My tweet about a scrapped G&S demo design
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/007.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/007.webp
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Satoshi-Manga.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Satoshi-Manga.webp
 - type: heading
   level: 2
   original: 'Chapter 4: Favorite Companions & The Secret of Mew — Two Weeks Before Gold Master'
@@ -209,7 +209,7 @@ parallel_items:
   translation: 杉森氏：「ホーホーですね。足が1本しかないんです。僕が子どもの頃、鳥を飼っていたんですけど、ある日その鳥が片足で立っているのを見て驚いたんです。後から、あの種類の鳥には普通のことだと知ったんですけど、すでにすごく印象に残っていて忘れられなかったんですね。それがきっかけでホーホーを作ったんです」。
   role: answer
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Hoot.png
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Hoot.webp
   caption: ホーホーの片足立ちと時計の歯車を思わせるデザイン：杉森建が子どもの頃に愛した鳥が片足を交互に入れ替える生態と、ゲーム内で夜を告げる振り子のイメージが見事に融合している。
 - speaker: 太田健程
   original: Ota:“Charmander. Fire-types are cool! I also like Cyndaquil, the new Fire-type Pokémon.”
@@ -220,7 +220,7 @@ parallel_items:
   translation: 森本氏：「ミュウですね。初代の『ポケットモンスター』の開発が終わる2週間前に、僕がミュウを作ったんです。ミュウにはすごくお世話になりましたね」。
   role: answer
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Shigeki.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Shigeki.webp
   caption: バトルディレクターの森本茂樹：初代カートリッジのデバッグツールを削除して空いた約300バイトの隙間を利用し、任天堂に内緒でミュウをゲームROMに永久に刻み込んだ。
 - speaker: 森本茂樹
   original: Morimoto:“We put Mew in right at the very end. The cartridge was really full and there wasn’t room for much more on there. Then the debug features which weren’t going to be included in the final version of the game were removed, creating a minuscule 300 bytes of free space. So we thought  that we could slot Mew in there. What we did would be unthinkable  nowadays!”
@@ -235,7 +235,7 @@ parallel_items:
   original: 'Chapter 5: Glimpsing the Future — Early Hints of the Third Generation'
   translation: 第5章：未来を覗く——第三世代への初期のヒント
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Sap.png
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/Sap.webp
   caption: 石原恒和が2000年夏に海外メディアへ示唆した「金・銀の後の次の正統続編」とは、まさに2年後にGBA世代を席巻した『ポケットモンスター ルビー・サファイア』であった。
 - speaker: Nintendo Power
   original: Nintendo Power:We know that Pokémon Puzzle League and Hey You, Pikachu! will soon hit the US Market, as will Gold and Silver. What is the plan for Pokémon beyond that?
@@ -248,6 +248,6 @@ parallel_items:
 - original: The “new Pokémon game” mentioned by Ishihara is of course Ruby & Sapphire, which launched on the Gameboy Advance in 2002. Selling over 16 million units combined, Ruby & Sapphire were the best-selling games to ever land on the GBA. What’s more, Ishihara’s goal of “a world without language barriers” was achieved — Ruby & Sapphire were the first games in the series to allow for trading between different language versions.
   translation: 石原氏が語った「新しいポケモンのゲーム」とは、もちろん2002年にゲームボーイアドバンスで発売された『ルビー・サファイア』である。合計で1600万本以上を売り上げた『ルビー・サファイア』は、GBAで発売されたゲームの中で最も売れた作品となった。さらに、石原氏の目標であった「言語の壁のない世界」も実現された——『ルビー・サファイア』は、シリーズで初めて異なる言語バージョン間での通信交換が可能になったゲームだったのである。
 - type: image
-  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/008.jpg
+  image: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/008.webp
   caption: Help make more articles & videos possible with a Patreon pledge
 ---

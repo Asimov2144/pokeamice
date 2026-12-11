@@ -560,7 +560,7 @@ media:
         - 一之濑刚
         - 小幡敏宏
         - 田谷正夫
-        cover: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/001.jpg
+        cover: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/001.webp
         cover_size:
         - 534
         - 494
@@ -575,7 +575,7 @@ media:
         - 增田顺一
         - 景山将太
         - 一之濑刚
-        cover: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_01.jpg
+        cover: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_01.webp
         cover_size:
         - 640
         - 424
@@ -602,7 +602,7 @@ media:
         outlet_name: Fami通
         kind: interview
         people: []
-        cover: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/01_5a3a002c3f158.jpg
+        cover: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/01_5a3a002c3f158.webp
         cover_size:
         - 618
         - 265
@@ -614,7 +614,7 @@ media:
         outlet_name: Fami通
         kind: interview
         people: []
-        cover: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/dp_main_pika.jpg
+        cover: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/dp_main_pika.webp
         cover_size:
         - 400
         - 240
@@ -626,7 +626,7 @@ media:
         outlet_name: Fami通
         kind: interview
         people: []
-        cover: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/001_l_5af9060459687.jpg
+        cover: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/001_l_5af9060459687.webp
         cover_size:
         - 640
         - 427
@@ -638,7 +638,7 @@ media:
         outlet_name: Fami通
         kind: interview
         people: []
-        cover: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/001_5d0152e94fc60.jpg
+        cover: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/001_5d0152e94fc60.webp
         cover_size:
         - 640
         - 357
@@ -651,7 +651,7 @@ media:
         kind: interview
         people:
         - 佐々木悠
-        cover: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/001.jpg
+        cover: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/001.webp
         cover_size:
         - 800
         - 567
@@ -665,7 +665,7 @@ media:
         people:
         - 增田顺一
         - 大森滋
-        cover: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/001.jpg
+        cover: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/001.webp
         cover_size:
         - 1280
         - 720
@@ -679,7 +679,7 @@ media:
         people:
         - 增田顺一
         - 大森滋
-        cover: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/01_hero_masuda_ohmori.jpg
+        cover: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/01_hero_masuda_ohmori.webp
         cover_size:
         - 720
         - 399
@@ -705,7 +705,7 @@ media:
         - 本山敬一
         - 津田明子
         - 藤本海右
-        cover: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/001.jpg
+        cover: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/001.webp
         cover_size:
         - 1280
         - 853
@@ -717,7 +717,7 @@ media:
         outlet_name: Fami通
         kind: interview
         people: []
-        cover: /assets/img/interviews/2022-08-27-interview-famitsu-sv-arceus-cedec2022-shader-pipeline/016.jpg
+        cover: /assets/img/interviews/2022-08-27-interview-famitsu-sv-arceus-cedec2022-shader-pipeline/016.webp
         cover_size:
         - 793
         - 447
@@ -732,7 +732,7 @@ media:
         - 中畑虎也
         - 塚田拓実
         - 宮川佳祐
-        cover: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/001.jpg
+        cover: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/001.webp
         cover_size:
         - 353
         - 720
@@ -761,7 +761,7 @@ media:
         - 一之濑刚
         - 北村一树
         - 岩本翔
-        cover: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/001.jpg
+        cover: /assets/img/interviews/2023-08-24-interview-famitsu-2023-cedec-sound/001.webp
         cover_size:
         - 1280
         - 719
@@ -773,7 +773,7 @@ media:
         outlet_name: Fami通
         kind: interview
         people: []
-        cover: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.jpg
+        cover: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.webp
         cover_size:
         - 1280
         - 853
@@ -788,7 +788,7 @@ media:
         - Ayase
         - ikura
         - 武田绫乃
-        cover: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/001.jpg
+        cover: /assets/img/interviews/2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv/001.webp
         cover_size:
         - 1280
         - 853
@@ -801,7 +801,7 @@ media:
         kind: interview
         people:
         - ハラ ヒュウマ
-        cover: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/001.jpg
+        cover: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/001.webp
         cover_size:
         - 767
         - 431
@@ -813,7 +813,7 @@ media:
         outlet_name: Fami通
         kind: interview
         people: []
-        cover: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/001.jpg
+        cover: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/001.webp
         cover_size:
         - 1280
         - 720
@@ -828,7 +828,7 @@ media:
         - 大森滋
         - 村田佳奈子
         - 枝川拓人
-        cover: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/001.jpg
+        cover: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/001.webp
         cover_size:
         - 1280
         - 720
@@ -850,7 +850,7 @@ media:
         kind: interview
         people:
         - 星野正昭
-        cover: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/001.jpg
+        cover: /assets/img/interviews/2026-08-20-interview-famitsu-2026-champions-hoshino-2/001.webp
         cover_size:
         - 767
         - 431
@@ -1207,7 +1207,7 @@ media:
         people:
         - 增田顺一
         - 石原恒和
-        cover: /assets/img/interviews/2013-06-12-interview-4gamer-e3-2013-xy-developer-discussion/001.jpg
+        cover: /assets/img/interviews/2013-06-12-interview-4gamer-e3-2013-xy-developer-discussion/001.webp
         cover_size:
         - 240
         - 220
@@ -1233,7 +1233,7 @@ media:
         outlet_name: 4Gamer.net
         kind: interview
         people: []
-        cover: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/001.jpg
+        cover: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/001.webp
         cover_size:
         - 1203
         - 902
@@ -1262,7 +1262,7 @@ media:
         - 增田顺一
         - 大森滋
         - 岩尾和昌
-        cover: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/001.jpg
+        cover: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/001.webp
         cover_size:
         - 512
         - 341
@@ -1276,7 +1276,7 @@ media:
         people:
         - 大森滋
         - 增田顺一
-        cover: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/001.jpg
+        cover: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/001.webp
         cover_size:
         - 1024
         - 682
@@ -1289,7 +1289,7 @@ media:
         kind: interview
         people:
         - 前泽圭一
-        cover: /assets/img/interviews/2023-08-25-interview-cedec-2023-paldea-rendering-pipeline-maeza/002.jpg
+        cover: /assets/img/interviews/2023-08-25-interview-cedec-2023-paldea-rendering-pipeline-maeza/002.webp
         cover_size:
         - 1000
         - 510
@@ -1304,7 +1304,7 @@ media:
         - 一之濑刚
         - 北村一树
         - 岩本翔
-        cover: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/001.jpg
+        cover: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/001.webp
         cover_size:
         - 1280
         - 732
@@ -1318,7 +1318,7 @@ media:
         people:
         - 宗像快
         - 小幡敏宏
-        cover: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/020.jpg
+        cover: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/020.webp
         cover_size:
         - 1920
         - 1080
@@ -1341,7 +1341,7 @@ media:
         - 远藤雅伸
         - 田尻智
         - 杉森建
-        cover: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/00_D4S32391.jpg
+        cover: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/00_D4S32391.webp
         cover_size:
         - 1440
         - 1080
@@ -1355,7 +1355,7 @@ media:
         people:
         - 中村光一
         - 长畑成一郎
-        cover: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/001.jpg
+        cover: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/001.webp
         cover_size:
         - 724
         - 1280
@@ -1367,7 +1367,7 @@ media:
         outlet_name: 电Fami Nico Gamer
         kind: interview
         people: []
-        cover: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/DMA-DEC-YU50-001-e1458128892934.jpg
+        cover: /assets/img/interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto/DMA-DEC-YU50-001-e1458128892934.webp
         cover_size:
         - 483
         - 349
@@ -1379,7 +1379,7 @@ media:
         outlet_name: 电Fami Nico Gamer
         kind: interview
         people: []
-        cover: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_01.jpg
+        cover: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_01.webp
         cover_size:
         - 1980
         - 1040
@@ -1394,7 +1394,7 @@ media:
         - 石原恒和
         - 川岛优志
         - 增田顺一
-        cover: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/001.jpg
+        cover: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/001.webp
         cover_size:
         - 1280
         - 643
@@ -1409,7 +1409,7 @@ media:
         - 增田顺一
         - 川岛优志
         - 石原恒和
-        cover: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/011.jpg
+        cover: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle/011.webp
         cover_size:
         - 1280
         - 853
@@ -1422,7 +1422,7 @@ media:
         kind: interview
         people:
         - 前泽圭一
-        cover: /assets/img/interviews/2022-08-25-interview-cedec-2022-legends-arceus-scarlet-violet-pipeline/001.jpg
+        cover: /assets/img/interviews/2022-08-25-interview-cedec-2022-legends-arceus-scarlet-violet-pipeline/001.webp
         cover_size:
         - 1280
         - 759
@@ -1435,7 +1435,7 @@ media:
         kind: interview
         people:
         - 前泽圭一
-        cover: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/001.jpg
+        cover: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/001.webp
         cover_size:
         - 787
         - 443
@@ -1449,7 +1449,7 @@ media:
         people:
         - 宗像快
         - 小幡敏宏
-        cover: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/001.jpg
+        cover: /assets/img/interviews/2026-07-22-interview-denfami-2026-cedec-battle/001.webp
         cover_size:
         - 1920
         - 1080
@@ -1464,7 +1464,7 @@ media:
         - Alfredo Spadafina
         - 前泽圭一
         - 赤木达也
-        cover: /assets/img/interviews/2026-07-23-interview-denfami-2026-cedec-pokerig/001.jpg
+        cover: /assets/img/interviews/2026-07-23-interview-denfami-2026-cedec-pokerig/001.webp
         cover_size:
         - 1280
         - 718
@@ -1477,7 +1477,7 @@ media:
         kind: interview
         people:
         - 大森滋
-        cover: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/001.jpg
+        cover: /assets/img/interviews/2026-10-12-interview-denfami-2026-ame-nochi-hareonna-ohmori/001.webp
         cover_size:
         - 1999
         - 1333
@@ -1522,7 +1522,7 @@ media:
         outlet_name: CGWORLD
         kind: interview
         people: []
-        cover: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_main_creatures-thumb-1000x488-7230.jpg
+        cover: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_main_creatures-thumb-1000x488-7230.webp
         cover_size:
         - 1000
         - 488
@@ -1536,7 +1536,7 @@ media:
         people:
         - 那须基仁
         - 须藤秀希
-        cover: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/001.jpg
+        cover: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/001.webp
         cover_size:
         - 533
         - 800
@@ -1551,7 +1551,7 @@ media:
         - 小野寺瞬
         - 深谷卓
         - 米谷由贵
-        cover: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/001.jpeg
+        cover: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/001.webp
         cover_size:
         - 640
         - 150
@@ -1566,7 +1566,7 @@ media:
         - 小野寺瞬
         - 深谷卓
         - 米谷由贵
-        cover: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/001.jpeg
+        cover: /assets/img/interviews/2023-04-20-interview-cgworld-2023-sv-making-2/001.webp
         cover_size:
         - 640
         - 150
@@ -1581,7 +1581,7 @@ media:
         - 小野寺瞬
         - 深谷卓
         - 米谷由贵
-        cover: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/001.jpeg
+        cover: /assets/img/interviews/2023-04-21-interview-cgworld-2023-sv-making-3/001.webp
         cover_size:
         - 640
         - 150
@@ -1596,7 +1596,7 @@ media:
         - Alfredo Spadafina
         - 前泽圭一
         - 赤木达也
-        cover: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/001.jpg
+        cover: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/001.webp
         cover_size:
         - 1000
         - 564
@@ -1826,7 +1826,7 @@ media:
         kind: interview
         people:
         - 石原恒和
-        cover: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/001.jpg
+        cover: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/001.webp
         cover_size:
         - 640
         - 425
@@ -1838,7 +1838,7 @@ media:
         outlet_name: インサイド
         kind: interview
         people: []
-        cover: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/661991.jpg
+        cover: /assets/img/interviews/2016-05-12-interview-inside-pokken-tournament-developers/661991.webp
         cover_size:
         - 640
         - 426
@@ -1925,7 +1925,7 @@ media:
         kind: interview
         people:
         - 久保雅一
-        cover: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/001.jpg
+        cover: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/001.webp
         cover_size:
         - 1280
         - 853
@@ -1940,7 +1940,7 @@ media:
         - 大洞翔一
         - 今村啓太
         - 川村元気
-        cover: /assets/img/interviews/2021-11-29-newspicks/4718001.jpg
+        cover: /assets/img/interviews/2021-11-29-newspicks/4718001.webp
         cover_size:
         - 1200
         - 1200
@@ -1955,7 +1955,7 @@ media:
         - 半田佑马
         - 山本真史
         - 广田隆哉
-        cover: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/001.jpg
+        cover: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/001.webp
         cover_size:
         - 1200
         - 779
@@ -2021,7 +2021,7 @@ media:
         - 森本茂树
         - 增田顺一
         - 海野隆雄
-        cover: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.jpg
+        cover: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.webp
         cover_size:
         - 609
         - 333
@@ -2049,7 +2049,7 @@ media:
         kind: interview
         people:
         - 增田顺一
-        cover: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/001.jpg
+        cover: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/001.webp
         cover_size:
         - 610
         - 574
@@ -2063,7 +2063,7 @@ media:
         people:
         - 增田顺一
         - 海野隆雄
-        cover: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.jpg
+        cover: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.webp
         cover_size:
         - 610
         - 309
@@ -2076,7 +2076,7 @@ media:
         kind: interview
         people:
         - 增田顺一
-        cover: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/001.jpg
+        cover: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/001.webp
         cover_size:
         - 610
         - 409
@@ -2088,7 +2088,7 @@ media:
         outlet_name: Game Informer
         kind: interview
         people: []
-        cover: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610.jpg
+        cover: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610.webp
         cover_size:
         - 610
         - 343
@@ -2100,7 +2100,7 @@ media:
         outlet_name: Game Informer
         kind: interview
         people: []
-        cover: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.jpg
+        cover: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.webp
         cover_size:
         - 610
         - 343
@@ -2112,7 +2112,7 @@ media:
         outlet_name: Game Informer
         kind: interview
         people: []
-        cover: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.jpg
+        cover: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.webp
         cover_size:
         - 610
         - 301
@@ -2126,7 +2126,7 @@ media:
         people:
         - 增田顺一
         - 大森滋
-        cover: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.jpg
+        cover: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.webp
         cover_size:
         - 610
         - 421
@@ -2140,7 +2140,7 @@ media:
         people:
         - 增田顺一
         - 大谷育江
-        cover: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.jpg
+        cover: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.webp
         cover_size:
         - 610
         - 343
@@ -2153,7 +2153,7 @@ media:
         kind: interview
         people:
         - 岩尾和昌
-        cover: /assets/img/interviews/2017-08-18-interview-gi-2017-usum-mode/001.jpg
+        cover: /assets/img/interviews/2017-08-18-interview-gi-2017-usum-mode/001.webp
         cover_size:
         - 610
         - 343
@@ -2168,7 +2168,7 @@ media:
         - 增田顺一
         - 大森滋
         - 杉森建
-        cover: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/004.jpg
+        cover: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/004.webp
         cover_size:
         - 610
         - 343
@@ -2264,7 +2264,7 @@ media:
         people:
         - 增田顺一
         - 菜花健作
-        cover: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/01_hero_lets_go_vs_yellow.jpg
+        cover: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/01_hero_lets_go_vs_yellow.webp
         cover_size:
         - 1920
         - 1080
@@ -2285,7 +2285,7 @@ media:
         kind: interview
         people:
         - 增田顺一
-        cover: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.jpg
+        cover: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.webp
         cover_size:
         - 825
         - 550
@@ -2330,7 +2330,7 @@ media:
         outlet_name: Eurogamer
         kind: interview
         people: []
-        cover: /assets/img/interviews/2013-11-04-interview-eurogamer-spain-xy-masuda-yoshida/01_hero_masuda_eurogamer.jpg
+        cover: /assets/img/interviews/2013-11-04-interview-eurogamer-spain-xy-masuda-yoshida/01_hero_masuda_eurogamer.webp
         cover_size:
         - 843
         - 561
@@ -2344,7 +2344,7 @@ media:
         people:
         - 增田顺一
         - 菜花健作
-        cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.jpg
+        cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.webp
         cover_size:
         - 1200
         - 671
@@ -2356,7 +2356,7 @@ media:
         outlet_name: Eurogamer
         kind: interview
         people: []
-        cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.jpg
+        cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.webp
         cover_size:
         - 1922
         - 1282
@@ -2370,7 +2370,7 @@ media:
         people:
         - 增田顺一
         - 大森滋
-        cover: /assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.jpg
+        cover: /assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.webp
         cover_size:
         - 480
         - 360
@@ -2393,7 +2393,7 @@ media:
         - 增田顺一
         - 石原恒和
         - 杉森建
-        cover: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.jpg
+        cover: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.webp
         cover_size:
         - 908
         - 1197
@@ -2408,7 +2408,7 @@ media:
         - 增田顺一
         - 河内丸武史
         - 杉森建
-        cover: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.jpg
+        cover: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.webp
         cover_size:
         - 843
         - 1126
@@ -2422,7 +2422,7 @@ media:
         people:
         - 增田顺一
         - 杉森建
-        cover: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.jpg
+        cover: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.webp
         cover_size:
         - 597
         - 785
@@ -2442,7 +2442,7 @@ media:
         outlet_name: Pokémon.com
         kind: interview
         people: []
-        cover: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.jpg
+        cover: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.webp
         cover_size:
         - 450
         - 200
@@ -2480,7 +2480,7 @@ media:
         - 大森滋
         - 岩尾和昌
         - 杉森建
-        cover: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.jpg
+        cover: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.webp
         cover_size:
         - 578
         - 327
@@ -2644,7 +2644,7 @@ media:
         outlet_name: G4TV
         kind: interview
         people: []
-        cover: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.jpg
+        cover: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.webp
         cover_size:
         - 570
         - 319
@@ -2693,7 +2693,7 @@ media:
         - 井部真那
         - 大村祐介
         - 杉森建
-        cover: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.jpg
+        cover: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.webp
         cover_size:
         - 624
         - 324
@@ -2707,7 +2707,7 @@ media:
         people:
         - 吉田宏信
         - 增田顺一
-        cover: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.jpg
+        cover: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.webp
         cover_size:
         - 480
         - 720
@@ -2734,7 +2734,7 @@ media:
         people:
         - 吉田宏信
         - 增田顺一
-        cover: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.jpg
+        cover: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.webp
         cover_size:
         - 300
         - 450
@@ -2769,7 +2769,7 @@ media:
         outlet_name: ONM
         kind: interview
         people: []
-        cover: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.jpg
+        cover: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.webp
         cover_size:
         - 610
         - 343
@@ -2793,7 +2793,7 @@ media:
         outlet_name: 《国家报》
         kind: interview
         people: []
-        cover: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/01_hero_masuda_ohmori_barcelona.jpg
+        cover: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/01_hero_masuda_ohmori_barcelona.webp
         cover_size:
         - 1200
         - 716
@@ -2805,7 +2805,7 @@ media:
         outlet_name: Topo Gamer
         kind: interview
         people: []
-        cover: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_01_2014-10-31-12.31.35_lzn-700x466.jpg
+        cover: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_01_2014-10-31-12.31.35_lzn-700x466.webp
         cover_size:
         - 700
         - 466
@@ -2818,7 +2818,7 @@ media:
         kind: interview
         people:
         - 汤山邦彦
-        cover: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.jpg
+        cover: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.webp
         cover_size:
         - 635
         - 499
@@ -2844,7 +2844,7 @@ media:
         people:
         - 增田顺一
         - 大森滋
-        cover: /assets/img/interviews/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon/001.jpg
+        cover: /assets/img/interviews/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon/001.webp
         cover_size:
         - 645
         - 900
@@ -2856,7 +2856,7 @@ media:
         outlet_name: GQ 西班牙
         kind: interview
         people: []
-        cover: /assets/img/interviews/2016-12-05-interview-gq-spain-sun-moon-masuda-ohmori/01_hero_masuda_ohmori_gq.jpg
+        cover: /assets/img/interviews/2016-12-05-interview-gq-spain-sun-moon-masuda-ohmori/01_hero_masuda_ohmori_gq.webp
         cover_size:
         - 1056
         - 594
@@ -2868,7 +2868,7 @@ media:
         outlet_name: MeriStation
         kind: interview
         people: []
-        cover: /assets/img/interviews/2016-12-12-interview-meristation-sun-moon-switch-masuda-ohmori/01_hero_masuda_ohmori_madrid.jpg
+        cover: /assets/img/interviews/2016-12-12-interview-meristation-sun-moon-switch-masuda-ohmori/01_hero_masuda_ohmori_madrid.webp
         cover_size:
         - 1472
         - 828
@@ -2882,7 +2882,7 @@ media:
         people:
         - 岩尾和昌
         - 大森滋
-        cover: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.jpg
+        cover: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.webp
         cover_size:
         - 578
         - 327
@@ -2897,7 +2897,7 @@ media:
         - 增田顺一
         - 大森滋
         - 海野隆雄
-        cover: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.png
+        cover: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.webp
         cover_size:
         - 1196
         - 1280
@@ -2909,7 +2909,7 @@ media:
         outlet_name: VGC
         kind: interview
         people: []
-        cover: /assets/img/interviews/2019-05-09-interview-vgc-gamefreak-gear-project/onoue.jpg
+        cover: /assets/img/interviews/2019-05-09-interview-vgc-gamefreak-gear-project/onoue.webp
         cover_size:
         - 2648
         - 1572
@@ -2945,7 +2945,7 @@ media:
         outlet_name: The Guardian
         kind: interview
         people: []
-        cover: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.jpg
+        cover: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.webp
         cover_size:
         - 1200
         - 720
@@ -3499,7 +3499,7 @@ overseas:
       - name: 宝可梦 金·银
         icon: /assets/img/works/bulba-gold-vc-icon.png
         icon2: /assets/img/works/bulba-silver-vc-icon.png
-      cover: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.jpg
+      cover: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.webp
       cover_size:
       - 908
       - 1197
@@ -3554,7 +3554,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.jpg
+      cover: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.webp
       cover_size:
       - 570
       - 319
@@ -3575,7 +3575,7 @@ overseas:
       - name: 宝可梦 钻石·珍珠
         icon: /assets/img/works/bulba-diamond-icon.png
         icon2: /assets/img/works/bulba-pearl-icon.png
-      cover: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.jpg
+      cover: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.webp
       cover_size:
       - 843
       - 1126
@@ -3610,7 +3610,7 @@ overseas:
       - name: 宝可梦 金·银
         icon: /assets/img/works/bulba-gold-vc-icon.png
         icon2: /assets/img/works/bulba-silver-vc-icon.png
-      cover: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.jpg
+      cover: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.webp
       cover_size:
       - 609
       - 333
@@ -3628,7 +3628,7 @@ overseas:
       - name: 宝可梦 黑·白
         icon: /assets/img/works/bulba-black-icon.png
         icon2: /assets/img/works/bulba-white-icon.png
-      cover: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.jpg
+      cover: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.webp
       cover_size:
       - 597
       - 785
@@ -3647,7 +3647,7 @@ overseas:
       - name: 宝可梦 黑·白
         icon: /assets/img/works/bulba-black-icon.png
         icon2: /assets/img/works/bulba-white-icon.png
-      cover: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.jpg
+      cover: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.webp
       cover_size:
       - 624
       - 324
@@ -3686,7 +3686,7 @@ overseas:
       - name: 宝可梦 黑2·白2
         icon: /assets/img/works/bulba-black-2-icon.png
         icon2: /assets/img/works/bulba-white-2-icon.png
-      cover: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/001.jpg
+      cover: /assets/img/interviews/2012-09-17-interview-gi-2012-b2w2-sequel/001.webp
       cover_size:
       - 610
       - 574
@@ -3704,7 +3704,7 @@ overseas:
       - name: 宝可梦 黑2·白2
         icon: /assets/img/works/bulba-black-2-icon.png
         icon2: /assets/img/works/bulba-white-2-icon.png
-      cover: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.jpg
+      cover: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.webp
       cover_size:
       - 610
       - 309
@@ -3752,7 +3752,7 @@ overseas:
       - name: 宝可梦 黑·白
         icon: /assets/img/works/bulba-black-icon.png
         icon2: /assets/img/works/bulba-white-icon.png
-      cover: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/001.jpg
+      cover: /assets/img/interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy/001.webp
       cover_size:
       - 610
       - 409
@@ -3765,7 +3765,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610.jpg
+      cover: /assets/img/interviews/2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon/masudaohmori_610.webp
       cover_size:
       - 610
       - 343
@@ -3778,7 +3778,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.jpg
+      cover: /assets/img/interviews/2017-08-10-interview-gameinformer-how-game-freak-designs-pokemon-creatures/design_01.webp
       cover_size:
       - 610
       - 343
@@ -3791,7 +3791,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.jpg
+      cover: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.webp
       cover_size:
       - 610
       - 301
@@ -3810,7 +3810,7 @@ overseas:
         icon: /assets/img/works/bulba-home-go-icon.png
       - name: 宝可梦随乐拍
         icon: /assets/img/works/bulba-pokemonsnapwiiuvcicone.png
-      cover: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.jpg
+      cover: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.webp
       cover_size:
       - 610
       - 421
@@ -3830,7 +3830,7 @@ overseas:
         icon2: /assets/img/works/bulba-green-vc-icon.png
       - name: 宝可梦 皮卡丘版
         icon: /assets/img/works/bulba-yellow-vc-jp-icon.png
-      cover: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.jpg
+      cover: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.webp
       cover_size:
       - 610
       - 343
@@ -3847,7 +3847,7 @@ overseas:
       - name: 宝可梦 究极之日·究极之月
         icon: /assets/img/works/home-ultra-sun.png
         icon2: /assets/img/works/home-ultra-moon.png
-      cover: /assets/img/interviews/2017-08-18-interview-gi-2017-usum-mode/001.jpg
+      cover: /assets/img/interviews/2017-08-18-interview-gi-2017-usum-mode/001.webp
       cover_size:
       - 610
       - 343
@@ -3866,7 +3866,7 @@ overseas:
       - name: 宝可梦 金·银
         icon: /assets/img/works/bulba-gold-vc-icon.png
         icon2: /assets/img/works/bulba-silver-vc-icon.png
-      cover: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/004.jpg
+      cover: /assets/img/interviews/2017-09-22-interview-gi-2017-gs-history/004.webp
       cover_size:
       - 610
       - 343
@@ -3886,7 +3886,7 @@ overseas:
       - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
         icon: /assets/img/works/home-lets-go-pikachu.png
         icon2: /assets/img/works/home-lets-go-eevee.png
-      cover: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.jpg
+      cover: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.webp
       cover_size:
       - 825
       - 550
@@ -3906,7 +3906,7 @@ overseas:
         icon2: /assets/img/works/home-lets-go-eevee.png
       - name: 宝可梦 皮卡丘版
         icon: /assets/img/works/bulba-yellow-vc-jp-icon.png
-      cover: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/01_hero_lets_go_vs_yellow.jpg
+      cover: /assets/img/interviews/2018-10-17-interview-gamespot-lgpe-masuda/01_hero_lets_go_vs_yellow.webp
       cover_size:
       - 1920
       - 1080
@@ -4108,7 +4108,7 @@ overseas:
       - name: 宝可梦 X·Y
         icon: /assets/img/works/home-x.png
         icon2: /assets/img/works/home-y.png
-      cover: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.jpg
+      cover: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.webp
       cover_size:
       - 300
       - 450
@@ -4121,7 +4121,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.jpg
+      cover: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.webp
       cover_size:
       - 610
       - 343
@@ -4134,7 +4134,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2013-11-04-interview-eurogamer-spain-xy-masuda-yoshida/01_hero_masuda_eurogamer.jpg
+      cover: /assets/img/interviews/2013-11-04-interview-eurogamer-spain-xy-masuda-yoshida/01_hero_masuda_eurogamer.webp
       cover_size:
       - 843
       - 561
@@ -4152,7 +4152,7 @@ overseas:
       - name: 宝可梦 太阳·月亮
         icon: /assets/img/works/home-sun.png
         icon2: /assets/img/works/home-moon.png
-      cover: /assets/img/interviews/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon/001.jpg
+      cover: /assets/img/interviews/2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon/001.webp
       cover_size:
       - 645
       - 900
@@ -4172,7 +4172,7 @@ overseas:
         icon2: /assets/img/works/home-lets-go-eevee.png
       - name: Pokémon GO
         icon: /assets/img/works/bulba-home-go-icon.png
-      cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.jpg
+      cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.webp
       cover_size:
       - 1200
       - 671
@@ -4185,7 +4185,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.jpg
+      cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.webp
       cover_size:
       - 1922
       - 1282
@@ -4198,7 +4198,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2019-05-09-interview-vgc-gamefreak-gear-project/onoue.jpg
+      cover: /assets/img/interviews/2019-05-09-interview-vgc-gamefreak-gear-project/onoue.webp
       cover_size:
       - 2648
       - 1572
@@ -4218,7 +4218,7 @@ overseas:
         icon2: /assets/img/works/home-shield.png
       - name: Pokémon GO
         icon: /assets/img/works/bulba-home-go-icon.png
-      cover: /assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.jpg
+      cover: /assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.webp
       cover_size:
       - 480
       - 360
@@ -4252,7 +4252,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.jpg
+      cover: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.webp
       cover_size:
       - 1200
       - 720
@@ -4317,7 +4317,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/01_hero_masuda_ohmori_barcelona.jpg
+      cover: /assets/img/interviews/2014-11-01-interview-elpais-oras-masuda-ohmori/01_hero_masuda_ohmori_barcelona.webp
       cover_size:
       - 1200
       - 716
@@ -4330,7 +4330,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_01_2014-10-31-12.31.35_lzn-700x466.jpg
+      cover: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_01_2014-10-31-12.31.35_lzn-700x466.webp
       cover_size:
       - 700
       - 466
@@ -4343,7 +4343,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2016-12-05-interview-gq-spain-sun-moon-masuda-ohmori/01_hero_masuda_ohmori_gq.jpg
+      cover: /assets/img/interviews/2016-12-05-interview-gq-spain-sun-moon-masuda-ohmori/01_hero_masuda_ohmori_gq.webp
       cover_size:
       - 1056
       - 594
@@ -4356,7 +4356,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2016-12-12-interview-meristation-sun-moon-switch-masuda-ohmori/01_hero_masuda_ohmori_madrid.jpg
+      cover: /assets/img/interviews/2016-12-12-interview-meristation-sun-moon-switch-masuda-ohmori/01_hero_masuda_ohmori_madrid.webp
       cover_size:
       - 1472
       - 828
@@ -4391,7 +4391,7 @@ overseas:
       - name: 宝可梦 X·Y
         icon: /assets/img/works/home-x.png
         icon2: /assets/img/works/home-y.png
-      cover: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.jpg
+      cover: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.webp
       cover_size:
       - 480
       - 720
@@ -4427,7 +4427,7 @@ overseas:
       - name: 宝可梦 X·Y
         icon: /assets/img/works/home-x.png
         icon2: /assets/img/works/home-y.png
-      cover: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.png
+      cover: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.webp
       cover_size:
       - 1196
       - 1280
@@ -4454,7 +4454,7 @@ overseas:
       kind: interview
       people: []
       works: []
-      cover: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.jpg
+      cover: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.webp
       cover_size:
       - 450
       - 200
@@ -4506,7 +4506,7 @@ overseas:
         icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
       - name: 宝可梦 动画系列
         icon: /assets/img/works/bulba-s01-logo-jp.png
-      cover: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.jpg
+      cover: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.webp
       cover_size:
       - 635
       - 499
@@ -4524,7 +4524,7 @@ overseas:
       - name: 宝可梦 究极之日·究极之月
         icon: /assets/img/works/home-ultra-sun.png
         icon2: /assets/img/works/home-ultra-moon.png
-      cover: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.jpg
+      cover: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.webp
       cover_size:
       - 578
       - 327
@@ -4546,7 +4546,7 @@ overseas:
       - name: 宝可梦 太阳·月亮
         icon: /assets/img/works/home-sun.png
         icon2: /assets/img/works/home-moon.png
-      cover: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.jpg
+      cover: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.webp
       cover_size:
       - 578
       - 327

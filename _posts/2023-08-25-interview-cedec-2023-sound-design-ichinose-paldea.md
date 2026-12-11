@@ -41,7 +41,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://www.4gamer.net/games/256/G025650/20230825014/
-hero_image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/001.jpg
+hero_image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/001.webp
 summary: CEDEC 2023 演讲报道：GAME FREAK 一之濑刚、CONNECTECHO 北村一树与音效程序员岩本翔回顾《宝可梦》系列环境叫声从《红宝石·蓝宝石》到《朱·紫》的演进，详解专用工具 PokeSynth 如何生成丰富的叫声变体，并介绍环境音点云自动配置等技术实践。
 entities:
   people:
@@ -67,7 +67,7 @@ parallel_items:
   translation: 讲座“驰骋于宝可梦世界的声音！用音响设计拓展冒险风貌！”于 2023 年 8 月 24 日——游戏开发者大会“CEDEC 2023”第二天举行。讲师们围绕体现宝可梦世界特殊设定的“环境叫声”以及系列环境音的历史，分享了提升玩家沉浸感的种种声音巧思。
   note: CEDEC 是日本计算机娱乐供应商协会（CESA）主办的游戏开发者大会。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/001.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/001.webp
   alt: CEDEC 2023 讲座主视觉标题幻灯片“驰骋于宝可梦世界的声音！用音响设计拓展冒险风貌！”：主角倾听彩虹声波的宣传插图
 - original: ●「ポケモンの せかいを かけめぐる おと！ おんきょうデザインで ひろがる ぼうけんの すがた！」登壇者一覧
   translation: ●“驰骋于宝可梦世界的声音！用音响设计拓展冒险风貌！”登台讲师一览
@@ -82,7 +82,7 @@ parallel_items:
   translation: 照片从右起依次为北村一树（CONNECTECHO 代表董事）、一之濑刚（GAME FREAK 开发部 音效）、岩本翔（自由职业音效程序员）
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/002.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/002.webp
   alt: CEDEC 2023 讲座讲台合影：从右至左依次为北村一树、一之濑刚与岩本翔
   caption: 照片从右起依次为北村一树（CONNECTECHO 代表董事）、一之濑刚（GAME FREAK 开发部 音效）、岩本翔（自由职业音效程序员）。
 - original: ＜2023年8月25日17:40＞
@@ -98,63 +98,63 @@ parallel_items:
 - original: 普通の作品では現実に存在する生物の声を流せばいいが，「ポケットモンスター（ポケモン）」の世界ではそれは許されない。その理由について一之瀬氏は「ポケモン世界には一般的な動物がいないため」であると語る。こうした「ポケモン世界のルール」が存在するため，シリーズの環境音はポケモンの鳴き声で作らなければならないのだ。
   translation: 普通作品只需播放现实生物的叫声即可，但在《宝可梦》的世界里这并不被允许。一之濑解释道：“因为宝可梦世界里不存在现实中的普通动物。”正是由于这条“宝可梦世界的规则”，系列的环境音必须依靠宝可梦的叫声来制作。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/003.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/003.webp
   alt: 讲座幻灯片“宝可梦世界的环境音是什么？”：以大蓝叉划掉小鸟与昆虫插图，点明宝可梦世界不存在现实动物
 - original: 環境音として流す鳴き声を「環境鳴き声」という。シリーズに環境鳴き声が取り入れられたのは2002年の「ポケットモンスター ルビー・サファイア」のこと。この時点ではプレイヤーが現在いるフィールドのエンカウントテーブルを参照し，ポケモン図鑑用に用意された鳴き声を環境鳴き声として流していた。ポケモン図鑑用であるため，虫や鳥の鳴き声のような情緒がなく，ポケモン1種類につき1つの鳴き声しかなかったと一之瀬氏は当時を振り返る。
   translation: 作为环境音播放的叫声被称为“环境叫声”。系列首次引入环境叫声是在 2002 年的《宝可梦 红宝石·蓝宝石》。当时系统会参照玩家所在区域的遭遇表，直接将图鉴用叫声作为环境叫声播放。一之濑回顾道，由于沿用的是图鉴叫声，听起来缺乏虫鸣鸟啼般的自然氛围感，且每种宝可梦只有一种叫声。
 - original: その後，2016年の「ポケットモンスター サン・ムーン」では，フィールドで環境音として流すための環境鳴き声が作られ，2019年の「ポケットモンスター ソード・シールド（以下，ソード・シールド）」以降は環境音についてさらなる取り組みが行われることとなった。本講演で語られたのは，この「ソード・シールド」と2022年の「Pokémon LEGENDS アルセウス（以下，アルセウス）」「ポケットモンスター スカーレット・バイオレット（以下，スカーレット・バイオレット）」における事例である。
   translation: 此后，2016 年的《宝可梦 太阳·月亮》开始专门制作用于场景的环境叫声，而自 2019 年的《宝可梦 剑·盾》（以下简称《剑·盾》）起，团队对环境音展开了更深入的探索。本场讲座分享的正是《剑·盾》以及 2022 年的《宝可梦传说 阿尔宙斯》（以下简称《阿尔宙斯》）与《宝可梦 朱·紫》（以下简称《朱·紫》）的实践案例。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/004.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/004.webp
   alt: 讲座幻灯片“环境叫声的历史（《红宝石·蓝宝石》）”：以 GBA 地图画面示意从遭遇表随机播放图鉴叫声
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/005.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/005.webp
   alt: 讲座幻灯片“环境叫声的历史（《太阳·月亮》）”：说明“1 只仅 1 种叫声缺乏氛围感”，在《太阳·月亮》地鼠隧道与花田引入场景专用环境叫声
 - original: 「ソード・シールド」から「スカーレット・バイオレット」の音響空間が目指すところに関し，北村氏は「生物がポケモンしかいない自然環境音をリアルに表現する」ことであると語る。
   translation: 谈及《剑·盾》至《朱·紫》所追求的音响空间，北村表示目标是“真实表现只有宝可梦存在的自然环境音”。
 - original: そのためには，まずは現実世界の生物がどのように鳴いているかを体験しなければ……ということで北村氏は山奥へ。森の中に5cmほどの小型スピーカーをランダムに配置，ポケモンの鳴き声を流してこれを録音するという実験を行った。いわばポケモンの鳴き声をリアンプするようなもので，実際の自然環境でポケモンの鳴き声がどのように響くかを確かめられるのである。
   translation: 为此必须先亲身感受现实生物是如何鸣叫的……于是北村走进深山。他在林间随机布置了约 5 厘米的小型扬声器，播放宝可梦叫声并重新录制。这相当于对宝可梦叫声进行重放拾音（Re-amp），借此验证宝可梦叫声在真实自然环境中会如何回响。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/006.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/006.webp
   alt: 讲座幻灯片“从《剑·盾》到《朱·紫》的音响目标”：四周环绕三代最初的伙伴宝可梦，标示“真实表现只有宝可梦存在的自然环境音”
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/007.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/007.webp
   alt: 讲座幻灯片“山林实地录音现场”：音响团队在山林间架设支架话筒与电脑进行实地拾音的照片
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/008.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/008.webp
   alt: 讲座幻灯片“叫声环境音的真身”：在林地落叶草地上摆放的约 5 厘米小型扬声器与音频线特写照片
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/009.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/009.webp
   alt: 重复的音响目标幻灯片
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/010.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/010.webp
   alt: 讲座幻灯片“山林实录的发现”：提出模拟空间混响与草木衍射、遮蔽即可让宝可梦叫声变得真实，附帕路奇亚插图
 - original: もちろん，周囲にいる動植物の音も入ってしまうのだが，ここで北村氏は虫の鳴き声から一つの気付きを得た。「虫の鳴き声はシンセサイザーの電子音に近い。ポケモンの鳴き声を作るにもシンセサイザーが使われている。ならば，空間における音の響き方や草木による回折（ここでは音波が障害物を回り込んで伝わること）をシミュレートすれば，ポケモンの鳴き声も自然に馴染んだものとなるのではないか」と考えたのだ。
   translation: 当然，录音中难免会混入周围动植物的声音，但北村却从虫鸣声中收获了一个重要启发：“虫鸣声很接近合成器的电子音，而宝可梦叫声同样是用合成器制作的。那么，只要模拟声音在空间中的回响方式以及草木造成的衍射（此处指声波绕过障碍物传播），宝可梦的叫声不也能自然融入环境吗？”
 - original: この気付きを元に，スタジオのあちこちに配したスピーカーからポケモンの鳴き声を流し，これを天井に向けたマイクで録音するという新たな実験をスタート。結果として，リアンプした鳴き声と環境音を合わせれば，目標を達成できるという手応えを感じたという。
   translation: 基于这一发现，他启动了新实验：在录音棚各处摆放扬声器播放宝可梦叫声，再用朝向天花板的麦克风拾音。结果令人颇有把握——只要将重放拾音（Re-amp）后的叫声与基础环境音混合，便能实现预期目标。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/011.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/011.webp
   alt: 讲座幻灯片“录音棚重放拾音实验（地面布置）”：公司录音棚内随机间距与朝向摆放多台扬声器的实拍照片
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/012.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/012.webp
   alt: 讲座幻灯片“录音棚重放拾音实验（顶部收音）”：架设于录音棚高处、指向性朝向天花板的拾音麦克风实拍照片
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/013.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/013.webp
   alt: 讲座幻灯片“空间重录实验成果”：总结“重放拾音叫声 + 基础环境音 = 听感自然”，附《宝可梦 剑·盾》主角与轰擂金刚猩插图
 - original: こうして「ポケモン」シリーズにおける環境音の新たな取り組みがスタートした。「ソード・シールド」では昼と夜の汎用環境鳴き声，鳴き声を上げるひつじポケモン「ウールー」がいるエリアの昼用環境鳴き声を用意し，スタジオで録音したものを流しているが，ステージごとの差分を用意できなかったという。
   translation: 就这样，《宝可梦》系列的环境音新探索正式启程。在《剑·盾》中，团队准备了白天与夜晚的通用环境叫声，以及绵羊宝可梦“毛辫羊”栖息区域的白天专用环境叫声，并播放录音棚重录后的音源，但尚无法为各个区域分别准备差异版本。
 - original: そして「アルセウス」では，すべてのポケモンの鳴き声バリエーションに近距離・中距離・遠距離のものを用意し，フィールドの状況に応じて流している。同作のポケモンは5種の鳴き声を持っているため，1体だけでも5×3距離で15種の鳴き声があることに。これが242匹もいるのだから，総数は3630種となる。そのため，この手法は沢山のポケモンが登場する作品では使うことができず，「スカーレット・バイオレット」では新たなやり方を考える必要があった。
   translation: 到了《阿尔宙斯》，团队为所有宝可梦的每种叫声变体都准备了近、中、远距离三个版本，按场景状况动态播放。由于该作每只宝可梦拥有 5 种叫声，仅一只就有 5×3 共 15 个版本；全作 242 只宝可梦合计高达 3630 个音频。这套做法显然无法沿用于登场宝可梦众多的作品，因此《朱·紫》必须另辟蹊径。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/014.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/014.webp
   alt: 讲座幻灯片“《剑·盾》的环境叫声做法”：以一排毛辫羊图示提前准备昼用、夜用与毛辫羊区域昼用套装并在录音棚重录的做法
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/015.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/015.webp
   alt: 讲座幻灯片“《阿尔宙斯》的环境叫声做法”：说明为全部登场宝可梦准备远中距离拾音版本并按场景刷新点播放
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/016.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/016.webp
   alt: 讲座幻灯片“《阿尔宙斯》音频素材树结构”：以拉鲁拉丝家族插图与庞大资产列表展示每只宝可梦按变体与三档距离拆分的 15 种音频
 - original: また，ポケモンの鳴き声自体も“しんか”させなければならなかったという。図鑑用鳴き声，喜び，怒り，悲しみ，気付きとバリエーションが少ないうえ，作品によって音源や作り方が異なる関係上，波形の性質も全く異なっているため，一律に処理を掛ければいいというものではない。また，鳴き声自体の認知度も非常に高いため，下手なものを追加するとイメージが崩れてしまう。加えてポケモン自体の数も多く，「スカーレット・バイオレット」ではポケモン図鑑のナンバーが1000を越えるほどになっている……と数々の難題が立ちふさがることとなった。
   translation: 与此同时，宝可梦的叫声本身也亟待“进化”。原有叫声仅有图鉴、喜悦、愤怒、悲伤、察觉五种，变体稀少；加之各代音源与制作方式不同导致波形特性迥异，无法简单套用统一处理；玩家对经典叫声的认知度又极高，仓促添改反而会破坏印象；况且宝可梦总数庞大，《朱·紫》的图鉴编号已突破 1000……重重难题接踵而至。
@@ -174,15 +174,15 @@ parallel_items:
 - original: 北村氏はこれらのアドバイスを「神々の言葉」と呼ぶ。「クリエイティブが挟まっていて」「その音になってユーザーが喜ぶか」という2点を，今後の音作りにおけるピラー（柱）としたと語った。
   translation: 北村戏称这些寄语为“众神之言”，并将“有创作巧思介入其中”与“做成那样的声音后玩家会不会开心”这两条确立为今后声音创作的核心支柱。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/017.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/017.webp
   alt: 讲座幻灯片“推动宝可梦叫声‘进化’面临的课题”：列出原始波形变体少、世代波形差异大、玩家认知度高与数量庞大四大难点
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/018.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/018.webp
   alt: 讲座幻灯片“增田顺一与一之濑刚的寄语”：引用“宝可梦不是动物而是不可思议的生物”“有创作巧思介入与让玩家开心很重要”等五句话，附银伴战兽插图
 - original: 「スカーレット・バイオレット」の鳴き声作りにおいては「声のバリエーションを増やして表現力を上げること」「オリジナルのニュアンスを残したままバリエーションを作ること」「大量のアセットを効率的に生成すること」「『ポケットモンスター 赤・緑』から最新世代までを同じワークフローで作ること」が課題となった。
   translation: 由此，《朱·紫》的叫声制作确立了四大课题：“丰富叫声变体以提升表现力”“保留原始韵味的同时衍生变化”“高效生成大量音频素材”，以及“让从《宝可梦 红·绿》到最新世代的宝可梦都能用同一工作流制作”。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/019.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/019.webp
   alt: 讲座幻灯片“我们的目标”：列举增加叫声变体、保留原始韵味、高效批量生成与统一全世代工作流四项原则
 - original: ここで用いられたのが，プロシージャルサウンド生成ツール「GameSynth」をベースとした専用ツール「PokeSynth（ポケシンセ）」。ポケモンの鳴き声に演技を付け，その演技を元に沢山の鳴き声を生成するというのがその働きだ。特にユニークなのが演技の付け方で，「マウスで図形を描く」「演技をした人間の声を読み込ませる」と，そのニュアンスに合わせた鳴き声を作り出してくれるのである。
   translation: 在此登场的是基于程序化音效生成工具“GameSynth”定制开发的专用工具“PokeSynth”。它的核心作用是为宝可梦叫声赋予“表演”，再据此生成大量变体。其赋予表演的方式尤为独特——只要“用鼠标绘制图形”或“导入真人表演的语音”，就能生成贴合相应语气的叫声。
@@ -195,18 +195,18 @@ parallel_items:
   translation: 在专用工具“PokeSynth”中，用鼠标在画面中央画线或画圆，就能生成契合其语感的叫声。虽然静态照片听不出变化，但针对每条线都生成了语感各异的皮卡丘叫声。
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/020.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/020.webp
   alt: 讲座幻灯片“PokeSynth 界面（上扬曲线演示）”：以皮卡丘叫声为例在中央控制区绘制右上扬线条调制音调
   caption: 专用工具 PokeSynth 中，用鼠标在画面中央绘制线条或圆弧即可生成对应语感的叫声（上扬曲线演示）。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/021.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/021.webp
   alt: 讲座幻灯片“PokeSynth 界面（下沉曲线演示）”：以皮卡丘叫声为例在中央控制区绘制下行曲线生成低沉语感
   caption: 虽然静态照片听不出变化，但针对不同线条都会生成语感各异的皮卡丘叫声（下沉曲线演示）。
 - original: 人間の声を読み込ませてもOK
   translation: 也可以导入人声。
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/022.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/022.webp
   alt: 讲座幻灯片“PokeSynth 界面（人声波形输入）”：展示载入真人表演语音波形控制皮卡丘叫声强弱与语气的界面
   caption: 也可以直接导入真人语音作为控制源。
 - original: 「スカーレット・バイオレット」では，生き物の生態をリアルに表現するため，活動するであろう場所や時間帯，天候や習性を定義してコントロールすることが目標となった。ここで重要になるのは動物が持つ習性で，北村氏は山や動物園へ取材に出かけた。そこで分かったのが，動物が鳴く際は時間と身体の大きさが関係すること。虫のみが鳴く夜→鳥と虫が混じる朝→鳥がよく鳴く昼……と時間の移り変わりで鳴く生物が変わっていき，身体が小さいほど鳴く頻度も高い。哺乳類の場合は大きいと鳴く頻度が増え，鼻を鳴らしたりといった音も立てるということだ。
@@ -214,16 +214,16 @@ parallel_items:
 - original: こうした結果から，バトルで用いられるタイプとは別に，ポケモンを「鳥ポケモン系」「虫ポケモン系」「大型ポケモン系」など分類。鳥ポケモン系は，自然の鳥がやるような鳴き交わし（コールアンドレスポンス）をするなど，系列に応じた鳴き方を定めていった。
   translation: 基于这些发现，团队在对战属性之外将宝可梦划分为“鸟类宝可梦系”“虫类宝可梦系”“大型宝可梦系”等类别，并为各类别制定专属发声方式——例如让鸟类宝可梦系模拟自然界飞鸟那样彼此鸣叫呼应（Call & Response）。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/023.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/023.webp
   alt: 讲座幻灯片“《朱·紫》期望实现的生态演出”：说明通过定义生物可能活动的地点、时间段、天气与习性来统筹控制环境叫声
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/024.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/024.webp
   alt: 讲座幻灯片“动物园实地采风”：在动物园观察猎豹与火烈鸟等动物鸣叫习性的两张现场照片
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/025.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/025.webp
   alt: 讲座幻灯片“实地观察结论”：总结昼夜鸟虫鸣叫比例演变，以及体型越小鸣叫越频密、大型哺乳动物另有发声特征的规律
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/026.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/026.webp
   alt: 讲座幻灯片“《朱·紫》叫声系统概要”：列出鸟类系、虫类系、大型宝可梦系等“鸣叫方式分类”，及链（呼应）与序列（节奏模式）双层结构
 - original: また，ポケモンの鳴き声以外の環境音については2009年の「ハートゴールド・ソウルシルバー」で初めて導入されたが，どこのポイントでどんな環境音を鳴らすかという情報を人力で配置していたため，コストが高騰。2016年の「サン・ムーン」では「ハートゴールド・ソウルシルバー」クラスの環境音を入れようということになったが，不規則な地形に手作業で情報を配置したため，マップ変更の影響も大きく，コストがアップしている。
   translation: 此外，宝可梦叫声之外的环境音虽早在 2009 年的《心金·魂银》便首次引入，但因需人工布置各个点位该播放何种环境音，成本居高不下。2016 年的《太阳·月亮》计划加入同等水准的环境音，但在不规则 3D 地形上手工配置极易受地图修改牵连，开发成本进一步攀升。
@@ -232,16 +232,16 @@ parallel_items:
   translation: 为破解这一难题，《朱·紫》推进了依据地形自动配置“发声点”的方案：树木直接从所在坐标发声；水体借助 3DCG 工具 Houdini 计算水陆交界线来布设发声点；草地则实时检测玩家周围地形，若为草地便自动生成发声点。
   note: Houdini 是一款程序化三维内容制作软件，广泛用于游戏地形与影视特效开发。
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/027.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/027.webp
   alt: 讲座幻灯片“基于点云数据的发声方式（《朱·紫》）”：说明利用 Wwise MultiPosition（MultiDirection）类型，多坐标共用单声道实现环境音自动配置
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/028.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/028.webp
   alt: 讲座幻灯片“各类环境音点云的听感需求”：列出“草：密度感”“水：方位感”“木：定位感”三大环境音分类原则
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/029.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/029.webp
   alt: 讲座幻灯片“水体环境音自动配置”：附帕底亚全图水陆边界点云图，说明由技术美术借助 Houdini 每隔 5 米布点并区分河、海、湖（瀑布手动配置）
 - type: image
-  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/030.jpg
+  image: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/030.webp
   alt: 讲座幻灯片“水体音源自动配置实机视图”：展示河岸沿线自动生成的蓝色水声发声点云调试画面
 - original: 実在しないポケモンたちが人と暮らす世界。皆を魅了するこの設定を支える要素の一つが，効果音に関する妥協なき姿勢であろう。こうしてリアリティが追求されているからこそ，プレイヤーはゲームに没入し，ポケモンたちへの感情移入を深めていくことができる。そのうえでは労を惜しまぬ取材や，自動化への取り組みも行われている。PokeSynthや環境音の自動配置については，単に人海戦術をするのではなく，知恵の力でバリエーションを増やしつつ，リアリティも出せているわけで，問題を解決するためのアイデアがいかに重要であるかも分かるだろう。開発秘話としての面白さと，ビジネス的・開発的な視点があり，実に興味深い講演であると感じられた。
   translation: 现实中并不存在的宝可梦与人类共同生活的世界——支撑这一迷人设定的支柱之一，正是团队对音效毫不妥协的态度。正因如此执着地追求真实感，玩家才能沉浸其中，对宝可梦倾注真挚情感。这背后既有不辞辛劳的实地采风，也有面向自动化的技术探索。无论是 PokeSynth 还是环境音自动配置，都没有盲目依赖人海战术，而是凭借巧思在拓展变体的同时兼顾真实感，足见解决问题的创意何等关键。本场讲座兼具开发秘闻的趣味性与务实的研发视角，令人意犹未尽。

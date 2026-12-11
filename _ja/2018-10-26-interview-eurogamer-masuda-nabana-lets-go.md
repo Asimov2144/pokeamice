@@ -44,7 +44,7 @@ parallel_items:
 - original: Ich habe mich in Nintendos Deutschland-Zentrale in Frankfurt mit dem Managing Director Junichi Masuda und dem 3D Map Design Leader Kensaku Nabana von Game Freak getroffen und über die Gegenwart und Zukunft von Pokémon geplaudert.
   translation: 筆者はフランクフルトにある任天堂のドイツ拠点にて、ゲームフリークのマネージングディレクターである増田順一氏と、3Dマップデザインリーダーの菜花健作氏に会い、ポケモンの現在と未来について話を聞いた。
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.webp
 - original: 'Anstatt die JoyCon zu nutzen, können Pokémon: Let''s Go, Pikachu! und Pokémon: Let''s Go, Evoli! auch komplett mit dem Pokéball Plus gesteuert werden. Welche Vorteile bietet der optionale Controller für Trainer?'
   translation: 『ポケットモンスター Let's Go! ピカチュウ』『ポケットモンスター Let's Go! イーブイ』ではJoy-Conを使わず、モンスターボール Plusだけでプレイすることも可能ですが、このオプションのコントローラーにはトレーナーにとってどのようなメリットがあるのでしょうか？
   role: question
@@ -58,7 +58,7 @@ parallel_items:
   speaker: 菜花健作
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_04_gf06.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_04_gf06.webp
   caption: カントー地方へ帰還。
 - original: Die Grafik der Spiele erinnert mit der bunten Cartoon-Optik an die Animationsfilme. Wie ist es zu dieser Design-Entscheidung gekommen?
   translation: 本作のグラフィックは、カラフルなカートゥーン調の見た目でアニメ映画を思わせます。こうしたデザインの決定に至った経緯を教えてください。
@@ -81,7 +81,7 @@ parallel_items:
   speaker: 菜花健作
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_05_gf04.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_05_gf04.webp
   caption: 別売りのモンスターボール Plusコントローラーを使えば、ポケモンを捕まえる楽しさがさらに倍増する。
 - original: Wie schwer ist es, nach all den Jahren immer wieder eine neue Generation an Spielern für Pokémon zu begeistern?
   translation: 長年を経て、新しい世代のプレイヤーにポケモンの魅力を伝え続けるのはどれほど難しいことなのでしょうか？
@@ -104,7 +104,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_06_gf05.png
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_06_gf05.webp
   caption: 菜花健作がグソクムシャ（ドイツ名：Tectass）の開発に費やした時間は約半年に及んだ。
 - original: Wie wird eigentlich ein neues Pokémon erschaffen - spielt der Faktor "Niedlichkeit" hier eine wichtige Rolle?
   translation: 新しいポケモンはどのように生み出されるのでしょうか。「かわいさ」という要素は重要なポイントになるのですか？

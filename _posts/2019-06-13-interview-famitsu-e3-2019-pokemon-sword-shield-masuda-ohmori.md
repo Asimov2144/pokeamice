@@ -24,7 +24,7 @@ tags:
 - '旷野地带'
 - '极巨化'
 - 'Pokemon Home'
-hero_image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/002_5d0152e955e09.jpg
+hero_image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/002_5d0152e955e09.webp
 cast:
 - name: 增田顺一
   role: 《宝可梦 剑·盾》制作人 / GAME FREAK 董事
@@ -85,7 +85,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/001_5d0152e94fc60.jpg
+  image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/001_5d0152e94fc60.webp
   alt: 《宝可梦 剑·盾》游戏画面：伽勒尔地区冠军丹帝身穿披风在竞技场中抬手致意，身旁站着搭档喷火龙
   caption: 《宝可梦 剑·盾》中的伽勒尔地区冠军丹帝与喷火龙
 - original: ――（ソフトの発売段階で）ガラル図鑑に出てこないポケモンは、その後のアップデートで追加されることはあるのでしょうか。
@@ -141,7 +141,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/002_5d0152e955e09.jpg
+  image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/002_5d0152e955e09.webp
   alt: 《宝可梦 剑·盾》竞技场极巨化对战画面：左侧的极巨化敲音猴与右侧的极巨化白蓬蓬在红色旋涡云层下的赛场上对峙
   caption: 竞技场中的极巨化对战画面（敲音猴对阵白蓬蓬）
 - original: 今回初めて挑戦した“ワイルドエリア”はとてもおもしろい要素になっています。インターネットを介して世界中の人とワイルドエリアで会うことができ、何をしているのかがステッカー（アイコンのようなもの）で表示されます。たとえば、誰かがポケモンを捕まえたときに「○○を捕まえました」というステッカーが出たり。それが欲しいポケモンだった場合、交換を申し込んでみるなど、コミュニケーションツールとして楽しめると思います。
@@ -149,11 +149,11 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/003_5d015644c8723.jpg
+  image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/003_5d015644c8723.webp
   alt: 《宝可梦 剑·盾》旷野地带实机画面：女主角站立在飘雪的河畔原野上，远方升起两道极巨巢穴红光柱，左下角显示着 Y-Comm 联机贴纸提示
   caption: 旷野地带探索画面，左下角显示着实时更新的联机“贴纸”图标
 - type: image
-  image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/004_5d0152e9440e0.jpg
+  image: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/004_5d0152e9440e0.webp
   alt: 《宝可梦 剑·盾》旷野地带湖畔钓鱼画面：女主角在晴朗水边握着钓竿，头顶弹出红色感叹号，前方湖面激起水柱与涟漪
   caption: 在旷野地带的湖畔钓鱼遇敌的游戏画面
 - original: ――なるほど。通信要素では、対戦の部分が気になるのですが、従来の『ポケットモンスター』シリーズのような本格的なものが実装されるのでしょうか。

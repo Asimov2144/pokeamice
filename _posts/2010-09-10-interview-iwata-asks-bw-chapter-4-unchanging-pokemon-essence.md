@@ -157,7 +157,7 @@ parallel_items:
   translation: 无论初来乍到的新手，还是玩过两次、十次的老玩家，都能平等地站在同一条起跑线上，毫无滞碍地踏入世界并收获新奇体验——我觉得这就是系列长盛不衰的关键。哪怕玩家几经更迭，《宝可梦》依然是大家常玩常新的“道具”。但只靠墨守成规绝难维系，求变同样重要，而能做到这一点的只有增田先生、杉森先生这样的创作者。这次他们全力以赴做了诸多变革，我光瞥见几处就惊呼“这些难道不是铁律吗？！”——这次可真是打破了不少东西。
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-4-unchanging-pokemon-essence/002.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-4-unchanging-pokemon-essence/002.webp
   alt: 社长问《宝可梦 黑·白》第4章配图 2
 - speaker: 岩田聪
   original: たとえばそれはどんなところですか？

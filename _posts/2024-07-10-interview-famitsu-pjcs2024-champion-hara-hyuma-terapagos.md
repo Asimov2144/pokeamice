@@ -23,7 +23,7 @@ publication: Fami通.com（2024-07-10）
 source_kind: media_interview
 interviewer: Fami通
 interviewee: Hyuma Hara
-hero_image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/001.jpg
+hero_image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/001.webp
 translator: PokeAmice（DeepSeek 初译）
 original_lang: ja
 translation_lang: zh-CN
@@ -58,7 +58,7 @@ parallel_items:
 - original: 大会はゲーム部門、カードゲーム部門、『ポケモン GO』部門、『ポケモンユナイト』部門の4部門で開催。この日誕生した4部門のチャンピオンのうち、『ポケットモンスター スカーレット・バイオレット』（以下、『ポケモン S・V』）のゲーム部門マスターカテゴリのチャンピオン・ハラ ヒュウマ選手へインタビューを実施した。
   translation: 大赛设游戏部门、集换式卡牌游戏部门、《Pokémon GO》部门和《宝可梦大集结》部门共4个部门。在当天诞生的4位部门冠军中，我们专访了《宝可梦 朱·紫》游戏部门大师组冠军Hyuma Hara选手。
 - type: image
-  image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/001.jpg
+  image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/001.webp
   alt: PJCS2024游戏部门表彰式舞台照，左起孩童组、中央戴白色口罩的大师组冠军Hyuma Hara与右侧少年组三位冠军共同高举冠军奖盘
   caption: PJCS2024 游戏部门表彰式，中央为大师组冠军 Hyuma Hara
 - original: ゲーム部門はインターネット大会を勝ち抜いた各カテゴリ64名がダブルエリミネーション方式で激突。猛者中の猛者が集うこの大会で、ハラ選手は無敗のままグランドファイナル（決勝戦）へ進出。相手の全ターン全行動を完璧に読み切った驚愕のプレイを見せつけ、そのまま優勝を決めた。試合の模様はポケモン公式YouTubeチャンネルでアーカイブを視聴できる。
@@ -142,7 +142,7 @@ parallel_items:
   speaker: Hyuma Hara
   translation: 我用自己的方法分析了Endo选手倾向于做出怎样的选择。宝可梦对战中，双方每回合都有多种选项。举个例子，传说的宝可梦武道熊师（连击流）与炽焰咆哮虎对位时，武道熊师一方直接朝炽焰咆哮虎使出“水流连打”是最直截了当的选择。但炽焰咆哮虎一方后排有轰擂金刚猩、败露球菇这类克制武道熊师的宝可梦，替换看起来更安全。于是武道熊师一方就可能会预判替换而改用“急速折返”。
 - type: image
-  image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/002.jpg
+  image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/002.webp
   alt: PJCS2024游戏部门大师组总决赛直播画面，左侧Hyuma Hara派出铁臂膀与太乐巴戈斯，右侧Kiwamu Endo派出蕾冠王与厄诡椪，PBS局势判断显示90%比10%
   caption: PJCS2024 大师组总决赛：Hyuma Hara（左）对阵 Kiwamu Endo（右）
 - original: まずはそれらの選択肢に自分の中で一定のルールを設けて番号を振っていきました。先の例でいえば、いちばん素直な“すいりゅうれんだ”が1番で、相手の行動を読んだ“とんぼがえり”が2番といった感じです。ガオガエン側も同様に選択肢を考えて番号を振ります。これをエンドウ選手が投稿している動画を見ながら、毎ターンお互いの行動に対して行いました。その中でエンドウ選手が実際に選んだ選択肢が何番だったか、それは相手の何番の選択肢を見据えたものだったかをひたすら研究して、考えかたを分析しました。
@@ -158,7 +158,7 @@ parallel_items:
   speaker: Hyuma Hara
   translation: 我认为宝可梦对战是一场互相预判的博弈。尤其是线下对战时，我很重视观察对手的表情与反应，体会只有对局双方才能感知到的场上气氛。那场比赛里，很多回合都是我凭着这份直觉预判中了对手的行动，所以我才那样回答。大家回看直播录像的话，应该能发现我时不时就朝Endo选手那边瞟一眼（笑）。
 - type: image
-  image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/003.jpg
+  image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/003.webp
   alt: PJCS2024大师组胜者组第6轮直播画面，左侧特写窗内Hyuma Hara正侧目观察对手，右侧特写窗内Kiwamu Endo托腮沉思，场上太乐巴戈斯对阵武道熊师与猛雷鼓
   caption: 胜者组决赛直播画面：左侧 Hyuma Hara 正侧目观察右侧陷入沉思的 Kiwamu Endo
 - original: 相手の表情を見るようになったのは、ジュニア時代の経験からです。子どもってとくに感情とか考えていることが表情に出やすいじゃないですか。当時それに気づいてからは相手のことをよく見るようにしていたので、その経験がいまも活きている気がしています。
@@ -310,7 +310,7 @@ parallel_items:
   speaker: Hyuma Hara
   translation: 而且即便最终陷入预读博弈，他在那方面同样极强。他凭借这种打法每个月在级别对战里打上几百场，多次拿下赛季最终第一。作为宝可梦对战玩家，我认为他是独一档的存在。
 - type: image
-  image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/004.jpg
+  image: /assets/img/interviews/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos/004.webp
   alt: PJCS2024直播中的观众礼物公告画面，画面中央展示PJCS2023游戏部门大师组冠军Kaito Arii使用的烈箭鹰
   caption: PJCS2023 游戏部门大师组冠军 Kaito Arii 的烈箭鹰观众礼物公告画面（该礼物配信已结束）
 - original: ※上画像のプレゼントはすでに終了しています。

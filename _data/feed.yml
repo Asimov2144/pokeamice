@@ -86,7 +86,7 @@
   title: GAME FREAK 招聘站：按存档版本重收，新收 12 篇
   text: 招聘站会沿用网址换人换文。逐页对过 Wayback 存档后，10 篇「原文」与官网不符的访谈按存档重收重译；新收 2019 年版程序员、设计师对谈，新卒程序员对谈，剑盾与《GIGA WRECKER》的 Project Story，渡边哲也、大森滋的开发负责人寄语，2009 年渡边哲也、增田顺一的中途招聘寄语等 12 篇。每篇开头写明译自哪一版。
   url: /keys/gamefreak-recruit-archive/
-  cover: /assets/img/interviews/gamefreak-projectstory-sword-shield/mv.jpg
+  cover: /assets/img/interviews/gamefreak-projectstory-sword-shield/mv.webp
   label: 看版本档案 →
 - date: '2026-10-08'
   title: 文章的摘要、标签与译注整理
@@ -113,7 +113,7 @@
   title: 宝可梦公司官网的 44 篇专题入库
   text: 官网「注目的话题」栏目的专题，从 2020 年的宝可梦井盖，到 2026 年的能登传统游戏「ごいた」。正文、图片和日文图注都按官网页面收录，译文是机器初译，等着人工校对。
   url: /categories/专题报道/
-  cover: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/000.jpg
+  cover: /assets/img/interviews/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge/000.webp
   label: 翻一翻 →
 - date: '2026-09-29'
   title: 三十七篇新访谈与杂志扫描入库
@@ -153,7 +153,7 @@
   title: GlitterBerri《早期概念图》十六页合成一篇
   text: 原来只收了第一、二页，还带着 Wayback 的日历和站点目录。现在十六页连成一篇，胶囊怪兽企划书、杉森建的概念图和 55 张图片都在，图注跟着图走。
   url: /访谈翻译/翻译/访谈整理/interview-glitterberri-early-concept-art/
-  cover: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/007.jpg
+  cover: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/007.webp
 - date: '2026-09-19'
   title: 网页访谈清掉了版权行和站点目录
   text: 二十八篇从网页收录的访谈里，版权声明、分享按钮、站点菜单和文末的相关文章一并去掉，二十几处被当成正文的小标题改回标题；竖向的图片不再撑满整栏。

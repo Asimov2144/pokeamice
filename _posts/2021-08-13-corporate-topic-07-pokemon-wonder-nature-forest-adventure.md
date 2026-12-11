@@ -23,7 +23,7 @@ source_kind: official_corporate_topic
 interview_id: PKMN-1070
 organization: 株式会社宝可梦 / SIX / RIDDLER / 读卖乐园
 author: 株式会社宝可梦 官网编辑部
-hero_image: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/000.jpg
+hero_image: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/000.webp
 translator: PokeAmice（DeepSeek 初译）
 original_lang: ja
 translation_lang: zh-CN
@@ -52,7 +52,7 @@ topics:
 - 教育与科普
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/000.jpg
+  image: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/000.webp
   alt: 翠绿林间阔叶草丛深处藏匿的走路草造型特写，蓝色圆滚身体与红眼睛从叶片缝隙中隐约露出
 - type: heading
   level: 2
@@ -76,7 +76,7 @@ parallel_items:
 - original: この情報だけでは、何のポケモンがどこに隠れているかわかりません。遊び手は広いフィールドを自分の足で歩き回り、時に草むらをかき分け、水の中を凝視して痕跡を探します。このように、森の中を探し回るうちに、おのずと自然と触れ合うことができるのです。
   translation: 单凭这点信息，还无法断定是什么宝可梦藏在了哪里。游玩者需要用自己的双脚走遍广阔场地，时而拨开草丛，时而凝视水中寻找蛛丝马迹。就这样，在森林中四处探索的过程中，便自然而然地与大自然亲密接触起来。
 - type: image
-  image: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/001.jpg
+  image: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/001.webp
   alt: 摊开的《Pokémon WONDER》调查笔记特写，绿色卡片上印有“消失在草丛中的痕迹”与“古老暗号”等调查线索
   caption: "寻找宝可梦的线索"
   caption_original: "ポケモンを探す手がかり"
@@ -92,7 +92,7 @@ parallel_items:
   translation: 这款体验式游戏凝聚了“解谜热潮推手”松丸亮吾率领的 RIDDLER 株式会社倾囊相授的创意。此外，曾操刀《Pokémon GO》全球预告片等诸多宝可梦相关影像的创意总监本山敬一，其细致入微的构思同样不可或缺。
   note: 松丸亮吾是日本解谜创作者、RIDDLER 株式会社创始人；本山敬一是创意总监，曾参与《Pokémon GO》等宣传影像制作。
 - type: image
-  image: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/002.jpg
+  image: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/002.webp
   alt: 茂密森林树干分叉处隐蔽栖息的木木枭造型，棕褐色身形与树皮枝叶融为一体
   caption: "隐藏的宝可梦有50种以上"
   caption_original: "隠れているポケモンは50種類以上"

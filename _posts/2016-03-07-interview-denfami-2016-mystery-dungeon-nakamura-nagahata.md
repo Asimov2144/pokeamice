@@ -33,7 +33,7 @@ source:
   source_type: media_interview
 original_link: https://news.denfaminicogamer.jp/projectbook/dungeon
 summary: Spike Chunsoft会长中村光一与总监长畑成一郎回顾《不可思议的迷宫》系列开发史，讲述如何将《Rogue》改造成家用机作品、借助《勇者斗恶龙》降低门槛，以及长畑式的数值调整与手感打磨。
-hero_image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/002.jpg
+hero_image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/002.webp
 entities:
   people:
   - 中村光一
@@ -60,7 +60,7 @@ parallel_items:
 - original: 「1000回遊べるRPG」という衝撃的なキャッチフレーズで登場した『トルネコの大冒険 不思議のダンジョン』から、20年の時が経った。
   translation: 自以“能玩1000次的RPG”这一震撼宣传语登场的《特鲁尼克大冒险 不可思议的迷宫》问世以来，至今已过去20年。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/001.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/001.webp
   alt: 超级任天堂游戏《特鲁尼克大冒险 不可思议的迷宫》日版封面包装图
   caption: 《特鲁尼克大冒险 不可思议的迷宫》超级任天堂版封面（© Spike Chunsoft）
 - original: パソコンゲームの名作『ローグ』のシステムを換骨奪胎し、親しみやすいキャラクターで『ドラクエ』ファンにアピールすることに成功した本シリーズは、現在も多くのファンを魅了し続けている。
@@ -76,7 +76,7 @@ parallel_items:
 - original: カメラマン／増田雄介
   translation: 摄影／增田雄介
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/002.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/002.webp
   alt: 接受电Fami Nico Gamer专访的Spike Chunsoft会长中村光一（左）与总监长畑成一郎（右）合影
 - type: heading
   level: 2
@@ -123,7 +123,7 @@ parallel_items:
   role: answer
   speaker: 长畑成一郎
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/003.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/003.webp
   alt: 握拳畅谈《不可思议的迷宫》企划缘起的中村光一侧脸特写
 - original: その時点で長畑さんは経営企画室の社員だったと聞きました。事務方の人がそういうゲームを提案してくる雰囲気が少々わからないのですが……。
   role: question
@@ -154,7 +154,7 @@ parallel_items:
   speaker: 中村光一
   translation: 于是我立刻上手试玩了《Rogue》，可结果……我压根没玩明白这游戏到底好玩在哪儿（笑）。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/004.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/004.webp
   alt: 访谈现场中开怀大笑的中村光一（左）与微笑接话的长畑成一郎（右）
 - original: かなり長いあいだ、「長畑が言うのだから」と我慢していたんですよ（笑）。だって、まず『ローグ』って、アイテムを取ってもそれが何かよくわからないじゃないですか。いわゆる「未識別」の状態ですが、当時の僕からすれば「なんじゃこりゃ……」ですよ。
   role: answer
@@ -217,7 +217,7 @@ parallel_items:
   speaker: 中村光一
   translation: 对对！还有当自己加速或者敌人减速时，只要反复“打一下退一步”就能无伤解决对手（笑）。放到现在这早已是常识级技巧了，但我记得当年自己悟出来时，还激动地感叹“原来还能这样！”。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/005.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/005.webp
   alt: 回忆初识《Rogue》战略技巧时面露笑意的中村光一特写
 - original: そういうテクニックって、実は『ローグ』が「同時ターン制」を採用した珍しいデジタルゲームだからこそ出てきたものかもしれないですね。
   role: question
@@ -264,7 +264,7 @@ parallel_items:
   speaker: 长畑成一郎
   translation: 比如说，如果发现某一层能无限刷经验，就得想办法堵死。在迷宫里待久了会刮起狂风、强制把玩家吹走的设计，正是为了解决这个问题才加进去的。这些都是结合周围人的试玩反馈，一步一个脚印琢磨出来的。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/006.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/006.webp
   alt: 抬手比划、细致解说游戏数值调整思路的长畑成一郎特写
 - type: heading
   level: 2
@@ -357,7 +357,7 @@ parallel_items:
   speaker: 长畑成一郎
   translation: 当年卡带容量紧张也是原因之一。大家普遍觉得，与其挤出空间做教程，不如把宝贵的成本全花在让游戏更好玩上。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/007.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/007.webp
   alt: 双手展开畅谈初代开发反思的长畑成一郎（右）与一旁倾听的中村光一（左）
 - type: heading
   level: 2
@@ -444,7 +444,7 @@ parallel_items:
 - original: Static Random Access Memory（スタティックランダムアクセスメモリ）のこと。記憶保持のための動作が不要な半導体メモリ。ただし、電池がなくなると記憶は失われる。
   translation: 即Static Random Access Memory（静态随机存取存储器），一种无需刷新操作即可保持记忆的半导体存储器；不过一旦纽扣电池耗尽，存档数据便会丢失。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/008.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/008.webp
   alt: 手托下巴沉思操作手感与响应节奏设计的长畑成一郎
 - type: heading
   level: 2
@@ -467,7 +467,7 @@ parallel_items:
   speaker: 中村光一
   translation: 于是我们把地图直接叠加在画面上，让玩家能一边看清迷宫实景一边前进。布局上也动了心思，绝不让地图挡住主角——仔细观察就会发现，画面正中央角色所在的位置，永远不会被地图覆盖。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/009.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/009.webp
   alt: 超级任天堂版《风来的西林》实机画面：半透明迷宫地图叠加显示在画面两侧，巧妙避开中央角色位置
   caption: 超级任天堂版《风来的西林》半透明地图显示效果（© Spike Chunsoft）
 - original: （実際に画面を見ながら）本当だ！ いや……長年遊んできましたが、まったく意識していませんでした……。
@@ -507,7 +507,7 @@ parallel_items:
   speaker: 中村光一
   translation: 还真是！这么一说挺有道理（笑）。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/010.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/010.webp
   alt: 谈及满腹度警告机制时露齿大笑的中村光一特写
 - type: heading
   level: 2
@@ -562,7 +562,7 @@ parallel_items:
   speaker: 中村光一
   translation: 何况当时我们眼里《Rogue》最大的魅力，正是能百玩不厌。迷宫构造与道具分布次次不同，开局捡到的东西也不知是福是祸；但随着技巧与策略在玩家自己脑中沉淀成长，乐趣会越发深广。要是保留等级，反而会毁掉这份精髓，所以我们终究没采用。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/011.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/011.webp
   alt: 举起右手比划、强调保留等级归零机制重要性的中村光一
 - original: 色々と面白くする工夫をしてきたけれども、それも全ては『ローグ』にお二人が感じられた面白さをプレイヤーに届けることにあったのだ、と。でも、これだけの熱意と工夫があっても、社内では厳しい目にさらされていたというのは悲哀がありますよね（笑）。
   role: question
@@ -613,7 +613,7 @@ parallel_items:
   speaker: 電ファミ
   translation: 不过《不可思议的迷宫》讨人喜欢的地方之一，我觉得也在于那些平时只能靠脑补的细节真正动起来呈现在眼前了——作为玩家看到这一幕还是满心欢喜的。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/012.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/012.webp
   alt: 双臂抱胸讲述怪物8方向像素绘制幕后的中村光一（左）与托腮倾听的长畑成一郎（右）
 - type: heading
   level: 2
@@ -664,7 +664,7 @@ parallel_items:
   speaker: 中村光一
   translation: 所以我说了，只有长畑做得到（笑）！
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/013.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/013.webp
   alt: 笑着调侃全公司只有长畑能看懂数千列Excel数据表的中村光一
 - original: （苦笑）
   role: answer
@@ -731,7 +731,7 @@ parallel_items:
   speaker: 长畑成一郎
   translation: 不不，那都是陈年旧事了。当年确实记得哪匹马夺冠、是怎么冲线赢的，但那算不上什么了不起的本事（笑）。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/014.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/014.webp
   alt: 面带谦逊笑容、摆手回应称看表只是习惯的长畑成一郎侧面特写
 - type: heading
   level: 2
@@ -770,7 +770,7 @@ parallel_items:
   speaker: 中村光一
   translation: 可数学上的10%并非如此啊。比方说第5次出了之后，连着几十回颗粒无收，最后突然一连串蹦出来，从概率学讲这依然完全符合10%；但换作人的直觉，根本没法相信这是10%。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/015.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/015.webp
   alt: 双手比划说明数学概率与玩家体感差异的中村光一（左）与一旁聆听的长畑成一郎（右）
 - original: ええ。ですから例えば、「5回目までで起こらない確率が半分」というくらいの感じで作ると、上手く10%に感じられたりするわけですよ。
   role: answer
@@ -879,7 +879,7 @@ parallel_items:
   speaker: 长畑成一郎
   translation: 每款游戏的最优数值都各不相同，很难总结出什么放之四海而皆准的公式。但我相信，无论哪款游戏里，肯定都藏着类似的巧思。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/016.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/016.webp
   alt: 展开双手阐释体感概率设计妙处的长畑成一郎（右）与微笑相和的中村光一（左）
 - type: heading
   level: 2
@@ -964,7 +964,7 @@ parallel_items:
   speaker: 中村光一
   translation: 当然，也有没料到的“坑人情况”。我头一回想把“合成之壶”扔墙砸碎时，忘了自己戴着“远投指环”，结果壶直接穿墙飞没了。我吓得脸色煞白，赶紧跑去汇报“发现大Bug了！”，结果人家回我一句：“哦，这是正常设定”（笑）。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/017.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/017.webp
   alt: 笑仰在椅背上的中村光一（左）与兴致勃勃比划手势的长畑成一郎（右）
 - original: まあ、「文句を言われる可能性があるなら、罠なんてやめればいいじゃん」と考える人もいると思うんですが、ああいう意地悪な仕掛けで適度に刺激や不安を与えていくのも、単調さを回避するためのゲームにおける大事な手法なんです。一つの面白さの軸でしか楽しめないゲームなんて、やっぱりつまらないですしね。
   role: answer
@@ -1023,7 +1023,7 @@ parallel_items:
   speaker: 长畑成一郎
   translation: 其实，我们项目里一位核心主程就倒霉得令人发指。不过托他的福，排查Bug时帮了大忙（笑）。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/018.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/018.webp
   alt: 轻抚额头谈及游戏中“手气”与测试趣事的长畑成一郎特写
 - type: heading
   level: 2
@@ -1040,7 +1040,7 @@ parallel_items:
   speaker: 长畑成一郎
   translation: 我也听说至今还有不少玩家在玩《阿斯卡》，实在感激不尽。不过它在游戏实况里很受欢迎这事，我还是头一回听说。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/019.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/019.webp
   alt: 访谈室一角：中村光一（左）与长畑成一郎（右）注视着墙上电视机运行的《风来的西林》实机画面
 - original: 実況者の人たちに「シレンがいかに実況向きのゲームか」を聞かされたことは、何度もあります。まずランダム要素が強いから、何回でも楽しめる。しかも、罠のような理不尽さも適度にあって、みんなで笑いあえる。その上、中村さんがおっしゃていた「自分自身のスキルを上げていくところ」があるから、人によってプレイが個性的になるんですね。
   role: question
@@ -1127,7 +1127,7 @@ parallel_items:
   speaker: 中村光一
   translation: 真叫人高兴，以后就改用这种说法吧！不是“生得太早”，而是“潮流由我们创造！”（笑）。
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/020.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/020.webp
   alt: 听到“是在创造时代潮流”这一评价后展露爽朗笑容的中村光一
 - type: heading
   level: 2
@@ -1186,7 +1186,7 @@ parallel_items:
   speaker: 電ファミ
   translation: 真期待它们早日化作正式作品呈现在大家面前。今天非常感谢二位接受采访！（完）
 - type: image
-  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/021.jpg
+  image: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/021.webp
   alt: 访谈尾声相视而笑、气氛融洽的中村光一（左）与长畑成一郎（右）
 - original: 3時間にわたるインタビューを通じて見えたこと――それは、『ローグ』を『不思議のダンジョン』に作り変えるにあたって、当時のチュンソフトがいかに心を砕いて、その面白さを「翻訳」したかということである。
   role: commentary

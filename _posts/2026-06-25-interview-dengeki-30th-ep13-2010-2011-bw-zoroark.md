@@ -122,7 +122,7 @@ parallel_items:
 - original: また、最大4人で協力して遊べる通信協力ミッションが追加され多人数プレイが可能になっています。
   translation: 此外还新增了最多支持4人联机的合作任务，让本系列首次支持多人同乐。
 - type: image
-  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/004.jpg
+  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/004.webp
   alt: 《宝可梦巡护员 光的轨迹》DS双屏游戏画面三联图，右侧为代欧奇希斯特别任务界面。
   caption: ▲《宝可梦巡护员 光的轨迹》游戏画面（并列3组DS双屏画面）。最右侧为代欧奇希斯的“特别任务”画面。※除标题画面外均节选自当年报道图片。
   caption_original: ▲『ポケモンレンジャー 光の軌跡』ゲーム画面（DS二画面3枚並べています）。向かって右がデオキシスの“スペシャルスミッション”画面。※タイトル画面以外は当時の記事より抜粋した画像です
@@ -147,7 +147,7 @@ parallel_items:
 - original: これらのポケモンには秘密が隠されているとのことでした。（のちに『ブラック・ホワイト』に連れて行くことで、“ゾロア”と“ゾロアーク”がゲーム内に出現し、捕獲できることが判明しました）
   translation: 官方预告这些宝可梦身上藏着秘密——后来大家才知道，把它们带进《黑·白》就能在游戏内触发剧情，邂逅并收服索罗亚与索罗亚克。
 - type: image
-  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/005.jpg
+  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/005.webp
   alt: 2010年剧场版派发的异色炎帝、雷公、水君与影院版时拉比资料界面。
   caption: ▲预售票兑换券领取的异色炎帝、雷公、水君初训家名均为“王冠”、ID：06180；银幕派发的时拉比初训家名为“电影院”、ID：07100，全部装于贵重球内。
   caption_original: ▲引換券でもらえた色違いの“エンテイ”、“ライコウ”、“スイクン” おや名はいずれも“クラウン”で“ID:06180”。スクリーンで配信された“セレビィ” はおや名“えいがかん”で“ID:07100”。すべてプレシャスボールに収まっています。
@@ -185,7 +185,7 @@ parallel_items:
 - original: 7月15日。映画の公開記念として“サトシのピカチュウ”が“Wi-Fiコネクション”を介して期間限定（8月10日まで）で配信されます。この“サトシ”とは、アニメの主人公“サトシ”のことであり、配信される“ピカチュウ”は、その”サトシ“の相棒の”ピカチュウ“ということです。
   translation: 7月15日，为纪念电影公映，“小智的皮卡丘”通过Wi-Fi连接限时配信（截至8月10日）。这里的“小智”正是动画主角小智，派发的自然就是他的搭档皮卡丘。
 - type: image
-  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/007.jpg
+  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/007.webp
   alt: 2010年Wi-Fi派发的“小智的皮卡丘”资料界面截图。
   caption: ▲这次派发的“小智的皮卡丘”为Lv.50，掌握着当时动画中皮卡丘常用的同款招式，装在贵重球内，ID为07150，初训家名当然是“小智”。
   caption_original: ▲このときの“サトシのピカチュウ”は、Lv50でこの頃のアニメのピカチュウが使っていたものと同じわざを覚えています。プレシャスボール入り。IDは07150、おや名はもちろん“サトシ”。
@@ -211,7 +211,7 @@ parallel_items:
 - original: 前述したように、カントー、ジョウト、ホウエン、シンオウと日本をモデルにした地方から離れ、新しく北米のニューヨークがモデルとなるイッシュ地方での旅立ちとなります。
   translation: 如前所述，本作告别了关都、城都、丰缘、神奥这些以日本为蓝本的地区，将旅程起点搬到了以美国纽约为原型的合众地区。
 - type: image
-  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/009.jpg
+  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/009.webp
   alt: 《黑·白》标题画面与富有纵深感的飞云市DS双屏画面三联图。
   caption: ▲《黑·白》游戏画面（并列3组DS双屏画面），展示标题画面与颇具立体纵深的飞云市。
   caption_original: ▲『ブラック・ホワイト』ゲーム画面（DS二画面3枚並べています）。タイトル画面と奥行きのあるヒウンシティ。
@@ -255,14 +255,14 @@ parallel_items:
 - original: 6月17日。ポケモン初の“ニンテンドー3DS”タイトルで、初のダウンロード専用ソフトとなる『ポケモン立体図鑑BW』の無料配信が開始されます。
   translation: 6月17日，宝可梦首款任天堂3DS软件、同时也是首款下载专用作品《宝可梦立体图鉴BW》开启免费配信。
 - type: image
-  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/011.jpg
+  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/011.webp
   alt: 《宝可梦立体图鉴BW》宣传主视觉与介绍画面。
   caption: ▲《宝可梦立体图鉴BW》是宝可梦首款3DS下载专用软件，此后也陆续推出了多款下载专用作品。
   caption_original: ▲『ポケモン立体図鑑BW』はポケモン初の“3DS”ダウンロード専用タイトル。以降ダウンロード専用のタイトルも数多く配信されました。
 - original: 本作は『ブラック・ホワイト』で新しく登場したポケモンを立体視で360度鑑賞したり、情報などを調べたりできるようなユーティリティソフトです。
   translation: 本作是一款实用图鉴软件，可以用裸眼3D效果360度全方位欣赏《黑·白》新登场的宝可梦并查阅各项资料。
 - type: image
-  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/012.jpg
+  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/012.webp
   alt: 《宝可梦立体图鉴BW》3DS双屏游戏画面二联图。
   caption: ▲游戏画面（并列2组3DS双屏画面）。这是宝可梦首款支持裸眼3D观览的图鉴。※图片节选自当年报道。
   caption_original: ▲ゲーム画面（3DS二画面2枚並べています）。ポケモン初の立体視できる図鑑です。※当時の記事より抜粋した画像です。
@@ -299,7 +299,7 @@ parallel_items:
 - original: 倒したおもちゃのポケモンは、コイン（ポイント）や新たなおもちゃとしてその場に残るので、それらを回収しながら進みます。基本的に自キャラにはレベルが無いので、回収したより強いおもちゃと交代しながらステージを進んでいくようなスタイルになっています。
   translation: 打倒敌人后会掉落金币（积分）或新的玩具宝可梦供拾取。由于角色基本没有等级概念，玩家需要不断换用捡到的更强玩具来推进关卡。
 - type: image
-  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/015.jpg
+  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/015.webp
   alt: 《超级宝可梦乱战》3DS上屏游戏画面四联图。
   caption: ▲游戏画面（并列4张3DS上屏画面）。收集可爱Q版造型的玩具宝可梦乐趣十足。※图片节选自当年报道。
   caption_original: ▲ゲーム画面。（3DS上画面を4枚並べています）可愛くデフォルメされたおもちゃのポケモンを集めるのが楽しいゲームです。※当時の記事より抜粋した画像です。
@@ -317,7 +317,7 @@ parallel_items:
 - original: フィールド上で操作するキャラクターが“ピカチュウ”だけでなく、“ミジュマル”、“ツタージャ”、“ポカブ”の4匹になり、状況により切り替えて遊びます。
   translation: 地图上可操作的角色从皮卡丘扩展为皮卡丘、水水獭、藤藤蛇、暖暖猪4只，玩家可根据场景随时切换。
 - type: image
-  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/017.jpg
+  image: /assets/img/interviews/2026-06-25-dengeki-30th-ep13-2010-2011-bw-zoroark/017.webp
   alt: 《宝可公园2 ～Beyond the World～》游戏画面四联图。
   caption: ▲游戏画面（并列4张）。皮卡丘在4只里能力最均衡，水水獭则能在水面上游泳移动。※图片节选自当年报道。
   caption_original: ▲ゲーム画面（4枚並べています）。“ピカチュウ”は4匹のなかでも一番バランスが取れています。“ミジュマル”は水場を泳いで移動が可能。※当時の記事より抜粋した画像です。

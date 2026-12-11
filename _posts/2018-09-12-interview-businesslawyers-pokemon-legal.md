@@ -27,7 +27,7 @@ parallel_items:
   original: 第21回 「ポケモン」を支えるプロデューサーとしての法務 - 株式会社ポケモン
   translation: 第21回 支撑“宝可梦”的制片人式法务——株式会社宝可梦
 - type: image
-  image: /assets/img/interviews/2018-09-12-interview-businesslawyers-pokemon-legal/businesslawyers_legal_01.jpg
+  image: /assets/img/interviews/2018-09-12-interview-businesslawyers-pokemon-legal/businesslawyers_legal_01.webp
   alt: 株式会社宝可梦法务团队四名成员在办公室内与大型皮卡丘、拉普拉斯毛绒玩偶合影，后排右一为法务总监富田裕介
   caption: ''
 - original: 企業活動がグローバル化、複雑化する中で法務部門に求められる役割にも変化が見られます。これからの時代に求められる法務部門のあるべき姿とはどのようなものなのでしょうか。各社の法務部へお話を伺い、その姿を探ります。
@@ -165,7 +165,7 @@ parallel_items:
   original: 個人的な思いですが、さまざまな事業分野が経験できる環境なので、早いうちに専門や注力分野を決めきらず、幅広い知識を得ながら、どんな立場であれ事業を推進できるようになると良いと思います。私自身も、法務的な視座と、経営戦略的な視座の両方を持って仕事をするよう心がけています。
   translation: 就我个人而言，这里能够接触到形形色色的业务领域，所以不必过早把自己的专攻或重心框死，而是在广泛积累知识的同时，培养无论身处何种立场都能推动业务的能力。我自己也始终注意兼顾法务视角与经营战略视角来开展工作。
 - type: image
-  image: /assets/img/interviews/2018-09-12-interview-businesslawyers-pokemon-legal/businesslawyers_legal_05.jpg
+  image: /assets/img/interviews/2018-09-12-interview-businesslawyers-pokemon-legal/businesslawyers_legal_05.webp
   alt: 株式会社宝可梦办公室内陈列的一排宝可梦毛绒玩偶，下层有马力欧装扮皮卡丘及伊布家族全套进化型，上层架子摆有索尔迦雷欧、露奈雅拉与奈克洛兹玛等玩偶
   caption: 公司内部陈列的“宝可梦”毛绒玩偶
 - type: heading
@@ -197,7 +197,7 @@ parallel_items:
   original: ビジネスの規模や案件の難易度が急速に拡大していますので、我々自身研鑽を積んで、成長していかなければいけないと思っています。それを踏まえて、法律が1番分かる「ポケモン」のプロデューサーの一員としての姿を描いています。法律の知識を持つ人はたくさんいると思いますが、法律をポケモンというコンテンツのために最も活かすことができるのは我々だという思いで、取り組んでいきたいです。
   translation: 随着业务规模和案件难度迅速攀升，我们自身也必须不断钻研成长。在此基础上，我们希望成为最懂法律的“宝可梦”制片人团队一员。精通法律的人固然很多，但我们坚信，最能将法律知识服务于“宝可梦”这一内容的正是我们自己，我们将怀着这份信念继续前行。
 - type: image
-  image: /assets/img/interviews/2018-09-12-interview-businesslawyers-pokemon-legal/businesslawyers_legal_06.jpg
+  image: /assets/img/interviews/2018-09-12-interview-businesslawyers-pokemon-legal/businesslawyers_legal_06.webp
   alt: 株式会社宝可梦管理本部管理部法务团队四名成员在“Pokémon 18 Office”绿植墙前合影，右一富田裕介手持皮卡丘毛绒玩偶
   caption: 株式会社宝可梦管理本部管理部法务团队的各位成员
 original_lang: ja

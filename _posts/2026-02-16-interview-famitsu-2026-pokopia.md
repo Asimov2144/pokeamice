@@ -7,7 +7,7 @@ dek: GAME FREAK、株式会社宝可梦与光荣特库摩游戏三家共同开�
 original_title: 【ぽこポケ】『ぽこ あ ポケモン』開発インタビュー。大森滋氏が『ポケットモンスター』開発時に“マップに草むらを置いた”経験から生まれた！
 date: '2026-02-16'
 era_skin: '2026'
-hero_image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/001.jpg
+hero_image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/001.webp
 categories:
 - 访谈翻译
 - 翻译
@@ -50,7 +50,7 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/001.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/001.webp
   alt: Fami通《Pokémon Pokopia》开发访谈封面合影：四位受访者手抱百变怪玩偶面带微笑，从左至右依次为村田佳奈子、大森滋、枝川拓人、绫野万里奈
 - original: 2026年3月5日に発売されるNintendo Switch 2用ソフト『ぽこ あ ポケモン』。ニンゲンのすがたにへんしんしたメタモンを主人公として、生息地を作っていろいろなポケモンたちと出会い、ともだちになったポケモンたちの家を作ったり、畑で野菜を作ったりしていっしょに暮らしながら、すこしずつ街を発展させていく過程を楽しめる。
   translation: 预定于2026年3月5日发售的Nintendo Switch 2软件《Pokémon Pokopia》。本作以变身成人类模样的百变怪为主角，玩家可以打造栖息地、邂逅各式各样的宝可梦，为成为朋友的宝可梦建房、在田里种菜并与它们共同生活，享受一点点发展城镇的过程。
@@ -108,7 +108,7 @@ parallel_items:
   speaker: 大森滋
   translation: 不过试作虽然做了，GAME FREAK却几乎没有这一类型的开发经验。这次能请到拥有沙盒游戏制作经验的光荣特库摩游戏携手合作，真是非常感激。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/003.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/003.webp
   alt: 接受采访的GAME FREAK大森滋近景照，他佩戴黑框眼镜、身穿黑色西装外套，面带微笑发言，背景可见妙蛙种子插画墙
 - original: コーエーテクモゲームスといっしょに開発することになった経緯は？
   role: question
@@ -155,7 +155,7 @@ parallel_items:
   speaker: 枝川拓人
   translation: 很让人吃惊吧（笑）。但也多亏了那个，我们才能具体想象出大森先生他们想做的东西，也感觉我们能贡献的地方相当多，于是就说请务必让我们来做。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/005.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/005.webp
   alt: 接受采访的光荣特库摩游戏首席总监枝川拓人近景照，他身穿黑色外套配白T恤，在红色宝可梦背景前开怀大笑
 - original: 最初からしっかりイメージの共有もなされたわけですね。試作を始めた時期から考えると、作品規模に対して開発期間が短いようにも感じるのですが……？
   role: question
@@ -190,7 +190,7 @@ parallel_items:
   speaker: 大森滋
   translation: 游戏制作中会用到类似编辑器的东西，我自己放上草丛后，那片区域栖息的宝可梦就会跳出来。虽然自己是制作者一方，但我觉得这非常有趣。我希望做出一款能让玩家也体验到这种感觉、能够创造只属于自己的宝可梦世界的游戏。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/006.jpeg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/006.webp
   alt: 《Pokémon Pokopia》栖息地玩法实机画面：变身成人类的百变怪在荒原上铺出草丛，顶部提示“绿意草丛栖息地复苏了！”
 - original: なんと、大森さんのクリエイターとしての原体験を共有できるとも言えますね。ポケモンファンとしてはすごく貴重な体験になりそうです。
   role: question
@@ -201,7 +201,7 @@ parallel_items:
   speaker: 大森滋
   translation: 倒也没有那么夸张（笑）。不过对于一路游玩《宝可梦》系列的玩家来说，我觉得会是非常有趣的体验。宝可梦跳出来时的演出效果，我们也请团队下足了功夫。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/007.jpeg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/007.webp
   alt: 《Pokémon Pokopia》夜晚场景实机画面：杰尼龟、妙蛙种子、小火龙聚在草丛边与人类模样的百变怪互动，右侧可见巨蔓藤的触手
 - original: お話をお伺いする中で改めての質問ですが、本タイトルは大森さんが企画者であり、開発の大部分に関わっておられるということでしょうか？
   role: question
@@ -220,19 +220,19 @@ parallel_items:
   speaker: 大森滋
   translation: 以百变怪为主角也是从企划伊始就定下的。宝可梦们不太擅长使用工具，所以能够变身成人类的百变怪正合适。而且百变怪还能使出很多招式呢。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/008.jpeg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/008.webp
   alt: 《Pokémon Pokopia》学习招式画面：主角百变怪与妙蛙种子站在草地上，底部弹窗显示“百变怪新学会了树叶！”
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/009.jpeg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/009.webp
   alt: 《Pokémon Pokopia》栖息地图鉴界面：编号No.002“树荫草丛”，展示果树下的草丛插画与介绍文字
   pair: end
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/010.jpeg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/010.webp
   alt: 《Pokémon Pokopia》栖息地图鉴界面：编号No.024“道馆休息处”，展示木长椅与沙袋，说明宝可梦剧烈训练后可在此歇脚
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/011.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/011.webp
   alt: 《Pokémon Pokopia》栖息地图鉴界面：编号No.030“与玩偶同眠”，展示放着皮皮玩偶的小床，位于“干巴巴荒野之镇”区域
   pair: end
 - type: heading
@@ -278,19 +278,19 @@ parallel_items:
   speaker: 大森滋
   translation: 说实话，我没想到能准备出这么多极具个性的台词。这全靠光荣特库摩方面对宝可梦的深刻理解。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/012.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/012.webp
   alt: 《Pokémon Pokopia》宝可梦对话画面：主角与杰尼龟并肩望向远方，杰尼龟用豪爽口吻说“俺好想到那边去看看呀”
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/013.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/013.webp
   alt: 《Pokémon Pokopia》宝可梦对话画面：呆呆兽趴在水岸草地上慢悠悠抱怨“啊……不过这一带地面坑坑洼洼的不好走呀”
   pair: end
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/014.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/014.webp
   alt: 《Pokémon Pokopia》宝可梦对话画面：太阳伊布在室内谈论居住舒适度，头上气泡显示它想要“休憩”和“可爱”风格的物品
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/015.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/015.webp
   alt: 《Pokémon Pokopia》宝可梦对话画面：布拨开心地用可爱口吻表示非常喜欢现在的住处，右侧弹出“住得还习惯吗？”等对话选项
   pair: end
 - original: ポケモンたち1匹1匹がそれぞれ個性を持っていることを表現するのは非常に重要なことだと考えていたので、かなり注力したところです。とはいえ我々だけでなく、ゲームフリークさんやポケモンさん側でも監修だけでなく直接作成いただいたところもあるので、まさに三社合同での制作だったと認識しています。
@@ -306,7 +306,7 @@ parallel_items:
   speaker: 村田佳奈子
   translation: 光看量的话，我认为在过去的宝可梦作品中也是顶级的。再加上要把独特语气的对话表现翻译成各语言，这是本地化中最费心的部分。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/016.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/016.webp
   alt: 接受采访的株式会社宝可梦制作人村田佳奈子近景照，她身穿黑色西装外套坐在会议桌前微笑交谈
 - original: いろいろなポケモンたちに出会って話しかけるだけでも楽しそうでワクワクします！ ポケモンたちの個性という面だと、モジャンボ（はかせ）やピカチュウ（うすいろ）など、ちょっぴりかわったすがたのポケモンたちが登場しますよね。これらのデザインについてはどのようなお考えがあるのでしょうか。
   role: question
@@ -328,18 +328,18 @@ parallel_items:
   speaker: 大森滋
   translation: 巨蔓藤会不会是在一直独自思考的过程中，渐渐变得像博士一样了呢。皮卡丘说不定会因为用尽电而颜色变淡。通过从与以往完全不同的角度来思考设计，我感觉宝可梦的新可能性被拓宽了。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/017.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/017.webp
   alt: GAME FREAK绘制的巨蔓藤（博士）设定稿：正反面造型展示头顶的招式学习器与胸前断腿博识眼镜，下方附手持树枝在地上涂鸦的草图
 - original: ポケモンたちのデザインはすべてゲームフリークさんがしてくださっているので、我々もはじめて見せてもらったときは驚きと興奮ですごく盛り上がっていました。とくにピカチュウ（うすいろ）の儚げで幸薄そうな感じが印象的で、内部で“薄幸ピカチュウ”と呼んでいました（笑）。
   role: answer
   speaker: 枝川拓人
   translation: 宝可梦的设计全部由GAME FREAK负责，我们第一次看到时既惊讶又兴奋，现场气氛十分热烈。尤其是皮卡丘（浅色）那种楚楚可怜、仿佛命运多舛的气质令人印象深刻，团队内部甚至管它叫“薄幸皮卡丘”（笑）。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/018.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/018.webp
   alt: GAME FREAK绘制的皮卡丘（浅色）三视图设定稿：标注全身浅淡配色、左右角度不一的垂耳、纵向垂眼与拖地行走的小尾巴
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/019.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/019.webp
   alt: GAME FREAK绘制的皮卡丘（浅色）表情与发光效果设定稿：涵盖默认、喜、怒、哀、乐及黑暗中微微泛光的视觉示意
   pair: end
 - original: ぼんやり光っているようにも見えるので、発光とのダブルミーニングで（笑）。ピカチュウ（うすいろ）に限らず、ポケモンたちどうしの会話が見られる世界観だからこそ活きるデザインだなと感じています。チーム内のデザイナーたちのあいだでも、「これは新しい波が来るぞ……！」とざわついていました。
@@ -351,35 +351,35 @@ parallel_items:
   speaker: 村田佳奈子
   translation: 我们也不禁惊讶，30年来一直作为宝可梦代表存在的皮卡丘，至今仍能展现出全新的魅力。没想到它还隐藏着这样的可爱。我们切实感受到，还有许许多多我们不知道的宝可梦魅力。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/020.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/020.webp
   alt: GAME FREAK绘制的卡比兽（长苔）设定稿：展示通体覆满青苔的体型比例、小花点缀及与人类模样主角并排的体型对比
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/021.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/021.webp
   alt: GAME FREAK绘制的卡比兽（长苔）表情与动作设定稿：包含默认、发呆、微笑、大笑、生气、悲伤以及头顶花朵开合细节
   pair: end
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/022.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/022.webp
   alt: GAME FREAK绘制的图图犬（彩绘匠）彩色设定稿：展示多彩颜料斑点分布、手足涂色细节以及正在木板画布前作画的模样
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/023.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/023.webp
   alt: GAME FREAK绘制的图图犬（彩绘匠）线稿表情与姿态设定：表现沉思、苦恼、灵光一闪、兴奋摇尾和专注绘画的神态
   pair: end
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/024.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/024.webp
   alt: GAME FREAK绘制的主角百变怪（人类模样）设定稿：包含两种发型服装配色的正背侧面图，以及受地鼠惊吓与左右摇晃走路的动作草图
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/025.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/025.webp
   alt: GAME FREAK绘制的百变怪变身快龙设定稿：保留豆豆眼、大嘴与头顶小帽，标注腹部下垂纹路，右下角附与人类模样和拉普拉斯形态的身高对比
   pair: end
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/026.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/026.webp
   alt: GAME FREAK绘制的百变怪变身拉普拉斯设定稿：展示豆豆眼表情、如去棱布丁般圆润的背甲凸起细节以及头顶小帽佩戴方式
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/027.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/027.webp
   alt: GAME FREAK原案监修、光荣特库摩调整的四款宝可梦化石3D建模三视图设定稿，呈现俯视与正面的凹凸石块结构
   pair: end
 - type: heading
@@ -399,11 +399,11 @@ parallel_items:
   speaker: 绫野万里奈
   translation: 具体而言，设计上统一采用贴合百变怪比例的“头大身小”造型，营造可爱而沉稳的画面；动作、特效与UI则充分融入“柔软感”，追求舒适的手感。此外，正因为造型与表现做了大幅Q版化处理，地形和物件的质感便以贴近现实的材质为基础，同时融入宛如点心般诱人的质感、色彩与花纹，力求呈现谁都能感到亲切自然的观感。这方面我们也与GAME FREAK的美术总监紧密协作调整，最终做出了非常令人满意的效果。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/028.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/028.webp
   alt: 《Pokémon Pokopia》温馨室内实机画面：地板上聚集着风速狗、伊布、皮卡丘、小火龙、妙蛙种子等宝可梦，主角正在屋内照料
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/029.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/029.webp
   alt: 《Pokémon Pokopia》花田互动实机画面：三蜜蜂发出惊叹号向主角打招呼“嗡嗡嗡！初次见面！”，周围有沙漠蜻蜓与巨锻匠
   pair: end
 - original: 個人的には音楽もすごく気に入っています。街では『ポケットモンスター』シリーズのBGMをアレンジしたものが流れるのですが、街の発展にともなって少しずつアレンジが変化していくんですよ。徐々にもとのBGMに近づいていくんです。廃墟になった街を復興していって、見覚えのある街並みを取り戻していくプレイ体験とリンクしてすごく感動するので、ぜひ音もしっかり聞きながらプレイしてほしいです。
@@ -423,7 +423,7 @@ parallel_items:
   speaker: 大森滋
   translation: 当然可以听到城镇的BGM，而且仔细听的话，里面还隐约融入了让人联想到宝可梦中心、象征“恢复”的乐句，希望大家能细细品味每一个角落。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/030.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/030.webp
   alt: 《Pokémon Pokopia》宝可梦中心建筑实机画面：重建后的红顶宝可梦中心矗立在绿茵高地上，门前有阿罗拉六尾、皮皮等宝可梦
 - type: heading
   level: 2
@@ -450,7 +450,7 @@ parallel_items:
   speaker: 绫野万里奈
   translation: 我自己在玩的时候，会一直做一些现阶段不做也可以的事情，光是最初的城镇就花了15个小时左右（笑）。真的因人而异！
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/031.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/031.webp
   alt: 接受采访的光荣特库摩游戏美术总监绫野万里奈近景照，她身穿条纹上衣配黑色开衫微笑发言，身后放着粉色百变怪抱枕
 - original: 生息地を作ったり建物を作ったりするにしても、人によって作りかたがぜんぜん違うでしょうし、そこがおもしろいところでもありますよね。
   role: question
@@ -461,11 +461,11 @@ parallel_items:
   speaker: 枝川拓人
   translation: 正是如此，我们在开发时就有意识地让不同的人产生不同的游玩方式。与朋友或家人一起玩时，无论是否进行多人游玩，我们都设计成能在游戏外也产生“那里你居然那样做了”或“还有那种宝可梦⁉”之类的交流。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/032.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/032.webp
   alt: 《Pokémon Pokopia》海滩休闲实机画面：阳光沙滩上摆放着遮阳伞、躺椅、椰子树与篝火，主角与太阳伊布在岸边休憩
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/033.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/033.webp
   alt: 《Pokémon Pokopia》花田与风车实机画面：大片粉色与黄色花海中，叶伊布与仙子伊布跟在主角身旁，远处高台立着风车
   pair: end
 - original: 映像を見ていると建物を作る際に、家の中をデコレートできるような建物と、自分でブロックを積み上げて作るものがありそうでした。これにはどのような違いがあるのか教えてもらえますか？
@@ -481,35 +481,35 @@ parallel_items:
   speaker: 枝川拓人
   translation: 这不仅限于建筑，《Pokémon Pokopia》既希望平时不太玩游戏的人也能乐在其中，同时也注意不让核心玩家觉得单调。我们在各种要素中都贯彻了门槛低、上限深的二段式设计理念。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/034.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/034.webp
   alt: 《Pokémon Pokopia》木屋建筑实机画面：绿色屋顶的原木小屋坐落在草坪上，主角站在门前可按A键进入屋内
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/035.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/035.webp
   alt: 《Pokémon Pokopia》自建砖房实机画面：带烟囱的橙瓦红砖小屋门前，多名变身成人类模样的玩家角色坐在长椅上交流
   pair: end
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/036.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/036.webp
   alt: 《Pokémon Pokopia》木质小屋室内装潢画面：窗明几净的起居室内陈设沙发与床铺，小火龙、皮卡丘与皮皮在角落玩耍
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/037.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/037.webp
   alt: 《Pokémon Pokopia》赛博霓虹风格房间装潢画面：粉蓝霓虹线条墙壁与方格地板的室内陈列着精灵球地毯和音响设备
   pair: end
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/038.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/038.webp
   alt: 《Pokémon Pokopia》黄昏阶梯庭院实机画面：石阶露台旁点亮路灯，木木枭、土台龟等宝可梦与主角在红叶林边共度傍晚
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/039.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/039.webp
   alt: 《Pokémon Pokopia》海滨木栈道度假区实机画面：波加曼、水伊布、可达鸭与呆呆兽在遮阳伞沙滩椅与木桥边享受海风
   pair: end
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/040.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/040.webp
   alt: 《Pokémon Pokopia》复古客厅装潢画面：格纹沙发、壁炉与书架间，太阳伊布、六尾、沙奈朵和老翁龙与主角围坐一堂
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/041.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/041.webp
   alt: 《Pokémon Pokopia》露天广场演出画面：胖丁站上木台手握麦克风开唱，台下长椅上坐着主角与赫拉克罗斯等聆听的宝可梦
   pair: end
 - original: 1度プレイし出すと抜け出せなくなる気がしますね。そしてそれを加速させそうな要素であるマルチプレイについて、どんな遊びかたができるのか教えてください。
@@ -525,11 +525,11 @@ parallel_items:
   speaker: 枝川拓人
   translation: 除此之外，本作还有一项颇具特色的机制叫“云岛”。这是大家协力建设岛屿的系统，即便房主（岛主）没有在线游玩，其他人也能自由登岛游玩。就算时间凑不到一起，大家也能各自趁空档一点点共同建设岛屿。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/042.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/042.webp
   alt: 《Pokémon Pokopia》多人游玩实机画面：多名玩家在海边草坪一起撒播草种、浇水绿化，远方延伸着长长的木栈桥
   pair: start
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/043.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/043.webp
   alt: 《Pokémon Pokopia》多人协作城镇俯瞰画面：花丛小径环绕着围栏花园，快龙、卡比兽、呆呆兽与多位玩家穿梭其间
   pair: end
 - original: それはかなり楽しそうなシステムですね。いっしょに遊べなくても、誰かが作ってくれたものが贈り物やお土産的になったりしそうです。クラウドじまは何人までプレイ可能なのでしょうか。
@@ -605,20 +605,20 @@ parallel_items:
   speaker: 大森滋
   translation: 这是一款以“按自己的喜好创造宝可梦世界”为概念制作的游戏。收集心爱的宝可梦来建造城市，重现记忆中的道路或城镇，再和许多人交流这些。我想真的有各种各样的玩法。请创造出大家心中描绘的宝可梦世界，并务必公开出来。我很期待能看到许许多多的世界。
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/044.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/044.webp
   alt: 《Pokémon Pokopia》多人舞台派对实机画面：挂着迪斯科球灯的露天舞台上，四名玩家与快龙、伊布一起欢歌热舞
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/045.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/045.webp
   alt: 《Pokémon Pokopia》多人海滩聚会实机画面：椰树阴影下的沙滩上，四名玩家与杰尼龟、小火龙、布拨等宝可梦围坐聊天
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/046.jpg
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/046.webp
   alt: 《Pokémon Pokopia》拍照模式实机画面：前景是探头凑近镜头的人类模样百变怪，背景海滩上杰尼龟与小火龙正摆姿势合影
 - type: heading
   level: 2
   original: 『ぽこ あ ポケモン』商品情報
   translation: 《Pokémon Pokopia》商品信息
 - type: image
-  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/047-s.png
+  image: /assets/img/interviews/2026-02-16-interview-famitsu-2026-pokopia/047-s.webp
   alt: 《Pokémon Pokopia》Nintendo Switch 2日版实体钥匙卡包装封面图，绘有主角百变怪与众多宝可梦在绿意城镇和农田间悠闲生活的俯瞰插画
 - original: タイトル：『ぽこ あ ポケモン』
   translation: 标题：《Pokémon Pokopia》

@@ -45,7 +45,7 @@ parallel_items:
   original: An Exclusive Interview with the makers of Pokémon Ultra Sun and Pokémon Ultra Moon! - PocketMonsters.Net
   translation: 《宝可梦 究极之日·究极之月》开发者独家专访！——PocketMonsters.Net
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.jpg
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.webp
   alt: 《宝可梦 究极之日·究极之月》官方专访头图：制作人大森滋（左）与总监岩尾和昌（右）
   caption: 《宝可梦 究极之日·究极之月》制作人大森滋（左）与总监岩尾和昌（右）
 - type: paragraph
@@ -60,7 +60,7 @@ parallel_items:
   original: Know Your History
   translation: 了解他们的来历
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/002.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/002.webp
   alt: Game Boy初代《宝可梦 红·蓝》黑白对战画面：野生皮卡丘出现
   caption: 初代《宝可梦 红·蓝》经典黑白对战画面
 - type: paragraph
@@ -90,7 +90,7 @@ parallel_items:
   speaker: Pokemon.com
   role: question
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/003.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/003.webp
   alt: GBA《宝可梦 红宝石·蓝宝石》水边草地场景画面，主角小遥与祐树在地图中同行
   caption: 大森滋入职GAME FREAK后参与的首部作品：《宝可梦 红宝石·蓝宝石》
 - type: paragraph
@@ -120,7 +120,7 @@ parallel_items:
   speaker: 岩尾和昌
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/004.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/004.webp
   alt: 彩虹火箭队官方主视觉图：坂木率水梧桐、赤焰松、赤日、魁奇思、弗拉达利集结于城堡之上
   caption: 彩虹火箭队（Team Rainbow Rocket）官方主视觉图
 - type: paragraph
@@ -153,7 +153,7 @@ parallel_items:
   speaker: 岩尾和昌
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/005.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/005.webp
   alt: 骷髅队老大古兹马官方角色立绘
   caption: 骷髅队老大古兹马
 - type: paragraph
@@ -200,7 +200,7 @@ parallel_items:
   original: Unleash the Ultra Beasts
   translation: 释放究极异兽
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/006.png
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/006.webp
   alt: 究极异兽虚吾伊德官方插画，融合水母的柔软形态与玻璃质感
   caption: 究极异兽虚吾伊德
 - type: paragraph
@@ -279,7 +279,7 @@ parallel_items:
   speaker: 岩尾和昌
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/008.jpg
+  image: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/008.webp
   alt: 《宝可梦 究极之日·究极之月》传说宝可梦官方插画：奈克洛兹玛居中，左上为露奈雅拉，右下为索尔迦雷欧
   caption: 奈克洛兹玛与露奈雅拉、索尔迦雷欧官方插画
 - type: paragraph

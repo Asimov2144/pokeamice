@@ -73,7 +73,7 @@ parallel_items:
 
     会场：Nintendo Treehouse: Live at E3'
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/000.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/000.webp
   alt: 左为增田顺一，其右侧为大森滋。
   caption: 左为增田顺一，其右侧为大森滋。
   caption_original: 左が増田順一氏、その右横が大森滋氏
@@ -85,26 +85,26 @@ parallel_items:
 - original: このほかにも増田氏は「ジガルデ・10%フォルム/コンプリートフォルム」が活躍する点もポイントの1つとした。
   translation: 此外，增田也将“基格尔德·10%形态／完全体形态”的活跃表现列为本作的一大看点。
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/001.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/001.webp
   alt: 据称传说宝可梦将比系列历代更加紧密地关联故事主线。
   caption: 据称传说宝可梦将比系列历代更加紧密地关联故事主线。
   caption_original: 伝説のポケモンはこれまでのシリーズ以上に物語と密接に関係してくると言う
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/002.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/002.webp
   alt: “基格尔德·10%形态／完全体形态”的活跃也是看点之一。
   caption: “基格尔德·10%形态／完全体形态”的活跃也是看点之一。
   caption_original: 「ジガルデ・10%フォルム/コンプリートフォルム」が活躍する点もポイントの1つだとか
 - original: ここで舞台となる「アローラ島」についても解説された。アローラ島はハワイのようにどこの大陸とも接点のない島。このため、ここにしかいない固有のポケモンが多数生息しているという。命を育んでいく豊かな土地という祈りをこめた地名なのだとか。
   translation: 随后，节目也对本作舞台“阿罗拉岛”进行了讲解。阿罗拉岛宛如夏威夷一般，是不与任何大陆相连的岛屿；正因如此，这里栖息着众多仅见于此地的特有宝可梦。据说这一地名也寄托了“孕育生命的丰饶之地”的美好祈愿。
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/003.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/003.webp
   alt: 冒险舞台为阿罗拉岛。
   caption: 冒险舞台为阿罗拉岛。
   caption_original: 舞台はアローラ島
 - original: 登場ポケモンについては、“動き”を意識してデザインしている大森氏。カワイイ動きを意識して作っているという。さらに1番最初に選択する3匹については「くさポケモンは緑色」など世界中のだれが見ても直感的にわかるよう工夫しているのだという。
   translation: 谈及登场的宝可梦，大森表示自己在设计时格外注重“动作”，着力刻画它们可爱的举止神态。此外，对于开局可供挑选的最初三只宝可梦，团队也下了功夫——例如“草属性宝可梦采用绿色”——力求让全世界任何玩家一眼就能直观领会它们的特征。
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/004.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/004.webp
   alt: 据介绍，宝可梦的设计以“动作”为出发点；最初获赠的三只宝可梦则尤为注重直观易懂，让全世界任何人一眼就能看明白。
   caption: 据介绍，宝可梦的设计以“动作”为出发点；最初获赠的三只宝可梦则尤为注重直观易懂，让全世界任何人一眼就能看明白。
   caption_original: ポケモンのデザインは動きを基本としてデザインされているとか。また最初にもらえるポケモンのデザインは、世界中のだれが見てもわかるよう、わかりやすさを大切にしているという
@@ -117,47 +117,47 @@ parallel_items:
 - original: また戦闘シーンでは、自分だけでなくあいてポケモンの特徴などの情報にもボタン1つで簡単にたどり着くことができ、新米トレーナーにとってポケモンを捕まえやすくするなど「トレーナーに優しい」作りになっているという。大森氏は大幅に変わった新ポケモン図鑑「ロトム図鑑」について「図鑑を埋めていきたくなるように、デザイン設計した」という。図鑑には様々な演出が盛り込まれており「どんなポケモンがいるのだろうと考えながら、捕まえたり育てたりして欲しい」と大森氏。またロトム図鑑はただポケモンの情報が収められているだけでなく、次ぎにどこに行けば良いのかなど、常に冒険をサポートしてくれるのだという。そして実機デモのラストでは冒険に旅立つ2人のバトルで幕を下ろした。
   translation: 另外在对战场景中，玩家只需按下一个键，就能轻松查看己方乃至对手宝可梦的特征等各项信息，让新手训练家也能更顺利地捕捉宝可梦，整体堪称“体贴训练家”的友善设计。谈及大幅革新的全新图鉴“洛托姆图鉴”，大森表示：“我们在设计规划时，就是为了让人油然生出想要把图鉴填满的欲望。”图鉴中融入了形形色色的演出效果，大森寄语道：“希望大家能一边遐想着‘接下来会遇到怎样的宝可梦呢’，一边享受捕捉与培育的乐趣。”不仅如此，洛托姆图鉴并非只是收录宝可梦资料的工具，还能指引下一步该前往何处，时刻为冒险提供支援。整段实机演示最终以两位启程踏上旅途的训练家展开对战落下帷幕。
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/005.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/005.webp
   alt: 摆着拖把等物件、充满生活气息的房间。
   caption: 摆着拖把等物件、充满生活气息的房间。
   caption_original: モップが置いてあるなど、生活感溢れたお部屋
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/006.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/006.webp
   alt: 在草丛中奔跑，野生宝可梦自然会冷不防跳出来。
   caption: 在草丛中奔跑，野生宝可梦自然会冷不防跳出来。
   caption_original: くさむらを走れば当然モンスターが飛ぶ出してくる
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/007.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/007.webp
   alt: 宝可梦登场。
   caption: 宝可梦登场。
   caption_original: ポケモンが登場
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/008.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/008.webp
   alt: 成功收服宝可梦的瞬间。
   caption: 成功收服宝可梦的瞬间。
   caption_original: ポケモンを捕まえた瞬間
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/009.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/009.webp
   alt: 洛托姆图鉴。
   caption: 洛托姆图鉴。
   caption_original: ロトム図鑑
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/010.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/010.webp
   alt: 对手宝可梦的身后也站着宝可梦训练家。
   caption: 对手宝可梦的身后也站着宝可梦训练家。
   caption_original: 対戦相手のポケモンの後ろにもポケモントレーラーがいる
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/011.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/011.webp
   alt: 与宝可梦训练家不期而遇——一旦四目相对便会触发对战。画面上下方压暗的遮幅效果，正是为了烘托这份紧张感。
   caption: 与宝可梦训练家不期而遇——一旦四目相对便会触发对战。画面上下方压暗的遮幅效果，正是为了烘托这份紧张感。
   caption_original: ポケモントレーナーとの出会い。目が合ったら戦うことになる。スクリーンの上下が暗くなっているのはその緊張感を表している
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/012.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/012.webp
   alt: 在下屏中按一键即可调出各式各样的信息。
   caption: 在下屏中按一键即可调出各式各样的信息。
   caption_original: 下画面には様々な情報をボタン1つで呼び出せる
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/013.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/013.webp
   alt: 阿罗拉岛上似乎也栖息着皮丘。
   caption: 阿罗拉岛上似乎也栖息着皮丘。
   caption_original: アローラ島にもピチューはいるようだ
@@ -169,7 +169,7 @@ parallel_items:
   translation: 在节目尾声，增田发表感言称：“这一次我们还新收录了中文等语言，也收到了来自中国等地的热烈反响。恰逢系列 20 周年，很高兴看到《宝可梦》正朝着下一个 20 年不断拓展版图。”他随即热情推介：“这款作品倾注了前所未有的诸多挑战，请大家拭目以待。”大森也向观众自信喊话：“这是我头一回全面统筹新作开发，虽然一路历经了不少波折，但最终成就了一款非常出色的游戏。”
   pull: “这一次我们还新收录了中文等语言，也收到了来自中国等地的热烈反响。恰逢 20 周年，很高兴看到《宝可梦》正朝着下一个 20 年不断拓展版图。”——增田顺一
 - type: image
-  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/014.jpg
+  image: /assets/img/interviews/2016-06-15-interview-gamewatch-2016-06-15-e3-sunmoon-masuda-ohmori/014.webp
   alt: 全新的 4 人对战模式“皇家对战”。
   caption: 全新的 4 人对战模式“皇家对战”。
   caption_original: 新しい4人対戦モード「バトルロイヤル」

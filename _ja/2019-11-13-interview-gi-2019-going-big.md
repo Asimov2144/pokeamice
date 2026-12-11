@@ -159,7 +159,7 @@ parallel_items:
 - original: All of these elements brought by the Galar region felt like a natural fit for the Pokémon series, but where it proved most valuable was in helping Game Freak begin to pull together disparate elements it wanted to implement into one cohesive vision.
   translation: ガラル地方がもたらしたこれらの要素はすべて、『ポケットモンスター』シリーズに自然に合うものだと感じられた。だが、最も価値があったのは、ゲームフリークが実装したいと考えていたばらばらの要素を、ひとつのまとまったビジョンへとまとめ始める助けになったことだった。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/011.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/011.webp
 - original: An early piece of concept art conveys the team’s desire of portraying Pokémon battles in the Galar region to look and feel like a sports broadcast
   translation: 初期のコンセプトアートには、ガラル地方のポケモンバトルをスポーツ中継のような見た目と雰囲気で描きたいというチームの思いが表れている。
 - type: heading
@@ -173,7 +173,7 @@ parallel_items:
 - original: “There were definitely a lot of ideas,” Ohmori says. “There were a lot of ideas we explored for this game that we ended up not using. It all goes back to us having these individual parts swimming in our heads and finding the right one that makes sense for the game.”
   translation: 「アイデアは間違いなくたくさんありました」と大森氏は語る。「このゲームのために検討したけれど、結局使わなかったアイデアもたくさんあります。結局、個別のパーツが頭の中を泳いでいる状態から、ゲームに合う正しいひとつを見つける、ということなんです」。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/012.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/012.webp
 - original: Art director James Turner wanted to capture the colors and mood of the UK (including the patchwork farmland) in this concept art focusing on the homes of the player and rival
   translation: アートディレクターのJames Turner氏は、このコンセプトアートで、プレイヤーとライバルの家を中心に、イギリスの色合いや空気感（パッチワーク状の農地も含めて）捉えようとした。
 - original: One of those ideas that seemingly snapped into place with a U.K.-inspired region was the new Max Raid Battles. For the first all-new console game in the series, Ohmori wanted to include a feature that reminded him of his younger days playing Nintendo 64 in the same room with his friends. He began brainstorming for ways to recreate that feeling, but didn’t have any great ideas. He eventually found inspiration in the mythologies of giants involved in the founding of ancient Britain.
@@ -183,7 +183,7 @@ parallel_items:
 - original: “The initial concept of having cooperative battles against a Pokémon – the raid idea – came before raids were even implemented in Pokémon Go, but we saw Pokémon Go implement this raid feature and how popular it was for people to get together in the same space and enjoy these cooperative experiences,” Ohmori says. “I think there was some influence, like how in Pokémon Go, you don’t need to be a hardcore battler to enjoy the raid battles; it’s really easy to invite a friend. We wanted to have that element in Sword and Shield’s raid encounters as well.”
   translation: 「ポケモンに対して協力して挑むバトル、つまりレイドの初期コンセプトは、『Pokémon GO』にレイドが実装される前からありました。ただ、『Pokémon GO』がこのレイド機能を実装し、同じ場所に集まって協力プレイを楽しむことが多くの人に人気なのを目にしました」と大森氏は語る。「影響はあったと思います。たとえば『Pokémon GO』では、ハードコアなバトルプレイヤーでなくてもレイドバトルを楽しめますし、友達を誘うのもとても簡単です。『ポケットモンスター ソード・シールド』のレイドバトルにも、その要素を取り入れたいと思いました」。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/013.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/013.webp
 - original: However, before raids were introduced in Pokémon Go, this mechanic in Pokémon Sword and Shield was simply referred to as “cooperative battles.” With the term “raid” now cemented in the lexicon of millions of Pokémon fans across the world, Game Freak decided to play off that word to make the feature instantly recognizable for a large chunk of its fan base.
   translation: ただし、『Pokémon GO』にレイドが導入される前、『ポケットモンスター ソード・シールド』におけるこの仕組みは、単に「協力バトル」と呼ばれていた。いまや「レイド」という言葉が世界中の何百万人もの『ポケットモンスター』ファンの間で定着しているため、ゲームフリークはその言葉に便乗して、ファン層の多くにとってこの要素を一目で分かるものにする方針を決めた。
 - original: Much like Pokémon Go’s raids, the battles are ranked using a star system; the more stars a raid has, the more difficult it will be for players. According to Iwao, players might be in for a rude awakening if they think they can just coast through the higher-ranked Max Raid Battles.
@@ -193,7 +193,7 @@ parallel_items:
 - original: 'Thankfully, you can alleviate headaches by joining up with friends or choosing raid levels appropriate for your team of Pokémon. Even if you go into a Max Raid Battle alone, A.I. teammates will join to fight alongside you. In addition, you can also even the odds by temporarily growing your own Pokémon to massive scales using one of Sword and Shield’s centerpiece new features: Dynamax.'
   translation: 幸い、友達と合流したり、自分のポケモンチームに見合ったレイドレベルを選んだりすれば、頭痛の種を減らすことができる。たとえ一人でマックスレイドバトルに挑んでも、AIの仲間が加わって一緒に戦ってくれる。さらに、『ソード・シールド』の目玉となる新要素「ダイマックス」を使えば、自分のポケモンを一時的に巨大化させ、形勢を対等にすることも可能だ。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/014.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/014.webp
 - type: heading
   level: 2
   original: Taking It To The Max
@@ -209,7 +209,7 @@ parallel_items:
 - original: To take the new feature for a test drive, Game Freak held an internal tournament. The team came away confident that not only will competitive play embrace the Dynamax ability, but it will add an extra layer of strategy for players of all skill levels.
   translation: この新要素を試すため、ゲームフリークは社内トーナメントを開催した。チームは、対戦プレイがダイマックスを受け入れるだけでなく、あらゆる腕前のプレイヤーにとって戦略の幅をさらに広げるものになるという確信を得た。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/015.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/015.webp
 - original: “You don’t have to give the Pokémon an item, so you can trigger it whenever and create this element of suspense or keeping people on their toes since they don’t know when you’re going to trigger it or what Pokémon you’re going to use for it,” Ohmori says. “In Sun and Moon, with the Z-Moves, you had to give the Pokémon the Z-Crystal to trigger it, so if the effect of any item goes off, you know that Pokémon isn’t holding a Z-Crystal and you can feel at ease and then plan your strategy around that. With Dynamax, since it doesn’t require an item, you’re never going to have that feeling of being at ease since you don’t know that this Pokémon isn’t going to unleash this Dynamax power. But at the same time, it doesn’t feel cheap.”
   translation: 「ポケモンに道具を持たせる必要がないので、いつでも発動できます。だから、いつ発動するのか、どのポケモンで使うのか相手に読まれないので、サスペンスのような緊張感や、相手を警戒させ続ける要素が生まれるんです」と大森氏は語る。「『サン・ムーン』のZワザでは、発動のためにポケモンにZクリスタルを持たせる必要がありました。だから、何か道具の効果が表示されたら、そのポケモンはZクリスタルを持っていないと分かって、安心して、それを前提に戦略を立てることができました。ダイマックスは道具を必要としないので、このポケモンはダイマックスの力を使ってこない、という安心感は得られません。それでも、理不尽には感じないんです」。
 - original: While some fans have expressed concern that the Dynamax mechanic might be overpowered in its ability to change the course of matches, by installing a three-turn limit for the transformation, Game Freak thinks it has struck the right balance. “For a long time, we were going back and forth between three turns and two turns,” Ohmori says. “It sounds like a small difference, but it’s a huge thing we had to work with the balance. Also, tweaking the strength of the moves. Just working with the battle design staff to get that balance right. It took a very long time.”
@@ -217,7 +217,7 @@ parallel_items:
 - original: In addition, if a trainer Dynamaxes a Pokémon, it tips off their opponent as to what’s coming, allowing them to prepare for the approaching storm. “Technically you can switch out your Pokémon after you’ve Dynamaxed or just defend, but since that’s a waste of the Dynamax, the expectation is that you’re going to attack to take advantage of that power,” Ohmori says. “That allows your opponent to read what you’re going to do, so that gives a little bit of balance there.”
   translation: さらに、トレーナーがポケモンをダイマックスさせると、相手にこれから何が来るのかを知らせることになり、迫りくる嵐に備える余裕を与える。「厳密には、ダイマックスした後にポケモンを交代させたり、守ったりすることもできます。ただ、それではダイマックスがもったいないので、その力を活かして攻撃してくるだろう、というのが前提になります」と大森氏は語る。「そのため、相手はこちらの行動を読みやすくなります。そこに少しのバランスが生まれるんです」。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/016.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/016.webp
 - original: Dynamax is sure to play a massive role in Pokémon Sword and Shield, but it’s not the only way Pokémon can grow exponentially during battle. Every Pokémon can use Dynamax to power up, but a certain subset can take the concept further through a special variation called Gigantamax. Much like Dynamax, this causes the Pokémon to rapidly grow in size. However, it’s not simply a power boost. In addition to visually changing the Gigantamaxed Pokémon beyond what Dynamax does, this new form grants different attributes. This means that for some Pokémon that have the ability to use both Gigantamax and Dynamax, the trainer must have the awareness to correctly determine which transformation to use for their current battle situation.
   translation: ダイマックスは『ポケットモンスター ソード・シールド』で間違いなく大きな役割を果たすが、バトル中にポケモンが飛躍的に大きくなる方法はそれだけではない。すべてのポケモンがダイマックスでパワーアップできるが、特定のポケモンは「キョダイマックス」と呼ばれる特別な変化で、そのコンセプトをさらに推し進めることができる。キョダイマックスもダイマックスと同様に、ポケモンを急激に巨大化させる。しかし、単なるパワーアップにとどまらない。キョダイマックスしたポケモンは、ダイマックス以上の見た目の変化に加えて、異なる特性を得る。つまり、キョダイマックスとダイマックスの両方を使える一部のポケモンでは、トレーナーが現在のバトル状況に応じて、どちらの変身を使うかを正しく見極める必要がある。
 - original: These transformations are more than just gameplay mechanics in Sword and Shield. In fact, Professor Magnolia is specialized in researching the Dynamax phenomenon in the Galar region. These transformations are sure to be centerpieces of not just the gameplay, but the narrative as well.
@@ -225,7 +225,7 @@ parallel_items:
 - original: “The lore of the land is that the Galar region has this sort of mysterious energy that can power up things and make them massive, and we express that through the battle system; when they get bigger, they become stronger,” Iwao says.
   translation: 「この土地の設定として、ガラル地方にはものをパワーアップさせたり巨大化させたりする不思議なエネルギーがある、というものがあって、それをバトルシステムで表現しています。大きくなると強くなる、というかたちですね」と岩尾氏は語る。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/017.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/017.webp
 - type: heading
   level: 2
   original: Going Wild
@@ -249,7 +249,7 @@ parallel_items:
 - original: “Up until now, we’ve been proud we’ve been able to include so many Pokémon in the games, but as a result of that, there’s actually been quite a few features or gameplay ideas that we’ve had to abandon in the past,” he says. “Going forward, thinking about the future of Pokémon, we want to prioritize all those new gameplay ideas, and want to challenge ourselves at Game Freak to create new ways to enjoy the game. That’s really what drove the decision for this new direction.”
   translation: 「これまで私たちは、これだけ多くのポケモンをゲームに収録できたことを誇りに思ってきました。でもその結果、実は過去には、諦めなければならなかった機能やゲームプレイのアイデアもかなりあったんです」と増田氏は言う。「これからのことを考えると、ポケモンの未来のために、私たちはそうした新しいゲームプレイのアイデアを優先していきたいと思っています。ゲームフリークとして、ゲームを新しく楽しむ方法を自分たちに挑戦していきたいんです。今回の新しい方向性は、まさにそこから決まったものなんです」
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/018.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/018.webp
 - original: While he won’t elaborate on how many or which ones didn’t make the cut, Masuda says the decision was a result of collaborative talks with Nintendo and The Pokémon Company. According to the producer, the decisions surrounding this move weren’t easy. “A wide variety of discussions happened; it’s not just one kind of criteria for deciding the Pokémon are going to appear in the games, but a lot of different reasons, a lot of different directions, a lot of debate over which ones would be the best in the game,” Masuda says. “I think one example of that is figuring out the Pokémon that would make sense for the setting of the game the most; these Pokémon look like they could live in the Galar region. We really spent a lot of effort deciding which would best fit the setting of the adventure and the features that we wanted to implement. I think players will be satisfied. There’s quite a few Pokémon that you’ll encounter in the Galar region Pokédex, so I think players will have fun seeing all the Pokémon.”
   translation: どれだけの数、あるいはどのポケモンが外れたのかについて、増田氏は詳しく語らなかったが、この判断は任天堂および株式会社ポケモンとの協議を経て下されたものだという。プロデューサーである増田氏によると、この方針をめぐる決断は容易ではなかった。「本当にさまざまな議論がありました。どのポケモンをゲームに出すかを決める基準は一つではなく、理由はたくさんありますし、方向性もいろいろありました。どれがゲームにとって最適かをめぐって、多くの議論を重ねたんです」と増田氏は語る。「その一例として、ゲームの世界観にもっとも合うポケモンはどれか、という検討があります。このポケモンたちならガラル地方に生きていそうだ、という視点ですね。冒険の舞台や、実装したかった機能にもっとも合うポケモンはどれか、という点に本当に多くの時間をかけました。プレイヤーの皆さんにもご満足いただけると思います。ガラル図鑑にはかなり多くのポケモンが登場しますので、ぜひいろいろなポケモンを見て楽しんでいただければと思います」
 - original: While it’s disappointing to be potentially unable to import your favorite Pokémon from a past game, there is an additional silver lining outside of the new features this enables Game Freak to implement going forward.
@@ -257,7 +257,7 @@ parallel_items:
 - original: When I ask Masuda if the cut Pokémon will return in the future, he leaves little doubt. “Definitely,” he says. “You can look forward to seeing Pokémon that don’t appear in these games appearing in different regions in future games. I think Pokémon Home, for a lot of players, will serve as a launching pad to gather them all there and then embark on future adventures.”
   translation: 外されたポケモンが将来戻ってくるのかと増田氏に尋ねると、その答えに迷いはほとんどなかった。「間違いなく戻ってきます」と増田氏は言う。「今回の作品には登場しないポケモンたちも、今後の作品では別の地方で登場するのを楽しみにしていてください。多くのプレイヤーにとって、『Pokémon HOME』は、ポケモンたちをすべてそこに集め、そこから未来の冒険へと旅立つための拠点になると思っています」
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/019.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/019.webp
 - type: heading
   level: 2
   original: The Ultimate Pokémon Game

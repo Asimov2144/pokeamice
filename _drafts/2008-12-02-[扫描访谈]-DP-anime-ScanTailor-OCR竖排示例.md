@@ -12,10 +12,10 @@ translator: "机器初稿 / 待人工校对"
 vertical_original: false
 summary: "这是 ScanTailor Advanced 输出图经过缩放、切栏、PaddleOCR 识别后的示例。右侧原文和译文都使用正常阅读方向，方便校对和后续翻译。"
 scan_pages:
-  - image: /assets/img/interviews/dp-anime-scantailor/paper075.jpg
+  - image: /assets/img/interviews/dp-anime-scantailor/paper075.webp
     label: "paper075"
     caption: "ScanTailor 导出的页面缩放版，用于站内预览和段落定位。"
-  - image: /assets/img/interviews/dp-anime-scantailor/paper075-columns.jpg
+  - image: /assets/img/interviews/dp-anime-scantailor/paper075-columns.webp
     label: "切栏预览"
     caption: "批处理脚本自动识别出的 4 个文字区域。红框只是初步分栏，后续可继续微调正文区域。"
 translation_segments:

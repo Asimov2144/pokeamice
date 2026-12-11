@@ -21,7 +21,7 @@ author: 株式会社宝可梦 企业官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2024-11-27-corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/000.jpg
+hero_image: /assets/img/interviews/2024-11-27-corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/000.webp
 source:
   title: 工芸がつくりだす、ポケモンの新しい姿
   url: https://corporate.pokemon.co.jp/topics/detail/t-27/
@@ -46,7 +46,7 @@ topics:
 - 粉丝社群
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-11-27-corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/000.jpg
+  image: /assets/img/interviews/2024-11-27-corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/000.webp
   alt: 陶艺家今井完真创作的陶瓷雕塑作品《多龙巴鲁托》特写：精细的釉面颗粒质感呈现多龙巴鲁托头部与胸甲纹样，双角发射槽内各栖息着一只多龙梅西亚
   caption: "今井完真《多龙巴鲁托》 2025年 私人收藏 ©今井完真 〔摄影〕中户川史明（首次公开于“宝可梦×工艺展—美与技的大发现—”长崎会场·长崎历史文化博物馆）"
 - type: heading
@@ -60,7 +60,7 @@ parallel_items:
 - original: 「工芸は、土や木、金属など、さまざまな自然の素材を活かし、匠の技法を持って作品をかたちづくります。そんな工芸と、仮想世界のいきものであるポケモンが混じり合えば、とても面白い化学反応が起こるのではないか……そんな期待があったのです」
   translation: “工艺善用泥土、木材、金属等各种自然素材，凭借匠人技法塑成器物。如果这样的工艺与虚拟世界中的生物宝可梦交融，或许会激发出非常有趣的化学反应……我们正是怀抱着这样的期待。”
 - type: image
-  image: /assets/img/interviews/2024-11-27-corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/001.jpg
+  image: /assets/img/interviews/2024-11-27-corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/001.webp
   alt: 木工艺家福田亨创作的立体木雕作品《雨过天晴》：以天然木色拼嵌而成的狩猎凤蝶停驻在两片雕花大叶之下，置于深色木台之上
   caption: "福田亨《雨过天晴》 2022年 私人收藏 ©福田亨 〔摄影〕斋城卓"
   caption_original: "福田亨《雨あがり》　2022年　個人蔵　Ⓒ福田亨　〔撮影〕斎城卓"

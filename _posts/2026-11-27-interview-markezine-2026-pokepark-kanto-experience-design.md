@@ -33,7 +33,7 @@ interviewee: 本山敬一、小暮菜月、鹿瀬島英介、大野達也
 translator: PokeAmice（对照日文原件逐段校对）
 original_lang: ja
 translation_lang: zh-CN
-image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/001.jpg
+image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/001.webp
 source:
   title: なぜゲストは丸一日滞在するのか？『ポケパーク カントー』の体験デザインに学ぶ、価値の作り方
   url: https://markezine.jp/article/detail/77942
@@ -66,7 +66,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/001.jpg
+  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/001.webp
   alt: なぜゲストは丸一日滞在するのか？『ポケパーク カントー』の体験デザインに学ぶ、価値の作り方
   caption: 虎之门广告祭 2026 专场“如何打造一个宝可梦真实存在的世界：实录《宝可乐园 关东》的体验设计”现场
 - original: 道上 飛翔（編集部）[著]　2026/11/27 08:30
@@ -106,7 +106,7 @@ parallel_items:
 - original: 定石である「スケール」「スリル」「スペクタクル」を持たない施設が、なぜ高い満足度を生み出せているのか。その鍵は、徹底した体験設計のアプローチにあった。
   translation: 一座不走主题乐园常规套路——既不拼“规模（Scale）”，也不拼“刺激（Thrill）”和“奇观（Spectacle）”的设施，为何能赢得这么高的满意度？答案就藏在彻底的体验设计思路里。
 - type: image
-  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/002.jpg
+  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/002.webp
   alt: 登壇者写真：鹿瀬島 英介 氏
   caption: 合同会社宝可乐园·关东 副社长兼首席运营官 COO 鹿濑岛英介
   caption_original: 合同会社ポケパーク・カントー 副社長 最高執行責任者 COO 鹿瀬島 英介氏
@@ -120,7 +120,7 @@ parallel_items:
 - original: ブレイクスルーとなったのは、SIXの本山敬一氏らが提案した「森を切り開いて道をつくり、空き地への新たな動線をつくる」という逆転の発想だった。
   translation: 真正带来突破的，是 SIX 的本山敬一等人提出的逆向思路：“在林中开出一条路，开辟通往那片空地的全新动线。”
 - type: image
-  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/003.jpg
+  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/003.webp
   alt: 登壇者写真：本山 敬一 氏
   caption: SIX 执行创意总监 本山敬一
   caption_original: SIX エグゼクティブ・クリエイティブディレクター 本山 敬一氏
@@ -141,7 +141,7 @@ parallel_items:
   translation: 大野表示：“不只是追求质感逼真，它们与自然环境、与身旁宝可梦之间有着怎样的互动，我们都和创意团队反复琢磨到底。”为了还原栖息环境的合理性，团队还打造了特定宝可梦成群栖息的区域——小暮笑称当时画大牙狸画到快招架不住。究竟怎样才能让游客觉得它们“活着”？团队反复验证、推敲到了极致。
   note: 原文小暮戏称“当時は致死量のビッパを描いた”（字面意为“画了致死量的大牙狸”），系日语网络夸张说法，形容为了表现群居生态而绘制了极其庞大数量的大牙狸。
 - type: image
-  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/004.jpg
+  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/004.webp
   alt: 登壇者写真：大野 達也 氏
   caption: 合同会社宝可乐园·关东 总经理 大野达也
   caption_original: 合同会社ポケパーク・カントー ゼネラルマネージャー 大野 達也氏
@@ -172,7 +172,7 @@ parallel_items:
 - original: 街を歩く着ぐるみのポケモンたちも、定刻のグリーティングに留まらず、街の住人として気ままに散策する。スタッフも「カヤツリタウンの住民」であり、持ち込まれたポケモンのぬいぐるみをポケモンセンターで「回復」させたり、耳付きカチューシャをつけたゲストを温かく迎え入れたりする。
   translation: 在街上巡游的宝可梦人偶不只局限在定时定点的见面会上，而是像镇上居民一样随性漫步。工作人员也同样以“卡雅茨利镇居民”的身份待客，会在宝可梦中心帮游客带来的玩偶“恢复体力”，或是热情招呼戴着宝可梦耳朵发箍的来客。
 - type: image
-  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/005.jpg
+  image: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/005.webp
   alt: 登壇者写真：小暮 菜月 氏
   caption: SIX 艺术总监 小暮菜月
   caption_original: SIX アートディレクター 小暮 菜月氏

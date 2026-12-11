@@ -18,7 +18,7 @@ source_kind: official_corporate_topic
 interview_id: PKMN-1092
 organization: 株式会社宝可梦 / 日本电视台放送网株式会社
 author: 株式会社宝可梦 企业官网编辑部
-hero_image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/000.jpg
+hero_image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/000.webp
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
@@ -45,7 +45,7 @@ topics:
 - 粉丝社群
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/000.jpg
+  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/000.webp
   alt: 2024 宝可梦大集结甲子园线下全国大赛舞台现场：五名高中生选手头戴耳机端坐于印有游戏标志的橙紫色对战台前专注比赛，后方巨幕正实时转播半决赛对局画面
 - type: heading
   level: 2
@@ -56,7 +56,7 @@ parallel_items:
 - original: 『Pokémon UNITE』は、ポケモン史上初のチーム戦略バトルゲームです。5人1組のチームで、プレイヤーはそれぞれの相棒となるポケモンを操作しながら、対戦チームのゴールを攻略し合います。現時点で、全世界1億5000万ダウンロードを突破しました。
   translation: 《宝可梦大集结》是宝可梦史上首款团队策略对战游戏。玩家以 5 人一队，各自操控搭档宝可梦，合力攻克对手的得分区。截至目前，全球累计下载量已突破 1.5 亿次。
 - type: image
-  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/001.jpg
+  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/001.webp
   alt: 《宝可梦大集结》实战游戏截图：比赛进入最后冲刺阶段，双方队伍的宝可梦正围绕地图中央的烈空坐展开团战，屏幕左上角显示小地图，右下角展示招式与集结招式按键
 - original: 2022年に始まったポケモンユナイト甲子園は、日本テレビ放送網株式会社と株式会社ポケモンが共同で創設したeスポーツの大会です。高校生が同じ高校の生徒とチームを組んで『Pokémon UNITE』をプレイし、優勝を目指して競います。
   translation: 创办于 2022 年的“宝可梦大集结甲子园”，是由日本电视台放送网株式会社与株式会社宝可梦联合发起的电竞赛事。高中生需与同校同学组队游玩《宝可梦大集结》，向冠军宝座发起冲击。
@@ -81,7 +81,7 @@ parallel_items:
 - original: それらの努力が実を結び、初年度は予想を上回る参加校が集まりました。コロナ禍で活動の機会を失っていた高校生たちにとって、この「ポケモンユナイト甲子園」は格好の目標となったのです。
   translation: 功夫不负有心人，首届报名的学校数量超出了预期。对于因新冠疫情失去诸多活动舞台的高中生而言，“宝可梦大集结甲子园”恰好成为了绝佳的奋斗目标。
 - type: image
-  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/002.jpg
+  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/002.webp
   alt: “全国高中宝可梦大集结锦标赛 2024”两款官方招募海报并排展示：左侧海报绘有超梦、呆壳兽、谜拟丘等宝可梦，右侧海报绘有皮卡丘、叶伊布、拉普拉斯、苍炎刃鬼等宝可梦，下方均印有同校五人组队报名时间与赛程信息
 - original: ポケモンユナイト甲子園は、独自性を打ち出すため、そのルールも一工夫しています。
   translation: 为了彰显自身特色，“宝可梦大集结甲子园”在赛制规则上也下了一番功夫。
@@ -90,7 +90,7 @@ parallel_items:
 - original: しかし同大会では、それぞれの選手が大切にしている「相棒」ポケモンで自由にバトルできるよう、選択の制限を外した「ブラインドピック」方式を採用しました。
   translation: 而本赛事为了让每位选手都能自由操控自己珍爱的“搭档”宝可梦上场，取消了选用限制，改用“盲选模式”（Blind Pick）。
 - type: image
-  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/003.jpg
+  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/003.webp
   alt: 《宝可梦大集结》5v5 盲选模式对阵加载画面：上方队伍选用甲贺忍蛙、拉普拉斯、苍炎刃鬼、烈箭鹰与皮卡丘，下方队伍选用仙子伊布、叶伊布、凤王、皮卡丘与苍炎刃鬼，双方同时选用了皮卡丘与苍炎刃鬼
 - type: heading
   level: 2
@@ -103,7 +103,7 @@ parallel_items:
 - original: 2年目以降は有観客での開催が実現。会場は多くの観衆でにぎわい、学校の友人や家族、教師らが選手の応援に駆けつけました。
   translation: 从第二年起，赛事终于实现了有观众入场举办。赛场内人声鼎沸，同学、家人与老师纷纷赶来现场为选手呐喊助威。
 - type: image
-  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/004.jpg
+  image: /assets/img/interviews/2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports/004.webp
   alt: 宝可梦大集结甲子园线下赛观众席实景：坐满会场的学生、亲友与观众们手持橙色与紫色充气加油棒热情挥舞，为台上选手呐喊助威
 - type: heading
   level: 2

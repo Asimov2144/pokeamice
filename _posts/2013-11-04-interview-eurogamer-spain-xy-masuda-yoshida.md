@@ -35,7 +35,7 @@ parallel_items:
   original: 'Hablamos con el director de los nuevos Pokémon X e Y: Junichi Masuda no lleva poco tiempo dedicándose a Pokémon, precisamente; Pokémon X y Pokémon Y son los últimos pasos en un camino que se remonta a Rojo y Azul, y no parece que vayan a ser los últimos. Nos reunimos con Masuda en Londres para hablar sobre cómo X e Y no son un reboot, pero sí un intento de eliminar barreras de acceso y hacer que todo el mundo pueda disfrutar del juego; sobre cómo la liga competitiva influye en la adición de nuevos monstruos y mecánicas de combate; y sobre los temas que recorren la historia de las dos últimas entregas de la serie.'
   translation: 我们采访了新作《宝可梦 X·Y》的总监增田顺一。增田顺一投身《宝可梦》系列可绝非朝夕之事：《宝可梦 X》与《宝可梦 Y》是他自《红·蓝》一路走来的最新一步，而且看来远未走到终点。我们在伦敦与增田会面，聊了聊《X·Y》为何并非一次重启，而是一场旨在消除入门门槛、让所有人都能乐在其中的尝试；聊了聊竞技赛事如何影响新宝可梦与对战机制的加入；也谈到了贯穿系列这两部最新作品剧情的主题。
 - type: image
-  src: /assets/img/interviews/2013-11-04-interview-eurogamer-spain-xy-masuda-yoshida/01_hero_masuda_eurogamer.jpg
+  src: /assets/img/interviews/2013-11-04-interview-eurogamer-spain-xy-masuda-yoshida/01_hero_masuda_eurogamer.webp
   alt: 《宝可梦 X·Y》“宝可梦友友乐”官方宣传插画，主角与仙子伊布、卡比兽、皮卡丘等宝可梦亲密互动
   caption: 《宝可梦 X·Y》官方插画：展现本作主打“人与宝可梦羁绊”的“宝可梦友友乐”互动玩法。
 - type: dialogue

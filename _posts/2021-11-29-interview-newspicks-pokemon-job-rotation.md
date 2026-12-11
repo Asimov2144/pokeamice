@@ -26,7 +26,7 @@ original_lang: ja
 translation_lang: zh-CN
 dek: 从应届入职12年晋升高管的大洞翔一，到由经济产业省跨界而来的今村启太，两位成员讲述株式会社宝可梦通过多部门轮岗培养“应对变化能力”的幕后故事。
 summary: NewsPicks 对株式会社宝可梦高管大洞翔一（2009年应届入职，历任宣传企划、授权与亚洲事业等部门，2021年3月起分管宣传企划部与卡牌事业统括部）与今村启太（前经济产业省职员，2018年入职，先后负责“宝可盖”与“飞翔皮卡丘项目”并轮岗至开发制作部）的专访，解析宝可梦公司式轮岗机制如何培养员工跨界创新与应对变化的能力。
-hero_image: /assets/img/interviews/2021-11-29-newspicks/4718024.jpg
+hero_image: /assets/img/interviews/2021-11-29-newspicks/4718024.webp
 entities:
   people:
   - 大洞翔一
@@ -50,7 +50,7 @@ workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718001.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718001.webp
   alt: NewsPicks 专访双人主视觉：明黄色背景前的株式会社宝可梦员工今村启太（左）与大洞翔一（右）
   caption: NewsPicks 专访主视觉：株式会社宝可梦员工今村启太（左）与大洞翔一（右）
 - type: text
@@ -59,7 +59,7 @@ parallel_items:
   original: ゲーム、アニメ、玩具などの商品を展開し、世界的な人気を誇る「ポケットモンスター」。 5周年を迎え、今もなお世界で数多くのユーザーがプレイする驚異的アプリ「Pokémon GO」、世界43カ国で配給され、4億3000万ドル以上の興行収入を記録したハリウッド映画『名探偵ピカチュウ』、そして2021年にはテンセントゲームズとともに「Pokémon UNITE」をローンチした。 1996年の誕生から、今なおポケモンの世界は魅力を増し続けている。そのプロデュースを担っているのが、株式会社ポケモンだ。意外に思えるが、同社にはエンターテインメント業界出身者ばかりではなく、コンサルタントやメーカー、官公庁など様々な出自のメンバーが集まっている。経験年数にかかわらず挑戦を推奨していく社風も特徴的で、まるでポケモンの世界観の如く、多様な魅力を持った社員たちのチャレンジ精神が発揮されているのだ。本記事では、新卒入社から12年で役員となり宣伝企画やカード事業を担当する大洞翔一氏と、経済産業省から転職した今村啓太氏の2人のキャリアから、株式会社ポケモンで働くことの魅力を紐解いていく。
   translation: "横跨游戏、动画、玩具等诸多领域、享誉全球的“宝可梦”：迎来5周年且至今仍吸引全球大批玩家游玩的现象级应用《Pokémon GO》，在全球43个国家上映并创下超4.3亿美元票房的好莱坞电影《大侦探皮卡丘》，以及2021年与腾讯游戏联合推出的《宝可梦大集结》。自1996年诞生以来，宝可梦世界的魅力至今仍在不断增长，而负责其企划制作与运营的正是株式会社宝可梦。令人意外的是，这家公司并非清一色来自娱乐行业，而是汇聚了咨询、制造、政府机关等多元背景的成员。无论资历深浅都鼓励挑战的企业文化也是一大特色，宛如宝可梦的世界观一般，个性各异的员工们尽情施展着挑战精神。本文将通过应届入职12年即升任高管、负责宣传企划与卡牌业务的大洞翔一，以及从经济产业省跳槽而来的今村启太两人的职业经历，探寻在株式会社宝可梦工作的魅力。"
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718033.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718033.webp
   alt: NewsPicks“INTERVIEW_01”人物导语卡片：应届入职株式会社宝可梦的大洞翔一，配文“历经多个部门的历练成为通才”
   caption: INTERVIEW_01 大洞翔一（应届入职株式会社宝可梦）：“历经多个部门的历练成为通才”
 - type: text
@@ -87,7 +87,7 @@ parallel_items:
   translation: "正如公司名字所示，我们只做宝可梦，是一家把宝可梦的企划制作彻底钻深做透的公司。因此有必要通过多部门历练，锤炼多元视角与思维，为自己装备更多“武器”。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718030.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718030.webp
   alt: 株式会社宝可梦高管大洞翔一的个人履历卡片，印有其2009年应届入职至2021年3月就任高管的任职经历
   caption: 大洞翔一：2009年应届入职株式会社宝可梦，历任宣传企划、授权与亚洲事业等部门并担任员工交流项目首任负责人，2021年3月就任高管，负责宣传企划部与卡牌事业统括部
 - type: heading
@@ -132,7 +132,7 @@ parallel_items:
   translation: "看最终成型的机制与流程，或许会觉得很简单，但我认为这正是因为我在调入授权企划部之前做过游戏宣传业务，才得以实现的企划。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718018.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718018.webp
   alt: 《宝可梦 剑·盾》“幻之宝可梦获得挑战”官方活动网页截图，展示盖诺赛克特、波尔凯尼恩与玛夏多等活动资讯
   caption: 至今仍在延续的跨界企划案例：《宝可梦 剑·盾》“幻之宝可梦获得挑战”（活动现已结束）
 - type: text
@@ -200,7 +200,7 @@ parallel_items:
   translation: "而要创造出这种价值，我觉得在不同部门积累的多元经验起到了很大作用。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718009.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718009.webp
   alt: 在株式会社宝可梦会议室内受访的大洞翔一，身穿蓝色T恤坐在橘色办公椅上侃侃而谈
   caption: 在株式会社宝可梦会议室接受采访的大洞翔一
 - type: heading
@@ -227,7 +227,7 @@ parallel_items:
   translation: "株式会社宝可梦汇聚了背景多元、各具魅力的伙伴。如果大家有兴趣和这样一群人一起挑战新事物、立足长远创造新价值，不妨毫不犹豫地来应聘。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718015.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718015.webp
   alt: NewsPicks“INTERVIEW_02”人物导语卡片：从经济产业省社招加入株式会社宝可梦的今村启太，配文“被‘只做宝可梦’这份纯粹打动”
   caption: INTERVIEW_02 今村启太（前经济产业省职员，社招入职株式会社宝可梦）：“被‘只做宝可梦’这份纯粹打动”
 - type: text
@@ -249,7 +249,7 @@ parallel_items:
   translation: "那篇报道介绍了他们对待宝可梦的态度以及独特的工作观，只凭一个品牌决胜负的这份纯粹打动了我，字里行间流露出想让宝可梦长久闪耀的认真劲儿与热忱，让我非常想去那里工作。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718027.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718027.webp
   alt: 株式会社宝可梦开发制作部今村启太的个人履历卡片，印有其2018年入职后历经玩家关系部、Pokémon GO推进室、经营企划部及飞翔皮卡丘项目等经历
   caption: 今村启太：2018年入职株式会社宝可梦，从玩家关系部起步，兼任 Pokémon GO 推进室、经营企划部等多个部门，并任飞翔皮卡丘项目首任负责人，现隶属开发制作部负责《宝可梦》系列企划制作
 - type: text
@@ -294,7 +294,7 @@ parallel_items:
   translation: "入职约三年来，我真的经手过各式各样的工作，包括《Pokémon GO》活动、宝可梦井盖“宝可盖”项目，以及与航空业、旅游业联动的“飞翔皮卡丘项目”等等。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718012.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718012.webp
   alt: “飞翔皮卡丘项目”官方主视觉插画，系着彩色气球的皮卡丘与谢米、喷火龙、波克基斯等宝可梦翱翔在蓝天碧海之间
   caption: 在疫情冲击下希望为航空业与旅游业贡献力量，由此诞生的“飞翔皮卡丘项目”
 - type: text
@@ -339,7 +339,7 @@ parallel_items:
   translation: "不过，有些难题直到真正着手推进才显现出来。第一次和铸造厂商开会时，我提出想为每个独立设计只做1枚井盖，对方当场回了一句“绝无可能！”（笑）。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718006.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718006.webp
   alt: 福岛县浪江町街头，两名头戴粉色吉利蛋纸帽的男孩蹲在地上指着绘有“吉利蛋”图案的“宝可盖”井盖
   caption: 在福岛县浪江町发现“宝可盖”井盖的孩子们，井盖上绘有象征幸运的福岛应援宝可梦“吉利蛋”
 - type: text
@@ -373,7 +373,7 @@ parallel_items:
   translation: "入职前我压根没想到自己会去造井盖，恐怕也不会有人为了造井盖而进株式会社宝可梦（笑）。不过，对于怀着挑战新事物之心加入这里的我来说，这真是份格外难忘的工作。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718021.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718021.webp
   alt: 在株式会社宝可梦会议室内受访的今村启太，身穿白色T恤佩戴眼镜正在分享轮岗经历
   caption: 在株式会社宝可梦会议室接受采访的今村启太
 - type: heading
@@ -424,7 +424,7 @@ parallel_items:
   translation: "对这类事业满怀兴奋的人来说，这里无疑是最理想的舞台。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2021-11-29-newspicks/4718024.jpg
+  src: /assets/img/interviews/2021-11-29-newspicks/4718024.webp
   alt: 株式会社宝可梦总部白色立体“Pokémon”标志墙前，大洞翔一（左）与今村启太（右）并肩微笑合影
   caption: 在株式会社宝可梦总部“Pokémon”标志墙前合影的大洞翔一（左）与今村启太（右）
 - type: text

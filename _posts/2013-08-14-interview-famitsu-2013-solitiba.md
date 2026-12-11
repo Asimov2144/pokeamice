@@ -23,7 +23,7 @@ publication: Fami通.com（2013-08-14）
 source_kind: media_interview
 interviewer: Fami通
 interviewee: 一之濑刚、小幡敏宏、田谷正夫
-hero_image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/002.jpg
+hero_image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/002.webp
 translator: PokeAmice（DeepSeek 初译 / 人工精校）
 original_lang: ja
 translation_lang: zh-CN
@@ -52,13 +52,13 @@ parallel_items:
   original: 10000文字オーバーで語る、競馬+『ソリティア』という新機軸が実現した理由
   translation: 万余字长谈：赛马＋单人纸牌这一新构想得以实现的原因
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/001.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/001.webp
   alt: 《纸牌赛马》标题标志与主视觉图
 - original: ゲームフリーク初のパブリッシングタイトルとして、2013年7月31日にニンテンドーe-ショップで配信された『ソリティ馬』は（⇒関連記事はこちら）、競馬とソリティアの楽しさが融合したダウンロード専用タイトル。爽快にトランプゲームが楽しめ、かつレースの興奮が味わえるという、新機軸の1作となっている。極めて意欲作とも言える本作だが、そこで記者の頭の中に渦巻くのは、「なぜ、ソリティアと競馬？」、「なぜ、ゲームフリークがこのソフトを？」とのギモン。そこでギモンは直接聞いてみるのがいちばん（！）ということで、『ソリティ馬』の開発を担当した、田谷正夫氏、一之瀬剛氏、小幡敏宏氏の3名にお話を聞いてみた。
   translation: 作为GAME FREAK首款自主发行作品，2013年7月31日在任天堂eShop发售的《纸牌赛马》（日文原名《ソリティ馬》，相关报道见原文），是一款将赛马与单人纸牌的乐趣融为一体的下载专用游戏。玩家既能爽快地玩扑克牌，又能体验比赛的紧张与兴奋，称得上颇具新意之作。面对这样一部充满尝试精神的作品，记者脑海里也冒出不少疑问：“为什么是单人纸牌和赛马？”“为什么会由GAME FREAK来做这款游戏？”既然有疑问，直接去问本人最痛快（！）——于是我们采访了负责开发《纸牌赛马》的田谷正夫、一之濑刚、小幡敏宏三人。
   note: 《纸牌赛马》日文原名《ソリティ馬》，由“ソリティア”（单人纸牌）与“馬”组合而成，英文版译名《Pocket Card Jockey》。
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/002.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/002.webp
   alt: 《纸牌赛马》三位开发者合影（左起：一之濑刚、田谷正夫、小幡敏宏）
   caption: 左起：一之濑刚、田谷正夫、小幡敏宏
 - original: ★田谷正夫氏（中央）
@@ -84,7 +84,7 @@ parallel_items:
   original: すべては“ギア”から始まった
   translation: 一切都始于“齿轮”
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/003.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/003.webp
   alt: 接受采访的《纸牌赛马》总监田谷正夫
   caption: 田谷正夫
 - original: 『ソリティア』と競馬ということで、最初は「なにそれ？」という感じだったのですが、まずは開発の経緯を教えていただけますか？
@@ -140,7 +140,7 @@ parallel_items:
   speaker: 田谷正夫
   translation: 就是看着赛况，从骑手的台词里选“这样下去步速太快，要不要压一压”之类的选项来决策。不过最终还是定成了现在这种直观的操作方式。
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/004.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/004.webp
   alt: 《纸牌赛马》3DS双屏实机截图（上屏赛马竞逐，下屏单人纸牌界面）
 - original: 3ヵ月後の審査のときに、手応えはあったのですか？
   role: question
@@ -227,7 +227,7 @@ parallel_items:
   speaker: 田谷正夫
   translation: 并不是在某个瞬间突然觉得“这事儿稳了！”，而是在一股脑塞进各种要素并不断收拢的过程中，它慢慢有了游戏的样子。为了调平衡，我每天都会试玩一会儿，渐渐有了实感：“已经很像一款正经游戏了啊”“我现在玩得还挺讲策略的”。就像昨天和今天的身高看不出差别，但过3个月再看就长高了一大截——大概就是这种感觉。
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/005.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/005.webp
   alt: 《纸牌赛马》3DS双屏实机截图（上屏赛马画面，下屏气势区域走位界面）
   caption: 融合了赛马与单人纸牌乐趣的《纸牌赛马》。
 - type: heading
@@ -237,7 +237,7 @@ parallel_items:
 - original: というわけで『ソリティ馬』は、プロジェクト始動から6ヵ月後に、製品化の可否を巡る審査を受けることになった。審査は、渡辺哲也氏（ゲームフリーク 取締役 開発一部長）を始めとする数名が相談して行ったのだが、『ソリティア』に対してお金が払ってもらえるかどうか……という点に不安を感じつつも、ゲームとしてはおもしろいとの評価でゴーサインが出ることに。「値段をつけても、きっと価値のあるものを作れるだろうと信じてプロジェクト化した感じですね」と取材に同席していた渡辺氏。ちなみに、“ギア”という制度で、6ヵ月審査まで辿りついたのは6つで、そのうち通ったのは、『ソリティ馬』がふたつめという狭き門。製品化のメドは、さらに6ヵ月後ということで、あとは粛々と作業をするだけ、と思われたのだが……。
   translation: 就这样，《纸牌赛马》在启动6个月后迎来了决定能否商品化的审查。审查由渡边哲也（GAME FREAK董事、开发一部部长）等数人共同商议；尽管大家对“玩家会不会愿意为单人纸牌付费”仍有顾虑，但基于“作为游戏确实好玩”的评价，项目还是获得了放行。陪同受访的渡边表示：“当时就是相信，就算定价发售，他们也一定能做出物有所值的作品，才批准立项的。”顺带一提，在“齿轮”制度下，走到第6个月审查的共有6个企划，《纸牌赛马》是其中第2个通过的，门槛相当高。商品化目标定在再往后6个月，本以为接下来只需按部就班埋头开发，谁知……
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/006.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/006.webp
   alt: 接受采访的《纸牌赛马》策划一之濑刚
   caption: 一之濑刚
 - original: 6ヵ月目の審査が通って、感慨もひとしおという感じだったと思うのですが、いよいよ製品化を目指して、プロジェクトも本格化した感じですか？
@@ -277,7 +277,7 @@ parallel_items:
   speaker: 田谷正夫
   translation: 既然如此，可爱的画风应该更容易吸引人，于是小幡在网上找起了连自己也会被打动的画作。最后找到一位经常在博客等网站上发布Q版赛马插画的画师，我们一看觉得“太符合想象了”，便请对方负责《纸牌赛马》的美术设计，结果对方爽快地答应了。
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/007.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/007.webp
   alt: 《纸牌赛马》牧场画面截图（上屏马匹属性栏，下屏牧场与配种功能）
   caption: 可爱的视觉风格是一大特色。
 - original: 肝心のデザインが決まったら、あとは開発は順調に？
@@ -430,7 +430,7 @@ parallel_items:
 - original: こうして、1年半の長きにわたる試行錯誤のすえに、『ソリティ馬』は完成。最終的にゲームフリーク初のパブリッシングタイトルとしてリリースされることが決定した。なぜ、ゲームフリークは、パブリッシャーとしての立ち位置を選択することになったのか？ 取材に同席されていた渡辺氏によると、「任天堂のセカンドパーティーとして、ニンテンドーeショップ向けに『リズムハンター ハーモナイト』を展開してみて、うちの規模の会社でも（パブリッシャーに）手が届きそうだなっていう感覚が出てきたんです。それでチャレンジしてみようかな……と」とのこと。パッケージソフトだと敷居が高かったことが、ダウンロードビジネスだと夢物語ではなくなっているというのだ。そういう意味でも、『ソリティ馬』は、期待値の高いプロジェクトだったのだと言える。最後に、3人に、プロジェクトを経て“得たもの”を聞いてみた。
   translation: 就这样，历经长达一年半的反复摸索，《纸牌赛马》终于完工，并最终确定作为GAME FREAK首款自主发行作品推出。为什么GAME FREAK会决定亲自担任发行方？陪同受访的渡边表示：“作为任天堂的第二方，在任天堂eShop推出《节奏猎人 哈莫奈特》之后，我们感觉到以我们公司的规模，似乎也够得着发行这一步，于是就想挑战一下。”在盒装实体游戏时代门槛极高的事，到了数字下载业务时代已不再遥不可及。从这个意义上说，《纸牌赛马》是一个备受期待的项目。最后，我们请三人谈了谈通过这个项目“收获”了什么。
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/009.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/009.webp
   alt: 接受采访的《纸牌赛马》程序员小幡敏宏
   caption: 小幡敏宏
 - original: 今回のプロジェクトを経験して、掴んだものを教えてください。
@@ -462,7 +462,7 @@ parallel_items:
   speaker: 小幡敏宏
   translation: 我也希望今后能不断做出更多让广大玩家觉得好玩的游戏。
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/010.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/010.webp
   alt: 《纸牌赛马》商店界面截图（上屏店员燕与扭蛋机器人，下屏道具商品）
   caption: 深入游玩的耐玩要素也十分充实。
 - original: 少人数での取り組みということもあり、『ソリティ馬』のプロジェクトは試行錯誤の連続だったようだ。日頃経験のなかった業種に取り組まざるを得なかったゆえに、勝手がわからず、右往左往した……というのは、その最たるものと言えるだろう。とはいえ、『ソリティ馬』で得た経験は大きかったようで、「大きなプロジェクトを手掛けるときにも、役立つことは多かった」という3人の言葉が印象的だった。
@@ -470,6 +470,6 @@ parallel_items:
 - original: そして何よりも、皆さんは少人数での開発の楽しさに目覚めたようだ。3人ともそれぞれ“ギア”での新しいプロジェクトを始動させているという。「今回の“ギア”が通るか通らないかはわからないのですが、みんなどんどん種を播いている最中ですね」と田谷氏。「冒険する心を忘れないということで、会社としてもうれしいですね。今後も“ギア”を継続したいと思っています」と渡辺氏も語る。ゲームフリークの第2、第3のパブリッシングタイトルはどのようなものになるのか、楽しみだ。まずは、今回配信された『ソリティ馬』を遊んで、ゲームフリークの最新の成果をご確認されたし。
   translation: 而最重要的是，三位似乎都体会到了小团队开发的乐趣。据说他们三人如今都已在“齿轮”下启动了各自的新项目。“这次的‘齿轮’企划能不能通过还不一定，但大家都在不断播下种子。”田谷说道。渡边也表示：“大家没有忘记冒险精神，公司对此感到非常高兴，今后也打算继续推进‘齿轮’制度。”GAME FREAK的第二、第三款自主发行作品会是什么模样，令人期待。在此之前，不妨先玩一玩这次发售的《纸牌赛马》，亲自感受GAME FREAK的最新成果。
 - type: image
-  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/011.jpg
+  image: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/011.webp
   alt: 访谈桌前并排而坐的三位开发者（左起：田谷正夫、小幡敏宏、一之濑刚）
 ---

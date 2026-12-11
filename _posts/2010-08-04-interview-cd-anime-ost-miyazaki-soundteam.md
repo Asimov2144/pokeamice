@@ -31,7 +31,7 @@ parallel_items:
 - original: 'The following interview was translated from the booklet included with the TV Anime Pocket Monsters Original Soundtrack Best 1997-2010 (TVアニメ ポケットモンスター オリジナルサウンドトラック ベスト 1997-2010) CD box set released on September 8th, 2010. Participants: Shinji Miyazaki (Anime Composer/Arranger), Junichi Masuda (Director of game series), Go Ichinose (Sound Leader of game series), Hitomi Sato (Sound Staff Member).'
   translation: 以下访谈翻译自2010年9月8日发售的《TV动画 宝可梦 原声音乐精选集 1997-2010》CD套装附带小册子。出席者：宫崎慎二（动画作曲家、编曲家）、增田顺一（游戏系列总监）、一之濑刚（游戏系列声音团队负责人）、佐藤仁美（游戏系列声音团队成员）。
 - type: image
-  image: /assets/img/interviews/2010-08-04-interview-cd-anime-ost-miyazaki-soundteam/cd_main.png
+  image: /assets/img/interviews/2010-08-04-interview-cd-anime-ost-miyazaki-soundteam/cd_main.webp
   caption: 《TV动画 宝可梦 原声音乐精选集 1997-2010》CD套装封面，收录了自无印篇至《钻石·珍珠》篇由宫崎慎二编曲的动画原声。
   alt: 动画OST精选集封面
 - type: heading
@@ -171,7 +171,7 @@ parallel_items:
   original: ""
   translation: 第3章：从游戏音效到管弦乐编曲——动画配乐改编幕后
 - type: image
-  image: /assets/img/interviews/2010-08-04-interview-cd-anime-ost-miyazaki-soundteam/cd_cover.jpg
+  image: /assets/img/interviews/2010-08-04-interview-cd-anime-ost-miyazaki-soundteam/cd_cover.webp
   caption: 精选集特制插画，描绘了小智、皮卡丘与跨越世代的传说的宝可梦们。
   alt: 精选集封面海报
 - speaker: 采访者（Media Factory）

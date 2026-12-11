@@ -30,7 +30,7 @@ interviewee: H.T.（2019设计师特写）
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方设计师员工介绍：曾在家用机游戏开发公司担任背景美术、因向往“GEAR Project”原创制度而跳槽加入 GAME FREAK 的 H.T.（2019设计师特写），分享入职后在《宝可梦》系列中对草丛配置等关卡细节考究的深刻体会；回顾在 GEAR Project 新作《小镇英雄》中担任美术总监、兼顾背景、角色、UI 与宣传物料设计，并以插画感着色与大色块轮廓在有限预算下打造独特视觉风格的经历；并寄语希望更多想成为“游戏创作者”的伙伴加入。
-hero_image: /assets/img/interviews/gamefreak-recruit-ht/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-ht/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -42,7 +42,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ht/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ht/mv.webp
   alt: 身穿白色棉麻长袖衬衫的 GAME FREAK 设计师 H.T.（2019设计师特写）站在开放式研发办公区内微笑合影，身后是同事工位与电脑设备
   caption: GAME FREAK 设计师 H.T.（2019设计师特写）：通过 GEAR Project 将自己的构想做成游戏
 - type: heading
@@ -70,7 +70,7 @@ parallel_items:
   original: 設計から最後まで全部、自分で関われる。
   translation: 从设计到收尾，全程都能亲手参与。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ht/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ht/img-02.webp
   alt: H.T.（2019设计师特写）坐在办公桌前手持压感笔在数位屏上绘制美术稿，显示器正展示城镇场景与沟通窗口，桌架摆着皮卡丘等宝可梦小玩偶
   caption: 在工位使用数位屏进行游戏美术绘制
 - type: text

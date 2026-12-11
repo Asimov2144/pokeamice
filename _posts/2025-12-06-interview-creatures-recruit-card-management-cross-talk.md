@@ -29,7 +29,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/pokemon_tcg_cross_talk/
-hero_image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/009.jpg
+hero_image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/009.webp
 summary: 宝可梦卡牌开发本部三位管理者受访，谈及团队氛围、新人培养与招聘标准，强调沟通、语言化与分析能力，并鼓励广泛体验娱乐内容、将作品推向外界接受检验。
 entities:
   people:
@@ -94,7 +94,7 @@ parallel_items:
   speaker: N.S.
   translation: 没错，公司里到处都有可接手的机会。比如设计师虽然以设计为主业，但在 Creatures，只要本人有意愿，也能参与其他业务。希望大家不要局限于既有框架，尽情施展才华。当然，我们绝不会勉强大家做不想做的事。
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/004.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/004.webp
   alt: 对谈现场中的 N.A.：佩戴银框眼镜、身穿浅灰色开衫，身体微倾正神情专注地发言，左侧前景可见同伴侧脸
   caption: 在会议室圆桌旁分享创作与沟通心得的 N.A.
 - original: コミュニケーション面で補足すると、新しい人とは業務以外の話をするようにしています。どんなことをしてきたとか、何に興味があるかを尋ねながら、自分のプライベートな話をしたりもします。その中で価値観を理解し合って、この人の個性はどう仕事に生かせるかな？ などと考えます。
@@ -142,7 +142,7 @@ parallel_items:
   speaker: N.S.
   translation: 面试时，我们有一项考察标准，就是“能否把自己热衷的事情讲得清楚易懂”。电影也好、音乐也罢，产出形式不限，我们想知道你是如何做出成果的，以及过程中思考了什么。但光是满腔热情地讲经历还不够，“清楚易懂”才关键——能否准确向对方传达自己的意图，直接关系到实际工作的品质。
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/005.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/005.webp
   alt: 坐在橄榄绿色沙发上的 N.S.：身穿灰蓝色西装与针织衫，右手微抬比划手势，面带温和笑容发言
   caption: 在访谈中介绍面试考察标准的 N.S.
 - original: 相手に自分の考えをしっかり伝えられるというのは、人に興味があることの証明だと思うんです。相手が何を知っていて、何を知らないか。何を気にしているか。他人に興味を持っていないと、このあたりがきっとわからない。人を喜ばせるものを作るのだから、人への興味は強くあってほしいですね。
@@ -150,7 +150,7 @@ parallel_items:
   speaker: O.K.
   translation: 能把自己的想法清晰传达给对方，我觉得这恰恰证明了你对“人”有兴趣。对方知道什么、不知道什么、在意什么——如果对他人漠不关心，这些肯定无从把握。既然做的是让人开心的作品，就希望你对人抱有强烈的好奇心。
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/006.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/006.webp
   alt: 三人围坐办公区木质圆桌展开对谈：左侧 N.S. 专注倾听，中间 O.K. 双手比划畅谈，右侧 N.A. 托腮凝神思考
   caption: 围绕圆桌展开对谈的三位管理者（左起：N.S.、O.K.、N.A.）
 - original: そういったコミュニケーション能力があって、なおかつ自分のアウトプットの分析をしてきてくれていたらベストだと思います。大きな成果が出ていなくても構わないです。何なら失敗事例でもいい。いいところも悪いところも分析した上で話してくれると嬉しいです。
@@ -174,7 +174,7 @@ parallel_items:
   speaker: N.S.
   translation: 给我的印象是，很多人不局限于游戏，而是广泛喜爱各类娱乐内容，并不把它当作工作所需的输入，只是纯粹地享受其中。
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/007.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/007.webp
   alt: 对谈中开怀大笑的 O.K.：身穿深蓝色西装，抬手比划着交谈，右侧前景可见 N.A. 含笑的虚化侧影
   caption: 笑着聊起团队氛围与同事兴趣爱好的 O.K.
 - original: 自分も昔は映画を山ほど観ていましたが、それを趣味だとも思いませんでした。もちろん分析しようなんて気持ちもなかった。好きだから自然とたくさん観ていた。それだけです。
@@ -194,7 +194,7 @@ parallel_items:
   original: 未来の仲間に向けたメッセージ
   translation: 致未来伙伴的寄语
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/008.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/008.webp
   alt: 对谈中的 N.A. 侧坐会议室桌旁，透过眼镜认真注视左侧正在发言的 O.K.，背景中可见橙色办公椅
   caption: 认真倾听同伴寄语的 N.A.
 - original: いろんな会社を見て、そこで働く人の話を聞いて、自分が何を大事にしたいのかを理解して、結果的にクリーチャーズに興味を持ってもらえたら嬉しいですね。「ポケモンが好きだからポケモンの会社だけ受ける！」ではなく、まずは広い視野で世の中を見渡し、自分が本当に望んでいるものを発見してほしいと思います。
@@ -206,7 +206,7 @@ parallel_items:
   speaker: O.K.
   translation: 这听起来或许和 N.S. 正好相反，但“宝可梦”这一内容的规模在全世界都屈指可数——它令全球狂热，无论大人还是孩子都沉浸在同一份乐趣之中。能持续为如此多人带来喜悦的创作体验并不多见。如果你想与团队一起打造留在许多人记忆里的产品，请务必前来应聘。在 Creatures，我相信能收获许许多多让这份心意得到回报的瞬间。
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/009.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-card-management-cross-talk/009.webp
   alt: 三位管理者围坐圆桌的横向合影：左起 N.S.、O.K.、N.A. 并排面向镜头微笑，身后是白色百叶窗与橄榄绿沙发
   caption: 宝可梦卡牌开发本部管理层对谈合影（左起：N.S.、O.K.、N.A.）
 - original: 世界中の反応をもらえるということは、毎回ジャッジされる厳しさを味わえるということでもあります。なんだかんだで根性も大事な世界なので、楽しそうという、うわべだけではなく、本気でモノづくりをしたいという気概に期待しています。

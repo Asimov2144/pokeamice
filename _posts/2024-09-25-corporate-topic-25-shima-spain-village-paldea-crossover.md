@@ -21,7 +21,7 @@ author: 株式会社宝可梦 企业官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/000.jpg
+hero_image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/000.webp
 source:
   title: 志摩スペイン村で楽しむ「パルデア地方」の世界
   url: https://corporate.pokemon.co.jp/topics/detail/t-25/
@@ -44,7 +44,7 @@ topics:
 - 地区设定
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/000.jpg
+  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/000.webp
   alt: 志摩西班牙村挂满蓝色花盆的白墙绿植间，皮卡丘立牌正探出头来的联动实景照片
 - type: heading
   level: 2
@@ -69,7 +69,7 @@ parallel_items:
   translation: 例如，本次活动的重头戏——志摩西班牙村的“马约尔广场”。这里曾在粉丝间因“宛如主角所读学院里的对战场地”而成为热议景点。广场中央原本立着象征性的腓力三世铜像，但这次特意用装饰将铜像遮盖起来，再现了宝可梦世界中“对战场地”的氛围。
   note: 腓力三世是16至17世纪的西班牙国王。
 - type: image
-  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/001.jpg
+  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/001.webp
   alt: 晴空下的志摩西班牙村马约尔广场：建筑回廊挂满橘子学院与葡萄学院旗帜，中央铜像被覆上印有双校徽的白色立柱，地面绘有对战场地图案
 - original: よりポケモンの世界に没入できるよう、マヨール広場ではゲーム内BGMを流しています。実際に訪れたポケモンファンからは「本当にパルデア地方に来たみたい！」と感動の声が上がりました。
   translation: 为了让游客更沉浸于宝可梦的世界，马约尔广场播放着游戏内BGM。实地到访的宝可梦粉丝纷纷赞叹：“真的像来到了帕底亚地区一样！”
@@ -86,7 +86,7 @@ parallel_items:
 - original: 「どこにどんなポケモンを登場させるかは、ポケモンの担当者と一緒に園内を歩き回りながら決めていきました。『ここにはあのポケモンがいそう！』みたいに、想像力を膨らませるのはとても楽しい時間でしたね」（志摩スペイン村の担当者）
   translation: “在哪里让哪只宝可梦登场，是我们和宝可梦的负责人一起走遍园区商定的。像‘这里应该会有那只宝可梦！’这样放飞想象力，真是一段非常愉快的时光。”（志摩西班牙村负责人）
 - type: image
-  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/002.jpg
+  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/002.webp
   alt: 室内天花板与木桌布满金色向日葵装饰，墙边与花丛间点缀着向日花怪与向日种子立牌的拍照布景
   caption: "向日葵与向日花怪"
   caption_original: "ひまわりとキマワリ"
@@ -95,7 +95,7 @@ parallel_items:
 - original: たとえば、「寿司に似ているのでは」というファンの声があるシャリタツは当初、和食店のそばに配置する案が出ていました。たしかにわかりやすい発想ですが、実際にゲーム内でシャリタツが生息しているのは水辺です。それなら、やはり実際の生息地に合わせようと、最終的には噴水の近くで出会えるようにしました。
   translation: 例如，有粉丝觉得米立龙“很像寿司”，最初便有过把它放在日式餐厅旁的方案。这个点子确实直观，但在游戏里米立龙实际栖息在水边。既然如此，还是应当贴合其原本的栖息地，最终便安排它在喷泉附近与游客相遇。
 - type: image
-  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/003.jpg
+  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/003.webp
   alt: 户外喷泉水池的木桥上并排摆放着六只不同形态的米立龙模型，背景为跃动的水柱与黄色花坛
   caption: "拟态宝可梦米立龙"
   caption_original: "ぎたいポケモンのシャリタツ"
@@ -108,7 +108,7 @@ parallel_items:
 - original: このように、コレクレー探しを現実世界で体験できるこの企画は、来場者からも大きな反響がありました。
   translation: 能够在现实世界中体验“寻找索财灵”的这项企划，在游客中收获了热烈反响。
 - type: image
-  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/004.jpg
+  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/004.webp
   alt: 游客手持印有双学院徽章的暗红色“寻找索财灵”活动手册，站在贴满金色索财灵与硬币贴纸的玻璃橱窗前
   caption: "以“寻找索财灵手册”为线索，体验寻找索财灵的乐趣"
   caption_original: "「コレクレー探しブック」をヒントに、コレクレー探しを楽しむ"
@@ -119,14 +119,14 @@ parallel_items:
 - original: さらに注目を集めたのは、伝説のポケモンであるミライドンとコライドンのメニュー。専用技の「アクセルブレイク」と「イナズマドライブ」をイメージしたソースを使った、パエジャ、タパス、デザートのセットで提供しました。
   translation: 更受瞩目的是传说宝可梦密勒顿与故勒顿的主题菜单。餐点以专用招式“全开猛撞”和“闪电猛冲”为灵感调配酱汁，以海鲜饭、塔帕斯与甜点的套餐形式供应。
 - type: image
-  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/005.jpg
+  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/005.webp
   alt: 志摩西班牙村宝可梦联动餐厅原创菜品合集：含密勒顿与故勒顿海鲜饭和塔帕斯套餐、迷你芙橄榄吉拿棒圣代、三明治及御三家主题饮品
 - original: また、本作の重要アイテム、サンドウィッチもメニューに登場。ゲームでオリジナルサンドイッチをつくる際、仕上げに自分でピックを刺す工程があります。
   translation: 此外，本作的重要道具三明治也登上了菜单。在游戏中制作原创三明治时，最后有一道亲手插上签子的工序。
 - original: 今回ご提供するオリジナルメニューでも、最後に星形のピックをゲスト自身が刺せるようにしました。ゲームでの体験が巧みに再現されており、ポケモンファンなら思わずニヤリとしてしまう演出です。
   translation: 本次供应的原创餐点，同样安排由客人亲手插上星形签子作为收尾。这一设计巧妙再现了游戏中的体验，足以令宝可梦粉丝会心一笑。
 - type: image
-  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/006.jpg
+  image: /assets/img/interviews/2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover/006.webp
   alt: 摆放在印有皮卡丘、帕底亚御三家及故勒顿密勒顿插画餐盘上的联动野餐三明治，法棍面包夹有火腿、芝士、番茄与生菜，顶部插着黄色星形签子
 - type: heading
   level: 2

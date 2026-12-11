@@ -44,7 +44,7 @@ topics:
 - 线下活动
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-01-pokefuta-manhole-travel/000.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-01-pokefuta-manhole-travel/000.webp
   alt: 两名戴着吉利蛋纸帽的儿童蹲在广场地砖上，伸手指向福岛县浪江町的吉利蛋宝可梦井盖
 - type: heading
   level: 2
@@ -72,7 +72,7 @@ parallel_items:
 - original: たとえば「スキーといちごの町」や「世界一大雪山がきれいに見える町」として人気の比布町（ぴっぷちょう）。道産米の最高峰「ゆめぴりか」の生まれ故郷でもあるこの町にも、ポケふたが設置されています。
   translation: 例如以“滑雪与草莓之乡”及“全球观赏大雪山最美的小镇”闻名的比布町。这座孕育了北海道顶级大米“梦美人”的小镇，同样设置了宝可梦井盖。
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-01-pokefuta-manhole-travel/002.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-01-pokefuta-manhole-travel/002.webp
   alt: 雪地中有人持绿色扫帚清扫积雪，露出北海道比布町绘有阿罗拉六尾与波加曼的宝可梦井盖
   caption: "井盖上绘有六尾（阿罗拉的样子）和波加曼"
   caption_original: "マンホールに描かれるのは、ロコン（アローラのすがた）とポッチャマ"

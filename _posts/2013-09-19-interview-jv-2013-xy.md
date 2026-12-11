@@ -50,7 +50,7 @@ parallel_items:
   translation: "宝可梦系列常被指责创新不足，这一批评不无道理，但它其实早在几年前就已开始蜕变——确切地说，是从2011年《黑·白》发售起。而作为首批3DS独占作品，《宝可梦 X》与《宝可梦 Y》则标志着系列迈上了新台阶，全面3D化的时代就此到来。GAME FREAK的负责人增田顺一，以及该日本工作室的图形设计师吉田宏信接受了我们的采访，畅谈这款定于10月12日发售的新作。"
   note: 吉田宏信是Game Freak的图形设计师，长期参与宝可梦系列的角色与画面设计。
 - type: image
-  image: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.jpg
+  image: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.webp
   alt: 增田顺一接受法国媒体 jeuxvideo.com 专访时的肖像照
 - original: Pouvez-vous expliquer le nom du jeu ? Pourquoi Pokémon X et Y ?
   role: question

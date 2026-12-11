@@ -45,7 +45,7 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2013-11-06-interview-pokemaster-xy-masuda-barcelona/001.jpg
+  image: /assets/img/interviews/2013-11-06-interview-pokemaster-xy-masuda-barcelona/001.webp
   alt: 增田顺一在巴塞罗那国际漫画展接受 PokéMaster 专访
 - original: Bienvenido a España, Masuda-san. En cuanto al desarrollo de 'Pokémon X/Y', ¿Cuál ha sido el mayor reto al que os habéis enfrentado en Game Freak?
   role: question

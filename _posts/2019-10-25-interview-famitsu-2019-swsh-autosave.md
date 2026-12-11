@@ -34,7 +34,7 @@ source:
   source_type: media_interview
 original_link: https://www.famitsu.com/news/201910/25185773.html
 summary: Fami通.com采访GAME FREAK的增田顺一与大森滋，介绍《宝可梦 剑·盾》在画面表现、极巨化、自动存档及宝可梦培育方面的变化。访谈提到草丛表现打磨半年、旷野地带兼顾后台通信与画面，以及可更改因“性格”而异的能力成长倾向、招式自由遗忘与回忆等便利化设计。
-hero_image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/001.jpg
+hero_image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/001.webp
 entities:
   people:
   - 增田顺一
@@ -84,7 +84,7 @@ parallel_items:
   speaker: 大森滋
   translation: 是的。画面中能够同时容纳多位训练家，我们也由此生发出或许能实装更扎实合作玩法的创意。当然，Nintendo Switch可以接在大尺寸电视上游玩，比起掌机屏幕，物体的大小反差更容易看出来。就极巨化而言，我们也抱着难得的机会、希望大家在大屏幕上欣赏巨大宝可梦的心愿。
 - type: image
-  image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/001.jpg
+  image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/001.webp
   alt: 《宝可梦 剑·盾》极巨团体战游戏画面：巨大的极巨化雷丘与极巨化暴鲤龙在紫色巢穴中对峙，地面上可见四名身形渺小的训练家
   caption: 《宝可梦 剑·盾》极巨化对战画面：极巨化雷丘与极巨化暴鲤龙的庞大身躯与训练家形成鲜明大小对比
 - original: 『ポケットモンスター Let’s Go! ピカチュウ・Let’s Go! イーブイ』もそうでしたが、『ポケットモンスター』シリーズをテレビモニターで遊ぶことで、これまでとは違った体験が得られますよね。
@@ -124,7 +124,7 @@ parallel_items:
   speaker: 大森滋
   translation: 在《宝可梦》的世界里，草丛是玩家与宝可梦相遇的地方。从游戏性来说，“那边有草丛，说不定藏着宝可梦，去看看吧”正是游玩的核心驱动力，因此至关重要。草丛该在多远的距离显示、间隔多大、用怎样的画面精度来呈现，都直接关系到游戏性，所以这一块我们真的花了很多时间打磨。
 - type: image
-  image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/002.jpg
+  image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/002.webp
   alt: 《宝可梦 剑·盾》1号道路游戏画面：身穿针织帽与棕色背包的主角沿土路走向前方砖瓦小镇，左侧立着蓝色“01”路牌，右侧围栏草丛中有一只毛辫羊
   caption: 《宝可梦 剑·盾》1号道路实机画面：道路两旁细致描绘的草丛与远方城镇景观
 - original: まだほんの少しだけしか遊べていないのですが、それでも『ポケットモンスター ソード・シールド』のグラフィックの味わい深さはよくわかります。
@@ -157,7 +157,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 在《宝可梦》系列里，好不容易抓到了梦寐以求的宝可梦，却在记录前电池耗尽，那种打击简直……
 - type: image
-  image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/003.jpg
+  image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/003.webp
   alt: GAME FREAK制作人增田顺一在采访现场微笑端坐，桌前摆放着多只炎兔儿与泪眼蜥玩偶
   caption: GAME FREAK 常务董事、《宝可梦 剑·盾》制作人增田顺一
 - original: あのショックは、『ポケットモンスター』あるあるかもしれないですね(笑)。
@@ -198,7 +198,7 @@ parallel_items:
   speaker: 大森滋
   translation: 《宝可梦 太阳·月亮》中出现过的“金色王冠”和“银色王冠”依然保留；而在招式方面的一大改动是，本作从游戏前期起，宝可梦中心就会有一位能帮宝可梦“学习招式”和“忘记招式”的大叔。过去需要用“心之鳞片”交换才能回忆招式，从本作起不再需要这类道具，只要曾学会过的招式，都可以自由遗忘或重新回忆。
 - type: image
-  image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/004.jpg
+  image: /assets/img/interviews/2019-10-25-interview-famitsu-2019-swsh-autosave/004.webp
   alt: GAME FREAK总监大森滋在采访现场面带微笑端坐，桌前摆放着一只敲音猴玩偶
   caption: GAME FREAK 开发二部长、《宝可梦 剑·盾》总监大森滋
 - original: その要素は前述のプレス向け先行体験会でも試してみたのですが、いろいろなわざ構成を試しやすくなりますし、とても便利ですよね。そのおじさんは姓名判断もしてくれますし。

@@ -30,7 +30,7 @@ interviewee: H.T.（2020程序员特写）
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方程序员员工介绍：历经手游初创公司、自由职业与美国 AI 创业公司日本法人 COO 历练后重返游戏界并加入 GAME FREAK 的构建工程师 H.T.（2020程序员特写），分享兼任研发部与开发二部、负责《宝可梦》系列构建流程自动化与内部工具开发的经历，回顾《宝可梦 剑·盾》压盘时的难忘喜悦；并阐述将开发环境全面云端化以提升“组织效率”、在“创作者优先”的弹性办公文化中兼顾工作与育儿的理念。
-hero_image: /assets/img/interviews/gamefreak-recruit-ht-pg/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-ht-pg/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -42,7 +42,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ht-pg/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ht-pg/mv.webp
   alt: 身穿黑色休闲西装外套与白 T 恤、腋下夹着笔记本电脑的 GAME FREAK 程序员 H.T.（2020程序员特写）站在原木隔断与绿植装饰的办公区微笑留影
   caption: GAME FREAK 研发部构建工程师 H.T.（2020程序员特写）：以全面云端化强化组织效率
 - type: heading
@@ -70,7 +70,7 @@ parallel_items:
   original: 研究開発と『ポケモン』シリーズの開発を兼務するやりがい。
   translation: 兼顾研发与《宝可梦》系列开发的成就感。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ht-pg/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ht-pg/img-02.webp
   alt: H.T.（2020程序员特写）坐在蓝色高背沙发上，膝头放着银色松下笔记本电脑面带微笑办公，身旁木架摆着绿植与宝可梦小玩偶
   caption: 在办公区沙发上使用笔记本电脑处理研发事务
 - type: text

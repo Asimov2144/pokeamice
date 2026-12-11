@@ -21,13 +21,13 @@ original_url: https://recruit.pokemon.co.jp/saiyo/interview/data.html
 outlet: 株式会社宝可梦 招聘官网 Special Interview
 interviewee: 寺田佑贵（应用事业部总监）、水口（影视企划部经理）、坂上（系统部数据平台）
 interviewer: 株式会社宝可梦 招聘专栏
-hero_image: /assets/img/interviews/2023-tpc-recruit-data/data_img.jpg
+hero_image: /assets/img/interviews/2023-tpc-recruit-data/data_img.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-data/data_img.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-data/data_img.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-data/data_img.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-data/data_img.webp
   alt: 株式会社宝可梦数据应用专题对谈三人横幅合影，左起为寺田佑贵、水口与坂上
   caption: 株式会社宝可梦招聘专题对谈“以数据开拓未来，IT与业务的良好关系”（左起：寺田佑贵、水口、坂上）
 - type: heading
@@ -35,8 +35,8 @@ parallel_items:
   original: 対談メンバー プロフィール
   translation: "对谈成员简介"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-data/entry1.png
-  translation: /assets/img/interviews/2023-tpc-recruit-data/entry1.png
+  original: /assets/img/interviews/2023-tpc-recruit-data/entry1.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-data/entry1.webp
   alt: 寺田佑贵圆形头像照，手抱杰尼龟毛绒玩偶站在宝可梦玩偶展示架前
   caption: 寺田佑贵｜应用事业部 总监
 - type: text
@@ -45,8 +45,8 @@ parallel_items:
   translation: "寺田佑贵：应用事业部 总监。"
   hidden: true
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-data/entry2.png
-  translation: /assets/img/interviews/2023-tpc-recruit-data/entry2.png
+  original: /assets/img/interviews/2023-tpc-recruit-data/entry2.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-data/entry2.webp
   alt: 水口圆形头像照，手抱冰伊布毛绒玩偶站在伊布家族玩偶展示架前
   caption: 水口｜影视企划部 经理
 - type: text
@@ -55,8 +55,8 @@ parallel_items:
   translation: "水口：影视企划部 经理。"
   hidden: true
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-data/entry3.png
-  translation: /assets/img/interviews/2023-tpc-recruit-data/entry3.png
+  original: /assets/img/interviews/2023-tpc-recruit-data/entry3.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-data/entry3.webp
   alt: 坂上圆形头像照，手抱手持乌克丽丽的节庆造型皮卡丘玩偶站在皮卡丘展示架前
   caption: 坂上｜系统部
 - type: text
@@ -91,8 +91,8 @@ parallel_items:
   original: データ活用業務に従事することになった経緯を教えてください。
   translation: "您是如何开始从事数据应用工作的？"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-data/img_b1.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-data/img_b1.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-data/img_b1.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-data/img_b1.webp
   alt: 会议室圆桌对谈照：坂上坐在右侧发言，寺田佑贵在左侧、水口背对镜头在前景倾听
   caption: 对谈现场：坂上（右）与寺田佑贵（左）、水口交流跨部门数据合作
 - type: text
@@ -118,8 +118,8 @@ parallel_items:
   original: これまでに担当されたデータ活用業務の中で、事業部などでのご自身の経験とリンクし役に立ったという経験があれば、教えてください。
   translation: "在迄今从事的数据应用工作中，有哪些经历与您在业务部门等岗位的经验相关，并发挥了作用？"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-data/img_b2.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-data/img_b2.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-data/img_b2.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-data/img_b2.webp
   alt: 会议室对谈照：水口坐在左侧微笑倾听，寺田佑贵居中面带笑容发言，右侧前景为坂上背影
   caption: 寺田佑贵（中）与水口（左）分享业务部门运用数据的实际体会
 - type: text
@@ -145,8 +145,8 @@ parallel_items:
   original: 社内でのデータ活用状況で、課題と感じる点はありますか？
   translation: "对于公司内部的数据应用现状，您觉得有哪些问题？"
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-data/img_b3.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-data/img_b3.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-data/img_b3.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-data/img_b3.webp
   alt: 会议室对谈照：坂上居中微笑倾听，前景左右两侧分别为寺田佑贵与水口
   caption: 对谈现场：三人围绕数据使用习惯与跨部门共享展开讨论
 - type: text
@@ -162,8 +162,8 @@ parallel_items:
   translation: "公司内部业务领域众多，跨部门合作的项目也不少，但日常工作里其实很少有机会看到其他业务的数据。尽管产品与服务性质不同，大家每天都在为整个宝可梦品牌创造正向价值，背后必然伴随着有趣的数据。希望能有更多机会查阅这些数据，从中发掘可借鉴到自己负责产品上的线索。哪怕当事部门习以为常的数据，换个部门来看，往往也能带来不少新发现。"
   role: answer
 - type: image
-  original: /assets/img/interviews/2023-tpc-recruit-data/img_b4.jpg
-  translation: /assets/img/interviews/2023-tpc-recruit-data/img_b4.jpg
+  original: /assets/img/interviews/2023-tpc-recruit-data/img_b4.webp
+  translation: /assets/img/interviews/2023-tpc-recruit-data/img_b4.webp
   alt: 会议室对谈照：水口居中注视对方，寺田佑贵在右侧畅笑，左侧前景为坂上背影
   caption: 水口（中）与寺田佑贵（右）在对谈尾声畅谈未来合作
 - type: text

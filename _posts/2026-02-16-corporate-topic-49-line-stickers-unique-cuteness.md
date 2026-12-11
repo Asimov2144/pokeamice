@@ -56,7 +56,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-02-16-corporate-topic-49-line-stickers-unique-cuteness/000.jpg
+  image: /assets/img/interviews/2026-02-16-corporate-topic-49-line-stickers-unique-cuteness/000.webp
   alt: 《宝可梦！× 可哀想に！圆滚滚贴图》动态 LINE 贴图主视觉（皮卡丘、杰尼龟、风速狗、快龙、吉利蛋、乐天河童与伊布）。
 - type: heading
   level: 2
@@ -67,7 +67,7 @@ parallel_items:
 - original: この取り組みは「ゲームやカードに馴染みのない人たちにもポケモンを届けたい」という目標から始まったもの。
   translation: 这项举措始于“想把宝可梦带给平时不熟悉游戏和卡牌的人们”这一目标。
 - type: image
-  image: /assets/img/interviews/2026-02-16-corporate-topic-49-line-stickers-unique-cuteness/001.jpg
+  image: /assets/img/interviews/2026-02-16-corporate-topic-49-line-stickers-unique-cuteness/001.webp
   alt: 四款宝可梦 LINE 贴图展示：《名侦探皮卡丘》莱姆市日常、动感“逃”贴图、情绪高涨贴图与“My Besties♡”贴图。
 - original: 株式会社ポケモンの担当者は、「LINEスタンプは1セット数百円で、かつお店に行くことなく購入できる手軽さがあります。そこに、あらゆる層がポケモンに触れるきっかけとなる可能性を感じました。スタンプを制作するときは、ポケモンを知らない人でも使って楽しいか、見て面白いかを特に意識しています」と説明します。
   translation: 株式会社宝可梦负责人解释道：“LINE 贴图一套只需几百日元，而且不用出门就能轻松买到。我们从中看到了让各类人群接触宝可梦的契机。制作贴图时，团队格外注重即使不认识宝可梦的人，用起来是否开心、看起来是否有趣。”

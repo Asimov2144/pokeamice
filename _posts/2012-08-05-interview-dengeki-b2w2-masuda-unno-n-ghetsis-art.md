@@ -93,7 +93,7 @@ parallel_items:
   speaker: 主持人
   translation: 开发能与历代登场角色展开锦标赛对战的“宝可梦世界锦标赛（PWT）”的契机是什么？
 - type: image
-  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/003.jpg
+  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/003.webp
   alt: 现场大屏幕展示“宝可梦世界锦标赛（PWT）”企划资料
 - original: “ポケモンワールドチャンピオンシップス”（※ポケモンが行っている公式大会）に何度か視察に行ったんですが、そこでバトルしている人たちを見てすごいと思ったんです。技も戦術もパーティも練り込まれていて。それで、彼らとゲーム内でバトルをしてみたいなとちょっと思いました。実際やったらすぐ負けてしまうと思うんですけど（笑）。
   role: answer
@@ -162,17 +162,17 @@ parallel_items:
   caption_original: 今回初出しとなった開発時のイメージビジュアル。会場からも、大きなどよめきが起こった。まずは7賢人のビジュアル。
 - type: image
   pair: start
-  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/006.jpg
+  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/006.webp
   alt: 写实画风的七贤人初期概念图（其一）
 - type: image
   pair: end
-  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/007.jpg
+  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/007.webp
   alt: 写实画风的七贤人初期概念图（其二）
   caption: 这一组是将七贤人画得更写实的版本。
   caption_original: こちらは7賢人をリアルに描いてもらったもの。
 - type: image
   pair: start
-  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/008.jpg
+  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/008.webp
   alt: 照顾N的女神们初期概念图
 - type: image
   pair: end
@@ -186,7 +186,7 @@ parallel_items:
   alt: 增田顺一展示暗黑三人组初期概念图
 - type: image
   pair: end
-  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/011.jpg
+  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/011.webp
   alt: 现场大屏幕投影的N初期概念图及随身道具设定
   caption: 左为暗黑三人组，构思上带有略显倦怠无力的气质。右为N的概念图，一旁还绘有各种随身道具。
   caption_original: ダークトリニティは、少しエネルギーが抜けた感じのイメージで作られたという。 Nのイメージビジュアル。さまざまなアイテムも一緒に描かれている。
@@ -215,7 +215,7 @@ parallel_items:
 - original: この後、ファンからのQ＆Aコーナーや、特製の横断幕を使った来場者全員での記念撮影などがあり、イベントは終了となった。最後に、増田さんと海野さんによる来場者へのメッセージを掲載する。
   translation: 此后还进行了粉丝问答环节，以及拉起特制横幅的全员纪念合影，活动圆满结束。最后附上增田与海野致到场观众的寄语。
 - type: image
-  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/015.jpg
+  image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/015.webp
   alt: 增田顺一在见面会尾声向观众致谢
 - type: image
   image: /assets/img/interviews/2012-08-05-interview-dengeki-b2w2-masuda-unno-n-ghetsis-art/016.jpg

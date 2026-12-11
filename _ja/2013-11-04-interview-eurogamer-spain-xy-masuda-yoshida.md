@@ -37,7 +37,7 @@ parallel_items:
   original: 'Hablamos con el director de los nuevos Pokémon X e Y: Junichi Masuda no lleva poco tiempo dedicándose a Pokémon, precisamente; Pokémon X y Pokémon Y son los últimos pasos en un camino que se remonta a Rojo y Azul, y no parece que vayan a ser los últimos. Nos reunimos con Masuda en Londres para hablar sobre cómo X e Y no son un reboot, pero sí un intento de eliminar barreras de acceso y hacer que todo el mundo pueda disfrutar del juego; sobre cómo la liga competitiva influye en la adición de nuevos monstruos y mecánicas de combate; y sobre los temas que recorren la historia de las dos últimas entregas de la serie.'
   translation: 新作『ポケットモンスター X・Y』のディレクター、増田順一氏に話を聞いた。彼がポケモンに関わってきた時間は決して短いものではない。『X』と『Y』は、『赤・緑』から続く道のりの最新の歩みであり、これが最後になる気配もない。本誌ではロンドンで増田氏と会い、『X・Y』がリブートではなく、参入障壁を取り除いて誰もが楽しめるようにする試みであること、対戦リーグが新ポケモンやバトルシステムの追加にどう影響しているか、そしてシリーズ最新2作のストーリーを貫くテーマについて語ってもらった。
 - type: image
-  src: /assets/img/interviews/2013-11-04-interview-eurogamer-spain-xy-masuda-yoshida/01_hero_masuda_eurogamer.jpg
+  src: /assets/img/interviews/2013-11-04-interview-eurogamer-spain-xy-masuda-yoshida/01_hero_masuda_eurogamer.webp
   caption: ロンドンでEurogamerの独占インタビューに応じるポケモンシリーズディレクターの増田順一。『ポケットモンスター X・Y』のデザイン哲学を深く紐解いた。
 - type: dialogue
   speaker: Eurogamer

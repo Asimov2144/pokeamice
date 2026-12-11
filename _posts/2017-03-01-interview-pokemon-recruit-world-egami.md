@@ -22,13 +22,13 @@ interviewee: 江上周作
 interviewer: 株式会社ポケモン 招聘团队
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2016-pokemon-recruit-world-egami/topimg.jpg
-  translation: /assets/img/interviews/2016-pokemon-recruit-world-egami/topimg.jpg
+  original: /assets/img/interviews/2016-pokemon-recruit-world-egami/topimg.webp
+  translation: /assets/img/interviews/2016-pokemon-recruit-world-egami/topimg.webp
   alt: 江上周作身穿浅灰细条纹衬衫，站在摆满宝可梦玩偶与手办的陈列架前拍摄的专访主视觉照
   caption: 《Pokémon GO》席卷全球：社会与宝可梦的新时代
 - type: image
-  original: /assets/img/interviews/2016-pokemon-recruit-world-egami/profimg.jpg
-  translation: /assets/img/interviews/2016-pokemon-recruit-world-egami/profimg.jpg
+  original: /assets/img/interviews/2016-pokemon-recruit-world-egami/profimg.webp
+  translation: /assets/img/interviews/2016-pokemon-recruit-world-egami/profimg.webp
   alt: 江上周作身穿浅灰细条纹衬衫的圆形正面头像照
   caption: 江上周作（Shusaku Egami）：2015年11月起负责《Pokémon GO》，2017年3月任总监兼 Pokémon GO 推进室室长
 - type: text
@@ -36,8 +36,8 @@ parallel_items:
   original: 2016年7月6日、オーストラリアを皮切りに『Pokémon GO』がリリースされました。その後の世界の熱狂ぶりは報道などで連日伝えられたとおり、各地で社会現象ともいえる人気を博すに至っています。そうした状況の下、舞台の裏側ではどんな動きがあったのか、また新たにどんな可能性が見えてきたのか。ディレクター　Pokémon GO推進室 室長の江上周作さんに語っていただきました。
   translation: 2016年7月6日，《Pokémon GO》率先在澳大利亚上线。此后全球的热潮正如媒体连日来所报道的那样，在各地都赢得了称得上社会现象的人气。在这种局面下，幕后有过怎样的动向，又浮现出了哪些新的可能性？我们请总监兼 Pokémon GO 推进室室长江上周作先生来谈一谈。
 - type: image
-  original: /assets/img/interviews/2016-pokemon-recruit-world-egami/img_b1.jpg
-  translation: /assets/img/interviews/2016-pokemon-recruit-world-egami/img_b1.jpg
+  original: /assets/img/interviews/2016-pokemon-recruit-world-egami/img_b1.webp
+  translation: /assets/img/interviews/2016-pokemon-recruit-world-egami/img_b1.webp
   alt: 江上周作在白色背景前微笑受访的侧面特写
   caption: 江上周作谈《Pokémon GO》在150多个国家和地区上线背后的运营经历
 - type: heading
@@ -69,8 +69,8 @@ parallel_items:
   translation: "不，并非如此。宝可梦的核心内容包括游戏软件、卡牌游戏、动画以及周边商品，其中动画和卡牌游戏的本地化都需要相当长的时间；游戏软件同样需要本地化，而且受限于任天堂硬件有供货的地区。相比之下，《Pokémon GO》是智能手机应用，真的能一口气推向全世界。我想世界各地一定有很多人是“通过《Pokémon GO》第一次接触宝可梦”的。虽然上线前我们也满怀期待，希望“能拓宽宝可梦的受众面”，但说实话，实际扩散的势头快得连我们自己都有些措手不及。"
   role: answer
 - type: image
-  original: /assets/img/interviews/2016-pokemon-recruit-world-egami/img_b2.jpg
-  translation: /assets/img/interviews/2016-pokemon-recruit-world-egami/img_b2.jpg
+  original: /assets/img/interviews/2016-pokemon-recruit-world-egami/img_b2.webp
+  translation: /assets/img/interviews/2016-pokemon-recruit-world-egami/img_b2.webp
   alt: 江上周作身穿浅灰细条纹衬衫，坐在红色座椅与笔记本电脑前受访发言的半身照
   caption: 宝可梦成为跨越世代的现实沟通纽带
 - type: heading

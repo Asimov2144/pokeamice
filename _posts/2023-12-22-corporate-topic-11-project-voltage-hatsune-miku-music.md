@@ -19,7 +19,7 @@ interview_id: PKMN-1076
 organization: 株式会社宝可梦 / Crypton Future Media
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（人工校译）
-hero_image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/000.jpg
+hero_image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -46,7 +46,7 @@ topics:
 - 音乐制作
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/000.jpg
+  image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/000.webp
   alt: “宝可梦 feat. 初音未来 Project VOLTAGE 18 Types/Songs”18 种属性全员集合主视觉图，黑色背景中央为项目标志，周围环绕 18 种属性宝可梦训练家造型的初音未来与美洛耶塔、密勒顿、轰擂金刚猩、骨纹巨声鳄、西狮海壬、拉普拉斯等 18 只搭档宝可梦
 - type: heading
   level: 2
@@ -68,7 +68,7 @@ parallel_items:
 - original: 2007年に登場した初音ミクは、ポケモンと同じくソフトウェアに原点があること、電子音をベースにしていることから、ポケモンとの相性はぴったりだと考えたのです。
   translation: 2007年登场的初音未来，与宝可梦一样原点在于软件，且以电子音为基础，因此我们认为她与宝可梦的契合度绝佳。
 - type: image
-  image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/001.jpg
+  image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/001.webp
   alt: 由 KEI 绘制的 Project VOLTAGE 先导主视觉插画：彩纸飘落的舞台上，初音未来伸出左手托起精灵球，身旁是衔着大葱展翅的大葱鸭，右下方仰望的皮卡丘笑容灿烂
   caption: "本项目以 YouTube 为中心展开"
   caption_original: "本プロジェクトはYouTubeを中心に展開"
@@ -85,7 +85,7 @@ parallel_items:
 - original: まず公開されたのは、18タイプのポケモントレーナーとしてデザインされた初音ミクと、18匹の相棒ポケモンのイラストです。
   translation: 率先公开的，是化身为 18 种属性宝可梦训练家的初音未来及 18 只搭档宝可梦的插画。
 - type: image
-  image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/002.jpg
+  image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/002.webp
   alt: 画师竹设计的第 1 弹超能力属性初音未来与搭档美洛耶塔（歌声形态）立绘及完整角色设定图，展示三视图、键盘图案斜挎包、精灵球发带与配饰细节
   caption: "为追求“宝可梦训练家的气质”，由曾绘制宝可梦训练家的插画师们操刀"
   caption_original: "「ポケモントレーナーらしさ」を追求するために、ポケモントレーナーを描いてきたイラストレーターたちが手がけた"
@@ -109,7 +109,7 @@ parallel_items:
 - original: そして、この作品たちは、YouTubeやXを通じてポケモンと初音ミク、両方のファンと、さらにその先へと広がり続けています。
   translation: 这些作品正通过 YouTube 与 X，不断传递给宝可梦与初音未来双方的粉丝，并向更广阔的世界扩散。
 - type: image
-  image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/004.jpg
+  image: /assets/img/interviews/2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music/004.webp
   alt: 室内实拍音乐影像画面：一名留着青绿色卷发、身穿黑色皮夹克与蓝色衬衫的年轻男子坐在条纹沙发上，双手捧着红苹果，身旁放着带有水杯的黑色监听音箱，背景可见黑胶唱片架、黄色吧台与紫色聚光灯
 - original: 「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」公式サイト
   translation: “宝可梦 feat. 初音未来 Project VOLTAGE 18 Types/Songs”官方网站

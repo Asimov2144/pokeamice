@@ -23,12 +23,12 @@ interviewee: 阵内弘之（Creatures 董事兼制作人）、宫下尚生（Cre
 categories:
 - developer-interviews
 - official-archives
-hero_image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/001.jpg
+hero_image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/001.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/dp_main_pika.jpg
+  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/dp_main_pika.webp
   alt: 《名侦探皮卡丘》实机画面：正在品尝黑帽特调咖啡的皮卡丘
   caption: 正在黑帽咖啡馆品尝招牌咖啡的自称“名侦探”皮卡丘：“今天的黑帽特调也很美味啊”
 - original: 2018年3月23日、ニンテンドー3DSソフト『名探偵ピカチュウ』が発売された。“シネマティックアドベンチャー”として発売された本作は、失踪した父親を捜す主人公ティムが、人間の言葉を話す“自称名探偵”のピカチュウとともにさまざまな事件に立ち向かっていくというゲームだ。
@@ -40,7 +40,7 @@ parallel_items:
   alt: 《名侦探皮卡丘》实机画面：调皮吐舌头做鬼脸的皮卡丘
   caption: 表情丰富、带着几分“大叔”神态的皮卡丘：“略——！”
 - type: image
-  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/001.jpg
+  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/001.webp
   alt: 《名侦探皮卡丘》官方主视觉图：头戴侦探帽、手持放大镜的皮卡丘与提姆
   caption: 《名侦探皮卡丘》官方主视觉图
 - original: "陣内弘之氏（じんない ひろゆき／写真右）\n\n株式会社クリーチャーズ 取締役。『名探偵ピカチュウ』プロデューサー。"
@@ -48,7 +48,7 @@ parallel_items:
 - original: "宮下尚生氏（みやした なおき／写真左）\n\n株式会社クリーチャーズ クリエイティブディレクター。『名探偵ピカチュウ』ディレクター。"
   translation: "宫下尚生（Miyashita Naoki／照片左侧）\n\n株式会社 Creatures 创意总监。《名侦探皮卡丘》总监。"
 - type: image
-  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/002.jpg
+  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/002.webp
   alt: 受访中的《名侦探皮卡丘》总监宫下尚生（左）与制作人阵内弘之（右）
   caption: 接受采访的宫下尚生（左）与阵内弘之（右）
 - original: 株式会社クリーチャーズ　取締役『名探偵ピカチュウ』プロデューサー（文中は陣内）
@@ -150,7 +150,7 @@ parallel_items:
   translation: 是的。在反复尝试的过程中，逐渐有人表示“啊，这个也许可行”，终于成形了。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/003.jpg
+  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/003.webp
   alt: Creatures 董事兼《名侦探皮卡丘》制作人阵内弘之受访近照
   caption: Creatures 董事兼《名侦探皮卡丘》制作人阵内弘之
 - speaker: Fami通编辑部
@@ -268,7 +268,7 @@ parallel_items:
   alt: 《名侦探皮卡丘》实机画面：站在提姆肩头的皮卡丘说道“我负责动脑，你负责跑腿”
   caption: 搭档调查案件的提姆与皮卡丘：“我负责动脑，你负责跑腿”
 - type: image
-  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/004.jpg
+  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/004.webp
   alt: Creatures 创意总监兼《名侦探皮卡丘》总监宫下尚生受访近照
   caption: Creatures 创意总监兼《名侦探皮卡丘》总监宫下尚生
 - speaker: Fami通编辑部
@@ -377,7 +377,7 @@ parallel_items:
   translation: 关于设计诡计，宫下是负责人，所以我基本上是确认一下大致完成的内容。一个人想出来的诡计，往往容易变得自以为是，所以我尽量以客观的视角进行检查，请他修改。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/dp_jinnai_talking.jpg
+  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/dp_jinnai_talking.webp
   alt: 《名侦探皮卡丘》游戏画面：人类与宝可梦和谐共处的莱姆市街景
   caption: 人类与宝可梦自然共处的故事舞台——莱姆市街景
 - type: image
@@ -480,7 +480,7 @@ parallel_items:
   translation: 虽然前面已经提过，但我们是怀着“已经走过22年的《宝可梦》世界，再拓宽一片新天地也不错”的想法制作完成的。请务必享受由对《宝可梦》充满执着的工作人员们开拓出的《宝可梦》新世界！
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/006.jpg
+  image: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/006.webp
   alt: 在 Creatures 标志墙与名侦探皮卡丘 amiibo 前合影的宫下尚生（左）与阵内弘之（右）
   caption: 在 Creatures 标志墙与特大尺寸“名侦探皮卡丘”amiibo 前合影的宫下尚生（左）与阵内弘之（右）
 entities:

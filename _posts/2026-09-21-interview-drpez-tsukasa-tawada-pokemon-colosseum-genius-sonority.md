@@ -119,7 +119,7 @@ parallel_items:
 - original: 'Note: a complete list of Tawada’s work can be found at nanomusicpro.com.'
   translation: 注：多和田吏的完整作品列表可在 nanomusicpro.com 查阅。
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/002.png
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/002.webp
   alt: 访谈现场三格拼图：左格为戴蓝色帽子与眼镜、穿紫色上衣交流的 Jonathan Parecki，中格为穿深蓝上衣倾听的 Dr. Pez，右格为身披橙色针织衫、头架墨镜并挥手讲解的多和田吏
   caption: 多和田吏（右）正在回答 Parecki（左）与 Dr. Pez（中）的提问
 - type: heading
@@ -175,7 +175,7 @@ parallel_items:
   speaker: 多和田吏
   translation: 作曲固然很有趣，但即兴合奏——尤其是跟志同道合的乐手一起——更是乐在其中！
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/003.jpeg
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/003.webp
   alt: 黑白历史老照片：身着白衬衫短裤的幼年多和田吏坐在圆形琴凳上，在蕾丝窗帘旁的立式钢琴前双手弹奏
   caption: 年少时弹奏钢琴的多和田吏
 - type: heading
@@ -314,7 +314,7 @@ parallel_items:
   speaker: 多和田吏
   translation: 作曲本身不难，但制作数据是真正的挑战！
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/004.jpg
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/004.webp
   alt: 五线谱手稿特写照片：上方手写曲目标题“白骨楼层（PSG）”与“DRUID (Opening)（MSX）”，谱面清晰绘有连梁八分音符、升降记号与顿音点
   caption: 多和田吏为《Druid》（1988 年）手写的乐谱
 - type: heading
@@ -426,7 +426,7 @@ parallel_items:
   speaker: 多和田吏
   translation: 我已经签好名了，哈哈。
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/005.png
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/005.webp
   alt: 桌上叠放 CD 盒近景特写，最上方的《Suite Ihatovo Monogatari for Piano Solo》透明封面印有多和田吏的亲笔签名与英文落款
   caption: 附有亲笔签名的《伊哈托夫物语》钢琴独奏组曲 CD
 - original: 'T: For this game, I made the most of the Super Famicom’s 8-voice sound system to create music featuring emotional melodies played on acoustic instruments.'
@@ -781,7 +781,7 @@ parallel_items:
 - original: 'I’d like to thank those who made this piece possible: Tsukasa for bringing his music into the world, and his openness to interacting with fans such as myself, Jonathan for bridging the language barrier, and Tsukasa’s staff for helping with the practicalities of the recording session.'
   translation: 我要感谢所有促成这篇访谈成行的人：感谢多和田将他的音乐带给世界，并如此坦诚地与像我一样的粉丝交流；感谢 Jonathan 架起跨越语言障碍的桥梁；也感谢多和田的工作团队协助安排录音环节的各项事务。
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/007.png
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/007.webp
   alt: 录音室欢快合影：左起为伸手指着多和田的 Dr. Pez、居中肩披橙衫头戴墨镜开怀大笑并揽住两人的多和田吏，以及右方戴着红白双色爆炸头假发张口欢笑的 Jonathan Parecki
   caption: 三位满面笑容的音乐人
 - original: You can follow Tawada on YouTube, X, and nanomusicpro.com.

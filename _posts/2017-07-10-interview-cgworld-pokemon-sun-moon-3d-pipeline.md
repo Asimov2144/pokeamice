@@ -23,7 +23,7 @@ source:
   source_type: web_interview
 source_url: https://cgworld.jp/feature/201707-cgw227GG-pokemon.html
 display_title: 《宝可梦 太阳·月亮》3D资产制作与高度三社协作体制
-hero_image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_prof.jpg
+hero_image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_prof.webp
 interviewee: 海野隆雄、大森滋、氏家淳子、畠祐贵、中广健吾、植松俊介
 categories:
 - developer-interviews
@@ -52,7 +52,7 @@ parallel_items:
   translation: "照片从右起：美术总监海野隆雄、总监大森滋（以上来自 GAME FREAK）；宝可梦角色美术总监氏家淳子、宝可梦动作顾问畠祐贵、角色建模美术师中广健吾、宝可梦 3D 建模主管植松俊介（以上来自 Creatures）。"
   type: note
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_prof.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_prof.webp
   alt: 受访开发者六人合影：从右起为海野隆雄、大森滋、氏家淳子、畠祐贵、中广健吾、植松俊介
   caption: 受访团队合影（从右起：海野隆雄、大森滋、氏家淳子、畠祐贵、中广健吾、植松俊介）
 - original: 『サン・ムーン』の特徴は3点ある。第1に世界観をより身近に感じてもらうために、バトル中で人物キャラクターとポケモンを同じ画面で表示させたことだ。これにより描画負荷の向上が予想されたため、従来のニンテンドー3DSで汎用的に使われている描画エンジンではなく、ゲームフリーク側で『サン・ムーン』に特化した内製ゲームエンジンを開発。10％の処理負荷削減が達成された。
@@ -67,7 +67,7 @@ parallel_items:
   translation: 发行：株式会社宝可梦｜开发：GAME FREAK｜销售：任天堂株式会社｜发售日：发售中｜售价：各 5,378 日元｜平台：任天堂3DS｜类型：RPG www.pokemon.co.jp/ex/sun_moon
   type: note
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_info.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_info.webp
   alt: 任天堂3DS《宝可梦 太阳》与《宝可梦 月亮》日版双版本包装封面
   caption: 任天堂3DS《宝可梦 太阳·月亮》双版本包装封面
 - type: heading
@@ -79,7 +79,7 @@ parallel_items:
 - original: 3社の分担で進むワークフロー
   translation: 三社分工推进的工作流程
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A01a.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A01a.webp
   alt: GAME FREAK、Creatures与宝可梦公司三社协作的新宝可梦3DCG游戏模型与参考模型并行制作流程图
   caption: 三社协作下的新宝可梦 3DCG 游戏模型与参考模型并行制作流程
 - original: 新規ポケモンの3DCGデータ制作フロー。はじめにゲームフリーク側でポケモンの公式イラストと設定資料、CG制作用の三面図が作成され、それを基に3社でミーティングを実施。その後3DCGのモデルとモーションがクリーチャーズで制作され、ゲームフリーク側とポケモン側とで監修が行われる。3DCGモデルにはレンダリング用途や他の作品のリファレンスとなるリファレンスモデルと、本作向けに用いられるゲームモデルがあり、今作ではポリゴン数、メッシュ構造、マテリアル構造、ジョイント数などで、両者の連携がより意識された。その後、クリーチャーズ内での最終チェックを経てゲームフリーク側に納品され、最終検収が行われる
@@ -91,11 +91,11 @@ parallel_items:
   alt: Creatures自主开发的任天堂3DS作品《名侦探皮卡丘～新组合诞生～》中名侦探皮卡丘3D渲染模型
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A01c.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A01c.webp
   alt: 名侦探皮卡丘3D模型网格线框与身体绑定控制器视图
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A01d.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A01d.webp
   alt: 名侦探皮卡丘面部表情绑定界面，展示网格拓扑及微笑、愤怒、悲伤、惊讶等表情控制滑块
   caption: ''
 - original: 『ポケットモンスター』シリーズ以外に、他のポケモン作品も数多く展開されている。画像はニンテンドー3DS『名探偵ピカチュウ～新コンビ誕生～』のもので、開発はクリーチャーズが担当。他にもアーケードゲーム『ポケモンガオーレ』、アプリゲーム『ポケモンGO』など、多様なプラットフォームで作品が登場しており、これらで使用される3DCGモデルもクリーチャーズが一手に手がけている
@@ -103,11 +103,11 @@ parallel_items:
 - original: ミスを減らして効率化を進める管理ツール
   translation: 减少失误并提升效率的管理工具
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02a.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02a.webp
   alt: “宝可梦管理DB”网页端交付数据列表，显示妙蛙花、小火龙、杰尼龟等宝可梦的检查与监修状态
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02b.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02b.webp
   alt: “宝可梦管理DB”自动检查详情界面，逐项校验模型文件、节点层级、网格面数、蒙皮权重、材质贴图与战斗动作
   caption: ''
 - original: クリーチャーズとゲームフリークとの間で監修用にやりとりされるデータ量は膨大なものとなる。そのため前作にひき続いて、納品用のデータチェックを効率化するためのデータベースが活用された
@@ -116,19 +116,19 @@ parallel_items:
   original: その上で本作では、内製ゲームエンジンの採用により、Windows上でモデルを確認できるビューアが実現。開発効率に大きく貢献したこの他、エフェクトなどの制作向けに、統合型わざエディタが制作されている
   translation: 在此基础上，本作凭借自研游戏引擎实现了可在 Windows 上预览模型的查看器，大幅提升了开发效率；此外，还面向特效等环节打造了集成型招式编辑器。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02c.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02c.webp
   alt: 基于自研引擎打造的Windows端PC模型查看器，展示索尔迦雷欧3D模型及动画播放、光照、材质与骨骼节点面板
   caption: ''
 - original: その上で本作では、内製ゲームエンジンの採用により、Windows上でモデルを確認できるビューアが実現。開発効率に大きく貢献した
   translation: 在此基础上，本作凭借自研游戏引擎实现了可在 Windows 上预览模型的查看器，大幅提升了开发效率。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02d.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02d.webp
   alt: 集成型招式编辑器SequenceEditor时间轴界面，集中编排宝可梦位移、动作、镜头、特效与3D音效轨
   caption: ''
 - original: この他、エフェクトなどの制作向けに、統合型わざエディタが制作されている
   translation: 此外，还面向特效等制作环节开发了集成型招式编辑器。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02e.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_A02e.webp
   alt: Creatures内部Redmine资产交付工单界面，以“小智的皮卡丘”交付工单#8385及子任务列表为例
   caption: ''
 - original: アセットデータの共有にはAlienbrainが使用され、アセット管理とワークフロー管理はクリーチャーズ側のRedmineで実施。他に2週に1回の定例会での進捗確認も行われた
@@ -148,31 +148,31 @@ parallel_items:
   alt: 索尔迦雷欧在任天堂3DS实机400×240分辨率下的低多边形游戏模型带轮廓线效果
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01b.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01b.webp
   alt: 索尔迦雷欧在Maya中制作的初始参考模型灰模着色视图
   caption: ''
 - original: ニンテンドー3DSの解像度は400×240で、実機上での表現はいわゆるローポリモデルとなるが【画像左】、リファレンスモデルの制作と監修が並行して進むため、複雑な制作工程が採られている。まず新規ポケモンのデザインが確定すると、ゲームフリークとクリーチャーズ側でポケモン立体化のミーティングが行われ、細部の形状や各々のポケモンがもつ特徴、発光や変形などのギミック、質感や動きのイメージが確認される。その後リファレンスモデルが作成され【画像右】、ゲームフリーク側の監修が行われる
   translation: 任天堂3DS的分辨率为 400×240，实机呈现的是所谓的低多边形模型【图左】；但由于参考模型的制作与监修需同步推进，整个流程采取了较为复杂的工序。新宝可梦设计敲定后，GAME FREAK 与 Creatures 会先召开立体化会议，确认细节造型、各自特征、发光或变形等机关，以及质感与动作印象；随后制作参考模型【图右】并交由 GAME FREAK 监修。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01c.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01c.webp
   alt: 索尔迦雷欧3D模型透视显示内部骨骼关节与蒙皮绑定结构
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01d.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01d.webp
   alt: 按游戏规格简化的索尔迦雷欧动作制作专用临时游戏模型
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01e.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01e.webp
   alt: 经过打磨与质感细化后的索尔迦雷欧最终版游戏模型
   caption: ''
 - original: 続いてスキニングを施し【画像上】、ゲームの仕様に合わせて簡易化させたモーション作成用ゲームモデルを作成【画像下左】、これをブラッシュアップさせてゲームモデルを完成させる【画像下右】
   translation: 接着进行蒙皮【图左】，再按游戏规格简化生成用于制作动作的临时游戏模型【图中】，最后加以打磨完善为正式游戏模型【图右】。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01f.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01f.webp
   alt: 经过细化的索尔迦雷欧参考模型场景内低模版本
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01g.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01g.webp
   alt: 用于细分曲面渲染的索尔迦雷欧参考模型场景内高模版本
   caption: ''
 - original: これと並行してリファレンスモデルをブラッシュアップさせたリファレンスモデルシーン内ローモデル【画像左】、このローモデルに調整を加えたサブディビジョンサーフェス用モデル（リファレンスモデルシーン内ハイモデル）【画像左】が制作される。なお、リファレンスモデルとゲームモデルでデータがフォークするとモーションなどの流用性が失われてしまうため、できるかぎり同期が可能になるように、本作では両者でジョイント・リグ構造の共通化やジョイントとメッシュの共通化などが、より意識されている。また必要に応じてモデルを同期する際に、リグとモデルのコネクションが自動的に再セットアップされる内製ツールが用意され、効率化が向上している
@@ -184,7 +184,7 @@ parallel_items:
   alt: 露奈雅拉展开双翼的3D模型完整拓扑线框图
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01i.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01i.webp
   alt: 露奈雅拉赋予材质贴图后的3D完成模型正面渲染图
   caption: ''
 - original: マッシブーンの例
@@ -194,7 +194,7 @@ parallel_items:
   alt: 究极异兽爆肌蚊的3D模型完整拓扑线框图
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01k.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_B01k.webp
   alt: 究极异兽爆肌蚊赋予材质与膨胀肌肉质感后的3D完成模型
   caption: ''
 - original: ポケモンのテクスチャ構成
@@ -277,7 +277,7 @@ parallel_items:
   original: 発光用コンスタントカラー2色をブレンドするための発光ギミック用マスクライン状に発光する部分のテクスチャとなる
   translation: 用于混合两种发光常量颜色的发光机关遮罩；用于线状发光部位的纹理贴图
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C01h.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C01h.webp
   alt: 索尔迦雷欧用于混合两种发光常量颜色的发光机关灰度遮罩贴图
   caption: ''
 - original: 発光用コンスタントカラー2色をブレンドするための発光ギミック用マスク
@@ -293,7 +293,7 @@ parallel_items:
 - original: パッケージを飾るもう1匹の伝説のポケモン、ルナアーラ。『サン・ムーン』というタイトルにあわせて、太陽の使者であるソルガレオに対し、「月の使者」としてデザインされたポケモンだ。最大の特徴は全身が角度や光の当たり方で異なるマジョーラカラーになっていることで、環境マップのフェッチにバイアステクスチャをもたせて表現している。また、発光マップはアニメーションが必要なので、マルチUVを使用している
   translation: 另一只登上封面的传说的宝可梦“露奈雅拉”，呼应《太阳·月亮》的标题，与太阳之使者索尔迦雷欧相对，被设计为“月亮之使者”。其最大特点是全身会随视角与受光角度呈现不同色调的变色龙幻彩效果，开发团队通过为环境贴图采样叠加偏置贴图来实现这一质感。此外，由于发光贴图需要动态动画，还采用了多套 UV。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C02a.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C02a.webp
   alt: 露奈雅拉在Maya视口中的幻彩变色翅膀完成模型效果
   caption: ''
 - type: image
@@ -339,7 +339,7 @@ parallel_items:
 - original: 中央の発光部分のマスク
   translation: 中央发光区域的遮罩
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C02h.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C02h.webp
   alt: 露奈雅拉双翼合拢呈满月状发光的专用替换变形模型
   caption: ''
 - original: もうひとつの特徴である円月状の変形はモデルの差し替えで対応している
@@ -349,7 +349,7 @@ parallel_items:
 - original: 『X・Y』で開発され、本作でも踏襲された独自のノーマルマップ作成フロー。実モデルからそのまま生成したノーマルマップでは細部の構造や歪みが出てしまい、イラストのような滑らかさが出ない。そのため本作ではローメッシュをスカルプトしてディテールを追加するのではなく、専用のモデルをゼロから作成して、そこから頂点の法線情報が転写されている
   translation: 在《X·Y》中开发并由本作沿用的独有法线贴图制作流程。直接从实机模型生成的法线贴图会显露细节结构与畸变，难以呈现插画般的平滑感。因此本作并非在低模上雕刻添加细节，而是从零制作专用模型，再从中传递顶点法线信息。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03a.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03a.webp
   alt: 智挥猩3D模型法线贴图修正前后对比：左为原始法线效果，右为平滑法线成品效果
   caption: ''
 - original: 完成図を見比べると、そのちがいがわかるだろう（左が元の法線マップ使用時、右が完成図）
@@ -358,13 +358,13 @@ parallel_items:
   original: 法線転送用に体のパーツごとに作成されたSourceメッシュ（青いワイヤーフレームが法線転送用のSourceメッシュ、黄色がモデルメッシュ） Sourceメッシュから分割を追加したモデルに法線を転送
   translation: 为法线传递按身体部位制作的 Source 网格（蓝线框为法线传递用 Source 网格，黄线框为模型网格）；将法线从 Source 网格传递至增加细分后的模型
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03b.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03b.webp
   alt: 智挥猩按身体部位拆分的法线传递专用Source网格（蓝色线框）与原始模型网格（黄色线框）
   caption: ''
 - original: 法線転送用に体のパーツごとに作成されたSourceメッシュ（青いワイヤーフレームが法線転送用のSourceメッシュ、黄色がモデルメッシュ）
   translation: 为法线传递按身体部位制作的 Source 网格（蓝线框为法线传递用 Source 网格，黄线框为模型网格）
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03c.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03c.webp
   alt: 智挥猩披风部位从蓝色Source网格向细分模型网格传递顶点法线向量的示意图
   caption: ''
 - original: Sourceメッシュから分割を追加したモデルに法線を転送
@@ -373,19 +373,19 @@ parallel_items:
   original: 修正前のノーマルテクスチャに対して、パーツごとにモデルからベイクしたノーマルテクスチャをレイヤーで重ね合わせマテリアルのカラーにノーマルマップを貼り、凹凸がなめらかになったノーマルマップ
   translation: 在修正前的法线贴图上，以图层叠加按部位烘焙出的法线贴图；将法线贴图赋予材质颜色通道预览，凹凸过渡已十分平滑
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03d.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03d.webp
   alt: 在Photoshop中将智挥猩各部位烘焙法线贴图按图层叠加到原法线贴图上的编辑界面
   caption: ''
 - original: 修正前のノーマルテクスチャに対して、パーツごとにモデルからベイクしたノーマルテクスチャをレイヤーで重ね合わせ
   translation: 在修正前的法线贴图上，以图层叠加按部位从模型烘焙出的法线贴图
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03e.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03e.webp
   alt: 智挥猩前后视图直接显示法线贴图颜色以检查曲面平滑过渡的预览效果
   caption: ''
 - original: マテリアルのカラーにノーマルマップを貼り、凹凸がなめらかになったノーマルマップ
   translation: 将法线贴图赋予材质颜色通道预览，凹凸过渡已变得平滑
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03f.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_C03f.webp
   alt: 智挥猩最终光照角度与明暗过渡对比效果
   caption: ''
 - original: 最後にライトの当たり具合を調整して完成となる
@@ -459,7 +459,7 @@ parallel_items:
   alt: 猫鼬探长四足奔跑动作序列帧（2/3）：身体舒展蓄力姿态
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_D03g.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_D03g.webp
   alt: 猫鼬探长四足奔跑动作序列帧（3/3）：落地缓冲与再次起跳姿态
   caption: ''
 - original: 走行時はピョンピョンといった感じで移動する。ヤングースの進化形で、名前の通りマングースなどの小動物の動きが参考にされている
@@ -519,11 +519,11 @@ parallel_items:
 - original: 本作では「ポケモンの世界観をより身近に感じてもらう」というコンセプトの下、主人公をはじめとしたキャラクターの頭身が上がり【画像左】、バトル中にも登場する。そのため必要なモーション数が急激に増加することになった。そこで新たにリグでアニメーションを扱うための専用フォーマットが作成され、データのライブラリ化を行うしくみを構築【画像右】
   translation: 本作秉持“让玩家更切身感受宝可梦世界观”的理念，提高了主角等人物的头身比【图左】，并让他们在对战中登场，导致所需动作数量急剧攀升。为此，团队新建了用于绑定动画处理的专用格式，构建起动画数据资源库化机制【图右】。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_E01c.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_E01c.webp
   alt: GAME FREAK人物扩展型绑定及GFRS控制面板界面，支持快速切换裙装、帽子与多种发型配件
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_E01d.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_E01d.webp
   alt: 自研角色动画自动生成工具界面，可按成人男、肌肉型、少女、幼儿等体型批量生成Maya场景与预设动作
   caption: ''
 - original: その上で社内専用の人物拡張型リグ【画像左】の構築や、内製のキャラクターアニメーション自動生成ツールを作成し【画像右】、自動化が図られている。キャラクターのモーション数や動きの方向性のちがいで詳細なタイプ分けが行われ、それに基づいたモーションプリセットを読み分け、必要なMayaのシーンデータを自動で構築・保存していくことで、アーティストが行う基礎データの作成やファイル管理コストを大幅に削減するしくみだ。タイプが異なるプリセットを読み込んでもリグが差分を吸収するしくみで、リグのセットアップもこの工程で自動的に行われる
@@ -547,7 +547,7 @@ parallel_items:
 - original: カラーテクスチャは色が乗っていない状態で作成【画像左】し、肌用・服用の各マスク範囲【画像右】に対応する部分に対して色を合成、結果を1枚のテクスチャとして生成するしくみだ
   translation: 颜色贴图先以无着色底稿制作【图左】，再针对肤色与服装各自的遮罩区域【图右】合成指定色彩，最终输出为单张贴图。
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_E01e.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_E01e.webp
   alt: 3DS端换装预览工具界面，实时展示蓝白条纹T恤染色变体及面数（1516）、顶点数（1060）与骨骼数（79）统计
   caption: ''
 - original: ビューア上では生成したバリエーションの確認もできる
@@ -563,7 +563,7 @@ parallel_items:
   alt: 在Flash软件中绘制并逐帧调整的烟尘特效单帧矢量素材
   caption: ''
 - type: image
-  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_E02c.jpg
+  image: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_E02c.webp
   alt: 在After Effects中将烟尘序列帧按网格排布并合成特效贴图的编辑界面
   caption: ''
 - type: image

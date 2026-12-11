@@ -19,7 +19,7 @@ interview_id: PKMN-1108
 organization: 株式会社宝可梦 / 公益财团法人日本童子军联盟
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/000.jpg
+hero_image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -44,7 +44,7 @@ topics:
 - 公益与支援
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/000.jpg
+  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/000.webp
   alt: 户外草地上一名头戴牛仔帽、身穿白T恤的小学生正低头仔细翻阅印有妙蛙种子、伦琴猫等图案的彩色活动手册“挑战任务吧！”
 - type: heading
   level: 2
@@ -59,7 +59,7 @@ parallel_items:
 - original: ボーイスカウトは、野外活動を通じて子どもたちの自主性や協調性を育む世界最大級の青少年運動です。 1907 年にイギリスで始まり、世界中にその輪が広がりました。現在は 170以上の国と地域で活動しています。
   translation: 童子军是通过野外活动培养孩子自主性与协作精神的全球最大规模青少年运动之一。它于1907年发源于英国并传遍世界，目前在170多个国家和地区开展活动。
 - type: image
-  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/001.jpg
+  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/001.webp
   alt: 阳光明媚的草坪上，一群头戴遮阳帽、手持黄色活动手册、背着水壶的孩子们在童子军指导员与家长陪伴下结伴前行，参与户外自然体验活动
 - original: 現実世界での野外活動と、ゲームという仮想世界で誕生したポケモン。一見すると対極のようにも見える両者初のコラボレーションは、アウトドア好きのポケモン社員の発案がきっかけでした。
   translation: "现实世界的野外活动，与诞生于游戏虚拟世界的宝可梦——这两者乍看宛如两极，它们的首次合作源于一位热爱户外运动的宝可梦员工的提议。"
@@ -82,12 +82,12 @@ parallel_items:
 - original: 「もっとも意識したポイントは、ポケモンの世界観と野外でできるリアルな体験をどう結びつけるかでした」と、ボーイスカウト担当者は振り返ります。
   translation: “我们最注重的，是如何将宝可梦的世界观与户外的真实体验联结起来。”童子军负责人如此回顾。
 - type: image
-  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/002.jpg
+  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/002.webp
   alt: 林荫下的户外活动现场：几名戴帽子的孩子在指导员协助下站在折叠桌前，用自制一次性筷子橡皮筋弹弓瞄准塑料瓶靶标进行射击任务
 - original: 「たとえば、輪ゴムと割り箸でスリングショットをつくった子どもたちが、羽根の矢を飛ばす やばねポケモン ジュナイパーと一緒に木の実を撃ち落とすミッションがあります。このように、ポケモンの特性と教育要素の融合を心がけました」。
   translation: “例如，有一项任务让孩子们用橡皮筋和一次性筷子制作弹弓，和能发射羽箭的箭羽宝可梦狙射树枭一起把树果击落。像这样，我们用心将宝可梦的特性与教育要素融为一体。”
 - type: image
-  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/003.jpg
+  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/003.webp
   alt: 活动手册“伙伴宝可梦们！”角色介绍图：从左至右分列六张卡片，依次展示甲贺忍蛙、伽勒尔小火马与幸福蛋、怪力、伦琴猫、妙蛙种子、狙射树枭的插画及各自特性说明
   caption: "成为任务伙伴的宝可梦们"
   caption_original: "ミッションのパートナーとなるポケモンたち"
@@ -98,7 +98,7 @@ parallel_items:
 - original: ボーイスカウトの活動拠点は全国に約 1,600 カ所。開催地によって、自然環境や使用できる道具が異なります。そのため進行のシナリオなども記載した「実施の手引き」を提供し、各地で実際にプログラムを提供するボーイスカウトの指導者がアレンジを加えながら実施する形式を採用しました。
   translation: 日本童子军在全国拥有约1600处活动据点，各地的自然环境与可用器材不尽相同。为此，项目方提供了载有流程剧本等内容的“实施指南”，由各地实际带队的童子军指导员因地制宜加以调整后开展。
 - type: image
-  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/004.jpg
+  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/004.webp
   alt: 葱郁林间空地的集体讲解场景：数十名身穿亮色T恤、手持活动手册的小学生围成半圆，聚精会神地聆听前方身着童子军制服的指导员布置任务
 - original: 「これまで各地でプログラムを実施して印象的だったのは、ポケモンの力です。ボーイスカウトのイベントでは普段からボーイスカウトに入っていない子どもたちの体験参加も歓迎していますが、『ボーイスカウト めざせ！ポケモントレーナー！』は通常イベントよりも格段に反応がよく、申し込み対応が追いつかないほどでした」。
   translation: “迄今在各地开展项目时，最令我印象深刻的就是宝可梦的号召力。童子军活动原本就欢迎非团员的孩子前来体验，而‘童子军 目标！宝可梦训练家！’的反响远超常规活动，报名人数多到我们几乎应接不暇。”
@@ -115,7 +115,7 @@ parallel_items:
 - original: 「崖の上のポケモンを助けることを想定したミッション、どうする？崖の上のポケモン では、自分たちが学んできたロープの技を使って 1 人ずつ投げて救出するチームもあれば、メンバー全員のロープを結んで助けようとするチームもありました。子どもの個性やチームごとのカラーが出てくるのは非常に面白いですね。」（ボーイスカウト担当者）
   translation: “在设想营救悬崖上宝可梦的任务‘怎么办？悬崖上的宝可梦’中，有的小组运用学过的绳结技巧，每人轮流抛绳施救；也有小组把全员的绳索连接在一起合力救援。孩子的个性与各小组的风格由此展露无遗，非常有意思。”（童子军负责人）
 - type: image
-  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/005.jpg
+  image: /assets/img/interviews/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/005.webp
   alt: 户外“悬崖上的宝可梦”绳索救援任务实拍：几名戴帽子的孩子在宽檐帽指导员看护下，向铺有树枝、模拟悬崖的高大树桩顶端抛出并拉紧白色绳索
 - original: 「一緒に困りごとを解決する」という 6 つのミッションを設定したのは、まさにこのような多様なアプローチがどんどん生まれることを狙ったものでした。
   translation: 设定“齐心解决难题”这6项任务，初衷正是为了激发这些各具特色的解决方式不断涌现。

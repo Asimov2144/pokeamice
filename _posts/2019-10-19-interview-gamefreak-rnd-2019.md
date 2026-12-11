@@ -45,7 +45,7 @@ recruit:
   date_basis: 同一网址的上一份快照（2017-03-29）还是 TA 篇，下一份（2019-10-19）已是这一篇；正文说研究开发部「设立第 3 年」（2015 年 4 月成立），推定写于 2017 年 4 月之后
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-rnd-2019/keyvisual.png
+  src: /assets/img/interviews/gamefreak-rnd-2019/keyvisual.webp
   alt: 访谈主视觉横幅：左为身穿灰色长袖衫的技术美术 Y.Y.，右为戴眼镜、身穿红色开衫的程序员 R.T.，下方标注“GAME FREAK，向技术开发发起挑战”
 - type: text
   original: '「“難しい”を解決し、“作りこみたい”を実現する」というスローガンのもと、設立3年目に突入した研究開発部。
@@ -66,7 +66,7 @@ parallel_items:
     開発後、テクニカルアーティストとして研究開発部に合流しました。'
   role: answer
   translation: 我是 2014 年入职的研究开发部技术美术 Y.Y.。我原本是角色建模师，在《宝可梦 太阳·月亮》开发结束后，作为技术美术加入了研究开发部。
-  avatar: /assets/img/interviews/gamefreak-rnd-2019/profile_01.png
+  avatar: /assets/img/interviews/gamefreak-rnd-2019/profile_01.webp
 - type: profile
   speaker: R.T.
   speaker_orig: R.T.
@@ -77,7 +77,7 @@ parallel_items:
     現在は環境・ツールチームのリーダーをしています。'
   role: answer
   translation: 我是 2016 年入职的研究开发部程序员 R.T.。自入职起便在研究开发部参与开发环境的搭建与完善，目前担任环境与工具团队的负责人。
-  avatar: /assets/img/interviews/gamefreak-rnd-2019/profile_02.png
+  avatar: /assets/img/interviews/gamefreak-rnd-2019/profile_02.webp
 - type: heading
   level: 2
   original: 「これがあればもっと良くなる」という提案ができる組織
@@ -130,7 +130,7 @@ parallel_items:
   role: answer
   translation: 另外，开发一线对画面表现的要求难度很高，如何回应这些需求正是施展本领之处，也让人颇有成就感。而且，亲手搭建的环境能助力打造风靡全球的游戏，这种喜悦在其他研究开发部想必很难体会到。
 - type: image
-  src: /assets/img/interviews/gamefreak-rnd-2019/photo_01.png
+  src: /assets/img/interviews/gamefreak-rnd-2019/photo_01.webp
   alt: 身穿红色开衫、戴眼镜的研究开发部程序员 R.T. 双手交叠置于桌前接受采访
 - type: heading
   level: 2
@@ -141,7 +141,7 @@ parallel_items:
   original: これから取り組みたいことは何ですか？
   translation: 今后想要着手推进哪些工作？
 - type: image
-  src: /assets/img/interviews/gamefreak-rnd-2019/photo_02.png
+  src: /assets/img/interviews/gamefreak-rnd-2019/photo_02.webp
   alt: 身穿灰色长袖衫的研究开发部技术美术 Y.Y. 坐在桌前双手托颔讲述开发构想
 - type: text
   speaker: Y.Y.
@@ -177,6 +177,6 @@ parallel_items:
 
     希望能引入多种技术，把“解决‘困难’，实现‘想要精心打磨’”这一口号不断推进下去。'
 - type: image
-  src: /assets/img/interviews/gamefreak-rnd-2019/photo_03.png
+  src: /assets/img/interviews/gamefreak-rnd-2019/photo_03.webp
   alt: 身穿红色开衫、戴眼镜的研究开发部程序员 R.T. 在访谈现场面带微笑
 ---

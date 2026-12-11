@@ -39,7 +39,7 @@ source_kind: official_interview
 interviewer: 株式会社宝可梦中心 招聘团队
 interviewee: T.K（宝可梦台湾总经理）、Y.H（宝可梦台湾）、Y.T（店铺开发室总监）、R.S（运营部主管）、S.S（Pokémon Singapore 总经理）
 organization: 株式会社ポケモンセンター / 株式会社ポケモン / 寶可夢（台灣）股份有限公司 / Pokémon Singapore Pte. Ltd.
-hero_image: /assets/img/interviews/pokemoncenter-04/img_mainC-iQ2HSs.jpg
+hero_image: /assets/img/interviews/pokemoncenter-04/img_mainC-iQ2HSs.webp
 source:
   title: ポケモンセンター海外への挑戦｜株式会社ポケモンセンター 採用サイト
   url: https://recruit.pokemon.co.jp/pokemoncenter/interview/04/
@@ -59,7 +59,7 @@ topics:
 - 人才招聘
 parallel_items:
 - type: image
-  image: /assets/img/interviews/pokemoncenter-04/img_mainC-iQ2HSs.jpg
+  image: /assets/img/interviews/pokemoncenter-04/img_mainC-iQ2HSs.webp
   caption: 参与宝可梦中心海外拓展项目的五位成员（左起：Y.H、T.K、S.S、R.S、Y.T）
   alt: 宝可梦中心海外拓展项目五位受访成员在木质办公区并排站立合影，左起为Y.H、T.K、S.S、R.S与Y.T
 - type: heading

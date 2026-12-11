@@ -44,12 +44,12 @@ workflow:
   translation: deepseek-chat
   proofreading: manual-verified
   published: draft
-hero_image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/002.jpg
+hero_image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/002.webp
 topics:
 - 海外媒体专访
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.webp
   alt: GAME FREAK 总监增田顺一接受采访时的肖像照
 - original: On 12th October budding Pokémon masters will be able to explore first-hand the beautiful polygonal 3D environments of the French-inspired region of Kalos, where trainers rush around on roller-skates and a giant Ryhorn snoozes outside your front door. We caught up with Pokémon X and Y's Director Junichi Masuda and Chief Designer Hironobu Yoshida to find out more about the development and features of the upcoming title.
   translation: 10月12日，满怀抱负的准宝可梦大师们将能亲身探索以法国为灵感打造的卡洛斯地区——在精美的多边形3D世界里，训练家们脚踩轮滑鞋四处穿梭，还有一只巨大的独角犀牛在你家门前打盹。我们采访了《宝可梦 X·Y》的总监增田顺一与首席设计师吉田宏信，深入打探这款即将发售的新作的开发幕后与特色内容。
@@ -66,7 +66,7 @@ parallel_items:
   speaker: 吉田宏信
   translation: 嗯……我喜欢青蛙，所以我每次都选呱呱泡蛙。（笑）
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/002.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/002.webp
   alt: 《宝可梦 X·Y》三只初始宝可梦哈力栗、火狐狸与呱呱泡蛙官方宣传图
 - original: We're big Froakie fans too! Sorry Chespin, no love for you here today. So, why did you decide to name this generation ‘X’ and ‘Y’? Do they hold any significance beyond the design of legendary Pokémon Xerneas and Yvetal?
   role: question
@@ -160,7 +160,7 @@ parallel_items:
   speaker: 吉田宏信
   translation: 从图形设计师的角度来说，我负责制作了《X·Y》里的宝可梦图鉴，所以这是我最喜欢的部分。这次进入3D时代后，真实的宝可梦3D模型会直接呈现在图鉴画面中，你可以自由旋转，从任意角度细细端详宝可梦。
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/004.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/004.webp
   alt: 《宝可梦 X·Y》游戏截图：男主角在密阿雷市街道上踩着轮滑鞋滑行，远处可见棱镜塔
 - original: Were there any extra features that you wanted to put in X & Y that didn’t quite make the final cut?
   role: question
@@ -204,7 +204,7 @@ parallel_items:
   hidden: true
   translation: 2013年9月20日，星期五
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/005.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/005.webp
   alt: GAME FREAK 首席设计师吉田宏信接受采访时的肖像照
 - original: Nintendo’s new 2DS console is launching on the same day as Pokémon X & Y, was this always planned?
   role: question
@@ -228,7 +228,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 宝可梦当然不存在于现实中，它们都源自我们的想象（笑），但我们希望创造出足够令人信服、仿佛真能存在于现实中的生物！附着在它身上的每一处元素都需要有理由。比如，这只宝可梦需要嘴巴吗？它吃东西吗？怎么呼吸？创作新宝可梦时，我们总会反复琢磨这些方方面面。
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/006.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/006.webp
   alt: 白红配色任天堂 2DS 掌机欧版包装盒官图
 - original: Speaking of new Pokémon, the new Fairy type is the first new Pokémon type addition since Pokémon Gold & Silver. Was it challenging creating and inserting a new type into the game?
   role: question
@@ -278,7 +278,7 @@ parallel_items:
   speaker: 增田顺一
   translation: 现在你可以借助宝可梦虚拟银行和宝可梦虚拟传送，将《宝可梦 黑·白》与《宝可梦 黑2·白2》中的宝可梦传送过来，宝可梦虚拟银行最多可存放3000只宝可梦。由于宝可梦虚拟银行与每台任天堂3DS主机绑定，只要把朋友的《宝可梦 X·Y》卡带插入你自己的任天堂3DS，就可以下载存放在你宝可梦虚拟银行里的宝可梦，并将其转移到朋友的《宝可梦 X·Y》中。宝可梦虚拟银行将于12月27日在欧洲上线，更多细节与机制我们会在日后另行公布。
 - type: image
-  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/008.jpg
+  image: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/008.webp
   alt: 2013年东京宝可梦游戏展（Pokémon Game Show）现场大屏幕播出的概念影像：路卡利欧与火焰鸡在城市街道中对峙
 - original: 'Fantastic, I''m sure fans will be pleased to hear that they can access their friend''s Pokémon Bank account easily for trading. One final question: we’ve spotted a certain video on the internet from an event in Japan showing a short clip of Lucario fighting Blaziken on a street scene, which looks suspiciously like Wii U graphics... Was this a teaser for a true Pokémon title for the Wii U?'
   role: question

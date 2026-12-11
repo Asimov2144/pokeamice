@@ -34,7 +34,7 @@ source:
   source_type: media_interview
 original_link: https://www.japandesign.ne.jp/interview/igp-arita/
 summary: 《宝可梦集换式卡牌游戏》公认插画师有田满弘受访，讲述从草图到上色的制作流程、通过日常写生提升表现力的方法，以及为卡牌留出余白、描绘野生宝可梦生态的创作思路，并分享与国内外粉丝交流的经历。
-hero_image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/001.jpg
+hero_image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/001.webp
 entities:
   people:
   - 有田满弘
@@ -73,7 +73,7 @@ parallel_items:
   speaker: 有田满弘
   translation: 创作环境因插画师而异，我在线稿阶段之前都是用铅笔在纸上绘制，上色时再将线稿扫描进电脑进行数码上色。
 - type: image
-  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/001.jpg
+  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/001.webp
   alt: 身穿深蓝色牛仔衬衫、戴眼镜的插画师有田满弘在访谈桌前开怀大笑，背景隐约可见卡比兽与皮卡丘毛绒玩偶
   caption: 接受采访的宝可梦集换式卡牌游戏公认插画师有田满弘
 - original: 有田満弘
@@ -89,7 +89,7 @@ parallel_items:
   speaker: 有田满弘
   translation: 为了提升表现力，我从很早以前就坚持把日常生活中映入眼帘的事物画成速写。无论是在街角、电车里还是出差途中，只要产生“想画下来！”的念头就会动笔。平时我基本在家工作，但近来因为出差、参加活动或外派驻场等外出移动的机会增多，画了不少速写。为了随时都能提笔画，我裤兜里总是装着画材和一本小速写本。
 - type: image
-  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/002.jpg
+  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/002.webp
   alt: 摊开的水彩速写本、便携金属盒装固体水彩颜料、蓝绿色自来水笔与数支绘图笔特写
 - original: 有田さんが普段使っている画材とスケッチブック
   translation: 有田先生平时使用的画材与速写本
@@ -130,7 +130,7 @@ parallel_items:
   speaker: 有田满弘
   translation: 卡牌下半部分会排布招式名和伤害数值等文字信息，因此画面无论加上文字还是去掉文字，都必须能独立成立。有时委托方还会提出“希望让宝可梦显得像是跃出画框外”的要求。遇到这种情况，我会一边思量让哪个部位、以何种方式探出画框能让整幅画更出彩，同时又便于辨认宝可梦的形象，一边作画。翻译成海外版时文字量往往会变多，所以我构图时也会把这一点考虑进去。
 - type: image
-  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/003.jpg
+  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/003.webp
   alt: 摊开的活页卡册特写，内页透明卡膜中收纳着皮卡丘&捷克罗姆GX、妙蛙花&雪拉比GX、耿鬼&谜拟丘GX等有田满弘绘制的宝可梦卡牌
 - original: 約80名の公認イラストレーターがいるなかで、オリジナリティを出すために工夫していることはありますか？
   role: question
@@ -145,7 +145,7 @@ parallel_items:
   speaker: 有田满弘
   translation: 此外，赋予宝可梦自身意志也很重要。比如小火龙的设定是尾巴上的火焰熄灭就会失去生命，但这只小火龙还很年幼，露出一副“这是什么呀？”的表情，满怀好奇地盯着尾巴上的火焰。我便是这样活用设定，来表现故事感与宝可梦的情感。
 - type: image
-  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/004.jpg
+  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/004.webp
   alt: 有田满弘绘制的初代日文版小火龙宝可梦卡牌（No.004），画面中小火龙正转头好奇地注视着自己尾巴尖的火焰
 - original: 不思議そうに炎を見ているヒトカゲのポケモンカード。1枚のカードに設定を活かしたストーリーを盛り込んでいる
   translation: 好奇地凝视着火焰的小火龙宝可梦卡牌。在单张卡牌中融入了活用设定的故事
@@ -174,7 +174,7 @@ parallel_items:
   speaker: 有田满弘
   translation: 还有一次也在国外，一个小朋友把卡牌背面朝上递给我。通常都是签在有插画的正面，所以我和他爸爸都问他：“签这边可以吗？”“正面还是背面？”结果他说“签背面就好”。原来他觉得正面签上名字的话，打牌时会挡视线，所以才让我签在背面（笑）。
 - type: image
-  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/005.jpg
+  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/005.webp
   alt: 有田满弘在访谈中身体前倾、伸出右手比划着讲述海外活动与粉丝交流的趣事
 - original: 広い世代の方が遊んでくれているのも、20年以上続いているポケモンカードゲームだからこそだと思います。海外でのイベントで、両親とその子どもの3人で来てくれて、「3人ともファンで、わざわざ列の最後に並んだ」と言われたことがありました。「最後だったら少し長く話ができるかなと思って」って。僕がイラストを描いたカードを大量に収めたバインダーを見せながら、嬉しそうに「あなたが描いたカードはほとんど持ってるんだ」と話してくれました。
   role: answer
@@ -205,7 +205,7 @@ parallel_items:
   speaker: 有田满弘
   translation: 最近推出了在同一张卡牌上描绘两只宝可梦的新风格卡牌“TAG TEAM”。听说这类卡牌是整套商品的门面担当，因此平时我都是用铅笔画好线稿再数码上色，但这次在进入上色之前，特意在铅笔画阶段就做了相当细致的刻画。我想向传统手绘技法靠拢，用铅笔扎扎实实地画出质感，让成品更具触感与肌理。
 - type: image
-  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/006.jpg
+  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/006.webp
   alt: 有田满弘在工作台前使用数位屏作画的背影，电脑显示器上正打开着《皮卡丘&捷克罗姆GX》TAG TEAM 卡牌插画细致排线的灰阶铅笔稿
 - original: コンテストへの応募を考えている人に向けて、メッセージをお願いします。
   role: question
@@ -220,6 +220,6 @@ parallel_items:
   speaker: 有田满弘
   translation: 《宝可梦集换式卡牌游戏》的魅力在于能欣赏到每位插画师的独特个性。我希望参赛者们能画出进一步拓展现有宝可梦卡牌世界的作品。与其一味画得工整漂亮，不如充分发挥只属于自己的表现力，带着“换成我来画，可以为宝可梦卡牌注入这样的新元素”的劲头去创作。不要把既有作品当成范本，大胆展现个性吧。当然，即便有新的公认插画师加入，我也会努力守好自己的位置，不轻易让贤的（笑）。
 - type: image
-  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/007.jpg
+  image: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/007.webp
   alt: 站在摆满文件夹的书架前，双手捧着摊开的宝可梦卡牌活页册微笑留影的有田满弘
 ---

@@ -42,7 +42,7 @@ topics:
 - 教育与科普
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/000.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/000.webp
   alt: 《宝可梦 Smile》官方主视觉图，标志周围绘有卡娜赫拉风格的小火龙、杰尼龟、妙蛙种子、伊布与皮卡丘
 - type: heading
   level: 2
@@ -57,7 +57,7 @@ parallel_items:
 - original: スマートフォンのカメラで歯みがきの様子を検知し、みがく箇所が順番に画面表示されるので、隅々までみがくことができます。上手にみがいてむし歯菌を倒すと画面にポケモンが現れ、捕まえることができます。
   translation: 应用会通过智能手机摄像头监测刷牙动作，并在屏幕上依次指示需要清洁的部位，帮助孩子将牙齿刷得干干净净。认真刷牙打倒蛀牙菌后，宝可梦便会出现在屏幕上供孩子收服。
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/001.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/001.webp
   alt: 一名幼童在洗手台前对着智能手机刷牙，母亲在旁微笑陪伴，画面中孩子肩头叠绘着一只皮卡丘
   caption: "可收集100只以上宝可梦，充满让人想长久游玩的要素"
   caption_original: "100匹以上のポケモンを集めることができるなど、長く遊びたくなる要素が満載"
@@ -74,7 +74,7 @@ parallel_items:
 - original: LITALICOはプログラミング、ポケモンはゲームのプランニングや開発チームのスタッフィングを担当しています。
   translation: 开发分工上，由LITALICO负责程序开发，株式会社宝可梦负责游戏策划与开发团队的人员组建。
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/002.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/002.webp
   alt: 三部手机并列展示《宝可梦 Smile》捕捉界面，卡娜赫拉绘制的小拉达、波波与胖丁分别出现在洁白牙齿上方
   caption: "卡娜赫拉绘制的宝可梦插画"
   caption_original: "カナヘイさんによるポケモンのイラスト"
@@ -93,7 +93,7 @@ parallel_items:
 - original: ゲームを「遊び」以外の領域に応用した本作。日々の生活の中でも、ポケモンと触れあってもらえたらうれしいです。
   translation: "本作将游戏拓展至“娱乐”以外的领域，如果能让大家在日常生活中也能与宝可梦相伴，我们将倍感欣喜。"
 - type: image
-  image: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/003.jpg
+  image: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/003.webp
   alt: 用户手持智能手机的特写，手机主屏幕上排列着《宝可梦 Smile》与日常应用图标
 - original: 本アプリは世界中で楽しむことができます。対応言語は日本語、英語、フランス語、イタリア語、ドイツ語、スペイン語、簡体字中国語、繁体字中国語、韓国語、インドネシア語、タイ語、ヒンディー語の12言語、世界150以上の国と地域で配信されています。
   translation: 本应用面向全球推出，支持日语、英语、法语、意大利语、德语、西班牙语、简体中文、繁体中文、韩语、印尼语、泰语、印地语共12种语言，已在全球150多个国家和地区上线。

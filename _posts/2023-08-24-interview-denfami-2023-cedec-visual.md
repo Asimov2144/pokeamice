@@ -33,7 +33,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://news.denfaminicogamer.jp/kikakuthetower/230824n
-hero_image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/001.jpg
+hero_image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/001.webp
 summary: 本文报道 CEDEC 2023 首日技术讲座，GAME FREAK 前泽圭一详解《宝可梦 朱·紫》的视觉表现机制，内容涵盖写实背景与风格化角色的融合、宝可梦质感与太晶化表现、主角妆容自定义与表情系统，以及帕底亚地区地形、水面与天空的制作流程。
 entities:
   people:
@@ -60,14 +60,14 @@ parallel_items:
 - original: 主人公として乗ることができる「ミライドン」「コライドン」に巨大で強力な「ヌシポケモン」、そしてピクニックなどで戯れることができる様々なポケモンたち。かれらのクールでキュートな姿に夢中になったトレーナーの数は計り知れない。
   translation: 可供主角骑乘的“密勒顿”与“故勒顿”、巨大而强悍的“宝主宝可梦”，以及在野餐时能一同嬉戏的众多宝可梦——被它们帅气又可爱的身姿吸引的训练家不计其数。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/001.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/001.webp
   alt: CEDEC 2023 讲座开场幻灯片：《宝可梦 朱·紫》游戏概览与双版本封面信息
 - original: 本セッションでは、生き生きとしたポケモンや個性豊かなキャラクター、そして彼らが生きる「パルデア地方」のビジュアルを「どのようなプロセスで実現しているのか」が徹底的に解説された。
   translation: 本场讲座深入解析了栩栩如生的宝可梦、个性鲜明的角色以及它们栖息的“帕底亚地区”的视觉效果，究竟是“通过怎样的流程实现的”。
 - original: それでは『ポケモンSV』のグラフィック表現の裏側を覗いてみよう。
   translation: 那么，就让我们一同探寻《朱·紫》图形表现背后的技术奥秘吧。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/002.png
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/002.webp
   alt: CEDEC 2023 讲师简介卡片：GAME FREAK 研发部 CG 技术实验室总监前泽圭一
 - type: heading
   level: 2
@@ -85,7 +85,7 @@ parallel_items:
 - original: このふたつの表現を併用し、双方が共存できる落としどころを探って制作が進められたという。
   translation: 开发过程中正是并行运用这两种表现，不断探寻双方能够和谐共存的平衡点。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/004.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/004.webp
   alt: 讲座幻灯片“外观概念”：以帕底亚野外画面说明“写实与风格化”方针及依轮廓调整质感的原则
 - original: また、質感においては基本リアル調で描写し、各々のシルエットに応じて適宜調整を施すという提案のもと制作が開始された。
   translation: 此外，在质感方面，团队以“基本按写实风格描绘，再根据各自轮廓剪影酌情调整”的方针启动了制作。
@@ -93,7 +93,7 @@ parallel_items:
   translation: 参与视觉开发的团队架构如下图所示，本场讲座的主讲人、株式会社 GAME FREAK 的前泽圭一担任 CG 技术实验室总监。
   note: 前泽圭一：GAME FREAK 研发部 CG 技术实验室（CG Technology Lab）总监，负责宝可梦系列图形渲染技术研发。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/005.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/005.webp
   alt: 讲座幻灯片“开发体制”：展示 CG 技术实验室与作品开发团队的岗位分工架构图
 - type: heading
   level: 2
@@ -117,7 +117,7 @@ parallel_items:
 - original: 下記画像のように4つGbufferに情報を区分しているという。
   translation: 据悉，这些信息如下图所示划分存储在 4 个 G-Buffer 中。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/007.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/007.webp
   alt: 讲座幻灯片“存入 G-Buffer”：图示 GBuffer0 至 GBuffer3 的 RGBA 通道数据分配方案
 - original: また、ライティングに関して使用可能としたライトは太陽光などを再現するディレクショナルライト、ポイントライトとスポットライトのほか写真や画像を光源として扱うIBL（イメージベースドライティング）を使用している。
   translation: 此外，光照方面除了用于模拟太阳光等的平行光、点光源与聚光灯外，还采用了将照片或图像作为环境光源处理的 IBL（基于图像的光照）。
@@ -125,10 +125,10 @@ parallel_items:
   image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/008.jpg
   alt: 讲座幻灯片“可用光源”：列出平行光、点光源、聚光灯与 IBL，并注明本作未采用 IrradianceVolume
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/009.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/009.webp
   alt: 讲座幻灯片“点光源”：以城镇夜晚灯火展示点光源的实际照明效果与范围可视化
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/010.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/010.webp
   alt: 讲座幻灯片“IBL”：说明为适应昼夜时间变化，DiffuseProbe 以灰度制作并另行叠加色调
 - original: これらを用いてライティングする際には基本的に鏡面反射BDRFをGGX、拡散反射BDRFをLambartに設定、半透明なモデルに関してはフォワードレンダリングを採用している。
   translation: 使用上述光源进行光照计算时，镜面反射 BRDF 基本设为 GGX，漫反射 BRDF 设为 Lambert，半透明模型则采用前向渲染。
@@ -144,7 +144,7 @@ parallel_items:
 - original: さらに、ポケモンが大きければ影が濃くなり、小さなものは影が淡くなるためパラメータを変更したり、厚みや密度が薄い部分は明るい値に設定したりといったパラメータの調整が実施され、自然な量感を生み出している。
   translation: 此外，团队还会根据宝可梦的体型调整参数——体型越大阴影越浓、体型越小阴影越淡——并将厚度或密度较薄的部位设为较亮数值，由此营造出自然的体量感。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/012.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/012.webp
   alt: 讲座幻灯片“SSS”：以飞天螳螂模型对比次表面散射开关效果，说明采用球面高斯近似计算避免 LUT 纹理开销
 - original: また、リアル調の世界と質感のなかでも愛らしいポケモンの「目」に関しては、目の末端のジョイントにポイントライトを仕込んでいる。これにより、カメラとキャラクターを動かすジョイントの角度に応じてハイライトが動く仕様となっている。
   translation: 此外，在写实风格的世界与质感中，为了保持宝可梦眼睛的可爱神采，团队在眼部末端的骨骼关节中内置了点光源，使眼部高光能够随相机与控制角色的关节夹角而动态移动。
@@ -162,7 +162,7 @@ parallel_items:
 - original: 光が物体の構造によってあたかも様々な色が存在するかのように見える「構造色」の表現においては、制御し辛いシミュレーションベースは採用しておらず、こちらはカメラと法線の角度を基に3色のグラデーションを付与するシンプルな機能で表現している。
   translation: 在表现光线因物体微观结构而呈现多彩变幻的“结构色”时，团队未采用难以控制的物理模拟方案，而是借助基于相机与法线夹角叠加三色渐变的简洁功能来实现。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/014.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/014.webp
   alt: 讲座幻灯片“结构色”：以虫甲圣模型说明放弃物理模拟、改用基于相机与法线夹角的三色渐变方案
 - original: また、ソウブレイズの頭部に見られるような揺らめく炎の表現は頂点アニメーションで実現している。ディスプレイスメントマップで頂点揺らがせ、頂点カラーを乗算することでどの部位が揺らぎ、どの部位が揺れないかを設定しているという。
   translation: 此外，像苍炎刃鬼头部那样摇曳的火焰效果是通过顶点动画实现的：先用置换贴图驱动顶点摆动，再乘以顶点色来控制哪些部位摇曳、哪些部位保持静止。
@@ -177,7 +177,7 @@ parallel_items:
 - original: なお、全体に上記の表現を適用すると見栄えの良くないケースも存在したため、宝石のような表現を適用しない部位を指定できるように開発をおこなったという。決してキラキラさせれば美しくなるわけではないのだ。
   translation: 此外，由于全身套用上述效果有时反而影响观感，团队在开发时特意加入了可指定不套用宝石效果的部位的功能——并非一味闪亮就一定好看。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/015.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/015.webp
   alt: 讲座幻灯片“太晶化（本体）”：以电肚蛙对比关闭与开启 EnableJewel 参数的效果，说明可指定不太晶化的网格
 - original: テラスタルジュエルに関しては、オブジェクトの半透明の表面と透明な裏面を制作し、ふたつのメッシュをドッキングすることで表現している。
   translation: 至于太晶宝石，则是制作物体的半透明表面与透明背面，将两层网格组合在一起来呈现。
@@ -189,12 +189,12 @@ parallel_items:
 - original: ここに置ける汚れの表現は戦闘によるダメージ汚れと雪汚れの2種類が作中にて描かれてる。これらは汚れのテクスチャ画像とマスク画像を用意し、これらをモデルのUV空間でレンダリングした後、元のモデルに重ねて投影するという「3Dペイント」のようなシステムで実現している。
   translation: 其中的污渍表现分为对战造成的战损污渍与积雪污渍两种。团队准备了污渍纹理与遮罩贴图，将其在模型的 UV 空间中渲染后再叠加投影回原模型，以类似“3D 绘画”的系统实现了这一效果。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/016.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/016.webp
   alt: 讲座幻灯片“污渍”：以皮卡丘模型展示战损污渍与积雪污渍两种涂覆表现
 - original: この方法は冒険している主人公の足元にも「泥汚れ」として活用される表現となっている。
   translation: 这一技术同样被应用到了冒险中主角脚部的“泥污”表现上。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/017.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/017.webp
   alt: 讲座幻灯片“污渍（泥污）”：展示主角在冒险过程中鞋袜与腿部沾染不同程度泥污的对比效果
 - type: heading
   level: 2
@@ -210,7 +210,7 @@ parallel_items:
 - original: Mayaのシーン上ではゲーム内でランタイムで制御できる顔全体に適用するラティスと、データ状で「顔全体のラティスの形状」を変化させるためのまぶたと口を制御する2つのラティスが用意されている。
   translation: 在 Maya 场景中，团队准备了一个可在游戏内运行时控制、作用于整张脸的主晶格，以及在数据层面用来驱动“全脸晶格形状”变化的眼睑控制晶格与嘴部控制晶格。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/019.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/019.webp
   alt: 讲座幻灯片“眼睑与嘴部自定义”：以主角面部晶格网格标注 makeup_all、makeup_eye 与 makeup_mouth 三层控制关系
 - original: さらに、開発中には耳や口の形状を変化させるラティスのパターンが用意され、それぞれのパターンのウェイト（変形値）をブレンド可能にし、それぞれの顔立ちにあわせて値を設定したものをプリセットとして定義している。
   translation: 此外，开发过程中还准备了改变耳朵与嘴部形状的晶格样式，让各样式的权重（变形值）可以自由混合，并针对不同五官特征设定对应数值定义为预设。
@@ -243,7 +243,7 @@ parallel_items:
 - original: 下記画像は開発の途中と製品版を比較するもので、終盤にかけた取組みによって可愛らしい主人公が実現したという。
   translation: 下图对比了开发中版本与正式版，正是凭借开发后期的持续打磨，才塑造出如今可爱的主角形象。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/023.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/023.webp
   alt: 讲座幻灯片“脸部与肌肤的打磨”：左右对比开发中版本与正式版主角及新叶喵的画面观感
 - original: ここにおいては勿論、モデルの形状のブラッシュアップや皮膚における過剰な赤みを和らげたり、陰影を滑らかにしたりと細かい調整も製品版のクオリティを作る要素のひとつになっている。
   translation: 在此过程中，打磨模型轮廓、柔化皮肤过度泛红以及令明暗过渡更平滑等细致微调，共同构筑了正式版的画面品质。
@@ -253,24 +253,24 @@ parallel_items:
 - original: 第一に、影の入り方を司るシェードの調整においては、頭の基点となるhead jointを原点とし、原点とメッシュの拡頂点を捉えた形状にスケールをかけることで、ラグビーボールのような形状の偽装法線を用意して調整している。
   translation: 首先在决定阴影分布的明暗调整中，团队以头部基点 head joint 为原点，结合原点与网格各顶点方向并施加缩放，构建出近似橄榄球形状的伪装法线来进行调控。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/025.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/025.webp
   alt: 讲座幻灯片“明暗着色（法线伪装）”：以主角与润水鸭图示伪装法线 N0 = normalize(P0 - O) 及基准点 O 绑定 head joint 的原理
 - original: さらに、偽装法線ともともとメッシュが持っている法線をブレンドすることで可愛らしいシェードが実現する。この際、ブレンドは顔とカメラの角度、そして「順光であるか逆光であるか」といった条件とパラメータで比率が変化する。
   translation: 进而将伪装法线与网格原有法线混合，便能呈现出柔和可爱的明暗效果。混合比例会依据脸部与相机的夹角以及“顺光或逆光”等条件和参数动态变化。
 - original: 下記画像の左側がモデルの法線で、右側が偽装法線となっており、丁度中間が製品版に近いことが伺えるだろう。
   translation: 下图最左侧为模型原始法线，最右侧为伪装法线，可以看出正中间的效果最接近正式版。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/026.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/026.webp
   alt: 讲座幻灯片“明暗着色（风格调整）”：横向排列五张主角面部渲染图，展示原始法线到伪装法线不同混合参数的变化
 - original: また、スぺキュラー（光が物体に入射した際に、光源自身が映り込んでできるハイライト）に関してはモデルのテイストとマッチしていなかったため、なめらかな光の表情を作れるように調整が施された。
   translation: 此外，镜面高光（光线入射物体表面时映出光源形成的高光）起初与角色画风不够协调，因此团队对其进行了调整，以呈现更柔和顺滑的光泽变化。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/027.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/027.webp
   alt: 讲座幻灯片“镜面高光调整（问题示例）”：以开发中主角手臂与肩部截图说明原始高光过于生硬、缺乏肌肤质感
 - original: 一見開発中の画像でも充分に成立しているように感じるが、製品版と比較すると調整後のビジュアルにおける反射光の方が「やわらかい肌」を感じさせる仕上がりになっているだろう。
   translation: 乍看之下开发中的画面似乎也已成型，但与正式版对比便能发现，调整后的高光反射更能传达出“柔和肌肤”的质感。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/028.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/028.webp
   alt: 讲座幻灯片“镜面高光调整（优化对比）”：以妮莫面部与肩部对比平滑校正 dot(normal, light) 前后的柔和肤质效果
 - type: heading
   level: 2
@@ -281,10 +281,10 @@ parallel_items:
 - original: まず、パルデア地方を形作るテレイン（大地）はMayaにてモデリングし、そのメッシュを基にHoudiniでディテールを追加する。そして、Houdiniから地形の座標ごとの高さを記録したHightMapや場所ごとの材質および草木を生やすマスクを出力する。
   translation: 首先，构成帕底亚地区的地形（大地）会在 Maya 中建模，再以此网格为基础在 Houdini 中增添细节，并从 Houdini 输出记录各地高度的高度图（HeightMap），以及用于区分地表材质和生长草木的遮罩（Mask）。
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/029.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/029.webp
   alt: 讲座幻灯片“大地的制作方法 1/3”：展示 Maya 基础地形网格及 Houdini 开启程序化侵蚀前后的地形细节对比
 - type: image
-  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/030.jpg
+  image: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/030.webp
   alt: 讲座幻灯片“大地的制作方法 2/3”：展示 Houdini 输出的帕底亚区域高度图与地表遮罩可视化图
 - original: そして、出力された大地に崖や岩などを上から設置することで制作されている。
   translation: 随后，再在生成的大地上方摆放悬崖与岩石等物体。

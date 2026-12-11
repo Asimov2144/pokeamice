@@ -60,7 +60,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/000.jpg
+  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/000.webp
   alt: 两名玩家分别手持 Nintendo Switch 与 Nintendo Switch 2 进行《Pokémon Champions》面对面对战，画面为沙奈朵对阵三首恶龙。
 - type: heading
   level: 2
@@ -77,7 +77,7 @@ parallel_items:
 - original: 「無限の組み合わせから思い思いのポケモンでチームをつくり、相手との駆け引きに挑む。**これは持論なんですが『対人戦でしか味わえない魅力』というものがあると思っています**。そんなポケモンバトルを未来永劫残したいと考え、この『Pokémon Champions』を開発しました」
   translation: “从无穷的组合中挑选心仪的宝可梦组队，向对手发起博弈挑战。**这是我的个人看法，我觉得其中蕴含着‘唯有玩家对战才能体会到的魅力’**。为了让宝可梦对战能够永远传承下去，我们开发了这部《Pokémon Champions》。”
 - type: image
-  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/001.jpg
+  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/001.webp
   alt: 《Pokémon Champions》双打对战竞技场画面，沙奈朵与路卡利欧对阵皮卡丘与超级喷火龙 Y。
 - original: ポケモンには、それぞれに独自の強みや役割があります。組み合わせ次第で、ポケモンバトルに無限の可能性が生まれる。この仕組みを後世まで残し、広げていく作品として『Pokémon Champions』が生まれたのです。
   translation: 每只宝可梦都拥有独特的强项与定位，随着搭配不同，宝可梦对战便能衍生出无限可能。为了将这套机制薪火相传并进一步推广，《Pokémon Champions》应运而生。
@@ -94,19 +94,19 @@ parallel_items:
 - original: スカウトで迎えたポケモンはプレイヤーが育成をしなくても、すぐに対戦できる状態。本作で初めてポケモンのゲームに触れる人でも、遊び始めたその日から対戦の舞台に立てるのです。
   translation: 通过招募入队的宝可梦无需玩家额外培育，直接处于可上场对战的状态。即便本作是第一次接触宝可梦游戏，上手当天也能站上对战舞台。
 - type: image
-  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/002.jpg
+  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/002.webp
   alt: 《Pokémon Champions》“招募”功能界面，展示即选即战的风妖精能力值、招式配置与“恶作剧之心”特性。
 - original: 「私もプレイヤーとして対戦していたときは、ポケモンの育成に膨大な時間を費やしてきました。本作では、育成の時間を短くし、その分対戦の試行錯誤に使ってほしいと考えています」（担当者）
   translation: “我自己作为玩家打对战时，也曾在培育宝可梦上投入过海量时间。在本作中，我们希望缩短培育耗时，让大家把精力花在对战本身的反复钻研与尝试上。”（负责人）
 - original: 初心者がポケモンバトルに参入しづらかった理由は、育成の難しさだけではありません。わざの効果やタイプ相性など、覚えることの多さもハードルとなっていました。**そのため本作では、対戦中にタイプの相性などのガイドを表示し、わざの効果を明確な数字で示すようにしています**。
   translation: 新手难以入局宝可梦对战，原因不只在于培育繁琐，招式效果与属性相克等需要记忆的庞杂信息同样构成障碍。**为此本作在对战界面直接显示属性相克等指引，并以清晰直观的数字标明招式效果**。
 - type: image
-  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/003.jpg
+  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/003.webp
   alt: Nintendo Switch 2 版《Pokémon Champions》招式选择画面，超级雷丘 X 对阵暴鲤龙，招式栏清晰标示属性相克指引。
 - original: これに加えてこだわったのが、1試合の短さです。スキマ時間でもサクッと遊べるように、1試合5分を目標に設計しました。バトルのテンポを損ねないよう、エフェクトはリッチさを保ちつつコンパクトにするなど、同時に見せ方も細かく調整しています。
   translation: 除此之外，团队还着力缩短单场对局时长，以 5 分钟一局为目标进行设计，让玩家在碎片时间也能畅快开打。为保证对战节奏流畅，招式特效在维持华丽质感的同时做到凝练利落，演出表现也经过了细致打磨。
 - type: image
-  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/004.jpg
+  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/004.webp
   alt: 《Pokémon Champions》战斗特效演示，沙奈朵在舞台中央向喷火龙施展华丽而凝练的招式演出。
 - type: heading
   level: 2
@@ -117,7 +117,7 @@ parallel_items:
 - original: 「これまでは、厳選して育成した“強いポケモン”を中心にバトルチームを組む人がほとんどでした。でも『Pokémon Champions』では、“ポケモンセンターのイベントでもらった”、“初めてつかまえた”といった、思い出のポケモンたちを対戦で活躍させることができます」
   translation: “过去大多数人组队都只围绕反复筛选、精心培育出的‘强力宝可梦’。而在《Pokémon Champions》里，像‘在宝可梦中心活动领到的’、‘生平第一只收服的’这些满载回忆的宝可梦，同样可以在对战舞台上大放异彩。”
 - type: image
-  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/005.jpg
+  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/005.webp
   alt: 《Pokémon HOME》与《Pokémon Champions》联动远征盒子界面，显示历代初始伙伴与可派遣远征的宝可梦列表。
 - original: ひとつのゲームの中だけで完結するのではなく、さまざまなシリーズで生まれた思い出がポケモンと一緒に行き来する。そんなつながりが、ポケモンの世界を広げています。
   translation: 体验不再局限于单一游戏之内，而是在不同系列作品中诞生的回忆随宝可梦一同穿梭往来。正是这份联结，让宝可梦的世界愈发宽广。
@@ -133,7 +133,7 @@ parallel_items:
   translation: ※决出宝可梦游戏、集换式卡牌、《Pokémon GO》与《宝可梦大集结》4 大项目日本冠军的官方赛事。
   byline: true
 - type: image
-  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/006.jpg
+  image: /assets/img/interviews/2026-08-21-corporate-topic-53-pokemon-champions-accessible-battles/006.webp
   alt: 宝可梦日本锦标赛 2026（PJCS 2026）第二天主舞台现场，全场观众注视大屏幕上的《Pokémon Champions》对战实况。
 - original: 2026年8月には、世界大会「ポケモンワールドチャンピオンシップス2026」がアメリカで開催され、『Pokémon Champions』で初めて世界一を決める戦いが行われます。
   translation: 2026 年 8 月，世界锦标赛“宝可梦世界锦标赛 2026”将在美国拉开帷幕，届时也将首次在《Pokémon Champions》中决出世界冠军。

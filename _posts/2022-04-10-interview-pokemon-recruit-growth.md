@@ -22,13 +22,13 @@ original_url: https://recruit.pokemon.co.jp/saiyo/interview/growth.html
 outlet: 株式会社ポケモン 採用情報 Special Interview
 interviewee: 林祐衣（应用事业部总监）、髙草真生（开发制作部经理）、的场昴树（Pokémon GO推进室经理）、寺田佑贵（平台战略部经理）、小岛彬（亚洲事业部经理）
 interviewer: 株式会社宝可梦 招聘专栏
-hero_image: /assets/img/interviews/2022-tpc-recruit-growth/growth_img.jpg
+hero_image: /assets/img/interviews/2022-tpc-recruit-growth/growth_img.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-growth/growth_img.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-growth/growth_img.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-growth/growth_img.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-growth/growth_img.webp
   alt: 株式会社宝可梦五位入职五年以上中坚员工拼图合影，从左至右依次为林祐衣、髙草真生、的场昴树、寺田佑贵与小岛彬
   caption: 株式会社宝可梦招聘特别专访《自那时起五年，我们的当下坐标》五位受访员工合影
 - type: heading
@@ -36,8 +36,8 @@ parallel_items:
   original: 参加メンバー プロフィール（入社5年目の中堅たち）
   translation: "参加成员简介（入职第5年的中坚员工）"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-growth/entry1.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-growth/entry1.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-growth/entry1.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-growth/entry1.webp
   alt: 林祐衣身穿米白色V领上衣微笑的圆形半身肖像照
   caption: 林祐衣（应用事业部总监）
 - type: text
@@ -45,8 +45,8 @@ parallel_items:
   original: 林 祐衣（はやし ゆい）：アプリ事業部ディレクター。新卒入社後、アプリ事業部に配属。営業企画部、中国事業部、Pokémon UNITE推進室を経て、現在はアプリ事業部に所属。
   translation: "林祐衣：应用事业部总监。应届入职后分配至应用事业部，历任营业企划部、中国事业部、《宝可梦大集结》推进室，现隶属应用事业部。"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-growth/entry2.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-growth/entry2.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-growth/entry2.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-growth/entry2.webp
   alt: 髙草真生身穿深灰色针织衫微笑的圆形半身肖像照
   caption: 髙草真生（开发制作部经理）
 - type: text
@@ -54,8 +54,8 @@ parallel_items:
   original: 髙草 真生（たかくさ まお）：開発プロデュース部マネジャー。新卒入社後、宣伝企画部に配属。Pokémon GO推進室を経て、現在は開発プロデュース部に所属し、ポケモン×アート推進室を兼務。
   translation: "髙草真生：开发制作部经理。应届入职后分配至宣传企划部，历任Pokémon GO推进室，现隶属开发制作部，并兼任宝可梦×艺术推进室。"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-growth/entry3.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-growth/entry3.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-growth/entry3.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-growth/entry3.webp
   alt: 的场昴树身穿深蓝色连帽外套微笑的圆形半身肖像照
   caption: 的场昴树（Pokémon GO推进室经理）
 - type: text
@@ -72,8 +72,8 @@ parallel_items:
   original: 寺田 佑貴（てらだ ゆうき）：プラットフォーム戦略部マネジャー。新卒入社後、Pokémon GO推進室に配属。商品部を経て、現在はプラットフォーム戦略部に所属し、経営企画部を兼務。
   translation: "寺田佑贵：平台战略部经理。应届入职后分配至Pokémon GO推进室，历任商品部，现隶属平台战略部，并兼任经营企划部。"
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-growth/entry5.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-growth/entry5.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-growth/entry5.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-growth/entry5.webp
   alt: 身穿白色连帽衫微笑的小岛彬圆形半身肖像照
   caption: 小岛彬（亚洲事业部经理）
 - type: text

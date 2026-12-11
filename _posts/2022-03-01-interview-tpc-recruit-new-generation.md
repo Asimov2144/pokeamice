@@ -19,22 +19,22 @@ source:
   url: https://recruit.pokemon.co.jp/saiyo/interview/newgeneration.html
   source_type: official_recruit
 interviewee: 伊藤、天天、查查、余、石黑、星、山口、赵
-hero_image: /assets/img/interviews/2022-tpc-recruit-new-generation/newgeneration_img.jpg
+hero_image: /assets/img/interviews/2022-tpc-recruit-new-generation/newgeneration_img.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-new-generation/newgeneration_img.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/newgeneration_img.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-new-generation/newgeneration_img.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/newgeneration_img.webp
   alt: 参与株式会社宝可梦2022年新人座谈会的八位应届入职员工拼图合影
   caption: 参与株式会社宝可梦新人座谈会的八位入职满一年应届员工
   speaker: null
 - type: image
-  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/001.jpg
+  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/001.webp
   alt: 座谈会新人受访者单人照（身穿酒红色高领内搭与深色西装外套的年轻男性员工微笑发言）
   pair: start
 - type: image
-  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/002.jpg
+  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/002.webp
   alt: 座谈会新人受访者单人照（身穿深蓝色粗针织高领毛衣的年轻男性员工面带笑容）
   pair: end
 - type: heading
@@ -90,16 +90,16 @@ parallel_items:
   translation: 我也很喜欢这种想法。不是利用现有的人气和影响力去获取短期利益，而是致力于创造不被时代洪流吞没的坚韧和长期持续的价值。这一点让我觉得很有魅力。
   role: answer
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img.webp
   alt: 新人座谈会现场，三名受访员工围坐在会议桌旁微笑交流
   speaker: null
 - type: image
-  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/003.jpg
+  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/003.webp
   alt: 座谈会新人受访者单人照（佩戴眼镜、身穿细条纹衬衫的年轻男性员工）
   pair: start
 - type: image
-  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/004.jpg
+  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/004.webp
   alt: 座谈会新人受访者单人照（留着黑色长发、身穿粉白条纹针织衫的年轻女性员工露齿微笑）
   pair: end
 - type: heading
@@ -152,16 +152,16 @@ parallel_items:
   translation: 我懂（笑）。为了让他人开心而做准备，就算辛苦，准备的过程中也会让人兴奋不已，不是吗？说的就是这个道理。
   role: answer
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img2.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img2.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img2.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img2.webp
   alt: 新人座谈会现场，两名员工在会议室内面对面交流
   speaker: null
 - type: image
-  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/005.jpg
+  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/005.webp
   alt: 座谈会新人受访者单人照（佩戴圆框眼镜、身穿灰色开衫的员工边做手势边交谈）
   pair: start
 - type: image
-  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/006.jpg
+  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/006.webp
   alt: 座谈会新人受访者单人照（身穿黑底紫色小熊图案针织衫的员工侧脸聆听）
   pair: end
 - type: heading
@@ -204,16 +204,16 @@ parallel_items:
   translation: 就是公司内部也常说的那个观点：“能否通过我们的企划和宣传，为宝可梦带来新的力量”。我主要负责企划和产品的监修，但现在不只是检查，还能提出如何进一步提升魅力的建议了。
   role: answer
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img3.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img3.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img3.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img3.webp
   alt: 新人座谈会现场，身穿酒红色高领衫的员工举手阐述观点，旁侧同事与屏幕中的远程成员共同参与讨论
   speaker: null
 - type: image
-  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/007.jpg
+  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/007.webp
   alt: 座谈会新人受访者单人照（留齐肩发、身穿深灰色套头衫的年轻女性员工微笑发言）
   pair: start
 - type: image
-  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/008.jpg
+  image: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/008.webp
   alt: 座谈会新人受访者单人照（身穿橄榄绿色外套内搭白色连帽衫的男性员工笑着比划手势）
   pair: end
 - type: heading
@@ -261,8 +261,8 @@ parallel_items:
   translation: 参加面试时，并非形式上的提问，而是被问了许多关于研究主题、擅长之事和喜欢之事的问题，让我切实感受到“这家公司会认真看待每一个人”。对于想要发挥自我个性的人来说，这是最棒的环境。
   role: answer
 - type: image
-  original: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img4.jpg
-  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img4.jpg
+  original: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img4.webp
+  translation: /assets/img/interviews/2022-tpc-recruit-new-generation/answer_img4.webp
   alt: 两间会议室通过视频屏幕连线的全景拼图，八位应届员工共同参与新人座谈会
   speaker: null
 original_lang: ja

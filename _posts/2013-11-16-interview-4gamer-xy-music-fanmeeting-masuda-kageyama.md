@@ -37,7 +37,7 @@ workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/001.jpg
+  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/001.webp
   alt: 宝可梦中心横滨店外聚集等候《宝可梦 X·Y》粉丝见面会入场的观众
   caption: 在宝可梦中心横滨举办的《宝可梦 X·Y》粉丝见面会盛况
 - original: 2013年10月12日に発売されたシリーズ最新作「ポケットモンスターX・Y」（以下，ポケモンX・Y）のファンミーティングが，神奈川県横浜市にあるポケモンセンターヨコハマにて開催された。
@@ -101,11 +101,11 @@ parallel_items:
   translation: "顺带一提，本作最先完成的曲目是道馆馆主对战曲，以凌厉的合成器演奏营造出对战中白热化的空间感。景山解说道，得益于 3DS 平台支持音频流式播放，许多全新表现手法得以实现，《宝可梦 X·Y》在音乐层面也迎来了突破性的进化。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/004.jpg
+  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/004.webp
   alt: 宝可梦中心横滨粉丝见面会现场全景，增田顺一与景山将太在舞台上向台下观众致意
   caption: 座无虚席的粉丝见面会现场，增田顺一与景山将太站在舞台上与粉丝热切互动
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/005.jpg
+  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/005.webp
   alt: 增田顺一在舞台上配合工作人员举起的布拉塔诺博士设定资料板进行解说
   caption: 增田顺一一边展示现场公开的布拉塔诺博士设定资料一边进行解说
 - type: heading
@@ -121,7 +121,7 @@ parallel_items:
   translation: "此前有部分玩家注意到布拉塔诺博士研究所的 BGM 与故事序盘播放的《卡洛斯的主题》似乎有所关联，增田现场揭晓：“正如大家所察觉的，这正是同一首曲子的改编版。”研究所 BGM 将《卡洛斯的主题》转调并改成了 5/4 拍的变拍子，正是为了让两者之间建立呼应。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/019.jpg
+  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/019.webp
   alt: 增田顺一与景山将太站在宝可梦中心横滨联谊大厅皮卡丘壁画前向现场粉丝挥手致意
   caption: 站在宝可梦中心横滨联谊大厅皮卡丘壁画前向台下粉丝热情挥手致意的增田顺一与景山将太
 - type: heading
@@ -150,15 +150,15 @@ parallel_items:
 - original: イベントの最後は，景山氏によるピアノアレンジの楽曲の生演奏と，増田氏，景山氏と来場者の記念撮影が行われた。集まったポケモンファンには思い出に残る楽しいイベントになったのではないだろうか。
   translation: "活动尾声，景山现场弹奏了乐曲的钢琴改编版，随后增田、景山与全场观众一同合影留念。对到场的宝可梦粉丝而言，这无疑是一场令人难忘的愉快盛会。"
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/006.jpg
+  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/006.webp
   alt: 工作人员举起供现场观众点选钢琴演奏曲目的7首候选曲目牌
   caption: 景山将太现场演奏的曲目由观众点选，最终披露了《密阿雷市》与《香薰市》的钢琴改编版
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/007.jpg
+  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/007.webp
   alt: 景山将太使用雅马哈 MOTIF8 合成器现场演奏，增田顺一在左侧静坐聆听
   caption: 景山将太全神贯注地演奏钢琴改编曲，一旁的增田顺一静坐聆听
 - type: image
-  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/008.jpg
+  image: /assets/img/interviews/2013-11-16-interview-4gamer-xy-music-fanmeeting-masuda-kageyama/008.webp
   alt: 增田顺一举起智能手机笑着拍摄正在键盘前演奏的景山将太
   caption: 增田顺一兴致勃勃地举起智能手机，拍下景山将太热情演奏的瞬间
 interviewee: 增田顺一、景山将太

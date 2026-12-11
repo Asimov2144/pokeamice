@@ -30,7 +30,7 @@ tags:
 - '宝可梦 红·绿'
 author: ファミ通.com 編集部
 interviewee: 石原恒和（株式会社宝可梦 代表董事社长 CEO / Creatures 创始人）、阵内弘之（Creatures 常务董事）
-hero_image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.jpg
+hero_image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.webp
 quote: “最初我也觉得‘让皮卡丘说人话不行吧’。内在是‘大叔’这个点子虽然显得很突兀，但我同时也从中看到了可能性。此后经过种种试验，终于诞生的便是《名侦探皮卡丘》。”
 workflow:
   proofreading: manual-verified
@@ -69,11 +69,11 @@ parallel_items:
   original: なお、 “おっさんピカチュウ”は深煎りの濃いコーヒーが好きで、コーヒー好きという設定は、“名探偵っぽさ”が理由らしい……！
   translation: 另外，“大叔皮卡丘”喜欢深烘焙的浓郁咖啡，据说爱喝咖啡这一设定是因为“有名侦探范儿”……！
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.webp
   alt: Creatures 办公室“高帽咖啡馆”吧台前的采访现场：左起石原恒和、大号名侦探皮卡丘毛绒玩偶、阵内弘之，以及吧台后手冲咖啡的小泽宗明
   caption: 在 Creatures 办公室还原的“高帽咖啡馆”吧台前接受采访的石原恒和（左）与阵内弘之（右），吧台后方手冲咖啡的为小泽宗明
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/002.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/002.webp
   alt: 吧台上的三只手制陶土咖啡杯特写，中央灰釉马克杯外壁刻有精灵球等宝可梦纹样
   caption: 石原社长亲手制作的咖啡杯
 - type: paragraph
@@ -197,10 +197,10 @@ parallel_items:
   translation: 结果来看，我认为它得到了许多玩家的接纳；而作为创作者，在设定逐渐敲定的过程中，我们自己也越来越喜欢这只皮卡丘了。
   role: answer
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/003.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/003.webp
   alt: 《名侦探皮卡丘 闪电回归》游戏画面：头戴侦探帽的皮卡丘在窗边端着一杯热咖啡
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/004.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/004.webp
   alt: 《名侦探皮卡丘 闪电回归》游戏画面：竹林庭院前的提姆与闭眼皱眉的名侦探皮卡丘
 - type: paragraph
   speaker: Fami通编辑部
@@ -277,7 +277,7 @@ parallel_items:
   translation: 首先，平台从任天堂 3DS 换成了 Nintendo Switch，画面表现力更加丰富；屏幕也从双屏变为单屏，UI 因此焕然一新。游戏系统方面，前作只能操作提姆，而本作新增了由玩家直接操作皮卡丘展开调查的环节。过去皮卡丘在提姆与宝可梦交谈时更像个翻译，但在本作中，大家可以欣赏到皮卡丘与宝可梦们直接对话的情景。
   role: answer
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/005.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/005.webp
   alt: 《名侦探皮卡丘 闪电回归》游戏画面：水边沙地上名侦探皮卡丘正与三只莲叶童子面对面交谈
 - type: paragraph
   speaker: Fami通编辑部
@@ -315,13 +315,13 @@ parallel_items:
   translation: 大家也会从“想让皮卡丘骑在这只宝可梦背上试试”，或是“皮卡丘自己大概也想骑上去吧”这样的视角来挑选呢。
   role: answer
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/006.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/006.webp
   alt: 《名侦探皮卡丘 闪电回归》游戏画面：名侦探皮卡丘骑在卡蒂狗背上在挂满画作的室内巡查
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/007.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/007.webp
   alt: 《名侦探皮卡丘 闪电回归》游戏画面：名侦探皮卡丘坐在达摩狒狒（伽勒尔的样子）头顶探索石制遗迹
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/008.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/008.webp
   alt: 《名侦探皮卡丘 闪电回归》游戏画面：名侦探皮卡丘抓紧伦琴猫的鬃毛在走廊中疾行
 - type: paragraph
   speaker: Fami通编辑部
@@ -344,7 +344,7 @@ parallel_items:
   translation: 打个比方，书籍就是一种可以随机翻阅的媒介。读推理小说时，也可以先翻到结局，再从头读起；即便时间不多，也能随手翻几页品味故事。我们正是想在游戏中实现同样的机制。为了让不同层面的玩家都能乐在其中，这是我们在冒险游戏上的一次尝试。
   role: answer
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/009.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/009.webp
   alt: 《名侦探皮卡丘 闪电回归》“先睹为快模式”界面截图：左侧为章节选择列表，右侧显示序章预览画面与剧情简介
   caption: ※通关序章后即可解锁“先睹为快模式” ※实际游戏画面中会显示全部章节
 - type: paragraph
@@ -373,7 +373,7 @@ parallel_items:
   translation: 首先，希望大家一边享受与电影截然不同的故事，一边亲眼见证它的结局。此外，包括会说话的皮卡丘毛绒玩偶在内，我们还推出了许多相关周边，如果大家能感兴趣我会很开心（笑）。商品开发团队也是受游戏启发、乐在其中地开发这些周边的，还请一并关注、收入囊中。
   role: answer
 - type: image
-  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/010.jpg
+  image: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/010.webp
   alt: 坐在“高帽咖啡馆”吧台前合影的石原恒和（左，手持名侦探皮卡丘毛绒玩偶）与阵内弘之（右，手持头顶皮卡丘的伽勒尔达摩狒狒毛绒玩偶）
   caption: 手持相关毛绒玩偶合影的石原恒和（左）与阵内弘之（右）
 entities:

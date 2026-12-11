@@ -30,7 +30,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/pokemoncard_product_planner_fy/
-hero_image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-pokepoke-product-planner/002.jpg
+hero_image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-pokepoke-product-planner/002.webp
 summary: Creatures 招聘网站 2026 年访谈，商品企划副经理 F.Y. 回顾从玩具厂商跳槽的经历，讲述在《宝可梦集换式卡牌游戏 Pocket》中通过商品企划、游戏设计与插画等多团队协作，向全世界传递宝可梦魅力的工作方式与未来目标。
 entities:
   people: []
@@ -59,7 +59,7 @@ parallel_items:
   speaker: F.Y.
   role: answer
 - type: image
-  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-pokepoke-product-planner/001.jpg
+  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-pokepoke-product-planner/001.webp
   alt: F.Y. 全身竖幅肖像：身穿深灰色宽松短袖T恤、同色长裤与灰色运动鞋，腋下夹着贴满贴纸的笔记本电脑，在明黄绿色摄影棚背景前迈步行走并转头面向镜头微笑
   caption: F.Y.｜宝可梦卡牌游戏开发 游戏设计团队 商品企划兼副经理（2021 年入职；所载职种与经历为采访当时信息）
 - original: F.Y.　ポケモンカードゲーム開発　ゲームデザインチーム　商品企画 / サブマネージャー 2021年入社
@@ -95,7 +95,7 @@ parallel_items:
   speaker: F.Y.
   role: answer
 - type: image
-  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-pokepoke-product-planner/002.jpg
+  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-pokepoke-product-planner/002.webp
   alt: F.Y. 横幅全身肖像：身穿深灰色短袖T恤与长裤，双手撑地盘腿坐在明黄绿色背景前灿烂微笑，身旁坐着一只呱呱泡蛙毛绒玩偶
   caption: 与呱呱泡蛙毛绒玩偶并坐合影的商品企划 F.Y.
 - type: heading
@@ -155,7 +155,7 @@ parallel_items:
   original: Holiday Schedule
   translation: 假日安排
 - type: image
-  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-pokepoke-product-planner/003.png
+  image: /assets/img/interviews/2026-02-15-interview-creatures-recruit-pokepoke-product-planner/003.webp
   alt: F.Y. 方形半身肖像：在明黄绿色背景前身穿深灰色短袖T恤，怀抱一只呱呱泡蛙毛绒玩偶面向镜头开怀大笑
   caption: 怀抱呱呱泡蛙毛绒玩偶的 F.Y.
 - original: 普段の休日は、映画鑑賞をすることが多いです。ゴールデンウィーク、お盆休暇、年末年始には海外旅行をしています。直近で、印象に残っている国はモンゴル。2週間ほどゲル（遊牧民のテント）にホームステイしました。

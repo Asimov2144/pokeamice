@@ -56,7 +56,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center/000.jpg
+  image: /assets/img/interviews/2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center/000.webp
   alt: 宝可梦中心“My PIKACHU”专区货架前，身着宝可梦中心制服的店员正在悉心整理满架表情与动作各不相同的皮卡丘毛绒玩偶，货架上方绿植背景牌写着“どんなピカチュウに出会えるかな？ My PIKACHU”。
 - type: heading
   level: 2
@@ -85,7 +85,7 @@ parallel_items:
 - original: 専用タグには、ニックネームや出会った日のほか、“わんぱく”、“たべるのがだいすき”といった**好みの性格や個性を印字することができます**。これによって、自分だけの1匹との思い出をつくれるのです。
   translation: 在专属吊牌上，除了昵称与相遇日期外，**还能印上“淘气”“喜欢吃东西”等自己中意的性格与个性**，让你与专属于自己的这一只皮卡丘共同铭刻珍贵回忆。
 - type: image
-  image: /assets/img/interviews/2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center/001.jpg
+  image: /assets/img/interviews/2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center/001.webp
   alt: 扣在皮卡丘玩偶挂环上的专属软木质感定制吊牌特写，印有相遇日期“23.4.22”、相遇地点“宝可梦中心涩谷（ポケモンセンターシブヤ）”、性格“天真（むじゃき）”及个性“喜欢恶作剧（イタズラがすき）”。
 - type: heading
   level: 2
@@ -98,7 +98,7 @@ parallel_items:
 - original: その後、一部のお店では、発売1週間も経たずに商品が完売となる店も出てしまいました。このように、十分に商品をお届けできていない状況になったため、チームはすぐさま再販売を決断。製造計画と販売方法を検討した第2期プロジェクトが進行し、ピカチュウたちは新たなパートナーのもとへ旅立っていきました。
   translation: 此后，部分门店甚至在发售不到一周内便告售罄。面对未能让更多顾客买到心仪商品的局面，团队火速决定追加再贩。经过对生产计划与销售方式的周密筹划，第 2 期项目顺利推进，一只只皮卡丘又接连踏上了奔赴新搭档身旁的旅程。
 - type: image
-  image: /assets/img/interviews/2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center/002.jpg
+  image: /assets/img/interviews/2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center/002.webp
   alt: 簇拥在一起的众多“My PIKACHU”毛绒玩偶特写，镜头正中是一只双眼弯成月牙、张嘴欢笑的皮卡丘。
 - original: どんなピカチュウと出会えるか――ワクワクしながら手に入れたぬいぐるみは、これからずっと冒険を共にしてくれることでしょう。
   translation: “会遇见一只怎样的皮卡丘呢？”怀着这份雀跃心情迎回家的毛绒玩偶，今后定会一直陪伴在你的冒险旅途之中。

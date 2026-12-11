@@ -94,7 +94,7 @@ parallel_items:
   translation: 因为这次挑战的新点子太多，需要向团队讲透的内容也随之暴增了吧。
   role: question
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/001.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/001.webp
   alt: 社长问《宝可梦 黑·白》第2章配图 1
 - speaker: 增田顺一
   original: そうです。
@@ -318,7 +318,7 @@ parallel_items:
   translation: 这道工序，或许也是让宝可梦始终保有“宝可梦味儿”的一大特色呢。
   role: question
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/006.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-2-brand-new-world/006.webp
   alt: 社长问《宝可梦 黑·白》第2章配图 4
 - speaker: 增田顺一
   original: そうなんだと思います。やっぱりひとつのイメージにまとまっていきますので。

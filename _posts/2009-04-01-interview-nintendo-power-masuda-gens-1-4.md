@@ -57,7 +57,7 @@ translator: Poke Amice Studio
 interviewee: 增田顺一、川内丸武史
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_001'
 - type: paragraph
   original: 'Interview: Masuda on Developing Gens 1-4 – Lava Cut Content'
@@ -75,7 +75,7 @@ parallel_items:
   original: I’ve added some of my own commentary to provide additional information and context — it’ll be clearly labeled so it’s clear who’s saying what. Okay, without further adieu, here’s the interview.
   translation: 我补充了一些个人评注以提供额外的背景信息，并做了明确标注，方便分辨是谁在说话。好了，闲话少说，下面进入访谈正篇。
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/003.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/003.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_003'
 - type: paragraph
   original: “How did you get your start working on video games?”
@@ -88,7 +88,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/004.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/004.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_004'
 - type: paragraph
   original: “My background is similar to Masuda’s. I’ve always loved games since I was little and I also started to go to arcades in high school. One big difference from Masuda is that he grew up in an inner-city area of Yokohama, but I grew up in the country side of Kyushu (including Fukuoka and Nagasaki prefectures). I never had a chance to meet any game developers, and I was about ready to give up and took another job that didn’t relate to game development. At that time, there was a convenient online message board called “PC Communication (PC Tsu-shin)”, where I got an opportunity to meet game developers. I saw a posting for a position, so I decided to apply for it as a last chance. I quit the job and moved out to Tokyo and eventually came to work for GAME FREAK, which wasn’t called GAME FREAK at the time. I was 24 years old.”
@@ -96,7 +96,7 @@ parallel_items:
   speaker: 川内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/005.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/005.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_005'
 - type: paragraph
   original: 'Dr Lava’s notes: Action-puzzler Mendel Palace was the first game Game Freak ever produced. It released under the title “Quinty” on the Famicom in 1989, then was localized as “Mendel Palace” when it released stateside on the NES one year later. At the time, Game Freak’s core developers were Satoshi Tajiri, the company’s founder; Ken Sugimori, who later became the Pokemon series’ art director; and Junichi Masuda, who composed and programmed for Gen 1, then became the series’ director.'
@@ -127,7 +127,7 @@ parallel_items:
   speaker: 川内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/007.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/007.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_007'
 - type: paragraph
   original: “How did you come to work on the original Pokemon games, and what was your first reaction when you learned of the Pokemon concepts?”
@@ -141,7 +141,7 @@ parallel_items:
   note: 田尻智是宝可梦的创始人，GAME FREAK社长。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/008.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/008.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_008'
 - type: paragraph
   original: “How did you approach creating music for the series? Did you find that composing for handheld systems was limiting or inspiring?”
@@ -156,7 +156,7 @@ parallel_items:
   note: 关都地区是宝可梦世界的第一片区域，以日本关东地区为原型。原文“three music scales and a sound effect”源自英文采访对Game Boy音源规格（3个旋律声道加1个噪声声道）的转译。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/009.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/009.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_009'
 - type: paragraph
   original: “What kinds of music do you enjoy listening to or performing, and have any music styles influenced your work on Pokemon?”
@@ -175,7 +175,7 @@ parallel_items:
   note: 川内丸武史是GAME FREAK的开发者，担任《宝可梦 白金》总监。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/010.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/010.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_010'
 - type: paragraph
   original: 'Masuda: “And I don’t really play any instruments. I played trombone in high school, but I gave up on piano. It was impossible (laughs). As for the style of music that inspires me, people have told me — and I think they’re right — that Stravinsky is my favorite classical music composer, and then Shostakovich, Hoist, and Ravel. I think some of the sound from these composers can be heard in my music, too. You might especially be able to hear Stravinsky and Hoist in the battle scenes. Adding beats or crashing sounds like Stravinsky and Hoist is difficult for video games, though you can still hear their influence in the rhythm.”'
@@ -184,7 +184,7 @@ parallel_items:
   note: 伊戈尔·斯特拉文斯基（Igor Stravinsky）是俄罗斯作曲家，代表作为《春之祭》；古斯塔夫·霍尔斯特（Gustav Holst，原文误作Hoist）是英国作曲家，以《行星组曲》闻名。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/011.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/011.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_011'
 - type: paragraph
   original: 'Dr Lava’s notes: Igor Stravinsky was a Russian composer most famous for “The Rite of Spring,” a piece of music so unnerving it caused a riot the first time it was performed, although details of the riot have been in dispute ever since. If you’re fan of classical music, I encourage you to listen to Stravinsky’s compositions — like Masuda said, you can hear its influence on Pokemon’s battle themes. If it wasn’t for Masuda’s love of Stravinsky — who performed and eventually died in New York — Gen 5’s Unova region might not have been based on New York… which would’ve made Unova and its Pokemon completely different. But that’s too long a story to cover here — but if you wanna hear it, check out this video I wrote about the history of Gen 5.'
@@ -193,7 +193,7 @@ parallel_items:
   note: Dr. Lava是宝可梦历史研究者，此处为他的背景评注。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/012.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/012.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_012'
 - type: paragraph
   original: “Mr Masuda, what was it like to move from music composer to director of Pokemon Diamond & Pokemon Pearl?”
@@ -206,7 +206,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/013.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/013.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_013'
 - type: paragraph
   original: “What do you feel is the main theme, or ‘spirit,’ of the Pokemon series, and how did you embody this in both your music compositions and as a director?”
@@ -220,7 +220,7 @@ parallel_items:
   note: 时拉比是幻之宝可梦，与森林及自然息息相关。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/014.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/014.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_014'
 - type: paragraph
   original: “When you first began work on Pokemon Diamond & Pokemon Pearl, what were your main goals? What do you think were the key elements to those games?”
@@ -235,7 +235,7 @@ parallel_items:
   note: 全球贸易站（GTS，Global Trade Station）是第四世代引入的功能，允许玩家通过互联网与世界各地的训练家交换宝可梦。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/015.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/015.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_015'
 - type: paragraph
   original: “As the series progresses, how do you manage to keep the games accessible to new users while also appealing to core Pokemon fans?”
@@ -248,7 +248,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/016.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/016.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_016'
 - type: paragraph
   original: 'Kawachimaru: “One of the key ideas that I value is the sense of ‘play control’ in the game. Through the game screens and game buttons, I pay attention to how I can feel that I’m doing something in the Pokemon world. It should be instinctive. It should show how easily you can get into the game. If you’re a huge Pokemon fan, you’ll be willing to get into the world more and more, so I think that’s where the hook is. So for example, when you stored your Pokemon in the PC in the Ruby & Sapphire versions, we wanted to make it so that you could literally pull out your Pokemon and store them in a box, thinking that it would help by visualizing your Pokemon being organized in a box.”'
@@ -261,7 +261,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/017.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/017.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_017'
 - type: paragraph
   original: “Thanks to the Wi-Fi capabilities introduced in Pokemon Diamond & Pokemon Pearl, an amazing community has sprung up around those games. Has anything surprised you with regards to how players use the online functionality?”
@@ -285,7 +285,7 @@ parallel_items:
   note: GTS（Global Trade Station，全球贸易站）是《宝可梦 钻石·珍珠》引入的Wi-Fi宝可梦交换系统，当时也设有可查看全球交换动态的配套网站。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/018.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/018.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_018'
 - type: paragraph
   original: 'Kawachimaru: “I think things are going in the direction I want them to.”'
@@ -303,7 +303,7 @@ parallel_items:
   speaker: 川内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/019.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/019.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_019'
 - type: paragraph
   original: “Do you ever have time to compete online yourself? If so, which Pokemon do you use?”
@@ -331,7 +331,7 @@ parallel_items:
   speaker: 川内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/020.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/020.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_020'
 - type: paragraph
   original: “Pokemon Platinum appears to add some significant new features. What new aspects of the game do you think are the most exciting?”
@@ -345,7 +345,7 @@ parallel_items:
   note: 对战开拓区（Battle Frontier）最早登场于《绿宝石》，在《白金》中回归并支持双人合作挑战。毁坏的世界（Distortion World）是《白金》新增的特殊空间，与骑拉帝纳密切相关。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/021.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/021.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_021'
 - type: paragraph
   original: “Are there new battle aspects to Pokemon Platinum that top competitive players should be sure to take note of?”
@@ -359,7 +359,7 @@ parallel_items:
   note: 对战塔（Battle Tower）是对战开拓区中的设施之一。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/022.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/022.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_022'
 - type: paragraph
   original: “Did you have the ideas for Pokemon Platinum in mind while working on Pokemon Diamond & Pokemon Pearl, or did they come about later?”
@@ -373,7 +373,7 @@ parallel_items:
   note: 骑拉帝纳（Giratina）是神奥地区传说的宝可梦，象征反物质；帝牙卢卡（Dialga）代表时间，帕路奇亚（Palkia）代表空间。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/023.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/023.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_023'
 - type: paragraph
   original: “I was not aware of any of that during the Diamond & Pearl’s development. Masuda told me about it when we started developing Platinum. So it was after Diamond & Pearl for me (laughs). I normally receive key terms from Masuda in the first stage of development, but there were many random terms like ‘antimatter’ and ‘e=mc2,’ ‘Reversed Mt. Fuji’ (‘Sakasa Fuji’) and so on. He explained that ‘Sakasa Fuji’ is the reflection of Mt Fuji on the lake, and it’s the antimatter world. It was challenging to put that concept into the game, so we did extensive research. I didn’t know what exactly ‘antimatter’ was either. I personally think I comprehend it well, but I wonder….
@@ -387,7 +387,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/024.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/024.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_024'
 - type: paragraph
   original: “With so many passionate fans to please with each new installment, does the development team feel a lot of pressure when working on new Pokemon titles?”
@@ -411,7 +411,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/025.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/025.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_025'
 - type: paragraph
   original: 'Doctor Lava’s notes: Masuda’s controversial strategy of focusing on attracting new fans at the expense of series veterans hasn’t earned him a lot of love in recent years. Dissatisfaction with Masuda’s directorship gradually increased over the generations, finally coming to a head in the Let’s Go Pikachu era. Many longtime fans weren’t happy that so many classic features were cut from Let’s Go — for example, the lack of a breeding mechanic. One month before the games’ release, Masuda addressed the controversy by saying: “I know that a lot of people and fans have spent a lot of time hatching eggs, they’ve hatched… a lot of eggs, but we want them to kind of discover new ways to enjoy Pokémon games, you know I’d be really sad to think that for them, Pokémon is hatching eggs, so with this one we’re trying to show them a different side of the game.” Fans slammed Masuda for his perceived condescension and being “out of touch” — that was the point when backlash reached its climax, and
@@ -421,7 +421,7 @@ parallel_items:
   note: Dr. Lava是宝可梦历史研究者，此处为其事后补充的背景评注。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/026.png
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/026.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_026'
 - type: paragraph
   original: “Do you have a favorite Pokemon?”
@@ -444,7 +444,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/027.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/027.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_027'
 - type: paragraph
   original: The idea of “the next Pikachu” obviously continued into future generations — Plusle, Minun, Pachirisu, Emolga, etc. Interestingly, Game Freak almost made White Pichu a special event Pokemon for HeartGold & SoulSilver, but ended up replacing it with Spiky-eared Pichu. You can read that full story here .
@@ -453,7 +453,7 @@ parallel_items:
   note: 此处提到的“White Pichu”原文只写作White Pichu，未作进一步说明。
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/028.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/028.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_028'
 - type: paragraph
   original: I like Bulbasaur. Before I started to work for GAME FREAK, I purchased Pokemon Green Version and I chose it as my starter. It was love at first sight. It’s four-legged and stubby. It’s the same for dogs. I like Corgis because of their stubby legs.
@@ -472,7 +472,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/029.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/029.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_029'
 - type: paragraph
   original: Why do you think that the Pokemon series continues to receive so much fan support and enthusiasm after more than a decade since its introduction?
@@ -490,7 +490,7 @@ parallel_items:
   speaker: 增田顺一
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/030.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/030.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_030'
 - type: paragraph
   original: In general terms, what do you think will be the key to ensuring that the Pokemon series continues to excite and engage its millions of fans for years to come?
@@ -526,7 +526,7 @@ parallel_items:
   speaker: 川内丸武史
   role: answer
 - type: image
-  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/032.jpg
+  image: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/032.webp
   alt: 'Nintendo power Interview: Masuda on Developing Gens 1-4_032'
 - type: heading
   level: 3

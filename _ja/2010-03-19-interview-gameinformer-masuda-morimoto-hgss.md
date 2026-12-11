@@ -37,7 +37,7 @@ speaker_zh:
   松島賢二: 松岛贤二
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.jpg
+  image: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.webp
 - type: header
   level: 3
   original: 'Exclusive Interview: Game Freak on Pokémon HeartGold & SoulSilver'

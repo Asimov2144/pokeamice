@@ -271,7 +271,7 @@ parallel_items:
 - original: ローテーションバトル
   translation: "轮盘对战"
 - type: image
-  image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/004.jpg
+  image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/004.webp
   alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - original: ３匹のポケモンを出すが、戦うのは１匹のみ。毎ターン戦わせるポケモンを選択することになる。
   translation: "一次派出3只宝可梦，但只有1只参战，每回合都要选择让哪只宝可梦出战。"
@@ -280,7 +280,7 @@ parallel_items:
 - original: トリプルバトル
   translation: 三打对战
 - type: image
-  image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/005.jpg
+  image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/005.webp
   alt: 《宝可梦 黑·白》周刊ASCII专访配图
 - original: 右端にいるポケモンは、向かって左端には攻撃できないなど、ポケモンの位置が重要となる。
   translation: "右端的宝可梦无法攻击对面左端等，宝可梦的站位变得十分关键。"
@@ -295,12 +295,12 @@ parallel_items:
 - original: ニンテンドーDS用ソフト
   translation: 任天堂DS用软件
 - type: image
-  image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/006.jpg
+  image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/006.webp
   alt: 《宝可梦 黑》包装盒封面
 - original: 『ポケットモンスター ブラック』
   translation: 《宝可梦 黑》
 - type: image
-  image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/007.jpg
+  image: /assets/img/interviews/2010-09-13-interview-weekly-ascii-masuda-bw-secrets/007.webp
   alt: 《宝可梦 白》包装盒封面
 - original: 『ポケットモンスター ホワイト』
   translation: 《宝可梦 白》

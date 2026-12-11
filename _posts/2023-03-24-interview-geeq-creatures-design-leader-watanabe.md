@@ -19,7 +19,7 @@ tags:
 - 渡边敦
 - 动作组
 - 名侦探皮卡丘
-hero_image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/007.jpg
+hero_image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/007.webp
 publication: IMAGICA GEEQ（原站 CMS 记录日期：2019-09-11）
 source_kind: media_interview
 interviewer: GEEQ
@@ -110,7 +110,7 @@ parallel_items:
   original: デザイナー人生を賭けられる会社。ポケモンの魅力と作る人が楽しめる環境がある。
   translation: 值得赌上设计师人生的公司：既有宝可梦的魅力，也有让创作者乐在其中的环境
 - type: image
-  image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/007.jpg
+  image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/007.webp
   alt: Creatures 设计负责人渡边敦站在公司入口处橙色墙面与 CREATURES 标志旁微笑合影
   caption: Creatures 公司入口处与设计负责人渡边敦。
 - original: 今回、モーションチームでデザインリーダーをされている渡辺 敦さんにお話をお伺いしました。
@@ -136,7 +136,7 @@ parallel_items:
   speaker: 渡边敦
   translation: 参与宝可梦游戏开发之前，我对工作的热情一度陷入低谷，正是这份工作让我重燃干劲。于是我萌生了从游戏开发根基参与其中的想法，抱着赌上设计师人生的决心表达了加入Creatures的意愿，并于2017年成为正式员工。顺带一提，我在宝可梦项目上一直负责建模，但由于本职是动作设计师，在Creatures隶属于动作团队。
 - type: image
-  image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/008.jpg
+  image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/008.webp
   alt: Creatures 动作团队设计负责人渡边敦在窗边接受专访时的半身照
   caption: 设计负责人 渡边敦（Atsushi Watanabe）
 - original: デザインリーダー 渡辺 敦（ワタナベ アツシ）氏
@@ -159,7 +159,7 @@ parallel_items:
   speaker: 渡边敦
   translation: Creatures开发的宝可梦游戏，会给宝可梦戴上侦探帽、让它用大叔的声音说话，以衍生作品独有的新视角传达宝可梦的魅力，这正是开发的乐趣所在。我认为，这离不开Creatures多年来对宝可梦的深刻理解与持续技术积累。
 - type: image
-  image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/009.jpg
+  image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/009.webp
   alt: 渡边敦在采访现场面向镜头开怀大笑的半身肖像照
   caption: 畅谈项目开发与团队氛围的渡边敦。
 - type: heading
@@ -183,7 +183,7 @@ parallel_items:
   speaker: 渡边敦
   translation: 作为项目负责人的具体工作，是把控参与游戏制作成员的进度与品质，确认整体能否按日程顺利推进。另一项管理职责则是支持动作团队成员，作为公司与成员之间的桥梁，就各类事务提供沟通咨询与协助。
 - type: image
-  image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/010.jpg
+  image: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/010.webp
   alt: Creatures 公司入口处的绿植布景，摆放着阿罗拉椰蛋树与呆呆兽模型
   caption: Creatures 公司入口处的绿植装饰与阿罗拉椰蛋树模型。
 - type: heading

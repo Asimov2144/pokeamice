@@ -19,7 +19,7 @@ interview_id: PKMN-1071
 organization: 株式会社宝可梦 / 丰田汽车株式会社（Toyota Motor Corporation）
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/000.jpg
+hero_image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -43,7 +43,7 @@ topics:
 - 线下活动
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/000.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/000.webp
   alt: 东京中城日比谷中庭展台上，一名笑容灿烂的女性骑坐在实寸大小、呈行驶模式（双轮造型）的紫色与蓝色“丰田密勒顿”未来移动载具上
 - type: heading
   level: 2
@@ -58,7 +58,7 @@ parallel_items:
 - original: そのなかでトヨタ技術会メンバーの目に止まったのが、ミライドンが描かれた1枚のアンケートシートでした。
   translation: 其中，一张绘有密勒顿的问卷吸引了丰田技术会成员的目光。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/001.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/001.webp
   alt: 一名小学生用彩色铅笔在问卷上绘制的密勒顿插画：画中密勒顿立于蓝天草地之间，右上方画有一颗红白精灵球
   caption: "一名小学生在问卷上绘制的密勒顿插画"
   caption_original: "ある小学生がアンケートに描いた、ミライドンのイラスト"
@@ -69,14 +69,14 @@ parallel_items:
 - original: こう話すトヨタ技術会のメンバーの多くは、子どもの頃にポケモンで遊んだ世代。アンケートシートを見て、当時の興奮がよみがえってきたそうです。
   translation: 说出这番话的丰田技术会成员大多是童年玩过宝可梦的一代。据说看到那张问卷时，当年的兴奋之情再次涌上心头。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/002.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/002.webp
   alt: 《宝可梦 紫》四格游戏截图拼图，展示主角骑乘密勒顿在帕底亚地区驰骋、展开能量翼滑翔与攀爬岩壁等不同移动姿态
   caption: "以四足行走的限制模式和宛如两轮摩托车的行驶模式在旅途舞台上驰骋的密勒顿"
   caption_original: "四足歩行するリミテッドモードや、二輪バイクのようなドライブモードで旅の舞台を走るミライドン"
 - original: 「ミライドンをつくりたい」そんな彼らの強い思いに私たちも共感しました。こうして両社はタッグを組み、大人の本気で子どもたちの夢を叶えるべく、「TOYOTA Engineering society MIRAIDON（以下、トヨタミライドン）」をめぐる前例のない挑戦が始まりました。
   translation: “想把密勒顿做出来”——我们也对他们这份强烈的念头深感共鸣。于是两家公司携手合作，为以大人的认真态度实现孩子们的梦想，围绕“TOYOTA Engineering society MIRAIDON（以下简称丰田密勒顿）”展开了一场没有先例的挑战。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/003.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/003.webp
   alt: 工程师电脑屏幕上的 3D CAD 设计软件界面，展示呈行驶模式、带有前后轮毂结构的丰田密勒顿三维数字模型
 - type: heading
   level: 2
@@ -87,7 +87,7 @@ parallel_items:
 - original: 当初は30人程度だったプロジェクトメンバーは、本気でものづくりをする楽しさと熱意が周囲にどんどん伝播し、最終的には300人規模にまで拡大しました。
   translation: 项目成员最初仅约 30 人，但全心投入制造的乐趣与热情不断感染周围，最终壮大至约 300 人的规模。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/004.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/004.webp
   alt: 制作车间内，佩戴白色安全帽的技术人员围在链条悬吊的丰田密勒顿金属四足内部骨架旁检查结构
 - original: トヨタミライドンを構成するのは、骨組みやモーターを仕込んだ内部構造と外装です。ミライドンのフォルムを維持しながら、内部構造を成立させられるよう、技術者たちは細心の注意を払いました。
   translation: 丰田密勒顿由内藏骨架与马达的内部结构以及外装两部分组成。为了在维持密勒顿造型的同时让内部结构切实可行，技术人员倾注了细致的考量。
@@ -100,14 +100,14 @@ parallel_items:
 - original: リミテッドモードからドライブモードへの変形でも、大きな困難にぶつかりました。ドライブモードでは、ミライドンは細く長い尻尾を丸めて後輪に変えます。しかし、タイヤとしてはどうしても細くなり、人の重量に耐えられません。
   translation: 从限制模式变形为行驶模式的过程，同样遭遇了巨大难题。行驶模式下，密勒顿会将细长的尾巴卷曲变为后轮，但作为轮胎却难免过细，难以承受人体重量。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/005.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/005.webp
   alt: 展示于室内的实寸大小丰田密勒顿“限制模式”实机，呈四足站立姿态，身后拖着细长的分节长尾
   caption: "限制模式"
   caption_original: "リミテッドモード"
 - original: 安全性を考えれば太く頑丈な尻尾にするしかないのですが、ミライドンらしいスマートなビジュアルもどうにか追求したい。折り合いをつけるために、トヨタ技術会と私たちは何度もすり合わせを行いました。
   translation: 出于安全考量，只能将尾巴做得粗壮结实，但我们也想竭力保留密勒顿特有的利落线条。为了找到平衡点，丰田技术会与我们反复沟通磨合。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/006.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/006.webp
   alt: 停放在“TOYOTA Engineering Society MIRAIDON PROJECT”展板前的丰田密勒顿“行驶模式”实机，喉部与尾部化为前后双轮形态
   caption: "行驶模式"
   caption_original: "ドライブモード"
@@ -116,14 +116,14 @@ parallel_items:
 - original: また、光の当たり方や背景で体色が変化して見えるゲームのように、トヨタミライドンも視点によって別の色に見える繊細な塗装を施しています。
   translation: 此外，正如游戏中其体色会随光线角度与背景环境产生变化一样，丰田密勒顿也施以细腻涂装，令不同视角下呈现出微妙的色彩差异。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/007.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/007.webp
   alt: 喷漆车间内，三名身穿白色防护服的技术人员正打着手电筒，俯身细致检查丰田密勒顿黄色外装部件的涂装色泽
 - original: どんな子どもが乗っても楽しめる乗り物にすることも、こだわったポイントのひとつです。
   translation: 让无论什么年龄的孩子乘骑都能乐在其中，同样是我们坚守的要点之一。
 - original: 一般的な車のように足元にアクセルやブレーキをつけても、小さな子どもは足が届きません。シンプルでわかりやすく操作でき、かつ遊び心のある方法で運転するにはどうしたらよいのか。その最適解として選ばれたのがNintendo Switchのコントローラーでした。これなら、遊び慣れたゲーム機と同じ感覚でミライドンを動かすことができます。
   translation: 若像普通汽车那样在脚下设置油门与刹车，年幼的孩子根本够不到。怎样才能兼顾简单易懂的操控与玩乐趣味？最终选出的最佳方案，是采用 Nintendo Switch 手柄。这样一来，孩子们便能以玩惯游戏机般的熟悉手感操控密勒顿。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/008.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/008.webp
   alt: 工作人员双手握持红黄配色的 Nintendo Switch Joy-Con 手柄，面向背景中失焦的丰田密勒顿进行操控演示
 - original: また、子どもたちが怪我をしないよう、パーツの造形やスピードの調整など、安全性にも配慮しました。
   translation: 此外，为避免孩子们受伤，团队在零件造型与行驶速度调控等安全细节上也做了周密考量。
@@ -136,21 +136,21 @@ parallel_items:
 - original: 体長約4メートル、高さ約2メートルとほぼ実寸大の迫力あるトヨタミライドン。このモデルを目の前にした子どもたちはもちろん、大人たちからも大きな歓声が巻き起こりました。
   translation: 体长约 4 米、高约 2 米，几近实物等大的丰田密勒顿极具气势。面对这台实机模型，不仅孩子们雀跃不已，大人们也爆发出阵阵欢呼。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/009.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/009.webp
   alt: 东京中城日比谷挑高中庭的竖幅全景照：高空垂挂着项目主题白色长幅吊旗，一层圆形展台上矗立着四足站立的丰田密勒顿
 - original: 初期からプロジェクトに携わった株式会社ポケモンのメンバーは、トヨタミライドンを現実に生み出せたことに喜びを感じたと振り返ります。
   translation: 自初期便投身项目的株式会社宝可梦成员回顾道，能将丰田密勒顿在现实中创造出来，令人由衷喜悦。
 - original: 「子どもたちはもちろん、技術を持った大人たちも刺激を受けるプロジェクトだったと思います。夢を夢で終わらせない、大人の本気や熱い想いが子どもたちに伝わっていくと嬉しいですね」と目を輝かせながら話してくれました。
   translation: “我觉得这是一个不仅令孩子、也让手握技术的大人们倍受鼓舞的项目。不让梦想止步于空想——如果大人的认真与热忱能够传递给孩子们，那就太好了。”他眼神发亮地说道。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/010.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/010.webp
   alt: 东京中城日比谷展台现场，五名身着印有项目徽章黑色队服的技术人员围在丰田密勒顿四周俯身检修与交流
 - original: プロジェクト始動から1年足らずを振り返り、特に印象的だったのは現場でトヨタミライドンを製作した技術者たちの顔つきでした。それは、トヨタミライドンを見た子どもたちの喜びや驚きに満ち溢れた表情と同じだったのです。
   translation: 回望项目启动以来不到一年的历程，最令人难忘的，是现场打造丰田密勒顿的技术人员们的神情——那与见到丰田密勒顿的孩子们洋溢着喜悦和惊叹的面庞如出一辙。
 - original: 大人になっても想像が未来をつくることを信じて、夢を夢で終わらせない技術を持った大人がいるということを教えてくれました。
   translation: 这告诉我们，即使长大成人，依然有怀抱“想象缔造未来”信念、并凭手中技术不让梦想止于梦想的大人存在。
 - type: image
-  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/011.jpg
+  image: /assets/img/interviews/2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility/011.webp
   alt: 四格纪实拼图：上方两格为佩戴护目镜与工作帽的丰田技术人员专注投入的神情，下方两格为坐在丰田密勒顿上的孩子们露出灿烂笑颜的画面
 - original: ポケモン公式YouTubeチャンネル「トヨタミライドンプロジェクト」始動！
   translation: 宝可梦官方 YouTube 频道《“丰田密勒顿项目”启动！》

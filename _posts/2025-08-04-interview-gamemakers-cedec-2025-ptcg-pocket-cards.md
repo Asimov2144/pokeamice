@@ -37,7 +37,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://gamemakers.jp/article/2025_08_04_113058/
-hero_image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/001.jpg
+hero_image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/001.webp
 summary: Creatures 与 DeNA 四位开发者在 CEDEC 2025 介绍《宝可梦集换式卡牌游戏 Pocket》的卡牌制作手法：涵盖从概念设计、实现到监修的格式开发流程，以钻石、星级、究极异兽与异色卡为例详解全息衍射、视差、3D 模型、大理石着色器、棱镜与反射镜球等数字表现，并分享基于 Houdini 的程序化资产自动生成工作流及面向运行时的离屏渲染姿态独立控制方案。
 entities:
   people:
@@ -62,7 +62,7 @@ parallel_items:
   translation: 登上本次演讲舞台的共有 4 位开发者：Creatures 美术开发部部长兼高级美术总监长屋悟，以及来自 DeNA 游戏服务事业本部开发运营统括部的第一技术部技术推进第一组视觉工程师兼技术美术半田佑马、同部图形工程师山本真史，和设计部创意第一组技术美术广田隆哉。
   note: DeNA 是日本移动游戏与互联网服务公司，与 Creatures、宝可梦公司共同开发本作。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/001.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/001.webp
   alt: CEDEC 2025 演讲现场舞台照：四位主讲人并排就座于讲台笔记本电脑前，自右向左依次为长屋悟、半田佑马、广田隆哉与山本真史
   caption: 自右向左依次为长屋悟、半田佑马、广田隆哉、山本真史
 - original: 右から順に、長屋 悟氏、半田佑馬氏、廣田隆哉氏、山本真史氏
@@ -77,7 +77,7 @@ parallel_items:
 - original: ポケモンカードゲームは、ゲームソフト『ポケットモンスター』シリーズの世界をテーマにしたトレーディングカードゲームです。これまでに日本や北米、欧州を中心に90以上の国・地域で発売されており、全世界出荷枚数は750億枚以上に達するとのこと（2025年3月末時点）。
   translation: 《宝可梦集换式卡牌游戏》是以《宝可梦》系列电子游戏的世界观为主题打造的集换式卡牌游戏。目前已在日本、北美、欧洲等 90 多个国家和地区发售，全球累计出货量超过 750 亿张（截至 2025 年 3 月底）。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/002.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/002.webp
   alt: 讲座幻灯片“什么是宝可梦卡牌游戏”：介绍自游戏软件延伸的实体卡牌发展概况，右侧配日版与国际版牌背实拍图
 - original: ヒットの要因は、対戦ゲームとしての楽しさとカードを集める楽しさを兼ね備えていること。
   translation: 其畅销的关键，在于兼顾了作为对战游戏的乐趣与收集卡牌的乐趣。
@@ -90,7 +90,7 @@ parallel_items:
 - original: 例えば、C（コモン）、U（アンコモン）、R（レア）、RR（ダブルレア）と、カードのレアリティが高くなるほど見た目のインパクトが増し、リッチな質感が施されています。
   translation: 例如从 C（普通）、U（非普通）、R（稀有）到 RR（双稀有），卡牌稀有度越高，视觉冲击力越强，质感也愈发华丽。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/003.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/003.webp
   alt: 讲座幻灯片“宝可梦卡牌游戏的概念”：并列展示 C（海地鼠）、U（麻花犬）、R（普隆隆姆）、RR（故勒顿 ex）四种基础稀有度实体卡
   caption: R 卡加入了全息加工；RR 卡的全息闪耀范围则进一步扩大。
 - original: Rにはホログラム加工を追加。RRでは、ホログラムの輝き範囲をRよりも増やしている
@@ -101,7 +101,7 @@ parallel_items:
 - original: SR（スーパーレア）は、オーバーナンバーの当たり感と図鑑的な役割をもたせるために、キャラクターの特性を理解しやすいポーズでイラストが描かれています。
   translation: SR（超级稀有）为了赋予超出基础编号范围的中奖感以及图鉴式的收藏定位，插画刻意选用易于看清角色特征的姿势进行绘制。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/004.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/004.webp
   alt: 讲座幻灯片“宝可梦卡牌游戏的概念”：并列展示 AR（红莲铠骑）及 SAR、SR、UR（均为故勒顿 ex）四种高稀有度实体卡
   caption: UR（究极稀有）属于最高级别的中奖卡，因此采用了突出璀璨闪耀感的印刷加工。
 - original: UR（ウルトラレア）は、最上級の当たりカードになるので、キラキラ感を重視した印刷加工が施されている
@@ -116,7 +116,7 @@ parallel_items:
 - original: 『ポケポケ』のカードは、デジタル表現を加えることができるのが紙のカードとの明確な違いとなります。しかし、開発にあたっては、紙のカードと同等の手ざわり感を持たせることを目指したといいます。
   translation: 《PTCG Pocket》卡牌与实体纸卡最鲜明的区别在于可以融入数字表现，但团队在开发之初仍立志赋予它媲美纸卡的实体触感。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/005.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/005.webp
   alt: 讲座幻灯片“Pokémon TCG Pocket 的概念”：以超梦 ex 正面与牌背示意在数字表现之外兼顾翻面与厚度等纸卡触感
 - original: 『ポケポケ』では、カードを裏返せる、厚みを持たせるなどの要素を持たせ、ポケモンカードの単なるデジタル版ではなく、独自の魅力がプラスされたカードを創り出すことを目指しました。
   translation: 《PTCG Pocket》加入了可翻看卡背、赋予卡片厚度等细节，目标并非把宝可梦卡牌简单数字化，而是打造出附带独特魅力的全新卡牌体验。
@@ -129,7 +129,7 @@ parallel_items:
 - original: 続いてテクニカルアーティストの半田氏より、デジタルカードである『ポケポケ』カードのフォーマット制作について、コンセプトとそれに基づく仕様を中心に解説が行われました。
   translation: 接着，技术美术半田围绕《PTCG Pocket》数字卡牌的格式制作，以设计理念及其衍生规格为核心展开了讲解。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/006.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/006.webp
   alt: 讲座幻灯片“本次介绍的卡牌格式一览”：上下两排陈列 ♢ 至 ♢♢♢♢、☆、☆☆、究极异兽与异色 1/2 共十款代表卡牌
   caption: 本次演讲介绍的卡牌格式一览：除基础稀有度外，还分享了究极异兽等特殊格式案例。
 - original: 本講演で紹介されたカードフォーマットの一覧。基本的なものに加えて、特殊な例としてウルトラビーストのフォーマットも紹介された
@@ -142,7 +142,7 @@ parallel_items:
 - original: そして最後に、ポケモンとクリーチャーズが監修を行なって完成となります。できあがったフォーマットはテンプレート化させて、カードセットの量産に利用します。
   translation: 最后经宝可梦公司与 Creatures 共同监修定稿。定型后的格式会沉淀为模板，用于后续卡包的大规模量产。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/007.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/007.webp
   alt: 讲座幻灯片“格式制作流程”：四步流程图展示 Creatures、DeNA 与宝可梦公司从概念设计、方案对齐、实现打磨到终审监修的分工
 - original: 本講演では、コンセプトデザインの制作と、その後の実装について、いくつかのフォーマットを例に解説が進められました。
   translation: 本次演讲选取了数种代表性格式，逐一解析从概念设计到技术实现的全过程。
@@ -153,7 +153,7 @@ parallel_items:
 - original: 紙のカードでは、このレアリティが基本のフォーマットとなります。ポケモンやゲームデザインそのものに新たな変化が起きたとしても、それらをポケモンカードゲームとして成立させるカードです。
   translation: 在实体纸卡中，这一稀有度是最基础的格式——无论宝可梦种类或玩法规则如何推陈出新，它都是支撑宝可梦卡牌游戏得以成立的基石。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/008.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/008.webp
   alt: 讲座幻灯片“格式的概念（♢ 与 ♢♢）”：以妙蛙种子与九尾卡面标注插画易看、属性清晰、宝可梦名与 HP 醒目、招式说明易读等要点
   caption: ♢ 与 ♢♢ 格式：卡牌右下角的说明文本可让玩家了解该宝可梦的信息，同时承担图鉴功能。
 - original: ♢と♢♢のフォーマット。カード右下の説明文によって、そのポケモンの情報が得られることで図鑑的な役割も満たしている
@@ -168,7 +168,7 @@ parallel_items:
 - original: 遊びやすいことがフォーマットデザインのコンセプトであり、先述したポケモンカードゲームのフォーマットは遊びやすさを考慮したデザインへとつながっています。
   translation: 这一格式以“易于游玩”为核心理念，前述实体宝可梦卡牌的布局规范，同样延伸为本作兼顾易用性的设计基础。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/009.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/009.webp
   alt: 讲座幻灯片“格式的实现要件（♢ 与 ♢♢）”：左侧列出属性易懂与插画易看等基本要求，右侧附妙蛙种子与九尾卡面示例
   caption: 格式的实现要件在于满足宝可梦卡牌基础格式的定位，确保“属性一目了然”“插画清晰易看”等基本条件。
 - original: フォーマットの実装要件は、ポケモンカードの基本フォーマットとして「タイプのわかりやすさ」、「イラストの見やすさ」などを満たすということになる
@@ -181,7 +181,7 @@ parallel_items:
 - original: カードの基礎となる3Dモデルは、厚みのある板形状にすることで、カードを傾けたときやひっくり返したときにかすかに側面が見えるようにデザインされています。
   translation: 作为卡牌基础的 3D 模型被做成带有厚度的板状结构，以便在倾斜或翻转卡牌时能隐约看见卡片侧面。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/010.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/010.webp
   alt: 讲座幻灯片“作为基础的 3D 模型”：左侧为妙蛙种子卡面，右侧展示带线框厚度的板状 3D 模型，标出倾斜时可见的纸卡边缘厚度
   caption: 通过为卡牌增加厚度，力求贴近实体纸卡拿在手中的真实触感。
 - original: カードに厚みを付けることで、紙のカードのような手ざわり感に近づけることを目指した
@@ -192,7 +192,7 @@ parallel_items:
   original: ゲームアセットとしてのフォーマット構成
   translation: 作为游戏资产的格式构成
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/011.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/011.webp
   alt: 讲座幻灯片“格式构成（♢ 与 ♢♢）”：四层斜向拆解图，由前向后依次为 UI、卡框、背景与妙蛙种子插画图层
   caption: 资产划分为“UI”“卡框”“背景”“插画”四类，以图层叠加合成的方式完成渲染。
 - original: 「UI」、「カード枠」、「背景」、そして「イラスト」という4種類でアセットを分けておき、レイヤー上に合成して描画している
@@ -215,7 +215,7 @@ parallel_items:
 - original: 基本的な部分は♢、♢♢と共通の設計ですが、チャレンジとなったのがカード枠とイラストに異なるホログラム処理を施したこと。
   translation: 基本架构沿袭 ♢ 与 ♢♢，但新的挑战在于要为卡框与插画分别施加不同的全息处理。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/012.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/012.webp
   alt: 讲座幻灯片“格式的概念（♢♢♢）”：对比实体卡仅用 1 种全息与《PTCG Pocket》在沙奈朵卡面叠加全息 A、全息 B 两种全息的设计
 - original: レアリティが♢♢♢よりも上位のカードには、デジタルの利点を積極的に採り入れていくことで、見た目のインパクトが大きくなっていくだろうと見立てを付けました。
   translation: 团队预判，从高于 ♢♢♢ 的稀有度开始积极融入数字表现优势，外观冲击力会随之增强。
@@ -224,7 +224,7 @@ parallel_items:
 - original: 最終的には全レアリティのバランスをとりながら決めていった部分ですが、こうした細かなこだわりが、各レアリティごとの価値を生み出す秘訣になっているそうです。
   translation: 这些虽然是在统筹所有稀有度平衡后才敲定的细节，但正是这份考究造就了每一档稀有度的独特价值。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/013.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/013.webp
   alt: 讲座幻灯片“格式的实现要件（♢♢♢）”：说明在兼顾属性与插画清晰度的同时，再现随倾斜自然变化的纸卡级全息反射，右附沙奈朵卡面
   caption: ♢♢♢ 格式的实现要件：在延续 ♢、♢♢ 属性易懂与插画清晰的基础上，再现媲美实体纸卡的全息质感。
 - original: ♢♢♢フォーマットの実装要件。先に紹介した♢、♢♢と同様にタイプの分かりやすさ、イラストの見やすさを実現しつつ、紙のカードと遜色のないホログラムを再現すること
@@ -237,7 +237,7 @@ parallel_items:
 - original: ♢、♢♢と違い、2種類のホログラムがカード枠とイラストに加わっています。
   translation: 与 ♢、♢♢ 不同，卡框与插画上分别加入了两种全息效果。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/014.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/014.webp
   alt: 讲座幻灯片“格式构成（♢♢♢）”：五层斜向拆解图展示 UI、卡框全息 A、背景、插画全息 B 与沙奈朵插画的叠加结构
 - original: イラストにかかるホログラムBは、レイヤー構造を採ったことで、差し替えが簡単になっています。そこで、いくつかのホログラムパターンをテンプレート化しておき、イラストに合っているものを選ぶ（実機上で差し替える）というフローが組まれました。
   translation: 由于覆盖插画的全息 B 采用了独立图层结构，替换十分便捷。团队借此将多种全息图案做成模板，建立了按插画气质挑选并在实机上替换的制作流程。
@@ -250,12 +250,12 @@ parallel_items:
 - original: さらにその結果に対して、グラデーションテクスチャで色を付けることで、プリズム効果を表現しています。
   translation: 随后用渐变贴图为灰度结果着色，从而呈现出棱镜般的炫彩效果。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/015.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/015.webp
   alt: 讲座幻灯片“全息表现（着色器原理）”：以等式示意相位贴图生成的黑白衍射反射叠加彩色渐变贴图，合成彩虹全息效果
 - original: イラストに重なるホログラムBに対しては、マスクで強度を調整することによって、イラスト中のポケモンの視認性を両立させています。
   translation: 针对叠加在插画上的全息 B，团队通过遮罩调节全息强度，以兼顾画面中宝可梦的清晰辨识度。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/016.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/016.webp
   alt: 讲座幻灯片“全息表现（遮罩调节）”：左侧展示带遮罩的全息图层叠加，右侧呈现沙奈朵 ♢♢♢ 成品卡面全息效果
   caption: 设计目标是让卡牌正面朝向时全息覆盖全卡，同时无论朝哪个角度倾斜，色调与亮度的观感都保持均衡。
 - original: カードが正面を向いた状態ではカード全体にホログラムが入るようにしつつ、どの角度に傾けても色味や強さの印象がバランス良くなることを目指した
@@ -272,7 +272,7 @@ parallel_items:
 - original: ☆は可愛らしいポケモンを描く機会も多いので、カード枠のデザインは柔らかい印象に見えるものにしました。一方、☆☆は強いロジックが入るカードのため、スマートな印象に見えるカード枠のデザインを採用しています。
   translation: ☆ 卡常描绘可爱的宝可梦，因此卡框采用偏柔和的视觉设计；而 ☆☆ 卡往往承载强力对战机制，卡框设计则更偏利落干练。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/017.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/017.webp
   alt: 讲座幻灯片“格式的概念（☆ 与 ☆☆）”：说明以自然生态与高辨识度为核心理念，右侧附伊布 ☆ 与火焰鸟 ex ☆☆ 全图卡牌
   caption: 格式的实现要件在于“全息加工必须服务于衬托主角插画”，让看到卡牌的玩家第一时间被插画本身的魅力吸引。
 - original: フォーマットの実装要件は、「ホログラムの加工表現は、主役のイラストを引き立てるもの」。カードを見た人が真っ先にイラストの魅力に目を奪われるものにすることだ
@@ -281,7 +281,7 @@ parallel_items:
 - original: ☆☆の実装については、カード枠とイラストに対して異なるホログラム処理が施されています。
   translation: 在 ☆☆ 的实现中，卡框与插画同样分别施加了不同的全息处理。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/018.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/018.webp
   alt: 讲座幻灯片“格式构成（☆☆ 全图）”：四层斜向拆解图展示火焰鸟 ex 的 UI、卡框全息 A、插画全息 B 与全尺寸插画图层
   caption: ☆☆ 的格式构成：插画扩展为全卡尺寸。
 - original: ☆☆のフォーマット構成。イラストはフルサイズになっている
@@ -292,11 +292,11 @@ parallel_items:
 - original: シェーダー処理によって、カードが正面を向いているときほどマスクが強くかかるようにすることで、真っ先に主役となるイラストに目を向かせるというコンセプトを成り立たせています。
   translation: 借助着色器处理，卡牌越朝向正面，遮罩压制越强，借此落实“让视线第一时间聚焦主角插画”的设计理念。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/019.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/019.webp
   alt: 讲座幻灯片“正面朝向时施加遮罩以突出插画”：等式展示彩虹全息叠加中央深黑遮罩后仅留边缘微弱全息的合成示意
   pair: start
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/020.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/020.webp
   alt: 讲座幻灯片“火焰鸟 ex ☆☆ 实机效果”：展示正面视角下中央遮罩压低全息、主插画清晰突出且边框保留炫彩光泽的卡面
   pair: end
   caption: 正面观看时，全息 B 的遮罩强度较高，主角插画清晰鲜明；倾斜卡牌后全卡绽放全息光泽，凸显高稀有度的华丽质感。
@@ -312,7 +312,7 @@ parallel_items:
 - original: バトルの緊迫した瞬間を描き出すべく、カードのフレームから飛び出してくるような勢いのあるポージング、鮮やかな技のエフェクト表現、バトルの状況に応じてポケモンたちが見せる表情、さらには存在感が増すような派手で特徴的なホログラム柄が意識的に採り入れられています。
   translation: 为了定格战斗中扣人心弦的瞬间，团队有意识地融入了仿佛要冲出卡框的动感姿势、鲜明夺目的招式特效、贴合战局的宝可梦神情，以及增强存在感的华丽全息花纹。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/021.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/021.webp
   alt: 讲座幻灯片“格式的概念（♢♢♢♢）”：以皮卡丘 ex 卡面四周标出跃出卡框的动感姿势、招式特效、对战表情与醒目全息图案
   caption: ♢♢♢♢ 格式的核心理念，在于从整张卡面出发，鲜明而有力地展现宝可梦的力量、魄力与激战张力。
 - original: カード全体としてポケモンの持つ強さや迫力、激しさを鮮烈かつ印象的に演出することを目指すのが♢♢♢♢フォーマットのコンセプト
@@ -321,11 +321,11 @@ parallel_items:
 - original: そんな♢♢♢♢フォーマットの要件は、デジタルならではの視差効果によって、より立体的かつ迫力ある演出を実現する複数のホログラムパターンを効果的に組み合わせつつ、カード全体としてポケモンの持つ強さや迫力をより鮮やかに表現することでした。
   translation: 由此衍生的 ♢♢♢♢ 实现要件是：活用数字媒介特有的视差效果，组合多种全息图案打造更立体、更有魄力的演出，同时让整张卡牌更鲜明地传递宝可梦的强大气势。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/022.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/022.webp
   alt: 讲座幻灯片“格式的实现要件（♢♢♢♢）”：列举数字视差立体演出与多重全息图案组合要件，右侧附皮卡丘 ex 卡面示例
   pair: start
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/023.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/023.webp
   alt: 讲座幻灯片“格式构成（♢♢♢♢）”：七层斜向拆解图依次展示 UI、前景特效、3D 皮卡丘模型、后景特效、卡框、背景与视差背景插画
   pair: end
 - original: これまで紹介されたカードとは違い、エフェクトやポケモンの3Dモデル、示唆がある背景イラストのレイヤーを加えることで立体的な見え方を作り出し、コンセプトである迫力やバトル感を演出するための構成となっています。
@@ -334,7 +334,7 @@ parallel_items:
 - original: 背景イラストは、カードを傾けたときに奥行きがあるかのような見え方になっています。これはシェーダーによって、カメラ方向やカードの角度を基にテクスチャUVをずらし、仮想的に奥行きを表現しています。
   translation: 倾斜卡牌时，背景插画会呈现富有纵深的视觉效果。这是通过着色器根据相机方向与卡牌倾角偏移贴图 UV，虚拟构建出的深度感。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/024.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/024.webp
   alt: 讲座幻灯片“背景插画（视差着色器）”：左侧说明利用视差着色器偏移贴图 UV 营造虚拟纵深，右侧为皮卡丘 ex 放射状电光背景
   caption: 着色器方面复用了多种通用格式模块。
 - original: シェーダーには、汎用的なフォーマットを複数利用している
@@ -344,14 +344,14 @@ parallel_items:
   translation: 宝可梦的 3D 模型借助 Houdini 制作，从原始插画生成网格、UV 映射乃至贴图素材导出均在 Houdini 中完成。
   note: Houdini 是 SideFX 推出的三维程序化建模与视觉特效软件。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/025.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/025.webp
   alt: 讲座幻灯片“3D 模型的制作”：箭头示意将 Photoshop 中的皮卡丘插画导入 Houdini 自动生成 3D 网格模型的管线流程
 - original: 3Dモデルは、カードのイラスト枠から飛び出すような表現に仕上げられています。
   translation: 3D 模型被设计成仿佛要破框而出的立体效果。
 - original: 描画する際にステンシル機能を活用することで、3Dモデルが部分的にカード枠で隠れるようになっています。
   translation: 渲染时活用模板缓冲（Stencil）功能，让 3D 模型的局部自然被卡框遮挡。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/026.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/026.webp
   alt: 讲座幻灯片“跃出卡框的 3D 模型”：以绿红标签对比皮卡丘 ex 隐藏在插画框后方的左爪与尾尖，以及突出于卡框前方的头部与右肢
   caption: 如图所示，皮卡丘的尾尖与左手被渲染在插画框后方。团队在 Houdini 中为 3D 模型的不同多边形指定多种材质，借此设定模型与插画框的前后遮挡关系。
 - original: 図の場合、ピカチュウの尻尾の先端や左手がイラスト枠の奧側に隠れるように描画。Houdini上で3Dモデルのポリゴンに対して複数のマテリアルを使い分けることで、イラストワークとの前後関係を設定している
@@ -360,7 +360,7 @@ parallel_items:
 - original: ♢♢♢♢フォーマットのホログラムは、背景、カード枠、ex/exルールのUI、ポケモンの目の部分に施されています。これらのホログラムの鮮やかさによっても、♢♢♢♢コンセプトであるポケモンの強さや迫力が表現されています。
   translation: ♢♢♢♢ 格式在背景、卡框、ex / ex 规则 UI 以及宝可梦双眼四处都加入了全息效果，以绚丽的层次感衬托宝可梦的强大与魄力。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/027.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/027.webp
   alt: 讲座幻灯片“多重全息图案（♢♢♢♢）”：围绕皮卡丘 ex 卡面标注背景、卡框、眼部闪光与 ex 规则 UI 四处全息区域
 - original: カードを傾けると、カード全体で立体的な視差が感じられるのと同時に、さまざまなホログラムの反射が見えるようにデザイン。ポケモンの目がキラッと光ることで、生命感も演出されています。
   translation: 倾斜卡牌时，不仅整张卡呈现立体视差，还能看到多重全息反射；宝可梦双眼随之闪光，更添几分鲜活生命感。
@@ -371,7 +371,7 @@ parallel_items:
 - original: フルイラストを採用した☆☆（星2）カードのフォーマットは、♢♢♢♢と同様に視差効果を取り入れつつ、それ以上に特別感や獲得したときの当たり感を高めたものとなっています。
   translation: 采用全图插画的 ☆☆（2 星）格式在沿用 ♢♢♢♢ 视差效果的基础上，进一步强化了特别感与抽中时的中奖喜悦。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/028.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/028.webp
   alt: 讲座幻灯片“格式的概念（☆☆ 3D 全图）”：说明在视差之外强化中奖感与图鉴式细看体验，右侧附超梦 ex ☆☆ 全图卡面
 - original: 全面にイラストが描かれたフルイラストでありながらも、ポケモンの姿形をじっくりと確認したくなるという時間的な要素も大切なコンセプトとなっています。
   translation: 尽管整张卡面都铺满插画，但“让人忍不住细细端详宝可梦身姿形态”这一图鉴式要素同样是核心理念之一。
@@ -389,7 +389,7 @@ parallel_items:
 - original: ホログラム処理は、「カード枠」、「ポケモン」「背景イラスト」の3ヶ所。
   translation: 全息处理分布在“卡框”“宝可梦”“背景插画”三处。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/029.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/029.webp
   alt: 讲座幻灯片“格式构成（☆☆ 3D 全图）”：七层斜向拆解图展示超梦 ex 的 UI、前景特效、卡框全息、宝可梦全息、后景特效、插画全息与背景
   caption: 卡框全息铺满细密花纹，呈现更显华贵的视觉效果。
 - original: カード枠のホログラムには細かいパターンを敷き詰めて、より豪華な印象に
@@ -398,7 +398,7 @@ parallel_items:
 - original: ☆☆カードもポケモンは3Dモデルで表現。ただし、フルイラストの3Dモデルでは、ポケモン全体にホログラムを入れた、アウトライン表現が施されています。
   translation: ☆☆ 卡牌中的宝可梦同样以 3D 模型呈现；不过全图 3D 模型不仅为宝可梦整体加入了全息效果，还施加了轮廓描边表现。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/030.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/030.webp
   alt: 讲座幻灯片“3D 模型（☆☆ 轮廓与全息）”：左右分别解析超梦 3D 模型的金色金属遮罩轮廓线与倾斜时触发的宝可梦全息反射
 - original: ホログラムはカードを傾けているときにだけ反射するように処理。カードが正面を向いているときはポケモンの特徴をしっかりと見せつつ、傾けたときにレアリティの高さがさらに伝わることが目指されました。
   translation: 全息被设定为仅在倾斜卡牌时触发反射，力求正面观看时清晰呈现宝可梦特征，倾斜时则进一步传递高稀有度的奢华感。
@@ -413,7 +413,7 @@ parallel_items:
 - original: ウルトラビーストのキャラクター性として、不穏さや禍々しい雰囲気を表現。ただし、手に入れたい、コレクションしたいと感じられるカードとしても成り立たせることを目指しフォーマットが固められました。
   translation: 设计既要传达究极异兽不安、诡异的角色气质，也要保证它仍是一张令人渴望入手收藏的卡牌，最终由此敲定了卡面格式。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/031.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/031.webp
   alt: 讲座幻灯片“格式的概念（究极异兽 ☆☆）”：说明兼顾诡异氛围与收藏欲望的定位，附究极异兽类别栏与爆肌蚊 ex ☆☆ 卡面
 - original: 『ポケポケ』では、ウルトラビーストのカテゴリーバーの模様を背景イラストにも大胆に取り入れています。カードを傾けた際に背景の模様が変化するデジタル演出を施すことで、ウルトラビーストならではの雰囲気とハイレアリティカードとしての特別感、その両方を強く感じられるように仕上げました。
   translation: 在《PTCG Pocket》中，团队将究极异兽类别栏的标志性纹样大胆延伸至背景插画，并加入随倾角变化的数字动态演出，将究极异兽的异质氛围与高稀有度的特别感融为一体。
@@ -424,12 +424,12 @@ parallel_items:
 - original: 通常の☆☆と基本的には同じ構成ですが、UIにウルトラビーストと書かれたカテゴリーバーを追加、背景イラストにはアニメーションするマーブル柄を採用しています。
   translation: 整体架构基本与常规 ☆☆ 一致，但在 UI 中加入了标有“究极异兽”字样的类别栏，背景插画则采用动态大理石纹理。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/032.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/032.webp
   alt: 讲座幻灯片“格式构成（究极异兽 ☆☆）”：七层斜向拆解图展示爆肌蚊 ex 的 UI、前景特效、卡框全息、宝可梦、后景特效、插画全息与大理石背景
 - original: マーブル柄の背景イラストは、有機的過ぎたり、禍々しさが出過ぎると不快な印象になってしまうため、コレクションしたいと感じさせることにも配慮しました。
   translation: 如果大理石纹理的有机感或诡异感过重，反而容易引人不适，因此团队也格外注重拿捏尺度，维持玩家的收藏欲望。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/033.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/033.webp
   alt: 讲座幻灯片“大理石背景”：左侧列出诡异感、黏稠流动动态与暗角发光三项要点，右侧展示黑红交错的动态大理石卡背纹理
 - original: アニメーションは、ドロっとした液体が流れるような、有機的な動きを採用。カードを傾ける方向によって、異なる印象に仕上げられています。
   translation: 动态表现采用如黏稠液体缓缓流淌般的有机质感，并会随倾斜方向呈现出截然不同的观感。
@@ -438,7 +438,7 @@ parallel_items:
 - original: マーブル柄の背景イラストの制作では、最初にディー・エヌ・エーとクリーチャーズとで完成イメージをすり合わせました。
   translation: 制作大理石纹理背景时，DeNA 与 Creatures 首先围绕最终视觉目标进行了充分对齐。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/034.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/034.webp
   alt: 讲座幻灯片“完成效果对齐”：上方陈列黑红与流体参考图及“不安、诡异”关键词，下方列出随倾角持续变化且回正复原两项约束
   caption: 双方共享格式理念与参考资料，并通过面对面讨论细致敲定最终完成效果。
 - original: フォーマットのコンセプトやリファレンスを共有しながら、対面で話しながら完成イメージを細かくすり合わせていった
@@ -453,7 +453,7 @@ parallel_items:
 - original: また、フローマップでよく用いられるアニメーションを透過によってループさせるという手法も物理的に不自然に見えがちであり、カード表現としての一貫性や手触り感が遠ざかることも懸念されました。
   translation: 而且流图常用的透明度交叉循环手法在物理观感上容易显假，团队担心这会削弱卡牌表现的一贯性与实体手感。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/035.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/035.webp
   alt: 讲座幻灯片“动画实现方案探讨”：上下对比流图 UV 滚动易破绽不自然与反馈特效难以回正复原的各自局限
 - original: 次に思いついたのはフィードバックエフェクト。再帰的にアニメーションを更新していくことで、液体のような表現ができるのではと考えました。
   translation: 随后想到的方案是反馈特效（Feedback Effect），设想通过递归刷新画面模拟液体流动。
@@ -468,14 +468,14 @@ parallel_items:
 - original: 領域を区切るように色付けていく手法には、セルラーノイズが使えるのではないかと考えました。
   translation: 为了实现这种分区域着色的效果，团队想到了运用细胞噪声（Cellular Noise）。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/036.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/036.webp
   alt: 讲座幻灯片“细胞噪声灵感来源”：从液体灯光秀的墨水扩散与区域推挤现象过渡到红色细胞噪声图样，引出着色器方案
 - original: セルラーノイズのシェーダー（※）をベースに実装していくことによって、完成イメージへと近づけていきました。
   translation: 团队随即以细胞噪声着色器（※）为基础推进实现，一步步向理想效果靠拢。
 - original: ※ 初めにポイントをいくつか配置しておき、ピクセルシェーダーで、そのピクセルから各ポイントまでの距離を計算。1番近いポイントとの距離を基に色を決定する
   translation: ※ 预先布置若干特征点，在像素着色器中计算各像素到这些点的距离，并依据最近点的距离决定颜色。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/037.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/037.webp
   alt: 讲座幻灯片“细胞噪声着色器”：左侧示意像素到各特征点的距离计算，右侧为近点偏红、远点偏黑的细胞噪声渲染图
   caption: 细胞噪声着色器：靠近特征点的像素呈红色，远离特征点的像素呈黑色。
 - original: セルラーノイズシェーダー。ポイントに近いピクセルは赤く、遠いピクセルは黒くなっている
@@ -486,7 +486,7 @@ parallel_items:
 - original: マーブルシェーダーの基本的な仕組みは、セルラーノイズと同様にポイントを配置したうえで、そのポイントに影響度を持たるというもの。ピクセルは一番近いポイントだけでなく、複数のポイントとの距離と影響度を基に色を決定していきます。
   translation: 大理石着色器的原理与细胞噪声相似，同样先配置特征点，但为每个点赋予了影响度；像素不再只看最近点，而是综合多个点的距离与影响度决定颜色。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/038.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/038.webp
   alt: 讲座幻灯片“大理石着色器”：左侧示意带正负影响度的红蓝多个控制点与像素加权，右侧呈现平滑过渡的红蓝渐变场
   caption: 示意图中以红、蓝两色分别代表正负影响度。
 - original: 例として、プラスとマイナスを赤と青で表現
@@ -498,7 +498,7 @@ parallel_items:
 - original: マーブルのシェーダー処理でピクセルとポイントの距離を測る前に、ピクセルの位置を仮想的に移動させることで歪みの表現をしています。
   translation: 具体做法是在计算像素与特征点距离之前，先在着色器中虚拟偏移像素坐标，借此营造扭曲变形感。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/039.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/039.webp
   alt: 讲座幻灯片“扭曲：Shear 与 RadialShear”：左侧为切变与径向切变网格示意，右侧展示加入扭曲后更具流动感的红蓝区域卡面
   caption: 区域加入扭曲后，整体有机质感显著增强。
 - original: 領域が歪むことで、有機的な印象が増した
@@ -507,7 +507,7 @@ parallel_items:
 - original: そこへテクスチャリングを施します。上述した実装によって、ポイントから広がる影響値が青から赤のグラデーションになっていました。その値をテクスチャUVとして扱い、赤と黒のテクスチャから色を取得することで、山に等高線が引かれるようなイメージでマーブル柄を作り出しています。
   translation: 接下来是贴图着色。经上述步骤，各点扩散出的影响值已形成由蓝到红的渐变；将其作为贴图 UV 采样红黑条纹贴图，就能像给山体绘制等高线一样勾勒出大理石花纹。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/040.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/040.webp
   alt: 讲座幻灯片“贴图采样（等高线映射）”：将红蓝渐变场作为 UV 索引采红黑条纹贴图，生成黑红波浪状大理石花纹卡面
 - original: 仕上げに、動きにドロッとしたニュアンスを加えます。
   translation: 最后一步，是为动态注入黏稠厚重的质感。
@@ -516,7 +516,7 @@ parallel_items:
 - original: その動きをドロッとした印象にするために、パラメータのコントロールにPD制御というフィードバック制御を用いることでアニメーションの出発と到着に遅延を生じさせています。
   translation: 为了让流动更显黏稠，参数控制引入了名为 PD 控制的反馈机制，使动画在启动与停驻时产生自然延迟。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/041.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/041.webp
   alt: 讲座幻灯片“黏稠动态（PD 控制）”：左侧示意无延迟绿点与带延迟红点随倾角移动，右侧并列对比无延迟与带延迟的大理石纹理
   caption: 特征点随卡牌倾斜移动示意：绿点无延迟，红点带延迟。静态图较难直观看出，但坐标延迟的幅度会直接反映在视觉流动感上。
 - original: カードの傾きに合わせてポイントを移動している様子。緑のポイントが遅延なし、赤のポイントが遅延ありのもの。静止画ではわかりづらいのだが、ポイント位置の遅延の度合いがビジュアルにも反映される仕組みとなっている
@@ -527,7 +527,7 @@ parallel_items:
 - original: マーブルの発生源や細い線が連続する部分は、有機的な印象が強く出過ぎて、不快感につながる恐れがあるため、そうした箇所にディスプレイスメント処理などを追加して、印象を調整しました。
   translation: 大理石纹理的发生源以及连续细线区域若有机感过重，容易带来生理不适，因此团队在这些部位追加了置换处理等手段以柔化观感。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/042.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/042.webp
   alt: 讲座幻灯片“细节打磨（大理石背景）”：圈出黑红纹理中易显不适的发生源与密集细线位置，并在右侧标注各方向倾斜速度与时长上限
 - original: さらに、カードをどの方向に傾けてもアニメーションのスピードや尺が一定の範囲内に収まるようにも調整。
   translation: 同时还将动画调校至无论朝哪个方向倾斜，流动速度与变化幅度都稳定落在合理区间内。
@@ -544,7 +544,7 @@ parallel_items:
 - original: 色違い1・色違い2のカードのデザインフォーマットは、色違いポケモンが登場するその瞬間の演出をコンセプトとしています。
   translation: 异色 1 与异色 2 卡牌的格式设计，便以“异色宝可梦登场的那一瞬间”作为核心演出理念。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/043.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/043.webp
   alt: 讲座幻灯片“格式的概念（异色 1 与异色 2）”：说明打造《PTCG Pocket》原创异色登场瞬间演出，右侧附异色小火龙与异色喷火龙 ex 卡面
 - type: heading
   level: 3
@@ -553,7 +553,7 @@ parallel_items:
 - original: フォーマットの実装要件は、「ポケモンの体色が鮮明かつ視認性が高く、誰が見ても印象的でわかりやすい表現となっていること」「このカードだからこその表現によって、希少性やプレミア感を持たせること」の2点です。
   translation: 实现要件聚焦于两点：“宝可梦异色体色鲜明、辨识度高，任何人一眼都能看懂并留下深刻印象”“凭借该卡独有的表现，赋予稀有度与珍贵感”。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/044.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/044.webp
   alt: 讲座幻灯片“格式构成（异色 2）”：七层斜向拆解图展示异色喷火龙 ex 的 UI、拖尾闪、软弹闪、卡框全息、3D 模型、棱镜与反射镜球背景
   caption: 异色 2 的格式构成：在 ☆☆ 格式基础上，新增了“拖尾闪”“软弹闪”“棱镜”与“反射镜球背景”四类异色专属表现。
 - original: 色違い2のフォーマット構成。☆☆のフォーマット構成をベースに、「トレイルキラ」「プヨキラ」「プリズム」「ミラーボール背景」といった色違いカード特有のフォーマットの表現が追加された
@@ -568,7 +568,7 @@ parallel_items:
   original: プリズム表現
   translation: 棱镜表现
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/045.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/045.webp
   alt: 讲座幻灯片“棱镜表现”：倾斜的空白卡面中央向外放射出多层半透明彩虹色棱镜光斑
   caption: 倾斜卡牌时，棱镜光斑自中心向外飞散。团队通过错开到达时机、按飞散距离改变分光强度，调校出自然灵动的演出效果。
 - original: カードを傾けると中心からプリズムが飛び出す。アニメーションの到着タイミングをずらしたり、飛び出す距離に応じて光の分光を変化させたりと、自然な演出となるように調整された
@@ -580,28 +580,28 @@ parallel_items:
   translation: 将控制点排成环形后，借由噪波节点微调出自然分布，再在各点自动生成方形网格面片并分配 UV。
   note: 日文原文作“ノイズトップ”，结合幻灯片 Houdini 节点图（NOISE_POS）应为噪波节点（Noise SOP/VOP）之听写笔误。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/046.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/046.webp
   alt: 讲座幻灯片“棱镜网格创建”：左侧为 Houdini 视口中环形排布的方形面片及 SOP 节点网，右侧展示分配棋盘格 UV 后的网格
 - original: 各頂点データには、その頂点が所属するグリッドの中心座標を格納しています。
   translation: 每个顶点的数据中均存有所属网格面片的中心坐标。
 - original: Houdiniの［Measure］SOPノードによってグリッドごとに重心を計算。それを各頂点に渡し、UV2として格納してメッシュを出力しています。
   translation: 团队通过 Houdini 的 Measure SOP 节点逐片计算重心，并将其写入各顶点的 UV2 通道后导出网格。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/047.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/047.webp
   alt: 讲座幻灯片“写入顶点数据（UV2）”：Houdini 视口中展示 Measure SOP 计算出的面片重心坐标，并标注写入各顶点的相同向量值
 - original: このようにパーツの中心位置を各頂点が持っておくことで、頂点シェーダーによるパーツごとのアニメーションが作りやすくなっています。
   translation: 让各顶点携带所属部件的中心坐标，便能轻松在顶点着色器中驱动各个部件独立运动。
 - original: 生成したメッシュをUnityに読み込み、頂点シェーダーでグリッドを移動させます。
   translation: 将生成的网格导入 Unity 后，由顶点着色器负责驱动面片位移。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/048.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/048.webp
   alt: 讲座幻灯片“顶点着色器移动网格”：左侧图解按网格中心相对物体中心的方向平移顶点，右侧呈现整体由内向外扩散的半透明面片
 - original: 頂点に付与しておいたグリッドの中心を移動方向の計算に利用することで、グリッドの形やサイズを変えないまま外側に飛び出すような動きにしています。また、スクリプトによってカードの傾きに応じて飛び出すという制御も施されています。
   translation: 利用预先写入顶点的面片中心计算移动方向，面片就能在不改变形状与大小的前提下向外飞散；同时辅以脚本，按卡牌倾角控制飞散程度。
 - original: プリズムのテクスチャリングについては、メッシのUVを基にテクスチャから色を取得しています。
   translation: 棱镜着色则基于网格 UV 采样贴图获取颜色。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/049.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/049.webp
   alt: 讲座幻灯片“棱镜贴图与分光”：左侧展示黑色背景上的彩虹光点与源贴图，右侧呈现 RGB 通道偏移并用 OkLab 色彩空间插值后的柔和分光效果
   caption: 在棱镜向外飞散的同时，略微错开贴图 RGB 三通道的采样位置，营造出光线分光的视觉效果。
 - original: プリズムが飛び出すアニメーションと同時に、テクスチャのRGBの取得値を少しずらすことで、分光しているような印象に仕上げられている
@@ -617,7 +617,7 @@ parallel_items:
 - original: 小さい円盤が敷き詰められており、カードの向きが変わると反射している円盤が切り替わっていくというものです。
   translation: 卡面铺满细小圆盘，随卡牌朝向变化，高亮反射的圆盘会随之交替闪烁。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/050.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/050.webp
   alt: 讲座幻灯片“反射镜球背景”：倾斜卡面上密布金属质感小圆盘，随视角呈现细碎璀璨的局部高光反射
   caption: 为了贴近实体纸卡的闪亮观感，特别强化了金属反射质感。
 - original: 紙のカードのようなキラキラした印象に近づけるべく、メタリック感が演出されている
@@ -632,7 +632,7 @@ parallel_items:
 - original: カードの傾き方向を取得する その傾き方向を基に角度反射マップテクスチャから値を取得し、反射インデックスという0から1の値に変換する ミラーボールテクスチャを利用し、Rチャンネルには円盤の形状マスク、Gチャンネルには円盤ごとにランダムな反射インデックスの値を入れる。シェーダーでミラーボールテクスチャから反射インデックスを取得して、＜2＞で変換してきた反射インデックスと近い値であった場合は、そのピクセルを反射させる
   translation: （1）获取卡牌的倾斜方向；（2）据此从角度反射贴图采样，换算为 0 到 1 之间的反射索引值；（3）使用反射镜球贴图——其 R 通道存放圆盘形状遮罩，G 通道存放每个圆盘各自的随机反射索引——在着色器中读取 G 通道索引，若与步骤（2）所得索引接近，则点亮该像素形成反射。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/051.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/051.webp
   alt: 讲座幻灯片“反射镜球着色器处理”：三步流程图示意获取卡牌倾角、查漩涡状角度反射贴图得反射索引、比对镜球贴图 RG 通道并点亮圆盘
 - original: ＜3＞では、同時に形状マスクをかけることで円盤の形を作成しています。
   translation: 在步骤（3）中，同时叠加 R 通道的形状遮罩即可裁切出规整的圆盘轮廓。
@@ -653,7 +653,7 @@ parallel_items:
   original: ミラーボールのテクスチャ生成手順
   translation: 反射镜球贴图的生成步骤
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/052.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/052.webp
   alt: 讲座幻灯片“反射镜球贴图生成（步骤 1 与 2）”：左侧为环形铺满随机灰阶圆盘的几何体，右侧展示将其形状与反射索引传递至网格并分为 R、G 通道
 - original: ＜1＞の処理で［Copy to points］SOPノードを使い、円盤を敷き詰めて配置。それぞれの円盤には、0から1のランダムな値を反射インデックスアトリビュートとして付与しておきます。
   translation: 在步骤 1 中，使用 Copy to Points SOP 节点密铺圆盘，并为每个圆盘赋予 0 到 1 之间的随机值作为反射索引属性。
@@ -665,7 +665,7 @@ parallel_items:
 - original: そして最後にグリッドをテクスチャ化します。
   translation: 最后将网格烘焙输出为贴图。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/053.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/053.webp
   alt: 讲座幻灯片“贴图输出（步骤 3）”：左侧为 Houdini 网格彩色图元放大预览与 COP 节点图，右侧输出红绿交错的圆形点阵贴图
   caption: 通过 VOP COP2 Generator（原文误记作 Top to generator）节点导入网格几何体，将各图元的颜色属性转换为像素输出为贴图。
 - original: 今回は［Top to generator］ノードでグリッドジオメトリをインポートして、プリミティブごとのカラーアトリビュートをピクセルに変換することでテクスチャ化させている
@@ -681,14 +681,14 @@ parallel_items:
 - original: 「トレイルキラ」とは、カードを傾けるとキラが回転しながら半円状に動き、そのトレイルが軌道を辿るというものです。
   translation: “拖尾闪”指倾斜卡牌时星芒一边自转一边沿半圆轨道游走，身后留下一道光带拖尾的表现。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/054.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/054.webp
   alt: 讲座幻灯片“拖尾闪”：左侧展示倾斜卡面上的旋转星芒与弧形光带，右侧放大标注解构星芒主体与前后延伸的拖尾形态
 - original: トレイルキラ表現は、専用に開発したスクリプトとシェーダーによって制御しています。
   translation: 拖尾闪由专门开发的脚本与着色器协同控制。
 - original: まずはキラ表現の検討が行われました。初期実装の段階では立体的な表現にしていましたが、カード全体としてあまり馴染まず、独立したエフェクトのように見えてしまっていました。
   translation: 团队首先推敲了星芒本体的呈现方式。初期尝试过立体化表现，但与卡面整体格格不入，显得像游离在卡外的独立特效。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/055.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/055.webp
   alt: 讲座幻灯片“闪光表现探讨”：左下对比初期立体闪光与改良平面星芒，右侧附异色喷火龙 ex 卡面展示融入卡面的平面星芒效果
   caption: 最左侧为初期实现的立体化星芒表现。
 - original: 左端が初期実装の段階の立体的な表現
@@ -705,7 +705,7 @@ parallel_items:
 - original: 描画に使用するメッシュは、グリッドを重ねてワンメッシュにしてあります。シェーダーアニメーションのために、グリッドごとにプリミティブIDを持たせています。
   translation: 渲染所用的网格由多层方形面片叠合为单一网格构成，为便于着色器驱动动画，每个面片均写入了各自的图元 ID。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/056.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/056.webp
   alt: 讲座幻灯片“闪光网格创建”：说明以单网格叠加面片并在 UV2 写入图元 ID，右侧黑底视口展示不同角度叠放的彩色方形面片
 - type: heading
   level: 3
@@ -714,7 +714,7 @@ parallel_items:
 - original: スクリプト処理。カードの傾きを基にプリミティブの回転などを計算し、マテリアルにパラメータを渡す。制御の内容としては、カードが傾いている間はゆっくり回転、カードが正面を向いているときはキラが最初の見た目と一致するように逆算して減速する 頂点シェーダーでプリミティブIDを基に受け取ったパラメータを参照し、回転アニメーションが施される 回転したプリミティブに対して、フラグメントシェーダーでテクスチャリング、明るさなどを調整
   translation: （1）脚本处理：根据卡牌倾角计算图元旋转等数值并传给材质；卡牌倾斜时缓慢自转，回正时则反推减速，使星芒精准复原至初始外观。（2）顶点着色器按图元 ID 读取参数，执行旋转动画。（3）片元着色器为旋转后的图元采样贴图并调节亮度。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/057.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/057.webp
   alt: 讲座幻灯片“闪光的渲染步骤”：三步图解由脚本计算倾角旋转值、顶点着色器按图元 ID 旋转面片、片元着色器叠加星芒贴图输出光效
 - type: heading
   level: 3
@@ -723,14 +723,14 @@ parallel_items:
 - original: 単純なトレイルではなく、カメラレンズで発生する光の効果のような印象も目指してブラッシュアップが重ねられました。
   translation: 团队并未止步于普通的轨迹拖尾，而是瞄准类似相机镜头光晕的通透光效反复打磨。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/058.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/058.webp
   alt: 讲座幻灯片“拖尾表现”：左侧列出两端收尖、折返变细与防重叠衰减三项要点，右侧展示卡面上如镜头光晕般流转的弧形星轨
 - original: トレイルの形状は、軌道を辿るという役割をしつつ、常に終端に向かって細くなるように調整。軌道の折り返し部分を細くしたり、進行方向にも細い形状が飛び出すようにされました。
   translation: 拖尾在沿着轨迹延伸的同时，两端始终调校为渐细收尖；不仅收细了轨道折返处，还在前进方向前方探出一截纤细光锋。
 - original: また、カードを速く動かしたときも、2つのトレイルが重ならないようにするために、明るさや太さのパラメータは時間だけでなく距離に応じても減衰させています。それらの減衰が滑らかに両立するように調整されました。
   translation: 此外，为防止快速晃动卡牌时两条拖尾互相重叠，亮度与粗细参数同时随时间与距离双重衰减，并经过精细调校使两者平滑衔接。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/059.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/059.webp
   alt: 讲座幻灯片“拖尾网格创建”：左侧分别展示 U（内外径）与 V（圆周）坐标映射的环形网格，右侧黑底视口呈现双端渐细的发光弧线
 - type: heading
   level: 3
@@ -743,7 +743,7 @@ parallel_items:
 - original: スクリプト制御でカードの傾きを基にキラの軌道や減衰の処理。円周上の各頂点に対する明るさパラメータを計算し、メッシュの頂点データを更新することで受け渡す 頂点シェーダーの処理では、その明るさパラメータでUVスケールを除算。UVでテクスチャを取得する際、UVスケールが小さくなった部分のトレイルは太くなり、UVスケールが大きい部分のトレイルは細くなるように調整 実際にテクスチャを取得した結果
   translation: （1）脚本依据卡牌倾角处理星芒轨迹与衰减，算出圆周各顶点的亮度参数并写入网格顶点数据；（2）顶点着色器将 UV 缩放除以该亮度参数——亮度越高则 UV 缩放越小、采样出的拖尾越粗，反之 UV 缩放越大则拖尾越细；（3）片元着色器按此 UV 采样贴图得到最终拖尾。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/060.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/060.webp
   alt: 讲座幻灯片“拖尾的渲染步骤”：三步图解计算圆周各顶点亮度、顶点着色器以亮度除 UV 缩放控制粗细，以及采样贴图渲染最终光带
 - type: heading
   level: 3
@@ -752,12 +752,12 @@ parallel_items:
 - original: 「プヨキラ」はカードを傾けるとプヨプヨと動くキラのアニメーションです。
   translation: “软弹闪”是指倾斜卡牌时，星芒呈现富有弹性的缩放律动动画。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/061.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/061.webp
   alt: 讲座幻灯片“软弹闪”：展示倾斜的炫彩卡面四周点缀多颗大小各异、呈星形绽放的彩色闪光颗粒
 - original: スケールアニメーションには、UnityのAnimationCurveを利用しています。
   translation: 缩放曲线直接采用 Unity 的 AnimationCurve 实现。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/062.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/062.webp
   alt: 讲座幻灯片“软弹闪的动画机制”：三步图解由卡牌倾角采样 Unity AnimationCurve 曲线获取缩放值，经顶点着色器驱动星芒弹性缩放
   caption: 根据卡牌倾角从曲线读取缩放值并交由顶点着色器缩放；借助曲线编辑，美术调节自由度高且直观顺手。
 - original: カードの傾きに応じてカーブからスケール値を取得し、頂点シェーダーでスケーリング。カーブを利用することで自由度が高く、直感的に調整できるようになった
@@ -766,7 +766,7 @@ parallel_items:
 - original: 今回は色違い2のみが紹介されましたが、色違い1も同様の実装を行なっているとのこと。
   translation: 本次虽以异色 2 为例讲解，但异色 1 也采用了相同的实现方案。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/063.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/063.webp
   alt: 讲座幻灯片“本次介绍的卡牌格式一览（总览）”：再次陈列演讲涵盖的全部十种卡牌格式，作为第一部分格式实现讲解的收束
   caption: 本次演讲介绍的卡牌格式总览。
 - original: 本講演で紹介されたカードのフォーマット一覧
@@ -795,7 +795,7 @@ parallel_items:
 - original: 続いてシェーダー用のテクスチャを作成。テクスチャパッキングなどの描画要素材の生成を行います。その際、細かな部分については非破壊ワークフローで調整を施し、FBXとPNGでUnityへ出力するというものです。
   translation: 接着生成着色器所需的各类贴图，完成贴图打包等渲染素材制备；细节部分则经由非破坏性工作流微调，最终以 FBX 与 PNG 格式导出至 Unity。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/064.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/064.webp
   alt: 讲座幻灯片“卡牌网格制作工作流：整体流程”：以超梦 ex 为例展示 Photoshop 导出 PNG 与 JSON、Houdini 自动生成与非破坏调整、输出至 Unity 的三工具管线
   caption: 数字卡牌制作流程将美术工具精简为 Photoshop、Houdini、Unity 三款，省去了跨软件数据转换等繁琐工序。
 - original: デジタルカードの制作に、アーティストが使用するツールはPhotoshop、Houdini、Unityの3つに絞ることでデータ変換などの手間を省力化している
@@ -814,7 +814,7 @@ parallel_items:
 - original: ポケモンイラスト以外の背景イラストやエフェクトといったレアリティ表現に必要な素材も適宜出力します。
   translation: 除宝可梦主体插画外，背景插画、特效等不同稀有度所需的配套素材也会按需导出。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/065.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/065.webp
   alt: 讲座幻灯片“Photoshop：图层素材导出”：以超梦 ex 展示脚本分别导出原画、上色、线画及头腕腿身各部位 PNG，并将渲染指定输出为 JSON
 - type: heading
   level: 3
@@ -833,7 +833,7 @@ parallel_items:
 - original: この段階である程度の奥行きを設定しておくことで、アーティストがイチから作業を始めるよりも手早くブラッシュアップ作業に着手できるように配慮されています。
   translation: 这一阶段即自动预置好基础景深，让美术师无需从零搭起，能更迅速地投入后续精修打磨。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/066.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/066.webp
   alt: 讲座幻灯片“Houdini 自动生成：多边形化与深度设定”：展示读取分层 PNG 后通过 Trace SOP 转为多边形网格，并按原图层顺序在 3D 空间排布深度
   caption: 景深强度早在概念阶段便与 Creatures 反复推敲，最终定在既保留实体纸卡质感、又能清晰感知视差的恰当尺度。
 - original: 奥行きの強度については、コンセプトの段階でクリーチャーズと検討を行い、紙のカード感を残しつつも視差が感じられる深度へと決めていったそうだ
@@ -848,7 +848,7 @@ parallel_items:
 - original: この段階で加算や半透明などのマテリアルが各部に設定されます。その後、カードのフレームとの交差判定を行い、カード枠より手前に描画する部分と奥に描画する部分のマテリアル設定を行なっていきます。
   translation: 此时各部位会自动分配加法混合、半透明等材质；随后再与卡框执行相交判定，分别为绘制于卡框前方和后方的部分指定对应材质。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/067.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/067.webp
   alt: 讲座幻灯片“Houdini 自动生成：赋予材质”：左图依据 JSON 赋予加法与半透明材质，右图通过与卡框相交判定划分框前与框后材质区域
 - original: 作業中はマテリアル名のポリゴングループのみを作成しており、エクスポート直前にグループに対して実マテリアルを付与しています。
   translation: 制作期间仅先以材质名创建多边形组，直到导出前一刻才为各组正式赋予实际材质。
@@ -866,7 +866,7 @@ parallel_items:
 - original: カメラは正面から撮影しているため、単純にカメラからの距離によって各ポイントのスケール値を計算し設定。この仕組みを入れておくことで、アーティストは元となるイラストとのズレを気にせずに安心してポイント単位で奥行きの調整が行えるようになりました。
   translation: 因为相机固定从正面取景，只需按各顶点到相机的距离计算缩放系数即可完成补偿。有了这套机制，美术师便无需担心偏离原画构图，可放心以顶点为单位微调景深。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/068.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/068.webp
   alt: 讲座幻灯片“Houdini 自动生成：透视校正”：左侧为 Houdini 3D 视口与 VEX 校正前视图，右侧展示开启透视校正后正面还原原画比例的超梦模型
 - type: heading
   level: 3
@@ -882,7 +882,7 @@ parallel_items:
 - original: またエフェクトについては、各素材をRGBチャンネルに埋め込んで統合。COPはチャンネルごとの操作などが容易に行えるため、ジオメトリーとの連携もとりやすく、シェーダー用の素材作成に適しているそうです。
   translation: 特效素材则会分别写入 RGB 通道整合为单张贴图。COP 擅长按通道精细操作，又便于与几何数据联动，非常适合制备着色器贴图。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/069.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/069.webp
   alt: 讲座幻灯片“Houdini 自动生成：贴图生成”：左侧为 COP 节点图，右侧并列展示自动生成的颜色、轮廓、全息、法线贴图与特效五类着色器贴图
 - original: 当初は、こうした画像処理をPhotoshopのスクリプトで行なっていたそうですが、Houdini上でCOPによる自動処理へと変更したことで、元のPhotoshopスクリプトの3分の1を占めていた複雑な画像加工のコードが不要となり、メンテナンス性が高くなったといいます。
   translation: 最初这类图像处理都靠 Photoshop 脚本编写，改由 Houdini COP 自动处理后，原本占去 Photoshop 脚本三分之一篇幅的复杂图像处理代码得以移除，可维护性也随之提高。
@@ -897,7 +897,7 @@ parallel_items:
 - original: クオリティを上げていくには、部位ごとに細かい調整が必要です。ただし、イラストの調整やパラメータの数値が変更された場合も、編集内容が壊れないように選択エリアを作成しておき、非破壊で調整できる仕組みが構築されています。
   translation: 要进一步拔高品质，仍需按身体部位细致调整。为此团队搭建了基于选择区域的非破坏性机制，即便中途修改原画或变动参数，已完成的微调也不会被覆盖破坏。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/070.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/070.webp
   alt: 讲座幻灯片“Houdini 非破坏调整：视差调整”：展示美术师在 Houdini 视口中对超梦身体各部位进行非破坏性景深微调的界面
   caption: 视差调整界面：按宝可梦的各个身体部位逐一微调景深层次。
 - original: 視差の調整では、ポケモンの各部位ごとに奥行き感を調整
@@ -906,12 +906,12 @@ parallel_items:
 - original: 描画に関するポリゴン数の調整やUVパッキングのスケール、イラストをトレースする際のアルファの閾値などもパラメータで細かく調整を行なっていきます。
   translation: 涉及渲染的多边形面数精简、UV 打包缩放比例，以及插画描摹时的 Alpha 阈值等，也都能通过参数精细微调。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/071.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/071.webp
   alt: 讲座幻灯片“Houdini 非破坏调整：渲染调整”：展示放大后的超梦头部线框网格与参数面板，支持非破坏调整减面、UV 打包缩放与描摹阈值
 - original: レアリティごとに出力素材の違いなどはありますが、視差のあるカードについては基本的に以上のワークフローで制作しているとのこと。
   translation: 尽管不同稀有度的输出素材略有差异，但所有带视差效果的卡牌基本都遵循上述工作流制作。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/072.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/072.webp
   alt: 讲座幻灯片“卡牌网格制作工作流：总结回顾”：以 Photoshop、Houdini 至 Unity 的三阶段管线总览图回顾程序化自动生成如何压缩初稿耗时
   caption: 从原画导入、网格生成到贴图制备全程自动完成，能有效节省产出初稿前的耗时。
 - original: 元となるイラストからメッシュ生成、テキスチャ作成までが自動的に行われるため、初稿を出力するまでの時間を節約できる
@@ -938,14 +938,14 @@ parallel_items:
 - original: また、シーンでのカードの動きに合わせて、ホログラムなどの表現も連動して動かす必要があります。
   translation: 与此同时，全息等视觉表现还必须与场景里卡牌的动作产生自然联动。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/073.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/073.webp
   alt: 讲座幻灯片“运行时数字卡牌调度要件”：左侧强调差异化表现与厚度卡牌需在 3D 空间自由运动，右侧附对战出牌与顽皮雷弹卡面动画截图
 - original: しかし、作成したデジタルカードを3D空間で自由に動かした場合、さまざまな問題が生じたそうです。
   translation: 然而，一旦直接把成品数字卡牌放进 3D 空间随意转动，就会冒出各种意想不到的画面问题。
 - original: 例えば、実際のゲーム中では動かせない範囲までカードを傾けると、ピカチュウのカードでは発光エフェクトが意図した以上にキャラクターを隠してしまいます。また、ファイヤーのカードの場合、ホログラム表現がキャラクターの上にまでかかり、強く表示されてしまいました。
   translation: 例如将卡牌倾斜到常规交互达不到的极端角度时，皮卡丘 ex 卡面上的发光特效会过度遮挡角色，而火焰鸟 ex 的全息则会大面积覆盖角色主体并显得过曝刺眼。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/074.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/074.webp
   alt: 讲座幻灯片“直接于 3D 空间移动数字卡牌的问题”：左右并列大幅倾斜的皮卡丘 ex 与火焰鸟 ex 卡面，展示超出常规角度时的异常画面
   caption: 皮卡丘 ex 卡牌（左）与火焰鸟 ex 卡牌（右）的异常示例。
 - original: ピカチュウのカードの例（左）とファイヤーのカードの例（右）
@@ -956,12 +956,12 @@ parallel_items:
 - original: この課題を解決するために、カードの姿勢とその時のカードの見た目をそれぞれ独立して制御することが『ポケポケ』の実装では求められました。
   translation: 要破解这一两难，就必须在《PTCG Pocket》运行时将“卡牌的 3D 姿态”与“当前呈现的卡面外观”拆分开来独立控制。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/075.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/075.webp
   alt: 讲座幻灯片“直接移动引发的视觉异常标示”：红框标注皮卡丘 ex 发光特效过度遮挡角色，以及火焰鸟 ex 全息大面积过强盖住角色
 - original: カードの姿勢と見た目をそれぞれ独立して制御することができるようになれば、カードを3D空間内では自由に動かすことができるのと同時に、カードの見た目についてはカードがどのような姿勢であっても意図したホログラムや視差表現にすることができます。さらにある程度は、カードの見た目がカードの動きに連動して変化するといったことも達成できます。
   translation: 一旦实现姿态与外观独立控制，卡牌既能在 3D 空间内任意翻转调度，卡面外观也能在任何角度下维持预期的全息与视差质感，同时还能保持一定程度的倾角联动变化。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/076.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/076.webp
   alt: 讲座幻灯片“独立控制卡牌姿态与外观”：上方并列两张不同倾角但全息受控的超梦 ex 卡面，下方列出自由旋转、保持预期外观与适度联动三目标
 - original: そのような仕組みとして、『ポケポケ』ではオフスクリーンレンダリングを活用する方法が考案されました。
   translation: 为此，《PTCG Pocket》构思出一套活用离屏渲染的实现方案。
@@ -970,7 +970,7 @@ parallel_items:
 - original: 厚みがあるカードモデルの表面に対して、オフスクリーンレンダリング用の板ポリゴンを用意し、その板ポリゴンに対して、別途用意した専用の空間で撮影したカードの見た目を適用しています。
   translation: 具体而言，在带有厚度的卡牌 3D 模型表面贴合一块离屏渲染用板状多边形，再将另行在专用渲染空间中拍摄好的卡面外观贴图映射上去。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/077.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/077.webp
   alt: 讲座幻灯片“3D 卡牌的离屏渲染”：由左至右展示带外缘余量的演出用 3D 卡面模型、专用拍摄空间，以及黑底外框的离屏拍摄贴图
   caption: 拍摄得到的离屏贴图：为便于演示将外圈涂黑，实际游戏中会由着色器按透明区域处理。
 - original: 撮影されたテクスチャは、わかりやすくするために外側を真っ黒にしてあるが、実際のゲーム中では透明な領域としてシェーダーで処理している
@@ -982,7 +982,7 @@ parallel_items:
   translation: 不过，在专用空间中拍摄倾斜卡牌时，成片会带有透视变形，卡面轮廓已与原始矩形产生明显差异。
   note: 日文原文“パーツ”（部件）应为“パース”（Perspective，透视）之听写笔误。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/078.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/078.webp
   alt: 讲座幻灯片“拍摄倾斜卡牌的离屏渲染问题”：左右对比正面拍摄呈长方形与倾斜拍摄因透视变形呈梯形的超梦 ex 离屏贴图
   caption: 不同姿态下的离屏拍摄结果：正面拍摄（左）呈规则长方形，倾斜拍摄（右）则因透视变成梯形，且靠近镜头一侧明显偏大。
 - original: それぞれ異なる姿勢のカードを撮影したもの。正面からの見た目（左）は長方形のようなシルエットだが、傾いた姿勢で見ると台形のようになっている（右）。さらにカード左側が手前に来たことで、大きく撮影されている
@@ -994,7 +994,7 @@ parallel_items:
   translation: 因此团队在离屏渲染映射时加入了 UV 校正，使拍摄贴图中的插画区域严格对齐卡牌模型的几何轮廓后再完成绘制。
   note: 日文原文“テキスト”（文本）应为“テクスチャ”（纹理／贴图）之听写笔误。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/079.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/079.webp
   alt: 讲座幻灯片“一边校正 UV 一边离屏渲染”：依次展示离屏拍摄贴图、经射影变换校正前后的棋盘格 UV，以及最终对齐卡面形状的演出 3D 模型
   caption: 基于射影变换的 UV 校正：将不同倾角拍得的贴图映射到 3D 模型后，最终在场景中严丝合缝地呈现为规整的正面卡面形状。
 - original: 射影変換を使った補正。それぞれ異なる姿勢で撮影したカードを適用した3Dモデルが、最終的にシーン中で正面から見たときの見た目に変更されている
@@ -1007,7 +1007,7 @@ parallel_items:
 - original: このような実装によって、ホログラムや視差表現が、カードがどのような姿勢であっても破綻することなく、常に意図した姿勢を保つことができるようにされました。
   translation: 凭借这套机制，无论卡牌在演出中如何翻转腾挪，全息与视差表现都不会穿帮，始终保持在设计预期的最佳观感内。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/080.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/080.webp
   alt: 讲座幻灯片“维持全息与视差的离屏渲染联动机制”：上下两排六格对比演出模型大幅旋转与拍摄模型在限定角度内联动的姿态变化
   pair: start
   caption: 实现可在 3D 场景中自由运动的 3D 数字卡牌。
@@ -1015,7 +1015,7 @@ parallel_items:
   translation: 实现可在 3D 场景中自由运动的 3D 数字卡牌。
   hidden: true
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/081.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/081.webp
   alt: 讲座幻灯片“可在演出中自由调度的 3D 数字卡牌”：左侧勾选外观稳定、自由演出、多卡种通用三项优势，右侧并列拍摄模型与翻面演出模型
   pair: end
   caption: 该方案不依赖具体卡种或演出类型，可通用于各类游戏演出场景。
@@ -1025,7 +1025,7 @@ parallel_items:
 - original: 最後に本セッション内容のまとめが紹介されました。
   translation: 演讲最后回顾了整场分享的核心要点。
 - type: image
-  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/082.jpg
+  image: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/082.webp
   alt: 讲座幻灯片“总结”：三条要点分别概括兼顾纸卡质感与数字特色、搭建高效量产环境及开发自由调度系统，底部附今后继续打磨的寄语
   caption: 围绕《PTCG Pocket》的数字卡牌开发，演讲从视觉表现、制作环境与运行时机制三大维度呈现了团队的技术实践。
 - original: 『ポケポケ』におけるデジタルカード表現の中で、表現、開発・制作環境、ランタイムという3つのテーマから、それぞれにおける取り組みが紹介された

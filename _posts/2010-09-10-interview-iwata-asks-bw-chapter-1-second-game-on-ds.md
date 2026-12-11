@@ -74,7 +74,7 @@ parallel_items:
   translation: 对。所以怀着“最好能人手一份”这样庞大的野心，开始了本作的制作。
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/nintendo_bw_photo1.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/nintendo_bw_photo1.webp
   alt: 社长问《宝可梦 黑·白》第1章访谈现场照片
 - speaker: 岩田聪
   original: 今回、同じDSで出るとはいっても前作の『ダイヤモンド・パール』をつくったときと、今回の『ポケモンブラック・ホワイト』をはじめたときとでは、つくるうえでの基本スタンスが大きく違っていたんじゃないですか？※3
@@ -123,7 +123,7 @@ parallel_items:
   note: 《宝可梦 白金》为《钻石·珍珠》的新版本，2008年9月13日发售于任天堂DS平台。
   role: question
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/001.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/001.webp
   alt: 社长问《宝可梦 黑·白》第1章配图 1
 - speaker: 增田顺一
   original: はい、２年間くらい、ずっと考え続けていました。でも『ダイヤモンド・パール』をつくっているときはそこまで深く考えなくても、DSという新しいハードでしたから違いを出すことができたんです。
@@ -164,7 +164,7 @@ parallel_items:
   translation: 就像这样，每出一部完全新作就得迁往全新平台，这是《宝可梦》一直背负的宿命。而这次得益于DS生命周期长、全球普及率高，能再度在DS上打造新作，对开发而言正好可以充分利用既有积累。
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/002.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds/002.webp
   alt: 社长问《宝可梦 黑·白》第1章配图 2
 - speaker: 岩田聪
   original: DSでの開発のノウハウという『ダイヤモンド・パール』の開発で培った“資産”を、今回の『ポケモンブラック・ホワイト』に活かせると感じられたんですね。

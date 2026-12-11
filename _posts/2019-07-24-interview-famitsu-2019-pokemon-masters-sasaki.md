@@ -22,7 +22,7 @@ publication: Fami通.com（2019-07-24）
 source_kind: media_interview
 interviewer: Fami通
 interviewee: 佐佐木悠
-hero_image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/001.jpg
+hero_image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/001.webp
 translator: PokeAmice（DeepSeek 初译）
 original_lang: ja
 translation_lang: zh-CN
@@ -67,7 +67,7 @@ parallel_items:
   speaker: 佐々木悠
   translation: 最初是杉森先生提议：“如果能做一款让《宝可梦》系列历代训练家大显身手的游戏，或许能拓宽‘宝可梦’这一 IP 的边界。”本作项目便由此启动，主视觉图也是请杉森先生专门全新绘制的。
 - type: image
-  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/001.jpg
+  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/001.webp
   alt: 杉森建绘制的《宝可梦大师》主视觉图：赤红、竹兰、渡、青绿、大吾、卡露妮、鸣依、小刚与男女主角携各自搭档宝可梦齐聚一堂
 - original: 本作が発表された際、ファンの方の反応はいかがでしたか？
   role: question
@@ -102,7 +102,7 @@ parallel_items:
   speaker: 佐々木悠
   translation: 首先，是《宝可梦》系列历代作品中登场的众多训练家会携各自的搭档宝可梦一同亮相。另一大魅力，我认为是可以自由挑选喜爱的拍组编成队伍展开激战的 3 对 3 实时对战。
 - type: image
-  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/002.jpg
+  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/002.webp
   alt: 《宝可梦大师》3对3实时对战实机画面：可尔妮与路卡利欧、艾莉丝与双斧战龙、小刚与大岩蛇组队迎战对手，下方显示招式按键与招式计量槽
 - original: バトルはなぜ3対3のリアルタイムバトルを採用したのでしょうか。
   role: question
@@ -137,7 +137,7 @@ parallel_items:
   speaker: 佐々木悠
   translation: 画面方面我们倾注了格外细致的打磨。所有训练家均为原创 3D 模型，主要以《宝可梦》系列训练家的 2D 立绘为蓝本制作。由于系列拥有 20 余年历史，插画笔触随时代不断演变，我们在与宝可梦公司密切沟通的过程中，既要留住当年的神韵，又要与最新画风保持统一，将他们转化为 3D 模型时分外慎重。
 - type: image
-  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/003.jpg
+  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/003.webp
   alt: 《宝可梦大师》中以 3D 建模呈现的青绿与搭档宝可梦大比鸟立绘
 - original: トレーナーの目の描写など、細かいところまでこだわっていると感じました。さまざまな『ポケットモンスター』シリーズのトレーナーが登場しますが、時系列などの設定は？
   role: question
@@ -196,7 +196,7 @@ parallel_items:
   speaker: 佐々木悠
   translation: 可以实现。不过宣传片中亮相的拍组并非全部都会在上线时实装。此外，今后我们计划在剧情里安排各式各样的拍组同台，不只是人人都能想到的王道组合，还打算打造一些略微出人意料的奇妙搭档（笑）。
 - type: image
-  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/004.jpg
+  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/004.webp
   alt: 《宝可梦大师》宣传片画面：格拉吉欧、露莎米奈与莉莉艾一家三口在炽烈金色光效背景前并肩亮相
   caption: ※画面截取自宣传片。
 - original: そちらも大きな注目ポイントですね！ 現在開発中の端末をプレイさせていただいた時に、これまでに情報が公開されていた、イワークを相棒としたタケシだけでなく、バンギラスを連れたタケシが存在することが確認できました。また、ポケモンだけでなく衣装も異なっていましたが、こうしたバージョン違いのトレーナーはほかにも？
@@ -216,7 +216,7 @@ parallel_items:
   speaker: 佐々木悠
   translation: 美极套装拍组同样以一个大前提为准则：搭档必须是该训练家在《宝可梦》系列中曾经同行携带过的宝可梦。至于美极套装小刚，在他用过的队伍里，《宝可梦 黑2·白2》中登场的班基拉斯给人以格外强悍的印象，因此选定它作为搭档。
 - type: image
-  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/005.jpg
+  image: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/005.webp
   alt: 《宝可梦大师》中以常规装束登场的小刚与搭档宝可梦大岩蛇站在草地场景中
 - original: なるほど。マジコスによっても、新たな楽しみの幅が広がりそうです。数々のバディーズが登場すると思いますが、本作に登場する選定基準は？
   role: question

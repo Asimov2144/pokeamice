@@ -19,7 +19,7 @@ interview_id: PKMN-1109
 organization: 株式会社宝可梦 / Nature's Way株式会社（Naturaglacé）
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/000.jpg
+hero_image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -44,7 +44,7 @@ topics:
 - 线下活动
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/000.jpg
+  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/000.webp
   alt: Naturaglacé“宝可梦系列”联名主视觉横幅：画面斜分为粉色密林与青翠山野草丛两半，梦幻与皮卡丘跃然其中，中央印有“Pokémon collection Naturaglacé”标识
 - type: heading
   level: 2
@@ -59,7 +59,7 @@ parallel_items:
 - original: 「また、ポケモンのなかには、森や草むらに生息している野生の生きものもいますよね。自然との親和性の高さも、当ブランドのオーガニックへのこだわりと、通ずるものがあるのでは？と感じたんです」
   translation: “此外，宝可梦中也有栖息在森林与草丛里的野生生灵吧。这份与自然的高度亲和力，我觉得或许正与本品牌对有机理念的坚持息息相通。”
 - type: image
-  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/001.jpg
+  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/001.webp
   alt: “宝可梦系列”方形宣传主视觉：以草丛与群山等自然风景映衬梦幻与皮卡丘，右上角印有“和宝可梦一起，收获‘美’吧！”标语，右下角陈列该系列6款联名彩妆单品
   caption: "以草丛、群山等自然为主题的“宝可梦系列”主视觉图"
   caption_original: "草むらや山などの自然がテーマとなっている「ポケモン コレクション」のビジュアルイメージ"
@@ -78,7 +78,7 @@ parallel_items:
 - original: 「たとえば、みずみずしいテクスチャーとブルーの色味が肌に溶け込むように馴染み、透明感のある仕上がりを叶える化粧下地には、“みずタイプ”のシャワーズ。24時間使えるプレストパウダーには、万能なイメージから、あらゆるわざが使えるミュウ……というように、単にポケモンのイラストを載せるのではなく、それぞれのアイデンティティを融合させた上でデザインに落とし込んでいきました」
   translation: “比如，质地水润、蓝色调如融于肌肤般服帖并打造通透妆感的妆前乳，搭配的是‘水属性’的水伊布；24小时可用的粉饼，则借其全能印象选用了能学会一切招式的梦幻……我们并非单纯印上宝可梦插画，而是先将双方的特质融为一体，再落笔成型。”
 - type: image
-  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/002.jpg
+  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/002.webp
   alt: 三款联名护肤妆前乳“Make-up Cream Moist P”管身与外盒并列实拍：从左至右依次为黄绿山野风皮卡丘款、粉红花草风皮皮款与蓝紫湖畔风水伊布款
   caption: "三色展开的护肤妆前乳“Make-up Cream Moist P”"
   caption_original: "3色展開のスキンケア下地「メイクアップ クリーム モイストP」"
@@ -87,7 +87,7 @@ parallel_items:
 - original: 目を引く華やかさと落ち着きを両立した外箱と、ドレッサーやインテリアに馴染む洗練された佇まいのコスメ本体。両者のデザインを棲み分けることにもこだわりを詰め込んでいます。
   translation: 兼顾亮眼华丽与沉稳格调的外盒，搭配能自然融入梳妆台与家居陈设的雅致瓶身——在区分外盒与本体的设计定位上，团队也倾注了巧思。
 - type: image
-  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/003.jpg
+  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/003.webp
   alt: 联名蜜粉饼“Skin Care Shield Pressed Powder P”实拍：左侧珍珠白圆形粉盒印有简约梦幻图案与粉金圆点，右侧深蓝粉叶背景外盒则绘有梦幻置身林间的精致插画
   caption: "“Skin Care Shield Pressed Powder P”"
   caption_original: "「スキンケアシールド プレストパウダーP」"
@@ -106,7 +106,7 @@ parallel_items:
 - original: ブース内は、芝生のようなカーペットと生木を配置し、まるで森に迷い込んだような雰囲気に。草陰からは、ポケモンたちが姿を見せます。
   translation: 展区地面铺设草坪般的绿色地毯并点缀真实绿植树木，营造出宛如误入森林般的氛围，草丛间还有宝可梦悄然探出身影。
 - type: image
-  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/004.jpg
+  image: /assets/img/interviews/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration/004.webp
   alt: 涩谷宫下公园“Naturaglacé 宝可梦系列”快闪店实景：顶部垂挂绿植、地面铺满草坪地毯，中央立着梦幻与皮卡丘主视觉背景墙，陈列台与绿植间藏有卡比兽、皮皮、月亮伊布与水伊布立牌
 - original: ブースをはじめて見たポケモンの担当者は、そのクオリティの高さに思わず驚きの声を上げたそうです。
   translation: 据说，初次见到该展区的宝可梦负责人，也被其出众品质折服，不禁发出赞叹。

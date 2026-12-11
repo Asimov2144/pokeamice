@@ -69,7 +69,7 @@ parallel_items:
   speaker: 増田順一
   translation: ですから、世界的に大ヒットするなんてことはまったく予想していませんでした。当時はロールプレイングゲームですら、日本では「海外ではあまり売れないだろう」と考えられていたので、海外で発売することすら考えていなかったですね。もし100万本売れたら、それはもう夢が叶ったようなすごいことだと思っていました。発売当初は、そんな気持ちだったんです。
 - type: image
-  image: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.jpg
+  image: /assets/img/interviews/2018-09-27-interview-polygon-2018-masuda-rb/001.webp
   caption: 「ゲームボーイのゲームを作っているのか？ それじゃあまり売れないんじゃないか？」
 - original: What are some of the best memories that you can recall from making the original game back then?
   role: question

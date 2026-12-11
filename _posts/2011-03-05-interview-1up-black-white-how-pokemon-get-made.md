@@ -53,7 +53,7 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/001.jpg
+  image: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/001.webp
   alt: 合众地区最初的伙伴：藤藤蛇、暖暖猪与水水獭
   caption: 《宝可梦 黑·白》最初的伙伴：藤藤蛇、暖暖猪与水水獭
 - original: When Ken Sugimori first started Game Freak in the early '80s, it was nothing but a video-game fanzine he co-created with his pal Satoshi Tajiri. Now he's the main 2D art director on the Pokemon series, and Tajiri is famous worldwide as the man that not only gave Nintendo a billion-dollar franchise, but almost singlehandedly saved the Game Boy from irrelevancy at one point.
@@ -67,7 +67,7 @@ parallel_items:
 - original: Sugimori's main design task for Black and White was Reshiram and Zekrom, the two legendary Pokemon that appear on the box art for each game. "Those were the main ones," he said. "We had previously decided they would be black and white dragons, and that they'd be Fire and Electric type. I wanted to have a pretty stark contrast between the two, so Reshiram was given a light, airy, ladylike design while Zekrom has a much tougher and manly look. The tails on both Pokemon are the central points of their respective designs -- they're based off of those electric turbines you see, and they give the impression that they're these great big generators of fire or electric energy."
   translation: 杉森建在《黑·白》中的主要设计任务，是分别登上两版封面的传说的宝可梦——莱希拉姆与捷克罗姆。“这两只是重头戏，”他说，“我们事先就定好了它们是一黑一白两条龙，属性分别为火与电。我希望两者形成鲜明反差，所以把莱希拉姆设计得轻盈飘逸、带有女性柔美气质，而捷克罗姆则显得刚毅阳刚。两只宝可梦的尾巴是各自的设计核心，原型来自常见的涡轮发电机，让人一眼就觉得它们宛如庞大的火焰或电能发生器。”
 - type: image
-  image: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.jpg
+  image: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.webp
   alt: 合众地区最初的伙伴（与首图重复）
   hidden: true
 - original: The designs for the three starter Pokemon in Black and White, meanwhile, were handled by younger staff at Game Freak. Pokabu, the Fire-type pig shown above, was conceived by Korean graphic designer Lee Hyun-Jung, who's mostly handled art for the Pokemon Trading Card Game up to now. "The original idea with Pokabu was to have a Pokemon that figuratively looked 'cute enough to eat' at the start, but would eventually evolve to the point where it'd wind up eating you instead," Lee told Famitsu. "Also, I read somewhere once that pigs wallow in mud because otherwise they have trouble regulating their body temperature, so I thought it'd be amusing if it shot fire out of its snout to do that instead."
@@ -91,7 +91,7 @@ parallel_items:
   image: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/snivy.jpg
   alt: 1UP.com 网站边栏无关缩略图（非本文配图）
   hidden: true
-featured_image: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.jpg
+featured_image: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.webp
 topics:
 - 海外媒体专访
 - 角色设计

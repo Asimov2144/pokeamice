@@ -32,15 +32,15 @@ workflow:
 speakers:
 - name: 宇都宫崇人
   role: 株式会社宝可梦 首席运营官（COO）
-  avatar: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/05_discussion_scene.jpg
+  avatar: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/05_discussion_scene.webp
 - name: 河本拓
   role: 株式会社宝可梦 商业合作部执行董事
-  avatar: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/03_kawamoto_portrait.jpg
+  avatar: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/03_kawamoto_portrait.webp
 - name: NewsPicks（提问）
   role: NewsPicks 采访编辑部
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/01_hero_utsunomiya_kawamoto.jpg
+  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/01_hero_utsunomiya_kawamoto.webp
   alt: NewsPicks 专访头图：宇都宫崇人（左）与河本拓（右）与宝可梦玩偶合影
   caption: NewsPicks 专访头图：株式会社宝可梦 COO 宇都宫崇人（左）与商业合作部执行董事河本拓（右）
 - type: heading
@@ -68,7 +68,7 @@ parallel_items:
   translation: 把游戏、电影与周边销售全部串联起来，我当时纯粹觉得“太厉害了”。于是，尽管我对宝可梦一无所知，还是立刻决定入职。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/02_utsunomiya_portrait.jpg
+  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/02_utsunomiya_portrait.webp
   alt: 《宝可梦 太阳·月亮》电影预售券赠送的“小智的皮卡丘”对战实机画面
   caption: 凭借剧场版预售票即可在游戏中领取的特别宝可梦“小智的皮卡丘”对战画面
 - type: dialogue
@@ -87,7 +87,7 @@ parallel_items:
   translation: 当时的宝可梦游戏采取先在日本国内发售、随后再推向海外的商业模式。如果要改为全球同步发售，我过往的经验正好能派上用场，这正是我想做的工作。就在那一刻，我决定入职。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/03_kawamoto_portrait.jpg
+  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/03_kawamoto_portrait.webp
   alt: 株式会社宝可梦商业合作部执行董事河本拓的个人履历卡片
   caption: 河本拓：历任强生电商业务，2008年加入株式会社宝可梦，现任商业合作部执行董事
 - type: dialogue
@@ -145,7 +145,7 @@ parallel_items:
   translation: 于是，这次我也向社长石原和宇都宫表达了“无论什么工作都愿意尝试”的意愿。最终得以参与《Pokémon GO》的项目，这确实是一次宝贵的经历。虽然并非直接应用了以往的工作内容，但我认为前一份工作中的成功体验对我影响深远。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/04_utsunomiya_speaking.jpg
+  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/04_utsunomiya_speaking.webp
   alt: 《Pokémon GO》首支概念宣传片中皮卡丘现身日本街巷的画面
   caption: 《Pokémon GO》概念宣传片画面：皮卡丘现身现实世界的日本街巷
 - type: dialogue
@@ -174,7 +174,7 @@ parallel_items:
   translation: 正因为有这段经历，面对宝可梦的各种业务形态，我也能很快抓住关键所在。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/05_discussion_scene.jpg
+  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/05_discussion_scene.webp
   alt: 株式会社宝可梦首席运营官（COO）宇都宫崇人的个人履历卡片
   caption: 宇都宫崇人：大学毕业后于博思艾伦咨询公司任职三年，2005年加入株式会社宝可梦，现任 COO
 - type: dialogue
@@ -213,7 +213,7 @@ parallel_items:
   translation: 在理解创作者的想法的基础上，还要考虑到非逻辑的部分，思考应该如何设计沟通方式。当我开始这样思考时，自己的产出也发生了巨大变化。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/06_kawamoto_smiling.jpg
+  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/06_kawamoto_smiling.webp
   alt: 受访时展露笑容的河本拓
   caption: 受访中畅谈与创作者沟通心得的河本拓
 - type: dialogue
@@ -281,7 +281,7 @@ parallel_items:
   translation: 在内部讨论时，大家会自然而然地问：“这对宝可梦有好处吗？”我自入职以来也始终将这一点铭记于心，开展工作。
   role: answer
 - type: image
-  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/07_closing_duo.jpg
+  src: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/07_closing_duo.webp
   alt: 访谈现场对坐交谈的河本拓（左）与宇都宫崇人（右）
   caption: 访谈现场对坐交谈的河本拓（左）与宇都宫崇人（右）
 - type: dialogue

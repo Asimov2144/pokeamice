@@ -79,7 +79,7 @@ parallel_items:
   translation: 我从《宝可梦 黑·白》开始参与《宝可梦》系列的开发。作为策划，先后负责过地图、用户界面制作以及对战相关工作，在《宝可梦 太阳·月亮》（以下简称《太阳·月亮》）中担任了对战总监。
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director/ohmori_famitsu.jpg
+  image: /assets/img/interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director/ohmori_famitsu.webp
   alt: 《宝可梦 究极之日·究极之月》总监岩尾和昌在海报前接受《周刊Fami通》专访
   caption: 首次出任系列正作总监的岩尾和昌
 - speaker: 提问
@@ -123,7 +123,7 @@ parallel_items:
   translation: Z招式能够被玩家们接受，我感到非常安心。加入新要素时，当然也会有不安，毕竟需要与既有要素保持平衡。我一边小心翼翼，生怕破坏至今构筑起来的对战深度与策略性，一边推进新要素的开发。从目前的对战环境来看，大家已经将Z招式纳入战术考量之中，这让我松了一口气。
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director/battle_screenshot.jpg
+  image: /assets/img/interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director/battle_screenshot.webp
   alt: 皮卡丘在《宝可梦 究极之日·究极之月》对战中施展电属性Z招式“终极伏特狂雷闪”
   caption: 皮卡丘施展电属性Z招式“终极伏特狂雷闪”
 - speaker: 提问
@@ -185,7 +185,7 @@ parallel_items:
   translation: 我觉得最终成品很符合岩尾的风格。他至今为止负责过地图、对战、通信功能等多种多样的要素，我一直认为他具备在综合考量游戏整体的同时，深入打磨个别要素的能力。这次虽然是他首次担任总监，但游戏的整体平衡做得非常好。
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director/iwao_famitsu.jpg
+  image: /assets/img/interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director/iwao_famitsu.webp
   alt: 《宝可梦 究极之日·究极之月》制作人大森滋接受《周刊Fami通》专访单人照
   caption: 本作首次转任制作人的大森滋
 - speaker: 提问

@@ -68,10 +68,10 @@ parallel_items:
 - original: それが、人気の「ポケモンワンダー」。50匹以上のポケモンを探し出すネイチャーアドベンチャーです。
   translation: 那便是人气项目《Pokémon WONDER》——一场寻找 50 余只宝可梦的自然冒险。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/001.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/001.webp
   alt: 藏身在读卖乐园森林真实草丛中的走路草。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/002.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/002.webp
   alt: 混迹于真实橡果堆中的橡实果。
 - original: そのプロジェクトリーダーを任されたのは、株式会社「ポケモン」の津田明子さん。
   translation: 担纲这一项目负责人的，是株式会社宝可梦的津田明子。
@@ -93,10 +93,10 @@ parallel_items:
 - original: その理由は「ポケモンは、それぞれ個性を持った生き物」のため。「ポケモンワンダー」ではその生態に基づいた場所にポケモンたちが隠れています。
   translation: 原因在于“宝可梦是各自拥有个性的生物”。在《Pokémon WONDER》中，宝可梦们正是依照各自的生态藏身于相应之处。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/004.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/004.webp
   alt: 以棕榈叶与竹枝自然编织而成、栖息在枝头的铁甲蛹。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/005.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/005.webp
   alt: 以真实树叶覆身、垂挂于林木枝间的结草儿。
 - type: heading
   level: 2
@@ -107,7 +107,7 @@ parallel_items:
 - original: 「大人も子どもも楽しめる企画をいつも作れるように」意識している津田さんの狙い通り、親世代にも喜ばれているようです。
   translation: 正如津田时刻追求“做出大人与孩子都能享受的企划”的初衷，活动同样深受父母一代欢迎。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/006.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/006.webp
   alt: 津田明子在读卖乐园现场与体验《Pokémon WONDER》的亲子游客交流。
 - type: heading
   level: 2
@@ -124,18 +124,18 @@ parallel_items:
 - original: 相手がポケモンを知っている前提で話さず、「すごいのはポケモンであって自分ではない」という、常に謙虚な姿勢を忘れません。
   translation: 她从不预设对方一定了解宝可梦，始终怀着“了不起的是宝可梦，而不是我自己”的谦逊态度。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/007.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/007.webp
   alt: 仙台拉普拉斯限定咖啡厅内的吉利蛋、拉普拉斯与小拳石玩偶。
 - original: スタジオでは、YOUさんが「ポケモンやってた？」と聞くと、長濱ねるさんは「めちゃくちゃやってましたよ」と笑顔。長濱さんに「26年はすごいよね、（ポケモンより）年下だよ」と伝えるYOUさんは、「『ピカチュウ兄さん』って呼ばなきゃ」とアドバイスし、笑わせました。
   translation: 演播室中，YOU 问长滨祢留“玩过宝可梦吗？”，长滨笑着答“玩得特别多”。YOU 感慨“26 年真厉害，你比宝可梦还小呢”，还打趣建议她“得叫一声‘皮卡丘哥’才行”，引来全场笑声。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/008.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/008.webp
   alt: 『7 Rules』演播室嘉宾长滨祢留笑着回忆游玩宝可梦的经历。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/009.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/009.webp
   alt: 『7 Rules』演播室主持嘉宾 YOU 谈论宝可梦 26 周年的画面。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/010.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/010.webp
   alt: 『7 Rules』演播室嘉宾本谷有希子听闻趣谈后展露笑颜。
 - type: heading
   level: 2
@@ -156,7 +156,7 @@ parallel_items:
 - original: また、夫の趣味であるスノーボードにも毎年付き合っているそうで、「ずっと一緒に楽しめるものを持っておきたい」とお互いに趣味の共有をしています。
   translation: 她每年也会陪丈夫去玩他热爱的单板滑雪，抱着“希望一直拥有能共同享受的乐趣”的想法，彼此分享爱好。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/011.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/011.webp
   alt: 休息日里，津田明子在家中客厅与丈夫一起进行宝可梦游戏对战。
 - type: heading
   level: 2
@@ -167,7 +167,7 @@ parallel_items:
 - original: もともとエンターテインメントに疎いタイプだったという津田さん。「ここで働く以上、それではダメだ」と、いろいろな人の関心事にも目を向けます。
   translation: 津田自称原本不太懂娱乐领域，但她觉得“既然在这里工作，那样可不行”，于是主动关注身边各种人的兴趣所在。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/012.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/012.webp
   alt: 戴着拉普拉斯图案口罩、在活动现场与合作方交流的津田明子。
 - type: heading
   level: 2
@@ -182,7 +182,7 @@ parallel_items:
 - original: ポケモンが愛され続けるために、日々奮闘しています。
   translation: 为了让宝可梦一直被喜爱下去，她每日都在全力奔走。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/013.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/013.webp
   alt: 站在读卖乐园户外林地前的津田明子。
 - original: スタジオのセットにも3匹のポケモンが隠れているということで、キャスト総出で探すことに。必死に探す中、青木崇高さんが「モンジャラ」と「チュリネ」を発見。ラストの「トランセル」を尾崎世界観さんが見つけると、YOUさんは「もっと50匹くらいやってほしい」と盛り上がりを見せました。
   translation: 演播室布景里也藏着 3 只宝可梦，嘉宾全员出动搜寻。一番苦寻后，青木崇高发现了“蔓藤怪”和“百合根娃娃”；待尾崎世界观找出最后一只“铁甲蛹”，YOU 兴致高昂地喊着“真想再找个 50 只左右”。
@@ -190,6 +190,6 @@ parallel_items:
   image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/014.jpg
   alt: 『7 Rules』演播室嘉宾青木崇高认真搜寻藏在绿植布景中的宝可梦。
 - type: image
-  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/015.jpg
+  image: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/015.webp
   alt: 『7 Rules』演播室嘉宾尾崎世界观在绿植布景间寻找隐藏宝可梦。
 ---

@@ -58,7 +58,7 @@ parallel_items:
   translation: "声音团队采用四人体制。我最近虽以负责BGM为主，但每位成员都要求既能做BGM也能做音效（SE）。最新项目《宝可梦 黑·白》由我统筹游戏音频制作，我会结合四人各自的专长因材分配，比如某种场景的曲子适合谁来写，每个细节都会反复琢磨最佳方案。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/001.jpg
+  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/001.webp
   alt: Steinberg 专访 GAME FREAK 声音团队：走进《宝可梦 黑·白》音频工作流与叫声设计幕后_001
 - speaker: Steinberg
   original: ゲームフリークの音楽制作システムについて教えてください。
@@ -89,14 +89,14 @@ parallel_items:
   translation: 在GAME FREAK，声音团队是如何参与游戏制作的？
   role: question
 - type: image
-  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/002.jpg
+  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/002.webp
   alt: Steinberg 专访 GAME FREAK 声音团队：走进《宝可梦 黑·白》音频工作流与叫声设计幕后_002
 - speaker: 景山将太
   original: 一般的なゲーム制作だとディレクターから、こういう場面の音楽をお願いしますとか、爆発音 1、2、3といった効果音リストを渡されて、指示通りに制作するケースが多いかもしれません。ゲームフリークではむしろ、「こういう音をつけたい」とか、「この音楽でいこう」とか、「この場面ではこういう演出がよいだろう」など、サウンド側から積極的にゲームの企画に参画していくことが多いです。最新作「ポケットモンスターブラック・ホワイト」は、特に ”インタラクティブサウンド（プレイヤーの状況、感情に合わせて音楽が変化する）” といってサウンドチームが主体となって企画を作り上げていくという手法をとりました。私は主にゲームプログラマーとやりとりしながらサウンドシステムを一緒に創りました。ゲーム中の音楽データのロードの仕組みやゲームハードのことを知ることも必要で大変な面もありますが、音楽側からも引っ張ってゲームを作り上げていけるので、とても面白くてやりがいがあります。
   translation: "一般游戏开发中，往往是总监给出“这个场景配这种音乐”或“爆炸音1、2、3”之类的音效清单，按要求制作居多。但在GAME FREAK，更多是由声音团队主动参与企划，提出“想配这种音”“这里用这段音乐”“这场面这样演出更好”等建议。新作《宝可梦 黑·白》尤其采用了“交互式音频（音乐随玩家状态和情绪变化）”的手法，由声音团队主导推进企划。我主要与游戏程序员配合，共同搭建声音系统。虽然需要了解游戏音频数据加载机制和硬件知识，挺辛苦的，但能从音乐一侧牵引着把游戏做出来，非常有趣，也很有成就感。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/003.jpg
+  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/003.webp
   alt: Steinberg 专访 GAME FREAK 声音团队：走进《宝可梦 黑·白》音频工作流与叫声设计幕后_003
 - speaker: Steinberg
   original: ポケモン独特の仕事はありますか？
@@ -115,7 +115,7 @@ parallel_items:
   translation: "音乐制作功底自不必说，对内置音源和开发器材的了解同样必不可少。任天堂DS内置音源的复音数有限，如何在限制内构建声音，正是声音设计师展现个性与技艺的地方，所以我们非常讲究。比如鼓组里某个音符实际演奏时虽然会打，但听感上省去也无妨；又或者贝斯与钢琴和弦的最低音同度重合时，删掉一个也没问题——连同声部编排在内，都要绞尽脑汁精密计算来取舍音符。除音乐性外，还要动用极细致的MIDI编写技巧。复音数还要把音效（SE）一并算进去，真是全靠手艺（笑）。另一项关键是游戏的数据容量，如何在有限容量里做出好声音，十分考验功力。画面数据和音频数据争夺容量的事也时有发生（笑），把数据压缩得紧凑同样是必备技能。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/004.jpg
+  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/004.webp
   alt: Steinberg 专访 GAME FREAK 声音团队：走进《宝可梦 黑·白》音频工作流与叫声设计幕后_004
 - speaker: Steinberg
   original: サントラCD 「ポケモンブラック・ホワイト スーパーミュージックコレクション」 の聞きどころは？
@@ -134,7 +134,7 @@ parallel_items:
   translation: "我很喜欢Cubase的MIDI功能，钢琴卷帘和列表视图格外清晰易读。游戏制作中时刻要与数据容量和复音数搏斗，用逻辑编辑器可以方便地精简数据、批量缩短音符时值。逻辑编辑器深奥到据说能单独写一本书，要是能只选中最高音或根音来编辑就更棒了。我一直用Cubase的原因之一，是身边用它的人多，游戏音乐圈同行也不少，交流很方便。此外，从入门到进阶的教程书籍也很丰富，正说明用户众多、支持完善。"
   role: answer
 - type: image
-  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/005.jpg
+  image: /assets/img/interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase/005.webp
   alt: Steinberg 专访 GAME FREAK 声音团队：走进《宝可梦 黑·白》音频工作流与叫声设计幕后_005
 - speaker: 景山将太
   original: 不満というほどではないですが、Cubase の分解能表示が特殊なこととか、また、5.5アップデートでコントローラーレーンの表示が突然変わってしまったので、若干慣れるまで使いづらく感じました。アップデートするたびに追加される機能はいつもおもしろいなと思うものが多くて楽しみですが、5.5アップデートのように、ユーザーインタフェース部分がある程度変わってしまうものについてはやっぱり最初は戸惑うので、前の表示に戻す機能があるといいですね。また、ゲーム制作や映像制作の現場においてニーズが高いと思うのですが、Cubase で MA 作業して映像データの書き出しまでできる機能が追加されるとすごくいいですね。Cubase 5 ではマルチチャンネルエクスポート、PitchCorrect、LoopMash の機能が気に入っています。Cubase 6 が発表されましたが、LoopMash が 2 になってさらにおもしろいことができそうですし、ノートエクスプレッションやコントローラーのスケーリングツールなどは MIDI 制作に画期的なアプローチができそうで今から楽しみです。
@@ -145,7 +145,7 @@ parallel_items:
   original: ""
   translation: 第3章：步入游戏音乐之道的原点与致未来创作者的寄语
 - type: image
-  image: /assets/img/interviews/2015-11-20-interview-steinberg-gamefreak-sound-cubase/gamefreak-10.jpg
+  image: /assets/img/interviews/2015-11-20-interview-steinberg-gamefreak-sound-cubase/gamefreak-10.webp
   caption: "调音台前的景山将太。"
   alt: 景山将太在调音台
 - speaker: Steinberg

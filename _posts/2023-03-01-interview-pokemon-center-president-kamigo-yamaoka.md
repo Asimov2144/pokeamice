@@ -34,7 +34,7 @@ source_kind: official_interview
 interviewer: 株式会社宝可梦中心 招聘团队
 interviewee: 上乡赖臣（代表取缔役社长）、山冈梢（执行役员）
 organization: 株式会社ポケモンセンター / 株式会社ポケモン
-hero_image: /assets/img/interviews/pokemoncenter-01/img_mainX7BrJsqY.jpg
+hero_image: /assets/img/interviews/pokemoncenter-01/img_mainX7BrJsqY.webp
 source:
   title: 代表取締役社長 上郷頼臣 × 執行役員 山岡梢｜株式会社ポケモンセンター 採用サイト
   url: https://recruit.pokemon.co.jp/pokemoncenter/interview/01/
@@ -54,7 +54,7 @@ topics:
 - 人才招聘
 parallel_items:
 - type: image
-  image: /assets/img/interviews/pokemoncenter-01/img_mainX7BrJsqY.jpg
+  image: /assets/img/interviews/pokemoncenter-01/img_mainX7BrJsqY.webp
   caption: 株式会社宝可梦中心代表取缔役社长上乡赖臣（左）与执行役员山冈梢（右）
   alt: 株式会社宝可梦中心社长上乡赖臣（左）与执行役员山冈梢（右）在皮卡丘毛绒玩偶墙前并肩微笑合影
 - type: heading

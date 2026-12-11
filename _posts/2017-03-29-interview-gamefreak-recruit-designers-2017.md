@@ -46,7 +46,7 @@ recruit:
   date_basis: 同一网址 2016-03-02 的快照仍是 2015 年那组设计师，2017-03-29 已换成这一篇
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-designers-2017/keyvisual.png
+  src: /assets/img/interviews/gamefreak-recruit-designers-2017/keyvisual.webp
   alt: 访谈主视觉横幅：从左至右依次为角色建模师J.K.、特效设计师Y.U.与特效设计师H.O.在座谈中微笑交谈的合影，下方标注“我加入GAME FREAK的理由——图形设计师篇”
 - type: text
   original: '近年多種多様な経歴の人達が入社してきてくれているグラフィックセクション。
@@ -73,7 +73,7 @@ parallel_items:
 
     爱好是打麻将，能和形形色色的人轻松交流正是麻将的魅力所在。'
   role_zh: 角色建模师
-  avatar: /assets/img/interviews/gamefreak-recruit-designers-2017/profile_01.png
+  avatar: /assets/img/interviews/gamefreak-recruit-designers-2017/profile_01.webp
 - type: profile
   speaker: Y.U.
   speaker_orig: Y.U. エフェクトデザイナー
@@ -88,7 +88,7 @@ parallel_items:
 
     我是个彻头彻尾的游戏玩家，除了玩主机游戏，也喜欢和伙伴们热热闹闹地一起玩街机和桌游。'
   role_zh: 特效设计师
-  avatar: /assets/img/interviews/gamefreak-recruit-designers-2017/profile_02.png
+  avatar: /assets/img/interviews/gamefreak-recruit-designers-2017/profile_02.webp
 - type: profile
   speaker: H.O.
   speaker_orig: H.O. エフェクトデザイナー
@@ -103,7 +103,7 @@ parallel_items:
 
     爱好是玩游戏和做饭，另外非常喜欢鸟，家里还养着鸟。'
   role_zh: 特效设计师
-  avatar: /assets/img/interviews/gamefreak-recruit-designers-2017/profile_03.png
+  avatar: /assets/img/interviews/gamefreak-recruit-designers-2017/profile_03.webp
 - type: heading
   level: 2
   original: 自分が子どもの頃から遊び続けているゲームを作ってみたい
@@ -129,7 +129,7 @@ parallel_items:
 
     毕业后如愿进了游戏公司。入职上一家公司时原本志愿是场景建模，但综合人手和个人特长的考量，最终走上了特效设计岗位。'
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-designers-2017/photo_01.png
+  src: /assets/img/interviews/gamefreak-recruit-designers-2017/photo_01.webp
   alt: 角色建模师J.K.戴黑框眼镜、穿深色针织开衫，坐在会议桌前受访发言
 - type: text
   speaker: H.O.
@@ -174,7 +174,7 @@ parallel_items:
   original: 最終的にゲームフリークに決めた理由は何ですか？
   translation: 最终选择GAME FREAK的理由是什么？
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-designers-2017/photo_02.png
+  src: /assets/img/interviews/gamefreak-recruit-designers-2017/photo_02.webp
   alt: 特效设计师H.O.戴橄榄绿针织帽、穿暗红色开衫与黑白条纹上衣，坐在桌前微笑受访
 - type: text
   speaker: J.K.
@@ -217,7 +217,7 @@ parallel_items:
   role: answer
   translation: 我是特效设计团队的负责人，平时也会帮忙做过场演出。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-designers-2017/photo_03.png
+  src: /assets/img/interviews/gamefreak-recruit-designers-2017/photo_03.webp
   alt: 特效设计师Y.U.戴眼镜、穿深棕色针织开衫与条纹衬衫，坐在桌前凝神受访发言
 - type: heading
   level: 2

@@ -34,7 +34,7 @@ parallel_items:
   original: 'Crónica: iDÉAME Kids con Junichi Masuda y Shigeru Ohmori en Barcelona'
   translation: レポート：バルセロナで開催されたiDÉAME Kidsに増田順一氏と大森滋氏が登壇
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_01_2014-10-31-12.31.35_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_01_2014-10-31-12.31.35_lzn-700x466.webp
 - original: WHO’S THAT POKEMÓN?
   translation: このポケモン、だーれだ？
   speaker: 司会／子どもの質問
@@ -42,7 +42,7 @@ parallel_items:
 - type: image
   image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_02_2014-10-31-09.15.26_lzn-150x150.jpg
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/001.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/001.webp
 - original: 'Este fin de semana es el XX’avo Salón del Mangui Manga en BCN. Para esta 20º cumpleaños se han elegido unos protagonistas muy conocidos: los Pokémon. Y dentro de los eventos de promoción de Rubí Omega y Zafiro Alfa hay una serie de actividades dentro y fuera del salón. Y unos invitados muy especiales: Junichi Masuda y Shigeru Ohmori ¡en persona! La mañana del 31 en un privado  céntrico colegio de la capital estos respondieron algunas preguntas preparadas por los alumnos.'
   translation: 今週末、バルセロナで第20回サロン・デル・マンガ（Salón del Mangui Manga）が開催される。この20回目の節目を飾る主役として、非常に有名な存在が選ばれた。そう、ポケモンだ。そして『オメガルビー・アルファサファイア』のプロモーションイベントの一環として、会場内外でさまざまな催しが用意されている。さらに、とても特別なゲストとして、増田順一氏と大森滋氏本人が登場！ 10月31日の午前中、バルセロナ中心部にある私立学校で、生徒たちが用意した質問に答えてくれた。
 - original: Y un pescado se desplazó ahí para cubrirlo para Topofarmer. Tan elegante cómo se podía ser.  No os quejaréis, eh?
@@ -52,19 +52,19 @@ parallel_items:
 - original: Poco antes de las 10:30 aparecía la comitiva del equipo de Nintendo al completo, discretamente, y les presentaban al personal del colegio Lestonnac en el interior.
   translation: 10時30分少し前、任天堂チーム一行がひっそりと姿を現し、会場内ではレストナック校のスタッフに紹介されていた。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_03_2014-10-31-10.23.03_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_03_2014-10-31-10.23.03_lzn-700x466.webp
 - original: Duru Duru Duru. Moshi moshi? Duru? Uguu! Valors!
   translation: ドゥル ドゥル ドゥル。もしもし？ ドゥル？ うぐぅ！ バロールズ！
 - original: Mientras los presentaban me dieron la acreditación de «visitante» (quedarme atrapado en un instituto/cole de primaria es peligroso y es una pesadilla que a veces tengo) y me condujeron a una sala para encuentros informales, reuniones, etc… que tiene el colegio Lestonnac.
   translation: 紹介を受けている間に、僕は「来賓」の認証バッジを受け取った（学校や小学校に閉じ込められるのは危険だし、たまに見る悪夢でもある）。そして、レストナック校にある非公式なミーティングや打ち合わせなどに使われる部屋へと案内された。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_04_2014-10-31-10.30.02_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_04_2014-10-31-10.30.02_lzn-700x466.webp
 - original: '¡Comida y asiento! 😀 Para los invitados D:'
   translation: '食事と席だ！ 😀 ゲストの皆さんには D:'
 - original: Para llenar un poco el rato hasta el evento  y apartarlos un poco de la entrada Masuda y Ohmori fueron conducidos a esta sala. Les presentaron la figura «típica» de «la castanyera» y les dieron a probar unos panellets.
   translation: イベント開始までの時間を埋め、入口から少し離れた場所に移動してもらうため、増田氏と大森氏もこの部屋へ案内された。二人には「カスタニェーラ」の伝統的な人形が紹介され、パネレッツを試食してもらった。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_05_2014-10-31-10.34.04-525x700.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_05_2014-10-31-10.34.04-525x700.webp
 - original: «Oye Shigeru, se me acaban de ocurrir unas ideas para pokemóns»
   translation: ねえ大森さん、今ポケモンのアイデアが思いついたんだけど
 - original: Después de este momento fugaz de encuentro cultural, tener la santa potra de estar en el lugar correcto el momento correcto y que el móvil sacara UNA MALDITA FOTO BIEN, tanto Ohmori cómo Masuda saludaron y dieron la mano a  los alumnos de bachillerato del centro. Y a un servidor, que se puso de estrangis en esa cola :).
@@ -72,13 +72,13 @@ parallel_items:
 - original: El evento tuvo lugar en la sala de Actos de Lestonnac. Bonita, grande. La prensa y bachillerato al fondo gallinero. Por que claro, es iDeame Kids y el público que iba a copar las localidades eran niños de 4º de primaria.
   translation: イベントはレストナック校の講堂で行われた。きれいで広い会場だ。プレス席と高校生は後方の二階席に。というのも、これはiDÉAME Kidsであり、客席を埋めるのは小学4年生の子どもたちだからだ。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_06_2014-10-31-10.45.26_lzn-525x700.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_06_2014-10-31-10.45.26_lzn-525x700.webp
 - original: Más cómodo, más amplio y con más proyectores que vuestras casas.
   translation: 皆さんの家よりも快適で、広く、プロジェクターも多い。
 - original: Después de llenar el auditorio con un montoncito de gente pequeña y alegre enanos de circo hobbits enanos gnomos empezó el evento. Una presentación iba mostrando las preguntas que los alumnos habían preparado de antemano y Ohmori y/o Shigeru las respondían.
   translation: たくさんの小さな、元気いっぱいの子どもたち——サーカスの小人、ホビット、小人、ノーム——で講堂が埋まった後、イベントが始まった。スクリーンには生徒たちが事前に用意した質問が映し出され、大森氏や増田氏がそれに答えていった。
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_07_2014-10-31-11.13.42_lzn-700x467.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_07_2014-10-31-11.13.42_lzn-700x467.webp
 - original: Foto patrocinada por los autores de Song 2y Motorola MotoG
   translation: 写真は『Song 2』の作者とMotorola MotoGの提供でお届けします
 - original: Así que sin más dilación os pongo la transcripción del evento. Realizada por un servidor, que tecleaba furiosamente en el móvil que además tiene autocorrect. Puede que en alguna de las intervenciones cortas me confunda quien dijo qué, y recordad, si veis algún error muy basto, es el pulpo autocorrect.
@@ -236,7 +236,7 @@ parallel_items:
   speaker: 増田順一
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_08_250px-255Torchic.png
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_08_250px-255Torchic.webp
 - original: Cuando salió Rubí y Zafiro éste era uno de los tres iniciales. Al ver ese pollito tipo fuego nos es familiar, en todos los países. Además salía en la introducción de X/Y.
   translation: 『ルビー・サファイア』が発売されたとき、このポケモンは最初の3匹のうちの1匹でした。あの炎タイプのひよこを見ると、どの国でも親しみやすいですよね。それに『X・Y』のオープニングにも登場していました。
   speaker: 増田順一
@@ -246,7 +246,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_09_250px-383Groudon.png
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_09_250px-383Groudon.webp
 - original: A mi me gustan los Pokémon chulos e imponentes. Este ya tiene 12 años, pero en Omega Rubí y Alfa Zafiro se podrá ver su verdadera forma forma mediante la regresión primigenia (a.k.a la preevolución supongo)
   translation: 僕はかっこよくて迫力のあるポケモンが好きなんです。このポケモンはもう12歳になりますが、『オメガルビー・アルファサファイア』ではゲンシカイキによってその真の姿を見ることができます（要するに「進化前」ってことだろう、たぶん）
   speaker: 大森滋
@@ -258,9 +258,9 @@ parallel_items:
 - original: (Shigeru, y más tarde cuatro estudiantes del centro suben al escenario)
   translation: （大森氏が、続いて同校の生徒4人がステージに上がる）
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_10_2014-10-31-11.46.42_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_10_2014-10-31-11.46.42_lzn-700x466.webp
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_11_2014-10-31-12.25.18_lzn-700x536.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_11_2014-10-31-12.25.18_lzn-700x536.webp
 - original: El Groudon de Shigeru, la firma de Masuda y el resto de dibujos
   translation: 大森さんの描いたグラードン、増田さんのサイン、そしてその他のイラスト
 - original: Qué kawaii, ¿no?
@@ -294,5 +294,5 @@ parallel_items:
 - original: Mención especial al Pikachu Kawaii
   translation: 特別賞はかわいいピカチュウに
 - type: image
-  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_16_2014-10-31-12.25.44_lzn-700x466.jpg
+  image: /assets/img/interviews/2014-11-01-interview-topofarmer-ideame-masuda-ohmori/ideame_kids_16_2014-10-31-12.25.44_lzn-700x466.webp
 ---

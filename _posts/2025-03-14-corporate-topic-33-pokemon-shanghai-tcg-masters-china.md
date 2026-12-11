@@ -19,7 +19,7 @@ interview_id: PKMN-1083
 organization: 株式会社宝可梦 / 宝可梦（上海）玩具有限公司
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/000.jpg
+hero_image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 经营与管理
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/000.jpg
+  image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/000.webp
   alt: 2024宝可梦北京大师赛中国国际展览中心外景：展馆外墙悬挂印有阿尔宙斯与凤王插画的巨幅赛事横幅，入口广场中央矗立着大型皮卡丘充气玩偶，众多观众在雨后广场往来拍照
 - type: heading
   level: 2
@@ -71,7 +71,7 @@ parallel_items:
 - original: 細やかな議論と調整の末、ついに念願の「マスターズ」開催が決定。広い国土と多大な人口を有する中国で、多くの人に参加してもらうため、広州、北京、深圳、上海の4つの都市を巡ることになりました。
   translation: 经过细致探讨与协调，期盼已久的“宝可梦大师赛”终于敲定举办。考虑到中国幅员辽阔、人口众多，为了让更多人参与其中，赛事决定巡回广州、北京、深圳、上海四座城市。
 - type: image
-  image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/002.jpg
+  image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/002.webp
   alt: 宝可梦北京大师赛京剧开幕式演出：身着华丽戏服与靠旗的京剧演员在舞台红光下敲击绘有精灵球图案的大鼓，右后方亮起“宝可梦集换式卡牌游戏”发光标志
 - original: 「マスターズ」では、開催地の特色を活かした演出を行っています。万里の長城をはじめ数々の文化遺産を有する北京では、伝統的な建築物をモチーフにした会場デザインを採用し、中国の伝統芸能・京劇を用いた開幕式を実施。ハイテク産業で知られる深圳では、会場全体にサイバー感あふれる演出を取り入れています。優勝者が手にするトロフィーも、それぞれの都市をイメージしたデザインにしました。
   translation: “大师赛”注重结合举办地特色。在坐拥万里长城等众多文化遗产的北京，会场采用传统建筑元素设计，并以中国传统艺术京剧拉开开幕式序幕；在以高科技产业闻名的深圳，全场融入了充满赛博感的视觉呈现。冠军奖杯也分别以各座城市为灵感量身打造。
@@ -86,7 +86,7 @@ parallel_items:
 - original: たとえば、大会の2～3週間前からさまざまな場所でポケモンと出会えるプレイベント。深圳では高さ約10メートルの巨大なカビゴンのバルーンを市内の公園に設置したほか、上海では街の主要道路をピカチュウが練り歩くイベント「ピカチュウ大量発生チュウ」を実施しました。
   translation: "例如赛前2至3周起，各地便会陆续推出能邂逅宝可梦的预热活动。深圳在市内公园安置了高约10米的巨型卡比兽气球，上海则在城市主干道举办了皮卡丘列队巡游活动“皮卡丘大量发生中”。"
 - type: image
-  image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/003.jpg
+  image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/003.webp
   alt: 深圳大师赛预热活动城市公园实景：现代高楼环绕的草坪山坡上躺着高约10米的巨型卡比兽充气气球，步道上的市民与粉丝纷纷举起手机合影
 - original: 大会当日は「カーニバル」と呼ばれるアトラクションも用意しています。スタンプラリーや展示イベント、バスケットボールのシュートゲームなど、誰でも存分にポケモンの世界を体感できるよう工夫しました。なかには、都市ごとに異なるイベントを目的に「マスターズ」を巡るファンもいるようです。
   translation: 赛事当天还设有“嘉年华”游乐区，涵盖集章打卡、主题展览及篮球投篮游戏等项目，让每位到场者都能尽情感受宝可梦世界。据说甚至有粉丝专门为了体验各城不同的活动而追随“大师赛”巡回各地。
@@ -99,7 +99,7 @@ parallel_items:
 - original: 会場を訪れるプレイヤーの中には、親がオープンリーグに、子どもがジュニアリーグに出場するなど、親子で参加する姿も見られます。オンラインでの交流が当たり前になりつつある昨今、目の前の相手と対戦したり、仲間と切磋琢磨したりする「マスターズ」は、親世代からも好意的に受け止められているようです。
   translation: 会场中还能见到不少亲子同行的身影，如父母参加公开组、孩子参加儿童组。在线上交流日益普及的当下，能够与眼前对手面对面对战、与伙伴切磋共进的“大师赛”，同样赢得了家长一代的好评。
 - type: image
-  image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/004.jpg
+  image: /assets/img/interviews/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china/004.webp
   alt: 深圳大师赛团队赛夺冠颁奖瞬间：身穿红白配色赛事外套的冠军队员们在绘有烈空坐的舞台背景前合力高举金色冠军奖杯欢呼庆祝
 - original: 担当者は「カードゲームプレイヤーが満足できる大会なのはもちろん、ポケモンに興味を持ちはじめた人たちがカードゲームに触れ、より深く魅力を知ってもらう場所であり続けたいと考えています」と今後の抱負を語ります。
   translation: 负责人谈及未来愿景：“我们不仅希望打造令卡牌玩家满意的赛事，更愿这里始终成为刚对宝可梦萌生兴趣的人们接触卡牌游戏、深入了解其魅力的场所。”

@@ -31,7 +31,7 @@ speaker_zh: {}
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-08-18-interview-gi-2017-usum-mode/001.jpg
+  image: /assets/img/interviews/2017-08-18-interview-gi-2017-usum-mode/001.webp
 - original: We're ending our stretch of exclusive features covering Pokémon with a video feature showing off Pokémon Ultra Sun and Ultra Moon in action. While visiting Game Freak, we stopped by the desk of Pokémon Ultra Sun and Ultra Moon's director Kazumasa Iwao and he showed off the Alola Photo Club. The game marks Iwao's directorial debut, and he has been with Game Freak since the development of Pokémon Black and White. For more information on the new mode before you watch the video, here's how the The Pokémon Company is explaining it...
   translation: ポケモンに関する独占特集の締めくくりとして、『ポケットモンスター ウルトラサン・ウルトラムーン』のプレイ映像をお届けする。ゲームフリークを訪問した際、私たちは『ポケットモンスター ウルトラサン・ウルトラムーン』でディレクターを務める岩尾和昌氏の席に立ち寄り、「アローラフォトクラブ」を紹介してもらった。本作は岩尾氏にとってディレクターデビュー作であり、氏は『ポケットモンスター ブラック・ホワイト』の開発からゲームフリークに在籍している。動画をご覧いただく前に、この新モードについて株式会社ポケモンが公開している解説を紹介しよう……
 - original: At the Alola Photo Club, you can take pictures with your Pokémon. You can choose from a variety of poses for yourself and your Pokémon and also freely control the composition of the shot, including the angle, and position of the subjects in the scene. By taking pictures with your Pokémon, you can deepen your friendship even more! After you’ve taken your picture, you can decorate the shot with various stamps and frames and share the finished result with other players using the communication features of the game.

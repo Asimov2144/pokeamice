@@ -19,7 +19,7 @@ interview_id: PKMN-1100
 organization: 株式会社宝可梦
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/000.jpg
+hero_image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -46,7 +46,7 @@ topics:
 - 品牌与设计
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/000.jpg
+  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/000.webp
   alt: 榻榻米桌面上陈列的“斯魔茶茶馆”主题茶具与咖啡馆甜点全景：木托盘上摆放着来悲粗茶茶碗抹茶拿铁、斯魔茶茶罐与皮卡丘饼干，旁侧配以甜点拼盘、精灵球造型茶壶及和风布艺周边
 - type: heading
   level: 2
@@ -59,14 +59,14 @@ parallel_items:
 - original: ポケモン図鑑には、ポケモンの名前やタイプのほかに、その特徴を一言で表す「分類」が記されている
   translation: ※注：宝可梦图鉴中，除了宝可梦的名字与属性外，还记有用一句话概括其特征的“分类”。
 - type: image
-  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/001.jpg
+  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/001.webp
   alt: 斯魔茶与来悲粗茶官方图鉴对照图：左为 1012 号茶罐造型的斯魔茶与茶杓，箭头指向右侧 1013 号头顶茶筅、栖息于茶碗中的进化形来悲粗茶
   caption: "抹茶宝可梦斯魔茶（左）及其进化形来悲粗茶"
   caption_original: "まっちゃポケモンのチャデス（左）と、進化形のヤバソチャ"
 - original: この2種のポケモンから着想を得て、「喫茶チャデスでのお茶会」をイメージしたオリジナルのグッズやカフェメニューが生まれました。
   translation: 团队从这两种宝可梦中汲取灵感，围绕“在斯魔茶茶馆举办茶会”的意象，打造出原创周边商品与咖啡馆限定菜单。
 - type: image
-  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/002.jpg
+  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/002.webp
   alt: 木桌上整齐陈列的“斯魔茶茶馆”全套宝可梦中心周边商品，包括和风抹茶绿桌旗、抱枕、束口袋、精灵球茶壶、陶器茶碗茶罐以及多款角色亚克力立牌
   caption: "以抹茶宝可梦斯魔茶为首，在“斯魔茶茶馆”里帮忙的宝可梦们化作了精致周边商品"
   caption_original: "まっちゃポケモンのチャデスをはじめ、「喫茶チャデス」でお手伝いをするポケモンたちをグッズ化"
@@ -79,7 +79,7 @@ parallel_items:
 - original: 考えた結果、和洋折衷でカジュアルな「和モダン」テイストのデザインをもとに、普段使いしやすいグッズや、大人も子どももつい注文したくなるようなカフェメニューを開発しました。
   translation: 几经思索，团队以和洋折衷、轻松雅致的“和风现代”设计风格为基础，开发了便于日常使用的周边商品，以及无论大人还是孩子都会忍不住点单的咖啡馆菜单。
 - type: image
-  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/003.jpg
+  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/003.webp
   alt: “斯魔茶茶馆”和风现代主视觉插画：以抹茶绿为主色调的茶馆内，皮卡丘端着茶杯迎客，周围点缀着斯魔茶、来悲粗茶、霜奶仙、木木枭与裙儿小姐
   caption: "“斯魔茶茶馆”主视觉图"
   caption_original: "「喫茶チャデス」のメインビジュアル"
@@ -88,13 +88,13 @@ parallel_items:
 - original: 企画担当者は商品の用途について、「みなさんに普段使いしてもらいたかったので、用途は限定していません。日常の食卓に取り入れやすくするため、茶入は調味料入れとしても、茶碗はどんぶりとしても使えるように、程よいサイズで設計しました」と説明します。
   translation: 企划负责人就商品用途解释道：“因为希望大家平时都能用起来，所以我们没有把用途定死。为了方便融入日常餐桌，茶罐兼顾调料罐之用，茶碗也可充当饭碗，特意将尺寸设计得恰到好处。”
 - type: image
-  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/004.jpg
+  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/004.webp
   alt: 白底双角度商品照：正面与背面展示陶器制成的“斯魔茶茶馆”斯魔茶调味料罐，侧面稳稳夹持着一根细长竹制茶杓
   caption: "“兼作茶罐的调味料罐 斯魔茶茶馆 斯魔茶”还原了它手持茶杓的姿态"
   caption_original: "「茶入にもなる調味料入れ 喫茶チャデス チャデス」は、茶しゃくを手に持つ姿を再現"
   pair: start
 - type: image
-  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/005.jpg
+  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/005.webp
   alt: 白底双角度商品照：侧面与俯视展示陶器制成的“斯魔茶茶馆”来悲粗茶茶碗，碗底内侧绘有绿色茶筅纹样
   caption: "“茶碗 斯魔茶茶馆 来悲粗茶”刻画了它把平日顶在头上的茶筅落在了碗里的可爱模样"
   caption_original: "「茶碗 喫茶チャデス ヤバソチャ」は、いつも頭に載せている茶せんを茶碗のなかに置き忘れてしまった様子を形づくった"
@@ -104,7 +104,7 @@ parallel_items:
 - original: 見分け方は、茶碗の底にあるマーク。ゲームで味わった「このヤバソチャはどっちだろう？」といったワクワクを、現実のグッズやカフェメニューでも感じることができます。
   translation: 辨别诀窍在于茶碗底部的印记。当年在游戏里暗自期待“这只来悲粗茶究竟是哪一种？”的雀跃之情，如今在现实的周边商品与咖啡馆餐品中也能切身体验。
 - type: image
-  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/006.jpg
+  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/006.webp
   alt: 《宝可梦 朱·紫 零之秘宝》游戏仰拍截图：两只悬浮于半空的来悲粗茶露出茶碗底部，左为无印记的“凡作的样子”，右为碗底带有认证印记的“杰作的样子”
   caption: "想要分辨这两只的不同，需要仔细观察"
   caption_original: "2匹の違いを見つけるには、注意深く観察する必要がある"
@@ -117,7 +117,7 @@ parallel_items:
 - original: 「チャデスとヤバソチャのおもてなし抹茶ラテ」は、ヤバソチャの茶碗に入った抹茶ラテに、チャデスの調味料容器に入った「追い抹茶」をお好みで追加して味わうセット。「喫茶チャデスのお茶会スイーツセット」は、和モダンなお茶会の雰囲気に合うポケモンを賑やかに配置しました。
   translation: “斯魔茶与来悲粗茶的款待抹茶拿铁”是一套将盛于来悲粗茶茶碗中的抹茶拿铁，按个人喜好洒入斯魔茶调味料罐中“追加抹茶”来品味的套餐；“斯魔茶茶馆的茶会甜点套装”则热闹排布了与和风现代茶会氛围相映成趣的宝可梦们。
 - type: image
-  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/007.jpg
+  image: /assets/img/interviews/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience/007.webp
   alt: 木桌上的宝可梦咖啡馆限定套餐实拍：左侧木托盘为来悲粗茶茶碗抹茶拿铁搭配斯魔茶抹茶罐，右侧玻璃圆盘为包含皮卡丘与木木枭造型甜点的茶会甜点套装
   caption: "“斯魔茶与来悲粗茶的款待抹茶拿铁”（左）与“斯魔茶茶馆的茶会甜点套装”"
   caption_original: "「チャデスとヤバソチャのおもてなし抹茶ラテ」（左）と「喫茶チャデスのお茶会スイーツセット」"

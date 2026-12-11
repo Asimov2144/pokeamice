@@ -3,7 +3,7 @@ archive_type: interview_translation
 layout: interview-editorial
 title: 巴哈姆特GNN 现场直击：Niantic × 宝可梦东京圆桌会议——《Pokémon GO》完成度仅10%？热潮超预期百倍与未来生态展望
 display_title: Niantic × 宝可梦东京圆桌会议：《Pokémon GO》完成度仅10%？
-hero_image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446175.JPG
+hero_image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446175.webp
 original_title: 《Pokemon GO》完成度僅 10%？熱潮超過預測 100 倍？開發秘辛圓桌會議深入報導
 date: '2016-09-30'
 era_skin: '2014'
@@ -56,7 +56,7 @@ parallel_items:
   original: 在這場會議中，Niantic 與 Pokémon 2 家公司合計有 8 名開發人員出席，以野村與江上周作為中心，闡述了開發過程與上市前的狀況，也聊了許多今後的展望。本篇報導將會為大家介紹當天的狀況，請有興趣的玩家們一起來看看。
   translation: 在这场会议中，Niantic 与宝可梦两家公司合计有 8 名开发人员出席，以野村与江上周作为核心，讲述了开发过程与上线前的情况，也聊了许多今后的展望。本篇报道将为大家介绍当天的内容，请有兴趣的玩家们一起来看看。
 - type: image
-  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446175.JPG
+  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446175.webp
   alt: 出席东京圆桌会议的Niantic与宝可梦双方8位核心开发成员在宝可梦玩偶架前手抱玩偶合影
   caption: 出席圆桌会议的双方核心团队合影（左起：Niantic 须贺健人、村井说人、河合敬一、野村达雄；宝可梦公司 江上周作、吉川佳一、远藤宪司、小川慧）
 - type: heading
@@ -127,7 +127,7 @@ parallel_items:
   translation: 《Pokémon GO》企划推进之时，《Ingress》还只有英文版，对日本玩家不够友好，加上偏科幻的世界观与界面设计，会让人觉得上手门槛偏高。江上提到，身为《Ingress》重度玩家的石原也说过“只要跨过这些门槛，《Ingress》其实非常有趣，实在可惜”。借鉴《Ingress》的这一经验，《Pokémon GO》确立了“轻度游戏”定位与“立刻就能上手”的低门槛方针。
   role: question
 - type: image
-  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446178.JPG
+  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446178.webp
   alt: 《Pokémon GO》总监野村达雄在东京圆桌会议桌前摊开双手侃侃而谈，背后木柜摆满宝可梦毛绒玩偶
   caption: 在东京圆桌会议上讲解《Pokémon GO》设计理念与实地测试过程的总监野村达雄
 - speaker: GNN取材班
@@ -171,7 +171,7 @@ parallel_items:
   alt: 《Pokémon GO》地图实机截图，显示多个宝可补给站正开启诱饵模块并飘散粉色花瓣
   caption: 《Pokémon GO》实机地图画面：多处宝可补给站同时使用诱饵模块（“撒花”）聚集宝可梦与玩家
 - type: image
-  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446181.JPG
+  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446181.webp
   alt: 《Pokémon GO》野外捕捉实机截图，画面中央出现一只CP 265的野生小拉达与待投掷的精灵球
   caption: 《Pokémon GO》野外捕捉实机画面：投掷精灵球捕捉野生小拉达
 - type: heading
@@ -243,7 +243,7 @@ parallel_items:
   translation: 最后，江上强调希望借由《Pokémon GO》，把这一品牌推广到家用主机尚不普及的地区。伴随着期盼《Pokémon GO》、《Ingress》以及主机版《宝可梦》系列携手共存共荣的展望，这场圆桌会议画上了句点。
   role: answer
 - type: image
-  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446185.JPG
+  image: /assets/img/interviews/2016-09-30-interview-gnn-pokemon-go-tokyo-roundtable/0001446185.webp
   alt: 蓝牙周边外设Pokémon GO Plus腕带官方产品图，采用红白精灵球造型主体配编织表带
   caption: 周边外设“Pokémon GO Plus”实机造型
 interviewer: GNN取材班

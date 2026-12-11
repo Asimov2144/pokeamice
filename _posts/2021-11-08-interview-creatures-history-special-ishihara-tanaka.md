@@ -39,7 +39,7 @@ source:
   source_type: media_interview
 original_link: https://www.creatures.co.jp/history_special_interview
 summary: 石原恒和与田中宏和回顾 Creatures 从 Ape 独立创立的经过、田中宏和就任社长的契机、两人的职责分工，以及《宝可梦乐园Wii》、宝可梦卡牌e、《Pokémon GO》等代表产品，并畅谈公司三大支柱与未来展望。
-hero_image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/027.png
+hero_image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/027.webp
 entities:
   people:
   - 石原恒和
@@ -63,14 +63,14 @@ workflow:
   published: draft
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/001.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/001.webp
   alt: Creatures 25周年特别对谈主视觉：石原恒和（左下）与田中宏和（右上）在棕色皮沙发上展开对谈
 - type: heading
   level: 2
   original: SPECIAL TALK
   translation: 特别对谈
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/002.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/002.webp
   alt: Creatures 会长石原恒和侧身像，回顾从 Ape 独立创立 Creatures 的黎明期
 - type: heading
   level: 2
@@ -96,10 +96,10 @@ parallel_items:
   translation: 当时我们的想法是以任天堂的平台为中心，能做什么就做什么。那段时期我们与任天堂的关系非常紧密，初期产品便诞生于这样的环境中。我们相继推出了由我担任制作人的《宝可梦 红·绿》（任天堂／Game Boy／1996年）以及《迷你四驱GB Let's&Go!!》（ASCII／Game Boy／1997年）等作品。Creatures 的历史便由此开启。
   note: 《迷你四驱GB Let's&Go!!》改编自漫画《四驱兄弟》（原题《爆走兄弟Let's&Go!!》）。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/003.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/003.webp
   alt: 坐在棕色皮沙发上微笑交谈的石原恒和
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/004.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/004.webp
   alt: Creatures 社长田中宏和侧身像，回忆当年受邀就任社长的经过
 - type: heading
   level: 2
@@ -124,21 +124,21 @@ parallel_items:
   translation: "我被叫到社长室，对方一句“田中先生，今后就由您当社长吧！”，我当场惊呼“诶——！”。我怎么看都不是经营者的料（笑），心里直犯嘀咕：“啊……得去买西装了……得穿皮鞋了……”（笑）。不过早在那之前很久，石原先生就曾邀我“要不要来负责宝可梦的主题曲？”，那对我来说才是最大的转折点。当时我心里莫名下定了决心，问妻子“这次的奖金能全花掉吗？”，一口气买齐了人声录音器材和合成器。那时供职的任天堂禁止副业，又恰好赶上种种事情重叠，我心想这或许是人生的一大节点，便在宝可梦歌曲走红约一年后联系了石原先生，专程去东京找他商量。我们在神田一家居酒屋的吧台边喝酒边聊。当时石原先生极其干脆地说：“田中先生，要是靠音乐已经攒够一年不愁吃穿的余力，那不就够了吗？”意思是只要生活无忧，不必想太多，放轻松过上一两年不就好了。就那一句话，把我压抑了好多年的心情“呼”地一下吹散了。对我而言，比起被叫进社长室那一幕，在居酒屋里的那番对话分量重得多。当时压根没想过以后会当 Creatures 的社长，但坐在吧台前，我仿佛在无声无息中为自己的未来做出了某种决断，那段奇妙的体验至今难忘。石原先生给了我这个契机，对我来说就像第二位生身之父。"
   note: 神田是东京千代田区的地名，居酒屋密集。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/005.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/005.webp
   alt: 坐在棕色皮沙发上侃侃而谈的田中宏和
 - type: heading
   level: 2
   original: 二人の役割分担
   translation: 两人的职责分工
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/006.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/006.webp
   alt: 石原恒和（左）与田中宏和（右）在“两人的职责分工”章节开怀大笑的对谈横幅
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/007.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/007.webp
   alt: 石原恒和在谈及职责分工时开怀大笑的特写（移动端裁切版）
   hidden: true
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/008.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/008.webp
   alt: 田中宏和在谈及职责分工时面露笑容的特写（移动端裁切版）
   hidden: true
 - original: 現在お二人はクリーチャーズの会長と社長の役職に就かれていますが、役割分担はどのように行っているのでしょうか。お二人ともクリエイティブの現場に携わっていらっしゃるので、お仕事の領域の棲み分けを知りたいです。
@@ -171,7 +171,7 @@ parallel_items:
   translation: 按分工来说，我的位置甚至可以说不在 Creatures 也无妨，只在需要的时候做需要的事。所以有好几年只有田中先生一人担任代表董事，我完全不插手。后来到了某个阶段，为了推动 Creatures 升级换代，觉得二楼有人坐镇会更稳妥，便重新深入参与进来。如今我是着眼于组织的未来，比较自由地参与其中。正因为保持着这种距离感，我并不是背负全部责任、事无巨细都亲自过目的状态——株式会社宝可梦那边全由我自己管，Creatures 这边则像是从旁插话。不过像《名侦探皮卡丘》（株式会社宝可梦／任天堂 3DS／2016—2018年）这样具有转折意义的作品，我也会作为制作人深度介入。
   note: 《名侦探皮卡丘》由株式会社宝可梦发行于任天堂 3DS 平台，2016年先推出数字下载版《新搭档诞生》，2018年发售完整实体版。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/009.jpg
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/009.webp
   alt: Creatures 代表产品拼图，包含初代宝可梦卡牌、宝可梦卡牌e、25周年纪念扩展包、《宝可梦乐园Wii》《宝可梦巡护员 光之轨迹》与《名侦探皮卡丘》等
 - type: heading
   level: 2
@@ -186,7 +186,7 @@ parallel_items:
   speaker: 田中宏和
   translation: 最令我难忘的与其说是某部成品，不如说是《宝可梦乐园Wii：皮卡丘的大冒险》（株式会社宝可梦／Wii／2009年）成型前的那段时期。当时的程序员在 Windows 电脑上做了一个草原场景，让 3DCG 皮卡丘在上面奔跑的原型演示。我拿起手柄试玩时，立刻有种“这或许大有可为”的手感。那时 GAME FREAK 制作的宝可梦还是 2D 像素的世界，而在开放式场景中放置 3D 宝可梦的那个演示，已隐约有如今《宝可梦》旷野地带的氛围。我觉得那是催生后来《宝可梦乐园》与《名侦探皮卡丘》的重要契机。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/010.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/010.webp
   alt: 石原恒和坐在皮沙发上双手捧着 Game Boy Advance 周边“卡牌e读取器”包装盒端详
 - original: クリーチャーズの作品の中で、最も胸を締め付けられる思いがするのは「ポケモンカードe」（任天堂／ゲームボーイアドバンス／2001年）です。ゲームボーイアドバンスの周辺機器「カードeリーダー」に4枚から8枚のポケモンカードを読み込めば、当時のROMカートリッジと同等のデータ量を供給できることが革新的でした。任天堂の山内さんも「紙で済むのなら、ぜんぶこれにしてしまえ」と極端なことを言ったぐらい面白い技術だったのです。自分の中でも盛り上がり、ゲームボーイアドバンスとポケモンカードゲームの組み合わせで、絶対にすごいものが出来上がると思って開発したのですが、結果は期待したようにはなりませんでした。そういう意味で「ポケモンカードe」は心に残る存在です。アイデアの大元には、元任天堂の横井軍平さんの「枯れた技術の水平思考」があります。時間が経って価格がこなれた技術から新しいアイデアを生み出すことが大事だ、と知ってはいたのですけれど。最先端のテクノロジーを使えば、もっと未来を見通せるし、先が開けるのでは、と思ったことが、実はそうでもなかった。それが自分の中ではショックで、重かったです。 先日、雑誌の企画でメディアアーティストの落合陽一さんと対談したのですが、彼は魔法使いになりたい、と言っていましたね。私の中で、魔法使いといえば、J・R・R・トールキンの小説『指輪物語』を映画化した『ロード・オブ・ザ・リング』に登場するガンダルフです。『ロード・オブ・ザ・リング』の冒頭でガンダルフがビルボ・バギンズの誕生日にやって来るシーンで、ビルボの甥っ子のフロド・バギンズが「遅いじゃないか」と言った時に「フロドよ、魔法使いは決して遅れない。そして早すぎることもない。魔法使いはまさにそのときに来るのだよ」と言います。この全能感は、とても大切です。早すぎもせず、遅すぎもしない。自分が決めた“この時”が、最もジャストな時間。つまり、自分たちが仕掛けるタイミングも、人がものを受け取ってくれる時も、ぴったり合っている状態です。
   role: answer
@@ -194,11 +194,11 @@ parallel_items:
   translation: "在 Creatures 的作品中，最让我揪心的是“宝可梦卡牌e”（任天堂／Game Boy Advance／2001年）。只要用 Game Boy Advance 周边设备“卡牌e读取器”刷入4到8张宝可梦卡牌，就能提供与当时 ROM 卡带相当的数据量，这项技术非常革新。连任天堂的山内先生都曾说出“要是用纸就能搞定，干脆全换成这个吧”这样极端的话，足见其趣味。我自己当时也备受鼓舞，满以为 GBA 与宝可梦卡牌结合定能做出惊人之作，结果却未达预期。从这个意义上讲，“宝可梦卡牌e”始终萦绕在我心头。这个构想原本源于前任天堂横井军平先生的“成熟技术的水平思考”——我明明知道从历经沉淀、成本亲民的技术中孕育新创意有多重要，当时却以为只要用上最尖端的技术就能望见更远的未来、闯出新路，现实却并非如此。这件事给我的冲击很大，至今觉得沉重。前阵子我在杂志企划中与媒体艺术家落合阳一对谈，他说自己想成为魔法师。在我心里，提到魔法师就会想到改编自 J·R·R·托尔金小说《魔戒》的电影《指环王》中的甘道夫。影片开头甘道夫赶来参加比尔博·巴金斯的生日宴，比尔博的侄子弗罗多责怪他“怎么迟到了”，甘道夫回答：“弗罗多，魔法师从不迟到，也不会早到，魔法师恰好在恰当的时刻到来。”这种掌控全局的分寸感至关重要——不早也不晚，自己定下的“此刻”正是最佳节点，也就是我们出手的时机与大众接纳的时机严丝合缝的状态。"
   note: 横井军平是任天堂前开发第一部部长，以“成熟技术的水平思考”理念闻名。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/011.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/011.webp
   alt: 石原恒和双手捧着“卡牌e读取器”包装盒的竖版裁切图
   hidden: true
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/012.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/012.webp
   alt: 将“耿鬼”宝可梦卡牌e刷过安装在 Game Boy Advance 上的“卡牌e读取器”实拍图
 - original: 『ポケモン GO』（株式会社ポケモン／iOS、Android／2016年）は、その好例だと思います。最先端だったGPSの技術が普及して、スマートフォンが人々の手に行き渡って、人と道路の位置情報を正確に把握できるようになった頃に、『Ingress』（ナイアンティック／iOS、Android／2015年）がリリースされました。そして、『Ingress』に、ポケモンというコンテンツを組み合わせて、『ポケモンGO』を誕生させました。そういうぴったり感と言うべきものが、商品とサービスにはあるのです。「ポケモンカードe」は、それを見誤っていたなと感じます。
   role: answer
@@ -213,14 +213,14 @@ parallel_items:
   speaker: 石原恒和
   translation: 《宝可梦集换式卡牌游戏》全都很棒呢。它从起步阶段就踩准了时机。它的源流可以追溯到棒球卡和《万智牌》，当宝可梦乘上这一品类浪潮时，便一举爆发。我认为《宝可梦集换式卡牌游戏》是走得最对、最成功的产品之一。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/013.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/013.webp
   alt: 石原恒和（上）抱臂大笑与田中宏和（下）面露微笑的双联对谈照
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/014.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/014.webp
   alt: 石原恒和抱臂大笑的方图裁切版
   hidden: true
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/015.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/015.webp
   alt: 田中宏和坐姿微笑的方图裁切版
   hidden: true
 - type: heading
@@ -244,23 +244,23 @@ parallel_items:
   speaker: 石原恒和
   translation: "站在我的位置，我会关注比创作高一层级的团队建设、环境营造和运营管理。我会向制作人发问：你对整个项目的眼光准不准？这个项目真的能顺利推进吗？在创作一线，难免会出现所有人都深信万事大吉的情况。只要心存疑虑，我都尽量尽早指出来。决定项目成败的终究是人——看人看得准不准，就决定了成败。"
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/016.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/016.webp
   alt: 由半实色渐变为蓝色多边形线框的“梦幻”3DCG 模型展示图
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/017.jpg
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/017.webp
   alt: 影响石原恒和的经典作品拼图：评论社日文版《魔戒》、电视剧《星际迷航》舰桥剧照、《乒乓（PONG）》街机框体与游戏画面
 - type: heading
   level: 2
   original: これまでに 影響を受けた作品
   translation: 迄今深受影响的作品
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/018.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/018.webp
   alt: 评论社日文版《魔戒：护戒使者（上）》图书封面
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/019.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/019.webp
   alt: 科幻电视剧《星际迷航（宇宙大作战）》原初系列宣传图与企业号星舰
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/020.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/020.webp
   alt: 石原恒和参与编著的《电视游戏——电子游戏大全》（1988年，UPU出版）封面
   hidden: true
 - original: クリエイティブを伝える中で、この作品が指標になると思われるコンテンツをその理由と共にご紹介ください。石原さんや田中さんは、どんな作品がお好きなのか、何に感銘を受けて、ものづくりをしているのでしょうか。
@@ -272,10 +272,10 @@ parallel_items:
   speaker: 田中宏和
   translation: "我很单纯，比起某部具体作品，我觉得凡是跨越时代延续至今的作品都很重要。宝可梦如此，马力欧如此，塞尔达亦如此。另外正如石原先生所说，《Pokémon GO》取得了非凡的成功。拓宽游戏受众边界这件事，过去无数开发者都曾倾力尝试，而它以如此出色的形式做到了，确实非常了不起。"
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/022.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/022.webp
   alt: 《电视游戏——电子游戏大全》（UPU出版）活页装帧封面与内页实拍
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/023.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/023.webp
   alt: 雅达利经典街机游戏《乒乓（PONG）》（1972年）木纹立式机台
 - original: それで言うと、『指輪物語』はデカイんだよね。私が書籍『テレビゲーム−電子遊戯大全』（ユー・ピー・ユー／テレビゲーム・ミュージアム・プロジェクト:編／1988年）をつくったときに、ゲームデザイナーの三浦明彦くんと話し合って、ビデオゲームの源流は間違いなく『指輪物語』にある、と確信しました。『指輪物語』からファンタジーが生まれて、テーブルトークRPGやビデオゲームの『ウィザードリィ』や『ウルティマ』が誕生し、日本では『ドラゴンクエスト』や『ファイナルファンタジー』が制作された、という流れがあります。 2つ目に重要なコンテンツは、テレビドラマの『スタートレック（宇宙大作戦）』（1966年）です。『スタートレック』がSFドラマの源流で、ここから『スター・ウォーズ』などが生み出されました。 3つ目は、スポーツ。アーケードゲームの『ポン（PONG）』（1972年）のように、ボールを打ち返すだけのゲームも、源流はスポーツにあります。 ビデオゲームは、この3つが源流です。他はバリエーションに過ぎない。これが『テレビゲーム−電子遊戯大全』のコンセプトだったのです。 ※『新版・指輪物語』（全7巻）/J・R・R・トールキン作/瀬田貞二、田中明子訳/評論社 ※Sunset Boulevard/Corbis Historical/ゲッティイメージズから提供されています
   role: answer
@@ -283,7 +283,7 @@ parallel_items:
   translation: 这么说来，《魔戒》的分量非常重。当年我编著《电视游戏——电子游戏大全》（UPU／电视游戏博物馆企划编／1988年）时，曾与游戏设计师三浦明彦讨论过，我们确信电子游戏的源头无疑在于《魔戒》。由《魔戒》催生了奇幻文学，继而诞生了桌上角色扮演游戏以及电子游戏《巫术》《创世纪》，传到日本后又孕育出《勇者斗恶龙》和《最终幻想》，脉络一以贯之。第二部重要作品是电视剧《星际迷航（宇宙大作战）》（1966年）。它是科幻剧的源流，由此才衍生出《星球大战》等作品。第三个源头是体育，像街机游戏《乒乓（PONG）》（1972年）那样单纯将球打回去的游戏，根源也在体育。电子游戏就源自这三大脉络，其余不过是变体——这正是《电视游戏——电子游戏大全》的核心理念。※《新版·魔戒》（全7卷）／J·R·R·托尔金著／濑田贞二、田中明子译／评论社 ※图源：Sunset Boulevard / Corbis Historical / Getty Images
   note: 三浦明彦是日本游戏设计师，曾与石原恒和共同参与《电视游戏——电子游戏大全》的编著。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/024.jpg
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/024.webp
   alt: 多张不同世代宝可梦集换式卡牌拼图，包含喷火龙、皮卡丘&捷克罗姆GX、连击武道熊师V与卡牌背面
 - type: heading
   level: 2
@@ -310,7 +310,7 @@ parallel_items:
   speaker: 田中宏和
   translation: 周年就是一场祭典。祭典原本的含义里，我觉得也包含着归零与重生。工作本就是“重复同一件事”与“不再重复同一件事”的微妙融合，人也在这种循环中前行。因此，适时把这种重复重置一番也很重要——所以我总说“请务必迷失一次自我吧”（笑）。这就是我每逢周年都会送给员工的个人寄语。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/025.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/025.webp
   alt: 《名侦探皮卡丘》3D 角色立绘：手持笔记的蒂姆·古德曼与举着放大镜的皮卡丘
 - original: 私は、いわゆるアニバーサリーには興味がありません。例えばポケモン25周年を打ち出したキャンペーンをしたら、お客さんはポジティブな反響を寄せてくれるのでしょうが、自分は反応したくないのです。今回のクリーチャーズの社史をつくることですら、「そんなもんはつくらんでええ」と思っていたくらいです。でも、実際につくるとなると、真剣に取り組みました。2021年でクリーチャーズは設立26周年です。このキリの悪い感じがいいよね（笑）。
   role: answer
@@ -326,7 +326,7 @@ parallel_items:
   translation: 因为野元（圣矢）实在愁坏了（笑），我只好绞尽脑汁想出“要不干脆做成卡牌形式的社史吧？”这个主意。如今的宝可梦卡牌非常昂贵，要是印特别卡牌恐怕会引发价格飙升，所以我们特意在卡背印上社史，亲手“破坏”了它的价值（笑）。
   note: 野元圣矢是 Creatures 的员工，参与了社史制作。
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/026.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/026.webp
   alt: 《名侦探皮卡丘》蒂姆与皮卡丘 3D 角色立绘（原网页重复装饰图）
   hidden: true
 - type: heading
@@ -334,7 +334,7 @@ parallel_items:
   original: クリーチャーズの未来のかたち
   translation: Creatures 未来的形态
 - type: image
-  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/027.png
+  image: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/027.webp
   alt: 田中宏和（左）与石原恒和（右）并肩坐在棕色皮沙发上开怀大笑的双人合影
 - original: 今後のゲーム産業やエンタテインメント産業を見通す中で、注目しているコンテンツや最先端技術があれば教えてください。
   role: question

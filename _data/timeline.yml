@@ -362,7 +362,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design/
     series: ゲーム批評（Shmup
     blurb: 1996 年日本游戏评论杂志《ゲーム批評》经典企划（据 Shmuplations 英文归档译本对照翻译）。围绕“何谓游戏设计”，分别访谈正值巅峰期的三位名制作人：Konami…
-    cover: /assets/img/interviews/1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design/000.jpg
+    cover: /assets/img/interviews/1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design/000.webp
     cover_size:
     - 570
     - 350
@@ -373,7 +373,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/
     series: ArcadeGameM
     blurb: 1996 年软银旗下短命刊物《Arcade Game Magazine》珍贵对谈（据 Shmuplations 英文归档译本对照翻译）。GAME FREAK 社长田尻智与资深游…
-    cover: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/000.jpg
+    cover: /assets/img/interviews/1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/000.webp
     cover_size:
     - 570
     - 350
@@ -798,7 +798,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-shmuplations-2000-ken-sugimori/
     series: Shmuplation
     blurb: 日本经典游戏访谈英译档案站 Shmuplations 收录的 2000 年杉森建深度访谈。美术总监杉森建回顾了初代《宝可梦》如何从 Game Boy 通信线与“成为伙伴的特摄怪…
-    cover: /assets/img/interviews/2000-01-01-interview-shmuplations-2000-ken-sugimori/000.jpg
+    cover: /assets/img/interviews/2000-01-01-interview-shmuplations-2000-ken-sugimori/000.webp
     cover_size:
     - 570
     - 350
@@ -822,7 +822,7 @@ years:
     date: '2000-07-01'
     url: /developer-interviews/official-archives/interview-nintendopower-gold-silver-roundtable/
     series: NintendoPow
-    cover: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.jpg
+    cover: /assets/img/interviews/2000-07-01-interview-nintendopower-gold-silver-roundtable/134-cover-1.webp
     cover_size:
     - 908
     - 1197
@@ -1970,7 +1970,7 @@ years:
     date: '2009-03-24'
     url: /interview-g4tv-platinum-masuda-kawachimaru/
     series: G4TV专访增田顺一与
-    cover: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.jpg
+    cover: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.webp
     cover_size:
     - 570
     - 319
@@ -1980,7 +1980,7 @@ years:
     date: '2009-04-01'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendo-power-masuda-gens-1-4/
     series: '[访谈翻译]《任天堂力'
-    cover: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.jpg
+    cover: /assets/img/interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4/001.webp
     cover_size:
     - 843
     - 1126
@@ -2061,7 +2061,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gameinformer-masuda-morimoto-hgss/
     series: GameInforme
     blurb: 2010 年 3 月《宝可梦 心金·魂银》欧美发售之际，Game Informer 采访了 GAME FREAK 核心开发成员：游戏总监森本茂树、美术总监海野隆雄、策划大森滋与…
-    cover: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.jpg
+    cover: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.webp
     cover_size:
     - 609
     - 333
@@ -2090,7 +2090,7 @@ years:
     date: '2010-09-10'
     url: /developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/
     series: PokémonPia/
-    cover: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/victini.png
+    cover: /assets/img/interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers/victini.webp
     cover_size:
     - 475
     - 475
@@ -2116,7 +2116,7 @@ years:
     date: '2010-11-03'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-1up-black-white-how-pokemon-get-made/
     series: 1UP.com（201
-    cover: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.jpg
+    cover: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.webp
     cover_size:
     - 624
     - 324
@@ -2245,7 +2245,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendo-power-bw-masuda-sugimori/
     series: NintendoPow
     blurb: 增田顺一与杉森建接受《Nintendo Power》专访，谈《宝可梦 黑·白》的对立主题、全员新宝可梦、老玩家回归与合众设定。
-    cover: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.jpg
+    cover: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.webp
     cover_size:
     - 597
     - 785
@@ -2295,7 +2295,7 @@ years:
     date: '2011-04-21'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-iwata-asks-pokemon-typing-ds-vol1-wireless-keyboard/
     series: 任天堂官网「社長が訊く
-    cover: /assets/img/interviews/2011-04-21-interview-iwata-asks-pokemon-typing-ds-vol1-wireless-keyboard/001.jpg
+    cover: /assets/img/interviews/2011-04-21-interview-iwata-asks-pokemon-typing-ds-vol1-wireless-keyboard/001.webp
     cover_size:
     - 400
     - 202
@@ -2305,7 +2305,7 @@ years:
     date: '2011-06-16'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download/
     series: 任天堂官网《社长问》
-    cover: /assets/img/interviews/2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1/mainvisual1.jpg
+    cover: /assets/img/interviews/2011-06-16-interview-iwata-asks-pokedex-3d-bw-chapter-1/mainvisual1.webp
     cover_size:
     - 740
     - 227
@@ -2418,7 +2418,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination/
     series: 任天堂官网《社长问》
     blurb: 2012年11月《宝可梦不可思议迷宫 玛格纳门与无限迷宫》发售前夕，任天堂社长岩田聪与宝可梦公司社长石原恒和、Spike Chunsoft 的长畑成一郎及富江慎一郎展开对谈。第…
-    cover: /assets/img/interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1/mainvisual1.jpg
+    cover: /assets/img/interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1/mainvisual1.webp
     cover_size:
     - 740
     - 227
@@ -2479,7 +2479,7 @@ years:
     date: '2012-11-23'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gi-2012-burning-questions/
     series: GameInforme
-    cover: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.jpg
+    cover: /assets/img/interviews/2012-11-23-interview-gi-2012-burning-questions/001.webp
     cover_size:
     - 610
     - 309
@@ -2591,7 +2591,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-glitterberri-early-concept-art/
     series: GlitterBerr
     blurb: 从《胶囊怪兽》企划书到初代《红·绿》，早期概念图揭示了宝可梦的原始构想。
-    cover: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/001.jpg
+    cover: /assets/img/interviews/2013-05-29-interview-glitterberri-early-concept-art/001.webp
     cover_size:
     - 860
     - 1218
@@ -2602,7 +2602,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-2013-solitiba/
     series: Fami通.com（2
     blurb: GAME FREAK三位开发者讲述首款自主发行作品《纸牌赛马》的构想与开发经过。
-    cover: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/001.jpg
+    cover: /assets/img/interviews/2013-08-14-interview-famitsu-2013-solitiba/001.webp
     cover_size:
     - 534
     - 494
@@ -2620,7 +2620,7 @@ years:
     date: '2013-09-19'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-jv-2013-xy/
     series: 法国jeuxvideo
-    cover: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.jpg
+    cover: /assets/img/interviews/2013-09-19-interview-jv-2013-xy/001.webp
     cover_size:
     - 480
     - 720
@@ -2630,7 +2630,7 @@ years:
     date: '2013-09-21'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendolife-2013-xy/
     series: NintendoLif
-    cover: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.jpg
+    cover: /assets/img/interviews/2013-09-21-interview-nintendolife-2013-xy/001.webp
     cover_size:
     - 300
     - 450
@@ -2646,7 +2646,7 @@ years:
     date: '2013-10-20'
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-3d-graphics-to-fk/
     series: GameFreak採用
-    cover: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/top_image.png
+    cover: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/top_image.webp
     cover_size:
     - 732
     - 269
@@ -2662,7 +2662,7 @@ years:
     date: '2013-11-16'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-xy-music-fanmeeting-masuda-kageyama/
     series: 週刊ファミ通(Fami
-    cover: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_01.jpg
+    cover: /assets/img/interviews/2013-11-16-interview-famitsu-xy-music-fanmeeting-masuda-kageyama/fami_xy_01.webp
     cover_size:
     - 640
     - 424
@@ -2692,7 +2692,7 @@ years:
     date: '2013-11-06'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-pokemaster-xy-masuda-barcelona/
     series: Pokémaster（
-    cover: /assets/img/interviews/2013-11-06-interview-pokemaster-xy-masuda-barcelona/001.jpg
+    cover: /assets/img/interviews/2013-11-06-interview-pokemaster-xy-masuda-barcelona/001.webp
     cover_size:
     - 1000
     - 536
@@ -2803,7 +2803,7 @@ years:
     date: '2014-10-08'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-4gamer-2014-10-08-tgs-harada-pokken/
     series: 4Gamer.net（
-    cover: /assets/img/interviews/2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken/000.jpg
+    cover: /assets/img/interviews/2014-10-08-interview-4gamer-2014-10-08-tgs-harada-pokken/000.webp
     cover_size:
     - 650
     - 361
@@ -2819,7 +2819,7 @@ years:
     date: '2014-10-14'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-gamesradar-2014-10-oras-masuda-ohmori/
     series: GamesRadar+
-    cover: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/000.jpg
+    cover: /assets/img/interviews/2014-10-14-interview-gamesradar-2014-10-oras-masuda-ohmori/000.webp
     cover_size:
     - 1240
     - 700
@@ -2841,7 +2841,7 @@ years:
     date: '2014-11-11'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-nintendolife-2014-11-oras-masuda-ohmori/
     series: NintendoLif
-    cover: /assets/img/interviews/2014-11-11-interview-nintendolife-2014-11-oras-masuda-ohmori/000.jpg
+    cover: /assets/img/interviews/2014-11-11-interview-nintendolife-2014-11-oras-masuda-ohmori/000.webp
     cover_size:
     - 1280
     - 720
@@ -2851,7 +2851,7 @@ years:
     date: '2014-11-21'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-famitsu-2014-11-21-oras-nicofarre-countdown/
     series: ファミ通.com（20
-    cover: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/000.jpg
+    cover: /assets/img/interviews/2014-11-21-interview-famitsu-2014-11-21-oras-nicofarre-countdown/000.webp
     cover_size:
     - 424
     - 640
@@ -2955,7 +2955,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-gamewatch-2015-09-10-pokemongo-press-conference/
     series: GAMEWatch（2
     blurb: 2015 年 9 月 10 日，株式会社宝可梦在东京举办新事业发布会，正式揭晓与 Niantic、任天堂联手打造的位置信息 AR 手游《Pokémon GO》及蓝牙配套配件“P…
-    cover: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/000.jpg
+    cover: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/000.webp
     cover_size:
     - 1280
     - 853
@@ -2966,7 +2966,7 @@ years:
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-rnd-launch-taya-mi/
     series: GAMEFREAK招聘
     blurb: GAME FREAK研究开发部部长S.T.与程序员M.I.谈成立经过、技术目标与人才期望。
-    cover: /assets/img/interviews/2015-gamefreak-rnd-launch/photo_01.png
+    cover: /assets/img/interviews/2015-gamefreak-rnd-launch/photo_01.webp
     cover_size:
     - 225
     - 280
@@ -2987,7 +2987,7 @@ years:
     date: '2015-07-14'
     url: /developer-interviews/official-archives/interview-movie18-yuyama-hoopa-model-sheets/
     series: PocketMonst
-    cover: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.jpg
+    cover: /assets/img/interviews/2015-07-14-interview-movie18-yuyama-hoopa-model-sheets/001.webp
     cover_size:
     - 635
     - 499
@@ -3007,7 +3007,7 @@ years:
     date: '2015-10-12'
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-gear-tembo-turner/
     series: GameFreak採用
-    cover: /assets/img/interviews/2015-gamefreak-gear-tembo/keyvisual.png
+    cover: /assets/img/interviews/2015-gamefreak-gear-tembo/keyvisual.webp
     cover_size:
     - 950
     - 380
@@ -3030,7 +3030,7 @@ years:
     date: '2015-10-21'
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designers/
     series: GameFreak採用
-    cover: /assets/img/interviews/2015-gamefreak-recruit-designers/keyvisual.png
+    cover: /assets/img/interviews/2015-gamefreak-recruit-designers/keyvisual.webp
     cover_size:
     - 950
     - 380
@@ -3040,7 +3040,7 @@ years:
     date: '2015-10-21'
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-planners/
     series: GameFreak採用
-    cover: /assets/img/interviews/2015-gamefreak-recruit-planners/keyvisual.png
+    cover: /assets/img/interviews/2015-gamefreak-recruit-planners/keyvisual.webp
     cover_size:
     - 950
     - 380
@@ -3050,7 +3050,7 @@ years:
     date: '2015-10-21'
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-programmers/
     series: GameFreak採用
-    cover: /assets/img/interviews/2015-gamefreak-recruit-programmers/keyvisual.png
+    cover: /assets/img/interviews/2015-gamefreak-recruit-programmers/keyvisual.webp
     cover_size:
     - 950
     - 380
@@ -3134,7 +3134,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-denfami-2016-mystery-dungeon-nakamura-nagahata/
     series: 电FamiNicoGa
     blurb: 《不可思议的迷宫》绝妙的游戏平衡，竟源自一张Excel表格。
-    cover: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/001.jpg
+    cover: /assets/img/interviews/2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata/001.webp
     cover_size:
     - 724
     - 1280
@@ -3145,7 +3145,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-businessinsider-2016-07-11-pokemongo-john-hanke/
     series: BusinessIns
     blurb: 2016 年 7 月 11 日，《Pokémon GO》上线数日便席卷全球之际，Business Insider 记者 Matt Weinberger 专访开发商 Nianti…
-    cover: /assets/img/interviews/2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke/000.jpg
+    cover: /assets/img/interviews/2016-07-11-interview-businessinsider-2016-07-11-pokemongo-john-hanke/000.webp
     cover_size:
     - 600
     - 450
@@ -3322,7 +3322,7 @@ years:
     date: '2017-11-09'
     url: /interview-pokemon-com-usum-ohmori-iwao/
     series: Pokemon.com
-    cover: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.jpg
+    cover: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.webp
     cover_size:
     - 578
     - 327
@@ -3332,7 +3332,7 @@ years:
     date: '2017-10-19'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-pocketmonsters-usum-iwao-ohmori/
     series: PocketMonst
-    cover: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.jpg
+    cover: /assets/img/interviews/2017-10-19-interview-pocketmonsters-usum-iwao-ohmori/001.webp
     cover_size:
     - 578
     - 327
@@ -3342,7 +3342,7 @@ years:
     date: '2017-11-06'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-2017-game-freak-dordogne-enquete/
     series: PokémonTras
-    cover: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.png
+    cover: /assets/img/interviews/2017-11-06-interview-2017-game-freak-dordogne-enquete/001.webp
     cover_size:
     - 1196
     - 1280
@@ -3352,7 +3352,7 @@ years:
     date: '2017-01-19'
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-cross-industry/
     series: GameFreak採用
-    cover: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/keyvisual.png
+    cover: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/keyvisual.webp
     cover_size:
     - 950
     - 380
@@ -3362,7 +3362,7 @@ years:
     date: '2017-08-15'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gi-2017-spinoffs/
     series: GameInforme
-    cover: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.jpg
+    cover: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.webp
     cover_size:
     - 610
     - 421
@@ -3378,14 +3378,14 @@ years:
     date: '2017-05-10'
     url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-passion/
     series: 宝可梦公司官方专访青年
-    cover: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/001.jpg
+    cover: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/001.webp
   - title: 电Fami访谈：大森滋 × 尾上将之谈《宝可梦 太阳·月亮》、齿轮企划与 GAME FREAK 的传承
     kind: interview
     pub: ''
     date: '2017-07-03'
     url: /developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/
     series: 电Fami访谈：大森滋
-    cover: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_01.jpg
+    cover: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_01.webp
     cover_size:
     - 1980
     - 1040
@@ -3471,7 +3471,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-2018-usum-fanmeeting/
     series: 4Gamer.net（
     blurb: 发售半年后，Game Freak三位开发者登台讲述究极奈克洛兹玛、彩虹火箭队与Z招式的幕后。
-    cover: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/001.jpg
+    cover: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/001.webp
     cover_size:
     - 512
     - 341
@@ -3482,7 +3482,7 @@ years:
     url: /%E7%BD%B2%E5%90%8D%E5%AF%84%E8%AF%AD/%E7%BF%BB%E8%AF%91/message-tajiri-manga-2018-shigeru-miyamoto/
     series: 小学馆学习漫画特别篇《
     blurb: 2018 年 5 月小学馆推出学习漫画特别篇《创造宝可梦的男人 田尻智》（ISBN 978-4-09-270130-4），由任天堂宫本茂撰写书末署名解说（经 Shmuplati…
-    cover: /assets/img/interviews/2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto/000.jpg
+    cover: /assets/img/interviews/2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto/000.webp
     cover_size:
     - 330
     - 415
@@ -3499,7 +3499,7 @@ years:
     date: '2018-10-26'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-eurogamer-masuda-lets-go-difficulty-meltan-future/
     series: Eurogamer.n
-    cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.jpg
+    cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.webp
     cover_size:
     - 1200
     - 671
@@ -3509,7 +3509,7 @@ years:
     date: '2018-12-01'
     url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-communication-egami/
     series: 株式会社ポケモン採用サ
-    cover: /assets/img/interviews/2018-tpc-recruit-pokemongo-communication/topimg.jpg
+    cover: /assets/img/interviews/2018-tpc-recruit-pokemongo-communication/topimg.webp
     cover_size:
     - 850
     - 415
@@ -3525,7 +3525,7 @@ years:
     date: '2018-02-23'
     url: /interview-newspicks-pokemon-utsunomiya-kawamoto/
     series: 正因为“唯有宝可梦”才
-    cover: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/01_hero_utsunomiya_kawamoto.jpg
+    cover: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/01_hero_utsunomiya_kawamoto.webp
     cover_size:
     - 1200
     - 480
@@ -3535,7 +3535,7 @@ years:
     date: '2018-05-30'
     url: /interview-gamer-pokemon-press-conference-2018/
     series: 《宝可梦探险寻宝》与《
-    cover: /assets/img/interviews/2018-05-30-interview-gamer-pokemon-press-conference-2018/01_hero_press_conference_all_stars.jpg
+    cover: /assets/img/interviews/2018-05-30-interview-gamer-pokemon-press-conference-2018/01_hero_press_conference_all_stars.webp
     cover_size:
     - 960
     - 636
@@ -3545,7 +3545,7 @@ years:
     date: '2018-06-08'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-denfaminicogamer-pokemon-go-miracle/
     series: 电FamiNicoGa
-    cover: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/001.jpg
+    cover: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/001.webp
     cover_size:
     - 1280
     - 643
@@ -3643,7 +3643,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cgworld-mewtwo-evolution-3dcg-olm/
     series: CGWORLD.jp（
     blurb: OLM Digital 监修那须基仁与须藤秀希面向 CG 初学者，解析《超梦的逆袭 EVOLUTION》建模、动画、灯光与特效四道 3DCG 工序。
-    cover: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/001.jpg
+    cover: /assets/img/interviews/2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/001.webp
     cover_size:
     - 533
     - 800
@@ -3661,7 +3661,7 @@ years:
     date: '2019-10-24'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/
     series: Eurogamer
-    cover: /assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.jpg
+    cover: /assets/img/interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/sirfetchd.webp
     cover_size:
     - 480
     - 360
@@ -3691,7 +3691,7 @@ years:
     date: '2019-11-12'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-sword-shield-ohmori-masuda-strongest/
     series: 4Gamer.net(
-    cover: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/001.jpg
+    cover: /assets/img/interviews/2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest/001.webp
     cover_size:
     - 1024
     - 682
@@ -3701,7 +3701,7 @@ years:
     date: '2019-02-12'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-jdn-arita-pokemon-card-illustrator/
     series: JDN（设计情报网站）
-    cover: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/001.jpg
+    cover: /assets/img/interviews/2019-02-12-interview-jdn-arita-pokemon-card-illustrator/001.webp
     cover_size:
     - 1200
     - 799
@@ -3711,7 +3711,7 @@ years:
     date: '2019-07-24'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-2019-pokemon-masters-sasaki/
     series: Fami通.com（2
-    cover: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/001.jpg
+    cover: /assets/img/interviews/2019-07-24-interview-famitsu-2019-pokemon-masters-sasaki/001.webp
     cover_size:
     - 800
     - 567
@@ -3731,7 +3731,7 @@ years:
     date: '2019-10-24'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-metro-gamecentral-swsh-masuda-ohmori/
     series: MetroGameCe
-    cover: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/001.jpg
+    cover: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/001.webp
     cover_size:
     - 644
     - 472
@@ -3741,7 +3741,7 @@ years:
     date: '2019-10-25'
     url: /interview-famitsu-sword-shield-masuda-ohmori/
     series: 《宝可梦剑·盾》增田顺
-    cover: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/01_hero_masuda_ohmori.jpg
+    cover: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/01_hero_masuda_ohmori.webp
     cover_size:
     - 720
     - 399
@@ -3818,7 +3818,7 @@ years:
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-programmer-ht/
     series: GameFreak採用
     blurb: GAME FREAK 官方程序员员工介绍：历经手游初创公司、自由职业与美国 AI 创业公司日本法人 COO 历练后重返游戏界并加入 GAME FREAK 的构建工程师 H.T.…
-    cover: /assets/img/interviews/gamefreak-recruit-ht-pg/mv.jpg
+    cover: /assets/img/interviews/gamefreak-recruit-ht-pg/mv.webp
     cover_size:
     - 940
     - 450
@@ -3829,7 +3829,7 @@ years:
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-01-pokefuta-manhole-travel/
     series: 株式会社ポケモンコーポ
     blurb: 绘有宝可梦的井盖赠予日本各地，成为点缀当地风景的一道景致。
-    cover: /assets/img/interviews/2020-08-18-corporate-topic-01-pokefuta-manhole-travel/000.jpg
+    cover: /assets/img/interviews/2020-08-18-corporate-topic-01-pokefuta-manhole-travel/000.webp
     cover_size:
     - 1080
     - 608
@@ -3840,7 +3840,7 @@ years:
     date: '2020-12-25'
     url: /interview-corocoro-coco-okazaki-taiiku/
     series: 《剧场版宝可梦可可》音
-    cover: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/01_441a608629850219a6353b411ae6ac43.jpg
+    cover: /assets/img/interviews/2020-12-25-interview-corocoro-coco-okazaki-taiiku/01_441a608629850219a6353b411ae6ac43.webp
     cover_size:
     - 700
     - 350
@@ -3850,7 +3850,7 @@ years:
     date: '2020-03-01'
     url: /developer-interviews/official-archives/interview-tpc-business-professionals/
     series: 宝可梦公司官方领袖专访
-    cover: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_topimg.jpg
+    cover: /assets/img/interviews/2020-03-01-interview-tpc-business-professionals/career_topimg.webp
     cover_size:
     - 850
     - 415
@@ -3860,7 +3860,7 @@ years:
     date: '2020-07-01'
     url: /developer-interviews/official-archives/interview-canuch-gamefreak-office-architecture/
     series: Canuch项目档案：
-    cover: /assets/img/interviews/2020-07-01-interview-canuch-gamefreak-office-architecture/canuch_GF_-001.jpg
+    cover: /assets/img/interviews/2020-07-01-interview-canuch-gamefreak-office-architecture/canuch_GF_-001.webp
     cover_size:
     - 1200
     - 800
@@ -3880,7 +3880,7 @@ years:
     date: '2020-08-18'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/
     series: 株式会社ポケモンコーポ
-    cover: /assets/img/interviews/2020-08-18-corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/000.jpg
+    cover: /assets/img/interviews/2020-08-18-corporate-topic-02-daniel-arsham-1000-years-fictional-archaeology/000.webp
     cover_size:
     - 1160
     - 680
@@ -3890,7 +3890,7 @@ years:
     date: '2020-08-18'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-03-pokemon-smile-gamification-health/
     series: 株式会社ポケモンコーポ
-    cover: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/000.jpg
+    cover: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/000.webp
     cover_size:
     - 1080
     - 607
@@ -3900,7 +3900,7 @@ years:
     date: '2020-11-30'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-04-harapeko-betbeter-ai-recycling/
     series: 株式会社ポケモンコーポ
-    cover: /assets/img/interviews/2020-11-30-corporate-topic-04-harapeko-betbeter-ai-recycling/000.jpg
+    cover: /assets/img/interviews/2020-11-30-corporate-topic-04-harapeko-betbeter-ai-recycling/000.webp
     cover_size:
     - 1080
     - 604
@@ -3983,7 +3983,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-gamewatch-2021-pokemon-wonder-press/
     series: GAMEWatch（2
     blurb: 2021 年 7 月 1 日 GAME Watch 记者安田俊亮采写的《Pokémon WONDER》发布会与先行体验报告。收录石原恒和、本山敬一、松丸亮吾的多段现场直引发言…
-    cover: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/001.jpg
+    cover: /assets/img/interviews/2021-07-01-interview-gamewatch-2021-pokemon-wonder-press/001.webp
     cover_size:
     - 800
     - 533
@@ -4001,7 +4001,7 @@ years:
     date: '2021-07-02'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-4gamer-2021-pokemon-wonder-press/
     series: 4Gamer.net（
-    cover: /assets/img/interviews/2021-07-02-interview-4gamer-2021-pokemon-wonder-press/001.jpg
+    cover: /assets/img/interviews/2021-07-02-interview-4gamer-2021-pokemon-wonder-press/001.webp
     cover_size:
     - 850
     - 850
@@ -4011,7 +4011,7 @@ years:
     date: '2021-07-02'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-denfami-2021-pokemon-wonder-preview/
     series: 電ファミニコゲーマー（
-    cover: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/001.jpg
+    cover: /assets/img/interviews/2021-07-02-interview-denfami-2021-pokemon-wonder-preview/001.webp
     cover_size:
     - 1280
     - 853
@@ -4021,7 +4021,7 @@ years:
     date: '2021-11-08'
     url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%89%91%E7%9B%BE/%E5%85%AC%E5%8F%B8%E4%B8%8E%E6%88%98%E7%95%A5/interview-creatures-history-special-ishihara-tanaka/
     series: Creatures官网
-    cover: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/001.png
+    cover: /assets/img/interviews/2021-11-08-interview-creatures-history-special-ishihara-tanaka/001.webp
     cover_size:
     - 1130
     - 873
@@ -4031,7 +4031,7 @@ years:
     date: '2021-11-29'
     url: /developer-interviews/industry-interviews/interview-newspicks-pokemon-job-rotation/
     series: NewsPicksBr
-    cover: /assets/img/interviews/2021-11-29-newspicks/4718001.jpg
+    cover: /assets/img/interviews/2021-11-29-newspicks/4718001.webp
     cover_size:
     - 1200
     - 1200
@@ -4047,7 +4047,7 @@ years:
     date: '2021-08-13'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-07-pokemon-wonder-nature-forest-adventure/
     series: 株式会社宝可梦官方网站
-    cover: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/000.jpg
+    cover: /assets/img/interviews/2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure/000.webp
     cover_size:
     - 1080
     - 608
@@ -4069,7 +4069,7 @@ years:
     date: '2021-11-05'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-pokemon-card-25th-nagashima/
     series: 宝可梦卡牌25周年纪念
-    cover: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/001.png
+    cover: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/001.webp
     cover_size:
     - 400
     - 559
@@ -4150,7 +4150,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-mezamashi-2022-seven-rules-tsuda-akiko/
     series: めざましmedia（フ
     blurb: 2022 年 3 月 1 日关西电视台／富士电视台纪实节目『セブンルール（7 Rules）』跟拍株式会社宝可梦制作人津田明子，めざましmedia 于 3 月 3 日刊发公式报导…
-    cover: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/001.jpg
+    cover: /assets/img/interviews/2022-03-03-interview-mezamashi-2022-seven-rules-tsuda-akiko/001.webp
     cover_size:
     - 700
     - 393
@@ -4174,7 +4174,7 @@ years:
     date: '2022-08-25'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cedec-2022-legends-arceus-scarlet-violet-pipeline/
     series: 电FamiNicoGa
-    cover: /assets/img/interviews/2022-08-25-interview-cedec-2022-legends-arceus-scarlet-violet-pipeline/001.jpg
+    cover: /assets/img/interviews/2022-08-25-interview-cedec-2022-legends-arceus-scarlet-violet-pipeline/001.webp
     cover_size:
     - 1280
     - 759
@@ -4190,7 +4190,7 @@ years:
     date: '2022-03-30'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-08-pokemon-dp-sound-library-music/
     series: 株式会社ポケモンコーポ
-    cover: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/000.jpg
+    cover: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/000.webp
     cover_size:
     - 1080
     - 607
@@ -4216,7 +4216,7 @@ years:
     date: '2022-03-01'
     url: /interviews/interview-tpc-recruit-new-generation/
     series: 宝可梦公司官方专访新人
-    cover: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/001.jpg
+    cover: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/001.webp
   - title: 宝可梦公司官方专访 职场成长特别篇：自那时起五年——我们在千亿舞台上的当下坐标（林祐衣 × 髙草真生 × 的场昂树 ×…
     kind: interview
     pub: ''
@@ -4229,7 +4229,7 @@ years:
     date: '2022-08-27'
     url: /%E8%AE%BF%E8%B0%88/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/interview-famitsu-sv-arceus-cedec2022-shader-pipeline/
     series: Fami通CEDEC2
-    cover: /assets/img/interviews/2022-08-27-interview-famitsu-sv-arceus-cedec2022-shader-pipeline/001.jpg
+    cover: /assets/img/interviews/2022-08-27-interview-famitsu-sv-arceus-cedec2022-shader-pipeline/001.webp
     cover_size:
     - 793
     - 447
@@ -4339,7 +4339,7 @@ years:
     date: '2023-08-24'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-denfami-2023-cedec-visual/
     series: 电FamiNicoGa
-    cover: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/001.jpg
+    cover: /assets/img/interviews/2023-08-24-interview-denfami-2023-cedec-visual/001.webp
     cover_size:
     - 787
     - 443
@@ -4349,7 +4349,7 @@ years:
     date: '2023-08-25'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cedec-2023-sound-design-ichinose-paldea/
     series: 4Gamer.net（
-    cover: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/001.jpg
+    cover: /assets/img/interviews/2023-08-25-interview-cedec-2023-sound-design-ichinose-paldea/001.webp
     cover_size:
     - 1280
     - 732
@@ -4359,7 +4359,7 @@ years:
     date: '2023-03-01'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/interview-pokemon-center-president-kamigo-yamaoka/
     series: 株式会社ポケモンセンタ
-    cover: /assets/img/interviews/pokemoncenter-01/img_mainX7BrJsqY.jpg
+    cover: /assets/img/interviews/pokemoncenter-01/img_mainX7BrJsqY.webp
     cover_size:
     - 1200
     - 896
@@ -4369,7 +4369,7 @@ years:
     date: '2023-04-19'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cgworld-2023-sv-making-1/
     series: CGWORLD.jp（
-    cover: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/001.jpeg
+    cover: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/001.webp
     cover_size:
     - 640
     - 150
@@ -4379,7 +4379,7 @@ years:
     date: '2023-09-28'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-09-pokemon-sleep-science-and-dream/
     series: 株式会社ポケモンコーポ
-    cover: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/000.jpg
+    cover: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/000.webp
     cover_size:
     - 1080
     - 608
@@ -4389,7 +4389,7 @@ years:
     date: '2023-07-21'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-2023-pokemon-sleep-team/
     series: Fami通.com（2
-    cover: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/001.jpg
+    cover: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/001.webp
     cover_size:
     - 353
     - 720
@@ -4399,7 +4399,7 @@ years:
     date: '2023-10-19'
     url: /%E8%AE%BF%E8%B0%88/%E4%B8%BB%E5%88%9B%E5%AF%B9%E8%AF%9D/interview-famitsu-detective-pikachu-returns-ishihara-jinnai/
     series: ファミ通.com
-    cover: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.jpg
+    cover: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.webp
     cover_size:
     - 1280
     - 853
@@ -4466,7 +4466,7 @@ years:
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/interview-pokemon-center-overseas-taipei-singapore/
     series: 株式会社ポケモンセンタ
     blurb: 宝可梦中心台北与新加坡项目成员回顾海外筹建、店铺开发、跨国培训与当地团队运营的台前幕后。
-    cover: /assets/img/interviews/pokemoncenter-04/img_mainC-iQ2HSs.jpg
+    cover: /assets/img/interviews/pokemoncenter-04/img_mainC-iQ2HSs.webp
     cover_size:
     - 1200
     - 896
@@ -4477,7 +4477,7 @@ years:
     url: /developer-interviews/pokemon-company-recruit/interview-pokemon-recruit-designer/
     series: 株式会社ポケモン採用情
     blurb: 株式会社宝可梦开发制作、品牌管理、卡牌与商品部门的五位设计师，分享游戏美术、地方应援、赛事视觉与周边研发的一线体会。
-    cover: /assets/img/interviews/pokemon-recruit-designer/topimg.jpg
+    cover: /assets/img/interviews/pokemon-recruit-designer/topimg.webp
     cover_size:
     - 1700
     - 830
@@ -4511,7 +4511,7 @@ years:
     date: '2024-11-20'
     url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6sleep/%E7%94%9F%E6%B4%BB%E5%A8%B1%E4%B9%90%E5%8C%96/interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/
     series: Fami通.com（2
-    cover: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/001.jpg
+    cover: /assets/img/interviews/2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/001.webp
     cover_size:
     - 1280
     - 720
@@ -4531,7 +4531,7 @@ years:
     date: '2024-02-13'
     url: /interviews/interview-gamefreak-crosstalk-game-programmer/
     series: GameFreak採用
-    cover: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/mv.jpg
+    cover: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/mv.webp
     cover_size:
     - 1880
     - 1200
@@ -4541,7 +4541,7 @@ years:
     date: '2024-11-27'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/
     series: 株式会社ポケモンコーポ
-    cover: /assets/img/interviews/2024-11-27-corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/000.jpg
+    cover: /assets/img/interviews/2024-11-27-corporate-topic-27-pokemon-kogei-craft-exhibition-beauty/000.webp
     cover_size:
     - 1080
     - 608
@@ -4664,7 +4664,7 @@ years:
     date: '2025-08-04'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gamemakers-cedec-2025-ptcg-pocket-cards/
     series: GameMakers（
-    cover: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/001.jpg
+    cover: /assets/img/interviews/2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards/001.webp
     cover_size:
     - 1200
     - 779
@@ -4684,7 +4684,7 @@ years:
     date: '2025-07-22'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-yomiuri-2025-pokepark-kanto-masuda/
     series: 读卖新闻（2025-0
-    cover: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/001.jpg
+    cover: /assets/img/interviews/2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda/001.webp
     cover_size:
     - 1000
     - 562
@@ -4730,7 +4730,7 @@ years:
     date: '2025-08-12'
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-41-pokemon-ecology-illustrated-book/
     series: 株式会社宝可梦官方网站
-    cover: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/000.jpg
+    cover: /assets/img/interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book/000.webp
     cover_size:
     - 1080
     - 608
@@ -4806,7 +4806,7 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-markezine-2026-pokepark-kanto-experience-design/
     series: MarkeZine（2
     blurb: 虎之门广告祭 2026 专场“如何打造一个宝可梦真实存在的世界：实录《宝可乐园 关东》的体验设计”现场报道。占地仅约主流主题乐园二十分之一、部分票价高出约 1.6 倍且游乐项目…
-    cover: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/001.jpg
+    cover: /assets/img/interviews/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design/001.webp
     cover_size:
     - 1200
     - 630
@@ -4828,7 +4828,7 @@ years:
     url: /%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/event-toradfes-2026-pokepark-kanto-experience-design/
     series: 虎之门广告祭2026官
     blurb: 虎之门广告祭 2026 的一场座谈：株式会社宝可梦的鹿濑岛英介、大野达也与 SIX 的本山敬一、小暮菜月，谈《宝可乐园 关东》四年筹建中的判断。本篇收录官方节目介绍与四位登台者…
-    cover: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/kv.jpg
+    cover: /assets/img/interviews/2026-10-12-event-toradfes-2026-pokepark-kanto-experience-design/kv.webp
     cover_size:
     - 1280
     - 720
@@ -4839,7 +4839,7 @@ years:
     date: '2026-03-25'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-eurogamer-de-2026-champions-hoshino/
     series: Eurogamer.d
-    cover: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/000.jpg
+    cover: /assets/img/interviews/2026-03-25-interview-eurogamer-de-2026-champions-hoshino/000.webp
     cover_size:
     - 1400
     - 788
@@ -4855,7 +4855,7 @@ years:
     date: '2026-07-28'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-2026-cedec-battle/
     series: 4Gamer.net（
-    cover: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/020.jpg
+    cover: /assets/img/interviews/2026-07-28-interview-4gamer-2026-cedec-battle/020.webp
     cover_size:
     - 1920
     - 1080
@@ -4865,7 +4865,7 @@ years:
     date: '2026-09-17'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cgworld-2026-cedec-pkmnza/
     series: CGWORLD.jp（
-    cover: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/001.jpg
+    cover: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/001.webp
     cover_size:
     - 1000
     - 564
@@ -4881,7 +4881,7 @@ years:
     date: '2026-12-07'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-billboard-japan-2026-higedan-evergreen-pokemon-30th/
     series: BillboardJA
-    cover: /assets/img/interviews/2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th/000.jpg
+    cover: /assets/img/interviews/2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th/000.webp
     cover_size:
     - 1400
     - 933

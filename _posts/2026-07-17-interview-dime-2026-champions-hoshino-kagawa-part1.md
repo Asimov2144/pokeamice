@@ -65,7 +65,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/000.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/000.webp
   alt: 在株式会社宝可梦“Pokémon”立体标志墙前合影的日本将棋联盟女流棋士香川爱生与《Pokémon Champions》制作人星野正昭。
 - original: Nintendo Switch、スマートフォンで配信中の『Pokémon Champions（ポケモンチャンピオンズ）』が全世界1000万DLを突破した。本作を機にポケモンバトルの面白さ・奥深さ・戦略性に改めて気づかされたプレイヤーも多いだろう。全世界1000万DL突破を記念して実現した今回の特別対談では、『ポケモンチャンピオンズ』のプロデューサー・星野正昭さんと、大のポケモンバトル好きとして知られる日本将棋連盟所属の女流棋士・香川愛生さんが、ポケモンバトルの魅力について語り合った。
   translation: 正在 Nintendo Switch 与智能手机平台配信的《Pokémon Champions》全球下载量已突破 1,000 万次。想必有不少玩家借由本作，重新领略到了宝可梦对战的趣味、深度与策略魅力。为纪念全球下载突破 1,000 万次而促成的本次特别对谈，邀请到《Pokémon Champions》制作人星野正昭先生，与素以宝可梦对战铁杆爱好者闻名的日本将棋联盟女流棋士香川爱生女士，共同畅谈宝可梦对战的迷人之处。
@@ -107,7 +107,7 @@ parallel_items:
   original: 技の選択中に通信が切れてしまっても、一番上の技が自動で選ばれるようになっていますよね。
   translation: 而且哪怕在选招式的时候断线了，系统也会自动选定最上面的招式，对吧。
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/002.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/002.webp
   alt: 微笑着畅谈宝可梦对战体验的日本将棋联盟女流棋士香川爱生。
   caption: 日本将棋联盟所属女流棋士香川爱生
   caption_original: 日本将棋連盟所属の女流棋士・香川愛生さん
@@ -144,7 +144,7 @@ parallel_items:
   original: 他にもターンの合間の「すなあらし」や「どく」のダメージなど本当に細かいところで時間短縮をしています。
   translation: 此外，像回合间隙的“沙暴”或“中毒”结算伤害等非常细微的环节，我们也全都做了精细省时处理。
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/003.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/003.webp
   alt: 《Pokémon Champions》双打对局实机画面，展示两只宝可梦同步触发特性特效的瞬间。
   caption: 在《Pokémon Champions》中，两只宝可梦的特效会同步触发
   caption_original: 『ポケモンチャンピオンズ』では2匹同時にエフェクトが発動する
@@ -234,7 +234,7 @@ parallel_items:
   original: 勝負師ならではの視点ですね（笑）
   translation: 真不愧是职业胜负师独到的视角啊（笑）。
 - type: image
-  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/005.jpg
+  image: /assets/img/interviews/2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/005.webp
   alt: 香川爱生在《Pokémon Champions》级别对战中的个人战绩界面截图，积分突破 1900 分。
   caption: 每天都在挑战级别对战的香川女士，是积分超过 1900 的实力派玩家。
   caption_original: 日々、ランクバトルに挑戦する香川さん。レートは1900を超える実力者だ。

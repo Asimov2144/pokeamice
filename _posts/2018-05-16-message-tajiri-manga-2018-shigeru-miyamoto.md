@@ -64,7 +64,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto/000.jpg
+  image: /assets/img/interviews/2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto/000.webp
   alt: GAME FREAK 首部独立开发作品《孟德尔宫（Quinty）》盒绘与原画（Shmuplations 归档）。
   caption: GAME FREAK 利用自制开发设备独立完成的首部作品《孟德尔宫（Quinty）》。
   caption_original: Game Freak’s first game, Quinty, made independently using custom development hardware.

@@ -19,7 +19,7 @@ tags:
 - Creatures
 - 动作设计
 - 技术专题
-hero_image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/004.jpg
+hero_image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/004.webp
 publication: CGWORLD.jp（2023-04-19）
 source_kind: media_interview
 author: 若杉（CGWORLD）
@@ -56,11 +56,11 @@ parallel_items:
 - original: ※本記事は月刊『CGWORLD + digital video』vol.296（2023年4月号）掲載の「とことん深掘り！ゲームのアニメーション PART02 ポケットモンスター スカーレット・バイオレット」を再編集したものです。
   translation: '※本文重新编辑自月刊《CGWORLD + digital video》vol.296（2023年4月号）刊载的特辑《彻底深挖！游戏的动画 PART02 宝可梦 朱·紫》。'
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/001.jpeg
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/001.webp
   alt: CGWORLD 远程办公创作者订阅优惠广告横幅
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/002.jpg
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/002.webp
   alt: 《宝可梦 朱》《宝可梦 紫》任天堂 Switch 日版实体包装盒封面（故勒顿与密勒顿）
   caption: 《宝可梦 朱》《宝可梦 紫》日版实体包装盒封面
 - original: 『ポケットモンスター スカーレット』
@@ -75,7 +75,7 @@ parallel_items:
   caption: Creatures（www.creatures.co.jp）
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/004.jpg
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/004.webp
   alt: 从左至右：Creatures 美术团队副经理米谷由贵（怀抱新叶喵玩偶）、美术团队经理小野寺瞬（怀抱润水鸭玩偶）、美术团队经理深谷卓（怀抱呆火鳄玩偶）
   caption: 从左至右：米谷由贵（美术团队副经理）、小野寺瞬（美术团队经理）、深谷卓（美术团队经理）
 - type: heading
@@ -170,10 +170,10 @@ parallel_items:
   translation: 润水鸭的设定资料
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/005.jpg
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/005.webp
   alt: 润水鸭 2D 角色设定资料：展示正面、侧面、背面三视图、脚蹼特写及头顶羽毛未抹发胶时的形态
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/006.jpg
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/006.webp
   alt: 润水鸭 8 种面部表情设定图：依次包含基本、半眯眼、闭眼、生气、悲伤、微笑、受击与惊讶表情
   caption: 润水鸭的设定资料（形态与表情设定）：团队依据此类设定资料制作风格动作。
 - original: クワッスのテイストモーション
@@ -274,19 +274,19 @@ parallel_items:
   translation: 润水鸭的表情预设
   hidden: true
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/007.png
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/007.webp
   alt: 润水鸭 3D 模型表情预设（基本表情）：双眼圆睁、嘴部微张的正面渲染图
   caption: 润水鸭表情预设：基本表情
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/008.png
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/008.webp
   alt: 润水鸭 3D 模型表情预设（半眯眼）：上眼睑下压呈半睁状态的正面渲染图
   caption: 润水鸭表情预设：半眯眼
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/009.png
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/009.webp
   alt: 润水鸭 3D 模型表情预设（闭眼）：双眼向下轻闭的正面渲染图
   caption: 润水鸭表情预设：闭眼
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/010.png
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/010.webp
   alt: 润水鸭 3D 模型表情预设（笑眯眯眼）：双眼弯成笑弧的正面渲染图
   caption: 润水鸭表情预设：笑眯眯眼
 - original: やられ目
@@ -295,7 +295,7 @@ parallel_items:
 - original: UIのボタンごとに表情のプリセットを登録しているため、担当アニメーターは動きのタイミングを計りながらボタンを押すだけでフェイシャルを制作できる。これにより作業が効率化されるのに加え、担当アニメーターによるテイストのバラツキやデザインの崩れを防ぐことができる。「フェイシャルの表現手段をテクスチャからジョイントへ変更するにあたり、テクニカルアーティストがモデラーやアニメーターの要望を聞きながら内製ツールをつくってくれました。『ポケモン』ブランドを守るためには、各ポケモンの個性をぶれずに表現することが大事です。その実現を目指して、チーム一丸となって日々奮闘しています」（小野寺氏）
   translation: 由于UI的各个按钮分别绑定了表情预设，负责动画师只需配合动作节奏点击按钮，即可完成面部表情制作。这不仅大幅提升了作业效率，也能避免不同动画师造成的风格偏差与造型走样。“将面部表情的实现方式从贴图改为关节时，技术美术听取了建模师与动画师的需求，为我们开发了内部专用工具。要守护《宝可梦》品牌，稳定呈现每只宝可梦的个性至关重要。为了达成这一目标，整个团队每天都在全力以赴。”（小野寺）
 - type: image
-  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/011.jpg
+  image: /assets/img/interviews/2023-04-19-interview-cgworld-2023-sv-making-1/011.webp
   alt: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）杂志封面，刊载“彻底深挖！游戏的动画”特辑
   caption: 月刊《CGWORLD +digitalvideo》vol.296（2023年4月号）封面，本篇连载取材自本期游戏动画特辑。
 - original: 月刊『CGWORLD +digitalvideo』vol.296（2023年4月号）

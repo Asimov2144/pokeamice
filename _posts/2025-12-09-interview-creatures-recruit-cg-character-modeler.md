@@ -31,7 +31,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/3dcg_character_modeler_sh/
-hero_image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-character-modeler/002.jpg
+hero_image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-character-modeler/002.webp
 summary: Creatures 宝可梦 CG 工作室角色模型师 S.H. 回顾从实习到应届入职的经历，阐述如何依据多张 2D 插画推演骨骼、肌肉走向与毛发生长以保留画面帅气感，并分享从零制作新宝可梦、接受监修反馈与享受故事创作的体会。
 entities:
   people: []
@@ -59,7 +59,7 @@ parallel_items:
   speaker: S.H.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-character-modeler/001.jpg
+  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-character-modeler/001.webp
   alt: S.H. 全身竖幅肖像：身穿黑色罗纹长袖连衣裙、白袜与黑色厚底运动鞋，侧坐在珊瑚粉色背景前的浅灰色圆形布艺矮凳上，双手轻拢胸前面向镜头微笑
   caption: S.H.｜宝可梦 CG 工作室 角色模型师（所载职种与经历为采访当时信息）
 - original: S.H.　ポケモンCGスタジオ　キャラクターモデラー
@@ -87,7 +87,7 @@ parallel_items:
   speaker: S.H.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-character-modeler/002.jpg
+  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-cg-character-modeler/002.webp
   alt: S.H. 横幅半身肖像：身穿黑色罗纹长袖上衣站在珊瑚粉色背景前，双手将一只粉白相间的童偶熊毛绒玩偶高举在头顶，仰眼微笑
   caption: 头顶童偶熊毛绒玩偶留影的角色模型师 S.H.
 - type: heading

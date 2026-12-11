@@ -201,7 +201,7 @@ parallel_items:
 - original: All of these elements brought by the Galar region felt like a natural fit for the Pokémon series, but where it proved most valuable was in helping Game Freak begin to pull together disparate elements it wanted to implement into one cohesive vision.
   translation: "伽勒尔地区带来的种种元素，都与《宝可梦》系列天然契合；而它最具价值的地方在于，帮助 GAME FREAK 将原本零散的构想凝聚成了统一连贯的整体愿景。"
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/011.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/011.webp
   alt: 《宝可梦 剑·盾》早期概念设定图，仿效体育赛事电视直播视角的夜间巨型宝可梦竞技场航拍画面
 - original: An early piece of concept art conveys the team’s desire of portraying Pokémon battles in the Galar region to look and feel like a sports broadcast
   translation: 这张早期概念设定图传达了团队的构想：让伽勒尔地区的宝可梦对战在观感与氛围上宛如体育赛事转播。
@@ -216,7 +216,7 @@ parallel_items:
 - original: “There were definitely a lot of ideas,” Ohmori says. “There were a lot of ideas we explored for this game that we ended up not using. It all goes back to us having these individual parts swimming in our heads and finding the right one that makes sense for the game.”
   translation: “点子确实数不胜数，”大森说，“我们为本作探索过许多最终并未采用的方案。说到底，还是把脑海里浮现的这些独立灵感逐一筛选，找出真正契合本作的那一个。”
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/012.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/012.webp
   alt: 《宝可梦 剑·盾》起始小镇概念设定图，蜿蜒乡间小路串联起主角与劲敌的住宅，周围是拼布农田与放牧的毛辫羊
 - original: Art director James Turner wanted to capture the colors and mood of the UK (including the patchwork farmland) in this concept art focusing on the homes of the player and rival
   translation: 艺术总监 James Turner 希望在这张聚焦主角与劲敌住宅的概念设定图中，捕捉英国的色彩与氛围（包括拼布般的农田）。
@@ -227,7 +227,7 @@ parallel_items:
 - original: “The initial concept of having cooperative battles against a Pokémon – the raid idea – came before raids were even implemented in Pokémon Go, but we saw Pokémon Go implement this raid feature and how popular it was for people to get together in the same space and enjoy these cooperative experiences,” Ohmori says. “I think there was some influence, like how in Pokémon Go, you don’t need to be a hardcore battler to enjoy the raid battles; it’s really easy to invite a friend. We wanted to have that element in Sword and Shield’s raid encounters as well.”
   translation: “合作挑战一只宝可梦的最初概念——也就是团体战的点子——在《Pokémon GO》实装团体战之前就已存在；不过我们看到《Pokémon GO》推出团体战后，大家聚在同一空间享受合作体验有多受欢迎，”大森说，“我认为确实受到了一些影响，比如在《Pokémon GO》中，即便不是硬核对战玩家也能乐在其中，邀请朋友也十分轻松。我们也希望在《剑·盾》的团体战中融入这种体验。”
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/013.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/013.webp
   alt: 《宝可梦 剑·盾》红砖工业风城镇实机画面，蓝天下矗立着铁架高架桥、红砖建筑群与高耸钟楼
 - original: However, before raids were introduced in Pokémon Go, this mechanic in Pokémon Sword and Shield was simply referred to as “cooperative battles.” With the term “raid” now cemented in the lexicon of millions of Pokémon fans across the world, Game Freak decided to play off that word to make the feature instantly recognizable for a large chunk of its fan base.
   translation: "不过，在《Pokémon GO》推出团体战之前，《宝可梦 剑·盾》的这一机制最初只叫“合作对战”。如今“团体战”（Raid）一词已深植全球数百万宝可梦粉丝的语境之中，GAME FREAK 便顺势沿用，让广大玩家一眼就能明白它的玩法。"
@@ -238,7 +238,7 @@ parallel_items:
 - original: 'Thankfully, you can alleviate headaches by joining up with friends or choosing raid levels appropriate for your team of Pokémon. Even if you go into a Max Raid Battle alone, A.I. teammates will join to fight alongside you. In addition, you can also even the odds by temporarily growing your own Pokémon to massive scales using one of Sword and Shield’s centerpiece new features: Dynamax.'
   translation: 好在你可以约上朋友组队，或者挑选符合自身队伍实力的星级来降低难度；即便独自挑战极巨团体战，也会有 AI 队友前来并肩作战。此外，你还能动用《剑·盾》的核心新机制之一——极巨化——暂时让自己的宝可梦变得硕大无比，从而扭转局势。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/014.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/014.webp
   alt: 《宝可梦 剑·盾》极巨团体战实机画面，四名训练家并肩站在紫红迷雾中迎战体型庞大的极巨化流氓熊猫
 - type: heading
   level: 2
@@ -255,7 +255,7 @@ parallel_items:
 - original: To take the new feature for a test drive, Game Freak held an internal tournament. The team came away confident that not only will competitive play embrace the Dynamax ability, but it will add an extra layer of strategy for players of all skill levels.
   translation: "为了检验这一新机制，GAME FREAK 举办了一场内部锦标赛。团队由此深信，竞技对战不仅会接纳极巨化，这一机制还会为各个水平的玩家增添新的策略维度。"
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/015.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/015.webp
   alt: 《宝可梦 剑·盾》竞技场对战画面，极巨化的50级泪眼蜥耸立在男主角身后迎战毛辫羊
 - original: “You don’t have to give the Pokémon an item, so you can trigger it whenever and create this element of suspense or keeping people on their toes since they don’t know when you’re going to trigger it or what Pokémon you’re going to use for it,” Ohmori says. “In Sun and Moon, with the Z-Moves, you had to give the Pokémon the Z-Crystal to trigger it, so if the effect of any item goes off, you know that Pokémon isn’t holding a Z-Crystal and you can feel at ease and then plan your strategy around that. With Dynamax, since it doesn’t require an item, you’re never going to have that feeling of being at ease since you don’t know that this Pokémon isn’t going to unleash this Dynamax power. But at the same time, it doesn’t feel cheap.”
   translation: “你不必让宝可梦携带专属道具，随时都能发动，从而制造出悬念、令对手时刻保持警惕——他们无从得知你何时会极巨化，也不知你会对哪只宝可梦使用，”大森说，“在《宝可梦 太阳·月亮》里，必须携带 Z 纯晶才能使出 Z 招式，因此只要对手触发了其他道具效果，你就能确定它没带 Z 纯晶，从而松一口气并据此布局。而极巨化不需要携带道具，你永远无法掉以轻心，因为你不确定眼前这只宝可梦会不会突然释放极巨力量；但与此同时，它又不会让人觉得胜之不武。”
@@ -264,7 +264,7 @@ parallel_items:
 - original: In addition, if a trainer Dynamaxes a Pokémon, it tips off their opponent as to what’s coming, allowing them to prepare for the approaching storm. “Technically you can switch out your Pokémon after you’ve Dynamaxed or just defend, but since that’s a waste of the Dynamax, the expectation is that you’re going to attack to take advantage of that power,” Ohmori says. “That allows your opponent to read what you’re going to do, so that gives a little bit of balance there.”
   translation: 此外，一旦训练家让宝可梦极巨化，也就等于向对手亮明了意图，让对方得以应对即将到来的攻势。“从规则上讲，极巨化后你当然可以替换宝可梦或单纯防守，但那样就白白浪费了极巨化，所以大家通常都会趁着这股力量发起进攻，”大森说，“这反而让对手能够预判你的行动，由此也带来了一定的平衡。”
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/016.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/016.webp
   alt: 《宝可梦 剑·盾》旷野地带实机画面，训练家在晴朗草地上奔向泛着粉红光芒的宝可梦巢穴
 - original: Dynamax is sure to play a massive role in Pokémon Sword and Shield, but it’s not the only way Pokémon can grow exponentially during battle. Every Pokémon can use Dynamax to power up, but a certain subset can take the concept further through a special variation called Gigantamax. Much like Dynamax, this causes the Pokémon to rapidly grow in size. However, it’s not simply a power boost. In addition to visually changing the Gigantamaxed Pokémon beyond what Dynamax does, this new form grants different attributes. This means that for some Pokémon that have the ability to use both Gigantamax and Dynamax, the trainer must have the awareness to correctly determine which transformation to use for their current battle situation.
   translation: 极巨化无疑将在《宝可梦 剑·盾》中占据举足轻重的地位，但它并非宝可梦在对战中大幅巨大化的唯一方式。每只宝可梦都能借极巨化增强实力，而特定的一批宝可梦更能通过名为“超极巨化”的特殊现象将这一概念推向新高度。与极巨化一样，它会使宝可梦迅速变大，却不只是单纯的力量提升：除了外观发生超越普通极巨化的显著变化外，这种新形态还会赋予其不同的能力特征。这意味着面对同时具备超极巨化与极巨化潜力的宝可梦，训练家必须具备审时度势的判断力，依据当前战局决定采用哪种变身。
@@ -273,7 +273,7 @@ parallel_items:
 - original: “The lore of the land is that the Galar region has this sort of mysterious energy that can power up things and make them massive, and we express that through the battle system; when they get bigger, they become stronger,” Iwao says.
   translation: “这片土地的传说认为，伽勒尔地区蕴藏着一种神秘能量，能强化事物并使其变得硕大无比，我们正是通过战斗系统来表现这一点——当它们变大时，也会随之变强，”岩尾说。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/017.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/017.webp
   alt: 《宝可梦 剑·盾》伽勒尔矿山实机画面，女主角沿铁轨穿行在挂满提灯、闪耀矿石微光的木构矿道中
 - type: heading
   level: 2
@@ -298,7 +298,7 @@ parallel_items:
 - original: “Up until now, we’ve been proud we’ve been able to include so many Pokémon in the games, but as a result of that, there’s actually been quite a few features or gameplay ideas that we’ve had to abandon in the past,” he says. “Going forward, thinking about the future of Pokémon, we want to prioritize all those new gameplay ideas, and want to challenge ourselves at Game Freak to create new ways to enjoy the game. That’s really what drove the decision for this new direction.”
   translation: "“截至目前，我们一直为能在游戏里收录如此众多的宝可梦而自豪，但也正因如此，过去其实有不少功能与玩法构想是我们不得不放弃的，”他说，“面向未来，从《宝可梦》的长远发展出发，我们希望优先实现那些全新的玩法创意，在 GAME FREAK 不断挑战自我、开创游玩游戏的新方式。这才是推动我们选择这一新方向的根本原因。”"
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/018.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/018.webp
   alt: 《宝可梦 剑·盾》洞窟遗迹实机画面，主角站在栏杆前仰望沐浴在金色光束下的巨大石像遗迹
 - original: While he won’t elaborate on how many or which ones didn’t make the cut, Masuda says the decision was a result of collaborative talks with Nintendo and The Pokémon Company. According to the producer, the decisions surrounding this move weren’t easy. “A wide variety of discussions happened; it’s not just one kind of criteria for deciding the Pokémon are going to appear in the games, but a lot of different reasons, a lot of different directions, a lot of debate over which ones would be the best in the game,” Masuda says. “I think one example of that is figuring out the Pokémon that would make sense for the setting of the game the most; these Pokémon look like they could live in the Galar region. We really spent a lot of effort deciding which would best fit the setting of the adventure and the features that we wanted to implement. I think players will be satisfied. There’s quite a few Pokémon that you’ll encounter in the Galar region Pokédex, so I think players will have fun seeing
     all the Pokémon.”
@@ -309,7 +309,7 @@ parallel_items:
   translation: 当我问增田未入选的宝可梦日后是否还会回归时，他的回答斩钉截铁。“一定会的，”他说，“大家可以期待，没有在本作登场的宝可梦将在未来作品的不同地区里再度亮相。我认为对许多玩家而言，《Pokémon HOME》将成为一座集结大本营，把它们汇聚一堂，再由此启程奔赴未来的冒险。”
   note: 增田顺一，GAME FREAK 联合创始人兼《宝可梦 剑·盾》制作人。
 - type: image
-  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/019.jpg
+  image: /assets/img/interviews/2019-11-13-interview-gi-2019-going-big/019.webp
   alt: 《宝可梦 剑·盾》竞技场对战画面，展开巨翼的50级极巨化钢铠鸦在能量漩涡下迎战暴噬龟
 - type: heading
   level: 2

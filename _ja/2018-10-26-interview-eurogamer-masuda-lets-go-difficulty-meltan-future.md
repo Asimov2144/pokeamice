@@ -35,7 +35,7 @@ parallel_items:
   original: '"I''d be really sad to think that for fans, Pokémon is just hatching eggs."'
   translation: 「ファンにとって、ポケモンとはタマゴを孵すだけのものなんだ」と思われてしまうのは、僕としてはすごく悲しいですね。
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/hero_masuda_nabana.webp
   caption: ゲームフリークでのインタビューの様子：取締役兼ディレクターの増田順一（左）と環境アートディレクターの菜花健作（右）
 - speaker: Eurogamer
   original: Two decades on from Pokémon Red and Blue's arrival here in the west, we're going back to Kanto once again. Pokémon Let's Go have made big changes - some proving more popular than others in the lead up to its release - but there's still a lingering sense that, with just the first generation of Pokémon available, in the first region, we've seen it all before. A couple of weeks ago, alongside an extended hands-on preview of Let's Go Pikachu and Eevee, we talked to Junichi Masuda, executive director and head of game development at Pokémon's main studio Game Freak, as well as fellow designer Kensaku Nabana, about some of the nitty gritty details fans are always after, including how that whole Meltan reveal came about, HMs, and those perpetual questions of difficulty, open worlds, and the series' future.
@@ -58,7 +58,7 @@ parallel_items:
   translation: 当時のゲームはもちろんドット絵で、白黒のモノクロでした。でも新しい作品では、テレビという主要な遊び方があって、かなり近い距離で大画面の高品質なグラフィックを見ることができますよね。ですから、最初のとてもシンプルなドット絵と、大きなテレビ画面で見る新しい高品質なグラフィックの違いを、ぜひ体験してほしいんです。
   role: question
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/kanto_map.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/kanto_map.webp
   caption: 現代的で明るい色調で新たに描かれたカントー地方の全体マップ：夏の爽やかな空気感と、リビングでの家族団らんを意識したビジュアルデザインが融合している
 - speaker: Eurogamer
   original: So would you say that this is the definitive version of Kanto? Is it close to what you, or Game Freak imagined, when you were first making it back then?
@@ -81,7 +81,7 @@ parallel_items:
   translation: 今の子どもたちが普段どうやってゲームを遊んでいるかを考えたとき、やっぱり思い浮かんだのはモバイルゲームだったんです。短い時間で遊べて、次々と別のゲームへ移っていくようなものですね。もし遊び始めるまでに2時間くらいかかるゲームだったら、ちょっと飽きてしまって別のゲームに行ってしまうかもしれないと思いました。昔は、バーチャルコンソール版の『ポケットモンスター ピカチュウ』を遊ぶにしても、クリアしたり大きく進行させたりするのに30時間、40時間かかったかもしれません。でも今は選べるゲームがたくさんある時代なので、もっと進めやすいものにしようと考えました。長年の間にプレイスタイルがどう変化してきたか、今の子どもたちがどう遊んでいるかに合わせて調整したんです。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/riding_arcanine.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/riding_arcanine.webp
   caption: 3D化されたカントー地方をウインディに乗って自由に疾走する：シンボルエンカウントと全方向への全力疾走により、従来のマス目移動の制約が完全に打ち破られた
 - speaker: 増田順一
   original: In the same vein, back in the day there wasn't any kind of mechanic where you could run anywhere in the games, but now of course with the 3D map you can go diangonally, you can go whichever way you want, you can run, it's faster to actually get around, and with the Pokémon appearing in the field as well, you can choose whether you want to catch the Pokémon or whether you want to avoid them altogether. So we're kind of, you know, bending to the will of the players here, and giving them more options to choose the way to play that's most fun to them.
@@ -156,7 +156,7 @@ parallel_items:
   translation: 誰が決めたのかというと、株式会社ポケモンのPRチームとNiantic、それに僕が集まって話し始めたのがきっかけですね。本当に考えていたのは、みんなに最初にメルタンを見てもらうにはどうすればいいか、そして最初からかわいいポケモンだと思ってもらえるにはどうすればいいかということでした。見せ方を間違えると「うわ、なんか気持ち悪いポケモンだな」と思われてしまうかもしれないですけど、『Pokémon GO』の中で動き回っていろいろしている姿を見せることで、「おお、これは何だ！？」となってもらえるんじゃないかと。それが、メルタンを世界に初めて登場させる一番いい方法だと思ったんです。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/meltan_battle.jpg
+  image: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-lets-go-difficulty-meltan-future/meltan_battle.webp
   caption: 幻のポケモン「メルタン」：『Pokémon GO』と『Let's Go! ピカチュウ・Let's Go! イーブイ』の連動アイテム「ふしぎなはこ」を通じて入手でき、プラットフォームを超えた連携の新時代を切り開いた
 - speaker: Eurogamer
   original: Can you answer how we can catch it yet?

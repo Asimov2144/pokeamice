@@ -34,7 +34,7 @@ source:
   language: en
   source_type: web_interview
 original_link: https://www.pokemon.com/us/pokemon-news/creator-profile-the-creators-of-pikachu/
-hero_image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_early_sprites.jpg
+hero_image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_early_sprites.webp
 summary: 2018年Pokemon.com发布的官方英文版皮卡丘创作者专访（译自日文原版《皮卡丘诞生秘话》）。杉森建、西田敦子与西野弘二回顾皮卡丘的诞生过程：从最初团子般圆润的像素轮廓、以松鼠颊囊为灵感的蓄电设计、被删去的二段进化形态“戈洛丘”，到西野弘二因偏爱而调低常青森林出现率的开发往事。
 entities:
   people:
@@ -123,7 +123,7 @@ parallel_items:
   translation: 这不仅涉及角色设计，还关乎游戏本身的设计。宝可梦正如其日文原名“Pocket Monsters”所示，是一款让怪兽互相对战的游戏。当时我觉得既然是怪兽，就该长得凶猛强悍，但做到中途觉得“也想要一些可爱的”。那时公司里设计师不多，大部分由我负责，而我从男性视角出发，压根没想到要创作可爱的宝可梦。于是我就邀请像西田这样的女性员工加入进来。
   role: answer
 - type: image
-  image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_early_sprites.jpg
+  image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_early_sprites.webp
   alt: 三位创作者围坐沙发接受采访：左起为西野弘二、怀抱巨型皮卡丘玩偶的西田敦子、杉森建
   caption: 左起：西野弘二、怀抱巨型皮卡丘玩偶的西田敦子、杉森建
 - speaker: 提问
@@ -310,7 +310,7 @@ parallel_items:
   original: “I just loved Pikachu so much…”
   translation: “我就是太喜欢皮卡丘了……”
 - type: image
-  image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_daifuku_concept.jpg
+  image: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/pikachu_daifuku_concept.webp
   alt: 1996年《宝可梦 红·绿》发售前的Game Freak贺年卡与手绘原画，展示站在精灵球上的早期造型皮卡丘
 - speaker: ''
   original: Seen here are a New Year's card and its original artwork from prior to the 1996 release of Pokémon Red and Pokémon Green. The design for Pikachu is slightly different.

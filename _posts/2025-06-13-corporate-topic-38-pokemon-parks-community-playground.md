@@ -19,7 +19,7 @@ interview_id: PKMN-1101
 organization: 株式会社宝可梦 / 日本各地地方政府 / 株式会社寿（KOTOBUKI）
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/000.jpg
+hero_image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -45,7 +45,7 @@ topics:
 - 健康与生活
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/000.jpg
+  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/000.webp
   alt: 蓝天下的岩手县“小拳石公园”全景：前景为配有轮胎底座的小拳石双臂游乐设施，后方棕褐色岩山攀爬架上立有小拳石、化石翼龙与大岩蛇雕塑
 - type: heading
   level: 2
@@ -64,20 +64,20 @@ parallel_items:
 - original: 自治体と連携して地域の魅力を国内外に発信する取り組み「ポケモンローカルActs」で選ばれた、その地域の特徴に合ったポケモン
   translation: ※注：指在与地方政府合作、向海内外传递地方魅力的“宝可梦地方应援（Pokémon Local Acts）”项目中，依据各地区特征选出的代表宝可梦。
 - type: image
-  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/001.jpg
+  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/001.webp
   alt: 晴空绿地上的福岛县“吉利蛋公园”实景：中央为怀抱蛋的巨型粉色吉利蛋复合滑梯游具，右侧配有吐出长舌作为滑道的大舌头滑梯，左前方点缀着小福蛋等小型游具
   caption: "怀抱蛋的吉利蛋（照片中央）是福岛县的应援宝可梦"
   caption_original: "たまごを抱えるラッキー（写真中央）は、福島県の推しポケモン"
 - original: 岩手県の「イシツブテ公園」では、両手を使って険しい崖を上るイシツブテの特徴を活かして、ボルダリングを楽しめる岩山の遊具をつくりました。
   translation: 在岩手县的“小拳石公园”，团队充分利用小拳石以双手攀爬险峻悬崖的特点，打造了一座可供体验抱石攀岩的岩山游乐设施。
 - type: image
-  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/002.jpg
+  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/002.webp
   alt: 岩手县“小拳石公园”岩山游乐设施正面仰拍：蓝天白云映衬下，棕褐色仿岩壁顶端从左至右依次立有小拳石、展翅的化石翼龙与大岩蛇雕塑
   caption: "从左起依次为小拳石（岩手县的应援宝可梦）、化石翼龙、大岩蛇，均为岩石属性宝可梦"
   caption_original: "左から、イシツブテ（岩手県の推しポケモン）、プテラ、イワーク。いずれも、いわタイプのポケモン"
   pair: start
 - type: image
-  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/003.jpg
+  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/003.webp
   alt: 岩山游乐设施背面近景：倾斜的棕褐色仿岩壁上镶嵌着蓝、绿、橙、黄等彩色防滑抱石攀岩支点，并贴有“请勿登上岩壁顶端”的提示牌
   caption: "背面设有抱石攀岩设施"
   caption_original: "裏にはボルダリング設備を設置"
@@ -85,7 +85,7 @@ parallel_items:
 - original: 鳥取県の「サンド公園」では、砂場を好むポケモンのサンドと、砂丘が有名な地域性を表すため、砂場をはじめとした遊具を置いています。
   translation: 在鸟取县的“穿山鼠公园”，为了呼应喜爱沙地的宝可梦穿山鼠以及以沙丘闻名的地域特色，园内设置了以沙坑为主的多项游乐设施。
 - type: image
-  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/004.jpg
+  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/004.webp
   alt: 鸟取县“穿山鼠公园”沙坑游乐区俯拍：广阔的沙地周围设有黄色导沙槽等玩沙设施，左侧立柱顶上坐着穿山鼠，右侧蓝色立柱顶上坐着阿罗拉穿山鼠
   caption: "拥有广阔沙地的鸟取县“穿山鼠公园”"
   caption_original: "砂場が広がる鳥取県「サンド公園」"
@@ -103,7 +103,7 @@ parallel_items:
 - original: ポケモンのなかには、キバやツメ、トゲなど、遊具として危険になりうるパーツを持つものも少なくありません。なるべくそのまま表現するのが理想でありつつも、 安全面を優先し、先端を丸めたり、ポージングを調整してパーツを隠したりなど工夫を重ねています。
   translation: 不少宝可梦长有獠牙、利爪、尖刺等作为游具可能存在隐患的部位。虽然理想状态是尽量忠实还原，但团队始终以安全为先，通过将尖端磨圆、调整姿势隐藏危险部位等方式反复打磨。
 - type: image
-  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/005.jpg
+  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/005.webp
   alt: 宝宝暴龙造型摇摇马游具特写：通体光滑圆润，原本尖锐的牙齿、爪子与橘色头角均做了圆角防撞处理，头顶配有黄色环形扶手
   caption: "以獠牙和利爪为特征的宝可梦宝宝暴龙，在设计上将尖锐部分磨圆以兼顾安全"
   caption_original: "キバやツメが特徴的なポケモンのチゴラスは、尖った部分に丸みを持たせ、安全面に配慮したデザインに"
@@ -116,7 +116,7 @@ parallel_items:
 - original: 現在、ポケモン公園は福島県「ラッキー公園」4か所、香川県「ヤドン公園」1か所、鳥取県「サンド公園」1か所、岩手県「イシツブテ公園」2か所の計8か所。2025年7月には、三重県に「ミジュマル公園」が2か所オープン予定です。
   translation: 截至目前，宝可梦公园共有8处，分别是福岛县“吉利蛋公园”4处、香川县“呆呆兽公园”1处、鸟取县“穿山鼠公园”1处、岩手县“小拳石公园”2处。2025年7月，三重县还将开放2处“水水獭公园”。
 - type: image
-  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/006.jpg
+  image: /assets/img/interviews/2025-06-13-corporate-topic-38-pokemon-parks-community-playground/006.webp
   alt: 三重县“水水獭公园”概念效果图：蓝天碧海背景下，孩子们正在顶部立有水水獭、配有蓝色流线型滑梯的大型复合游具上游玩，底部并列展示铃鹿与鸟羽两座公园的特色游具示意
   caption: "以水属性的水水獭为意象，设置了以流水般曲线滑梯为特色的复合游乐设施"
   caption_original: "みずタイプのミジュマルをイメージし、流れる水のような曲線のすべりだいが特徴の複合遊具を設置する"

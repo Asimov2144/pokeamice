@@ -14,7 +14,7 @@ interviewee: 石原恒和、小泽宗明、松村宪男
 toc: true
 toc_sticky: true
 parallel_view: translation
-featured_image: /assets/img/interviews/2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3/mainvisual3.jpg
+featured_image: /assets/img/interviews/2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3/mainvisual3.webp
 categories:
 - 访谈翻译
 - 翻译
@@ -51,7 +51,7 @@ workflow:
   proofreading: manual-verified
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3/mainvisual3.jpg
+  image: /assets/img/interviews/2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-3/mainvisual3.webp
   caption: 任天堂官网《社长问》：《超级宝可梦乱战》第3章卷首题图
   alt: 社长问《超级宝可梦乱战》第3章卷首题图
 - type: heading

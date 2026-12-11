@@ -103,7 +103,7 @@ parallel_items:
   speaker: 多和田吏
   translation: ※多和田氏の作品一覧はnanomusicpro.comで確認できる。
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/002.png
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/002.webp
   caption: パレッキ（左）とペズ（中央）の質問に答える多和田（右）
 - type: heading
   level: 3
@@ -158,7 +158,7 @@ parallel_items:
   speaker: 多和田吏
   translation: 作曲もとても楽しいですが、セッションで演奏するのはもっと楽しいですね。特にほかのミュージシャンと一緒にやるときは！
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/003.jpeg
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/003.webp
   caption: ピアノを弾く若き日の多和田
 - type: heading
   level: 3
@@ -289,7 +289,7 @@ parallel_items:
   speaker: 多和田吏
   translation: 作曲自体は簡単でしたが、データを作るのが本当に大変でした！
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/004.jpg
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/004.webp
   caption: 『ドルイド』（1988年）のために多和田が手書きした楽譜
 - type: heading
   level: 3
@@ -404,7 +404,7 @@ parallel_items:
   speaker: 多和田吏
   translation: すでにサインを入れておきました（笑）。
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/005.png
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/005.webp
   caption: サイン入りの『ピアノソロのための組曲 イーハトーヴォ物語』
 - original: 'T: For this game, I made the most of the Super Famicom’s 8-voice sound system to create music featuring emotional melodies played on acoustic instruments.'
   role: question
@@ -764,7 +764,7 @@ parallel_items:
 - original: 'I’d like to thank those who made this piece possible: Tsukasa for bringing his music into the world, and his openness to interacting with fans such as myself, Jonathan for bridging the language barrier, and Tsukasa’s staff for helping with the practicalities of the recording session.'
   translation: 本記事の実現にご協力いただいた皆様に感謝します。音楽を世に送り出し、私のようなファンとの交流にも快く応じてくださった多和田氏、言葉の壁を橋渡ししてくれたジョナサン氏、そしてレコーディングセッションの実務面でサポートしてくださった多和田氏のスタッフの皆様です。
 - type: image
-  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/007.png
+  image: /assets/img/interviews/2026-09-21-interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/007.webp
   caption: 笑顔を見せる3人のミュージシャン
 - original: You can follow Tawada on YouTube, X, and nanomusicpro.com.
   translation: 多和田氏の活動はYouTube、X、nanomusicpro.comでフォローできます。

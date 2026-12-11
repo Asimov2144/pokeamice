@@ -58,14 +58,14 @@ parallel_items:
   original: 「ファミリーコンピュータ」が発売されてから30年以上、『スペースインベーダー』から数えると、いわゆるコンピュータゲーム市場なるものが産業として産声を上げてから、実に35年以上の月日が経過している。一時期は、文字通り世界を席巻した日本のゲーム産業。しかし、スマートフォンの台頭や、あらゆる分野がグローバル化の波に飲み込まれるなかで、「日本のゲーム」も、徐々にその影響力を低下させつつあるのは、今さら指摘するまでもない。 大規模化、高度化するゲーム開発環境に、次々と台頭する新興ゲームメーカー。そんな中にあって、日本のゲーム産業の進むべき道、取るべきポジションはどのようなものになっていくのだろうか。この連載「ゲームの企画書」は、ゲーム史に名を残した名作ゲームのクリエイターの方々に、製作時のエピソードをお聞きして、まとめていく連載企画である。 名作と呼ばれるゲームがどのように作られ、またそこにはどういった創意工夫があったのか。そして、その名作が、後の作品群にどのような影響を与えていったのか。 クリエイターの目線や考え方を通しながら，ヒットする企画（ゲーム）とは何か？ 時代を超えて共通する普遍性とは何かを探っていければと思い、本連載を企画してみた次第である。 今、そうした日本のゲームのコンテクスト（文脈）を見つめ直し、整理していくことは、これからの日本のゲーム産業の行方を示す道標になるに違いない。 その第一回目となる今回は、1983年に稼働を開始したシューティングゲームの名作『ゼビウス』を取りあげる。 この『ゼビウス』というゲームがある世代の日本人に引き起こす感慨は、少し下の世代にはわかりづらいかもしれない。かつてゲームセンターが若者のたまり場になっていた時代、日本中の各地のゲームセンターに、さながら現在のSNSやネット掲示板のような、常連を中心としたコミュニティが生まれていたのである。 ──そこに彗星のごとく登場したのが、『ゼビウス』だった。メタリックで無機質な質感の画面、まるで意思を持ったかのように動く敵、そして何度プレイしても飽きないゲームデザイン。当時のゲームの水準からは”異質”ともいえるクオリティの内容に、ゲーマーたちは熱狂した。
   translation: "自“红白机”（Family Computer）发售以来已逾三十年，若从《太空侵略者》算起，所谓的电脑游戏市场作为产业呱呱坠地，实则已走过三十五载有余的岁月。曾几何时，日本的游戏产业名副其实地席卷了整个世界。然而，随着智能手机的崛起，以及各行各业被全球化的浪潮所吞没，“日本的游戏”也在逐渐丧失其影响力——这一点已无需赘言。在游戏开发环境日趋规模化、精密化的同时，新兴游戏厂商层出不穷。在这样的背景下，日本游戏产业应走的路、应占的位置，究竟会变成什么样呢？本连载“游戏的企划书”是一档邀请在游戏史上留下名作的创作者们，倾听他们制作时的轶事并加以整理的连载企划。那些被称为名作的游戏是如何诞生的，其中又蕴含着怎样的匠心巧思？而这些名作，又对后世的作品群产生了怎样的影响？透过创作者的目光与思考，我们试图探寻：什么才是成功的企划（游戏）？超越时代而共通的普遍性又是什么？正是怀着这样的初衷，我策划了本连载。如今，重新审视并梳理这些日本游戏的脉络，必将成为指引日本游戏产业未来方向的路标。作为本连载的第一回，我们聚焦于1983年投入运营的射击游戏名作《铁板阵》。这款名为《铁板阵》的游戏，在某一代日本人心底激起的感慨，或许对稍年轻的一代来说难以理解。在那个街机厅成为年轻人聚集地的时代，日本各地的街机厅里，宛如当今的社交媒体或网络论坛一般，孕育出了以常客为核心的社群。——而如彗星般降临于此的，正是《铁板阵》。金属质感、无机质的画面，仿佛拥有意志般游走的敌人，以及无论玩多少次都不会厌倦的游戏设计。以当时游戏的水准而言，近乎“异质”的内容品质，令玩家们为之狂热。"
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/00_D4S32391.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/00_D4S32391.webp
   alt: 1983年街机《铁板阵》宣传单与南梦宫官方情报志《NG》创刊号封面实拍
   caption: 1983年《铁板阵》宣传单与南梦宫情报志《NG》创刊号 ©BANDAI NAMCO Entertainment Inc.
 - type: dialogue
   original: この『ゼビウス』には、もう一つの伝説がある。熱くなった日本中のゲーマーたちが、やがて『ゼビウス』について様々な裏技や真偽不明のうわさ話の交換を始めてしまったのだ。中でも物議をかもしたのが、特定の条件で「ゼビウス星」なるものに行けるという噂である。 実は、これはデマだった。そのため、この噂を検証しようと取材していた青年が、むしろデマを広めるのに貢献していると、開発者の遠藤雅伸氏から激昂されてしまったのである。当時のことを、彼はこう書き残している。そして、僕は宣教師から一挙に詐欺師になった。（中略）僕は、非難され、石を投げられた。ゲームセンターに足を運ぶと、今まで仲間だったはずのやつでさえ、うしろ指を差した。『パックランドでつかまえて』（JICC出版局・1990）ところが、そんなある日、意気消沈してひとりゲームセンターで遊ぶ彼のもとに、開発者である遠藤雅伸氏が訪ねてきた。そして、遠藤氏は「君は謝らなくてもいい」と青年に語りかけ、そのゲームセンターに集っていた若者たちを呼び寄せたのである。「僕は、ゼビウスの父だ」仲間は全員、ええっといって驚いた。こんなところで会えるなんて信じられない、といった表情だ。「サインをください」仲間のひとりが言った。彼は、少し困った顔をして、「まあ、ちょっと待って。どうだ君たち。彼をそろそろ許してやらないか。ずっと仲間だったんだろう」と、僕を指さして言った。その後、遠藤氏とともにゲームセンターに集った仲間たちは互いの手を握り合い、仲直りをした。そして、この『ゼビウス』の開発者自らによる粋なはからいによって、その青年はゲーマーのコミュニティから赦しを得たという。 しかし、この話にはまだ続きがある。実は、この文章を書いた田尻智という青年は、後にゲームを製作する側に回ったのだ。そうして彼が仲間たちと開発したゲームこそが、あの『ポケットモンスター』なのである。 今回は、そんな株式会社ゲームフリークの田尻智氏と杉森建氏を迎えて、制作者の遠藤雅伸氏と当時『ゼビウス』が巻き起こした熱狂や「ゼビウス星」の真相について語り合っていただいた。聞き手／稲葉ほたて、斉藤大地、TAITAI文／稲葉ほたてカメラマン／佐々木秀二
   translation: "这款《铁板阵》还有另一则传说。热血沸腾的日本玩家们，不久便开始交换起关于《铁板阵》的各种秘技与真伪难辨的流言。其中引发最大争议的，便是满足特定条件就能抵达“铁板阵星”的传闻。实际上，这纯属谣言。因此，一位为了验证此传闻而采访的青年，反而被指责助长了谣言的扩散，遭到了开发者远藤雅伸先生的怒斥。关于当时的情形，他留下了这样的文字：“于是，我从传教士一落千丈变成了骗子。（中略）我遭到指责，被人投掷石块。每当我走进街机厅，就连昔日称兄道弟的伙伴，也在背后对我指指点点。”（《在吃豆人乐园捕获》，JICC出版局·1990）然而，某一天，正当他心灰意冷独自在街机厅游玩时，开发者远藤雅伸先生竟亲自来访。远藤先生对他说“你不必道歉”，并将聚集在那家街机厅的年轻人召唤了过来。“我是《铁板阵》之父。”在场的伙伴们全都目瞪口呆，露出难以置信的表情——竟能在这里遇见他。“请给我签个名！”其中一人说道。远藤先生略显为难地笑了笑，指着我说：“哎呀，稍等一下。你们看，是不是也该原谅他了？你们不是一直以来的伙伴吗？”此后，远藤先生与聚集在街机厅的伙伴们握手言和，重归于好。据说，正是由于《铁板阵》开发者本人这番潇洒的斡旋，那位青年才得以获得玩家社群的宽恕。然而，这个故事还有后续。事实上，写下这段文字的青年——田尻智，日后转身投入了游戏制作的行列。而他与伙伴们共同开发的游戏，正是那款《宝可梦》。本次，我们邀请到GAME FREAK株式会社的田尻智先生与杉森建先生，与开发者远藤雅伸先生一同畅谈当年《铁板阵》掀起的狂热，以及“铁板阵星”传闻的真相。采访／稻叶帆立、斋藤大地、TAITAI 文／稻叶帆立 摄影／佐佐木秀二"
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/01_D4S32521.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/01_D4S32521.webp
   alt: 访谈开始前三人合影：远藤雅伸（左，手持笔记本电脑）、杉森建（中，举起资料微笑）与田尻智（右，开怀大笑）
   caption: ''
 - type: heading
@@ -102,7 +102,7 @@ parallel_items:
   translation: 谢谢您（笑）。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/02_D4S33361.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/02_D4S33361.webp
   alt: 座谈会现场全景：远藤雅伸（左）与对坐的田尻智（中）、杉森建（右）围坐会议桌畅谈
   caption: ''
 - type: dialogue
@@ -136,7 +136,7 @@ parallel_items:
   translation: 世嘉的Sportsland就在那儿。新宿的话有“Carrot”或“Taito Station”之类的。还有的街机厅不知为何摆着ATARI的游戏。大家就在这些地方来回转悠，一边说“那款游戏好像进到那家了”，一边玩。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/03_D4S3350.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/03_D4S3350.webp
   alt: 远藤雅伸面带笑容、摊开双手回忆1980年代新宿街机厅的往事
   caption: ''
 - type: dialogue
@@ -175,7 +175,7 @@ parallel_items:
   translation: 这信可真够吓人的啊（笑）。不过，那本同人志确实很显眼。因为连音乐家细野晴臣先生和宗教学者中泽新一先生（※）都买过。中泽先生当时从文化人类学的角度为游戏的新颖性辩护过。那对游戏行业来说真是莫大的帮助。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/04_packland-406x600.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/04_packland-406x600.webp
   alt: 田尻智著作《在吃豆人乐园捕获》复刻版书封（插画描绘街机厅前的少年们）
   caption: 收录了田尻智在游戏撰稿人时代所写文章的著作《在吃豆人乐园捕获》。2002年由Enterbrain出版的复刻版卷末，收录了上文提及的中泽新一的游戏评论《GAME FREAK与Bug嬉戏》。
 - type: dialogue
@@ -194,7 +194,7 @@ parallel_items:
   translation: 那真是有趣极了。因为我也觉得自己玩了不少游戏，可杉森君写来的全是像太东的《七半骑士》那样我听都没听过的游戏（笑）。我就在想，这到底是什么样的人啊。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/05_D4S3290.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/05_D4S3290.webp
   alt: 田尻智（左）倾听杉森建（右，双臂抱胸）讲述当年通过同人志结识的经历
   caption: ''
 - type: dialogue
@@ -253,7 +253,7 @@ parallel_items:
   translation: 是的，说起来真是糟糕的故事呢（苦笑）。那个游戏，明显是以玩家之间的口口相传为前提设计的。之前有人说过，《寒蝉鸣泣之时》如果没有网络上的解谜讨论就无法成立，而当时的我，正是想用街机厅笔记本来实现这一点。结果，它也成了街机厅笔记本普及的契机。不过，在《铁板阵》的时候，街机厅笔记本就已经存在了。但《铁板阵》的情况是，福星杏子（Urusei Anzu）（※）制作攻略本的速度实在太快了。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/06_D4S3313.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/06_D4S3313.webp
   alt: 远藤雅伸托腮畅谈街机厅交流笔记本文化，身后屏幕正显示《铁板阵》标题画面
   caption: ''
 - type: heading
@@ -270,7 +270,7 @@ parallel_items:
   translation: "当我开始做同人志《GAME FREAK》的时候，日本各地都出现了有同样想法的人，福星杏子先生就是其中之一。不过，他的小组就读的是升学名校。当他们难以继续制作同人志时，就找到当时念专门学校的我们，委托说“要是你们还打算继续办《GAME FREAK》，就顺带帮我们一起发行吧”。因为这个机缘，我们就在《微机BASIC杂志》的附录《Super Soft Magazine》上刊登了《铁板阵1000万分解法》的邮购广告。我自己在《GAME FREAK》创刊号上也做过《铁板阵》特辑，但当时只能了解到南梦宫官方资料和实际游玩中能掌握的信息。然而，《铁板阵1000万分解法》里居然记载了开发代号和绝对不该外流的资料，真是让人震惊。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/07_ac5c84368af6e447ca75dd98da9970be.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/07_ac5c84368af6e447ca75dd98da9970be.webp
   alt: 田尻智（左）与杉森建（右）回忆《铁板阵1000万分解法》攻略书的幕后往事
   caption: ''
 - type: dialogue
@@ -344,7 +344,7 @@ parallel_items:
   translation: 还有就是交流的存在。从这个意义上说，当时最接近那种社区感的，现在大概就是MMO了吧。风营法之后，让孩子安心玩的游戏被购物中心吸收，路边店则转向面向成年人的方向。这样一来，店面纷纷大型化，单台机台的营收也得大幅提高。街机已经彻底变了。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/08_D4S33621.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/08_D4S33621.webp
   alt: 远藤雅伸手势比划讲述街机厅从社群场所演变的历程，身后屏幕播放着《铁板阵》画面
   caption: ''
 - type: heading
@@ -361,19 +361,19 @@ parallel_items:
   translation: 拿出当时的东西可不容易啊。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/09_0001-11.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/09_0001-11.webp
   alt: 《铁板阵》最初企划原案幻灯片：左侧列举卷轴速度、瞄准射击与独立轰炸键等核心设想，右侧为手绘地图与操控草图
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/10_0001-2.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/10_0001-2.webp
   alt: 《铁板阵》试作1号（P1）规格书幻灯片：展示瞄准器设定说明与竖版卷轴地图手稿
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/11_0001-3.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/11_0001-3.webp
   alt: 《铁板阵》硬件设计幻灯片：列明卷轴画面与对象画面的色彩规格，右侧附手写内存地址映射表
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/12_0001-4.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/12_0001-4.webp
   alt: 《铁板阵》P1用角色草图幻灯片：方格纸上手绘的近代兵器、铁道与大型基地像素点阵原稿
   caption: ''
 - type: dialogue
@@ -417,7 +417,7 @@ parallel_items:
   translation: 看到这样珍贵的东西，我简直又变回了一个纯粹的粉丝。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/13_D4S33951.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/13_D4S33951.webp
   alt: 远藤雅伸（左）起身指着屏幕上的《铁板阵》开发历程演示画面讲解，田尻智与杉森建（右）专注观看
   caption: ''
 - type: dialogue
@@ -446,7 +446,7 @@ parallel_items:
   translation: 像素技术也相当惊人。比如光线的照射方式，太真实了。最亮的地方泛白，还投下纯黑的阴影。那真是酷毙了。像巴库拉，看起来简直闪闪发光地旋转着。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/14_D4S3278.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/14_D4S3278.webp
   alt: 杉森建面带笑容，高度评价《铁板阵》的像素光影表现与机械设计
   caption: ''
 - type: dialogue
@@ -495,11 +495,11 @@ parallel_items:
   translation: 在《传说巨神伊迪安》里，所有敌方机械都加了诡异的斑纹并让其闪烁。以心跳频率闪烁能制造紧张感，所以《铁板阵》中我也调整了发光间隔。确实，至今仍有用户说“感受到敌人的团结”或“感觉到某种意志”。我认为这也是一种“叙事”。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/15_0001-5.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/15_0001-5.webp
   alt: 《铁板阵》加速度表现追加幻灯片：说明伪并行处理与逐帧速度/加速度计算，右侧为手写V10 CPU程序规格表
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/16_0001-6.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/16_0001-6.webp
   alt: 《铁板阵》公司方针幻灯片：记录高层提出加入大型要塞与“行星连珠”的要求，下方展示浮游要塞“安多亚·创世纪”的线稿与像素图
   caption: ''
 - type: heading
@@ -551,7 +551,7 @@ parallel_items:
   translation: （笑）
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/17_D4S3296.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/17_D4S3296.webp
   alt: 田尻智（左）忍俊不禁地大笑，杉森建（右）在近景侧身倾听
   caption: ''
 - type: dialogue
@@ -560,11 +560,11 @@ parallel_items:
   translation: 但我还是回答“好的，明白了”。我说，我就设定以某个平面为中心，当星星在前后左右上下六个方向以90度角重叠时，那个中心点就会发生某种现象。于是，我造了“法（Fa）”代表六、“多劳特（Draut）”代表重叠的词，设定成“六颗星重叠之时，那里会发生各种现象”。就这样诞生了“法多劳特传说”。然后，我把行星连珠发生的中心点设定为地球，而在那个遥远国度的语言里，“泽比（Xevi）”是四、“乌斯（ous）”是星，地球就是“Xevious（泽比乌斯）”，意为“第四颗星”。很厉害吧，这种中二病式的解读（笑）。但要我说的话，地球本身在自转，还在以惊人的速度公转。在这样的条件下，平面上的六颗星要重叠，真的只是一瞬间的事。不过在上头那些人脑海里，似乎是行星渐渐重叠的画面，他们好像从中感受到了浪漫。对我来说，心里想的只是“啊，是吗。正中下怀”罢了。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/18_0001-9.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/18_0001-9.webp
   alt: 《铁板阵》品质打磨幻灯片：展示远山茂树绘制的宣传用精细机械设定稿及据此重绘的像素图
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/19_0001-10.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/19_0001-10.webp
   alt: 《铁板阵》世界观故事设定幻灯片：展示手写设定笔记、角色草图及后续小说化书籍《法多劳特》封面
   caption: ''
 - type: dialogue
@@ -618,7 +618,7 @@ parallel_items:
   translation: 当出现非预期的情况时，我只会轻声说一句：“不，那个不是那样的。”没必要把所有事都说出来。嘛，不过正因为被各种折腾，结果倒是被理论武装到无论怎么被深挖都不怕了，或者说，变成了中二病气息十足的世界观，这一点倒是不假。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/20_D4S3364.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/20_D4S3364.webp
   alt: 远藤雅伸微笑着回顾自己为《铁板阵》构筑严密背景设定与泽比语的往事
   caption: ''
 - type: dialogue
@@ -652,11 +652,11 @@ parallel_items:
   translation: 当初能做出那么多衍生内容，我觉得很大程度上是因为最初就把世界观彻底构建好了。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/21_0001-7.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/21_0001-7.webp
   alt: “创造泽比语”幻灯片：展示基于英语词书《豆单》音节构词的泽比语基础词表与命名规则手稿
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/22_0001-8.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/22_0001-8.webp
   alt: “融入计算机质感”幻灯片：展示参考“Countdown”等未来风字体设计的《铁板阵》像素字库
   caption: ''
 - type: heading
@@ -673,7 +673,7 @@ parallel_items:
   translation: GAME FREAK是个非常传统、保守，简直像一群顽固老爹的团体。我能感受到他们至今仍在努力将日本式游戏的源流具象化的精神。他们做的第一款游戏是《Quinty》吧？
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/23_quinty-1440x1080.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/23_quinty-1440x1080.webp
   alt: 1989年红白机游戏《Quinty》标题画面截图，绿色格纹地砖背景上显示粉色“Quinty”标志与Namcot版权信息
   caption: 1989年GAME FREAK首款商业作品《Quinty》（红白机版标题画面） ©1989 GAME FREAK inc. ©1989 BANDAI NAMCO Entertainment Inc.
 - type: dialogue
@@ -707,7 +707,7 @@ parallel_items:
   translation: 敌人只能朝四个方向移动，而自己却能朝八个方向行动。斜推十字键可以走之字形，但敌人只能顺着路线一顿一顿地拐弯移动。这方面我参考了《吃豆人》。此外，我还设计了可以抄近道走曲线、故意留出敌人绝不会走到的区域，让反复游玩的玩家能记住并逐渐上手。这些设计，是我有意识地将自己在街机厅体验过的那些经典名作融入其中的。《Quinty》里，藏着许多以当时街机游戏为灵感的创意和致敬，而且相当复杂。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/24_D4S3400.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/24_D4S3400.webp
   alt: 田尻智张开右臂生动比划，介绍《Quinty》中融入的街机动作设计与致敬巧思
   caption: ''
 - type: dialogue
@@ -766,7 +766,7 @@ parallel_items:
   translation: 当时本来就有很深的隔阂。有“街机出身”和“电脑出身”这样的说法。比如“连节奏和时间管理都做不好的电脑出身的家伙”这种腔调。实际上，源自电脑游戏的公司确实会推出那种让人慢慢耗下去的设计。不过反过来，在他们眼里，我们就是“不让人细细品味的街机出身”吧。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/25_D4S3335.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/25_D4S3335.webp
   alt: 座谈会全景：远藤雅伸（左）专注聆听对面的田尻智（右）探讨“街机出身”与“电脑出身”的脉络差异
   caption: ''
 - type: dialogue
@@ -820,7 +820,7 @@ parallel_items:
   translation: 我们这类人恨不得让玩家马上上手操作，但那种游戏总有一种“先读文字再说”的感觉。这其实是个很重要的差异，不是吗？
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/26_D4S3420.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/26_D4S3420.webp
   alt: 田尻智（左）与双臂交叉的杉森建（右）交谈，剖析街机风格“即刻上手”的设计理念
   caption: ''
 - type: heading
@@ -852,7 +852,7 @@ parallel_items:
   translation: 坐在那里的，就是《纸牌赛马》的企划负责人吧。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/27_ichinose-san.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/27_ichinose-san.webp
   alt: 身穿红蓝格子衬衫、戴眼镜的一之濑刚面带微笑受访，身后黄色墙边摆放着皮卡丘毛绒玩偶
   caption: 负责《纸牌赛马》企划与音效设计的一之濑刚。当天他作为录制场地的接待负责人一同在场，却从这里临时加入对谈。
 - type: dialogue
@@ -896,7 +896,7 @@ parallel_items:
   translation: 海外版的《大金刚》，是日版所谓的第1关之后接着第4关的结构。而且，通常做了4个关卡，就只是循环而已。但横井先生却做成了奇妙的构成：第一周目是第1关和第4关，第二周目是第1、第3、第4关，第三周目才是第1、第2、第3、第4关——从简短的循环开始，每过一周目就逐步增加关卡。游戏即使是用完全相同的创意制作，只要组合方式改变，整体印象也会截然不同。《大金刚》也是如此，我觉得日版和面向海外的版本玩起来印象确实不同，所以彻底游玩验证了横井先生究竟在想什么。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/28_D4S3327.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/28_D4S3327.webp
   alt: 田尻智神情专注，回忆自己反复游玩验证横井军平制作的北美版《大金刚》关卡构成的往事
   caption: ''
 - type: dialogue
@@ -940,7 +940,7 @@ parallel_items:
   translation: 那当然是因为，在濒临灭亡之际，《宝可梦》横空出世了。而且，那款游戏并非靠媒体力量，而是通过孩子们的口口相传慢慢扩散开来的。那股热潮催生了Game Boy Pocket、Light、Color等后续机型，最终竟开创了掌机市场。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/29_D4S3299.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/29_D4S3299.webp
   alt: 远藤雅伸面带笑意比划手势，讲述《宝可梦》借口碑热潮带动Game Boy掌机市场复活的历史
   caption: ''
 - type: heading
@@ -957,7 +957,7 @@ parallel_items:
   translation: 堀井雄二先生真的很厉害。这一点我很难去确证……但我认为《勇者斗恶龙》的厉害之处在于数据结构。比如，史莱姆和荷伊米史莱姆在屏幕上能显示的数量不同吧。这种差异背后，必然有某种将数据生成到屏幕上的算法诀窍。《DQ》在这方面做得非常出色。那种总是恰到好处地让多个怪物出现在画面上的设计，我觉得其实是他们的发明。作为游戏设计既新颖，又和数据结构这类深层话题紧密相连，这点也很了不起。但这种厉害之处往往容易被忽视。如果没人指出来，恐怕就会这样被遗忘掉。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/30_D4S3284.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/30_D4S3284.webp
   alt: 田尻智神情认真地分析堀井雄二《勇者斗恶龙》的数据结构与算法巧思
   caption: ''
 - type: dialogue
@@ -986,7 +986,7 @@ parallel_items:
   translation: 《恶魔之魂》的关卡设计难度调整，说好说坏都还是老一套，但把目标锁定在高难度游戏爱好者的核心群体上，这点我觉得非常清晰。不过，它还算不上主流作品吧。他如果能再突破一层，应该能做出更大的爆款……大概就是这种感觉。只是，说到我最近个人的想法，我觉得提高难度这件事，对游戏而言并非本质性的东西。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/31_D4S3300.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/31_D4S3300.webp
   alt: 远藤雅伸双手比划，深入剖析“难度递增并非游戏本质”的设计假说
   caption: ''
 - type: dialogue
@@ -1040,7 +1040,7 @@ parallel_items:
   translation: 从这个意义上说，我认为我们已进入一个必须思考与街机语境截然不同的、有趣游戏设计的时代。即便是MMORPG，跟不上难度提升的玩家，无奈之下将其用作“聊天场所”，结果被批评“那根本不是游戏，而是聊天工具吧”。如何抑制难度提升这一课题，如今正受到拷问。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/32_D4S3404.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/32_D4S3404.webp
   alt: 远藤雅伸单手托腮侧影，专注聆听关于商业模式与游戏设计关系的讨论
   caption: ''
 - type: heading
@@ -1087,7 +1087,7 @@ parallel_items:
   translation: 关于文化差异导致可玩游戏的改变这一问题，我经常思考。例如，《星之卡比》因为身体是粉红色的，在海外似乎会给人色情的感觉（笑）。因此，据说海外版曾讨论“是否应该把身体改成白色”。但重要的是，正因为当时坚持住了，《卡比》在海外也得以保持粉红色发售。从游戏历史的延续性来看，我认为这样更好。如果改成白色，日本和海外的历史就会分道扬镳了。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/33_D4S3381.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/33_D4S3381.webp
   alt: 田尻智侧面近景，讲述《星之卡比》在海外坚持保留粉红色形象的历史延续性
   caption: ''
 - type: dialogue
@@ -1116,7 +1116,7 @@ parallel_items:
   translation: 正因如此，我现在正翻出认知科学之类的文献，埋头苦学呢。不过，我觉得字母和日语之间确实存在差异。说到底，字母文字必须相当准确地识别单词中使用的字母，包括顺序在内，否则很难理解。相比之下，汉字哪怕只是瞥一眼，或者遮住一部分，也能看懂内容吧。当然，这还只是停留在假说阶段，但我总觉得这与日本人擅长“借物喻象”（见立）的能力有关。说到底，日本人在将事物符号化方面很强，而字母文化圈的人则倾向于希望看到直截了当的东西本身。所以，日本人其实并不怎么追捧FPS嘛。实际上，我也不想玩什么互相厮杀的游戏。《铁板阵》的原型游戏，是以越南战争为背景的《夏安》，但之所以改掉，就是因为那是一场互相厮杀。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/34_0001-1.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/34_0001-1.webp
   alt: 《铁板阵》前身试作1号企划书幻灯片：标有暂定名“夏安（Cheyenne）”与昭和56年（1981年）7月6日日期的南梦宫企划书封面及长卷地图草图
   caption: ''
 - type: dialogue
@@ -1135,7 +1135,7 @@ parallel_items:
   translation: 是的，那是我深思熟虑过的。毕竟游戏是娱乐，我觉得并不是做得越真实越好。我无论如何都不想用“死了”这种说法，于是自己琢磨了一番。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/35_D4S32701.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/35_D4S32701.webp
   alt: 田尻智（左）与杉森建（右）并肩坐在会议桌前，桌上摊放着游戏资料，聆听远藤雅伸谈论日本游戏伦理文化
   caption: ''
 - type: dialogue
@@ -1199,7 +1199,7 @@ parallel_items:
   translation: 是的，我打算从工程学角度去解析它，并试图揭示其本质。而且，我想把如何将其付诸实践的方法论留存下来。如果这套方法得以确立，我感觉能消除年轻创作者们对欧美技术主导型游戏设计的自卑情结。所以，我们只需在日本认真去做海外学术界在做的事情就行了。这样一来，理应能创造出截然不同的东西。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/36_D4S33781.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/36_D4S33781.webp
   alt: 远藤雅伸手抚下颌，阐述希望通过学术研究将日本游戏设计方法论体系化的志向
   caption: ''
 - type: heading
@@ -1236,7 +1236,7 @@ parallel_items:
   translation: 不，《铁板阵》因为是多CPU协调数据，所以真不知道会发生什么。因此，即使出现了无法复现的现象，我也无法严格否认。比如，实际被确认的例子中，有角色出现在森林里的Bug。《铁板阵》的CPU在到达某地点时会发送敌机出现的信息，但如果你恰好在这个瞬间被击落，敌机就会被写入内存准备显示在画面上。问题在于，当你推进到关卡70%时死亡，系统已经设定了进入下一关的标记。因此，如果敌机出现的信息与下一关开始的时机完全吻合，就会发生地面出现角色的Bug。虽然只是1帧的时间差，但如果你恰好在那时被击落，确实会发生这种现象。没想到这种处理方式，纯粹是我作为程序员的能力不足吧。但这种事会成为话题，开发当时我根本想都没想过（笑）。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/37_D4S3353.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/37_D4S3353.webp
   alt: 远藤雅伸略微前倾，坦率解释《铁板阵》多CPU架构下的Bug机制与“铁板阵星”都市传说
   caption: ''
 - type: dialogue
@@ -1275,7 +1275,7 @@ parallel_items:
   translation: 确实（笑）。
   role: question
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/38_D4S3434-2.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/38_D4S3434-2.webp
   alt: 远藤雅伸面带苦笑摊开双手，调侃田尻智在《在吃豆人乐园捕获》中把当年的街机厅风波写成了美谈
   caption: ''
 - type: dialogue
@@ -1324,7 +1324,7 @@ parallel_items:
   translation: "那本《在吃豆人乐园捕获》是我怀着“必须把当时的事情记录下来”的心情写的。不过，这种故事，果然只有当时在场的游戏少年才能理解，其他人连想象都很难。那篇就是把这些纠纷，嗯，设法写成一个大团圆结局的。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/39_D4S33111.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/39_D4S33111.webp
   alt: 田尻智（右）举起右拳开怀大笑，气氛轻松热烈
   caption: ''
 - type: dialogue
@@ -1368,7 +1368,7 @@ parallel_items:
   translation: "也许吧。因为当时没有处于我和他们之间那种中间立场的人。现在回想起来，感觉就像“常盘庄”一样。毕竟，每个人都在钻研自己喜欢的游戏，最终把它变成了职业。那时候真是一个如故事般的时代啊，感觉世事兜兜转转、妙不可言。"
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/40_D4S33471.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/40_D4S33471.webp
   alt: 远藤雅伸（左）在《铁板阵》画面旁侃侃而谈，回忆当年如同“常盘庄”般的街机玩家社群，近景为背对镜头的杉森建与侧面的田尻智
   caption: ''
 - type: heading
@@ -1400,7 +1400,7 @@ parallel_items:
   translation: 不过，近年来项目规模变大了，这种事确实不太容易发生了。
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/41_D4S3270.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/41_D4S3270.webp
   alt: 杉森建面带会心微笑，谈及从《铁板阵》学到的“保持谜团模糊感”理念与梦幻残余数据的往事
   caption: ''
 - type: dialogue
@@ -1452,7 +1452,7 @@ parallel_items:
   translation: （笑）
   role: answer
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/42_D4S32871.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/42_D4S32871.webp
   alt: 远藤雅伸凝视对面的田尻智与杉森建，面露俏皮笑容等待两人对自己的评价
   caption: ''
 - type: dialogue
@@ -1506,7 +1506,7 @@ parallel_items:
   translation: 那么，既然有了一个漂亮的结尾，今天真的非常感谢大家。（完）
   role: question
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/43_D4S34371.jpg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/43_D4S34371.webp
   alt: 访谈结束后的三人纪念合影：远藤雅伸（左）、田尻智（中）与杉森建（右）站在《铁板阵》标题画面前微笑留影
   caption: ''
 - type: dialogue
@@ -1515,51 +1515,51 @@ parallel_items:
   translation: 在聆听《铁板阵》的轶事时，话题也延伸到了田尻先生和杉森先生等人——GAME FREAK的源流。这次采访真是珍贵话题连篇，仿佛窥见了游戏史的一幕，各位觉得如何呢？采访结束后所感受到的——远藤先生在《铁板阵》开发时的先见之明固然令人钦佩，但更令人印象深刻的，或许是那些沉迷于《铁板阵》并受其影响的一代人的“热情”与“浓度”。在街机厅这一场所展开的无数邂逅，以及从中孕育出后来游戏业界担纲者的过程，让人感受到黎明期特有的混沌热气与满溢的年轻能量。才华横溢的年轻远藤先生，与当时还不过是一介游戏少年的田尻先生和杉森先生——经由《铁板阵》这款游戏，或者说街机厅这一场所传承下来的东西，确实孕育出了下一个时代的游戏。从《铁板阵》这款游戏的语境中，诞生了后来的GAME FREAK，以及《宝可梦》这款游戏。在这次采访中能够厘清这样的游戏史脉络，是一大收获。正如开头所写，这个连载“游戏的企划书”是一个系列访谈，邀请在游戏史上留下名作的游戏创作者们，讲述制作时的轶事。如果是电影导演，就有黑泽明或希区柯克；如果是动画导演，就有宫崎骏或富野由悠季——在这些领域留下业绩的人对自己作品的发言，在书店或网络上搜寻的话，可以在各种地方找到。相比之下，游戏创作者谈论自己游戏的言论却非常少。然而，在电脑游戏成为产业数十年后的今天，黎明期的创作者中已有人相继离世，当事人对游戏的发言被记录下来，我认为这依然是必要的。……虽然怀抱着这样宏大的想法，但从小痴迷游玩至今的游戏，究竟是以怎样的巧思制作出来的——单纯地想知道这一点，不也正是我们这些游戏爱好者的心声吗？在这个连载中，我们希望与创作者们一同畅谈那些如今才能道出的名作游戏背后隐藏的各种思绪与开发时的巧思。（次回将邀请佐久间晃先生与桝田省治先生，聆听《桃太郎电铁》的诞生秘话）
   role: commentary
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/44_Making-of-Xevious.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/44_Making-of-Xevious.webp
   alt: 《THE MAKING OF XEVIOUS》封面页：白底中央印有金属质感“XEVIOUS”标志
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/45_Making-of-Xevious-P1.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/45_Making-of-Xevious-P1.webp
   alt: 《THE MAKING OF XEVIOUS》第1页：1.创意会议与伊藤氏原案草图；2.暂定名“夏安（Cheyenne）”企划书封面与长卷地图
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/46_Making-of-Xevious-P2.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/46_Making-of-Xevious-P2.webp
   alt: 《THE MAKING OF XEVIOUS》第2页：3.开发代号V-10的试作1号（P1）规格书封面、瞄准器设定与长卷地图草图
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/47_Making-of-Xevious-P3.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/47_Making-of-Xevious-P3.webp
   alt: 《THE MAKING OF XEVIOUS》第3页：4.硬件设计与地址映射表；5.配合硬件修订的地图规格；6.角色设计起步
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/48_Making-of-Xevious-P4.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/48_Making-of-Xevious-P4.webp
   alt: 《THE MAKING OF XEVIOUS》第4页：P1近代兵器与爆炸点阵图；7.定制IC规格说明；8.软件设计与基本程序规格书
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/49_Making-of-Xevious-P5.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/49_Making-of-Xevious-P5.webp
   alt: 《THE MAKING OF XEVIOUS》第5页：9–10.P1程序制作与规格研讨；11.转为科幻路线后的“PANZER”字体与角色点阵
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/50_Making-of-Xevious-P6.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/50_Making-of-Xevious-P6.webp
   alt: 《THE MAKING OF XEVIOUS》第6页：12.P1社内发表；13.P1评审细目；14.定名为“XEVIOUS（铁板阵）”的经过
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/51_Making-of-Xevious-P7.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/51_Making-of-Xevious-P7.webp
   alt: 《THE MAKING OF XEVIOUS》第7页：15.试作2号（P2）规格书；16.多款金属质感“XEVIOUS”标志试作稿与定稿
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/52_Making-of-Xevious-P8.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/52_Making-of-Xevious-P8.webp
   alt: 《THE MAKING OF XEVIOUS》第8页：17.基于泽比语的角色命名表；18.远山茂树绘制的浮游要塞等原创源角色设计稿
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/53_Making-of-Xevious-P9.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/53_Making-of-Xevious-P9.webp
   alt: 《THE MAKING OF XEVIOUS》第9页：远山茂树绘制的主机插画；19.最终像素点阵化；20–22.P2制作、发表与《法多劳特》故事撰写
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/54_Making-of-Xevious-P10.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/54_Making-of-Xevious-P10.webp
   alt: 《THE MAKING OF XEVIOUS》第10页：小说原稿节选；23.市售街机框体说明书；24.面向海外市场的英文命名对照表
   caption: ''
 - type: image
-  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/55_Making-of-Xevious-P11.jpeg
+  src: /assets/img/interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo/55_Making-of-Xevious-P11.webp
   alt: 《THE MAKING OF XEVIOUS》第11页：《铁板阵》宣传册封面；25.全体开发成员名单与远藤雅伸手写结语
   caption: ''
 - type: dialogue

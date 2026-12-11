@@ -69,7 +69,7 @@ parallel_items:
   speaker: 岩田聪
   translation: "这次“任天堂竟然突然做起键盘来了”，是为了配合一款借宝可梦学习盲打的软件。今天想请各位聊聊，这款键盘究竟是怎样诞生的。"
 - type: image
-  image: /assets/img/interviews/2011-04-21-interview-iwata-asks-pokemon-typing-ds-vol1-wireless-keyboard/001.jpg
+  image: /assets/img/interviews/2011-04-21-interview-iwata-asks-pokemon-typing-ds-vol1-wireless-keyboard/001.webp
   alt: 任天堂无线键盘正面产品图
 - original: まずは、それぞれ自己紹介と、今回の開発において何を担当したか、という話からお願いします。
   role: question

@@ -36,7 +36,7 @@ parallel_items:
   original: Desde MeriStation hemos tenido la oportunidad de sentarnos con tanto Junichi Masuda como Shigeru Ohmori a charlar durante veinte minutos en una conversación que dio mucho de sí. Temas como los ansiados remakes de Pokémon Perla y Diamante o las posibilidades que ofrecerá Nintendo Switch a la saga son cosas que no hemos dejado de preguntarles; así que seguid leyendo si queréis conocer qué nos dijeron dos de los artífices por los que unos cuantos millones de jugadores siguen cogiendo su consola cada día queriendo ‘hacerse con todos’.
   translation: MeriStation 有幸与增田顺一和大森滋坐下来进行了二十分钟的畅谈，对话内容十分丰富。我们不断向他们追问诸如玩家们翘首以盼的《宝可梦 钻石·珍珠》重制版，以及 Nintendo Switch 将为该系列带来的可能性等话题；所以，如果你想了解这两位让数百万玩家每天拿起主机、想要“收服全部宝可梦”的幕后功臣说了什么，请继续往下读。
 - type: image
-  src: /assets/img/interviews/2016-12-12-interview-meristation-sun-moon-switch-masuda-ohmori/01_hero_masuda_ohmori_madrid.jpg
+  src: /assets/img/interviews/2016-12-12-interview-meristation-sun-moon-switch-masuda-ohmori/01_hero_masuda_ohmori_madrid.webp
   alt: 增田顺一（左）与大森滋（右）同《宝可梦 太阳·月亮》主视觉合影
   caption: 增田顺一（左，制作人兼系列作曲家）与大森滋（右，《宝可梦 太阳·月亮》总监）在西班牙马德里 Juvenalia 展会期间接受 MeriStation 专访时的主视觉合影。
 - type: narrative

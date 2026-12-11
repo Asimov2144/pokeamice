@@ -21,7 +21,7 @@ author: 株式会社宝可梦 企业公关编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
 original_lang: ja
 translation_lang: zh-CN
-hero_image: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/000.jpg
+hero_image: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/000.webp
 source:
   title: “耳”は、あの冒険を覚えているか？
   url: https://corporate.pokemon.co.jp/topics/detail/t-8/
@@ -46,7 +46,7 @@ topics:
 - 数字与科技
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/000.jpg
+  image: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/000.webp
   alt: 音乐制作人 Yaffle 身穿黑色皮衣坐在暖光室内沙发上、手持红苹果出镜的宣传照
 - type: heading
   level: 2
@@ -59,7 +59,7 @@ parallel_items:
 - original: 実はファンも多く、制作陣も強いこだわりを持つポケモンの「ゲーム音楽」。しかし意外にも、これまでゲーム以外でユーザーが触れられる機会は多くありませんでした。
   translation: 宝可梦的“游戏音乐”其实拥有众多粉丝，制作团队也对其极为讲究。然而意外的是，此前用户在游戏之外接触这些音乐的机会并不多。
 - type: image
-  image: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/001.jpg
+  image: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/001.webp
   alt: 放在白色蕾丝桌布上的初代 Game Boy 掌机与日版《宝可梦 红·绿》任天堂官方攻略本
 - original: それなら、音楽を入口に、ポケモンを楽しんでもらう機会がもっとあってもいいはず。そんな1人の社員の想いから2021年初春、「ポケモン楽曲が世の中に溢れる未来」をつくる社内プロジェクト「Pokémon Music Spotlight」が発足しました。
   translation: "既然如此，以音乐为入口让更多人享受宝可梦乐趣的机会理应更多。源于这样一位员工的想法，2021年初春，旨在打造“让宝可梦乐曲遍布世间的未来”的内部项目“Pokémon Music Spotlight”正式启动。"
@@ -85,7 +85,7 @@ parallel_items:
 - original: こうして完成したのが、ゲーム『ポケットモンスター』ファンにとって馴染み深いBGMや効果音、キーワードを随所にサンプリングした、遊び心たっぷりの楽曲です。
   translation: 就这样诞生的，是处处采样了《宝可梦》游戏粉丝耳熟能详的BGM、音效与关键词、充满巧思与玩心的乐曲。
 - type: image
-  image: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/002.jpg
+  image: /assets/img/interviews/2022-03-30-corporate-topic-08-pokemon-dp-sound-library-music/002.webp
   alt: Yaffle 制作乐曲《Reconnect（feat. Daichi Yamamoto & AAAMYYY）》MV 画面：皮卡丘、小火龙、杰尼龟、皮皮与卡拉卡拉在复古商店通道中起舞
 - type: heading
   level: 2

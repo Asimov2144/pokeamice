@@ -56,7 +56,7 @@ recruit:
   date_basis: 招聘首页 2015-09-15 的快照还没有编号访谈、2015-10-21 的已有
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-recruit-programmers/keyvisual.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-programmers/keyvisual.webp
   alt: GAME FREAK《我加入GAME FREAK的理由 程序员篇》主视觉图：左为场地内容程序员Y.I.，右为场地环境程序员M.K.，两人各自握拳出镜
 - type: text
   original: '2014年度に中途入社した若手プログラマのふたり。
@@ -77,7 +77,7 @@ parallel_items:
   role: answer
   translation: 我是2014年度入职的场地内容程序员Y.I.。目前全面负责玩家控制相关的程序。
   role_zh: 场地内容程序员
-  avatar: /assets/img/interviews/2015-gamefreak-recruit-programmers/profile_01.png
+  avatar: /assets/img/interviews/2015-gamefreak-recruit-programmers/profile_01.webp
 - type: profile
   speaker: M.K.
   speaker_orig: M.K. フィールド環境プログラマ
@@ -86,7 +86,7 @@ parallel_items:
   role: answer
   translation: 我也是2014年度入职的场地环境程序员M.K.，主要负责搭建资产管线与开发工具。
   role_zh: 场地环境程序员
-  avatar: /assets/img/interviews/2015-gamefreak-recruit-programmers/profile_02.png
+  avatar: /assets/img/interviews/2015-gamefreak-recruit-programmers/profile_02.webp
 - type: heading
   level: 2
   original: とにかくゲームが大好き！
@@ -108,7 +108,7 @@ parallel_items:
   role: answer
   translation: 我读硕士期间研究的是辅助游戏创作者的机制。毕业后以应届生身份加入一家大型社交游戏公司，在网页游戏开发与运营部门负责服务器端编程。
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-recruit-programmers/photo_01.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-programmers/photo_01.webp
   alt: 场地内容程序员Y.I.身穿浅灰针织开衫，在访谈中开怀大笑
 - type: heading
   level: 3
@@ -145,7 +145,7 @@ parallel_items:
   original: 今回転職先にGFを選んだのはなぜですか？
   translation: 这次为什么选择跳槽到GAME FREAK？
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-recruit-programmers/photo_02.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-programmers/photo_02.webp
   alt: 场地环境程序员M.K.身穿白色衬衫、双手交握，在黄色背景前认真发言
 - type: text
   speaker: Y.I.
@@ -224,7 +224,7 @@ parallel_items:
 
     “让制作人员使用顺手的工具”固然重要，但有时旧工具反而成了掣肘，我常常觉得现在完全可以换成更便捷的方案。'
 - type: image
-  src: /assets/img/interviews/2015-gamefreak-recruit-programmers/photo_03.png
+  src: /assets/img/interviews/2015-gamefreak-recruit-programmers/photo_03.webp
   alt: 场地内容程序员Y.I.在会议室中正面入镜，神情专注地谈论工作感受
 - type: heading
   level: 3

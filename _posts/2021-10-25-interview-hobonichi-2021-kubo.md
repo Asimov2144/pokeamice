@@ -32,7 +32,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://www.1101.com/n/s/14editors/masakazu_kubo/2021-10-25.html
-hero_image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/002.jpg
+hero_image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/002.webp
 entities:
   people:
   - 久保雅一
@@ -92,7 +92,7 @@ parallel_items:
   speaker: 久保雅一
   translation: 哈哈哈（笑）。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/001.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/001.webp
   alt: 身穿白底浅灰细格纹衬衫、戴黑框眼镜的久保雅一微笑着望向右前方，身后白色货架上整齐摆放着木木枭、伽勒尔小火马、伊布毛绒玩偶与皮卡丘记忆枕礼盒
 - original: そのあと『週刊少年マガジン』を経て、いったん漫画から遠ざかるのですが、１８とか１９くらいで、どハマりした漫画があったんですね。
   role: question
@@ -442,7 +442,7 @@ parallel_items:
   speaker: 久保雅一
   translation: “原来故事、段子和笑料是这么构思、这么打磨出来的”——关于这些，我是从零开始向他讨教的。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/002.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/002.webp
   alt: 接受几乎日刊糸井新闻专访的久保雅一坐在画面右侧，身穿白灰细格纹衬衫面带微笑望向采访者，身后三列顶天立地的白色货架摆满波加曼、皮卡丘、谜拟丘等各式宝可梦玩偶与周边礼盒
   caption: 在摆满宝可梦周边的室内接受几乎日刊糸井新闻专访的小学馆制片人久保雅一
 - original: それも１対１で。
@@ -709,7 +709,7 @@ parallel_items:
   speaker: 久保雅一
   translation: 是这样吗？（笑）
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/003.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/003.webp
   alt: 谈到昔日编辑往事时露出会心笑容的久保雅一近景肖像，他微微侧头望向右方，背后白色货架上立着大号皮卡丘表情包装盒与多款宝可梦毛绒玩偶
 - original: ぼくら読者からも好かれていたし‥‥。
   role: question
@@ -822,7 +822,7 @@ parallel_items:
   speaker: 久保雅一
   translation: 现实已经超越了漫画。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/004.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/004.webp
   alt: 访谈中抬起右手比划说明的久保雅一中景照，他微笑着望向左侧，背景货架上陈列着阿罗拉六尾、木木枭、伊布玩偶及皮卡丘黄色方盒周边
 - original: なるほど。別の発想やアイディアが必要、ということですね。
   role: question
@@ -1113,7 +1113,7 @@ parallel_items:
   speaker: 久保雅一
   translation: 不过，作品有着足以打消那种顾虑的能量。日本的漫画，终究是在竞争最激烈的地方一决胜负的。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/005.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/005.webp
   alt: 侧身朝向画面左侧、神情沉稳思索的久保雅一中景照，身后成排白色陈列架上整齐排布着精灵球包装盒与皮卡丘黄色周边盒
 - original: 日本という、漫画の最激戦地帯で。
   role: question
@@ -1338,7 +1338,7 @@ parallel_items:
   speaker: 久保雅一
   translation: 毕竟卖出了1亿台呢。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/006.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/006.webp
   alt: 坐在画面右侧、微笑望向镜头方向的久保雅一中景照，背后多层货架上摆着谜拟丘毛绒玩偶、成摞宝可梦周边包装盒以及皮卡丘不倒翁礼盒
 - original: いっ、１億台！
   role: question
@@ -1431,7 +1431,7 @@ parallel_items:
   translation: 另外，听说糸井重里先生的《MOTHER》的开发人员也参与其中，我觉得好像挺有趣的。
   note: 糸井重里是日本广告文案撰稿人、散文家，也是游戏《MOTHER》系列的创作者。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/007.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/007.webp
   alt: 访谈室内白色陈列架局部特写，前景聚焦于透明视窗黄色礼盒中的皮卡丘不倒翁摆件，一旁立着红色宝可梦立体纸艺盒与其他周边包装
   caption: 访谈现场货架上陈列的皮卡丘不倒翁等宝可梦周边商品
 - original: なるほど。
@@ -1842,7 +1842,7 @@ parallel_items:
   speaker: 久保雅一
   translation: 是啊（笑）。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/008.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/008.webp
   alt: 目光微垂望向右下方、露出温和笑意的久保雅一特写肖像，身后货架摆着皮卡丘、木木枭与伽勒尔小火马等毛绒玩偶
 - original: （つづきます）
   translation: （未完待续）
@@ -2136,7 +2136,7 @@ parallel_items:
   speaker: 久保雅一
   translation: 而且，说到底……比起我们自己赚钱，能让孩子们、让读者们高兴，我真的非常开心。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/009.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/009.webp
   alt: 从侧面拍摄的久保雅一剪影式半身照，他坐在画面左侧的办公椅上，抬起佩戴腕表的左手轻声比划，面向右侧沿墙延伸的满架宝可梦周边
 - original: ああ、そのよろこびもはじめの『コロコロコミック』のときと地続きのものですね。
   role: question
@@ -2385,7 +2385,7 @@ parallel_items:
   speaker: 久保雅一
   translation: 还想说着“老师，这个点子太棒了！”，再开那样的碰头会。
 - type: image
-  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/010.jpg
+  image: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/010.webp
   alt: 在访谈尾声张开双手热情讲述的久保雅一正面中景照，他笑意盈盈地望着镜头，身后满架宝可梦周边盒与精灵球摆件清晰可见
 - original: （終わります）
   translation: （完）

@@ -38,7 +38,7 @@ cast:
 - name: 岩尾和昌
   role: GAME FREAK 总监（《宝可梦 究极之日·究极之月》总监）
   avatar: /assets/img/default-avatar.png
-hero_image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/005_y_5af9060462327.jpg
+hero_image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/005_y_5af9060462327.webp
 workflow:
   proofreading: manual-verified
 parallel_items:
@@ -55,19 +55,19 @@ parallel_items:
 - original: 12時から開始されるファンミーティング参加権の抽選を行うため、当日朝10時からポケモンセンター メガトウキョーのまわりには待機列が形成された。抽選開始前に、増田氏、大森氏、岩尾氏が視察に訪れ、ファンたちと会話をしたり写真を撮ったりと交流を行った。
   translation: 为了抽选12点开始的粉丝见面会参加资格，当天早上10点起，宝可梦中心 Mega Tokyo 周围就排起了等候长队。抽选开始前，增田先生、大森先生和岩尾先生前来视察，与粉丝们聊天、合影，进行了亲切交流。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/001_l_5af9060459687.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/001_l_5af9060459687.webp
   caption: 抽选开始前来到等候区视察并与粉丝交流的岩尾和昌（左）、大森滋（中）与手持扩音器的增田顺一
   alt: 抽选开始前，增田顺一手持扩音器与大森滋、岩尾和昌在场外和排队粉丝交流
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/002_l_5af90604509e7.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/002_l_5af90604509e7.webp
   caption: 增田顺一与大森滋在宝可梦中心 Mega Tokyo 店外与等候抽选的粉丝亲切互动
   alt: 增田顺一与大森滋在宝可梦中心 Mega Tokyo 墙前向排队粉丝致意互动
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/003_l_5af9060455038.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/003_l_5af9060455038.webp
   caption: 增田顺一与大森滋亲自向排队等候的粉丝派发纪念名片
   alt: 增田顺一与大森滋在池袋阳光城向排队粉丝亲手派发名片与入场券
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/004_l_5af906047869d.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/004_l_5af906047869d.webp
   caption: 大森滋与岩尾和昌逐一问候到场粉丝并递上纪念名片
   alt: 大森滋与岩尾和昌在场外向排队粉丝派发彩虹火箭队名片并致意
 - original: 外れても参加はできるということで、抽選は終始和やかな空気で進行。落選の報告をする人も、顔はにこやか。そうして全員分の抽選を終えると、皆でイベント会場へと移動。
@@ -83,7 +83,7 @@ parallel_items:
 - original: ちなみに増田氏も大森氏、岩尾氏に指示や意見を出していたそうで、本作からの新要素“マンタインサーフ”に関しては「やっぱりハワイにサーフィンは欲しいよ」という要望を出していたという。そのあと実際にサーフィン関連の団体にも接触し、サーフィンという競技がどのように行われるのかをヒアリングしてから企画をスタートさせたというのだから、そのこだわりと行動力には改めて驚かされる。
   translation: 顺便一提，增田先生也向大森先生和岩尾先生提出过指示与意见，对于本作的新要素“巨翅飞鱼冲浪”，他提出了“夏威夷果然还是要有冲浪啊”的要求。随后团队甚至实际联系了冲浪相关团体，在听取冲浪竞技的实际情况后才启动企划，这份讲究与行动力再次令人佩服。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/005_y_5af9060462327.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/005_y_5af9060462327.webp
   caption: 登台亮相的大森滋（左）、岩尾和昌（中）与增田顺一（右）
   alt: 在《宝可梦 究极之日·究极之月》粉丝见面会横幅下登台的大森滋（左）、岩尾和昌（中）与增田顺一（右）
 - original: 続いて、開発の関わりかたについて『ポケモン サン・ムーン』から変わった部分はどこか、という質問に。『ポケモン サン・ムーン』ではバトルディレクターを担当されていた岩尾氏は、本作からディレクターとなったことでバトルだけでなくシナリオやキャラクターの動きなど細かいところまで全体的な取りまとめをすることとなり、その役割対象の広がりがまさに変わった部分だと答えた。
@@ -93,7 +93,7 @@ parallel_items:
 - original: これまでの『ポケットモンスター』シリーズ作品でも数々のバトル曲を手がけられている増田氏だが、本作でももちろん作曲を担当。どの曲が増田氏による作曲かというのはこれまで公表されていないのだが、「どの曲を作曲したか、わかる人いますか？」とファンに向けて呼びかけ、なんと曲名を公表することに。
   translation: 在迄今为止的《宝可梦》系列作品中，增田先生创作了众多对战音乐，本作中他当然也负责作曲。虽然至今未公开哪些曲子是由增田先生创作的，但他向粉丝们问道：“有人知道哪些曲子是我创作的吗？”并出乎意料地现场公开了曲名。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/006_y_5af9060442f28.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/006_y_5af9060442f28.webp
   caption: 岩尾和昌在舞台上回顾从对战总监接棒担任本作总监的体会
   alt: 粉丝见面会主舞台全景：岩尾和昌持麦讲述首次担任总监的感想
 - original: 突然の未公表情報の発表にファンがどよめく中、実際に増田氏が作曲した2種類の曲をその場で聴いてみる流れに。まず流されたのは、日輪の祭壇（月輪の祭壇）でネクロズマ（たそがれのたてがみ／あかつきのつばさ）と戦うときに流れる曲。
@@ -107,7 +107,7 @@ parallel_items:
 - original: ウルトラネクロズマの圧倒的な強さに触れると、増田氏から「なんでこんなに強くしたのー」、「ゲームにはバランスっていうものがあるんだよ」というツッコミが入り、会場からは共感の意がこもった大きな笑いが巻き起こった。
   translation: 谈及究极奈克洛兹玛压倒性的实力时，增田顺一吐槽道：“怎么把它做得这么强啊——”“游戏里可是有平衡性这回事的哦”，全场随即爆发出满怀共鸣的哄堂大笑。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/007_y_5af9060481727.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/007_y_5af9060481727.webp
   caption: 增田顺一现场揭晓两首由自己谱曲的奈克洛兹玛对战曲，右侧屏幕正播放究极奈克洛兹玛对战画面
   alt: 增田顺一在台上讲解奈克洛兹玛对战曲，右侧屏幕正播放究极奈克洛兹玛对战画面
 - type: heading
@@ -125,7 +125,7 @@ parallel_items:
 - original: ウルトラネクロズマのデザインについては、岩尾氏の中で「凄いポケモンはドラゴンタイプを持っているというイメージがある」とのことで、『ポケモン サン・ムーン』でも登場したネクロズマが持つエスパータイプにドラゴンタイプを加えて、とにかく直球で格好いいデザインのポケモンにしようという思いがあったという。
   translation: 关于究极奈克洛兹玛的设计，岩尾先生心中有着“厉害的宝可梦往往带有龙属性”的印象，因此在《宝可梦 太阳·月亮》登场的奈克洛兹玛原有的超能力属性基础上加入龙属性，力求打造出一只直球式帅气的宝可梦。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/008_y_5af9060466977.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/008_y_5af9060466977.webp
   caption: 大森滋、岩尾和昌与增田顺一围绕究极奈克洛兹玛的设计与实力展开畅谈
   alt: 舞台上持麦发言的大森滋（左）与倾听中的岩尾和昌（中）、增田顺一（右）
 - original: 大森氏が言うには「ネクロズマは『ポケモン サン・ムーン』のころから、からだのパーツは変わっていない」とのこと。もともとあったパーツがウルトラネクロズマの口の部分になっていたりというのは、『ポケモン サン・ムーン』のころから想定されていたのだという。
@@ -147,7 +147,7 @@ parallel_items:
 - original: 続いては、アローラフォトクラブの制作秘話に関する話題に。アローラフォトクラブにはシステム面で苦労があったようで、さまざまな大きさや姿をしているポケモンたちを、写真撮影のために画面の中に収めるというのは難しく、数々の問題を乗り越えた結果が製品版に収録された形だという。するとここで、ゲストのお三方がお気に入りだという1枚があるということで、モニターに映されることに。しかしその写真が映されるやいなや、会場は笑いに包まれてしまった。その写真がこちら。
   translation: 接下来是关于阿罗拉摄影俱乐部制作秘闻的话题。阿罗拉摄影俱乐部在系统方面似乎遇到了不少难题，要把大小、形态各异的宝可梦装进镜头里拍照颇具难度，团队克服了重重障碍才最终将其收录进正式版。此时，现场提到三位嘉宾有一张最喜欢的照片，于是将其投映到了屏幕上。然而照片一出，全场立刻笑声一片——那张照片便是下面这张。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/009_y_5af906048615f.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/009_y_5af906048615f.webp
   caption: 会场屏幕公开的三位主创最爱的趣味合影，引得全场哄堂大笑
   alt: 会场屏幕展示的三位主创佩戴墨镜与皮卡丘贴纸装饰的趣味合影
 - type: heading
@@ -161,7 +161,7 @@ parallel_items:
 - original: “Ｚワザのアイデアはどのように生まれたのですか？”という質問には、大森氏が「『ポケモン Ｘ・Ｙ』から登場したメガシンカは、どうしてもメガシンカできるポケモンが限られてしまうので、より多くのポケモンを活躍させたいという発想から作りました」と回答した。さらにＺワザのポーズに関しては、ミズＺの波のポーズの発想が最初にあったうえで、「ほかのタイプのポーズも全部考えよう」という話になり、“Ｚワザポーズ会議”という会議が開かれ、スタッフがひとつひとつポーズを考えながら写真を撮り、それをもとにモーションをつけたのだという。会議の中では、「ほのおはもっと揺らめくような動きがないとダメだろ！」などといった熱い言葉が飛び交ったそう。
   translation: 当被问及“Z招式的创意是如何诞生的？”时，大森滋回答说：“从《宝可梦 X·Y》中登场的超级进化，由于能够进行超级进化的宝可梦始终有限，所以我们希望让更多的宝可梦能够活跃起来，于是便有了这个想法。”关于Z招式的姿势，最初是源于水Z波浪姿势的构想，随后便提出“不如把其他属性的姿势也全部设计出来吧”，于是召开了名为“Z招式姿势会议”的讨论会。工作人员逐一构思姿势并拍照，再以此为基础制作动作。据说在会议中，还出现了诸如“火焰的动作必须更加摇曳才行！”这样热烈的讨论。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/010_y_5af906044c396.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/010_y_5af906044c396.webp
   caption: 粉丝提问环节现场，三人轻松畅谈 Z 招式诞生趣事与开发幕后
   alt: 粉丝提问环节中正在发言的岩尾和昌，身旁的大森滋与增田顺一面露笑容
 - original: 続いて“新作のご予定はあるでしょうか？　楽しみにしています”という質問を受けると、「新作の予定はあります」と答えたうえで、増田氏から「Nintendo Switchを持っている人？」と呼びかけが。さらに「持っていない人は買ってください」と続け、会場がどよめいた。なかには「買いまーす！」との声も。
@@ -177,7 +177,7 @@ parallel_items:
 - original: ハードの進化によってグラフィックなどの表現の質が高まってくると、それだけデータの容量が大きくなり、読み込みの時間がかかってしまう。そんな話の中で「ドットは良かったねぇ」というゲーム業界あるあるとも言える発言が飛び出し、会場の笑いを誘った。とくにゲームボーイアドバンスはかなり作りやすかったそうで、「もう（次回作は）アドバンスにしませんか？」などといった言葉が漏れる場面も。
   translation: "随着硬件进化，画面表现品质不断提升，数据容量也随之增大，加载时间便会变长。聊到此处，台上冒出一句“还是像素图时代好啊”这样游戏业界常见的感叹，引得全场哄笑。尤其是 Game Boy Advance 据说开发起来相当顺手，现场甚至有人脱口而出：“要不（下一作）还是做在 GBA 上吧？”"
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/011_y_5af906045dcd7.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/011_y_5af906045dcd7.webp
   caption: 聊起“还是像素图时代好啊”等开发趣闻时，三位主创在台上开怀大笑
   alt: 谈及开发往事与后台读取机制时开怀大笑的大森滋、岩尾和昌与增田顺一
 - original: 続いての質問は“仕事の原動力になっているものはなんですか？”というもの。これに対して大森氏は「『ポケモン』は通信プレイによるおもしろさを重視した作品なので、それによって新しいコミュニケーションが生まれたらいいなと思って作っているんです」と語った。さらに、大森氏自身もあまり人と話すのが得意ではなく、ゲームを通じて友だちを作ってきたと続け、そういう人が増えて、実際に『ポケモン』を通して出会いがあるといいなと思っているので、発売後に『ポケモン』で遊んでいる人どうしが交流しているのを見るとうれしく、そういうものが原動力になっていると語った。この話に観衆の多くは、うんうんと頷きながら聴いていた。
@@ -187,7 +187,7 @@ parallel_items:
 - original: ここでファンからの質問コーナーは締められ、再びレインボーロケット団についての話題に。全国のポケモンセンターで行われていた“レインボーロケット団の野望”キャンペーン中に寄せられたボスたちへの手紙を事前に読んだというお三方は、想像以上の人気に驚きを隠せない様子。
   translation: 至此，粉丝提问环节告一段落，话题再次回到彩虹火箭队。三位主创事先阅读了全国宝可梦中心举办“彩虹火箭队的野心”活动期间收到的写给各位首领的信件，对超出想象的高人气惊讶不已。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/012_y_5af906047ccf1.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/012_y_5af906047ccf1.webp
   caption: 岩尾和昌手持绘有古兹马插画的纪念色纸，与大森滋、增田顺一同聊反派首领的人气
   alt: 岩尾和昌在台上展示绘有古兹马插画与寄语的色纸，一旁的大森滋正在发言
 - original: “お三方の好きなボスはずばり誰か”という質問が投げかけられると、増田氏はサカキ、大森氏はマツブサとアオギリのふたり、岩尾氏はフラダリと回答。とくに岩尾氏はフラダリに対する思い入れが強い様子。しかし、フラダリはそのきわめて特徴的な外見などによってファンからいじら……親しまれており、ゲームフリーク社内でも、“フラダリが好きというと負け”というような空気があるらしい……。それでもやはりフラダリが好きな岩尾氏は、ゲーム内でフラダリと初めて遭遇するシーンを挙げ、「この人なにかすごい機械を発明したとか言っているけど、どう考えてもボスだろうという感じがたまらなく好き」と語った。
@@ -195,13 +195,13 @@ parallel_items:
 - original: ここでイベント終了の時間が近づいてきたため、最後に、それぞれ締めの言葉をいただいた。岩尾氏は「発売してから時間が経っているタイトルではありますが、クリアーして現実時間が進むと、“グラジオがポケモンリーグに挑戦しにくる”などといった楽しんでいただける要素も用意してあります。対戦環境もまだまだ変わりつつありますし、ぜひこれからも遊んでください」と述べ、「グラジオのポーズよかったよねぇ」などの会話も。大森氏は「ゲームフリークがニンテンドー3DSで作る集大成ができたと思っています。これからもこれを超えるようないいゲームを作っていきたいと思います」とコメント。最後に、増田氏から「ニンテンドー3DSの魅力を詰め込んだタイトルになっています。味がしなくなるまで深く遊んでもらいたいですね。今年の映画にも登場する“ゼラオラ”にも注目！　これからも『ポケモン』を楽しんでください」と締めた。その後全員で記念写真を撮影し、いよいよイベントは終了に。
   translation: 随着活动接近尾声，三位主创依次致结束语。岩尾先生表示：“虽然本作发售已有一段时间，但我们准备了许多通关后随着现实时间推移便能体验到的要素，例如‘格拉吉欧会前来挑战宝可梦联盟’。对战环境也仍在不断变化，请大家今后继续游玩。”现场还聊起了“格拉吉欧的姿势真不错啊”等话题。大森先生说道：“我认为我们做出了 GAME FREAK 在任天堂3DS上的集大成之作。今后也会继续努力，制作出超越本作的好游戏。”最后，增田先生总结道：“这是一款凝聚了任天堂3DS魅力的作品，希望大家深入游玩，一直玩到品不出新味道为止。也请关注今年电影中登场的‘捷拉奥拉’！今后也请继续享受《宝可梦》！”随后全体人员合影留念，活动圆满落幕。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/013_y_5af906046afc7.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/013_y_5af906046afc7.webp
   caption: 兴致勃勃畅谈开发感想的大森滋（左）与岩尾和昌（右）
   alt: 兴致勃勃比划手势发言的大森滋（左）与手持麦克风的岩尾和昌（右）
 - original: これまで語られなかった開発の裏話がいろいろ飛び出したファンミーティング。今後もこのように、開発者とファンが直接交流するようなイベントは行っていきたいとのことなので、今回は来られなかった方も、ぜひ次回があれば参加してみてはいかがだろうか。自分が好きなものを同じように好きな人がたくさん集まる中、その好きなものを作っている人の話を聴く、交流するというのは純粋に楽しいし、特別な空気感を感じられるので、ぜひ積極的に参加してみてほしい。
   translation: 在这次粉丝见面会上，许多从未公开的开发幕后故事纷纷揭晓。今后他们表示仍会继续举办此类让开发者与粉丝直接交流的活动，因此这次未能参加的朋友，如果下次还有机会，不妨踊跃报名。在众多同样热爱你所喜爱事物的人群中，聆听创造这些事物的人的故事并与之交流，本身就是纯粹的乐趣，还能感受到一种特别的氛围，所以请务必积极参与。
 - type: image
-  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/014_y_5af9060473c67.jpg
+  image: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/014_y_5af9060473c67.webp
   caption: 《宝可梦 究极之日·究极之月》粉丝见面会落幕时的全体合影
   alt: 活动尾声，大森滋、增田顺一、岩尾和昌手持活动横幅与到场207名粉丝的大合影
 interviewee: 增田顺一, 大森滋, 岩尾和昌

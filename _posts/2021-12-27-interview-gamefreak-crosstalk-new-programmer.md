@@ -30,7 +30,7 @@ translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
 summary: T.K.（新卒程序员对谈）在《宝可梦 剑·盾》中负责“宝可梦露营”小游戏开发，并在《宝可梦传说 阿尔宙斯》中担任玩家动作实装主负责人；R.H. 隶属研发部，主要负责渲染相关工具开发与功能完善。两人探讨了团队工具环境、跨岗位协作及从零挑战动作要素的经历，并强调程序员应持续钻研、不轻易说“做不到”。
 dek: 专才与通才并存：支撑高效协作的工具环境，与绝不轻易说“做不到”的程序员信念。
-hero_image: /assets/img/interviews/gamefreak-crosstalk-new-programmer/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-crosstalk-new-programmer/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -49,7 +49,7 @@ recruit:
   date_basis: 招聘首页 2021-12-13 的快照还没有、2022-03-11 的已有，与策划对谈（首见 2022-01-25）同批；2025-03 起首页已不再列出
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/mv.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/mv.webp
   alt: R.H.（左，戴黑框眼镜、穿深色格纹开衫配白衬衫）与 T.K.（新卒程序员对谈）（右，穿白色圆领长袖卫衣）并排坐在木质阶梯长椅上微笑合影
 - type: profile
   speaker: T.K.（新卒程序员对谈）
@@ -68,7 +68,7 @@ parallel_items:
   role: answer
   translation: 专门学校毕业后入职 GAME FREAK，隶属研发部。在《宝可梦传说 阿尔宙斯》中主要负责渲染相关工具开发与功能完善。
   role_zh: 2019年应届入职
-  avatar: /assets/img/interviews/gamefreak-crosstalk-new-programmer/member-rh.jpg
+  avatar: /assets/img/interviews/gamefreak-crosstalk-new-programmer/member-rh.webp
 - type: heading
   level: 3
   original: スペシャリストもいる。ジェネラリストもいる。そんなチーム力を最大化するツール環境とは。
@@ -110,7 +110,7 @@ parallel_items:
   role: answer
   translation: 进度管理使用 Jira。研发部几乎每个月都有版本发布，因此日程管理至关重要。很多时候，我们不先把工具功能做出来，游戏制作就无从起步。如果自己工时估算不准，就会牵连他人工作，所以我养成了时刻权衡优先级并动态调整的习惯。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/img-01.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/img-01.webp
   alt: R.H.（左，戴眼镜、穿深色格纹开衫）与 T.K.（新卒程序员对谈）（右，穿白色卫衣）面对面坐在办公桌两侧，桌上放着笔记本电脑，两人微笑交谈
 - type: heading
   level: 3
@@ -130,7 +130,7 @@ parallel_items:
   role: answer
   translation: 我从初期搭建工作流阶段便深度参与，负责制作特效工具，并钻研 SDK 设法让它更加趁手。工具实装完毕后，我也持续响应程序员与设计师的需求，一路迭代维护、提供支持，可以说是全程陪跑直至发售。很多改进点与缺陷只有在持续使用中才会浮现，能随时收到一线反馈，作为开发者也十分开心。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/img-02-01.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/img-02-01.webp
   alt: R.H.（中，戴黑框眼镜、穿深色格纹开衫）坐在笔记本电脑前微笑发言，屏幕显示3D荒野场景画面，前景右侧为 T.K.（新卒程序员对谈）侧影
 - type: text
   speaker: T.K.（新卒程序员对谈）
@@ -151,7 +151,7 @@ parallel_items:
   role: answer
   translation: 最早期我们完全驾驭不了 Havok 的物理演算，明明想让角色稳稳站在斜坡上，结果却一路打滑飞了出去。回想当初是从那种状况起步的，真是感慨万千。开发途中我也一度担心过动作卡顿生硬，但最终在控制性能开销的同时，呈现出了精美的画面与流畅动作。抱着“在能打磨的期限内把能做的全做完！”的决心，我们做到了问心无愧的水准，相信成品的品质能让玩家乐在其中。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/img-02-02.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/img-02-02.webp
   alt: T.K.（新卒程序员对谈）（右，穿白色卫衣）在银色笔记本电脑后微笑讲述开发经历，前景左侧为 R.H. 侧影
 - type: heading
   level: 3
@@ -182,7 +182,7 @@ parallel_items:
   role: answer
   translation: 勤奋好学果然是程序员的必备素质，面对从未接触过的技术也不怯场、勇于钻研的人最为合适。我自己也怀着强烈的抱负：“想把 GAME FREAK 的技术水平推升至公认业界最前沿的高度。”在游戏开发中，只要程序员说一句“做不到”，再绝妙的创意也会胎死腹中。正因如此，绝不能轻言放弃，而要锲而不舍地思考变通之法、不断学习。我立志成为绝不说“做不到”的程序员，也期待这样的伙伴加入我们。
 - type: image
-  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/img-03.jpg
+  src: /assets/img/interviews/gamefreak-crosstalk-new-programmer/img-03.webp
   alt: R.H.（左，戴眼镜、穿深色格纹开衫）与 T.K.（新卒程序员对谈）（右，穿白色卫衣）坐在木质阶梯长椅上相视开怀大笑
 era_skin: '2019'
 ---

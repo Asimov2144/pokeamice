@@ -90,7 +90,7 @@ parallel_items:
 - original: のちのインタビューで宇都宮氏が述べているが、今回の開会式は、ふだん海外で開催されている“ポケモンWCS”のテイストがそのまま実現されており、これはポケモン側の想定通りだったのことだ。見事に世界大会の雰囲気を日本で実感することができた。
   translation: 正如宇都宫在随后采访中提到的，本次开幕式原汁原味地还原了往届海外“宝可梦WCS”的格调，这正符合宝可梦方面的预期，也让人们在日本真切感受到了世界大赛的气氛。
 - type: image
-  image: /assets/img/interviews/2023-08-12-interview-famitsu-2023-wcs-utsunomiya-brown/007.jpg
+  image: /assets/img/interviews/2023-08-12-interview-famitsu-2023-wcs-utsunomiya-brown/007.webp
   alt: 宝可梦WCS2023开幕式舞台，台上正在进行和太鼓演奏，大屏幕映出身穿横须贺夹克致辞的石原恒和社长
 - original: 会場にはフォトスペースも設けられており、ポケモントレーナーたちがつぎつぎと記念撮影を行っていた。
   translation: 会场内还设有拍照区，宝可梦训练家们接连在那里合影留念。
@@ -103,7 +103,7 @@ parallel_items:
   alt: 和风榻榻米茶室风格拍照区，障子门上绘有精灵球图案，矮桌摆着怖思壶立牌与蓝色坐垫，旁有波克比挂幅
   caption: 和风榻榻米茶室风格拍照区
 - type: image
-  image: /assets/img/interviews/2023-08-12-interview-famitsu-2023-wcs-utsunomiya-brown/010.jpg
+  image: /assets/img/interviews/2023-08-12-interview-famitsu-2023-wcs-utsunomiya-brown/010.webp
   alt: 会场上方悬挂的三盏橙色和风灯笼特写，灯面印有小火龙与皮卡丘等宝可梦剪影
   caption: 会场里的灯笼上印有宝可梦剪影
 - original: 本大会に合わせて、会場周辺のみなとみらい地区では、“ポケモンワールドチャンピオンシップス2023横浜みなとみらいイベント”（WCS横浜みなとみらいイベント）を行っており、大会会場に入れない場合も、こちらでフォトジェニックな写真を撮ったり、お祭り感覚でポケモンを楽しむことができる。

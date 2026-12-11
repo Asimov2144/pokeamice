@@ -64,17 +64,17 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/000.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/000.webp
   alt: 株式会社宝可梦社长石原恒和亲自登台发布。
   caption: 株式会社宝可梦社长石原恒和亲自登台发布。
   caption_original: ポケモンの石原恒和代表取締役社長が直々に発表した
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/001.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/001.webp
   alt: 开场时，大屏幕映出了寄托对前不久逝世的故岩田聪先生哀思的幻灯片。
   caption: 开场时，大屏幕映出了寄托对前不久逝世的故岩田聪先生哀思的幻灯片。
   caption_original: 冒頭、先日去就した故 岩田聡氏への想いを示したスライドが映し出された
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/002.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/002.webp
   alt: 最后公布的对应平台与上线时间，让人对 2016 年陡然充满期待。
   caption: 最后公布的对应平台与上线时间，让人对 2016 年陡然充满期待。
   caption_original: 最後に表示されたプラットフォームとリリース時期。2016年が俄然楽しみになってきた
@@ -113,42 +113,42 @@ parallel_items:
 - original: そして課金について。これについても詳しい説明はなかったが、最も重要な要素として議論が繰り返されているという。DeNAと任天堂の共同記者会見の時に岩田氏は「狭く深くではなく、広く浅く」と課金のシステムについて述べていたが、石原氏も同様に「射幸心を煽るような課金とは真逆の方向で考えていきたい。薄く広い課金によってみんながフェアに遊べる課金方法を考えていきたい」としている。
   translation: 最后是关于付费机制。尽管同样没有展开详述，但据悉这正作为最重要的课题反复讨论中。此前在 DeNA 与任天堂的联合记者会上，岩田聪曾以“不是窄而深，而是广而浅”来阐述付费体系；石原也持同样立场，表示：“我们打算朝与煽动投机侥幸心理的氪金完全相反的方向去构思，希望通过‘薄而广’的付费模式，设计出让所有人都能公平游玩的付费机制。”
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/003.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/003.webp
   alt: 运用位置信息的全新“宝可梦”，正是《Pokémon GO》。
   caption: 运用位置信息的全新“宝可梦”，正是《Pokémon GO》。
   caption_original: 位置情報を活用した新しい「ポケモン」。それは「Pokémon GO」だった
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/004.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/004.webp
   alt: 发布会现场展示的智能手机上的游戏画面。“培育系统会是什么样？”围绕具体机制仍有许多令人好奇之处。
   caption: 发布会现场展示的智能手机上的游戏画面。“培育系统会是什么样？”围绕具体机制仍有许多令人好奇之处。
   caption_original: 発表会で展示されていたスマートフォンに映し出されたゲーム画面。「育成はどのようになるのか？」など、まだまだシステムなど知りたい点は多い
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/005.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/005.webp
   alt: 出自公开宣传影像。在现实世界中寻找、捕捉出现的宝可梦并展开对战——游戏融入现实的瞬间。
   caption: 出自公开宣传影像。在现实世界中寻找、捕捉出现的宝可梦并展开对战——游戏融入现实的瞬间。
   caption_original: 公開されたムービーから。現実世界に現われたポケモンを探し、捕まえ、バトルする。ゲームが現実に溶け込む瞬間だ
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/006.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/006.webp
   alt: 堪称株式会社宝可梦、Niantic 与任天堂三方联合项目的《Pokémon GO》，四位登台嘉宾在发布会现场紧紧握手。
   caption: 堪称株式会社宝可梦、Niantic 与任天堂三方联合项目的《Pokémon GO》，四位登台嘉宾在发布会现场紧紧握手。
   caption_original: ポケモンとNiantic、任天堂による共同プロジェクトとも言える「Pokémon GO」。発表会では4人がガッチリと握手を交わした
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/007.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/007.webp
   alt: Niantic 首席执行官约翰·汉克与株式会社宝可梦社长石原恒和。
   caption: Niantic 首席执行官约翰·汉克与株式会社宝可梦社长石原恒和。
   caption_original: NianticのCEOを務めるJohn Hanke氏とポケモンの石原氏
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/008.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/008.webp
   alt: 约翰·汉克发表了充满梦想的演讲：“请想象一下，金门大桥或埃菲尔铁塔脚下就有宝可梦栖息其中的景象。”
   caption: 约翰·汉克发表了充满梦想的演讲：“请想象一下，金门大桥或埃菲尔铁塔脚下就有宝可梦栖息其中的景象。”
   caption_original: John Hanke氏は「金門橋やエッフェル塔の麓にポケモンがいるところを想像してください」と夢があふれるプレゼンテーションを繰り広げた
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/009.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/009.webp
   alt: 增田顺一参与游戏设计与音乐创作。值得一提的是，他在发布会上谈及宝可梦时表示：“我认为宝可梦比起宠物，更接近朋友一样的生物。”
   caption: 增田顺一参与游戏设计与音乐创作。值得一提的是，他在发布会上谈及宝可梦时表示：“我认为宝可梦比起宠物，更接近朋友一样的生物。”
   caption_original: 増田氏は、ゲームデザインや音楽で参加。ちなみに発表会で増田氏はポケモンについて、「ペットより友人に近い生き物と考えています」とコメントしていた
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/010.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/010.webp
   alt: 《宝可梦》也终于即将迎来诞生 20 周年。
   caption: 《宝可梦》也终于即将迎来诞生 20 周年。
   caption_original: ポケモンもついに20周年を迎える
@@ -157,12 +157,12 @@ parallel_items:
   original: 任天堂がAndroid/iOS用のガジェット「Pokémon GO Plus」を発売！
   translation: 任天堂推出 Android／iOS 专用配件“Pokémon GO Plus”！
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/011.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/011.webp
   alt: 早已佩戴好“Pokémon GO Plus”的石原卷起衣袖，向现场展示了佩戴形态。
   caption: 早已佩戴好“Pokémon GO Plus”的石原卷起衣袖，向现场展示了佩戴形态。
   caption_original: 「Pokémon GO Plus」を付けていた石原氏は袖をめくり装着しているところを発表した
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/012.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/012.webp
   alt: 任天堂代表宫本茂登台亮相。
   caption: 任天堂代表宫本茂登台亮相。
   caption_original: 任天堂からは宮本茂氏が登場
@@ -181,17 +181,17 @@ parallel_items:
 - original: また遊び方として、お父さんのスマートフォンにペアリングした「Pokémon GO Plus」を子供が持ち、親子でポケモンを捕まえるといったシチュエーションも「理想的な遊び方」の1つのアイディアとして示した。
   translation: 此外，作为游玩方式的设想之一，他还描绘了这样一幅“理想玩法”的场景：由孩子戴着与爸爸手机配对的“Pokémon GO Plus”，亲子一同合作捕捉宝可梦。
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/013.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/013.webp
   alt: “Pokémon GO Plus”，通过蓝牙与智能手机连接。左为夹扣式，右为表带式。
   caption: “Pokémon GO Plus”，通过蓝牙与智能手机连接。左为夹扣式，右为表带式。
   caption_original: 「Pokémon GO Plus」。Bluetoothでスマートフォンと接続。左がクリップタイプで、右がベルトタイプ
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/014.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/014.webp
   alt: 展示《Pokémon GO》与“Pokémon GO Plus”联动关系的幻灯片。
   caption: 展示《Pokémon GO》与“Pokémon GO Plus”联动关系的幻灯片。
   caption_original: 「Pokémon GO」と「Pokémon GO Plus」の関係を示したスライド
 - type: image
-  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/015.jpg
+  image: /assets/img/interviews/2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference/015.webp
   alt: 会场展示的“Pokémon GO Plus”。发现宝可梦时会闪闪发光并以震动提醒玩家。
   caption: 会场展示的“Pokémon GO Plus”。发现宝可梦时会闪闪发光并以震动提醒玩家。
   caption_original: 会場に展示されていた「Pokémon GO Plus」。ポケモンを発見するとピカピカと光り振動で知らせてくれる

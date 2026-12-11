@@ -19,7 +19,7 @@ interview_id: PKMN-1077
 organization: 株式会社宝可梦 / HEROZ株式会社 / 读卖新闻社 / 日本将棋联盟
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/000.jpg
+hero_image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -44,7 +44,7 @@ topics:
 - 战斗系统
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/000.jpg
+  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/000.webp
   alt: “宝可梦龙王战 2024”决赛直播画面：场上炽焰咆哮虎与赛富豪对阵，画面底部由 PBS 实时显示双方 47% 对 53% 的形势判断条及“拍落”“闪焰冲锋”等候选操作概率
 - type: heading
   level: 2
@@ -64,7 +64,7 @@ parallel_items:
 - original: バトルの魅力のひとつは、戦略の奥深さ。プレイヤーは自分で育てたポケモンを選び、相手と戦います。
   translation: 对战的魅力之一在于策略的深奥。玩家挑选亲手培育的宝可梦，与对手一决高下。
 - type: image
-  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/001.jpg
+  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/001.webp
   alt: 《宝可梦 朱·紫》游戏对战画面：广场对战场地上，对手的铁掌力士正对己方摩托蜥使出招式“击掌奇袭”
   caption: "每只宝可梦可掌握 4 种“招式”，玩家每回合都要一边预判对手意图，一边选出最优招式"
   caption_original: "各ポケモンは4種類の「わざ」を覚えており、プレイヤーは毎ターン、相手の手を読みつつ最適なわざを選択する"
@@ -85,7 +85,7 @@ parallel_items:
 - original: 戦況を可視化することで、普段ビデオゲームに馴染みのない層や、知識の少ないバトル初心者でも、戦いの流れを読みながら観戦できるようになりました。
   translation: 通过将战况可视化，即便平时不常接触电子游戏的人群，或是缺乏相关知识的对战新手，也能边读懂战局走势边享受观战。
 - type: image
-  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/002.jpg
+  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/002.webp
   alt: “宝可梦龙王战 2024”第二轮使用 PBS 的直播画面：西狮海壬与武道熊师对阵，底部实时呈现 17% 对 83% 的 PBS 形势判断条与双方候选招式
   caption: "使用 PBS 的直播画面"
   caption_original: "PBSを使った配信画面"
@@ -98,7 +98,7 @@ parallel_items:
   original: "ポケモンの数とわざの種類……膨大な「打ち手」に対応"
   translation: "宝可梦数量与招式种类……应对庞大的“可行操作”"
 - type: image
-  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/003.jpg
+  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/003.webp
   alt: “宝可梦龙王战 2024”主视觉图：水墨笔触绘制的赤色故勒顿与紫色密勒顿分列左右，中央金箔底纹上题写大会毛笔字标志
 - original: PBSは、2024年2月25日開催の「ポケモン竜王戦2024」ゲーム部門での導入を目指して開発が進められました。
   translation: PBS 锚定于 2024 年 2 月 25 日举办的“宝可梦龙王战 2024”游戏部门投入使用，并据此推进开发。
@@ -107,7 +107,7 @@ parallel_items:
 - original: 将棋AIからPBSの着想を得たこともあり、プロジェクトチームには「2024年のポケモン竜王戦に間に合わせたい」という想いがありました。
   translation: 由于 PBS 的构想正是源自将棋 AI，项目团队也怀抱着“务必赶上 2024 年宝可梦龙王战”的心愿。
 - type: image
-  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/004.jpg
+  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/004.webp
   alt: 在木质能乐堂舞台上举办的“宝可梦龙王战 2024”现场：两位身着和服羽织的选手隔桌对弈，四周架设着转播摄像机与摇臂
   caption: "近年来，以能乐堂为舞台、选手身披和服登场的独特赛事“宝可梦龙王战”也广受喜爱"
   caption_original: "近年は能楽堂を舞台に、選手が和服を羽織って参加するユニークなイベントとしても親しまれている「ポケモン竜王戦」"
@@ -131,7 +131,7 @@ parallel_items:
 - original: AIが示す候補手は、いわば教科書的な一手。しかし、プレイヤー同士の対決では、相手の裏をかくために、あえて最善手を選ばないこともあります。AIが順当な候補手を示してくれるからこそ、そうしたトッププレイヤーの妙手が際立ちました。
   translation: AI 给出的候选操作，好比教科书般的定式。但在人与人的交锋中，为了出其不意，有时也会刻意避开常规最优解。正因有 AI 亮出稳妥的候选操作作参照，顶级玩家的妙手才愈发耀眼。
 - type: image
-  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/005.jpg
+  image: /assets/img/interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports/005.webp
   alt: “宝可梦龙王战 2024”决赛直播画面：太晶化拉帝亚斯使出不在 PBS 候选列表内的“波导弹”，底部形势判断显示为 64% 对 36%
 - original: ポケモン竜王戦でのお披露目は、想像以上の反響をいただき幕を閉じました。しかし、PBSは進化の途中。候補手の精度を高めたり、形勢判断の推移をグラフ化したりと、改良の余地はまだまだあります。
   translation: PBS 在宝可梦龙王战的首秀收获了超乎预期的反响，圆满落幕。不过 PBS 仍在进化途中：提升候选操作的精准度、将形势判断走势图表化等，仍有不少完善空间。

@@ -56,7 +56,7 @@ parallel_items:
   original: 'Pokémon''s Creators On The Anime: ''We Weren’t Really Sure About It'''
   translation: "宝可梦的创作者谈动画：“我们其实并不太确定”"
 - type: image
-  image: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.jpg
+  image: /assets/img/interviews/2017-08-17-interview-game-informer-creators-on-pokemon-anime/pokemonanime_610.webp
   alt: 《宝可梦》初代电视动画画面：小智蹲在地上，身旁是皮卡丘、小火龙、杰尼龟与妙蛙种子
   caption: 1997 年开播的《宝可梦》初代电视动画画面：小智与皮卡丘、小火龙、杰尼龟、妙蛙种子同行。
 - speaker: Game Informer

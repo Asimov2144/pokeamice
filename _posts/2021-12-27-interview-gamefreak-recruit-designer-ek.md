@@ -30,7 +30,7 @@ interviewee: E.K.
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方设计师员工介绍：历经两家公司后以社招身份加入 GAME FREAK 的 UI 设计师 E.K.，分享在开放融洽、可跨工种直抒己见的团队中推进设计的体验；回顾负责《宝可梦 太阳·月亮》UI 并赴美国阿纳海姆观摩宝可梦世界锦标赛的难忘瞬间，阐述如何兼顾初次接触游戏的儿童与核心粉丝打造易上手的界面层级；并介绍向管理层提议设立教育支援制度、每周六进修 3DCG 以及探索 3D UI 与智能眼镜等新表现的未来构想。
-hero_image: /assets/img/interviews/gamefreak-recruit-ek/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-ek/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -42,7 +42,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ek/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ek/mv.webp
   alt: 身穿深蓝色无袖上衣、戴黑框眼镜的 GAME FREAK UI 设计师 E.K. 坐在明亮窗景前的木桌旁，双手交叠微笑面对镜头
   caption: GAME FREAK UI 设计师 E.K.：能够自由建言、自主学习的职场
 - type: heading
@@ -50,7 +50,7 @@ parallel_items:
   original: 3社目で出会えた、職種をこえて話し合える仲間。
   translation: 在第三家公司，遇到了能够跨越工种深入交流的伙伴。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ek/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ek/img-01.webp
   alt: E.K. 坐在白色会议桌前接受采访，微笑着向右前方畅谈，桌面上放着小巧的毛绒玩偶
   caption: 在会议室谈及跨工种沟通的职场氛围
 - type: text
@@ -70,7 +70,7 @@ parallel_items:
   original: UIに大切なことは、誰もが遊びやすい画面づくり。
   translation: UI 最重要的是打造人人都能轻松游玩的画面。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ek/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ek/img-02.webp
   alt: E.K. 坐在明亮白色背景前的桌边，双手捧着一枚白色剪纸造型小模型，正认真讲述 UI 设计理念
   caption: 分享面向不同年龄层玩家的 UI 易用性思考
 - type: text
@@ -90,7 +90,7 @@ parallel_items:
   original: 学校に通える制度、つくってもらいました。
   translation: 公司应我的提议，设立了进修上学制度。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-ek/img-03.jpg
+  src: /assets/img/interviews/gamefreak-recruit-ek/img-03.webp
   alt: E.K. 在简洁的白色办公空间内微笑注视着面前的银白色笔记本电脑屏幕
   caption: 在电脑前谈及利用教育支援制度进修 3DCG 的体验
 - type: text

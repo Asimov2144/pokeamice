@@ -30,7 +30,7 @@ translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
 summary: D.N. 19岁从美国赴日留学，毕业后通过 JET 项目在千叶县小学任英语指导助手。收到母亲寄来儿时写下的“要成为游戏设计师”的信后，他考入 HAL 东京学习编程，并借由实习入职 GAME FREAK。经3个月培训后进入《宝可梦》项目场景团队，负责角色动作、配置与玩法等。他视自己为策划的搭档并主动提案，也希望今后参与 GEAR Project、在研发部钻研渲染技术。
 dek: 从美国来到日本，入职 GAME FREAK 担任场景程序员，参与《宝可梦》项目。
-hero_image: /assets/img/interviews/gamefreak-recruit-dn/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-dn/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -46,7 +46,7 @@ recruit:
   date_basis: 2019 年 12 月招聘站改版时的首批人物页（Wayback 首见 2019-12-11）；2026 年 2–3 月间从招聘首页撤下
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-dn/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-dn/mv.webp
   alt: GAME FREAK 程序员D.N.身穿蓝白格子衬衫、戴圆框眼镜，站在挂有大挂钟与妙蛙种子、杰尼龟画框及方形伊布摆件的木饰墙前微笑留影
 - type: profile
   speaker: D.N.
@@ -71,7 +71,7 @@ parallel_items:
   translation: 我一直非常喜欢日本动画和《宝可梦》。怀着对日本的浓厚兴趣，我在明尼苏达大学主修亚洲语言与文学，19岁时作为交换留学生来到上智大学。交换期满后虽然一度回到美国，但我实在太想重返日本，于是又回到上智大学多读了一年。此后为了能在日本工作，我通过JET项目（外国青年招致事业），在千叶县的小学担任英语指导助手。
   note: JET项目是日本政府邀请外国青年赴日从事外语指导及国际交流等工作的项目。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-dn/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-dn/img-01.webp
   alt: D.N.在明亮窗光下笑容灿烂，画面下方前景可见黏黏宝与暴鲤龙毛绒玩偶
 - type: text
   original: 仕事は楽しかったけれど、英語指導助手の仕事には期限がある。日本で働きつづけるためにどうすべきか悩んでいたとき、アメリカの母から手紙が届き、そこには「ゲームデザイナーになる」と小学生の私が書いた手紙が入っていたのです。子どもの頃からの夢を諦めたくない。追いかけたい。そこからHAL東京に入学し、プログラミングの勉強を始めました。ゲームフリークとの最初の接点はインターンシップ。『ポケモン』シリーズをつくっている歴史ある会社なので、最初はカタいイメージがありました。でも、実際は想像と違った。社員の皆さんは常にユーザーのことを第一に考えていて、とても優しかった。その姿勢に憧れて、私は今ここにいます。
@@ -88,7 +88,7 @@ parallel_items:
   role: answer
   translation: 入职后先经历了3个月的培训。其间我用任天堂SDK和GAME FREAK的内部库做了游戏，还试着用Ruby写了款实用的项目工具脚本，用来筛查表格数据里的错误。培训内容大多直通实际业务。培训结束后，我被分配到了《宝可梦》项目的场景团队。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-dn/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-dn/img-02.webp
   alt: D.N.在工位前注视屏幕敲击键盘，桌旁放着游戏手柄，机箱上方与一侧摆着谜拟Q、皮卡丘、黏黏宝和木守宫玩偶
 - type: text
   original: キャラクターの動きや配置、遊びなど、網羅しなければならない範囲が広く、最初は圧倒されました。でも、シェーダープログラミングを学んでいたこともあり、自分でつくったものがユーザーの目に見える仕事というのはやはり嬉しく、やりがいがありました。入社して驚いたことは、デバッグ期間の長さです。できる限りバグを防ぐことで、インターネットに繋がらなくてアップデートできない環境にあるユーザーでも、楽しく遊べるようにしています。私自身がそうであったように、『ポケモン』シリーズは世界中の人がプレイするゲームですから。
@@ -105,7 +105,7 @@ parallel_items:
   role: answer
   translation: GAME FREAK不会把成员框死在岗位界限里。所以我虽是程序员，但面对自己负责的场景模块，始终抱着“我是策划的搭档”的心态去投入。并非照本宣科地按企划书照做，而是自己动脑思考、反过来提出构想。哪怕身为新人，我也能毫无顾虑地找上司和团队负责人轻松商量、建言献策。当然，平时也会和图形设计师频频交流，为了写好角色动作控制程序，还经常与负责动作的程序员反复切磋。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-dn/img-03.jpg
+  src: /assets/img/interviews/gamefreak-recruit-dn/img-03.webp
   alt: D.N.站在木饰墙前的侧面肖像，背景虚化处可见挂钟、宝可梦画框与方形伊布摆件
 - type: text
   original: 上司の呼び方も役職名ではなく、下の名前にさん付けで呼んでいます。日本のドラマで見て想像していたような厳しい印象はなく、安心ですね。それはやはり、「良いものをつくるためには役職や年次など関係ない」と考えているゲームフリークならではの風土だと思います。私自身のこだわりは、「楽しいゲームをつくっているのだから、楽しくつくる」ということ。今後は、ギアプロジェクトに参画したり、研究開発部で描画の研究をしたり、いろいろな経験を経てスキルアップをめざしたい。さまざまな視点から、全体を俯瞰できるプログラマになりたいですね。

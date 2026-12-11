@@ -19,7 +19,7 @@ interview_id: PKMN-1087
 organization: 株式会社宝可梦 / 国立天文台 / 相模原市立博物馆
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/000.jpg
+hero_image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -43,7 +43,7 @@ topics:
 - 联名合作
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/000.jpg
+  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/000.webp
   alt: 特别企划展“宝可梦天文台”入口立体造景：深蓝星空星图展板前的圆形草坪展台上，身披蓝色星空斗篷的皮卡丘立于印有精灵球标志的天文望远镜旁，右上方悬浮着科斯莫古模型
 - type: heading
   level: 2
@@ -62,7 +62,7 @@ parallel_items:
 - original: 「『生命の起源は宇宙にある』という説もあるように、宇宙と生命は密接に関わっています。理科離れが叫ばれるなか、ポケモンの介在をきっかけに、子どもたちが科学に興味を持つ入り口を作れるのではないかと考えました」。
   translation: "“正如‘生命的起源在宇宙’这一说法，宇宙与生命密切相关。在远离理科的现象备受关注的当下，我们觉得或许能借宝可梦为媒介，为孩子们打开一扇对科学产生兴趣的大门。”"
 - type: image
-  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/001.jpg
+  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/001.webp
   alt: “宝可梦天文台”太阳系展区实景：一排带有灯带边框的竖版行星展板依次陈列水星、金星、地球、火星、木星、土星等天体，上方黑色支架悬挂对应立体行星模型，下方玻璃展柜内摆有对照展示的宝可梦模型
 - original: 当初は単館での開催も検討されましたが、「多くの子どもたちに届けたい」という考えのもと、巡回展の可能性を模索。「ポケモン化石博物館」に関わった国立科学博物館からの紹介で、日本の天文学の最前線を走る国立天文台とのコラボレーションが実現しました。
   translation: 起初也曾考虑仅在单一场馆举办，但出于“想带给更多孩子”的想法，开始探索巡回展的可能。经曾参与“宝可梦化石博物馆”的国立科学博物馆引荐，最终促成了与领跑日本天文学前沿的国立天文台的合作。
@@ -77,7 +77,7 @@ parallel_items:
 - original: 現存する宇宙の学びをどう伝えるか。いかにしてポケモンらしさと天文学の面白さを両立させるか。関係者が頭を悩ませた末に、 両者を結びつける糸口として浮かび上がったキーワードが「多様性」と「探究心」でした。
   translation: 如何传达真实存在的宇宙知识？如何兼顾宝可梦的特色与天文学的趣味？在相关人员绞尽脑汁之后，作为连接两者线索浮现的关键词，正是“多样性”与“探究心”。
 - type: image
-  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/002.jpg
+  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/002.webp
   alt: “宝可梦天文台”流星与陨石展柜：深蓝星空墙面挂有“流星与陨石”及“小陨星的形态变化”两块解说板，下方玻璃展柜中将两块真实陨石标本与小陨星“核心的样子”（粉色）及“流星的样子”（褐岩外壳）立体模型并列展示
 - original: 「宇宙には、地球の常識では計り知れない多様な環境が存在します。一方、ポケモンも今や1000種類以上が発見されており、それぞれの生態があります。宇宙もポケモンも、多様性を持つという点で共通していると思いました」
   translation: “宇宙中存在着用地球常识无法衡量的多样环境。另一方面，宝可梦如今也已发现超过1000种，各有各的生态。我觉得宇宙和宝可梦在拥有多样性这一点上是相通的。”
@@ -95,7 +95,7 @@ parallel_items:
 - original: この「恒星の進化」を説明するために抜擢されたのが、「せいうんポケモン」のコスモッグです。ガス状の体を持つコスモッグが、硬いからに包まれているコスモウム、そして光を放つソルガレオや光を吸収するルナアーラへと姿を変えていく。その様子は、まさに星の一生と重なります。
   translation: 被选中用来说明“恒星演化”的，是“星云宝可梦”科斯莫古。拥有气态身躯的科斯莫古，会化作被坚硬外壳包裹的科斯莫姆，进而变为释放光芒的索尔迦雷欧或吸收光芒的露奈雅拉——这一历程正与恒星的一生相重合。
 - type: image
-  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/003.jpg
+  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/003.webp
   alt: 展区内展示的星云宝可梦科斯莫古立体模型特写：紫色星云闪电展板前，双耳呈蓝色星云团、面露笑脸的科斯莫古立于底座上，右侧可见“恒星诞生”相关展板一角
   caption: "星云宝可梦 科斯莫古"
   caption_original: "せいうんポケモンのコスモッグ"
@@ -119,7 +119,7 @@ parallel_items:
 - original: これが、 難しい解説文を読み解くモチベーションになったのだそうです。多くの保護者から、「クイズのおかげで子どもが夢中になって見ていました」「解説をあんなに真剣に読む姿は初めて見ました」といった声が寄せられました。
   translation: 据说，这成了孩子们钻研艰深解说文的动力。许多家长反馈：“多亏了问答，孩子看得特别入迷”“还是头一次见孩子这么认真地读解说”。
 - type: image
-  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/005.jpg
+  image: /assets/img/interviews/2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy/005.webp
   alt: 身着蓝色星空斗篷、腰佩望远镜饰物的皮卡丘人偶立于“特别企划展 宝可梦天文台”主视觉展板前合影，深蓝展板上绘有众多宇宙相关宝可梦的星图线稿与企划主视觉
 - original: また、子どもたちだけでなく、かつてポケモンのゲームを遊んでいた大人のファンからも「ポケモンの細かな設定まで反映されているのがうれしい」といった感想が届いています。
   translation: 此外，不仅是孩子，曾经玩过宝可梦游戏的成年粉丝也寄来了“连宝可梦的细致设定都得到还原，真让人开心”等感想。

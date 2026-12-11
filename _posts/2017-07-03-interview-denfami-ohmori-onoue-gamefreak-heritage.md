@@ -26,7 +26,7 @@ parallel_items:
   original: 1ページ目：29歳と36歳の若きディレクター／『サン・ムーン』のプレッシャーと検索エンジン前提のゲーム開発
   translation: 第1页：29岁与36岁的年轻总监／《宝可梦 太阳·月亮》的压力与以搜索引擎为前提的游戏开发
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_01.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_01.webp
   alt: 电FamiNicoGamer“对话新世代”首期专题主视觉：大森滋（左）与尾上将之（右）立于 GAME FREAK 标志墙前，两侧拼贴《宝可梦 太阳·月亮》与《GIGA WRECKER》画面
   caption: ''
 - original: 電ファミニコゲーマーは、これまで「ゲームの企画書」などのインタビューで、ベテランのゲームクリエイター達の、知られざるエピソードの数々を届けてきた。デジタルゲーム市場が産声を上げたばかりの時代を生きた人々の、若き日の「時代の証言」は、まさに黎明期の熱気そのもの。思いもよらない角度から、私たちにゲームの面白さを再び認識させてくれた。
@@ -45,7 +45,7 @@ parallel_items:
 - original: 聞き手／稲葉ほたて、斉藤大地、TAITAI書き手／稲葉ほたてカメラマン／増田雄介
   translation: 采访者／稻叶帆立、斋藤大地、TAITAI 撰稿者／稻叶帆立 摄影／增田雄介
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_12.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_12.webp
   alt: 接受采访的大森滋（左，着灰色拉链针织衫）与尾上将之（右，着深灰西装外套）正面双人肖像
   caption: 大森滋（左）与尾上将之（右）。
   caption_original: 大森滋氏（写真左）と尾上将之氏（写真右）
@@ -74,7 +74,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_13.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_13.webp
   alt: 《宝可梦 红宝石》（左，封面为固拉多）与《宝可梦 蓝宝石》（右，封面为盖欧卡）Game Boy Advance 日版盒装封面并列图
   caption: 《宝可梦 红宝石》（左）与《宝可梦 蓝宝石》（右）。图片来自宝可梦官方网站。
   caption_original: 『ポケットモンスター ルビー』（画像左）と『ポケットモンスター サファイア』（画像右）（画像はポケットモンスターオフィシャルサイトより）
@@ -86,7 +86,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_14.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_14.webp
   alt: 《宝可梦 钻石》（左，封面为帝牙卢卡）与《宝可梦 珍珠》（右，封面为帕路奇亚）任天堂DS日版盒装封面并列图
   caption: 《宝可梦 钻石》（左）与《宝可梦 珍珠》（右）。图片来自宝可梦官方网站。
   caption_original: 『ポケットモンスター ダイヤモンド』（画像左）と『ポケットモンスター パール』（画像右）（画像はポケットモンスターオフィシャルサイトより）
@@ -108,7 +108,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_15.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_15.webp
   alt: 《宝可梦 黑》（左，黑底，封面为莱希拉姆）与《宝可梦 白》（右，白底，封面为捷克罗姆）任天堂DS日版盒装封面并列图
   caption: 《宝可梦 黑》（左）与《宝可梦 白》（右；原文图注将左右标反）。图片来自《宝可梦 黑·白》官方网站。
   caption_original: 『ポケットモンスター ブラック』（画像右）と『ポケットモンスター ホワイト』（画像左）（画像は『ポケットモンスターブラック・ホワイト』公式サイトより）
@@ -120,7 +120,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_16.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_16.webp
   alt: 红白精灵球造型的“宝可计步器”实物图，单色液晶屏显示皮卡丘、音符图标与367步计数
   caption: 图片来自《宝可梦 心金·魂银》官方网站。
   caption_original: （画像は『ポケットモンスター ハートゴールド・ソウルシルバー』公式サイトより）
@@ -139,7 +139,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_17.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_17.webp
   alt: 访谈现场侧拍：前景左侧的大森滋微笑聆听，右侧的尾上将之正带笑讲述经历，背景墙上贴着宝可梦海报
   caption: ''
 - original: ずっとフィールド部分の担当をしていて、フィールドに機能を上乗せして作る「バトル施設」や「ジム」などを作ってきました。
@@ -159,7 +159,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_18.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_18.webp
   alt: 《TEMBO THE BADASS ELEPHANT》游戏画面：突击大象坦博在彩虹下的岩石峭壁间凌空跃起，躲避敌方炮火
   caption: 图片来自 Steam。
   caption_original: （画像はSteamより）
@@ -186,7 +186,7 @@ parallel_items:
   original: 『ポケモン』のディレクターは何をするのか？
   translation: 《宝可梦》的总监是做什么的？
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_19.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_19.webp
   alt: 《宝可梦 太阳》（左，封面为索尔迦雷欧）与《宝可梦 月亮》（右，封面为露奈雅拉）任天堂3DS日版盒装封面并列图
   caption: 《宝可梦 太阳》（左）与《宝可梦 月亮》（右）。图片分别来自宝可梦中心在线商店。
   caption_original: 『ポケットモンスター サン』（画像左）と『ポケットモンスター ムーン』（画像右）（画像はそれぞれポケモンセンターオンラインより）
@@ -210,7 +210,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_20.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_20.webp
   alt: 访谈中的大森滋正面肖像，身穿灰色立领拉链针织衫，右手托着下巴神情专注
   caption: ''
 - original: だから、本当に手持ちは６匹でいいのか？ 本当にジムのバトルでいいのか？――そういう基本的な部分から徹底的に考え直しています。　例えば、ジムは「トレーナーvsトレーナー」の戦いになるので、プレイヤーが「ライバル感」は覚えられる。その点は素晴らしいけど、僕は今回「ポケモンを主役にしたゲームに出来ないものか」と考えてみたかったんですね。ここは今作の「作り直し」で重視したアイディアです。
@@ -238,7 +238,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_21.png
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_21.webp
   alt: 《Pokémon GO》官方宣传图：左侧为游戏标志，右侧手握智能手机以AR画面展示草地上的皮卡丘与精灵球
   caption: 《Pokémon GO》推出时，童年玩过《红·绿》的那批玩家正步入二十多岁。图片来自《Pokémon GO》官方网站。
   caption_original: 子供の頃『赤・緑』を遊んでいたプレイヤーたちが20代を迎えたタイミングでリリースされた『ポケモンＧＯ』（画像は『Pokémon GO』の公式サイトより）
@@ -258,7 +258,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_22.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_22.webp
   alt: 《宝可梦 太阳·月亮》实机截图：主角在潺潺之丘岸边面对队长水莲，画面中央浮现“试炼开始”字样
   caption: 图片来自《宝可梦 太阳·月亮》官方网站。
   caption_original: （画像は『ポケットモンスター サン・ムーン』公式サイトより）
@@ -282,7 +282,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_23.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_23.webp
   alt: 访谈中的大森滋四分之三侧面肖像，左手抵着下巴望向右侧沉思
   caption: ''
 - original: その意味では、「試練」が上手く行っているな……と思えていたのは大きかったです。
@@ -323,7 +323,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_25.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_25.webp
   alt: 《宝可梦 红》（左，封面为喷火龙）与《宝可梦 绿》（右，封面为妙蛙花）Game Boy 日版盒装封面并列图
   caption: 《宝可梦 红》（左）与《宝可梦 绿》（右）。图片来自宝可梦官方网站。
   caption_original: 『ポケットモンスター 赤』（画像左）と『ポケットモンスター 緑』（画像右）（画像はポケットモンスターオフィシャルサイトより）
@@ -336,7 +336,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_26.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_26.webp
   alt: 《宝可梦 太阳·月亮》剧情画面：戴着白色宽檐帽的莉莉艾站在木质吊桥上紧抱背包、神色慌张
   caption: 莉莉艾。《太阳·月亮》以她受到某人追赶的开场剧情拉开序幕。图片来自《宝可梦 太阳·月亮》最新宣传片（莉莉艾篇）。
   caption_original: リーリエ。『サン・ムーン』は、彼女が何者かに追いかけられているOPからスタートする（画像は『ポケットモンスター サン・ムーン』 最新映像（リーリエ）より）
@@ -361,7 +361,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_27.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_27.webp
   alt: 访谈中的大森滋正面近照，在白墙前露齿畅笑
   caption: ''
 - original: 今回は、どうぐを事前にかなり配ってしまったんです。もう敵と対決できるどうぐは、全部与えてしまうくらいでいい。そして、「こいつ強いぞ」「クリアできないぞ」となって、ふと回復のポケットを見てみれば、回復できるどうぐもほぼ入ってるようにしています。
@@ -385,7 +385,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_28.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_28.webp
   alt: 访谈双人侧拍：前景左侧的大森滋摊开左手侃侃而谈，右侧后方的尾上将之专注倾听
   caption: ''
 - original: でも、検索した先に「実はこのどうぐを使えば勝てるよ」と書かれてあれば、やる気が出ると思いませんか？ そこには「発見」があるじゃないですか。解決のキッカケは全て用意してあって、自分で発見してもいいし、検索して見つけてもいい。僕は検索スキルだって「能力」だと思っていますから、検索エンジンで解き方を見つけた場合でも満足感を得られるようにするのが、現代のゲーム設計のあり方だと思っています。
@@ -414,7 +414,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_29.jpeg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_29.webp
   alt: 《Strange Telephone》手机版像素风实机截图：少女站在幽暗廊道与发光门扉前，底部显示物品栏与拨号按钮
   caption: 图片来自 App Store。
   caption_original: （画像はApp Storeより）
@@ -438,7 +438,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_30.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_30.webp
   alt: 访谈中的大森滋正面照，举起右手捏指比划，神情认真地讲解设计思路
   caption: ''
 - original: 例えば「何かを知っているだけで突破できる」というとき、それをどう捉えるのかは、かなり意識して考えるべき問題だと思いますよ。我々はゲーム開発の場面で、ユーザーの「攻略の仕方」がどんなものになるかを、もっと本気で気にした方がいいんじゃないかと思います。
@@ -457,7 +457,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_31.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_31.webp
   alt: 访谈对谈镜头：右侧前景为尾上将之侧影，对面的大森滋右手托腮聆听思考
   caption: ''
 - original: あと、昨今のゲーム開発という視点では、「テンポ」をとても意識しています。例えば、僕はパズルゲームが好きなのですが、今の時代では謎解きを連続させて、飽きずに遊んでもらうのはとても難しい。少しでも「つまらない」となれば別の無料の遊びに移っていくのが今だと思います。
@@ -505,7 +505,7 @@ parallel_items:
   translation: 延伸阅读：[【全文公开】赛马的乐趣在于“实况解说”？《德比骏马》开发者薗部博之×GAME FREAK《纸牌赛马》开发者谈赛马游戏的“精髓”](https://news.denfaminicogamer.jp/projectbook/dabisuta)
   type: note
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_33.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_33.webp
   alt: 身穿蓝色T恤、面带微笑望向右侧的森本茂树肖像
   caption: 森本茂树。
 - type: note
@@ -527,7 +527,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_34.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_34.webp
   alt: 访谈双人镜头：右侧的尾上将之手抵下巴认真发言，左侧背景的大森滋专注聆听
   caption: ''
 - original: 実際、中に入ってみると――他社を知らないので比較できないのですが、誰もが「面白さ」に対して真剣に向き合っているのは日々感じています。
@@ -563,7 +563,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_35.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_35.webp
   alt: 访谈中的大森滋正面近照，身穿灰色拉链针织衫露齿微笑
   caption: ''
 - original: すると、プレイヤーからすればＡボタンを押すとき、早くメッセージが見たいわけで、こっちの方が気持ちいい操作なんですね。すると、もう気持ちよくて楽しくて、全員に話しかけたくなります。　こういうふうに快適にするため、徹底的にプログラマーと感覚をすり合わせていく。どうすれば、もう１フレーム削れるか……みたいな議論を延々とやるんです。
@@ -611,7 +611,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_36.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_36.webp
   alt: 大森滋（左，双手交握）与尾上将之（右）坐在白色会议桌前相视畅笑的访谈双人照
   caption: ''
 - original: ただ、僕としては、プランナーはまずは「遊びの専門家であるべき」と思っています。そうでなければ、プログラマーともグラフィックデザイナーとも話せません。「遊び」の概念とは何かをしっかりと理解した上で、彼らと話しながらシステムに落とし込んでいけることへの要求は、かなり大きいかもしれません。
@@ -631,7 +631,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_37.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_37.webp
   alt: 《GIGA WRECKER》宣传主视觉：少女蕾卡与另一名角色背靠背立于彩色几何瓦砾堆之上，背景天空被光十字分割
   caption: 《GIGA WRECKER》的宣传美术图。
   caption_original: （画像は『GIGA WRECKER』のアートビジュアル）
@@ -679,7 +679,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_38.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_38.webp
   alt: 访谈中的尾上将之正面照，身穿深灰西装外套，抬起右手比划着侃侃而谈
   caption: ''
 - original: 要は、物理エンジンの「ヒュッ」と集めて「ポーン」と投げて「コーン」と倒れるみたいな、あの気持ちよさみたいな部分が本当の肝だったんですね。実際、あの「ゴムの滝」を通して弾む球になると、凄い楽しいじゃないですか。代わりに、大概のことは何でも出来ちゃうんですけど（笑）。
@@ -691,7 +691,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_39.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_39.webp
   alt: 《GIGA WRECKER》实机截图：蕾卡站在悬吊断桥之上、下方布满地刺，正操纵黑黄相间的瓦砾攻击右侧机器人敌人
   caption: 《GIGA WRECKER》游戏画面。图片来自《GIGA WRECKER》官方网站。
   caption_original: 『ギガレッカー』のゲーム画面（画像は『GIGA WRECKER』公式サイトより）
@@ -711,7 +711,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_40.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_40.webp
   alt: 访谈双人侧拍：前景左侧的大森滋与右侧的尾上将之同时开怀大笑
   caption: ''
 - original: 2Dゲームだと、何かの塊が目の前にあって「横から行くとすり抜けるけど、上から行くと登れる」みたいなことがよくあるじゃないですか。こういう「ぶつかったけど、ぶつかってなかったことにする」みたいな挙動が、Box2Dでは可能になるんです。「物理エンジン」からすれば、「なんじゃそりゃ」みたいなウソを作りやすいんです。
@@ -730,7 +730,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_41.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_41.webp
   alt: 《GIGA WRECKER》战斗画面：霓虹几何体构成的巨型头目盘踞背景，前景平台间爆出炽烈火光与四散瓦砾
   caption: 《GIGA WRECKER》游戏画面。图片来自《GIGA WRECKER》官方网站。
   caption_original: 『ギガレッカー』のゲーム画面（画像は『GIGA WRECKER』公式サイトより）
@@ -747,7 +747,7 @@ parallel_items:
   speaker: 电玩志
   role: question
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_42.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_42.webp
   alt: 桌面并排放着的两册日文游戏学著作：左为中公文库版《游戏的人》，右为讲谈社版《游戏与人》
   caption: 《游戏的人》（左）与《游戏与人》（右）。
 - type: note
@@ -809,7 +809,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_43.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_43.webp
   alt: 访谈中的大森滋举起右手手掌直立在脸侧，演示正面对着婴儿玩“躲猫猫”的手势
   caption: ''
 - original: そうすると、エンカウントしたときに、パッと真っ黒いシルエットを出して、スッてちょっとタメを入れる演出も、まさに「いないいない、ばあ」の期待を起こさせる機能があると理解できるじゃないですか。
@@ -837,7 +837,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_44.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_44.webp
   alt: 《烤肉奉行》PlayStation 实机截图：上方显示三名食客的好恶与对话气泡，下方炭火烤网上正烤着牛肉与蔬菜，剩余时间23秒
   caption: 《烤肉奉行》游戏画面。图片来自 PlayStation Store。
   caption_original: 『焼肉奉行』のゲーム画面（画像はPlayStation®Storeより）
@@ -861,7 +861,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_45.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_45.webp
   alt: 访谈双人侧拍：前景右侧的尾上将之认真阐述见解，左侧背景的大森滋双臂抱胸倾听
   caption: ''
 - original: 簡単なところでは、バージョンごとに登場するポケモンの違いは意図的だし、確率なんかも凄く考えられています。あるいは、もっとわかりにくいところでは、色違いのポケモンのような、ユーザーがそこに向かって頑張る要素を入れるときでも、「難易度をこういう曲線で上げれば、この辺りで全員が手に入るようなバランスになるな……」みたいなことを真剣に考える。データとは、ここまで考え抜くものなのかと、ゲームフリークに入って知りました。
@@ -881,7 +881,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_46.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_46.webp
   alt: 卡比兽官方立绘：闭眼微笑盘坐于白色背景之上
   caption: 卡比兽体型巨大，经常在道路中央睡觉，挡住训练家的去路。西野弘二正是它的原型。图片来自《宝可梦 太阳·月亮》官方网站。
   caption_original: その巨大な体つきから、道の真ん中で居眠りをしてはトレーナーの行く手を阻んできたカビゴン。西野氏は、そのモデルとなった人物である。（画像は『ポケットモンスター サン・ムーン』公式サイトより）
@@ -902,7 +902,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_47.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_47.webp
   alt: 访谈中的大森滋正面近照，在白色背景前开怀大笑
   caption: ''
 - type: heading
@@ -918,7 +918,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_48.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_48.webp
   alt: 穿山王（阿罗拉的样子）官方立绘：通体呈冰蓝色，背部覆满冰刺、双爪锋利
   caption: 穿山王（阿罗拉的样子）。从外观就能一眼看出它会用爪子攻击。图片来自《宝可梦 太阳·月亮》官方网站。
   caption_original: サンドパン（アローラのすがた）。ひと目で爪で攻撃してくることがわかる。（画像は『ポケットモンスター サン・ムーン』公式サイトより）
@@ -935,7 +935,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_49.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_49.webp
   alt: 《宝可梦 太阳·月亮》队长卡奇官方立绘：赤裸上身、双臂举拳摆出充满气势的站姿
   caption: 图片来自《宝可梦 太阳·月亮》官方网站。
   caption_original: （画像は『ポケットモンスター サン・ムーン』公式サイトより）
@@ -955,7 +955,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_50.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_50.webp
   alt: 访谈中的大森滋正面照，双手掌心朝上向外摊开，生动地比划说明
   caption: ''
 - original: 僕らの場合は、『ポケモン』シリーズのゲームを取り巻く多くのメディアでの展開などに合わせて、細かにスケジュールを組んでゲームを作るような厳しい条件があることも多い。だから、どうしたら解決できるかは、もうあらゆる手法でやればいいと思ってます。　それは設定を変えることかもしれないし、キャラクターを変えることかもしれない。僕はその時々で、担当する人材が得意なことに合わせた解決法を考えます。ですので、担当者にあわせてその場で企画内容を変更することもあります。
@@ -979,7 +979,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_51.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_51.webp
   alt: 访谈中的尾上将之正面照，双手在胸前合拢比划，专注说明团队磨合过程
   caption: ''
 - original: 実際、『ギガレッカー』では、最初プロジェクトに自分と伊藤しかゲームフリークの人間がいなかったので、二週間に一回みんなで集まって、お菓子を食べながらみんなでプレイして、「ここの色は背景と分かれてないね」とか指摘し合いながら、チーム内で共通言語を作っていきました。
@@ -991,7 +991,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_52.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_52.webp
   alt: 大森滋（左，伸出右手比划）与尾上将之（右，面带微笑回应）在白色会议桌前热络交谈，背后墙面贴着《宝可梦 太阳·月亮》预约海报
   caption: ''
 - type: heading
@@ -1003,7 +1003,7 @@ parallel_items:
   original: 若手ディレクターに訊く 『マイクラ』
   translation: 年轻总监如何看《我的世界》
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_53.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_53.webp
   alt: 《我的世界：Wii U 版》官方主视觉：史蒂夫与艾莉克丝手持武器在方块地形上迎战僵尸
   caption: 图片来自任天堂官方网站。
   caption_original: （画像は任天堂の公式サイトより）
@@ -1027,7 +1027,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_54.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_54.webp
   alt: 访谈中的尾上将之正面照，在白色背景前爽朗微笑
   caption: ''
 - original: 今回の『ギガレッカー』も、自分で作ったマップをアップロードできるようにしたのですが、自分が作ったステージを他の人に遊ばせる楽しさを味わって欲しかったんです。ただ、そこはもっと研究が必要だと感じています。まだまだ足りない。『マイクラ』やSteamのオンライン要素を入れたゲームから学ばなければいけないと思っています。
@@ -1043,7 +1043,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_55.png
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_55.webp
   alt: 《我的世界》玩家建造的滨海城市作品：包含高楼群、沙滩、摩天轮与方块版自由女神像
   caption: '再现巨大建筑、电影布景、现实中的城市和建筑物——《我的世界》“匠人”团队的作品经常成为话题。图片来自《Minecraft Discovery Update: a short guide to Marketplace》。'
   caption_original: '巨大な建造物や映画のセット、現実に存在する街、建築を再現するなど、『マイクラ』の“職人”チームによる作品は度々話題になる（画像はMinecraft Discovery Update: a short guide to Marketplaceより）'
@@ -1068,7 +1068,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_56.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_56.webp
   alt: 访谈中的大森滋正面照，右手轻握、左手抬起比划，神情恳切地讲解玩家心理
   caption: ''
 - original: ただ、そのときにも「どんなふうに自慢するの？」くらいまでは具体的に聞きます。例えば、「100万点を出した」と「100万キロ走った」では、全然伝わり方が違いますよね。「点数が100万点」はそのゲームをプレイした人にしかわからないけど、「100万キロ走った」だったら、みんな「よくわからないけど凄そう」と思える。
@@ -1096,7 +1096,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_57.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_57.webp
   alt: 访谈对谈镜头：前景右侧为尾上将之侧影，左侧的大森滋举起右手强调要点
   caption: ''
 - original: つまり、記憶にどれだけ残せたのかは、人がどれだけ物事を伝えられるかにつながるんです。　そして、記憶に残った事柄は、話す相手にも残る。だから、「100万点」じゃなくて「100万キロ」がいいんですよ。「マジかよ！ あいつ100万キロまで進んだらしいぜ」となれば、その情報はどんどん伝染していきます。ポケモンのデザインもそうですね。「ここが好き！」と具体的に言えるような、記憶に残るシンプルな魅力がある。
@@ -1112,7 +1112,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_58.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_58.webp
   alt: 田尻智首部随笔集《在吃豆人乐园捕获——电子游戏的青春物语》（Enterbrain 2002年版）封面，明黄底色上印有像素风路牌与青蓝色腰封
   caption: 田尻智《在吃豆人乐园捕获——电子游戏的青春物语》（Enterbrain，2002年版）。图片来自 Amazon。
   caption_original: 『パックランドでつかまえて―テレビゲームの青春物語』（エンターブレイン・2002）（画像はAmazonより）
@@ -1133,7 +1133,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_59.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_59.webp
   alt: 大森滋（左，侧头倾听）与尾上将之（右，双手交叠微笑发言）坐在白色会议桌前，背后贴有《宝可梦 太阳·月亮》海报
   caption: ''
 - original: かつて小さなメモリの中に、自分たちが一匹一匹どんな想いを込めてポケモンたちを詰め込んでいったのか……というような話は普段の業務でも聞くんです。でも、まとまった形で初期メンバーと遊んだり、話したりすることはさすがにないので、貴重な機会だと感じています。
@@ -1157,7 +1157,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_60.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_60.webp
   alt: 《宝可梦 太阳·月亮》主角外观选择界面：上下两排共展示8种不同肤色与发色的男女主角形象
   caption: 近年的作品加入了更重视“多样性”的设计，例如让玩家选择主角的性别和外观风格。图片来自《宝可梦 太阳·月亮》官方网站。
   caption_original: 近作では主人公の性別と見た目の雰囲気を選ぶことができるなど、より「多様性」を意識した仕様が取り入れられている（画像は『ポケットモンスター サン・ムーン』公式サイトより）
@@ -1182,7 +1182,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_61.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_61.webp
   alt: 访谈双人镜头：前景左侧的大森滋右手抵着下巴认真讲述，右侧的尾上将之微笑倾听
   caption: ''
 - original: そういう問いかけは、僕自身がゲームフリークで増田や杉森にされたことだし、そもそもここを問わなければ、ゲームなんて作れないとさえ思っています。だから彼らにも、同じように求め続けるだけです。
@@ -1218,7 +1218,7 @@ parallel_items:
   speaker: 大森滋
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_62.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_62.webp
   alt: 访谈中的大森滋正面特写，目光平视前方、神情沉稳专注
   caption: ''
 - original: ……ここまでくれば、議論が普遍的な領域に来ていると思いませんか？
@@ -1254,7 +1254,7 @@ parallel_items:
   speaker: 尾上将之
   role: answer
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_63.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_63.webp
   alt: 访谈中的尾上将之正面照，右手轻抬至下巴旁开怀大笑
   caption: ''
 - original: 例えば、もしゲームフリークがAAAタイトル【※】に挑戦するような日が来たら――そういう日が来る可能性は真剣に考えておくべきだと思うし、まだまだ自分は力が足りてないと思ってしまいます。PCやPS4のようなハードに本当に求められる技術には、追いつけてない。そこは課題です。
@@ -1289,7 +1289,7 @@ parallel_items:
   speaker: 电玩志
   role: question
 - type: image
-  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_64.jpg
+  image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_64.webp
   alt: 访谈尾声双人合影：左侧的大森滋双臂抱胸展露温和笑容，右侧前景的尾上将之含笑交谈
   caption: ''
 - type: heading
@@ -1311,7 +1311,7 @@ parallel_items:
   original: ※レベルデザインに関する注釈の記述を修正いたしました（2017年7月5日）
   translation: ※原文修订说明：已修正关于关卡设计的注释内容（2017年7月5日）。
 display_title: "电Fami访谈：大森滋 × 尾上将之谈《宝可梦 太阳·月亮》、齿轮企划与 GAME FREAK 的传承"
-hero_image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_12.jpg
+hero_image: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_12.webp
 workflow:
   proofreading: manual-verified
 interviewee: 大森滋、尾上将之

@@ -29,7 +29,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/director/
-hero_image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-director/003.jpg
+hero_image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-director/003.webp
 summary: Creatures 董事、宝可梦 CG 工作室本部执行美术总监氏家淳子讲述工作室创立背景：自《宝可梦 X·Y》首次从设定阶段参与正篇 3DCG 制作，继而创立工作室，并谈及团队细分、首位女性董事的职业历程及对新世代创作者的期待。
 entities:
   people:
@@ -60,7 +60,7 @@ parallel_items:
 - original: クリーチャーズの3DCGチームは、もともと開発部門の一部でした。しかし、ゲームソフト『ポケットモンスター』シリーズの3D化や、『Pokémon GO』のサービス開始などでポケモンの人気が爆発的に広がったことで、ポケモン3DCGモデルの需要が急速に高まりました。そこでクリーチャーズは、これからも質の高いアセット(*)をつくり続け、ポケモンの世界の広がりを質と量の両面で押し上げていくため、ポケモンCGスタジオを創設しました。
   translation: Creatures 的 3DCG 团队原本隶属于开发部门。然而，随着《宝可梦》系列游戏 3D 化以及《Pokémon GO》上线，宝可梦的人气爆发式增长，对宝可梦 3DCG 模型的需求也随之激增。为了持续打造高质量资产（*），从质与量两方面助推宝可梦世界的拓展，Creatures 创立了宝可梦 CG 工作室。
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-director/001.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-director/001.webp
   alt: 氏家淳子半身竖幅肖像：身穿灰白条纹衬衫、佩戴双层细项链，在室内绿植柔焦背景前望向左上方微笑
   caption: 氏家淳子（Atsuko Ujiie）｜株式会社 Creatures 董事、宝可梦 CG 工作室本部 执行美术总监（所载部门与头衔均为采访当时信息）
 - original: Atsuko Ujiie　株式会社クリーチャーズ 取締役　ポケモンCGスタジオ本部　エグゼクティブアートディレクター　氏家 淳子
@@ -88,7 +88,7 @@ parallel_items:
 - original: '* モデルデータ、アニメーションデータなど、3DCGを制作する上で必要な素材データをまとめたもの。'
   translation: '* 指模型数据、动画数据等制作 3DCG 所需各类素材数据的统称。'
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-director/002.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-director/002.webp
   alt: 氏家淳子身穿灰白条纹衬衫坐在浅灰色沙发上接受访谈，身后是室内绿植，她面向左侧微笑交谈
   caption: 在访谈中回顾宝可梦 CG 工作室创立历程的氏家淳子
 - type: heading
@@ -152,7 +152,7 @@ parallel_items:
   speaker: 氏家淳子
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-director/003.jpg
+  image: /assets/img/interviews/2025-12-06-interview-creatures-recruit-director/003.webp
   alt: 氏家淳子站在印有蓝色“Creatures”标志的纯白背景墙前，怀抱戴着猎鹿帽的名侦探皮卡丘毛绒玩偶面向镜头微笑
   caption: 在 Creatures 公司标识前怀抱名侦探皮卡丘毛绒玩偶留影的氏家淳子
 ---

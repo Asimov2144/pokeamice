@@ -183,7 +183,7 @@ parallel_items:
   translation: 那个设计真巧妙。两台掌机用红外线对准通信，仿佛回到了Game Boy Color时代；但靠红外线识别对方后立刻切回无线，哪怕稍微拉开距离也能稳稳连着。
   role: question
 - type: image
-  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication/003.jpg
+  image: /assets/img/interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication/003.webp
   alt: 社长问《宝可梦 黑·白》第3章配图 2
 - speaker: 增田顺一
   original: それを説明するのがけっこう大変なんですけど、実際にやってみると、「こういうことなんだ」ということがご理解いただけると思います。あと、これまではポケモンの交換をするときは、まずポケモンセンターのユニオンルームに入って親か子を決める必要がありましたし、しかも手持ちのポケモンだけしか交換できなかったんです。でも今回は、フィールド上どこにいても、友だちと交換したいときに、赤外線でピッとやれば、ボックスのなかにいるポケモンも交換できるフィールド上どこにいても、友だちと交換したいときに、赤外線でピッとやれば、ボックスのなかにいるポケモンも交換できるようになりました。

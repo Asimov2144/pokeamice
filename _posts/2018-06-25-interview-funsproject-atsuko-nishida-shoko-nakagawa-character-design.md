@@ -15,7 +15,7 @@ source:
   language: ja
   source_type: web_interview
 original_link: https://funs-project.com/poplab/007/
-hero_image: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/thumb.jpg
+hero_image: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/thumb.webp
 summary: 大日本印刷“FUN'S PROJECT”专栏《中川翔子的流行文化实验室》第7期对谈。中川翔子与参与皮卡丘、仙子伊布、风妖精、裙儿小姐、超级喷火龙X等宝可梦设计的插画师西田敦子展开对话，聊到皮卡丘的“大福”原型、仙子伊布粉蓝配色的构想、尽量精简部件以保证剪影辨识度的设计心得、A5横线笔记本中的日常灵感，以及从Game Boy像素画起步的创作原点。
 categories:
 - 访谈翻译
@@ -46,7 +46,7 @@ cast:
   avatar: https://assets.pokemon.com/assets/cms2/img/misc/gus/promotions/scarlet-violet-logo.png
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/prof2.jpg
+  image: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/prof2.webp
   caption: 摆在对谈桌上的两只陶瓷招财猫摆件（不露面的西田敦子以猫咪摆件作为形象代表）
   alt: 放置在木桌红垫上的两只陶瓷招财猫摆件（左为白粉配色带爱心纹样，右为三花配色系铃铛）
 - type: heading
@@ -62,7 +62,7 @@ parallel_items:
   translation: 本栏目邀请活跃在日本流行文化领域的动画创作者、插画师、游戏创作者、声优等人士，与中川翔子进行一对一对谈。本期嘉宾是作为《宝可梦》系列角色设计师、参与了“皮卡丘”设计的西田敦子女士。中川本人也曾作为“2025年日本世界博览会申办特别支持者”与宝可梦共同开展活动，两人聊起宝可梦的话题格外投机。
   speaker: null
 - type: image
-  image: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/thumb.jpg
+  image: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/thumb.webp
   caption: 担任《中川翔子的流行文化实验室》对谈主持的中川翔子
   alt: 身穿嫩绿色上衣与格子裙的中川翔子坐在彩色塑料椅群中的棚拍肖像
 - type: paragraph
@@ -549,7 +549,7 @@ parallel_items:
   translation: 感谢您今天分享这么多宝贵的故事！
   speaker: 中川翔子
   role: question
-image: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/thumb.jpg
+image: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/thumb.webp
 entities:
   people:
   - 西田敦子

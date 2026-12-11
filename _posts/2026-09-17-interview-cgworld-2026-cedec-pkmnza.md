@@ -36,7 +36,7 @@ source:
   language: ja
   source_type: media_interview
 original_link: https://cgworld.jp/article/202609-cedec-pkmnza.html
-hero_image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/001.jpg
+hero_image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/001.webp
 summary: GAME FREAK 在 CEDEC 2026 介绍《宝可梦传说 Z-A》的渲染与绑定技术：以密阿雷市为舞台，运用实例化绘制与遮挡剔除、天空水面与烘焙阴影渲染，并讲解集成绑定系统 PokeRig 及 Nintendo Switch 2 适配。
 entities:
   people:
@@ -71,7 +71,7 @@ parallel_items:
 - original: 本セッションには、株式会社ゲームフリーク CGテクノロジーラボより、ディレクターの前澤圭一氏、基盤技術セクション技術展開チームリーダーのスパダフィーナ・アルフレド氏、ワークフローセクション セクションディレクターの赤木達也氏が登壇。「ミアレシティ」を支える描画技術について解説した。
   translation: 本场讲座由株式会社 GAME FREAK CG 技术实验室的总监前泽圭一、基础技术部门技术推广团队负责人 Alfredo Spadafina、工作流部门总监赤木达也登台，讲解支撑“密阿雷市”的渲染技术。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/001.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/001.webp
   alt: CEDEC 2026 线上直播画面：Alfredo Spadafina 展示“地图特征”幻灯片，呈现密阿雷市街道与庭院的俯瞰实机截图
   caption: ▲Alfredo Spadafina（GAME FREAK CG 技术实验室 基础技术部门 技术推广团队负责人）
   caption_original: ▲スパダフィーナ・アルフレド氏（ゲームフリーク CGテクノロジーラボ 基盤技術セクション 技術展開チーム リーダー）
@@ -80,12 +80,12 @@ parallel_items:
 - original: 都市空間特有の3Dモデルの特徴として、スパダフィーナ氏は2点を挙げた。街灯やベンチ、煙突など、座標違いで同一オブジェクトが多数配置されるインスタンスモデルが多いこと、そしてプレイヤーが道を歩いている際には、ビルなどに遮蔽されて見えない描画物が多く存在することだ。この2つの特徴から、Instanced Drawとカリングのしくみが特に重要になったという。
   translation: Spadafina 列举了都市空间特有 3D 模型的两大特征：一是路灯、长椅、烟囱等仅坐标不同、同一对象大量配置的实例模型极多；二是玩家走在街道上时，存在大量被大楼等遮挡而不可见的渲染物。基于这两点，Instanced Draw 与剔除机制变得尤为关键。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/002.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/002.webp
   alt: CEDEC 2026 线上直播画面：Alfredo Spadafina 在“地图特征”幻灯片中以黄圈标出重复建筑实例、红圈标出遮挡区域
   pair: start
   caption: 密阿雷市地图特征：黄圈为重复实例，红圈为被遮挡区域
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/003.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/003.webp
   alt: CEDEC 2026 线上直播画面：Alfredo Spadafina 展示“实例化”幻灯片，结合商业街实机画面说明按模型种类大量运用 InstancedDraw
   pair: end
   caption: 按实例模型种类大量运用 InstancedDraw 的街景示意
@@ -97,7 +97,7 @@ parallel_items:
   translation: 遮挡剔除在独立模型与实例模型上的机制不同：独立模型在 CPU 侧用包围球剔除；实例模型先在 CPU 侧以组为单位剔除，再将大量实例的剔除交给 GPU 侧执行，通过间接绘制把是否绘制的判断交由 GPU 决定。
   note: 按官方 CEDEC 讲演幻灯片（第 11、17–18 页），CPU/GPU 分级剔除对应视锥剔除；遮挡剔除则对独立模型采用硬件 OcclusionQuery（AABB 测试），对实例模型采用 Hi-Z ComputeCulling（球体测试）加 IndirectDraw。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/004.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/004.webp
   alt: CEDEC 2026 线上直播画面：Alfredo Spadafina 展示灰阶 DepthPrePass 遮挡剔除幻灯片，讲解复用阴影贴图网格削减遮挡体面数
 - original: オクルージョンカリングにはHierarchical Z Cullingを採用した。デプスプリパスでオクルーダ（ビルなど遮蔽しやすい大きなオブジェクト）の深度のみを描画し、そのMipmapをGPU側で生成してカリングを行う。
   translation: 遮挡剔除采用了 Hierarchical-Z Culling。在深度预通道（DepthPrePass）中仅绘制遮挡体（如建筑等易形成遮挡的大型物体）的深度，再于 GPU 侧生成其 Mipmap 进行剔除。
@@ -114,21 +114,21 @@ parallel_items:
 - original: 大気散乱については、スタイライズ寄りの表現を採用しているため物理ベースにはしていないが、ミー散乱のみ物理ベースで実装した。レイリー散乱とミー散乱のうち、色が単色でアーティストがコントロールしやすいミー散乱を採用することで、夕焼け表現の改善とフォグへの影響という効果を得ている。
   translation: 大气散射方面，由于本作偏向风格化表现，整体未采用基于物理的模型，仅对米氏散射进行了物理实现。在瑞利散射与米氏散射中，米氏散射色彩单一且便于美术控制，由此改善了晚霞表现并作用于雾效。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/005.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/005.webp
   alt: CEDEC 2026 线上直播画面：Alfredo Spadafina 展示“天空表现”幻灯片，左右对比黄昏暖色与夜晚深蓝天球着色器渲染效果
 - original: 水面はフローマップによる流れの表現とスクリーンスペース屈折を採用。リアルタイム反射にはSSR（スクリーンスペースリフレクション）ではなく、レイマーチが不要なSSPR（スクリーンスペースプラナーリフレクション）を採用した。
   translation: 水面采用流向贴图表现流动，并结合屏幕空间折射。实时反射未采用 SSR（屏幕空间反射），而是采用了无需光线步进的 SSPR（屏幕空间平面反射）。
 - original: SSPRはSSRより大幅に低コストで、プラナリフレクションよりも軽量だ。ただし、水面の高さが固定である必要があるという制約があり、高さの異なる川や池が存在するミアレシティでは条件を満たせなかった。そこで、水面の高さを3つのグループに分け、それぞれ異なるSSPRテクスチャを参照する実装で対応した。
   translation: SSPR 成本大幅低于 SSR，也比平面反射更轻量，但要求水面高度固定，而河流与池塘高度各异的密阿雷市无法满足这一条件。为此，团队将水面高度分为 3 组，分别引用不同的 SSPR 纹理来解决。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/006.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/006.webp
   alt: CEDEC 2026 线上直播画面：Alfredo Spadafina 展示“水面表现”幻灯片，对比运河水面开启 SSPR 反射前后的棱镜塔倒影变化
 - original: 影の表現については、通常のカスケードシャドウマップ（CSM）では距離が伸びるほど負荷が増大するため、CSMと事前ベイクによる影を組み合わせた。数十メートル先まではCSM、それ以降はベイクした影を使用することで、遠距離まで情報量のある影を実現している。
   translation: 阴影方面，常规级联阴影贴图（CSM）随距离拉长负载会骤增，因此将 CSM 与预烘焙阴影结合：数十米内使用 CSM，更远处使用烘焙阴影，从而在远距离仍保留丰富的阴影信息。
 - original: ベイク影は時間帯の変化に対応するため、4方向からベイクした結果を1枚のRGBAテクスチャに格納。ゲーム中は時間帯に合わせてRGBAをブレンドすることで、CSMと同様に動いているように見せている。
   translation: 烘焙阴影为应对时段变化，将 4 个方向的烘焙结果存入同一张 RGBA 纹理；游戏中按时间段动态混合 RGBA，使其呈现与 CSM 一致的动态变化感。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/007.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/007.webp
   alt: CEDEC 2026 线上直播画面：Alfredo Spadafina 展示“烘焙阴影（远景）”开启后的密阿雷市街道画面，前景为主角与菊草叶
 - type: heading
   level: 2
@@ -139,7 +139,7 @@ parallel_items:
 - original: 1つ目は、操作可能なポケモン数に加えてモーション数も膨大であること。2つ目は、ゲームの進化に伴って継続的な更新が発生すること。3つ目は、『SV』以前は人物リグとポケモンリグで異なるリグシステムを使用しており、スタッフの学習コストや運用コストが分散していたことだ。
   translation: 第一，不仅可操控的宝可梦数量庞大，动作数量也极为可观；第二，随着游戏演进会持续产生更新；第三，《朱·紫》之前人物绑定与宝可梦绑定使用不同系统，导致员工的学习与运维成本分散。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/008.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/008.webp
   alt: CEDEC 2026 线上直播画面：赤木达也展示“宝可梦作品制作课题”幻灯片，说明 1000 种以上宝可梦与人物体量及 PokeRig 三大支柱
   caption: ▲赤木达也（GAME FREAK CG 技术实验室 工作流部门 部门总监）
   caption_original: ▲赤木達也氏（ゲームフリーク CGテクノロジーラボ ワークフローセクション セクションディレクター）
@@ -150,7 +150,7 @@ parallel_items:
 - original: 「リグ生成の中で処理を完成させるということで、リグ生成が終わった後に手作業での作業は基本的に行わない」（赤木氏）という原則により、手作業によるエラー防止と品質の安定化を図っている。
   translation: “所有处理都在绑定生成流程内完成，绑定生成结束后原则上不进行手工修改”（赤木），借由这一原则防止人工失误并稳定品质。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/009.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/009.webp
   alt: CEDEC 2026 线上直播画面：赤木达也展示“PokeRig：绑定模块与构建系统”幻灯片，含 Maya 界面 PokeRig Builder 与女主角 T-Pose 绑定视图
 - original: モーションリターゲットについては、骨構造が異なるポケモン間でも、リターゲット元とリターゲット先のリグからリマップ処理を経てコンバートシーンを作成し、大量のモーションを効率的にリターゲットできるしくみを構築した。ポケモンは2足歩行や4足歩行などカテゴリー分けが可能で、骨構造が異なっていてもモーションの再利用が可能だ。
   translation: 动作重定向方面，即使在骨骼结构各异的宝可梦之间，也可基于重定向源与目标绑定经重映射处理创建转换场景，从而高效批量重定向动作。宝可梦可按双足、四足等分类，即便骨骼不同也能复用动作。
@@ -159,7 +159,7 @@ parallel_items:
 - original: 人物へのモーションキャプチャ対応では、人物の骨構造は基本的に共通化が可能なため、コンバートシーンを作成せずHumanIKを利用してモーションを変換する方式を採用した。人物リグとポケモンリグで共通のワークフロー・データフローにこだわった理由について、「大量のデータを扱う上で共通のものにしておいた方が運用コストが低くなる」（赤木氏）と語った。
   translation: 人物动作捕捉支持方面，由于人物骨骼结构基本可统一，团队未创建转换场景，而是利用 HumanIK 直接转换动作。谈及为何坚持人物与宝可梦绑定共用工作流与数据流，赤木表示：“处理海量数据时，保持流程统一能有效降低运维成本。”
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/010.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/010.webp
   alt: CEDEC 2026 线上直播画面：赤木达也展示“PokeRig：动作重定向”幻灯片，以快龙与喷火龙 3D 模型图示重映射与转换场景流程
 - type: heading
   level: 2
@@ -175,7 +175,7 @@ parallel_items:
 - original: 後に管理権限の整理によって解消されたものの、そこまでには数ヵ月を要したという。「今後こういう一部の人しか知らないという情報を扱うことを想定している会社は、あらかじめ管理者の整理を行なっておくとよい」と、前澤氏は語った。
   translation: 虽然之后通过梳理管理权限得以解决，但也花费了数月时间。前泽提醒道：“今后预计会处理此类仅限部分人知晓信息的公司，最好提前把管理员权限梳理清楚。”
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/011.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/011.webp
   alt: CEDEC 2026 线上直播画面：前泽圭一展示 Switch 2“开发准备”幻灯片，介绍 4 人常驻可上锁会议室、LED 投光灯与 Slack 信息集中机制
   caption: ▲前泽圭一（GAME FREAK CG 技术实验室 总监）
   caption_original: ▲前澤圭一氏（ゲームフリーク CGテクノロジーラボ ディレクター）
@@ -190,6 +190,6 @@ parallel_items:
 - original: 本セッションでは、都市空間を描くための描画技術に加え、シリーズ全体のリグ運用、さらに発売前のSwitch 2対応まで、『Pokémon LEGENDS Z-A』を支える技術的な取り組みが幅広く紹介された。ゲームフリークが新たなゲーム体験を実現するために積み重ねてきた技術開発と、その背景にある試行錯誤が窺えるセッションだった。
   translation: 本场讲座除描绘都市空间的渲染技术外，还广泛分享了系列整体的绑定运维，乃至发售前的 Switch 2 适配等支撑《宝可梦传说 Z-A》的技术举措，让人得以一窥 GAME FREAK 为实现全新游戏体验所积累的技术研发与幕后试错。
 - type: image
-  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/012.jpg
+  image: /assets/img/interviews/2026-09-17-interview-cgworld-2026-cedec-pkmnza/012.webp
   alt: CEDEC 2026 线上直播画面：前泽圭一展示“Switch 2 版自动生成”幻灯片，列出 sln/vcxproj 字符串替换、库文件配置与 gitignore 防误推脚本要点
 ---

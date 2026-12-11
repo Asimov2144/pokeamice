@@ -45,7 +45,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/top_image.png
+  src: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/top_image.webp
   caption: GAME FREAK 招聘专访《最近怎么样？》3D图形设计师篇 vol.1：“3D图形，变革之时”
   alt: GAME FREAK 员工访谈《最近怎么样？》3D图形设计师篇第一期横幅：左侧为四名开发者围坐会议室圆桌观看壁挂屏幕上的 3D 场景画面，右侧青绿底上印有“3D图形，变革之时”日文标题
 - type: heading
@@ -73,7 +73,7 @@ parallel_items:
   original: ― 今回はポケモンが初めてフル３Dになったので、デザイナーとしては色々と苦労が多かったのではないですか？
   translation: "——这次《宝可梦》首次全3D化，对设计师来说一定有不少辛苦之处吧？"
 - type: image
-  src: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/pic_01.png
+  src: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/pic_01.webp
   caption: 受访的 3D 图形设计师 T.O. 与 F.K. 合影
   alt: 两位受访的 GAME FREAK 3D图形设计师（T.O. 与 F.K.）并肩站在白墙前微笑合影，左侧身穿蓝白条纹门襟短袖衬衫，右侧留着胡须身穿浅蓝色 Polo 衫
 - type: text
@@ -126,7 +126,7 @@ parallel_items:
   original: ― 作り方が変わるということは、求められるスキルも異なってきますか？
   translation: "——制作方式变了，对技能的要求也会有所不同吗？"
 - type: image
-  src: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/pic_02.png
+  src: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/pic_02.webp
   caption: GAME FREAK 3D 角色建模工作台实景：双屏显示角色 T-pose 模型与贴图，桌角配有 Nintendo 3DS 主机
   alt: 俯拍 GAME FREAK 3D角色设计师的工作桌面：设计师双手操作数位板与键盘，左侧显示器呈现 T-pose 站姿的 3D 人物角色模型，右侧屏幕显示彩色贴图与文件窗口，桌角立有一台 Nintendo 3DS 主机
 - type: text

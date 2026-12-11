@@ -19,7 +19,7 @@ interview_id: PKMN-1086
 organization: 株式会社宝可梦 / 华研国际音乐（HIM International Music）
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/000.jpg
+hero_image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -46,7 +46,7 @@ topics:
 - 本地化
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/000.jpg
+  image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/000.webp
   alt: 电视动画《宝可梦 地平线》第二季四国及地区本地化片头标题画面四宫格：蓝天白云背景上依次呈现繁体中文（台湾）、英文、泰文与印尼文/马来文版标志
 - type: heading
   level: 2
@@ -65,7 +65,7 @@ parallel_items:
 - original: 日本では当たり前の表現も、他の国では伝わりづらいケースも。作品の本質を損なわないよう注意しながら、その地域の方々になじみあるものに調整しています。
   translation: 在日本司空见惯的表达，放到其他国家有时却难以传达。团队在谨慎守护作品本质的前提下，将其调整为当地观众更易产生亲近感的内容。
 - type: image
-  image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/001.jpg
+  image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/001.webp
   alt: 电视动画《宝可梦 地平线》双主角官方立绘：左侧为身着青绿色外套、背着黄色斜挎包的莉可，右侧为戴白帽、高举精灵球的罗伊
   caption: "正在播出的电视动画中活跃的莉可与罗伊"
   caption_original: "現在放送中のテレビアニメで活躍するリコとロイ"
@@ -82,7 +82,7 @@ parallel_items:
 - original: ローカライズは、アニメの物語だけではありません。台湾では、2025年5月から始まったテレビアニメ「ポケットモンスター」の新章で、現地アーティストが主題歌を担当しました。
   translation: 本地化并不局限于动画剧情本身。2025年5月，电视动画《宝可梦》新篇章在台湾开播，并由当地艺人担纲演唱主题曲。
 - type: image
-  image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/002.jpg
+  image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/002.webp
   alt: 台湾版电视动画《宝可梦 地平线》第二季“寻找拉库雅”竖版宣传海报：莉可、罗伊、蒂蕾喵、呆火鳄、船长皮卡丘与帕底亚地区角色齐聚阶梯之上，下方印有繁体中文标志
   caption: "台湾版动画标题为《寶可夢地平線》"
   caption_original: "台湾版のアニメタイトルは「寶可夢地平線」"
@@ -94,7 +94,7 @@ parallel_items:
   translation: 新片头曲委托歌手林宥嘉创作。他是在台湾人气极高的音乐人，也曾公开表示自己和孩子都是“超级宝可梦粉丝”。
   note: 林宥嘉（Yoga Lin）是台湾知名男歌手与音乐制作人，所属唱片公司为华研国际音乐。
 - type: image
-  image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/003.jpg
+  image: /assets/img/interviews/2025-08-20-corporate-topic-42-taiwan-localized-anime-song-yoga-lin/003.webp
   alt: 台湾歌手林宥嘉宣传肖像照：身着米白色垂坠感衬衫搭配卡其色长裤，立于浅灰色摄影棚背景前直视镜头
   caption: "林宥嘉先生"
   caption_original: "林宥嘉（リン・ヨウジャ）さん"

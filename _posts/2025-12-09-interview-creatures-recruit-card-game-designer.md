@@ -30,7 +30,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/pokemoncard_game_designer_kk/
-hero_image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-game-designer/002.jpg
+hero_image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-game-designer/002.webp
 summary: Creatures 游戏设计师 K.K. 讲述宝可梦卡牌游戏的设计工作：制定卡牌数值、展现宝可梦个性、统筹年度企划与游玩体验，在维系游戏平衡的同时持续推出新乐趣，并强调玩家视角与广泛涉猎的重要性。
 entities:
   people: []
@@ -59,7 +59,7 @@ parallel_items:
   speaker: K.K.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-game-designer/001.jpg
+  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-game-designer/001.webp
   alt: K.K. 全身竖幅肖像：身穿黑色短袖衬衫与卡其色长裤，坐在灰蓝色背景前的黑色高脚凳上，右手托举一只小巧的木木枭毛绒玩偶微笑
   caption: K.K.｜宝可梦卡牌游戏开发 游戏设计师（所载职种与经历为采访当时信息）
 - original: K.K.　ポケモンカードゲーム開発　ゲームデザイナー
@@ -87,7 +87,7 @@ parallel_items:
   speaker: K.K.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-game-designer/002.jpg
+  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-game-designer/002.webp
   alt: K.K. 横幅半身肖像：身穿黑色短袖衬衫、佩戴智能手表，在灰蓝色背景前开怀大笑，左手轻搭右臂
   caption: 宝可梦卡牌游戏设计师 K.K.
 - type: heading

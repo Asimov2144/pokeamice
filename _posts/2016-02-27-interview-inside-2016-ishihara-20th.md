@@ -34,7 +34,7 @@ source:
   source_type: media_interview
 original_link: https://www.inside-games.jp/article/2016/02/27/96339.html
 summary: 在《宝可梦 红·绿》发售20周年之际，株式会社宝可梦代表董事社长石原恒和接受采访，回顾从Game Boy通信线缆交换起步的开发历程、海外本地化的命名创意，以及《Pokémon GO》等连接现实与虚拟世界的新挑战。
-hero_image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/001.jpg
+hero_image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/001.webp
 entities:
   people:
   - 石原恒和
@@ -57,7 +57,7 @@ parallel_items:
 - original: 'そんな『ポケットモンスター』はどう生まれて、成長し、次は何を目指すのか。その誕生からプロデューサーとして携わり、現在は『ポケットモンスター』シリーズをプロデュースする株式会社ポケモン代表取締役社長CEOを務める石原恒和氏にお話を聞きました。(聞き手: ゲームジャーナリスト平林久和、インサイド編集長 土本学)'
   translation: 如此的《宝可梦》究竟如何诞生、如何成长，接下来又将迈向何方？我们采访了自诞生之初便以制作人身份参与其中、如今负责统筹《宝可梦》系列的株式会社宝可梦代表董事社长兼CEO石原恒和先生。（采访：游戏记者平林久和、INSIDE主编土本学）
 - type: image
-  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/001.jpg
+  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/001.webp
   alt: 株式会社宝可梦代表董事社长石原恒和站在公司前台标志前，左右两侧各摆放着一只皮卡丘大型玩偶
 - original: 石原恒和(いしはら つねかず)
   translation: 石原恒和
@@ -111,7 +111,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 当然，它作为RPG的完成度同样很高，冲击冠军的乐趣自不必说；不过GAME FREAK倾力打磨的，是如何让交换本身更有意思——比如“宝可梦穿过通信线缆交换时进化怎么样？”“交给别人寄养的话，练起来更有意思，干脆把经验值设多一些吧”，正是为了打造这些有趣的机制。为了让玩家充分享受这套玩法，游戏也设计得即便反复通关多次依然十分顺畅。
 - type: image
-  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/002.jpg
+  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/002.webp
   alt: 在摆满宝可梦周边与玩偶的房间内接受专访并微笑发言的石原恒和
 - original: 通信が中心にあって、それを意味付けするような形でゲームが組み立てられている
   role: question
@@ -150,13 +150,13 @@ parallel_items:
   speaker: 石原恒和
   translation: 海外版是在山内先生一锤定音之下启动的——尽管当时大家普遍觉得在美国市场会非常艰难。我和岩田先生说：“既然山内先生发话要做，那就只能硬着头皮上了。”不过当时GAME FREAK正忙于续作《宝可梦 金·银》，分身乏术，于是工程技术部分就拜托给了岩田先生。他厉害的地方在于，他直接说：“GAME FREAK请专心做《宝可梦 金·银》，《宝可梦 红·绿》的本地化我完全不问规格和代码结构就能搞定。”当然在创意层面，宝可梦、城镇和招式名称等还是需要重新构思大量新内容。
 - type: image
-  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/003.jpg
+  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/003.webp
   alt: 面带温和微笑、侧身聆听提问的石原恒和特写
 - type: image
   image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/004.jpg
   alt: 英文版《宝可梦》3DS游戏战斗画面：森林中出现野生皮卡丘，下方显示“A wild Pikachu appeared!”
 - type: image
-  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/005.jpg
+  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/005.webp
   alt: 宝可梦世界锦标赛现场，青少年选手在摆满烈空坐、固拉多等玩偶的对战桌前使用任天堂3DS对战
 - original: ※山内溥氏
   translation: '※山内溥'
@@ -209,7 +209,7 @@ parallel_items:
   original: ポケモンは前に進みたがっている
   translation: 宝可梦渴望不断前行
 - type: image
-  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/006.jpg
+  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/006.webp
   alt: 《宝可拳》实机对战画面：场地阶段中怪力在竞技场内闪避皮卡丘释放的落雷攻击
 - original: ポケモンは『ポケットモンスター』シリーズだけでなく多くの関連作品や、商品化がなされています。石原さんとして「これはポケモンで、ポケモンではない」というような価値基準はどういう所に置いてらっしゃるのでしょうか?
   role: question
@@ -251,7 +251,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 他们眼里看到的是由规则驱动的世界，而我们看到的是由创意驱动的世界，这种文化差异实在很有意思。磨合起来固然有辛苦之处，但也常常会感叹“原来还可以这样思考”，颇受启发。任天堂和苹果很像，一直在做软硬件一体化的平台生意；而谷歌认为平台并非物理设备，而是软件——搜索、地图、Gmail才是平台，至于搭载Android的设备由谁来制造都无所谓。这种思维差异同样令人振奋。
 - type: image
-  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/007.jpg
+  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/007.webp
   alt: 面对镜头露出温和微笑的石原恒和正面特写，背景为宝可梦玩偶陈列架
 - original: 20年経って出来るようになったことはあるのでしょうか?
   role: question
@@ -278,7 +278,7 @@ parallel_items:
   speaker: 石原恒和
   translation: 这20年间，我倾注了自己人生中最浓厚的岁月，为了让宝可梦哪怕再有趣一分，一直在持续打造全新的游玩机制。不敢说样样都完美，但只要其中有一项能触动各位玩家的心弦，作为制作人我就心满意足了。正如刚才所说，我认为宝可梦是一种能连接现实世界与虚拟世界、令双方共同丰盈的玩法。以此为起点，能够孕育创意的种子还有很多。这里只是中途的一站，敬请期待下一部宝可梦——接下来还会有越来越精彩的作品问世。
 - type: image
-  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/008.jpg
+  image: /assets/img/interviews/2016-02-27-interview-inside-2016-ishihara-20th/008.webp
   alt: 石原恒和站在宝可梦周边展架前，双手托起《宝可梦 红·绿·蓝·皮卡丘》20周年任天堂3DS虚拟主机限定版套装
 - hidden: true
   original: 特集 ポケットモンスター20周年

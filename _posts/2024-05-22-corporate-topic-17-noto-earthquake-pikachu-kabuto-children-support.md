@@ -19,7 +19,7 @@ interview_id: PKMN-1111
 organization: 株式会社宝可梦 / 一般财团法人宝可梦·与你基金会 / 北国新闻社
 author: 株式会社宝可梦 官网编辑部
 translator: PokeAmice（DeepSeek 初译 / 人工校对）
-hero_image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/000.jpg
+hero_image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/000.webp
 original_lang: ja
 translation_lang: zh-CN
 source:
@@ -46,7 +46,7 @@ topics:
 - 音乐与演出
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/000.jpg
+  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/000.webp
   alt: 用夹报彩页折成的亮黄色“皮卡丘头盔”成品，摆放于印满密密麻麻各世代宝可梦插画的报纸背面之上
 - type: heading
   level: 2
@@ -57,7 +57,7 @@ parallel_items:
 - original: これは、令和６年能登半島地震によって甚大な被害を受けた、地域の子どもたちに向けた取り組みです。ポケモンの力で笑顔を届けるために、ポケモン・ウィズ・ユー財団が「こどもの日」に合わせて実施しました。
   translation: 这是面向因令和 6 年能登半岛地震蒙受重创的当地孩童开展的举措，由宝可梦·与你基金会配合“儿童节”实施，希望借由宝可梦的力量送去笑容。
 - type: image
-  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/001.jpg
+  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/001.webp
   alt: 《北国新闻》儿童节“皮卡丘头盔”整版夹报广告正面展开图：左侧印有挥手的皮卡丘与 12 步折纸图解，右侧为带剪裁虚线与黑色耳尖印记的明黄色正方形折纸区
   caption: "皮卡丘头盔广告"
   caption_original: "ピカチュウかぶと広告"
@@ -66,7 +66,7 @@ parallel_items:
 - original: さらに活動の範囲を広げるため、2021年に財団として独立。ポケモンを通じた防災啓発や災害サポート、こども食堂への支援や環境保全など、さまざまな取り組みを行っています。
   translation: 为进一步拓展活动范围，该组织于 2021 年独立设立为基金会，通过宝可梦开展防灾宣教、灾害支援、儿童食堂援助及环境保护等多元举措。
 - type: image
-  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/002.jpg
+  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/002.webp
   alt: 在“POKÉMON with YOU”蓝色横幅前，一名头戴皮卡丘纸帽的男孩在摆满毛绒玩偶的桌前画画，两位面带微笑的工作人员在一旁陪伴互动
 - original: 初めて「ピカチュウかぶと」を提供したのは、東日本大震災翌々月の「こどもの日」。さらに、2016年の熊本地震直後にも地域の子どもたちに配布し、今回の能登半島地震時で3回目となりました。
   translation: 首次送出“皮卡丘头盔”，是在东日本大地震两个月后的“儿童节”。其后在 2016 年熊本地震刚发生时也向当地儿童派发过，此次能登半岛地震已是第三次。
@@ -100,7 +100,7 @@ parallel_items:
   translation: 同日，在由认定 NPO 法人全国儿童食堂支援中心·Musubie 主办的“声援能登！连接儿童食堂！儿童节活动 2024”现场，也向孩子们分发了皮卡丘头盔。
   note: Musubie 是支援日本全国儿童食堂的非营利组织。
 - type: image
-  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/004.jpg
+  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/004.webp
   alt: 石川县轮岛市正觉寺儿童节活动现场：四名头戴明黄色纸折“皮卡丘头盔”的孩子围坐在户外长桌旁，手抱毛绒玩偶享用热食与点心
   caption: "会场石川县轮岛市正觉寺迎来约 400 名参与者，大家体验了与皮卡丘互动、共享餐食及游戏大会等环节"
   caption_original: "会場の石川県輪島市・正覚寺には、約400人が来場。ピカチュウとの交流や、食事、ゲーム大会などを体験した"
@@ -119,7 +119,7 @@ parallel_items:
 - original: 能登半島地震発生後、真っ先に行ったのが、「ポケモンといつもいっしょ～せいかつおうえんブック～」の配布です。
   translation: 能登半岛地震发生后，我们第一时间落实的举措，便是发放《与宝可梦常伴～生活支援手册～》。
 - type: image
-  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/005.jpg
+  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/005.webp
   alt: 《与宝可梦常伴～生活支援手册～》内页展开图，包含皮卡丘与历代最初伙伴群像、规律作息打卡表、迷宫拼图游戏以及模仿宝可梦的趣味伸展体操图解
   caption: "《与宝可梦常伴～生活支援手册～》"
   caption_original: "「ポケモンといつもいっしょ～せいかつおうえんブック～」"
@@ -128,7 +128,7 @@ parallel_items:
 - original: この冊子は、防災啓発活動の一環として2023年12月に制作されたばかり。被災地で一人でも多くの子どもたちの手に届くよう、能登半島地震の発生後すぐに急いで増刷をかけました。
   translation: 这本手册原本是作为防灾宣教活动的一环，于 2023 年 12 月刚刚印制完成。为让灾区尽可能多的孩子收到手册，能登半岛地震发生后我们立即紧急加印。
 - type: image
-  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/006.jpg
+  image: /assets/img/interviews/2024-05-22-corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/006.webp
   alt: 灾区学校体育馆内的 NHK 交响乐团慰问演奏会现场：头戴皮卡丘纸帽的孩童与居民静坐聆听，皮卡丘陪伴在前方乐手身旁
 - original: インフラの復旧が進み始めるなか、被災地では少しずつ娯楽やレクリエーションを求める声が増えてきました。そこで、被災地の幼稚園・小学校訪問と合わせて実施されたのが、NHK交響楽団主催の演奏会です。
   translation: 随着基础设施修复逐步推进，灾区渴望文娱与休闲活动的呼声渐起。于是，配合探访灾区幼儿园与小学，我们联合举办了由 NHK 交响乐团主办的慰问演奏会。

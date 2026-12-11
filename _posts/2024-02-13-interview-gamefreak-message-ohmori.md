@@ -25,7 +25,7 @@ interviewee: 大森滋
 original_lang: ja
 translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
-hero_image: /assets/img/interviews/gamefreak-message-ohmori/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-message-ohmori/mv.webp
 summary: 大森滋2001年度加入GAME FREAK，自《宝可梦 红宝石·蓝宝石》起参与系列开发，并在多部作品中担任总监。他在寄语中谈到，GAME FREAK最看重创造新玩法：登陆Nintendo Switch后，团队先后以《宝可梦传说 阿尔宙斯》探索动作与RPG融合，以《宝可梦 朱·紫》挑战开放世界。公司由开发一部、开发二部和研究开发部构成，开发一部通过Gear Project打造“下一根支柱”，并将积累的经验反哺开发二部。他期待怀抱“想让别人开心”之心的伙伴加入，不惧失败、不断挑战。
 dek: GAME FREAK 开发负责人大森滋谈公司如何以各部门协同与多样人才，不断挑战新的游玩体验。
 workflow:
@@ -49,7 +49,7 @@ recruit:
   date_basis: 2023-12-06 的快照仍是渡边哲也的寄语，2024-02-29 已换成大森滋（同批页面素材 ?20240213）
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-message-ohmori/mv.jpg
+  src: /assets/img/interviews/gamefreak-message-ohmori/mv.webp
   caption: GAME FREAK 董事、开发本部长、高级总监 大森滋
   alt: 佩戴眼镜、身穿印有黄色小图案白衬衫的大森滋微笑站立在GAME FREAK办公室绿植墙前
 - type: profile
@@ -70,7 +70,7 @@ parallel_items:
   role: answer
   translation: GAME FREAK最看重的，是创造“全新的玩法”。正因如此，我们必须持续挑战。平台转向Nintendo Switch之后，我们对新游玩体验的探索步伐进一步加快：在《宝可梦传说 阿尔宙斯》中挑战了动作与RPG的融合，在《宝可梦 朱·紫》中则挑战了开放世界这一《宝可梦》系列此前未曾有过的游戏性。
 - type: image
-  src: /assets/img/interviews/gamefreak-message-ohmori/img-01.jpg
+  src: /assets/img/interviews/gamefreak-message-ohmori/img-01.webp
   caption: 在开发工位前审视制作内容的大森滋
   alt: 大森滋端坐在配有双显示器与数位屏的办公工位前，双手放在键盘上专注注视屏幕
 - type: text
@@ -98,7 +98,7 @@ parallel_items:
   role: answer
   translation: 如今游戏开发规模日益庞大，技术不断升级，对每位成员的专业度要求越来越高。但无论分工多么细化，在GAME FREAK，每个人都是创造“新玩法”的主角。不仅是策划，美术设计师和程序员同样可以从独特视角提出创意。团队里既有身怀绝技的专才，也有平衡感出众的通才，大家在发挥各自特长的同时，沿着总监指明的方向共同打磨乐趣。我希望公司能让多元人才各展所长、人尽其才。
 - type: image
-  src: /assets/img/interviews/gamefreak-message-ohmori/img-wide.jpg
+  src: /assets/img/interviews/gamefreak-message-ohmori/img-wide.webp
   caption: 在办公室内凝神思考的大森滋
   alt: 大森滋在白色百叶窗前右手托腮、神情专注地凝神思索的宽幅特写
 - type: heading
@@ -111,7 +111,7 @@ parallel_items:
   role: answer
   translation: 我们渴望共事的，是“想让别人开心的人”。无论拥有多么高超的技术与经验，如果不以“想让大家乐在其中”“想做出好玩的作品”这一娱乐本质为核心，便毫无意义——我认为这正是GAME FREAK的DNA。为了做出有趣的游戏，凡是力所能及的事都全力以赴。怎么让玩家玩得尽兴、感到欣喜？对这些问题钻研到底、积极行动的人，面前会涌现源源不断的机会，希望大家能以自由的创意投入游戏制作。
 - type: image
-  src: /assets/img/interviews/gamefreak-message-ohmori/img-03.jpg
+  src: /assets/img/interviews/gamefreak-message-ohmori/img-03.webp
   caption: 在电子白板前与同事探讨游戏机制流程图的大森滋
   alt: 大森滋手持触控笔指向绘有“道具”与“宝物”分支流程图的电子白板，面带微笑与身旁同事讨论
 - type: text

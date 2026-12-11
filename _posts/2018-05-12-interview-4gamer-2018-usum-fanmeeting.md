@@ -41,7 +41,7 @@ entities:
   - 岩尾和昌
   works:
   - 宝可梦 究极之日·究极之月
-hero_image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/004.jpg
+hero_image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/004.webp
 workflow:
   fetch: live
   translation: deepseek-chat
@@ -52,7 +52,7 @@ parallel_items:
   translation: 宝可梦中心 Mega Tokyo
   note: 位于东京池袋阳光城的宝可梦官方商店，2018年时是日本最大的宝可梦中心。
 - type: image
-  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/001.jpg
+  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/001.webp
   alt: 东京池袋宝可梦中心 Mega Tokyo 店外超级喷火龙Y主题墙面
   caption: 举办本次粉丝见面会的东京池袋宝可梦中心 Mega Tokyo
 - original: ポケモンは，ゲームフリークの開発者による「ポケットモンスター ウルトラサン・ウルトラムーン」ファンミーティングを，本日（2018年5月12日），東京池袋のポケモンセンターメガトウキョーで開催した。会場に集まった約200人のファンが開発陣のトークを楽しんだ，このイベントの模様をお届けしたい。
@@ -74,7 +74,7 @@ parallel_items:
 - original: 左からプロデューサー大森 滋氏，ディレクター岩尾和昌氏，プロデューサー増田順一氏
   translation: 左起为制作人大森滋、总监岩尾和昌、制作人增田顺一
 - type: image
-  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/004.jpg
+  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/004.webp
   alt: 登台参加粉丝见面会的制作人大森滋（左）、总监岩尾和昌（中）与制作人增田顺一（右）
   caption: 登台亮相的三位主创：制作人大森滋（左）、总监岩尾和昌（中）、制作人增田顺一（右）
 - original: 増田氏は大森氏より上のプロデューサーという立場だったが，ゲームの「マンタインサーフ」では，実際にサーフィンの協会に話を聞いてから企画を立てたという。また，本作ではプロデューサーだけでなく作曲も手がけており，伝説のポケモン，「ネクロズマ」戦のBGMを制作したという裏話を語った。BGMのテーマは「未完成」で，未完成の不安定さを強調するためにバスドラムを重ね，かつてない速さと音量の楽曲になったという。
@@ -82,7 +82,7 @@ parallel_items:
 - original: 増田氏が楽曲を手がけたネクロズマの登場シーン
   translation: 增田负责作曲的奈克洛兹玛登场场景
 - type: image
-  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/005.jpg
+  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/005.webp
   alt: 会场屏幕展示的奈克洛兹玛（黄昏之鬃）登场对战画面
   caption: 会场屏幕展示的奈克洛兹玛（黄昏之鬃）对战画面
 - original: 増田氏の作った楽曲に，同じゲームフリークの一之瀬 剛氏がアレンジを加えたのが「ウルトラネクロズマ」戦のBGMだ。こちらは神をイメージして，主旋律をパイプオルガン風の音でまとめている。
@@ -96,7 +96,7 @@ parallel_items:
 - original: ウルトラネクロズマ登場シーン
   translation: 究极奈克洛兹玛登场场景
 - type: image
-  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/006.jpg
+  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/006.webp
   alt: 会场屏幕展示的究极奈克洛兹玛登场对战画面
   caption: 会场屏幕展示的究极奈克洛兹玛对战画面
 - original: トークは，本作のある意味主役とも言える「レインボーロケット団」の話題に移った。
@@ -128,7 +128,7 @@ parallel_items:
 - original: ※5月14日追記 ：初出時に，「増田氏」となっていたため，修正しました。
   translation: '※5月14日补充：初次发布时误写为“增田先生”，现已修正。'
 - type: image
-  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/007.jpg
+  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/007.webp
   alt: 问答环节中持麦发言的大森滋（左）与认真倾听的岩尾和昌（中）、增田顺一（右）
   caption: 在问答环节中解答粉丝提问的大森滋、岩尾和昌与增田顺一
 - original: 最後に，本作について増田氏が「ニンテンドー3DSの魅力を引き出すことができたタイトルです。発売から半年が経ちますが，さらに深く遊んでください。あと皆さん気になるのは，“ゼラオラ”ですよね。今年の映画にも登場するので，楽しみにお待ちください」と語り，イベントを締めくくった。
@@ -136,7 +136,7 @@ parallel_items:
 - original: 最後は，開発陣と来場者全員で記念撮影
   translation: 最后，开发团队与全体到场粉丝合影留念
 - type: image
-  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/008.jpg
+  image: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/008.webp
   alt: 大森滋、增田顺一、岩尾和昌手持活动横幅与约200名到场粉丝的大合影
   caption: 活动尾声，三位开发者与全体到场粉丝合影留念
 ---

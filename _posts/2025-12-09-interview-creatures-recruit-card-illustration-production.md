@@ -30,7 +30,7 @@ source:
   language: ja
   source_type: official_web
 original_link: https://recruit.creatures.co.jp/cr_people/pokemoncard_illustration_production_sh/
-hero_image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-illustration-production/002.jpg
+hero_image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-illustration-production/002.webp
 summary: 宝可梦卡牌插画制作进度管理兼插画总监 S.H. 分享工作日常：制定系列美术概念、筹备约稿资料并把关成稿品质，强调不扭曲宝可梦既有世界观、为玩家留出想象空间，以及广泛涉猎各类娱乐内容的创作积累。
 entities:
   people: []
@@ -59,7 +59,7 @@ parallel_items:
   speaker: S.H.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-illustration-production/001.jpg
+  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-illustration-production/001.webp
   alt: S.H. 全身竖幅肖像：身穿宽松浅黄色衬衫与深色长裤，跪坐在鲜黄色摄影棚背景前，微笑怀抱一只大型呆火鳄毛绒玩偶
   caption: S.H.｜宝可梦卡牌游戏开发 插画制作进度管理（所载职种与经历为采访当时信息）
 - original: S.H.　ポケモンカードゲーム開発　イラスト制作進行
@@ -79,7 +79,7 @@ parallel_items:
   speaker: S.H.
   role: answer
 - type: image
-  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-illustration-production/002.jpg
+  image: /assets/img/interviews/2025-12-09-interview-creatures-recruit-card-illustration-production/002.webp
   alt: S.H. 横幅半身肖像：身穿浅黄色衬衫、佩戴黑色腕表，在鲜黄色背景前双臂握拳高举，面向镜头展露笑颜
   caption: 宝可梦卡牌插画制作进度管理 S.H.
 - type: heading

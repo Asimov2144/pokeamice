@@ -46,7 +46,7 @@ parallel_items:
 - original: 2009年入社 管理本部 社長室 部長 経営企画担当 廣部 圭太Keita Hirobe 大手通信会社のプロジェクトマネジメント担当を経て、2009年、株式会社ポケモンに入社。管理本部システム部マネジャーを務めた後、管理本部社長室に異動。現在に至る。
   translation: "2009年入职 · 管理本部 社长室 部长（经营企划担当）· 廣部圭太（Keita Hirobe）。曾在大型通信公司负责项目管理，2009年入职株式会社宝可梦，历任管理本部系统部经理，后调任管理本部社长室至今。"
 - type: image
-  image: /assets/img/interviews/2014-05-01-tpc-global-hirobe/img_b1.jpg
+  image: /assets/img/interviews/2014-05-01-tpc-global-hirobe/img_b1.webp
   alt: 株式会社宝可梦社长室部长廣部圭太接受采访，身后窗台摆放着暖暖猪、水水獭、哈力栗等宝可梦毛绒玩偶
 - type: heading
   level: 2

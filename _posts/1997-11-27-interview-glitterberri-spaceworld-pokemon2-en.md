@@ -71,7 +71,7 @@ parallel_items:
   speaker: 田尻智
   translation: 我们经常在公司内部搞人气投票。《宝可梦2》确定要做的内容目前只有4项。在游戏世界里有一本叫《宝可梦流派》的杂志，玩家调查书架就能翻到它并阅读上面的文章，比如呆呆王为何会长成现在这个样子。这样一来，就能边玩边长知识。
 - type: image
-  image: /assets/img/interviews/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en/002.jpg
+  image: /assets/img/interviews/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en/002.webp
   alt: Johto Pokédex
 - original: As for the Pokédex, we tried making a number of different prototypes with different functions. In order for an electronic organizer to be useful, it has to be able to increase your knowledge, right? We thought up several ideas, such as being able to search Pokémon by name and categorize them by type, but I wanted to combine all these features into one. We’ve added new functions, of course, but I think the end result will be convenient and lighten the users’ burden.
   role: answer
@@ -93,7 +93,7 @@ parallel_items:
   speaker: 田尻智
   translation: 在《红·绿·蓝》里为了节省容量，我们设计成从背后看角色时，画面会随镜头角度显得失焦模糊。现在可用容量增加了，画面会清晰得多。不过容量翻倍，并不意味着宝可梦或地图数量就一定会翻倍。
 - type: image
-  image: /assets/img/interviews/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en/004.png
+  image: /assets/img/interviews/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en/004.webp
   alt: Long Grass
 - original: Up till now, I think RPGs have omitted the question of how, exactly, you run into enemies. Despite their specs improving, nothing has changed in that regard. What I wanted to do was have Pokémon appear in places where you wouldn’t be able to see what was coming due to your height in comparison to the height of the grass.
   role: answer
@@ -119,7 +119,7 @@ parallel_items:
   speaker: 田尻智
   translation: 我们计划在游戏中加入新的能力参数和新的宝可梦属性。比如，可能会出现能与你那只强得惊人的超梦抗衡的宝可梦。
 - type: image
-  image: /assets/img/interviews/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en/006.png
+  image: /assets/img/interviews/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en/006.webp
   alt: No Effect
 - original: You may find that your attacks have no effect.
   role: answer
@@ -130,7 +130,7 @@ parallel_items:
   speaker: 田尻智
   translation: 这游戏的重点不是培育最强的单只宝可梦，而是组建最强的宝可梦队伍。前作中，只要同时买下两个版本并足够努力，靠自己一个人也能集齐图鉴，新作同样如此。但我知道，自己买齐双版本来回交换集图鉴的人，和通过与他人交换来收集的人，体验是不一样的。因此我想让玩家能看到自己曾与多少人交换过。我希望更认真地思考这一点，做出一款既不会苛待没有朋友的孩子、又能帮他们结交更多朋友的游戏。这就是我理想中的游玩环境。
 - type: image
-  image: /assets/img/interviews/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en/007.png
+  image: /assets/img/interviews/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en/007.webp
   alt: Pokémon Green Mew
 - original: Mew was a Pokémon that didn’t appear in the game itself but was instead attained illegitimately. There were quite a few instances of people doing the trick for fun and succeeding in catching it, then trying again and messing up their game. We’re afraid of that happening again, so we need to be more systematic this time. The whole Mew fiasco became much more widespread than we’d first imagined. That sort of thing also divides the people who come to the actual events to trade Pokémon, so we’re fine-tuning things with the intention of making a special piece of hardware called the Pokémon Machine. Also, though it has nothing to do with actual gameplay, we’re also thinking up ways to support other types of play.
   role: answer

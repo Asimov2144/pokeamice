@@ -58,7 +58,7 @@ workflow:
   published: published
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/000.jpg
+  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/000.webp
   alt: 东京浅草传统拱廊商业街上空悬挂着“Pokémon GO 浅草路线八景”浮世绘风彩色立旗，印有皮卡丘（今昔路线）、伊布（游乐路线）、火红不倒翁（仰天路线）与烛光灵（夜景路线）等宝可梦图案。
 - type: heading
   level: 2
@@ -78,7 +78,7 @@ parallel_items:
 - original: この「ルート」をより多くのトレーナーのみなさんに使っていただけるよう、あえて知らない道に踏み出す冒険心をくすぐる企画がスタートしました。
   translation: 为了让更多训练家体验到“路线”功能的乐趣，一项旨在唤起人们踏入陌生街巷之冒险心的企划应运而生。
 - type: image
-  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/001.jpg
+  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/001.webp
   alt: 两位训练家手持智能手机操作《Pokémon GO》界面，屏幕上展示着“今昔路线（1,490 m / 34 分钟）”地图与绿色“开始路线”按钮。
   caption: 沿着与现实街道相连的应用内“路线”漫步，有时不仅能获得道具，还能邂逅平日难得一见的宝可梦
   caption_original: 現実の道とリンクしたアプリ内の「ルート」を歩くと、アイテムを入手できたり、普段とは異なるポケモンと出会えたりすることも
@@ -91,7 +91,7 @@ parallel_items:
 - original: 街のなかに公式ルートを描いた大きな絵巻を設置し、それぞれの「ルート」の特徴をイメージしたポケモンが出現する特別イベントを企画しました。
   translation: 团队在街区中树立起描绘官方路线的巨幅绘卷，并策划了根据各条“路线”主题特色让相应宝可梦现身的特别活动。
 - type: image
-  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/002.jpg
+  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/002.webp
   alt: 浅草街头广场一角，蓝色的巨型实体宝可梦补给站装置与背景大幅“浅草路线八景”绘卷展板矗立其间，两位游人正伸手指向绘卷。
 - type: image
   image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/003.jpg
@@ -105,7 +105,7 @@ parallel_items:
 - original: さらに、1日400キロもの食べ物を食べないと気が済まない“いねむりポケモン”のカビゴンをイメージした『満腹ルート』には、実際においしい飲食店が立ち並んでいます。もちろん、『Pokémon GO』上では、周辺エリアにカビゴンが登場し、捕まえることも可能です。
   translation: 此外，以每天不吃够 400 公斤食物就不罢休的“瞌睡宝可梦”卡比兽为主题打造的“满腹路线”，沿途名副其实地林立着众多美味食肆；而在《Pokémon GO》游戏内，周边区域也同样会出现卡比兽，可供玩家收服。
 - type: image
-  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/004.jpg
+  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/004.webp
   alt: 两位女性游客手提皮卡丘图案纸袋与导览地图，含笑穿行于挂满“映景路线”“夜景路线”“细道路线”“满腹路线”“仰天路线”以及伊布、鲤鱼王浮世绘立旗的浅草商业拱廊街中。
   caption: 指引“仰天路线”“夜景路线”“细道路线”等各条路线的街巷立旗
   caption_original: 「仰天ルート」「夜景ルート」「細道ルート」など、各ルートを案内するのぼり
@@ -124,7 +124,7 @@ parallel_items:
 - original: ほかにも、ちんどん屋が楽器を演奏しながら「ルート」を口上するなど、ユニークな企画を次々と実現しました。
   translation: 除此之外，团队还请来传统街头宣传乐队“叮咚屋”一边奏乐一边吆喝介绍“路线”，接连落地了许多别具一格的趣味环节。
 - type: image
-  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/005.jpg
+  image: /assets/img/interviews/2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes/005.webp
   alt: 浅草特别企划四格现场拼图：左上为绘有怪力图案的浅草人力车“怪力车”，右上为高举《Pokémon GO》标语牌奏乐吆喝的传统叮咚屋乐队，左下为手持手机游玩《Pokémon GO》的浮世绘美人画柱面装置，右下为大楼外立面上高耸的超极巨化喵喵立绘。
   caption: 将浅草风情与宝可梦巧妙融合的街头漫步体验活动
   caption_original: 浅草とポケモンを組み合わせた散策を楽しめるイベント

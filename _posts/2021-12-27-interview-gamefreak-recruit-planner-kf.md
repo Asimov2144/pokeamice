@@ -33,7 +33,7 @@ interviewee: K.F.
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方策划员工介绍：从自由职业音效设计师起步、历经社交游戏策划后加入 GAME FREAK 的 K.F.，讲述入职后从员工休息区的闲聊中结缘并出任《Pokémon HOME》总监的经过；阐释“游玩的思想”如何在公司内扎根为研发文化，以及希望借助《Pokémon HOME》让宝可梦不止步于单款游戏、而是更深地融入玩家日常的理念；并介绍公司摒弃“熬资历”、不论年资认真倾听每位成员构想的创作氛围。
-hero_image: /assets/img/interviews/gamefreak-recruit-kf/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-kf/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -45,7 +45,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-kf/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-kf/mv.webp
   alt: 身穿墨绿色针织开衫与白 T 恤、戴黑框眼镜的 GAME FREAK 策划 K.F. 坐在橙色弧形隔断旁的休息区吧台前微笑留影，背景可见办公区同事
   caption: GAME FREAK 策划兼《Pokémon HOME》总监 K.F.：改变世界的机会往往藏在意想不到的地方
 - type: heading
@@ -53,7 +53,7 @@ parallel_items:
   original: 「遊びの思想」がここにはある。
   translation: “游玩的思想”就在这里。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-kf/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-kf/img-01.webp
   alt: K.F. 坐在配有三台显示器的办公工位前敲击键盘，左侧屏幕展示色彩明亮的游戏场景画面，中间与右侧为办公文档界面
   caption: 在多屏工位前推进企划与开发工作
 - type: text
@@ -73,7 +73,7 @@ parallel_items:
   original: 『ポケモン』を大切に育て、そして変えていく。
   translation: 悉心培育《宝可梦》，同时不断推动它改变。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-kf/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-kf/img-02.webp
   alt: K.F. 坐在明亮玻璃背景前的木桌旁，双手放在桌面上微笑着与对面同事交谈
   caption: 在会议区与同事面对面探讨企划方案
 - type: text

@@ -33,7 +33,7 @@ interviewee: R.M.
 original_lang: ja
 translation_lang: zh-CN
 summary: GAME FREAK 官方策划员工介绍：大学主修教育学与社会心理学的文科生 R.M.，分享求职面试时站在创作者视角畅谈《宝可梦》改进构想的经历；回顾入职后参与《宝可梦 剑·盾》树果树与道馆机关设计、并在社内部对战大会中感受“极巨化”热烈的难忘时刻；详述入职第 2 年被提拔为《宝可梦 剑·盾 扩展票》场景·对战组组长后跨越资历壁垒的成长，并寄语新伙伴以未来领导者与总监的志向共同打造下一代《宝可梦》。
-hero_image: /assets/img/interviews/gamefreak-recruit-rm/mv.jpg
+hero_image: /assets/img/interviews/gamefreak-recruit-rm/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -45,7 +45,7 @@ entities:
   - 株式会社ゲームフリーク
 parallel_items:
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-rm/mv.jpg
+  src: /assets/img/interviews/gamefreak-recruit-rm/mv.webp
   alt: 身穿灰褐色连帽卫衣的 GAME FREAK 策划 R.M. 站在绿植与原木隔断之间的明亮办公区域中微笑合影
   caption: GAME FREAK 策划 R.M.：普通文科生也能以游戏策划为目标
 - type: heading
@@ -53,7 +53,7 @@ parallel_items:
   original: こう変えたい！面接で持論をぶつけた。
   translation: 我想这样改！在面试中直抒己见。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-rm/img-01.jpg
+  src: /assets/img/interviews/gamefreak-recruit-rm/img-01.webp
   alt: R.M. 坐在明亮落地窗边的格纹沙发上，怀抱一只《宝可梦 剑·盾 扩展票》蕾冠王毛绒玩偶面带微笑接受采访
   caption: 手持蕾冠王毛绒玩偶受访，回顾求职面试与参与《宝可梦 剑·盾》开发的经历
 - type: text
@@ -73,7 +73,7 @@ parallel_items:
   original: 2年目でリーダーに。年次関係なく評価される環境。
   translation: 入职第 2 年出任组长，不分资历凭实力评价的环境。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-rm/img-02.jpg
+  src: /assets/img/interviews/gamefreak-recruit-rm/img-02.webp
   alt: R.M. 坐在原木色会议室内，桌前放着打开的笔记本电脑，正一边比划手势一边与对面的女性同事交流讨论
   caption: 在会议室与同事面对面探讨项目企划
 - type: text
@@ -93,7 +93,7 @@ parallel_items:
   original: いちクリエイターではなく、未来のリーダーとして。
   translation: 不止作为一名创作者，而是作为未来的团队领袖。
 - type: image
-  src: /assets/img/interviews/gamefreak-recruit-rm/img-03.jpg
+  src: /assets/img/interviews/gamefreak-recruit-rm/img-03.webp
   alt: R.M. 站在饰有灰白色石纹墙面与陈列架的休息区桌旁，低头专注地手持一台 Nintendo Switch 试玩游戏
   caption: 手持 Nintendo Switch 体验游戏，思考面向全球各年龄玩家的玩法设计
 - type: text

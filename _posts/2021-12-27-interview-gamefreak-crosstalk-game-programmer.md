@@ -32,7 +32,7 @@ translation_lang: zh-CN
 translator: PokeAmice（DeepSeek 初译）
 summary: GAME FREAK 两位游戏程序员（M.O.、K.I.）谈《宝可梦传说 阿尔宙斯》等作的开发变化：试作阶段加长，从零开始做新玩法，深究宝可梦像真实生物般自然的动作与体验。他们希望把“游戏趣味”体系化、共享方法，并招募能把握玩法本质、兴趣多元的伙伴，一起打造让全世界乐在其中的游戏。
 dek: 游戏制作正迎来巨变，引领者是游戏程序员。
-hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/mv.jpg
+hero_image: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/mv.webp
 workflow:
   proofreading: manual-verified
 entities:
@@ -48,7 +48,7 @@ recruit:
   date_basis: 页面素材批次 ?20240213；Wayback 首见 2024-02-29，2022-10-15 的招聘首页还没有这一篇
 parallel_items:
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/mv.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/mv.webp
   alt: GAME FREAK 游戏程序员 K.I.（左，戴眼镜、穿橄榄绿长袖上衣）与 M.O.（右，戴眼镜、穿灰色拉链外套）站在绿植墙前的明亮办公区微笑合影
 - type: profile
   speaker: M.O.
@@ -58,7 +58,7 @@ parallel_items:
   role: answer
   translation: 自《宝可梦 黑·白》起参与系列作品开发，现任开发一部程序部门总监，兼任程序员岗位招聘负责人。
   role_zh: 2010年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/member-mo.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/member-mo.webp
 - type: profile
   speaker: K.I.
   speaker_orig: K.I.
@@ -67,7 +67,7 @@ parallel_items:
   role: answer
   translation: 幼时结缘《宝可梦 红·绿》，由此立志成为游戏程序员。入职后参与多部《宝可梦》系列开发并担任过总监，现任开发二部副部长。
   role_zh: 2010年入职
-  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/member-ki.jpg
+  avatar: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/member-ki.webp
 - type: heading
   level: 3
   original: 大きく変わろうとしているゲーム作り。それをリードしていくのが、ゲームプログラマ。
@@ -103,7 +103,7 @@ parallel_items:
   role: answer
   translation: 《宝可梦》系列每部新作都在挑战动作要素、开放世界要素等全新玩法，勇于求新本就是公司的风气。在 GAME FREAK，我们并不认为项目只能由策划来主导。发挥熟悉游戏整体运作机制的优势，“以技术引领游戏制作”，正是 GAME FREAK 对游戏程序员的期待。
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/img-01.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/img-01.webp
   alt: K.I.（左，穿橄榄绿长袖上衣俯身指向屏幕）与 M.O.（右，穿灰色拉链外套）坐在摆满显示器与开发设备的工位前微笑交流
 - type: heading
   level: 3
@@ -140,10 +140,10 @@ parallel_items:
   role: answer
   translation: 我希望能吸纳更多对“追求趣味”这种偏感性领域感兴趣的人。目前系统程序员正在研究各类前沿技术，完善的开发环境已逐步成型。在此之上，我希望游戏程序员能更积极地提议“接下来想实现这样的玩法，希望能研究这类技术！”，打造一个彼此切磋、共同精进的组织。
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/img-02-01.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/img-02-01.webp
   alt: K.I.（右，穿橄榄绿长袖上衣）坐在绿植墙前手持 Nintendo Switch 微笑交谈，前景左侧为手持另一台 Switch 的 M.O. 背影
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/img-02-02.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/img-02-02.webp
   alt: M.O.（右，穿灰色拉链外套）在大屏前手持白色笔记本电脑微笑交谈，屏幕显示测试执行界面，前景左侧为 K.I. 侧影
 - type: heading
   level: 3
@@ -174,7 +174,7 @@ parallel_items:
   role: answer
   translation: “那个挺有意思，好像能做成游戏”“那咱们试试吧！”——这样的对话在日常中随处可见，新点子层出不穷，并能迅速落地到游戏中。GAME FREAK 正拥有这样的氛围。期待结识愿意与我们一道、在反复试错中享受创造全新玩法之乐的伙伴。让我们一起不断挑战新事物，将以往未曾有过的游戏体验带给全世界玩家！
 - type: image
-  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/img-03.jpg
+  src: /assets/img/interviews/2021-gamefreak-crosstalk-game-programmer/img-03.webp
   alt: K.I.（左）与 M.O.（右）在会议桌前面对面笑着交流，桌上有白色笔记本电脑，身后大屏显示代码评测界面，左侧摆着超极巨化皮卡丘大玩偶，右侧摆着可达鸭、呆火鳄与润水鸭玩偶
 era_skin: '2019'
 topics:

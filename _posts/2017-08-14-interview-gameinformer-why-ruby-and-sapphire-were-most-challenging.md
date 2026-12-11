@@ -56,7 +56,7 @@ topics:
 source_appendix: gi_2017_gamefreak_visit
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.jpg
+  image: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.webp
   caption: GBA 原版《宝可梦 红宝石·蓝宝石》美版封面（固拉多与盖欧卡）
   alt: GBA《宝可梦 红宝石》与《宝可梦 蓝宝石》美版双版本包装盒封面（固拉多与盖欧卡）
 - type: paragraph
@@ -93,7 +93,7 @@ parallel_items:
   translation: "2014年，Game Freak 回归《红宝石·蓝宝石》，为 3DS 打造重制版《欧米伽红宝石·阿尔法蓝宝石》，由大森担任总监。“我一直听增田提起原版《红宝石·蓝宝石》开发有多艰难，制作《阿尔法蓝宝石·欧米伽红宝石》时心里也带着那份压力，”大森说道，“不过从我自己的角度来说，当年参与开发非常开心，所以我担任重制版总监时干劲十足。”"
   speaker: 大森滋
   role: answer
-image: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.jpg
+image: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.webp
 entities:
   people:
   - "增田顺一"

@@ -81,7 +81,7 @@ parallel_items:
 - original: 現実世界でポケモンを探す遊びができる。これにより、記者のテンションは最高潮だ。ルンルン気分で京王よみうりランド駅に到着した。さっそく“ポケモンワンダー”のスタート地点であるリサーチャーロビーまで移動し、“ポケモンワンダー”のオープニングムービーを見せてもらった。クレソ博士からポケモン調査の説明を受けるのだが、そもそも新登場の博士が出てくる時点で専用のストーリーがかなりしっかりと作られていることがわかる。
   translation: 居然能在现实世界里体验寻找宝可梦的玩法，记者顿时兴奋到了极点，怀着雀跃的心情抵达了京王读卖乐园站。我们随即前往《Pokémon WONDER》的起点“研究员大厅”，观看了开场影片。影片中由克莱索博士讲解宝可梦调查任务——光是有全新博士登场这一点，就能看出项目专门打造了相当扎实的故事背景。
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/001.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/001.webp
   alt: 体验者在户外道路上手持《Pokémon WONDER》01 号区域“Wonder Field”彩色折叠地图，左臂携带着相机
 - original: 出発時に、第1エリアのマップと作業用の軍手、そしてカメラが配られる。“ポケモンワンダー”では、3つのエリアを1つずつ順番に調査していき（計5つのエリアがあるが、1度の体験で調査可能なエリアは3つ）、新たなエリアに進むごとにそのエリアに対応したマップがもらえるようだ。新しく訪れた場所のマップが開けていくような仕組みには、ゲーマーとしてワクワクさせられる。
   translation: 出发时会发放第 1 区域的地图、作业用劳保手套以及相机。在《Pokémon WONDER》中，玩家需按顺序依次调查 3 个区域（场地共有 5 个区域，单次体验可调查其中 3 个），每进入一个新区域便会获得对应的区域地图。这种每到新地点才逐步解锁地图的机制，作为玩家实在令人激动不已。
@@ -90,7 +90,7 @@ parallel_items:
 - original: まずは、ひとつ目のエリアに向かって歩き始める……のだが、いきなり目の前に大量の霧が立ち込めてきた。周囲には突如として神秘的な雰囲気が立ち込め、「おぉ……！」と感嘆のため息がもれる。
   translation: 我们先朝第一个区域迈步出发……不料眼前骤然弥漫起大片浓雾。四周瞬间被神秘氛围笼罩，让人不禁发出“哦……！”的赞叹。
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/002.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/002.webp
   alt: 绿树环绕的园区小道上弥漫着厚重浓密的白雾，前方视线几乎完全被雾气遮蔽
   caption: 浓雾笼罩，几乎连眼前也看不清。
   caption_original: 本当に目の前が見えなくなるほどの霧に覆われる。
@@ -114,7 +114,7 @@ parallel_items:
   caption: 精灵球形状的草丛，仿佛随时会有什么跳出来。
   caption_original: いかにも何かが飛び出してきそうなモンスターボール型の草むら。
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/006.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/006.webp
   alt: 帐篷内木桌上排列着四个灰色收纳箱，箱中摆放着仿古陶钵、金属圆盘、陶片与金属筛网等调查道具
   caption: 帐篷里摆满了神秘道具，究竟会用来做什么呢？
   caption_original: テントの中には謎のどうぐがズラリ。何に使うのだろうか……。
@@ -129,7 +129,7 @@ parallel_items:
   caption: 连这样的地方也藏着宝可梦！？
   caption_original: こんなところにもポケモンが隠れていた!?
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/source-l_60f1dfcf485ff.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/source-l_60f1dfcf485ff.webp
   alt: 红褐色沙土中被清扫干净后完整显露的白色菊石兽造型浮雕特写，右侧可见手持扁刷的手
 - type: image
   image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/009.jpg
@@ -137,7 +137,7 @@ parallel_items:
   caption: 越过 Wonder Field 继续前进，便真正深入了森林。
   caption_original: ワンダーフィールドの先へ進んでいくと、けっこうガッツリと森の中へ入っていく。
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/010.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/010.webp
   alt: 森林小屋内部的复古研究员书房，墙上挂满绘有调查笔记的黑板，木桌置有打字机与暖光台灯，角落摆着木质柜架
   caption: 森林中孤零零的小屋里，似乎也藏着宝可梦……
   caption_original: 森の中にポツンと立っている小屋の中にも、ポケモンが隠れているらしい……。
@@ -187,13 +187,13 @@ parallel_items:
   image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/013.jpg
   alt: 蓝天白云下的《Pokémon WONDER》Wonder Field 开阔青草谷地全景，中央立有白色帐篷，远方绿林山坡上横贯游乐园高空轨道
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/source-l_60ee7a306ea74.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/source-l_60ee7a306ea74.webp
   alt: 《Pokémon WONDER》调查笔记与线索卡片特写，印有“消失在草丛中的痕迹”与“古老暗号”等调查队报告文字
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/014.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/014.webp
   alt: 翠绿阔叶草丛深处藏匿的走路草造型特写，蓝色圆滚身体与红色眼睛在叶片缝隙间隐约显露
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/source-l_60ee7a306ab47.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/source-l_60ee7a306ab47.webp
   alt: 翠绿竹枝上隐匿栖息的铁甲蛹造型特写，深色棱角轮廓与周围竹叶环境融为一体
 - original: “ポケモンワンダー”の概要について改めて教えてください。
   role: question
@@ -216,7 +216,7 @@ parallel_items:
   speaker: 津田明子
   translation: 顺着这个思路，我们不希望只是单纯在自然里遇到宝可梦，而是想加入有宝可梦特色的“游玩要素”，于是决定邀请 RIDDLER 协助，融入解谜元素。
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/015.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/015.webp
   alt: 株式会社宝可梦企划负责人津田明子坐在笔记本电脑前微笑受访的肖像
 - original: 本山さんがこのチームに加わったのは、どういった経緯なのでしょうか。
   role: question
@@ -299,7 +299,7 @@ parallel_items:
   speaker: 藤本海右
   translation: 一切都从这个念头出发——既然如此，不如为玩家铺设触发“灵光一闪”的契机。我们认为那才是最契合这片自然空间的思考方式，最终便落脚成了“调查队的线索”这一形式。
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/016.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/016.webp
   alt: RIDDLER 董事藤本海右身着黑色外套、伸出双手比划手势讲解设计理念的受访肖像
 - original: 言われればその通りなのですが、その場で題材にマッチした謎解きの形を即座に提案できるあたり、さすがは謎解きクリエイター集団だなと感じます。
   role: question
@@ -378,7 +378,7 @@ parallel_items:
   speaker: 本山敬一
   translation: 这也是我们的意图之一。比如找宝可梦时搬开石头，却吓一跳地发现底下藏着真虫子——这样的体验希望大家一定要感受一下。虽然我家孩子肯定会拔腿就跑吧（笑）。
 - type: image
-  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/source-y_60ee7602b9338.jpg
+  image: /assets/img/interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder/source-y_60ee7602b9338.webp
   alt: SIX 创意总监本山敬一戴黑框眼镜、身穿印有皮卡丘剪影的黑色 T 恤与外套受访的肖像
 - original: RIDDLERさんはこれまでに自然の中でのアクティビティを手掛けたことはあったのですか？
   role: question

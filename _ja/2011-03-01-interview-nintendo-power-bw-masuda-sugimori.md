@@ -31,11 +31,11 @@ speaker_zh:
   増田順一: 增田顺一
 parallel_items:
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/001.webp
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/masuda_and_sugimori.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/masuda_and_sugimori.webp
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/002.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/002.webp
 - type: heading
   level: 2
   original: Breeding the Fifth
@@ -52,7 +52,7 @@ parallel_items:
   translation: 「タイトルは、それぞれのゲームのテーマを表すために選んでいるんです。たとえばダイヤモンドは世界でいちばん硬い物質なので、『ポケットモンスター ダイヤモンド・パール』の“究極”というテーマに合っていました。今回は“対極”、つまり互いに対立することで成り立つものがテーマです。たとえば天使と悪魔、光と影のように、片方が存在しなければ、もう片方の意味もなくなってしまうものです。白は何にでもなれる可能性を持ったまっさらな状態であり、黒は完成されていて変わらない状態。ですから、実はベーシックに戻そうとしたのではなく、そのテーマを表現したかったんです」
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/bw_boxes.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/bw_boxes.webp
 - speaker: 聞き手
   original: Can you give an example of how that theme manifests in the game?
   translation: そのテーマがゲームの中でどのように表れているのか、例を挙げていただけますか？
@@ -70,7 +70,7 @@ parallel_items:
   translation: 「開発リソースという意味では、間違いなく過去最大のゲームになりました。ゲームフリークだけでも70人のスタッフが参加していて、さらにその上に『ポケモングローバルリンク』のチームがいて、そこには数十人の追加開発者が関わっています」【ポケモングローバルリンクは、この春にサービス開始予定の新しいウェブサイト。プレイヤーがゲームデータと連携することで、追加のオンライン要素を楽しめるようになる。――編集部】
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/003.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/003.webp
 - speaker: ''
   original: 'Dr Lava’s notes: It’s worth noting, in a July 2000 interview with Nintendo Power, Masuda said the team that worked on Gold & Silver was only about 20 developers. Here he says about 70 people worked on Black & White — a substantial increase in manpower between generations 2 and 5.'
   translation: Dr Lavaの注記：2000年7月のNintendo Powerのインタビューで、増田氏は『金・銀』の開発チームが約20人だったと語っている。ここでは『ブラック・ホワイト』に約70人が携わったとのことだ。第2世代から第5世代にかけて、開発体制が大幅に拡大したことがわかる。
@@ -106,7 +106,7 @@ parallel_items:
   translation: 「これだけ多くの年長のプレイヤーが戻ってきてくれたのは、これまでの世代とくらべても大きな変化ですね」
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/005.png
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/005.webp
 - speaker: 聞き手
   original: Why do you think that is?
   translation: それはなぜだと思いますか？
@@ -119,7 +119,7 @@ parallel_items:
   original: “As I mentioned earlier, we also added all sorts of cutting-edge communication features. Part of the reason for this was to make it easier for adults to communicate with other players. Younger kids are playing together all the time, but older players are a little shyer about such things. So we added infrared technology that makes it easier and more intuitive to link up with other players, and added the Internet functionality so that players don’t even need to see each other in order to trade [or battle] Pokemon.”
   translation: 「さきほどもお話ししたように、今回は最新の通信機能もいろいろと追加しました。その理由のひとつは、大人の方でもほかのプレイヤーとコミュニケーションしやすくするためなんです。小さいお子さんたちはいつも一緒に遊んでいますが、年長のプレイヤーは、ああいうことに対して少し恥ずかしがり屋なところがありますよね。そこで、赤外線通信を加えて、より直感的にプレイヤー同士がつながれるようにしました。さらにインターネット機能も加えて、お互いに顔を合わせなくてもポケモンの交換やバトルができるようにしたんです」
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/006.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/006.webp
   caption: モバイルシステムGBを取り上げた第2世代解説動画のスクリーンショット
 - speaker: ''
   original: 'Dr Lava’s notes: Although Black & White were the first Pokemon games to offer trading and battling over wifi, Gen 2 was actually the first time Pokemon fans got the chance to go online. The Japanese version of Crystal was compatible with an accessory called the Mobile Adapter GB, which allowed a Gameboy to connect to a cellphone. You could then trade, battle, download mini-games, and even access the famous Celebi event via the Mobile System GB. Unfortunately, the service was never made available outside of Japan.'
@@ -159,7 +159,7 @@ parallel_items:
   translation: Dr. Lavaの補足：これはかなり衝撃的な話だ。第5世代でデザインされたポケモンのうち、最終的に採用されたのは3分の1だけだったということになる。イッシュ図鑑には156匹の新ポケモンが収録されているので、杉森氏のチームは承認を得るために400〜500点ものデザインを提出していたはずだ。これは、杉森氏が2000年7月の『Nintendo Power』誌のインタビューで語っていた内容とも通じるものがある。「第2世代では数百匹の新ポケモンを考えましたが、そのほとんどが開発中にボツになりました」という発言だ。
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/008.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/008.webp
   caption: 第5世代の没デザインに関する動画のスクリーンショット
 - speaker: Dr. Lava
   original: In a series of 2011 interviews with Nintendo Dream magazine — the Japanese equivalent of Nintendo Power — Ken Sugimori described quite a few Pokemon scrapped during Gen 5’s development. I’ve summarized and analyzed those interviews’ highlights in this video.
@@ -170,7 +170,7 @@ parallel_items:
   translation: だが、ここでひとつ疑問が浮かぶ——「失われたポケモン」とは何をもって分類されるべきなのか、ということだ。1997年の『金・銀』デモ版に使われなかったスプライトは、失われたポケモンだという意見には、おそらく誰もが同意するだろう。では、杉森氏が承認したモンスターが、開発の後半でボツになった場合はどうなのか？ スプライトが用意されて初めてそう呼べるのか、それともそのスプライトが何らかのデモ版やベータ版に組み込まれて初めてそう呼べるのか？ これはそれだけで一本の記事に値する問いだし、結局のところ、おそらくは個人の意見に委ねられる問題だろう。
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/009.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/009.webp
 - speaker: Dr. Lava
   original: As Sugimori alluded to in his above quote, at this point he’d been the artist responsible for every Pokemon’s official artwork since Gen 1. It seems this finalized art is only drafted after a Pokemon’s made the final cut and has its sprite programmed into the game. That’s why in earlier generations, Pokemon sprites sometimes don’t perfectly match their official art. Because Sugimori made some revisions to those designs while drafting their official artwork — after the sprite was already finalized. You can see a couple examples pictured above.
   translation: 杉森氏が上記の発言でほのめかしていたように、この時点で彼は、第1世代からすべてのポケモンの公式アートワークを手がけてきたアーティストだった。どうやら、この最終的なアートワークは、ポケモンが最終選考を通過し、そのスプライトがゲームに組み込まれた後に作成されるらしい。だからこそ、以前の世代では、ポケモンのスプライトが公式アートワークと完全に一致しないことがあるのだ。杉森氏が、スプライトがすでに完成した後に、公式アートワークを描く段階でデザインにいくつか修正を加えていたからである。上にいくつかの例を見ることができる。
@@ -192,7 +192,7 @@ parallel_items:
   translation: 「（笑）ポケモンの楽しさのひとつは、『赤・緑』の頃から好きなポケモンを、最新作までずっと使い続けられることだと思うんです。だから、そんなことはできないですね。」
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/010.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/010.webp
 - speaker: Dr. Lava
   original: 'Dr Lava’s notes: Considering the backlash following Game Freak’s announcement that only about half the Pokedex was going to make its way into Sword & Shield, I think it’s safe to assume a good chunk of the Pokemon fanbase agrees with this 2010 Masuda quote. Pokemon is a very nostalgic franchise for many of its fans, and having some of their favorite Pokemon cut from Gen 8 rubbed a lot of them the wrong way.'
   translation: Dr. Lavaの補足：ゲームフリークが『ソード・シールド』に図鑑の約半分しか登場しないと発表した際の反発を考えると、2010年のこの増田氏の発言に同意するポケモンファンは多いと見て間違いないだろう。ポケモンは多くのファンにとって非常にノスタルジックな作品であり、お気に入りのポケモンが第8世代から外されたことは、多くのファンの反感を買った。
@@ -228,7 +228,7 @@ parallel_items:
   translation: 一番の驚きは、やはりポケモングローバルリンクへの関心の高さでしたね。（笑）日本ではアメリカほどWi-Fi環境が普及していないので、ここまで人気が出るとは思っていませんでした。登録者数は100万人を超え、ゲームを購入した人の約4人に1人という数字で、サーバーがパンクしそうになったんです。すぐにサーバーの容量を大幅に増強しなければなりませんでした。」
   role: answer
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/011.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/011.webp
 - speaker: 聞き手
   original: 'One last question: before the Pokemon series, Game Freak was famous for making great side-scrolling action games. Do you plan to return to that genre one day?'
   translation: 最後の質問です。ゲームフリークはポケモンシリーズ以前、優れた横スクロールアクションゲームを作ることで有名でした。いつかまた、あのジャンルに戻るつもりはありますか？
@@ -253,7 +253,7 @@ parallel_items:
   original: And that wraps up this March 2011 interview. By the way, Drill Dozer was a GBA action platformer directed by Ken Sugimori and produced by Junichi Masuda. It released in 2005 and received an average review score of 8/10. If you’d like to read more Pokemon interviews, check out this website’s homepage.
   translation: これで2011年3月のインタビューは終了です。ちなみに『スクリューブレイカー 轟振どりるれろ』は、杉森建がディレクター、増田順一がプロデューサーを務めたゲームボーイアドバンス用のアクションゲームで、2005年に発売され、レビューの平均スコアは10点満点中8点でした。ポケモン関連のインタビューをもっと読みたい方は、本サイトのトップページをご覧ください。
 - type: image
-  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/012.jpg
+  image: /assets/img/interviews/2011-03-01-interview-nintendo-power-bw-masuda-sugimori/012.webp
   caption: Patreonでの支援により、さらなる記事や動画の制作が可能になります
 - speaker: ''
   original: 'I owe a special thanks to Megmar, who scanned this issue of Nintendo for me so I could transcribe it. And as always, I’d like to show my appreciation to my Patreon supporters who help finance this website and my YouTube channel:'

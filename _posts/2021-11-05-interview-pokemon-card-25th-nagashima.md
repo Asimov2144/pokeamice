@@ -31,7 +31,7 @@ source:
   source_type: official_web
 original_link: https://www.pokemon-card.com/ex/25th/interview/
 summary: 《宝可梦集换式卡牌游戏》迎来25周年，Creatures 开发者长岛敦回顾其长年受喜爱的原因、25周年纪念扩展包的选卡思路、卡牌制作流程与 TAG TEAM GX 等开发难点，并谈及社交媒体时代玩家分享带来的变化与今后方向。
-hero_image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/004.jpg
+hero_image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/004.webp
 entities:
   people:
   - 长岛敦
@@ -69,10 +69,10 @@ parallel_items:
   role: question
   speaker: 编辑部
 - type: image
-  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/001.png
+  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/001.webp
   alt: 25周年纪念扩展包收录的“皮卡丘V”宝可梦卡牌（s8a 020/028，印有25周年标志，画师 HYOGONOSUKE）
 - type: image
-  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/002.png
+  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/002.webp
   alt: 25周年纪念特典卡包复刻的经典“喷火龙”宝可梦卡牌（s8a-P 001/025，印有25周年标志，画师有田满弘）
 - original: 25年という歴史を振り返り、ポケモンの世界にあるすべての地域から、ポケモンとキャラクターを選りすぐりました。今回の目標は、始めたばかりの人から、昔からずっと好きでいてくれる人まで、すべてのファンの皆様に喜んでいただくことです。ピカチュウのようなよく知られているポケモンや、オーキド博士のようなおなじみの面々だけでなく、リザードン、ブラッキー ★、カプ・テテフGXなど、ポケモンカードゲームの歴史の中で象徴的なカードも選んでいます。色々な種類のカードを発見できるようになっているので、プレイヤーの皆様にわくわくしてもらえると思います。
   translation: "我们回顾了25年的历史，从宝可梦世界各个地区精选了宝可梦与角色。这次的目标，是让无论是刚入坑的新手还是长久以来一直支持的老玩家，所有粉丝都能感到开心。除了皮卡丘这样广为人知的宝可梦、大木博士这样熟悉的面孔外，我们还收录了喷火龙、月亮伊布★、卡璞·蝶蝶GX等在宝可梦卡牌史上具有象征意义的卡牌。大家能从中发现各式各样的卡牌，相信会让玩家们感到兴奋。"
@@ -103,10 +103,10 @@ parallel_items:
   role: question
   speaker: 编辑部
 - type: image
-  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/003.jpg
+  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/003.webp
   alt: 2019年华盛顿宝可梦世界锦标赛卡牌赛事现场，各国小选手齐聚1510号桌等长桌前激烈对战
 - type: image
-  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/004.jpg
+  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/004.webp
   alt: 宝可梦世界锦标赛集换式卡牌对战赛场近景，808号桌选手正专注出牌对弈
 - original: 「ポケモンワールドチャンピオンシップス」を初開催したときです。世界中の様々なエリアからプレイヤーが集まり、ポケモンカードゲームを介してコミュニケーションを取るという、ポケモンカードゲームの理想が現実になったような場でした。
   translation: 是首次举办“宝可梦世界锦标赛”的时候。来自世界各地不同地区的玩家齐聚一堂，以宝可梦卡牌为媒介展开交流，那一幕仿佛让宝可梦卡牌的理想照进了现实。
@@ -137,16 +137,16 @@ parallel_items:
   role: question
   speaker: 编辑部
 - type: image
-  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/005.png
+  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/005.webp
   alt: TAG TEAM GX 卡牌“皮卡丘&捷克罗姆GX”（SM9 031/095，画师有田满弘）
 - type: image
-  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/006.png
+  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/006.webp
   alt: TAG TEAM GX 卡牌“莱希拉姆&喷火龙GX”（SM10 007/095，画师有田满弘）
 - type: image
-  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/007.png
+  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/007.webp
   alt: TAG TEAM GX 卡牌“超梦&梦幻GX”（SM11 029/094，画师有田满弘）
 - type: image
-  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/008.png
+  image: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/008.webp
   alt: TAG TEAM GX 卡牌“阿尔宙斯&帝牙卢卡&帕路奇亚GX”（SM12 065/095，画师有田满弘）
 - original: TAG TEAM GXですね。複数のポケモンを１枚のカードに描いて成り立たせるには、ポケモンの組み合わせやメカニズムだけではなく、アート表現の課題も多く、難しくてやりがいのある制作になりました。実際に商品として出来上がったものは、プレイヤーやコレクターに楽しんでもらえて、ポケモンの新しい表現を開拓することが出来ました。チャレンジして良かったと思っています。
   translation: "是 TAG TEAM GX。要把多只宝可梦融进同一张卡牌并让整体成立，不仅要考量宝可梦的组合与规则机制，在美术表现上也面临诸多难题，是一次既艰难又极具成就感的制作。最终成品深受对战玩家和收藏者的喜爱，也开拓了宝可梦的新表现形式，我觉得这次挑战非常值得。"
