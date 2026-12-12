@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 195
-gf_entry_title: 【开发日记】2011年宝可梦获奖
+gf_entry_title: 【开发日记】2011年《宝可梦 黑·白》荣获AMD大奖
 gf_archive: 2011-06
 gf_categories:
 - ポケモン
 - 日記
-summary: 宝可梦作品获得第16届AMD大奖年度内容奖优秀奖，并获AMD理事长奖，增田代表全体开发团队领奖。
-gf_translation_title: 【开发日记】2011年宝可梦获奖
-gf_translation_summary: 宝可梦作品获得第16届AMD大奖年度内容奖优秀奖，并获AMD理事长奖，增田代表全体开发团队领奖。
+summary: 增田顺一前往明治纪念馆出席第16届AMD大奖颁奖典礼，《宝可梦 黑·白》入选年度内容奖优秀奖并荣获AMD理事长奖，增田顺一代表全体开发团队领奖并致谢玩家。
+gf_translation_title: 【开发日记】2011年《宝可梦 黑·白》荣获AMD大奖
+gf_translation_summary: 增田顺一前往明治纪念馆出席第16届AMD大奖颁奖典礼，《宝可梦 黑·白》入选年度内容奖优秀奖并荣获AMD理事长奖，增田顺一代表全体开发团队领奖并致谢玩家。
 search: true
 source:
   title: 増田部長のめざめるパワー 第195回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-195
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -50,9 +50,9 @@ entities:
 
 ## 中文译文
 
-大家，有个令人高兴的消息要告诉大家！
+各位，有一个好消息要向大家报告！
 
-在东京乘坐银座线，在青山一丁目站下车后步行。
+在东京乘坐地铁银座线，在青山一丁目站下车后步行前往。
 
 <img src="/assets/images/gamefreak-director/archive/195/ja/195a.jpg" alt="" loading="lazy">
 
@@ -64,33 +64,33 @@ entities:
 
 我们的作品入选了年度内容奖“优秀奖”的9部获奖作品之一，
 
-而且还获得了AMD理事长奖！！
+并且还荣获了AMD理事长奖！！
 
 <img src="/assets/images/gamefreak-director/archive/195/ja/195c.jpg" alt="" loading="lazy">
 
-在电影、影像、软件、互联网以及AKB48等，
+在涵盖了电影、影像、软件、互联网乃至AKB48等
 
-种类非常广泛的参评作品中，能够获得优秀奖和AMD理事长奖，
+如此广泛领域的评选中，能够获得优秀奖与AMD理事长奖，
 
 我真的感到非常高兴。
 
-虽然由我代表大家领取了两项奖，
+虽然是由我代表大家领下了这两个奖项，
 
-但这也是全体工作人员共同努力的证明。
+但这是全体工作人员共同努力的证明。
 
-开发团队的各位，之前的努力总算没有白费呢！恭喜大家！
+开发团队的各位，大家的辛苦总算没有白费呢！恭喜大家！
 
-当然，这次获奖也要感谢一直支持这部作品的各位。
+当然，这次能够获奖，也离不开一直支持我们作品的各位。
 
-真的非常感谢！
+真的非常感谢大家！
 
-最前排从左数第三位是我。眼神好吓人……
+第一排从左数第三位就是我。眼神好吓人……
 
 [http://headlines.yahoo.co.jp/hl?a=20110531-00000060-impress-inet](http://headlines.yahoo.co.jp/hl?a=20110531-00000060-impress-inet)
 
 [http://www.famitsu.com/news/201105/31044403.html](https://web.archive.org/web/20110603184019/http://www.famitsu.com/news/201105/31044403.html)
 
-下回再见噜！
+下回再见啦！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

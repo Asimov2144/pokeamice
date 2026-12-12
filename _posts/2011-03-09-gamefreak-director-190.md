@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 190
-gf_entry_title: 【活动记录】2011年宝可梦欧美之行
+gf_entry_title: 【活动记录】《宝可梦 黑·白》伦敦与纽约之行照片特辑
 gf_archive: 2011-03
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一分享伦敦与纽约之行的现场照片，记录发售日活动、玩家队伍、试玩会与当地宝可梦氛围。
-gf_translation_title: 【活动记录】2011年宝可梦欧美之行
-gf_translation_summary: 增田顺一分享伦敦与纽约之行的现场照片，记录发售日活动、玩家队伍、试玩会与当地宝可梦氛围。
+summary: 增田顺一返回日本后分享《宝可梦 黑·白》欧美发售期间在伦敦与纽约拍下的现场照片，记录发售活动、玩家长队、签名会与合众地区原型街景。
+gf_translation_title: 【活动记录】《宝可梦 黑·白》伦敦与纽约之行照片特辑
+gf_translation_summary: 增田顺一返回日本后分享《宝可梦 黑·白》欧美发售期间在伦敦与纽约拍下的现场照片，记录发售活动、玩家长队、签名会与合众地区原型街景。
 search: true
 source:
   title: 増田部長のめざめるパワー 第190回
@@ -29,11 +29,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/03/index.html
   source_type: official_blog
 gf_archive_id: masuda-190
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 6
-glossary_missing_targets:
-- 大钳蟹
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -43,6 +42,7 @@ entities:
   organizations:
     - "任天堂"
     - "Game Freak"
+    - "GameStop"
 
 ---
 
@@ -50,15 +50,17 @@ entities:
 
 ## 中文译文
 
-这是伦敦和纽约的照片特辑！
+我已经回到日本了！
+
+这次带来伦敦与纽约的照片特辑！
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190a.jpg" alt="" loading="lazy">
 
-这就是白色地毯！右后方是“S​​ound”俱乐部的入口！
+这就是白毯！右后方是名为“Sound”的俱乐部入口！
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190b.jpg" alt="" loading="lazy">
 
-走路中的我！
+正在走路的我！
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190c.jpg" alt="" loading="lazy">
 
@@ -66,11 +68,11 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190d2.jpg" alt="" loading="lazy">
 
-我说着“谢谢！”大概吧（笑）
+我在说“谢谢！”。大概吧（笑）。
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190e.jpg" alt="" loading="lazy">
 
-正在进行转盘对战！！
+正在进行轮盘对战！！
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190f.jpg" alt="" loading="lazy">
 
@@ -84,7 +86,7 @@ entities:
 
 签名中！！
 
-去纽约
+前往纽约
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190i.jpg" alt="" loading="lazy">
 
@@ -96,11 +98,11 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190k.jpg" alt="" loading="lazy">
 
-和人一对比，就能看出它有多大了吧……真大……
+和人一对比就能看出它有多大了吧……真大……
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190l.jpg" alt="" loading="lazy">
 
-前一天，也就是5日的任天堂世界。大家都排着队呢！！
+发售前一天（5日）的Nintendo World。大家都排着队呢！！
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190m.jpg" alt="" loading="lazy">
 
@@ -112,7 +114,7 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190o.jpg" alt="" loading="lazy">
 
-捷克罗姆、莱希拉姆也来了！！！
+捷克罗姆和雷希拉姆也在！！！
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190p.jpg" alt="" loading="lazy">
 
@@ -132,13 +134,13 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190t.jpg" alt="" loading="lazy">
 
-说到北美，那当然就是 GAME STOP！！
+说到北美，那当然就是GameStop！！
 
 <img src="/assets/images/gamefreak-director/archive/190/ja/190u.jpg" alt="" loading="lazy">
 
 店里还有攻略书。
 
-不知道大家有没有感受到现场的气氛呢！？
+不知道现场的气氛有没有多少传达给大家呢！？
 
 那么，再见。
 

@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 164
-gf_entry_title: 【电影活动】2010年时拉比联动
+gf_entry_title: 【电影活动】电影赠礼时拉比与《宝可梦 黑·白》联动
 gf_archive: 2010-07
 gf_categories:
 - ポケモン
-summary: 增田顺一分享观影和入手索罗亚克模型的经历，并介绍将时拉比带入新作后触发特殊事件、获得索罗亚的方法。
-gf_translation_title: 【电影活动】2010年时拉比联动
-gf_translation_summary: 增田顺一分享观影和入手索罗亚克模型的经历，并介绍将时拉比带入新作后触发特殊事件、获得索罗亚的方法。
+summary: 增田顺一分享电影上映首日观影并入手索罗亚克手办的经历，聊起幻之宝可梦时拉比以自然为主题的设定，并介绍将其带入《宝可梦 黑·白》触发特殊事件获得索罗亚的联动玩法，还顺道探访了宝可梦中心东京。
+gf_translation_title: 【电影活动】电影赠礼时拉比与《宝可梦 黑·白》联动
+gf_translation_summary: 增田顺一分享电影上映首日观影并入手索罗亚克手办的经历，聊起幻之宝可梦时拉比以自然为主题的设定，并介绍将其带入《宝可梦 黑·白》触发特殊事件获得索罗亚的联动玩法，还顺道探访了宝可梦中心东京。
 search: true
 source:
   title: 増田部長のめざめるパワー 第164回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-164
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 4
 glossary_missing_targets: []
 entities:
@@ -51,48 +51,49 @@ entities:
 
 ## 中文译文
 
-今年的电影也上映了！
+7月10日（周六），今年的电影也上映了！
 
-我也在上映当天去看了哦！
+我也在上映首日去看了哦！
 
-还入手了索罗亚克的模型！
+还入手了索罗亚克的手办！
 
-这次在电影院配发的宝可梦是“时拉比”。
+这次在电影院赠送的宝可梦是“时拉比”。
 
-在钻石、珍珠、白金、心金、魂银中的
+在《钻石》《珍珠》《白金》《心金》《魂银》中的
 
 任意一款里都可以领取。
 
-“时拉比”是在金银中登场的、游玩过程中不会出现的幻之宝可梦。
+“时拉比”是在《宝可梦 金·银》中登场、正常游玩过程中不会出现的幻之宝可梦。
 
 “时拉比”是一只以自然为主题的宝可梦，
 
-设定上是只要有美丽的大自然，它就会现身。
+我们将其设定为只要有美妙的大自然，它就会现身。
 
-从影像表现上来说，为了阻止破坏自然而让它登场，应该会更有戏剧性，
+从影像表现来看，或许让它在自然遭到破坏时现身制止会更有戏剧性，
 
-但我不希望大家为了与宝可梦相遇而去破坏自然。
+但一想到要为了遇见宝可梦而去破坏自然，我实在难以接受。
 
-那么，把这只“时拉比”带到《宝可梦 黑／白》中后……
+那么，把这只“时拉比”带到《宝可梦 黑·白》中之后……
 
-特殊事件就会触发，没想到索罗亚会成为伙伴！！！！
+就会触发特殊事件，索罗亚居然会成为你的伙伴！！！！
 
-即使游玩《宝可梦 黑／白》，索罗亚和索罗亚克也不会出现，
+即使正常游玩《宝可梦 黑·白》，索罗亚和索罗亚克也不会出现，
 
 所以请一定要去看电影，领取时拉比哦！
 
-顺带一提，星期天我去了宝可梦中心东京，
+顺带一提，周日我去了宝可梦中心东京，
 
-看看从10日开始发售的皮卡丘世界小物件。
+去看从10日开始发售的“皮卡丘世界”周边商品。
 
 店里到处都是皮卡丘！！
 
-大家都说“超级可爱呀！”现场非常热闹！
+大家纷纷赞叹“超级可爱——！”，现场热闹非凡哦！
 
-下回再见啦！
+Ciao！
+
 [http://www.pokemon.co.jp/gp/pokecen/tokyo/](http://www.pokemon.co.jp/gp/pokecen/tokyo/)
 
-[http://www.pokemon.co.jp/info/2010/06/p100625_01.html](https://web.archive.org/web/20100702205403/http://www.pokemon.co.jp/info/2010/06/p100625_01.html)。
+[http://www.pokemon.co.jp/info/2010/06/p100625_01.html](https://web.archive.org/web/20100702205403/http://www.pokemon.co.jp/info/2010/06/p100625_01.html)
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

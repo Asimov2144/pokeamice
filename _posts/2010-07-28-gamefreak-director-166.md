@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 166
-gf_entry_title: 【开发日记】2010年 比克提尼登场
+gf_entry_title: 【开发日记】《宝可梦 黑·白》幻之宝可梦比克提尼登场
 gf_archive: 2010-07
 gf_categories:
 - ポケモン
-summary: 增田顺一介绍全新的幻之宝可梦比克提尼，以及通过自由船票乘船、在特别事件中与它相遇的方式。
-gf_translation_title: 【开发日记】2010年 比克提尼登场
-gf_translation_summary: 增田顺一介绍全新的幻之宝可梦比克提尼，以及通过自由船票乘船、在特别事件中与它相遇的方式。
+summary: 增田顺一谈起电影院赠送幻之宝可梦的传统，并首次介绍将在《宝可梦 黑·白》发售时赠送的合众图鉴编号000幻之宝可梦“比克提尼”，以及凭“自由船票”乘船触发专属事件与之相遇的方式。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》幻之宝可梦比克提尼登场
+gf_translation_summary: 增田顺一谈起电影院赠送幻之宝可梦的传统，并首次介绍将在《宝可梦 黑·白》发售时赠送的合众图鉴编号000幻之宝可梦“比克提尼”，以及凭“自由船票”乘船触发专属事件与之相遇的方式。
 search: true
 source:
   title: 増田部長のめざめるパワー 第166回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-166
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -39,6 +39,7 @@ entities:
     - "宝可梦 钻石·珍珠"
     - "宝可梦 白金"
     - "宝可梦 心金·魂银"
+    - "宝可梦 黑·白"
   organizations:
     - "Game Freak"
 
@@ -48,41 +49,41 @@ entities:
 
 ## 中文译文
 
-大家看过宝可梦电影吗？
+大家看过宝可梦的电影吗？
 
 带着宝可梦游戏软件※去看宝可梦电影的话，
 
 就能获得幻之宝可梦。
 
-可以在电影院的座位上领取，这可是个划时代的系统。
+坐在电影院的座位上就能领取，这可是一套划时代的系统。
 
-2010年的今年是时拉比。
+2010年的今年送出的是时拉比。
 
-到目前为止，想要获得这样的幻之宝可梦，都只能去电影院。
+到目前为止，能像这样获得幻之宝可梦的途径只有电影院。
 
-不过，我也希望那些不看宝可梦电影的人，
+不过，我也希望不看宝可梦电影的人，
 
-能够感受到获得幻之宝可梦时的感动。
+也能体会到获得幻之宝可梦时的那份感动。
 
-没错，这就是合众图鉴编号000的幻之宝可梦“比克提尼”。
+没错，那就是合众图鉴编号000的幻之宝可梦“比克提尼”。
 
 [http://www.pokemon-sp.jp/series/bw/](https://web.archive.org/web/20100519111512/http://www.pokemon-sp.jp/series/bw/)
 
-而且，并不是只要单纯领取就行。
+而且，并不只是单纯地领取而已。
 
-乘坐“自由船票”登船，就能在特别的专属事件中与比克提尼相遇。
+凭“自由船票”乘船，就能在特别的专属事件中与比克提尼相遇。
 
-（详情请继续期待今后的消息哦。）
+（详情请静候今后的情报哦。）
 
-在游戏软件发售时赠送幻之宝可梦，其实还是第一次尝试。
+借着游戏软件发售之际赠送幻之宝可梦，其实还是首次尝试。
 
-请一定要拿到它！
+请一定要领取哦！
 
-那么，回头见！
+那么，再见！
 
-※能够在电影中领取宝可梦的，是所有可以在 DS 上游玩的宝可梦软件！
+※能在电影院领取宝可梦的，是所有可以在DS上游玩的宝可梦游戏软件！
 
-（钻石・珍珠・白金・心金・魂银）
+（《钻石》《珍珠》《白金》《心金》《魂银》）
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

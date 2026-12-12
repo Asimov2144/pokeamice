@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 163
-gf_entry_title: 【开发日记】2010年黑白发售日公布
+gf_entry_title: 【开发日记】《宝可梦 黑·白》发售日公布
 gf_archive: 2010-06
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦黑·白确定于2010年9月18日发售，增田亲自担任导演，并自信地表示这将是一款前所未有的有趣作品。
-gf_translation_title: 【开发日记】2010年黑白发售日公布
-gf_translation_summary: 宝可梦黑·白确定于2010年9月18日发售，增田亲自担任导演，并自信地表示这将是一款前所未有的有趣作品。
+summary: 《宝可梦 黑·白》确定于2010年9月18日发售，增田顺一表示自己亲自担任本作总监，自信这将是一部老少皆宜、前所未有的有趣作品。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》发售日公布
+gf_translation_summary: 《宝可梦 黑·白》确定于2010年9月18日发售，增田顺一表示自己亲自担任本作总监，自信这将是一部老少皆宜、前所未有的有趣作品。
 search: true
 source:
   title: 増田部長のめざめるパワー 第163回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-163
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -47,27 +47,28 @@ entities:
 
 ## 中文译文
 
-《宝可梦黑·白》的发售日已经确定了！
+《宝可梦 黑·白》的发售日已经确定了！
 
-是２０１０年９月１８日（周六）！
+就在2010年9月18日（周六）！
 
-在２７日（周日）的《宝可梦☆星期天》和２８日（周一）的《Oha Star》中公布了！
+已在27日（周日）的《宝可梦☆星期天》以及28日（周一）的《Oha Suta》中公布！
 
-《Oha Star》还播出了全球首次公开的影像哦！
+《Oha Suta》里还播出了全球首次公开的影像哦！
 
-这次的作品由我担任导演，
+这次的作品由我担任总监，
 
-我可以自夸一句：它最终成为了一款前所未有、非常有趣的游戏（笑）！
+不得不自夸一句，它做成了一款前所未有、非常有趣的作品（笑）！
 
-我想，从小学生到初中生、高中生、大学生，再到大人，都能享受这款游戏。
+我想从小学生到初中生、高中生、大学生，乃至成年人，都能乐在其中。
 
-因为我们改变了以往的制作方式，就是按照这个方向创作的！
+因为我们改变了以往的制作方式，就是奔着这个目标去创作的！
 
 宝可梦，迈向新次元。
 
-请大家期待吧！！
+敬请期待！！
 
-下回再见噜！
+Ciao！
+
 [http://www.pokemon-sp.jp/series/bw/](https://web.archive.org/web/20100519111512/http://www.pokemon-sp.jp/series/bw/)
 
 

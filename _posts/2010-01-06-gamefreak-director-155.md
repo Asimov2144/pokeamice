@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】2010年 GAME FREAK 新年展望
 gf_archive: 2010-01
 gf_categories:
 - 日記
-summary: 增田顺一展望新的一年，表示将挑战新事物、持续创作，并带领 GAME FREAK 怀抱梦想与目标不断前进。
+summary: 增田顺一在2010年新年寄语中表示将挑战新事物、提出更出色的创意，并希望带领 GAME FREAK 作为专业游戏开发团队怀抱梦想与目标不断前行。
 gf_translation_title: 【开发日记】2010年 GAME FREAK 新年展望
-gf_translation_summary: 增田顺一展望新的一年，表示将挑战新事物、持续创作，并带领 GAME FREAK 怀抱梦想与目标不断前进。
+gf_translation_summary: 增田顺一在2010年新年寄语中表示将挑战新事物、提出更出色的创意，并希望带领 GAME FREAK 作为专业游戏开发团队怀抱梦想与目标不断前行。
 search: true
 source:
   title: 増田部長のめざめるパワー 第155回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-155
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -44,27 +44,27 @@ entities:
 
 ## 中文译文
 
-新年快乐，恭喜新春。
+新年快乐，恭贺新禧！
 
 今年也请大家多多关照。
 
-2010年，我会挑战新的事物，
+2010年，我要不断挑战新事物，
 
-拿出比以往更好的创意，
+拿出比以往更加出色的创意，
 
-怀着坚持与热爱，努力投入创作。
+怀着执着与热爱，潜心投入创作。
 
-GAME FREAK 作为创造游戏乐趣的专业团队，
+GAME FREAK 作为创造游玩乐趣的专业团队，
 
-希望成为一个畅谈梦想与希望、树立目标并朝着目标前进，
+希望成为一个畅谈梦想与希望、树立目标并奋力迈进、
 
-始终不断向前的组织。
+始终不断前行的集体。
 
-今后我也会继续努力，还请大家期待。
+今后我们也会继续努力，敬请大家期待。
 
-2010年，GAME FREAK 可要大干一场啦！
+2010年，GAME FREAK 可要大干一场了！
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

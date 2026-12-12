@@ -19,9 +19,9 @@ gf_archive: 2010-07
 gf_categories:
 - ポケモン
 - 日記
-summary: 今年的宝可梦中心焕然一新，我在疲惫时前去恢复体力，还意外发现了工作人员博客网站。
+summary: 盛夏时节，增田顺一前往宝可梦中心东京“恢复体力”，感叹今年店内焕然一新，还意外发现了“宝可梦中心官方 工作人员之声”网站。
 gf_translation_title: 【日记】盛夏探访宝可梦中心
-gf_translation_summary: 今年的宝可梦中心焕然一新，我在疲惫时前去恢复体力，还意外发现了工作人员博客网站。
+gf_translation_summary: 盛夏时节，增田顺一前往宝可梦中心东京“恢复体力”，感叹今年店内焕然一新，还意外发现了“宝可梦中心官方 工作人员之声”网站。
 search: true
 source:
   title: 増田部長のめざめるパワー 第165回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-165
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -47,35 +47,35 @@ entities:
 
 ## 中文译文
 
-大家
+各位，
 
-真是热得要命啊……
+真是热得不行啊……
 
 说到热，就是夏天。
 
 说到夏天，就是宝可梦！！
 
-说到宝可梦，就是恢复体力的地方——宝可梦中心！！！
+说到宝可梦，那就是恢复体力的地方——宝可梦中心！！！
 
-所以，每当累了，我都会去宝可梦中心东京，
+因此，我平时累了都会去宝可梦中心东京
 
-恢复体力的我，
+恢复体力；
 
-今年的宝可梦中心闪闪发亮，让我恢复得特别充分（笑）
+而今年的宝可梦中心闪亮亮的，让我体力大恢复（笑）。
 
-正在查看这些闪闪发亮的地方时，我发现了！
+正当我留意着这闪亮亮的店面时，发现了这个！
 
-「宝可梦中心官方 工作人员之声」
+“宝可梦中心官方 工作人员之声”
 
 [http://voice.pokemon.co.jp/v-zenkoku/](http://voice.pokemon.co.jp/v-zenkoku/)
 
-大家……你们见过这个吗？
+大家……看过这个吗？
 
-不好意思，我也是今天才知道（汗）
+说来惭愧，我今天才知道（汗）。
 
 然后……这个网站上的照片……究竟是在谁家拍的呢……
 
-那么，回头见！
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 183
-gf_entry_title: 【开发日记】宝可梦创下DS软件最快纪录
+gf_entry_title: 【开发日记】《宝可梦》创下 DS 软件史上最快纪录
 gf_archive: 2011-01
 gf_categories:
 - ポケモン
 - 日記
-summary: 宝可梦获得众多玩家喜爱，恰逢生日的增田收到祝福与礼物，并决定在新的一年继续充满活力地前进。
-gf_translation_title: 【开发日记】宝可梦创下DS软件最快纪录
-gf_translation_summary: 宝可梦获得众多玩家喜爱，恰逢生日的增田收到祝福与礼物，并决定在新的一年继续充满活力地前进。
+summary: 增田顺一转发《宝可梦》创下 DS 软件史上最快销量纪录的新闻稿，欣喜这一喜讯恰逢自己生日，感谢玩家、游戏内宝可梦中心、亲友与同事的祝福，并期许新的一岁继续充满活力地前行。
+gf_translation_title: 【开发日记】《宝可梦》创下 DS 软件史上最快纪录
+gf_translation_summary: 增田顺一转发《宝可梦》创下 DS 软件史上最快销量纪录的新闻稿，欣喜这一喜讯恰逢自己生日，感谢玩家、游戏内宝可梦中心、亲友与同事的祝福，并期许新的一岁继续充满活力地前行。
 search: true
 source:
   title: 増田部長のめざめるパワー 第183回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-183
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -45,27 +45,29 @@ entities:
 
 ## 中文译文
 
+DS 软件史上最快纪录！！！！
+
 [http://www.pokemon.co.jp/corporate/press/objects/pdf/poke_110112.pdf](http://www.pokemon.co.jp/corporate/press/objects/pdf/poke_110112.pdf)
 
 哎呀——太开心了！
 
 而且，今天碰巧还是我的生日！
 
-真的很幸福，能有这么多人来玩宝可梦。
+能有这么多人来游玩，我真的感到非常幸福。
 
-早上玩宝可梦时，在宝可梦中心听到“恭喜！”，
+早上玩《宝可梦》时，在宝可梦中心收到了“生日快乐！”的祝福，
 
-朋友和父母也发来“恭喜！”的邮件，
+朋友和父母也发来了“生日快乐！”的邮件，
 
-还收到了工作人员送的礼物……
+还收到了同事们送的礼物……
 
 我真的太幸福了！！
 
-今天公布这份新闻稿，也让我非常开心！！！！
+而且这份新闻稿刚好选在今天发布，也让我开心得不得了！！！！
 
-从现在起的一年里，我也打算继续充满活力地行动、实践下去！
+接下来这一年，我也会继续充满干劲地付诸行动、踏实执行！
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

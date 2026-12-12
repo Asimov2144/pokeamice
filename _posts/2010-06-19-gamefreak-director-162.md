@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 162
-gf_entry_title: 【活动日记】2010年世界爱好者博览会
+gf_entry_title: 【活动日记】2010年次世代世界兴趣博览会
 gf_archive: 2010-06
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一前往次世代世界爱好者博览会，感受宝可梦舞台的热烈气氛，还与等身大的莱希拉姆、捷克罗姆兴奋合影。
-gf_translation_title: 【活动日记】2010年世界爱好者博览会
-gf_translation_summary: 增田顺一前往次世代世界爱好者博览会，感受宝可梦舞台的热烈气氛，还与等身大的莱希拉姆、捷克罗姆兴奋合影。
+summary: 增田顺一前往次世代世界兴趣博览会，感受宝可梦展区舞台的热烈气氛，不仅拿到《宝可梦 黑·白》垫板，还与等身大的雷希拉姆、捷克罗姆兴奋合影。
+gf_translation_title: 【活动日记】2010年次世代世界兴趣博览会
+gf_translation_summary: 增田顺一前往次世代世界兴趣博览会，感受宝可梦展区舞台的热烈气氛，不仅拿到《宝可梦 黑·白》垫板，还与等身大的雷希拉姆、捷克罗姆兴奋合影。
 search: true
 source:
   title: 増田部長のめざめるパワー 第162回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-162
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -41,7 +41,7 @@ entities:
   organizations:
     - "Game Freak"
   events:
-    - "次世代世界爱好者博览会"
+    - "次世代世界兴趣博览会"
 
 ---
 
@@ -49,39 +49,39 @@ entities:
 
 ## 中文译文
 
-在盛夏般的阳光下，我去参加了！
+顶着盛夏般的阳光，我去现场了！
 
-次世代世界爱好者博览会！
+次世代世界兴趣博览会！
 
-也许是因为游戏与爱好者会场和小物件会场分开了，
+或许是因为“游戏与兴趣”会场和“周边商品”会场分开了，
 
-听说来的人比去年少。
+听说来场人数比去年少了一些。
 
-即便如此，会场还是热闹非凡！现场的气氛真是火热！
+即便如此，会场依然热闹非凡！现场气氛真是火热！
 
 宝可梦专区的舞台也一直气氛高涨哦！
 
-还有等身大的莱希拉姆和捷克罗姆，让我一个人兴奋得不得了！
+现场还有等身大的雷希拉姆和捷克罗姆，让我一个人兴奋得不得了！
 
-我还拿到了《宝可梦 黑／白》的垫板！这个也很帅气！
+我还拿到了《宝可梦 黑·白》的垫板！这个也很帅气！
 
-今年电影也好，游戏也好，宝可梦都会大干一场！！
+今年无论是电影还是游戏，宝可梦都要大干一场！！
 
 敬请期待！
 
-那么。
+那么，再见。
 
 <img src="/assets/images/gamefreak-director/archive/162/ja/162a.jpg" alt="" loading="lazy">
 
-这两位在宝可梦里算是相当大的家伙！
+在宝可梦里算是块头相当大的两位！
 
 <img src="/assets/images/gamefreak-director/archive/162/ja/162b.jpg" alt="" loading="lazy">
 
-捷克罗姆和我！真想骑上这家伙啊——！
+捷克罗姆和我！真想骑到这家伙身上啊——！
 
 <img src="/assets/images/gamefreak-director/archive/162/ja/162c.jpg" alt="" loading="lazy">
 
-宝可梦舞台。气氛正热闹着呢！
+宝可梦的舞台。气氛正火热进行中！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

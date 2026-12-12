@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 175
-gf_entry_title: 【资讯】宝可梦书刊与特别节目预告
+gf_entry_title: 【资讯】《宝可梦Pia》发售与《宝可梦☆星期天》特别节目预告
 gf_archive: 2010-09
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦主题书刊正式发售，皮卡丘、制作团队和我都有亮相；9月12日的特别节目还将带来最新消息。
-gf_translation_title: 【资讯】宝可梦书刊与特别节目预告
-gf_translation_summary: 宝可梦主题书刊正式发售，皮卡丘、制作团队和我都有亮相；9月12日的特别节目还将带来最新消息。
+summary: 增田顺一宣布特刊《宝可梦Pia》正式发售，介绍AKB48成员、杉森建等美术团队及本人访谈等收录内容，并预告将于9月12日出演《宝可梦☆星期天》特别节目公开最新情报。
+gf_translation_title: 【资讯】《宝可梦Pia》发售与《宝可梦☆星期天》特别节目预告
+gf_translation_summary: 增田顺一宣布特刊《宝可梦Pia》正式发售，介绍AKB48成员、杉森建等美术团队及本人访谈等收录内容，并预告将于9月12日出演《宝可梦☆星期天》特别节目公开最新情报。
 search: true
 source:
   title: 増田部長のめざめるパワー 第175回
@@ -29,18 +29,19 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-175
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
   people:
+    - "增田顺一"
     - "指原莉乃"
     - "北原里英"
     - "杉森建"
-    - "增田顺一"
   works:
-    - "宝可梦ぴあ"
+    - "宝可梦Pia"
+    - "宝可梦☆星期天"
   organizations:
     - "AKB48"
     - "Game Freak"
@@ -51,35 +52,35 @@ entities:
 
 ## 中文译文
 
-今天，《[宝可梦ぴあ](https://web.archive.org/web/20100829195057/http://piabook.com/shop/contents1/pokemon.aspx)》正式发售啦！！
+今天，《[宝可梦Pia](https://web.archive.org/web/20100829195057/http://piabook.com/shop/contents1/pokemon.aspx)》正式发售了！！
 
-・AKB48的指原小姐和北原小姐都有精彩亮相！
+- AKB48的指原小姐和北原小姐都有精彩登场！
 
-・醒目的黄色皮卡丘封面！
+- 醒目的黄色皮卡丘封面就是标志！
 
-・还附送皮卡丘耳机！
+- 还附赠皮卡丘耳机！
 
-・以杉森为首的美术工作人员也有登场！
+- 以杉森为首的美术工作人员也有登场！
 
-・我也有登场！
+- 我也有登场！
 
-这是一本连宝可梦历史都能了解到的书！做得非常棒！
+这是一本连宝可梦历史也能了解到的书！做得非常精良！
 
-请大家一定要买来看看！！
+还请大家务必买来看看！！
 
-然后呢……
+还有……
 
-后天，也就是9月12日（周日）的《宝可梦☆星期天》里，
+后天，也就是9月12日（周日）播出的《宝可梦☆星期天》，
 
 我也会出演！！
 
-是特别节目！
+这次是特别节目！
 
-应该还会公布最新消息！
+应该还会公开最新情报！
 
-请大家一定要收看！
+大家一定要记得收看！
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

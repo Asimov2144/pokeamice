@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 168
-gf_entry_title: 【开发日记】新作预约与声音挂件
+gf_entry_title: 【开发日记】《宝可梦 黑·白》预约开启与声音挂件
 gf_archive: 2010-07
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田计划首日预约新作，还分享了莱希拉姆与捷克罗姆配色声音挂件，以及宝可梦发烧友俱乐部的相关资讯。
-gf_translation_title: 【开发日记】新作预约与声音挂件
-gf_translation_summary: 增田计划首日预约新作，还分享了莱希拉姆与捷克罗姆配色声音挂件，以及宝可梦发烧友俱乐部的相关资讯。
+summary: 增田顺一计划在预约首日前去宝可梦中心东京预约《宝可梦 黑·白》，还分享了收录恢复音效与叫声的雷希拉姆、捷克罗姆配色声音挂件，以及宝可梦发烧友俱乐部的相关资讯。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》预约开启与声音挂件
+gf_translation_summary: 增田顺一计划在预约首日前去宝可梦中心东京预约《宝可梦 黑·白》，还分享了收录恢复音效与叫声的雷希拉姆、捷克罗姆配色声音挂件，以及宝可梦发烧友俱乐部的相关资讯。
 search: true
 source:
   title: 増田部長のめざめるパワー 第168回
@@ -29,13 +29,15 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-168
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
+  works:
+    - "宝可梦 黑·白"
   organizations:
     - "Game Freak"
     - "宝可梦中心东京"
@@ -47,39 +49,39 @@ entities:
 
 ## 中文译文
 
-终于，明天31日（周六）就开始接受预约了！！
+终于，明天31日（周六）就要开始接受预约了！！
 
 果然还是想在第一天预约，
 
-所以我计划明天去最近经常去的宝可梦中心东京！
+所以我计划明天去最近常去的宝可梦中心东京！
 
 就是这个！
 
 [http://www.pokemon.co.jp/info/2010/07/p100716_01.html?a001=main](https://web.archive.org/web/20100801150407/http://www.pokemon.co.jp/info/2010/07/p100716_01.html?a001=main)
 
-我想要这个！
+我就想要这个！
 
-声音挂件！
+声音挂件（Soundrop）！
 
-将以莱希拉姆配色和捷克罗姆配色登场！
+将以雷希拉姆配色和捷克罗姆配色登场！
 
-没想到里面居然收录了宝可梦中心的恢复音，以及各自的叫声！！
+里面居然收录了宝可梦中心的恢复音效以及它们各自的叫声！！
 
-这个声音挂件，其实我也确认过声音，
+这款声音挂件，其实我也亲自试听确认过音效，
 
-叫声被真实地还原出来了，听起来很帅气哦！
+叫声还原得十分逼真，听起来超级帅气哦！
 
-声音挂件……
+“Soundrop”……
 
-是不是可以理解为 SOUND+DROP（声音的水滴吊坠）呢？
+大概是 SOUND+DROP（声音的水滴吊坠）的意思吧？
 
-这是个让人感到愉快氛围的造词呢！
+真是个充满愉悦氛围的造词呢！
 
-那么！
+那么，再见！
 
-附言：在我也是会员的宝可梦发烧友俱乐部里，还有这样的资讯！
+附言：在我也是会员的宝可梦发烧友俱乐部里，还有这样的情报哦！
 
-[http://www.pokemon.jp/portal/html/bw/index.cfm](https://web.archive.org/web/20100711050540/http://www.pokemon.jp/portal/html/bw/index.cfm)。
+[http://www.pokemon.jp/portal/html/bw/index.cfm](https://web.archive.org/web/20100711050540/http://www.pokemon.jp/portal/html/bw/index.cfm)
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

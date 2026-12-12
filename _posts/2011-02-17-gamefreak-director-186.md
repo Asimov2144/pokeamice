@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 186
-gf_entry_title: 【开发日记】2011年北美媒体采访
+gf_entry_title: 【开发日记】旧金山最后一天与北美媒体采访
 gf_archive: 2011-02
 gf_categories:
 - 日記
-summary: 增田顺一结束北美两天媒体采访，分享各地对3月发售的期待，也记录了旧金山的街景与阴冷天气。
-gf_translation_title: 【开发日记】2011年北美媒体采访
-gf_translation_summary: 增田顺一结束北美两天媒体采访，分享各地对3月发售的期待，也记录了旧金山的街景与阴冷天气。
+summary: 增田顺一结束在旧金山为期两天的北美媒体采访，分享海外媒体对《宝可梦 黑·白》3月发售的期待，也记录了GameStop店内陈设与旧金山街景。
+gf_translation_title: 【开发日记】旧金山最后一天与北美媒体采访
+gf_translation_summary: 增田顺一结束在旧金山为期两天的北美媒体采访，分享海外媒体对《宝可梦 黑·白》3月发售的期待，也记录了GameStop店内陈设与旧金山街景。
 search: true
 source:
   title: 増田部長のめざめるパワー 第186回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-186
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -45,19 +45,19 @@ entities:
 
 ## 中文译文
 
-我在旧金山的最后一天。
+我是身在旧金山的增田，今天是在这里的最后一天。
 
-结束了在北美为期两天的媒体采访。
+在北美为期两天的媒体采访已经结束了。
 
-大约有12家公司吧。
+大概有12家媒体吧。
 
-确实挺辛苦的，不过……
+说实话确实挺辛苦的，不过……
 
 有人用日语和我交谈，也有人说自己喜欢日本，
 
 还有人说自己非常喜欢宝可梦。
 
-大家都非常友好，交流得很愉快。
+大家都非常友善，聊得很开心。
 
 而且最重要的是，大家都很期待3月6日！
 
@@ -67,20 +67,21 @@ entities:
 
 那么，我要回日本了。
 
-下回再见咯！
+Ciao！
+
 <img src="/assets/images/gamefreak-director/archive/186/ja/20110217_01.jpg" alt="" loading="lazy">
 
-GameStop里有巨大的海报、巨大的包装盒，还有黑白气球，现场气氛非常热烈！
+GameStop店里摆着巨幅海报、超大号包装盒，还有黑白气球，气氛相当热烈！
 
-……啊，捷克罗姆被我挡住了（笑）
+……啊，捷克罗姆被我挡住了（笑）。
 
 <img src="/assets/images/gamefreak-director/archive/186/ja/20110217_02.jpg" alt="" loading="lazy">
 
-说到旧金山，就不得不提有轨电车。现在正在转盘上旋转！
+说到旧金山，就不得不提有轨电车。正在转车台上旋转！
 
 <img src="/assets/images/gamefreak-director/archive/186/ja/20110217_03.jpg" alt="" loading="lazy">
 
-从酒店房间看到的景色。除了第一天以外，一直都是这种阴天……而且还很冷！
+从酒店房间望出去的景色。除了第一天之外，一直都是这样阴沉沉的……而且还很冷！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

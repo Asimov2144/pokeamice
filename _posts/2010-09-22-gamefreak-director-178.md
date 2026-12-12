@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 178
-gf_entry_title: 【开发消息】黑白首周销量创纪录
+gf_entry_title: 【开发消息】《宝可梦 黑·白》首周销量创纪录
 gf_archive: 2010-09
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 《宝可梦 黑·白》首周销量达到255万套，创下DS史上最高纪录，预订数量也突破188万套。
-gf_translation_title: 【开发消息】黑白首周销量创纪录
-gf_translation_summary: 《宝可梦 黑·白》首周销量达到255万套，创下DS史上最高纪录，预订数量也突破188万套。
+summary: 增田顺一发文致谢玩家支持，宣布《宝可梦 黑·白》预订量达到188万份、首周销量达255万份，创下任天堂 DS 史上最高首周销量纪录。
+gf_translation_title: 【开发消息】《宝可梦 黑·白》首周销量创纪录
+gf_translation_summary: 增田顺一发文致谢玩家支持，宣布《宝可梦 黑·白》预订量达到188万份、首周销量达255万份，创下任天堂 DS 史上最高首周销量纪录。
 search: true
 source:
   title: 増田部長のめざめるパワー 第178回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-178
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -47,21 +47,21 @@ entities:
 
 ## 中文译文
 
-大家，谢谢你们！！！
+各位，谢谢大家！！！
 
-多亏了大家，
+多亏了大家的支持，
 
 《宝可梦 黑·白》
 
-终于实现了 DS 史上最多的首周销量——255 万套！
+成功创下了 DS 史上最高的首周销量——255万份！
 
-另外，预订数量也达到了 188 万套！
+此外，预订量也达到了188万份！
 
-谢谢大家！！
+真的非常感谢大家！！
 
-希望大家都能慢慢享受这款游戏！
+如果大家能细细品味、尽情游玩，我会非常开心！
 
-下回再见咯！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

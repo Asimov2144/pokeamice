@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 172
-gf_entry_title: 【音乐随笔】2010年宝可梦战斗曲
+gf_entry_title: 【音乐随笔】《宝可梦 黑·白》的战斗曲与乐曲创作
 gf_archive: 2010-08
 gf_categories:
 - ポケモン
 - 音楽
-summary: 增田顺一分享本次宝可梦音乐创作，谈到战斗曲、开场博士画面曲，以及红绿演示音乐的改编。
-gf_translation_title: 【音乐随笔】2010年宝可梦战斗曲
-gf_translation_summary: 增田顺一分享本次宝可梦音乐创作，谈到战斗曲、开场博士画面曲，以及红绿演示音乐的改编。
+summary: 增田顺一分享《宝可梦 黑·白》的音乐创作心得，谈及延续“增田风格”与《宝可梦 红·绿》氛围的战斗曲、久违亲自谱写的开场博士介绍画面乐曲，以及改编自初代的标题演示音乐。
+gf_translation_title: 【音乐随笔】《宝可梦 黑·白》的战斗曲与乐曲创作
+gf_translation_summary: 增田顺一分享《宝可梦 黑·白》的音乐创作心得，谈及延续“增田风格”与《宝可梦 红·绿》氛围的战斗曲、久违亲自谱写的开场博士介绍画面乐曲，以及改编自初代的标题演示音乐。
 search: true
 source:
   title: 増田部長のめざめるパワー 第172回
@@ -29,14 +29,15 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-172
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
   works:
+    - "宝可梦 黑·白"
     - "宝可梦 红·绿"
   organizations:
     - "Game Freak"
@@ -47,31 +48,31 @@ entities:
 
 ## 中文译文
 
-因为我担任导演，创作音乐其实挺辛苦的，
+因为我担任游戏总监，抽空创作音乐确实很辛苦，
 
-不过在宝可梦里，战斗音乐带有很强的“增田风格”，所以这次我也写了。
+不过在《宝可梦》系列里，战斗曲带有很强的“增田风格”，所以这次我也亲自谱写了。
 
-场地、城镇等部分，则是让它们各自拥有不同的特点，
+地图场景和城镇等乐曲，为了赋予它们各自的特色，
 
-请大家用和以往不同的表现方式（不统一感）来创作，
+我请作曲团队采用了与以往不同的表现手法（刻意保留不统一感），
 
-所以战斗音乐嘛，怎么说呢，算是带着一条共通的主线……
+因此战斗曲这边，我反而更希望它能守住一个共通的内核……
 
-可以说是王道风格，也就是很有宝可梦味道的音乐。
+做成了一种可谓王道、很有宝可梦味道的乐曲。
 
-从这个意义上说，我觉得它有红绿的氛围。
+从这个意义上来说，我觉得它带有几分《宝可梦 红·绿》的氛围。
 
-还有，这次我时隔许久又写了开始游戏时的音乐。
+另外，这次我也时隔许久重新谱写了开始游戏时的乐曲。
 
-没错，就是博士讲解宝可梦的那个画面中的音乐。
+没错，就是博士介绍宝可梦的那个画面里的乐曲。
 
-啊，还有标题演示的音乐我也写了。
+啊，还有标题演示画面的音乐也是我写的。
 
-这个是红绿演示音乐的改编版。
+这首是《宝可梦 红·绿》演示音乐的改编版。
 
 辛苦归辛苦……
 
-创作音乐果然还是很开心。
+作曲这件事，果然还是非常开心啊。
 
 那么，再见！
 

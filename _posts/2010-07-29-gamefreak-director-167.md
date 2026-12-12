@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 167
-gf_entry_title: 【开发日记】2010年黑白版的全面革新
+gf_entry_title: 【开发日记】《宝可梦 黑·白》的全面革新
 gf_archive: 2010-07
 gf_categories:
 - ポケモン
-summary: 增田顺一聊到黑白版从角色、剧情到通信方式的全面变化，并自信地称其为自己至今最满意、足以称为最高杰作的作品。
-gf_translation_title: 【开发日记】2010年黑白版的全面革新
-gf_translation_summary: 增田顺一聊到黑白版从角色、剧情到通信方式的全面变化，并自信地称其为自己至今最满意、足以称为最高杰作的作品。
+summary: 增田顺一介绍《宝可梦 黑·白》从宝可梦角色、剧情演出、汉字显示到通信与电脑联动的全面革新，自信地称其为自己至今足以誉为最高杰作的作品，并呼吁大家积极预约。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》的全面革新
+gf_translation_summary: 增田顺一介绍《宝可梦 黑·白》从宝可梦角色、剧情演出、汉字显示到通信与电脑联动的全面革新，自信地称其为自己至今足以誉为最高杰作的作品，并呼吁大家积极预约。
 search: true
 source:
   title: 増田部長のめざめるパワー 第167回
@@ -28,12 +28,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-167
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
-glossary_missing_targets:
-- 大电视
-- 电视机
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -48,49 +46,49 @@ entities:
 
 ## 中文译文
 
-「宝可梦改变了」
+“宝可梦改变了”
 
-「让孩子和大人都能享受的宝可梦，完成！」
+“孩子和大人都能乐在其中的宝可梦，完成”
 
-我想用这样的宣传语来推广它：
+真想用这样的宣传语来推广——
 
-《宝可梦 黑／白》。
+《宝可梦 黑·白》。
 
-发生变化的并不只有宝可梦角色。
+改变的并不只有宝可梦角色。
 
-剧情、演出和地图也都改变了。
+剧情、演出和地图也都焕然一新。
 
-消息也变得可以用汉字显示了。
+游戏文本也支持用汉字显示了。
 
-红外通信、Wi-Fi等通信功能也大幅进化了。
+红外线通信、Wi-Fi等通信功能也大幅进化了。
 
-通过电脑进行交流的方式也会改变。
+借助电脑展开交流的方式也将迎来改变。
 
-总之，我们重新设计了宝可梦的玩法。
+简而言之，我们重新设计了游玩方式。
 
-玩过《黑／白》之后，
+游玩这部《宝可梦 黑·白》时，
 
-我想大家会先觉得：这就是宝可梦吗？随后又会觉得：果然是宝可梦！
+我想大家会先觉得“这还是宝可梦吗？”，随后又会感叹“果然还是宝可梦！”。
 
-还有，我虽然不会夸自己的作品……
+还有，我平时是从不夸赞自己做的游戏的……
 
-但这一次，我觉得它的完成度足以称得上是我的最高杰作。
+但这一次，我认为它的完成度足以称得上是最高杰作。
 
-作为电视游戏，作为RPG，我觉得它真的做得非常好。
+作为一款电子游戏、作为一款RPG，我觉得它真的做得相当出色。
 
-我可能再也创作不出比这更好的作品了……
+我恐怕再也创作不出比这更出色的作品了……
 
-不管是玩过宝可梦的人，
+无论玩过宝可梦的人，
 
-还是从来没有玩过宝可梦的人，
+还是从未玩过宝可梦的人，
 
-后天开始接受预订。
+后天就要开始接受预约了。
 
-请大家务必预订一份来玩玩。
+请大家务必预约一份来玩玩看。
 
 拜托大家了！
 
-那么，回头见！
+那么，再见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

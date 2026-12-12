@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 170
-gf_entry_title: 【开发日记】2010年《黑／白》的新宝可梦
+gf_entry_title: 【开发日记】《宝可梦 黑·白》的新宝可梦
 gf_archive: 2010-08
 gf_categories:
 - ポケモン
-summary: 增田顺一分享《黑／白》全程只出现新宝可梦的设计理念，以及外部试玩者对新鲜感和未知感的积极反馈。
-gf_translation_title: 【开发日记】2010年《黑／白》的新宝可梦
-gf_translation_summary: 增田顺一分享《黑／白》全程只出现新宝可梦的设计理念，以及外部试玩者对新鲜感和未知感的积极反馈。
+summary: 增田顺一分享《宝可梦 黑·白》通关前只出现新宝可梦的设计理念，以及外部试玩者对新鲜感与未知感的积极反馈。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》的新宝可梦
+gf_translation_summary: 增田顺一分享《宝可梦 黑·白》通关前只出现新宝可梦的设计理念，以及外部试玩者对新鲜感与未知感的积极反馈。
 search: true
 source:
   title: 増田部長のめざめるパワー 第170回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-170
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -47,33 +47,33 @@ entities:
 
 ## 中文译文
 
-这次的《黑／白》中，
+在这次的《宝可梦 黑·白》中，
 
-直到结局为止，出现的全都是新宝可梦。
+直到结局为止，登场的全部都是新宝可梦。
 
-只会有新宝可梦跳出来！
+只会有新宝可梦蹦出来！
 
 这是因为我希望孩子和大人都能站在同一起跑线上，
 
-同时也想像红绿那样，带来“这是什么宝可梦？”的乐趣。
+同时也想像《宝可梦 红·绿》当年那样，带来“这是什么宝可梦？”的乐趣。
 
-让公司外部的人试玩时，他们的感受是……
+请公司外部的人试玩时，得到的反馈是……
 
 “果然全都是没见过的宝可梦，感觉很新鲜啊。”
 
 “连宝可梦的属性都不知道，还会因为招式而大吃一惊呢。”
 
-“感觉自己正在游玩一个（就像红绿当年那样）全新的东西。”
+“有种（就像当年玩《红·绿》时一样）在体验一款全新作品的感觉。”
 
-诸如此类……总之，大家的评价都非常好。
+诸如此类……反响都非常不错。
 
-宝可梦的设计是一项非常辛苦的工作，不过……
+设计宝可梦是一项非常辛苦的工作，不过……
 
-我们这边的美术工作人员也说：
+我们公司的美术工作人员也表示：
 
 “只要大家玩得开心，我们就很高兴！”
 
-所以还请大家务必要亲自玩玩看！！
+所以请大家一定要亲自玩玩看！！
 
 那么，再见！
 

@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】2011年洛杉矶E3见闻
 gf_archive: 2011-06
 gf_categories:
 - 日記
-summary: 增田顺一带大家逛洛杉矶E3，分享任天堂新硬件与展会现场，也谈到战争类FPS泛滥带来的创作忧虑。
+summary: 增田顺一记录2011年洛杉矶E3首日见闻，涵盖任天堂发布会公布《宝可梦立体图鉴》与Wii U及各大展台盛况，也表达了对战争类FPS与血腥游戏泛滥、原创玩法稀缺的创作忧虑。
 gf_translation_title: 【开发日记】2011年洛杉矶E3见闻
-gf_translation_summary: 增田顺一带大家逛洛杉矶E3，分享任天堂新硬件与展会现场，也谈到战争类FPS泛滥带来的创作忧虑。
+gf_translation_summary: 增田顺一记录2011年洛杉矶E3首日见闻，涵盖任天堂发布会公布《宝可梦立体图鉴》与Wii U及各大展台盛况，也表达了对战争类FPS与血腥游戏泛滥、原创玩法稀缺的创作忧虑。
 search: true
 source:
   title: 増田部長のめざめるパワー 第198回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-198
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -39,7 +39,7 @@ entities:
     - "雷吉"
     - "宫本茂"
   works:
-    - "宝可梦 立体图鉴"
+    - "宝可梦立体图鉴"
   organizations:
     - "Game Freak"
     - "任天堂"
@@ -55,145 +55,143 @@ entities:
 
 ## 中文译文
 
-从洛杉矶为大家带来最新消息和现场氛围！
+从洛杉矶为大家带来最新消息与现场氛围！
 
-今天，先从任天堂的发布会开始！
+今天，首先从任天堂的发布会开始！
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198a.jpg" alt="" loading="lazy">
 
 地点是诺基亚剧院。
 
-音乐居然是！现场管弦乐队演奏！！太棒了！！！
+音乐居然是管弦乐队现场演奏！！太棒了！！！
 
 岩田先生、雷吉先生、宫本先生分别登台。
 
-宝可梦方面介绍了立体宝可梦图鉴哦！
+宝可梦方面介绍了《宝可梦立体图鉴》哦！
 
-大家也请下载到自己的３DS上吧！！
+大家也一定要下载到自己的3DS上哦！！
 
 然后……
 
-Wii的后继机型Wii U发布了！
+Wii的后继机型Wii U正式发布了！
 
-哎呀～，真是个非常有趣的控制器啊！
+哎呀，真是个非常有意思的控制器啊！
 
-使用这个Wii U控制器的各种操作演示一播出，现场就响起了欢呼声。
+演示这款Wii U控制器各种用法的视频一播出，现场就响起了欢呼声。
 
-而欢呼声最大的一次，是高尔夫游戏演示。
+其中欢呼声最热烈的，是高尔夫游玩的演示。
 
-确实很新颖！又不可思议又有趣！
+确实很新颖！既神奇又有趣！
 
-然后，今天下午开始举办的E3！（下面的照片也是从同一个地方拍的）
+接着，今天下午正式开幕的E3！（下面两张照片是在同一个位置拍的）
 
-右边。西侧。
+右侧。西侧。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198b.jpg" alt="" loading="lazy">
 
-然后是左边。
+然后是左侧。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198c.jpg" alt="" loading="lazy">
 
-不愧是洛杉矶，规模就是不一样！真大啊！！
+不愧是洛杉矶，规模就是不一样！真庞大！！
 
-然后……入口附近居然还有一辆坦克！！！
+然后……入口附近居然停着一辆坦克！！！
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198d.jpg" alt="" loading="lazy">
 
 这辆坦克是用来宣传游戏的……太厉害了……
 
-走进去之后，就看到了E3的横幅。你看，正好是三个E。
+走进馆内，就看到了E3的横幅。你看，正好是三个E吧。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198e.jpg" alt="" loading="lazy">
 
-首先，先去任天堂的展台！
+首先，前往任天堂的展台！
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198f.jpg" alt="" loading="lazy">
 
-里面是这个样子的。
+里面是这个样子。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198g.jpg" alt="" loading="lazy">
 
-我真想近距离看看Wii U！！
+好想近距离看看Wii U啊！！
 
 正这么想着……
 
-一位草莓风的女士正拿着Wii U控制器呢，拿着呢！
+手臂上有草莓纹身的女士正拿着呢，拿着Wii U控制器！
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198h.jpg" alt="" loading="lazy">
 
-这里也有Wii U。可以看到主机嵌在墙里。
+这里也有Wii U。能看到主机嵌在墙里呢。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198i.jpg" alt="" loading="lazy">
 
-去看看其他展台，发现每一家都配合自己的主题，充满个性。
+去看了看其他展台，每一家都紧扣自己的主题，很有个性。
 
-索尼是两层楼。vita到底在哪里！？
+索尼的展台是双层结构。Vita到底在哪里呢！？
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198j.jpg" alt="" loading="lazy">
 
-发着粉色和蓝色光的是……啊，是Move！
+发着粉色和蓝色光芒的是……啊，是Move！
 
-大家都像在家里一样玩着游戏。
+大家就像待在自己家里一样玩着游戏。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198k.jpg" alt="" loading="lazy">
 
-卡普空那边也热闹非凡。
+卡普空的展台也热闹非凡。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198l.jpg" alt="" loading="lazy">
 
-科乐美那边也是。
+科乐美这边也是。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198m.jpg" alt="" loading="lazy">
 
-整体上就是这种感觉（对日本人来说）虽然有点暗，
+就像这样，（对日本人来说）整体灯光偏暗，
 
-但对光与影的运用实在是非常出色。
+但光与影的运用实在非常出色。
 
 <img src="/assets/images/gamefreak-director/archive/198/ja/198n.jpg" alt="" loading="lazy">
 
-哎呀～，今年的E3真是热闹！！
+哎呀，今年的E3气氛真热烈！！
 
-声音也大得惊人，音量特别高！！
+现场的音效音量也大得惊人！！
 
-E3每年都会有些流行趋势，
+E3每年都会有不同的流行风潮，有时体育类作品偏多，
 
-有时体育类作品比较多，
+有时RPG偏多……
 
-有时RPG比较多……
+而今年，战争题材的FPS（第一人称视角动作游戏）大行其道！！
 
-而今年，战争题材的FPS（第一人称视角动作游戏）大流行！！
+血腥类型的作品也很多！！
 
-血腥类型的作品也很多！
-
-到处都是血。疯狂射击，疯狂杀戮。
+到处血迹斑斑。疯狂射击，疯狂杀戮。
 
 太过火了……
 
-就连制作方似乎也已经习以为常，
+就连制作方似乎也习以为常了，
 
-关注点仿佛已经从“杀人”是理所当然的，
+在“杀人”已经司空见惯的基础上，
 
-变成了“要用什么方式杀人？”
+创作重心似乎都转到了“该怎么去杀？”上面。
 
-也许正因为如此，对手不是僵尸，就是外星人。
+或许正因为如此，对手不是僵尸就是外星人。
 
-因为对手很残暴，所以我们也要以暴制暴……
+因为对手极其残暴，所以这边也要针锋相对地反击……
 
-结果变成了一种实在难以形容的野蛮状况。
+结果演变成了一种实在难以言说的野蛮局面。
 
 嗯……
 
-怎么玩是由玩家自己选择，这当然没问题，
+玩什么游戏是玩家的自由，这本身无可厚非，
 
-但作为制作方，还是觉得有点寂寞啊！
+但作为创作者，心里还是觉得有些落寞啊！
 
-因为到处都是相似的作品，
+因为满眼都是大同小异的作品，
 
-充满原创性的新玩法却很少。所以，这次E3让我对此产生了一些危机感。
+富有原创性的新玩法却少之又少。这让我对本届E3多少产生了一点危机感。
 
-明天我还会再去E3，继续多学习一些！
+明天我还会再去E3，再多观摩学习一番！
 
-那就先这样。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

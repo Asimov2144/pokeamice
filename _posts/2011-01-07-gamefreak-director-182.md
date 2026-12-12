@@ -19,9 +19,9 @@ gf_archive: 2011-01
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 1月9日的《宝可梦冲刺！》将播出索罗亚克到访 GAME FREAK 的内容，我还会首次挑战表演，千万不要错过！
+summary: 增田顺一预告1月9日播出的东京电视台综艺节目《宝可梦 Smash！》将呈现索罗亚克造访 GAME FREAK 的内容，他本人不仅会出镜发言，还将首次挑战演技。
 gf_translation_title: 【节目预告】索罗亚克来访 GAME FREAK
-gf_translation_summary: 1月9日的《宝可梦冲刺！》将播出索罗亚克到访 GAME FREAK 的内容，我还会首次挑战表演，千万不要错过！
+gf_translation_summary: 增田顺一预告1月9日播出的东京电视台综艺节目《宝可梦 Smash！》将呈现索罗亚克造访 GAME FREAK 的内容，他本人不仅会出镜发言，还将首次挑战演技。
 search: true
 source:
   title: 増田部長のめざめるパワー 第182回
@@ -29,16 +29,15 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-182
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 4
-glossary_missing_targets:
-- 电视机
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
   works:
-    - "宝可梦冲刺赛"
+    - "宝可梦 Smash"
   organizations:
     - "Game Freak"
     - "东京电视台"
@@ -51,19 +50,19 @@ entities:
 
 索罗亚克来到 GAME FREAK！
 
-1月9日（星期日），《宝可梦冲刺！》（东京电视台系列）的
+1月9日（周日），《宝可梦 Smash！》（东京电视台系列频道）里的
 
-索罗亚克要来 GAME FREAK 了！
+索罗亚克要来到 GAME FREAK 了！
 
 [http://www.tv-tokyo.co.jp/anime/pokemon_smash/](https://web.archive.org/web/20110102150215/http://www.tv-tokyo.co.jp/anime/pokemon_smash/)
 
-当然，我也会说话！
+当然，我也会出镜发言哦！
 
-还会有我的首次表演（笑）！
+还会有我首次挑战演技的桥段（笑）！
 
 千万不要错过！！
 
-下回再见咯！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

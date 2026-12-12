@@ -18,9 +18,9 @@ gf_entry_title: 【旅行日记】2011年洛杉矶之行
 gf_archive: 2011-06
 gf_categories:
 - 日記
-summary: 记录从东京乘车前往洛杉矶参加E3的旅程，初到当地便感受到与日本截然不同的空气、道路与海岸风情。
+summary: 增田顺一记录从东京乘N'EX转机前往洛杉矶参加E3的旅程，初抵当地便在圣莫尼卡海滩与游乐园感受到与日本截然不同的空气、道路与文化风情，并鼓励大家趁年轻多去旅行。
 gf_translation_title: 【旅行日记】2011年洛杉矶之行
-gf_translation_summary: 记录从东京乘车前往洛杉矶参加E3的旅程，初到当地便感受到与日本截然不同的空气、道路与海岸风情。
+gf_translation_summary: 增田顺一记录从东京乘N'EX转机前往洛杉矶参加E3的旅程，初抵当地便在圣莫尼卡海滩与游乐园感受到与日本截然不同的空气、道路与文化风情，并鼓励大家趁年轻多去旅行。
 search: true
 source:
   title: 増田部長のめざめるパワー 第197回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-197
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -46,61 +46,61 @@ entities:
 
 ## 中文译文
 
-6月6日（周一），我乘坐了从东京出发的N’EX！
+6月6日（周一），我乘坐了从东京出发的N'EX（成田特快）！
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197a.jpg" alt="" loading="lazy">
 
-这个车头，近距离看更能感受到它的力量感，对吧。
+看这车头前脸。拉近特写看，更能感受到它的力量感吧。
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197b.jpg" alt="" loading="lazy">
 
-真帅……
+太帅了……
 
-啊，说起来，我为什么要乘坐N’EX呢……
+啊，话说回来，我为什么要坐N'EX呢……
 
 没错，我要去洛杉矶参加在那里举办的E3！
 
-首先，从东京乘坐N’EX到成田，大约需要1小时。
+首先，从东京乘坐N'EX到成田大约1小时。
 
-再从成田机场搭乘傍晚起飞的飞机，飞行时间大约10小时。
+再从成田机场搭乘傍晚起飞的航班，飞行大约10小时。
 
-日本和洛杉矶有16小时（夏令时）的时差……
+日本和洛杉矶之间有16小时的时差（夏令时）……
 
 抵达时是6日（周一）上午11点。
 
-又重新过了一遍6号（笑）
+6号又重新过了一遍（笑）。
 
 走出机场，眼前就是洛杉矶！
 
-空气、湿度、气味，全都完全不同！！
+空气、湿度、气味都截然不同！！
 
-然后，我们坐出租车前往酒店！
+接着，乘出租车前往酒店！
 
-（这张照片是我在出租车上，朝洛杉矶机场方向抓拍的（笑））
+（照片是我坐在出租车上朝洛杉矶机场方向抓拍的，笑）
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197c.jpg" alt="" loading="lazy">
 
 路好宽！而且还免费！！
 
-（不过路面坑坑洼洼的！这里也不下雨，难道不太花钱维修吗？）
+（不过路面坑坑洼洼的！是因为这里也不怎么下雨，所以不太花钱修补吗？）
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197d.jpg" alt="" loading="lazy">
 
-终于到了酒店！总算到了！
+终于抵达酒店！总算到了！
 
-从我房间的窗户看出去！
+从我房间的窗户望出去！
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197e.jpg" alt="" loading="lazy">
 
-虽然困得不行……还是努力去了圣莫尼卡！
+虽然困得要命……还是振作起来去了圣莫尼卡！
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197f.jpg" alt="" loading="lazy">
 
-是大海——！！
+是大海！！
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197g.jpg" alt="" loading="lazy">
 
-是大海——！！海也宽广，天空也宽广！！
+是大海啊！！！大海和天空都好辽阔！！
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197h.jpg" alt="" loading="lazy">
 
@@ -108,29 +108,29 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/197/ja/197i.jpg" alt="" loading="lazy">
 
-那里还有游戏厅呢！
+那里还有游戏厅哦！
 
 摆放的游戏大多是狩猎题材的！！
 
-（摆放的街机和日本有所不同，难道这就是狩猎民族与农耕民族的差别吗？）
+（摆放的街机与日本有所不同，或许这就是狩猎民族与农耕民族的差异吧。）
 
-第一天接下来，我们去了海鲜餐厅。
+第一天随后去了海鲜餐厅。
 
-肚子一填饱……那叫一个困啊……
+肚子一填饱……那叫一个困得不行……
 
-就算像这样简单地比较一下日本和洛杉矶，
+哪怕只是像这样简单对比一下日本和洛杉矶，
 
-也会发现两边完全不一样，对吧。
+就能发现两地截然不同呢。
 
-虽然可以在网上查各种资料、浏览各种图片，
+虽然在互联网上也能查到各种资料、看到各种图片，
 
-但果然，能够实际来到当地，调动听觉、视觉、味觉、触觉和嗅觉这五种感官，
+但果然，能够亲临现场，敏锐地调动听觉、视觉、味觉、触觉、嗅觉这五种感官
 
-去感受当地的空气，或许就是只有亲自来过的人才能享有的特权。
+去细细感受当地的空气，或许正是只有亲自去过的人才能享有的特权。
 
-请大家也一定要趁年轻多去旅行！！
+各位也请一定要趁年轻多去旅行吧！！
 
-下回再见呀！
+下回再见啦！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
