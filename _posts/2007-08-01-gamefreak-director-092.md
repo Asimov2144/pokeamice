@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 92
-gf_entry_title: 【网站更新】2007年 GAME FREAK主页焕新
+gf_entry_title: 【网站更新】2007年 GAME FREAK 主页焕新
 gf_archive: 2007-08
 gf_categories:
 - お知らせ
-summary: GAME FREAK官网全新改版，页面更易浏览，还加入了像素绘制功能，增田专栏也将以全新面貌继续更新。
-gf_translation_title: 【网站更新】2007年 GAME FREAK主页焕新
-gf_translation_summary: GAME FREAK官网全新改版，页面更易浏览，还加入了像素绘制功能，增田专栏也将以全新面貌继续更新。
+summary: GAME FREAK 官网全新改版，页面更加清晰易读，还加入了绘制像素画等讲究的小功能，增田顺一的专栏页面也随之焕然一新。
+gf_translation_title: 【网站更新】2007年 GAME FREAK 主页焕新
+gf_translation_summary: GAME FREAK 官网全新改版，页面更加清晰易读，还加入了绘制像素画等讲究的小功能，增田顺一的专栏页面也随之焕然一新。
 search: true
 source:
   title: 増田部長のめざめるパワー 第92回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-092
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -46,23 +46,23 @@ entities:
 
 终于！！
 
-GAME FREAK 的主页焕新啦！
+GAME FREAK 的主页全新改版啦！
 
-我觉得现在好看得多、也更容易浏览了。
+我觉得现在比以前容易浏览多了。
 
-不仅可以绘制像素点，还是工作人员坚持细节、精心制作出来的，
+比如还加入了画像素画这样的小设计，都是工作人员精益求精、用心做出来的，
 
-所以大家一定一定要把所有页面都看一遍哦！
+大家一定一定要把每一个页面都看一遍哦！
 
-增田专栏的页面也变得很帅气了，
+我的专栏页面也变得很帅气了，
 
-所以我写专栏的节奏，说不定也会有一点变化！？
+所以我写专栏的节奏，说不定也会稍微有点变化！？
 
-今后我们也会继续不断改进，
+今后我们也会不断把网站做得越来越好，
 
-还请大家期待 GAME FREAK 的主页！
+还请大家多多期待 GAME FREAK 的主页！
 
-那么，回头见！
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 65
-gf_entry_title: 【开发日记】2007年钻石珍珠幕后分享
+gf_entry_title: 【开发日记】2007年新年寄语与《宝可梦 钻石·珍珠》幕后预告
 gf_archive: 2007-01
 gf_categories:
 - 日記
-summary: 增田顺一预告将分享钻石与珍珠的幕后话题，并谈到 GAME FREAK 面向游戏开发与行业人才培养的努力。
-gf_translation_title: 【开发日记】2007年钻石珍珠幕后分享
-gf_translation_summary: 增田顺一预告将分享钻石与珍珠的幕后话题，并谈到 GAME FREAK 面向游戏开发与行业人才培养的努力。
+summary: 增田顺一送上2007年新年问候，谈及让 GAME FREAK 成为游戏开发信息传播基地与吸引游戏行业人才的愿景，并预告将在专栏中开始分享《宝可梦 钻石·珍珠》的相关话题。
+gf_translation_title: 【开发日记】2007年新年寄语与《宝可梦 钻石·珍珠》幕后预告
+gf_translation_summary: 增田顺一送上2007年新年问候，谈及让 GAME FREAK 成为游戏开发信息传播基地与吸引游戏行业人才的愿景，并预告将在专栏中开始分享《宝可梦 钻石·珍珠》的相关话题。
 search: true
 source:
   title: 増田部長のめざめるパワー 第65回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-065
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -46,27 +46,27 @@ entities:
 
 ## 中文译文
 
-新年好！
+新年快乐！
 
-今年也请多多关照。
+今年也请大家多多关照。
 
 2007年我也会全力挑战各种各样的事情！
 
 还有，
 
-我希望能让 GAME FREAK 成为传播游戏开发信息的基地，
+我希望 GAME FREAK 能成为游戏开发信息的传播基地，
 
-并努力去做一些能让许多人产生“我想在游戏行业工作！”这种想法的事。
+为了让更多人萌生“我想在游戏行业工作！”的想法，
 
-我是这么想的。
+我想把力气花在这类事情上。我是这么想的。
 
 那么，说回这个专栏……
 
-我想差不多也该开始围绕钻石、珍珠，
+我想差不多也该开始以《宝可梦 钻石·珍珠》为题材，
 
-把各种相关话题写下来了。
+陆续写一写各种各样的相关话题了。
 
-今年也请来看看哦！
+今年也请常来看看哦！
 
 还请多多关照。
 

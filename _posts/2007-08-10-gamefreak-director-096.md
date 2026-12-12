@@ -18,9 +18,9 @@ gf_entry_title: 【活动日记】2007年夏日帕尔城
 gf_archive: 2007-08
 gf_categories:
 - 未分類
-summary: 增田顺一邀请大家参加横滨帕尔城，体验与皮卡丘合影、DP对战和无线通信获取宝可梦的夏日活动。
+summary: 增田顺一邀请大家参加横滨帕尔城夏日活动，一起体验与皮卡丘合影、《宝可梦 钻石·珍珠》对战以及通过无线通信领取宝可梦的乐趣。
 gf_translation_title: 【活动日记】2007年夏日帕尔城
-gf_translation_summary: 增田顺一邀请大家参加横滨帕尔城，体验与皮卡丘合影、DP对战和无线通信获取宝可梦的夏日活动。
+gf_translation_summary: 增田顺一邀请大家参加横滨帕尔城夏日活动，一起体验与皮卡丘合影、《宝可梦 钻石·珍珠》对战以及通过无线通信领取宝可梦的乐趣。
 search: true
 source:
   title: 増田部長のめざめるパワー 第96回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-096
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -49,29 +49,29 @@ entities:
 
 ## 中文译文
 
-明天开始放暑假！
+明天起就要放暑假啦！
 
 大家，暑假过得开心吗！？
 
-一起玩、一起学习，开开心心地度过吧！
+尽情玩耍、好好学习，开开心心地度过吧！
 
-我计划在8月17日去横滨的帕尔城！
+我打算8月17日去横滨的帕尔城！
 
-我也去了幕张会场，没想到人那么多，真是太激动了！
+之前我也去了幕张会场，人多得让我激动不已！
 
-所以，这次在横滨我也要好好享受一番！
+所以，这次在横滨我也要好好玩个痛快！
 
-大家也可以和皮卡丘合影、进行DP对战，
+大家也可以和皮卡丘合影、进行《宝可梦 钻石·珍珠》对战，
 
-还可以通过无线通信获得宝可梦，等等……
+还能通过无线通信获取宝可梦，等等……
 
-帕尔城真是充满欢乐！一定要来哦！
+充满欢乐的帕尔城！大家一定要来哦！
 
 今年的夏天，只有今年才有！
 
-让我们一起开心地度过吧！
+让我们尽情享受吧！
 
-下回再见啦！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

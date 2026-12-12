@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2005/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-051
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -48,25 +48,25 @@ entities:
 
 就是把“有趣”“快乐”“舒服”等感受，
 
-转换成数字，并记录（编写成程序）的过程。
+转化为数字并记录（编写成程序）的过程。
 
-然后，玩家（用户）将那些以数字形式记录下来的感受重新体验出来，
+然后，经由玩家（用户）将这些以数字形式记录下来的感受重新“播放”出来，
 
-游戏才会作为游戏、感受才会作为感受，呈现出来。
+游戏才会作为游戏、感受才会作为感受呈现出来。
 
 游戏设计师的工作，就是把感受数字化。
 
-所以，无论是感受，还是数字技术，都需要学习，
+因此，无论是感性层面还是数字技术，都需要学习，
 
-还必须把感受整理成理由之类的东西，传达给别人。
+也必须通过阐明理由等方式，将感受传达给别人。
 
-另外，也需要思考：玩家会以什么样的形式将其重新体验出来？
+此外，还需要思考：玩家会以怎样的形式将其重新“播放”出来？
 
-这样想的话，可能听起来有些难，
+这样一想，听起来或许有些困难，
 
 但实际上，创作游戏是一件快乐的事。
 
-毕竟，这是从零开始创造出某种东西，并让人感到快乐的工作。
+最重要的是，它能从零开始创造出事物，带给人们快乐。
 
 那么，再见。
 

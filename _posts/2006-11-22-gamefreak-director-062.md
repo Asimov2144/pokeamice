@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】中川翔子探访 GAME FREAK
 gf_archive: 2006-11
 gf_categories:
 - 日記
-summary: 增田记录中川翔子到访 GAME FREAK，参与《宝可梦☆星期天》采访，并分享电视拍摄和博客持续更新的感想。
+summary: 增田记录中川翔子为《宝可梦☆星期天》到访 GAME FREAK 采访拍摄，并分享电视录影与坚持更新博客的感想。
 gf_translation_title: 【开发日记】中川翔子探访 GAME FREAK
-gf_translation_summary: 增田记录中川翔子到访 GAME FREAK，参与《宝可梦☆星期天》采访，并分享电视拍摄和博客持续更新的感想。
+gf_translation_summary: 增田记录中川翔子为《宝可梦☆星期天》到访 GAME FREAK 采访拍摄，并分享电视录影与坚持更新博客的感想。
 search: true
 source:
   title: 増田部長のめざめるパワー 第62回
@@ -28,12 +28,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2006/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-062
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
-glossary_missing_targets:
-- 大电视
-- 电视机
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -53,33 +51,35 @@ entities:
 
 没错。
 
-是来接受《宝可梦☆星期天》采访的。
+是为了《宝可梦☆星期天》来采访拍摄的。
 
 在12月17日播出的节目中，
 
-会有 GAME FREAK 公司内部以及我的镜头，
+会有 GAME FREAK 公司内部以及我增田出镜，
 
 如果方便的话，请一定要看看！
 
-不，应该说，请务必一定要看看哦！
+不对，应该说，请务必一定要看哦！
 
-电视节目的拍摄，我总是不太清楚视线该往哪里放……
+电视节目的拍摄，我总是不太清楚视线该往哪里看……
 
-真想看看最后会拍成什么样。
+最后会拍成什么样，真让人期待啊。
 
-顺便一提，我还被刊登在那篇有名的[「しょこたんぶろぐ」](https://web.archive.org/web/20070210203747/http://yaplog.jp/strawberry2/)里了哦。
+顺便一提，有名的[“Shokotan 博客”](https://web.archive.org/web/20070210203747/http://yaplog.jp/strawberry2/)里
+
+也刊登了我的消息哦。
 
 [http://yaplog.jp/strawberry2/archive/10511](https://web.archive.org/web/20070212180401/http://yaplog.jp/strawberry2/archive/10511)
 
-不过，能像这样持续更新，真是了不起的才能呢。
+话说回来，能像这样高频率持续更新，真是了不起的才能呢。
 
-我真的很想好好学习。
+我真的很想好好向她学习。
 
 果然，诀窍就是……
 
-“想到什么，就该在想到的时候写下来”
+“想到什么，就该趁想到的时候立刻写下来”
 
-我想就是这么回事吧。
+大概就是这么一回事吧。
 
 哎呀——真厉害。
 

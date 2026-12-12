@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】39岁生日仍要全力前进
 gf_archive: 2007-01
 gf_categories:
 - 日記
-summary: 增田顺一迎来39岁生日，回顾自己参与制作的作品数量与漫长开发期，并表示今后也要不设限地挑战新鲜有趣的事情。
+summary: 增田顺一迎来39岁生日，感慨自己参与制作的作品数量与漫长开发周期，并表示今后也要不给自己设限，全力挑战新鲜有趣的事物。
 gf_translation_title: 【开发日记】39岁生日仍要全力前进
-gf_translation_summary: 增田顺一迎来39岁生日，回顾自己参与制作的作品数量与漫长开发期，并表示今后也要不设限地挑战新鲜有趣的事情。
+gf_translation_summary: 增田顺一迎来39岁生日，感慨自己参与制作的作品数量与漫长开发周期，并表示今后也要不给自己设限，全力挑战新鲜有趣的事物。
 search: true
 source:
   title: 増田部長のめざめるパワー 第66回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-066
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -48,35 +48,35 @@ entities:
 
 今天是我的生日。没想到已经39岁了！
 
-真让人吃惊啊。连我自己都觉得。
+真是让人吃惊啊，连我自己都吓了一跳。
 
-我到现在还在想，自己得再成熟一点才行啊，得沉稳一点啊，得好好学习啊，
+自己得再成熟一点才行啊、得沉稳一点啊、得好好学习啊，
 
-就是这样。
+这些念头我到现在都还时常冒出来呢。
 
-因为连自己最不了解的，都是自己啊，
+毕竟人最捉摸不透的，恰恰就是自己嘛，
 
-所以我不会亲手给自己踩下刹车，
+所以我不打算自己给自己踩刹车，
 
 今后也会继续把引擎开到最大，全力以赴！
 
-对了……
+话说回来……
 
-一直这样制作游戏，我总觉得年龄和作品数量好像不太相称。
+像这样一直做游戏，我总觉得自己的年龄和作品数量好像不太相称。
 
 作品数量意外地少啊！
 
-不过，也正因为如此，我对每一部作品的感情都更深，只是制作周期确实比较长吧。
+不过，也正因如此，我对每一部作品倾注的感情都格外深厚……大概是因为制作周期太长了吧。
 
-不过，我也想跨过这些，去尝试一些全新的、有趣的事情！
+不过，我也想跨过这道坎，去尝试些全新又有趣的事情！
 
-好了，我还会继续大闹一番的！
+好啦，我还要继续大闹一番呢！
 
-※明天13日（周六）发售的月刊《King》杂志上，会刊登我和GF员工的内容。
+※明天13日（周六）发售的月刊杂志《King》上，刊登了我增田和 GF 员工的报道哦！
 
-　请一定买来读一读哦。
+请一定要买来读一读哦。
 
-那么，回头见！
+那么，回见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

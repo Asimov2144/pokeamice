@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 63
-gf_entry_title: 【开发日记】西雅图与北美版钻石珍珠
+gf_entry_title: 【开发日记】西雅图与北美版《宝可梦 钻石·珍珠》
 gf_archive: 2006-12
 gf_categories:
 - 日記
-summary: 增田记录西雅图本地化工作：严寒与时差虽让人辛苦，但北美版钻石·珍珠逐渐接近完成，全球贸易站也令人期待。
-gf_translation_title: 【开发日记】西雅图与北美版钻石珍珠
-gf_translation_summary: 增田记录西雅图本地化工作：严寒与时差虽让人辛苦，但北美版钻石·珍珠逐渐接近完成，全球贸易站也令人期待。
+summary: 增田顺一记录赴西雅图推进本地化工作的经历：严寒与时差虽令人辛苦，但北美版《宝可梦 钻石·珍珠》正逐步接近完成，通过全球贸易站与北美玩家交换宝可梦也令人倍加期待。
+gf_translation_title: 【开发日记】西雅图与北美版《宝可梦 钻石·珍珠》
+gf_translation_summary: 增田顺一记录赴西雅图推进本地化工作的经历：严寒与时差虽令人辛苦，但北美版《宝可梦 钻石·珍珠》正逐步接近完成，通过全球贸易站与北美玩家交换宝可梦也令人倍加期待。
 search: true
 source:
   title: 増田部長のめざめるパワー 第63回
@@ -28,11 +28,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2006/12/index.html
   source_type: official_blog
 gf_archive_id: masuda-063
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
-glossary_missing_targets:
-- 负电
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -47,35 +46,37 @@ entities:
 
 ## 中文译文
 
-从11月29日到12月2日，我按照“两晚四天！”的日程去了西雅图。
+11月29日至12月2日，我按照“两晚四天！”的日程，
 
-这次是为了进行本地化（转换成其他语言）的工作，不过……
+去了一趟西雅图。
 
-哎呀，那天的西雅图真是冷，真冷……
+这次是为了本地化（转换成其他语言）的工作，不过……
 
-而且听说那里很少下雪，偏偏我到达那天下雪了！
+哎呀——那天的西雅图真是冷啊，太冷了……
 
-这就更冷得不得了……
+而且听说那里平时难得下雪，偏偏我抵达那天还下起了雪！
 
-据说最低气温是零下8度！
+那就更冷得受不了了……
 
-哎呀，我也算是穿得够厚了，可还是冷得够呛……
+听说最低气温低至零下8度！
 
-在西雅图的工作受时差影响，感觉相当辛苦，
+哎呀——我也算穿得够厚了，可还是冻得够呛……
 
-不过虽然时间很短，我们还是完成了成果丰硕、非常棒的工作。
+在西雅图的工作受时差影响，确实让人觉得相当辛苦，
 
-在北美和日本顶尖工作人员的努力下，北美版《钻石·珍珠》正逐渐接近完成！
+但尽管时间短暂，我们还是完成了收获颇丰、非常出色的工作。
 
-成品应该会超越以往的宝可梦系列！真是非常期待啊。
+在北美和日本顶尖开发团队的努力下，北美版《宝可梦 钻石·珍珠》正一步步接近完成！
 
-虽然距离发售还有一段时间，不过终极交换——全球贸易站！
+成品一定会超越以往的宝可梦系列！真是非常值得期待呢。
 
-和北美地区的人交换！
+虽然距离发售还有一点时间，但终极交换——全球贸易站！
+
+和北美地区的朋友交换！
 
 我现在就已经非常期待了！！
 
-那么，拜拜！
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

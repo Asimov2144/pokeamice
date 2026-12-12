@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】GTS宝可梦交换突破千万
 gf_archive: 2007-06
 gf_categories:
 - ポケモン
-summary: 全球贸易站的宝可梦交换数量突破一千万，作者感谢玩家，并分享欧洲发售后新增语言支持的消息。
+summary: 全球贸易站（GTS）的宝可梦交换数量突破一千万只，增田顺一向玩家们致谢，并预告欧洲版发售后将新增四种语言支持。
 gf_translation_title: 【开发日记】GTS宝可梦交换突破千万
-gf_translation_summary: 全球贸易站的宝可梦交换数量突破一千万，作者感谢玩家，并分享欧洲发售后新增语言支持的消息。
+gf_translation_summary: 全球贸易站（GTS）的宝可梦交换数量突破一千万只，增田顺一向玩家们致谢，并预告欧洲版发售后将新增四种语言支持。
 search: true
 source:
   title: 増田部長のめざめるパワー 第88回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-088
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -52,19 +52,19 @@ entities:
 
 宝可梦交换数量突破了1000万只！！
 
-好开心！！
+真开心！！
 
-这是一个超出我想象的数字。
+这真是个超出想象的数字。
 
-听说尤其是北美的玩家，Wi-Fi连接率很高。真是太感谢了！
+听说北美地区的玩家 Wi-Fi 连接率尤其高。真是太感谢了！
 
 7月27日也将在欧洲发售。
 
-这样一来，支持的语言就会再增加4种，变成意大利语、法语、西班牙语和德语。
+这样一来，支持的语言就又增加了意大利语、法语、西班牙语、德语这4种。
 
-大家也请试着让宝可梦带上邮件，进行交换吧！
+大家也请试着让宝可梦携带邮件来交换吧！
 
-那么，回见！
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
