@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年招聘与求职故事
+title: 【工作日志】2010年招聘与员工求职故事
 date: '2010-02-05'
 permalink: /gamefreak-staff/entry-168/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: さとう
   zh: 佐藤
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer26-d03ced.jpg
-gf_entry_title: 【工作日志】2010年招聘与求职故事
+gf_entry_title: 【工作日志】2010年招聘与员工求职故事
 gf_original_title: それぞれの就職活動
-gf_translation_title: 【工作日志】2010年招聘与求职故事
+gf_translation_title: 【工作日志】2010年招聘与员工求职故事
 translation_available: true
-summary: GAME FREAK启动2011年度应届招聘，并预告员工分享各自求职时的想法、经历与辛苦。
-translation_status: openai-machine-translated
+summary: 招聘负责人佐藤宣布 GAME FREAK 正式开启2011年度应届毕业生招聘报名，并预告将在本博客连载员工们分享求职经历与心路历程的系列文章。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · それぞれの就職活動
@@ -48,27 +48,30 @@ entities:
     - "佐藤"
   organizations:
     - "Game Freak"
+    - "Rikunabi"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好！我是负责招聘的さとう（佐藤）。
+大家好！我是负责招聘的さとう（佐藤）。
 
-最近在街上也越来越常能看到穿着西装的学生了呢？<br>
+最近在街上也越来越常看到穿着正装的学生了呢。<br>
 
-说起来，GAME FREAK目前也正在接受2011年度应届毕业生招聘报名！
+那么，GAME FREAK 的2011年度应届毕业生招聘目前也正在接受报名中！
 
-首先，请通过[Rikunabi](http://job.rikunabi.com/2011/company/top/r189900076/)报名。
+首先，请通过 [Rikunabi](http://job.rikunabi.com/2011/company/top/r189900076/) 报名。
 
-今年又会遇到怎样的各位呢……我从现在开始就非常期待了。
+今年又会与怎样的应聘者相遇呢……我从现在开始就满怀期待了。
 
-接下来，我们计划请GAME FREAK的员工们，讲讲自己求职时的故事。<br>
+接下来，我们打算在本博客上请 GAME FREAK 的员工们，<br>
 
-比如当时在想些什么、经历过哪些辛苦之类的。<br>
+聊一聊他们当年求职时的经历。<br>
+
+比如当时怀着怎样的想法、遇到过哪些辛苦，等等。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/168/sato_100205-11d662bb.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/168/sato_100205-11d662bb.jpg" alt="公司介绍宣传册" loading="lazy"></a></figure>
 
-正在求职的朋友们，请记得来看看哦。
+正在求职的朋友们，请务必关注哦。
 
 <br>
 </div>

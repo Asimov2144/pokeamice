@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年忘年会欢乐实录
+title: 【工作日志】2009年 GAME FREAK 忘年会
 date: '2009-12-25'
 permalink: /gamefreak-staff/entry-161/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】2009年忘年会欢乐实录
+gf_entry_title: 【工作日志】2009年 GAME FREAK 忘年会
 gf_original_title: 2009年ゲームフリーク忘年会
-gf_translation_title: 【工作日志】2009年忘年会欢乐实录
+gf_translation_title: 【工作日志】2009年 GAME FREAK 忘年会
 translation_available: true
-summary: 记录 GAME FREAK 2009 年忘年会：赌场对抗赛、香槟庆祝与奇趣问答，现场热闹又欢乐。
-translation_status: openai-machine-translated
+summary: 蟹子记录2009年 GAME FREAK 忘年会盛况，包括活动委员会主办的团队赌场对抗赛、总监森本茂树为庆祝《宝可梦 心金·魂银》发售开启香槟，以及妙趣横生的奇趣问答大会。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 2009年ゲームフリーク忘年会
@@ -45,36 +45,38 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
+    - "蟹子"
     - "森本茂树"
+    - "纳吉"
   works:
     - "宝可梦 心金·魂银"
   organizations:
     - "Game Freak"
   events:
-    - "忘年会"
+    - "GAME FREAK 忘年会"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是负责 Web 开发的カニ子（蟹子）。<br>
+大家好，我是负责 Web 开发的カニ子（蟹子）。<br>
 
-正值忘年会、新年会以及各种聚会接连不断的季节，<br>
+眼下正值忘年会、新年会等各种聚会接连不断的季节，<br>
 
-希望大家能找个机会吃吃螃蟹。
+还请大家务必抽空吃顿螃蟹。
 
 GAME FREAK 前些日子也举办了一年一度的忘年会。<br>
 
-由活动委员会主办的团队对抗赌场大会！
+活动内容是由活动委员会主办的团队对抗赌场大会！
 
-上半场，大家以各自的10枚代币为本金，<br>
+上半场，大家各自以10枚代币为本金，<br>
 
 挑战二十一点、百家乐、扑克、<br>
 
-记忆配对、骰子和叠叠乐这6种游戏。
+记忆翻牌、骰子和叠叠乐这6种游戏。
 
-活动委员会的成员们担任荷官，<br>
+活动委员会的成员担任荷官，<br>
 
-可他们一个个都是相当难对付的高手，才不会轻易让我们赢呢！
+可他们个个都是颇难对付的狠角色，才不会轻易让我们赢呢！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/161/kani091225_01-541f6cde.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/161/kani091225_01-541f6cde.jpg" alt="ジェンガ" loading="lazy"></a></figure><br>
 
@@ -84,59 +86,59 @@ GAME FREAK 前些日子也举办了一年一度的忘年会。<br>
 
 到底该押在哪里好呢？真让人纠结！
 
-上半场最值得瞄准的是记忆配对，<br>
+上半场最值得瞄准的是记忆翻牌，<br>
 
-只要支付1枚代币作为参加费，之后就能按拿到的配对数量，每对获得1枚代币，<br>
+只要花1枚代币付参加费，之后每翻出一对就能赢回1枚代币，<br>
 
-这是一个只要配对成功1组就不会亏的机制，<br>
+原本是个只要配对成功1组就稳赚不赔的规则，<br>
 
-结果记忆力自称很好的工作人员们聚到一起，把我们折腾得够呛。<br>
+结果引来一群对记忆力引以为傲的同事，把我们虐得够呛。<br>
 
-程序员的记忆力都很好吗？<br>
+程序员的记忆力都这么好吗？<br>
 
-总之，我觉得记忆配对这游戏好像是程序员比较强。是我的错觉吗？
+总之，总觉得记忆翻牌这游戏好像特别适合程序员。是我的错觉吗？
 
-上半场结束后，就进入团队对抗问答大会。<br>
+上半场结束后，便进入团队对抗问答大会。<br>
 
 不过在那之前……<br>
 
-为了庆祝《宝可梦 心金／魂银》<br>
+庆祝《宝可梦 心金·魂银》<br>
 
-发售时收到的香槟，由总监もりもと（森本）来开瓶！
+发售时获赠的香槟，要由总监もりもと（森本）来开瓶！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/161/kani091225_03-55102fa4.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/161/kani091225_03-55102fa4.jpg" alt="もりもと" loading="lazy"></a></figure><br>
 
-香槟气势十足地喷涌而出，现场顿时沸腾起来。<br>
+香槟气势十足地喷涌而出，全场顿时欢声沸腾。<br>
 
-我也喝了一口，真是非常好喝的香槟。
+我也尝了一口，真是格外好喝的香槟。
 
 下半场是问答大会，题目个个稀奇古怪又十分刁钻！<br>
 
-当时出现了这样一道题，大家也请试着想想看答案。<br>
+现场出了这样一道题，各位读者也请试着想想答案吧。<br>
 
-一道选择题：拥有26层的胡萝卜塔，高度最接近下面哪一项？
+这是一道选择题：拥有26层的胡萝卜塔，高度最接近以下哪一项？
 
-A）27只雷吉奇卡斯的身高<br>
+A) 27只雷吉奇卡斯的身高<br>
 
-B）1.5座胡夫金字塔的高度<br>
+B) 1.5座胡夫金字塔的高度<br>
 
-C）3只哥斯拉的身高<br>
+C) 3头哥斯拉的身高<br>
 
-D）活动委员会成员なぎー（纳吉）的身高×70人
+D) 活动委员会成员なぎー（纳吉）的身高×70人
 
-大家在30秒以内想出正确答案了吗？
+大家在30秒以内算出正确答案了吗？
 
-我们所在的团队认为答案大概是A，<br>
+我们团队猜正确答案大概是 A，<br>
 
-但其实正确答案是D！听说只要好好算一算就能知道。<br>
+其实正确答案是 D！听说只要认真算一算就能得出答案。<br>
 
-我们喝醉了，凭着气势选了答案，结果答错了！
+我们喝醉了凭着气势一通乱选，结果答错了！
 
-就这样，我们所在的团队输得一败涂地，<br>
+就这样，我们团队输得一败涂地，<br>
 
-不过这是一场非常热闹、十分适合用来忘却这一年烦恼的愉快忘年会。<br>
+但这依然是一场气氛热烈、名副其实能让人忘却一年辛劳的欢乐忘年会。<br>
 
-活动委员会的工作人员们，辛苦了！
+活动委员会的各位工作人员，辛苦啦！
 
 <br>
 </div>

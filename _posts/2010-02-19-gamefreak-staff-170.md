@@ -35,8 +35,8 @@ gf_entry_title: 【工作日志】2010年和服的魅力
 gf_original_title: お着物のススメ
 gf_translation_title: 【工作日志】2010年和服的魅力
 translation_available: true
-summary: GAME FREAK招聘负责人分享对和服的喜爱，聊到穿搭变化、代代相传与经得起时间考验的好手艺。
-translation_status: openai-machine-translated
+summary: 招聘负责人佐藤分享自己对和服的热爱，介绍和服配饰穿搭的多样变化，并从代代相传的百年和服出发，感慨扎实做好每一份工作的长久价值。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · お着物のススメ
@@ -46,75 +46,77 @@ source:
 entities:
   people:
     - "佐藤"
+    - "哥哥"
+    - "拉彭"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好！<br>
+大家好！<br>
 
 我是负责招聘的さとう（佐藤）。
 
-GAME FREAK 里有把收集红白机游戏软件当成生命的[おにいさん（哥哥）](http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%81%8A%E3%81%に%E3%81%84%E3%81%95%E3%82%93)呀，<br>
+GAME FREAK 里有把收集红白机游戏卡带视为生命的[おにいさん（哥哥）](https://web.archive.org/web/20101019053908/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%81%8A%E3%81%AB%E3%81%84%E3%81%95%E3%82%93)，<br>
 
-也有喜欢少女漫画的[ラッペン（拉彭）](https://web.archive.org/web/20101019053759/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%83%A9%E3%83%83%E3%83%9A%E3%83%B3)呀，公司里有很多兴趣各异的员工，<br>
+也有钟爱少女漫画的[ラッペン（拉彭）](https://web.archive.org/web/20101019053759/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%83%A9%E3%83%83%E3%83%9A%E3%83%B3)，公司里聚集了许多兴趣各异的员工，<br>
 
-我さとう当然也有自己的兴趣。
+我さとう自然也有自己的爱好。
 
 那就是……和服。
 
-我不是专业人士，<br>
+因为并非行家，<br>
 
-所以要谈和服，总觉得有点不好意思。<br>
+要开口谈论和服，多少还是有些不好意思。<br>
 
-不过，自从学生时代学会穿和服以来，光是普通和服已经无法满足我，<br>
+不过，自从学生时代学会和服穿法以来，光穿普通和服已经无法满足我，<br>
 
-还大胆挑战过舞妓的穿法和十二单，<br>
+甚至还大胆挑战过舞妓装束和十二单，<br>
 
-总之就是喜欢和服喜欢到这种程度。
+对和服的喜爱大概就是到了这种程度。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/170/sato100219_01-95fdb79c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/170/sato100219_01-95fdb79c.jpg" alt="着物その1" loading="lazy"></a></figure><br>
 
-我稍微摆出来给大家看看。
+试着稍微摆了一些出来。
 
-和服可以通过腰带、半襟、足袋等和服周边的小物件，<br>
+和服可以通过腰带、半襟、足袋等配套小物，<br>
 
-享受无数种不同的搭配。
+玩出数不清的搭配变化。
 
-而且，有些穿洋装时会稍微敬而远之的颜色和花纹，<br>
+而且，有些穿洋装时会让人望而却步的颜色和花纹，<br>
 
-穿在和服上却可以很自然地驾驭，真是不可思议。
+换成和服却能毫无违和感地轻松驾驭，真是奇妙。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/170/sato100219_02-74a563c7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/170/sato100219_02-74a563c7.jpg" alt="着物その2" loading="lazy"></a></figure><br>
 
-穿洋装时会敬而远之的花纹。
+穿洋装时会让人望而却步的花纹。
 
-参加婚礼、看戏，或是出席正式受邀的场合时，<br>
+无论是参加婚礼、观剧，还是出席正式受邀的场合，<br>
 
-只要穿着和服，基本上都不会有问题。<br>
+只要穿着和服，基本都不会失礼。<br>
 
-……当然，麻烦的地方就是去买东西时，突然想试穿洋装，<br>
+……唯一麻烦的，大概就是逛街时突然想试穿洋装，<br>
 
-还有就是酷暑的日子了。
+以及酷暑难耐的日子吧。
 
-顺便一提，我拥有的和服里，有些据说是祖母，<br>
+顺便一提，我收藏的和服里，有的据说是祖母，<br>
 
-或者祖母的祖母穿过的。<br>
+甚至是祖母的祖母那个年代流传下来穿过的。<br>
 
-这么说来，大概有一百年了吧？
+这么算来，大概已有百年历史了吧？
 
-历经一百年依然有人喜爱，和服真是了不起啊。<br>
+历经百年依然被人珍爱，和服真是了不起啊。<br>
 
-当初定做这些和服时，制作布料的人也好，<br>
+当初定做这件和服时，无论是织布的匠人还是缝制的裁缝，<br>
 
-裁缝的人也好，是否曾经干劲十足地想着“让它一百年后也有人穿吧！”呢，就不得而知了。<br>
+是否曾豪情满怀地想着“要让它百年后依然有人穿！”……这就不得而知了。<br>
 
-也许那不过是他们每天的工作之一。<br>
+或许那不过是他们日复一日的寻常工作之一。<br>
 
-不过，只要踏踏实实、确确实实地做好一件“好工作”，<br>
+不过，只要踏踏实实、精益求精地做好一份“好工作”，<br>
 
-即使不是有意为之，也会留存于后世吧？我一边抚摸着和服，一边这样想道。
+即便并非刻意为之，也终会留存于后世吧——我一边轻抚着和服，一边这样想道。
 
 <br>
 </div>

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年电玩通奖与卡斯特拉蛋糕
+title: 【工作日志】2010年Fami通大奖与卡斯特拉蛋糕
 date: '2010-05-14'
 permalink: /gamefreak-staff/entry-182/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: もりもと
   zh: 森本
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer10_06-747a58.gif
-gf_entry_title: 【工作日志】2010年电玩通奖与卡斯特拉蛋糕
+gf_entry_title: 【工作日志】2010年Fami通大奖与卡斯特拉蛋糕
 gf_original_title: 祝！ファミ通アワード受賞
-gf_translation_title: 【工作日志】2010年电玩通奖与卡斯特拉蛋糕
+gf_translation_title: 【工作日志】2010年Fami通大奖与卡斯特拉蛋糕
 translation_available: true
-summary: 《宝可梦心金·魂银》获优秀奖，开发团队收到巨型卡斯特拉蛋糕，森本分享颁奖现场与感谢。
-translation_status: openai-machine-translated
+summary: 《宝可梦 心金·魂银》荣获“Fami通大奖”优秀奖，总监森本分享出席颁奖典礼、收到 Enterbrain 赠予的巨型获奖纪念卡斯特拉蛋糕的趣事，并向开发团队与玩家致谢。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 祝！ファミ通アワード受賞
@@ -49,67 +49,69 @@ entities:
   works:
     - "宝可梦 心金·魂银"
   organizations:
-    - "ENTERBRAIN"
+    - "Enterbrain"
     - "Game Freak"
   events:
-    - "电玩通奖颁奖典礼"
+    - "Fami通大奖"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-『宝可梦 心金·魂银』<br>
+我是《宝可梦 心金·魂银》<br>
 
-我是导演[もりもと（森本）](https://web.archive.org/web/20081008122952/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%82%82%E3%82%8A%E3%82%82%E3%81%A8)。
+总监[もりもと（森本）](https://web.archive.org/web/20081008122952/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%82%82%E3%82%8A%E3%82%82%E3%81%A8)。
 
 大家好久不见！
 
-前几天，我前往 ENTERBRAIN 参加了“电玩通奖”颁奖典礼。<br>
+前几天，もりもと出席了在 Enterbrain 举办的“Fami通大奖”颁奖典礼。<br>
 
-承蒙大家游玩我们的作品，<br>
+托各位游玩本作的玩家朋友们的福，<br>
 
-『宝可梦 心金·魂银』<br>
+《宝可梦 心金·魂银》<br>
 
-获得了优秀奖。
+荣获了优秀奖。
 
-[⇒电玩通奖颁奖典礼现场请点击这里！](https://web.archive.org/web/20100517034805/http://www.famitsu.com/game/news/1234602_1124.html)<br>
+[⇒点击此处查看“Fami通大奖”颁奖典礼现场！](https://web.archive.org/web/20100517034805/http://www.famitsu.com/game/news/1234602_1124.html)<br>
 
-负责献上花束的孩子手里拿着宝可梦计步器，<br>
+上台献花的小朋友手里拿着宝可梦计步器，<br>
 
-让我特别开心。
+让我开心极了。
 
-在“电玩通奖”的会场，我们领取了优秀奖的奖杯，<br>
+在“Fami通大奖”颁奖典礼现场，我们领取了优秀奖奖杯，<br>
 
-之后，ENTERBRAIN 又把一大块巨型的获奖纪念卡斯特拉蛋糕送到了 GAME FREAK 的办公室！
+之后，Enterbrain 还往 GAME FREAK 办公室寄来了一块<br>
+
+巨大的获奖纪念卡斯特拉蛋糕！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/182/morimoto100514_1-2fbbd466.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/182/morimoto100514_1-2fbbd466.jpg" alt="" loading="lazy"></a></figure>
 
-看起来好好吃？！！
+看起来好好吃啊！！
 
-・<br>
+·<br>
 
-　　　　・<br>
+·<br>
 
-　　　　・
+·
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/182/morimoto100514_2-5e432bdd.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/182/morimoto100514_2-5e432bdd.jpg" alt="" loading="lazy"></a></figure>
 
-哎呀，真的很好吃（笑）
+哎呀，真好吃（笑）
 
-感谢开发团队的大家回应导演那些甚至可以说是毫无计划的要求，坚持努力到最后；<br>
+感谢开发团队的每一位成员，回应了我这个总监近乎无理的要求并坚持拼搏到最后；<br>
 
-也感谢支持开发工作的各家公司，<br>
+感谢在开发过程中鼎力支持的各合作公司同仁，<br>
 
-更要感谢所有热爱宝可梦的大家，<br>
+更要感谢一直以来热爱《宝可梦》的每一位玩家，<br>
 
-真的非常感谢！！
+真的非常感谢大家！！
 
-为了还能再次吃到这么美味的卡斯特拉蛋糕，我们也会更加投入游戏制作，<br>
+为了还能再次吃上这么美味的卡斯特拉蛋糕，我们今后也会在游戏开发上<br>
 
-所以（喂！），<br>
+更加倾尽全力（喂！），<br>
 
-目前正在全力开发中的新作，也请大家敬请期待♪
+目前正在全力开发中的新作，也敬请大家期待♪
 
-※这张照片只是为了营造效果，卡斯特拉蛋糕已经由工作人员美味地享用了。
+※照片纯属拍摄演出效果，卡斯特拉蛋糕事后已由全体工作人员美味地享用了。
 
 <br>
 </div>

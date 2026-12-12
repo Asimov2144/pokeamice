@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年冬假与网站新负责人
+title: 【工作日志】2010年冬假与新任网站负责人
 date: '2010-01-08'
 permalink: /gamefreak-staff/entry-163/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: にょろリカ
   zh: 妮洛莉卡
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer38-493d2f.jpg
-gf_entry_title: 【工作日志】2010年冬假与网站新负责人
+gf_entry_title: 【工作日志】2010年冬假与新任网站负责人
 gf_original_title: わたしのふゆやすみ
-gf_translation_title: 【工作日志】2010年冬假与网站新负责人
+gf_translation_title: 【工作日志】2010年冬假与新任网站负责人
 translation_available: true
-summary: 新任网站负责人分享卧床游玩宝可梦银魂的冬假日常，并介绍员工冬假与新年贺图像素大赛。
-translation_status: openai-machine-translated
+summary: 新任网站负责人妮洛莉卡向读者问好并宣布从蟹子手中接棒，分享自己元旦抱病卧床游玩《宝可梦 魂银》的冬假日常，同时预告员工冬假企划并宣传贺年点阵大赛。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · わたしのふゆやすみ
@@ -45,67 +45,67 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "にょろリカ"
+    - "妮洛莉卡"
     - "蟹子"
   works:
-    - "宝可梦 银魂"
+    - "宝可梦 心金·魂银"
   organizations:
     - "Game Freak"
   events:
-    - "新年贺图像素大赛"
+    - "贺年点阵大赛"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-迟来的新年好。<br>
+虽有些迟了，还是祝大家新年快乐。<br>
 
 今年也请大家多多关照 GAME FREAK。
 
-还有，初次见面！我叫にょろリカ（妮洛莉卡），是新任网站负责人。<br>
+还有，初次见面！我是新任网站负责人にょろリカ（妮洛莉卡）。<br>
 
-今后也请大家多多关照。<br>
+今后还请大家多多指教。<br>
 
-我于去年12月加入 GAME FREAK，这次将从[カニ子（蟹子）](https://web.archive.org/web/20090415204114/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%82%AB%E3%83%8B%E5%AD%90)手里<br>
+我于去年12月加入 GAME FREAK，这次将从[カニ子（蟹子）](https://web.archive.org/web/20090415204114/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%82%AB%E3%83%8B%E5%AD%90)手中<br>
 
-接任网站负责人。<br>
+接过网站负责人的工作。<br>
 
-我打算努力把 GAME FREAK 的网站办得热闹起来，<br>
+我会努力不输给カニ子，把 GAME FREAK 的网站办得红红火火，<br>
 
-不输给カニ子，所以还请大家期待！<br>
+还请大家多多期待！<br>
 
-（不过，カニ子小姐，偶尔也请来“Staff Voice”露个面呀！）
+（不过カニ子小姐，偶尔也请来“员工博客”露个面呀！）
 
 说起来，GAME FREAK 一直到本周一都在放“冬假”，<br>
 
-大家是怎么度过的呢？<br>
+大家都是怎么度过的呢？<br>
 
-我从1月1日起身体就不舒服，几乎一直卧床不起……。<br>
+我从1月1日起就不幸病倒，几乎一直卧病在床……<br>
 
-原本期待着和朋友见面、出门游玩，结果所有安排都取消了。<br>
+和朋友聚会、出门游玩等原本满心期待的安排，全都被迫取消了。<br>
 
-我就一直窝在被窝里玩《宝可梦 银魂》，<br>
+结果就在被窝里埋头玩着《宝可梦 魂银》，<br>
 
 这样度过了四天。<br>
 
-去玉虹大厦3楼试着“假日上班”，又一个劲儿地和跟随宝可梦的<br>
+去玉虹大厦3楼体验一把“假日上班”，又一个劲儿地跟同行宝可梦<br>
 
-“京子”（阿柏蛇）说话，完全没有感到无聊，<br>
+“京子”（阿柏蛇）搭话，完全没有感到无聊，<br>
 
-我觉得自己还是过了一个相当充实的休闲假期！大概吧……。
+我觉得自己也算度过了一个相当充实的假期！大概吧……
 
-我也打算陆续向大家介绍 GAME FREAK 员工们的“冬假”，<br>
+接下来我也打算陆续向大家介绍 GAME FREAK 员工们的“冬假”，<br>
 
 敬请期待♪
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/163/nyoro100108_01-cdcaaa60.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/163/nyoro100108_01-cdcaaa60.jpg" alt="もち" loading="lazy"></a></figure><br>
 
-不知为何滚在公司里的年糕……
+不知为何静静躺在公司里的年糕……
 
-另外，目前正在举办“新年贺图像素大赛”！<br>
+另外，“贺年点阵大赛”目前正在火热征稿中！<br>
 
-请大家踊跃投稿。我们等着大家☆<br>
+欢迎大家踊跃投稿，静候佳作☆<br>
 
-　[→投稿说明请见这里](http://www.gamefreak.co.jp/information/news_100101.php)
+[→投稿须知请看这里](http://www.gamefreak.co.jp/information/news_100101.php)
 
 <br>
 </div>

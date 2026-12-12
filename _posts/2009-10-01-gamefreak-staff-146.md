@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】GAME FREAK开启校招
+title: 【工作日志】GAME FREAK启动2011年度校招
 date: '2009-10-01'
 permalink: /gamefreak-staff/entry-146/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: さとう
   zh: 佐藤
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer26-d03ced.jpg
-gf_entry_title: 【工作日志】GAME FREAK开启校招
+gf_entry_title: 【工作日志】GAME FREAK启动2011年度校招
 gf_original_title: 2011年度新卒採用開始しました！
-gf_translation_title: 【工作日志】GAME FREAK开启校招
+gf_translation_title: 【工作日志】GAME FREAK启动2011年度校招
 translation_available: true
-summary: GAME FREAK启动2011年度应届毕业生招聘，面向程序员、策划和美术设计师，欢迎愿意挑战新鲜有趣事物的同学报名。
-translation_status: openai-machine-translated
+summary: 招聘负责人佐藤宣布 GAME FREAK 启动2011年度应届毕业生招聘，面向程序员、策划和美术设计师三大职位，欢迎敢于挑战新鲜有趣事物的学生报名。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 2011年度新卒採用開始しました！
@@ -45,41 +45,45 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=146
   source_type: official_blog_wayback
 entities:
+  people:
+    - "佐藤"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好。我是负责招聘的さとう（佐藤）。<br>
+大家好，我是负责招聘的さとう（佐藤）。<br>
 
-今天开始就是10月了！早晚的凉意，让人切实感受到秋天到来了呢。<br>
+今天起就是10月了！早晚的凉意让人真切感受到了深秋的气息呢。
 
-说到10月，也是各位学生开始正式行动起来求职的时期呢。<br>
+说起10月，也是各位同学的求职活动<br>
 
-想必很多人也差不多要开始准备了吧。<br>
+正式拉开帷幕的时期呢。<br>
 
-GAME FREAK也从今天开始进行2011年度应届毕业生招聘！<br>
+想必不少同学也差不多要开始着手准备了吧。<br>
 
-首先，为了让大家了解“这到底是一家什么样的公司？”，<br>
+GAME FREAK 也从今天起正式启动2011年度应届毕业生招聘！<br>
 
-请先来报名吧。<br>
+哪怕只是为了先了解一下“这究竟是一家怎样的公司？”，<br>
 
-※报名请通过[招聘网站2011](http://job.rikunabi.com/2011/company/top/r189900076/)进行。
+也欢迎先提交报名信息。<br>
 
-招聘职位如下，共有3种。<br>
+※报名请通过[Rikunabi 2011](http://job.rikunabi.com/2011/company/top/r189900076/)进行。
 
-・[程序员](https://web.archive.org/web/20090131213005/http://www.gamefreak.co.jp/recruit/pro_about.html)<br>
+本次招聘的职位共有以下3种。<br>
 
-・[策划](https://web.archive.org/web/20090303153638/http://www.gamefreak.co.jp/recruit/plan_about.html)<br>
+· [程序员](https://web.archive.org/web/20090131213005/http://www.gamefreak.co.jp/recruit/pro_about.html)<br>
 
-・[美术设计师](https://web.archive.org/web/20100201184814/http://www.gamefreak.co.jp/recruit/design_about.html)
+· [策划](https://web.archive.org/web/20090303153638/http://www.gamefreak.co.jp/recruit/plan_about.html)<br>
 
-GAME FREAK期待愿意挑战新鲜事物、<br>
+· [美术设计师](https://web.archive.org/web/20100201184814/http://www.gamefreak.co.jp/recruit/design_about.html)
 
-挑战有趣事物的人加入！<br>
+GAME FREAK 期待敢于挑战新鲜事物、<br>
 
-这里一定有和学生时代截然不同、令人兴奋的体验。
+乐于挑战有趣事物的伙伴加入！<br>
+
+这里一定有着与学生时代截然不同、令人雀跃不已的精彩体验。
 
 期待你的报名。
 

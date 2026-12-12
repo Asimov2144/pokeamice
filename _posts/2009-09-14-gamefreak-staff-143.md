@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年GAME FREAK中途招聘正热
+title: 【工作日志】2009年GAME FREAK中途招聘火热的理由
 date: '2009-09-14'
 permalink: /gamefreak-staff/entry-143/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: さとう
   zh: 佐藤
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer26-d03ced.jpg
-gf_entry_title: 【工作日志】2009年GAME FREAK中途招聘正热
+gf_entry_title: 【工作日志】2009年GAME FREAK中途招聘火热的理由
 gf_original_title: 中途採用がアツイ訳。
-gf_translation_title: 【工作日志】2009年GAME FREAK中途招聘正热
+gf_translation_title: 【工作日志】2009年GAME FREAK中途招聘火热的理由
 translation_available: true
-summary: GAME FREAK 招聘负责人介绍中途招聘特别网站，以及公司持续创造新游戏、寻找新伙伴的热切想法。
-translation_status: openai-machine-translated
+summary: GAME FREAK 招聘负责人佐藤介绍中途招聘专题网站，并说明公司在推进《宝可梦》系列进化的同时，力求打造全新支柱、寻找新伙伴的理由。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 中途採用がアツイ訳。
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=143
   source_type: official_blog_wayback
 entities:
+  people:
+    - "佐藤"
   organizations:
     - "Game Freak"
 
@@ -57,61 +59,61 @@ entities:
 
 不过，GAME FREAK 的招聘活动依然火热！<br>
 
-为了传达我们对新伙伴的热情，<br>
+为了传达我们对新伙伴的热忱，<br>
 
-前几天我们开通了[中途招聘特别网站](https://web.archive.org/web/20090919061453/http://www.gamefreak.co.jp/recruit/career.html)！
+前几天我们上线了[中途招聘专题网站](https://web.archive.org/web/20090919061453/http://www.gamefreak.co.jp/recruit/career.html)！
 
-这是一个倾注了许多心意的网站，介绍了我们正在寻找什么样的伙伴，以及想和大家一起制作怎样的游戏。<br>
+我们正在寻找怎样的伙伴、想和大家一起创造怎样的游戏乐趣，<br>
 
-还请务必抽空来看看，<br>
+这个网站倾注了我们满满的心意。<br>
 
-如果能让您感受到 GAME FREAK<br>
+还请务必抽空来看看，若能让您感受到 GAME FREAK<br>
 
-正在非常认真地开展招聘活动，<br>
+正在无比认真地推进招聘活动，<br>
 
-我们会非常高兴。
+我们会非常开心。
 
-不过，为什么要认真到这种程度呢？<br>
+不过，为什么我们会认真到这种程度呢？<br>
 
-也许有人会这样想。<br>
+……想必也有人会这样想吧。<br>
 
-今天就请允许我为大家说明其中的理由。
+今天请允许我来讲讲其中的理由。
 
 凭借《宝可梦》系列，<br>
 
 GAME FREAK 作为一家公司建立起了重要的支柱，<br>
 
-但我们并不认为，<br>
+但我们并不认为，这就是我们作为公司、<br>
 
-那就是作为公司、作为创作者的我们的终点。<br>
+作为创作者的终点。<br>
 
-我们希望活用至今积累的技术、知识和经验，<br>
+我们希望活用至今积累的技术、诀窍与经验，<br>
 
 今后继续创造能够成为新支柱的“游戏乐趣”。
 
-当然，《宝可梦》系列也在不断进化。<br>
+当然，《宝可梦》系列本身也在不断进化。<br>
 
-同时兼顾既有支柱和新支柱并不是一件容易的事，<br>
+要同时兼顾既有支柱与新支柱绝非易事，<br>
 
-我们也越来越需要与以往不同的思考方式和技术。
+我们也愈发需要与以往截然不同的思维方式和技术。
 
-正因为是现在这个时期，我们才正在寻找新的伙伴。
+正因为处在这样一个时期，我们才在寻找新的伙伴。
 
-能够从零开始参与新游戏的制作，也是只有在这个时机才有的机会。<br>
+能够从零开始参与新游戏开发，也是此时此刻才有的难得机会。<br>
 
-GAME FREAK 是否是一个能够发挥您过往职业经历的地方，<br>
+GAME FREAK 究竟是不是能够发挥您过往职业积累的舞台，<br>
 
-希望您能来亲自确认一下。
+欢迎您亲自来确认一番。
 
-目前正在招聘的是以下 4 个职位。<br>
+目前正在招聘的是以下4个职位。<br>
 
-・平面设计师<br>
+· 美术设计师<br>
 
-・程序员<br>
+· 程序员<br>
 
-・音效创作者<br>
+· 音效创作者<br>
 
-・策划
+· 策划
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/143/sato090914-a51b56bc.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/143/sato090914-a51b56bc.jpg" alt="お待ちしてます" loading="lazy"></a></figure><br>
 

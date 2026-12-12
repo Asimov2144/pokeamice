@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年宝可梦新作明日发售
+title: 【工作日志】2009年《宝可梦 心金·魂银》明日发售
 date: '2009-09-11'
 permalink: /gamefreak-staff/entry-142/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: もりもと
   zh: 森本
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer10_06-747a58.gif
-gf_entry_title: 【工作日志】2009年宝可梦新作明日发售
+gf_entry_title: 【工作日志】2009年《宝可梦 心金·魂银》明日发售
 gf_original_title: ハートゴールド・ソウルシルバー 明日発売です！
-gf_translation_title: 【工作日志】2009年宝可梦新作明日发售
+gf_translation_title: 【工作日志】2009年《宝可梦 心金·魂银》明日发售
 translation_available: true
-summary: 导演森本为新作发售倒计时，介绍丰富的新要素，并预告开发团队将分享更多制作趣闻。
-translation_status: openai-machine-translated
+summary: 《宝可梦 心金·魂银》总监森本茂树在发售前夕发文倒计时，介绍宛如全新作品般丰富的新要素与任天堂官网《社长问》访谈，并预告开发团队后续将在博客分享更多开发幕后故事。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ハートゴールド・ソウルシルバー 明日発売です！
@@ -58,39 +58,39 @@ entities:
 <div data-gf-language-panel="zh-CN">
 《宝可梦 心金·魂银》<br>
 
-我是导演もりもと（森本）。
+我是总监もりもと（森本）。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/142/morimoto090911-3aedbd5f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/142/morimoto090911-3aedbd5f.jpg" alt="ポケウォーカーといっしょ" loading="lazy"></a></figure>
 
 终于，明天9月12日（周六），<br>
 
-心金·魂银就要发售了！
+《心金·魂银》就要正式发售了！
 
-新要素多到让人感觉不像重制版，<br>
+本作塞进了多到让人难以相信是重制版的丰富新要素，<br>
 
-是一款内容非常丰富、非常超值的游戏，所以请大家一定一定要玩玩看！
+是一款诚意满满、非常超值的作品，请大家一定一定要来玩玩看！
 
-即使一次都没玩过宝可梦的人，也请趁这个机会！<br>
+哪怕从未玩过《宝可梦》的朋友，也请务必趁此机会试试看！<br>
 
-宝可梦可是连成年人也能玩得尽兴的游戏哦！
+《宝可梦》可是连成年人也能玩得过瘾十足的游戏哦！
 
-为了在新规则的对战中不断获胜，<br>
+为了能在新规则的对战中一路连胜，<br>
 
-我也想在心金·魂银里培养宝可梦。<br>
+もりもと也打算在《心金·魂银》里好好培育宝可梦。<br>
 
-好期待，好期待。
+真是期待呀，好期待。
 
-★额外内容★<br>
+★附言★<br>
 
-前几天，我在任天堂官网的《社长问》栏目里，<br>
+前几天，我在任天堂官网的《社长问》栏目里<br>
 
-聊了聊心金·魂银！<br>
+畅聊了《心金·魂银》！<br>
 
 [http://touch-ds.jp/mfs/st112/interview1.html](https://web.archive.org/web/20090908105856/http://touch-ds.jp/mfs/st112/interview1.html)
 
-今后，我们也计划请心金·魂银的<br>
+今后，我们也计划邀请《心金·魂银》的<br>
 
-工作人员在本博客登场，讲讲各种开发趣闻，<br>
+各位开发成员陆续来到本博客，和大家聊聊各种开发幕后故事，<br>
 
 敬请期待！
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】心金魂银开发取材记
+title: 【工作日志】畅谈《宝可梦 心金·魂银》！（番外篇）：开发初期采风记
 date: '2009-11-26'
 permalink: /gamefreak-staff/entry-156/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: マー
   zh: 小玛
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer08-28e2d3.jpg
-gf_entry_title: 【工作日志】心金魂银开发取材记
+gf_entry_title: 【工作日志】畅谈《宝可梦 心金·魂银》！（番外篇）：开发初期采风记
 gf_original_title: ＨＧ・ＳＳ 語っちゃいます！ 番外編
-gf_translation_title: 【工作日志】心金魂银开发取材记
+gf_translation_title: 【工作日志】畅谈《宝可梦 心金·魂银》！（番外篇）：开发初期采风记
 translation_available: true
-summary: 开发人员回顾心金魂银早期取材之旅，分享团队如何从实地见闻中孕育游戏活动与细节。
-translation_status: openai-machine-translated
+summary: 策划小玛回顾《宝可梦 心金·魂银》开发初期全员前往古都实地采风与深夜头脑风暴的经历，并分享火箭队乔装剧情等趣味事件的创意雏形。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ＨＧ・ＳＳ 語っちゃいます！ 番外編
@@ -55,33 +55,33 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好。<br>
+大家好。<br>
 
-我是企划人员マー（小玛）。
+我是策划マー（小玛）。
 
-这次就以《畅谈HG・SS！特别篇》为题，<br>
+这次我想以《畅谈HG·SS！番外篇》为题，<br>
 
-来聊聊心金・魂银（以下简称HG・SS）<br>
+来聊聊《宝可梦 心金·魂银》（以下简称 HG·SS）<br>
 
-开发初期的故事吧。
+开发初期的幕后故事。
 
-项目启动后的一大活动……<br>
+项目启动后的一大重头戏……<br>
 
-就是取材！
+就是实地采风！
 
 我们全体开发人员一起前往了<br>
 
-作为城都地区原型的古都进行取材。
+作为城都地区原型的古都进行采风。
 
-取材行程是，<br>
+采风的行程是，<br>
 
-两晚三天，走遍一府两县、20个地点的<br>
+三天两夜走遍一府两县、共20个地点的<br>
 
 超高密度日程！
 
-每天作息规律，8点吃早饭。<br>
+作息十分规律，早上8点吃早饭。<br>
 
-吃完饭就跳上巴士，直奔取材地点！
+一吃完就跳上大巴，直奔采风地点！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/156/maa091125_01-6d5345cd.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/156/maa091125_01-6d5345cd.jpg" alt="メモ中" loading="lazy"></a></figure><br>
 
@@ -93,65 +93,63 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/156/maa091125_03-76d97135.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/156/maa091125_03-76d97135.jpg" alt="撮影中" loading="lazy"></a></figure><br>
 
-照片！咔嚓咔嚓咔嚓——！
+拍照！咔嚓咔嚓咔嚓！
 
-又是记下点子，<br>
+又是记下灵感素材，<br>
 
 又是一个劲儿地拍照，忙得不可开交。
 
-然后，太阳下山了，<br>
+等到日落西山，<br>
 
-我们回到了酒店。<br>
+我们回到酒店。<br>
 
-从这里才是正戏！
+接下来才是重头戏！
 
-全体开发人员聚到一起，<br>
+全体开发人员聚在一起，<br>
 
-开始分享今天取材后的想法。
+开始结合当天采风的见闻展开头脑风暴。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/156/maa091125_04-1ca202d1.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/156/maa091125_04-1ca202d1.jpg" alt="録音中" loading="lazy"></a></figure>
 
-和职位没有关系。<br>
+这不分工种。<br>
 
-程序员、设计师，还有音效人员！<br>
+程序员、设计师，还有音效人员都参与其中！<br>
 
-大家一起为游戏出点子。<br>
+大家齐心协力为游戏出谋划策。<br>
 
-也有过会议讨论得太热烈，不知不觉跨过了零点的时候。
+有时会议讨论得太过热烈，不知不觉就聊过了午夜零点。
 
-回头读了读当时的会议记录，<br>
+翻看当时的会议纪要，<br>
 
-里面出现过这样的点子。
+里面还记着这样一个点子：
 
-・穿着角色扮演服装就能得到优惠的店铺<br>
+· 穿角色扮演服装就能享受优惠的店铺<br>
 
-去火箭队经营的游戏厅时，<br>
+去火箭队经营的游戏城时，<br>
 
-如果穿成火箭队的样子，代币会打折，机器的设定也会变好
+如果打扮成火箭队的样子，不仅代币会打折，机台的出奖设定也会变好
 
-这应该是在城市里散步时想到的吧。<br>
+大概是在逛街时灵光一闪想到的吧。<br>
 
-感觉像是『那个活动』的雏形。
+这看着很像是“那个事件”的灵感雏形。
 
-我非常喜欢『那个活动』。<br>
+我非常喜欢“那个事件”。<br>
 
-虽然没办法享受打折服务，<br>
+虽然没法享受到打折优惠，<br>
 
-但在活动期间和周围的人搭话，<br>
+但在那段事件期间和周围的人搭话，<br>
 
-会得到和平时不一样的反应。<br>
+大家会给出和平时截然不同的反应。<br>
 
-到处逛逛会很有意思哦——！
+到处逛逛会非常有趣哦！
 
-包括这种从小小点子发展出来的小活动在内，<br>
+包括这种由小小点子衍生出来的趣味事件在内，<br>
 
-HGSS里加入了许多可玩的内容，<br>
+HG·SS 中收录了许许多多可玩要素，<br>
 
-所以如果大家愿意拿在手里，好好玩一玩，<br>
+如果大家能入手本作、细细品味游玩，我会非常开心。
 
-我会非常开心的。
-
-那么，也请期待下一篇《畅谈HG・SS！》吧！
+那么，下一期《畅谈HG·SS！》也敬请期待！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/160/hgss_bn-d8057b57.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/160/hgss_bn-d8057b57.jpg" alt="ポケットモンスター ハートゴールド・ソウルシルバー 公式サイト" loading="lazy"></a></figure>
 
