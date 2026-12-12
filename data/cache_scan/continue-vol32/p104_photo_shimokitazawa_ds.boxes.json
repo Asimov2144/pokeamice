@@ -4,9 +4,10 @@
  "page_direction": "horizontal",
  "lines": [[98,382,189,443], [367,747,487,793]],
  "regions": {
-  "p104-seg02": null
+  "p104_photo_shimokitazawa_ds-r50": {"boxes":[[368,739,510,799]],"direction":"horizontal"},
+  "p104_photo_shimokitazawa_ds-r51": {"boxes":[[49,930,123,958]],"direction":"horizontal"}
  },
- "meta": {"model": "qwen3.8-max", "seconds": 9.0, "image_tokens": 3010, "completion_tokens": 16, "finish": "stop", "scale": "px"},
- "image": "/assets/images/scan-archive/continue-vol32-20260829/pages/p104_photo_shimokitazawa_ds.jpg",
+ "meta": {"model": "qwen3.8-max", "seconds": 14.0, "image_tokens": 3010, "completion_tokens": 64, "finish": "stop", "scale": "1000"},
+ "image": "https://gallery.pokeamice.com/scan-archive/continue-vol32-tajiri-shokotan/pages/p104_photo_shimokitazawa_ds.jpg",
  "page_file": "p104_photo_shimokitazawa_ds"
 }

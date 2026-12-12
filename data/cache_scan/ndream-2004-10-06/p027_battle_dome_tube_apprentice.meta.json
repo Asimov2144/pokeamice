@@ -1,0 +1,9 @@
+{
+ "model": "qwen3.8-max",
+ "seconds": 173.5,
+ "image_tokens": 7277,
+ "completion_tokens": 1027,
+ "finish": "stop",
+ "file": "p027_battle_dome_tube_apprentice",
+ "image_md5": "a52c86898d723d973abf9b1b9c040e69"
+}

@@ -1,4 +1,16 @@
 # 由 tools/build-feed.py 生成：每篇条目首次进入 git 的日期，按天分组（新在前）；每天只留最新 8 篇的 stem，count 是当天总数，types 是当天按类型的篇数
+- date: '2026-12-12'
+  count: 6
+  types:
+    访谈翻译: 3
+    扫描翻译: 3
+  posts:
+  - 2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano
+  - 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille
+  - 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille
+  - 2004-09-06-scan-ndream-2004-10-06-emerald-prelaunch-scoop
+  - 1997-11-30-scan-famimaga64-1998-01-tajiri-yuuki-interview
+  - 1997-09-30-scan-famimaga64-1997-11-tajiri-interview
 - date: '2026-12-11'
   count: 61
   types:

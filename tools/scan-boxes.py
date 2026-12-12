@@ -70,7 +70,18 @@ PROMPT = (
 
 # ---------------------------------------------------------------- pages and posts
 def feature_posts(s, feature):
-    return sorted(POSTS.glob(f"*-scan-{feature['slug']}.md"))
+    found = sorted(POSTS.glob(f"*-scan-{feature['slug']}.md"))
+    if found:
+        return found
+    if len(s.get("features") or []) == 1:
+        needle = f"scan_set: {s['slug']}"
+        matched = []
+        for p in sorted(POSTS.glob("*.md")):
+            head = p.read_text(encoding="utf-8", errors="ignore")[:3000]
+            if needle in head:
+                matched.append(p)
+        return matched
+    return []
 
 
 def load_post(path):

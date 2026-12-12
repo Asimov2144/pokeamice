@@ -1,0 +1,329 @@
+{
+ "id": "interview-nintendoblast-pokemon-go-alan-mandujano",
+ "stem": "2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano",
+ "rev": 1,
+ "built": "2026-12-12",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 43
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙花",
+    "ndex": 3,
+    "seg": [
+     16
+    ],
+    "as": [
+     "妙蛙花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     2
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "赫拉克罗斯",
+    "ndex": 214,
+    "seg": [
+     35
+    ],
+    "as": [
+     "赫拉克罗斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "聒噪鸟",
+    "ndex": 441,
+    "seg": [
+     31,
+     35
+    ],
+    "as": [
+     "聒噪鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙铃仙人掌",
+    "ndex": 556,
+    "seg": [
+     35
+    ],
+    "as": [
+     "沙铃仙人掌"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "摔角鹰人",
+    "ndex": 701,
+    "seg": [
+     29,
+     35
+    ],
+    "as": [
+     "摔角鹰人"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "捷拉奥拉",
+    "ndex": 807,
+    "seg": [
+     38
+    ],
+    "as": [
+     "捷拉奥拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美录坦",
+    "ndex": 808,
+    "seg": [
+     22
+    ],
+    "as": [
+     "美录坦"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "三海地鼠",
+    "ndex": 961,
+    "seg": [
+     34
+    ],
+    "as": [
+     "三海地鼠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "索财灵",
+    "ndex": 999,
+    "seg": [
+     22
+    ],
+    "as": [
+     "索财灵"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "Pokémon GO",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "Alan Mandujano",
+    "slug": "alan-mandujano",
+    "role": "speaker",
+    "seg": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     0
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     2
+    ],
+    "as": [
+     "卡牌游戏"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     3
+    ],
+    "as": [
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     3
+    ],
+    "as": [
+     "容易理解"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     4
+    ],
+    "as": [
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     7,
+     41
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     12,
+     13,
+     33
+    ],
+    "as": [
+     "生态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "community",
+    "name": "玩家社群",
+    "facet": "audience",
+    "seg": [
+     14,
+     42
+    ],
+    "as": [
+     "社群"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     16
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     20
+    ],
+    "as": [
+     "反派"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     23
+    ],
+    "as": [
+     "协作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     39
+    ],
+    "as": [
+     "免费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     40
+    ],
+    "as": [
+     "新玩家"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

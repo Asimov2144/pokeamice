@@ -7,11 +7,11 @@ categories:
 - 访谈翻译
 - 杂志摘录
 tags:
-- 'Fami通'
-- '宝可梦 黑·白'
-- '太田哲司'
-- '大森滋'
-- 'C装置'
+- Fami通
+- 宝可梦 黑·白
+- 太田哲司
+- 大森滋
+- C装置
 publication: 周刊Fami通 No.1153“通信开发内幕大公开！！”
 source_kind: fan_wiki_excerpt
 interviewee: 太田哲司、大森滋
@@ -39,9 +39,9 @@ entities:
   works:
   - 宝可梦 黑·白
 pending_review_regions: 0
-display_title: "通信开发内幕与瞬间交错通信"
-dek: "太田哲司与大森滋谈降低通信功能门槛与瞬间交错通信的反响。"
-summary: "大森滋表示瞬间交错通信反响超出预期，只需打开C装置开关即可使用，门槛极低。太田哲司指出通信功能是系列一贯主题，本作带有重新出发的意味，并谈到连入之森不打扰他人冒险的协力理念。"
+display_title: 通信开发内幕与瞬间交错通信
+dek: 太田哲司与大森滋谈降低通信功能门槛与瞬间交错通信的反响。
+summary: 大森滋表示瞬间交错通信反响超出预期，只需打开C装置开关即可使用，门槛极低，并详述连入之森“不打扰他人冒险、暗中相助”的协力理念与刻意未写进说明书的探索彩蛋；太田哲司指出通信功能是系列一贯主题，本作带有重新出发的意味。
 topics:
 - 通信功能
 - 系统设计
@@ -176,47 +176,47 @@ parallel_items:
 - type: paragraph
   original: 個人的には、ハイリンクですね。
   translation: 我个人觉得是“连入之森”。
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: 企画段階では、”他のプレイヤーの世界に行く”しか決まってなくて、
   translation: 企划阶段只定下“去其他玩家的世界”这一条，
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: どうやったら面白くなるか悩みました。
   translation: 怎么做得有趣让我苦恼了很久。
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: 通信協力と言うと、皆で何処かに集まって敵を倒したり、
   translation: 说到通信协力，一般是大家聚到某处打倒敌人，
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: ミッションに挑むのが普通ですよね。
   translation: 或者去挑战任务，这才是常态吧。
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: でも、  「ポケモン」というゲームは、遊ぶ人によって目的が違うのが大きな特徴で、
   translation: 但《宝可梦》的一大特点，就是不同玩家的游玩目的各不相同，
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: そういう目的を阻害するような遊びはちょっと違う と思いまして……。
   translation: 我觉得会妨碍玩家各自目的的玩法不太对味……
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: 他の人の冒険を、さりげなくサポートできるというのが、「ポケモン」らしいかな、と。
   translation: 不着痕迹地帮衬别人的冒险，我觉得这才更有《宝可梦》的味道。
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: ”他の人を助ける”というコンセプトから生まれたのが、ハイリンクという通信協力です。
   translation: 基于“帮助他人”这一理念诞生的，正是“连入之森”这套通信协力玩法。
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: 誰かが自分の世界に入ってきたことをわざと分かりにくくしてあるんですよね。
@@ -240,7 +240,7 @@ parallel_items:
 - type: paragraph
   original: はい。気付く人がいればいいと思って、あえて書いていない機能が随分あります。
   translation: 是的，想着能有人发现就好，刻意没写进说明书的功能相当多。
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: 最低限遊べる機能が解説されていて、後は触っているうちに理解してもらえればいい かなと。
@@ -264,12 +264,12 @@ parallel_items:
 - type: paragraph
   original: すれ違いを始め、  人が集まれば集まるほど面白さが広がる作品 だと思います。
   translation: 以瞬间交错通信为首，这是部人聚得越多就越有趣的作品。
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: 是非とも  Cギアの電源を入れたまま、街に出て欲しい ですね。
   translation: 请务必开着C装置走到街上去。
-  speaker: 太田哲司
+  speaker: 大森滋
   role: answer
 - type: paragraph
   original: 実家に帰ったら、家族がIRでポケモン交換をしていて、通信の敷居はかなり下がっています。

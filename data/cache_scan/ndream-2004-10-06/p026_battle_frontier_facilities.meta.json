@@ -1,0 +1,9 @@
+{
+ "model": "qwen3.8-max",
+ "seconds": 106.8,
+ "image_tokens": 7052,
+ "completion_tokens": 1184,
+ "finish": "stop",
+ "file": "p026_battle_frontier_facilities",
+ "image_md5": "a58038574a355dd6b661ada351a9c278"
+}

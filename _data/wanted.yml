@@ -131,22 +131,22 @@ items:
   - id: famimaga64-28
     era: early
     pub: ファミマガ64
-    issue: Issue 28
+    issue: Issue 28（1998年1月号）
     date: "1998-01"
     title: 田尻智さんと裕木奈江さんの ポケモン㊙インタビュー
-    title_note: 栏目为「裕木奈江プロジェクト番外編 その2」；不据此推定与第 26 期的连续关系。
+    title_note: 栏目为「裕木奈江プロジェクト番外編 その2」（完结篇），为第 26 期田尻智独家专访的姊妹篇。
     people: [田尻智, 裕木奈江]
     status: found
     pages: "70"
-    pages_note: 印刷第 70 页，对应 Internet Archive 阅读器 n69；页码与题名已核对原页。
-    known: 原刊已可在 Internet Archive 阅读。本站现有的是 sunanohi 的跨期报道摘要，不是本页访谈的全文转录或原刊译本；本轮先登记出处，未托管该页扫描。
+    pages_note: 印刷第 70 页，对应 Internet Archive 阅读器 n69；页码与题名已逐字核对原页。
+    known: 已据 Internet Archive 600dpi 原刊扫描（n69 / 印刷第 70 页）完成逐字转写与人工精校日中对照译文上线（遵循第三方 IA 扫本规范，不托管扫描页图，正文附原刊直链）。
     scan_credit: Internet Archive 收录，ozidual 上传；条目说明为 600dpi 扫描，出版者为徳間書店（Tokuma Shoten）。
-    verified: "2026-11-09"
-    post: 1997-05-23-interview-famimaga-tajiri-pokemon2-secret
+    verified: "2026-12-12"
+    post: 1997-11-30-scan-famimaga64-1998-01-tajiri-yuuki-interview
     sources:
       - {label: "Internet Archive 原刊 · p.70（阅读器 n69）", url: "https://archive.org/details/famimaga-64-issue-28-january-1998-600dpi-ozidual/page/n69/mode/1up"}
       - {label: "Internet Archive 期号与扫描说明", url: "https://archive.org/details/famimaga-64-issue-28-january-1998-600dpi-ozidual"}
-      - {label: "sunanohi 二手摘要（本站现有文字来源）", url: "http://sunanohi.web.fc2.com/pokemon/magazine/game.html#1"}
+      - {label: "sunanohi 二手摘要（早期文字线索）", url: "http://sunanohi.web.fc2.com/pokemon/magazine/game.html#1"}
 
   - id: gs-guidebook-1999
     era: early

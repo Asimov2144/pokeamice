@@ -1,0 +1,9 @@
+{
+ "model": "qwen3.8-max",
+ "seconds": 220.2,
+ "image_tokens": 7127,
+ "completion_tokens": 615,
+ "finish": "stop",
+ "file": "p025_emerald_story",
+ "image_md5": "d940dfb134d6c3ea331391f5d4f20c8a"
+}
