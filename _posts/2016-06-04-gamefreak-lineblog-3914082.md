@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年札幌宝可梦中心签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 全国巡回签名会在札幌迎来最终场，增田顺一与到场的三百三十位粉丝交流、签名并合影。
-description: 全国巡回签名会在札幌迎来最终场，增田顺一与到场的三百三十位粉丝交流、签名并合影。
+translation_status: proofread
+summary: 日本全国宝可梦中心巡回签名会在宝可梦中心札幌迎来最终场，增田顺一与到场的330位粉丝亲切交流、签名并合影留念，深受札幌粉丝的热情与温暖感动。
+description: 日本全国宝可梦中心巡回签名会在宝可梦中心札幌迎来最终场，增田顺一与到场的330位粉丝亲切交流、签名并合影留念，深受札幌粉丝的热情与温暖感动。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターサッポロ
@@ -38,12 +38,15 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心札幌
+  events:
+  - 宝可梦中心札幌签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">全国宝可梦中心的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">日本全国宝可梦中心的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">增田签名会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">札幌这里是最后一场！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">札幌这里是最终场！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -88,12 +91,12 @@ entities:
 <br>
 
 
-竟然有
-札幌的签名会
-来了整整330位
-大家！</div>
+没想到
+札幌这场签名会
+竟然有足足330位朋友
+前来参加！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家一早就过来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家一大早就过来</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -104,8 +107,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心的名物（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">札幌卖可达鸭的姐姐！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心的一大招牌（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">札幌卖可达鸭的大姐姐！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3914082/011-9abdfaa695.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3914082/011-9abdfaa695.webp" alt="" loading="lazy" width="519" height="817"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -113,12 +116,12 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">签名会</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">开始！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢大家同意把内容刊登到博客上！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">谢谢大家同意让我把照片发到博客上！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3914082/012-525b1c6941.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3914082/012-525b1c6941.webp" alt="" loading="lazy" width="980" height="841"></a></figure>
 
-“你好——！”
+“你好呀——！”
 一边聊着各种话题
-一边写下签名……
+一边签名……
 
 <br>
 
@@ -127,12 +130,12 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3914082/013-35a467a9ef.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3914082/013-35a467a9ef.webp" alt="" loading="lazy" width="1021" height="849"></a></figure>
 
-最后拍照！
+最后合影！
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3914082/014-12ea151ffe.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3914082/014-12ea151ffe.webp" alt="" loading="lazy" width="931" height="789"></a></figure>
 
-最后拍照！
+最后合影！
 
 <br>
 
@@ -141,12 +144,12 @@ entities:
 <br>
 
 
-边聊天……
+一边聊天……
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3914082/015-21a89baa12.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3914082/015-21a89baa12.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-写下签名
+一边签名
 
 <br>
 
@@ -155,7 +158,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3914082/016-bd192a7db8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3914082/016-bd192a7db8.webp" alt="" loading="lazy" width="1069" height="834"></a></figure>
 
-最后拍照！
+最后合影！
 
 <br>
 
@@ -164,8 +167,8 @@ entities:
 <br>
 
 
-而在我写签名的前面
-还有很多人在参观围观！
+而在我签名台的面前
+还有好多朋友在驻足观看！
 
 
 
@@ -180,8 +183,8 @@ entities:
 <br>
 
 
-来到札幌宝可梦中心的
-大家
+来到宝可梦中心札幌的
+各位朋友
 真的非常感谢你们！
 
 <br>
@@ -203,14 +206,14 @@ entities:
 <br>
 
 
-札幌宝可梦中心
-虽然我不太能常来……
+宝可梦中心札幌
+虽然没法经常过来……
 
 <br>
 
 
-拍完照后大家一起
-为我鼓掌
+拍完照后大家还会一起
+鼓起掌来
 大家都好温暖，让我好感动！
 
 <br>
@@ -229,7 +232,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br>
 
@@ -247,7 +250,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3914082/019-ee89414523.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3914082/019-ee89414523.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-某个地方也有增田哦（笑）
+增田也藏在某个地方哦（笑）
 
 <br>
 

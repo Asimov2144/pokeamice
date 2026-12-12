@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年台湾到旧金山
+title: 【日记】2016年漫长的星期日
 date: '2016-06-13'
 permalink: /gamefreak-director/lineblog-4122260/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4122260
-gf_entry_title: 【日记】2016年台湾到旧金山
+gf_entry_title: 【日记】2016年漫长的星期日
 gf_original_title: 長い日曜日
 gf_archive: 2016-06
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016年台湾到旧金山
+gf_translation_title: 【日记】2016年漫长的星期日
 translation_available: true
-translation_status: openai-machine-translated
-summary: 从台湾清晨出发，经日本转机前往旧金山，记录赶赴E3会场、彩排与聚餐的超长星期日。
-description: 从台湾清晨出发，经日本转机前往旧金山，记录赶赴E3会场、彩排与聚餐的超长星期日。
+translation_status: proofread
+summary: 增田顺一记录横跨时区的33小时漫长星期日：清晨从台湾出发，经日本转机前往旧金山，随后赶赴E3会场彩排并参加聚餐，直至深夜才准备入睡。
+description: 增田顺一记录横跨时区的33小时漫长星期日：清晨从台湾出发，经日本转机前往旧金山，随后赶赴E3会场彩排并参加聚餐，直至深夜才准备入睡。
 search: true
 source:
   title: 増田順一 公式ブログ · 長い日曜日
@@ -38,6 +38,8 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - E3 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4122260/001-fc18416810.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4122260/001-fc18416810.webp" alt="" loading="lazy" width="1133" height="617"></a></figure></div>
@@ -65,27 +67,27 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在E3会场彩排……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在E3会场彩排之后……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">聚餐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从12日（周日）18:00开始</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">12日（周日）18:00起</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">到了差不多该睡觉的时间</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">到了差不多该睡觉的此刻</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">12日（周日）23:00</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">增田的星期日</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">从台湾→日本→旧金山</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以移动为主的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">整整33小时的星期日！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">几乎全在奔波赶路，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">度过了整整33小时的星期日！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4122260/004-1dcad39d41.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4122260/004-1dcad39d41.webp" alt="" loading="lazy" width="589" height="687"></a></figure></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

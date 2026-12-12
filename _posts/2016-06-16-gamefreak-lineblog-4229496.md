@@ -21,9 +21,9 @@ gf_categories: []
 gf_source_tags: []
 gf_translation_title: 【日记】2016年洛杉矶自由时间
 translation_available: true
-translation_status: openai-machine-translated
-summary: 洛杉矶短暂自由时间里，他没能观光，却逛了两家游戏店，还发现《宝可梦 太阳・月亮》已经开始接受预订。
-description: 洛杉矶短暂自由时间里，他没能观光，却逛了两家游戏店，还发现《宝可梦 太阳・月亮》已经开始接受预订。
+translation_status: proofread
+summary: 在洛杉矶短暂的自由时间里，增田顺一虽然没空观光，却开心地逛了两家GameStop游戏店，看到摆满货架的宝可梦游戏与已开放预订的《宝可梦 太阳·月亮》，还在店外远眺好莱坞标志并买下精灵球玩偶。
+description: 在洛杉矶短暂的自由时间里，增田顺一虽然没空观光，却开心地逛了两家GameStop游戏店，看到摆满货架的宝可梦游戏与已开放预订的《宝可梦 太阳·月亮》，还在店外远眺好莱坞标志并买下精灵球玩偶。
 search: true
 source:
   title: 増田順一 公式ブログ · 自由時間 in L.A
@@ -36,6 +36,9 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - GameStop
+  works:
+  - 宝可梦 太阳·月亮
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -45,7 +48,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不过</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想去的是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我一直想去的是……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4229496/001-15a1759895.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4229496/001-15a1759895.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -63,7 +66,7 @@ entities:
 
 宝可梦游戏
 摆了好多！
-感觉好开心！
+莫名觉得好开心！
 
 <br>
 
@@ -89,8 +92,8 @@ entities:
 <br>
 
 
-宝可梦 太阳・月亮
-已经开始接受预订了！
+《宝可梦 太阳·月亮》
+已经开始接受预订了哦！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4229496/003-bfddafff15.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4229496/003-bfddafff15.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -128,7 +131,7 @@ entities:
 <br>
 
 
-景色真令人心情舒畅！
+令人心旷神怡的景色！
 
 <br>
 
@@ -173,7 +176,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4229496/005-1dedee7d68.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4229496/005-1dedee7d68.webp" alt="" loading="lazy" width="506" height="650"></a></figure>
 
-好莱坞标志！
+居然看到了好莱坞标志！
 
 <br>
 
@@ -181,12 +184,8 @@ entities:
 <br>
 
 
-吉利蛋！
-感觉就像观光过了一样（笑）
-
-<br>
-
-
+真幸运！
+感觉就像去观光了一样（笑）
 
 <br>
 
@@ -199,8 +198,12 @@ entities:
 <br>
 
 
-又一家 GameStop 里
-居然有这种东西！
+
+<br>
+
+
+在另一家GameStop里
+居然发现了这个！
 
 <br>
 
@@ -220,8 +223,8 @@ entities:
 
 
 自由时间到此结束！
-虽然只是去了两家游戏店
-但玩得很开心！
+虽然只是逛了两家游戏店，
+但也玩得很开心！
 
 <br>
 
@@ -229,7 +232,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

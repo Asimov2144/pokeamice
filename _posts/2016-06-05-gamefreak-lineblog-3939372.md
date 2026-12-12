@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年新千岁机场宝可梦商店
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在新千岁机场受到工作人员惊喜接待，还留下签名，推荐到访宝可梦商店。
-description: 在新千岁机场受到工作人员惊喜接待，还留下签名，推荐到访宝可梦商店。
+translation_status: proofread
+summary: 增田顺一前往新千岁机场时，受到宝可梦商店新千岁机场店工作人员准备的欢迎色纸与“可达鸭大量出现”惊喜接待，并欣然在店里留下签名，推荐大家顺路逛逛。
+description: 增田顺一前往新千岁机场时，受到宝可梦商店新千岁机场店工作人员准备的欢迎色纸与“可达鸭大量出现”惊喜接待，并欣然在店里留下签名，推荐大家顺路逛逛。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンストア新千歳空港店
@@ -38,10 +38,11 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦商店新千岁机场店
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">居然！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没想到！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">工作人员</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">得知我要去千岁机场的消息</div>
@@ -57,7 +58,7 @@ entities:
 <br>
 
 
-这么可爱的欢迎留言板！
+还有这么可爱的欢迎色纸！
 
 
 
@@ -74,7 +75,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3939372/003-5f183f18ae.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3939372/003-5f183f18ae.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-CTS皮卡丘的位置
+CTS皮卡丘的展位上
 可达鸭大量出现（笑）
 
 <br>
@@ -92,7 +93,7 @@ CTS皮卡丘的位置
 <br>
 
 
-这个惊喜真让我吓了一跳！
+这个惊喜真让我大吃一惊！
 
 <br>
 
@@ -109,9 +110,9 @@ CTS皮卡丘的位置
 <br>
 
 
-宝可梦商店的姐姐们
-留言板和可达鸭
-谢谢你们！
+宝可梦商店的大姐姐们
+色纸和可达鸭
+真的非常感谢你们！
 
 <br>
 
@@ -124,13 +125,13 @@ CTS皮卡丘的位置
 <br>
 
 
-开心得忍不住留作纪念……
+我太开心了，作为纪念……
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3939372/004-998048d113.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3939372/004-998048d113.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-我签名啦！
-找找看它在哪里吧（笑）
+我签了名哦！
+找找看签在哪里吧（笑）
 
 <br>
 
@@ -143,15 +144,15 @@ CTS皮卡丘的位置
 <br>
 
 
-北海道的新千岁机场
-如果你有机会去的话
+大家去北海道的
+新千岁机场时
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3939372/005-9c1436b253.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3939372/005-9c1436b253.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
 一定要
-到宝可梦商店新千岁机场店
+顺路到宝可梦商店新千岁机场店
 逛一逛哦！
 
 <br>
@@ -165,7 +166,7 @@ CTS皮卡丘的位置
 <br>
 
 
-下回再见！
+Ciao！
 <br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016横滨皮卡丘大量出现
 translation_available: true
-translation_status: openai-machine-translated
-summary: 回顾2014至2016年横滨皮卡丘大量出现活动，皮卡丘巡游、跳舞，还预告今夏会被水花淋湿的惊喜。
-description: 回顾2014至2016年横滨皮卡丘大量出现活动，皮卡丘巡游、跳舞，还预告今夏会被水花淋湿的惊喜。
+translation_status: proofread
+summary: 增田顺一通过照片回顾2014年与2015年横滨“皮卡丘大量出现”活动的巡游、热舞及与藤田妮可同台互动的盛况，并预告2016年夏天活动将迎来“会被淋湿”的清凉新主题。
+description: 增田顺一通过照片回顾2014年与2015年横滨“皮卡丘大量出现”活动的巡游、热舞及与藤田妮可同台互动的盛况，并预告2016年夏天活动将迎来“会被淋湿”的清凉新主题。
 search: true
 source:
   title: 増田順一 公式ブログ · ぬれる？
@@ -37,9 +37,12 @@ source:
 entities:
   people:
   - 增田顺一
+  - 藤田妮可
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 皮卡丘大量出现
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -85,7 +88,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4031356/004-aa6232ce87.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4031356/004-aa6232ce87.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-海上巴士也是！
+水上巴士也是！
 
 
 <br>
@@ -95,7 +98,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4031356/005-9afe35b954.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4031356/005-9afe35b954.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-巨大皮卡丘也有！
+还有巨型皮卡丘！
 
 <br>
 
@@ -162,7 +165,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4031356/009-bcb56d79e6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4031356/009-bcb56d79e6.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-皮卡丘一边走一边跳！
+皮卡丘一边游行一边跳舞！
 太厉害了！
 
 <br>
@@ -172,7 +175,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4031356/010-7e7a2a0d28.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4031356/010-7e7a2a0d28.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-大家也一起跳！
+大家也跟着一起跳！
 
 <br>
 
@@ -190,8 +193,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4031356/012-7404aa9f48.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4031356/012-7404aa9f48.webp" alt="" loading="lazy" width="1024" height="768"></a></figure>
 
-妮可伦也一起跳！
-大家一起跳舞的2015年！
+藤田妮可（妮可伦）也一起跳！
+大家一起热舞的2015年！
 
 <br>
 
@@ -200,8 +203,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4031356/013-8a5960f226.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4031356/013-8a5960f226.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-和妮可伦一起开心地玩！
-记住舞步的
+和妮可伦一起玩得超开心！
+把舞步都记住了的
 皮卡丘大量出现2015
 
 <br>
@@ -210,7 +213,7 @@ entities:
 <br>
 
 
-大家还记得舞步吗？
+大家还记得当时的舞步吗？
 
 <br>
 
@@ -255,7 +258,7 @@ entities:
 <br>
 
 
-今年也要举办哦！！！
+今年也会举办哦！！！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4031356/014-2442a3cd2e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4031356/014-2442a3cd2e.webp" alt="" loading="lazy" width="358" height="316"></a></figure>
@@ -281,7 +284,7 @@ entities:
 
 <br>
 
-这次是……会被淋湿？
+这次……会被淋湿？
 
 <br>
 
@@ -289,7 +292,7 @@ entities:
 <br>
 
 
-                                                听说会被淋湿？？？？
+听说会被淋湿？？？？
 
 <br>
 
@@ -302,7 +305,7 @@ entities:
 
 今年夏天也要
 和大家一起
-开心玩！！
+尽情玩个痛快！！
 一起嗨起来吧！！
 
 <br>
@@ -314,18 +317,18 @@ entities:
 <br>
 
 
-                                                糟糕……
+糟了……
 
-炎热的夏天开始让人期待起来了（笑）
-
-
-<br>
-
+竟然开始期待炎热的夏天了（笑）
 
 
 <br>
 
-下回再见！
+
+
+<br>
+
+Ciao！
 
 <br>
 

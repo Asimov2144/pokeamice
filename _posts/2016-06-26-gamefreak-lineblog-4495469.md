@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016宝可梦日本锦标赛
 translation_available: true
-translation_status: openai-machine-translated
-summary: 2016年日本锦标赛落幕，日本代表队获得世界大会资格，增田顺一为选手们送上祝福并期待八月的世界锦标赛。
-description: 2016年日本锦标赛落幕，日本代表队获得世界大会资格，增田顺一为选手们送上祝福并期待八月的世界锦标赛。
+translation_status: proofread
+summary: 2016年宝可梦日本锦标赛落幕，增田顺一祝贺拿到旧金山世界大会资格的日本代表队选手，慰问森本茂树、肯特、爱美与皮卡丘，并呼吁大家为8月出征宝可梦世界锦标赛的代表队加油。
+description: 2016年宝可梦日本锦标赛落幕，增田顺一祝贺拿到旧金山世界大会资格的日本代表队选手，慰问森本茂树、肯特、爱美与皮卡丘，并呼吁大家为8月出征宝可梦世界锦标赛的代表队加油。
 search: true
 source:
   title: 増田順一 公式ブログ · Pokémon Japan Championships 2016!
@@ -35,14 +35,18 @@ source:
 entities:
   people:
   - 增田顺一
+  - 森本茂树
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 宝可梦日本锦标赛
+  - 宝可梦世界锦标赛
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">目标是日本第一</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">并拿到通往世界大会的入场券</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以日本第一为目标</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">争夺通往世界大会入场券的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">日本锦标赛！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -58,7 +62,7 @@ entities:
 
 
 
-        那场颁奖仪式！
+        大会的颁奖仪式！
 
 <br>
 
@@ -80,13 +84,13 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4495469/003-5e0fe8b715.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4495469/003-5e0fe8b715.webp" alt="" loading="lazy" width="357" height="191"></a></figure>
 
 世界大会将在
-旧金山举行，
-期待在那里与大家见面！
+旧金山举办，
+好期待在那里与大家见面！
 
 <br>
 
 
-大家
+各位
 恭喜你们！！
 
 <br>
@@ -130,22 +134,22 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">向着全世界</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日本代表队开始行动起来了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">面向世界舞台</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">日本代表队正式启程了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请为目标是世界第一的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日本代表队加油吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请为以世界第一为目标的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">日本代表队加油助威哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">八月的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">世界锦标赛！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">敬请期待吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">8月的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦世界锦标赛！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">敬请期待哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

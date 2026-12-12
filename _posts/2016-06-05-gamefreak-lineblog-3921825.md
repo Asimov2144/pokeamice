@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016札幌宝可梦中心
+title: 【活动】2016札幌宝可梦中心休息室
 date: '2016-06-05'
 permalink: /gamefreak-director/lineblog-3921825/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3921825
-gf_entry_title: 【活动】2016札幌宝可梦中心
+gf_entry_title: 【活动】2016札幌宝可梦中心休息室
 gf_original_title: ポケモンセンターサッポロ（控室）
 gf_archive: 2016-06
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【活动】2016札幌宝可梦中心
+gf_translation_title: 【活动】2016札幌宝可梦中心休息室
 translation_available: true
-translation_status: openai-machine-translated
-summary: 札幌宝可梦中心的精心布置惊喜连连，增田在休息室重现熟悉活动，感受到工作人员满满的心意。
-description: 札幌宝可梦中心的精心布置惊喜连连，增田在休息室重现熟悉活动，感受到工作人员满满的心意。
+translation_status: proofread
+summary: 宝可梦中心札幌工作人员精心布置的签名会休息室令增田顺一惊喜不已，不仅准备了欢迎板、装满点心的宝芬盒与树果留言，还在边桌上重现了《宝可梦 钻石·珍珠》中可达鸭挡路与竹兰登场的经典剧情，并附带动态屏幕与手工图鉴。
+description: 宝可梦中心札幌工作人员精心布置的签名会休息室令增田顺一惊喜不已，不仅准备了欢迎板、装满点心的宝芬盒与树果留言，还在边桌上重现了《宝可梦 钻石·珍珠》中可达鸭挡路与竹兰登场的经典剧情，并附带动态屏幕与手工图鉴。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターサッポロ（控室）
@@ -35,9 +35,13 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 钻石·珍珠
+  - 宝可梦战棋大师
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心札幌
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -51,8 +55,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都到了这个地步</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">要说我没有期待</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">到了这一步</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">要说我心里没有期待</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">那可就是骗人的（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -61,15 +65,15 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心札幌店的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">休息室完全超出了我的期待！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心札幌的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">休息室远远超出了我的期待！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3921825/001-ad8eddf6c0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3921825/001-ad8eddf6c0.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 欢迎板也做得好可爱！
 宝芬盒里面
-塞满了满满的点心！
+沉甸甸地塞满了点心！
 
 <br>
 
@@ -89,9 +93,9 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3921825/003-b93729a026.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3921825/003-b93729a026.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 看起来像主角的人
-被可达鸭挡住了去路！
-“可达鸭们  一直  待在那里
-不管做什么  看起来都不会动”
+去路被可达鸭挡住了！
+“可达鸭们一动不动地待在那里
+不管做什么看起来都不会动”
 
 
 <br>
@@ -104,8 +108,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3921825/004-31580d7f86.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3921825/004-31580d7f86.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-竹兰“对可达鸭们
-使用这个  说不定会好哦”
+竹兰：“对可达鸭们
+使用这个说不定会有效哦”
 
 <br>
 
@@ -116,7 +120,7 @@ entities:
 <br>
 
 
-在某个地方见过的活动（笑）
+好像在哪里见过的剧情（笑）
 
 <br>
 
@@ -128,7 +132,7 @@ entities:
 
 
 他们利用休息室的边桌
-把这个活动重现出来了！
+把这段剧情重现出来了！
 
 <br>
 
@@ -164,7 +168,7 @@ entities:
 
 
 
-宝可梦棋盘大师风格的台座（笑）
+《宝可梦战棋大师》风格的底座（笑）
 
 <br>
 
@@ -175,7 +179,7 @@ entities:
 <br>
 
 
-另外
+而且
 
 <br>
 
@@ -186,8 +190,8 @@ entities:
 <br>
 
 
-在4只可达鸭的后面
-看得出来吗？
+在4只可达鸭的深处
+大家看出来了吗？
 
 <br>
 
@@ -204,7 +208,7 @@ entities:
 <br>
 
 
-就在这儿！
+就是这里！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3921825/009-041666fdb6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3921825/009-041666fdb6.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -220,7 +224,7 @@ entities:
 <br>
 
 
-会动的！
+居然在动！
 
 <br>
 
@@ -233,9 +237,9 @@ entities:
 <br>
 
 
-里面那一块是显示器
+深处那一块其实是一台显示器
 宝可梦们
-偶尔会从里面跳出来（笑）
+偶尔还会从里面跳出来（笑）
 
 <br>
 
@@ -243,7 +247,7 @@ entities:
 <br>
 
 
-真是讲究到不得了！
+这份讲究真是绝了！
 
 <br>
 
@@ -273,7 +277,7 @@ entities:
 <br>
 
 
-宝可梦中心札幌店的
+宝可梦中心札幌的
 各位工作人员
 真的非常感谢你们！
 我太感动了！
@@ -284,7 +288,7 @@ entities:
 <br>
 
 
-下回再见啦！
+Ciao！
 
 <br>
 

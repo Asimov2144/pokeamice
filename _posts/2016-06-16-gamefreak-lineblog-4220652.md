@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年E3现场见闻
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一走访E3展区，体验《塞尔达传说》，并记录虚拟现实、怀旧游戏与新技术带来的现场感。
-description: 增田顺一走访E3展区，体验《塞尔达传说》，并记录虚拟现实、怀旧游戏与新技术带来的现场感。
+translation_status: proofread
+summary: 增田顺一走访E3 2016各大展台，感受VR与全新表现方式为游戏业界带来的新气象，记录戴着头戴显示器游玩超级任天堂《马力欧卡丁车》的趣事，并深入参观试玩《塞尔达传说》新作展区。
+description: 增田顺一走访E3 2016各大展台，感受VR与全新表现方式为游戏业界带来的新气象，记录戴着头戴显示器游玩超级任天堂《马力欧卡丁车》的趣事，并深入参观试玩《塞尔达传说》新作展区。
 search: true
 source:
   title: 増田順一 公式ブログ · E3 2016
@@ -35,22 +35,33 @@ source:
 entities:
   people:
   - 增田顺一
+  - Chad
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
+  - Eidos
+  works:
+  - GT赛车
+  - ReCore
+  - 马力欧卡丁车
+  - 塞尔达传说
+  events:
+  - E3 2016
+  - Pokémon Symphonic Evolutions
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今年的E3</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">看了各种内容</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">VR和新的表现方式等</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">游戏业界</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开始吹起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">新风的感觉！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看了很多展品，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从VR和全新的表现方式来看，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">感觉游戏业界</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">已经开始吹起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一股新风了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/002-7665dc2d81.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/002-7665dc2d81.webp" alt="" loading="lazy" width="637" height="502"></a></figure>
 
-会场的L.A.会议中心！
+作为会场的洛杉矶会展中心！
 
 <br>
 
@@ -74,14 +85,14 @@ entities:
 <br>
 
 
-它的前面是
-Gran Turismo！
+前面就是
+《GT赛车》！
 
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/004-5ecac8ceea.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/004-5ecac8ceea.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-这样比赛一定很开心！
+用这个来比赛看起来好有趣！
 
 
 <br>
@@ -91,13 +102,13 @@ Gran Turismo！
 <br>
 
 
-其他展台也逛了逛！
+我也逛了其他展台哦！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/005-fe1a178f66.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/005-fe1a178f66.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
-到处都很拥挤！
-喜欢Eidos的设定！
+到处都人山人海！
+很喜欢Eidos的世界观设定！
 
 
 <br>
@@ -107,9 +118,9 @@ Gran Turismo！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/006-56ba58f2e2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/006-56ba58f2e2.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
-ReCore由
-在《宝可梦交响进化》中
-为我们编曲的
+《ReCore》由
+在Pokémon Symphonic Evolutions中
+为我们担任编曲的
 Chad负责作曲！
 
 <br>
@@ -123,12 +134,12 @@ Chad负责作曲！
 <br>
 
 
-还有这种！
+还有这样的！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/007-0a9b37c6fb.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/007-0a9b37c6fb.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-看看这个手柄！！
+快看看这个手柄！！
 
 <br>
 
@@ -162,16 +173,16 @@ VR？
 <br>
 
 
-不对！
-是普通画面（笑）
+并不是！
+只是普通画面（笑）
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/008-9618f563b3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/008-9618f563b3.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
-                            而且玩的是
-超级任天堂的
-马力欧卡丁车（笑）
+而且玩的还是
+超级任天堂上的
+《马力欧卡丁车》（笑）
 
 <br>
 
@@ -180,7 +191,7 @@ VR？
 <br>
 
 
-好开心（笑）
+玩得好开心（笑）
 
 <br>
 
@@ -235,7 +246,7 @@ VR？
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/010-2b5ee53c4e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/010-2b5ee53c4e.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 
-                                好帅！！！
+好帅！！！
 
 <br>
 
@@ -280,7 +291,7 @@ VR？
 
 
 当然
-我也玩了！！
+我也试玩了！！
 
 
 
@@ -304,12 +315,12 @@ VR？
 
 
 气温、音量、
-武器的磨损、
-肚子会饿等等，
-这是和以往不同的
-全新感觉的
+武器损耗、
+会饿肚子等等，
+是一部与以往截然不同的、
+给人全新感受的
 《塞尔达传说》！
-                                <br>
+<br>
 
 
 
@@ -318,7 +329,7 @@ VR？
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/014-8e41d3dcca.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/014-8e41d3dcca.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
-                                        好开心！！
+真好玩！！
 
 <br>
 
@@ -329,15 +340,7 @@ VR？
 <br>
 
 
-下回再见！
-
-<br>
-
-
-
-<br>
-
-
+Ciao！
 
 <br>
 
@@ -350,13 +353,21 @@ VR？
 <br>
 
 
-（附带）
+
+<br>
+
+
+
+<br>
+
+
+（附赠）
 发现了宝可梦！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4220652/015-e45b1dec52.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4220652/015-e45b1dec52.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-谢谢！
+非常感谢！
 
 <br>
 

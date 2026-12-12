@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年洛杉矶宝可梦交响音乐会
+title: 【活动】2016年洛杉矶宝可梦交响音乐会彩排
 date: '2016-06-15'
 permalink: /gamefreak-director/lineblog-4191291/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4191291
-gf_entry_title: 【活动】2016年洛杉矶宝可梦交响音乐会
+gf_entry_title: 【活动】2016年洛杉矶宝可梦交响音乐会彩排
 gf_original_title: Pokémon Symphonic Evolution in L.A（Rehearsal）
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 - 音楽
 gf_source_tags: []
-gf_translation_title: 【活动】2016年洛杉矶宝可梦交响音乐会
+gf_translation_title: 【活动】2016年洛杉矶宝可梦交响音乐会彩排
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在洛杉矶彩排宝可梦古典音乐会，面对超大场地和顶尖管弦乐团，既紧张又期待正式开演。
-description: 增田顺一在洛杉矶彩排宝可梦古典音乐会，面对超大场地和顶尖管弦乐团，既紧张又期待正式开演。
+translation_status: proofread
+summary: 增田顺一在洛杉矶微软剧院参加Pokémon Symphonic Evolutions宝可梦交响音乐会彩排，面对宏大场地和代表好莱坞水准的管弦乐团，既紧张又期待晚间正式开演。
+description: 增田顺一在洛杉矶微软剧院参加Pokémon Symphonic Evolutions宝可梦交响音乐会彩排，面对宏大场地和代表好莱坞水准的管弦乐团，既紧张又期待晚间正式开演。
 search: true
 source:
   title: 増田順一 公式ブログ · Pokémon Symphonic Evolution in L.A（Rehearsal）
@@ -40,15 +40,17 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - Pokémon Symphonic Evolutions
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4191291/001-2557c7b89d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4191291/001-2557c7b89d.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天将在 Microsoft Theater 举行的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天将在Microsoft Theater举行的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦古典音乐会</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4191291/002-f6f6a0eb69.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4191291/002-f6f6a0eb69.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会场大得过头，吓到我了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会场大得离谱，吓得我直发怵（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">彩排！</div>
@@ -59,9 +61,9 @@ entities:
 
 
 增田也
-向管弦乐团的大家
+向管弦乐团的各位
 做了自我介绍，
-然后进行指挥排练！
+随后进行指挥彩排！
 
 <br>
 
@@ -76,9 +78,9 @@ entities:
 
 管弦乐团的各位
 
-都是代表好莱坞的
+全都是代表好莱坞的
 
-一群杰出人士！
+出色演奏家！
 
 <br>
 
@@ -98,7 +100,7 @@ entities:
 
 那么
 接下来
-晚上8点开演！
+晚上8点正式开演！
 好期待啊！！
 
 <br>
@@ -110,7 +112,7 @@ entities:
 
 
 <br>
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

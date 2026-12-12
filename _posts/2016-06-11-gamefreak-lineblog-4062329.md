@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016宝可梦交响音乐会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 从华盛顿到波士顿，增田顺一三度登台指挥宝可梦经典音乐会，分享紧张、感动与幕后伙伴的支持。
-description: 从华盛顿到波士顿，增田顺一三度登台指挥宝可梦经典音乐会，分享紧张、感动与幕后伙伴的支持。
+translation_status: proofread
+summary: '增田顺一回顾2014年华盛顿特区与2015年波士顿宝可梦世界锦标赛期间两度登台指挥《宝可梦 X·Y》结尾曲《KISEKI》的难忘经历，并预告在E3 2016洛杉矶之行将第三次赶上“Pokémon: Symphonic Evolutions”宝可梦交响音乐会，同时向主办团队致谢。'
+description: '增田顺一回顾2014年华盛顿特区与2015年波士顿宝可梦世界锦标赛期间两度登台指挥《宝可梦 X·Y》结尾曲《KISEKI》的难忘经历，并预告在E3 2016洛杉矶之行将第三次赶上“Pokémon: Symphonic Evolutions”宝可梦交响音乐会，同时向主办团队致谢。'
 search: true
 source:
   title: 増田順一 公式ブログ · 2度ある事は3度ある？
@@ -37,18 +37,29 @@ source:
 entities:
   people:
   - 增田顺一
+  - Jeron Moore
+  - Chad Seiter
+  works:
+  - 宝可梦 红·绿
+  - 宝可梦 X·Y
   organizations:
   - Game Freak
   - LINE BLOG
+  - Princeton Entertainment
+  events:
+  - 宝可梦世界锦标赛2014
+  - 宝可梦世界锦标赛2015
+  - E3 2016
+  - 'Pokémon: Symphonic Evolutions'
 ---
 
+<div class="gf-lineblog-line gf-lineblog-line--center">World Championships 2014</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Washington D.C</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">世界锦标赛2014</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">华盛顿特区</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">世界锦标赛2014</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">华盛顿特区</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我人生第一次指挥的地方！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我人生第一次担任指挥的地方！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从前一天开始，就和管弦乐团的各位一起合奏！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从前一天起就和管弦乐团的各位一起合奏排练！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/001-d5b9f94015.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/001-d5b9f94015.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
@@ -60,34 +71,34 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/003-05d4c31cae.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/003-05d4c31cae.webp" alt="" loading="lazy" width="358" height="638"></a></figure>
 
-紧张死了！
+真的紧张死了！
 
 <br>
 
 
-然后是正式演出
-地点是华纳剧院！
+接着是正式演出
+地点在华纳剧院！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/004-4623ee7a6e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/004-4623ee7a6e.webp" alt="" loading="lazy" width="639" height="534"></a></figure>
 
-演出前还挺从容的（笑）
+演出前还挺从容（笑）
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/005-1ff256532c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/005-1ff256532c.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-因为还在练习嘛
+毕竟还在排练嘛
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/006-96bfb30cb6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/006-96bfb30cb6.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-然后
-在指挥台上自拍（笑）
+说着
+还在指挥台上自拍起来（笑）
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/007-2a29947fdf.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/007-2a29947fdf.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-右上角白色的那个是指挥棒！
+右上角那个白色的就是指挥棒！
 
 <br>
 
@@ -116,7 +127,7 @@ entities:
 
 <br>
 
-人多得惊人！
+观众多得惊人！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/008-cc608a7e8c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/008-cc608a7e8c.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -133,7 +144,7 @@ entities:
 
 <br>
 
-完全从容不起来了（笑）
+瞬间一点都不从容了（笑）
 
 <br>
 
@@ -149,13 +160,13 @@ entities:
 
 <br>
 
-指挥《X・Y》的结尾曲
-《奇迹》！
+指挥《宝可梦 X·Y》的结尾曲
+《KISEKI》！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/009-1d5275f129.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/009-1d5275f129.webp" alt="" loading="lazy" width="1136" height="640"></a></figure>
 
-后来在 YouTube 上看了才发现，原来一开始就搞错了（笑）
+后来在YouTube上看录像才发现，其实一上来就挥错了（笑）
 
 
 <br>
@@ -163,13 +174,13 @@ entities:
 
 <br>
 
-结束时大家起立鼓掌
-我差点就哭出来了
+演出结束时全场起立鼓掌
+感动得差点哭出来
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/010-659ced61cb.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/010-659ced61cb.webp" alt="" loading="lazy" width="960" height="720"></a></figure>
 
-大家谢谢你们！</div>
+谢谢大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
@@ -186,17 +197,17 @@ entities:
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">World Championships 2015</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Boston</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">世界锦标赛2015</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">波士顿</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">世界锦标赛2015</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">波士顿</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我人生第二次指挥！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我人生第二次担任指挥！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/011-fd33e13ddc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/011-fd33e13ddc.webp" alt="" loading="lazy" width="838" height="853"></a></figure>
-面朝大海、像帐篷一样的开放式会场</div>
+面朝大海、宛如帐篷一般的开放式会场</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/012-df3aa09773.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/012-df3aa09773.webp" alt="" loading="lazy" width="1136" height="480"></a></figure>
-大得让人无法理解！
+大得令人难以置信！
 听说能容纳将近5000人！
 
 <br>
@@ -222,7 +233,7 @@ entities:
 
 <br>
 
-会场一点点坐满了！
+会场渐渐坐满了！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/013-dd2b01f0af.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/013-dd2b01f0af.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -230,7 +241,7 @@ entities:
 
 <br>
 
-正式演出时……
+等到正式演出时……
 
 <br>
 
@@ -248,7 +259,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/015-4409505074.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/015-4409505074.webp" alt="" loading="lazy" width="852" height="640"></a></figure>
 
-为了指挥最后一首曲子《奇迹》，登台！
+为了指挥最后一首曲子《KISEKI》，登台亮相！
 
 <br>
 
@@ -256,8 +267,8 @@ entities:
 
 <br>
 
-讲述了感激之情
-以及《奇迹》的含义
+表达了感激之情
+并讲述了《KISEKI》的含义
 
 <br>
 
@@ -265,18 +276,18 @@ entities:
 
 <br>
 
-还把皮卡丘的尾巴露了出来（笑）
+还亮出了皮卡丘的尾巴（笑）
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/016-1354c897ba.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/016-1354c897ba.webp" alt="" loading="lazy" width="1136" height="996"></a></figure>
 
-                指挥！！
+指挥！！
 
 <br>
 
 
-这场音乐会的特色之一
-就是还要配合影像！
+一边配合着这场音乐会
+极具特色的现场影像！
 
 
 
@@ -291,8 +302,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/018-dbb02b6323.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/018-dbb02b6323.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-虽然很紧张
-但指挥顺利结束了！
+虽然非常紧张
+但顺利完成了指挥！
 
 <br>
 
@@ -301,7 +312,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/019-350f7e53d3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/019-350f7e53d3.webp" alt="" loading="lazy" width="852" height="640"></a></figure>
 
-大家谢谢你们！！
+谢谢大家！！
 
 
 <br>
@@ -316,50 +327,50 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">E3   2016</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">E3 2016</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到竟然能第三次碰上这样的时机！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦经典音乐会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">「Pokémon Synphonic Evolutions」</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真没想到行程竟然第三次赶上了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦交响音乐会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“Pokémon: Symphonic Evolutions”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田我来啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田我要去啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从红·绿到X・Y的音乐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">经过管弦乐改编</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">进化成了充满感动、气势磅礴的音乐！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从《宝可梦 红·绿》到《宝可梦 X·Y》的音乐</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">经过管弦乐重新编曲</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">进化成了动人心弦、气势磅礴的乐章！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">负责运营的是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://princetonentertainment.com/current-productions/" target="_blank" rel="noopener">Princeton Entertainment</a> 先生们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://princetonentertainment.com/current-productions/" target="_blank" rel="noopener">Princeton Entertainment</a>团队</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常感谢你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Jeron的温柔以及对宝可梦的爱</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Chad的编曲以及对宝可梦的爱</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直以来都帮了我很多！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Jeron的温柔体贴与对宝可梦的热爱</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Chad的精彩编曲与对宝可梦的热爱</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直以来都帮了我大忙！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的太棒了！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这次不只是在洛杉矶</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">北美和欧洲也都有演出</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请一定找机会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去听听看哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不只是这次的洛杉矶站</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">北美和欧洲各地也都在巡演</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家请一定找机会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">去现场聆听看看哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（附带内容）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">波士顿指挥前的晚餐！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">美味的一餐给了我满满能量！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（小花絮）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在波士顿登台指挥前的晚餐！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">用这顿大餐补充了满满能量！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4062329/020-23a338c443.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4062329/020-23a338c443.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 

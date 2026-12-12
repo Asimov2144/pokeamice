@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年台湾秘密亮相
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在洛杉矶E3前意外现身台湾，以神秘嘉宾身份参加活动，品尝奶茶、小笼包并记录街头见闻。
-description: 在洛杉矶E3前意外现身台湾，以神秘嘉宾身份参加活动，品尝奶茶、小笼包并记录街头见闻。
+translation_status: proofread
+summary: 增田顺一在前往洛杉矶参加E3前顺道首次到访台湾并作为神秘嘉宾出席活动，用珍珠奶茶、捷运代币车票、热闹夜市、偶遇SCANDAL演唱会与美味小笼包一路卖关子揭晓所在地，文末还晒出航班飞越宫崎与鹿儿岛上空的见闻。
+description: 增田顺一在前往洛杉矶参加E3前顺道首次到访台湾并作为神秘嘉宾出席活动，用珍珠奶茶、捷运代币车票、热闹夜市、偶遇SCANDAL演唱会与美味小笼包一路卖关子揭晓所在地，文末还晒出航班飞越宫崎与鹿儿岛上空的见闻。
 search: true
 source:
   title: 増田順一 公式ブログ · 実は・・・
@@ -38,11 +38,14 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - SCANDAL
+  events:
+  - E3 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在洛杉矶 E3 之前</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我顺道来到了一个地方！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在去洛杉矶参加E3之前</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我顺道来了一个地方！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4073380/001-010baed705.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4073380/001-010baed705.webp" alt="" loading="lazy" width="639" height="852"></a></figure>珍珠奶茶真好喝！
 
@@ -53,8 +56,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4073380/002-aa80f5826b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4073380/002-aa80f5826b.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-车票是塑料做的代币？
-真奇怪
+车票居然是塑料代币？
+好新奇
 
 <br>
 
@@ -70,7 +73,7 @@ entities:
 
 
 菠萝？
-这个也很奇怪
+这个也很奇妙
 
 <br>
 
@@ -79,7 +82,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4073380/004-8351c2d472.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4073380/004-8351c2d472.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-好多店！气氛超热闹！！
+店铺林立！气氛超级热闹！！
 
 <br>
 
@@ -88,7 +91,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4073380/005-311b30da15.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4073380/005-311b30da15.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-就这么长着？
+就这么平常地长着？
 
 <br>
 
@@ -97,12 +100,12 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4073380/006-81fb7632d1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4073380/006-81fb7632d1.webp" alt="" loading="lazy" width="358" height="371"></a></figure>
 
-没想到<a class="gf-lineblog-source-link" href="http://lineblog.me/scandalblog_4/" target="_blank" rel="noopener">SCANDAL</a>就在
+好巧，<a class="gf-lineblog-source-link" href="http://lineblog.me/scandalblog_4/" target="_blank" rel="noopener">SCANDAL</a>竟然就在
 这么近的地方！
-现在正在现场演出！
-（没想到昨晚的夜市也是一样
+此刻正在开演唱会！
+（没想到昨晚连去的夜市都一样
 
-而且今天正式演出的时间居然也刚好相同！）
+而且今天正式开场的时间竟然也巧合地撞在了一起！）
 
 
 
@@ -117,7 +120,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4073380/007-b32290c5a6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4073380/007-b32290c5a6.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-这样能看出来吗？
+看到这个能猜出来吗？
 
 <br>
 
@@ -127,7 +130,7 @@ entities:
 
 
 小笼包
-真好吃！！
+太好吃了！！
 
 <br>
 
@@ -144,7 +147,7 @@ entities:
 <br>
 
 
-对
+没错
 
 <br>
 
@@ -161,7 +164,7 @@ entities:
 <br>
 
 
-这里！
+就是这里！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4073380/008-dae99985ad.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4073380/008-dae99985ad.webp" alt="" loading="lazy" width="355" height="415"></a></figure>
@@ -179,10 +182,10 @@ entities:
 <br>
 
 
-增田
+增田我
 作为神秘嘉宾
-首次登陆
-台湾！
+首次来到
+台湾啦！
 
 <br>
 
@@ -192,8 +195,8 @@ entities:
 
 
 活动刚刚结束，
-现在终于可以宣布我人在台湾了！
-活动现场的情况之后再说！
+现在终于可以公布我人在台湾啦！
+活动现场的盛况稍后再和大家分享！
 
 <br>
 
@@ -202,15 +205,7 @@ entities:
 <br>
 
 
-下回再见！
-
-
-<br>
-
-
-
-<br>
-
+Ciao！
 
 
 <br>
@@ -220,10 +215,18 @@ entities:
 <br>
 
 
-（附带一提）
-原来去台湾的航班
-会正好飞过宫崎和鹿儿岛的正上空，
-这是我第一次知道！
+
+<br>
+
+
+
+<br>
+
+
+（小花絮）
+原来飞往台湾的航线
+会正好从宫崎和鹿儿岛正上方飞过，
+我还是头一回知道！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4073380/009-65d968cb65.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4073380/009-65d968cb65.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>

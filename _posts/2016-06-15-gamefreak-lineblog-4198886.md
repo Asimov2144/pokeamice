@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦交响演出
+title: 【活动】2016年宝可梦交响音乐会正式演出
 date: '2016-06-15'
 permalink: /gamefreak-director/lineblog-4198886/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4198886
-gf_entry_title: 【活动】2016宝可梦交响演出
+gf_entry_title: 【活动】2016年宝可梦交响音乐会正式演出
 gf_original_title: Pokémon Symphonic Evolutions ! （本番）
 gf_archive: 2016-06
 gf_categories:
 - 音楽
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦交响演出
+gf_translation_title: 【活动】2016年宝可梦交响音乐会正式演出
 translation_available: true
-translation_status: openai-machine-translated
-summary: 洛杉矶现场，增田登台指挥交响乐团，分享相遇的意义，与观众共同庆祝宝可梦二十周年。
-description: 洛杉矶现场，增田登台指挥交响乐团，分享相遇的意义，与观众共同庆祝宝可梦二十周年。
+translation_status: proofread
+summary: 在洛杉矶举办的Pokémon Symphonic Evolutions正式演出中，增田顺一登台致谢并阐释乐曲《KISEKI》与相遇的意义，随后系上皮卡丘尾巴亲自指挥管弦乐团，与观众共庆宝可梦20周年。
+description: 在洛杉矶举办的Pokémon Symphonic Evolutions正式演出中，增田顺一登台致谢并阐释乐曲《KISEKI》与相遇的意义，随后系上皮卡丘尾巴亲自指挥管弦乐团，与观众共庆宝可梦20周年。
 search: true
 source:
   title: 増田順一 公式ブログ · Pokémon Symphonic Evolutions ! （本番）
@@ -35,14 +35,22 @@ source:
 entities:
   people:
   - 增田顺一
+  - Jeron
+  - Chad
+  - Susie
   organizations:
   - Game Freak
   - LINE BLOG
+  works:
+  - 宝可梦 太阳·月亮
+  - KISEKI
+  events:
+  - Pokémon Symphonic Evolutions
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">太棒了，L.A.的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">交响乐团！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">精彩的洛杉矶</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">管弦乐团！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4198886/001-674f529dd4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4198886/001-674f529dd4.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -50,7 +58,7 @@ entities:
 <br>
 
 
-观众融为一体的感觉！
+与观众融为一体的感觉！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4198886/002-3403eebb63.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4198886/002-3403eebb63.webp" alt="" loading="lazy" width="707" height="501"></a></figure>
@@ -67,7 +75,7 @@ entities:
 <br>
 
 
-就在这时……
+就在这样的氛围中……
 
 <br>
 
@@ -80,7 +88,7 @@ entities:
 <br>
 
 
-舞台侧边紧张不已的增田（笑）
+在舞台旁紧张不已的增田（笑）
 
 
 
@@ -126,20 +134,20 @@ entities:
 
 <br>
 
-向大家表达感谢，
+向大家表达了感谢，
 
 <br>
 
-今天早上的
-《太阳／月亮》公布，感觉怎么样？
-我还问了大家这个问题
+还问了大家：
+“今天早上公布的《宝可梦 太阳·月亮》
+感觉怎么样？”
 
 <br>
 
 
 
-                    传达“KISEKI”的含义，
-也传达相遇的重要性
+向大家传达了“KISEKI”的含义，
+以及相遇的可贵
 
 <br>
 
@@ -173,7 +181,7 @@ Jeron、Chad，谢谢你们！
 
 
 
-                    在宝可梦20周年的
+在宝可梦20周年的
 纪念之年！
 
 
@@ -199,9 +207,9 @@ Jeron、Chad，谢谢你们！
 <br>
 
 
-交响乐团的各位，
-指挥Susie，
-真的非常感谢你们！ 
+管弦乐团的各位，
+指挥家Susie，
+真的非常感谢你们！
 
 <br>
 
@@ -209,9 +217,9 @@ Jeron、Chad，谢谢你们！
 
 <br>
 
-紧张得不得了，
-但这是
-最开心的
+虽然紧张得不得了，
+但度过了
+无比快乐的
 一段时光！！
 
 <br>
@@ -220,7 +228,7 @@ Jeron、Chad，谢谢你们！
 
 <br>
 
-下回再见！
+Ciao！
 </div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

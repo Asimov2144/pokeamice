@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年台湾淡水老街之旅
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录淡水老街、八里左岸与故宫参观见闻，也分享足底按摩和正式活动前尽情享受台湾的轻松一天。
-description: 记录淡水老街、八里左岸与故宫参观见闻，也分享足底按摩和正式活动前尽情享受台湾的轻松一天。
+translation_status: proofread
+summary: 增田顺一记录在台湾正式活动开始前游览淡水老街、乘船前往八里左岸品尝海鲜并参观故宫博物院的见闻，还体验了足底与肩颈按摩，尽情享受在台湾的轻松一天。
+description: 增田顺一记录在台湾正式活动开始前游览淡水老街、乘船前往八里左岸品尝海鲜并参观故宫博物院的见闻，还体验了足底与肩颈按摩，尽情享受在台湾的轻松一天。
 search: true
 source:
   title: 増田順一 公式ブログ · 台湾:淡水老街
@@ -43,8 +43,8 @@ entities:
 昨天的一天
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4074508/001-ea69e7103f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4074508/001-ea69e7103f.webp" alt="" loading="lazy" width="1009" height="699"></a></figure>
-夜场正式活动开始前还有时间
-所以去观光了！
+离晚上的正式活动还有时间
+于是去观光了一番！
 <br>
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4074508/002-29c4ca0c83.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4074508/002-29c4ca0c83.webp" alt="" loading="lazy" width="426" height="548"></a></figure>
@@ -68,7 +68,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4074508/004-34f9d40705.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4074508/004-34f9d40705.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-感觉气氛真不错！
+总觉得氛围真不错！
 
 <br>
 
@@ -103,7 +103,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4074508/007-471615b023.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4074508/007-471615b023.webp" alt="" loading="lazy" width="639" height="680"></a></figure>
 
-背后有山的城市
+身后有山的那座小镇
 
 前往八里左岸！
 
@@ -138,7 +138,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4074508/010-f42dcb8c44.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4074508/010-f42dcb8c44.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-每样都好好吃——！
+每样都超好吃！
 
 <br>
 
@@ -147,7 +147,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4074508/011-7e7cfc51d4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4074508/011-7e7cfc51d4.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-听说卤蛋也很有名，所以买来当伴手礼！
+听说这里的卤蛋（铁蛋）也很有名，就买来当伴手礼！
 
 
 <br>
@@ -174,11 +174,11 @@ entities:
 <br>
 
 
-这里有各种各样的文化瑰宝
-虽然其中有些东西
-即使到了现代
-也依然不知道是用什么技术制作出来的
-内容非常有意思！
+这里陈列着各种各样的文化展品，
+其中甚至有些文物
+连现代都搞不清楚
+究竟是用什么技术制作出来的，
+内容非常耐人寻味！
 
 <br>
 
@@ -197,7 +197,7 @@ entities:
 <br>
 
 
-说到台湾，我就想到了这个……
+想到“说到台湾就少不了这个”……
 
 <br>
 
@@ -235,7 +235,7 @@ entities:
                             之后
                         
 
-腰部和脖子也接受了按摩
+腰部和脖子也顺便按了一番，
 整个人神清气爽！
 
 <br>
@@ -247,7 +247,7 @@ entities:
 <br>
 
 
-这次真是尽情享受台湾了！
+这次真是超尽情地享受了台湾！
 
 <br>
 
@@ -266,7 +266,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

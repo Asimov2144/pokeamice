@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年宝可梦现场彩排
+title: 【日记】2016年Treehouse Live彩排日
 date: '2016-06-14'
 permalink: /gamefreak-director/lineblog-4150839/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4150839
-gf_entry_title: 【日记】2016年宝可梦现场彩排
+gf_entry_title: 【日记】2016年Treehouse Live彩排日
 gf_original_title: Rehearsal Day （リハーサル日）
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016年宝可梦现场彩排
+gf_translation_title: 【日记】2016年Treehouse Live彩排日
 translation_available: true
-translation_status: openai-machine-translated
-summary: 从清晨到深夜进行两款作品的现场彩排，还享用了丰盛海鲜大餐，为次日的试玩与管弦乐团指挥蓄力。
-description: 从清晨到深夜进行两款作品的现场彩排，还享用了丰盛海鲜大餐，为次日的试玩与管弦乐团指挥蓄力。
+translation_status: proofread
+summary: 增田顺一记录从早到晚为《宝可梦 太阳·月亮》与《Pokémon GO》的Treehouse Live节目进行彩排的一天，分享丰盛的牛排与海鲜大餐，为次日的实机试玩直播及Pokémon Symphonic Evolutions管弦乐团指挥蓄力。
+description: 增田顺一记录从早到晚为《宝可梦 太阳·月亮》与《Pokémon GO》的Treehouse Live节目进行彩排的一天，分享丰盛的牛排与海鲜大餐，为次日的实机试玩直播及Pokémon Symphonic Evolutions管弦乐团指挥蓄力。
 search: true
 source:
   title: 増田順一 公式ブログ · Rehearsal Day （リハーサル日）
@@ -37,26 +37,31 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 太阳·月亮
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - Pokémon Symphonic Evolutions
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">今天从一大早到晚上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 太阳·月亮和</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 GO 的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Treehouse Live 的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直在进行《宝可梦 太阳·月亮》与</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《Pokémon GO》的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Treehouse Live</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">彩排！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从今天一大早开始</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我一直在彩排</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 太阳与月亮和</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 GO Treehouse Live 的环节！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Since early this morning</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">I have been rehearsing</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Pokémon Sun &amp; Moon and</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Pokémon GO Treehouse Live segments!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以说……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">结果我饿得不行，所以……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是乎……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Which made me very hungry, so...</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -103,35 +108,35 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">龙虾</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和努力完成彩排的大家一起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">美味地享用了！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们都在彩排中付出了努力，</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以吃起来格外美味！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和努力彩排的大家一起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">美美地享用了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">We worked hard in the rehearsals,</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">so it tasted amazing!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">终于</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明天……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最后，</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明天……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">明天就是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">And finally,</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Tomorrow...</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 太阳·月亮的试玩</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以及指挥管弦乐团！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》的实机试玩和</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">管弦乐团指挥！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">两场正式演出！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我会登上宝可梦 太阳与月亮</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Treehouse Live，还会在</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦交响进化中指挥一首曲子</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">I will appear on the Pokémon Sun &amp; Moon</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Treehouse Live and conduct a song at</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Pokémon Symphonic Evolutions</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">补充好能量了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">补充好能量了，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我会加油的！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这些食物给了我力量</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明天我会全力以赴！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">The food gave me power</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">to do my best tomorrow!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

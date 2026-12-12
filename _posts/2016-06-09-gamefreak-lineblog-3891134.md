@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年洛杉矶宝可梦E3
+title: 【活动】2016年洛杉矶E3宝可梦直播预告
 date: '2016-06-09'
 permalink: /gamefreak-director/lineblog-3891134/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3891134
-gf_entry_title: 【活动】2016年洛杉矶宝可梦E3
+gf_entry_title: 【活动】2016年洛杉矶E3宝可梦直播预告
 gf_original_title: E3
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016年洛杉矶宝可梦E3
+gf_translation_title: 【活动】2016年洛杉矶E3宝可梦直播预告
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一预告洛杉矶E3直播安排，宝可梦太阳月亮与宝可梦GO将带来最新情报和开发秘闻。
-description: 增田顺一预告洛杉矶E3直播安排，宝可梦太阳月亮与宝可梦GO将带来最新情报和开发秘闻。
+translation_status: proofread
+summary: '增田顺一回顾2013年E3公布《宝可梦 X·Y》的彩排现场，并预告E3 2016期间《宝可梦 太阳·月亮》与《Pokémon GO》将亮相“Nintendo Treehouse: Live @ E3 2016”及三场Niconico转播特别节目，带来最新情报与开发秘闻。'
+description: '增田顺一回顾2013年E3公布《宝可梦 X·Y》的彩排现场，并预告E3 2016期间《宝可梦 太阳·月亮》与《Pokémon GO》将亮相“Nintendo Treehouse: Live @ E3 2016”及三场Niconico转播特别节目，带来最新情报与开发秘闻。'
 search: true
 source:
   title: 増田順一 公式ブログ · E3
@@ -39,9 +39,16 @@ entities:
   - 增田顺一
   works:
   - 宝可梦 太阳·月亮
+  - 宝可梦 X·Y
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
+  events:
+  - E3 2016
+  - E3 2013
+  - 'Nintendo Treehouse: Live @ E3 2016'
 ---
 E3 2016
 
@@ -63,11 +70,11 @@ E3 2016
 <br>
 
 
-今年将在
+今年将于
 
 洛杉矶时间
 
-6月14日（星期二）至16日（星期四）举办！
+6月14日（周二）至16日（周四）举办！
 
 
 
@@ -80,9 +87,9 @@ E3 2016
 
 三年前的E3上，
 
-我们公布了宝可梦 X・Y
+我们公布了《宝可梦 X·Y》的
 
-全球首次公开的影像
+全球首次公开影像
 
 以及最新情报！
 
@@ -101,7 +108,7 @@ E3 2016
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3891134/003-e08856abad.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3891134/003-e08856abad.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-就是这样介绍PSS的！
+像这样介绍了PSS！
 
 
 
@@ -122,14 +129,14 @@ E3 2016
 <br>
 
 
-而今年，2016年，
+而在今年的2016年，
 
 游戏情报节目
 
-「Nintendo Treehouse: Live @ E3 2016」
+“Nintendo Treehouse: Live @ E3 2016”
 
 
-        这档节目
+这档节目
 
 将会播出！
 
@@ -139,13 +146,13 @@ E3 2016
 
 <br>
 
-没想到！
-『宝可梦 太阳・月亮』
-『宝可梦 GO』
+令人惊喜的是！
+《宝可梦 太阳·月亮》
+《Pokémon GO》
 
 
 
-将会
+这两款作品将
 
 在节目中亮相！
 
@@ -155,16 +162,16 @@ E3 2016
 
 当然，
 
-增田我也预定出演！
+增田我也预定登场！
 
 <br>
 
 
 <br>
 
-还会带来最新情报和开发秘闻！
+还会带来最新情报与开发秘闻！
 
-日本将通过Niconico直播
+日本方面也将通过Niconico直播
 
 进行转播！
 
@@ -175,16 +182,16 @@ E3 2016
 
 虽然因为时差
 
-是在深夜，
+时间在深夜，
 
-但一定要看哦！
+但希望大家一定要看！
 
-记得关注！
+记得关注哦！
 
 <br>
-・6月15日（星期三）凌晨1点起（日本时间）<br>
+• 6月15日（周三）凌晨1点起（日本时间）<br>
 Nintendo Treehouse: Live @ E3 2016<br>
-『宝可梦 太阳・月亮』
+《宝可梦 太阳·月亮》
 <br>
 节目页面：<a class="gf-lineblog-source-link" href="http://www.pokemon.co.jp/redirect/index.php/3977/" target="_blank" rel="noopener">http://live.nicovideo.jp/gate/lv264394788</a>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3891134/005-7e30914b14.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3891134/005-7e30914b14.webp" alt="別ウィンドウで開きます" loading="lazy" width="10" height="10"></a></figure>
@@ -193,15 +200,15 @@ Nintendo Treehouse: Live @ E3 2016<br>
 <br>
 
 
-・6月16日（星期四）凌晨2点起（日本时间）<br>
-宝可梦 GO开发者问答
+• 6月16日（周四）凌晨2点起（日本时间）<br>
+《Pokémon GO》开发者问答
 <br>
 节目页面：<a class="gf-lineblog-source-link" href="http://www.pokemon.co.jp/redirect/index.php/3978/" target="_blank" rel="noopener">http://live.nicovideo.jp/gate/lv264395696</a>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3891134/005-7e30914b14.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3891134/005-7e30914b14.webp" alt="別ウィンドウで開きます" loading="lazy" width="10" height="10"></a></figure>
 
 
 <br>
-・6月16日（星期四）23点起（日本时间）<br>
+• 6月16日（周四）23点起（日本时间）<br>
 E3 2016宝可梦特别节目
 <br>
 节目页面：<a class="gf-lineblog-source-link" href="http://www.pokemon.co.jp/redirect/index.php/3979/" target="_blank" rel="noopener">http://live.nicovideo.jp/gate/lv264397908</a>
@@ -211,16 +218,16 @@ E3 2016宝可梦特别节目
 
 <br>
 
-三个节目都一定要看哦！
+三档节目都一定要关注哦！
 
 <br>
 
-看Niconico直播，<br>
+一起收看Niconico直播，<br>
 
-让气氛更加热烈吧！！
+把气氛炒得更热吧！！
 
 <br>
-下回再见！
+Ciao！
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦日月现场试玩
+title: 【活动】2016年《太阳·月亮》首次试玩与强颚鸡母虫
 date: '2016-06-25'
 permalink: /gamefreak-director/lineblog-4457959/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4457959
-gf_entry_title: 【活动】2016年宝可梦日月现场试玩
+gf_entry_title: 【活动】2016年《太阳·月亮》首次试玩与强颚鸡母虫
 gf_original_title: アゴジムシ
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦日月现场试玩
+gf_translation_title: 【活动】2016年《太阳·月亮》首次试玩与强颚鸡母虫
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在幕张国际展示场首次现场试玩宝可梦日月，终于遇到强颚鸡母虫，现场气氛热烈。
-description: 增田顺一在幕张国际展示场首次现场试玩宝可梦日月，终于遇到强颚鸡母虫，现场气氛热烈。
+translation_status: proofread
+summary: 增田顺一在幕张展览馆举办的次世代World Hobby Fair上进行《宝可梦 太阳·月亮》日本首次现场实况试玩，终于如愿遇到野生强颚鸡母虫，并分享了会场任天堂展台与《宝可梦加傲乐》等盛况。
+description: 增田顺一在幕张展览馆举办的次世代World Hobby Fair上进行《宝可梦 太阳·月亮》日本首次现场实况试玩，终于如愿遇到野生强颚鸡母虫，并分享了会场任天堂展台与《宝可梦加傲乐》等盛况。
 search: true
 source:
   title: 増田順一 公式ブログ · アゴジムシ
@@ -39,29 +39,34 @@ entities:
   - 增田顺一
   works:
   - 宝可梦 太阳·月亮
+  - 宝可梦加傲乐
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
+  events:
+  - 次世代World Hobby Fair
+  - E3 2016
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在幕张国际展示场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">次世代世界爱好者博览会！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在幕张展览馆国际展示场</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">举办次世代World Hobby Fair！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日本首次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">进行了日本首次</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">现场实况试玩！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">担任主持的是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">知识派宝可梦艺人</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">GOLD RUSH 的田边先生！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">知性派宝可梦艺人——</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">GOLD RUSH的田边先生！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4457959/001-3c2010881e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4457959/001-3c2010881e.webp" alt="" loading="lazy" width="957" height="785"></a></figure>
 
-田边先生推荐的姿势（笑）
+摆了田边先生推荐的姿势（笑）
 
 <br>
 
@@ -69,7 +74,7 @@ entities:
 <br>
 
 
-在这个地方
+就在这个舞台上
 <br>
 
 
@@ -86,13 +91,13 @@ entities:
 <br>
 
 
-这次增田的愿望是
+这次增田我最大的心愿就是
 
 强颚鸡母虫
 <br>
 
 
-出现！
+能够出现！
 
 <br>
 
@@ -103,8 +108,8 @@ entities:
 
 <br>
 
-在E3的全球首次现场实况试玩中
-它没有出现！
+因为在E3的全球首次实况试玩中，
+它始终没有出现！
 
 <br>
 
@@ -115,8 +120,8 @@ entities:
 <br>
 
 
-其实在早上的彩排时
-它可是出现了两次！
+而且其实在早上的彩排时，
+它可是足足出现了两次呢！
 
         强颚鸡母虫！
 
@@ -131,7 +136,7 @@ entities:
 
 <br>
 
-正式开始时……
+到了正式上场……
 <br>
 
 
@@ -146,9 +151,9 @@ entities:
 猫鼬少
 ……
 
-        于是
+        接连
     
-遇到了……
+遇敌……
 
 <br>
 
@@ -156,8 +161,8 @@ entities:
 <br>
 
 糟了！！
-正式开始后它不肯出现！
-正这么想着的时候！
+正式上场居然不肯出来了！
+就在我这么想的那一刻！
 
 <br>
 
@@ -180,38 +185,32 @@ entities:
 
 <br>
 
-太好了！！
-强颚鸡母虫来了——！！
+太棒了！！
+强颚鸡母虫来啦！！
 
 <br>
 
 
 <br>
 
-忍不住……
-站起来
-摆出了胜利姿势（笑）
+我忍不住……
+直接站起身
+挥拳欢呼起来了（笑）
 
 <br>
 
 
 <br>
 
-谢谢前来现场的大家！
+感谢来到现场的各位！
 
-现场那种让人心跳加速的感觉
+现场那种令人心跳加速的紧张感
 
-真不错呀！
-
-<br>
-
-很开心！
+真棒啊！
 
 <br>
 
-
-<br>
-
+玩得太开心了！
 
 <br>
 
@@ -225,9 +224,15 @@ entities:
 <br>
 
 
-然后
+<br>
 
-WHF会场是……
+
+<br>
+
+
+接着，
+
+来看看WHF会场……
 
 <br>
 
@@ -244,7 +249,7 @@ WHF会场是……
 
 任天堂的展台也是
 
-太阳·月亮！
+《太阳·月亮》！
 
 
 
@@ -258,7 +263,7 @@ WHF会场是……
 
 
 
-宝可梦的历史也有展示！
+现场还展示了宝可梦的历史！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4457959/006-7f3e5399d8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4457959/006-7f3e5399d8.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -267,7 +272,7 @@ WHF会场是……
 <br>
 
 
-宝可梦扭蛋也有！
+宝可梦扭蛋机也有！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4457959/007-e021ef4b92.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4457959/007-e021ef4b92.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -276,7 +281,7 @@ WHF会场是……
 <br>
 
 
-气势十足的宝可梦加傲乐！
+气势十足的《宝可梦加傲乐》！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4457959/008-1a7f20dba7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4457959/008-1a7f20dba7.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -285,18 +290,18 @@ WHF会场是……
 <br>
 
 
-宝可梦也
-气氛热烈到不行的
-次世代世界爱好者博览会！
+宝可梦展区同样
+气氛火热到爆棚的
+次世代World Hobby Fair！
 
 <br>
 
 
 <br>
 
-在那里的现场试玩中
+在这场现场实况试玩中，
 强颚鸡母虫
-能出现真是太好了！！！
+能够出现真是太好了！！！
 
 <br>
 
@@ -308,7 +313,7 @@ WHF会场是……
 
 <br>
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

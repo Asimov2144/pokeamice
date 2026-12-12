@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年发型变身
 translation_available: true
-translation_status: openai-machine-translated
-summary: 为了在法国巴黎的活动上独自登台，增田剪短头发并换了明亮发色，以全新的心情迎接挑战。
-description: 为了在法国巴黎的活动上独自登台，增田剪短头发并换了明亮发色，以全新的心情迎接挑战。
+translation_status: proofread
+summary: 为了在法国巴黎Japan Expo 2016的宝可梦20周年活动上独自登台，增田顺一剪短过长的头发并染了更明亮的发色，以焕然一新的心情迎接挑战。
+description: 为了在法国巴黎Japan Expo 2016的宝可梦20周年活动上独自登台，增田顺一剪短过长的头发并染了更明亮的发色，以焕然一新的心情迎接挑战。
 search: true
 source:
   title: 増田順一 公式ブログ · 変身
@@ -38,6 +38,8 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - Japan Expo 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -48,19 +50,19 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">7月7日的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦20周年活动上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在约4000人的会场里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">好像要一个人讲话</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以外表也很重要（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在4000人规模的会场里</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">好像要我一个人讲话，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所以形象也很重要（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以呢……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是呢……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4619388/001-4ee8c96e1f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4619388/001-4ee8c96e1f.webp" alt="" loading="lazy" width="729" height="910"></a></figure>
 
-染得还均匀吗……
+不知道有没有好好上色呢……
 
 
 <br>
@@ -69,11 +71,11 @@ entities:
 
 <br>
 
-头发长得太过分了
+头发长得太长
 <br>
 
 
-昨天为止还对付不了这头发的增田
+直到昨天还完全打理不了的增田
 
 <br>
 
@@ -82,7 +84,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4619388/002-32f5476ba4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4619388/002-32f5476ba4.webp" alt="" loading="lazy" width="628" height="838"></a></figure>
 
-得想想办法了……
+非得想想办法不可……
 
 
 <br>
@@ -107,8 +109,8 @@ entities:
 
 <br>
 
-以清爽的发型
-变身成更加积极的自己（笑）
+换上清爽的发型
+变身成积极向上的自己（笑）
 
 <br>
 
@@ -117,7 +119,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4619388/003-62bc32c24d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4619388/003-62bc32c24d.webp" alt="" loading="lazy" width="636" height="850"></a></figure>
 
-清爽！发色也请人染得更明亮了！
+好清爽！发色也请人染得更明亮了！
 
 
 <br>
@@ -125,10 +127,10 @@ entities:
 
 <br>
 
-来吧
+好啦，
 心情、发型和发色
 全都焕然一新！
-今天也努力向前吧！！
+今天也继续加油吧！！
 
 <br>
 
@@ -139,7 +141,7 @@ entities:
 <br>
 
 
-            下回再见！</div>
+            Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

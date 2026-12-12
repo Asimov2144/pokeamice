@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦总选举
+title: 【活动】2016年宝可梦总选举结果公布典礼
 date: '2016-06-06'
 permalink: /gamefreak-director/lineblog-3895109/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3895109
-gf_entry_title: 【活动】2016年宝可梦总选举
+gf_entry_title: 【活动】2016年宝可梦总选举结果公布典礼
 gf_original_title: ポケモン総選挙セレモニー！LINE LIVEにて放送！
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦总选举
+gf_translation_title: 【活动】2016年宝可梦总选举结果公布典礼
 translation_available: true
-translation_status: openai-machine-translated
-summary: 结果公布典礼将通过直播服务播出，增田顺一也会登台，还会揭晓大家选出的礼物宝可梦。
-description: 结果公布典礼将通过直播服务播出，增田顺一也会登台，还会揭晓大家选出的礼物宝可梦。
+translation_status: proofread
+summary: 增田顺一预告“宝可梦总选举720结果公布典礼”将于6月7日在LINE LIVE直播，揭晓在电影《波尔凯尼恩与机巧的玛机雅娜》中赠送的第一名宝可梦，并介绍中川翔子、佐香智久、松本梨香，以及石原恒和、田中宏和与自己一同登台的嘉宾阵容。
+description: 增田顺一预告“宝可梦总选举720结果公布典礼”将于6月7日在LINE LIVE直播，揭晓在电影《波尔凯尼恩与机巧的玛机雅娜》中赠送的第一名宝可梦，并介绍中川翔子、佐香智久、松本梨香，以及石原恒和、田中宏和与自己一同登台的嘉宾阵容。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン総選挙セレモニー！LINE LIVEにて放送！
@@ -37,15 +37,27 @@ source:
 entities:
   people:
   - 增田顺一
+  - 中川翔子
+  - 佐香智久
+  - 松本梨香
+  - 石原恒和
+  - 田中宏和
+  works:
+  - 波尔凯尼恩与机巧的玛机雅娜
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦公司
+  - Creatures
+  - LINE
+  events:
+  - 宝可梦总选举720
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3895109/001-f38a90f750.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3895109/001-f38a90f750.webp" alt="" loading="lazy" width="640" height="635"></a></figure>
 
 
-            「宝可梦们好！」
+            “宝可你好！”
 
 <br>
 
@@ -53,10 +65,10 @@ entities:
 <br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">「宝可梦总选举720</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">结果公布典礼」</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“宝可梦总选举720</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">结果公布典礼”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">6月7日（周二）18:10〜19:30</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">6月7日（周二）18:10-19:30</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 将通过直播服务
 
@@ -79,7 +91,7 @@ LINE LIVE
 
 《波尔凯尼恩与机巧的玛机雅娜》
 
-中将作为礼物送出的
+中将赠送的
 
 由大家投票选出的宝可梦！
 
@@ -96,12 +108,12 @@ LINE LIVE
 
 
 
-720只宝可梦之巅
+立于720只宝可梦之巅
 
 <br>
 
 
-闪耀着荣耀光芒的第1名
+荣膺第1名的
 
 <br>
 
@@ -130,7 +142,7 @@ LINE LIVE
 
 
 
-究竟是哪只宝可梦呢？
+究竟会是哪只宝可梦呢？
 
 <br>
 
@@ -143,9 +155,9 @@ LINE LIVE
 
 <br>
 
-以及
+还有
 
-增田投票的可达鸭呢？（笑）
+增田投票的可达鸭又会如何呢？（笑）
 
 <br>
 
@@ -164,9 +176,9 @@ LINE LIVE
 出演嘉宾有<br>
  
 
-中川翔子女士・佐香智久
+中川翔子、佐香智久
 
-松本梨香女士
+松本梨香
 
 <br>
 
@@ -182,7 +194,7 @@ LINE LIVE
 <br>
 
 
-<a class="gf-lineblog-source-link" href="http://www.creatures.co.jp" target="_blank" rel="noopener">Creatures公司</a>社长
+<a class="gf-lineblog-source-link" href="http://www.creatures.co.jp" target="_blank" rel="noopener">Creatures株式会社</a>社长
 
 田中先生
 
@@ -190,10 +202,10 @@ LINE LIVE
 <br>
 
 
-增田
+以及增田
 
 
-将登台！
+将一同登台！
 
 <br>
 <br>
@@ -214,9 +226,8 @@ LINE LIVE
 <br>
 
 
-会变成什么样子呢
-满心都是不安
-不过（笑）
+虽然完全不知道会变成什么样子
+满心都是忐忑（笑）
 
 <br>
 
@@ -227,9 +238,9 @@ LINE LIVE
 <br>
 
 
-感觉会成为相当
-稀有的影像！
-就像增田的 egg 脸一样
+预感会成为
+堪比增田的egg特效脸一样
+相当珍稀的影像！
 
 <br>
 
@@ -247,7 +258,7 @@ LINE LIVE
 <br>
 
 
-下回再见啦！
+Ciao！
 
 <br>
 
@@ -260,14 +271,14 @@ LINE LIVE
 
 （附赠）
 
-LINE的应用
+LINE推出的应用
 
-egg可以变成动物和各种角色
+egg可以让人变身成动物和各种角色
 
-不仅能拍照片，也能拍视频！
+不仅能拍照片，还能拍视频！
 
 太棒了！
-（不是宣传（笑））
+（真不是打广告哦（笑））
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

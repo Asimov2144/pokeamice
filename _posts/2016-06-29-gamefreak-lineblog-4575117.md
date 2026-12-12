@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016波尔凯尼恩电影试映
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一参加电影试映会后大受感动，热情推荐波尔凯尼恩与玛机雅娜的全新剧场版。
-description: 增田顺一参加电影试映会后大受感动，热情推荐波尔凯尼恩与玛机雅娜的全新剧场版。
+translation_status: proofread
+summary: 增田顺一在五反田IMAGICA参加剧场版《波尔凯尼恩与机巧的玛机雅娜》试映会后大受感动，盛赞影片世界观与演出，并惊喜发现玛机雅娜由声优寺崎裕香配音。
+description: 增田顺一在五反田IMAGICA参加剧场版《波尔凯尼恩与机巧的玛机雅娜》试映会后大受感动，盛赞影片世界观与演出，并惊喜发现玛机雅娜由声优寺崎裕香配音。
 search: true
 source:
   title: 増田順一 公式ブログ · ボルケニオンとマギアナ
@@ -35,17 +35,21 @@ source:
 entities:
   people:
   - 增田顺一
+  - 寺崎裕香
+  works:
+  - 波尔凯尼恩与机巧的玛机雅娜
   organizations:
   - Game Freak
   - LINE BLOG
+  - IMAGICA
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">糟糕！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">太绝了！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">波尔凯尼恩也好</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">玛机雅娜也好</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都让我感动得不得了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都让我感动到不行！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4575117/001-af1a14621c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4575117/001-af1a14621c.webp" alt="" loading="lazy" width="459" height="640"></a></figure>
 
@@ -54,10 +58,10 @@ entities:
 
 
 
-这个电影
-这两只宝可梦都太棒了
-看点满满
-糟糕！！
+这部电影
+两只宝可梦都超棒，
+看点满满，
+简直太绝了！！
 
 <br>
 
@@ -70,10 +74,10 @@ entities:
 <br>
 
 
-世界观的构建
-创意的巧妙结合
-还有演出和音效
-全都是新的！
+从世界观的构建
+到创意的叠加碰撞，
+乃至演出和音效
+全都耳目一新！！
 
 <br>
 
@@ -91,8 +95,8 @@ entities:
 
 
 
-主题也令人感慨万千！
-增田真的感动得不得了！
+主题也令人深有感触！
+增田我真是超级感动！
 
 <br>
 
@@ -121,55 +125,55 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4575117/002-43c40f92a6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4575117/002-43c40f92a6.webp" alt="" loading="lazy" width="519" height="751"></a></figure>
 
-五反田的Imagica公司
+五反田的IMAGICA
 
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">虽然是第一次看……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然也是第一次了解到这么多事情……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也第一次了解到了许多内容……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">超级感动！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">实在太有趣了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">实在太精彩了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能说的就是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我能说的只有……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个电影</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这部电影</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请大家一定要去看！！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">它已经成为一部</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">超级推荐的电影！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家一定要去看！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不只是宝可梦粉丝</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">成品真的是一部</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">超级值得推荐的电影！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦粉丝自不必说，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就连不了解宝可梦的人</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也请一定要去看！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也请一定要去看看！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">啊！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后我还发现了一件事！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有我的一个发现！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">玛机雅娜酱……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也就是“特拉奇”</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">寺崎先生！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">居然是人称“特拉奇”的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">寺崎小姐！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真是吓了我一跳（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://mobile.twitter.com/terachan0804/" target="_blank" rel="noopener">https://mobile.twitter.com/terachan0804/</a>
@@ -194,12 +198,12 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家也一起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从这部电影开始</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">热热闹闹地迎接夏天吧Z！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就从这部电影开始</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">嗨翻这个夏天吧Z！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

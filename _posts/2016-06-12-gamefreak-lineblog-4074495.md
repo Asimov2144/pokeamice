@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016台湾士林夜市的可达鸭
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在台湾士林夜市偶遇可达鸭，增田顺一还分享了秘密嘉宾登台时穿着它的趣事。
-description: 在台湾士林夜市偶遇可达鸭，增田顺一还分享了秘密嘉宾登台时穿着它的趣事。
+translation_status: proofread
+summary: 增田顺一分享在台北士林夜市买到的可达鸭袜子，称赞可达鸭的中文名十分可爱，并透露自己作为秘密嘉宾登台时其实一直穿着它。
+description: 增田顺一分享在台北士林夜市买到的可达鸭袜子，称赞可达鸭的中文名十分可爱，并透露自己作为秘密嘉宾登台时其实一直穿着它。
 search: true
 source:
   title: 増田順一 公式ブログ · 台湾:可達鴨（こだや）
@@ -41,9 +41,9 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">台湾的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在台湾的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">士林夜市</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">买到啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">买下来啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4074495/001-bae2caac54.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4074495/001-bae2caac54.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -57,7 +57,7 @@ entities:
 
 
 可达鸭的中文名
-“可达鸭”好可爱（笑）
+“可达鸭”念起来好可爱（笑）
 
 <br>
 
@@ -70,7 +70,7 @@ entities:
 <br>
 
 
-台湾居然
+没想到在台湾
 会有这样的邂逅（笑）
 
 
@@ -95,7 +95,7 @@ entities:
 
 台北的
 士林夜市
-太厉害了！
+真不容小觑！
 
 <br>
 
@@ -104,15 +104,15 @@ entities:
 <br>
 
 
-然后
-这个……
+而且
+这双……
 
 <br>
 
 
 作为秘密嘉宾
-登台时
-增田穿着它这件事
+登台的时候
+增田脚上就穿着它这件事
 可没人知道（笑）
 
 <br>
@@ -126,7 +126,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

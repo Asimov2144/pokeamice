@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦总选举结果公布
+title: 【活动】2016宝可梦总选举720结果公布
 date: '2016-06-08'
 permalink: /gamefreak-director/lineblog-3991437/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3991437
-gf_entry_title: 【活动】2016宝可梦总选举结果公布
+gf_entry_title: 【活动】2016宝可梦总选举720结果公布
 gf_original_title: 総選挙720結果発表セレモニー
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦总选举结果公布
+gf_translation_title: 【活动】2016宝可梦总选举720结果公布
 translation_available: true
-translation_status: openai-machine-translated
-summary: 宝可梦总选举720结果揭晓，甲贺忍蛙夺得第一。增田记录现场典礼、LINE LIVE后续谈话，以及可达鸭的排名。
-description: 宝可梦总选举720结果揭晓，甲贺忍蛙夺得第一。增田记录现场典礼、LINE LIVE后续谈话，以及可达鸭的排名。
+translation_status: proofread
+summary: 宝可梦总选举720结果公布典礼在TOHO电影院六本木新城举行，甲贺忍蛙从720只宝可梦中夺得第一，将以携带大师球的特别形式赠送给玩家。增田顺一记录了与田中宏和、石原恒和及众嘉宾的现场花絮和LINE LIVE后续访谈，并在文末分享了可达鸭位列第141名的趣闻。
+description: 宝可梦总选举720结果公布典礼在TOHO电影院六本木新城举行，甲贺忍蛙从720只宝可梦中夺得第一，将以携带大师球的特别形式赠送给玩家。增田顺一记录了与田中宏和、石原恒和及众嘉宾的现场花絮和LINE LIVE后续访谈，并在文末分享了可达鸭位列第141名的趣闻。
 search: true
 source:
   title: 増田順一 公式ブログ · 総選挙720結果発表セレモニー
@@ -37,29 +37,38 @@ source:
 entities:
   people:
   - 增田顺一
+  - 田中宏和
+  - 石原恒和
+  - 佐香智久
+  - 松本梨香
+  - 中川翔子
   organizations:
   - Game Freak
   - LINE BLOG
+  - Creatures
+  - 宝可梦公司
+  events:
+  - 宝可梦总选举720
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都看到了吗？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都看过了吗？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在TOHO电影院六本木新城举行的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦总选举720的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦总选举720</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">结果公布典礼！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">LINE LIVE上也</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在LINE LIVE上也</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">进行了直播！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还没看过的朋友</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">首先</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请从这里观看吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请先</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从这里观看吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↓</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://live.line.me/r/channels/21/broadcast/5287" target="_blank" rel="noopener">宝可梦总选举720结果公布典礼</a></div>
@@ -67,12 +76,12 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从换衣服</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从换装</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">开始的这场典礼（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/001-4a4a5a37d5.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/001-4a4a5a37d5.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-放松的田中先生和一脸紧张的增田（笑）
+神态放松的田中先生和一脸紧张的增田（笑）
 
 <br>
 
@@ -102,13 +111,10 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/003-ee25d74731.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/003-ee25d74731.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-开始前的三人合照！
-从左起
+开场前的三人合影！
+从左至右：
 
-CREATURES田中先生・宝可梦石原先生・增田
-
-
-<br>
+Creatures的田中先生、宝可梦公司的石原先生、增田
 
 
 <br>
@@ -117,7 +123,10 @@ CREATURES田中先生・宝可梦石原先生・增田
 <br>
 
 
-然后
+<br>
+
+
+随后
 前往会场！
 
 <br>
@@ -129,11 +138,11 @@ CREATURES田中先生・宝可梦石原先生・增田
 
 <br>
 
-佐香君精彩的主持
-以及松本梨香女士的
-“去收服宝可梦吧！”
-就这样
-正式开始了！
+伴随着佐香君精彩的主持
+以及松本梨香女士的一声
+“收服宝可梦了！”
+由此
+正式拉开帷幕！
 
 <br>
 
@@ -146,7 +155,7 @@ CREATURES田中先生・宝可梦石原先生・增田
 
 <br>
 
-            增田也登台了！
+增田也登台了！
 
 <br>
 
@@ -154,7 +163,7 @@ CREATURES田中先生・宝可梦石原先生・增田
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/004-02cbe6b6bf.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/004-02cbe6b6bf.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-LINE LIVE画面
+截取自LINE LIVE直播画面
 
 <br>
 
@@ -172,7 +181,7 @@ LINE LIVE画面
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/006-346354842d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/006-346354842d.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-720只宝可梦中的第一名是……
+720只宝可梦中的第一名究竟是……
 
 <br>
 
@@ -237,7 +246,7 @@ LINE LIVE画面
 <br>
 
 会场里
-甲贺忍蛙登场！
+甲贺忍蛙登场了！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/008-7c76046d80.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/008-7c76046d80.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -260,9 +269,9 @@ LINE LIVE画面
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/011-d7f912566b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/011-d7f912566b.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
-                                从720只宝可梦中
-被选为第一名的
-是甲贺忍蛙！
+从720只宝可梦中
+被选为第1名的
+正是甲贺忍蛙！
 
 <br>
 
@@ -270,14 +279,14 @@ LINE LIVE画面
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/012-92c30a152b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/012-92c30a152b.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-希望投票给我们的大家
+希望参与投票的大家
 都能捕捉到自己喜欢的宝可梦
-（平时不会让它携带这个）
+（平时可不会让它携带这个哦）
 
-这是总选举这一特别的机会
-所以就让甲贺忍蛙
+趁着总选举这个特别的机会
+我们决定让甲贺忍蛙
 携带大师球
-作为礼物送给大家！
+作为礼物赠送给大家！
 
 <br>
 
@@ -287,14 +296,14 @@ LINE LIVE画面
 
 <br>
 
-最后是拍摄会！
+最后是合影拍摄会！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/013-4c05abd3df.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/013-4c05abd3df.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
 
 
 
-抿嘴（笑）
+咧嘴一笑（笑）
 
 <br>
 
@@ -302,13 +311,12 @@ LINE LIVE画面
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/014-3de89d621e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/014-3de89d621e.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-                                                就这样
-                                            
-典礼顺利结束了！
+就这样
+典礼顺利落幕了！
 
 <br>
 
-感谢来到会场的各位！
+感谢来到现场的各位！
 
 <br>
 
@@ -320,8 +328,7 @@ LINE LIVE画面
 
 
 然后
-
-                                                结束之后
+活动结束后
 
 <br>
 
@@ -339,7 +346,7 @@ LINE LIVE画面
 
 <br>
 
-甲贺忍蛙也来啦！
+甲贺忍蛙也一起！
 
 <br>
 
@@ -347,7 +354,7 @@ LINE LIVE画面
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/016-0335b3cc31.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/016-0335b3cc31.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-辛苦大家了！
+大家辛苦了！
 
 <br>
 
@@ -370,9 +377,9 @@ LINE LIVE画面
 
 <br>
 
-然后
+接着
 LINE LIVE上的
-后续谈话
+后续访谈
 开始了！
 
 
@@ -389,8 +396,8 @@ LINE LIVE上的
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/018-31ef398279.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/018-31ef398279.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-和佐香君、Shokotan、松本梨香女士
-聊天
+和佐香君、中川翔子、松本梨香女士
+聊得
 特别开心（笑）
 
 <br>
@@ -400,7 +407,7 @@ LINE LIVE上的
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/019-e1b013ebfc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/019-e1b013ebfc.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 正在查看LINE LIVE的
-评论（笑）
+观众评论（笑）
 
 <br>
 
@@ -408,7 +415,7 @@ LINE LIVE上的
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3991437/020-86dbaad968.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3991437/020-86dbaad968.webp" alt="" loading="lazy" width="358" height="200"></a></figure>
 
-感谢收看节目的
+感谢收看直播的
 各位！
 
 <br>
@@ -416,12 +423,12 @@ LINE LIVE上的
 
 <br>
 
-感谢担任精彩MC的
+感谢担任精彩主持的
 佐香君
 
 <br>
 
-Shokotan
+中川翔子
 松本梨香女士
 PANTHER的各位
 谢谢大家！
@@ -431,7 +438,7 @@ PANTHER的各位
 
 <br>
 
-下回再见！
+Ciao！
 
 <br>
 
@@ -444,23 +451,23 @@ PANTHER的各位
 
 <br>
 
-（附带内容）
+（小花絮）
 倒数第一的第720名是
 爆香猿
 
 <br>
 
-据说是这样……
+虽说如此……
 
 <br>
 
 因为有点在意
-所以问了可达鸭的排名
+便打听了一下可达鸭的名次
 结果是第141名！
 
 <br>
 
-可达鸭加油了！（笑）
+可达鸭很努力了！（笑）
 
 <br></div>
 
