@@ -105,7 +105,7 @@ def check_found_print_sources(site: Path) -> None:
     cases = {
         "np-265": ("interview-nintendo-power-bw-masuda-sugimori", "18–20", "https://reetroz.com/issue/nintendo-power-265?p=20"),
         "np-240": ("interview-nintendo-power-masuda-gens-1-4", "42–44", "https://reetroz.com/issue/nintendo-power-240?p=44"),
-        "famimaga64-28": ("interview-famimaga-tajiri-pokemon2-secret", "70", "https://archive.org/details/famimaga-64-issue-28-january-1998-600dpi-ozidual/page/n69/mode/1up"),
+        "famimaga64-28": ("scan-famimaga64-1998-01-tajiri-yuuki-interview", "70", "https://archive.org/details/famimaga-64-issue-28-january-1998-600dpi-ozidual/page/n69/mode/1up"),
     }
     for key, (slug, pages, url) in cases.items():
         cards = wanted.select(f"article#{key}")
@@ -130,8 +130,10 @@ def check_found_print_sources(site: Path) -> None:
         article = read(article_paths[0]) if article_paths else None
         notes = article.select(".ed-cover aside.ed-wanted-note") if article else []
         matching = [n for n in notes if any(a.get("href") == url for a in n.select("a"))]
-        check(len(matching) == 1 and "尚未按原刊逐段校对" in matching[0].get_text()
-              and "原页未在本站托管" in matching[0].get_text(),
+        note_text = matching[0].get_text() if matching else ""
+        expected_status = "已据外部原刊扫描逐字转写并人工精校译文" if slug.startswith("scan-") else "尚未按原刊逐段校对"
+        check(len(matching) == 1 and expected_status in note_text
+              and "原页未在本站托管" in note_text,
               f"article: {key} visibly separates the scan from its existing text")
         check(not any("原刊征集" in n.get_text() for n in notes),
               f"article: {key} no longer claims the original pages are missing")
