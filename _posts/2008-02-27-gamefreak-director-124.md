@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】宝可梦诞生12周年
 gf_archive: 2008-02
 gf_categories:
 - ポケモン
-summary: '2 月 27 日是《宝可梦 红·绿》在日本发售的纪念日，部长专栏回顾当年的开发心情，感谢全世界的支持，并表示宝可梦今后也会继续进化。'
+summary: 2月27日是《宝可梦 红·绿》在日本发售12周年纪念日，增田顺一回望当年的开发初心，感谢全世界玩家的支持，并表示宝可梦今后仍将不断进化。
 gf_translation_title: 【开发日记】宝可梦诞生12周年
-gf_translation_summary: 2月27日。 在日本的这一天，Game Boy 软件《宝可梦 红·绿》发售了。 这是皮卡丘、妙蛙花、喷火龙、喵喵和超梦来
+gf_translation_summary: 2月27日是《宝可梦 红·绿》在日本发售12周年纪念日，增田顺一回望当年的开发初心，感谢全世界玩家的支持，并表示宝可梦今后仍将不断进化。
 search: true
 source:
   title: 増田部長のめざめるパワー 第124回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-124
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 7
 glossary_missing_targets: []
 entities:
@@ -48,35 +48,35 @@ entities:
 
 2月27日。
 
-在日本的这一天，Game Boy 软件《宝可梦 红·绿》发售了。
+在日本的这一天，Game Boy 游戏软件《宝可梦 红·绿》正式发售。
 
-这是皮卡丘、妙蛙花、喷火龙、喵喵和超梦来到这个世界的日子。
+这是皮卡丘、妙蛙花、喷火龙、喵喵和超梦等宝可梦来到这个世界的日子。
 
-没错，今天对于宝可梦来说，对于 GAME FREAK 来说，
+没错，今天对于宝可梦而言，对于 GAME FREAK 而言，
 
-对于包括我在内的开发团队成员来说，都是一个有着特殊意义的日子。
+对于包括我增田在内的开发团队成员而言，都是一个有着特殊意义的日子。
 
-当年的工作人员如今也依然在公司里充满活力地进行开发，
+当年的工作人员们如今也依然在公司里精力充沛地投入开发，
 
-而今天也是一个回顾过去的好时机。
+而今天也是一个回顾过去的好契机。
 
 创作出更好的作品。
 
-比起昨天，今天要创作出更好的作品——我们每天都怀着这样的心情努力着。
+今天要比昨天创作出更好的作品——我们每天都怀着这样的心情努力着。
 
-这份心情，和当时没有任何不同。
+这份心情，和当年相比没有任何改变。
 
-今后，我也想继续珍惜这份心情。
+今后，我也想继续珍视这份心情。
 
-然后……
+还有……
 
-在全世界各位的支持下，我们终于迎来了这第12个年头。
+在全世界各位的支持下，我们得以迎来这12周年。
 
-真的非常感谢大家。
+真的非常感激大家。
 
 谢谢你们！
 
-宝可梦今后也还会继续不断进化！
+今后，宝可梦依然还会继续不断进化！
 
 下回再见啦！
 

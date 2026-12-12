@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 123
-gf_entry_title: 【活动日记】2008年宝可梦俱乐部派对
+gf_entry_title: 【活动日记】2008年宝可梦发烧友俱乐部派对
 gf_archive: 2008-02
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一记录大阪京瓷巨蛋的会员活动：孩子们与宝可梦一起寻找谢米，并用花朵向父母表达感谢。
-gf_translation_title: 【活动日记】2008年宝可梦俱乐部派对
-gf_translation_summary: 增田顺一记录大阪京瓷巨蛋的会员活动：孩子们与宝可梦一起寻找谢米，并用花朵向父母表达感谢。
+summary: 增田顺一记录在大阪京瓷巨蛋举办的“宝可梦发烧友俱乐部派对”：现场观众与宝可梦齐心寻找幻之宝可梦谢米，孩子们最后还用花朵向父母表达了感谢。
+gf_translation_title: 【活动日记】2008年宝可梦发烧友俱乐部派对
+gf_translation_summary: 增田顺一记录在大阪京瓷巨蛋举办的“宝可梦发烧友俱乐部派对”：现场观众与宝可梦齐心寻找幻之宝可梦谢米，孩子们最后还用花朵向父母表达了感谢。
 search: true
 source:
   title: 増田部長のめざめるパワー 第123回
@@ -29,18 +29,17 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-123
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 4
-glossary_missing_targets:
-- 大钳蟹
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
   organizations:
     - "Game Freak"
   events:
-    - "宝可梦大爱俱乐部派对"
+    - "宝可梦发烧友俱乐部派对"
 
 ---
 
@@ -48,79 +47,79 @@ entities:
 
 ## 中文译文
 
-2月24日（星期日），我去了大阪府京瓷巨蛋举办的
+2月24日（星期日），我去了在大阪府京瓷巨蛋举办的
 
-“宝可梦大爱俱乐部派对”！
+“宝可梦发烧友俱乐部派对”！
 
-这是仅限会员参加的活动。
+这是一场会员限定活动。
 
-这场活动分为上午场和下午场。
+活动分为上午场和下午场。
 
-现场人多得不得了，气氛也热烈得不得了！
+现场的人气之旺、氛围之热烈简直惊人！
 
-各种各样的游戏让爸爸妈妈们也纷纷参加，现场热闹极了。
+爸爸妈妈们也纷纷参与到会场里的各种游戏中，现场热闹非凡。
 
 京瓷巨蛋有棒球场那么大，场地非常宽敞，
 
-可现场热闹到让人完全感觉不到场地有多大。
+但现场热闹得让人完全感觉不到场地有多大。
 
-哎呀，果然活动还是很有意思啊。
+哎呀，活动果然还是很有意思啊。
 
-气氛真的特别热烈。
+气氛格外高涨。
 
-我东看看、西看看，对游戏规则赞叹不已，
+我东看看、西瞧瞧，一边佩服着各种游戏的规则设计，
 
-又拍了些照片，结果……
+一边拍着照片，就在这时……
 
-人群开始朝舞台那边聚集了。
+人群开始朝舞台那边聚拢过去。
 
 没错。
 
-原来，宝可梦们即将登场的舞台就要开始了！
+原来，宝可梦们即将登场的舞台演出马上就要开始了！
 
-入口处给孩子们发了“花”。（这是做什么用的呢？）
+入口处给孩子们分发了“花”。（这是干什么用的呢？）
 
-在这个舞台上，
+这场舞台演出——
 
-以姐姐为首，观众和宝可梦们团结一心，
+由主持人姐姐带头，观众们与宝可梦们齐心协力，
 
-大家一起寻找传说中的宝可梦——谢米。
+大家一起寻找幻之宝可梦——谢米。
 
-全场观众齐声呼唤宝可梦的名字，共同面对一个又一个困难。
+全场观众齐声呼唤宝可梦的名字，一起勇敢面对重重困难。
 
-终于，冒险接近尾声的时候，
+终于，当冒险步入尾声之时，
 
 孩子们一齐把“花”高高举向天空！
 
-2500人的花海！（原来是这时候用啊！）
+2500人组成的花海！（原来是在这里用的啊！）
 
-谢米被这份美丽和感激之情打动，现身了！
+谢米被这份美丽与感激之情打动，现身了！
 
 哎呀，太好了，太好了。
 
-最后，孩子们把“花”饱含感激之情地，
+到了最后，孩子们把饱含感激之情的“花”，
 
-作为礼物送给了妈妈和爸爸！！
+亲手作为礼物送给了妈妈和爸爸！！
 
-孩子们说着：“一直以来，谢谢你们！”真是美丽的一幕。
+孩子们说着“一直以来，谢谢你们！”，真是无比美丽的一幕。
 
-在形形色色的活动中，
+在形形色色的活动之中，
 
-这次尤其让我感受到了一股温暖的心情！
+这次的活动尤其让我收获了一份格外温暖的心情！
 
-没能去参加的朋友们！说不定以后还会有机会。
+没能去成的朋友！以后说不定还会有机会哦。
 
-大爱俱乐部，大家一定要留意哦！！
+发烧友俱乐部，大家一定要多多关注！！
 
-那么，下次见。
+那么，再见。
 
 <img src="/assets/images/gamefreak-director/archive/123/ja/123a.jpg" alt="" loading="lazy">
 
-<img src="/assets/images/gamefreak-director/archive/123/ja/123b.jpg" alt="" loading="lazy">　<img src="/assets/images/gamefreak-director/archive/123/ja/123c.jpg" alt="" loading="lazy">　<img src="/assets/images/gamefreak-director/archive/123/ja/123d.jpg" alt="" loading="lazy">
+<img src="/assets/images/gamefreak-director/archive/123/ja/123b.jpg" alt="" loading="lazy"> <img src="/assets/images/gamefreak-director/archive/123/ja/123c.jpg" alt="" loading="lazy"> <img src="/assets/images/gamefreak-director/archive/123/ja/123d.jpg" alt="" loading="lazy">
 
-<img src="/assets/images/gamefreak-director/archive/123/ja/123e.jpg" alt="" loading="lazy">　<img src="/assets/images/gamefreak-director/archive/123/ja/123f.jpg" alt="" loading="lazy">
+<img src="/assets/images/gamefreak-director/archive/123/ja/123e.jpg" alt="" loading="lazy"> <img src="/assets/images/gamefreak-director/archive/123/ja/123f.jpg" alt="" loading="lazy">
 
-<img src="/assets/images/gamefreak-director/archive/123/ja/123g.jpg" alt="" loading="lazy">　<img src="/assets/images/gamefreak-director/archive/123/ja/123h.jpg" alt="" loading="lazy">
+<img src="/assets/images/gamefreak-director/archive/123/ja/123g.jpg" alt="" loading="lazy"> <img src="/assets/images/gamefreak-director/archive/123/ja/123h.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/123/ja/123i.jpg" alt="" loading="lazy">
 

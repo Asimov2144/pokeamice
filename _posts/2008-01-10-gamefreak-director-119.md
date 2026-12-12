@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】2008年新年展望
 gf_archive: 2008-01
 gf_categories:
 - 日記
-summary: 增田顺一回顾挑战满满的去年，分享今年“好好收束”的目标，并送上《宝可梦 钻石·珍珠》的新年游戏惊喜。
+summary: 增田顺一回顾充满挑战的去年，分享今年“好好整理整合”的新年抱负，并送上《宝可梦 钻石·珍珠》1月12日的新年游戏惊喜。
 gf_translation_title: 【开发日记】2008年新年展望
-gf_translation_summary: 增田顺一回顾挑战满满的去年，分享今年“好好收束”的目标，并送上《宝可梦 钻石·珍珠》的新年游戏惊喜。
+gf_translation_summary: 增田顺一回顾充满挑战的去年，分享今年“好好整理整合”的新年抱负，并送上《宝可梦 钻石·珍珠》1月12日的新年游戏惊喜。
 search: true
 source:
   title: 増田部長のめざめるパワー 第119回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-119
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -46,37 +46,37 @@ entities:
 
 ## 中文译文
 
-大家，新年快乐！
+各位，新年快乐！
 
 今年也请多多关照。
 
-2008年，今年 GAME FREAK 也会做很多事情！
+2008年，今年 GAME FREAK 也会尝试各种各样的事情！
 
-在回应大家期待的同时，我也希望能持续创造出超乎想象的乐趣。
+同时，在回应大家期待的基础上，我也希望能不断创造出超越想象的游玩乐趣。
 
 那么……
 
-突然问一句，大家！
+虽然有点突然，但大家！
 
-你们想好今年的目标了吗？
+你们想好今年的抱负了吗？
 
-今年我的目标是“好好收束”。
+今年我增田的抱负是“好好整理整合”。
 
 去年是充满挑战的一年，所以……
 
-今年我想稳下心来，把各种事情都好好整理、收束起来。
+今年我想沉下心来，把各种各样的事情好好整理整合起来。
 
-如果你还没想好，那就请务必！试着想一想自己这一年的目标吧！
+还没想好的朋友，请务必！试着想想自己这一年的抱负吧！
 
 啊，对了对了。
 
-这是给大家的游戏新年礼物。
+这是送给大家的游戏新年礼物。
 
-请在1月12日玩玩《宝可梦 钻石·珍珠》吧。
+请在1月12日玩一玩《宝可梦 钻石·珍珠》吧。
 
-一定会发现有什么不一样的！！！！！
+应该会发现有什么不一样的！！！！！
 
-衷心祝愿今年也能成为大家幸福多多的一年。
+衷心祝愿今年也能成为大家幸福满满的一年。
 
 那么，再见。
 

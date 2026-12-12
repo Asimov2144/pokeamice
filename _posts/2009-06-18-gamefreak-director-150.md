@@ -19,9 +19,9 @@ gf_archive: 2009-06
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一分享旧金山采访报道，并介绍美国六个地区大会圆满落幕及官方赛事网站。
+summary: 增田顺一分享在旧金山接受采访的刊载报道，并宣布美国六个地区大会圆满落幕，附上官方赛事网站供查阅。
 gf_translation_title: 【活动报道】美国地区大会圆满落幕
-gf_translation_summary: 增田顺一分享旧金山采访报道，并介绍美国六个地区大会圆满落幕及官方赛事网站。
+gf_translation_summary: 增田顺一分享在旧金山接受采访的刊载报道，并宣布美国六个地区大会圆满落幕，附上官方赛事网站供查阅。
 search: true
 source:
   title: 増田部長のめざめるパワー 第150回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-150
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -51,26 +51,29 @@ entities:
 
 ## 中文译文
 
-在旧金山接受采访的内容，已经刊登成文章了。
+我在旧金山接受的采访已经整理成报道发表了哦。
 
-杂志《Game Informer》6月号中
+在杂志《Game Informer》6月号上，
 
 刊登了采访文章和照片！
 
 买得到这本杂志的朋友，请一定要读读看哦！
 
-Gamasutra也在4月公开了相关文章。
+Gamasutra 也在4月发布了相关报道。
 
 [http://www.gamasutra.com/php-bin/news_index.php?story=23052](http://www.gamasutra.com/php-bin/news_index.php?story=23052)
 
 [http://www.gamasutra.com/view/feature/3979/the_art_of_balance_pokmons_.php](http://www.gamasutra.com/view/feature/3979/the_art_of_balance_pokmons_.php)
 
-另外，从5月9日（周六）开始的美国地区大会，
-在6月13日（周六）的大会上结束了！
-六个地区大会似乎来了很多人，真是既感谢又感动。
-详情请见大会官方网站
+另外，从5月9日（星期六）开始的美国地区大会，
 
-[http://www.pokemonvgc.com](http://www.pokemonvgc.com)。
+于6月13日（星期六）的赛事结束后正式落幕了！
+
+听说六个地区大会都迎来了众多玩家到场，真是感激不尽、深受感动。
+
+详情请查阅大会官方网站：
+
+[http://www.pokemonvgc.com](http://www.pokemonvgc.com)
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

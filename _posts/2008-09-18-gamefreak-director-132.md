@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 132
-gf_entry_title: 【宝可梦】白金版三日销量破百万
+gf_entry_title: 【宝可梦】《宝可梦 白金》三日销量破百万
 gf_archive: 2008-09
 gf_categories:
 - お知らせ
 - ポケモン
 summary: 《宝可梦 白金》创下DS软件史上最快纪录，仅用3天销量突破100万份，增田顺一向玩家表达感谢。
-gf_translation_title: 【宝可梦】白金版三日销量破百万
+gf_translation_title: 【宝可梦】《宝可梦 白金》三日销量破百万
 gf_translation_summary: 《宝可梦 白金》创下DS软件史上最快纪录，仅用3天销量突破100万份，增田顺一向玩家表达感谢。
 search: true
 source:
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-132
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -50,19 +50,19 @@ entities:
 
 《宝可梦 白金》
 
-创下了DS软件史上最快的纪录——“仅用3天销量突破100万份！”
+创下了DS软件史上最快的“3天突破100万份！”纪录！
 
 我真的特别开心！
 
-这也都是多亏了大家的支持。
+这也全都是多亏了大家的支持。
 
 真的非常感谢大家！
 
 我们对大家的感谢之情，
 
-全都寄托在白金版里了，
+全都倾注在这部《白金》里了，
 
-请大家尽情享受吧！
+请大家尽情畅玩吧！
 
 那么，回头见！
 

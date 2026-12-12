@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 104
-gf_entry_title: 【开发日记】2007年宝可梦双奖
+gf_entry_title: 【开发日记】《宝可梦 钻石·珍珠》荣获CESA游戏大奖双奖
 gf_archive: 2007-09
 gf_categories:
 - ポケモン
-summary: 《宝可梦 钻石·珍珠》获得最佳销量奖与优秀奖，增田顺一向玩家、开发团队及所有支持宝可梦的人表达由衷感谢。
-gf_translation_title: 【开发日记】2007年宝可梦双奖
-gf_translation_summary: 《宝可梦 钻石·珍珠》获得最佳销量奖与优秀奖，增田顺一向玩家、开发团队及所有支持宝可梦的人表达由衷感谢。
+summary: 《宝可梦 钻石·珍珠》荣获CESA游戏大奖最佳销量奖与优秀奖，增田顺一向玩家、开发团队及所有支持宝可梦的人表达由衷感谢。
+gf_translation_title: 【开发日记】《宝可梦 钻石·珍珠》荣获CESA游戏大奖双奖
+gf_translation_summary: 《宝可梦 钻石·珍珠》荣获CESA游戏大奖最佳销量奖与优秀奖，增田顺一向玩家、开发团队及所有支持宝可梦的人表达由衷感谢。
 search: true
 source:
   title: 増田部長のめざめるパワー 第104回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-104
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -51,31 +51,31 @@ entities:
 
 昨天，我去参加了在幕张展览馆举行的 CESA 游戏大奖颁奖典礼！
 
-没想到！《宝可梦 钻石·珍珠》一举获得了最佳销量奖和优秀奖两项奖项。
+没想到！《宝可梦 钻石·珍珠》一举荣获了最佳销量奖与优秀奖两项大奖。
 
-这也是因为有众多玩家、以及大家一直以来的支持。
+这全靠广大玩家以及大家一直以来的支持。
 
 我真的非常高兴。
 
 谢谢大家！！！
 
-另外，还有在这个艰难项目中发挥出最大力量的开发团队，
+此外，在这个充满挑战的项目中发挥出最强实力的开发团队，
 
-以及通过宣传、推广、活动等方式帮助扩大宝可梦影响力的各位，
+以及通过宣传、公关、活动等方式将宝可梦推广开来的各位，
 
-正是有这么多、多到数也数不清的人的共同努力，我们才能获得这个奖项，
+正是多亏了这数不胜数的许多人的共同努力，我们才能获此殊荣，
 
-对此我发自内心地感谢大家。
+对此我由衷地心怀感激。
 
-宝可梦拥有把人与人联系在一起的力量，
+宝可梦拥有将人与人联结在一起的力量，
 
-在这样的场合，它也发挥出了这份力量。
+在这样的地方，它同样发挥着这份力量。
 
-真的，非常感谢大家，我由衷地向各位致谢。
+真的由衷地感谢各位。
 
-谢谢大家！
+非常感谢！
 
-今后也请大家继续支持我们！
+今后也请大家继续多多支持！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

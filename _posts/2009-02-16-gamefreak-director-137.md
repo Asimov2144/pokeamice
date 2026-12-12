@@ -19,9 +19,9 @@ gf_archive: 2009-02
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田介绍宝可梦中心举办的睡觉皮卡丘庆典，以及能学会哈欠的皮卡丘配信活动和可爱手办。
+summary: 增田顺一介绍各家宝可梦中心举办的“睡觉皮卡丘庆典”，以及学会“哈欠”的皮卡丘赠送活动与可爱的睡觉皮卡丘手办。
 gf_translation_title: 【活动日记】睡觉皮卡丘庆典
-gf_translation_summary: 增田介绍宝可梦中心举办的睡觉皮卡丘庆典，以及能学会哈欠的皮卡丘配信活动和可爱手办。
+gf_translation_summary: 增田顺一介绍各家宝可梦中心举办的“睡觉皮卡丘庆典”，以及学会“哈欠”的皮卡丘赠送活动与可爱的睡觉皮卡丘手办。
 search: true
 source:
   title: 増田部長のめざめるパワー 第137回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-137
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 4
 glossary_missing_targets: []
 entities:
@@ -51,13 +51,17 @@ entities:
 
 ## 中文译文
 
+学会“哈欠”的皮卡丘！
+
 大家知道“睡觉皮卡丘”吗？
 
-其实现在，所有宝可梦中心都在举办“睡觉皮卡丘庆典”！
+其实现在，所有宝可梦中心都正在举办“睡觉皮卡丘庆典”！
 
-而且在3月15日（星期日）之前，还会把学会“哈欠”的“皮卡丘”赠送到《钻石》《珍珠》《白金》中的任意一款游戏里！
+而且截至3月15日（周日），还正在把学会“哈欠”的“皮卡丘”，
 
-这就是可以在宝可梦中心买到的“睡觉皮卡丘”手办！
+赠送给《宝可梦 钻石·珍珠》或《宝可梦 白金》中的任意一款游戏！
+
+而这就是可以在宝可梦中心买到的“睡觉皮卡丘”手办！
 
 <img src="/assets/images/gamefreak-director/archive/137/multi/mz090216_01.jpg" alt="" loading="lazy">
 
@@ -69,13 +73,13 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/137/multi/mz090216_03.jpg" alt="" loading="lazy">
 
-在松软的草原上睡觉………………
+在松软的草原上睡觉…………
 
 <img src="/assets/images/gamefreak-director/archive/137/multi/mz090216_04.jpg" alt="" loading="lazy">
 
 啊，不对！是睡在谢米身上！
 
-把它放在各种地方睡觉，会很可爱哦。
+把它放在各种地方睡觉，特别可爱哦。
 
 大家也一定要试试看哦！！
 

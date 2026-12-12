@@ -19,9 +19,9 @@ gf_archive: 2009-03
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 北美版《宝可梦 白金》顺利发售，增田顺一分享跨国联机的乐趣，以及近期海外媒体采访报道。
+summary: 北美版《宝可梦 白金》顺利发售，增田顺一邀请玩家前往“Wi-Fi广场”体验跨国联机，并分享近期多家海外媒体的采访报道。
 gf_translation_title: 【发售消息】《宝可梦 白金》登陆北美
-gf_translation_summary: 北美版《宝可梦 白金》顺利发售，增田顺一分享跨国联机的乐趣，以及近期海外媒体采访报道。
+gf_translation_summary: 北美版《宝可梦 白金》顺利发售，增田顺一邀请玩家前往“Wi-Fi广场”体验跨国联机，并分享近期多家海外媒体的采访报道。
 search: true
 source:
   title: 増田部長のめざめるパワー 第145回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/03/index.html
   source_type: official_blog
 gf_archive_id: masuda-145
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -55,45 +55,45 @@ entities:
 
 3月22日，北美版《宝可梦 白金》顺利发售了！
 
-这样一来，Wi-Fi的世界又扩大了。
+这样一来，Wi-Fi的世界又变得更广阔了。
 
-日本和北美的玩家可以跨越国界一起游玩，
+日本和北美的玩家们可以跨越国界一起游玩，
 
-所以大家一定要来“Wi-Fi广场”玩玩看哦！
+所以大家一定要到“Wi-Fi广场”去玩玩看哦！
 
-前几天接受采访的内容，有几篇已经刊登在网上了，介绍给大家！
+前几天接受的采访有几篇已经在网上刊登了，在这里介绍给大家！
 
-因为前来采访的人也是宝可梦爱好者，
+因为前来采访的各位本身就很喜欢宝可梦，
 
-结果都不只是采访了，而是让我度过了一段愉快的时光。
+早已超出了单纯的采访，让我度过了一段非常愉快的时光。
 
 谢谢大家！
 
-・IGN.com
+- IGN.com
 
-[http://ds.ign.com/articles/965/965073p1.html](http://ds.ign.com/articles/965/965073p1.html)
+  [http://ds.ign.com/articles/965/965073p1.html](http://ds.ign.com/articles/965/965073p1.html)
 
-・GamesRader
+- GamesRadar
 
-[http://www.gamesradar.com/f/how-Pokemon-are-born/a-20090319112123306013](https://web.archive.org/web/20110615194633/http://www.gamesradar.com/f/how-Pokemon-are-born/a-20090319112123306013)
+  [http://www.gamesradar.com/f/how-Pokemon-are-born/a-20090319112123306013](https://web.archive.org/web/20110615194633/http://www.gamesradar.com/f/how-Pokemon-are-born/a-20090319112123306013)
 
-・G4TV
+- G4TV
 
-[http://g4tv.com/thefeed/blog/post/694081/Junichi-Masuda–Takeshi-Kawachimaru-Talk-Pokemon-Platinum-Particle-Physics-Bridges-And-More.html](https://web.archive.org/web/20170911071722/http://g4tv.com/thefeed/blog/post/694081/Junichi-Masuda--Takeshi-Kawachimaru-Talk-Pokemon-Platinum-Particle-Physics-Bridges-And-More.html)
+  [http://g4tv.com/thefeed/blog/post/694081/Junichi-Masuda–Takeshi-Kawachimaru-Talk-Pokemon-Platinum-Particle-Physics-Bridges-And-More.html](https://web.archive.org/web/20170911071722/http://g4tv.com/thefeed/blog/post/694081/Junichi-Masuda--Takeshi-Kawachimaru-Talk-Pokemon-Platinum-Particle-Physics-Bridges-And-More.html)
 
-・1UP.com
+- 1UP.com
 
-[http://www.1up.com/do/feature?cId=3173364](http://www.1up.com/do/feature?cId=3173364)
+  [http://www.1up.com/do/feature?cId=3173364](http://www.1up.com/do/feature?cId=3173364)
 
-・GamePro
+- GamePro
 
-[http://www.gamepro.com/article/previews/209339/Pokemon-platinum-developer-interview](http://www.gamepro.com/article/previews/209339/Pokemon-platinum-developer-interview)
+  [http://www.gamepro.com/article/previews/209339/Pokemon-platinum-developer-interview](http://www.gamepro.com/article/previews/209339/Pokemon-platinum-developer-interview)
 
-・WhatTheyPlay
+- WhatTheyPlay
 
-[http://www.whattheyplay.com/features/meeting-the-creators-of-pokemon-platinum/](http://www.whattheyplay.com/features/meeting-the-creators-of-pokemon-platinum/)
+  [http://www.whattheyplay.com/features/meeting-the-creators-of-pokemon-platinum/](http://www.whattheyplay.com/features/meeting-the-creators-of-pokemon-platinum/)
 
-北美的各位，请尽情享受《宝可梦 白金》吧！
+北美的各位，请慢慢地尽情享受《宝可梦 白金》吧！
 
 那么，再见！
 

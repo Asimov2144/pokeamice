@@ -18,9 +18,9 @@ gf_entry_title: 【开发随笔】及时记下灵感
 gf_archive: 2007-10
 gf_categories:
 - ものづくりについて
-summary: 增田分享自己如何捕捉一闪而过的灵感：从手机邮件转向手帐，把想法和插图一起记录下来。
+summary: 增田顺一分享自己如何捕捉一闪而过的灵感：从手机邮件转向手帐，把想法和插图一起记录下来。
 gf_translation_title: 【开发随笔】及时记下灵感
-gf_translation_summary: 增田分享自己如何捕捉一闪而过的灵感：从手机邮件转向手帐，把想法和插图一起记录下来。
+gf_translation_summary: 增田顺一分享自己如何捕捉一闪而过的灵感：从手机邮件转向手帐，把想法和插图一起记录下来。
 search: true
 source:
   title: 増田部長のめざめるパワー 第108回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-108
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -44,35 +44,35 @@ entities:
 
 ## 中文译文
 
-没有灵感的时候，如果专心思考某件事、努力寻找灵感，
+没有点子的时候，如果专注于某件事去构思灵感，
 
-有时就会突然冒出新的点子，对吧。
+有时候就会冒出全新的点子，对吧。
 
 以前我的记忆力很好，能记住很多事情，
 
-可是现在……说过的话、做过的事，都会马上忘掉，
+可是现在……说过的话、做过的事，转眼就会忘掉，
 
-所以每当新的点子诞生的瞬间……！！！……！！太棒了！！！
+所以每当新点子冒出来的瞬间——“太赞了！！！”
 
 于是……
 
-我会立刻把它记在手帐里！
+我会火速记到手帐里！
 
-要是忘了……那这个点子就太可惜了……
+要是忘掉了……这个点子可就太可惜了……
 
-以前我会把点子写进手机邮件，
+以前我会把点子写进手机邮件里，
 
-再发到公司的电脑上……但这种方法果然还是有极限。
+再发到公司的电脑上……但这招果然还是有局限。
 
-要说有什么极限……就是没法画插图嘛。
+要说局限在哪里……就是没法画插图呢。
 
-把想到的东西视觉化保存下来，之后就能进一步扩展想象。
+把想到的内容以视觉化的方式记下来，之后想象力就会不断延展开来。
 
 所以现在，我已经彻底成了手帐派。
 
 虽然有点重，但真的非常方便。
 
-那么，回头见。
+那么，再见。
 
 <img src="/assets/images/gamefreak-director/archive/108/multi/108.jpg" alt="" loading="lazy">
 

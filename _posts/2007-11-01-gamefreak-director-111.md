@@ -18,9 +18,9 @@ gf_entry_title: 【公告】2007年专栏开启英文版
 gf_archive: 2007-11
 gf_categories:
 - お知らせ
-summary: '部长专栏第 111 回：专栏将推出英文版，由有海外生活经历的游戏设计师 Hiro Nakamura 负责翻译；英文版更新会慢于日文版，过去的专栏也会陆续翻译。'
+summary: 增田顺一宣布部长专栏将推出英文版，由拥有长期海外生活经历的游戏设计师 Hiro Nakamura 负责翻译，并计划陆续补翻过去的专栏。
 gf_translation_title: 【公告】2007年专栏开启英文版
-gf_translation_summary: 没想到！！！ 这个专栏要推出英文版了！！ 将由我们公司拥有长期海外生活经历的游戏设计师——Hiro Nakamura负责
+gf_translation_summary: 增田顺一宣布部长专栏将推出英文版，由拥有长期海外生活经历的游戏设计师 Hiro Nakamura 负责翻译，并计划陆续补翻过去的专栏。
 search: true
 source:
   title: 増田部長のめざめるパワー 第111回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-111
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -49,37 +49,37 @@ entities:
 
 这个专栏要推出英文版了！！
 
-将由我们公司拥有长期海外生活经历的游戏设计师——Hiro Nakamura负责！
+将由我们公司拥有长期海外生活经历的游戏设计师 Hiro Nakamura 负责！
 
-我们计划尽可能谨慎、仔细、易懂地进行翻译，
+我们打算尽可能慎重、细致且通俗易懂地进行翻译，
 
-所以更新速度应该会比较慢，
+所以更新节奏会相对慢一些，
 
-开发繁忙的时候，也可能会有所延迟。
+开发忙碌时也可能会有所推迟。
 
 很抱歉，还请大家谅解！
 
-我希望能把其中细微而微妙的语感，也传达给愿意阅读的大家。
+我希望能把其中细致微妙的语感，也传达给前来阅读的各位。
 
-抱着这样的心情，我会花时间让Hiro按照我想传达的语感进行翻译。
+怀着这样的心情，我会花时间请 Hiro 按照我想传达的原本语感来翻译。
 
-那么！
+那么接下来！
 
-下面是Hiro发来的留言！
+请看 Hiro 发来的留言！
 
-＞＞＞＞＞＞＞＞＞＞＞＞＞＞＞＞
+————————————
 
-Hello！初次见面。我是Hiro Nakamura。
+Hello！初次见面。我是 Hiro Nakamura。
 
-我在GAME FREAK担任游戏设计师。
+我在 GAME FREAK 担任游戏设计师。
 
-虽然我的英语还不太熟练，但如果大家能喜欢这个专栏的英文版，我会很高兴！
+虽然我的英语还不太熟练，但如果大家能喜欢这个专栏的英文版，我会非常高兴的！
 
-＞＞＞＞＞＞＞＞＞＞＞＞＞＞＞＞
+————————————
 
 那么，虽然不会和日文版同步更新，
 
-今后也请大家多多关照！
+今后也请大家继续多多关照！
 
 也请海外的各位多多关照！
 
@@ -87,15 +87,15 @@ Hello！初次见面。我是Hiro Nakamura。
 
 过去的专栏也会陆续翻译！
 
-要一下子把全部内容翻成英语很困难，
+一口气把全部内容都译成英文很困难，
 
-所以应该会按照顺序进行，
+所以只能按顺序一篇篇推进，
 
-这一部分也请大家……敬请期待！
+这部分也……敬请期待！
 
-说不定还会意外地学到英语哦！
+说不定意外地还能拿来学英语哦！！
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 149
-gf_entry_title: 【开发日记】白金版登陆欧洲
+gf_entry_title: 【开发日记】《宝可梦 白金》登陆欧洲
 gf_archive: 2009-05
 gf_categories:
 - ポケモン
-summary: 《宝可梦 白金》登陆欧洲，增田谈到新版金银作品《心金》《魂银》的制作与期待。
-gf_translation_title: 【开发日记】白金版登陆欧洲
-gf_translation_summary: 《宝可梦 白金》登陆欧洲，增田谈到新版金银作品《心金》《魂银》的制作与期待。
+summary: 《宝可梦 白金》在欧洲发售，增田顺一邀请全球玩家通过GTS交换宝可梦，并谈及《宝可梦 金·银》重制新作《宝可梦 心金·魂银》的制作与感慨。
+gf_translation_title: 【开发日记】《宝可梦 白金》登陆欧洲
+gf_translation_summary: 《宝可梦 白金》在欧洲发售，增田顺一邀请全球玩家通过GTS交换宝可梦，并谈及《宝可梦 金·银》重制新作《宝可梦 心金·魂银》的制作与感慨。
 search: true
 source:
   title: 増田部長のめざめるパワー 第149回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/05/index.html
   source_type: official_blog
 gf_archive_id: masuda-149
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -50,33 +50,33 @@ entities:
 
 5月22日，《宝可梦 白金》在欧洲发售了。
 
-欧洲的各位玩家，请慢慢地、尽情地享受白金版吧！！
+欧洲的各位玩家，请慢慢地、尽情地享受《宝可梦 白金》吧！！
 
 日本和北美的各位！
 
-白金版的GTS还可以搜索国家，
+《宝可梦 白金》的GTS还可以按国家搜索，
 
-所以一定要和欧洲各国的朋友们享受GTS交换的乐趣哦。
+大家一定要和欧洲各国的朋友们尽情享受GTS交换的乐趣哦。
 
-在日本，今年秋季发售的作品已经公布了。
+在日本，预定今年秋季发售的新作已经公布了。
 
 《宝可梦 心金》
 
 《宝可梦 魂银》
 
-我们在GAME FREAK认真花了很长时间进行制作。
+这是我们在 GAME FREAK 花费了很长时间、认真打磨制作而成的作品。
 
-原版就是1999年11月21日发售的《金》和《银》。
+原版是1999年11月21日发售的《宝可梦 金·银》。
 
-它们会在《金》和《银》的基础上大幅强化后归来。
+本作将在《宝可梦 金·银》的基础上大幅强化后归来。
 
-从决定将它命名为城都（城都・条都）地区以来，已经差不多12年了吧。
+从决定将这里命名为“城都（城都、条都）地区”以来，转眼已经差不多12年了吧。
 
-当年玩过金银的各位，距今也已经10年了。12岁竟然变成22岁了！
+当年玩过《宝可梦 金·银》的朋友，距今也已经过去10年了。12岁竟然一下子就成了22岁！
 
-岁月过得真快啊。
+时间过得真快啊。
 
-请大家期待着它，耐心等待吧！
+各位，请怀着期待耐心等待吧！
 
 那么，再见！
 

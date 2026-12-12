@@ -19,9 +19,9 @@ gf_archive: 2009-04
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 4月19日，增田顺一将再次亮相电视东京系列节目，并首次公开与阿尔宙斯有关的影像，敬请收看。
+summary: 4月19日，增田顺一将再次亮相东京电视台系列节目《宝可梦☆星期天》，全球首次公开与阿尔宙斯有关的影像，敬请收看。
 gf_translation_title: 【节目预告】阿尔宙斯谜团揭晓
-gf_translation_summary: 4月19日，增田顺一将再次亮相电视东京系列节目，并首次公开与阿尔宙斯有关的影像，敬请收看。
+gf_translation_summary: 4月19日，增田顺一将再次亮相东京电视台系列节目《宝可梦☆星期天》，全球首次公开与阿尔宙斯有关的影像，敬请收看。
 search: true
 source:
   title: 増田部長のめざめるパワー 第147回
@@ -29,11 +29,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/04/index.html
   source_type: official_blog
 gf_archive_id: masuda-147
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
-glossary_missing_targets:
-- 电视机
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -41,7 +40,7 @@ entities:
     - "宝可梦☆星期天"
   organizations:
     - "Game Freak"
-    - "电视东京"
+    - "东京电视台"
 
 ---
 
@@ -49,23 +48,25 @@ entities:
 
 ## 中文译文
 
-全球首次影像即将公开！
+即将公开全球首发影像！
 
-4月19日（星期日），我又要在电视东京系列的《宝可梦☆星期天》节目中露脸了！
+4月19日（星期日），我又要登上东京电视台系列频道的《宝可梦☆星期天》了！
 
-阿尔宙斯的一个谜团将要揭晓！
+阿尔宙斯的一个谜团即将揭晓！
 
-这条消息会首次在《宝可梦☆星期天》节目中公开！
+这一情报将在《宝可梦☆星期天》首次公开！
 
 请大家一定要收看！
 
-啊，顺便一提，听说从今年4月开始，《宝可梦☆星期天》基本上已经覆盖全国了，
+啊，顺便一提，从今年4月起，《宝可梦☆星期天》
 
-所以之前没法收看的朋友，
+据说基本上已经实现全国联播了，
+
+所以之前一直看不了的朋友，
 
 这次也请务必关注一下哦！
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

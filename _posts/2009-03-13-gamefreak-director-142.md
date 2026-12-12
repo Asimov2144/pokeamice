@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 142
-gf_entry_title: 【开发日记】宝可梦周日公开秘密情报
+gf_entry_title: 【开发日记】《宝可梦☆星期天》公开秘密情报
 gf_archive: 2009-03
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田将与中川翔子和两位执行制作人登上节目，首次公开尚未解密的宝可梦情报，随后还将前往旧金山采访《白金》。
-gf_translation_title: 【开发日记】宝可梦周日公开秘密情报
-gf_translation_summary: 增田将与中川翔子和两位执行制作人登上节目，首次公开尚未解密的宝可梦情报，随后还将前往旧金山采访《白金》。
+summary: 增田顺一预告将与中川翔子及两位执行制作人一同登上《宝可梦☆星期天》，首次公开秘密情报，随后还将前往旧金山接受《宝可梦 白金》的媒体采访。
+gf_translation_title: 【开发日记】《宝可梦☆星期天》公开秘密情报
+gf_translation_summary: 增田顺一预告将与中川翔子及两位执行制作人一同登上《宝可梦☆星期天》，首次公开秘密情报，随后还将前往旧金山接受《宝可梦 白金》的媒体采访。
 search: true
 source:
   title: 増田部長のめざめるパワー 第142回
@@ -29,11 +29,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/03/index.html
   source_type: official_blog
 gf_archive_id: masuda-142
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
-glossary_missing_targets:
-- 电视机
+glossary_missing_targets: []
 entities:
   people:
     - "中川翔子"
@@ -52,21 +51,23 @@ entities:
 
 ## 中文译文
 
-3月15日（星期日）早上7点30分，我会在东京电视台的[《宝可梦☆星期天》](http://www.tv-tokyo.co.jp/anime/pokemon_sunday/)节目中，
+《宝可梦☆星期天》首次公开秘密情报！！
 
-和中川翔子、两位执行制作人一起登场！
+3月15日（周日）早上7点30分播出的东京电视台[《宝可梦☆星期天》](http://www.tv-tokyo.co.jp/anime/pokemon_sunday/)节目中，
 
-※我之前还说过，自己绝对会把“执行制作人”这个词说得磕巴，
+我会和中川翔子以及两位执行制作人一起登场！
 
-　好歹还是说出来了，所以我很期待这段有没有被剪掉（笑）
+※我之前还说自己念“执行制作人（Executive Producer）”时绝对会卡壳，
 
-这次的情报（目前还是秘密）会首次在《宝可梦☆星期天》中公开，大家一定要记得收看哦！！
+结果总算顺利念出来了，很期待这段有没有被剪掉（笑）。
+
+这次的情报（目前还保密）将在《宝可梦☆星期天》首次公开，大家一定要记得收看哦！！
 
 顺带一提……
 
-我从14日（星期六）起要去采访《宝可梦 白金》，
+因为从14日（周六）起要接受《宝可梦 白金》的媒体采访，
 
-所以临时决定前往旧金山的任天堂那边！
+我临时决定前往旧金山的任天堂那边！
 
 作为一个喜欢桥的人，金门大桥是一定要去看看的！
 

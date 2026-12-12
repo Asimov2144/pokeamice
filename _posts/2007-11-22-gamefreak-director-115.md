@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】2007年新办公室落成
 gf_archive: 2007-11
 gf_categories:
 - 日記
-summary: 增田介绍以“宇宙”为主题打造的新办公室，期待在充满灵感的空间里迸发新点子，创造全新的玩法。
+summary: 增田顺一介绍 Game Freak 以“宇宙”为主题打造的整层新办公室，期待在充满灵感的空间里迸发新点子，创造全新的玩法。
 gf_translation_title: 【开发日记】2007年新办公室落成
-gf_translation_summary: 增田介绍以“宇宙”为主题打造的新办公室，期待在充满灵感的空间里迸发新点子，创造全新的玩法。
+gf_translation_summary: 增田顺一介绍 Game Freak 以“宇宙”为主题打造的整层新办公室，期待在充满灵感的空间里迸发新点子，创造全新的玩法。
 search: true
 source:
   title: 増田部長のめざめるパワー 第115回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-115
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -44,37 +44,37 @@ entities:
 
 ## 中文译文
 
-“宇宙”完成啦！
+“宇宙”完工啦！
 
-终于搬进了心心念念的整层办公室！！
+而且，终于实现了心心念念的整层办公！！
 
-这样一来，开发动力就能彻底释放了！
+这样一来，我们的开发能量就能进一步火力全开了！
 
-我们最看重的，
+我最看重的，
 
-就是打造一个能让灵感诞生的空间。
+就是打造一个能孕育灵感的空间。
 
-我们的工作，就是把什么都没有的零变成一，
+我们的工作，就是把一无所有的“0”变成“1”，
 
-所以一直想打造一个更容易产生各种点子的空间。
+所以一直很想打造一个更容易催生各种创意的空间。
 
-于是，我们把主题定为“宇宙”……
+由此，我将主题定为了“宇宙”……
 
-终于完成了！！
+如今终于完工了！！
 
-办公室布置交给工作人员来做了，所以大家相当自由地发挥……
+员工们放心把这件事交给了我，所以我布置得相当随心所欲……
 
-不过，看起来大家评价都相当不错，我也总算放心了。
+不过看起来反响相当不错，我也总算松了口气。
 
-那么，就在新的办公室里想出新的点子，
+好了，接下来就要在新办公室里迸发新灵感，
 
-创造出新的玩法吧！！
+创造出全新的玩法啦！！
 
 敬请期待！！
 
-※这张照片是从我的座位向前拍摄的。
+※这张照片是从我座位向前拍摄的。
 
-那么，先这样。
+那么，再见。
 
 <img src="/assets/images/gamefreak-director/archive/115/ja/115.jpg" alt="" loading="lazy">
 

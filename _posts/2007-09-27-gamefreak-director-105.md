@@ -18,9 +18,9 @@ gf_entry_title: 【旅行随笔】2007年松山城探访
 gf_archive: 2007-09
 gf_categories:
 - 日記
-summary: 增田顺一前往松山参加员工婚礼，并在次日游览松山城，感受日本城堡为防守而设计的巧思。
+summary: 增田顺一前往四国松山参加前员工婚礼，并在次日游览松山城，感受日本城堡专精防守的设计巧思。
 gf_translation_title: 【旅行随笔】2007年松山城探访
-gf_translation_summary: 增田顺一前往松山参加员工婚礼，并在次日游览松山城，感受日本城堡为防守而设计的巧思。
+gf_translation_summary: 增田顺一前往四国松山参加前员工婚礼，并在次日游览松山城，感受日本城堡专精防守的设计巧思。
 search: true
 source:
   title: 増田部長のめざめるパワー 第105回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-105
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -44,53 +44,53 @@ entities:
 
 ## 中文译文
 
-9月23日（星期日）和24日（星期一），我去了四国的松山！
+9月23日（周日）、24日（周一），我去了四国的松山！
 
 一位因结婚而离职的员工邀请我参加婚礼和婚宴。
 
 真是件令人高兴的事。谢谢你！
 
-四国比东京暖和很多，天气热得都让人出汗了！
+四国比东京暖和得多，暖洋洋的天气都让人微微出汗了！
 
-在非常好的天气相伴下，那真是一场精彩绝伦的婚礼。
+在晴朗好天气的眷顾下，那真是一场无比美好的婚礼。
 
-新娘子特别漂亮，也特别迷人！
+新娘子真是既漂亮又迷人呢！
 
 然后是第二天！
 
-因为还有一点时间，所以去观光了！
+因为还有一点空闲时间，就去观光了！
 
 从酒店步行前往松山城。
 
-首先可以选择乘坐缆椅或缆车。真少见！
+首先可以选择乘坐吊椅或缆车。真少见！
 
-然后，登到半山腰。
+就这样，先坐到半山腰。
 
-从那里开始就要步行了！
+从那里开始就得步行了！
 
-坡相当陡，走得气喘吁吁。汗流不止！
+坡道相当陡峭，走得气喘吁吁。汗流浃背！
 
 石墙、城门、树木、建筑……
 
-日本的城堡，是按照如何防御敌人、让敌人难以攻入来设计的。简直就是要塞。
+日本的城堡，都是围绕着如何抵御敌人、如何让敌人难以攻克来设计的。简直就是一座要塞。
 
-石墙优美的曲线让我深受感动。
+石墙的曲线美令我深受感动。
 
-站在城门前，远处就能看到天守阁，散发出强烈的威压感。
+站在城门前，远远就能望见天守阁，散发着凛然的威压感。
 
 松树还可以用来制作火把和药物。
 
-为了能用长枪刺向敌人，建筑上开有无数个孔洞。
+为了方便用长枪突刺敌人，建筑上还开有无数个孔洞。
 
 真是学到了很多。
 
-爱媛县的松山城，采用了仿佛专门强化防守的构造，实在太棒了。
+爱媛县的松山城，采用了仿佛专为防守特化般的构造，实在太棒了。
 
 大家也一定要去看看！
 
 在那里可以一窥战斗与防守的哲学。
 
-那么。
+那么，再见。
 
 <img src="/assets/images/gamefreak-director/archive/105/multi/105a.jpg" alt="" loading="lazy"> <img src="/assets/images/gamefreak-director/archive/105/multi/105b.jpg" alt="" loading="lazy"><img src="/assets/images/gamefreak-director/archive/105/multi/105c.jpg" alt="" loading="lazy">
 

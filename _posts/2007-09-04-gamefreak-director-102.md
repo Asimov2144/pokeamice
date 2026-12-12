@@ -18,9 +18,9 @@ gf_entry_title: 【体验日记】坐上F1赛车
 gf_archive: 2007-09
 gf_categories:
 - 日記
-summary: 增田顺一在大阪体验模拟F1赛车，回忆深夜观看大奖赛的热爱，并分享首次坐进赛车的兴奋。
+summary: 增田顺一在大阪展厅坐进展示用的F1赛车，回忆深夜观看大奖赛的热爱，并分享坐进座舱时的兴奋心情。
 gf_translation_title: 【体验日记】坐上F1赛车
-gf_translation_summary: 增田顺一在大阪体验模拟F1赛车，回忆深夜观看大奖赛的热爱，并分享首次坐进赛车的兴奋。
+gf_translation_summary: 增田顺一在大阪展厅坐进展示用的F1赛车，回忆深夜观看大奖赛的热爱，并分享坐进座舱时的兴奋心情。
 search: true
 source:
   title: 増田部長のめざめるパワー 第102回
@@ -28,11 +28,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-102
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 5
-glossary_missing_targets:
-- 大电视
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -51,19 +50,19 @@ entities:
 
 我坐上了F1赛车。
 
-虽说如此，其实是在大阪站前的DOCOMO大楼地下一层展厅里。
+话虽如此，其实是在大阪站前的DOCOMO大楼地下一层展厅里。
 
-碰巧我的手机电池快没电了，所以去那里充电。
+碰巧手机电池快没电了，就顺路去那里充个电。
 
 我以前特别喜欢F1。
 
-尤其是摩纳哥大奖赛、意大利大奖赛，无论赛道还是观众都棒极了，我总会在深夜通过电视机收看。
+尤其是摩纳哥大奖赛和意大利大奖赛，无论赛道还是观众都棒极了，我总会在深夜守在电视前一场不落地收看。
 
-我还会录到录像带（VHS）里。
+我还会用录像带（VHS）录下来。
 
-那排气声。（偏偏叫作“音符”，真美！）
+那引擎的排气声（exhaust note——用“音符”来形容，真美！）。
 
-还有谨慎地瞄准第一名的策略。
+还有沉着谨慎、瞄准头名的策略。
 
 团队合作。
 
@@ -73,31 +72,31 @@ entities:
 
 真帅啊……
 
-坐上去一试……
+试着坐进去后……
 
-没想到身体能进入的空间很宽，坐起来相当宽松。
+没想到容纳身体的宽度意外地宽敞，坐起来还挺舒适。
 
-相比之下，我更惊讶于脚部空间竟然那么狭窄。
+比起这个，反倒是脚部空间的狭窄让我吃了一惊。
 
-还有那巨大轮胎裸露着、就在眼前的压迫感。
+还有那巨大轮胎毫无遮挡地裸露在眼前的压迫感。
 
-要是以每小时300公里的速度跑起来，肯定会很吓人。
+要是以每小时300公里的速度疾驰起来，果然还是会挺吓人的吧。
 
-我带着一脸傻笑，请店里的女店员帮我拍了张照片……
+我脸上带着点藏不住的笑意，请展厅的女店员帮我拍了张照片……
 
 还收到了纪念卡。
 
-背面写着体验者的人数！没想到，我是第2925位！
+背面印着坐过这辆车的人数！没想到，我竟然是第2925位！
 
-大家还真是意外地都去坐过啊。
+意外地有不少人都来坐过呢。
 
-哎呀——我真的很开心。
+哎呀——我真的很开心。说真的。
 
-相当兴奋。
+相当兴奋啊。
 
-住在附近的朋友，请一定去坐坐看！
+住在附近的朋友，请一定要去坐坐看！
 
-那么，就这样。
+那么，再见。
 
 <img src="/assets/images/gamefreak-director/archive/102/multi/102a.jpg" alt="" loading="lazy"><img src="/assets/images/gamefreak-director/archive/102/multi/102b.jpg" alt="" loading="lazy">
 
