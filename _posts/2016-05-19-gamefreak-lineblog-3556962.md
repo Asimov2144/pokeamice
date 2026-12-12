@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年海边偶遇海鸥
+title: 【日记】2016年偶遇海鸥与谷歌街景车
 date: '2016-05-19'
 permalink: /gamefreak-director/lineblog-3556962/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3556962
-gf_entry_title: 【日记】2016年海边偶遇海鸥
+gf_entry_title: 【日记】2016年偶遇海鸥与谷歌街景车
 gf_original_title: カモメ（Seagull runaway!）
 gf_archive: 2016-05
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016年海边偶遇海鸥
+gf_translation_title: 【日记】2016年偶遇海鸥与谷歌街景车
 translation_available: true
-translation_status: openai-machine-translated
-summary: 'GAME FREAK 员工在海边偶遇海鸥，拍下海鸥走路的视频分享，并发现视频中途有谷歌街景车经过。'
-description: <div class="gf-lineblog-line gf-lineblog-line--center"><br><
+translation_status: proofread
+summary: 增田顺一在旧金山街头偶遇海鸥并拍下它散步的视频，意外发现视频中途有一辆谷歌街景车驶过。
+description: 增田顺一在旧金山街头偶遇海鸥并拍下它散步的视频，意外发现视频中途有一辆谷歌街景车驶过。
 search: true
 source:
   title: 増田順一 公式ブログ · カモメ（Seagull runaway!）
@@ -38,35 +38,36 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - Google
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">太可爱了！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">太可爱了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是何等的可爱！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">So cute!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3556962/001-1a982e35b1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3556962/001-1a982e35b1.webp" alt="" loading="lazy" width="639" height="853"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">发现海鸥！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">海鸥！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Seagull!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">而且！
     <br>
-还有……
+And...
     <br>
 
 <br>
 
 <br>
-点击↓点击</div>
+点击↓click</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 ↑逃跑视频！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">海鸥在走！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">快看，海鸥在走路！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3556962/003-11259b300a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3556962/003-11259b300a.webp" alt="" loading="lazy" width="405" height="531"></a></figure>
@@ -75,9 +76,9 @@ entities:
 <br>
 
 
-海鸥的可爱，又被我重新发现了！
+重新发现了海鸥的可爱之处！
 
-        海鸥真可爱！
+        Seagull are cute!
 
 <br>
 
@@ -103,13 +104,9 @@ entities:
 <br>
 
 
-然后，竟然！
+而且竟然！
 
-        还有……
-
-<br>
-
-
+        And...
 
 <br>
 
@@ -122,8 +119,12 @@ entities:
 <br>
 
 
-视频中途……
-视频里……
+
+<br>
+
+
+视频拍到一半……
+In the movie...
 
 <br>
 
@@ -149,8 +150,8 @@ entities:
 <br>
 
 
-街景车！
-街景车！
+谷歌街景车！
+Street view car!
 
 <br>
 
@@ -159,9 +160,9 @@ entities:
 <br>
 
 
-居然就这么正常地开过去了，吓我一跳！
+居然就这么寻常地从旁边开过去，吓了我一跳！
 
-        太棒了！
+        Awesome!
 
 <br>
 
@@ -171,7 +172,7 @@ entities:
 
 
 下回再见！
-下回再见！</div>
+Ciao!</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

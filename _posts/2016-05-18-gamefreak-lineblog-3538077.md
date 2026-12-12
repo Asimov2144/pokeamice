@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年旧金山为戴维庆生
+title: 【日记】2016年旧金山为David庆生
 date: '2016-05-18'
 permalink: /gamefreak-director/lineblog-3538077/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3538077
-gf_entry_title: 【日记】2016年旧金山为戴维庆生
+gf_entry_title: 【日记】2016年旧金山为David庆生
 gf_original_title: おめでとう！
 gf_archive: 2016-05
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016年旧金山为戴维庆生
+gf_translation_title: 【日记】2016年旧金山为David庆生
 translation_available: true
-translation_status: openai-machine-translated
-summary: 与长期负责舞台和采访翻译的戴维在旧金山出差，增田顺一为他庆祝生日，共享熟成牛排与龙虾。
-description: 与长期负责舞台和采访翻译的戴维在旧金山出差，增田顺一为他庆祝生日，共享熟成牛排与龙虾。
+translation_status: proofread
+summary: 增田顺一在旧金山出差期间，为一直担任舞台与采访翻译的The Pokémon Company International成员David庆祝生日，共享他最爱的熟成牛肉与龙虾大餐并送上生日祝福。
+description: 增田顺一在旧金山出差期间，为一直担任舞台与采访翻译的The Pokémon Company International成员David庆祝生日，共享他最爱的熟成牛肉与龙虾大餐并送上生日祝福。
 search: true
 source:
   title: 増田順一 公式ブログ · おめでとう！
@@ -35,31 +35,33 @@ source:
 entities:
   people:
   - 增田顺一
+  - David
   organizations:
   - Game Freak
   - LINE BLOG
+  - The Pokémon Company International
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一直在舞台和采访等场合</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">帮我做翻译的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">The Pokémon Company international 的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">戴维！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为我担任翻译的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">The Pokémon Company International的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">David！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">他已经超越了翻译工作</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">甚至连增田的想法都能理解</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直以来都帮了我很多！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">他早已超越了单纯的翻译</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">甚至连增田的想法都能领会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直以来都帮了我大忙！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这次我们也一起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来旧金山出差，不过……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这次他也和我一起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在旧金山出差，而……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天是他的生日！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天正是他的生日！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -79,8 +81,8 @@ entities:
 <br>
 
 
-而且
-熟成肉！
+而且还是
+熟成牛肉！
 
 <br>
 
@@ -93,9 +95,9 @@ entities:
 <br>
 
 
-16oz
-或者
-22oz
+16盎司
+甚至
+22盎司之类的
 大得让人吓一跳，不过……
 
 <br>
@@ -113,7 +115,7 @@ entities:
 <br>
 
 
-增田则是
+增田点的是
 
 <br>
 
@@ -126,7 +128,7 @@ entities:
 <br>
 
 
-8oz的肉和龙虾！！
+8盎司牛排配龙虾！！
 
 <br>
 
@@ -143,8 +145,8 @@ entities:
 <br>
 
 
-肉看起来很小
-这就是重点（笑）
+牛排看起来好小一块
+这才是亮点（笑）
 
 <br>
 
@@ -161,10 +163,9 @@ entities:
 <br>
 
 
-一直以来都承蒙照顾的
-戴维，感谢你！
-我们怀着感激之情
-美美地享用了这顿饭！
+怀着对一直关照我的
+David的感激之情
+美美地享用了这顿大餐！
 
 <br>
 
@@ -173,13 +174,13 @@ entities:
 <br>
 
 
-戴维
+David
 生日快乐！
-愿你拥有美好的一年！</div>
+祝你拥有美好的一年！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016京都学习会
+title: 【日记】2016京都学习会（二）
 date: '2016-05-31'
 permalink: /gamefreak-director/lineblog-3828794/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3828794
-gf_entry_title: 【日记】2016京都学习会
+gf_entry_title: 【日记】2016京都学习会（二）
 gf_original_title: 京都勉強会 その2
 gf_archive: 2016-05
 gf_categories:
 - 勉強
 gf_source_tags: []
-gf_translation_title: 【日记】2016京都学习会
+gf_translation_title: 【日记】2016京都学习会（二）
 translation_available: true
-translation_status: openai-machine-translated
-summary: 参观金阁寺鹿苑寺，感叹凤王般的光辉与京都的深度，也联想到《金》《银》重制时可以融入的新点子。
-description: 参观金阁寺鹿苑寺，感叹凤王般的光辉与京都的深度，也联想到《金》《银》重制时可以融入的新点子。
+translation_status: proofread
+summary: 增田顺一时隔约20年再度造访金阁鹿苑寺，赞叹屋顶凤王般的辉光与内外皆美的景致，表示若今后有机会重制《宝可梦 金·银》，希望能融入更多源自京都的创意点子。
+description: 增田顺一时隔约20年再度造访金阁鹿苑寺，赞叹屋顶凤王般的辉光与内外皆美的景致，表示若今后有机会重制《宝可梦 金·银》，希望能融入更多源自京都的创意点子。
 search: true
 source:
   title: 増田順一 公式ブログ · 京都勉強会 その2
@@ -35,6 +35,8 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 金·银
   organizations:
   - Game Freak
   - LINE BLOG
@@ -53,15 +55,15 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">上次来这里可能已经是20年前了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3828794/002-fcbdea0784.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3828794/002-fcbdea0784.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最上面还有凤王！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最顶上还有凤王！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3828794/003-bf4f299a4d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3828794/003-bf4f299a4d.webp" alt="" loading="lazy" width="622" height="505"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这份光辉真的太棒了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然之前一直没注意到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">原来在房间里的照片中已经公开过了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然之前一直没注意到，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">原来房间内部有用照片公开展示！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3828794/004-6e6abd3b7d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3828794/004-6e6abd3b7d.webp" alt="" loading="lazy" width="905" height="688"></a></figure>
 
 
@@ -81,7 +83,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3828794/006-a4d44e47ea.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3828794/006-a4d44e47ea.webp" alt="" loading="lazy" width="1051" height="845"></a></figure>
 
 
-映入画面的程度太夸张了！
+画面反光太厉害了！
 
 <br>
 
@@ -90,16 +92,16 @@ entities:
 
 
 不得了……
-这是神明的世界……
+这简直是神明的世界……
 
 </div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不只是外侧</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">连内侧也是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不只是外侧，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">连内侧都如此……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3828794/007-211e45339d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3828794/007-211e45339d.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-池水中的倒影也很美！
+倒映在池水中的景象也很美！
 
 <br>
 
@@ -107,21 +109,21 @@ entities:
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我更深入地了解了京都……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对京都又有了更深入的了解……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以如果以后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有机会重制《金》《银》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后如果还有</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">重制《宝可梦 金·银》的机会，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我想试着</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">加入很多点子！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">加入好多点子呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了这次学习会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">老师、艺伎、舞伎们</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为了这次学习会费心的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">老师、艺伎与舞伎们，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">京都的魅力与深度</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让我能够进一步了解了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">京都的魅力与底蕴，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这次又有了更深一层的体会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3828794/008-87243906f4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3828794/008-87243906f4.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -129,10 +131,10 @@ entities:
 <br>
 
 
-京都我还会再来的！</div>
+京都，我还会再来的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

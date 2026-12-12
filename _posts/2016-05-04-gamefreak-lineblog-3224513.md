@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年皮卡丘的演技
+title: 【创作】皮卡丘的演技
 date: '2016-05-04'
 permalink: /gamefreak-director/lineblog-3224513/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3224513
-gf_entry_title: 【日记】2016年皮卡丘的演技
+gf_entry_title: 【创作】皮卡丘的演技
 gf_original_title: 演技
 gf_archive: 2016-05
 gf_categories:
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【日记】2016年皮卡丘的演技
+gf_translation_title: 【创作】皮卡丘的演技
 translation_available: true
-translation_status: openai-machine-translated
-summary: 用鱼眼镜头拍摄皮卡丘，观察它在水族馆中的发现与反应，体会让角色动起来也需要精湛演技。
-description: 用鱼眼镜头拍摄皮卡丘，观察它在水族馆中的发现与反应，体会让角色动起来也需要精湛演技。
+translation_status: proofread
+summary: 增田顺一用鱼眼镜头应用以水族馆为设定拍摄皮卡丘的动作短片，亲身体会到拍摄与表演技术相辅相成的重要性。
+description: 增田顺一用鱼眼镜头应用以水族馆为设定拍摄皮卡丘的动作短片，亲身体会到拍摄与表演技术相辅相成的重要性。
 search: true
 source:
   title: 増田順一 公式ブログ · 演技
@@ -45,11 +45,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">拍摄皮卡丘！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">难得来了一趟</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就设定成来水族馆了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从水下这一侧</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">用摄像机拍摄的感觉</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让皮卡丘动起来试试看！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">既然机会难得</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就设定成来到水族馆的场景</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">模仿从水下那一侧</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">架起摄像机拍摄的感觉</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">试着让皮卡丘动起来！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -58,7 +58,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">【发现】</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">咦？！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">水里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦们在游泳！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦们正在游泳！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3224513/001-ec263bcf14.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3224513/001-ec263bcf14.webp" alt="" loading="lazy" width="740" height="497"></a></figure>
 
@@ -70,7 +70,7 @@ entities:
 <br>
 
 
-跑过来的皮卡丘！
+小跑过来的皮卡丘！
 
 <br>
 
@@ -95,7 +95,7 @@ entities:
 【观察】
 哇——！
 好厉害！！
-上下都有好多宝可梦！
+上上下下都有好多宝可梦！
 
 <br>
 
@@ -111,8 +111,8 @@ entities:
 <br>
 【喜悦】
 
-                一边喊着好厉害好厉害，
-皮卡丘兴奋起来了！
+一边直呼“好厉害、好厉害”，
+越发兴奋起来的皮卡丘！
 
 <br>
 
@@ -126,9 +126,9 @@ entities:
 
 
 <br>
-【结局】
+【笑点】
 最后发现了什么
-贴到玻璃上（笑）
+紧贴到了玻璃上（笑）
 
 <br>
 
@@ -147,9 +147,9 @@ entities:
 <br>
 
 
-只让皮卡丘动起来
+光是让皮卡丘动起来
 演技……
-竟然难到这种程度……
+竟然就难到了这种程度……
 
 <br>
 
@@ -160,9 +160,9 @@ entities:
 
 <br>
 最终
-从发现到结局
-都是想着皮卡丘的心情
-来让它行动（笑）
+从发现到笑点
+都得揣摩着皮卡丘的心情
+来让它动起来（笑）
 
 <br>
 
@@ -181,10 +181,10 @@ entities:
 <br>
 
 
-拍摄一方和表演一方的技术
-彼此结合起来
-才能成为最棒的作品啊
-我又重新体会到了！
+拍摄方与表演方的技术
+相辅相成
+才能成就最棒的作品啊
+我再次深有体会！
 
 <br>
 
@@ -197,16 +197,16 @@ entities:
 
 
 
-                            完成的
-影片请点击这里
+完成的
+短片请看这里
 ↓点击↓
 
 
 <br>
 
 
-做什么事情
-都得亲自试着做做看，才会明白啊！
+无论什么东西
+果然都得亲手做做看才会明白呢！
 
 <br>
 
@@ -217,7 +217,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 <br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

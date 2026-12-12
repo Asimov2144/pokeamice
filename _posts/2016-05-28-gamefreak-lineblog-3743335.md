@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年大阪宝可梦中心
+title: 【活动】2016年探访宝可梦中心大阪
 date: '2016-05-28'
 permalink: /gamefreak-director/lineblog-3743335/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3743335
-gf_entry_title: 【活动】2016年大阪宝可梦中心
+gf_entry_title: 【活动】2016年探访宝可梦中心大阪
 gf_original_title: ポケモンセンターオーサカに来たよ！
 gf_archive: 2016-05
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【活动】2016年大阪宝可梦中心
+gf_translation_title: 【活动】2016年探访宝可梦中心大阪
 translation_available: true
-translation_status: openai-machine-translated
-summary: 开店前参观大阪宝可梦中心，看到可爱的可达鸭和小火龙，还期待下午的签名会。
-description: 开店前参观大阪宝可梦中心，看到可爱的可达鸭和小火龙，还期待下午的签名会。
+translation_status: proofread
+summary: 增田顺一在开店前参观宝可梦中心大阪，晒出可爱的小火龙、举起双手的全新可达鸭玩偶与替身玩偶，并满怀期待地呼吁大家在下午的签名会上一起嗨起来。
+description: 增田顺一在开店前参观宝可梦中心大阪，晒出可爱的小火龙、举起双手的全新可达鸭玩偶与替身玩偶，并满怀期待地呼吁大家在下午的签名会上一起嗨起来。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターオーサカに来たよ！
@@ -38,11 +38,14 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心大阪
+  events:
+  - 宝可梦中心大阪签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开店前的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">参观大阪宝可梦中心！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">趁开店前</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">参观了一下宝可梦中心大阪！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3743335/001-1c54cd75b7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3743335/001-1c54cd75b7.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -59,8 +62,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3743335/002-440ec30a5f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3743335/002-440ec30a5f.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-又有一只新的可达鸭（笑）
-手举起来了！
+又有新款可达鸭登场（笑）
+手都举起来了！
 
 <br>
 
@@ -77,8 +80,8 @@ entities:
 <br>
 
 
-可达鸭到处都是，
-笑死我了（笑）
+满眼都是可达鸭，
+太好笑了（笑）
 
 <br>
 
@@ -86,7 +89,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3743335/004-09651ea06c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3743335/004-09651ea06c.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-替身也有！
+替身玩偶也有！
 
 <br>
 
@@ -94,8 +97,8 @@ entities:
 
 <br>
 
-下午的签名会
-很期待！
+下午开始的签名会，
+好期待啊！
 
 <br>
 
@@ -106,10 +109,10 @@ entities:
 
 <br>
 
-抽签没抽中的朋友，
-抽中的朋友，
-签名会
-让我们一起嗨起来吧！
+抽签没中的朋友，
+还有抽中的朋友，
+签名会上
+大家一起嗨起来吧！
 
 <br>
 
@@ -126,7 +129,7 @@ entities:
 
 <br>
 
-下回再见！
+Ciao！
 
 <br></div>
 

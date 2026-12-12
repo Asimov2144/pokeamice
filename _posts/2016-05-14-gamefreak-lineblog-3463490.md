@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年虎鲸训练师
+title: 【日记】实现梦想的虎鲸训练师
 date: '2016-05-14'
 permalink: /gamefreak-director/lineblog-3463490/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3463490
-gf_entry_title: 【日记】2016年虎鲸训练师
+gf_entry_title: 【日记】实现梦想的虎鲸训练师
 gf_original_title: シャチトレーナー
 gf_archive: 2016-05
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【日记】2016年虎鲸训练师
+gf_translation_title: 【日记】实现梦想的虎鲸训练师
 translation_available: true
-translation_status: openai-machine-translated
-summary: 从喜欢宝可梦、梦想成为宝可梦训练家的童年，到如今成为鸭川海洋世界虎鲸训练师，美和实现了自己的梦想。
-description: 从喜欢宝可梦、梦想成为宝可梦训练家的童年，到如今成为鸭川海洋世界虎鲸训练师，美和实现了自己的梦想。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心东京湾迎来亲戚美和的探访，并分享她从小热爱宝可梦、立志成为宝可梦训练家，最终实现梦想成为鸭川海洋世界虎鲸训练师的故事，邀请大家为她与虎鲸拉拉加油。
+description: 增田顺一在宝可梦中心东京湾迎来亲戚美和的探访，并分享她从小热爱宝可梦、立志成为宝可梦训练家，最终实现梦想成为鸭川海洋世界虎鲸训练师的故事，邀请大家为她与虎鲸拉拉加油。
 search: true
 source:
   title: 増田順一 公式ブログ · シャチトレーナー
@@ -38,62 +38,64 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心东京湾
+  - 鸭川海洋世界
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">亲戚来宝可梦中心东京湾了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来看我！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有位亲戚专程来到</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心东京湾看我！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">其实</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是鸭川海洋世界的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">其实，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">她是鸭川海洋世界的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">虎鲸训练师！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">名字叫</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">美和酱！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">小美和！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3463490/001-67d893a04d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3463490/001-67d893a04d.webp" alt="" loading="lazy" width="1136" height="1090"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">小时候</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">喜欢宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想成为宝可梦训练家！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">她小时候</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常喜欢宝可梦，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">梦想成为宝可梦训练家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">可是……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">现实中并没有宝可梦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">现实世界里并没有宝可梦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那么……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">既然如此……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那就成为虎鲸训练师！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那就成为虎鲸训练师吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">于是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">带着这份念头，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">如今</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">美和酱已经实现了自己的梦想！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">小美和已经实现了自己的梦想！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">如果你去了鸭川海洋世界</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请一定</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为美和酱和虎鲸拉拉</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家如果去了鸭川海洋世界，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请一定要</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为小美和还有虎鲸拉拉</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">加油哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">拜托大家了！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">拜托大家啦！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

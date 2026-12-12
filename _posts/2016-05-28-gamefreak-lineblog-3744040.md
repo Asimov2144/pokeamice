@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016大阪宝可梦中心签名会
+title: 【活动】2016年宝可梦中心大阪签名会
 date: '2016-05-28'
 permalink: /gamefreak-director/lineblog-3744040/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3744040
-gf_entry_title: 【活动】2016大阪宝可梦中心签名会
+gf_entry_title: 【活动】2016年宝可梦中心大阪签名会
 gf_original_title: ポケモンセンターオーサカ
 gf_archive: 2016-05
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【活动】2016大阪宝可梦中心签名会
+gf_translation_title: 【活动】2016年宝可梦中心大阪签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在大阪宝可梦中心举行签名会，与赶来的粉丝握手交流，分享宝可梦回忆，并介绍全新的可达鸭周边。
-description: 增田顺一在大阪宝可梦中心举行签名会，与赶来的粉丝握手交流，分享宝可梦回忆，并介绍全新的可达鸭周边。
+translation_status: proofread
+summary: 增田顺一记录在宝可梦中心大阪举办个人签名会的盛况，清晨近450名粉丝到场参与抽签，现场展示了全新的宝可梦中心原创可达鸭玩偶，增田顺一也与粉丝们握手、合影、畅聊宝可梦回忆，并感谢大家送上的信件、插画与伴手礼。
+description: 增田顺一记录在宝可梦中心大阪举办个人签名会的盛况，清晨近450名粉丝到场参与抽签，现场展示了全新的宝可梦中心原创可达鸭玩偶，增田顺一也与粉丝们握手、合影、畅聊宝可梦回忆，并感谢大家送上的信件、插画与伴手礼。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターオーサカ
@@ -38,11 +38,14 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心大阪
+  events:
+  - 宝可梦中心大阪签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">举行了增田的签名会！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">举办了增田签名会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3744040/001-e25f1b1dbf.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3744040/001-e25f1b1dbf.webp" alt="" loading="lazy" width="1136" height="850"></a></figure>
 
@@ -61,13 +64,13 @@ entities:
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一大早就赶过来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一大早就赶过来，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">首先</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来拍抽选前的纪念合影！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是抽签前的纪念合影！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3744040/003-a3c2f98d49.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3744040/003-a3c2f98d49.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -122,8 +125,8 @@ entities:
 <br>
 
 
-450人左右的朋友
-来参加抽选了！
+将近450位朋友
+前来参加了抽签！
 谢谢大家！
 
 <br>
@@ -133,28 +136,28 @@ entities:
 <br>
 
 
-啊
+对了，
 
-工地施工的声音实在太大了
+因为附近工地施工的声音实在太大了，
 
-所以我戴上了增田麦克风（笑）
-
-
-<br>
-
-
+所以我戴上了“增田麦克风”（笑）
 
 
 <br>
 
 
+
+
+<br>
+
+
 <br>
 
 
 <br>
 
 
-                                                        然后！
+                                                        接着！
 宝可梦中心大阪！
 
 <br>
@@ -163,7 +166,7 @@ entities:
 <br>
 
 
-今天还有新的
+今天还有新款的
 宝可梦中心原创
 可达鸭登场！
 
@@ -202,8 +205,8 @@ entities:
 <br>
 
 
-然后
-签名会开始！
+接着，
+签名会正式开始！
 
 <br>
 
@@ -211,13 +214,13 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3744040/019-3568951b95.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3744040/019-3568951b95.webp" alt="" loading="lazy" width="1136" height="252"></a></figure>
 
-没抽中的人
-也有很多赶过来，谢谢大家！
+没抽中的朋友
+也有好多人专门赶来，谢谢你们！
 
 <br>
 
 
-和大家握到手，真是太好了！
+能和大家握到手，真是太好了！
 
 <br>
 
@@ -229,15 +232,15 @@ entities:
 <br>
 
 
-抽中的朋友可以
-请我签名、握手
-还拍了纪念照片！
+对于抽中的朋友，
+我为大家签名、握手，
+还咔嚓拍了纪念照！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3744040/020-6ba9b3f931.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3744040/020-6ba9b3f931.webp" alt="" loading="lazy" width="1136" height="848"></a></figure>
 
 
-博客刊登也同意了，谢谢你呀！
+谢谢你同意把照片发到博客上呀！
 
 
 <br>
@@ -246,10 +249,10 @@ entities:
 <br>
 
 
-关于与宝可梦相遇的经历和回忆
-还有交到朋友这件事
-以及喜欢的宝可梦等等
-能和大家聊这么多，我很开心！
+与宝可梦的邂逅和回忆、
+因宝可梦结交到朋友的经历、
+还有大家喜欢的宝可梦等等，
+能和各位聊这么多，我真的很开心！
 谢谢大家！
 
 <br>
@@ -264,10 +267,10 @@ entities:
 <br>
 
 
-这样一来
-在宝可梦中心大阪举行的
+就这样，
+在宝可梦中心大阪举办的
 签名会
-顺利结束了！
+圆满落幕了！
 
 <br>
 
@@ -278,7 +281,7 @@ entities:
 <br>
 
 
-手写信、插画和伴手礼也谢谢大家！
+也谢谢大家送来的信件、插画和伴手礼！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3744040/021-1dcd1e9f8e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3744040/021-1dcd1e9f8e.webp" alt="" loading="lazy" width="852" height="639"></a></figure>
@@ -303,7 +306,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

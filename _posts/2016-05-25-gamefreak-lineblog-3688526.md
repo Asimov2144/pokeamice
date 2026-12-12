@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦GO现场测试
+title: 【活动】2016年《Pokémon GO》使用前后
 date: '2016-05-25'
 permalink: /gamefreak-director/lineblog-3688526/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3688526
-gf_entry_title: 【活动】2016年宝可梦GO现场测试
+gf_entry_title: 【活动】2016年《Pokémon GO》使用前后
 gf_original_title: 使用前・使用後（Pokémon GO）
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦GO现场测试
+gf_translation_title: 【活动】2016年《Pokémon GO》使用前后
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录从未游玩到投入体验宝可梦GO测试的变化，并感谢参与现场测试的玩家与开发团队。
-description: 记录从未游玩到投入体验宝可梦GO测试的变化，并感谢参与现场测试的玩家与开发团队。
+translation_status: proofread
+summary: 增田顺一晒出游玩《Pokémon GO》前后的趣味自拍对比，展现走出户外游玩的愉悦变化，并向参与实地测试的玩家与全力开发的Niantic团队致谢。
+description: 增田顺一晒出游玩《Pokémon GO》前后的趣味自拍对比，展现走出户外游玩的愉悦变化，并向参与实地测试的玩家与全力开发的Niantic团队致谢。
 search: true
 source:
   title: 増田順一 公式ブログ · 使用前・使用後（Pokémon GO）
@@ -35,12 +35,16 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - Pokémon GO
+  - Ingress
   organizations:
   - Game Freak
   - LINE BLOG
+  - Niantic
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">尚未游玩……使用前</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">未游玩……使用前</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3688526/001-e72f76b572.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3688526/001-e72f76b572.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 
@@ -56,7 +60,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正在游玩！！！使用后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">游玩中！！！使用后</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3688526/003-981eb613f5.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3688526/003-981eb613f5.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -96,7 +100,7 @@ entities:
 
 
 
-尚未游玩……使用前
+未游玩……使用前
 
 
 
@@ -122,14 +126,14 @@ entities:
 <br>
 
 
-宝可梦GO正在游玩！！！ 使用后
+《Pokémon GO》游玩中！！！使用后
 
 
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3688526/006-0ed5b88e1d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3688526/006-0ed5b88e1d.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-走吧！
+走起来！
 
 <br>
 
@@ -150,19 +154,19 @@ entities:
 <br>
 
 
-位置情报游戏
-“宝可梦GO”
-实地测试
+地理位置定位游戏
+《Pokémon GO》的
+实地测试，
 感谢各位
-参加测试！
+积极参与！
 
 <br>
 
 
-Ingress的发明者
+打造了《Ingress》的
 天才团队
-<a class="gf-lineblog-source-link" href="https://www.nianticlabs.com" target="_blank" rel="noopener">Niantic</a>正在
-全力以赴！
+<a class="gf-lineblog-source-link" href="https://www.nianticlabs.com" target="_blank" rel="noopener">Niantic</a>正
+全力以赴地开发中！
 
 <br>
 
@@ -176,7 +180,7 @@ Ingress的发明者
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

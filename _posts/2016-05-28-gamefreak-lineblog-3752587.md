@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦EXPO乐园
+title: 【活动】2016宝可梦EXPO Gym
 date: '2016-05-28'
 permalink: /gamefreak-director/lineblog-3752587/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3752587
-gf_entry_title: 【活动】2016年宝可梦EXPO乐园
+gf_entry_title: 【活动】2016宝可梦EXPO Gym
 gf_original_title: ポケモンEXPOジム
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦EXPO乐园
+gf_translation_title: 【活动】2016宝可梦EXPO Gym
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录增田顺一探访宝可梦EXPO Gym的现场体验，试玩互动项目，与皮卡丘、可达鸭亲密相遇。
-description: 记录增田顺一探访宝可梦EXPO Gym的现场体验，试玩互动项目，与皮卡丘、可达鸭亲密相遇。
+translation_status: proofread
+summary: 增田顺一探访大阪宝可梦EXPO Gym，收到工作人员准备的欢迎色纸与周边，体验多项互动游乐项目，并与皮卡丘共舞、在墙边邂逅可达鸭。
+description: 增田顺一探访大阪宝可梦EXPO Gym，收到工作人员准备的欢迎色纸与周边，体验多项互动游乐项目，并与皮卡丘共舞、在墙边邂逅可达鸭。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンEXPOジム
@@ -38,12 +38,13 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦EXPO Gym
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直想去的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直很想去的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦EXPO Gym</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">终于来到了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">终于来到这里啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3752587/001-9f9dbc9494.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3752587/001-9f9dbc9494.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -61,7 +62,7 @@ entities:
 <br>
 
 
-然后……
+接着……
 
 <br>
 
@@ -70,7 +71,7 @@ entities:
 <br>
 
 
-被带到的地方……
+在被领到的地方……
 
 <br>
 
@@ -83,7 +84,7 @@ entities:
 <br>
 
 
-没想到竟然是！
+没想到竟然有！
 
 <br>
 
@@ -111,7 +112,7 @@ entities:
 <br>
 
 
-签名板上是
+色纸上画着
 宝可梦EXPO Gym的皮卡丘
 和
 可达鸭（笑）
@@ -119,8 +120,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3752587/002-c2ba1dd968.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3752587/002-c2ba1dd968.webp" alt="" loading="lazy" width="987" height="808"></a></figure>
 
-没想到会这样，
-吓了我一跳！！
+这意想不到的惊喜
+让我吓了一跳！！
 谢谢你们！
 
 <br>
@@ -145,10 +146,10 @@ entities:
 <br>
 
 
-                然后
+                接着是
             
-宝可梦的话语
-会翻译成日语的
+能把宝可梦的话
+翻译成日语的
 这张卡！
 
 <br>
@@ -157,7 +158,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3752587/004-defa548617.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3752587/004-defa548617.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-宝可梦翻译卡！
+POKÉPERA（宝可梦翻译卡）！
 
 
 <br>
@@ -171,9 +172,9 @@ entities:
 <br>
 
 
-这样一来，
-宝可梦之间的对话
-就能用日语听到了（笑）
+有了这个，
+就能用日语听到
+宝可梦的对话了（笑）
 
 <br>
 
@@ -208,7 +209,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3752587/005-f0d7f063ce.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3752587/005-f0d7f063ce.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-大到连增田都能进去（笑）
+大到连增田都能钻进去（笑）
 <br>
 
 
@@ -221,7 +222,7 @@ entities:
 <br>
 
 
-首先上二楼
+先上2楼
 
 <br>
 
@@ -237,7 +238,7 @@ entities:
 <br>
 
 
-首先
+最先体验的是
 
 自己出拳的话
 <br>
@@ -247,18 +248,15 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3752587/007-68bf554f1c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3752587/007-68bf554f1c.webp" alt="" loading="lazy" width="853" height="725"></a></figure>
 
-同步的！
+动作是同步联动的！
 
 
 <br>
 
 
-还有跳跃和躲避等动作，
+还有跳跃和闪避等动作，
 
-是相当有挑战性的游戏！
-
-<br>
-
+玩起来相当有挑战性！
 
 <br>
 
@@ -266,7 +264,10 @@ entities:
 <br>
 
 
-然后这个是
+<br>
+
+
+接着这个是
 <br>
 
 
@@ -276,7 +277,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3752587/008-8b644bd986.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3752587/008-8b644bd986.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-参考提示等内容，
+依靠提示等线索，
 一边快速切换画面，
 一边寻找指定的宝可梦！
 
@@ -293,7 +294,7 @@ entities:
 
 
                             接下来是
-两个人一起玩的
+双人一起玩的
 保龄球游戏！
 
 <br>
@@ -302,20 +303,20 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3752587/009-be417a4878.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3752587/009-be417a4878.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-增田用身体操纵
+增田用身体操控
 骑在球上的小猫怪（笑）
 
 <br>
 
 
-如果是写着“效果绝佳！”的球瓶，
+撞到“效果绝佳！”的球瓶时，
 速度就会加快！
 
 <br>
 
 
 
-                                两个人能不能配合好
+                                两个人默契配合
 是关键！
 
 <br>
@@ -341,7 +342,7 @@ entities:
 
 
 皮卡丘可爱地
-用日语和我说话，真开心（笑）
+用日语跟我说话，真让人开心（笑）
 
 <br>
 
@@ -390,9 +391,9 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3752587/013-5ddd9bfc73.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3752587/013-5ddd9bfc73.webp" alt="" loading="lazy" width="565" height="685"></a></figure>
 
-这里还有
-只有这里才有的原创果汁
-和爆米花盒！
+还有这里限定的
+原创果汁
+和爆米花桶！
 
 <br>
 
@@ -407,9 +408,9 @@ entities:
 <br>
 
 
-这里有各种各样的机关，
+各种巧妙机关应有尽有，
 宝可梦EXPO Gym
-真的很开心！！
+玩得太开心了！！
 
 <br>
 
@@ -419,10 +420,10 @@ entities:
 
 
 大家也一定要
-踏入这个
-能听到宝可梦说话的
-不可思议空间
-看看哦！！
+亲自踏入这个
+宝可梦会开口说话的
+不可思议的空间
+体验一下哦！！
 
 <br>
 
@@ -435,9 +436,9 @@ entities:
 <br>
 
 
-工作人员们，
-谢谢你们为我画签名板，
-还为此做了准备，
+各位工作人员，
+不仅为我画了色纸，
+还做了这么多准备，
 真的非常感谢！
 
 <br>
@@ -451,7 +452,7 @@ entities:
 <br>
 
 
-下回再见啦！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

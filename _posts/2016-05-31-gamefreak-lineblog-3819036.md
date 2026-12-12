@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年京都工作坊之旅
+title: 【活动】2016京都工作坊之旅
 date: '2016-05-31'
 permalink: /gamefreak-director/lineblog-3819036/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3819036
-gf_entry_title: 【活动】2016年京都工作坊之旅
+gf_entry_title: 【活动】2016京都工作坊之旅
 gf_original_title: Workshop in Kyoto!
 gf_archive: 2016-05
 gf_categories:
 - 勉強
 gf_source_tags: []
-gf_translation_title: 【活动】2016年京都工作坊之旅
+gf_translation_title: 【活动】2016京都工作坊之旅
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一来到京都岚山，参观寺院、欣赏金阁与风景，感叹这里美得令人开心。
-description: 增田顺一来到京都岚山，参观寺院、欣赏金阁与风景，感叹这里美得令人开心。
+translation_status: proofread
+summary: 增田顺一用英文分享京都学习会之旅，提到京都是《宝可梦 金·银》的灵感来源，并晒出首次造访岚山、天龙寺、金阁寺以及与艺伎合影的照片。
+description: 增田顺一用英文分享京都学习会之旅，提到京都是《宝可梦 金·银》的灵感来源，并晒出首次造访岚山、天龙寺、金阁寺以及与艺伎合影的照片。
 search: true
 source:
   title: 増田順一 公式ブログ · Workshop in Kyoto!
@@ -35,18 +35,20 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 金·银
   organizations:
   - Game Freak
   - LINE BLOG
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">京都是《金·银》的创作灵感来源。
+<div class="gf-lineblog-line gf-lineblog-line--center">京都是《宝可梦 金·银》的创作灵感来源。
 
 <br>
 
 
-这是我第一次来到京都的岚山。</div>
+这是我第一次来到京都岚山。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3819036/001-4d9eb8b900.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3819036/001-4d9eb8b900.webp" alt="" loading="lazy" width="1136" height="850"></a></figure>
 
@@ -68,7 +70,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3819036/003-6b5fe8bf53.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3819036/003-6b5fe8bf53.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-龙天寺
+天龙寺
 
 <br>
 
@@ -91,7 +93,7 @@ entities:
 
 
 鲤鱼王？
-不，是鲤鱼！哈哈
+不，是真鲤鱼！（笑）
 
 
 <br>
@@ -105,7 +107,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3819036/006-64a24a74f2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3819036/006-64a24a74f2.webp" alt="" loading="lazy" width="546" height="554"></a></figure>
 
-特别的船！
+特别的游船！
 
 <br>
 
@@ -114,8 +116,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3819036/007-d7306d2884.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3819036/007-d7306d2884.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-鹿苑寺（金阁）
-金阁
+金阁 鹿苑寺
+金阁寺
 
 <br>
 
@@ -124,7 +126,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3819036/008-812a02659b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3819036/008-812a02659b.webp" alt="" loading="lazy" width="620" height="553"></a></figure>
 
-太壮观了！
+金碧辉煌，太华美了！
 
 
 
@@ -134,7 +136,7 @@ entities:
 <br>
 
 
-京都真的真的很美！
+京都真的非常非常美！
 我好开心！
 
 <br>
@@ -143,7 +145,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016京都宝可梦中心签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在宝可梦中心京都举办首次签名会，换上和服与大家见面，并记录屋顶抽奖会场的热闹现场。
-description: 增田顺一在宝可梦中心京都举办首次签名会，换上和服与大家见面，并记录屋顶抽奖会场的热闹现场。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心京都举办签名会，收到店长准备的和服惊喜，人生首次换上和服亮相屋顶抽奖会场与签名会，与到场粉丝合影交流。
+description: 增田顺一在宝可梦中心京都举办签名会，收到店长准备的和服惊喜，人生首次换上和服亮相屋顶抽奖会场与签名会，与到场粉丝合影交流。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターキョウト
@@ -38,10 +38,11 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心京都
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">增田的签名会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">竟然！</div>
@@ -71,7 +72,7 @@ entities:
 
 宝可梦中心京都的
 店长
-说要符合京都风情，
+想着要契合京都风情，
 特地为我准备的！
 
 <br>
@@ -79,8 +80,8 @@ entities:
 
 <br>
 
-没想到竟然是
-惊喜！
+真是意想不到的
+大惊喜！
 
 <br>
 
@@ -93,13 +94,14 @@ entities:
 
 <br>
 
-大约15分钟后……
+只用了大约15分钟……
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3772142/003-45169d5adc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3772142/003-45169d5adc.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
 
-从便服变身成和服！
+从便服
+变身成和服！
 
 <br>
 
@@ -112,8 +114,8 @@ entities:
 
 <br>
 
-然后
-前往大家正在等待的
+接着
+前往大家等候着的
 抽奖会场屋顶！
 
 <br>
@@ -178,13 +180,13 @@ entities:
 
 <br>
 
-天气这么热，
-大家还愿意过来，谢谢你们！！
+这么热的天气，
+谢谢大家都赶来参加！！
 
 <br>
 
 有超过300位朋友
-到场参加了活动！
+齐聚现场！
 
 <br>
 
@@ -212,7 +214,7 @@ entities:
 
 <br>
 
-签名会会场也有
+签名会会场也来了
 好多朋友！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3772142/015-ffc98ebb29.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3772142/015-ffc98ebb29.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
@@ -225,7 +227,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3772142/017-db14256ae3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3772142/017-db14256ae3.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
 
-全景图画质不太好，所以分割放大了！
+全景图画质不太清晰，所以分段放大了！
 
 
 
@@ -242,7 +244,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3772142/018-6fceae80c0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3772142/018-6fceae80c0.webp" alt="" loading="lazy" width="1136" height="848"></a></figure>
 
 
-博客许可拿到了哦！
+已经征得发博客的许可啦！
 
 
 <br>
@@ -253,9 +255,9 @@ entities:
 
 <br>
 
-大家聊了好多，
-很开心！
-大家  谢谢你们啦！
+和大家聊了好多，
+非常开心！
+大家，谢谢你们啦！
 
 <br>
 
@@ -268,7 +270,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3772142/019-6fc02412ad.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3772142/019-6fc02412ad.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 穿和服的增田
-和凤王、皮卡丘
+与凤王、皮卡丘
 合影留念！
 
 <br>
@@ -276,9 +278,10 @@ entities:
 
 <br>
 
-真的非常感谢
-前来宝可梦中心京都的各位！
-感谢！
+前来宝可梦中心京都的
+各位朋友，
+真的非常感谢！
+万分感谢！
 
 <br>
 
@@ -286,7 +289,7 @@ entities:
 
 <br>
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016旧金山路面电车
+title: 【日记】2016年旧金山路面电车
 date: '2016-05-18'
 permalink: /gamefreak-director/lineblog-3526852/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3526852
-gf_entry_title: 【日记】2016旧金山路面电车
+gf_entry_title: 【日记】2016年旧金山路面电车
 gf_original_title: 路面電車（Tram）
 gf_archive: 2016-05
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016旧金山路面电车
+gf_translation_title: 【日记】2016年旧金山路面电车
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录旧金山湾区的晴朗天气与可爱路面电车，还查到这些车辆与费城、米兰及日本车厢的联系。
-description: 记录旧金山湾区的晴朗天气与可爱路面电车，还查到这些车辆与费城、米兰及日本车厢的联系。
+translation_status: proofread
+summary: 增田顺一在旧金山出差开会间隙，分享湾区晴朗的景色与造型可爱的各式路面电车，并查到当地还使用着来自费城、米兰以及日本的阪堺电气轨道Mo151型电车，对“151”这个数字倍感亲切。
+description: 增田顺一在旧金山出差开会间隙，分享湾区晴朗的景色与造型可爱的各式路面电车，并查到当地还使用着来自费城、米兰以及日本的阪堺电气轨道Mo151型电车，对“151”这个数字倍感亲切。
 search: true
 source:
   title: 増田順一 公式ブログ · 路面電車（Tram）
@@ -38,15 +38,16 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 阪堺电气轨道
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">工作的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">商谈是在</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">工作</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">开会是在</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">会议室里，不过……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">外面天气舒适</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">晴朗得不得了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">外头格外舒爽</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">晴空万里！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3526852/001-51e0732b29.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3526852/001-51e0732b29.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -60,7 +61,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3526852/002-edf4588cfa.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3526852/002-edf4588cfa.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-海湾地区！
+湾区！
 
 <br>
 
@@ -83,8 +84,8 @@ entities:
 <br>
 
 
-各种各样的车体
-很有意思！
+有各式各样的车身造型
+真有意思！
 
 <br>
 
@@ -93,21 +94,20 @@ entities:
 <br>
 
 
-                    我查了一下，
-                
+查了一下发现
 费城、米兰
 还有日本的车辆
 
 <br>
 
 
-<a class="gf-lineblog-source-link" href="https://ja.m.wikipedia.org/wiki/阪堺電気軌道151形電車" target="_blank" rel="noopener">阪神电气轨道Mo151形电车</a>
+<a class="gf-lineblog-source-link" href="https://ja.m.wikipedia.org/wiki/阪堺電気軌道151形電車" target="_blank" rel="noopener">阪堺电气轨道Mo151型电车</a>
 
 
 <br>
 
 
-听说也在使用！
+听说也有在这里使用！
 
 <br>
 
@@ -120,13 +120,13 @@ entities:
 
 
 151这个数字
-让我觉得很有亲切感（笑）
+真让人倍感亲切呢（笑）
 
 <br>
 
 
-待在这里期间
-能找到151形吗？151形（笑）
+停留期间
+能找到吗？151型（笑）
 
 <br>
 
@@ -138,7 +138,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

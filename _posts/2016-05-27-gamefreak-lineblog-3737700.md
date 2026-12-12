@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016大阪签名之旅
+title: 【日记】2016年大阪签名之旅
 date: '2016-05-27'
 permalink: /gamefreak-director/lineblog-3737700/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3737700
-gf_entry_title: 【日记】2016大阪签名之旅
+gf_entry_title: 【日记】2016年大阪签名之旅
 gf_original_title: 大阪！（Hello, Osaka!）
 gf_archive: 2016-05
 gf_categories: []
 gf_source_tags:
 - 日記
 - ものづくり
-gf_translation_title: 【日记】2016大阪签名之旅
+gf_translation_title: 【日记】2016年大阪签名之旅
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一抵达大阪，体验新干线与铁板烧，并期待次日宝可梦中心的签名会。
-description: 增田顺一抵达大阪，体验新干线与铁板烧，并期待次日宝可梦中心的签名会。
+translation_status: proofread
+summary: 增田顺一搭乘N700A“希望号”新干线抵达大阪，惊叹于关西自动扶梯靠右站的习惯，提前探访次日宝可梦中心大阪签名会的抽签场地，并品尝了美味的铁板烧与大阪烧。
+description: 增田顺一搭乘N700A“希望号”新干线抵达大阪，惊叹于关西自动扶梯靠右站的习惯，提前探访次日宝可梦中心大阪签名会的抽签场地，并品尝了美味的铁板烧与大阪烧。
 search: true
 source:
   title: 増田順一 公式ブログ · 大阪！（Hello, Osaka!）
@@ -40,10 +40,13 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心大阪
+  events:
+  - 宝可梦中心大阪签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3737700/001-2276a4fe7b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3737700/001-2276a4fe7b.webp" alt="" loading="lazy" width="639" height="852"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大阪到达！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">抵达大阪！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -54,14 +57,14 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从东京乘坐希望号新干线</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从东京搭乘“希望号”新干线，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大约2小时30分钟！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
-这个形状可是功能美学啊！
-我最喜欢N700A了！
+这个造型真是功能美啊！
+最喜欢N700A了！
 
 <br>
 
@@ -104,9 +107,9 @@ entities:
 
 诶？！
 
-新干线下车后
+刚下新干线，
 
-大家马上都靠右站着？！
+大家这就立马切换适应了？！
 
 
 <br>
@@ -208,7 +211,7 @@ entities:
 
 
 
-然后去吃慢悠悠的晚餐！
+然后去吃一顿很晚的晚餐！
 
 <br>
 
@@ -225,7 +228,7 @@ entities:
 <br>
 
 
-带我去了一家很棒的铁板烧店哦！
+有人带我去了一家很棒的铁板烧店哦！
 
 <br>
 
@@ -238,7 +241,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3737700/006-68ca1d7cb5.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3737700/006-68ca1d7cb5.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-（右上角三角形的魔芋和大阪烧也超级美味！）
+（右上角三角形的魔芋和大阪烧都堪称绝品！）
 
 
 <br>
@@ -282,12 +285,12 @@ entities:
 
                     然后
                 
-正在为我们烤制的是……
+为我们掌勺烤制的，正是……
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3737700/007-4f729f265c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3737700/007-4f729f265c.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-笑容很棒的她！
+笑容灿烂的她！
 
 <br>
 
@@ -300,9 +303,9 @@ entities:
 <br>
 
 
-铁板烧非常美味，
-味道、火候和
-整体平衡都无可挑剔！
+这顿铁板烧非常美味，
+调味与火候
+平衡得恰到好处！
 
 <br>
 
@@ -315,7 +318,7 @@ entities:
 <br>
 
 
-大阪太厉害了
+大阪太厉害了，
 真是博大精深！
 
 <br>
@@ -330,7 +333,7 @@ entities:
 
 
 
-然后，今晚大阪的月亮是……
+接着，今夜大阪的月亮是……
 
 <br>
 
@@ -342,15 +345,11 @@ entities:
 
 <br>
 
-神秘！
+充满神秘感！
 
 <br>
 
-明天的签名会，好期待啊！
-
-<br>
-
-
+好期待明天的签名会啊！
 
 <br>
 
@@ -360,7 +359,11 @@ entities:
 
 
 
-下回再见！
+<br>
+
+
+
+Ciao！
 
 <br></div>
 

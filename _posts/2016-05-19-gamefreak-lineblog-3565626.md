@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016旧金山海鲜午餐
+title: 【日记】2016年旧金山海鲜午餐
 date: '2016-05-19'
 permalink: /gamefreak-director/lineblog-3565626/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3565626
-gf_entry_title: 【日记】2016旧金山海鲜午餐
+gf_entry_title: 【日记】2016年旧金山海鲜午餐
 gf_original_title: ランチを外で！
 gf_archive: 2016-05
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016旧金山海鲜午餐
+gf_translation_title: 【日记】2016年旧金山海鲜午餐
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在返回日本前，增田顺一离开公司到旧金山海边享用蛤蜊浓汤、生蚝、鱿鱼和珍宝蟹。
-description: 在返回日本前，增田顺一离开公司到旧金山海边享用蛤蜊浓汤、生蚝、鱿鱼和珍宝蟹。
+translation_status: proofread
+summary: 增田顺一在返回日本前走出公司，前往旧金山渔人码头享用酸面包蛤蜊浓汤、生蚝、炸鱿鱼与珍宝蟹，并在广场上偶遇成群海鸥。
+description: 增田顺一在返回日本前走出公司，前往旧金山渔人码头享用酸面包蛤蜊浓汤、生蚝、炸鱿鱼与珍宝蟹，并在广场上偶遇成群海鸥。
 search: true
 source:
   title: 増田順一 公式ブログ · ランチを外で！
@@ -43,16 +43,16 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在旧金山</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">工作间隙</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直吃着餐饮公司提供的午餐</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我一直吃的是外烩午餐</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不过……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为明早要乘航班回日本</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以今天是旧金山最后的午餐！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为明早就要乘飞机回日本了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天是在旧金山的最后一顿午餐！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以说……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -63,9 +63,9 @@ entities:
 <br>
 
 
-公司出来
-去吃海鲜
-出发！
+走出公司
+为了吃海鲜
+来到这里啦！
 
 <br>
 
@@ -79,7 +79,7 @@ entities:
 
 
 渔人市场！
-Fisherman's Market !
+Fisherman's Market!
 
 <br>
 
@@ -118,14 +118,10 @@ Fisherman's Market !
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3565626/002-1d1a2e2836.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3565626/002-1d1a2e2836.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-略带酸味的面包里装着
-美味的蛤蜊浓汤！
+盛在微酸面包里的
+美味蛤蜊浓汤！
 
-            真的好吃！
-
-<br>
-
-
+            真的超好吃！
 
 <br>
 
@@ -138,7 +134,11 @@ Fisherman's Market !
 <br>
 
 
-然后
+
+<br>
+
+
+接着
 
 <br>
 
@@ -163,7 +163,7 @@ Fisherman's Market !
 
 
 美味的
-生蚝和鱿鱼！
+生蚝与炸鱿鱼！
 
 <br>
 
@@ -190,8 +190,8 @@ Fisherman's Market !
 
 哎呀——
 除此之外
-还上了意面和沙拉
-真是太满足了！
+还上了意面和沙拉，
+吃得心满意足！
 
 <br>
 
@@ -205,9 +205,9 @@ Fisherman's Market !
 
 
 果然
-在阳光下走了一圈之后
-吃美国饭！
-真的很好吃！
+在阳光下散完步之后来一顿
+美式大餐！
+真是太美味了！
 
 <br>
 
@@ -216,7 +216,7 @@ Fisherman's Market !
 <br>
 
 
-下回再见！
+Ciao！
 
 <br>
 
@@ -229,8 +229,8 @@ Fisherman's Market !
 <br>
 
 
-（附带一提）
-这里有好多海鸥！
+（小彩蛋）
+这里居然有好多海鸥！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3565626/005-8d7bd4c736.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3565626/005-8d7bd4c736.webp" alt="" loading="lazy" width="1136" height="700"></a></figure></div>

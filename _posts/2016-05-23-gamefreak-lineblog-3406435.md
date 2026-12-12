@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年宝可梦新世界
+title: 【创作】2016年《宝可梦 太阳·月亮》的原型夏威夷
 date: '2016-05-23'
 permalink: /gamefreak-director/lineblog-3406435/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3406435
-gf_entry_title: 【创作】2016年宝可梦新世界
+gf_entry_title: 【创作】2016年《宝可梦 太阳·月亮》的原型夏威夷
 gf_original_title: Motif（モチーフ）
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【创作】2016年宝可梦新世界
+gf_translation_title: 【创作】2016年《宝可梦 太阳·月亮》的原型夏威夷
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一分享《太阳·月亮》的创作灵感，带大家感受夏威夷天空、海洋、山脉与太平洋中央美丽岛屿的魅力。
-description: 增田顺一分享《太阳·月亮》的创作灵感，带大家感受夏威夷天空、海洋、山脉与太平洋中央美丽岛屿的魅力。
+translation_status: proofread
+summary: 增田顺一揭晓《宝可梦 太阳·月亮》的创作原型正是位于太平洋正中央的夏威夷，通过历届宝可梦世界锦标赛与当地风光照片，邀请玩家期待全新世界的冒险。
+description: 增田顺一揭晓《宝可梦 太阳·月亮》的创作原型正是位于太平洋正中央的夏威夷，通过历届宝可梦世界锦标赛与当地风光照片，邀请玩家期待全新世界的冒险。
 search: true
 source:
   title: 増田順一 公式ブログ · Motif（モチーフ）
@@ -42,22 +42,24 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 宝可梦世界锦标赛
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">主题是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">原型是……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3406435/001-f9aeb78666.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3406435/001-f9aeb78666.webp" alt="" loading="lazy" width="636" height="850"></a></figure>
 
 
 水水獭和暖暖猪
-都去过！</div>
+都曾去过那里！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3406435/002-c51aa3e12a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3406435/002-c51aa3e12a.webp" alt="" loading="lazy" width="1136" height="848"></a></figure>
 
-美丽的天空与宜人的风！
+绝美的天空与惬意的微风！
     
 
 <br>
@@ -87,17 +89,17 @@ entities:
 <br>
 
 
-World Championships 2010
+2010年宝可梦世界锦标赛
 
 <br>
 
 
-World Championships 2012
+2012年宝可梦世界锦标赛
 
 <br>
 
 
-举办地！
+的举办地！
 
 <br>
 
@@ -127,6 +129,7 @@ World Championships 2012
 <br>
 
 
+没错！
 就是这里！
 
 <br>
@@ -148,7 +151,7 @@ World Championships 2012
 
 
 夏威夷！
-State of Hawaii !
+State of Hawaii!
 
 <br>
 
@@ -171,7 +174,8 @@ State of Hawaii !
 <br>
 
 
-会被描绘成怎样呢？
+究竟会被
+描绘成什么样子呢？
 
 <br>
 
@@ -182,7 +186,8 @@ State of Hawaii !
 <br>
 
 
-请期待新世界的冒险哦！
+全新世界的冒险，
+敬请大家期待哦！
 
 <br>
 
@@ -193,7 +198,7 @@ State of Hawaii !
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

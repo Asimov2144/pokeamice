@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦日月新情报
+title: 【活动】《宝可梦 太阳·月亮》最新情报公开
 date: '2016-05-10'
 permalink: /gamefreak-director/lineblog-3375970/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3375970
-gf_entry_title: 【活动】2016年宝可梦日月新情报
+gf_entry_title: 【活动】《宝可梦 太阳·月亮》最新情报公开
 gf_original_title: 「ポケットモンスター サン・ムーン」最新情報公開！
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦日月新情报
+gf_translation_title: 【活动】《宝可梦 太阳·月亮》最新情报公开
 translation_available: true
-translation_status: openai-machine-translated
-summary: 宝可梦20周年之际，增田顺一分享《宝可梦日月》最新视频，表达团队希望玩家享受、惊喜并感到幸福的心情。
-description: 宝可梦20周年之际，增田顺一分享《宝可梦日月》最新视频，表达团队希望玩家享受、惊喜并感到幸福的心情。
+translation_status: proofread
+summary: 在宝可梦20周年之际，增田顺一分享《宝可梦 太阳·月亮》最新情报宣传影像，并表达全体开发团队怀着感恩之心全力打造新作、希望带给玩家乐趣、惊喜与幸福的心情。
+description: 在宝可梦20周年之际，增田顺一分享《宝可梦 太阳·月亮》最新情报宣传影像，并表达全体开发团队怀着感恩之心全力打造新作、希望带给玩家乐趣、惊喜与幸福的心情。
 search: true
 source:
   title: 増田順一 公式ブログ · 「ポケットモンスター サン・ムーン」最新情報公開！
@@ -36,44 +36,43 @@ entities:
   people:
   - 增田顺一
   works:
-  - 宝可梦 金·银
   - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
 ---
-<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳／月亮》最新情报公开。
+<div class="gf-lineblog-line gf-lineblog-line--center">The latest information on Pokemon Sun and Pokemon Moon revealed.
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">请观看这段视频！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请看看这段视频吧！
+<div class="gf-lineblog-line gf-lineblog-line--center">Please check this video out!
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://youtu.be/2r0_F-_ClcQ" target="_blank" rel="noopener">《宝可梦 太阳／月亮》最新情报</a></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://youtu.be/2r0_F-_ClcQ" target="_blank" rel="noopener">《宝可梦 太阳／月亮》最新情报</a>
+<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://youtu.be/2r0_F-_ClcQ" target="_blank" rel="noopener">《宝可梦 太阳·月亮》新情报</a></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://youtu.be/2r0_F-_ClcQ" target="_blank" rel="noopener">New information on Pokemon Sun and Pokemon Moon</a>
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">点击↑点击</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">点击↑Click</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家
+<div class="gf-lineblog-line gf-lineblog-line--center">希望能让大家
 
-想让你们享受
+玩得开心
 
-想让你们惊喜
+感到惊喜
 
-想让你们感到幸福！
+收获幸福！
 
 <br>
 
 
 
-我想让大家享受、感到惊喜，并且幸福！<br>
+I want everyone to enjoy it, be surprised, and be happy!<br>
 
 
 
@@ -85,19 +84,19 @@ entities:
 
 
 
-20周年这个
+在20周年这个
 
-值得纪念的年份
+值得纪念的年份里
 
-怀着感谢之情
+怀着感恩之情
 
 全体工作人员
 
-正在全力制作！</div>
+正在全力制作中！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在这欢庆20周年之际，我们怀着感谢之情，
+<div class="gf-lineblog-line gf-lineblog-line--center">On this joyous occasion of the 20th anniversary, we put our thanks and
 <br>
-竭尽全力制作这款新游戏！
+all our efforts into the new video game!
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -107,18 +106,18 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳／月亮》</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳／月亮》
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Pokemon Sun and Pokemon Moon
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">敬请期待！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">敬请期待吧！
+<div class="gf-lineblog-line gf-lineblog-line--center">Look forward to it!
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao!</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

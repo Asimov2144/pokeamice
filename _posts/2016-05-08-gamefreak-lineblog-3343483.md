@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016克罗地亚音乐会
+title: 【日记】克罗地亚音乐会
 date: '2016-05-08'
 permalink: /gamefreak-director/lineblog-3343483/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3343483
-gf_entry_title: 【活动】2016克罗地亚音乐会
+gf_entry_title: 【日记】克罗地亚音乐会
 gf_original_title: Croatia Music!
 gf_archive: 2016-05
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【活动】2016克罗地亚音乐会
+gf_translation_title: 【日记】克罗地亚音乐会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录一次克罗地亚音乐会之行，聆听作曲家多拉·佩雅切维奇的作品，并为两位音乐家的演奏深受触动。
-description: 记录一次克罗地亚音乐会之行，聆听作曲家多拉·佩雅切维奇的作品，并为两位音乐家的演奏深受触动。
+translation_status: proofread
+summary: 增田顺一受钢琴家安达朋博邀请前往聆听克罗地亚音乐会，在音乐记者池田卓夫的导聆下了解了克罗地亚女性作曲家多拉·佩雅切维奇的人生，并为小提琴家戈兰·孔恰尔与安达朋博充满热爱的演奏深受启发。
+description: 增田顺一受钢琴家安达朋博邀请前往聆听克罗地亚音乐会，在音乐记者池田卓夫的导聆下了解了克罗地亚女性作曲家多拉·佩雅切维奇的人生，并为小提琴家戈兰·孔恰尔与安达朋博充满热爱的演奏深受启发。
 search: true
 source:
   title: 増田順一 公式ブログ · Croatia Music!
@@ -35,9 +35,14 @@ source:
 entities:
   people:
   - 增田顺一
+  - 安达朋博
+  - 池田卓夫
+  - 多拉·佩雅切维奇
+  - 戈兰·孔恰尔
   organizations:
   - Game Freak
   - LINE BLOG
+  - Engine 01
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
@@ -66,7 +71,7 @@ entities:
 
 
 
-在 Engine01 活动中也一直承蒙关照的
+在 Engine 01 也一直承蒙关照的
 
 音乐记者
 
@@ -92,12 +97,9 @@ entities:
 
 <br>
 
-她是一位女性作曲家
+她是一位女性作曲家，
 
-了解到她复杂的人生
-
-
-<br>
+了解到她曲折复杂的人生之后……
 
 
 <br>
@@ -109,7 +111,10 @@ entities:
 <br>
 
 
-然后……
+<br>
+
+
+接着……
 
 <br>
 
@@ -135,7 +140,7 @@ entities:
 <br>
 
 
-然后
+以及
 
 
 钢琴家
@@ -154,12 +159,9 @@ entities:
 <br>
 
 
-热爱克罗地亚的两个人
+热爱克罗地亚的两人
 
-奏响的音乐！！
-
-<br>
-
+所奏响的音乐！！
 
 <br>
 
@@ -170,8 +172,10 @@ entities:
 <br>
 
 
-受到满满的刺激！
+<br>
 
+
+深受启发、收获满满！
 
 <br>
 
@@ -199,8 +203,8 @@ entities:
 
 
 
-怀抱爱意的天才们
-奏响的音乐是最强的！
+满怀热爱的天才们
+奏响的音乐才是最强的！
 
 <br>
 
@@ -210,7 +214,7 @@ entities:
 
 <br>
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

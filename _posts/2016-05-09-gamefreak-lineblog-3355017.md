@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年宝可梦明日将至
+title: 【活动】期待明天：订阅宝可梦官方频道
 date: '2016-05-09'
 permalink: /gamefreak-director/lineblog-3355017/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3355017
-gf_entry_title: 【日记】2016年宝可梦明日将至
+gf_entry_title: 【活动】期待明天：订阅宝可梦官方频道
 gf_original_title: Look for tomorrow
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【日记】2016年宝可梦明日将至
+gf_translation_title: 【活动】期待明天：订阅宝可梦官方频道
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田留下意味深长的话，邀请大家订阅宝可梦官方频道，一起期待明天即将揭晓的内容。
-description: 增田留下意味深长的话，邀请大家订阅宝可梦官方频道，一起期待明天即将揭晓的内容。
+translation_status: proofread
+summary: 增田顺一留下意味深长的预告，邀请大家订阅宝可梦官方YouTube频道，一同期待明天即将揭晓的新内容。
+description: 增田顺一留下意味深长的预告，邀请大家订阅宝可梦官方YouTube频道，一同期待明天即将揭晓的新内容。
 search: true
 source:
   title: 増田順一 公式ブログ · Look for tomorrow
@@ -40,16 +40,16 @@ entities:
   - LINE BLOG
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">你好！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">你好！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家好！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Hello!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3355017/001-a8fb6cd3c2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3355017/001-a8fb6cd3c2.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田能说的是……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我能透露的是……
+<div class="gf-lineblog-line gf-lineblog-line--center">增田现在能说的是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">One thing I can say is...
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -57,20 +57,20 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://www.youtube.com/user/PokemonCoJp" target="_blank" rel="noopener">PokemonCoJp</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦官方YouTube</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">频道记得订阅</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一起等待明天吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">快去订阅</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦官方YouTube频道</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一起期待</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">明天的到来吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
-在YouTube上订阅宝可梦官方频道，等待明天的到来吧！
+Subscribe to The Official Pokémon Channel on YouTube and wait until tomorrow!
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">下回再见啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao!</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 
