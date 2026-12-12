@@ -4,18 +4,18 @@ span:
 - 2026
 totals:
   interview: 544
-  scan: 54
+  scan: 55
   topic: 56
   article: 47
   stream: 709
-  docs: 701
+  docs: 702
   max_docs: 70
   max_stream: 213
 eras:
 - label: RGB–GSC
   from: 1996
   to: 2001
-  docs: 34
+  docs: 35
   stream: 0
   games:
   - slug: red-green
@@ -55,16 +55,16 @@ eras:
   people:
   - name: 田尻智
     slug: tajiri-satoshi
+    n: 13
+  - name: 杉森建
+    slug: sugimori-ken
     n: 11
   - name: 增田顺一
     slug: masuda-junichi
-    n: 9
-  - name: 杉森建
-    slug: sugimori-ken
-    n: 9
+    n: 11
   - name: 森本茂树
     slug: morimoto-shigeki
-    n: 8
+    n: 10
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 7
@@ -124,10 +124,10 @@ eras:
     n: 41
   - name: 增田顺一
     slug: masuda-junichi
-    n: 21
+    n: 23
   - name: 石原恒和
     slug: ishihara-tsunekazu
-    n: 21
+    n: 22
   - name: 田尻智
     slug: tajiri-satoshi
     n: 12
@@ -168,19 +168,19 @@ eras:
   people:
   - name: 增田顺一
     slug: masuda-junichi
-    n: 70
+    n: 82
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 38
+  - name: 杉森建
+    slug: sugimori-ken
+    n: 30
   - name: 岩田聪
     slug: iwata-satoru
     n: 30
-  - name: 杉森建
-    slug: sugimori-ken
-    n: 28
   - name: 海野隆雄
     slug: unno-takao
-    n: 21
+    n: 22
 - label: SM–SwSh
   from: 2016
   to: 2020
@@ -210,19 +210,19 @@ eras:
   people:
   - name: 增田顺一
     slug: masuda-junichi
-    n: 51
+    n: 60
   - name: 大森滋
     slug: ohmori-shigeru
-    n: 41
+    n: 49
   - name: 石原恒和
     slug: ishihara-tsunekazu
-    n: 13
+    n: 14
   - name: 岩尾和昌
     slug: iwao-kazumasa
-    n: 10
+    n: 12
   - name: 杉森建
     slug: sugimori-ken
-    n: 8
+    n: 9
 - label: BDSP/PLA–SV
   from: 2021
   to: 2024
@@ -249,7 +249,10 @@ eras:
   people:
   - name: 石原恒和
     slug: ishihara-tsunekazu
-    n: 13
+    n: 14
+  - name: 小宫智和
+    slug: komiya-tomokazu
+    n: 5
   - name: 有田满弘
     slug: you-tian-man-hong
     n: 5
@@ -259,9 +262,6 @@ eras:
   - name: 本山敬一
     slug: motoyama-keiichi
     n: 5
-  - name: 田尻智
-    slug: tajiri-satoshi
-    n: 4
 - label: Z-A 以后
   from: 2025
   to: 2026
@@ -288,14 +288,14 @@ eras:
   - name: 增田顺一
     slug: masuda-junichi
     n: 4
+  - name: 大野達也
+    slug: ono-tatsuya
+    n: 4
   - name: 大森滋
     slug: ohmori-shigeru
     n: 3
   - name: 鹿瀬島英介
     slug: lu-lai-dao-ying-jie
-    n: 3
-  - name: 小幡敏宏
-    slug: obata-toshihiro
     n: 3
 years:
 - year: 1996
@@ -324,20 +324,20 @@ years:
   - name: 田尻智
     slug: tajiri-satoshi
     n: 3
+  - name: 太田健程
+    slug: ota-takenori
+    n: 1
   - name: 西田敦子
     slug: nishida-atsuko
     n: 1
-  - name: 藤原基史
-    slug: fujiwara-motofumi
+  - name: 森本茂树
+    slug: morimoto-shigeki
+    n: 1
+  - name: 杉森建
+    slug: sugimori-ken
     n: 1
   - name: 西野弘二
     slug: nishino-koji
-    n: 1
-  - name: 增田顺一
-    slug: masuda-junichi
-    n: 1
-  - name: 太田健程
-    slug: ota-takenori
     n: 1
   works:
   - name: 宝可梦 红·绿
@@ -345,12 +345,12 @@ years:
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
+    n: 3
+  - name: Quinty
     n: 2
-  - name: 孟德尔宫（Quinty）
-    n: 2
-  - name: 宝可梦 红／绿
+  - name: 风来的西林
     n: 1
-  - name: 宇宙骑警（Policenauts）
+  - name: 弟切草
     n: 1
   - name: 斯纳彻（Snatcher）
     n: 1
@@ -400,30 +400,30 @@ years:
     - 1394
     - 2048
 - year: 1997
-  docs: 4
+  docs: 5
   stream: 0
   kinds:
     interview: 3
-    scan: 1
+    scan: 2
     topic: 0
     article: 0
   streams: {}
   games: []
   people:
-  - name: 太田健程
-    slug: ota-takenori
-    n: 2
-  - name: 森本茂树
-    slug: morimoto-shigeki
-    n: 2
-  - name: 杉森建
-    slug: sugimori-ken
-    n: 2
-  - name: 增田顺一
-    slug: masuda-junichi
-    n: 2
   - name: 田尻智
     slug: tajiri-satoshi
+    n: 4
+  - name: 森本茂树
+    slug: morimoto-shigeki
+    n: 3
+  - name: 杉森建
+    slug: sugimori-ken
+    n: 3
+  - name: 增田顺一
+    slug: masuda-junichi
+    n: 3
+  - name: 太田健程
+    slug: ota-takenori
     n: 2
   - name: 林原惠美
     slug: hayashibara-megumi
@@ -434,20 +434,22 @@ years:
     icon2: /assets/img/works/bulba-silver-vc-icon.png
     color: '#d4a72c'
     color2: '#a8adb5'
-    n: 3
+    n: 5
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 2
-  - name: 宝可梦 蓝
-    icon: /assets/img/works/bulba-blue-vc-jp-icon.png
-    color: '#1f5fb0'
-    n: 1
+    n: 4
   - name: 宝可梦 皮卡丘版
     icon: /assets/img/works/bulba-yellow-vc-jp-icon.png
     color: '#f2c94c'
+    n: 2
+  - name: 皮卡丘你好吗
+    n: 1
+  - name: 宝可梦 蓝
+    icon: /assets/img/works/bulba-blue-vc-jp-icon.png
+    color: '#1f5fb0'
     n: 1
   picks:
   - title: 为交换而生的《宝可梦》
@@ -472,24 +474,34 @@ years:
     cover_size:
     - 225
     - 219
-  - title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
-    kind: interview
-    pub: ''
-    date: '1997-10-16'
-    url: /interview-gamefreak-official-red-green-staff/
-    series: GAMEFREAK早期
-    blurb: 1997年刊载于GAME FREAK官方网站的初代主创系列专访，由皮卡丘担任特派记者，分五回采访《宝可梦 红·绿》五位核心开发者：第1回田尻智谈及《宝可梦2》构想、最喜欢的蚊香…
-    cover: /assets/img/interviews/1997-10-16-interview-gamefreak-official-red-green-staff/01_tajiri.jpg
-    cover_size:
-    - 111
-    - 160
-  pool:
   - title: 初代宝可梦黎明期杂志报道整理（1995–2000）：田尻智谈〈宝可梦2〉早期构想、红绿开发秘话与裕木奈江特别对谈
     kind: interview
     pub: ''
     date: '1997-05-23'
     url: /developer-interviews/official-archives/interview-famimaga-tajiri-pokemon2-secret/
     series: 初代宝可梦黎明期杂志报
+    blurb: 从《红·绿》发售前预告到《金·银》上市，1995～2000年杂志报道串起早期宝可梦开发史。
+  pool:
+  - title: 田尻智谈《宝可梦》原点与续作
+    kind: scan
+    pub: ファミマガ64
+    date: '1997-09-30'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-famimaga64-1997-11-tajiri-interview/
+    series: ファミマガ64
+    cover: https://gallery.pokeamice.com/scan-archive/famimaga64-1997-11-tajiri-interview/pages/TOC.jpg
+    cover_size:
+    - 1648
+    - 2048
+  - title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+    kind: interview
+    pub: ''
+    date: '1997-10-16'
+    url: /interview-gamefreak-official-red-green-staff/
+    series: GAMEFREAK早期
+    cover: /assets/img/interviews/1997-10-16-interview-gamefreak-official-red-green-staff/01_tajiri.jpg
+    cover_size:
+    - 111
+    - 160
 - year: 1998
   docs: 4
   stream: 0
@@ -521,17 +533,17 @@ years:
     core: false
     icon: /assets/img/works/bulba-tcg-gb-vc-icon.png
   people:
-  - name: 西田敦子
-    slug: nishida-atsuko
-    n: 2
   - name: 西野弘二
     slug: nishino-koji
+    n: 2
+  - name: 西田敦子
+    slug: nishida-atsuko
     n: 2
   - name: 渡边哲也
     slug: watanabe-tetsuya
     n: 1
-  - name: 森本茂树
-    slug: morimoto-shigeki
+  - name: 汤山邦彦
+    slug: yuyama-kunihiko
     n: 1
   - name: 杉森建
     slug: sugimori-ken
@@ -558,10 +570,14 @@ years:
     color: '#f5b400'
     color2: '#1e3a8a'
     n: 1
-  - name: 宝可梦 动画
+  - name: 宝可梦 动画系列
+    icon: /assets/img/works/bulba-s01-logo-jp.png
+    color: '#ffcc00'
+    color2: '#e53935'
     n: 1
-  - name: 皮卡丘的暑假
-    icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
+  - name: 超梦的逆袭
+    icon: /assets/img/works/bulba-japanese-m01-logo.png
+    color: '#7e57c2'
     n: 1
   picks:
   - title: 《超梦的逆袭》1998公式剧场小册子：石原恒和寄语与全篇文献
@@ -634,14 +650,14 @@ years:
   - name: 岩田聪
     slug: iwata-satoru
     n: 1
-  - name: 蒂姆·拉里默
-    slug: di-mu-la-li-mo
+  - name: 糸井重里
+    slug: itoi-shigesato
     n: 1
   - name: 田尻智
     slug: tajiri-satoshi
     n: 1
-  - name: 西野弘二
-    slug: nishino-koji
+  - name: 蒂姆·拉里默
+    slug: di-mu-la-li-mo
     n: 1
   works:
   - name: 宝可梦 金·银
@@ -656,9 +672,13 @@ years:
     icon: /assets/img/works/bulba-pokemonsnapwiiuvcicone.png
     color: '#ff8f00'
     n: 1
-  - name: 咚奇刚
+  - name: 铁板阵
     n: 1
-  - name: Quinty
+  - name: 宝可梦 红·绿
+    icon: /assets/img/works/bulba-red-vc-jp-icon.png
+    icon2: /assets/img/works/bulba-green-vc-icon.png
+    color: '#d8262a'
+    color2: '#2f9e44'
     n: 1
   picks:
   - title: 究极的 Game Freak
@@ -739,19 +759,19 @@ years:
   people:
   - name: 杉森建
     slug: sugimori-ken
-    n: 4
+    n: 5
   - name: 增田顺一
     slug: masuda-junichi
-    n: 4
+    n: 5
   - name: 田尻智
     slug: tajiri-satoshi
+    n: 4
+  - name: 森本茂树
+    slug: morimoto-shigeki
     n: 4
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 4
-  - name: 森本茂树
-    slug: morimoto-shigeki
-    n: 3
   - name: 久保雅一
     slug: kubo-masakazu
     n: 2
@@ -767,7 +787,7 @@ years:
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 6
+    n: 7
   - name: 宝可梦集换式卡牌游戏
     icon: /assets/img/works/ball-tcg.png
     icon2: /assets/img/works/ball-tcg-2.png
@@ -784,6 +804,17 @@ years:
     color: '#7e57c2'
     n: 1
   picks:
+  - title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
+    kind: interview
+    pub: ''
+    date: '2000-07-01'
+    url: /interview-nom-genesis-gamefreak/
+    series: 任天堂官方杂志NOM专
+    blurb: GAME FREAK主创回顾初代《宝可梦》开发秘史
+    cover: /assets/img/interviews/2000-07-01-interview-nom-genesis-gamefreak/masuda.jpg
+    cover_size:
+    - 100
+    - 133
   - title: 《口袋中的秘密 POKEMON STORY》中文选译本：宝可梦创世与卡牌崛起
     kind: interview
     pub: 日经BP社《ポケモン・ストーリー》（2000年原著）／《口袋迷》PM 工作室十周…
@@ -802,13 +833,6 @@ years:
     cover_size:
     - 570
     - 350
-  - title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
-    kind: interview
-    pub: ''
-    date: '2000-07-01'
-    url: /interview-nom-special-dialogue-tajiri-ishihara/
-    series: N.O.M2000年7
-    blurb: 任天堂官网杂志《N.O.M》2000年7月号刊载的田尻智（GAME FREAK社长）与石原恒和（Creatures社长）特别对谈。二人回顾了1980年代初在六本木因游戏电视节目…
   pool:
   - title: 宝可梦互联网络黎明期记忆：从初代红绿通信论坛、梦幻都市传说到金银发售狂热全记录
     kind: interview
@@ -826,16 +850,6 @@ years:
     cover_size:
     - 908
     - 1197
-  - title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
-    kind: interview
-    pub: ''
-    date: '2000-07-01'
-    url: /interview-nom-genesis-gamefreak/
-    series: 任天堂官方杂志NOM专
-    cover: /assets/img/interviews/2000-07-01-interview-nom-genesis-gamefreak/masuda.jpg
-    cover_size:
-    - 100
-    - 133
   - title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
     kind: interview
     pub: ''
@@ -846,6 +860,12 @@ years:
     cover_size:
     - 160
     - 120
+  - title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
+    kind: interview
+    pub: ''
+    date: '2000-07-01'
+    url: /interview-nom-special-dialogue-tajiri-ishihara/
+    series: N.O.M2000年7
   - title: 宝可梦周边如何走出日本、走向世界：小学馆Production版权团队幕后全解析
     kind: interview
     pub: 任天堂官网「N.O.M」2000年6月号（No.22）
@@ -913,23 +933,25 @@ years:
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 1
+  - name: 吉野元文
+    slug: ji-ye-yuan-wen
+    n: 1
   - name: 入江胜义
     slug: ru-jiang-sheng-yi
-    n: 1
-  - name: 赤羽卓美
-    slug: chi-yu-zhuo-mei
     n: 1
   - name: 福田和彦
     slug: fu-tian-he-yan
     n: 1
-  - name: 吉野元文
-    slug: ji-ye-yuan-wen
+  - name: 赤羽卓美
+    slug: chi-yu-zhuo-mei
     n: 1
   - name: 三浦昌幸
     slug: miura-masayuki
     n: 1
   works:
-  - name: 宝可梦 水晶
+  - name: 宝可梦 水晶版
+    icon: /assets/img/works/bulba-crystal-vc-jp-icon.png
+    color: '#6bb3d9'
     n: 2
   - name: 宝可梦集换式卡牌游戏
     icon: /assets/img/works/ball-tcg.png
@@ -1017,14 +1039,17 @@ years:
   - name: 赤羽卓美
     slug: chi-yu-zhuo-mei
     n: 3
+  - name: 元宫秀介
+    slug: motomiya-shusuke
+    n: 2
   - name: 杉森建
     slug: sugimori-ken
     n: 2
-  - name: 增田顺一
-    slug: masuda-junichi
-    n: 1
   - name: 石原恒和
     slug: ishihara-tsunekazu
+    n: 1
+  - name: 增田顺一
+    slug: masuda-junichi
     n: 1
   works:
   - name: 宝可梦集换式卡牌游戏
@@ -1033,17 +1058,17 @@ years:
     color: '#f5b400'
     color2: '#1e3a8a'
     n: 2
+  - name: 宝可梦卡牌e
+    n: 2
   - name: 宝可梦 红宝石·蓝宝石
     icon: /assets/img/works/ball-ruby-sapphire.png
     icon2: /assets/img/works/ball-ruby-sapphire-2.png
     color: '#c9302c'
     color2: '#2b6cb0'
     n: 2
-  - name: 水都的守护神 拉帝亚斯与拉帝欧斯
-    n: 1
   - name: 皮卡皮卡星空露营
     n: 1
-  - name: 宝可梦卡牌e读卡器
+  - name: 水都的守护神 拉帝亚斯与拉帝欧斯
     n: 1
   picks:
   - title: 宝可梦卡牌e系统机制、e码迷你游戏与卡组解体新书
@@ -1126,23 +1151,23 @@ years:
     core: false
     icon: /assets/img/works/bulba-pinball-ruby-and-sapphire-vc-icon.png
   people:
-  - name: 增田顺一
-    slug: masuda-junichi
-    n: 2
   - name: 杉森建
     slug: sugimori-ken
     n: 2
-  - name: 岩田聪
-    slug: iwata-satoru
-    n: 1
+  - name: 增田顺一
+    slug: masuda-junichi
+    n: 2
   - name: 田中宏和
     slug: tanaka-hirokazu
     n: 1
-  - name: 森本茂树
-    slug: morimoto-shigeki
+  - name: 岩田聪
+    slug: iwata-satoru
     n: 1
-  - name: 小泽宗明
-    slug: ozawa-muneaki
+  - name: 糸井重里
+    slug: itoi-shigesato
+    n: 1
+  - name: 铃木庆一
+    slug: suzuki-keiichi
     n: 1
   works:
   - name: 宝可梦圆形竞技场
@@ -1275,17 +1300,17 @@ years:
   - name: 齐藤正刚
     slug: saito-masataka
     n: 1
-  - name: 西野弘二
-    slug: nishino-koji
+  - name: 近藤孝直
+    slug: kondo-takanao
     n: 1
   - name: 海野隆雄
     slug: unno-takao
     n: 1
+  - name: 西野弘二
+    slug: nishino-koji
+    n: 1
   - name: 渡边哲也
     slug: watanabe-tetsuya
-    n: 1
-  - name: 石原恒和
-    slug: ishihara-tsunekazu
     n: 1
   works:
   - name: 宝可梦 火红·叶绿
@@ -1298,8 +1323,11 @@ years:
     icon: /assets/img/works/ball-colosseum.png
     color: '#5c6bc0'
     n: 2
-  - name: 裂空的访问者 代欧奇希斯
-    icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
+  - name: 宝可梦 红宝石·蓝宝石
+    icon: /assets/img/works/ball-ruby-sapphire.png
+    icon2: /assets/img/works/ball-ruby-sapphire-2.png
+    color: '#c9302c'
+    color2: '#2b6cb0'
     n: 1
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
@@ -1307,11 +1335,9 @@ years:
     color: '#d8262a'
     color2: '#2f9e44'
     n: 1
-  - name: 宝可梦 红宝石·蓝宝石
-    icon: /assets/img/works/ball-ruby-sapphire.png
-    icon2: /assets/img/works/ball-ruby-sapphire-2.png
-    color: '#c9302c'
-    color2: '#2b6cb0'
+  - name: 宝可梦 绿宝石
+    icon: /assets/img/works/ball-emerald.png
+    color: '#2e9e6b'
     n: 1
   picks:
   - title: 火红·叶绿 开发者访谈
@@ -1392,8 +1418,8 @@ years:
   - name: 吉田宏信
     slug: yoshida-hironobu
     n: 1
-  - name: 江尾可奈子
-    slug: eo-kanako
+  - name: 海野隆雄
+    slug: unno-takao
     n: 1
   works:
   - name: 宝可梦不可思议迷宫 青之救助队·赤之救助队
@@ -1408,12 +1434,12 @@ years:
     icon: /assets/img/works/ball-colosseum.png
     color: '#5c6bc0'
     n: 1
-  - name: 宝可梦XD 暗之旋风 黑暗洛奇亚
-    icon: /assets/img/works/classic-placeholder.png
-    n: 1
   - name: 宝可梦 绿宝石
     icon: /assets/img/works/ball-emerald.png
     color: '#2e9e6b'
+    n: 1
+  - name: 宝可梦XD 暗之旋风 黑暗洛奇亚
+    icon: /assets/img/works/classic-placeholder.png
     n: 1
   picks:
   - title: 支撑《宝可梦不可思议迷宫》的三张面孔齐聚——石原恒和 × 中村光一 × 宫本茂对谈
@@ -1506,17 +1532,17 @@ years:
     core: false
     icon: /assets/img/works/bulba-prevcicon.png
   people:
-  - name: 吉田宏信
-    slug: yoshida-hironobu
-    n: 1
-  - name: 增田顺一
-    slug: masuda-junichi
-    n: 1
-  - name: 杉森建
-    slug: sugimori-ken
-    n: 1
   - name: 石原恒和
     slug: ishihara-tsunekazu
+    n: 2
+  - name: 杉森建
+    slug: sugimori-ken
+    n: 2
+  - name: 增田顺一
+    slug: masuda-junichi
+    n: 2
+  - name: 吉田宏信
+    slug: yoshida-hironobu
     n: 1
   works:
   - name: 宝可梦 钻石·珍珠
@@ -1524,12 +1550,23 @@ years:
     icon2: /assets/img/works/bulba-pearl-icon.png
     color: '#4f7fc9'
     color2: '#c98ab6'
-    n: 3
+    n: 4
   - name: 宝可梦对战革命
     icon: /assets/img/works/crop-pokemon-battle-revolution-wii-save-icon.png
     color: '#3949ab'
     n: 1
   picks:
+  - title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神…
+    kind: interview
+    pub: ''
+    date: '2006-10-01'
+    url: /interview-nom-dp-ishihara-masuda-sugimori/
+    series: 任天堂官方杂志NOM专
+    blurb: 三位主创谈《钻石·珍珠》的集大成、神话世界观与Wi-Fi通信。
+    cover: /assets/img/interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori/ph_73.jpg
+    cover_size:
+    - 304
+    - 154
   - title: 吉田宏信谈作品执着
     kind: interview
     pub: Gpara.com（2006-04-24）
@@ -1537,13 +1574,6 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gpara-2006-yoshida/
     series: Gpara.com（2
     blurb: GAME FREAK角色设计师吉田宏信回顾入行经历与《宝可梦》设计工作。
-  - title: 宝可梦 钻石·珍珠开发谈
-    kind: interview
-    pub: 任天堂官网《N.O.M》2006年10月号（No.99）
-    date: '2006-10-01'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-nom-2006-diamond-pearl-ishihara-masuda-sugimori/
-    series: 任天堂官网《N.O.M
-    blurb: 杉森建、增田顺一、石原恒和谈《宝可梦 钻石·珍珠》的设计、对战与通信。
   - title: 苍井优 × 皮卡丘
     kind: scan
     pub: CONTINUE
@@ -1552,16 +1582,12 @@ years:
     series: CONTINUE
     blurb: 苍井优谈到童年时哥哥唱的宝可梦歌曲、自己的游戏习惯，以及在《Dr.科托诊疗所》外景期间学做饭的经历。
   pool:
-  - title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神…
+  - title: 宝可梦 钻石·珍珠开发谈
     kind: interview
-    pub: ''
+    pub: 任天堂官网《N.O.M》2006年10月号（No.99）
     date: '2006-10-01'
-    url: /interview-nom-dp-ishihara-masuda-sugimori/
-    series: 任天堂官方杂志NOM专
-    cover: /assets/img/interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori/ph_73.jpg
-    cover_size:
-    - 304
-    - 154
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-nom-2006-diamond-pearl-ishihara-masuda-sugimori/
+    series: 任天堂官网《N.O.M
   - title: 钻石·珍珠游玩报告：N.O.M 2006年10月号
     kind: interview
     pub: 任天堂官网《N.O.M》（Nintendo Online Magazine）20…
@@ -1599,11 +1625,14 @@ years:
   - name: 增田顺一
     slug: masuda-junichi
     n: 1
-  - name: 中川翔子
-    slug: nakagawa-shoko
+  - name: 长畑成一郎
+    slug: nagahata-seiichiro
     n: 1
-  - name: 田尻智
-    slug: tajiri-satoshi
+  - name: 富江慎一郎
+    slug: tomie-shinichiro
+    n: 1
+  - name: 川村久仁美
+    slug: kawamura-kunimi
     n: 1
   works:
   - name: 宝可梦 钻石·珍珠
@@ -1710,16 +1739,16 @@ years:
     slug: ichimura-masachika
     n: 3
   works:
+  - name: 宝可梦 动画系列
+    icon: /assets/img/works/bulba-s01-logo-jp.png
+    color: '#ffcc00'
+    color2: '#e53935'
+    n: 30
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 30
-  - name: 宝可梦 动画系列
-    icon: /assets/img/works/bulba-s01-logo-jp.png
-    color: '#ffcc00'
-    color2: '#e53935'
     n: 30
   - name: 超梦的逆袭
     icon: /assets/img/works/bulba-japanese-m01-logo.png
@@ -1859,16 +1888,16 @@ years:
     n: 12
   - name: 增田顺一
     slug: masuda-junichi
-    n: 10
+    n: 11
+  - name: 川内丸武史
+    slug: kawachimaru-takeshi
+    n: 8
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 7
   - name: 森本茂树
     slug: morimoto-shigeki
-    n: 6
-  - name: 川内丸武史
-    slug: kawachimaru-takeshi
-    n: 5
+    n: 7
   works:
   - name: 超梦的逆袭
     icon: /assets/img/works/bulba-japanese-m01-logo.png
@@ -1878,22 +1907,33 @@ years:
     icon: /assets/img/works/bulba-japanese-m02-logo.png
     color: '#5c6bc0'
     n: 24
+  - name: 宝可梦 白金
+    icon: /assets/img/works/bulba-platinum-icon.png
+    color: '#8a8f99'
+    n: 9
+  - name: 宝可梦 心金·魂银
+    icon: /assets/img/works/bulba-heartgold-icon.png
+    icon2: /assets/img/works/bulba-soulsilver-icon.png
+    color: '#d9a441'
+    color2: '#8fa3b8'
+    n: 9
   - name: 宝可梦 动画系列
     icon: /assets/img/works/bulba-s01-logo-jp.png
     color: '#ffcc00'
     color2: '#e53935'
     n: 8
-  - name: 宝可梦 白金
-    icon: /assets/img/works/bulba-platinum-icon.png
-    color: '#8a8f99'
-    n: 8
-  - name: 宝可梦 金·银
-    icon: /assets/img/works/bulba-gold-vc-icon.png
-    icon2: /assets/img/works/bulba-silver-vc-icon.png
-    color: '#d4a72c'
-    color2: '#a8adb5'
-    n: 8
   picks:
+  - title: G4TV 专访增田顺一与河内丸武史：解析《宝可梦 白金》粒子物理、反转世界与骑拉帝纳
+    kind: interview
+    pub: ''
+    date: '2009-03-24'
+    url: /interview-g4tv-platinum-masuda-kawachimaru/
+    series: G4TV专访增田顺一与
+    blurb: 增田顺一与川内丸武史谈《宝可梦 白金》的毁坏的世界、对战开拓区与系列设计。
+    cover: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.webp
+    cover_size:
+    - 570
+    - 319
   - title: 从骑拉帝纳到“玩”的哲学：增田顺一与河内丸武史谈《宝可梦 白金》
     kind: interview
     pub: IGN（2009-02-23）
@@ -1905,17 +1945,6 @@ years:
     cover_size:
     - 480
     - 360
-  - title: 《宝可梦 白金》开发者访谈
-    kind: interview
-    pub: GamePro（2009-03-23）
-    date: '2009-03-23'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gamepro-platinum-masuda-kawachimaru/
-    series: GamePro（200
-    blurb: GamePro 在任天堂湾区总部采访《宝可梦 白金》制作人增田顺一与总监川内丸武史，谈命名、剧情与Wi-Fi对战。
-    cover: /assets/img/interviews/2009-03-23-interview-gamepro-platinum-masuda-kawachimaru/001.jpg
-    cover_size:
-    - 590
-    - 331
   - title: 访谈来源：《空之探险队》官方完全攻略的开发者访谈
     kind: article
     pub: チュンソフト
@@ -1924,6 +1953,16 @@ years:
     series: チュンソフト
     blurb: 来源记录与阅读导引。团队谈到为什么保留原作主线、用特别篇补写配角故事，以及雪笠怪的降雪特性怎样影响了大牙狸特别篇的难度。
   pool:
+  - title: 《宝可梦 白金》开发者访谈
+    kind: interview
+    pub: GamePro（2009-03-23）
+    date: '2009-03-23'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gamepro-platinum-masuda-kawachimaru/
+    series: GamePro（200
+    cover: /assets/img/interviews/2009-03-23-interview-gamepro-platinum-masuda-kawachimaru/001.jpg
+    cover_size:
+    - 590
+    - 331
   - title: 宝可梦为何仍被玩家喜爱
     kind: interview
     pub: 1UP.com（2009-03-24）
@@ -1958,22 +1997,6 @@ years:
     date: '2009-05-17'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-g4tv-masuda-kawachimaru-platinum-particle-physics/
     series: G4tv.com（20
-  - title: 石原恒和谈《心金·魂银》十年沉淀与宝可梦计步器
-    kind: interview
-    pub: 週刊ファミ通 No.1084（2009年9月24日号／9月10日発売）pp.13…
-    date: '2009-09-10'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/scan-famitsu-1084-hgss-ishihara/
-    series: 週刊ファミ通No.10
-  - title: G4TV 专访增田顺一与河内丸武史：解析《宝可梦 白金》粒子物理、反转世界与骑拉帝纳
-    kind: interview
-    pub: ''
-    date: '2009-03-24'
-    url: /interview-g4tv-platinum-masuda-kawachimaru/
-    series: G4TV专访增田顺一与
-    cover: /assets/img/interviews/2009-03-24-interview-g4tv-platinum-masuda-kawachimaru/01_photo_1.webp
-    cover_size:
-    - 570
-    - 319
   - title: 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世…
     kind: interview
     pub: ''
@@ -1984,12 +2007,22 @@ years:
     cover_size:
     - 843
     - 1126
-  - title: 《宝可梦不可思议迷宫》的过去、现在与未来：《空之探险队》开发团队长篇座谈
+  - title: 石原恒和谈《心金·魂银》十年沉淀与宝可梦计步器
     kind: interview
-    pub: Nintendo DREAM Vol.181（2009年春／PMD Archiv…
-    date: '2009-04-21'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-ndream-2009-04-issue181-pmd-sky-chunsoft/
-    series: NintendoDRE
+    pub: 週刊ファミ通 No.1084（2009年9月24日号／9月10日発売）pp.13…
+    date: '2009-09-10'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/scan-famitsu-1084-hgss-ishihara/
+    series: 週刊ファミ通No.10
+  - title: 电击独家专访《心金·魂银》总监森本茂树：集大成之作与梦幻诞生秘辛
+    kind: interview
+    pub: 電撃オンライン
+    date: '2009-09-18'
+    url: /developer-interviews/official-archives/interview-dengeki-hgss-shigeki-morimoto/
+    series: 電撃オンライン
+    cover: /assets/img/interviews/2009-09-18-interview-dengeki-hgss-shigeki-morimoto/hgss_pack_silver.jpg
+    cover_size:
+    - 143
+    - 130
 - year: 2010
   docs: 54
   stream: 78
@@ -2019,13 +2052,13 @@ years:
     n: 20
   - name: 增田顺一
     slug: masuda-junichi
-    n: 16
-  - name: 汤山邦彦
-    slug: yuyama-kunihiko
-    n: 13
+    n: 18
   - name: 杉森建
     slug: sugimori-ken
     n: 13
+  - name: 汤山邦彦
+    slug: yuyama-kunihiko
+    n: 11
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 10
@@ -2038,40 +2071,43 @@ years:
     icon2: /assets/img/works/bulba-white-icon.png
     color: '#222222'
     color2: '#e6e6e6'
-    n: 26
+    n: 27
+  - name: 魔法公主明琪桃子
+    n: 15
   - name: 结晶塔的帝王
     icon: /assets/img/works/bulba-japanese-m03-logo.png
     color: '#26a69a'
-    n: 13
+    n: 11
+  - name: 宝可梦
+    icon: /assets/img/works/classic-placeholder.png
+    n: 9
   - name: 超梦的逆袭
     icon: /assets/img/works/bulba-japanese-m01-logo.png
     color: '#7e57c2'
-    n: 11
-  - name: 魔法小天使
-    n: 8
-  - name: 洛奇亚爆诞
-    icon: /assets/img/works/bulba-japanese-m02-logo.png
-    color: '#5c6bc0'
     n: 8
   picks:
-  - title: Game Informer 专访《心金·魂银》开发团队：增田顺一与森本茂树揭秘重制哲学与十周年进化
+  - title: 宝可梦如何诞生
     kind: interview
-    pub: Game Informer
-    date: '2010-03-19'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gameinformer-masuda-morimoto-hgss/
-    series: GameInforme
-    blurb: 2010 年 3 月《宝可梦 心金·魂银》欧美发售之际，Game Informer 采访了 GAME FREAK 核心开发成员：游戏总监森本茂树、美术总监海野隆雄、策划大森滋与…
-    cover: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.webp
+    pub: 1UP.com（2010-11-03；转述《Fami通》采访）
+    date: '2010-11-03'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-1up-black-white-how-pokemon-get-made/
+    series: 1UP.com（201
+    blurb: GAME FREAK 设计师谈《宝可梦 黑·白》的宝可梦设计流程。
+    cover: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.webp
     cover_size:
-    - 609
-    - 333
-  - title: 宝可梦与勇者斗恶龙制作人对谈
+    - 624
+    - 324
+  - title: 走入幕后对话 GAME FREAK 的宝可梦大师：《心金／魂银》十周年重塑·六位核心主创深度圆桌访谈
     kind: interview
-    pub: GAME Watch（2010-09-02）
-    date: '2010-09-02'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gamewatch-2010-cedec-ishihara-ichimura/
-    series: GAMEWatch（2
-    blurb: 在CEDEC 2010上，株式会社宝可梦社长石原恒和与史克威尔艾尼克斯的市村龙太郎同台，围绕各自IP的制作理念展开讨论。
+    pub: ''
+    date: '2010-03-31'
+    url: /interview-pokemon-com-hgss-masuda-morimoto/
+    series: 走入幕后对话GAMEF
+    blurb: GAME FREAK 六位主创谈《宝可梦 心金·魂银》开发幕后。
+    cover: /assets/img/interviews/2010-03-31-interview-pokemon-com-hgss-masuda-morimoto/header.webp
+    cover_size:
+    - 450
+    - 200
   - title: 宝可梦 黑·白 改变与不变
     kind: scan
     pub: 電撃GAMES
@@ -2084,6 +2120,42 @@ years:
     - 1637
     - 2048
   pool:
+  - title: Game Informer 专访《心金·魂银》开发团队：增田顺一与森本茂树揭秘重制哲学与十周年进化
+    kind: interview
+    pub: Game Informer
+    date: '2010-03-19'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gameinformer-masuda-morimoto-hgss/
+    series: GameInforme
+    cover: /assets/img/interviews/2010-03-19-interview-gameinformer-masuda-morimoto-hgss/001.webp
+    cover_size:
+    - 609
+    - 333
+  - title: WEDGE 深度专访石原恒和全三篇：宝可梦为何经久不衰？从迪士尼之辨、宝可梦中心到全球版权经营
+    kind: interview
+    pub: WEDGE（2010-05-12）
+    date: '2010-05-12'
+    url: /developer-interviews/official-archives/interview-wedge-ishihara-pokemon-disney/
+    series: WEDGE（2010-
+    cover: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/001.jpg
+    cover_size:
+    - 250
+    - 312
+  - title: 宝可梦与勇者斗恶龙制作人对谈
+    kind: interview
+    pub: GAME Watch（2010-09-02）
+    date: '2010-09-02'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gamewatch-2010-cedec-ishihara-ichimura/
+    series: GAMEWatch（2
+  - title: 宝可梦与勇者斗恶龙的制作之道
+    kind: interview
+    pub: 4Gamer.net（2010-09-03）
+    date: '2010-09-03'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-cedec-2010-ishihara-ichimura/
+    series: 4Gamer.net（
+    cover: /assets/img/interviews/2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura/010.jpg
+    cover_size:
+    - 504
+    - 262
   - title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
     kind: interview
     pub: Pokémon Pia / PokeBeach 英译
@@ -2110,16 +2182,6 @@ years:
     date: '2010-10-20'
     url: /%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E4%B8%BB%E7%B3%BB%E5%88%97/%E5%AE%9E%E4%BD%93%E6%9D%82%E5%BF%97%E4%B8%93%E8%AE%BF/interview-bw-music-collection-liner-notes/
     series: 《宝可梦黑·白超级音乐
-  - title: 宝可梦如何诞生
-    kind: interview
-    pub: 1UP.com（2010-11-03；转述《Fami通》采访）
-    date: '2010-11-03'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-1up-black-white-how-pokemon-get-made/
-    series: 1UP.com（201
-    cover: /assets/img/interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made/reshiram_zekrom.webp
-    cover_size:
-    - 624
-    - 324
   - title: 杉森建谈《宝可梦 黑·白》角色设计
     kind: interview
     pub: ニンテンドードリーム（wiki 记作 2010年1月号，与内容年代不符）
@@ -2132,33 +2194,6 @@ years:
     date: '2010-12-20'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E6%91%98%E5%BD%95/interview-otonafami-sugimori-starters-victini/
     series: オトナファミ（wiki
-  - title: 女大学生询问《宝可梦 黑·白》
-    kind: interview
-    pub: 任天堂官网「女子大生が訊く」（2010-12-24）
-    date: '2010-12-24'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-nintendo-joshidaisei-masuda-sugimori-bw/
-    series: 任天堂官网「女子大生が
-    cover: /assets/img/interviews/2010-12-24-interview-nintendo-joshidaisei-masuda-sugimori-bw/001.jpg
-  - title: WEDGE 深度专访石原恒和全三篇：宝可梦为何经久不衰？从迪士尼之辨、宝可梦中心到全球版权经营
-    kind: interview
-    pub: WEDGE（2010-05-12）
-    date: '2010-05-12'
-    url: /developer-interviews/official-archives/interview-wedge-ishihara-pokemon-disney/
-    series: WEDGE（2010-
-    cover: /assets/img/interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney/001.jpg
-    cover_size:
-    - 250
-    - 312
-  - title: 宝可梦与勇者斗恶龙的制作之道
-    kind: interview
-    pub: 4Gamer.net（2010-09-03）
-    date: '2010-09-03'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-cedec-2010-ishihara-ichimura/
-    series: 4Gamer.net（
-    cover: /assets/img/interviews/2010-09-03-interview-4gamer-cedec-2010-ishihara-ichimura/010.jpg
-    cover_size:
-    - 504
-    - 262
 - year: 2011
   docs: 29
   stream: 59
@@ -2199,7 +2234,7 @@ years:
     n: 10
   - name: 增田顺一
     slug: masuda-junichi
-    n: 8
+    n: 9
   - name: 杉森建
     slug: sugimori-ken
     n: 7
@@ -2215,8 +2250,11 @@ years:
     icon2: /assets/img/works/bulba-white-icon.png
     color: '#222222'
     color2: '#e6e6e6'
-    n: 21
-  - name: 宝可梦立体图鉴 BW
+    n: 23
+  - name: 宝可梦立体图鉴BW
+    icon: /assets/img/works/menu-pkmn-3d-menu-icon.png
+    color: '#222222'
+    color2: '#e6e6e6'
     n: 5
   - name: 超级宝可梦乱战
     icon: /assets/img/works/bulba-rumble-blast-icon.png
@@ -2238,6 +2276,13 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-otonafamily-201103-masuda-bw-adults/
     series: オトナファミ
     blurb: 《宝可梦 黑·白》美术总监杉森建讲述全面替换宝可梦与最初三只的设计经过。
+  - title: Eurogamer 独家专访：增田顺一与杉森建谈《宝可梦 黑·白》幕后心智（纽约曼哈顿采风、156只全新宝可梦大换血的决…
+    kind: interview
+    pub: Eurogamer（2011-03-01）
+    date: '2011-03-01'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-eurogamer-masuda-sugimori-black-white-brains/
+    series: Eurogamer（2
+    blurb: 增田顺一与井部真那谈《宝可梦 黑·白》如何保持新鲜感、三打与轮盘对战、角色亲近感与欧洲直译本地化。
   - title: Nintendo Power 专访增田顺一与杉森建：《宝可梦 黑·白》设计理念与百余只全新宝可梦
     kind: interview
     pub: Nintendo Power 杂志第 265 期
@@ -2249,18 +2294,27 @@ years:
     cover_size:
     - 597
     - 785
+  pool:
+  - title: SPOnG 专访增田顺一与杉森建：伦敦首发夜谈《宝可梦 黑／白》重启原点、掌机社交哲学与比克提尼之爱
+    kind: interview
+    pub: SPOnG（2011-03-04）
+    date: '2011-03-04'
+    url: /developer-interviews/official-archives/interview-spong-bw-launch-masuda-sugimori/
+    series: SPOnG（2011-
+    cover: /assets/img/interviews/2011-03-04-interview-spong-bw-launch-masuda-sugimori/001.jpg
+    cover_size:
+    - 320
+    - 240
   - title: Game Informer 专访增田顺一与井部真那：宝可梦 15 年的过去、现在与未来
     kind: interview
     pub: Game Informer
     date: '2011-03-07'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gameinformer-masuda-past-present-future/
     series: GameInforme
-    blurb: 增田顺一与井部真那回顾《宝可梦》15年历程，从卡带容量催生的道路与进化系统，谈到《黑·白》的对立主题与创作灵感。
     cover: /assets/img/interviews/2011-03-07-interview-gameinformer-masuda-past-present-future/001.jpg
     cover_size:
     - 610
     - 293
-  pool:
   - title: 通信开发内幕与瞬间交错通信
     kind: interview
     pub: 周刊Fami通 No.1153“通信开发内幕大公开！！”
@@ -2273,22 +2327,6 @@ years:
     date: '2011-01-06'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-davinci-201102-masuda-comment/
     series: ダ・ヴィンチ
-  - title: Eurogamer 独家专访：增田顺一与杉森建谈《宝可梦 黑·白》幕后心智（纽约曼哈顿采风、156只全新宝可梦大换血的决…
-    kind: interview
-    pub: Eurogamer（2011-03-01）
-    date: '2011-03-01'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-eurogamer-masuda-sugimori-black-white-brains/
-    series: Eurogamer（2
-  - title: SPOnG 专访增田顺一与杉森建：伦敦首发夜谈《宝可梦 黑／白》重启原点、掌机社交哲学与比克提尼之爱
-    kind: interview
-    pub: SPOnG（2011-03-04）
-    date: '2011-03-04'
-    url: /developer-interviews/official-archives/interview-spong-bw-launch-masuda-sugimori/
-    series: SPOnG（2011-
-    cover: /assets/img/interviews/2011-03-04-interview-spong-bw-launch-masuda-sugimori/001.jpg
-    cover_size:
-    - 320
-    - 240
   - title: 任天堂无线键盘诞生记
     kind: interview
     pub: 任天堂官网「社長が訊く」（2011-04-21）
@@ -2309,22 +2347,6 @@ years:
     cover_size:
     - 740
     - 227
-  - title: 访谈来源：Jupiter 中山社长谈《宝可梦弹珠台》的振动卡带
-    kind: article
-    pub: インサイド
-    date: '2011-10-29'
-    url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-inside-jupiter-pokemon-pinball/
-    series: インサイド
-  - title: 宝可梦黑·白诞生秘话
-    kind: scan
-    pub: Nintendo DREAM
-    date: '2011-02-21'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-04-bw-design-secrets-part2/
-    series: NintendoDRE
-    cover: https://gallery.pokeamice.com/scan-archive/ndream-2011-04-bw-design-secrets-part2/pages/p001_cover.jpg
-    cover_size:
-    - 1630
-    - 2048
   - title: Steinberg 深度专访 GAME FREAK 声音团队：走进《宝可梦 黑／白》音频工作流与叫声设计幕后
     kind: interview
     pub: ''
@@ -2335,6 +2357,22 @@ years:
     cover_size:
     - 940
     - 350
+  - title: Nintendo Dream 专访增田顺一：《宝可梦 黑／白》合众地区的桥梁设定
+    kind: interview
+    pub: ''
+    date: '2011-02-21'
+    url: /developer-interviews/official-archives/interview-nintendodream-bw-bridges-masuda/
+    series: NintendoDre
+    cover: /assets/img/interviews/2011-02-21-pokemon-memo-bw-bridge-interview/black-white-bridge.gif
+    cover_size:
+    - 376
+    - 240
+  - title: 访谈来源：Jupiter 中山社长谈《宝可梦弹珠台》的振动卡带
+    kind: article
+    pub: インサイド
+    date: '2011-10-29'
+    url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-inside-jupiter-pokemon-pinball/
+    series: インサイド
 - year: 2012
   docs: 23
   stream: 18
@@ -2383,11 +2421,11 @@ years:
   - name: 岩田聪
     slug: iwata-satoru
     n: 8
-  - name: 佐藤仁美
-    slug: sato-hitomi
-    n: 5
   - name: 一之濑刚
     slug: ichinose-go
+    n: 5
+  - name: 佐藤仁美
+    slug: sato-hitomi
     n: 5
   works:
   - name: 宝可梦 黑2·白2
@@ -2401,14 +2439,15 @@ years:
     icon2: /assets/img/works/bulba-white-icon.png
     color: '#222222'
     color2: '#e6e6e6'
-    n: 7
-  - name: 宝可梦不可思议迷宫 玛格纳门与无限迷宫
+    n: 9
+  - name: 风来的西林
+    n: 4
+  - name: 宝可梦不可思议迷宫 极大之门与无限迷宫
+    icon: /assets/img/works/bulba-gates-to-infinity-icon.png
     n: 4
   - name: 宝可梦不可思议迷宫
     icon: /assets/img/works/bulba-pmd-time-icon.png
     color: '#6d4c41'
-    n: 4
-  - name: 风来的西林
     n: 4
   picks:
   - title: 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第1章：不可思议的组合（石原恒和千次游玩之缘与醒来变成宝可梦的原点）
@@ -2441,22 +2480,6 @@ years:
     series: 週刊ファミ通
     blurb: 《宝可梦 黑2·白2》企划总监齐藤优史讲述汇合任务、汇合大道、钥匙系统与回忆连接等新要素的开发经过。
   pool:
-  - title: 周刊 Fami通 独家专访：增田顺一与海野隆雄《黑2·白2》发售纪念展会（N与盖奇斯的早期废案设定草图解密）
-    kind: interview
-    pub: 周刊Fami通（Famitsu.com）
-    date: '2012-08-05'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-b2w2-fanmeeting-masuda-unno/
-    series: 周刊Fami通（Fam
-  - title: 宝可梦公司官方社长专访 石原恒和：宝可梦公司究竟是一家做什么的公司？——从《电视游戏大全》、大葱鸭次元跃迁到游戏与现实的…
-    kind: interview
-    pub: 株式会社宝可梦 企业信息·招聘官网
-    date: '2012-05-01'
-    url: /developer-interviews/pokemon-company-recruit/interview-tpc-president-ishihara-what-we-do/
-    series: 株式会社宝可梦企业信息
-    cover: /assets/img/interviews/2012-05-01-ishihara-corporate/ttl_interview.jpg
-    cover_size:
-    - 862
-    - 210
   - title: 电击Online 现场直击：增田顺一与海野隆雄谈《宝可梦 黑2·白2》开发秘闻——魁奇思与N的初期绝密草图公开、百人庆典…
     kind: interview
     pub: 电击Online（2012-08-05）
@@ -2467,12 +2490,28 @@ years:
     cover_size:
     - 298
     - 223
+  - title: 周刊 Fami通 独家专访：增田顺一与海野隆雄《黑2·白2》发售纪念展会（N与盖奇斯的早期废案设定草图解密）
+    kind: interview
+    pub: 周刊Fami通（Famitsu.com）
+    date: '2012-08-05'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-b2w2-fanmeeting-masuda-unno/
+    series: 周刊Fami通（Fam
   - title: Pokémon.com 官方专访增田顺一与海野隆雄：《宝可梦 黑2／白2》双续篇革新、好莱坞之星与合众两年变迁
     kind: interview
     pub: Pokémon.com（2012-10-01）
     date: '2012-10-01'
     url: /developer-interviews/official-archives/interview-pokemon-com-b2w2-masuda-unno/
     series: Pokémon.com
+  - title: 宝可梦公司官方社长专访 石原恒和：宝可梦公司究竟是一家做什么的公司？——从《电视游戏大全》、大葱鸭次元跃迁到游戏与现实的…
+    kind: interview
+    pub: 株式会社宝可梦 企业信息·招聘官网
+    date: '2012-05-01'
+    url: /developer-interviews/pokemon-company-recruit/interview-tpc-president-ishihara-what-we-do/
+    series: 株式会社宝可梦企业信息
+    cover: /assets/img/interviews/2012-05-01-ishihara-corporate/ttl_interview.jpg
+    cover_size:
+    - 862
+    - 210
   - title: 宝可梦世界的未解之谜
     kind: interview
     pub: Game Informer（2012-11-23）
@@ -2483,6 +2522,22 @@ years:
     cover_size:
     - 610
     - 309
+  - title: 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第2章：系统本身成为戏剧（Rogue机制与王道物语的共生、AR圆环与现实连…
+    kind: interview
+    pub: 任天堂官网《社长问》（2012-11-22）
+    date: '2012-11-22'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-iwata-asks-gates-to-infinity-chapter-2-system-drama/
+    series: 任天堂官网《社长问》（
+    cover: /assets/img/interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama/001.jpg
+    cover_size:
+    - 250
+    - 150
+  - title: 宝可梦公司官方员工特写 诸月纱保子：授权企划部——小学生眼中的宝可梦工作与跨界无尽可能
+    kind: interview
+    pub: ''
+    date: '2012-05-01'
+    url: /developer-interviews/pokemon-recruit/interview-tpc-employee-morotsuki/
+    series: 宝可梦公司官方员工特写
   - title: 社长问《宝可梦 黑2·白2》第1章：为何打破传统做正统数字续篇（“两部续篇”与“两年之后”）
     kind: interview
     pub: 任天堂官网“社长问”
@@ -2503,22 +2558,6 @@ years:
     cover_size:
     - 1631
     - 2048
-  - title: 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第2章：系统本身成为戏剧（Rogue机制与王道物语的共生、AR圆环与现实连…
-    kind: interview
-    pub: 任天堂官网《社长问》（2012-11-22）
-    date: '2012-11-22'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-iwata-asks-gates-to-infinity-chapter-2-system-drama/
-    series: 任天堂官网《社长问》（
-    cover: /assets/img/interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-2-system-drama/001.jpg
-    cover_size:
-    - 250
-    - 150
-  - title: 宝可梦公司官方员工特写 诸月纱保子：授权企划部——小学生眼中的宝可梦工作与跨界无尽可能
-    kind: interview
-    pub: ''
-    date: '2012-05-01'
-    url: /developer-interviews/pokemon-recruit/interview-tpc-employee-morotsuki/
-    series: 宝可梦公司官方员工特写
 - year: 2013
   docs: 30
   stream: 10
@@ -2542,27 +2581,27 @@ years:
   people:
   - name: 增田顺一
     slug: masuda-junichi
-    n: 16
+    n: 20
   - name: 杉森建
     slug: sugimori-ken
-    n: 7
+    n: 8
+  - name: 吉田宏信
+    slug: yoshida-hironobu
+    n: 6
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 5
-  - name: 吉田宏信
-    slug: yoshida-hironobu
-    n: 4
   - name: 岩田聪
     slug: iwata-satoru
     n: 4
-  - name: 森本茂树
-    slug: morimoto-shigeki
-    n: 3
+  - name: 景山将太
+    slug: kageyama-shota
+    n: 4
   works:
   - name: 宝可梦 X·Y
     icon: /assets/img/works/home-x.png
     icon2: /assets/img/works/home-y.png
-    n: 19
+    n: 25
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
@@ -2581,7 +2620,7 @@ years:
     color: '#c9302c'
     color2: '#2b6cb0'
     n: 3
-  - name: ソリティ馬
+  - name: 纸牌赛马
     n: 2
   picks:
   - title: 宝可梦诞生前的概念设计
@@ -2650,12 +2689,32 @@ years:
     cover_size:
     - 732
     - 269
+  - title: 任天堂官方杂志ONM专访杉森建：《宝可梦 X／Y》开发期间遭遇“画师瓶颈”与封面神兽诞生秘辛
+    kind: interview
+    pub: ''
+    date: '2013-10-24'
+    url: /interview-onm-xy-sugimori/
+    series: 任天堂官方杂志ONM专
+    cover: /assets/img/interviews/2013-10-30-ken-sugimori-got-artists-block-duri/01_sugimori_xy.webp
+    cover_size:
+    - 610
+    - 343
   - title: 主题是“美”“羁绊”“进化”
     kind: interview
     pub: OVERLAP《ポケットモンスター X・Y 公式ガイドブック 完全ストーリー攻略…
     date: '2013-11-09'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%94%BB%E7%95%A5%E6%9C%AC%E8%AE%BF%E8%B0%88/scan-overlap-xy-guidebook-masuda/
     series: OVERLAP《ポケッ
+  - title: 电击Online 现场直击：增田顺一与景山将太谈《宝可梦 X·Y》未公开设定资料、弗拉达利装甲设计与卡洛斯音乐盛典
+    kind: interview
+    pub: 电击Online（2013-11-16）
+    date: '2013-11-16'
+    url: /%E9%87%87%E8%AE%BF/%E7%8E%B0%E5%9C%BA%E6%B4%BB%E5%8A%A8/%E5%AE%9D%E5%8F%AF%E6%A2%A6xy/%E8%A7%92%E8%89%B2%E4%B8%8E%E5%AF%B9%E6%88%98/interview-dengeki-xy-masuda-kageyama-setting-art/
+    series: 电击Online（20
+    cover: /assets/img/interviews/2013-11-16-interview-dengeki-xy-masuda-kageyama-setting-art/001.jpg
+    cover_size:
+    - 298
+    - 223
   - title: 周刊 Fami通 独家专访：增田顺一与景山将太谈《宝可梦 X·Y》音频制作秘辛与卡洛斯法兰西音乐美学
     kind: interview
     pub: 週刊ファミ通 (Famitsu.com)
@@ -2666,36 +2725,16 @@ years:
     cover_size:
     - 640
     - 424
-  - title: 增田顺一谈《宝可梦 X·Y》
+  - title: 《宝可梦 X·Y》开发者讨论会
     kind: interview
-    pub: 意大利 Multiplayer.it（2013-09-20）
-    date: '2013-09-20'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-multiplayer-2013-xy/
-    series: 意大利Multipla
-    cover: /assets/img/interviews/2013-09-20-interview-multiplayer-2013-xy/001.jpg
-    cover_size:
-    - 800
-    - 450
-  - title: Game Freak的原点回归
-    kind: interview
-    pub: 4Gamer.net（2013-10-08）
-    date: '2013-10-08'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-2013-solitiba/
+    pub: 4Gamer.net（2013-06-12）
+    date: '2013-06-12'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-e3-2013-xy-developer-discussion/
     series: 4Gamer.net（
-    cover: /assets/img/interviews/2013-10-08-interview-4gamer-2013-solitiba/001.jpg
+    cover: /assets/img/interviews/2013-06-12-interview-4gamer-e3-2013-xy-developer-discussion/001.webp
     cover_size:
     - 240
-    - 228
-  - title: 增田顺一谈《宝可梦 X·Y》
-    kind: interview
-    pub: Pokémaster（西班牙）（2013-11-06）
-    date: '2013-11-06'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-pokemaster-xy-masuda-barcelona/
-    series: Pokémaster（
-    cover: /assets/img/interviews/2013-11-06-interview-pokemaster-xy-masuda-barcelona/001.webp
-    cover_size:
-    - 1000
-    - 536
+    - 220
 - year: 2014
   docs: 25
   stream: 2
@@ -2727,49 +2766,49 @@ years:
   people:
   - name: 增田顺一
     slug: masuda-junichi
-    n: 15
+    n: 20
   - name: 大森滋
     slug: ohmori-shigeru
-    n: 10
+    n: 12
+  - name: 足立美奈子
+    slug: adachi-minako
+    n: 2
+  - name: 一之濑刚
+    slug: ichinose-go
+    n: 2
+  - name: 佐藤仁美
+    slug: sato-hitomi
+    n: 2
   - name: 廣部圭太
     slug: hirobe-keita
-    n: 1
-  - name: 田中宏和
-    slug: tanaka-hirokazu
-    n: 1
-  - name: 原田胜弘
-    slug: harada-katsuhiro
-    n: 1
-  - name: 石原恒和
-    slug: ishihara-tsunekazu
     n: 1
   works:
   - name: 宝可梦 X·Y
     icon: /assets/img/works/home-x.png
     icon2: /assets/img/works/home-y.png
-    n: 15
+    n: 19
   - name: 宝可梦 红宝石·蓝宝石
     icon: /assets/img/works/ball-ruby-sapphire.png
     icon2: /assets/img/works/ball-ruby-sapphire-2.png
     color: '#c9302c'
     color2: '#2b6cb0'
-    n: 12
+    n: 14
   - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
     icon: /assets/img/works/home-omega-ruby.png
     icon2: /assets/img/works/home-alpha-sapphire.png
-    n: 11
+    n: 14
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
+    n: 6
+  - name: 宝可梦 金·银
+    icon: /assets/img/works/bulba-gold-vc-icon.png
+    icon2: /assets/img/works/bulba-silver-vc-icon.png
+    color: '#d4a72c'
+    color2: '#a8adb5'
     n: 4
-  - name: 宝可梦 黑·白
-    icon: /assets/img/works/bulba-black-icon.png
-    icon2: /assets/img/works/bulba-white-icon.png
-    color: '#222222'
-    color2: '#e6e6e6'
-    n: 3
   picks:
   - title: CINRA 2014：田中宏和 × DE DE MOUSE 谈任天堂音源与大热作品的共通点
     kind: interview
@@ -2778,17 +2817,17 @@ years:
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-cinra-2014-tanaka-hirokazu-de-de-mouse/
     series: CINRA（2014-
     blurb: 2014年7月18日 CINRA 刊载的 80 段深度对谈全本：Creatures 社长田中宏和与电子音乐人 DE DE MOUSE 纵论《银河战士》《MOTHER》《宝可梦》…
-  - title: 日本游戏大赏 2014：《宝可梦 X·Y》三冠颁奖礼发言实录（增田顺一 × 大森滋）
+  - title: NicoNico专访 GAME FREAK 增田顺一：曾有一群自制红白机游戏的人，以及游戏音乐与“游玩”
     kind: interview
-    pub: 日本ゲーム大賞 2014（CESA 官方网站，宝可梦获奖环节完整节选）
-    date: '2014-09-18'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cesa-2014-09-18-xy-masuda-ohmori-speeches/
-    series: 日本ゲーム大賞2014
-    blurb: 2014 年 9 月 18 日东京电玩展“日本游戏大赏 2014”年度作品部门颁奖礼官方实录节选——完整收录典礼概要及《宝可梦 X·Y》斩获“全球奖 日本作品部门”“最畅销奖”…
-    cover: /assets/img/interviews/2014-09-18-interview-cesa-2014-09-18-xy-masuda-ohmori-speeches/000.jpg
+    pub: ''
+    date: '2014-08-22'
+    url: /interview-niconico-gamefreak-origins-masuda/
+    series: NicoNico专访G
+    blurb: 增田顺一谈自制红白机游戏《Quinty》、九人打造《红·绿》、“交换”构想与游戏音乐论。
+    cover: /assets/img/interviews/2014-08-22-interview-niconico-gamefreak-origins-masuda/masuda_portrait.webp
     cover_size:
-    - 210
-    - 145
+    - 581
+    - 412
   - title: 开发关键人物访谈：系列最新作的秘密
     kind: scan
     pub: 週刊ファミ通 2014年12月4日号（No.1355）別冊付録 冒険ナビBOOK…
@@ -2797,6 +2836,16 @@ years:
     series: 週刊ファミ通2014年
     blurb: 增田顺一与大森滋回顾《宝可梦 欧米伽红宝石·阿尔法蓝宝石》的开发历程，谈及大森首次担任总监的经过与“天空”主题的由来。
   pool:
+  - title: 日本游戏大赏 2014：《宝可梦 X·Y》三冠颁奖礼发言实录（增田顺一 × 大森滋）
+    kind: interview
+    pub: 日本ゲーム大賞 2014（CESA 官方网站，宝可梦获奖环节完整节选）
+    date: '2014-09-18'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cesa-2014-09-18-xy-masuda-ohmori-speeches/
+    series: 日本ゲーム大賞2014
+    cover: /assets/img/interviews/2014-09-18-interview-cesa-2014-09-18-xy-masuda-ohmori-speeches/000.jpg
+    cover_size:
+    - 210
+    - 145
   - title: 原田胜弘谈《宝可拳》：石原恒和定名秘闻、自由操控乐趣与街机“虎穴”的觉悟
     kind: interview
     pub: 4Gamer.net（2014-10-08，TGS 2014《宝可拳》章节节选）
@@ -2835,6 +2884,16 @@ years:
     date: '2014-10-14'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-ntower-2014-oras-masuda-ohmori/
     series: ntower.de（2
+  - title: 2083WEB 专访 GAME FREAK 声音团队：传承十八载的宝可梦音乐接力棒——从《红·绿》芯片音到《欧米伽红宝石…
+    kind: interview
+    pub: 2083WEB
+    date: '2014-10-31'
+    url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6oras/%E9%9F%B3%E4%B9%90%E4%B8%8E%E8%AE%BE%E8%AE%A1/interview-2083-gamefreak-sound-team-red-green-to-oras/
+    series: 2083WEB
+    cover: /assets/img/interviews/2014-10-31-interview-2083-gamefreak-sound-team-red-green-to-oras/contentsTitle.webp
+    cover_size:
+    - 624
+    - 285
   - title: 十二年后再“深入挖掘”丰缘：增田顺一与大森滋谈《欧米伽红宝石·阿尔法蓝宝石》
     kind: interview
     pub: Nintendo Life（2014-11）
@@ -2855,18 +2914,6 @@ years:
     cover_size:
     - 424
     - 640
-  - title: 增田顺一 × 大森滋：用“共存”重塑丰缘的丰饶（ORAS官方攻略本专访）
-    kind: interview
-    pub: OVERLAP《ポケットモンスター オメガルビー・アルファサファイア 公式ガイド…
-    date: '2014-11-22'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%94%BB%E7%95%A5%E6%9C%AC%E8%AE%BF%E8%B0%88/scan-overlap-oras-guidebook-masuda-ohmori/
-    series: OVERLAP《ポケッ
-  - title: 《宝可梦 OR·AS 超级音乐全集》创作者座谈会与专栏
-    kind: interview
-    pub: OVERLAP《ニンテンドー3DS ポケモン オメガルビー・アルファサファイア…
-    date: '2014-12-03'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%8E%9F%E5%A3%B0%E5%B8%A6%E8%AE%BF%E8%B0%88/scan-overlap-oras-super-music-roundtable/
-    series: OVERLAP《ニンテ
 - year: 2015
   docs: 12
   stream: 1
@@ -2902,43 +2949,46 @@ years:
   - name: 大森滋
     slug: ohmori-shigeru
     n: 2
-  - name: 岩田聪
-    slug: iwata-satoru
-    n: 2
   - name: 宫本茂
     slug: miyamoto-shigeru
+    n: 2
+  - name: 岩田聪
+    slug: iwata-satoru
     n: 2
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 2
-  - name: 星野正昭
-    slug: hoshino-masaaki
-    n: 1
   - name: 原田胜弘
     slug: harada-katsuhiro
     n: 1
+  - name: 星野正昭
+    slug: hoshino-masaaki
+    n: 1
   works:
+  - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+    icon: /assets/img/works/home-omega-ruby.png
+    icon2: /assets/img/works/home-alpha-sapphire.png
+    n: 6
   - name: 宝可梦 X·Y
     icon: /assets/img/works/home-x.png
     icon2: /assets/img/works/home-y.png
     n: 6
-  - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
-    icon: /assets/img/works/home-omega-ruby.png
-    icon2: /assets/img/works/home-alpha-sapphire.png
-    n: 5
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 2
+    n: 3
   - name: 宝可梦 红宝石·蓝宝石
     icon: /assets/img/works/ball-ruby-sapphire.png
     icon2: /assets/img/works/ball-ruby-sapphire-2.png
     color: '#c9302c'
     color2: '#2b6cb0'
     n: 2
-  - name: 星之卡比
+  - name: 宝可梦 动画系列
+    icon: /assets/img/works/bulba-s01-logo-jp.png
+    color: '#ffcc00'
+    color2: '#e53935'
     n: 2
   picks:
   - title: ORAS开发者圆桌：超级进化、角色秘闻与对战生态
@@ -2981,6 +3031,13 @@ years:
     cover_size:
     - 504
     - 284
+  - title: 宝可梦公司官方专访 商业篇：游戏×角色×授权——宝可梦商业彻底解剖（长田英树 × 陆川和男 × 藤井健）
+    kind: interview
+    pub: ''
+    date: '2015-05-20'
+    url: /developer-interviews/pokemon-company-recruit/interview-pokemon-recruit-business-anatomy/
+    series: 宝可梦公司官方专访商业
+    cover: /assets/img/interviews/2015-05-20-interview-pokemon-recruit-business-anatomy/001.gif
   - title: 汤山邦彦谈《光轮的超魔神 胡帕》
     kind: interview
     pub: PocketMonsters.net（2015-07-14）
@@ -3011,13 +3068,6 @@ years:
     cover_size:
     - 950
     - 380
-  - title: 宝可梦公司官方专访 商业篇：游戏×角色×授权——宝可梦商业彻底解剖（长田英树 × 陆川和男 × 藤井健）
-    kind: interview
-    pub: ''
-    date: '2015-05-20'
-    url: /developer-interviews/pokemon-company-recruit/interview-pokemon-recruit-business-anatomy/
-    series: 宝可梦公司官方专访商业
-    cover: /assets/img/interviews/2015-05-20-interview-pokemon-recruit-business-anatomy/001.gif
   - title: 4Gamer 2015 岩田聪追悼座谈：石原×田中×三津原×川上
     kind: interview
     pub: 4Gamer.net（2015-12-26，全3页）
@@ -3086,46 +3136,46 @@ years:
   people:
   - name: 增田顺一
     slug: masuda-junichi
-    n: 22
+    n: 24
   - name: 大森滋
     slug: ohmori-shigeru
-    n: 21
+    n: 23
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 6
-  - name: 田尻智
-    slug: tajiri-satoshi
-    n: 1
-  - name: 杉森建
-    slug: sugimori-ken
-    n: 1
+  - name: 宇都宫崇人
+    slug: utsunomiya-takato
+    n: 3
   - name: 一之濑刚
     slug: ichinose-go
+    n: 2
+  - name: 古谷翔
+    slug: gu-gu-xiang
     n: 1
   works:
   - name: 宝可梦 太阳·月亮
     icon: /assets/img/works/home-sun.png
     icon2: /assets/img/works/home-moon.png
-    n: 25
+    n: 27
   - name: Pokémon GO
     icon: /assets/img/works/bulba-home-go-icon.png
     color: '#1e88e5'
     color2: '#ffd54f'
-    n: 16
+    n: 19
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 12
+    n: 13
+  - name: 宝可梦 X·Y
+    icon: /assets/img/works/home-x.png
+    icon2: /assets/img/works/home-y.png
+    n: 10
   - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
     icon: /assets/img/works/home-omega-ruby.png
     icon2: /assets/img/works/home-alpha-sapphire.png
     n: 6
-  - name: 宝可梦 X·Y
-    icon: /assets/img/works/home-x.png
-    icon2: /assets/img/works/home-y.png
-    n: 5
   picks:
   - title: 能玩1000次的RPG如何诞生
     kind: interview
@@ -3236,29 +3286,29 @@ years:
     core: false
     icon: /assets/img/works/bulba-pokken-tournament-dx-icon.png
   people:
-  - name: 增田顺一
-    slug: masuda-junichi
-    n: 6
   - name: 大森滋
     slug: ohmori-shigeru
-    n: 6
+    n: 10
+  - name: 增田顺一
+    slug: masuda-junichi
+    n: 10
   - name: 岩尾和昌
     slug: iwao-kazumasa
     n: 6
+  - name: 海野隆雄
+    slug: unno-takao
+    n: 3
   - name: H.I.
     slug: h-i
     n: 2
-  - name: 海野隆雄
-    slug: unno-takao
+  - name: 畠祐贵
+    slug: tian-you-gui
     n: 2
-  - name: M.O.
-    slug: m-o
-    n: 1
   works:
   - name: 宝可梦 太阳·月亮
     icon: /assets/img/works/home-sun.png
     icon2: /assets/img/works/home-moon.png
-    n: 8
+    n: 12
   - name: 宝可梦 究极之日·究极之月
     icon: /assets/img/works/home-ultra-sun.png
     icon2: /assets/img/works/home-ultra-moon.png
@@ -3269,12 +3319,17 @@ years:
     color: '#222222'
     color2: '#e6e6e6'
     n: 4
-  - name: 宝可梦 X·Y
-    icon: /assets/img/works/home-x.png
-    icon2: /assets/img/works/home-y.png
-    n: 3
-  - name: GIGA WRECKER
-    n: 2
+  - name: Pokémon GO
+    icon: /assets/img/works/bulba-home-go-icon.png
+    color: '#1e88e5'
+    color2: '#ffd54f'
+    n: 4
+  - name: 宝可梦 红·绿
+    icon: /assets/img/works/bulba-red-vc-jp-icon.png
+    icon2: /assets/img/works/bulba-green-vc-icon.png
+    color: '#d8262a'
+    color2: '#2f9e44'
+    n: 4
   picks:
   - title: Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制
     kind: interview
@@ -3306,6 +3361,43 @@ years:
     - 1558
     - 2048
   pool:
+  - title: 宝可梦公司官方专访 青年员工座谈：凝聚无尽可能，我们将改变未来（林祐衣 × 髙草真生 × 的场昴树 × 寺田佑贵 × 小…
+    kind: interview
+    pub: ''
+    date: '2017-05-10'
+    url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-passion/
+    series: 宝可梦公司官方专访青年
+    cover: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/001.webp
+  - title: 电Fami访谈：大森滋 × 尾上将之谈《宝可梦 太阳·月亮》、齿轮企划与 GAME FREAK 的传承
+    kind: interview
+    pub: ''
+    date: '2017-07-03'
+    url: /developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/
+    series: 电Fami访谈：大森滋
+    cover: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_01.webp
+    cover_size:
+    - 1980
+    - 1040
+  - title: 《宝可梦 太阳·月亮》3D资产制作与高度三社协作体制
+    kind: interview
+    pub: ''
+    date: '2017-07-10'
+    url: /developer-interviews/official-archives/interview-cgworld-pokemon-sun-moon-3d-pipeline/
+    series: 《宝可梦太阳·月亮》3
+    cover: /assets/img/interviews/2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_01.jpg
+    cover_size:
+    - 640
+    - 251
+  - title: 为宝可梦设定图注入生命——Creatures不止于资产制作的现状与未来
+    kind: interview
+    pub: ''
+    date: '2017-07-15'
+    url: /developer-interviews/official-archives/interview-cgworld-creatures-3d-character-life/
+    series: 为宝可梦设定图注入生命
+    cover: /assets/img/interviews/2017-07-15-interview-cgworld-creatures-3d-character-life/creatures_cg_main_creatures-thumb-1000x488-7230.webp
+    cover_size:
+    - 1000
+    - 488
   - title: 宝可梦开发者增田顺一的原点
     kind: interview
     pub: はまれぽ.com（横滨地方信息站）（2017-08-09）
@@ -3316,16 +3408,26 @@ years:
     cover_size:
     - 400
     - 266
-  - title: Pokemon.com 专访大森滋与岩尾和昌：《宝可梦 究极之日·究极之月》开发者谈“核心”与彩虹火箭队
+  - title: Game Informer 独家专访：为何《红宝石·蓝宝石》是 Game Freak 史上最艰巨的一役？——增田顺一复盘…
+    kind: interview
+    pub: Game Informer 独家特写
+    date: '2017-08-14'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%BC%80%E5%8F%91%E5%8E%86%E5%8F%B2/%E6%80%BB%E7%9B%91%E4%B8%93%E8%AE%BF/interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/
+    series: GameInforme
+    cover: /assets/img/interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/rs_dev_01.webp
+    cover_size:
+    - 610
+    - 301
+  - title: GIGAZINE 独家特写 GAME FREAK 档案库：从《红／绿》到《日月》绝密手稿大公开——增田顺一与大森滋谈初代…
     kind: interview
     pub: ''
-    date: '2017-11-09'
-    url: /interview-pokemon-com-usum-ohmori-iwao/
-    series: Pokemon.com
-    cover: /assets/img/interviews/2017-11-09-interview-pokemon-com-usum-ohmori-iwao/hero_ohmori_iwao.webp
+    date: '2017-09-05'
+    url: /developer-interviews/official-archives/interview-gigazine-gamefreak-sketches-masuda/
+    series: GIGAZINE独家特
+    cover: /assets/img/interviews/2017-09-05-interview-gigazine-gamefreak-sketches-masuda/00_m.jpg
     cover_size:
-    - 578
-    - 327
+    - 400
+    - 225
   - title: PocketMonsters 转载专访：岩尾和昌与大森滋谈《宝可梦 究极之日·究极之月》
     kind: interview
     pub: ''
@@ -3346,49 +3448,6 @@ years:
     cover_size:
     - 1196
     - 1280
-  - title: 从其他行业转行入职者座谈会
-    kind: interview
-    pub: Game Freak 採用情報 (Wayback 历史存档)
-    date: '2017-01-19'
-    url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-cross-industry/
-    series: GameFreak採用
-    cover: /assets/img/interviews/2017-gamefreak-recruit-cross-industry/keyvisual.webp
-    cover_size:
-    - 950
-    - 380
-  - title: 增田与大森最爱的宝可梦衍生作
-    kind: interview
-    pub: Game Informer（2017-08-15）
-    date: '2017-08-15'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gi-2017-spinoffs/
-    series: GameInforme
-    cover: /assets/img/interviews/2017-08-15-interview-gi-2017-spinoffs/001.webp
-    cover_size:
-    - 610
-    - 421
-  - title: 宝可梦公司官方专访 『Pokémon GO』特别篇：开启次时代大门的那一天（江上周作）
-    kind: interview
-    pub: ''
-    date: '2017-03-01'
-    url: /developer-interviews/pokemon-company-recruit/interview-pokemon-recruit-world-egami/
-    series: 宝可梦公司官方专访『P
-  - title: 宝可梦公司官方专访 青年员工座谈：凝聚无尽可能，我们将改变未来（林祐衣 × 髙草真生 × 的场昂树 × 寺田佑贵 × 小…
-    kind: interview
-    pub: ''
-    date: '2017-05-10'
-    url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-passion/
-    series: 宝可梦公司官方专访青年
-    cover: /assets/img/interviews/2017-05-10-interview-pokemon-recruit-passion/001.webp
-  - title: 电Fami访谈：大森滋 × 尾上将之谈《宝可梦 太阳·月亮》、齿轮企划与 GAME FREAK 的传承
-    kind: interview
-    pub: ''
-    date: '2017-07-03'
-    url: /developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/
-    series: 电Fami访谈：大森滋
-    cover: /assets/img/interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage/denfami_ohmori_01.webp
-    cover_size:
-    - 1980
-    - 1040
 - year: 2018
   docs: 23
   stream: 0
@@ -3411,21 +3470,21 @@ years:
   people:
   - name: 增田顺一
     slug: masuda-junichi
-    n: 12
+    n: 14
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 6
   - name: 杉森建
     slug: sugimori-ken
-    n: 5
+    n: 6
   - name: 田尻智
     slug: tajiri-satoshi
-    n: 3
-  - name: 约翰·汉克
-    slug: john-hanke
-    n: 3
+    n: 4
   - name: 菜花健作
     slug: nabana-kensaku
+    n: 4
+  - name: 岩尾和昌
+    slug: iwao-kazumasa
     n: 3
   works:
   - name: 宝可梦 红·绿
@@ -3433,48 +3492,47 @@ years:
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 12
+    n: 14
   - name: Pokémon GO
     icon: /assets/img/works/bulba-home-go-icon.png
     color: '#1e88e5'
     color2: '#ffd54f'
-    n: 11
+    n: 12
   - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
     icon: /assets/img/works/home-lets-go-pikachu.png
     icon2: /assets/img/works/home-lets-go-eevee.png
-    n: 8
+    n: 9
   - name: 宝可梦 皮卡丘版
     icon: /assets/img/works/bulba-yellow-vc-jp-icon.png
     color: '#f2c94c'
+    n: 4
+  - name: 宝可梦 究极之日·究极之月
+    icon: /assets/img/works/home-ultra-sun.png
+    icon2: /assets/img/works/home-ultra-moon.png
     n: 3
-  - name: 宝可梦 动画系列
-    icon: /assets/img/works/bulba-s01-logo-jp.png
-    color: '#ffcc00'
-    color2: '#e53935'
-    n: 2
   picks:
-  - title: 皮卡丘诞生秘话
+  - title: FUN'S PROJECT 独家对谈：皮卡丘之母西田敦子 × 中川翔子角色设计特辑——从大福饼、松鼠颊囊到点阵原画与女性…
     kind: interview
-    pub: 株式会社宝可梦 官方网站（2018-05-02）
-    date: '2018-05-02'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-pokemon-official-pikachu-tanjou-hiwa/
-    series: 株式会社宝可梦官方网站
-    blurb: 结合未公开的初期插图，采访三位创作者，回顾皮卡丘从设计到成名的过程。
-    cover: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/001.jpg
+    pub: DNP 大日本印刷 FUN'S PROJECT
+    date: '2018-06-25'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E8%A7%92%E8%89%B2%E8%AE%BE%E8%AE%A1/%E5%AF%B9%E8%B0%88/interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/
+    series: DNP大日本印刷FUN
+    blurb: 西田敦子与中川翔子对谈皮卡丘、仙子伊布、剪影法则与像素画原点。
+    cover: /assets/img/interviews/2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/thumb.webp
     cover_size:
-    - 260
-    - 260
-  - title: 究极日月开发秘话
+    - 640
+    - 360
+  - title: Fami通专访《名侦探皮卡丘》主创：热爱咖啡的大叔皮卡丘与人类宝可梦共生莱姆市
     kind: interview
-    pub: 4Gamer.net（2018-05-12）
-    date: '2018-05-12'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-2018-usum-fanmeeting/
-    series: 4Gamer.net（
-    blurb: 发售半年后，Game Freak三位开发者登台讲述究极奈克洛兹玛、彩虹火箭队与Z招式的幕后。
-    cover: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/001.webp
+    pub: ファミ通.com
+    date: '2018-03-30'
+    url: /developer-interviews/official-archives/interview-famitsu-detective-pikachu-jinnai-miyashita/
+    series: ファミ通.com
+    blurb: Creatures主创谈大叔皮卡丘的诞生与莱姆市设计
+    cover: /assets/img/interviews/2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita/dp_main_pika.webp
     cover_size:
-    - 512
-    - 341
+    - 400
+    - 240
   - title: 宫本茂谈田尻智：“游戏是一个动词”，与红绿双版本诞生的台前幕后
     kind: article
     pub: 小学馆学习漫画特别篇《创造宝可梦的男人 田尻智》书末解说（经 Shmuplati…
@@ -3487,6 +3545,36 @@ years:
     - 330
     - 415
   pool:
+  - title: 皮卡丘诞生秘话
+    kind: interview
+    pub: 株式会社宝可梦 官方网站（2018-05-02）
+    date: '2018-05-02'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-pokemon-official-pikachu-tanjou-hiwa/
+    series: 株式会社宝可梦官方网站
+    cover: /assets/img/interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa/001.jpg
+    cover_size:
+    - 260
+    - 260
+  - title: 究极日月开发秘话
+    kind: interview
+    pub: 4Gamer.net（2018-05-12）
+    date: '2018-05-12'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-2018-usum-fanmeeting/
+    series: 4Gamer.net（
+    cover: /assets/img/interviews/2018-05-12-interview-4gamer-2018-usum-fanmeeting/001.webp
+    cover_size:
+    - 512
+    - 341
+  - title: 増田順一氏作曲のバトル曲が判明！『ポケットモンスター ウルトラサン・ウルトラムーン』の制作秘話が語られたファンミーティン…
+    kind: interview
+    pub: ファミ通.com (Famitsu)
+    date: '2018-05-15'
+    url: /%E9%87%87%E8%AE%BF/%E7%8E%B0%E5%9C%BA%E6%B4%BB%E5%8A%A8/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E7%A9%B6%E6%9E%81%E6%97%A5%E6%9C%88/%E9%9F%B3%E4%B9%90%E4%B8%8E%E8%AE%BE%E8%AE%A1/interview-famitsu-usum-fanmeeting-masuda-battle-music/
+    series: ファミ通.com(Fa
+    cover: /assets/img/interviews/2018-05-15-interview-famitsu-usum-fanmeeting-masuda-battle-music/001_l_5af9060459687.webp
+    cover_size:
+    - 640
+    - 427
   - title: 产经新闻【话的肖像画】田尻智自述全五回
     kind: interview
     pub: 産経新聞 朝刊【話の肖像画】（2018-09-03 ～ 2018-09-07，全…
@@ -3503,6 +3591,16 @@ years:
     cover_size:
     - 1200
     - 671
+  - title: 《宝可梦 Let's Go!》：通往大师训练家的漫长之路
+    kind: interview
+    pub: Eurogamer.de（2018-10-26）
+    date: '2018-10-26'
+    url: /developer-interviews/official-archives/interview-eurogamer-masuda-nabana-lets-go/
+    series: Eurogamer.d
+    cover: /assets/img/interviews/2018-10-26-interview-eurogamer-masuda-nabana-lets-go/eurogamer_letsgo_03_gf01.webp
+    cover_size:
+    - 1922
+    - 1282
   - title: 《Pokémon GO》所连接的全新交流方式
     kind: interview
     pub: 株式会社ポケモン 採用サイト (Wayback 历史存档)
@@ -3519,52 +3617,16 @@ years:
     date: '2018-12-01'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%94%BB%E7%95%A5%E6%9C%AC%E8%AE%BF%E8%B0%88/scan-overlap-lgpe-guidebook-masuda/
     series: OVERLAP《ポケッ
-  - title: 正因为“唯有宝可梦”才有趣：将一切押注在宝可梦身上的两位领舵人
+  - title: Fami通《宝可梦 究极之日·究极之月》主创剧透解密：总监岩尾和昌与主编剧杉中克考详谈阿罗拉“核心”剧情与平行世界可能性
     kind: interview
     pub: ''
-    date: '2018-02-23'
-    url: /interview-newspicks-pokemon-utsunomiya-kawamoto/
-    series: 正因为“唯有宝可梦”才
-    cover: /assets/img/interviews/2018-02-23-interview-newspicks-pokemon-utsunomiya-kawamoto/01_hero_utsunomiya_kawamoto.webp
+    date: '2018-01-02'
+    url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E7%A9%B6%E6%9E%81%E6%97%A5%E6%9C%88/%E4%B8%96%E7%95%8C%E8%A7%82%E4%B8%8E%E5%8F%99%E4%BA%8B/interview-famitsu-usum-iwao-suginaka-story-secrets/
+    series: Fami通《宝可梦究极
+    cover: /assets/img/interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets/01_5a3a002c3f158.webp
     cover_size:
-    - 1200
-    - 480
-  - title: 《宝可梦 探险寻宝》与《Let's Go！皮卡丘·伊布》新作发布会现场深度全记录与主创访谈
-    kind: interview
-    pub: ''
-    date: '2018-05-30'
-    url: /interview-gamer-pokemon-press-conference-2018/
-    series: 《宝可梦探险寻宝》与《
-    cover: /assets/img/interviews/2018-05-30-interview-gamer-pokemon-press-conference-2018/01_hero_press_conference_all_stars.webp
-    cover_size:
-    - 960
-    - 636
-  - title: “那一刻”究竟发生了什么？石原恒和 × 川岛优志 × 增田顺一谈《Pokémon GO》热潮幕后（前·中篇）
-    kind: interview
-    pub: 电Fami Nico Gamer（2018-06-08）
-    date: '2018-06-08'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-denfaminicogamer-pokemon-go-miracle/
-    series: 电FamiNicoGa
-    cover: /assets/img/interviews/2018-06-08-interview-denfaminicogamer-pokemon-go-miracle/001.webp
-    cover_size:
-    - 1280
-    - 643
-  - title: 宝可梦官方专访：皮卡丘诞生秘辛 —— 专访杉森建、西田敦子与西野弘二
-    kind: interview
-    pub: Pokemon.com 官方特辑
-    date: '2018-07-26'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-creators-of-pikachu/
-    series: Pokemon.com
-    cover: /assets/img/interviews/2018-07-26-interview-creators-of-pikachu/ken_sugimori.jpg
-    cover_size:
-    - 200
-    - 183
-  - title: 读卖新闻 × Siliconera 专访杉森建：宝可梦设计的“减法美学”与帅气/可爱的微妙平衡
-    kind: interview
-    pub: 読売新聞 (Yomiuri Shimbun) / Siliconera
-    date: '2018-07-27'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-yomiuri-siliconera-sugimori-monster-balance/
-    series: 読売新聞(Yomiur
+    - 618
+    - 265
 - year: 2019
   docs: 37
   stream: 0
@@ -3591,27 +3653,27 @@ years:
   people:
   - name: 大森滋
     slug: ohmori-shigeru
-    n: 12
+    n: 13
   - name: 增田顺一
     slug: masuda-junichi
-    n: 11
+    n: 12
   - name: James Turner
     slug: james-turner
     n: 3
   - name: 岩尾和昌
     slug: iwao-kazumasa
     n: 3
+  - name: 尾上将之
+    slug: wei-shang-jiang-zhi
+    n: 2
   - name: 杉森建
     slug: sugimori-ken
     n: 2
-  - name: 有田满弘
-    slug: you-tian-man-hong
-    n: 1
   works:
   - name: 宝可梦 剑·盾
     icon: /assets/img/works/home-sword.png
     icon2: /assets/img/works/home-shield.png
-    n: 13
+    n: 15
   - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
     icon: /assets/img/works/home-lets-go-pikachu.png
     icon2: /assets/img/works/home-lets-go-eevee.png
@@ -3622,7 +3684,7 @@ years:
     n: 8
   - name: Pokémon HOME
     icon: /assets/img/works/home-home.png
-    n: 7
+    n: 8
   - name: Pokémon GO
     icon: /assets/img/works/bulba-home-go-icon.png
     color: '#1e88e5'
@@ -3665,6 +3727,16 @@ years:
     cover_size:
     - 480
     - 360
+  - title: 增田顺一谈《宝可梦 剑·盾》：玩法优先
+    kind: interview
+    pub: Metro GameCentral（2019-10-24）
+    date: '2019-10-24'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-metro-gamecentral-swsh-masuda-ohmori/
+    series: MetroGameCe
+    cover: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/001.webp
+    cover_size:
+    - 644
+    - 472
   - title: 宝可梦剑盾开发访谈
     kind: interview
     pub: Polygon（2019-10-24）
@@ -3705,6 +3777,22 @@ years:
     cover_size:
     - 1200
     - 799
+  - title: Siliconera 专访 Game Freak 插画视频系列：《节奏骑士》与《钻地少女》开发揭秘
+    kind: interview
+    pub: ''
+    date: '2019-05-18'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-siliconera-harmoknight-drill-dozer/
+    series: '[访谈翻译]Silic'
+  - title: Fami通 E3 2019 现场直击增田顺一与大森滋：正面回应宝可梦登场方针转变（全国图鉴决策）、极巨团体战与旷野地带革…
+    kind: interview
+    pub: ''
+    date: '2019-06-13'
+    url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%89%91%E7%9B%BE/%E4%B8%96%E4%BB%A3%E5%8F%98%E9%9D%A9/interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/
+    series: Fami通E32019
+    cover: /assets/img/interviews/2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/001_5d0152e94fc60.webp
+    cover_size:
+    - 640
+    - 357
   - title: 宝可梦大师制作人访谈
     kind: interview
     pub: Fami通.com（2019-07-24）
@@ -3715,36 +3803,6 @@ years:
     cover_size:
     - 800
     - 567
-  - title: Creatures设计负责人谈宝可梦开发
-    kind: interview
-    pub: IMAGICA GEEQ（原站 CMS 记录日期：2019-09-11）
-    date: '2019-09-11'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-geeq-creatures-design-leader-watanabe/
-    series: IMAGICAGEEQ
-    cover: /assets/img/interviews/2023-03-24-interview-geeq-creatures-design-leader-watanabe/001.jpg
-    cover_size:
-    - 222
-    - 220
-  - title: 增田顺一谈《宝可梦 剑·盾》：玩法优先
-    kind: interview
-    pub: Metro GameCentral（2019-10-24）
-    date: '2019-10-24'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-metro-gamecentral-swsh-masuda-ohmori/
-    series: MetroGameCe
-    cover: /assets/img/interviews/2019-10-24-interview-metro-gamecentral-swsh-masuda-ohmori/001.webp
-    cover_size:
-    - 644
-    - 472
-  - title: 《宝可梦 剑·盾》增田顺一 × 大森滋发售前夕核心深度专访：极巨化与培育减负的变革之路
-    kind: interview
-    pub: ''
-    date: '2019-10-25'
-    url: /interview-famitsu-sword-shield-masuda-ohmori/
-    series: 《宝可梦剑·盾》增田顺
-    cover: /assets/img/interviews/2019-10-25-interview-famitsu-sword-shield-masuda-ohmori/01_hero_masuda_ohmori.webp
-    cover_size:
-    - 720
-    - 399
 - year: 2020
   docs: 10
   stream: 0
@@ -3768,23 +3826,23 @@ years:
     core: false
     icon: /assets/img/works/bulba-pokemon-smile-icon.png
   people:
+  - name: 石原恒和
+    slug: ishihara-tsunekazu
+    n: 2
+  - name: 大洞翔一
+    slug: da-dong-xiang-yi
+    n: 1
+  - name: 山下清悟
+    slug: yamashita-shingo
+    n: 1
   - name: 乌龟松本
     slug: wu-gui-song-ben
-    n: 1
-  - name: 冈崎体育
-    slug: okazaki-taiiku
-    n: 1
-  - name: 小林幸子
-    slug: kobayashi-sachiko
     n: 1
   - name: 木村KAELA
     slug: kimura-kaela
     n: 1
-  - name: 石原恒和
-    slug: ishihara-tsunekazu
-    n: 1
-  - name: 橘庆太
-    slug: tachibana-keita
+  - name: 小林幸子
+    slug: kobayashi-sachiko
     n: 1
   works:
   - name: 宝可梦 红·绿
@@ -3792,16 +3850,21 @@ years:
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 2
-  - name: 薄明之翼
+    n: 4
+  - name: 宝可梦 剑·盾
+    icon: /assets/img/works/home-sword.png
+    icon2: /assets/img/works/home-shield.png
+    n: 3
+  - name: 宝可梦传说 阿尔宙斯
+    icon: /assets/img/works/home-legends-arceus.png
     n: 1
-  - name: 宝可梦 剑／盾
+  - name: 宝可梦 X·Y
+    icon: /assets/img/works/home-x.png
+    icon2: /assets/img/works/home-y.png
     n: 1
-  - name: 宝可盖（宝可梦井盖）
-    icon: /assets/img/works/classic-placeholder.png
-    n: 1
-  - name: 剧场版 宝可梦 可可
-    icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
+  - name: 名侦探皮卡丘
+    icon: /assets/img/works/bulba-detective-pikachu-icon.png
+    color: '#f2c94c'
     n: 1
   picks:
   - title: 宝可梦官网 2020：山下清悟、渡边叶谈《薄明之翼》
@@ -3822,17 +3885,17 @@ years:
     cover_size:
     - 940
     - 450
-  - title: 寻找独一无二的宝可梦井盖
+  - title: 游戏融入生活
     kind: topic
     pub: 株式会社ポケモン コーポレートサイト 注目の話題（Topics）
     date: '2020-08-18'
-    url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-01-pokefuta-manhole-travel/
+    url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-03-pokemon-smile-gamification-health/
     series: 株式会社ポケモンコーポ
-    blurb: 绘有宝可梦的井盖赠予日本各地，成为点缀当地风景的一道景致。
-    cover: /assets/img/interviews/2020-08-18-corporate-topic-01-pokefuta-manhole-travel/000.webp
+    blurb: 《宝可梦 Smile》将游戏要素融入刷牙习惯，让游戏成为生活的一部分。
+    cover: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/000.webp
     cover_size:
     - 1080
-    - 608
+    - 607
   pool:
   - title: 《剧场版 宝可梦 可可》音乐总监专访：冈崎体育谈父子羁绊与萨戮德之歌
     kind: interview
@@ -3854,16 +3917,6 @@ years:
     cover_size:
     - 850
     - 415
-  - title: Canuch 项目档案：GAME FREAK 东京办公室的空间设计
-    kind: interview
-    pub: ''
-    date: '2020-07-01'
-    url: /developer-interviews/official-archives/interview-canuch-gamefreak-office-architecture/
-    series: Canuch项目档案：
-    cover: /assets/img/interviews/2020-07-01-interview-canuch-gamefreak-office-architecture/canuch_GF_-001.webp
-    cover_size:
-    - 1200
-    - 800
   - title: 日本经济新闻 深度特写宝可梦社长石原恒和：从父亲传授围棋到千亿IP帝国舵手，与岩田聪、田尻智的初心原点
     kind: interview
     pub: ''
@@ -3874,6 +3927,26 @@ years:
     cover_size:
     - 187
     - 116
+  - title: Canuch 项目档案：GAME FREAK 东京办公室的空间设计
+    kind: interview
+    pub: ''
+    date: '2020-07-01'
+    url: /developer-interviews/official-archives/interview-canuch-gamefreak-office-architecture/
+    series: Canuch项目档案：
+    cover: /assets/img/interviews/2020-07-01-interview-canuch-gamefreak-office-architecture/canuch_GF_-001.webp
+    cover_size:
+    - 1200
+    - 800
+  - title: 寻找独一无二的宝可梦井盖
+    kind: topic
+    pub: 株式会社ポケモン コーポレートサイト 注目の話題（Topics）
+    date: '2020-08-18'
+    url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-01-pokefuta-manhole-travel/
+    series: 株式会社ポケモンコーポ
+    cover: /assets/img/interviews/2020-08-18-corporate-topic-01-pokefuta-manhole-travel/000.webp
+    cover_size:
+    - 1080
+    - 608
   - title: 千年后的宝可梦
     kind: topic
     pub: 株式会社ポケモン コーポレートサイト 注目の話題（Topics）
@@ -3884,16 +3957,6 @@ years:
     cover_size:
     - 1160
     - 680
-  - title: 游戏融入生活
-    kind: topic
-    pub: 株式会社ポケモン コーポレートサイト 注目の話題（Topics）
-    date: '2020-08-18'
-    url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-03-pokemon-smile-gamification-health/
-    series: 株式会社ポケモンコーポ
-    cover: /assets/img/interviews/2020-08-18-corporate-topic-03-pokemon-smile-gamification-health/000.webp
-    cover_size:
-    - 1080
-    - 607
   - title: 贪吃臭泥，让城市更整洁
     kind: topic
     pub: 株式会社ポケモン コーポレートサイト 注目の話題（Topics）
@@ -3936,12 +3999,12 @@ years:
   - name: 本山敬一
     slug: motoyama-keiichi
     n: 5
+  - name: 小宫智和
+    slug: komiya-tomokazu
+    n: 4
   - name: 中谷芙二子
     slug: nakaya-fujiko
     n: 4
-  - name: 西田敦子
-    slug: nishida-atsuko
-    n: 2
   works:
   - name: 宝可梦集换式卡牌游戏
     icon: /assets/img/works/ball-tcg.png
@@ -3949,16 +4012,16 @@ years:
     color: '#f5b400'
     color2: '#1e3a8a'
     n: 14
+  - name: 宝可梦 剑·盾
+    icon: /assets/img/works/home-sword.png
+    icon2: /assets/img/works/home-shield.png
+    n: 10
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
     n: 9
-  - name: 宝可梦 剑·盾
-    icon: /assets/img/works/home-sword.png
-    icon2: /assets/img/works/home-shield.png
-    n: 8
   - name: Pokémon GO
     icon: /assets/img/works/bulba-home-go-icon.png
     color: '#1e88e5'
@@ -4057,22 +4120,22 @@ years:
     date: '2021-08-13'
     url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-invisi-2021-pokemon-wonder-sound-credits/
     series: invisi官方网站（
+  - title: 编辑的才能是做普通人
+    kind: interview
+    pub: 几乎日刊糸井新闻（Hobonichi）（2021-10-25）
+    date: '2021-10-25'
+    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-hobonichi-2021-kubo/
+    series: 几乎日刊糸井新闻（Ho
+    cover: /assets/img/interviews/2021-10-25-interview-hobonichi-2021-kubo/001.webp
+    cover_size:
+    - 1280
+    - 853
   - title: 访谈来源：株式会社 coton 官方 note 采访濵野峻行，谈《Pokémon WONDER》互动声景系统 sound…
     kind: article
     pub: 株式会社 coton 官方 note
     date: '2021-11-01'
     url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-coton-2021-hamano-pokemon-wonder-soundtope/
     series: 株式会社coton官方
-  - title: 宝可梦卡牌25年开发者访谈
-    kind: interview
-    pub: 宝可梦卡牌 25 周年纪念网站“开发者访谈”（原页无发布日期；Wayback 最…
-    date: '2021-11-05'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-pokemon-card-25th-nagashima/
-    series: 宝可梦卡牌25周年纪念
-    cover: /assets/img/interviews/2021-11-05-interview-pokemon-card-25th-nagashima/001.webp
-    cover_size:
-    - 400
-    - 559
 - year: 2022
   docs: 23
   stream: 0
@@ -4093,48 +4156,48 @@ years:
     icon: /assets/img/works/home-scarlet.png
     icon2: /assets/img/works/home-violet.png
   people:
+  - name: 前泽圭一
+    slug: maezawa-keiichi
+    n: 2
+  - name: 栃木遥
+    slug: tochigi-haruka
+    n: 1
+  - name: 大森滋
+    slug: ohmori-shigeru
+    n: 1
   - name: 津田明子
     slug: jin-tian-ming-zi
     n: 1
-  - name: 富江慎一郎
-    slug: tomie-shinichiro
+  - name: 的场昴树
+    slug: de-chang-ang-shu
     n: 1
-  - name: 杉森建
-    slug: sugimori-ken
-    n: 1
-  - name: 田尻智
-    slug: tajiri-satoshi
-    n: 1
-  - name: 前泽圭一
-    slug: maezawa-keiichi
-    n: 1
-  - name: 石原恒和
-    slug: ishihara-tsunekazu
+  - name: 林祐衣
+    slug: lin-you-yi
     n: 1
   works:
+  - name: 宝可梦传说 阿尔宙斯
+    icon: /assets/img/works/home-legends-arceus.png
+    n: 5
+  - name: 宝可梦 剑·盾
+    icon: /assets/img/works/home-sword.png
+    icon2: /assets/img/works/home-shield.png
+    n: 4
+  - name: 宝可梦 朱·紫
+    icon: /assets/img/works/home-scarlet.png
+    icon2: /assets/img/works/home-violet.png
+    n: 3
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
+    n: 3
+  - name: 宝可梦集换式卡牌游戏
+    icon: /assets/img/works/ball-tcg.png
+    icon2: /assets/img/works/ball-tcg-2.png
+    color: '#f5b400'
+    color2: '#1e3a8a'
     n: 2
-  - name: 宝可梦传说 阿尔宙斯
-    icon: /assets/img/works/home-legends-arceus.png
-    n: 2
-  - name: Pokémon WONDER
-    color: '#1b5e20'
-    color2: '#f9a825'
-    n: 1
-  - name: 宝可梦 钻石·珍珠
-    icon: /assets/img/works/bulba-diamond-icon.png
-    icon2: /assets/img/works/bulba-pearl-icon.png
-    color: '#4f7fc9'
-    color2: '#c98ab6'
-    n: 1
-  - name: 宝可梦不可思议迷宫
-    icon: /assets/img/works/bulba-pmd-time-icon.png
-    color: '#6d4c41'
-    n: 1
   picks:
   - title: 'PTCGIC 专栏 #6：传奇公认插画师对谈——齐藤光辉 × 小宫智和'
     kind: interview
@@ -4162,6 +4225,12 @@ years:
     series: note（渡部恭己/フ
     blurb: 前 Creatures 策划兼编剧渡部恭己（笔名 Futurala）于 2022 年离职后撰写的十七年开发回顾。文中详述初代《宝可乐园Wii》如何在景点各自做完后，于开发后期借…
   pool:
+  - title: 宝可梦公司官方专访 职场成长特别篇：自那时起五年——我们在千亿舞台上的当下坐标（林祐衣 × 髙草真生 × 的场昴树 ×…
+    kind: interview
+    pub: ''
+    date: '2022-04-10'
+    url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-growth/
+    series: 宝可梦公司官方专访职场
   - title: Seafoam Gaming 2022：Spike Chunsoft 富江慎一郎访谈
     kind: interview
     pub: Seafoam Gaming
@@ -4178,12 +4247,35 @@ years:
     cover_size:
     - 1280
     - 759
+  - title: GAME FREAK 官方对谈 设计师篇：超越职能边界，不是为了画“画”，而是为了创造“游戏”（大森滋 × H.T.）
+    kind: interview
+    pub: ''
+    date: '2022-10-15'
+    url: /developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-designer/
+    series: GAMEFREAK官方
   - title: -更新日志
     kind: article
     pub: ''
     date: '2022-05-31'
     url: /sites/%E6%96%87%E6%A1%A3/Updates/
     series: '[站点]-更新日志'
+  - title: Fami通 CEDEC 2022 报道：两款宝可梦作品并行开发的模型与动画制作流程
+    kind: interview
+    pub: ''
+    date: '2022-08-27'
+    url: /%E8%AE%BF%E8%B0%88/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/interview-famitsu-sv-arceus-cedec2022-shader-pipeline/
+    series: Fami通CEDEC2
+    cover: /assets/img/interviews/2022-08-27-interview-famitsu-sv-arceus-cedec2022-shader-pipeline/001.webp
+    cover_size:
+    - 793
+    - 447
+  - title: 宝可梦公司官方专访 新人篇：回顾这一年——在数千亿IP舞台上找寻角色定位与蜕变
+    kind: interview
+    pub: ''
+    date: '2022-03-01'
+    url: /interviews/interview-tpc-recruit-new-generation/
+    series: 宝可梦公司官方专访新人
+    cover: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/001.webp
   - title: 用音乐连接宝可梦世界
     kind: topic
     pub: 株式会社ポケモン コーポレートサイト 注目の話題（Topics）
@@ -4200,39 +4292,6 @@ years:
     date: '2022-10-10'
     url: /%E7%BF%BB%E8%AF%91/%E9%87%87%E8%AE%BF/%E9%87%87%E8%AE%BF-%E5%AE%9D%E5%8F%AF%E6%A2%A6%E4%BC%A0%E8%AF%B4%E9%98%BF%E5%B0%94%E5%AE%99%E6%96%AF-%E6%97%A5%E6%9C%AC%E6%B8%B8%E6%88%8F%E5%A4%A7%E8%B5%8F-%E5%B2%A9%E5%B0%BE%E8%8E%B7%E5%A5%96%E6%84%9F%E8%A8%80/
     series: '[采访]宝可梦传说阿尔'
-  - title: 《宝可梦 剑＆盾》传说宝可梦设定分析篇
-    kind: article
-    pub: 微博头条文章 · 宝可梦友会
-    date: '2022-01-27'
-    url: /%E9%95%BF%E6%96%87%E5%88%86%E6%9E%90/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%8F%8B%E4%BC%9A/swsh-legendary-design-analysis-1/
-    series: 微博头条文章·宝可梦友
-    cover: https://gallery.pokeamice.com/weibo-notes/006SNtUgly1g3th75pqrkj30ku0cq75h.jpg
-    cover_size:
-    - 150
-    - 150
-  - title: 宝可梦公司官方专访 新人篇：回顾这一年——在数千亿IP舞台上找寻角色定位与蜕变
-    kind: interview
-    pub: ''
-    date: '2022-03-01'
-    url: /interviews/interview-tpc-recruit-new-generation/
-    series: 宝可梦公司官方专访新人
-    cover: /assets/img/interviews/2022-03-01-interview-tpc-recruit-new-generation/001.webp
-  - title: 宝可梦公司官方专访 职场成长特别篇：自那时起五年——我们在千亿舞台上的当下坐标（林祐衣 × 髙草真生 × 的场昂树 ×…
-    kind: interview
-    pub: ''
-    date: '2022-04-10'
-    url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-growth/
-    series: 宝可梦公司官方专访职场
-  - title: Fami通 CEDEC 2022 报道：两款宝可梦作品并行开发的模型与动画制作流程
-    kind: interview
-    pub: ''
-    date: '2022-08-27'
-    url: /%E8%AE%BF%E8%B0%88/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/interview-famitsu-sv-arceus-cedec2022-shader-pipeline/
-    series: Fami通CEDEC2
-    cover: /assets/img/interviews/2022-08-27-interview-famitsu-sv-arceus-cedec2022-shader-pipeline/001.webp
-    cover_size:
-    - 793
-    - 447
 - year: 2023
   docs: 25
   stream: 0
@@ -4255,44 +4314,46 @@ years:
     core: false
     icon: /assets/img/works/bulba-pokemon-sleep-icon.png
   people:
-  - name: 深谷卓
-    slug: fukaya-taku
-    n: 3
   - name: 米谷由贵
     slug: yonetani-yuki
+    n: 3
+  - name: 深谷卓
+    slug: fukaya-taku
     n: 3
   - name: 小野寺瞬
     slug: onodera-shun
     n: 3
+  - name: 寺田佑贵
+    slug: si-tian-you-gui
+    n: 2
+  - name: 宇都宫崇人
+    slug: utsunomiya-takato
+    n: 2
   - name: 前泽圭一
     slug: maezawa-keiichi
-    n: 2
-  - name: 岩本翔
-    slug: iwamoto-sho
-    n: 2
-  - name: 增田顺一
-    slug: masuda-junichi
     n: 2
   works:
   - name: 宝可梦 朱·紫
     icon: /assets/img/works/home-scarlet.png
     icon2: /assets/img/works/home-violet.png
-    n: 9
+    n: 10
+  - name: 宝可梦传说 阿尔宙斯
+    icon: /assets/img/works/home-legends-arceus.png
+    n: 8
   - name: 宝可梦 剑·盾
     icon: /assets/img/works/home-sword.png
     icon2: /assets/img/works/home-shield.png
-    n: 7
-  - name: 宝可梦传说 阿尔宙斯
-    icon: /assets/img/works/home-legends-arceus.png
     n: 7
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 5
-  - name: Pokémon Sleep
-    icon: /assets/img/works/bulba-pokemon-sleep-icon.png
+    n: 6
+  - name: Pokémon GO
+    icon: /assets/img/works/bulba-home-go-icon.png
+    color: '#1e88e5'
+    color2: '#ffd54f'
     n: 3
   picks:
   - title: fullfrontal.moe 2023：中野悟史长篇专访——从《宝可梦 太阳＆月亮》到《犬王》与 BUG FILMS
@@ -4321,6 +4382,16 @@ years:
     - 1600
     - 900
   pool:
+  - title: Famitsu 专访《名侦探皮卡丘 归来》：石原恒和×阵内弘之——大叔皮卡丘是“会说人类语言的宝可梦”的终点，兼谈《赤·…
+    kind: interview
+    pub: ファミ通.com
+    date: '2023-10-19'
+    url: /%E8%AE%BF%E8%B0%88/%E4%B8%BB%E5%88%9B%E5%AF%B9%E8%AF%9D/interview-famitsu-detective-pikachu-returns-ishihara-jinnai/
+    series: ファミ通.com
+    cover: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.webp
+    cover_size:
+    - 1280
+    - 853
   - title: Johto Times 专访 Craig Turvey：卡比兽宣传卡征稿比赛的冠军
     kind: interview
     pub: Johto Times（2023-11-16）
@@ -4353,6 +4424,16 @@ years:
     cover_size:
     - 1280
     - 732
+  - title: 《卫报》专访宇都宫崇人：“我们的目标是让宝可梦延续数百年”
+    kind: interview
+    pub: The Guardian
+    date: '2023-11-20'
+    url: /%E9%87%87%E8%AE%BF/%E9%AB%98%E7%AE%A1%E4%B8%93%E8%AE%BF/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E6%9C%B1%E7%B4%AB/%E5%93%81%E7%89%8C%E6%88%98%E7%95%A5/interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/
+    series: TheGuardian
+    cover: /assets/img/interviews/2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/utsunomiya_portrait.webp
+    cover_size:
+    - 1200
+    - 720
   - title: 上乡赖臣 × 山冈梢：株式会社宝可梦中心的现在与今后
     kind: interview
     pub: 株式会社ポケモンセンター 採用公式サイト INTERVIEW 01
@@ -4373,36 +4454,12 @@ years:
     cover_size:
     - 640
     - 150
-  - title: 睡眠×宝可梦的新挑战
-    kind: topic
-    pub: 株式会社ポケモン コーポレートサイト 注目の話題（Topics）
-    date: '2023-09-28'
-    url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-09-pokemon-sleep-science-and-dream/
-    series: 株式会社ポケモンコーポ
-    cover: /assets/img/interviews/2023-09-28-corporate-topic-09-pokemon-sleep-science-and-dream/000.webp
-    cover_size:
-    - 1080
-    - 608
-  - title: 《Pokémon Sleep》开发访谈
+  - title: 宝可梦公司数据应用访谈：以数据开拓未来，建立IT与业务的良好关系（寺田佑贵 × 水口 × 坂上）
     kind: interview
-    pub: Fami通.com（2023-07-21）
-    date: '2023-07-21'
-    url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-2023-pokemon-sleep-team/
-    series: Fami通.com（2
-    cover: /assets/img/interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team/001.webp
-    cover_size:
-    - 353
-    - 720
-  - title: Famitsu 专访《名侦探皮卡丘 归来》：石原恒和×阵内弘之——大叔皮卡丘是“会说人类语言的宝可梦”的终点，兼谈《赤·…
-    kind: interview
-    pub: ファミ通.com
-    date: '2023-10-19'
-    url: /%E8%AE%BF%E8%B0%88/%E4%B8%BB%E5%88%9B%E5%AF%B9%E8%AF%9D/interview-famitsu-detective-pikachu-returns-ishihara-jinnai/
-    series: ファミ通.com
-    cover: /assets/img/interviews/2023-10-19-interview-famitsu-detective-pikachu-returns-ishihara-jinnai/001.webp
-    cover_size:
-    - 1280
-    - 853
+    pub: ''
+    date: '2023-09-10'
+    url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-data/
+    series: 宝可梦公司数据应用访谈
 - year: 2024
   docs: 37
   stream: 0
@@ -4420,30 +4477,33 @@ years:
   people:
   - name: K.I.
     slug: k-i
-    n: 1
+    n: 2
   - name: M.O.
     slug: m-o
-    n: 1
-  - name: K.K.
-    slug: k-k
-    n: 1
+    n: 2
+  - name: K.M.
+    slug: k-m
+    n: 2
   - name: R.N.
     slug: r-n
     n: 1
-  - name: A.T.
-    slug: a-t
+  - name: I.F.
+    slug: i-f
     n: 1
-  - name: R.S.
-    slug: r-s
+  - name: T.M.
+    slug: t-m
     n: 1
   works:
   - name: 宝可梦 朱·紫
     icon: /assets/img/works/home-scarlet.png
     icon2: /assets/img/works/home-violet.png
-    n: 9
+    n: 10
   - name: 宝可梦
     icon: /assets/img/works/classic-placeholder.png
     n: 8
+  - name: 宝可梦传说 阿尔宙斯
+    icon: /assets/img/works/home-legends-arceus.png
+    n: 6
   - name: 宝可梦集换式卡牌游戏
     icon: /assets/img/works/ball-tcg.png
     icon2: /assets/img/works/ball-tcg-2.png
@@ -4455,9 +4515,6 @@ years:
     color: '#1e88e5'
     color2: '#ffd54f'
     n: 5
-  - name: 宝可梦传说 阿尔宙斯
-    icon: /assets/img/works/home-legends-arceus.png
-    n: 4
   picks:
   - title: 宝可梦中心的海外拓展：台北与新加坡
     kind: interview
@@ -4515,6 +4572,12 @@ years:
     cover_size:
     - 1280
     - 720
+  - title: GAME FREAK 官方对谈 程序员篇：创造“崭新玩法”永无止境——程序员是其真正的原动力（T.T. × M.O.）
+    kind: interview
+    pub: ''
+    date: '2024-02-13'
+    url: /developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-programmer/
+    series: GAMEFREAK官方
   - title: 拨云见日 从百代市到水脉图书馆
     kind: article
     pub: ''
@@ -4557,12 +4620,6 @@ years:
     date: '2024-12-24'
     url: /tech/ptcg/%E6%8A%80%E8%83%BD%E6%9C%BA-%E5%8D%A1%E5%9B%BE%E4%B8%8B%E8%BD%BD-%E6%9F%A5%E8%AF%A2%E6%97%B6%E9%97%B4-Download-%26-Inqury/
     series: '[技能机]卡图下载查询'
-  - title: 2025 新年快乐
-    kind: article
-    pub: ''
-    date: '2024-12-30'
-    url: /%E5%85%AC%E5%91%8A/sites/%E7%AB%99%E7%82%B9-2025-%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90/
-    series: '[站点]2025新年快'
 - year: 2025
   docs: 32
   stream: 0
@@ -4592,17 +4649,17 @@ years:
   - name: 大森滋
     slug: ohmori-shigeru
     n: 1
-  - name: James Turner
-    slug: james-turner
-    n: 1
   - name: 一之濑刚
     slug: ichinose-go
+    n: 1
+  - name: James Turner
+    slug: james-turner
     n: 1
   - name: 藤原ヒロシ
     slug: fujiwara-hiroshi
     n: 1
-  - name: 皆川壮一郎
-    slug: minagawa-soichiro
+  - name: 鹿瀬島英介
+    slug: lu-lai-dao-ying-jie
     n: 1
   works:
   - name: 宝可梦集换式卡牌游戏
@@ -4626,8 +4683,9 @@ years:
     color: '#1e88e5'
     color2: '#ffd54f'
     n: 4
-  - name: 宝可梦中心
-    icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
+  - name: 宝可梦 X·Y
+    icon: /assets/img/works/home-x.png
+    icon2: /assets/img/works/home-y.png
     n: 2
   picks:
   - title: 黑色皮卡丘的诞生
@@ -4757,6 +4815,9 @@ years:
   - name: 星野正昭
     slug: hoshino-masaaki
     n: 6
+  - name: 大野達也
+    slug: ono-tatsuya
+    n: 4
   - name: 增田顺一
     slug: masuda-junichi
     n: 3
@@ -4766,11 +4827,8 @@ years:
   - name: 宗像快
     slug: munakata-kai
     n: 3
-  - name: Alfredo Spadafina
-    slug: alfredo-spadafina
-    n: 3
-  - name: 前泽圭一
-    slug: maezawa-keiichi
+  - name: 赤木达也
+    slug: chi-mu-da-ye-2
     n: 3
   works:
   - name: 宝可梦 红·绿
@@ -4778,7 +4836,10 @@ years:
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
-    n: 14
+    n: 15
+  - name: Pokémon LEGENDS Z-A
+    icon: /assets/img/works/home-legends-z-a.png
+    n: 11
   - name: 宝可乐园 关东
     color: '#2e7d32'
     color2: '#fbc02d'
@@ -4788,9 +4849,6 @@ years:
     icon2: /assets/img/works/ball-tcg-2.png
     color: '#f5b400'
     color2: '#1e3a8a'
-    n: 9
-  - name: Pokémon LEGENDS Z-A
-    icon: /assets/img/works/home-legends-z-a.png
     n: 9
   - name: 宝可梦 金·银
     icon: /assets/img/works/bulba-gold-vc-icon.png
