@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【创作】2016年计算机与宝可梦
 translation_available: true
-translation_status: openai-machine-translated
-summary: 一篇用开关的0与1解释计算机原理的随笔，也谈到像素画、程序和音乐数据如何让游戏运行并打动人心。
-description: 一篇用开关的0与1解释计算机原理的随笔，也谈到像素画、程序和音乐数据如何让游戏运行并打动人心。
+translation_status: proofread
+summary: 增田顺一用皮卡丘灯的开关与0、1组合浅显解释计算机原理，并展示宝可梦十六进制音乐数据，感叹海量0和1竟能驱动游戏、打动人心。
+description: 增田顺一用皮卡丘灯的开关与0、1组合浅显解释计算机原理，并展示宝可梦十六进制音乐数据，感叹海量0和1竟能驱动游戏、打动人心。
 search: true
 source:
   title: 増田順一 公式ブログ · コンピュータ
@@ -82,10 +82,10 @@ ON     ON
 
 
 比如</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">010011011011这种</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像010011011011这样的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">开关组合</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就是“发出声音！”</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这样的命令</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就会是“发出声音！”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">之类的指令</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -94,39 +94,39 @@ ON     ON
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">通过处理</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">数量多得不得了的ON和OFF组合</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">计算机就这样运行起来了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">数量极其庞大的ON和OFF组合</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">计算机就这样运转起来了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">许多简单的东西</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">许许多多的简单汇聚起来</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">便能完成复杂的事情</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">像素画也是由这些</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">ON和OFF组合而成的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">数据当然是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">数据自不必说</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">程序也是由这些</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">ON和OFF组合而成的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3070457/002-9bd1003207.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3070457/002-9bd1003207.webp" alt="" loading="lazy" width="358" height="638"></a></figure>
 
-（宝可梦音乐的数据（十六进制））</div>
+（宝可梦音乐数据（十六进制））</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">由人类构想出的计算机</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">人类构想出的计算机</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">凭借数量庞大的0和1</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让游戏运行起来</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">并打动人心</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让游戏运转起来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">甚至能打动人心</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总觉得真的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">很不可思议呢！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总觉得真是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不可思议呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016横滨宝可梦中心签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田在横滨宝可梦中心举办签名会，与近350位玩家见面合影，分享现场的可达鸭作品与开发热情。
-description: 增田在横滨宝可梦中心举办签名会，与近350位玩家见面合影，分享现场的可达鸭作品与开发热情。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心横滨举办签名会，展示工作人员制作的可达鸭与GAME FREAK主题手工作品，与近350位到场玩家合影交流，并收获了满满的开发动力。
+description: 增田顺一在宝可梦中心横滨举办签名会，展示工作人员制作的可达鸭与GAME FREAK主题手工作品，与近350位到场玩家合影交流，并收获了满满的开发动力。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターヨコハマ
@@ -38,19 +38,22 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心横滨
+  events:
+  - 宝可梦中心横滨签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">举办了增田的签名会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">“增田的可达鸭”也已配信</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">现场赠送了“增田的可达鸭”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还有可达鸭玩偶</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这是一场到处都是可达鸭的签名会！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是一场满眼都是可达鸭的签名会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">首先</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">先去休息室！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来到休息室！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2838565/001-600bc82e47.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2838565/001-600bc82e47.webp" alt="" loading="lazy" width="614" height="618"></a></figure>
 
@@ -60,12 +63,12 @@ entities:
 
 宝可梦中心横滨的
 工作人员们
-制作的各种作品！！
+亲手制作的众多作品！！
 
 <br>
 
 
-质量也太高了（笑）
+水准也太高了（笑）
 太厉害了！！
 
 <br>
@@ -92,8 +95,8 @@ entities:
 
 
 
-        坐垫
-正面和背面都很厉害！！
+        这个抱枕
+正反两面都超厉害！！
 
 <br>
 
@@ -108,7 +111,7 @@ entities:
 
 宝可梦中心的
 哥哥和姐姐中间
-还有可达鸭和增田！！
+是可达鸭和增田！！
 
 <br>
 
@@ -132,7 +135,7 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">对 GAME FREAK 了解得相当多（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对 GAME FREAK 了解得相当深（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -242,15 +245,15 @@ entities:
 
 
 竟然有
-将近350位朋友
-聚集到了横滨！
+近350位朋友
+齐聚横滨！
 
 <br>
 
 
-这么多人愿意前来
-真的
-让我非常开心！
+有这么多朋友
+专程赶来
+我真的非常开心！
 
 <br>
 
@@ -283,7 +286,7 @@ entities:
 
 
 
-                （没有签名会进行中的照片……）
+                （没拍到签名会进行中的照片……）
 <br>
 
 
@@ -296,8 +299,8 @@ entities:
 <br>
 
 
-在这里举办了签名会！
-横滨店内还进行了视频转播！
+就在这里举办了签名会！
+横滨店内还同步进行了影像转播！
 
 <br>
 
@@ -315,36 +318,10 @@ entities:
 
 
 一边签名
-一边看着大家的脸
-和大家聊天
+一边看着大家
+和大家聊着天
 
-                还一起拍了照片……
-
-<br>
-
-
-
-<br>
-
-
-
-<br>
-
-
-能够让大家玩到我们制作的作品
-这种幸福感
-真的非常感谢大家。
-
-<br>
-
-
-
-<br>
-
-
-“要努力开发啊！”
-这样的力量
-越来越涌出来了！
+                还一起拍了照……
 
 <br>
 
@@ -357,6 +334,20 @@ entities:
 <br>
 
 
+能让大家玩到我们亲手制作的作品
+这份幸福
+真的让我满怀感激。
+
+<br>
+
+
+
+<br>
+
+
+“要更努力做开发啊！”
+这股干劲
+越发源源不断地涌了出来！
 
 <br>
 
@@ -369,10 +360,22 @@ entities:
 <br>
 
 
-虽然没能抽中
-但还是来观看签名会的
-大家也谢谢你们！！
-感激！！
+
+<br>
+
+
+
+<br>
+
+
+
+<br>
+
+
+虽然没能抽中资格
+但还是来到现场看签名会的
+大家，也谢谢你们！！
+万分感谢！！
 
 <br>
 
@@ -390,9 +393,9 @@ entities:
 
 
 
-宝可梦中心横滨的
-工作人员们也要感谢！！
-承蒙大家照顾了！
+也要感谢宝可梦中心横滨的
+各位工作人员！！
+多谢大家的关照！
 
 <br>
 
@@ -401,21 +404,21 @@ entities:
 <br>
 
 
-送来信件和礼物的朋友们
+送来信件和伴手礼的朋友们
 也谢谢你们！！
-我都有好好读过哦！
+信我都好好读过了哦！
 
-            我会吃掉的哦！
-
-<br>
-
-
+            吃的我也会好好享用的哦！
 
 <br>
 
 
 
-            下回再见！
+<br>
+
+
+
+            Ciao！
 
 <br>
 

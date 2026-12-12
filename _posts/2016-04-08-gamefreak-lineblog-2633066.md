@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年经典乐队音乐随笔
+title: 【创作】2016年Ultravox音乐随笔
 date: '2016-04-08'
 permalink: /gamefreak-director/lineblog-2633066/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2633066
-gf_entry_title: 【创作】2016年经典乐队音乐随笔
+gf_entry_title: 【创作】2016年Ultravox音乐随笔
 gf_original_title: 音楽（I love ...）
 gf_archive: 2016-04
 gf_categories:
 - Music
 gf_source_tags: []
-gf_translation_title: 【创作】2016年经典乐队音乐随笔
+gf_translation_title: 【创作】2016年Ultravox音乐随笔
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一回忆Ultravox带给自己的音乐影响，分享喜爱的作品、独特音色，以及青春时代模仿乐队造型的趣事。
-description: 增田顺一回忆Ultravox带给自己的音乐影响，分享喜爱的作品、独特音色，以及青春时代模仿乐队造型的趣事。
+translation_status: proofread
+summary: 增田顺一畅谈Ultravox带给自己的音乐影响，分享喜爱的作品、独特音色，以及《宝可梦 X·Y》法国发售前夜派对和高中时期模仿乐队穿搭的趣事。
+description: 增田顺一畅谈Ultravox带给自己的音乐影响，分享喜爱的作品、独特音色，以及《宝可梦 X·Y》法国发售前夜派对和高中时期模仿乐队穿搭的趣事。
 search: true
 source:
   title: 増田順一 公式ブログ · 音楽（I love ...）
@@ -35,29 +35,32 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 X·Y
   organizations:
   - Game Freak
   - LINE BLOG
+  - Ultravox
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">Ultravox</div>
-乐队 Ultravox
+英国乐队Ultravox
 
 <br>
-<div class="gf-lineblog-line gf-lineblog-line--center">究竟受到了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">他们音乐多大的影响呢。</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我究竟受到过</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">他们音乐多深的影响呢。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没有什么音乐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能像他们的音乐一样帅气。</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">再没有比他们的音乐</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">更帅气的作品了。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">直到现在</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">仍然会被打动</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">时至今日</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">依然会令我心潮澎湃、</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">心动不已。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -75,37 +78,37 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">除了歌词的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">精彩之处</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">出彩之处，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">合成器所具有的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">独特音色也令我着迷</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">合成器所拥有的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">独特音色也让我深深着迷。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Ultravox</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">创造出的每一种音色</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">打造的音色，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">每一个细节</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都能感受到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">非同寻常的用心</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每一种</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都能让人感受到</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非同寻常的考究。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Ultravox</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">对我来说是非常重要的存在</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对我来说是至关重要的存在。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正因如此</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也想介绍给</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正因如此，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我也非常想介绍给</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请看看这些！！
+<div class="gf-lineblog-line gf-lineblog-line--center">请欣赏这些作品！！
     <br>
 
 <br></div>
@@ -142,7 +145,7 @@ The Thin Wall
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Hymn
     <br>
-（大家都变老了！最近的现场演出）
+（大家都上了年纪呢！这是最近的现场演出）
     <br>
 
 <br>
@@ -152,9 +155,9 @@ The Thin Wall
 <br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">跨越30年的时光</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">于2012年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">发行了专辑
+<div class="gf-lineblog-line gf-lineblog-line--center">跨越30年时光，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在2012年</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">推出了新专辑
     <br>
 
 <br>
@@ -171,12 +174,12 @@ The Thin Wall
 <br>
 
 <br>
-听到的瞬间</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我全身都起了鸡皮疙瘩</div>
+听到的瞬间，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">浑身都起了鸡皮疙瘩。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">毫无疑问</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这就是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">毫无疑问，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这正是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Ultravox！
     <br>
 
@@ -185,13 +188,13 @@ The Thin Wall
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">即使时光流逝
+<div class="gf-lineblog-line gf-lineblog-line--center">纵然时光流逝，
     <br>
-仍然彰显自己的特色
+依然鲜明地展现自身特色，
     <br>
-不改变，也不变</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这件事</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的非常了不起</div>
+坚持不改、始终不变</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这件事，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真的非常了不起。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -199,17 +202,17 @@ The Thin Wall
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 顺带一提……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦X·Y
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 X·Y》
     <br>
-发售前夜庆祝派对
+发售前夜派对
     <br>
-是在法国举办的
+是在法国举办的，
     <br>
-当时
+这首
     <br>
-Brilliant
+《Brilliant》
     <br>
-就是在会场播放的！
+当时我可是请人在会场播放了哦！
     <br>
 
 <br>
@@ -219,7 +222,7 @@ Brilliant
 <br>
 Ultravox
     <br>
-太棒了！！
+最棒了！！
     <br>
 
 <br>
@@ -234,14 +237,14 @@ Ultravox
 
 <br>
 （附赠）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田 高中生的时候</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还模仿过他们的穿着</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">穿着白色的宽裤子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还系了三条腰带（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我上高中的时候，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还曾模仿他们的打扮，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">穿着宽松的白色长裤，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">腰上系三条皮带呢（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想进一步了解Ultravox的
+<div class="gf-lineblog-line gf-lineblog-line--center">想进一步了解Ultravox的朋友，
     <br>
 请看这里！
     <br>
@@ -253,9 +256,9 @@ Ultravox
     <br>
 MIDI数据
     <br>
-竟然免费提供着！
+居然免费开放下载！
     <br>
-好惊讶！
+太让人惊讶了！
     <br>
 
 <br>

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年创作中的感觉
+title: 【创作】2016年创作品味（下篇）
 date: '2016-04-19'
 permalink: /gamefreak-director/lineblog-2895101/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2895101
-gf_entry_title: 【创作】2016年创作中的感觉
+gf_entry_title: 【创作】2016年创作品味（下篇）
 gf_original_title: センス（後半）
 gf_archive: 2016-04
 gf_categories:
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【创作】2016年创作中的感觉
+gf_translation_title: 【创作】2016年创作品味（下篇）
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一继续聊创作中的感觉：不只要会制作，还要懂得如何安排与运用，并通过观察、模仿和实践不断磨炼审美。
-description: 增田顺一继续聊创作中的感觉：不只要会制作，还要懂得如何安排与运用，并通过观察、模仿和实践不断磨炼审美。
+translation_status: proofread
+summary: 增田顺一继续畅谈创作中的品味：不仅要懂得如何制作，更要懂得如何运用与布局，并主张通过观察一流作品、思考、模仿与应用来不断磨炼审美。
+description: 增田顺一继续畅谈创作中的品味：不仅要懂得如何制作，更要懂得如何运用与布局，并主张通过观察一流作品、思考、模仿与应用来不断磨炼审美。
 search: true
 source:
   title: 増田順一 公式ブログ · センス（後半）
@@ -41,16 +41,13 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作的感觉固然必要
+<div class="gf-lineblog-line gf-lineblog-line--center">制作东西的品味固然必要
 
-但要在哪里、如何使用？
+但在哪里、怎样去运用？
 
-如何配置？
+该如何布局？
 
-这样的感觉也很重要
-
-<br>
-
+这方面的品味同样重要
 
 <br>
 
@@ -60,7 +57,10 @@ entities:
 
 <br>
 
-关于感觉这件事
+
+<br>
+
+关于品味这个话题
 
 再多聊一点！
 <br>
@@ -74,7 +74,7 @@ entities:
 
 <br>
 
-用画来举个例子……
+用绘画来举个例子……
 
 
 <br>
@@ -84,9 +84,9 @@ entities:
 <br>
 
 
-皮卡丘和花！
+“想画皮卡丘和花！”
 
-假设我们想画这样的画
+我们先这样假设
 
 <br>
 
@@ -99,7 +99,7 @@ entities:
 <br>
 
 
-哪种花？当然也很重要……
+要画哪种花？这当然也很重要……
 
 
 <br>
@@ -120,9 +120,9 @@ entities:
 <br>
 
 
-花要怎么使用？
+花要怎么运用？
 
-这种感觉
+这种品味
 
 很重要
 
@@ -135,19 +135,19 @@ entities:
 <br>
 
 
-花
+这朵花
 
 是让它开在地面上？
 
-还是让它拿在手里？
+还是让皮卡丘拿在手里？
 
-要怎么拿？
+具体要怎么拿？
 
 还是做成耳饰？
 
-要怎么戴在耳朵上？
+要怎么别在耳朵上？
 
-或者试着叼在嘴里？
+或者试着让它叼在嘴里？
 <br>
 
 
@@ -157,7 +157,7 @@ entities:
 <br>
 
 
-怎么样？
+大家觉得怎么样？
 
 <br>
 
@@ -171,7 +171,7 @@ entities:
 <br>
 
 
-意外地很考验感觉吧？
+意外地很考验品味吧？
 
 <br>
 
@@ -189,41 +189,31 @@ entities:
 <br>
 
 
-天生的
+与生俱来的
 
-感觉或许也有
+品味或许确实存在
 
-不过增田认为，感觉是可以磨炼的
-
-<br>
-
+不过增田认为，品味是可以后天磨炼的
 
 <br>
 
 
 <br>
 
-像用香气锻炼鼻子一样
-
-像通过食物锻炼味觉一样
-
-像分辨声音、锻炼耳朵一样
-
-
-
-像磨炼时尚品味一样
-
-磨炼自己的感觉
 
 <br>
 
+就像用香气锻炼嗅觉一样
+
+就像品尝美食锻炼味觉一样
+
+就像分辨声音锻炼听觉一样
 
 
-<br>
 
+也像磨炼时尚品味
 
-
-
+一样去打磨它
 
 <br>
 
@@ -232,7 +222,17 @@ entities:
 <br>
 
 
-考虑制作东西所需要的东西
+
+
+
+<br>
+
+
+
+<br>
+
+
+思考创作所需要的要素
 
 
 <br>
@@ -242,13 +242,13 @@ entities:
 
 仔细观察事物
 
-看看一流的东西
+多看一流的作品
 
-思考一番
+试着思考
 
 试着模仿
 
-试着发挥创意
+试着构思创意
 
 试着灵活运用
 
@@ -266,7 +266,7 @@ entities:
 <br>
 
 
-感觉
+品味
 
 <br>
 
@@ -280,7 +280,7 @@ entities:
 <br>
 
 
-这是一种非常
+那是一种非常
 
 不可思议的东西
 
@@ -293,32 +293,24 @@ entities:
 <br>
 
 
-这种感觉
-
-为了让它
+为了让这份品味
 
 闪闪发光
 
-每天
+我们每天
 
-都来磨炼它吧！
-
-
-<br>
-
+都一起来磨炼它吧！
 
 
 <br>
 
 
 
-下回再见啦！
-
 <br>
 
 
-<br>
 
+Ciao！
 
 <br>
 
@@ -329,15 +321,21 @@ entities:
 <br>
 
 
-（附带内容）
+<br>
 
-把已经确定的植物
 
-放在哪里、如何
-配置才是最好的？
-无论做什么工作
+<br>
 
-这种感觉都能派上用场
+
+（附记）
+
+将选定的植物
+
+摆放在哪里、怎样
+布置才是最好的？
+无论从事什么工作
+
+我觉得这种品味都能派上用场
 
 <br>
 

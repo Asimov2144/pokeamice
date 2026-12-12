@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】世界各地的斑马线
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录美国、加拿大、法国等地的横道线样式，也感叹规则如何塑造城市风景与人群。
-description: 记录美国、加拿大、法国等地的横道线样式，也感叹规则如何塑造城市风景与人群。
+translation_status: proofread
+summary: 增田顺一整理了从旧照片中发现的美国、加拿大、法国、德国、西班牙、英国与日本各地人行横道样式，感叹每一种设计背后都有缘由。
+description: 增田顺一整理了从旧照片中发现的美国、加拿大、法国、德国、西班牙、英国与日本各地人行横道样式，感叹每一种设计背后都有缘由。
 search: true
 source:
   title: 増田順一 公式ブログ · ヨコシマ
@@ -43,9 +43,9 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我在</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">查找以前的照片时……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不知怎么就对斑马线产生了兴趣……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">翻看</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以前的照片时……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">莫名在意起斑马线来……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">于是整理了一下（笑）</div>
@@ -54,7 +54,7 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">先从美国开始……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">先来看看美国……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">梯子型和直线型！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -62,7 +62,7 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不知为什么……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不知为何……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">西雅图是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">两条线！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -105,7 +105,7 @@ entities:
 <br>
 
 
-基本上都是横纹型！
+基本上都是横条纹型！
 
 <br>
 
@@ -114,7 +114,7 @@ entities:
 <br>
 
 
-但是……
+不过……
 
 <br>
 
@@ -130,8 +130,8 @@ entities:
 
 
             有些地方
-在石板路上
-画着横纹……太厉害了！
+甚至在石板路上
+画着横条纹……太厉害了！
 
 
 <br>
@@ -163,7 +163,7 @@ entities:
 <br>
 
 
-两边都是虚线型！
+两国都是虚线型！
 
 <br>
 
@@ -196,12 +196,12 @@ entities:
 <br>
 
 
-虚线型和文字标识！！
+虚线型以及文字提示！！
 
 <br>
 
 
-总觉得很不可思议……
+总觉得很奇妙……
 
 <br>
 
@@ -232,7 +232,7 @@ entities:
 <br>
 
 
-简洁的横纹！
+简洁的横条纹！
 
 <br>
 
@@ -241,8 +241,8 @@ entities:
 <br>
 
 
-我记得以前是梯子型的，
-难道这是最近的主流？
+印象中以前是梯子型的，
+这种难道是现在的主流吗？
 
 <br>
 
@@ -259,8 +259,9 @@ entities:
 <br>
 
 
-日本的横纹要说起来……
-还有这处在全世界都很有名的！
+啊，对了
+说起日本的横条纹斑马线……
+还有闻名世界的这里！
 
 <br>
 
@@ -270,8 +271,8 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3205071/009-02470c07fe.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3205071/009-02470c07fe.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
 
-涩谷十字路口……
-人也太多了吧！
+涩谷全向十字路口……
+这人数……简直不得了！
 
 <br>
 
@@ -288,10 +289,10 @@ entities:
 <br>
 
 
-所有照片
-并不是专门以
-人行横道为主拍摄的，
-只是刚好拍进去了……
+这些照片
+其实都不是特意以
+人行横道为主角拍的，
+只是碰巧一起拍了进去……
 
 <br>
 
@@ -309,8 +310,8 @@ entities:
 
 
 人行横道……
-是有原因的，
-才会变成那个形状……
+每一种都是有缘由的，
+才会做成那副模样……
 
 <br>
 
@@ -319,17 +320,13 @@ entities:
 <br>
 
 
-某个人决定的东西
-就这样被制作出来！
+由某个人定下的样式
+就这样被制作了出来！
 
 <br>
 
 
-总觉得真的很不可思议呢！
-
-<br>
-
-
+总觉得非常奇妙呢！
 
 <br>
 
@@ -338,7 +335,11 @@ entities:
 <br>
 
 
-下回再见啦！</div>
+
+<br>
+
+
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

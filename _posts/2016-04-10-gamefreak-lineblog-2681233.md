@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016日本食与明日叶啤酒
+title: 【日记】2016年日料与明日叶啤酒
 date: '2016-04-10'
 permalink: /gamefreak-director/lineblog-2681233/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2681233
-gf_entry_title: 【日记】2016日本食与明日叶啤酒
+gf_entry_title: 【日记】2016年日料与明日叶啤酒
 gf_original_title: 日本食（Japanese food）
 gf_archive: 2016-04
 gf_categories:
 - 食べもの飲みもの
 gf_source_tags: []
-gf_translation_title: 【日记】2016日本食与明日叶啤酒
+gf_translation_title: 【日记】2016年日料与明日叶啤酒
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录日本海鲜与八丈岛辣椒酱油，还尝试用威士忌调制明日叶啤酒，分享美食与意外发现。
-description: 记录日本海鲜与八丈岛辣椒酱油，还尝试用威士忌调制明日叶啤酒，分享美食与意外发现。
+translation_status: proofread
+summary: 增田顺一分享精致日料与八丈岛辣椒酱油的美味，并采纳专业人士的建议，尝试用威士忌调制出更加浓郁的明日叶啤酒。
+description: 增田顺一分享精致日料与八丈岛辣椒酱油的美味，并采纳专业人士的建议，尝试用威士忌调制出更加浓郁的明日叶啤酒。
 search: true
 source:
   title: 増田順一 公式ブログ · 日本食（Japanese food）
@@ -48,7 +48,7 @@ entities:
 <br>
 
 
-大家知道这是什么吗？
+大家知道这些是什么吗？
 
 <br>
 
@@ -60,7 +60,7 @@ entities:
 <br>
 
 
-从左上开始往右
+从左上角往右依次是：
 
 <br>
 
@@ -72,14 +72,14 @@ entities:
 <br>
 
 
-下面一排从左边开始
+下一排从左往右是：
 
 <br>
 
 
-北海道斑节虾
+北海道条纹虾
 明石章鱼
-还有紫萁嫩芽！
+还有荚果蕨嫩芽！
 
 <br>
 
@@ -92,7 +92,7 @@ entities:
 
 
 哎呀——
-每一样都好好吃！
+每一样都超美味！
 
 <br>
 
@@ -107,9 +107,8 @@ entities:
 <br>
 
 
-        不管怎么说，
-    
-和日本酒的搭配简直绝佳！
+要说最棒的还是，
+跟日本酒简直是绝配！
 
 <br>
 
@@ -124,8 +123,8 @@ entities:
 <br>
 
 
-然后
-我又发现了一个东西！
+另外，
+我还有一个新发现！
 
 <br>
 
@@ -143,7 +142,7 @@ entities:
 八丈岛的
 岛椒酱油……
 不管蘸什么都超级好吃！
-八丈岛的辣椒酱油！
+就是八丈岛特产的辣椒酱油！
 
 <br>
 
@@ -159,8 +158,8 @@ entities:
 
 这也太
 好吃了！
-配海苔也好，生鱼片也好，
-配紫萁嫩芽也好！太合适了！
+配海苔、配刺身、
+配荚果蕨嫩芽都超搭！太搭了！
 
 <br>
 
@@ -193,7 +192,7 @@ entities:
 前几天
 有位专业人士看了
 我写明日叶啤酒的博客后，
-给了我一些建议！！
+专门给了我一条建议！！
 
 <br>
 
@@ -205,9 +204,9 @@ entities:
 <br>
 
 
-据说！
+居然说！
 用威士忌之类的酒
-把明日叶粉末溶开会比较好！
+来溶解明日叶粉会比较好！
 
 <br>
 
@@ -223,8 +222,9 @@ entities:
 
 
 那当然
-得试试看吧！
-毕竟我是增田会长嘛（笑）
+非试不可啦！
+毕竟我增田
+可是会长嘛（笑）
 
 <br>
 
@@ -239,12 +239,12 @@ entities:
 <br>
 
 
-            往这个里面……
+往这个里面……
 
 <br>
 
 
-混进去试试看！
+加进去拌一拌！
 
 <br>
 
@@ -263,8 +263,8 @@ entities:
 <br>
 
 
-哇——！
-浓浓的明日叶调好了！
+哇哦——！
+浓浓的明日叶调好啦！
 
 <br>
 
@@ -272,7 +272,7 @@ entities:
 <br>
 
 
-我来试着倒点啤酒进去！
+这就倒点啤酒进去试试！
 
 <br>
 
@@ -286,8 +286,8 @@ entities:
 
 
 泡沫虽然
-有一定程度，
-但看起来应该没问题！
+起了不少，
+不过看起来没问题！
 
 <br>
 
@@ -299,10 +299,10 @@ entities:
 <br>
 
 
-这是加入威士忌的啤酒，
-明日叶和酒精
-都感觉很浓，
-完成！
+虽然成了加威士忌的啤酒，
+不过明日叶风味和酒精度
+都很浓郁，
+大功告成！
 
 <br>
 
@@ -317,8 +317,8 @@ entities:
 <br>
 
 
-这也太
-浓郁好喝了！！！
+这味道
+又浓又好喝啊！！！
 
 <br>
 
@@ -331,9 +331,9 @@ entities:
 
 
 
-        多亏别人教了我，
-    又能
-    进一步进化了！！！
+多亏了高人指点，
+又往前
+进化了一步！！！
 
 <br>
 
@@ -344,9 +344,9 @@ entities:
 <br>
 
 
-能有这样的
-连接，
-真的很感谢！！
+像这样的
+交流与羁绊，
+真的非常感激！！
 
 <br>
 
@@ -358,12 +358,12 @@ entities:
 <br>
 
 
-        感觉真是特别棒～！
+总觉得状态特别棒！
 
 <br>
 
 
-好吃！！！
+太好喝了！！！
 
 <br>
 
@@ -375,7 +375,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

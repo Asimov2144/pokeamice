@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年GAME FREAK27周年
+title: 【日记】2016年GAME FREAK 27周年
 date: '2016-04-26'
 permalink: /gamefreak-director/lineblog-3017733/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3017733
-gf_entry_title: 【日记】2016年GAME FREAK27周年
+gf_entry_title: 【日记】2016年GAME FREAK 27周年
 gf_original_title: ゲームフリーク
 gf_archive: 2016-04
 gf_categories:
 - 記念日
 gf_source_tags: []
-gf_translation_title: 【日记】2016年GAME FREAK27周年
+gf_translation_title: 【日记】2016年GAME FREAK 27周年
 translation_available: true
-translation_status: openai-machine-translated
-summary: GAME FREAK迎来创立27周年，增田顺一回顾团队一步步制作游戏的历程，并感谢全世界玩家一直以来的支持。
-description: GAME FREAK迎来创立27周年，增田顺一回顾团队一步步制作游戏的历程，并感谢全世界玩家一直以来的支持。
+translation_status: proofread
+summary: GAME FREAK迎来创立27周年，增田顺一回顾团队踏实真诚地制作游戏的历程，并感谢全世界玩家一直以来的支持。
+description: GAME FREAK迎来创立27周年，增田顺一回顾团队踏实真诚地制作游戏的历程，并感谢全世界玩家一直以来的支持。
 search: true
 source:
   title: 増田順一 公式ブログ · ゲームフリーク
@@ -41,10 +41,10 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">1989年</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">1989年（平成元年）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">4月26日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（株）GAME FREAK</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正式成立了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">株式会社GAME FREAK</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">诞生了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -66,39 +66,39 @@ GAME FREAK 27周年！
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">从那以后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">27年了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">时间过得真快啊（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">转眼就过去了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">已经27年了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">过得真快呢（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">转眼之间！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不过</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一步一个脚印</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家认真地</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作着游戏</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家一步一个脚印</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直怀着真诚之心</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">制作游戏走到了今天</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">思考创意也好</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">构思宝可梦也好</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作画面也好</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">构思创意也好</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">设计宝可梦也好</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">制作美术画面也好</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">制作音乐和数据也好</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当然还有程序</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">当然还有编写程序</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">无论哪一项</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">都很不容易……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">但是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能够这样</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把游戏带给全世界的大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能够让大家玩到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就是最幸福的事了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">能像这样</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把游戏带给全世界的各位</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让大家游玩</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">比什么都令人幸福！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -122,8 +122,8 @@ GAME FREAK 27周年！
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（株）GAME FREAK</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开发本部部长兼董事</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">株式会社GAME FREAK</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">董事兼开发本部长</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">增田顺一</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>

@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年宝可梦聚餐
 translation_available: true
-translation_status: openai-machine-translated
-summary: 多年未能凑到一起的伙伴终于共进晚餐，畅聊宝可梦与卡牌游戏，留下欢乐又温暖的时光。
-description: 多年未能凑到一起的伙伴终于共进晚餐，畅聊宝可梦与卡牌游戏，留下欢乐又温暖的时光。
+translation_status: proofread
+summary: 增田顺一与宝可梦活动熟面孔主持人Kento、爱美及Creatures的制作团队首次聚餐，畅聊宝可梦电子游戏与卡牌游戏，度过了欢乐又温暖的时光。
+description: 增田顺一与宝可梦活动熟面孔主持人Kento、爱美及Creatures的制作团队首次聚餐，畅聊宝可梦电子游戏与卡牌游戏，度过了欢乐又温暖的时光。
 search: true
 source:
   title: 増田順一 公式ブログ · 素敵な二人
@@ -35,35 +35,42 @@ source:
 entities:
   people:
   - 增田顺一
+  - Kento
+  - 爱美
+  - 北野祐司
+  - 长岛敦
+  works:
+  - 宝可梦集换式卡牌游戏
   organizations:
   - Game Freak
   - LINE BLOG
+  - Creatures
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">活动上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">已经见过好多次了……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在活动现场</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">已经见过好多次面了……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不过……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都没能碰上合适的时机</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不知不觉已经过去好几年了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">凑不上合适的时机，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一转眼都已经过去好几年了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天终于第一次一起吃饭！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天终于首次一起聚餐！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">终于</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">聊了好多好多</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">话题！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总算</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">畅快地聊了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">好多好多！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2722533/001-6e354694fa.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2722533/001-6e354694fa.webp" alt="" loading="lazy" width="998" height="793"></a></figure>
 
@@ -71,25 +78,20 @@ entities:
 <br>
 
 
-所以
-宝可梦活动的
+没错，
+就是宝可梦活动上的
 
 
 <br>
 
 
-熟面孔主持人
+熟面孔主持人——
 
 
 <br>
 
 
-肯特和爱美！
-
-
-<br>
-
-
+Kento和爱美！
 
 
 <br>
@@ -110,10 +112,15 @@ entities:
 <br>
 
 
-他们两位都对宝可梦充满热爱！
-卡牌游戏和电子游戏也都
-知识丰富，
-真是非常棒的人！！
+
+
+<br>
+
+
+他们两位对宝可梦都充满热爱！
+不管是卡牌游戏还是电子游戏，
+都见识渊博，
+真是非常棒的两位！！
 
 <br>
 
@@ -128,9 +135,9 @@ entities:
 <br>
 
 
-然后说到
+而说到
 卡牌游戏，
-当然就是 Creatures 公司！！
+自然就是Creatures公司啦！！
 
 <br>
 
@@ -145,12 +152,12 @@ entities:
 <br>
 
 
-左起
+从左往右依次是：
 制作人北野先生、
-曾在“宝可梦甜心”活动中承蒙关照的
+在“PokéKyun”企划中也承蒙关照的
 创作者，
 以及
-导演长岛先生！
+总监长岛先生！
 
 <br>
 
@@ -182,8 +189,8 @@ entities:
 
 
 
-        说起来
-能聊的话题实在太多了（笑）
+大家聊得太投机，
+话题多得聊都聊不完（笑）
 
 <br>
 
@@ -218,7 +225,7 @@ entities:
 <br>
 
 
-毫不客气地聊着真心话中（笑）
+正毫无保留地大聊真心话呢（笑）
 
 <br>
 
@@ -242,8 +249,8 @@ entities:
 
 
 然后
-不知怎么就顺势
-连爱心都摆出来了（笑）
+不知怎么顺着气氛，
+还一起比起了爱心（笑）
 
 <br>
 
@@ -252,7 +259,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2722533/004-44bd44f3c3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2722533/004-44bd44f3c3.webp" alt="" loading="lazy" width="1032" height="853"></a></figure>
 
-（而且两位连腿都摆好了姿势w）
+（而且那两位连腿都摆上了姿势，笑）
 
 <br>
 
@@ -267,8 +274,8 @@ entities:
 <br>
 
 
-真是度过了
-一段非常棒的
+总觉得度过了
+一段非常美好愉快的
 时光！
 
 <br>
@@ -282,10 +289,10 @@ entities:
 <br>
 
 
-爱美、肯特，
-还有 Creatures 公司的各位，
+爱美、Kento，
+还有Creatures的各位，
 今后也请
-多多
+多多、
 多多关照！！
 
 <br>
@@ -295,7 +302,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 <br>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦GO开启新世界
+title: 【活动】2016年《Pokémon GO》开启新世界
 date: '2016-04-01'
 permalink: /gamefreak-director/lineblog-2483480/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2483480
-gf_entry_title: 【活动】2016年宝可梦GO开启新世界
+gf_entry_title: 【活动】2016年《Pokémon GO》开启新世界
 gf_original_title: ４月１日といえば・・・
 gf_archive: 2016-04
 gf_categories:
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦GO开启新世界
+gf_translation_title: 【活动】2016年《Pokémon GO》开启新世界
 translation_available: true
-translation_status: openai-machine-translated
-summary: 回顾两年前的地图抓宝可梦企划，并分享宝可梦GO在日本启动实地测试的兴奋心情。
-description: 回顾两年前的地图抓宝可梦企划，并分享宝可梦GO在日本启动实地测试的兴奋心情。
+translation_status: proofread
+summary: 增田顺一回顾两年前在Google Maps上捕捉宝可梦的愚人节企划，介绍自己参与音乐音效、世界观构建与游戏设计的《Pokémon GO》已在日本启动实地测试，并分享迎接新世界的兴奋心情。
+description: 增田顺一回顾两年前在Google Maps上捕捉宝可梦的愚人节企划，介绍自己参与音乐音效、世界观构建与游戏设计的《Pokémon GO》已在日本启动实地测试，并分享迎接新世界的兴奋心情。
 search: true
 source:
   title: 増田順一 公式ブログ · ４月１日といえば・・・
@@ -35,6 +35,8 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
@@ -48,7 +50,7 @@ entities:
 <br>
 
 <br>
-增田说到
+对增田来说，
     <br>
 提起4月1日，就是这个！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -60,9 +62,9 @@ entities:
 <br>
 全世界的人们
         <br>
-通过 Google Maps
+在Google Maps上
         <br>
-抓宝可梦！
+捕捉宝可梦！
         <br>
  
         <br>
@@ -73,7 +75,7 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这个企划
 </div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的非常棒，对吧！
+<div class="gf-lineblog-line gf-lineblog-line--center">真的非常精彩吧！
     <br>
 
 <br>
@@ -105,11 +107,11 @@ entities:
 <br>
 
 <br>
-宝可梦挑战
+“宝可梦挑战”
     <br>
-正逐渐不再只是
+已快要不再只是
     <br>
-4月1日的故事了。
+4月1日的玩笑话了。
     <br>
 
 <br>
@@ -127,7 +129,7 @@ entities:
 <br>
 
 <br>
-没错
+没错，
     <br>
 就是这个。
     <br>
@@ -138,7 +140,7 @@ entities:
 <br>
 
 <br>
-宝可梦GO
+《Pokémon GO》
     <br>
 
 <br>
@@ -146,15 +148,15 @@ entities:
 <br>
 
 <br>
-目前，实地测试已经在日本
+目前，实地测试已在日本
     <br>
-开始了。
+正式开启。
     <br>
 
 <br>
-今后，能够参加的人数
+今后，能够参与的人数
     <br>
-也会逐步增加。
+也将逐步扩大。
     <br>
 
 <br>
@@ -168,39 +170,39 @@ entities:
 <br>
 增田参与了
     <br>
-音乐、音效
+音乐、音效、
     <br>
-世界观构建
+世界观构建、
     <br>
 游戏设计
     <br>
-等等。
+等方面的工作。
     <br>
 
 <br>
 
 <br>
-真的
+这真是一个
     <br>
-让人心跳加速
+令人心跳加速、
     <br>
-又兴奋期待
+兴奋期待的
     <br>
-是最棒的企划。
+超棒企划。
     <br>
+
+<br>
 
 <br>
 
 <br>
-
-<br>
-2016年
+2016年，
     <br>
-宝可梦的新世界又将展开。
+全新的宝可梦世界又将展现在眼前。
     <br>
 
 <br>
-敬请期待！ 
+敬请期待！
     <br></div>
 <br>
 <br>

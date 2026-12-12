@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【创作】2016年创作者必读书
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一推荐罗杰·卡约瓦《游戏与人类》，从四种游戏形式出发，看见生活与创作的广阔世界。
-description: 增田顺一推荐罗杰·卡约瓦《游戏与人类》，从四种游戏形式出发，看见生活与创作的广阔世界。
+translation_status: proofread
+summary: 增田顺一推荐罗杰·卡约瓦的《游戏与人》，介绍书中将“游戏”分为竞争、偶然、模仿、眩晕四类的思考，呼吁创作者一读。
+description: 增田顺一推荐罗杰·卡约瓦的《游戏与人》，介绍书中将“游戏”分为竞争、偶然、模仿、眩晕四类的思考，呼吁创作者一读。
 search: true
 source:
   title: 増田順一 公式ブログ · クリエイター必読書
@@ -37,6 +37,9 @@ source:
 entities:
   people:
   - 增田顺一
+  - 罗杰·卡约瓦
+  works:
+  - 游戏与人
   organizations:
   - Game Freak
   - LINE BLOG
@@ -45,9 +48,9 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
-给所有创作者
+从事创作的人
 
-一定要读一读！
+请一定要读一读！
 
 <br>
 
@@ -57,16 +60,16 @@ entities:
 
 罗杰·卡约瓦
 
-（Roger Caillois)
+（Roger Caillois）
 
 <br>
 
 
 
 
-《游戏与人类》
+《游戏与人》
 
-（<em>Les jeux et les hommes</em> ）
+（<em>Les jeux et les hommes</em>）
 
 <br>
 
@@ -79,17 +82,17 @@ entities:
 <br>
 
 
-“游戏”
+这本书将“游戏”分为
 
-1）竞争（阿贡）
+1) 竞争（Agon）
 
-2）偶然（阿莱亚）
+2) 偶然（Alea）
 
-3）模仿（拟态）
+3) 模仿（Mimicry）
 
-4）眩晕（伊林克斯）
+4) 眩晕（Ilinx）
 
-书中以这四类进行了分类和考察
+这四类来进行考察
 
 
 
@@ -101,7 +104,7 @@ entities:
 
 所有的游戏
 
-都属于这四类
+都归属于这四类之中
 
 <br>
 
@@ -111,7 +114,7 @@ entities:
 
 读了这本书
 
-就能理解这个世界
+就能看懂这个世界
 
 <br>
 
@@ -120,10 +123,10 @@ entities:
 <br>
 
 
-不只是游戏
+不只是电子游戏
 还有社交平台上的关注和“点赞”
-电视节目　体育运动
-彩票　蹦极
+电视节目、体育运动
+彩票、蹦极
 
 <br>
 
@@ -132,15 +135,11 @@ entities:
 <br>
 
 
-增田读到这里时……
+增田读这本书时……
 这个世界
-原来竟是由这么多游戏构成的啊！
+原来竟是由这么多“游戏”构成的啊！
 
-我这才真正意识到！
-
-<br>
-
-
+深切地意识到了这一点！
 
 <br>
 
@@ -153,14 +152,18 @@ entities:
 <br>
 
 
-给游戏创作者，当然不用说
-也希望许多创作者们
+
+<br>
+
+
+游戏创作者自不必说
+也希望更多创作者
 都能读一读这本书！
 
 <br>
 
 
-下回再见啦！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

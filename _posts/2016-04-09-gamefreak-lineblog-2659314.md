@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年鹰爪团十周年
 translation_available: true
-translation_status: openai-machine-translated
-summary: 2016年鹰爪团十周年活动现场，增田顺一笑了整整两小时，还带回了满满的纪念品。
-description: 2016年鹰爪团十周年活动现场，增田顺一笑了整整两小时，还带回了满满的纪念品。
+translation_status: proofread
+summary: 增田顺一前往台场参加鹰爪团十周年活动，全场欢笑了整整两小时，向迎来生日的FROGMAN送上祝福，还收获了满满的纪念品。
+description: 增田顺一前往台场参加鹰爪团十周年活动，全场欢笑了整整两小时，向迎来生日的FROGMAN送上祝福，还收获了满满的纪念品。
 search: true
 source:
   title: 増田順一 公式ブログ · 10周年！
@@ -35,13 +35,16 @@ source:
 entities:
   people:
   - 增田顺一
+  - FROGMAN
+  works:
+  - 秘密结社 鹰之爪
   organizations:
   - Game Freak
   - LINE BLOG
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">10周年</div>
-祝贺！
+祝贺你们！
 
 <br>
 
@@ -49,10 +52,10 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2659314/001-f88aa4640e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2659314/001-f88aa4640e.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 <br>
+我去参加了
 最喜欢的
 鹰爪团
-十周年活动
-去参加啦！
+十周年活动啦！
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2659314/002-42214341ad.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2659314/002-42214341ad.webp" alt="" loading="lazy" width="498" height="356"></a></figure>
 
@@ -80,9 +83,9 @@ entities:
 <br>
 
 
-株主大会之名下的
-各种
-有趣展开！
+以“股东大会”为名，
+上演了各种各样
+有趣的桥段！
 
 <br>
 
@@ -95,7 +98,7 @@ entities:
 
 
 挑战精神十足！
-真是学到很多！
+真是受益匪浅！
 
 <br>
 
@@ -110,8 +113,8 @@ entities:
 
 
 FROGMAN先生的
-品味
-闪闪发光！
+绝妙品味
+熠熠生辉！
 
 <br>
 
@@ -124,7 +127,7 @@ FROGMAN先生的
 
 
 哎呀——
-太有趣了！
+太有意思了！
 
 <br>
 
@@ -135,7 +138,7 @@ FROGMAN先生的
 <br>
 
 
-笑个不停，转眼就是两小时
+一路笑个不停，转眼就过了两小时
 
 <br>
 
@@ -146,7 +149,7 @@ FROGMAN先生的
 <br>
 
 
-好多伴手礼！
+好多纪念品！
 
 <br>
 
@@ -159,7 +162,7 @@ FROGMAN先生的
 
 
 除此之外，还有印着“瓜”字的
-T恤！
+T恤呢！
 
 <br>
 
@@ -167,30 +170,15 @@ T恤！
 <br>
 
 
-今天
-FRIGMAN先生
-正好过生日，
-就更加值得庆祝了！
+而且今天
+正好是FROGMAN先生的
+生日，
+可谓双喜临门！
 
 <br>
 
 
-生日快乐！！
-
-<br>
-
-
-<br>
-
-
-<br>
-
-
-<br>
-
-
-久违地
-大笑了一场（笑）
+祝您生日快乐！！
 
 <br>
 
@@ -204,8 +192,23 @@ FRIGMAN先生
 <br>
 
 
-回程时的
-台场也很漂亮哦！
+好久没这么
+开怀大笑过了（笑）
+
+<br>
+
+
+<br>
+
+
+<br>
+
+
+<br>
+
+
+返程时的
+台场也很美哦！
 
 <br>
 
@@ -227,8 +230,8 @@ FRIGMAN先生
 
 
 然后……
-当然
-也给自己买了伴手礼（笑）
+当然也
+给自己买了纪念品（笑）
 
 <br>
 
@@ -240,15 +243,15 @@ FRIGMAN先生
 <br>
 
 
-工作时
-用用看（笑）
+工作的时候
+拿来用用看（笑）
 
 <br>
 
 
 <br>
 
-下回再见！
+Ciao！
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

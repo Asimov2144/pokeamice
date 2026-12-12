@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016宝可梦总选举
 translation_available: true
-translation_status: openai-machine-translated
-summary: 宝可梦史上首次举行720只宝可梦总选举，第一名将在电影院配信，增田顺一还聊起了历代配信方式。
-description: 宝可梦史上首次举行720只宝可梦总选举，第一名将在电影院配信，增田顺一还聊起了历代配信方式。
+translation_status: proofread
+summary: 增田顺一介绍宝可梦史上首次举行的“宝可梦总选举720”，第一名将在电影院赠送，并回顾历代电影院分发机制的演变与2016年最新剧场版。
+description: 增田顺一介绍宝可梦史上首次举行的“宝可梦总选举720”，第一名将在电影院赠送，并回顾历代电影院分发机制的演变与2016年最新剧场版。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン史上初！
@@ -35,35 +35,40 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 七夜的许愿星 基拉祈
+  - 波尔凯尼恩与机巧的玛机雅娜
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 宝可梦总选举720
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">现在<br>
-开始啦！</div>
+正式开始啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦史上首次！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">“宝可梦总选举720”</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开始啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正式举办啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2818987/001-4bafd0ff49.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2818987/001-4bafd0ff49.webp" alt="" loading="lazy" width="358" height="490"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">“关都地区”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从“关都地区”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">到</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">“卡洛斯地区”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">为止的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">720只宝可梦中</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">可以选择哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都可以选哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">被选为第一名的宝可梦是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">获选第一名的宝可梦……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">当然！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会在电影院配信哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会在电影院赠送哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <br>
 
@@ -87,55 +92,55 @@ entities:
 
 
 
-不一定非得通过电影院配信嘛（笑）
+其实不用特意在电影院赠送也行吧（笑）
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">重新振作一下……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">言归正传……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">电影院配信的最初形式是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">电影院赠送活动最早始于</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">2003年的电影</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《七夜的愿望星 基拉祈》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《七夜的许愿星 基拉祈》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">票上附有兑换券</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就可以在店里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">领取宝可梦了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那时候电影票上</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">附带着兑换券</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家要拿着券去店里</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">领取宝可梦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而这种方式……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">后来这种方式……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">进化了！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">要面对很多人</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">要同时面向这么多人</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">通过无线通信</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">发送宝可梦的机制</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">并不简单……<br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">传送宝可梦的这套机制</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">实现起来并不简单……<br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了让前来看电影的孩子们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">体验到宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从银幕中飞出来时的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">惊喜与
+<div class="gf-lineblog-line gf-lineblog-line--center">但为了让来看电影的孩子们</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">亲身体验到宝可梦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">仿佛从大银幕中飞出来般的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">惊喜、
 
-欢乐、感动</div>
+喜悦与感动</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">开发团队</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">全力以赴地投入了开发！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">全力以赴攻克了难关！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个机制</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">直到现在也还在使用</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这套机制</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">至今仍在沿用</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <br>
 
 
 
-今年夏天也很火热！
+今年夏天同样火热！
 
 
 
@@ -154,10 +159,10 @@ entities:
 <br>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那么</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来吧</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">请从720只宝可梦中</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">选出自己真的想要的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">选出自己真心想要的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -166,13 +171,13 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦电影官方网站</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这张海报
 很厉害吧！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">地鼠，头，头（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">地鼠，头、头（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://www.pokemon-movie.jp/election/" target="_blank" rel="noopener">http://www.pokemon-movie.jp/election/</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">ORICON STYLE</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谁将登上720只宝可梦之巅？史上最大规模“宝可梦总选举”开始</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">谁将登上720只宝可梦之巅？史上最大规模“宝可梦总选举”开启</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://www.oricon.co.jp/news/2070121/full/?ref_cd=tw_pic" target="_blank" rel="noopener">http://www.oricon.co.jp/news/2070121/full/?ref_cd=tw_pic</a></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

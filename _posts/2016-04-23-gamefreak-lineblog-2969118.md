@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年猫咪日常
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录家中五岁新加坡猫琪琪的活泼日常：跑来跑去、撒娇喝水，最后钻进纸箱走掉了。
-description: 记录家中五岁新加坡猫琪琪的活泼日常：跑来跑去、撒娇喝水，最后钻进纸箱走掉了。
+translation_status: proofread
+summary: 增田顺一分享家中5岁新加坡猫“琪琪”的活泼日常：一早便四处奔跑、爬上合成器，又喝水撒娇、钻进纸箱，最后径自走开，自在惬意。
+description: 增田顺一分享家中5岁新加坡猫“琪琪”的活泼日常：一早便四处奔跑、爬上合成器，又喝水撒娇、钻进纸箱，最后径自走开，自在惬意。
 search: true
 source:
   title: 増田順一 公式ブログ · 猫
@@ -44,7 +44,7 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center">我家的猫</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">据说是世界上最小的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">被称为世界最小猫种的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">新加坡猫 ♀ 5岁</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -53,20 +53,20 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">名字叫琪琪</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和《魔女宅急便》没关系（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和《魔女宅急便》没什么关系（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天一早就跑来跑去</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天一大早就四处跑来跑去</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2969118/002-48af08e0dc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2969118/002-48af08e0dc.webp" alt="" loading="lazy" width="1136" height="848"></a></figure>
 
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">跑到合成器上……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还爬到了合成器上……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -74,8 +74,8 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">喝水……撒娇……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">钻进纸箱！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">喝喝水……撒撒娇……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">又钻进纸箱！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -92,7 +92,7 @@ entities:
 
 
 
-走掉了（笑）
+径自走掉了（笑）
 
 <br>
 
@@ -106,7 +106,7 @@ entities:
 
 
 
-去吃饭了吗？
+是去吃饭了吗？
 
 <br>
 
@@ -124,9 +124,9 @@ entities:
 
 
 
-这样的每一天，琪琪都好像很开心
+每天都过得这么开心的琪琪
 总觉得特别
-不错——！
+惬意呢——！
 
 <br>
 
@@ -140,7 +140,7 @@ entities:
 
 
 
-下回再见！
+Ciao！
 
 <br>
 

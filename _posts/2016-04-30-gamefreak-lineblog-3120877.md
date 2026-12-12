@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年排名与竞争游戏
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一谈排名和时间限制带来的竞争乐趣，也分享用自定规则让学习与散步变成游戏的方法。
-description: 增田顺一谈排名和时间限制带来的竞争乐趣，也分享用自定规则让学习与散步变成游戏的方法。
+translation_status: proofread
+summary: 增田顺一从榜单排名谈起，聊到排名与时间限制如何激发竞争乐趣，也分享了通过自定规则让学习与散步变成游戏的方法。
+description: 增田顺一从榜单排名谈起，聊到排名与时间限制如何激发竞争乐趣，也分享了通过自定规则让学习与散步变成游戏的方法。
 search: true
 source:
   title: 増田順一 公式ブログ · ランキング
@@ -42,18 +42,18 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">竞争游戏的力量</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真是强得不得了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是强得不得了啊（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在意排名</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总会忍不住在意排名</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">即使对手是自己……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不管是谁（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">哪怕对手是自己……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">无论对手是谁（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3120877/001-fa35d1fc54.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3120877/001-fa35d1fc54.webp" alt="" loading="lazy" width="345" height="575"></a></figure>
@@ -66,14 +66,14 @@ entities:
 <br>
 
 
-游戏制作时
-最容易做的
+制作游戏时
+最容易上手设计的就是
 
 <br>
 
 
 排名
-和
+与
 时间限制
 
 <br>
@@ -95,9 +95,9 @@ entities:
 <br>
 
 
-只要有这样的
-游戏规则
-就会变成竞争游戏！
+只要加上这套
+游玩规则
+就能变成竞争游戏！
 
 <br>
 
@@ -110,8 +110,8 @@ entities:
 <br>
 
 
-而且力量相当
-强大！
+而且威力
+相当强大！
 
 <br>
 
@@ -132,7 +132,7 @@ entities:
 <br>
 
 
-定下自己的规则……
+给自己定下专属规则……
 
 <br>
 
@@ -143,14 +143,14 @@ entities:
 <br>
 
 
-要在班级里进入
+要在班里考进
 前十名！
 
 <br>
 
 
-要在30分钟内
-走到这里！
+30分钟内
+要走到这里！
 
 <br>
 
@@ -159,8 +159,8 @@ entities:
 <br>
 
 
-我觉得这种
-是很不错的游戏方式！
+我觉得像这样
+是很棒的玩法！
 
 <br>
 
@@ -177,7 +177,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

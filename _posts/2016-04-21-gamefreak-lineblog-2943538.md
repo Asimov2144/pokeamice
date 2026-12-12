@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年眼科检查与闪耀世界
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田眼科检查后发现近处全看不清，虽然影响工作，却意外看见了一个闪闪发亮的世界。
-description: 增田眼科检查后发现近处全看不清，虽然影响工作，却意外看见了一个闪闪发亮的世界。
+translation_status: proofread
+summary: 增田顺一因眼睛不适去眼科做散瞳检查，虽确认并无大碍，但药效让近处一片模糊、影响工作，反倒让他看到一个闪闪发亮的世界，只得暂缓撰写“创意话题2”。
+description: 增田顺一因眼睛不适去眼科做散瞳检查，虽确认并无大碍，但药效让近处一片模糊、影响工作，反倒让他看到一个闪闪发亮的世界，只得暂缓撰写“创意话题2”。
 search: true
 source:
   title: 増田順一 公式ブログ · キラキラな世界！
@@ -41,25 +41,25 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">眼睛状态不太好</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就去眼科看看了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">眼睛不太舒服</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就去眼科看了看！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">检查前还特别提醒！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">结果……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">检查前还被特别提醒了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">检查时要滴眼药水</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">瞳孔会放大</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">之后之类的就不能开车了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没问题吗？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">对方这样问道！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“检查用的眼药水</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会让瞳孔散大</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">之后就没法开车之类的了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没问题吗？”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对方这样提醒道！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">哦……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不过我也不开车</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没事没事！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">反正我也不开车</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没问题，没问题！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -86,39 +86,39 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">近处嘛……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">近处的东西……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">全都看不清（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这下</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">已经</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">影响到工作了吧……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这不</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都已经</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">影响工作了嘛……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田的世界……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田眼中的世界……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2943538/001-d2655b8894.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2943538/001-d2655b8894.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大概就是这种感觉……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为瞳孔还是放大的状态</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一边对不上焦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但这个世界</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为瞳孔还处于散大状态</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">眼前虽然一片模糊失焦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">可整个世界</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">却闪闪发亮（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">所以呢</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">本来想写的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">创意话题2</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天只好放弃了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">原本打算写的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《创意话题2》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天只好先放弃了（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

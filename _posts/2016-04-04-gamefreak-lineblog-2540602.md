@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016八丈岛邂逅小麂
+title: 【日记】2016年八丈岛邂逅小麂
 date: '2016-04-04'
 permalink: /gamefreak-director/lineblog-2540602/
 categories:
@@ -14,16 +14,16 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2540602
-gf_entry_title: 【日记】2016八丈岛邂逅小麂
+gf_entry_title: 【日记】2016年八丈岛邂逅小麂
 gf_original_title: キョン！
 gf_archive: 2016-04
 gf_categories: []
 gf_source_tags: []
-gf_translation_title: 【日记】2016八丈岛邂逅小麂
+gf_translation_title: 【日记】2016年八丈岛邂逅小麂
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录在八丈岛参加花卉节、终于见到儿时漫画里小麂，并因航班停飞提前返程的难忘一天。
-description: 记录在八丈岛参加花卉节、终于见到儿时漫画里小麂，并因航班停飞提前返程的难忘一天。
+translation_status: proofread
+summary: 增田顺一记录八丈岛小苍兰节最后一天的行程：终于见到儿时在漫画中得知的八丈岛小麂并与从东京赶来的粉丝合影，虽因次日早班机可能停飞而遗憾错过闭幕活动、提前赶回机场，却在机舱内收获粉丝挥手送行的温暖回忆。
+description: 增田顺一记录八丈岛小苍兰节最后一天的行程：终于见到儿时在漫画中得知的八丈岛小麂并与从东京赶来的粉丝合影，虽因次日早班机可能停飞而遗憾错过闭幕活动、提前赶回机场，却在机舱内收获粉丝挥手送行的温暖回忆。
 search: true
 source:
   title: 増田順一 公式ブログ · キョン！
@@ -36,19 +36,21 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 2016八丈岛小苍兰节
 ---
 
 八丈岛
-紫茉莉节最终日！
+小苍兰节最后一天！
 <br>
-从早上开始
+一大早
 皮卡丘就活力满满！
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2540602/001-7d0f253bb3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2540602/001-7d0f253bb3.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 <br>
 <br>
 <br>
-然后
-离开会场去观光！
+随后，
+离开会场前去观光！
 <br>
 <br>
 说到八丈岛……
@@ -60,7 +62,7 @@ entities:
 <br>
 
 
-和招牌上相同的……
+这些路牌上共同出现的……
 
 <br>
 
@@ -86,8 +88,8 @@ entities:
 <br>
 
 
-才不是（笑）
-是小麂！！
+才不是呢（笑）
+是小麂啦！！
 小麂！！！
 
 <br>
@@ -97,7 +99,7 @@ entities:
 <br>
 
 
-终于见到你了！
+终于见到了！
 
 <br>
 
@@ -110,7 +112,7 @@ entities:
 <br>
 
 
-好小！
+好小只！
 是小麂宝宝？！
 
 <br>
@@ -125,19 +127,19 @@ entities:
 
 
 咦？
-大家都好小！！
+每一只都好小！！
 
 <br>
 
 
 原来小麂
-这么小啊！
+本来就这么小啊！
 
 <br>
 
 
-我还擅自想象成
-鹿那么大（笑）
+我还一直脑补它
+有鹿那么大呢（笑）
 
 <br>
 
@@ -159,7 +161,7 @@ entities:
 
 
 八丈岛的小麂！
-终于见到你了！！
+总算见到你啦！！
 
 <br>
 
@@ -184,13 +186,13 @@ entities:
 
 
 小时候
-我从一部叫《Gaki Deka》的漫画里知道了
-八丈岛的小麂
+从名为《搞怪刑事》的漫画里得知的
+八丈岛的小麂，
 
 <br>
 
 
-终于见到你了！！
+终于亲眼见到啦！！
 
 <br>
 
@@ -208,8 +210,8 @@ entities:
 
 
 和从东京
-专程来制作皮卡丘的
-宝可梦粉丝们一起
+专程赶来一起做皮卡丘的
+宝可梦粉丝们
 合影留念！
 
 <br>
@@ -226,8 +228,8 @@ entities:
 
 大家
 谢谢你们！！
-能一起看小麂
-会是一生的回忆哦！
+能一起来看小麂，
+会成为一生的回忆哦！
 
 <br>
 
@@ -252,14 +254,14 @@ entities:
 <br>
 
 
-就在这时
+就在这时，
 我收到了一封邮件。
 
 <br>
 
 
-明天早上返回羽田的第一班航班
-很有可能会停飞！
+明天早上飞回羽田的第一班航班
+极有可能停飞！
 
 <br>
 
@@ -276,7 +278,7 @@ entities:
 <br>
 
 
-什么？！
+啊？！
 
 <br>
 
@@ -293,9 +295,9 @@ entities:
 <br>
 
 
-结果发现只剩下立刻返程的航班
-取消了一天的住宿
-急忙赶往机场！
+查了一下，发现只剩马上起飞的返程航班，
+只好取消了一晚住宿，
+火速赶往机场！
 
 <br>
 
@@ -304,9 +306,9 @@ entities:
 <br>
 
 
-紫茉莉节的
+小苍兰节的
 闭幕活动
-没能参加，真遗憾！！
+没能参加，真是太遗憾了！！
 
 <br>
 
@@ -315,7 +317,7 @@ entities:
 <br>
 
 
-一个人前往机场
+独自一人赶往机场
 
 <br>
 
@@ -328,8 +330,8 @@ entities:
 <br>
 
 
-            飞机晚点了
-一直没有起飞，不过……
+            虽然航班延误，
+迟迟没有起飞……
 
 <br>
 
@@ -338,9 +340,9 @@ entities:
 <br>
 
 
-从机内向外看时
-竟然发现了
-正在挥手的人们！
+从机舱里望向窗外，
+竟然发现
+有人在挥手！
 
 <br>
 
@@ -353,9 +355,9 @@ entities:
 <br>
 
 
-和我一起看小麂的
+刚才一起看小麂的
 大家
-挥手为我送行！
+一直在挥手为我送行！
 
 <br>
 
@@ -368,7 +370,7 @@ entities:
 <br>
 
 
-光看照片看不出来吧（笑）
+光看照片大概看不出来吧（笑）
 
 <br>
 
@@ -382,7 +384,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2540602/009-fe5810d13d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2540602/009-fe5810d13d.webp" alt="" loading="lazy" width="1024" height="806"></a></figure>
 
-（增田乘坐的全日空）
+（增田乘坐的全日空班机）
 
 <br>
 
@@ -409,12 +411,12 @@ entities:
 <br>
 
 
-这次的花毯活动
+这次的花毯画活动
 
 <br>
 
 
-充满了回忆
+留下了满满的回忆，
 成为了一段美好又幸福的
 时光！
 
@@ -429,11 +431,11 @@ entities:
 <br>
 
 
-八丈岛的大家！
+八丈岛的各位！
 
-又会来玩的！！
+我还会再来玩的！！
 
-谢谢你们！！
+非常感谢！！
 
 
 <br>
@@ -449,7 +451,7 @@ entities:
 
 
 （附赠）
-想进一步了解小麂的朋友
+想进一步了解小麂的朋友，
 请看这里！
 
 

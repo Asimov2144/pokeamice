@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年发现身边的新事物
+title: 【创作】2016年关于“看”这件事
 date: '2016-04-25'
 permalink: /gamefreak-director/lineblog-3006145/
 categories:
@@ -14,16 +14,16 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3006145
-gf_entry_title: 【创作】2016年发现身边的新事物
+gf_entry_title: 【创作】2016年关于“看”这件事
 gf_original_title: 見るということ
 gf_archive: 2016-04
 gf_categories: []
 gf_source_tags: []
-gf_translation_title: 【创作】2016年发现身边的新事物
+gf_translation_title: 【创作】2016年关于“看”这件事
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田分享观察事物的视角：不要只是看见，而要主动发现花朵、电影与日常中的新细节。
-description: 增田分享观察事物的视角：不要只是看见，而要主动发现花朵、电影与日常中的新细节。
+translation_status: proofread
+summary: 增田顺一分享创作者观察事物的视角：不要只是被动地看，而要像毕加索所说那样主动去发现花朵、电影与日常中的新细节。
+description: 增田顺一分享创作者观察事物的视角：不要只是被动地看，而要像毕加索所说那样主动去发现花朵、电影与日常中的新细节。
 search: true
 source:
   title: 増田順一 公式ブログ · 見るということ
@@ -33,19 +33,20 @@ source:
 entities:
   people:
   - 增田顺一
+  - 毕加索
   organizations:
   - Game Freak
   - LINE BLOG
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">即便是平时不经意看到的东西</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">即便是平时不经意间看的东西</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一旦成为创作者</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就有必要改变看待它的视角</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就需要改变看待它的视角</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不是去看</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而是要把它发现出来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而是去发现</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -55,27 +56,27 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">据说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">毕加索也说过</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">“我不寻找</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我是把它发现出来的！”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">毕加索也曾说过</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“我不寻找，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而是去发现！”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">比如说……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">看到花朵时……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3006145/001-9d79aab4f2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3006145/001-9d79aab4f2.webp" alt="" loading="lazy" width="1136" height="848"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（好漂亮的杜娟！）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（开得真漂亮的杜鹃！）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">雄蕊和雌蕊的数量</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">花瓣的纹理、数量、颜色</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">花瓣的花纹、片数和颜色</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">叶子的形状、数量等等</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">只要想要把它们发现出来</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就会有许许多多的发现</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">只要抱着去发现的心态</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就会收获许许多多的发现</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">电影之类的也是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">第二次观看时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不是也会发现新的东西吗？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看电影之类的时候也是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">第二次看时</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不是也会有新的发现吗？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">深入观察</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就能发现新的事物</div>
@@ -84,15 +85,15 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不是去看</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而是要把它发现出来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而是去发现</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">请一定</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">试试看吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">试试看哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

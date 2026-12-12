@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年春日数花
 translation_available: true
-translation_status: openai-machine-translated
-summary: 把每天从家到车站的普通路程变成数花游戏，增田分享发现沿途美丽与乐趣的春日记录。
-description: 把每天从家到车站的普通路程变成数花游戏，增田分享发现沿途美丽与乐趣的春日记录。
+translation_status: proofread
+summary: 增田顺一分享了自己把从家到车站的日常通勤路变成“数花游戏”的玩法，通过定下规则寻找路边花朵，让单调的路程也变得充满乐趣。
+description: 增田顺一分享了自己把从家到车站的日常通勤路变成“数花游戏”的玩法，通过定下规则寻找路边花朵，让单调的路程也变得充满乐趣。
 search: true
 source:
   title: 増田順一 公式ブログ · つまらない道も！
@@ -42,13 +42,13 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">现在这个季节</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开满了好多花</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">很漂亮，对吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">开了好多花</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">很漂亮吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这样的季节里……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">推荐！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在这样的季节里……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">向大家推荐！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3101639/001-6d3e1b20be.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3101639/001-6d3e1b20be.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
@@ -59,40 +59,40 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今日增田记录</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今日增田的记录</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">13朵花！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">13种花！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">从家到车站</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">路上开着的花的数量</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">路边盛开的花朵数</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">花坛和花盆里的花不算</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不走平时的路不算</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">颜色不同的花可以算，等等</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制定不耍赖的游戏规则</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">花坛和花盆里的不算</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">走平时以外的路不算</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">颜色不同的可以算，等等</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">定下不耍赖的游戏规则</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">总之就是找花！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">于是……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">连无聊的路</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就连无聊的路</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">走起来也变得开心了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一旦留意去找</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">数量就会增加</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">只要有意识地去寻找</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">找到的数量就会越来越多</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的……好不可思议</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">比赛的游戏</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也可以和自己比！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竞争类的游戏</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也是可以和自己比的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -100,11 +100,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">来吧</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">为了刷新</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">自己的记录</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明天也要努力数花啦——！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">明天也要加油数花啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

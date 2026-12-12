@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016八丈岛花绘皮卡丘
+title: 【活动】2016年八丈岛花毯皮卡丘
 date: '2016-04-02'
 permalink: /gamefreak-director/lineblog-2502729/
 categories:
@@ -14,16 +14,16 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2502729
-gf_entry_title: 【活动】2016八丈岛花绘皮卡丘
+gf_entry_title: 【活动】2016年八丈岛花毯皮卡丘
 gf_original_title: 花のピカチュウ！
 gf_archive: 2016-04
 gf_categories: []
 gf_source_tags: []
-gf_translation_title: 【活动】2016八丈岛花绘皮卡丘
+gf_translation_title: 【活动】2016年八丈岛花毯皮卡丘
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在八丈岛，约200人用20万朵花合力完成10米长的皮卡丘花绘，途中还经历了采花小插曲。
-description: 在八丈岛，约200人用20万朵花合力完成10米长的皮卡丘花绘，途中还经历了采花小插曲。
+translation_status: proofread
+summary: 增田顺一记录在八丈岛参加花毯画（Infiorata）活动的经历：途中虽然遭遇10万枝黄色小苍兰用罄而紧急采花的小插曲，最终约200人齐心协力用20万枝鲜花耗时6小时完成了10米巨幅皮卡丘花毯。
+description: 增田顺一记录在八丈岛参加花毯画（Infiorata）活动的经历：途中虽然遭遇10万枝黄色小苍兰用罄而紧急采花的小插曲，最终约200人齐心协力用20万枝鲜花耗时6小时完成了10米巨幅皮卡丘花毯。
 search: true
 source:
   title: 増田順一 公式ブログ · 花のピカチュウ！
@@ -39,9 +39,9 @@ entities:
 ---
 
 <br>
-八丈岛举办的
-用鲜花描绘的画
-花毯画！
+在八丈岛举办的
+用鲜花铺绘的画作——
+花毯画（Infiorata）！
     <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2502729/001-f242de8b26.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2502729/001-f242de8b26.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -52,13 +52,13 @@ entities:
 <br>
 
 
-好好看看！
+仔细看看！
 像这样铺满了密密麻麻的花朵！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2502729/002-dbee7ce32a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2502729/002-dbee7ce32a.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-香味超级浓郁！
+香气超级好闻！
             <br>
  
 
@@ -77,7 +77,7 @@ entities:
 
 <br>
 
-皮卡丘也来加油助阵了！
+皮卡丘也赶来加油助阵了！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2502729/004-863f9ceacc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2502729/004-863f9ceacc.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -87,7 +87,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2502729/005-de6eca2966.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2502729/005-de6eca2966.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-一起请它陪我拍了张照片！
+请人帮我和皮卡丘合了张影！
 
 <br>
 
@@ -100,16 +100,16 @@ entities:
 <br>
 
 
-然后，作品一点一点做起来了！
+接着，作品飞快地成形了！
                 <br>
 
 <br>
  
-大约50个人齐心协力，
+大约50个人团结一心，
 怀着“要做出可爱的皮卡丘”
-这样的想法，
-一只10米长的皮卡丘
-一点一点地完成了！！！
+这份心意，
+一只10米大的皮卡丘
+一点点铺绘成形！！！
 
 <br>
 
@@ -129,14 +129,14 @@ entities:
 
 然而……
 
-                这时发生了意外！
+                此时突发意外！
                 <br>
 
 <br>
  
 没想到！
-准备了整整10万枝的
-黄色小苍兰竟然用完了！！
+足足准备了10万枝的
+黄色小苍兰竟然全用光了！！
 
 <br>
 
@@ -148,16 +148,8 @@ entities:
 
 
 
-                所以只好
-                紧急去摘花了……
-
-<br>
-
-
-
-<br>
-
-
+                于是只好
+                紧急前去采花……
 
 <br>
 
@@ -170,9 +162,17 @@ entities:
 <br>
 
 
+
 <br>
 
-能看到八丈富士的地方，
+
+
+<br>
+
+
+<br>
+
+在能望见八丈富士的地方，
 竟然有一片小苍兰花田！
 
 
@@ -193,7 +193,7 @@ entities:
 
 <br>
 
-小心翼翼地摘下小苍兰！
+小心翼翼地采摘小苍兰！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2502729/008-a2bf1deb0a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2502729/008-a2bf1deb0a.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
@@ -203,15 +203,15 @@ entities:
 <br>
 
 想到每一朵花
-最后都会变成皮卡丘，
-挑选花朵时也格外卖力！
+都会化作皮卡丘的一部分，
+挑花时也格外起劲！
 
 <br>
-摘花也很开心，
+采花也很开心，
 
-                    意外也
+                    就连这场小意外
                     <br>
-很开心，变成了一段美好的时光！
+也变成了一段开心又美好的时光！
                     <br>
 
 <br>
@@ -223,7 +223,7 @@ entities:
 <br>
 
 <br>
-然后…… 
+接着……
                     <br>
 
 <br>
@@ -235,7 +235,7 @@ entities:
 <br>
 
 补充了大量黄色小苍兰，
-开始最后冲刺！！
+开启最后冲刺！！
 
 <br>
 
@@ -258,7 +258,7 @@ entities:
 
 <br>
 
-从开始之后经过了6个小时……
+从开始制作起过了6个小时……
 
 <br>
 
@@ -285,7 +285,7 @@ entities:
 <br>
 
 
-皮卡丘完成了！！！
+皮卡丘大功告成啦！！！
                         <br>
 
 <br>
@@ -321,12 +321,12 @@ entities:
 
 <br>
  
-有很多事情
-一个人无法完成，
-但只要和许多人
-齐心协力、团结一心，
-就能完成更加了不起的事！
-就能完成更加精彩的事！
+一个人办不到的事，
+只要和许多人
+齐心协力、
+团结一心，
+就能成就更加了不起的事！
+就能成就更加精彩的事！
 
 <br>
 
@@ -347,15 +347,15 @@ entities:
 <br>
 
 八丈岛的各位，
-皮卡丘粉丝的各位，
-花毯画的藤川先生，
+皮卡丘的粉丝们，
+花毯画企划的藤川先生，
 真的非常感谢你们！
 
 <br>
 
 
-※听说最终参加人数一共200人，
-使用了20万朵花！
+※据说最终总计有200人参与，
+一共用掉了20万枝花！
 
 <br>
 
@@ -365,9 +365,9 @@ entities:
 
 
 （附赠）
-精力超级旺盛，
+精力超级旺盛、
                                 <br>
-一转眼就跑到远处四处乱窜的
+一眨眼就跑到远处四处撒欢的
 皮卡丘！
 
 

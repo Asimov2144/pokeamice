@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年八丈岛明日叶啤酒
+title: 【日记】2016年再战八丈岛明日叶啤酒
 date: '2016-04-05'
 permalink: /gamefreak-director/lineblog-2579219/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2579219
-gf_entry_title: 【日记】2016年八丈岛明日叶啤酒
+gf_entry_title: 【日记】2016年再战八丈岛明日叶啤酒
 gf_original_title: 再現！（リベンジ）
 gf_archive: 2016-04
 gf_categories:
 - 食べもの飲みもの
 gf_source_tags: []
-gf_translation_title: 【日记】2016年八丈岛明日叶啤酒
+gf_translation_title: 【日记】2016年再战八丈岛明日叶啤酒
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田分析前一天的失败，终于成功调出色泽漂亮、味道正宗的八丈岛明日叶啤酒。
-description: 增田分析前一天的失败，终于成功调出色泽漂亮、味道正宗的八丈岛明日叶啤酒。
+translation_status: proofread
+summary: 增田顺一再度挑战复刻八丈岛明日叶啤酒：第二战换用三得利顶级麦芽啤酒并调整顺序仍因起泡分层而失败，领悟到是粉末放太多后，在第三战改用惠比寿啤酒并减少用量、分次搅拌，终于调出色泽漂亮、味道正宗的明日叶啤酒。
+description: 增田顺一再度挑战复刻八丈岛明日叶啤酒：第二战换用三得利顶级麦芽啤酒并调整顺序仍因起泡分层而失败，领悟到是粉末放太多后，在第三战改用惠比寿啤酒并减少用量、分次搅拌，终于调出色泽漂亮、味道正宗的明日叶啤酒。
 search: true
 source:
   title: 増田順一 公式ブログ · 再現！（リベンジ）
@@ -40,19 +40,19 @@ entities:
   - LINE BLOG
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">久等了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">久等啦（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明日叶粉末</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明日叶啤酒制作会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会长增田（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“用明日叶粉末</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">自制明日叶啤酒协会”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会长增田参上（笑）</div>
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2579219/001-320d80543e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2579219/001-320d80543e.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 <br>
-来吧
-终于等到了
-新的对决！
+来吧，
+终于迎来了
+全新的对决！
 <br>
 <br>
 <br>
@@ -60,7 +60,7 @@ entities:
 <br>
 第二战！
 <br>
-明日叶粉末 vs 朝日超爽啤酒！
+明日叶粉末 vs 三得利顶级麦芽啤酒！
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2579219/002-80f186df7a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2579219/002-80f186df7a.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 <br>
@@ -68,10 +68,10 @@ entities:
 双方正互相瞪着呢（笑）
 <br>
 <br>
-然后
-分析了昨天失败的原因
+然后，
+我分析了昨天失败的原因，
 这次
-试着改变了制作方法！！
+试着换了一种做法！！
 <br>
 <br>
 <br>
@@ -84,17 +84,17 @@ entities:
 <br>
 
 
-啤酒倒进去！！！
+先倒啤酒！！！
 <br>
 <br>
 <br>
 <br>
 <br>
 怎么样！！
-这下肯定能成功！
+这下一定能成！
 <br>
 <br>
-然后……
+接着……
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2579219/004-edebf81a89.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2579219/004-edebf81a89.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 <br>
@@ -103,11 +103,11 @@ entities:
 <br>
 <br>
 <br>
-赢了！
+稳赢了！
 <br>
 <br>
-这样就肯定能做出
-真正的明日叶啤酒了！！
+这样一定就能做出
+完美的明日叶啤酒了！！
 <br>
 <br>
 <br>
@@ -140,7 +140,7 @@ entities:
 
 
 咦咦咦咦咦——？！！！
-泡沫不停地冒出来！！！
+泡沫狂冒不止！！！
 
 <br>
 
@@ -155,7 +155,7 @@ entities:
 <br>
 
 
-简直是彻底的化学反应（笑）
+彻底成了化学反应（笑）
 
 <br>
 
@@ -169,7 +169,7 @@ entities:
 <br>
 
 
-换个意义来说还挺有趣的（笑）
+不过换个角度看还挺好玩的（笑）
 
 <br>
 
@@ -183,9 +183,9 @@ entities:
 <br>
 
 
-味道怎么样？
-是朝日超爽啤酒哦！
-是朝日超爽啤酒哦！！
+味道怎么样？！
+这可是三得利顶级麦芽啤酒哦！
+这可是三得利顶级麦芽啤酒哦！！
 
 <br>
 
@@ -198,13 +198,13 @@ entities:
 <br>
 
 
-哇——！！
+哇啊——！！
 
 <br>
 
 
-分离得一塌糊涂！！
-和昨天一样……
+彻底分离了！！
+跟昨天一样……
 
 <br>
 
@@ -224,7 +224,7 @@ entities:
 <br>
 
 
-看看这化学反应（笑）
+快看这场化学反应（笑）
 
 <br>
 
@@ -237,7 +237,7 @@ entities:
 <br>
 
 
-完全搞不懂（笑）
+完全搞不明白（笑）
 
 <br>
 
@@ -253,8 +253,8 @@ entities:
 
 
                             不过……
-走到这一步
-我好像终于有点明白了！
+做到这一步，
+我隐约摸出点门道了！
 
 <br>
 
@@ -265,9 +265,9 @@ entities:
 <br>
 
 
-明日叶粉末放太多了（笑）
+那就是明日叶粉末放太多了（笑）
 ↑
-现在才发现吗！
+现在才发现啊！
 
 
 <br>
@@ -302,7 +302,7 @@ entities:
 
 
 明日叶粉末
-少放一点少放一点！
+少放点少放点！
 
 <br>
 
@@ -314,17 +314,17 @@ entities:
 <br>
 
 
-搅拌
+搅拌一下，
 
-泡沫咕嘟咕嘟冒出来后
-先等一会儿
+等泡沫咕嘟咕嘟冒上来
+先稍等一会儿，
 等啤酒平静下来
 再继续搅拌！！
 
 <br>
 
 
-（↑偶然发现的！）
+（↑偶然发现的窍门！）
 
 <br>
 
@@ -356,7 +356,7 @@ entities:
 <br>
 
 
-颜色相当漂亮！！
+色泽相当漂亮！！
 
 <br>
 
@@ -378,7 +378,7 @@ entities:
 
 
 简直就是八丈岛的
-明日叶啤酒吧？！
+明日叶啤酒嘛？！
 
 <br>
 
@@ -387,7 +387,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2579219/012-992eb754f7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2579219/012-992eb754f7.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-（杯子有点脏，抱歉啦）
+（杯壁有点脏，不好意思啦）
 
 <br>
 
@@ -404,7 +404,7 @@ entities:
 <br>
 
 
-终于……完成了！！
+终于……大功告成！！
 
 <br>
 
@@ -415,7 +415,7 @@ entities:
 <br>
 
 
-终于露出笑容了！
+总算露出笑容了！
 
 <br>
 
@@ -427,7 +427,7 @@ entities:
 
 
 明日叶啤酒
-最棒了！！
+太赞了！！
 
 <br>
 
@@ -438,8 +438,8 @@ entities:
 <br>
 
 
-（还好没进入第三天……
-差点就糟了（笑））
+（还好没拖进第三天……
+好险啊（笑））
 
 <br>
 
@@ -456,15 +456,15 @@ entities:
 <br>
 
 
-（附带）
+（附赠）
 明日叶荞麦面和乌冬面
-我也买来当自己的伴手礼了！
+我也买来当给自己的伴手礼了！
 给忘了（笑）
 
 <br>
 
 
-这两样也很推荐作为八丈岛伴手礼！
+这两样也很推荐当作八丈岛伴手礼哦！
 
 <br>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年叠加点子
+title: 【创作】2016年创意话题2：叠加点子
 date: '2016-04-23'
 permalink: /gamefreak-director/lineblog-2955963/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2955963
-gf_entry_title: 【创作】2016年叠加点子
+gf_entry_title: 【创作】2016年创意话题2：叠加点子
 gf_original_title: アイディアの話２（重ねる）
 gf_archive: 2016-04
 gf_categories: []
 gf_source_tags:
 - ものづくり
-gf_translation_title: 【创作】2016年叠加点子
+gf_translation_title: 【创作】2016年创意话题2：叠加点子
 translation_available: true
-translation_status: openai-machine-translated
-summary: 从树的外观点子出发，继续叠加树果、随机与竞速玩法，增添游戏深度，让玩家能够玩得更久。
-description: 从树的外观点子出发，继续叠加树果、随机与竞速玩法，增添游戏深度，让玩家能够玩得更久。
+translation_status: proofread
+summary: 增田顺一以此前构思的树木成长点子为例，说明如何在外观创意上不断叠加树果、随机掉落与限时竞速等玩法机制，增添游戏深度并延长游玩时间。
+description: 增田顺一以此前构思的树木成长点子为例，说明如何在外观创意上不断叠加树果、随机掉落与限时竞速等玩法机制，增添游戏深度并延长游玩时间。
 search: true
 source:
   title: 増田順一 公式ブログ · アイディアの話２（重ねる）
@@ -42,16 +42,16 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">从平时映入眼帘的事物中</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想出</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大量点子</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">构思出</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大量创意点子</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">除此之外还有一种方法</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">除此之外还有另一种方法</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在想出的点子上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">再想出更多点子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不断添加、叠加上去</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在已有的点子上</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">再继续构思新点子</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不断补充、叠加上去的方法</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -60,24 +60,24 @@ entities:
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">前几天写过的树的<a class="gf-lineblog-source-link" href="https://lineblog.me/masudajunichi/archives/2923701.html" target="_blank" rel="noopener">点子</a></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">前几天写过的关于树的<a class="gf-lineblog-source-link" href="https://lineblog.me/masudajunichi/archives/2923701.html" target="_blank" rel="noopener">点子</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那并不是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那还算不上</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">玩法</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而是外观上的趣味</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">只是外观上的趣味</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">以这个想到的点子为基础</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">再进一步思考其他点子</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">再进一步构思新的点子</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">如果树会成长</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就会开花</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也可能结出树果！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">既然树会成长</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那就可能会开花</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也可能会结出树果！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -87,21 +87,21 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2955963/002-fa40cd334a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2955963/002-fa40cd334a.webp" alt="" loading="lazy" width="945" height="587"></a></figure>
 
-（带翅膀的爱心就是我设想的树果w）
+（带翅膀的爱心权当是树果，笑）
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">关注树果……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把注意力放在树果上……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">撞树</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让树果掉下来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">假设可以撞击大树</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把树果震落下来</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在1分钟内</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">能捡到多少个？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作个人排名</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在SNS上制作排名</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">设立个人排行榜</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在社交平台上也设立排行榜</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2955963/003-b9358d50dd.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2955963/003-b9358d50dd.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
@@ -116,42 +116,42 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">撞树</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">掉下来的树果数量是随机数</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">&lt;偶然的玩法&gt;</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">撞击大树后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">掉落的树果数量随机决定</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">&lt;偶然性的玩法&gt;</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在限定时间内捡树果</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">&lt;竞争的玩法&gt;</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在限定时间内比拼捡树果</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">&lt;竞争性的玩法&gt;</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增加了两种玩法</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这样一来，两种玩法</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就加入进来了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让点子叠加点子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增加玩法</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让内容更加丰富！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将点子层层叠加</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不断丰富玩法</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增添游戏的深度！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这样一来
     <br>
-就能成为可以玩更长时间的玩法！</div>
+就能变成让玩家玩得更久的玩法！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">怎样才能变得有趣？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">关键在于……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不是凭感觉……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而是里面包含了多少种玩法？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">答案就是这样！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“怎样做才会变得有趣？”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">其中的关键……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">并不在于凭感觉……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而在于“里面融入了多少种玩法？”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">答案正是如此！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

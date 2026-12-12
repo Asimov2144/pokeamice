@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年宝可梦音乐设计
+title: 【创作】宝可梦音乐的符号化设计
 date: '2016-04-30'
 permalink: /gamefreak-director/lineblog-3058571/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3058571
-gf_entry_title: 【创作】2016年宝可梦音乐设计
+gf_entry_title: 【创作】宝可梦音乐的符号化设计
 gf_original_title: ポケモン音楽は記号
 gf_archive: 2016-04
 gf_categories:
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【创作】2016年宝可梦音乐设计
+gf_translation_title: 【创作】宝可梦音乐的符号化设计
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一介绍如何用音乐表现城镇、宝可梦中心、道路、战斗与洞窟等不同场景。
-description: 增田顺一介绍如何用音乐表现城镇、宝可梦中心、道路、战斗与洞窟等不同场景。
+translation_status: proofread
+summary: 增田顺一以城镇、宝可梦中心、道路、战斗与洞窟为例，介绍自己如何将游戏音乐符号化，让玩家一听便能明白当前场景与氛围。
+description: 增田顺一以城镇、宝可梦中心、道路、战斗与洞窟为例，介绍自己如何将游戏音乐符号化，让玩家一听便能明白当前场景与氛围。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン音楽は記号
@@ -53,9 +53,9 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">只要听音乐
-就能明白身处的状况
-我会这样作曲
+<div class="gf-lineblog-line gf-lineblog-line--center">只要一听音乐
+就能明白当前所处的状况
+我一直是这样作曲的
 
 <br>
 
@@ -85,9 +85,9 @@ entities:
 <br>
 
 
-城镇里
-因为宝可梦不会突然冲出来
-所以要作为让人安心的地方！
+在城镇里
+因为不会有宝可梦突然跳出来
+所以要打造成让人安心的地方！
 
 <br>
 
@@ -98,9 +98,9 @@ entities:
 
 宝可梦中心
 
-总之就是安心又安全
+总之就是安心、安全
 
-作为能够帮人恢复的地方！
+要打造成能帮忙恢复的地方！
 
 <br>
 
@@ -111,8 +111,8 @@ entities:
 
 
         道路！
-道路要营造出冒险感，勇往直前！
-（初期是去邻镇买东西的感觉）
+道路要表现出冒险感，曲调要昂扬振奋！
+（初期则是去邻镇买东西般的感觉）
 
 <br>
 
@@ -123,8 +123,8 @@ entities:
 
 战斗！
 战斗是和不可思议的生物
-怪物交战，所以要让人感到害怕！
-（不过它们会成为伙伴，这一点也要考虑进去）
+怪兽交战，所以要营造出让人害怕的氛围！
+（不过它们也会成为伙伴，这一点也要兼顾）
 
 <br>
 
@@ -134,9 +134,9 @@ entities:
 
 
 洞窟！
-因为怪物会从任何地方
-突然冒出来
-所以要营造出诡异的感觉！
+因为无论从哪儿
+都会突然冒出怪兽
+所以要营造出诡异的氛围！
 
 <br>
 
@@ -153,8 +153,8 @@ entities:
 <br>
 
 
-无论正在做什么、身处什么状况
-都要让任何人都容易理解……
+正在做什么、处于怎样的状况
+为了让任何人都能轻松理解……
 
 <br>
 
@@ -175,7 +175,7 @@ entities:
 <br>
 
 
-把它清楚地符号化
+将其简单明了地符号化
 
 <br>
 
@@ -193,10 +193,10 @@ entities:
 
 
 不只是音乐
-角色设定和
-构成等方面
-也都可以运用
-所以请一定试试看哦！
+在角色设定和
+结构编排等方面
+也都能派上用场
+大家一定要试试看哦！
 
 <br>
 
@@ -209,7 +209,7 @@ entities:
 <br>
 
 
-下回再见啦！
+Ciao！
 <br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016横滨名古屋签名会
+title: 【活动】2016年横滨与名古屋签名会
 date: '2016-04-13'
 permalink: /gamefreak-director/lineblog-2778110/
 categories:
@@ -14,16 +14,16 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2778110
-gf_entry_title: 【活动】2016横滨名古屋签名会
+gf_entry_title: 【活动】2016年横滨与名古屋签名会
 gf_original_title: 整えました！
 gf_archive: 2016-04
 gf_categories: []
 gf_source_tags: []
-gf_translation_title: 【活动】2016横滨名古屋签名会
+gf_translation_title: 【活动】2016年横滨与名古屋签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一为周末横滨与名古屋的签名会做好准备，邀请大家前来见面、握手。
-description: 增田顺一为周末横滨与名古屋的签名会做好准备，邀请大家前来见面、握手。
+translation_status: proofread
+summary: 增田顺一在周末的宝可梦中心横滨店与名古屋店签名会前特意理发打理好仪容，并热情邀请大家前来见面握手。
+description: 增田顺一在周末的宝可梦中心横滨店与名古屋店签名会前特意理发打理好仪容，并热情邀请大家前来见面握手。
 search: true
 source:
   title: 増田順一 公式ブログ · 整えました！
@@ -36,54 +36,55 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">本周末</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">本周末，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">星期六</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心横滨</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">星期日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心名古屋</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">签名会！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">周六在</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心横滨店，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">周日在</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心名古屋店</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">举办签名会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在和大家见面之前</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我已经</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">好好准备好了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在和大家见面之前，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把发型好好</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">打理了一番！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2778110/001-d72de9811e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2778110/001-d72de9811e.webp" alt="" loading="lazy" width="578" height="810"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请来横滨和名古屋</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">欢迎来横滨和名古屋</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">玩哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">到时候见！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们握手吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来见面吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来握手吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">4月16日星期六</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心横滨</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">4月16日（周六）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心横滨店</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://voice.pokemon.co.jp/stv/2016/04/416-1.html" target="_blank" rel="noopener">http://voice.pokemon.co.jp/stv/2016/04/416-1.html</a>
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">4月17日星期日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心名古屋</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">4月17日（周日）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心名古屋店</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://voice.pokemon.co.jp/stv/2016/04/-2016417-202016-2016.html" target="_blank" rel="noopener">http://voice.pokemon.co.jp/stv/2016/04/-2016417-202016-2016.html</a>
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">期待</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常期待</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">和大家见面！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016增田博客启程
+title: 【日记】2016年增田LINE BLOG启程
 date: '2016-03-31'
 permalink: /gamefreak-director/lineblog-2413352/
 categories:
@@ -14,16 +14,16 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2413352
-gf_entry_title: 【日记】2016增田博客启程
+gf_entry_title: 【日记】2016年增田LINE BLOG启程
 gf_original_title: はじめまして！　ポケモンのマスダです！
 gf_archive: 2016-03
 gf_categories: []
 gf_source_tags: []
-gf_translation_title: 【日记】2016增田博客启程
+gf_translation_title: 【日记】2016年增田LINE BLOG启程
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在开设个人博客的第一篇日记中介绍自己、工作内容，以及今后将分享的宝可梦、创作和音乐话题。
-description: 增田顺一在开设个人博客的第一篇日记中介绍自己、工作内容，以及今后将分享的宝可梦、创作和音乐话题。
+translation_status: proofread
+summary: 增田顺一在开设个人LINE BLOG的首篇日记中作自我介绍，回顾自己在《宝可梦 红·绿》音乐音效制作及日常开发考察中的工作，并预告今后将分享宝可梦、创作与音乐等话题。
+description: 增田顺一在开设个人LINE BLOG的首篇日记中作自我介绍，回顾自己在《宝可梦 红·绿》音乐音效制作及日常开发考察中的工作，并预告今后将分享宝可梦、创作与音乐等话题。
 search: true
 source:
   title: 増田順一 公式ブログ · はじめまして！　ポケモンのマスダです！
@@ -33,21 +33,26 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 红·绿
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦公司
+  events:
+  - 宝可梦世界锦标赛
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">大家好！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从今天起，LINE博客</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正式开始啦☆</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从今天起，LINE BLOG</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正式开博啦☆</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《Pocket Monsters》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">简称“宝可梦”！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我担任游戏总监并负责作曲</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我是增田顺一。</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我是担任总监与作曲的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田顺一。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -58,9 +63,9 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">＊职务＊</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">GAME FREAK 董事兼开发本部长
+<div class="gf-lineblog-line gf-lineblog-line--center">Game Freak 董事兼开发本部长
     <br>
-宝可梦公司董事</div>
+宝可梦公司 董事</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -75,8 +80,8 @@ entities:
 <br>
 
 
-＊工作内容＊宝可梦 以及</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">各种各样的游戏制作
+＊工作内容＊以宝可梦为首，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">参与各种各样的游戏制作
     <br>
 
 <br>
@@ -84,7 +89,7 @@ entities:
 <br>
 
 <br>
-还有！！！</div>
+此外！！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2413352/003-5f525a99c2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2413352/003-5f525a99c2.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -94,16 +99,16 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2413352/004-7dcfb7fa3b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2413352/004-7dcfb7fa3b.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去参加宝可梦世界大赛……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">去参加宝可梦世界锦标赛……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">有时候……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有时还会……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2413352/005-56c1ec85d9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2413352/005-56c1ec85d9.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去考察正在开发的游戏……等等</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为正在开发的游戏实地考察……等等</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -115,13 +120,13 @@ entities:
 
 
 <br>
-「宝可梦 红·绿」中</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">音乐
+在《宝可梦 红·绿》中，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">音乐、
     <br>
-音效
+音效、
     <br>
-宝可梦的叫声也</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">全都是我做的！
+乃至宝可梦的叫声</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">全都是我制作的！
     <br>
 
 <br>
@@ -131,39 +136,39 @@ entities:
 <br>
 
 <br>
-宝可梦的事情当然</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有创作方面的事</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以及音乐方面的事</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我想和大家聊聊各种各样的话题！</div>
+关于宝可梦的话题自不必说，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">关于创作的话题、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有关于音乐的话题等等，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我都想在这里广泛地和大家分享！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2413352/007-100c49e17d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2413352/007-100c49e17d.webp" alt="" loading="lazy" width="639" height="852"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（我家的琪琪）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（我家的Kiki）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">之前是以专栏的形式</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">写在公司官网上的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这次有了这样的机会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以就转到LINE博客来了。</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">此前我一直以专栏的形式</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在公司官网上撰文，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这次有幸获得机会，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">便迁移到了LINE BLOG。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我希望能用和专栏、推特不同的感觉</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把想说的内容分享给大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而且还能留下大家的留言</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">感觉真不错！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">希望能以不同于专栏和Twitter的感觉</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">向大家传递各种信息，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且还能留存大家的留言，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">觉得真不错呀！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请大家！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请大家！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一定要多多留言哦！！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请一定！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请一定！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">多多给我留言哦！！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
-那么</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还请大家多多关照！</div>
+那么，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后还请大家多多关照！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>

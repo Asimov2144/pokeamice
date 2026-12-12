@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016横滨中华街与北京烤鸭
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一回忆童年逛横滨中华街时，被带着脸的北京烤鸭吓到，如今仍对它印象深刻。
-description: 增田顺一回忆童年逛横滨中华街时，被带着脸的北京烤鸭吓到，如今仍对它印象深刻。
+translation_status: proofread
+summary: 增田顺一趁着行程去横滨中华街吃午餐，感慨自助餐厅变多的同时，回忆起童年被带鸭头的北京烤鸭吓到的难忘往事。
+description: 增田顺一趁着行程去横滨中华街吃午餐，感慨自助餐厅变多的同时，回忆起童年被带鸭头的北京烤鸭吓到的难忘往事。
 search: true
 source:
   title: 増田順一 公式ブログ · 中華街
@@ -41,14 +41,14 @@ entities:
 ---
 
 <br>
-既然难得来一次
+既然难得来一趟
 午餐就去
-横滨中华街吧！
+横滨中华街！
 <br>
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2834736/001-7a69c1f201.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2834736/001-7a69c1f201.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 <br>
-比以前多了好多自助餐……
+自助餐厅比以前变多了……
 真让人难过……
 <br>
 <br>
@@ -58,8 +58,8 @@ entities:
 对了对了！
 <br>
 小时候
-有人带我来中华街，
-让我觉得害怕的是……
+被带来中华街时
+让我觉得害怕的就是……
 <br>
 <br>
 <br>
@@ -73,7 +73,7 @@ entities:
 <br>
 
 
-长着脸的北京烤鸭！！
+带鸭头的北京烤鸭！！
 
 
 <br>
@@ -88,7 +88,7 @@ entities:
 <br>
 
 
-（因为害怕，所以没靠近就拍了下来（笑））
+（因为害怕，没敢凑近拍，笑）
 
 
 <br>
@@ -103,15 +103,15 @@ entities:
 <br>
 
 
-哇！
-好可怜！！
+“哇！
+好可怜！！”
 
 
 <br>
 
 
 小时候的我
-就这么想（笑）
+就是这么想的（笑）
 
 
 <br>
@@ -128,7 +128,7 @@ entities:
 
 所以增田对中华街的印象
 直到现在
-仍然是北京烤鸭（笑）
+依然是北京烤鸭（笑）
 
 <br>
 

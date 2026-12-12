@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年GAME FREAK工作日常
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一记录前往公司、入口地球装置、自己的办公桌，以及激励自己做出好东西的钥匙卡。
-description: 增田顺一记录前往公司、入口地球装置、自己的办公桌，以及激励自己做出好东西的钥匙卡。
+translation_status: proofread
+summary: 增田顺一记录乘电车前往GAME FREAK上班的日常，分享公司入口的地球装置、自己的办公桌，以及印着“做出好东西！”的员工门禁卡。
+description: 增田顺一记录乘电车前往GAME FREAK上班的日常，分享公司入口的地球装置、自己的办公桌，以及印着“做出好东西！”的员工门禁卡。
 search: true
 source:
   title: 増田順一 公式ブログ · 日常
@@ -47,43 +47,43 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">GAME FREAK公司</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">株式会社 GAME FREAK</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2880077/001-f31c9c0c9a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2880077/001-f31c9c0c9a.webp" alt="" loading="lazy" width="639" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">入口处</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">有一颗地球</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正在缓缓转动</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正缓缓转动着</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2880077/002-28d22bb98c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2880077/002-28d22bb98c.webp" alt="" loading="lazy" width="621" height="840"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这是为了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是怀着</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把目光投向全世界所有</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">玩家吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“把目光投向全世界</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所有的玩家吧！”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们赋予了这样的含义</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">并制作出来的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这样的寓意</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">打造而成的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田的桌子</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田的办公桌</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2880077/003-d69dd66ec7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2880077/003-d69dd66ec7.webp" alt="" loading="lazy" width="576" height="768"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然乱七八糟的（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然乱糟糟的（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我一直都在</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这里开发游戏！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我平时就是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在这里开发游戏的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作文件、收发邮件</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">整理游戏创意！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">写写文档、发发邮件</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">整理整理游戏创意！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -100,13 +100,14 @@ entities:
 <br>
 
 
-GAME FREAK的
-钥匙卡
+增田手里拿着的
+GAME FREAK
+门禁卡
 
 <br>
 
 
-这里写着
+上面写着
 
 <br>
 
@@ -141,15 +142,15 @@ GAME FREAK的
 
 
 无论什么时候
-只要看看这张钥匙卡
-心情就会再次振奋起来，想着
-做出好东西吧！……
+只要看到这张门禁卡
+心里就会重新燃起
+“做出好东西！”的干劲……
 
 <br>
 
 
-其中寄托着
-这样的愿望
+其中就寄托着
+这样的心愿
 </div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -157,16 +158,16 @@ GAME FREAK的
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">截至昨天的签名会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和大家热热闹闹地相处</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">直到昨天的签名会上</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和大家热热闹闹地在一起</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的非常开心</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去公司上班的普通日常</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也很开心！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而去公司上班的普通日常</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也同样很快乐！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

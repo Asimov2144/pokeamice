@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年皮卡丘美食
+title: 【日记】2016年肯德基与宝可梦周边
 date: '2016-04-24'
 permalink: /gamefreak-director/lineblog-2991585/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2991585
-gf_entry_title: 【日记】2016年皮卡丘美食
+gf_entry_title: 【日记】2016年肯德基与宝可梦周边
 gf_original_title: 大好きだけど我慢してたのに・・
 gf_archive: 2016-04
 gf_categories:
 - 食べもの飲みもの
 gf_source_tags: []
-gf_translation_title: 【日记】2016年皮卡丘美食
+gf_translation_title: 【日记】2016年肯德基与宝可梦周边
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录为喜欢的美食破戒，配上皮卡丘餐垫与特制桶装套餐，最后笑说自己实在太纵容自己。
-description: 记录为喜欢的美食破戒，配上皮卡丘餐垫与特制桶装套餐，最后笑说自己实在太纵容自己。
+translation_status: proofread
+summary: 增田顺一分享自己虽一直忍着没吃最爱的肯德基，却以想要呱呱泡蛙周边为由破戒大快朵颐，还盯上了可爱的皮卡丘餐垫与特制桶装套餐，笑称对自己太过纵容。
+description: 增田顺一分享自己虽一直忍着没吃最爱的肯德基，却以想要呱呱泡蛙周边为由破戒大快朵颐，还盯上了可爱的皮卡丘餐垫与特制桶装套餐，笑称对自己太过纵容。
 search: true
 source:
   title: 増田順一 公式ブログ · 大好きだけど我慢してたのに・・
@@ -48,14 +48,14 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">明明最喜欢……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明明一直忍着……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直忍着没吃……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还是吃掉了……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">结果还是吃掉了……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我想要这个……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“我是想要这只小家伙啊……”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -68,7 +68,7 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">什么的……
+<div class="gf-lineblog-line gf-lineblog-line--center">这种话……
 
 
 <br>
@@ -80,7 +80,7 @@ entities:
 <br>
 
 
-说到底也不能算是借口啊（笑）
+根本算不上借口啊（笑）
 
 
 <br>
@@ -90,9 +90,9 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不过真的特别</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">好吃，</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那就算了吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不过真是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">太好吃了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那就原谅自己吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">对自己太宽容了（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -112,11 +112,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">特制桶装套餐啊……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">感觉自己好像会买，真可怕（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真怕自己会忍不住去买啊（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 
