@@ -20938,7 +20938,7 @@ quotes:
   reported: true
   kind: question
   hook: 《X·Y》伙伴对战曲藏着哪些旋律致敬？
-  zh: 在《宝可梦 X·Y》中，与旅途中伙伴进行宝可梦对战时播放的《战斗！朋友》，出自声音总监景山将太之手。这首曲子融入了与伙伴们的活动曲（朋友的主题《初次见面！》）的旋律，以及《宝可梦 黑·白》中黑连、白露战里“我认为是增田（顺一先生）风格旋律”（景山先生语）等元素。除了符合宝可梦战斗曲的“传统”之外，还加入了景山先生独有的“隐藏风味”。
+  zh: 在《宝可梦 X·Y》中，与旅途中伙伴们进行宝可梦对战时响起的《战斗！朋友》，出自声音总监景山将太先生之手。这首乐曲不仅融入了伙伴们的剧情曲（朋友主题曲《初次见面！》）的旋律，还汲取了《宝可梦 黑·白》的黑连·白露对战曲，以及“我心目中增田（顺一先生）风格的旋律”（景山先生语）等元素。在承袭宝可梦战斗曲一贯“传统”的同时，也加入了景山先生独有的“秘密调味”。
   ja: 『ポケモン X・Y』のうち、旅の仲間たちとのポケモン勝負で流れる「戦闘！ともだち」は、サウンドディレクターの景山将太さんの手によるもの。仲間たちとのイベント曲（ともだちのテーマ「はじめまして！」）のメロディや、『ポケモンブラック・ホワイト』のチェレン・ベル戦、「僕が増田（順一さん）節だと考えるメロディ」（景山さん談）なども取り入れたという1曲。ポケモンの戦闘曲らしい「伝統」に加え、景山さんならではの「隠し味」も取り入れられているのだ。
   lang: ja
   year: 2013
@@ -20961,7 +20961,7 @@ quotes:
   reported: false
   kind: quote
   hook: 景山将太：声音团队最初只有我一个人
-  zh: 是从2010年10月开始的，所以开发周期将近3年，是一个非常长的项目。项目启动之初，声音方面只有我一个人。因为佐藤和足立当时还在做别的项目。
+  zh: 我是从2010年10月开始参与的，算下来开发周期将近3年，是一个非常漫长的项目。项目刚启动时，声音这边其实只有我一个人，因为佐藤和足立当时还在负责其他项目。
   ja: 2010年の10月からですので、開発期間3年弱という非常に長いプロジェクトでした。プロジェクトが立ち上がった当初、サウンドは僕1人だったんですよ。佐藤と足立は別のプロジェクトをやっていたこともあって。
   lang: ja
   year: 2013
@@ -20985,7 +20985,7 @@ quotes:
   reported: false
   kind: quote
   hook: 景山将太：道馆馆主曲是增田最先创作的
-  zh: 不过，从增田的角度来说，这是有意为之的。这是增田发出的「尽管这么放开手脚也没关系」的信息。因为这首道馆馆主的曲子，是增田在《宝可梦 X·Y》里最先创作的曲子。
+  zh: 不过在增田看来，他是有意这么做的。这是增田向我们传递的信息——“放飞到这种程度也没关系哦”。因为这首道馆馆主战配乐，正是增田为《宝可梦 X·Y》创作的第一首曲子。
   ja: ですが、これは増田からすると、意図的に狙ってやってるんです。増田からの「これぐらいぶっ飛んじゃっていいんだからね」っていうメッセージ。というのも、このジムリーダーの曲は、増田が『ポケモン X・Y』で最初に作った曲なんです。
   lang: ja
   year: 2013
@@ -21009,7 +21009,7 @@ quotes:
   reported: false
   kind: quote
   hook: 佐藤仁美：钢琴弹得不好，每两小节全用右手
-  zh: 那个啊，我钢琴弹得不好。每两小节全部用右手，左手部分也全部用右手……花了一天时间。
+  zh: 那个嘛，我钢琴弹得实在太差了，只能两小节两小节地分段录，全都用右手弹，连左手声部也是用右手弹完的……整整花了一天时间。
   ja: あれはもう、私はピアノが弾くの下手なんで。2小節ずつ全部右手で、左手のやつも全部右手で…。1日かけて。
   lang: ja
   year: 2013
@@ -37088,7 +37088,7 @@ quotes:
   reported: false
   kind: question
   hook: Niantic为何自称是科技公司而非传统游戏公司？
-  zh: 与其说 Niantic 是一家游戏公司，不如说它是一家科技公司。我们专注于增强现实，也始终追随着玩家的游玩方式。所以，如果玩家用手机玩，我们就会在手机上提供游戏；但再过十年、二十年，也许我们连手机怎么用都快忘了。
+  zh: 与其说 Niantic 是一家游戏公司，不如说它是一家科技公司；它专注于增强现实，也始终追随着玩家的游玩方式。所以，只要玩家还在用手机，我们就会留在手机上；但再过十年、二十年，也许我们甚至都想不起用手机是什么感觉了。
   ja: Mais do que uma empresa de games, a Niantic é uma empresa de tecnologia; ela foca na realidade aumentada e ela sempre vai atrás da forma como o jogador joga. Então, se o jogador estiver nos celulares, estaremos nos celulares, mas daqui a dez, vinte anos, talvez a gente nem saiba mais como é usar o celular.
   lang: pt
   year: 2024
@@ -37113,7 +37113,7 @@ quotes:
   reported: false
   kind: question
   hook: 《Pokémon GO》如何把变隐龙藏进宝可补给站？
-  zh: 因为它是一只小变色龙，所以它会藏在宝可补给站里。当你想转动补给站获取道具时，会发现转不动，因为有什么东西挡住了。你得点它几下，才能让变隐龙出现在地图上。
+  zh: 因为它是一只小变色龙，所以会藏在宝可补给站里。当你试着转动补给站获取道具时，却发现转不动，因为有什么东西挡住了。你得戳它几下，变隐龙才会出现在地图上。
   ja: Como ele é um camaleãozinho, ele estava oculto nas Poképaradas. Então, você tentava girar para obter os itens, mas você não conseguia, porque tinha alguma coisa impedindo isso. Então, você precisava cutucá-la para o Kecleon aparecer no mapa.
   lang: pt
   year: 2024
@@ -37136,7 +37136,7 @@ quotes:
   reported: false
   kind: question
   hook: 大葱鸭在《Pokémon GO》的进化条件如何致敬正作？
-  zh: 另一个例子是大葱鸭［伽勒尔的样子］进化为葱游兵。在主机游戏里，你需要让它的攻击击中要害才能进化；而在《Pokémon GO》里，你需要投出 Excellent。从某种意义上说，这也相当于击中要害。
+  zh: 另一个例子是大葱鸭［伽勒尔的样子］进化为葱游兵。在主机游戏里，你需要让它的攻击击中要害才能进化；而在《Pokémon GO》里，你需要投出“Excellent”，从某种意义上说，这也相当于一种击中要害。
   ja: 'Outro exemplo: Farfetch''d [de Galar] virando o Sirfetch''d. Nas versões para videogame, você precisa acertar golpes críticos para ele evoluir. No Pokémon GO, você precisa fazer jogadas excelentes, que são uma forma de acerto crítico, de certa forma.'
   lang: pt
   year: 2024
@@ -38247,7 +38247,7 @@ quotes:
   reported: false
   kind: question
   hook: 巴西福塔莱萨《Pokémon GO》狂欢节活动吸引了多少人？
-  zh: 2025年，我们已经开展了首次狂欢节配套活动；我们在福塔莱萨举办了 Pokémon GO Tour 线下活动，与当地社群和政府合作，开展了一项吸引了近1万名狂欢节参与者的活动。
+  zh: 2025年，我们已经开展了首次狂欢节主题活动；还在福塔莱萨举办了 Pokémon GO Tour 线下活动，与当地社群和政府携手合作，打造出一场吸引近1万名狂欢节参与者的活动。
   ja: Em 2025, a gente já fez a nossa primeira ativação de Carnaval; tivemos o Pokémon GO Tour em Fortaleza, um evento presencial que contou com a colaboração da comunidade e do governo locais, para realizar uma atividade que trouxe quase 10 mil pessoas do Carnaval.
   lang: pt
   year: 2025
@@ -38270,7 +38270,7 @@ quotes:
   reported: false
   kind: question
   hook: 圣保罗《Pokémon GO》城市狩猎有多少海外玩家专程赴约？
-  zh: 一个例子就是刚过去的12月在圣保罗举行的城市狩猎活动。当时圣保罗来了数万名玩家，很棒的一点是，其中27%的玩家来自巴西以外。自然有不少来自南锥体地区的玩家，也有许多北美玩家，但同时还有大量欧洲玩家：德国人、意大利人、法国人、西班牙人和葡萄牙人都来到这里游玩。也有来自日本的玩家，人数相对少一些，却依然不容忽视。想想看，他们横跨了整个地球来参加我们的活动，看看我们带来的精彩内容，以及我们与训练家一起开展的不同体验。
+  zh: 一个例子就是刚过去的12月在圣保罗举行的城市狩猎（City Safari）活动。当时圣保罗迎来了数万名玩家，非常棒的一点是，其中27%的玩家来自巴西以外。自然有不少来自南锥体地区的玩家，也有许多北美玩家，但同时还有大量欧洲玩家：德国人、意大利人、法国人、西班牙人和葡萄牙人都来到这里游玩。此外也有来自日本的玩家，人数虽然相对少一些，却依然不容忽视。想想看，他们横跨了整个地球来参加我们的活动，看看我们带来的精彩内容，以及我们与训练家们共同打造的别样体验。
   ja: 'Um exemplo disso foi o Safari Urbano, que aconteceu agora em dezembro em São Paulo. A gente teve dezenas de milhares de jogadores aqui em São Paulo e algo muito legal é que a gente teve 27% de jogadores de fora do Brasil. A gente teve, naturalmente, muita gente do Cone Sul, a gente teve muitos norte-americanos, mas a gente teve uma grande quantidade também de europeus: alemães, italianos, franceses, espanhóis e portugueses aqui jogando. Também tivemos uma quantidade menor, mas relevante, de jogadores vindo do Japão. Imagina, eles cruzaram o planeta para jogar o nosso evento, para ver as coisas legais que a gente está trazendo, as coisas diferentes que a gente está fazendo com os nossos treinadores.'
   lang: pt
   year: 2025
@@ -38293,7 +38293,7 @@ quotes:
   reported: false
   kind: question
   hook: 巴西在《Pokémon GO》全球市场中处于怎样的位置？
-  zh: 我们对此非常高兴，特别是在看到成果和数字的时候。巴西是《Pokémon GO》最重要的市场之一。在为游戏带来最多玩家的地区中，巴西位居全球前三，能与日本、美国等宝可梦非常受欢迎的国家相比。按每月活跃玩家人数计算，我们也位居前十。所以，巴西一直在成长，也一直在展现对《Pokémon GO》的热爱。这让我们无比开心，因为它说明我们的工作做对了，正在朝正确的方向前进，而我们的想法就是继续做得更多。
+  zh: 我们对此非常高兴，尤其是在看到这些成果和数据的时候。巴西是《Pokémon GO》最重要的市场之一。在为游戏带来最多玩家的地区中，巴西位列全球前三，能与日本、美国等宝可梦非常受欢迎的国家相提并论。按月活跃玩家人数计算，我们也位居前十。因此，巴西一直在成长，也不断展现着对《Pokémon GO》的热爱。这让我们无比开心，因为它证明我们的工作做对了，正走在正确的方向上，而我们的想法就是继续做得更多。
   ja: A gente fica muito feliz com isso, principalmente quando conseguimos ver os resultados, os números. O Brasil é um dos mercados mais importantes para o Pokémon GO. O país está no top 3 do mundo em regiões que mais trazem jogadores. A gente se compara com alguns países em que Pokémon é muito grande, como o Japão, os Estados Unidos e afins. Estamos no top 10 de número de jogadores ativos mensalmente. Então, o Brasil tem crescido, tem demonstrado amor ao Pokémon GO, e para a gente isso é uma felicidade incrível, porque demonstra que a gente está trabalhando certo, a gente está seguindo na direção correta, e a ideia é que a gente continue fazendo cada vez mais.
   lang: pt
   year: 2025
@@ -40437,7 +40437,7 @@ quotes:
   reported: false
   kind: question
   hook: 《Pokémon GO》哪项玩法反向影响了宝可梦正作？
-  zh: 我认为宝可梦系列确实很了不起，因为整个系列里有太多可以汲取灵感的东西。不过，也有一些《Pokémon GO》的要素被引入了正作。仔细想想，团体战的概念最初出现在《Pokémon GO》中，后来也被改编进了正作。
+  zh: 我认为宝可梦系列真的很了不起，整个系列里有太多值得汲取灵感的内容。不过，也有一些来自《Pokémon GO》的要素被输出到了系列正作中。仔细想想，团体战的概念最初就是出现在《Pokémon GO》里的，后来也被改编并引入了系列正作。
   ja: Acredito que a franquia Pokémon é realmente incrível no sentido de que há muito em que se inspirar através da série. Mas também há elementos de Pokémon GO que foram exportados para os jogos principais. Se você pensar bem, o conceito de raids apareceu inicialmente em Pokémon GO e foi adaptado para os jogos principais também.
   lang: pt
   year: 2026
@@ -40459,7 +40459,7 @@ quotes:
   reported: false
   kind: question
   hook: 《Pokémon GO》为何始终坚持地区限定宝可梦机制？
-  zh: 你需要前往特定地点才能参与某件事、触发某件事。地区限定宝可梦就是很好的例子，因为如果我们让那只宝可梦随处可得，它就会失去那份魔力，对吧？
+  zh: 你需要前往特定地点，才能参与某些内容、触发某些体验。地区限定宝可梦就是一个很好的例子——因为如果我们在任何地方都开放这种宝可梦，它就会失去那份魔力，对吧？
   ja: Você precisa ir a locais específicos para engajar com algo, ativar algo. Os Pokémon regionais são um grande exemplo disso, pois, se liberássemos esse Pokémon em qualquer lugar, ele perderia essa magia, certo?
   lang: pt
   year: 2026
@@ -40481,7 +40481,7 @@ quotes:
   reported: false
   kind: question
   hook: 《Pokémon GO》十周年全球GO Fest有何特别安排？
-  zh: 玩家可以在东京、哥本哈根和芝加哥的 GO Fest，以及稍后举行的全球 GO Fest 中期待这些内容。今年的全球活动将免费举行，这非常令人兴奋，因为世界各地的玩家都能参与。
+  zh: 玩家可以在东京、哥本哈根和芝加哥的 GO Fest，以及稍后举行的 GO Fest 全球活动中期待这些内容。今年的全球活动将免费开放，这非常令人兴奋，因为世界各地的玩家都能参与其中。
   ja: Os jogadores podem esperar por isso nos GO Fest de Tóquio, Copenhague e Chicago, e mais tarde no GO Fest Global, que neste ano será gratuito — o que é muito empolgante, pois jogadores de todos os lugares poderão participar.
   lang: pt
   year: 2026

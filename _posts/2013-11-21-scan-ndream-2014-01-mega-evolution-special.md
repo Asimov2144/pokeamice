@@ -38,12 +38,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照原刊页图复核正文、图注、附栏及阅读顺序；封面按图版保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -128,7 +129,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 今回の『ポケットモンスター Ｘ・Ｙ』は、22ページ総特集。バトルにチャレンジしたい人、冒険のヒントが欲しい人、さらに深くカロス地方を知りたい人…新参からベテランまで、すべてのトレーナーをフォローする3大企画でお送りします！ まずは続々明らかになった新たな「メガシンカ」ポケモンたちについて、最新情報＆ニンドリ的バトル論から！
-    translation: 本次《宝可梦 X·Y》为22页总特辑。想挑战对战的人、想要冒险提示的人、想更深入了解卡洛斯地区的人……从新手到老手，我们用三大企划为所有训练家提供支持！首先，从陆续公开的新“超级进化”宝可梦的最新情报与Nindori式对战论开始！
+    translation: "本期《宝可梦 X·Y》推出22页总特辑。无论你是想挑战对战、寻找冒险提示，还是想更深入了解卡洛斯地区……从新手到老手，我们以三大企划全方位助力所有训练家！首先就从陆续揭晓的新“超级进化”宝可梦的最新情报与Nintendo DREAM式对战论开始！"
     scan_box:
       - 449
       - 424
@@ -144,7 +145,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: INDEX新ポケモン編P6メガシンカポケモンの魅力を語りつくす！ポケモンバトルの根底を大きく変える、メガシンカポケモンたち。新たに明らかになった12匹の能力を徹底解剖！
-    translation: INDEX 新宝可梦篇 P6 畅谈超级进化宝可梦的魅力！大幅改变宝可梦对战根基的超级进化宝可梦。彻底解剖新公开的12只的能力！
+    translation: "INDEX 新宝可梦篇 P6 畅谈超级进化宝可梦的魅力！从根本上大幅改变宝可梦对战的超级进化宝可梦登场，彻底解析新揭晓的12只宝可梦的能力！"
     scan_box:
       - 1008
       - 469
@@ -161,7 +162,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 全力サポートガイドALLトレーナーバトルも冒険も100％楽しむ！
-    translation: "面向所有训练家的全力支援指南——对战与冒险都要百分百尽兴！"
+    translation: "面向所有训练家的全力支援指南——对战与冒险都要100%尽兴！"
     scan_box:
       - 25
       - 461
@@ -178,7 +179,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 目指せ最強トレーナー！新たなメガシンカ 新ポケモン編
-    translation: 目标最强训练家！新的超级进化 新宝可梦篇
+    translation: "目标最强训练家！全新的超级进化 新宝可梦篇"
     scan_box:
       - 418
       - 721
@@ -194,7 +195,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ミスターＭ ワシがニンドリポケモン班の総代、ミスターＭである！ ＭはメガシンカのＭだから覚えておくように。
-    translation: "M先生 我就是Nindori宝可梦组的代表，M先生！M是超级进化的M，给我记住了。"
+    translation: "M先生：老夫便是Nintendo DREAM宝可梦组的总代表——M先生！M是超级进化（Mega）的M，可要记牢了。"
     scan_box:
       - 432
       - 1008
@@ -210,7 +211,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ヒロポン ウォーッ！ まさと君、せっかく謎の人物・ミスターＭが来てくれたんだから、いろいろポケモンについて聞いちゃえよ！ こんな謎の人物、めったに来ないよ！
-    translation: "ヒロポン 喔——！まさと君，难得神秘人物M先生都来了，就多问他一些关于宝可梦的事吧！这种神秘人物可不常来啊！"
+    translation: "Hiropon：喔——！Masato君，难得神秘人物M先生大驾光临，快多问他些宝可梦的事吧！这种神秘人物可不常来啊！"
     scan_box:
       - 432
       - 1135
@@ -226,7 +227,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: まさと えらく唐突ですね！ …えーと、では、いちばん強いメガシンカポケモンってなんなんですかね？ミスターＭ ストレートなことを聞いてくるのぉ！
-    translation: "まさと 这也太突然了吧！……呃，那么，最强的超级进化宝可梦是什么？M先生 问得可真直接啊！"
+    translation: "Masato：这也太突然了吧！……呃，那我就问了，最强的超级进化宝可梦究竟是哪一只呢？ M先生：问得可真直接啊！"
     scan_box:
       - 432
       - 1262
@@ -242,7 +243,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: まさと すいません、僕は図鑑集め派で、バトルはあんまり詳しくないんです…。ミスターＭ そうだな、結論から言っておくと、どんな相手にも勝てる「最強のポケモン」なんてものはいないだろう。だが、ポケモンたちの力を最大限に引き出す「最強のトレーナー」なら目指すことはできる！
-    translation: "まさと：不好意思，我是收集图鉴派的，对战不太懂……。M先生：这样啊，先说结论吧，不存在能战胜任何对手的「最强宝可梦」。但是，以最大限度发挥宝可梦们力量的「最强训练家」为目标是可以做到的！"
+    translation: "Masato：不好意思，我是图鉴收集派的，对战不太懂…… M先生：这样啊，先说结论吧，能战胜任何对手的“最强宝可梦”恐怕是不存在的。但能够最大限度激发宝可梦力量的“最强训练家”，却是可以立志成为的！"
     scan_box:
       - 803
       - 997
@@ -258,7 +259,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ヒロポン ウォーッ！ ミスターＭがいいこと言ってる！
-    translation: "ヒロポン：哇！M先生说得真好！"
+    translation: "Hiropon：喔——！M先生说得真好！"
     scan_box:
       - 803
       - 1262
@@ -274,7 +275,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: まさと うーん、具体的には何をどうすれば？ミスターＭ 「メガシンカ」に目を付けたのはとてもいいぞ！ チームでメガシンカできるのは1回のバトルで1匹だけでもあるしのぉ。強いポケモンチームを作るためには、「まずどのメガシンカポケモンを使うか」考えるのが近道だな！
-    translation: "まさと：嗯，具体要怎么做？M先生：关注「超级进化」是非常好的！一支队伍在一次对战中只能让一只宝可梦超级进化。要组建强大的宝可梦队伍，「首先决定用哪只超级进化宝可梦」是捷径！"
+    translation: "Masato：嗯，具体该怎么做呢？ M先生：你把目光投向“超级进化”，眼光非常不错！毕竟每场对战中，一支队伍只能让一只宝可梦超级进化。想要组建强大的宝可梦队伍，“先想好要用哪只超级进化宝可梦”就是捷径啊！"
     scan_box:
       - 803
       - 1329
@@ -290,7 +291,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: まさと なるほど、メガシンカポケモンを核にして、他のポケモンたちも決めていけばいいわけですね。
-    translation: まさと：原来如此，以超级进化宝可梦为核心，再决定其他宝可梦就可以了。
+    translation: "Masato：原来如此，以超级进化宝可梦为核心，再去决定其他宝可梦就行了呢。"
     scan_box:
       - 803
       - 1577
@@ -306,7 +307,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ミスターＭポケモンに詳しい謎の人。いろいろと修行に明け暮れる毎日で、たまに編集部にフラリと遊びに来るとの噂。肉にも詳しいとのウワサ
-    translation: "M先生：熟悉宝可梦的神秘人物。每天忙于各种修行，传闻偶尔会溜到编辑部来玩。还据说对肉类也很了解。"
+    translation: "M先生：精通宝可梦的神秘人物。据说每天都埋头于各种修行，偶尔会晃悠到编辑部来串门。还传闻他对肉类也颇有研究。"
     scan_box:
       - 1169
       - 997
@@ -322,7 +323,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ヒロポンゲーム編集者。ゲームばかりしている。本格的にポケモンバトルを始めたのは今作から。考え抜いた作戦がすべて裏目に出る特殊能力の持ち主
-    translation: ヒロポン：游戏编辑。总是在玩游戏。从本作开始正式进行宝可梦对战。拥有绞尽脑汁想出的作战全部适得其反的特殊能力。
+    translation: "Hiropon：游戏编辑，整天都在玩游戏。从本作起才正式投入宝可梦对战。身怀“绞尽脑汁想出的战术全都会适得其反”的特殊能力。"
     scan_box:
       - 1169
       - 1186
@@ -338,7 +339,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: まさとゲーム編集者。ゲームばかりしている。今は全国図鑑集めに夢中。『ポケモンバンク』『ポケムーバー』のサービス開始が楽しみ過ぎるとのこと
-    translation: まさと：游戏编辑。总是在玩游戏。现在正热衷于收集全国图鉴。据说非常期待「宝可梦虚拟银行」「宝可梦虚拟传送」服务的开始。
+    translation: "Masato：游戏编辑，整天都在玩游戏。眼下正痴迷于收集全国图鉴。据说对《宝可梦虚拟银行》《宝可梦虚拟传送》上线期待得不得了。"
     scan_box:
       - 1169
       - 1374
@@ -354,7 +355,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ミスターＭ そのとおり！ それでは、新しいメガシンカポケモンたちの注目ポイントをチェックしていくぞ！
-    translation: "M先生：没错！那么，我们就来检查一下新的超级进化宝可梦们的关注点吧！"
+    translation: "M先生：正是如此！那么，接下来就逐一盘点一下新超级进化宝可梦们的看点吧！"
     scan_box:
       - 1172
       - 1577
@@ -370,7 +371,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ←メガシンカポケモンは高い能力と、バトルで使いやすい特性を持っているぞ
-    translation: ←超级进化宝可梦拥有高能力，以及在对战中好用的特性。
+    translation: "←超级进化宝可梦不仅能力出众，还拥有在对战中十分实用的特性。"
     scan_box:
       - 1415
       - 1683
@@ -431,7 +432,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "ポケットモンスター X・Y»3DS■ポケモン■10月12日発売■パッケージ版、ダウンロード版ともに各4800円(込)■RPG ■1人プレイ用(通信プレイ時2~4人)■CERO全年齢■通信:ローカルプレイ○ インターネットプレイ○ダウンロードプレイ× すれちがい通信○■いつの間に通信、ニンテンドーネットワーク対応"
-    translation: 宝可梦 X·Y■3DS■宝可梦■10月12日发售■盒装版、下载版均为4800日元（含税）■RPG■1人游玩用（通信游玩时2~4人）■CERO全年龄■通信：本地游玩○ 互联网游玩○ 下载游玩× 擦肩通信○■支持不知不觉通信、任天堂网络
+    translation: "宝可梦 X·Y■3DS■宝可梦■10月12日发售■盒装版、下载版各4800日元（含税）■RPG■单人游玩（通信联机时2～4人）■CERO全年龄■通信：本地联机○ 互联网联机○ 下载游玩× 擦肩通信○■支持不知不觉通信、任天堂网络"
     scan_box:
       - 1070
       - 125
@@ -448,7 +449,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "ストーリー攻略編チャート・マップ攻略&ミアレシティ観光ガイドP11"
-    translation: "故事攻略篇 流程·地图攻略&密阿雷市观光指南P11"
+    translation: "故事攻略篇 流程·地图攻略 & 密阿雷市观光指南 P11"
     scan_box:
       - 66
       - 467
@@ -464,7 +465,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "セキタイタウンから、クノエシティ直前までのストーリーを解説。捕まえられる野生ポケモンリストも!"
-    translation: 从石香镇到香薰市之前为止的剧情解说。还有可捕捉的野生宝可梦列表！
+    translation: "解说从石香镇到抵达香薰市前的剧情流程，还附有可捕捉的野生宝可梦列表！"
     scan_box:
       - 66
       - 614
@@ -497,7 +498,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "インタビュー編サウンドトラック発売記念「楽曲魂」スペシャル!P20"
-    translation: 访谈篇 原声带发售纪念“乐曲魂”特别篇！P20
+    translation: "访谈篇 原声带发售纪念“乐曲魂”特别篇！ P20"
     scan_box:
       - 800
       - 414
@@ -513,7 +514,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "連続スタッフインタビュー、今回はゲームフリークのサウンドチームの方々を直撃!"
-    translation: "连续工作人员访谈，这次直击GAME FREAK的声音团队！"
+    translation: "制作人员系列访谈，本期直击GAME FREAK声音团队的各位成员！"
     scan_box:
       - 803
       - 598
@@ -530,7 +531,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ポケモンを徹底解明!"
-    translation: 彻底解明宝可梦！
+    translation: "彻底解析宝可梦！"
     scan_box:
       - 0
       - 713
@@ -547,7 +548,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "メガギャラドスきょうあくポケモン みずとくせい:かたやぶり あくたかさ:6.5m おもさ:305.0kg"
-    translation: "超级暴鲤龙　凶恶宝可梦　水／恶　特性：破格　身高：6.5米　体重：305.0千克"
+    translation: "超级暴鲤龙 凶恶宝可梦 水／恶 特性：破格 身高：6.5m 体重：305.0kg"
     scan_box:
       - 392
       - 928
@@ -563,7 +564,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: メガシンカすることで、さらに気性が荒いポケモンに。攻撃、防御、特防が大きく上がり、タイプも変化した。
-    translation: 通过超级进化，变成了性格更加凶暴的宝可梦。攻击、防御、特防大幅提升，属性也发生了变化。
+    translation: "超级进化后变得性情更加暴烈。攻击、防御、特防大幅提升，属性也随之改变。"
     scan_box:
       - 395
       - 1090
@@ -607,7 +608,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "ここにメガ注目!メガギャラドス&メガフーディン"
-    translation: "超级进化注目！超级暴鲤龙&超级胡地"
+    translation: "超级注目！超级暴鲤龙 & 超级胡地"
     scan_box:
       - 750
       - 1376
@@ -623,7 +624,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ミスターM メガフーディンは相手を見てからメガシンカして、特性を「トレース」できるな。メガギャラドスは「ふゆう」「ちょすい」みたいな厄介な特性も無視できる。
-    translation: M先生：超级胡地可以看过对手之后再超级进化，从而通过特性「复制」来获得对手的特性。超级暴鲤龙则能无视「飘浮」「储水」这类麻烦的特性。
+    translation: "M先生：超级胡地可以先看清对手再超级进化，借特性“复制”把对方的特性学过来。超级暴鲤龙则能无视“飘浮”“储水”这类棘手的特性。"
     scan_box:
       - 750
       - 1516
@@ -639,7 +640,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: まさと バトルに出てすぐメガシンカするんじゃなくて、相手を見てからメガシンカする手もある…ということですね。
-    translation: まさと：也就是说，不一定要在出场后立刻超级进化，也可以看过对手之后再超级进化……是这个意思吧。
+    translation: "Masato：也就是说，不必一上场就立刻超级进化，也可以先看对手情况再决定何时超级进化……是这个意思吧。"
     scan_box:
       - 750
       - 1642
@@ -666,7 +667,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "ミスターM そのとおり! ギャラドスもフーディンも、メガシンカせずとも戦えるだけのポテンシャルを秘めているからのう。"
-    translation: "M先生：没错！暴鲤龙和胡地都隐藏着即使不进行超级进化也足以战斗的潜力。"
+    translation: "M先生：正是如此！毕竟暴鲤龙和胡地本身就蕴藏着不靠超级进化也能独当一面的实力嘛。"
     scan_box:
       - 1139
       - 1516
@@ -682,7 +683,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "メガシンカするタイミングで戦略が広がるぞ!"
-    translation: 在超级进化的时机上，战略会变得更丰富！
+    translation: "把握超级进化的时机，就能拓宽战术空间！"
     scan_box:
       - 1158
       - 1622
@@ -715,7 +716,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: すべてのパワーをサイコパワーに費やすため、筋肉をまったく動かさない。特攻、素早さにさらに磨きがかかった。
-    translation: 为了将所有力量都用于超能力，完全不动肌肉。特攻与速度得到了进一步打磨。
+    translation: "为了将全部力量都倾注于精神力量之中，完全不动用肌肉。特攻与速度得到了进一步打磨。"
     scan_box:
       - 1004
       - 1901
@@ -824,7 +825,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 戦闘機を持ち上げるほどのパワーを持つ。上昇した体温は、腹部や腕の外殻を開いて放熱する。
-    translation: 拥有足以举起战斗机的力量。上升的体温会通过打开腹部和手臂的外壳来散热。
+    translation: "拥有足以举起战斗机的惊人怪力。体温升高时，会张开腹部与手臂的外壳进行散热。"
     scan_box:
       - 852
       - 387
@@ -889,7 +890,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 翅を獲得し、空を飛べるように。特性「スカイスキン」はノーマルタイプのわざをひこうタイプとして繰り出せる。
-    translation: 获得了翅膀，能够飞翔于空中。特性“飞行皮肤”可将一般属性的招式以飞行属性使出。
+    translation: "获得了翅膀，得以翱翔空中。特性“飞行皮肤”能将一般属性的招式变为飞行属性使出。"
     scan_box:
       - 479
       - 678
@@ -938,7 +939,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ここにメガ注目!"
-    translation: 超级进化注目！
+    translation: "超级注目！"
     scan_box:
       - 83
       - 748
@@ -955,7 +956,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "メガカイロス&メガヘラクロス"
-    translation: "超级凯罗斯&超级赫拉克罗斯"
+    translation: "超级凯罗斯 & 超级赫拉克罗斯"
     scan_box:
       - 122
       - 834
@@ -971,7 +972,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: まさと 特性がまったく変わるのが面白いですね。メガカイロスの「スカイスキン」は、「あばれる」のような強力なわざを活用できそうです。
-    translation: "まさと：特性完全改变这一点很有意思。超级凯罗斯的“飞行皮肤”似乎可以活用“大闹一番”这类强力招式。"
+    translation: "Masato：特性截然不同这一点很有意思呢。超级凯罗斯的“飞行皮肤”看起来很适合发挥“大闹一番”这类强力招式的威力。"
     scan_box:
       - 92
       - 881
@@ -987,7 +988,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "ミスターM メガヘラクロスの「スキルリンク」は、連続で出すわざが必ず5回連続になる特性じゃ。新しく覚えるようになった「ミサイルばり」「タネマシンガン」とピッタリだな。「ミサイルばり」は今作では威力も上がっているらしいぞ!"
-    translation: M先生：超级赫拉克罗斯的“连续攻击”，是让连续使出的招式必定连续5次的特性。与它新学会的“飞弹针”“种子机关枪”正相配。据说“飞弹针”在本作中威力也提升了！
+    translation: "M先生：超级赫拉克罗斯的“连续攻击”能让连续招式必定命中5次。跟它新学会的“飞弹针”“种子机关枪”简直绝配。听说“飞弹针”在本作里威力也提高了呢！"
     scan_box:
       - 92
       - 985
@@ -1014,7 +1015,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 特性のおかげでまったく異なる戦略が使えそうです
-    translation: 多亏了特性，似乎能采用完全不同的战略
+    translation: "凭借新特性，似乎能采用截然不同的战术"
     scan_box:
       - 572
       - 928
@@ -1079,7 +1080,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 落雷と同じスピードという、すさまじい瞬発力のポケモン。メガシンカ前とは異なる特性「いかく」を持つ。
-    translation: 拥有与落雷相同速度的惊人爆发力。与超级进化前不同，持有特性「威吓」。
+    translation: "拥有堪比落雷速度的惊人爆发力。与超级进化前不同，它拥有特性“威吓”。"
     scan_box:
       - 764
       - 1176
@@ -1176,7 +1177,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: より高熱を発せられるようになり、その影響でツメの先端が赤くなっている。
-    translation: 能够发出更高的热量，受此影响爪尖变成了红色。
+    translation: "能够散发出更高的热量，受此影响，爪尖都变成了红色。"
     scan_box:
       - 792
       - 1405
@@ -1193,7 +1194,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ここにメガ注目! メガライボルト&メガヘルガー"
-    translation: "超级进化注目！超级雷电兽&超级黑鲁加"
+    translation: "超级注目！超级雷电兽 & 超级黑鲁加"
     scan_box:
       - 315
       - 1686
@@ -1220,7 +1221,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ヒロポン 今回、物理わざの方が威力が高めだからメガライボルトの「いかく」は使いやすい特性だよね。メガヘルガーの「サンパワー」もだけど、ダブルバトルやトリプルバトルだとより便利そう。
-    translation: "ヒロポン：这次物理招式的威力更高，所以超级雷电兽的「威吓」是很好用的特性。超级黑鲁加的「太阳之力」也是，在双打对战或三打对战中似乎会更加方便。"
+    translation: "Hiropon：本作里物理招式的威力偏高，所以超级雷电兽的“威吓”是个很好用的特性呢。超级黑鲁加的“太阳之力”也一样，放到双打对战或三打对战里应该会更趁手。"
     scan_box:
       - 315
       - 1806
@@ -1247,7 +1248,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "ミスターM ちなみに友達と組むマルチバトルだと、メガシンカポケモンが同時に4匹出たりして、なかなか楽しいぞ!"
-    translation: 顺带一提，和朋友组队进行多人对战时，超级进化宝可梦能同时出场4只，相当有趣！
+    translation: "M先生：顺带一提，和朋友组队打多人对战时，场上甚至能同时出现4只超级进化宝可梦，相当有意思哦！"
     scan_box:
       - 697
       - 1757
@@ -1263,7 +1264,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ダブル、トリプルバトルでさらに活躍してくれそう
-    translation: 在双打、三打对战中似乎会更加活跃
+    translation: "在双打、三打对战中应该会更加大显身手"
     scan_box:
       - 713
       - 1868
@@ -1339,7 +1340,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: はさみポケモン　むし
-    translation: 钳子宝可梦　虫
+    translation: "钳子宝可梦 虫"
     scan_box:
       - 81
       - 172
@@ -1366,7 +1367,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "とくせい:テクニシャン　はがね"
-    translation: 特性：技术高手　钢
+    translation: "特性：技术高手 钢"
     scan_box:
       - 81
       - 201
@@ -1409,7 +1410,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ハサミには、コンクリートにも突き刺さるほどの鋭いトゲを持つ。このハサミでつかんだ相手は絶対に離さないという。防御、特防が大きくアップ。
-    translation: 钳子上长有连混凝土都能刺穿的锐利尖刺。据说被这对钳子夹住的对手绝对无法挣脱。防御、特防大幅提升。
+    translation: "钳子上长着连混凝土都能刺穿的锐利尖刺。据说一旦被这对钳子夹住，它绝不会放手。防御与特防大幅提升。"
     scan_box:
       - 429
       - 119
@@ -1473,7 +1474,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: めいそうポケモン　かくとう
-    translation: 冥想宝可梦　格斗
+    translation: "冥想宝可梦 格斗"
     scan_box:
       - 771
       - 475
@@ -1500,7 +1501,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "とくせい:ヨガパワー　エスパー"
-    translation: 特性：瑜伽之力　超能力
+    translation: "特性：瑜伽之力 超能力"
     scan_box:
       - 771
       - 506
@@ -1527,7 +1528,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "たかさ:1.3m おもさ:31.5kg"
-    translation: 身高：1.3m　体重：31.5kg
+    translation: "身高：1.3m 体重：31.5kg"
     scan_box:
       - 771
       - 535
@@ -1543,7 +1544,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: パワーアップした精神力で気を実体化させ、腕を作り出している。攻撃がよりアップしている。
-    translation: 凭借增强后的精神力将气实体化，制造出手臂。攻击力也进一步提升。
+    translation: "凭借大幅增强的精神力将“气”实体化，凝聚出手臂。攻击也进一步提升。"
     scan_box:
       - 776
       - 575
@@ -1559,7 +1560,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ここにメガ注目!メガハッサム＆メガチャーレム"
-    translation: 这里关注超级进化！超级巨钳螳螂＆超级恰雷姆
+    translation: "超级注目！超级巨钳螳螂 & 超级恰雷姆"
     scan_box:
       - 639
       - 692
@@ -1586,7 +1587,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ミスターM メガハッサムの「バレットパンチ」はフェアリータイプ対策にもよさそうじゃ。メガチャーレムの「とびひざげり」も、「ヨガパワー」の効果でとんでもない威力になるぞ！
-    translation: "M先生：超级巨钳螳螂的“子弹拳”用来对付妖精属性也很不错。超级恰雷姆的“飞膝踢”在“瑜伽之力”的效果下也会变成惊人的威力！"
+    translation: "M先生：超级巨钳螳螂的“子弹拳”用来对付妖精属性也很不错。超级恰雷姆的“飞膝踢”在“瑜伽之力”加持下，威力更是惊人！"
     scan_box:
       - 639
       - 831
@@ -1613,7 +1614,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: まさと 2匹とも特性やタイプは変わらず、長所がより伸びたという感じのメガシンカですね。
-    translation: まさと：两只的特性与属性都没有改变，感觉是长处得到进一步延伸的超级进化呢。
+    translation: "Masato：这两只的特性与属性都没变，属于把自身长处进一步发扬光大的超级进化呢。"
     scan_box:
       - 1084
       - 772
@@ -1629,7 +1630,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "基本的な戦い方はそのままに強力なわざが使えるぞ!"
-    translation: 保持基本战斗方式的同时，还能使用强力招式！
+    translation: "沿用基本打法的同时，还能使出强力招式！"
     scan_box:
       - 1106
       - 852
@@ -1645,7 +1646,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: メガシンカハッサム
-    translation: 超级巨钳螳螂
+    translation: "超级进化 巨钳螳螂"
     scan_box:
       - 304
       - 944
@@ -1672,7 +1673,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: メガサーナイト　エスパー
-    translation: 超级沙奈朵　超能力
+    translation: "超级沙奈朵 超能力"
     scan_box:
       - 328
       - 1034
@@ -1699,7 +1700,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ほうようポケモン　とくせい:フェアリースキン　フェアリー"
-    translation: 包容宝可梦　特性：妖精皮肤　妖精
+    translation: "包容宝可梦 特性：妖精皮肤 妖精"
     scan_box:
       - 328
       - 1092
@@ -1742,7 +1743,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 胸の赤いプレートはサーナイトの心が実体化したものと言われる。心を解放し強力なサイコパワーを生み出す。
-    translation: 胸前的红色板状物据说是沙奈朵的心实体化而成。解放内心，产生强大的精神力量。
+    translation: "据说胸前的红色板片是沙奈朵的心灵实体化而成的。它会解放内心，释放出强大的精神力量。"
     scan_box:
       - 348
       - 1163
@@ -1790,7 +1791,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ここにメガ注目!メガサーナイト"
-    translation: 这里注目超级进化！超级沙奈朵
+    translation: "超级注目！超级沙奈朵"
     scan_box:
       - 102
       - 1683
@@ -1817,7 +1818,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ミスターM 「フェアリースキン」は、ノーマルタイプのわざをフェアリータイプとして使えるようになる特性じゃ。
-    translation: M先生：“妖精皮肤”是能让一般属性的招式以妖精属性使出的特性。
+    translation: "M先生：“妖精皮肤”能让一般属性的招式变为妖精属性使出。"
     scan_box:
       - 102
       - 1812
@@ -1833,7 +1834,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: まさと いろいろなわざをタイプ一致で放つことができるんですね！
-    translation: まさと：可以以属性一致加成放出各种招式呢！
+    translation: "Masato：这样一来，各式各样的招式都能享受属性一致加成来使出了呢！"
     scan_box:
       - 102
       - 1905
@@ -1860,7 +1861,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ヒロポン もともと強力なフェアリータイプのわざも覚えるし、どれを主力のわざにするかは悩みそうだなー。
-    translation: ヒロポン：本来就会学会强力的妖精属性招式，要选哪个作为主力招式可真让人烦恼啊。
+    translation: "Hiropon：它原本就能学会强力的妖精属性招式，到底选哪个当主力招式可真让人纠结啊。"
     scan_box:
       - 480
       - 1774
@@ -1876,7 +1877,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "新登場の特性はもちろん多彩な特殊わざにも注目!"
-    translation: 新登场的特性自不必说，丰富多彩的特殊招式也值得关注！
+    translation: "新登场的特性自不必说，丰富多样的特殊招式也同样值得关注！"
     scan_box:
       - 483
       - 1860
@@ -1893,7 +1894,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "野生の新ポケモンたちもチェック!"
-    translation: 野生的新宝可梦们也来确认！
+    translation: "也来看看野生的新宝可梦们！"
     scan_box:
       - 888
       - 987
@@ -1909,7 +1910,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ミスターM ルチャブルは個人的に欲しいと思っていた、初登場の「かくとう・ひこう」タイプ！
-    translation: M先生：摔角鹰人是我个人一直想要的、首次登场的“格斗·飞行”属性！
+    translation: "M先生：摔角鹰人是我个人一直梦寐以求、首次登场的“格斗·飞行”属性！"
     scan_box:
       - 888
       - 1051
@@ -1925,7 +1926,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: まさと ボクレーは、バケッチャと同じタイプの組み合わせですね。ヌメラはドラゴンタイプだし、進化すればかなりの実力を発揮するのでは…？
-    translation: まさと：小木灵和南瓜精是相同属性的组合呢。黏黏宝是龙属性，进化后应该能发挥相当的实力吧……？
+    translation: "Masato：小木灵和南瓜精有着相同的属性组合呢。黏黏宝是龙属性，进化后说不定能展现出相当惊人的实力吧……？"
     scan_box:
       - 888
       - 1110
@@ -1941,7 +1942,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: Upper screen↑変わったタイプの組み合わせを生かして活躍させたい！
-    translation: 上屏↑想发挥其独特的属性组合，让它大显身手！
+    translation: "上屏幕↑好想善用它别具一格的属性组合，让它大显身手！"
     scan_box:
       - 1250
       - 1190
@@ -1968,7 +1969,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ルチャブル　かくとう　ひこうレスリングポケモン
-    translation: "摔角鹰人　格斗　飞行 摔角宝可梦"
+    translation: "摔角鹰人 格斗 飞行 摔角宝可梦"
     scan_box:
       - 901
       - 1296
@@ -2037,7 +2038,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 空中からの動きで相手を翻弄。華麗な動きでわざを決めることに誇りを持つポケモン。
-    translation: 以空中的动作戏弄对手。以华丽动作使出招式而自豪的宝可梦。
+    translation: "擅长从空中发动攻势戏耍对手，对以华丽身姿使出招式引以为豪的宝可梦。"
     scan_box:
       - 1120
       - 1296
@@ -2053,7 +2054,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ボクレー　ゴースト　くさきりかぶポケモン
-    translation: 小木灵　幽灵　草 树桩宝可梦
+    translation: "小木灵 幽灵 草 树桩宝可梦"
     scan_box:
       - 1042
       - 1589
@@ -2122,7 +2123,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 森でさまよう魂が切り株に宿った。相手に「くさ」タイプを追加する新わざ「もりののろい」を覚える。
-    translation: 在森林中游荡的灵魂寄宿在树桩上。会学会给对手追加「草」属性的新招式「森林咒术」。
+    translation: "在森林中游荡的灵魂寄宿于树桩之中。能学会为对手追加“草”属性的新招式“森林咒术”。"
     scan_box:
       - 1258
       - 1618
@@ -2138,7 +2139,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ヌメラ　ドラゴンなんだいポケモン
-    translation: 黏黏宝　龙 软体宝可梦
+    translation: "黏黏宝 龙 软体宝可梦"
     scan_box:
       - 901
       - 1786
@@ -2202,7 +2203,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ヌメヌメした粘膜に覆われている。動きが遅いため「いちばん弱いドラゴンポケモン」と言われているが…!?"
-    translation: 全身覆盖着黏滑的黏膜。因为动作迟缓，被称为「最弱的龙宝可梦」，但是……！？
+    translation: "全身覆有黏滑的黏膜。因行动迟缓而被称为“最弱的龙宝可梦”，然而……！？"
     scan_box:
       - 1128
       - 1765
@@ -2247,7 +2248,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ぬいぐるみポケモン　ゴースト
-    translation: 布偶宝可梦　幽灵
+    translation: "布偶宝可梦 幽灵"
     scan_box:
       - 879
       - 172
@@ -2322,7 +2323,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 閉じられていたチャックが開き、エネルギーが解放された。特性が変化し、攻撃が大きく上がっている。
-    translation: 一直闭合的拉链打开，能量被释放出来。特性发生变化，攻击大幅提升。
+    translation: "原本紧闭的拉链敞开，体内的能量随之释放。特性发生变化，攻击也大幅提升。"
     scan_box:
       - 1137
       - 209
@@ -2387,7 +2388,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: いわひこう
-    translation: 岩石飞行
+    translation: "岩石 飞行"
     scan_box:
       - 426
       - 565
@@ -2414,7 +2415,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "かせきポケモン　とくせい:かたいツメ"
-    translation: 化石宝可梦　特性：硬爪
+    translation: "化石宝可梦 特性：硬爪"
     scan_box:
       - 78
       - 627
@@ -2430,7 +2431,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "たかさ:2.1m　おもさ:79.0kg"
-    translation: 身高：2.1m　体重：79.0kg
+    translation: "身高：2.1m 体重：79.0kg"
     scan_box:
       - 78
       - 655
@@ -2446,7 +2447,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 身体の一部が石化している。もともと高い素早さにさらに磨きがかかり、攻撃もアップしている。
-    translation: 身体的一部分已经石化。原本就很高的速度得到进一步提升，攻击也有所提高。
+    translation: "身体有一部分已经石化。原本就很出色的速度更上一层楼，攻击也有所提升。"
     scan_box:
       - 78
       - 692
@@ -2495,7 +2496,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ここにメガ注目!"
-    translation: 超级进化注目！
+    translation: "超级注目！"
     scan_box:
       - 752
       - 844
@@ -2512,7 +2513,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "メガプテラ&メガジュペッタ"
-    translation: "超级化石翼龙&超级诅咒娃娃"
+    translation: "超级化石翼龙 & 超级诅咒娃娃"
     scan_box:
       - 780
       - 942
@@ -2528,7 +2529,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ヒロポン メガジュペッタは変化わざで相手を弱らせて、高い攻撃を生かした物理わざで攻める…といった感じかな。
-    translation: ヒロポン：超级诅咒娃娃是用变化招式削弱对手，再用高攻击的物理招式进攻……大概是这种感觉吧。
+    translation: "Hiropon：超级诅咒娃娃大概就是先用变化招式削弱对手，再充分发挥高攻击，以物理招式猛攻……这种打法吧。"
     scan_box:
       - 752
       - 979
@@ -2544,7 +2545,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: まさと メガプテラは、物理わざで攻める速攻アタッカーですね。
-    translation: まさと：超级化石翼龙则是用物理招式进攻的速攻型攻击手。
+    translation: "Masato：超级化石翼龙则是以物理招式见长的速攻型攻击手呢。"
     scan_box:
       - 752
       - 885
@@ -2571,7 +2572,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "ヒロポン 多彩なタイプの物理わざを覚えるから、いわ、ひこうタイプ以外が弱点の相手にも対抗できそう!"
-    translation: "ヒロポン：它能学会多种属性的物理招式，所以面对弱点不是岩石或飞行属性的对手也能应对！"
+    translation: "Hiropon：它能学会多种属性的物理招式，即便对手的弱点不是岩石或飞行属性，也能从容应对！"
     scan_box:
       - 1131
       - 918
@@ -2587,7 +2588,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "相手に先制しての一撃でペースをつかめそう!"
-    translation: 用先制一击似乎就能掌握节奏！
+    translation: "抢先对手一步攻出一击，就能牢牢掌握对战节奏！"
     scan_box:
       - 1149
       - 1028
@@ -2620,7 +2621,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: くさ　こおりじゅひょうポケモン
-    translation: 草　冰　树冰宝可梦
+    translation: "草 冰 树冰宝可梦"
     scan_box:
       - 469
       - 1417
@@ -2668,7 +2669,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "たかさ:2.7m　おもさ:185.0kg"
-    translation: 身高：2.7m　体重：185.0kg
+    translation: "身高：2.7m 体重：185.0kg"
     scan_box:
       - 78
       - 1524
@@ -2684,7 +2685,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 背中の芽が巨大な氷柱になり、噴き出す冷気で氷点下30度の吹雪を起こす。素早さは下がるが、攻撃面・防御面が双方アップ。
-    translation: 背上的芽变成巨大的冰柱，喷出的冷气会引发零下30度的暴风雪。速度会下降，但攻击面和防御面双双提升。
+    translation: "背上的嫩芽化作巨大的冰柱，喷涌而出的冷气会掀起零下30度的暴风雪。虽然速度有所下降，但攻防两端双双提升。"
     scan_box:
       - 78
       - 1552
@@ -2733,7 +2734,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ここにメガ注目! メガユキノオー"
-    translation: 这里关注超级进化！超级暴雪王
+    translation: "超级注目！超级暴雪王"
     scan_box:
       - 65
       - 1704
@@ -2760,7 +2761,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: まさと 特性は「ゆきふらし」のまま。今回、「ゆきふらし」でも「あられ」は5ターンしか続かないんですよね。
-    translation: "まさと：特性仍是「降雪」。这次即使有「降雪」，「冰雹」也只能持续5回合。"
+    translation: "Masato：特性依然是“降雪”。本作中即便是“降雪”触发的“冰雹”，也只能持续5回合了呢。"
     scan_box:
       - 65
       - 1815
@@ -2776,7 +2777,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "ミスターM 「ゆきふらし」はバトルに出たときだけではなく、メガシンカした時にも発動するぞ! 相手に天気を変えられてしまったときに、メガシンカするのも1つの手かもな。"
-    translation: "M先生：「降雪」不只在出场时发动，超级进化时也会发动！当对手改变了天气时，超级进化也是一种手段。"
+    translation: "M先生：“降雪”不仅在出场时发动，超级进化时也会再次发动哦！当对手改写了天气时，趁机超级进化也不失为一种对策。"
     scan_box:
       - 422
       - 1745
@@ -2803,7 +2804,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "メガシンカした瞬間にも発動する特性を活用じゃ!"
-    translation: 要活用超级进化瞬间也会发动的特性！
+    translation: "善用超级进化瞬间也能发动的特性吧！"
     scan_box:
       - 432
       - 1888
@@ -2836,7 +2837,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "総括 メガシンカを生かしたこんなチームを作りたい!"
-    translation: 总结 想组建活用超级进化的这种队伍！
+    translation: "总结 想组建这样一支善用超级进化的队伍！"
     scan_box:
       - 817
       - 1159
@@ -2868,7 +2869,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ミスターM というわけで、気になる「メガシンカ」は見つかったかな?
-    translation: "M先生：那么，大家找到自己感兴趣的“超级进化”了吗？"
+    translation: "M先生：话说到这儿，你们找到让自己心动的“超级进化”了吗？"
     scan_box:
       - 817
       - 1286
@@ -2884,7 +2885,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: まさと メガギャラドスが面白そうですねー。タイプも特性も変化するので、メガシンカすることで完全に戦法が変わってしまいますし。
-    translation: まさと：超级暴鲤龙看起来很有意思。属性和特性都会变化，所以通过超级进化，战术会完全改变。
+    translation: "Masato：超级暴鲤龙看着很有意思呢。属性和特性都会随之变化，一超级进化，打法就彻底不一样了。"
     scan_box:
       - 817
       - 1339
@@ -2900,7 +2901,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ヒロポン メガライボルトを、ダブルバトルで活躍させたいかな。
-    translation: ヒロポン：我想让超级雷电兽在双打对战里大显身手。
+    translation: "Hiropon：我大概想让超级雷电兽在双打对战里大显身手吧。"
     scan_box:
       - 817
       - 1458
@@ -2916,7 +2917,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "ミスターM ちなみにライボルト、カイロスがメガシンカするために必要なメガストーンは『ポケモン X』で、ヘラクロス、ヘルガーのメガストーンは『ポケモン Y』でのみ見つかるようじゃ。隠されたメガストーンも、まだまだあるらしいぞ!"
-    translation: "M先生：顺便说一下，雷电兽、凯罗斯进行超级进化所需的超级石能在《宝可梦 X》中找到，赫拉克罗斯、黑鲁加的超级石则只能在《宝可梦 Y》中找到。据说还有不少隐藏的超级石。"
+    translation: "M先生：顺带一提，雷电兽和凯罗斯超级进化所需的超级石似乎只能在《宝可梦 X》中找到，而赫拉克罗斯和黑鲁加的超级石则只能在《宝可梦 Y》中找到。据说还有不少隐藏的超级石等着发掘哦！"
     scan_box:
       - 817
       - 1511
@@ -2943,7 +2944,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: まさと インターネット通信でのバトルもやってみたんですが、最初にお互いの6匹のポケモンを見せ合うルールなんですね。メガシンカするポケモンが2~3匹いると、対策がわからなくて。
-    translation: まさと：我也试了通过互联网通信进行的对战，规则是一开始先互相展示各自的6只宝可梦。如果对方有2到3只会超级进化的宝可梦，就不知道该怎么应对了。
+    translation: "Masato：我也尝试了互联网联机对战，规则是一开始先互相展示彼此的6只宝可梦呢。要是对方队里有2～3只会超级进化的宝可梦，我就完全摸不清该怎么应对了。"
     scan_box:
       - 817
       - 1696
@@ -2970,7 +2971,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ヒロポン メガシンカでタイプが変わるポケモンの場合、弱点も変わっちゃうしね。メガギャラドスやメガリザードンXには苦戦させられたなあ。
-    translation: ヒロポン：会因超级进化而改变属性的宝可梦，弱点也会跟着变。超级暴鲤龙和超级喷火龙X可让我吃了不少苦头。
+    translation: "Hiropon：会因超级进化而改变属性的宝可梦，弱点也会跟着变呢。超级暴鲤龙和超级喷火龙X可让我吃了不少苦头啊。"
     scan_box:
       - 1177
       - 1286
@@ -2986,7 +2987,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "ミスターM 実際にバトルすることでわかることも多いからのう。苦戦させられた相手のチームや戦術は、どんどん取り入れていくといいぞ!"
-    translation: "M先生：通过实际对战能明白的事情也很多。让自己吃苦头的对手队伍和战术，不断吸收进来就好。"
+    translation: "M先生：很多门道都得通过实战才能摸透嘛。凡是让你吃过苦头的对手阵容和战术，不妨尽管拿来借鉴吸收！"
     scan_box:
       - 1177
       - 1372
@@ -3002,7 +3003,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: まさと もっとバトルしたいんですけどねえ。まだ、どうやってポケモンを育てればいいのかわからなくて…。
-    translation: まさと：我还想多打些对战。不过，我还不知道该怎么培育宝可梦……
+    translation: "Masato：我其实还想多打些对战呢，只是现在还不太清楚该怎么培育宝可梦……"
     scan_box:
       - 1177
       - 1487
@@ -3018,7 +3019,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "ミスターM ふーむ。よし、じゃあ次回は「ポケモン育成指南特集」じゃ!"
-    translation: "M先生：嗯。好，那下次就做“宝可梦培育指南特辑”。"
+    translation: "M先生：唔……好！那下一期就来做“宝可梦培育指南特辑”吧！"
     scan_box:
       - 1177
       - 1544
@@ -3034,7 +3035,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "↑…というわけで、次回はメガシンカポケモンを含めたチーム作りに挑戦!"
-    translation: ↑……那么，下次就挑战组建包含超级进化宝可梦的队伍！
+    translation: "↑……话已至此，下一期我们就来挑战组建包含超级进化宝可梦的队伍！"
     scan_box:
       - 1199
       - 1909
@@ -3125,7 +3126,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "ここからは前号に引き続き、『ポケモンX・Y』のストーリー攻略を開始! 5つ目のジムバッジを取得し、次の街へ向かう直前までの道のりを、野生ポケモンの出現データと合わせて掲載する。また、今回の攻略範囲で、カロス地方最大の都市「ミアレシティ」、ほぼすべての場所に行けるようになる。16ページからは、ミアレシティのぜひ見ておきたい観光スポット&お店について特集しているぞ。これでもう迷わない!"
-    translation: "接下来继续上一期的内容，开始《宝可梦X·Y》的故事攻略！本期刊载取得第五个道馆徽章、前往下一个城镇之前的路程，并附带野生宝可梦的出现数据。此外，在本次攻略范围内，卡洛斯地区最大的城市“密阿雷市”内几乎所有的地点都可以前往。从第16页起，还特别介绍了密阿雷市值得一看的观光景点与店铺。这样就不会再迷路了！"
+    translation: "接下来承接上一期，展开《宝可梦 X·Y》的故事攻略！本期刊载直至取得第五个道馆徽章、动身前往下一座城镇前的全段流程，并附有野生宝可梦的出现数据。此外，在本次攻略范围内，卡洛斯地区最大的都市“密阿雷市”几乎全境都将开放通行。从第16页起，还特别企划介绍了密阿雷市不容错过的观光景点与店铺。这样就再也不会迷路了！"
     scan_box:
       - 476
       - 1479
@@ -3142,7 +3143,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "マップ&チャート攻略セキタイタウン ~ 14番道路まで"
-    translation: "地图&流程攻略 石香镇～14号道路"
+    translation: "地图 & 流程攻略 石香镇～14号道路"
     scan_box:
       - 82
       - 1260
@@ -3158,7 +3159,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ショウヨウシティジムでバッジを取得したら、セキタイタウンへと向かう。この辺りから、フレア団の行動が目立ち始める。何かを企んでいるのは確かなようだが…。
-    translation: 在遥香市道馆取得徽章后，前往石香镇。从这一带开始，闪焰队的行动开始引人注目。他们确实在谋划着什么，不过……
+    translation: "在遥香市道馆取得徽章后，便动身前往石香镇。从这一带起，闪焰队的行踪开始频繁现身。他们显然在暗中谋划着什么……"
     scan_box:
       - 6
       - 1260
@@ -3202,7 +3203,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "出現ポケモンデータ\nハリテヤマ タイプかくとう ムクバード タイプノーマル・ひこう\nダゲキ X タイプかくとう スカンプー タイプどく・あく\nナゲキ Y タイプかくとう リーシャン タイプエスパー\nニドリーノ タイプどく ニドリーナ タイプどく\nデデンネ タイプでんき・フェアリー ムックル タイプノーマル・ひこう\nニドラン♂ 群 タイプどく\nニドラン♀ 群 タイプどく"
-    translation: "出现宝可梦数据\n铁掌力士 属性格斗 姆克鸟 属性一般·飞行\n打击鬼 X 属性格斗 臭鼬噗 属性毒·恶\n投摔鬼 Y 属性格斗 铃铛响 属性超能力\n尼多力诺 属性毒 尼多娜 属性毒\n咚咚鼠 属性电·妖精 姆克儿 属性一般·飞行\n尼多朗 群 属性毒\n尼多兰 群 属性毒"
+    translation: "出现宝可梦数据\n铁掌力士 属性：格斗 姆克鸟 属性：一般·飞行\n打击鬼 X 属性：格斗 臭鼬噗 属性：毒·恶\n投摔鬼 Y 属性：格斗 铃铛响 属性：超能力\n尼多力诺 属性：毒 尼多娜 属性：毒\n咚咚鼠 属性：电·妖精 姆克儿 属性：一般·飞行\n尼多朗 群 属性：毒\n尼多兰 群 属性：毒"
     scan_box:
       - 28
       - 516
@@ -3219,7 +3220,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 進行チャート
-    translation: 进行流程
+    translation: "流程一览"
     scan_box:
       - 1288
       - 430
@@ -3235,7 +3236,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 〈セキタイタウン〉・フレア団を追う・コルニとポケモン勝負 01
-    translation: 〈石香镇〉・追踪闪焰队·与可尔妮宝可梦对战 01
+    translation: "〈石香镇〉·追踪闪焰队 ·与可尔妮进行宝可梦对战 01"
     scan_box:
       - 1169
       - 385
@@ -3251,7 +3252,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 〈11番道路〉・プラターヌ博士からのメールを受信する・映し身の洞窟へ向かう
-    translation: 〈11号道路〉・收到布拉塔诺博士的邮件·前往镜穴
+    translation: "〈11号道路〉·接收布拉塔诺博士的邮件 ·前往镜穴"
     scan_box:
       - 1166
       - 283
@@ -3284,7 +3285,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 10番道路で出会ったフレア団を追い、セキタイタウンに到着したものの、行先を見失ってしまう。とりあえずは11番道路へ向かおう。セキタイタウンを出ようとすると、再びコルニと出会う。ポケモン勝負を挑んでくるので、回復を忘れずにしておこう。コルニの手持ちは、レベル25のルカリオが2匹だ。じめん、ほのお、かくとうタイプのわざなどで弱点を突いてやろう。コルニとの勝負に勝ったら、改めて11番道路へ。少し長い洞窟を通るので、道具の準備も忘れずに。
-    translation: 追踪在10号道路遇到的闪焰队，虽然抵达了石香镇，却跟丢了他们的去向。总之先前往11号道路吧。正要离开石香镇时，再次遇到可尔妮。她会向你发起宝可梦对战，别忘了先回复。可尔妮的阵容是两只25级的路卡利欧。用地面、火、格斗属性的招式等攻击其弱点吧。赢下与可尔妮的对战后，再前往11号道路。途中会经过一段较长的洞窟，别忘了准备道具。
+    translation: "一路追踪在10号道路碰上的闪焰队来到石香镇，却跟丢了他们的去向，姑且先前往11号道路吧。正要离开石香镇时，会再次遇上可尔妮。她会向你发起宝可梦对战，记得提前回复体力。可尔妮的同行宝可梦是两只25级的路卡利欧，用地面、火、格斗属性的招式猛攻其弱点吧。赢下与可尔妮的对决后，再动身前往11号道路。前方要穿过一段较长的洞窟，别忘了备好道具。"
     scan_box:
       - 365
       - 106
@@ -3300,7 +3301,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "いいな! オレたち フレア団は10番道路の 列石や"
-    translation: 不错吧！我们闪焰队在10号道路的列石也
+    translation: "听好了！我们闪焰队要把10号道路的列石和……"
     scan_box:
       - 331
       - 420
@@ -3316,7 +3317,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ……たぶん なんだけどルカリオ あなたと 戦いたいって
-    translation: ……大概是这样，路卡利欧说想和你一战
+    translation: "……虽然不太确定，但路卡利欧好像说想和你对战呢"
     scan_box:
       - 19
       - 283
@@ -3332,7 +3333,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: →かくとう・はがねタイプをもつルカリオが相手。素早さは並なので先手を取って攻めよう
-    translation: →对手是拥有格斗、钢属性的路卡利欧。速度平平，抢先出手进攻吧
+    translation: "→对手是兼具格斗·钢属性的路卡利欧。速度平平，抢先出手进攻吧"
     scan_box:
       - 362
       - 106
@@ -3348,7 +3349,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: →フレア団はセキタイタウンの左上の方面に逃げる。まずは追いかけてよう
-    translation: →闪焰队逃往石香镇左上方方向。先追上去吧
+    translation: "→闪焰队逃往石香镇左上方去了，先追上去看看吧"
     scan_box:
       - 3
       - 420
@@ -3364,7 +3365,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 出現ポケモンデータの見方X…『ポケモンX』にのみ出現Y…『ポケモンY』にのみ出現群…群れバトルでのみ出現
-    translation: 出现宝可梦数据的看法 X…仅在《宝可梦X》中出现 Y…仅在《宝可梦Y》中出现 群…仅在群战中出现
+    translation: "出现宝可梦数据查看方法 X……仅在《宝可梦 X》中出现 Y……仅在《宝可梦 Y》中出现 群……仅在群聚对战中出现"
     scan_box:
       - 129
       - 45
@@ -3469,7 +3470,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: マスタータワー12番道路へ映し身の洞窟へ
-    translation: 前往精练之塔 前往12号道路 前往镜穴
+    translation: "精练之塔 前往12号道路 前往镜穴"
     scan_box:
       - 281
       - 1090
@@ -3518,7 +3519,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 進行チャート
-    translation: 进行流程
+    translation: "流程一览"
     scan_box:
       - 697
       - 1001
@@ -3534,7 +3535,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 〈映し身の洞窟〉・ティエルノからわざマシン70「フラッシュ」をもらう 02〈シャラシティ〉・マスタータワーでメガシンカおやじと会う 03・セレナ(カルム)とポケモン勝負・シャラシティジムでコルニとポケモン勝負 04・マスタータワーでコルニとポケモン勝負 05・セレナ(カルム)からひでんマシン03「なみのり」をもらう〈12番道路〉・「なみのり」を使ってヒヨクシティへ 06
-    translation: 〈镜穴〉・从提耶鲁诺处获得招式学习器70「闪光」 02〈娑罗市〉・在精练之塔见到超级进化大叔 03·与莎莉娜（卡鲁姆）进行宝可梦对战·在娑罗道馆与可尔妮进行宝可梦对战 04·在精练之塔与可尔妮进行宝可梦对战 05·从莎莉娜（卡鲁姆）处获得秘传学习器03「冲浪」〈12号道路〉・使用「冲浪」前往比翼市 06
+    translation: "〈镜穴〉·从提耶鲁诺处获得招式学习器70“闪光” 02 〈娑罗市〉·在精练之塔拜访超级进化大叔 03 ·与莎莉娜（卡鲁姆）进行宝可梦对战 ·在娑罗市道馆与可尔妮进行宝可梦对战 04 ·在精练之塔与可尔妮进行宝可梦对战 05 ·从莎莉娜（卡鲁姆）处获得秘传学习器03“冲浪” 〈12号道路〉·使用“冲浪”前往比翼市 06"
     scan_box:
       - 697
       - 1047
@@ -3551,7 +3552,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 02 鏡も見ながら進んでいこう
-    translation: 02 一边看着镜子一边前进吧
+    translation: "02 一边观察镜面一边前进吧"
     scan_box:
       - 691
       - 1462
@@ -3567,7 +3568,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 映し身の洞窟では、鏡のようになった壁がある。見えにくい階段や道具が映っていることもあるので、鏡も見ながら進もう、途中、ティエルノがわざマシン70「フラッシュ」をくれる。「フラッシュ」を移動中に使うと、野生のポケモンが出にくくなるぞ。
-    translation: 镜穴中有像镜子一样的墙壁。有时会映出不易看清的楼梯或道具，所以一边看着镜子一边前进吧。途中，提耶鲁诺会给你招式学习器70「闪光」。在移动中使用「闪光」，野生宝可梦会变得不易出现。
+    translation: "镜穴内有着宛如镜面般的墙壁。墙上有时会映出不易察觉的楼梯或道具，不妨边看镜面边前进。途中，提耶鲁诺会送给你招式学习器70“闪光”。在赶路时使用“闪光”，能让野生宝可梦变得不易出现哦。"
     scan_box:
       - 680
       - 1520
@@ -3583,7 +3584,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 野生の ポケモンが
-    translation: 野生宝可梦
+    translation: "野生的宝可梦"
     scan_box:
       - 737
       - 1880
@@ -3632,7 +3633,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 03 街はずれのマスタータワーへ
-    translation: 03 前往城镇边缘的精练之塔
+    translation: "03 前往城边的精练之塔"
     scan_box:
       - 1117
       - 1462
@@ -3648,7 +3649,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: シャラシティに着いたら、街の上方面にあるマスタータワーへ。メガシンカの秘密を知る「メガシンカおやじ」に会いに行こう。
-    translation: 到达娑罗市后，前往城市上方的精练之塔。去见知晓超级进化秘密的「超级进化大叔」吧。
+    translation: "抵达娑罗市后，前往城镇上方的精练之塔，去拜访知晓超级进化秘密的“超级进化大叔”吧。"
     scan_box:
       - 1108
       - 1520
@@ -3664,7 +3665,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "あっ! ニンドロさんも"
-    translation: "啊！ニンドロ先生也"
+    translation: "啊！Nindoro你也"
     scan_box:
       - 1190
       - 1829
@@ -3696,7 +3697,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: Upper screen↑ティエルノとトロバも合流。ポケモンたちを回復させてから向かおう
-    translation: "上屏幕↑提耶鲁诺和多罗巴也汇合了。先让宝可梦们恢复后再前往吧"
+    translation: "上屏幕↑提耶鲁诺和多罗巴也前来会合了。先帮宝可梦们回复体力再出发吧"
     scan_box:
       - 1108
       - 1868
@@ -3723,7 +3724,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ←「フラッシュ」は戦闘中に使うと相手の命中を下げられる
-    translation: ←「闪光」在战斗中使用可以降低对手的命中率
+    translation: "←在战斗中使用“闪光”可以降低对手的命中率"
     scan_box:
       - 1004
       - 1743
@@ -3801,7 +3802,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 04 かくとうタイプの弱点を突こう
-    translation: 04 攻击格斗属性的弱点吧
+    translation: "04 瞄准格斗属性的弱点进攻吧"
     scan_box:
       - 868
       - 111
@@ -3817,7 +3818,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: マスタータワーではセレナ（カルム）とのポケモン勝負になる。メガシンカおやじの話を聞いたら、シャラシティジムへ向かおう。このジムは、かくとうタイプの使い手が集まっているぞ。ジムリーダーのコルニはレベル29のコジョフー、レベル32のルチャブルなどを繰り出す。エスパー、ひこう、フェアリータイプなどで対抗だ。
-    translation: 在精练之塔要与莎莉娜（卡鲁姆）进行宝可梦对战。听完超级进化大叔的话后，前往娑罗市道馆吧。这个道馆聚集着使用格斗属性的训练家。道馆馆主可尔妮会派出等级29的功夫鼬、等级32的摔角鹰人等。用超能力、飞行、妖精属性等来对抗吧。
+    translation: "在精练之塔会与莎莉娜（卡鲁姆）展开宝可梦对战。听完超级进化大叔的一番话后，就前往娑罗市道馆吧。这座道馆里云集着格斗属性好手。道馆馆主可尔妮会派出29级的功夫鼬、32级的摔角鹰人等宝可梦，用超能力、飞行、妖精属性等招式来迎战吧。"
     scan_box:
       - 859
       - 176
@@ -3860,7 +3861,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Upper screen◀ローラースケートたちが集まるシャラシティジム。輪っか状になっている、今までとはちょっと雰囲気の異なるジムだ。初めはコルニの姿が見えないが…
-    translation: "上屏幕◀轮滑手们聚集的娑罗市道馆。呈圆环状，是与以往氛围稍有不同的道馆。一开始看不到可尔妮的身影，但……"
+    translation: "上屏幕◀轮滑手云集的娑罗市道馆。馆内呈圆环布局，氛围与以往的道馆颇为不同。最初看不到可尔妮的身影，不过……"
     scan_box:
       - 859
       - 545
@@ -3888,7 +3889,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "05 メガルカリオ同士で1対1のバトル!"
-    translation: 05 用超级路卡利欧之间进行1对1的对战！
+    translation: "05 超级路卡利欧之间的1对1对决！"
     scan_box:
       - 868
       - 594
@@ -3904,7 +3905,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: コルニに勝利した後、再びマスタータワーへ向かおう。最上階で、メガルカリオ対メガルカリオの勝負をすることになる。勝利後、メガストーンを持ったルカリオが仲間になる。メガストーンがあれば、バトル中にメガシンカが可能になるぞ。
-    translation: 战胜可尔妮后，再次前往精练之塔吧。在最顶层，将进行超级路卡利欧对超级路卡利欧的较量。胜利后，持有超级石的路卡利欧会加入队伍。只要有超级石，战斗中就可以进行超级进化。
+    translation: "战胜可尔妮后，再次前往精练之塔吧。在最顶层将迎来超级路卡利欧对阵超级路卡利欧的对决。取胜之后，携带着超级石的路卡利欧就会成为伙伴。有了超级石，就能在对战中发动超级进化哦。"
     scan_box:
       - 859
       - 653
@@ -3931,7 +3932,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "1vs1の 勝負しましょ!"
-    translation: 来1对1地决一胜负吧！
+    translation: "来一场1对1的对决吧！"
     scan_box:
       - 1148
       - 844
@@ -3947,7 +3948,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "ルカリオナイトは 持たせているし!はいいいえ"
-    translation: 路卡利欧进化石已经让它携带了！是 否
+    translation: "路卡利欧进化石已经让它携带了！ 是 否"
     scan_box:
       - 1148
       - 864
@@ -3974,7 +3975,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Upper screen↑メガルカリオはかくとうタイプも弱点。「グロウパンチ」で攻めよう
-    translation: "上屏↑格斗属性也是超级路卡利欧的弱点。用「增强拳」来进攻吧"
+    translation: "上屏幕↑格斗属性也是超级路卡利欧的弱点，用“增强拳”发起进攻吧"
     scan_box:
       - 1107
       - 1061
@@ -4018,7 +4019,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: シャラシティへ06ヒヨクシティへ(14ページ)
-    translation: 前往娑罗市 06 前往比翼市（14页）
+    translation: "前往娑罗市 06 前往比翼市（第14页）"
     scan_box:
       - 76
       - 1229
@@ -4051,7 +4052,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 06 「なみのり」で水の上を進めるように
-    translation: 06 用「冲浪」在水上前进
+    translation: "06 凭借“冲浪”得以在水面前行"
     scan_box:
       - 868
       - 1171
@@ -4067,7 +4068,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 12番道路へ向かう途中、セレナ（カルム）から「なみのり」のひでんマシンをもらえる。「なみのり」を使って、12番道路を進んでいこう。12番道路にはラプラスを譲ってくれる人がいるので、このラプラスに「なみのり」を覚えさせてもいいだろう。
-    translation: "在前往12号道路的途中，可以从莎莉娜（卡鲁姆）那里获得「冲浪」的秘传学习器。使用「冲浪」在12号道路上推进吧。12号道路上有人会赠送拉普拉斯，让这只拉普拉斯学会「冲浪」也不错。"
+    translation: "前往12号道路的途中，可以从莎莉娜（卡鲁姆）那里获赠“冲浪”的秘传学习器。用“冲浪”沿着12号道路前进吧。12号道路上还有人会赠送一只拉普拉斯，让这只拉普拉斯学会“冲浪”也是个好选择。"
     scan_box:
       - 857
       - 1233
@@ -4083,7 +4084,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "ニンドリは ひでんマシン03「なみのり」を 手に入れた!"
-    translation: Nintendo Dream 获得了秘传学习器03「冲浪」！
+    translation: "Nindori获得了秘传学习器03“冲浪”！"
     scan_box:
       - 1179
       - 1358
@@ -4099,7 +4100,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Upper screen↑「なみのり」は威力も高く、バトルでも役立つわざだ
-    translation: 上屏↑「冲浪」威力也很高，在对战中也是很有用的招式
+    translation: "上屏幕↑“冲浪”威力不俗，在对战中也是十分实用的招式"
     scan_box:
       - 1155
       - 1440
@@ -4159,7 +4160,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "12番道路を遊びつくそう!12番道路のメェール牧場では、メェークルに乗ることができる。乗っている間は野生のポケモンに出会わず、ちょっとした段差なら飛び越えて進むことも可能。また、アズール湾では写真撮影ができるほか、12番道路では見つからないポケモンを捕まえることもできる。いろいろな道具も拾うことができるので、じっくり探索してみよう。◀段差のほか、壊れた柵なども飛び越えられる。ふだんは行けないような場所に落ちている道具を見つけられるかも?"
-    translation: "尽情探索12号道路吧！在咩咩牧场可以骑乘坐骑小羊，骑乘时不会遇到野生宝可梦，还能跃过较小的高低差。蔚蓝湾不但可以拍照，还能捕捉12号道路上找不到的宝可梦。这里也散落着各种道具，不妨仔细探索。◀除了高低差，还可以跃过损坏的栅栏，或许能找到平时去不了的地方里的道具。"
+    translation: "玩转12号道路！在12号道路的咩咩牧场，可以骑乘坐骑小羊。骑乘期间不会遇到野生宝可梦，还能直接跃过不高的小坎前行。此外，在蔚蓝湾不仅可以拍照留念，还能捕捉到12号道路上遇不到的宝可梦，更有各式道具可捡，不妨好好探索一番。◀除了小坎之外，破损的栅栏也能一跃而过，说不定能找到平时去不了的地方遗落的道具？"
     scan_box:
       - 950
       - 1552
@@ -4231,7 +4232,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 進行チャート
-    translation: 进行流程
+    translation: "流程一览"
     scan_box:
       - 74
       - 72
@@ -4247,7 +4248,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 〈ヒヨクシティ〉・プラターヌ博士からひでんマシン02「そらをとぶ」をもらう・セレナ（カルム）とポケモン勝負 07・ヒヨクシティジムでフクジとポケモン勝負 08
-    translation: 〈比翼市〉・从布拉塔诺博士处获得秘传学习器02「飞翔」・与莎莉娜（卡鲁姆）进行宝可梦对战 07·在比翼市道馆与福爷进行宝可梦对战 08
+    translation: "〈比翼市〉·从布拉塔诺博士处获得秘传学习器02“飞翔” ·与莎莉娜（卡鲁姆）进行宝可梦对战 07 ·在比翼市道馆与福爷进行宝可梦对战 08"
     scan_box:
       - 98
       - 127
@@ -4263,7 +4264,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 〈13番道路〉・フレア団のしたっぱと対決・「はつでんしょパス」を探す 09〈カロス発電所〉・フレア団の幹部と対決・フレア団のアケビと対決 10
-    translation: 〈13号道路〉・与闪焰队手下对决·寻找「发电厂通行证」 09〈卡洛斯发电厂〉・与闪焰队干部对决·与闪焰队的阿可碧对决 10
+    translation: "〈13号道路〉·与闪焰队手下对决 ·寻找“发电厂通行证” 09 〈卡洛斯发电厂〉·与闪焰队干部对决 ·与闪焰队的阿可碧对决 10"
     scan_box:
       - 493
       - 127
@@ -4279,7 +4280,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 〈ミアレシティ〉・ミアレシティジムでシトロンとポケモン勝負 11・フラダリカフェでフラダリと話す〈14番道路〉・怖い家で怖い話を聞く 12・クノエシティへ向かう
-    translation: 〈密阿雷市〉・在密阿雷市道馆与希特隆进行宝可梦对战 11·在弗拉达利咖啡店与弗拉达利交谈〈14号道路〉・在恐怖之屋听恐怖故事 12·前往香薰市
+    translation: "〈密阿雷市〉·在密阿雷市道馆与希特隆进行宝可梦对战 11 ·在弗拉达利咖啡店与弗拉达利交谈 〈14号道路〉·在恐怖之家听恐怖故事 12 ·前往香薰市"
     scan_box:
       - 857
       - 127
@@ -4328,7 +4329,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: "0807"
-    translation: "0807"
+    translation: "08 07"
     scan_box:
       - 153
       - 739
@@ -4426,7 +4427,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 怖い家12
-    translation: 恐怖之家12
+    translation: "恐怖之家 12"
     scan_box:
       - 1061
       - 526
@@ -4589,7 +4590,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 出現ポケモンデータの見方
-    translation: 出现宝可梦数据的看法
+    translation: "出现宝可梦数据查看方法"
     scan_box:
       - 158
       - 1989
@@ -4605,7 +4606,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: X …『ポケモン X』にのみ出現
-    translation: X …仅出现于《宝可梦 X》
+    translation: "X……仅在《宝可梦 X》中出现"
     scan_box:
       - 516
       - 1993
@@ -4621,7 +4622,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: Y …『ポケモン Y』にのみ出現
-    translation: Y …仅在《宝可梦 Y》中出现
+    translation: "Y……仅在《宝可梦 Y》中出现"
     scan_box:
       - 843
       - 1993
@@ -4637,7 +4638,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 群 …群れバトルでのみ出現
-    translation: 群 …仅在群聚对战中出現
+    translation: "群……仅在群聚对战中出现"
     scan_box:
       - 1188
       - 1993
@@ -4682,7 +4683,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ヒヨクシティは海岸側と山側に分かれており、モノレールで移動する仕組みだ。ポケモンセンターやジムは山側にあるぞ。ヒヨクシティジム前では、セレナ（カルム）が勝負をしかけてくる。
-    translation: 比翼市分为海岸侧和山侧，通过单轨列车往来。宝可梦中心和道馆位于山侧。在比翼市道馆前，莎莉娜（卡鲁姆）会向你发起挑战。
+    translation: "比翼市分为海岸区与山区两部分，需要乘坐单轨列车往来。宝可梦中心和道馆都位于山区一侧。来到比翼市道馆前，莎莉娜（卡鲁姆）会向你发起挑战。"
     scan_box:
       - 59
       - 172
@@ -4698,7 +4699,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ポケモンの 可能性……
-    translation: 宝可梦的 可能性……
+    translation: "宝可梦的可能性……"
     scan_box:
       - 504
       - 219
@@ -4714,7 +4715,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "その一端に 触れてみたいの"
-    translation: 我想去触碰 它的一角
+    translation: "我想触碰一下它的一角"
     scan_box:
       - 504
       - 238
@@ -4746,7 +4747,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: レベル31のニャオニクスなどを繰り出してくるぞ
-    translation: 会派出等级31的超能妙喵等宝可梦
+    translation: "会派出31级的超能妙喵等宝可梦"
     scan_box:
       - 476
       - 289
@@ -4763,7 +4764,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ヒヨクシティでもらえる道具いろいろ
-    translation: 在比翼市能获得的各种道具
+    translation: "在比翼市能领到的各种道具"
     scan_box:
       - 852
       - 133
@@ -4779,7 +4780,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 無料で「いいつりざお」をくれる釣り人が港近くに、なついているポケモンが先頭にいるときに「しあわせタマゴ」をくれる女性がホテル1階にいる。また、ホテルの左にはクイズに答えるとわざマシンをくれる女性が、お香を売る店の隣では、日替わりできのみが置かれている。
-    translation: 港口附近有位钓鱼人免费赠送「好钓竿」，酒店一楼有位女性会在亲密度高的宝可梦位于队首时赠送「幸运蛋」。此外，酒店左侧有位女性会在答对问答后赠送招式学习器，卖香的店旁边则每天更换放置的树果。
+    translation: "港口附近有位垂钓者会免费赠送“好钓竿”；酒店一楼有位女性会在你把亲密度高的宝可梦排在队首时赠送“幸运蛋”。此外，酒店左侧有位女性会在你答对问题后赠送招式学习器，售卖薰香的店铺旁则每天都会摆放不同的树果。"
     scan_box:
       - 819
       - 188
@@ -4806,7 +4807,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 正解したら なんと！
-    translation: 答对的话 竟然！
+    translation: "答对的话，竟然会！"
     scan_box:
       - 835
       - 469
@@ -4854,7 +4855,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: もらえるわざマシンは「アクロバット」「さしおさえ」「トリックルーム」「ないしょばなし」の4つ
-    translation: 可获得的招式学习器有「杂技」「扣押」「戏法空间」「密语」这4个
+    translation: "可以领到的招式学习器有“杂技”“查封”“戏法空间”“密语”这4个"
     scan_box:
       - 819
       - 535
@@ -4870,7 +4871,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 自由に お持ちください と書かれた
-    translation: 上面写着请自由拿取
+    translation: "写着“请自由拿取”的"
     scan_box:
       - 1196
       - 483
@@ -4886,7 +4887,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 札と カゴのみ がある
-    translation: "有牌子和零余果"
+    translation: "牌子和零余果就在这里"
     scan_box:
       - 1196
       - 502
@@ -4935,7 +4936,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 08 先制で豊富な弱点を突こう
-    translation: 08 先制攻击，打击丰富的弱点
+    translation: "08 抢占先手，猛攻其众多弱点"
     scan_box:
       - 129
       - 371
@@ -4951,7 +4952,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ヒヨクシティジムは、くさタイプのポケモンを使うトレーナーが集まっている。くさタイプの弱点は、ほのお、こおり、むし、どく、ひこうタイプとやや多め。ジムリーダー・フクジはレベル30のワタッコ、レベル34のゴーゴートなどを繰り出すぞ。
-    translation: 比翼市的道馆聚集了使用草属性宝可梦的训练家。草属性的弱点有火、冰、虫、毒、飞行，数量稍多。道馆馆主福爷会派出等级30的毽子棉、等级34的坐骑山羊等。
+    translation: "比翼市道馆聚集着使用草属性宝可梦的训练家。草属性弱点颇多，怕火、冰、虫、毒、飞行属性。道馆馆主福爷会派出30级的毽子棉、34级的坐骑山羊等宝可梦。"
     scan_box:
       - 59
       - 436
@@ -4983,7 +4984,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 強さ なんだが 試すかい？
-    translation: 实力，你要试试吗？
+    translation: "实力，要来试试吗？"
     scan_box:
       - 68
       - 643
@@ -5015,7 +5016,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 状態異常を治す道具も忘れずに持っていこう
-    translation: 别忘了带上治疗状态异常的道具
+    translation: "也别忘了带上治疗异常状态的道具"
     scan_box:
       - 431
       - 606
@@ -5048,8 +5049,8 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 13番道路を通ってミアレシティに戻ると、停電が解消しており、自由に街を歩けるようになる。ミアレシティジムは、街の中央のプリズムタワー内にあるぞ。ジムはでんきタイプ使いが集まっているので、じめんタイプで挑むといい。ジムリーダーのシトロンはレベル35のエモンガ、レベル37のエレザードなどを繰り出す。
-    translation: "穿过13号道路回到密阿雷市后，停电已经解除，可以自由地在街上走动了。密阿雷市的道馆位于城市中央的棱镜塔内。道馆里聚集着使用电属性的训练家，所以用地面属性去挑战比较好。道馆馆主希特隆会派出等级35的电飞鼠、等级37的光电伞蜥等。"
-    comment: 希特隆为密阿雷道馆馆主，电飞鼠与电蜥蜴为其代表宝可梦。
+    translation: "穿过13号道路回到密阿雷市时，停电已经解除，可以自由走遍全城了。密阿雷市道馆位于市中心的棱镜塔内。道馆里汇聚着电属性好手，建议用地面属性宝可梦前去挑战。道馆馆主希特隆会派出35级的电飞鼠、37级的光电伞蜥等宝可梦。"
+    comment: "希特隆为密阿雷道馆馆主，电飞鼠与光电伞蜥为其代表宝可梦。"
     scan_box:
       - 793
       - 733
@@ -5097,7 +5098,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ひこうタイプも持つエモンガには、いわタイプのわざなどで対抗
-    translation: 对兼具飞行属性的电飞鼠，可用岩石属性的招式等来对抗
+    translation: "面对兼具飞行属性的电飞鼠，可用岩石属性招式等来应对"
     scan_box:
       - 1415
       - 827
@@ -5114,7 +5115,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 09 「ダウジングマシン」で辺りを探してみよう
-    translation: 09 用「探宝器」探索周围吧
+    translation: "09 用“探宝器”搜寻周围吧"
     scan_box:
       - 129
       - 897
@@ -5130,7 +5131,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 何やら怪しいカロス発電所。入口近くのフレア団に勝利後、近くを「ダウジングマシン」で調べれば、「はつでんしょパス」が見つかるぞ。
-    translation: 总觉得有些可疑的卡洛斯发电厂。战胜入口附近的闪焰队后，用「探宝器」调查附近，就能找到「发电厂通行证」。
+    translation: "卡洛斯发电厂透着一股古怪。击败入口附近的闪焰队成员后，用“探宝器”搜查周边，就能找到“发电厂通行证”哦。"
     scan_box:
       - 59
       - 958
@@ -5146,7 +5147,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 大きな 岩をさわっていたときに 落としたのだろう
-    translation: 大概是摸那块大岩石的时候掉落的吧
+    translation: "大概是摸那块大岩石的时候弄丢的吧"
     scan_box:
       - 435
       - 973
@@ -5178,7 +5179,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 近くの岩で、「ダウジングマシン」が反応する場所がある
-    translation: 附近的岩石处，有「探宝器」会反应的地方
+    translation: "附近的岩石旁，有一处“探宝器”会产生反应的地方"
     scan_box:
       - 676
       - 965
@@ -5195,7 +5196,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 12 沼を歩きつつクノエシティ方面へ
-    translation: 12 一边走过沼泽，一边前往香薰市方向
+    translation: "12 涉过沼泽，向香薰市方向前进"
     scan_box:
       - 868
       - 1024
@@ -5211,7 +5212,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "ミアレシティジム突破後、フラダリカフェでプラターヌ博士たちと会おう。その後は14番道路の「怖い家」へ仲間たちと向かう。14番道路に入ったところで、セレナ（カルム）が勝負を仕掛けてくるので、回復を忘れずに。目指す「怖い家」は、道路の左上方向にある。途中、「いあいぎり」を使えればわざマシン61「おにび」が見つかるほか、わざマシン06「どくどく」をくれる女性がいる。"
-    translation: "突破密阿雷市道馆后，在弗拉达利咖啡店与布拉塔诺博士等人会合。之后与伙伴们一同前往14号道路的“恐怖之家”。进入14号道路时，莎莉娜（卡鲁姆）会向你发起挑战，别忘了先回复。目标“恐怖之家”位于道路左上方。途中若能用“居合斩”，可以找到招式学习器61“鬼火”，还有一位女性会赠送招式学习器06“剧毒”。"
+    translation: "攻克密阿雷市道馆后，先去弗拉达利咖啡店与布拉塔诺博士等人会面，随后与伙伴们一同前往14号道路的“恐怖之家”。刚踏入14号道路时，莎莉娜（卡鲁姆）便会向你发起挑战，别忘了提前回复体力。目的地“恐怖之家”位于道路左上方。途中如果能使用“居合斩”，不仅能找到招式学习器61“鬼火”，还会遇到一位赠送招式学习器06“剧毒”的女性。"
     scan_box:
       - 793
       - 1092
@@ -5286,7 +5287,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 怖い家。中で何が起きるかは…お楽しみ
-    translation: 恐怖之家。里面会发生什么……敬请期待
+    translation: "恐怖之家。里面究竟会发生什么……敬请期待"
     scan_box:
       - 1283
       - 1475
@@ -5319,7 +5320,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 発電所内部はフレア団だらけ。最深部ではフレア団幹部、フレア団のアケビとの連戦になる。アケビを倒すと発電所を解放でき、謎の2人組がポケモンたちを回復してくれる。
-    translation: "发电厂内部到处都是闪焰队。在最深处，将与闪焰队干部、闪焰队的阿可碧连续战斗。打倒阿可碧后即可解放发电厂，神秘二人组会为宝可梦们回复。"
+    translation: "发电厂内部到处都是闪焰队成员。抵达最深处后，将连续迎战闪焰队干部与闪焰队的阿可碧。击败阿可碧即可解放发电厂，届时神秘二人组会帮你的宝可梦们回复体力。"
     scan_box:
       - 319
       - 1223
@@ -5335,7 +5336,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 所員たちとはフレア団退治後にまた話そう。道具をくれる人もいる
-    translation: "击退闪焰队后再与所员们交谈吧。也有人会赠送道具"
+    translation: "赶走闪焰队后再和发电厂的职员们搭话吧，其中还有人会送你道具"
     scan_box:
       - 188
       - 1358
@@ -5351,7 +5352,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: フレア団ったら ミアレへ 送電する
-    translation: "闪焰队居然只抢走"
+    translation: "闪焰队居然只抢走了"
     scan_box:
       - 227
       - 1423
@@ -5399,7 +5400,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: では そろそろ 引き上げるか
-    translation: 那么，差不多该撤退了
+    translation: "那么，差不多该撤退了吧"
     scan_box:
       - 487
       - 1358
@@ -5415,7 +5416,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 更なる ミッションが ある
-    translation: 还有更多的任务
+    translation: "还有更进一步的任务"
     scan_box:
       - 487
       - 1376
@@ -5447,7 +5448,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: アケビはレベル38のグラエナを繰り出す。かくとうタイプが効く
-    translation: "阿可碧会派出38级的大狼犬，格斗属性招式很有效。"
+    translation: "阿可碧会派出38级的大狼犬，格斗属性招式十分有效"
     scan_box:
       - 476
       - 1544
@@ -5479,7 +5480,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: フラダリカフェに 来てくれるかな？
-    translation: 能来弗拉达利咖啡店吗？
+    translation: "能来趟弗拉达利咖啡店吗？"
     scan_box:
       - 819
       - 1493
@@ -5511,7 +5512,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: フラダリカフェへはタクシーを使って行くと早い。中でフラダリと話そう
-    translation: 去弗拉达利咖啡店坐出租车比较快。在里面和弗拉达利交谈吧
+    translation: "乘出租车去弗拉达利咖啡店最快捷。进去找弗拉达利交谈吧"
     scan_box:
       - 793
       - 1544
@@ -5527,7 +5528,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "楽曲魂ミニ"
-    translation: "乐曲魂迷你"
+    translation: "乐曲魂·迷你"
     scan_box:
       - 39
       - 1626
@@ -5544,7 +5545,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: P20からのインタビューをちょっと先取り！注目の1曲「戦闘！ともだち」
-    translation: 抢先看P20起的采访！注目的一曲「战斗！朋友」
+    translation: "抢先一睹P20起的专访内容！备受瞩目的一曲《战斗！朋友》"
     scan_box:
       - 168
       - 1634
@@ -5560,7 +5561,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 『ポケモン X・Y』のうち、旅の仲間たちとのポケモン勝負で流れる「戦闘！ともだち」は、サウンドディレクターの景山将太さんの手によるもの。仲間たちとのイベント曲（ともだちのテーマ「はじめまして！」）のメロディや、『ポケモンブラック・ホワイト』のチェレン・ベル戦、「僕が増田（順一さん）節だと考えるメロディ」（景山さん談）なども取り入れたという1曲。ポケモンの戦闘曲らしい「伝統」に加え、景山さんならではの「隠し味」も取り入れられているのだ。
-    translation: 在《宝可梦 X·Y》中，与旅途中伙伴进行宝可梦对战时播放的《战斗！朋友》，出自声音总监景山将太之手。这首曲子融入了与伙伴们的活动曲（朋友的主题《初次见面！》）的旋律，以及《宝可梦 黑·白》中黑连、白露战里“我认为是增田（顺一先生）风格旋律”（景山先生语）等元素。除了符合宝可梦战斗曲的“传统”之外，还加入了景山先生独有的“隐藏风味”。
+    translation: "在《宝可梦 X·Y》中，与旅途中伙伴们进行宝可梦对战时响起的《战斗！朋友》，出自声音总监景山将太先生之手。这首乐曲不仅融入了伙伴们的剧情曲（朋友主题曲《初次见面！》）的旋律，还汲取了《宝可梦 黑·白》的黑连·白露对战曲，以及“我心目中增田（顺一先生）风格的旋律”（景山先生语）等元素。在承袭宝可梦战斗曲一贯“传统”的同时，也加入了景山先生独有的“秘密调味”。"
     scan_box:
       - 73
       - 1735
@@ -5635,7 +5636,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ポケモン勝負を通じて、仲間たちの成長ぶりもわかるはず
-    translation: 通过宝可梦对战，也能看出伙伴们的成长
+    translation: "通过宝可梦对战，也能切实感受到伙伴们的成长"
     scan_box:
       - 826
       - 1874
@@ -5651,7 +5652,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "岩 …「いわくだき」で出現　　水 …「なみのり」中に出現　　ボロ …「ボロのつりざお」で釣る　　良 …「いいつりざお」で釣る"
-    translation: "岩 …用「碎岩」出现　　水 …「冲浪」中出現　　破旧钓竿 …钓到　　良 …用「好钓竿」钓"
+    translation: "岩……使用“碎岩”出现  水……“冲浪”中出现  破旧钓竿……用“破旧钓竿”钓得  好钓竿……用“好钓竿”钓得"
     scan_box:
       - 48
       - 1991

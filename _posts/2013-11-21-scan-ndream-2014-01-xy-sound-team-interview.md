@@ -29,8 +29,8 @@ issue: 2014年1月号（Vol.237）
 publisher: 徳間書店
 interviewee: 景山将太、佐藤仁美、足立美奈子
 interviewer: Nintendo DREAM 編集部
-dek: 《宝可梦 X·Y》声音团队谈3年开发与「像宝可梦」的声音
-summary: 《宝可梦 X·Y》声音团队访谈，景山将太、佐藤仁美、足立美奈子三人回顾2010年10月启动、历时约3年的开发。景山任声音总监，初期独自摸索3DS流媒体表现并赴法国取材，以「美」与「羁绊」为主题，闪焰队相关曲子由足立负责，成为团队重新讨论「像宝可梦」声音的契机。增田顺一创作的道馆馆主战曲最早完成，采用现场吉他录音。佐藤负责娑罗市等曲目，并参与《来一曲如何？》演奏。访谈还谈及原声带《超级音乐收藏》收录216分钟乐曲。
+dek: 《宝可梦 X·Y》声音团队谈3年开发与“像宝可梦”的声音
+summary: 《宝可梦 X·Y》声音团队访谈，景山将太、佐藤仁美、足立美奈子三人回顾2010年10月启动、历时约3年的开发。景山任声音总监，初期独自摸索3DS音频流式播放表现并赴法国取材，以“美”与“羁绊”为主题；闪焰队相关曲子由足立负责，成为团队重新讨论“像宝可梦”声音的契机。增田顺一创作的道馆馆主战曲最早完成，野生宝可梦与训练家等战斗曲则采用现场吉他实录。佐藤负责娑罗市等曲目，并参与《来一曲如何？》演奏。访谈还谈及原声带《超级音乐收藏》收录216分钟乐曲。
 source_pages: P.20–P.25（6 页，另附封面/目次；2048px 页图）
 source:
   title: 『ポケットモンスター Ｘ・Ｙ』サウンドチーム インタビュー「楽曲魂」特別編
@@ -43,12 +43,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照原刊页图复核正文、图注、附栏及阅读顺序；封面按图版保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -108,7 +109,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 楽曲魂特別編
-    translation: 乐曲魂特别篇
+    translation: "乐曲魂特别篇"
     scan_box:
       - 447
       - 1300
@@ -124,7 +125,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: インタビュー編
-    translation: 访谈篇
+    translation: "访谈篇"
     scan_box:
       - 49
       - 1397
@@ -140,7 +141,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: さまざまな視点から『ポケモン Ｘ・Ｙ』の魅力を追う、毎号連続スタッフインタビュー。今回はサウンドトラックCDの発売を記念して、ゲームフリークのサウンドチームの皆さんにお話を伺いました。
-    translation: 从各种视角追寻《宝可梦 X·Y》魅力的每期连载工作人员访谈。这次为纪念原声CD发售，我们采访了GAME FREAK声音团队的各位。
+    translation: "每期连载的开发者访谈，从不同视角发掘《宝可梦 X·Y》的魅力。本期为纪念原声CD发售，我们采访了GAME FREAK声音团队的各位成员。"
     scan_box:
       - 1074
       - 1300
@@ -157,7 +158,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 「フランスを描いた街並み」を音楽で「新しい世界」に変える
-    translation: 用音乐将「描绘法国的街景」变为「新世界」
+    translation: "用音乐将“描绘法国的街景”化作“新世界”"
     scan_box:
       - 696
       - 1655
@@ -222,7 +223,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ＤＮＡを受け継ぎ進化する
-    translation: 继承DNA并进化
+    translation: "继承DNA，不断进化"
     scan_box:
       - 74
       - 78
@@ -239,7 +240,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "サウンドチームの最初期はたった1人!?"
-    translation: "声音团队最初期只有1人!?"
+    translation: "声音团队最初只有1个人！？"
     scan_box:
       - 136
       - 240
@@ -255,7 +256,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ついに発売となった『ポケットモンスター Ｘ・Ｙ』ですが、景山さんはサウンドディレクターとしていつから関わられていたのでしょうか。
-    translation: 《宝可梦 X·Y》终于发售了，景山先生是从什么时候开始作为声音总监参与其中的呢？
+    translation: "《宝可梦 X·Y》终于发售了，景山先生是从什么时候开始担任声音总监参与开发的呢？"
     scan_box:
       - 80
       - 328
@@ -271,7 +272,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 2010年の10月からですので、開発期間3年弱という非常に長いプロジェクトでした。プロジェクトが立ち上がった当初、サウンドは僕1人だったんですよ。佐藤と足立は別のプロジェクトをやっていたこともあって。
-    translation: 是从2010年10月开始的，所以开发周期将近3年，是一个非常长的项目。项目启动之初，声音方面只有我一个人。因为佐藤和足立当时还在做别的项目。
+    translation: "我是从2010年10月开始参与的，算下来开发周期将近3年，是一个非常漫长的项目。项目刚启动时，声音这边其实只有我一个人，因为佐藤和足立当时还在负责其他项目。"
     scan_box:
       - 80
       - 446
@@ -287,7 +288,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 佐藤さんは『ポケモンブラック２・ホワイト２』、足立さんは『リズムハンター ハーモナイト』に関わっておられた時期ですよね。
-    translation: "佐藤女士当时参与的是《宝可梦 黑2·白2》，足立女士参与的是《节奏猎人 和谐》吧。"
+    translation: "当时正是佐藤女士参与《宝可梦 黑2·白2》、足立女士参与《节奏猎人 和谐骑士》的时期吧。"
     scan_box:
       - 80
       - 625
@@ -303,7 +304,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: そうです。なので最初は、『ポケモン Ｘ・Ｙ』の音をどういう方向性にするか、というコンセプトを考えることから、サウンド開発はスタートしました。
-    translation: 是的。所以最初是从思考《宝可梦 X·Y》的声音要往什么方向走这一概念开始，声音开发才起步的。
+    translation: "是的。所以声音开发最初是从构思概念开始的——也就是思考《宝可梦 X·Y》的声音应该朝什么方向走。"
     scan_box:
       - 80
       - 754
@@ -319,7 +320,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 『ポケモン Ｘ・Ｙ』の音楽の方向性も決められたんですね。
-    translation: 《宝可梦 X·Y》的音乐方向性也是由您决定的吧。
+    translation: "也就是说，《宝可梦 X·Y》的音乐方向也是由您定下来的吧。"
     scan_box:
       - 80
       - 885
@@ -335,7 +336,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 今回は増田（順一さん。本作のディレクター）に「サウンドのすべてを景山にゆだねる」と言ってもらえたんです。それはものすごいプレッシャーでした。でも、完全新作でなおかつ新ハード3DSで、かなり今までと違う表現に挑戦できるぞっていうワクワクの気持のほうが勝っていたと思います。
-    translation: 这次增田（顺一先生，本作总监）对我说“声音的一切都交给景山”。那是巨大的压力。不过，既是完全新作，又是在新硬件3DS上，能够挑战与以往相当不同的表现，我觉得这种兴奋的心情占了上风。
+    translation: "这次增田（顺一先生，本作总监）对我说：“声音的一切都交给你了。”这让我感到了巨大的压力。不过，本作既是完全新作，又登陆了新硬件3DS，能够挑战与以往截然不同的表现手法——我觉得这种兴奋雀跃的心情还是占了上风。"
     scan_box:
       - 80
       - 942
@@ -362,7 +363,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ハードが3DSに変わったことも大きいんでしょうね。
-    translation: 硬件换成3DS这一点影响也很大吧。
+    translation: "硬件平台升级到3DS，影响应该也很大吧。"
     scan_box:
       - 447
       - 354
@@ -378,7 +379,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 技術的な部分を含めて、1年ぐらいはずっとプロトタイプを作っては入れてみたりと、表現を試行錯誤しながら模索している時期が続いていました。
-    translation: 包括技术层面的部分在内，有大约1年的时间，一直在反复制作原型并放进去试，处于一边试错一边摸索表现的时期。
+    translation: "包括技术层面在内，有大约一年的时间，我一直在反复制作原型、放进游戏里测试，不断试错并摸索各种表现手法。"
     scan_box:
       - 447
       - 420
@@ -394,7 +395,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: それも、景山さんお1人だけですか？
-    translation: 那也是只有景山先生一个人吗？
+    translation: "那段时期也是景山先生一个人吗？"
     scan_box:
       - 447
       - 543
@@ -410,7 +411,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ええ。その時はひたすら孤独でしたね（笑）。
-    translation: "是啊，那段时间完全是孤军奋战（笑）。"
+    translation: "是啊，那时候真是无比孤独啊（笑）。"
     scan_box:
       - 447
       - 598
@@ -426,7 +427,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: じゃあ、お2人は孤独な景山さんの姿をごらんになっていたと。
-    translation: 那么，两位是看到过景山先生孤独的身影了。
+    translation: "这么说，两位当时都亲眼目睹过景山先生孤独的身影咯。"
     scan_box:
       - 447
       - 666
@@ -458,7 +459,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: それぞれの仕事があったので（笑）。しばらくはみんなそれぞれの道を…っていう感じで1人でいろいろと考える日々でした。サウンドリーダーとして参加した、前回の『ポケモンブラック・ホワイト』では、増田のほうからある程度方向性や構想を提示してもらい、その中で具体的にどういうふうに考えるか、ということをやったんです。でも今回は、根幹になる方向性から「お前が決めるんだぞ」と言われたわけです。ディレクターの増田がやりたいことをヒアリングして、くみ取って、それを音でどう表現するか…というところからのスタートでした。
-    translation: "因为各自都有工作嘛（笑）。有一段时间，大家各自走各自的路……就是那种感觉，我一个人在各种思考中度日。在作为声音负责人参与的前作《宝可梦 黑·白》中，增田那边在一定程度上给出了方向性和构想，我在其中具体思考要怎么做。但这次，从根本的方向性开始，就被说“由你来决定”。我听取并领会了总监增田想做的事，然后从如何用声音来表现这一点开始着手。"
+    translation: "因为大家各自都有手头的工作嘛（笑）。有好一阵子，颇有种大家各走各路的感觉……我每天都在独自琢磨各种事。之前以声音负责人身份参与《宝可梦 黑·白》时，增田会先给出大致的方向和构想，我再在这个框架里细化具体方案。但这次，他从最根本的方向开始就对我说：“由你来定。”所以我一开始就是先倾听、领会总监增田想做的事，再思考该如何用声音去呈现。"
     scan_box:
       - 447
       - 772
@@ -485,7 +486,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: すごいプレッシャーだったんじゃないですか？
-    translation: 压力很大吧？
+    translation: "那压力一定非常大吧？"
     scan_box:
       - 818
       - 512
@@ -501,7 +502,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: すっごいプレッシャーでしたね（笑）。今までは発音数だったり、いろいろ制約がある中で作ってきたのが、どんな表現も自由にできるようになった。でも、そうなったからこそ「ポケモンサウンドらしさ」とは何かを今一度見つめ直して、そこを大事に作っていかないと、音楽がバラバラになってしまう可能性があったんです。なのでそこはチーム内でよく話し合って、お互いが方向性を合わせていくということをやりました。
-    translation: "压力非常大呢（笑）。以前是在同时发声数等各种限制下进行创作，现在任何表现都可以自由发挥了。但正因为如此，如果不重新审视“什么是宝可梦声音的特色”，并珍视这一点来创作，音乐就有可能变得缺乏统一感。所以我们在团队内充分讨论，让彼此的方向性保持一致。"
+    translation: "压力确实非常大（笑）。以前都是在同时发声数等各种限制下创作的，而这次几乎任何表现手法都可以自由发挥。但正因如此，如果我们不重新审视什么是“宝可梦声音的特色”，并牢牢把握住它去创作，整部作品的音乐就可能会显得风格割裂。所以我们在团队内部反复讨论，把彼此的方向统一起来。"
     scan_box:
       - 818
       - 569
@@ -518,7 +519,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: カロスの旅情とフランス
-    translation: 卡洛斯的旅情与法国
+    translation: "卡洛斯的旅情与法国"
     scan_box:
       - 901
       - 926
@@ -534,7 +535,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 今作の舞台カロス地方は、フランスがモデルになっていると伺いましたが、みなさんはフランス取材には行かれたんですか？
-    translation: 听说本作的舞台卡洛斯地区是以法国为原型的，各位有去法国取材吗？
+    translation: "听说本作的舞台卡洛斯地区是以法国为原型的，各位有一起去法国取材吗？"
     scan_box:
       - 818
       - 1014
@@ -550,7 +551,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: プロジェクト立ち上げ当初の取材・調査だったので、サウンドからはわたしだけ行かせていただきました（笑）。以前フランスには一度だけ行ったことがあったんですが、そのときはパリだけだったんですよ。フランスっていうと、パリのイメージがフィーチャーされるんですが、田舎もすごくすてきだったりするんですよね。
-    translation: "那是项目启动初期的取材和调查，所以声音团队只有我一个人去了（笑）。以前我只去过一次法国，但那时只去了巴黎。说到法国，巴黎的印象会被特别突出，但乡下也非常棒呢。"
+    translation: "因为那是项目启动初期的取材考察，所以声音团队只有我一个人去了（笑）。我以前只去过一次法国，当时也只去了巴黎。说起法国，人们往往最关注巴黎的印象，但其实法国的乡村也美得令人惊叹。"
     scan_box:
       - 818
       - 1122
@@ -577,7 +578,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: わたしは周りの国には結構行ってるんですけど、フランスだけは何故かいつも、ニアミスで行けないんです。そろそろ、行ってみたいんですが（笑）。
-    translation: "我倒是去过周边不少国家，但唯独法国不知为何总是擦肩而过，去不成。差不多也该去一次了（笑）。"
+    translation: "我倒是去过周边不少国家，但唯独法国不知为何总是擦肩而过，一直没能成行。差不多我也想去看看了（笑）。"
     scan_box:
       - 1186
       - 354
@@ -593,7 +594,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: わたしもないんですよ。乗り換えで通過したことはあるんですけど…。
-    translation: "我也没去过。倒是有转机经过的时候……"
+    translation: "我也没去过呢。倒是转机路过过一次……"
     scan_box:
       - 1186
       - 477
@@ -609,7 +610,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: （笑）
-    translation: （笑）
+    translation: "（笑）"
     scan_box:
       - 1186
       - 543
@@ -625,7 +626,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 景山さんが代表して、フランス取材をされたんですね。フランスの田舎はそんなにすてきなんでしょうか。
-    translation: 景山先生作为代表去法国取材了。法国的乡下有那么棒吗？
+    translation: "原来是景山先生作为代表去法国取材了啊。法国的乡村真的有那么迷人吗？"
     scan_box:
       - 1186
       - 569
@@ -641,7 +642,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: はい。プロヴァンス地方などが特に気に入りました。田舎の田園風景、広大な自然が広がっていて、フランスっていろんな顔があるんだなって感じました。南仏のマルセイユなんかに行くと、港町で全然雰囲気が違ったりして。
-    translation: 是的。我特别喜欢普罗旺斯地区。乡村的田园风景、广阔的自然铺展开来，让我感觉法国有着各种各样的面貌。去到法国南部的马赛等地，那里是港口城市，氛围就完全不同。
+    translation: "是的，我尤其喜欢普罗旺斯地区。放眼望去是广袤的自然与乡村田园风光，让我真切感受到法国有着丰富多样的面貌。而到了南法的马赛这样的港口城市，氛围又截然不同了。"
     scan_box:
       - 1186
       - 655
@@ -657,7 +658,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 今回のカロス地方も、街は個性的でバラエティに富んだものばかりでしたが、まさにモデルとなるフランスもそうなんですね。
-    translation: 这次的卡洛斯地区，城镇也都充满个性、丰富多彩，作为原型的法国果然也是如此。
+    translation: "这次卡洛斯地区的城镇也全都充满个性、各具风情，作为原型的法国果然也是这样呢。"
     scan_box:
       - 1186
       - 844
@@ -673,7 +674,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: そこで流れている音楽はもちろんですけど、漂っている空気、環境音、時間の流れ方など「フランスらしさとは何か」ということをいろいろ調べてきて、それをどう音に落とし込むかということをずーっと考えていました。帰ってから『ポケモン Ｘ・Ｙ』サウンド構想をレポートにして、増田にこういう方向で行きたい、というのを提示したと記憶しています。
-    translation: 那里播放的音乐自不必说，还有弥漫的空气、环境音、时间的流逝方式等，我调查了各种关于“什么是法国特色”的内容，并一直在思考如何将其融入声音之中。我记得回国后，我把《宝可梦 X·Y》的声音构想写成报告，向增田提出了希望按照这个方向进行。
+    translation: "当地流淌的音乐自不必说，还有弥漫在空气中的氛围、环境音、时间流逝的节奏等等——我把“何谓法国风情”方方面面地考察了一番，并一直在思考该如何将这些元素融入声音之中。我记得回国后，我把《宝可梦 X·Y》的声音构想整理成报告，向增田提出了希望朝这个方向推进的方案。"
     scan_box:
       - 1186
       - 942
@@ -702,7 +703,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 「ポケモンらしい」音とは何か
-    translation: 什么是「像宝可梦」的声音
+    translation: "什么是“像宝可梦”的声音"
     scan_box:
       - 19
       - 86
@@ -718,7 +719,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: レポートですか。
-    translation: 是报告吗？
+    translation: "还专门写了报告吗？"
     scan_box:
       - 54
       - 238
@@ -734,7 +735,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: はい。今回はテーマとして「美しさ」とか「絆」とかいくつかキーワードがあるんですけど。その中の「美しさ」を音でどう表現するかということが主でした。もちろん、美しさといっても、すべての音楽が美しいわけにはいかないので、対抗組織のフレア団に関してはノイズだったり、破壊的な音だったりと美しさと対軸にあるようなものと、あえてぶつけ合いながら音楽全体の構成をしたいと増田に提案しました。
-    translation: 是的。这次的主题有几个关键词，比如“美”和“羁绊”之类的。其中主要考虑的是如何用声音来表现“美”。当然，虽说要表现美，但并不是所有音乐都要美，所以关于敌对组织闪焰队，我向增田提议用噪音、破坏性的声音等与美处于对立轴的东西，故意让它们互相碰撞，来构成整体音乐。
+    translation: "是的。这次的主题有“美”“羁绊”等几个关键词，其中核心在于如何用声音表现“美”。当然，虽说以“美”为主题，但也不可能让所有音乐都一味唯美。于是我向增田提议，在敌对组织闪焰队的部分，刻意引入噪音或具有破坏性的声音——用处于“美”的对立面的元素与之碰撞，借此构建整部作品的音乐格局。"
     scan_box:
       - 53
       - 264
@@ -750,7 +751,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: なるほど！ そういうテーマをまず景山さんが考えて、後に佐藤さんと足立さんが合流されて共有されていったんですね。
-    translation: "原来如此！也就是说，先由景山先生考虑这样的主题，之后佐藤女士和足立女士加入进来，共享了这个主题。"
+    translation: "原来如此！先由景山先生构思出这样的主题，后来佐藤女士和足立女士汇合进来，再将这个理念在团队里共享开来。"
     scan_box:
       - 53
       - 602
@@ -766,7 +767,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: そうですね。そのレポートは読んでもらったと記憶してます。そのテーマを踏まえてどういう音楽を作っていくかっていうことを話し合いました。
-    translation: 是的。我记得那份报告他们读过了。我们讨论了在这个主题的基础上要怎样创作音乐。
+    translation: "是的，我记得那份报告也让她们看过。我们围绕这个主题，讨论了接下来要创作怎样的音乐。"
     scan_box:
       - 53
       - 723
@@ -782,7 +783,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: フランスの音楽の取り入れ方についても話したと思います。
-    translation: 我想我们也讨论了如何融入法国音乐。
+    translation: "我记得我们还讨论过该如何融入法国音乐的元素。"
     scan_box:
       - 53
       - 844
@@ -798,7 +799,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: フランスの音楽、ですか。
-    translation: 法国音乐，是吗。
+    translation: "法国音乐的元素吗？"
     scan_box:
       - 53
       - 909
@@ -814,7 +815,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: そうです。今回はフランスっていう土地柄、音楽もフランスに傾倒しがちなんですけど…。増田からも大事なこととして言われていたのですが、『ポケモン』はファンタジー世界なので、そのままフランスっぽい音楽をあててしまうとただの再現・模倣になってしまうと。フランスを再現したいわけではなくて、フランスを描いている街並みに、また別の音楽をあてることで「新しい世界」が生まれるというような世界観構築を『ポケモン』は従来大切にしてきたと。
-    translation: 是的。这次因为是以法国为背景，音乐也容易偏向法国……。增田也作为重要的事情说过，因为《宝可梦》是奇幻世界，如果直接套用法国风格的音乐，就只会变成单纯的再现和模仿。我们并不是想再现法国，而是在描绘法国的街景上配上另一种音乐，从而诞生出“新世界”——《宝可梦》一直以来都很重视这种世界观的构建。
+    translation: "是的。这次的舞台以法国为原型，音乐很容易不自觉地往法国风靠拢……但增田特别强调过，由于《宝可梦》是一个奇幻世界，如果原样套用法国风格的音乐，就只会流于单纯的再现与模仿。我们并不是要去复刻法国，而是在描绘法国的街景之上，搭配另一种截然不同的音乐，从而催生出“新世界”——《宝可梦》一直以来都非常重视这种世界观的构建方式。"
     scan_box:
       - 51
       - 940
@@ -830,7 +831,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 単に舞台になった地方の再現や模倣ではないと。
-    translation: 并不是单纯地再现或模仿作为舞台的地区。
+    translation: "也就是说，绝不只是单纯地再现或模仿作为原型的地区。"
     scan_box:
       - 423
       - 389
@@ -846,7 +847,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: はい。そういったことを増田に話してもらって。なので今回も、もちろんフランスを意識した音楽もいくつかは入っているんですけど、傾倒しすぎず、そこに距離を置いたうえで、『ポケモン』の音楽としてアウトプットしなければいけないと考えました。
-    translation: 是的。增田让我们明白了这一点。所以这次当然也加入了一些有法国意识的音乐，但不能过于偏向，要保持一定距离，然后作为《宝可梦》的音乐输出。
+    translation: "是的，增田给我们讲了这番道理。所以本作虽然也收录了几首带有法国风情的曲子，但我觉得不能过于偏重法国元素，而是要与其保持恰当的距离，最终以《宝可梦》音乐的形式呈现出来。"
     scan_box:
       - 421
       - 451
@@ -863,7 +864,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 身が引き締まるシャラシティの曲
-    translation: "让人不由得正襟危坐的娑罗市音乐"
+    translation: "令人心神一凛的娑罗市配乐"
     scan_box:
       - 503
       - 674
@@ -879,7 +880,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 「楽曲魂」の連載もそれなりに長いのですが、そういうことをされているゲーム音楽制作現場って、あまり聞いたことがなくて驚きます。「フランスっぽく」といえば、普通は…。
-    translation: “乐曲魂”的连载也已经相当长了，但听说有游戏音乐制作现场会做这样的事，还是很少见的，让我很惊讶。说到“法国风格”，一般就是……。
+    translation: "“乐曲魂”专栏连载至今也算颇有年头了，可我还是很少听说哪个游戏音乐制作现场会这样思考，实在令人惊讶。毕竟一提到“法国风”，一般都会……"
     scan_box:
       - 421
       - 752
@@ -895,7 +896,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 普通にフランスの音楽を当てますよね（笑）。自分も、以前はそういうふうに思ってました。なので、増田から最初この話を聞いたときは目から鱗というか…びっくりしました。
-    translation: 一般就是直接套用法国音乐吧（笑）。我自己以前也是那样想的。所以最初从增田那里听到这番话时，有种恍然大悟的感觉……或者说很吃惊。
+    translation: "一般都会直接配上法国音乐对吧（笑）。我自己以前也是这么想的，所以最初听增田说出这番话时，真有种醍醐灌顶的感觉……吓了我一跳。"
     scan_box:
       - 421
       - 909
@@ -911,7 +912,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 『ポケモン』の音楽は、初代からずっとそれをやってきているんですよ。今回は、例えば私が担当した「シャラシティ」は、ヨーロッパらしくせず、どこかアジアっぽい要素を入れています。
-    translation: 《宝可梦》的音乐，从初代开始就一直是这么做的。这次，比如我负责的「娑罗市」，就没有做成欧洲风格，而是加入了某种亚洲风的元素。
+    translation: "《宝可梦》的音乐从初代起就一直是这么做的呢。这次也一样，比如我负责的“娑罗市”，就没有写成欧洲风格，而是融入了一些带有亚洲风情的元素。"
     scan_box:
       - 421
       - 1081
@@ -938,7 +939,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: シャラシティの音楽は、まさにそうだよね。
-    translation: 娑罗市的音乐，确实是这样呢。
+    translation: "娑罗市的音乐正是如此呢。"
     scan_box:
       - 793
       - 295
@@ -954,7 +955,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: あの街はもっともっときれいな曲にもできるんですけど、どちらかというとシナリオ重視で。景色とは違うものを表現しています。
-    translation: 那座城市的曲子其实也可以做得更加优美，但我们更注重剧本。表现的是与景色不同的东西。
+    translation: "那座城市其实完全可以配上更加唯美动听的曲子，但我还是更偏重剧情，刻意表现出了与眼前风景不同的气质。"
     scan_box:
       - 793
       - 354
@@ -970,7 +971,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: シャラシティは、メガシンカの歴史が眠る街だからなんですね。
-    translation: 因为娑罗市是沉睡著超级进化历史的城市嘛。
+    translation: "因为娑罗市是一座沉睡着超级进化历史的城市啊。"
     scan_box:
       - 793
       - 477
@@ -986,7 +987,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: そうです。まさに歴史があることを表現していて。
-    translation: 是的。正是表现了那里有历史。
+    translation: "没错，正是为了表现出那种厚重的历史感。"
     scan_box:
       - 793
       - 535
@@ -1002,7 +1003,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: あの街の音楽のような、アジアンティックというかオリエンタルな…ああいった要素が入ると、新しい世界観が生まれるじゃないですか。だから佐藤がシャラシティの曲で提示してくれたときには、「おっ！」で感動しましたね。
-    translation: "像那座城市的音乐那样，亚洲风或者说东方风……加入这类元素，就会诞生新的世界观不是吗。所以当佐藤在娑罗市的曲子里提出这个的时候，我一听就“哦！”地惊叹起来。"
+    translation: "就像那座城市的配乐那样，融入亚洲风或者说东方韵味……只要加入这类元素，就会诞生出全新的世界观，对吧？所以当佐藤把娑罗市的曲子拿给我听时，我一下子“哦！”地叫出声来，深受触动。"
     scan_box:
       - 793
       - 596
@@ -1018,7 +1019,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ずっとマップと曲がきれいなまま来て、ここでエキゾチックな鐘がなると身が引き締まるというか。
-    translation: "地图和曲子一直保持优美的状态，在这里响起异国情调的钟声，让人不由得正襟危坐。"
+    translation: "前面一路走来，地图和配乐都一直很唯美，到了这里突然响起富有异域风情的钟声，就会让人心神一凛。"
     scan_box:
       - 793
       - 797
@@ -1034,7 +1035,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 『ポケットモンスター』シリーズは、遊んでいると旅情感のような、「世界を巡っている」という感じがいつもあるんです。
-    translation: 《宝可梦》系列在游玩时，总是有一种旅途感，一种「在环游世界」的感觉。
+    translation: "玩《宝可梦》系列的时候，总能感受到一股浓浓的旅情，仿佛真的“在环游世界”一样。"
     scan_box:
       - 793
       - 883
@@ -1050,7 +1051,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: フィールドのグラフィック表現もより豊かにリアルになって、音楽も意識している部分なので、そう言って頂けるとすごくうれしいですね。
-    translation: 原野的画面表现也变得更加丰富真实，音乐也是我们有意识去做的部分，您能这么说我非常高兴。
+    translation: "本作场景的画面表现变得更加丰富真实，音乐方面我们也有意识地去营造这种感觉，您能这么说我真是太高兴了。"
     scan_box:
       - 793
       - 995
@@ -1066,7 +1067,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 街の曲と言うと、今回の攻略記事より先の登場になりますけど、ヒャッコクシティの曲がすばらしかったです。
-    translation: 说到城市的曲子，虽然这是比本次攻略文章更靠后登场的内容，但百刻市的曲子非常棒。
+    translation: "说到城镇的配乐，虽然那座城市比本期攻略文章介绍的进度更靠后，但百刻市的曲子真是太棒了。"
     scan_box:
       - 793
       - 1108
@@ -1093,7 +1094,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: わたしも毎日、必ずマップへ行って聴くんですよ！
-    translation: 我也是每天都一定会去地图上听！
+    translation: "我也是，每天都一定会跑去那张地图里听一听呢！"
     scan_box:
       - 1162
       - 295
@@ -1109,7 +1110,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: あれ、いいですよね～。詳しくは話せませんが、曲に時計の音が入っているんです。これ、足立が考えてやってくれたことなんですよ。
-    translation: 那个真不错呢～。虽然不能详细说，但曲子里加入了时钟的声音。这是足立想出来并做出来的。
+    translation: "那首曲子确实太棒了。虽然现在还不能剧透太多，但曲子里加入了时钟的声音，这是足立想出的点子并亲手做进去的。"
     scan_box:
       - 1162
       - 354
@@ -1125,7 +1126,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 発売中のサウンドトラックには、この曲についてのコメントが載っていますので、読者にも読んでほしいです！
-    translation: 正在发售的原声带中，收录了关于这首曲子的评论，希望读者也读一读！
+    translation: "正在发售的原声带中收录了关于这首曲子的创作者感言，希望读者们也一定要读一读！"
     scan_box:
       - 1162
       - 477
@@ -1141,7 +1142,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ありがとうございます（笑）。街にはそれぞれの絵やシナリオがありますから、それが総合的に自分の頭の中にイメージみたいなものを作るんです。それに1つずつ意味を与えて、曲にしていっているんだと思います。
-    translation: 谢谢（笑）。每个城镇都有各自的画面和剧本，这些综合起来会在自己脑中形成某种印象。然后逐一赋予它们意义，再谱成曲子。
+    translation: "谢谢夸奖（笑）。每座城镇都有各自的画面与剧情，这些元素综合在一起，会在我脑海里勾勒出一个大致的意象。然后我再逐一赋予它们意义，最终谱写成曲。"
     scan_box:
       - 1162
       - 563
@@ -1157,7 +1158,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: だから音楽から旅情のようなものを感じるんですね。
-    translation: 所以才会从音乐中感受到一种旅情。
+    translation: "正因如此，听音乐时才会涌起一股旅情呢。"
     scan_box:
       - 1162
       - 756
@@ -1173,7 +1174,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: Upper screen↑アジアンチックなシャラシティの曲。ヨーロッパやフランスという先入観があると、足を踏み入れたときに驚くかも？
-    translation: "上屏幕↑带有亚洲风情的娑罗市曲子。如果抱着欧洲或法国的先入之见，踏入时或许会感到惊讶？"
+    translation: "上屏幕↑富有亚洲风情的娑罗市配乐。如果先入为主地以为全是欧洲或法国风格，踏入这座城市时或许会大吃一惊？"
     scan_box:
       - 1162
       - 1059
@@ -1190,7 +1191,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: サウンドチーム インタビュー
-    translation: 声音团队访谈
+    translation: "声音团队访谈"
     scan_box:
       - 45
       - 1868
@@ -1206,7 +1207,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 佐藤仁美さんゲームデザイナー・サウンドデザイナー。作曲家として参加したのは『ポケモン ダイヤモンド・パール』から
-    translation: 佐藤仁美，游戏设计师、声音设计师。自《宝可梦 钻石·珍珠》起作为作曲家参与。
+    translation: "佐藤仁美：游戏设计师、声音设计师。自《宝可梦 钻石·珍珠》起作为作曲家参与系列开发。"
     scan_box:
       - 1344
       - 1645
@@ -1222,7 +1223,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: サウンドディレクター景山将太さんサウンドデザイナー。『ポケットモンスター ハートゴールド・ソウルシルバー』より参加。今作では、サウンドディレクターとして楽曲全般に関わる
-    translation: 声音总监景山将太，声音设计师。自《宝可梦 心金·魂银》起参与。本作中作为声音总监参与乐曲整体。
+    translation: "声音总监 景山将太：声音设计师。自《宝可梦 心金·魂银》起参与系列开发。本作中担任声音总监，负责统筹乐曲整体工作。"
     scan_box:
       - 563
       - 1475
@@ -1238,7 +1239,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 足立美奈子さんサウンドデザイナー。ゲーム作曲家として多数の作品を手がける。『ポケットモンスター』シリーズでは『ポケモンブラック・ホワイト』から参加
-    translation: 足立美奈子，声音设计师。作为游戏作曲家参与众多作品。在《宝可梦》系列中自《宝可梦 黑·白》起参与。
+    translation: "足立美奈子：声音设计师。作为游戏作曲家创作过众多作品。在《宝可梦》系列中自《宝可梦 黑·白》起参与开发。"
     scan_box:
       - 350
       - 1475
@@ -1267,7 +1268,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ジムリーダー戦の曲は、増田さんからのメッセージ
-    translation: 道馆馆主战的曲子，是增田先生传来的讯息
+    translation: "道馆馆主战的配乐，是增田先生传递的信息"
     scan_box:
       - 331
       - 109
@@ -1283,7 +1284,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 景山将太さん
-    translation: 景山将太
+    translation: "景山将太"
     scan_box:
       - 87
       - 643
@@ -1299,7 +1300,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 佐藤仁美さん
-    translation: 佐藤仁美
+    translation: "佐藤仁美"
     scan_box:
       - 87
       - 1274
@@ -1315,7 +1316,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 足立美奈子さん
-    translation: 足立美奈子
+    translation: "足立美奈子"
     scan_box:
       - 87
       - 1868
@@ -1332,7 +1333,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 足立さんとフレア団が起爆剤？
-    translation: "足立女士与闪焰队是起爆剂？"
+    translation: "足立女士与闪焰队是催化剂？"
     scan_box:
       - 536
       - 113
@@ -1348,7 +1349,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 足立さんは今作で、がっつりと作曲を担当されましたね。
-    translation: "足立女士在本作中相当多地承担了作曲工作呢。"
+    translation: "足立女士在本作中承担了相当大份量的作曲工作呢。"
     scan_box:
       - 457
       - 207
@@ -1364,7 +1365,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうなんです。周りにはほんとうにいろいろと迷惑をかけたりしながら、ようやくなんとか…。まだまだ『ポケモン』の伝統については勉強中です。
-    translation: 是的。虽然给周围人添了各种各样的麻烦，总算勉强……。关于《宝可梦》的传统，我还在学习中。
+    translation: "是啊。一路上真是给周围的同事添了不少麻烦，好不容易才总算完成了……关于《宝可梦》的传统，我至今还在学习之中。"
     scan_box:
       - 457
       - 268
@@ -1380,7 +1381,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 伝統と言えば、足立の曲ではフレンドリィショップで流れる「ショッピング」という曲は面白いなと思いました。あれは歴代ずーっと同じ音楽ですけど、今回あそこに、わかりやすいフランスらしさがあるんです。1か所ぐらいはわかりやすいフランスらしさを入れたいなと思っていたら、足立がフランスのすてきな「ミュゼット」っていうジャンルを意識してアレンジをしてくれて。
-    translation: 说到传统，足立的曲子里，友好商店播放的《购物》这首曲子我觉得很有意思。那首曲子历代一直都是同样的音乐，但这次那里有一种容易理解的法国味。我正想着至少在一个地方加入容易理解的法国味，足立就有意识地运用法国一种很棒的叫“缪塞特”的曲风做了编曲。
+    translation: "说到传统，足立负责的曲子里，我觉得友好商店播放的那首《购物》特别有意思。那首曲子历代以来用的都是同一段旋律，而这次在里面加入了很直观的法国味。我本来正想着，至少得在一处地方放进一眼就能听出来的法国风情，结果足立就巧妙地借鉴了法国一种很迷人的曲风——“缪塞特”，为它做了编曲。"
     comment: 缪塞特（musette）是法国的一种手风琴舞曲风格。
     scan_box:
       - 457
@@ -1397,7 +1398,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: あれはすごく悩みました。メインのシナリオに準拠する曲を作るのが初めてだったので、どうしようかなあって。今でも、あれでよかったのか悩んでるぐらいで。あとは皆さんがどう感じてくれるかな？ というところだけです。
-    translation: 那首曲子让我非常苦恼。因为这是我第一次为与主线剧本相配的曲子作曲，不知道该怎么办才好。直到现在，我还在苦恼那样做是否合适。剩下的就只看大家会怎么感受了。
+    translation: "那首曲子当时可让我伤透了脑筋。因为我是第一次创作与主线流程直接相关的曲子，实在不知道该怎么拿捏，甚至直到现在都还在嘀咕“那样编曲真的行吗”。剩下的，就只能看各位玩家听过之后怎么感受了。"
     scan_box:
       - 457
       - 545
@@ -1413,7 +1414,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ゲートもすごくよかったんです。『ポケモンブラック・ホワイト』のゲートの曲は佐藤だったんですけど、ゲートに音楽をつけるのって、おそらく佐藤が最初じゃないかと思います。
-    translation: "关卡通道也很棒。《宝可梦 黑·白》的关卡通道曲子是佐藤做的，我想在关卡通道配上音乐，恐怕佐藤是最早的。"
+    translation: "关卡通道的曲子也特别棒。《宝可梦 黑·白》的关卡通道配乐是佐藤写的，我想给关卡通道配音乐，恐怕佐藤就是第一人吧。"
     scan_box:
       - 457
       - 670
@@ -1429,7 +1430,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうですね。ゲートって場所はあんまり存在感を出すべきではないので、その前と後にどんなマップがこようとも、インターバルとして、主張しすぎないような曲にする必要がありまして。
-    translation: "是啊。关卡通道这个场所不应该太有存在感，所以无论前后是什么样的地图，都需要把它作为间隔，做成不太张扬的曲子。"
+    translation: "是啊。关卡通道这个地方本就不该太抢眼，所以不管前后连接的是什么地图，都需要把它当作一段过渡，写成不那么张扬的曲子。"
     scan_box:
       - 457
       - 764
@@ -1445,7 +1446,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: （深くうなずきながら）まさにそのとおりだなーって思います。
-    translation: （深深点头）我觉得正是如此。
+    translation: "（深深点头）我觉得说得太对了。"
     scan_box:
       - 457
       - 858
@@ -1461,7 +1462,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 主張しすぎない、なんとなく心地いい…っていうのを、足立が今回すごく進化させてくれたと思っています。
-    translation: 不太张扬、总觉得很舒服……这一点，我认为足立这次把它大大进化了。
+    translation: "那种不张扬、却让人莫名觉得惬意的氛围……我觉得足立这次让它实现了巨大的进化。"
     scan_box:
       - 457
       - 893
@@ -1477,7 +1478,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 足立さんは、今回フレア団まわりの曲をすべてご担当されたんですね。
-    translation: "足立女士这次承担了所有与闪焰队相关的曲子呢。"
+    translation: "足立女士这次包揽了所有与闪焰队相关的曲子呢。"
     scan_box:
       - 457
       - 958
@@ -1493,7 +1494,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうなんですよ。「ショッピング」や「ゲート」は、「美しさ」がベースにある曲ですが、足立には逆の対軸、破壊サウンドをメインに担当してもらいました。この足立の「破壊」サウンドが、なかなかいい作用をしているんです。
-    translation: "是的。《购物》和《关卡通道》是以“美感”为基础的曲子，而足立则主要承担了相反的一极，即破坏音效。足立这种“破坏”音效发挥了相当好的作用。"
+    translation: "没错。《购物》和《关卡通道》都是以“美”为基调的曲子，但我请足立主打的却是完全相反的另一极——带有破坏感的音乐。足立创作的这种“破坏”之声，在整部作品中起到了非常出色的化学反应。"
     scan_box:
       - 457
       - 993
@@ -1509,7 +1510,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: なぜ、足立さんに「破壊」担当の大役を振られたのですか？
-    translation: "为什么把“破坏”担当这一重任交给了足立女士呢？"
+    translation: "您为什么会把“破坏担当”这项重任交给足立女士呢？"
     scan_box:
       - 457
       - 1087
@@ -1525,7 +1526,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 足立なら必ず破壊してくれるだろうと思って…というのは冗談ですが（笑）、足立は基本、どのジャンルをやっても世界観の中でうまくやってくれるのはわかってたんですよ。でもどっちかというと、きれいな表現というよりはアグレッシブでカッコいい、アップテンポの曲が得意。戦闘曲が好きだという話も聞いたりしていたので、そのあたりこそ足立の音楽が栄えるのかな、と考えまして。
-    translation: 我想着足立的话一定会把它破坏掉的……这是开玩笑（笑）。不过足立基本上不管做哪个类型，都能在世界观中处理得很好，这一点我是知道的。但相对来说，比起优美的表现，她更擅长激进帅气、快节奏的曲子。我也听说过她喜欢战斗曲，所以我想正是在那方面足立的音乐才能大放异彩吧。
+    translation: "我觉得只要交给足立，她肯定能把一切破坏得干干净净……开个玩笑（笑）。我知道足立无论写什么曲风，都能在既定的世界观里游刃有余；不过相对来说，比起唯美抒情的表达，她更擅长充满攻击性、帅气又快节奏的曲子。而且我也听说过她特别喜欢战斗曲，所以心想，在这个领域里足立的音乐一定能大放异彩。"
     scan_box:
       - 457
       - 1122
@@ -1541,7 +1542,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 足立さんは「えらいものを振られたな」という気持はあったのですか？
-    translation: 足立女士有没有觉得「被交托了一件了不得的事」呢？
+    translation: "足立女士当时是不是觉得“这下可接了个不得了的大活儿”呢？"
     scan_box:
       - 829
       - 113
@@ -1557,7 +1558,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: はい。景山が信頼してくれたんだなーってことはうれしくもあり、ちょっと恐怖感もありでした。あとは歴代のバトル曲が名曲ぞろいなので、恥じないものを書かなくてはいけないと、増田、一之瀬（剛さん。シリーズの曲を多く手がける）からプレッシャーを感じましたね。
-    translation: 是的。景山信任我，这让我很高兴，同时也有一点恐惧感。还有就是历代战斗曲都是名曲，所以必须写出不逊色的东西，从增田、一之濑（刚先生。负责过系列众多曲目）那里感受到了压迫感。
+    translation: "是的。能得到景山的信任让我很高兴，但心里也有点发怵。再加上历代对战曲全是名曲，我总想着绝不能写出愧对前作的曲子，无形中从增田和一之濑（刚先生，创作过众多系列名曲）那里感受到了巨大的压迫感。"
     scan_box:
       - 829
       - 174
@@ -1573,7 +1574,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 脈々とプレッシャーが！ まさに特性「プレッシャー」のようですね。
-    translation: 压迫感源源不断！简直就像特性「压迫感」一样呢。
+    translation: "一脉相承的压迫感！简直就像特性“压迫感”一样呢。"
     scan_box:
       - 829
       - 356
@@ -1589,7 +1590,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そ、そうですね（笑）。聴いてもらってダメ出しされて…という過程がいろいろあって。ダメ出しというか、意見が分かれたと言いますか。
-    translation: 是、是啊（笑）。给人听了之后被指出问题……这个过程经历了很多。说是指出问题，也可以说是意见产生了分歧。
+    translation: "是、是啊（笑）。拿给大家听、被打回提意见……经历了好多这样的来回。与其说是被打回，不如说是大家的意见产生了分歧。"
     scan_box:
       - 829
       - 420
@@ -1605,7 +1606,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 冒頭に「ポケモンらしさ」についてコンセンサスをとったと言うお話をしましたが、その最初のきっかけになったのが、足立から一番最初に出てきたフレア団の戦闘曲だったんですよ。みんなで聴いた時に、「ポケモンらしさ」が少し足りないんじゃないって話になって。
-    translation: 刚才说过开头就「宝可梦味」达成了共识，而最初的契机就是足立最先拿出来的闪焰队战斗曲。大家一起听的时候，就说「宝可梦味」是不是有点不够。
+    translation: "访谈开头我提到过，我们团队就“宝可梦味”达成了共识，而引发这件事的最初契机，其实就是足立最先交出来的那版闪焰队战斗曲。大家一起听的时候，纷纷觉得是不是少了一点“宝可梦味”。"
     scan_box:
       - 829
       - 545
@@ -1621,7 +1622,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: でもそこで、「ポケモンらしさ」って何？ えーっとね…みたいになりまして（笑）。
-    translation: 但那时就变成了「宝可梦味」到底是什么？嗯——……这样（笑）。
+    translation: "结果话一出口，大家反而卡壳了——“宝可梦味”到底是什么呀？嗯……这个嘛……就像这样（笑）。"
     scan_box:
       - 829
       - 670
@@ -1637,7 +1638,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "ではフレア団がきっかけで、改めて「ポケモンらしい」サウンドとは何かが話し合われたんですか!?"
-    translation: 那么是以闪焰队为契机，重新讨论了什么是「宝可梦味」的声音吗！？
+    translation: "也就是说，正是以闪焰队为契机，大家才重新讨论了什么是“像宝可梦”的声音吗！？"
     scan_box:
       - 829
       - 733
@@ -1653,7 +1654,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうなんです。ほんとそう。フレア団が起爆剤なんです。
-    translation: 是的。真的是这样。闪焰队就是起爆剂。
+    translation: "没错，真的是这样。闪焰队正是催化剂。"
     scan_box:
       - 829
       - 797
@@ -1669,7 +1670,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: その中でも意見が分かれまして。
-    translation: 在那之中意见也产生了分歧。
+    translation: "而且讨论过程中，大家的意见也各不相同。"
     scan_box:
       - 829
       - 831
@@ -1685,7 +1686,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 足立はコード（和音）だ、僕はスケールだ、と。佐藤もまた別の意見があって。みんな無意識的にベースは理解しているものの、それぞれとらえ方が違う、これは面白いと思いながら…。
-    translation: 足立说是和弦，我说是音阶。佐藤也有别的意见。大家虽然无意识地理解着基础，但各自的把握方式不同，我一边觉得这很有趣……
+    translation: "足立觉得关键在和弦，我说是音阶，佐藤又有另一套看法。虽然大家在潜意识里都理解那个根基，但每个人的切入点却各不相同，我当时就觉得这可真有意思……"
     scan_box:
       - 829
       - 866
@@ -1701,7 +1702,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 覚えられるというか、口ずさめるところは必ず入れなければならないと感じました。
-    translation: 我觉得必须加入能让人记住、能哼唱出来的部分。
+    translation: "我当时觉得，曲子里一定要加入让人记得住、能跟着哼唱的段落才行。"
     scan_box:
       - 829
       - 989
@@ -1717,7 +1718,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 「ポケモンらしい」サウンドが大事にしてきた中に、メロディのシンプルさ、歌える・口ずさめる音楽だというのは、確かにあります。
-    translation: 在「像宝可梦」的声音所珍视的东西当中，确实有旋律的简洁、是能唱、能哼的音乐这一点。
+    translation: "在“像宝可梦”的声音一直以来所珍视的要素中，旋律简洁、能让玩家跟着唱出来或哼出来的特质，确实不可或缺。"
     scan_box:
       - 829
       - 1055
@@ -1733,7 +1734,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうなんです。そしてそれは特に増田が担当してきた戦闘曲に求められてきたと考えています。…まあ、今回の増田は大暴れしてるんですけど（笑）。
-    translation: 是这样。而且我认为这尤其是增田一直负责的战斗曲所被要求的。……不过，这次的增田可是大闹了一场（笑）。
+    translation: "没错，而且我觉得大家尤其会对增田一向负责的战斗曲抱有这种期待。……不过，这次增田本人倒是彻底大闹了一场（笑）。"
     scan_box:
       - 829
       - 1149
@@ -1749,7 +1750,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 一同（笑）
-    translation: 众人（笑）
+    translation: "众人（笑）"
     scan_box:
       - 829
       - 1243
@@ -1765,7 +1766,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: だからこそ、今回は我々が「ポケモンらしい」音楽についてしっかり固めなくてはならなかったんです。
-    translation: 正因如此，这次我们必须把「像宝可梦」的音乐好好地确立下来。
+    translation: "正因为如此，这次才更需要我们自己把“像宝可梦”的音乐标准牢牢确立下来。"
     scan_box:
       - 829
       - 1278
@@ -1798,7 +1799,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ところで、さきほど増田さんが大暴れされたと伺いましたが、それはやはりジムリーダー戦の曲でしょうか。
-    translation: 话说回来，刚才听说增田先生大闹了一场，那果然还是道馆馆主战的曲子吗？
+    translation: "说起来，刚才听您说增田先生大闹了一场，指的果然是道馆馆主战的曲子吧？"
     scan_box:
       - 1197
       - 199
@@ -1814,7 +1815,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 最初聴いた瞬間は、「ぶっ飛んでるな」と思いました。正直ね（笑）。
-    translation: "老实说，第一次听到时，我觉得：“也太放得开了吧！”（笑）"
+    translation: "说实话，第一次听到的瞬间，我就觉得“这也太放飞了吧”（笑）。"
     scan_box:
       - 1197
       - 291
@@ -1830,7 +1831,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: リミッター外してると（笑）。
-    translation: 限制器都拆了（笑）。
+    translation: "简直把限制器都拆掉了（笑）。"
     scan_box:
       - 1197
       - 356
@@ -1846,7 +1847,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ですが、これは増田からすると、意図的に狙ってやってるんです。増田からの「これぐらいぶっ飛んじゃっていいんだからね」っていうメッセージ。というのも、このジムリーダーの曲は、増田が『ポケモン X・Y』で最初に作った曲なんです。
-    translation: "不过，从增田的角度来说，这是有意为之的。这是增田发出的「尽管这么放开手脚也没关系」的信息。因为这首道馆馆主的曲子，是增田在《宝可梦 X·Y》里最先创作的曲子。"
+    translation: "不过在增田看来，他是有意这么做的。这是增田向我们传递的信息——“放飞到这种程度也没关系哦”。因为这首道馆馆主战配乐，正是增田为《宝可梦 X·Y》创作的第一首曲子。"
     scan_box:
       - 1197
       - 391
@@ -1862,7 +1863,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: いちばん最初の曲なんですか！
-    translation: 是最早的曲子吗！
+    translation: "竟然是第一首曲子吗！"
     scan_box:
       - 1197
       - 573
@@ -1878,7 +1879,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "3DSのストリーミングだから栄える曲なんです。さきほどお話しした「ポケモンらしい」曲はメロディを大事にしたわかりやすい、歌えるようなメロディです。でもこのジムリーダー戦の曲は、空間で音楽が成り立っている。エフェクティブな音を入れてみたり、メロディ出しと言うよりは、バックになっている音の重なりだとか、シンセの音で構成されているんです。これは今までの内蔵音源、従来の音色だとなかなか成立させにくい音楽なんです。"
-    translation: "这首曲子能充分发挥3DS音频流播放的优势。刚才说的“宝可梦风格”的曲子，重视的是清晰、容易哼唱的旋律。但这首道馆馆主战的音乐，是靠声音的空间感来成立的：加入经过效果处理的声音，用背景音的层次与合成器音色组织音乐，而不是突出主旋律。用以往的内置音源和音色，很难做出这样的音乐。"
+    translation: "这首曲子正因为有了3DS的音频流式播放才能大放异彩。刚才聊到的“像宝可梦”的曲子，看重的是清晰易记、能跟着哼唱的旋律；但这首道馆馆主战配乐，却是靠声音的空间感构筑起来的——它加入了大量效果音色，与其说是在突出主旋律，不如说是依靠背景声部的层层叠加与合成器音色来组织全曲。用以往的内置音源和传统音色，是很难让这样的音乐成立的。"
     scan_box:
       - 1197
       - 608
@@ -1894,7 +1895,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 3DSだからこそ表現できる曲を、最初に提示されたんですね。
-    translation: 也就是说，最先拿出来的，是正因为3DS才能表现的曲子。
+    translation: "也就是说，增田先生一上来就先抛出了一首唯有3DS才能表现的曲子。"
     scan_box:
       - 1197
       - 791
@@ -1910,7 +1911,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうです。ストリーミングを活かした、新しいバトルの表現として成立してるんだなと思いました。…最初は、もっとメロディを出してくださいよって言ったんですけど（笑）。最終的には、僕もすごいチャレンジャブルな面白い曲に仕上がったと思っているんですよ。
-    translation: "是的。我觉得它作为活用音频流播放的新战斗表现方式已经成立了。……一开始，我还说过请把旋律再突出一些（笑）。但最终，我也认为它完成了一首非常具有挑战性且有趣的曲子。"
+    translation: "是的，我觉得它作为充分发挥音频流式播放优势的全新战斗表现，确实非常成立。……虽然一开始我还吐槽过“请把旋律再突出一点嘛”（笑），但最终我也觉得成品非常具有挑战性，是一首很有意思的曲子。"
     scan_box:
       - 1197
       - 825
@@ -1926,7 +1927,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: これがジムリーダーの曲っていうところがまた格好いいですよね。
-    translation: 这居然是道馆馆主的曲子，这一点也很帅呢。
+    translation: "而且这种风格偏偏用在道馆馆主战上，这一点就更帅了。"
     scan_box:
       - 1197
       - 948
@@ -1942,7 +1943,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 増田からは、もともと周りに観客がいて大会をやっているような…みんながジムで応援しているようなイメージで作ったと聞いているので。
-    translation: 我听增田说，原本是以周围有观众在举办大会……大家都在道馆里加油助威的印象来创作的。
+    translation: "听增田说，他创作时原本脑海里浮现的，就是四周坐满观众、仿佛在举办大赛一样……大家都在道馆里加油助威的场景。"
     scan_box:
       - 1197
       - 983
@@ -1958,7 +1959,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 曲調も踊れちゃいそうです。
-    translation: 曲调也让人感觉能跳起舞来。
+    translation: "这曲调听着也让人忍不住想跟着起舞呢。"
     scan_box:
       - 1197
       - 1077
@@ -1974,7 +1975,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 増田と景山が2人、音楽室に籠もってジムリーダーの曲をブラッシュアップしていると、部屋から低音がめっちゃ漏れてくるんです。いったいどこのクラブですかねーって思いましたよ。
-    translation: 增田和景山两个人关在音乐室里打磨道馆馆主的曲子时，低音从房间里漏出来得厉害。我心想这到底是哪家俱乐部啊。
+    translation: "增田和景山两个人关在音乐室里打磨道馆馆主曲的时候，强劲的低音一直从房间里往外漏。我心里直嘀咕：“这到底是哪家夜店啊！”"
     scan_box:
       - 1197
       - 1112
@@ -1990,7 +1991,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "「ボリュームあげてあげて!! ここクラブだから！」って増田が…。"
-    translation: 增田说：“把音量调大！！这里可是俱乐部！”……
+    translation: "增田当时还喊着：“音量再开大点、再开大点！！这里可是夜店啊！”……"
     scan_box:
       - 1197
       - 1206
@@ -2006,7 +2007,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 結構周りもざわざわしてて。何？ 踊ってるのって？（笑）
-    translation: 周围也相当嘈杂。什么？在跳舞吗？（笑）
+    translation: "外面同事也都议论纷纷：“怎么回事？他们在里面跳舞吗？”（笑）"
     scan_box:
       - 1197
       - 1241
@@ -2022,7 +2023,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 増田、踊ってました。「踊れないとダメだから」って言いながら（笑）。実は音楽室以外にも、ゲームフリークの会議室はスピーカーでどーんと音を出せるんです。ここでも爆音を出したこともありますよね。
-    translation: "增田跳了舞。一边说着“必须让人能跟着跳起来才行”（笑）。其实不只是音乐室，GAME FREAK 的会议室也能用音箱轰地放出声音。在这里也放过爆音呢。"
+    translation: "增田真的在跳呢，嘴里还念叨着“跳不起来可不行啊”（笑）。其实除了音乐室之外，GAME FREAK的会议室也配了能轰隆放声的大音箱，我们在这间屋子里也开过震耳欲聋的大音量呢。"
     scan_box:
       - 1197
       - 1305
@@ -2054,7 +2055,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: Upper screen↑「戦闘！フレア団」をはじめ、フレア団関連の曲はすべて足立さんの手による
-    translation: "上屏↑以《战斗！闪焰队》为首，闪焰队相关的曲子全部出自足立女士之手"
+    translation: "上屏幕↑包括《战斗！闪焰队》在内，所有闪焰队相关的曲目都出自足立女士之手"
     scan_box:
       - 829
       - 1892
@@ -2082,7 +2083,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: まさにここですか！
-    translation: 正是这里啊！
+    translation: "就是现在这间屋子吗！"
     scan_box:
       - 112
       - 123
@@ -2098,7 +2099,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: この3人＋増田でもやりましたよね。ある程度出来上がった曲を持ち寄って聞く、っていう会議をコーディネートして、もうガンガンに爆音で流して。
-    translation: 这3个人加上增田也做过。把做到一定程度的曲子拿来听，这种会议由我来协调，然后用轰隆轰隆的爆音播放。
+    translation: "我们三个人加上增田也这么干过呢。我组织了一场审听会，让大家把自己做到一定阶段的曲子都带过来，然后用震天响的超大音量猛放着听。"
     scan_box:
       - 53
       - 158
@@ -2114,7 +2115,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: すごい。聴いてみたいです！ きっと爆音だと、全然違って聞こえるんですよね。
-    translation: 好厉害。真想听听看！用爆音听的话，听起来肯定完全不一样吧。
+    translation: "好厉害，真想听听看啊！用超大音量播放的话，听感肯定完全不一样吧。"
     scan_box:
       - 53
       - 272
@@ -2130,7 +2131,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: グルーヴ感といいますか、ノリをダイレクトに感じますから。ちゃんとノれるかどうかを増田は気にしていましたね。あとは生で楽器も録音できるということで、ギターも生の演奏を弾いてもらったり、ピアノは僕が自分で弾いていたり、ストリーミングならではの表現はいろいろやりましたね。
-    translation: "可以说是律动感吧，能直接感受到那种节奏。增田很在意能不能跟着摇摆。还有就是可以现场录制乐器，吉他也是请人现场演奏的，钢琴是我自己弹的，做了很多只有音频流播放才有的表现。"
+    translation: "毕竟那样能最直观地感受到律动感，或者说那种节奏的带感程度。增田非常在意大家听着能不能真正嗨起来。另外，因为这次可以实录真乐器，所以我们既请了乐手现场弹吉他，钢琴部分也由我自己亲自弹奏，尝试了许多只有音频流式播放才能实现的表现手法。"
     scan_box:
       - 53
       - 360
@@ -2146,7 +2147,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 生演奏の収録はすごい手間はかかるんですけど、圧倒的にレベルは上がりますよね。演奏の熱量も一緒に録音できるので、聞いていただける方に伝わりやすいなと思いますね。
-    translation: "现场演奏的收录虽然非常费工夫，但水平会压倒性地提高。演奏者的热情也能一起录进去，所以我觉得更容易传达给听众。"
+    translation: "实录现场演奏虽然非常耗费精力，但音乐水准会有质的飞跃。因为演奏者的满腔热忱也能一并录进声音里，我觉得这份感染力会更容易传达给听众。"
     scan_box:
       - 53
       - 606
@@ -2163,7 +2164,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: セッションのようなギター生演奏収録
-    translation: 如同即兴合奏般的吉他现场演奏收录
+    translation: "宛如即兴合奏般的吉他现场实录"
     scan_box:
       - 137
       - 770
@@ -2191,7 +2192,7 @@ translation_segments:
     scan_page: 5
     speaker: 景山将太、足立美奈子、佐藤仁美
     original: ありがとうございます！
-    translation: 谢谢！
+    translation: "谢谢！"
     review_status: verified
     region_id: p23-guitar-thanks
   - speaker: 景山将太
@@ -2203,7 +2204,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 今回SE制作をお願いした、プロキオン・スタジオにいらした黒田さんが演奏してくださいました。目の前で指示出しをしながら録音したのですが、いろいろとオーダーしながらやれたのはよかったです。
-    translation: 这次负责SE制作的Procyon Studio的黑田先生为我们演奏了。我一边在眼前给出指示一边录音，能一边提出各种要求一边进行，真是太好了。
+    translation: "吉他是请负责本作音效制作的Procyon Studio的黑田先生为我们演奏的。我们是在现场当面沟通、随时提出各种要求来推进录制的，能这样合作真的非常棒。"
     scan_box:
       - 53
       - 938
@@ -2219,7 +2220,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: はじめは、何度もやり直しをお願いしていました。ちょっと意図が違う、みたいな。というのも、今まで自分の思いどおりに音を入れる世界でしか作ったことがなかったので、初めて人に弾いてもらうということをしてもらって。
-    translation: 一开始，我请对方重来了好几次。感觉有点不对。因为至今为止我都是在按照自己的想法输入声音的世界里创作，所以这是第一次请别人来演奏。
+    translation: "一开始我还请对方重录了好几次，总觉得和自己想要的意图有点出入。因为在此之前，我一直都是在完全按自己心意敲音符的世界里创作，这还是头一次请真人乐手来演奏我的曲子。"
     scan_box:
       - 53
       - 1135
@@ -2235,7 +2236,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ゲーム音楽作曲では、打ち込んだとおりに鳴る作業が多いですから。
-    translation: "在游戏音乐作曲中，很多时候都是按程序输入的音符发声的。"
+    translation: "毕竟在游戏音乐作曲中，大部分工作都是按自己输入的音符丝毫不差地发声嘛。"
     scan_box:
       - 53
       - 1343
@@ -2251,7 +2252,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: でも今回は私の思いもよらない、ギターでないと再現できない奏法もやっていただけたんです。ピアノの楽譜だけでしか音楽を考えられなかったので、ギターの人が考える「こういうほうがいいですよ」って手法に感動しました。
-    translation: 但这次对方还用了我想不到的、只有吉他才能再现的奏法。因为我以前只能靠钢琴乐谱来思考音乐，所以对于吉他手考虑的“这样更好”的手法很感动。
+    translation: "但这次黑田先生用上了我完全没想到的、只有吉他才能表现出来的演奏技法。我以前只懂得用钢琴谱的思维去构思音乐，所以当吉他手提出“这样弹会更好哦”并亲自示范时，我真是深受触动。"
     scan_box:
       - 53
       - 1405
@@ -2267,7 +2268,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: セッションとかではないけど、1個の音を磨き上げていくような。
-    translation: 虽然不是即兴合奏，但感觉像是在打磨一个音。
+    translation: "虽然算不上即兴合奏，但就像大家齐心打磨每一个音符一样呢。"
     scan_box:
       - 53
       - 1589
@@ -2283,7 +2284,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: そうですね。「1回弾いてみてください」「あー、いいじゃないですか！」「もう少しちょっとこうクリーン気味な音にして…」とか言いながら、セッションに近いような作り方をしたかな。
-    translation: "是啊。一边说“请弹一次试试”“啊，不错嘛！”“再稍微把音色调得更偏清音一些……”一边做，感觉做法接近即兴合奏。"
+    translation: "是啊，大家一边聊着“先试弹一遍看看”“啊，很不错嘛！”“音色再稍微调得偏清音一点……”，一边不断磨合，创作方式确实很接近即兴合奏。"
     scan_box:
       - 53
       - 1638
@@ -2299,7 +2300,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 人の熱量が音に籠もっている…戦闘も熱く感じた理由がわかります。
-    translation: 人的热情都蕴含在声音里……我明白战斗也让人感到热血的原因了。
+    translation: "人的满腔热情全都倾注在了音色里……我终于明白为什么连对战都让人觉得格外热血沸腾了。"
     scan_box:
       - 53
       - 1794
@@ -2315,7 +2316,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: そうですよね。「戦闘！野生ポケモン」「戦闘！トレーナー」については、増田のデモ音源を聴いて、僕から生のギターを加えたロックオーケストラにしたら面白いんじゃないかって提案したんです。メロディはギターにゆだねて、オーケストラとロックを掛け合わせたみたいなジャンルに。初めての試みでしたが、やってよかったなと思ってます。
-    translation: "是啊。关于《战斗！野生宝可梦》和《战斗！训练家》，我听了增田的示范音源后，提议加入现场吉他，做成摇滚管弦乐会不会很有趣。旋律交给吉他，做成管弦乐与摇滚融合的流派。虽然是第一次尝试，但我觉得做了真好。"
+    translation: "是啊。像《战斗！野生宝可梦》和《战斗！训练家》，我听了增田的Demo音源后，就提议不如加入实录吉他，做成摇滚管弦乐，肯定会很有意思——把主旋律交给吉他，打造一种将管弦乐与摇滚融合在一起的风格。虽然是头一次尝试，但我觉得做这个决定真是太对了。"
     scan_box:
       - 53
       - 1868
@@ -2342,7 +2343,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ジャンルにとらわれない、ゲーム音楽だからこそできるという。
-    translation: 不拘泥于流派，正因为是游戏音乐才能做到。
+    translation: "不拘泥于既定曲风，这正是游戏音乐独有的魅力啊。"
     scan_box:
       - 422
       - 299
@@ -2358,7 +2359,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: レコーディングについてはまだまだトライしたいこともたくさんあるのですが、それはまた今後にチャレンジできればと思っています。今作は、前回の『ポケモンブラック・ホワイト』から、さらに音楽の進化を感じてもらえるタイトルになったと思います。
-    translation: 关于录音，还有很多想尝试的事情，希望今后能继续挑战。本作相比之前的《宝可梦 黑·白》，我觉得是能让人感受到音乐进一步进化的作品。
+    translation: "在实录演奏方面，我还有很多想尝试的点子，希望能留到今后继续挑战。我觉得本作相比前作《宝可梦 黑·白》，能让玩家切实感受到音乐的进一步进化。"
     scan_box:
       - 422
       - 360
@@ -2374,7 +2375,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: なるほど、音楽もメガシンカしている！ …と言ったら、ちょっとベタですかね？
-    translation: 原来如此，音乐也超级进化了！……这么说，是不是有点老套？
+    translation: "原来如此，音乐也超级进化了！……这么说，是不是有点老套呢？"
     scan_box:
       - 422
       - 569
@@ -2390,7 +2391,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: あ、実はそれ、僕も言っちゃいました…この間（笑）。
-    translation: 啊，其实我也说过了……前几天（笑）。
+    translation: "啊，其实前几天……我自己也这么说过（笑）。"
     scan_box:
       - 422
       - 643
@@ -2406,7 +2407,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: （笑）
-    translation: （笑）
+    translation: "（笑）"
     scan_box:
       - 422
       - 717
@@ -2423,7 +2424,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 「一曲いかが？」でサウンドチームにチップを！？
-    translation: 用「来一曲如何？」给声音团队小费！？
+    translation: "在《来一曲如何？》中给声音团队付小费！？"
     scan_box:
       - 481
       - 770
@@ -2439,7 +2440,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ところで、「一曲いかが？」という曲は景山さんと佐藤さんが実際に演奏した生音と聞いたのですが…？ ゲーム内にお2人が登場して、聴き終わったあとにチップを払える、という（笑）。
-    translation: "话说，《来一曲如何？》这首曲子听说实际上是景山先生和佐藤女士现场演奏的原声……？游戏中两人登场，听完之后可以付小费，这样（笑）。"
+    translation: "话说回来，听说《来一曲如何？》其实是景山先生和佐藤女士亲自演奏实录的……？而且两位还会在游戏里登场，听完演奏后玩家还能给两位付小费（笑）。"
     scan_box:
       - 422
       - 836
@@ -2455,7 +2456,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: あれはもう、私はピアノが弾くの下手なんで。2小節ずつ全部右手で、左手のやつも全部右手で…。1日かけて。
-    translation: 那个啊，我钢琴弹得不好。每两小节全部用右手，左手部分也全部用右手……花了一天时间。
+    translation: "那个嘛，我钢琴弹得实在太差了，只能两小节两小节地分段录，全都用右手弹，连左手声部也是用右手弹完的……整整花了一天时间。"
     scan_box:
       - 422
       - 979
@@ -2471,7 +2472,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: それを録音されたんですね。
-    translation: 那个就录下来了。
+    translation: "就这样一点点录下来的啊。"
     scan_box:
       - 422
       - 1081
@@ -2487,7 +2488,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 個人的に初めて、マウスで打ち込む代わりにキーボードを弾くことで入力したんですけど…。もう演奏がボロボロ。でもライブ感は出てるかな…。全部右手で弾いていますが（笑）。
-    translation: 我个人是第一次不用鼠标输入，而是弹键盘来输入……演奏已经一塌糊涂了。不过也许有现场感吧……全部用右手弹的（笑）。
+    translation: "对我个人来说，这也是头一次不用鼠标点音符，而是直接弹琴键来输入……弹得简直惨不忍睹。不过多少还是有点现场感吧……虽然全都是用右手弹的（笑）。"
     scan_box:
       - 422
       - 1114
@@ -2503,7 +2504,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: （笑）
-    translation: （笑）
+    translation: "（笑）"
     scan_box:
       - 422
       - 1257
@@ -2519,7 +2520,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 泣きそうでしたよ。でも、弾いてみてよかったって景山に言ってもらえたのはうれしかったですね。
-    translation: 我都快哭了。不过景山对我说“弹了真好”，这让我很高兴。
+    translation: "当时真是急得都快哭了。不过后来景山对我说“幸好你亲自弹了”，我还是挺开心的。"
     scan_box:
       - 422
       - 1290
@@ -2535,7 +2536,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: もともとは景山さんのアイデアなんですか？
-    translation: 原本是景山先生的主意吗？
+    translation: "这个点子原本是景山先生提出来的吗？"
     scan_box:
       - 422
       - 1376
@@ -2551,7 +2552,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: あれはプランナーから「サウンドで2人、チップで演奏してくださいよ」って。
-    translation: "那是策划提议的：“让声音团队的两个人出场，演奏后收小费吧。”"
+    translation: "那是策划提出来的，说“声音组出两个人，搞个能收小费的演奏桥段吧”。"
     scan_box:
       - 422
       - 1425
@@ -2578,7 +2579,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: あれは面白かったね。ちなみに、ゲームに登場する僕の台詞は、実はいつも佐藤が書いています。僕のキャラをよくつかんでて。どや顔で「君の想い出にうまいことリンクできたかな」って関西弁で言う（笑）。
-    translation: "那个很有趣呢。顺便说，游戏中登场的我的台词，其实一直是佐藤写的。她很了解我的性格。我会得意洋洋地用关西腔说“有没有很好地和你的回忆联系起来呢”（笑）。"
+    translation: "那段确实挺有意思的。顺带一提，游戏里我这个角色的台词，其实一直都是佐藤写的。她把我的性格拿捏得死死的，让我在游戏里一脸得意地用关西腔说：“有没有恰到好处地连上你的回忆呀？”（笑）"
     scan_box:
       - 792
       - 176
@@ -2594,7 +2595,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: でも言いたいんでしょう？（笑）。
-    translation: 但你就是想说吧？（笑）。
+    translation: "可你自己心里也很想这么说吧？（笑）"
     scan_box:
       - 792
       - 360
@@ -2610,7 +2611,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: この企画が出て、何の曲やろうかって思ったときに、過去の思い入れのある曲をやったらおもしろいんじゃないかっていうアイデアが出たんですよ。で、それぞれ、自分の曲の中で思い入れの深い、ユーザーの方々に喜んでいただけそうな曲はどれかな、っていうのを考えました。佐藤はコトブキシティに決めたと持ってきて、僕も、『ポケモン ダイヤモンド・パール』の中でも好きな曲だったので、いいなって。どういうアレンジをするかは、僕からは指定してません。なので、自由にやってくださいと。僕は僕でピアノ曲といえば「サヨナラ」かなーとか「揺れぬ想い」かなーとか、いろいろ考えまして。「サヨナラ」は前回のサントラでボーナストラックとしてフルアレンジさせてもらってたけど、「揺れぬ想い」はまだやっていなかったな、と。一度、ちゃんとピアノで弾いて入れてみたい…という思いもありまして、「揺れぬ想い」に決定しました。
-    translation: "这个企划出来的时候，我想着要弹什么曲子，就产生了如果弹过去有感情的曲子会不会很有趣的想法。然后，各自考虑了自己曲子里感情深厚、能让用户高兴的是哪首。佐藤决定用祝庆市并带了过来，我也因为这是《宝可梦 钻石·珍珠》中喜欢的曲子，觉得不错。至于怎么编曲，我没有指定。所以就说请自由发挥。我自己则想到钢琴曲的话是“再见”还是“坚定不移的心意”呢，考虑了很多。“再见”在上次的原声带里已经作为附赠曲目做了完整编曲，但“坚定不移的心意”还没做过。也有想好好用钢琴弹一次录进去的想法……于是决定用“坚定不移的心意”。"
+    translation: "这个企划定下来后，我琢磨着该弹哪首曲子，心想如果演奏过去倾注过感情的老曲子，应该会挺有意思的。于是我们各自在自己写过的曲子里，挑选最念念不忘、又能让玩家们开心的一首。佐藤选定了《祝庆市》拿过来，那也是我在《宝可梦 钻石·珍珠》里很喜欢的曲子，我觉得很棒；至于怎么编曲，我完全没做限制，只告诉她“请自由发挥”。我自己这边，说到钢琴曲，就在《再见》和《坚定不移的心意》之间纠结了很久。《再见》在之前的原声带里已经作为附赠曲目做过完整编曲了，而《坚定不移的心意》还没做过。我也一直想用钢琴正儿八经地亲手弹一遍录进游戏里……所以最终选定了《坚定不移的心意》。"
     scan_box:
       - 792
       - 393
@@ -2626,7 +2627,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: この曲はもう、聴いていてたまらなかったですね！
-    translation: "这首曲子听着实在让人感动呢！"
+    translation: "这首曲子听着实在太动人了，让人完全招架不住！"
     scan_box:
       - 792
       - 1040
@@ -2658,7 +2659,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: "上屏幕"
     scan_box:
       - 1176
       - 348
@@ -2674,7 +2675,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: おやぁ？
-    translation: 哎呀？
+    translation: "哎呀？"
     scan_box:
       - 1350
       - 582
@@ -2690,7 +2691,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: "上屏幕"
     scan_box:
       - 1176
       - 631
@@ -2706,7 +2707,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: フレアだんの したっぱが しょうぶを しかけてきた！
-    translation: 闪焰队的手下发起了对战！
+    translation: "闪焰队的手下发起了挑战！"
     scan_box:
       - 1176
       - 868
@@ -2722,7 +2723,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: "上屏幕"
     scan_box:
       - 1176
       - 918
@@ -2738,7 +2739,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: あたしたちの コンビネーションなら さらに しょうりの かくりつ アップ
-    translation: 以我们的组合，胜利的概率还会进一步提升
+    translation: "凭我们的默契配合，获胜的概率还会进一步提升"
     scan_box:
       - 1254
       - 967
@@ -2754,7 +2755,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: "上屏幕"
     scan_box:
       - 1176
       - 1196
@@ -2770,7 +2771,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: なんか キミの 想い出に うまいこと リンク できたかな
-    translation: 总觉得，是不是很好地与你的回忆联系起来了呢
+    translation: "总觉得，有没有恰到好处地连上你的回忆呀"
     scan_box:
       - 857
       - 1237
@@ -2786,7 +2787,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: "上屏幕"
     scan_box:
       - 804
       - 1393
@@ -2802,7 +2803,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ↑「一曲いかが？『揺れぬ想い』」はヒヨクシティの民家で聴くことができる
-    translation: "↑“来一曲如何？《坚定不移的心意》”可以在比翼市的民家听到"
+    translation: "↑《来一曲如何？〈坚定不移的心意〉》可以在比翼市的民宅中听到"
     scan_box:
       - 804
       - 1417
@@ -2818,7 +2819,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: デルビル 11
-    translation: 戴鲁比 11
+    translation: "戴鲁比 11"
     scan_box:
       - 1198
       - 1221
@@ -2834,7 +2835,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: デルビル 11
-    translation: 戴鲁比 11
+    translation: "戴鲁比 11"
     scan_box:
       - 1341
       - 1221
@@ -2850,7 +2851,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: デルビル
-    translation: 戴鲁比
+    translation: "戴鲁比"
     scan_box:
       - 1484
       - 1221
@@ -2866,7 +2867,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: デルビル 11
-    translation: 戴鲁比 11
+    translation: "戴鲁比 11"
     scan_box:
       - 1198
       - 1253
@@ -2882,7 +2883,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: デルビル
-    translation: 戴鲁比
+    translation: "戴鲁比"
     scan_box:
       - 1484
       - 1253
@@ -2927,7 +2928,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 分析で見えてきた「ポケモンらしい音楽」
-    translation: 通过分析看到的「像宝可梦的音乐」
+    translation: "通过分析看清的“像宝可梦的音乐”"
     scan_box:
       - 74
       - 102
@@ -2943,7 +2944,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 増田さんの戦闘曲に感じる「ポケモンらしさ」とはなんでしょう？
-    translation: 增田先生的战斗曲中让人感受到的「宝可梦风格」是指什么？
+    translation: "在增田先生的战斗曲中感受到的“宝可梦味”，具体指的是什么呢？"
     scan_box:
       - 73
       - 217
@@ -2959,7 +2960,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 私も足立も佐藤も、過去いろんな音楽を作ってきたものの、そのまま自分節を入れてしまうと「ポケモンらしい」曲にはならない。そういうときに増田のエッセンスというか、癖といいますか。増田の音楽ってどう構築されているんだということを、今一度アナライズ（＝楽曲分析）して共有しよう、となって。
-    translation: 我、足立和佐藤虽然过去都创作过各种各样的音乐，但如果直接把自己的风格加进去，就做不出「宝可梦风格」的曲子。这种时候，就把增田的精华也好、癖好也好，增田的音乐是如何构建的这一点，重新分析（＝乐曲分析）并共享出来吧。
+    translation: "我、足立和佐藤过去虽然都写过各种各样的音乐，但要是原封不动地把个人风格放进去，就写不出“像宝可梦”的曲子。于是我们就想着，不如把增田音乐的精髓——或者说他的个人习惯——也就是增田的曲子究竟是如何构建出来的，重新做一次拆解分析（即乐曲分析），然后在团队里共享。"
     scan_box:
       - 71
       - 266
@@ -2975,7 +2976,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 分析をされたんですか。
-    translation: 你们做了分析吗。
+    translation: "你们真的专门做了分析吗？"
     scan_box:
       - 73
       - 514
@@ -2991,7 +2992,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "ベースの動き方、コード進行、スケール…。増田の音楽にある「ポケモンらしさ」って何？ っていうのをみんなで持ち寄ったんですよね。そして、それぞれにレポートを書いてもらい…。"
-    translation: 低音的走向、和弦进行、音阶……增田音乐中的「宝可梦风格」是什么？大家把各自的想法凑到一起。然后，让每个人就这些写了报告……
+    translation: "低音的走向、和弦进行、音阶……大家把各自总结的“增田音乐中的‘宝可梦味’究竟是什么”汇总到一起，然后还请每个人分别写了报告……"
     scan_box:
       - 67
       - 543
@@ -3007,7 +3008,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ま、またレポートですか！
-    translation: 又、又是报告吗！
+    translation: "又、又是报告吗！"
     scan_box:
       - 70
       - 698
@@ -3023,7 +3024,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 2回くらいレポート発表会をやりましたよね。
-    translation: 我们办了大概两次报告发表会吧。
+    translation: "我们还开了大概两次报告分享会呢。"
     scan_box:
       - 439
       - 109
@@ -3039,7 +3040,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 佐藤は『ポケモンブラック2・ホワイト2』でも戦闘曲を書いていたけど、どう意識して書いていたの？
-    translation: 佐藤在《宝可梦 黑2·白2》里也写过战斗曲，当时是怎么有意识地去写的？
+    translation: "佐藤你在《宝可梦 黑2·白2》里也写过战斗曲，当时是有意识地把握哪些要点去写的？"
     scan_box:
       - 437
       - 160
@@ -3055,7 +3056,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: いやー、あれはあまり意識してないです。
-    translation: 哎呀，那个没怎么有意识地去写。
+    translation: "哎呀，当时其实没怎么刻意去想。"
     scan_box:
       - 437
       - 211
@@ -3071,7 +3072,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: （笑）
-    translation: （笑）
+    translation: "（笑）"
     scan_box:
       - 437
       - 262
@@ -3087,7 +3088,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 自由に作りましたが、自分で考えた増田らしさは少しだけ入れてます。
-    translation: 我是自由创作的，不过稍微加入了一点自己思考的增田风格。
+    translation: "基本是自由发挥写的，不过还是稍微掺了一点我自己理解的“增田风”。"
     scan_box:
       - 437
       - 291
@@ -3103,7 +3104,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: やっぱり増田の曲で特徴的なのは、コード進行です。とても特徴的で、クラシックでは禁じ手とされている進行も意識的に取り入れているのが「ポケモンらしい」音楽なのかなと思っています。普通は、それをやる勇気はなかなかないんですよ…。
-    translation: 果然增田的曲子中很有特点的是和弦进行。非常有特点，会有意识地把古典音乐中视为禁忌的进行也加进去，我想这大概就是「宝可梦风格」的音乐吧。一般来说，是没有勇气去那么做的……。
+    translation: "增田的曲子最有特点的还是和弦进行。他的写法非常独特，甚至会有意识地采用古典音乐中视为禁忌的和弦进行，我想这大概就是“像宝可梦”的音乐吧。一般作曲者可真没勇气这么写……"
     scan_box:
       - 437
       - 342
@@ -3119,7 +3120,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 音楽理論を身につけた方だと。
-    translation: 对于掌握了音乐理论的人来说。
+    translation: "特别是系统学过音乐理论的人。"
     scan_box:
       - 437
       - 590
@@ -3135,7 +3136,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: でも増田はもちろん意図的にやっていたりするんですよ。自由というか、そこに縛られない作り方、そこが面白さだと思いますね。
-    translation: 不过增田当然是故意那么做的。可以说是自由，或者说是不受束缚的创作方式，我觉得那正是有趣之处。
+    translation: "不过增田当然是有意为之的。可以说非常自由，或者说完全不被条条框框束缚的创作方式，我觉得那正是他的精妙之处。"
     scan_box:
       - 437
       - 618
@@ -3151,7 +3152,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ばんばん使っていますね。
-    translation: 用得非常多呢。
+    translation: "他可是毫不手软地猛用呢。"
     scan_box:
       - 808
       - 109
@@ -3167,7 +3168,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 増田はゲーム音楽というものを誰より大事にしているので。すべてはゲームのため、ということですよね。いわゆる理論ではなくて、ゲームに落とし込まれたときにどう気持ちよく鳴るか、気持ちよく感じるかといったことがすべてなんです。僕の音楽の価値観にはなかった、新しい音楽のとらえ方を感じることができて、毎回驚かされます。ただ、ときには意見の相違で議論になってしまうこともありまして。
-    translation: 增田比任何人都更重视游戏音乐。一切都是为了游戏。不是所谓的理论，而是放进游戏里时听起来如何舒服、感觉如何舒服，这才是全部。这在我自己的音乐价值观里是没有的，能感受到一种新的音乐理解方式，每次都让我惊讶。不过，有时也会因为意见分歧而争论起来。
+    translation: "增田比任何人都更珍视“游戏音乐”这件事，一切都是为了游戏。他看重的不是所谓的乐理，而是音乐放进游戏里之后听着是否畅快、玩起来是否带感——这才是一切。这种全新的音乐观在我原本的价值观里从未有过，每次都让我惊叹不已。不过，有时我们也会因为观点不同而争论起来。"
     scan_box:
       - 808
       - 137
@@ -3183,7 +3184,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "それ、きっと全員が通った道だと思います。コード進行とか勉強するとつい、いろいろ複雑なことをやってみたくなるのに、増田の曲はなんで、コード3つしか使わないまま1分間経っちゃうんだろう!? とか最初は思うんです。ところが実は、CとFとGだけで曲を長時間もたせるのは、かなり難しいということがわかってくるんです。増田はシンプルなコードで長い曲をもたせることができるんですね。"
-    translation: "大家应该都经历过这个阶段吧。学了和弦进行，就总想尝试复杂的写法，一开始听增田的曲子会想：“怎么只用了三个和弦，一分钟就过去了！？”后来才发现，只靠C、F、G三个和弦，让音乐长时间保持吸引力，其实相当难。增田就能用这么简单的和弦撑起一首长曲子。"
+    translation: "这大概是每个人都会经历的阶段吧。学了和弦进行之后，人总忍不住想尝试各种复杂的写法，所以一开始听增田的曲子时会纳闷：“怎么只用了三个和弦，一分钟就过去了！？”但慢慢就会明白，光靠C、F、G三个和弦就能让一首曲子长时间保持吸引力，其实相当困难。增田偏偏就能用如此简单的和弦，撑起一整首长曲子。"
     scan_box:
       - 808
       - 481
@@ -3199,7 +3200,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 僕が考えた増田の「ポケモンらしさ」はコードだけじゃなく、スケール（音階）やモード（旋法）にもあるのだと思います。コードを頻繁に動かさずに、同じコードの中でいろんな音の遊びというか、音を動かしていくという作り方だなと分析しました。これは意識的に入れたというより、たぶん感覚でやってる部分もあるんだと思うんですけど。だからこそ、僕の発想からは出ないようなものが出てきたりして毎回ハッとさせられるというか。
-    translation: 我认为增田的「宝可梦风格」不仅在于和弦，还在于音阶和调式。我分析后发现，他的创作方式是不频繁地变换和弦，而是在同一个和弦中玩各种音，或者说让音动起来。这与其说是有意加入的，不如说大概也有凭感觉去做的部分。正因为如此，才会出现从我自己的构思中不会产生的东西，每次都让我恍然大悟。
+    translation: "在我看来，增田的“宝可梦味”不仅体现在和弦上，也体现在音阶与调式之中。我分析后发现，他的写法是并不频繁变换和弦，而是在同一个和弦之内玩出各种花样，让音符灵动起来。这与其说是刻意设计，恐怕也有不少凭直觉写出来的成分。正因如此，他总能写出我根本想不到的东西，每次都让我心头一震。"
     scan_box:
       - 808
       - 780
@@ -3226,7 +3227,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ↓じてんしゃ、「なみのり」の曲など、おなじみの楽曲にもシリーズの「伝統」が感じられます
-    translation: ↓自行车、「冲浪」的曲子等，熟悉的乐曲中也能感受到系列的「传统」
+    translation: "↓自行车、“冲浪”的配乐等耳熟能详的曲目中，同样能感受到系列的“传统”"
     scan_box:
       - 1180
       - 109
@@ -3242,7 +3243,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: "上屏幕"
     scan_box:
       - 1183
       - 389
@@ -3258,7 +3259,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: それも「ポケモンらしさ」と。
-    translation: 那也算是「宝可梦风格」。
+    translation: "这些也属于“宝可梦味”呢。"
     scan_box:
       - 1180
       - 770
@@ -3274,7 +3275,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: そうですね。『ポケモン』＝『赤・緑』＝増田っていうこともあるので、そこを軸に発展してきた音楽だと思うので、やっぱり増田のエッセンスは今もすごく大事にしているんです。
-    translation: 是啊。因为《宝可梦》＝《红·绿》＝增田，音乐是以此为核心发展起来的，所以增田的精髓如今也依然非常重要。
+    translation: "是啊。毕竟在一定程度上，《宝可梦》＝《红·绿》＝增田，系列的音乐正是以此为轴心发展至今的，所以增田的精髓直到今天我们依然格外珍视。"
     scan_box:
       - 1180
       - 799
@@ -3291,7 +3292,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 言葉をしゃべるように
-    translation: 像说话一样
+    translation: "像说话一样"
     scan_box:
       - 1180
       - 942
@@ -3307,7 +3308,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 自分の中での結論は、さっきお話したような技術的なあれこれよりも、作曲者がやりたいと思ったことがちゃんと出ている曲であれば、それは「ポケモンらしい」と言っていいのかなと。
-    translation: 我自己得出的结论是，比起刚才谈到的那些技术层面的东西，只要一首曲子能清楚地体现出作曲者想做的事，那就可以说它是「像宝可梦」的。
+    translation: "我自己得出的结论是，比起刚才聊的那些技术细节，只要一首曲子能清楚地传达出作曲者想表达的东西，就完全可以说它是“像宝可梦”的。"
     scan_box:
       - 1180
       - 1028
@@ -3323,7 +3324,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 作曲者のやりたいことが出ている。
-    translation: 作曲者想做的事能体现出来。
+    translation: "能体现出作曲者想表达的东西。"
     scan_box:
       - 1180
       - 1155
@@ -3339,7 +3340,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "つまりありふれてて、どこにあっても同じ、というのではない音楽。ちゃんと「意図」があって、音が意味を持っている。そういう曲であれば、誰がどんな曲を作って入れてもいいと思うんです。す。今回も3人バラバラの作曲者ですけど、ちゃんとすべてが意図的に作られている曲だから、「ポケモンらしい」と感じます。"
-    translation: "也就是说，不是那种随处可见、放在哪里都一样的音乐。要有明确的「意图」，让声音带有意义。只要是这样的曲子，我觉得无论谁来写、写什么样的曲子放进去都可以。这次虽然是三位风格各异的作曲者，所有曲子都有明确的创作意图，所以仍能让人听出“宝可梦风格”。"
+    translation: "也就是说，不能是那种随处可见、放到哪儿都一样的音乐，而是要有明确的“意图”，让每一个音都带有意义。只要做到这一点，我觉得无论由谁来写、写什么风格的曲子放进游戏里都可以。这次虽然由我们三位各具特色的作曲者分头创作，但正因为每一首曲子都饱含明确的意图，听起来依然让人觉得“像宝可梦”。"
     scan_box:
       - 1180
       - 1184
@@ -3372,7 +3373,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: いいお話ですね。
-    translation: 真是个好故事呢。
+    translation: "这番话真是太精彩了。"
     scan_box:
       - 59
       - 479
@@ -3388,7 +3389,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ほんとうにそうです。これも増田が大事にしてることなんですけど、すべての音楽・音に「意味」を求めるんですよ。「どうしてこのフレーズにしたの？」「どうしてこの音色なの？」そういうのを「なんでなんで？」って。
-    translation: 确实如此。这也是增田所重视的一点，他要求所有的音乐和声音都要有「意义」。「为什么用这个乐句？」「为什么用这个音色？」就是像这样不停地问「为什么为什么？」
+    translation: "确实如此。这也是增田一贯看重的原则——他要求所有的音乐和声音都必须有“意义”。“为什么用这个乐句？”“为什么选这个音色？”就像这样不停地追问“为什么？为什么？”。"
     scan_box:
       - 59
       - 514
@@ -3404,7 +3405,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: それはやっぱり曲として作るというよりも、言葉をしゃべるようにして曲を作るっていうのが「ポケモンらしい」からかも…。
-    translation: 这或许也正是「像宝可梦」的地方吧，与其说是作为曲子来创作，不如说是像说话一样来创作曲子……
+    translation: "或许正是因为，比起单纯地“写一首曲子”，像开口说话一样去谱写音乐，才是最“像宝可梦”的做法吧……"
     scan_box:
       - 59
       - 686
@@ -3420,7 +3421,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ああ…私も映像として音楽を作るっていう感じでした。感覚というよりは、映像がしっかりと浮かんできてくるような音楽を作るっていうような。
-    translation: 啊……我也是那种把音乐当作影像来创作的感觉。与其说是凭感觉，不如说是创作能让影像清晰地浮现出来的音乐。
+    translation: "啊……我也有同感，更像是把音乐当成画面来创作。与其说全凭直觉，不如说是去写能让脑海里清晰浮现出画面的音乐。"
     scan_box:
       - 59
       - 803
@@ -3436,7 +3437,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: なんとなく…感覚なんかで作ったら、すごい怒られます（笑）。全部自分が意味を考えて、咀嚼し、自分の中でかみ砕いて言わないと。なんとなくこう思いましたっていうのを一番嫌うし、それは許されないです。
-    translation: 要是凭感觉随便做的话，会被狠狠地骂的（笑）。必须自己思考全部的意义，咀嚼消化，在自己心里彻底理解之后再说出来。最讨厌的就是「我总觉得是这样」这种说法，那是不被允许的。
+    translation: "要是稀里糊涂凭感觉随便做，可是会被狠狠训一顿的（笑）。每一处的意义都必须由自己想透、咀嚼消化，在心里彻底融会贯通之后清清楚楚地说出来。他最讨厌的就是“我隐约觉得这样不错”，这种理由是绝对不被允许的。"
     scan_box:
       - 59
       - 920
@@ -3452,7 +3453,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 足立さんも今回その増田さんのロジックで作曲するという部分に驚かれたと伺いました。
-    translation: 听说足立女士这次也对按照增田先生的逻辑来作曲这一点感到惊讶。
+    translation: "听说足立女士这次也对增田先生那种“用逻辑来作曲”的理念感到很惊讶。"
     scan_box:
       - 59
       - 1118
@@ -3468,7 +3469,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: そうなんです。今の話とほとんど同じなんですけど…ただ私も、ゲームフリークに入る前から長いこと曲を作ってきましたんで。でも、そういうことを言われたことは一度もなかったんですね。ロジックで全部説明できるようにしなくちゃだめだ、と。ただすごく大事な考え方だなあと思いまして。考え方が一段階変わったような気がしました。それこそが「ポケモンらしさ」って言ってもいいのかな、っていう気がしていますね。
-    translation: 是的。和刚才说的几乎一样……不过我也是在进入GAME FREAK之前就长期作曲了。但是，从来没有人对我说过这样的话，说必须做到能用逻辑解释一切。我只是觉得这是非常重要的思维方式。感觉自己的思维方式提升了一个层次。我想，这或许正可以说是「像宝可梦」的地方吧。
+    translation: "是的，跟刚才聊到的几乎一样……其实在加入GAME FREAK之前，我也写了很长时间的曲子，但从来没有谁跟我说过“必须做到每一处都能用逻辑解释清楚”。不过我真心觉得这是个极其重要的理念，感觉自己的创作思维一下子跃升了一个层次。我现在甚至觉得，这或许正是“宝可梦味”的真谛所在。"
     scan_box:
       - 56
       - 1208
@@ -3484,7 +3485,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: その世界の音っていうことなんですよね。足立さんは、この問題の元になったフレア団の曲については、どんな意味を込められたのでしょう。
-    translation: 说的就是那个世界的音乐呢。足立女士，对于成为这个问题起因的闪焰队的曲子，您赋予了怎样的意义呢？
+    translation: "一切都是为了那个世界里的声音啊。足立女士，对于引发这场讨论的闪焰队曲目，您最终赋予了怎样的意义呢？"
     scan_box:
       - 424
       - 348
@@ -3500,7 +3501,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: メロディに意味という感じではなく、むしろ音色に意味を持たせるということでした。メロディはどちらかというと輪郭的な部分を作っていますから、音をパッと聞いたときに一番耳に刺す音だったりとか。あとはちょっとした滑稽さみたいなものは音色表現でつけているという感じになります。ベースラインに関しても伝統的なポケモンの戦闘曲で使われているフレーズで、ポケモンの戦闘のテンションを表現しています。
-    translation: "与其说是在旋律上赋予意义，不如说是让音色带有意义。旋律更多是在塑造轮廓的部分，比如让人一听就最先抓住耳朵的声音之类的。还有就是用音色表现来添加一点滑稽感。至于贝斯声部，也使用了传统宝可梦战斗曲中使用的乐句，来表现宝可梦战斗的高昂气氛。"
+    translation: "与其说是在旋律里寄托意义，不如说是让音色来承载意义。旋律更多是用来勾勒轮廓的，而让人一听就最先直击耳膜的犀利音色，以及一丝略带滑稽的气质，则都是通过音色表现来营造的。至于贝斯声部，我也融入了传统宝可梦战斗曲常用的乐句，借此烘托宝可梦对战的亢奋氛围。"
     scan_box:
       - 424
       - 518
@@ -3516,7 +3517,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 研究の成果です。もう僕たち、論文が書けるんじゃないかなあ、増田の音楽について（笑）。
-    translation: 这是研究的成果。我们差不多都能写一篇关于增田音乐的论文了吧（笑）。
+    translation: "这就是研究的成果啊。关于增田的音乐，我们现在差不多都能写出一篇论文了吧（笑）。"
     scan_box:
       - 424
       - 582
@@ -3532,7 +3533,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 4人で増田っぽい曲を作って、どれが本物か当てようという話すらありましたから。
-    translation: "我们甚至聊过，四个人各作一首像增田风格的曲子，然后猜哪首才是真的。"
+    translation: "我们甚至还开玩笑说过，四个人各写一首增田风格的曲子，看谁能猜出哪首才是本尊写的。"
     scan_box:
       - 424
       - 920
@@ -3548,7 +3549,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 一同（爆笑）
-    translation: 众人（爆笑）
+    translation: "众人（爆笑）"
     scan_box:
       - 424
       - 1010
@@ -3564,7 +3565,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: というぐらい特徴的なんです。
-    translation: 就是有如此鲜明的特征。
+    translation: "他的风格就是鲜明到这种程度呢。"
     scan_box:
       - 424
       - 1044
@@ -3580,7 +3581,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: それほどまで分析したうえで、皆さんの感情が入ってきて…。
-    translation: 在如此深入分析的基础上，各位的感情也融入进来……
+    translation: "在如此深入剖析的基础上，又融入了各位自己的情感……"
     scan_box:
       - 424
       - 1108
@@ -3596,7 +3597,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: そうですね。完全に再現っていうものはできなくて。もちろん足立の色がそこに乗るわけですから、足立の音楽なんです。そこが面白い。
-    translation: 是啊。完全再现是做不到的。当然，足立的色彩会加在上面，所以那就是足立的音乐。这一点很有趣。
+    translation: "是啊，完全照搬是不可能的。足立自己的个人色彩自然会叠加在上面，最终成就的就是属于足立的音乐，这恰恰是最有意思的地方。"
     scan_box:
       - 424
       - 1171
@@ -3613,7 +3614,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: すべての「音」に意味があることが「ポケモンらしさ」につながる ともだちと演出への熱意
-    translation: 所有「声音」都有意义，这与「像宝可梦」相连 对朋友与演出的热情
+    translation: "所有“声音”皆有意义，这正是“宝可梦味”的源泉 对朋友与演出的热忱"
     scan_box:
       - 67
       - 1233
@@ -3641,7 +3642,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 実は僕も、ともだち戦の曲を書いてます。ザ・増田みたいな曲ですが、実はあれ、僕の曲なんです。
-    translation: 其实我也写了朋友对战的曲子。虽然听起来像增田风格，但那其实是我的曲子。
+    translation: "其实我也写了朋友对战的曲子。那首听起来简直是原汁原味的增田风，但其实是我写的。"
     scan_box:
       - 60
       - 1419
@@ -3658,7 +3659,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: あの曲には、『ポケモンブラック・ホワイト』のライバルの曲のフレーズも隠されていましたね。
-    translation: 那首曲子里，还藏着《宝可梦 黑·白》劲敌曲的乐句呢。
+    translation: "那首曲子里，还暗藏着《宝可梦 黑·白》劲敌对战曲的乐句呢。"
     scan_box:
       - 60
       - 1485
@@ -3675,7 +3676,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: チェレン、ベルの曲も雰囲気は意識してます。僕が増田節だと考えるメロディの進行や、コード進行を意識しながら、最後に僕らしさをこっそり少し入れました。ともだちのイベントの曲のメロディを最後に隠し味で入れるなど、いろいろこだわっています。
-    translation: 黑连、白露的曲子我也注意了氛围。在留意我认为是增田风格的旋律走向和和弦进行的同时，最后悄悄加入了一点我自己的味道。比如把朋友事件的曲子旋律作为最后的隐藏调味放进去等等，做了各种讲究。
+    translation: "黑连和白露对战曲的氛围我也有参考。我在遵循自己所理解的“增田风”旋律走向与和弦进行的同时，还在结尾悄悄夹带了一点自己的个人风格——比如把朋友剧情曲的旋律作为彩蛋藏进尾声等等，花了不少心思。"
     scan_box:
       - 60
       - 1536
@@ -3692,7 +3693,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: その仕掛け！ そのおかげで、マスタータワーでライバルと戦った後のイベントが、あまりにすてきでした。こういうことするのは景山さんの仕業かな、と思いながら…。
-    translation: 那个机关！多亏了它，在精练之塔和劲敌战斗后的事件才那么精彩。我一边想着这种事大概是景山干的吧……
+    translation: "原来藏了这样的巧思！多亏了这个设计，在精练之塔和劲敌对战后的那段剧情才会那么动人。我当时玩着就心想，会搞这种手笔的大概就是景山先生吧……"
     scan_box:
       - 60
       - 1708
@@ -3720,7 +3721,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: よくおわかりで（笑）。あのイベント曲は、最初景山が「当てすぎている」ってプランナーから文句が来たくらいなんです。要所要所にぜんぶあの曲を当ててるって。
-    translation: 您很了解嘛（笑）。那个事件曲，最初景山还被策划抱怨说「用得太过了」。说是在关键的地方全都配上了那首曲子。
+    translation: "一下就被您猜中了（笑）。那首剧情曲一开始甚至还被策划抱怨过，说景山“配得太频繁了”，把所有关键节点全都塞上了那首曲子。"
     scan_box:
       - 431
       - 1513
@@ -3737,7 +3738,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: あー！ バラードのほうですね。あのともだちのイベント曲の…。
-    translation: 啊！是叙事曲那首吧。那首朋友事件曲的……
+    translation: "啊！您说的是那首抒情曲对吧，就是那首朋友剧情曲……"
     scan_box:
       - 431
       - 1640
@@ -3754,7 +3755,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: プランナーが、多いよって（笑）。で、肝心なところ以外を逆に減らしたら…。
-    translation: 策划说太多了（笑）。然后反过来把不重要的地方减少之后……
+    translation: "策划说“用得太多啦”（笑）。结果反过来把紧要关头以外的地方全都删减掉之后……"
     scan_box:
       - 431
       - 1692
@@ -3771,7 +3772,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: スリムにしたらすごくよくなった。僕も、毎回演出にはけっこう口を出すんですけど、気持の高揚をコントロールするのって難しいですね。意図的にやりすぎると逆に冷めてしまったり、重くなってしまったり…。でも、あのマスタータワーのライバルと戦った後の場面では、絶対にここだけは特別な曲を当てたほうがいい！ って。
-    translation: 精简之后变得非常好。我也会对演出提出不少意见，不过控制情绪的起伏真的很难。刻意做得太过，反而会让人冷静下来，或者变得沉重……不过，在精练之塔和劲敌战斗之后的那段场景，我坚持这里一定要配上特别的曲子！
+    translation: "精简之后效果好太多了。我每次对剧情演出都会提不少意见，但拿捏情绪的高涨程度真的很难——刻意煽情过头的话，反而会让人出戏，或者显得过于沉重……不过，在精练之塔与劲敌对战后的那一幕，我坚持认为“唯独这里，绝对要配上特别的曲子！”。"
     scan_box:
       - 431
       - 1757
@@ -3799,7 +3800,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: あそこだけは譲れないと（笑）。
-    translation: 只有那里绝不让步（笑）。
+    translation: "唯独那里绝不退让（笑）。"
     scan_box:
       - 803
       - 1606
@@ -3816,7 +3817,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ほかはいいから、でもここだけは！ と…。
-    translation: 别的地方都可以，但只有这里！……
+    translation: "“别处都能让，但这里绝对不行！”这样……"
     scan_box:
       - 803
       - 1634
@@ -3833,7 +3834,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: でも、結果的にバランスはよくなりました。
-    translation: 不过，结果上平衡变好了。
+    translation: "不过最后整体节奏反而更均衡了。"
     scan_box:
       - 803
       - 1686
@@ -3850,7 +3851,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 『ポケモンブラック・ホワイト』の時も、景山さんはそうやって開発のところに突撃していかれたんですよね。
-    translation: 在《宝可梦 黑·白》的时候，景山先生也是这样冲到开发那边去的吧。
+    translation: "做《宝可梦 黑·白》的时候，景山先生也是这样亲自冲到开发组那边力争的吧。"
     scan_box:
       - 803
       - 1737
@@ -3867,7 +3868,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: そうですね。あのときから、ポケモンのイベントに曲がつきだしたんです。
-    translation: 是的。从那时起，宝可梦的事件场景就开始配曲了。
+    translation: "没错，就是从那时候起，《宝可梦》的剧情事件才开始配上专属乐曲的。"
     scan_box:
       - 803
       - 1802
@@ -3884,7 +3885,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 「揺れぬ想い」が絶対必要だって言って…。
-    translation: "他说《坚定不移的心意》绝对必要……"
+    translation: "当时您坚持说《坚定不移的心意》绝对不可或缺……"
     scan_box:
       - 1175
       - 1419
@@ -3901,7 +3902,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "あれは『ポケモン』において演出の魅せ方が変わった瞬間でしたね。これまでああいう曲の当て方はしてこなかったし、してこないっていうのもある種、『ポケモン』が守ってきたことだって僕は思ってたので。あんまりシナリオに寄り添いすぎるのはどうなんだろうと思ったんですけど、あまりにあのシーンがよくて。ベルとお父さんのシーンを見たときに、これは普通にライモンシティの曲だと感情が入ってこない、イベント用の曲に変えたら絶対よくなるから、1回だまされたと思って聞いてくれって言って。あの曲を当てたとたんウワーっていうのが開発で起こったのを今でも覚えていますよ。なので、今回もシナリオに寄り添うような音楽をシナリオ上、ポイントになる部分で入れていますね。"
-    translation: "那是《宝可梦》的场景演出方式发生变化的一刻。以前没有这样配过乐，我原以为“不这样做”也是系列一直坚持的一点，所以也犹豫过，音乐是否应该这么紧贴剧情。但白露与父亲那一幕实在太好了；我觉得用通常的雷文市背景音乐，很难让人投入情绪，换成专门的剧情配乐一定会更好，就请他们“姑且信我一次，先听听看”。换上那首曲子后，开发团队里立刻响起一片惊叹，我到现在都记得。所以这次也在剧情的关键场景中，加入了紧贴情节的音乐。"
+    translation: "那正是《宝可梦》演出呈现方式发生转变的瞬间。以往我们从未那样配过乐，我也一直以为“不刻意这么配”是系列坚守的传统，所以最初也犹豫过，音乐是不是不该贴剧情贴得太紧。可白露与父亲那一幕实在写得太好了，我觉得如果照常播雷文市的背景音乐，情绪根本进不去，换成专门的剧情配乐肯定会焕然一新，于是就跟大家说：“就当上一次当，先听听看吧。”曲子一配上去，开发现场顿时爆发出一片惊叹，我至今仍历历在目。所以本作也在剧情的关键节点上，加入了紧贴故事走向的配乐。"
     scan_box:
       - 1175
       - 1470
@@ -3947,7 +3948,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 伝統と進化ですね。
-    translation: 这就是传统与进化啊。
+    translation: "这就是传统与进化啊。"
     scan_box:
       - 53
       - 1556
@@ -3963,7 +3964,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: そうですね。僕らは伝統を守るって意識もすごく強いんですけど、従来と同じものを提供するってクリエイター・エンターテイナーとしては面白くないですし。ユーザーさんもそれはそれで飽きるんですよ、きっと。なので、その中で、どこを打ち崩すか、どこを新しく変えられるかっていうのを毎回僕らは議論しながら…。でも、ここは変えちゃいけないよね、ここは思い切って変えようかってことを常にチーム内ではやりとりしてる。だから今回、足立のエッセンスが入って、また音楽ががらっと雰囲気が変わる部分があって。でも、そこはそれでいいと思っていて。その中でポケモンの音楽も発展していくと考えているんですよね。
-    translation: 是啊。我们守护传统的意识也非常强，但作为创作者和娱乐者，提供和以往一样的东西并不有趣。用户肯定也会因此厌倦。所以，每次我们都会一边讨论，要打破哪里、要新改变哪里……不过，这里不能改吧、这里就大胆改一下吧，这种事在团队内一直在交流。所以这次加入了足立的元素，有些部分音乐的氛围也一下子变了。不过，我觉得那样就好。我认为宝可梦的音乐也会在其中不断发展。
+    translation: "是啊。我们守护传统的意识确实非常强烈，但作为创作者与娱乐内容制作者，如果一味端出跟过去一模一样的东西，自己都会觉得无趣，玩家们肯定也会听腻的。因此我们每次都在反复讨论：哪些地方该打破，哪些地方能推陈出新……同时团队内部也一直在权衡：“这里绝不能动，那里倒可以放手一搏。”所以本作融入了足立的风格之后，有些曲目的氛围一下子焕然一新，而我觉得这样恰恰很好——宝可梦的音乐正是在这样的碰撞中不断向前发展的。"
     scan_box:
       - 53
       - 1591
@@ -3979,7 +3980,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: まさに、このゲームそのものみたいですね。だからメガシンカみたいなことを言いたくなってしまいます。
-    translation: 简直就像这个游戏本身一样。所以让人忍不住想说类似超级进化那样的话。
+    translation: "简直就跟这款游戏本身一样啊。怪不得让人忍不住想拿“超级进化”来形容呢。"
     scan_box:
       - 421
       - 1839
@@ -3995,7 +3996,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 一同（笑）
-    translation: 众人（笑）
+    translation: "众人（笑）"
     scan_box:
       - 421
       - 1929
@@ -4012,7 +4013,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケットモンスター X・Y
-    translation: 宝可梦 X·Y
+    translation: "宝可梦 X·Y"
     scan_box:
       - 1123
       - 27
@@ -4029,7 +4030,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 『ポケモン X・Y』のサウンド開発でうれしかったこと
-    translation: 在《宝可梦 X·Y》声音开发中感到高兴的事
+    translation: "在《宝可梦 X·Y》声音开发中最开心的事"
     scan_box:
       - 1115
       - 102
@@ -4045,7 +4046,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 最後に、今回長い期間の開発を振り返って、みなさんがうれしかったことを教えてください。
-    translation: 最后，请各位回顾这次长时间的开发，谈谈让你们感到高兴的事。
+    translation: "最后，请各位回顾这段漫长的开发历程，聊一聊最让你们感到开心的事吧。"
     scan_box:
       - 783
       - 104
@@ -4061,7 +4062,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 私は、フレア団の曲は、初めは「ポケモンらしく」ないってさんざん言われたんですけど（笑）、手直ししていくなかで、最後に認めてもらえたことでしょうね。あのときは、私もゲームフリークの仲間になれた！ って感じがしました。
-    translation: 我做的闪焰队的曲子，一开始被说“不像宝可梦”说了很多次（笑），不过在反复修改的过程中，最后得到了认可。那时候我感觉自己也成为GAME FREAK的一员了！
+    translation: "对我来说，就是闪焰队的曲子吧。一开始没少被大家说“不像宝可梦”（笑），但在反复打磨修改之后，最终获得了大家的认可。那一刻我真切地觉得：“我也终于成为GAME FREAK的伙伴了！”"
     scan_box:
       - 783
       - 168
@@ -4077,7 +4078,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: え！ あのときまでそう思えてなかったの！
-    translation: 诶！到那时候你还没这么觉得吗！
+    translation: "诶！原来在那之前你一直没这么觉得吗！"
     scan_box:
       - 783
       - 393
@@ -4093,7 +4094,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 一同（笑）
-    translation: 众人（笑）
+    translation: "众人（笑）"
     scan_box:
       - 783
       - 457
@@ -4109,7 +4110,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: いえいえ（笑）。やっと仕事の仲間として、自分の事を客観的に見て確立できたなあと思ってます。
-    translation: "不不（笑）。我是觉得终于能作为工作上的伙伴，客观地看待自己，并找到了作为团队伙伴的定位。"
+    translation: "哪有哪有（笑）。我是觉得自己终于能客观地审视自己，在团队里确立了作为并肩作战的伙伴的定位。"
     scan_box:
       - 783
       - 492
@@ -4125,7 +4126,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 私は自分で弾いて入れた「一曲いかが？コトブキシティ」ですね。演奏がボロボロでダメかな…と思っていたら（景山さんを見て）この人が「よく弾きましたね！」って、わざわざ席までほめに来てくれたんです。
-    translation: 我的是自己弹奏录进去的《来一首如何？祝庆市》。弹得很糟，我正想着是不是不行……（看着景山先生）这个人特意走到我座位旁夸我说“弹得很好嘛！”。
+    translation: "我最开心的，是自己亲自弹奏录进去的《来一曲如何？祝庆市》。我当时弹得乱七八糟，心里直犯嘀咕是不是没救了……结果（看向景山先生）这位竟然专门走到我工位旁夸我说：“弹得真不错啊！”"
     scan_box:
       - 783
       - 582
@@ -4141,7 +4142,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 佐藤と言えばジャズって感じだったので。どストレートにジャズっていう曲を入れ込んできてくれたので。佐藤らしさも含めて、聴いた時にイイ！と思いました。
-    translation: 说到佐藤就让人想到爵士。她给我加进来了一首非常直接的爵士曲子。包括佐藤的风格在内，我听的时候就觉得很好！
+    translation: "毕竟提起佐藤，大家最先想到的就是爵士乐嘛。她交上来的就是一首特别纯正的爵士编曲，加上她独有的个人韵味，我一听就觉得“太赞了！”"
     scan_box:
       - 783
       - 780
@@ -4157,7 +4158,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: すごく自信がなかったんですよ。あーよかったあと思って。安心したことが忘れられません。ホントは『ダイヤモンド・パール』の頃に、このぐらいの雰囲気で書きたかったんだっていうのがやっと実現できたので…。
-    translation: 我当时非常没有自信。心想啊太好了。那种安心的感觉让我忘不了。其实在《钻石·珍珠》的时候，我就想用这种氛围来写，这次终于实现了……。
+    translation: "我当时实在太没底了，听完他那么说，心里长舒一口气“啊，太好了”，那种踏实感我至今难忘。其实早在做《钻石·珍珠》那会儿，我就一直想把这首曲子写成这种氛围，这次终于如愿以偿了……"
     scan_box:
       - 783
       - 924
@@ -4173,7 +4174,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: そういえば、「はかいこうせん」の効果音再現は、佐藤さんの要望だったそうですね。
-    translation: 说起来，重现“破坏光线”的效果音，据说是佐藤女士的要求。
+    translation: "说起来，重现“破坏光线”的音效，据说是佐藤女士提出来的呢。"
     scan_box:
       - 783
       - 1096
@@ -4189,7 +4190,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 「はかいこうせん」の件、毎回僕に言ってくるんですよ。そのたびに「わかってるから」って（笑）。今回はそういった効果音やある楽曲などで、完全に狙ってその伝統の音を再現していますので。
-    translation: “破坏光线”那件事，她每次都来跟我说。每次我都说“我知道啦”（笑）。这次像这类效果音和某些乐曲，都是完全有意地去重现那种传统的音效。
+    translation: "“破坏光线”这件事，她每次都要跑来叮嘱我一遍，我每次都只好回她“我知道啦”（笑）。本作中，像这类音效以及某些乐曲，我们都是刻意精准地重现了那份传统的声音。"
     scan_box:
       - 783
       - 1159
@@ -4205,7 +4206,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 私も80回ぐらいは言いましたからね。ずっと思っていたことなので。
-    translation: 我也说了大概80遍呢。因为这是我一直以来都在想的事情。
+    translation: "我也确实念叨了大概80遍吧，毕竟是我一直惦记着的事。"
     scan_box:
       - 783
       - 1413
@@ -4221,7 +4222,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 言われました（笑）。でも、こんなにやってよかったって思う効果音はないです。
-    translation: "她确实说了（笑）。不过，做过的音效里，没有哪一个比这个更让我觉得“幸好做了”。"
+    translation: "确实被念叨了这么多遍（笑）。不过，在我做过的所有音效里，没有哪一个比它更让我觉得“幸好做了”。"
     scan_box:
       - 783
       - 1503
@@ -4237,7 +4238,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: では、最後はばしっと景山さんに。
-    translation: 那么，最后请景山先生干脆地说一说。
+    translation: "那么，最后请景山先生来为我们漂亮地压轴收个尾吧。"
     scan_box:
       - 1194
       - 104
@@ -4253,7 +4254,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: そうですね…うれしかったこと。やはり、1つは音楽だけにかかわらず、世界同時に皆さんに、『ポケモン X・Y』を楽しんでもらえてるっていうことですね。実は、開発中は世界同時発売の感動を想像することよりも「大変だ」ということしか頭になかった。でも、発売日当日、いろんな国のプレイヤーの名前がゲーム画面に飛び交うのを見た瞬間に、ほんとうに『ポケモン』で1つになったんだ…って。それを肌で感じたときに、こういう作品に自分が関われたこと自体が、こんなに幸せなことはない。自分が関われたんだ、やったんだっていうことです。うれしすぎて、いまだに他人事のように感じるぐらいです。
-    translation: 是啊……高兴的事。果然，其中之一就是不仅限于音乐，全世界同时有大家在享受《宝可梦 X·Y》。其实在开发中，比起想象全球同步发售的感动，脑子里只有“好辛苦”。但是，发售日当天，看到各个国家玩家的名字在游戏画面中飞来飞去的瞬间，真的感觉通过《宝可梦》成为了一体……当亲身感受到这一点时，自己能参与这样的作品本身，就是无比幸福的事。自己参与了，做到了。高兴得至今都觉得像是别人的事一样。
+    translation: "嗯……最开心的事啊。首先还是不局限于音乐本身——全世界的玩家能在同一时间一起享受《宝可梦 X·Y》这件事。说实话，开发期间我根本顾不上去想象全球同步发售会有多感动，满脑子想的只有“太难熬了”。可到了发售日当天，当我看到游戏画面上闪过来自世界各国玩家的名字那一瞬间，真切地感受到大家真的因为《宝可梦》融为一体了……亲身触碰到这份感动时，我觉得自己能参与这样一部作品，世上再没有比这更幸福的事了——“我参与其中了，我做到了！”我高兴得直到现在，都还有些不敢相信这真的发生在自己身上。"
     scan_box:
       - 1191
       - 168
@@ -4269,7 +4270,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 前回の楽曲魂の取材で、景山さんはマイケル・ジャクソンの「We Are The World」のような曲をいつか作りたいとおっしゃっていましたよね。
-    translation: 上次采访“乐曲魂”时，景山先生说过，希望有一天能创作出像迈克尔·杰克逊的《We Are The World》那样的歌曲。
+    translation: "在上一次“乐曲魂”的采访中，景山先生曾说过，希望有朝一日能创作出像迈克尔·杰克逊《We Are The World》那样的作品呢。"
     scan_box:
       - 1191
       - 725
@@ -4285,7 +4286,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ああ、そのお話をしましたね…。ほんとうに世界中の方々にやっていただけてるっていう喜び。今回、ピカチュウの鳴き声についても、世界共通の鳴き声はピカチュウだけだからこそ、世界同時発売の象徴としてピカチュウの鳴き声を入れようっていうアイデアが、増田を含め開発から出てきたんです。そういうことも含めて、今回は世界を意識して作ってたところが、プレッシャーでしたけど、こんなにやりがいのあるプロジェクトはなかったなと感じますね。それが、なによりうれしいです。
-    translation: "啊，是说过那件事……。那种能让全世界的玩家一起游玩的喜悦。这次关于皮卡丘的叫声，正因为全世界共通的叫声只有皮卡丘，所以包括增田在内，开发团队提出了把皮卡丘的叫声作为全球同步发售象征加入进去的想法。包括这些在内，这次是意识到全球来制作的，虽然压力很大，但我觉得没有比这更有价值的项目了。这一点比什么都让我高兴。"
+    translation: "啊，确实说过那件事呢……全世界的玩家真的能一同游玩，这份喜悦无可替代。包括这次皮卡丘的叫声也是，正因为只有皮卡丘的叫声是全世界共通的，所以包括增田在内的开发团队便提出，把皮卡丘的叫声作为全球同步发售的象征加入游戏中。诸如此类，本作处处都是放眼全球去打造的——虽然压力巨大，但我觉得从未有过如此充满成就感的项目，这比什么都让我开心。"
     scan_box:
       - 1190
       - 831
@@ -4301,7 +4302,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "『ポケモン X・Y』では戦闘曲の多くを増田順一さんが手掛けている"
-    translation: "《宝可梦 X·Y》中的许多战斗曲由增田顺一创作。"
+    translation: "《宝可梦 X·Y》中的许多战斗曲都由增田顺一先生创作。"
     scan_box:
       - 421
       - 1413
@@ -4317,7 +4318,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ありがとうございました！
-    translation: 非常感谢！
+    translation: "非常感谢！"
     scan_box:
       - 1031
       - 1655
@@ -4334,7 +4335,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケットモンスター X・Y オリジナルサウンドトラック
-    translation: 宝可梦 X·Y 原声带
+    translation: "宝可梦 X·Y 原声带"
     scan_box:
       - 790
       - 1757
@@ -4350,7 +4351,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 216分の大ボリュームで現在発売中の「ニンテンドー3DS ポケモン X・Yスーパーミュージックコレクション」。ゲームに使われたすべての曲はもちろん、「ポケットモンスター ジ・オリジン」の一部の楽曲も収録！■発売：ポケモン ■価格：2625円（込）
-    translation: 收录时长高达216分钟、目前正在发售的「任天堂3DS 宝可梦 X·Y 超级音乐收藏」。不仅收录了游戏中使用的全部乐曲，还收录了「宝可梦 THE ORIGIN」的部分乐曲！■发售：宝可梦 ■价格：2625日元（含税）
+    translation: "收录时长高达216分钟的《任天堂3DS 宝可梦 X·Y 超级音乐收藏》现正发售中。不仅完整收录了游戏中使用的全部乐曲，还特别收录了《宝可梦 THE ORIGIN》的部分曲目！■发行：宝可梦 ■价格：2625日元（含税）"
     scan_box:
       - 790
       - 1855
