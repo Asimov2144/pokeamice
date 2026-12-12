@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009届招聘报名结束
+title: 【工作日志】2009届招聘：感谢大家踊跃报名！
 date: '2008-09-05'
 permalink: /gamefreak-staff/entry-86/
 categories:
@@ -36,12 +36,12 @@ gf_writers:
 - ja: さとう
   zh: 佐藤
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer26-d03ced.jpg
-gf_entry_title: 【工作日志】2009届招聘报名结束
+gf_entry_title: 【工作日志】2009届招聘：感谢大家踊跃报名！
 gf_original_title: 採用：たくさんのご応募ありがとうございます！
-gf_translation_title: 【工作日志】2009届招聘报名结束
+gf_translation_title: 【工作日志】2009届招聘：感谢大家踊跃报名！
 translation_available: true
-summary: GAME FREAK记录应届毕业生招聘第二轮报名结束，感谢学生们踊跃应聘，并介绍公司正在认真进行选拔。
-translation_status: openai-machine-translated
+summary: 招聘负责人佐藤宣布 GAME FREAK 2009年度应届毕业生第二轮招聘报名截止，感谢学生们在酷暑中踊跃提交作品，并介绍开发团队正停下手头开发工作认真推进选拔。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 採用：たくさんのご応募ありがとうございます！
@@ -57,35 +57,37 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-我是招聘负责人さとう（佐藤）。
+我是负责招聘的さとう（佐藤）。
 
 2009年度应届毕业生招聘第二轮报名已于9月1日截止。<br>
 
-非常感谢各位同学踊跃报名！<br>
+非常感谢各位同学的踊跃报名！<br>
 
-报名从7月1日开始，想必也有不少人是在酷暑正盛的时候制作作品……<br>
+报名期从7月1日开始，在酷暑正盛的时节赶制应聘作品……<br>
 
-辛苦大家了！
+想必有不少同学都是这样度过的吧。<br>
 
-这就是大家投来的申请材料中的一部分。<br>
+大家辛苦了！
+
+像这样，我们收到了非常多同学的应聘申请。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/86/sato080905-0e01dfbe.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/86/sato080905-0e01dfbe.jpg" alt="たくさんの応募書類" loading="lazy"></a></figure>
 
-其实，这只是大家投来的申请材料中的一小部分。<br>
+其实，这还只是大家投来的应聘材料中的一小部分。<br>
 
 真的非常感谢！
 
-至于大家关心的选拔，目前公司内部负责招聘的工作人员，<br>
+至于大家十分关心的选拔工作，目前公司内部负责招聘的成员们，<br>
 
-一边因为应聘人数之多而喜不自胜，一边也没有停下开发工作，<br>
+一边为应聘人数之多感到幸福又应接不暇，一边停下手头的开发工作，<br>
 
-正在认真进行选拔。<br>
+正在认真细致地开展筛选哦。<br>
 
-结果还请大家再耐心等一等。
+结果还请大家再耐心等待一段时间。
 
-转眼已经9月了，也就是说，2010年度应届毕业生招聘很快就要在各处陆续开始了吧。<br>
+转眼已经9月了，也就是说，2010年度的应届生招聘很快就要在各处陆续拉开帷幕了吧。<br>
 
-当然，GAME FREAK也不例外！
+当然，GAME FREAK 也不例外！
 
 <br>
 </div>

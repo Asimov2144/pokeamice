@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2009年冬日假期记录
 gf_original_title: それぞれの冬’09！
 gf_translation_title: 【工作日志】2009年冬日假期记录
 translation_available: true
-summary: GAME FREAK 工作人员分享冬假生活：有人旅行看星星，有人滑雪聚会，也有人沉迷游戏与影视，满载轻松趣事迎接新年。
-translation_status: openai-machine-translated
+summary: 网站开发担当蟹子发起收假惯例企划，邀请十余位 GAME FREAK 员工分享2009年寒假生活，涵盖冲绳旅行、跨年火锅、自制年节菜、观星滑雪、视力矫正手术与宅家打游戏等各色趣事。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · それぞれの冬’09！
@@ -46,12 +46,19 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "ラッペン"
-    - "ジョニー"
-    - "おにいさん"
+    - "蟹子"
+    - "拉彭"
+    - "乔尼"
+    - "哥哥"
     - "榎木"
     - "森本茂树"
-    - "いわし"
+    - "沙丁鱼"
+    - "纳吉"
+    - "仙贝"
+    - "斯蒂克"
+    - "佐藤"
+    - "Hiro"
+    - "尤菲"
   organizations:
     - "Game Freak"
   events:
@@ -60,165 +67,165 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是负责网页开发的カニ子（蟹子）。<br>
+大家好，我是负责网站开发的カニ子（蟹子）。<br>
 
-假期结束后的固定企划。“大家放假期间都做了些什么？”我去问了问<br>
+又到了收假后的惯例企划。我问了问 GAME FREAK 的各位同事：<br>
 
-GAME FREAK 的各位工作人员。
+“大家放假期间都做了些什么？”
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer06-652d88b0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer06-652d88b0.jpg" alt="ラッペン" loading="lazy"></a></figure><br>
 
-我通关了大约三款 DS 推理类冒险游戏。<br>
+我通关了大概3款 DS 推理类冒险游戏。<br>
 
-多亏了这些游戏，就连日常生活中也开始思考“这里留下了指纹……”“吃下这个的话，一小时后就会消化……”<br>
+多亏了这些游戏，连日常生活中也开始琢磨起“这里沾了指纹……”“吃下这个一小时后就会消化……”<br>
 
 之类的事情了。（ラッペン（拉彭））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer09-57ddcfb7.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer09-57ddcfb7.gif" alt="ジョニー" loading="lazy"></a></figure><br>
 
-ジョニー（乔尼）在除夕举办了跨年火锅聚会。<br>
+ジョニー（乔尼）在除夕举办了跨年火锅派对。<br>
 
-把周围独居的女孩子们都叫了过来，<br>
+把身边独居的女生朋友们都叫了过来，<br>
 
-大家钻进暖桌里，一边看红白歌会一边热闹个不停（＾＾<br>
+大家钻进暖桌里，一边看红白歌会一边热闹得不行(^^)<br>
 
-红白歌会结束后，大家还聊了聊彼此的新年目标。<br>
+红白歌会结束后，大家还聊起了彼此的新年抱负。<br>
 
-因为很开心，所以正在考虑今年年底也再办一次！（ジョニー）
+因为玩得太开心了，正在考虑今年年底也再办一次！（ジョニー）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer12-70701016.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer12-70701016.jpg" alt="おにいさん" loading="lazy"></a></figure><br>
 
-我在冲绳享受了一把南国风情？。<br>
+我在冲绳好好体验了一把南国风情。<br>
 
-果然即使是冬天也很暖和，白天只要站着不动，就会热得微微出汗。<br>
+果然冬天也很暖和，白天只要站着不动，就会热得微微渗出汗来。<br>
 
-从时节来说是淡季，所以确实没有人在游泳，<br>
+按季节算现在是淡季，确实没有人在海里游泳，<br>
 
-不过海很漂亮，海滩上还是零零散散有些游客。<br>
+不过大海十分澄澈，海滩上还是零零散散有些游客。<br>
 
-最后一天去了我一直很想去的“冲绳美丽海水族馆”，<br>
+最后一天去了我一直心心念念的“美丽海水族馆”，<br>
 
-被鲸鲨那惊人的体型彻底震撼后回来了！！（真的超大哦）<br>
+被鲸鲨那惊人的块头彻底震撼后才心满意足地回来了！！（真的超大哦）<br>
 
 （おにいさん（哥哥））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/139/writer02-228248e6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/139/writer02-228248e6.jpg" alt="エノキ" loading="lazy"></a></figure><br>
 
-回老家后发现家里养了一只小狗，<br>
+回老家一看，家里新养了一只小狗，<br>
 
-它一看到我就像发现了什么有趣的玩伴似的，飞扑了过来。<br>
+它像是发现“来了一个看起来很好玩的玩伴啦——”似的朝我猛扑过来。<br>
 
-因为我穿的是带绒球、又长又大的针织毛衣，<br>
+因为我正穿着一件带毛球的长款针织毛衣，<br>
 
-结果全身都被它当成狗狗玩具了。（エノキ（榎木））
+结果整个人都被它当成狗狗玩具玩了个够。（エノキ（榎木））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/106/writer10_05-a7943436.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/106/writer10_05-a7943436.gif" alt="もりもと" loading="lazy"></a></figure><br>
 
-看足球赛、初诣、逛打折活动，还有新年聚会。<br>
+看了足球赛、去神社新年参拜、逛了打折季，还参加了新年聚会。<br>
 
-除此之外，我还做了年节菜。<br>
+除此之外，我还自己做了年节菜。<br>
 
 用紫薯做出了紫色的栗金团哦！（もりもと（森本））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/106/writer27-4319e928.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/106/writer27-4319e928.jpg" alt="いわし" loading="lazy"></a></figure><br>
 
-寒假期间身体一直不太好，基本上就是回老家后整天窝在家里，<br>
+寒假期间一直有些生病，基本上回了老家后就整天窝在家里，<br>
 
-不过我想着“只有元旦的日出，无论如何也想去看看！”于是和同样回老家的朋友们一起，<br>
+但我想着“新年的第一缕日出无论如何都想去看一次！”于是约上同样回老家的朋友们，<br>
 
-爬上了位于高处的灯塔！当天阴着天，太阳迟迟不肯露面，<br>
+一起登上了高处的灯塔！当天云层很厚，太阳迟迟不肯露脸，<br>
 
-我们就玩了三十分钟的山手线游戏来打发时间。虽然早已过了日出时间，<br>
+我们玩了30分钟山手线游戏打发时间。虽然早已过了日出时刻，<br>
 
-太阳却仿佛要补偿我们似的，展现出了满分般耀眼的光芒。<br>
+太阳却仿佛要补偿我们似的，绽放出满分般耀眼的光芒。<br>
 
-我不禁感叹，光是因为在1月1日去看，竟然就能显得这么特别啊。（いわし（沙丁鱼））
+我由衷感叹，仅仅是因为在1月1日去看，竟会显得如此特别啊。（いわし（沙丁鱼））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer05-470ddfd9.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer05-470ddfd9.gif" alt="なぎー" loading="lazy"></a></figure><br>
 
-年末年初回了老家，没出门就这么过了。<br>
+年末年初回了老家，足不出户地度过了整个假期。<br>
 
-借了一大堆 DVD，然后一直循环下面这套流程。<br>
+租了一大堆 DVD，然后一直陷入下面这套无限循环：<br>
 
-“玩 DS 的同时学习编程→玩 DS 的同时看 DVD→玩 DS 的同时学习编程……”<br>
+“一边玩 DS 一边学编程→一边玩 DS 一边看 DVD→一边玩 DS 一边学编程……”<br>
 
-我觉得 DS、编程和 DVD 大概一样都没真正记进脑子里。<br>
+结果大概 DS、编程和 DVD 一样都没真正记进脑子里。<br>
 
-大家可不能变成这样的成年人哦！(なぎー（纳吉））
+大家可千万别变成这样的大人哦！（なぎー（纳吉））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer17-c505828e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer17-c505828e.jpg" alt="おせんべい" loading="lazy"></a></figure><br>
 
-寒假里，我挑战了去年也做过的、连续两天一直滑雪的活动。<br>
+今年寒假，我再次发起了去年也做过的“连续两天不停滑雪”挑战。<br>
 
-今年也成功连续两天一直滑雪。<br>
+今年也成功坚持连滑了两天。<br>
 
-不过今年却得了一种右脚发麻的神秘病。（仙贝）
+不过今年却染上了一种右脚发麻的神秘怪病。（仙贝）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/139/writer11-3220fb34.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/139/writer11-3220fb34.jpg" alt="スティック" loading="lazy"></a></figure><br>
 
-我一直待在老家。<br>
+我整个假期都回了老家。<br>
 
-给父母买了一个数码相框，用数码相机把积攒下来的照片<br>
+给父母买了一个数码相框，把数码相机里<br>
 
-放了进去，结果父母盯着显示屏看了两个小时，<br>
+积攒下来的照片拷进去放着，结果父母盯着屏幕看了整整两个小时，<br>
 
-一动也不动。看来我送了份不错的礼物！<br>
+一动也不动。这礼物送得真值！<br>
 
-后来还很有乡土气息地让亲戚们在新年见了个面，<br>
+此外，亲戚们还颇有乡土气息地聚在一起过了个新年，<br>
 
-奶奶今年90岁！曾孙有15个！<br>
+奶奶今年已经90岁了！曾孙足足有15个！<br>
 
-这是一个让我感受到血脉绵延传承的新年。（スティック（斯蒂克））
+这个新年让我真切感受到血脉正在绵延传承下去。（スティック（斯蒂克））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer26-d03ced8c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer26-d03ced8c.jpg" alt="さとう" loading="lazy"></a></figure><br>
 
-我鼓起勇气挑战了视力矫正手术！<br>
+我鼓起勇气尝试了视力矫正手术！<br>
 
-……好可怕。不过，现在看得特别清楚。<br>
+……过程挺吓人的。不过现在看得特别清楚。<br>
 
-还稍微有点不习惯不戴眼镜、不戴隐形眼镜的生活。（さとう（佐藤））
+不用戴眼镜也不用戴隐形眼镜的生活，现在还有点不太习惯。（さとう（佐藤））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/139/writer20-07b3a539.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/139/writer20-07b3a539.jpg" alt="ヒロ" loading="lazy"></a></figure><br>
 
-好久没用了，我从壁橱里把天文望远镜拖了出来，<br>
+久违地从壁橱里翻出了天文望远镜，<br>
 
-看了看星星！<br>
+看了星星！<br>
 
-在寒冷的夜里观赏月亮和猎户座，<br>
+在寒冷的冬夜里眺望月亮和猎户座，<br>
 
-还真是别有一番情趣？。（博）
+还真是别有一番韵味。（Hiro）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/136/writer07-58822b65.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/136/writer07-58822b65.gif" alt="ユッフィー" loading="lazy"></a></figure><br>
 
-趁着折扣开始，我在奥特莱斯购物中心买了这买了那，回去时又去了游戏中心。<br>
+趁着奥特莱斯购物中心开启大减价，我买了一大堆东西，回程又顺路去了游戏厅。<br>
 
-一头扎进奖牌游戏里玩了三个小时，<br>
+一头扎进代币游戏玩了整整三个小时，<br>
 
-虽然奖牌储蓄增加了，<br>
+虽然存起来的代币增加了，却错过了末班电车，最后只好打车回家，<br>
 
-却错过了末班电车，最后只好坐出租车回家，<br>
+手里的真金白银反倒哗哗地流走了。<br>
 
-实际花掉的钱反而越来越少了。<br>
+第二天我本打算去附近的不动尊寺领取消灾护身符，<br>
 
-第二天我本来要去附近的不动尊领取消灾护身符，<br>
+半路上却又按捺不住想去逛打折商场，于是只交了香火钱就提前离开了。<br>
 
-途中却又突然想去逛折扣活动，于是只付了钱就离开了。<br>
+护身符到现在都还没去领。<br>
 
-护身符到现在还没去取。<br>
+我的新年究竟什么时候才会到来呢？（ユッフィー（尤菲））
 
-我的新年到底什么时候才会到来呢？（ユッフィー（尤菲））
+至于カニ子嘛，大概每天都要睡上16个小时。<br>
 
-カニ子的话，大概每天睡了16个小时。<br>
+另外还一直在追一部流落荒岛题材的海外剧第三季，<br>
 
-另外还一直看一部讲述漂流到无人岛的海外剧第三季，<br>
+一边看一边琢磨着“要是我自己流落无人岛了该怎么办”之类的事。
 
-想着要是自己漂流到无人岛了该怎么办之类的事情。
+寒假最后一天，我还想着“要是假期能一直持续下去该多好！”<br>
 
-寒假最后一天，我还想着要是能一直放假就好了！<br>
+甚至冒出“干脆流落到无人岛算了！”之类的念头。<br>
 
-甚至想过干脆漂流到无人岛去算了！不过开始工作、出门以后，发现公司还真是开心啊……！能有这种感觉真是太好了。<br>
+不过开工后走出家门，还是觉得“上班真开心啊……！”能有这种感觉真是太好了。<br>
 
-觉也睡够了，今年也要加油！
+觉也补够了，今年也要继续加油！
 
 <br>
 </div>

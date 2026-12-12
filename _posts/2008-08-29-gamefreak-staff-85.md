@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年夏日卡牌大会
+title: 【工作日志】2008年宝可梦卡牌游戏大会：八月之阵
 date: '2008-08-29'
 permalink: /gamefreak-staff/entry-85/
 categories:
@@ -35,12 +35,12 @@ gf_writers:
 - ja: なぎー
   zh: 纳吉
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer05-470ddf.gif
-gf_entry_title: 【工作日志】2008年夏日卡牌大会
+gf_entry_title: 【工作日志】2008年宝可梦卡牌游戏大会：八月之阵
 gf_original_title: ポケモンカードゲーム大会 葉月の陣！
-gf_translation_title: 【工作日志】2008年夏日卡牌大会
+gf_translation_title: 【工作日志】2008年宝可梦卡牌游戏大会：八月之阵
 translation_available: true
-summary: 白金版工作告一段落后，GAME FREAK员工重启卡牌对战，分享牌组思路与赛场实况。
-translation_status: openai-machine-translated
+summary: 《宝可梦 白金》开发工作告一段落后，GAME FREAK 员工重启社内宝可梦卡牌游戏大会，纳吉记录赛场盛况与冠军特拉什的巨钳螳螂牌组思路。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ポケモンカードゲーム大会 葉月の陣！
@@ -65,67 +65,67 @@ entities:
 <div data-gf-language-panel="zh-CN">
 大家好！<br>
 
-好久不见，我是 なぎー（纳吉）。
+好久不见，我是なぎー（纳吉）。
 
 前几天，公司内部举办了宝可梦卡牌游戏大会，<br>
 
-下面就来为大家介绍一下当时的情况。<br>
+下面就来为大家报道当时的盛况。<br>
 
-在 GAME FREAK，正如[之前 マー（小玛） 写过的那样](http://www.gamefreak.co.jp/blog/staff/?p=38)，<br>
+在 GAME FREAK，正如[之前マー（小玛）写过的那样](http://www.gamefreak.co.jp/blog/staff/?p=38)，<br>
 
 大家会在工作结束后自发举办宝可梦卡牌游戏大会。<br>
 
-忙的时候会暂时不举办大会，<br>
+工作忙碌的时候，大家会自觉停办一阵子，<br>
 
-不过白金的工作告一段落了，所以这是久违的大会！
+如今《宝可梦 白金》的工作告一段落，终于迎来了久违的大会！
 
-最近宝可梦卡牌游戏的最新扩展包“破空的激斗”也发售了，<br>
+再加上最近宝可梦卡牌游戏的最新扩展包“破空的激斗”刚刚发售，<br>
 
-大家似乎都想试试各种牌组，早就等不及要开战了。
+大家都想试试各种新牌组，早就迫不及待地盼着开战了。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/85/nagi080829_01-27849ae3.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/85/nagi080829_01-27849ae3.jpg" alt="次はどの手でいこうかな？" loading="lazy"></a></figure>
 
-对战时，大家都神情认真地进行游戏。
+对战期间，大家都神情专注地投入其中。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/85/nagi080829_02-5fff3342.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/85/nagi080829_02-5fff3342.jpg" alt="みんな真剣！" loading="lazy"></a></figure>
 
-这次草、超、水牌组很流行。<br>
+本次大会中，草、超、水属性的牌组十分流行。<br>
 
-宝可梦卡牌游戏和宝可梦游戏一样，<br>
+宝可梦卡牌游戏和《宝可梦》电子游戏一样，<br>
 
-有火、水、草等属性，也存在相克关系。<br>
+都有火、水、草等属性，并存在属性相克。<br>
 
-所以在宝可梦卡牌游戏中，属性相性好也更容易获胜。
+因此，在宝可梦卡牌游戏中，属性占优时也更容易取胜。
 
-常被使用的宝可梦有，<br>
+本次出场率较高的宝可梦有：<br>
 
-夺冠的巨钳螳螂、暴鲤龙、黑夜魔灵、雷吉奇卡斯等。<br>
+夺得冠军的巨钳螳螂，以及暴鲤龙、黑夜魔灵、雷吉奇卡斯等。<br>
 
-果然来自“破空的激斗”的宝可梦比较多！<br>
+果然还是出自“破空的激斗”的宝可梦居多！<br>
 
-宝可梦卡牌游戏有趣的地方，<br>
+宝可梦卡牌游戏的魅力，<br>
 
-就在于可以围绕宝可梦的组合等方面制定各种策略来战斗。
+就在于能通过宝可梦的搭配构思出千变万化的策略来一决胜负。
 
-下面是冠军 トラッシュ（特拉什） 对自己牌组的评论。
+下面是冠军トラッシュ（特拉什）对自己牌组的感想。
 
-这副冠军牌组的理念是，<br>
+这副冠军牌组的构筑理念是：<br>
 
-节省能量，同时持续维持还算可观的输出。<br>
+低能量消耗，同时持续保持可观的输出。<br>
 
-我看中了这次推出的巨钳螳螂，于是围绕它构筑了牌组。<br>
+我看中了这次新推出的巨钳螳螂，便围绕它构筑了牌组。<br>
 
-结果变成了一副非常怕火的牌组，要是对手用的是火牌组，我就惨败了！<br>
+不过结果变成了一副极怕火属性的牌组，要是对手用的是火系牌组，我肯定惨败！<br>
 
-这次也很幸运呢。<br>
+这次也多亏了运气不错呢。<br>
 
-谢谢大家。
+非常感谢大家。
 
-我两回合就被这副牌打倒了。<br>
+我就被这副牌组在两个回合里干掉了。<br>
 
-呜，好不甘心！！<br>
+唔，好不甘心！！<br>
 
-下次大会，我一定要争取夺冠，到时候来向大家报告这个结果——我是这么想的。
+下次大会，我一定要争取拿下冠军，到时候向大家报喜！
 
 <br>
 </div>

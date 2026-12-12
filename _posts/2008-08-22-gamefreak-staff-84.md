@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2008年各自的夏日时光
 gf_original_title: それぞれの夏
 gf_translation_title: 【工作日志】2008年各自的夏日时光
 translation_available: true
-summary: GAME FREAK员工分享盂兰盆假期见闻，有人返乡、露营、追宝可梦，也有人宅家打游戏。
-translation_status: openai-machine-translated
+summary: 蟹子收集了佐藤、迪亚、小玛、埃尔卡茨、艺能、尤菲、纳吉、马修等 GAME FREAK 员工的盂兰盆假期见闻，从返乡、体验海上皮划艇、打卡宝可梦活动到居家打游戏和人偶定制，记录大家各具特色的夏日时光。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · それぞれの夏
@@ -46,28 +46,19 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
+    - "蟹子"
     - "佐藤"
-    - "ディア"
-    - "っゃっゃ"
+    - "迪亚"
+    - "Tsuyatsuya"
     - "小玛"
     - "埃尔卡茨"
-    - "げいのう"
+    - "艺能"
+    - "Hiro"
     - "尤菲"
     - "纳吉"
     - "马修"
-    - "浩先生"
-    - "蟹子"
-  works:
-    - "宝可梦 红·绿"
-    - "宝可梦 金·银"
-    - "宝可梦 红宝石·蓝宝石"
-    - "宝可梦 火红·叶绿"
-    - "宝可梦 绿宝石"
-    - "宝可梦 水晶版"
   organizations:
     - "Game Freak"
-    - "任天堂"
-    - "Creatures"
     - "宝可梦中心名古屋"
     - "7-Eleven"
     - "名铁"
@@ -75,8 +66,6 @@ entities:
     - "宝可梦嘉年华"
     - "宝可梦之夏"
     - "集章拉力赛"
-    - "夏令营"
-    - "独立摔角"
     - "奥运会"
 
 ---
@@ -84,17 +73,17 @@ entities:
 <div data-gf-language-panel="zh-CN">
 我是负责网站的カニ子（蟹子）。上周大家一起放了盂兰盆假期！<br>
 
-我照例问了问 GAME FREAK 的大家：“都去哪儿了？做了些什么？”
+按照惯例，我向 GAME FREAK 的大家打听了：“都去哪儿玩了？做了些什么？”
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer26-d03ced8c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer26-d03ced8c.jpg" alt="さとう" loading="lazy"></a></figure><br>
 
 回了趟老家，悠闲地度过了假期。<br>
 
-每天和表兄弟家的孩子们一起玩游戏、看星星、放烟花……<br>
+每天和堂表亲家的孩子们一起打游戏、看星星、放烟花……<br>
 
-虽然特别开心，可也因此被蚊子咬了好多口，真有点难受。<br>
+虽然玩得特别开心，但也因此被蚊子叮了好多包，真有点难受。<br>
 
-乡下的蚊子真厉害。<br>
+乡下的蚊子可真厉害。<br>
 
 （さとう（佐藤））
 
@@ -104,33 +93,33 @@ entities:
 
 所以呢，<br>
 
-从宝可梦嘉年华开始，看了电影，<br>
+从宝可梦嘉年华开始，又去看了电影，<br>
 
-还趁着回老家的机会，去了刚搬完家的宝可梦中心名古屋。<br>
+还趁着回老家，去了刚搬完新址的宝可梦中心名古屋。<br>
 
-还看到了宝可梦主题的东京单轨电车和 μ-SKY 号，<br>
+还看到了宝可梦主题涂装的东京单轨电车和 μ-SKY 号，<br>
 
-集章拉力赛也一路跑到了 7-Eleven、名铁，甚至高速公路，<br>
+集章拉力赛更是一路跑遍了 7-Eleven、名铁，甚至高速公路服务区，<br>
 
 简直整个夏天都被“宝可梦之夏”填满了！<br>
 
-（ディア）
+（迪亚）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/139/writer19-9899debf.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/139/writer19-9899debf.jpg" alt="っゃっゃ" loading="lazy"></a></figure><br>
 
-我把那个一直——没打扫过的房间打扫了一遍，<br>
+我把那个一直——没收拾过的房间打扫了一遍，<br>
 
-结果被灰尘给害惨了，鼻水和眼睛发痒一直——<br>
+结果被灰尘害惨了，鼻涕和眼睛发痒一直——<br>
 
-停不下来，还刷新了鼻水奥运会纪录！救命啊。<br>
+停不下来，甚至刷新了流鼻涕的奥运会纪录！救命啊。<br>
 
-（っゃっゃ）
+（Tsuyatsuya）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/84/writer08-28e2d3c0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/84/writer08-28e2d3c0.jpg" alt="マー" loading="lazy"></a></figure><br>
 
-去体验了一次海上皮划艇。<br>
+去体验了海上皮划艇。<br>
 
-靠人力在一望无际的大海上前进，感觉特别浪漫！<br>
+靠人力在辽阔无垠的大海上前行的感觉，真是太浪漫了！<br>
 
 （マー（小玛））
 
@@ -138,33 +127,33 @@ entities:
 
 满怀乡土之爱的えるかつ（埃尔卡茨）回了趟石川县老家。<br>
 
-开车游览了能登、七尾和金泽，吃饭则把欠缺的海鲜一次补足！<br>
+开车自驾游览了能登、七尾和金泽，三餐把平时欠缺的海鲜补了个够！<br>
 
-果然还是家乡的水产最好吃。<br>
+果然还是家乡的海鲜最美味。<br>
 
-从老家走路三分钟的地方就有涌出的泉水，真让我吓了一跳。<br>
+离老家步行三分钟的地方居然有涌泉，真让我吃了一惊。<br>
 
-听说水质检测也合格了，于是每天都喝着冰凉又美味的山泉水度过假期哦——！<br>
+听说水质检测也合格了，于是整个假期每天都喝着冰凉甘甜的山泉水度过哦——！<br>
 
 （えるかつ）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/84/writer13-af63cbbc.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/84/writer13-af63cbbc.jpg" alt="げいのう" loading="lazy"></a></figure><br>
 
-和浩先生一家去了栃木的山里参加夏令营，<br>
+和 Hiro 先生一家去了栃木的山里露营，<br>
 
-第一次挑战制作熏制食品。<br>
+初次挑战了自制熏制食品。<br>
 
-肉当然不错，没想到鱼糕熏起来也特别好吃，真让我吃了一惊。<br>
+熏肉固然不错，没想到鱼糕（半片）熏出来竟然意外地好吃，真让我大吃一惊。<br>
 
-（げいのう）
+（艺能）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/136/writer07-58822b65.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/136/writer07-58822b65.gif" alt="ユッフィー" loading="lazy"></a></figure><br>
 
-去看了独立摔角。<br>
+去看了独立职业摔角比赛。<br>
 
-比赛开始前那里还是啤酒花园，摔角手们亲自做菜来卖。<br>
+开赛前场地办成了露天啤酒花园，摔角手们亲自下厨卖料理。<br>
 
-不出所料，咸得厉害。<br>
+果不其然，咸得厉害。<br>
 
 另外，我家的仓鼠又生小宝宝了。<br>
 
@@ -172,43 +161,43 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer05-470ddfd9.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer05-470ddfd9.gif" alt="なぎー" loading="lazy"></a></figure><br>
 
-赶上奥运会期间，买了一台新的电视机。<br>
+赶在奥运会期间，新买了一台电视机。<br>
 
-所以暑假后半段一直窝在家里玩游戏。<br>
+所以暑假后半段一直窝在家里狂打游戏。<br>
 
-你问我有没有看奥运会？不记得了。<br>
+你问我奥运会看了没有？对此毫无印象。<br>
 
 （なぎー（纳吉））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer23-a55742a4.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer23-a55742a4.gif" alt="マシュー" loading="lazy"></a></figure><br>
 
-一直很想尝试的“※人偶定制”，这次终于做了。<br>
+我做了早就一直想尝试的“※人偶定制”。<br>
 
-（※就是按照自己的喜好改变头发、眼睛的颜色以及表情等。）<br>
+（※就是把头发、眼睛的颜色以及表情等改成自己喜欢的样子。）<br>
 
-时隔许久又痛痛快快地做了手工，特别开心！<br>
+久违地痛痛快快做了一回手工，真是太开心了！<br>
 
-至于定制结果嘛……距离完成似乎还早得很呢；<br>
+要问定制成果如何嘛……离完工似乎还遥遥无期呢；<br>
 
 （マシュー（马修））
 
-虽然有很多人回了老家，<br>
+虽然回老家的人挺多，<br>
 
-但也有几个人为了避开拥挤，干脆窝在家里。<br>
+但也有不少人为避开人潮而选择宅在家里。<br>
 
-カニ子也有点中暑，没什么精神，<br>
+カニ子也有点苦夏，没什么精神，<br>
 
-这个夏天基本只去了漫画咖啡店之类的地方。<br>
+这个夏天基本就只去过漫画咖啡馆之类的地方。<br>
 
-能待在凉快的地方一直看漫画，简直棒极了。
+能在凉快的地方一直看漫画，简直太棒了。
 
-因为暑假里几乎什么都没做，<br>
+因为暑假里几乎什么也没干，<br>
 
-我甚至觉得自己来公司上过班这件事，会不会只是幻觉……<br>
+我甚至琢磨着自己去公司上班这件事该不会是场幻觉吧……<br>
 
-结果星期一照常到来，既放心了，又有点失落。<br>
+结果星期一照常到来，心里既踏实了点，又有点失落。<br>
 
-不过，假期结束后能看到大家精神满满的脸，真是太好了！
+不过，收假后能看到大家神采奕奕的脸庞，真是太好了！
 
 <br>
 </div>

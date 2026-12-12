@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年秋季果园采摘
+title: 【工作日志】秋季活动：果园采梨与采葡萄
 date: '2008-10-17'
 permalink: /gamefreak-staff/entry-92/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: スティック
   zh: 斯蒂克
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer11-3220fb.jpg
-gf_entry_title: 【工作日志】2008年秋季果园采摘
+gf_entry_title: 【工作日志】秋季活动：果园采梨与采葡萄
 gf_original_title: 秋のイベント なし・ぶどう狩り
-gf_translation_title: 【工作日志】2008年秋季果园采摘
+gf_translation_title: 【工作日志】秋季活动：果园采梨与采葡萄
 translation_available: true
-summary: GAME FREAK员工参加葡萄和梨采摘，在果园享受收获之秋，也分享了现场的轻松趣事。
-translation_status: openai-machine-translated
+summary: 斯蒂克记录 GAME FREAK 活动委员会筹办的秋季果园采摘活动，分享大家畅吃葡萄与梨以及把梨带回家冰镇品尝的趣事。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 秋のイベント なし・ぶどう狩り
@@ -47,7 +47,7 @@ source:
 entities:
   people:
     - "斯蒂克"
-    - "ジョニー"
+    - "乔尼"
   organizations:
     - "Game Freak"
 
@@ -56,21 +56,21 @@ entities:
 <div data-gf-language-panel="zh-CN">
 我是スティック（斯蒂克）。
 
-“收获的秋天！”“吃东西的秋天！”对吧。
+“收获之秋！”“美食之秋！”对吧。
 
-GAME FREAK里有负责筹办公司内部活动的工作人员，叫作“活动委员会”。<br>
+GAME FREAK 里有负责筹办公司内部活动的“活动委员会”员工。<br>
 
 去年，ジョニー（乔尼）写过[关于秋季活动的文章](/gamefreak-staff/entry-39/)。
 
-今年的活动是葡萄、梨采摘！<br>
+今年的活动是采葡萄和采梨！<br>
 
-GAME FREAK在可以尽情吃水果的果园里，感受了一番收获的秋天。
+GAME FREAK 一行人来到水果畅吃的果园，切身感受了一番收获之秋。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/92/stick081017_01-1471dd49.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/92/stick081017_01-1471dd49.jpg" alt="ぶどう狩り" loading="lazy"></a></figure><br>
 
-大家都在努力观察纸袋里的葡萄。<br>
+正聚精会神往纸袋里打量葡萄的人们。<br>
 
-听说表面颜色越深，就越甜。
+果园的人告诉我们，果皮颜色越深就越甜。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/92/stick081017_02-415eab36.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/92/stick081017_02-415eab36.jpg" alt="とんぼ" loading="lazy"></a></figure><br>
 
@@ -78,7 +78,7 @@ GAME FREAK在可以尽情吃水果的果园里，感受了一番收获的秋天�
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/92/stick081017_03-3470e21e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/92/stick081017_03-3470e21e.jpg" alt="なし狩り" loading="lazy"></a></figure><br>
 
-居然只要抬起来就能摘下来，梨还真脆弱啊。
+居然轻轻往上托就能摘下来，梨子还真脆弱啊。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/92/stick081017_04-bdef7971.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/92/stick081017_04-bdef7971.jpg" alt="食べ中" loading="lazy"></a></figure><br>
 
@@ -88,13 +88,13 @@ GAME FREAK在可以尽情吃水果的果园里，感受了一番收获的秋天�
 
 我相信你是甜的哦。
 
-我从果园把梨带回了家，<br>
+我从果园带了些梨回家，<br>
 
-冰镇之后吃的梨又特别好吃，<br>
+放冰箱冰镇后再吃，味道更是美味极了，<br>
 
-冰箱万岁！不对不对，梨万岁！<br>
+忍不住感叹“冰箱万岁！不对不对，梨万岁！”，<br>
 
-喜欢梨的スティック感到非常满足。
+爱吃梨的スティック感到心满意足。
 
 活动委员会的各位工作人员，<br>
 

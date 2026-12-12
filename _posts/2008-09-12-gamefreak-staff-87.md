@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】宝可梦白金版明日发售
+title: 【工作日志】《宝可梦 白金》明日发售！
 date: '2008-09-12'
 permalink: /gamefreak-staff/entry-87/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: かわちまる
   zh: かわちまる
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer28-4ea1b9.jpg
-gf_entry_title: 【工作日志】宝可梦白金版明日发售
+gf_entry_title: 【工作日志】《宝可梦 白金》明日发售！
 gf_original_title: ポケットモンスター プラチナ明日発売です！
-gf_translation_title: 【工作日志】宝可梦白金版明日发售
+gf_translation_title: 【工作日志】《宝可梦 白金》明日发售！
 translation_available: true
-summary: 导演记录《宝可梦白金版》上市前夜，向初次游玩、重拾游戏以及一路支持宝可梦的玩家发出邀请。
-translation_status: openai-machine-translated
+summary: 《宝可梦 白金》总监川内丸武史在发售前夜发文，向首次接触宝可梦、久违回归以及一路相伴的广大玩家发出游玩邀请。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ポケットモンスター プラチナ明日発売です！
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=87
   source_type: official_blog_wayback
 entities:
+  people:
+    - "川内丸武史"
   works:
     - "宝可梦 白金"
   organizations:
@@ -53,33 +55,33 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好。<br>
+大家好。<br>
 
-我是《宝可梦 白金》的导演かわちまる。
+我是《宝可梦 白金》的总监川内丸。
 
-终于要到了！<br>
+终于到了这一刻！<br>
 
 明天，9月13日（周六）！<br>
 
-《宝可梦 白金》就要发售了！！
+《宝可梦 白金》就要正式发售了！！
 
 第一次玩宝可梦的人<br>
 
 隔了很久再次玩宝可梦的人<br>
 
-以及一直以来都在玩宝可梦的人
+一直以来都陪伴着宝可梦游玩至今的人
 
-为了让各种各样的人都能<br>
+为了让形形色色的玩家<br>
 
-开心地享受这款游戏<br>
+都能开开心心地畅玩本作，<br>
 
-我们倾注心力完成了它，也是一部很有自信的作品。
+这是我们倾注心血打造出的自信之作。
 
-大家一定要来玩哦！
+各位，请一定来玩哦！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/87/kawa080912-f2ab94ce.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/87/kawa080912-f2ab94ce.jpg" alt="お祝いで頂いたアレンジメント" loading="lazy"></a></figure><br>
 
-庆祝时收到的花艺作品
+作为贺礼收到的祝贺插花
 
 <br>
 </div>

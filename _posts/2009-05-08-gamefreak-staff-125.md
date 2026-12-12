@@ -35,8 +35,8 @@ gf_entry_title: 【工作日志】2009年动物园观察记
 gf_original_title: 動物園で発見！
 gf_translation_title: 【工作日志】2009年动物园观察记
 translation_available: true
-summary: 几位平面设计师走进动物园，观察动物与植物，记录图鉴和网络图片无法传达的真实发现。
-translation_status: openai-machine-translated
+summary: 美术设计师马修与几位同事一同走进动物园写生观察，记录斑马毛色、鹿角重量与桉树叶香气等图鉴和网络图片难以传达的真实发现。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 動物園で発見！
@@ -44,49 +44,53 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=125
   source_type: official_blog_wayback
 entities:
+  people:
+    - "马修"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-staff博客的各位读者，大家好。<br>
+各位阅读员工博客的读者朋友，大家好。<br>
 
-我是平面设计师マシュー（马修）。
+我是美术设计师マシュー（马修）。
 
-上周，为了通过亲自观察动物，发现许多图鉴和网络图片无法让人感受到的东西，<br>
+上周，抱着“通过实地观察动物，<br>
 
-几位平面设计师一起去了动物园。
+收获许多图鉴和网络图片上体会不到的发现！”的想法，<br>
+
+我们几位美术设计师结伴去了趟动物园。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/125/ms090508-69b451d4.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/125/ms090508-69b451d4.jpg" alt="デッサン中" loading="lazy"></a></figure>
 
 长颈鹿、斑马、大象等等，<br>
 
-这些动物我们虽然都知道，但一旦出现在眼前，还是有许多全新的发现。
+虽然都是我们耳熟能详的动物，可真正站到它们眼前，依然有许多全新的发现。
 
-比如，我原以为斑马的条纹是黑色的毛，<br>
+比如，我一直以为斑马的条纹是黑色的毛，<br>
 
-可观察之后才发现，原来是深棕色的毛。<br>
+仔细观察后才发现原来是深棕色的毛。<br>
 
-拿起园内摆放的鹿角时，<br>
+拿起园内陈列的鹿角时，<br>
 
-发现它比从画或照片中感受到的印象重得多，不禁大吃一惊……<br>
+发现它与画作或照片给人的印象截然不同，沉甸甸的让人吃了一惊……<br>
 
-拿起桉树的叶子折断时，<br>
+又比如拿过一片桉树叶轻轻折断，<br>
 
-闻到一股非常清爽的香味，让人陶醉……
+扑鼻而来的清爽香气令人陶醉……
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/125/ms090508_02-d6273ff0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/125/ms090508_02-d6273ff0.jpg" alt="キリン" loading="lazy"></a></figure>
 
 诸如此类，<br>
 
-亲眼看过、亲手摸过的动物和植物，和在图鉴或网络图片上看到的相比，<br>
+亲眼所见、亲手触摸的动植物，与在图鉴或网络图片上看到的相比，<br>
 
-给人的印象完全不同，也带来了许多发现。
+给人的印象截然不同，带来了许许多多的发现。
 
-如果能在今后描绘动物和自然时活用这次的发现就好了——<br>
+希望今后描绘动物与自然时，能把这次的发现好好运用进去——<br>
 
-这是让我获益匪浅的一天！
+这真是让我获益匪浅的一天！
 
 <br>
 </div>

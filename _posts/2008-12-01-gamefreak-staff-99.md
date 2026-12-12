@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年宝可梦白金对战大会
+title: 【工作日志】2008年《宝可梦 白金》对战大会
 date: '2008-12-01'
 permalink: /gamefreak-staff/entry-99/
 categories:
@@ -35,12 +35,12 @@ gf_writers:
 - ja: いわし
   zh: 沙丁鱼
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer27-4319e9.jpg
-gf_entry_title: 【工作日志】2008年宝可梦白金对战大会
+gf_entry_title: 【工作日志】2008年《宝可梦 白金》对战大会
 gf_original_title: ポケモンプラチナバトル大会開催
-gf_translation_title: 【工作日志】2008年宝可梦白金对战大会
+gf_translation_title: 【工作日志】2008年《宝可梦 白金》对战大会
 translation_available: true
-summary: GAME FREAK员工记录宝可梦白金发售纪念对战大会，分享社内训练家激战、分组赛制与决胜淘汰赛前的现场实况。
-translation_status: openai-machine-translated
+summary: 策划沙丁鱼记录 GAME FREAK 为纪念《宝可梦 白金》发售举办的社内对战大会，介绍双打赛制、26名员工参与的小组循环赛，以及自己止步预赛后对决胜淘汰赛的期待。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ポケモンプラチナバトル大会開催
@@ -49,10 +49,10 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "いわし"
+    - "沙丁鱼"
     - "森本茂树"
     - "蟹子"
-    - "カビ"
+    - "卡比"
   works:
     - "宝可梦 白金"
   organizations:
@@ -64,59 +64,63 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好。<br>
+大家好。<br>
 
-我是策划人员いわし（沙丁鱼）。
+我是策划いわし（沙丁鱼）。
 
-突然想问问大家，玩宝可梦时，什么时候最投入呢？<br>
+突然想问问大家，玩宝可梦时，哪个环节最让大家热血沸腾呢？<br>
 
 是收集图鉴的时候？<br>
 
 是参加华丽大赛的时候？<br>
 
-还是随着剧情发展的时候？<br>
+抑或是推进剧情的时候？<br>
 
-比如把盒子塞满皮皮和溶食兽？？<br>
+还是把盒子塞满皮皮和溶食兽？？<br>
 
-宝可梦有各种各样的玩法，不过我肯定选对战！
+宝可梦有许许多多的玩法，不过いわし肯定选对战！
 
-宝可梦对战从明年开始将举办世界大会，现在各国也正在世界各地举行预选赛，<br>
+宝可梦对战将从明年起举办世界大会，目前日本各地乃至世界各地<br>
 
-选出各国代表呢！
+也正在举行选拔各国代表的预选赛呢！
 
-其实，GAME FREAK公司内部也举办了宝可梦白金发售纪念对战大会！<br>
+其实，GAME FREAK 社内也以纪念《宝可梦 白金》发售为名，<br>
 
-之前的[カニ子（蟹子）的日记](http://www.gamefreak.co.jp/blog/staff/?p=95)里也提到过吧。
+举办了一场对战大会！<br>
+
+之前的[カニ子（蟹子）的日记](http://www.gamefreak.co.jp/blog/staff/?p=95)里也提到过呢。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/99/iwa081201_01-daead84b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/99/iwa081201_01-daead84b.jpg" alt="みんな対戦中" loading="lazy"></a></figure>
 
-过去每次推出新作时，GAME FREAK也都会在公司内部举办对战大会。<br>
+过去每逢推出新作，GAME FREAK 也都会在社内<br>
 
-这次遵循世界大会的官方规则，采用双打对战！<br>
+举办对战大会。<br>
 
-这需要和单打风格迥异的宝可梦培养方式与战术呢～。
+这次则遵循世界大会的官方规则，采用双打对战！<br>
+
+这需要和单打截然不同的宝可梦培育方式与战术呢。
 
 ↓世界大会及官方规则的相关信息请看这里↓<br>
 
 [http://www.pokemon.co.jp/special/wcs0809/](https://web.archive.org/web/20080918092534/http://www.pokemon.co.jp/special/wcs0809/)
 
-对我来说，最值得关注的果然还是：面对那位曾让无数猛将挑战、<br>
+对いわし来说，最值得关注的果然还是：面对那位曾让无数猛将屡屡挑战<br>
 
-却都被打得落花流水的公司内部最强宝可梦训练家もりもと（森本），<br>
+却都惨遭反杀的社内最强宝可梦训练家もりもと（森本），<br>
 
-这次会不会出现一位能让他尝到败绩的训练家吧～。<br>
+究竟会不会出现能让他尝到败绩的训练家呢。<br>
 
-抱着“我反而要去给他点颜色看看！”的决心，这次我也参加了对战大会！
+抱着“不如说我就是去送他一败的！”这股干劲，这次いわし也参加了对战大会！
 
-本次大会共有26名员工参加，规模相当大。<br>
+本次大会共有26名员工参加，规模相当庞大。<br>
 
 员工博客里的熟面孔カニ子和カビ（卡比）等人也参加了哦！<br>
 
-由于参赛人数较多，大家被分成两个联盟进行循环赛，<br>
+由于参赛人数众多，大家被分成两个小组进行循环赛，<br>
 
-按胜场数排名，前3名晋级决胜淘汰赛。
+各组按胜场数排名前3名晋级决胜淘汰赛。
 
-顺便说一下，我的成员配置是……
+顺便一提，いわし的队伍配置是……
 
 猫鼬斩<br>
 
@@ -132,19 +136,19 @@ entities:
 
 就是这样。<br>
 
-我要靠这套阵容夺得天下！等着我哦——もりもと先生！
+いわし就要靠这套阵容称霸天下！等着瞧吧——もりもと先生！
 
 3天后……
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/99/iwa081201_02-8534bdb4.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/99/iwa081201_02-8534bdb4.jpg" alt="負け負け" loading="lazy"></a></figure>
 
-虽然猫鼬斩努力奋战了，可惜还是没能晋级决胜淘汰赛……。<br>
+虽然猫鼬斩努力奋战了，可惜还是没能晋级决胜淘汰赛……<br>
 
-大家都好强……。
+大家都好强……
 
-我虽然遗憾地止步于联盟赛，但从激战中胜出的6人将在决胜淘汰赛中一决胜负。<br>
+我虽然遗憾地止步于小组赛，但从激战中突围的6人将在决胜淘汰赛中一决胜负。<br>
 
-所以，下一回我会为大家带来决胜淘汰赛的情况。
+所以，下一篇我会为大家带来决胜淘汰赛的赛况。
 
 敬请期待！
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年贺年像素画结果公布
+title: 【工作日志】2009年贺年像素画大赛结果公布
 date: '2009-02-02'
 permalink: /gamefreak-staff/entry-111/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】2009年贺年像素画结果公布
+gf_entry_title: 【工作日志】2009年贺年像素画大赛结果公布
 gf_original_title: 年賀ドットコンテスト09、結果発表！
-gf_translation_title: 【工作日志】2009年贺年像素画结果公布
+gf_translation_title: 【工作日志】2009年贺年像素画大赛结果公布
 translation_available: true
-summary: 公布贺年像素画大赛结果，回顾开发团队评选与员工投票，以及面对众多优秀作品时的选择难题。
-translation_status: openai-machine-translated
+summary: 网站担当蟹子公布2009年贺年像素画大赛评选结果，回顾网站开发团队初选与热心员工投票过程，并感谢大家的踊跃投稿。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 年賀ドットコンテスト09、結果発表！
@@ -45,29 +45,33 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=111
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   organizations:
     - "Game Freak"
+  events:
+    - "贺年像素画大赛"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
 我是负责网站工作的カニ子（蟹子）。
 
-从1月1日开始征集的贺年像素画大赛，结果今天公布了！<br>
+自1月1日起征稿的贺年像素画大赛，今天正式公布结果了！<br>
 
-结果可以在[贺年像素画大赛公布页面](http://www.gamefreak.co.jp/sp/2009dot/index.html)查看。
+大家可以在[贺年像素画大赛公布页面](http://www.gamefreak.co.jp/sp/2009dot/index.html)查看结果。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/111/kani090202-fd29bd20.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/111/kani090202-fd29bd20.jpg" alt="佳作：さちよさんの「モーモーミルク、飲む？」" loading="lazy"></a></figure>
 
-今年也是由网站开发团队进行评选，<br>
+今年同样由网站开发团队进行评选，<br>
 
-再通过志愿工作人员投票决定奖项，<br>
+再通过热心员工投票决出各个奖项。<br>
 
-但参赛作品个个都很有水平，真让我们为选哪一幅像素画伤透了脑筋。<br>
+参赛作品佳作云集，究竟该选哪一幅像素画真是让我们伤透了脑筋。<br>
 
-我觉得每一件都是非常棒的作品。
+我觉得每一件都是非常精彩的作品。
 
-感谢大家在2009年也踊跃投稿！
+感谢各位在2009年依然如此踊跃地投稿！
 
 <br>
 </div>

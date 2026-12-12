@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】年初贺年点阵大赛临近截止
 gf_original_title: 迫る！ 年賀ドットコンテスト〆切
 gf_translation_title: 【工作日志】年初贺年点阵大赛临近截止
 translation_available: true
-summary: 提醒贺年点阵大赛即将截止，并分享公司年初摆放的梅花盆景，流露出迎接春天气息的喜悦。
-translation_status: openai-machine-translated
+summary: 网站开发担当蟹子提醒贺年点阵大赛即将于1月15日截稿、2月2日公布结果，并分享公司年初摆放的梅花盆景，传达感受到春意的欣喜。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 迫る！ 年賀ドットコンテスト〆切
@@ -45,31 +45,35 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=107
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   organizations:
     - "Game Freak"
+  events:
+    - "贺年点阵大赛"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
 大家好，我是负责网站开发的カニ子（蟹子）。<br>
 
-转眼间一月都过半了……<br>
+时光飞逝，转眼1月都已经步入中旬……<br>
 
-[贺年点阵大赛](http://www.gamefreak.co.jp/information/news_090101.html)的截止日期也越来越近了！
+[贺年点阵大赛](http://www.gamefreak.co.jp/information/news_090101.html)的截稿日期也越来越近了！
 
-截止日期是1月15日（周四）。<br>
+截止日期为1月15日（周四）。<br>
 
-金、银、铜奖的获奖者还会得到礼物，<br>
+我们还为金、银、铜奖的获奖者准备了礼物，<br>
 
-所以我们仍然在等待更多挑战者前来参加。<br>
+现在依然热烈期待更多挑战者踊跃投稿。<br>
 
-结果将于2月2日（周一）公布。敬请期待！
+结果将于2月2日（周一）公布，敬请期待！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/107/kaniko090113-2385abd6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/107/kaniko090113-2385abd6.jpg" alt="梅" loading="lazy"></a></figure><br>
 
-这是从年初起就摆放在公司里的梅花盆景。<br>
+这是从年初起便摆放在公司里的梅花盆景。<br>
 
-让人感受到春天的气息，真令人开心。
+让人提前感受到了一丝春意，心里满是欢喜。
 
 <br>
 </div>

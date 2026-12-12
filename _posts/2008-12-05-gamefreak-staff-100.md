@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年宝可梦白金决赛
+title: 【工作日志】2008年《宝可梦 白金》对战大会决赛
 date: '2008-12-05'
 permalink: /gamefreak-staff/entry-100/
 categories:
@@ -35,12 +35,12 @@ gf_writers:
 - ja: いわし
   zh: 沙丁鱼
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer27-4319e9.jpg
-gf_entry_title: 【工作日志】2008年宝可梦白金决赛
+gf_entry_title: 【工作日志】2008年《宝可梦 白金》对战大会决赛
 gf_original_title: ポケモンプラチナバトル大会決勝
-gf_translation_title: 【工作日志】2008年宝可梦白金决赛
+gf_translation_title: 【工作日志】2008年《宝可梦 白金》对战大会决赛
 translation_available: true
-summary: 记录宝可梦白金公司内部对战大会决赛，呈现激烈对战、冠军诞生与大会期间热门宝可梦统计。
-translation_status: openai-machine-translated
+summary: 策划沙丁鱼继续报道 GAME FREAK《宝可梦 白金》社内对战大会决胜淘汰赛，记录鲣鱼半决赛力克森本、黑马鱼子夺冠的精彩赛况，并附对战录像编号与热门宝可梦统计。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ポケモンプラチナバトル大会決勝
@@ -49,6 +49,7 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
+  - 沙丁鱼
   - 森本茂树
   - 鲣鱼
   - 鱼子
@@ -60,97 +61,97 @@ entities:
   - 宝可梦白金对战大会
 ---
 <div data-gf-language-panel="zh-CN">
-你好！<br>
+大家好！<br>
 
-我是策划人员いわし（沙丁鱼）。
+我是策划いわし（沙丁鱼）。
 
 继[上一篇员工博客](http://www.gamefreak.co.jp/blog/staff/?p=99)之后，<br>
 
-这次继续为大家介绍宝可梦白金对战大会的现场情况！<br>
+这次继续为大家报道《宝可梦 白金》对战大会的赛况！<br>
 
-这次想向大家介绍决胜淘汰赛的情况。
+本篇想向大家介绍决胜淘汰赛的精彩实况。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/100/iwashi081205_01-87cce8d6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/100/iwashi081205_01-87cce8d6.jpg" alt="観戦中" loading="lazy"></a></figure>
 
-各联盟循环赛中胜场最多的6人，在决胜淘汰赛中展开激战！<br>
+各小组循环赛中胜场最多的6人，在决胜淘汰赛中正面交锋！<br>
 
-不愧是一路从联盟赛中脱颖而出的强者们！<br>
+不愧是一路从小组赛突围而出的强豪们！<br>
 
-双方寸步不让，展开了热火朝天的对战。
+双方寸步不让，展开了白热化的激战。
 
-我们满怀期待地注视着比赛的最终走向！
+大家怀着激动的心情，紧盯着胜负的走向！
 
-就在这时，果然又是这个男人一路胜出。<br>
+就在这时，果然又是这个男人一路过关斩将。<br>
 
-这位得到大家一致认可的公司内部最强宝可梦训练家，就是もりもと（森本）。<br>
+他就是公认的社内最强宝可梦训练家——もりもと（森本）。<br>
 
-究竟会不会有人击败もりもと呢……！
+究竟会不会有人能击败もりもと呢……！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/100/iwashi081205_02-3744a208.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/100/iwashi081205_02-3744a208.jpg" alt="もりもとvsかつお" loading="lazy"></a></figure>
 
-有啊！
+还真出现了！
 
-在上一次大会中也表现出色的かつお（鲣鱼），终于在半决赛中击败了もりもと！<br>
+在上届大会中就表现不俗的かつお（鲣鱼），竟在半决赛中击败了もりもと！<br>
 
-说起来，上一次大会采用的是循环赛，胜场最多的人获得冠军，<br>
+说起来，上届大会采用的是循环赛制，由胜场最多的人夺冠，<br>
 
-而这次的决赛采用淘汰赛制。<br>
+而这次的决胜阶段采用的是淘汰赛制。<br>
 
-一次败北就意味着淘汰。<br>
+只要输掉一场就会立刻出局。<br>
 
-最初派出的宝可梦以及运气，都会和胜负产生密切关系。<br>
+首发派出的宝可梦以及运气，都会直接左右胜负的走向。<br>
 
-面对这出人意料的发展，员工们都兴奋不已。大家的目光全都集中到了决赛上！<br>
+面对这意想不到的展开，员工们全都沸腾了。所有人的目光都聚焦到了决赛上！<br>
 
-决赛由击败もりもと的かつお，对阵虽然是首次登场却一路高歌猛进的鱼子！<br>
+决赛对阵双方，一边是力克もりもと的かつお，另一边是首次参赛却一路高歌猛进的鱼子！<br>
 
 冠军究竟会花落谁家！？
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/100/iwashi081205_03-0be0de4c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/100/iwashi081205_03-0be0de4c.jpg" alt="かつおvsいくら" loading="lazy"></a></figure><br>
 
-这是决赛的对战视频。能通过无线网络观看的朋友，请一定看看！
+这是决赛的对战录像。能够通过 Wi-Fi 观看的朋友请务必一看！
 
 决赛！：59-05657-94188
 
 胜者是鱼子！<br>
 
-这位如彗星般出现的挑战者压过众多强敌，赢得了冠军！<br>
+这位如彗星般横空出世的挑战者力压群雄，一举摘得桂冠！<br>
 
-这次给人的印象是，真的有很多场比赛都异常激烈。<br>
+给我的印象是，这届大会中白热化的激战真的非常多。<br>
 
-要是那时候选了那个就好了……！<br>
+要是当时选了那个就好了……！<br>
 
-要是那时候替换宝可梦就好了……！<br>
+要是当时替换了宝可梦就好了……！<br>
 
-我觉得，正是这样大量诞生的胜负只在毫厘之间的对战，构成了宝可梦对战的魅力。
+我想，正是因为能诞生无数这样胜负只在毫厘之间的较量，才构成了宝可梦对战的魅力所在。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/100/iwashi081205_04-fc4065a8.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/100/iwashi081205_04-fc4065a8.jpg" alt="表彰式" loading="lazy"></a></figure><br>
 
-冠军和排名靠前的获奖者都获得了奖品。
+冠军与名列前茅的获奖者都获颁了奖品。
 
-有欢笑也有泪水的宝可梦白金对战大会，到这里就结束了！<br>
+有欢笑也有泪水的《宝可梦 白金》对战大会就此落下帷幕！<br>
 
-大家也可以邀请身边的宝可梦训练家们，一起来举办对战大会之类的活动，<br>
+大家不妨也邀上身边的宝可梦训练家们，一起举办一场对战大会<br>
 
-不妨试试看！？<br>
+试试看如何！？<br>
 
-相信一定会诞生热血沸腾的故事，绝对不会错！
+相信一定会诞生热血沸腾的精彩故事，绝对错不了！
 
-这次也作为额外内容，向大家介绍大会期间流行的宝可梦。
+这次也作为附赠内容，向大家介绍大会期间人气颇高的宝可梦。
 
-１．波克基斯　　　10人<br>
+第1名：波克基斯 10人<br>
 
-２．暴鲤龙　　　 7人<br>
+并列第2名：暴鲤龙 7人<br>
 
-２．巨金怪　　　 7人<br>
+并列第2名：巨金怪 7人<br>
 
-４．烈焰猴　　　 6人<br>
+并列第4名：烈焰猴 6人<br>
 
-４．幸福蛋　　　　 6人
+并列第4名：幸福蛋 6人
 
-这次对战大会还有其他对战视频，<br>
+这次对战大会还有其他对战录像，<br>
 
-下面也把它们的视频编号介绍给大家。
+下面也一并介绍它们的录像编号。
 
 63-77567-74827<br>
 
