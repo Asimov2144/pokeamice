@@ -1,0 +1,587 @@
+{
+ "id": "scan-ndream-2004-10-06-emerald-prelaunch-scoop",
+ "stem": "2004-09-06-scan-ndream-2004-10-06-emerald-prelaunch-scoop",
+ "rev": 1,
+ "built": "2026-12-12",
+ "kind": "scan",
+ "body": {
+  "kind": "segments",
+  "n": 183
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙花",
+    "ndex": 3,
+    "seg": [
+     20,
+     78
+    ],
+    "as": [
+     "妙蛙花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     68,
+     181
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "多边兽",
+    "ndex": 137,
+    "seg": [
+     90
+    ],
+    "as": [
+     "多边兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火焰鸡",
+    "ndex": 257,
+    "seg": [
+     68
+    ],
+    "as": [
+     "火焰鸡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "直冲熊",
+    "ndex": 264,
+    "seg": [
+     90
+    ],
+    "as": [
+     "直冲熊"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "乐天河童",
+    "ndex": 272,
+    "seg": [
+     180
+    ],
+    "as": [
+     "乐天河童"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙奈朵",
+    "ndex": 282,
+    "seg": [
+     68
+    ],
+    "as": [
+     "沙奈朵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "幕下力士",
+    "ndex": 296,
+    "seg": [
+     19
+    ],
+    "as": [
+     "幕下力士"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "向尾喵",
+    "ndex": 300,
+    "seg": [
+     180
+    ],
+    "as": [
+     "向尾喵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "猫鼬斩",
+    "ndex": 335,
+    "seg": [
+     90
+    ],
+    "as": [
+     "猫鼬斩"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "饭匙蛇",
+    "ndex": 336,
+    "seg": [
+     99
+    ],
+    "as": [
+     "饭匙蛇"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "龙虾小兵",
+    "ndex": 341,
+    "seg": [
+     62,
+     65
+    ],
+    "as": [
+     "龙虾小兵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美纳斯",
+    "ndex": 350,
+    "seg": [
+     68
+    ],
+    "as": [
+     "美纳斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "热带龙",
+    "ndex": 357,
+    "seg": [
+     68
+    ],
+    "as": [
+     "热带龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "帝牙海狮",
+    "ndex": 365,
+    "seg": [
+     62,
+     65,
+     66,
+     68
+    ],
+    "as": [
+     "帝牙海狮"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "暴飞龙",
+    "ndex": 373,
+    "seg": [
+     80
+    ],
+    "as": [
+     "暴飞龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盖欧卡",
+    "ndex": 382,
+    "seg": [
+     29,
+     44,
+     182
+    ],
+    "as": [
+     "盖欧卡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "固拉多",
+    "ndex": 383,
+    "seg": [
+     29,
+     44,
+     182
+    ],
+    "as": [
+     "固拉多"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "烈空坐",
+    "ndex": 384,
+    "seg": [
+     29
+    ],
+    "as": [
+     "烈空坐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "代欧奇希斯",
+    "ndex": 386,
+    "seg": [
+     169,
+     171,
+     172,
+     177
+    ],
+    "as": [
+     "代欧奇希斯"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 绿宝石",
+    "slug": "emerald",
+    "seg": [
+     5,
+     6
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红宝石·蓝宝石",
+    "slug": "ruby-sapphire",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 火红·叶绿",
+    "slug": "firered-leafgreen",
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [],
+  "places": [],
+  "concepts": [
+   {
+    "id": "cable-link",
+    "name": "通信线缆",
+    "facet": "tech",
+    "seg": [
+     6
+    ],
+    "as": [
+     "通信线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "wireless",
+    "name": "无线与擦肩",
+    "facet": "tech",
+    "seg": [
+     6
+    ],
+    "as": [
+     "无线适配器"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     12,
+     123,
+     143,
+     179
+    ],
+    "as": [
+     "道具",
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     21,
+     45,
+     53,
+     63,
+     159,
+     160
+    ],
+    "as": [
+     "宝可梦对战",
+     "回合",
+     "打对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     25
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     30
+    ],
+    "as": [
+     "宝可梦图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     33,
+     157
+    ],
+    "as": [
+     "前作的",
+     "沿用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "trade",
+    "name": "通信交换",
+    "facet": "system",
+    "seg": [
+     82,
+     171
+    ],
+    "as": [
+     "进行交换",
+     "通信交换"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     89
+    ],
+    "as": [
+     "属性相克"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     93,
+     114,
+     120
+    ],
+    "as": [
+     "培养",
+     "指导"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     99,
+     100
+    ],
+    "as": [
+     "运气"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     102
+    ],
+    "as": [
+     "迷宫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     109
+    ],
+    "as": [
+     "携手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     118
+    ],
+    "as": [
+     "劲敌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     124,
+     125,
+     126,
+     127,
+     129,
+     130
+    ],
+    "as": [
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "postgame",
+    "name": "通关之后",
+    "facet": "system",
+    "seg": [
+     125
+    ],
+    "as": [
+     "追加要素"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     133
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     137
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "ui-operation",
+    "name": "界面与操作",
+    "facet": "system",
+    "seg": [
+     148
+    ],
+    "as": [
+     "菜单"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     150
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     153,
+     179
+    ],
+    "as": [
+     "画面表现"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     159,
+     160,
+     165
+    ],
+    "as": [
+     "双打对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     171
+    ],
+    "as": [
+     "卡带"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

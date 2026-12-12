@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1411,
+   "value": 1413,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -72,7 +72,7 @@
    "definition_en": "Original long-form analyses (category 长文分析)."
   },
   "kind_scan": {
-   "value": 57,
+   "value": 59,
    "label": "扫描翻译",
    "label_en": "Magazine scans",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 657,
+   "value": 659,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -136,7 +136,7 @@
    "definition_en": "The home page's interview tab: interviews plus magazine scans."
   },
   "scan_magazine_feature": {
-   "value": 15,
+   "value": 16,
    "label": "杂志特辑",
    "label_en": "Magazine features",
    "group": "scan",
@@ -144,7 +144,7 @@
    "definition_en": "Scans whose source_kind is magazine_feature; scan types add up to all scans."
   },
   "scan_magazine_interview": {
-   "value": 37,
+   "value": 38,
    "label": "杂志访谈",
    "label_en": "Magazine interviews",
    "group": "scan",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1411,
+   "value": 1413,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -232,7 +232,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_ja": {
-   "value": 560,
+   "value": 562,
    "label": "原文日语",
    "label_en": "Japanese sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1408,
+   "value": 1410,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1408,
+   "value": 1410,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2376,
+   "value": 2378,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -362,6 +362,7 @@
   "_posts/1997-09-30-scan-famimaga64-1997-11-tajiri-interview.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1997, "scan_type": "magazine_interview"},
   "_posts/1997-10-16-interview-gamefreak-official-red-green-staff.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1997},
   "_posts/1997-11-27-interview-glitterberri-spaceworld-pokemon2-en.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "en", "year": 1997},
+  "_posts/1997-11-30-scan-famimaga64-1998-01-tajiri-yuuki-interview.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1997, "scan_type": "magazine_interview"},
   "_posts/1998-01-21-interview-gamefreak-1998-01-atsuko-nishida.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1998},
   "_posts/1998-01-21-interview-gamefreak-1998-01-koji-nishino.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1998},
   "_posts/1998-06-13-interview-gamefreak-1998-06-tetsuya-watanabe.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 1998},
@@ -420,6 +421,7 @@
   "_posts/2004-08-31-gamefreak-director-012.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2004},
   "_posts/2004-09-01-interview-nom-emerald-battle-frontier-evolution.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2004},
   "_posts/2004-09-02-gamefreak-director-013.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2004},
+  "_posts/2004-09-06-scan-ndream-2004-10-06-emerald-prelaunch-scoop.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2004, "scan_type": "magazine_feature"},
   "_posts/2004-09-09-gamefreak-director-014.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2004},
   "_posts/2004-09-09-gamefreak-director-015.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2004},
   "_posts/2004-09-10-gamefreak-director-016.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2004},

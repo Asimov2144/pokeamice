@@ -135,9 +135,12 @@ class OldScanAudit(unittest.TestCase):
                 self.assertEqual(q["id"], f"{q['post']}#{q['segment']}")
                 self.assertEqual(q["ja"], row["original"])
                 self.assertEqual(q["zh"], row["translation"])
-                self.assertEqual(q["speaker"], row["speaker"])
+                if row.get("speaker") not in (None, "", "body", "note", "caption"):
+                    self.assertEqual(q["speaker"], row["speaker"])
+                else:
+                    self.assertEqual(bool(q.get("reported")), q.get("speaker") is None)
                 checked += 1
-        self.assertEqual(checked, 66)
+        self.assertEqual(checked, 105)
 
     def test_web_page_groups_preserve_reviewed_reading_order(self):
         for stem, fm in self.posts.items():

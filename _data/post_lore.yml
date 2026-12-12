@@ -54536,3 +54536,72 @@
       slug: ruby-sapphire
   id: interview-billboard-japan-2026-higedan-evergreen-pokemon-30th
   observations: []
+2004-09-06-scan-ndream-2004-10-06-emerald-prelaunch-scoop:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 妙蛙花
+      ndex: 3
+    - name: 皮卡丘
+      ndex: 25
+    - name: 多边兽
+      ndex: 137
+    - name: 火焰鸡
+      ndex: 257
+    - name: 直冲熊
+      ndex: 264
+    - name: 乐天河童
+      ndex: 272
+    - name: 沙奈朵
+      ndex: 282
+    - name: 幕下力士
+      ndex: 296
+    - name: 向尾喵
+      ndex: 300
+    - name: 猫鼬斩
+      ndex: 335
+    - name: 饭匙蛇
+      ndex: 336
+    - name: 龙虾小兵
+      ndex: 341
+    - name: 美纳斯
+      ndex: 350
+    - name: 热带龙
+      ndex: 357
+    - name: 帝牙海狮
+      ndex: 365
+    - name: 暴飞龙
+      ndex: 373
+    - name: 盖欧卡
+      ndex: 382
+    - name: 固拉多
+      ndex: 383
+    - name: 烈空坐
+      ndex: 384
+    - name: 代欧奇希斯
+      ndex: 386
+    works:
+    - name: 宝可梦 绿宝石
+      slug: emerald
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 火红·叶绿
+      slug: firered-leafgreen
+  id: scan-ndream-2004-10-06-emerald-prelaunch-scoop
+  observations: []
+1997-11-30-scan-famimaga64-1998-01-tajiri-yuuki-interview:
+  facets:
+    people:
+    - name: 裕木奈江
+      role: speaker
+    - name: 田尻智
+      role: speaker
+      slug: tajiri-satoshi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: scan-famimaga64-1998-01-tajiri-yuuki-interview
+  observations: []
