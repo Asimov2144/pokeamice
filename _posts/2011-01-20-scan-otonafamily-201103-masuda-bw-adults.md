@@ -38,12 +38,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: archive.org item leaves (staged locally for OCR)
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: draft
 review_scope: "2026-11-12 逐页对照原刊扫描复校本篇已收录的正文、图注与附栏；修正 OCR、译义、说话人和阅读顺序。复校记录见 docs/maintenance/scan-translation-proofreading-2026-11-12.md。"
@@ -101,7 +102,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 初代『赤・緑』以来、シリーズ15年にして初となるポケモン総入れ替えをはかった、最新作『ポケットモンスター ブラック・ホワイト』。昨年9月18日の発売から、ニンテンドーDS向けソフトで最速となる500万本(※)の販売本数を記録。アニメ新シリーズとともに、新ポケモンの認知度も上昇中。しかも今作は、キッズだけでなく大人層の獲得に成功したとあって、ポケモングッズもハイターゲットにまで好評。なかでも最初の3匹はブレイク中です！
-    translation: "自初代《红·绿》以来，系列走过15年首次将宝可梦全部替换的最新作《宝可梦 黑·白》。自去年9月18日发售以来，创下任天堂DS软件最快达到500万套（※）的销售纪录。随着动画新系列开播，新宝可梦的认知度也在上升。而且本作不仅吸引了儿童，还成功赢得了成人群体，因此宝可梦周边在较高年龄层中也广受好评。其中，最初的3只正在走红！"
+    translation: "最新作《宝可梦 黑·白》是自初代《红·绿》以来、系列走过15年之际首次全面替换登场宝可梦的作品。自去年9月18日发售以来，本作创下任天堂DS软件最快突破500万份（※）销量的纪录。随着动画新系列开播，新宝可梦的认知度也在不断攀升。而且本作不仅吸引了儿童，还成功赢得了成年玩家的青睐，宝可梦周边也因此在大龄受众群体中广受好评。其中，最初的3只更是人气爆棚！"
   - type: heading
     kind: text
     region_type: heading
@@ -121,7 +122,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: こんな子です
-    translation: 就是这样的孩子
+    translation: 就是这样的小家伙
   - speaker: body
     type: paragraph
     kind: text
@@ -131,7 +132,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "株式会社ポケモン(発売当初は任天堂)から発売されているゲーム『ポケットモンスター』でゲーム開始後、最初にもらえる3匹。くさ・ほのお・みずの3タイプで、これは初代から変わっていない。ファンの間では\"御三家\"とも呼ばれている。ちなみに過去作『ダイヤモンド・パール』の\"御三家\"はナエトル(わかばポケモン)、ヒコザル(こざるポケモン)、ポッチャマ(ペンギンポケモン)。"
-    translation: "在株式会社宝可梦（系列最初由任天堂发行）推出的《宝可梦》游戏中，开局时会让玩家从三只宝可梦中选择伙伴。它们分别是草、火、水属性，这一点从初代起就没有改变，粉丝也将它们称为“御三家”。前作《钻石·珍珠》的三只初始伙伴是草苗龟（嫩叶宝可梦）、小火焰猴（小猴宝可梦）和波加曼（企鹅宝可梦）。"
+    translation: "在株式会社宝可梦（最初发售时由任天堂发行）推出的游戏《宝可梦》中，玩家在游戏开局后最先能获得的3只宝可梦。它们分别是草、火、水3种属性，这一点从初代起就未曾改变，粉丝间也称之为“御三家”。顺带一提，前作《钻石·珍珠》的“御三家”是草苗龟（嫩叶宝可梦）、小火焰猴（小猴宝可梦）和波加曼（企鹅宝可梦）。"
   - type: heading
     kind: text
     region_type: heading
@@ -151,7 +152,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↑分類：くさへびポケモン。元気がなくなると尻尾が垂れ下がる。太陽の光を浴びると動きが鋭くなる。
-    translation: ↑分类：草蛇宝可梦。没精神时尾巴会垂下。沐浴阳光后动作会变得敏捷。
+    translation: ↑分类：草蛇宝可梦。没精神时尾巴会垂下来。沐浴阳光后动作会变得敏捷。
   - type: heading
     kind: text
     region_type: heading
@@ -171,7 +172,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↓分類：ひぶたポケモン。鼻から吹きだす炎で木の実を焼いて食べる。風邪をひくと炎ではなく真っ黒な煙が吹きだす。
-    translation: ↓分类：火猪宝可梦。用从鼻子喷出的火焰烤树果吃。感冒时喷出的不是火焰，而是漆黑的烟。
+    translation: ↓分类：火猪宝可梦。会用鼻子里喷出的火焰烤熟树果来吃。感冒时喷出的不是火焰，而是漆黑的烟。
   - type: heading
     kind: text
     region_type: heading
@@ -191,8 +192,8 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "↑分類：ラッコポケモン。お腹に付いてる貝殻\"ホタチ\"(ホタテガイ＋太刀が由来)が武器になる。"
-    translation: ↑分类：海獭宝可梦。肚子上的贝壳“扇贝刀”（源自扇贝＋太刀）会成为武器。
-    comment: ホタチ为水水獭腹部贝壳的专名，由ホタテガイ（扇贝）与太刀组合而成。
+    translation: ↑分类：海獭宝可梦。肚子上的贝壳“扇贝贝”（日文原名Hotachi，源自扇贝＋太刀）就是它的武器。
+    comment: ホタチ（官译“扇贝贝”）为水水獭腹部贝壳的专名，由ホタテガイ（扇贝）与太刀组合而成。
   - type: heading
     kind: text
     region_type: heading
@@ -212,7 +213,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: エンディングまで全て新ポケモンとなるシリーズ最新作。新ポケモンの数は全部で150匹以上。新しい特性や技も増えている。
-    translation: "这部系列新作在通关前登场的全部都是新宝可梦，共有150多只，也增加了新的特性和招式。"
+    translation: "这部系列新作在通关前登场的全部都是新宝可梦。新宝可梦总数超过150只，还新增了不少特性与招式。"
   - speaker: note
     type: paragraph
     kind: text
@@ -252,7 +253,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: どうしてできちゃったの？
-    translation: "这些设计是怎么诞生的？"
+    translation: "它们是怎么诞生的？"
   - type: heading
     kind: text
     region_type: heading
@@ -262,7 +263,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: ゲームフリーク取締役ポケモンブラック・ホワイトアートディレクター
-    translation: GAME FREAK董事 宝可梦 黑·白美术总监
+    translation: GAME FREAK董事 《宝可梦 黑·白》美术总监
   - speaker: 杉森建
     type: paragraph
     kind: text
@@ -292,7 +293,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 初代以来のポケモンの総入れ替えが決まったのはいつごろですか？
-    translation: "这是自初代以来首次全面更换登场宝可梦。这个决定是什么时候做出的？"
+    translation: "决定进行初代以来首次宝可梦全面换新，大概是什么时候的事？"
   - speaker: 杉森建
     type: paragraph
     kind: text
@@ -302,7 +303,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "一新するっていうのは、うちの増田(株式会社ゲームフリーク 取締役 開発部長)に一番最初に宣言されました。「せめて半分くらいにしない？」と抵抗したりもしましたが(笑)、これだけは譲れんと断言されまして。それが『ポケットモンスター ブラック・ホワイト』発売4年前です。実質作業は2年程で、採用した数の数倍はキャラアイデアをつくりました。"
-    translation: "最先提出全面换新的，是我们公司的增田（GAME FREAK董事、开发部长）。我也试着反对过，问他“至少只换一半不行吗？”（笑），但他说唯独这一点不能让步。那是在《宝可梦 黑·白》发售四年前。实际制作花了约两年，提出的角色设计方案有最终采用数量的好几倍。"
+    translation: "全面换新这件事，是我们公司的增田（株式会社GAME FREAK董事、开发部长）在一开始就直接宣布的。我也试着反抗过，问他“至少只换一半不行吗？”（笑），可他斩钉截铁地说唯独这一点绝不让步。那是在《宝可梦 黑·白》发售4年前的事。实际制作大约花了2年，我们构思的角色点子是最终采用数量的好几倍。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -312,7 +313,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ツタージャ、ポカブ、ミジュマルが最初の3匹に決まった経緯は？
-    translation: "为什么最终选中了藤藤蛇、暖暖猪和水水獭作为三只初始伙伴？"
+    translation: "最终确定由藤藤蛇、暖暖猪、水水獭担任最初的3只，这背后有怎样的经过呢？"
   - speaker: 杉森建
     type: paragraph
     kind: text
@@ -322,7 +323,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "〝最初の3匹〟は新米のポケモントレーナーが一番最初に選ぶポケモンなので、子供が身近で捕まえられそうな動物をモチーフに選ぶようにしてるんです。それぞれのタイプとの相性っていうのも大事で、例えば草に犬は違うな、水と犬もなんかしっくりこないなとか。今回もそうやって色々考えているうちに、ふと、火と豚っていうのはなんか非常に旨そうなイメージだなと(笑)。しっくりきたんですね。一番最初にポカブが決まって、その次がツタージャ。草ポケモンは、ヤモリは前に使ってるし、そういえば、ヘビはやってないなと。ただ、ヘビは苦手な人も多そうなので、小さめの手足を付けたり、尻尾を蔦の葉にしたりと可愛くアレンジしました。最後にミジュマルですが、これが一番難産だった。身近な水生生物で可愛いのって意外と少ないんです。散々悩んだ担当デザイナーが水族館に行った際にラッコを見てピンときて。前回(ダイヤモンド・パール)のペンギン(ポッチャマ)同様、身近にはいないけどみんな知ってるし、可愛い。3匹セットにした時の形も心地いい。これはイケるんじゃないかと決定しました。"
-    translation: "“最初的三只”是新手训练家最先选择的宝可梦，所以我们会尽量挑选孩子们在身边可能抓到的动物作为原型。原型与属性是否相配也很重要，比如狗与草属性不太搭，跟水属性也总觉得不合适。这次同样反复考虑了许多组合，忽然觉得火和猪搭在一起，让人联想到很美味的东西（笑），感觉就对了。最先确定的是暖暖猪，然后是藤藤蛇。草属性已经用过壁虎，想想蛇倒还没做过。不过，很多人可能怕蛇，所以我们加上小小的四肢，把尾巴做成藤叶，让它显得可爱一些。最后是水水獭，它的设计最费周折。身边常见又可爱的水生动物意外地少，负责的设计师苦思许久，去水族馆看到海獭时突然有了灵感。就像前作《钻石·珍珠》的企鹅波加曼一样，虽然身边见不到，但大家都认识，也很可爱。三只放在一起，造型的搭配也很协调，于是觉得“这应该行”，就定了下来。"
+    translation: "“最初的3只”是新手宝可梦训练家最先选择的宝可梦，所以我们会尽量挑选孩子们在身边似乎能抓到的动物作为原型。原型与属性是否契合也很重要，比如狗与草属性不太搭，跟水属性也总觉得不合适。这次同样反复琢磨了许多组合，忽然觉得火和猪搭在一起，给人的感觉莫名地特别好吃（笑），一下子就对味了。最先定下来的是暖暖猪，其次是藤藤蛇。草属性之前已经用过壁虎，一想蛇倒还没做过。不过怕蛇的人大概不少，所以我们加上小小的四肢，把尾巴做成藤叶，让它显得可爱一些。最后是水水獭，它的设计最费周折。身边常见又可爱的水生生物意外地少，负责的设计师苦思许久，去水族馆看到海獭时突然来了灵感。就像前作（《钻石·珍珠》）的企鹅（波加曼）一样，虽然身边见不到，但大家都认识，也很可爱。3只凑成一组时的造型搭配也很舒服，于是觉得“这应该行”，就这么定了下来。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -342,7 +343,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "(笑)。通常なら、ラッコが大きくなったらどうなるんだ？ と考えるんですが、今回は3匹とも進化形のモチーフは武将と先に決めてました。ミジュマルはお腹の貝を刀代わりに使う日本の侍。そもそもの貝が、拾って来たものじゃなくて、体から染み出るカルシウム成分で(笑)、これが鎧や兜のようになっていくという裏設定にして。ポカブは中国の三国志のひとり、張飛をイメージ。ツタージャはちょっと気品あるヨーロッパの近衛隊をイメージしました。"
-    translation: "（笑）。通常会先想“海獭长大后会是什么样”，但这次我们先决定了三只宝可梦的进化形都以武将为原型。水水獭对应日本武士，把腹部的贝壳当作刀来使用。我们还给它加了一个未在表面说明的设定：贝壳不是捡来的，而是由体内分泌出的钙质形成（笑），逐渐变成铠甲和头盔。暖暖猪的形象来自中国《三国志》中的张飞，藤藤蛇则让人联想到带着几分高雅气质的欧洲近卫队。"
+    translation: "（笑）。平常的话，我们会顺着“海獭长大后会变成什么样？”去思考，但这次一开始就定下了3只的进化形全都以武将为原型。水水獭是把肚子上的贝壳当作刀来使的日本武士。我们还加了个幕后设定：那块贝壳原本就不是捡来的，而是由体内渗出的钙质形成的（笑），进化后会逐渐化作铠甲和头盔。暖暖猪以中国《三国志》的张飞为意象，藤藤蛇则以略带高贵气质的欧洲近卫军为意象。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -362,7 +363,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 必ずなにかしらの引っかかりを入れるようにしてます。〝これが無ければもっと可愛いのに〟っていうのを、敢えて入れるんですよ。そこが愛着になるんです。ミジュマルも最初はこの顔のブツブツはなかったんです。それはそれで可愛かったんですけど、でもなんか足りんぞって(笑)。毛穴を付けてそこから、ヒゲが伸びていく設定にすれば、武将っぽいじゃないって。「あれさえなければもっと可愛いのに」って言う人もやっぱりいますけどね。どこまでやるかのさじ加減は難しいです。紙一重でただの気味の悪いポケモンになりかねないですから。でも最近は、意味があれば多少モチーフが変わっちゃうくらいやってもいいかなって思ってます。
-    translation: "我一定会刻意加入一点让人在意的特征，就是那种“要是没有这个，明明会更可爱”的地方。这样的特征反而会让人产生感情。水水獭最初脸上没有那些小点，那样也很可爱，但总觉得缺了点什么（笑）。于是给它加上毛孔，再设定胡须会从那里长出来，这不就有武将的感觉了吗？当然，也有人说“没有那些点会更可爱”。这个分寸很难拿捏，稍有偏差，就可能只剩下令人不适的感觉。不过最近我觉得，只要设计上有道理，即使让原型发生一些变化，也可以大胆尝试。"
+    translation: "我一定会刻意加入某种“让人在意的小钩子”，也就是那种“要是没这个，明明会更可爱”的细节。恰恰是这一点，才会让人越看越有感情。水水獭最初脸上也没有这些小点，那样确实也挺可爱的，但总觉得少了点什么（笑）。于是我想，要是加上毛孔，再设定成胡须会从那里长出来，不就很有武将的感觉了吗？当然，果然还是有人会说“要是没那些点明明会更可爱呢”。做到什么程度，这个分寸很难拿捏，因为一纸之隔，就可能变成一只单纯让人觉得怪异的宝可梦。不过最近我觉得，只要有合理的意义，哪怕做到让原型多少有些变化，倒也未尝不可。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -372,7 +373,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 今年の7月に公開される映画でも、最初の3匹〟が活躍しますか？
-    translation: 今年7月上映的电影里，“最初的3只”也会活跃吗？
+    translation: 今年7月上映的电影里，“最初的3只”也会大显身手吗？
   - speaker: 杉森建
     type: paragraph
     kind: text
@@ -382,7 +383,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: もちろんです。タイトルにもあるようにビクティニも活躍します。ビクティニは、増田が縁起の良いポケモンを作りたいって言いだしたのがきっかけなんです。例えば「キーホルダーをカバンに付けてると受験に成功するよ！」みたいなブームが女子高生の間でこないかなって(笑)。縁起が良いので〝V〟をモチーフにすることは最初から決めてました。
-    translation: "当然会。正如片名所示，比克提尼也会活跃登场。它诞生的契机是增田提出“想设计一只寓意吉祥的宝可梦”。比如让女高中生之间流行起“把这个钥匙扣挂在书包上，就能考上学校！”这样的说法（笑）。所以，一开始就决定以象征好运的“V”为设计元素。"
+    translation: "当然会。正如片名所示，比克提尼也会大显身手。比克提尼诞生的契机，是增田突然提议“想做一只寓意吉祥的宝可梦”，想着说不定能在女高中生之间掀起一股“把钥匙扣挂在书包上就能考上心仪学校！”的热潮（笑）。既然寓意吉祥，从一开始就决定以“V”作为它的设计原型了。"
   - type: heading
     kind: text
     region_type: heading
@@ -392,7 +393,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 可愛いだけじゃだめなんです
-    translation: 只是可爱可不行
+    translation: 光可爱可不行
   - speaker: note
     type: paragraph
     kind: text
@@ -412,7 +413,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "DATA 7月16日(土)公開■'11年・日本 ■東宝"
-    translation: "DATA 7月16日（周六）上映■'11年·日本 ■东宝"
+    translation: "DATA 7月16日（周六）上映 ■'11年·日本 ■东宝"
   - speaker: caption
     type: paragraph
     kind: text
@@ -432,7 +433,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 『最初の3匹』の種 誌面初公開！ 杉森氏のラフ画通常ゲーム時ではなかなか見られない角度が見られる三面図！
-    translation: "三只初始伙伴的设计雏形首次在杂志公开！杉森的草图以三视图呈现，可以看到游戏中通常不易见到的角度。"
+    translation: "“最初的3只”的设计雏形 杂志首次公开！杉森先生的草图——能看到正常游玩时难得一见的角度的三视图！"
     comment: 杉森指杉森建，GAME FREAK的美术总监，负责宝可梦的角色设计。
   - speaker: caption
     type: paragraph
@@ -443,7 +444,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↑→まぶたはこれ以上開かない、腕や襟は薄い葉のイメージ。
-    translation: ↑→眼皮不会再睁得更大，手臂和领子给人薄叶的印象。
+    translation: ↑→眼皮不会再睁得更大，手臂和衣领以薄叶为意象。
   - speaker: caption
     type: paragraph
     kind: text
@@ -453,7 +454,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↓→炎エネルギーを溜める時に球状の尻尾が光ると描かれている。
-    translation: ↓→画中描绘了积蓄火焰能量时球状的尾巴会发光。
+    translation: ↓→画中描绘了积蓄火焰能量时球状尾巴发光的样子。
   - speaker: caption
     type: paragraph
     kind: text
@@ -463,7 +464,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↑→お腹の貝にご飯をのせて、にっこりしている姿が。
-    translation: ↑→肚子的贝壳上放着饭，笑眯眯的样子。
+    translation: ↑→肚子上的贝壳放着饭，一副笑眯眯的样子。
 source_url: "https://archive.org/details/otonafamily_201103_bwinterview"
 original_link: "https://archive.org/details/otonafamily_201103_bwinterview"
 scan_pages:

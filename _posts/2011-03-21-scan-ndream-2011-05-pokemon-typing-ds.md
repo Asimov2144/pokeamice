@@ -25,7 +25,7 @@ issue: 2011年5月号（Vol.205）
 publisher: 毎日コミュニケーションズ
 interviewer: Nintendo DREAM 編集部
 dek: 宝可梦打字DS：附键盘，输入名字捕捉400种宝可梦
-summary: "2011年5月号《Nintendo DREAM》介绍《战斗&捕捉！宝可梦打字DS》，该作由株式会社宝可梦推出，4月21日发售，5800日元（含税），附带任天堂无线键盘与DS紧凑支架。玩家通过键盘输入宝可梦名字获取其信息，收集信息可解锁更多课程。游戏以合众地区宝可梦为中心，登场400种以上，含比克提尼、捷克罗姆等传说宝可梦，关卡60个以上，地图呈键盘形状。文中介绍主角男女外形选择、委托调查的木内英二与协助者青叶キイ，并说明打字员卡可查看正确率与速度。"
+summary: "2011年5月号《Nintendo DREAM》介绍《对战与收服！宝可梦打字DS》，该作由株式会社宝可梦推出，4月21日发售，售价5800日元（含税），附带任天堂无线键盘与DS紧凑支架。玩家通过键盘输入宝可梦名字获取其信息，收集信息可解锁更多关卡。游戏以合众地区宝可梦为主，登场400种以上，含比克提尼、捷克罗姆等传说的宝可梦，关卡60个以上，地图呈键盘形状。文中介绍主角男女外形选择、委托调查的木内英二与协助者青叶奇伊，并说明打字员卡可查看正确率与速度。"
 source_pages: "P.64–65（2个印刷页）"
 source:
   title: 『バトル＆ゲット！ ポケモンタイピングDS』最新情報
@@ -38,12 +38,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照原刊页图复核正文、图注、附栏及阅读顺序；封面按图版保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -79,7 +80,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "バトル&ゲット! ポケモンタイピングDS"
-    translation: "战斗&捕捉！宝可梦打字DS"
+    translation: "对战与收服！宝可梦打字DS"
     scan_box:
       - 0
       - 82
@@ -95,7 +96,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "バトル&ゲット! ポケモンタイピングDS(株)ポケモン 4月21日予定 5800円(込)"
-    translation: "战斗&捕捉！宝可梦打字DS 株式会社宝可梦 4月21日预定 5800日元（含税）"
+    translation: "对战与收服！宝可梦打字DS 株式会社宝可梦 预定4月21日发售 5800日元（含税）"
     scan_box:
       - 790
       - 106
@@ -111,7 +112,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "DS ●教育・学習 ●タイピングアクション ●1人プレイ用 ●CERO全年齢●通信:ワイヤレス× ダウンロードプレイ× Wi-Fiコネクション×●ニンテンドー ワイヤレスキーボード、DSコンパクトスタンドが付属"
-    translation: DS ●教育·学习 ●打字动作 ●1人游玩用 ●CERO全年龄 ●通信：无线× 下载游玩× Wi-Fi连接× ●附带任天堂无线键盘、DS紧凑支架
+    translation: "DS ● 教育·学习 ● 打字动作 ● 1人游玩 ● CERO全年龄 ● 通信：无线× 下载游玩× Wi-Fi连接× ● 附带任天堂无线键盘、DS紧凑支架"
     scan_box:
       - 780
       - 178
@@ -128,7 +129,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "目指すは伝説のタイピスト!"
-    translation: "目标是传说中的打字高手！"
+    translation: "目标是传说中的打字员！"
     scan_box:
       - 769
       - 258
@@ -144,7 +145,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "↓主人公選択で女の子を選ぶ場合は、下記の2種類のカラーから。男の子と同様にどちらを選んでも差はないので、好きな色を選ぼう!"
-    translation: ↓选择主人公时若选女孩，可从以下2种颜色中挑选。和男孩一样，选哪个都没有差别，选喜欢的颜色吧！
+    translation: "↓选择主角时如果选女孩，可以从下方2种配色中挑选。和男孩一样，无论选哪一种都没有差别，按自己喜欢的颜色选吧！"
     scan_box:
       - 1177
       - 346
@@ -161,7 +162,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 主人公(女の子)
-    translation: 主人公（女孩）
+    translation: 主角（女孩）
     scan_box:
       - 1182
       - 463
@@ -177,7 +178,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 本作の最大の特徴は、なんといっても専用のキーボードが付属される点。これによって、DSを使って本格的なタッチタイピングのトレーニングができるのだ。ゲームの流れとしては、画面に登場したポケモンの名前をタイピングすることで、そのポケモンの情報をゲットしていく。ポケモンの情報をどんどん集めていくと、遊べるコースが増えていくという仕組みだ。
-    translation: "本作最特别的地方，就是附带了专用键盘，让玩家能用DS认真练习盲打。玩法是输入画面上出现的宝可梦名字，收集它的信息；收集得越多，可以挑战的关卡也越多。"
+    translation: "本作最大的特色，莫过于附带了专用键盘。借助它，玩家就能用DS进行正统的盲打训练。游戏流程是输入画面上出现的宝可梦名字，从而获取该宝可梦的信息；随着收集的信息越来越多，能够游玩的关卡也会不断增加。"
     scan_box:
       - 268
       - 500
@@ -194,7 +195,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ポケモン知識 & タッチタイピングを同時に遊んで学べる!"
-    translation: 同时游玩并学习宝可梦知识与盲打！
+    translation: "边玩边学宝可梦知识与盲打技巧！"
     scan_box:
       - 0
       - 508
@@ -210,7 +211,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ←DSコンパクトスタンドにDS LiteやDSiを置いてプレイすると、より快適に遊ぶことができるぞ
-    translation: ←把DS Lite或DSi放在DS紧凑支架上游玩，可以玩得更舒适
+    translation: "←把DS Lite或DSi摆在DS紧凑支架上游玩，体验会更加舒适。"
     scan_box:
       - 525
       - 758
@@ -226,7 +227,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: DSコンパクトスタンドも付属
-    translation: 也附带DS紧凑支架
+    translation: 同样附带DS紧凑支架
     scan_box:
       - 215
       - 928
@@ -243,7 +244,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ニンテンドー ワイヤレスキーボードが付属! キーボードの仕様"
-    translation: 附带任天堂无线键盘！键盘规格
+    translation: "附带任天堂无线键盘！／键盘规格"
     scan_box:
       - 223
       - 1313
@@ -259,7 +260,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "幅:264mm 縦:113mm 厚さ:20mm 重量:約300g(単三形乾電池2本を含む) キーピッチ:17mm 電池持続時間:約1500時間(アルカリ乾電池使用時) 通信:Bluetooth ※対応機器以外との接続保証はいたしかねます。"
-    translation: "宽264毫米、纵长113毫米、厚20毫米；重约300克（包括两节5号干电池）；键距17毫米；使用碱性干电池时，续航约1500小时；通过蓝牙通信。※不保证能与官方支持范围以外的设备连接。"
+    translation: "宽：264毫米 纵长：113毫米 厚：20毫米 重量：约300克（含两节5号干电池） 键距：17毫米 电池续航：约1500小时（使用碱性干电池时） 通信：蓝牙（Bluetooth） ※不保证能与支持设备以外的机型连接。"
     scan_box:
       - 215
       - 1403
@@ -276,7 +277,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 主人公(男の子)
-    translation: 主人公（男孩）
+    translation: 主角（男孩）
     scan_box:
       - 776
       - 946
@@ -292,7 +293,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ↑最初の設定で主人公の姿を選べる。男の子を選んだ場合は、上記の2種類のカラーから選べる。ストーリーなどに変化はないので、好みで選ぼう
-    translation: ↑在最初的设定中可以选择主角的外形。选择男孩时，可以从上述两种颜色中选择。故事等不会发生变化，按喜好选择即可。
+    translation: "↑在初始设置中可以选择主角外形。如果选男孩，可从上方2种配色中挑选。剧情等内容不会因此改变，按喜好选择就好。"
     scan_box:
       - 775
       - 1022
@@ -309,7 +310,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 木内エイジ
-    translation: "木内エイジ"
+    translation: 木内英二
     scan_box:
       - 775
       - 1143
@@ -357,7 +358,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "この やまの おくにいる ポケモンは とても てごわいんだ!!! でも キミなら できるよ!"
-    translation: 这座山的深处栖息的宝可梦非常难对付！！！不过你的话一定能做到！
+    translation: "栖息在这座山深处的宝可梦可非常难缠！！！不过换作你一定没问题！"
     scan_box:
       - 985
       - 1294
@@ -373,7 +374,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: 上屏
     scan_box:
       - 979
       - 1358
@@ -389,7 +390,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ↑見たことのないポケモンを調査することが夢だというエイジ。主人公にさまざまなポケモンの調査を依頼したり、コースの説明をしてくれたりする
-    translation: "↑梦想调查未知宝可梦的木内エイジ，会委托主角调查各种宝可梦，并介绍关卡。"
+    translation: "↑木内英二梦想着调查从未见过的宝可梦，会委托主角调查各式各样的宝可梦，并讲解关卡。"
     scan_box:
       - 982
       - 1389
@@ -405,7 +406,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ↓出現したポケモンの名前をタイピングすることで、そのポケモンの情報をゲットできるのだ
-    translation: ↓通过输入出现的宝可梦的名字，就能获得该宝可梦的信息。
+    translation: "↓敲出画面中出现的宝可梦名字，就能获取该宝可梦的信息。"
     scan_box:
       - 1257
       - 1141
@@ -421,7 +422,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: EMONN GAえもんが
-    translation: 电飞鼠
+    translation: "EMONN GA 电飞鼠"
     scan_box:
       - 1283
       - 1421
@@ -437,7 +438,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: 上屏
     scan_box:
       - 1216
       - 1526
@@ -454,7 +455,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: パッケージはコレだ
-    translation: 包装就是这个
+    translation: 游戏包装就是这个
     scan_box:
       - 366
       - 1552
@@ -470,7 +471,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: EMONNGAエモンガT.024モモンガポケモン
-    translation: EMONNGA电飞鼠T.024飞鼠宝可梦
+    translation: "EMONNGA 电飞鼠 T.024 飞鼠宝可梦"
     scan_box:
       - 953
       - 1575
@@ -535,7 +536,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 青葉キイ
-    translation: 青叶キイ
+    translation: 青叶奇伊
     scan_box:
       - 1250
       - 1567
@@ -551,7 +552,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: →ポケモンの調査を手伝っている女の子。主人公にいろいろアドバイスをくれる
-    translation: →协助调查宝可梦的女孩。会给主角各种建议
+    translation: "→协助调查宝可梦的女孩，会给主角提出各种建议。"
     scan_box:
       - 1330
       - 1632
@@ -567,7 +568,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ←タイピングボールでゲットしたポケモンの情報は、あとから閲覧可能
-    translation: ←用打字球捕捉到的宝可梦信息，之后可以查看
+    translation: "←用打字球收服到的宝可梦信息，之后随时可以查阅。"
     scan_box:
       - 1253
       - 1632
@@ -612,7 +613,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "遊べるコースのマップもキーボードの形をしており、60種類以上の多彩なコースでタイピングの練習をしながら遊ぶことができる。森や、水辺などさまざまな地形のコースが存在し、コースにマッチしたポケモンたちが登場する。また、同じコースでもタイピングの正確さや、すばやさによっては、珍しいポケモンと出会えることもあるらしいぞ。ポケモンはイッシュ地方のポケモンを中心に、なんと400種類以上が登場する。ゼクロムなど伝説のポケモンたちも…!?"
-    translation: "关卡地图本身也是键盘的形状，共有六十多种关卡，让玩家边玩边练习打字。森林、水边等不同环境中，会出现与环境相应的宝可梦。即使是同一关，输入得够快、够准确，也可能遇见稀有宝可梦。登场的宝可梦以合众地区为主，超过四百种，其中似乎还有捷克罗姆等传说的宝可梦……！？"
+    translation: "可供游玩的关卡地图本身也做成了键盘的形状，玩家可以在60种以上丰富多彩的关卡中边玩边练习打字。游戏中设有森林、水边等各种地形的关卡，并会出现与地形相契合的宝可梦。而且即便是同一关卡，只要打字够准、够快，似乎还有机会邂逅稀有的宝可梦。本作以合众地区的宝可梦为主，登场的宝可梦竟然多达400种以上，其中甚至可能还有捷克罗姆等传说的宝可梦……！？"
     scan_box:
       - 0
       - 180
@@ -629,7 +630,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: イッシュ地方のポケモンを中心にたくさん登場
-    translation: 以合众地区的宝可梦为中心大量登场
+    translation: 以合众地区宝可梦为主大量登场
     scan_box:
       - 389
       - 180
@@ -645,7 +646,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screenBIKUTHINIびくてぃに
-    translation: "上屏比克提尼"
+    translation: "上屏 BIKUTHINI 比克提尼"
     scan_box:
       - 380
       - 410
@@ -661,7 +662,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ←ビクティニなどイッシュ地方のポケモンも数多く登場。全ポケモンに会えるかな?
-    translation: ←比克提尼等合众地区的宝可梦也大量登场。能见到所有宝可梦吗？
+    translation: "←包括比克提尼在内，众多合众地区的宝可梦也会登场。你能遇见全部宝可梦吗？"
     scan_box:
       - 786
       - 289
@@ -693,7 +694,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: れんそく 3 16 45伝説のポケモンも…
-    translation: 连续 3 16 45 传说中的宝可梦也……
+    translation: "连击 3 16 45 传说的宝可梦也……"
     scan_box:
       - 887
       - 184
@@ -710,7 +711,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: コースもキーボードに対応
-    translation: 关卡也对应键盘
+    translation: 关卡同样对应键盘
     scan_box:
       - 293
       - 559
@@ -758,7 +759,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "←コースを選ぶ際にもキーボードを使って選択。タイピング初心者はコース選択でも練習ができるというわけだ。コースは遊べば遊びほど増えていくぞ!"
-    translation: "←选择关卡时也用键盘来选择。也就是说，打字初学者在选关卡时也能练习。关卡越玩越多！"
+    translation: "←挑选关卡时同样可以通过键盘操作。也就是说，打字新手连选关时都能顺便练习。而且关卡会越玩越多！"
     scan_box:
       - 406
       - 676
@@ -790,7 +791,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: れんそく 7 7 2310PIKATYUUぴかちゅう
-    translation: 连续 7 7 2310 PIKATYUU 皮卡丘
+    translation: "连击 7 7 2310 PIKATYUU 皮卡丘"
     scan_box:
       - 571
       - 559
@@ -806,7 +807,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↑ピカチュウなど、イッシュ地方以外のポケモンももちろん出現する。出現するポケモンはコースごとに異なるぞ
-    translation: "↑皮卡丘等合众地区以外的宝可梦当然也会出现。出现的宝可梦因关卡而异"
+    translation: "↑皮卡丘等合众地区以外的宝可梦当然也会登场。每个关卡出现的宝可梦各不相同。"
     scan_box:
       - 568
       - 846
@@ -854,7 +855,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "れんぞく 3 14 DOREDHIA どれでぃあ"
-    translation: "连续命中：3；14；DOREDHIA／どれでぃあ（裙儿小姐）"
+    translation: "连击 3 14 DOREDHIA 裙儿小姐"
     scan_box:
       - 1088
       - 614
@@ -870,7 +871,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "→コースごとにポケモンの出現方法も変化。どんな風に出てくるのか楽しみ!"
-    translation: →每个关卡中宝可梦的出现方式也会变化。会以怎样的方式出现，令人期待！
+    translation: "→不同关卡中宝可梦的登场方式也会有所变化。它们究竟会怎么现身，真令人期待！"
     scan_box:
       - 942
       - 805
@@ -887,7 +888,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 初心者〜上級者まで実力に合わせて目標を達成
-    translation: 从初学者到高级者，按实力达成目标
+    translation: 从新手到高手，按自身实力达成目标
     scan_box:
       - 26
       - 942
@@ -903,7 +904,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "最初のコースはアルファベットを1文字ずつ入力するようなコースで、使う指も1つといった感じの、初心者向けコースからスタート。初めてキーボードに触るといった人は、こういった最初の方のコースを何度も繰り返し遊ぶといいだろう。そして、そのコースを完璧にタイピングすることを目標にすれば、タッチタイピングの腕もどんどんあがっていくはずだ。自分のタイピングは完璧!と自信のある人は、登場したポケモンのスペルが表示する前、つまり姿が見えた瞬間、鳴き声が聞こえた瞬間から入力を開始できるようになれば、伝説のタイピストと呼ばれる日も近い…かも!?"
-    translation: "最初的关卡面向新手，只需逐个输入单独的字母，用到的手指也很少。第一次接触键盘的人，可以反复练习这些入门关卡。以准确输入所有内容为目标，盲打水平就会逐渐提高。已经很有信心的玩家，则可以挑战在名字的拼写出现之前，一看到宝可梦的身影、听到叫声，就立刻开始输入。这样离“传说中的打字高手”也许就不远了！？"
+    translation: "最初的关卡面向初学者，从只需逐个敲击单个字母、甚至只用一根手指就能上手的入门关开始。初次接触键盘的玩家，不妨反复游玩这些前期关卡；只要以零失误完美通完关卡为目标，盲打水平定会节节攀升。至于自认打字技艺炉火纯青的玩家，如果能在宝可梦的名字拼写显示出来之前——也就是刚瞥见身影、刚听见叫声的那一瞬间就开始抢先输入，那么离被称为“传说中的打字员”的日子……或许也就不远了！？"
     scan_box:
       - 0
       - 1028
@@ -919,7 +920,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: れんそく 20 25300
-    translation: 连续 20 25300
+    translation: "连击 20 25300"
     scan_box:
       - 0
       - 1294
@@ -935,7 +936,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ←最初は1文字の入力からはじまる。タイピング初心者は、下画面のガイドを参考に、使う指を確認しながら入力しよう
-    translation: ←最初从输入1个字符开始。打字初学者参考下屏的指南，一边确认使用的指头一边输入吧
+    translation: "←一开始从输入单个字母起步。打字新手不妨对照下屏的引导，一边确认对应手指一边敲击按键。"
     scan_box:
       - 331
       - 1300
@@ -951,7 +952,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↓コースが進むごとに入力する文字数や文字の種類が増え、じょじょにポケモンの名前を入力するようになる。慣れてきたらスピードと正確さにも気をつかおう
-    translation: ↓随着关卡推进，需要输入的字符数和字符种类增加，逐渐变成输入宝可梦的名字。习惯之后，也要注意速度和准确度
+    translation: "↓随着关卡不断推进，需要输入的字数和字母种类会逐步增多，渐渐过渡到完整输入宝可梦的名字。熟练之后，也要兼顾速度与准确度。"
     scan_box:
       - 331
       - 1479
@@ -983,7 +984,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: れんそく 2 2 510SIKIZIKAしきじか
-    translation: 连续 2 2 510SIKIZIKA 四季鹿
+    translation: "连击 2 2 510 SIKIZIKA 四季鹿"
     scan_box:
       - 331
       - 1591
@@ -1000,7 +1001,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "スピード&正確さを極め"
-    translation: "练就速度与准确度"
+    translation: "将速度与准确度练到极致"
     scan_box:
       - 1003
       - 1028
@@ -1032,7 +1033,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: れんそく 1 18
-    translation: 连续 1 18
+    translation: "连击 1 18"
     scan_box:
       - 696
       - 1028
@@ -1048,7 +1049,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "↓タイピストカードを見ると、さまざまな成績を確認できるぞ"
-    translation: "↓打开打字高手卡，就能查看各种成绩。"
+    translation: "↓查看打字员卡，就能确认各项成绩。"
     scan_box:
       - 1105
       - 1096
@@ -1064,7 +1065,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "タイピストカード\nタカシ\nしょうごう:\nビギナータイピスト\nせいかくさ: 92%\nはやさ: 1ぷんかんに 480もじ\n9/180"
-    translation: "打字高手卡\nタカシ\n称号：\n新手打字高手\n正确率：92%\n速度：每分钟 480 字\n9/180"
+    translation: "打字员卡\n高志\n称号：\n新手打字员\n正确率：92%\n速度：每分钟 480 字\n9/180"
     scan_box:
       - 1096
       - 1143
@@ -1080,7 +1081,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screen
-    translation: 上屏幕
+    translation: 上屏
     scan_box:
       - 1096
       - 1386
@@ -1096,7 +1097,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "↑コースによっては最後に手ごわいボスが登場することも。入力しにくい文字を正確に!"
-    translation: ↑根据路线不同，最后有时会出现难缠的 boss。要准确输入难打的字符！
+    translation: "↑部分关卡的最后还会出现难缠的Boss。把不好打的字母准确敲出来吧！"
     scan_box:
       - 696
       - 1348
@@ -1112,7 +1113,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "一足先に いっさのタイピング実践記\nいやぁ〜ごめんなさい！予想外におもしろいです。ぶっちゃけてしまうと最初は「タイピングソフト」って聞いて、う〜んって思っていました。ところが、いざ遊んでみるとなんとも楽しいじゃないですか。絶妙な濃度で「ポケモン」の要素が詰まっていて、タイピングの腕とポケモン知識の両方がそろわないと、なかなか高得点が出ない。自分はどちらも平均以上…と自負していたつもりだったんですが、やってみると「あーこのポケモン…なんだっけ」とか「うお、この文字タイプしにくい！」などわりと穴があったりで、なかなか満足する結果にならず、気がつけばあっという間に数時間が経過するくらい夢中で遊んでしまいました。一方、初心者の視点で見ても、下画面に指のガイドがあったりと、タイピングに必須な要素がしっかりと学べるので、初めてキーボードに触るきっかけとしては、とても優秀なんじゃないかなーと。付属のキーボードもしっかりとした作りで、とても満足度が高いです。オススメですね！"
-    translation: "抢先体验：いっさ的打字实战记\n不好意思，我得收回之前的看法！这游戏比想象中有趣得多。坦白说，最初听到“打字软件”时，我还有些犹豫，真正玩起来却非常开心。游戏把宝可梦元素融入得恰到好处，要同时有打字本领和宝可梦知识，才能拿到高分。我本来自认两项都在平均水平以上，实际玩时却发现不少短板：一会儿想不起宝可梦叫什么，一会儿又碰上很难输入的拼写。总是不满意自己的成绩，不知不觉就沉迷了好几个小时。\n对新手来说，下屏的手指引导等功能，也能帮助他们学会打字的基础。我觉得它很适合用来第一次接触键盘。附带的键盘也做得扎实，整体非常令人满意，值得推荐！"
+    translation: "抢先体验：Issa的打字实战记\n哎呀，真是对不住！这游戏出乎意料地好玩。实话实说，最初一听说是“打字软件”，我心里还嘀咕着“嗯……行不行啊”。结果真上手一玩，那叫一个停不下来！游戏里恰到好处地浓缩了《宝可梦》元素，要是打字功底和宝可梦知识缺了哪一样，都很难拿到高分。我原本还自诩这两项都在平均水准以上，实际玩起来却暴露出不少短板——一会儿冒出“啊，这只宝可梦……叫啥来着？”，一会儿又喊“哇，这串字母好难敲！”，成绩总让自己不太满意，结果不知不觉就埋头玩了好几个小时。另一方面，站在新手的角度来看，下屏配有指法引导等贴心功能，能扎扎实实地学到打字的必备要领，作为初次接触键盘的入门契机，我觉得非常出色。附带的键盘做工也相当扎实，整体满意度极高，强烈推荐！"
     scan_box:
       - 734
       - 1423
