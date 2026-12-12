@@ -50,7 +50,7 @@ entities:
   - Pokémon GO
   - 宝可梦随乐拍
   organizations:
-  - GAME FREAK
+  - Game Freak
   - Game Informer
 workflow:
   translation: human-checked

@@ -53,16 +53,16 @@ entities:
   works:
   - 宝可梦集换式卡牌游戏
   - 宝可梦 红·绿
-  - 宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布
+  - 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
   - Pokémon GO
   - 最终幻想XI
   - 剧场版 剑风传奇 黄金时代篇
   organizations:
   - 玄光社
   - Creatures
-  - 株式会社ポケモン
+  - 宝可梦公司
   - Square Enix
-  - GAME FREAK
+  - Game Freak
   - 任天堂
   - BBC
   - 大英博物馆

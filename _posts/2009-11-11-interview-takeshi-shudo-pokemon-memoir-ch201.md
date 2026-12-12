@@ -64,7 +64,7 @@ entities:
   organizations:
   - WEB Anime Style
   - OLM
-  - GAME FREAK
+  - Game Freak
   - 任天堂
 parallel_items:
 - type: "heading"

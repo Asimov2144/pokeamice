@@ -46,12 +46,11 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "蟹子"
+  - 蟹子
   works:
-    - "螺旋破坏者 轰振钻子"
+  - 螺旋破坏者
   organizations:
-    - "Game Freak"
-
+  - Game Freak
 ---
 
 <div data-gf-language-panel="zh-CN">

@@ -38,7 +38,7 @@ entities:
   works:
   - 宝可梦传说 阿尔宙斯
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 parallel_items:
 - type: image
   src: /assets/img/interviews/gamefreak-recruit-tk/mv.jpg

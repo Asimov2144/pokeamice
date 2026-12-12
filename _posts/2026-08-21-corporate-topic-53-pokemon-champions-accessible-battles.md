@@ -42,7 +42,7 @@ entities:
   - Pokémon GO
   - 宝可梦集换式卡牌游戏
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
 topics:
 - 游戏开发
 - 电子竞技

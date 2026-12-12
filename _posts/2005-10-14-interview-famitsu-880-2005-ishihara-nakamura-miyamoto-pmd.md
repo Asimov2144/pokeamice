@@ -57,8 +57,8 @@ entities:
   - 宝可梦不可思议迷宫 青之救助队·赤之救助队
   - 宝可梦 红·绿
   organizations:
-  - 株式会社ポケモン
-  - チュンソフト
+  - 宝可梦公司
+  - Chunsoft
   - 任天堂
 relations:
   related_posts:

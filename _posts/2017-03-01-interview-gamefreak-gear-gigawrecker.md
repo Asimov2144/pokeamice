@@ -48,7 +48,7 @@ entities:
   - 宝可梦 X·Y
   - Gear Project（齿轮企划）
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
   - Steam（Valve）
 recruit:
   page: interview_01

@@ -62,7 +62,7 @@ entities:
   - LINE BLOG
   - Niantic
   - 宝可梦中心
-  - 宝可梦中心 Mega东京
+  - 宝可梦中心MEGA东京
   events:
   - 全国宝可梦中心签名会
   - E3 2016

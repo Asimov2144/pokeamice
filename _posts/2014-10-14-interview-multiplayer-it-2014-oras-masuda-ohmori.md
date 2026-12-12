@@ -52,18 +52,18 @@ original_link: https://multiplayer.it/articoli/138469-pokemon-rubino-omega-ritor
 summary: '2014 年 10 月 14 日，意大利游戏媒体 Multiplayer.it 刊发记者 Umberto Moioli 于法兰克福欧洲任天堂总部撰写的《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时试玩报告与增田顺一、大森滋现场访谈。文章记录了重制版从未白镇出发、以《宝可梦 X·Y》3D 引擎重建丰缘地区并微调色彩氛围的初体验，引述增田顺一说明本作不仅深化原作情节、增补超级进化起源等新故事线，还将通过角色客串与《宝可梦 X·Y》形成叙事呼应；针对对战新机制，两位开发者阐述了超级进化与原始回归的本质差异——后者源于丰缘远古历史与宝可梦本性，与训练家羁绊无关。文章亦介绍了图鉴导航与潜行捕捉机制，以及两位主创对充实通关后内容、新增“天空”主题自由飞翔、依托二维码与网络升级的超级秘密基地、电视导航联动和回归的宝可梦华丽大赛的解说。'
 entities:
   people:
-    - 增田顺一
-    - 大森滋
+  - 增田顺一
+  - 大森滋
   works:
-    - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
-    - 宝可梦 红宝石·蓝宝石
-    - 宝可梦 X·Y
-    - 宝可梦 绿宝石
+  - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+  - 宝可梦 红宝石·蓝宝石
+  - 宝可梦 X·Y
+  - 宝可梦 绿宝石
   organizations:
-    - GAME FREAK
-    - 任天堂
-    - 欧洲任天堂
-    - Multiplayer.it
+  - Game Freak
+  - 任天堂
+  - 欧洲任天堂
+  - Multiplayer.it
 workflow:
   translation: human-checked
   proofreading: manual-verified

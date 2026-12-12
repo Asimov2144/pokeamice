@@ -211,11 +211,11 @@ topics:
 - "开发流程"
 entities:
   people:
-  - "富田裕介"
+  - 富田裕介
   works:
-  - "Pokémon GO"
+  - Pokémon GO
   organizations:
-  - "株式会社ポケモン"
+  - 宝可梦公司
 mentions:
   people:
   - "富田裕介"

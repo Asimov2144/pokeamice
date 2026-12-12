@@ -326,16 +326,16 @@ topics:
 - "传说宝可梦"
 entities:
   people:
-  - "增田顺一"
-  - "大森滋"
+  - 增田顺一
+  - 大森滋
   works:
-  - "宝可梦 欧米伽红宝石·阿尔法蓝宝石"
-  - "宝可梦 红宝石·蓝宝石"
-  - "宝可梦 X·Y"
+  - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+  - 宝可梦 红宝石·蓝宝石
+  - 宝可梦 X·Y
   organizations:
-  - "GAME FREAK"
-  - "任天堂"
-  - "Topofarmer"
+  - Game Freak
+  - 任天堂
+  - Topofarmer
 mentions:
   people: []
   works: []

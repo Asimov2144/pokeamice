@@ -42,7 +42,7 @@ entities:
   - Game Freak
   - LINE BLOG
   events:
-  - 皮卡丘大量出现
+  - 皮卡丘大量发生中
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>

@@ -44,7 +44,7 @@ entities:
   works:
   - Pokémon WONDER
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - 读卖乐园
 relations:
   related_posts:

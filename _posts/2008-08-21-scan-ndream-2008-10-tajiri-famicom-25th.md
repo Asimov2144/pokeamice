@@ -50,10 +50,10 @@ pending_review_regions: 5
 scan_set: ndream-2008-10
 entities:
   people:
-    - 田尻智
+  - 田尻智
   works:
-    - 宝可梦 红·绿
-    - 昆蒂
+  - 宝可梦 红·绿
+  - Quinty
 scan_reading_order: "listed"
 scan_page_order: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 translation_segments:

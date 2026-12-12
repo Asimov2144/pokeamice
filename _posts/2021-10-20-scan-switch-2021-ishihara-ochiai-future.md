@@ -57,18 +57,18 @@ entities:
   - J.R.R.托尔金
   works:
   - 宝可梦 红·绿
-  - 宝可梦 青
-  - 宝可梦 皮卡丘
+  - 宝可梦 蓝
+  - 宝可梦 皮卡丘版
   - 宝可梦 金·银
   - 宝可梦 红宝石·蓝宝石
   - Pokémon GO
   - 勇者斗恶龙 Walk
   - 魔戒
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - 筑波大学
   - SWITCH
-  - GAME FREAK
+  - Game Freak
   - 任天堂
   - Niantic Tokyo Studio
 relations:

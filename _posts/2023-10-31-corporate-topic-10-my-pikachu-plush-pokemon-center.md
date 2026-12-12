@@ -38,8 +38,8 @@ entities:
   works:
   - 宝可梦中心
   organizations:
-  - 株式会社ポケモン
-  - ポケモンセンター
+  - 宝可梦公司
+  - 宝可梦中心
 topics:
 - 周边商品
 - 品牌与设计

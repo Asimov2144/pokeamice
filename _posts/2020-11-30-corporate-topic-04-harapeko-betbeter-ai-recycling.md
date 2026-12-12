@@ -31,6 +31,10 @@ summary: 日本可口可乐、日本IBM与株式会社宝可梦三家公司的�
 entities:
   people: []
   works: []
+  organizations:
+  - 宝可梦公司
+  - 日本可口可乐
+  - 日本IBM
 workflow:
   fetch: live
   translation: deepseek-chat

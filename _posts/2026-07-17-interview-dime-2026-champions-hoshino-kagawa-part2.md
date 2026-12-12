@@ -50,7 +50,7 @@ entities:
   - 宝可梦对战革命
   - 宝可梦 剑·盾
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - 日本将棋連盟
   - 小学館
 topics:

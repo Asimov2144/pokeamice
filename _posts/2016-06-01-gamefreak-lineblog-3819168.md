@@ -36,7 +36,7 @@ entities:
   people:
   - 增田顺一
   - Imakuni?
-  - 齐藤Kouki
+  - 齐藤光辉
   works:
   - 宝可梦 红·绿
   - 你能说出宝可梦吗？

@@ -42,7 +42,6 @@ entities:
   - 大野達也
   works:
   - 宝可乐园 关东
-  - PokéPark KANTO
   - Pokémon WONDER
   - 宝可梦
 relations:

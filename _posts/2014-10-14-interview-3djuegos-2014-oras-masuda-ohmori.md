@@ -50,17 +50,17 @@ original_link: https://www.3djuegos.com/juegos/pokemon-rubi-omega-pokemon-zafiro
 summary: '2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 刊发于法兰克福欧洲任天堂总部媒体日完成的两小时试玩与增田顺一、大森滋现场访谈。增田顺一坦言，每天都能收到玩家呼吁重制 GBA 版《宝可梦 红宝石·蓝宝石》的留言，正是团队筹备已久并将其带到 Nintendo 3DS 的首要原因；大森滋则表示重访旧作如同与昔日自我重逢，并以更具活力的 3D 色彩力图还原日本夏日氛围。结合试玩体验，报道详述了从木守宫、火稚鸡与水跃鱼起步的开篇节奏、学习装置与面向新老玩家的难度微调，重点拆解 360 度移动与轻推摇杆潜行机制——两位主创指出，借助图鉴导航在草丛中循迹潜行捕捉，正是将当年 GBA 原版通过宝可梦叫声营造生态活力的思路再推进一步；文末亦提及乘拉帝欧斯与拉帝亚斯自由翱翔，以及新招式与新超级进化对竞技对战格局的平衡意义。'
 entities:
   people:
-    - 增田顺一
-    - 大森滋
+  - 增田顺一
+  - 大森滋
   works:
-    - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
-    - 宝可梦 红宝石·蓝宝石
-    - 宝可梦 X·Y
+  - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+  - 宝可梦 红宝石·蓝宝石
+  - 宝可梦 X·Y
   organizations:
-    - GAME FREAK
-    - 任天堂
-    - 欧洲任天堂
-    - 3DJuegos
+  - Game Freak
+  - 任天堂
+  - 欧洲任天堂
+  - 3DJuegos
 workflow:
   translation: human-checked
   proofreading: manual-verified

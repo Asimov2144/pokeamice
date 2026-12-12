@@ -53,7 +53,7 @@ entities:
   organizations:
   - 玄光社
   - Creatures
-  - 株式会社ポケモン
+  - 宝可梦公司
   - 5ban Graphics
 workflow:
   fetch: local-scan-visual

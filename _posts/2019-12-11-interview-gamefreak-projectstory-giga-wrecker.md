@@ -41,7 +41,7 @@ entities:
   - 宝可梦 黑·白
   - 宝可梦 X·Y
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: projectstory-gw
   version: '2019-12-11'

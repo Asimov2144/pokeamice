@@ -46,7 +46,7 @@ entities:
   works:
   - 超级宝可梦乱战
   - 宝可梦乱战
-  - 宝可梦立体图鉴 BW
+  - 宝可梦立体图鉴BW
 workflow:
   proofreading: manual-verified
 parallel_items:

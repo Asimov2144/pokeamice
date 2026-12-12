@@ -42,8 +42,8 @@ entities:
   - 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
   - 宝可梦 红·绿
   organizations:
-  - 株式会社ポケモン
-  - 株式会社ゲームフリーク
+  - 宝可梦公司
+  - Game Freak
   - Niantic
 parallel_items:
 - type: image

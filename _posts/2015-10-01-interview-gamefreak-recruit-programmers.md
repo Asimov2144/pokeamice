@@ -48,7 +48,7 @@ entities:
   - 圣剑传说
   - 星之卡比
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: interview_05
   version: '2015-10-26'

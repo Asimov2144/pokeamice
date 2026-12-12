@@ -37,7 +37,7 @@ entities:
   - 宝可梦 火红·叶绿
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 parallel_items:
 - type: paragraph
   original: 'We chat with the director of the new Pokemon: Fire Red and Leaf Green GBA games.'

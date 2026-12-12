@@ -45,7 +45,7 @@ entities:
   - 宝可梦 X·Y
   - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: interview_04
   version: '2015-10-26'

@@ -23,9 +23,15 @@ source_checked: '2026-11-29'
 review_scope: 原站全文现设订阅付费墙，且 Wayback Machine 暂无 2016 年公开快照；本站严格尊重付费墙边界，仅收录公开可见书目信息与简短阅读导引，未收录全文翻译或图片。
 summary: '来源记录与阅读导引。意大利《共和国报》记者 Deborah Ameri 在 2016 年《宝可梦 太阳·月亮》欧洲伦敦媒体巡回期间专访增田顺一与大森滋，原站现设付费墙，本站仅登记书目出处与公开导语信息。'
 entities:
-  people: [增田顺一, 大森滋]
-  works: [宝可梦 太阳·月亮, Pokémon GO]
-  organizations: [GAME FREAK, La Repubblica]
+  people:
+  - 增田顺一
+  - 大森滋
+  works:
+  - 宝可梦 太阳·月亮
+  - Pokémon GO
+  organizations:
+  - Game Freak
+  - La Repubblica
 ---
 
 <aside class="notice--info source-record-note" role="note"><p><strong>来源记录，不是全文翻译。</strong>原站全文现受订阅付费墙保护，本站严格尊重版权与访问限制，仅收录公开书目信息与简短导引；完整报道请前往原站订阅阅读，未转载原文全文或图片。</p></aside>

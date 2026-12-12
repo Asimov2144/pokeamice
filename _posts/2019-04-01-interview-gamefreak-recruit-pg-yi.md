@@ -43,7 +43,7 @@ entities:
   - 宝可梦 太阳·月亮
   - 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 parallel_items:
 - type: image
   src: /assets/img/interviews/2019-gamefreak-recruit-pg-yi/mv.webp

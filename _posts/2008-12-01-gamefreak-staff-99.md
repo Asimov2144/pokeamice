@@ -49,18 +49,17 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "沙丁鱼"
-    - "森本茂树"
-    - "蟹子"
-    - "卡比"
+  - 沙丁鱼
+  - 森本茂树
+  - 蟹子
+  - 卡比
   works:
-    - "宝可梦 白金"
+  - 宝可梦 白金
   organizations:
-    - "Game Freak"
+  - Game Freak
   events:
-    - "宝可梦白金发售纪念对战大会"
-    - "宝可梦世界大会"
-
+  - 宝可梦白金发售纪念对战大会
+  - 宝可梦世界锦标赛
 ---
 
 <div data-gf-language-panel="zh-CN">

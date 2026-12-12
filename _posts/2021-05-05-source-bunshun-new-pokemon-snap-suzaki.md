@@ -28,9 +28,13 @@ source_checked: '2026-11-09'
 review_scope: 原站四页问答均可读；核对书目与阅读导引，未收录全文翻译或图片。
 summary: '来源记录与阅读导引。文春采访《New 宝可梦随乐拍》总监须崎春树，谈摄影文化、宝可梦生态与相机尺度的开发试验。'
 entities:
-  people: [须崎春树]
-  works: [New 宝可梦随乐拍]
-  organizations: [バンダイナムコスタジオ, 文春オンライン]
+  people:
+  - 须崎春树
+  works:
+  - New 宝可梦随乐拍
+  organizations:
+  - 万代南梦宫工作室
+  - 文春 Online
 ---
 
 <aside class="notice--info source-record-note" role="note"><p><strong>来源记录，不是全文翻译。</strong>本站收录书目信息与简短阅读导引；完整问答请在原站阅读，未转载原文全文或图片。</p></aside>

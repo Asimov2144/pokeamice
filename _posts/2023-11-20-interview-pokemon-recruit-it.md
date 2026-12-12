@@ -21,6 +21,12 @@ outlet: 株式会社宝可梦 招聘官网 Special Interview
 interviewee: "铃木（内部技术支持）、新井（信息安全经理）、中野（网站建设与运维经理）、柴山（业务效率提升经理）"
 interviewer: 株式会社宝可梦 招聘专栏
 hero_image: /assets/img/interviews/2023-tpc-recruit-it/topimg.webp
+entities:
+  people: []
+  works: []
+  organizations:
+  - 宝可梦公司
+  - 宝可梦中心株式会社
 workflow:
   proofreading: manual-verified
 parallel_items:

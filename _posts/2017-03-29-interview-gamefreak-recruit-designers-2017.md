@@ -38,7 +38,7 @@ entities:
   works:
   - GIGA WRECKER
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: interview_03
   version: '2017-03-29'

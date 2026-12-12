@@ -54,13 +54,13 @@ original_pages:
 summary: 2016年11月5日，法国游戏媒体 Gameblog 记者 Rudy Jean-François 在伦敦 The Pokémon Company 办公室专访《宝可梦 太阳·月亮》制作人增田顺一与总监大森滋（原文分三页刊载）。大森滋重点介绍了放大角色比例、强化表情与运镜以将 Nintendo 3DS 机能推向极限的制作方向，阐释以“突破自我”为核心的剧情主题，说明二十周年契机下关都宝可梦与“阿罗拉的样子”的环境演化逻辑，对比《太阳》与《月亮》12 小时时差与《火焰纹章if》的差异，并正式确认本作随着宝可骑行机制引入而终结秘传招式，同时以各地岛屿考验和霸主宝可梦取代传统道馆。访谈末尾，增田顺一与大森滋分别分享了最喜爱的皮卡丘与卡比兽Z招式舞蹈。
 entities:
   people:
-    - 增田顺一
-    - 大森滋
+  - 增田顺一
+  - 大森滋
   works:
-    - 宝可梦 太阳·月亮
+  - 宝可梦 太阳·月亮
   organizations:
-    - GAME FREAK
-    - Gameblog
+  - Game Freak
+  - Gameblog
 workflow:
   translation: human-checked
   proofreading: manual-verified

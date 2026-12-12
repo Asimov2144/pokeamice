@@ -48,7 +48,7 @@ entities:
   people:
   - 森本茂树
   works:
-  - 昆蒂
+  - Quinty
   - 宝可梦
   organizations:
   - Game Freak

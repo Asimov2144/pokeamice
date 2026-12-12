@@ -58,7 +58,7 @@ entities:
   organizations:
   - 任天堂
   - APE
-  - GAME FREAK
+  - Game Freak
   - Creatures
   - 小学馆
 workflow:

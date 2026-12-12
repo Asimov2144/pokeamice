@@ -44,7 +44,7 @@ entities:
   - Pokémon Champions
   - Pokémon HOME
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - 日本将棋連盟
   - 小学館
 topics:

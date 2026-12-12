@@ -30,15 +30,15 @@ review_scope: 核查公开的六页日文原书影像及书目；以原页为准
 summary: 来源记录与阅读导引。续作曾考虑「时与空」命名及 DS／Wii 双平台；原页也留下选择「时与暗」、统一平台和设计 Wi-Fi 救助的背景。
 entities:
   people:
-  - 長畑成一郎
-  - 冨江慎一郎
+  - 长畑成一郎
+  - 富江慎一郎
   - 石神宏紀
   - 川村久仁美
   works:
   - 宝可梦不可思议迷宫 时之探险队·暗之探险队
   organizations:
-  - チュンソフト
-  - 株式会社ポケモン
+  - Chunsoft
+  - 宝可梦公司
 interview_id: PKMN-1409
 relations:
   related_posts:

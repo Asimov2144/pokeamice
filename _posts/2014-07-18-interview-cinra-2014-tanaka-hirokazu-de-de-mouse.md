@@ -41,7 +41,7 @@ entities:
   - DE DE MOUSE
   works:
   - MOTHER
-  - 宝可梦动画
+  - 宝可梦 动画系列
 workflow:
   fetch: live
   translation: manual

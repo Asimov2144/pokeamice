@@ -38,7 +38,7 @@ entities:
   - Pokémon WONDER
   organizations:
   - Process Art
-  - 株式会社ポケモン
+  - 宝可梦公司
   - 读卖乐园
 workflow:
   fetch: live

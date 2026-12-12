@@ -51,7 +51,7 @@ entities:
   works:
   - 宝可梦 X·Y
   organizations:
-  - GAME FREAK
+  - Game Freak
   - OVERLAP
 workflow:
   fetch: local-scan-visual

@@ -40,23 +40,22 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "妮洛莉卡"
-    - "松宫稔展"
-    - "增田顺一"
-    - "James Turner"
-    - "大村祐介"
-    - "杉森建"
-    - "一之濑刚"
+  - 妮洛莉卡
+  - 松宫稔展
+  - 增田顺一
+  - James Turner
+  - 大村祐介
+  - 杉森建
+  - 一之濑刚
   works:
-    - "宝可梦 黑·白"
-    - "宝可梦 金·银"
-    - "宝可梦 红·绿"
-    - "宝可梦 皮卡丘"
-    - "宝可梦 白金"
-    - "宝可梦 钻石·珍珠"
+  - 宝可梦 黑·白
+  - 宝可梦 金·银
+  - 宝可梦 红·绿
+  - 宝可梦 皮卡丘版
+  - 宝可梦 白金
+  - 宝可梦 钻石·珍珠
   organizations:
-    - "Game Freak"
-
+  - Game Freak
 ---
 
 <div data-gf-language-panel="zh-CN">

@@ -486,7 +486,7 @@ entities:
   - 宝可梦 红宝石·蓝宝石
   - 纸牌赛马
   organizations:
-  - GAME FREAK
+  - Game Freak
   - 2083WEB
 workflow:
   translation: human-checked

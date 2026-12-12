@@ -50,7 +50,7 @@ entities:
   - 宝可梦 红宝石·蓝宝石
   - 宝可梦 X·Y
   organizations:
-  - GAME FREAK
+  - Game Freak
   - 任天堂
 workflow:
   fetch: live

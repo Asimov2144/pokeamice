@@ -37,7 +37,7 @@ entities:
   - 宝可梦集换式卡牌游戏
   - 宝可梦中心
   organizations:
-  - The Pokémon Company
+  - 宝可梦公司
 workflow:
   fetch: live
   translation: manual-verified

@@ -519,21 +519,21 @@ topics:
 - "媒体组合"
 entities:
   people:
-  - "宇都宫崇人"
-  - "桥本拓也"
-  - "星野正昭"
-  - "须崎春树"
+  - 宇都宫崇人
+  - 桥本拓也
+  - 星野正昭
+  - 须崎春树
   works:
-  - "宝可拳 POKKÉN TOURNAMENT"
-  - "宝可梦 皮卡丘"
-  - "宝可梦 红宝石·蓝宝石"
-  - "宝可梦 动画系列"
+  - 宝可拳 POKKÉN TOURNAMENT
+  - 宝可梦 皮卡丘版
+  - 宝可梦 红宝石·蓝宝石
+  - 宝可梦 动画系列
   organizations:
-  - "The Pokémon Company"
-  - "万代南梦宫工作室"
-  - "任天堂"
-  - "Creatures"
-  - "Game Freak"
+  - 宝可梦公司
+  - 万代南梦宫工作室
+  - 任天堂
+  - Creatures
+  - Game Freak
 mentions:
   people:
   - "石原恒和"

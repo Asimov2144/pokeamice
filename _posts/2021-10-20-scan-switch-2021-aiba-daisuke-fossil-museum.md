@@ -51,8 +51,8 @@ entities:
   organizations:
   - 三笠市立博物馆
   - 国立科学博物馆
-  - The Pokémon Company
-  - GAME FREAK
+  - 宝可梦公司
+  - Game Freak
   - SWITCH
 relations:
   related_posts:

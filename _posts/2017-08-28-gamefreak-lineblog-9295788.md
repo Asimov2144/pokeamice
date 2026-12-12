@@ -53,7 +53,7 @@ entities:
   - Game Freak
   - LINE BLOG
   events:
-  - 2017年宝可梦世界锦标赛
+  - 宝可梦世界锦标赛2017
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦世界锦标赛</div>

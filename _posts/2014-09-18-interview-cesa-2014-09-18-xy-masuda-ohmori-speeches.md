@@ -51,8 +51,8 @@ entities:
   - 宝可梦 X·Y
   - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
   organizations:
-  - GAME FREAK
-  - 株式会社ポケモン
+  - Game Freak
+  - 宝可梦公司
   - CESA
 workflow:
   fetch: live

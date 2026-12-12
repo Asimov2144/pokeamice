@@ -34,16 +34,15 @@ glossary_match_count: 2
 glossary_missing_targets: []
 entities:
   people:
-    - "田尻智"
-    - "杉森建"
-    - "增田顺一"
+  - 田尻智
+  - 杉森建
+  - 增田顺一
   works:
-    - "昆蒂"
-    - "吃豆人"
-    - "铁板阵"
+  - Quinty
+  - 吃豆人
+  - 铁板阵
   organizations:
-    - "Game Freak"
-
+  - Game Freak
 ---
 
 <aside class="gf-director-translation-note"><strong>中文译稿已完成校对</strong><span>译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。</span></aside>

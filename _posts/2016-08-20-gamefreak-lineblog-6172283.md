@@ -41,7 +41,7 @@ entities:
   works:
   - 宝可梦 太阳·月亮
   - 宝可梦集换式卡牌游戏
-  - 宝可拳
+  - 宝可拳 POKKÉN TOURNAMENT
   organizations:
   - Game Freak
   - LINE BLOG

@@ -38,7 +38,7 @@ entities:
   works:
   - 宝可梦集换式卡牌游戏
   - 宝可梦 金·银
-  - 宝可梦 水晶
+  - 宝可梦 水晶版
 workflow:
   fetch: wayback
   translation: deepseek-chat

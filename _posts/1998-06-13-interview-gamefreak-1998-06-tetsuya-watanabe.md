@@ -44,7 +44,7 @@ entities:
   - 宝可梦 金·银
   - 宝可梦卡牌
   organizations:
-  - GAME FREAK
+  - Game Freak
 workflow:
   fetch: wayback
   translation: manual

@@ -59,7 +59,6 @@ entities:
   - 桥本宪明
   works:
   - 宝可乐园 关东
-  - PokéPark KANTO
 relations:
   related_posts:
   - /访谈翻译/翻译/媒体专访/interview-inside-2026-pokepark-kanto-ohno-tatsuya/

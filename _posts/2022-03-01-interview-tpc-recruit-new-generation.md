@@ -277,10 +277,10 @@ topics:
 entities:
   people: []
   works:
-  - "宝可梦 动画系列"
-  - "宝可梦中心"
+  - 宝可梦 动画系列
+  - 宝可梦中心
   organizations:
-  - "株式会社ポケモン"
+  - 宝可梦公司
 mentions:
   people: []
   works: []

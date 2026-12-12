@@ -38,7 +38,7 @@ entities:
   - 宝可梦 白金
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 original_title: 鶴田 GF staff blog
 original_link: https://web.archive.org/web/20130122112708/http://www.gamefreak.co.jp/blog/staff/?p=157
 translator: Poke Amice Studio

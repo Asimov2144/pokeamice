@@ -47,7 +47,7 @@ entities:
   - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
   - 宝可梦 X·Y
   organizations:
-  - GAME FREAK
+  - Game Freak
   - La Crème du Gaming
 workflow:
   translation: human-checked

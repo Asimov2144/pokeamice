@@ -44,7 +44,7 @@ entities:
   - 宝可梦 X·Y
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 original_title: '[Enquête] Game Freak en Dordogne : le futur de Pokémon ? GF 前往南法取材'
 original_link: https://www.pokemontrash.com/news/2017-game-freak-dordogne-enquete/
 translator: Poke Amice Studio

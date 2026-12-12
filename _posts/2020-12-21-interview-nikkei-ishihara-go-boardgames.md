@@ -84,12 +84,12 @@ topics:
 - "海外展开"
 entities:
   people:
-  - "石原恒和"
+  - 石原恒和
   works:
-  - "宝可梦 红·绿"
-  - "宝可梦集换式卡牌游戏"
+  - 宝可梦 红·绿
+  - 宝可梦集换式卡牌游戏
   organizations:
-  - "株式会社ポケモン"
+  - 宝可梦公司
 mentions:
   people: []
   works: []

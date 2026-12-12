@@ -64,7 +64,7 @@ entities:
   - 任天堂
   - Square Enix
   - KADOKAWA
-  - GAME FREAK
+  - Game Freak
 workflow:
   fetch: local-scan-visual
   translation: human-assisted

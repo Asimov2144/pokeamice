@@ -50,7 +50,7 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
-  - 宝可梦中心 Mega东京
+  - 宝可梦中心MEGA东京
   events:
   - 宝可梦 太阳·月亮发售日活动
 ---

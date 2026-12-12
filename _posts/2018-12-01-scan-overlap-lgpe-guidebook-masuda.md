@@ -43,11 +43,11 @@ entities:
   - 元宫秀介
   works:
   - 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
-  - 宝可梦 皮卡丘
+  - 宝可梦 皮卡丘版
   - 宝可梦 红·绿
   - Pokémon GO
   organizations:
-  - GAME FREAK
+  - Game Freak
   - OVERLAP
   - One-up
 workflow:

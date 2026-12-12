@@ -46,16 +46,15 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "小吉"
-    - "杉森建"
-    - "吉田宏信"
+  - 小吉
+  - 杉森建
+  - 吉田宏信
   works:
-    - "宝可梦集换式卡牌游戏"
+  - 宝可梦集换式卡牌游戏
   organizations:
-    - "Game Freak"
+  - Game Freak
   events:
-    - "2007年宝可梦世界锦标赛"
-
+  - 宝可梦世界锦标赛2007
 ---
 
 <div data-gf-language-panel="zh-CN">

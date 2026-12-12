@@ -52,7 +52,7 @@ entities:
   - 宝可梦 红·绿
   - 宝可拳 POKKÉN TOURNAMENT
   organizations:
-  - GAME FREAK
+  - Game Freak
   - Vandal
   - 任天堂
 workflow:

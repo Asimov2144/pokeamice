@@ -22,9 +22,15 @@ source_checked: '2026-11-09'
 review_scope: 官方博客原文可读；核对书目与阅读导引，转载与关联报道不重复计篇，未收录全文翻译或图片。
 summary: '来源记录与阅读导引。押野洋介、川島慶与中室牧子讨论《Pokémon Friends》的题目设计、难度和持续游玩的动力，并区分设计期待与实证结果。'
 entities:
-  people: [押野洋介, 川島慶, 中室牧子]
-  works: [Pokémon Friends]
-  organizations: [株式会社ポケモン, Wonderfy]
+  people:
+  - 押野洋介
+  - 川島慶
+  - 中室牧子
+  works:
+  - Pokémon Friends
+  organizations:
+  - 宝可梦公司
+  - Wonderfy
 ---
 
 <aside class="notice--info source-record-note" role="note"><p><strong>来源记录，不是全文翻译。</strong>本站收录书目信息与简短阅读导引；完整对谈请在原站阅读，未转载原文全文或图片。</p></aside>

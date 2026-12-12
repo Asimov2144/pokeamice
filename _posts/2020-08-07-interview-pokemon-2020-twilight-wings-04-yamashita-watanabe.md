@@ -42,7 +42,7 @@ entities:
   - 渡边叶
   works:
   - 薄明之翼
-  - 宝可梦 剑／盾
+  - 宝可梦 剑·盾
   - 宝可梦 红·绿
 workflow:
   fetch: live

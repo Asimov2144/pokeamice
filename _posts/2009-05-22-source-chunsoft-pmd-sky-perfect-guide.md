@@ -30,16 +30,16 @@ review_scope: 核查公开的七页日文原书影像及编著方书目；区分
 summary: 来源记录与阅读导引。团队谈到为什么保留原作主线、用特别篇补写配角故事，以及雪笠怪的降雪特性怎样影响了大牙狸特别篇的难度。
 entities:
   people:
-  - 長畑成一郎
+  - 长畑成一郎
   - 石神宏紀
-  - 冨江慎一郎
+  - 富江慎一郎
   - 田中絵美子
   - 川村久仁美
   works:
   - 宝可梦不可思议迷宫 空之探险队
   organizations:
-  - チュンソフト
-  - 株式会社ポケモン
+  - Chunsoft
+  - 宝可梦公司
 interview_id: PKMN-1410
 relations:
   related_posts:

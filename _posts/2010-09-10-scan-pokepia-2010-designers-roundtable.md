@@ -47,8 +47,8 @@ entities:
   works:
   - 宝可梦 黑·白
   organizations:
-  - GAME FREAK
-  - ぴあ
+  - Game Freak
+  - Pia
 workflow:
   fetch: local-scan-visual
   translation: human-assisted

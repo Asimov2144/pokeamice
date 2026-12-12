@@ -54,9 +54,9 @@ entities:
   - 宝可梦 太阳·月亮
   organizations:
   - Niantic
-  - 株式会社ポケモン
+  - 宝可梦公司
   - 任天堂
-  - GAME FREAK
+  - Game Freak
   - Creatures
 workflow:
   fetch: live

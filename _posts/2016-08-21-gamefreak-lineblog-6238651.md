@@ -42,7 +42,7 @@ entities:
   - Woomy!Gun
   works:
   - Pokémon GO
-  - 宝可拳
+  - 宝可拳 POKKÉN TOURNAMENT
   organizations:
   - Game Freak
   - LINE BLOG

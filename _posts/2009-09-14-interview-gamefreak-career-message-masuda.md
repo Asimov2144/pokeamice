@@ -33,7 +33,7 @@ entities:
   - 增田顺一
   works: []
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: career-message_sd
   version: '2009-09-14'

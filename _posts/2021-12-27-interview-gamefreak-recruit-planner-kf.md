@@ -42,7 +42,7 @@ entities:
   works:
   - Pokémon HOME
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 parallel_items:
 - type: image
   src: /assets/img/interviews/gamefreak-recruit-kf/mv.webp

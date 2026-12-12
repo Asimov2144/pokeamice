@@ -33,7 +33,7 @@ import yaml
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = Path(__file__).resolve().parents[1]
 L = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
-CUT = re.compile(r"^(parallel_items|translation_segments):", re.M)
+CUT = re.compile(r"^(?:parallel_items|translation_segments):.*?(?=^[A-Za-z_][A-Za-z0-9_-]*:|\Z)", re.M | re.S)
 
 spec = importlib.util.spec_from_file_location("xp", ROOT / "tools" / "export-docs-archive.py")
 xp = importlib.util.module_from_spec(spec)
@@ -76,9 +76,7 @@ def read_post(rel, full=False):
         return None
     head = m.group(1)
     if not full:
-        cut = CUT.search(head)
-        if cut:
-            head = head[:cut.start()]
+        head = CUT.sub("", head)
     try:
         return yaml.load(head, Loader=L) or {}
     except Exception:

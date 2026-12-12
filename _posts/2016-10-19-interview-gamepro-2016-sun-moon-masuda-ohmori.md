@@ -48,7 +48,7 @@ entities:
   works:
   - 宝可梦 太阳·月亮
   organizations:
-  - GAME FREAK
+  - Game Freak
   - GamePro.de
   - The Pokémon Company International
 workflow:

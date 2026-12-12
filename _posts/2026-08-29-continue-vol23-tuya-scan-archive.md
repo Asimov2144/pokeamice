@@ -24,6 +24,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
+entities:
+  people:
+  - 内田名人
+  organizations:
+  - CONTINUE
+  - 内阁府
+  - 财务省
 workflow:
   scan: done
   preprocess: done

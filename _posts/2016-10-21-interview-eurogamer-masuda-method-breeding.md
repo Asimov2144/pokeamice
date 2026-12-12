@@ -43,7 +43,7 @@ entities:
   - 宝可梦 太阳·月亮
   - 宝可梦 红·绿
   organizations:
-  - GAME FREAK
+  - Game Freak
   - Eurogamer
 summary: 2016年10月 Eurogamer 专访增田顺一（配套视频《What is the Masuda Method?》于 2016-10-19 发布于 Eurogamer YouTube：https://www.youtube.com/watch?v=8Ybga4ouPyQ），回顾他如何在《宝可梦 钻石·珍珠》中为鼓励全球跨地区交换而秘密加入提高异色孵化概率的代码，以及多年后在西方媒体巡回中得知玩家将其命名为“Masuda Method”（增田方法，中文圈通称“国际孵化”）时的惊讶回忆。
 parallel_items:

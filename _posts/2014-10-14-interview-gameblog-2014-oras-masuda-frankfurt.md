@@ -51,16 +51,16 @@ original_link: https://www.gameblog.fr/jeu-video/ed/impressions/pokemon-saphir-a
 summary: '2014 年 10 月 14 日，法国游戏媒体 Gameblog 刊发记者 Julien Inverno 在法兰克福欧洲任天堂总部再度接触制作人增田顺一后撰写的试玩报告。开篇回顾增田顺一当年在 GBA 版《宝可梦 红宝石·蓝宝石》同时身兼总监、作曲与游戏设计以致身心俱疲的往事，以及玩家在 Twitter 等平台的持续呼吁促成此次重制。正文以五组问答形式归纳现场所得：说明本作以《宝可梦 X·Y》全 3D 架构为基础，同时强化角色面部表情与电影化演出以改善开篇节奏；列举超级蜥蜴王、超级巨沼怪、超级蒂安希、超级勾魂眼、超级巨金怪、超级七夕青鸟、超级长耳兔、超级暴飞龙、超级呆壳兽、超级差不多娃娃、超级大比鸟（无防守）、超级大针蜂（适应力）、超级拉帝欧斯、超级拉帝亚斯与超级烈空坐等超级进化情报；概述盖欧卡与固拉多的原始回归、潜行捕捉、超级秘密基地与换装皮卡丘参赛的宝可梦华丽大赛；并转述增田团队目前专注于游戏本体、暂未规划 amiibo 联动的态度。'
 entities:
   people:
-    - 增田顺一
+  - 增田顺一
   works:
-    - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
-    - 宝可梦 红宝石·蓝宝石
-    - 宝可梦 X·Y
+  - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+  - 宝可梦 红宝石·蓝宝石
+  - 宝可梦 X·Y
   organizations:
-    - GAME FREAK
-    - 任天堂
-    - The Pokémon Company
-    - Gameblog
+  - Game Freak
+  - 任天堂
+  - 宝可梦公司
+  - Gameblog
 workflow:
   translation: human-checked
   proofreading: manual-verified

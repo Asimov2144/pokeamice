@@ -44,10 +44,10 @@ entities:
   - 石冢运升
   - 樱井伟明
   works:
-  - 超梦的逆袭 EVOLUTION
-  - 剧场版 宝可梦 超梦的逆袭
+  - 宝可梦 剧场版 超梦的逆袭 EVOLUTION
+  - 超梦的逆袭
   - 剧场版 宝可梦 就决定是你了！
-  - 宝可梦动画
+  - 宝可梦 动画系列
 workflow:
   fetch: live
   translation: manual

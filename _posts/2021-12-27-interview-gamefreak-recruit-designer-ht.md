@@ -39,7 +39,7 @@ entities:
   works:
   - 小镇英雄
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 parallel_items:
 - type: image
   src: /assets/img/interviews/gamefreak-recruit-ht/mv.webp

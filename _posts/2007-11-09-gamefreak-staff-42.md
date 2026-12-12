@@ -46,12 +46,11 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "斯蒂克"
+  - 斯蒂克
   works:
-    - "昆蒂"
+  - Quinty
   organizations:
-    - "Game Freak"
-
+  - Game Freak
 ---
 
 <div data-gf-language-panel="zh-CN">

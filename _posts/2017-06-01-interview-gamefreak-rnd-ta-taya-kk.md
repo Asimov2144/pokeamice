@@ -46,7 +46,7 @@ entities:
   - 宝可梦 太阳·月亮
   - 宝可梦 蓝
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: interview_02
   version: '2017-03-29'

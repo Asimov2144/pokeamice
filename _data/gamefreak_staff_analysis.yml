@@ -14,7 +14,7 @@ overview:
   years: 6
   translations: 209
   translation_rate: 100.0
-  source_characters: 174032
+  source_characters: 174021
   average_characters: 833
   median_characters: 748
   images: 468
@@ -287,24 +287,6 @@ people:
     title_zh: 【工作日志】开发团队谈黑白的制作
     url: /gamefreak-staff/entry-210/
     target: 拉彭
-- source: おにいさん
-  target: 哥哥
-  article_count: 10
-  share: 4.8
-  first:
-    id: 43
-    date: '2007-11-13'
-    title: ファミコンショップGF
-    title_zh: 【工作日志】2007年任天堂游戏收藏日常
-    url: /gamefreak-staff/entry-43/
-    target: 哥哥
-  last:
-    id: 170
-    date: '2010-02-19'
-    title: お着物のススメ
-    title_zh: 【工作日志】2010年和服的魅力
-    url: /gamefreak-staff/entry-170/
-    target: 哥哥
 - source: ジョニー
   target: 乔尼
   article_count: 10
@@ -341,6 +323,24 @@ people:
     title_zh: 【工作日志】2012年尝试改变工作方式
     url: /gamefreak-staff/entry-241/
     target: 沙丁鱼
+- source: おにいさん
+  target: 哥哥
+  article_count: 9
+  share: 4.3
+  first:
+    id: 43
+    date: '2007-11-13'
+    title: ファミコンショップGF
+    title_zh: 【工作日志】2007年任天堂游戏收藏日常
+    url: /gamefreak-staff/entry-43/
+    target: 哥哥
+  last:
+    id: 170
+    date: '2010-02-19'
+    title: お着物のススメ
+    title_zh: 【工作日志】2010年和服的魅力
+    url: /gamefreak-staff/entry-170/
+    target: 哥哥
 - source: マー
   target: 小玛
   article_count: 9
@@ -683,24 +683,6 @@ people:
     title_zh: 【工作日志】2011年求职与入职心得
     url: /gamefreak-staff/entry-228/
     target: 和本
-- source: ペンギン
-  target: 企鹅
-  article_count: 3
-  share: 1.4
-  first:
-    id: 173
-    date: '2010-03-12'
-    title: わたしたちの就職活動2 「“好き”を仕事にしますか？」
-    title_zh: 【工作日志】2010年求职：把喜欢变成工作
-    url: /gamefreak-staff/entry-173/
-    target: 企鹅
-  last:
-    id: 240
-    date: '2012-01-20'
-    title: 遅ればせながら……
-    title_zh: 【工作日志】2012年寒假与新年目标
-    url: /gamefreak-staff/entry-240/
-    target: 企鹅
 - source: あきら
   target: 阿基拉
   article_count: 2
@@ -827,6 +809,24 @@ people:
     title_zh: 【工作日志】开发团队谈黑白的制作
     url: /gamefreak-staff/entry-210/
     target: 特拉什
+- source: ペンギン
+  target: 企鹅
+  article_count: 2
+  share: 1.0
+  first:
+    id: 173
+    date: '2010-03-12'
+    title: わたしたちの就職活動2 「“好き”を仕事にしますか？」
+    title_zh: 【工作日志】2010年求职：把喜欢变成工作
+    url: /gamefreak-staff/entry-173/
+    target: 企鹅
+  last:
+    id: 235
+    date: '2011-09-30'
+    title: モチベーションアップの秘訣
+    title_zh: 【工作日志】2011年慢跑与动力秘诀
+    url: /gamefreak-staff/entry-235/
+    target: 企鹅
 - source: ラッティ
   target: 拉蒂
   article_count: 2

@@ -39,7 +39,7 @@ entities:
   - 杉森建
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 original_title: Game Freak Illustration Video Series Tackles The Making Of HarmoKnight And Drill Dozer
 original_link: https://www.siliconera.com/game-freak-illustration-video-series-tackles-the-making-of-harmoknight-and-drill-dozer/
 translator: Poke Amice Studio

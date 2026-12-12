@@ -37,7 +37,7 @@ entities:
   - 增田顺一
   - 原田胜弘
   works:
-  - 宝可拳
+  - 宝可拳 POKKÉN TOURNAMENT
   - Train Meister
   - Argyle Shift
   organizations:

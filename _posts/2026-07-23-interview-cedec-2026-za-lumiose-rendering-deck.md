@@ -79,7 +79,7 @@ entities:
   works:
   - Pokémon LEGENDS Z-A
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 workflow:
   fetch: cedil-pdf
   translation: deepseek-chat

@@ -52,7 +52,7 @@ entities:
   - 宝可梦 红·绿
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 original_title: Game Freak STAFF 日记
 original_link: https://web.archive.org/web/20130705083744/http://www.gamefreak.co.jp/blog/staff/?cat=6
 translator: Poke Amice Studio

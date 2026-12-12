@@ -53,9 +53,9 @@ entities:
   works:
   - Pokémon GO
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - Niantic
-  - GAME FREAK
+  - Game Freak
   - 任天堂
 workflow:
   fetch: live

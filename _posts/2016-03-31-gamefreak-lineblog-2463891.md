@@ -38,7 +38,7 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
-  - 宝可梦中心 Mega东京
+  - 宝可梦中心MEGA东京
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">真是伤透了脑筋。</div>
