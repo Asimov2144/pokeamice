@@ -29,7 +29,7 @@ issue: 2010年11月号（Vol.199）
 publisher: 毎日コミュニケーションズ
 interviewer: Nintendo DREAM 編集部
 dek: 以观光指南巡游宝可梦五大地区
-summary: 《Nintendo DREAM》2010年11月号（Vol.199）刊载的15页专题，以观光指南形式介绍宝可梦系列五大地区：合众、关都、城都、丰缘、神奥。文中提及《宝可梦 黑·白》新舞台合众地区、飞云市、天箭桥、汇合连线、音乐剧会馆，以及关都深灰科学博物馆、红莲岛喷火遗迹、发电厂、灵魂之家、月见山、七之岛，城都缘朱市、宝可梦全能竞技赛巨蛋、狩猎地带、四大塔、阿露福遗迹，丰缘烟囱山、海底洞窟、凯那市、釜炎镇温泉、绿岭宇宙中心、幻影岛与幻影之塔，神奥森之洋馆、神和镇壁画、三大湖、名胜区、野濑大湿原、毁坏的世界。编辑部另以独断选出瀑布、伴手礼、游戏城、山、钓鱼、自行车、交通工具、对战殿堂等主题的BEST 3。
+summary: 《Nintendo DREAM》2010年11月号（Vol.199）刊载的15页专题，以观光指南形式介绍宝可梦系列五大地区：合众、关都、城都、丰缘、神奥。文中提及《宝可梦 黑·白》新舞台合众地区、飞云市、天箭桥、联入、音乐剧会馆，以及关都深灰科学博物馆、红莲岛喷火遗迹、发电厂、灵魂之家、月见山、七之岛，城都圆朱市、宝可全能竞技赛巨蛋、狩猎地带、四大塔、阿露福遗迹，丰缘烟囱山、海底洞窟、凯那市、釜炎镇温泉、绿岭宇宙中心、幻影岛与幻影之塔，神奥森之洋馆、神和镇壁画、三大湖、名胜区、野原大湿地、毁坏的世界。编辑部另以独断选出瀑布、伴手礼、游戏城、山、钓鱼、自行车、交通工具、对战殿堂等主题的BEST 3。
 source_pages: P.69–P.83（15 页，另附封面/目次；2048px 页图）
 source:
   title: ニンドリだけの15ページ特別企画！ ALL ABOUT ポケットモンスター 5大地方観光ガイド
@@ -42,12 +42,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照原刊页图复核正文、图注、附栏及阅读顺序；封面按图版保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -117,7 +118,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "冒険の旅をさらに楽しむ厳選情報満載!! 5大地方観光ガイド"
-    translation: 满载让冒险之旅更添乐趣的精选信息！！五大地区观光指南
+    translation: "让冒险之旅更添乐趣的精选资讯满满！！五大地区观光指南"
     scan_box:
       - 70
       - 109
@@ -134,7 +135,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: ALL ABOUTポケットモンスター 2010最新版
-    translation: ALL ABOUT宝可梦 2010最新版
+    translation: "ALL ABOUT 宝可梦 2010最新版"
     scan_box:
       - 81
       - 854
@@ -150,7 +151,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "Contents\nP70 イッシュ地方\nP72 カントー地方\nP74 ジョウト地方\nP76 ホウエン地方\nP78 シンオウ地方\nP80 5大地方\nなんでもベスト3"
-    translation: "目录\nP70 合众地方\nP72 关都地方\nP74 城都地方\nP76 丰缘地方\nP78 神奥地方\nP80 五大地方\n各种最佳3"
+    translation: "目录\nP70 合众地区\nP72 关都地区\nP74 城都地区\nP76 丰缘地区\nP78 神奥地区\nP80 五大地区\n全类别BEST 3"
     scan_box:
       - 1089
       - 1161
@@ -166,7 +167,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 『ポケモンB・W』でイッシュ地方が登場し、『ポケットモンスター』の舞台は全5地方に。この5つの地方を、観光ガイド風に紹介するとどうなるか…そんなちょっと変わった趣向の特集をお届け！ この記事を参考に、改めていろんな地方を歩いてみてはいかが？
-    translation: 《宝可梦 黑·白》中合众地方登场，《宝可梦》的舞台由此扩展到全部五个地方。将这五个地方以观光指南的风格来介绍会是什么样子……本期就为大家送上这样一个别具趣味的专题！不妨参考本报道，重新去各个地方走一走如何？
+    translation: "随着合众地区在《宝可梦 黑·白》中登场，《宝可梦》的舞台扩展到了全部五个地区。如果以观光指南的方式来介绍这五个地区会是什么样呢……本期就为大家送上这样一个别出心裁的专题！不妨参考这篇文章，再去各个地区走一走吧。"
     scan_box:
       - 466
       - 1427
@@ -183,7 +184,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: グルメあり！ 大自然あり！ 温泉あり！
-    translation: 有美食！有自然！有温泉！
+    translation: "有美食！有大自然！有温泉！"
     scan_box:
       - 70
       - 1464
@@ -215,7 +216,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ©2010 Pokémon ©1995-2010 Nintendo / Creatures inc. / GAME FREAK inc.ポケットモンスター・ポケモン・Pokémonは任天堂・クリーチャーズ・ゲームフリークの登録商標です。
-    translation: ©2010 Pokémon ©1995-2010 Nintendo / Creatures inc. / GAME FREAK inc. 宝可梦·Pokémon是任天堂·Creatures·GAME FREAK的注册商标。
+    translation: "©2010 Pokémon ©1995-2010 Nintendo / Creatures inc. / GAME FREAK inc. 宝可梦、Pokémon是任天堂、Creatures、GAME FREAK的注册商标。"
     scan_box:
       - 736
       - 1839
@@ -244,7 +245,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "遠く遠くの新たな世界 イッシュ地方"
-    translation: "遥远的新世界——合众地区"
+    translation: "遥远彼方的新世界 合众地区"
     scan_box:
       - 736
       - 209
@@ -260,7 +261,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 具体的な攻略は今号の別冊付録を見てもらうとして、このページでは物語序盤の見どころを観光案内風に紹介していこう。とはいえ、現在明らかになっているのはまだほんの一部。この先はみんなの目で確かめてほしい。
-    translation: 具体攻略请见本期的别册附录，本页则以观光导览的风格介绍故事初期的看点。话虽如此，目前已经公开的还只是极小一部分。接下来的内容就请大家亲眼去确认吧。
+    translation: "具体攻略请见本期的别册附录，本页则以观光导览的风格，为大家介绍故事前期的看点。话虽如此，目前已知的还只是极小一部分，后面的世界就请大家亲自去探索吧。"
     scan_box:
       - 1003
       - 346
@@ -293,7 +294,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: まずは最新作『ポケモンＢ・Ｗ』の舞台となるイッシュ地方。ほかの地方からはかなり離れているということもあり、これまで見たこともない施設やポケモンがプレイヤーを待っているぞ。
-    translation: 首先是最新作《宝可梦 黑·白》的舞台——合众地区。由于这里与其它地区相距甚远，至今从未见过的设施和宝可梦正等待着玩家。
+    translation: "首先是最新作《宝可梦 黑·白》的舞台——合众地区。由于这里与其他地区相距甚远，前所未见的设施和宝可梦正等待着玩家。"
     comment: 合众地区（イッシュ地方）是《宝可梦 黑·白》的舞台，以纽约为原型。
     scan_box:
       - 679
@@ -311,7 +312,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: イッシュ地方と歴代４地方を徹底比較
-    translation: 合众地区与历代4地区彻底比较
+    translation: "合众地区与历代四个地区彻底对比"
     scan_box:
       - 466
       - 352
@@ -328,7 +329,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 他地方にはない新ポケモンが出現 新ポケモンたち
-    translation: 出现其他地区没有的新宝可梦 新宝可梦们
+    translation: "其他地区没有的新宝可梦登场 新宝可梦们"
     scan_box:
       - 663
       - 526
@@ -360,7 +361,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ←イッシュ地方では、エンディングまで新ポケモンしか飛び出してこないのだ！ 新鮮な気分で冒険が楽しめるぞ
-    translation: ←在合众地区，直到结局为止出现的都只有新宝可梦！能以新鲜的心情享受冒险。
+    translation: "←在合众地区，直到结局为止遇到的全都是新宝可梦！能怀着焕然一新的心情享受冒险。"
     scan_box:
       - 993
       - 641
@@ -376,7 +377,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: おすすめ！ハーイ！ みんな元気？ イッシュ地方のポケモンを研究しているアララギです。このイッシュ地方は、ほかの地方では見られないようなポケモンの宝庫なの！ ポケモン図鑑を渡すから、がんばってポケモンたちをその目で見てきてね。そうそう、エンディング後には「ポケシフター」でほかの地方からポケモンを連れてこられるから、今までのお気に入りポケモンとイッシュを旅することもできるわよ。
-    translation: "推荐！你好！大家都好吗？我是研究合众地区宝可梦的红豆杉博士。这个合众地区，是别处见不到的宝可梦的宝库！我会把宝可梦图鉴交给你，努力亲眼去见识宝可梦们吧。对了对了，结局之后可以用「宝可梦传送装置」从其它地区带来宝可梦，所以也能和至今中意的宝可梦一起在合众旅行哦。"
+    translation: "推荐！嗨！大家都好吗？我是研究合众地区宝可梦的红豆杉。合众地区可是其他地区见不到的宝可梦的宝库哦！我会把宝可梦图鉴交给你，加油去亲眼见识宝可梦们吧。对了对了，通关结局后可以用“宝可转移”从其他地区把宝可梦带过来，所以也能和一直喜爱的宝可梦一起游历合众哦。"
     comment: 阿拉拉基（アララギ）是《宝可梦 黑·白》中合众地区的宝可梦博士。
     scan_box:
       - 698
@@ -394,7 +395,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 過去最大規模の巨大高層都市 ヒウンシティ
-    translation: 史上最大规模的巨大高层都市 飞云市
+    translation: "史上最大规模的巨型高楼都市 飞云市"
     scan_box:
       - 668
       - 1067
@@ -426,7 +427,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: →イッシュ地方のみならず、歴代の全地方の中で最も大きな都市。立ち並ぶ高層ビルの谷間を歩こう！
-    translation: →不仅是合众地区，也是历代所有地区中最大的城市。在高楼林立的峡谷间漫步吧！
+    translation: "→不仅是合众地区，也是历代所有地区中规模最大的城市。在林立的高楼大厦间漫步吧！"
     scan_box:
       - 678
       - 1180
@@ -442,7 +443,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: チェレンです。ここが、イッシュ最大の都市ヒウンシティ……。まあ、チャンピオンを目指す僕にとっては通過点ですが。…それよりベルが迷子になったり悪い奴に絡まれたりしないか、そっちの方が心配ですね。おすすめ！
-    translation: "我是黑连。这里就是合众最大的城市飞云市……。不过，对以冠军为目标的我来说，这里只是途经点。……比起这个，我更担心白露会不会迷路，或者被坏人缠上。推荐！"
+    translation: "我是黑连。这里就是合众最大的城市飞云市……不过，对以冠军为目标的我来说，这里只是途经之地罢了。……比起这些，我更担心白露会不会迷路，或者被坏人缠上呢。推荐！"
     comment: 黑连与贝尔是《宝可梦 黑／白》中主角的两位劲敌。
     scan_box:
       - 970
@@ -459,7 +460,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: チャンピオン目指して勝ち進むのもいいけれど、寄り道しながら世界を自由に歩き回るのも『ポケットモンスター』のだいご味。最新作の舞台イッシュ地方を皮切りに、歴代作品の世界を歩き回ってみよう！
-    translation: 朝着冠军目标一路取胜固然不错，但一边绕道一边自由自在地走遍世界，也是《宝可梦》的乐趣所在。就从最新作的舞台合众地区开始，走遍历代作品的世界吧！
+    translation: "朝着冠军目标一路高歌猛进固然不错，但一路走走停停、自由自在地游历世界，也是《宝可梦》的一大乐趣。就从最新作的舞台合众地区开始，走遍历代作品的世界吧！"
     scan_box:
       - 32
       - 655
@@ -568,7 +569,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: →イッシュ地方の中央にある謎の島。ここはCギアの機能でワープすると行ける「ハイリンク」という場所だ。ワイヤレス通信の及ぶ範囲で相手の世界へとワープし、ミッションをクリアして「ハイルツリー」を育てていこう
-    translation: "→位于合众地区中央的神秘岛屿。这里是用C装置的功能传送后就能前往的名为“联入”的地方。在无线通信可及的范围内传送到对方的世界，完成任务并培育“释出之树”吧。"
+    translation: "→位于合众地区中央的神秘岛屿。这里就是通过C装置的功能传送前往的“联入”。在无线通信覆盖范围内传送到对方的世界，完成任务来培育“释出之树”吧。"
     comment: C装置是《宝可梦 黑／白》中集通信、地图等功能于一体的装置。
     scan_box:
       - 278
@@ -585,7 +586,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "ヤッホー！マコモで〜す。アタシが作ったCギアを使えば、このハイリンクへ行ったり、もっとすごいこともできるよ。サンヨウシティの研究室に来てね!!"
-    translation: "呀吼！我是真菰～。只要使用我制作的C装置，就能前往这个联入，还能做到更厉害的事哦。请来三曜市的研究室找我!!"
+    translation: "呀吼！我是真菰～用我制作的C装置，不仅能前往联入，还能做到更厉害的事哦。记得来三曜市的研究室找我！！"
     comment: 真菰是《宝可梦 黑／白》中研究宝可梦梦境世界的博士。
     scan_box:
       - 303
@@ -619,7 +620,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 橋マニア垂涎の大橋がいっぱいイッシュ地方橋巡り
-    translation: 桥梁狂热者垂涎的大桥众多 合众地区桥梁巡游
+    translation: "令桥梁迷垂涎的众多大桥 合众地区桥梁巡游"
     scan_box:
       - 941
       - 1587
@@ -669,7 +670,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 廃墟マニア歓喜の地ゆめのあとち
-    translation: 废墟狂热者欢欣之地 梦的遗址
+    translation: "废墟迷欢欣鼓舞之地 梦的遗址"
     scan_box:
       - 547
       - 1311
@@ -734,7 +735,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "↑お気に入りのポケモンをアクセサリーでドレスアップし、パフォーマンスを!!"
-    translation: ↑用配饰把喜爱的宝可梦盛装打扮，进行表演！！
+    translation: "↑用饰品把喜爱的宝可梦盛装打扮一番，登台表演吧！！"
     scan_box:
       - 77
       - 1219
@@ -750,7 +751,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ↓ほかの地方にはない娯楽施設。ポケモンたちが演じるミュージカルが楽しめるのだ
-    translation: ↓其他地区没有的娱乐设施。可以欣赏宝可梦们演出的音乐剧
+    translation: "↓其他地区所没有的娱乐设施，可以欣赏宝可梦们演出的音乐剧。"
     scan_box:
       - 301
       - 1038
@@ -924,7 +925,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 自然と文化が調和する地 カントー地方
-    translation: 自然与文化和谐之地 关都地区
+    translation: "自然与文化交融之地 关都地区"
     scan_box:
       - 33
       - 201
@@ -940,7 +941,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 『ポケモンFR・LG』の舞台となるカントー地方。西側はジョウト地方とつながっており、『ポケモンHG・SS』では殿堂入り後に行き来できる。気の向くまま、カントー地方の名所を訪ね歩こう！
-    translation: "作为《宝可梦FR·LG》舞台的关都地方。西侧与城都地方相连，在《宝可梦HG·SS》中登入殿堂后便可往来。随心所欲地走访关都地方的名胜吧！"
+    translation: "《宝可梦 火红·叶绿》的舞台便是关都地区。其西侧与城都地区相连，在《宝可梦 心金·魂银》中进入殿堂后即可自由往来。随心所欲地走访关都地区的名胜吧！"
     scan_box:
       - 33
       - 379
@@ -957,7 +958,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 太古のロマンを歴史で学ぶニビかがくはくぶつかん
-    translation: 在历史中学习太古浪漫 深灰科学博物馆
+    translation: "从历史中感受远古浪漫 深灰科学博物馆"
     scan_box:
       - 110
       - 514
@@ -973,7 +974,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ニビシティにある。古代のカセキが展示されており、カセキを持ちこめばポケモンに復元してくれることも
-    translation: 位于深灰市。馆内展示着古代的化石，若将化石带来，还能帮你复原成宝可梦。
+    translation: "位于深灰市。馆内展示着古代化石，把化石带去的话，还能帮你复原成宝可梦。"
     scan_box:
       - 33
       - 623
@@ -1069,7 +1070,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "おれはニビジムリーダーのタケシ！ いわタイプのエキスパートだ!! 科学博物館でカセキを見たら、ぜひおれのジムでいわタイプのわざも見ていってくれ！おすすめ！"
-    translation: 我是深灰道馆馆主小刚！岩石属性的专家！！在科学博物馆看完化石后，也请务必来我的道馆看看岩石属性的招式！强烈推荐！
+    translation: "我是深灰道馆馆主小刚！岩石属性的专家！！在科学博物馆看完化石后，也请务必来我的道馆见识一下岩石属性的招式！推荐！"
     comment: 深灰科学博物馆即深灰市的科学博物馆。
     scan_box:
       - 55
@@ -1098,7 +1099,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "自然の脅威を目の当たりに!!グレンじま噴火跡"
-    translation: 亲眼目睹自然的威胁！！红莲岛喷火遗迹
+    translation: "亲眼目睹大自然的威力！！ 红莲岛喷火遗迹"
     scan_box:
       - 544
       - 365
@@ -1114,7 +1115,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ふんか しただけで まち ひとつ なくなっちまった
-    translation: 仅仅一次喷发，一座城镇就消失了
+    translation: "仅仅一次火山喷发，整座城镇就没了"
     scan_box:
       - 478
       - 639
@@ -1162,7 +1163,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 『ポケモンHG・SS』のグレンじま。火山の噴火でジムが埋まってしまう
-    translation: 《宝可梦 心金·魂银》中的红莲岛。道馆因火山喷发而被掩埋
+    translation: "《宝可梦 心金·魂银》中的红莲岛，道馆因火山喷发而被掩埋。"
     scan_box:
       - 468
       - 709
@@ -1178,7 +1179,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "『ポケモンFR・LG』のころは、ジムやポケモン屋敷が立ち並んでいた"
-    translation: "在《宝可梦 火红·叶绿》的时代，道馆和宝可梦屋还鳞次栉比。"
+    translation: "在《宝可梦 火红·叶绿》的时代，这里还林立着道馆和宝可梦屋。"
     scan_box:
       - 468
       - 770
@@ -1206,7 +1207,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 暮らしを支える発電所見学カントーはつでんしょ
-    translation: 参观支撑生活的大发电所 关都发电所
+    translation: "参观支撑日常生活的发电厂 关都发电厂"
     scan_box:
       - 970
       - 360
@@ -1222,7 +1223,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 10ばんどうろから「なみのり」で進んだ先にある発電所。フル回転する巨大モーターは迫力満点！ 発電所の前に伝説のポケモン・サンダーがいることも
-    translation: 从10号道路用「冲浪」前进后到达的发电厂。全速运转的巨大马达极具震撼力！发电厂前有时还会出现传说的宝可梦——闪电鸟。
+    translation: "从10号道路使用“冲浪”前行即可抵达的发电厂。全速运转的巨大马达魄力十足！发电厂门前有时还会出现传说的宝可梦——闪电鸟。"
     scan_box:
       - 893
       - 469
@@ -1271,7 +1272,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: シオンタウンにあるポケモンの霊びょう。この地に長く住んでいるフジ老人が、ポケモンたちの霊をなぐさめている。ぜひ立ち寄って祈りをささげよう
-    translation: 位于紫苑镇的宝可梦灵墓。长期居住于此的富士老人，在此安抚宝可梦们的灵魂。请务必顺道前来献上祈祷。
+    translation: "位于紫苑镇的宝可梦灵庙。长居于此的富士老人一直在这里告慰宝可梦们的灵魂。请务必顺道前来祈祷吧。"
     comment: 紫苑镇为关都地区城镇，其宝可梦塔在初代中即为宝可梦墓地。
     scan_box:
       - 1200
@@ -1364,7 +1365,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "集まれ! フードファイターグルメ タマムシ食堂"
-    translation: 集结吧！大胃王美食 玉虹食堂
+    translation: "集结吧！大胃王 美食 玉虹食堂"
     scan_box:
       - 185
       - 174
@@ -1396,7 +1397,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "スモモ『もぐもぐっ もぐもぐっおおぐいコンテストっ!!"
-    translation: "阿李“嚼嚼、嚼嚼，大胃王比赛！！”"
+    translation: "阿李：“嚼嚼、嚼嚼，大胃王比赛！！”"
     comment: 小菘为神奥地区道馆馆主，此处以大吃形象登场。
     scan_box:
       - 117
@@ -1445,7 +1446,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "あたし、シンオウ地方から来たスモモっていいます。もぐっ。強いってどういうことか自分でよく分かってないんですけど、もぐもぐっ。おかわり持ってきてください!"
-    translation: "我叫阿李，是从神奥地区来的。嚼。虽然我自己也不太清楚什么叫强，嚼嚼。请再给我来一碗！"
+    translation: "我叫阿李，是从神奥地区来的。（嚼）虽然我自己也不太明白什么才是强大……（嚼嚼）请再来一碗！"
     scan_box:
       - 408
       - 465
@@ -1461,7 +1462,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "タマムシ食堂では、大食い大会を開催中。大物フードファイターが参戦!?"
-    translation: 玉虹食堂正在举办大胃王比赛。大胃王美食家即将参战！？
+    translation: "玉虹食堂正在举办大胃王比赛。重量级大胃王参战！？"
     scan_box:
       - 116
       - 520
@@ -1477,7 +1478,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "あたしはカスミ! ハナダのジムリーダーよ!この岬からの風景が好きでよく来るんだけど、デート中にちゃちゃを入れる「オジャマムシ」がいるのよね。もしかしてアンタもそのクチ?戦いたければハナダのジムに来なさいよ!!"
-    translation: "我是小霞！华蓝道馆的道馆馆主！我喜欢这个海角的风景，经常来，可是总有个在约会时跑来捣乱的“捣蛋虫”。难道你也是那种人？想对战就到华蓝道馆来！！"
+    translation: "我是小霞！华蓝道馆的馆主！我喜欢这个海角的风景，经常会来，可总有在人家约会时跑来搅局的“讨厌鬼”。难道你也是那种人？想对战的话就到华蓝道馆来！！"
     comment: 小霞为华蓝市道馆馆主，此处为关都地区。
     scan_box:
       - 762
@@ -1495,7 +1496,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 夕日をバックに、いとしい人と…デート 岬の高台
-    translation: 以夕阳为背景，与心爱之人……约会 海角高台
+    translation: "以夕阳为背景，与心爱之人…… 约会 海角高台"
     scan_box:
       - 1003
       - 199
@@ -1527,7 +1528,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: カスミ『ここから みる ゆうひが
-    translation: 小霞「从这里看到的夕阳
+    translation: "小霞：“从这里看到的夕阳"
     scan_box:
       - 1032
       - 512
@@ -1543,7 +1544,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "とっても すきなの!"
-    translation: 我非常喜欢！」
+    translation: "我非常喜欢！”"
     scan_box:
       - 1032
       - 537
@@ -1607,7 +1608,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 条件を満たせば、カスミと記念写真を撮れる。カスミは主人公よりもみずタイプのポケモンに夢中だけど…
-    translation: 满足条件的话，就能和小霞拍纪念照。不过小霞比起主角，更迷恋水属性的宝可梦……
+    translation: "满足条件的话，就能和小霞拍纪念照。不过比起主角，小霞还是更迷恋水属性的宝可梦……"
     scan_box:
       - 1085
       - 594
@@ -1656,7 +1657,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "Upper screen月曜日の夜にくると、月をバックにしたピッピたちの舞いが見られる。必見!"
-    translation: 上屏 周一夜晚前来，就能看到皮皮们以月亮为背景起舞。必看！
+    translation: "上屏幕 周一夜晚前来，就能看到皮皮们在月光下翩翩起舞，必看！"
     scan_box:
       - 111
       - 918
@@ -1683,7 +1684,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: おみやげ屋もある。記念に「ピッピにんぎょう」などはいかが?
-    translation: 这里也有特产店。买「皮皮玩偶」等作为纪念如何？
+    translation: "这里还有纪念品店，买个“皮皮玩偶”之类的留作纪念如何？"
     scan_box:
       - 433
       - 692
@@ -1699,7 +1700,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ポケモンの きを ひかせる どうぐ。やせいポケモンとの せんとうから
-    translation: "吸引宝可梦注意力的道具。使用后可以从与野生宝可梦的战斗中"
+    translation: "能吸引宝可梦注意的道具。在和野生宝可梦的战斗中"
     scan_box:
       - 459
       - 905
@@ -1715,7 +1716,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ぜったいに にげられる。
-    translation: 一定能逃走。
+    translation: "绝对可以逃走。"
     scan_box:
       - 459
       - 942
@@ -1748,7 +1749,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ナナシマ 『ポケモンFR・LG』で行ける魅惑の島々
-    translation: 七之岛 在《宝可梦FR·LG》中可前往的魅惑群岛
+    translation: "七之岛 在《宝可梦 火红·叶绿》中可以前往的魅惑群岛"
     scan_box:
       - 123
       - 1026
@@ -1780,7 +1781,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "『ポケモンFR・LG』なら、クチバシティの港から「ナナシマ」という島々へ行ける。ナナシマはその名のとおり、「1のしま」から「7のしま」までの7つの島々で成り立っており、カントーとはまた違った自然や施設がめじろ押し! その見どころをいくつかピックアップしよう。"
-    translation: 在《宝可梦FR·LG》中，可以从枯叶市的港口前往名为“七之岛”的群岛。七之岛正如其名，由“1之岛”到“7之岛”共七座岛屿组成，与关都截然不同的自然风光和设施琳琅满目！这里挑出几处看点介绍。
+    translation: "在《宝可梦 火红·叶绿》中，可以从枯叶市的港口前往名为“七之岛”的群岛。七之岛正如其名，由“1之岛”到“7之岛”共七座岛屿组成，与关都风貌迥异的自然风光和设施应接不暇！下面就来精选几处看点为大家介绍。"
     comment: 枯叶市在术语表中未列出，此处按通行译名处理。
     scan_box:
       - 104
@@ -1798,7 +1799,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 波音がしのぶポケモンの思い出みる おもいでとう
-    translation: "波声中的宝可梦回忆 回忆之塔"
+    translation: "在涛声中追忆宝可梦的往事 赏景 回忆之塔"
     scan_box:
       - 481
       - 1133
@@ -1830,7 +1831,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 大好きだったポケモンの霊をなぐさめる石の塔。
-    translation: 安抚曾深爱的宝可梦之灵的石塔。
+    translation: "告慰曾深爱的宝可梦之灵的石塔。"
     scan_box:
       - 707
       - 1214
@@ -1846,7 +1847,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ミックスオレを もうひとつ
-    translation: 再来一杯果汁牛奶
+    translation: "要再拿一瓶果汁牛奶"
     scan_box:
       - 440
       - 1350
@@ -1862,7 +1863,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: おそなえして あげますか?はいいいえ
-    translation: 要供奉上去吗？是 否
+    translation: "供奉上去吗？ 是／否"
     scan_box:
       - 440
       - 1370
@@ -1890,7 +1891,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 四天王も訪れるいやしの湯おんせん ともしび温泉
-    translation: 四天王也会造访的疗愈温泉 灯火温泉
+    translation: "四天王也会造访的疗愈之汤 温泉 灯火温泉"
     scan_box:
       - 156
       - 1368
@@ -1954,7 +1955,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 1のしまにあるともしび温泉。疲れをいやすため、四天王のシバが訪れることもあるという
-    translation: "位于1之岛的灯火温泉。据说为了消除疲劳，四天王的希巴也会前来。"
+    translation: "位于1之岛的灯火温泉。据说为了消除疲劳，四天王希巴也会前来造访。"
     scan_box:
       - 219
       - 1653
@@ -1971,7 +1972,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "7つの石室にアンノーンが!!まなぶ アスカナいせき"
-    translation: 7个石室中有未知图腾！！去了解吧 阿斯卡纳遗迹
+    translation: "7座石室里竟有未知图腾！！ 探索 阿斯卡纳遗迹"
     scan_box:
       - 473
       - 1421
@@ -2003,7 +2004,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "7つの石室で構成された遺跡。中ではアンノーンが出現!"
-    translation: 由7个石室构成的遗迹。里面会出现未知图腾！
+    translation: "由7座石室构成的遗迹，里面会出现未知图腾！"
     scan_box:
       - 408
       - 1743
@@ -2080,7 +2081,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 歴史が薫る いにしえの地 ジョウト地方
-    translation: 历史飘香 古老之地 城都地区
+    translation: "古韵悠长的古老之地 城都地区"
     scan_box:
       - 91
       - 219
@@ -2096,7 +2097,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 『ポケモンHG・SS』の舞台となるのが、このジョウト地方。エンジュシティを筆頭に、歴史を感じさせる史跡が数多く残されている。ちなみにポケスロンドームやサファリゾーン、うずもれのとうは、GBC対応ソフト『ポケモン金・銀』にはなかった場所。歴史と革新の融合する生まれ変わった古都の魅力を、たっぷりと味わってほしい。
-    translation: "《宝可梦 心金·魂银》的舞台便是这片城都地区。以圆朱市为首，这里保留着众多能让人感受到历史的史迹。顺带一提，宝可全能竞技赛巨蛋、狩猎地带和埋藏之塔，是GBC对应软件《宝可梦 金·银》中没有的地点。请尽情品味这座历史与革新交融、焕然一新的古都之魅力。"
+    translation: "《宝可梦 心金·魂银》的舞台便是这片城都地区。以圆朱市为首，这里保留着众多充满历史厚重感的史迹。顺带一提，宝可全能竞技赛巨蛋、狩猎地带和埋藏之塔，都是GBC版《宝可梦 金·银》中所没有的地点。请尽情品味这片历史与革新交融、焕然一新的古都魅力吧。"
     scan_box:
       - 88
       - 389
@@ -2140,7 +2141,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↓エンジュシティを中心としたジョウトのイメージイラスト。遠くに見えるのはカントーのシロガネやまだ→まいこはんたちが舞い踊る「かぶれんじょう」。和の魅力を満喫させてくれる、エンジュシティならではの場所だ
-    translation: "↓以圆朱市为中心的城都印象插画。远处能看到的是关都的白银山→舞妓们翩翩起舞的“歌舞练习场”。这里是能让人充分享受和风魅力的圆朱市独有之地"
+    translation: "↓以圆朱市为中心的城都印象插画，远处能看到的是关都的白银山。→舞妓们翩翩起舞的“歌舞练场”。这里是能够充分享受和风魅力的圆朱市独有之地。"
     scan_box:
       - 84
       - 604
@@ -2183,7 +2184,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ほんとは ポケモンの
-    translation: 其实 是宝可梦的
+    translation: "其实是宝可梦的"
     scan_box:
       - 539
       - 760
@@ -2215,7 +2216,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 僕はマツバ。エンジュのジムリーダーだよ。この街には伝説のポケモンにまつわる言い伝えが、数多く残されている。歴史の一端に触れてほしいねおすすめ！
-    translation: "我是松叶。圆朱的道馆馆主哦。这座城市里留存着许多与传说的宝可梦有关的传说。希望你能接触到历史的一角。推荐！"
+    translation: "我是松叶，圆朱道馆的馆主。这座城市里流传着许多关于传说的宝可梦的古老故事，希望你能来感受一下历史的一角。推荐！"
     scan_box:
       - 520
       - 834
@@ -2259,7 +2260,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↓→ポケモンたちのスポーツの祭典「ポケスロン」を開催中。タッチペンを使う10種の競技に挑戦だ！
-    translation: "↓→宝可梦们的运动盛典“宝可全能竞技赛”正在举办中。用触控笔挑战10种竞技项目吧！"
+    translation: "↓→宝可梦们的运动盛会“宝可全能竞技赛”正在举办中。用触控笔挑战10种竞技项目吧！"
     scan_box:
       - 946
       - 506
@@ -2275,7 +2276,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: Touch screenこうたい
-    translation: 触摸屏切换
+    translation: "触摸屏 替换"
     scan_box:
       - 1122
       - 508
@@ -2339,7 +2340,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: "はーい！ うちがアカネちゃん!! ジャージを用意しとくから、ぜひポケスロンドームに寄ってやー！おすすめ！"
-    translation: "好嘞！我就是小茜哦！！我会准备好运动服，请务必来宝可全能竞技赛巨蛋玩哦！强烈推荐！"
+    translation: "嗨——！我就是小茜哦！！我会把运动服准备好，一定要来宝可全能竞技赛巨蛋玩呀！推荐！"
     scan_box:
       - 954
       - 940
@@ -2426,7 +2427,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ジョウト各地の塔を回ろう4大塔巡り マダツボミのとう
-    translation: 巡游城都各处的塔 4大塔巡礼 喇叭芽之塔
+    translation: "巡游城都各处的塔 四大塔巡礼 喇叭芽之塔"
     scan_box:
       - 944
       - 1767
@@ -2442,7 +2443,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →キキョウシティにある3階建ての塔。中ではお坊さんたちが修行をしている
-    translation: →位于桔梗市的三层塔。里面有僧侣们在修行
+    translation: "→位于桔梗市的三层高塔，里面有僧侣们在修行。"
     scan_box:
       - 938
       - 1593
@@ -2491,7 +2492,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →かつてはスズのとうと並んで建っていたが、落雷によって焼け落ちてしまった
-    translation: →过去曾与铃铛塔并立而建，却因落雷被烧毁。
+    translation: "→过去曾与铃铛塔并立而建，却因落雷而被烧毁。"
     comment: 铃铛塔即缘朱市的钟之塔，与烧焦塔原本成对。
     scan_box:
       - 1199
@@ -2552,7 +2553,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →47ばんどうろにある遺跡。大昔の塔が、天変地異で埋もれてしまったものか？
-    translation: →位于47号道路的遗迹。远古时代的塔，莫非是因天灾地变而被埋没？
+    translation: "→位于47号道路的遗迹。莫非是远古时代的塔因天灾地变而被掩埋了吗？"
     scan_box:
       - 947
       - 1237
@@ -2568,7 +2569,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: Upper screenカイオーガ『ぎゅらりゅるるるる！』
-    translation: 上屏 盖欧卡「咕噜噜噜噜噜！」
+    translation: "上屏幕 盖欧卡：“咕噜噜噜噜噜！”"
   - speaker: body
     type: paragraph
     kind: text
@@ -2578,7 +2579,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "→エンジュシティにそびえ立つ10階建ての塔。選ばれたトレーナーの前には、伝説のポケモンが姿を現すという"
-    translation: "→矗立于圆朱市的十层高塔。据说，传说的宝可梦会在获选的训练家面前现身。"
+    translation: "→矗立于圆朱市的十层高塔。据说，传说的宝可梦会在被选中的训练家面前现身。"
     scan_box:
       - 1254
       - 1006
@@ -2611,7 +2612,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "むしポケモンの聖地 しぜんこうえん"
-    translation: "虫属性宝可梦的圣地——自然公园"
+    translation: "虫属性宝可梦的圣地 自然公园"
     scan_box:
       - 515
       - 1761
@@ -2638,7 +2639,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ゆうしょうした ニンドリさんには みずのいしを さしあげます
-    translation: "向获胜的“ニンドリ”赠送水之石。"
+    translation: "谨向获胜的Nindori赠送水之石。"
     scan_box:
       - 672
       - 1516
@@ -2671,7 +2672,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ↑毎週火・木・土曜日にむしとりたいかいが開催される。強そうなむしポケモンを捕獲！
-    translation: ↑每周二、四、六举办捕虫大会。捕获看起来很强的虫宝可梦！
+    translation: "↑每周二、四、六都会举办捕虫大会。去捕获看起来很强的虫属性宝可梦吧！"
     scan_box:
       - 591
       - 1434
@@ -2687,7 +2688,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 僕、ツクシ！ むしポケモンって奥が深いんだ。しぜんこうえんで研究しようね！
-    translation: 我是阿笔！虫属性宝可梦可是很有深度的。到自然公园来研究吧！
+    translation: "我是阿笔！虫属性宝可梦可是大有学问的，一起来自然公园研究吧！"
     comment: 阿笔是《宝可梦 心金／魂银》中桧皮镇的道馆馆主，擅长虫属性。
     scan_box:
       - 101
@@ -2704,7 +2705,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ↑ポケモンを捕るも良し、のんびり過ごすも良し
-    translation: ↑捕捉宝可梦也好，悠闲度过也好
+    translation: "↑捕捉宝可梦也好，悠闲散步也好。"
     scan_box:
       - 84
       - 1534
@@ -2721,7 +2722,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 自分だけのサファリを作ろうサファリゾーン
-    translation: 打造只属于自己的狩猎地带 狩猎地带
+    translation: "打造只属于自己的狩猎区 狩猎地带"
     scan_box:
       - 518
       - 1321
@@ -2737,7 +2738,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →ジョウトのサファリゾーンは、地形を自由に入れ替える「エリアカスタム」が可能だ
-    translation: →城都的狩猎地带可以自由更换地形，进行“区域自定义”
+    translation: "→城都的狩猎地带可以自由更换地形，进行“区域自定义”。"
     scan_box:
       - 518
       - 1212
@@ -2753,7 +2754,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: Touch screen
-    translation: "下屏幕"
+    translation: "触摸屏"
     scan_box:
       - 811
       - 1288
@@ -2769,7 +2770,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: エリアを どうする？もどる
-    translation: 区域要 怎么办？返回
+    translation: "要对区域做什么？ 返回"
     scan_box:
       - 686
       - 1106
@@ -2785,7 +2786,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →さまざまな形のブロックを置くことで、そのエリアに出てくるポケモンが変化することも
-    translation: →通过放置各种形状的方块，该区域出现的宝可梦也会发生变化
+    translation: "→通过放置各种形状的方块，该区域出现的宝可梦也会随之变化。"
     scan_box:
       - 765
       - 987
@@ -2817,7 +2818,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: きりかぶを おきました！
-    translation: 放置了 树桩！
+    translation: "放置了树桩！"
     scan_box:
       - 614
       - 995
@@ -2834,7 +2835,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "謎を解くとアンノーンが!? アルフのいせき"
-    translation: "解开谜团就能见到未知图腾！？阿露福遗迹"
+    translation: "解开谜团就能见到未知图腾！？ 阿露福遗迹"
     scan_box:
       - 96
       - 1313
@@ -2850,7 +2851,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ↑石版のパズルやアンノーン文字のメッセージなど、さまざまな謎が秘められている遺跡だ
-    translation: ↑石板拼图、未知图腾文字的信息等，这座遗迹隐藏着各种各样的谜团
+    translation: "↑石板拼图、未知图腾文字的讯息等，这座遗迹中隐藏着各种各样的谜团。"
     scan_box:
       - 339
       - 1221
@@ -2893,7 +2894,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 『ポケモンHG・SS』では、あちこちにカメラおやじのゲンジーがおり、話しかけると記念写真を撮ってくれる。曜日でゲンジーの居場所が変わるので、右の表を参考に撮影したい場所と曜日をチェックしておこう。撮った写真は自分のパソコンで見られるぞ。
-    translation: "在《宝可梦 心金·魂银》中，各地都有相机大叔ゲンゾー，和他搭话就会帮你拍纪念照。ゲンゾー所在的地点会随星期变化，所以请参考右表，事先确认好想拍照的地点和星期。拍下的照片可以在自己的电脑里查看。"
+    translation: "在《宝可梦 心金·魂银》中，各地都能遇到相机大叔ゲンゾー，向他搭话就会帮你拍纪念照。ゲンゾー出没的地点会随星期而变化，请参考右表，确认好想拍照的地点与星期吧。拍下的照片可以在自己的电脑里查看。"
     scan_box:
       - 1051
       - 592
@@ -2925,7 +2926,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "いがいな ところで コンニチワ！"
-    translation: "没想到会在这里见面！"
+    translation: "没想到会在这里遇见你，你好呀！"
     scan_box:
       - 1173
       - 449
@@ -2957,7 +2958,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →カメラおやじのゲンジーに話しかければ、一緒に記念撮影ができる
-    translation: "→和相机大叔ゲンゾー搭话，就能一起拍纪念照"
+    translation: "→向相机大叔ゲンゾー搭话，就能一起拍纪念照。"
     scan_box:
       - 1060
       - 457
@@ -3011,7 +3012,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ※1…コガネジム攻略後 ※2…むしとりたいかい開催中を除く ※3…イブキからわざマシンを入手したあと
-    translation: "※1…攻略满金道馆后 ※2…捕虫大会举办期间除外 ※3…从伊吹那里获得招式学习器之后"
+    translation: "※1……攻略满金道馆后 ※2……捕虫大会举办期间除外 ※3……从小椿那里获得招式学习器之后"
     scan_box:
       - 125
       - 250
@@ -3057,7 +3058,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "マグマ沸き立つ自然の脅威!えんとつやま"
-    translation: 岩浆沸腾的自然威胁！烟囱山
+    translation: "岩浆翻涌的大自然威力！ 烟囱山"
     scan_box:
       - 110
       - 399
@@ -3073,7 +3074,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: わたしがマグマ団のリーダー、マツブサだ。マグマ吹き出すえんとつやま…まさに増えゆく大地の象徴。ぜひ皆さんに見てもらい、大地のすばらしさを感じとってほしいものだ。あ、途中のデコボコさんどうにはアジトへの隠し通路などないから、見物は無用だぞ。
-    translation: 我是熔岩队的首领赤焰松。岩浆喷涌的烟囱山……正是不断增长的大地的象征。希望各位务必亲眼看看，感受大地的美妙。啊，途中的凹凸山道并没有什么通往基地的秘密通道，不必去看了。
+    translation: "我是熔岩队的首领赤焰松。岩浆喷涌的烟囱山……正是不断扩展的大地的象征。希望各位务必亲眼看看，感受大地的美妙。啊，途中的凹凸山道并没有什么通往基地的秘密通道，不必去参观了。"
     scan_box:
       - 468
       - 373
@@ -3089,7 +3090,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: ←頂上近くまでロープウェイで来られるので、あまり長く歩きたくない人でも火山見物が楽しめる
-    translation: ←乘缆车可以来到接近山顶的地方，所以不太想走长路的人也能欣赏火山景色
+    translation: "←乘缆车可以直达接近山顶的地方，不太想走长路的人也能轻松观赏火山。"
     scan_box:
       - 307
       - 514
@@ -3105,7 +3106,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: →近くのデコボコさんどうの途中に、妙な場所が?
-    translation: →在附近的凹凸山道途中，有个奇怪的地方？
+    translation: "→附近的凹凸山道途中，有个奇怪的地方？"
     scan_box:
       - 41
       - 694
@@ -3121,7 +3122,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: "↓マグマ沸き立つ巨大な火口。これぞ大自然の脅威!!"
-    translation: ↓岩浆翻涌的巨大火山口。这才是大自然的威胁！！
+    translation: "↓岩浆翻涌的巨大火山口。这才是大自然的威力！！"
     scan_box:
       - 41
       - 788
@@ -3137,7 +3138,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: "あ! マグマのしるしに はんのうして… おおきな いわが……♥"
-    translation: 啊！对熔岩标志产生了反应……一块巨大的岩石……♥
+    translation: "啊！对熔岩标志产生了反应……巨大的岩石……"
     scan_box:
       - 203
       - 799
@@ -3154,7 +3155,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "「ダイビング」で海底探索!かいていどうくつ"
-    translation: 用“潜水”探索海底！海底洞窟
+    translation: "用“潜水”探索海底！ 海底洞窟"
     scan_box:
       - 975
       - 395
@@ -3170,7 +3171,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: "おれはアクア団のリーダー、アオギリ! 海底深くにたたずむ巨大洞くつ…これぞ広大なる海の象徴。かなり行きづらい場所にあるが、ぜひ多くの人に見てほしいものだ。あ、ここの奥にはカイオーガが眠っているが、下手に起こすなよ。大変だったんだから…。"
-    translation: "我是水舰队的首领水梧桐！矗立在海底深处的巨大洞窟……这正是广阔海洋的象征。虽然位于相当难以前往的地方，但希望众多的人都能来看看。啊，这里的深处沉睡着盖欧卡，可别随便把它吵醒。那时可是闹出了大事……"
+    translation: "我是水舰队的首领水梧桐！静卧在海底深处的巨大洞窟……这正是广阔海洋的象征。虽然地处相当难以抵达的位置，但还是希望更多人能来看看。啊，这里深处沉睡着盖欧卡，可千万别乱吵醒它。那次可是惹出大麻烦了……"
     scan_box:
       - 685
       - 371
@@ -3186,7 +3187,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: "←深い海で「ダイビング」を使うと、海の中に潜れる。ほかの地方ではできない海底探索を楽しもう!"
-    translation: ←在深海中使「潜水」，就能潜入海中。享受在其他地区无法做到的海底探索吧！
+    translation: "←在深海中使用“潜水”，就能潜入海底。尽情享受其他地区体验不到的海底探索吧！"
     scan_box:
       - 1170
       - 508
@@ -3202,7 +3203,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: "ふかい うみだ! ダイビングを つかいますか?はいいいえ"
-    translation: 是深海！要使用潜水吗？是／否
+    translation: "是一片深海！要使用潜水吗？ 是／否"
     scan_box:
       - 924
       - 635
@@ -3218,7 +3219,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: ↓→かいていどうくつの入り口は海中に。その奥には伝説のポケモン・カイオーガが眠ると伝えられる
-    translation: ↓→海底洞窟的入口位于海中。据说其深处沉睡着传说的宝可梦盖欧卡
+    translation: "↓→海底洞窟的入口位于海中。据说其深处沉睡着传说的宝可梦——盖欧卡。"
     scan_box:
       - 905
       - 707
@@ -3251,7 +3252,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 5大地方随一のビーチでのんびりカイナシティで水遊び
-    translation: 在5大地区首屈一指的海滩悠闲度过 在凯那市玩水
+    translation: "在五大地区首屈一指的海滩悠闲放松 在凯那市玩水"
     scan_box:
       - 117
       - 1147
@@ -3267,7 +3268,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: →カイナシティはホウエン随一の港街。造船所や船乗り場とともに、うみのかがくはくぶつかんもある。海に関するさまざまな知識を学ぼう
-    translation: →凯那市是丰缘首屈一指的港口城市。除了造船厂和乘船处，还有海洋科学博物馆。来学习各种关于海洋的知识吧
+    translation: "→凯那市是丰缘首屈一指的港口城市。除了造船厂和乘船处，还有海洋科学博物馆。来学习各种关于海洋的知识吧。"
     scan_box:
       - 42
       - 1255
@@ -3283,7 +3284,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: 「うみの まめちしき その1
-    translation: 海洋小知识 第1回
+    translation: "“海洋小知识 其一"
     scan_box:
       - 368
       - 1415
@@ -3299,7 +3300,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: なぜ うみの みずは あおいの?」♥
-    translation: 为什么海水是蓝色的？
+    translation: "为什么海水是蓝色的？”"
     scan_box:
       - 368
       - 1442
@@ -3315,7 +3316,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: ←海水浴場にある海の家は、何ともレトロな雰囲気。泳ぎ疲れたら、サイコソーダで一服しよう
-    translation: ←海水浴场旁的海之家，透着十足的怀旧气息。游累了，就喝杯劲爽汽水歇一歇吧
+    translation: "←海水浴场里的海之家透着十足的复古气息。游累了，就喝瓶劲爽汽水歇一歇吧。"
     scan_box:
       - 368
       - 1493
@@ -3363,7 +3364,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: →四方を海に囲まれたホウエン地方で、最もにぎわっている海水浴場がここ。なお海水浴客にはトレーナーが多いので、訪れる際は事前にバトルの準備をしておきましょう
-    translation: →这里是四面环海的丰缘地区最热闹的海水浴场。来游泳的客人中有很多是宝可梦训练家，前往时请事先做好对战准备
+    translation: "→这里是四面环海的丰缘地区最热闹的海水浴场。不过来游泳的游客中有很多训练家，前往时请事先做好对战准备。"
     scan_box:
       - 42
       - 1708
@@ -3396,7 +3397,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: →ホウエン地方はあちこちに遺跡が残されているが、そこには点字の碑文が刻まれていることがある。この点字は、遺跡を開くためのヒントになっているというが…
-    translation: →丰缘地区各处都留有遗迹，其中有些刻着盲文碑文。据说这些盲文是开启遗迹的提示……
+    translation: "→丰缘地区各处都留有遗迹，其中有些刻着盲文碑文。据说这些盲文就是开启遗迹的线索……"
     scan_box:
       - 688
       - 1251
@@ -3413,7 +3414,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 山間の街でひと休みフエンタウン温泉
-    translation: 在山间城镇稍作休息 釜炎镇温泉
+    translation: "在山间小镇稍作歇息 釜炎镇温泉"
     scan_box:
       - 766
       - 1358
@@ -3429,7 +3430,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: "↓えんとつやまのふもとにあるフエンタウンの名物は、なんといっても温泉。露天風呂に砂風呂と設備も充実しているうえ、男性にはうれしい混浴! …おばあさんしか入ってないけど"
-    translation: ↓位于烟囱山山脚下的釜炎镇，最有名的当属温泉。露天浴池、沙浴等设施一应俱全，而且还有男性会喜欢的混浴！……不过里面只有老太太
+    translation: "↓位于烟囱山山脚下的釜炎镇，最有名的当属温泉。露天浴池和沙浴等设施一应俱全，而且还是令男性欣喜的混浴！……虽然里面只有老太太。"
     scan_box:
       - 688
       - 1466
@@ -3445,7 +3446,7 @@ translation_segments:
     scan_page: 10
     review_status: "verified"
     original: "あたしはフエンジムリーダーのアスナ。ジムリーダーになりたてなんで、肩に力入りすぎちゃって…。疲れたときはやっぱり温泉ね!"
-    translation: "我是釜炎道馆馆主亚莎。刚当上道馆馆主，总是不自觉地太紧张……累的时候果然还是得泡温泉！"
+    translation: "我是釜炎道馆馆主亚莎。刚当上道馆馆主，总是用力过猛、放不开……累的时候果然还是得泡温泉呢！"
     scan_box:
       - 1125
       - 1395
@@ -3490,7 +3491,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: ↑トクサネシティにある宇宙センター。ここから宇宙に向けてロケットが打ち上げられるのだ
-    translation: ↑位于绿岭市的宇宙中心。火箭就是从这里发射飞向宇宙的
+    translation: "↑位于绿岭市的宇宙中心，火箭就是从这里发射升空、飞向宇宙的。"
     scan_box:
       - 70
       - 1669
@@ -3506,7 +3507,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: 「トクサネ うちゅうセンター」
-    translation: 「绿岭宇宙中心」
+    translation: "“绿岭宇宙中心”"
     scan_box:
       - 670
       - 1417
@@ -3539,7 +3540,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 運が良ければ見られます幻の島と塔
-    translation: 运气好的话就能看到 幻之岛与塔
+    translation: "运气好就能见到 幻之岛与塔"
     scan_box:
       - 366
       - 1741
@@ -3572,7 +3573,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "カラクリ大王の謎に挑め!!カラクリやしき"
-    translation: 挑战戏法大王之谜！！戏法屋
+    translation: "挑战戏法大王的谜题！！ 戏法屋"
     scan_box:
       - 70
       - 1741
@@ -3588,7 +3589,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: "→カラクリ大王が、わざわざ家を改造して君の挑戦を待っている！"
-    translation: "→戏法大王特意改造了房子，等着你前来挑战！"
+    translation: "→戏法大王特意改造了屋子，正等着你前来挑战！"
     scan_box:
       - 265
       - 1489
@@ -3605,7 +3606,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 自然とともに暮らす人々の営み樹上の街と水上の街
-    translation: 与自然共生的人们的生活 树上的城镇与水上的城镇
+    translation: "与自然共生的生活 树上之城与水上之镇"
     scan_box:
       - 70
       - 1364
@@ -3621,7 +3622,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: "←ヒワマキシティでは、木の上に民家が建てられている"
-    translation: "←在茵郁市，民房建在树上。"
+    translation: "←在茵郁市，民宅都建在树上。"
     scan_box:
       - 77
       - 1114
@@ -3637,7 +3638,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: "→キナギタウンは水上に民家が！水に浮く木の道を歩こう"
-    translation: "→暮水镇的民房建在水上！沿着浮在水面的木制步道走走吧。"
+    translation: "→暮水镇的民宅建在水上！沿着浮在水面的木制步道走走吧。"
     scan_box:
       - 272
       - 881
@@ -3670,7 +3671,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: ↑130ばんすいどうには、ごくまれに「マボロシじま」が現れる。かなり運が良くないと見られない幻の地だ
-    translation: ↑在130号水路，极少数情况下会出现“幻影岛”。这是运气相当好才能见到的梦幻之地。
+    translation: "↑在130号水路上，极偶尔会出现“幻影岛”。这是运气相当好才能见到的梦幻之地。"
     scan_box:
       - 330
       - 1350
@@ -3703,7 +3704,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: ↑こちらは111ばんどうろの砂漠にときどき現れる「げんえいのとう」。マボロシじまよりはずっと出やすいぞ
-    translation: ↑这边是偶尔出现在111号道路沙漠中的“幻影之塔”。比幻影岛容易出现得多。
+    translation: "↑这边是偶尔出现在111号道路沙漠中的“幻影之塔”，比幻影岛容易出现得多。"
     scan_box:
       - 330
       - 967
@@ -3719,7 +3720,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: "さすがや!"
-    translation: 真不愧是！
+    translation: "果然厉害！"
     scan_box:
       - 497
       - 1051
@@ -3751,7 +3752,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: "うちゅうセンターの みんなに とって だいじな いわ なの♥"
-    translation: "对宇宙中心的大家来说，这是一块很重要的岩石♥"
+    translation: "对宇宙中心的大家来说，这是一块很重要的岩石。"
     scan_box:
       - 699
       - 1225
@@ -3767,7 +3768,7 @@ translation_segments:
     scan_page: 11
     review_status: "verified"
     original: "←宇宙センターの手前にある白い岩。調べても何もないのだが、どこか意味ありげ？"
-    translation: "←宇宙中心前面的白色岩石。调查也没有任何发现，却总觉得似乎另有深意？"
+    translation: "←宇宙中心门前的白色岩石。就算去调查也什么都没有，却总透着几分意味深长？"
     scan_box:
       - 620
       - 1278
@@ -3846,7 +3847,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "シンオウ最恐のきもだめしスポットもりのようかん"
-    translation: 神奥最恐怖的试胆地点 森之洋馆
+    translation: "神奥最恐怖的试胆胜地 森之洋馆"
     scan_box:
       - 55
       - 395
@@ -3862,7 +3863,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: ↓主人公の入った部屋の右隣。普段は誰もいないのに、この時は…！
-    translation: "↓主角进入的房间的右边隔壁。平时谁都不在，但这个时候却……！"
+    translation: "↓主角进入的房间右侧隔壁。平时明明空无一人，此刻却……！"
     scan_box:
       - 384
       - 500
@@ -3878,7 +3879,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: ↑昼なお暗い不気味な洋館。夜ともなれば、さまざまな怪奇現象が起こるとのうわさ…
-    translation: ↑白天也昏暗得令人发毛的洋馆。据说一到夜里，就会发生各种怪奇现象……
+    translation: "↑白天也幽暗阴森的洋馆。据说一到夜里，就会发生各种怪奇现象……"
     scan_box:
       - 70
       - 752
@@ -3894,7 +3895,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: おすすめ！あたしがハクタイジムリーダーのナタネ！ ここ、おばけが出るってウワサになってるね。え、入って調べろって？ ほら、あたし、ジムリーダーでいろいろあるから…。じゃあヨロシク！
-    translation: 推荐！我是百代道馆馆主菜种！这里据说会闹鬼呢。咦，你让我进去调查？你看，我身为道馆馆主事情很多的……那就拜托你啦！
+    translation: "推荐！我是百代道馆馆主菜种！听说这里会闹鬼呢。咦，让我进去调查？你看，我身为道馆馆主平时忙得很……那就拜托你啦！"
     comment: 菜种是《宝可梦 钻石／珍珠》中百代市的道馆馆主，使用草属性宝可梦。
     scan_box:
       - 229
@@ -3912,7 +3913,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: シンオウの神話をたどる旅に出よう！まなぶ シンオウ地方の伝説ツアー
-    translation: 踏上追寻神奥神话之旅！学习 神奥地区传说之旅
+    translation: "踏上追寻神奥神话的旅程！ 探索 神奥地区传说巡礼"
     scan_box:
       - 698
       - 393
@@ -3928,7 +3929,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: ←ハクタイシティには、この地方の伝説のポケモンをかたどった像が
-    translation: ←百代市里立着以本地区传说的宝可梦为原型的雕像
+    translation: "←百代市里立着以本地区传说的宝可梦为原型的雕像。"
     scan_box:
       - 717
       - 508
@@ -3944,7 +3945,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: ハクタイの ポケモンぞう だ
-    translation: 这是百代的宝可梦雕像
+    translation: "这是百代的宝可梦雕像。"
     scan_box:
       - 721
       - 657
@@ -3960,7 +3961,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: →カンナギタウンの遺跡。奥には神話を描いた壁画がある
-    translation: →神和镇的遗迹。深处有描绘神话的壁画
+    translation: "→神和镇的遗迹，深处留有描绘神话的壁画。"
     scan_box:
       - 717
       - 729
@@ -3976,7 +3977,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: シロナ『この へきが……』
-    translation: 竹兰“这幅壁画……”
+    translation: "竹兰：“这幅壁画……”"
     scan_box:
       - 901
       - 766
@@ -3992,7 +3993,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: あたしはシロナ。ポケモンの神話を調べている物好きなトレーナーよ。全国図鑑入手後、カンナギの壁画のところに来てくれたら、あたしの仮説たっぷり聴かせてあげる。
-    translation: "我是竹兰。是个热衷于研究宝可梦神话的训练家。等你拿到全国图鉴后，来神和镇的壁画这里，我会把我的假说好好讲给你听。"
+    translation: "我是竹兰，一个热衷于研究宝可梦神话的好奇训练家。等你拿到全国图鉴后，来神和镇的壁画前找我，我把我的假说全都好好讲给你听。"
     comment: 竹兰是神奥地方的冠军，也是研究神话的学者。
     scan_box:
       - 1161
@@ -4009,7 +4010,7 @@ translation_segments:
     scan_page: 12
     review_status: "verified"
     original: ←ミオとしょかんには、シンオウ地方の神話に関する文献がそろっている。いろいろ読んでみよう
-    translation: ←水脉图书馆里收藏着与神奥地方神话相关的文献。去读读各种书吧
+    translation: "←水脉图书馆收藏着关于神奥地区神话的各类文献，去翻阅看看吧。"
     scan_box:
       - 977
       - 834
@@ -4098,7 +4099,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケモンスーパーコンテストポケモンたちの晴れ舞台を見よう
-    translation: 宝可梦超级华丽大赛 去看宝可梦们的华丽舞台
+    translation: "宝可梦超级华丽大赛 去看宝可梦们的闪耀舞台"
     scan_box:
       - 956
       - 1765
@@ -4114,7 +4115,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: →ヨスガシティでは、ポケモンの美しさなどを競うコンテストを開催！↑「ポフィン」というおかしを与えて、コンディションを上げよう
-    translation: "→在家缘市，会举办比拼宝可梦美丽程度等的华丽大赛！↑喂食名为“宝芬”的点心，提升状态吧"
+    translation: "→在家缘市会举办比拼宝可梦美丽度等项目的华丽大赛！↑喂食名为“宝芬”的点心，提升状态吧。"
     scan_box:
       - 1226
       - 1505
@@ -4130,7 +4131,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: はやく はやく！
-    translation: 快点 快点！
+    translation: "快点，快点！"
     scan_box:
       - 946
       - 1440
@@ -4146,7 +4147,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: おーホッホッホ！ アタシ メリッサです！ ヨスガシティはコンテストやってます。えーと、だから、アタシ見てきなさい！
-    translation: "哦—呵呵呵！我是梅丽莎！家缘市正在举办华丽大赛。呃，所以，你去看一看吧！"
+    translation: "哦——呵呵呵！我是梅丽莎！家缘市正在举办华丽大赛。呃，所以，快来看我表演吧！"
     scan_box:
       - 1099
       - 1151
@@ -4163,7 +4164,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: シンオウ3大湖巡り幽玄なる水面に思いをはせる
-    translation: 神奥三大湖巡游 遥想幽玄水面
+    translation: "神奥三大湖巡游 面对幽静水面遥寄思绪"
     scan_box:
       - 468
       - 1757
@@ -4179,7 +4180,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: "リッシこ →南東にあるリッシこ。3つの湖には、どれも中央に小島と洞くつがある"
-    translation: "立志湖：位于东南方。三座湖泊的中央都有小岛和洞窟。"
+    translation: "立志湖 →位于东南方的立志湖。三座湖泊的中央都有小岛和洞窟。"
     scan_box:
       - 549
       - 1552
@@ -4195,7 +4196,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: エイチこ↑北端にあるエイチこ。雪の大地の奥に、ひっそりとたたずんでいる。しばしの間、静ひつな雰囲気を楽しもう
-    translation: 睿智湖↑位于北端的睿智湖。在雪原深处，悄然伫立。不妨短暂享受一下静谧的氛围
+    translation: "睿智湖 ↑位于北端的睿智湖，悄然伫立在雪原深处。不妨在此片刻享受静谧的氛围。"
     scan_box:
       - 100
       - 1565
@@ -4211,7 +4212,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: "シンジこ ←南西にあるシンジこ。洞くつの中では、伝説のポケモンとの出会いが…？"
-    translation: "心齐湖：位于西南方。在洞窟里，或许还能遇见传说的宝可梦……？"
+    translation: "心齐湖 ←位于西南方的心齐湖。在洞窟之中，或许会与传说的宝可梦相遇……？"
     scan_box:
       - 864
       - 1554
@@ -4244,7 +4245,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: "←ソノオタウンの北にある広大な花畑。205ばんどうろから回り込んで来よう"
-    translation: "←花苑镇北面有一大片花田。从205号道路绕过来吧。"
+    translation: "←位于花苑镇北面的大片花田，从205号道路绕过来吧。"
     scan_box:
       - 537
       - 1145
@@ -4277,7 +4278,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: "←ナギサシティにある大きな岩。ポケモンに見えるという評判だ。何に見える？"
-    translation: "←滨海市有块大岩石，据说形似宝可梦。你觉得它像什么？"
+    translation: "←位于滨海市的大岩石，据说看起来很像宝可梦。你觉得它像什么？"
     comment: 滨海市是《宝可梦 钻石／珍珠／白金》中的城市。
     scan_box:
       - 100
@@ -4295,7 +4296,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: リゾートエリアセレブなトレーナーたちのリゾート地
-    translation: 名胜区 名流训练家们的度假地
+    translation: "名胜区 名流训练家们的度假胜地"
     scan_box:
       - 1001
       - 1032
@@ -4311,7 +4312,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: ←会員制のリゾートクラブも。究極のエステを体験！↑別荘では、さまざまな高級家具を通販で購入できる
-    translation: ←还有会员制的度假俱乐部。体验究极美容！↑在别墅里，可以通过邮购购买各种高级家具
+    translation: "←这里还有会员制度假俱乐部，可以体验究极美容！↑在别墅里，可以通过邮购置办各种高级家具。"
     scan_box:
       - 756
       - 928
@@ -4327,7 +4328,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: "ヒカリ「わっ ニンドリくん この ソファ すてきね！」"
-    translation: "小光：“哇，ニンドリ，你这张沙发真漂亮！”"
+    translation: "小光：“哇，Nindori，这张沙发真漂亮！”"
     scan_box:
       - 880
       - 705
@@ -4344,7 +4345,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 『ポケモンプラチナ』なら別荘もあり！！
-    translation: 《宝可梦 白金》的话还有别墅！！
+    translation: "在《宝可梦 白金》里还有别墅！！"
     scan_box:
       - 1083
       - 682
@@ -4360,7 +4361,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: "かいいんせいクラブ 「リボン シンジケート」"
-    translation: "会员制俱乐部“奖章联合组织”"
+    translation: "会员制俱乐部“奖章尊享会”"
     scan_box:
       - 1205
       - 797
@@ -4393,7 +4394,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: ↑リッシこのほとりにあるリゾートホテル。しゃれたコテージ風の客室には、ゲームディレクターも滞在しているとか
-    translation: ↑位于立志湖畔的度假酒店。在别致的木屋风格客房里，据说连游戏总监也住过
+    translation: "↑位于立志湖畔的度假饭店。在别致的木屋风格客房里，据说连游戏总监也下榻于此。"
     scan_box:
       - 421
       - 928
@@ -4409,7 +4410,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: ↓ホテルの敷地内にある「レストランなつぼし」。おじょうさまやジェントルマン御用達の高級レストランだ
-    translation: ↓酒店用地内的“夏星餐厅”。这是千金小姐和绅士们常去的高级餐厅
+    translation: "↓位于饭店园区内的“七星餐厅”，是千金小姐和绅士们常去的高级餐厅。"
     scan_box:
       - 111
       - 666
@@ -4442,7 +4443,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ノモセたいしつげん広大な湿地帯にまだ見ぬポケモンが？
-    translation: "野原大湿地 广阔湿地中还有未见过的宝可梦？"
+    translation: "野原大湿地 广阔湿地中还有未曾见过的宝可梦？"
     comment: 野濑大湿原位于神奥地区的野濑市。
     scan_box:
       - 889
@@ -4475,7 +4476,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: ↑サファリゲームでポケモンたちを捕まえよう。展望台の望遠鏡をのぞくと、出てくるポケモンがおおまかにわかるぞ
-    translation: ↑在狩猎游戏中捕捉宝可梦吧。从瞭望台的望远镜望去，大致能知道会出现哪些宝可梦。
+    translation: "↑在狩猎游戏中捕捉宝可梦吧。通过瞭望台的望远镜眺望，大致就能知道会出现哪些宝可梦。"
     scan_box:
       - 760
       - 475
@@ -4508,7 +4509,7 @@ translation_segments:
     scan_page: 13
     review_status: "verified"
     original: ↑時空のゆがみから出現した奇妙な世界を探索。「ポケモンプラチナ」でしか行けない場所なのでご注意を
-    translation: ↑探索从时空扭曲中出现的奇妙世界。这是只有《宝可梦 白金》才能前往的地方，请注意。
+    translation: "↑探索从时空扭曲中出现的奇妙世界。请注意，这是只有《宝可梦 白金》才能前往的地方。"
     scan_box:
       - 437
       - 479
@@ -4537,7 +4538,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ニンドリ編集部が独断と偏見で選ぶ!!"
-    translation: "Nintendo DREAM编辑部以独断与偏见选出!!"
+    translation: "Nintendo DREAM编辑部凭独断与偏见选出！！"
     scan_box:
       - 366
       - 137
@@ -4570,7 +4571,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: ここからはちょっと趣向を変え、テーマ別に5大地方の見どころをピックアップ。編集部の独断と偏見で、テーマ別の見どころベスト3を決めちゃいました！
-    translation: 接下来稍微换个角度，按主题挑选五大地方的看点。编辑部以独断与偏见，决定了各主题看点的BEST 3！
+    translation: "接下来稍微换个花样，按主题精选五大地区的看点。编辑部凭独断与偏见，选出了各主题看点的BEST 3！"
     scan_box:
       - 999
       - 211
@@ -4604,7 +4605,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 男のロマンを感じる名瀑布たち
-    translation: 令人感受男儿浪漫的名瀑布们
+    translation: "令人感受男儿浪漫的著名瀑布"
     scan_box:
       - 252
       - 690
@@ -4620,7 +4621,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: 水煙を上げながら流れ落ちる、豪快な滝…。「たきのぼり」を持たない冒険者を阻む壁であるとともに、新たな世界への入り口ともなる存在だ。そんな数々の滝の中から、最も印象的なものを5つ紹介！　大きさだけでなく美しさやレア度など、さまざまな観点から選んでみたぞ。
-    translation: 溅起水雾倾泻而下的豪爽瀑布……它既是阻挡没有“攀瀑”的冒险者的壁垒，也是通往新世界的入口。在众多瀑布中，介绍最令人印象深刻的5处！不仅看大小，还从美感、稀有度等各种角度进行了挑选。
+    translation: "溅起水雾倾泻而下的磅礴瀑布……它既是阻挡未掌握“攀瀑”的冒险者的壁垒，也是通往新世界的入口。下面从众多瀑布中挑选最令人印象深刻的5处来介绍！不仅看规模大小，还从美感、稀有度等各种角度进行了评选。"
     scan_box:
       - 248
       - 770
@@ -4648,7 +4649,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "滝マニアといえばマキシさん…いや、マキシマム仮面!"
-    translation: 说到瀑布狂热者就是吉宪先生……不，是吉宪假面！
+    translation: "说到瀑布迷就是吉宪先生……不对，是极限假面！"
     scan_box:
       - 943
       - 702
@@ -4664,7 +4665,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: ←ジョウト地方のある滝の前に、シンオウ地方出身のマキシが登場！
-    translation: "←在城都地方的某处瀑布前，出身神奥地方的吉宪登场！"
+    translation: "←在城都地区的某处瀑布前，出身神奥地区的吉宪登场！"
     scan_box:
       - 1287
       - 811
@@ -4698,7 +4699,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 1位 やぶれたせかいの滝 シンオウ地方 （『ポケモンプラチナ』のみ）
-    translation: 第1名 毁坏的世界的瀑布 神奥地区 （仅《宝可梦 白金》）
+    translation: "第1名 毁坏的世界的瀑布 神奥地区（仅限《宝可梦 白金》）"
     comment: 毁坏的世界是《宝可梦 白金》中骑拉帝纳栖居的异空间。
     scan_box:
       - 103
@@ -4731,7 +4732,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: ←逆さまの滝つぼから「なみのり」で滝に乗る。まさに不思議体験！
-    translation: ←从倒悬的瀑布潭用“冲浪”乘上瀑布。正是不可思议的体验！
+    translation: "←从倒悬的瀑布潭用“冲浪”登上瀑布，真是不可思议的体验！"
     scan_box:
       - 843
       - 1075
@@ -4748,7 +4749,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 2位 うずまきじまの滝 ジョウト地方
-    translation: 第2名 漩涡岛的瀑布 城都地区
+    translation: "第2名 漩涡列岛的瀑布 城都地区"
     comment: 漩涡列岛是城都地区西南部的群岛。
     scan_box:
       - 93
@@ -4765,7 +4766,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: ↑伝説のポケモン・ルギアが潜むうずまきじま。最深部には、地底であることを忘れさせる巨大な滝がある。滝の裏からルギアが登場する瞬間を見逃すな！
-    translation: ↑传说宝可梦洛奇亚潜藏的漩涡列岛。在最深处，有一道让人忘记身处地底的巨大瀑布。不要错过洛奇亚从瀑布背后登场的那一瞬间！
+    translation: "↑传说的宝可梦洛奇亚潜藏的漩涡列岛。最深处有一道令人忘却身处地底的巨大瀑布。千万别错过洛奇亚从瀑布背后现身的那一瞬间！"
     scan_box:
       - 85
       - 1692
@@ -4798,7 +4799,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: ←ジョウトとカントーを結ぶ。滝の裏を通れるのだ→滝の裏には謎の小部屋がある。残されたラジオは、ある男の野望の痕跡か…
-    translation: ←连接城都与关都。可以从瀑布背后穿过→瀑布背后有一间神秘的小屋。留下的收音机，是某个男人野心的痕迹吗……
+    translation: "←连接城都与关都，可以从瀑布背后穿过。→瀑布背后有一间神秘的小屋，留下的收音机莫非是某个男人野心的痕迹……"
     scan_box:
       - 794
       - 1475
@@ -4825,7 +4826,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: ならない ラジオが ある……
-    translation: 有一台坏掉的收音机……
+    translation: "有一台响不起来的收音机……"
     scan_box:
       - 618
       - 1731
@@ -4858,7 +4859,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: ←ホウエン地方にあるりゅうせいのたき。鍾乳洞のような複雑な地形が見ものだ
-    translation: ←位于丰缘地区的流星瀑布。如钟乳洞般复杂的地形值得一看。
+    translation: "←位于丰缘地区的流星瀑布，如钟乳洞般复杂的地形值得一看。"
     scan_box:
       - 1161
       - 1483
@@ -4891,7 +4892,7 @@ translation_segments:
     scan_page: 14
     review_status: "verified"
     original: →ポケモンリーグの直前には、挑戦者を阻むためか、滝が多く見られる。最後の決戦に向けて登る滝は、ひときわ勇壮に見えるのかも
-    translation: →在宝可梦联盟之前，或许是为了阻挡挑战者，可以看到许多瀑布。为最后的决战而攀登的瀑布，看起来或许格外雄壮。
+    translation: "→在宝可梦联盟之前，或许是为了阻挡挑战者，可以看到许多瀑布。为最后的决战而攀登的瀑布，看起来似乎也格外雄壮。"
     scan_box:
       - 922
       - 1665
@@ -4920,7 +4921,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: おみやげ忘れず買いたい名物は？
-    translation: 不要忘记购买的名产伴手礼是？
+    translation: "伴手礼 不可错过的名产是什么？"
     scan_box:
       - 410
       - 1708
@@ -4936,7 +4937,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: 旅といえば、やはりお土産は欠かせないところ。ここでは、各地方を代表するお菓子を紹介！ 順位の決め手は…名前のインパクトかなあ。
-    translation: 说到旅行，伴手礼果然是不可或缺的。这里介绍各地方具有代表性的点心！排名的决定因素……大概是名字的冲击力吧。
+    translation: "说到旅行，伴手礼自然不可或缺。这里为大家介绍各地区具有代表性的点心！决定排名的关键……大概是名字的冲击力吧。"
     scan_box:
       - 140
       - 1663
@@ -5053,7 +5054,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: "↑えんとつやまで買える「フエンせんべい」。小さなノリがアクセントだ。ポケモンの状態異常を回復する効果がある"
-    translation: "↑在烟囱山可以买到“釜炎仙贝”，上面点缀着一小片海苔。它可以治愈宝可梦的异常状态。"
+    translation: "↑在烟囱山可以买到“釜炎仙贝”，上面点缀着一小片海苔，可以治愈宝可梦的异常状态。"
     scan_box:
       - 214
       - 1090
@@ -5076,9 +5077,7 @@ translation_segments:
     original: '番外 ヒウンシティのアイス屋さん
 
       →ヒウンシティの目抜き通りに、行列のできるアイス屋さんを発見！まだ実際に買えるのかどうかもわからないので番外としておいたが、これだけ人気なのだから、きっとおいしい…はず。どんな味がするのだろう？'
-    translation: '番外：飞云市的冰淇淋店
-
-      →在飞云市的大街上，发现了一家排着长队的冰淇淋店！目前还不知道能不能实际买到，所以暂列番外。不过，这么有人气，想必很好吃……吧。究竟是什么味道呢？'
+    translation: "番外：飞云市的冰淇淋店\n→在飞云市的主干道上，发现了一家大排长龙的冰淇淋店！目前还不知道能不能实际买到，所以暂列番外，不过这么有人气，想必很好吃……吧。究竟是什么味道呢？"
     review_status: verified
     region_id: p81-castelia-ice-cream
   - speaker: ""
@@ -5091,7 +5090,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ゲームコーナーポケモンのスロットに挑戦しよう！
-    translation: 挑战游戏城宝可梦的老虎机吧！
+    translation: "游戏城 来挑战宝可梦老虎机吧！"
     scan_box:
       - 135
       - 1663
@@ -5107,7 +5106,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: スロットなどが遊べるゲームコーナーは各地にあるが、遊べるゲームは地方によってさまざま。コインを増やして、豪華景品をもらっちゃおう！
-    translation: 可以玩老虎机等游戏的电玩城各地都有，但能玩的游戏因地区而异。增加硬币，领取豪华奖品吧！
+    translation: "可以玩老虎机等小游戏的游戏城各地都有，但能玩的游乐项目因地区而异。多攒代币，把豪华奖品领回家吧！"
     scan_box:
       - 135
       - 1622
@@ -5140,7 +5139,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: →スロットが遊べるのは、ほかの地方のゲームコーナーと同じだが…
-    translation: →能玩老虎机这一点，和其他地区的电玩城一样，不过……
+    translation: "→能玩老虎机这一点和其他地区的游戏城一样，不过……"
     scan_box:
       - 148
       - 1491
@@ -5172,7 +5171,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: "←ここではルーレットも遊べるのだ!! 合わせ技一本で1位に認定！"
-    translation: ←这里还能玩轮盘！！综合两项，认定为第1名！
+    translation: "←这里还能玩轮盘！！双管齐下，一举拿下第1名！"
     scan_box:
       - 140
       - 1266
@@ -5205,7 +5204,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: "←ピッピをモチーフにしたスロット。ボーナスゲームで10連チャンを達成すると、わざマシン64「だいばくはつ」がもらえるよ"
-    translation: "←以皮皮为主题的老虎机。在奖励游戏中连续完成10轮，就能拿到招式学习器64“大爆炸”。"
+    translation: "←以皮皮为主题的老虎机。在奖励游戏中连续达成10轮，就能拿到招式学习器64“大爆炸”。"
     scan_box:
       - 140
       - 864
@@ -5254,7 +5253,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: "←ドーブルが描いたポケモンの絵柄をそろえよう。カントー地方のタマムシゲームコーナーでも、同じものが遊べるぞ"
-    translation: "←把图图犬画出的宝可梦图案排列整齐吧。关都地区的玉虹游戏城也能玩到同样的游戏。"
+    translation: "←试着凑齐图图犬画出的宝可梦图案吧。关都地区的玉虹游戏城也能玩到同样的游戏。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -5281,7 +5280,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 登山道中は危険でも そこに山がある限り…
-    translation: 登山道中即便危险 只要那里有山…
+    translation: "登山 即使途中危险重重，只要山就在那里……"
     scan_box:
       - 799
       - 680
@@ -5297,7 +5296,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: 各地方を代表する山は、強いポケモンやトレーナーが待ち受けていることが多い。上級トレーナー向けの厳選登山ガイドをお届け！
-    translation: 代表各地方的山，往往有强大的宝可梦和训练家在等着你。这里为上级训练家送上精选登山指南！
+    translation: "代表各地区的名山中，往往潜伏着强大的宝可梦与训练家。这里为进阶训练家送上精选登山指南！"
     scan_box:
       - 794
       - 618
@@ -5330,7 +5329,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: →シロガネやまの内部は、複雑かつ広大な天然の迷路になっている。奥には伝説のポケモン・ファイヤーも
-    translation: →白银山内部是一座复杂而广阔的天然迷宫。深处还有传说的宝可梦——火焰鸟。
+    translation: "→白银山内部是一座复杂而广阔的天然迷宫，深处还栖息着传说的宝可梦——火焰鸟。"
     scan_box:
       - 799
       - 373
@@ -5346,7 +5345,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: カントー地方
-    translation: 关都地方
+    translation: "关都地区"
     scan_box:
       - 794
       - 467
@@ -5362,7 +5361,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: →苦難の道のりを越えて頂上に辿り着くと、そこには男の子が。登頂の喜びを分かち合おうと話しかけてみると、最強のトレーナー・レッドとのバトルに突入！ 気をつけよう
-    translation: →越过艰难的路程抵达山顶后，那里有一个男孩。想与他分享登顶的喜悦而搭话，就会进入与最强训练家·赤红的对战！要小心。
+    translation: "→历尽艰辛抵达山顶后，那里站着一名少年。要是想和他分享登顶的喜悦而上前搭话，就会立刻进入与最强训练家赤红的对战！千万要小心。"
     scan_box:
       - 799
       - 209
@@ -5395,7 +5394,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: "→雪に覆われた急斜面を「ロッククライム」で登ろう"
-    translation: "→使用“攀岩”，爬上积雪覆盖的陡坡。"
+    translation: "→使用“攀岩”，攀登积雪覆盖的陡坡。"
     scan_box:
       - 220
       - 549
@@ -5411,7 +5410,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: シンオウ地方
-    translation: 神奥地方
+    translation: "神奥地区"
     scan_box:
       - 220
       - 700
@@ -5491,7 +5490,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: →頂上にある「やりのはしら」では大変な事態が！ 気をつけよう
-    translation: →在顶端的“枪之柱”会发生严重事态！要小心
+    translation: "→在山顶的“枪之柱”将会发生严重事态！要小心。"
     comment: 枪之柱是神奥地区天冠山顶的场所。
     scan_box:
       - 153
@@ -5525,7 +5524,7 @@ translation_segments:
     scan_page: 15
     review_status: "verified"
     original: →ホウエン地方の霊山。アクア団とマグマ団の争いに巻き込まれないよう気をつけよう
-    translation: →丰缘地区的灵山。注意不要被水舰队和熔岩队的争斗卷入
+    translation: "→丰缘地区的灵山，小心别被卷入水舰队与熔岩队的争斗之中。"
     scan_box:
       - 164
       - 332
@@ -5710,7 +5709,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "狙え大物!!厳選爆釣スポットはここだ!"
-    translation: 瞄准大鱼！！精选爆钓地点就在这里！
+    translation: "瞄准大鱼！！精选爆钓胜地就在这里！"
     scan_box:
       - 248
       - 231
@@ -5726,7 +5725,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: 自然と触れ合う遊びの代表といえば、なんといっても釣り！ ほかにはない珍しいポケモンが釣れる穴場や、釣り比べができるスポットを紹介していこう。これを読めば、君も釣り人の仲間入り！
-    translation: 说到与自然接触的游玩代表，那当然非钓鱼莫属！下面就来介绍能钓到其他地方没有的稀有宝可梦的隐藏地点，以及可以互相比赛钓鱼的地点。读完这些，你也来加入钓鱼人的行列吧！
+    translation: "说到亲近自然的代表性休闲活动，那当然非钓鱼莫属！下面就来介绍能钓到别处难觅的稀有宝可梦的宝藏钓点，以及可以比拼渔获大小的地点。读完这篇，你也能加入钓鱼人的行列！"
     scan_box:
       - 110
       - 360
@@ -5786,7 +5785,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: ←リゾートエリアの池には、ヌシが住んでいるという。ちなみにヌシの出る池は『ポケモンプラチナ』にしかないのでご注意を
-    translation: ←据说名胜区的池塘里住着霸主。顺带一提，会出现霸主的池塘只有《宝可梦 白金》里才有，请注意
+    translation: "←据说名胜区的池塘里住着霸主。顺带一提，会出现霸主的池塘只有《宝可梦 白金》里才有，请注意。"
     scan_box:
       - 449
       - 555
@@ -5915,7 +5914,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: ↑シンオウ地方でヒンバスが釣れるのは、テンガンざんの地下湖のみだ
-    translation: "↑在神奥地区，能钓到丑丑鱼的地方只有天冠山的地下湖"
+    translation: "↑在神奥地区，能钓到丑丑鱼的地方只有天冠山的地下湖。"
     comment: 天冠山即テンガンざん，是神奥地区的中央山脉。
     scan_box:
       - 736
@@ -5932,7 +5931,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: ↑ホウエン地方は119ばんどうろ。ただし、どちらもヒンバスが釣れるポイントは数か所のみのなので、かなり大変だ
-    translation: "↑丰缘地区是119号道路。不过两处能钓到丑丑鱼的地点都只有几处，相当费劲"
+    translation: "↑丰缘地区则是119号道路。不过两地能钓到丑丑鱼的钓点都只有寥寥几处，相当费劲。"
     scan_box:
       - 1043
       - 512
@@ -6030,7 +6029,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: ↑民家では、釣ったコイキングの大きさ比べができる。記録更新を目指せ！
-    translation: ↑在民家可以比一比钓到的鲤鱼王的大小。以刷新纪录为目标吧！
+    translation: "↑在民宅里可以比一比钓到的鲤鱼王的大小。以刷新纪录为目标吧！"
     scan_box:
       - 736
       - 895
@@ -6046,7 +6045,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: い いったい どれだけ
-    translation: 到、到底是有多大
+    translation: "到、到底是多大的"
     scan_box:
       - 1060
       - 819
@@ -6062,7 +6061,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: "おおきい テッポウオ なんだー!?"
-    translation: 的铁炮鱼啊！？
+    translation: "铁炮鱼啊——！？"
     scan_box:
       - 1060
       - 844
@@ -6094,7 +6093,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: ↑ここでも大きさ比べができるが、比べるポケモンはテッポウオになる
-    translation: ↑这里也能比大小，不过用来比较的宝可梦是铁炮鱼
+    translation: "↑这里也能比大小，不过用来比拼的宝可梦换成了铁炮鱼。"
     scan_box:
       - 1043
       - 895
@@ -6127,7 +6126,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: 旅で重宝する乗りものといえば、なんといっても自転車。各地方には、気持ちよく走れるサイクリングロードが用意されている。各地のサイクリングロードを比較してみよう。同じように見えて、意外と個性がある？
-    translation: 说到旅途中不可或缺的交通工具，那当然就是自行车。各个地区都准备了能让人畅快骑行的自行车道。来比较一下各地的自行车道吧。看上去差不多，其实意外地各有特色？
+    translation: "说到旅途中得力的代步工具，那当然非自行车莫属。各个地区都准备了能让人畅快骑行的自行车道，来比较一下各地的自行车道吧。看上去差不多，其实意外地各有特色？"
     scan_box:
       - 255
       - 1077
@@ -6171,7 +6170,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: →ホウエンのサイクリングロードは、直角コーナーが連続するサーキット風の作り
-    translation: →丰缘的自行车道是直角弯道接连不断的赛道风格
+    translation: "→丰缘的自行车道是直角弯道接连不断的赛道风格。"
     scan_box:
       - 93
       - 1245
@@ -6203,7 +6202,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: ←出口では、入り口からのタイムを教えてくれる。タイムアタックが楽しめるのだ
-    translation: ←在出口处会告知从入口起算的时间。可以享受计时挑战
+    translation: "←在出口处会告知从入口起算的用时，可以享受计时挑战的乐趣。"
     scan_box:
       - 825
       - 1245
@@ -6236,7 +6235,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: →立体交差になっている。陰になっている部分に洞くつの入り口があるぞ
-    translation: →是立体交叉。背阴的部分有洞窟的入口
+    translation: "→采用立体交叉设计，桥下阴影处藏着洞窟的入口。"
     scan_box:
       - 93
       - 1548
@@ -6285,7 +6284,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: "←ぼうそうぞくがたむろしているので、ちょっと怖い…かも"
-    translation: "←这里有暴走族聚集，可能会有点吓人……"
+    translation: "←这里聚集着不少暴走族，可能有点吓人……"
     scan_box:
       - 507
       - 1548
@@ -6334,7 +6333,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: 一口に自転車といっても、地方によっていろいろな種類がある。ほかの地方に遊びにいったときに戸惑わないよう、各地方の自転車の特徴を簡単にまとめておこう。
-    translation: 虽说都叫自行车，但不同地区有各种各样的种类。为了到其他地区游玩时不至于困惑，这里简单总结一下各地区自行车的特征。
+    translation: "虽说都叫自行车，但不同地区各有种类。为了到其他地区游玩时不至于不知所措，这里简单总结一下各地区自行车的特点。"
     scan_box:
       - 938
       - 1077
@@ -6351,7 +6350,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 素直に走れるカントー・ジョウト型
-    translation: 能顺畅骑行的关都·城都型
+    translation: "骑行顺手的关都·城都型"
     scan_box:
       - 938
       - 1212
@@ -6367,7 +6366,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: カントーとジョウトの自転車は、ギアチェンジなどのないシンプルなもの。ちなみに、草むらを自転車で走ると野生のポケモンが出やすくなるぞ。
-    translation: 关都和城都的自行车，是没有换档之类的简单款式。顺带一提，骑自行车穿过草丛时，野生宝可梦会更容易出现。
+    translation: "关都和城都的自行车是没有变速之类的简约款式。顺带一提，骑自行车穿过草丛时，野生宝可梦会更容易出现。"
     scan_box:
       - 956
       - 1274
@@ -6384,7 +6383,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: ギアチェンジできるシンオウ型
-    translation: 可以换档的神奥型
+    translation: "可以换挡的神奥型"
     scan_box:
       - 938
       - 1384
@@ -6400,7 +6399,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: シンオウの自転車は、Bボタンを押すことで2段階のギアチェンジができる。高速は操作が難しくなるが、流れる砂の坂を登ることができるのだ。
-    translation: 神奥的自行车，按下B键可以进行两段换档。高速时操作会变难，但能够爬上流沙坡。
+    translation: "神奥的自行车按下B键即可进行两挡变速。高速挡时操作会变难，但能够冲上流沙坡。"
     scan_box:
       - 938
       - 1446
@@ -6417,7 +6416,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 2種類を乗り分けるホウエン型
-    translation: 分骑2种的丰缘型
+    translation: "按需换骑两种车型的丰缘型"
     scan_box:
       - 938
       - 1556
@@ -6433,7 +6432,7 @@ translation_segments:
     scan_page: 16
     review_status: "verified"
     original: ホウエンには「マッハじてんしゃ」と「ダートじてんしゃ」という、2種類の自転車がある。「マッハじてんしゃ」は最高速度が自慢で、流れる砂の坂や崩れる床を駆け抜けられる。「ダートじてんしゃ」は速度はそこそこだが、石段を登ったり一本橋を渡ったりできるぞ。状況に合わせて乗り換えることで、ホウエン中をくまなく冒険できるのだ。
-    translation: "丰缘有“音速自行车”和“越野自行车”两种自行车。“音速自行车”以最高速度为傲，能够冲过流沙坡和崩塌的地板。“越野自行车”速度一般，但能够登上石阶、通过独木桥。根据情况换乘，就能走遍丰缘的每个角落。"
+    translation: "丰缘有“音速自行车”和“越野自行车”两种自行车。“音速自行车”以最高速度为傲，能够冲上流沙坡、驶过会塌陷的地板；“越野自行车”速度一般，但能够跃上石阶、通过独木桥。根据路况换乘，就能走遍丰缘的每个角落。"
     scan_box:
       - 938
       - 1618
@@ -6462,7 +6461,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "乗りもの鉄ちゃん大興奮!!各地の乗りもの大集合"
-    translation: 交通工具迷大兴奋！！各地交通工具大集合
+    translation: "交通工具 铁道迷大兴奋！！各地交通工具大集合"
     scan_box:
       - 0
       - 156
@@ -6478,7 +6477,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: 『ポケットモンスター』の旅は徒歩や自転車、ポケモンの「なみのり」「そらをとぶ」で移動するのが基本だが、列車や船に乗ることもある。各地の“乗りもの”にスポットライトを当ててみよう。
-    translation: 《宝可梦》的旅行基本上靠步行、骑自行车，以及宝可梦的「冲浪」「飞翔」来移动，不过有时也会乘坐列车或船。让我们来聚焦一下各地的“交通工具”吧。
+    translation: "《宝可梦》的旅途基本上靠步行、骑自行车，以及宝可梦的“冲浪”“飞翔”来移动，不过有时也会乘坐列车或船只。下面就来聚焦一下各地的“交通工具”吧。"
     scan_box:
       - 32
       - 324
@@ -6506,7 +6505,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "1位 リニア カントー地方 ジョウト地方 夢の高速鉄道!"
-    translation: 第1名 磁悬浮列车 关都地区 城都地区 梦幻的高速铁路！
+    translation: "第1名 磁浮列车 关都地区 城都地区 梦幻的高速铁路！"
     scan_box:
       - 32
       - 422
@@ -6522,7 +6521,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "→カントーのヤマブキシティとジョウトのコガネシティを結ぶ、超高速鉄道。「リニアパス」があればいつでも乗れるし、なんといってもカッコイイ!!"
-    translation: →连接关都的金黄市与城都的满金市的超高速铁路。只要有「磁悬浮列车通行证」随时都能乘坐，而且最重要的是很帅！！
+    translation: "→连接关都的金黄市与城都的满金市的超高速铁路。只要有“磁浮通行证”随时都能乘坐，而且最重要的是帅呆了！！"
     scan_box:
       - 32
       - 645
@@ -6571,7 +6570,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: ↑カントーのクチバシティとジョウトのアサギシティを結ぶ高速船だ
-    translation: ↑连接关都的枯叶市与城都的浅葱市的高速船
+    translation: "↑连接关都的枯叶市与城都的浅葱市的高速船。"
     scan_box:
       - 39
       - 1163
@@ -6603,7 +6602,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "↑ジムバッジを16個集めていると、船長から貴重などうぐのプレゼントが!"
-    translation: ↑集齐16个道馆徽章后，船长会赠送珍贵的道具！
+    translation: "↑集齐16枚道馆徽章后，船长会赠送珍贵的道具！"
     scan_box:
       - 343
       - 1161
@@ -6652,7 +6651,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 3位 タイドリップ号 ホウエン地方
-    translation: 第3名 破浪號 丰缘地区
+    translation: "第3名 破浪号 丰缘地区"
     scan_box:
       - 38
       - 1210
@@ -6668,7 +6667,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: ↑ホウエン地方を航行する大型船。船内ではお客さんや船員とのバトルも可能
-    translation: ↑航行于丰缘地方的大型船。船上也可以与乘客和船员对战
+    translation: "↑航行于丰缘地区的大型客轮，在船内还可以与乘客和船员对战。"
     scan_box:
       - 43
       - 1464
@@ -6684,7 +6683,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: ▶ミナモシティバトルフロンティアやめる
-    translation: "▶水静市对战开拓区 算了"
+    translation: "▶水静市 ／ 对战开拓区 ／ 取消"
     comment: 原文OCR疑有误，此处按字面译出
     scan_box:
       - 207
@@ -6702,7 +6701,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "いきさきは どちら でしょう？"
-    translation: "请问你要去哪里？"
+    translation: "请问您要去哪里？"
     scan_box:
       - 77
       - 1413
@@ -6719,7 +6718,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 番外 ロープウェイ ホウエン地方
-    translation: 番外 索道 丰缘地区
+    translation: "番外 缆车 丰缘地区"
     scan_box:
       - 345
       - 1210
@@ -6735,7 +6734,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: ↑えんとつやまへ登るロープウェイも、乗りものマニアには見逃せないところ
-    translation: ↑通往烟囱山的索道，对交通工具爱好者来说也不容错过
+    translation: "↑登上烟囱山的缆车，对交通工具迷来说也不容错过。"
     scan_box:
       - 345
       - 1464
@@ -6768,7 +6767,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "→サファリゲームでの移動に欠かせないぞ!"
-    translation: →在狩猎游戏中的移动不可或缺！
+    translation: "→在狩猎游戏中移动时不可或缺！"
     scan_box:
       - 43
       - 1593
@@ -6801,7 +6800,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 番外 シーギャロップ号 カントー地方 (『ポケモンFR・LG』のみ)
-    translation: 番外 海马号 关都地区（仅《宝可梦FR·LG》）
+    translation: "番外 海马号 关都地区（仅限《宝可梦 火红·叶绿》）"
     scan_box:
       - 346
       - 1522
@@ -6817,7 +6816,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "←ナナシマ間とカントーを結ぶ高速船だ!"
-    translation: ←连接七之岛与关都的高速船！
+    translation: "←往返于七之岛各岛之间与关都的高速船！"
     scan_box:
       - 582
       - 1614
@@ -6850,7 +6849,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: のんびりとした観光旅行もいいが、ポケモントレーナーたるもの、やはり最高峰のバトルも体験しておきたいところ。最後に、各地方にあるバトルの殿堂をまとめて紹介しておこう。
-    translation: 悠闲的观光旅行固然不错，但身为宝可梦训练家，还是想体验一下最高水平的对战。最后，就来汇总介绍一下各地方的对战殿堂。
+    translation: "悠闲的观光旅行固然惬意，但身为宝可梦训练家，还是想体验一番最高水准的对战。最后，就来汇总介绍一下各地区的对战殿堂吧。"
     scan_box:
       - 681
       - 319
@@ -6894,7 +6893,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "→イッシュ地方のバトルの殿堂は、なんと地下鉄型! ルール別にさまざまな列車がある"
-    translation: →合众地区的对战殿堂，竟然是地铁型！按规则分为各种列车
+    translation: "→合众地区的对战殿堂竟然是地铁形式！按规则分为各种各样的列车。"
     scan_box:
       - 683
       - 492
@@ -6942,7 +6941,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "←地下鉄内でさまざまなトレーナーとバトル!! 詳細は不明だが、期待をこめて1位に認定!"
-    translation: ←在地铁内与各种训练家对战！！详情不明，但满怀期待地认定为第1名！
+    translation: "←在地铁内与各式各样的训练家对战！！虽然详情尚不明朗，但满怀期待地评为第1名！"
     scan_box:
       - 1022
       - 754
@@ -6975,7 +6974,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 2位 バトルフロンティア シンオウ地方 ジョウト地方(シンオウ地方は『ポケモンプラチナ』のみ)
-    translation: 第2名 对战开拓区 神奥地区 城都地区（神奥地区仅《宝可梦白金》）
+    translation: "第2名 对战开拓区 神奥地区 城都地区（神奥地区仅限《宝可梦 白金》）"
     scan_box:
       - 686
       - 840
@@ -6991,7 +6990,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: ↓ルーレットで戦況が変化する「バトルルーレット」
-    translation: ↓通过轮盘使战况变化的“对战轮盘”
+    translation: "↓通过轮盘使战况产生变化的“对战轮盘”。"
     scan_box:
       - 1051
       - 940
@@ -7007,7 +7006,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: ハガネール ♂Lv50HPファクトリーヘッドの ネジキは
-    translation: 大钢蛇 ♂Lv50 HP 工厂头目 捩木
+    translation: "大钢蛇 ♂Lv50 HP 工厂头目捩木"
     scan_box:
       - 689
       - 940
@@ -7114,7 +7113,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "↑5つの施設でバトルが楽しめる。フロンティアブレーンとの対決も!"
-    translation: ↑可在5个设施中享受对战。还能与开拓区首领对决！
+    translation: "↑可在5座设施中享受对战，还能与开拓头脑展开对决！"
     scan_box:
       - 691
       - 1206
@@ -7130,7 +7129,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: パワーレンズは 16BPに
-    translation: 力量镜需要16BP
+    translation: "力量镜需要16BP，"
     scan_box:
       - 954
       - 1204
@@ -7146,7 +7145,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: なりますが よろしいですか?
-    translation: 这样可以吗？
+    translation: "这样可以吗？"
     scan_box:
       - 954
       - 1219
@@ -7195,7 +7194,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 3位 バトルフロンティア ホウエン地方(『ポケモンエメラルド』のみ)
-    translation: 第3名 对战开拓区 丰缘地区（仅《宝可梦绿宝石》）
+    translation: "第3名 对战开拓区 丰缘地区（仅限《宝可梦 绿宝石》）"
     scan_box:
       - 688
       - 1260
@@ -7211,7 +7210,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: BATTLE FRONTIERバトルタワーバトルドームバトルパレスバトルアリーナバトルファクトリーバトルチューブバトルピラミッド
-    translation: 对战开拓区 对战塔 对战巨蛋 对战宫殿 对战竞技场 对战工厂 对战管道 对战金字塔
+    translation: "对战开拓区 对战塔 对战巨蛋 对战宫殿 对战竞技场 对战工厂 对战水管 对战金字塔"
     scan_box:
       - 708
       - 1325
@@ -7227,7 +7226,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "がちぬき ひたすら うえを めざす。"
-    translation: "不断赢下对战，一路向上。"
+    translation: "一路连胜，只管向更高处迈进。"
     scan_box:
       - 721
       - 1477
@@ -7243,7 +7242,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: "さいのうを ためされる。"
-    translation: "考验你的才能。"
+    translation: "才能将受到考验。"
     scan_box:
       - 721
       - 1497
@@ -7259,7 +7258,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: ↑ホウエン地方のバトルフロンティアは、施設が7つもあるのが特徴だ
-    translation: ↑丰缘地区的对战开拓区，特点是拥有多达7个设施
+    translation: "↑丰缘地区的对战开拓区，特点是拥有多达7座设施。"
     scan_box:
       - 694
       - 1524
@@ -7307,7 +7306,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: ↑施設の内容もシンオウやジョウトとは異なる。これは「バトルチューブ」
-    translation: ↑设施的内容也与神奥和城都不同。这是“对战管道”。
+    translation: "↑设施的内容也与神奥和城都不同，这是“对战水管”。"
     scan_box:
       - 996
       - 1522
@@ -7324,7 +7323,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 番外 トレーナータワー カントー地方 (『ポケモンFR・LG』のみ)
-    translation: 番外 训练家塔 关都地区（仅《宝可梦FR·LG》）
+    translation: "番外 训练家塔 关都地区（仅限《宝可梦 火红·叶绿》）"
     comment: FR・LG指《宝可梦 火红／叶绿》。
     scan_box:
       - 691
@@ -7341,7 +7340,7 @@ translation_segments:
     scan_page: 17
     review_status: "verified"
     original: →ナナシマにしかない珍しいバトル施設「トレーナータワー」。受付から屋上に上がるまでのタイムアタックに挑戦できる。カードe+にも連動していたのだ
-    translation: →只存在于七之岛的珍稀对战设施“训练家塔”。可以挑战从接待处到登上屋顶的计时赛。还曾与卡片e+联动。
+    translation: "→只存在于七之岛的珍稀对战设施“训练家塔”。可以挑战从接待处一路登上屋顶的计时赛，还曾支持与卡片e+联动。"
     comment: 七之岛是《火红／叶绿》中新增的群岛区域。
     scan_box:
       - 695

@@ -73,17 +73,6 @@
           "谢米"
         ],
         "via": "body"
-      },
-      {
-        "name": "轻飘飘",
-        "ndex": 592,
-        "seg": [
-          23
-        ],
-        "as": [
-          "轻飘飘"
-        ],
-        "via": "body"
       }
     ],
     "works": [
@@ -194,29 +183,10 @@
     "places": [
       {
         "name": "奥卜利比亚地区",
-        "id": null,
-        "entity": null,
-        "category": null,
-        "world": "game",
-        "scale": "area",
         "seg": [
-          89
-        ],
-        "what": "本作故事舞台",
-        "via": "llm"
-      },
-      {
-        "name": "奥布利维亚地区",
-        "id": null,
-        "entity": null,
-        "category": null,
-        "world": "game",
-        "scale": "area",
-        "seg": [
+          89,
           110
-        ],
-        "what": "南方岛屿印象地区",
-        "via": "llm"
+        ]
       }
     ],
     "concepts": [
