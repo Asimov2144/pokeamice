@@ -37079,6 +37079,77 @@ quotes:
   people: []
   works: []
   links: []
+- id: 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille#8
+  post: 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille
+  segment: 8
+  speaker: Eric Araki
+  reported: false
+  kind: question
+  hook: Niantic为何自称是科技公司而非传统游戏公司？
+  zh: 与其说 Niantic 是一家游戏公司，不如说它是一家科技公司。我们专注于增强现实，也始终追随着玩家的游玩方式。所以，如果玩家用手机玩，我们就会在手机上提供游戏；但再过十年、二十年，也许我们连手机怎么用都快忘了。
+  ja: Mais do que uma empresa de games, a Niantic é uma empresa de tecnologia; ela foca na realidade aumentada e ela sempre vai atrás da forma como o jogador joga. Então, se o jogador estiver nos celulares, estaremos nos celulares, mas daqui a dez, vinte anos, talvez a gente nem saiba mais como é usar o celular.
+  lang: pt
+  year: 2024
+  date: '2024-07-08'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2024：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、玩家反馈与新人体验
+  score: 5
+  why: 巴西负责人阐明Niantic的增强现实长期路线：不绑定手机形态，未来硬件形态更替也会持续让《Pokémon GO》进化。
+  more: 第9句补充道，未来玩家或许会在智能眼镜或更轻巧的新设备上玩《Pokémon GO》。
+  people:
+  - Eric Araki
+  - Leonardo Wille
+  works:
+  - Pokémon GO
+  links:
+  - type: work
+    name: Pokémon GO
+- id: 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille#14
+  post: 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille
+  segment: 14
+  speaker: Eric Araki
+  reported: false
+  kind: question
+  hook: 《Pokémon GO》如何把变隐龙藏进宝可补给站？
+  zh: 因为它是一只小变色龙，所以它会藏在宝可补给站里。当你想转动补给站获取道具时，会发现转不动，因为有什么东西挡住了。你得点它几下，才能让变隐龙出现在地图上。
+  ja: Como ele é um camaleãozinho, ele estava oculto nas Poképaradas. Então, você tentava girar para obter os itens, mas você não conseguia, porque tinha alguma coisa impedindo isso. Então, você precisava cutucá-la para o Kecleon aparecer no mapa.
+  lang: pt
+  year: 2024
+  date: '2024-07-08'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2024：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、玩家反馈与新人体验
+  score: 5
+  why: 详解开发团队将变隐龙隐身特性转译为“卡住补给站转盘、连点现身”的移动端交互设计巧思。
+  more: 第15句紧接着举出伽勒尔大葱鸭改为投出Excellent进化的另一处正作机制转译。
+  people:
+  - Eric Araki
+  - Leonardo Wille
+  works:
+  - Pokémon GO
+  links: []
+- id: 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille#15
+  post: 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille
+  segment: 15
+  speaker: Eric Araki
+  reported: false
+  kind: question
+  hook: 大葱鸭在《Pokémon GO》的进化条件如何致敬正作？
+  zh: 另一个例子是大葱鸭［伽勒尔的样子］进化为葱游兵。在主机游戏里，你需要让它的攻击击中要害才能进化；而在《Pokémon GO》里，你需要投出 Excellent。从某种意义上说，这也相当于击中要害。
+  ja: 'Outro exemplo: Farfetch''d [de Galar] virando o Sirfetch''d. Nas versões para videogame, você precisa acertar golpes críticos para ele evoluir. No Pokémon GO, você precisa fazer jogadas excelentes, que são uma forma de acerto crítico, de certa forma.'
+  lang: pt
+  year: 2024
+  date: '2024-07-08'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2024：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、玩家反馈与新人体验
+  score: 5
+  why: 以主机正作“击中要害”对应移动端“投出Excellent”的巧思，展示GO团队保持系列设定一致性的设计原则。
+  more: 第13至14句也以变隐龙为例说明每只宝可梦的登场方式都要让宝可梦粉丝觉得合乎情理。
+  people:
+  - Eric Araki
+  - Leonardo Wille
+  works:
+  - Pokémon GO
+  links: []
 - id: 2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos#28
   post: 2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos
   segment: 28
@@ -38167,6 +38238,78 @@ quotes:
   people: []
   works: []
   links: []
+- id: 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille#10
+  post: 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille
+  segment: 10
+  speaker: Leonardo Wille
+  reported: false
+  kind: question
+  hook: 巴西福塔莱萨《Pokémon GO》狂欢节活动吸引了多少人？
+  zh: 2025年，我们已经开展了首次狂欢节配套活动；我们在福塔莱萨举办了 Pokémon GO Tour 线下活动，与当地社群和政府合作，开展了一项吸引了近1万名狂欢节参与者的活动。
+  ja: Em 2025, a gente já fez a nossa primeira ativação de Carnaval; tivemos o Pokémon GO Tour em Fortaleza, um evento presencial que contou com a colaboração da comunidade e do governo locais, para realizar uma atividade que trouxe quase 10 mil pessoas do Carnaval.
+  lang: pt
+  year: 2025
+  date: '2025-05-03'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2025：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、文旅合作及 Scopely 收购
+  score: 4
+  why: 披露2025年首次与巴西地方政府及社群合办狂欢节线下活动，单场吸引近1万名参与者的本地化成果。
+  more: 第9句提到团队近年来也结合六月节与拉美亡灵节打造贴近当地文化的特色活动。
+  people:
+  - Eric Araki
+  - Leonardo Wille
+  works:
+  - Pokémon GO
+  links: []
+- id: 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille#14
+  post: 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille
+  segment: 14
+  speaker: Eric Araki
+  reported: false
+  kind: question
+  hook: 圣保罗《Pokémon GO》城市狩猎有多少海外玩家专程赴约？
+  zh: 一个例子就是刚过去的12月在圣保罗举行的城市狩猎活动。当时圣保罗来了数万名玩家，很棒的一点是，其中27%的玩家来自巴西以外。自然有不少来自南锥体地区的玩家，也有许多北美玩家，但同时还有大量欧洲玩家：德国人、意大利人、法国人、西班牙人和葡萄牙人都来到这里游玩。也有来自日本的玩家，人数相对少一些，却依然不容忽视。想想看，他们横跨了整个地球来参加我们的活动，看看我们带来的精彩内容，以及我们与训练家一起开展的不同体验。
+  ja: 'Um exemplo disso foi o Safari Urbano, que aconteceu agora em dezembro em São Paulo. A gente teve dezenas de milhares de jogadores aqui em São Paulo e algo muito legal é que a gente teve 27% de jogadores de fora do Brasil. A gente teve, naturalmente, muita gente do Cone Sul, a gente teve muitos norte-americanos, mas a gente teve uma grande quantidade também de europeus: alemães, italianos, franceses, espanhóis e portugueses aqui jogando. Também tivemos uma quantidade menor, mas relevante, de jogadores vindo do Japão. Imagina, eles cruzaram o planeta para jogar o nosso evento, para ver as coisas legais que a gente está trazendo, as coisas diferentes que a gente está fazendo com os nossos treinadores.'
+  lang: pt
+  year: 2025
+  date: '2025-05-03'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2025：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、文旅合作及 Scopely 收购
+  score: 5
+  why: 以圣保罗活动数万参与者和27%海外玩家占比，实证《Pokémon GO》大型线下活动对跨国文旅的拉动力。
+  more: 第15句进一步给出巴西在全球玩家来源排名与月活排名的核心数据。
+  people:
+  - Eric Araki
+  - Leonardo Wille
+  works:
+  - Pokémon GO
+  links: []
+- id: 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille#15
+  post: 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille
+  segment: 15
+  speaker: Eric Araki
+  reported: false
+  kind: question
+  hook: 巴西在《Pokémon GO》全球市场中处于怎样的位置？
+  zh: 我们对此非常高兴，特别是在看到成果和数字的时候。巴西是《Pokémon GO》最重要的市场之一。在为游戏带来最多玩家的地区中，巴西位居全球前三，能与日本、美国等宝可梦非常受欢迎的国家相比。按每月活跃玩家人数计算，我们也位居前十。所以，巴西一直在成长，也一直在展现对《Pokémon GO》的热爱。这让我们无比开心，因为它说明我们的工作做对了，正在朝正确的方向前进，而我们的想法就是继续做得更多。
+  ja: A gente fica muito feliz com isso, principalmente quando conseguimos ver os resultados, os números. O Brasil é um dos mercados mais importantes para o Pokémon GO. O país está no top 3 do mundo em regiões que mais trazem jogadores. A gente se compara com alguns países em que Pokémon é muito grande, como o Japão, os Estados Unidos e afins. Estamos no top 10 de número de jogadores ativos mensalmente. Então, o Brasil tem crescido, tem demonstrado amor ao Pokémon GO, e para a gente isso é uma felicidade incrível, porque demonstra que a gente está trabalhando certo, a gente está seguindo na direção correta, e a ideia é que a gente continue fazendo cada vez mais.
+  lang: pt
+  year: 2025
+  date: '2025-05-03'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2025：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、文旅合作及 Scopely 收购
+  score: 5
+  why: 首次在巴西本土媒体明确公布：巴西玩家贡献量位居全球前三、比肩日美，月活人数稳居全球前十。
+  more: 第37句Leonardo Wille还回应了交接至Scopely后将继续扩大本地资源投入的方针。
+  people:
+  - Eric Araki
+  - Leonardo Wille
+  works:
+  - Pokémon GO
+  links:
+  - type: person
+    name: Leonardo Wille
+    slug: leonardo-wille
 - id: 2025-05-03-interview-shueisha-2025-fragment-university-thunderbolt#51
   post: 2025-05-03-interview-shueisha-2025-fragment-university-thunderbolt
   segment: 51
@@ -40284,6 +40427,72 @@ quotes:
   more: 第21句提到童子军全国约有1600处活动据点，项目以实施指南形式在各地落地。
   people: []
   works: []
+  links: []
+- id: 2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano#22
+  post: 2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano
+  segment: 22
+  speaker: Alan Mandujano
+  reported: false
+  kind: question
+  hook: 《Pokémon GO》哪项玩法反向影响了宝可梦正作？
+  zh: 我认为宝可梦系列确实很了不起，因为整个系列里有太多可以汲取灵感的东西。不过，也有一些《Pokémon GO》的要素被引入了正作。仔细想想，团体战的概念最初出现在《Pokémon GO》中，后来也被改编进了正作。
+  ja: Acredito que a franquia Pokémon é realmente incrível no sentido de que há muito em que se inspirar através da série. Mas também há elementos de Pokémon GO que foram exportados para os jogos principais. Se você pensar bem, o conceito de raids apareceu inicialmente em Pokémon GO e foi adaptado para os jogos principais também.
+  lang: pt
+  year: 2026
+  date: '2026-05-03'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2026：Alan Mandujano 谈 Pokémon GO 的现实世界体验、地区限定与十周年
+  score: 5
+  why: 点明《Pokémon GO》与正作的双向交流：首创于GO的团体战玩法后来被改编并引入正统系列作品。
+  more: 第23句还提到美录坦与索财灵两只跨平台联动的代表性宝可梦。
+  people:
+  - Alan Mandujano
+  works:
+  - Pokémon GO
+  links: []
+- id: 2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano#29
+  post: 2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano
+  segment: 29
+  speaker: Alan Mandujano
+  reported: false
+  kind: question
+  hook: 《Pokémon GO》为何始终坚持地区限定宝可梦机制？
+  zh: 你需要前往特定地点才能参与某件事、触发某件事。地区限定宝可梦就是很好的例子，因为如果我们让那只宝可梦随处可得，它就会失去那份魔力，对吧？
+  ja: Você precisa ir a locais específicos para engajar com algo, ativar algo. Os Pokémon regionais são um grande exemplo disso, pois, se liberássemos esse Pokémon em qualquer lugar, ele perderia essa magia, certo?
+  lang: pt
+  year: 2026
+  date: '2026-05-03'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2026：Alan Mandujano 谈 Pokémon GO 的现实世界体验、地区限定与十周年
+  score: 5
+  why: 阐明“位置很重要”这一设计基石：只有坚持地域独占，才能维系现实世界探索与跨国交换的独特魔力。
+  more: 第28句将这一理念称为“宏大承诺”，第36句列举了巴西的沙铃仙人掌、赫拉克罗斯与墨西哥的摔角鹰人。
+  people:
+  - Alan Mandujano
+  works:
+  - Pokémon GO
+  links: []
+- id: 2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano#40
+  post: 2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano
+  segment: 40
+  speaker: Alan Mandujano
+  reported: false
+  kind: question
+  hook: 《Pokémon GO》十周年全球GO Fest有何特别安排？
+  zh: 玩家可以在东京、哥本哈根和芝加哥的 GO Fest，以及稍后举行的全球 GO Fest 中期待这些内容。今年的全球活动将免费举行，这非常令人兴奋，因为世界各地的玩家都能参与。
+  ja: Os jogadores podem esperar por isso nos GO Fest de Tóquio, Copenhague e Chicago, e mais tarde no GO Fest Global, que neste ano será gratuito — o que é muito empolgante, pois jogadores de todos os lugares poderão participar.
+  lang: pt
+  year: 2026
+  date: '2026-05-03'
+  publication: Nintendo Blast
+  title: Nintendo Blast 2026：Alan Mandujano 谈 Pokémon GO 的现实世界体验、地区限定与十周年
+  score: 4
+  why: 披露十周年全球GO Fest改为免费向全球训练家开放，并与东京、哥本哈根、芝加哥线下会场联动庆典。
+  more: 第39句确认超级超梦X、超级超梦Y与幻之宝可梦捷拉奥拉将在十周年庆典中登场。
+  people:
+  - Alan Mandujano
+  works:
+  - Pokémon GO
   links: []
 - id: 2026-05-13-interview-famitsu-2026-champions-hoshino-may#52
   post: 2026-05-13-interview-famitsu-2026-champions-hoshino-may

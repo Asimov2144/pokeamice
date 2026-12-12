@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1413,
+   "value": 1416,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 600,
+   "value": 603,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 659,
+   "value": 662,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1413,
+   "value": 1416,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -240,7 +240,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_unknown": {
-   "value": 738,
+   "value": 741,
    "label": "原文未标注",
    "label_en": "Unspecified sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1410,
+   "value": 1413,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -272,7 +272,7 @@
    "definition_en": "Published posts left out of the sitemap (sitemap: false or category Sites)."
   },
   "people": {
-   "value": 253,
+   "value": 256,
    "label": "人物",
    "label_en": "people",
    "group": "entity",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1410,
+   "value": 1413,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -312,7 +312,7 @@
    "definition_en": "Equals the posts submitted to search engines."
   },
   "sitemap_people": {
-   "value": 800,
+   "value": 803,
    "label": "sitemap · 人物页",
    "label_en": "sitemap · people pages",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2378,
+   "value": 2384,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -1645,6 +1645,7 @@
   "_posts/2024-05-31-corporate-topic-18-kissa-poltchageist-matcha-tea-experience.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
   "_posts/2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
   "_posts/2024-07-03-corporate-topic-20-pokemon-frienda-arcade-history.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
+  "_posts/2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2024},
   "_posts/2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
   "_posts/2024-07-16-corporate-topic-21-pikachu-yellow-traffic-safety-badge.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
   "_posts/2024-07-26-interview-designing-2024-kosugi-hayashi-pokemon-sleep.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2024},
@@ -1672,6 +1673,7 @@
   "_posts/2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
   "_posts/2025-03-28-corporate-topic-34-pokemon-cafe-hospitality-experience.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
   "_posts/2025-04-18-corporate-topic-35-pokemon-kodomo-shokudo-community-support.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
+  "_posts/2025-05-03-interview-nintendoblast-pokemon-go-araki-wille.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2025},
   "_posts/2025-05-03-interview-shueisha-2025-fragment-university-thunderbolt.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
   "_posts/2025-05-12-corporate-topic-36-ptcg-official-judge-organizer-certification.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
   "_posts/2025-05-30-interview-famitsu-2025-project-voltage-high-teto.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2025},
@@ -1723,6 +1725,7 @@
   "_posts/2026-04-22-interview-dengeki-30th-ep09-2003-gamecube-colosseum.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-04-24-corporate-topic-51-boy-scouts-nature-pokemon-trainer-program.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-04-30-interview-dengeki-30th-ep10-2004-frlg-emerald.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2026},
   "_posts/2026-05-13-interview-famitsu-2026-champions-hoshino-may.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-05-16-interview-dengeki-30th-ep11-2005-2006-pokepark-dp.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-05-20-corporate-topic-52-naturaglace-organic-cosmetics-collaboration.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
