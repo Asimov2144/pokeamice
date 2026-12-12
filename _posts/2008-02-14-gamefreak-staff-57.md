@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年新年点阵作品评选
+title: 【工作日志】2008年贺年点阵大赛结果公布
 date: '2008-02-14'
 permalink: /gamefreak-staff/entry-57/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】2008年新年点阵作品评选
+gf_entry_title: 【工作日志】2008年贺年点阵大赛结果公布
 gf_original_title: 年賀ドットコンテスト、結果発表！
-gf_translation_title: 【工作日志】2008年新年点阵作品评选
+gf_translation_title: 【工作日志】2008年贺年点阵大赛结果公布
 translation_available: true
-summary: 新年贺图点阵大赛公布结果，网站开发团队与志愿员工分享评选现场，感慨作品精彩、选择刊登内容十分纠结。
-translation_status: openai-machine-translated
+summary: 贺年点阵大赛公布评选结果，蟹子介绍网站开发团队选拔与热心员工投票的经过，并感谢大家的踊跃投稿。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 年賀ドットコンテスト、結果発表！
@@ -53,20 +53,23 @@ entities:
 <div data-gf-language-panel="zh-CN">
 我是负责网站工作的カニ子（蟹子）。
 
-从1月7日开始征集的新年贺图点阵大赛，今天公布结果啦！<br>
+自1月7日起征集的贺年点阵大赛，今天正式公布结果啦！<br>
 
-结果可以在[新年贺图点阵大赛公布页面](http://www.gamefreak.co.jp/sp/2008dot/index.html)查看。<br>
+大家可以在[贺年点阵大赛结果公布页面](http://www.gamefreak.co.jp/sp/2008dot/index.html)查看。<br>
 
-每一件都是倾注心力的佳作。请一定来看看！
+每一件都是精彩力作，请一定去看看！
 
-评选分为网站开发团队选拔和<br>
-志愿员工投票，<br>
-大家看各位的作品看得非常开心。<br>
+本次评审采用了网站开发团队选拔与<br>
 
-每件作品都很棒，票数也分得相当开，<br>
-网站开发团队全体成员都非常纠结该刊登哪些作品。
+热心员工投票相结合的方式，<br>
 
-感谢大家踊跃投稿，真的非常感谢！
+大家一起非常开心地欣赏了各位的作品。<br>
+
+每件作品都十分出色，票数也分得很散，<br>
+
+究竟要刊登哪些作品，让网站开发团队全体成员纠结了好一阵子。
+
+非常感谢大家的踊跃投稿！
 
 <br>
 </div>

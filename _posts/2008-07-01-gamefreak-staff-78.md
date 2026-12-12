@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年招聘与狮舞惊喜
+title: 【工作日志】二次招募今日启动与办公室舞狮惊喜
 date: '2008-07-01'
 permalink: /gamefreak-staff/entry-78/
 categories:
@@ -39,12 +39,12 @@ gf_writers:
 - ja: さとう
   zh: 佐藤
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer26-d03ced.jpg
-gf_entry_title: 【工作日志】2008年招聘与狮舞惊喜
+gf_entry_title: 【工作日志】二次招募今日启动与办公室舞狮惊喜
 gf_original_title: 採用：本日から新卒採用二次募集スタートです！
-gf_translation_title: 【工作日志】2008年招聘与狮舞惊喜
+gf_translation_title: 【工作日志】二次招募今日启动与办公室舞狮惊喜
 translation_available: true
-summary: GAME FREAK启动2009年度应届毕业生二次招聘，员工还用狮子舞为忙于《宝可梦 白金》开发的同事加油。
-translation_status: openai-machine-translated
+summary: 招聘负责人佐藤宣布 GAME FREAK 2009年度应届毕业生二次招募正式启动，并分享新人策划舞狮惊喜、为忙于开发《宝可梦 白金》的同事加油打气的趣事。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 採用：本日から新卒採用二次募集スタートです！
@@ -64,41 +64,43 @@ entities:
 
 我是 GAME FREAK 的招聘负责人さとう（佐藤）。<br>
 
-请多关照。
+还请多多关照。
 
-那么，来说说 2009 年度应届毕业生招聘的事情。
+那么，接下来是关于2009年度应届毕业生招聘的消息。
 
-从今天开始接受第二轮报名！<br>
+二次招募已于今日正式开始受理应聘！<br>
 
-截止日期是 9 月 1 日收到的报名材料，<br>
+截止期限以9月1日寄达的材料为准，<br>
 
-还请注意。<br>
+敬请留意时间。<br>
 
-选拔将从 9 月上旬开始。
+选拔将于9月上旬展开。
 
-关于报名方式，我们会联系通过 Rikunabi 提交报名的各位。<br>
+具体投递方式，我们会另行通知通过 Rikunabi 报名的各位。<br>
 
-目前仍在接受报名！<br>
+目前仍在开放报名！<br>
 
-[Rikunabi 2009 招聘页面请点击这里](http://rikunabi2009.yahoo.co.jp/bin/KDBG00100.cgi?KOKYAKU_ID=1509563001&MAGIC=)
+[点击这里查看 Rikunabi 2009 招聘页面](http://rikunabi2009.yahoo.co.jp/bin/KDBG00100.cgi?KOKYAKU_ID=1509563001&MAGIC=)
 
-我们由衷期待大家前来报名。
+我们由衷期待大家的应聘。
 
-对了，前些天，GAME FREAK 里突然出现了一场狮子舞。<br>
+说起来，前些天 GAME FREAK 里突然冒出一只舞狮。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/78/sato080701-a2bbc038.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/78/sato080701-a2bbc038.jpg" alt="獅子舞に噛まれ中" loading="lazy"></a></figure><br>
 
-狮子舞在办公室里到处追着员工咬，整个公司顿时一片骚动……！
+舞狮在办公室里见着员工就追着咬，引得公司里顿时一片骚动……！
 
-其实，这场狮子舞是 GAME FREAK 的新人们策划的一次惊喜活动。
+其实这场舞狮，是 GAME FREAK 的新员工们筹划的<br>
 
-目前，公司里有很多人正忙于开发《宝可梦 白金》，<br>
+一次惊喜活动。
+
+目前公司里有许多员工正忙于《宝可梦 白金》的开发，<br>
 
 忙得不可开交。<br>
 
-为了给这些同事打气，各位新人特意策划了这次活动。
+为了给这些同事打气，新人们特意策划了这次惊喜。
 
-我想效果拔群！
+我想这招一定是“效果绝佳！”的。
 
 <br>
 </div>

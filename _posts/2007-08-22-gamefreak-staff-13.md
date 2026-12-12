@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2007年GAME FREAK的飞翔暑假
 gf_original_title: エノキのなつやすみ
 gf_translation_title: 【工作日志】2007年GAME FREAK的飞翔暑假
 translation_available: true
-summary: GAME FREAK设计师榎木记录暑假挑战滑翔伞的经历，亲身体验在群山上空飞翔的兴奋与感动。
-translation_status: openai-machine-translated
+summary: GAME FREAK 图形设计师榎木记录暑假前往群马山间挑战滑翔伞的经历，圆了童年“飞翔”之梦，亲身感受翱翔天际的兴奋与感动。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · エノキのなつやすみ
@@ -55,69 +55,69 @@ entities:
 <div data-gf-language-panel="zh-CN">
 初次见面，我是エノキ（榎木）。<br>
 
-我是 GAME FREAK 的平面设计师。<br>
+我是 GAME FREAK 的图形设计师。<br>
 
-我的工作就是排列像素点，画出图像。<br>
+我的工作就是排列像素、绘制图像。<br>
 
-我也会在本网站首页的像素画画布上玩玩！<br>
+我自己也会在本网站首页的像素画画布上玩耍哦！<br>
 
-像素点的可能性真是无限大啊。
+像素的可能性真是无限大呢。
 
 说起来，GAME FREAK 上周也迎来了“暑假！”<br>
 
-不管到了几岁，“暑假！”这个词听起来还是会让人兴奋不已。<br>
+无论长到几岁，“暑假！”这个词听起来还是会让人兴奋不已。<br>
 
-暑假是地球上最棒的活动。每一天都很特别！
+暑假是地球上最棒的活动，每一天都无比特别！
 
 为了让这个特别的“暑假！”变得更加特别……<br>
 
-今年的エノキ决定实现一个从小时候起就怀抱的梦想。<br>
+今年的エノキ决定实现一个从孩提时代起就怀抱的梦想。<br>
 
-想必谁都曾梦想过一次，那就是“飞翔”。<br>
+相信谁都曾梦想过一次，那就是“飞翔”。<br>
 
-我一直想骑着大比鸟、急冻鸟在空中飞一飞！
+我一直想骑着大比鸟、急冻鸟在天空中飞一飞！
 
-我想，骑着宝可梦飞翔，最接近这种体验的应该就是滑翔伞了。<br>
+我想，最接近骑着宝可梦飞翔的体验，一定就是滑翔伞了吧。<br>
 
-为了实现梦想，我来到了群马的山里……<br>
+为了实现梦想，我来到了群马县的山里……<br>
 
-第一次体验这项活动的エノキ没有自己操控，<br>
+头一次体验滑翔伞的エノキ并没有自己操控，<br>
 
-而是挑战了由带我飞的大叔载着飞行的双人飞行。<br>
+而是挑战了由带人飞翔的大叔载着飞行的双人滑翔。<br>
 
-这样一来，即使是第一次尝试的人也能安心又轻松地挑战。
+这样一来，哪怕是第一次尝试的新手，也能安心又轻松地挑战。
 
-在山顶等待风……找到好风后就沿着斜坡奔跑！<br>
+在山顶静候来风……抓准好风向，顺着斜坡助跑！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/13/shime01_01-5b6ff0aa.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/13/shime01_01-5b6ff0aa.jpg" alt="そらをとぶ（1）" loading="lazy"></a></figure>
 
-咦？飘起来了——！！<br>
+咦？飘起来啦——！！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/13/shime01_02-91314b8d.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/13/shime01_02-91314b8d.jpg" alt="そらをとぶ（2）" loading="lazy"></a></figure>
 
-真舒服！<br>
+好舒服！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/13/shime01_03-cb79b92e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/13/shime01_03-cb79b92e.jpg" alt="そらをとぶ（3）" loading="lazy"></a></figure>
 
-在高空中，可以稳稳地坐在椅子上，舒服地俯瞰脚下的城镇。实在太舒服了！<br>
+在高空中，可以稳稳地坐在座椅上，舒舒服服地俯瞰脚下的城镇，实在太惬意了！<br>
 
-完全没有恐惧感，虽然是种不可思议的感觉，但我真切地感受到自己正在空中飞翔，激动得差点哭出来。<br>
+完全没有害怕的感觉，虽然体验很奇妙，但真切意识到“我在天上飞！”的那一刻，还是感动得差点落泪。<br>
 
-山这种东西，原来就是泥土堆起来才成为山的啊，和沙坑里的沙堆一样，<br>
+我甚至还在心里琢磨着“原来山就是泥土隆起形成的呀，跟沙坑里堆的小沙山一模一样嘛”<br>
 
-我还想着这些理所当然的事情。<br>
+这样理所当然的事。<br>
 
-我感受到了地面宽广无边，一直一直延伸下去。太棒了！<br>
+我真切感受到了大地如此辽阔，一直绵延到远方。太棒了！<br>
 
-我心满意足地平安降落回地面。
+心满意足地平安降落回到地面。<br>
 
 就这样，エノキ又实现了一个梦想。
 
 大家是怎么度过暑假的呢？<br>
 
-エノキ已经开始思考，明年要做些什么好了？<br>
+エノキ已经在盘算着明年要玩点什么了。<br>
 
-闪闪发亮的魔法似乎还远远没有解除！
+这份闪闪发亮的魔法，看来还远没有失效呢！
 
 <br>
 </div>

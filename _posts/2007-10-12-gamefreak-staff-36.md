@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2007年新办公室搬迁派对
 gf_original_title: パーティ！
 gf_translation_title: 【工作日志】2007年新办公室搬迁派对
 translation_available: true
-summary: 2007年，GAME FREAK举办新办公室揭幕派对，庆祝《宝可梦钻石·珍珠》发售一周年。
-translation_status: openai-machine-translated
+summary: 榎木记录 GAME FREAK 在三轩茶屋胡萝卜塔新办公室举办的揭幕派对，同时庆祝《宝可梦 钻石·珍珠》发售一周年。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · パーティ！
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=36
   source_type: official_blog_wayback
 entities:
+  people:
+    - "榎木"
   works:
     - "宝可梦 钻石·珍珠"
   organizations:
@@ -57,41 +59,41 @@ entities:
 
 其实这次有一件事要通知大家。<br>
 
-没错没错，GAME FREAK要搬家啦！
+大家猜怎么着，GAME FREAK 要搬家啦！
 
 一直以来，下北泽的 GAME FREAK 办公室其实分成两处，<br>
 
 工作人员总要在两边来回奔波，<br>
 
-不过从今以后，全体员工都要在同一层楼集合啦！<br>
+不过从今以后，全体员工都要在同一层楼大集合啦！<br>
 
 也就是说，大家可以面对面地一起制作游戏了。
 
-要离开已经走惯了的下北泽街区，确实有些寂寞，<br>
+要离开已经通勤走惯了的下北泽街区，确实有些不舍，<br>
 
-但我们也想去探索新街区，寻找更多有趣的地方！<br>
+但大家都想着“也想去新街区好好探索，找找有趣的地方！”，<br>
 
 全体工作人员都在翘首期盼搬家的日子。<br>
 
-话说回来，这些 GAME FREAK 的工作人员，其实直到现在，<br>
+话说回来，这些 GF 工作人员其实直到现在，<br>
 
 都还没见过新办公室里面的样子……
 
 9月28日，在三轩茶屋胡萝卜塔内的 GAME FREAK 新办公室，<br>
 
-为了揭开新办公室的面纱，<br>
+为了向大家展示新办公室，<br>
 
-同时庆祝《宝可梦钻石·珍珠》发售一周年，<br>
+同时庆祝《宝可梦 钻石·珍珠》发售一周年，<br>
 
-我们还邀请了平日里一直关照我们的合作公司相关人士，举办了一场派对！
+我们邀请了平日里一直关照我们的合作公司相关人士，举办了一场派对！
 
 第一次来到新办公室。<br>
 
-家具和设备都还没搬进来，不过最重要的是，真宽敞！<br>
+家具和设备都还没搬进来，最重要的是——真宽敞！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/36/enoki02_01-0f514e24.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/36/enoki02_01-0f514e24.jpg" alt="フロアの光景" loading="lazy"></a></figure>
 
-既然是庆祝活动嘛！当然是轻松的站立式自助餐派对。<br>
+既然是庆祝活动嘛！自然是轻松的站立式自助餐派对。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/36/enoki02_02-f68cab03.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/36/enoki02_02-f68cab03.jpg" alt="立食パーティ（１）" loading="lazy"></a></figure><br>
 
@@ -101,13 +103,13 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/36/enoki02_04-147455d0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/36/enoki02_04-147455d0.jpg" alt="チョコフォンデュ" loading="lazy"></a></figure>
 
-特制的正负饼干！此外还有画着宝可梦图案的蛋糕等等。<br>
+特制的正电拍拍与负电拍拍饼干！此外还有画着宝可梦图案的蛋糕等等。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/36/enoki02_05-27892d3a.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/36/enoki02_05-27892d3a.jpg" alt="プラマイクッキー！" loading="lazy"></a></figure>
 
 我们还邀请了预定明年入职的各位。<br>
 
-今后就在这个办公室一起加油工作吧！<br>
+今后就在这间办公室一起加油工作吧！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/36/enoki02_06-5230ac2b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/36/enoki02_06-5230ac2b.jpg" alt="2008年入社予定の方々" loading="lazy"></a></figure>
 
@@ -119,9 +121,9 @@ entities:
 
 这次派对见到了许久未见的各位，真的特别开心。<br>
 
-而且，我们对新办公室的期待也再次膨胀起来。<br>
+而且，大家对新办公室的期待也再次高涨起来。<br>
 
-我也打算在搬家前早点整理好自己的行李！
+エノキ也打算在搬家前早点整理好自己的东西！
 
 <br>
 </div>

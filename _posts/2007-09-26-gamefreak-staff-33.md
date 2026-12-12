@@ -39,8 +39,8 @@ gf_entry_title: 【工作日志】2007年公司里流行的游戏
 gf_original_title: 社内の流行しているゲーム
 gf_translation_title: 【工作日志】2007年公司里流行的游戏
 translation_available: true
-summary: 新员工记录公司里的游戏热潮，分享大家沉迷探险队，以及自己喜爱宝可梦细致动作的理由。
-translation_status: openai-machine-translated
+summary: 新人程序员纳吉介绍 GAME FREAK 爱玩游戏的公司氛围，分享同事们沉迷《宝可梦不可思议迷宫 时之探险队·暗之探险队》的热潮，以及自己钟爱游戏世界观与宝可梦细腻动作的原因。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 社内の流行しているゲーム
@@ -62,41 +62,41 @@ entities:
 <div data-gf-language-panel="zh-CN">
 初次见面。<br>
 
-我是一名程序员，名叫なぎー（纳吉）。<br>
+我是程序员なぎー（纳吉）。<br>
 
-虽然入职才半年，是个新人，但还请大家多多关照。
+入职才半年，还是个新人，今后请多多关照。
 
-那么。<br>
+言归正传。<br>
 
-GAME FREAK里有很多像公司名称所说的那样喜欢游戏的人。<br>
+GAME FREAK 如公司名字一般，聚集了许多热爱游戏的人。<br>
 
-有自己和别人都承认的宝可梦狂热爱好者，玩《宝可梦 钻石》超过500小时；<br>
+有公认的宝可梦重度爱好者，玩《宝可梦 钻石》已经超过500小时；<br>
 
-有超级喜欢《勇者斗恶龙》的小伙伴，甚至在婚礼上穿着《勇者斗恶龙》的服装走过婚礼通道；<br>
+有超级热爱《勇者斗恶龙》的同好，甚至在婚礼上穿着《勇者斗恶龙》的 Cosplay 服装走过红毯；<br>
 
-还有复古游戏收藏家，家里有一间整整齐齐摆满红白机游戏卡带的收藏室，等等等等。<br>
+还有复古游戏收藏家，家里专门有一间摆满成排红白机卡带的收藏室，诸如此类。<br>
 
-因为公司里有很多这样的人，所以一年里总会有几次游戏在公司内部掀起热潮。
+公司里满是这样的人，所以一年里总会有那么几次，某款游戏会在公司内部掀起热潮。
 
-最近流行的，当然就是《宝可梦不可思议的迷宫 时之探险队·暗之探险队》！<br>
+最近风靡全公司的，当然就是《宝可梦不可思议迷宫 时之探险队·暗之探险队》！<br>
 
-大家都迷上了和伙伴们合作，潜入不可思议的迷宫！<br>
+大家都沉迷于和伙伴齐心协力、深入不可思议迷宫探险！<br>
 
-甚至还有猛人把时之探险队和暗之探险队两部都买了下来。
+甚至还有猛人把《时之探险队》和《暗之探险队》两个版本一并买了下来。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/33/nagi01_01-83b16b72.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/33/nagi01_01-83b16b72.jpg" alt="ゲーム中" loading="lazy"></a></figure><br>
 
-我喜欢从画面中传递出来的世界观。<br>
+我很喜欢透过画面传递出来的世界观。<br>
 
-一边扑扇翅膀一边絮絮叨叨说个不停的聒噪鸟，可爱地四处走动的大牙狸，还有大口吃晚饭的公会成员们。<br>
+一边扑扇翅膀一边絮叨不停的聒噪鸟、可爱地四处走动的大牙狸，还有大口吃着晚饭的公会成员们。<br>
 
-宝可梦们那些精心制作的细致动作，给人带来了新鲜的感受。
+宝可梦们那些精心打磨的细腻动作，带来了耳目一新的感受。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/33/nagi01_02-d400ba53.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/33/nagi01_02-d400ba53.jpg" alt="ゲーム中" loading="lazy"></a></figure><br>
 
-现在已经有很多员工以相当大的热情向别人推荐这款游戏了。<br>
+现在已经有不少员工正兴致勃勃地向周围人大力推荐这款游戏呢。<br>
 
-大家有机会的话，也请一定试试看哦！
+大家如果有机会，也请一定要亲自玩玩看哦！
 
 <br>
 </div>

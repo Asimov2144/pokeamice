@@ -39,8 +39,8 @@ gf_entry_title: 【工作日志】2008年新人研修生活
 gf_original_title: 研修生活
 gf_translation_title: 【工作日志】2008年新人研修生活
 translation_available: true
-summary: 新人设计师马修记录入社首月的研修生活，分享同事支持、学习收获与办公桌上的绘图设备。
-translation_status: openai-machine-translated
+summary: 新人美术设计师马修记录入职首月的研修生活，分享前辈与同期伙伴的支持、充实的学习收获，以及公司配发的大尺寸数位板和办公桌一角。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 研修生活
@@ -48,42 +48,47 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=68
   source_type: official_blog_wayback
 entities:
+  people:
+    - "马修"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-初次见面。我是今年四月入社的新人平面设计师マシュー（马修）。
+初次见面。我是四月入职的新人美术设计师マシュー（马修）。
 
-这次想和大家聊聊研修期间的情况……
+这次想借这个机会，和大家聊聊研修生活的点滴……
 
-到今天，研修生活差不多已经过了一个月！<br>
+算到今天，研修生活差不多已经满一个月了！<br>
 
-研修一共三个月，也就是说，三分之一的时间已经过去了。<br>
+研修期一共三个月，也就是说已经走完三分之一了。<br>
 
-这一个月里，我常常因为自己的考虑不周、能力不足和缺乏胆量而反省，<br>
-不过……总之，每天都过得很开心！<br>
+这一个月里，我常常因自己考虑不周、功力不足或胆量不够而反省，<br>
 
-中午一起笑个不停、请前辈们给我的画提建议、还有机会看到原画……。<br>
+但无论如何，每一天都过得非常开心！<br>
+
+午休时大家一起欢笑、请前辈给自己的画提建议，还有机会亲眼看到手绘原画……<br>
 
 一个月转眼就过去了。<br>
 
-每次回到家，我都会想，自己之所以能每天开心地度过，都是因为支持着我的前辈们和同期的大家啊<br>
-。（真的哦……！）<br>
+每天都能过得这么开心，全靠一直支持着我的前辈们和同期伙伴们啊——<br>
 
-每天都有好多东西要学，现在还没能把一切都学会，<br>
+每次回到家，我都会这样感慨。（是真的哦……！）<br>
 
-但在接下来的两个月里，我也想像干燥的土地一样吸收大量知识，每天<br>
-一点一点地向前迈进。
+每天要学的东西满满当当，现在还没办法全部消化吸收，<br>
 
-附带内容
+但在接下来的两个月里，我希望自己能像干涸的土地一样不断汲取养分，<br>
 
-下面的图片是我办公桌周围的样子。<br>
+每天一点一点向前迈进。
 
-公司配发的数位板总之就是好大？！没想到这么好画……<br>
+小花絮<br>
 
-它正逐渐成为我研修生活中的搭档了☆<br>
+下面这张图是我的办公桌一角。<br>
+
+公司配发的数位板真是大得惊人！画起来顺手得让我大吃一惊……<br>
+
+它正渐渐成为我研修生活里的得力搭档☆<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/68/mash080425_01-38ddaad7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/68/mash080425_01-38ddaad7.jpg" alt="机周り" loading="lazy"></a></figure>
 

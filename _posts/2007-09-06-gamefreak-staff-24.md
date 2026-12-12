@@ -42,8 +42,8 @@ gf_entry_title: 【工作日志】2007年GAME FREAK特别名片
 gf_original_title: ゲームフリークの名刺
 gf_translation_title: 【工作日志】2007年GAME FREAK特别名片
 translation_available: true
-summary: 试用期结束成为正式员工后，蟹子收到了一张特别名片，并介绍了 GAME FREAK 独一无二的宝可梦名片制度。
-translation_status: openai-machine-translated
+summary: 蟹子结束试用期转为正式员工后，收到了印有多刺菊石兽的专属名片，并介绍了 GAME FREAK 为每位员工定制独一无二宝可梦名片的传统。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ゲームフリークの名刺
@@ -51,6 +51,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=24
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   works:
     - "宝可梦 红·绿"
   organizations:
@@ -59,11 +61,11 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好！好久不见，我是カニ子（蟹子）。
+大家好！好久不见，我是カニ子（蟹子）。
 
-那么，时间过得真快，我的试用期也结束了，正式成为一名正式员工，<br>
+时光飞逝，我的试用期也结束了，终于顺利转正成为正式员工，<br>
 
-这周一，公司送给了我一样很棒的东西。
+这周一，公司送给了我一件很棒的礼物。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/24/meisi01_s-e1919b8a.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/24/meisi01_s-e1919b8a.jpg" alt="オムスター" loading="lazy"></a></figure>
 
@@ -71,37 +73,39 @@ entities:
 
 我收到的东西，就是カニ子的名片。
 
-名片上会写着名字，所以每个人的名片各不相同是理所当然的，<br>
+名片上印着各自的名字，所以每个人都不一样本来理所当然，<br>
 
-但 GAME FREAK 的名片可不太一样。相当特别。
+但 GAME FREAK 的名片却别具一格，相当特别。<br>
 
-每个人的名片上，都会有一幅专门为其绘制的不同宝可梦插画！<br>
+每个人的名片上，都会印上一幅全新绘制的不同宝可梦插画！<br>
 
-カニ子的宝可梦是多刺菊石兽。好可爱！
+カニ子的宝可梦是多刺菊石兽，好可爱！
 
-加入 GAME FREAK 的人，<br>
+加入 GAME FREAK 的员工，<br>
 
-可以从宝可梦 红·绿中登场的<br>
+可以从《宝可梦 红·绿》中登场的<br>
 
-151种宝可梦里选择一种，印在自己的名片上。<br>
+151种宝可梦里任选一种，印在自己的名片上。<br>
 
-规则是，不能选择已经被其他人选走的宝可梦。
+规则是不能重复选择已经被其他同事挑走的宝可梦。
 
-这些插画是 GAME FREAK 的美术设计师<br>
+这些插画都是由 GAME FREAK 的图形设计师<br>
 
-专门为名片绘制的，<br>
+专门为了名片全新绘制的，<br>
 
-因此是世界上独一无二的插画。
+因此是全世界独一无二的专属插画。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/24/meisi02_s-579ec37b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/24/meisi02_s-579ec37b.jpg" alt="みんなの名刺" loading="lazy"></a></figure>
 
-这是其他员工的名片。<br>
+这是其他同事的名片。<br>
 
-各有各的个性，很有意思！
+每一张都个性十足，真有意思！
 
-顺便一提，目前还没有集齐151种名片。<br>
+顺便一提，目前这151种名片还没有集齐。<br>
 
-真期待新员工加入，集齐151种名片的那一天到来。<br>
+真期待更多新同事加入，早日迎来集齐全部151种名片的那一天。
+
+<br>
 </div>
 
 <div data-gf-language-panel="ja" hidden>

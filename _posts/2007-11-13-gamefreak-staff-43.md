@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2007年任天堂游戏收藏日常
+title: 【工作日志】2007年红白机游戏收藏日常
 date: '2007-11-13'
 permalink: /gamefreak-staff/entry-43/
 categories:
@@ -33,12 +33,12 @@ gf_writers:
 - ja: おにいさん
   zh: 哥哥
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer12-707010.jpg
-gf_entry_title: 【工作日志】2007年任天堂游戏收藏日常
+gf_entry_title: 【工作日志】2007年红白机游戏收藏日常
 gf_original_title: ファミコンショップGF
-gf_translation_title: 【工作日志】2007年任天堂游戏收藏日常
+gf_translation_title: 【工作日志】2007年红白机游戏收藏日常
 translation_available: true
-summary: GAME FREAK 搬家之际，平面设计师分享自己耗时16年收集的任天堂游戏软件与收藏趣事。
-translation_status: openai-machine-translated
+summary: GAME FREAK 搬家之际，图形设计师哥哥分享自己耗时16年收齐全部红白机游戏、总数超过2500盘的房间与收藏趣事。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ファミコンショップGF
@@ -46,50 +46,51 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=43
   source_type: official_blog_wayback
 entities:
+  people:
+    - "哥哥"
   organizations:
     - "Game Freak"
-    - "任天堂"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
 初次见面，大家好。<br>
 
-我叫おにいさん（哥哥），是一名……不对，是一名平面设计师。<br>
+我是收藏家……不对，是担任图形设计师的おにいさん（哥哥）。<br>
 
-最近天气彻底冷起来了呢。
+最近天气彻底冷下来了呢。
 
-GAME FREAK 的搬家也终于正式忙起来了，公司里到处都闹哄哄的。<br>
+GAME FREAK 的搬家终于也进入正轨，公司里到处都闹哄哄的。<br>
 
-有人在整理柜子里的旧文件，有人在翻出以前画的插画，笑个不停，<br>
+有人从文件柜里翻出旧资料整理，有人挖出以前画的插画笑个不停，<br>
 
-有人含泪处理掉自己桌上的玩具，也有人把那些玩具收下。大家各自忙着不同的事。<br>
+有人含泪处理掉自己桌上的玩具，也有人顺手把那些玩具收走，大家各有各的忙法。<br>
 
-在这种时候，启动得比较慢的我也开始一点一点整理公司的物品，<br>
+在这种氛围下，一向慢半拍的我也开始一点一点收拾公司的物品，<br>
 
-顺便还把平时堆满杂物的家里房间收拾整齐了。
+顺便把平时堆满杂物的自家房间也整整齐齐地收拾了一番。
 
-所以，虽然有点突然，但我想一点一点地向大家介绍我的收藏。<br>
+于是，虽然有点突然，我想一点一点地向大家介绍一下我的收藏。<br>
 
-说得好听一点，这是分享；说白了就是炫耀（对不起……）
+简而言之，其实就是纯粹在炫耀（抱歉……）
 
-总之，先请大家看看照片吧！<br>
+总之，请大家先看看照片吧！<br>
 
-这次要介绍的是这个。
+这次要介绍的是这些。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/43/onisan_01_02-2694529e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/43/onisan_01_02-2694529e.jpg" alt="ファミコン" loading="lazy"></a></figure>
 
-这些全都是我一点一点收集起来的“任天堂游戏软件”。<br>
+这些全都是我一点一滴收集起来的“红白机游戏”。<br>
 
-当然，我现在还在玩哦！
+当然，我现在也还在玩哦！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/43/onisan_01_01-c78c3625.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/43/onisan_01_01-c78c3625.jpg" alt="ファミコン" loading="lazy"></a></figure>
 
-这不是商店！<br>
+这可不是商店！<br>
 
-是我的房间。<br>
+而是我的房间。<br>
 
-啊，不过后面好像还拍到了一位客人。
+啊，不过里面好像还拍到了一位客人呢。
 
 请看特写。
 
@@ -97,15 +98,15 @@ GAME FREAK 的搬家也终于正式忙起来了，公司里到处都闹哄哄的
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/43/onisan_01_04s-7eff9e9e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/43/onisan_01_04s-7eff9e9e.jpg" alt="ファミコン" loading="lazy"></a></figure>
 
-刚开始收集的时候，我只是一心收集自己喜欢的软件，<br>
+刚开始收集的时候，我只是一门心思买自己喜欢的游戏，<br>
 
-回过神来，竟然已经把所有任天堂游戏软件都收齐了。<br>
+回过神来，竟然已经把所有红白机游戏全数收齐了。<br>
 
-总数的话，我想应该超过2500份，不过从来没有认真数过。
+按总数来算，我觉得应该有2500盘以上，不过从来没有认真数过。
 
-我收集任天堂游戏已经16年了，人生将近一半都奉献给了这些任天堂游戏，<br>
+收集红白机游戏已有16年，人生将近一半都奉献给了红白机，<br>
 
-所以我想，应该能向大家介绍一些相当有趣的东西。
+所以我想应该能向大家介绍不少相当有趣的东西。
 
 那么，敬请期待下一回吧！！
 

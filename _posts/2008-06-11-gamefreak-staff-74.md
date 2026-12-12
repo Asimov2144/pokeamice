@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年招聘与办公室日常
+title: 【工作日志】二次招募日程确定与新办公室日常
 date: '2008-06-11'
 permalink: /gamefreak-staff/entry-74/
 categories:
@@ -38,12 +38,12 @@ gf_writers:
 - ja: もりもと
   zh: 森本
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer10_06-747a58.gif
-gf_entry_title: 【工作日志】2008年招聘与办公室日常
+gf_entry_title: 【工作日志】二次招募日程确定与新办公室日常
 gf_original_title: 採用：２次募集の日程が決まりました！
-gf_translation_title: 【工作日志】2008年招聘与办公室日常
+gf_translation_title: 【工作日志】二次招募日程确定与新办公室日常
 translation_available: true
-summary: GAME FREAK公布2009年度应届生招聘二次招募日程，也分享搬入新办公室后的日常与窗外富士山。
-translation_status: openai-machine-translated
+summary: 森本公布 GAME FREAK 2009年度应届毕业生招聘二次招募日程，并分享搬入新办公室半年后的日常趣事与冬日窗外的富士山照片。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 採用：２次募集の日程が決まりました！
@@ -55,38 +55,48 @@ entities:
     - "森本茂树"
   organizations:
     - "Game Freak"
-    - "Recruit Navi"
+    - "Rikunabi"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
 我是负责招聘的もりもと（森本）。
 
-关于2009年度应届毕业生招聘的第一次招募，所有日程都已经结束啦！<br>
+2009年度应届毕业生招聘的第一次招募，目前已圆满结束全部日程！<br>
 
-非常感谢各位同学从宝贵的时间中抽出时间，为了GAME FREAK参与招聘。<br>
-真的非常感谢大家。
+承蒙各位同学为 GAME FREAK 抽出宝贵时间参与应聘，<br>
 
-另外，第二次招募的详细安排也已经确定，现通知如下。<br>
-第二次招募的应聘作品截止日期为9月1日（必须送达），选拔将从9月上旬开始。<br>
-有意应聘的同学，请先通过Recruit Navi进行报名。
+我们深表感激。真的非常感谢大家。
 
-[点击这里查看Recruit Navi 2009招聘页面](http://rikunabi2009.yahoo.co.jp/bin/KDBG00100.cgi?KOKYAKU_ID=1509563001&MAGIC=)
+此外，第二次招募的详细日程也已确定，特此通知。<br>
 
-……最近各种事情都很忙，久违地在这个博客登场的もりもと，<br>
-大家最近还好吗？
+第二次招募的应聘作品截止日期为9月1日（须于当日送达），选拔将从9月上旬开始。<br>
 
-不知不觉，搬到新办公室已经半年多了。<br>
-现在已经完全习惯了舒适的新办公室，<br>
-不过，我还是经常把进公司用的钥匙卡忘在座位上，结果被关在门外（笑）。
+有意应聘的同学，请先通过 Rikunabi 进行报名。
 
-最近觉得遗憾的一件事，是从办公室窗户已经完全看不到富士山了。<br>
-刚搬过来的时候，一周还能看到一两次富士山呢。
+[点击这里查看 Rikunabi 2009 招聘页面](http://rikunabi2009.yahoo.co.jp/bin/KDBG00100.cgi?KOKYAKU_ID=1509563001&MAGIC=)
 
-看来富士山好像只有冬天才能看到……。<br>
-看来要等到下一个冬天，才能再次看到富士山了。
+……最近忙于各种事务，もりもと好久没在这个博客露面了，<br>
 
-难得有这个机会，就放上几张冬天拍的、从办公室看到的富士山照片吧！
+大家最近都还好吗？
+
+公司搬家之后，不知不觉已经过去半年多了。<br>
+
+虽然早就彻底习惯了舒适的新办公室，<br>
+
+但我到现在还是经常把进公司用的门禁卡忘在工位上，<br>
+
+结果把自己关在门外（笑）。
+
+最近让人觉得有点遗憾的是，从办公室窗外已经完全看不到富士山了。<br>
+
+刚搬过来那会儿，每周还能看到一两次呢。
+
+看来富士山似乎只有冬天才能看见……<br>
+
+想再见到它，只好等到下一个冬天了。
+
+机会难得，就放上冬天在办公室拍到的富士山照片给大家看看吧！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/74/morimoto080609_01-5b4b408c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/74/morimoto080609_01-5b4b408c.jpg" alt="朝の富士山" loading="lazy"></a></figure><br>
 

@@ -37,7 +37,7 @@ gf_original_title: すきー。
 gf_translation_title: 【工作日志】2008年冬日滑雪记
 translation_available: true
 summary: 程序员仙贝分享新年滑雪见闻，在雪山中反复练习、摸索技巧，也聊到不断思考改进的重要性。
-translation_status: openai-machine-translated
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · すきー。
@@ -55,65 +55,65 @@ entities:
 
 我是首次在 Staff Voice 登场的程序员仙贝。<br>
 
-出生和成长都在新潟县，是个雪孩子。
+是在新潟县土生土长的雪孩子。
 
-因为是雪孩子，过年时我回了趟老家，痛痛快快地滑了雪。
+既然是雪孩子，新年假期我就回了趟老家，痛痛快快地去滑了雪。
 
-我老家那边的滑雪场今年也是雪少，到了年末还没有开放，所以<br>
+我老家那边的滑雪场今年降雪依然偏少，年末时还没有开放，<br>
 
-我去了志贺高原滑雪场。
+所以我去了志贺高原滑雪场。
 
 雪山真是太棒了。<br>
 
-山上寒冷而清澈的空气格外特别。<br>
+山上凛冽而澄澈的空气格外迷人。<br>
 
-乘坐缆车时吹来的山风也让人感觉特别舒服。<br>
+坐上缆车时拂面而来的山风也舒服极了。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/54/senbei_0125_01-2864c0ee.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/54/senbei_0125_01-2864c0ee.jpg" alt="雪山" loading="lazy"></a></figure><br>
 
-我来雪山啦。
+我来雪山啦——
 
-在志贺高原滑雪场待着的两天里，除了吃饭和睡觉，几乎一直都在滑雪。<br>
+在志贺高原滑雪场停留的两天里，除了吃饭和睡觉，我几乎脚不离雪板、一直在滑。<br>
 
-第二天肌肉酸痛得厉害……不过第二天我还是一直滑到天黑。<br>
+第二天肌肉酸痛得厉害……不过第二天也依然一直滑到了天黑。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/54/senbei_0125_02-954d7fbe.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/54/senbei_0125_02-954d7fbe.jpg" alt="夜のスキー場" loading="lazy"></a></figure><br>
 
-晚上也很漂亮呢。
+晚上也很美呢。
 
-自己一边不断尝试、摸索，一边滑雪，真的非常开心。<br>
+自己一边反复摸索尝试、一边滑雪真的非常有意思。<br>
 
-“下次试试这样做吧！”或者“刚才那个转弯好像做得不错呢。”<br>
+“下次试试这样做吧！”或者“刚才那个转弯感觉滑得不错嘛。”<br>
 
-一边这样想着一边滑，就会有所发现，或者掌握一些窍门。<br>
+一边这样琢磨着滑，就会有所发现，或者悟出点窍门来。<br>
 
-那一瞬间特别开心！<br>
+那一瞬间真是开心极了！<br>
 
-有时会突然注意到一些直到现在才发现的事情，这也让我忍不住有点后悔：<br>
+不过每当后知后觉地发现什么新领悟时，也会忍不住有点后悔：<br>
 
-要是从小时候起就这样一边思考一边滑，说不定现在已经滑得更好了！……
+要是打从小时候起就能这样动脑筋滑，说不定现在早就滑得更好了！……
 
-我还试着练习了雪包坡。<br>
+我还尝试练习了雪包坡。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/54/senbei_0125_03-699d3489.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/54/senbei_0125_03-699d3489.jpg" alt="こぶ斜面" loading="lazy"></a></figure><br>
 
-滑得没那么好。
+滑得还不太熟练。
 
-为了不留下遗憾，我想着趁过年多滑几次，<br>
+为了不留遗憾，想着趁新年假期多滑个够，<br>
 
-于是第二天、再下一天也去了老家的滑雪场。<br>
+于是次日和再后一天，我也都去了老家的滑雪场。<br>
 
-（因为元旦下了很多雪，老家的滑雪场开放了。）<br>
+（因为元旦下了大雪，老家的滑雪场开放了。）<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/54/senbei_0125_04-f49eaf8e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/54/senbei_0125_04-f49eaf8e.jpg" alt="ビューティフル山" loading="lazy"></a></figure><br>
 
-虽然肌肉酸痛很难受，但天气这么好，就会忍不住想去滑，对吧！
+虽然肌肉酸痛挺难受的，但碰上这么好的天气，任谁都会忍不住想滑吧！
 
-我觉得，不管做什么事情，思考能不能做得更好，都是很重要的。<br>
+我觉得，无论做什么事，思考“能不能做得更好”都是非常重要的。<br>
 
-即使是现在已经做得理所当然的事情，也不妨多想想有没有更好的方法，<br>
+哪怕是目前已经习以为常、做得理所当然的事情，不妨也多动脑筋想想有没有更好的办法，<br>
 
-然后亲自试试看。成功的时候会非常开心哦。
+然后亲自动手试试看吧。成功的那一刻真的会非常开心哦。
 
 <br>
 </div>

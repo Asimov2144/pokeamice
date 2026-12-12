@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2007年夏日钻头游戏随笔
 gf_original_title: 夏の暑さにどりるれろ
 gf_translation_title: 【工作日志】2007年夏日钻头游戏随笔
 translation_available: true
-summary: GAME FREAK员工分享酷暑中的假日游戏时光，介绍振动卡带动作游戏的爽快体验，以及家猫可爱的盆舞姿态。
-translation_status: openai-machine-translated
+summary: GAME FREAK 员工蟹子分享酷暑中的假日游戏时光，介绍《螺旋破坏者 轰振钻子》振动卡带的爽快体验，并晒出家猫“芋头”酷似跳盂兰盆舞的慵懒睡姿。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 夏の暑さにどりるれろ
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=5
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   works:
     - "螺旋破坏者 轰振钻子"
   organizations:
@@ -53,43 +55,43 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是カニ子（蟹子）。<br>
+大家好，我是カニ子（蟹子）。<br>
 
-最近天气越来越热了，大家过得还好吗？
+最近酷暑难耐，大家近来过得还好吗？
 
-カニ子不耐热，所以天气热的时候，经常会摊平在室内，<br>
+カニ子很怕热，所以大热天经常摊在屋里一动不动，<br>
 
-最近假日的好伙伴是「[スクリューブレイカー 轟振どりるれろ](http://www.nintendo.co.jp/n08/v49j/index.html)」！<br>
+最近假日的最佳拍档就是《[螺旋破坏者 轰振钻子](http://www.nintendo.co.jp/n08/v49j/index.html)》！<br>
 
-这是 GAME FREAK 制作的 GBA 动作游戏。
+这是 GAME FREAK 开发的 GBA 动作游戏。<br>
 
-因为入职后从公司的人那里收到了这款游戏，所以最近一直在玩。
+入职之后公司里的同事送了我一盘，所以最近一直在玩。
 
-《螺旋破坏者》是一款使用特殊振动卡带的游戏，<br>
+《螺旋破坏者》是一款采用特殊振动卡带的游戏，<br>
 
-每次使出钻头动作，游戏机都会嗡嗡地震动起来。<br>
+每次使出钻头动作，游戏机都会跟着嗡嗡地振动起来。<br>
 
-轰隆一声破坏掉东西，爽快感十足的动作很不错！<br>
+“轰隆”一声把障碍砸个粉碎，这种爽快感十足的动作手感棒极了！<br>
 
-最近都没有什么痛快的事啊……<br>
+对于那些总觉得“最近都没什么畅快事啊……”、<br>
 
-对于容易积累压力的现代人来说，这种爽快感很值得推荐。<br>
+容易积攒压力的现代人来说，这份爽快感非常值得一试。<br>
 
-就用游戏里的钻头呼呼地破坏各种东西，痛快一下吧！<br>
+请务必用游戏里的钻头“嗡嗡”地把各种东西钻个痛快，好好解压一番吧！<br>
 
-而且主角库里莉也很可爱！
+而且主角库鲁莉也非常可爱！
 
-カニ子不太擅长动作游戏，<br>
+カニ子平时不太擅长动作游戏，<br>
 
-不过《螺旋破坏者》的教程很贴心，所以玩起来很放心。<br>
+不过《螺旋破坏者》的新手教学非常贴心，让我放心了不少。<br>
 
-但它也不是简单得过头，而是个颇有难度、让人欲罢不能的家伙。这个夏天，カニ子就靠钻头过日子了。
+但它也绝不是简单过头的游戏，而是颇具挑战性、让人欲罢不能的厉害家伙。这个夏天，カニ子就打算伴着钻头度过了。
 
-被热得浑身没劲的是カニ子养的猫“芋头”。
+热得浑身瘫软的这只，是カニ子养的猫咪“芋头”。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/5/imo01-17-55-27-8d121bcd.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/5/imo01-17-55-27-8d121bcd.jpg" alt="さといも" loading="lazy"></a></figure>
 
-有点盆舞的味道。
+颇有几分盂兰盆舞的味道。
 
 <br>
 </div>

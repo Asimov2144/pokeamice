@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】网站焕新与点阵画布
+title: 【工作日志】网站焕新与像素画布
 date: '2007-08-01'
 permalink: /gamefreak-staff/entry-3/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】网站焕新与点阵画布
+gf_entry_title: 【工作日志】网站焕新与像素画布
 gf_original_title: はじめましてのごあいさつ
-gf_translation_title: 【工作日志】网站焕新与点阵画布
+gf_translation_title: 【工作日志】网站焕新与像素画布
 translation_available: true
-summary: GAME FREAK网站全面更新，负责网站制作的员工分享新博客与点阵画布背后的设计想法。
-translation_status: openai-machine-translated
+summary: GAME FREAK 官网全面改版，负责网站制作的蟹子分享新开设的员工博客，并介绍首页像素画布的设计巧思。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · はじめましてのごあいさつ
@@ -45,11 +45,12 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=3
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   works:
     - "宝可梦 红·绿"
   organizations:
     - "Game Freak"
-    - "任天堂"
 
 ---
 
@@ -60,29 +61,29 @@ entities:
 
 今后还请多多关照。
 
-这次，正值 GAME FREAK 网站全面更新，<br>
+这次，借着 GAME FREAK 官网全面改版的契机，<br>
 
-作为趣味内容的一环，我们从今天开始写员工博客。<br>
+作为趣味栏目的一环，我们从今天起正式开设了员工博客。<br>
 
-关于 GAME FREAK 里那些有点奇怪却很有趣的快乐日常，<br>
+关于 GAME FREAK 里那些有点古怪却妙趣横生的快乐日常，<br>
 
-我想想到什么就写写，没写也就没写吧。
+我想以后就随兴记一记，有时写、有时不写吧。
 
-那么，在这次更新中，我们给首页做了一个有趣的小机关。<br>
+那么，这次改版我们在首页做了一个有趣的小机关。<br>
 
-这是一个点击后颜色会逐渐变深的点阵画布。
+这是一个点击后颜色就会变深的像素画画布。
 
-可以通过点击加深的颜色只有 3 个层次，虽然不算多，<br>
+可以通过点击加深的颜色只有3个阶段，虽然不多，<br>
 
-但这是因为我想起了 Game Boy 的颜色深浅曾经只有 3 个层级，于是就做成了这样。<br>
+但这是因为我想起 Game Boy 的画面明暗曾只有3个色阶，才特意做成这样的。<br>
 
 GAME FREAK 的《宝可梦 红·绿》也是 Game Boy 上的作品。<br>
 
-当时仅凭 3 个层级的深浅，就表现出了那样丰富的角色。<br>
+当年仅仅依靠3个色阶，就表现出了那样丰富多彩的角色。<br>
 
-只有 3 个层级，却又不仅仅是 3 个层级。点阵图中蕴藏着无限的可能性。
+虽说只有3个色阶，却又绝不止于3个色阶。像素之中蕴藏着无限的可能性。
 
-也请你亲自点击点阵，试着表现出各种各样的效果吧。<br>
+也请你亲自点击像素，试着表现出各种各样的图案吧。<br>
 
 那么下周再见啦！
 

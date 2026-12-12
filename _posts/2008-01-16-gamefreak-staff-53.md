@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年任天堂卡带的形状
+title: 【工作日志】2008年红白机卡带的形状
 date: '2008-01-16'
 permalink: /gamefreak-staff/entry-53/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: おにいさん
   zh: 哥哥
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer12-707010.jpg
-gf_entry_title: 【工作日志】2008年任天堂卡带的形状
+gf_entry_title: 【工作日志】2008年红白机卡带的形状
 gf_original_title: ファミコンのカタチ
-gf_translation_title: 【工作日志】2008年任天堂卡带的形状
+gf_translation_title: 【工作日志】2008年红白机卡带的形状
 translation_available: true
-summary: 从颜色、材质到功能设计，回顾任天堂游戏卡带千姿百态的外形，以及一段童年趣事。
-translation_status: openai-machine-translated
+summary: 哥哥从颜色、材质到功能设计，回顾红白机卡带千姿百态的外形，并分享一段童年趣事。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ファミコンのカタチ
@@ -54,97 +54,97 @@ entities:
 <div data-gf-language-panel="zh-CN">
 好久不见。<br>
 
-我这个おにいさん（哥哥）哥又来了。<br>
+我是おにいさん（哥哥）。<br>
 
-对着任天堂卡带的电路板部分呼一口气『呼——！』，<br>
+对着红白机卡带的电路板部分“呼——！”地吹一口气，<br>
 
-就会变得更容易插进去，我这个おにいさん哥真的很想知道这是为什么。
+为什么就会变得更容易插好呢？我是非常想知道原因的おにいさん。
 
-这次想低调地聊聊任天堂游戏软件的形状。<br>
+这次我想低调地聊聊红白机游戏软件的形状。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_01-5b62f5ea.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_01-5b62f5ea.jpg" alt="基本のカタチ" loading="lazy"></a></figure>
 
-原本只是为了保护游戏电路板，<br>
+原本只是用来保护游戏电路板的、<br>
 
-在当时被称作『卡带』的这个方形塑料部分。<br>
+在当时被称为“卡带”的这块方形塑料外壳。<br>
 
 我想有很多人都知道，<br>
 
-这些卡带各家公司都有各种各样的颜色和类型，<br>
+各家厂商推出的卡带有着五花八门的颜色与类型，<br>
 
-这种其他游戏主机所没有的多样设计，<br>
+这种其他游戏机所没有的多样设计，<br>
 
-也是任天堂收藏家们着迷的原因之一。
+也正是吸引红白机收藏家们的魅力之一。
 
-大约有一千种以上的卡带，绝大多数都是这种形状，<br>
+在总共约一千种以上的卡带中，绝大多数都是这种形状，不过<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_02-aac52d92.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_02-aac52d92.jpg" alt="基本のカタチ" loading="lazy"></a></figure>
 
-有双色设计的，<br>
+有采用双色拼色的，<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_03-f7b09d66.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_03-f7b09d66.jpg" alt="ツートーン" loading="lazy"></a></figure>
 
-有把公司名称做成浮雕的，<br>
+有将公司名称做成浮雕压纹的，<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_04-94f3aa65.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_04-94f3aa65.jpg" alt="エンボス" loading="lazy"></a></figure>
 
-有做成闪亮镀层的，<br>
+有做了闪亮电镀加工的，<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_05-806d981f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_05-806d981f.jpg" alt="キラキラ" loading="lazy"></a></figure>
 
-有在中央装上发光二极管的（打开主机电源后会亮起红光），<br>
+有在中央装了发光二极管的（打开主机电源后会亮起红光），<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_06-946f9d9c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_06-946f9d9c.jpg" alt="ダイオード" loading="lazy"></a></figure>
 
-还有内部完全透明的半透明款（前后也只有这一款软件采用了半透明设计），<br>
+有内部一目了然的半透明款（采用半透明设计的，前后也只有这一款游戏），<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_07-fa3170ec.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_07-fa3170ec.jpg" alt="半透明" loading="lazy"></a></figure>
 
-长条形的，<br>
+竖长型的，<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_08-4aafb71c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_08-4aafb71c.jpg" alt="縦長" loading="lazy"></a></figure>
 
-相当厚的类型也有，<br>
+也有相当厚实的款式，<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_09-dace71b2.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_09-dace71b2.jpg" alt="太め" loading="lazy"></a></figure>
 
-还有这么小的尺寸，<br>
+还有这么小巧的尺寸，<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_10-93012ddb.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_10-93012ddb.jpg" alt="ちっちゃい" loading="lazy"></a></figure>
 
-插入口上带有盖子的，<br>
+有在接口处带盖子的，<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_11-dfbc32ea.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_11-dfbc32ea.jpg" alt="キャップつき" loading="lazy"></a></figure>
 
-还有形状稍微有些特别的，<br>
+也有造型略显奇特的，<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_12-5a9079b6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_12-5a9079b6.jpg" alt="変わった形" loading="lazy"></a></figure>
 
-到了任天堂发展的后期，<br>
+到了红白机后期，<br>
 
-甚至还出现了让人忍不住怀疑“这是任天堂？”的设计。<br>
+甚至还会出现让人忍不住怀疑“这真是红白机卡带吗？”的设计。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/53/onisan0116_13-c9dd8c79.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/53/onisan0116_13-c9dd8c79.jpg" alt="全体会" loading="lazy"></a></figure>
 
-就是这样，真的有非常多种形状，所以光是看着也很有意思呢？<br>
+像这样，卡带的形状真的非常丰富，光是看着就很有意思呢。<br>
 
-不过其实它们不只是有趣，在功能方面也经过了扎实的设计。<br>
+不过其实它们不只是好看有趣，在功能性上也经过了扎实的设计。<br>
 
-卡带两侧做了凹凸处理，可以防止手指打滑，<br>
+两侧表面做了防滑的凹凸纹路处理，<br>
 
-为了防止插反，也没有设计成正方形，而是做成了梯形。<br>
+为了防止插反，外壳也没有做成方方正正的形状，而是设计成了梯形。<br>
 
 另外，卡带顶部开着的那个小小方孔，<br>
 
-据说是为了让电路板散热，<br>
+据说是用来给电路板散热的，<br>
 
-但我当时还是小学生，误以为那是用来穿绳子、挂在脖子上的，<br>
+可当时还是小学生的我，却误以为那是穿绳子挂在脖子上的孔，<br>
 
-还记得自己曾经拼命地想把毛线穿进去。<br>
+还记得自己曾拼命想往里面穿毛线呢。<br>
 
-任天堂在这些与游戏无关的『形状』上所下的功夫，以及其中的趣味，<br>
+红白机在这些游戏内容之外的“形状”上倾注的讲究与玩心，<br>
 
-或许也促成了它的爆炸性畅销呢。
+或许也正是它能够风靡一时、大获成功的原因之一吧。
 
 那么，敬请期待下一回。
 

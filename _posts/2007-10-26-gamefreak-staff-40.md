@@ -39,8 +39,8 @@ gf_entry_title: 【工作日志】2007年办公室搬迁前的两个秘密
 gf_original_title: プチ秘密
 gf_translation_title: 【工作日志】2007年办公室搬迁前的两个秘密
 translation_available: true
-summary: 办公室即将搬迁之际，蟹子公开只有休息日才能看到的门帘与来访者才知晓的自动贩卖机秘密。
-translation_status: openai-machine-translated
+summary: 办公室即将搬迁之际，蟹子公开只有休息日才能看到的秘密门帘与来访者才知晓的自动贩卖机，并顺便推荐招聘页面的 Flash 动画内容。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · プチ秘密
@@ -49,6 +49,7 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
+    - "蟹子"
     - "鹤田"
   organizations:
     - "Game Freak"
@@ -56,15 +57,15 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是カニ子（蟹子）。<br>
+大家好，我是カニ子（蟹子）。<br>
 
-距离搬家终于不到一个月了，公司内部也变得忙忙碌碌起来。<br>
+距离搬家终于不到一个月了，公司里也渐渐忙忙碌碌起来。<br>
 
 总之，现在到处都是纸箱。
 
-今天就趁搬迁之前，把现在 GAME FREAK 办公室的秘密<br>
+今天趁着搬迁之前，就把现在这间 GAME FREAK 办公室的秘密<br>
 
-全部公开给大家吧。
+统统公开给大家吧。
 
 ■秘密一：有一副只有休息日才能看到的秘密门帘！
 
@@ -74,7 +75,7 @@ entities:
 
 每周五晚上结束一周的工作后，最后离开的员工会<br>
 
-放下门上的门帘，并设置好防盗设备。<br>
+拉下门上的门帘，并开启防盗设备。<br>
 
 在别人告诉我之前，カニ子也不知道它的存在。
 
@@ -82,47 +83,47 @@ entities:
 
 这就是那副门帘。<br>
 
-看到这副门帘的员工，也许会被安稳熟睡的宝可梦们治愈<br>
+看到这副门帘的员工，或许会被香甜熟睡的宝可梦们治愈<br>
 
 因休息日加班而疲惫的心吧……
 
-■秘密二：甚至还有自动贩卖机……！
+■秘密二：甚至连自动贩卖机都有……！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/40/kani1025_02_s-bf4597ee.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/40/kani1025_02_s-bf4597ee.jpg" alt="自動販売機" loading="lazy"></a></figure>
 
-因为它就大大方方地摆在那里，说是秘密可能有点夸张。<br>
+它就大大方方地摆在那里，说成是“秘密”或许有点夸张。<br>
 
-不过，只有来 GAME FREAK 的人才能知道它的存在。
+不过，只有造访过 GAME FREAK 的人才能知道它的存在。
 
 以上就是搬迁前 GAME FREAK 的两个秘密。<br>
 
-搬家以后，门的尺寸之类肯定会改变，<br>
+搬家以后，门的尺寸之类的肯定会变，<br>
 
-所以大概也要和这副秘密门帘告别了。<br>
+所以大概也要和这副秘密门帘道别了。<br>
 
-虽然很期待搬到新的环境，<br>
+虽然很期待搬去全新的环境，<br>
 
-但要和已经熟悉亲切的办公室告别，也让人有一点点寂寞……
+但要告别已经朝夕相处的旧办公室，也让人有一点点不舍……
 
 一边沉浸在感伤之中，<br>
 
-一边想着“得收拾行李了啊……”今天也在犯懒的カニ子。
+一边想着“得打包东西了啊……”今天依然在犯懒的カニ子。
 
-啊，说起来，[应届毕业生招聘页面](https://web.archive.org/web/20071019020030/http://www.gamefreak.co.jp/recruit/index.html)上的“GAME FREAK 员工的一天”<br>
+啊，说起来，[应届毕业生招聘页面](https://web.archive.org/web/20071019020030/http://www.gamefreak.co.jp/recruit/index.html)上的“GAME FREAK 员工的一天”，<br>
 
 大家都看过了吗？<br>
 
-应该能让大家稍微感受到“原来游戏公司是这个样子啊——”，<br>
+看了一定能稍微感受到“原来游戏公司是这个样子啊——”，<br>
 
-虽然这是内容很丰富、体积也很大的闪光，但还没看过的人请务必看看。
+虽然这个 Flash 内容丰富、加载有点沉重，但还没看过的朋友请务必去看看。
 
-闪光里有一张照片，拍的是鹤田小姐午餐时间，没人的座位上<br>
+Flash 里有一张照片，拍的是鹤田午餐时间里，没人的座位上<br>
 
-放着饭。<br>
+摆着一份午饭。<br>
 
-不过那只是放着本来该由カニ子吃的饭而已，<br>
+不过那只是放着原本该由カニ子吃的饭而已，<br>
 
-并不是什么座敷童子之类做的。
+并不是什么座敷童子的恶作剧之类的哦。
 
 <br>
 </div>

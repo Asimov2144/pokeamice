@@ -37,7 +37,7 @@ gf_original_title: 迫る！ しめきり
 gf_translation_title: 【工作日志】2008年贺年点阵大赛截稿
 translation_available: true
 summary: 贺年点阵大赛即将截止，网站负责人蟹子介绍投稿进展，并提醒大家把握最后四天。
-translation_status: openai-machine-translated
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 迫る！ しめきり
@@ -53,27 +53,27 @@ entities:
 <div data-gf-language-panel="zh-CN">
 大家好，我是负责网站工作的カニ子（蟹子）。<br>
 
-不知不觉，1月也已经快要结束了……<br>
+时光飞逝，转眼1月都已经步入尾声……<br>
 
-贺年点阵大赛的截止日期就要到了！
+贺年点阵大赛的截稿日期也越来越近了！
 
-虽然我们已经收到了许多精彩作品，<br>
+目前我们已经收到了许多精彩力作，<br>
 
-但距离1月31日还剩4天哦——。<br>
+不过距离1月31日还有4天哦！<br>
 
 你的作品现在投稿还来得及！
 
-截止时间是1月31日18点。<br>
+截止时间为1月31日18点。<br>
 
-获奖作品将在2月14日情人节当天公布！
+结果将于2月14日情人节当天公布！
 
-金、银、铜奖的获奖作品，我们都准备了令人期待的礼物，<br>
+我们为金、银、铜奖的获奖作品准备了神秘惊喜好礼，<br>
 
-还请大家期待公布结果。
+敬请期待结果揭晓。
 
-欢迎通过[首页](https://web.archive.org/web/20080121040404/http://www.gamefreak.co.jp/index02.html)投稿。<br>
+欢迎前往[官网首页](https://web.archive.org/web/20080121040404/http://www.gamefreak.co.jp/index02.html)投稿。<br>
 
-最终会收到什么样的作品，我们也很期待。
+最终会汇聚起怎样的作品，我们也非常期待。
 
 <br>
 </div>

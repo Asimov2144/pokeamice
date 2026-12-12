@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2008年新年点阵大赛
 gf_original_title: 年賀ドットコンテスト、開催！
 gf_translation_title: 【工作日志】2008年新年点阵大赛
 translation_available: true
-summary: GAME FREAK 推出新年点阵大赛，玩家可在首页创作点阵并投稿，获奖者还有惊喜礼物。
-translation_status: openai-machine-translated
+summary: 蟹子宣布 GAME FREAK 举办 2008 年新年点阵大赛，介绍官网首页新增的点阵投稿功能与截止日期，并展示程序员斯蒂克的范例作品。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 年賀ドットコンテスト、開催！
@@ -55,35 +55,35 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-新年好！<br>
+新年快乐！<br>
 
-我是负责网站工作的カニ子（蟹子）。
+我是负责官网的カニ子（蟹子）。
 
-2008年，GAME FREAK 也会继续为大家准备各种有趣的企划！<br>
+2008 年，GAME FREAK 也会继续为大家准备各种有趣的企划！<br>
 
 今年也请多多关照。
 
-好了好了，虽然从1月1日起就已经预告过了，<br>
+好了，正如从 1 月 1 日起就预告过的那样，<br>
 
-【新年点阵大赛】从今天开始举办。<br>
+【新年点阵大赛】从今天起正式拉开帷幕。<br>
 
-想必大家都知道，首页可以绘制点阵，<br>
+想必大家都知道官网首页可以绘制点阵图，<br>
 
-我们现已发布了可以将绘制好的点阵发送给 GAME FREAK 的功能。<br>
+现在我们正式上线了把画好的点阵图直接投稿给 GAME FREAK 的功能。<br>
 
-关于报名方法，请详细参阅[报名须知](https://web.archive.org/web/20080108101328/http://www.gamefreak.co.jp/information/news_080101.html)。
+关于参赛方式，详情请查阅[参赛须知](https://web.archive.org/web/20080108101328/http://www.gamefreak.co.jp/information/news_080101.html)。
 
-获奖者还将获得惊喜礼物，<br>
+我们还为获奖者准备了神秘小礼物，<br>
 
-就当作新春小试身手，请大家踊跃报名吧。<br>
+就当作新春大展身手，欢迎大家踊跃投稿！<br>
 
-截止时间是2008年1月31日（星期四）18:00。
+截止时间为 2008 年 1 月 31 日（星期四）18:00。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/51/kani_0107-dac12278.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/51/kani_0107-dac12278.gif" alt="年賀ドット絵作例" loading="lazy"></a></figure><br>
 
-这是 GF 程序员スティック（斯蒂克）的作品。<br>
+这幅是 GF 程序员スティック（斯蒂克）的作品。<br>
 
-期待看到大家施展点阵功力创作的作品。
+期待看到各位尽情施展点阵功力创作的佳作！
 
 <br>
 </div>

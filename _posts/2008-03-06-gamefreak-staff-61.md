@@ -42,8 +42,8 @@ gf_entry_title: 【工作日志】2008年声音讲习会
 gf_original_title: サウンド講習会
 gf_translation_title: 【工作日志】2008年声音讲习会
 translation_available: true
-summary: GAME FREAK员工分享游戏音乐创作与声音记录方法，公司各部门共同参加这场内部讲习会。
-translation_status: openai-machine-translated
+summary: 蟹子参加增田顺一主讲的公司内部声音讲习会，记录各部门员工聆听游戏音乐理念与旋律记录趣事的见闻。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · サウンド講習会
@@ -64,49 +64,49 @@ entities:
 <div data-gf-language-panel="zh-CN">
 好久不见，我是负责网站工作的カニ子（蟹子）。<br>
 
-天气渐渐暖和起来了，但花粉症还是很难受呢。<br>
+天气渐渐暖和起来了，可花粉症真是让人难受啊。<br>
 
-GAME FREAK里也有很多人被折腾得直流眼泪。
+GAME FREAK里也有不少人被折腾得眼泪汪汪。
 
-本周，公司内部举办了一场由增田部长进行演讲的声音讲习会。<br>
+本周，公司内部举办了一场由增田部长主讲的声音讲习会。<br>
 
-这是一场面向声音创作者举办的活动，<br>
+这原本是面向声音创作者举办的活动，<br>
 
-不过听说其他部门的员工也可以参加，所以カニ子也去参加了。
+不过听说其他部门的员工也可以旁听，所以カニ子也去参加了。
 
-GAME FREAK经常会举办这种学习会。<br>
+GAME FREAK经常举办这类内部学习会。<br>
 
-比如面向平面设计师的三维图像讲习会、<br>
+比如面向美术设计师的3D图像讲习会、<br>
 
 面向策划人员的脚本讲习会等等……
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/61/kani_080309_01-66901a05.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/61/kani_080309_01-66901a05.jpg" alt="増田部長" loading="lazy"></a></figure><br>
 
-我们听部长讲了他对游戏音乐整体的看法。<br>
+我们聆听了部长从自身视角畅谈对游戏音乐整体的见解。<br>
 
-参加者不只限于声音创作者，还有程序员、策划人员、<br>
+到场的不仅限于声音创作者，还有程序员、策划人员、<br>
 
-网络部门的员工等公司内各个领域的人。
+网络部门的同事等公司内各个领域的成员。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/61/kani_080309_02-82c4174d.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/61/kani_080309_02-82c4174d.jpg" alt="増田部長" loading="lazy"></a></figure><br>
 
-部长在纸上写下八度音阶进行讲解。
+部长一边在纸上写写画画，一边讲解八度音程。
 
-听说部长以前作曲时，会打电话到家里的电话留言机，<br>
+听说部长以前作曲时，会往家里的电话答录机打电话，<br>
 
-把想到的旋律哼唱下来记录。<br>
+把突然想到的旋律哼唱下来留作记录。<br>
 
-现在似乎也会使用手机的语音备忘录功能来记录。<br>
+现在也经常用手机的语音备忘录功能来随手记下灵感。<br>
 
-这是只有声音这种媒介才有的记录方法呢。
+真是声音这种媒介独有的记录方式呢。
 
-カニ子是那种即使用任天堂DS在电车上玩游戏，<br>
+カニ子平时哪怕是在电车上用任天堂DS玩游戏，<br>
 
-也会戴上耳机、不想错过背景音乐的人，<br>
+也会戴上耳机、绝不想错过游戏BGM，<br>
 
-听了部长的讲解之后，我更想仔细聆听游戏音乐了。<br>
+听了部长的这番分享后，我更想静下心来好好品味游戏音乐了。<br>
 
-音乐真有意思！
+音乐真是有意思！
 
 <br>
 </div>

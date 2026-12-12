@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2008年白色情人节蛋糕祭
 gf_original_title: ケーキ祭り
 gf_translation_title: 【工作日志】2008年白色情人节蛋糕祭
 translation_available: true
-summary: 男性员工送来各式回礼蛋糕，女员工们兴奋挑选，现场还出现了牛主题蛋糕。
-translation_status: openai-machine-translated
+summary: 蟹子记录2008年白色情人节收到男性员工送来的各式回礼蛋糕，女员工们兴奋挑选，还分享了牛造型蛋糕和蛋糕卷。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ケーキ祭り
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=62
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   organizations:
     - "Game Freak"
 
@@ -55,23 +57,23 @@ entities:
 
 今天是白色情人节呢。
 
-刚才收到了男性员工送的回礼蛋糕！
+刚才收到了男性员工送来的回礼蛋糕！
 
-话虽如此，其实我并没有送情人节巧克力，<br>
+话虽如此，其实我情人节并没有送巧克力，<br>
 
-但那位对蛋糕很在行的男性员工每年都会买蛋糕来。<br>
+不过那位很懂蛋糕的男性员工每年都会买蛋糕带给大家。<br>
 
-从零创造出原本不存在之物的炼金术……！
+无中生有的炼金术……！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/62/kani_080314_05-71fde094.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/62/kani_080314_05-71fde094.jpg" alt="ケーキと女性スタッフ" loading="lazy"></a></figure><br>
 
-虽然蛋糕太多，让人挑花了眼，但女员工们的兴奋度正在不断上升。
+蛋糕多得让人挑花了眼，女员工们全都兴致高涨。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/62/kani_080314_02-5d0b5c2c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/62/kani_080314_02-5d0b5c2c.jpg" alt="ケーキ" loading="lazy"></a></figure><br>
 
-这个好像是以牛为主题的蛋糕。旁边那个是蛋糕卷。<br>
+这个好像是牛造型的蛋糕。旁边的是蛋糕卷。<br>
 
-好吃又可爱——。
+又好吃又可爱呀。
 
 谢谢款待！
 
