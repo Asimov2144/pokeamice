@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 233
-gf_entry_title: 【开发日记】2013年宝可梦新作全球发售
+gf_entry_title: 【开发日记】《宝可梦 X·Y》正式发表与官方寄语
 gf_archive: 2013-01
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田顺一回顾2013年1月8日公布的宝可梦新作，介绍全球同步发售、立体画面与全新联机和对战体验。
-gf_translation_title: 【开发日记】2013年宝可梦新作全球发售
-gf_translation_summary: 增田顺一回顾2013年1月8日公布的宝可梦新作，介绍全球同步发售、立体画面与全新联机和对战体验。
+summary: 增田顺一分享2013年1月8日《宝可梦 X·Y》发表会的宣传视频与宝可梦直面会链接，全文刊载其出任本作总监并实现全球同步发售的官方寄语。
+gf_translation_title: 【开发日记】《宝可梦 X·Y》正式发表与官方寄语
+gf_translation_summary: 增田顺一分享2013年1月8日《宝可梦 X·Y》发表会的宣传视频与宝可梦直面会链接，全文刊载其出任本作总监并实现全球同步发售的官方寄语。
 search: true
 source:
   title: 増田部長のめざめるパワー 第233回
@@ -29,11 +29,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2013/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-233
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
-glossary_missing_targets:
-- 关闭
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -43,7 +42,7 @@ entities:
     - "Game Freak"
     - "任天堂"
   events:
-    - "任天堂的宝可梦直面会"
+    - "宝可梦直面会"
 
 ---
 
@@ -55,19 +54,19 @@ entities:
 
 2013年1月8日。
 
-大家看了日本时间20:00开始的发布会吗？
+日本时间20:00开始的发布会，大家看了吗？
 
-还没看的人，请看这里！
+还没看的朋友，请点这里！
 
-官方《宝可梦 X・Y》宣传视频（YouTube）
+官方《宝可梦 X·Y》宣传视频（YouTube）
 
 [http://youtu.be/2MYbmIxzer8](http://youtu.be/2MYbmIxzer8)
 
-任天堂的宝可梦直面会！（可以了解宝可梦的历史！）
+任天堂的“宝可梦直面会”！（可以了解宝可梦的历史！）
 
 [http://www.nintendo.co.jp/pokemon/direct20130108/index.html](https://web.archive.org/web/20130123111046/http://www.nintendo.co.jp/pokemon/direct20130108/index.html)
 
-海外地区的版本，请看这里！
+海外版的内容，请看这里！
 
 [http://www.pokemon.com/pokemonxy/en-us](http://www.pokemon.com/pokemonxy/en-us)
 
@@ -75,77 +74,63 @@ entities:
 
 [http://www.youtube.com/watch?v=VzO6J981nAw](http://www.youtube.com/watch?v=VzO6J981nAw)
 
-还有，宣传稿在这里！！
+还有，官方新闻稿寄语在这里！！
 
 ———————————————
 
 让全世界的人们同时体验到“真正的游戏乐趣”。
 
-在世界各国被发现的、从来没人见过的新宝可梦。
+在世界各国被发现的、前所未见的全新宝可梦。
 
-宝可梦仿佛真实存在于那里一般，生动地活动着。
+仿佛真实存在于那里一般、栩栩如生跃动着的宝可梦。
 
-宝可梦们展开的气势磅礴的对战。
+由宝可梦们展开的震撼人心的对战。
 
-充分发挥3DS这台主机的能力，将其表现为压倒性的美丽画面。
+最大限度发挥3DS主机性能所呈现出的、令人惊叹的绝美画面。
 
-带来仿佛正和全世界的人们一起游玩的感受，革新的通信系统。
+令人仿佛正与全世界玩家同乐一般的革新联机通信系统。
 
-随着玩家与宝可梦之间的羁绊加深，宝可梦也会变得更强的全新对战机制。
+随着玩家与宝可梦之间的羁绊加深、让宝可梦变得更强的全新对战机制。
 
-任何人都能享受的剧情与音乐。
-
-\u001a
+人人都能乐在其中的剧情与音乐。
 
 我们所追求的，
 
 是为大家带来“真正的游戏乐趣”——
 
-无论是第一次玩游戏的人，还是从很久以前就一直游玩宝可梦的人，
+无论是初次接触游戏的人，还是长久以来一直游玩宝可梦的玩家，
 
-跨越年龄、性别、国家、语言与文化的界限，让笑容的圈子扩展到全世界。
+都能跨越年龄、性别、国家、语言与文化的界限，让笑容的涟漪传遍全世界。
 
-\u001a
+《宝可梦》并不局限于游戏本身，而是一款能让人们彼此相连、
 
-\u001a
+宛如盛大祭典般让大家一同欢腾的游戏。
 
-宝可梦并不只局限在游戏之中，而是一款能让人与人相互连接，
+正因如此，在本作中，我们实现了我多年以来的梦想——“全球同步发售”。
 
-像庆典一样让大家一起热闹起来的游戏。
-
-正因如此，这一作实现了对我来说多年以来的梦想——“全球同步发售”。
-
-\u001a
-
-第六世代，完成进化的《宝可梦 X》和《宝可梦 Y》。
-
-\u001a
+迈向第六世代、完成进化的《宝可梦 X》与《宝可梦 Y》。
 
 大家所期待的“真正的游戏乐趣”，就在这里。
 
-\u001a
-
 2013年10月。
 
-我从现在开始就期待着能和全世界的大家一起游玩。
+我从现在起就满怀期待，盼望着能与全世界的大家一同游玩。
 
-\u001a
+Ciao！
 
-再见！
+株式会社 GAME FREAK 董事兼开发本部长
 
-GAME FREAK股份有限公司董事兼开发本部长
-
-《宝可梦 X・Y》总监　增田顺一
+《宝可梦 X·Y》总监 增田顺一
 
 ———————————————
 
-也就是说，我现在担任总监！
+也就是说，我现在正担任本作的总监！
 
-我正在和最棒的团队一起，制作最棒的作品。
+我正在和最棒的团队一起，全力打造最棒的作品。
 
-大家，请期待着十月的到来吧！！
+大家，请满怀期待地等待10月的到来吧！！
 
-下回再见呀！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

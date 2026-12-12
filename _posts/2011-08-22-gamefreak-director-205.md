@@ -19,9 +19,9 @@ gf_archive: 2011-08
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一记录圣迭戈世界锦标赛、海军博物馆、海洋世界和大联盟观赛之旅，并分享亲近玩家带来的创作能量。
+summary: 增田顺一记录2011年圣迭戈宝可梦世界锦标赛盛况，分享走近玩家所带来的创作能量，以及赛后游览中途岛号博物馆、海洋世界与观看美国职棒大联盟比赛的见闻。
 gf_translation_title: 【活动日记】2011年圣迭戈世锦赛见闻
-gf_translation_summary: 增田顺一记录圣迭戈世界锦标赛、海军博物馆、海洋世界和大联盟观赛之旅，并分享亲近玩家带来的创作能量。
+gf_translation_summary: 增田顺一记录2011年圣迭戈宝可梦世界锦标赛盛况，分享走近玩家所带来的创作能量，以及赛后游览中途岛号博物馆、海洋世界与观看美国职棒大联盟比赛的见闻。
 search: true
 source:
   title: 増田部長のめざめるパワー 第205回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-205
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -39,7 +39,7 @@ entities:
   organizations:
     - "Game Freak"
   events:
-    - "世界锦标赛2011"
+    - "宝可梦世界锦标赛"
 
 ---
 
@@ -55,17 +55,17 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205a.jpg" alt="" loading="lazy">
 
-大家共同追逐的，世界第一！
+所有人共同追逐的，世界第一！
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205b.jpg" alt="" loading="lazy">
 
-卡牌游戏开始！
+卡牌游戏开赛！
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205c.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205d.jpg" alt="" loading="lazy">
 
-视频游戏开始！
+电子游戏开赛！
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205e.jpg" alt="" loading="lazy">
 
@@ -73,175 +73,175 @@ entities:
 
 这期间，我又是彩排，又是正式活动，
 
-又要参加签名会，还要在颁奖仪式上登台……
+又是签名会，还要在颁奖仪式上登台……
 
-结果一张自己的照片都没有（笑）
+结果一张自己的照片都没拍成（笑）。
 
-然后是闭幕式。
+接着便是闭幕式。
 
-刚从台上下来，就立刻喊着：照片！照片！（汗）
+一走下讲台，我就立刻喊着“拍照！拍照！”（汗）
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205g.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205h.jpg" alt="" loading="lazy">
 
-大家，谢谢你们前来参加！
+各位，谢谢你们前来参加！
 
-还有，世界冠军！恭喜你们！！
+还有世界冠军们！恭喜你们！！
 
-大家都打出了精彩的比赛！
+大家都打出了非常精彩的对决！
 
-还有获得第二名的选手，也辛苦了！！
+获得亚军的选手，也拼尽了全力！！
 
-大家真的非常感谢！！
+真的非常感谢大家！！
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205i.jpg" alt="" loading="lazy">
 
 哎呀，今年的圣迭戈也太厉害了！
 
-现场气氛真是太热烈了！
+现场气氛真是热烈极了！
 
-每次看到这样的活动，我都会想起一件事。
+每次看到这样的活动，我都会有同一种感受。
 
-如果只在公司里制作游戏，就看不到玩家们的表情，对吧。
+如果只待在公司里做游戏，就看不到玩家们的表情了，对吧。
 
-这就像艺术家只制作网络内容或唱片，却不举办展览或现场演出一样。
+这就好比艺术家只制作网络内容或CD，却从不举办展览或现场演出一样。
 
-那样的话，果然还是会觉得缺了点什么。
+那样的话，果然还是会觉得少了点什么。
 
-看不到客人的表情，也看不到他们会对什么产生反应。
+看不到客人的表情，也不知道他们会对什么产生反应。
 
-也许有人会觉得，看不到也没关系，
+也许有人会觉得看不到也没关系，
 
-但那就和在餐厅里不考虑客人的感受，
+但那就如同开餐厅却不顾及客人的感受，
 
-只做老板自己喜欢的东西一样。只是自我满足。
+只顾着做老板自己喜欢的东西一样，不过是自我满足。
 
-这样当然不可能让许多客人满意。
+那样是绝不可能让众多客人满意的。
 
-就这样在现场和玩家接触，
+像这样在现场与玩家们直接接触，
 
-看着大家游玩，再去思考未来，
+看着大家游玩的样子、由此畅想未来，
 
-我们会获得非常非常多的能量。
+我便会从中获得满满的能量。
 
-也会由此产生想要创作出更好作品的心情。
+想要创作出更好作品的念头，也会随之涌上心头。
 
-正当我一边感受着这些，一边重新振作起精神时……
+就在我一边感受着这些、一边重新鼓足干劲时……
 
-圣迭戈的夜晚将我们温柔地包裹其中。
+圣迭戈的夜色温柔地将我们包裹其中。
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205j.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205k.jpg" alt="" loading="lazy">
 
-第二天。自由活动！
+第二天，自由活动！
 
-于是，我们首先去了……
+于是，我们首先去的是……
 
 中途岛号博物馆。
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205l.jpg" alt="" loading="lazy">
 
-把军舰原封不动地变成博物馆……这个想法真是太厉害了……
+把军舰原封不动地改造成博物馆……这个点子真是太厉害了……
 
-还可以通过耳机收听日语导览。
+戴上耳机还能收听日语导览。
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205m.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205n.jpg" alt="" loading="lazy">
 
-门的构造也很厉害。是为了绝对不让敌人进来吗？？
+舱门的构造也很厉害。是为了绝对不让敌人闯进来吗？？
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205o.jpg" alt="" loading="lazy">
 
-午餐是……我最喜欢的螃蟹！！乔氏螃蟹店真好吃！
+午餐是……我最爱的螃蟹！！Joe's Crab 真是美味极了！
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205p.jpg" alt="" loading="lazy">
 
-然后，又去了每次都会去的海洋世界。
+接着，前往每次必去的海洋世界。
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205q.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205r.jpg" alt="" loading="lazy">
 
-虎鲸，好大啊！！和人一对比，就能感受到它的体型了吧。
+虎鲸好大啊！！和人一对比，就能感受到它有多庞大了吧。
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205s.jpg" alt="" loading="lazy">
 
-这里的虎鲸昵称叫作“沙木”。
+这里的虎鲸们都有一个爱称，叫作“夏姆”（Shamu）。
 
-大家一起高喊“沙木”！
+大家一起高喊着“夏姆”！
 
 然后，竟然还！！
 
-去现场看大联盟比赛！！
+去现场观看了美国职棒大联盟的比赛！！
 
-在佩科公园球场观看教士队对大都会队的比赛！！
+在佩科公园（PETCO PARK）球场观看教士队对阵大都会队的比赛！！
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205t.jpg" alt="" loading="lazy">
 
-作为一场对决来说，就是圣迭戈对纽约！！
+从对阵来看，就是圣迭戈对阵纽约！！
 
-既然如此，当然要为教士队加油啦！
+既然如此，那当然要为教士队加油啦！
 
-这里是三垒大都会队一侧。我们的座位就在这里，不过马上就换地方了！
+这里是三垒大都会队一侧。我们的座位本来在这边，但马上就换地方了！
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205u.jpg" alt="" loading="lazy">
 
-从一垒教士队一侧的外野观看比赛！！加油啊！教士队！！
+改到一垒教士队一侧的外野观赛！！冲啊！教士队！！
 
-最远的地方还有草坪和巨大的屏幕！
+最远处还有草坪和巨大的屏幕！
 
-这样一来，就能像在家里一样舒舒服服地看比赛了。
+这简直就像在家里一样，可以舒舒服服地看球啊。
 
 <img src="/assets/images/gamefreak-director/archive/205/multi/205v.jpg" alt="" loading="lazy">
 
-教士队对大都会队的比赛，就这样热热闹闹地进行着。
+教士队对阵大都会队的比赛，就这样在热烈的气氛中进行着。
 
-一开始大都会队先拿下3分，我还想着“咦咦？”，
+一开始被大都会队先得3分，我还心想“咦咦？”，
 
-没想到中途奋起直追，比分变成了4比4。
+没想到中途奋起直追，把比分追成了4比4。
 
-虽然大家都在为他们加油，可最后还是在延长赛中输掉了。
+尽管响起了“加油啊！”的声声助威，最终还是没能如愿，在延长赛中惜败。
 
-教士队……
+教士队啊……
 
-哎呀，真是比我预想的有趣多了。
+哎呀，真是比我想象中好玩多了。
 
-有意思的地方包括……
+我觉得特别有意思的地方在于……
 
-没有铁丝网！球会飞到很近的地方。（受伤了要自己负责？）
+没有防护铁丝网！球会飞到很近的地方。（砸伤了要自己负责？）
 
-打出界外球时，还能拿到球。
+打出界外球时，捡到的球可以直接带走。
 
-不是用音乐带动助威，而是靠观众自己的声音来加油。
+不是靠配乐带动助威，而是靠观众们自己的呐喊声来加油。
 
-欢呼声特别大！人浪也非常壮观！
+欢呼声震耳欲聋！全场人浪也非常壮观！
 
-有些事情，不亲自去一趟就不会明白，
+有些事情，不亲自去一趟就体会不到，
 
-真的有非常非常多。
+这样的事真的有非常非常多呢。
 
-就这样，我们尽情享受了精彩的世界锦标赛和圣迭戈，
+就这样，我们尽情享受了精彩的世界锦标赛和圣迭戈之行，
 
 然后回到了日本！
 
-明年也请务必来挑战世界锦标赛哦！
+明年也请大家一定要来挑战WCS哦！
 
-WCS2011的网站在这里。
+WCS2011的官方网站请看这里。
 
 [http://www.pokemonworldchampionships.com/2011/](https://web.archive.org/web/20110822171029/http://www.pokemonworldchampionships.com/2011/)
 
-WCS的各种照片在这里。还能看到我和签名会的照片哦！
+WCS的各类照片请看这里。MTM和签名会的画面也都拍进去了！
 
 [http://www.pokemonworldchampionships.com/2011/photosM](https://web.archive.org/web/20110831183034/http://www.pokemonworldchampionships.com/2011/photos)
 
-WCS的各种影像在这里。还有开幕宣传视频哦！
+WCS的各类影像请看这里。还有开幕宣传片哦！
 
 [http://www.pokemonworldchampionships.com/2011/videos](https://web.archive.org/web/20110924041826/http://www.pokemonworldchampionships.com/2011/videos)
 
-下回再见呀！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

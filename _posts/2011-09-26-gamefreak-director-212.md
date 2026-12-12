@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 212
-gf_entry_title: 【音乐杂谈】黑白一周年与魁奇思
+gf_entry_title: 【音乐杂谈】《宝可梦 黑·白》一周年与魁奇思
 gf_archive: 2011-09
 gf_categories:
 - ポケモン
 - 音楽
-summary: 增田顺一谈宝可梦黑白一周年，并揭开魁奇思名字与三全音、战斗音乐之间的联系。
-gf_translation_title: 【音乐杂谈】黑白一周年与魁奇思
-gf_translation_summary: 增田顺一谈宝可梦黑白一周年，并揭开魁奇思名字与三全音、战斗音乐之间的联系。
+summary: 增田顺一庆祝《宝可梦 黑·白》发售一周年，并揭晓魁奇思的名字与战斗配乐源自“音乐中的恶魔”三全音（G 与 Cis）的创作秘闻。
+gf_translation_title: 【音乐杂谈】《宝可梦 黑·白》一周年与魁奇思
+gf_translation_summary: 增田顺一庆祝《宝可梦 黑·白》发售一周年，并揭晓魁奇思的名字与战斗配乐源自“音乐中的恶魔”三全音（G 与 Cis）的创作秘闻。
 search: true
 source:
   title: 増田部長のめざめるパワー 第212回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-212
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -38,6 +38,7 @@ entities:
     - "增田顺一"
   works:
     - "宝可梦 黑·白"
+    - "宝可梦全球连接"
   organizations:
     - "Game Freak"
 
@@ -47,65 +48,65 @@ entities:
 
 ## 中文译文
 
-截至９月１８日，《宝可梦黑／白》
+截至9月18日，《宝可梦 黑·白》
 
-迎来了１周年！
+顺利迎来了发售一周年！
 
-谢谢大家！
+非常感谢大家！
 
-ＰＧＬ的会员人数也突破了１８０万！！对战也越来越热闹了！
+宝可梦全球连接（PGL）的会员人数也突破了180万人！！对战气氛也越来越热烈了！
 
 感谢已经注册的各位！
 
-《宝可梦黑／白》１周年纪念企划第１弹！
+《宝可梦 黑·白》一周年纪念企划第1弹！
 
-这次就来聊聊魁奇思吧！！
+这次就来畅聊一下魁奇思吧！！
 
-在考虑敌方老大、坏人名字的时候，
+在构思反派首领、坏人的名字时，
 
-我突然想到，音乐里有没有什么听起来很坏、很不吉利的音呢？
+我突然想到：音乐里有没有什么听起来很邪恶、很不吉利的音呢？
 
-于是就去查了一下，结果发现……
+于是去查了一下，结果发现……
 
-还真有这样的音。就是这个。
+还真有这样的音。就是它。
 
 三全音（Tritone）
 
 [http://ja.wikipedia.org/wiki/三全音](http://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%A8%E9%9F%B3)
 
-据说它曾被称为「音乐的恶魔」……
+据说它曾被称为“音乐中的恶魔”……
 
-于是，我就从这个音给他取了名字。
+于是，我就借这个音给他取了名字。
 
-具体来说就是……
+具体是怎么回事呢……
 
-Ｇ音，也就是苏音（按德语读法是“盖”）
+Sol 音，即 G 音（德语读音接近“盖”）
 
-Ｃｉｓ音，也就是升多音（按德语读法是“齐斯”（奇斯））
+升 Do 音，即 Cis 音（德语读作“齐斯”或“奇斯”）
 
 这两个音组成的和弦就是三全音（Tritone）。
 
-魁奇思这个名字，就是这样创造出来的。
+魁奇思（Ghetsis）这个名字，就是这样诞生的。
 
-当然，魁奇思的战斗曲也特别讲究使用这个和弦。
+当然，与魁奇思的对战曲也十分讲究地运用了这个和弦。
 
-不只是定音鼓，中间的旋律部分，以及人声部分，
+不只是定音鼓，中段的旋律以及人声部分，
 
-也都安排成由苏和升多、Ｇ和Ｃｉｓ构成。
+也都刻意编排成由 Sol 与升 Do，也就是 G 与 Cis 构成。
 
-这首曲子是不是听起来相当诡异呢？
+这首曲子听起来是不是相当诡异呢？
 
-我们先来听听开头的一小段吧。
+我们先稍微听一下开头吧。
 
 <p class="gf-director-spacer"></p>
 
-感觉怎么样？
+觉得怎么样？
 
 很遗憾，如果不是拥有绝对音感的人，可能不太容易听出来（汗）。
 
-下次我会写写「Ｎ」的曲子！
+下回我会聊聊“N”的曲子哦！
 
-下回再见啦！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

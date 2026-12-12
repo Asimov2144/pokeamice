@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 235
-gf_entry_title: 【开发日记】宝可梦AR搜寻器
+gf_entry_title: 【开发日记】《宝可梦AR搜寻器》企划草图与动作游戏开发心得
 gf_archive: 2013-02
 gf_categories:
 - ポケモン
-summary: 增田顺一分享《宝可梦AR搜寻器》的开发思路，介绍动作游戏对操作手感、反复游玩和难度平衡的重视。
-gf_translation_title: 【开发日记】宝可梦AR搜寻器
-gf_translation_summary: 增田顺一分享《宝可梦AR搜寻器》的开发思路，介绍动作游戏对操作手感、反复游玩和难度平衡的重视。
+summary: 增田顺一首次公开海野隆雄总监绘制的《宝可梦AR搜寻器》企划演示页，并以网球为例分享动作游戏对操作手感、程序响应优先级与难度平衡的设计心得。
+gf_translation_title: 【开发日记】《宝可梦AR搜寻器》企划草图与动作游戏开发心得
+gf_translation_summary: 增田顺一首次公开海野隆雄总监绘制的《宝可梦AR搜寻器》企划演示页，并以网球为例分享动作游戏对操作手感、程序响应优先级与难度平衡的设计心得。
 search: true
 source:
   title: 増田部長のめざめるパワー 第235回
@@ -28,14 +28,14 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2013/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-235
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
-    - "海野总监"
+    - "海野隆雄"
   works:
     - "宝可梦 黑2·白2"
     - "宝可梦AR搜寻器"
@@ -51,57 +51,57 @@ entities:
 
 大家好！
 
-与《宝可梦 黑2·白2》联动的3DS下载软件，
+与《宝可梦 黑2·白2》联动的3DS下载软件——
 
-大家有没有玩过《宝可梦AR搜寻器》呢？
+《宝可梦AR搜寻器》，大家玩过了吗？
 
-首次公开！！这就是演示资料中的一页！
+首次公开！！这就是企划演示文档的其中一页！
 
-（还有海野总监画的女主角和传说宝可梦哦！）
+（上面还有海野总监绘制的女主角和传说的宝可梦哦！）
 
 ↓↓↓
 
 <img src="/assets/images/gamefreak-director/archive/235/ja/130205.gif" alt="" loading="lazy">
 
-这个软件不是用精灵球捕捉宝可梦，
+这款软件并不是用精灵球来捕捉宝可梦，
 
-而是利用3DS的陀螺仪功能，通过连续按动牡丹键来捕捉宝可梦的动作游戏！
+而是利用3DS的陀螺仪功能、通过连打按键来捕捉宝可梦的动作游戏！
 
-因此，为了从画面印象传达整体概念，海野总监画下了这些内容。
+因此，海野总监画下了这页草图，以便通过视觉印象传达整体的玩法构想。
 
-制作像宝可梦这样的RPG，和制作这种动作游戏时，
+制作《宝可梦》这样的RPG，与制作这类动作游戏时，
 
-需要优先考虑的事情是不一样的。
+需要优先考虑的重点是不一样的。
 
-动作游戏最重要的是操作起来舒服，以及能够反复游玩。
+动作游戏最重要的是爽快舒适的操作手感，以及能够反复游玩。
 
-打个比方，就像网球一样，
+拿网球打个比方，
 
-最重要的就是能够舒服地挥动网球拍。
+最重要的就是能够舒畅自如地挥动球拍。
 
-然后，一边和稍微比自己厉害一点的人对打，一边逐渐进步。
+接下来，则是让玩家在与稍微强一点的对手交锋的过程中逐步进步。
 
-等到有所进步后，再和稍微更厉害一点的人对打。
+等到水平提升了，再让他们去挑战更强一点的对手。
 
-就这样不断提升玩家的操作技巧。
+就这样一步步提升玩家的操作技巧。
 
-根据和对手之间的等级平衡，能不能反复游玩也会随之决定。
+与对手之间的难度平衡，决定了一款游戏能否让人一玩再玩。
 
-要提高操作的优先级。
+要提高操作的响应优先级。
 
-为此，就必须编写程序，
+为此，在编写程序时必须确保处理速度不会拖慢，
 
-让处理速度不会变慢，同时也能操作得很舒服。
+能够带来顺手舒适的操作体验。
 
-还需要通过减少画面处理等方式下功夫。
+有时还需要通过精简画面渲染开销等方式下一番功夫。
 
-怎样制作才能让人操作起来舒服呢？
+究竟怎么做才能让手感变得爽快舒适呢？
 
-我们不断想办法、再想办法，一点一点地把它制作出来。
+我们不断反复钻研、推敲细节，一点一滴地把它打磨出来。
 
-就这样完成的《宝可梦AR搜寻器》！！！
+就这样一点点完成的作品，正是《宝可梦AR搜寻器》！！！
 
-还没有玩过的朋友，请一定要试试看哦！
+还没有玩过的朋友，请一定要亲自体验一下哦！
 
 [http://www.pokemon.co.jp/ex/ar_searcher/](http://www.pokemon.co.jp/ex/ar_searcher/)
 
@@ -111,7 +111,7 @@ entities:
 
 [http://www.nintendo.com/games/detail/LkW-geugqTdlGWQVECuUyjU0RaWX7t1x](https://web.archive.org/web/20130207033525/http://www.nintendo.com/games/detail/LkW-geugqTdlGWQVECuUyjU0RaWX7t1x)
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

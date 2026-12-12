@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 236
-gf_entry_title: 【开发日记】首次参加电台节目
+gf_entry_title: 【开发日记】首次做客生物股长广播节目
 gf_archive: 2013-05
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一走进广播节目录音室，首次担任电台嘉宾，并与生物股长畅聊音乐与宝可梦。
-gf_translation_title: 【开发日记】首次参加电台节目
-gf_translation_summary: 增田顺一走进广播节目录音室，首次担任电台嘉宾，并与生物股长畅聊音乐与宝可梦。
+summary: 增田顺一分享人生首次走进广播录音室的紧张与喜悦，作为嘉宾做客演唱《宝可梦剧场版：极速的盖诺赛克特 超梦觉醒》主题曲《笑颜》的乐队“生物股长”所主持的节目《生物股长的 garden☆party》，畅聊音乐与宝可梦。
+gf_translation_title: 【开发日记】首次做客生物股长广播节目
+gf_translation_summary: 增田顺一分享人生首次走进广播录音室的紧张与喜悦，作为嘉宾做客演唱《宝可梦剧场版：极速的盖诺赛克特 超梦觉醒》主题曲《笑颜》的乐队“生物股长”所主持的节目《生物股长的 garden☆party》，畅聊音乐与宝可梦。
 search: true
 source:
   title: 増田部長のめざめるパワー 第236回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2013/05/index.html
   source_type: official_blog
 gf_archive_id: masuda-236
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -41,12 +41,11 @@ entities:
     - "山下穗尊"
   works:
     - "宝可梦剧场版：极速的盖诺赛克特 超梦觉醒"
-    - "笑脸"
-    - "いきものがかりのgarden☆party"
+    - "笑颜"
+    - "生物股长的 garden☆party"
   organizations:
     - "Game Freak"
     - "生物股长"
-    - "宝可梦"
 
 ---
 
@@ -54,9 +53,9 @@ entities:
 
 ## 中文译文
 
-到了这个年纪，我经历了人生第一次这样的事！
+到了这个年纪，我竟然有了人生头一次的体验！
 
-从早上开始就紧张兮兮地，前往那个地方。
+一大早就满心紧张，前往那个地方。
 
 那个地方就是……
 
@@ -66,50 +65,53 @@ entities:
 
 广播节目的录音室！！！
 
-麦克风好酷！！
+麦克风好帅！！
 
-宽敞的录音间！！
+好宽敞的录音间！！
 
 人好多！！
 
-我一边心怦怦跳，一边坐立不安、紧张地等待着……
+我一边心跳加速，一边坐立不安、紧张地等待着……
 
-说到在电影《宝可梦剧场版：极速的盖诺赛克特 超梦觉醒》中，
+说到为电影《宝可梦剧场版：极速的盖诺赛克特 超梦觉醒》
 
-演唱主题曲《笑脸》的，正是这几位——
+献唱主题曲《笑颜》的，正是这几位——
 
 “生物股长”的水野先生、吉冈小姐和山下先生！！！
 
-哎呀——……见到本人后，紧张程度直接拉满！！！
+哇呀……一见到本人，紧张程度瞬间拉满！！！
 
 所以呢……
 
-我竟然作为嘉宾，参加了由生物股长担任主持的广播节目
+由生物股长担任主持的广播节目
 
-《いきものがかりのgarden☆party》！！！
+《生物股长的 garden☆party》，
 
-录音开始后，我和生物股长聊了起来。
+我竟然作为嘉宾做客录制了！！！
 
-大家都非常亲切，我也渐渐放松下来……
+录制开始后，便与生物股长畅聊起来。
 
-回过神来，转眼间……顺利结束！！！
+三位都非常温柔亲切，我的紧张感也很快烟消云散……
 
-多亏了大家的温柔，我也留下了“第一次上电台超开心！”的回忆（笑）
+回过神来，转眼之间……就顺利录完了！！！
 
-我还和生物股长聊了音乐以及宝可梦相关的话题，
+多亏了大家的体贴照顾，我也收获了“人生第一次上电台超开心！”的美好回忆（笑）
 
-大家一定要记得去收听哦！！！
+我还和生物股长聊了许多关于音乐与宝可梦的话题，
 
-感谢自己能遇到这段美好的缘分。
+大家请一定要去收听哦！！！
 
-生物股长、水野先生、吉冈小姐、山下先生，
+很感恩能有这样一段美好的缘分。
+
+生物股长的水野先生、吉冈小姐、山下先生，
 
 真的非常感谢你们！！
 
-下回再见啦！
+Ciao！
+
 <p class="gf-director-spacer"></p>
 
-《いきものがかりのgarden☆party》增田出演回的播出安排
+《生物股长的 garden☆party》增田顺一出演回的播出安排
 
 （宝可梦官方网站）：
 
@@ -119,7 +121,7 @@ entities:
 
 [http://ikimonogakari.com/](http://ikimonogakari.com/)
 
-领队水野良树先生的推特：
+队长水野良树先生的推特：
 
 [https://twitter.com/mizunoyoshiki](https://twitter.com/mizunoyoshiki)
 

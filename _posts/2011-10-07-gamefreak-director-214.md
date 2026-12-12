@@ -18,9 +18,9 @@ gf_entry_title: 【公告】增田顺一开通 Twitter
 gf_archive: 2011-10
 gf_categories:
 - お知らせ
-summary: 增田顺一宣布开始使用 Twitter，邀请大家关注自己的账号，也请继续支持他的专栏。
+summary: 增田顺一宣布开通个人 Twitter 账号，邀请大家关注，并希望大家继续支持他的官方专栏与 Twitter。
 gf_translation_title: 【公告】增田顺一开通 Twitter
-gf_translation_summary: 增田顺一宣布开始使用 Twitter，邀请大家关注自己的账号，也请继续支持他的专栏。
+gf_translation_summary: 增田顺一宣布开通个人 Twitter 账号，邀请大家关注，并希望大家继续支持他的官方专栏与 Twitter。
 search: true
 source:
   title: 増田部長のめざめるパワー 第214回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-214
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -44,13 +44,14 @@ entities:
 
 ## 中文译文
 
-我（增田顺一）开通 Twitter 了！
+增田顺一开通 [Twitter](http://twitter.com/Junichi_Masuda) 啦！
 
-大家，请关注我！
+请大家多多关注！
 
-专栏和 Twitter，两个都请大家多多支持！
+专栏与 Twitter，两边都请大家多多支持！
 
-下回再见咯！
+Ciao！
+
 [http://twitter.com/Junichi_Masuda](http://twitter.com/Junichi_Masuda)
 
 

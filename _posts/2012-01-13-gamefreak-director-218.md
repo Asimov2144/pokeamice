@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 218
-gf_entry_title: 【开发日记】2012年宝可梦获IGN肯定
+gf_entry_title: 【开发日记】入选 IGN 2011 年游戏界 30 大人物榜单
 gf_archive: 2012-01
 gf_categories:
 - ポケモン
-summary: 《宝可梦黑／白》凭借红外线通信、C装置和游戏同步等创新机制，入选IGN评出的2011年度游戏界人士榜单。
-gf_translation_title: 【开发日记】2012年宝可梦获IGN肯定
-gf_translation_summary: 《宝可梦黑／白》凭借红外线通信、C装置和游戏同步等创新机制，入选IGN评出的2011年度游戏界人士榜单。
+summary: 增田顺一意外发现自己入选海外娱乐资讯网站 IGN 评选的“2011 年游戏界 30 大人物”榜单，他对此表示欣喜，并提到《宝可梦 黑·白》的红外线对战与交换、C装置及宝可梦全球连接游戏同步等机制获得了认可。
+gf_translation_title: 【开发日记】入选 IGN 2011 年游戏界 30 大人物榜单
+gf_translation_summary: 增田顺一意外发现自己入选海外娱乐资讯网站 IGN 评选的“2011 年游戏界 30 大人物”榜单，他对此表示欣喜，并提到《宝可梦 黑·白》的红外线对战与交换、C装置及宝可梦全球连接游戏同步等机制获得了认可。
 search: true
 source:
   title: 増田部長のめざめるパワー 第218回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-218
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -49,29 +49,31 @@ entities:
 
 不知不觉间！！！
 
-在海外娱乐资讯网站 IGN 那边，
+在海外娱乐资讯网站 IGN 上，
 
-IGN 评选的 2011 年游戏界人士 Top 30
+“IGN's Top 30 Games People of 2011”（2011 年游戏界 30 大人物）
 
-里，竟然……
+这一榜单里……
 
-我被选进去了（笑）
+我竟然入选了（笑）
 
-就是这里，这里。
+就在这里，这里。
 
 [http://games.ign.com/articles/121/1215234p2.html](http://games.ign.com/articles/121/1215234p2.html)
 
-自己的脸部照片占的地方有点大，吓了我一跳（汗）。
+不过自己的大头照放得有点大，稍微吓了我一跳（汗）。
 
-《宝可梦黑／白》加入了许多不局限于游戏内部的机制，
+《宝可梦 黑·白》中，
 
-比如通过红外线进行对战和交换、能够随时通信的 C 装置，以及与 PGL 进行游戏同步等。
+我们通过红外线对战与交换、能够随时通信的 C装置，以及与宝可梦全球连接（PGL）联动的游戏同步等功能，
+
+加入了许多不局限于游戏内部的机制。
 
 看来，这一点得到了认可。
 
-能得到这样的评价，我真的很开心。
+能够获得认可，我发自内心地感到开心。
 
-IGN，谢谢你们！！
+IGN，非常感谢你们！！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

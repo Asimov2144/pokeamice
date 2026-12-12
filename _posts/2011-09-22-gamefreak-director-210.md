@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 210
-gf_entry_title: 【颁奖礼】2011年宝可梦获四项大奖
+gf_entry_title: 【颁奖礼】2011年日本游戏大奖：宝可梦获四项大奖
 gf_archive: 2011-09
 gf_categories:
 - ポケモン
-summary: 宝可梦相关作品一举获得四项日本游戏大奖，增田顺一分享颁奖礼现场，并向一直支持宝可梦的粉丝表达感谢。
-gf_translation_title: 【颁奖礼】2011年宝可梦获四项大奖
-gf_translation_summary: 宝可梦相关作品一举获得四项日本游戏大奖，增田顺一分享颁奖礼现场，并向一直支持宝可梦的粉丝表达感谢。
+summary: 增田顺一回顾2011年日本游戏大奖颁奖典礼，介绍石原恒和、《宝可梦 心金·魂银》与《宝可梦 黑·白》在宝可梦相关奖项中共斩获四项大奖的喜讯，并附现场照片向广大粉丝致谢。
+gf_translation_title: 【颁奖礼】2011年日本游戏大奖：宝可梦获四项大奖
+gf_translation_summary: 增田顺一回顾2011年日本游戏大奖颁奖典礼，介绍石原恒和、《宝可梦 心金·魂银》与《宝可梦 黑·白》在宝可梦相关奖项中共斩获四项大奖的喜讯，并附现场照片向广大粉丝致谢。
 search: true
 source:
   title: 増田部長のめざめるパワー 第210回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-210
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -51,63 +51,65 @@ entities:
 
 ## 中文译文
 
-幕张展览馆举行了日本游戏大奖颁奖典礼！！
+9月15日（周四）16:00
 
-没想到！！宝可梦相关作品竟然获得了四项大奖！！
+日本游戏大奖颁奖典礼在幕张展览馆举行！！
+
+没想到！！宝可梦相关方面竟然获得了四项大奖！！
 
 太棒了！！
 
-１）经济产业大臣奖
+1）经济产业大臣奖
 
 “宝可梦公司 石原恒和先生”
 
 [http://awards.cesa.or.jp/prize/prize_04.html](https://web.archive.org/web/20110909143913/http://awards.cesa.or.jp/prize/prize_04.html)
 
-２）全球奖　日本作品部门
+2）全球奖 日本作品部门
 
-“宝可梦 心金·魂银”
+《宝可梦 心金·魂银》
 
 [http://awards.cesa.or.jp/prize/year/14.html](https://web.archive.org/web/20110927072451/http://awards.cesa.or.jp/prize/year/14.html)
 
-３）最佳销售奖
+3）最佳销售奖
 
-４）优秀奖
+4）优秀奖
 
-“宝可梦 黑·白”
+《宝可梦 黑·白》
 
 [http://awards.cesa.or.jp/prize/year/11.html](https://web.archive.org/web/20110925035321/http://awards.cesa.or.jp/prize/year/11.html)
 
-哎呀，真让人高兴啊。
+哎呀，真是太开心了。
 
 感谢一直支持我们的各位粉丝！
 
-其他获奖作品。
+其他获奖作品：
 
 [http://awards.cesa.or.jp/prize/prize_01.html](https://web.archive.org/web/20110905011525/http://awards.cesa.or.jp/prize/prize_01.html)
 
-我从获选粉丝手中接过最佳销售奖。
+从获选粉丝手中接过最佳销售奖的我。
 
 <img src="/assets/images/gamefreak-director/archive/210/multi/210a.jpg" alt="" loading="lazy">
 
-在台上发表致辞的我。
+在台上发表获奖感言的我。
 
 <img src="/assets/images/gamefreak-director/archive/210/multi/210b.jpg" alt="" loading="lazy">
 
-来张近照（笑）。
+来张特写（笑）。
 
 <img src="/assets/images/gamefreak-director/archive/210/multi/210c.jpg" alt="" loading="lazy">
 
-接过优秀奖的我。真是太感谢了。
+接过优秀奖的我。真是太感激了。
 
 <img src="/assets/images/gamefreak-director/archive/210/multi/210d.jpg" alt="" loading="lazy">
 
-第二次发表致辞的我。到底在看哪里啊（笑）。
+第二次发表感言的我。我这到底在看哪里呢（笑）。
 
 <img src="/assets/images/gamefreak-director/archive/210/multi/210e.jpg" alt="" loading="lazy">
 
-最后，再次向大家说一声，
+再次向大家说一声，
 
-感谢大家游玩宝可梦！！
+感谢大家游玩《宝可梦》！！
 
 那么，再见。
 

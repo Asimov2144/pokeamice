@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 221
-gf_entry_title: 【重要通知】宝可梦节目重大消息
+gf_entry_title: 【重要通知】将在《宝可梦 Smash！》公布重大消息
 gf_archive: 2012-02
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田将于2月26日现身《宝可梦 Smash》，并在节目中公布重大消息；无法收看的观众可通过推特同步获知。
-gf_translation_title: 【重要通知】宝可梦节目重大消息
-gf_translation_summary: 增田将于2月26日现身《宝可梦 Smash》，并在节目中公布重大消息；无法收看的观众可通过推特同步获知。
+summary: 增田顺一预告自己将于2012年2月26日现身东京电视台节目《宝可梦 Smash！》并公布重大消息；无法收看播出的观众也可在节目结束后第一时间通过其推特获知相同信息。
+gf_translation_title: 【重要通知】将在《宝可梦 Smash！》公布重大消息
+gf_translation_summary: 增田顺一预告自己将于2012年2月26日现身东京电视台节目《宝可梦 Smash！》并公布重大消息；无法收看播出的观众也可在节目结束后第一时间通过其推特获知相同信息。
 search: true
 source:
   title: 増田部長のめざめるパワー 第221回
@@ -29,11 +29,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-221
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 5
-glossary_missing_targets:
-- 大电视
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -51,25 +50,26 @@ entities:
 
 这是非常重要的通知！！！
 
-2012年2月26日（星期日）早上7:30起，东京电视台系列频道播出的
+2012年2月26日（周日）早上7:30起，在东京电视台系列频道播出的
 
-《宝可梦 Smash》中，我会出场！！！不过……
+《宝可梦 Smash！》中，我将登场亮相！！！而且……
 
-没想到！！！届时……
+令人惊喜的是！！！届时在节目中……
 
 我会公布一项非常重大的消息，
 
-所以请千万不要错过！！！
+所以请绝对不要错过！！！
 
-请大家一定要收看现场直播！！！
+请大家一定要实时收看节目播出！！！
 
-至于没法收看的朋友……
+而对于无法收看的朋友……
 
-我会在节目播出后立刻通过[推特](https://twitter.com/#%21/Junichi_Masuda)，发布和电视机上相同的信息！！！
+我会在节目播出后立刻通过[推特](https://twitter.com/#%21/Junichi_Masuda)，发布与电视节目中相同的信息！！！
 
 大家敬请期待哦——！！！！！
 
-下回再见呀！
+Ciao！
+
 [http://www.tv-tokyo.co.jp/anime/pokemon_smash/](https://web.archive.org/web/20110102150215/http://www.tv-tokyo.co.jp/anime/pokemon_smash/)
 
 

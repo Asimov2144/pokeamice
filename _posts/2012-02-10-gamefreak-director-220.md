@@ -19,9 +19,9 @@ gf_archive: 2012-02
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 为确保大家的安全与健康，宝可梦中心签名会的举办方式有所调整；现场还设有提问环节，欢迎大家前来参加。
+summary: 增田顺一通知称，为确保参与者的安全与健康，宝可梦中心签名会的运营方式有所调整，并提醒现场还设有提问环节，欢迎大家前来参加。
 gf_translation_title: 【活动通知】宝可梦中心签名会安排调整
-gf_translation_summary: 为确保大家的安全与健康，宝可梦中心签名会的举办方式有所调整；现场还设有提问环节，欢迎大家前来参加。
+gf_translation_summary: 增田顺一通知称，为确保参与者的安全与健康，宝可梦中心签名会的运营方式有所调整，并提醒现场还设有提问环节，欢迎大家前来参加。
 search: true
 source:
   title: 増田部長のめざめるパワー 第220回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-220
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -38,6 +38,7 @@ entities:
     - "增田顺一"
   organizations:
     - "Game Freak"
+    - "宝可梦中心"
 
 ---
 
@@ -48,19 +49,20 @@ entities:
 关于宝可梦中心签名会，有件事要通知大家！
 
 为了确保大家的安全与健康，
-活动的举办方式已经有所调整！
+
+活动的运营方式已有所调整！
 
 大家，真的很抱歉！
 
 [http://www.pokemon.co.jp/info/2012/01/120120_p02.html?a001=news](https://web.archive.org/web/20120124024909/http://www.pokemon.co.jp/info/2012/01/120120_p02.html?a001=news)
 
-现场还会有提问环节，所以就算对签名不感兴趣……
+现场还设有提问环节，所以就算对签名不感兴趣……
 
-大家，也请务必来参加！！
+也请大家务必前来参加！！
 
 让我们一起热闹起来吧！
 
-下回再见啦！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

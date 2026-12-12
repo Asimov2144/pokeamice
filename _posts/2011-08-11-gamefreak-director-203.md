@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 203
-gf_entry_title: 【赛事随笔】2011年宝可梦世界赛
+gf_entry_title: 【赛事随笔】2011年宝可梦世界锦标赛
 gf_archive: 2011-08
 gf_categories:
 - ポケモン
-summary: 增田顺一从成田机场出发，期待《黑／白》首次世界大赛，并关注韩国首度参赛及对战环境的变化。
-gf_translation_title: 【赛事随笔】2011年宝可梦世界赛
-gf_translation_summary: 增田顺一从成田机场出发，期待《黑／白》首次世界大赛，并关注韩国首度参赛及对战环境的变化。
+summary: 增田顺一从成田机场出发前往圣迭戈，期待《宝可梦 黑·白》发售后的首届宝可梦世界锦标赛，并关注韩国首度参赛以及流行对战战术的变化。
+gf_translation_title: 【赛事随笔】2011年宝可梦世界锦标赛
+gf_translation_summary: 增田顺一从成田机场出发前往圣迭戈，期待《宝可梦 黑·白》发售后的首届宝可梦世界锦标赛，并关注韩国首度参赛以及流行对战战术的变化。
 search: true
 source:
   title: 増田部長のめざめるパワー 第203回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-203
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -48,31 +48,33 @@ entities:
 
 ## 中文译文
 
-我现在来到了成田机场。
+我现在正身处成田机场。
 
-要出发去圣迭戈了。
+正要出发前往圣迭戈。
 
-今年的[世界锦标赛](https://web.archive.org/web/20110928025824/http://pokemonworlds2011.staging2.pop.us/2011/)会是怎样的一场比赛呢？
+今年的[世界锦标赛](https://web.archive.org/web/20110928025824/http://pokemonworlds2011.staging2.pop.us/2011/)，
 
-由于地震灾害的影响，日本参赛者比较少，
+将会是一届怎样的大赛呢？
 
-这一点虽然很遗憾，
+受地震灾害影响，来自日本的参赛选手比较少，
 
-不过韩国是首次参赛，
+这一点固然很遗憾，
 
-他们会采取什么样的攻势呢？我很期待。
+但今年韩国是首次参赛，
 
-这是《黑／白》发售后的首次宝可梦世界对战大赛。
+他们会如何发起攻势，真令人期待。
 
-世界第一的宝座将由哪个国家的谁来夺得呢？
+这是《宝可梦 黑·白》的首届世界对战大赛。
 
-又会流行使用哪些宝可梦和哪些招式呢？
+世界第一的宝座，究竟会被哪个国家的哪位选手夺得呢？
+
+又会流行起哪些宝可梦和哪些招式呢？
 
 哎呀，真让人期待啊。气氛越来越热烈了哦！
 
 那么，我出发了！
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 226
-gf_entry_title: 【新作预告】GAME FREAK的新挑战
+gf_entry_title: 【新作预告】GAME FREAK 的全新挑战
 gf_archive: 2012-08
 gf_categories:
 - お知らせ
-summary: GAME FREAK介绍三人团队免审制作机制，并预告即将揭晓的、不同于宝可梦的新游戏体验。
-gf_translation_title: 【新作预告】GAME FREAK的新挑战
-gf_translation_summary: GAME FREAK介绍三人团队免审制作机制，并预告即将揭晓的、不同于宝可梦的新游戏体验。
+summary: 增田顺一介绍 GAME FREAK 自2009年推行、由三人组队即可免审核着手开发的新机制，并预告即将公布不同于宝可梦的全新原创游戏体验。
+gf_translation_title: 【新作预告】GAME FREAK 的全新挑战
+gf_translation_summary: 增田顺一介绍 GAME FREAK 自2009年推行、由三人组队即可免审核着手开发的新机制，并预告即将公布不同于宝可梦的全新原创游戏体验。
 search: true
 source:
   title: 増田部長のめざめるパワー 第226回
@@ -28,11 +28,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-226
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
-glossary_missing_targets:
-- 球球屋
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -45,47 +44,47 @@ entities:
 
 ## 中文译文
 
-新的挑战！！
+迎接新的挑战！！
 
 在 GAME FREAK，
 
-我们一直在努力打造一个组织，
+我们一直致力于打造一个
 
-让大家可以自由地制作充满原创性的游戏。
+能够让大家自由创作充满原创性游戏的组织环境。
 
-即便如此，要创造出新东西，还是相当困难。
+即便如此，想要创造出崭新的事物，依然绝非易事。
 
-所以……
+于是……
 
-2009年，我们又建立了一套全新的机制。
+2009年，我们又建立了一套更进一步的新机制。
 
-只要三个人组成团队，就能不经过审核制作游戏。
+只要由3个人组成团队，无需经过审核就能着手制作游戏。
 
 之所以取消审核，
 
-是因为我一直在想：
+是源于这样一个想法：
 
-要是把躲避球和篮球写进纸面企划书里，
+哪怕把躲避球或篮球写进纸面企划书里，
 
-究竟能传达出多少趣味呢？
+究竟又能传达出几分它们的乐趣呢？
 
-实际做出来、亲自玩过之后，遇到更有趣创意的可能性也更高，
+我觉得，实际做出来亲自试玩，不仅更有可能碰撞出更有趣的点子，
 
-我觉得这样也更容易让人理解。
+而且乐趣也更容易让人一目了然。
 
-我们 GAME FREAK，
+我们 GAME FREAK
 
-一直通过这样的新机制持续制作游戏。
+一直在通过这样的新机制持续开展游戏制作。
 
 然后……
 
-很快，就会有某种成果了。
+很快，就会迎来某种成果了。
 
-不同于宝可梦的、GAME FREAK全新的游戏体验！
+不同于宝可梦的、GAME FREAK 带来的全新游玩体验！
 
-大家，敬请期待！！！
+各位，敬请期待！！！
 
-下回再见咯！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

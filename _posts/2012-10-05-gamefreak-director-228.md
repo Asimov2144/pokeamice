@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 228
-gf_entry_title: 【开发日记】推特一周年与黑2白2发售
+gf_entry_title: 【开发日记】推特一周年与《宝可梦 黑2·白2》欧美发售
 gf_archive: 2012-10
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田顺一回顾推特一周年，感谢全球玩家的支持，并宣布黑2白2将在北美与欧洲发售，邀请大家尽情享受冒险。
-gf_translation_title: 【开发日记】推特一周年与黑2白2发售
-gf_translation_summary: 增田顺一回顾推特一周年，感谢全球玩家的支持，并宣布黑2白2将在北美与欧洲发售，邀请大家尽情享受冒险。
+summary: 增田顺一纪念个人推特开通一周年，感谢全球超过3.3万名关注者的留言与支持，并宣布《宝可梦 黑2·白2》将在北美与欧洲发售，邀请世界各地玩家通过GTS联机交换、尽情享受冒险。
+gf_translation_title: 【开发日记】推特一周年与《宝可梦 黑2·白2》欧美发售
+gf_translation_summary: 增田顺一纪念个人推特开通一周年，感谢全球超过3.3万名关注者的留言与支持，并宣布《宝可梦 黑2·白2》将在北美与欧洲发售，邀请世界各地玩家通过GTS联机交换、尽情享受冒险。
 search: true
 source:
   title: 増田部長のめざめるパワー 第228回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-228
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -48,53 +48,53 @@ entities:
 
 ## 中文译文
 
-今天迎来了[ツイッター](http://twitter.com/#%21/Junichi_Masuda)一周年！
+今天迎来了[推特](http://twitter.com/#%21/Junichi_Masuda)一周年！
 
-写下这篇博客时，已经有超过3万3千人关注我了。
+截至写下这篇博客时，已有超过3万3千位朋友关注了我。
 
 谢谢大家！
 
 这一年里，我收到了许许多多的留言。
 
-也收到了来自世界各国朋友的留言。
+也收到了来自世界各国朋友们的留言。
 
-有关于游戏的、宝可梦中心的，还有日常生活的。
+内容涵盖游戏、宝可梦中心，还有日常点滴。
 
-通过大家对宝可梦的热爱和喜欢的事物，以及各自国家和地区的情况等等，
+通过大家对宝可梦的热爱、喜欢的事物以及各自国家与地区的风貌，
 
-这一年也让我逐渐了解了许多各种各样的事情。
+这一年也让我了解到了许许多多不同的事情。
 
-还有，因为大家在推特上的意见，
+此外，托大家在推特上提出意见的福，
 
-我也得以在全国各地的宝可梦中心举办签名会。
+我也在全国各地的宝可梦中心顺利举办了签名会。
 
-像这样通过推特和大家直接交流，
+能像这样通过推特与大家直接互动交流，
 
 我真的感到非常开心。
 
-一年前开始使用推特，真是太好了（笑）。
+一年前开始玩推特真是太好了（笑）。
 
-大家，真的非常感谢！
+真的非常感谢大家！
 
 我心怀感激。
 
-今后也请大家继续支持推特、这个博客，
+今后也请大家继续支持我的推特、这个博客，
 
 以及 GAME FREAK！！
 
-然后，10月7日（星期日）北美、10月12日（星期五）欧洲，
+接下来，10月7日（周日）在北美、10月12日（周五）在欧洲，
 
-宝可梦 黑2、白2终于要发售了。
+《宝可梦 黑2·白2》终于要发售了。
 
-这样一来，全世界就连在一起了，
+这样一来，全世界就能连结在一起，
 
-请大家一定要试试看GTS交换哦！！
+请大家一定要试试用GTS交换宝可梦哦！！
 
-北美、欧洲的各位，让你们久等了！
+北美与欧洲的各位，久等了！
 
-尽情享受这场冒险吧！
+请尽情享受这场冒险吧！
 
-下回再见啦！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

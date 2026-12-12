@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 238
-gf_entry_title: 【开发日记】2013年宝可梦E3圆桌会议
+gf_entry_title: 【开发日记】2013年E3宝可梦开发者圆桌会议
 gf_archive: 2013-06
 gf_categories:
 - ポケモン
-summary: 增田顺一记录洛杉矶E3开发者圆桌会议的筹备、彩排与现场盛况，并感谢到场的媒体和任天堂同仁。
-gf_translation_title: 【开发日记】2013年宝可梦E3圆桌会议
-gf_translation_summary: 增田顺一记录洛杉矶E3开发者圆桌会议的筹备、彩排与现场盛况，并感谢到场的媒体和任天堂同仁。
+summary: 增田顺一记录应岩田聪社长之邀赴洛杉矶参加2013年E3“开发者圆桌会议”的筹备、彩排、演讲与问答盛况，并感谢到场的媒体及任天堂、Sora等各界同仁。
+gf_translation_title: 【开发日记】2013年E3宝可梦开发者圆桌会议
+gf_translation_summary: 增田顺一记录应岩田聪社长之邀赴洛杉矶参加2013年E3“开发者圆桌会议”的筹备、彩排、演讲与问答盛况，并感谢到场的媒体及任天堂、Sora等各界同仁。
 search: true
 source:
   title: 増田部長のめざめるパワー 第238回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2013/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-238
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -44,8 +44,7 @@ entities:
   organizations:
     - "任天堂"
     - "Game Freak"
-    - "Creatures"
-    - "索拉"
+    - "Sora"
   events:
     - "E3"
     - "开发者圆桌会议"
@@ -59,33 +58,33 @@ entities:
 
 关于6月11日在洛杉矶举行的E3！
 
-这次，任天堂岩田社长向我发出了邀请，
+这次，任天堂的岩田社长向我发出邀请，
 
-让我在E3会场内举办的“开发者圆桌会议”上
+请我在E3会场内举办的“开发者圆桌会议”上
 
 进行演讲和Q&A。
 
 （日本称作“开发者讨论会”）
 
-此前，因为日本会先公开信息、发售，之后才轮到E3，
+一直以来，都是日本先公开信息并率先发售，之后才迎来E3，
 
-所以从来没有在E3上进行过大规模发表。
+所以此前从未在E3上进行过大规模发布。
 
-每年在E3都没法公布任何消息，我总觉得很寂寞，
+每年在E3上都没法发布任何消息，我总觉得有些落寞，
 
-所以这次接到邀请时，我立刻回答：“当然想做！我来做！”
+所以这次接到邀请时，我当即回答：“我非常想做！我来做！”
 
-然后，我写好台本，就给海外工作人员发邮件。
+之后，我每写好讲稿就发邮件给海外工作人员。
 
-一边听取海外的反馈，一边修改台本。
+一边询问在海外给人的印象，一边修改讲稿。
 
-修改台本、发邮件、修改台本、反复练习。
+修改讲稿、发邮件、修改讲稿、反复练习。
 
 然后，6月9日前往洛杉矶。
 
 日本和洛杉矶有16个小时的时差！
 
-坐十个小时飞机后……那天早晨就开始了（笑）
+坐10个小时飞机抵达后……同一天的早晨才刚开始（笑）
 
 抵达洛杉矶当天就去会场彩排！
 
@@ -93,27 +92,27 @@ entities:
 
 <p class="gf-director-spacer"></p>
 
-第二天也彩排！！两次！！
+第二天也继续彩排！！连排两次！！
 
-还在不断修改台本、修改！！（汗）
+还在不停修改讲稿、修改！！（汗）
 
-从舞台这边看过去是这样的。
+从舞台这边望出去是这样的。
 
 <img src="/assets/images/gamefreak-director/archive/238/multi/130619_02.jpg" alt="" loading="lazy">
 
 <p class="gf-director-spacer"></p>
 
-然后，到了正式活动的日子。
+接着，终于迎来了正式登台的日子。
 
-换上演讲时穿的衣服，进行开始前的最终彩排。
+换上演讲用的服装，进行开场前的最终彩排。
 
 <img src="/assets/images/gamefreak-director/archive/238/multi/130619_03.jpg" alt="" loading="lazy">
 
-这座出乎意料地大的会场……
+这座比想象中还要大的会场……
 
 <img src="/assets/images/gamefreak-director/archive/238/multi/130619_04.jpg" alt="" loading="lazy">
 
-一边祈祷这些座位能够全部坐满……
+一边祈祷这里的座位能够全部坐满……
 
 <img src="/assets/images/gamefreak-director/archive/238/multi/130619_05.jpg" alt="" loading="lazy">
 
@@ -129,15 +128,15 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/238/multi/130619_07.jpg" alt="" loading="lazy">
 
-然后，正式开始。
+随后，正式开场。
 
-石原先生进行了20分钟、我进行了约40分钟的演讲。
+石原先生演讲了20分钟，我则进行了约40分钟的演讲。
 
 <img src="/assets/images/gamefreak-director/archive/238/multi/130619_08.jpg" alt="" loading="lazy">
 
 演讲顺利结束后……
 
-进入30分钟的Q&A环节。（从这里开始可以拍照和录音）
+进入30分钟的Q&A环节。（从这里开始允许拍照与录音）
 
 <img src="/assets/images/gamefreak-director/archive/238/multi/130619_09.jpg" alt="" loading="lazy">
 
@@ -145,19 +144,19 @@ entities:
 
 <p class="gf-director-spacer"></p>
 
-没想到竟然有约200家媒体、约300位朋友前来参加！
+没想到竟然有约200家媒体、约300位朋友到场参加！
 
 真的非常感谢大家！！！
 
 任天堂的宫本先生、手冢先生、青沼先生，
 
-还有索拉公司的樱井先生也来到了现场……我实在太感动了！！
+还有Sora的樱井先生也都亲临现场……我实在太感动了！！
 
-谢谢大家！
+非常感谢！
 
-就这样，E3的“开发者圆桌会议”顺利结束了！
+就这样，E3的“开发者圆桌会议”圆满结束了！
 
-那么，把现场情况剪辑成大约5分钟的视频就在这里！
+那么，将现场情况剪辑成约5分钟的视频就在这里！
 
 [http://www.youtube.com/watch?v=QiyZGAooB4k](http://www.youtube.com/watch?v=QiyZGAooB4k)
 
@@ -167,7 +166,7 @@ entities:
 
 [http://www.nintendo.co.jp/nintendo_direct/20130611/index.html](https://web.archive.org/web/20130613002300/http://www.nintendo.co.jp/nintendo_direct/20130611/index.html)
 
-下回再见咯！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

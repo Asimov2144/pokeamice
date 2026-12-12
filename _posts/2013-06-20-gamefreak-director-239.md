@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 239
-gf_entry_title: 【幕后日记】2013年拍摄音乐短片
+gf_entry_title: 【幕后日记】受邀出演生物股长《笑颜》音乐宣传片
 gf_archive: 2013-06
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一受邀出演生物股长《笑颜》宣传片，记录清晨在六本木拍摄时的紧张与惊喜。
-gf_translation_title: 【幕后日记】2013年拍摄音乐短片
-gf_translation_summary: 增田顺一受邀出演生物股长《笑颜》宣传片，记录清晨在六本木拍摄时的紧张与惊喜。
+summary: 增田顺一受邀出演生物股长《笑颜》的音乐宣传片，记录飞往洛杉矶当天清晨在六本木摄影棚拍摄时的紧张与惊喜。
+gf_translation_title: 【幕后日记】受邀出演生物股长《笑颜》音乐宣传片
+gf_translation_summary: 增田顺一受邀出演生物股长《笑颜》的音乐宣传片，记录飞往洛杉矶当天清晨在六本木摄影棚拍摄时的紧张与惊喜。
 search: true
 source:
   title: 増田部長のめざめるパワー 第239回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2013/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-239
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -51,43 +51,43 @@ entities:
 
 没想到！！
 
-我有幸出演了生物股长《笑颜》的宣传片！！
+我有幸出演了生物股长《笑颜》的音乐宣传片！！
 
 竟然会有这样的事！！！
 
-因为参加了生物股长的广播节目，
+因为做客了生物股长的广播节目，
 
-我还在 Twitter 上和《笑颜》作词作曲的水野先生有了联系……
+我借此在Twitter上与负责《笑颜》作词作曲的水野先生有了联系……
 
-然后这次，又收到了邀请……
+随后这次，又收到了出演邀请……
 
-人与人的相遇真是奇妙。世界也在不断扩大。
+人与人的相遇真是不可思议。世界正不断变得广阔。
 
 <p class="gf-director-spacer"></p>
 
 2013年6月9日。
 
-清晨的六本六。
+清晨的六本木。
 
-因为当天是我要去洛杉矶的日子，
+因为当天正好是我飞往洛杉矶的日子，
 
-所以请他们把拍摄安排在最早的时间，我也成了第一个拍摄的人。
+所以请他们把拍摄安排在录制的最早时段，我也是第一个开拍的。
 
-我坐在中间附近的椅子上。拍摄开始。
+坐到场地中央附近的椅子上。拍摄开始。
 
 <img src="/assets/images/gamefreak-director/archive/239/multi/130620_01.jpg" alt="" loading="lazy">
 
-按照导演的指示移动视线……移动……继续移动……
+按照导演的指示转动视线……转动……继续转动……
 
 “好，辛苦了！”
 
-我还以为只是彩排，没想到……
+我还以为这只是彩排，没想到……
 
-导演就说可以了。
+导演竟然直接给了OK。
 
-哎呀……虽然一转眼就结束了，
+哎呀……虽然转眼间就拍完了，
 
-但真是一次令人难忘的摄影棚拍摄！！
+但这真是一次令人难忘的摄影棚拍摄经历！！
 
 <p class="gf-director-spacer"></p>
 
@@ -95,7 +95,7 @@ entities:
 
 [http://www.youtube.com/watch?v=hLBdm2J9UKA](http://www.youtube.com/watch?v=hLBdm2J9UKA)
 
-真是让我体验了一次不得了的经历！！
+真是让我有了一次了不得的宝贵体验！！
 
 生物股长的各位，真的非常感谢你们！！！
 
@@ -103,9 +103,9 @@ entities:
 
 [http://ikimonogakari.com/](http://ikimonogakari.com/)
 
-[http://ikimonogakari.com/news/#i6026](http://ikimonogakari.com/news/#i6026)（活动，我也计划去）
+[http://ikimonogakari.com/news/#i6026](http://ikimonogakari.com/news/#i6026)（活动我也计划去参加）
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
