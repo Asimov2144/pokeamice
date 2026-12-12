@@ -7295,7 +7295,172 @@
   role: 作曲家（《MOTHER》系列音乐）
 - name: Eric Araki
   slug: eric-araki
+  org: Niantic
+  role: 巴西地区负责人（访谈时任）
 - name: Leonardo Wille
   slug: leonardo-wille
+  org: Niantic
+  role: 新兴市场社群经理（访谈时任）
 - name: Alan Mandujano
   slug: alan-mandujano
+  org: Niantic
+  role: 拉丁美洲负责人（访谈时任）
+- name: 原田绿
+  slug: harada-midori
+  aliases:
+  - 原田みどり
+  - Midori Harada
+  org: 插画师
+  role: 宝可梦集换式卡牌游戏公认插画师
+- name: 园田英树
+  slug: sonoda-hideki
+  aliases:
+  - 園田英樹
+  - Hideki Sonoda
+  org: 编剧
+  role: 宝可梦动画与剧场版编剧
+- name: 户田昭吾
+  slug: toda-shogo
+  aliases:
+  - 戸田昭吾
+  - Shogo Toda
+  org: Creatures
+  role: 作词人／创意制作人
+- name: DECO*27
+  slug: deco-27
+  aliases:
+  - DECO*27
+  org: 音乐人
+  role: 《Project VOLTAGE》合作作曲家
+- name: Eve
+  slug: eve
+  aliases:
+  - Eve
+  org: 音乐人
+  role: 《Project VOLTAGE》合作音乐人
+- name: sasakure.UK
+  slug: sasakure-uk
+  aliases:
+  - sasakure.UK
+  org: 音乐人
+  role: 《Project VOLTAGE》合作作曲家
+- name: 裕木奈江
+  slug: yuuki-nae
+  aliases:
+  - 裕木奈江
+  - Nae Yuuki
+  org: 演员／歌手
+  role: 《ファミマガ64》田尻智对谈主持嘉宾
+- name: 小田部羊一
+  slug: kotabe-yoichi
+  aliases:
+  - 小田部羊一
+  - Yoichi Kotabe
+  org: 动画师
+  role: 宝可梦电视动画与剧场版动画监修
+- name: 石冢运升
+  slug: ishizuka-unsho
+  aliases:
+  - 石塚運昇
+  - Unsho Ishizuka
+  org: 声优
+  role: 宝可梦动画旁白与大木博士配音
+- name: 饭冢雅弓
+  slug: iizuka-mayumi
+  aliases:
+  - 飯塚雅弓
+  - Mayumi Iizuka
+  org: 声优
+  role: 宝可梦动画小霞配音
+- name: 川洋
+  slug: kawayoo
+  aliases:
+  - kawayoo
+  org: 插画师
+  role: 宝可梦集换式卡牌游戏公认插画师
+- name: 木村直代
+  slug: kimura-naoyo
+  aliases:
+  - 木村直代
+  - Naoyo Kimura
+  org: 插画师
+  role: 宝可梦集换式卡牌游戏公认插画师
+- name: 村山龙大
+  slug: murayama-ryuta
+  aliases:
+  - 村山竜大
+  - Ryuta Murayama
+  org: 插画师
+  role: 宝可梦集换式卡牌游戏公认插画师
+- name: 楠部文
+  slug: kusube-aya
+  aliases:
+  - 楠部文
+  - Aya Kusube
+  org: 插画师
+  role: 宝可梦集换式卡牌游戏公认插画师
+- name: 长泽真
+  slug: nagasawa-shin
+  aliases:
+  - 長澤真
+  - Shin Nagasawa
+  org: 插画师
+  role: 宝可梦集换式卡牌游戏公认插画师
+- name: 马场由起子
+  slug: baba-yukiko
+  aliases:
+  - 馬場由起子
+  - Yukiko Baba
+  org: 插画师
+  role: 宝可梦集换式卡牌游戏公认插画师
+- name: 洛奇亚
+  slug: luo-qi-ya
+  kind: character
+- name: 吉尔露太
+  slug: ji-er-lu-tai
+  kind: character
+- name: 芙芦拉
+  slug: fu-lu-la
+  kind: character
+- name: 急冻鸟
+  slug: ji-dong-niao
+  kind: character
+- name: 闪电鸟
+  slug: shan-dian-niao
+  kind: character
+- name: 火焰鸟
+  slug: huo-yan-niao
+  kind: character
+- name: 炎帝
+  slug: yan-di
+  kind: character
+- name: 小美
+  slug: xiao-mei
+  kind: character
+- name: 御前样
+  slug: yu-qian-yang
+  kind: character
+- name: 椙山浩一
+  slug: sugiyama-koichi
+  kind: figure
+- name: 大宅壮一
+  slug: oya-soichi
+  kind: figure
+- name: 富野由悠季
+  slug: tomino-yoshiyuki
+  kind: figure
+- name: 广末凉子
+  slug: hirosue-ryoko
+  kind: figure
+- name: 松隆子
+  slug: matsu-takako
+  kind: figure
+- name: 罗伯特·奥特曼
+  slug: robert-altman
+  kind: figure
+- name: 汤浅政明
+  slug: yuasa-masaaki
+  kind: figure
+- name: 小黑祐一郎
+  slug: oguro-yuichiro
+  kind: figure

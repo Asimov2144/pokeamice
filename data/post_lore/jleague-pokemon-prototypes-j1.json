@@ -1,0 +1,752 @@
+{
+ "id": "jleague-pokemon-prototypes-j1",
+ "stem": "2026-08-08-jleague-pokemon-prototypes-j1",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "article",
+ "body": {
+  "kind": "markdown",
+  "n": 1
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     0
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大针蜂",
+    "ndex": 15,
+    "seg": [
+     0
+    ],
+    "as": [
+     "大针蜂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鲤鱼王",
+    "ndex": 129,
+    "seg": [
+     0
+    ],
+    "as": [
+     "鲤鱼王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "暴鲤龙",
+    "ndex": 130,
+    "seg": [
+     0
+    ],
+    "as": [
+     "暴鲤龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火球鼠",
+    "ndex": 155,
+    "seg": [
+     0
+    ],
+    "as": [
+     "火球鼠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火暴兽",
+    "ndex": 157,
+    "seg": [
+     0
+    ],
+    "as": [
+     "火暴兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛力露",
+    "ndex": 183,
+    "seg": [
+     0
+    ],
+    "as": [
+     "玛力露"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛力露丽",
+    "ndex": 184,
+    "seg": [
+     0
+    ],
+    "as": [
+     "玛力露丽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "熊宝宝",
+    "ndex": 216,
+    "seg": [
+     0
+    ],
+    "as": [
+     "熊宝宝"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "圈圈熊",
+    "ndex": 217,
+    "seg": [
+     0
+    ],
+    "as": [
+     "圈圈熊"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "黑鲁加",
+    "ndex": 229,
+    "seg": [
+     0
+    ],
+    "as": [
+     "黑鲁加"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "木守宫",
+    "ndex": 252,
+    "seg": [
+     0
+    ],
+    "as": [
+     "木守宫"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水跃鱼",
+    "ndex": 258,
+    "seg": [
+     0
+    ],
+    "as": [
+     "水跃鱼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨沼怪",
+    "ndex": 260,
+    "seg": [
+     0
+    ],
+    "as": [
+     "巨沼怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "土狼犬",
+    "ndex": 261,
+    "seg": [
+     0
+    ],
+    "as": [
+     "土狼犬"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大嘴鸥",
+    "ndex": 279,
+    "seg": [
+     0
+    ],
+    "as": [
+     "大嘴鸥"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "甲壳龙",
+    "ndex": 372,
+    "seg": [
+     0
+    ],
+    "as": [
+     "甲壳龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "暴飞龙",
+    "ndex": 373,
+    "seg": [
+     0
+    ],
+    "as": [
+     "暴飞龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "伦琴猫",
+    "ndex": 405,
+    "seg": [
+     0
+    ],
+    "as": [
+     "伦琴猫"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "樱花儿",
+    "ndex": 421,
+    "seg": [
+     0
+    ],
+    "as": [
+     "樱花儿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "路卡利欧",
+    "ndex": 448,
+    "seg": [
+     0
+    ],
+    "as": [
+     "路卡利欧"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炎武王",
+    "ndex": 500,
+    "seg": [
+     0
+    ],
+    "as": [
+     "炎武王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "高傲雉鸡",
+    "ndex": 521,
+    "seg": [
+     0
+    ],
+    "as": [
+     "高傲雉鸡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水晶灯火灵",
+    "ndex": 609,
+    "seg": [
+     0
+    ],
+    "as": [
+     "水晶灯火灵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "酋雷姆",
+    "ndex": 646,
+    "seg": [
+     0
+    ],
+    "as": [
+     "酋雷姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "甲贺忍蛙",
+    "ndex": 658,
+    "seg": [
+     0
+    ],
+    "as": [
+     "甲贺忍蛙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "光电伞蜥",
+    "ndex": 695,
+    "seg": [
+     0
+    ],
+    "as": [
+     "光电伞蜥"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "木木枭",
+    "ndex": 722,
+    "seg": [
+     0
+    ],
+    "as": [
+     "木木枭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "狙射树枭",
+    "ndex": 724,
+    "seg": [
+     0
+    ],
+    "as": [
+     "狙射树枭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炽焰咆哮虎",
+    "ndex": 727,
+    "seg": [
+     0
+    ],
+    "as": [
+     "炽焰咆哮虎"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "索尔迦雷欧",
+    "ndex": 791,
+    "seg": [
+     0
+    ],
+    "as": [
+     "索尔迦雷欧"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "敲音猴",
+    "ndex": 810,
+    "seg": [
+     0
+    ],
+    "as": [
+     "敲音猴"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炎兔儿",
+    "ndex": 813,
+    "seg": [
+     0
+    ],
+    "as": [
+     "炎兔儿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "闪焰王牌",
+    "ndex": 815,
+    "seg": [
+     0
+    ],
+    "as": [
+     "闪焰王牌"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "来电汪",
+    "ndex": 835,
+    "seg": [
+     0
+    ],
+    "as": [
+     "来电汪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "逐电犬",
+    "ndex": 836,
+    "seg": [
+     0
+    ],
+    "as": [
+     "逐电犬",
+     "パルスワン"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "藏玛然特",
+    "ndex": 889,
+    "seg": [
+     0
+    ],
+    "as": [
+     "藏玛然特"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "月月熊",
+    "ndex": 901,
+    "seg": [
+     0
+    ],
+    "as": [
+     "月月熊"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "狂欢浪舞鸭",
+    "ndex": 914,
+    "seg": [
+     0
+    ],
+    "as": [
+     "狂欢浪舞鸭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巴布土拨",
+    "ndex": 923,
+    "seg": [
+     0
+    ],
+    "as": [
+     "巴布土拨"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炭小侍",
+    "ndex": 935,
+    "seg": [
+     0
+    ],
+    "as": [
+     "炭小侍"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "苍炎刃鬼",
+    "ndex": 937,
+    "seg": [
+     0
+    ],
+    "as": [
+     "苍炎刃鬼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "海豚侠",
+    "ndex": 964,
+    "seg": [
+     0
+    ],
+    "as": [
+     "海豚侠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "够赞狗",
+    "ndex": 1014,
+    "seg": [
+     0
+    ],
+    "as": [
+     "够赞狗"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "吉雉鸡",
+    "ndex": 1016,
+    "seg": [
+     0
+    ],
+    "as": [
+     "吉雉鸡"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [],
+  "people": [],
+  "places": [],
+  "concepts": [
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     0
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     0
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     0
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     0
+    ],
+    "as": [
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "cry-design",
+    "name": "叫声",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "鳴き声"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "guides",
+    "name": "攻略文化",
+    "facet": "audience",
+    "seg": [
+     0
+    ],
+    "as": [
+     "攻略"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     0
+    ],
+    "as": [
+     "等级"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "life-and-death",
+    "name": "生死的表述",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "昏厥"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     0
+    ],
+    "as": [
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     0
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "naming",
+    "name": "命名",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "取名"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     0
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     0
+    ],
+    "as": [
+     "抽到"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "为原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     0
+    ],
+    "as": [
+     "协作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     0
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "电属性"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

@@ -1,0 +1,141 @@
+{
+ "id": "interview-tanseisha-2026-pokepark-kanto-yamashita-ohno",
+ "stem": "2026-07-23-interview-tanseisha-2026-pokepark-kanto-yamashita-ohno",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 6
+ },
+ "facets": {
+  "pokemon": [],
+  "works": [
+   {
+    "name": "宝可乐园 关东",
+    "slug": null,
+    "seg": [
+     0,
+     4,
+     5
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "大野達也",
+    "slug": "ono-tatsuya",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "山下纯",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     0,
+     2
+    ]
+   },
+   {
+    "name": "洪恒夫",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "田中利岳",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "伊藤佑子",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "越智友志",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "涩谷唯",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "喜纳百合乃",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "五十岚优作",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   },
+   {
+    "name": "桥本宪明",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     5
+    ],
+    "as": [
+     "周边商品"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [],
+    "as": [
+     "分工"
+    ],
+    "via": "title"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

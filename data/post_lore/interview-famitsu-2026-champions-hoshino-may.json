@@ -1,0 +1,566 @@
+{
+ "id": "interview-famitsu-2026-champions-hoshino-may",
+ "stem": "2026-05-13-interview-famitsu-2026-champions-hoshino-may",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 89
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     71
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     22
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大竺葵",
+    "ndex": 154,
+    "seg": [
+     67
+    ],
+    "as": [
+     "大竺葵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨金怪",
+    "ndex": 376,
+    "seg": [
+     48
+    ],
+    "as": [
+     "巨金怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "圆陆鲨",
+    "ndex": 443,
+    "seg": [
+     23
+    ],
+    "as": [
+     "圆陆鲨"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "阿尔宙斯",
+    "ndex": 493,
+    "seg": [
+     17
+    ],
+    "as": [
+     "阿尔宙斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "代拉基翁",
+    "ndex": 639,
+    "seg": [
+     23
+    ],
+    "as": [
+     "代拉基翁"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "仙子伊布",
+    "ndex": 700,
+    "seg": [
+     66
+    ],
+    "as": [
+     "仙子伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炽焰咆哮虎",
+    "ndex": 727,
+    "seg": [
+     48
+    ],
+    "as": [
+     "炽焰咆哮虎"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "月月熊",
+    "ndex": 901,
+    "seg": [
+     48
+    ],
+    "as": [
+     "月月熊"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大狃拉",
+    "ndex": 903,
+    "seg": [
+     74
+    ],
+    "as": [
+     "大狃拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "吃吼霸",
+    "ndex": 977,
+    "seg": [
+     48,
+     49
+    ],
+    "as": [
+     "吃吼霸"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "米立龙",
+    "ndex": 978,
+    "seg": [
+     49
+    ],
+    "as": [
+     "米立龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "铝钢桥龙",
+    "ndex": 1018,
+    "seg": [
+     48
+    ],
+    "as": [
+     "铝钢桥龙"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "Pokémon Champions",
+    "slug": "champions",
+    "seg": [
+     0,
+     4,
+     9,
+     17,
+     20,
+     25
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon LEGENDS Z-A",
+    "slug": "legends-za",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦大集结",
+    "slug": null,
+    "seg": [
+     26,
+     32,
+     51
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可拳 POKKÉN TOURNAMENT",
+    "slug": "pokken-tournament",
+    "seg": [
+     26,
+     32
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "ファミ通",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     8,
+     10,
+     12,
+     14,
+     16,
+     19
+    ]
+   },
+   {
+    "name": "星野正昭",
+    "slug": "hoshino-masaaki",
+    "role": "speaker",
+    "seg": [
+     9,
+     11,
+     13,
+     15,
+     17,
+     20
+    ]
+   },
+   {
+    "name": "森本茂树",
+    "slug": "morimoto-shigeki",
+    "role": "mentioned",
+    "seg": [
+     18
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     0,
+     1,
+     5,
+     7,
+     9,
+     11
+    ],
+    "as": [
+     "宝可梦对战",
+     "回合",
+     "对战系统",
+     "打对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     0,
+     37
+    ],
+    "as": [
+     "智能手机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     0,
+     1,
+     83,
+     88
+    ],
+    "as": [
+     "基本免费",
+     "免费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     1,
+     23,
+     70,
+     71,
+     75
+    ],
+    "as": [
+     "培育",
+     "个体值",
+     "孵蛋"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     6
+    ],
+    "as": [
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     9,
+     11,
+     49
+    ],
+    "as": [
+     "第一次接触",
+     "门槛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     9,
+     54
+    ],
+    "as": [
+     "惊喜",
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     11,
+     40,
+     57
+    ],
+    "as": [
+     "新玩家",
+     "核心玩家"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "competitive",
+    "name": "竞技与官方大赛",
+    "facet": "system",
+    "seg": [
+     13,
+     27,
+     31,
+     33,
+     35,
+     57
+    ],
+    "as": [
+     "官方大赛",
+     "世界锦标赛",
+     "竞技性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     22
+    ],
+    "as": [
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     26,
+     27,
+     28,
+     34
+    ],
+    "as": [
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     27,
+     65
+    ],
+    "as": [
+     "公司内部",
+     "团队内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     36,
+     47,
+     48
+    ],
+    "as": [
+     "平衡调整",
+     "平衡性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "debugging",
+    "name": "调试与除错",
+    "facet": "tech",
+    "seg": [
+     37,
+     67
+    ],
+    "as": [
+     "漏洞"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     37,
+     38,
+     39,
+     40,
+     83,
+     88
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     38,
+     45,
+     49,
+     88
+    ],
+    "as": [
+     "超级进化"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     49,
+     74
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     52,
+     58
+    ],
+    "as": [
+     "双打对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     53
+    ],
+    "as": [
+     "服务器"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     60,
+     67
+    ],
+    "as": [
+     "沿用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     65,
+     67
+    ],
+    "as": [
+     "属性相克"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

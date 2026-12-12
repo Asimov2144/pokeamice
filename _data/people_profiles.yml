@@ -20543,3 +20543,495 @@
   - 游戏与流行作曲
   - 声音编曲
   - 唱片录音制作
+- name: Eric Araki
+  slug: eric-araki
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 2
+    columns: 0
+    first: '2024'
+    last: '2025'
+  summary: Eric Araki 任 Niantic 巴西地区负责人，负责《Pokémon GO》在当地的合作、市场推广与线下活动 [1][2]。2024 年他在 gamescom latam 专访中提出 Niantic 将《Pokémon GO》视为持续更新的“forever game”，强调随着硬件与 AR 技术演进贴合玩家习惯 [1]；2025 年他又分享了巴西线下展台、22 米火箭队热气球、文旅合作及 Scopely 收购后保持玩家体验延续的思路 [2]。
+  citations:
+  - n: 1
+    post: 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille
+    title: Nintendo Blast 2024：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、玩家反馈与新人体验
+    date: '2024-07-08'
+    publication: Nintendo Blast
+    detail: 在 gamescom latam 2024 谈《Pokémon GO》长期运营、玩家反馈与 AR 平台演进。
+  - n: 2
+    post: 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille
+    title: Nintendo Blast 2025：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、文旅合作及 Scopely 收购
+    date: '2025-05-03'
+    publication: Nintendo Blast
+    detail: 在 gamescom latam 2025 介绍巴西线下活动、文旅联动及 Scopely 收购后的延续。
+  expertise:
+  - 地区运营与合作
+  - 线下活动策划
+  - 移动与AR游戏生态
+- name: Leonardo Wille
+  slug: leonardo-wille
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 2
+    columns: 0
+    first: '2024'
+    last: '2025'
+  summary: Leonardo Wille 任 Niantic 新兴市场社群经理，负责巴西、拉丁美洲及东南亚、印度、印尼与泰国等地的《Pokémon GO》玩家社群项目与创作者合作 [1][2]。他在 2024 与 2025 年连续两届 gamescom latam 专访中介绍了 Club Campfire 社群支持机制，以及结合巴西狂欢节、六月节与拉美亡灵节的本土化线下活动实践 [1][2]。
+  citations:
+  - n: 1
+    post: 2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille
+    title: Nintendo Blast 2024：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、玩家反馈与新人体验
+    date: '2024-07-08'
+    publication: Nintendo Blast
+    detail: 介绍 Niantic 在拉美与东南亚的新兴市场社群建设与玩家活动。
+  - n: 2
+    post: 2025-05-03-interview-nintendoblast-pokemon-go-araki-wille
+    title: Nintendo Blast 2025：Eric Araki 与 Leonardo Wille 谈 Pokémon GO 巴西社群、文旅合作及 Scopely 收购
+    date: '2025-05-03'
+    publication: Nintendo Blast
+    detail: 详述狂欢节与福塔莱萨线下联动、Campfire 社群与本土节日活动。
+  expertise:
+  - 玩家社群运营
+  - 本土化活动策划
+  - 创作者合作
+- name: Alan Mandujano
+  slug: alan-mandujano
+  kind: person
+  interviews:
+    entries: 1
+    spoken_in: 1
+    columns: 0
+    first: '2026'
+    last: '2026'
+  summary: Alan Mandujano 任 Niantic 拉丁美洲负责人 [1]。2026 年在 gamescom latam 接受 Nintendo Blast 专访时，他回顾了《Pokémon GO》十周年历程，阐述将宝可梦带入现实空间、以投球捕捉和低门槛休闲体验吸引广泛受众的设计思路，以及分批推出宝可梦、地区限定机制与《Pokémon HOME》及正作联动的平衡之道 [1]。
+  citations:
+  - n: 1
+    post: 2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano
+    title: Nintendo Blast 2026：Alan Mandujano 谈 Pokémon GO 的现实世界体验、地区限定与十周年
+    date: '2026-05-03'
+    publication: Nintendo Blast
+    detail: 在 gamescom latam 2026 谈《Pokémon GO》现实世界体验、分批更新与正作联动。
+  expertise:
+  - 拉美市场管理
+  - 位置游戏设计理念
+  - 跨作品生态联动
+- name: 原田绿
+  slug: harada-midori
+  kind: person
+  interviews:
+    entries: 3
+    spoken_in: 0
+    columns: 0
+    first: '2002'
+    last: '2021'
+  summary: 原田绿是宝可梦集换式卡牌游戏公认插画师。2002 年在官方会刊《Pokémon Card Trainers》Vol.14–18“神秘大陆”连载特辑中，她与元宫秀介合作绘制了“宝可梦卡牌 e”世界观的大陆地图与场景插画 [1]；其宝可梦卡牌画作亦入选 2021 年玄光社《illustration》No.229 卡牌 25 周年特辑画廊 [2]。
+  citations:
+  - n: 1
+    post: 2002-09-05-scan-card-trainers-motomiya-mysterious-continent
+    title: 《Pokémon Card Trainers》Vol.14–18 特辑：元宫秀介探寻宝可梦卡牌 e“神秘大陆”的秘密
+    date: '2002-09-05'
+    publication: Pokémon Card Trainers
+    detail: 为“神秘大陆”世界观连载绘制大陆地图与场景插画。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊：点缀宝可梦集换式卡牌游戏的插画作品
+    date: '2021-01-18'
+    publication: illustration
+    detail: 入选宝可梦卡牌 25 周年特辑画廊。
+  expertise:
+  - 宝可梦卡牌插画
+  - 世界观场景美术
+- name: 园田英树
+  slug: sonoda-hideki
+  kind: person
+  interviews:
+    entries: 3
+    spoken_in: 0
+    columns: 0
+    first: '1998'
+    last: '2010'
+  summary: 园田英树是宝可梦动画与剧场版的核心编剧之一，名列 1998 年东宝《超梦的逆袭／皮卡丘的暑假》官方剧场小册子演职员录 [1]。首藤刚志在回忆录中记录，2000 年制作《结晶塔的帝王》时因自己病倒住院，由共同编剧园田英树接手后续改稿并完成定稿 [2]。
+  citations:
+  - n: 1
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+    title: 1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子
+    date: '1998-07-18'
+    publication: 东宝剧场版公式小册子
+    detail: 名列剧场版同时上映短片《皮卡丘的暑假》编剧演职员表。
+  - n: 2
+    post: 2010-03-03-interview-takeshi-shudo-pokemon-memoir-ch214
+    title: 首藤刚志动画创作手记 第214回：最近是不是累垮了啊
+    date: '2010-03-03'
+    publication: WEBアニメスタイル
+    detail: 首藤回忆住院后将《结晶塔的帝王》后续改稿托付给共同编剧。
+  expertise:
+  - 动画剧本
+  - 剧场版编剧
+- name: 户田昭吾
+  slug: toda-shogo
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 0
+    columns: 1
+    first: '1998'
+    last: '2022'
+  summary: 户田昭吾长期活跃于宝可梦动画词作与 Creatures 创意制作领域。1998 年参与《超梦的逆袭／皮卡丘的暑假》相关歌词创作 [1]；2011 年为增田顺一作曲的《宝可梦 Smash！》插曲《战斗基因M》填词 [2]；前 Creatures 策划渡部恭己亦在 2022 年自述中提及户田昭吾参与《宝可乐园Wii》等项目创作 [3]。
+  citations:
+  - n: 1
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+    title: 1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子
+    date: '1998-07-18'
+    publication: 东宝剧场版公式小册子
+    detail: 记载其参与剧场版歌曲作词。
+  - n: 2
+    post: 2011-08-09-gamefreak-director-202
+    title: '[GameFreak部长专栏] 第202回'
+    date: '2011-08-09'
+    publication: 增田部长的觉醒力量
+    detail: 增田顺一提及《战斗基因M》由户田昭吾填词。
+  - n: 3
+    post: 2022-09-20-memoir-note-2022-watanabe-yasuki-creatures-pokepark
+    title: 渡部恭己 2022：离开株式会社 Creatures——十七年《宝可乐园Wii》与 Creatures 开发回顾
+    date: '2022-09-20'
+    publication: note
+    detail: 渡部恭己回忆在 Creatures 期间与户田昭吾的共事经历。
+  expertise:
+  - 动画与企划作词
+  - 创意策划
+- name: DECO*27
+  slug: deco-27
+  kind: person
+  interviews:
+    entries: 4
+    spoken_in: 0
+    columns: 0
+    first: '2023'
+    last: '2026'
+  summary: DECO*27 是《宝可梦 feat. 初音未来 Project VOLTAGE》核心合作作曲家之一，为该企划创作了开篇主打曲《Volt Tackle》等曲目 [1]。在 2023 至 2026 年的 Fami通系列专访中，企划负责人多次提及 DECO*27 的曲目为联动定下基调并延续至实体演唱会舞台 [1][2]。
+  citations:
+  - n: 1
+    post: 2023-12-26-interview-famitsu-project-voltage-matoba-sasaki
+    title: Fami通.com 2023：《Project VOLTAGE》企划团队专访（上）
+    date: '2023-12-26'
+    publication: Fami通.com
+    detail: 企划团队谈 DECO*27 创作首发联动曲的幕后。
+  - n: 2
+    post: 2026-10-09-interview-famitsu-2026-project-voltage-live-retrospective
+    title: Fami通.com 2026：《VOLTAGE Live!》企划团队长篇专访
+    date: '2026-10-09'
+    publication: Fami通.com
+    detail: 复盘 DECO*27 联动曲目在首场实体演唱会中的演出反响。
+  expertise:
+  - 跨界音乐创作
+  - Vocaloid 编曲
+- name: Eve
+  slug: eve
+  kind: person
+  interviews:
+    entries: 3
+    spoken_in: 0
+    columns: 0
+    first: '2024'
+    last: '2026'
+  summary: Eve 是《宝可梦 feat. 初音未来 Project VOLTAGE》合作音乐人之一 [1]。2024 至 2026 年 Fami通对企划团队的系列专访中，多次回顾 Eve 参与联动单曲创作及作品在首场实体演唱会《VOLTAGE Live!》中呈现的幕后 [1][2]。
+  citations:
+  - n: 1
+    post: 2024-03-13-interview-famitsu-2024-project-voltage-planners-part2
+    title: Fami通.com 2024：《Project VOLTAGE》企划团队专访（下）
+    date: '2024-03-13'
+    publication: Fami通.com
+    detail: 企划团队回顾全 18 曲合作音乐人阵容及 Eve 曲目创作。
+  - n: 2
+    post: 2026-10-09-interview-famitsu-2026-project-voltage-live-retrospective
+    title: Fami通.com 2026：《VOLTAGE Live!》企划团队长篇专访
+    date: '2026-10-09'
+    publication: Fami通.com
+    detail: 回顾 Eve 联动曲目在实体演唱会中的舞台编排。
+  expertise:
+  - 跨界音乐创作
+  - 唱作人
+- name: sasakure.UK
+  slug: sasakure-uk
+  kind: person
+  interviews:
+    entries: 3
+    spoken_in: 0
+    columns: 0
+    first: '2024'
+    last: '2026'
+  summary: sasakure.UK 是《宝可梦 feat. 初音未来 Project VOLTAGE》合作作曲家之一 [1]。在 2024 至 2026 年的 Fami通企划团队专访中，制作人谈及其将宝可梦游戏音效与电子节奏融合的创作特色，以及曲目在后续 High↑ 企划与实体演唱会中的延伸 [1][2]。
+  citations:
+  - n: 1
+    post: 2024-03-13-interview-famitsu-2024-project-voltage-planners-part2
+    title: Fami通.com 2024：《Project VOLTAGE》企划团队专访（下）
+    date: '2024-03-13'
+    publication: Fami通.com
+    detail: 企划团队谈 sasakure.UK 参与 18 首联动曲创作。
+  - n: 2
+    post: 2026-10-09-interview-famitsu-2026-project-voltage-live-retrospective
+    title: Fami通.com 2026：《VOLTAGE Live!》企划团队长篇专访
+    date: '2026-10-09'
+    publication: Fami通.com
+    detail: 复盘 sasakure.UK 曲目在《VOLTAGE Live!》演唱会中的表现。
+  expertise:
+  - 电子音乐作曲
+  - 游戏音效融合编曲
+- name: 裕木奈江
+  slug: yuuki-nae
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 1
+    columns: 0
+    first: '1997'
+    last: '1997'
+  summary: 裕木奈江是日本演员与歌手，1997 年末作为《ファミマガ64》特邀嘉宾与田尻智展开系列对谈 [1][2]。在 1998 年 1 月号（Issue 28）刊载的“裕木奈江企划番外篇”中，她与田尻智畅聊街机厅青春往事、游戏仙人趣闻与《宝可梦2》早期构想 [2]。
+  citations:
+  - n: 1
+    post: 1997-05-23-interview-famimaga-tajiri-pokemon2-secret
+    title: 初代宝可梦黎明期杂志报道整理（1995–2000）：田尻智谈〈宝可梦2〉早期构想与裕木奈江特别对谈
+    date: '1997-05-23'
+    publication: ファミマガ64
+    detail: 记录《ファミマガ64》田尻智与裕木奈江对谈要点。
+  - n: 2
+    post: 1997-11-30-scan-famimaga64-1998-01-tajiri-yuuki-interview
+    title: ファミマガ64 1998：田尻智×裕木奈江《宝可梦》机密访谈
+    date: '1997-11-30'
+    publication: ファミマガ64
+    detail: 与田尻智对谈街机厅往事与宝可梦构想。
+  expertise:
+  - 杂志对谈主持
+  - 早期媒体档案
+- name: 小田部羊一
+  slug: kotabe-yoichi
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 0
+    columns: 0
+    first: '1998'
+    last: '2023'
+  summary: 小田部羊一是日本资深动画师，长期担任宝可梦电视动画与剧场版的动画监修，见载于 1998 年《超梦的逆袭》官方剧场小册子演职员录 [1]。动画师中野悟史在 2023 年专访中也回顾了小田部羊一在 OLM 宝可梦动画体系中的审美与作画指导影响 [2]。
+  citations:
+  - n: 1
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+    title: 1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子
+    date: '1998-07-18'
+    publication: 东宝剧场版公式小册子
+    detail: 以动画监修身份名列《超梦的逆袭》演职员表。
+  - n: 2
+    post: 2023-08-27-interview-fullfrontal-2023-satoshi-nakano-sun-moon
+    title: fullfrontal.moe 2023：动画师中野悟史长篇专访
+    date: '2023-08-27'
+    publication: fullfrontal.moe
+    detail: 中野悟史谈及小田部羊一对宝可梦动画作画传统的影响。
+  expertise:
+  - 动画监修
+  - 角色作画指导
+- name: 石冢运升
+  slug: ishizuka-unsho
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 0
+    columns: 0
+    first: '1998'
+    last: '2019'
+  summary: 石冢运升是宝可梦电视动画与剧场版的旁白及大木博士声优，收录于 1998 年《超梦的逆袭》官方剧场小册子声优名单 [1]。2019 年火箭队三人组声优在接受 ORICON NEWS 专访时，深情追忆了与石冢运升在配音现场并肩二十余年的合作记忆 [2]。
+  citations:
+  - n: 1
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+    title: 1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子
+    date: '1998-07-18'
+    publication: 东宝剧场版公式小册子
+    detail: 担任剧场版旁白与大木博士配音。
+  - n: 2
+    post: 2019-07-15-interview-oricon-2019-team-rocket-21st-anniversary
+    title: ORICON NEWS 2019：火箭队声优21年毫无倦怠专访
+    date: '2019-07-15'
+    publication: ORICON NEWS
+    detail: 林原惠美、三木真一郎、犬山犬子追忆与石冢运升的合作往事。
+  expertise:
+  - 动画配音
+  - 旁白演出
+- name: 饭冢雅弓
+  slug: iizuka-mayumi
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 0
+    columns: 0
+    first: '1998'
+    last: '2009'
+  summary: 饭冢雅弓在宝可梦电视动画与剧场版中担任小霞（カスミ）配音，名列 1998 年《超梦的逆袭》官方剧场小册子主要声优阵容 [1]。首藤刚志在 2009 年回忆录第 201 回剖析小霞角色定位时，也提及饭冢雅弓的配音演绎 [2]。
+  citations:
+  - n: 1
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+    title: 1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子
+    date: '1998-07-18'
+    publication: 东宝剧场版公式小册子
+    detail: 担任《超梦的逆袭》主要角色小霞配音。
+  - n: 2
+    post: 2009-11-11-interview-takeshi-shudo-pokemon-memoir-ch201
+    title: 首藤刚志动画创作手记 第201回：对不起。我忘了。小霞的事
+    date: '2009-11-11'
+    publication: WEBアニメスタイル
+    detail: 首藤回顾小霞角色塑造与声优表现。
+  expertise:
+  - 动画配音
+  - 角色演出
+- name: 川洋
+  slug: kawayoo
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 0
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 川洋（kawayoo）是宝可梦集换式卡牌游戏公认插画师，其代表卡牌画作入选 2021 年玄光社《illustration》No.229 卡牌 25 周年特辑画廊 [1]，并在同期西田Yuu 专访中被提及为对新生代卡牌插画师产生影响的创作者之一 [2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊：点缀宝可梦集换式卡牌游戏的插画作品
+    date: '2021-01-18'
+    publication: illustration
+    detail: 作品入选《illustration》No.229 宝可梦卡牌画廊。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-yuu-nishida
+    title: 《illustration》No.229 专访宝可梦卡牌公认插画师西田Yuu
+    date: '2021-01-18'
+    publication: illustration
+    detail: 西田Yuu 在专访中谈及川洋的卡牌插画风格。
+  expertise:
+  - 宝可梦卡牌插画
+  - 动态构图表现
+- name: 木村直代
+  slug: kimura-naoyo
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 木村直代是宝可梦集换式卡牌游戏公认插画师，入选 2021 年玄光社《illustration》No.229 特辑画廊 [1]，并在同刊“20 位公认插画师亲选最喜爱的一张卡”企划中亲述个人卡牌创作履历与心爱之作 [2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊
+    date: '2021-01-18'
+    publication: illustration
+    detail: 作品入选宝可梦卡牌 25 周年特辑画廊。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+    title: 《illustration》No.229 特辑：20位宝可梦卡牌公认插画师亲选“我最喜爱的一张卡”
+    date: '2021-01-18'
+    publication: illustration
+    detail: 亲选最喜爱的个人宝可梦卡牌并分享创作感想。
+  expertise:
+  - 宝可梦卡牌插画
+- name: 村山龙大
+  slug: murayama-ryuta
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 村山龙大是宝可梦集换式卡牌游戏公认插画师，作品收录于 2021 年玄光社《illustration》No.229 特辑画廊 [1]，并在同刊“20 位公认插画师亲选最喜爱的一张卡”企划中分享了个人代表作与创作思路 [2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊
+    date: '2021-01-18'
+    publication: illustration
+    detail: 作品入选宝可梦卡牌 25 周年特辑画廊。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+    title: 《illustration》No.229 特辑：20位宝可梦卡牌公认插画师亲选“我最喜爱的一张卡”
+    date: '2021-01-18'
+    publication: illustration
+    detail: 亲选最喜爱的个人宝可梦卡牌并分享创作感想。
+  expertise:
+  - 宝可梦卡牌插画
+- name: 楠部文
+  slug: kusube-aya
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 楠部文是宝可梦集换式卡牌游戏公认插画师，作品入选 2021 年玄光社《illustration》No.229 特辑画廊 [1]，并在同刊“20 位公认插画师亲选最喜爱的一张卡”企划中撰写了个人选卡评语与履历 [2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊
+    date: '2021-01-18'
+    publication: illustration
+    detail: 作品入选宝可梦卡牌 25 周年特辑画廊。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+    title: 《illustration》No.229 特辑：20位宝可梦卡牌公认插画师亲选“我最喜爱的一张卡”
+    date: '2021-01-18'
+    publication: illustration
+    detail: 亲选最喜爱的个人宝可梦卡牌并分享创作感想。
+  expertise:
+  - 宝可梦卡牌插画
+- name: 长泽真
+  slug: nagasawa-shin
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 长泽真是宝可梦集换式卡牌游戏公认插画师，作品入选 2021 年玄光社《illustration》No.229 特辑画廊 [1]，并在同刊“20 位公认插画师亲选最喜爱的一张卡”企划中介绍了自己最喜爱的卡牌画作与创作心得 [2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊
+    date: '2021-01-18'
+    publication: illustration
+    detail: 作品入选宝可梦卡牌 25 周年特辑画廊。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+    title: 《illustration》No.229 特辑：20位宝可梦卡牌公认插画师亲选“我最喜爱的一张卡”
+    date: '2021-01-18'
+    publication: illustration
+    detail: 亲选最喜爱的个人宝可梦卡牌并分享创作感想。
+  expertise:
+  - 宝可梦卡牌插画
+- name: 马场由起子
+  slug: baba-yukiko
+  kind: person
+  interviews:
+    entries: 2
+    spoken_in: 1
+    columns: 0
+    first: '2021'
+    last: '2021'
+  summary: 马场由起子是宝可梦集换式卡牌游戏公认插画师，作品收录于 2021 年玄光社《illustration》No.229 特辑画廊 [1]，并在同刊“20 位公认插画师亲选最喜爱的一张卡”企划中分享了选卡理由与创作经历 [2]。
+  citations:
+  - n: 1
+    post: 2021-01-18-scan-illustration-229-tcg-25th-history
+    title: 《illustration》No.229 特辑开篇与画廊
+    date: '2021-01-18'
+    publication: illustration
+    detail: 作品入选宝可梦卡牌 25 周年特辑画廊。
+  - n: 2
+    post: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+    title: 《illustration》No.229 特辑：20位宝可梦卡牌公认插画师亲选“我最喜爱的一张卡”
+    date: '2021-01-18'
+    publication: illustration
+    detail: 亲选最喜爱的个人宝可梦卡牌并分享创作感想。
+  expertise:
+  - 宝可梦卡牌插画

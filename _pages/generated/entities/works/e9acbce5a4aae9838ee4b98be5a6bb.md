@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · それぞれの夏 ’10！</p>
   <h3><a href="/gamefreak-staff/entry-197/">【工作日志】2010年员工们各自的夏日</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是负责网站的にょろリカ（妮洛莉卡）。&lt;br 回过神来，已经是9月了呢。好快！&lt;br 这次为了惜别即将过去的夏天，我们要送上惯例栏目“大家，暑假都在做什么？”&lt;br &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/ga</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是负责网站的にょろリカ（妮洛莉卡）。&lt;br 不经意间就已经到9月了呢，真快！&lt;br 这次为了惜别即将逝去的夏天，特此奉上惯例企划&lt;br “大家暑假都在做什么？”！ &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/ga</span>
 </article>
 
   </section>

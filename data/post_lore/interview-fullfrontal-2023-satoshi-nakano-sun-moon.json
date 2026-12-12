@@ -1,0 +1,893 @@
+{
+ "id": "interview-fullfrontal-2023-satoshi-nakano-sun-moon",
+ "stem": "2023-08-27-interview-fullfrontal-2023-satoshi-nakano-sun-moon",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 105
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "波尔凯尼恩",
+    "ndex": 721,
+    "seg": [
+     12
+    ],
+    "as": [
+     "波尔凯尼恩"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "爆焰龟兽",
+    "ndex": 776,
+    "seg": [
+     52
+    ],
+    "as": [
+     "爆焰龟兽"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 太阳·月亮",
+    "slug": "sun-moon",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 X·Y",
+    "slug": "x-y",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "波尔凯尼恩与机巧的玛机雅娜",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 起源",
+    "slug": null,
+    "seg": [
+     32
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "犬王",
+    "slug": null,
+    "seg": [
+     0,
+     42,
+     57,
+     58,
+     66,
+     73
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "心灵游戏",
+    "slug": null,
+    "seg": [
+     4,
+     5,
+     77
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "未来少年柯南",
+    "slug": null,
+    "seg": [
+     19
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "闪电十一人",
+    "slug": null,
+    "seg": [
+     32
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "拓麻歌子！",
+    "slug": null,
+    "seg": [
+     62
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "夏日重现",
+    "slug": null,
+    "seg": [
+     57,
+     58
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "古见同学有交流障碍症",
+    "slug": null,
+    "seg": [
+     57
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "乒乓",
+    "slug": null,
+    "seg": [
+     68
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "恶魔人",
+    "slug": null,
+    "seg": [
+     69,
+     70
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宣告黎明的露之歌",
+    "slug": null,
+    "seg": [
+     69
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "若能与你共乘海浪之上",
+    "slug": null,
+    "seg": [
+     69
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "别对映像研出手！",
+    "slug": null,
+    "seg": [
+     69
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "幽零幻镜",
+    "slug": null,
+    "seg": [
+     73
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "蜡笔小新",
+    "slug": null,
+    "seg": [
+     77
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "忍者企鹅",
+    "slug": null,
+    "seg": [
+     78
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "哆啦A梦",
+    "slug": null,
+    "seg": [
+     92
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "钢之炼金术师",
+    "slug": null,
+    "seg": [
+     92
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "太空丹迪",
+    "slug": null,
+    "seg": [
+     68,
+     92,
+     93,
+     94,
+     98
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "一拳超人",
+    "slug": null,
+    "seg": [
+     92,
+     98
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "我的英雄学院",
+    "slug": null,
+    "seg": [
+     98
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "飞龙女孩",
+    "slug": null,
+    "seg": [
+     98
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "血界战线",
+    "slug": null,
+    "seg": [
+     98
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "僵尸百分百",
+    "slug": null,
+    "seg": [
+     101,
+     102
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "爆焰龟兽",
+    "slug": null,
+    "seg": [
+     52
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "中野悟史",
+    "slug": "nakano-satoshi",
+    "role": "speaker",
+    "seg": [
+     4,
+     5,
+     7,
+     9,
+     11,
+     13
+    ]
+   },
+   {
+    "name": "汤浅政明",
+    "slug": "yuasa-masaaki",
+    "role": "mentioned",
+    "seg": [
+     0,
+     4
+    ],
+    "kind": "figure"
+   },
+   {
+    "name": "饭岛正胜",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "佐藤和巳",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     13
+    ]
+   },
+   {
+    "name": "森本晃司",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     13
+    ]
+   },
+   {
+    "name": "汤山邦彦",
+    "slug": "yuyama-kunihiko",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "冨安大贵",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "安田周平",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     14
+    ]
+   },
+   {
+    "name": "龟田祥伦",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "桝田浩史",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     23
+    ]
+   },
+   {
+    "name": "久保田誓",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     23
+    ]
+   },
+   {
+    "name": "佐藤利幸",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     23
+    ]
+   },
+   {
+    "name": "齐藤圭一郎",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     23
+    ]
+   },
+   {
+    "name": "原科大树",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     23
+    ]
+   },
+   {
+    "name": "岩根雅明",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     24
+    ]
+   },
+   {
+    "name": "大桥蓝人",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     28
+    ]
+   },
+   {
+    "name": "矢岛哲生",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "西谷泰史",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "小田部羊一",
+    "slug": "kotabe-yoichi",
+    "role": "mentioned",
+    "seg": [
+     50
+    ]
+   },
+   {
+    "name": "儿岛宏明",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "川越一生",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "野村治嘉",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "东海林康和",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     62
+    ]
+   },
+   {
+    "name": "志村锭儿",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     62
+    ]
+   },
+   {
+    "name": "崔恩映",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     68
+    ]
+   },
+   {
+    "name": "霜山朋久",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "松本宪生",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     80
+    ]
+   },
+   {
+    "name": "山代风我",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "福岛敦子",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "榎本柊斗",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "大杉宜弘",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     92
+    ]
+   },
+   {
+    "name": "夏目真悟",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "中村丰",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     99
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     0,
+     12,
+     14,
+     15,
+     32,
+     38
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     1,
+     12,
+     15,
+     17,
+     50,
+     92
+    ],
+    "as": [
+     "动画电影",
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     4,
+     89
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     4
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     4,
+     13
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     7,
+     62,
+     63,
+     64,
+     84
+    ],
+    "as": [
+     "分镜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     9,
+     79,
+     92
+    ],
+    "as": [
+     "美术设计",
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     9
+    ],
+    "as": [
+     "面试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     13
+    ],
+    "as": [
+     "反派"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     13,
+     80
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     14,
+     15
+    ],
+    "as": [
+     "分工"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     17
+    ],
+    "as": [
+     "品质"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "spinoff",
+    "name": "外传作品",
+    "facet": "franchise",
+    "seg": [
+     20
+    ],
+    "as": [
+     "番外"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     25,
+     27,
+     84,
+     95
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     25,
+     27,
+     29,
+     32,
+     43,
+     47
+    ],
+    "as": [
+     "原画",
+     "手绘"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     27
+    ],
+    "as": [
+     "画面上"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     37,
+     38,
+     43
+    ],
+    "as": [
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     44,
+     62
+    ],
+    "as": [
+     "动画化",
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     59,
+     60
+    ],
+    "as": [
+     "培养"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     59,
+     60
+    ],
+    "as": [
+     "新人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     64
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     64
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     64
+    ],
+    "as": [
+     "声优"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     80
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     85
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "outsourcing",
+    "name": "外包与协力",
+    "facet": "process",
+    "seg": [
+     87,
+     92
+    ],
+    "as": [
+     "外包"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "work-style",
+    "name": "工作方式",
+    "facet": "team",
+    "seg": [
+     100
+    ],
+    "as": [
+     "通宵"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

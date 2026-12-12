@@ -1,0 +1,774 @@
+{
+ "id": "scan-toho-m01-pamphlet-mewtwo-strikes-back",
+ "stem": "1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 62
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     55
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "妙蛙花",
+    "ndex": 3,
+    "seg": [
+     49
+    ],
+    "as": [
+     "妙蛙花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     55
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "杰尼龟",
+    "ndex": 7,
+    "seg": [
+     49,
+     55
+    ],
+    "as": [
+     "杰尼龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水箭龟",
+    "ndex": 9,
+    "seg": [
+     49
+    ],
+    "as": [
+     "水箭龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "阿柏怪",
+    "ndex": 24,
+    "seg": [
+     55
+    ],
+    "as": [
+     "阿柏怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     4,
+     12,
+     18,
+     19,
+     30,
+     44,
+     52,
+     58
+    ],
+    "as": [
+     "皮卡丘",
+     "Pikachu"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡拉卡拉",
+    "ndex": 104,
+    "seg": [
+     55
+    ],
+    "as": [
+     "卡拉卡拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "双弹瓦斯",
+    "ndex": 110,
+    "seg": [
+     55
+    ],
+    "as": [
+     "双弹瓦斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "超梦",
+    "ndex": 150,
+    "seg": [],
+    "as": [
+     "超梦"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "梦幻",
+    "ndex": 151,
+    "seg": [],
+    "as": [
+     "梦幻"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "波克比",
+    "ndex": 175,
+    "seg": [
+     32,
+     45,
+     46,
+     49,
+     55
+    ],
+    "as": [
+     "波克比"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛力露",
+    "ndex": 183,
+    "seg": [
+     46,
+     55
+    ],
+    "as": [
+     "玛力露"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "超梦的逆袭",
+    "slug": null,
+    "seg": [
+     36,
+     47
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "皮卡丘的暑假",
+    "slug": null,
+    "seg": [
+     12,
+     44,
+     46,
+     53
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 动画系列",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "speaker",
+    "seg": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "name": "松本梨香",
+    "slug": "matsumoto-rica",
+    "role": "speaker",
+    "seg": [
+     28
+    ]
+   },
+   {
+    "name": "市村正亲",
+    "slug": "ichimura-masachika",
+    "role": "speaker",
+    "seg": [
+     29
+    ]
+   },
+   {
+    "name": "大谷育江",
+    "slug": "otani-ikue",
+    "role": "speaker",
+    "seg": [
+     30
+    ]
+   },
+   {
+    "name": "林原惠美",
+    "slug": "hayashibara-megumi",
+    "role": "speaker",
+    "seg": [
+     31
+    ]
+   },
+   {
+    "name": "犬山犬子",
+    "slug": "inuyama-inuko",
+    "role": "speaker",
+    "seg": [
+     33
+    ]
+   },
+   {
+    "name": "饭冢雅弓",
+    "slug": "iizuka-mayumi",
+    "role": "speaker",
+    "seg": [
+     35
+    ]
+   },
+   {
+    "name": "小林幸子",
+    "slug": "kobayashi-sachiko",
+    "role": "speaker",
+    "seg": [
+     36
+    ]
+   },
+   {
+    "name": "三木真一郎",
+    "slug": "miki-shinichiro",
+    "role": "speaker",
+    "seg": [
+     38
+    ]
+   },
+   {
+    "name": "石冢运升",
+    "slug": "ishizuka-unsho",
+    "role": "speaker",
+    "seg": [
+     43
+    ]
+   },
+   {
+    "name": "田尻智",
+    "slug": "tajiri-satoshi",
+    "role": "mentioned",
+    "seg": [
+     8,
+     51,
+     57
+    ]
+   },
+   {
+    "name": "汤山邦彦",
+    "slug": "yuyama-kunihiko",
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "首藤刚志",
+    "slug": "shudo-takeshi",
+    "role": "mentioned",
+    "seg": [
+     51
+    ]
+   },
+   {
+    "name": "小田部羊一",
+    "slug": "kotabe-yoichi",
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "杉森建",
+    "slug": "sugimori-ken",
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "森本茂树",
+    "slug": "morimoto-shigeki",
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "藤原基史",
+    "slug": "fujiwara-motofumi",
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "西田敦子",
+    "slug": "nishida-atsuko",
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "一石小百合",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "增田顺一",
+    "slug": "masuda-junichi",
+    "role": "mentioned",
+    "seg": [
+     51
+    ]
+   },
+   {
+    "name": "田中宏和",
+    "slug": "tanaka-hirokazu",
+    "role": "mentioned",
+    "seg": [
+     26,
+     51,
+     52,
+     57,
+     58
+    ]
+   },
+   {
+    "name": "宫崎慎二",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     51
+    ]
+   },
+   {
+    "name": "园田英树",
+    "slug": "sonoda-hideki",
+    "role": "mentioned",
+    "seg": [
+     57
+    ]
+   },
+   {
+    "name": "户田昭吾",
+    "slug": "toda-shogo",
+    "role": "mentioned",
+    "seg": [
+     26,
+     52,
+     58
+    ]
+   },
+   {
+    "name": "久保雅一",
+    "slug": "kubo-masakazu",
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "川口孝司",
+    "slug": "kawaguchi-takashi",
+    "role": "mentioned",
+    "seg": [
+     51,
+     57
+    ]
+   },
+   {
+    "name": "山寺宏一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     39
+    ]
+   },
+   {
+    "name": "佐藤蓝子",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     37
+    ]
+   },
+   {
+    "name": "上田祐司",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     34
+    ]
+   },
+   {
+    "name": "兴梠里美",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     32
+    ]
+   },
+   {
+    "name": "白石文子",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     40
+    ]
+   },
+   {
+    "name": "西村千奈美",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     41
+    ]
+   },
+   {
+    "name": "雷蒙德·约翰逊",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     42
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     0,
+     5,
+     51,
+     53,
+     56,
+     57
+    ],
+    "as": [
+     "监修",
+     "版权"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     8
+    ],
+    "as": [
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     8
+    ],
+    "as": [
+     "周边商品"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     8,
+     31,
+     60,
+     61
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     8
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     8
+    ],
+    "as": [
+     "卡牌游戏"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "trade",
+    "name": "通信交换",
+    "facet": "system",
+    "seg": [
+     8
+    ],
+    "as": [
+     "通信交换"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     8
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     17
+    ],
+    "as": [
+     "为蓝本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     23
+    ],
+    "as": [
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     25,
+     50,
+     56
+    ],
+    "as": [
+     "主题曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     26,
+     52,
+     58
+    ],
+    "as": [
+     "编曲",
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     27,
+     28,
+     36,
+     37,
+     39,
+     48
+    ],
+    "as": [
+     "声优",
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     29
+    ],
+    "as": [
+     "音乐剧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     33,
+     37
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     46
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     51,
+     57
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     51,
+     57
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     57
+    ],
+    "as": [
+     "分镜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     59
+    ],
+    "as": [
+     "指导"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [],
+    "as": [
+     "第一世代"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

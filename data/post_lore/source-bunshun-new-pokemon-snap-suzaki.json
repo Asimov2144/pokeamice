@@ -1,0 +1,82 @@
+{
+ "id": "source-bunshun-new-pokemon-snap-suzaki",
+ "stem": "2021-05-05-source-bunshun-new-pokemon-snap-suzaki",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "article",
+ "body": {
+  "kind": "markdown",
+  "n": 7
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     4
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "New 宝可梦随乐拍",
+    "slug": "new-pokemon-snap",
+    "seg": [
+     2
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "须崎春树",
+    "slug": "xu-qi-chun-shu",
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     2
+    ],
+    "as": [
+     "オンライン"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     4
+    ],
+    "as": [
+     "生态"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

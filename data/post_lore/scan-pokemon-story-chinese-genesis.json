@@ -1,0 +1,1101 @@
+{
+ "id": "scan-pokemon-story-chinese-genesis",
+ "stem": "2000-12-10-scan-pokemon-story-chinese-genesis",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 250
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     227,
+     228,
+     230
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 蓝",
+    "slug": "blue-jp",
+    "seg": [
+     186,
+     227
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     182,
+     184
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "MOTHER",
+    "slug": null,
+    "seg": [
+     77,
+     102,
+     103,
+     104
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "MOTHER 2",
+    "slug": null,
+    "seg": [
+     77,
+     102,
+     103,
+     104
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "耀西的蛋",
+    "slug": null,
+    "seg": [
+     97,
+     99
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "幻法小魔星",
+    "slug": null,
+    "seg": [
+     99
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "脉冲超人",
+    "slug": null,
+    "seg": [
+     120
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "马力欧绘图方块",
+    "slug": null,
+    "seg": [
+     175
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "电视游戏大全～TV GAME",
+    "slug": null,
+    "seg": [
+     49
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "大金刚",
+    "slug": null,
+    "seg": [
+     35,
+     67
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "铁板阵",
+    "slug": null,
+    "seg": [
+     61
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "勇者斗恶龙",
+    "slug": null,
+    "seg": [
+     48,
+     163
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "最终幻想",
+    "slug": null,
+    "seg": [
+     163
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "川口孝司",
+    "slug": "kawaguchi-takashi",
+    "role": "speaker",
+    "seg": [
+     23,
+     142,
+     144,
+     148,
+     151,
+     158
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "speaker",
+    "seg": [
+     41,
+     44,
+     46,
+     54,
+     103,
+     105
+    ]
+   },
+   {
+    "name": "田尻智",
+    "slug": "tajiri-satoshi",
+    "role": "speaker",
+    "seg": [
+     78,
+     99,
+     116,
+     123,
+     125,
+     131
+    ]
+   },
+   {
+    "name": "杉森建",
+    "slug": "sugimori-ken",
+    "role": "speaker",
+    "seg": [
+     118
+    ]
+   },
+   {
+    "name": "森本茂树",
+    "slug": "morimoto-shigeki",
+    "role": "speaker",
+    "seg": [
+     120
+    ]
+   },
+   {
+    "name": "久保雅一",
+    "slug": "kubo-masakazu",
+    "role": "speaker",
+    "seg": [
+     249
+    ]
+   },
+   {
+    "name": "畠山宪司",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "山内溥",
+    "slug": "yamauchi-hiroshi",
+    "role": "mentioned",
+    "seg": [
+     8,
+     24,
+     26,
+     27,
+     67,
+     75
+    ],
+    "kind": "staff"
+   },
+   {
+    "name": "糸井重里",
+    "slug": "itoi-shigesato",
+    "role": "mentioned",
+    "seg": [
+     32,
+     43,
+     44,
+     48,
+     63,
+     70
+    ]
+   },
+   {
+    "name": "宫本茂",
+    "slug": "miyamoto-shigeru",
+    "role": "mentioned",
+    "seg": [
+     67,
+     111
+    ]
+   },
+   {
+    "name": "横井军平",
+    "slug": "yokoi-gunpei",
+    "role": "mentioned",
+    "seg": [
+     67
+    ]
+   },
+   {
+    "name": "增田顺一",
+    "slug": "masuda-junichi",
+    "role": "mentioned",
+    "seg": [
+     121
+    ]
+   },
+   {
+    "name": "伊藤阿修罗红丸",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     115
+    ]
+   },
+   {
+    "name": "椙山浩一",
+    "slug": "sugiyama-koichi",
+    "role": "mentioned",
+    "seg": [
+     44,
+     48
+    ],
+    "kind": "figure"
+   },
+   {
+    "name": "稻垣足穗",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     50
+    ]
+   },
+   {
+    "name": "浅田彰",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     43
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "handheld",
+    "name": "掌机这件事",
+    "facet": "tech",
+    "seg": [
+     3,
+     240,
+     242
+    ],
+    "as": [
+     "掌机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     3,
+     23,
+     78,
+     212
+    ],
+    "as": [
+     "企划书",
+     "提案"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "cable-link",
+    "name": "通信线缆",
+    "facet": "tech",
+    "seg": [
+     4,
+     5,
+     8,
+     23,
+     26,
+     27
+    ],
+    "as": [
+     "通信功能",
+     "通信线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     4,
+     68,
+     199,
+     208
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     8,
+     82
+    ],
+    "as": [
+     "沿用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     9,
+     67,
+     122,
+     180,
+     205
+    ],
+    "as": [
+     "风靡",
+     "热潮",
+     "批评"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     12,
+     17,
+     18,
+     19
+    ],
+    "as": [
+     "昆虫",
+     "大自然"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     22,
+     32,
+     36,
+     37,
+     136,
+     137
+    ],
+    "as": [
+     "宣传",
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     23
+    ],
+    "as": [
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     23,
+     86,
+     89
+    ],
+    "as": [
+     "道具",
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     23,
+     215,
+     222,
+     237
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     36
+    ],
+    "as": [
+     "面试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     37
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     37
+    ],
+    "as": [
+     "新人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     45
+    ],
+    "as": [
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     48
+    ],
+    "as": [
+     "配乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     48,
+     76,
+     96
+    ],
+    "as": [
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     48,
+     213
+    ],
+    "as": [
+     "协作",
+     "分工"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     53,
+     226
+    ],
+    "as": [
+     "试玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     59,
+     174
+    ],
+    "as": [
+     "联网"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     59,
+     201
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     62,
+     115
+    ],
+    "as": [
+     "同人志"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     67
+    ],
+    "as": [
+     "一目了然"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     67,
+     74
+    ],
+    "as": [
+     "社内",
+     "办公室"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "education",
+    "name": "教育与育儿",
+    "facet": "audience",
+    "seg": [
+     69,
+     244
+    ],
+    "as": [
+     "教育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     69,
+     158
+    ],
+    "as": [
+     "培养"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     69,
+     114,
+     153,
+     175,
+     211
+    ],
+    "as": [
+     "打磨",
+     "完成度",
+     "品质"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     70,
+     226,
+     229
+    ],
+    "as": [
+     "携手",
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     71,
+     132
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     76,
+     125
+    ],
+    "as": [
+     "编剧",
+     "脚本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     77
+    ],
+    "as": [
+     "续作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     82
+    ],
+    "as": [
+     "怀旧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     89,
+     207,
+     213,
+     230,
+     237,
+     238
+    ],
+    "as": [
+     "小孩子",
+     "孩子们",
+     "小学生"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     96
+    ],
+    "as": [
+     "美术设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-cycle",
+    "name": "开发周期",
+    "facet": "process",
+    "seg": [
+     96
+    ],
+    "as": [
+     "工期"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "team-size",
+    "name": "团队规模",
+    "facet": "process",
+    "seg": [
+     96
+    ],
+    "as": [
+     "团队规模"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     110
+    ],
+    "as": [
+     "核心主题"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "trade",
+    "name": "通信交换",
+    "facet": "system",
+    "seg": [
+     110
+    ],
+    "as": [
+     "进行交换"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     115,
+     197
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "debugging",
+    "name": "调试与除错",
+    "facet": "tech",
+    "seg": [
+     127,
+     141
+    ],
+    "as": [
+     "漏洞",
+     "除错"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     138,
+     213,
+     242
+    ],
+    "as": [
+     "交流",
+     "面对面"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sales",
+    "name": "销量",
+    "facet": "business",
+    "seg": [
+     140,
+     141,
+     142,
+     151,
+     152,
+     153
+    ],
+    "as": [
+     "出货",
+     "销量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "work-style",
+    "name": "工作方式",
+    "facet": "team",
+    "seg": [
+     163
+    ],
+    "as": [
+     "加班"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     171,
+     186
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     180
+    ],
+    "as": [
+     "机能"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     182,
+     183,
+     184,
+     185,
+     186,
+     188
+    ],
+    "as": [
+     "集换式卡牌",
+     "卡牌游戏",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     185,
+     224
+    ],
+    "as": [
+     "授权"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     199,
+     244
+    ],
+    "as": [
+     "回合"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "life-and-death",
+    "name": "生死的表述",
+    "facet": "design",
+    "seg": [
+     200,
+     201
+    ],
+    "as": [
+     "昏厥"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     200,
+     204
+    ],
+    "as": [
+     "随机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "port",
+    "name": "移植",
+    "facet": "process",
+    "seg": [
+     201
+    ],
+    "as": [
+     "移植"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     207,
+     208
+    ],
+    "as": [
+     "集齐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     208
+    ],
+    "as": [
+     "属性相克"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     230,
+     239
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     240,
+     242,
+     243
+    ],
+    "as": [
+     "家长"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-freedom",
+    "name": "玩家的自由",
+    "facet": "design",
+    "seg": [
+     241
+    ],
+    "as": [
+     "自由地"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     243
+    ],
+    "as": [
+     "通关"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

@@ -1,0 +1,649 @@
+{
+ "id": "scan-card-trainers-deck-card-e-anatomy",
+ "stem": "2002-09-05-scan-card-trainers-deck-card-e-anatomy",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 115
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "大针蜂",
+    "ndex": 15,
+    "seg": [
+     86
+    ],
+    "as": [
+     "大针蜂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "尼多后",
+    "ndex": 31,
+    "seg": [
+     88
+    ],
+    "as": [
+     "尼多后"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "风速狗",
+    "ndex": 59,
+    "seg": [
+     35,
+     90
+    ],
+    "as": [
+     "风速狗"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呆壳兽",
+    "ndex": 80,
+    "seg": [
+     113
+    ],
+    "as": [
+     "呆壳兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "催眠貘",
+    "ndex": 96,
+    "seg": [
+     28,
+     31
+    ],
+    "as": [
+     "催眠貘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "椰蛋树",
+    "ndex": 103,
+    "seg": [
+     112
+    ],
+    "as": [
+     "椰蛋树"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "金鱼王",
+    "ndex": 119,
+    "seg": [
+     30
+    ],
+    "as": [
+     "金鱼王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "魔墙人偶",
+    "ndex": 122,
+    "seg": [
+     36
+    ],
+    "as": [
+     "魔墙人偶"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "暴鲤龙",
+    "ndex": 130,
+    "seg": [
+     87
+    ],
+    "as": [
+     "暴鲤龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "闪电鸟",
+    "ndex": 145,
+    "seg": [
+     45
+    ],
+    "as": [
+     "闪电鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大尾立",
+    "ndex": 162,
+    "seg": [
+     70
+    ],
+    "as": [
+     "大尾立"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "天然鸟",
+    "ndex": 178,
+    "seg": [
+     103
+    ],
+    "as": [
+     "天然鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美丽花",
+    "ndex": 182,
+    "seg": [
+     69
+    ],
+    "as": [
+     "美丽花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "毽子花",
+    "ndex": 188,
+    "seg": [
+     52
+    ],
+    "as": [
+     "毽子花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "太阳伊布",
+    "ndex": 196,
+    "seg": [
+     114
+    ],
+    "as": [
+     "太阳伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "月亮伊布",
+    "ndex": 197,
+    "seg": [
+     43
+    ],
+    "as": [
+     "月亮伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨钳螳螂",
+    "ndex": 212,
+    "seg": [
+     72
+    ],
+    "as": [
+     "巨钳螳螂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "熔岩蜗牛",
+    "ndex": 219,
+    "seg": [
+     21,
+     89
+    ],
+    "as": [
+     "熔岩蜗牛"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "章鱼桶",
+    "ndex": 224,
+    "seg": [
+     73
+    ],
+    "as": [
+     "章鱼桶"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "戴鲁比",
+    "ndex": 228,
+    "seg": [
+     52
+    ],
+    "as": [
+     "戴鲁比"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "黑鲁加",
+    "ndex": 229,
+    "seg": [
+     102
+    ],
+    "as": [
+     "黑鲁加"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "刺龙王",
+    "ndex": 230,
+    "seg": [
+     114
+    ],
+    "as": [
+     "刺龙王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "无畏小子",
+    "ndex": 236,
+    "seg": [
+     44
+    ],
+    "as": [
+     "无畏小子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洛奇亚",
+    "ndex": 249,
+    "seg": [
+     62
+    ],
+    "as": [
+     "洛奇亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "时拉比",
+    "ndex": 251,
+    "seg": [
+     106
+    ],
+    "as": [
+     "时拉比"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦卡牌e",
+    "slug": null,
+    "seg": [
+     2,
+     16,
+     28,
+     42,
+     53,
+     82
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon Card Trainers",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "赤羽卓美",
+    "slug": "chi-yu-zhuo-mei",
+    "role": "speaker",
+    "seg": [
+     10,
+     12,
+     14,
+     17,
+     19,
+     21
+    ]
+   },
+   {
+    "name": "元宫秀介",
+    "slug": "motomiya-shusuke",
+    "role": "speaker",
+    "seg": [
+     54,
+     83
+    ]
+   },
+   {
+    "name": "原田绿",
+    "slug": "harada-midori",
+    "role": "mentioned",
+    "seg": [
+     83
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "宝可梦公园",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     40
+    ],
+    "via": "extra",
+    "what": "期间限定的主题乐园"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     2,
+     10,
+     12,
+     16,
+     22,
+     24
+    ],
+    "as": [
+     "宝可梦卡牌",
+     "集换式卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     2
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     5
+    ],
+    "as": [
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     5,
+     27,
+     28,
+     42,
+     65,
+     83
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     10
+    ],
+    "as": [
+     "小学生"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     12
+    ],
+    "as": [
+     "老玩家"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     17,
+     49,
+     77,
+     101
+    ],
+    "as": [
+     "道具",
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     19,
+     75,
+     79,
+     81
+    ],
+    "as": [
+     "集齐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     21,
+     43
+    ],
+    "as": [
+     "水属性",
+     "恶属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     24
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     30,
+     58,
+     62,
+     65,
+     69,
+     70
+    ],
+    "as": [
+     "回合"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     40,
+     114
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     51
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     51,
+     52
+    ],
+    "as": [
+     "关卡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     54
+    ],
+    "as": [
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     63
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "life-and-death",
+    "name": "生死的表述",
+    "facet": "design",
+    "seg": [
+     76
+    ],
+    "as": [
+     "昏厥"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     81
+    ],
+    "as": [
+     "试玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     108
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     114
+    ],
+    "as": [
+     "续作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [],
+    "as": [
+     "第二世代"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

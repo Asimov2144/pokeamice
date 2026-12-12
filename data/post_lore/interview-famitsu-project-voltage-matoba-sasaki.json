@@ -1,0 +1,626 @@
+{
+ "id": "interview-famitsu-project-voltage-matoba-sasaki",
+ "stem": "2023-12-26-interview-famitsu-project-voltage-matoba-sasaki",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 114
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     1,
+     39,
+     79
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "阿罗拉六尾",
+    "ndex": 37,
+    "seg": [
+     12,
+     13
+    ],
+    "as": [
+     "阿罗拉六尾"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大葱鸭",
+    "ndex": 83,
+    "seg": [
+     1,
+     35,
+     36,
+     38
+    ],
+    "as": [
+     "大葱鸭"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "迷唇姐",
+    "ndex": 124,
+    "seg": [
+     99
+    ],
+    "as": [
+     "迷唇姐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洛托姆",
+    "ndex": 479,
+    "seg": [
+     58,
+     60
+    ],
+    "as": [
+     "洛托姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "阿尔宙斯",
+    "ndex": 493,
+    "seg": [
+     68
+    ],
+    "as": [
+     "阿尔宙斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美洛耶塔",
+    "ndex": 648,
+    "seg": [
+     49,
+     50
+    ],
+    "as": [
+     "美洛耶塔"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "西狮海壬",
+    "ndex": 730,
+    "seg": [
+     58
+    ],
+    "as": [
+     "西狮海壬"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "葱游兵",
+    "ndex": 865,
+    "seg": [
+     60
+    ],
+    "as": [
+     "葱游兵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "密勒顿",
+    "ndex": 1008,
+    "seg": [
+     60
+    ],
+    "as": [
+     "密勒顿"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 feat. 初音未来 Project VOLTAGE 18 Types/Songs",
+    "slug": null,
+    "seg": [
+     0,
+     3,
+     7,
+     37
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     72
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [
+     68,
+     69
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦传说 阿尔宙斯",
+    "slug": "legends-arceus",
+    "seg": [
+     68
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 朱·紫",
+    "slug": "scarlet-violet",
+    "seg": [
+     68,
+     72
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "的场昴树",
+    "slug": "de-chang-ang-shu",
+    "role": "speaker",
+    "seg": [
+     12,
+     20,
+     21,
+     23,
+     25,
+     29
+    ]
+   },
+   {
+    "name": "佐佐木涉",
+    "slug": "sasaki-wataru",
+    "role": "speaker",
+    "seg": [
+     15,
+     16,
+     18,
+     27,
+     31,
+     38
+    ]
+   },
+   {
+    "name": "KEI",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     1,
+     37,
+     39
+    ]
+   },
+   {
+    "name": "DECO*27",
+    "slug": "deco-27",
+    "role": "mentioned",
+    "seg": [
+     87,
+     88,
+     90
+    ]
+   },
+   {
+    "name": "匹诺曹P",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     80
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     0,
+     1,
+     11,
+     12,
+     13,
+     17
+    ],
+    "as": [
+     "携手",
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     1,
+     2,
+     28,
+     29,
+     30,
+     35
+    ],
+    "as": [
+     "插画",
+     "主视觉"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     2,
+     12,
+     29,
+     67,
+     68,
+     74
+    ],
+    "as": [
+     "BGM",
+     "配乐",
+     "主题曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     2,
+     39,
+     45
+    ],
+    "as": [
+     "角色设计",
+     "角色设定"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     2,
+     12,
+     29,
+     67,
+     68,
+     74
+    ],
+    "as": [
+     "音效"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     11,
+     27,
+     54,
+     84
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     12,
+     43
+    ],
+    "as": [
+     "企划案",
+     "企划时"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     12
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     15
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     15
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     19
+    ],
+    "as": [
+     "门槛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     21
+    ],
+    "as": [
+     "联网"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     36
+    ],
+    "as": [
+     "沿用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     38
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     44,
+     64
+    ],
+    "as": [
+     "同人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     45
+    ],
+    "as": [
+     "各自负责"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     46,
+     83
+    ],
+    "as": [
+     "品质",
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     47,
+     84,
+     111
+    ],
+    "as": [
+     "想传达",
+     "大主题",
+     "想表达"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     47,
+     49,
+     50
+    ],
+    "as": [
+     "超能力属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     48
+    ],
+    "as": [
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sound-hardware",
+    "name": "音源与机能",
+    "facet": "audio",
+    "seg": [
+     50
+    ],
+    "as": [
+     "和音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     58,
+     102
+    ],
+    "as": [
+     "集齐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     64
+    ],
+    "as": [
+     "家庭"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "cry-design",
+    "name": "叫声",
+    "facet": "design",
+    "seg": [
+     74
+    ],
+    "as": [
+     "叫声"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     74
+    ],
+    "as": [
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     84
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "distribution-gift",
+    "name": "配信与赠送",
+    "facet": "system",
+    "seg": [
+     87
+    ],
+    "as": [
+     "分发"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "work-style",
+    "name": "工作方式",
+    "facet": "team",
+    "seg": [
+     111
+    ],
+    "as": [
+     "工作方式"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

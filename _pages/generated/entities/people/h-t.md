@@ -1,5 +1,5 @@
 ---
-title: "H.T. - 人物"
+title: "H.T.（系统程序员对谈） - 人物"
 permalink: "/entities/people/h-t/"
 layout: "single"
 search: false
@@ -8,8 +8,8 @@ search: false
 <section class="resource-network-page">
   <div class="resource-network-hero">
     <p>人物</p>
-    <h2>H.T.</h2>
-    <span>4 篇文章 · 0 条评注 · 2024 / 2020 / 2019 / 2015</span>
+    <h2>H.T.（系统程序员对谈）</h2>
+    <span>1 篇文章 · 0 条评注 · 2024</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/people/">返回人物索引</a>
@@ -21,24 +21,6 @@ search: false
     <article class="resource-network-card">
   <p>2024 · interview_translation · システムプログラマ対談｜採用情報</p>
   <h3><a href="/interviews/interview-gamefreak-crosstalk-system-programmer/">GAME FREAK 官方对谈 系统程序员篇：乐于拥抱持续变化的人，将塑造10年后的 GAME FREAK</a></h3>
-  <span></span>
-</article>
-
-<article class="resource-network-card">
-  <p>2020 · interview_translation · 「組織の効率」強化へ。開発環境をフルクラウド化したい。｜プログラマ社員紹介 H.T.</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-programmer-ht/">GAME FREAK 官方云端架构工程师特写 H.T.：全面强化组织效能——推动开发环境向全云端架构演进</a></h3>
-  <span></span>
-</article>
-
-<article class="resource-network-card">
-  <p>2019 · interview_translation · ギアプロジェクトなら、自分のアイディアをゲームにできる。だから、面白い。｜デザイナー社員紹介 H.T.</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designer-ht/">GAME FREAK 官方原创IP艺术总监特写 H.T.：在Gear Project中让原创构想破土成蝶</a></h3>
-  <span></span>
-</article>
-
-<article class="resource-network-card">
-  <p>2015 · interview_translation · 私がゲームフリークに入った理由 プランナー編</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-planners/">GAME FREAK 官方专访：我加入游戏狂想的理由（策划篇：H.T. × R.M.）</a></h3>
   <span></span>
 </article>
 

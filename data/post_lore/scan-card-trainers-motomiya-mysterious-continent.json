@@ -1,0 +1,746 @@
+{
+ "id": "scan-card-trainers-motomiya-mysterious-continent",
+ "stem": "2002-09-05-scan-card-trainers-motomiya-mysterious-continent",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 151
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "大针蜂",
+    "ndex": 15,
+    "seg": [
+     129
+    ],
+    "as": [
+     "大针蜂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "尼多后",
+    "ndex": 31,
+    "seg": [
+     131
+    ],
+    "as": [
+     "尼多后"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "尼多王",
+    "ndex": 34,
+    "seg": [
+     121
+    ],
+    "as": [
+     "尼多王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "哥达鸭",
+    "ndex": 55,
+    "seg": [
+     112
+    ],
+    "as": [
+     "哥达鸭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡蒂狗",
+    "ndex": 58,
+    "seg": [
+     111
+    ],
+    "as": [
+     "卡蒂狗"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "风速狗",
+    "ndex": 59,
+    "seg": [
+     66,
+     133
+    ],
+    "as": [
+     "风速狗"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "喇叭芽",
+    "ndex": 69,
+    "seg": [
+     119
+    ],
+    "as": [
+     "喇叭芽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "嘟嘟利",
+    "ndex": 85,
+    "seg": [
+     118
+    ],
+    "as": [
+     "嘟嘟利"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "催眠貘",
+    "ndex": 96,
+    "seg": [
+     60,
+     63
+    ],
+    "as": [
+     "催眠貘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "引梦貘人",
+    "ndex": 97,
+    "seg": [
+     115
+    ],
+    "as": [
+     "引梦貘人"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "霹雳电球",
+    "ndex": 100,
+    "seg": [
+     114
+    ],
+    "as": [
+     "霹雳电球"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "椰蛋树",
+    "ndex": 103,
+    "seg": [
+     118
+    ],
+    "as": [
+     "椰蛋树"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "金鱼王",
+    "ndex": 119,
+    "seg": [
+     62,
+     112
+    ],
+    "as": [
+     "金鱼王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "魔墙人偶",
+    "ndex": 122,
+    "seg": [
+     67
+    ],
+    "as": [
+     "魔墙人偶"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "暴鲤龙",
+    "ndex": 130,
+    "seg": [
+     130
+    ],
+    "as": [
+     "暴鲤龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "闪电鸟",
+    "ndex": 145,
+    "seg": [
+     114
+    ],
+    "as": [
+     "闪电鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大尾立",
+    "ndex": 162,
+    "seg": [
+     89
+    ],
+    "as": [
+     "大尾立"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "灯笼鱼",
+    "ndex": 170,
+    "seg": [
+     85
+    ],
+    "as": [
+     "灯笼鱼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "天然鸟",
+    "ndex": 178,
+    "seg": [
+     146
+    ],
+    "as": [
+     "天然鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美丽花",
+    "ndex": 182,
+    "seg": [
+     88
+    ],
+    "as": [
+     "美丽花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛力露丽",
+    "ndex": 184,
+    "seg": [
+     113
+    ],
+    "as": [
+     "玛力露丽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "树才怪",
+    "ndex": 185,
+    "seg": [
+     119
+    ],
+    "as": [
+     "树才怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "长尾怪手",
+    "ndex": 190,
+    "seg": [
+     119
+    ],
+    "as": [
+     "长尾怪手"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "月亮伊布",
+    "ndex": 197,
+    "seg": [
+     111
+    ],
+    "as": [
+     "月亮伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨钳螳螂",
+    "ndex": 212,
+    "seg": [
+     90
+    ],
+    "as": [
+     "巨钳螳螂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "熔岩蜗牛",
+    "ndex": 219,
+    "seg": [
+     31,
+     132
+    ],
+    "as": [
+     "熔岩蜗牛"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "章鱼桶",
+    "ndex": 224,
+    "seg": [
+     91
+    ],
+    "as": [
+     "章鱼桶"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "黑鲁加",
+    "ndex": 229,
+    "seg": [
+     145
+    ],
+    "as": [
+     "黑鲁加"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "刺龙王",
+    "ndex": 230,
+    "seg": [
+     121
+    ],
+    "as": [
+     "刺龙王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "迷唇娃",
+    "ndex": 238,
+    "seg": [
+     111
+    ],
+    "as": [
+     "迷唇娃"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "电击怪",
+    "ndex": 239,
+    "seg": [
+     114
+    ],
+    "as": [
+     "电击怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洛奇亚",
+    "ndex": 249,
+    "seg": [
+     80,
+     121
+    ],
+    "as": [
+     "洛奇亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "时拉比",
+    "ndex": 251,
+    "seg": [
+     149,
+     150
+    ],
+    "as": [
+     "时拉比"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小果然",
+    "ndex": 360,
+    "seg": [
+     55
+    ],
+    "as": [
+     "小果然"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝亚斯",
+    "ndex": 380,
+    "seg": [
+     55
+    ],
+    "as": [
+     "拉帝亚斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝欧斯",
+    "ndex": 381,
+    "seg": [
+     55
+    ],
+    "as": [
+     "拉帝欧斯"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦卡牌e",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "元宫秀介",
+    "slug": "motomiya-shusuke",
+    "role": "speaker",
+    "seg": [
+     19,
+     21,
+     23,
+     26,
+     28,
+     30
+    ]
+   },
+   {
+    "name": "赤羽卓美",
+    "slug": "chi-yu-zhuo-mei",
+    "role": "speaker",
+    "seg": [
+     20,
+     22,
+     24,
+     27,
+     29,
+     31
+    ]
+   },
+   {
+    "name": "原田绿",
+    "slug": "harada-midori",
+    "role": "mentioned",
+    "seg": [
+     6,
+     72,
+     93,
+     123
+    ]
+   },
+   {
+    "name": "杉森建",
+    "slug": "sugimori-ken",
+    "role": "mentioned",
+    "seg": [
+     72
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "宝可梦公园",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     69
+    ],
+    "via": "extra",
+    "what": "期间限定的主题乐园"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     5,
+     9,
+     15,
+     20,
+     22
+    ],
+    "as": [
+     "宝可梦卡牌",
+     "集换式卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     2
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "competitive",
+    "name": "竞技与官方大赛",
+    "facet": "system",
+    "seg": [
+     3,
+     22
+    ],
+    "as": [
+     "官方大赛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     5
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     6,
+     11,
+     12,
+     14,
+     59,
+     60
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     12
+    ],
+    "as": [
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     20
+    ],
+    "as": [
+     "小学生"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     27,
+     103,
+     144
+    ],
+    "as": [
+     "道具",
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     29
+    ],
+    "as": [
+     "集齐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     31
+    ],
+    "as": [
+     "水属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     34
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mystery",
+    "name": "神秘感",
+    "facet": "design",
+    "seg": [
+     49,
+     122,
+     125,
+     126
+    ],
+    "as": [
+     "神秘感",
+     "神秘的"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     55
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     62,
+     76,
+     80,
+     84,
+     88,
+     89
+    ],
+    "as": [
+     "回合",
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     81,
+     117
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     98,
+     99,
+     103
+    ],
+    "as": [
+     "洞窟"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     125
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [],
+    "as": [
+     "世界观"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

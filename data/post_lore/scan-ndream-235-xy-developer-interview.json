@@ -1,0 +1,769 @@
+{
+ "id": "scan-ndream-235-xy-developer-interview",
+ "stem": "2013-09-21-scan-ndream-235-xy-developer-interview",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "scan",
+ "body": {
+  "kind": "segments",
+  "n": 247
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     43,
+     52,
+     79,
+     235,
+     238
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     18,
+     31
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小拳石",
+    "ndex": 74,
+    "seg": [
+     156
+    ],
+    "as": [
+     "小拳石"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "海星星",
+    "ndex": 120,
+    "seg": [
+     180
+    ],
+    "as": [
+     "海星星"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蚊香蛙皇",
+    "ndex": 186,
+    "seg": [
+     210
+    ],
+    "as": [
+     "蚊香蛙皇"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "刺龙王",
+    "ndex": 230,
+    "seg": [
+     210
+    ],
+    "as": [
+     "刺龙王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火稚鸡",
+    "ndex": 255,
+    "seg": [
+     87,
+     88
+    ],
+    "as": [
+     "火稚鸡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火焰鸡",
+    "ndex": 257,
+    "seg": [
+     82,
+     83,
+     84,
+     86,
+     87,
+     96
+    ],
+    "as": [
+     "火焰鸡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "吼鲸王",
+    "ndex": 321,
+    "seg": [
+     27
+    ],
+    "as": [
+     "吼鲸王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙漠蜻蜓",
+    "ndex": 330,
+    "seg": [
+     198
+    ],
+    "as": [
+     "沙漠蜻蜓"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨金怪",
+    "ndex": 376,
+    "seg": [
+     121
+    ],
+    "as": [
+     "巨金怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "烈咬陆鲨",
+    "ndex": 445,
+    "seg": [
+     43
+    ],
+    "as": [
+     "烈咬陆鲨"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "路卡利欧",
+    "ndex": 448,
+    "seg": [
+     45
+    ],
+    "as": [
+     "路卡利欧"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "象牙猪",
+    "ndex": 473,
+    "seg": [
+     171,
+     173
+    ],
+    "as": [
+     "象牙猪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "克雷色利亚",
+    "ndex": 488,
+    "seg": [
+     208
+    ],
+    "as": [
+     "克雷色利亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "风妖精",
+    "ndex": 547,
+    "seg": [
+     223
+    ],
+    "as": [
+     "风妖精"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "代拉基翁",
+    "ndex": 639,
+    "seg": [
+     223
+    ],
+    "as": [
+     "代拉基翁"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "龙卷云",
+    "ndex": 641,
+    "seg": [
+     210
+    ],
+    "as": [
+     "龙卷云"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷电云",
+    "ndex": 642,
+    "seg": [
+     173,
+     208,
+     210
+    ],
+    "as": [
+     "雷电云"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "土地云",
+    "ndex": 645,
+    "seg": [
+     210
+    ],
+    "as": [
+     "土地云"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "仙子伊布",
+    "ndex": 700,
+    "seg": [
+     15,
+     111,
+     112
+    ],
+    "as": [
+     "仙子伊布"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 X·Y",
+    "slug": "x-y",
+    "seg": [
+     0,
+     2,
+     5,
+     9,
+     11,
+     28
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "增田顺一",
+    "slug": "masuda-junichi",
+    "role": "speaker",
+    "seg": [
+     10,
+     12,
+     14,
+     26,
+     28,
+     30
+    ]
+   },
+   {
+    "name": "森本茂树",
+    "slug": "morimoto-shigeki",
+    "role": "speaker",
+    "seg": [
+     44,
+     48,
+     49,
+     50,
+     53,
+     55
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     1,
+     34,
+     35,
+     39,
+     40,
+     42
+    ],
+    "as": [
+     "超级进化"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     4,
+     9,
+     25,
+     26,
+     27,
+     170
+    ],
+    "as": [
+     "宝可梦对战",
+     "打对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     7
+    ],
+    "as": [
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     11
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     12,
+     13,
+     14,
+     21
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "competitive",
+    "name": "竞技与官方大赛",
+    "facet": "system",
+    "seg": [
+     12,
+     14,
+     63,
+     169,
+     176,
+     186
+    ],
+    "as": [
+     "世界锦标赛",
+     "对战大会",
+     "世界大赛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     12
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "new-hardware",
+    "name": "新硬件",
+    "facet": "tech",
+    "seg": [
+     12
+    ],
+    "as": [
+     "硬件性能"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "pixel-art",
+    "name": "像素画",
+    "facet": "tech",
+    "seg": [
+     14
+    ],
+    "as": [
+     "点阵图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     20,
+     131,
+     132,
+     133,
+     147,
+     158
+    ],
+    "as": [
+     "升级",
+     "经验值",
+     "等级"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     26
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     28
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     29
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     30
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     38
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     40,
+     49,
+     53,
+     138
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     48,
+     53,
+     121,
+     173
+    ],
+    "as": [
+     "强度",
+     "平衡调整",
+     "整体平衡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     60
+    ],
+    "as": [
+     "亲子"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     63,
+     69,
+     78,
+     109
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     87
+    ],
+    "as": [
+     "联网"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     99,
+     100,
+     102,
+     103,
+     104,
+     105
+    ],
+    "as": [
+     "龙属性",
+     "钢属性",
+     "恶属性",
+     "草属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     123,
+     124,
+     129,
+     140,
+     146
+    ],
+    "as": [
+     "培养"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     125,
+     128,
+     174
+    ],
+    "as": [
+     "门槛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     127
+    ],
+    "as": [
+     "轻度玩家"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     133
+    ],
+    "as": [
+     "收集宝可梦"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     133,
+     136,
+     141,
+     143,
+     144,
+     242
+    ],
+    "as": [
+     "培育宝可梦",
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     141
+    ],
+    "as": [
+     "继承"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     176
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "overseas",
+    "name": "海外发行",
+    "facet": "business",
+    "seg": [
+     180,
+     230
+    ],
+    "as": [
+     "海外版",
+     "全球同步发售"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     187
+    ],
+    "as": [
+     "卡牌游戏"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     205,
+     224,
+     225,
+     242,
+     244,
+     245
+    ],
+    "as": [
+     "人对战",
+     "三打对战",
+     "通信对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     233
+    ],
+    "as": [
+     "随机"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

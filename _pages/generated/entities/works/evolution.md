@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦 剧场版 超梦的逆袭 EVOLUTION</h2>
-    <span>1 篇文章 · 0 条评注 · 2019</span>
+    <span>2 篇文章 · 0 条评注 · 2019</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -21,6 +21,12 @@ search: false
     <article class="resource-network-card">
   <p>2019 · interview_translation · 【CG初心者向け】映画『ミュウツーの逆襲 EVOLUTION』3DCG大解剖！</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-cgworld-mewtwo-evolution-3dcg-olm/">CGWORLD.jp 2019：OLM Digital谈《超梦的逆袭 EVOLUTION》3DCG制作</a></h3>
+  <span></span>
+</article>
+
+<article class="resource-network-card">
+  <p>2019 · interview_translation · ロケット団声優、21年間マンネリなし　「3人で一人前」悪役意識せず互いにフォロー</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-oricon-2019-team-rocket-21st-anniversary/">ORICON NEWS 2019：火箭队声优21年毫无倦怠专访——林原惠美、三木真一郎、犬山犬子谈“三人齐心”与不作反派想的默契</a></h3>
   <span></span>
 </article>
 

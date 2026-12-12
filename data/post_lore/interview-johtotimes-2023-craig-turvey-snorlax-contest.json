@@ -1,0 +1,198 @@
+{
+ "id": "interview-johtotimes-2023-craig-turvey-snorlax-contest",
+ "stem": "2023-11-16-interview-johtotimes-2023-craig-turvey-snorlax-contest",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 44
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "卡比兽",
+    "ndex": 143,
+    "seg": [
+     0,
+     7,
+     8,
+     10,
+     11,
+     12
+    ],
+    "as": [
+     "卡比兽"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "Craig Turvey",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2,
+     4,
+     6,
+     9,
+     11,
+     13
+    ]
+   },
+   {
+    "name": "SailorClef",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     36
+    ]
+   },
+   {
+    "name": "Khym Villacrusis",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     37,
+     42
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     0,
+     23,
+     25,
+     28,
+     32,
+     39
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     0,
+     35
+    ],
+    "as": [
+     "随机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     5,
+     28,
+     37,
+     38
+    ],
+    "as": [
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     17,
+     25,
+     32,
+     34,
+     36,
+     39
+    ],
+    "as": [
+     "铅笔",
+     "手绘",
+     "原画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     32
+    ],
+    "as": [
+     "办公室"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "schedule",
+    "name": "日程与期限",
+    "facet": "process",
+    "seg": [
+     36
+    ],
+    "as": [
+     "截止"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     37
+    ],
+    "as": [
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     38,
+     41
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

@@ -1,5 +1,5 @@
 ---
-title: "ねこかすQD - 人物"
+title: "猫卡斯QD - 人物"
 permalink: "/entities/people/qd/"
 layout: "single"
 search: false
@@ -8,7 +8,7 @@ search: false
 <section class="resource-network-page">
   <div class="resource-network-hero">
     <p>人物</p>
-    <h2>ねこかすQD</h2>
+    <h2>猫卡斯QD</h2>
     <span>1 篇文章 · 0 条评注 · 2007</span>
   </div>
   <div class="resource-network-jump">

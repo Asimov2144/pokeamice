@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦全国图鉴专业版</h2>
-    <span>2 篇文章 · 0 条评注 · 2012</span>
+    <span>3 篇文章 · 0 条评注 · 2026 / 2012</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -19,9 +19,15 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
+  <p>2026 · interview_translation · 【ポケモン30周年記念コラム】ポケモンと歩いた30年を振り返る（2012年-2013年）。『ブラック2・ホワイト2』とケルディオ、メロエッタ、ゲノセクト。そして、フェアリータイプとメガシンカ『X・Y』</p>
+  <h3><a href="/翻译/interview-dengeki-30th-ep14-2012-2013-b2w2-xy/">与宝可梦同行的30年 第14回 【2012～2013年】《黑2·白2》与凯路迪欧、美洛耶塔、盖诺赛克特，以及妖精属性与超级进化《X·Y》</a></h3>
+  <span></span>
+</article>
+
+<article class="resource-network-card">
   <p>2012 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 発売！</p>
   <h3><a href="/gamefreak-staff/entry-243/">【工作日志】2012年宝可梦新作发售现场</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 继新年那篇之后，又一次姗姗来迟…… 就在2012年6月23日（星期六）…… 终于…… &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefreak-legacy/staff/243/y00-67fab9b7.jpg&quot; t</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 继新年那篇之后，这次又一次姗姗来迟了…… 就在刚刚过去的2012年6月23日（星期六）…… 终于…… &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefreak-legacy/staff/243/y00-67fab9b</span>
 </article>
 
 <article class="resource-network-card">

@@ -1,0 +1,486 @@
+{
+ "id": "scan-switch-2021-aiba-daisuke-fossil-museum",
+ "stem": "2021-10-20-scan-switch-2021-aiba-daisuke-fossil-museum",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 42
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "霸王花",
+    "ndex": 45,
+    "seg": [
+     28
+    ],
+    "as": [
+     "霸王花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大食花",
+    "ndex": 71,
+    "seg": [
+     28
+    ],
+    "as": [
+     "大食花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "菊石兽",
+    "ndex": 138,
+    "seg": [
+     7,
+     8
+    ],
+    "as": [
+     "菊石兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "多刺菊石兽",
+    "ndex": 139,
+    "seg": [
+     10
+    ],
+    "as": [
+     "多刺菊石兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "化石盔",
+    "ndex": 140,
+    "seg": [
+     35
+    ],
+    "as": [
+     "化石盔"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "化石翼龙",
+    "ndex": 142,
+    "seg": [
+     14
+    ],
+    "as": [
+     "化石翼龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "头盖龙",
+    "ndex": 408,
+    "seg": [
+     35
+    ],
+    "as": [
+     "头盖龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盾甲龙",
+    "ndex": 410,
+    "seg": [
+     6
+    ],
+    "as": [
+     "盾甲龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "护城龙",
+    "ndex": 411,
+    "seg": [
+     5,
+     6
+    ],
+    "as": [
+     "护城龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "始祖小鸟",
+    "ndex": 566,
+    "seg": [
+     12,
+     35
+    ],
+    "as": [
+     "始祖小鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "宝宝暴龙",
+    "ndex": 696,
+    "seg": [
+     4
+    ],
+    "as": [
+     "宝宝暴龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "怪颚龙",
+    "ndex": 697,
+    "seg": [
+     3,
+     4,
+     14
+    ],
+    "as": [
+     "怪颚龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "冰雪巨龙",
+    "ndex": 699,
+    "seg": [
+     17
+    ],
+    "as": [
+     "冰雪巨龙"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦化石博物馆",
+    "slug": null,
+    "seg": [
+     0,
+     20,
+     22,
+     27,
+     29,
+     37
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 钻石·珍珠",
+    "slug": "diamond-pearl",
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "相场大佑",
+    "slug": "aiba-daisuke",
+    "role": "speaker",
+    "seg": [
+     4,
+     6,
+     8,
+     10,
+     12,
+     15
+    ]
+   },
+   {
+    "name": "久保匡",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     31
+    ]
+   },
+   {
+    "name": "G. Masukawa",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     16
+    ]
+   },
+   {
+    "name": "INO SHIN",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     23,
+     25,
+     27,
+     29,
+     32,
+     34
+    ]
+   },
+   {
+    "name": "KATO JUNPEI",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "三笠市立博物馆",
+    "id": "venue_22a2d60d7e",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     1,
+     22,
+     23,
+     29,
+     40,
+     41
+    ],
+    "via": "gazetteer"
+   },
+   {
+    "name": "国立科学博物馆",
+    "id": "venue_ed45f4c724",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     30,
+     31,
+     41
+    ],
+    "via": "gazetteer",
+    "when": "before"
+   },
+   {
+    "name": "丰桥市自然史博物馆",
+    "id": "venue_1266aa718c",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     41
+    ],
+    "via": "gazetteer",
+    "when": "before"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     4
+    ],
+    "as": [
+     "宝可梦图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     8
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "naming",
+    "name": "命名",
+    "facet": "design",
+    "seg": [
+     10
+    ],
+    "as": [
+     "命名"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     12,
+     14
+    ],
+    "as": [
+     "色彩",
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     16,
+     33
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     22,
+     30
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     22
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     24
+    ],
+    "as": [
+     "招聘"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     28
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     30
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "delay",
+    "name": "延期",
+    "facet": "process",
+    "seg": [
+     30
+    ],
+    "as": [
+     "延期"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     30
+    ],
+    "as": [
+     "原画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "live-events",
+    "name": "线下活动",
+    "facet": "business",
+    "seg": [
+     30,
+     36,
+     41
+    ],
+    "as": [
+     "巡展"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     30
+    ],
+    "as": [
+     "协作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     31
+    ],
+    "as": [
+     "携手"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

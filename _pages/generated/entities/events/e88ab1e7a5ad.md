@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 三軒茶屋の春</p>
   <h3><a href="/gamefreak-staff/entry-178/">【工作日志】2010年三轩茶屋的春日寻猫</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 你好！&lt;br 比一日三餐还喜欢『猫』、『相机』和『鲜奶油』的呀呀来了。 春天到了呢——樱花的季节到了呢——。（虽然现在已经差不多变成叶樱了……）&lt;br 这次，我想聊聊我们 GAME FREAK 办公室所在的&lt;br 『三轩茶屋的春天』。 去年的春天，也就是大约现在这个时候，正是『HG・SS</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好！&lt;br 我是比一日三餐更爱“猫”“相机”和“鲜奶油”的 Tsuyatsuya。 春天来了呢，樱花的季节到了呢。（虽然现在差不多都已经长出绿叶变成叶樱了……）&lt;br 这次，我想聊聊我们 GAME FREAK 办公室所在的&lt;br “三轩茶屋的春天”。 去年的春天，大约也是这个时候，正</span>
 </article>
 
   </section>

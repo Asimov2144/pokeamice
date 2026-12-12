@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2007 · gamefreak_director_column · 増田部長のめざめるパワー 第107回</p>
   <h3><a href="/gamefreak-director/entry-107/">[GameFreak部长专栏] 第107回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 9月29日（星期六），我去了东京都高田马场的 早稻田大学综合学术信息中心内的国际会议场。 我在信息文化学会这个</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 9月29日（周六），我去了位于东京都高田马场的 早稻田大学综合学术信息中心内的国际会议场。 我在信息文化学会荣</span>
 </article>
 
   </section>

@@ -1,0 +1,422 @@
+{
+ "id": "swsh-legendary-design-analysis-2",
+ "stem": "2022-01-27-swsh-legendary-design-analysis-2",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "article",
+ "body": {
+  "kind": "markdown",
+  "n": 1
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮可西",
+    "ndex": 36,
+    "seg": [
+     0
+    ],
+    "as": [
+     "皮可西"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "伽勒尔烈焰马",
+    "ndex": 78,
+    "seg": [
+     0
+    ],
+    "as": [
+     "伽勒尔烈焰马",
+     "烈焰马"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洛托姆",
+    "ndex": 479,
+    "seg": [
+     0
+    ],
+    "as": [
+     "洛托姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉奇卡斯",
+    "ndex": 486,
+    "seg": [
+     0
+    ],
+    "as": [
+     "雷吉奇卡斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "哲尔尼亚斯",
+    "ndex": 716,
+    "seg": [
+     0
+    ],
+    "as": [
+     "哲尔尼亚斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "伊裴尔塔尔",
+    "ndex": 717,
+    "seg": [
+     0
+    ],
+    "as": [
+     "伊裴尔塔尔"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙丘娃",
+    "ndex": 769,
+    "seg": [
+     0
+    ],
+    "as": [
+     "沙丘娃"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "噬沙堡爷",
+    "ndex": 770,
+    "seg": [
+     0
+    ],
+    "as": [
+     "噬沙堡爷"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "无极汰那",
+    "ndex": 890,
+    "seg": [
+     0
+    ],
+    "as": [
+     "无极汰那"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "熊徒弟",
+    "ndex": 891,
+    "seg": [
+     0
+    ],
+    "as": [
+     "熊徒弟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "武道熊师",
+    "ndex": 892,
+    "seg": [
+     0
+    ],
+    "as": [
+     "武道熊师"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉艾勒奇",
+    "ndex": 894,
+    "seg": [
+     0
+    ],
+    "as": [
+     "雷吉艾勒奇"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉铎拉戈",
+    "ndex": 895,
+    "seg": [
+     0
+    ],
+    "as": [
+     "雷吉铎拉戈"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雪暴马",
+    "ndex": 896,
+    "seg": [
+     0
+    ],
+    "as": [
+     "雪暴马"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "灵幽马",
+    "ndex": 897,
+    "seg": [
+     0
+    ],
+    "as": [
+     "灵幽马"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蕾冠王",
+    "ndex": 898,
+    "seg": [
+     0
+    ],
+    "as": [
+     "蕾冠王"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [],
+  "people": [],
+  "places": [],
+  "concepts": [
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     0
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     0
+    ],
+    "as": [
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "delay",
+    "name": "延期",
+    "facet": "process",
+    "seg": [
+     0
+    ],
+    "as": [
+     "延期"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "一目了然"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     0
+    ],
+    "as": [
+     "同人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "第九世代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     0
+    ],
+    "as": [
+     "内存"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     0
+    ],
+    "as": [
+     "设定资料"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "iteration",
+    "name": "推翻重做",
+    "facet": "process",
+    "seg": [
+     0
+    ],
+    "as": [
+     "推翻"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "life-and-death",
+    "name": "生死的表述",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "死亡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mystery",
+    "name": "神秘感",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "都市传说"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "naming",
+    "name": "命名",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "命名"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     0
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     0
+    ],
+    "as": [
+     "概率"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     0
+    ],
+    "as": [
+     "续作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     0
+    ],
+    "as": [
+     "社内"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "集换式卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     0
+    ],
+    "as": [
+     "想表达"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

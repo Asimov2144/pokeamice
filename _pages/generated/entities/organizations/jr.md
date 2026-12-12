@@ -1,5 +1,5 @@
 ---
-title: "JR - 组织"
+title: "JR东日本企划 - 组织"
 permalink: "/entities/organizations/jr/"
 layout: "single"
 search: false
@@ -8,8 +8,8 @@ search: false
 <section class="resource-network-page">
   <div class="resource-network-hero">
     <p>组织</p>
-    <h2>JR</h2>
-    <span>2 篇文章 · 0 条评注 · 2010 / 2006</span>
+    <h2>JR东日本企划</h2>
+    <span>1 篇文章 · 0 条评注 · 1998</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
@@ -19,15 +19,9 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
-  <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第208回</p>
-  <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch208/">[访谈翻译] 首藤刚志动画创作手记 第208回：“宝可梦电影第二弹之后、第三弹之前”（奴隶论哲学拷问、狂灌20罐啤酒的绝望深渊与病榻笔记本上的幻之企划）</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 208</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2006 · gamefreak_director_column · 増田部長のめざめるパワー 第58回</p>
-  <h3><a href="/gamefreak-director/entry-058/">[GameFreak部长专栏] 第58回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 宝可梦丛林巡游和 JR集章拉力赛也在举办， 国际论坛里竟然还摆了整整150台试玩机！ 到处都越来越热闹了！ 听</span>
+  <p>1998 · interview_translation · 劇場版ポケットモンスター ミュウツーの逆襲 劇場パンフレット（Internet Archive）</p>
+  <h3><a href="/访谈翻译/翻译/官方档案/scan-toho-m01-pamphlet-mewtwo-strikes-back/">1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子：监修石原恒和首映寄语、1996诞生解说、故事导读与演职员全录</a></h3>
+  <span></span>
 </article>
 
   </section>

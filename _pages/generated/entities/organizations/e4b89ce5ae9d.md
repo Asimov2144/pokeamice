@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>东宝</h2>
-    <span>1 篇文章 · 0 条评注 · 2010</span>
+    <span>1 篇文章 · 0 条评注 · 1998</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
@@ -19,9 +19,9 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
-  <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第207回</p>
-  <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch207/">[访谈翻译] 首藤刚志动画创作手记 第207回：“2010……既喜亦不喜”（银英病榻与自治医大往事、不着一字台词秘传、酒精依赖大拷问与真人版大和号狂想）</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 207</span>
+  <p>1998 · interview_translation · 劇場版ポケットモンスター ミュウツーの逆襲 劇場パンフレット（Internet Archive）</p>
+  <h3><a href="/访谈翻译/翻译/官方档案/scan-toho-m01-pamphlet-mewtwo-strikes-back/">1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子：监修石原恒和首映寄语、1996诞生解说、故事导读与演职员全录</a></h3>
+  <span></span>
 </article>
 
   </section>

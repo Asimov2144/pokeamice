@@ -1,0 +1,359 @@
+{
+ "id": "scan-illustration-229-satoru-nagaya",
+ "stem": "2021-01-18-scan-illustration-229-satoru-nagaya",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 53
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     23
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     45,
+     49,
+     50
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "捷克罗姆",
+    "ndex": 644,
+    "seg": [
+     45,
+     49,
+     50
+    ],
+    "as": [
+     "捷克罗姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "轰擂金刚猩",
+    "ndex": 812,
+    "seg": [
+     17,
+     18
+    ],
+    "as": [
+     "轰擂金刚猩"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     17,
+     18
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "长屋悟",
+    "slug": "zhang-wu-wu",
+    "role": "speaker",
+    "seg": [
+     5,
+     7,
+     9,
+     10,
+     11,
+     14
+    ]
+   },
+   {
+    "name": "有田满弘",
+    "slug": "you-tian-man-hong",
+    "role": "mentioned",
+    "seg": [
+     11,
+     45,
+     50
+    ]
+   },
+   {
+    "name": "西田悠",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     52
+    ]
+   },
+   {
+    "name": "次郎",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     52
+    ]
+   },
+   {
+    "name": "佐佐木谦一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     19
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     0,
+     1,
+     9,
+     10,
+     11,
+     15
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     17,
+     18
+    ],
+    "as": [
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     2,
+     42
+    ],
+    "as": [
+     "美术设计",
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     2,
+     5,
+     6,
+     7
+    ],
+    "as": [
+     "入职",
+     "转职"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     2
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     7,
+     45
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     7
+    ],
+    "as": [
+     "招聘"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     9,
+     13,
+     14,
+     44
+    ],
+    "as": [
+     "指导"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     10
+    ],
+    "as": [
+     "沟通"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     11,
+     21,
+     30,
+     31,
+     37
+    ],
+    "as": [
+     "办公室",
+     "社内",
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     14
+    ],
+    "as": [
+     "原画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     21
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     28
+    ],
+    "as": [
+     "整体平衡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "naming",
+    "name": "命名",
+    "facet": "design",
+    "seg": [
+     31
+    ],
+    "as": [
+     "取名"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     40
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     46
+    ],
+    "as": [
+     "企划时"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

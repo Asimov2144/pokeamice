@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦 绿宝石</h2>
-    <span>17 篇文章 · 0 条评注 · 2011 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004</span>
+    <span>19 篇文章 · 0 条评注 · 2026 / 2015 / 2014 / 2010 / 2008 / 2007 / 2006 / 2005 / 2004</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -19,45 +19,51 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
-  <p>2011 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 想像力トレーニング！</p>
-  <h3><a href="/gamefreak-staff/entry-231/">【工作日志】2011年想象力训练</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 你好。&lt;br 我是策划员マー（小玛）。 前几天，我久违地自己做了顿饭。&lt;br 最近很少下厨了，&lt;br 但看着肚子一点一点鼓起来，&lt;br 也不能总是在外面吃饭。 我想着做点看起来对身体有益的料理，&lt;br 于是决定做一道放满蔬菜的炒菜。 我纠结了一下该怎么调味，想着要不要试试中式风味——&lt;b</span>
+  <p>2026 · interview_translation · 【ポケモン30周年記念コラム】ポケモンと歩いた30年を振り返る（2004年）。アドバンス時代の終わり…デオキシスと『ファイアレッド・リーフグリーン』、『エメラルド』</p>
+  <h3><a href="/翻译/interview-dengeki-30th-ep10-2004-frlg-emerald/">与宝可梦同行的30年 第10回 【2004年】GBA时代尾声：代欧奇希斯与《火红·叶绿》《绿宝石》</a></h3>
+  <span></span>
 </article>
 
 <article class="resource-network-card">
-  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 猫がやってきた！</p>
-  <h3><a href="/gamefreak-staff/entry-149/">【工作日志】2009年新家人与工作效率</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 我是平面设计师エノキ（榎木）。&lt;br 好久不见。 要说最近的エノキ嘛，&lt;br 之前在各自的夏天2009一文中稍微提到过，&lt;br 我家迎来了新家人！ 就是这孩子。&lt;br &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamef</span>
+  <p>2015 · scan_translation · 2号連続ネタバレ企画！ 今だから言える真実も明かされた 開発者インタビュー『ポケットモンスター オメガルビー・アルファサファイア』</p>
+  <h3><a href="/访谈翻译/扫描存档/scan-ndream-254-oras-ohmori-sugimori-morimoto-iwao/">Nintendo DREAM：《宝可梦 欧米伽红宝石·阿尔法蓝宝石》开发者访谈——连续两期剧透企划</a></h3>
+  <span></span>
+</article>
+
+<article class="resource-network-card">
+  <p>2014 · scan_translation · TOPIC 11 スペシャルインタビュー企画：開発キーパーソンに聞く、シリーズ最新作のヒミツ。</p>
+  <h3><a href="/访谈翻译/扫描存档/scan-famitsu-1355-supp-oras-masuda-ohmori/">周刊Fami通 2014年12月4日号（No.1355）别册附录 冒险导航BOOK：开发关键人物访谈——系列最新作的秘密</a></h3>
+  <span></span>
+</article>
+
+<article class="resource-network-card">
+  <p>2014 · interview_translation · Pokémon Rubino Omega - Provato: Ritorno ad Hoenn</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-multiplayer-it-2014-oras-masuda-ohmori/">Multiplayer.it 2014：增田顺一与大森滋法兰克福专访与试玩——重返丰缘地区</a></h3>
+  <span></span>
+</article>
+
+<article class="resource-network-card">
+  <p>2010 · interview_translation · ポケモンのすべてを知る男 石原恒和</p>
+  <h3><a href="/访谈翻译/翻译/杂志特辑/scan-pokepia-2010-ishihara-15th/">《Pokémon Pia》卷末专访：石原恒和谈《宝可梦》诞生秘话、跨媒体制作与《黑·白》之后的未来</a></h3>
+  <span></span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · プラチナここだけの話 番外編</p>
-  <h3><a href="/gamefreak-staff/entry-97/">【工作日志】2008年白金音乐设计</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 您好，我是声音设计师佐藤。&lt;br 《白金》的音效由野原负责，BGM则由我和野原两人负责。&lt;br 上一篇文章中，各位负责人都谈到了《白金》的内容，&lt;br 这次作为番外篇，我也想来聊聊《白金》的音乐！ 《白金》在《钻石·珍珠》的基础上增加了大约25首新曲。&lt;br 大家可能会觉得，真的增加了这</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · それぞれの夏</p>
-  <h3><a href="/gamefreak-staff/entry-84/">【工作日志】2008年各自的夏日时光</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 我是负责网站的カニ子（蟹子）。上周大家一起放了盂兰盆假期！&lt;br 我照例问了问 GAME FREAK 的大家：“都去哪儿了？做了些什么？” &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefreak-legacy/st</span>
+  <h3><a href="/gamefreak-staff/entry-97/">【工作日志】《宝可梦 白金》独家秘话（番外篇）：音乐设计</a></h3>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是声音设计师佐藤。&lt;br 《宝可梦 白金》的音频工作由我们两人负责：音效由野原担当，BGM则由我佐藤担当。&lt;br 之前的文章里，各位负责人已经聊了不少关于《白金》的内容，&lt;br 这次作为番外篇，我也想来聊聊《白金》的音乐！ 《白金》在《宝可梦 钻石·珍珠》的基础上新增了大约25</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · gamefreak_director_column · 増田部長のめざめるパワー 第129回</p>
   <h3><a href="/gamefreak-director/entry-129/">[GameFreak部长专栏] 第129回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 今年的宝可梦电影中， 只要购买预售票，就能获得等级１００的雷吉奇卡斯！ ……这件事， 我想大家应该已经知道了吧</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 今年的宝可梦电影中， 只要购买预售票，就能领取100级的雷吉奇卡斯！ ……这件事， 我想大家应该已经知道了吧…</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · gamefreak_director_column · 増田部長のめざめるパワー 第125回</p>
   <h3><a href="/gamefreak-director/entry-125/">[GameFreak部长专栏] 第125回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 我想一边比较过去的开场曲，一边看看至今为止音乐的变化。 ※这里只放了曲子的一部分，其中还加入了演出时的音效。还</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2007 · gamefreak_legacy_blog · 晴れたり時々曇ったり · げいのう話</p>
-  <h3><a href="/gamefreak-staff/entry-47/">【工作日志】2007年三味线学习记</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 初次见面！我是负责策划、也写剧本之类工作的艺能。&lt;br 很久很久以前，在 GAME FREAK 还成立之前，&lt;br 我曾经当过偶像明星的经纪人，却因为游戏玩得太过头而被炒了鱿鱼，&lt;br 这是我用这种虚假的个人简介写游戏文章时所用的名字。&lt;br 我也是时隔许久又用这个名字自称啦。 既然难得</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 12周年纪念音乐企划！ 我想一边对比历代的开场曲，一边回顾至今为止音乐上的变化。 ※此处仅收录曲目的一部分，其</span>
 </article>
 
 <article class="resource-network-card">
@@ -69,7 +75,7 @@ search: false
 <article class="resource-network-card">
   <p>2006 · gamefreak_director_column · 増田部長のめざめるパワー 第64回</p>
   <h3><a href="/gamefreak-director/entry-064/">[GameFreak部长专栏] 第64回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 宝可梦快乐生日音乐会顺利全部结束了！ 真的非常感谢前来参加的各位！ 最后一站北海道下了很大的雪，不过…… 还是</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 “宝可梦快乐生日音乐会”全部顺利结束了！ 真的非常感谢前来参加的各位！ 最后一站北海道下了好大的雪，不过…… </span>
 </article>
 
 <article class="resource-network-card">
@@ -81,25 +87,31 @@ search: false
 <article class="resource-network-card">
   <p>2005 · gamefreak_director_column · 増田部長のめざめるパワー 第47回</p>
   <h3><a href="/gamefreak-director/entry-047/">[GameFreak部长专栏] 第47回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 虽然正在发售的《月刊 CoroCoro 漫画》8月号上也刊登了， 在《宝可梦 钻石＆珍珠》中， 可以连接使用于</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 正在发售的《CoroCoro 漫画》8月号上也已经刊登了相关消息， 在《宝可梦 钻石·珍珠》中， 可以联动 G</span>
 </article>
 
 <article class="resource-network-card">
   <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第29回</p>
   <h3><a href="/gamefreak-director/entry-029/">[GameFreak部长专栏] 第29回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 今年剩下的时间已经不多了。 今年真的受到了许多人的关照。 谢谢大家。 从《火红·叶绿》的发售开始， 《绿宝石》</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 转眼间，今年剩下的时间已经不多了。 今年真的承蒙许多人的关照。 谢谢大家。 这一年从《宝可梦 火红·叶绿》的发</span>
 </article>
 
 <article class="resource-network-card">
   <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第21回</p>
   <h3><a href="/gamefreak-director/entry-021/">[GameFreak部长专栏] 第21回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 红宝石、蓝宝石、火红、叶绿、绿宝石的 每款游戏里，都只加入了一点点盲文。 盲文其实在各种地方都能见到呢。 导览</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 《宝可梦 红宝石·蓝宝石》《宝可梦 火红·叶绿》和《宝可梦 绿宝石》的 每款游戏里，都只加入了一点点盲文。 盲</span>
 </article>
 
 <article class="resource-network-card">
   <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第15回</p>
   <h3><a href="/gamefreak-director/entry-015/">[GameFreak部长专栏] 第15回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 果然，还是九州啊。九州。 因为我的父母两个人都出生在福冈县的鞍手郡， 所以九州有很多亲戚。 小时候一到暑假，我</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 果然，还是九州啊。九州。 因为我的父母两人都是福冈县鞍手郡人， 所以我在九州有很多亲戚。 小时候一到暑假，我就</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2004 · scan_translation · 発売直前チェック情報！『ポケットモンスター エメラルド』9月16日、ホウエン地方でキミを待つ新たなる冒険！！</p>
+  <h3><a href="/访谈翻译/扫描存档/scan-ndream-2004-10-06-emerald-prelaunch-scoop/">Nintendo DREAM 2004：《宝可梦 绿宝石》发售直前特报与对战开拓区全设施解析</a></h3>
+  <span></span>
 </article>
 
 <article class="resource-network-card">
@@ -117,7 +129,7 @@ search: false
 <article class="resource-network-card">
   <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第3回</p>
   <h3><a href="/gamefreak-director/entry-003/">[GameFreak部长专栏] 第3回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 昨天接受了杂志采访。 没错。 绿宝石将于 9 月 16 日（星期四）发售。 采访的就是这件事。 不过，对于宝可</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 昨天接受了杂志采访。 没错。 《绿宝石》将于 9 月 16 日（星期四）发售。 接受的就是关于这部作品的采访。</span>
 </article>
 
   </section>

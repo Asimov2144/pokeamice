@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · しゃちの夏、日本の夏</p>
   <h3><a href="/gamefreak-staff/entry-140/">【工作日志】2009年夏日与东京书展</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是程序员しゃち（沙奇）。 最近这段时间，早晚的气温已经完全平稳下来，&lt;br 今天更是零零星星地感受到了秋天的气息。&lt;br 大家这个夏天想做的事，都好好完成了吗？ 说到しゃち呢，我和蜜蜂、大蜈蚣以及杂草们展开了地盘争夺战，&lt;br 吃了很多夏季蔬菜来养精蓄锐，尽情享受了蓝天、大海和</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是程序员しゃち（沙奇）。 最近这段时间，早晚的气温已经凉爽了许多，&lt;br 近来甚至已经隐隐感受到了一丝早秋的气息。&lt;br 大家这个夏天想做的事，都好好完成了吗？ 要说しゃち嘛，我和胡蜂、大蜈蚣还有杂草们打了一场场领地争夺战，&lt;br 大快朵颐地吃着夏季蔬菜养精蓄锐，尽情享受了蓝天</span>
 </article>
 
   </section>

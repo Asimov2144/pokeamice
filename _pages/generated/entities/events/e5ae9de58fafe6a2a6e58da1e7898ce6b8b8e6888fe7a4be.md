@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2007 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ポケモンカードゲーム大会！</p>
   <h3><a href="/gamefreak-staff/entry-38/">【工作日志】2007年GAME FREAK宝可梦卡牌赛</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 初次见面。我是规划师マー（小玛）。 前些日子，GAME FREAK举办了宝可梦卡牌游戏社内赛。&lt;br 下班后，卡牌族们陆陆续续聚到了会议室。 会议室一下子就变成了比赛会场！&lt;br &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 初次见面，我是策划マー（小玛）。 前些日子，GAME FREAK 举办了宝可梦卡牌游戏的社内大赛。&lt;br 下班后，牌友们陆陆续续聚到了会议室。 会议室一下子就变成了比赛会场！&lt;br &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/image</span>
 </article>
 
   </section>

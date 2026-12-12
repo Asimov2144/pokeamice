@@ -1,0 +1,585 @@
+{
+ "id": "scan-pokepia-2010-designers-roundtable",
+ "stem": "2010-09-10-scan-pokepia-2010-designers-roundtable",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 82
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "波加曼",
+    "ndex": 393,
+    "seg": [
+     21
+    ],
+    "as": [
+     "波加曼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "比克提尼",
+    "ndex": 494,
+    "seg": [
+     8
+    ],
+    "as": [
+     "比克提尼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "藤藤蛇",
+    "ndex": 495,
+    "seg": [
+     9,
+     22,
+     24,
+     28,
+     31,
+     36
+    ],
+    "as": [
+     "藤藤蛇"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "暖暖猪",
+    "ndex": 498,
+    "seg": [
+     31,
+     36,
+     81
+    ],
+    "as": [
+     "暖暖猪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水水獭",
+    "ndex": 501,
+    "seg": [
+     6,
+     22,
+     36,
+     38,
+     75,
+     78
+    ],
+    "as": [
+     "水水獭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "探探鼠",
+    "ndex": 504,
+    "seg": [
+     81
+    ],
+    "as": [
+     "探探鼠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "花椰猴",
+    "ndex": 511,
+    "seg": [
+     79
+    ],
+    "as": [
+     "花椰猴"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "食梦梦",
+    "ndex": 517,
+    "seg": [
+     80
+    ],
+    "as": [
+     "食梦梦"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "梦梦蚀",
+    "ndex": 518,
+    "seg": [
+     81
+    ],
+    "as": [
+     "梦梦蚀"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "豆豆鸽",
+    "ndex": 519,
+    "seg": [
+     9
+    ],
+    "as": [
+     "豆豆鸽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "斑斑马",
+    "ndex": 522,
+    "seg": [
+     81
+    ],
+    "as": [
+     "斑斑马"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "虫宝包",
+    "ndex": 540,
+    "seg": [
+     9
+    ],
+    "as": [
+     "虫宝包"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "人造细胞卵",
+    "ndex": 579,
+    "seg": [
+     78
+    ],
+    "as": [
+     "人造细胞卵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "四季鹿",
+    "ndex": 585,
+    "seg": [
+     81
+    ],
+    "as": [
+     "四季鹿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "莱希拉姆",
+    "ndex": 643,
+    "seg": [
+     81
+    ],
+    "as": [
+     "莱希拉姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "捷克罗姆",
+    "ndex": 644,
+    "seg": [
+     77,
+     81
+    ],
+    "as": [
+     "捷克罗姆"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 黑·白",
+    "slug": "black-white",
+    "seg": [
+     11,
+     71,
+     72,
+     79
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "杉森建",
+    "slug": "sugimori-ken",
+    "role": "speaker",
+    "seg": [
+     5,
+     7,
+     12,
+     15,
+     17,
+     19
+    ]
+   },
+   {
+    "name": "大村祐介",
+    "slug": "ohmura-yusuke",
+    "role": "speaker",
+    "seg": [
+     6,
+     14,
+     21,
+     34,
+     36,
+     38
+    ]
+   },
+   {
+    "name": "井部真那",
+    "slug": "ibe-mana",
+    "role": "speaker",
+    "seg": [
+     8,
+     18,
+     43,
+     48,
+     50,
+     59
+    ]
+   },
+   {
+    "name": "田上怜子",
+    "slug": "tian-shang-lian-zi",
+    "role": "speaker",
+    "seg": [
+     9,
+     20,
+     24,
+     26,
+     28,
+     32
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     3
+    ],
+    "as": [
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     5
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     5
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     5
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "pixel-art",
+    "name": "像素画",
+    "facet": "tech",
+    "seg": [
+     5
+    ],
+    "as": [
+     "点阵图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "iteration",
+    "name": "推翻重做",
+    "facet": "process",
+    "seg": [
+     7
+    ],
+    "as": [
+     "从零开始"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "pokemon-design",
+    "name": "宝可梦设计",
+    "facet": "design",
+    "seg": [
+     13,
+     19,
+     40,
+     61,
+     66,
+     79
+    ],
+    "as": [
+     "设计宝可梦",
+     "宝可梦的设计",
+     "宝可梦设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     15,
+     20,
+     48,
+     56,
+     57,
+     60
+    ],
+    "as": [
+     "生态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     21,
+     25,
+     30,
+     33,
+     34,
+     47
+    ],
+    "as": [
+     "水属性",
+     "草属性",
+     "火属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     31
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     35,
+     76
+    ],
+    "as": [
+     "惊喜",
+     "新鲜感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     38
+    ],
+    "as": [
+     "进化形态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-cycle",
+    "name": "开发周期",
+    "facet": "process",
+    "seg": [
+     41
+    ],
+    "as": [
+     "开发初期"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     48
+    ],
+    "as": [
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     56,
+     57
+    ],
+    "as": [
+     "宝可梦图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     57,
+     69
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     69
+    ],
+    "as": [
+     "为原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     71
+    ],
+    "as": [
+     "劲敌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     71,
+     74
+    ],
+    "as": [
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     75,
+     81
+    ],
+    "as": [
+     "插画",
+     "设定图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     76
+    ],
+    "as": [
+     "老玩家"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     77
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "three-d",
+    "name": "3D 与建模",
+    "facet": "tech",
+    "seg": [
+     79
+    ],
+    "as": [
+     "建模"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

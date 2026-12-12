@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第206回</p>
   <h3><a href="/gamefreak-director/entry-206/">[GameFreak部长专栏] 第206回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 从圣迭戈获得能量回国后的第二天。 东京好热！湿度也太高了！简直像热带雨林一样！ 就在这种天气里…… 来到了这个</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 在圣迭戈收获满满能量、回国后的第二天。 东京真热啊！湿度高得惊人！简直像热带雨林一样！ 就在这样的天气里…… </span>
 </article>
 
   </section>

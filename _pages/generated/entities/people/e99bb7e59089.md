@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第198回</p>
   <h3><a href="/gamefreak-director/entry-198/">[GameFreak部长专栏] 第198回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 从洛杉矶为大家带来最新消息和现场氛围！ 今天，先从任天堂的发布会开始！ &lt;img src=&quot;/assets/i</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 从洛杉矶为大家带来最新消息与现场氛围！ 今天，首先从任天堂的发布会开始！ &lt;img src=&quot;/assets/</span>
 </article>
 
   </section>

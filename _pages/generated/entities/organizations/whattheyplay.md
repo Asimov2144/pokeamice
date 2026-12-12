@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第145回</p>
   <h3><a href="/gamefreak-director/entry-145/">[GameFreak部长专栏] 第145回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 3月22日，北美版《宝可梦 白金》顺利发售了！ 这样一来，Wi-Fi的世界又扩大了。 日本和北美的玩家可以跨越</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 3月22日，北美版《宝可梦 白金》顺利发售了！ 这样一来，Wi-Fi的世界又变得更广阔了。 日本和北美的玩家们</span>
 </article>
 
   </section>

@@ -1,0 +1,763 @@
+{
+ "id": "scan-switch-2021-poketoon-directors",
+ "stem": "2021-10-20-scan-switch-2021-poketoon-directors",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 62
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "尼多朗",
+    "ndex": 32,
+    "seg": [
+     20,
+     23
+    ],
+    "as": [
+     "尼多朗"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "风速狗",
+    "ndex": 59,
+    "seg": [
+     13
+    ],
+    "as": [
+     "风速狗"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "耿鬼",
+    "ndex": 94,
+    "seg": [],
+    "as": [
+     "耿鬼"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "鲤鱼王",
+    "ndex": 129,
+    "seg": [
+     27,
+     28,
+     31,
+     34
+    ],
+    "as": [
+     "鲤鱼王"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "暴鲤龙",
+    "ndex": 130,
+    "seg": [
+     28
+    ],
+    "as": [
+     "暴鲤龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "熔岩虫",
+    "ndex": 218,
+    "seg": [
+     36,
+     37,
+     39,
+     44
+    ],
+    "as": [
+     "熔岩虫"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "雪童子",
+    "ndex": 361,
+    "seg": [
+     57
+    ],
+    "as": [
+     "雪童子"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "滑滑小子",
+    "ndex": 559,
+    "seg": [
+     3,
+     4,
+     8,
+     9,
+     10
+    ],
+    "as": [
+     "滑滑小子"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "顽皮熊猫",
+    "ndex": 674,
+    "seg": [
+     12,
+     13,
+     14,
+     16,
+     32
+    ],
+    "as": [
+     "顽皮熊猫"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "霸道熊猫",
+    "ndex": 675,
+    "seg": [
+     14
+    ],
+    "as": [
+     "霸道熊猫"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "谜拟丘",
+    "ndex": 778,
+    "seg": [
+     3,
+     4,
+     9,
+     10
+    ],
+    "as": [
+     "谜拟丘"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "破晓之翼",
+    "slug": null,
+    "seg": [
+     21
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "POKÉTOON",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     45
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "滑滑小子与谜拟丘",
+    "slug": null,
+    "seg": [
+     3,
+     10
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "想成为英雄的顽皮熊猫",
+    "slug": null,
+    "seg": [
+     12,
+     32
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "梦想的花蕾",
+    "slug": null,
+    "seg": [
+     19,
+     23
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "等着我啊！鲤鱼王",
+    "slug": null,
+    "seg": [
+     27
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "暖暖熔岩虫之家",
+    "slug": null,
+    "seg": [
+     36
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "变成耿鬼了？！",
+    "slug": null,
+    "seg": [
+     46
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "暴风雪的暑假",
+    "slug": null,
+    "seg": [
+     54
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "井上卓",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "山元隼一",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "name": "山下清悟",
+    "slug": "yamashita-shingo",
+    "role": "speaker",
+    "seg": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   {
+    "name": "薮本和彦",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ]
+   },
+   {
+    "name": "川野达朗",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     48,
+     49,
+     50,
+     51,
+     52,
+     53
+    ]
+   },
+   {
+    "name": "平冈政展",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     56,
+     57,
+     58,
+     59,
+     60,
+     61
+    ]
+   },
+   {
+    "name": "塞德里克·埃罗尔",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     27
+    ]
+   },
+   {
+    "name": "INO SHIN",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "南寿阿沙子",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     18
+    ]
+   },
+   {
+    "name": "金苗将宏",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     30
+    ]
+   },
+   {
+    "name": "福田光",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     33,
+     43
+    ]
+   },
+   {
+    "name": "羽深由理",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     34
+    ]
+   },
+   {
+    "name": "真锅华那",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     38
+    ]
+   },
+   {
+    "name": "石川准",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     42
+    ]
+   },
+   {
+    "name": "新八角",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     44
+    ]
+   },
+   {
+    "name": "长砂Hiro",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     44
+    ]
+   },
+   {
+    "name": "渡边晓子",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     51
+    ]
+   },
+   {
+    "name": "迫田祐树",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     56
+    ]
+   },
+   {
+    "name": "Fujimoto Gold",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     59
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     1
+    ],
+    "as": [
+     "动画系列"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     1,
+     30,
+     59
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     5,
+     11,
+     18,
+     32
+    ],
+    "as": [
+     "台词",
+     "对白"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     7,
+     42,
+     51
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     11
+    ],
+    "as": [
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     11,
+     24,
+     44
+    ],
+    "as": [
+     "完成度",
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     13,
+     14
+    ],
+    "as": [
+     "恶属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     16
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "three-d",
+    "name": "3D 与建模",
+    "facet": "tech",
+    "seg": [
+     16
+    ],
+    "as": [
+     "建模"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     17,
+     22,
+     25,
+     44
+    ],
+    "as": [
+     "分镜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     17
+    ],
+    "as": [
+     "演出效果"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     22
+    ],
+    "as": [
+     "同人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     22,
+     31,
+     44,
+     51
+    ],
+    "as": [
+     "剧本",
+     "编剧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     25,
+     33,
+     44,
+     51
+    ],
+    "as": [
+     "原画",
+     "手绘",
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     26,
+     48,
+     56,
+     57
+    ],
+    "as": [
+     "孩子们",
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     31
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     32
+    ],
+    "as": [
+     "音效"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     33
+    ],
+    "as": [
+     "流水线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     34
+    ],
+    "as": [
+     "配乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     43
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     44
+    ],
+    "as": [
+     "美术设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     53,
+     60
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     58,
+     59
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     59
+    ],
+    "as": [
+     "测试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     60
+    ],
+    "as": [
+     "声优"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

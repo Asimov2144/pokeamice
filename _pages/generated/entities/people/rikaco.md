@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第169回</p>
   <h3><a href="/gamefreak-director/entry-169/">[GameFreak部长专栏] 第169回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 ★7月31日（星期六）BW终于开始接受预约了！！ 一大早，我去了阔别30年的重要表亲所在的茨城。 回来后，继续</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 ★7月31日（周六）《宝可梦 黑·白》终于开启预约了！！ 一大早，我前往茨城，看望了阔别30年的重要表亲。 回</span>
 </article>
 
   </section>

@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2008 · gamefreak_director_column · 増田部長のめざめるパワー 第131回</p>
   <h3><a href="/gamefreak-director/entry-131/">[GameFreak部长专栏] 第131回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 终于在9月13日（星期六）发售了。 开发团队日复一日地倾注努力与心血， 倾注最大的爱意制作出了这款游戏。 还请</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 《宝可梦 白金》 终于在9月13日（周六）正式发售了。 开发团队日复一日，怀着努力与执着， 倾注满腔热爱打造出</span>
 </article>
 
   </section>

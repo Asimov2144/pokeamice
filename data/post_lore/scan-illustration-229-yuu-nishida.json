@@ -1,0 +1,403 @@
+{
+ "id": "scan-illustration-229-yuu-nishida",
+ "stem": "2021-01-18-scan-illustration-229-yuu-nishida",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 42
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙花",
+    "ndex": 3,
+    "seg": [
+     21,
+     22
+    ],
+    "as": [
+     "妙蛙花"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "尼多王",
+    "ndex": 34,
+    "seg": [
+     35
+    ],
+    "as": [
+     "尼多王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "时拉比",
+    "ndex": 251,
+    "seg": [
+     21,
+     22
+    ],
+    "as": [
+     "时拉比"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "水跃鱼",
+    "ndex": 258,
+    "seg": [
+     6
+    ],
+    "as": [
+     "水跃鱼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙奈朵",
+    "ndex": 282,
+    "seg": [
+     15,
+     16
+    ],
+    "as": [
+     "沙奈朵"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "向尾喵",
+    "ndex": 300,
+    "seg": [
+     6
+    ],
+    "as": [
+     "向尾喵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "丑丑鱼",
+    "ndex": 349,
+    "seg": [
+     32,
+     34
+    ],
+    "as": [
+     "丑丑鱼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "变涩蜥",
+    "ndex": 817,
+    "seg": [
+     33
+    ],
+    "as": [
+     "变涩蜥"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     2,
+     22,
+     33,
+     34,
+     35
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "美少女战士",
+    "slug": null,
+    "seg": [
+     8
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "小魔女DoReMi",
+    "slug": null,
+    "seg": [
+     8
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "魔卡少女樱",
+    "slug": null,
+    "seg": [
+     8
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "翼年代记",
+    "slug": null,
+    "seg": [
+     8
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "卡片战斗!! 先导者",
+    "slug": null,
+    "seg": [
+     29
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "西田Yuu",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     4,
+     6,
+     8,
+     10,
+     11,
+     14
+    ]
+   },
+   {
+    "name": "古关谦一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     12
+    ]
+   },
+   {
+    "name": "斋藤直葵",
+    "slug": "saito-naoki",
+    "role": "mentioned",
+    "seg": [
+     32,
+     33
+    ]
+   },
+   {
+    "name": "Hyogonosuke",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     32,
+     34
+    ]
+   },
+   {
+    "name": "川洋",
+    "slug": "kawayoo",
+    "role": "mentioned",
+    "seg": [
+     32,
+     35
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     1,
+     2,
+     4,
+     13,
+     14,
+     16
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     1,
+     2,
+     13,
+     16,
+     18,
+     22
+    ],
+    "as": [
+     "宝可梦卡牌",
+     "集换式卡牌",
+     "卡牌游戏"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     2,
+     37
+    ],
+    "as": [
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     2
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     8,
+     15,
+     32,
+     37,
+     38
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     10
+    ],
+    "as": [
+     "免费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     13,
+     14
+    ],
+    "as": [
+     "同人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     15,
+     23,
+     24,
+     25,
+     32
+    ],
+    "as": [
+     "色彩",
+     "用色",
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     18
+    ],
+    "as": [
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     18
+    ],
+    "as": [
+     "沿用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     20
+    ],
+    "as": [
+     "宝可梦图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     26
+    ],
+    "as": [
+     "俯视视角"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     32
+    ],
+    "as": [
+     "画面上"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

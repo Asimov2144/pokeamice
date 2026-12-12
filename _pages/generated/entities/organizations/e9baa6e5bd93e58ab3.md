@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第176回</p>
   <h3><a href="/gamefreak-director/entry-176/">[GameFreak部长专栏] 第176回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 还有２天！！ 倒计时已经开始了！！ http://www.pokemon.co.jp/ 现在距离发售日还有　３</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 只剩2天了！！ 倒计时已经开始了！！ http://www.pokemon.co.jp/ 现在距离发售日还有 </span>
 </article>
 
   </section>

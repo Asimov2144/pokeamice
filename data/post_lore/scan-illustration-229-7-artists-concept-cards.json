@@ -1,0 +1,366 @@
+{
+ "id": "scan-illustration-229-7-artists-concept-cards",
+ "stem": "2021-01-18-scan-illustration-229-7-artists-concept-cards",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 39
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     20,
+     21,
+     22,
+     23
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鬼斯通",
+    "ndex": 93,
+    "seg": [
+     38
+    ],
+    "as": [
+     "鬼斯通"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "菊草叶",
+    "ndex": 152,
+    "seg": [
+     31,
+     32,
+     33
+    ],
+    "as": [
+     "菊草叶"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "莲叶童子",
+    "ndex": 270,
+    "seg": [
+     5,
+     6,
+     7
+    ],
+    "as": [
+     "莲叶童子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "长尾火狐",
+    "ndex": 654,
+    "seg": [
+     28
+    ],
+    "as": [
+     "长尾火狐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "妖火红狐",
+    "ndex": 655,
+    "seg": [
+     26,
+     27,
+     28
+    ],
+    "as": [
+     "妖火红狐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "敲音猴",
+    "ndex": 810,
+    "seg": [
+     10,
+     11,
+     12
+    ],
+    "as": [
+     "敲音猴"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     0,
+     27
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     10
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 金·银",
+    "slug": "gold-silver",
+    "seg": [
+     15,
+     31
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 太阳·月亮",
+    "slug": "sun-moon",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "池上赖幸",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     5,
+     6
+    ]
+   },
+   {
+    "name": "Gemi",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     15,
+     16
+    ]
+   },
+   {
+    "name": "木原未沙纪",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "name": "矢野惠司",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     26,
+     27
+    ]
+   },
+   {
+    "name": "久野遥子",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     31,
+     32
+    ]
+   },
+   {
+    "name": "石黑亚矢子",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     36,
+     37
+    ]
+   },
+   {
+    "name": "Amelicart",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     10,
+     11
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     0,
+     1,
+     4,
+     9,
+     14,
+     19
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     1,
+     6,
+     11,
+     16,
+     22
+    ],
+    "as": [
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     4
+    ],
+    "as": [
+     "原画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     6
+    ],
+    "as": [
+     "收集宝可梦"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     9,
+     20,
+     30
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     10
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     11
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     20
+    ],
+    "as": [
+     "小学生"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     21
+    ],
+    "as": [
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mystery",
+    "name": "神秘感",
+    "facet": "design",
+    "seg": [
+     26
+    ],
+    "as": [
+     "神秘的"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     30
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

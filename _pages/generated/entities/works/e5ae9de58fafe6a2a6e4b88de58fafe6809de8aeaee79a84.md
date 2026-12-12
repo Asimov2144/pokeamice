@@ -1,0 +1,32 @@
+---
+title: "宝可梦不可思议的迷宫 前进！炎之冒险团·出发！岚之冒险团·目标！光之冒险团 - 作品"
+permalink: "/entities/works/e5ae9de58fafe6a2a6e4b88de58fafe6809de8aeaee79a84/"
+layout: "single"
+search: false
+---
+
+<section class="resource-network-page">
+  <div class="resource-network-hero">
+    <p>作品</p>
+    <h2>宝可梦不可思议的迷宫 前进！炎之冒险团·出发！岚之冒险团·目标！光之冒险团</h2>
+    <span>1 篇文章 · 0 条评注 · 2009</span>
+  </div>
+  <div class="resource-network-jump">
+    <a href="/entities/works/">返回作品索引</a>
+    <a href="/timeline/">时间线</a>
+    <a href="/resource-graph/">关系图谱</a>
+  </div>
+  <section class="resource-network-section">
+    <h2>相关文章</h2>
+    <article class="resource-network-card">
+  <p>2009 · interview_translation · 特別企画①『ポケットモンスター HG・SS』に込めた想い 株式会社ポケモン 石原恒和氏インタビュー</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/scan-famitsu-1084-hgss-ishihara/">《周刊Fami通》No.1084《宝可梦 心金·魂银》发售纪念专访：石原恒和谈十年沉淀、宝可梦计步器与跨世代游玩</a></h3>
+  <span></span>
+</article>
+
+  </section>
+  <section class="resource-network-section">
+    <h2>相关评注</h2>
+    <p class="resource-network-empty">暂无评注。</p>
+  </section>
+</section>

@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第179回</p>
   <h3><a href="/gamefreak-director/entry-179/">[GameFreak部长专栏] 第179回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 大家好 已经是12月27日了呢…… 转眼间，2010年也快要结束了。 今年，也就是2010年，《黑／白》顺利发</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 大家好 已经是12月27日了呢…… 转眼间，2010年也快要结束了。 今年，也就是2010年，我们得以顺利发售</span>
 </article>
 
   </section>

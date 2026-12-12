@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · なつはポケモン！</p>
   <h3><a href="/gamefreak-staff/entry-88/">【工作日志】2008年夏日宝可梦之旅</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 你好！我是平面设计师エノキ（榎木）。&lt;br 天气突然变凉了，让人切实感觉到，啊，夏天就要结束了。&lt;br 回想起来，夏天真是个不可思议的季节。&lt;br 那种不知为何令人兴奋、闪闪发亮，像是“特别的时光！”的感觉，&lt;br 即使长大成人之后，也没有改变。 今年夏天的エノキ，完全沉浸在宝可梦里！夏</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好！我是美术设计师エノキ（榎木）。&lt;br 天气骤然转凉，让人真切地感到：“啊，夏天要结束了呢。”&lt;br 仔细想想，夏天真是个奇妙的季节。&lt;br 那种莫名让人雀跃、闪闪发亮、仿佛“特别时光！”的感觉，&lt;br 即便长大成人之后也依然未曾改变。 今年夏天的エノキ完全沉浸在宝可梦的世界里！夏</span>
 </article>
 
   </section>

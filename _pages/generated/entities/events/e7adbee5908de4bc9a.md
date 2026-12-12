@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2012 · gamefreak_director_column · 増田部長のめざめるパワー 第229回</p>
   <h3><a href="/gamefreak-director/entry-229/">[GameFreak部长专栏] 第229回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 太开心了！！ 又一次，签名会确定举办啦！！ 2012年12月16日（星期日）11点和14点，将在 Animat</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 太开心了！！ 签名会又一次确定举办啦！！ 2012年12月16日（周日）11点和14点，将在 Animate </span>
 </article>
 
   </section>

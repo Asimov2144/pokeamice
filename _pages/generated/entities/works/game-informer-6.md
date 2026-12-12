@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第150回</p>
   <h3><a href="/gamefreak-director/entry-150/">[GameFreak部长专栏] 第150回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 在旧金山接受采访的内容，已经刊登成文章了。 杂志《Game Informer》6月号中 刊登了采访文章和照片！</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 我在旧金山接受的采访已经整理成报道发表了哦。 在杂志《Game Informer》6月号上， 刊登了采访文章和</span>
 </article>
 
   </section>

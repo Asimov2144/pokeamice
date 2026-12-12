@@ -1,0 +1,395 @@
+{
+ "id": "scan-switch-2021-ishihara-ochiai-future",
+ "stem": "2021-10-20-scan-switch-2021-ishihara-ochiai-future",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 46
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     33
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "迷你龙",
+    "ndex": 147,
+    "seg": [
+     23
+    ],
+    "as": [
+     "迷你龙"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     19
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 蓝",
+    "slug": "blue-jp",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 皮卡丘版",
+    "slug": "yellow",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 金·银",
+    "slug": "gold-silver",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红宝石·蓝宝石",
+    "slug": "ruby-sapphire",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon GO",
+    "slug": null,
+    "seg": [
+     21,
+     23,
+     34,
+     42
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "勇者斗恶龙 Walk",
+    "slug": null,
+    "seg": [
+     42
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "魔戒",
+    "slug": null,
+    "seg": [
+     38
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "speaker",
+    "seg": [
+     5,
+     7,
+     9,
+     10,
+     14,
+     16
+    ]
+   },
+   {
+    "name": "落合阳一",
+    "slug": "ochiai-yoichi",
+    "role": "speaker",
+    "seg": [
+     6,
+     8,
+     12,
+     13,
+     15,
+     22
+    ]
+   },
+   {
+    "name": "SWITCH",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     11,
+     18,
+     27,
+     36,
+     41
+    ]
+   },
+   {
+    "name": "田尻智",
+    "slug": "tajiri-satoshi",
+    "role": "mentioned",
+    "seg": [
+     19
+    ]
+   },
+   {
+    "name": "山口胜弘",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     6
+    ]
+   },
+   {
+    "name": "幸村真佐男",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "三田村畯右",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "大辻清司",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "筱田守男",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "廖修平",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "平泽进",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     15
+    ]
+   },
+   {
+    "name": "野村达雄",
+    "slug": "nomura-tatsuo",
+    "role": "mentioned",
+    "seg": [
+     34
+    ]
+   },
+   {
+    "name": "横井军平",
+    "slug": "yokoi-gunpei",
+    "role": "mentioned",
+    "seg": [
+     37
+    ]
+   },
+   {
+    "name": "J.R.R.托尔金",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     38
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "programming",
+    "name": "程序实现",
+    "facet": "tech",
+    "seg": [
+     10
+    ],
+    "as": [
+     "编程"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     12
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     13
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     16
+    ],
+    "as": [
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     21
+    ],
+    "as": [
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     22
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     24
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     31,
+     33
+    ],
+    "as": [
+     "内存"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "debugging",
+    "name": "调试与除错",
+    "facet": "tech",
+    "seg": [
+     33
+    ],
+    "as": [
+     "漏洞"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     33
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     33
+    ],
+    "as": [
+     "等级"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     40
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     44
+    ],
+    "as": [
+     "品牌管理"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

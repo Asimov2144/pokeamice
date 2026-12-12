@@ -1,0 +1,553 @@
+{
+ "id": "scan-illustration-229-four-illustrators-roundtable",
+ "stem": "2021-01-18-scan-illustration-229-four-illustrators-roundtable",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 145
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙草",
+    "ndex": 2,
+    "seg": [
+     39,
+     40
+    ],
+    "as": [
+     "妙蛙草"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     9,
+     62,
+     63,
+     64,
+     66,
+     67
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "胖丁",
+    "ndex": 39,
+    "seg": [],
+    "as": [
+     "胖丁"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "阿罗拉椰蛋树",
+    "ndex": 103,
+    "seg": [
+     103
+    ],
+    "as": [
+     "阿罗拉椰蛋树"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡拉卡拉",
+    "ndex": 104,
+    "seg": [
+     42,
+     44,
+     45
+    ],
+    "as": [
+     "卡拉卡拉"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "独角犀牛",
+    "ndex": 111,
+    "seg": [
+     44,
+     46,
+     48
+    ],
+    "as": [
+     "独角犀牛"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "鲤鱼王",
+    "ndex": 129,
+    "seg": [
+     60,
+     87
+    ],
+    "as": [
+     "鲤鱼王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "百变怪",
+    "ndex": 132,
+    "seg": [
+     49,
+     50,
+     60
+    ],
+    "as": [
+     "百变怪"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "梦幻",
+    "ndex": 151,
+    "seg": [],
+    "as": [
+     "梦幻"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "顿甲",
+    "ndex": 232,
+    "seg": [],
+    "as": [
+     "顿甲"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "大颚蚁",
+    "ndex": 328,
+    "seg": [
+     76,
+     77
+    ],
+    "as": [
+     "大颚蚁"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "波加曼",
+    "ndex": 393,
+    "seg": [
+     68,
+     69,
+     71,
+     80
+    ],
+    "as": [
+     "波加曼"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "帝牙卢卡",
+    "ndex": 483,
+    "seg": [
+     73
+    ],
+    "as": [
+     "帝牙卢卡"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     4,
+     15,
+     22,
+     23
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "月刊Fami通Bros.",
+    "slug": null,
+    "seg": [
+     6
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "战斗之魂",
+    "slug": null,
+    "seg": [
+     142
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "姬野影丸",
+    "slug": "himeno-kagemaru",
+    "role": "speaker",
+    "seg": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     19
+    ]
+   },
+   {
+    "name": "齐藤光辉",
+    "slug": "saito-kouki",
+    "role": "speaker",
+    "seg": [
+     7,
+     9,
+     11,
+     25,
+     28,
+     32
+    ]
+   },
+   {
+    "name": "kirisAki",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     12,
+     14,
+     17,
+     24,
+     26,
+     33
+    ]
+   },
+   {
+    "name": "sowsow",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     15,
+     18,
+     20,
+     29,
+     31,
+     34
+    ]
+   },
+   {
+    "name": "众人",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     41,
+     92
+    ]
+   },
+   {
+    "name": "有田满弘",
+    "slug": "you-tian-man-hong",
+    "role": "mentioned",
+    "seg": [
+     8
+    ]
+   },
+   {
+    "name": "西田敦子",
+    "slug": "nishida-atsuko",
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": [
+     51
+    ]
+   },
+   {
+    "name": "小宫智和",
+    "slug": "komiya-tomokazu",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "坂上俊彦",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     0,
+     1,
+     6,
+     11,
+     20,
+     56
+    ],
+    "as": [
+     "插画",
+     "主视觉"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     1,
+     4,
+     5,
+     6,
+     9
+    ],
+    "as": [
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     1,
+     63,
+     79
+    ],
+    "as": [
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     6,
+     9,
+     39,
+     126,
+     141
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     11
+    ],
+    "as": [
+     "同人志"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "remake",
+    "name": "复刻与重制",
+    "facet": "process",
+    "seg": [
+     15
+    ],
+    "as": [
+     "复刻"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     28,
+     29
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     48,
+     81,
+     123,
+     125,
+     126,
+     128
+    ],
+    "as": [
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     51
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     51
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     56
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     60
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     67
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     112
+    ],
+    "as": [
+     "入社"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     124
+    ],
+    "as": [
+     "画面表现"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     126
+    ],
+    "as": [
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     136
+    ],
+    "as": [
+     "抽到"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     144
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

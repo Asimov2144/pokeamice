@@ -1,0 +1,657 @@
+{
+ "id": "interview-famitsu-2025-project-voltage-high-teto",
+ "stem": "2025-05-30-interview-famitsu-2025-project-voltage-high-teto",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 115
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     32,
+     64
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大葱鸭",
+    "ndex": 83,
+    "seg": [
+     64
+    ],
+    "as": [
+     "大葱鸭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "树才怪",
+    "ndex": 185,
+    "seg": [
+     64,
+     67
+    ],
+    "as": [
+     "树才怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美洛耶塔",
+    "ndex": 648,
+    "seg": [
+     71
+    ],
+    "as": [
+     "美洛耶塔"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "谜拟丘",
+    "ndex": 778,
+    "seg": [
+     64,
+     67
+    ],
+    "as": [
+     "谜拟丘"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 feat. 初音未来 Project VOLTAGE High↑",
+    "slug": null,
+    "seg": [
+     3,
+     8,
+     15,
+     40,
+     48
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 feat. 初音未来 Project VOLTAGE 18 Types/Songs",
+    "slug": null,
+    "seg": [
+     8
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Facade Question",
+    "slug": null,
+    "seg": [
+     4,
+     76,
+     89
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "进化进化进化",
+    "slug": null,
+    "seg": [
+     41
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "树才怪",
+    "slug": null,
+    "seg": [
+     64,
+     67
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "谜拟丘",
+    "slug": null,
+    "seg": [
+     64,
+     67
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "的场昴树",
+    "slug": "de-chang-ang-shu",
+    "role": "speaker",
+    "seg": [
+     9,
+     11,
+     13,
+     16,
+     18,
+     19
+    ]
+   },
+   {
+    "name": "佐佐木涉",
+    "slug": "sasaki-wataru",
+    "role": "speaker",
+    "seg": [
+     10,
+     14,
+     17,
+     22,
+     23,
+     27
+    ]
+   },
+   {
+    "name": "小山乃舞世",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     6,
+     57,
+     82,
+     91
+    ]
+   },
+   {
+    "name": "KEI",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     64,
+     76,
+     89
+    ]
+   },
+   {
+    "name": "竹",
+    "slug": "take",
+    "role": "mentioned",
+    "seg": [
+     72,
+     76
+    ],
+    "kind": "staff"
+   },
+   {
+    "name": "Satsuki",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     29,
+     76,
+     77,
+     78,
+     80
+    ]
+   },
+   {
+    "name": "读谷茜",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     29,
+     76,
+     77,
+     80
+    ]
+   },
+   {
+    "name": "DECO*27",
+    "slug": "deco-27",
+    "role": "mentioned",
+    "seg": [
+     30
+    ]
+   },
+   {
+    "name": "原口沙辅",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     41
+    ]
+   },
+   {
+    "name": "稻叶昙",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     42
+    ]
+   },
+   {
+    "name": "Iyowa",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     42
+    ]
+   },
+   {
+    "name": "Eve",
+    "slug": "eve",
+    "role": "mentioned",
+    "seg": [
+     45,
+     110
+    ]
+   },
+   {
+    "name": "Kanaria",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     110
+    ]
+   },
+   {
+    "name": "sasakure.UK",
+    "slug": "sasakure-uk",
+    "role": "mentioned",
+    "seg": [
+     110
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     0,
+     13,
+     14,
+     35,
+     44,
+     46
+    ],
+    "as": [
+     "携手",
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     1,
+     13
+    ],
+    "as": [
+     "BGM"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     1
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     1,
+     11,
+     13,
+     32,
+     34,
+     64
+    ],
+    "as": [
+     "插画",
+     "主视觉"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     1,
+     13
+    ],
+    "as": [
+     "音效"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     6,
+     33,
+     54,
+     57,
+     92
+    ],
+    "as": [
+     "同人",
+     "二次创作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     10,
+     14,
+     80
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     12,
+     13
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     14,
+     53
+    ],
+    "as": [
+     "联网"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     14,
+     55
+    ],
+    "as": [
+     "演唱会",
+     "交响"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     29
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     33
+    ],
+    "as": [
+     "续作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     35
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     35,
+     44,
+     95
+    ],
+    "as": [
+     "新鲜感",
+     "吃惊",
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     38
+    ],
+    "as": [
+     "企划阶段"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     40,
+     76
+    ],
+    "as": [
+     "打磨",
+     "完成度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     48
+    ],
+    "as": [
+     "升级"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     57
+    ],
+    "as": [
+     "版权"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     61,
+     63
+    ],
+    "as": [
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     63,
+     69,
+     70,
+     71,
+     72,
+     73
+    ],
+    "as": [
+     "劲敌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     64
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     71,
+     84
+    ],
+    "as": [
+     "超能力属性",
+     "火属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     78
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     81
+    ],
+    "as": [
+     "门槛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     83
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sound-hardware",
+    "name": "音源与机能",
+    "facet": "audio",
+    "seg": [
+     92
+    ],
+    "as": [
+     "音源"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     98
+    ],
+    "as": [
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     110
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

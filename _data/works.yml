@@ -269,6 +269,9 @@
 - name: 宝可梦冲刺赛
   icon: /assets/img/works/crop-pokemon-dash-official-site.png
   icon_credit: 官方标志（官网或存档截图裁切）
+- name: 宝可梦不可思议迷宫 青之救助队·赤之救助队
+  icon: /assets/img/works/bulba-mystery-dungeon-rescue-team-dx-icon.png
+  icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦不可思议迷宫 时之探险队·暗之探险队
   icon: /assets/img/works/bulba-pmd-time-icon.png
   icon2: /assets/img/works/bulba-pmd-darkness-icon.png
@@ -622,3 +625,48 @@
   placeholder: facility
   color: "#1b5e20"
   color2: "#f9a825"
+- name: "波尔凯尼恩与机巧的玛机雅娜"
+  placeholder: film
+  icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
+  icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
+- name: "剧场版 宝可梦 就决定是你了！"
+  placeholder: film
+  icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
+  icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
+- name: "阿尔宙斯 超克的时空"
+  placeholder: film
+  icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
+  icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
+- name: "宝可梦卡牌e"
+  placeholder: tcg
+  icon: /assets/img/works/ball-tcg.png
+  icon2: /assets/img/works/ball-tcg-2.png
+  icon_credit: 占位：宝可梦集换式卡牌游戏的经典标记
+- name: "宝可梦 feat. 初音未来 Project VOLTAGE 18 Types/Songs"
+  placeholder: other
+  icon: /assets/img/works/classic-placeholder.png
+  icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
+- name: "宝可梦 feat. 初音未来 Project VOLTAGE High↑"
+  placeholder: other
+  icon: /assets/img/works/classic-placeholder.png
+  icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
+- name: "宝可梦 feat. 初音未来 VOLTAGE Live!"
+  placeholder: other
+  icon: /assets/img/works/classic-placeholder.png
+  icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
+- name: "宝可梦 Smile"
+  placeholder: other
+  icon: /assets/img/works/classic-placeholder.png
+  icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
+- name: "皮卡丘你好吗"
+  placeholder: other
+  icon: /assets/img/works/classic-placeholder.png
+  icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
+- name: "宝可梦弹珠台"
+  placeholder: other
+  icon: /assets/img/works/classic-placeholder.png
+  icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
+- name: "宝可梦方块"
+  placeholder: other
+  icon: /assets/img/works/classic-placeholder.png
+  icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）

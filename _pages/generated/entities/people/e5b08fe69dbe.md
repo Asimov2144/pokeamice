@@ -1,0 +1,32 @@
+---
+title: "小松 - 人物"
+permalink: "/entities/people/e5b08fe69dbe/"
+layout: "single"
+search: false
+---
+
+<section class="resource-network-page">
+  <div class="resource-network-hero">
+    <p>人物</p>
+    <h2>小松</h2>
+    <span>1 篇文章 · 0 条评注 · 2011</span>
+  </div>
+  <div class="resource-network-jump">
+    <a href="/entities/people/">返回人物索引</a>
+    <a href="/timeline/">时间线</a>
+    <a href="/resource-graph/">关系图谱</a>
+  </div>
+  <section class="resource-network-section">
+    <h2>相关文章</h2>
+    <article class="resource-network-card">
+  <p>2011 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 睡眠の話</p>
+  <h3><a href="/gamefreak-staff/entry-232/">【工作日志】2011年聊聊睡眠与穴位</a></h3>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 初次见面，我是美术设计师マッツン（小松）。&lt;br 最近一直闷热难眠，大家晚上都有享受到高质量的睡眠吗？&lt;br 借此机会，今天我想和大家聊聊睡眠！ 前些日子刚做完体检，平时对健康不太上心的我，&lt;br 也唯独在这个时候格外留心起自己的身体。&lt;br 于是我查了不少健康相关的资料，其中最让我产生</span>
+</article>
+
+  </section>
+  <section class="resource-network-section">
+    <h2>相关评注</h2>
+    <p class="resource-network-empty">暂无评注。</p>
+  </section>
+</section>

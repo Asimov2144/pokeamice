@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ゲームフリーク20周年式典！</p>
   <h3><a href="/gamefreak-staff/entry-123/">【工作日志】2009年GAME FREAK创立20周年</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 突然想问问，大家都多大了？&lt;br 不管是十几岁的朋友，还是二十几岁的朋友，&lt;br 说不定也有六十几岁的朋友正在看这篇文章。 我叫なぎー（纳吉），今年26岁，入职第三年。大家好。 2009年4月20日，GAME FREAK纪念庆典举行了。&lt;br 要问是什么纪念庆典的话…… 没错，是GAME</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 突然想问一句，各位读者今年多大了呢？&lt;br 有十几岁的朋友，有二十几岁的朋友，&lt;br 说不定也有六十多岁的朋友正在阅读这篇文章吧。 大家好，我是今年26岁、步入入职第三年的なぎー（纳吉）。 2009年4月20日，GAME FREAK 举办了一场纪念庆典。&lt;br 要问是什么纪念庆典…… 没</span>
 </article>
 
   </section>

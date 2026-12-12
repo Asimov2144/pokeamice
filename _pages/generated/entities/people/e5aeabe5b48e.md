@@ -21,13 +21,13 @@ search: false
     <article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第193回</p>
   <h3><a href="/gamefreak-director/entry-193/">[GameFreak部长专栏] 第193回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 星期六不巧下起了雨。 在这样的天气里，我从东京赤羽桥站出发，望着东京塔前往音乐录音室！ 今年的电影可是宝可梦史</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 我去了音乐录音室！ 星期六不巧下起了雨。 就在这样的雨中，我从东京赤羽桥站出发，一边望着一旁的东京塔，一边前往</span>
 </article>
 
 <article class="resource-network-card">
   <p>2007 · gamefreak_director_column · 増田部長のめざめるパワー 第95回</p>
   <h3><a href="/gamefreak-director/entry-095/">[GameFreak部长专栏] 第95回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 8月7日（星期二），我去了在东京国际论坛举办的 “皮卡丘现场演出”！ 虽然是16点那一场，但人实在太多了！让我</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 8月7日（星期二），我去了在东京国际论坛举办的 “PIKACHU THE LIVE”（皮卡丘现场音乐会）！ 我</span>
 </article>
 
   </section>

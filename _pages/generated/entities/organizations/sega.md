@@ -1,5 +1,5 @@
 ---
-title: "SEGA（世嘉） - 组织"
+title: "Sega - 组织"
 permalink: "/entities/organizations/sega/"
 layout: "single"
 search: false
@@ -8,8 +8,8 @@ search: false
 <section class="resource-network-page">
   <div class="resource-network-hero">
     <p>组织</p>
-    <h2>SEGA（世嘉）</h2>
-    <span>1 篇文章 · 0 条评注 · 2015</span>
+    <h2>Sega</h2>
+    <span>1 篇文章 · 0 条评注 · 1996</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
@@ -19,8 +19,8 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
-  <p>2015 · interview_translation · ギアプロジェクト『TEMBO THE BADASS ELEPHANT』開発秘話</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-gear-tembo-turner/">GAME FREAK 官方访谈 齿轮企划特别篇：『TEMBO THE BADASS ELEPHANT』横版动作爆破开发秘话（James Turner × T.M.）</a></h3>
+  <p>1996 · interview_translation · Arcade Cabinets - A Look Back (1996)</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/">Arcade Game Magazine 1996：体感框体回望录——田尻智 × 串田理子街机访谈</a></h3>
   <span></span>
 </article>
 

@@ -1,0 +1,349 @@
+{
+ "id": "interview-gameblog-2014-oras-masuda-frankfurt",
+ "stem": "2014-10-14-interview-gameblog-2014-oras-masuda-frankfurt",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 13
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "大针蜂",
+    "ndex": 15,
+    "seg": [
+     6
+    ],
+    "as": [
+     "大针蜂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大比鸟",
+    "ndex": 18,
+    "seg": [
+     6
+    ],
+    "as": [
+     "大比鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     8
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呆壳兽",
+    "ndex": 80,
+    "seg": [
+     6
+    ],
+    "as": [
+     "呆壳兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蜥蜴王",
+    "ndex": 254,
+    "seg": [
+     6
+    ],
+    "as": [
+     "蜥蜴王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨沼怪",
+    "ndex": 260,
+    "seg": [
+     6
+    ],
+    "as": [
+     "巨沼怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "勾魂眼",
+    "ndex": 302,
+    "seg": [
+     6
+    ],
+    "as": [
+     "勾魂眼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "七夕青鸟",
+    "ndex": 334,
+    "seg": [
+     6
+    ],
+    "as": [
+     "七夕青鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "暴飞龙",
+    "ndex": 373,
+    "seg": [
+     6
+    ],
+    "as": [
+     "暴飞龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨金怪",
+    "ndex": 376,
+    "seg": [
+     6
+    ],
+    "as": [
+     "巨金怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝亚斯",
+    "ndex": 380,
+    "seg": [
+     6
+    ],
+    "as": [
+     "拉帝亚斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝欧斯",
+    "ndex": 381,
+    "seg": [
+     6
+    ],
+    "as": [
+     "拉帝欧斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盖欧卡",
+    "ndex": 382,
+    "seg": [
+     2,
+     8
+    ],
+    "as": [
+     "盖欧卡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "固拉多",
+    "ndex": 383,
+    "seg": [
+     2,
+     8
+    ],
+    "as": [
+     "固拉多"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "烈空坐",
+    "ndex": 384,
+    "seg": [
+     6
+    ],
+    "as": [
+     "烈空坐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "长耳兔",
+    "ndex": 428,
+    "seg": [
+     6
+    ],
+    "as": [
+     "长耳兔"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "差不多娃娃",
+    "ndex": 531,
+    "seg": [
+     6
+    ],
+    "as": [
+     "差不多娃娃"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蒂安希",
+    "ndex": 719,
+    "seg": [
+     6
+    ],
+    "as": [
+     "蒂安希"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
+    "slug": "oras",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红宝石·蓝宝石",
+    "slug": "ruby-sapphire",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 X·Y",
+    "slug": "x-y",
+    "seg": [
+     3,
+     4,
+     6,
+     12
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "增田顺一",
+    "slug": "masuda-junichi",
+    "role": "mentioned",
+    "seg": [
+     0,
+     10
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     0
+    ],
+    "as": [
+     "音乐创作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     0
+    ],
+    "as": [
+     "试玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "remake",
+    "name": "复刻与重制",
+    "facet": "process",
+    "seg": [
+     1,
+     2
+    ],
+    "as": [
+     "重制版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     2
+    ],
+    "as": [
+     "画面表现"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     6,
+     8
+    ],
+    "as": [
+     "超级进化"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     10
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "version-pair",
+    "name": "两个版本",
+    "facet": "system",
+    "seg": [
+     12
+    ],
+    "as": [
+     "双版本"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

@@ -20,7 +20,7 @@ search: false
     <h2>相关文章</h2>
     <article class="resource-network-card">
   <p>2017 · interview_translation · ゲームフリーク、技術開発への挑戦</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-rnd-2019/">GAME FREAK 官方专访 研究开发部篇（设立第 3 年）：引入多种技术，实现“想要精心打磨”（R.T. × Y.Y.）</a></h3>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-rnd-ta-taya-kk/">GAME FREAK 官方专访：面向次世代的挑战！研究开发部与技术美术（TA）的全新合流（田谷正夫 × K.K.）</a></h3>
   <span></span>
 </article>
 

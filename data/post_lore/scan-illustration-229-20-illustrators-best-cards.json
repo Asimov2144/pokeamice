@@ -1,0 +1,707 @@
+{
+ "id": "scan-illustration-229-20-illustrators-best-cards",
+ "stem": "2021-01-18-scan-illustration-229-20-illustrators-best-cards",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 83
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "水箭龟",
+    "ndex": 9,
+    "seg": [
+     44
+    ],
+    "as": [
+     "水箭龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     79,
+     80,
+     82
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呆呆兽",
+    "ndex": 79,
+    "seg": [
+     50
+    ],
+    "as": [
+     "呆呆兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呆壳兽",
+    "ndex": 80,
+    "seg": [
+     47,
+     50
+    ],
+    "as": [
+     "呆壳兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大舌贝",
+    "ndex": 90,
+    "seg": [
+     50
+    ],
+    "as": [
+     "大舌贝"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鬼斯通",
+    "ndex": 93,
+    "seg": [
+     24
+    ],
+    "as": [
+     "鬼斯通"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鲤鱼王",
+    "ndex": 129,
+    "seg": [
+     71,
+     74
+    ],
+    "as": [
+     "鲤鱼王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "菊石兽",
+    "ndex": 138,
+    "seg": [
+     22,
+     25
+    ],
+    "as": [
+     "菊石兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "急冻鸟",
+    "ndex": 144,
+    "seg": [
+     75
+    ],
+    "as": [
+     "急冻鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "闪电鸟",
+    "ndex": 145,
+    "seg": [
+     75
+    ],
+    "as": [
+     "闪电鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火焰鸟",
+    "ndex": 146,
+    "seg": [
+     75
+    ],
+    "as": [
+     "火焰鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛力露丽",
+    "ndex": 184,
+    "seg": [
+     18,
+     21
+    ],
+    "as": [
+     "玛力露丽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨钳螳螂",
+    "ndex": 212,
+    "seg": [
+     2
+    ],
+    "as": [
+     "巨钳螳螂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "幼基拉斯",
+    "ndex": 246,
+    "seg": [
+     39,
+     42
+    ],
+    "as": [
+     "幼基拉斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "太阳岩",
+    "ndex": 338,
+    "seg": [
+     13
+    ],
+    "as": [
+     "太阳岩"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "利欧路",
+    "ndex": 447,
+    "seg": [
+     14,
+     17
+    ],
+    "as": [
+     "利欧路"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "路卡利欧",
+    "ndex": 448,
+    "seg": [
+     17
+    ],
+    "as": [
+     "路卡利欧"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛纳霏",
+    "ndex": 490,
+    "seg": [
+     43,
+     46
+    ],
+    "as": [
+     "玛纳霏"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "坚果哑铃",
+    "ndex": 598,
+    "seg": [
+     13
+    ],
+    "as": [
+     "坚果哑铃"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "莱希拉姆",
+    "ndex": 643,
+    "seg": [
+     35,
+     38
+    ],
+    "as": [
+     "莱希拉姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "捷克罗姆",
+    "ndex": 644,
+    "seg": [
+     35,
+     38
+    ],
+    "as": [
+     "捷克罗姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "黏美龙",
+    "ndex": 706,
+    "seg": [
+     59,
+     62
+    ],
+    "as": [
+     "黏美龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "露奈雅拉",
+    "ndex": 792,
+    "seg": [
+     63,
+     66
+    ],
+    "as": [
+     "露奈雅拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛夏多",
+    "ndex": 802,
+    "seg": [
+     55,
+     58
+    ],
+    "as": [
+     "玛夏多"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "贪心栗鼠",
+    "ndex": 819,
+    "seg": [
+     27,
+     30
+    ],
+    "as": [
+     "贪心栗鼠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雪吞虫",
+    "ndex": 872,
+    "seg": [
+     13
+    ],
+    "as": [
+     "雪吞虫"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     3,
+     7,
+     11,
+     15
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "剧场版 宝可梦 就决定是你了！",
+    "slug": null,
+    "seg": [
+     58
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "木村直代",
+    "slug": "kimura-naoyo",
+    "role": "speaker",
+    "seg": [
+     21
+    ]
+   },
+   {
+    "name": "楠部文",
+    "slug": "kusube-aya",
+    "role": "speaker",
+    "seg": [
+     25
+    ]
+   },
+   {
+    "name": "小宫智和",
+    "slug": "komiya-tomokazu",
+    "role": "speaker",
+    "seg": [
+     34
+    ]
+   },
+   {
+    "name": "斋藤直葵",
+    "slug": "saito-naoki",
+    "role": "speaker",
+    "seg": [
+     38
+    ]
+   },
+   {
+    "name": "Saya Tsuruta",
+    "slug": "tsuruta-saya",
+    "role": "speaker",
+    "seg": [
+     62
+    ]
+   },
+   {
+    "name": "长泽真",
+    "slug": "nagasawa-shin",
+    "role": "speaker",
+    "seg": [
+     66
+    ]
+   },
+   {
+    "name": "马场由起子",
+    "slug": "baba-yukiko",
+    "role": "speaker",
+    "seg": [
+     74
+    ]
+   },
+   {
+    "name": "村山龙大",
+    "slug": "murayama-ryuta",
+    "role": "speaker",
+    "seg": [
+     82
+    ]
+   },
+   {
+    "name": "Anesaki Dynamic",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     5
+    ]
+   },
+   {
+    "name": "Hideki Ishikawa",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "伊里日叶",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     13
+    ]
+   },
+   {
+    "name": "江川晃",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     17
+    ]
+   },
+   {
+    "name": "Akira Komayama",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     30
+    ]
+   },
+   {
+    "name": "Sanosuke Sakuma",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     42
+    ]
+   },
+   {
+    "name": "佐藤成美",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     46
+    ]
+   },
+   {
+    "name": "Shibuzoh",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     50
+    ]
+   },
+   {
+    "name": "SUI",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     54
+    ]
+   },
+   {
+    "name": "chibi",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     58
+    ]
+   },
+   {
+    "name": "つるたさや",
+    "slug": "tsuruta-saya",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "nagimiso",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     70
+    ]
+   },
+   {
+    "name": "HYOGONOSUKE",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     78
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     0,
+     1,
+     12,
+     17,
+     20,
+     24
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     1,
+     3,
+     7,
+     11,
+     15
+    ],
+    "as": [
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     4,
+     41,
+     70,
+     81
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     8,
+     70
+    ],
+    "as": [
+     "玩具",
+     "商品化"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     20,
+     37,
+     65,
+     69
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     24
+    ],
+    "as": [
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     25,
+     74,
+     82
+    ],
+    "as": [
+     "手绘",
+     "画材"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     29,
+     65
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     33
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     46
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     58
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "pokemon-design",
+    "name": "宝可梦设计",
+    "facet": "design",
+    "seg": [
+     61,
+     65,
+     81
+    ],
+    "as": [
+     "宝可梦设计",
+     "怪物设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     81
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

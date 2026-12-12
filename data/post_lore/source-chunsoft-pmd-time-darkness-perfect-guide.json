@@ -1,0 +1,164 @@
+{
+ "id": "source-chunsoft-pmd-time-darkness-perfect-guide",
+ "stem": "2007-11-15-source-chunsoft-pmd-time-darkness-perfect-guide",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "article",
+ "body": {
+  "kind": "markdown",
+  "n": 7
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "森林蜥蜴",
+    "ndex": 253,
+    "seg": [
+     4
+    ],
+    "as": [
+     "森林蜥蜴"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦不可思议迷宫 时之探险队·暗之探险队",
+    "slug": "mystery-dungeon-explorers-of-time-and-explorers-of-darkness",
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "长畑成一郎",
+    "slug": "nagahata-seiichiro",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "富江慎一郎",
+    "slug": "tomie-shinichiro",
+    "role": "mentioned",
+    "seg": [
+     2,
+     7
+    ]
+   },
+   {
+    "name": "石神宏紀",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "川村久仁美",
+    "slug": "kawamura-kunimi",
+    "role": "mentioned",
+    "seg": [
+     2,
+     7
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     2
+    ],
+    "as": [
+     "ダンジョン"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     2
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mystery",
+    "name": "神秘感",
+    "facet": "design",
+    "seg": [
+     4
+    ],
+    "as": [
+     "神秘感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "version-pair",
+    "name": "两个版本",
+    "facet": "system",
+    "seg": [
+     4
+    ],
+    "as": [
+     "两版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "wireless",
+    "name": "无线与擦肩",
+    "facet": "tech",
+    "seg": [
+     4
+    ],
+    "as": [
+     "无线通信"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     7
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "guides",
+    "name": "攻略文化",
+    "facet": "audience",
+    "seg": [
+     7
+    ],
+    "as": [
+     "攻略本"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

@@ -20,8 +20,8 @@ search: false
     <h2>相关文章</h2>
     <article class="resource-network-card">
   <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ポケモンプラチナバトル大会開催</p>
-  <h3><a href="/gamefreak-staff/entry-99/">【工作日志】2008年宝可梦白金对战大会</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 你好。&lt;br 我是策划人员いわし（沙丁鱼）。 突然想问问大家，玩宝可梦时，什么时候最投入呢？&lt;br 是收集图鉴的时候？&lt;br 是参加华丽大赛的时候？&lt;br 还是随着剧情发展的时候？&lt;br 比如把盒子塞满皮皮和溶食兽？？&lt;br 宝可梦有各种各样的玩法，不过我肯定选对战！ 宝可梦对战从明年开</span>
+  <h3><a href="/gamefreak-staff/entry-99/">【工作日志】2008年《宝可梦 白金》对战大会</a></h3>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好。&lt;br 我是策划いわし（沙丁鱼）。 突然想问问大家，玩宝可梦时，哪个环节最让大家热血沸腾呢？&lt;br 是收集图鉴的时候？&lt;br 是参加华丽大赛的时候？&lt;br 抑或是推进剧情的时候？&lt;br 还是把盒子塞满皮皮和溶食兽？？&lt;br 宝可梦有许许多多的玩法，不过いわし肯定选对战！ 宝可梦对</span>
 </article>
 
   </section>

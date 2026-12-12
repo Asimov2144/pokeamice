@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · タイ行ってきました！</p>
   <h3><a href="/gamefreak-staff/entry-83/">【工作日志】2008年泰国旅行记</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 你好，我是カニ子（蟹子）。 之前也写过箱根旅行的事，&lt;br 我可是无论国内国外都非常喜欢旅行的！&lt;br 上周请了带薪假，去泰国玩了三晚四天！&lt;br 从日本坐飞机大约要6个小时。&lt;br 那里是四季如夏的国家，不过现在正值雨季，热得和日本差不多。 &lt;figure class=&quot;gf-lega</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是カニ子（蟹子）。 之前也写过箱根旅行的事，&lt;br 其实无论国内还是国外，我都非常喜欢旅行！&lt;br 上周请了带薪年假，去泰国玩了四天三晚！&lt;br 从日本坐飞机大约要6个小时。&lt;br 那里是个四季如夏的国家，不过现在正值雨季，热得跟日本差不多。 &lt;figure class=&quot;gf</span>
 </article>
 
   </section>

@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · それぞれの冬’09！</p>
   <h3><a href="/gamefreak-staff/entry-106/">【工作日志】2009年冬日假期记录</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 你好，我是负责网页开发的カニ子（蟹子）。&lt;br 假期结束后的固定企划。“大家放假期间都做了些什么？”我去问了问&lt;br GAME FREAK 的各位工作人员。 &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefreak-</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是负责网站开发的カニ子（蟹子）。&lt;br 又到了收假后的惯例企划。我问了问 GAME FREAK 的各位同事：&lt;br “大家放假期间都做了些什么？” &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefreak-</span>
 </article>
 
   </section>

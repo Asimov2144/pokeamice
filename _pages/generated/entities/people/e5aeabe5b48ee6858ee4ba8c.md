@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>人物</p>
     <h2>宫崎慎二</h2>
-    <span>1 篇文章 · 0 条评注 · 2011</span>
+    <span>2 篇文章 · 0 条评注 · 2011 / 1998</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/people/">返回人物索引</a>
@@ -21,7 +21,13 @@ search: false
     <article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第202回</p>
   <h3><a href="/gamefreak-director/entry-202/">[GameFreak部长专栏] 第202回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 战斗基因M，你看了吗？ 有人会问：“那是什么？”！！ 你没看《宝可梦大爆笑！》吧？？ 每周都要看哦——！ 前些</span>
+  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 《战斗基因M》，大家看了吗？ 心里想着“那是什么？”的人！！ 你没看《宝可梦 Smash！》吧？？ 每周都要看</span>
+</article>
+
+<article class="resource-network-card">
+  <p>1998 · interview_translation · 劇場版ポケットモンスター ミュウツーの逆襲 劇場パンフレット（Internet Archive）</p>
+  <h3><a href="/访谈翻译/翻译/官方档案/scan-toho-m01-pamphlet-mewtwo-strikes-back/">1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子：监修石原恒和首映寄语、1996诞生解说、故事导读与演职员全录</a></h3>
+  <span></span>
 </article>
 
   </section>

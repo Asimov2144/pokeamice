@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦XD 暗之旋风 黑暗洛奇亚</h2>
-    <span>2 篇文章 · 0 条评注 · 2026 / 2005</span>
+    <span>3 篇文章 · 0 条评注 · 2026 / 2005</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -21,6 +21,12 @@ search: false
     <article class="resource-network-card">
   <p>2026 · interview_translation · Tsukasa Tawada: A Peek Into the Mind of a Composer</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/">Dr. Pez 2026：作曲家多和田吏访谈</a></h3>
+  <span></span>
+</article>
+
+<article class="resource-network-card">
+  <p>2026 · interview_translation · 【ポケモン30周年記念コラム】ポケモンと歩いた30年を振り返る（2005-2006年）。DS世代へ“ポケパーク”、ダーク・ルギア、映画のルカリオ、そして『ダイヤモンド・パール』</p>
+  <h3><a href="/翻译/interview-dengeki-30th-ep11-2005-2006-pokepark-dp/">与宝可梦同行的30年 第11回 【2005～2006年】迈向DS时代：“PokéPark”、黑暗洛奇亚、路卡利欧与《钻石·珍珠》</a></h3>
   <span></span>
 </article>
 

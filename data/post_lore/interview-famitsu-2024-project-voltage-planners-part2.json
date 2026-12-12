@@ -1,0 +1,432 @@
+{
+ "id": "interview-famitsu-2024-project-voltage-planners-part2",
+ "stem": "2024-03-13-interview-famitsu-2024-project-voltage-planners-part2",
+ "rev": 1,
+ "built": "2026-12-13",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 106
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     35,
+     86
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大葱鸭",
+    "ndex": 83,
+    "seg": [
+     86
+    ],
+    "as": [
+     "大葱鸭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "幸福蛋",
+    "ndex": 242,
+    "seg": [
+     33,
+     34
+    ],
+    "as": [
+     "幸福蛋"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "波加曼",
+    "ndex": 393,
+    "seg": [
+     78
+    ],
+    "as": [
+     "波加曼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "好胜蟹",
+    "ndex": 739,
+    "seg": [
+     74,
+     75
+    ],
+    "as": [
+     "好胜蟹"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 feat. 初音未来 Project VOLTAGE",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "的场昴树",
+    "slug": "de-chang-ang-shu",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "佐佐木涉",
+    "slug": "sasaki-wataru",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "DECO*27",
+    "slug": "deco-27",
+    "role": "mentioned",
+    "seg": [
+     32
+    ]
+   },
+   {
+    "name": "PinocchioP",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "marasy",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     18
+    ]
+   },
+   {
+    "name": "iyowa",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     19
+    ]
+   },
+   {
+    "name": "Nayutalien",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     33
+    ]
+   },
+   {
+    "name": "Kairiki Bear",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     21,
+     33
+    ]
+   },
+   {
+    "name": "Eve",
+    "slug": "eve",
+    "role": "mentioned",
+    "seg": [
+     3,
+     25,
+     28,
+     29,
+     31,
+     46
+    ]
+   },
+   {
+    "name": "Rella",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     29,
+     46
+    ]
+   },
+   {
+    "name": "sasakure.UK",
+    "slug": "sasakure-uk",
+    "role": "mentioned",
+    "seg": [
+     2,
+     45,
+     46,
+     47,
+     48,
+     49
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     3
+    ],
+    "as": [
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     3,
+     8,
+     16,
+     23,
+     27,
+     28
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     10,
+     35,
+     74,
+     104
+    ],
+    "as": [
+     "色彩",
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     10,
+     29,
+     69,
+     80
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     15,
+     59
+    ],
+    "as": [
+     "打磨",
+     "品质"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     16,
+     26,
+     46,
+     54,
+     69,
+     72
+    ],
+    "as": [
+     "携手",
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     21
+    ],
+    "as": [
+     "全国图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     22
+    ],
+    "as": [
+     "运气"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     31
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     35
+    ],
+    "as": [
+     "超能力属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     39,
+     65
+    ],
+    "as": [
+     "BGM"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     46,
+     48
+    ],
+    "as": [
+     "音效"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     48
+    ],
+    "as": [
+     "通关"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "postgame",
+    "name": "通关之后",
+    "facet": "system",
+    "seg": [
+     48
+    ],
+    "as": [
+     "通关后"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     55
+    ],
+    "as": [
+     "周边商品"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     72
+    ],
+    "as": [
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     75
+    ],
+    "as": [
+     "劲敌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     76,
+     78
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

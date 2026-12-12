@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2011 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 初！</p>
   <h3><a href="/gamefreak-staff/entry-233/">【工作日志】2011年首次挑战交响乐演出</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是じだぬ。 虽然已经过去相当一段时间了……&lt;br 前几天，我去参加了“PRESS START 2011”！ 可能有很多人已经知道了，PRESS START是&lt;br 不论硬件、厂商，还是作品的新旧，&lt;br 将日本游戏音乐汇集在一起的管弦乐音乐会。&lt;br 今年已经是这项活动举办的第</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是 Jidanu。 虽然已经过去好一阵子了……&lt;br 前些日子，我去听了“PRESS START 2011”！ 或许大家之中已经有不少人知晓，PRESS START 是一场&lt;br 跨越主机平台、厂商与作品新旧，&lt;br 汇聚日本游戏音乐的交响音乐会。&lt;br 今年已经是这项活动举办</span>
 </article>
 
   </section>

@@ -21,7 +21,7 @@ search: false
     <article class="resource-network-card">
   <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 世田谷線のミニチュア</p>
   <h3><a href="/gamefreak-staff/entry-59/">【工作日志】2008年世田谷线微缩摄影</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 初次见面，我是兼任音效制作的策划『っゃっゃ』。&lt;br 最近买到了心心念念的数码单反相机，开心得不得了。 那么，&lt;br 事出突然，我试着做了一张“世田谷线微缩模型”！ &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefr</span>
+  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 初次见面，我是兼任音效与策划的“Tsuyatsuya”。&lt;br 最近买到了朝思暮想的数码单反相机，整天乐呵呵的。 那么，&lt;br 虽然有点突然，但我试着做了一个“世田谷线微缩模型”！ &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/image</span>
 </article>
 
   </section>

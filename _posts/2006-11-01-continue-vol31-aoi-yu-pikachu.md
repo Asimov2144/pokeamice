@@ -31,6 +31,15 @@ issue: 2006 vol.31
 interviewee: 苍井优
 translator: Qwen-VL-OCR 识别 / DeepSeek 校对初译 / 待人工复核
 summary: 苍井优谈到童年时哥哥唱的宝可梦歌曲、自己的游戏习惯，以及在《Dr.科托诊疗所》外景期间学做饭的经历。
+entities:
+  people:
+    - 苍井优
+    - 犬山犬子
+  works:
+    - 宝可梦 钻石·珍珠
+    - 宝可梦 金·银
+  organizations:
+    - CONTINUE
 title_ja: 蒼井優 ♥ ピカチュウ
 source_pages: P.14–15（照片页与访谈页）
 pending_review_regions: 0

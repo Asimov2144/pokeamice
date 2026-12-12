@@ -1,5 +1,5 @@
 ---
-title: "7-Eleven - 组织"
+title: "台湾7-Eleven - 组织"
 permalink: "/entities/organizations/7-eleven/"
 layout: "single"
 search: false
@@ -8,8 +8,8 @@ search: false
 <section class="resource-network-page">
   <div class="resource-network-hero">
     <p>组织</p>
-    <h2>7-Eleven</h2>
-    <span>1 篇文章 · 0 条评注 · 2008</span>
+    <h2>台湾7-Eleven</h2>
+    <span>1 篇文章 · 0 条评注 · 2021</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
@@ -19,9 +19,9 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
-  <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · それぞれの夏</p>
-  <h3><a href="/gamefreak-staff/entry-84/">【工作日志】2008年各自的夏日时光</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 我是负责网站的カニ子（蟹子）。上周大家一起放了盂兰盆假期！&lt;br 我照例问了问 GAME FREAK 的大家：“都去哪儿了？做了些什么？” &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefreak-legacy/st</span>
+  <p>2021 · interview_translation · 誰かとポケモンを遊びたくなったら？　コンビニという新しい選択肢</p>
+  <h3><a href="/官方档案/专题报道/corporate-topic-06-taiwan-7-eleven-pokemon-theme-store/">株式会社宝可梦 官方专题 06：想和人一起玩宝可梦？台湾 7-ELEVEN 主题门店的新选择</a></h3>
+  <span></span>
 </article>
 
   </section>
