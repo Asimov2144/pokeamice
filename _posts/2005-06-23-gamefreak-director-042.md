@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2005/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-042
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -48,37 +48,37 @@ entities:
 
 并不是只要优先考虑功能和操作性就行了。
 
-通篇从一部作品、一个商品的角度去思考时，
+从整体出发，把它当作一部作品、一件商品来思考时，
 
 需要一边考虑整体平衡，
 
 一边慢慢地、从容地打磨。
 
-举音乐为例，就像 CD 专辑一样。
+拿音乐来打比方，就像 CD 专辑一样。
 
-从激烈的曲子到抒情曲，种类丰富多样，对吧。
+从激烈的曲子到抒情曲，风格丰富多样，对吧。
 
-如果所有曲子都一样，会让人疲惫，
+如果所有曲子都一样，会让人觉得累，
 
-做得过头不行，做得不够也不行。
+做得过头不行，做得不够也不行呢。
 
-从操作性来想，
+从操作性的角度来看，
 
-即使会觉得“不好操作”“不够体贴”“不方便”等等，
+即使有时会觉得“不好操作”“不够贴心”“不方便”，
 
-这种价值观也是因人而异，
+这种价值观也是因人而异的，
 
 我觉得关键在于，究竟是谁会这么想。
 
 “澳大利亚的孩子真的会这么想吗？”这样的疑问。
 
-这才是重要的。
+这才是真正重要的。
 
-所谓方便，正是因为有不方便才成立。
+所谓方便，正是因为有不方便才存在的。
 
-我认为，觉得不方便这件事，也是设计的一部分。
+我认为，感到不方便这件事，也是设计的一部分。
 
-那么，就这样。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

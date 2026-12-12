@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-009
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -44,35 +44,35 @@ entities:
 
 ## 中文译文
 
-我去海外了。
+我刚去了一趟海外。
 
-一去海外，就会从伙伴们那里听到很多令人兴奋的故事，
+每次去海外，都能从伙伴们那里听到许多令人振奋的话题，
 
 果然，外国人的价值观真的很有意思。
 
-明明人出生时的价值观应该是一样的，
+明明人出生时的价值观本该是一样的，
 
-却因为教育、社会和文化的差异，
+却因为教育、社会与文化的差异，
 
-不知不觉间，价值观就发生了变化。
+不知不觉间，价值观就产生了变化。
 
-不过，世界各地竟然会有这么大的差异，真的很有意思。
+不过，世界各地竟然存在这么大的差异，真的很有意思。
 
-就连游戏也是这样，
+做游戏也是如此，
 
 “这是一个重视什么的世界？”
 
-因为这一点不同，构思也会随之改变，对吧。
+只要这一点不同，构思也会随之改变呢。
 
-改变价值观，就会产生新的创意、新的玩法和新的机制。
+转换价值观，就能催生出新的创意、玩法与机制。
 
-我每次去海外，都会一边想着这些。
+每次去海外，我都怀着这样的感受。
 
 ……不过……
 
-换个角度想，我又觉得：“日本人的价值观真的很有意思。”
+换个角度想想，我又觉得：“日本人的价值观真的很有意思。”
 
-那么，就这样。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

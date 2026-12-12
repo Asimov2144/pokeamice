@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/12/index.html
   source_type: official_blog
 gf_archive_id: masuda-026
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -46,25 +46,25 @@ entities:
 
 上周，GAME FREAK 举办了年终聚会。
 
-每年我都会想，许多伙伴聚在一起玩的游戏就是开心。
+每年我都会感叹，一大群伙伴聚在一起玩乐，真是开心啊。
 
-我们会包下下北泽的一个地方，
+我们公司的年终聚会，会包下下北泽的一个场地，
 
-在那里举办游戏大会。
+热热闹闹地办一场游戏大会。
 
-所谓的游戏，包括画画、答题之类的各种有趣项目。
+这里说的游戏，有画画、猜谜问答之类的，花样百出，特别有意思。
 
-真让人感叹，能做出这些活动的，都是非常懂得如何玩乐的工作人员啊。
+我由衷感叹，这些环节果然是深谙玩乐之道的员工们策划出来的啊。
 
-正因为人多，才有只有人多时才能玩的游戏。
+正因为人多，才能玩出只有人多才玩得起来的乐趣。
 
-也正因为人多，才可以享受更多的交谈。
+也正因为大家齐聚一堂，才更要尽情享受热热闹闹的聊天。
 
-但我最近觉得，这样的事情似乎正在减少呢。
+但我觉得，这样的机会最近似乎越来越少了呢。
 
-接下来还有圣诞节、大扫除、元旦，活动也会越来越多。
+接下来还有圣诞节、年底大扫除、新年，各种活动也会多起来。
 
-大家都大声喊出来！一起尽情享受吧！
+大家都大声喊出来！尽情玩个痛快吧！
 
 那么，回头见！
 

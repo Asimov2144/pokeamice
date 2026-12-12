@@ -18,9 +18,9 @@ gf_entry_title: 【日记】东京宝可梦中心焕新见闻
 gf_archive: 2004-08
 gf_categories:
 - 日記
-summary: 增田顺一走访重新装修的东京宝可梦中心，从母子购物的场景出发，想到让大人和孩子都想要、还能用于游戏的点子。
+summary: 增田顺一走访翻新重开的东京宝可梦中心，从母子购物的场景出发，想到能同时吸引家长与孩子、还能融入游戏的创意。
 gf_translation_title: 【日记】东京宝可梦中心焕新见闻
-gf_translation_summary: 增田顺一走访重新装修的东京宝可梦中心，从母子购物的场景出发，想到让大人和孩子都想要、还能用于游戏的点子。
+gf_translation_summary: 增田顺一走访翻新重开的东京宝可梦中心，从母子购物的场景出发，想到能同时吸引家长与孩子、还能融入游戏的创意。
 search: true
 source:
   title: 増田部長のめざめるパワー 第12回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-012
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -44,39 +44,39 @@ entities:
 
 ## 中文译文
 
-东京宝可梦中心重新装修了，
+东京宝可梦中心重新装修开业了，
 
-所以我今天去了一趟。
+我今天去了一趟。
 
-比以前更容易看清楚，也变得更漂亮了。
+店里的陈列比以前更一目了然，也变得更漂亮了。
 
-不过嘛，真是人山人海。
+不过嘛，真是人山人海，到处都是人。
 
-几乎到处都是妈妈和孩子的组合。
+店里几乎全是妈妈带着孩子的组合。
 
 这是为什么呢？
 
-于是，孩子拿着篮子，把想要的东西放进去，
+而且，孩子提着购物篮，往里放自己想要的东西，
 
-然后接受妈妈检查。大概就是这种感觉。
+然后再接受“妈妈审核”。大概就是这种感觉。
 
-我看着这一幕，
+看着这一幕，
 
-不由得想，要是能有连妈妈也会更想要的东西就好了啊。
+我不禁心想：要是能多些让妈妈也更想要的东西就好了啊。
 
-母子两个人都想要的东西。
+母子俩都想要的东西。
 
 会是什么呢？
 
-有时正是从这样问自己的问题开始，
+像这样向自己发问的过程中，
 
-“这个不是也能在游戏里用嘛！”
+有时就会冒出“这个不是也能用到游戏里嘛！”
 
-这样的点子就会诞生。
+这样的点子。
 
 请务必试试看！
 
-那么，回头见！
+那么，再见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【设定资料】剧场版角色设计稿
+title: 【设定资料】《比克提尼与黑英雄 捷克罗姆》《比克提尼与白英雄 莱希拉姆》角色设计稿
 date: '2011-08-01'
 permalink: /gamefreak-art/entry-226/
 categories:
@@ -21,12 +21,12 @@ gf_blog_categories:
 archive_type: gamefreak_legacy_blog
 gf_legacy_blog: art
 gf_legacy_post_id: 226
-gf_entry_title: 【设定资料】剧场版角色设计稿
+gf_entry_title: 【设定资料】《比克提尼与黑英雄 捷克罗姆》《比克提尼与白英雄 莱希拉姆》角色设计稿
 gf_original_title: 「ビクティニと黒き英雄 ゼクロム」「ビクティニと白き英雄 レシラム」デザイン画
-gf_translation_title: 【设定资料】剧场版角色设计稿
+gf_translation_title: 【设定资料】《比克提尼与黑英雄 捷克罗姆》《比克提尼与白英雄 莱希拉姆》角色设计稿
 translation_available: true
-summary: 杉森建分享比克提尼剧场版原创角色设计，介绍大地之民的造型、服饰与战斗大会训练家。
-translation_status: openai-machine-translated
+summary: 杉森建公开比克提尼剧场版的动画原创角色设计稿，分享德雷多、卡莉塔、姜塔等大地之民与对战大会训练家的造型思路。
+translation_status: proofread
 search: true
 source:
   title: 杉森建のお絵かき日和 · 「ビクティニと黒き英雄 ゼクロム」「ビクティニと白き英雄 レシラム」デザイン画
@@ -44,71 +44,69 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-剧场版宝可梦 Best Wishes<br>
+剧场版宝可梦 超级愿望<br>
 
-「比克提尼与黑英雄 捷克罗姆」「比克提尼与白英雄 莱希拉姆」<br>
+《比克提尼与黑英雄 捷克罗姆》《比克提尼与白英雄 莱希拉姆》<br>
 
 今年也来公开动画原创角色设计稿！
 
-※由于是原案设计，和实际使用的角色在<br>
+※由于是原案设计，与实际使用的角色在<br>
 
-细节、颜色等方面有所不同
+细节和配色等方面会有所不同
 
 评论：杉森建
 
-■德雷德<br>
+■德雷多<br>
 
-这次故事舞台所在的城镇“艾因托克”周边，感觉海拔相当高，所以我将生活在那里的“大地之民”设想成居住在安第斯等高地的民族。<br>
+这次作为故事舞台的城镇“艾茵多奥克”周边看起来海拔相当高，因此生活在那里的“大地之民”，我是以安第斯等高地民族为原型来构想的。<br>
 
-他们的特点是轮廓深邃的脸庞，以及采用色彩鲜艳的毛织物制成的服装。<br>
+他们的特征在于轮廓深邃的五官，以及色彩缤纷的毛织物服饰。<br>
 
-德雷德被描绘成一个意志坚定的男人。为了让仰拍构图看起来更帅气，我把他的鼻子画成鹰钩鼻，还确定了头发翘起的角度。<br>
+德雷多被刻画成一名意志坚定的男子，为了让他在仰拍构图中显得帅气利落，我特意把他画成鹰钩鼻，并反复敲定了头发翘起的角度。<br>
 
-另外，我还设想他的头发是在流浪途中经历了过于艰苦的旅程后，有一半变白了……
+另外，他的头发在我的设想里，是因为流浪旅途太过艰苦而白了一半……我是抱着这种印象去画的。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/226/dred-240555b0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/226/s_dred-727c389a.jpg" alt="ドレッド" loading="lazy"></a></figure>
 
 ■卡莉塔<br>
 
-我想让她戴上安第斯地区那种带耳朵的帽子，所以目标是采用不太显眼的发型，让帽子的可爱更加突出。<br>
+因为想让她戴上安第斯地区那种带护耳的帽子，所以我特意设计了低调收敛的发型，好衬托出帽子的可爱之处。<br>
 
-另外，艾莉丝的设计比较不暴露，所以就让她负责迷你裙……
+此外，因为艾莉丝的造型露肤度较低，迷你裙担当的重任就交给她了……
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/226/karita-1cb15f05.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/226/s_karita-721b2c30.jpg" alt="カリータ" loading="lazy"></a></figure>
 
-■詹塔<br>
+■姜塔<br>
 
-她经营着一家面向游客的商店，所以和其他角色相比，穿着更像民族服装。<br>
+她经营着面向游客的商店，所以和其他角色相比，穿得更有民族服饰的感觉。<br>
 
-设计她和卡莉塔时，我有意识地体现了母女关系，不过她和德雷德相似的地方倒是不多。<br>
+设计时我特意照应了她和卡莉塔之间的母女关系，不过她和德雷多长得像的地方倒是不多呢。<br>
 
-瀑布吊坠是我以“大地之民的王国”过去曾经是一片有美丽瀑布流淌的土地为构想，设计出的象征性标记。
+瀑布造型的吊坠，是我设想“大地之民的王国”昔日曾是一片飞瀑流泉的美丽土地，借此设计出的象征徽记。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/226/janta-57b97a4b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/226/s_janta-54046f3f.jpg" alt="ジャンタ" loading="lazy"></a></figure>
 
-■莫蒙特<br>
+■莫孟多<br>
 
-镇长先生。虽然是相当典型的“镇长”形象，不知道大家觉得怎么样。<br>
+镇长先生。算是相当经典的“镇长”印象，不知道大家觉得怎么样。<br>
 
-因为是丰收祭，所以打了领结，感觉比平时更讲究打扮。
+因为赶上收获祭，他还系了蝴蝶结领结，穿得比平时更讲究一些。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/226/momont-3a18514f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/226/s_momont-c23c623e.jpg" alt="モーモント" loading="lazy"></a></figure>
 
-■战斗大会的训练家们<br>
+■对战大会的训练家们<br>
 
-他们在剧中连名字都没有出现，戏份也不多，不过姑且设定为<br>
+他们在正片里连名字都没提到，戏份也不多，不过姑且还是做了如下设定：<br>
 
-・玛可（使用君主蛇，是个可爱的女孩）<br>
+· 玛可（使用君主蛇，可爱的女孩子）<br>
 
-・达吉（考虑到炎武王的体格，是个体型偏壮的男孩）<br>
+· 达树（呼应炎武王的体格，体型敦实的男孩子）<br>
 
-・利克（使用大剑鬼，是个帅气的英俊男孩）<br>
+· 利克（使用大剑鬼，帅气俊朗的男孩子）<br>
 
-这样的设定。<br>
+他们并不是艾茵多奥克本地居民，而是为了参加对战大会从其他城镇赶来的孩子，所以我照着合众地区的特色，表现出各族裔汇聚一堂的感觉。<br>
 
-他们并非居住在艾因托克，而是为了参加战斗大会从其他城镇来的孩子，所以我把他们设计成聚集了各种族裔、很有合众风情的感觉。<br>
-
-每个人的基础想法都是：如果这个宝可梦是自己的伙伴，那会是怎样的性格，又会穿什么样的时装呢……不过，如果简单地像拟人化那样使用和宝可梦相同的配色，站在宝可梦旁边时整体平衡会不太好，所以配色都稍微错开了一点。
+每个人的设计基础，都是去设想“如果搭档是这只宝可梦，会是什么性格、穿什么风格的衣服呢……”不过，要是像拟人化那样照搬宝可梦的配色，站在宝可梦身旁时画面观感会失衡，所以配色都刻意错开了一点。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/226/kidstr-9601019f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/226/s_kidstr-fc576a86.jpg" alt="バトル大会のトレーナーたち" loading="lazy"></a></figure>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【设定资料】剧场版三龙角色设计稿
+title: 【设定资料】《帝牙卢卡VS帕路奇亚VS达克莱伊》角色设计稿
 date: '2007-08-01'
 permalink: /gamefreak-art/entry-5/
 categories:
@@ -21,12 +21,12 @@ gf_blog_categories:
 archive_type: gamefreak_legacy_blog
 gf_legacy_blog: art
 gf_legacy_post_id: 5
-gf_entry_title: 【设定资料】剧场版三龙角色设计稿
+gf_entry_title: 【设定资料】《帝牙卢卡VS帕路奇亚VS达克莱伊》角色设计稿
 gf_original_title: 「ディアルガVSパルキアVSダークライ」デザイン画
-gf_translation_title: 【设定资料】剧场版三龙角色设计稿
+gf_translation_title: 【设定资料】《帝牙卢卡VS帕路奇亚VS达克莱伊》角色设计稿
 translation_available: true
-summary: 杉森建公开《帝牙卢卡VS帕路奇亚VS达克莱伊》的动画原创角色设计，分享男爵、爱丽丝等人的造型思路。
-translation_status: openai-machine-translated
+summary: 杉森建公开《帝牙卢卡VS帕路奇亚VS达克莱伊》的动画原创角色设计稿，分享艾伯特男爵、爱丽丝、东尼欧等人的造型思路。
+translation_status: proofread
 search: true
 source:
   title: 杉森建のお絵かき日和 · 「ディアルガVSパルキアVSダークライ」デザイン画
@@ -36,7 +36,7 @@ source:
 entities:
   people:
     - "杉森建"
-    - "Shokotan"
+    - "中川翔子"
   works:
     - "剧场版宝可梦 钻石·珍珠"
     - "帝牙卢卡VS帕路奇亚VS达克莱伊"
@@ -53,61 +53,61 @@ entities:
 
 这是动画原创角色的设计稿！
 
-GAME FREAK 绘制的<br>
+由 GAME FREAK 绘制的<br>
 
 动画原创角色设计稿大公开！<br>
 
-※由于是原案设计，实际使用的角色在<br>
+※由于是原案设计，与实际使用的角色在<br>
 
-细节和颜色等方面会有所不同
+细节和配色等方面会有所不同
 
 评论：杉森建
 
-■阿尔贝特男爵<br>
+■艾伯特男爵<br>
 
-我一边想着，他嘴上说是“男爵”，其实根本没有真正的爵位，只是自称男爵吧——一边把他设计得可疑兮兮的。<br>
+我一边想着“嘴上叫着‘男爵’，其实根本没有真正的爵位，只是自称男爵吧——”，一边把他整体设计得透着一股可疑劲儿。<br>
 
-之前画《基拉祈》时买的华丽服装资料，这次又派上用场了。
+之前画《基拉祈》那会儿买的华丽服装资料，这次又派上用场了。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/5/albert-a2d1ef21.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/5/s01-fc133779.jpg" alt="アルベルト男爵" loading="lazy"></a></figure>
 
 ■爱丽丝<br>
 
-我原本设想的是类似漂白发的双色发色，但正篇里改成了全金发。毕竟还必须表现出她年幼时期的样子，自然一些也是理所当然的。<br>
+发色原本设想的是类似漂染的双色，但在正片里改成了全金发。毕竟片中还要表现她年幼时的模样，改成自然发色也是理所当然的呢。<br>
 
-在我的设定里，神奥的年轻人很流行围巾，所以爱丽丝也和小光一样采用了围巾风格。
+在我心里，神奥地区的年轻人很流行戴围巾，所以爱丽丝也和小光一样采用了围巾造型。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/5/alice-14e6cd57.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/5/s02-03abe46d.jpg" alt="アリス" loading="lazy"></a></figure>
 
-■托尼欧<br>
+■东尼欧<br>
 
-这是个不论外表如何都受到爱丽丝喜爱的幸福角色，所以我让他穿上了非常不时髦的衣服。
+这是个无论长相如何都深受爱丽丝喜爱的幸福角色，所以我干脆给他穿了一身毫不时髦的衣服。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/5/tonio-7608564f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/5/s03-957baf0b.jpg" alt="トニオ" loading="lazy"></a></figure>
 
 ■真纪<br>
 
-因为我把爱丽丝的发型画成了长发，为了形成对比，另一个女孩子就采用了束发类的发型，于是成了这个样子。<br>
+因为把爱丽丝的发型画成了长发，为了拉开反差，另一位女孩子就选了盘发束发系，最后成了这个样子。<br>
 
-我很喜欢她额头旁边发际线画得比较模糊的地方（线条没有连起来）。<br>
+我很喜欢她额角旁边的发际线画得若隐若现（线条没有连起来）的地方。<br>
 
-画的时候多少把 Shokotan 放在了脑子的一角，不过可能没有太反映出来。
+画的时候多少把中川翔子（Shokotan）放在了心头一角，不过可能没怎么体现出来。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/5/maki-d8ec184f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/5/s04-4d417a0f.jpg" alt="マキ" loading="lazy"></a></figure>
 
-■大<br>
+■戴<br>
 
-这是我第一次画脏辫。我觉得既好画，也顺利地整理出了不错的造型。<br>
+这是我第一次尝试画脏辫。我觉得设计得既好画，造型也收拢得很协调。<br>
 
-对我来说，这是个相当有新意的角色。
+对我来说，这算是相当有新意的一类角色。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/5/dai-a4b8e156.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/5/s05-b45de3d5.jpg" alt="ダイ" loading="lazy"></a></figure>
 
 ■胜己<br>
 
-主题是三角形？头发翘起的部分和上半身的纽扣都以三角形的方式排列。<br>
+主题是三角形？头发翘起的部分和上半身的纽扣都排成了三角形。<br>
 
-至于为什么我已经忘了，不过也许是想表现土台龟那种沉稳厚重的感觉吧。大概。裤子则是小银风格的印象。三人训练家组合分别按照各自持有的宝可梦的印象色来搭配服装。
+原因我已经忘了，或许是想表现出土台龟那种沉稳厚重的感觉吧，大概。裤子参考了小银的印象。训练家三人组的服装，都是按照各自同行宝可梦的代表色来搭配的。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/5/katumi-f573a8a3.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/5/s06-fb9db9fd.jpg" alt="カツミ" loading="lazy"></a></figure>
 </div>

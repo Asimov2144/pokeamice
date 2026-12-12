@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 13
-gf_entry_title: 【开发日记】2004年 UNIX 故障往事
+gf_entry_title: 【开发日记】《宝可梦 红·绿》开发时的 UNIX 故障往事
 gf_archive: 2004-09
 gf_categories:
 - 日記
-summary: 增田回忆开发《宝可梦 红·绿》时使用 UNIX 工作站的经历，以及机器频繁死机、备份不易带来的惊险日常。
-gf_translation_title: 【开发日记】2004年 UNIX 故障往事
-gf_translation_summary: 增田回忆开发《宝可梦 红·绿》时使用 UNIX 工作站的经历，以及机器频繁死机、备份不易带来的惊险日常。
+summary: 增田顺一回忆开发《宝可梦 红·绿》时使用 UNIX 工作站的往事，以及机器频繁崩溃、备份不易带来的惊险经历。
+gf_translation_title: 【开发日记】《宝可梦 红·绿》开发时的 UNIX 故障往事
+gf_translation_summary: 增田顺一回忆开发《宝可梦 红·绿》时使用 UNIX 工作站的往事，以及机器频繁崩溃、备份不易带来的惊险经历。
 search: true
 source:
   title: 増田部長のめざめるパワー 第13回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-013
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -49,19 +49,19 @@ entities:
 
 ## 中文译文
 
-这次来讲点内容比较深的往事吧。
+这次来讲点稍微硬核的往事吧。
 
-开始开发《宝可梦 红·绿》的时候，GAME FREAK 也是下定决心，
+刚开始开发《宝可梦 红·绿》那会儿，GAME FREAK 狠下心来，
 
-买了一台名为 SUN SPARCstation 1 的 UNIX 机器。
+买了一台名为 SUN SPARCstation 1 的 UNIX 工作站。
 
-贵得让人觉得：“居然真买得起啊。”
+贵得让人忍不住感慨：“当时真亏我们舍得买啊。”
 
-然后，我们还把 Allied Telesis 公司的板卡装到 PC9801Xa、EPSON 等电脑上，
+然后，我们还把 Allied Telesis 公司的网卡装到 PC9801Xa、EPSON 等电脑上，
 
 搭建了局域网环境。当时用的是 10BASE-T。
 
-于是，大家从各台电脑登录上去，四五个人一起工作。不过……
+接着，四五个人从各自的电脑登录上去一起工作。不过……
 
 真的特别慢。
 
@@ -69,35 +69,35 @@ entities:
 
 所以不知不觉间，就成了一个最喜欢 UNIX 的少年。
 
-也正因为如此，我觉得 SUN 非常好用，可是……
+正因如此，我觉得 SUN 用起来特别顺手，可是……
 
 它偶尔会系统崩溃……让人目瞪口呆。
 
-有时还会就这样彻底启动不了……令人茫然。
+有时还会就此彻底启动不了……让人彻底傻眼。
 
-每次我都会像祈祷一样使劲给自己打气，大喊：“快启动啊——！！！拜托了！”
+每次我都会像祈祷一样憋足一股劲，大喊：“快启动啊——！！！拜托了！”
 
-当时，我们会把备份存到一种叫作流式磁带的东西上，体积大得像 VHS 录像带那么大，
+当时，我们是用一种叫作“流式磁带”的大号磁带来备份的，个头跟 VHS 录像带差不多，
 
-但因为花的时间很长，所以也没法经常备份。
+但因为太花时间，所以并没有勤快地备份。
 
-最糟糕的时候，所有人一个多月的工作都有可能化为乌有。
+最坏的情况下，全员一个多月的心血都有可能付诸东流。
 
-所以，为了让它启动，我真是拼了命，把能想到的办法全都试了一遍。
+为了让它启动，我真是拼了命，把能想到的办法全都使遍了。
 
-读英文说明书，没日没夜地啃那些厚得吓人的书，
+啃英文手册，狂翻厚得吓人的参考书，
 
-我甚至还去 Nifty 的留言板发过求助帖。
+我甚至还在 Nifty 的留言板上发过求助帖。
 
-机器迟迟启动不了的时候（比如启动到 BOOT 中途突然 REBOOT），
+机器迟迟启动不了的时候（比如 BOOT 到一半突然 REBOOT 之类的），
 
 我真的满脑子想的都是这件事，
 
-甚至还梦见过“机器启动起来了！”。
+甚至还做梦梦到“机器启动起来了！”。
 
-不过，现在回想起来，我觉得这确实是一次非常好的学习经历。
+不过，现在回想起来，我觉得这确实是一次非常宝贵的学习经历。
 
-我是个 vi 狂热者，增田。
+以上来自 vi 狂热爱好者增田。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

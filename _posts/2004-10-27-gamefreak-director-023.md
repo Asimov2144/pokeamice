@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 23
-gf_entry_title: 【开发日记】2004年 火红叶绿获奖
+gf_entry_title: 【开发日记】《宝可梦 火红·叶绿》获奖
 gf_archive: 2004-10
 gf_categories:
 - 日記
-summary: 火红、叶绿荣获优秀奖与最佳销售奖，增田顺一分享作品主题，并谈到对后续钻石、珍珠的期待。
-gf_translation_title: 【开发日记】2004年 火红叶绿获奖
-gf_translation_summary: 火红、叶绿荣获优秀奖与最佳销售奖，增田顺一分享作品主题，并谈到对后续钻石、珍珠的期待。
+summary: 《宝可梦 火红·叶绿》荣获 CESA GAME AWARDS 优秀奖与最佳销售奖，增田顺一分享作品的两大主题，并谈到其作为《宝可梦 钻石·珍珠》基石的意义。
+gf_translation_title: 【开发日记】《宝可梦 火红·叶绿》获奖
+gf_translation_summary: 《宝可梦 火红·叶绿》荣获 CESA GAME AWARDS 优秀奖与最佳销售奖，增田顺一分享作品的两大主题，并谈到其作为《宝可梦 钻石·珍珠》基石的意义。
 search: true
 source:
   title: 増田部長のめざめるパワー 第23回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-023
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -51,27 +51,27 @@ entities:
 
 今天，我去参加了 CESA GAME AWARDS 的公布及颁奖典礼。
 
-承蒙厚爱，我们获得了“优秀奖”和“最佳销售奖”两项荣誉。
+承蒙厚爱，我们荣获了“优秀奖”和“最佳销售奖”两个奖项。
 
-尤其是最佳销售奖，这意味着有许多人玩过这款作品，
+尤其是最佳销售奖，这意味着有非常多的人游玩了我们的作品，
 
-所以这是作为导演让我最高兴的奖项。
+因此作为总监，这是最让我高兴的奖项。
 
-我觉得，这正是因为我们成功融入了“容易理解的游戏”和“利用无线通信的新玩法”
+我觉得，这正是我们将“简单易懂的游戏”和“利用无线通信的新玩法”这两个主题
 
-这两个主题的结果。
+很好地融入其中的结果。
 
-（我想，这两个主题给工作人员带来了相当大的压力，不过大家都努力完成了）
+（我想这两个主题给开发团队带来了相当沉重的负担，不过大家都非常努力地完成了。）
 
-我认为，《宝可梦 火红》和《宝可梦 叶绿》是
+我认为，《宝可梦 火红·叶绿》正是
 
-为下一部作品《宝可梦 钻石》和《宝可梦 珍珠》奠定基础的作品，
+为下一部作品《宝可梦 钻石·珍珠》奠定基石的作品，
 
-所以还没有玩过的朋友，请务必要试试看哦。
+所以还没有玩过的朋友，请务必要玩玩看哦。
 
-这次能够获得如此优秀的奖项，
+能够获得这么棒的奖项，
 
-也要感谢一直支持我们的各位。
+全都要归功于一直支持我们的各位，对此我心怀感激。
 
 谢谢大家！
 

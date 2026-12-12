@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 46
-gf_entry_title: 【开发日记】2005年路卡利欧与梦幻
+gf_entry_title: 【开发日记】2005年电影：路卡利欧与梦幻
 gf_archive: 2005-07
 gf_categories:
 - ポケモン
-summary: 增田顺一聊到电影中路卡利欧与梦幻的相遇，也透露开场的梦幻系谱图源自游戏开发绝密资料。
-gf_translation_title: 【开发日记】2005年路卡利欧与梦幻
-gf_translation_summary: 增田顺一聊到电影中路卡利欧与梦幻的相遇，也透露开场的梦幻系谱图源自游戏开发绝密资料。
+summary: 增田顺一聊到电影中路卡利欧与梦幻的相遇，也透露开场的梦幻系谱图源自游戏开发的绝密资料。
+gf_translation_title: 【开发日记】2005年电影：路卡利欧与梦幻
+gf_translation_summary: 增田顺一聊到电影中路卡利欧与梦幻的相遇，也透露开场的梦幻系谱图源自游戏开发的绝密资料。
 search: true
 source:
   title: 増田部長のめざめるパワー 第46回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2005/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-046
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 4
 glossary_missing_targets: []
 entities:
@@ -50,36 +50,36 @@ entities:
 
 电影里，第一部作品中登场的宝可梦“梦幻”，
 
-会和《钻石＆珍珠》中登场的宝可梦“路卡利欧”相遇。
+会和《宝可梦 钻石·珍珠》中登场的宝可梦“路卡利欧”相遇。
 
-和游戏中通过遭遇战相遇不同，
+和游戏中遇敌式的相遇不同，
 
 大家或许会觉得角色之间有一种距离感，
 
-不过，作为电影里的相遇，我看得还是很开心的。
+不过，作为电影独有的相遇方式，我看得还是很开心的。
 
 这次的电影，一开场就描写了战争，
 
-还提出了宝可梦防具之类的设定，就连 GAME FREAK 也很难判断是否合适，真是踩在边缘上。
+还提出了宝可梦防具之类就连 GAME FREAK 也很难拿捏分寸、游走在界限边缘的设定。
 
-不过话虽如此，这次并没有敌人存在，而且处处都很有挑战性，同时又很珍视宝可梦的世界观，
-我还是非常喜欢的。也确实让人感动得想哭。
+不过话虽如此，这次并没有敌人存在，而且处处充满挑战精神，同时又非常珍视宝可梦的世界观，
+所以我非常喜欢。也很让人感动落泪。
 
-如果“路卡利欧”能以这样一种很棒的感觉成长起来，
+如果“路卡利欧”能这样出色地成长起来，
 
-那把它加入游戏时恐怕会很辛苦，（洛奇亚那次就够呛了……）
+把它放进游戏里的时候恐怕会挺伤脑筋的（洛奇亚那次就够呛了……），
 
-但这一次，反而因为看了电影，我想到了“就这么做吧！”的点子。
+但这次反倒是因为看了电影，我想到了“就这么做吧！”的点子。
 
 这是秘密……大家玩到的时候，一定会大吃一惊的！
 
-在《钻石＆珍珠》的什么地方，“路卡利欧”会登场呢？
+“路卡利欧”会在《宝可梦 钻石·珍珠》的什么地方登场呢？
 
 请大家一边尽情享受电影，一边期待吧！
 
 啊，对了，电影开头那个像是梦幻系谱图一样的东西。
 
-那个，其实是以 GAME FREAK 为《钻石＆珍珠》准备的绝密资料为基础的。（笑）
+那个，其实是以 GAME FREAK 为《宝可梦 钻石·珍珠》准备的绝密资料为蓝本的。（笑）
 
 那么，再见。
 

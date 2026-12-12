@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 3
-gf_entry_title: 【开发日记】2004年《宝可梦绿宝石》发售前记
+gf_entry_title: 【开发日记】《宝可梦 绿宝石》发售前记
 gf_archive: 2004-08
 gf_categories:
 - ポケモン
-summary: 增田顺一谈及绿宝石发售前的杂志采访，分享想透露又想保密的复杂心情，并邀请玩家预约体验这部新作。
-gf_translation_title: 【开发日记】2004年《宝可梦绿宝石》发售前记
-gf_translation_summary: 增田顺一谈及绿宝石发售前的杂志采访，分享想透露又想保密的复杂心情，并邀请玩家预约体验这部新作。
+summary: 增田顺一谈及《宝可梦 绿宝石》发售前的杂志采访，分享既想多聊又想保密的复杂心情，并邀请玩家预约体验这部新作。
+gf_translation_title: 【开发日记】《宝可梦 绿宝石》发售前记
+gf_translation_summary: 增田顺一谈及《宝可梦 绿宝石》发售前的杂志采访，分享既想多聊又想保密的复杂心情，并邀请玩家预约体验这部新作。
 search: true
 source:
   title: 増田部長のめざめるパワー 第3回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-003
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -52,33 +52,35 @@ entities:
 
 没错。
 
-绿宝石将于 9 月 16 日（星期四）发售。
+《绿宝石》将于 9 月 16 日（星期四）发售。
 
-采访的就是这件事。
+接受的就是关于这部作品的采访。
 
-不过，对于宝可梦这款游戏来说，
+不过，对于《宝可梦》这款游戏来说，
 
-不能透露太多内容，实在让人有些着急……
+不能透露太多内容，实在让人有些心痒难耐……
 
-但是，
+可是，
 
-我也有这样的想法：希望大家在游玩时亲自发现一切。所以，什么都想先藏起来。
+我心里也有这样的想法：希望游玩的玩家能亲自发现一切，所以又想把一切都藏起来。
 
-到底是想说，还是不想说……
+到底是想说，还是不想说呢……
 
-我的心情真是非常复杂。
+心情真是相当复杂。
 
-大家，请一定要预约哦！
+各位，请一定记得预约哦！
 
-玩过红宝石、蓝宝石的玩家，可以一边确认其中的不同，
+玩过《红宝石·蓝宝石》的朋友，可以一边细品其中的不同之处，
 
-玩过火红、叶绿的玩家，则可以把绿宝石当作最新作品来享受。
+玩过《火红·叶绿》的朋友，则可以将其作为最新作品，
 
-游戏里还有各种各样的机关，可以尽情游玩。
+尽情享受《绿宝石》的乐趣，那就太好了。
 
-这是 GAME FREAK 的工作人员倾注心血创作、充满自信的一作。
+游戏里藏着各种各样的巧妙机关，可以玩个痛快。
 
-请大家一定要试试看哦。
+这是 GAME FREAK 全体工作人员倾注心血打造、满怀自信的诚意之作。
+
+请大家一定亲自体验看看哦。
 
 请多多支持！
 

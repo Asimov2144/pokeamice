@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】2005年 GAME FREAK 新年启程
 gf_archive: 2005-01
 gf_categories:
 - 日記
-summary: 作者向玩家送上新年问候，并表示 GAME FREAK 将在 2005 年继续挑战新事物，努力并付诸行动。
+summary: 增田顺一向大家送上新年问候，并表示 GAME FREAK 将在2005年继续努力并付诸行动，挑战全新事物。
 gf_translation_title: 【开发日记】2005年 GAME FREAK 新年启程
-gf_translation_summary: 作者向玩家送上新年问候，并表示 GAME FREAK 将在 2005 年继续挑战新事物，努力并付诸行动。
+gf_translation_summary: 增田顺一向大家送上新年问候，并表示 GAME FREAK 将在2005年继续努力并付诸行动，挑战全新事物。
 search: true
 source:
   title: 増田部長のめざめるパワー 第30回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2005/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-030
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -44,15 +44,15 @@ entities:
 
 ## 中文译文
 
-新年快乐，祝大家新年好。
+恭贺新禧，祝大家新年快乐。
 
 今年也请大家多多关照。
 
-2005年，GAME FREAK 为了挑战新的事物，
+2005年，GAME FREAK 也将为了挑战全新的事物，
 
-会继续努力，
+不断努力，
 
-并且付诸行动。
+并且切实付诸行动。
 
 那么，开始吧！
 
