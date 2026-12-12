@@ -272,7 +272,7 @@
    "definition_en": "Published posts left out of the sitemap (sitemap: false or category Sites)."
   },
   "people": {
-   "value": 256,
+   "value": 272,
    "label": "人物",
    "label_en": "people",
    "group": "entity",
@@ -280,7 +280,7 @@
    "definition_en": "People in the people library: no characters, figures or credits-only staff, and named in at least one post's entities."
   },
   "works": {
-   "value": 64,
+   "value": 65,
    "label": "作品",
    "label_en": "works",
    "group": "entity",
@@ -312,7 +312,7 @@
    "definition_en": "Equals the posts submitted to search engines."
   },
   "sitemap_people": {
-   "value": 803,
+   "value": 819,
    "label": "sitemap · 人物页",
    "label_en": "sitemap · people pages",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2384,
+   "value": 2400,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
