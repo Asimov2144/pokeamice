@@ -56,11 +56,11 @@ eras:
   - name: 田尻智
     slug: tajiri-satoshi
     n: 14
-  - name: 增田顺一
-    slug: masuda-junichi
-    n: 11
   - name: 杉森建
     slug: sugimori-ken
+    n: 11
+  - name: 增田顺一
+    slug: masuda-junichi
     n: 11
   - name: 森本茂树
     slug: morimoto-shigeki
@@ -172,11 +172,11 @@ eras:
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 38
-  - name: 岩田聪
-    slug: iwata-satoru
-    n: 30
   - name: 杉森建
     slug: sugimori-ken
+    n: 30
+  - name: 岩田聪
+    slug: iwata-satoru
     n: 30
   - name: 海野隆雄
     slug: unno-takao
@@ -256,11 +256,11 @@ eras:
   - name: 有田满弘
     slug: you-tian-man-hong
     n: 5
-  - name: 本山敬一
-    slug: motoyama-keiichi
-    n: 5
   - name: 松丸亮吾
     slug: matsumaru-ryogo
+    n: 5
+  - name: 本山敬一
+    slug: motoyama-keiichi
     n: 5
 - label: Z-A 以后
   from: 2025
@@ -324,20 +324,20 @@ years:
   - name: 田尻智
     slug: tajiri-satoshi
     n: 3
-  - name: 森本茂树
-    slug: morimoto-shigeki
-    n: 1
-  - name: 增田顺一
-    slug: masuda-junichi
-    n: 1
-  - name: 西野弘二
-    slug: nishino-koji
+  - name: 西田敦子
+    slug: nishida-atsuko
     n: 1
   - name: 太田健程
     slug: ota-takenori
     n: 1
+  - name: 渡边哲也
+    slug: watanabe-tetsuya
+    n: 1
   - name: 杉森建
     slug: sugimori-ken
+    n: 1
+  - name: 增田顺一
+    slug: masuda-junichi
     n: 1
   works:
   - name: 宝可梦 红·绿
@@ -348,9 +348,9 @@ years:
     n: 3
   - name: Quinty
     n: 2
-  - name: 弟切草
-    n: 1
   - name: 风来的西林
+    n: 1
+  - name: 斯纳彻（Snatcher）
     n: 1
   - name: 潜龙谍影（Metal Gear Solid）
     n: 1
@@ -413,14 +413,14 @@ years:
   - name: 田尻智
     slug: tajiri-satoshi
     n: 5
-  - name: 森本茂树
-    slug: morimoto-shigeki
-    n: 3
   - name: 杉森建
     slug: sugimori-ken
     n: 3
   - name: 增田顺一
     slug: masuda-junichi
+    n: 3
+  - name: 森本茂树
+    slug: morimoto-shigeki
     n: 3
   - name: 裕木奈江
     slug: yuuki-nae
@@ -429,17 +429,17 @@ years:
     slug: ota-takenori
     n: 2
   works:
-  - name: 宝可梦 金·银
-    icon: /assets/img/works/bulba-gold-vc-icon.png
-    icon2: /assets/img/works/bulba-silver-vc-icon.png
-    color: '#d4a72c'
-    color2: '#a8adb5'
-    n: 5
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
     color: '#d8262a'
     color2: '#2f9e44'
+    n: 5
+  - name: 宝可梦 金·银
+    icon: /assets/img/works/bulba-gold-vc-icon.png
+    icon2: /assets/img/works/bulba-silver-vc-icon.png
+    color: '#d4a72c'
+    color2: '#a8adb5'
     n: 5
   - name: 宝可梦 皮卡丘版
     icon: /assets/img/works/bulba-yellow-vc-jp-icon.png
@@ -540,23 +540,23 @@ years:
     core: false
     icon: /assets/img/works/bulba-tcg-gb-vc-icon.png
   people:
-  - name: 西野弘二
-    slug: nishino-koji
-    n: 2
   - name: 西田敦子
     slug: nishida-atsuko
+    n: 2
+  - name: 西野弘二
+    slug: nishino-koji
     n: 2
   - name: 渡边哲也
     slug: watanabe-tetsuya
     n: 1
-  - name: 森本茂树
-    slug: morimoto-shigeki
+  - name: 户田昭吾
+    slug: toda-shogo
     n: 1
-  - name: 杉森建
-    slug: sugimori-ken
+  - name: 石冢运升
+    slug: ishizuka-unsho
     n: 1
-  - name: 田中宏和
-    slug: tanaka-hirokazu
+  - name: 久保雅一
+    slug: kubo-masakazu
     n: 1
   works:
   - name: 宝可梦 红·绿
@@ -582,9 +582,8 @@ years:
     color: '#ffcc00'
     color2: '#e53935'
     n: 1
-  - name: 超梦的逆袭
-    icon: /assets/img/works/bulba-japanese-m01-logo.png
-    color: '#7e57c2'
+  - name: 皮卡丘的暑假
+    icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
     n: 1
   picks:
   - title: 《超梦的逆袭》1998公式剧场小册子：石原恒和寄语与全篇文献
@@ -660,11 +659,11 @@ years:
   - name: 岩田聪
     slug: iwata-satoru
     n: 1
-  - name: 蒂姆·拉里默
-    slug: di-mu-la-li-mo
-    n: 1
   - name: 田尻智
     slug: tajiri-satoshi
+    n: 1
+  - name: 蒂姆·拉里默
+    slug: di-mu-la-li-mo
     n: 1
   works:
   - name: 宝可梦 金·银
@@ -682,7 +681,7 @@ years:
     n: 1
   - name: 太空侵略者
     n: 1
-  - name: 铁板阵
+  - name: 咚奇刚
     n: 1
   picks:
   - title: 究极的 Game Freak
@@ -937,17 +936,17 @@ years:
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 1
-  - name: 赤羽卓美
-    slug: chi-yu-zhuo-mei
-    n: 1
-  - name: 入江胜义
-    slug: ru-jiang-sheng-yi
-    n: 1
   - name: 吉野元文
     slug: ji-ye-yuan-wen
     n: 1
+  - name: 赤羽卓美
+    slug: chi-yu-zhuo-mei
+    n: 1
   - name: 福田和彦
     slug: fu-tian-he-yan
+    n: 1
+  - name: 入江胜义
+    slug: ru-jiang-sheng-yi
     n: 1
   - name: 三浦昌幸
     slug: miura-masayuki
@@ -1052,11 +1051,11 @@ years:
   - name: 杉森建
     slug: sugimori-ken
     n: 2
-  - name: 石原恒和
-    slug: ishihara-tsunekazu
-    n: 1
   - name: 增田顺一
     slug: masuda-junichi
+    n: 1
+  - name: 石原恒和
+    slug: ishihara-tsunekazu
     n: 1
   works:
   - name: 宝可梦集换式卡牌游戏
@@ -1075,9 +1074,9 @@ years:
     color: '#c9302c'
     color2: '#2b6cb0'
     n: 2
-  - name: 水都的守护神 拉帝亚斯与拉帝欧斯
-    n: 1
   - name: 皮卡皮卡星空露营
+    n: 1
+  - name: 水都的守护神 拉帝亚斯与拉帝欧斯
     n: 1
   picks:
   - title: 宝可梦卡牌e系统机制、e码迷你游戏与卡组解体新书
@@ -1166,14 +1165,14 @@ years:
   - name: 增田顺一
     slug: masuda-junichi
     n: 2
+  - name: 铃木庆一
+    slug: suzuki-keiichi
+    n: 1
   - name: 糸井重里
     slug: itoi-shigesato
     n: 1
   - name: 岩田聪
     slug: iwata-satoru
-    n: 1
-  - name: 铃木庆一
-    slug: suzuki-keiichi
     n: 1
   - name: 田中宏和
     slug: tanaka-hirokazu
@@ -1189,9 +1188,9 @@ years:
     color: '#c9302c'
     color2: '#2b6cb0'
     n: 2
-  - name: MOTHER
-    n: 1
   - name: MOTHER2
+    n: 1
+  - name: MOTHER
     n: 1
   - name: 宝可梦频道
     icon: /assets/img/works/ball-channel.png
@@ -1363,7 +1362,7 @@ years:
     date: '2004-03-21'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-108-frlg-developer-interview/
     series: NintendoDRE
-    blurb: GAME FREAK 团队讲述《宝可梦 火红·叶绿》的开发秘闻，以及以「60岁也能游玩」为目标的制作理念。
+    blurb: GAME FREAK 团队讲述《宝可梦 火红·叶绿》的开发秘闻，以及以“60岁也能玩”为目标的制作理念。
   - title: E3 2004 IGN 访谈：宝可梦创作者谈火红·叶绿与无线对战
     kind: interview
     pub: ''
@@ -1425,17 +1424,17 @@ years:
   - name: 杉森建
     slug: sugimori-ken
     n: 2
-  - name: 中村光一
-    slug: nakamura-koichi
-    n: 2
   - name: 石原恒和
     slug: ishihara-tsunekazu
+    n: 2
+  - name: 中村光一
+    slug: nakamura-koichi
     n: 2
   - name: 吉田宏信
     slug: yoshida-hironobu
     n: 1
-  - name: 江尾可奈子
-    slug: eo-kanako
+  - name: 田尻智
+    slug: tajiri-satoshi
     n: 1
   works:
   - name: 宝可梦不可思议迷宫 青之救助队·赤之救助队
@@ -1447,9 +1446,6 @@ years:
     color: '#4f7fc9'
     color2: '#c98ab6'
     n: 1
-  - name: 宝可梦XD 暗之旋风 黑暗洛奇亚
-    icon: /assets/img/works/classic-placeholder.png
-    n: 1
   - name: 宝可梦圆形竞技场
     icon: /assets/img/works/ball-colosseum.png
     color: '#5c6bc0'
@@ -1457,6 +1453,9 @@ years:
   - name: 宝可梦 绿宝石
     icon: /assets/img/works/ball-emerald.png
     color: '#2e9e6b'
+    n: 1
+  - name: 宝可梦XD 暗之旋风 黑暗洛奇亚
+    icon: /assets/img/works/classic-placeholder.png
     n: 1
   picks:
   - title: 支撑《宝可梦不可思议迷宫》的三张面孔齐聚——石原恒和 × 中村光一 × 宫本茂对谈
@@ -1549,14 +1548,14 @@ years:
     core: false
     icon: /assets/img/works/bulba-prevcicon.png
   people:
-  - name: 石原恒和
-    slug: ishihara-tsunekazu
-    n: 2
   - name: 杉森建
     slug: sugimori-ken
     n: 2
   - name: 增田顺一
     slug: masuda-junichi
+    n: 2
+  - name: 石原恒和
+    slug: ishihara-tsunekazu
     n: 2
   - name: 吉田宏信
     slug: yoshida-hironobu
@@ -1642,23 +1641,23 @@ years:
     icon: /assets/img/works/bulba-pmd-time-icon.png
     icon2: /assets/img/works/bulba-pmd-darkness-icon.png
   people:
-  - name: 中村光一
-    slug: nakamura-koichi
-    n: 1
   - name: 石原恒和
     slug: ishihara-tsunekazu
     n: 1
+  - name: 中村光一
+    slug: nakamura-koichi
+    n: 1
   - name: 增田顺一
     slug: masuda-junichi
+    n: 1
+  - name: 富江慎一郎
+    slug: tomie-shinichiro
     n: 1
   - name: 长畑成一郎
     slug: nagahata-seiichiro
     n: 1
   - name: 川村久仁美
     slug: kawamura-kunimi
-    n: 1
-  - name: 富江慎一郎
-    slug: tomie-shinichiro
     n: 1
   works:
   - name: 宝可梦 钻石·珍珠
@@ -2448,11 +2447,11 @@ years:
   - name: 岩田聪
     slug: iwata-satoru
     n: 8
-  - name: 佐藤仁美
-    slug: sato-hitomi
-    n: 5
   - name: 一之濑刚
     slug: ichinose-go
+    n: 5
+  - name: 佐藤仁美
+    slug: sato-hitomi
     n: 5
   works:
   - name: 宝可梦 黑2·白2
@@ -2469,12 +2468,12 @@ years:
     n: 9
   - name: 风来的西林
     n: 4
+  - name: 宝可梦不可思议迷宫 极大之门与无限迷宫
+    icon: /assets/img/works/bulba-gates-to-infinity-icon.png
+    n: 4
   - name: 宝可梦不可思议迷宫
     icon: /assets/img/works/bulba-pmd-time-icon.png
     color: '#6d4c41'
-    n: 4
-  - name: 宝可梦不可思议迷宫 极大之门与无限迷宫
-    icon: /assets/img/works/bulba-gates-to-infinity-icon.png
     n: 4
   picks:
   - title: 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第1章：不可思议的组合（石原恒和千次游玩之缘与醒来变成宝可梦的原点）
@@ -2505,7 +2504,7 @@ years:
     date: '2012-07-19'
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-famitsu-1233-b2w2-interview/
     series: 週刊ファミ通
-    blurb: 《宝可梦 黑2·白2》企划总监齐藤优史讲述汇合任务、汇合大道、钥匙系统与回忆连接等新要素的开发经过。
+    blurb: 《宝可梦 黑2·白2》企划总监齐藤优史讲述庆典任务、加入大道、钥匙系统与回忆连接等新要素的开发经过。
   pool:
   - title: 电击Online 现场直击：增田顺一与海野隆雄谈《宝可梦 黑2·白2》开发秘闻——魁奇思与N的初期绝密草图公开、百人庆典…
     kind: interview
@@ -2797,14 +2796,14 @@ years:
   - name: 大森滋
     slug: ohmori-shigeru
     n: 12
+  - name: 足立美奈子
+    slug: adachi-minako
+    n: 2
   - name: 一之濑刚
     slug: ichinose-go
     n: 2
   - name: 佐藤仁美
     slug: sato-hitomi
-    n: 2
-  - name: 足立美奈子
-    slug: adachi-minako
     n: 2
   - name: 廣部圭太
     slug: hirobe-keita
@@ -2976,11 +2975,11 @@ years:
   - name: 大森滋
     slug: ohmori-shigeru
     n: 2
-  - name: 岩田聪
-    slug: iwata-satoru
-    n: 2
   - name: 宫本茂
     slug: miyamoto-shigeru
+    n: 2
+  - name: 岩田聪
+    slug: iwata-satoru
     n: 2
   - name: 石原恒和
     slug: ishihara-tsunekazu
@@ -2992,13 +2991,13 @@ years:
     slug: hoshino-masaaki
     n: 1
   works:
-  - name: 宝可梦 X·Y
-    icon: /assets/img/works/home-x.png
-    icon2: /assets/img/works/home-y.png
-    n: 6
   - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
     icon: /assets/img/works/home-omega-ruby.png
     icon2: /assets/img/works/home-alpha-sapphire.png
+    n: 6
+  - name: 宝可梦 X·Y
+    icon: /assets/img/works/home-x.png
+    icon2: /assets/img/works/home-y.png
     n: 6
   - name: 宝可梦 红·绿
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
@@ -3865,11 +3864,11 @@ years:
   - name: 木村KAELA
     slug: kimura-kaela
     n: 1
-  - name: 小林幸子
-    slug: kobayashi-sachiko
+  - name: 冈崎体育
+    slug: okazaki-taiiku
     n: 1
-  - name: 橘庆太
-    slug: tachibana-keita
+  - name: 乌龟松本
+    slug: wu-gui-song-ben
     n: 1
   works:
   - name: 宝可梦 红·绿
@@ -3882,18 +3881,17 @@ years:
     icon: /assets/img/works/home-sword.png
     icon2: /assets/img/works/home-shield.png
     n: 3
-  - name: 名侦探皮卡丘
-    icon: /assets/img/works/bulba-detective-pikachu-icon.png
-    color: '#f2c94c'
-    n: 1
-  - name: 宝可梦 X·Y
-    icon: /assets/img/works/home-x.png
-    icon2: /assets/img/works/home-y.png
+  - name: 宝可梦传说 阿尔宙斯
+    icon: /assets/img/works/home-legends-arceus.png
     n: 1
   - name: Pokémon GO
     icon: /assets/img/works/bulba-home-go-icon.png
     color: '#1e88e5'
     color2: '#ffd54f'
+    n: 1
+  - name: 宝可梦 X·Y
+    icon: /assets/img/works/home-x.png
+    icon2: /assets/img/works/home-y.png
     n: 1
   picks:
   - title: 宝可梦官网 2020：山下清悟、渡边叶谈《薄明之翼》
@@ -4022,11 +4020,11 @@ years:
   - name: 有田满弘
     slug: you-tian-man-hong
     n: 5
-  - name: 本山敬一
-    slug: motoyama-keiichi
-    n: 5
   - name: 松丸亮吾
     slug: matsumaru-ryogo
+    n: 5
+  - name: 本山敬一
+    slug: motoyama-keiichi
     n: 5
   - name: 小宫智和
     slug: komiya-tomokazu
@@ -4197,8 +4195,8 @@ years:
   - name: 津田明子
     slug: jin-tian-ming-zi
     n: 1
-  - name: 髙草真生
-    slug: gao-cao-zhen-sheng
+  - name: 的场昴树
+    slug: de-chang-ang-shu
     n: 1
   - name: 林祐衣
     slug: lin-you-yi
@@ -4221,11 +4219,10 @@ years:
     color: '#d8262a'
     color2: '#2f9e44'
     n: 3
-  - name: 宝可梦集换式卡牌游戏
-    icon: /assets/img/works/ball-tcg.png
-    icon2: /assets/img/works/ball-tcg-2.png
-    color: '#f5b400'
-    color2: '#1e3a8a'
+  - name: Pokémon GO
+    icon: /assets/img/works/bulba-home-go-icon.png
+    color: '#1e88e5'
+    color2: '#ffd54f'
     n: 2
   picks:
   - title: 'PTCGIC 专栏 #6：传奇公认插画师对谈——齐藤光辉 × 小宫智和'
@@ -4379,10 +4376,8 @@ years:
     color: '#d8262a'
     color2: '#2f9e44'
     n: 6
-  - name: Pokémon GO
-    icon: /assets/img/works/bulba-home-go-icon.png
-    color: '#1e88e5'
-    color2: '#ffd54f'
+  - name: Pokémon Sleep
+    icon: /assets/img/works/bulba-pokemon-sleep-icon.png
     n: 3
   picks:
   - title: fullfrontal.moe 2023：中野悟史长篇专访——从《宝可梦 太阳＆月亮》到《犬王》与 BUG FILMS
@@ -4513,14 +4508,14 @@ years:
   - name: K.M.
     slug: k-m
     n: 2
+  - name: R.S.
+    slug: r-s
+    n: 1
   - name: A.T.
     slug: a-t
     n: 1
   - name: R.N.
     slug: r-n
-    n: 1
-  - name: T.M.
-    slug: t-m
     n: 1
   works:
   - name: 宝可梦 朱·紫
@@ -4684,11 +4679,11 @@ years:
   - name: James Turner
     slug: james-turner
     n: 1
-  - name: Leonardo Wille
-    slug: leonardo-wille
-    n: 1
   - name: Eric Araki
     slug: eric-araki
+    n: 1
+  - name: Leonardo Wille
+    slug: leonardo-wille
     n: 1
   works:
   - name: 宝可梦集换式卡牌游戏
@@ -4846,11 +4841,11 @@ years:
   - name: 增田顺一
     slug: masuda-junichi
     n: 3
-  - name: 小幡敏宏
-    slug: obata-toshihiro
-    n: 3
   - name: 宗像快
     slug: munakata-kai
+    n: 3
+  - name: 小幡敏宏
+    slug: obata-toshihiro
     n: 3
   - name: 赤木达也
     slug: chi-mu-da-ye-2

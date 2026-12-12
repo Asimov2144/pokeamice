@@ -2642,10 +2642,10 @@
       ndex: 25
     - name: 可达鸭
       ndex: 54
+    - name: 勇基拉
+      ndex: 64
     - name: 小拳石
       ndex: 74
-    - name: 大钳蟹
-      ndex: 98
     - name: 百变怪
       ndex: 132
     - name: 卡比兽
@@ -10833,8 +10833,6 @@
       ndex: 78
     - name: 暴鲤龙
       ndex: 130
-    - name: 多边兽
-      ndex: 137
     - name: 果然翁
       ndex: 202
     - name: 吞食兽
@@ -10861,6 +10859,8 @@
       ndex: 462
     - name: 天蝎王
       ndex: 472
+    - name: 多边兽乙型
+      ndex: 474
     - name: 骑拉帝纳
       ndex: 487
     - name: 谢米
@@ -11841,8 +11841,6 @@
 2008-10-21-scan-ndream-2008-12-platinum-battle-dojo:
   facets:
     people:
-    - name: 対象大会
-      role: speaker
     - name: 太田哲司
       role: mentioned
       slug: ota-tetsuji
@@ -20530,11 +20528,6 @@
       role: speaker
     places:
     - name: 奥卜利比亚地区
-      what: 本作故事舞台
-      world: game
-    - name: 奥布利维亚地区
-      what: 南方岛屿印象地区
-      world: game
     pokemon:
     - name: 皮丘
       ndex: 172
@@ -20546,8 +20539,6 @@
       ndex: 490
     - name: 谢米
       ndex: 492
-    - name: 轻飘飘
-      ndex: 592
     works:
     - name: 宝可梦巡护员 光的轨迹
       slug: ranger-guardian-signs
@@ -31617,7 +31608,7 @@
   id: scan-ndream-2012-09-b2w2-developer-interview
   observations:
   - seg: 27
-    text: 增田顺一称加入能让100人同时游玩的新要素“合众任务”。
+    text: 增田顺一称加入能让100人同时游玩的新要素“庆典任务”。
   - seg: 29
     text: 增田顺一称钥匙系统原本就想放进《宝可梦 黑·白》，因企划在开发后期而放弃。
   relations:

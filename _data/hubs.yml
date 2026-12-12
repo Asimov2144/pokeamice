@@ -35,7 +35,7 @@ media:
         - 增田顺一
         - 渡边哲也
         - 海野隆雄
-        blurb: GAME FREAK 团队讲述《宝可梦 火红·叶绿》的开发秘闻，以及以「60岁也能游玩」为目标的制作理念。
+        blurb: GAME FREAK 团队讲述《宝可梦 火红·叶绿》的开发秘闻，以及以“60岁也能玩”为目标的制作理念。
       - title: 《宝可梦 绿宝石》发售直前 6 页专题特报
         url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2004-10-06-emerald-prelaunch-scoop/
         date: '2004-09-06'
@@ -368,7 +368,7 @@ media:
         cover_size:
         - 1547
         - 2048
-        blurb: Nindori读者票选合众地区人气宝可梦与角色结果公布
+        blurb: 《Nintendo DREAM》读者票选合众地区人气宝可梦与角色结果公布
       - title: 只有《2》才能做到的冒险
         url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2012-09-b2w2-developer-interview/
         date: '2012-07-21'
@@ -435,7 +435,7 @@ media:
         - 海野隆雄
         - 增田顺一
         - 一之濑刚
-        blurb: 原刊八页专题：传说宝可梦与新玩法攻略、开发人员访谈，以及音乐创作专访。
+        blurb: 原刊八页专题：传说的宝可梦与新玩法攻略、开发人员访谈，以及音乐创作专访。
       - title: 增田顺一与森本茂树谈《宝可梦 X·Y》对战
         url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-235-xy-developer-interview/
         date: '2013-09-21'
@@ -500,7 +500,7 @@ media:
         cover_size:
         - 1630
         - 2048
-        blurb: 《宝可梦 X·Y》声音团队谈3年开发与「像宝可梦」的声音
+        blurb: 《宝可梦 X·Y》声音团队谈3年开发与“像宝可梦”的声音
       - title: ORAS开发者圆桌：超级进化、角色秘闻与对战生态
         url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-254-oras-ohmori-sugimori-morimoto-iwao/
         date: '2015-04-21'
@@ -619,7 +619,7 @@ media:
         kind: scan
         people:
         - 齐藤优史
-        blurb: 《宝可梦 黑2·白2》企划总监齐藤优史讲述汇合任务、汇合大道、钥匙系统与回忆连接等新要素的开发经过。
+        blurb: 《宝可梦 黑2·白2》企划总监齐藤优史讲述庆典任务、加入大道、钥匙系统与回忆连接等新要素的开发经过。
       - title: 周刊 Fami通 独家专访：增田顺一与海野隆雄《黑2·白2》发售纪念展会（N与盖奇斯的早期废案设定草图解密）
         url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-b2w2-fanmeeting-masuda-unno/
         date: '2012-08-05'
