@@ -33,12 +33,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照P6–13逐段核对。这是一篇发售前编辑专题，不是真人访谈；剪影猜测、功能预告、同页官方活动均按原刊历史语境保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -126,7 +127,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →『D・P』でのギラティナは、「アナザーフォルム」。『プラチナ』で登場するギラティナ（オリジンフォルム）は、見た目だけでなくたかさやおもさ、とくせいが変わっているのだ
-    translation: →《钻石·珍珠》中的骑拉帝纳是「别种形态」。《白金》中登场的骑拉帝纳（起源形态）不仅外观不同，身高、体重和特性也发生了变化。
+    translation: "→《钻石·珍珠》中的骑拉帝纳是“别种形态”。《白金》中登场的骑拉帝纳（起源形态）不仅外观不同，身高、体重和特性也发生了变化。"
     scan_box:
       - 85
       - 874
@@ -159,7 +160,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "タイプ ゴースト／\nドラゴン\nとくせい ふゆう\nたかさ 6.9m\nおもさ 650.0kg"
-    translation: "属性 幽灵／\n龙\n特性 飘浮\n身高 6.9m\n体重 650.0kg"
+    translation: "属性 幽灵／龙\n特性 飘浮\n身高 6.9m\n体重 650.0kg"
     scan_box:
       - 70
       - 1319
@@ -175,7 +176,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ↓→「やぶれたせかい」でのギラティナは、オリジンフォルムで出現する
-    translation: ↓→在「毁坏的世界」中，骑拉帝纳会以起源形态出现。
+    translation: "↓→在“毁坏的世界”中，骑拉帝纳会以起源形态出现。"
     scan_box:
       - 85
       - 1487
@@ -207,7 +208,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ギラティナが あらわれた！
-    translation: 骑拉帝纳 出现了！
+    translation: "骑拉帝纳出现了！"
     scan_box:
       - 428
       - 1092
@@ -239,7 +240,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: あいての シェイミのエアスラッシュ！
-    translation: "对手的 谢米 使用了空气斩！"
+    translation: "对手的谢米使出了空气斩！"
     scan_box:
       - 809
       - 1067
@@ -255,7 +256,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ギラティナ（オリジンフォルム）やシェイミ（スカイフォルム）のほかにも、『ポケットモンスター D・P』では見られなかったポケモンが登場することが判明！ 今回はシルエットのみを公開するぞ。その正体に迫るためのヒントは、『プラチナ』のパッケージに入っているチラシ「ポケモンスクープ号外版」で明かされるとのことだ。
-    translation: 除了骑拉帝纳（起源形态）和谢米（天空形态）之外，已查明还会有在《宝可梦 钻石·珍珠》中未曾见过的宝可梦登场！本次仅公开其剪影。据说逼近其真身的线索，将在《白金》包装内附带的传单「宝可梦独家号外版」中揭晓。
+    translation: "除了骑拉帝纳（起源形态）和谢米（天空形态）之外，在《宝可梦 钻石·珍珠》中未曾见过的宝可梦也确定将在本作登场！本次仅公开剪影。据说，探寻其真面目的线索将在《白金》盒内附带的传单《宝可梦特报 号外版》中揭晓。"
     scan_box:
       - 1161
       - 936
@@ -288,7 +289,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →足がなく浮いているようで、手？はイナズマみたいなジグザグの形。体は太いドラム缶みたいな感じか？
-    translation: →似乎没有脚而漂浮着，手？是像闪电一样的锯齿形。身体感觉像粗壮的汽油桶？
+    translation: "→看起来没有脚、似乎飘浮在空中，手？呈闪电般的锯齿状。身体感觉像个粗壮的汽油桶？"
     scan_box:
       - 737
       - 1438
@@ -321,7 +322,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ↓こちらは上のシルエットに比べると、ずいぶん丸っこい形をしている。やはり足のような部分は見られない
-    translation: ↓与上面的剪影相比，这个形状圆润得多。同样看不到像脚的部分。
+    translation: "↓与上面的剪影相比，这个的轮廓圆润得多，同样看不到类似脚的部分。"
     scan_box:
       - 1324
       - 1509
@@ -337,7 +338,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: この正体を確かめるには特定のどうぐが必要…？このシルエットの正体は、通常のプレイでは見られず、あるどうぐが必要になるという。そのどうぐはゲーム発売後、下記の期間に配信されるぞ。●配信期間 2008年9月28日～11月4日詳細はポケットモンスターオフィシャルサイトにて！
-    translation: "要揭开这些剪影的真面目，需要特定道具……？据说在正常游玩过程中无法看到它们的真身，必须使用某种道具。这个道具将在游戏发售后，于2008年9月28日至11月4日期间派送。详情请见宝可梦官方网站。"
+    translation: "要确认它们的真面目，需要特定道具……？据说正常游玩无法见到这些剪影的真身，必须用到某种道具。该道具将在游戏发售后于以下期间派送。\n●派送期间：2008年9月28日～11月4日\n详情请见宝可梦官方网站！"
     comment: "此处是洛托姆新形态的预告，对应道具为“秘密钥匙”。旧注将它误认成达克莱伊事件所需的会员卡。日期为原刊的2008年派送计划。"
     scan_box:
       - 578
@@ -415,7 +416,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "発売まであと1か月を切った『ポケットモンスター プラチナ』。今回は謎のポケモン情報や、『ダイヤモンド・パール』からの新要素など、盛りだくさんの情報をお届け!!"
-    translation: 距离发售已不足1个月的《宝可梦 白金》。这次将为大家带来谜之宝可梦的情报，以及《钻石·珍珠》以来的新要素等丰富内容！！
+    translation: "《宝可梦 白金》距离发售已不足1个月。这次将为大家带来神秘宝可梦的情报，以及较《钻石·珍珠》新增的要素等丰富内容！！"
     scan_box:
       - 826
       - 104
@@ -431,7 +432,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ポケットモンスター プラチナ発直前!DS㈱ポケモン9月13日予定4800円(込)●RPG●1人プレイ用 ●CERO全年齢●通信:ワイヤレス○ ダウンロード×Wi-Fiコネクション○"
-    translation: "《宝可梦 白金》即将发售！\n平台：DS；发行：株式会社宝可梦；预定9月13日发售；售价4800日元（含税）。\nRPG／单人游玩／CERO全年龄／无线通信○／下载游玩×／Nintendo Wi-Fi Connection○"
+    translation: "《宝可梦 白金》即将发售！\n平台：DS；发行：株式会社宝可梦；预定9月13日发售；售价4800日元（含税）。\nRPG／单人游玩／CERO全年龄／无线通信○／下载游玩×／Wi-Fi连接○"
     scan_box:
       - 1224
       - 86
@@ -448,7 +449,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケットモンスターPokémonプラチナ
-    translation: 宝可梦Pokémon白金
+    translation: "宝可梦 Pokémon 白金"
     scan_box:
       - 45
       - 303
@@ -515,7 +516,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "本誌ポケモン番長・マッスルが シルエットの正体を 大胆予想!オッス! マッスルだ!! ほう、このシルエットからポケモンを予想しろと!? シルエット2以外は頭にでっぱりがあって、ポリゴンZやミノムッチっぽいね。シルエット3の手はグライオン風だ。シルエット5はジバコイルに似てる? とりあえずみんな浮いている感じで、機械っぽいが…うーむ、わからん!!"
-    translation: "本刊“宝可梦番长”マッスル大胆猜测剪影的真身！\n哟，我是マッスル！要我凭这些剪影猜出宝可梦？除了剪影2，其他头上都有凸起，有点像多边兽Z或结草儿。剪影3的手像天蝎王，剪影5像自爆磁怪？总之看起来都浮在空中，而且很像机器……唔，猜不出来！"
+    translation: "本刊“宝可梦番长”マッスル大胆猜测剪影的真身！\n哟！我是マッスル！！嚯，要我凭这些剪影猜出宝可梦！？除了剪影2，其他头上都有凸起，有点像多边兽乙型或结草儿呢。剪影3的手像天蝎王的风格，剪影5像自爆磁怪？总之看起来都浮在空中，而且很像机器……唔，猜不出来！！"
     comment: "“番长”是编辑在栏目中的称号。此栏保留发售前的猜测，不替换为后来揭晓的答案。"
     scan_box:
       - 988
@@ -548,7 +549,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ポリゴンZ
-    translation: 多边兽Z
+    translation: "多边兽乙型"
     scan_box:
       - 1250
       - 1522
@@ -564,7 +565,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: こんなポケモンに似てる?
-    translation: 像这样的宝可梦？
+    translation: "像这些宝可梦？"
     scan_box:
       - 1049
       - 1583
@@ -644,7 +645,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ↑グライオンのような手が特徴的なシルエット。体はほぼ球形だが、頭の上にはトゲのようなものも見える
-    translation: ↑以类似天蝎王的手为特征的剪影。身体大致呈球形，头顶上还能看到类似尖刺的东西
+    translation: "↑这个剪影的特征是长着像天蝎王一样的手。身体大致呈球形，头顶还能看到类似尖刺的凸起。"
     scan_box:
       - 102
       - 1470
@@ -660,7 +661,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ↑せんたくバサミのような手と、ピーマンのような体の形が特徴。向かって左側にあるのは、手かシッポか?
-    translation: ↑以晾衣夹般的手和青椒般的身体形状为特征。朝向左侧的那个，是手还是尾巴？
+    translation: "↑特征是晾衣夹般的手，以及像青椒一样的体型。位于画面左侧的那个，究竟是手还是尾巴？"
     scan_box:
       - 603
       - 1454
@@ -693,7 +694,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: →どこが手なのかもよくわからないシルエット。下に見えるギザギザは、ちょっとピカチュウのシッポに似てる
-    translation: →连哪里是手都看不太清楚的剪影。下方可见的锯齿状部分，有点像皮卡丘的尾巴。
+    translation: "→连哪里是手都看不太明白的剪影。下方露出的锯齿状部分，有点像皮卡丘的尾巴。"
     scan_box:
       - 124
       - 1802
@@ -722,7 +723,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "直前特報 2 ちょくぜんとくほう シェイミの覚えられるわざが判明! (スカイフォルム)"
-    translation: 直前特报2 谢米可学会的招式判明！（天空形态）
+    translation: "发售前特报2：谢米（天空形态）可学会的招式揭晓！"
     scan_box:
       - 71
       - 78
@@ -755,7 +756,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "「シードフレア」を上回る くさタイプ最強クラスのわざ!"
-    translation: 超越「种子闪光」的草属性最强级别招式！
+    translation: "超越“种子闪光”的草属性最强级别招式！"
     scan_box:
       - 839
       - 268
@@ -771,7 +772,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 今まででもさまざまな情報をお伝えしてきたシェイミ。『プラチナ』でのみその姿が見られる「スカイフォルム」のときに覚えられるわざが、今回判明したぞ。特に注目したいのは、シェイミのみのわざ「シードフレア」をいりょくもめいちゅうも上回る、「リーフストーム」だ。
-    translation: 此前已为大家带来各种关于谢米的情报。这次判明了只有在《白金》中才能见到其身影的「天空形态」时可学会的招式。尤其值得关注的是，在威力和命中上都超过谢米专属招式「种子闪光」的「飞叶风暴」。
+    translation: "此前我们已经介绍过不少关于谢米的情报。这次，只有在《白金》中才能见到的“天空形态”下可学会的招式正式揭晓！尤其值得关注的，是在威力和命中率上都超过谢米专属招式“种子闪光”的“飞叶风暴”。"
     scan_box:
       - 67
       - 258
@@ -803,7 +804,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: Upper screen↑使うととくこうががくっと下がるので連発は難しいが、強力なわざだ
-    translation: "上屏幕↑使用后特攻会大幅下降，因此难以连续使用，但仍是强力招式。"
+    translation: "上屏幕 ↑使用后特攻会大幅下降，因此难以连续使出，但依然是强力招式。"
     scan_box:
       - 832
       - 688
@@ -868,7 +869,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: Upper screen↑シェイミのみが覚えられるわざ。相手のとくぼうを下げることもある
-    translation: "上屏幕↑只有谢米能学会的招式。有时会降低对手的特防。"
+    translation: "上屏幕 ↑只有谢米能学会的招式，有时会降低对手的特防。"
     scan_box:
       - 544
       - 1106
@@ -917,7 +918,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "Upper screen↑とくせいの「てんのめぐみ」の効果で、相手をひるませる確率は6割に!"
-    translation: 上屏↑凭借特性「天恩」的效果，使对手畏缩的概率高达六成！
+    translation: "上屏幕 ↑凭借特性“天恩”的效果，使对手畏缩的概率提升至六成！"
     scan_box:
       - 882
       - 1106
@@ -934,7 +935,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "覚えられるわざ・その4 でんこうせっか"
-    translation: 可学会的招式·其四 电光一闪
+    translation: "可学会的招式·其4 电光一闪"
     scan_box:
       - 1222
       - 760
@@ -966,7 +967,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: Upper screen↑素早い「スカイフォルム」にピッタリの、先制攻撃できるわざだ
-    translation: 上屏↑与敏捷的「天空形态」十分相配，是能够先制攻击的招式。
+    translation: "上屏幕 ↑能够先制攻击的招式，与速度出众的“天空形态”十分相配。"
     scan_box:
       - 1218
       - 1106
@@ -983,7 +984,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "「グラシデアのはな」でスカイフォルムへチェンジ!"
-    translation: 用「葛拉西蒂亚花」变为天空形态！
+    translation: "用“葛拉西蒂亚花”变身为天空形态！"
     scan_box:
       - 320
       - 1190
@@ -999,7 +1000,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: シェイミ(スカイフォルム)を見るためには、まずこの夏のポケモン映画を見て、劇場で『ダイヤモンド・パール』にシェイミ(ランドフォルム)をプレゼントしてもらうことからスタート。このシェイミを『プラチナ』に連れてきたあと、ソノオタウンで「グラシデアのはな」を手に入れるのだ。これをシェイミに使えば、その姿は「スカイフォルム」へと変わるぞ。
-    translation: 要想见到谢米（天空形态），首先要观看今年夏天的宝可梦电影，在影院领取赠送到《钻石·珍珠》中的谢米（陆上形态）。把这只谢米带到《白金》之后，在花苑镇获得「葛拉西蒂亚花」。把它用在谢米身上，它的样子就会变为「天空形态」。
+    translation: "要想见到谢米（天空形态），首先要观看今年夏天的宝可梦电影，在影院将赠送的谢米（陆上形态）领取到《钻石·珍珠》中。把这只谢米带到《白金》之后，再前往花苑镇取得“葛拉西蒂亚花”。只要对谢米使用它，谢米就会变为“天空形态”。"
     scan_box:
       - 665
       - 1274
@@ -1031,7 +1032,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: Upper screen←「グラシデアのはな」は「たいせつなもの」になるので、使ってもなくならない
-    translation: 上屏←「葛拉西蒂亚花」属于「重要物品」，即使使用也不会消失。
+    translation: "上屏幕 ←“葛拉西蒂亚花”属于“重要物品”，使用后也不会消失。"
     scan_box:
       - 1450
       - 1257
@@ -1048,7 +1049,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "シェイミの能力もチェック! (ランドフォルム)"
-    translation: 也来查看谢米的能力！（陆上形态）
+    translation: "也来看看谢米（陆上形态）的能力！"
     scan_box:
       - 420
       - 1577
@@ -1064,7 +1065,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "あいての シェイミの シードフレア! ダイヤモンド パール D・P"
-    translation: 对手的谢米使出了种子闪光！钻石 珍珠 D·P
+    translation: "对手的谢米使出了种子闪光！ 《钻石·珍珠》"
     scan_box:
       - 53
       - 1835
@@ -1080,7 +1081,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "Upper screen↑くさタイプのとくしゅわざで、そのいりょくは120となかなりのもの!"
-    translation: 上屏↑草属性的特殊招式，威力高达120，相当可观！
+    translation: "上屏幕 ↑草属性的特殊招式，威力高达120，相当可观！"
     scan_box:
       - 76
       - 1917
@@ -1096,7 +1097,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: あいての シェイミは ぐうぐう ねむっている ダイヤモンド パール D・P
-    translation: 对手的谢米正在呼呼大睡 钻石·珍珠 D·P
+    translation: "对手的谢米正在呼呼大睡 《钻石·珍珠》"
     scan_box:
       - 440
       - 1892
@@ -1128,7 +1129,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "せつめい\n492シェイミ\nかんしゃポケモン\nくさ\nダイヤモンド パール D・P\nたかさ 0.2m\nおもさ 2.1kg\nはなばたけの なかで くらしているが からだを まるめると はなのように みえるため だれも きづかないのだ。\nUpper screen\n←とくせいの「しぜんかいふく」は、バトルから引っこむと状態異常を回復できる"
-    translation: "说明\n492谢米\n感谢宝可梦\n草\n钻石·珍珠 D·P\n身高 0.2m\n体重 2.1kg\n生活在花田之中，但身体蜷缩起来时看起来就像花朵一样，所以谁都没有注意到。\n上屏幕\n←特性的「自然回复」，从战斗中替换下场即可回复异常状态"
+    translation: "说明\n492 谢米\n感谢宝可梦\n草\n《钻石·珍珠》\n身高 0.2m\n体重 2.1kg\n生活在花田之中，但只要蜷缩起身体，看上去就像一朵花，因此谁也不会注意到它。\n上屏幕\n←特性“自然回复”能在从对战中替换下场时治愈异常状态。"
     scan_box:
       - 782
       - 1653
@@ -1144,7 +1145,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ←『ダイヤモンド』のずかん。シェイミのふだんの様子がわかる
-    translation: ←《钻石》的图鉴。可以了解谢米平时的样子
+    translation: "←《钻石》的图鉴，可以了解谢米平时的样子。"
     scan_box:
       - 1066
       - 1692
@@ -1206,7 +1207,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 直前特報 3 各地にあるポケモンジムの仕掛けが一新！
-    translation: 直前特报 3 各地宝可梦道馆的机关焕然一新！
+    translation: "发售前特报3：各地宝可梦道馆的机关焕然一新！"
     scan_box:
       - 88
       - 78
@@ -1222,7 +1223,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 『プラチナ』では、ストーリーだけでなく、各地のポケモンジムの仕掛けも一新されている。手ごわいトレーナーたちとのバトルに加え、頭を使った謎解きも要求されるのだ。『D・P』を遊んだことのある人も、新たな気持ちでジムにチャレンジできるぞ。
-    translation: 在《白金》中，不仅是剧情，各地宝可梦道馆的机关也焕然一新。除了与难缠的训练家们对战之外，还要求动脑解谜。玩过《D·P》的人也能以全新的心情挑战道馆。
+    translation: "在《白金》中，不仅是剧情，各地宝可梦道馆的机关也焕然一新。除了与棘手的训练家对战之外，还需要动脑解谜。玩过《钻石·珍珠》的玩家也能带着全新的心情挑战道馆。"
     scan_box:
       - 96
       - 211
@@ -1272,7 +1273,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 葉っぱの部分が橋に！
-    translation: 叶子的部分变成了桥！
+    translation: "叶子部分变成了桥！"
     scan_box:
       - 1068
       - 324
@@ -1288,7 +1289,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ジムの中央に花時計が置かれ、道が分断されているのだ。どう進めば…？
-    translation: 道馆中央放着花钟，道路被分隔开来。该怎么前进呢……？
+    translation: "道馆中央设有一座花钟，道路被隔断了。该怎么前进呢……？"
     scan_box:
       - 760
       - 535
@@ -1304,7 +1305,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ぐるっと葉っぱの針が回り、右の方に進めた。また次のトレーナーのもとへ！
-    translation: 叶子形状的指针转了一圈，可以往右边前进了。接着前往下一位训练家那里！
+    translation: "叶子形状的指针转了过来，可以往右边前进了。接着前往下一位训练家那里！"
     scan_box:
       - 1169
       - 645
@@ -1337,7 +1338,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ジムリーダーたちとの決戦の前に新たな試練が待つ！！
-    translation: 在与道馆馆主们决战之前，新的试炼在等待！！
+    translation: "在与各位道馆馆主决战之前，全新的试炼正等着你！！"
     scan_box:
       - 149
       - 811
@@ -1353,7 +1354,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "クロガネシティ ジムリーダー ヒョウタ\nハクタイシティ ジムリーダー ナタネ\nヨスガシティ ジムリーダー メリッサ\nトバリシティ ジムリーダー スモモ\nノモセシティ ジムリーダー マキシ\nミオシティ ジムリーダー トウガン\nキッサキシティ ジムリーダー スズナ\nナギサシティ ジムリーダー デンジ"
-    translation: "黑金市 道馆馆主 瓢太\n百代市 道馆馆主 菜种\n家缘市 道馆馆主 梅丽莎\n帷幕市 道馆馆主 阿李\n野原市 道馆馆主 吉宪\n水脉市 道馆馆主 东瓜\n雪峰市 道馆馆主 小菘\n滨海市 道馆馆主 电次"
+    translation: "黑金市 道馆馆主 瓢太\n百代市 道馆馆主 菜种\n家缘市 道馆馆主 梅丽莎\n帷幕市 道馆馆主 阿李\n湿原市 道馆馆主 吉宪\n水脉市 道馆馆主 东瓜\n雪峰市 道馆馆主 小菘\n滨海市 道馆馆主 电次"
     scan_box:
       - 97
       - 899
@@ -1401,7 +1402,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 暗闇の中に見える赤い光の正体は…？ まっ暗なジム
-    translation: 黑暗中看到的红光真面目是……？一片漆黑的道馆
+    translation: "黑暗中闪烁的红光究竟是什么……？一片漆黑的道馆"
     scan_box:
       - 97
       - 1509
@@ -1417,7 +1418,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: コレってヨマワル…？
-    translation: 这个是夜巡灵……？
+    translation: "这莫非是夜巡灵……？"
     scan_box:
       - 436
       - 1792
@@ -1433,7 +1434,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 真っ暗なジムの中に光るのは、ヨマワル（？）の目の光。ジムの中にこんなにいっぱいいるのかな？
-    translation: 在漆黑的道馆中发光的是夜巡灵（？）眼睛的光。道馆里会有这么多吗？
+    translation: "在漆黑的道馆里闪烁的，是夜巡灵（？）眼睛发出的光。道馆里竟然有这么多只吗？"
     scan_box:
       - 471
       - 1888
@@ -1450,7 +1451,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: サンドバックやてつぼうが行く手をふさぐ？ 道場っぽいジム
-    translation: 沙袋和单杠挡住去路？像道场一样的道馆
+    translation: "沙袋和单杠挡住去路？道场风格的道馆"
     scan_box:
       - 850
       - 1505
@@ -1466,7 +1467,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: いろんなものがゴチャゴチャ！
-    translation: 各种东西乱七八糟！
+    translation: "各种东西乱糟糟的！"
     scan_box:
       - 850
       - 1749
@@ -1482,7 +1483,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: サンドバックやてつぼうだらけで、どこを進めばいいやら…。トレーナーに勝てばいいのかな？
-    translation: 到处都是沙袋和单杠，不知道该往哪里走……战胜训练家就可以了吗？
+    translation: "到处都是沙袋和单杠，不知道该往哪里走……战胜训练家就行了吗？"
     scan_box:
       - 850
       - 1888
@@ -1511,7 +1512,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 直前特報4ちょくぜんとくほう
-    translation: 直前特报4
+    translation: "发售前特报4"
     scan_box:
       - 65
       - 88
@@ -1528,7 +1529,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 『D・P』とは違うストーリーが待つその冒険序盤を公開！
-    translation: "全新的故事！公开《白金》的冒险开篇"
+    translation: "与《钻石·珍珠》不同的故事正等着你——公开本作冒险开篇！"
     scan_box:
       - 279
       - 84
@@ -1544,7 +1545,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 『D・P』と同じシンオウ地方を舞台にしながら、新たなストーリーが待ち受ける『プラチナ』。ギンガ団に『D・P』には登場しなかった新メンバーが加入し、リーダーのアカギもさらなる野望を抱くなど、物語も変わっている。今回は、冒険の序盤から、ストーリーの変化を見ていこう。
-    translation: "《白金》虽然和《钻石·珍珠》同样以神奥地区为舞台，却准备了全新的故事。银河队出现了此前未登场的新成员，首领赤日也有了更大的野心。这次，就从冒险开篇看看剧情有哪些变化。"
+    translation: "《白金》虽然与《钻石·珍珠》同样以神奥地区为舞台，却有着全新的故事在等待着玩家。银河队加入了《钻石·珍珠》中未曾登场的新成员，首领赤日也怀揣着更大的野心，剧情本身也随之改变。这次，就让我们从冒险开篇来看看故事有哪些变化吧。"
     scan_box:
       - 76
       - 297
@@ -1604,7 +1605,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: Upper screen「わたしたちの となりには
-    translation: 上屏「我们的身边
+    translation: "上屏幕 “在我们的身旁"
     scan_box:
       - 154
       - 608
@@ -1620,7 +1621,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: いつだって ポケモンが いる……
-    translation: 无论何时都有宝可梦在……
+    translation: "无论何时都有宝可梦陪伴……"
     scan_box:
       - 162
       - 639
@@ -1636,7 +1637,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: そのことを かんがえていきましょう」
-    translation: 让我们来思考这件事吧」
+    translation: "让我们一同思考这件事吧。”"
     scan_box:
       - 162
       - 670
@@ -1652,7 +1653,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: いじょう カントーちほう から
-    translation: 以上是来自关都地区
+    translation: "以上是从关都地区"
     scan_box:
       - 154
       - 723
@@ -1668,7 +1669,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: シンオウに もどってこられたナナカマドはかせの おはなし でした
-    translation: 回到神奥的山梨博士的一番话
+    translation: "回到神奥的山梨博士的访谈内容。"
     scan_box:
       - 154
       - 754
@@ -1684,7 +1685,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: Upper screen↑冒険が始まる場所はもちろん自分の家。でも、そこではナナカマド博士のインタビュー番組が流れる
-    translation: 上屏↑冒险开始的地方当然是自己的家。不过，那里正播放着山梨博士的访谈节目
+    translation: "上屏幕 ↑冒险开始的地方当然还是自己家，但这里正播放着山梨博士的访谈节目。"
     scan_box:
       - 76
       - 897
@@ -1700,7 +1701,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: Upper screen↑家を出ると、街には雪が積もっている。寒いシンオウ地方ならではの風景だ
-    translation: 上屏↑走出家门，街上积着雪。这是寒冷的神奥地区特有的风景
+    translation: "上屏幕 ↑走出家门，镇上覆着积雪。这是寒冷的神奥地区特有的风景。"
     scan_box:
       - 556
       - 836
@@ -1767,7 +1768,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 『D・P』では、街の西のほうにあったシンジ湖でナナカマド博士と出会った。『プラチナ』では、街から出てすぐに博士と出会い、ポケモンももらえるようだ。
-    translation: "《钻石·珍珠》中，玩家在城镇西边的心齐湖与山梨博士相遇。《白金》中似乎刚走出城镇就会遇到博士，还能从他那里得到宝可梦。"
+    translation: "在《钻石·珍珠》中，玩家是在城镇西边的心齐湖与山梨博士相遇的；而在《白金》中，似乎刚走出城镇就会遇到博士，还能从他那里领到宝可梦。"
     scan_box:
       - 76
       - 1094
@@ -1800,7 +1801,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ポケモンのことを研究している博士。主人公たちにポケモン図鑑を渡し、シンオウ地方のポケモンの調査を頼んでくる
-    translation: 研究宝可梦的博士。会把宝可梦图鉴交给主角们，并委托他们调查神奥地区的宝可梦。
+    translation: "研究宝可梦的博士。他会将宝可梦图鉴交给主角等人，并委托他们调查神奥地区的宝可梦。"
     scan_box:
       - 76
       - 1462
@@ -1849,7 +1850,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: →ポケモンたちもナナカマド博士から直接もらえる。もらえるポケモンは『D・P』と同じ
-    translation: →宝可梦也能直接从山梨博士那里获得。可获得的宝可梦与《钻石·珍珠》相同。
+    translation: "→宝可梦也能直接从山梨博士那里领到，可获得的宝可梦与《钻石·珍珠》相同。"
     scan_box:
       - 517
       - 971
@@ -1865,7 +1866,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ナナカマド『さあ！ かばんを あけて
-    translation: 山梨「来吧！打开包包
+    translation: "山梨：“来吧！打开包"
     scan_box:
       - 607
       - 1253
@@ -1881,7 +1882,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: すきな ポケモンを えらべ！
-    translation: 选择你喜欢的宝可梦吧！」
+    translation: "挑选你喜欢的宝可梦吧！”"
     scan_box:
       - 607
       - 1286
@@ -1914,7 +1915,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 3 初めてのバトルはライバルと！！
-    translation: 3 初次对战是与劲敌！！
+    translation: "3 首场对战的对手是劲敌！！"
     scan_box:
       - 1072
       - 1063
@@ -1946,7 +1947,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ポケモンしょうぶ だぁっ！！
-    translation: 宝可梦对决！！
+    translation: "宝可梦对战啦！！"
     scan_box:
       - 1092
       - 1436
@@ -1962,7 +1963,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: Upper screen↑初めてのポケモンバトルは、何とライバルとの対決！せっかちなライバルらしい行動だ
-    translation: 上屏↑第一次的宝可梦对战，竟然是和劲敌的对决！这很像急躁的劲敌会做的事
+    translation: "上屏幕 ↑首次宝可梦对战，竟然就是与劲敌的对决！真不愧是性子急躁的劲敌。"
     scan_box:
       - 1066
       - 1489
@@ -1995,7 +1996,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 右にある画面でもわかるとおり、ポケモンを手に入れてすぐにライバルと対戦するなど、その行動もちょっと変化している。ライバルとは行く先々で出会うこともあるはずだが、そこでも違った行動を見せてくれそうだ。
-    translation: 如右侧画面所示，拿到宝可梦后立刻就和劲敌对战，其行动也稍有变化。虽然和劲敌应该会在各处相遇，但在那些地方似乎也会展现出不同的行动。
+    translation: "如右侧画面所示，拿到宝可梦后立刻就要与劲敌对战，他的举动也稍有变化。在旅途各处应该还会不断遇上劲敌，届时他似乎也会展现与以往不同的表现。"
     scan_box:
       - 732
       - 1450
@@ -2028,7 +2029,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 主人公と同じ街に住んでいる少年。ものすごくせっかちで、いつも先へ進んでいってしまう。主人公の行く先々で出会うことに
-    translation: 和主角住在同一座城镇的少年。非常急躁，总是先一步往前走。会在主角所到之处与其相遇。
+    translation: "与主角住在同一座城镇的少年。性子非常急躁，总是抢先一步往前冲，在主角旅途各处都会与他相遇。"
     scan_box:
       - 427
       - 1765
@@ -2060,7 +2061,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: →ナナカマド博士からもらえるのはこの中の1匹。どれを選ぶか悩むのは以前といっしょ
-    translation: →从山梨博士那里能拿到的就是其中之一。为选哪只而烦恼，这一点和以前一样
+    translation: "→从山梨博士那里可以领到其中一只。为选哪一只而纠结，这一点和以前一样。"
     scan_box:
       - 858
       - 1706
@@ -2160,7 +2161,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: →出会ったポケモンのデータが記録される便利な機械だ
-    translation: →是记录遇到过的宝可梦数据的便利机器
+    translation: "→能够记录所遇宝可梦资料的便利仪器。"
     scan_box:
       - 76
       - 1706
@@ -2222,7 +2223,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 『プラチナ』で新たに登場する、「こくさいけいさつ」の男。その名が「ハンサム」と判明したぞ。彼はストーリー中のさまざまなところで姿を見せ、ときには主人公の手助けをしてくれることもあるという。もしかして、いっしょにバトルすることも…？
-    translation: 在《白金》中新登场的“国际警察”男子。他的名字已判明为“帅哥”。据说他会在故事中的各种地方现身，有时还会帮助主角。说不定还会一起对战……？
+    translation: "在《白金》中新登场的“国际警察”男子，如今确认他的名字叫作“帅哥”。据说他会在剧情各处现身，有时还会助主角一臂之力。说不定还会并肩对战……？"
     scan_box:
       - 90
       - 158
@@ -2239,7 +2240,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: コードネーム ハンサムその名は…
-    translation: 代号 帅哥 其名为……
+    translation: "其名为……代号“帅哥”"
     scan_box:
       - 463
       - 158
@@ -2255,7 +2256,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ←ハンサムって！ 本当の名前ではないらしいが…
-    translation: ←叫帅哥！ 据说不是真名……
+    translation: "←竟然叫“帅哥”！不过这似乎不是他的真名……"
     scan_box:
       - 756
       - 293
@@ -2271,7 +2272,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: そう コードネームは ハンサム！ みんな そう よんでいるよ！
-    translation: 没错 代号就是 帅哥！ 大家都是 这么 叫的哦！
+    translation: "没错，代号就是帅哥！大家都是这么叫的哦！"
     scan_box:
       - 468
       - 471
@@ -2287,7 +2288,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Upper screen
-    translation: 上屏
+    translation: "上屏幕"
     scan_box:
       - 457
       - 518
@@ -2303,7 +2304,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "この はつでんしょに ギンガだんが いるときいて とんできたのだ！"
-    translation: "听说银河队出现在这座发电所，我就立刻赶来了！"
+    translation: "听说银河队出现在这座发电厂，我就立刻赶来了！"
     scan_box:
       - 122
       - 596
@@ -2319,7 +2320,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Upper screen↑いろいろな情報を聞きつけてやってくるあたりは、さすが「こくさいけいさつ」だ
-    translation: 上屏↑听到各种情报就赶过来，不愧是“国际警察”
+    translation: "上屏幕 ↑一打听到各种情报就赶过来，不愧是“国际警察”。"
     scan_box:
       - 90
       - 657
@@ -2336,7 +2337,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: ときには変装して登場！わたしは こくさいけいさつ だからね へんそうが とくい なんだよUpper screen→目の前にいるギンガ団の男がハンサム。ここまで変装できるとは、ちょっとすごい！
-    translation: "有时还会乔装登场！\n“我可是国际警察，变装很拿手哦。”\n→眼前这位银河队成员其实是帅哥。能变装成这样，还真厉害！"
+    translation: "有时还会乔装登场！\n“我可是国际警察，最擅长变装了哦。”\n上屏幕 →眼前这位银河队成员其实是帅哥。能伪装到这种程度，还真有点厉害！"
     scan_box:
       - 94
       - 762
@@ -2353,7 +2354,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ギンガ団と思しきあの白衣の男は…？
-    translation: 那个疑似银河队的白衣男子是……？
+    translation: "那个疑似银河队成员的白大褂男子究竟是……？"
     scan_box:
       - 161
       - 895
@@ -2369,7 +2370,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 今まででも紹介してきた、ギンガ団らしき白衣の男。その正体はいまだわからないが、ハンサムとやはり何らかの関わりがあるのだろうか。もしかして、ハンサムといっしょにこの男を追ったり、ときにはポケモンバトルをすることもあるのかな？
-    translation: 此前也介绍过的、疑似银河队的白衣男子。其真实身份仍不明，但他和帅哥之间果然有什么关联吧。说不定还会和帅哥一起追查这个男子，有时还会进行宝可梦对战？
+    translation: "此前也介绍过的那位疑似银河队的白大褂男子。他的真实身份至今依然成谜，不过他和帅哥之间果然有什么关联吧？说不定还能和帅哥一起追查这个男人，甚至偶尔来场宝可梦对战？"
     scan_box:
       - 237
       - 958
@@ -2385,7 +2386,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ←ギンガ団の幹部・マーズといっしょにいる白衣の男
-    translation: ←和银河队干部玛姿在一起的白衣男子
+    translation: "←与银河队干部玛姿在一起的白大褂男子。"
     scan_box:
       - 990
       - 885
@@ -2401,7 +2402,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: さあさ マーズや ここは ひきあげるとしよう
-    translation: 好了，玛姿，我们差不多该撤了。
+    translation: "好了好了，玛姿啊，这里就先撤退吧。"
     scan_box:
       - 681
       - 1083
@@ -2417,7 +2418,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Upper screen
-    translation: 上屏
+    translation: "上屏幕"
     scan_box:
       - 666
       - 1130
@@ -2434,7 +2435,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: こんなところにやって来た アカギの狙いは…？
-    translation: 来到这种地方的赤日，目的究竟是……？
+    translation: "来到此处的赤日，目的究竟是……？"
     scan_box:
       - 156
       - 1208
@@ -2483,7 +2484,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: しつれい どいてもらおう
-    translation: 失礼了，请让一让。
+    translation: "失礼了，请让开。"
     scan_box:
       - 122
       - 1806
@@ -2499,7 +2500,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Upper screen↑別に何をするわけでもなく、主人公をどけて外へ出ていってしまうアカギ
-    translation: 上屏↑并没有做什么特别的事，只是让主角让开后便往外走去的赤日
+    translation: "上屏幕 ↑赤日并未多做什么，只是让主角让开便径直走了出去。"
     scan_box:
       - 94
       - 1909
@@ -2532,7 +2533,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: →するどい目つきで何かを考えているようなアカギ。彼の新たな目的とは、いったい何なのだろうか…？
-    translation: →目光锐利、似乎在思考着什么的赤日。他新的目的究竟是什么……？
+    translation: "→赤日目光锐利，似乎在思考着什么。他新的目的究竟是什么呢……？"
     scan_box:
       - 990
       - 1243
@@ -2565,7 +2566,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Upper screen
-    translation: 上屏
+    translation: "上屏幕"
     scan_box:
       - 1110
       - 1581
@@ -2581,7 +2582,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: せかいを かえる エネルギーを！ ゆめのちからを てにいれたのだ！
-    translation: 改变世界的能量！我已将梦想之力握在手中！
+    translation: "我已得到改变世界的能量！得到了梦想之力！"
     scan_box:
       - 1057
       - 1868
@@ -2597,7 +2598,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "←世界を変えるエネルギーとは？ 『D・P』にはなかった何かだろうか？"
-    translation: "←改变世界的能量是什么？会是《钻石·珍珠》中没有的某种东西吗？"
+    translation: "←所谓“改变世界的能量”究竟是什么？会是《钻石·珍珠》中未曾出现过的某种事物吗？"
     scan_box:
       - 1040
       - 1909
@@ -2631,7 +2632,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ケータイサイト「ポケモンひろば」で DSソフト 『ポケットモンスター プラチナ』 をプレゼント！
-    translation: 在手机网站「宝可梦广场」赠送DS软件《宝可梦 白金》！
+    translation: "手机网站“宝可梦广场”赠送DS游戏《宝可梦 白金》！"
     scan_box:
       - 1102
       - 158
@@ -2647,7 +2648,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ケータイサイト「ポケモンひろば」で実施中の「ポケットモンスター プラチナ特集」では、DSソフト『ポケットモンスター プラチナ』を抽選でプレゼント中！ 欲しい人は、下にある概要を読んでアクセスしてみよう。
-    translation: 在手机网站「宝可梦广场」正在举办的「宝可梦 白金特集」中，正以抽选方式赠送DS软件《宝可梦 白金》！想要的人请阅读下方的概要并前往访问。
+    translation: "手机网站“宝可梦广场”正在举办的“《宝可梦 白金》特辑”活动中，正在抽奖赠送DS游戏《宝可梦 白金》！想要的读者请阅读下方概要前往访问吧。"
     scan_box:
       - 1102
       - 301
@@ -2663,7 +2664,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ←『プラチナ』のパッケージと同じ、迫力あるギラティナ（オリジンフォルム）の待ち受け画像も無料プレゼント中！SAMPLE©Pokémon/Nintendo.
-    translation: "←还免费提供与《白金》包装相同、充满气势的骑拉帝纳（起源形态）手机壁纸！SAMPLE ©Pokémon/Nintendo."
+    translation: "←还免费赠送与《白金》包装封面相同、充满魄力的骑拉帝纳（起源形态）手机壁纸！SAMPLE ©Pokémon/Nintendo."
     scan_box:
       - 1079
       - 465
@@ -2696,7 +2697,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "●実施期間：8月31日(日)まで●対応機種：DoCoMo / au / SoftBank※一部対応していない機種もございます。詳細は、「ポケットモンスター プラチナ特集」でご確認ください。●プレゼント対応サイト（下記のいずれかのサイト）・ポケモンコレクション（月額210円）・ポケモンステーション（月額315円）・ポケモンサウンド♪ムービー（月額315円・525円）●アクセス方法：上記の2次元コードを読み取るか、「pl@pokemon.jp」に空メールを送ってください。"
-    translation: "●实施期间：截至8月31日（周日）●对应机型：DoCoMo / au / SoftBank※也有部分不对应的机型。详情请在「宝可梦 白金特集」中确认。●赠送对应网站（以下任一网站）・宝可梦收藏（月费210日元）・宝可梦站（月费315日元）・宝可梦声音♪电影（月费315日元・525日元）●访问方法：读取上方的二维码，或向「pl@pokemon.jp」发送空邮件。"
+    translation: "●活动期间：截至8月31日（周日）\n●支持机型：DoCoMo / au / SoftBank\n※部分机型可能不支持，详情请在“《宝可梦 白金》特辑”中确认。\n●参与赠送活动的网站（以下任一网站）\n·宝可梦收藏（月费210日元）\n·宝可梦驿站（月费315日元）\n·宝可梦音乐♪视频（月费315日元／525日元）\n●访问方式：扫描上方二维码，或向“pl@pokemon.jp”发送空白邮件。"
     scan_box:
       - 1091
       - 958
@@ -2725,7 +2726,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 直前特報5ちょくぜんとくほう
-    translation: 直前特报5
+    translation: "发售前特报5"
     scan_box:
       - 56
       - 86
@@ -2742,7 +2743,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: バトルの殿堂「バトルフロンティア」の2つの施設が明らかに！
-    translation: 战斗殿堂「对战开拓区」的2个设施揭晓！
+    translation: "对战殿堂“对战开拓区”的2座设施揭晓！"
     scan_box:
       - 259
       - 78
@@ -2758,7 +2759,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 『プラチナ』で新たに追加された、ポケモンバトルが心ゆくまで楽しめるテーマパーク「バトルフロンティア」！ ここは殿堂入り後に訪れるファイトエリアにあり、さまざまなルールでポケモンバトルを楽しめる5つの施設が用意されている。今回はその中から、2つの施設を紹介していくぞ。
-    translation: "《白金》新加入了能尽情享受宝可梦对战的主题乐园“对战开拓区”！它位于登入名人堂后可以前往的对战特区，设有五座采用不同规则的对战设施。这次先介绍其中两座。"
+    translation: "《白金》全新加入了能尽情享受宝可梦对战的主题乐园“对战开拓区”！它位于登入名人堂后可以前往的对战区，设有5座采用不同规则的宝可梦对战设施。这次先为大家介绍其中2座。"
     scan_box:
       - 66
       - 313
@@ -2785,7 +2786,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↑これがバトルフロンティアの全体図だ
-    translation: ↑这就是对战开拓区的全貌
+    translation: "↑这就是对战开拓区的全貌。"
     scan_box:
       - 975
       - 373
@@ -2802,7 +2803,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: スタンダードなルールの勝ち抜きバトルバトルタワー
-    translation: 标准规则的连胜对战 对战塔
+    translation: "采用标准规则的连胜对战：对战塔"
     scan_box:
       - 242
       - 524
@@ -2818,7 +2819,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↑唯一『D・P』にもあった施設。スタンダードなルールでバトルが楽しめる
-    translation: ↑唯一在《钻石·珍珠》中也有的设施。可以用标准规则享受对战
+    translation: "↑唯一在《钻石·珍珠》中便已登场的设施，可以按照标准规则享受对战。"
     scan_box:
       - 62
       - 827
@@ -2834,7 +2835,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: バトルタワーまけるな！ ひたすら かちつづけろ！
-    translation: 对战塔 不要输！ 一直赢下去！
+    translation: "对战塔：不要输！一路赢下去吧！"
     scan_box:
       - 503
       - 815
@@ -2866,7 +2867,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ←シングルバトル、ダブルバトル、マルチバトルでの参加ができる
-    translation: ←可以参加单打对战、双打对战、多人对战
+    translation: "←可以参加单打对战、双打对战和多人对战。"
     scan_box:
       - 773
       - 664
@@ -2899,7 +2900,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ボクの ポケモンは ひとあしも
-    translation: 我的 宝可梦 可是 棋高一着
+    translation: "我的宝可梦可是领先一步、"
     scan_box:
       - 87
       - 1130
@@ -2915,7 +2916,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ふたあしも ちがうのだ！
-    translation: 不止一着 哦！
+    translation: "甚至两步呢！"
     scan_box:
       - 84
       - 1159
@@ -2947,7 +2948,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: あいての ギャロップのフレアドライブ！
-    translation: 对手的 烈焰马的闪焰冲锋！
+    translation: "对手的烈焰马使出了闪焰冲锋！"
     scan_box:
       - 585
       - 1087
@@ -2979,7 +2980,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↑7人のトレーナーと戦い、7連勝するごとにバトルポイントがもらえるぞ
-    translation: ↑与7名训练家对战，每取得7连胜就能获得对战点数
+    translation: "↑与7名训练家对战，每取得7连胜就能获得对战点数。"
     scan_box:
       - 572
       - 1157
@@ -2996,7 +2997,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: バトルファクトリーレンタルポケモンで戦う
-    translation: 在对战工厂用租借宝可梦对战
+    translation: "使用租借宝可梦对战：对战工厂"
     scan_box:
       - 1407
       - 440
@@ -3023,7 +3024,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: "幅広いポケモン知識で挑め！！"
-    translation: "用丰富的宝可梦知识来挑战！"
+    translation: "用丰富的宝可梦知识前来挑战！！"
     scan_box:
       - 1284
       - 782
@@ -3039,7 +3040,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: いじょうの 3ひきでよろしいですか？はいいいえ
-    translation: 就用这3只可以吗？是／否
+    translation: "就选这3只可以吗？ 是／否"
     scan_box:
       - 962
       - 977
@@ -3082,7 +3083,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↑レンタルしたポケモンでバトル。勝つと相手のポケモン1匹と交換できる
-    translation: ↑用租借的宝可梦对战。获胜后可与对手的1只宝可梦交换
+    translation: "↑使用租借来的宝可梦进行对战，获胜后可与对手的1只宝可梦交换。"
     scan_box:
       - 945
       - 1057
@@ -3098,7 +3099,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: →7連勝するごとにバトルポイントがもらえ、レンタルできるポケモンもグレードアップ
-    translation: "→每达成七连胜都能获得对战点数，下一轮可租借的宝可梦也会变得更强。"
+    translation: "→每达成7连胜都能获得对战点数，可租借的宝可梦阵容也会随之升级。"
     scan_box:
       - 945
       - 1133
@@ -3130,7 +3131,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: この ポケモンをうけとりますか？はいいいえ
-    translation: 要接收这只宝可梦吗？是／否
+    translation: "要接收这只宝可梦吗？ 是／否"
     scan_box:
       - 1304
       - 1139
@@ -3174,7 +3175,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: プラチナスペシャル情報ポケモンバトル世界一を決める大会がスタート！！
-    translation: 白金特别情报 决定宝可梦对战世界第一的大赛开跑！！
+    translation: "白金特别情报：决出宝可梦对战世界第一的大赛正式开赛！！"
     scan_box:
       - 62
       - 1241
@@ -3190,7 +3191,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 10月12日の兵庫県予選を皮切りに、ポケモンバトル世界一を決める「ポケモンワールドチャンピオンシップス 日本代表決定大会」がスタートするぞ！ 見事日本大会で勝ち抜き、代表に選ばれれば、2009年にアメリカで開催される世界大会へチャレンジできる。詳しくは右にある参加要項を見てね。
-    translation: 以10月12日的兵库县预选赛为开端，决定宝可梦对战世界第一的“宝可梦世界锦标赛 日本代表决定大会”即将开跑！若能在日本大会中出色胜出、被选为代表，就能挑战2009年在美国举办的世界大会。详情请看右侧的参加须知。
+    translation: "从10月12日的兵库县预选赛开始，决出宝可梦对战世界第一的“宝可梦世界锦标赛 日本代表决定大会”即将拉开帷幕！只要在日本大会中脱颖而出、入选代表，就能挑战2009年在美国举办的世界大会。详情请查看右侧的参赛须知。"
     scan_box:
       - 295
       - 1425
@@ -3238,7 +3239,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↑以前開催されたポケモンバトル大会の風景。新たなバトルが君を待っている！
-    translation: ↑以前举办的宝可梦对战大会的情景。新的对战正在等着你！
+    translation: "↑以往举办的宝可梦对战大会的盛况。全新的对战正等着你！"
     scan_box:
       - 59
       - 1919
@@ -3255,7 +3256,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: World Championships 2009（アメリカ西海岸）Finalステージ日本代表決定戦2ndステージ・エリア予選全国6会場にて開催1stステージ・47都道府県予選47都道府県にて開催
-    translation: World Championships 2009（美国西海岸）Final阶段 日本代表选拔赛 第2阶段·地区预选 在全国6个会场举行 第1阶段·47都道府县预选 在47个都道府县举行
+    translation: "World Championships 2009（美国西海岸）｜Final阶段·日本代表决定战｜第2阶段·地区预选赛（全国6大会场举行）｜第1阶段·47都道府县预选赛（47个都道府县举行）"
     scan_box:
       - 490
       - 1638
@@ -3288,7 +3289,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: "◆出場条件：カテゴリーA…1997年以降に生まれた方のみ参加できます。\nカテゴリーB…1996年以前に生まれた方のみ参加できます。\n◆参加受付：事前応募抽選制です。\n参加申し込みは、対象大会によって受付期間を設けております。\n第1次受付期間：2008年8月11日(月)～9月22日(月)\n受付対象大会：兵庫・鹿児島・宮城・秋田・埼玉・徳島・千葉・静岡・福岡・新潟・山口・長野\n第2次受付期間：2008年9月19日(金)～10月27日(月)\n受付対象大会：山形・滋賀・北海道・福島・京都・鳥取・青森・沖縄・福井・石川・和歌山・岩手・山梨・島根・愛媛\n第3次受付期間：2008年10月17日(金)～11月24日(月)\n受付対象大会：大阪・富山・高知・熊本・佐賀・栃木・愛知・広島・大分\n第4次受付期間：2008年10月31日(金)～12月8日(月)\n受付対象大会：神奈川・三重・香川・宮崎・茨城・群馬・岡山・奈良・東京・岐阜・長崎\n\n〈応募時の諸注意〉\n・当日参加はできませんのでご注意ください。\n・大会への参加申し込みにはポケモンだいすきクラブカードへの申し込みが必要となります。\n・受付対象大会は、お住まいの都道府県が対象となります。\n・応募方法や詳しいレギュレーションは、ポケットモンスターオフィシャルサイト（http://www.pokemon.co.jp/）を必ずご覧ください。\n・大会への参加にはニンテンドーDSソフト『ポケットモンスター プラチナ』が必要となります。\n◆バトル内容：ダブルバトル形式・ルール「ダブルカップ」\nレベル50までのポケモン4匹をエントリーし、バトルを行います。"
-    translation: "◆出场条件：A组…仅限1997年及以后出生者参加。\nB组…仅限1996年及以前出生者参加。\n◆参赛受理：采取事先报名抽签制。\n参赛申请根据对象大会设有受理期间。\n第1次受理期间：2008年8月11日（周一）～9月22日（周一）\n受理对象大会：兵库·鹿儿岛·宫城·秋田·埼玉·德岛·千叶·静冈·福冈·新潟·山口·长野\n第2次受理期间：2008年9月19日（周五）～10月27日（周一）\n受理对象大会：山形·滋贺·北海道·福岛·京都·鸟取·青森·冲绳·福井·石川·和歌山·岩手·山梨·岛根·爱媛\n第3次受理期间：2008年10月17日（周五）～11月24日（周一）\n受理对象大会：大阪·富山·高知·熊本·佐贺·栃木·爱知·广岛·大分\n第4次受理期间：2008年10月31日（周五）～12月8日（周一）\n受理对象大会：神奈川·三重·香川·宫崎·茨城·群马·冈山·奈良·东京·岐阜·长崎\n\n〈报名时的注意事项〉\n·请注意，不能当天参加。\n·报名参加大会需要申请宝可梦发烧友俱乐部卡。\n·受理对象大会以您居住的都道府县为对象。\n·报名方法及详细规则请务必查看宝可梦官方网站（http://www.pokemon.co.jp/）。\n·参加大会需要任天堂DS软件《宝可梦 白金》。\n◆对战内容：双打对战形式·规则“双打杯”\n登记4只等级不超过50的宝可梦进行对战。"
+    translation: "◆出场条件：A组……仅限1997年及以后出生者参加。\nB组……仅限1996年及以前出生者参加。\n◆参赛报名：采取提前报名抽签制。\n各场预选赛分别设有对应的报名受理期间。\n第1次受理期间：2008年8月11日（周一）～9月22日（周一）\n受理对应赛事：兵库·鹿儿岛·宫城·秋田·埼玉·德岛·千叶·静冈·福冈·新潟·山口·长野\n第2次受理期间：2008年9月19日（周五）～10月27日（周一）\n受理对应赛事：山形·滋贺·北海道·福岛·京都·鸟取·青森·冲绳·福井·石川·和歌山·岩手·山梨·岛根·爱媛\n第3次受理期间：2008年10月17日（周五）～11月24日（周一）\n受理对应赛事：大阪·富山·高知·熊本·佐贺·栃木·爱知·广岛·大分\n第4次受理期间：2008年10月31日（周五）～12月8日（周一）\n受理对应赛事：神奈川·三重·香川·宫崎·茨城·群马·冈山·奈良·东京·岐阜·长崎\n\n〈报名时的注意事项〉\n·请注意，不接受现场报名参赛。\n·报名参赛需要申请“宝可梦发烧友俱乐部卡”。\n·可报名的赛事仅限您所居住的都道府县赛区。\n·报名方法及详细规则请务必查看宝可梦官方网站（http://www.pokemon.co.jp/）。\n·参赛需要任天堂DS游戏《宝可梦 白金》。\n◆对战内容：双打对战形式·规则“双打杯”\n登记4只等级50及以下的宝可梦进行对战。"
     scan_box:
       - 942
       - 1262
@@ -3335,7 +3336,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "直前特報 6 ちょくぜんとくほう Wi-Fiコネクションを使った 新たな遊びも続々!"
-    translation: 直前特报 6 使用Wi-Fi连接的新玩法也陆续登场！
+    translation: "发售前特报6：使用Wi-Fi连接的新玩法也陆续登场！"
     scan_box:
       - 75
       - 96
@@ -3362,7 +3363,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 『プラチナ』では、Wi-Fiを使った遊びが『D・P』とくらべて大幅にパワーアップしている。つなげば、世界中の人たちとポケモンを交換したり、ゲームで遊んだりといった楽しみが大きく広がるのだ。今回はその中から、「Wi-Fiひろば」と「グローバルターミナル」について、詳しく見ていくことにするぞ。
-    translation: 在《白金》中，使用Wi-Fi的玩法相比《钻石·珍珠》大幅强化。只要连接，就能与全世界的人交换宝可梦、一起玩游戏，乐趣大大扩展。这次就从中详细介绍“Wi-Fi广场”和“全球终端”。
+    translation: "在《白金》中，使用Wi-Fi的玩法相比《钻石·珍珠》大幅强化。只要连上网络，就能与全世界的玩家交换宝可梦、一起玩游戏，乐趣大大拓展。这次，就从中为大家详细介绍“Wi-Fi广场”和“全球终端”。"
     scan_box:
       - 83
       - 303
@@ -3395,7 +3396,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 最大20人のプレイヤーが集まって遊べる Wi-Fiひろば
-    translation: 最多20名玩家聚集游玩的 Wi-Fi广场
+    translation: "最多可供20名玩家齐聚同乐：Wi-Fi广场"
     scan_box:
       - 88
       - 414
@@ -3423,7 +3424,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: ここだけで遊べるオモチャ タッチトイ
-    translation: 只有这里才能玩的玩具 触碰玩具
+    translation: "只有在这里才能玩的玩具：触碰玩具"
     scan_box:
       - 1143
       - 420
@@ -3455,7 +3456,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ひろばではタッチしてあそべる「タッチトイ」を借りられる。ひろばゲームのプレイ結果によってパワーアップする
-    translation: 在广场可以借到通过触摸游玩的“触碰玩具”。根据广场游戏的结果会得到强化
+    translation: "在广场可以借到通过触摸玩耍的“触碰玩具”，它还会根据广场游戏的游玩成绩不断升级。"
     scan_box:
       - 1257
       - 526
@@ -3521,7 +3522,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: マネネがボールから落ちないように、うまくボールを転がしてバランスを取ろう
-    translation: 别让魔尼尼从球上掉下来，巧妙地滚动球来保持平衡。
+    translation: "别让魔尼尼从球上掉下来，巧妙地滚动圆球来保持平衡吧。"
     scan_box:
       - 793
       - 606
@@ -3570,7 +3571,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "ひろばでは こんなイベントも!Wi-Fiひろばは、中にいられる時間に制限がある。この時間が終了に近づくにしたがって、ひろば内ではさまざまなイベントが起こるのだ。"
-    translation: 广场里还有这样的活动！Wi-Fi广场有停留时间限制。随着这个时间接近结束，广场内会发生各种各样的活动。
+    translation: "广场里还有这样的演出活动！\nWi-Fi广场有停留时间限制。随着停留时间临近结束，广场内会接连上演各种各样的活动。"
     scan_box:
       - 88
       - 1010
@@ -3586,7 +3587,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "ひろば内に花火が! そこかしこでキレイに光っている"
-    translation: 广场内放起了烟花！到处都闪耀着美丽的光。
+    translation: "广场内绽放起烟花！四处都闪耀着绚丽的光芒。"
     scan_box:
       - 441
       - 1008
@@ -3618,7 +3619,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "タッチスクリーンに表示されたボタンをタッチすると、いろんなアクションが! 最後にはこんなパレードが。上にも乗れるぞ"
-    translation: 触摸触屏上显示的按钮，就会触发各种动作！最后还会出现这样的游行。还能坐到上面去。
+    translation: "点击触摸屏上显示的按钮，就能触发各种动作！最后还会迎来这样的游行，而且还能坐到上面去哦。"
     scan_box:
       - 1096
       - 1008
@@ -3666,7 +3667,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ボタンで プロフィールに きりかえ
-    translation: 用按钮切换到个人资料
+    translation: "按按钮切换到个人资料"
     scan_box:
       - 1267
       - 1028
@@ -3749,7 +3750,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "eメールにトレード成立のお知らせが届く機能も!"
-    translation: "还有用电子邮件通知交换成功的功能！"
+    translation: "还有通过电子邮件通知交换成功的功能！"
     scan_box:
       - 330
       - 1458
@@ -3815,7 +3816,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: バトルビデオをみる もどる
-    translation: 查看对战视频 返回
+    translation: "查看对战视频／返回"
     scan_box:
       - 521
       - 1614
@@ -3848,7 +3849,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: バトルレコーダーで録画したビデオの人気ランキングで紹介
-    translation: "展示用对战记录器录下的视频的人气排行榜。"
+    translation: "通过人气排行榜介绍用对战记录器录制的视频。"
     scan_box:
       - 692
       - 1458
@@ -3881,7 +3882,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: どの コーナーを みますか? だいすき かっこいい かわいい おすすめ おもしろい こだわり もどる
-    translation: 要看哪个栏目？ 最喜欢 帅气 可爱 推荐 有趣 讲究 返回
+    translation: "要看哪个栏目？ 最喜欢／帅气／可爱／推荐／有趣／讲究／返回"
     scan_box:
       - 88
       - 1792
@@ -3897,7 +3898,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 自分のポケモンボックスの内容を公開したり、他人のものも見られる
-    translation: 可以公开自己宝可梦盒的内容，也能查看别人的
+    translation: "既可以公开自己宝可梦盒子的内容，也可以查看其他玩家的盒子。"
     scan_box:
       - 692
       - 1765
@@ -3930,7 +3931,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "プラチナスペシャル情報 『プラチナ』がもっと楽しくなるサイトがオープン中!"
-    translation: 白金特别情报 让《白金》更有趣的网站正在开放中！
+    translation: "白金特别情报：让《白金》更加有趣的网站现已开放！"
     scan_box:
       - 811
       - 1284
@@ -3946,7 +3947,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "「Yahoo!きっず ポケモン」で開設中の「ポケットモンスター プラチナ スペシャルサイト」。ここでは『プラチナ』に関する動画や、ポケモンバトルのテクニックを紹介するコーナー、さらには開発者インタビューまで、いろんなコンテンツが楽しめるぞ。"
-    translation: "在“Yahoo!儿童 宝可梦”上开设的“宝可梦 白金 特别网站”。在这里可以欣赏到与《白金》相关的视频、介绍宝可梦对战技巧的栏目，甚至还有开发者访谈等各种内容。"
+    translation: "“Yahoo!儿童 宝可梦”现正开设“《宝可梦 白金》特别网站”。在这里可以欣赏到与《白金》相关的视频、介绍宝可梦对战技巧的专栏，甚至还有开发者访谈等丰富内容。"
     scan_box:
       - 1231
       - 1430
@@ -3962,7 +3963,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "ここが「Yahoo!きっず」内にあるスペシャルサイト。ギラティナ(オリジンフォルム)が目印"
-    translation: "这里就是“Yahoo!儿童”内的特别网站。骑拉帝纳（起源形态）是标志"
+    translation: "这里就是“Yahoo!儿童”内的特别网站，以骑拉帝纳（起源形态）为标志。"
     scan_box:
       - 825
       - 1640
@@ -3979,7 +3980,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ギラティナエディションのDSが当たるキャンペーンも!!"
-    translation: 还有能抽中骑拉帝纳版DS的活动！！
+    translation: "还有机会抽中骑拉帝纳版DS的活动！！"
     scan_box:
       - 829
       - 1710
@@ -3995,7 +3996,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "ギラティナ(オリジンフォルム)の絵が入ったDS本体! 応募は8月31日まで"
-    translation: 带有骑拉帝纳（起源形态）图案的DS主机！报名截止到8月31日
+    translation: "印有骑拉帝纳（起源形态）图案的DS主机！报名截止日期为8月31日。"
     scan_box:
       - 829
       - 1843
@@ -4011,7 +4012,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "アドレスはココ! http://pokemon.kids.yahoo.co.jp/platinum/"
-    translation: "地址在这里！ http://pokemon.kids.yahoo.co.jp/platinum/"
+    translation: "网址在这里！http://pokemon.kids.yahoo.co.jp/platinum/"
     scan_box:
       - 829
       - 1925

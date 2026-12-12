@@ -44,12 +44,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照原刊页图复核正文、图注、附栏及阅读顺序；封面按图版保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -129,7 +130,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 「アタリ文字の『R』ってこれであってたっけ？」（田尻）
-    translation: “雅达利字体的‘R’是这样写的吗？”（田尻）
+    translation: “雅达利字体的‘R’是这样来着吗？”（田尻）
     comment: 雅达利（Atari）是早期游戏公司，其字体风格常被像素创作者参考。
     scan_box:
       - 273
@@ -183,7 +184,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 「これ、このまま持って帰ってずっとやってたいなあ（笑）」（海野）
-    translation: “这个，真想就这么带回去一直玩下去啊（笑）。”（海野）
+    translation: “真想把这个直接带回去一直玩下去啊（笑）。”（海野）
     scan_box:
       - 85
       - 1733
@@ -223,8 +224,8 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 普段、ドットに慣れ親しみ、仕事としている人たちが『ドッツ』に触れるとどうなるのだろう？ そんな素朴な疑問に応えてくれたのがゲームフリークの皆さん。
-    translation: "每天与像素打交道、以此为职业的人，玩起像素拼插玩具“Dots”（ドッツ）会是什么样？GAME FREAK的各位为我们解答了这个朴素的疑问。"
-    comment: "Dots（ドッツ）是像素拼插玩具。"
+    translation: "平时与像素打交道、以此为业的人们，玩起像素拼插玩具《Dots》会是什么样？回应了这个朴素疑问的，正是GAME FREAK的各位。"
+    comment: "《Dots》（ドッツ）是像素拼插玩具。"
     scan_box:
       - 745
       - 166
@@ -240,7 +241,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 本当にわずかな時間にもかかわらず、黙々と、そして迷いなく『ドッツ』を作り上げていく姿は想像以上に刺激的なものでした。―――これは、とてつもなくスゴイ玩具なのかも知れない。そう再認識してしまうほどに。
-    translation: "短短一会儿，他们就默不作声、毫不迟疑地拼出了作品，过程比我们想象中更令人兴奋，甚至让人重新感叹：这也许是个不得了的玩具。"
+    translation: "尽管时间真的非常短暂，但他们默不作声、毫不迟疑地拼出《Dots》作品的身影，比想象中更令人振奋——甚至让人重新意识到，这或许是一款无比了不起的玩具。"
     scan_box:
       - 744
       - 323
@@ -256,7 +257,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ドットを愛する人たちが触れた『ドッツ』。印象はどうですか？
-    translation: "热爱像素的人们玩过Dots后，有何感想？"
+    translation: "热爱像素的人们玩过《Dots》后，印象如何呢？"
     scan_box:
       - 741
       - 526
@@ -273,7 +274,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 1 氏名 2 作った物 3 コメント
-    translation: "1 姓名　2 作品　3 感想"
+    translation: "1 姓名 2 作品 3 感想"
     scan_box:
       - 740
       - 639
@@ -289,7 +290,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 1 吉田宏信（グラフィックデザイナー）2 ライフワーク3 かれこれ10年以上も続く、僕の生活の一部とも言えるファミコン集め。やっぱり、ファミコン抜きでは『ドッツ』は語れませんよね。
-    translation: "1 吉田宏信（平面设计师）\n2 毕生的爱好\n3 收藏红白机已经持续了十多年，几乎成了我生活的一部分。果然，谈Dots也绕不开红白机啊。"
+    translation: "1 吉田宏信（美术设计师）\n2 毕生爱好\n3 收藏红白机算起来已经持续了十多年，几乎成了我生活的一部分。果然，聊《Dots》还是绕不开红白机啊。"
     comment: "ファミコン指任天堂的Family Computer，即红白机。"
     scan_box:
       - 466
@@ -306,7 +307,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 1 海野隆雄（グラフィックデザイナー）2 INN
-    translation: "1 海野隆雄（平面设计师）\n2 INN"
+    translation: "1 海野隆雄（美术设计师）\n2 INN"
     scan_box:
       - 461
       - 786
@@ -322,8 +323,8 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: GAME FREAKどりるれろ3 ひと目で宿屋とわかる偉大な「INN」とゲームフリークの社ロゴ、『スクリューブレイカー』の主人公です。時間を忘れて夢中になりすぎました。
-    translation: "GAME FREAK／どりるれろ\n3 一眼就能认出“旅店”的伟大标志INN、GAME FREAK的公司标志，以及《螺旋破坏者》的主角。玩得太投入，连时间都忘了。"
-    comment: 《螺旋破坏者》（スクリューブレイカー）是GAME FREAK开发的游戏。
+    translation: "GAME FREAK／钻钻乐乐\n3 一眼就能认出是旅店的伟大标志“INN”、GAME FREAK的公司标志，以及《螺旋破坏者》的主角。玩得太入迷，连时间都忘了。"
+    comment: 《螺旋破坏者 轰振钻钻乐乐》（スクリューブレイカー 轟振どりるれろ）是GAME FREAK开发的GBA动作游戏。
     scan_box:
       - 458
       - 903
@@ -339,7 +340,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 1 田尻智（ゲームフリーク代表取締役）2 アタリ文字（フォント）の“R”チェリー3 今回『ドッツ』に触れてみて、ゲームフリークが同人誌だった頃を思い出した。創刊号の表紙もドット絵だったからだ。
-    translation: "1 田尻智（GAME FREAK代表董事）\n2 雅达利字体的“R”／樱桃\n3 这次玩Dots，让我想起GAME FREAK还是同人杂志时的日子。因为创刊号的封面也是像素画。"
+    translation: "1 田尻智（GAME FREAK代表董事）\n2 雅达利字体的“R”／樱桃\n3 这次玩了《Dots》，让我想起了GAME FREAK还是同人志时期的往事。因为创刊号的封面也是像素画。"
     scan_box:
       - 1051
       - 782
@@ -355,7 +356,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 1 江尾可奈子（グラフィックデザイナー）2 ピカチュウテレサ3 ピンを抜くときに裏から挿したり、チクチクと刺繍をしているようで楽しいです。列を間違えて作ってしまうと大変ですね（笑）。
-    translation: "1 江尾可奈子（平面设计师）\n2 皮卡丘／害羞幽灵\n3 拔销钉时可以从背面顶出来，拼的时候又像是在一针一针地刺绣，很有意思。要是拼错了行，可就麻烦了（笑）。"
+    translation: "1 江尾可奈子（美术设计师）\n2 皮卡丘／害羞幽灵\n3 拔销钉时要从背面顶出来，一下一下的就像在刺绣一样，很有意思。要是错了一列，可就麻烦了（笑）。"
     scan_box:
       - 450
       - 1392
@@ -371,7 +372,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 1 杉森建（ゲームフリーク取締役 アートディレクター）2 クインティの主人公（カートン）3 うろ覚えですがデビュー作の思い出ドットです。ピンを軽く挿した後、仕上げにグッと押し込むのが魂を込める感じがして良いです。
-    translation: "1 杉森建（GAME FREAK董事、美术总监）\n2 《Quinty》的主角卡顿\n3 凭着不太清楚的记忆，拼出了出道作品中的像素角色。先轻轻插上销钉，最后再用力压紧，有种注入灵魂的感觉，真不错。"
+    translation: "1 杉森建（GAME FREAK董事、美术总监）\n2 《Quinty》的主角（卡顿）\n3 虽然记忆有些模糊，但这是充满回忆的出道作像素画。先轻轻插上销钉，最后收尾时用力一按，有种注入灵魂的感觉，真不错。"
     comment: Quinty 是 GAME FREAK 于1989年推出的出道作品。
     scan_box:
       - 1041

@@ -39,12 +39,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: archive.org item leaves (staged locally for OCR)
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: draft
 review_scope: "2026-11-12 逐页对照原刊扫描复校本篇已收录的正文、图注与附栏；修正 OCR、译义、说话人和阅读顺序。复校记录见 docs/maintenance/scan-translation-proofreading-2026-11-12.md。"
@@ -73,7 +74,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケットモンスターダイヤモンド・パールへの道
-    translation: 通往宝可梦 钻石·珍珠之路
+    translation: "通往《宝可梦 钻石·珍珠》之路"
   - speaker: caption
     type: paragraph
     kind: text
@@ -83,7 +84,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "ウワサのポケモン新作緊急対談実現!"
-    translation: 传闻中的宝可梦新作紧急对谈实现！
+    translation: "传闻中的宝可梦新作，紧急对谈终于实现！"
   - speaker: body
     type: paragraph
     kind: text
@@ -93,7 +94,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "さぁ、ここから切り開いて、新たなポケモン新時代の幕開けを感じ取れ!!"
-    translation: 来吧，从这里开辟，感受宝可梦新时代的开幕！！
+    translation: "来吧，从这里裁开，亲身感受宝可梦全新时代的揭幕吧！！"
   - type: heading
     kind: text
     region_type: heading
@@ -103,7 +104,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 世界最速! ポケモン最新作独占スクープ!!
-    translation: "世界最快！宝可梦最新作独家报道！！"
+    translation: "全球最快！宝可梦最新作独家特报！！"
   - type: heading
     kind: text
     region_type: heading
@@ -113,7 +114,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: まだ見ぬ新冒険がキミを待ちうける!!
-    translation: 未曾见过的新冒险在等着你！！
+    translation: "前所未见的全新冒险正等着你！！"
   - speaker: caption
     type: paragraph
     kind: text
@@ -143,7 +144,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "杉森氏の直筆新ポケモン&サイン色紙を5名にプレゼント!!!"
-    translation: "将赠送杉森先生亲笔绘制的新宝可梦与签名色纸给5名读者！！！"
+    translation: "杉森先生亲笔绘制新宝可梦的签名色纸，赠送5名读者！！！"
   - speaker: body
     type: paragraph
     kind: text
@@ -153,7 +154,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "杉森氏から新ポケモンを描いたサイン色紙をもらったぞ。世界に1枚だけ! 1枚ずつ計5名にプレゼント!!"
-    translation: "我们拿到了杉森先生绘制新宝可梦的签名色纸。全世界仅此一张！每张不同，共赠送给5名！！"
+    translation: "我们从杉森先生那里拿到了绘有新宝可梦的签名色纸！每一张都是全世界独一无二！每人1张，共计赠送5名读者！！"
   - speaker: note
     type: paragraph
     kind: text
@@ -163,7 +164,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "おうぼのきまり ハガキにキミの郵便番号・住所・氏名・年齢・性別を書いて下記のあて先まで送ってね。\nあて先 〒101-8023 東京神田郵便局私書箱93号\n小学館 コロコロ㊙「ポケモン色紙」係\nしめ切り: 8月10日 発表: 月刊コロコロ10月号"
-    translation: "报名规则：请在明信片上写下你的邮政编码、地址、姓名、年龄、性别，寄到以下地址。\n地址：〒101-8023 东京神田邮局私书箱93号\n小学馆 《CoroCoro Comic》㊙「宝可梦色纸」组\n截止日期：8月10日 公布：月刊《CoroCoro Comic》10月号"
+    translation: "参与规则：请在明信片上写明你的邮政编码、住址、姓名、年龄和性别，寄往以下地址。\n收件地址：〒101-8023 东京神田邮局93号信箱\n小学馆 CoroCoro㊙“宝可梦色纸”收件组\n截止日期：8月10日；公布：《月刊CoroCoro Comic》10月号"
   - type: heading
     kind: text
     region_type: heading
@@ -183,7 +184,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "DS （株）ポケモン 2006年発売予定 価格未定 ポケモンの集大成ともいうべき『ポケモン"
-    translation: "平台：DS；发行：株式会社宝可梦；预定2006年发售；价格未定。堪称系列集大成的《宝可梦……"
+    translation: "平台：DS；发行：株式会社宝可梦；预定2006年发售；价格未定。堪称系列集大成之作的《宝可梦……"
   - type: heading
     kind: text
     region_type: heading
@@ -193,7 +194,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 2006年に向け開発始動!
-    translation: 面向2006年开发启动！
+    translation: "面向2006年启动开发！"
   - speaker: body
     type: paragraph
     kind: text
@@ -203,7 +204,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "ダイヤモンド・パール』の2作品の開発が明らかに! これは今世紀最大の事件だ!!"
-    translation: 《钻石·珍珠》两部作品的开发已明朗！这是本世纪最大的事件！！
+    translation: "……钻石·珍珠》两部作品的开发正式揭晓！这堪称本世纪最大的事件！！"
   - speaker: caption
     type: paragraph
     kind: text
@@ -213,7 +214,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: いしはら石原恒和氏株式会社ポケモン代表取締役社長。つまりポケモンの総合プロデューサーだ。ますだ増田順一氏株式会社ゲームフリーク取締役開発部長。ディレクターとして制作を統括する。すぎもり
-    translation: 石原恒和先生，株式会社宝可梦代表董事社长。也就是宝可梦的综合制作人。增田顺一先生，GAME FREAK董事开发部长。作为总监统括制作。杉森
+    translation: "石原恒和先生：株式会社宝可梦代表董事兼社长，也就是《宝可梦》的总制作人。增田顺一先生：株式会社GAME FREAK董事兼开发部长，作为总监统筹制作。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -223,7 +224,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 杉森 建氏株式会社ゲームフリーク取締役アートディレクタ。グラフィックス全般を担当。
-    translation: 杉森建先生，GAME FREAK董事艺术总监。负责整体图形。
+    translation: "杉森建先生：株式会社GAME FREAK董事兼美术总监，负责整体美术与画面工作。"
   - type: heading
     kind: text
     region_type: heading
@@ -233,7 +234,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 答えてくれたのはこの3人!
-    translation: 回答我们的是这3人！
+    translation: "为我们解答的就是这三位！"
   - type: heading
     kind: text
     region_type: heading
@@ -243,7 +244,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 突撃インタビューで新事実がぞくぞく判明!!ダイヤモンド・パール』制作の内容についていろいろ質問してみたー!一字一句見逃すな!!
-    translation: 突击采访接连查明新事实！！就《钻石·珍珠》的制作内容提出了各种问题！一字一句都别错过！！
+    translation: "突击采访接连揭晓最新情报！！我们就《钻石·珍珠》的制作内容提出了各种问题！一字一句都别错过！！"
   - type: heading
     kind: text
     region_type: heading
@@ -253,7 +254,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: Q1 新作の正式タイトルと対応ハードは?
-    translation: Q1 新作的正式标题与对应主机是？
+    translation: "Q1 新作的正式标题和对应主机是什么？"
   - speaker: 石原恒和
     type: paragraph
     kind: text
@@ -263,7 +264,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "タイトルは『ポケットモンスター ダイヤモンド』と『ポケットモンスター パール』。対応ハードはニンテンドーDSで、来年に同時発売予定です。究極のポケモンを目指しています!"
-    translation: 标题是《宝可梦 钻石》和《宝可梦 珍珠》。对应主机是任天堂DS，预定明年同时发售。我们正以究极的宝可梦为目标！
+    translation: "标题是《宝可梦 钻石》和《宝可梦 珍珠》。对应平台为任天堂DS，预计明年同步发售。我们的目标是打造究极的《宝可梦》！"
   - speaker: note
     type: paragraph
     kind: text
@@ -273,7 +274,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェック『ダイヤモンド・パール』はなんとDSソフト。おなじみの2タイトル同時発売だ!!"
-    translation: CoroCoro Check：《钻石·珍珠》竟然是DS软件。熟悉的双版本同时发售！！
+    translation: "CoroCoro Check：《钻石·珍珠》竟然是DS游戏！依旧是大家熟悉的双版本同步发售！！"
   - speaker: caption
     type: paragraph
     kind: text
@@ -283,7 +284,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "『ポケモンダイヤモンド』『ポケモン パール』DSで同時発売!"
-    translation: 《宝可梦 钻石》《宝可梦 珍珠》在DS上同时发售！
+    translation: "《宝可梦 钻石》《宝可梦 珍珠》将于DS平台同步发售！"
   - type: heading
     kind: text
     region_type: heading
@@ -293,7 +294,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: Q2 GBAやGCからポケモンを連れていける?
-    translation: Q2 能从GBA或GC把宝可梦带过来吗？
+    translation: "Q2 能把GBA或GC里的宝可梦带过去吗？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -303,7 +304,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "連れていけますよー!"
-    translation: 可以带过来哦！
+    translation: "可以带过去哦！"
   - speaker: 石原恒和
     type: paragraph
     kind: text
@@ -313,7 +314,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "いままでのGBAポケモンシリーズと連動します。そのままポケモンを持っていけるような単純なシステムにしたくないですね。なので、おもしろい仕組みを現在、工夫しているところです。お楽しみにー!"
-    translation: 会与至今为止的GBA宝可梦系列联动。不过我们不想做成把宝可梦直接带过来的那种简单系统。所以现在正在设计有趣的机制。敬请期待！
+    translation: "会与至今为止的GBA《宝可梦》系列联动。不过我们不想做成只是把宝可梦直接传过去那么简单的系统，目前正在构思一个有趣的机制，敬请期待！"
   - speaker: caption
     type: paragraph
     kind: text
@@ -323,7 +324,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "なんとGBAで捕まえたポケモンを連れていけるぞ。苦労して集めただけにウレシイぞ！ ▼DSとも通信交換できるようになる…!? GBA GC ▲今のうちにGBAでポケモンを集めまくれ！"
-    translation: "竟然能把在GBA中捕捉的宝可梦带过去！辛辛苦苦收集的伙伴还能继续同行，真让人高兴！▼还能与DS通信交换吗……！？GBA／GC。▲现在就多在GBA中收集宝可梦吧！"
+    translation: "竟然能把在GBA上捕捉的宝可梦带过去！毕竟都是辛辛苦苦收集来的，太让人高兴了！ ▼还能与DS进行通信交换吗……！？ GBA／GC ▲趁现在赶紧在GBA上多多收集宝可梦吧！"
   - type: heading
     kind: text
     region_type: heading
@@ -333,7 +334,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: Q3 新しいポケモンについて何か教えて!
-    translation: Q3 关于新宝可梦，能透露些什么吗！
+    translation: "Q3 关于新宝可梦，能透露些什么吗？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -343,7 +344,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "数はよくきかれますね。たくさん出てくるので、今から楽しみにしていてね!"
-    translation: 数量经常被问到呢。会有很多登场，从现在起就期待着吧！
+    translation: "大家经常会问起数量呢。这次会有非常多新宝可梦登场，从现在起就好好期待吧！"
   - speaker: 杉森建
     type: paragraph
     kind: text
@@ -353,7 +354,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: いろんな新ポケモンを考えています。今のポケモンの進化前、後の姿もよく考えます。
-    translation: 我们正在构思各种各样的新宝可梦。也经常考虑现有宝可梦进化前和进化后的样子。
+    translation: "我们正在构思各种各样的新宝可梦，也常常在设想现有宝可梦进化前和进化后的模样。"
   - speaker: note
     type: paragraph
     kind: text
@@ -363,7 +364,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェックかなりの数の新ポケモンが登場するようだぞ。杉森氏らのデザインに期待大だ!!"
-    translation: CoroCoro Check：似乎会有相当数量的新宝可梦登场。杉森等人的设计值得期待！！
+    translation: "CoroCoro Check：看来会有相当数量的新宝可梦登场！杉森先生等人的设计太值得期待了！！"
   - type: heading
     kind: text
     region_type: heading
@@ -373,7 +374,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: Q4 ゴンベやルカリオなど映画に出てきたポケモンは登場しますか?
-    translation: Q4 小卡比兽和路卡利欧等电影中登场的宝可梦会出场吗？
+    translation: "Q4 小卡比兽、路卡利欧等在电影中亮相的宝可梦会登场吗？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -383,7 +384,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: どのような登場になるかは検討中です。みんながおどろくような登場になると思います。
-    translation: 以怎样的方式登场还在探讨中。我想会是以让大家吃惊的方式登场。
+    translation: "具体以什么方式登场还在讨论中，不过我想一定会是以让大家大吃一惊的方式现身。"
   - speaker: 石原恒和
     type: paragraph
     kind: text
@@ -393,7 +394,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 映画の新ポケモンと『ダイヤモンド・パール』で出会い、ともに冒険できるはずです。
-    translation: 应该能在《钻石·珍珠》中与电影里的新宝可梦相遇，并一起冒险。
+    translation: "大家应该能在《钻石·珍珠》里与电影中的新宝可梦相遇，并携手展开冒险。"
   - speaker: note
     type: paragraph
     kind: text
@@ -403,7 +404,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: コロコロチェック映画との出会いとははちがう、ゲームならではの出会いになりそうだぞ。
-    translation: CoroCoro Check：与电影中的相遇不同，这似乎将是游戏独有的相遇。
+    translation: "CoroCoro Check：看来将会是与电影里截然不同、唯有游戏才能带来的独特相遇方式。"
   - type: heading
     kind: text
     region_type: heading
@@ -423,7 +424,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "世界はカントー、ホウエン、ジョウトとは全然ちがう地方になります。地方を越えて存在するポケモンもいるので、今までのポケモンも登場しますよー。"
-    translation: "游戏将以一个与关都、丰缘、城都完全不同的地区为舞台。有些宝可梦分布在不止一个地区，所以以往的宝可梦也会登场哦。"
+    translation: "这次的世界会是一个与关都、丰缘、城都完全不同的地区。不过也有些宝可梦分布在多个地区，所以以往的宝可梦也会登场哦。"
     comment: 关都、丰缘、城都是此前宝可梦系列游戏中的地区。
   - speaker: note
     type: paragraph
@@ -434,7 +435,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェック新しい地方とは一体!? 今までにない冒険が待っていることは確実だ。▲『XD』のように近未来化する?"
-    translation: "CoroCoro观察：新地区究竟是什么样的地方？虽然还无法得知，但可以确定，会有全新的冒险等着我们。▲会像《XD》那样变得更有未来感吗？"
+    translation: "CoroCoro Check：新地区究竟会是什么样的地方！？可以确定的是，前所未有的冒险正在等着我们。▲会像《XD》那样走向近未来风格吗？"
   - type: heading
     kind: text
     region_type: heading
@@ -444,7 +445,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: Q6 『ダイヤモンド・パール』はどんなふうに始まる?
-    translation: Q6 《钻石·珍珠》会怎样开始？
+    translation: "Q6 《钻石·珍珠》会怎样开场？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -454,7 +455,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "序盤はかなり後半に作り直したりするんですよ。「R・S」も最初の3匹が4匹だったり5匹だったり何度も作り直しました。「ダイヤモンド・パール」もベストなものにしたいので未定です。"
-    translation: "开场部分常常到开发很后期还会重做呢。《红宝石·蓝宝石》最初可选的三只宝可梦，也曾改成四只、五只，反复调整过好多次。《钻石·珍珠》也想做到最好，所以现在还没定。"
+    translation: "开篇部分往往到了开发很后期还会推倒重做呢。《红宝石·蓝宝石》里最初可选的3只宝可梦，当初也一度改成了4只或5只，反复重做了很多次。《钻石·珍珠》同样想做到尽善尽美，所以目前尚未确定。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -495,7 +496,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "ポケモンを だして たすけてあげよう！ コロコロチェック 今までも驚きの展開だったオープニング。最新作も期待してよさそうだぞー！ ▼はじめにポケモンを選ぶことはできるのか!?"
-    translation: "派出宝可梦去帮帮他吧！CoroCoro观察：以往作品的开场就充满令人意外的展开，看来新作也值得期待！▼一开始就能选择宝可梦吗？"
+    translation: "派出宝可梦去救救他吧！ CoroCoro Check：以往作品的开场剧情就总是充满出人意料的展开，看来最新作也大可期待！ ▼一开始就能选择宝可梦吗！？"
   - type: heading
     kind: text
     region_type: heading
@@ -505,7 +506,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: Q7 ハードがDSになることでどんな機能が使えますか?
-    translation: Q7 主机变成DS后可以使用哪些功能？
+    translation: "Q7 平台变为DS后，可以使用哪些功能？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -515,7 +516,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "いろんな仕掛けを入れる予定です。DSは16人同時通信機能があるので、この機能をフルに使っていきたいですね。タッチスクリーンも使っていきたいですね。『ポケモンダッシュ』みたいにさわれますね。"
-    translation: "我们计划加入各种设计。DS支持16人同时通信，我们想充分利用这项功能。也想运用触摸屏，可以像《宝可梦冲刺》那样直接触摸操作。"
+    translation: "我们计划加入各种各样的玩法设计。DS具备16人同时通信的功能，我们想把它充分利用起来。另外也想运用触摸屏，可以像《宝可梦冲刺》那样直接触摸互动呢。"
     comment: "《宝可梦冲刺》由Ambrella开发，是任天堂DS上的宝可梦竞速游戏。"
   - speaker: note
     type: paragraph
@@ -526,7 +527,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェックおなじみのWAが進化して多人数通信が実現しそうだ。ユニオンルームFR・LG無線通信もDSでさり進化!?"
-    translation: Corocoro Check 大家熟悉的无线适配器进化后，多人通信似乎就要实现了。联盟交谊厅、FR·LG的无线通信也会在DS上进一步进化！？
+    translation: "CoroCoro Check：大家熟悉的无线适配器迎来进化，多人通信看来即将实现。联盟交谊厅——FR·LG的无线通信也会在DS上进一步进化！？"
     comment: "图中是《火红·叶绿》的联盟交谊厅，用于玩家交流与无线联机。"
   - type: heading
     kind: text
@@ -547,7 +548,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "タイプはこれまでの17種類で、これ以上は増やさないつもりです。でも2つのタイプの組みあわせは増やします。こうして戦闘バランスを取るつもりです。ポケモンのわざはもちろん増やしますよ。"
-    translation: "属性仍是目前的17种，暂时不打算继续增加。不过，我们会增加双属性的组合，通过这种方式调整对战平衡。宝可梦的招式当然也会增加。"
+    translation: "属性依然是至今为止的17种，我们不打算再继续增加。不过会增加双属性的组合，借此来平衡对战。宝可梦的招式当然也会增加哦。"
   - speaker: note
     type: paragraph
     kind: text
@@ -557,7 +558,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェック新しい組み合わせのタイプのポケモンが登場。激しいバトルを予感させれば。ルカリオ▶はがね/かくとうタイプの新ポケモンだ!"
-    translation: "CoroCoro Check 新组合属性的宝可梦登场。让人预感到激烈的对战。路卡利欧▶是钢／格斗属性的新宝可梦！"
+    translation: "CoroCoro Check：拥有全新属性组合的宝可梦即将登场，让人预感到将会展开激烈的对战！路卡利欧▶钢／格斗属性的新宝可梦！"
   - type: heading
     kind: text
     region_type: heading
@@ -567,7 +568,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: Q9 『D・P』以外の新作はある?
-    translation: Q9 除了《D·P》还有新作吗？
+    translation: "Q9 除了《D·P》以外还有新作吗？"
   - speaker: 石原恒和
     type: paragraph
     kind: text
@@ -577,7 +578,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "実は、いくつもあります! そのうちのひとつは『ポケモンレンジャー』。来年のポケモン映画や、アニメと連動していく超大作です!"
-    translation: 其实有好几部！其中之一就是《宝可梦巡护员》。它是与明年的宝可梦电影和动画联动的大作！
+    translation: "其实有好几部呢！其中之一就是《宝可梦巡护员》。它将与明年的宝可梦电影和动画展开联动，是一部超大作！"
   - speaker: note
     type: paragraph
     kind: text
@@ -587,7 +588,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "コロコロチェック来年の映画の予告にレンジャーの文字が! ゲームの発売はいつ?"
-    translation: "CoroCoro Check 明年的电影预告里出现了巡护员的字样！游戏什么时候发售？"
+    translation: "CoroCoro Check：明年的电影预告中出现了“巡护员”的字样！游戏究竟什么时候发售呢？"
   - type: heading
     kind: text
     region_type: heading
@@ -597,7 +598,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 2006年 Pokémon Ranger ポケモンレンジャー ダイヤモンド+パールへの道『ポケモンレンジャー』とは?続報を待て!!
-    translation: 2006年 Pokémon Ranger 宝可梦巡护员 通往钻石＋珍珠之路《宝可梦巡护员》是什么？敬请期待后续报道！！
+    translation: "2006年 Pokémon Ranger 宝可梦巡护员 通往钻石＋珍珠之路 《宝可梦巡护员》究竟是什么？敬请期待后续报道！！"
 source_url: "https://archive.org/details/corocoro_200508_supp_dpinterview"
 original_link: "https://archive.org/details/corocoro_200508_supp_dpinterview"
 scan_pages:

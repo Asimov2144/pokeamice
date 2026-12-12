@@ -23,7 +23,7 @@ publisher: 毎日コミュニケーションズ
 interviewee: 太田哲司、中津井优、西野弘二、川内丸武史
 interviewer: Nintendo DREAM 編集部
 dek: Nintendo DREAM编辑部向GAME FREAK发起宝可梦对战挑战，并专访开发团队畅谈《白金》。
-summary: 特辑以《宝可梦 白金》为中心，介绍Nintendo DREAM编辑部与GAME FREAK的三场3对3双打对战，公开双方队伍配置与回合过程，并附《白金》专访、宝可梦获取攻略及对战视频编号。
+summary: 特辑以《宝可梦 白金》为中心，介绍Nintendo DREAM编辑部与GAME FREAK的3对3团队双打对战（共三场），公开双方队伍配置与回合过程，并附《白金》专访、宝可梦获取攻略及对战视频编号。
 source_pages: "P71–75；另附封面和目录"
 source:
   title: ALL ABOUT ポケットモンスター バトル＆コレクト／ポケモンバトル道場SP ゲームフリークvsニンドリ
@@ -36,12 +36,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 核对P71–75专题开篇、三场对战、队伍资料与回合表。原刊对战视频和WCS2009参赛信息按历史附栏保留；剔除从相邻页边缘误识别出的重复残句。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -166,7 +167,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "数々のポケモンバトルを繰り広げてきたニンドリ編集部が、ついにゲームフリークに挑戦!!注目のバトルの結果は…!?P72"
-    translation: 身经百战的Nintendo DREAM编辑部，终于向GAME FREAK发起挑战！！这场备受瞩目的对战结果究竟如何……！？P72
+    translation: 经历过无数场宝可梦对战的Nintendo DREAM编辑部，终于向GAME FREAK发起挑战！！这场备受瞩目的对战结果究竟如何……！？P72
     scan_box:
       - 152
       - 934
@@ -210,7 +211,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "ゲームフリーク開発陣に聞く!『プラチナ』インタビュー"
-    translation: 采访GAME FREAK开发团队！《白金》专访
+    translation: 向GAME FREAK开发团队提问！《白金》专访
     scan_box:
       - 922
       - 819
@@ -226,7 +227,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "バトルの素朴な疑問から、最新作『ポケットモンスター プラチナ』開発秘話まで、いろんな話を聞いてきました!!P76"
-    translation: 从对战的朴素疑问，到最新作《宝可梦 白金》的开发秘闻，我们问了很多很多！！P76
+    translation: 从关于对战的纯粹疑问，到最新作《宝可梦 白金》的开发秘闻，我们听到了各式各样的精彩故事！！P76
     scan_box:
       - 1148
       - 932
@@ -286,7 +287,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "『プラチナ』でのポケモン集めにとっても便利! 入手の難しいポケモンは、ピックアップして詳しく解説しているぞ。P80"
-    translation: 对在《白金》中收集宝可梦非常方便！难以获得的宝可梦，我们会挑选出来详细解说。P80
+    translation: 非常有助于在《白金》中收集宝可梦！对于难以入手的宝可梦，我们更是精选出来做了详细解说。P80
     scan_box:
       - 155
       - 1427
@@ -345,7 +346,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "実録!! ポケモン入手大作戦マニアックス"
-    translation: "实录!! 宝可梦获取大作战狂热篇"
+    translation: "实录！！宝可梦获取大作战狂热篇"
     scan_box:
       - 922
       - 1309
@@ -361,7 +362,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "『プラチナ』以外のバージョンを舞台に、色違いや伝説のポケモンの入手法を厳選して紹介していこう!P84"
-    translation: "以《白金》以外的版本为舞台，精选介绍异色及传说的宝可梦的获取方法!P84"
+    translation: "以《白金》以外的版本为舞台，精选介绍异色宝可梦及传说的宝可梦的获取方法！P84"
     scan_box:
       - 1182
       - 1423
@@ -388,7 +389,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "『ポケットモンスター』の大きなお楽しみといえば、ポケモンバトルとポケモン集め! 最新作『プラチナ』を中心に、この2つの遊びを徹底的に追求した、ニンドリならでは大特集をお届け!!"
-    translation: "说到《宝可梦》的一大乐趣，那就是宝可梦对战和收集宝可梦! 以最新作《白金》为中心，彻底追求这两种玩法的Nintendo DREAM独家大特辑为您送上!!"
+    translation: "说到《宝可梦》的核心乐趣，那便是宝可梦对战与收集宝可梦！本期为您奉上Nintendo DREAM独家大特辑，以最新作《白金》为中心，彻底钻研这两种玩法！！"
     scan_box:
       - 946
       - 1585
@@ -417,7 +418,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "白熱対戦&直撃取材!"
-    translation: "白热对战&直击采访!"
+    translation: "白热对战&直击采访！"
     scan_box:
       - 70
       - 150
@@ -450,7 +451,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "『ポケットモンスター』シリーズの大きな楽しみの1つであるバトル。ここでは、シリーズの開発元であるゲームフリークとの対戦&インタビューでバトルの魅力にぐぐっと迫ります!"
-    translation: "对战是《宝可梦》系列的一大乐趣。我们通过与开发商GAME FREAK的对战和采访，来深入了解其中的魅力！"
+    translation: "对战是《宝可梦》系列的一大乐趣。本篇将通过与系列开发商GAME FREAK的对战和采访，带您深入领略对战的魅力！"
     scan_box:
       - 83
       - 1536
@@ -484,7 +485,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "開発チームに挑戦! バトルの行方は!?"
-    translation: "向开发团队发起挑战! 对战结果将会如何!?"
+    translation: "向开发团队发起挑战！对战结果究竟如何！？"
     scan_box:
       - 439
       - 457
@@ -500,7 +501,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ポケモンバトルの楽しさ、奥深さ、そして強さを求めてさまざまなバトルに挑戦&解説してきたバトル道場。今回はスペシャル企画ということで、『ポケットモンスター』シリーズを作り出してきたゲームフリークに挑戦! 3対3のチーム戦で行われたニンドリVSゲームフリークのバトルの様子をたっぷり紹介していくぞ。バトルのルールなどは右にある表のとおり。P76からのインタビューと合わせて読めば、よりポケモンバトルが楽しくなること間違いなしです!"
-    translation: "为了追求宝可梦对战的乐趣、深奥与强大，挑战并解说了各种对战的宝可梦对战道场。这次作为特别企划，我们将向打造出《宝可梦》系列的GAME FREAK发起挑战! 我们将充分介绍以3对3团队战形式进行的Nintendo DREAM VS GAME FREAK的对战情况。对战规则等如右侧表格所示。配合P76开始的采访一起阅读，定能让您更加享受宝可梦对战的乐趣!"
+    translation: "“宝可梦对战道场”一直致力于追寻宝可梦对战的乐趣、深度与强大，此前已挑战并解说了各式各样的对战。这次作为特别企划，我们将向打造出《宝可梦》系列的GAME FREAK发起挑战！本篇将详尽介绍以3对3团队战形式展开的Nintendo DREAM VS GAME FREAK对战实况。对战规则等详见右侧表格。配合P76开始的专访一并阅读，定能让您更深切地体会到宝可梦对战的乐趣！"
     scan_box:
       - 418
       - 555
@@ -516,7 +517,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←バトルはゲームフリーク社内の一室で行われました。スクリーンに場面を映してのバトルが行われ、後ろにはギャラリーもいてプチ大会のような緊張感
-    translation: ←对战在GAME FREAK公司内的一间房间进行。对战时将画面投影到屏幕上进行，后面还有围观者，气氛紧张得就像小型比赛一样
+    translation: ←对战在GAME FREAK公司内的一间房间进行。对战画面投影到屏幕上，身后还有不少观众围观，现场紧张得宛如一场小型比赛。
     scan_box:
       - 1239
       - 557
@@ -532,7 +533,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←今回のバトルは『ポケットモンスター プラチナ』を使って行われた。細かいルールなどは右の表にあるとおりで、WCS2009ルールに準拠したものになっている
-    translation: ←本次对战使用《宝可梦 白金》进行。详细规则等如右侧表格所示，遵循WCS2009规则
+    translation: ←本次对战使用《宝可梦 白金》进行。详细规则等见右侧表格，均遵循WCS2009规则。
     scan_box:
       - 699
       - 797
@@ -548,7 +549,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 今回のバトルのルール・ポケモンのレベルは1~50まで・4匹エントリーするダブルバトル・同じ種類のポケモンはエントリーできない・同じ種類のどうぐを持たせることはできない・そのほかすべてのルールはWCSのルールに準拠※WCSの公式ルールは
-    translation: 本次对战的规则：宝可梦等级1~50；4只参赛的双打对战；不能登记同种宝可梦；不能携带同种道具；其他所有规则均遵循WCS规则。※WCS官方规则见
+    translation: 本次对战的规则：宝可梦等级1～50；登记4只参赛的双打对战；不能登记同种宝可梦；不能携带同种道具；其余所有规则均遵循WCS规则。※WCS官方规则请见
     comment: WCS为宝可梦世界锦标赛。
     scan_box:
       - 885
@@ -598,7 +599,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 『ポケットモンスター プラチナ』にはバトルを記録するバトルビデオという機能があり、Wi-Fiを使えば自分の録ったバトルビデオを配信したり、ほかの人が配信しているバトルビデオを自由に見ることが出来る。今回はその機能を使って3つのバトルすべてを記録して配信しているので、ぜひダウンロードして実際のバトルの様子を見ながら読んでみてほしい。
-    translation: 《宝可梦 白金》拥有记录对战的“对战视频”功能，使用Wi-Fi即可发布自己录制的对战视频，也能自由观看他人发布的视频。本次利用该功能记录并发布了全部3场对战，请务必下载，边看实际对战情况边阅读。
+    translation: 《宝可梦 白金》搭载了可记录对战的“对战视频”功能，借助Wi-Fi不仅能发布自己录制的对战视频，也能自由观看他人发布的视频。本次我们利用该功能记录并公开了全部3场对战，请务必下载下来，边看实际对战画面边阅读报道。
     scan_box:
       - 410
       - 1126
@@ -614,7 +615,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←バトルビデオをダウンロードするには、コトブキシティにあるグローバルターミナル3階のマシンを使う。メニューが出たら「つかう」を選ぶ。事前に「せってい」から「せんとうアニメ」を「みる」にしておくと、よりバトルビデオを楽しめるぞ
-    translation: ←下载对战视频需使用祝庆市全球终端3楼的机器。出现菜单后选择“使用”。事先在“设置”中将“战斗动画”设为“观看”，能更好地享受对战视频。
+    translation: ←要下载对战视频，需使用祝庆市全球终端3楼的机器。打开菜单后选择“使用”。事先在“设置”中将“战斗动画”设为“观看”，就能更尽兴地欣赏对战视频。
     scan_box:
       - 1114
       - 1128
@@ -662,7 +663,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ポケモンだいすきクラブでも今回のバトルの様子を紹介!"
-    translation: 宝可梦发烧友俱乐部也将介绍本次对战的情况！
+    translation: 宝可梦发烧友俱乐部也会介绍本次对战的实况！
     scan_box:
       - 426
       - 1540
@@ -678,7 +679,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ポケモン公式ファンクラブの「ポケモンだいすきクラブ」では、10月21日(火)15時より今回のバトルをゲームフリーク視点で記録したバトルビデオを公開中! パソコンかケータイ電話で右のアドレスへ今すぐアクセス!"
-    translation: 在宝可梦官方粉丝俱乐部“宝可梦发烧友俱乐部”，自10月21日（周二）15时起，正在公开以GAME FREAK视角记录的本次对战视频！请立即用电脑或手机访问右侧网址！
+    translation: 宝可梦官方粉丝俱乐部“宝可梦发烧友俱乐部”已于10月21日（周二）15时起，公开以GAME FREAK视角记录的本次对战视频！请立即使用电脑或手机访问右侧网址！
     scan_box:
       - 405
       - 1667
@@ -694,7 +695,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←初めての人はまずメンバー登録しよう。ポケモンに関するさまざまな情報や特典がゲットできるぞ
-    translation: ←初次使用者请先注册成为会员。可获得与宝可梦相关的各种信息和特典。
+    translation: ←初次访问的玩家请先注册成为会员，即可获取各种与宝可梦相关的资讯与特典。
     scan_box:
       - 1093
       - 1610
@@ -805,7 +806,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "ゲームフリーク & ニンドリ 6名それぞれのこだわりチームを紹介！"
-    translation: 介绍GAME FREAK与Nintendo DREAM 6人各自讲究的队伍！
+    translation: 介绍GAME FREAK与Nintendo DREAM 6位成员各自精心打造的队伍！
     scan_box:
       - 142
       - 483
@@ -821,7 +822,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "ゲームフリーク開発部 太田哲司さんルンパッパ&ドータクンで粘り長期戦へ！"
-    translation: GAME FREAK开发部 太田哲司先生 用乐天河童与青铜钟打持久战！
+    translation: "GAME FREAK开发部 太田哲司先生：靠乐天河童与青铜钟周旋拖入持久战！"
     scan_box:
       - 162
       - 594
@@ -901,7 +902,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ゲームフリーク開発部 中津井優さん恐怖の「いちげきひっさつ」チーム！
-    translation: GAME FREAK开发部 中津井优先生 恐怖的「一击必杀」队伍！
+    translation: "GAME FREAK开发部 中津井优先生：恐怖的“一击必杀”队伍！"
     scan_box:
       - 591
       - 594
@@ -949,7 +950,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ミカルゲ Lv50 いたみわけ まもる いちゃもん メロメロ とくせい プレッシャー もちもの ひかりのこな
-    translation: 花岩怪 Lv50 分担痛楚 守住 无理取闹 着迷 特性 压迫感 携带物品 光粉
+    translation: 花岩怪 Lv50 分担痛楚 守住 无理取闹 迷人 特性 压迫感 携带物品 光粉
     scan_box:
       - 597
       - 946
@@ -981,7 +982,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "ゲームフリーク開発部 西野弘二さん「トリック」&「のろい」でペースを作る"
-    translation: GAME FREAK开发部 西野弘二先生 用「戏法」和「诅咒」掌握节奏
+    translation: "GAME FREAK开发部 西野弘二先生：用“戏法”与“诅咒”掌控节奏"
     scan_box:
       - 1019
       - 594
@@ -1061,7 +1062,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 先鋒戦 VS おしょう「あられ」を維持して「ふぶき」を連発！
-    translation: 先锋战 VS 和尚 维持「冰雹」并连续使出「暴风雪」！
+    translation: "先锋战 VS おしょう：维持“冰雹”连发“暴风雪”！"
     scan_box:
       - 162
       - 1180
@@ -1141,7 +1142,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 中堅戦 VS いっさやればできるさ！ ビーダル最高チーム
-    translation: "中坚战 VS いっさ：只要尝试就能做到！大尾狸最棒队"
+    translation: "中坚战 VS いっさ：只要肯拼就能行！大尾狸最棒队"
     scan_box:
       - 591
       - 1180
@@ -1221,7 +1222,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 大将戦 VS マッスルワシのケッキングを見てくれー！チーム
-    translation: "大将战 VS マッスル：“看看我的请假王吧！”队"
+    translation: "大将战 VS マッスル：“快看我的请假王啊！”队"
     scan_box:
       - 1019
       - 1180
@@ -1314,7 +1315,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: BATTLE 1 太田さん VS おしょう 相手の戦略を読み、自分の戦い方ができたおしょうに軍配！
-    translation: "BATTLE 1 太田 VS おしょう：看穿对方战术、打出自己节奏的おしょう获胜！"
+    translation: "BATTLE 1 太田先生 VS おしょう：看穿对手战略、打出自己节奏的おしょう胜出！"
     scan_box:
       - 75
       - 150
@@ -1348,7 +1349,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 各チームの狙いはコレだ！
-    translation: 各队的战术目标就是这个！
+    translation: 各队的战术意图就在这里！
     scan_box:
       - 106
       - 428
@@ -1364,7 +1365,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ゲームフリーク太田さんのチームは、攻撃特化＆粘り型の複合チーム。ルンパッパとドータクンで粘れる状態を作り出して、ラグラージとウインディで相手にプレッシャーを与えていくバランス型に近い戦い方を狙う。一方おしょうのチームは「あられ」状態での「ふぶき」を狙うわかりやすい天気チーム。それゆえに天気を変えられると苦しい展開に。
-    translation: "GAME FREAK太田先生的队伍是攻击特化与耐久型的复合队伍。用乐天河童和青铜钟制造出能持续站场的状态，再用巨沼怪和风速狗向对手施压，采取接近平衡型的打法。另一方面，おしょう的队伍是瞄准「冰雹」状态下使用「暴风雪」的易懂天气队。因此一旦天气被改变就会陷入苦战。"
+    translation: "GAME FREAK太田先生的队伍是强攻与耐久相结合的复合阵容，打算靠乐天河童和青铜钟稳住站场局势，再用巨沼怪和风速狗向对手施压，采取接近平衡型的打法。另一方面，おしょう的队伍则是思路直白的天气队，瞄准在“冰雹”天气下猛攻“暴风雪”。也正因如此，一旦天气被改写，就会陷入苦战。"
     scan_box:
       - 87
       - 489
@@ -1380,7 +1381,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ターン表の見方・ポケモンがわざを出した場合はわざ名、行動できなかった場合はその原因、行動の前にひんしになった場合は―、交代した場合は交代と記載・各ターンでひんしになったポケモンはそのターンの下に記載
-    translation: 回合表的看法：宝可梦使出招式时写招式名，未能行动时写其原因，行动前已濒死则写―，替换则写替换。各回合中濒死的宝可梦写在该回合下方。
+    translation: 回合表阅读说明：宝可梦使出招式时标明招式名，未能行动时注明原因，行动前已濒死则标注“―”，替换出场则标注替换。各回合中陷入濒死的宝可梦记录在该回合下方。
     scan_box:
       - 101
       - 711
@@ -1419,7 +1420,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: CHECK 1ターン目 「ちょうはつ」で優位な状況を維持
-    translation: CHECK 第1回合 用「挑衅」维持优势局面
+    translation: CHECK 第1回合 用“挑衅”维持优势局面
     scan_box:
       - 940
       - 256
@@ -1435,7 +1436,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 結論からいえば1ターン目が勝負の分かれ目に。初手でおしょうのユキメノコが「ちょうはつ」を使いルンパッパが「ちょうはつ」状態に。これで太田さんのルンパッパは粘るという役割を果たせなくなり不利な展開に。逆におしょう側は相手のへんかわざを気にせず攻撃に集中できるようになった。
-    translation: "从结论来说，第1回合成了胜负的分水岭。开局おしょう的雪妖女使出「挑衅」，乐天河童陷入「挑衅」状态。这样一来，太田先生的乐天河童就无法履行持续站场的职责，陷入不利局面。反过来，おしょう一方则不必在意对手的变化招式，可以集中进攻。"
+    translation: "从结果来看，第1回合便成了胜负的分水岭。开局おしょう的雪妖女使出“挑衅”，让乐天河童陷入“挑衅”状态。如此一来，太田先生的乐天河童便无法发挥拖延周旋的作用，战局陷入不利。反观おしょう一方，则不必顾忌对手的变化招式，得以专心投入进攻。"
     scan_box:
       - 948
       - 330
@@ -1451,7 +1452,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 自分の有利な状態を維持するために相手のへんかわざを封じる「ちょうはつ」。ドータクンなどには特に有効ユキメノコはちょうはつした！
-    translation: 为了维持对自己有利的状态，封锁对手变化招式的「挑衅」。对青铜钟等尤其有效。雪妖女使出了挑衅！
+    translation: “挑衅”能封锁对手的变化招式，从而维持我方优势，对青铜钟等宝可梦尤为有效。雪妖女使出了挑衅！
     scan_box:
       - 957
       - 547
@@ -1484,7 +1485,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: BATTLE 2 中津井さん VS いっさ バトルには運も必要！ 強運なのはどっち？
-    translation: "BATTLE 2 中津井先生 VS いっさ 对战也需要运气！运气强的是哪边？"
+    translation: "BATTLE 2 中津井先生 VS いっさ：对战也需要运气！运气更胜一筹的是哪一方？"
     scan_box:
       - 96
       - 815
@@ -1518,7 +1519,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 各チームの狙いはコレだ！
-    translation: 各队的战术目标就是这个！
+    translation: 各队的战术意图就在这里！
     scan_box:
       - 123
       - 1079
@@ -1534,7 +1535,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 中津井さんは、トドゼルガの「ぜったいれいど」と「じわれ」にすべてを賭けたチーム。ほかの3匹はトドゼルガをサポート。対するいっさもビーダルにすべてを託す。フワライドの「たくわえる」を「バトンタッチ」でビーダルに。とくせい「たんじゅん」の効果で能力は急上昇！ さらにドククラゲの「つぼをつく」でさらなるパワーアップを狙う。
-    translation: 中津井先生的队伍，是把一切都押在帝牙海狮的「绝对零度」和「地裂」上的队伍。其余3只负责支援帝牙海狮。对手いっさ则把一切都托付给大尾狸。用「接棒」把随风球的「蓄力」传给大尾狸。凭借特性「单纯」的效果，能力急剧上升！再用毒刺水母的「点穴」谋求进一步提升力量。
+    translation: "中津井先生的队伍将一切押宝在帝牙海狮的“绝对零度”和“地裂”上，其余3只全员掩护帝牙海狮。对手いっさ同样把胜负全盘托付给大尾狸：先用“接棒”把随风球的“蓄力”传给大尾狸，借特性“单纯”的效果令能力急剧飙升！随后再用毒刺水母的“点穴”谋求进一步强化。"
     scan_box:
       - 106
       - 1141
@@ -1551,7 +1552,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: CHECK 3ターン目 「いちげきひっさつ」の強み
-    translation: CHECK 第3回合 「一击必杀」的优势
+    translation: CHECK 第3回合 “一击必杀”的优势
     scan_box:
       - 529
       - 924
@@ -1567,7 +1568,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 「ぜったいれいど」や「じわれ」は、相手のぼうぎょなどにかかわらず一撃で相手のHP分のダメージを与える。そのため、フワライドが3回「たくわえる」を使っていたが問答無用でひんしに。
-    translation: "“绝对零度”和“地裂”不受对手防御等能力影响，命中就会造成相当于对手全部HP的伤害。因此，随风球虽然用了三次“蓄力”，还是直接失去了战斗能力。"
+    translation: "“绝对零度”和“地裂”无视对手的防御等能力，一旦命中便直接造成相当于对手全部HP的伤害。因此，随风球即便使出了3次“蓄力”，还是毫无悬念地直接陷入濒死。"
     scan_box:
       - 534
       - 983
@@ -1583,7 +1584,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 能力を上げて戦ういっさチームにとっては最悪の相性とも言える一撃必殺のわざ…運がないです
-    translation: 对于靠提升能力来战斗的いっさ队来说，这可以说是最糟糕的相性——一击必杀的招式……运气真差。
+    translation: 对于靠强化能力作战的いっさ队而言，一击必杀招式可谓天敌般的存在……运气实在太差了。
     scan_box:
       - 821
       - 1167
@@ -1599,7 +1600,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: あいての トドゼルガは ぜったいれいどを つかった！
-    translation: 对手的 帝牙海狮 使用了 绝对零度！
+    translation: 对手的帝牙海狮使出了绝对零度！
     scan_box:
       - 543
       - 1286
@@ -1648,7 +1649,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 両チームとも運を味方に！ というコンセプトを秘めていたが、早いターンで「ぜったいれいど」を当てた中津井さんに運は傾く。対するいっさの運は急降下。ひるむ、急所に当たる…と不運は続く。
-    translation: 两队都暗藏着「让运气站在自己这边！」的理念，但运气偏向了在较早回合命中「绝对零度」的中津井先生。相对的，いっさ的运气则急转直下。畏缩、被击中要害……不幸接连不断。
+    translation: "两支队伍暗地里都怀着“让运气站到自己这边！”的构想，但幸运的天平偏向了在前期就命中“绝对零度”的中津井先生。反观いっさ，运气却急转直下，先是畏缩，又被击中要害……厄运接连不断。"
     scan_box:
       - 963
       - 979
@@ -1664,7 +1665,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 「かげぶんしん」で回避しやすくなっているはずだったのだが、一度も回避せず。それどころか急所に…
-    translation: 本应通过「影子分身」变得更容易闪避，却一次也没能闪开。岂止如此，还被击中了要害……
+    translation: 本该靠“影子分身”变得更容易闪避才对，结果一次都没能躲开，不仅如此，竟然还被击中了要害……
     scan_box:
       - 1250
       - 1141
@@ -1680,7 +1681,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: きゅうしょに あたった！
-    translation: 击中了 要害！
+    translation: 击中了要害！
     scan_box:
       - 980
       - 1276
@@ -1712,11 +1713,11 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "ターン | 中津井さん | いっさ\n1ターン | まもる | ねこだまし\n | ひるんで動けない | たくわえる\n2ターン | このゆびとまれ | ちょうはつ\n | ぜったいれいど | たくわえる\n3ターン | エアスラッシュ | でんじは\n | ぜったいれいど | たくわえる\n |  | フワライドひんしに\n4ターン | エアスラッシュ | ドククラゲに交代\n | まひで動けない | みがわり\n5ターン | エアスラッシュ | エテボースに交代\n | ぜったいれいど | かげぶんしん\n |  | エテボースひんしに"
-    translation: "回合 | 中津井先生 | いっさ\n第1回合 | 守住 | 击掌奇袭\n | 畏缩无法行动 | 蓄力\n第2回合 | 看我嘛 | 挑衅\n | 绝对零度 | 蓄力\n第3回合 | 空气斩 | 电磁波\n | 绝对零度 | 蓄力\n |  | 随风球陷入濒死\n第4回合 | 空气斩 | 换上毒刺水母\n | 麻痹无法行动 | 替身\n第5回合 | 空气斩 | 换上双尾怪手\n | 绝对零度 | 影子分身\n |  | 双尾怪手陷入濒死"
+    translation: "回合 | 中津井先生 | いっさ\n第1回合 | 守住 | 击掌奇袭\n | 因畏缩无法行动 | 蓄力\n第2回合 | 看我嘛 | 挑衅\n | 绝对零度 | 蓄力\n第3回合 | 空气斩 | 电磁波\n | 绝对零度 | 蓄力\n |  | 随风球濒死\n第4回合 | 空气斩 | 换上毒刺水母\n | 因麻痹无法行动 | 替身\n第5回合 | 空气斩 | 换上双尾怪手\n | 绝对零度 | 影子分身\n |  | 双尾怪手濒死"
     rows_ja:
       [["ターン", "中津井さん", "いっさ"], ["1ターン", "まもる", "ねこだまし"], ["", "ひるんで動けない", "たくわえる"], ["2ターン", "このゆびとまれ", "ちょうはつ"], ["", "ぜったいれいど", "たくわえる"], ["3ターン", "エアスラッシュ", "でんじは"], ["", "ぜったいれいど", "たくわえる"], ["", "", "フワライドひんしに"], ["4ターン", "エアスラッシュ", "ドククラゲに交代"], ["", "まひで動けない", "みがわり"], ["5ターン", "エアスラッシュ", "エテボースに交代"], ["", "ぜったいれいど", "かげぶんしん"], ["", "", "エテボースひんしに"]]
     rows_zh:
-      [["回合", "中津井先生", "いっさ"], ["第1回合", "守住", "击掌奇袭"], ["", "畏缩无法行动", "蓄力"], ["第2回合", "看我嘛", "挑衅"], ["", "绝对零度", "蓄力"], ["第3回合", "空气斩", "电磁波"], ["", "绝对零度", "蓄力"], ["", "", "随风球陷入濒死"], ["第4回合", "空气斩", "换上毒刺水母"], ["", "麻痹无法行动", "替身"], ["第5回合", "空气斩", "换上双尾怪手"], ["", "绝对零度", "影子分身"], ["", "", "双尾怪手陷入濒死"]]
+      [["回合", "中津井先生", "いっさ"], ["第1回合", "守住", "击掌奇袭"], ["", "因畏缩无法行动", "蓄力"], ["第2回合", "看我嘛", "挑衅"], ["", "绝对零度", "蓄力"], ["第3回合", "空气斩", "电磁波"], ["", "绝对零度", "蓄力"], ["", "", "随风球濒死"], ["第4回合", "空气斩", "换上毒刺水母"], ["", "因麻痹无法行动", "替身"], ["第5回合", "空气斩", "换上双尾怪手"], ["", "绝对零度", "影子分身"], ["", "", "双尾怪手濒死"]]
     scan_box:
       - 111
       - 1364
@@ -1808,7 +1809,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: BATTLE 3 西野さん VS マッスル カビゴン対ケッキングのパワー対決かと思いきや…
-    translation: BATTLE 3 西野先生 VS マッスル 本以为会是卡比兽对请假王的力量对决，没想到……
+    translation: "BATTLE 3 西野先生 VS マッスル：本以为会是卡比兽对阵请假王的力量对决，没想到……"
     scan_box:
       - 125
       - 123
@@ -1884,7 +1885,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 各チームの狙いはコレだ！
-    translation: 各队的意图就是这个！
+    translation: 各队的战术意图就在这里！
     scan_box:
       - 135
       - 381
@@ -1900,7 +1901,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 西野さんのチームは攻撃重視のバランスチーム…と思いきや、実は「トリック」や「リサイクル」など相手のペースを乱すようなへんかわざが用意されており、予想できないトリッキーなチーム。一方マッスルは、見た目どおりのごり押しチーム。「フェイント」や「ふういん」で相手の「まもる」を封じてケッキングの強烈な一撃をたたき込むのが狙い。
-    translation: "西野的队伍乍看是重视进攻的平衡队，实际上却带了“戏法”“回收利用”等打乱对手节奏的变化招式，让人难以预测。マッスル的队伍则和外表一样，主打强攻：用“佯攻”“封印”限制对手的“守住”，再让请假王打出强力攻击。"
+    translation: "西野先生的队伍乍看是重视进攻的平衡队，实则暗藏了“戏法”“回收利用”等扰乱对手节奏的变化招式，是一支诡谲难测的奇兵队伍。反观マッスル，则是名副其实的强攻队，意图通过“佯攻”和“封印”封住对手的“守住”，再让请假王轰出猛烈的一击。"
     scan_box:
       - 133
       - 451
@@ -1917,7 +1918,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: CHECK 1ターン目 「トリック」で思わぬ展開に！
-    translation: CHECK 第1回合 因「戏法」出现意外展开！
+    translation: CHECK 第1回合 “戏法”带来意外转折！
     scan_box:
       - 130
       - 684
@@ -1933,7 +1934,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 先手をとったのはマッスル。狙いどおりにケッキングの強烈な「おんがえし」でゴウカザルをひんしに追い込む。しかし、予想していなかった西野さんのメタグロスの「トリック」が発動し「どくどくだま」と「こだわりハチマキ」を交換されてしまう。これでこのターン以降、ケッキングのこうげきが下がってしまい、マッスルの狙いは一気に崩されてしまう。逆に西野さんは狙いどおりに相手のペースを乱すことに成功する。
-    translation: 抢得先手的是マッスル。如其所愿，用请假王强烈的「报恩」将烈焰猴逼入濒死。然而，未曾预料的西野先生巨金怪的「戏法」发动，将「剧毒宝珠」与「讲究头带」交换了。这样一来，从这一回合起请假王的攻击下降，マッスル的意图被一举打乱。相反，西野先生则成功如其所愿地打乱了对手的节奏。
+    translation: "抢得先手的是マッスル，他如愿以请假王强力的“报恩”将烈焰猴打至濒死。然而紧接着，西野先生的巨金怪出人意料地使出“戏法”，将“剧毒宝珠”与“讲究头带”交换了过来。如此一来，从这一回合起请假王的攻击便落了下来，マッスル的战术布局瞬间崩盘；西野先生则正好按计划成功扰乱了对手的节奏。"
     scan_box:
       - 130
       - 766
@@ -1949,7 +1950,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: あいての メタグロスは トリックを つかった！
-    translation: 对手的 巨金怪 使用了 戏法！
+    translation: 对手的巨金怪使出了戏法！
     scan_box:
       - 450
       - 963
@@ -1965,7 +1966,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: Upper screen↑まさかメタグロスが「トリック」を使うとは予想していなかったマッスル。このターンでマッスルはペースを乱され、以後厳しい戦いを強いられることに
-    translation: "↑没想到巨金怪会使用「戏法」，这是マッスル没有预料到的。这一回合マッスル的节奏被打乱，此后被迫陷入苦战。"
+    translation: "↑マッスル万万没想到巨金怪竟然会使出“戏法”。在这一回合节奏被打乱后，マッスル自此被迫陷入苦战。"
     scan_box:
       - 445
       - 1014
@@ -1982,7 +1983,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: CHECK 5ターン目 「のろい」を防げず勝負あり！
-    translation: CHECK 第5回合 未能防住「诅咒」，胜负已定！
+    translation: CHECK 第5回合 未能防住“诅咒”，胜负已定！
     scan_box:
       - 776
       - 684
@@ -1998,7 +1999,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 1ターン目の「トリック」でペースをつかんだ西野さんは役目を終えたメタグロスに替えてカビゴンを登場させ「のろい」を連発。マッスルはこれを防ぐ手段を持っておらず、さらにはケッキングのこうげきも低下してしまったため、倒すことも困難な状況に追い込まれることになり、勝負あり。「のろい」が楽に使えたのもすべて1ターン目の「トリック」が大きかった。
-    translation: "在第1回合用「戏法」掌握节奏的西野，让完成任务的巨金怪退场，换上卡比兽连续使用「诅咒」。マッスル没有防御手段，再加上请假王的攻击也下降了，陷入难以击倒对手的境地，胜负已定。「诅咒」能轻松使用，全都得益于第1回合的「戏法」。"
+    translation: "在第1回合借“戏法”掌控节奏的西野先生，将完成任务的巨金怪换下，派出卡比兽连发“诅咒”。マッスル对此毫无阻止手段，再加上请假王的攻击也有所下降，陷入难以将其击倒的绝境，胜负就此分晓。“诅咒”之所以能如此轻松地用出来，第1回合的“戏法”可谓居功至伟。"
     scan_box:
       - 776
       - 766
@@ -2105,7 +2106,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: Upper screen←予定どおりにカビゴンに「のろい」を使わせることに成功した西野さん。どんどん能力が上がっていきマッスルはなすすべなしの状態に追い込まれてしまった。これにより、チームの能力を最大限に生かした西野さんが勝利
-    translation: "←按计划成功让卡比兽使用了「诅咒」的西野。能力不断提升，マッスル被逼入束手无策的状态。由此，将队伍能力发挥到极限的西野获胜。"
+    translation: "←西野先生按计划成功让卡比兽使出“诅咒”。随着能力不断攀升，マッスル被逼入束手无策的境地。最终，将全队实力发挥到极致的西野先生拿下了胜利。"
     scan_box:
       - 776
       - 1079
@@ -2122,7 +2123,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 熱戦を終えたトレーナーたちのコメント
-    translation: 激战结束后的训练家们感言
+    translation: 激战过后训练家们的感言
     scan_box:
       - 130
       - 1133
@@ -2138,7 +2139,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 太田さん粘れなくて残念ルンパッパ中心に粘りながら戦うチームだったので「ちょうはつ」されたときにまずいなと思いました。バトルは、たくさん対戦して学ぶのが大事ですので、皆さんも負けを恐れずに！
-    translation: "太田：没能撑住，真遗憾。队伍原本以乐天河童为核心打持久战，所以被“挑衅”时，我就觉得不妙。对战要多打多学，大家也别怕输！"
+    translation: "太田先生：没能撑住，真遗憾。队伍原本以乐天河童为核心打持久战，所以被“挑衅”时我就觉得不妙。对战贵在多打多学，大家也不要怕输！"
     scan_box:
       - 127
       - 1194
@@ -2154,7 +2155,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "おしょう 祈ってよかったです！てんきを変えられませんように、ほのおタイプがきませんように、と祈ってました。太田さんのウインディが登場したとき、内心かなりビクビクしてたのは秘密です。勝ててうれしいです。"
-    translation: "おしょう：幸好一直在祈祷！我一直祈祷天气别被改变，也别碰上火属性。太田的风速狗登场时，其实我心里很慌，这是秘密。能赢真开心。"
+    translation: "おしょう：幸好祈祷管用了！我一直祈祷天气别被改写，也别碰上火属性。太田先生的风速狗登场时，我其实心里慌得要命，不过这是秘密。能赢真开心。"
     scan_box:
       - 481
       - 1194
@@ -2170,7 +2171,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 中津井さんあえて運だのみ手堅い戦い方ではなく、運を生かす方向に持っていったのがうまくハマりました。今回のように戦術だけでなく、運も大切なので、いっしょに遊ぶ仲間を作って気軽にバトルを楽しんでほしいです。
-    translation: "中津井：这次就是要靠运气。我没有选择稳妥的打法，而是把重点放在借助运气上，结果很奏效。正如这次比赛所示，除了战术，运气也很重要。希望大家找到一起玩的伙伴，轻松享受对战。"
+    translation: "中津井先生：刻意靠运气。我没有选择稳扎稳打的战法，而是刻意往借助运气的方向走，结果正中下怀。正如这次对战所示，除了战术之外，运气同样重要。希望大家能结交一起玩的伙伴，轻松享受对战的乐趣。"
     scan_box:
       - 127
       - 1368
@@ -2186,7 +2187,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "いっさ ビーダル…ごめんネ 最高の状態でビーダルを登場させられる！ そう思った瞬間がありました…が結果はご覧のとおり。若干相性が悪かったなーと思ったりしますが負けは負け。強いビーダルを見せたかったデス。"
-    translation: "いっさ：大尾狸……对不起。有一瞬间，我觉得能让大尾狸以最佳状态登场……可结果大家也看到了。虽然双方战术不太相容，但输了就是输了。本来还想展示大尾狸的强大呢。"
+    translation: "いっさ：大尾狸……对不起啦。曾经有那么一瞬间，我还以为能让大尾狸以最佳状态登场……可结果大家也看到了。虽说觉得相性多少有点不太妙，但输了就是输了。我本来还想让大家见识一下大尾狸有多强呢。"
     scan_box:
       - 481
       - 1368
@@ -2202,7 +2203,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 西野さん新しいわざで！『プラチナ』で新しく増えたわざを使ってみようと思い「トリック」などを使ってみました。結果、「トリック」が決め手になり勝てました。最後は大好きなカビゴンで勝ててうれしかったです。
-    translation: 西野先生用新招式！我想在《白金》里试试新增的招式，就用了「戏法」等。结果「戏法」成了制胜关键，赢下了比赛。最后能用最喜欢的卡比兽获胜，我很开心。
+    translation: "西野先生：用新招式！我想试试在《白金》中新增的招式，便配上了“戏法”等。结果“戏法”成了制胜关键，顺利拿下胜利。最后能靠最喜欢的卡比兽赢下来，我非常开心。"
     scan_box:
       - 127
       - 1569
@@ -2218,7 +2219,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "マッスル男ならケッキング！『プラチナ』は「フェイント」を覚えられるポケモンが増えたので、「まもる」を阻止しつつケッキングでガンガン攻める作戦だったが…正直、まだ実戦不足。『プラチナ』で修行のし直しじゃ!!"
-    translation: "マッスル：是男人就用请假王！《白金》中能学会“佯攻”的宝可梦增加了，我本来想靠它阻止“守住”，再让请假王猛烈进攻……说到底，还是实战不足。我要回《白金》重新修炼！！"
+    translation: "マッスル：是男人就用请假王！《白金》里能学会“佯攻”的宝可梦增多了，我原本打算一边靠它封锁“守住”，一边让请假王猛烈进攻……说实话，还是实战经验不足。我得回《白金》重新修炼一番才行！！"
     scan_box:
       - 481
       - 1569
@@ -2251,7 +2252,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 「ポケモンワールドチャンピオンシップス2009」では『プラチナ』を使ったバトル大会が行われ、世界一が決定！ その日本代表を決める予選が10月からスタート。参加要項などは下記のとおりだ。
-    translation: 「宝可梦世界锦标赛2009」将举办使用《白金》的对战大会，决出世界第一！决定日本代表的预选赛从10月开始。参加办法等如下。
+    translation: "“宝可梦世界锦标赛2009”将举办使用《白金》的对战大赛，决出世界冠军！选拔日本代表选手的预选赛已于10月拉开帷幕，参赛须知等信息如下。"
     scan_box:
       - 872
       - 1210
@@ -2268,7 +2269,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 参加要項
-    translation: 参加办法
+    translation: 参赛须知
     scan_box:
       - 872
       - 1341
@@ -2284,7 +2285,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 出場条件 カテゴリーA…1997年以降に生まれた方のみ参加できます。カテゴリーB…1996年以前に生まれた方のみ参加できます。
-    translation: 出场条件 A组……仅限1997年以后出生者参加。B组……仅限1996年以前出生者参加。
+    translation: "参赛条件：A组……仅限1997年及以后出生者参加。B组……仅限1996年及以前出生者参加。"
     scan_box:
       - 872
       - 1382
@@ -2300,14 +2301,14 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 参加受付 事前応募抽せん制です。参加申し込みは、対象大会によって受付期間を設けています。第1次受付期間は終了しました。第2次受付期間：2008年9月19日(金)〜10月27日(月)
-    translation: 参加受理 采取事先报名抽签制。参加报名按各对象大会设有受理期间。第1次受理期间已结束。第2次受理期间：2008年9月19日（周五）～10月27日（周一）
+    translation: "报名受理：采取事前报名抽签制。报名按各对应赛区大会分设受理期间。第1次受理期间已结束。第2次受理期间：2008年9月19日（周五）～10月27日（周一）"
     scan_box:
       - 872
       - 1442
       - 1377
       - 1520
     writing_direction: horizontal
-  - speaker: 対象大会
+  - speaker: body
     type: paragraph
     kind: text
     region_type: body
@@ -2316,14 +2317,14 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 山形・滋賀・北海道・福島・京都・鳥取・青森・沖縄・福井・石川・和歌山・岩手・山梨・島根・愛媛第3次受付期間：2008年10月17日(金)〜11月24日(月)
-    translation: 对象大会 山形、滋贺、北海道、福岛、京都、鸟取、青森、冲绳、福井、石川、和歌山、岩手、山梨、岛根、爱媛 第3次受理期间：2008年10月17日（周五）～11月24日（周一）
+    translation: "对应大会：山形、滋贺、北海道、福岛、京都、鸟取、青森、冲绳、福井、石川、和歌山、岩手、山梨、岛根、爱媛。第3次受理期间：2008年10月17日（周五）～11月24日（周一）"
     scan_box:
       - 872
       - 1522
       - 1377
       - 1599
     writing_direction: horizontal
-  - speaker: 対象大会
+  - speaker: body
     type: paragraph
     kind: text
     region_type: body
@@ -2332,14 +2333,14 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 大阪・富山・高知・熊本・佐賀・栃木・愛知・広島・大分第4次受付期間：2008年10月31日(金)〜12月8日(月)
-    translation: 对象大会 大阪、富山、高知、熊本、佐贺、栃木、爱知、广岛、大分 第4次受理期间：2008年10月31日（周五）～12月8日（周一）
+    translation: "对应大会：大阪、富山、高知、熊本、佐贺、栃木、爱知、广岛、大分。第4次受理期间：2008年10月31日（周五）～12月8日（周一）"
     scan_box:
       - 872
       - 1602
       - 1377
       - 1659
     writing_direction: horizontal
-  - speaker: 対象大会
+  - speaker: body
     type: paragraph
     kind: text
     region_type: body
@@ -2348,7 +2349,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 神奈川・三重・香川・宮崎・茨城・群馬・岡山・奈良・東京・岐阜・長崎
-    translation: 对象大会 神奈川、三重、香川、宫崎、茨城、群马、冈山、奈良、东京、岐阜、长崎
+    translation: "对应大会：神奈川、三重、香川、宫崎、茨城、群马、冈山、奈良、东京、岐阜、长崎"
     scan_box:
       - 872
       - 1661
@@ -2364,7 +2365,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "応募方法やそのほかの詳しい参加要項は ポケットモンスターオフィシャルサイト http://www.pokemon.co.jp/"
-    translation: "报名方法及其他详细参加事项请见宝可梦官方网站 http://www.pokemon.co.jp/"
+    translation: "报名方式及其他详细参赛须知请见宝可梦官方网站 http://www.pokemon.co.jp/"
     scan_box:
       - 864
       - 1700

@@ -35,12 +35,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照P102–103逐段核对，恢复新干线话题与操作手感话题的跨栏顺序。原页右下角独立的《アルキメX》日记从访谈转录中剔除，完整页图保留供核查。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -76,7 +77,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "長官らしい chōkan vol.7"
-    translation: "长官风格　第7回"
+    translation: "长官风格 第7回"
     scan_box:
       - 20
       - 56
@@ -120,7 +121,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "ボクいつも万歩計持ち歩いてるんですよ。レインボーブリッジを歩いてどれくらいになったかな…。朝からずっと数えて1万1000歩くらい。1.5km歩いたわりには少ないかもしれないね。お疲れさまでした!"
-    translation: 我总是随身带着计步器。走彩虹大桥大概走了多少步呢……从早上一直数到现在大约1万1000步。走了1.5公里的话，这个数字可能算少的。辛苦了！
+    translation: "我平时总是随身带着计步器。走完彩虹大桥，现在大概有多少步了呢……从早上一直计到现在，大约是1万1000步。明明走了1.5公里，这步数可能还算少的呢。辛苦了！"
     scan_box:
       - 298
       - 161
@@ -136,7 +137,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: お疲れさまでした。1.5kmの旅。楽しかったですか?
-    translation: 辛苦了。1.5公里的旅程。开心吗？
+    translation: "辛苦了。这趟1.5公里的旅程，开心吗？"
     scan_box:
       - 298
       - 235
@@ -152,7 +153,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "楽しかったです! でもなんでまた橋が好きなんですか?"
-    translation: 很开心！不过，为什么您会喜欢桥呢？
+    translation: "很开心！不过，您怎么会喜欢上桥呢？"
     scan_box:
       - 298
       - 259
@@ -168,7 +169,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "『ポケットモンスター ダイヤモンド・パール』の開発が終わったころに、お台場の海浜公園からレインボーブリッジを見て惚れちゃったんですよ。橋のだいたい全体が見えるんですけど、橋を渡っているトラックとかを見て「小さい! ミニカーみたい!」って楽しく感じたんです。人間より大きなトラックがあんなに小さく見えるということは、つまりレインボーブリッジがそれだけ巨大だということで。よくこんな大きなものを作ったなと思いました。"
-    translation: "《宝可梦 钻石·珍珠》开发结束那阵子，我从台场海滨公园眺望彩虹大桥，就一下子迷上了。那里能看到桥的大致全貌，桥上开过的卡车看起来特别小，像玩具车一样，让人觉得很有趣。比人还大的卡车竟然显得那么小，说明这座桥实在太大了。我感叹，人类居然能造出这么庞大的东西。"
+    translation: "《宝可梦 钻石·珍珠》开发结束那阵子，我从台场海滨公园眺望彩虹大桥，一下子就迷上了。在那里差不多能看到大桥的全貌，望着桥上驶过的卡车，我不禁觉得“好小啊！简直像玩具小汽车一样！”，顿时感到特别开心。比人还要高大的卡车居然显得那么小，也就意味着彩虹大桥本身竟如此巨大。当时我就感叹，居然能造出这么庞大的建筑啊。"
     scan_box:
       - 298
       - 283
@@ -184,7 +185,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: あー、やっぱりクリエイターとしては、作り手の目線になるんですね。
-    translation: 啊，果然作为创作者，会以制作者的角度来看呢。
+    translation: "啊，作为创作者，果然会以制作者的视角来看呢。"
     scan_box:
       - 298
       - 431
@@ -200,7 +201,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: そうですね。ある場所とある場所を繋げたい、という気持ちのパワーが、この橋を生んだんだなと思うと、すごく楽しくなって。それからいろんな橋を見るようになりました。そのきっかけになったのが、レインボーブリッジだったんです。
-    translation: "是啊。一想到正是“想把两地连接起来”的强烈愿望促成了这座桥，就觉得特别兴奋。从那以后，我开始留意各种桥梁；一切都是从彩虹大桥开始的。"
+    translation: "是啊。一想到正是“想把两地连接起来”这份心意的力量，造就了这座桥，我就觉得特别开心。从那以后，我便开始去看各种各样的桥，而这一切的契机正是彩虹大桥。"
     scan_box:
       - 298
       - 455
@@ -216,7 +217,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: なるほど〜。いろんな場所に行って橋を見てるんですか?
-    translation: 原来如此～。您会去各种地方看桥吗？
+    translation: "原来如此。您会去各地看桥吗？"
     scan_box:
       - 298
       - 529
@@ -232,7 +233,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: そうですね。しょっちゅういろんな橋を見て、写真を撮ってます。仕事で海外へ行ったときなんかも、橋を見ては写真を撮るみたいな。
-    translation: 是的。经常看各种各样的桥，拍照片。去海外工作的时候，也会看到桥就拍照之类的。
+    translation: "是的，我经常去看各种各样的桥，还会拍照留念。出国工作的时候也是这样，只要看到桥就会拍下来。"
     scan_box:
       - 297
       - 553
@@ -264,7 +265,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 今日はいいんです。レインボーブリッジはボクの心の中に焼きつけられていますから(笑)。
-    translation: 今天没关系。因为彩虹大桥已经烙印在我心中了（笑）。
+    translation: "今天不用拍了。因为彩虹大桥早已烙印在我心中了（笑）。"
     scan_box:
       - 297
       - 623
@@ -296,7 +297,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ニューヨークに行ったときに見たブルックリンブリッジも感動的でしたね。すごく美しいデザインでした。でも、あちらって地震が少ないじゃないですか。だから設計が楽な気がするんですよ。レインボーブリッジなんて、すごい複雑ですよ。
-    translation: 去纽约时看到的布鲁克林大桥也让我很感动。设计非常美。不过那边地震少，所以我觉得设计起来比较轻松。彩虹大桥可就相当复杂了。
+    translation: "去纽约时看到的布鲁克林大桥也很令人感动，设计非常优美。不过那边地震比较少嘛，所以我觉得设计起来会相对轻松一些。像彩虹大桥，设计可就非常复杂了。"
     scan_box:
       - 296
       - 685
@@ -312,7 +313,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 日本の橋は地震対策もあって、みんな複雑な設計になっているのかな。
-    translation: 日本的桥因为要考虑抗震，所以设计都很复杂吧。
+    translation: "日本的桥因为都要考虑抗震，所以设计都很复杂吧。"
     scan_box:
       - 518
       - 724
@@ -328,7 +329,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: そうですね。レインボーブリッジも、地震対策に加えてメンテナンスのしやすさなんかも考えて設計されてるんじゃないかな。今でも地震のための補強をしているってスゴいですよね。
-    translation: 是啊。彩虹大桥除了抗震，应该也考虑了便于维护来设计。现在还在为抗震做加固，真了不起。
+    translation: "是啊。彩虹大桥在设计时，除了抗震对策之外，应该也考虑了便于维护这一点。而且直到现在还在持续进行抗震加固，真了不起啊。"
     scan_box:
       - 517
       - 748
@@ -344,7 +345,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: そかぁ、今日ちょうどメンテナンス用のゴンドラが動いてたけど、あれも設計の段階から計画されないといけないものですよね。設計から見ても、やっぱりレインボーブリッジが一番?
-    translation: 这样啊。今天正好有维护用的吊篮在动，那种东西也得从设计阶段就规划好才行。从设计来看，果然还是彩虹大桥最好？
+    translation: "这样啊，今天正好看到维护用的吊篮在运行，那种设备也必须从设计阶段就规划进去才行呢。从设计角度来看，果然还是彩虹大桥排第一吗？"
     scan_box:
       - 517
       - 794
@@ -360,7 +361,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ですね。あと、ゆりかもめで渡るのも好きなんですよ。お台場方面に向かうとき、早く橋に着いて渡りたいのに、手前でぐるりと1周回る道があるじゃないですか。あれがいい。
-    translation: 是啊。另外，我也喜欢坐百合海鸥号过桥。往台场方向去的时候，明明想快点到桥过桥，前面却有一段绕一圈的路，那个很好。
+    translation: "是的。另外，我也很喜欢坐百合海鸥号过桥。往台场方向去的时候，明明恨不得快点上桥渡过去，偏偏在桥前还要兜上一整圈的回旋道嘛。我就喜欢那一段。"
     comment: 百合海鸥号是东京临海新交通临海线的昵称。
     scan_box:
       - 517
@@ -393,7 +394,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: もう、たまらない(笑)。
-    translation: "真让人欲罢不能（笑）。"
+    translation: "简直让人欲罢不能（笑）。"
     scan_box:
       - 738
       - 885
@@ -409,7 +410,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "→増田さんに、橋についていろいろと教わりながら歩いていきました。橋に関する知識の豊富さに、ひたすら感心しっぱなし。鉄骨の連続した感じ、なんかいい! サインの言葉は、世界中を笑顔にする楽しい遊びを、今作るために頑張ろう! という意味と、「遊びの未来」という意味が込められているんだそうです"
-    translation: →一边走一边从增田先生那里听了很多关于桥的事。他对桥的知识之丰富，让我一直佩服不已。连续不断的钢骨结构，感觉真好！据说签名上的话，既含有“为了现在制作能让全世界露出笑容的有趣游戏而努力吧！”的意思，也含有“游戏的未来”的意思。
+    translation: "→一路走着，一边听增田先生讲解各种关于桥梁的知识。他对桥梁的渊博见识，实在令人佩服不已。那连续排布的钢架结构，感觉真不错！据说他签名上的寄语，既蕴含着“为了在当下创造出能让全世界展露笑容的快乐游玩体验而努力吧！”的意思，也寄托着“游玩的未来”这层含义。"
     scan_box:
       - 527
       - 164
@@ -442,7 +443,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: そういえば、だいぶ前にNHKで瀬戸大橋を作った人の話をやってましたけど、見ました?
-    translation: 说起来，很久以前NHK播过建造濑户大桥的人的故事，您看了吗？
+    translation: "说起来，很久以前NHK曾播过一期讲述濑户大桥建造者的节目，您看过吗？"
     comment: 濑户大桥是连接本州冈山县与四国香川县的跨海大桥。
     scan_box:
       - 737
@@ -459,7 +460,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: いえ、見てません。
-    translation: 没有，没看。
+    translation: "没有，没看过。"
     scan_box:
       - 737
       - 945
@@ -475,7 +476,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: あれもすごくて、海底に橋の土台を作るんですけど、まず巨大なコンクリートの基礎を水平に置かなくちゃいけない。それから上に乗るものを正確な位置に置かないといけない。1ミリの誤差も許されない世界なんですよね。
-    translation: 那个也很厉害，要在海底建造桥的基础，首先必须把巨大的混凝土基座水平放置。然后还要把上面承载的东西放到准确的位置。这是一个连1毫米误差都不允许的世界。
+    translation: "那工程也非常厉害，要在海底修筑桥基，首先必须把巨大的混凝土基座水平安放好，接着还得把架在上面的结构精准落位。那真是一个连1毫米误差都不允许的世界啊。"
     scan_box:
       - 737
       - 959
@@ -491,7 +492,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 日本人しかできない器用さですね。
-    translation: 这是只有日本人才能做到的灵巧。
+    translation: "这份精细的功夫，真是只有日本人才做得到呢。"
     scan_box:
       - 737
       - 1005
@@ -524,7 +525,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 1968年、神奈川県生まれ。ゲームフリークの処女作『クインティ』からサウンド面で参加。もちろん『ポケットモンスター 赤・緑』のBGMも作曲している。『ポケットモンスター プラチナ』でもバトル曲を手掛けている他、ゲームフリークの開発部長として、陣頭指揮をとっているのだ。
-    translation: "1968年生于神奈川县。从GAME FREAK的首部作品《Quinty》起参与声音制作，当然也为《宝可梦 红·绿》创作了背景音乐。在《宝可梦 白金》中负责战斗曲，同时作为GAME FREAK的开发部长统筹开发。"
+    translation: "1968年生于神奈川县。自GAME FREAK的首部作品《Quinty》起便负责音乐与音效制作，当然也为《宝可梦 红·绿》创作了背景音乐。在《宝可梦 白金》中除了负责创作战斗乐曲外，还作为GAME FREAK的开发部长亲临一线统筹开发。"
     scan_box:
       - 140
       - 460
@@ -556,7 +557,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ゲームのチューニングをする会社、猿楽庁の橋本長官(一番エライ人)が、ステキなゲストと休日を過ごす、そんな連載です。今回は『ポケモン』でおなじみ増田さんが、大好きなレインボーブリッジを歩きました。
-    translation: "在这个连载里，负责游戏体验调校的猿乐厅公司的桥本长官（公司里职位最高的人），会与嘉宾一起度过休息日。这次，他与因《宝可梦》而为大家熟知的增田先生，一起步行穿越了增田最喜欢的彩虹大桥。"
+    translation: "本连载记录了专门负责游戏体验调校的“猿乐厅”公司桥本长官（公司里官儿最大的人），与各位精彩嘉宾共度休息日的时光。这一次，因《宝可梦》而广为人知的增田先生登场，一同徒步走过了他最喜爱的彩虹大桥。"
     scan_box:
       - 66
       - 954
@@ -572,7 +573,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 今月の長官親子で「プラチナ」をプレイ中。娘さんには全然かなわないんだそうで……。Tシャツは再販が始まった『パラシュート』ですTシャツについて詳しくは……
-    translation: "本月长官：正在和女儿一起玩《白金》，据说完全赢不了女儿……身上的T恤是重新发售的《Parachute》款。T恤详情见："
+    translation: "本月长官：正和女儿一起玩《白金》，据说完全不是女儿的对手……身上穿的T恤是刚刚再版的《Parachute》款。关于这款T恤的详情请见……"
     scan_box:
       - 196
       - 1070
@@ -616,7 +617,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 実は歩ける レインボーブリッジ
-    translation: 其实可以步行 彩虹大桥
+    translation: "其实可以徒步走过：彩虹大桥"
     scan_box:
       - 288
       - 1078
@@ -632,7 +633,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 首都高速、一般道路、そして新交通システムゆりかもめが走り、浜松町方面とお台場方面を繋ぐ、首都圏では最大の吊り橋。長さは約800m。高さ120m。夜のライトアップは季節で変わる。
-    translation: 首都高速、一般道路，以及新交通系统百合海鸥线穿行其间，连接滨松町方向和台场方向，是首都圈最大的吊桥。长度约800米。高度120米。夜间灯光随季节变化。
+    translation: "首都高速公路、普通道路以及新交通系统百合海鸥号均穿行其间，是连接滨松町与台场方向、首都圈规模最大的悬索桥。全长约800米，高120米。夜间的灯光照明会随季节变化。"
     scan_box:
       - 302
       - 1132
@@ -648,7 +649,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "→歩道と車道が近くて、少し怖いかも↑ゆりかもめは、一般道の横を走っている↑アンカレイジと呼ばれる橋の土台。矢印の部分がメンテで使うゴンドラ。この日は稼働していて、増田さんも珍しがっていたのだ↑ケーブルを間近にみると大迫力! 写真下にいる人間が小さく見えます"
-    translation: →人行道和车道很近，可能有点可怕 ↑百合海鸥线在一般道路旁行驶 ↑被称为锚碇的桥基。箭头部分是用来维护的吊篮。这天正在运行，增田先生也觉得很稀奇 ↑近距离看缆索非常有震撼力！照片下方的人看起来很小
+    translation: "→人行道和车道离得很近，走起来可能有点吓人 ↑百合海鸥号正沿着普通道路一侧行驶 ↑被称为“锚碇”的桥基。箭头所指处就是维护用的吊篮，这天恰好正在运转，连增田先生都觉得很稀奇 ↑近距离看缆索极具震撼力！照片下方的人显得格外渺小"
     scan_box:
       - 298
       - 1218
@@ -714,7 +715,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: きっと、すごいマメな人がいるんですよ。
-    translation: 一定是有非常认真细致的人吧。
+    translation: "一定有非常严谨细致的人吧。"
     scan_box:
       - 171
       - 227
@@ -730,7 +731,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ボクには絶対マネできない。「いいじゃん、1ミリくらい」とか言っちゃいそう（笑）。
-    translation: 我绝对模仿不来。我大概会说“差不多就行啦，差个1毫米有什么关系”（笑）。
+    translation: "我绝对做不来。我大概会忍不住说“差个1毫米也没什么吧”（笑）。"
     scan_box:
       - 171
       - 276
@@ -746,7 +747,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: あれ、ゲーム作ってるときもそんな感じですか？
-    translation: 咦，你做游戏的时候也是那种感觉吗？
+    translation: "咦，您做游戏的时候也是这样吗？"
     scan_box:
       - 171
       - 350
@@ -762,7 +763,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: いやいや、そんなことないです。
-    translation: 不不，不是那样的。
+    translation: "不不，那倒不会。"
     scan_box:
       - 171
       - 399
@@ -778,7 +779,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "仕様書をガッチリ作って、スタッフに「1ミリずれてるぞ」とか言ってたり？"
-    translation: "把规格说明书做得严密周全，然后对大家说“这里偏了一毫米”之类的？"
+    translation: "比如把规格书定得严丝合缝，然后对开发人员说“这里偏了1毫米啊”之类的？"
     scan_box:
       - 171
       - 426
@@ -794,7 +795,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: それは言うかも。でもディレクターとしてはボクの場合、一度ざっくりと作ってみるのが好きなんですよ。プラモデルの仮組みのような感じで。やってみないと分からないって場合もけっこうありますし。橋の建設では、仮組みなんてできないでしょうね。
-    translation: "这个我可能真会说。不过作为总监，我喜欢先大致做一个版本出来，就像拼装模型时先试组一下。毕竟很多东西不动手试试就不知道。建桥应该不能这样试组吧。"
+    translation: "这话我可能还真会说。不过作为总监，我个人更喜欢先粗略做出一个雏形来，就像拼装模型时先试拼一下那样。毕竟有很多情况不动手做出来看看根本弄不明白。只是造桥的话，大概就没法这样先试拼了吧。"
     scan_box:
       - 171
       - 475
@@ -826,7 +827,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 瀬戸大橋みたいな大きい橋だと、地球の丸みまで計算にいれて設計するそうですよ。
-    translation: 据说像濑户大桥那样的大桥，设计时连地球的弧度都要计算进去。
+    translation: "据说像濑户大桥那么大的桥，设计时甚至连地球的弧度都要算进去呢。"
     scan_box:
       - 171
       - 645
@@ -842,7 +843,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: へー！ 増田さん、すっかり橋を語る人になってますね（笑）。橋のなにが魅力なんですか？
-    translation: 哦！增田先生，你已经完全成了谈桥的人了（笑）。桥的魅力在哪里？
+    translation: "哇！增田先生，您已经完全变成侃侃而谈聊桥的人了呢（笑）。桥的魅力究竟在哪里呢？"
     scan_box:
       - 171
       - 719
@@ -858,7 +859,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 繰り返す鉄骨感って言うんですかね。決まった予算の中で、同じ形の鉄骨を大量生産して組み立ててあって、大きな橋になっているところとか。鉄が繰り返しているものがすごい好きですね。なんか、男なんですね。
-    translation: "大概是钢梁反复排列的那种感觉吧。在有限预算里，把相同形状的钢梁批量生产再组装起来，最后成为一座大桥。我特别喜欢这种钢铁构件重复组合的样子。说起来，还真是典型的男性爱好。"
+    translation: "该说是钢架不断重复排列的那种质感吧。在既定预算内，批量生产出相同形状的钢架再组装起来，最终构筑成一座大桥。我特别喜欢这种钢铁结构反复延展的样子。总觉得，很有男子气概呢。"
     scan_box:
       - 171
       - 793
@@ -874,7 +875,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: そっか。男らしさが好きなんですね？
-    translation: 原来如此。你是喜欢那种男人味吧？
+    translation: "原来如此，您是喜欢那种男子气概吧？"
     scan_box:
       - 171
       - 958
@@ -890,7 +891,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 好きですね。でも、電飾も好き。レインボーブリッジなんて夜になったら虹色に輝くこともあるんですよ、いいじゃないですか。名前をつけたのは設計者じゃなくて一般公募でしたけど（笑）。
-    translation: 喜欢。不过我也喜欢灯光装饰。彩虹大桥到了晚上有时会闪耀成彩虹色，不是很好吗。虽然名字不是设计者起的，而是公开征集来的（笑）。
+    translation: "是啊，很喜欢。不过我也喜欢灯饰。像彩虹大桥，到了晚上有时还会绽放出彩虹般的光彩，多棒啊。虽说名字不是设计者起的，而是公开征集来的就是了（笑）。"
     scan_box:
       - 171
       - 985
@@ -906,7 +907,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↑レインボーブリッジは、たしかに橋の中央が少し盛り上がってるんです。強度が増すんですよね。
-    translation: ↑彩虹大桥确实桥中央稍微隆起。这样强度会增加。
+    translation: "↑彩虹大桥的桥面中央确实微微隆起，这样能够提高强度。"
     comment: 彩虹大桥是东京湾上连接芝浦与台场的悬索桥。
     scan_box:
       - 495
@@ -924,7 +925,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: N700系新幹線も作り手視点で
-    translation: N700系新干线也以制作者视角来看
+    translation: "看N700系新干线也带着制作者视角"
     scan_box:
       - 171
       - 1120
@@ -940,7 +941,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: そういえば、瀬戸大橋って道がまっすぐなんですよね。強度を求めたら、中心を持ち上げてアーチ状にするんですけど、新幹線が通れるように、あえてまっすぐ、水平に作られているんですよ。早く通ってくれるといいんですけど。
-    translation: 说起来，濑户大桥的道路是笔直的。如果追求强度，会把中心抬高做成拱形，但为了能让新干线通过，特意建成了笔直、水平的。真希望它能早点通车。
+    translation: "说起来，濑户大桥的桥面是平直的呢。如果单论追求强度，通常会把中央抬高做成拱形，但为了将来能让新干线通行，它特意修成了笔直、水平的样式。真希望新干线能早日通车啊。"
     scan_box:
       - 171
       - 1182
@@ -972,7 +973,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: というか、新しいN700系が好きなんです。瀬戸大橋をN700系が走ったら…と考えただけでもう、最高。
-    translation: 说起来，我喜欢新的N700系。光是想到N700系要是跑在濑户大桥上……就已经是最棒的了。
+    translation: "确切地说，我是喜欢新型的N700系。光是想象一下N700系驰骋在濑户大桥上的画面……就已经太棒了。"
     comment: N700系是2007年投入东海道·山阳新干线的列车；濑户大桥是连接本州与四国的桥梁，当时尚无新干线通过。
     scan_box:
       - 495
@@ -1005,7 +1006,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ボク出身は神奈川なんですけど、実家の横浜から祖父母に会いに行くのに九州まで新幹線を使っていたんですね。当時はね、すごい時間がかかるんですよ。7時間くらい。それがN700系だと4時間50分で着いちゃう！ N700系がそのスピードを得るために、車両を1度だけ傾けてるんですよ。
-    translation: 我出身在神奈川，从横滨的老家去九州看祖父母时一直坐新干线。当时要花很长时间，大概7个小时。换成N700系的话4小时50分就到了！N700系为了获得这个速度，会让车厢只倾斜1度。
+    translation: "我是神奈川人，以前从横滨老家去九州看望祖父母时，一直都是坐新干线。那时候可费时间了，大概要花7个小时。可换成N700系，4小时50分钟就能到！而N700系为了达到这个速度，其实只是让车厢倾斜了1度而已。"
     scan_box:
       - 495
       - 600
@@ -1037,7 +1038,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 東海道新幹線ってけっこうカーブが多いんですよね。そこで、なるべく減速しないように内側へ車体を傾ける。その発想にシビレました。あとは、やっぱり先頭車両の形がいいですね。あれフクロウの羽の形なんだそうで、トンネルに入るときに音を出さないためにあの形にしてるんです。
-    translation: 东海道新干线弯道挺多的。为了尽量不减速，就把车体向内侧倾斜。这个想法让我很佩服。还有，果然还是车头的形状好。据说那是猫头鹰翅膀的形状，做成那样是为了进隧道时不发出声音。
+    translation: "东海道新干线的弯道其实挺多的。于是为了尽量不减速，就让车体向弯道内侧倾斜。这个构思实在太让我震撼了。另外，车头的造型也非常棒。据说那是仿照猫头鹰翅膀的形状设计的，专门为了在驶入隧道时不发出声响。"
     scan_box:
       - 495
       - 795
@@ -1053,7 +1054,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: やっぱり、増田さんの視点は作り手なんですね。なんでこんな仕組みになってるのかって理由に興味があるっていうか。
-    translation: 果然，增田先生的视角是制作者的视角呢。该说是对为什么会做成这样的结构这种理由感兴趣吗。
+    translation: "增田先生果然一直都是站在制作者的视角看问题呢。应该说，您总是对“为什么会设计成这种结构”背后的缘由特别感兴趣吧。"
     scan_box:
       - 495
       - 958
@@ -1069,7 +1070,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: そうですね。どうして、とか、どうやって作ったんだろう、って考えたときに、これを作った人の判断は間違ってないな、偉い！とか、これはちょっと失敗してるかな？と思うときもあるし。
-    translation: 是啊。在思考为什么会这样、是怎么做出来的时候，有时会觉得做这个的人的判断没错，了不起！有时也会觉得这里是不是有点失败？
+    translation: "是啊。每当我琢磨“为什么要这样设计”“这是怎么做出来的”的时候，有时会感叹：“设计者的判断真没错，了不起！”有时也会想：“这里是不是稍微有点失策呢？”"
     scan_box:
       - 495
       - 1032
@@ -1085,7 +1086,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: それはユーザー視点ではなくて、作り手の視点ですよね。ボクなんかはチューニングをするって仕事柄、ユーザー視点なので、そこに美学があっても使いにくいものは却下しちゃう。
-    translation: "这就是制作者的视角了。我的工作是调校游戏体验，所以更多站在玩家的角度看：即使有设计上的美感，只要用起来不顺手，我就会否决。"
+    translation: "这确实不是用户视角，而是制作者的视角呢。像我因为本职是做游戏调校的，总是站在用户视角，所以哪怕里面蕴含着设计美学，只要用起来不顺手，我就会直接否决掉。"
     scan_box:
       - 495
       - 1155
@@ -1101,7 +1102,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: うん、たしかにユーザー視点も大切なんですけどね。でも、使いにくくてもいい、と思っているところもボクにはあります。
-    translation: 嗯，确实用户视角也很重要。不过我也有觉得不好用也没关系的地方。
+    translation: "嗯，用户视角确实也很重要。不过，我在某些方面也觉得，就算不好用其实也没关系。"
     scan_box:
       - 495
       - 1274
@@ -1117,7 +1118,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "「使いにくい」を知らないと、「使いやすい」が分からないじゃないですか。「あれも少しこうしたほうがいいんじゃない？」みたいな会話が、ユーザーさん同士で話題になるのも楽しいと思いますし。作り手のポリシーとして、簡便性以外のさわりごこちも大切にしたいんです。『ポケモン』のバトルでも、指を使って楽しく遊んでほしくて、こだわっているんですよ。"
-    translation: "不体验过“不好用”，也就很难明白什么叫“好用”吧。玩家之间会讨论“这里是不是稍微这样改一下更好”，我觉得这也挺有趣。作为制作者，我希望除了方便之外，也重视实际操作的手感。在《宝可梦》的对战中，我们就很在意这一点，希望大家动动手指也能玩得开心。"
+    translation: "不了解什么叫“不好用”，也就无法体会什么叫“好用”嘛。玩家之间彼此聊起“那个地方是不是稍微这样改一下更好？”之类的话题，我觉得也很有意思。作为制作者的理念，我希望在便捷性之外，也同样重视操作手感。在《宝可梦》的对战中也是如此，我们正因为希望大家能动动手指玩得开心，才在这方面格外讲究。"
     scan_box:
       - 818
       - 223
@@ -1150,7 +1151,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: そういえば、増田さんは「大人のためのポケモン講座」をしていたとか。
-    translation: 说起来，增田先生好像做过「大人的宝可梦讲座」。
+    translation: "说起来，听说增田先生以前办过“面向成年人的宝可梦讲座”？"
     scan_box:
       - 818
       - 571
@@ -1166,7 +1167,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 今はもうやってませんけど、一般の大人の方にお話をしてました。『ポケモン』を説明するときに、みなさんにぬいぐるみを持っていただくんです。いろんな種類があって、「ぜひ近くの方と交換してみてください。それが『ポケモン』なんです」って。
-    translation: 现在不做了，但以前给一般成年人讲过。说明《宝可梦》的时候，会让大家都拿着毛绒玩偶。有各种种类，然后说「请务必和旁边的人交换一下。这就是《宝可梦》」。
+    translation: "现在已经不办了，但以前确实给普通成年人讲过课。介绍《宝可梦》的时候，我会请大家每人拿一个毛绒玩偶，种类各式各样，然后告诉他们：“请务必和身边的人交换一下，这就是《宝可梦》。”"
     scan_box:
       - 818
       - 598
@@ -1182,7 +1183,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "なるほど〜。大人になると、知らない人となにかを交換するなんて恥ずかしいし、なかなかできないですよね。いい講義だなあ。"
-    translation: "原来如此。长大之后，要和陌生人交换东西，往往会觉得不好意思，很难迈出这一步。这堂课真不错。"
+    translation: "原来如此。人长大之后，要和陌生人交换东西往往会觉得不好意思，很难迈出这一步呢。这堂课真不错啊。"
     scan_box:
       - 818
       - 741
@@ -1198,7 +1199,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: あと、最近ゲームフリークの中で言ってるのは、「おもしろい」を「楽しい」に変えようってことなんです。
-    translation: 还有，最近在GAME FREAK内部说的是，要把「有趣」变成「快乐」。
+    translation: "另外，最近我们在GAME FREAK内部一直在提倡，要把“有趣”变成“快乐”。"
     scan_box:
       - 818
       - 854
@@ -1214,7 +1215,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: それはどういうことなんですか？
-    translation: 那是什么意思呢？
+    translation: "这是什么意思呢？"
     scan_box:
       - 818
       - 928
@@ -1230,7 +1231,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 例えば、iPhone用のソフトで、本体の傾きでビールが波打って注がれたりするやつがあるんですよ。それは「おもしろい」。で、例えばぴったりビールを注げたら成功とか、何滴残したかを表示したりすると、どんどん「楽しい」になっていくんじゃないか。そういう作業を、ゲームフリークでもしていきたいですね。
-    translation: "比如，iPhone上有款软件，倾斜手机时，里面的啤酒就会晃动、倒出来。这本身很“有趣”。如果再加上恰好倒好就算成功，或者显示还剩几滴，应该就会逐渐变成“好玩”的体验。GAME FREAK也想做这样的工作。"
+    translation: "比如iPhone上有款应用，随着机身倾斜，画面里的啤酒就会荡漾晃动、倾倒出来。这种机制本身很“有趣”。但如果再加上恰好把啤酒倒得恰到好处就算成功，或者显示还剩几滴之类的设计，不就会越来越变成一种“快乐”的体验了吗？在GAME FREAK，我们也希望能不断做好这样的工作。"
     scan_box:
       - 818
       - 954
@@ -1257,7 +1258,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: いいですね〜。作り手も楽しそう！ 橋を作ってる人たちは楽しく作ってるんだろうか。
-    translation: 真好啊～。制作者看起来也很开心！造桥的人们是不是也开心地造呢。
+    translation: "真不错啊，制作者自己听起来也很开心！不知道那些造桥的人们，是不是也在开心地造桥呢。"
     scan_box:
       - 1141
       - 592
@@ -1273,7 +1274,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ボクだったら、絶対に楽しく作りたいです。せっかくあんなに大きな橋を頼まれてるんだから。
-    translation: 如果是我的话，绝对想开心地做。难得被委托造那么大的桥。
+    translation: "如果换成是我，肯定想开开心心地去造。毕竟难得接下建造这么大桥的委托嘛。"
     scan_box:
       - 1141
       - 672
@@ -1289,7 +1290,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: じゃあぜひ、橋を作ってください！ 橋を作るゲームでもいいです！ 絶対楽しく作れますよ。
-    translation: 那就请务必造桥吧！造桥的游戏也行！绝对能开心地做出来。
+    translation: "那请您务必去造一座桥吧！做一款造桥游戏也行！绝对能开开心心地做出来。"
     scan_box:
       - 1141
       - 752
@@ -1305,7 +1306,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 鉄骨をコツコツと積み上げていったりするんですか（笑）。
-    translation: 是要一块一块地慢慢把钢架搭起来吗（笑）。
+    translation: "是要一根一根慢慢把钢架搭起来吗（笑）。"
     scan_box:
       - 1141
       - 825
@@ -1321,7 +1322,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 10時間かけて組み立ててたら「あ、1ミリズレてる！」でゲームオーバー（笑）。
-    translation: 花10个小时组装，结果一句「啊，偏了1毫米！」就游戏结束了（笑）。
+    translation: "花了10个小时好不容易组装起来，结果一句“啊，偏了1毫米！”就直接游戏结束（笑）。"
     scan_box:
       - 1141
       - 874
@@ -1337,7 +1338,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 最後に電飾つけて完成とか。
-    translation: 最后装上灯饰就算完成之类的。
+    translation: "最后再装上灯饰就算完工之类的。"
     scan_box:
       - 1141
       - 924
@@ -1353,7 +1354,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 増田さんが手掛けた橋ゲーム、遊びたいな！ タイトルは『ブリッジブリッジ』でいきましょう。楽しそうだ！ 完成を楽しみにしてます！
-    translation: 增田先生亲手做的桥梁游戏，真想玩啊！标题就叫《Bridge Bridge》吧。听起来很有意思！期待完成！
+    translation: "真想玩一玩增田先生打造的造桥游戏啊！标题就定为《Bridge Bridge》吧。听起来太有意思了！期待完工！"
     scan_box:
       - 1141
       - 950
@@ -1369,7 +1370,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 勝手に決めないでください（笑）。
-    translation: 请不要擅自决定（笑）。
+    translation: "别擅自替我决定啊（笑）。"
     scan_box:
       - 1141
       - 1024
@@ -1402,7 +1403,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: →宮益坂からふらりと横に入り、真上を見上げるとこんな感じ。空がとても狭い。でも雲はとても綺麗。
-    translation: →从宫益坂随意拐进旁边的小路，抬头正上方看就是这样。天空非常狭窄。但云非常漂亮。
+    translation: "→从宫益坂随意拐进旁边的岔路，直直仰望正上方就是这番景象。天空显得十分狭窄，不过云朵非常漂亮。"
     scan_box:
       - 1114
       - 154
@@ -1418,7 +1419,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ←増田さんが橋というジャンルを好きになった記念すべき場所。お台場・海浜公園の浜辺にて。夜来ても、橋の電飾がすごくキレイなんです
-    translation: "←增田先生从此迷上桥梁的纪念之地：台场海滨公园的沙滩。晚上来时，桥上的灯光也非常漂亮。"
+    translation: "←增田先生从此爱上桥梁这一领域的纪念之地——摄于台场海滨公园的沙滩。哪怕晚上来，桥上的灯饰也格外漂亮。"
     scan_box:
       - 750
       - 1358
