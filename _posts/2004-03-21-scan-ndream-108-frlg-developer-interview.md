@@ -22,8 +22,8 @@ issue: 2004年3月21日号（Vol.108）
 publisher: 毎日コミュニケーションズ
 interviewee: 增田顺一、渡边哲也、海野隆雄、西野弘二、近藤孝直
 interviewer: Nintendo DREAM 編集部
-dek: GAME FREAK 团队讲述《宝可梦 火红·叶绿》的开发秘闻，以及以「60岁也能游玩」为目标的制作理念。
-summary: Nintendo DREAM 2004年3月21日号刊载的《宝可梦 火红·叶绿》开发者长篇访谈。总监增田顺一、程序负责人渡边哲也、策划西野弘二、图形负责人海野隆雄及宝可梦宣传近藤孝直，讲述重制企划的由来、易懂性设计、梗概功能与无线适配器的加入经过。
+dek: GAME FREAK 团队讲述《宝可梦 火红·叶绿》的开发秘闻，以及以“60岁也能玩”为目标的制作理念。
+summary: Nintendo DREAM 2004年3月21日号刊载的《宝可梦 火红·叶绿》开发者长篇访谈。总监增田顺一、程序负责人渡边哲也、策划西野弘二、美术设计负责人海野隆雄及宝可梦宣传近藤孝直，讲述重制企划的由来、易懂性设计、前情回顾功能与无线适配器的加入经过。
 source_pages: P.88–95（8 个印刷页）
 source_leaf_range: [2, 9]
 source:
@@ -39,12 +39,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: archive.org item leaves (staged locally for OCR)
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: draft
 review_scope: "2026-11-12 逐页对照原刊扫描复校本篇已收录的正文、图注与附栏；修正 OCR、译义、说话人和阅读顺序。复校记录见 docs/maintenance/scan-translation-proofreading-2026-11-12.md。"
@@ -105,7 +106,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 大ヒット街道をばく進中の『ポケットモンスター ファイアレッド・リーフグリーン』。今回のニンドリ恒例のロングインタビューは、東京・下北沢にあるゲームフリークをお訪ねして、『ポケモン』最新作の開発秘話を聞いてみました。『ポケモン』の次の展開もちょっぴり話してくれたので、じっくり読んでね。
-    translation: "《宝可梦 火红·叶绿》正在热卖。这次Nintendo DREAM的长篇访谈，我们来到东京下北泽的GAME FREAK，了解这部最新作品的开发故事。开发者还稍微透露了《宝可梦》接下来的动向，请细细阅读。"
+    translation: "《宝可梦 火红·叶绿》正一路高歌猛进、持续热卖。这次Nintendo DREAM的惯例长篇访谈，我们造访了位于东京下北泽的GAME FREAK，打听《宝可梦》最新作的开发秘闻。他们还稍微透露了《宝可梦》接下来的动向，请一定要细细阅读哦。"
   - speaker: note
     type: paragraph
     kind: text
@@ -125,7 +126,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: プログラムリーダー渡辺哲也さんわたなべてつや●1969年埼玉生まれ。ゲームフリーク プログラマー。好きなポケモンはラフレシア。趣味は競馬やダラダラすること045ラフレシア
-    translation: 程序负责人 渡边哲也 ●1969年生于埼玉。GAME FREAK 程序员。喜欢的宝可梦是霸王花。兴趣是赛马和无所事事 045 霸王花
+    translation: "程序负责人 渡边哲也 ●1969年生于埼玉。GAME FREAK 程序员。喜欢的宝可梦是霸王花。兴趣是赛马和懒散放空 045 霸王花"
   - speaker: note
     type: paragraph
     kind: text
@@ -155,7 +156,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: グラフィックデザインリーダー海野隆雄さんうんのたかお●1973年東京生まれ。ゲームフリーク デザイナー。好きなポケモンはフシギバナ。趣味はアイドルのビデオ編集003フシギバナ
-    translation: "美术设计负责人海野隆雄，1973年生于东京，GAME FREAK设计师。喜欢的宝可梦是妙蛙花，兴趣是剪辑偶像录像。003 妙蛙花"
+    translation: "美术设计负责人 海野隆雄 ●1973年生于东京。GAME FREAK 设计师。喜欢的宝可梦是妙蛙花。兴趣是剪辑偶像录像 003 妙蛙花"
   - type: heading
     kind: text
     region_type: heading
@@ -165,7 +166,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 60歳の人も遊べる『ポケモン』を合い言葉に開発がスタート
-    translation: 以“让60岁的人也能游玩的《宝可梦》”为口号，开发启动
+    translation: "以“让60岁的人也能玩的《宝可梦》”为口号启动开发"
   - type: heading
     kind: text
     region_type: heading
@@ -195,7 +196,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 『ファイアレッド・リーフグリーン』の発売おめでとうございます。今作をつくるにあたって、みなさんの仕事の役割を教えてください。
-    translation: 恭喜《火红·叶绿》发售。在制作本作时，请各位谈谈自己担任的工作角色。
+    translation: "恭喜《火红·叶绿》发售。请各位先谈谈在制作本作时各自负责的工作。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -235,7 +236,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 僕はグラフィックリーダーをやらせていただきました。
-    translation: "我担任美术负责人。"
+    translation: "我担任了美术负责人。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -245,7 +246,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 海野さんはニンドリ初登場なんですよね。確か、ポケモンチームには『ルビー・サファイア』のときから参加してるんだとか。
-    translation: 海野先生是首次登上Nintendo DREAM吧。记得您是从《宝可梦 红宝石·蓝宝石》时期就加入宝可梦团队了。
+    translation: "海野先生是首次登上Nintendo DREAM吧。听说您是从《红宝石·蓝宝石》时期就加入宝可梦团队的？"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -255,7 +256,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: はい。『ルビー・サファイア』の開発途中から入りました。2月でちょうど2年になります。
-    translation: 是的。我在《宝可梦 红宝石·蓝宝石》开发中途加入。到2月正好满两年。
+    translation: "是的。我是在《红宝石·蓝宝石》开发中途加入的，到2月正好满两年。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -275,7 +276,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 緊張…ですね…。
-    translation: 紧张……吧……。
+    translation: "紧张……吧……"
   - speaker: ──
     type: paragraph
     kind: text
@@ -315,7 +316,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: いやいや(笑)。『赤・緑』の発売日は、一般人として買いに行ったんです。だから、そこから本当にポケモンを好きになったところがありまして…。
-    translation: "不不不（笑）。《红·绿》发售那天，我是作为一个普通人去买的。所以，从那时起我才真正喜欢上了宝可梦……"
+    translation: "不不（笑）。《红·绿》发售那天，我是以普通人的身份去买的。所以，某种程度上我是从那时起才真正喜欢上宝可梦的……"
   - speaker: ──
     type: paragraph
     kind: text
@@ -325,7 +326,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 当時は、何をしてたんですか?
-    translation: 当时你在做什么呢？
+    translation: "当时您在做什么呢？"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -345,7 +346,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 発売前から『ポケモン』に興味があったんですか?
-    translation: 发售前你就对《宝可梦》感兴趣了吗？
+    translation: "发售前您就对《宝可梦》感兴趣了吗？"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -405,7 +406,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "Nintendo GAME BOY ロールプレイング バックアップ機能付 POCKET MONSTER TRAINING 緑 ポケットモンスター POCKET MONSTER 通信ケーブルで モンスターを とりかえっこ! GAME BOY で、あそぼう。"
-    translation: "Nintendo GAME BOY；角色扮演游戏；支持存档。POCKET MONSTER TRAINING；绿；宝可梦。用通信线交换宝可梦！一起来玩GAME BOY吧。"
+    translation: "Nintendo GAME BOY；角色扮演游戏；支持存档。POCKET MONSTER TRAINING；绿；宝可梦。用通信线互换怪兽！一起来玩GAME BOY吧。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -425,7 +426,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "最初に「モンスターが交換できる」という話を聞いて、興味があったんで買いに行ったんですよ。そこで『赤』と『緑』が並んで、フシギバナのデザインを見たときに「背中に花が乗ってるよ、なんだこのデザイン!」って思って(笑)。これはぜひ買ってプレイしなきゃと。で、最初にオーキド博士からフシギダネをもらったとき「これが、背中に花が乗ったアレになるのか~!」って想像がついたときは、ものすごい期待感がありましたね。"
-    translation: 最初听说“怪兽可以交换”，我很感兴趣，就去买了。当时《红》和《绿》并排摆着，看到妙蛙花的设计时，心想“背上居然长着花，这是什么设计啊！”（笑）。觉得一定要买来玩。然后，最初从大木博士那里拿到妙蛙种子时，一想到“这个会变成背上长花的那个东西啊～！”，就涌起了巨大的期待感。
+    translation: "最初听说“怪兽可以交换”，我很感兴趣，就去买了。当时《红》和《绿》并排摆着，看到妙蛙花的设计时，心想“背上居然长着花，这是什么设计啊！”（笑），觉得一定要买来玩。后来从大木博士那里拿到妙蛙种子时，一想到“这个会变成背上长花的那个家伙啊～！”，顿时涌起了无比强烈的期待感。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -435,7 +436,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: それはとても幸せな『ポケモン』との出会いをしましたね。
-    translation: 那真是一次非常幸福的与《宝可梦》的相遇呢。
+    translation: "那您与《宝可梦》的相遇真是太美好了。"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -465,7 +466,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ええ。常に緊張しながらも、昔の『ポケモン』の大切な部分も残したいと思いつつ、自分の色も出していきたいという気持ちで仕事をしましたね。
-    translation: 是的。虽然一直很紧张，但我一边想着要保留过去《宝可梦》中重要的部分，一边也带着想展现自己风格的心情来工作。
+    translation: "是的。虽然一直很紧张，但我一边想着要保留过去《宝可梦》中重要的部分，一边也怀着想要展现自己风格的心情投入工作。"
   - type: heading
     kind: text
     region_type: heading
@@ -505,7 +506,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: お店に行くと「Fレッド」のほうが先に売り切れたりしてますけど、どういう分析をされていますか?
-    translation: 去店里看的话，《火红》会先卖完，您是怎么分析的呢？
+    translation: "去店里看的话，常常会看到《火红》先卖断货，您对这种现象是怎么分析的呢？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -535,7 +536,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: はい、少し『赤』のほうが多かったです。はじめに『赤』が売れて、それが店頭からなくなると、今度は『緑』が売れると(笑)。それで最終的な売れ行きはほとんど同じになるんですけどね。
-    translation: 是的，稍微《红》更多一些。最开始《红》卖得好，等店里卖完了，接下来就轮到《绿》卖得好（笑）。所以最终销量几乎是一样的。
+    translation: "是的，《红》会稍微多一些。最开始《红》先畅销，等店里卖光了，接下来就轮到《绿》畅销了（笑）。不过最终两边的销量几乎是一样的。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -545,7 +546,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ところで『ルビー・サファイア』の次のソフトは、それらのバージョン違いという展開を予想する人が多かったと思うんですよ。それが、いい意味で裏切られましたね。
-    translation: "我想，很多人原本以为《红宝石·蓝宝石》之后会推出它们的另一个版本。结果这次却带来了意料之外的惊喜。"
+    translation: "话说回来，很多人原本应该都以为《红宝石·蓝宝石》之后会推出它们的衍生版本吧。结果这次却以一种好的方式打破了大家的预期呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -555,7 +556,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 大変なんですよ。みんなの期待を裏切るのが(笑)。
-    translation: "要出乎大家的预料，可是很不容易的（笑）。"
+    translation: "要打破大家的预期，可是很不容易的（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -565,7 +566,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: (笑)。どういういきさつで『赤・緑』のリメイクを出すことになったんですか?
-    translation: （笑）。是在怎样的经过下决定推出《红·绿》重制版的呢？
+    translation: "（笑）。决定推出《红·绿》重制版背后有着怎样的来龙去脉呢？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -635,7 +636,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 『金・銀』を出すときは、『赤・緑』を拡張して新しい世界を作るという形だったので、今回はそれを逆にしてみたいな…と(笑)。
-    translation: 推出《金·银》的时候，是采用扩展《红·绿》来创造新世界的形式，所以这次我想反过来试试看……（笑）。
+    translation: "推出《金·银》的时候，是在《红·绿》的基础上进行扩展来创造新世界的，所以这次我想反过来试试看……（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -645,7 +646,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: みんなの期待を裏切ろうと(笑)。
-    translation: 就是要辜负大家的期待（笑）。
+    translation: "就是要打破大家的预期（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -685,7 +686,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: いえ、制作自体は『ルビー・サファイア』が終わってから取りかかってます。
-    translation: 不，制作本身是在《宝可梦 红宝石·蓝宝石》完成之后才着手的。
+    translation: "不，制作本身是在《红宝石·蓝宝石》完成之后才着手的。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -725,7 +726,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: それにしても、発売日の発表(1月15日)から発売(1月29日)まですごく急でしたね。
-    translation: 话说回来，从公布发售日（1月15日）到发售（1月29日）实在太急了。
+    translation: "不过说起来，从公布发售日（1月15日）到正式发售（1月29日）实在太仓促了呢。"
   - speaker: 広報
     type: paragraph
     kind: text
@@ -735,7 +736,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: いろいろと事情がありまして…。まず、完成したらなるべく早く出そうという考えがあったんです。なおかつ『ポケモンコロシアム』などの他のタイトルの発売時期とも被らないようにしつつ、「最短で出せるのはいつか?」と考えてまして。だから「この日あたりに出せそうだ」というのが決まってから、けっこうバタバタしちゃいましたね(笑)。
-    translation: 这里面有各种情况……。首先，我们的想法是完成后尽量尽早推出。同时还要避免与《宝可梦 圆形竞技场》等其他作品的发售时期撞车，于是就在想“最早能在什么时候推出？”。所以等定下“大概这天能出”之后，就相当手忙脚乱了（笑）。
+    translation: "这里面有各种原因……首先，我们的想法是完成后尽早推出。同时还要避免与《宝可梦 圆形竞技场》等其他作品的发售档期撞车，于是就在琢磨“最早能在什么时候推出？”。所以等敲定“大概能在这天发售”之后，就相当手忙脚乱了（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -745,7 +746,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 1日でも早く出そうということなんですね。でも、1年という短期間でつ
-    translation: 就是说哪怕早一天也要推出。不过，在一年这么短的期间内做
+    translation: "就是说哪怕早一天也好，想尽快推出呢。不过，在短短一年内制……"
   - type: heading
     kind: text
     region_type: heading
@@ -765,7 +766,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: くったわりには、巷で言われる「リメイク」に収まっていないスケールになりましたよね。
-    translation: "……但在这么短的时间内做出来的作品，规模却已经超出了一般所说的“重制版”了。"
+    translation: "……作出来的作品，其规模却远远超出了人们常说的“重制版”的范畴呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -795,7 +796,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 『ルビー・サファイア』の開発の後半の頃から考えていたことなんですけど、女の子というか、普段はゲームをしない人の視点でソフトを見てみたいなと思って…。業界的にもゲームがどんどん難しくなっていると言われていますけど、そこを改めて確認してみると、ゲームのすごさがわかる、わからないという以前に、「ロールプレイングってなんだっけ？」という、大元のところでわからないっていう人がけっこういるんですね。それにゲームのなかの階段やドアが記号化されて、わかりにくくなっているし。
-    translation: 这是从《红宝石·蓝宝石》开发后期就开始考虑的事情，我想试着从女孩子，或者说平时不玩游戏的人的视角来看待软件……业界也常说游戏变得越来越难了，但重新确认这一点后会发现，在理解游戏的厉害之处之前，就有相当多的人连“角色扮演游戏是什么？”这个最根本的地方都不明白。而且游戏里的楼梯和门都被符号化了，变得难以理解。
+    translation: "这是从《红宝石·蓝宝石》开发后期就开始考虑的事情，我想试着从女孩子，或者说平时不玩游戏的人的视角来看待游戏……业界也常说游戏变得越来越难了，但重新审视之后会发现，在理解游戏有多厉害之前，就有相当多的人连“角色扮演游戏是什么？”这个最根本的地方都不明白。而且游戏里的楼梯和门都被符号化了，变得难以理解。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -805,7 +806,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 前のインタビューでも、杉森さん（杉森建＝今作のアートディレクター）のお父さんが『ポケモン』をやっていて、出口がわからずに、主人公の家から外に出られなかったというエピソードがありましたね（笑）。
-    translation: 在之前的采访中也有过这样的轶事：杉森先生（杉森建＝本作的美术总监）的父亲在玩《宝可梦》时，因为不知道出口在哪里，结果从主角家里出不去了（笑）。
+    translation: "在之前的采访中也提到过一个小故事：杉森先生（杉森建＝本作的美术总监）的父亲在玩《宝可梦》时，因为找不到出口在哪里，结果走不出主角的家（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -815,7 +816,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうそう、そういう話をいっぱい聞いてたので、どうにかしたいと思っていたんです。そこで、女の子とかお母さんもターゲットにしたソフトを作りたいと考えまして、ひいては「60歳でもプレイできるゲーム」を作りたいというところから、このプロジェクトが始まったんです。
-    translation: 对对，因为听到了很多这样的故事，所以一直想设法解决。于是，我们想制作一款以女孩子和母亲为目标受众的软件，进而想制作“60岁也能玩的游戏”，这个项目就是从这样的想法开始的。
+    translation: "对对，因为听到了很多这样的故事，所以一直想设法解决。于是，我们想制作一款面向女孩子、也面向妈妈们的游戏，进而提出了想做“60岁也能玩的游戏”——这个企划就是由此起步的。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -825,7 +826,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: その「60歳」というのは具体的にイメージしている人はいるんですか？
-    translation: 那个“60岁”是有具体设想的人吗？
+    translation: "这个“60岁”有具体设想的对象吗？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -835,7 +836,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: もう60歳をすぎてるんですけど、ウチの親とか。
-    translation: 已经超过60岁了，比如我父母。
+    translation: "虽然已经超过60岁了，比如我父母。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -865,7 +866,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そこで、今作は絶対にプレイしてもらおうと。
-    translation: 所以这次的作品一定要让他们玩一玩。
+    translation: "所以就想着，这次的作品一定要让他们玩一玩。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -915,7 +916,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 「60歳でもプレイできるゲーム」の話に戻すと…。
-    translation: 回到「60岁也能玩的游戏」这个话题……
+    translation: "回到“60岁也能玩的游戏”这个话题……"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -925,7 +926,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そのへんではスタッフに苦労をかけたと思うんですけどね。
-    translation: 这方面我觉得给工作人员添了不少麻烦。
+    translation: "这方面我确实让工作人员受了不少苦呢。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -935,7 +936,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: グラフィック担当の海野さんはどんなところで苦労しましたか？
-    translation: 负责图形的海野先生，在哪些地方比较辛苦呢？
+    translation: "负责美术的海野先生，在哪些地方比较辛苦呢？"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -945,7 +946,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 最初の頃は、家の出入り口や階段を何パターンも作って、増田に見てもらっては「これじゃない」って言われて（笑）。その点に関しては、かなり気を使ってつくりましたね。
-    translation: 最初的时候，房子的出入口和楼梯做了好几种方案，拿给增田看，每次都被说「不是这个」（笑）。在这一点上，我做得相当用心。
+    translation: "最初，房子的出入口和楼梯我做了好几个方案，拿给增田看却总被说“不是这个”（笑）。所以这方面我制作得相当用心。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -955,7 +956,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 部屋のなかはけっこう…ね。
-    translation: 房间内部还挺……是吧。
+    translation: "房间里面确实挺……对吧。"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -965,7 +966,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 部屋のなかは相当の作り直しがあったので、なかなか主人公の家から他の仕事に移れなかったんです。他のところへ作業を進めたくても、まずそこを押さえなくちゃいけない。基礎の部分をつくるのが、今回はとても苦労しましたね。
-    translation: 房间内部返工相当多，所以有很长一段时间都没法从主角的家推进到其他工作。就算想推进到别的地方，也得先把那里定下来。这次做基础部分非常辛苦。
+    translation: "房间里面返工相当多，有很长一段时间都没法从主角的家推进到其他工作。就算想推进别的部分，也必须先把那里定下来。这次搭建基础部分真的非常辛苦。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -995,7 +996,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ↑上が前作、下が今作の主人公の家。大きな変更があったことは一目瞭然。出口はちょっと外に出っ張って見つけやすくなってるし
-    translation: ↑上方是前作，下方是本作主角的家。有过大幅改动一目了然。出口稍微向外凸出，更容易找到。
+    translation: "↑上方是前作、下方是本作的主角家。大幅改动一目了然，出口稍微向外凸出，更容易找到了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1005,7 +1006,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 渡辺さんがプログラム面で苦労されたところは？
-    translation: 渡边先生在程序方面辛苦的地方是？
+    translation: "渡边先生在程序方面比较辛苦的地方是？"
   - speaker: 渡边哲也
     type: paragraph
     kind: text
@@ -1015,7 +1016,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: やっぱり「あらすじ機能」に尽きるでしょう。僕は最初、「絶対しんどいからやめてくれ」って言ったんですけど、増田と、そのプログラムを担当する人間が意欲満々に「やります！」って言うので、「じゃあ、がんばれよ」とナマ暖かく見守ってました（笑）。
-    translation: "最辛苦的还是“前情回顾”功能。我一开始就说：“这肯定很难做，还是算了吧。”可是增田和负责这段程序的成员都干劲十足地说“要做！”我就说“那你们加油”，不冷不热地在旁边观望（笑）。"
+    translation: "最辛苦的还是“前情回顾”功能。我一开始就说：“这肯定很难做，还是算了吧。”可是增田和负责这段程序的成员都干劲十足地说“要做！”，我就说“那你们加油吧”，不温不火地在一旁观望（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1025,7 +1026,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 絶対に面白いからやろうって言ったんですよ。ちょっと無理しちゃいましたけどね（笑）。
-    translation: 我说了绝对会很有趣，做吧。虽然有点勉强就是了（笑）。
+    translation: "我当时说“绝对会很有趣，一定要做！”。不过确实有点勉强大家了（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1035,7 +1036,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 「あらすじ機能」は、すごく便利な機能ですよね。プレイを中断したときはとくに。テキストもあらすじ専用に起こしているんですよね？
-    translation: "“前情回顾”确实很方便，尤其是隔了一段时间重新接着玩的时候。回顾中的文字也是专门编写的吧？"
+    translation: "“前情回顾”确实是非常方便的功能呢，尤其是玩到一半隔了一段时间再接着玩的时候。回顾用的文本也是专门编写的吧？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1085,7 +1086,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: それもありますけど…、40代を越えると、記憶があいまいになってくるわけですよ（笑）。
-    translation: 也有这个原因……不过过了40岁，记忆就会变得模糊了（笑）。
+    translation: "也有这方面的原因……不过人一过40岁，记忆就会变得模糊起来嘛（笑）。"
   - speaker: 全体
     type: paragraph
     kind: text
@@ -1105,7 +1106,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: あと女の子って、けっこう遊び時間が空くので「あらすじ機能」があると便利かなと。それに、「あらすじ」が残っていると、中古屋さんに売りたくなくなるかもしれないし。
-    translation: "还有，女孩子玩游戏间隔的时间挺长的，有“前情回顾”应该会方便些。而且，如果“梗概”还留着，说不定就不想卖给二手店了。"
+    translation: "还有，女孩子玩游戏间隔的时间往往挺长的，有“前情回顾”应该会方便些。而且，如果留着“前情回顾”，说不定就不想卖给二手店了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1135,7 +1136,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ↑とても便利なあらすじ機能。前回プレイしたときに、ショップでいくら使ったのかもわかったりするのだ
-    translation: "↑非常方便的前情回顾。还能知道上次游玩时在商店花了多少钱。"
+    translation: "↑非常方便的前情回顾。甚至连上次游玩时在商店花了多少钱都能看出来。"
   - speaker: 広報
     type: paragraph
     kind: text
@@ -1155,7 +1156,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ………。
-    translation: ………。
+    translation: "……"
   - speaker: 広報
     type: paragraph
     kind: text
@@ -1195,7 +1196,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 広報さんはロマンチストですね〜（笑）。あと、新しい機能に「ボイスチェッカー」がありますが、これも60歳以上のユーザーのことを意識して入れるようにしたんですか？
-    translation: "公关先生还挺浪漫的（笑）。另外，这次还有“声音记录器”这个新功能，也是考虑到60岁以上的玩家才加入的吗？"
+    translation: "宣传先生还挺浪漫的呢～（笑）。另外，这次还有“声音记录器”这个新功能，也是考虑到60岁以上的玩家才加入的吗？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1205,7 +1206,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "そうですね。「1回話を聞いたけど、どういう人か忘れちゃった…」という人のためのものです。でも、「ボイスチェッカー」とか「ヘルプ」といった機能は、普段からゲームをやってる人はあんまり使わないんじゃないかと思うんですね。それで、GBアドバンスだと、LRボタンって、つい押しちゃうことがあるじゃないですか。初心者ほど、知らないうちに押すケースがあると思う"
-    translation: "是的，它是为“虽然听过一次对话，却忘了这个人是谁”的玩家准备的。不过，我想经常玩游戏的人，大概不太会用“声音记录器”和“帮助”这些功能。另外，GBA的L、R键有时会被无意中按到，对新手来说尤其如此，……"
+    translation: "是的，它是为“虽然听过一次对话，却忘了对方是什么人……”的玩家准备的。不过，我想平时常玩游戏的人大概不太会用“声音记录器”或“帮助”这些功能。另外，玩GBA的时候，不是常常会不小心碰到L、R键吗？越是新手，越容易在不知不觉中按到……"
   - type: heading
     kind: text
     region_type: heading
@@ -1215,7 +1216,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケットモンスターファイアレッド/リーフグリーン 開発者インタビュー
-    translation: 宝可梦 火红／叶绿 开发者访谈
+    translation: "宝可梦 火红·叶绿 开发者访谈"
   - speaker: "增田顺一"
     type: paragraph
     kind: text
@@ -1245,7 +1246,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ↑プレイ中に『ポケモン』の用語などを調べることのできる「ヘルプ」。これがうざい人は、初期設定で表示できないようにすることも可能
-    translation: ↑游戏中可以查询《宝可梦》术语等的“帮助”。觉得烦的人，也可以在初始设定中设为不显示。
+    translation: "↑游玩过程中可以查询《宝可梦》术语等信息的“帮助”。觉得烦的玩家，也可以在设置里设为不显示。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1265,7 +1266,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 最初に増田から「分かりやすさを追求しよう」と言われて、システムもわかりやすくさせたうえで進化させようと。それに、言葉ひとつ取ってみても分かりにくい部分を抜き出していって、できる限り分かりやすい表現に置き換えたりして、そのへんは大変でしたね。どこまでが分かりやすくて、どこまでが分かりにくいのか、ピンとこないんです。
-    translation: 一开始增田对我说“追求易懂性吧”，于是我们在让系统也变得易懂的基础上再加以进化。而且，就连一个词，我们也会把其中不易理解的部分挑出来，尽可能替换成易懂的表达，这方面很辛苦。到底哪里算易懂、哪里算难懂，实在很难把握。
+    translation: "一开始增田跟我说“要追求浅显易懂”，于是我们就想着在把系统做得更通俗易懂的基础上再加以进化。而且哪怕只是一个用词，我们也会把难以理解的地方挑出来，尽可能换成更易懂的说法，这方面真的很辛苦。因为实在拿不准到底什么程度才算好懂、什么程度算难懂。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1285,7 +1286,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: そうなんです。だから、「HP」といった、ゲームをやってる人にとっては当たり前の言葉も、ウチの家族に話をすると通じないんですよ。そういった言葉を、初心者にもできるだけわかりやすくするのはどうしたらいいんだろうと、ひとつひとつほどいていく作業が大変でしたね。
-    translation: 确实如此。所以像「HP」这种对玩游戏的人来说理所当然的词，跟家里人讲就完全说不通。怎样才能把这些词尽可能浅显易懂地讲给新手听，我们一个一个去拆解，这个工作很费劲。
+    translation: "确实如此。所以像“HP”这种对玩游戏的人来说理所当然的词，跟家里人说起来就完全听不懂。怎样才能把这些词尽可能通俗易懂地讲给新手听，我们逐一拆解的过程非常费劲。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1295,7 +1296,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 『ルビー・サファイア』のとき、「『ポケモン』への原点回帰」ということを感じたんですが、今回は「ゲームの原点回帰」という感じがしますね？
-    translation: 《红宝石·蓝宝石》的时候，我感受到的是「回归《宝可梦》的原点」，而这次感觉是「回归游戏的原点」呢？
+    translation: "《红宝石·蓝宝石》的时候，我感受到的是“回归《宝可梦》的原点”，而这次感觉像是“回归游戏的原点”呢？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1315,7 +1316,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 続編をつくるときって、昔からのユーザーに向けて、複雑にしてしまう傾向ってあるんでしょう？
-    translation: 做续作的时候，面向老玩家，不是往往会有把内容搞得越来越复杂的倾向吗？
+    translation: "做续作的时候，面向老玩家，往往会有把内容做得越来越复杂的倾向，对吧？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1345,7 +1346,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: そうですね。常に新しいユーザーをふくらませて、いままでのユーザーも遊べるというのが理想だと思うんですよ。でも、いままでのユーザーだけを相手にしていると、そこから減ることしかないですよね。それでふくらませるにはどうしたらいいのかをずっと考えていましたね。それに、自分がファミコンで初めてプレイしたのは『ゼビウス』だったりするんですけど、そのように初めてやったゲームって、いくつになっても覚えているじゃないですか。『ポケモン』もそういうゲームにしたいなと思ってるんです。
-    translation: "是的。不断让新玩家加入进来，同时老玩家也能继续玩，我觉得这才是理想状态。可是如果只盯着老玩家，那人数只会不断减少。所以怎么才能把盘子做大，我一直在想这个问题。另外，我自己第一次在红白机上玩的游戏是《铁板阵》，像这样第一次玩的游戏，不管到多大年纪都还记得，不是吗？我也希望《宝可梦》能成为这样的游戏。"
+    translation: "是的。不断扩大新玩家群体，同时老玩家也能继续游玩，我觉得这才是理想状态。可是如果只面向老玩家，那人数只会不断减少。所以怎样才能把玩家群体扩大，我一直在思考这个问题。另外，我自己第一次在红白机上玩的游戏是《铁板阵》，像这样人生中玩的第一款游戏，不管到多大年纪都会记得，不是吗？我也希望《宝可梦》能成为这样的游戏。"
   - type: heading
     kind: text
     region_type: heading
@@ -1365,7 +1366,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: それで、今作最大の変更点は「ワイヤレスアダプタ」だと思いますが、これはどういういきさつで生まれたものなんですか？
-    translation: 那么，本作最大的改动应该是「无线适配器」，这是怎么诞生的呢？
+    translation: "那么，本作最大的变化应该是“无线适配器”吧，它是在怎样的契机下诞生的呢？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1375,7 +1376,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 「Fレッド・Lグリーン」は『ルビー・サファイア』の制作が終わってつくりはじめたんですが、その時点では、ずっとGBAケーブルを使うことを考えていたんです。ところが去年、任天堂の岩田社長と(株)ポケモンの石原社長と話をしていると、ジャジャジャーン！って「ワイヤレスアダプタ」を出されて、「やらない？」って。ワイヤレスアダプタを使えば面白くなるのは確かなことだとは考えたんですが、自分の中では、それがなくても結構なウリを入れることができると思ってたんですよ。
-    translation: 《火红·叶绿》是在《红宝石·蓝宝石》制作结束后开始做的，那时一直考虑的是使用GBA连接线。可是去年，和任天堂的岩田社长以及株式会社宝可梦的石原社长聊天时，他们锵锵锵！地拿出了「无线适配器」，问我们「做不做？」。用无线适配器肯定会变得更有趣，这一点我确信，但我自己觉得，就算没有它，也能加入相当多的卖点。
+    translation: "《火红·叶绿》是在《红宝石·蓝宝石》制作结束后开始开发的，当时我们一直打算继续使用GBA通信线。可是去年，在和任天堂的岩田社长以及株式会社宝可梦的石原社长聊天时，他们“锵锵锵！”地掏出了“无线适配器”，问我们“要不要做？”。用无线适配器肯定会变得更有趣，这一点我非常确定，不过我自己本来觉得，就算没有它，也已经能加入相当多卖点了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1385,7 +1386,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ソフト自体を単なる移植ではないカタチでつくっていたわけですからね。
-    translation: 毕竟软件本身就不是以单纯移植的形式来做的嘛。
+    translation: "毕竟游戏本身就不是按单纯移植的思路来做的嘛。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1405,7 +1406,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ところが、岩田社長から「移植ということを思わせない、新しいものを入れて欲しい」という要望がありまして。そのくらいワイヤレスアダプタはウリになるので、じゃあやってみましょうか、ということになって。それで、どうせやるなら同梱で出したいという話をしたんです。
-    translation: 不过，岩田社长提出希望「不要让人觉得这是移植，要加入新的东西」。无线适配器就有这么大的卖点，于是就说那就试试看吧。既然要做，就希望能同捆发售。
+    translation: "不过，岩田社长提出要求，希望“加入一些让人感觉不到这是移植的新东西”。既然无线适配器能成为那么大的卖点，大家就决定“那就试试看吧”。于是我提出，既然要做，干脆就同捆发售吧。"
     comment: 岩田指当时的任天堂社长岩田聪。
   - speaker: ──
     type: paragraph
@@ -1416,7 +1417,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 無線機能の周辺機器がついて、4800円というのはかなり破格な値段ですよね。
-    translation: 附带无线功能的周边设备，只要4800日元，这价格相当破格了。
+    translation: "附带无线功能的周边设备，只要4800日元，这价格真是实惠得惊人呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1426,7 +1427,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: でも、ポケモンに付けるのであれば「いいですよ」って了解してもらって。やっぱりあのような周辺機器は、たくさんの人が使わないと意味がないものですからね。それに今回は時計機能がついていませんので、そのへんのコストダウンをすることで大丈夫かなとも思ったんです。
-    translation: 不过，因为是附在宝可梦上，他们也就同意了，说「可以」。那种周边设备，用的人不多就没有意义。而且这次没有时钟功能，我想通过这方面的成本削减应该就没问题了。
+    translation: "不过，对方说只要是附在《宝可梦》里就“没问题”，爽快答应了。毕竟那种周边设备，如果没有很多人一起用就没有意义。而且这次没有内置时钟功能，我想通过这方面降低成本，应该就没问题了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1436,7 +1437,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ワイヤレスアダプタの対応が決まったとき、どんな遊び方がされるとイメージしましたか？
-    translation: 决定支持无线适配器的时候，你想象过会有什么样的玩法？
+    translation: "决定支持无线适配器的时候，您想象过会有什么样的玩法？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1456,7 +1457,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 何メートルくらい離れても大丈夫かなって(笑)。
-    translation: 离开多少米还没问题呢（笑）。
+    translation: "离多少米远还没问题呢（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1486,7 +1487,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: どちらかというと、そのような後ろ向きなことを考えていたわけですけど、でも、それはそれで「どのへんが限界なんだろう？」って探ることが遊びとしても面白かったりするんですね。そのように、このワイヤレスアダプタという周辺機器には、人を自然に動かすような面白さもあって、グッズとしても面白いと思いましたね。
-    translation: "我最先想到的反而是这样的局限。不过，探索“到底能离多远”，本身也可以成为有趣的玩法。无线适配器会让玩家不由自主地走动起来，从这个角度看，它作为一件设备也很有趣。"
+    translation: "说起来，我最先想到的反而是这种有点消极的问题。不过，去试探“到底多远才是极限？”，本身也可以成为一种有趣的玩法。就像这样，无线适配器这个周边设备有一种让人自然而然动起来的乐趣，单作为一件小玩意儿我觉得也很有意思。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1496,7 +1497,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 編集部でも実験したんですけど、20メートルはラクラク届くという調査結果でした(笑)。
-    translation: 编辑部也做了实验，调查结果是20米轻松就能收到（笑）。
+    translation: "编辑部也做了实验，结果20米外都能轻松连上（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1506,7 +1507,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 通信できる距離は場所によるんですけどね。間に何もなければけっこう届きますね。
-    translation: 能通信的距离因场所而异。中间没有遮挡的话能传得相当远。
+    translation: "能通信的距离因场所而异。中间没有遮挡的话，信号能传得相当远。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1556,7 +1557,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 通信するときの障害はあったりするんですか？
-    translation: 通信的时候会有障碍吗？
+    translation: "通信的时候会有什么阻碍信号的情况吗？"
   - speaker: 渡边哲也
     type: paragraph
     kind: text
@@ -1576,7 +1577,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: じゃあ、満員電車のなかで、反対側に座って対戦するのは難しいわけですね。
-    translation: 那么，在满员电车里，坐在对面进行对战是很难的喽。
+    translation: "那么，在满员电车里，坐在对面进行对战就比较难喽。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1606,7 +1607,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ワイヤレスアダプタによって新しい出会いも生まれそうですね。
-    translation: 有了无线适配器，似乎也会产生新的相遇。
+    translation: "有了无线适配器，好像也会诞生新的邂逅呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1616,7 +1617,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 電車のなかや、モールのような商店街、それにイベント会場とかで、「ポケモンが好き」という人がたくさん集まったときに、仲良くなるキッカケになるといいですよね。
-    translation: 在电车里、商场那样的商店街，还有活动会场之类的地方，当喜欢宝可梦的人聚集很多时，如果能成为他们交好的契机就好了。
+    translation: "在电车里、购物中心那样的商业街，还有活动会场之类的地方，当很多喜欢《宝可梦》的人聚在一起时，如果它能成为大家打成一片的契机就好了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1626,7 +1627,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: そういう意味ではイベントが待ちどおしいですね。
-    translation: 从这个意义上说，活动让人很期待。
+    translation: "从这个意义上说，真让人迫不及待地期待各种活动啊。"
   - speaker: 広報
     type: paragraph
     kind: text
@@ -1636,7 +1637,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: そうですね。『Fレッド・Lグリーン』の発売後に、名古屋で「次世代ワ
-    translation: 是啊。在《火红·叶绿》发售后，名古屋举办了“次世代世界玩具展”，
+    translation: "是啊。在《火红·叶绿》发售后，名古屋举办了“次世代世界趣味……"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1666,7 +1667,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ールドホビーフェア」があったんですが、すごかったですね。ワイヤレスアダプタが付いているとひと目で分かっちゃうんですよ(笑)。そこでこっそり画面をのぞいてみると、ものすごい数の人がユニオンルームにいたりするんですよ(笑)。
-    translation: "……展会，现场的情形很惊人。一眼就能看出谁插着无线适配器（笑）。我悄悄看了一眼他们的屏幕，发现联盟交谊厅里居然有那么多人（笑）。"
+    translation: "……展”，现场的情形真是不得了。谁插着无线适配器一眼就能看出来（笑）。我悄悄凑过去看他们的屏幕，发现联盟交谊厅里居然挤着那么多玩家（笑）。"
   - speaker: 全体
     type: paragraph
     kind: text
@@ -1726,7 +1727,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "↑知らない人ともチャット(文字でのおしゃべり)が楽しめるユニオンルーム。何人の人が同時に入れるのか、みんな挑戦してみて!"
-    translation: ↑在联盟交谊厅里，即使是不认识的人也能享受聊天（文字交流）。究竟能同时进入多少人，大家都来挑战试试看！
+    translation: "↑在联盟交谊厅里，跟不认识的人也能畅享聊天（文字交流）。究竟能同时进入多少人，大家也来挑战看看吧！"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1736,7 +1737,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: デバッグ作業はどのようにしたんですか? ゲームフリークの開発スタッフを総動員してやっとできるという数ですよね。
-    translation: 调试工作是怎么进行的呢？这个数量，应该是把GAME FREAK的开发人员全部动员起来才勉强做到的吧。
+    translation: "调试工作是怎么进行的呢？这么多人，得把GAME FREAK的开发人员全部动员起来才勉强凑得齐吧。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1766,7 +1767,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: いま検討しているところです。スペースの問題なども考えないといけないので…。
-    translation: 目前正在讨论中。因为还得考虑场地空间之类的问题……。
+    translation: "目前正在讨论中。因为还得考虑场地空间之类的问题……"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1776,7 +1777,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: そういうイベント運営なんかも想像しながら作ったんです。これまではステージの上で、1対1で通信ケーブルをつないで「交換だよ〜」ってできてたのが、ワイヤレスアダプタがあると、お客さんが割り込めるようになるじゃないですか(笑)。
-    translation: 我们在制作时也想象过这类活动的运营。以往在舞台上，是1对1连上通信线缆，说“来交换吧～”，但有了无线适配器之后，客人不就能插进来了吗（笑）。
+    translation: "我们在制作时也设想过这类活动的现场运营。以前在舞台上，都是1对1连上通信线喊“来交换吧～”，可一旦有了无线适配器，台下的观众不就能插进来了吗（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1816,7 +1817,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: それは狙ってます。うそです(笑)。だって、ゲーム機を学校へもっていくのを禁止してるところが多いでしょ?
-    translation: 那正是我们瞄准的。开玩笑的（笑）。毕竟很多地方都禁止把游戏机带去学校吧？
+    translation: "我们就是奔着这个去的。——开玩笑的（笑）。毕竟很多地方都禁止把游戏机带去学校吧？"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1836,7 +1837,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: それに、タダでチャットができるのも大きいですよね。だから、女子高生にもやってほしいと思ってるんです(笑)。
-    translation: 而且，能免费聊天这一点也很重要。所以我也希望女高中生来玩（笑）。
+    translation: "而且，能够免费聊天这一点也很有吸引力呢。所以我也很希望女高中生们来玩（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1846,7 +1847,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 確かに(笑)。電車のなかで、ロマンスが生まれたりして。そんなエピソードをニンドリで募集するのもいいかも。
-    translation: 确实（笑）。在电车里萌生一段浪漫什么的。把这类故事拿到Nintendo DREAM上征集也不错。
+    translation: "确实（笑）。说不定还会在电车里邂逅一段恋情什么的。在Nintendo DREAM上征集这类故事也许不错呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1876,7 +1877,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ゲームの後半で『赤・緑』にはなかった島々が登場しますが、あれはうれしいですよね。
-    translation: 游戏后半段会出现《红·绿》中没有的岛屿，那真是让人高兴啊。
+    translation: "游戏后半段出现了《红·绿》里没有的岛屿，那可真让人开心啊。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1886,7 +1887,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 『赤・緑』とは「同じだけど、違う」という部分も入れておきたかったんです。それに、追加でステージがあると単純にうれしいですしね。あと、『ルビー・サファイア』とのつながりを考えたときに、「島々」でまとめていきたいとも思ったんです。『赤・緑』をやったプレイヤーが、そのまま『Fレッド・Lグリーン』をなぞって、「終わったよ〜」という形にはしたくないなあと思ったんですね。
-    translation: "我们也想让它与《红·绿》既相同，又有所不同。能多玩到一些新区域，本来就是件开心的事。另外，考虑到与《红宝石·蓝宝石》的联系，我们想用“群岛”把这些内容串起来。我们不希望玩过《红·绿》的人，只按旧作的路线走一遍《火红·叶绿》，就说“通关啦”。"
+    translation: "我们也想加入一些与《红·绿》“相同却又不同”的部分。能多玩到一些新区域，本来就是件开心的事。另外，考虑到与《红宝石·蓝宝石》的联系，我们想用“群岛”把这些内容串起来。我们不希望玩过《红·绿》的玩家，只是照着旧作重走一遍《火红·叶绿》，就说“通关啦～”。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1926,7 +1927,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 今作と『ルビー・サファイア』、そしてGCソフトの『コロシアム』と合わせれば、ポケモンはひととおりそろうわけですよね。
-    translation: 把本作和《红宝石·蓝宝石》，再加上GC软件《圆形竞技场》合在一起，宝可梦就大致凑齐了吧。
+    translation: "把本作、《红宝石·蓝宝石》，再加上GC游戏《圆形竞技场》合在一起，所有宝可梦大致就能凑齐了吧。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1956,7 +1957,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: (意味深な笑みを浮かべながら)……。
-    translation: （露出意味深长的笑容）……。
+    translation: "（露出意味深长的笑容）……"
   - speaker: 全体
     type: paragraph
     kind: text
@@ -1976,7 +1977,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 今後、いろんな仕掛けを展開していこうと…(笑)。
-    translation: 今后会展开各种安排……（笑）。
+    translation: "今后还打算陆续展开各种企划呢……（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1986,7 +1987,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: (あいまいにうなずきながら)…。
-    translation: （含糊地点头）……。
+    translation: "（含糊地点头）……"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2006,7 +2007,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: セレビイのように『コロシアム』の予約特典ディスクでしか手に入らないポケモンもいますので、その意味で「ほぼ」ということになりますね。
-    translation: "也有像时拉比那样只能在《圆形竞技场》的预约特典光盘里获得的宝可梦，从这个意义上说，就是“几乎”了。"
+    translation: "也有像时拉比那样只能在《圆形竞技场》的预约特典光盘里获得的宝可梦，从这个意义上说，才说是“差不多”呢。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2016,7 +2017,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: フォロー、ありがとうございます(笑)。
-    translation: 谢谢补充（笑）。
+    translation: "多谢帮着打圆场（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2076,7 +2077,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 1996年当時のRPGという感じはありますよね。いまみたいに何でもかんでも親切というのではなく…。
-    translation: 确实有1996年当时RPG的感觉。不像现在这样什么都照顾得无微不至……
+    translation: "确实很有1996年当时RPG的感觉呢。不像现在这样事事都照顾得那么贴心……"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2086,7 +2087,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: そうそう。それに、『ポケモン』をずっとシリーズでつくり続けてきているので、「モノクロじゃねえか」って(笑)。
-    translation: 对对。而且因为《宝可梦》一直以系列形式做下来，就会觉得“这不是黑白的吗”（笑）。
+    translation: "对对。而且因为我们一直把《宝可梦》作为一个系列持续做到现在，回头一看就会觉得“这不是黑白的嘛”（笑）。"
   - speaker: 全体
     type: paragraph
     kind: text
@@ -2106,7 +2107,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "『Fレッド・Lグリーン』を作る前に『赤・緑』をスタッフ一同にプレイしてもらって、確認し合ったんですよ。そうしたら「モノクロじゃねーか!」とか「画面狭ッ!」とか(笑)。みんなそういう感じでしたね。"
-    translation: 在做《火红·叶绿》之前，我们让全体工作人员玩了一遍《红·绿》，互相确认。结果大家就说“这不是黑白的吗！”、“画面好窄！”之类的（笑）。大家都是这种感觉。
+    translation: "在做《火红·叶绿》之前，我们让全体工作人员玩了一遍《红·绿》，互相确认了一番。结果大家就说“这不是黑白的吗！”“画面好窄！”之类的（笑）。大家都是这种反应。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2126,7 +2127,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: いやあ、プログラムのヘボさを感じたりはしますね(笑)。
-    translation: 哎呀，会感觉到程序做得挺笨拙的（笑）。
+    translation: "哎呀，确实会觉得当时的程序写得挺蹩脚的（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2136,7 +2137,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: 走るところとかね(笑)。
-    translation: 比如走路的部分之类的（笑）。
+    translation: "比如跑起来的部分之类的（笑）。"
   - speaker: 渡边哲也
     type: paragraph
     kind: text
@@ -2196,7 +2197,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ただ、昔はプログラムするのに、アセンブラ言語で書いていたのが、『ルビー・サファイア』からC言語に変わったっていうのはあります。でも、作っている人間は同じなんで、だから考えることも一緒だし、そんなに劇的に進歩したというのはないですね。むしろハードのスペックが高くなったことで、いいアルゴリズム(プログラムの手続き)が浮かばなかった部分をフォローしてくれるところはありますけど。だから、そんなに変わってないです(笑)。
-    translation: 不过，以前写程序用的是汇编语言，从《红宝石·蓝宝石》开始改成了C语言。但做的人还是同一批，所以思考的东西也一样，并没有那么戏剧性的进步。倒不如说，硬件规格提高之后，会弥补那些想不出好算法（程序步骤）的部分。所以，并没有那么大变化（笑）。
+    translation: "不过，以前写程序用的是汇编语言，从《红宝石·蓝宝石》开始改成了C语言，这一点倒是变了。但开发的人还是同一批，所以思考方式也没变，并没有什么突飞猛进的进步。倒不如说，是硬件性能提高之后，帮我们弥补了那些想不出好算法（程序处理步骤）的地方。所以其实并没有太大变化（笑）。"
   - speaker: note
     type: paragraph
     kind: text
@@ -2216,7 +2217,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケットモンスターファイアレッド/リーフグリーン 開発者インタビュー
-    translation: 宝可梦 火红/叶绿 开发者访谈
+    translation: "宝可梦 火红·叶绿 开发者访谈"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2236,7 +2237,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: そうですね…。やっぱり「いまの自分だったらこうはしてなかったなあ」というのが結構あったりしますね。たとえば、続編がどんどん出ることによってポケモンの深みなんかが追加されてきてるわけですけど、いま『赤・緑』をつくるとしたら、「このポケモンはここには出ないよなぁ」というのはありますね。
-    translation: "有不少地方会让我想：“换作现在的我，就不会这样做了。”随着续作不断推出，宝可梦的设定和内涵也越来越丰富。所以现在重新做《红·绿》，就会有“这种宝可梦应该不会出现在这里吧”的想法。"
+    translation: "是啊……确实有不少地方会让我想：“换作现在的我，就不会这么做了吧。”比如说，随着续作不断推出，宝可梦自身的设定和内涵也越来越丰富，所以如果现在重新做《红·绿》，就会觉得“这只宝可梦应该不会出现在这里吧”。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2256,7 +2257,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: いや、今回はできるだけ変えないようにしました。『赤・緑』のリメイクみたいなところもありますので、昔プレイしていたユーザーが、「ここにあのポケモンが出たよね」っていうことを覚えていて、それを追う楽しみもあると思うんです。そこを変えてしまうと、昔のユーザーを裏切っちゃうことにもなるんですよね。
-    translation: "不过，这次我们还是尽量不改。毕竟它也承接了《红·绿》，老玩家会记得“这里能遇到那只宝可梦”，重温这些记忆也是乐趣。如果改了，就可能让老玩家失望。"
+    translation: "没有，这次我们尽量没做改动。毕竟本作也有《红·绿》重制版的一面，以前玩过的老玩家还记得“这里曾出现过那只宝可梦”，循着记忆去寻找也是一种乐趣。如果把那里改了，就会辜负老玩家的期待了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2266,7 +2267,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: でもピカチュウなんか、出にくかったりしませんか？ 編集部でもトキワの森でつかまえられない者もいて、「このカートリッジにはピカチュウがいないんじゃないか」って言ってるくらいなんです（笑）。
-    translation: 但是皮卡丘之类的，不是很难出现吗？编辑部里也有人没能在常青森林抓到，甚至说「这盘卡带里是不是根本没有皮卡丘」（笑）。
+    translation: "但是像皮卡丘之类的，不是很难遇到吗？编辑部里也有人没能在常青森林抓到，甚至都在说“这盘卡带里是不是根本没有皮卡丘”（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2296,7 +2297,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: CMで、野生のピカチュウに出会うシーンを使いたいと思って、何度もやったんですけど、出ないんですよね〜（笑）。ずっと録画テープを回しながらプレイしたんですけど、ずいぶん使っちゃいましたねえ。
-    translation: "我们想在广告里用遇到野生皮卡丘的场景，试了好多次，但就是不出来呢～（笑）。一直开着录像带在玩，结果用了相当多带子。"
+    translation: "我们想在广告里用遇到野生皮卡丘的场景，试了好多次，可它就是不出来呢～（笑）。一直开着录像机录着玩，结果用掉了相当多录像带呢。"
   - speaker: 西野弘二
     type: paragraph
     kind: text
@@ -2346,7 +2347,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 進化系のポケモンは出現率を低くする傾向はありますね。やっぱりつかまえたなら、大事に育ててほしいですからね。
-    translation: 进化形态的宝可梦有出现率调低的倾向。毕竟如果抓到了，还是希望玩家好好培养。
+    translation: "进化后的宝可梦，我们往往会把它们的出现率调低一些。毕竟既然抓到了，还是希望大家能把它们好好培养起来嘛。"
   - type: heading
     kind: text
     region_type: heading
@@ -2366,7 +2367,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 今回のリメイク版をつくるにあたって、あえて変えなかった点は、どんなところがありますか？
-    translation: 在制作这次的复刻版时，有哪些地方是特意没有改动的？
+    translation: "在制作这次的重制版时，有哪些地方是特意没有改动的？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2376,7 +2377,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: シナリオですね。メッセージに関しては、『ルビー・サファイア』のときから画面の下に表示される文字数が多くなってるんですけど、今回は文字を大きくして、『赤・緑』のときのメッセージをそのまま使うようにしたんです。やっぱり田尻が書いた文章が好きなんで、そのまま残したいと思ったんですね。そこで何か新しいことをやるんだったら、田尻の文章に「足す」ことはあっても、「引く」ことはするなとメンバーには言ってたんです。
-    translation: 是剧本。关于讯息文本，从《红宝石·蓝宝石》的时候起，画面下方能显示的字数就变多了，但这次我们把字放大，直接沿用《红·绿》时的讯息。毕竟我喜欢田尻写的文字，就想原样保留下来。所以我对成员们说，如果要做什么新东西，对田尻的文字可以「加」，但绝不能「减」。
+    translation: "是剧本。关于信息文本，从《红宝石·蓝宝石》开始，画面下方能显示的字数就变多了，但这次我们把字放大，直接沿用了《红·绿》时的文本。毕竟我喜欢田尻写的文字，就想原样保留下来。所以我对团队成员说，如果要做什么新东西，对田尻的文字可以“加”，但绝不能“减”。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2386,7 +2387,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: （しみじみと）それはとてもいい話ですね〜。
-    translation: （感慨地）这真是非常好的话啊。
+    translation: "（感慨地）这真是个很棒的故事啊～。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2436,7 +2437,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: あるわけないじゃないですか、そんなこと！（笑）。
-    translation: 怎么可能有那种事！（笑）。
+    translation: "怎么可能有那种事！（笑）"
   - speaker: 全体
     type: paragraph
     kind: text
@@ -2456,7 +2457,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ↑こちらは本物のゲームフリークの本社。同じビルのなかに大手の学習塾があって、窓には「がんばれ！受験生」の貼り紙も
-    translation: ↑这边是真正的GAME FREAK总公司。同一栋楼里还有一家大型补习班，窗户上还贴着「加油！考生」的贴纸
+    translation: "↑这边是真正的GAME FREAK总部。同一栋楼里还有一家大型补习班，窗户上还贴着“加油！考生”的标语。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2476,7 +2477,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 天井にはシャンデリアが飾ってあったりとかね（笑）。
-    translation: 天花板上还装饰着吊灯之类的（笑）。
+    translation: "天花板上还挂着水晶吊灯之类的（笑）。"
   - speaker: 西野弘二
     type: paragraph
     kind: text
@@ -2486,7 +2487,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ビルが丸ごとゲームフリークになってたりして（笑）。
-    translation: 整栋大楼都变成GAME FREAK了（笑）。
+    translation: "说不定整栋大楼都变成GAME FREAK的了（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2496,7 +2497,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: それって、すごいヤな感じだなあ（笑）。
-    translation: 那样的话，感觉相当糟糕啊（笑）。
+    translation: "那听起来也太让人反感了吧（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2506,7 +2507,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "でも、全世界でシリーズを1億本以上も売ったんだから、それくらいのことはやってもいいんじゃないですか!?（笑）。あと、『ルビー・サファイア』の頃もそうでしたけど、タイプの相性に変更がありませんよね。バランス調整のために相性を変更しようとは考えなかったんですか？"
-    translation: "系列在全球都卖出一亿多份了，这点排场也不为过吧（笑）。另外，和《红宝石·蓝宝石》时一样，属性之间的克制关系没有变化。为了调整平衡，你们没有考虑过修改这部分吗？"
+    translation: "不过，系列在全球都卖出一亿多份了，搞点这种排场也不为过吧！？（笑）另外，和《红宝石·蓝宝石》时一样，属性克制关系还是没有变化。为了调整平衡，各位没有考虑过修改属性相克吗？"
   - speaker: 西野弘二
     type: paragraph
     kind: text
@@ -2586,7 +2587,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: やっぱりゲームのベースが『ルビー・サファイア』になっていて、その上に『赤・緑』の要素を持ってくるというのがすごい難儀だったんです。そこで、スタッフ全員に共通の認識をもってもらうのが、すごく難しかったんです。「これは残してね」とか、「これは『赤・緑』から持ってきてね」とか、「これはなくしてね」という作業を延々とやってましたね。それは非常に大変だったんですけど、個々のリーダーがまとめてくれて、ずいぶん助かった面はあります。グラフィックひとつにしても、『ルビー・サファイア』が出たことによって、そっちのほうに引っ張られてしまうんです。でも一方では「『赤・緑』ではこうだったじゃないですか」って声もあって、どこに着地点を置くのかというところが難しいソフトではありましたね。
-    translation: 果然游戏的基础是《红宝石·蓝宝石》，在此基础上把《红·绿》的要素带进来，这是非常困难的。因此，让全体工作人员拥有共同的认识，非常困难。我们一直在做「这个要保留」啦、「这个要从《红·绿》带过来」啦、「这个要去掉」啦之类的工作。那虽然非常辛苦，但各个负责人把大家统合起来，帮了很大的忙。就拿图像来说，因为《红宝石·蓝宝石》已经出了，也会被那边牵着走。但另一方面也有「《红·绿》里不是这样的吗」这样的声音，该把落脚点放在哪里，这确实是一款很难做的软件呢。
+    translation: "毕竟这款游戏的底层基础是《红宝石·蓝宝石》，要在这之上把《红·绿》的要素融进来，实在非常棘手。正因如此，让全体工作人员达成共识也格外困难。我一直没完没了地重复着“这个要保留哦”“这个要从《红·绿》搬过来哦”“这个要去掉哦”之类的工作。虽然非常辛苦，但各个小组的负责人帮我把团队统合了起来，省了不少心。单拿美术来说，因为《红宝石·蓝宝石》已经推出在前，大家很容易被那边的风格牵着走；但另一方面又会有“《红·绿》里不是这样的吗”的声音。究竟要把平衡点落在哪里，这确实是一款很难拿捏的游戏呢。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2596,7 +2597,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: グラフィック担当の海野さんが意識していたことは？
-    translation: 负责图形的海野先生在意的是什么呢？
+    translation: "负责美术的海野先生，在制作时最注重的是什么呢？"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -2616,7 +2617,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: グラフィックでは新しい要素も入ってますよね。
-    translation: 图形方面也加入了新的要素吧。
+    translation: "美术方面也加入了新的要素吧。"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -2626,7 +2627,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: そうですね。今回はカットインの絵がうまくいったんではないかなあと思っています。トキワの森に入ったときに出るような絵ですね。
-    translation: "我觉得这次的场景插图做得不错，就是进入常青森林时会显示的那种画面。"
+    translation: "是的。我觉得这次的场景插图效果挺不错的，就是进入常青森林时会显示的那种画面。"
   - speaker: "広報"
     type: paragraph
     kind: text
@@ -2726,7 +2727,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 今回のCMって、今までのシリーズとは違う感じがしますよね。カッコいい目に作ってあるなぁと。
-    translation: 这次的广告，感觉和以往系列不太一样。做得挺帅的。
+    translation: "这次的广告，感觉和以往系列不太一样，拍得偏帅气风格呢。"
   - speaker: 広報
     type: paragraph
     kind: text
@@ -2766,7 +2767,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 海外版でもできたのが大きいですね。アメリカだと、いろんな点字協会があったり、ヨーロッパでも国によって点字が変わってくるんです。ですから、ローカライズ(海外版への翻訳)の作業がすごく大変だったと思うんですけど、『ルビー・サファイア』ではとても協力していただいたんです。それで、点字が海外版でもできるのであれば、今回も入れておきたいなと思ったんですね。ただ、もともとは紙(チラシ)を入れないくらいの、ささやかな感じで入れていたんですけど…。
-    translation: 海外版也能做出来，这一点很重要。在美国有各种盲文协会，在欧洲盲文也因国家而异。所以本地化（翻译成海外版）的工作应该非常辛苦，但《红宝石·蓝宝石》时得到了很大协助。既然海外版也能做盲文，这次我就想也加进去。不过原本是打算做得低调些，连纸（传单）都不放的……
+    translation: "海外版也能做出来，这一点很重要。在美国有各种盲文协会，在欧洲盲文也因国家而异。所以本地化（翻译成海外版）的工作应该非常辛苦，但《红宝石·蓝宝石》时得到了很大协助。既然海外版也能做盲文，这次我就想也加进去。不过原本是打算做得低调些，连说明纸（附页）都不放的……"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2776,7 +2777,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 紙というのは、点字の説明が書いてあるチラシのことですね。
-    translation: 所谓纸，就是写着盲文说明的传单吧。
+    translation: "您说的“纸”，是指写着盲文说明的那张附页吧。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2786,7 +2787,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ええ。でも「紙は入れたい」という「神」の声がありまして(笑)。
-    translation: 是的。不过有“神”的声音说“想放纸”（笑）。
+    translation: "是的。不过有“神”的声音说“还是想把纸放进去”（注：日语中“纸”与“神”同音）（笑）。"
   - speaker: 全体
     type: paragraph
     kind: text
@@ -2836,7 +2837,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↑GBアドバンス版『ポケモン』のなかには必ず入っている「点字」のチラシ。薄いので手帳などに挟んでいつも持ち歩くといいかも
-    translation: ↑GBA版《宝可梦》中必定附带的“盲文”传单。因为很薄，夹在手帐之类里随身携带或许不错
+    translation: "↑GBA版《宝可梦》包装盒里必定附带的“盲文”说明页。因为很薄，夹在手帐之类本子里随身带着或许不错。"
     comment: GBA版《宝可梦》指GBA平台上的宝可梦系列游戏，如红宝石·蓝宝石、火红·叶绿等。
   - speaker: ──
     type: paragraph
@@ -2847,7 +2848,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ところで2004年は、どういう『ポケモン』の展開を考えていますか?
-    translation: 话说回来，2004年您考虑展开怎样的《宝可梦》呢？
+    translation: "话说回来，2004年您对《宝可梦》有着怎样的发展规划呢？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2857,7 +2858,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: そうですね…。「ルビー・サファイア」や「ポケモンコロシアム」とつなげられるし、とにかくずかんを完成してもらいたいなぁと。
-    translation: 这个嘛……可以和《红宝石·蓝宝石》以及《宝可梦圆形竞技场》联动，总之希望玩家能完成图鉴吧。
+    translation: "这个嘛……可以和《红宝石·蓝宝石》以及《宝可梦 圆形竞技场》联动，总之希望玩家能完成图鉴吧。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2917,7 +2918,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: そうですね。『ルビー・サファイア』と『Fレッド・Lグリーン』でひとくぎりしたようなところもあって。だから、もうひとつ別の『ポケモン』があってもいいんじゃないかと…なーんて言ってたりして(笑)。
-    translation: 是的。《红宝石·蓝宝石》和《火红·叶绿》算是告一段落。所以，再有一个别的《宝可梦》也不错吧……我有时会这么说（笑）。
+    translation: "是的。《红宝石·蓝宝石》和《火红·叶绿》算是告一段落。所以，再有一款截然不同的《宝可梦》也挺不错的吧……我有时会这么说呢（笑）。"
   - speaker: 全体
     type: paragraph
     kind: text
@@ -2937,7 +2938,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: そのへんはちょっと、でっかい気持ちで上を目指してみたいですね。
-    translation: 那方面我想稍微以宏大的心态去追求更高的目标。
+    translation: "这方面，我想怀着远大一点的志向，试着向更高的高度迈进呢。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2947,7 +2948,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 異質な商品、ニンテンドー・ディーエスとは関係はないんですよね?
-    translation: "与那款“与众不同的新产品”，任天堂DS，没有关系吗？"
+    translation: "那和被称为“与众不同的产品”的任天堂DS，应该没有关系吧？"
     comment: 任天堂DS是任天堂2004年发售的掌机。
   - speaker: 增田顺一
     type: paragraph
@@ -2958,7 +2959,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: あれでも何かできるといいんですけどねぇ。
-    translation: 不过，要是那样也能做点什么就好了。
+    translation: "要是在那台机器上也能做点什么就好了呢。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2998,7 +2999,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: そうですね。自分の進む道としてはそっちかなぁと思っていますが…これ以上は秘密です。
-    translation: 是啊。作为自己前进的道路，我觉得应该是那边吧……再往下就是秘密了。
+    translation: "是啊。就我自己要走的方向来说，我觉得应该会朝那边走吧……再往下就是秘密了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3078,7 +3079,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 僕は休みのしょっぱなから、足の手術をしなきゃならなくて。休暇はたぶん寝たきりじゃないかと思います。
-    translation: 我从假期一开始就得做脚部手术。假期大概只能卧床不起了。
+    translation: "我从假期一开始就得做脚部手术，假期大概只能在床上躺着度过了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3138,7 +3139,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 買ったら、お母さんにもやらせてあげてください。おばあちゃんも含めて一緒に遊んでください。
-    translation: 买了之后，请也让妈妈玩一玩。包括奶奶在内，一起玩吧。
+    translation: "买回家后，请也让妈妈玩一玩。连同奶奶一起大家来玩吧。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3158,7 +3159,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: それにお父さん、お母さん、子どもの3人で、携帯電話をやらずに『ポケモン』のワイヤレスアダプタで遊んでほしいですね。
-    translation: 还有，希望爸爸、妈妈和孩子三个人，不要玩手机，而是用《宝可梦》的无线适配器来玩。
+    translation: "还有，希望爸爸、妈妈和孩子一家三口，都放下手机，一起用《宝可梦》的无线适配器来玩吧。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3178,7 +3179,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: シリーズのなかでも、ナンバーワンと言えるくらい、プレイがしやすくなったと思います。それで、今回のポケモンずかんなんですけど、テーマを「ローテク」にして、思い切って作り替えたんですよ。これまでは、シリーズを重ねていくごとに、どんどん電子手帳的になっていく傾向にあったんですけど、今回はリメイクということで紙の感覚に戻すというか、百科事典ぽいものをテーマに作りかえてみたんですね。そこでユーザーのみなさんに、どんな反響があるのか聞いてみたいですね。
-    translation: 在系列当中，我觉得这次可以说是最容易游玩的一作。然后，这次的宝可梦图鉴，我们把主题定为“低科技”，果断重新制作了。以往随着系列不断累积，图鉴越来越有电子记事本化的倾向，但这次因为是重制，所以可以说是回归纸质的触感，以类似百科全书的感觉为主题重新制作了。因此，我想听听用户们会有什么样的反响。
+    translation: "在系列当中，我觉得这次可以说是最容易上手游玩的一作了。另外，关于这次的宝可梦图鉴，我们把主题定为“低科技”，果断进行了重做。以往随着系列不断推出，图鉴越来越倾向于电子记事本的风格，但这次既然是重制，就想回归纸质的质感，以类似百科全书的感觉为主题重新制作了一番。我很想听听玩家们对此会有什么反响。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3188,7 +3189,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: "ご意見のある方は、ゲームフリークかニンドリ編集部にぜひお便りを!(笑)。カビゴンこと西野さんは?"
-    translation: 有意见的人，请务必写信给GAME FREAK或Nintendo DREAM编辑部！（笑）。卡比兽西野先生呢？
+    translation: "有意见的读者，请务必写信给GAME FREAK或Nintendo DREAM编辑部！（笑）号称“卡比兽”的西野先生呢？"
   - speaker: 西野弘二
     type: paragraph
     kind: text
@@ -3198,7 +3199,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ゆっくりのんびり遊んでもらいたいです。早解きせずに、メッセージひとつひとつちゃんと読んでプレイしてください。まわりの感想を聞いてみると「あっというまに解いちゃった」とか聞くとちょっと…。
-    translation: "希望大家悠闲地慢慢玩。别急着通关，请认真读读每一段文字。我听到身边有人说“一下子就通关了”，还是会有点……"
+    translation: "希望大家能悠闲地慢慢玩。别急着速通，请认真读完每一段对话文本来游玩。听到身边有人说“一转眼就通关了”，我还是会有点……"
   - speaker: 渡边哲也
     type: paragraph
     kind: text
@@ -3268,7 +3269,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケットモンスターファイアレッド/リーフグリーン 開発者インタビュー
-    translation: 宝可梦 火红／叶绿 开发者访谈
+    translation: "宝可梦 火红·叶绿 开发者访谈"
   - speaker: note
     type: paragraph
     kind: text
@@ -3288,7 +3289,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: まだまだ みなさんに話を聞いてみました
-    translation: 我们还向大家打听了不少事情
+    translation: "我们还接着向各位打听了不少事"
   - type: heading
     kind: text
     region_type: heading
@@ -3308,7 +3309,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 趣味も忘れるぐらい忙しくて（笑）。もともとは、曲を作るのが趣味なんですけど、最近は全然作ってないですね。映画を観るかというと…そんなに観なくなってきてるんで。
-    translation: 忙得连兴趣爱好都忘了（笑）。本来我的爱好是作曲，但最近完全没写。要说看不看电影……也越来越不怎么看了。
+    translation: "忙得连兴趣爱好都忘了（笑）。本来我的爱好是作曲，但最近完全没写。要说看电影吧……最近也越来越少看了。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3368,7 +3369,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: いろいろやりますけど、基本的に僕はダメ人間なんで。ギャンブルやら何やら、自分の好きなことをするのがいちばん楽しいんです。
-    translation: 虽然也会做各种事，但我基本上是个没用的人。赌博也好别的也好，做自己喜欢的事最开心。
+    translation: "虽然也做各种事情，但我基本上是个废柴。赌博也好别的也好，做自己喜欢的事才最开心。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3388,7 +3389,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: （少し照れながら小声で）そうですね…小物収集とか…。
-    translation: （有点害羞地小声说）这个嘛……收集小物件之类的……。
+    translation: "（有点害羞地小声说）这个嘛……收集小物件之类的……"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3428,7 +3429,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ええ。あればとりあえず手当たり次第に。
-    translation: 嗯。只要有就顺手先收着。
+    translation: "嗯。只要遇到，就先见一个收一个。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3468,7 +3469,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 何が出てくるかっていう、ドキドキ感がいいわけですね。
-    translation: 就是那种不知道会出什么的心跳感很好吧。
+    translation: "就是那种不知道会扭出什么来的心跳加速感很迷人吧。"
   - speaker: 西野弘二
     type: paragraph
     kind: text
@@ -3529,7 +3530,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: わりといろいろと趣味を持っています。スノーボードをやったり、あんまり言いたくない趣味としては…、家でアイドルビデオの編集とか…。
-    translation: 我爱好挺多的。会玩单板滑雪，还有不太想说的爱好……在家剪辑偶像明星的录像之类的……
+    translation: "我的爱好还挺多的。像是玩单板滑雪，至于不太想说出口的爱好嘛……就是在家里剪辑偶像录像之类的……"
   - speaker: 全体
     type: paragraph
     kind: text
@@ -3600,7 +3601,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: やっぱな。
-    translation: 果然。
+    translation: "我就知道。"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -3651,7 +3652,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 関心があることは？
-    translation: 关心的事情是什么？
+    translation: "关注的事情是什么？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -3661,7 +3662,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ユビキタス、ですね。
-    translation: "泛在网络，也就是Ubiquitous。"
+    translation: "是“泛在网络”（Ubiquitous）呢。"
     comment: 泛在（ubiquitous）指网络无处不在、随时可接入的环境。
   - speaker: 渡边哲也
     type: paragraph
@@ -3672,7 +3673,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: なんじゃそりゃ？
-    translation: 那是什么？
+    translation: "那是什么玩意儿？"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3713,7 +3714,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: というか、「ユビキタス」っていう言葉そのものがヘンじゃないですか。「覚えらんねえ！」くらいの勢いがあって。人によっては全然知らない言葉なんですけど、ちょっといいんじゃないかと思っています。その意味で、けっこう関心がありますね。
-    translation: "不过，“ユビキタス”（Ubiquitous）这个词本身也挺奇怪的吧，让人忍不住说“这怎么记得住啊！”有些人可能完全没听过它，但我觉得它挺有意思，所以也很关注。"
+    translation: "倒不如说，“Ubiquitous”（泛在）这个词本身就挺怪的吧，怪到让人忍不住吐槽“这谁记得住啊！”。对有些人来说这可能完全是个陌生的词，但我反而觉得挺不错的。从这个意义上讲，我相当关注它呢。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3753,7 +3754,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: フツーに競馬とか。年から年中、休みがあれば競馬場に出かけてます。ウチの会社ってけっこう競馬好きが多いんですよ。僕とあと、昔からいる森本（森本茂樹＝バトルディレクター）が伝道師になっていて、ゲームフリークのメンバーに競馬の良さを伝えてきたんです（笑）。
-    translation: 普通地喜欢赛马之类的。一年到头，只要有休息日就去赛马场。我们公司喜欢赛马的人相当多。我和另外一位老员工森本（森本茂树＝战斗总监）成了传道者，一直向GAME FREAK的成员传播赛马的乐趣（笑）。
+    translation: "就是挺普通的赛马之类的。一年到头，只要有休息日就去赛马场。我们公司喜欢赛马的人相当多。我和另一位老员工森本（森本茂树＝战斗总监）成了“传道士”，一直向GAME FREAK的成员传播赛马的魅力（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3773,7 +3774,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: そんなに儲かった覚えはないですね。かなり昔の有馬記念のときに…。でも、僕らが伝道した人間のなかに超穴党がいまして、彼らが目もくらむような金額を当てたりするので、伝道師としては影がちょっと薄くなっていますね（笑）。
-    translation: "倒不记得自己赢过那么多，很久以前的有马纪念赛上也许有过……不过，被我们带进门的人里，有些特别喜欢押超级冷门的马，有时能赢到让人眼花缭乱的金额。相比之下，我们这两个“传教士”反倒没什么存在感了（笑）。"
+    translation: "倒不记得自己赚过那么多，也就很久以前的有马纪念赛时……不过，被我们带进门的人里有些特别爱买冷门的家伙，他们偶尔能中到让人眼花缭乱的金额，结果我们这些“传道士”反倒显得没什么存在感了（笑）。"
     comment: 有马纪念是日本中央竞马会举办的年度大赛。
   - speaker: ──
     type: paragraph
@@ -3784,7 +3785,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ゲームフリークから競馬ゲームを出そうっていう企画はないんですか？（笑）。たとえば『ポケモンダービー』とか。
-    translation: GAME FREAK没有推出赛马游戏的计划吗？（笑）。比如《宝可梦赛马》之类的。
+    translation: "GAME FREAK没有推出赛马游戏的企划吗？（笑）比如《宝可梦赛马》之类的。"
   - speaker: 渡边哲也
     type: paragraph
     kind: text
@@ -3824,7 +3825,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ガシャポンをやりながらマーケティングを実践しているわけですね！
-    translation: 也就是说，你一边玩扭蛋一边实践营销啊！
+    translation: "也就是说，您是一边玩扭蛋一边实践市场营销啊！"
   - speaker: 西野弘二
     type: paragraph
     kind: text
@@ -3854,7 +3855,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: （しらじらしく）仕事熱心やな〜。熱心すぎるよ（笑）。
-    translation: "（故作认真）真是热爱工作啊，太敬业了（笑）。"
+    translation: "（故作认真）真是热爱工作啊～太敬业了（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3894,7 +3895,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: たまに透明で色がついてないレアなフィギュアが出てきたりしますけど、「こんなのいらないから色つきのをくれ！」って言いたくなりますよね（笑）。「ブロンズバージョンとかいらんっつの！」って感じで（笑）。
-    translation: 偶尔会冒出透明无色的稀有手办，但会让人想说「这种我才不要，给我上色的那种！」（笑）。就是「青铜版什么的我才不要呢！」那种感觉（笑）。
+    translation: "偶尔会冒出透明无色的稀有手办，真让人想喊“这种我才不要，给我上色的那种！”（笑）。就是“青铜版什么的我才不要呢！”那种感觉（笑）。"
   - speaker: 西野弘二
     type: paragraph
     kind: text
@@ -3904,7 +3905,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 数が少なければ価値があると言われるんで、世の中がちょっとおかしいなと思うところもありますよね。僕は欲しい物をできるだけ適正価格で買うように心がけていますけど（笑）。
-    translation: 人们说数量少就有价值，所以世上有些地方让人觉得有点奇怪。我倒是尽量以合适的价格买自己想要的东西（笑）。
+    translation: "就因为数量少就被吹捧说有价值，有时候真觉得这世道有点怪。所以我一直尽量提醒自己，想要的东西一定要按合理的价格来买（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3924,7 +3925,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 目に入る物はみんな興味が湧きます。流行り物に弱いっていうのもありますね。
-    translation: 映入眼帘的东西都会让我产生兴趣。也有对流行事物没有抵抗力的一面呢。
+    translation: "只要看到的东西，我都会产生兴趣。而且我对流行的事物也没什么抵抗力呢。"
   - speaker: 渡边哲也
     type: paragraph
     kind: text
@@ -3954,7 +3955,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 最近はダーツを始めてるんです。とりあえず新しいことには何でも飛び込んでみるようにしていて…。「おいしいとこ取りしてる」って言われればそれまでなんですけど（笑）。
-    translation: "最近开始玩飞镖了。我会尽量去尝试各种新鲜事……要说我只是挑每件事最有趣的部分来玩，那也没错（笑）。"
+    translation: "最近开始玩飞镖了。只要是新鲜事物，我都会先一头扎进去试试看……要是被人说成“只挑甜头尝”，那我也无话可说就是了（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -3964,7 +3965,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 最近のダーツは針を使ってないから安全なんですよね。
-    translation: 最近的飞镖不用针，所以很安全呢。
+    translation: "最近的飞镖不用金属针，所以很安全呢。"
   - speaker: 海野隆雄
     type: paragraph
     kind: text
@@ -3984,7 +3985,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: コンサートねぇ…。最近「そっち」に偏ってみえるのは気のせい？
-    translation: 演唱会啊……最近看起来偏向“那边”，是错觉吗？
+    translation: "演唱会啊……最近看起来你好像越来越偏向“那一边”了，是我的错觉吗？"
   - speaker: 全体
     type: paragraph
     kind: text
