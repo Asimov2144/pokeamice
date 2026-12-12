@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2017年宝可梦生日惊喜
+title: 【日记】2017年宝可梦中心生日惊喜
 date: '2017-01-14'
 permalink: /gamefreak-director/lineblog-9255050/
 categories:
@@ -14,16 +14,16 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9255050
-gf_entry_title: 【日记】2017年宝可梦生日惊喜
+gf_entry_title: 【日记】2017年宝可梦中心生日惊喜
 gf_original_title: 誕生日
 gf_archive: 2017-01
 gf_categories: []
 gf_source_tags: []
-gf_translation_title: 【日记】2017年宝可梦生日惊喜
+gf_translation_title: 【日记】2017年宝可梦中心生日惊喜
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田分享《太阳／月亮》中的生日庆祝彩蛋，回顾它从宝可梦中心获得灵感的开发经过。
-description: 增田分享《太阳／月亮》中的生日庆祝彩蛋，回顾它从宝可梦中心获得灵感的开发经过。
+translation_status: proofread
+summary: 增田顺一感谢大家送来的生日祝福，回顾开发《宝可梦 X·Y》时受现实宝可梦中心启发、在游戏内宝可梦中心加入生日庆祝彩蛋的经过，并展示《宝可梦 太阳·月亮》中的庆生演出。
+description: 增田顺一感谢大家送来的生日祝福，回顾开发《宝可梦 X·Y》时受现实宝可梦中心启发、在游戏内宝可梦中心加入生日庆祝彩蛋的经过，并展示《宝可梦 太阳·月亮》中的庆生演出。
 search: true
 source:
   title: 増田順一 公式ブログ · 誕生日
@@ -34,74 +34,76 @@ entities:
   people:
   - 增田顺一
   works:
+  - 宝可梦 X·Y
   - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center">1月12日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是增田的生日啦！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">收到了好多祝福留言和插画</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是增田的生日！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">收到了好多祝福留言和插画，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">谢谢大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这一天过得特别幸福！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">度过了无比幸福的一天！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">然后！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">说到生日</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">说到生日，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">当然就是宝可梦中心！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在日本各地的宝可梦商店宝可梦中心，生日月份可以领取宝可梦，还会为你庆祝！！<br>
+<div class="gf-lineblog-line gf-lineblog-line--center">在日本各地的宝可梦官方商店——宝可梦中心，生日月份不仅可以领取宝可梦，店员还会为你庆生！！<br>
 <br>
-开发《XY》时，我看到大家在宝可梦中心接受庆祝，突然灵光一闪！<br>
+开发《宝可梦 X·Y》时，我看到大家在宝可梦中心接受庆生祝福，突然灵光一闪！<br>
 <br>
-啊！不是给游戏机设置过生日吗！<br>
+啊！游戏机里不是都设置过生日嘛！<br>
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">游戏里也能庆祝大家的诞生！<br>
+<div class="gf-lineblog-line gf-lineblog-line--center">在游戏里也能庆祝大家的诞生！<br>
 <br>
 <br>
-就这样诞生的就是</div>
+就这样诞生的，就是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这个！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255050/001-a4ccb37a03.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255050/001-a4ccb37a03.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8812.JPG" loading="lazy" width="576" height="428"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我自己也体验了一下（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总是为宝可梦恢复体力的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">生日当天去的话，就会得到庆祝！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">平时一直帮宝可梦恢复体力的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在生日当天前去的话，就能收到生日祝福！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最开始构思的时候</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我想象的只是配上音乐和留言之类的简单内容</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不过</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">GAME FREAK 的工作人员</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">拿出了十足的干劲</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把它做得相当华丽又可爱哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最初构思的时候，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我原本只设想了配上音乐和祝福语之类</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">比较简单的形式，结果</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Game Freak的开发人员</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">干劲十足地认真制作，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把它做得既华丽又可爱呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255050/002-888db720b6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255050/002-888db720b6.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8813.JPG" loading="lazy" width="576" height="455"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《太阳／月亮》是这样的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》里是这样的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日本这边</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">播放的是“生日快乐”的音乐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但有些国家播放的是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">日本版</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">播放的是《生日快乐》的音乐，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而在部分国家，播放的是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心的八音盒版本</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">过生日的人</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我希望你们能亲眼看到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以在游戏里的宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">生日当天一定要</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去看看哦——！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">过生日的朋友，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我希望大家都能亲眼体验一番，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所以生日当天一定要</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">去游戏里的宝可梦中心</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看看哦！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当然</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">生日月份去现实中的宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也别忘了哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">当然，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也别忘了在生日月份去现实中的宝可梦中心</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">逛一逛哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

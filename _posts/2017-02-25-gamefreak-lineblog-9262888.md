@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2017《日月》原声带庆功宴
+title: 【活动】2017年《宝可梦 太阳·月亮》原声带庆功宴
 date: '2017-02-25'
 permalink: /gamefreak-director/lineblog-9262888/
 categories:
@@ -22,7 +22,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9262888
-gf_entry_title: 【活动】2017《日月》原声带庆功宴
+gf_entry_title: 【活动】2017年《宝可梦 太阳·月亮》原声带庆功宴
 gf_original_title: サントラ打ち上げ！
 gf_archive: 2017-02
 gf_categories: []
@@ -35,11 +35,11 @@ gf_source_tags:
 - ムーン
 - ポケモンサンムーン
 - スタッフ
-gf_translation_title: 【活动】2017《日月》原声带庆功宴
+gf_translation_title: 【活动】2017年《宝可梦 太阳·月亮》原声带庆功宴
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一记录《太阳·月亮》原声带庆功宴，分享珍贵纪念展板，并推荐音质出色的CD。
-description: 增田顺一记录《太阳·月亮》原声带庆功宴，分享珍贵纪念展板，并推荐音质出色的CD。
+translation_status: proofread
+summary: 增田顺一记录与一之濑刚、足立美奈子、大森滋等人在惠比寿举办《宝可梦 太阳·月亮》原声带庆功宴的经历，展示OVERLAP赠送的纪念展板，并推荐音质优于3DS版本的原声带CD。
+description: 增田顺一记录与一之濑刚、足立美奈子、大森滋等人在惠比寿举办《宝可梦 太阳·月亮》原声带庆功宴的经历，展示OVERLAP赠送的纪念展板，并推荐音质优于3DS版本的原声带CD。
 search: true
 source:
   title: 増田順一 公式ブログ · サントラ打ち上げ！
@@ -49,23 +49,27 @@ source:
 entities:
   people:
   - 增田顺一
+  - 一之濑刚
+  - 足立美奈子
+  - 大森滋
   works:
   - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
+  - OVERLAP
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center">前几天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们举办了宝可梦太阳·月亮原声带的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我们举办了《宝可梦 太阳·月亮》原声带的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">庆功宴！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">地点是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">惠比寿的某家烤肉店！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Overlap社长</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把什么神秘兮兮的东西交给了一之濑君</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9262888/001-9a4cd35638.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9262888/001-9a4cd35638.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9508.JPG" loading="lazy" width="1600" height="1200"></a></figure>我用图标把Overlap社长的脸遮住了！请不要生气呀（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正从OVERLAP社长手中</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接过某种神秘物品的一之濑君</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9262888/001-9a4cd35638.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9262888/001-9a4cd35638.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9508.JPG" loading="lazy" width="1600" height="1200"></a></figure>我用图标把OVERLAP社长的脸挡住了！请别生气呀（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">打开一看……</div>
@@ -74,54 +78,54 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">没想到！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">竟然是一块超棒的纪念板！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟然是一块超棒的纪念展板！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9262888/002-48136aff3c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9262888/002-48136aff3c.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9509.JPG" loading="lazy" width="1594" height="1536"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一之濑君和足立先生</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一之濑君和足立女士</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9262888/003-6422eed46f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9262888/003-6422eed46f.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9510.JPG" loading="lazy" width="1600" height="1473"></a></figure><br>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有大森君</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大森君</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9262888/004-b13cdc675e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9262888/004-b13cdc675e.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9487.JPG" loading="lazy" width="727" height="659"></a></figure>还有增田</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家都笑开了！（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家都露出了笑容！（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这可真是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">收到了这么棒的礼物</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">又收到了一件</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">超棒的礼物！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">之前我还曾以 <a class="gf-lineblog-source-link" href="http://lineblog.me/masudajunichi/archives/9245991.html" target="_blank" rel="noopener">175</a>（蝗虫（笑））</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为题</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">写过博客</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而这张原声带CD</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">音质和3DS不同</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">实在太棒了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">之前我还以 <a class="gf-lineblog-source-link" href="http://lineblog.me/masudajunichi/archives/9245991.html" target="_blank" rel="noopener">175</a>（谐音“蝗虫”，笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为标题</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">写过博客，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这张原声带CD的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">音质和3DS不一样，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">实在太出色了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">玩过《太阳／月亮》的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">游戏游玩时的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">玩过《太阳·月亮》的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">游玩时的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">记忆都会重新浮现出来！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这是一张很推荐的CD</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请务必</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这张CD非常值得推荐，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请大家务必</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">听听看哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9262888/005-38235ceb49.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9262888/005-38235ceb49.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9526.JPG" loading="lazy" width="1024" height="768"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一定要听听呀！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请一定要听听看！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（附录）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我会好好地装饰在公司里！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Overlap的各位</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9262888/006-6a40b595b2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9262888/006-6a40b595b2.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9512.JPG" loading="lazy" width="1600" height="1200"></a></figure>CD就放在两块亚克力板之间！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（附记）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我会好好摆在公司里展示的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">OVERLAP的各位</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常感谢你们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9262888/006-6a40b595b2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9262888/006-6a40b595b2.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9512.JPG" loading="lazy" width="1600" height="1200"></a></figure>CD就夹在两块亚克力板之间！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 

@@ -28,9 +28,9 @@ gf_source_tags:
 - ポケモンGO
 gf_translation_title: 【日记】2017年西雅图星巴克
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录西雅图星巴克首店探访，介绍独特店标与限定周边商品，还分享了在派克市场放模块抓小山猪的趣事。
-description: 记录西雅图星巴克首店探访，介绍独特店标与限定周边商品，还分享了在派克市场放模块抓小山猪的趣事。
+translation_status: proofread
+summary: 增田顺一探访位于西雅图派克市场的星巴克1号店，分享深棕色原创标志、愈发丰富的限定周边与热闹人潮，并在文末附带分享在《Pokémon GO》中于派克市场放置诱饵模块、想多抓些小山猪的趣事。
+description: 增田顺一探访位于西雅图派克市场的星巴克1号店，分享深棕色原创标志、愈发丰富的限定周边与热闹人潮，并在文末附带分享在《Pokémon GO》中于派克市场放置诱饵模块、想多抓些小山猪的趣事。
 search: true
 source:
   title: 増田順一 公式ブログ · スタバ
@@ -40,9 +40,12 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - 星巴克
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">说到西雅图</div>
@@ -52,30 +55,30 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">星巴克的发源地！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">第一家店</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">1号店</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就在派克市场那边！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9268015/001-a4138325e2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9268015/001-a4138325e2.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9703.JPG" loading="lazy" width="1600" height="1200"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这里就是第一家店！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这里就是1号店！</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9268015/002-0253592573.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9268015/002-0253592573.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9699.JPG" loading="lazy" width="1200" height="1600"></a></figure>
-<div class="gf-lineblog-line gf-lineblog-line--center">店标的设计差别相当大！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">标志的设计差别相当大！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不是绿色，而是深棕色的店标！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不是绿色，而是深棕色的标志！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">当然</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还有只有这里才有的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">限定周边商品！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">限定周边！</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9268015/003-781e8d1749.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9268015/003-781e8d1749.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9700.JPG" loading="lazy" width="1600" height="1200"></a></figure><br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9268015/004-8825956b7c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9268015/004-8825956b7c.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9701.JPG" loading="lazy" width="1600" height="1200"></a></figure>
-<div class="gf-lineblog-line gf-lineblog-line--center">以前可没有这么多原创周边商品（笑）越来越多了，越来越多了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以前可没有这么多原创周边（笑）多了好多，多了好多（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不愧是第一家店！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不愧是1号店！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">人多得不得了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">人挤得不得了（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9268015/005-8f5e3b6a1a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9268015/005-8f5e3b6a1a.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9702.JPG" loading="lazy" width="1600" height="1200"></a></figure>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -84,17 +87,17 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">亲自尝尝味道哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（附带）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">派克市场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">放了个模块（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（附赠花絮）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在派克市场</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">放了个诱饵模块（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9268015/006-31ce1c57ad.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9268015/006-31ce1c57ad.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9780.PNG" loading="lazy" width="1183" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">本来还想多抓几只小山猪的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真想再多抓几只小山猪啊！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 

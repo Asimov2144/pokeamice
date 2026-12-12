@@ -30,9 +30,9 @@ gf_source_tags:
 - 豊洲
 gf_translation_title: 【活动】2017年火箭队喵喵气球
 translation_available: true
-translation_status: openai-machine-translated
-summary: 火箭队秘密基地限定活动现场，喵喵气球经历风中失败后再次挑战，终于成功升上高空。
-description: 火箭队秘密基地限定活动现场，喵喵气球经历风中失败后再次挑战，终于成功升上高空。
+translation_status: proofread
+summary: 增田顺一受邀参加火箭队限定活动，现场见证巨大的喵喵气球因强风首次充气失败后再度挑战，最终在夜空中顺利升起，并感叹火箭队平时准备气球原来如此辛苦。
+description: 增田顺一受邀参加火箭队限定活动，现场见证巨大的喵喵气球因强风首次充气失败后再度挑战，最终在夜空中顺利升起，并感叹火箭队平时准备气球原来如此辛苦。
 search: true
 source:
   title: 増田順一 公式ブログ · ロケット団って大変だったにゃw
@@ -49,33 +49,33 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/001-15becec030.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/001-15becec030.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1399.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">可以说是火箭队秘密基地的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">某个地方</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">堪称火箭队秘密基地的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">某处地点</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">仅限收到邀请函的人参加的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">仅限收到邀请函的宾客参加的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">火箭队活动</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/002-9880530934.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/002-9880530934.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1400.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">说实话</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">光看这个还是完全搞不懂（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">老实说</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">光看这个完全摸不着头脑（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/003-19b9bea579.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/003-19b9bea579.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1406.JPG" loading="lazy" width="1600" height="1200"></a></figure>完全不明白……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/003-19b9bea579.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/003-19b9bea579.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1406.JPG" loading="lazy" width="1600" height="1200"></a></figure>完全看不出是什么……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/004-485b503cad.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/004-485b503cad.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1411.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不过</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开始鼓起来之后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">慢慢鼓起来之后</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">难……难道……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">难……难道说……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/005-d914b92ded.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/005-d914b92ded.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1418.JPG" loading="lazy" width="1600" height="1200"></a></figure>嗯？！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/006-4a13f037d0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/006-4a13f037d0.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1416.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然有点吓人……（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然看着有点吓人……（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/007-dd6ebe205d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/007-dd6ebe205d.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1405.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
@@ -87,18 +87,18 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">什么！！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">原来是风太大，第一次失败了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟然！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为风太大，第一次没能成功！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">唉……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">蔫了……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/008-547f9b7944.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/008-547f9b7944.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1424.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">本以为就这样结束了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">本以为就此结束了，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -119,7 +119,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">竟然要再次</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">挑战与风的战斗……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">向大风发起挑战……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/009-d8dde78e69.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/009-d8dde78e69.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1432.MOV" loading="lazy" width="360" height="640"></a></figure></div>
@@ -129,30 +129,30 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">太棒了！！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">火箭队一直在使用的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">火箭队平时总在用的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">喵喵气球</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到准备起来这么辛苦啊（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">准备起来居然这么辛苦啊（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/010-8574fceb5b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/010-8574fceb5b.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1426.JPG" loading="lazy" width="1189" height="1600"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">喵喵气球</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在高空</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">飞来飞去</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为世间带来光明！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在广阔天空</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">自由翱翔，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让这个世界变得明亮起来！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真是个棒棒的气球喵！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是只很棒的气球喵！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">喵～才怪喵！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">喵——开玩笑的喵！</div>
 <br>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/011-8c037cbbd3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/011-8c037cbbd3.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1403.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9288581/012-b770568656.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9288581/012-b770568656.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1410.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

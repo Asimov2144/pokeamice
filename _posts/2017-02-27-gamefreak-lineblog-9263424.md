@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】1996年宝可梦诞生
+title: 【日记】2017年宝可梦诞生21周年
 date: '2017-02-27'
 permalink: /gamefreak-director/lineblog-9263424/
 categories:
@@ -20,7 +20,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9263424
-gf_entry_title: 【日记】1996年宝可梦诞生
+gf_entry_title: 【日记】2017年宝可梦诞生21周年
 gf_original_title: ポケモン誕生！
 gf_archive: 2017-02
 gf_categories: []
@@ -32,11 +32,11 @@ gf_source_tags:
 - 21周年
 - 誕生日
 - PokemonDay
-gf_translation_title: 【日记】1996年宝可梦诞生
+gf_translation_title: 【日记】2017年宝可梦诞生21周年
 translation_available: true
-translation_status: openai-machine-translated
-summary: 回望宝可梦诞生二十一周年，增田顺一讲述初代开发中的奇迹、取舍与一路相伴的玩家。
-description: 回望宝可梦诞生二十一周年，增田顺一讲述初代开发中的奇迹、取舍与一路相伴的玩家。
+translation_status: proofread
+summary: 在宝可梦诞生21周年之际，增田顺一回顾1996年《宝可梦 红·绿》发售与历时6年的初代开发往事，讲述在Game Boy容量限制下摸索创新与梦幻诞生的奇迹，向一路相伴的玩家致谢，并分享了在表参道剪发和玩《Pokémon GO》的日常。
+description: 在宝可梦诞生21周年之际，增田顺一回顾1996年《宝可梦 红·绿》发售与历时6年的初代开发往事，讲述在Game Boy容量限制下摸索创新与梦幻诞生的奇迹，向一路相伴的玩家致谢，并分享了在表参道剪发和玩《Pokémon GO》的日常。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン誕生！
@@ -46,58 +46,62 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 红·绿
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">就在21年前的今天</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">21年前的今天</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">1996年2月27日</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 红》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 绿》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日本发售了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在日本</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正式发售了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没错</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最初是作为任天堂Game Boy软件</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">发售的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">之后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">又扩展到了漫画、卡牌游戏和动画！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没错，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦最初是作为</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">任天堂Game Boy软件</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">发售并由此起步的，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">之后又一路扩展到了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">漫画、卡牌游戏和动画领域！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当时还没有网络</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦通过学校和口耳相传扩散开来</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家通过</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">新闻和报纸得知这种情况</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那是这样的一个时代！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">当时还没有互联网，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">它靠学校和口耳相传扩散开来，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">人们只能通过</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">新闻和报纸去了解当时的热潮，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就是那样的一个时代！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当时还是小学生的大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">当年还是小学生的各位</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">如今也都长大成人</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">应该都在走着各自的人生道路吧</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">想必正走在各自的人生道路上吧</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">怎么说呢</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">总觉得</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这是一种不可思议的缘分</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从那时起已经21年了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从那时起已经过去了21年</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在这段时间里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦还不断诞生</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">被许多人</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">玩到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">享受到</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">更多的宝可梦不断诞生</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让许许多多的人</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">亲手去玩</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">乐在其中</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">并且</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">与全世界的人们连接在了一起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将全世界的人们连接在了一起</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
@@ -117,49 +121,49 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">开发始于1990年</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">对擅长动作游戏的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">GAME FREAK来说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开发RPG还是第一次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当时完全摸不着头绪</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">只能一点点摸索</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Game Freak来说</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">开发RPG还是头一回</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那时完全摸不着头绪，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">只能一点点摸索着来</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">连规格说明书之类的东西也没做</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总之</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一边不断进行实验</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一边制作了下去</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">连规格书之类的文档也没写</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总之就是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一边反复做着各种实验，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一边推进制作</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和伙伴们聊天的时候</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">点子就这样产生了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后从那里开始画图</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在和伙伴们聊着聊着的过程中</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">点子自然就冒了出来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着便顺势画成图稿</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">绘制像素画</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">再进行编程，大概就是这样的感觉</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">再写成程序，大概就是这样的感觉</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">试着用16个等级的文字来表现HP计量条</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">试着用金钱交换宝可梦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">试着用16个阶段的文字来表现HP条</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">试着用金钱来交换宝可梦</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总之，只要是觉得奇怪的问题</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就把它编进程序</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一边确认这样有没有趣</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总之只要心里产生了疑问</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就亲手写成程序</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一边确认好不好玩</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一边制作下去！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当时的软件</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">当时的游戏软件</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">ROM容量也很小</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以地图上能走的地方就只做成道路</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">周围则用程序做成树木</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所以地图上只把能通行的地方做成道路</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">周围则用程序自动生成树木</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">战斗时还把自己的宝可梦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">战斗时还把自己宝可梦的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">像素画放大到两倍！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">由于存档数据也很少</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">只能设置4个招式</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">昵称也只能有5个字</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">由于存档容量也很小</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">招式只能设4个</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">昵称也只能取5个字</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">总之</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了减少容量</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">完全就是一场点子对决！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一切都是为了节省容量，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">完全靠创意一决胜负！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -176,14 +180,14 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">容量翻了一倍（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">于是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就能放进150只了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">便放进了150只！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">到了最后的最后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">连产品中并不需要的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">调试程序也删掉了！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就在那一点点空出来的缝隙里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">诞生的就是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我们删掉了正式版中并不需要的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">调试用程序！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就在那一点点腾出来的空间里</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">诞生的正是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">梦幻</div>
@@ -191,51 +195,51 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">许许多多的奇迹交织在一起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各种各样的奇迹交织在一起</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">又遇到了伙伴们</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让我遇见了这群伙伴</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后，我们终于做出了宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最终才得以创造出宝可梦</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了让大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也能感到惊喜</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们会和工作人员一起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后我也希望能</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和全体工作人员一起</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">怀抱着爱</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">继续创造出</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">能让大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">感到惊喜的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我就是这样想的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我由衷地这样期盼着！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我想在GAME FREAK这家公司</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">继续享受</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">创作</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">的乐趣！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我要在Game Freak这家公司里</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">更加尽情地</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">享受</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">创作的乐趣！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">从今往后也请</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">继续</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">支持我们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">多多支持我们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9263424/001-39e5ee5869.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9263424/001-39e5ee5869.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9546.JPG" loading="lazy" width="769" height="1024"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天怀着全新的心情，在表参道剪了头发哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9263424/002-a6784f5854.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9263424/002-a6784f5854.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9549.JPG" loading="lazy" width="738" height="633"></a></figure><br>
-<div class="gf-lineblog-line gf-lineblog-line--center">庆祝用的花上粘着宝可梦，真可爱！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">祝贺花篮上还点缀着宝可梦，真可爱！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9263424/003-56a73a0918.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9263424/003-56a73a0918.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9548.JPG" loading="lazy" width="576" height="960"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还没抓到尖顶帽皮卡丘（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以在表参道抓了可达鸭代替（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还没抓到戴尖顶帽的皮卡丘（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在表参道抓了只可达鸭代替（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

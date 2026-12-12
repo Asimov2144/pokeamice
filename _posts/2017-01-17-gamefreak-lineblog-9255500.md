@@ -39,9 +39,9 @@ gf_source_tags:
 - ピカチュウ
 gf_translation_title: 【活动】2017新加坡宝可梦跑
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一记录新加坡宝可梦跑，从五公里活动、皮卡丘巡游到宝可梦咖啡馆与机场见闻，满载现场感与欢乐回忆。
-description: 增田顺一记录新加坡宝可梦跑，从五公里活动、皮卡丘巡游到宝可梦咖啡馆与机场见闻，满载现场感与欢乐回忆。
+translation_status: proofread
+summary: 增田顺一记录新加坡“Pokémon Run”五公里路跑活动，分享6000人共跑、皮卡丘巡游与舞蹈、签名会、WCS地区对战赛，以及探访宝可梦咖啡馆、宝可梦研究所和樟宜机场宝可梦主题装饰的充实见闻。
+description: 增田顺一记录新加坡“Pokémon Run”五公里路跑活动，分享6000人共跑、皮卡丘巡游与舞蹈、签名会、WCS地区对战赛，以及探访宝可梦咖啡馆、宝可梦研究所和樟宜机场宝可梦主题装饰的充实见闻。
 search: true
 source:
   title: 増田順一 公式ブログ · Pokémon Run @ Singapore
@@ -51,231 +51,238 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - Pokémon GO
+  - 宝可梦 太阳·月亮
+  - 宝可梦咖啡馆
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 2017新加坡宝可梦跑
+  - 宝可梦世界锦标赛
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">我去了一趟！<br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">新加坡！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">终于来了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">终于来了，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦跑！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/001-1fe538eaf9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/001-1fe538eaf9.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9004.JPG" loading="lazy" width="1600" height="1200"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">紧紧聚在一起的皮卡丘！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">紧紧挤在一起的皮卡丘们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦跑的参加者</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">居然有6000人！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">居然多达6000人！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在新加坡</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">成了大新闻！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还成了大新闻！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这场活动于1月14日星期六举行</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就在滨海湾金沙前面</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">沿河跑一圈5公里！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">1月14日星期六举办的这场活动，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就在滨海湾金沙前面，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">沿河跑上一圈5公里！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">走路也可以</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总之就是绕一圈的感觉（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">走路也行，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总之就是绕上一圈的感觉（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">早上8点！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">起跑会场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">有特莱塔和展板可以拍照</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有蹦床，热闹极了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有Pokémon Tretta街机、立牌合影区</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有蹦床，热闹非凡！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/002-26a8acff95.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/002-26a8acff95.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9139.PNG" loading="lazy" width="1183" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田也和可达鸭合影留念（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田我也和可达鸭合了个影（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">两位很棒的主持人</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">介绍增田后，我上台了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在两位超棒的主持人的介绍下，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我登上了舞台！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/003-7485e3973b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/003-7485e3973b.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9151.JPG" loading="lazy" width="729" height="615"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">伴随着倒计时</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">伴随着倒计时，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦跑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开始！！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/004-875ebe0db2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/004-875ebe0db2.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8898.JPG" loading="lazy" width="1600" height="1200"></a></figure>大家，出发啦ー！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正式开跑！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/004-875ebe0db2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/004-875ebe0db2.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8898.JPG" loading="lazy" width="1600" height="1200"></a></figure>大家，出发啦！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那个啊・・</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">孩子们真厉害</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">跟你们说啊……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">孩子们太厉害了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">“开始！”的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从“开始！”的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">那一瞬间起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就猛冲了起来（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就全力猛冲（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我完全跟不上（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/005-f7cb8f0678.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/005-f7cb8f0678.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8901.JPG" loading="lazy" width="1600" height="1200"></a></figure>孩子们跑哪儿去了？（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/005-f7cb8f0678.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/005-f7cb8f0678.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8901.JPG" loading="lazy" width="1600" height="1200"></a></figure>孩子们都跑哪儿去了？（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田已经进入拍照模式了（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/006-1a8022eb8e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/006-1a8022eb8e.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9155.PNG" loading="lazy" width="1600" height="1183"></a></figure>途中还拿到了精灵球！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田我早已切换成拍照模式（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/006-1a8022eb8e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/006-1a8022eb8e.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9155.PNG" loading="lazy" width="1600" height="1183"></a></figure>途中还领到了精灵球！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">总觉得</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这种一体感・・感觉真不错！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这种凝聚感……真不错！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都穿着一样的宝可梦T恤</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都穿着同款宝可梦T恤</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">（孩子们穿的是皮卡丘T恤）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也许正因为这样・・</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不知怎么就特别热闹！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">或许正因为如此……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不知怎么气氛就格外高涨！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">途中还有宝可梦展板！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有补水站！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">沿途既有宝可梦展板，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也有补水站！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有那座著名的鱼尾狮！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还能看到那座著名的鱼尾狮！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/008-dad9063bb6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/008-dad9063bb6.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8938.JPG" loading="lazy" width="1200" height="1600"></a></figure>说到新加坡就是鱼尾狮！在左边！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那位也登场了！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就在那里，这位大人物也登场了！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/009-55dbb3992e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/009-55dbb3992e.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9142.PNG" loading="lazy" width="1183" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">淋着鱼尾狮的水</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是在生气吗？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">本来这么想，结果它很开心（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">被鱼尾狮的水淋到，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">原本以为它生气了？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">结果竟然还挺开心（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这孩子的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">昵称</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我取成了“可达鸭鱼尾狮”（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">昵称，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我给它取名叫“鱼尾可达鸭”（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦GO的粉丝</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也非常多</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《Pokémon GO》的粉丝</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也非常多，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/010-e2afb56a22.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/010-e2afb56a22.webp" alt="idD7anPxan.jpg" loading="lazy" width="934" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一看就知道我们跑过的路线上的诱饵模块群（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">诱饵模块密密麻麻排开，一眼就能看出大家跑的路线（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">终于！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着终于！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">跑完一圈5公里！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不对，应该说走完（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">跑完5公里全程！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不对，应该算走完全程吧（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/011-a412581268.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/011-a412581268.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9150.PNG" loading="lazy" width="1183" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还拿到了皮卡丘奖牌！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还拿到了皮卡丘完赛奖牌！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">哎呀ー</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然天气热得满身是汗</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但感觉特别棒！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">途中一路上的宝可梦展板也让人很开心！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">哎呀，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然天热得大汗淋漓，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">但感觉特别畅快！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">沿途随处可见的宝可梦展板也让人超开心！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我到会场的舞台那边</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">看了看・・</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我往会场舞台那边</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">走过去一看……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">完成比赛的人们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正不断聚集过来！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">完赛的人们</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正陆陆续续聚拢过来！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/012-c3b9f3bf0e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/012-c3b9f3bf0e.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8978.JPG" loading="lazy" width="1600" height="1200"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">什么？什么？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">怎么啦？怎么啦？</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/013-efa0b99e90.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/013-efa0b99e90.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8983.JPG" loading="lazy" width="1600" height="1200"></a></figure><br>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">哦哦！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">马上就要登场了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">马上就要登场啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘！！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/014-14bb6c968c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/014-14bb6c968c.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9143.PNG" loading="lazy" width="1183" height="1600"></a></figure>皮卡丘巡游！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是皮卡丘！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/014-14bb6c968c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/014-14bb6c968c.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9143.PNG" loading="lazy" width="1183" height="1600"></a></figure>皮卡丘大巡游！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">也太可爱了吧！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我想气温大概有34℃吧（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘们还在不停活动！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">气温大概有34℃吧（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘们依旧活力满满地动来动去！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">太棒了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能看到真是太好了ー！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">能亲眼看到真是太好了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">然后！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有增田的签名会！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还举办了增田签名会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/015-b1981cf014.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/015-b1981cf014.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9156.JPG" loading="lazy" width="557" height="500"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢大家前来参加！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">谢谢前来参加的各位！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最后还有皮卡丘舞蹈！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">压轴还有皮卡丘舞蹈！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/016-feb369f9ec.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/016-feb369f9ec.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_9017.JPG" loading="lazy" width="1600" height="1200"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请注意看主持人姐姐（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请注意看主持人姐姐的肩膀（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在距离赤道很近的新加坡</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">跳起了皮卡丘舞！！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">可动作依然很敏捷，舞蹈也棒极了！！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就这样，到了中午过后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦跑活动结束！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为天气很热嘛（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在临近赤道的新加坡</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">跳皮卡丘舞！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">即便如此动作依然利落敏捷，舞跳得棒极了！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有这一天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我在推特上得知这里会举办</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">通往世界锦标赛的对战大会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以就去和大家打招呼了！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/017-0073419bb8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/017-0073419bb8.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_9030.JPG" loading="lazy" width="1600" height="1200"></a></figure>增田也混在里面（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就这样，到了午后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦跑活动圆满落幕！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">毕竟天气实在太热了嘛（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢新加坡的大家！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">另外就在这一天，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有朋友在推特上告诉我这里会举办</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">通往WCS世界锦标赛的对战比赛，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是我也过去跟大家打了声招呼！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/017-0073419bb8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/017-0073419bb8.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_9030.JPG" loading="lazy" width="1600" height="1200"></a></figure>增田我也混在里面哦（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">谢谢新加坡的各位！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和东京都差不多大的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">新加坡</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦让我们的生活变得更加丰富</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">新加坡的面积</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和东京都差不多大。</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦让我们的生活变得更加丰富多彩，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">所以我们要在新加坡</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让宝可梦传播开来！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把宝可梦推广开来！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一位粉丝</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这样对我说了！好感动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这样对我说道！太感动了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总觉得心里暖洋洋的！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢！让我很有力量！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">心里顿时暖洋洋的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真的万分感激！也让我倍感振奋！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">新加坡的大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今后也请多多关照啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">新加坡的各位，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后也拜托大家啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">之后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去了宝可梦咖啡馆！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">之后去了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦咖啡馆！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/018-75a9fae8dc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/018-75a9fae8dc.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9144.PNG" loading="lazy" width="1183" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">每一样都很好吃！甜甜的哟ー！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每一样都好好吃！而且超甜的！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">接着</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还去了宝可梦研究所！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还去了宝可梦研究所展览！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/019-eabd621ea2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/019-eabd621ea2.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9146.PNG" loading="lazy" width="1183" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">孩子和大人都能玩得开心</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看到大人和孩子都能玩得开心，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真是太好了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就这样</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">漫长的一天也结束了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就这样，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">漫长的一天也画上了句号。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和相关工作人员一起吃晚饭！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在开放的地方吃饭真是太棒了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和各位工作人员一起吃晚饭！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在露天敞亮的地方用餐简直太棒了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/020-27f2e4709b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/020-27f2e4709b.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9147.PNG" loading="lazy" width="1183" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">辣椒螃蟹真好吃！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">辣椒螃蟹太美味了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">吃着美味的东西，喝着饮料</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">聊着宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">聊着活动</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后睡觉！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">品尝着美食与饮品，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">畅聊宝可梦、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">畅聊这场活动，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">然后就寝！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">第二天早上</div>
@@ -283,63 +290,63 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">前往樟宜机场！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/022-db1904b3a5.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/022-db1904b3a5.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9149.PNG" loading="lazy" width="1183" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">载着太阳、月亮和皮卡丘的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">航站楼接驳车正在行驶，吓了我一跳！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">印着《宝可梦 太阳·月亮》与皮卡丘涂装的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">航站楼接驳列车正在运行，吓了我一跳！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">从1号航站楼到3号航站楼</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">到处都是宝可梦！</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/023-8e586275b0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/023-8e586275b0.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9148.PNG" loading="lazy" width="1183" height="1600"></a></figure>
 <div class="gf-lineblog-line gf-lineblog-line--center">卡比兽超受欢迎！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还有宝可梦塔！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">靠近一看就是这样！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">凑近一看是这样的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/024-06265934c9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/024-06265934c9.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9112.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">气势十足！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/025-c5b15f4e11.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/025-c5b15f4e11.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9101.JPG" loading="lazy" width="1600" height="1200"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为1月下旬就是农历新年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">农历新年皮卡丘！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为1月下旬就是农历新年，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有春节装扮的皮卡丘！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">相当稀有（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">吃了午饭</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">马上就坐上飞机！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">吃完午饭</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就立刻登机了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/026-95144d14ca.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/026-95144d14ca.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9136.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">咦？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">除了宝可梦以外</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我是不是根本没在新加坡观光？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">除了宝可梦以外，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我好像根本没在新加坡观光啊？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然我这么想（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然突然想到这一点（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">乐趣就留到下次吧（笑）<br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个时节非常不错</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">新加坡！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">推荐！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">观光的乐趣就留到下次吧（笑）<br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这个时节的新加坡</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常舒服！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">强烈推荐！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">（附赠）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/027-d668ef64f6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/027-d668ef64f6.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_8975.JPG" loading="lazy" width="1600" height="1200"></a></figure>谢谢大家的装扮！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/027-d668ef64f6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/027-d668ef64f6.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_8975.JPG" loading="lazy" width="1600" height="1200"></a></figure>谢谢大家的Cosplay！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/028-ce1717f6c4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/028-ce1717f6c4.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_8971.JPG" loading="lazy" width="1200" height="1600"></a></figure>路线！
+<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/028-ce1717f6c4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/028-ce1717f6c4.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_8971.JPG" loading="lazy" width="1200" height="1600"></a></figure>赛道地图！
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/029-7a6710a457.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/029-7a6710a457.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8969.JPG" loading="lazy" width="1600" height="1200"></a></figure>咖啡馆摊位还有果汁！
+<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/029-7a6710a457.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/029-7a6710a457.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8969.JPG" loading="lazy" width="1600" height="1200"></a></figure>咖啡馆快闪摊位还有果汁！
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/030-8b674a0f14.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/030-8b674a0f14.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8968.JPG" loading="lazy" width="1600" height="1200"></a></figure>还有味道奇妙、把玉米片泡在牛奶里的东西！
+<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/030-8b674a0f14.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/030-8b674a0f14.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8968.JPG" loading="lazy" width="1600" height="1200"></a></figure>还有味道奇妙的玉米片风味牛奶！
 <br>
-<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/031-bc9f70e5de.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/031-bc9f70e5de.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8942.JPG" loading="lazy" width="1600" height="1200"></a></figure>美丽的景色！
+<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/031-bc9f70e5de.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/031-bc9f70e5de.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8942.JPG" loading="lazy" width="1600" height="1200"></a></figure>美极了的风景！
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/032-df7313f8be.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/032-df7313f8be.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8999.JPG" loading="lazy" width="1600" height="1200"></a></figure>和皮卡丘、大家一起
-<div class="gf-lineblog-line gf-lineblog-line--center">融为一体，真的很开心！！</div>
+<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9255500/032-df7313f8be.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9255500/032-df7313f8be.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8999.JPG" loading="lazy" width="1600" height="1200"></a></figure>能和皮卡丘还有大家
+<div class="gf-lineblog-line gf-lineblog-line--center">融为一体，真的太开心了！！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

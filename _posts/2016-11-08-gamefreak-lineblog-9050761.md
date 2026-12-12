@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年鸭川海洋世界
+title: 【日记】2016年鸭川海洋世界
 date: '2016-11-08'
 permalink: /gamefreak-director/lineblog-9050761/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9050761
-gf_entry_title: 【活动】2016年鸭川海洋世界
+gf_entry_title: 【日记】2016年鸭川海洋世界
 gf_original_title: 感動の連続！
 gf_archive: 2016-11
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【活动】2016年鸭川海洋世界
+gf_translation_title: 【日记】2016年鸭川海洋世界
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录在鸭川海洋世界接连不断的感动：白鲸、海豚、虎鲸与训练师带来精彩表演。
-description: 记录在鸭川海洋世界接连不断的感动：白鲸、海豚、虎鲸与训练师带来精彩表演。
+translation_status: proofread
+summary: 增田顺一造访鸭川海洋世界，记录白鲸、海豚与虎鲸接连带来感动的精彩表演，称赞担任虎鲸训练师的亲戚美和与虎鲸拉拉之间的深厚羁绊。
+description: 增田顺一造访鸭川海洋世界，记录白鲸、海豚与虎鲸接连带来感动的精彩表演，称赞担任虎鲸训练师的亲戚美和与虎鲸拉拉之间的深厚羁绊。
 search: true
 source:
   title: 増田順一 公式ブログ · 感動の連続！
@@ -38,6 +38,7 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 鸭川海洋世界
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -52,8 +53,8 @@ entities:
 
 
 
-进去
-突然出现的是……
+刚一进园，
+突然出现在眼前的是……
 
 <br>
 
@@ -77,19 +78,19 @@ entities:
 
 
 超可爱！
-这是什么可爱程度！
+怎么能这么可爱！
 
 <br>
 
 
-还能进行回声定位，
-还会模仿声音，
-擅长本领可真多的白鲸！
+不仅会回声定位，
+还能模仿声音，
+拿手绝活超多的白鲸！
 
 <br>
 
 
-可爱！
+真可爱！
 
 <br>
 
@@ -102,8 +103,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9050761/003-391ce831ec.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9050761/003-391ce831ec.webp" alt="" loading="lazy" width="1600" height="1200"></a></figure>
 
-讲解也很容易理解，
-和白鲸配合得天衣无缝！
+讲解也通俗易懂，
+和白鲸配合得默契十足！
 
 <br>
 
@@ -116,8 +117,8 @@ entities:
 <br>
 
 
-说到
-鸭川海洋世界，
+接下来是
+海豚！
 
 <br>
 
@@ -128,20 +129,13 @@ entities:
 
 
 
-速度感太强了！
+这速度感太惊人了！
 
 <br>
 
 
-4只海豚出色的团队协作！
-
-<br>
-
-
-
-<br>
-
-
+4只海豚之间
+出色的团队配合！
 
 <br>
 
@@ -150,7 +144,6 @@ entities:
 <br>
 
 
-说到鸭川海洋世界的话！
 
 <br>
 
@@ -159,7 +152,16 @@ entities:
 <br>
 
 
-就是这里！
+而说到鸭川海洋世界！
+
+<br>
+
+
+
+<br>
+
+
+就是这个！
 
 <br>
 
@@ -182,7 +184,8 @@ entities:
 <br>
 
 
-我那位做虎鲸训练师的亲戚美和酱大显身手！
+担任虎鲸训练师的亲戚
+小美和大显身手！
 
 <br>
 
@@ -192,8 +195,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9050761/006-ea649dc158.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9050761/006-ea649dc158.webp" alt="" loading="lazy" width="930" height="1259"></a></figure>
 
 
-        太厉害了！！
-    
+太厉害了！！
 
 <br>
 
@@ -202,7 +204,7 @@ entities:
 <br>
 
 
-虎鲸和训练师之间美好的关系！
+虎鲸与训练师之间美妙的关系！
 
 <br>
 
@@ -211,7 +213,7 @@ entities:
 <br>
 
 
-还有爱！
+还有爱！！
 
 <br>
 
@@ -220,22 +222,12 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9050761/007-fba66b72c3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9050761/007-fba66b72c3.webp" alt="" loading="lazy" width="1600" height="1200"></a></figure>
 
-最后的这个场景……
+最后的这一幕……
 
 <br>
 
 
-我都快哭了……
-
-<br>
-
-
-
-<br>
-
-
-和训练师之间的羁绊，
-真的太美好了！
+看得我都快哭了……
 
 <br>
 
@@ -244,7 +236,17 @@ entities:
 <br>
 
 
-美和酱，
+与训练师之间的羁绊，
+真的太动人了！
+
+<br>
+
+
+
+<br>
+
+
+小美和，
 
 虎鲸拉拉，
 谢谢你们！
@@ -260,8 +262,8 @@ entities:
 <br>
 
 
-我收获了满满的感动！
-也充满了活力！
+让我收获了满满的感动！
+也获得了满满的活力！
 
 <br>
 
@@ -276,7 +278,7 @@ entities:
 
 白鲸、海豚、虎鲸们，
 还有各位训练师，
-谢谢你们！
+非常感谢你们！
 
 <br>
 
@@ -290,8 +292,9 @@ entities:
 <br>
 
 
-大家也一定要去！
-感动接连不断的
+大家也
+一定要去看看！
+前往感动接连不断的
 <a class="gf-lineblog-source-link" href="https://web.archive.org/web/20161121064042/http://www.kamogawa-seaworld.jp/smp/" target="_blank" rel="noopener">鸭川海洋世界！</a>
 
 
@@ -302,7 +305,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br>
 

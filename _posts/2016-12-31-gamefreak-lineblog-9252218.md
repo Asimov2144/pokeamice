@@ -35,9 +35,9 @@ gf_source_tags:
 - 開発
 gf_translation_title: 【日记】2016年宝可梦回顾
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一回顾宝可梦20周年的2016年：从作品发售、全球活动到海外出差与开发，满载感谢与回忆。
-description: 增田顺一回顾宝可梦20周年的2016年：从作品发售、全球活动到海外出差与开发，满载感谢与回忆。
+translation_status: proofread
+summary: 增田顺一回顾宝可梦20周年的2016年：涵盖《宝可梦 太阳·月亮》公布与发售、《Pokémon GO》开发作曲与上线、全国宝可梦中心签名会，以及E3、Japan Expo、世界锦标赛等全球活动，向大家致谢。
+description: 增田顺一回顾宝可梦20周年的2016年：涵盖《宝可梦 太阳·月亮》公布与发售、《Pokémon GO》开发作曲与上线、全国宝可梦中心签名会，以及E3、Japan Expo、世界锦标赛等全球活动，向大家致谢。
 search: true
 source:
   title: 増田順一 公式ブログ · 2016年
@@ -47,16 +47,33 @@ source:
 entities:
   people:
   - 增田顺一
+  - 君岛达己
+  - 宫本茂
   works:
-  - 宝可梦 金·银
+  - 宝可梦 太阳·月亮
+  - 宝可梦 红·绿
+  - 宝可梦 蓝
+  - 宝可梦 皮卡丘版
+  - Pokémon GO
+  - 波尔凯尼恩与机巧的玛机雅娜
+  - 宝可拳 POKKÉN TOURNAMENT
   organizations:
   - Game Freak
   - LINE BLOG
+  - Niantic
+  - 宝可梦中心
+  - 宝可梦中心 Mega东京
+  events:
+  - 全国宝可梦中心签名会
+  - E3 2016
+  - Japan Expo 2016
+  - 皮卡丘大量发生中
+  - 宝可梦世界锦标赛2016
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center">猴年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以属猴之人的身份开始的2016年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也是宝可梦20周年的这一年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">稍微回顾一下吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">迎来本命年的2016年，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也是宝可梦20周年的这一年，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让我稍微回顾一下吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -66,133 +83,133 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">2月27日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">迎来宝可梦20周年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">伴随着感谢影像</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">公布了《太阳·月亮》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">迎来宝可梦20周年，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">伴随着感谢视频</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">公布了《宝可梦 太阳·月亮》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">包括繁体中文、简体中文在内</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还公布了支持9种语言</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">包括繁体中文、简体中文在内，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也公布了支持9种语言</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9252218/001-4e1d9ea6cd.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9252218/001-4e1d9ea6cd.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8700.PNG" loading="lazy" width="1600" height="900"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这是面向所有训练家的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">20周年感谢与启程的影像！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是献给所有训练家的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">20周年感谢与全新启程的视频！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">同一天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">3DS的虚拟主机</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">红·绿·蓝·皮卡丘在全世界发售</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">同一天，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">3DS虚拟主机版</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《红》《绿》《蓝》《皮卡丘》在全世界发售</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">粉丝们自发举办了20周年纪念活动</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢你们！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这也成为了非常美好的回忆。</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢大家，团队的各位！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">热心粉丝们自发为我们举办了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">20周年纪念活动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这也成为了无比美好的回忆。</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">团队的各位，谢谢你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从3月开始</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">走遍全国的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田的签名会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢前来参加的大家！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">京都的和服</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从3月开始，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">巡回全国各家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田签名会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">谢谢前来参加的各位！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在京都穿和服</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">暴雨中的名古屋</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">第一次去广岛</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们带来的许多回忆！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">初次造访广岛</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们带来了这么多回忆！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">啊！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">可达鸭也很不得了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">可达鸭那场面也太壮观了（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9252218/002-345e17b703.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9252218/002-345e17b703.webp" alt="_var_mobile_Media_DCIM_123APPLE_IMG_3703.PNG" loading="lazy" width="1183" height="1600"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">4月</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在八丈岛</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">举办了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘花毯！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">用花朵做成的10米皮卡丘</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真是壮观！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还见到了小鹿（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">举办了皮卡丘的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">花毯画活动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">用鲜花拼成的10米皮卡丘</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是太震撼了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还见到了小麂（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9252218/003-f5a467e26b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9252218/003-f5a467e26b.webp" alt="_var_mobile_Media_DCIM_121APPLE_IMG_1227.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">6月是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">台湾活动和E3</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在E3</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">进行了《太阳·月亮》直播试玩！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦的直播试玩还是第一次！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">君岛先生和宫本先生就在眼前</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在E3上</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">进行了《宝可梦 太阳·月亮》实机直播试玩！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦搞实机直播还是头一次！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">君岛先生和宫本先生就在眼前，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">搞得我莫名紧张（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">7月去了香港</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后在巴黎</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">参加Japan Expo</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来了超过3000位朋友！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">整整1小时都由增田来讲</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总算应付过去了……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着在巴黎参加了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Japan Expo</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有超过3000位朋友到场相聚！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">整整1小时全由我一个人主讲，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总算撑下来了……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真是够呛（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在巴黎期间</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就在我待在巴黎期间，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《Pokémon GO》</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在澳大利亚、新西兰</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">首次发布！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在澳大利亚与新西兰</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">率先上线！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一边忙于开发《太阳·月亮》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一边忙于《宝可梦 太阳·月亮》的开发，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一边前往洛杉矶</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和旧金山出差</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和旧金山出差，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在Niantic公司</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">参与《Pokémon GO》开发</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">参与《Pokémon GO》的开发</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了能在家作曲，我买了台电脑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就在这里给《Pokémon GO》作了曲——</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为了能在家作曲而购置了电脑，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就在这里创作了《Pokémon GO》的乐曲！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9252218/004-665123887a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9252218/004-665123887a.webp" alt="_var_mobile_Media_DCIM_124APPLE_IMG_4614.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">7月22日</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《Pokémon GO》</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在日本发布！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在日本上线！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦电影</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦剧场版</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《波尔凯尼恩与机巧的玛机雅娜》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">上映！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">8月</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘大量出现中！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大量的水玩得真开心！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有Z招式的舞蹈！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘大量发生中！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">漫天水花玩得太开心了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有Z招式舞蹈呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9252218/005-1c4f87f2a8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9252218/005-1c4f87f2a8.webp" alt="_var_mobile_Media_DCIM_125APPLE_IMG_5713.JPG" loading="lazy" width="1600" height="489"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今年还</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">加入了《宝可拳》！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在旧金山</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">加入了《宝可拳 POKKÉN TOURNAMENT》！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在旧金山举办的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦世界锦标赛</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">World Championships 2016</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9252218/006-c71119a6b0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9252218/006-c71119a6b0.webp" alt="_var_mobile_Media_DCIM_126APPLE_IMG_6130.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">9月</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">媒体之旅</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在伦敦、旧金山</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">媒体巡回采访，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在伦敦和旧金山</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">接受了近40家媒体的采访！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">11月18日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《太阳·月亮》发售</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》发售</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一大早就在东京宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">排队的大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一大早就在宝可梦中心 Mega东京</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">排队的各位，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">能见到大家我很开心！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9252218/007-c846f0fef6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9252218/007-c846f0fef6.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8067.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
@@ -200,50 +217,50 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">12月</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在西班牙、葡萄牙</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">接受了许多采访！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还登上了电视新闻和报纸，真让我吃了一惊！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在西班牙和葡萄牙</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接受了大量采访！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">居然登上了电视新闻和报纸，吓了我一跳！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">有几年没这样了呢</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">隔了多少年呢，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就在那时候</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">久违地感冒了（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而且还是在国外（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且还是在海外（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这样一看</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">好像一直在国外跑来跑去</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这样回顾下来，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">到处飞海外出差，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">总觉得</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这一年尽是在参加活动和接受采访</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">给人这样的感觉……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这一年好像光顾着参加活动和接受采访</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一样……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">其实我可是拼命开发了（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">疯狂地想出了大量点子（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也就是说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这是开发拼命进行</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">活动也拼命参加的一年！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">其实我可是拼命在做开发哦（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">疯狂地提出了海量点子（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总而言之，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是拼命做开发、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也拼命跑活动的一年！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和大家见了面</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在大量出现活动中和大家一起淋湿、一起欢笑</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">见到了大家，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在“大量发生中”活动里和大家一起淋得湿透、一起欢笑，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《Pokémon GO》</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和《太阳·月亮》也都发售了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真是充实而美好的一年！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和《宝可梦 太阳·月亮》也都顺利推出了，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是充实又精彩的一年！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">2017年</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">鸡年也会</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">全力以赴</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">进行开发</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还请大家继续支持我们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">投入开发，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还请各位</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">继续多多支持！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9252218/008-2c05e17251.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9252218/008-2c05e17251.webp" alt="_var_mobile_Media_DCIM_128APPLE_IMG_8702.JPG" loading="lazy" width="576" height="898"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢你们陪伴我度过这一年！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今年一年真的非常感谢大家！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">明年也请多多关照！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>

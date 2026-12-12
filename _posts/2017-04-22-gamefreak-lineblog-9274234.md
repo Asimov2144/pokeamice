@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦获电玩通大奖
+title: 【活动】宝可梦荣获Fami通大奖2016
 date: '2017-04-22'
 permalink: /gamefreak-director/lineblog-9274234/
 categories:
@@ -21,7 +21,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9274234
-gf_entry_title: 【活动】2016年宝可梦获电玩通大奖
+gf_entry_title: 【活动】宝可梦荣获Fami通大奖2016
 gf_original_title: ファミ通アワード2016
 gf_archive: 2017-04
 gf_categories: []
@@ -36,11 +36,11 @@ gf_source_tags:
 - ファミ通アワード2016
 - 感謝
 - ポケモンGO
-gf_translation_title: 【活动】2016年宝可梦获电玩通大奖
+gf_translation_title: 【活动】宝可梦荣获Fami通大奖2016
 translation_available: true
-translation_status: openai-machine-translated
-summary: 《宝可梦 太阳·月亮》获得电玩通年度游戏奖，宝可梦GO也一举拿下三项荣誉。
-description: 《宝可梦 太阳·月亮》获得电玩通年度游戏奖，宝可梦GO也一举拿下三项荣誉。
+translation_status: proofread
+summary: 增田顺一分享《宝可梦 太阳·月亮》在Fami通大奖2016中荣获最佳销量奖与最高荣誉年度游戏奖、《Pokémon GO》亦斩获三项大奖的喜讯，感谢玩家一直以来的支持，并感动于登台领奖的总监大森滋出人意料地向自己致谢。
+description: 增田顺一分享《宝可梦 太阳·月亮》在Fami通大奖2016中荣获最佳销量奖与最高荣誉年度游戏奖、《Pokémon GO》亦斩获三项大奖的喜讯，感谢玩家一直以来的支持，并感动于登台领奖的总监大森滋出人意料地向自己致谢。
 search: true
 source:
   title: 増田順一 公式ブログ · ファミ通アワード2016
@@ -50,22 +50,27 @@ source:
 entities:
   people:
   - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 太阳·月亮
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - Fami通
+  events:
+  - Fami通大奖2016
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 太阳·月亮</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">最佳销量奖</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以及</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">电玩通奖项中最高的荣誉</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Fami通大奖的最高荣誉</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">年度游戏奖</div>
@@ -77,50 +82,50 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦GO也</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《Pokémon GO》也</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">优秀奖</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">新人奖</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">潮流奖</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">风潮奖</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">三项都获奖了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">三项大奖全部获奖！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">多亏了大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们才能获得这么棒的奖项！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢大家一直以来的支持！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我们才能荣获如此棒的奖项！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">感谢大家一直以来的支持！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和去参加颁奖典礼的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和前往颁奖典礼的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《太阳·月亮》开发团队一起</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">阿罗拉！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9274234/001-538c48be56.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9274234/001-538c48be56.webp" alt="_var_mobile_Media_DCIM_130APPLE_IMG_0532.JPG" loading="lazy" width="985" height="768"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">登台的大森导演</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到还送上了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">登台领奖的大森总监</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没想到竟送上了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">致增田的感谢致辞！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">感动得哭了！(T-T)</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">感动得我都哭了！(T-T)</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">茂</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有工作人员们</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">滋</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有全体工作人员</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的恭喜你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9274234/002-87972d22d4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9274234/002-87972d22d4.webp" alt="_var_mobile_Media_DCIM_130APPLE_IMG_0534.JPG" loading="lazy" width="757" height="1024"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今后也</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后也会</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">用令人惊叹的点子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和团队一起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">继续挑战下去！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">与团队伙伴一起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不断挑战下去！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

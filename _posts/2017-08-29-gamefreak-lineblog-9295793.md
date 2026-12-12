@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2017宝可梦世界大赛
+title: 【活动】2017宝可梦世界锦标赛（宝可梦中心）
 date: '2017-08-29'
 permalink: /gamefreak-director/lineblog-9295793/
 categories:
@@ -21,7 +21,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9295793
-gf_entry_title: 【活动】2017宝可梦世界大赛
+gf_entry_title: 【活动】2017宝可梦世界锦标赛（宝可梦中心）
 gf_original_title: ポケモン世界大会(ポケモンセンター)
 gf_archive: 2017-08
 gf_categories: []
@@ -33,11 +33,11 @@ gf_source_tags:
 - アナハイム
 - ピカチュウ
 - ポケモンセンター
-gf_translation_title: 【活动】2017宝可梦世界大赛
+gf_translation_title: 【活动】2017宝可梦世界锦标赛（宝可梦中心）
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录安纳海姆世界大赛会场的宝可梦中心，展示原创周边商品与可爱帽子，也分享开门前的陈列现场。
-description: 记录安纳海姆世界大赛会场的宝可梦中心，展示原创周边商品与可爱帽子，也分享开门前的陈列现场。
+translation_status: proofread
+summary: 增田顺一探访2017年阿纳海姆宝可梦世界锦标赛会场内的宝可梦中心，展示由Game Freak的吉田宏信设计的限定周边、抱着阿纳海姆椰子的眨眼皮卡丘玩偶与伊布帽子，并感谢工作人员在开门前精心布置陈列。
+description: 增田顺一探访2017年阿纳海姆宝可梦世界锦标赛会场内的宝可梦中心，展示由Game Freak的吉田宏信设计的限定周边、抱着阿纳海姆椰子的眨眼皮卡丘玩偶与伊布帽子，并感谢工作人员在开门前精心布置陈列。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン世界大会(ポケモンセンター)
@@ -47,16 +47,20 @@ source:
 entities:
   people:
   - 增田顺一
+  - 吉田宏信
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心
+  events:
+  - 宝可梦世界锦标赛2017
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦世界锦标赛</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在安纳海姆举办的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦世界大赛</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会场一角的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在阿纳海姆举办的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦世界大会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">位于会场一角的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -65,41 +69,41 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295793/001-c079518be9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295793/001-c079518be9.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2261.JPG" loading="lazy" width="1200" height="1600"></a></figure>眨眼皮卡丘！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">好可爱！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295793/002-9b36ef47ab.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295793/002-9b36ef47ab.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2258.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">手里拿着安纳海姆的椰子！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">手里抱着阿纳海姆的椰子！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295793/003-ec8fc6e39e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295793/003-ec8fc6e39e.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2257.JPG" loading="lazy" width="1200" height="1600"></a></figure>T恤、背包和帽子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都采用了 GAME FREAK吉田的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都采用了Game Freak吉田君的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">设计！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295793/004-a51075f01e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295793/004-a51075f01e.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2278.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">伊布和皮卡丘的帽子也</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">很有感觉！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">很不错呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295793/005-e92667cf61.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295793/005-e92667cf61.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2280.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">开门前</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">工作人员</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还帮忙可爱地陈列好了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把商品陈列得超级可爱哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真是太感谢了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家有没有什么在意的东西？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家有没有什么看中的东西呀？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">增田呢</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然戴上应该不合适</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但还是很在意伊布帽子（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然戴上大概不太合适</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">但还是对伊布帽子挺心动的（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在世界大赛的宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">看看周边商品</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">或许也是享受世界大赛的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在世界大会的宝可梦中心</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">逛逛周边商品</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">或许也是享受世界大会的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">方式之一呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

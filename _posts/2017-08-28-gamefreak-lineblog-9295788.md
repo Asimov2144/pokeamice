@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2017年宝可梦世界大会彩排
+title: 【日记】2017年宝可梦世界锦标赛彩排
 date: '2017-08-28'
 permalink: /gamefreak-director/lineblog-9295788/
 categories:
@@ -22,7 +22,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9295788
-gf_entry_title: 【日记】2017年宝可梦世界大会彩排
+gf_entry_title: 【日记】2017年宝可梦世界锦标赛彩排
 gf_original_title: ポケモン世界大会(リハーサル)
 gf_archive: 2017-08
 gf_categories: []
@@ -35,11 +35,11 @@ gf_source_tags:
 - WCS
 - アナハイム
 - ディズニー
-gf_translation_title: 【日记】2017年宝可梦世界大会彩排
+gf_translation_title: 【日记】2017年宝可梦世界锦标赛彩排
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录2017年宝可梦世界锦标赛在美国阿纳海姆的彩排，并分享迪士尼游玩与空荡会场的现场照片。
-description: 记录2017年宝可梦世界锦标赛在美国阿纳海姆的彩排，并分享迪士尼游玩与空荡会场的现场照片。
+translation_status: proofread
+summary: 增田顺一记录前往美国阿纳海姆参加2017年宝可梦世界锦标赛首日彩排的行程，先与同伴逛迪士尼加州冒险乐园打卡《赛车总动员》园区与尖叫摩天轮，随后在空无一人的宏大会场舞台上完成了影像与音乐衔接等彩排工作。
+description: 增田顺一记录前往美国阿纳海姆参加2017年宝可梦世界锦标赛首日彩排的行程，先与同伴逛迪士尼加州冒险乐园打卡《赛车总动员》园区与尖叫摩天轮，随后在空无一人的宏大会场舞台上完成了影像与音乐衔接等彩排工作。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン世界大会(リハーサル)
@@ -52,20 +52,22 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 2017年宝可梦世界锦标赛
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦世界锦标赛</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今年在北美的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">阿纳海姆举办了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">阿纳海姆举办！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">说到阿纳海姆</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会想起《Z高达》里的玛拉赛的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">说到阿纳海姆，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会联想到《Z高达》里马拉赛的，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大概只有增田吧？（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从洛杉矶出发大概一个半小时就能到的阿纳海姆</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从洛杉矶出发大约一个半小时车程的阿纳海姆，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">是以迪士尼乐园闻名的地方</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -74,38 +76,38 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">第一天在彩排开始前</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和大家一起去了迪士尼加州乐园！<br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">第一天在彩排开始前，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和大家一起去了迪士尼加州冒险乐园！<br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/001-6445f69627.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/001-6445f69627.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2235.JPG" loading="lazy" width="1202" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和第一次见到的尖叫摩天轮一起（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">摩天轮居然会在里面旋转，怎么可能（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和第一次见到的尖叫摩天轮合张影（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">摩天轮的轿厢居然会在里面晃荡打转，太不可思议了（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不去坐水上滑道</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而是躲在树荫下乘凉、等待拍照机会的那一派（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不坐水上滑道，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而是躲在树荫下乘凉、守着按快门时机的那一派（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/002-921ee0435f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/002-921ee0435f.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2212.JPG" loading="lazy" width="1202" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/003-55b07d45b2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/003-55b07d45b2.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2228.JPG" loading="lazy" width="1600" height="1200"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">拍到工作人员啦——（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正在汽车总动员区域时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">闪电麦坤来找我们了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正在《赛车总动员》园区逛着，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">闪电麦坤居然开过来了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/004-db178c1252.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/004-db178c1252.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2242.JPG" loading="lazy" width="1202" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">眼睛在动！！还在说话！是真的！<br>（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">眼睛在动！！还会说话！是本尊啊！<br>（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">板牙也来了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/005-6302b0a17f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/005-6302b0a17f.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2246.JPG" loading="lazy" width="1202" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">时机抓得真好！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">时机太巧了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">拍了好多自拍（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后增田就</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去工作了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着增田就</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">去工作啦（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -119,27 +121,27 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">安静得鸦雀无声</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/008-e50f51feb8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/008-e50f51feb8.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2263.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会展开怎样的对战呢？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这里会上演怎样的对战呢？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/009-9e12f7f462.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/009-9e12f7f462.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2264.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也就是说</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我们就在这个舞台上</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">进行了彩排！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/010-511bf2892e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/010-511bf2892e.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2274.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">从舞台上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">看向观众席就是这个感觉！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">望向观众席就是这种感觉！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9295788/011-4e9384263e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9295788/011-4e9384263e.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2268.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">相当宽敞</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是个很棒的会场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">很容易发挥！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">相当宽敞，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是个很棒的会场，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">发挥起来很顺手！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">连影像和音乐的时机</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也都彩排过了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">连影像和音乐的切入时机</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也都一一彩排过了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
