@@ -24,8 +24,8 @@ publication: Nintendo DREAM 特別付録
 issue: 『ポケモン誕生秘話 ポケットモンスターブラック・ホワイト 完全総集版』（2011年7月号 Vol.207 付録小冊子）
 publisher: 毎日コミュニケーションズ
 interviewer: Nintendo DREAM 特別付録 編集部
-dek: Nindori读者票选合众地区人气宝可梦与角色结果公布
-summary: 《Nintendo DREAM》2011年7月号附录公布合众地区宝可梦与人物角色人气投票结果，应募约1500票，为杂志史上规模最大。宝可梦部门每人可投3票，水晶灯火灵以286票居首，风妖精、莱希拉姆分列二三名，三首恶龙为男性票第一；人物部门每人可投2票，等离子团的王N以366票夺冠，地铁总管北尚、南厦列二三名。文中还介绍了水晶灯火灵、风妖精、莱希拉姆的获取方法与对战用法，以及N、北尚、南厦的名场面。
+dek: 《Nintendo DREAM》读者票选合众地区人气宝可梦与角色结果公布
+summary: 《Nintendo DREAM》2011年7月号附录公布合众地区宝可梦与人物角色人气投票结果，收到约1500份投稿，为该刊史上规模最大。宝可梦部门每人可投3票，水晶灯火灵以286票居首，风妖精、莱希拉姆分列二三名，三首恶龙为男性票第一；人物角色部门每人可投2票，等离子队之王N以366票夺冠，地铁总控官北尚、南厦分列二三名。文中还介绍了水晶灯火灵、风妖精、莱希拉姆的获取方法与对战用法，以及N、北尚、南厦的名场面。
 source_pages: P.4–P.17（10 页；2048px 页图）
 source:
   title: 『ポケモン誕生秘話 完全総集版』ポケモン人気投票・人物キャラ部門 結果発表＆TOP3おめでとう企画
@@ -38,12 +38,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照原刊页图复核正文、图注、附栏及阅读顺序；封面按图版保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -79,8 +80,8 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "ニンドリ読者が選ぶ!! イッシュ地ポケモン人気"
-    translation: "由《Nintendo DREAM》读者评选！合众地区宝可梦人气投票"
-    comment: Nindori为《Nintendo DREAM》杂志的昵称
+    translation: "《Nintendo DREAM》读者票选！！合众地区宝可梦人气投票"
+    comment: "原文“ニンドリ”（Nindori）为《Nintendo DREAM》杂志的昵称。"
     scan_box:
       - 415
       - 78
@@ -129,7 +130,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "←1位はなんとシャンデラ!! しかも2位に100票以上の差をつける圧勝で、正直編集部もビックリ。ゴージャスなフォルムや味のある表情、そしてバトルでの強さが、女性を中心に幅広い人気を呼んだ模様だ"
-    translation: "←第1名竟然是水晶灯火灵!! 而且以领先第2名100票以上的压倒性优势获胜，说实话编辑部也吓了一跳。华丽的造型、有味道的表情，再加上对战中的实力，似乎赢得了以女性为中心的广泛人气"
+    translation: "←第1名竟然是水晶灯火灵！！而且以领先第2名100票以上的压倒性优势夺冠，说实话连编辑部都大吃一惊。华丽的外形、饶有韵味的神情，再加上对战中的强悍实力，看来赢得了以女性为主的广泛喜爱。"
     scan_box:
       - 611
       - 688
@@ -145,7 +146,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "↓こちらもバトルでおなじみ。モコモコとしたかわいい見た目に反し、トリッキーな戦法で相手を苦しめる。そのギャップがたまらん!167票"
-    translation: "↓这位在对战中也是熟面孔。与毛茸茸的可爱外表相反，用诡诈的战术折磨对手。这种反差让人受不了!167票"
+    translation: "↓这位同样是对战中的熟面孔。与毛茸茸的可爱外表相反，它擅长用刁钻多变的战术让对手吃尽苦头，这份反差真是让人欲罢不能！ 167票"
     scan_box:
       - 947
       - 481
@@ -205,7 +206,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "応募総数約1500!! 投票ありがとう!→この人気投票はニンドリ5月号で開催されたもので、イッシュ地方のポケモン152+1匹に対し3票、人物キャラ31人に対し2票を自由に投票できました投票は5月号で開催"
-    translation: "应募总数约1500!! 感谢投票!→这个人气投票是在Nindori5月号举办的，可以对合众地区的宝可梦152+1只自由投3票、对人物角色31人自由投2票。投票在5月号举办"
+    translation: "总投稿数约1500份！！感谢大家踊跃投票！ →本次人气投票于《Nintendo DREAM》5月号举办，读者可从合众地区的152+1只宝可梦中自由投出3票，并从31位人物角色中自由投出2票。 投票举办于5月号"
     scan_box:
       - 127
       - 1575
@@ -221,7 +222,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "←『ポケットモンスターブラック』のパッケージを飾る伝説のポケモンが3位に! ちなみにレシラムとゼクロムだと、男性はゼクロム、女性はレシラムの方が人気が高かった"
-    translation: "←登上《宝可梦 黑》包装的传说宝可梦获得第3名! 顺带一提，就莱希拉姆和捷克罗姆而言，男性更喜欢捷克罗姆，女性更喜欢莱希拉姆"
+    translation: "←登上《宝可梦 黑》包装封面的传说的宝可梦拿下第3名！顺带一提，在莱希拉姆与捷克罗姆之间，男性更青睐捷克罗姆，女性则更偏爱莱希拉姆。"
     scan_box:
       - 1375
       - 1571
@@ -304,8 +305,8 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "5月号で開催されたポケモン人気投票。応募総数約1500は、これまでニンドリで開催された人気投票でも最大規模でした!! 1人あたり3票を自由に投票できたシステムが、結果にどう反映されるか…。まずはポケモン部門上位30匹を発表!!"
-    translation: "5月号举办的宝可梦人气投票。收到约1500份投票，是至今Nindori举办的人气投票中规模最大的一次！！每人可自由投3票的机制，会如何反映在结果上……首先公布宝可梦部门的前30名！！"
-    comment: Nindori为Nintendo DREAM杂志的昵称。
+    translation: "5月号举办的宝可梦人气投票共收到约1500份投稿，创下了《Nintendo DREAM》历届人气投票的最大规模！！每人可自由投出3票的规则，究竟会在结果中呈现怎样的走势……首先公布宝可梦部门的前30名！！"
+    comment: "原文“ニンドリ”（Nindori）为《Nintendo DREAM》杂志的昵称。"
     scan_box:
       - 791
       - 106
@@ -321,7 +322,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ↓プニプニとしたボディが女性に大人気！バトルでは「トリックルーム」チームで猛威を振るう、強くてかわいいニクいやつ
-    translation: ↓软乎乎的身体在女性中大人气！对战中在「戏法空间」队伍里大显身手，又强又可爱的家伙
+    translation: "↓软乎乎的身体在女性中大受欢迎！对战中则常在“戏法空间”队伍里大显神威，是个又强又可爱、让人又爱又恨的家伙。"
     scan_box:
       - 44
       - 485
@@ -404,7 +405,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "←ストーリーの終盤に登場し、苦しめられたプレイヤーも多いはず。悪そうで強いというストレートな魅力で、男性人気No.1!!"
-    translation: ←在故事终盘登场，想必让不少玩家吃尽苦头。以坏而强的直白魅力，获得男性人气No.1！！
+    translation: "←它在剧情后期登场，想必曾让不少玩家吃尽苦头。凭借“看着就不好惹又强悍”的直白魅力，斩获男性人气No.1！！"
     scan_box:
       - 1354
       - 817
@@ -448,7 +449,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: →ツタージャの最終進化形であるジャローダが6位に！ ヨーロッパの騎士をイメージさせる、高貴かつ偉そう？なフォルムで人気に
-    translation: →藤藤蛇的最终进化形君主蛇排在第6名！以令人联想到欧洲骑士的高贵又似乎很傲慢？的外形获得人气
+    translation: "→藤藤蛇的最终进化形君主蛇位列第6名！它那令人联想到欧洲骑士、高贵又带点傲气（？）的外形赢得了极高人气。"
     scan_box:
       - 461
       - 1284
@@ -464,7 +465,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ←最初に選べる3匹の中でトップとなったのがツタージャ！ジャローダとセットで投票した人も多かったぞ
-    translation: ←最初可选的3只中排名最高的是藤藤蛇！与君主蛇成套投票的人也很多
+    translation: "←在最初可选的3只宝可梦中拔得头筹的是藤藤蛇！把它和君主蛇成对一起投票的读者也很多哦。"
     scan_box:
       - 450
       - 1423
@@ -497,7 +498,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "←ミジュマルと同数の8位にバチュルが!! 戦闘中のブルブルと震えるようなしぐさがカワイイ！という声多数"
-    translation: ←与水水獭并列第8名的是电电虫！！战斗中哆哆嗦嗦发抖般的动作很可爱！这样的声音很多
+    translation: "←与水水獭同票并列第8名的是电电虫！！许多读者表示“战斗中颤巍巍发抖的小动作太可爱了！”。"
     scan_box:
       - 1091
       - 1358
@@ -591,7 +592,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: →ツタージャに続く8位にミジュマルが入賞！ まじめそうな表情とへの字のお口が印象的
-    translation: →继藤藤蛇之后，水水獭获得第8名！认真的表情和抿成倒八字形的嘴令人印象深刻
+    translation: "→紧随藤藤蛇之后，水水獭拿下第8名！一脸认真的神情和抿成倒八字的小嘴令人印象深刻。"
     scan_box:
       - 44
       - 1858
@@ -652,7 +653,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: →にしだあつこさんが、エルフーンとともにデザインしたドレディアもトップ10入り！ お嬢様っぽい姿が魅力的
-    translation: "→与风妖精同由西田敦子设计的裙儿小姐也进入前十！大小姐般的身姿很有魅力"
+    translation: "→与风妖精同由西田敦子设计的裙儿小姐也跻身前十！大小姐般的身姿颇具魅力。"
     scan_box:
       - 844
       - 1837
@@ -697,7 +698,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "80票→8位のバチュルに続き、進化形のデンチュラも12位に。大健闘だ!!"
-    translation: 80票→继第8名的电电虫之后，其进化形电蜘蛛也位列第12名。表现相当出色！！
+    translation: "80票 →继第8名的电电虫之后，它的进化形电蜘蛛也跻身第12名，表现相当出色！！"
     scan_box:
       - 786
       - 164
@@ -757,7 +758,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 85票→『ポケモンホワイト』のパッケージを飾ったゼクロムは11位に入賞！
-    translation: 85票→登上《宝可梦 白》包装封面的捷克罗姆获得第11名！
+    translation: "85票 →登上《宝可梦 白》包装封面的捷克罗姆位列第11名！"
     scan_box:
       - 113
       - 303
@@ -817,7 +818,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →太陽をイメージさせるフォルムとその強さが人気に。バトルでも大活躍
-    translation: →让人联想到太阳的外形与其实力使其广受欢迎。在对战中也非常活跃
+    translation: "→令人联想到太阳的外形与强悍实力为它赢得了人气，在对战中也十分活跃。"
     scan_box:
       - 812
       - 551
@@ -882,7 +883,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ←むし・どくタイプのポケモンが上位に来るのは珍しい。カッコイイぜ！
-    translation: ←虫·毒属性的宝可梦能进入上位实属罕见。真帅！
+    translation: "←虫·毒属性的宝可梦能跻身前列实属罕见，太帅啦！"
     scan_box:
       - 770
       - 827
@@ -947,7 +948,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ↑3種のさるポケモンの中ではヤナップが最上位に。この表情がイイ！
-    translation: ↑在3种猴子宝可梦中花椰猴排名最高。这个表情真不错！
+    translation: "↑在3种猴子宝可梦中，花椰猴排名最高。这副表情真不错！"
     scan_box:
       - 113
       - 1094
@@ -1105,7 +1106,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →去年の夏のポケモン映画で大活躍！ 特性「イリュージョン」にも驚き
-    translation: →在去年夏天的宝可梦电影中大显身手！特性「幻觉」也令人惊讶
+    translation: "→在去年夏天的宝可梦电影中大显身手！特性“幻觉”也令人惊艳。"
     scan_box:
       - 880
       - 1432
@@ -1121,7 +1122,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ↑見た目はとにかくかわいいが、ライモンジムで苦しめられた人も多そう
-    translation: ↑外表总之很可爱，但在雷文道馆被它折磨的人似乎也很多
+    translation: "↑外表怎么看都非常可爱，不过在雷文道馆被它折磨过的玩家似乎也不少。"
     scan_box:
       - 116
       - 1479
@@ -1137,7 +1138,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →今年のポケモン映画の特別前売券を買うと、プレゼントされるぞ！
-    translation: →购买今年宝可梦电影的特别预售票，就能获赠它！
+    translation: "→购买今年宝可梦电影的特别预售票，就能获赠一只哦！"
     scan_box:
       - 523
       - 1511
@@ -1153,7 +1154,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ←シャンデラの進化前の姿であるヒトモシも入賞。あの口がたまらん！
-    translation: "←水晶灯火灵的进化前形态烛光灵也入选。那张嘴实在让人受不了！"
+    translation: "←水晶灯火灵的进化前形态烛光灵也榜上有名。那张小嘴真是让人欲罢不能！"
     scan_box:
       - 306
       - 1622
@@ -1251,7 +1252,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →アララギ博士とともにゲーム開始直後に登場したのが印象的でした
-    translation: "→与红豆杉博士一同在游戏刚开始时登场，令人印象深刻"
+    translation: "→游戏伊始便与红豆杉博士一同登场，令人印象深刻。"
     scan_box:
       - 973
       - 1647
@@ -1339,7 +1340,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←クールな雰囲気のあくタイプは人気がある。キリキザンも上位入賞！
-    translation: ←冷酷氛围的恶属性很受欢迎。劈斩司令也进入了上位！
+    translation: "←气质冷峻的恶属性一向很受欢迎，劈斩司令也成功跻身前列！"
     scan_box:
       - 1160
       - 72
@@ -1371,7 +1372,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←いかにも強そうなドラゴンタイプのポケモン。やっぱり頼りになるぜ！
-    translation: ←一看就很强的龙属性宝可梦。果然靠得住！
+    translation: "←一看就实力强劲的龙属性宝可梦，果然靠得住！"
     scan_box:
       - 347
       - 88
@@ -1403,7 +1404,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 58票25位 タブンネヒヤリングポケモン●ノーマル↑優しい表情で人気に。経験値もいっぱいくれました
-    translation: 58票第25名 差不多娃娃 听力宝可梦●一般↑以温柔的表情赢得人气。也给了我们很多经验值
+    translation: "58票 第25名 差不多娃娃 听力宝可梦●一般 ↑以温柔的神情赢得人气，还给了我们海量经验值呢。"
     scan_box:
       - 1083
       - 444
@@ -1419,7 +1420,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←なんとも味のある表情が人気を呼び、上位入賞！
-    translation: ←别有一番韵味的神情引来人气，跻身前列！
+    translation: "←别有一番韵味的表情赢得了不少人气，成功跻身前列！"
     scan_box:
       - 347
       - 629
@@ -1435,7 +1436,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 62票23位 オタマロおたまポケモン●みず
-    translation: 62票第23名 圆蝌蚪 蝌蚪宝可梦●水
+    translation: "62票 第23名 圆蝌蚪 蝌蚪宝可梦●水"
     scan_box:
       - 47
       - 752
@@ -1451,7 +1452,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 61票24位 ダイケンキかんろくポケモン●みず↑ミジュマルの最終進化形。りりしい見た目がいいね
-    translation: 61票第24名 大剑鬼 威严宝可梦●水↑水水獭的最终进化形。凛然的外表很不错
+    translation: "61票 第24名 大剑鬼 威严宝可梦●水 ↑水水獭的最终进化形，英气凛然的外表相当帅气。"
     scan_box:
       - 671
       - 657
@@ -1467,7 +1468,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 53票27位 マッギョトラップポケモン●じめん・でんき
-    translation: 53票第27名 泥巴鱼 陷阱宝可梦●地面·电
+    translation: "53票 第27名 泥巴鱼 陷阱宝可梦●地面·电"
     scan_box:
       - 1055
       - 760
@@ -1483,7 +1484,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 26位 ゾロアわるぎつねポケモン●あく↑ゾロアークとともに上位に。ワルっぽいけどかわいい！
-    translation: 第26名 索罗亚 恶狐宝可梦●恶↑与索罗亚克一同跻身前列。虽然有点坏坏的样子但很可爱！
+    translation: "第26名 索罗亚 恶狐宝可梦●恶 ↑与索罗亚克一同跻身前列，坏坏的样子却很可爱！"
     scan_box:
       - 272
       - 930
@@ -1499,7 +1500,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: →3票まとめて入れた人が多かった。好きな人は大好き！
-    translation: →把3票一起投给它的人很多。喜欢的人非常喜欢！
+    translation: "→把3票全都投给它的读者不在少数，喜欢它的人爱得深沉！"
     scan_box:
       - 736
       - 938
@@ -1531,7 +1532,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 52票28位 コジョンドぶじゅつポケモン●かくとう←ゴツくないかくとうタイプのポケモンは意外と貴重
-    translation: 52票第28名 师父鼬 武术宝可梦●格斗←不粗犷的格斗属性宝可梦意外地珍贵
+    translation: "52票 第28名 师父鼬 武术宝可梦●格斗 ←造型不走粗犷路线的格斗属性宝可梦意外地珍贵。"
     scan_box:
       - 59
       - 1210
@@ -1547,7 +1548,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 48票29位 デスカーンかんおけポケモン●ゴースト→一見怖そうだけど、意外と愛きょうのある顔だよね
-    translation: 48票第29名 迭失棺 棺木宝可梦●幽灵→乍看之下很可怕，但意外地有一张讨喜的脸呢
+    translation: "48票 第29名 迭失棺 棺木宝可梦●幽灵 →乍看之下有些渗人，其实意外地长着一张颇为讨喜的脸呢。"
     scan_box:
       - 472
       - 1278
@@ -1563,7 +1564,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 47票30位 バイバニラブリザードポケモン●こおり←なんともおいしそうなポケモン。夏には大人気？
-    translation: 47票第30名 双倍多多冰 暴风雪宝可梦●冰←看起来非常美味的宝可梦。夏天会大受欢迎？
+    translation: "47票 第30名 双倍多多冰 暴风雪宝可梦●冰 ←看着就让人垂涎欲滴的宝可梦，到了夏天会不会大受欢迎？"
     scan_box:
       - 1030
       - 1077
@@ -1580,7 +1581,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 総評 「かわいい」「バトルに強い」が上位に？
-    translation: 总评 “可爱”“对战强”占据上位？
+    translation: "总评 “可爱”与“对战强”占据前列？"
     scan_box:
       - 78
       - 1468
@@ -1596,7 +1597,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "というわけで、圧倒的な強さを見せたシャンデラがみごと1位に!! 今回の人気投票は男性より女性の投票の方が多かったので、女性に人気のポケモンが全体的に上位に入っている。シャンデラ、エルフーン、ランクルスはまさにその典型といえよう。また、かわいいだけでなく「強い」ことも人気の条件。シャンデラ、エルフーン、ランクルス、サザンドラなどは、Wi-Fiでの通信対戦でもよく見かけるポケモンで、バトルをやり込むプレイヤーにはおなじみ。「かわいい」だけでなく「強く」ないと、ニンドリ読者のハートはつかめないのだ。さらに注目したいのが、むしタイプのポケモンの躍進。8位のバチュルを筆頭に、デンチュラ、ペンドラー、ウルガモスがランクインを果たした。リアルに虫っぽいと、女性からは敬遠されそうだが…。デザインのバランスがうまく取れていたということか。"
-    translation: "就这样，展现出压倒性强度的水晶灯火灵以出色的表现拿下第1名！！这次的人气投票中女性投票多于男性，因此受女性欢迎的宝可梦整体上排名靠前。水晶灯火灵、风妖精、人造细胞卵正是其典型代表。此外，不仅是可爱，「强」也是受欢迎的条件。水晶灯火灵、风妖精、人造细胞卵、三首恶龙等，在Wi-Fi通信对战中也是常见的宝可梦，是深入钻研对战的玩家所熟悉的。光靠「可爱」而不「强」，是抓不住Nintendo DREAM读者的心的。更值得关注的是虫属性宝可梦的跃进。以第8名的电电虫为首，电蜘蛛、蜈蚣王、火神蛾都成功上榜。若做得太像真实的虫子，似乎会被女性敬而远之……这或许说明它们在设计上取得了良好的平衡。"
+    translation: "就这样，展现出压倒性优势的水晶灯火灵毫无悬念地夺得第1名！！由于本次人气投票中女性投票数高于男性，受女性青睐的宝可梦整体排名靠前，水晶灯火灵、风妖精、人造细胞卵正是其中的典型代表。此外，不止要可爱，“强悍”同样是走红的关键条件。水晶灯火灵、风妖精、人造细胞卵、三首恶龙等都是Wi-Fi联机对战中的常客，深受钻研对战的玩家所熟悉——光靠“可爱”而不够“强”，是俘获不了《Nintendo DREAM》读者芳心的。更值得关注的是虫属性宝可梦的强势崛起：以第8名的电电虫为首，电蜘蛛、蜈蚣王、火神蛾皆榜上有名。虫属性宝可梦若设计得过于写实，按理说容易被女性敬而远之……这或许正说明它们在设计上拿捏住了绝佳的平衡。"
     scan_box:
       - 91
       - 1538
@@ -1652,7 +1653,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "首位争いは白熱の展開に!! 人物キャラ部門 1位プラズマ団の王N"
-    translation: "首位之争进入白热化！！ 人物角色部门 第1名 等离子队的王N"
+    translation: "榜首之争进入白热化！！ 人物角色部门 第1名 等离子队之王 N"
     scan_box:
       - 43
       - 41
@@ -1684,7 +1685,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "→ノボリの猛追をかわし、Nがみごとに1位を獲得!! プラズマ団の王でありながら、あまりに純粋で、それゆえに悩むN。強さともろさが同居するような危うさが、多くのファンの共感を呼んだ"
-    translation: "→甩开北尚的猛烈追赶，N出色地夺得第1名！！身为等离子队的王，却过于纯粹，也因此而苦恼的N。强大与脆弱并存的危险感，引起了众多粉丝的共鸣"
+    translation: "→顶住北尚的猛烈追赶，N漂亮地摘得第1名！！身为等离子队之王，却因过于纯粹而深陷苦恼。他身上那份强大与脆弱并存的危险气质，引发了众多粉丝的共鸣。"
     scan_box:
       - 343
       - 532
@@ -1701,7 +1702,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 2位 348サブウェイマスターノボリ
-    translation: 第2名 348 地铁总管北尚
+    translation: "第2名 348票 地铁总控官 北尚"
     scan_box:
       - 1253
       - 78
@@ -1717,7 +1718,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "←バトルサブウェイにしか出てこないにもかかわらず、ネットを中心に大人気!! この人気投票でも堂々の2位に食い込む"
-    translation: ←尽管只在对战地铁中登场，却在网络上拥有超高人气！！在这次人气投票中也堂堂进入第2名
+    translation: "←尽管只在对战地铁中登场，却以网络为中心爆发出超高人气！！在本次人气投票中也强势冲上第2名。"
     scan_box:
       - 1256
       - 373
@@ -1734,7 +1735,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 3位サブウェイマスタークダリ 298票
-    translation: 第3名 地铁总管南厦 298票
+    translation: "第3名 地铁总控官 南厦 298票"
     scan_box:
       - 885
       - 733
@@ -1750,7 +1751,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "→サブウェイマスターの2人が2位&3位に!! 双子のノボリには及ばなかったものの、約300票集めての3位は立派"
-    translation: →两位地铁总管分别拿下第2名和第3名！！虽然不及双胞胎中的北尚，但聚集约300票获得第3名也很了不起
+    translation: "→两位地铁总控官包揽了第2名和第3名！！虽然不及双胞胎兄弟北尚，但以近300票拿下第3名也相当了不起。"
     scan_box:
       - 890
       - 999
@@ -1767,7 +1768,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 4位フキヨセシティ ジムリーダーフウロ 165票
-    translation: 第4名 吹寄市 道馆馆主风露 165票
+    translation: "第4名 吹寄市道馆馆主 风露 165票"
     scan_box:
       - 343
       - 1511
@@ -1783,7 +1784,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ↑男性からの圧倒的な人気を追い風に4位入賞。このムッチリ感が人気の秘訣?
-    translation: ↑借助来自男性的压倒性人气获得第4名。这份丰满感是受欢迎的秘诀？
+    translation: "↑乘着男性读者压倒性人气的顺风跻身第4名，这份丰满感就是受欢迎的秘诀吗？"
     scan_box:
       - 343
       - 1860
@@ -1800,8 +1801,8 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 5位ライモンシティ ジムリーダーカミツレ 155票
-    translation: 第5名 雷文市 道馆馆主小菊儿 155票
-    comment: 小菊儿是《宝可梦 黑／白》中雷文道馆的馆主，使用电属性宝可梦。
+    translation: "第5名 雷文市道馆馆主 小菊儿 155票"
+    comment: "小菊儿是《宝可梦 黑·白》中雷文道馆的馆主，擅长电属性宝可梦。"
     scan_box:
       - 766
       - 1628
@@ -1817,7 +1818,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ↑フウロと異なり、男性だけでなく女性票も多かったのがカミツレ。かっこいい美しさだ
-    translation: "↑与风露不同，不仅男性，女性投票也很多的是小菊儿。是帅气的美丽。"
+    translation: "↑与风露不同，小菊儿不仅收获了男性票，女性票同样众多，展现出一种飒爽帅气的美。"
     scan_box:
       - 766
       - 1884
@@ -1834,8 +1835,8 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 6位主人公の幼なじみチェレン 141票
-    translation: 第6名 主角的青梅竹马黑连 141票
-    comment: 黑连是《宝可梦 黑／白》中主角的青梅竹马之一。
+    translation: "第6名 主角的青梅竹马 黑连 141票"
+    comment: "黑连是《宝可梦 黑·白》中主角的青梅竹马之一。"
     scan_box:
       - 1194
       - 1274
@@ -1851,7 +1852,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ↑過去の幼なじみにはない、理知的な雰囲気が漂う。デントをわずかに抑えて6位に
-    translation: ↑有着过去青梅竹马所没有的理性氛围。以微弱优势压过天桐，位列第6名。
+    translation: "↑身上散发着历代青梅竹马所未曾有过的理智知性气质，以微弱优势力压天桐，位列第6名。"
     scan_box:
       - 1194
       - 1860
@@ -1867,7 +1868,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "続いて人物キャラ部門の結果を発表! エントリーが31人とポケモンに比べてかなり少なかったので、こちらは1人あたり2票を投票できるシステムでした。首位争いは予想外の大接戦に!!"
-    translation: 接下来公布人物角色部门的结果！由于参选者只有31人，比宝可梦少得多，所以这边采用了每人可投2票的机制。首位之争出乎意料地激烈！！
+    translation: "接下来公布人物角色部门的结果！由于入围角色仅有31位，比宝可梦少得多，因此该部门采用了每人可投2票的规则。榜首之争演变成了一场出乎意料的拉锯大战！！"
     scan_box:
       - 43
       - 1458
@@ -1895,7 +1896,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ←これまでになく活発そうな女の子主人公。共感を感じた女性プレイヤーも多かった？
-    translation: ←前所未有地显得活泼的女孩子主角。产生共鸣的女性玩家也很多？
+    translation: "←前所未有地活泼开朗的女孩主角，或许也让不少女性玩家产生了共鸣？"
     scan_box:
       - 1363
       - 106
@@ -1911,7 +1912,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 128票→お父さんとの葛藤や「やめたげてよう！」など、印象的なエピソードが多かった
-    translation: 128票→与父亲之间的纠葛以及「别这样了啦！」等，令人印象深刻的桥段很多。
+    translation: "128票 →与父亲之间的矛盾纠葛，以及那句“别再这样对它啦！”等，令人印象深刻的剧情桥段非常多。"
     scan_box:
       - 756
       - 211
@@ -1927,7 +1928,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: →プレイヤーの分身である主人公も人気。これまでの作品より年齢が高めのイメージだ
-    translation: →作为玩家分身的主角也很受欢迎。给人的印象比以往作品年龄更大。
+    translation: "→作为玩家分身的主角同样颇受欢迎，整体形象显得比历代作品更为年长。"
     scan_box:
       - 372
       - 106
@@ -1943,7 +1944,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: →サンヨウジムリーダーの3人の中では突出した人気。あの穏やかな感じがいいのかな？
-    translation: →在三曜道馆馆主三人中人气格外突出。是那种温和的感觉讨人喜欢吗？
+    translation: "→在三曜道馆的三位馆主中人气格外突出，大概是那股温和儒雅的气质特别讨喜吧？"
     scan_box:
       - 59
       - 211
@@ -1959,7 +1960,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 8位137票男の子主人公
-    translation: 第8名 137票 男孩子主角
+    translation: "第8名 137票 男孩主角"
     scan_box:
       - 366
       - 426
@@ -2007,7 +2008,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 9位●主人公の幼なじみベル
-    translation: "第9名●主角的儿时伙伴 白露"
+    translation: "第9名●主角的青梅竹马 白露"
     scan_box:
       - 778
       - 569
@@ -2023,7 +2024,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 10位126票女の子主人公
-    translation: 第10位 126票 女主角
+    translation: "第10名 126票 女孩主角"
     scan_box:
       - 1082
       - 475
@@ -2055,7 +2056,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 11位●ポケモンリーグ四天王ギーマ↑カトレアとのデッドヒートを制し、ポケモンリーグ四天王内トップの椅子を確保！
-    translation: "第11位●宝可梦联盟四天王越橘 ↑在与嘉德丽雅的激烈竞争中胜出，确保了宝可梦联盟四天王中头把交椅！"
+    translation: "第11名●宝可梦联盟四天王 越橘 ↑在与嘉德丽雅的激烈角逐中惊险胜出，坐稳了宝可梦联盟四天王的头把交椅！"
     scan_box:
       - 59
       - 1163
@@ -2071,7 +2072,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 12位123票●ポケモンリーグ四天王カトレア
-    translation: 第12位 123票●宝可梦联盟四天王嘉德丽雅
+    translation: "第12名 123票●宝可梦联盟四天王 嘉德丽雅"
     scan_box:
       - 363
       - 1245
@@ -2087,7 +2088,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "←過去作に登場したカトレアが、成長した姿で四天王に!!"
-    translation: ←过去作品中登场过的嘉德丽雅，以成长后的姿态成为四天王！！
+    translation: "←曾在往期作品中登场的嘉德丽雅，如今以成长后的姿态成为了四天王！！"
     scan_box:
       - 597
       - 782
@@ -2119,7 +2120,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "13位●シンオウ地方チャンピオンシロナ↑エンディング後にサザナミタウンで会えるシロナ。他地方からのゲスト参戦ながらみごと上位に"
-    translation: 第13位●神奥地区冠军竹兰 ↑结局后可在涟漪镇见到竹兰。虽是来自其他地区的客串参战，却漂亮地跻身上位
+    translation: "第13名●神奥地区冠军 竹兰 ↑通关后便可在涟漪镇见到她。虽是从其他地区客串参战，却依然漂亮地跻身前列。"
     scan_box:
       - 675
       - 1122
@@ -2167,7 +2168,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: →ヒウンシティのイケメンジムリーダー。女性票が圧倒的でした
-    translation: →飞云市的帅哥道馆馆主。女性票占压倒性多数
+    translation: "→飞云市的帅哥道馆馆主，女性票占压倒性多数。"
     scan_box:
       - 944
       - 918
@@ -2199,7 +2200,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 15位●ソウリュウシティ ジムリーダーアイリス↑戦えるのは『ポケモンホワイト』のみ。アニメでも大活躍のキャラだ
-    translation: 第15名●双龙市道馆馆主 艾莉丝↑仅《宝可梦 白》中可对战。在动画中也非常活跃的角色
+    translation: "第15名●双龙市道馆馆主 艾莉丝 ↑仅在《宝可梦 白》中能与她交手，也是在动画里大放异彩的角色。"
     scan_box:
       - 1191
       - 1143
@@ -2216,7 +2217,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 総評 男女から支持を集めたNが1位！
-    translation: 总评 男女支持集于一身的N获得第1名！
+    translation: "总评 广受男女玩家支持的N夺得第1名！"
     scan_box:
       - 66
       - 1470
@@ -2232,7 +2233,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: Nが人気なのはわかるが、物語の本筋に関わらないノボリとクダリがここまで人気だとは…。これがキャラデザインの力というものか。ただ男女双方からバランスよく票を集めたNに対し、ノボリとクダリは女性票が圧倒的多数。またサブウェイマスターはノボリとクダリに1票ずつ入れた人が多かったが、Nは2票まとめて入れた人が多いように感じた。その辺りが最終的に1位と2位の差に表れたようだ。
-    translation: N受欢迎可以理解，但和故事主线无关的北尚与南厦竟也如此受欢迎……这就是角色设计的力量吗。不过，N在男女双方都均衡地获得了票数，而北尚与南厦则是女性票占压倒性多数。另外，地铁总管方面，给北尚和南厦各投1票的人很多，而N则感觉很多人是两票一起投的。这一点最终似乎体现在了第1名和第2名的差距上。
+    translation: "N的高人气自在情理之中，但与故事主线毫无关联的北尚和南厦竟也如此受欢迎……这大概就是角色设计的力量吧。不过，相较于男女票分布均衡的N，北尚与南厦则是女性票占压倒性多数。此外，支持地铁总控官的读者大多给北尚和南厦各投了1票，而投给N的读者中，似乎不少人把2票全都集中投给了他。这一点最终也体现在了第1名与第2名的票差上。"
     scan_box:
       - 91
       - 1540
@@ -2248,7 +2249,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 興味深かったのが男女主人公の人気。一般的に男性は女性キャラ、女性は男性キャラに投票しがちだが、主人公に関しては男性は男の子主人公、女性は女の子主人公と、同性の方が人気が高かった。「自分の分身」として遊ぶうちに愛着が湧くのだろう。女性キャラで上位に入ったフウロとカミツレは、男女で票の傾向がまったく違っていて面白い。フウロはとにかく男性票が多かった！
-    translation: "有趣的是男女主人公的人气。一般来说男性容易投给女性角色、女性容易投给男性角色，但关于主人公，男性投给男孩子主人公、女性投给女孩子主人公，同性的支持率更高。大概是在作为「自己的分身」游玩的过程中产生了感情吧。在女性角色中进入前列的风露和小菊儿，男女投票倾向完全不同，很有意思。风露总之男性票非常多！"
+    translation: "颇有意思的是男女主角的人气分布。一般而言，男性倾向于投给女性角色、女性倾向于投给男性角色，但唯独主角是个例外：男性更支持男孩主角，女性更支持女孩主角，反倒是同性人气更高。大概是在将其视作“自己的分身”游玩的过程中日久生情了吧。跻身女性角色前列的风露与小菊儿，在男女投票倾向上的截然不同也相当耐人寻味——风露的男性票实在多得惊人！"
     scan_box:
       - 456
       - 1540
@@ -2264,7 +2265,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "●男性票ベスト5\n1 フウロ\n2 N\n3 男の子主人公\n4 カミツレ\n5 ベル"
-    translation: "●男性票前5名\n1 风露\n2 N\n3 男孩子主人公\n4 小菊儿\n5 白露"
+    translation: "●男性票前5名\n1 风露\n2 N\n3 男孩主角\n4 小菊儿\n5 白露"
     scan_box:
       - 816
       - 1491
@@ -2325,7 +2326,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "特別企画として、人気投票1位をまるまる1ページ、2位と3位を半ページずつを使って特集!! ファン必見ですよ!"
-    translation: 作为特别企划，人气投票第1名用整整1页、第2名和第3名各用半页来特集！！粉丝必看！
+    translation: "作为特别企划，我们将用整整1页篇幅为第1名制作特辑，第2名与第3名则各占半页！！粉丝绝对不容错过哦！"
     scan_box:
       - 116
       - 360
@@ -2342,7 +2343,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ニンドリNo.1に輝く魅惑の炎イッシュ図鑑No.115 いざないポケモンシャンデラ
-    translation: 荣登Nindori No.1的魅惑之炎 合众图鉴No.115 引诱宝可梦水晶灯火灵
+    translation: "荣登《Nintendo DREAM》No.1的魅惑之炎 合众图鉴No.115 引诱宝可梦 水晶灯火灵"
     scan_box:
       - 653
       - 86
@@ -2422,7 +2423,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "シャンデラがこんなに、特に女性に大人気だったとは…。そもそもヒトモシの時点でかわいい。あのプニョンとした口は反則だ。シャンデラまで進化すると、かわいいだけでなくゴージャス感もプラス。バトル中は炎とともにシャンデラ自身も左右にユラユラと揺れ、シャンデリアらしさを演出する。この見た目で強い!というギャップもいいのだろう。"
-    translation: "没想到水晶灯火灵竟然如此受欢迎，尤其是在女性玩家中……。其实在烛光灵阶段就已经很可爱了。那张圆嘟嘟的嘴简直是犯规。进化到水晶灯火灵之后，不只是可爱，还多了华丽感。战斗中它会和火焰一起左右摇晃，营造出吊灯的感觉。顶着这副外表却很强！这种反差大概也是它受欢迎的原因。"
+    translation: "真没想到水晶灯火灵竟然如此受欢迎，尤其是在女性读者当中……其实从烛光灵阶段起它就已经很可爱了，那张圆嘟嘟的小嘴简直犯规。进化为水晶灯火灵后，不仅保留了可爱，还增添了几分华丽感。对战时它会随着摇曳的火焰一同左右轻摆，尽显枝形吊灯的韵味。“顶着这副外表居然这么强！”这份反差或许正是它的魅力所在。"
     scan_box:
       - 668
       - 522
@@ -2450,7 +2451,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: バトル中はユ~ラユラ 寝顔がラブリー♥
-    translation: 对战中摇～摇晃晃 睡脸好可爱♥
+    translation: "对战中摇～摇晃晃 睡颜超可爱♥"
     scan_box:
       - 1262
       - 688
@@ -2477,7 +2478,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ➡寝たらどんな表情になるかと思ったら、ちゃんと目が細くなってました
-    translation: ➡本以为睡着后会是什么表情，结果眼睛好好地眯了起来
+    translation: "➡还好奇它睡着后会是什么表情，结果眼睛果然乖乖眯成了一条缝。"
     scan_box:
       - 560
       - 1028
@@ -2493,7 +2494,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "Lugulabre ♂ Lv. 67\n名前 シャンデラ\n親 Ace\nもちもの なし\n預けた人 Ace\n住んでいる場所 フランス\nイルド・フランス\nUpper screen"
-    translation: "Lugulabre ♂ Lv. 67\n名字 水晶灯火灵\n初训家 Ace\n持有物 无\n寄放者 Ace\n所在地区 法国\n法兰西岛大区\n上屏幕"
+    translation: "Lugulabre ♂ Lv. 67\n名字 水晶灯火灵\n初训家 Ace\n携带物品 无\n寄放者 Ace\n所在地区 法国\n法兰西岛大区\n上屏幕"
     scan_box:
       - 1024
       - 885
@@ -2526,7 +2527,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ◀シャンデラは英語版だと「Chandelure」で日本語とあまり変わりがないが、フランス語版では全然違う名に
-    translation: "◀水晶灯火灵在英文版里叫「Chandelure」，和日文差别不大，但法语版的名字完全不同"
+    translation: "◀水晶灯火灵在英文版中叫“Chandelure”，与日文原名差别不大，到了法语版却变成了截然不同的名字。"
     scan_box:
       - 1334
       - 995
@@ -2559,7 +2560,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: シャンデラは野生では出現しないポケモンだ。まずはタワーオブヘブンでヒトモシを捕まえよう。それをLv.41まで育てるとランプラーに進化する。ランプラーに道具「やみのいし」を使えば、シャンデラに進化するぞ。なおシャンデラに進化するとレベルアップで技を覚えなくなるので、進化は必要な技を覚えたあとにしよう。
-    translation: "水晶灯火灵是不会在野外出现的宝可梦。首先在天堂之塔捕捉烛光灵吧。把它培育到Lv.41就会进化为灯火幽灵。对灯火幽灵使用道具「暗之石」，就能进化为水晶灯火灵。另外，进化为水晶灯火灵后就不再通过升级学会招式，所以请在学会必要招式之后再进化。"
+    translation: "水晶灯火灵不会在野外直接出现，首先去天堂之塔捕捉烛光灵吧。将它培育至Lv.41便会进化为灯火幽灵，再对灯火幽灵使用道具“暗之石”，即可进化为水晶灯火灵。此外，进化为水晶灯火灵后将无法再通过升级学会招式，因此请务必先让它学完所需招式后再进化。"
     scan_box:
       - 124
       - 1245
@@ -2575,7 +2576,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ヒトモシ↓ Lv.41ランプラー↓ やみのいしシャンデラ
-    translation: 烛光灵↓ Lv.41 灯火幽灵↓ 暗之石 水晶灯火灵
+    translation: "烛光灵 ↓ Lv.41 灯火幽灵 ↓ 暗之石 水晶灯火灵"
     comment: 这是进化链示意：烛光灵升到41级进化为灯火幽灵，再使用暗之石进化为水晶灯火灵。
     scan_box:
       - 597
@@ -2592,7 +2593,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ↓「やみのいし」は10番道路などで入手できる。なかなか手に入らない道具なので、大事に使おう
-    translation: ↓「暗之石」可在10号道路等地获得。由于是不易入手的道具，请珍惜使用
+    translation: "↓“暗之石”可在10号道路等地获得。这是颇为稀有的道具，请谨慎使用。"
     scan_box:
       - 489
       - 1593
@@ -2666,7 +2667,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ↑シャンデラがほしい場合は、まずタワーオブヘブンでヒトモシを入手しよう
-    translation: ↑想要水晶灯火灵的话，首先在天堂之塔获取烛光灵吧
+    translation: "↑想要水晶灯火灵的话，先去天堂之塔收服一只烛光灵吧。"
     scan_box:
       - 124
       - 1868
@@ -2731,7 +2732,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: "シャンデラの魅力は、そのデザインだけではない。Wi-Fiの対人戦でもよく使われる、バトル向きのポケモンなのだ。特攻の高さは伝説のポケモン並みで、攻撃役として超優秀。タイプが一致する「だいもんじ」「シャドーボール」の威力はまさに驚異的!! ダブルバトルでは「ねっぷう」で相手2匹に大ダメージだ! 素早さが中途半端なので、「こだわりスカーフ」や「きあいのタスキ」を持たせると使いやすい。"
-    translation: "水晶灯火灵的魅力不只在于它的设计。它也是在Wi-Fi对战中经常被使用的、适合对战的宝可梦。其特攻之高堪比传说的宝可梦，作为攻击手极为优秀。与自身属性一致的大字爆炎和暗影球，威力堪称惊人！！在双打对战中，用热风能对对手两只造成巨大伤害！由于速度不上不下，让它携带讲究围巾或气势披带会更好用。"
+    translation: "水晶灯火灵的魅力绝不只在于外观设计，它在Wi-Fi玩家对战中同样是常客，是一只非常适合实战的宝可梦。它的特攻之高堪比传说的宝可梦，作为输出手极为出众，享受属性一致加成的“大字爆炎”与“暗影球”威力堪称惊人！！双打对战中还能用“热风”重创对手两只宝可梦！由于速度略显尴尬，让它携带“讲究围巾”或“气势披带”会更加趁手。"
     scan_box:
       - 838
       - 1245
@@ -2747,7 +2748,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ↓ヒトモシを倒すと特攻が上がりやすくなる。特攻を伸ばしたい場合はタワーオブヘブンでバトルを
-    translation: ↓打倒烛光灵后特攻容易提升。想提升特攻的话，就在天堂之塔对战吧
+    translation: "↓打倒烛光灵后特攻更容易提升，想练特攻的话就去天堂之塔对战吧。"
     scan_box:
       - 1241
       - 1245
@@ -2811,8 +2812,8 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ↑四天王シキミの切り札的なポケモンでもある。痛い目にあったプレイヤーも多いのではないかな?
-    translation: "↑也是四天王婉龙的王牌宝可梦。想必有不少玩家吃过它的苦头吧？"
-    comment: シキミ为合众四天王中的幽灵属性专家，中文译名志米。
+    translation: "↑它同时也是四天王婉龙的王牌宝可梦，想必有不少玩家都在它手下吃过苦头吧？"
+    comment: "婉龙（シキミ）为合众四天王中的幽灵属性专家。"
     scan_box:
       - 838
       - 1839
@@ -2828,7 +2829,7 @@ translation_segments:
     scan_page: 6
     review_status: "verified"
     original: ↓『ポケモンB・W』からの新技「れんごく」。命中は50と低いが、威力100で命中すれば確実に相手をやけど状態にする
-    translation: ↓《宝可梦 黑·白》起新增的招式「炼狱」。命中率只有50，偏低，但威力100，一旦命中就能让对手必定陷入灼伤状态
+    translation: "↓《宝可梦 黑·白》起新增的招式“炼狱”。虽然命中率只有50、偏低，但威力高达100，且一旦命中便必定使对手陷入灼伤状态。"
     scan_box:
       - 1179
       - 1585
@@ -2873,7 +2874,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: いたずら好きな風の申し子イッシュ図鑑No.053 かぜかくれポケモンエルフーン
-    translation: 爱恶作剧的风之宠儿 合众图鉴No.053 风隐宝可梦风妖精
+    translation: "爱恶作剧的风之宠儿 合众图鉴No.053 风隐宝可梦 风妖精"
     scan_box:
       - 59
       - 98
@@ -2953,7 +2954,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 綿帽子のようなモコモコ・フワフワの見た目がかわいいエルフーン。羊のようにも見えるフォルムが特徴だ。なお見た目はかわいいが、特性「いたずらごころ」のおかげでバトルではかなりエグい戦法が可能。まさに「羊の皮をかぶった狼」?
-    translation: 风妖精有着像棉帽一样蓬松柔软的可爱外表，形态看起来也像绵羊，这是它的特征。虽然外表可爱，但凭借特性「恶作剧之心」，在对战中可以实现相当狠辣的打法。真可谓是「披着羊皮的狼」？
+    translation: "风妖精有着宛如绒帽般毛茸茸、软绵绵的可爱外表，酷似绵羊的身姿是它的一大特征。别看它长得可爱，凭借特性“恶作剧之心”，在对战中却能使出相当狠辣的战术，真可谓是“披着羊皮的狼”？"
     scan_box:
       - 59
       - 354
@@ -2969,7 +2970,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: Touch screen053 エルフーンかぜかくれポケモンくさ
-    translation: 下屏 053 风妖精 风隐宝可梦 草
+    translation: "下屏幕 053 风妖精 风隐宝可梦 草"
     scan_box:
       - 406
       - 362
@@ -3049,7 +3050,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: いたずらを していく ポケモン。
-    translation: 不断恶作剧的宝可梦。
+    translation: "搞恶作剧的宝可梦。"
     scan_box:
       - 406
       - 535
@@ -3081,7 +3082,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ←いたずら好きなポケモンなので、特性も「いたずらごころ」
-    translation: ←因为是喜欢恶作剧的宝可梦，特性也是「恶作剧之心」
+    translation: "←因为是爱恶作剧的宝可梦，特性也正是“恶作剧之心”。"
     scan_box:
       - 675
       - 381
@@ -3097,7 +3098,8 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: モンモンは どうする?↑後ろから見ると、ヘタのようなものも…
-    translation: "モンモン要怎么办？↑从后面看，还有像蒂头一样的东西……"
+    translation: "棉棉要怎么办？ ↑从背面看，还能看到像果蒂一样的东西……"
+    comment: "“棉棉”（モンモン）为《宝可梦 白》中在七宝市与NPC交换获得的木棉球的固定昵称，进化为风妖精后仍会保留。"
     scan_box:
       - 774
       - 483
@@ -3130,7 +3132,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: エルフーンの進化前の姿であるモンメンはヤグルマのもりなどに出現するが、野生では『ポケモンブラック』でしか登場しない。『ポケモンホワイト』をプレイしている場合は、シッポウシティの民家でチュリネと交換してもらおう。
-    translation: 作为风妖精进化前形态的木棉球会在矢车森林等地出现，但在野外仅登场于《宝可梦 黑》。如果玩的是《宝可梦 白》，就在七宝市的民家与百合根娃娃交换获得吧。
+    translation: "风妖精进化前的形态木棉球虽然会在矢车森林等地出没，但在野外仅限于《宝可梦 黑》登场。游玩《宝可梦 白》的玩家，可以去七宝市的民宅用百合根娃娃来交换。"
     scan_box:
       - 59
       - 686
@@ -3157,7 +3159,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: モンメン↓ たいようのいしエルフーン
-    translation: 木棉球↓ 日之石 风妖精
+    translation: "木棉球 ↓ 日之石 风妖精"
     scan_box:
       - 59
       - 825
@@ -3189,7 +3191,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: チュリネ だけど
-    translation: "百合根娃娃，不过……"
+    translation: "那只百合根娃娃呀……"
     scan_box:
       - 406
       - 963
@@ -3221,7 +3223,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ←『ポケモンホワイト』でも交換で入手可能だ
-    translation: ←在《宝可梦 白》中也可通过交换获得
+    translation: "←在《宝可梦 白》中也能通过交换获得。"
     scan_box:
       - 675
       - 784
@@ -3238,7 +3240,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: バトル 特性を生かした多彩な戦法を
-    translation: 对战 发挥特性的多样战法
+    translation: "对战 活用特性的多彩战法"
     scan_box:
       - 774
       - 612
@@ -3254,7 +3256,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: 特性「いたずらごころ」は、変化技を先制で出せるというもの。「ちょうはつ」を恐れず変化技を出せたり、相手の行動を見てから「アンコール」をしたりと、とにかく便利。プレイヤーの戦略次第でさまざまな戦法を使いこなせる、器用なポケモンだ。
-    translation: 特性「恶作剧之心」可以让变化招式优先使出。既能不惧「挑衅」使出变化招式，也能在看清对手行动后再用「再来一次」，总之非常方便。根据玩家的战略可以运用各种战法，是只灵巧的宝可梦。
+    translation: "特性“恶作剧之心”能让变化招式抢先使出。既可以无惧“挑衅”先手放出变化招式，也能看清对手的行动后再用“再来一次”锁招，实用性极高。随玩家的战术构想不同，它能驾驭五花八门的打法，是一只相当灵巧多变的宝可梦。"
     scan_box:
       - 774
       - 686
@@ -3270,7 +3272,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: →ダブルバトルでは「おいかぜ」「にほんばれ」を使うサポート役として大活躍。バトルの戦局を大きく変える存在だ
-    translation: →在双打对战中作为使用「顺风」「大晴天」的辅助手大显身手。是能大幅改变对战局势的存在
+    translation: "→在双打对战中，它常作为施放“顺风”“大晴天”的辅助手大显身手，足以大幅左右战局走向。"
     scan_box:
       - 774
       - 932
@@ -3383,7 +3385,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: よみがえりし白陽の神話イッシュ図鑑No.149 はくようポケモンレシラム
-    translation: 复苏的白阳神话 合众图鉴No.149 白阳宝可梦莱希拉姆
+    translation: "复苏的白阳神话 合众图鉴No.149 白阳宝可梦 莱希拉姆"
     scan_box:
       - 59
       - 1044
@@ -3463,7 +3465,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "『ポケモンブラック』で入手できる伝説のポケモン。シャンデラをもしのぐ驚異的な特攻を誇る。『ポケモンホワイト』ではNの手持ちとして対決するだけだったが、今年の夏のポケモン映画で『ポケモンホワイト』でも入手可能に!! 詳しくはこの付録P47の『ポケモン堂 出張版』を読もう。"
-    translation: "可在《宝可梦 黑》中获得的传说的宝可梦。拥有甚至凌驾于水晶灯火灵之上的惊人特攻。在《宝可梦 白》中它仅作为N的队伍成员与玩家对决，但在今年夏天的宝可梦电影中，《宝可梦 白》里也将可以获取！！详情请阅读本附录P47的《宝可梦堂 出差版》。"
+    translation: "可在《宝可梦 黑》中获得的传说的宝可梦，拥有甚至凌驾于水晶灯火灵之上的惊人特攻。原本在《宝可梦 白》里它只作为N的手持宝可梦与玩家交锋，但随着今年夏天宝可梦电影的上映，《宝可梦 白》玩家也将有机会将它收入囊中！！详情请阅读本附录P.47的《宝可梦堂 出差版》。"
     scan_box:
       - 613
       - 1235
@@ -3479,7 +3481,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: →『ポケモンブラック』のタイトル画面で見られるレシラムの雄姿
-    translation: →在《宝可梦 黑》标题画面中可见的莱希拉姆雄姿
+    translation: "→在《宝可梦 黑》标题画面中亮相的莱希拉姆雄姿。"
     scan_box:
       - 613
       - 1481
@@ -3512,7 +3514,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "入手法 『ポケモンB』でのみNの城で入手可能!!"
-    translation: 获得方法 仅可在《宝可梦B》中于N的城堡获得！！
+    translation: "获得方法 仅可在《宝可梦 黑》的N的城堡中获得！！"
     scan_box:
       - 1022
       - 1044
@@ -3528,7 +3530,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: レシラムは、ゲーム中では『ポケモンブラック』でのみ入手可能。物語の終盤、Nの城で捕獲できる。入手できるまで何度でも再挑戦できるので、確実に手に入れられるはずだ。
-    translation: 莱希拉姆在游戏中仅可在《宝可梦 黑》里获取。在故事终盘，可在N之城捕获。在获取之前可以反复重试，因此应该能确实到手。
+    translation: "莱希拉姆在游戏中仅限《宝可梦 黑》可以捕获，登场于剧情终盘的N的城堡。在成功收服之前可以无限次重新挑战，因此一定能稳稳入手。"
     scan_box:
       - 1022
       - 1184
@@ -3544,7 +3546,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "→『ポケモンブラック』に出現。入手自体はそんなに難しくないはずだンバーニンガガッ!!"
-    translation: →出现于《宝可梦 黑》。获取本身应该并不太难 巴宁嘎嘎！！
+    translation: "→出现于《宝可梦 黑》，收服本身应该并不算难。 嗯巴宁嘎嘎！！"
     scan_box:
       - 1022
       - 1405
@@ -3588,7 +3590,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "バトル 「クロスサンダー」の直後に「クロスフレイム」を!"
-    translation: 对战 在“交错闪电”之后接“交错火焰”！
+    translation: "对战 在“交错闪电”之后紧接“交错火焰”！"
     scan_box:
       - 1022
       - 1495
@@ -3604,7 +3606,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: ゼクロムの「クロスサンダー」の直後に「クロスフレイム」を使うと、通常の2倍の威力になる。Nとの最終決戦で狙ってみよう。
-    translation: 在捷克罗姆的「交错闪电」之后紧接着使用「交错火焰」，威力会变为通常的两倍。在与N的最终决战中试着瞄准这个时机吧。
+    translation: "在捷克罗姆使出“交错闪电”后紧接着使用“交错火焰”，招式威力便会翻倍。在与N的最终决战中，不妨找机会试一试吧。"
     scan_box:
       - 1022
       - 1620
@@ -3636,7 +3638,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: レシラム Lv.50174/174レシラムのターボブレイズレシラムは
-    translation: 莱希拉姆 Lv.50 174/174 莱希拉姆的涡轮火焰 莱希拉姆是
+    translation: "莱希拉姆 Lv.50 174/174 莱希拉姆的涡轮火焰 莱希拉姆"
     scan_box:
       - 541
       - 1829
@@ -3695,7 +3697,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "←ゼクロムとの宿命の対決!! 純白のポケモンだが、バトル時には炎がしっぽを赤く染める"
-    translation: "←与捷克罗姆的宿命对决！！虽然是纯白的宝可梦，但在对战时火焰会将尾巴染红"
+    translation: "←与捷克罗姆的宿命对决！！它虽是一身纯白的宝可梦，对战时却会燃起烈焰，将尾部映得通红。"
     scan_box:
       - 877
       - 1706
@@ -3711,7 +3713,7 @@ translation_segments:
     scan_page: 7
     review_status: "verified"
     original: "←技の演出も、普段とは違う派手なものに。一度は見てみたい!"
-    translation: ←招式的演出也与平时不同，十分华丽。真想亲眼见识一次！
+    translation: "←招式演出也会变得比平时更加华丽夺目，真想亲眼见识一次！"
     scan_box:
       - 1369
       - 1718
@@ -3783,7 +3785,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: "続いて人物キャラ部門の上位3名を特集！ 1位のNをまるまる1ページ、2位と3位のノボリ・クダリを各半ページ使って紹介します!!"
-    translation: 接下来是人物角色部门的前三名特辑！第1名的N用整整一页，第2名和第3名的北尚、南厦各用半页来介绍！！
+    translation: "接下来是人物角色部门的前3名特辑！我们将用整整1页介绍第1名的N，第2名与第3名的北尚、南厦则各用半页篇幅为您呈现！！"
     scan_box:
       - 105
       - 375
@@ -3817,7 +3819,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: プラズマ団の若き王 N 名場面集
-    translation: "等离子队的年轻王 N 名场面集"
+    translation: "等离子队的年轻之王 N 名场面集"
     scan_box:
       - 637
       - 205
@@ -3833,7 +3835,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: 謎の人物として現れ、何度も主人公と戦うN。数学の天才であり、ポケモンの心を知る彼は、ポケモンの解放を唱えてついにポケモンリーグをも制圧する。だがその純粋な心は、邪悪な意志に利用されていた…。
-    translation: 以神秘人物身份现身、多次与主角交战的N。他是数学天才，又知晓宝可梦之心，倡导解放宝可梦，最终甚至压制了宝可梦联盟。然而他那颗纯粹的心，却被邪恶的意志所利用……
+    translation: "以神秘人物之姿现身、屡次与主角交锋的N。他既是数学天才，又能听懂宝可梦的心声，高举“解放宝可梦”的大旗，最终甚至攻占了宝可梦联盟。然而，他那颗纯粹的心灵却遭到了邪恶意念的利用……"
     scan_box:
       - 637
       - 358
@@ -3849,7 +3851,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ←シッポウシティや電気石の洞穴などで語りかけてくるN。その言動は常人と一線を画している
-    translation: ←在七宝市、电气石洞穴等地向主角搭话的N。其言行与常人截然不同
+    translation: "←在七宝市、电气石洞穴等地主动向主角搭话的N，其言行举止与常人截然不同。"
     scan_box:
       - 1389
       - 362
@@ -3897,7 +3899,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↓プラズマ団の王として戴冠するN。ここから彼の悲しい戦いが始まる
-    translation: "↓作为等离子队之王加冕的N。他悲伤的战斗由此开始"
+    translation: "↓加冕成为等离子队之王的N，他悲伤的战斗也就此拉开帷幕。"
     scan_box:
       - 823
       - 557
@@ -3946,7 +3948,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ポケモンと にんげんを きりはなし しろ くろ はっきり わける
-    translation: 将宝可梦与人类 分隔开来 白 黑 泾渭分明
+    translation: "将宝可梦与人类 分隔开来 让白与黑 彻底分明"
     scan_box:
       - 1188
       - 799
@@ -3978,7 +3980,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↓ライモンシティで主人公と観覧車に乗るN。ここで彼の正体と、その意志を聞かされることになる
-    translation: ↓在雷文市与主角同乘摩天轮的N。在这里，他将道出自己的真实身份与意志
+    translation: "↓在雷文市与主角同乘摩天轮的N。在这里，主角将听他亲口道出自己的真实身份与信念。"
     scan_box:
       - 105
       - 627
@@ -4026,7 +4028,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↑オープニングムービーの1シーン。幼少期のNだろうか？ ヒヒダルマなどと仲よく遊んでいる
-    translation: ↑开场动画中的一个场景。这大概是幼年时期的N吧？正和达摩狒狒等宝可梦愉快地玩耍
+    translation: "↑开场动画中的一幕。这大概是幼年时期的N吧？他正和达摩狒狒等宝可梦亲密地玩耍着。"
     scan_box:
       - 416
       - 852
@@ -4091,7 +4093,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "純粋ゆえにその力は!!"
-    translation: "正因纯粹，其力量才!!"
+    translation: "正因纯粹，那份力量才！！"
     scan_box:
       - 105
       - 1063
@@ -4107,7 +4109,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: はるかに つよい トレーナーとして イッシュに ごうれいを かける
-    translation: 以远为强大的训练家身份，向合众地区发出号令
+    translation: "作为远远更强的训练家，向合众地区发号施令"
     scan_box:
       - 374
       - 977
@@ -4139,7 +4141,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ←↑主人公より一足早く、Nはチャンピオンを撃破。ひそかに建造していたNの城でポケモンリーグを包囲し、ポケモンの解放を果たそうとするが…
-    translation: ←↑N比主人公早一步击败了冠军。他在暗中建造的N之城包围了宝可梦联盟，试图实现宝可梦的解放，然而……
+    translation: "←↑N抢在主角之前击败了冠军，并以秘密建造的N的城堡包围了宝可梦联盟，企图就此实现宝可梦的解放，然而……"
     scan_box:
       - 416
       - 1237
@@ -4171,7 +4173,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: ↑「君のポケモンの声を聞かせてもらおう」と、主人公に戦いを挑んでくるN。最後には、神話に登場する伝説のポケモンさえも手持ちに入れてくる。まさに最強のライバルだ
-    translation: ↑N对主人公说「让我听听你宝可梦的声音吧」，并向其发起挑战。最后甚至连神话中登场的传说的宝可梦都收进了自己的队伍。真可谓最强的劲敌
+    translation: "↑N说着“让我听听你宝可梦的声音吧”，向主角发起挑战。到了最后，他甚至连神话中登场的传说的宝可梦都收入麾下，真可谓是最强的劲敌。"
     scan_box:
       - 1368
       - 1233
@@ -4188,7 +4190,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 彼の部屋は玩具に埋もれ…
-    translation: 他的房间被玩具淹没…
+    translation: "他的房间被玩具淹没……"
     scan_box:
       - 105
       - 1604
@@ -4204,7 +4206,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: →Nの城には、彼が使っていたと思われる部屋が。ここでどんな生活を送っていた？
-    translation: →N的城堡中，有一间被认为是他曾使用过的房间。他在这里过着怎样的生活？
+    translation: "→N的城堡里有一间疑似他曾居住过的房间。他究竟在这里度过了怎样的日子？"
     scan_box:
       - 105
       - 1671
@@ -4237,7 +4239,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: そして…Nは今どこに
-    translation: 而如今…N身在何处
+    translation: "然后……N如今身在何方"
     scan_box:
       - 987
       - 1694
@@ -4253,7 +4255,7 @@ translation_segments:
     scan_page: 8
     review_status: "verified"
     original: →エンディング後、ゲーチス以外の七賢人をすべて逮捕すると、その後のNの消息が…
-    translation: "→通关后，若将魁奇思以外的七贤人全部逮捕，便会得知N之后的消息……"
+    translation: "→通关后，只要将魁奇思以外的七贤人全部逮捕，便能得知N后来的下落……"
     scan_box:
       - 987
       - 1806
@@ -4314,7 +4316,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: シングルバトルを極めし黒衣の車掌サブウェイマスターノボリ名場面集
-    translation: 精通单打对战的黑衣车掌 地铁总管北尚 名场面集
+    translation: "精通单打对战的黑衣列车长 地铁总控官 北尚 名场面集"
     scan_box:
       - 50
       - 102
@@ -4331,7 +4333,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ダブルバトルを御する白面の車掌サブウェイマスタークダリ名場面集
-    translation: 驾驭双打对战的白色车掌 地铁总管南厦 名场面集
+    translation: "驾驭双打对战的白衣列车长 地铁总控官 南厦 名场面集"
     scan_box:
       - 766
       - 102
@@ -4347,7 +4349,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ライモンシティのバトルサブウェイで、「サブウェイマスター」を務める男。シングルバトルを得意とし、シングルトレインの21戦目、スーパーシングルトレインの49戦目に登場する。黒を基調とした制服を着用し、ていねいな物腰で話す。
-    translation: 在雷文市的对战地铁担任「地铁总管」的男子。擅长单打对战，会在单打列车第21战、超级单打列车第49战登场。身穿以黑色为基调的制服，说话举止彬彬有礼。
+    translation: "在雷文市对战地铁担任“地铁总控官”的男子。他擅长单打对战，会在单打列车的第21战与超级单打列车的第49战中登场。身着以黑色为主调的制服，言谈举止彬彬有礼。"
     scan_box:
       - 453
       - 604
@@ -4363,7 +4365,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ノボリとともにサブウェイマスターを務める。こちらはダブルバトルを得意とし、ダブルトレインの21戦目、スーパーダブルトレインの49戦目で戦うことになる。ノボリとは対照的に白い制服を着こなし、カタコトっぽい話し方をする。
-    translation: "与北尚一同担任地铁总管。这一位擅长双打对战，将在双打列车第21战、超级双打列车第49战中对战。与北尚形成对照，他身着白色制服，说话有些一字一顿。"
+    translation: "与北尚一同担任地铁总控官。他擅长双打对战，将在双打列车的第21战与超级双打列车的第49战中与玩家交锋。与北尚形成鲜明对比，他身着一袭白色制服，说话带着几分一字一顿的独特腔调。"
     scan_box:
       - 766
       - 604
@@ -4396,7 +4398,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: バトルサブウェイでサブウェイマスターを倒したあと、ホームにいるトレーナーの話を聞くと……。どうも、サブウェイマスターたちは全力で戦っているわけではないらしい。挑戦者たちの力を測るため、あえて力をセーブしているのか？ 底知れない男たちだ。
-    translation: 在对战地铁击败地铁总管后，去听站台上训练家的话……。看来，地铁总管们似乎并没有全力战斗。是为了衡量挑战者们的实力，才刻意保留力量吗？真是深不可测的男人。
+    translation: "在对战地铁击败地铁总控官后，若去听听站台上训练家的议论……看来两位地铁总控官似乎并未使出全力。莫非是为了检验挑战者的实力，才刻意有所保留吗？真是两位深不可测的男人。"
     scan_box:
       - 384
       - 987
@@ -4412,7 +4414,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "←彼らは全力を出していなかった？ スーパートレインならその一端を見せてくれるのか？"
-    translation: ←他们并没有使出全力？如果是超级列车，是否能让人窥见其一部分实力？
+    translation: "←他们居然还没使出全力？到了超级列车上，或许能让我们窥见其实力的一角？"
     scan_box:
       - 1028
       - 983
@@ -4428,7 +4430,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 私は あれが 彼の
-    translation: 我不觉得 那是 他的
+    translation: "我可不觉得 那就是他的"
     scan_box:
       - 728
       - 1163
@@ -4444,7 +4446,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 本気だとは 思えんのだが
-    translation: 真正实力
+    translation: "真正实力啊"
     scan_box:
       - 728
       - 1192
@@ -4477,7 +4479,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: マルチトレインでは2人が同時に登場！！
-    translation: 在多人列车中两人会同时登场！！
+    translation: "在多人列车中两人将同时登场！！"
     scan_box:
       - 516
       - 1294
@@ -4493,7 +4495,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ←紳士的なノボリ。戦いを通じてトレーナーをバトルの高みへと導いてくれる、まさに車掌と言うべき存在
-    translation: ←绅士风度的北尚。通过战斗将训练家引向对战的高峰，真可谓是车掌般的存在
+    translation: "←颇具绅士风度的北尚，透过对战引领训练家迈向更高的境界，真可谓名副其实的列车长。"
     scan_box:
       - 306
       - 1294
@@ -4509,7 +4511,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: まるで 勝負する 私たちの
-    translation: 简直像是 想要试探
+    translation: "简直像是在试探 与他交手的"
     scan_box:
       - 19
       - 1464
@@ -4525,7 +4527,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: 力を 測ってみたい だった
-    translation: 一决胜负的 我们的 力量
+    translation: "我们的实力一样"
     scan_box:
       - 19
       - 1491
@@ -4557,7 +4559,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →セリフの端々に、鉄道を連想させる言葉がいろいろと入ってくる
-    translation: →台词的字里行间，处处夹杂着让人联想到铁路的词语
+    translation: "→台词的字里行间，处处穿插着令人联想到铁路的用语。"
     scan_box:
       - 50
       - 1546
@@ -4573,7 +4575,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: どちらに 向かうのか……
-    translation: 究竟会前往哪一边……
+    translation: "究竟会驶向何方……"
     scan_box:
       - 216
       - 1622
@@ -4621,7 +4623,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: サブウェイマスターの ノボリは
-    translation: 地铁总管北尚
+    translation: "地铁总控官北尚"
     scan_box:
       - 19
       - 1901
@@ -4669,7 +4671,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: "←シングルトレイン、最初の21戦目にノボリが登場。勝てばシングルトレイン制覇だ！"
-    translation: "←在单打列车的第21战中，北尚首次登场。获胜即可称霸单打列车！"
+    translation: "←单打列车最初的第21战中，北尚便会登场。只要获胜，即可称霸单打列车！"
     scan_box:
       - 372
       - 1716
@@ -4685,7 +4687,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: サブウェイマスターの クダリとサブウェイマスターの ノボリが
-    translation: 地铁总管南厦与地铁总管北尚
+    translation: "地铁总控官南厦与地铁总控官北尚"
     scan_box:
       - 519
       - 1731
@@ -4717,7 +4719,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ↑マルチトレインの21戦目、スーパーマルチトレインの49戦目では、ノボリとクダリが2人が相手となる。ちなみにこの2人は双子だが、どちらが兄か弟かは明らかにされていない
-    translation: ↑在多打列车第21战、超级多打列车第49战中，对手是北尚与南厦两人。顺带一提，这两人是双胞胎，但谁是兄谁是弟并未明确
+    translation: "↑在多人列车第21战与超级多人列车第49战中，北尚和南厦会联手迎战。顺带一提，虽然两人是双胞胎，但究竟谁是兄长、谁是弟弟并未公布。"
     scan_box:
       - 503
       - 1833
@@ -4733,7 +4735,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →「怪しくておかしなヤツ」と言われているが、実力は折り紙つき。それが不気味さを醸し出している
-    translation: →虽被说成「又怪又奇怪的家伙」，但实力是公认的。这也营造出了一种诡异感
+    translation: "→虽被评价为“诡异又古怪的家伙”，但其实力有口皆碑，反而更添几分莫测的诡异感。"
     scan_box:
       - 1013
       - 1294
@@ -4749,7 +4751,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: サブウェイマスターは 怪しくて
-    translation: 地铁总管又怪又
+    translation: "地铁总控官真是个诡异又"
     scan_box:
       - 1216
       - 1464
@@ -4765,7 +4767,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: おかしな ヤツだったな……
-    translation: 真是个奇怪的家伙……
+    translation: "古怪的家伙啊……"
     scan_box:
       - 1222
       - 1491
@@ -4797,8 +4799,8 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: ←口調はノボリとは対照的だが、バトルへの情熱は十二分に感じる
-    translation: ←语气与北尚形成对照，但对战斗的热情能充分感受到
-    comment: 北尚（ノボリ）为对战地铁的地铁总管之一。
+    translation: "←口吻虽与北尚截然相反，却依然能充分感受到他对对战的满腔热情。"
+    comment: "北尚（ノボリ）为对战地铁的地铁总控官之一。"
     scan_box:
       - 1294
       - 1546
@@ -4814,7 +4816,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: さまざまな 技を 繰り広げる
-    translation: 施展出各种招式
+    translation: "施展各式各样招式的"
     scan_box:
       - 1028
       - 1622
@@ -4830,7 +4832,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: すっごい 勝負 はじめる
-    translation: 开始一场了不得的胜负
+    translation: "超棒对决 现在开始"
     scan_box:
       - 1028
       - 1649
@@ -4862,7 +4864,7 @@ translation_segments:
     scan_page: 9
     review_status: "verified"
     original: →ダブルトレインの21戦目に登場！ 使うポケモンはノボリとかなり似ている？
-    translation: →在双打列车第21战登场！使用的宝可梦与北尚相当相似？
+    translation: "→在双打列车第21战登场！他派出的宝可梦似乎与北尚相当相似？"
     scan_box:
       - 1028
       - 1716
