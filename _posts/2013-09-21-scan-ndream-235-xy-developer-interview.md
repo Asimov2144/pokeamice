@@ -39,12 +39,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: archive.org item leaves (staged locally for OCR)
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: draft
 review_scope: "2026-11-12 逐页对照原刊扫描复校本篇已收录的正文、图注与附栏；修正 OCR、译义、说话人和阅读顺序。复校记录见 docs/maintenance/scan-translation-proofreading-2026-11-12.md。"
@@ -92,7 +93,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 『ポケモン X・Y』のバトルがここまでわかった！
-    translation: "《宝可梦 X·Y》对战新情报！"
+    translation: "《宝可梦 X·Y》对战情报大揭秘！"
   - type: heading
     kind: text
     region_type: heading
@@ -112,7 +113,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ゲームフリーク増田順一さん森本茂樹さんが語るポケモンバトルの新時代
-    translation: GAME FREAK增田顺一、森本茂树讲述宝可梦对战的新时代
+    translation: "GAME FREAK增田顺一与森本茂树畅谈宝可梦对战新时代"
   - speaker: body
     type: paragraph
     kind: text
@@ -122,7 +123,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: シリーズの常識を覆す、さまざまな新しい試みが行われている『ポケットモンスター X・Y』。今回は「バトル」に関する新要素を中心に、開発を手掛けた株式会社ゲームフリークの増田順一さん、森本茂樹さんを直撃取材。バトル初心者へのアドバイスからディープな極秘情報まで、たっぷり語っていただきました！
-    translation: 《宝可梦 X·Y》进行了各种颠覆系列常识的新尝试。本次我们直击采访了负责开发的GAME FREAK的增田顺一和森本茂树，重点围绕与“对战”相关的新要素。从给对战初学者的建议到深入的极秘情报，他们畅谈了许多！
+    translation: "《宝可梦 X·Y》做出了各种颠覆系列常识的新尝试。本次我们围绕与“对战”相关的新要素，专访了负责开发的GAME FREAK株式会社增田顺一先生与森本茂树先生。从写给对战新手的建议，到深度的绝密情报，两位都为我们畅谈了许多！"
   - speaker: caption
     type: paragraph
     kind: text
@@ -132,7 +133,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 森本茂樹さん株式会社ゲームフリーク開発部。「ポケットモンスター」シリーズではおもにバトルディレクターを務める。
-    translation: 森本茂树，GAME FREAK开发部。在“宝可梦”系列中主要担任对战总监。
+    translation: "森本茂树：GAME FREAK株式会社开发部。在《宝可梦》系列中主要担任对战总监。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -142,7 +143,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 増田順一さん株式会社ゲームフリーク取締役・開発本部長。「ポケットモンスター」シリーズディレクター。ゲームミュージックの作曲も手がける。
-    translation: 增田顺一，GAME FREAK董事、开发本部长。“宝可梦”系列总监。也负责游戏音乐的作曲。
+    translation: "增田顺一：GAME FREAK株式会社董事兼开发本部长，《宝可梦》系列总监，也负责游戏音乐的作曲。"
   - type: heading
     kind: text
     region_type: heading
@@ -152,7 +153,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 観てるだけでも飽きないカメラワークに注目！
-    translation: 连观看都不会腻的运镜值得关注！
+    translation: "光是看着就百看不厌的运镜值得关注！"
   - speaker: ──
     type: paragraph
     kind: text
@@ -162,7 +163,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 今回は「ポケットモンスター X・Y」の新要素を中心に「ポケモンバトル」についてお伺いしたいと思います。よろしくお願いします。
-    translation: 本次想以《宝可梦 X·Y》的新要素为中心，请教关于“宝可梦对战”的内容。请多关照。
+    translation: "这次想围绕《宝可梦 X·Y》的新要素，向两位请教关于“宝可梦对战”的内容。请多关照。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -172,7 +173,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: よろしくお願いします。今作はバトルに関する新要素だけで本当にたくさんあるのですごい大変だと思いますけど（笑）。
-    translation: 请多关照。本作仅与对战相关的新要素就真的非常多，我想会相当辛苦吧（笑）。
+    translation: "请多关照。本作光是与对战相关的新要素就真的非常多，我想你们应该会相当辛苦吧（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -182,7 +183,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "先日の「ニンテンドーダイレクト」での放送や「ポケモンゲームショー」での体験版、テレビCMなどで、「ポケットモンスター X・Y」のさまざまなバトル映像を見られるようになりました。立体的になったポケモンたちがここまで生き生きと動くのは、3DSならではという感じがします。"
-    translation: "通过前几天的任天堂直面会、宝可梦游戏展的体验版和电视广告，已经能看到《宝可梦 X·Y》的各种对战画面。立体化的宝可梦能如此生动地活动，让人觉得这正是3DS才能带来的表现。"
+    translation: "通过前几天的“任天堂直面会”、“宝可梦游戏展”体验版以及电视广告等渠道，已经能看到《宝可梦 X·Y》的各种对战影像了。立体化后的宝可梦能如此活灵活现地动起来，让人深感这正是3DS独有的表现力。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -192,7 +193,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "そうですね。ポケモンの中には、非常に複雑な形をしているものもいますし、DSのパワーでは、描画を3Dにするのはちょっと厳しかったのですが、今回3DSになって、ハードのパワーを生かして、ぜひ3Dでポケモンの実在感を表すと同時に、カメラワークにもかなり力を入れたんです。プレイヤーだけではなく、いっしょにゲームをプレイしている人も、ゲーム画面をのぞきこんでいる人、「ポケモンWCS」のようなイベントで大スクリーンを見ながら応援してくれる人も「見ていて飽きないカメラワーク」を意識しました。今までだと、バトル中に自分のポケモンを正面から見る機会ってあまりなかったんですけれども、今回は、自分のポケモンも相手のポケモンもしっかり見られるカメラワークを取り入れています。"
-    translation: "是的，有些宝可梦的造型非常复杂，以DS的性能，要用3D呈现它们还是有些困难。这次换成3DS，我们想充分运用硬件性能，用3D表现宝可梦仿佛真实存在的感觉，同时也在镜头调度上下了很多功夫。不只是玩家本人，一起玩的人、在旁边看屏幕的人，以及在宝可梦世界锦标赛这类活动中看着大屏幕加油的观众，都能看得津津有味。过去在对战中很少能从正面看到自己的宝可梦，这次则采用了能充分展现双方宝可梦的镜头。"
+    translation: "是的，有些宝可梦的造型非常复杂，以DS的机能，要用3D来渲染它们还是有点吃力。这次到了3DS平台，我们想充分发挥硬件性能，用3D呈现出宝可梦的真实存在感，同时也在运镜上下了很大功夫。不只是玩家本人，一起玩的朋友、在旁边探头看屏幕的人，以及在宝可梦世界锦标赛这类活动中看着大屏幕加油的观众，我们都希望做到让他们“百看不厌的运镜”。过去在对战中很少有机会从正面看到自己的宝可梦，而这次我们引入了能把己方和对方宝可梦都看得清清楚楚的运镜方式。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -202,7 +203,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "カメラのアングルが次々と変わっていくバトルが大迫力でした！"
-    translation: "对战时镜头角度不断变化，场面非常震撼！"
+    translation: "对战时镜头角度不断变化，场面极具魄力！"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -212,7 +213,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "「ポケモンワールドチャンピオンシップス」（以下ポケモンWCS）などでは、実際のプレイヤー以外の観客も、会場のスクリーンや実況チャンネルで見ながら盛り上がりますよね。皆さん、選手がわざを入力するまでずっと画面に集中しているんですけど、その間、ほとんどカメラが動かないことが気になっていたんです（笑）。「ポケモンブラック2・ホワイト2」までも、多少は視点を動かしたりしていましたが、「ドット絵の難しさ」を痛感しつつもやってましたね。「ああ、がんばってアニメーションしてるなあ」くらいにしか思われないんですよ。そこで今回思い切って、3Dで生き生きとポケモンを動かし、本当に生きているかのようにモデルで表現してみようという結論に至りました。"
-    translation: "在宝可梦世界锦标赛——下文简称宝可梦WCS——这样的活动里，除了选手，观众也会通过会场大屏幕或直播观看，气氛非常热烈。大家在选手选择招式时一直盯着屏幕，可这段时间镜头几乎不动，我总觉得有些可惜（笑）。直到《黑2·白2》，我们也会让视角稍微动一动，但一直深感点阵图表现的局限。别人看了，大概只觉得“啊，很努力地让它动起来了”。所以这次决定大胆尝试3D，用模型让宝可梦生动地活动，仿佛真的活着一样。"
+    translation: "在“宝可梦世界锦标赛”（以下简称“宝可梦WCS”）等赛事中，除了实际参赛的选手之外，观众也会看着会场大屏幕或直播频道热情助威。大家在选手输入招式前会一直紧盯着画面，可在这段时间里镜头几乎一动不动，我一直觉得很在意（笑）。其实在《宝可梦 黑2·白2》之前，我们多少也会让视角动一动，但做的时候总是深感“点阵图表现起来真难”，观众看了也只会觉得“啊，很努力地在做动画呢”。于是这次我们干脆下定决心，用3D模型让宝可梦活灵活现地动起来，仿佛真的活着一样。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -222,7 +223,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ニンフィア Lv.50HPPikachu
-    translation: 仙子伊布 Lv.50HPPikachu
+    translation: "仙子伊布 Lv.50 HP 皮卡丘"
   - speaker: caption
     type: paragraph
     kind: text
@@ -252,7 +253,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ピカチュウは どうする？
-    translation: 皮卡丘要怎么做？
+    translation: "皮卡丘要做什么？"
   - speaker: caption
     type: paragraph
     kind: text
@@ -262,7 +263,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screen
-    translation: Upper screen
+    translation: "上屏幕"
   - speaker: caption
     type: paragraph
     kind: text
@@ -272,7 +273,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ❶ポケモンの動きやわざのエフェクトがパワーアップしているのはもちろん、カメラワークもバトルを盛り上げる！
-    translation: "❶宝可梦的动作和招式特效当然都升级了，运镜也让对战更热烈！"
+    translation: "❶宝可梦的动作与招式特效自然全面升级，运镜也让对战气氛更加高涨！"
   - speaker: caption
     type: paragraph
     kind: text
@@ -282,7 +283,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ❷わざを使う瞬間はもちろん、トレーナーの指示を待っている時間なども含めてカメラが動きまくる。さらにパワーアップしたわざのエフェクトにも注目だ
-    translation: ❷不只是使用招式的瞬间，连等待训练家指示的时间等，镜头都动个不停。也请关注更加升级的招式特效。
+    translation: "❷不仅是在使出招式的瞬间，就连等待训练家下达指令的间隙，镜头也会不停切换。进一步升级的招式特效同样不容错过。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -292,7 +293,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screen
-    translation: Upper screen
+    translation: "上屏幕"
   - type: heading
     kind: text
     region_type: heading
@@ -322,7 +323,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 「ポケモンスタジアム」や「ポケモンバトルレボリューション」のバトルのような、ダイナミックな演出ですね。
-    translation: "就像《宝可梦竞技场》和《宝可梦对战革命》中的对战那样，是充满动感的演出呢。"
+    translation: "就像《宝可梦竞技场》和《宝可梦对战革命》中的对战一样，演出非常有气势呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -332,7 +333,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "「ポケモンスタジアム」系のソフトとは、意識して変えている部分もあるんです。例えば「ポケモンバトルレボリューション」などでは、どちらかというとリアル路線に寄った物の作りかたをしていたんです。具体的には「サイズ感」などですかね。"
-    translation: "我们也有意采用了与《宝可梦竞技场》系列不同的表现方式。比如《宝可梦对战革命》更偏向写实路线，具体来说，就是宝可梦的体型大小等。"
+    translation: "不过我们也有意做了一些与《宝可梦竞技场》系列不同的处理。比如《宝可梦对战革命》等作品，整体制作上更偏向写实路线，具体来说就是“体型比例”之类的地方。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -342,7 +343,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ポケモンバトルレボリューションのホエルオーは、設定とおりの大きさで驚いた記憶があります（笑）。
-    translation: 我记得《宝可梦对战革命》里的吼鲸王，大小和设定一样，让我很惊讶（笑）。
+    translation: "我记得《宝可梦对战革命》里的吼鲸王完全按设定尺寸来做，当时还把我吓了一跳（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -352,7 +353,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "『ポケモンＸ・Ｙ』ではリアル感を追求するよりも、ある程度ファンタジックな面を持っている方が楽しいし、やりやすいだろうと考えました。ポケモンって「草むらを歩いていたら出てきて、捕まえたくなるかわいらしさを持っている」、身近なものなんですよ。ゲームの中でその感覚を表現するため、ポケモンの魅力を前面に出すため、ふわっとした柔らかいシェーダー（※）を使うなどしています。"
-    translation: "《宝可梦 X·Y》没有一味追求写实，而是觉得保留一些幻想色彩会更有趣，也更适合这款游戏。宝可梦是亲近的存在：走进草丛就能遇见它们，它们可爱得让人想捉住。为了表现这种感觉、充分展现宝可梦的魅力，我们采用了柔和的着色方式。"
+    translation: "在《宝可梦 X·Y》里，我们觉得比起一味追求写实感，保留一定程度的幻想色彩会更有趣，玩起来也更轻松。宝可梦其实是种“走在草丛里就会蹦出来、可爱得让人忍不住想收服”的亲近存在。为了在游戏里表现出这种感觉、把宝可梦的魅力充分推到台前，我们采用了柔和轻盈的着色器等技术。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -362,7 +363,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: リアル感とは別方向で、グラフィックが追求されたわけですね。
-    translation: 也就是说，图形是在与真实感不同的方向上进行了追求呢。
+    translation: "也就是说，画面表现是朝着与写实感不同的方向去打磨的呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -372,7 +373,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "言うならば「ファンタジーの中のリアル」を追求しよう、と。あまり「生き物の骨格とは……」とかやりだすと、目がみんな小っちゃくなっちゃったり、鼻の穴ができたりしかねませんからね（笑）。よりポケモンを魅力的に見せる方向にシフトしたんです。アートディレクターの杉森（建）さんが公式イラストで描いた表現を、できるだけ再現してみよう、と。かわいくても美しく強そうでもあり、魅力ある形を目指しました。"
-    translation: "可以说，我们想追求“幻想中的真实”。如果一味研究“生物的骨骼应该怎样”，可能会把大家的眼睛都变小，或是给它们加上鼻孔（笑）。所以我们把重点放在让宝可梦显得更有魅力，尽量还原美术总监杉森建在官方插画中的表现。目标是让它们既可爱，又显得强大，造型富有魅力。"
+    translation: "可以说，我们追求的是“幻想中的真实”。如果太较真去研究“生物的骨骼应该怎样……”，搞不好大家的眼睛都会变小，甚至还会长出鼻孔来（笑）。所以我们转向了让宝可梦看起来更有魅力的方向，力求尽量还原美术总监杉森（建）先生在官方插画中的表现，目标是打造出既可爱又优美、还显得很强大，充满魅力的造型。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -402,7 +403,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ポケモンならではの魅力を、最大限に引き出すためのグラフィックなのだ
-    translation: 这是为了最大限度地展现宝可梦独有的魅力而制作的图形。
+    translation: "这是为了最大限度展现宝可梦独有魅力而打造的画面。"
   - type: heading
     kind: text
     region_type: heading
@@ -412,7 +413,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: ポケモン最大の謎「メガシンカ」に迫る！
-    translation: 逼近宝可梦最大的谜团“超级进化”！
+    translation: "探秘宝可梦最大的谜团“超级进化”！"
   - speaker: ──
     type: paragraph
     kind: text
@@ -422,7 +423,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 「メガシンカ」のアイデアは、どのような経緯で生まれたのでしょうか？
-    translation: “超级进化”这个点子是如何诞生的呢？
+    translation: "“超级进化”这个构想是在怎样的契机下诞生的呢？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -432,7 +433,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ポケモンの「進化」って、今までの流れで言えば「強くなる」「大きくなる」というのが基本だったと思うんですけれども……。このポケモンの最大の特徴である「進化」を、別の形でどう見ていくかを考えていました。
-    translation: 说到宝可梦的「进化」，按照以往的思路，基本就是「变强」「变大」……。我一直在思考，对于这个宝可梦最大的特征「进化」，能不能用另一种形式来看待。
+    translation: "说到宝可梦的“进化”，按以往的思路，基本都是“变强”“变大”……而我一直在思考，对于“进化”这一宝可梦最大的特征，能不能换一种角度去呈现它。"
   - speaker: "──"
     type: paragraph
     kind: text
@@ -442,7 +443,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: まったく新しい進化を、というわけですね。
-    translation: "也就是说，要创造一种全新的进化。"
+    translation: "也就是说，要打造一种全新的进化呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -452,7 +453,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "例えばミュウツーをもう一段進化させようとした場合、今までと同じ方向性での進化でいいのか、と。もう1回「進化」そのものについて、ちゃんと考えてみようと、うちのグラフィックチームと、森本の方のバトルのチームも加わって、「世界観、ビジュアル的な要素」と「バトル的な要素」の両方で、検討を重ねました。"
-    translation: "比如要让超梦再进化一次，继续沿着过去的方向设计，真的合适吗？我们决定重新认真思考“进化”本身。美术团队与森本负责的对战团队一起，从世界观和视觉表现、对战玩法这两方面反复讨论。"
+    translation: "比如假设要让超梦再进化一个阶段，继续沿着过去的方向进化真的合适吗？为了重新认真思考“进化”本身，我们的美术团队和森本负责的对战团队也加入进来，从“世界观与视觉要素”以及“对战要素”这两个维度反复进行了探讨。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -462,7 +463,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 両チームがぶつかり合う中で、「メガシンカ」が少しずつ形になっていったんですね。
-    translation: 在两边团队不断碰撞的过程中，「超级进化」逐渐成形了。
+    translation: "在两个团队不断碰撞想法的过程中，“超级进化”逐渐成形了呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -472,7 +473,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "ポケモンをさらに強くしたい。でも単純に強くしただけじゃバランスが崩れてしまう。「じゃあどうする？」ということから「特定のどうぐを持たせる」という設定が決まっていったり。ビジュアル的には、「1回進化して、元の姿に戻る」のはどうだろうと議論になりました。それぞれのポケモンの価値を大事にするためにも、「進化したものが戻る」ような構造の方が面白いんじゃないか？ という話になりまして、最終的には、バトルのときにメガシンカすることになりました。"
-    translation: "我们想让宝可梦更强，但单纯增强又会破坏平衡。讨论该怎么办时，就逐渐确定了“需要携带特定道具”等条件。视觉表现上，我们也讨论了“进化一次后，再恢复原样”的可能性。为了珍惜每只宝可梦原本的价值，让进化后的宝可梦能够变回来，或许更有趣。最后就决定，让超级进化只发生在对战中。"
+    translation: "我们想让宝可梦变得更强，可单纯增强又会破坏平衡。顺着“那该怎么办？”的讨论，就逐渐定下了“需要携带特定道具”等设定。而在视觉层面，我们也讨论过“进化一次后再恢复原样”如何。为了珍视每只宝可梦原本的价值，大家觉得“进化之后还能变回来”的机制或许更有趣，最终便决定让超级进化在对战时触发。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -482,7 +483,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 「メガ進化」ではなく「メガシンカ」というのも、通常とはまったく違う進化であることを示しているんですね。
-    translation: "日文没有写成“メガ進化”，而是全用片假名写作“メガシンカ”，这也是为了表明它与普通进化完全不同吧？"
+    translation: "日文里没有写作汉字混用的“Mega进化”（メガ進化），而是全用片假名写作“超级进化”（メガシンカ），这也是为了表明它与普通进化截然不同吧。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -492,7 +493,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: メガシンカという言葉は、議論していたころから仮称で使っていたんですけど、正式決定したのは後からですね。他の名称も考えていたんですけど、最終的にはこの名前に落ち着きました。
-    translation: 「超级进化」这个词，在讨论阶段就一直作为暂定名称使用，正式确定则是之后的事。我们也考虑过其他名称，最终定下了这个名字。
+    translation: "“超级进化”这个词早在讨论阶段就一直当作暂定名在用，正式敲定则是后来的事。期间我们也想过其他名称，最后还是定下了这个名字。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -502,7 +503,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 今回、新たにメガリザードンやメガガブリアスといったポケモンたちも発表されましたが、メガシンカするポケモンの選出基準のようなものがあったのでしょうか？
-    translation: 这次新公布了超级喷火龙、超级烈咬陆鲨等宝可梦，那么选择能超级进化的宝可梦时，是否有某种标准呢？
+    translation: "这次又新公布了超级喷火龙、超级烈咬陆鲨等宝可梦，在挑选能够超级进化的宝可梦时，有什么选拔标准吗？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -512,7 +513,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: それは、いろいろありますけれど（笑）。やはり「こういうポケモンがメガシンカすると、うれしいよね？」という観点がありますね。ビジュアルとか、人気の高さとか。そういった点から選出されてしまいました。「これ以上、メガシンカする派手なデザインってあるんだろうか？」というふうになることも検討しつつ、ゲーム的なバトルのバランスも考えて選出されています。
-    translation: "考虑的因素有很多（笑）。首先会想：“如果这种宝可梦能超级进化，大家会很高兴吧？”会从造型、人气等方面选择，也会考虑它进一步超级进化之后，能否设计出更醒目的形态，同时兼顾对战平衡。"
+    translation: "那可就有很多考量了（笑）。首先还是会从“如果这样的宝可梦能超级进化，大家肯定会很开心吧？”的角度出发，结合外形、人气等因素来挑选。同时也会斟酌“还能不能设计出更华丽的超级进化造型呢？”，并兼顾游戏内的对战平衡性来决定。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -522,7 +523,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: Touch screenルカリオナイトをもたせたむしよけスプレールカリオナイトルカリオLv.50 199/199
-    translation: Touch screen 让路卡利欧持有路卡利欧进化石 除虫喷雾 路卡利欧进化石 路卡利欧 Lv.50 199/199
+    translation: "触摸屏 让路卡利欧携带了路卡利欧进化石 / 除虫喷雾 / 路卡利欧进化石 / 路卡利欧 Lv.50 199/199"
   - speaker: note
     type: paragraph
     kind: text
@@ -532,7 +533,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: メガシンカに必要なメガストーン。ポケモンごとに専用のメガストーンが必要だ
-    translation: 超级进化所需的超级石。每只宝可梦都需要专用的超级石。
+    translation: "超级进化所需的超级石。每种宝可梦都需要专用的超级石。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -552,7 +553,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: いわゆる「伝説のポケモン」級の強さを意識してやってます。最初は「みんなメガシンカするポケモンばかりを使って、他のポケモンが使われなくなってしまうんじゃないか？」という点が、バランス的に問題になりました。最初のうちは、
-    translation: 我们是有意识地让它达到所谓「传说的宝可梦」级别的强度。最初在平衡性上成为问题的一点是：「大家会不会都只用能超级进化的宝可梦，其他宝可梦就没人用了？」最开始的时候，
+    translation: "我们是有意朝着所谓“传说的宝可梦”级别的强度来设计的。起初在平衡性方面担心过一个问题：“大家会不会都只用能超级进化的宝可梦，导致其他宝可梦没人用了？”最开始的时候……"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -562,7 +563,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "メガシンカポケモンは大会などでも「伝説のポケモン」と同じような扱いにしようかとも考えていたんですが、検討を重ねて、メガシンカするためには専用のどうぐを持たせる必要があること、「1回のバトル中にメガシンカは1回しかできない」ことなどが決まりました。"
-    translation: "……我们甚至考虑过，在比赛中把超级进化宝可梦按传说的宝可梦来对待。不过反复讨论后，确定了超级进化需要专用道具，而且一场对战只能使用一次等规则。"
+    translation: "……我们甚至考虑过，在比赛等场合把超级进化宝可梦按“传说的宝可梦”同等对待。但经过反复讨论，最终敲定了超级进化必须携带专用道具，以及“一场对战中只能超级进化一次”等规则。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -572,7 +573,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "「メガシンカ」できるポケモンを6匹そろえたとして"
-    translation: "即使队伍里六只宝可梦都能超级进化，……"
+    translation: "即使队伍里凑齐6只都能“超级进化”的宝可梦……"
   - speaker: caption
     type: paragraph
     kind: text
@@ -582,7 +583,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: Upper screen
-    translation: 上屏
+    translation: "上屏幕"
   - speaker: note
     type: paragraph
     kind: text
@@ -592,7 +593,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 特性も強力だと話題のメガリザードン。詳しくはP25で！
-    translation: 特性也很强力而成为话题的超级喷火龙。详情请见P25！
+    translation: "因特性也很强力而引发热议的超级喷火龙。详情请见P25！"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -602,7 +603,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "も、5匹のどうぐ枠が無駄になってしまいますしね。どのポケモンがメガシンカするのかという、読み合いから勝負は始まっているわけです。バランスとしては、うまく落ち着いたと思います。"
-    translation: "……其中五只的道具栏也会白白占用。所以，猜测对手会让哪一只超级进化时，较量就已经开始了。我觉得最终的平衡调整得不错。"
+    translation: "……也会白白浪费掉其中5只的道具栏。所以从猜测对手会让哪只宝可梦超级进化的心理博弈开始，胜负就已经打响了。我觉得最终的平衡收束得相当不错。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -622,7 +623,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: はい。外見以外で変わるのは特性とか、タイプとか、能力などですね。
-    translation: 是的。除了外表以外，会变化的是特性、属性、能力等。
+    translation: "是的。除了外观以外，会产生变化的是特性、属性和能力等。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -632,7 +633,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: メガシンカするポケモンは、実際のところ、何匹ぐらいいるんでしょうか。
-    translation: 能超级进化的宝可梦，实际上大概有多少只呢？
+    translation: "实际上能超级进化的宝可梦，大概有多少只呢？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -652,7 +653,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: カロスポケモン最大の謎ですからね（笑）。ぜひ、皆さんの手ですべてのメガシンカポケモンを探してみてください。
-    translation: 这是卡洛斯地区宝可梦最大的谜团嘛（笑）。请大家务必亲手找出所有的超级进化宝可梦。
+    translation: "这可是卡洛斯宝可梦最大的谜团嘛（笑）。请大家务必亲手找出所有的超级进化宝可梦。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -662,7 +663,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: そういえば、『ポケモンＷＣＳ２０１３』で流れたムービーでは、「メガガルーラ」の登場が明らかになりましたね。
-    translation: 说起来，在「宝可梦WCS2013」上播放的影片中，已经公开了「超级袋兽」的登场呢。
+    translation: "说起来，在“宝可梦WCS2013”上播放的宣传片中，已经公开了“超级袋兽”的登场呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -672,7 +673,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ええ。特性「おやこあい」がなかなか面白いポケモンです。まだまだ、紹介されていないメガシンカポケモンもたくさんいますので。
-    translation: "是的。拥有特性「亲子爱」的它是一只相当有趣的宝可梦。尚未介绍的超级进化宝可梦还有很多。"
+    translation: "是的。拥有“亲子爱”特性的它是一只相当有趣的宝可梦。而且目前尚未公开的超级进化宝可梦还有很多哦。"
   - type: heading
     kind: text
     region_type: heading
@@ -692,7 +693,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: メガシンカポケモンの登場で、バトルはどのように変わると思われますか？
-    translation: 随着超级进化宝可梦的登场，您认为对战会如何变化？
+    translation: "您认为超级进化宝可梦的登场，会给对战带来怎样的变化？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -702,7 +703,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 一言で言うと、「派手」になりますね（笑）。社内で、「ポケモンＸ・Ｙ」を使ってバトル大会をやったんですけれどどれもメガシンカをしたときに、「おー！ ここでメガシンカが入るか！」っていう盛り上がりが、非常に高いんですよ。
-    translation: 用一句话来说，就是会变得「华丽」（笑）。我们在公司内部用《宝可梦 X·Y》举办了对战大会，每当有宝可梦超级进化时，大家都会兴奋地喊「哦——！在这里超级进化吗！」，气氛非常热烈。
+    translation: "用一句话概括，就是会变得更“华丽”（笑）。我们曾在公司内部用《宝可梦 X·Y》办过对战大会，每场对战只要一触发超级进化，大家都会欢呼“哦——！居然在这个时机超级进化！”，现场气氛特别热烈。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -732,7 +733,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: メガミュウツーのように、２つの姿にメガシンカするポケモンがいると、さらに読みあいが重要になりそうですね。
-    translation: 像超级超梦那样，存在可以超级进化为两种形态的宝可梦时，心理博弈似乎会变得更加重要。
+    translation: "像超级超梦这样能超级进化成两种形态的宝可梦存在的话，心理博弈看起来会变得更加重要呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -762,7 +763,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 社内大会でも、メガシンカを使われた方がほとんどだったんですか？
-    translation: 在公司内部大会上，也几乎都是使用超级进化的一方吗？
+    translation: "在公司内部大会上，绝大多数参赛者也都用上了超级进化吗？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -772,7 +773,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "調整のためでもある大会だったので、メガシンカするポケモンは必ず入れようということになっていたと思います。思いのほか、メガシンカ以上に気になる戦略もあって、そちらの方がメインだったかもしれないですけど（笑）。"
-    translation: "那也是为了调整平衡而举办的比赛，所以我记得规定了队伍里要放能超级进化的宝可梦。不过出乎意料，还有比超级进化更让人在意的战术，那个可能反而成了大家关注的重点（笑）。"
+    translation: "那也是为了调整平衡而办的比赛，所以我记得规定了队伍里必须放能超级进化的宝可梦。不过出乎意料的是，还有比超级进化更让人在意的战术，那边反而可能成了主角（笑）。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -792,7 +793,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ポケモンが「メガシンカ」するときの演出も必見！ バトルの流れも大きく変わる瞬間だ
-    translation: 宝可梦「超级进化」时的演出也必看！这是对战流程发生巨大变化的瞬间。
+    translation: "宝可梦“超级进化”时的演出同样不容错过！这也是战局走势发生巨变的瞬间。"
   - type: heading
     kind: text
     region_type: heading
@@ -822,7 +823,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "メガシンカ以外にも、さらに気になる戦略が!? そちらも気になりますが、「ポケモンX・Y」のバトルで、メガシンカが勝敗のカギを握ることは確かなんですね。"
-    translation: "还有比超级进化更值得关注的战术！？虽然也很想了解，不过可以确定，在《宝可梦 X·Y》的对战中，超级进化会成为决定胜负的关键吧。"
+    translation: "还有比超级进化更值得关注的战术！？虽然那边也很令人在意，不过可以确定，在《宝可梦 X·Y》的对战中，超级进化会成为决定胜负的关键吧。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -832,7 +833,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "そうですね。断トツで威力が上がったりしますので、威力が上がり過ぎて、調整を繰り返した場面も多かったです（笑）。"
-    translation: "是的，有些会大幅提高威力，甚至提高过头，所以我们为此反复调整了很多次（笑）。"
+    translation: "是的，有些宝可梦的威力会飙升得格外夸张，甚至高得太过头了，我们为此反复调整过很多次（笑）。"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -852,7 +853,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 社内大会で実際にバトルされて、「これは強そうだな」と思われたメガシンカポケモンは？
-    translation: "在公司内部比赛中，实际交手后觉得很强的超级进化宝可梦有哪些？"
+    translation: "在公司内部大会上实际对战之后，有哪些让您觉得“这只看起来很强啊”的超级进化宝可梦？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -862,7 +863,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "例えば、先日公開されたばかりのメガリザードンは、やっぱり強いですね。特性「ひでり」はやはり強力です。誰かが大会で使っていましたけど……自分だったかな（笑）。"
-    translation: "比如刚公布的超级喷火龙，果然很强，“日照”这个特性尤其强力。比赛时有人用了它……好像就是我自己（笑）。"
+    translation: "比如前几天刚公开的超级喷火龙，果然很强，“日照”这个特性确实强力。大会上有人用了它……好像就是我自己（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -872,7 +873,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 社内大会では、バトルの最中も「これは強すぎる！」「これはちょっと弱いかな…」って、常に頭の中で検討しているんですね。勝つための戦略以外にも考えることがあって、なかなか大変です（笑）。
-    translation: 在内部大会上，对战过程中也总是在脑子里琢磨“这个太强了！”“这个可能有点弱……”。除了为获胜而制定的战略之外还有要考虑的事情，相当辛苦（笑）。
+    translation: "在公司内部大会上，就算打到一半，脑子里也一直在琢磨“这只太强了！”“这只是不是有点弱……”。除了琢磨怎么赢，还得操心这些事，可真够累的（笑）。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -882,7 +883,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "すばやさがあって、威力の高いわざを出せるポケモンは、相手をガンガン倒せるんですけど、一方的なプレイになりがちなんですよ。なので、すばやさの調整は細かく行っています。"
-    translation: "速度快、又能使出高威力招式的宝可梦，可以接连击败对手，很容易把比赛变成一边倒。所以我们对速度作了细致的调整。"
+    translation: "速度快又能使出高威力招式的宝可梦，能一路横扫对手，很容易让对战变成一边倒。因此我们在速度数值上做了非常细致的调整。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -892,7 +893,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "すばやさは重要なんですね。となると、特性「かそく」を持つメガバシャーモなどは、かなり強そうに思えますが。"
-    translation: "速度很重要啊。这样一来，有“加速”特性的超级火焰鸡，看起来就相当强了。"
+    translation: "速度很重要啊。这样一来，拥有“加速”特性的超级火焰鸡，看起来就相当强了。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -902,7 +903,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "「かそく」を持つバシャーモは、「ポケモンブラック2・ホワイト2」でも強かったですからね。メガシンカしても特性が「かそく」のままだと、ちょっともったいない気もして、別の特性も考えていたんですけど、「かそく」ですばやさを上げてからメガシンカして、さらに便利な特性を持ってしまったら、いくらなんでも強すぎる！（笑）というわけで、メガバシャーモの特性は「かそく」に決定されました。"
-    translation: "有“加速”的火焰鸡在《黑2·白2》中就很强。超级进化后还保留同一个特性，感觉有点可惜，我们也考虑过换成别的。但如果先用“加速”提升速度，再超级进化获得另一个实用特性，那就太强了（笑）。所以最后还是决定，让超级火焰鸡继续使用“加速”。"
+    translation: "拥有“加速”特性的火焰鸡在《宝可梦 黑2·白2》里就已经很强了。超级进化后特性还是“加速”的话，总觉得有点可惜，我们原本也考虑过换成别的特性。可要是先靠“加速”拉高速度，再超级进化换上另一个好用的特性，那未免也太强了吧！（笑）于是最后还是敲定让超级火焰鸡的特性保持为“加速”。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -922,7 +923,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 威力の高さとすばやさを両立してますからね。
-    translation: 它兼具高威力和高速度。
+    translation: "因为它兼具高威力与高速度嘛。"
   - speaker: note
     type: paragraph
     kind: text
@@ -932,7 +933,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "メガストーン「バシャーモナイト」は期間限定のプレゼント!"
-    translation: 超级石「火焰鸡进化石」是期间限定赠送！
+    translation: "超级石“火焰鸡进化石”限时赠送！"
   - speaker: note
     type: paragraph
     kind: text
@@ -942,7 +943,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: バシャーモがメガシンカするのに必要な「バシャーモナイト」を持ったアチャモが、2013年10月12日から2014年1月15日までの期間限定で、インターネットを通じてプレゼントされる。バシャーモナイトは通常のプレイでは手に入らないぞ。
-    translation: 让火焰鸡超级进化所需的「火焰鸡进化石」，由携带它的火稚鸡在2013年10月12日至2014年1月15日期间限定通过互联网赠送。火焰鸡进化石在通常游玩中无法获得。
+    translation: "2013年10月12日至2014年1月15日期间，官方将通过互联网限时赠送携带“火焰鸡进化石”（火焰鸡超级进化所需道具）的火稚鸡。火焰鸡进化石在常规游玩流程中是无法获得的哦。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -952,7 +953,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: Touch screenアチャモLv. 10
-    translation: 触摸屏 火稚鸡Lv. 10
+    translation: "触摸屏 火稚鸡 Lv.10"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1022,7 +1023,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: すばやさ 16かそくちょこっとずつ
-    translation: "速度 16 加速"
+    translation: "速度 16 / 加速：一点一点地"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1032,7 +1033,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "すばやく なっていく。バシャーモナイト わざをみる"
-    translation: "速度会逐渐提升。火焰鸡进化石／查看招式"
+    translation: "变得越来越快。/ 火焰鸡进化石 / 查看招式"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1042,7 +1043,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ❷メガバシャーモは、バシャーモよりもさらに高い攻撃力を誇る。物理わざが強烈！
-    translation: ❷超级火焰鸡的攻击力比火焰鸡更高。物理招式非常强力！
+    translation: "❷超级火焰鸡拥有比火焰鸡更高的攻击力，物理招式威力惊人！"
   - type: heading
     kind: text
     region_type: heading
@@ -1062,7 +1063,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 今作では「ポケモン 金・銀」以来となる新タイプの「フェアリー」が追加されましたね。相性的には、「ドラゴンタイプに強い」ということでしたが。
-    translation: 本作中，自《宝可梦 金·银》以来首次追加了新属性「妖精」。从相性上来说，是「对龙属性强」，对吧。
+    translation: "本作是自《宝可梦 金·银》以来首次加入新属性“妖精”呢。在属性克制方面，听说它“克制龙属性”？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1072,7 +1073,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: はい、そうですね。率直に言ってしまうと、「ドラゴンに対抗できるタイプを」という経緯で生まれたのがフェアリータイプです。フェアリータイプは、ドラゴンタイプのわざをまったく受けないんです。
-    translation: 是的，没错。直说的话，妖精属性就是在「要有一个能对抗龙的属性」这一过程中诞生的。妖精属性完全不会受到龙属性招式的伤害。
+    translation: "是的，没错。坦白来说，妖精属性正是出于“想要一个能对抗龙属性的新属性”这一初衷诞生的。妖精属性完全免疫龙属性招式。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1092,7 +1093,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "なので、「ドラゴン」が大人気で、ドラゴンタイプのポケモンもよく見かけましたけど、フェアリータイプの登場で、バトルの環境もガラッと変わるんじゃないかなぁと。「ポケモン金・銀」の時に「はがね」と「あく」を追加してから、ずっとタイプの相性はそのままでしたから、インパクトを与えたい思いもありました。でも、なかなか新しい「タイプ」のアイデア自体が出なくて、苦労しましたね。"
-    translation: "过去龙属性很受欢迎，对战中也经常见到龙属性宝可梦。妖精属性登场之后，对战环境应该会大变吧。自《金·银》加入钢和恶属性以来，属性克制表一直没有变过，我们也希望带来一些冲击。不过，光是构思一种新属性，就让我们费了很多心思。"
+    translation: "所以，虽然过去龙属性人气极高，对战中也很常见到龙属性宝可梦，但妖精属性登场后，对战环境应该会焕然一新吧。自《宝可梦 金·银》加入钢和恶属性以来，属性相克关系一直没有变过，我们也想给玩家带来一点冲击。不过，光是想出一个新属性的点子本身，就让我们煞费苦心呢。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1102,7 +1103,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ドラゴンタイプ以外の相性はどうなのでしょう…？
-    translation: 那龙属性以外的相性如何呢……？
+    translation: "那除了龙属性以外，它的属性相克关系如何呢……？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1112,7 +1113,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: はがね、どくタイプを弱点としています。先ほども言いましたようにドラゴンタイプのわざは効果がなく、かくとう、
-    translation: 钢属性和毒属性是它的弱点。正如刚才所说，龙属性的招式对它无效，格斗、
+    translation: "钢属性和毒属性是它的弱点。正如刚才所说，龙属性的招式对它没有效果，而格斗……"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -1122,7 +1123,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: あく、むしタイプのわざは効果がいまひとつになります。
-    translation: "……恶属性和虫属性的招式，对它的效果也会减半。"
+    translation: "……恶属性和虫属性的招式对它则是效果不好。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1132,7 +1133,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: はがねタイプ、どくタイプのわざは弱点を受けるタイプがあまり多くありませんでしたけど、注目を浴びそうです！
-    translation: 钢属性、毒属性的招式，过去能击中弱点的属性并不算多，但看来今后会受到关注！
+    translation: "钢属性和毒属性招式过去能克制的属性并不算多，看来今后要备受关注了！"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1152,7 +1153,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 今までバトルで人気だったタイプの傾向も、大きく変わりそうですね。
-    translation: 至今在对战中受欢迎的属性趋势，看来也会发生很大变化。
+    translation: "以往在对战中热门的属性格局，看来也会发生很大变化呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1162,7 +1163,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 社内の大会も、フェアリータイプはかなり活躍していましたね。
-    translation: 公司内部的比赛里，妖精属性也相当活跃。
+    translation: "在公司内部大会上，妖精属性的表现也相当活跃呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1172,7 +1173,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 何が人気だったっけ？
-    translation: 什么比较受欢迎来着？
+    translation: "哪只比较受欢迎来着？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1192,7 +1193,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "ニンフィアはこの間の「ポケモンゲームショー」でバトルしたときも、かなり活躍していましたね。かわいくて強い！っていうのはインパクトがありますね（笑）。"
-    translation: 仙子伊布在前些天的「宝可梦游戏展」上对战时，也相当活跃。又可爱又强！这一点很有冲击力（笑）。
+    translation: "仙子伊布在前阵子的“宝可梦游戏展”对战环节里也表现得相当活跃。又可爱又强，这种反差很有冲击力呢（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1202,7 +1203,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: フェアリータイプが新たに追加されたポケモンも多いようですが？
-    translation: 新追加妖精属性的宝可梦似乎也很多？
+    translation: "新加上妖精属性的宝可梦似乎也有不少？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1212,7 +1213,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: けっこう、イメージ先行なところもありますね。
-    translation: 也有不少是先有形象设定的成分。
+    translation: "这方面还挺看整体印象和气质的。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1222,7 +1223,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 「タマゴグループ」が「ようせい」だったポケモンですと、すべてがそうではないんですけれど…。
-    translation: 「蛋群」为「妖精」的宝可梦，虽然并非全部都是这样……
+    translation: "比如“蛋群”原本属于“妖精”的宝可梦——当然也并非全部都是……"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1232,7 +1233,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: なるほど、「ようせい」はフェアリーそのものですね（笑）。ところで、フェアリータイプのほかにも、今作からタイプの相性が変わっていたりするんですか？
-    translation: "原来如此，蛋群的“ようせい”和新属性“フェアリー”都是“妖精”的意思（笑）。除了妖精属性，这次还改了其他属性之间的克制关系吗？"
+    translation: "原来如此，蛋群的“妖精”（ようせい）和新属性“妖精”（フェアリー）本来就是同一个意思嘛（笑）。对了，除了新增妖精属性之外，从本作开始还有其他属性相克关系发生变化吗？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1242,7 +1243,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 「ポケモンＸ・Ｙ」では、はがねタイプに攻撃して効果がいまひとつになるタイプが減っています。ゴーストタイプ、あくタイプのわざからのダメージは、普通に受けるようになります。
-    translation: 在《宝可梦 X·Y》中，攻击钢属性时效果不佳的属性减少了。来自幽灵属性、恶属性的招式伤害，会正常承受。
+    translation: "在《宝可梦 X·Y》中，攻击钢属性时“效果不好”的属性变少了。幽灵属性和恶属性招式打在钢属性身上，现在会造成正常伤害。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1252,7 +1253,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: タイプの相性自体が変化するのも『ポケモン 金・銀』以来ですね。
-    translation: 属性相性本身发生变化，也是自《宝可梦 金·银》以来首次。
+    translation: "属性相克关系本身发生变化，这也是自《宝可梦 金·银》以来的头一回呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1262,7 +1263,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "なるべく、既存のタイプの相性はいじりたくないと思っていたんですけれども。そもそもフェアリータイプを入れたときに、「ドラゴン」「はがね」あたりがタイプ的に強いので、それを抑えたいなぁというのがあったんです。ただ、フェアリーがはがねタイプに弱いと決まってしまって、「これはまずい！」と気づきまして（笑）。これじゃますます、はがねタイプが強くなってしまいます。……とはいえ、申し訳ないですけど、はがねタイプの耐性を変えることになりました。"
-    translation: "我们本来想尽量不动原有的属性克制关系。加入妖精属性，也是想抑制龙和钢这些相对强势的属性。可是定下妖精被钢克制之后，才意识到“这可不妙！”（笑），这样钢属性岂不是更强了。所以，虽然对钢属性有点不好意思，最终还是调整了它的抗性。"
+    translation: "我们本来想尽量不动原有的属性相克关系。其实一开始加入妖精属性时，也是想着“龙”和“钢”从属性上来说太强势了，希望能压制一下。可定下妖精弱钢之后，才猛然意识到“这下不妙！”（笑）——这么一来钢属性岂不是越来越强了嘛。虽然有点过意不去，最后还是决定调整钢属性的抗性。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1282,7 +1283,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 例えばメタグロスも、ゴースト、あくタイプが弱点になってしまいますから、「シャドーボール」で大ダメージを与えられるようになりますね。だからと言って、はがねタイプが弱くなったというわけではないなく、フェアリータイプへの有効な対抗手段となったことも含めて、バランスを取らせていただいたということです。
-    translation: 例如巨金怪也会变成弱幽灵、恶属性，因此「暗影球」能对它造成大伤害。但话虽如此，并不是说钢属性变弱了，而是包括让它成为对抗妖精属性的有效手段在内，我们做了整体平衡。
+    translation: "比如巨金怪今后也会多出幽灵和恶属性弱点，中了“暗影球”就会受到重创。不过话虽如此，这也并不代表钢属性变弱了，我们是把钢属性成为克制妖精属性的有效手段也一并算进去，来做的整体平衡。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1292,7 +1293,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: Upper screen❶フェアリータイプの登場で、これまでのバトルの常識が大きく変わりそう！
-    translation: 上屏❶妖精属性的登场，似乎将大幅改变以往对战的常识！
+    translation: "上屏幕 ❶妖精属性的登场，看来将大幅改写以往的对战常识！"
   - type: heading
     kind: text
     region_type: heading
@@ -1322,7 +1323,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 今作では、なるべく「バトルの敷居を下げたい」という思いがありました。バトルを突き詰めて大会に出る人たちは、あらゆる情報を知っているけれども、その情報はゲームの中だけでは、なかなかわかりにくい部分があったんですよね。
-    translation: 本作中，我们尽量抱着“降低对战门槛”的想法。那些钻研对战、参加大赛的人掌握着各种信息，但这些信息仅靠游戏本身，有很多地方是很难弄明白的。
+    translation: "本作中，我们一直希望尽可能“降低对战门槛”。那些钻研对战、参加比赛的玩家掌握着各种门道，但这些信息单靠游戏内部其实有很多地方不太容易看明白。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1332,7 +1333,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 「基礎ポイント」に関することなどは、確かに前知識が必要でした。
-    translation: 关于“基础点数”之类的内容，确实需要事先了解。
+    translation: "像是“基础点数”之类的知识，过去确实需要提前做功课呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1402,7 +1403,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 今からは、倒したときと同程度の経験値はもらえるようになります。ポケモンを集めるのと、育てるのが同時にできるわけです。
-    translation: "从现在起，捕捉宝可梦时也能获得与打倒时同等程度的经验值。也就是说，可以同时进行收集宝可梦和培育宝可梦。"
+    translation: "从本作起，捕捉宝可梦也能获得与打倒它同等程度的经验值。这样一来，收集宝可梦和培育宝可梦就能同时进行了。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1412,7 +1413,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: Upper screen❸「ガンバロメーター」では、今までゲーム中では確認できなかった基礎ポイントが分かる
-    translation: "上屏❸「努力计量表」中，可以查看以往在游戏中无法确认的基础点数"
+    translation: "上屏幕 ❸在“努力计量表”中，可以直观查看以往无法在游戏内确认的基础点数。"
   - type: heading
     kind: text
     region_type: heading
@@ -1432,7 +1433,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 「スパトル」の特訓で育成の基本が分かる
-    translation: 通过「超级训练」的特训了解培育的基础
+    translation: "通过“超级训练”的特训掌握培育基础"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1442,7 +1443,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 新要素の「スパトル」でも、基礎ポイントを上げることができるようになりますが？
-    translation: 新要素「超级训练」中，也可以提升基础点数吗？
+    translation: "在新要素“超级训练”中，也可以提升基础点数吗？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1462,7 +1463,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "基礎ポイントの仕組みが分かっている人も、存分に「スパトレ」を活用することができそうですね。"
-    translation: "了解基础点数机制的玩家，也能充分运用超级训练吧。"
+    translation: "熟悉基础点数机制的玩家，看来也能充分活用“超级训练”呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1472,7 +1473,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "好きな基礎ポイントを上げられますからね。もちろん、初心者の方でもスパトレを通じて、育成の基本が理解できるようになります。"
-    translation: "可以自由提升自己想提高的基础点数嘛。新手也能通过超级训练理解培养宝可梦的基础。"
+    translation: "因为可以随心所欲提升想要的基础点数嘛。当然，新手玩家也能通过超级训练理解培育的基本原理。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1482,7 +1483,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "他にも「ポケモン育て屋さん」で、生まれるポケモンの能力の引き継がれかたなど、いろいろ調整して変えてます"
-    translation: "还有培育屋里，新出生宝可梦继承能力的方式等，我们也作了各种调整……"
+    translation: "另外在“宝可梦培育屋”里，新出生宝可梦的能力继承方式等，我们也做了不少调整与改动……"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -1512,7 +1513,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうですね。そもそもポケモンを育てやすくしたのは、単純に「ポケモンの種類が多くなったから」というのもありますし（笑）。
-    translation: 是啊。原本让宝可梦变得容易培育，单纯是因为“宝可梦的种类变多了”（笑）。
+    translation: "是啊。说到底，把宝可梦做得更容易培育，也有一个很单纯的原因，就是“宝可梦的种类越来越多了”（笑）。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1522,7 +1523,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 同じ種類のポケモンでも、いろんなわざを覚えさせたりしますよね。
-    translation: 即使是同一种类的宝可梦，也会让它学会各种招式呢。
+    translation: "就算是同一种宝可梦，玩家也会想给它搭配不同的招式呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1532,7 +1533,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 高い能力のポケモンが出るまで粘ったりしている人、さらに手間もかかってしまいます。あれもこれも試してみたいけれども、全部育てるのは、なかなか厳しい状況になりますし……。それは自分もですけどね（笑）。
-    translation: "要是还想等到能力较高的个体出现，花的时间就更多了。这只也想试试，那只也想试试，可是全都培养起来实在很难……我自己也是这样（笑）。"
+    translation: "要是还执着于刷出高能力的个体，耗费的功夫就更多了。这只也想试试，那只也想试试，可全都培养起来实在太吃力……我自己也深有同感（笑）。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1542,7 +1543,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "他には「がくしゅうそうち」を持っているだけで全体に効果が出るようになりました。しかも、獲得した経験値を1匹ごとに分配するのではなく、全員がもらえるようになります。バトルに出たポケモンは経験値の100％、出ていないポケモンは50％をもらえるようになります。"
-    translation: "另外，只要持有学习装置，就能让全队受益。经验值也不会分摊给每一只宝可梦，而是全员都能获得：上场的宝可梦获得完整经验，没上场的获得一半。"
+    translation: "此外，现在只要拥有“学习装置”就能对全队生效。而且获得的经验值不再是按只平分，而是全员都能拿到：出战的宝可梦获得100%的经验值，未出战的也能拿到50%。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1552,7 +1553,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: というと、「がくしゅうそうち」は持っていた方が断然お得というわけですね！
-    translation: 这么说来，持有“学习装置”绝对更划算呢！
+    translation: "这么说来，拥有“学习装置”绝对划算得多呢！"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1582,7 +1583,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 野生のポケモンとのバトルで「群れバトル」が新登場していますね。こちらの導入のきっかけというのは？
-    translation: "在与野生宝可梦的对战中，新加入了“群聚对战”呢。这个的引入契机是什么呢？"
+    translation: "在与野生宝可梦的对战中新加入了“群聚对战”呢。引入这个玩法的契机是什么？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1612,7 +1613,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 設定でも群れで暮らしているものと、いかにも「こいつらは群れでいそうだな」というイメージのポケモンたちが出てきます。
-    translation: 在设定中，既有以群体生活的宝可梦，也有让人一看就觉得“这些家伙应该会成群结队”的宝可梦。
+    translation: "登场的既有设定上原本就群居的宝可梦，也有让人一看就觉得“这些家伙肯定会成群结队出现”的宝可梦。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1622,7 +1623,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: それと同時に、プレイヤーにピンチ感を味わせたい、というのもありましたね。ふだん、プレイヤー側は6匹いるので、フィールドで1対1で戦っ
-    translation: 同时，也有想让玩家体会到危机感的目的。平时玩家这边有6只，在野外1对1战斗
+    translation: "与此同时，我们也想让玩家体会一下危机感。平时玩家这边有6只宝可梦，在野外1对1对战时……"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1632,7 +1633,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: イシツブテバル◀Upper screen
-    translation: 小拳石群◀上屏幕
+    translation: "小拳石群 ◀上屏幕"
   - speaker: note
     type: paragraph
     kind: text
@@ -1652,7 +1653,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ても、なかなかピンチにならない。でも、野生のポケモンのレベルをあまり高くしてしまうと、それを捕まえてその先の冒険が楽になってしまうという、ポケモンのゲームシステムとしてのジレンマがあるのです。そこで、レベルは低いけど多くのポケモンが一度に向かってきたら…というのも、群れバトルを導入した狙いのひとつですね。
-    translation: "……也很难陷入危机。可如果把野生宝可梦的等级设得太高，玩家抓到以后，后面的冒险又会变得太轻松，这是《宝可梦》系统的一种两难。所以我们想，虽然等级不高，但如果一次遇上很多只呢？这也是加入群聚对战的目的之一。"
+    translation: "……也很难陷入危机。可要是把野生宝可梦的等级设得太高，玩家收服之后，接下来的冒险就会变得太轻松——这是《宝可梦》游戏系统的一大两难。于是我们想到，如果等级不高、但一下子涌上来很多只宝可梦会怎样呢……这也是引入群聚对战的用意之一。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1662,7 +1663,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 新しい形態のバトルとしては「スカイバトル」というのも発表されましたけど、こちらはどのようなものでしょう？
-    translation: "作为新形态的对战，还公布了“空中对战”，这个又是怎样的呢？"
+    translation: "同样作为新形态的对战，之前还公布了“空中对战”，那又是一种怎样的玩法呢？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1672,7 +1673,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "トレーナー同士で「目と目が合ったらバトル」っていうのが今までのお約束になっているんですけど、段差のある崖の上にいる相手とバトルしたいな、という思いがあって。高さが違うとか、地面がない状態のときにどう戦う？ ということを考えて、「空を飛べるポケモンでバトルする」というアイデアが生まれました。"
-    translation: "训练家一旦四目相对就开始对战，这是过去的惯例。可是，我们也想让玩家能与站在高处悬崖上的训练家交手。双方有高度差，中间又没有地面，该怎么打呢？由此就想到了让能飞行的宝可梦在空中对战。"
+    translation: "训练家之间“四目相对即开战”一直是以往的惯例，但我当时想着，能不能和站在高处悬崖上的对手对战呢？彼此有高低差、脚下又没有地面，这种时候该怎么打？顺着这个思路，就诞生了“派会飞的宝可梦在空中对战”的点子。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1682,7 +1683,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ひこうタイプと特性「ふゆう」のポケモンなどが出られるバトルです。
-    translation: "这是飞行属性和特性“飘浮”的宝可梦等可以参加的对战。"
+    translation: "这是飞行属性或拥有“飘浮”特性等宝可梦才能参加的对战。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1702,7 +1703,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: そうですね。バトルとしても、タイプ的にちょっと偏っている組み合わせなので、かなり変化があると思います。
-    translation: 是的。作为对战，由于属性上有些偏颇的组合，我认为会有相当大的变化。
+    translation: "是的。从对战角度来说，由于参赛宝可梦的属性比较集中，打法应该会有相当大的变化。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1742,7 +1743,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "◎厳しい状況の群れバトルだけど、相手全体に攻撃できるわざがあれば有利に戦えそう！"
-    translation: "◎群聚对战虽然形势不利，但有能攻击对方全体的招式，就能占据优势！"
+    translation: "◎群聚对战虽然处境严峻，但只要手头有能攻击对方全体的招式，就能占得先机！"
   - speaker: caption
     type: paragraph
     kind: text
@@ -1762,7 +1763,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 熱戦続く！ ポケモンワールドチャンピオンシップス2013
-    translation: 激战继续！宝可梦世界锦标赛2013
+    translation: "激战不断！宝可梦世界锦标赛2013"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1772,7 +1773,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 先日、『ポケモンＸ・Ｙ』以前のポケモンバトルの集大成ともいえる「ポケモンＷＣＳ2013」が行われました。決勝の模様を見て、どのような感想を持たれましたか？
-    translation: 前几天，举行了可以说是《宝可梦 X·Y》之前宝可梦对战的集大成的“宝可梦 WCS 2013”。看了决赛的情形，您有什么感想？
+    translation: "前几天举办了堪称《宝可梦 X·Y》之前宝可梦对战集大成之战的“宝可梦WCS2013”。看完决赛之后，两位有什么感想？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1782,7 +1783,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 決勝戦で印象的だったのは、あまり見慣れないポケモンが何匹かいたということですか。カイリキーとか、マンムーとか。そういうポケモンがふっと出てきて、活躍するシーンを見るっていうのは非常に嬉しいなと思いました。
-    translation: 决赛中让我印象深刻的是，有几只不太常见的宝可梦。比如怪力、象牙猪之类的。看到这样的宝可梦突然出现并大显身手，我觉得非常高兴。
+    translation: "决赛中让我印象最深的，是出现了几只平时不太常见的宝可梦，比如怪力、象牙猪之类的。看到这类宝可梦突然杀出并大显身手，我觉得非常开心。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1792,7 +1793,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 会場の盛り上がり方がまた、半端ないですよね。
-    translation: 会场的热烈气氛也是非同寻常呢。
+    translation: "而且会场里的热烈气氛也真是沸腾到极点了呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1802,7 +1803,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "カイリキーが「ワイドガード」を決めたときとか、「えぇー！」って（笑）。マンムーに「こだわりスカーフ」を持たせていたり、「まけんき」のボルトロスでけん制して。「いかく」対策だと思うんですけど、その辺のバランスとかが非常によく考えられているなあって。すごく面白かったです。"
-    translation: "比如怪力用出“广域防守”时，现场一片惊叹（笑）。还有给象牙猪携带讲究围巾、用“不服输”特性的雷电云牵制对手。我想这是为了应对“威吓”，这类搭配和整体平衡都考虑得很细致，非常有意思。"
+    translation: "比如怪力使出“广域防守”那一刻，全场都在惊呼“哎——！”（笑）。还有给象牙猪携带“讲究围巾”，用“不服输”特性的雷电云来牵制对手。我想这是为了针对“威吓”，这些构筑与整体平衡都考虑得非常周全，实在太有意思了。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1812,7 +1813,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: ジュニアとマスターのディビジョン（部門）で日本の方が決勝進出されたんですが、世界の壁は…高かったですね。
-    translation: "少年组和大师组都有日本选手进入决赛，不过世界级比赛的门槛……确实很高。"
+    translation: "少年组和大师组都有日本选手打进了决赛，但世界顶尖选手这座高墙……果然还是很高啊。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1822,7 +1823,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 今年の優勝は各部門ともすべて外国の方でしたね。
-    translation: 今年的冠军各个部门都是外国选手呢。
+    translation: "今年各个组别的冠军全都是海外选手呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1842,7 +1843,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 確かになるほどね。
-    translation: 确实，原来如此。
+    translation: "确实有道理呢。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1862,7 +1863,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: 観客が楽しめるステージ、といいますと？
-    translation: 您说观众能享受的舞台，是指？
+    translation: "您说的“能让观众乐在其中的舞台”，具体是指？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1872,7 +1873,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "今までだと、普通にステージ上でプレイしていたんですけど、その状況でナレーションや解説をしていて、相手の状況がプレイヤーにばれてしまうじゃないですか。だからプレイヤーには大音量のヘッドホンつけて聞こえないように、画面も見えないような仕切りを作ってバトルしてもらっていたんです。ステージで解説を聞いているみんなが応援しながら見ているっていう図が、すごく盛り上がりましたね。ニコニコ生放送では、森本とロバートの山本さんと、ヒトデマン☆Shoの3人で実況をしていました。海外版だと、文字が全部外国語だったりして大変だったようです。"
-    translation: "过去选手就在舞台上对战，可是一旁进行解说，会让选手听到对手的情况。因此，这次让选手戴上播放较大音量声音的耳机，听不到解说，也设置隔挡，让他们看不到观众屏幕。观众则可以边听解说边为选手加油，现场非常热烈。Niconico直播由森本、搞笑组合Robert的山本，以及海星星☆Sho三个人解说。遇到海外版本、画面文字都是外语时，似乎也很辛苦。"
+    translation: "过去选手都是直接在舞台上比赛，可那种情况下现场一做旁白和解说，对手的动向不就全暴露给选手了嘛。所以这次我们让选手戴上大音量的耳机以免听见解说，还设了隔板遮挡屏幕，再让他们对战。观众们则一边听着现场解说一边加油观赛，整个场面气氛特别热烈。Niconico直播那边是由森本、搞笑组合Robert的山本先生以及海星星☆Sho三人一起解说的。遇到海外版游戏时，画面文字全是外语，解说起来似乎也挺辛苦的。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1892,7 +1893,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: フランス語とかになってくる。
-    translation: 就变成法语之类的了。
+    translation: "接着就变成法语之类的了。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -1902,7 +1903,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: もう読めない。「ああ、これ！ 急所…だ、な？」みたいな（笑）。
-    translation: 已经看不懂了。就是那种「啊，这个！是击中要害……吧？」的感觉（笑）。
+    translation: "完全看不懂了，就变成“啊，这个！是击中要害……了吧？”这样（笑）。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -1922,7 +1923,7 @@ translation_segments:
     scan_page: 4
     review_status: "verified"
     original: "このエフェクトだと、このわざとか。でも例えば英語版でも「Low Kick」を「ローキックか！」って読んじゃうと、違う、「けたぐり」って突っ込まれる。なかなか難しいところです（笑）。ちなみに英語版の「ポケットモンスター」シリーズでは、「ローキック」は「Low Sweep」。"
-    translation: "比如根据特效判断是什么招式。可即使是英语，看到Low Kick顺口念成日文的“ローキック”，也会被纠正：不对，这是“けたぐり”（踢倒）。还挺难的（笑）。顺带一提，《宝可梦》的英语版中，日文“ローキック”（下盘踢）对应的是Low Sweep。"
+    translation: "比如看到这个特效就知道是某个招式。不过就算看英语版，把“Low Kick”顺口读成“下盘踢”（ローキック）的话，也会被吐槽“不对，那是‘踢倒’（けたぐり）！”确实挺难的（笑）。顺带一提，在英语版《宝可梦》系列中，“下盘踢”（ローキック）对应的英文名是“Low Sweep”。"
   - type: heading
     kind: text
     region_type: heading
@@ -1932,7 +1933,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 「ポケモンワールドチャンピオンシップス」とは？
-    translation: 什么是「宝可梦世界锦标赛」？
+    translation: "什么是“宝可梦世界锦标赛”？"
   - speaker: note
     type: paragraph
     kind: text
@@ -1962,7 +1963,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 「ポケモンゲームショー」で森本さんがファンと対決！
-    translation: 森本先生在「宝可梦游戏展」上与粉丝对决！
+    translation: "森本先生在“宝可梦游戏展”上与粉丝对决！"
   - speaker: ──
     type: paragraph
     kind: text
@@ -1972,7 +1973,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 「ニコニコ生放送」で大会の様子を見られるようになったのは、最近のことですよね。
-    translation: 能在「niconico直播」上看到大会的情况，是最近才有的事吧。
+    translation: "能通过“Niconico直播”观看大会盛况，是最近才开始的事吧？"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2002,7 +2003,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "バトル自体を見たいという人はかなり増えてますよね。日本の普通のメディアでは、なかなかバトル自体は取り上げてもらえないんですけど、イベント会場では相当盛り上がってもらえますし。その意味は実際に見てみないと分かりにくい点もあります。そういう意味で、リアルタイムで放送できるニコニコ生放送は熱気がダイレクトに伝わりますからね。「ポケモンWCS」の決勝は、日本で見たらとんでもなく大変な時間帯だったんですが、多くの方に見ていただけたようです。"
-    translation: "想看对战本身的人确实增加了不少。日本的一般媒体很少专门报道对战，但在活动现场，大家看得非常投入。有些魅力，实际看过才能明白。所以Niconico这种实时直播，能直接把现场的热度传给观众。宝可梦WCS决赛在日本是很难熬的时段，但还是有很多人收看。"
+    translation: "想看对战本身的人确实增加了不少。日本的一般媒体很少专门报道对战，但在活动现场，大家看得非常投入。有些魅力，实际看过才能明白。所以能够实时播出的Niconico直播，可以直接把现场的热度传递给观众。“宝可梦WCS”决赛换算成日本时间其实非常熬人，但似乎还是有很多人收看了。"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -2012,7 +2013,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: なかなか難しいんですよ、バトルを見ながらコメントに気を取られてバトルを見逃しちゃったりして（笑）。
-    translation: "还挺难的，一边看对战，一边又被评论吸引，结果就错过了比赛画面（笑）。"
+    translation: "其实还挺难兼顾的，一边看对战一边又被弹幕评论吸引注意力，结果反而错过了比赛画面（笑）。"
   - speaker: "──"
     type: paragraph
     kind: text
@@ -2022,7 +2023,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 先日の「ポケモンゲームショー」でも、いろいろなバトルイベントが行われましたね。
-    translation: "前几天的宝可梦游戏展，也举办了不少对战活动呢。"
+    translation: "前阵子的“宝可梦游戏展”上，也举办了各种对战活动呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2043,7 +2044,7 @@ translation_segments:
     scan_page: 5
     review_status: verified
     original: 日曜は森本さんとティーチャータカシマさん、ポケモンWCSトッププレイヤーのRay Rizzoさんという豪華なメンバーでした。会場でプレゼントされたビビヨンを使ってバトルをしている方もいて…（笑）。
-    translation: 周日的阵容很豪华，有森本先生、Teacher高岛先生，还有宝可梦WCS顶尖选手Ray Rizzo。也有人用会场赠送的碧粉蝶参战呢（笑）。
+    translation: "周日的阵容非常豪华，有森本先生、Teacher高岛先生，还有宝可梦WCS顶尖选手Ray Rizzo。甚至还有人用会场赠送的彩粉蝶参战呢……（笑）。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2053,7 +2054,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "タカシマさんですね。自分はフライゴンなどで挑みました。タカシマさんもそうですけど、かなりガチな、"
-    translation: "那是高岛先生。我用的是沙漠蜻蜓等宝可梦。高岛先生也一样，拿出了很认真的……"
+    translation: "那是高岛先生。我这边派出了沙漠蜻蜓等宝可梦应战。高岛先生也一样，派出了相当硬核的……"
   - speaker: "──"
     type: paragraph
     kind: text
@@ -2063,7 +2064,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 本気のチームで挑まれていると感じましたが、結果は、すべてファン側の勝利でしたね。
-    translation: "……队伍来应战。不过，结果全都是粉丝这一方获胜呢。"
+    translation: "……认真阵容来应战，我当时是这么觉得的；不过结果全都是粉丝那一方获胜了呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2093,7 +2094,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: いやぁ。アレはもう本当に。バトルだけはもうホントに…（笑）緊張しますね。
-    translation: 哎呀。那个真的是。只有对战真的是……（笑）会紧张。
+    translation: "哎呀，那次可真是……唯独对战这件事，是真的会……（笑）让人很紧张啊。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2113,7 +2114,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "Wi-Fi対戦はしますけど、公の場で対戦するのはたぶん初めてです。勝ちたかったんですけどね（笑）。時間制限が近づくといろいろ考えてしまって…あせりましたね（笑）。アッという間でした。"
-    translation: "平时会玩Wi-Fi对战，不过在公开场合与人交手，大概还是第一次。我也想赢啊（笑）。时限快到时就会想很多，结果慌了（笑）。一转眼就结束了。"
+    translation: "平时虽然会打Wi-Fi对战，但在公开场合与人交手大概还是头一回。其实我也挺想赢的（笑）。可时间限制一逼近，脑子里就会想东想西……结果就慌了（笑）。一眨眼就结束了。"
   - speaker: caption
     type: paragraph
     kind: text
@@ -2123,7 +2124,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ポケモンゲームショーのステージイベント「あの人と対戦！」。森本さんもゲストとして参戦した
-    translation: 宝可梦游戏展的舞台活动“和那个人对战！”。森本先生也作为嘉宾参战。
+    translation: "宝可梦游戏展舞台活动“与那个人对战！”。森本先生也作为嘉宾登台参战。"
   - type: heading
     kind: text
     region_type: heading
@@ -2143,7 +2144,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "「ポケモンブラック２・ホワイト２」までのバトルを振り返ってみて、印象に残っている戦術は何がありますか？"
-    translation: 回顾《宝可梦 黑2·白2》之前的对战，有哪些战术给您留下了深刻印象？
+    translation: "回顾截至《宝可梦 黑2·白2》的对战环境，有哪些战术给您留下了深刻印象？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2153,7 +2154,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "コンボではほかに「いばる」を使い、「キーのみ」などを併用して攻撃を上げるものが印象に残りましたね。メジャーなポケモンですと、クレセリアやボルトロスをよく見た印象です。"
-    translation: "还有使用“虚张声势”、搭配柿仔果提高攻击的组合，也让我印象很深。常见的宝可梦里，克雷色利亚和雷电云出现得很多。"
+    translation: "连携战术方面，另外还有使出“虚张声势”并搭配“柿仔果”等道具来提升攻击的打法，让我印象很深。主流宝可梦的话，克雷色利亚和雷电云给我的印象是出场率非常高。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2163,7 +2164,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 戦術では、やはり天気を使うものかな。
-    translation: 战术方面，还是使用天气的吧。
+    translation: "战术方面，果然还是利用天气的打法吧。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2173,7 +2174,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ニョロトノとキングドラなどが出てくる「すいすい」チームも多かったんですが、メジャーになりすぎて、一時期よりは少なくなった感じですね。環境はどんどん変わってます。「ポケモンブラック２・ホワイト２」でも、トルネロス・ランドロス・ボルトロスの影響で大きく変化しました。特に「れいじゅうフォルム」のランドロスはかなり見かけましたね。
-    translation: 以蚊香蛙皇和刺龙王等组成的“悠游自如”队伍也很多，但因为太主流了，感觉比某个时期少了。环境在不断变化。在《宝可梦 黑2·白2》中，也因龙卷云、土地云、雷电云的影响而发生了很大变化。特别是“灵兽形态”的土地云，我经常见到。
+    translation: "由蚊香蛙皇和刺龙王等组成的“悠游自如”队伍也曾经非常多，但因为实在太热门，感觉比前一阵子少了一些。对战环境一直在不断演变。在《宝可梦 黑2·白2》中，也因为龙卷云、土地云和雷电云的影响发生了很大变化，尤其是“灵兽形态”的土地云，出场率相当高。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2193,7 +2194,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: そうですね。全体的に、威力のインフレを抑える感じにしたのかな。
-    translation: 是的。整体上，感觉是抑制了威力的膨胀。
+    translation: "是的。整体来说，大概是朝着抑制威力膨胀的方向去调整的。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2213,7 +2214,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: はい。今回は、おもに特殊わざを抑える気味にしています。「いかく」の存在や、接触攻撃が多いとの理由で、物理わざがちょっと不遇な気もしているので。細かいですけど、でんきタイプのポケモンが「まひ」にならないとか、くさタイプにキノコのほうしが効かなくなったりという調整もあります。
-    translation: 是的。这次主要倾向于抑制特殊招式。因为“威吓”的存在，以及接触攻击较多，感觉物理招式有点不受待见。虽然很细微，但也有调整，比如电属性的宝可梦不会陷入“麻痹”，草属性不再受蘑菇孢子影响等。
+    translation: "是的。这次主要倾向于压制特殊招式。由于“威吓”的存在，加上接触类攻击较多，总觉得物理招式有点不受待见。此外还有一些细节调整，比如电属性宝可梦不会陷入“麻痹”，以及“蘑菇孢子”对草属性不再有效等等。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2223,7 +2224,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 「キノコのほうし」も、バトルではメジャーですね。
-    translation: “蘑菇孢子”在对战中也是主流呢。
+    translation: "“蘑菇孢子”在对战中也是热门招式呢。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2243,7 +2244,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: あと、「ゴーストタイプはバトル中、確実に交代できるようになっているんだ」。
-    translation: 还有，“幽灵属性在战斗中，可以确保进行替换了”。
+    translation: "还有，“幽灵属性在对战中一定能够顺利替换下场”。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2253,7 +2254,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "「かげふみ」や「くろいまなざし」などが効かず、必ず他"
-    translation: "“踩影”和“黑色目光”等效果无法困住幽灵属性，它一定能够换成……"
+    translation: "“踩影”和“黑色目光”等效果对它无效，一定能够替换成……"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -2273,7 +2274,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 新登場のわざで「これは！」という注目株のわざは？
-    translation: 新登场的招式中，有「就是这个！」这样备受瞩目的招式吗？
+    translation: "在新登场的招式里，有哪些让您眼前一亮、备受瞩目的招式呢？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2283,7 +2284,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "個人的には「ひっくりかえす」が面白いですね。「りゅうせいぐん」で下がった特攻を上げてしまうのは、なかなか強力そうです。他にもいろいろあるのですが、実際には「われわれが想定外の使われかた」をされたわざが、注目されるべきわざかもしれません（笑）。"
-    translation: "我个人觉得“颠倒”很有趣。用它把“流星群”降低的特攻反转为提升，应该很强。当然还有很多其他招式，不过真正值得关注的，或许是玩家用出了我们没想到的用法的招式（笑）。"
+    translation: "我个人觉得“颠倒”很有趣。用它把“流星群”降低的特攻反转为提升，应该很强。当然还有很多其他招式，不过实际到了玩家手里，那些被开发出“连我们都没想到的用法”的招式，或许才是最值得关注的吧（笑）。"
   - speaker: "──"
     type: paragraph
     kind: text
@@ -2303,7 +2304,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 想定内のものも、「これ、強すぎるんじゃないか？」って自分で使ってみて「なかなか難しい…」というパターンもありますけどね。エルフーンで「ふくろだたき」して、攻撃力が上がったテラキオンに「いわなだれ」をする…みたいな。意外に決まらないんですよ。
-    translation: 在设想之内的招式里，也有自己试着用过后觉得「这个是不是太强了？」结果却是「相当难用……」的情况。比如用风妖精使出「围攻」，再让攻击力提升的代拉基翁使出「岩崩」……之类的。意外地并不容易成功。
+    translation: "当然，在预想之内的打法里，也有原以为“这招是不是太强了？”，结果自己上手一试却发现“其实挺难用的……”的情况。比如用风妖精对队友使出“围攻”，再让攻击力飙升的代拉基翁使出“岩崩”……之类的。实战中意外地并不容易打成。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2313,7 +2314,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 「ポケモンワールドトーナメント」のトリプルバトルなどでは、有効でしたね。トリプルバトル、ローテーションバトルは今でもあるのですか？
-    translation: "在「宝可梦世界锦标赛」的三打对战等比赛中，这些是有效的呢。三打对战、轮转对战现在还有吗？"
+    translation: "在“宝可梦世界锦标赛（PWT）”的三打对战等模式里，这招倒是很有效呢。三打对战和轮盘对战在本作中还有保留吗？"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2323,7 +2324,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: はい。通信でも、それらの形式でバトルできますよ。
-    translation: 有的。在通信对战中，也可以采用这些形式进行对战。
+    translation: "有的。在通信对战中也可以采用这些形式来对战哦。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2333,7 +2334,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 今回は「ＰＳＳ」で気軽
-    translation: 这次通过「ＰＳＳ」可以轻松
+    translation: "这次通过“PSS”就能轻松……"
   - speaker: "增田顺一"
     type: paragraph
     kind: text
@@ -2343,7 +2344,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "にバトルできるので、ぜひ体験してほしいですね。対戦のルールも変更しなければ、そのまま何回かボタンを押すだけでスムーズに対戦できますので。"
-    translation: "……方便地开始对战，请一定试试看。如果不需要修改对战规则，按几次按钮就能顺畅地进入比赛。"
+    translation: "……方便地展开对战，请大家务必体验一下。只要不修改对战规则，直接连按几次按钮就能顺畅地开始对战。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2353,7 +2354,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "「ポケモンX・Y」の公式Wi-Fi大会も楽しみです！"
-    translation: "也很期待《宝可梦 X·Y》的官方Wi-Fi比赛！"
+    translation: "《宝可梦 X·Y》的官方Wi-Fi大赛也很令人期待呢！"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2363,7 +2364,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "楽しみですね。コレが強いんじゃないか？って予想はある程度あるんですけれども、強い戦術、弱い戦術っていうのは、蓋を開けてみないとなかなか分からないですし。"
-    translation: "确实很期待。虽然我们多少会预测“这种打法会不会很强”，但哪些战术强、哪些弱，实际开始之后才知道。"
+    translation: "确实很令人期待呢。虽然我们心里多少会预判“这种打法会不会很强？”，但哪些战术强、哪些战术弱，不真正开打还真说不准。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2373,7 +2374,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "今回は世界で同時発売（※一部地域を除く）されるのも大きいですね。海外の人から見れば、日本人が有利なんじゃないかという感覚がなんとなくあったと思うんですけれども。"
-    translation: "这次全球同步发售——部分地区除外——也很重要。过去海外玩家可能多少会觉得，日本玩家更有优势。"
+    translation: "这次实现全球同步发售（部分地区除外）意义也很重大。过去在海外玩家看来，可能隐约会觉得日本玩家更有优势。"
   - speaker: ──
     type: paragraph
     kind: text
@@ -2393,7 +2394,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "はい。それが同時に発売されて、同じタイミングで大会も行われるので、「はたしてこの国のプレイヤーが、どんな感じの勝ち方をするのか？」という点も気になりますね。"
-    translation: "是的。这次同步发售，比赛也在同一时间举行，我也很好奇：“这个国家的选手，究竟会怎样赢得比赛呢？”"
+    translation: "是的。这次全球同步发售，大赛也在同一时间举办，我也很好奇：“这个国家的选手究竟会用怎样的方式取胜呢？”"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2403,7 +2404,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: ランダムマッチやポケモン交換も、発売日からいきなり世界中の人とできるので、存分に楽しんでいただきたいです。
-    translation: 随机匹配和宝可梦交换从发售日起就能立刻和全世界的人进行，希望大家尽情享受。
+    translation: "从发售日当天起，大家就能立刻和全世界的玩家进行随机对战和宝可梦交换，请尽情享受吧。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2413,7 +2414,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 今回、メガシンカがあるのと、さらに開発側が見通せない「深さ」が一段階あります。人気の出そうな戦術、チームが読めないんですよ。
-    translation: 这次有了超级进化，再加上开发方也无法看透的「深度」又提升了一个层次。可能流行起来的战术和队伍，我们完全无法预测。
+    translation: "这次不仅加入了超级进化，还多了一层连开发方都看穿不了的“深度”。究竟哪些战术和队伍会流行起来，我们实在猜不透啊。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2423,7 +2424,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "まず、メガリザードンに対抗するかたちでチームが構築されていく、という流れにはなるんじゃないかなとは思"
-    translation: "我想，最初大家或许会先围绕“如何应对超级喷火龙”来组队……"
+    translation: "最开始或许会呈现出以“对抗超级喷火龙”为核心来构筑队伍的趋势……"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -2433,7 +2434,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: いますけどね。
-    translation: "……我是这么想的。"
+    translation: "……我个人是这么觉得的。"
   - speaker: 增田顺一
     type: paragraph
     kind: text
@@ -2443,7 +2444,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: でも、いろんな蓋を開けてみたら、まったく別のチームが流行っているかもしれない。
-    translation: 不过，等真正揭晓之后，说不定完全不同的战术队伍会成为主流。
+    translation: "不过，等真正开打一看，说不定流行起来的会是截然不同的队伍。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2463,7 +2464,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 予想がつかないからこそ、開発者としても、『ポケモンＸ・Ｙ』のバトルの今後は、非常に楽しみにしています。
-    translation: 正因为无法预测，作为开发者，我也非常期待《宝可梦 X·Y》对战的未来。
+    translation: "正因为难以预料，作为开发者，我也非常期待《宝可梦 X·Y》今后的对战环境会如何发展。"
   - speaker: "──"
     type: paragraph
     kind: text
@@ -2493,7 +2494,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 多くのポケモンたちを、いろいろな形で育ててみてください。バトルについては、実際に他の人と対戦してみてほしいですね。何が強いか、新しいわざや特性はどうなのか…いろんな人と戦いつつ、いろんなポケモンを捕まえつつ、ワイワイとバトルで楽しんで盛り上がってもらえると嬉しいです。
-    translation: 请试着用各种方式培育众多的宝可梦。关于对战，希望大家能实际和其他人对战看看。什么比较强、新招式和特性效果如何……一边和各式各样的人对战，一边捕捉各种各样的宝可梦，如果能热热闹闹地享受对战的乐趣并为之沸腾，我会很高兴。
+    translation: "请试着用各种各样的方式去培育众多宝可梦吧。对战方面，希望大家能实际找其他玩家切磋看看。什么比较强、新招式和新特性用起来如何……一边和形形色色的人对战，一边捕捉各种各样的宝可梦，如果大家能热热闹闹地享受对战、玩得尽兴，我就会非常开心。"
   - speaker: 森本茂树
     type: paragraph
     kind: text
@@ -2503,7 +2504,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: "今回、新しいわざや特性は、新登場のポケモンに付けてます。それらのポケモンを、どうバトルに生かすかを楽しんでほしいですね。先ほど話したとおり、開発も「いやぁ、こんなの知らなかった！」っていう戦法もたくさんあるはずです。自分なりの戦い方、オリジナルの戦い方を"
-    translation: "这次，我们把新招式和新特性安排给了新登场的宝可梦。希望大家享受思考如何让它们在对战中发挥作用的乐趣。正如刚才所说，肯定还有很多连开发者也会感叹“原来还能这样打”的战术。如果大家能找到自己的打法、独创的打法……"
+    translation: "这次我们把新招式和新特性都配给了新登场的宝可梦，希望大家好好享受思考如何在对战中发挥它们实力的乐趣。就像刚才说的那样，肯定还有很多连我们开发者都会感叹“哎呀，居然还有这种打法！”的战术。如果大家能发掘出属于自己的打法、独创的打法……"
   - speaker: "森本茂树"
     type: paragraph
     kind: text
@@ -2523,7 +2524,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: いろんな人と戦いつつ ワイワイとバトルで楽しんでください（増田）
-    translation: 请一边和各种各样的人对战，一边热热闹闹地享受战斗吧（增田）
+    translation: "请一边和形形色色的人交手，一边热热闹闹地享受对战吧（增田）"
   - speaker: note
     type: paragraph
     kind: text
@@ -2533,7 +2534,7 @@ translation_segments:
     scan_page: 5
     review_status: "verified"
     original: 自分なりの戦い方を見つけて対戦してもらえるとうれしいです（森本）
-    translation: 希望大家能找到属于自己的战斗方式并进行对战，我会很高兴的（森本）
+    translation: "如果大家能找到属于自己的打法去享受对战，我会很高兴的（森本）"
 source_url: "https://archive.org/details/nindori235_201311_supp_xyinterview"
 original_link: "https://archive.org/details/nindori235_201311_supp_xyinterview"
 scan_pages:

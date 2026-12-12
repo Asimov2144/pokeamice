@@ -26,7 +26,7 @@ issue: 2014年1月号（Vol.237）
 publisher: 徳間書店
 interviewer: Nintendo DREAM 編集部
 dek: 密阿雷市观光指南与弗拉达利、希特隆人物名鉴
-summary: 2014年1月号《Nintendo DREAM》刊载《宝可梦 X·Y》密阿雷市观光指南与登场人物名鉴。攻略部分介绍密阿雷市交通：出租车起步价710日元、坐骑山羊穿梭车200日元、超高速铁路TMV时速500公里，并列出宝可梦研究所、密阿雷美术馆（入场免费、语音导览200日元）、棱镜塔、试炼屋等设施与45处店铺、咖啡馆。访谈中佐藤仁美谈训练家宣传片企划，称由企划总监提议、与动作设计师合作，音乐按类型下单，景山将太谈提供素材供用户自由发挥。人物名鉴介绍弗拉达利与道馆馆主希特隆。
+summary: 2014年1月号《Nintendo DREAM》刊载《宝可梦 X·Y》密阿雷市观光指南与登场人物名鉴。攻略部分介绍密阿雷市交通：出租车起步价710元、坐骑山羊穿梭车200元、超高速铁路TMV时速500公里，并列出宝可梦研究所、密阿雷美术馆（入场免费、语音导览200元）、棱镜塔、试炼屋等设施与45处店铺、咖啡馆。访谈中佐藤仁美谈训练家宣传片企划，称由企划总监提议、与动作设计师合作，音乐按曲风下单，景山将太谈提供素材供玩家自由发挥。人物名鉴介绍弗拉达利与道馆馆主希特隆。
 source_pages: P.16–P.19（4 页；2048px 页图）
 source:
   title: 『ポケットモンスター Ｘ・Ｙ』ミアレシティ完全観光ガイド＆登場人物名鑑「カロスコレクション」
@@ -39,12 +39,13 @@ original_lang: ja
 translation_lang: zh-CN
 parallel_view: translation
 published: true
-translator: qwen3.8-max 整页转写 / DeepSeek 初译
+translator: qwen3.8-max 整页转写 / DeepSeek 初译 / 人工精校
 workflow:
   scan: done
   preprocess: "prepared set (dedup, deskew, 2048px web)"
   ocr: qwen3.8-max full-page
-  translation: deepseek-machine
+  translation: manual-proofread
+  translation_proofread_date: 2026-12-13
   proofreading: "source-checked"
   published: online
 review_scope: "2026-11-12 对照原刊页图复核正文、图注、附栏及阅读顺序；封面按图版保留。记录见 docs/maintenance/old-scan-translation-audit-2026-11-12.md。"
@@ -98,7 +99,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "とことん楽しむ!ミアレシティ観光ガイド"
-    translation: 尽情享受！密阿雷市观光指南
+    translation: "尽情畅游！密阿雷市观光指南"
     scan_box:
       - 529
       - 74
@@ -114,7 +115,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: カロス地方最大の都市・ミアレシティ。ここからは、美しく文化的なこの街の見どころや、ミアレシティ初心者のための知っておきたい基礎知識などをガイドいたします。
-    translation: 卡洛斯地区最大的城市——密阿雷市。接下来，我们将为您介绍这座美丽而富有文化气息的城市的看点，以及密阿雷市新手需要了解的基础知识。
+    translation: "卡洛斯地区最大的都市——密阿雷市。接下来，我们将为您导览这座美丽且富有文化气息的都市的各大看点，以及初访密阿雷市时不可不知的基础知识。"
     scan_box:
       - 73
       - 362
@@ -146,7 +147,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: Upper screen中央にそびえるプリズムタワーは、ミアレシティのシンボル。街のどこからでも見られます
-    translation: "耸立在市中心的棱镜塔是密阿雷市的象征，从市内各处都能看到。"
+    translation: "上屏幕 耸立在市中心的棱镜塔是密阿雷市的象征，在城中各处都能看到。"
     scan_box:
       - 34
       - 664
@@ -174,7 +175,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "もう迷わない!? ミアレの「交通」活用術"
-    translation: 不再迷路！？密阿雷的「交通」活用术
+    translation: "不再迷路！？密阿雷“交通”实用指南"
     scan_box:
       - 561
       - 342
@@ -190,7 +191,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ミアレシティで早く目的地に向かいたいときは、タクシーを使うのがいちばん。初乗りは710円ですが、スタイリッシュな貴方にはオマケしてくれるかも? ゴーゴーシャトルやTMVなど、珍しい乗り物もミアレ名物の1つです。
-    translation: 在密阿雷市想尽快到达目的地时，打车是最方便的。起步价为710日元，不过对于时尚的你，司机或许会给你优惠？坐骑山羊穿梭车和TMV等稀奇交通工具也是密阿雷的特色之一。
+    translation: "在密阿雷市想尽快抵达目的地时，搭乘出租车是最省心的选择。起步价为710元，但对够时尚的你，司机说不定还会给些优惠？此外，坐骑山羊穿梭车与TMV等新奇的交通工具也是密阿雷的特色之一。"
     scan_box:
       - 570
       - 408
@@ -223,7 +224,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ゴーゴートの背中に乗ってのんびり移動。200円で利用することができます
-    translation: 骑在坐骑山羊背上悠闲移动，只需200日元即可乘坐。
+    translation: "骑在坐骑山羊背上悠闲移动，只需200元即可乘坐。"
     scan_box:
       - 570
       - 580
@@ -239,7 +240,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: Upper screen音声ガイダンス『こちら
-    translation: 上屏 语音导览“这里是
+    translation: "上屏幕 语音播报：“这里是"
     scan_box:
       - 810
       - 684
@@ -255,7 +256,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: サウスサイド東 停留所
-    translation: 南侧大道东 车站
+    translation: "南侧大道东 站点"
     scan_box:
       - 875
       - 645
@@ -288,7 +289,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ドライバーは街に詳しく、たいていの場所に連れていってくれます
-    translation: 司机对城市很熟悉，几乎能带你去任何地方。
+    translation: "司机对这座城市了如指掌，大多数地方都能带你去。"
     scan_box:
       - 1347
       - 397
@@ -304,7 +305,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: Upper screen104538円サービス交通施設ショッピング
-    translation: 上屏 104538日元 服务 交通设施 购物
+    translation: "上屏幕 104538元 服务 交通 设施 购物"
     scan_box:
       - 1090
       - 494
@@ -336,7 +337,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: じゃあ どんなところに 行きます?
-    translation: 那么，要去什么样的地方呢？
+    translation: "那么，您想去哪类地方呢？"
     scan_box:
       - 1125
       - 461
@@ -369,7 +370,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ミアレシティが誇る超高速鉄道。利用には特別なチケットが必要です
-    translation: 密阿雷市引以为傲的超高速铁路。乘坐需要特别的票。
+    translation: "密阿雷市引以为傲的超高速铁路，乘坐需要特别的车票。"
     scan_box:
       - 1090
       - 571
@@ -402,7 +403,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "タクシーで行ける! ミアレシティ全スポット"
-    translation: 乘出租车前往！密阿雷市全景点
+    translation: "乘出租车就能去！密阿雷市全地点"
     scan_box:
       - 73
       - 705
@@ -434,7 +435,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "交通\n09 4番道路側ゲート\n10 5番道路側ゲート\n11 13番道路側ゲート\n12 14番道路側ゲート\n13 16番道路側ゲート\n14 ミアレステーション"
-    translation: "交通\n09 4号道路侧闸门\n10 5号道路侧闸门\n11 13号道路侧闸门\n12 14号道路侧闸门\n13 16号道路侧闸门\n14 密阿雷车站"
+    translation: "交通\n09 4号道路侧关卡\n10 5号道路侧关卡\n11 13号道路侧关卡\n12 14号道路侧关卡\n13 16号道路侧关卡\n14 密阿雷车站"
     scan_box:
       - 386
       - 772
@@ -466,7 +467,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "ショッピング&グルメ\n21 メゾン・ド・ポルテ\n22 漢方薬局\n23 いしや\n24 たまや\n25 レストラン・ド・フツー\n26 ガレット屋\n27 しるや\n28 リストランテ ニ・リュー\n29 レストラン・ド・キワミ\n30 レストラン ローリングドリーマー"
-    translation: "购物与美食\n21 时尚服饰馆\n22 中药局\n23 石屋\n24 精灵球馆\n25 谱通餐馆\n26 格雷派饼店\n27 果汁馆\n28 贰流餐馆\n29 鼎极餐馆\n30 回转梦想家高级餐厅"
+    translation: "购物与美食\n21 时尚服饰馆\n22 中药局\n23 石头馆\n24 精灵球馆\n25 谱通餐馆\n26 格雷派饼店\n27 果汁馆\n28 贰流餐馆\n29 鼎极餐馆\n30 回转梦想家高级餐厅"
     scan_box:
       - 88
       - 1151
@@ -499,7 +500,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 知っておきたいミアレシティの歩き方
-    translation: 想了解的密阿雷市漫步方法
+    translation: "不可不知的密阿雷市漫步指南"
     scan_box:
       - 87
       - 1522
@@ -515,7 +516,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "ミアレシティを歩く前に、知っておくと役立つミニ知識。これであなたもスタイリッシュな「ミアレ通」に一歩近づきます!"
-    translation: 在密阿雷市漫步之前，了解一些有用的小知识。这样你也能向时尚的“密阿雷通”更近一步！
+    translation: "漫步密阿雷市前不可不知的实用小贴士。掌握这些，你也能离时尚的“密阿雷通”更近一步！"
     scan_box:
       - 536
       - 1468
@@ -548,7 +549,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: もちろん、ミアレシティの人々もポケモンバトルが大好き。特に入り組んだ路地裏では、観光客を相手にポケモン勝負を挑んでくる人もいます。
-    translation: 当然，密阿雷市的人们也热爱宝可梦对战。尤其是在错综复杂的后巷里，也有人会向游客发起宝可梦较量。
+    translation: "当然，密阿雷市的居民同样热爱宝可梦对战。尤其是在错综复杂的后巷里，还会有人向游客发起宝可梦对战挑战。"
     scan_box:
       - 114
       - 1718
@@ -564,7 +565,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ポケモンの状態は常に万全にしておきましょう。いつ勝負を挑まれても安心です
-    translation: 请让宝可梦的状态始终保持万全。这样无论何时被挑战都能安心。
+    translation: "请时刻让宝可梦保持最佳状态，这样无论何时被发起挑战都能从容应对。"
     scan_box:
       - 127
       - 1839
@@ -612,7 +613,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "ミーの 腕前 気になりますか?はいいいえ"
-    translation: "想见识我的实力吗？ 是／否"
+    translation: "对我的身手感兴趣吗？ 是／否"
     scan_box:
       - 349
       - 1952
@@ -656,7 +657,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: ローラースケートで街を走る人の姿もよく見かけます。新しいトリック(技)を伝授してくれる人もいるので、気軽に交流してみましょう。
-    translation: "街上也常能看到穿着轮滑鞋滑行的人。还有人会传授新的花式轮滑技巧，不妨轻松地与他们交流。"
+    translation: "街上常能看到脚踩轮滑鞋疾驰的身影。其中还有人会传授新的花式技巧，不妨主动上前交流一番吧。"
     scan_box:
       - 595
       - 1690
@@ -688,7 +689,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: Upper screenダッシュが…… パラレルで
-    translation: 上屏 冲刺…… 平行地
+    translation: "上屏幕 冲刺时……用平行滑行"
     scan_box:
       - 807
       - 1929
@@ -704,7 +705,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 勢いを つけた まま……
-    translation: 就这样保持着这股势头……
+    translation: "就这样保持着这股冲劲……"
     scan_box:
       - 861
       - 1864
@@ -721,7 +722,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: いろんな場所を訪れてスタイリッシュになろう
-    translation: 走访各种场所，变得时尚起来吧
+    translation: "逛遍各个场所，变得时尚起来吧"
     scan_box:
       - 1122
       - 1536
@@ -737,7 +738,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: 街のあちこちで買い物したり、カフェやレストランに通えば、あなたも「スタイリッシュ」になるはず。一流のミアレ通を目指しましょう。
-    translation: 在街上各处购物，或是常去咖啡馆和餐厅，你也会变得“时尚”。以成为一流的密阿雷通为目标吧。
+    translation: "在城里各处购物，或是常去咖啡馆和餐馆光顾，你定会变得越来越“时尚”。以成为一流的密阿雷通为目标吧。"
     scan_box:
       - 1070
       - 1622
@@ -753,7 +754,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "スタイリッシュになれば憧れのお店にも!?"
-    translation: 变得时尚之后，说不定连憧憬的店铺也能进去！？
+    translation: "只要够时尚，说不定连梦寐以求的店铺也能踏入！？"
     scan_box:
       - 1342
       - 1765
@@ -769,7 +770,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "Upper screenオウッ! ノット スタイリッシュ!……申し訳 ございません"
-    translation: "上屏幕 哦！不够时尚！……非常抱歉"
+    translation: "上屏幕 噢！不够时尚！……非常抱歉"
     scan_box:
       - 1088
       - 1868
@@ -796,7 +797,7 @@ translation_segments:
     scan_page: 0
     review_status: "verified"
     original: "ミアレシティを存分に楽しめば、自然とスタイリッシュに!"
-    translation: 尽情享受密阿雷市，自然就会变得时尚！
+    translation: "尽情体验密阿雷市的魅力，自然就会变得时尚起来！"
     scan_box:
       - 1110
       - 1896
@@ -841,7 +842,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 一度は訪れたい観光スポット
-    translation: 值得一去的观光景点
+    translation: "值得一游的观光景点"
     scan_box:
       - 459
       - 98
@@ -857,7 +858,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: いろいろなサービスを受けられる、ミアレシティの施設やお店を紹介。ミアレ美術館、プリズムタワーは特に人気のスポットで、いずれも無料で入ることができます。ショッピングを楽しみたい人は、次のページのお店リストを！
-    translation: 介绍密阿雷市中能享受各种服务的设施与店铺。密阿雷美术馆、棱镜塔是尤其受欢迎的景点，两者都可以免费进入。想享受购物乐趣的人，请看下一页的店铺列表！
+    translation: "这里将介绍密阿雷市中提供各类服务的设施与店铺。密阿雷美术馆与棱镜塔尤为热门，且均可免费入场。想尽情购物的读者，请翻看下一页的店铺清单！"
     scan_box:
       - 391
       - 199
@@ -873,7 +874,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 16 ミアレ出版場所▶エテアベニュー記者たちはみんな情報通！見学もできるミアレシティの出版社。情報通の記者たちが、穴場や定番スポットを教えてくれます。→案内してくれるジャーナリストのパンジーさん
-    translation: 16 密阿雷出版社 地点▶夏日大道 记者们个个都是消息通！还能参观的密阿雷市出版社。消息灵通的记者们会告诉你冷门好去处和经典景点。→负责带路的女记者三色堇
+    translation: "16 密阿雷出版社 地点▶夏日大道 记者们个个都是消息通！密阿雷市一家可供参观的出版社，消息灵通的记者们会为你介绍冷门好去处和经典景点。→负责带路的记者三色堇"
     scan_box:
       - 1170
       - 209
@@ -889,7 +890,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: というわけで オススメスポットが知りたかったら 教えてあげる
-    translation: 所以说，想知道推荐景点的话，我就告诉你吧
+    translation: "所以说，要是想知道推荐的好去处，我随时告诉你哦"
     scan_box:
       - 1271
       - 549
@@ -921,7 +922,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 15 ポケモン研究所場所▶サウスサイドストリートプラターヌ博士の研究所！美しい外観も特徴的な、ポケモン研究所。2階では、ポケモンを捕まえるのに便利な道具も開発中だとか。→見学は自由。3階では博士がお出迎えふむう！ セントラルカロスで見つけた ポケモンは 64匹だね
-    translation: 15 宝可梦研究所 地点▶南侧大道 布拉塔诺博士的研究所！外观也很美观，是宝可梦研究所的一大特色。据说2楼正在开发便于捕捉宝可梦的道具。→可自由参观。3楼有博士迎接 唔嗯！在中央卡洛斯发现的宝可梦有64只呢
+    translation: "15 宝可梦研究所 地点▶南侧大道 布拉塔诺博士的研究所！这座宝可梦研究所以精美的外观著称，据说2楼正在开发便于捕捉宝可梦的道具。→可自由参观，3楼有博士亲自迎接 “唔嗯！你在中央卡洛斯发现的宝可梦有64只呢”"
     scan_box:
       - 61
       - 309
@@ -953,7 +954,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 18 ミアレ美術館場所▶ノースサイドストリートカロス地方の芸術に触れる絵画を中心に展示している、由緒正しい美術館です。基本入場料は無料で、音声で解説してくれるガイダンスを200円で借りることができます。カロス地方を始めとする、さまざまな地方の歴史や文化を学ぶことができる、おすすめのスポットです。→絵画の横のボックスから解説が流れます
-    translation: 18 密阿雷美术馆 地点▶北侧大道 以能接触卡洛斯地区艺术的绘画为中心进行展示的、历史悠久的美术馆。基本入场免费，可以花200日元租借语音解说的导览器。这里可以学习以卡洛斯地区为首的各地区历史与文化，是值得推荐的景点。→画作旁边的装置会播放解说
+    translation: "18 密阿雷美术馆 地点▶北侧大道 感受卡洛斯地区的艺术气息 这是一座以画作为主要展品、历史悠久的美术馆。基本入场免费，花费200元即可租借语音导览器聆听解说。在这里可以了解卡洛斯乃至其他多个地区的历史与文化，非常值得一游。→画作旁的装置会播放解说"
     scan_box:
       - 430
       - 309
@@ -980,7 +981,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 料金は 200円と なりますが ご利用なさいますか？
-    translation: 费用为200日元，您要使用吗？
+    translation: "费用为200元，请问您要使用吗？"
     scan_box:
       - 500
       - 795
@@ -996,7 +997,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screen←他の地方からも観光客も多く訪れる美術館
-    translation: 上屏←也有许多来自其他地区的游客到访的美术馆
+    translation: "上屏幕←也有许多来自其他地区的游客慕名造访这座美术馆"
     scan_box:
       - 493
       - 829
@@ -1023,7 +1024,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: わざわざ カントーから取材旅行に 来たのに
-    translation: 特意从关都前来取材旅行，可是
+    translation: "特意大老远从关都跑来采风旅行，可是"
     scan_box:
       - 468
       - 989
@@ -1055,7 +1056,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 14 ミアレステーション場所▶ノースサイドストリート超高速鉄道に乗れる駅ミアレシティと南方の街とをつなぐ、超高速鉄道・TMVに乗れる駅。TMVはなんと時速500キロを誇る、世界最速のトレインと言われています。最新科学と技術の結晶ともいえるこのTMV、遠方に行く予定のない観光客のみなさんも、ぜひとも見学を！→カロス地方に来たなら、一度は乗りたい！TMV…… すっごく 速くてすっごく 揺れるの……
-    translation: 14 密阿雷车站 地点▶北侧大道 可乘坐超高速铁路的车站 可乘坐连接密阿雷市与南方城市的超高速铁路TMV的车站。TMV据说时速高达500公里，号称世界最快的列车。堪称最新科学与技术结晶的TMV，没有远行计划的游客也请务必参观！→来到卡洛斯地区，就想坐一次！TMV……非常快，也非常晃……
+    translation: "14 密阿雷车站 地点▶北侧大道 搭乘超高速铁路的车站 这里可以乘坐连接密阿雷市与南方城镇的超高速铁路TMV。TMV时速竟高达500公里，号称世界最快的列车。TMV堪称最新科学技术的结晶，即便没有远行计划的游客，也请务必前来参观一番！→既然来到卡洛斯地区，真想坐一次试试！“TMV……超级快，也超级晃呢……”"
     scan_box:
       - 800
       - 309
@@ -1098,7 +1099,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 19 トライアルハウス場所▶ノースサイドストリートバトル検定で腕試し多様な形式の「バトル検定」で、あなたの腕前を計ることができます。ただし、ここを利用できるのはチャンピオンを上回る実力の持ち主だけです。
-    translation: 19 试炼屋 地点▶北侧大道 通过对战测试一试身手 可以通过多种形式的“对战测试”来衡量你的实力。不过，能利用这里的只有实力超过冠军的人。
+    translation: "19 试炼屋 地点▶北侧大道 通过对战测试一试身手 在这里可以通过多种形式的“对战测试”来检验你的实力。不过，唯有实力超越冠军的训练家才能使用这项设施。"
     scan_box:
       - 61
       - 743
@@ -1130,7 +1131,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: バトルを 診断しちゃいますよ！いかが いたしましょう？
-    translation: 来给对战做个诊断吧！您意下如何？
+    translation: "我们将为您的对战做个诊断哦！请问您要选择哪一项？"
     scan_box:
       - 83
       - 1130
@@ -1146,7 +1147,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screen←ここの検定を受けられるのは実力者のみ！
-    translation: "上屏幕←能在这里接受测试的只有实力者！"
+    translation: "上屏幕←只有真正的高手才能在这里接受测试！"
     scan_box:
       - 61
       - 1174
@@ -1173,7 +1174,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: チャンピオンを 上回る実力が 必要だぜ！
-    translation: 需要拥有超越冠军的实力！
+    translation: "必须拥有超越冠军的实力才行哦！"
     scan_box:
       - 174
       - 1319
@@ -1189,7 +1190,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screen→実力トレーナーが腕を磨くにはぴったり
-    translation: "上屏幕→对实力训练家来说，这里是磨练身手的好地方"
+    translation: "上屏幕→最适合实力派训练家磨炼身手"
     scan_box:
       - 124
       - 1362
@@ -1216,7 +1217,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 美術館に飾られた絵のヒミツ展示された絵の中には、「ポケモン」シリーズの公式イラストらしきものも。見覚えがある人もいるのでは？→元になった絵を捜してみる！？イッシュ地方ではバトルサブウェイと 呼ばれる
-    translation: 美术馆里展出画作的秘密：展出的画作中，似乎还有《宝可梦》系列的官方插画。也许有人会觉得眼熟？→去找找原画吧！？在合众地区被称为对战地铁
+    translation: "美术馆展出画作的秘密 展出的画作中，似乎藏着不少神似《宝可梦》系列官方插画的作品，说不定会让人觉得眼熟？→试着找找原型插画吧！？“在合众地区被称为对战地铁”"
     scan_box:
       - 445
       - 1059
@@ -1264,7 +1265,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 20 プリズムタワー場所▶メディオプラザ中央にそびえ立つ街のシンボルミアレシティの中央に建つタワー。ミアレシティのジムも兼ねています。
-    translation: 20 棱镜塔 地点▶中央广场 矗立于城市中央的地标 建在密阿雷市中央的高塔。同时也兼作密阿雷市的道馆。
+    translation: "20 棱镜塔 地点▶中央广场 矗立于市中心的城市象征 建在密阿雷市中央的高塔，同时也兼作密阿雷市的道馆。"
     scan_box:
       - 1167
       - 662
@@ -1280,7 +1281,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 02 トレーナープロモスタジオ場所▶サウスサイドストリート自由にプロモを撮影できる無料で、あなたにピッタリのプロモを撮影してくれるスタジオ。こだわり派のあなたは自分で演出してみては？はいいいえ説明ようこそ！
-    translation: 02 训练家宣传片摄影棚 地点▶南侧大道 可以自由拍摄宣传片 免费为你拍摄最适合你的宣传片的摄影棚。讲究的人不妨自己来导演？是 否 说明 欢迎光临！
+    translation: "02 训练家宣传片摄影棚 地点▶南侧大道 自由拍摄宣传片 这里可以免费为你拍摄最契合个人风格的宣传片。讲究细节的你，不妨亲自上手编排演出一番？ 是／否／说明 “欢迎光临！”"
     scan_box:
       - 796
       - 879
@@ -1323,7 +1324,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screen↑自慢のポケモンもいっしょに出演できます。メイクのサービスもあり！
-    translation: "上屏幕↑自豪的宝可梦也能一起出镜。还有化妆服务！"
+    translation: "上屏幕↑你引以为傲的宝可梦也能一同出镜，还提供化妆服务！"
     scan_box:
       - 796
       - 1309
@@ -1350,7 +1351,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 25 レストラン・ド・フツー場所▶サウスサイドストリート気安く行ける大衆の味街の各地にあるレストランの中でも。比較的敷居が低いお店。料理とともにポケモン勝負も楽しめます。
-    translation: 25 谱通餐馆 地点▶南侧大道 轻松前往的平民味道 在遍布街头各处的餐馆中，属于门槛相对较低的一家。可以一边享用料理一边享受宝可梦对战。
+    translation: "25 谱通餐馆 地点▶南侧大道 轻松光顾的大众风味 在遍布城中各处的餐馆里，这是一家门槛相对亲民的店。顾客可以一边品尝料理，一边享受宝可梦对战。"
     scan_box:
       - 1167
       - 879
@@ -1366,7 +1367,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: オススメの 食べごろは2ターンと なっております
-    translation: 推荐的食用时机是2回合
+    translation: "推荐的最佳品尝时机为2回合"
     scan_box:
       - 1189
       - 1253
@@ -1382,7 +1383,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: Upper screen↑勝負に夢中になって、料理の食べごろを逃さないよう気をつけて！
-    translation: 上屏↑沉迷于胜负时，注意别错过料理的最佳食用时机！
+    translation: "上屏幕↑注意别光顾着投入对战，错过了料理的最佳品尝时机！"
     scan_box:
       - 1167
       - 1309
@@ -1410,7 +1411,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: 楽曲魂ミニ トレーナープロモで「変身」気分！？
-    translation: 乐曲魂迷你 用训练家宣传片体验「变身」心情！？
+    translation: "乐曲魂迷你 用训练家宣传片体验“变身”的感觉！？"
     scan_box:
       - 53
       - 1427
@@ -1426,7 +1427,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: P20からの「楽曲魂」で収まりきらなかった、とっておきインタビューを先取りして公開！
-    translation: 抢先公开第20页起的“乐曲魂”中未能收录的珍藏访谈！
+    translation: "抢先公开第20页起“乐曲魂”栏目因篇幅未能收录的珍藏访谈！"
     scan_box:
       - 83
       - 1491
@@ -1442,7 +1443,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: トレーナープロモは、『ポケモン ブラック2・ホワイト2』でポケウッドの音楽も担当された佐藤さんが手がけられたんですよね。
-    translation: "训练家宣传片是由曾负责《宝可梦 黑2·白2》宝可好莱坞音乐的佐藤女士操刀的吧。"
+    translation: "训练家宣传片是由曾在《宝可梦 黑2·白2》中负责宝可梦好莱坞音乐的佐藤女士操刀的吧。"
     scan_box:
       - 83
       - 1585
@@ -1490,7 +1491,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: そうですね。おっさんのモーションデザイナーと、いい年した2人でああしてこうして、と（笑）。
-    translation: 是啊。和一位大叔动作设计师，两个一把年纪的人这样那样地折腾（笑）。
+    translation: "是啊。我和一位大叔级动作设计师，两个一把年纪的人凑在一起“这样摆、那样动”地比划着折腾（笑）。"
     scan_box:
       - 83
       - 1798
@@ -1506,7 +1507,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: （笑）。ところで、プロモという企画のきっかけはどこから…？
-    translation: （笑）。话说回来，宣传片这个企划的契机是从哪里来的……？
+    translation: "（笑）。话说回来，制作宣传片这个企划最初是怎么来的呢……？"
     scan_box:
       - 83
       - 1888
@@ -1522,7 +1523,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: プランニングディレクターから、着せ替えした自分を見せたくなる面白いプロモーションビデオを作ってくれと言われたんです。打ち合わせをして、平成の変身ものアニメみたいな「女の子の変身バンクが作れる」というのが最初の目標になりまして。そこから「どんな背景やポーズ、曲があれば男の子も満足するかな」と、足し算で付け加えていきました。
-    translation: "企划总监对我说，做一个让人想展示换装后自己的有趣宣传视频。经过商讨，最初的目标是做成类似平成变身系动画那种“能做出女孩变身时可反复使用的动画片段”的效果。之后又以“加上怎样的背景、姿势和歌曲，男孩也会满意”为思路，不断做加法补充。"
+    translation: "企划总监对我说，希望做一个让人忍不住想晒出换装造型的有趣宣传视频。经过一番商讨，我们最初定下的目标是做成类似平成变身系动画那样“能做出女孩子变身兼用卡（固定变身镜头）”的功能。之后又顺着“加上怎样的背景、姿势和配乐，男孩子也会满意呢”的思路，不断做加法添砖加瓦。"
     scan_box:
       - 440
       - 1491
@@ -1538,7 +1539,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 途中でポケモンをバン！ と出すと、まさに変身シーンですね！
-    translation: 中途宝可梦砰！地一下登场，简直就像变身场景！
+    translation: "中途把宝可梦“砰！”地亮出来，简直活脱脱就是变身场景啊！"
     scan_box:
       - 440
       - 1827
@@ -1554,7 +1555,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 『ポケットモンスター』シリーズは毎回カオスというか、唯一無二で変なところがあると思うのですが、今回はこのプロモがそれなのかなと。
-    translation: 《宝可梦》系列每一作都可谓混沌，或者说有着独一无二的古怪之处，我想这次的宣传片大概就是那个部分吧。
+    translation: "我觉得《宝可梦》系列每一作都有点混沌，或者说带着某种独一无二的古怪趣味，这一作里大概就是这个宣传片担当了那部分吧。"
     scan_box:
       - 440
       - 1901
@@ -1570,7 +1571,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 使える音楽も、バラエティに富んでいます。
-    translation: 可用的音乐也丰富多样。
+    translation: "可供选用的音乐也丰富多彩呢。"
     scan_box:
       - 793
       - 1427
@@ -1586,7 +1587,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 本来、ポケモンの曲は意図的に、ジャンルをはっきり分類できないものにするんですが、プロモが作りやすいものを提供するために、完全にジャンル指定で発注しました。「これはホラーで」とか、「オールディーズで作ってください」とか。
-    translation: 本来，宝可梦的曲子会刻意做成无法明确分类到某个类型的东西，但为了提供便于制作宣传片的曲子，这次完全指定类型来下单。比如「这个做成恐怖风格」，「请用老歌风格来做」之类。
+    translation: "按理说，宝可梦的乐曲都会刻意做成无法明确归入某种曲风的作品，但为了提供便于剪辑宣传片的配乐，这次完全是直接指定曲风来下单委托的。比如“这首做成恐怖风格”“请按复古金曲风格来写”之类的。"
     scan_box:
       - 793
       - 1518
@@ -1602,7 +1603,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "使い方はユーザーさんにゆだねて、いろいろな表現ができるように僕らはその素材を提供する…という感じでした。SEに関しては、かなりお笑いの要素もありますね。"
-    translation: "用法就交给用户，我们提供素材，让他们能做出各种表现……大概就是这种感觉。至于音效，搞笑要素相当多呢。"
+    translation: "具体怎么用完全交由玩家决定，我们只管提供素材，让大家能够自由发挥出各种各样的表现……大概就是这种感觉。至于音效方面，里面的搞笑要素相当多呢。"
     scan_box:
       - 793
       - 1819
@@ -1618,7 +1619,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: "「カーッ！」って効果音とか。"
-    translation: "比如「咔——！」这种效果音。"
+    translation: "比如“咔——！”那种音效。"
     scan_box:
       - 1150
       - 1427
@@ -1630,7 +1631,7 @@ translation_segments:
     scan_page: 1
     speaker: ──
     original: あの「カーッ！」は最高でした（笑）。しかし、本当に自由なプロモが作れちゃいますよね！
-    translation: 那个「咔——！」真是绝了（笑）。不过，真的能做出非常自由的宣传片呢！
+    translation: "那个“咔——！”真是绝了（笑）。不过，真的能拍出自由度超高的宣传片呢！"
     review_status: verified
     region_id: p17-sound-effect-response
   - speaker: 佐藤仁美
@@ -1642,7 +1643,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: 自由度は、ちょっと物足りないくらいがいいんです。作った人の工夫が分かりやすくなりますしね。プロモのテロップは、フリーワードは入れられないんですが、わざ名を4つ使えるのと、6文字までニックネームは入るので、うまく使っていただければと思います。
-    translation: "自由度稍微让人觉得不够，反而正好，制作者的巧思会更容易体现出来。宣传片字幕不能自由输入文字，但能使用四个招式名，还能输入最多六个字符的昵称，希望大家巧妙运用。"
+    translation: "自由度稍微让人觉得有点不过瘾反而恰到好处，这样制作者的巧思会更容易一眼看出来。宣传片的字幕虽不能自由输入文字，但能选用4个招式名，还能带入最多6个字的昵称，希望大家能巧妙加以运用。"
     scan_box:
       - 1150
       - 1567
@@ -1658,7 +1659,7 @@ translation_segments:
     scan_page: 1
     review_status: "verified"
     original: ←効果音、エフェクトも凝り放題！
-    translation: ←效果音、特效也能尽情讲究！
+    translation: "←音效和特效也能任你精雕细琢！"
     scan_box:
       - 1419
       - 1778
@@ -1735,7 +1736,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 買い物ができる場所を中心に、他の街ではなかなか見られない、ミアレシティならではのお店をセレクト。ミアレシティに詳しい「スタイリッシュ」なお客には、サービスしてくれるお店もあるとか…。
-    translation: "以能购物的场所为中心，挑选出在其他城镇很难见到、密阿雷市独有的店铺。据说对熟悉密阿雷市的「时尚」顾客，有些店还会给予优惠……"
+    translation: "本节以购物场所为主，精选出其他城镇难得一见、唯有密阿雷市才有的特色店铺。据说对熟悉密阿雷市的“时尚”顾客，部分店家还会给予特别优惠……"
     scan_box:
       - 478
       - 219
@@ -1767,7 +1768,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: いしやへ ようこそ
-    translation: 欢迎来到石头店
+    translation: "欢迎光临石头馆"
     scan_box:
       - 96
       - 285
@@ -1801,7 +1802,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: トリミアンをすてきにカットトリミアンをカットしてくれます。こまめに通って毛のお手入れを！
-    translation: 把多丽米亚修剪得漂漂亮亮会为您修剪多丽米亚。请勤来打理毛发！
+    translation: "为多丽米亚剪出优雅造型 这里可以为多丽米亚修剪毛发，记得常来打理造型哦！"
     scan_box:
       - 1189
       - 319
@@ -1834,7 +1835,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: スタイリッシュ度No.1の店高級ブランドを取りそろえた、一味違うブティック。スタイリッシュなお客以外は入店お断り…という敷居の高いお店ですが、品ぞろえは一級品！ファッションにこだわる人は、ぜひ足を運んでみましょう。ただ、お値段のほうも一級品なので、それなりの覚悟が必要かも…？
-    translation: 时尚度No.1的店。汇集高级品牌、别具一格的时装店。除时尚的顾客外谢绝入店……虽然是一家门槛很高的店，但商品阵容堪称一流！讲究时尚的人，请务必前往一看。不过，价格也是一流的，或许需要相应的心理准备……？
+    translation: "时尚度No.1的店铺 这是一家汇集高级品牌、格调不凡的精品时装店。虽然门槛极高、非时尚顾客谢绝入内……但店内商品阵容堪称一流！讲究穿搭的人，务必亲自前往逛逛。不过，这里的标价同样堪称一流，或许得先做好相应的心理准备……？"
     scan_box:
       - 80
       - 440
@@ -1850,7 +1851,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "←中には10万円を超えるものも!?"
-    translation: ←其中还有超过10万日元的！？
+    translation: "←其中竟然还有超过10万元的商品！？"
     scan_box:
       - 364
       - 731
@@ -1866,7 +1867,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 特別割引を してもらえるチケットが あるのだとか……
-    translation: 据说有可以享受特别折扣的票券……
+    translation: "据说有可以享受特别折扣的优惠券……"
     scan_box:
       - 138
       - 854
@@ -1898,7 +1899,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: おこづかい 78298円
-    translation: 零花钱 78298日元
+    translation: "零花钱 78298元"
     scan_box:
       - 96
       - 926
@@ -1914,7 +1915,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ジップ付きシャツ 黒 100000円チェック柄パンツ
-    translation: 带拉链衬衫 黑 100000日元 格纹裤
+    translation: "拉链衬衫 黑 100000元 格纹裤"
     scan_box:
       - 276
       - 977
@@ -1964,7 +1965,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "ボールなら何でもそろう!あらゆるモンスターボールを取り扱う専門店。ほぼ全種類がそろう！"
-    translation: 球类一应俱全！经营各种精灵球的专卖店。几乎全种类都有！
+    translation: "精灵球一应俱全！专营各类精灵球的专门店，几乎所有种类都能在这里买到！"
     scan_box:
       - 454
       - 432
@@ -1998,7 +1999,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 漢方薬が揃うお店ちょっと苦いけどよく効く、いろいろな漢方薬を売っているお店。
-    translation: 中药齐全的店铺虽然有点苦但很有效，出售各种中药的店铺。
+    translation: "中药一应俱全的店铺 专卖各式苦口良药、药效出众的中药店。"
     scan_box:
       - 822
       - 428
@@ -2032,7 +2033,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "1泊10万円の高級ホテル!「最高のサービス」を提供する豪華な内装のホテル。カウンターでは、ホテルの仕事を手伝ってくれる人も募集しているようです。"
-    translation: 住一晚10万日元的高级酒店！提供「最顶级服务」、内饰豪华的酒店。柜台似乎在招募帮忙处理酒店工作的人。
+    translation: "住一晚10万元的高级饭店！这是一座以提供“最顶级服务”著称、装潢富丽堂皇的大饭店。前台似乎还在招募帮忙分担饭店工作的人手。"
     scan_box:
       - 1189
       - 528
@@ -2048,7 +2049,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "→話のタネに、一度は泊まってみたい!?92638円"
-    translation: →作为谈资，想住一次看看！？92638日元
+    translation: "→为了日后当个谈资，真想住上一晚试试！？ 92638元"
     scan_box:
       - 1189
       - 688
@@ -2075,7 +2076,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: はい いいえご宿泊ですか?
-    translation: 是 否 您要住宿吗？
+    translation: "是／否 您要住宿吗？"
     scan_box:
       - 1274
       - 840
@@ -2091,7 +2092,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: でしたら 100000円 です
-    translation: 那么 需要100000日元
+    translation: "那样的话需要100000元"
     scan_box:
       - 1274
       - 860
@@ -2141,7 +2142,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 貴重な石も見つかるかも?進化の石を取り扱うお店。掘り出し物を売りに来るお客もいるようです。
-    translation: "或许还能找到珍贵的石头？经营进化之石的店铺。似乎也有顾客前来出售淘来的好东西。"
+    translation: "说不定还能找到珍贵的石头？专营进化之石的店铺，似乎还会有顾客带着稀罕宝贝前来出售。"
     scan_box:
       - 454
       - 657
@@ -2175,7 +2176,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "最新のヘアスタイルはここから!街で評判の美容院。ヘアスタイルやカラーリングを変えたいときに！"
-    translation: 最新发型就在这里！街头好评的美容院。想改变发型或发色时就来！
+    translation: "最新潮发型就看这里！城中口碑极佳的美发沙龙，想换个发型或染个发色时不妨来这里！"
     scan_box:
       - 822
       - 653
@@ -2191,7 +2192,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →「おまかせ」のカットもおすすめ
-    translation: →「交给店家决定」的剪发也值得推荐
+    translation: "→选择“交给店家决定”的剪发也很推荐"
     scan_box:
       - 822
       - 760
@@ -2223,7 +2224,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: どんな イメージでアレンジを ご希望ですか?
-    translation: 您想要什么样的造型呢？
+    translation: "您希望打造什么风格的造型呢？"
     scan_box:
       - 902
       - 854
@@ -2273,7 +2274,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: ポケモンが喜ぶドリンクいっぱい特製ジュースが名物。きのみを使って自分でジュースを作ることも。
-    translation: "宝可梦喜爱的饮品应有尽有 特制果汁是招牌。也可以用树果自己制作果汁。"
+    translation: "令宝可梦欢喜的饮品应有尽有 招牌是特制果汁，也可以用树果亲手调配果汁。"
     scan_box:
       - 454
       - 883
@@ -2289,7 +2290,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →日替わりのプレミアムジュースのお味は？
-    translation: →每日更换的高级果汁味道如何？
+    translation: "→每日特供的高级果汁味道如何？"
     scan_box:
       - 454
       - 989
@@ -2305,7 +2306,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: こちら プレミアム きのみジュース カウンターです
-    translation: "这里是高级树果果汁柜台"
+    translation: "这里是高级树果汁柜台"
     scan_box:
       - 539
       - 1071
@@ -2355,7 +2356,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 売り切れ続出の人気店名物「ミアレガレット」のお店。時間によっては売り切れのときも…。
-    translation: 售罄不断的人气店 招牌「密阿雷格雷派饼」的店铺。根据时间不同也可能售罄……
+    translation: "频频售罄的人气名店 专卖特产“密阿雷格雷派饼”的店铺，有些时段去可能已经卖光了……"
     scan_box:
       - 830
       - 1030
@@ -2371,7 +2372,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ←「ミアレガレット」は人気のお菓子。ポケモンの状態異常も治る！76298円
-    translation: ←“密阿雷格雷派饼”是人气点心。还能治愈宝可梦的异常状态！76298元
+    translation: "←“密阿雷格雷派饼”是人气点心，还能治愈宝可梦的异常状态！ 76298元"
     scan_box:
       - 1449
       - 932
@@ -2398,7 +2399,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: はい いいえ
-    translation: 是 否
+    translation: "是／否"
     scan_box:
       - 1390
       - 973
@@ -2414,7 +2415,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: 特別に 80円で お譲りします お買い上げに なりますか?
-    translation: 特别以80日元让给您，您要买下吗？
+    translation: "特别优惠80元卖给您，您要购买吗？"
     scan_box:
       - 1204
       - 1055
@@ -2447,7 +2448,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "これぞカロス名物! さまざまなカフェ"
-    translation: 这就是卡洛斯名产！各式各样的咖啡馆
+    translation: "这才是卡洛斯特色！各式各样的咖啡馆"
     scan_box:
       - 471
       - 1153
@@ -2463,7 +2464,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: カロス地方の人にとって、カフェは生活の一部とも言える場所。もちろん、ミアレシティにも多くのカフェがあり、お店ごとのカラーがあるのです。あなたも、自分にピッタリのカフェを探してみては？
-    translation: 对卡洛斯地区的人来说，咖啡馆可以说是生活的一部分。当然，密阿雷市也有许多咖啡馆，每家店都有自己的特色。你也来找找最适合自己的咖啡馆吧？
+    translation: "对卡洛斯地区的人们来说，咖啡馆可谓生活的一部分。密阿雷市自然也遍布众多咖啡馆，每一家都独具风格。你也不妨去寻觅一家最合心意的咖啡馆吧？"
     scan_box:
       - 466
       - 1260
@@ -2479,7 +2480,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ←派手なスーツのお客もよく訪れているみたい
-    translation: ←似乎也常有穿着花哨西装的客人光顾
+    translation: "←似乎也常有身穿招摇西装的客人光顾"
     scan_box:
       - 1449
       - 1243
@@ -2529,7 +2530,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 大女優も訪れる人気カフェごく普通のカフェですが、人気女優のカルネさんも通う隠れた名店です。
-    translation: "大牌女演员也光顾的人气咖啡馆 虽是极为普通的咖啡馆，却是人气女演员卡露妮也常去的隐藏名店。"
+    translation: "大牌女演员也会光顾的人气咖啡馆 表面上只是一家再普通不过的咖啡馆，实则是人气女演员卡露妮也常去的低调名店。"
     scan_box:
       - 96
       - 1485
@@ -2545,7 +2546,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →待ち合わせ場所としてもよく使われる様子
-    translation: →似乎也常被用作碰头地点
+    translation: "→似乎也常被人们选作约见地点"
     scan_box:
       - 96
       - 1591
@@ -2611,7 +2612,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 写真好きなカメラ通が集うカメラに詳しい人が集まるカフェ。撮影の基本を教えてくれます。
-    translation: 爱好摄影的相机通们聚集 熟悉相机的人聚集的咖啡馆。会教你拍摄的基础。
+    translation: "摄影爱好者与相机通齐聚一堂 汇集了众多相机达人的咖啡馆，他们会向你传授摄影的基本知识。"
     scan_box:
       - 466
       - 1481
@@ -2627,7 +2628,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →マニュアル撮影に興味がある人はぜひ！
-    translation: "→对手动模式拍摄感兴趣的人一定要来！"
+    translation: "→对手动模式拍摄感兴趣的人一定不要错过！"
     scan_box:
       - 466
       - 1587
@@ -2659,7 +2660,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "カメラの 仕組みの ことなら なんでも 教えて あげるよ!"
-    translation: 关于相机的构造，我什么都能教你哦！
+    translation: "关于相机的原理，你想知道什么我都能教你哦！"
     scan_box:
       - 593
       - 1694
@@ -2709,7 +2710,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 情熱的な内装が際立つカフェ名高い研究者、フラダリさんが経営するカフェとして有名なお店です。
-    translation: 热情内饰格外醒目的咖啡馆 以著名研究者弗拉达利先生经营的咖啡馆而闻名。
+    translation: "装潢热烈醒目的咖啡馆 这家店以著名研究者弗拉达利先生经营的咖啡馆而声名远扬。"
     scan_box:
       - 837
       - 1477
@@ -2725,7 +2726,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: →赤を基調とした店内は個性的な雰囲気！
-    translation: →以红色为基调的店内充满个性氛围！
+    translation: "→以红色为主调的店内洋溢着极具个性的氛围！"
     scan_box:
       - 1192
       - 1427
@@ -2791,7 +2792,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "ノースサイド端の穴場!?静かで落ち着けるお店。有名人が来たら一気ににぎわいそうかも？"
-    translation: 北侧大道尽头的隐藏宝地！？安静而能让人放松的店。若有名人来，或许一下子就会热闹起来？
+    translation: "北侧大道尽头的冷门好去处！？这是一家静谧舒适的小店。要是有大人物光顾，说不定一下子就会门庭若市？"
     scan_box:
       - 96
       - 1894
@@ -2807,7 +2808,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: ←単にお客が少ないだけなのか…：
-    translation: ←只是单纯客人少吗……
+    translation: "←还是说单纯只是客人少而已……"
     scan_box:
       - 735
       - 1796
@@ -2856,7 +2857,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "客層もいろいろ! ミアレシティのカフェ一覧"
-    translation: 客层也多种多样！密阿雷市的咖啡馆一览
+    translation: "客人群体各不相同！密阿雷市咖啡馆一览"
     scan_box:
       - 865
       - 1571
@@ -2872,7 +2873,7 @@ translation_segments:
     scan_page: 2
     review_status: "verified"
     original: "●カフェ・ツイスター …………31 ちょっと変わった常連が多いカフェ\n●カフェ・ひとみしり …………32 通信マニアたちのたまり場\n●カフェ・アラモード …………33 ファッション通のお客が多い\n●カフェ・トウトウ ……………34 トリミアン好きがトリミアン自慢に集まる\n●カフェ・スラローム …………37 ローラースケーターたちが集う\n●カフェ・おとこまえ …………38 なぜかマスターがたくさんいるカフェ\n●カフェ・かわいがり …………41 老若男女のポケモン好きが集まる\n●カフェ・アルティメット ……42 「スパトレ」マニアだらけのカフェ\n●カフェ・パルトネール ………43 タクシー運転手によると「明るくない」とか\n●カフェ・リティク ……………44 トレーナープロモ好きの聖地\n●カフェ・バタイユ ……………45 バトルを極めようとする猛者が集まるカフェ"
-    translation: "●龙卷风咖啡馆 …………31 常客有点特别的咖啡馆\n●帕生咖啡店 …………32 通信狂人们的聚集地\n●时髦咖啡馆 …………33 时尚通客人较多\n●汪汪咖啡馆 ……………34 喜欢多丽米亚的人聚在一起炫耀多丽米亚\n●回旋咖啡馆 …………37 轮滑手们聚集于此\n●英俊咖啡馆 …………38 不知为何聚集着很多大师级训练家的咖啡馆\n●友友乐咖啡馆 …………41 男女老少的宝可梦爱好者聚集于此\n●极训咖啡馆 ……42 净是「超级训练」狂人的咖啡馆\n●牵绊咖啡馆 ………43 据出租车司机说「不太明亮」\n●开拍咖啡馆 ……………44 喜欢训练家宣传片的人的圣地\n●对战迷咖啡馆 ……………45 立志将对战练到极致的猛者们聚集的咖啡馆"
+    translation: "●龙卷风咖啡馆 ……31 常客有些与众不同的咖啡馆\n●帕生咖啡店 ……32 联机发烧友们的聚集地\n●时髦咖啡馆 ……33 时尚通客人颇多\n●汪汪咖啡馆 ……34 多丽米亚爱好者们聚在一起夸耀自家多丽米亚\n●回旋咖啡馆 ……37 轮滑手们齐聚于此\n●英俊咖啡馆 ……38 不知为何聚集着好多店长的咖啡馆\n●友友乐咖啡馆 ……41 男女老少的宝可梦爱好者齐聚于此\n●极训咖啡馆 ……42 满是“超级训练”发烧友的咖啡馆\n●牵绊咖啡馆 ……43 据出租车司机说“不太明亮”\n●开拍咖啡馆 ……44 训练家宣传片爱好者的圣地\n●对战迷咖啡馆 ……45 立志将对战练到极致的高手们齐聚的咖啡馆"
     scan_box:
       - 865
       - 1645
@@ -2901,7 +2902,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "『ポケットモンスター X・Y』登場人物名鑑 本格連載スタート!"
-    translation: 《宝可梦 X·Y》登场人物名鉴 正式连载开始！
+    translation: "《宝可梦 X·Y》登场人物名鉴 正式开启连载！"
     scan_box:
       - 31
       - 47
@@ -2929,7 +2930,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: "「ミアレシティで出会う人々」に注目! カロスコレクション"
-    translation: 关注「在密阿雷市相遇的人们」！卡洛斯收藏
+    translation: "关注“在密阿雷市相遇的人们”！卡洛斯收藏"
     scan_box:
       - 386
       - 90
@@ -2956,7 +2957,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "『ポケモン X・Y』に登場する、さまざまな人物にスポットを当てるコーナー。今回は、ミアレシティで初めて出会うことになる、主人公たちとも縁が深い2人の登場人物を紹介します!"
-    translation: 这是一个聚焦《宝可梦 X·Y》中登场形形色色人物的栏目。本次将介绍在密阿雷市初次相遇、与主角们缘分颇深的两位登场人物！
+    translation: "本栏目专门聚焦《宝可梦 X·Y》中登场的形形色色的人物。本次将为大家介绍在密阿雷市初次相遇、与主角一行渊源颇深的两位登场人物！"
     scan_box:
       - 395
       - 219
@@ -3017,7 +3018,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 発明が趣味のシトロン。「プリズムタワーを点灯させるマシン」のほか、サナにプレゼントした「パズルを解くマシン」など、多彩な発明をしている。
-    translation: 以发明为兴趣的希特隆。除了「让棱镜塔亮起来的机器」之外，还有送给莎娜的「解谜机器」等，做出了各种各样的发明。
+    translation: "希特隆的爱好是搞发明。除了“让棱镜塔点亮的机器”之外，他还制作了送给莎娜的“解谜机器”等各式各样的发明。"
     scan_box:
       - 69
       - 459
@@ -3033,7 +3034,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "さすが ぼくの 発明品! プリズムタワー点灯マシン は"
-    translation: 不愧是我的发明！棱镜塔点亮机器
+    translation: "不愧是我的发明！这台棱镜塔点亮机器"
     scan_box:
       - 151
       - 602
@@ -3049,7 +3050,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←発明家として才能があるのは間違いなさそう
-    translation: ←他作为发明家的才能看来是毋庸置疑的
+    translation: "←看来他作为发明家的才能毋庸置疑"
     scan_box:
       - 367
       - 594
@@ -3082,7 +3083,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: "ポケモン でんきタイプの使い手!"
-    translation: 宝可梦 电属性的使用者！
+    translation: "宝可梦 电属性好手！"
     scan_box:
       - 436
       - 410
@@ -3098,7 +3099,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: エモンガ、エレザードなどでんきタイプのポケモンを使う。ちなみに背中から伸びるアームは、エレザードとエテボースがモチーフかも?
-    translation: 他会使用电飞鼠、光电伞蜥等电属性的宝可梦。顺带一提，他背后伸出的机械臂，灵感或许来自光电伞蜥和双尾怪手？
+    translation: "他使用电飞鼠、光电伞蜥等电属性宝可梦。顺带一提，他背后伸出的机械臂，设计原型或许来自光电伞蜥和双尾怪手？"
     scan_box:
       - 436
       - 467
@@ -3114,7 +3115,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←ミアレシティジムでもでんきタイプ使いが集まる
-    translation: ←密阿雷市道馆里也聚集着电属性宝可梦的使用者
+    translation: "←密阿雷市道馆里同样聚集着众多电属性好手"
     scan_box:
       - 715
       - 807
@@ -3163,7 +3164,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 妹のユリーカ、サナと共に、プリズムタワーの点灯に立ち会ったのが最初の出会い。サナとシトロンたちはすでに友達同士らしい。
-    translation: 与妹妹柚丽嘉、莎娜一同见证棱镜塔点灯，是第一次相遇。莎娜和希特隆他们似乎已经是朋友了。
+    translation: "主角初次与他相遇，是在与他的妹妹柚丽嘉以及莎娜一同见证棱镜塔亮灯之时。莎娜和希特隆兄妹似乎早就相识、已是朋友了。"
     scan_box:
       - 464
       - 1286
@@ -3179,7 +3180,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "あっ シトロンさん! ミアレの ジムリーダー だよ!"
-    translation: 啊 希特隆先生！是密阿雷的道馆馆主哦！
+    translation: "啊，希特隆先生！他就是密阿雷的道馆馆主哦！"
     scan_box:
       - 511
       - 1430
@@ -3211,7 +3212,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ↑サナとは主人公よりも前に知り合いだったようだ
-    translation: ↑似乎比主人公更早认识莎娜
+    translation: "↑莎娜似乎比主角更早便与他相识"
     scan_box:
       - 467
       - 1638
@@ -3272,7 +3273,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 初めてプラターヌ博士の研究所を訪れたときに出会うことになるフラダリ。プラターヌ博士とは旧知の仲のようだ。博士によると、フラダリは昔のカロス地方の王の末裔に当たるのだとか。
-    translation: 初次造访布拉塔诺博士的研究所时，会在这里遇到弗拉达利。他似乎与布拉塔诺博士是旧识。据博士所说，弗拉达利是过去卡洛斯地区王族的后裔。
+    translation: "初次造访布拉塔诺博士的研究所时，主角会在这里遇到弗拉达利。他与布拉塔诺博士似乎是旧识。据博士透露，弗拉达利还是昔日卡洛斯地区国王的后裔。"
     scan_box:
       - 806
       - 287
@@ -3288,7 +3289,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: フラダリさんのラボ なんだけど
-    translation: 弗拉达利的实验室
+    translation: "那是弗拉达利先生的研究所，不过"
     scan_box:
       - 1239
       - 242
@@ -3304,7 +3305,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: →主人公たちにも興味が深いようだ
-    translation: →他似乎对主人公一行也颇有兴趣
+    translation: "→他似乎对主角一行也抱有浓厚兴趣"
     scan_box:
       - 1170
       - 279
@@ -3337,7 +3338,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 職業 「ホロキャスター」の開発者
-    translation: 职业 「全息影像通讯器」的开发者
+    translation: "职业 “全息影像通讯器”的开发者"
     scan_box:
       - 806
       - 471
@@ -3353,7 +3354,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 本職は研究者。フラダリラボという研究所を構え、カロス地方のトレーナーにとっては必需品ともいえる「ホロキャスター」を作り上げた実績を持つ。経営している「フラダリカフェ」も、多くの若者でにぎわう場所だ。
-    translation: 本职是研究者。他设立了名为弗拉达利研究所的研究机构，并留下了为卡洛斯地区的训练家制造出堪称必需品的「全息影像通讯器」的实绩。他经营的「弗拉达利咖啡店」也是众多年轻人聚集的热闹场所。
+    translation: "本职是研究者。他开办了名为弗拉达利研究所的研究机构，曾研制出堪称卡洛斯地区训练家必需品的“全息影像通讯器”。他所经营的“弗拉达利咖啡店”也深受年轻人欢迎，十分热闹。"
     scan_box:
       - 806
       - 520
@@ -3385,7 +3386,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←フラダリと共に、フラダリラボの名も有名らしい
-    translation: ←与弗拉达利一同，弗拉达利研究所之名似乎也广为人知
+    translation: "←除了弗拉达利本人，弗拉达利研究所之名似乎也广为人知"
     scan_box:
       - 1104
       - 705
@@ -3417,7 +3418,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 『ポケットモンスター X・Y』のサウンドトラックCDの ごあんないです
-    translation: 《宝可梦 X·Y》原声带CD的介绍
+    translation: "为您带来《宝可梦 X·Y》原声带CD的相关介绍"
     scan_box:
       - 828
       - 1028
@@ -3449,7 +3450,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ↑コミュニケーションに情報収集にと、便利なホロキャスター
-    translation: ↑无论是交流还是收集信息都很方便的全息影像通讯器
+    translation: "↑无论是交流还是收集情报都很方便的全息影像通讯器"
     scan_box:
       - 806
       - 1094
@@ -3466,7 +3467,7 @@ translation_segments:
     heading_level: 3
     review_status: "verified"
     original: 性格 「美しい世界」を求め続ける
-    translation: 性格 不断追求「美丽的世界」
+    translation: "性格 不断追求“美丽的世界”"
     scan_box:
       - 806
       - 1155
@@ -3482,7 +3483,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 「美しい世界」にこだわり、自らが考える高い理想を追い求めている。人々も理想の世界のために活動すべきと考えているようだ。
-    translation: 他执着于「美丽的世界」，追求着自己所思考的崇高理想。他似乎也认为人们应当为了理想的世界而行动。
+    translation: "他执着于“美丽的世界”，不断追寻自己心中的崇高理想，似乎也认为世人都应当为了理想中的世界而付出行动。"
     scan_box:
       - 806
       - 1204
@@ -3498,7 +3499,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 世界が 醜く 変わっていくのは 堪えられません
-    translation: 世界逐渐变得丑陋，这让人无法忍受
+    translation: "我实在无法忍受世界逐渐变得丑陋"
     scan_box:
       - 847
       - 1327
@@ -3530,7 +3531,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←カルネと「美しさ」について意見を交わす
-    translation: ←与卡露妮就「美丽」交换意见
+    translation: "←与卡露妮就“美”交换意见"
     scan_box:
       - 1076
       - 1303
@@ -3578,7 +3579,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: →主人公にも美しい未来像について熱く語る
-    translation: →也向主人公热情讲述美好的未来图景
+    translation: "→也会向主角热情畅谈美丽的未来图景"
     scan_box:
       - 837
       - 1503
@@ -3595,7 +3596,7 @@ translation_segments:
     heading_level: 2
     review_status: "verified"
     original: カロスコレクション 読者ラウンジ
-    translation: 卡洛斯收藏 读者休息区
+    translation: "卡洛斯收藏 读者沙龙"
     scan_box:
       - 63
       - 1696
@@ -3622,7 +3623,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "先月号の「デザイン秘話」に多くの反響がありました!"
-    translation: 上月号的“设计秘闻”收到了许多反响！
+    translation: "上期的“设计秘闻”收获了热烈反响！"
     scan_box:
       - 107
       - 1786
@@ -3654,7 +3655,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: 一般トレーナーも魅力的な人物が多いので、紹介してみたいですね。
-    translation: 普通训练家里也有许多有魅力的人物，真想介绍给大家呢。
+    translation: "普通训练家中同样不乏魅力十足的角色，我们也很想找机会介绍一番呢。"
     scan_box:
       - 107
       - 1892
@@ -3686,7 +3687,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: "思います思います! アレとかね! …と言うふうに、ちょっとした疑問、調べてほしいことがあったら送ってね! イラスト葉書も次回大紹介予定!"
-    translation: 觉得觉得！那个也是呢！……就是这样，如果有小小的疑问、想让我们调查的事情，就寄过来吧！插画明信片也预定下次大介绍！
+    translation: "我也这么觉得！还有那个什么的嘛！……像这样，如果大家有什么小疑问，或者想让我们调查的事情，都欢迎来信投稿哦！读者寄来的插画明信片也预定在下期隆重展示！"
     scan_box:
       - 464
       - 1806
@@ -3750,7 +3751,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: ←「福岡県/きまりさん」
-    translation: "←“福冈县/きまり”"
+    translation: "←“福冈县/Kimari”"
     scan_box:
       - 1455
       - 1737
@@ -3766,7 +3767,7 @@ translation_segments:
     scan_page: 3
     review_status: "verified"
     original: あて先 〒101-8469 ニンドリ編集部「カロスコレクション」係
-    translation: 收件地址 邮编101-8469 ニンドリ编辑部「卡洛斯收藏」栏目组
+    translation: "收件地址 邮编101-8469 Nintendo DREAM编辑部“卡洛斯收藏”栏目组"
     scan_box:
       - 627
       - 1982
