@@ -2,11 +2,14 @@
  "width": 1492,
  "height": 2047,
  "page_direction": "horizontal",
- "lines": [[629,381,754,491], [354,446,1410,766], [351,559,1466,975], [842,1174,1047,1266]],
+ "lines": [[629,382,754,491], [355,447,1411,767], [352,559,1467,975], [842,1174,1047,1267]],
  "regions": {
-  "page007-r22": null
+  "page007-r22": {"boxes":[[361,450,1397,757],[385,577,1444,942]],"direction":"horizontal"}
  },
- "meta": {"model": "qwen3.8-max", "seconds": 4.9, "image_tokens": 3010, "completion_tokens": 17, "finish": "stop", "scale": "px"},
+ "meta": {"model": "qwen3.8-max", "seconds": 9.6, "image_tokens": 3010, "completion_tokens": 55, "finish": "stop", "scale": "1000", "chunk": "1-1"},
  "image": "https://gallery.pokeamice.com/scan-archive/continue-vol23-gamefreak-special/pages/page007.jpg",
- "page_file": "page007"
+ "page_file": "page007",
+ "source_post": "2005-08-18-scan-continue-vol23-gamefreak-special.md",
+ "scan_page": 6,
+ "mode": "full"
 }

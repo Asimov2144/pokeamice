@@ -237,6 +237,11 @@ translation_segments:
     region_type: body
     region_id: review-dozer-anxiety
     scan_page: 0
+    scan_box: [555, 565, 610, 952]
+    scan_boxes:
+    - [555, 565, 610, 952]
+    - [481, 565, 538, 952]
+    writing_direction: vertical
     original: はたしてこれで行けるのかっていう、不安はなかったんですか？（笑）
     translation: 你们就没有担心过：“这样真的行得通吗？”（笑）
     review_status: verified

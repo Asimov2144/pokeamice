@@ -827,6 +827,8 @@ translation_segments:
     translation: "※2……冈本太郎是日本代表性的艺术家，1970年大阪世博会的标志性建筑“太阳之塔”便出自他手。"
     speaker: ''
     scan_page: 4
+    scan_box: [81, 1985, 990, 2011]
+    writing_direction: horizontal
     review_status: verified
   - speaker: image
     type: image

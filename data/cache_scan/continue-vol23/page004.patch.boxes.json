@@ -1,0 +1,15 @@
+{
+ "width": 1513,
+ "height": 2048,
+ "page_direction": "horizontal",
+ "lines": [[12,8,1256,474], [993,409,1130,462], [62,203,1271,633], [94,1739,1229,1796], [99,1993,147,2019], [211,1993,482,2020]],
+ "regions": {
+  "page004-english-title": {"boxes":[[48,47,1219,444],[94,211,1244,604]],"direction":"horizontal"}
+ },
+ "meta": {"model": "qwen3.8-max", "seconds": 9.6, "image_tokens": 3010, "completion_tokens": 52, "finish": "stop", "scale": "1000", "chunk": "1-1"},
+ "image": "https://gallery.pokeamice.com/scan-archive/continue-vol23-gamefreak-special/pages/page004.jpg",
+ "page_file": "page004",
+ "source_post": "2005-08-18-scan-continue-vol23-gamefreak-special.md",
+ "scan_page": 3,
+ "mode": "patch"
+}

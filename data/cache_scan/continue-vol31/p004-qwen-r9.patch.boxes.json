@@ -1,0 +1,15 @@
+{
+ "width": 459,
+ "height": 1040,
+ "page_direction": "vertical",
+ "lines": [[22,80,38,111], [450,129,455,137], [18,152,39,338], [448,146,458,159], [441,497,453,507], [438,559,453,581], [440,666,452,681], [431,687,458,855]],
+ "regions": {
+  "p004-profile": null
+ },
+ "meta": {"model": "qwen3.8-max", "seconds": 3.3, "image_tokens": 450, "completion_tokens": 16, "finish": "stop", "scale": "send_px", "chunk": "1-1"},
+ "image": "/assets/images/scan-archive/continue-vol31-20260829/regions/p004-p004_o009_image_qwen-r9.jpg",
+ "page_file": "p004-qwen-r9",
+ "source_post": "2026-08-29-continue-vol31-scan-archive.md",
+ "scan_page": 30,
+ "mode": "patch"
+}

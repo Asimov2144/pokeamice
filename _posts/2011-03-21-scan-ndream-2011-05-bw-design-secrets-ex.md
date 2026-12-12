@@ -1187,6 +1187,8 @@ translation_segments:
     original: まあ、ヤマタノオロチを超えたということで（笑）。
     translation: 那就当作是超越了八岐大蛇吧（笑）。
     scan_page: 6
+    scan_box: [837, 1931, 1316, 1960]
+    writing_direction: horizontal
     review_status: verified
   - speaker: caption
     type: paragraph
@@ -2216,6 +2218,8 @@ translation_segments:
     region_id: p077_bw_interview_team_plasma_sages_aftermath-r136
     order: 136
     scan_page: 10
+    scan_box: [827, 553, 946, 569]
+    writing_direction: horizontal
     review_status: "verified"
     original: Upper screen
     translation: 上屏
@@ -2293,6 +2297,8 @@ translation_segments:
     region_id: p077_bw_interview_team_plasma_sages_aftermath-r141
     order: 141
     scan_page: 10
+    scan_box: [1071, 793, 1190, 809]
+    writing_direction: horizontal
     review_status: "verified"
     original: Upper screen
     translation: 上屏
@@ -2352,6 +2358,8 @@ translation_segments:
     region_id: p077_bw_interview_team_plasma_sages_aftermath-r145
     order: 145
     scan_page: 10
+    scan_box: [1140, 1163, 1261, 1180]
+    writing_direction: horizontal
     review_status: "verified"
     original: Upper screen
     translation: 上屏
@@ -2411,6 +2419,8 @@ translation_segments:
     region_id: p077_bw_interview_team_plasma_sages_aftermath-r149
     order: 149
     scan_page: 10
+    scan_box: [22, 1520, 143, 1536]
+    writing_direction: horizontal
     review_status: "verified"
     original: Upper screen
     translation: 上屏
@@ -2518,6 +2528,8 @@ translation_segments:
     region_id: p077_bw_interview_team_plasma_sages_aftermath-r156
     order: 156
     scan_page: 10
+    scan_box: [405, 1536, 525, 1552]
+    writing_direction: horizontal
     review_status: "verified"
     original: Upper screen
     translation: 上屏

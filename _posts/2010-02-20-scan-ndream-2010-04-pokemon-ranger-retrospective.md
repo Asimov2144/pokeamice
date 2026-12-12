@@ -4240,6 +4240,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h257
     order: 257
     scan_page: 7
+    scan_box: [93, 141, 483, 180]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: 一筆書きからきもちゲージへ
@@ -4251,6 +4253,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r258
     order: 258
     scan_page: 7
+    scan_box: [64, 193, 521, 416]
+    writing_direction: horizontal
     review_status: "verified"
     original: ポケモンを囲んだだけ「きもちゲージ」がアップし、これを満タンにすることでキャプチャ成功となる。初代は囲み中に少しでも失敗すると最初からやり直しになったが、『バトナージ』では囲み中にタッチペンを離しても、途中から再開できるというわけだ。この変更にともなってか、ポケモンの攻撃も全体的に激しく派手なものが多くなっているぞ。
     translation: "每将宝可梦圈住一圈，“心情计量条”就会随之上涨，蓄满即捕获成功。初代在画圈途中只要稍有失误就必须从头再来，而《风涌篇》中即便中途松开触控笔，也能从当前进度继续。或许正是配合这一改动，宝可梦的攻击在整体上也变得更为猛烈华丽。"
@@ -4261,6 +4265,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r259
     order: 259
     scan_page: 7
+    scan_box: [78, 426, 507, 651]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen←↓ポケモンを囲むと「きもちゲージ」が上昇。中断すると少しずつ減る
     translation: "触摸屏←↓画圈围住宝可梦，“心情计量条”就会上升；中断则会一点点回落"
@@ -4271,6 +4277,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h260
     order: 260
     scan_page: 7
+    scan_box: [74, 682, 227, 745]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: これがきもちゲージ
@@ -4282,6 +4290,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r261
     order: 261
     scan_page: 7
+    scan_box: [78, 776, 521, 995]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen満タンでキャプチャ！←ゲージが満タンになればキャプチャ成功！ ポケアシストでもゲージが増える
     translation: "触摸屏：“蓄满即可捕获！”←计量条蓄满就能捕获成功！使用宝可协助也能让计量条上涨"
@@ -4292,6 +4302,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h262
     order: 262
     scan_page: 7
+    scan_box: [604, 143, 962, 182]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: パワーチャージが可能に
@@ -4303,6 +4315,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r263
     order: 263
     scan_page: 7
+    scan_box: [553, 193, 1000, 352]
+    writing_direction: horizontal
     review_status: "verified"
     original: 物語をある程度進めると、タッチペンを画面に当てたまま動かさずにいることで、パワーをチャージできるようになる。パワーチャージ状態でポケモンを囲めば、通常の2倍の速さできもちゲージを上げられるぞ。強化すれば2段階のチャージも可能だ。
     translation: "剧情推进到一定阶段后，只要将触控笔按在屏幕上保持不动，便能进行蓄力。在蓄力状态下画圈围住宝可梦，心情计量条的上涨速度可达平时的2倍，进一步强化后还能施展两段蓄力。"
@@ -4313,6 +4327,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r264
     order: 264
     scan_page: 7
+    scan_box: [555, 362, 997, 436]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen←画面をタッチしたまま動かさずにいると、パワーがチャージされる
     translation: "触摸屏←按住屏幕保持不动，即可积蓄力量"
@@ -4323,6 +4339,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r265
     order: 265
     scan_page: 7
+    scan_box: [553, 463, 997, 645]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen→そのまま囲めば、きもちゲージのアップ量が通常の2倍になるのだ！
     translation: "触摸屏→保持蓄力状态围住宝可梦，心情计量条的涨幅便会达到平时的2倍！"
@@ -4333,6 +4351,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h266
     order: 266
     scan_page: 7
+    scan_box: [607, 670, 962, 707]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: パートナーが全17匹に！
@@ -4344,6 +4364,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r267
     order: 267
     scan_page: 7
+    scan_box: [550, 715, 997, 877]
+    writing_direction: horizontal
     review_status: "verified"
     original: 初代はパートナーポケモンがプラスルかマイナンに固定されていたが、『バトナージ』はグループごとに全17匹が登場。途中で入れ替えることも可能だった。
     translation: "初代的搭档宝可梦固定为正电拍拍或负电拍拍，而《风涌篇》中按各组别共登场了17只，而且中途也能随时更换。"
@@ -4355,6 +4377,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r268
     order: 268
     scan_page: 7
+    scan_box: [550, 887, 997, 995]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen→一度仲間にしたパートナーは、自由に入れ替えることができるパートナーポケモンに コロボーシをつれていきますか？
     translation: "触摸屏→一旦成为同伴的搭档，之后就能自由更换。“要带圆法师作为搭档宝可梦吗？”"
@@ -4365,6 +4389,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h269
     order: 269
     scan_page: 7
+    scan_box: [1064, 143, 1451, 182]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: クエストでスタイラーを強化
@@ -4376,6 +4402,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r270
     order: 270
     scan_page: 7
+    scan_box: [1036, 195, 1486, 319]
+    writing_direction: horizontal
     review_status: "verified"
     original: メインシナリオとは別に、60種以上のクエストが用意された。クエストをクリアすると、ポケアシストの時間が延長されるなど、スタイラーを強化できる「パワーアップデータ」が手に入るのだ。
     translation: "主线剧情之外，本作还准备了60多种委托。完成委托即可获得用于强化捕猎游标的“强化数据”，实现诸如延长宝可协助持续时间等效果。"
@@ -4386,6 +4414,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r271
     order: 271
     scan_page: 7
+    scan_box: [1037, 330, 1467, 412]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen←フキダシが出ているのは、レンジャーに頼みごとのある印。話しかけよう
     translation: "触摸屏←头上冒出气泡，代表对方有事想拜托巡护员，快去搭话吧"
@@ -4396,6 +4426,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r272
     order: 272
     scan_page: 7
+    scan_box: [1040, 428, 1483, 614]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen→クエストをクリアすると、スタイラーを強化するパワーアップデータを入手エレクトリックガード：でんきの ダメージを -3する！
     translation: "触摸屏→完成委托即可获得强化捕猎游标的强化数据。“电气防护：使电属性伤害减少3！”"
@@ -4406,6 +4438,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h273
     order: 273
     scan_page: 7
+    scan_box: [93, 1079, 604, 1120]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: ポケモン自らがポケアシスト
@@ -4417,6 +4451,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r274
     order: 274
     scan_page: 7
+    scan_box: [61, 1098, 1013, 1274]
+    writing_direction: horizontal
     review_status: "verified"
     original: 『光の軌跡』では、ポケモン自らが登場して独自のポケアシストを繰り出すという、かなり凝ったものになっている。例えば同じくさタイプのポケモンでも、あるポケモンはタネを連射し、別のポケモンはイバラを生えさせたりと、ポケアシストの出方から効果まで大きく異なる。また、相手の攻撃を受けるまでリリースされないのも大きな変更点だ。
     translation: "在《光之轨迹》中，宝可梦会亲自登场施展各自独有的宝可协助，设计相当考究。比如同样是草属性宝可梦，有的会连射种子，有的则会催生荆棘，从发动方式到实际效果都截然不同。此外，在承受对手攻击前不会被释放，也是一大改动。"
@@ -4427,6 +4463,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r275
     order: 275
     scan_page: 7
+    scan_box: [61, 1284, 510, 1538]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen→周囲にイバラを生やし、踏んだポケモンをノロノロ状態に
     translation: "触摸屏→在周围催生荆棘，让踩上的宝可梦陷入慢吞吞状态"
@@ -4437,6 +4475,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r276
     order: 276
     scan_page: 7
+    scan_box: [550, 1137, 1004, 1440]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen←攻撃を受けるとリリースされてしまう。相手の動きをよく見よう
     translation: "触摸屏←受到攻击便会被释放，务必仔细观察对手的动向"
@@ -4447,6 +4487,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h277
     order: 277
     scan_page: 7
+    scan_box: [562, 1444, 956, 1481]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: レンジャーサインで呼び出そう
@@ -4458,6 +4500,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r278
     order: 278
     scan_page: 7
+    scan_box: [547, 1491, 1004, 1616]
+    writing_direction: horizontal
     review_status: "verified"
     original: スタイラーでサインを描くことで、特定のポケモンを呼び出せる「レンジャーサイン」を新たに導入。伝説のポケモンに乗って移動したり、呼び出したポケモンを仲間に加えたりできるぞ。
     translation: "本作全新引入了“巡护员印记”：用捕猎游标描绘出特定印记，即可呼叫对应的宝可梦。既可以骑乘传说的宝可梦驰骋各地，也能将呼叫来的宝可梦收入同伴。"
@@ -4468,6 +4512,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r279
     order: 279
     scan_page: 7
+    scan_box: [550, 1626, 1000, 1751]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen←物語中に登録したレンジャーサインをスタイラーで入力！ このレンジャーサインはライコウのものだ
     translation: "触摸屏←用捕猎游标描绘剧情中登记的巡护员印记！这个巡护员印记属于雷公"
@@ -4478,6 +4524,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r280
     order: 280
     scan_page: 7
+    scan_box: [547, 1759, 1000, 1933]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen→呼び出したライコウに乗って移動できる。通常は絶対に届かないようなガケもひとっ飛び！！
     translation: "触摸屏→可以骑乘呼叫而来的雷公移动，平时绝对够不着的悬崖也能一跃而过！！"
@@ -4488,6 +4536,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h281
     order: 281
     scan_page: 7
+    scan_box: [1074, 1079, 1432, 1116]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: みんなでターゲットクリア！
@@ -4499,6 +4549,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r282
     order: 282
     scan_page: 7
+    scan_box: [1036, 1126, 1486, 1208]
+    writing_direction: horizontal
     review_status: "verified"
     original: 複数のポケモンが同時にフィールドわざを使う「みんなでターゲットクリア」が初登場。ターゲットクリアできるポケモンを必要な数だけ集めよう。
     translation: "由多只宝可梦同时发动场地招式的“大家一起目标清除”首次登场。按所需数量集齐能够执行目标清除的宝可梦吧。"
@@ -4509,6 +4561,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r283
     order: 283
     scan_page: 7
+    scan_box: [1032, 1235, 1489, 1485]
+    writing_direction: horizontal
     review_status: "verified"
     original: Upper screen←例えばこの場合は、「みず2」が使えるポケモンが同時に4匹必要になる
     translation: "上屏幕←例如在这个场景下，就需要同时集齐4只能使出“水2”的宝可梦"
@@ -4519,6 +4573,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-h284
     order: 284
     scan_page: 7
+    scan_box: [1064, 1505, 1461, 1542]
+    writing_direction: horizontal
     heading_level: 2
     review_status: "verified"
     original: 通信協力ミッションが遊べる
@@ -4530,6 +4586,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r285
     order: 285
     scan_page: 7
+    scan_box: [1029, 1550, 1483, 1647]
+    writing_direction: horizontal
     review_status: "verified"
     original: ワイヤレス通信による4人協力プレイが可能に！ プレイ中に手に入る石版によってパートナーポケモンが増えるなど、コレクション要素もある。
     translation: "通过无线通信可实现最多4人合作游玩！游玩中获得的石板还能解锁更多搭档宝可梦，兼具丰富的收集要素。"
@@ -4540,6 +4598,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r286
     order: 286
     scan_page: 7
+    scan_box: [1029, 1655, 1483, 1929]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen←4人同時にフィールドを探索。2人以上で同時にキャプチャすることも可能
     translation: "触摸屏←4人同时探索场地，2人以上还可以联手同步捕获"
@@ -4550,6 +4610,8 @@ translation_segments:
     region_id: p083_ranger_evolution_history-r287
     order: 287
     scan_page: 7
+    scan_box: [1036, 1847, 1251, 1929]
+    writing_direction: horizontal
     review_status: "verified"
     original: Touch screen→協力プレイだからこそできる、特殊なキャプチャ方法も用意されている
     translation: "触摸屏→本作还准备了只有合作游玩才能实现的特殊捕获方式"

@@ -1629,6 +1629,8 @@ translation_segments:
   - type: paragraph
     region_type: body
     scan_page: 1
+    scan_box: [1119, 1483, 1474, 1567]
+    writing_direction: horizontal
     speaker: ──
     original: あの「カーッ！」は最高でした（笑）。しかし、本当に自由なプロモが作れちゃいますよね！
     translation: "那个“咔——！”真是绝了（笑）。不过，真的能拍出自由度超高的宣传片呢！"

@@ -2190,6 +2190,8 @@ translation_segments:
   - type: paragraph
     region_type: body
     scan_page: 5
+    scan_box: [59, 911, 402, 967]
+    writing_direction: horizontal
     speaker: 景山将太、足立美奈子、佐藤仁美
     original: ありがとうございます！
     translation: "谢谢！"

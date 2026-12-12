@@ -87,9 +87,13 @@ translation_segments:
     image: "https://gallery.pokeamice.com/scan-archive/ndream-bw-tanjou-hiwa-2011-pokemon/pages/p003_contents.jpg"
     alt: Nintendo DREAM 特別付録 『ポケモン誕生秘話 ポケットモンスターブラック・ホワイト 完全総集版』（2011年7月号 Vol.207 付録小冊子） P.3
     review_status: "verified"
+    width: 1563
+    height: 2048
   - type: paragraph
     region_type: note
     scan_page: 1
+    scan_box: [52, 1679, 1244, 1962]
+    writing_direction: horizontal
     region_id: audit-collected-edition-preface
     speaker: 编者
     review_status: verified

@@ -697,6 +697,8 @@ translation_segments:
     region_type: note
     region_id: ohmura-notes-1-2
     scan_page: 2
+    scan_box: [888, 1985, 1531, 2034]
+    writing_direction: horizontal
     review_status: verified
     original: ※注1：マンガ家。「虫と歌」でアフタヌーン四季賞（講談社）を受賞。月刊アフタヌーンにて「25時のバカンス」などが掲載された。／注2：「機動戦士ガンダム」シリーズの1つ。アメリカのプロダクトデザイナーのシド・ミード氏の手による、ヒゲを生やしたような∀ガンダムのデザインが話題を呼んだ。
     translation: "※注1：漫画家，凭借《虫与歌》获得讲谈社Afternoon四季奖，曾在《月刊Afternoon》刊登《25时的假期》等作品。\n\n※注2：《机动战士高达》系列作品之一。由美国工业设计师席德·米德操刀、宛如长了胡子般的∀高达设计曾引发热议。"

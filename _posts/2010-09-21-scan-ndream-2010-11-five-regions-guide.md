@@ -2567,6 +2567,8 @@ translation_segments:
     region_id: p075_johto_region_part2-r147
     order: 147
     scan_page: 9
+    scan_box: [946, 1212, 1348, 1233]
+    writing_direction: horizontal
     review_status: "verified"
     original: Upper screenカイオーガ『ぎゅらりゅるるるる！』
     translation: "上屏幕 盖欧卡：“咕噜噜噜噜噜！”"
@@ -2865,6 +2867,8 @@ translation_segments:
     region_id: p075_johto_region_part2-r166
     order: 166
     scan_page: 9
+    scan_box: [1156, 274, 1332, 291]
+    writing_direction: horizontal
     review_status: "verified"
     original: Upper screenアルフのいせき
     translation: 上屏幕 阿露福遗迹
@@ -5029,6 +5033,8 @@ translation_segments:
   - type: paragraph
     region_type: caption
     scan_page: 15
+    scan_box: [795, 1153, 1083, 1188]
+    writing_direction: horizontal
     original: ↑もりのようかんで拾える「もりのヨウカン」。…ダジャレかよ!!
     translation: ↑在森之洋馆可以捡到“森之羊羹”。……原来是个谐音梗！！
     translation_note: 日语中“洋馆”和“羊羹”同音。
@@ -5041,6 +5047,8 @@ translation_segments:
     region_id: p081_best3_views_dangers_gourmet-h301
     order: 301
     scan_page: 15
+    scan_box: [801, 1335, 1083, 1417]
+    writing_direction: horizontal
     heading_level: 3
     review_status: "verified"
     original: 3位 フエンせんべい
@@ -5068,12 +5076,16 @@ translation_segments:
     region_id: p081_best3_views_dangers_gourmet-r303
     order: 303
     scan_page: 15
+    scan_box: [879, 1292, 1054, 1331]
+    writing_direction: horizontal
     review_status: "verified"
     original: ホウエン地方
     translation: 丰缘地区
   - type: paragraph
     region_type: body
     scan_page: 15
+    scan_box: [794, 909, 1103, 1133]
+    writing_direction: horizontal
     original: '番外 ヒウンシティのアイス屋さん
 
       →ヒウンシティの目抜き通りに、行列のできるアイス屋さんを発見！まだ実際に買えるのかどうかもわからないので番外としておいたが、これだけ人気なのだから、きっとおいしい…はず。どんな味がするのだろう？'
@@ -5251,6 +5263,8 @@ translation_segments:
     region_id: p081_best3_views_dangers_gourmet-r314
     order: 314
     scan_page: 15
+    scan_box: [394, 856, 741, 936]
+    writing_direction: horizontal
     review_status: "verified"
     original: "←ドーブルが描いたポケモンの絵柄をそろえよう。カントー地方のタマムシゲームコーナーでも、同じものが遊べるぞ"
     translation: "←试着凑齐图图犬画出的宝可梦图案吧。关都地区的玉虹游戏城也能玩到同样的游戏。"
@@ -5587,6 +5601,8 @@ translation_segments:
     region_id: p081_best3_views_dangers_gourmet-r335
     order: 335
     scan_page: 15
+    scan_box: [460, 1212, 605, 1251]
+    writing_direction: horizontal
     review_status: "verified"
     original: シンオウ地方
     translation: 神奥地区

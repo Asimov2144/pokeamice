@@ -1161,6 +1161,8 @@ translation_segments:
   review_status: ready
   image: /assets/images/scan-archive/continue-vol31-20260829/pages/p015_aoi_yu_interview.jpg
   alt: 苍井优访谈原刊页，CONTINUE Vol.31 P.015
+  width: 1448
+  height: 2048
 - type: heading
   kind: heading
   region_type: heading
@@ -1169,6 +1171,8 @@ translation_segments:
   heading_level: 2
   order: 2
   scan_page: 8
+  scan_box: [123, 150, 670, 213]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   comment: 后续结构化转写已逐项对照 P.015 原刊扫描校订；人工转写不伪造逐行坐标框。
@@ -1182,6 +1186,8 @@ translation_segments:
   heading_level: 3
   order: 3
   scan_page: 8
+  scan_box: [123, 260, 988, 371]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: ピカチュウの中に蒼井優さんの瞳が10万ボルト！ キュート×キュートで魅力大爆発！
@@ -1192,6 +1198,8 @@ translation_segments:
   region_id: p015-aoi-yu-credit
   order: 4
   scan_page: 8
+  scan_box: [1145, 190, 1289, 215]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 文＝志田英邦
@@ -1203,6 +1211,8 @@ translation_segments:
   region_id: p015-aoi-yu-q01
   order: 5
   scan_page: 8
+  scan_box: [119, 524, 670, 596]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 今回の撮影はどうでしたか？ ピカチュウがたくさんいましたが（笑）。
@@ -1214,6 +1224,8 @@ translation_segments:
   region_id: p015-aoi-yu-a01
   order: 6
   scan_page: 8
+  scan_box: [117, 614, 611, 645]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 貴重な体験をさせていただきました（笑）。
@@ -1225,6 +1237,8 @@ translation_segments:
   region_id: p015-aoi-yu-q02
   order: 7
   scan_page: 8
+  scan_box: [117, 657, 678, 731]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 今年で『ポケットモンスター』は10年なんですけど、蒼井さんは『ポケモン』の思い出はありますか？
@@ -1236,6 +1250,8 @@ translation_segments:
   region_id: p015-aoi-yu-a02
   order: 8
   scan_page: 8
+  scan_box: [116, 743, 675, 821]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: ウチの兄がすごくやってましたね。歌があったんですよ。ピカチュウカイリュー……フシギダネ！
@@ -1247,6 +1263,8 @@ translation_segments:
   region_id: p015-aoi-yu-q03
   order: 9
   scan_page: 8
+  scan_box: [116, 836, 491, 866]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 『ポケモン言えるかな？』ですね！
@@ -1258,6 +1276,8 @@ translation_segments:
   region_id: p015-aoi-yu-a03
   order: 10
   scan_page: 8
+  scan_box: [114, 879, 675, 1040]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: そう！ 兄が、あの歌をずっと歌ってたんです。私は歌詞の最後がフシギダネってことしか覚えていないんですけど（笑）。あと、ニャースは犬山イヌコさんが声優をやってるから知ってますよ。かわいい！
@@ -1269,6 +1289,8 @@ translation_segments:
   region_id: p015-aoi-yu-q04
   order: 11
   scan_page: 8
+  scan_box: [113, 1057, 349, 1085]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: かわいいですよね！
@@ -1280,6 +1302,8 @@ translation_segments:
   region_id: p015-aoi-yu-a04
   order: 12
   scan_page: 8
+  scan_box: [111, 1100, 670, 1257]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 私、『おはスタ』に出ていたことがあったんで、すごく『ポケモン』の人気がすごかったの、知ってますよ。山ちゃん（山寺宏一）が雨上がり決死隊さんと出ていた頃で。
@@ -1291,6 +1315,8 @@ translation_segments:
   region_id: p015-aoi-yu-q05
   order: 13
   scan_page: 8
+  scan_box: [111, 1276, 668, 1352]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: おお！ おはガール・30番。あれはちょうど2000年ぐらいですから、『金・銀』の頃ですね。
@@ -1302,6 +1328,8 @@ translation_segments:
   region_id: p015-aoi-yu-a05
   order: 14
   scan_page: 8
+  scan_box: [110, 1366, 392, 1397]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 息が長いですよねえ。
@@ -1313,6 +1341,8 @@ translation_segments:
   region_id: p015-aoi-yu-q06
   order: 15
   scan_page: 8
+  scan_box: [110, 1411, 502, 1442]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: お兄さんはゲーム好きなんですね。
@@ -1324,6 +1354,8 @@ translation_segments:
   region_id: p015-aoi-yu-a06
   order: 16
   scan_page: 8
+  scan_box: [109, 1454, 366, 1485]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: やってますねえー！
@@ -1335,6 +1367,8 @@ translation_segments:
   region_id: p015-aoi-yu-q07
   order: 17
   scan_page: 8
+  scan_box: [109, 1499, 282, 1528]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 蒼井さんは？
@@ -1346,6 +1380,8 @@ translation_segments:
   region_id: p015-aoi-yu-a07
   order: 18
   scan_page: 8
+  scan_box: [107, 1542, 663, 1620]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 私はちょろっとしかやらないんです。最近だとニンテンドーDSで『SUDOKU 数独』をやってます。
@@ -1357,6 +1393,8 @@ translation_segments:
   region_id: p015-aoi-yu-q08
   order: 19
   scan_page: 8
+  scan_box: [107, 1632, 414, 1661]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: おお、『数独』好きですか！
@@ -1368,6 +1406,11 @@ translation_segments:
   region_id: p015-aoi-yu-a08
   order: 20
   scan_page: 8
+  scan_box: [106, 1677, 663, 1751]
+  scan_boxes:
+  - [106, 1677, 663, 1751]
+  - [723, 532, 1281, 606]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 計算が得意なんで。数学が一番好きなんです。あと、ゲームボーイミクロで『スーパーマリオブラザーズ』をやります。ミスをし続けると、やめちゃうんですけど。フフフ（笑）。
@@ -1379,6 +1422,8 @@ translation_segments:
   region_id: p015-aoi-yu-q09
   order: 21
   scan_page: 8
+  scan_box: [723, 623, 1247, 655]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: ニンテンドーDSとミクロを持ってるんですね。
@@ -1390,6 +1435,8 @@ translation_segments:
   region_id: p015-aoi-yu-a09
   order: 22
   scan_page: 8
+  scan_box: [721, 668, 1280, 825]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: あとPSPも持っています。あと最近だと、ニンテンドーDSの『しゃべる！DSお料理ナビ』も使ったんですけど……定番の料理しか入ってなくて、それは作れるものが多かったから。
@@ -1401,6 +1448,8 @@ translation_segments:
   region_id: p015-aoi-yu-q10
   order: 23
   scan_page: 8
+  scan_box: [720, 842, 1184, 872]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 蒼井さんは料理を自炊するんですね。
@@ -1412,6 +1461,8 @@ translation_segments:
   region_id: p015-aoi-yu-a10
   order: 24
   scan_page: 8
+  scan_box: [720, 887, 1277, 1094]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 『Dr.コトー診療所』の収録でロケで島にずっといたので、空いている時間にDVDを見ながら、料理をしていたんです。そんな難しい料理をしていたわけじゃないんですけど。限られた食材で、どれだけいろいろな料理を作るか？って感じで。
@@ -1423,6 +1474,8 @@ translation_segments:
   region_id: p015-aoi-yu-q11
   order: 25
   scan_page: 8
+  scan_box: [718, 1112, 904, 1141]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 得意料理は？
@@ -1434,6 +1487,8 @@ translation_segments:
   region_id: p015-aoi-yu-a11
   order: 26
   scan_page: 8
+  scan_box: [717, 1155, 1273, 1227]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: ひじき！ シンプルなんだけど、自分でもすごく好き。
@@ -1445,6 +1500,8 @@ translation_segments:
   region_id: p015-aoi-yu-q12
   order: 27
   scan_page: 8
+  scan_box: [717, 1245, 1274, 1276]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: どんどん髪の毛が黒くなりそうなメニューですね。
@@ -1456,6 +1513,8 @@ translation_segments:
   region_id: p015-aoi-yu-a12
   order: 28
   scan_page: 8
+  scan_box: [715, 1288, 1040, 1317]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: あははは！ 髪が増えそう。
@@ -1467,6 +1526,8 @@ translation_segments:
   region_id: p015-aoi-yu-q13
   order: 29
   scan_page: 8
+  scan_box: [715, 1333, 1274, 1405]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: そういう島にいるときとかに、『ダイヤモンド・パール』を遊んでみてください！
@@ -1478,6 +1539,8 @@ translation_segments:
   region_id: p015-aoi-yu-a13
   order: 30
   scan_page: 8
+  scan_box: [714, 1419, 1273, 1532]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: ゲームにハマると抜けられなくなっちゃう性格なんですよね。しつこくやっちゃうので。長期休暇のときにぜひ！
@@ -1490,6 +1553,8 @@ translation_segments:
   heading_level: 3
   order: 31
   scan_page: 8
+  scan_box: [710, 1622, 918, 1649]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: プロフィール
@@ -1500,6 +1565,8 @@ translation_segments:
   region_id: p015-aoi-yu-profile
   order: 32
   scan_page: 8
+  scan_box: [708, 1624, 1277, 1755]
+  writing_direction: horizontal
   writing_direction: horizontal
   review_status: ready
   original: 蒼井優（あおい・ゆう） 1985年8月17日生まれ。福岡県出身。『ポケットモンスター ダイヤモンド・パール』のテレビCMに出演。『ハチミツとクローバー』『フラガール』といまや日本映画にはなくてはならない期待の若手に。2007年公開の『蟲師』にも出演
@@ -5584,6 +5651,8 @@ translation_segments:
   region_id: shoko-p019-q01
   order: 1
   scan_page: 12
+  scan_box: [1089, 164, 1144, 518]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5596,6 +5665,8 @@ translation_segments:
   region_id: shoko-p019-a01
   order: 2
   scan_page: 12
+  scan_box: [1034, 279, 1087, 434]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5608,6 +5679,8 @@ translation_segments:
   region_id: shoko-p019-q02
   order: 3
   scan_page: 12
+  scan_box: [922, 152, 976, 506]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5620,6 +5693,8 @@ translation_segments:
   region_id: shoko-p019-a02
   order: 4
   scan_page: 12
+  scan_box: [811, 152, 864, 506]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5632,6 +5707,8 @@ translation_segments:
   region_id: shoko-p019-q03
   order: 5
   scan_page: 12
+  scan_box: [643, 152, 698, 506]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5644,6 +5721,8 @@ translation_segments:
   region_id: shoko-p019-a03
   order: 6
   scan_page: 12
+  scan_box: [531, 152, 586, 387]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5656,6 +5735,8 @@ translation_segments:
   region_id: shoko-p019-q04
   order: 7
   scan_page: 12
+  scan_box: [420, 152, 475, 506]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5668,6 +5749,11 @@ translation_segments:
   region_id: shoko-p019-a04
   order: 8
   scan_page: 12
+  scan_box: [253, 152, 308, 506]
+  scan_boxes:
+  - [253, 152, 308, 506]
+  - [308, 152, 363, 270]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照 P.019 原页校实「出たかったんですよ」（原误作「ハマっていたんですよ」）及插话归属。
@@ -5680,6 +5766,8 @@ translation_segments:
   region_id: shoko-p019-q05
   order: 9
   scan_page: 12
+  scan_box: [756, 555, 809, 909]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5692,6 +5780,11 @@ translation_segments:
   region_id: shoko-p019-a05
   order: 10
   scan_page: 12
+  scan_box: [588, 555, 643, 909]
+  scan_boxes:
+  - [588, 555, 643, 909]
+  - [643, 555, 698, 909]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5704,6 +5797,8 @@ translation_segments:
   region_id: shoko-p019-q06
   order: 11
   scan_page: 12
+  scan_box: [531, 555, 586, 672]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5716,6 +5811,13 @@ translation_segments:
   region_id: shoko-p019-a06
   order: 12
   scan_page: 12
+  scan_box: [253, 555, 308, 909]
+  scan_boxes:
+  - [253, 555, 308, 909]
+  - [308, 555, 363, 909]
+  - [363, 555, 418, 909]
+  - [418, 555, 473, 909]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5728,6 +5830,8 @@ translation_segments:
   region_id: shoko-p019-q07
   order: 13
   scan_page: 12
+  scan_box: [1089, 958, 1144, 1155]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5740,6 +5844,12 @@ translation_segments:
   region_id: shoko-p019-a07
   order: 14
   scan_page: 12
+  scan_box: [922, 958, 976, 1313]
+  scan_boxes:
+  - [922, 958, 976, 1313]
+  - [977, 958, 1032, 1313]
+  - [1034, 958, 1087, 1155]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5752,6 +5862,8 @@ translation_segments:
   region_id: shoko-p019-q08
   order: 15
   scan_page: 12
+  scan_box: [866, 958, 921, 1114]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5764,6 +5876,12 @@ translation_segments:
   region_id: shoko-p019-a08
   order: 16
   scan_page: 12
+  scan_box: [699, 958, 753, 1313]
+  scan_boxes:
+  - [699, 958, 753, 1313]
+  - [754, 958, 809, 1313]
+  - [809, 958, 864, 1313]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5776,6 +5894,8 @@ translation_segments:
   region_id: shoko-p019-q09
   order: 17
   scan_page: 12
+  scan_box: [643, 958, 698, 1075]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5788,6 +5908,12 @@ translation_segments:
   region_id: shoko-p019-a09
   order: 18
   scan_page: 12
+  scan_box: [476, 958, 531, 1313]
+  scan_boxes:
+  - [476, 958, 531, 1313]
+  - [531, 958, 586, 1313]
+  - [588, 958, 641, 1274]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5800,6 +5926,8 @@ translation_segments:
   region_id: shoko-p019-q10
   order: 19
   scan_page: 12
+  scan_box: [420, 958, 475, 1114]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5812,6 +5940,12 @@ translation_segments:
   region_id: shoko-p019-a10
   order: 20
   scan_page: 12
+  scan_box: [253, 958, 308, 1313]
+  scan_boxes:
+  - [253, 958, 308, 1313]
+  - [308, 958, 363, 1313]
+  - [363, 958, 418, 1313]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5824,6 +5958,8 @@ translation_segments:
   region_id: shoko-p019-q11
   order: 21
   scan_page: 12
+  scan_box: [1257, 1391, 1310, 1548]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，按实际问答顺序录入。
@@ -5836,6 +5972,12 @@ translation_segments:
   region_id: shoko-p019-a11
   order: 22
   scan_page: 12
+  scan_box: [1089, 1391, 1144, 1745]
+  scan_boxes:
+  - [1089, 1391, 1144, 1745]
+  - [1144, 1391, 1199, 1745]
+  - [1200, 1391, 1255, 1745]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.019 原页校对，修正口语转写与说话人归属。
@@ -5848,6 +5990,8 @@ translation_segments:
   region_id: shoko-p020-a01
   order: 1
   scan_page: 13
+  scan_box: [1156, 133, 1228, 518]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，修正口语转写与说话人归属。
@@ -5860,6 +6004,8 @@ translation_segments:
   region_id: shoko-p020-q01
   order: 2
   scan_page: 13
+  scan_box: [1011, 135, 1083, 518]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，按实际问答顺序录入。
@@ -5872,6 +6018,8 @@ translation_segments:
   region_id: shoko-p020-a01b
   order: 3
   scan_page: 13
+  scan_box: [591, 141, 953, 518]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照 P.020 原页补全漏录末句「『ダイヤモンド・パール』発売日のイベントでWi-Fi交換をしたんですけど、あのときが生まれて初めての交換です。」。
@@ -5885,6 +6033,8 @@ translation_segments:
   region_id: shoko-p020-heading
   order: 4
   scan_page: 13
+  scan_box: [475, 147, 572, 518]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 按原页标题层级保留，不并入正文。
@@ -5897,6 +6047,8 @@ translation_segments:
   region_id: shoko-p020-q02
   order: 5
   scan_page: 13
+  scan_box: [366, 154, 437, 467]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，按实际问答顺序录入。
@@ -5909,6 +6061,8 @@ translation_segments:
   region_id: shoko-p020-a02
   order: 6
   scan_page: 13
+  scan_box: [46, 160, 330, 518]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照 P.020 原页补回漏录的「親に」，并校订译文。
@@ -5921,6 +6075,8 @@ translation_segments:
   region_id: shoko-p020-q03
   order: 7
   scan_page: 13
+  scan_box: [1213, 553, 1286, 938]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，按实际问答顺序录入。
@@ -5933,6 +6089,8 @@ translation_segments:
   region_id: shoko-p020-a03
   order: 8
   scan_page: 13
+  scan_box: [1011, 553, 1156, 938]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，修正口语转写与说话人归属。
@@ -5945,6 +6103,8 @@ translation_segments:
   region_id: shoko-p020-q04
   order: 9
   scan_page: 13
+  scan_box: [901, 553, 973, 938]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，按实际问答顺序录入。
@@ -5957,6 +6117,8 @@ translation_segments:
   region_id: shoko-p020-a04
   order: 10
   scan_page: 13
+  scan_box: [591, 557, 843, 938]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，修正口语转写与说话人归属。
@@ -5969,6 +6131,8 @@ translation_segments:
   region_id: shoko-p020-q05
   order: 11
   scan_page: 13
+  scan_box: [301, 563, 408, 938]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，按实际问答顺序录入。
@@ -5981,6 +6145,8 @@ translation_segments:
   region_id: shoko-p020-a05
   order: 12
   scan_page: 13
+  scan_box: [104, 563, 249, 938]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，修正口语转写与说话人归属。
@@ -5993,6 +6159,11 @@ translation_segments:
   region_id: shoko-p020-q06
   order: 13
   scan_page: 13
+  scan_box: [61, 610, 104, 938]
+  scan_boxes:
+  - [61, 610, 104, 938]
+  - [1213, 952, 1286, 1335]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，按实际问答顺序录入。
@@ -6005,6 +6176,8 @@ translation_segments:
   region_id: shoko-p020-a06
   order: 14
   scan_page: 13
+  scan_box: [982, 952, 1156, 1335]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，修正口语转写与说话人归属。
@@ -6017,6 +6190,8 @@ translation_segments:
   region_id: shoko-p020-q07
   order: 15
   scan_page: 13
+  scan_box: [872, 952, 944, 1335]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，按实际问答顺序录入。
@@ -6029,6 +6204,8 @@ translation_segments:
   region_id: shoko-p020-a07
   order: 16
   scan_page: 13
+  scan_box: [765, 958, 837, 1335]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，修正口语转写与说话人归属。
@@ -6041,6 +6218,8 @@ translation_segments:
   region_id: shoko-p020-q08
   order: 17
   scan_page: 13
+  scan_box: [654, 958, 727, 1335]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.020 原页校对，按实际问答顺序录入。
@@ -6053,6 +6232,8 @@ translation_segments:
   region_id: shoko-p020-a08
   order: 18
   scan_page: 13
+  scan_box: [113, 963, 620, 1341]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照 P.020 原页补回漏录的「声が林原めぐみさんだったんだ！って（笑）。」一句并校订译文。
@@ -6065,6 +6246,8 @@ translation_segments:
   region_id: shoko-p021-q-anime-girls
   order: 1
   scan_page: 14
+  scan_box: [297, 164, 795, 524]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 复核 P.020–P.021 跨页问答；此句为采访者追问，不属于翔子的回答。
@@ -6077,6 +6260,8 @@ translation_segments:
   region_id: shoko-p021-a-song
   order: 2
   scan_page: 14
+  scan_box: [517, 164, 724, 524]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.021 原页校对，按跨页后的实际说话顺序归位。
@@ -6089,6 +6274,8 @@ translation_segments:
   region_id: shoko-p021-reaction-applause
   order: 3
   scan_page: 14
+  scan_box: [407, 369, 442, 524]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.021 原页校对；这是采访者的现场反应，不是提问。
@@ -6101,6 +6288,8 @@ translation_segments:
   region_id: shoko-p021-a-manga
   order: 4
   scan_page: 14
+  scan_box: [156, 164, 366, 524]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照 P.021 原页标明采访者插话「あったあった、ピッピがなぜか主人公の！」。
@@ -6113,6 +6302,8 @@ translation_segments:
   region_id: shoko-p021-q-silver
   order: 5
   scan_page: 14
+  scan_box: [442, 573, 654, 934]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照 P.021 原页纠正误识「おもしろかったですねぇ→おおらかでしたね」。
@@ -6125,6 +6316,8 @@ translation_segments:
   region_id: shoko-p021-a-silver
   order: 6
   scan_page: 14
+  scan_box: [156, 573, 366, 934]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.021 原页校对，修正口语翻译。
@@ -6138,6 +6331,8 @@ translation_segments:
   region_id: shoko-p021-heading
   order: 7
   scan_page: 14
+  scan_box: [721, 983, 809, 1352]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 按原页标题层级保留，不并入正文。
@@ -6150,6 +6345,8 @@ translation_segments:
   region_id: shoko-p021-q01
   order: 8
   scan_page: 14
+  scan_box: [517, 983, 686, 1139]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.021 原页校对，按实际问答顺序录入。
@@ -6162,6 +6359,8 @@ translation_segments:
   region_id: shoko-p021-a01
   order: 9
   scan_page: 14
+  scan_box: [407, 983, 617, 1343]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.021 原页校对，修正口语转写与说话人归属。
@@ -6174,6 +6373,8 @@ translation_segments:
   region_id: shoko-p021-q02
   order: 10
   scan_page: 14
+  scan_box: [297, 983, 366, 1139]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.021 原页校对，按实际问答顺序录入。
@@ -6186,6 +6387,8 @@ translation_segments:
   region_id: shoko-p021-a02
   order: 11
   scan_page: 14
+  scan_box: [156, 983, 366, 1343]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.021 原页校对，修正口语转写与说话人归属。
@@ -6246,6 +6449,8 @@ translation_segments:
   region_id: shoko-p022-a04-cont
   order: 1
   scan_page: 15
+  scan_box: [1099, 1024, 1257, 1343]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 复核 P.021–P.022 跨页处；续接上一页同一回答，按原页断点拆分。
@@ -6258,6 +6463,8 @@ translation_segments:
   region_id: shoko-p022-q01
   order: 2
   scan_page: 15
+  scan_box: [975, 1024, 1016, 1343]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.022 原页校对，按实际问答顺序录入。
@@ -6270,6 +6477,8 @@ translation_segments:
   region_id: shoko-p022-a01
   order: 3
   scan_page: 15
+  scan_box: [628, 1022, 933, 1343]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.022 原页校对，修正口语翻译。
@@ -6282,6 +6491,8 @@ translation_segments:
   region_id: shoko-p022-stage-note
   order: 4
   scan_page: 15
+  scan_box: [471, 983, 555, 1343]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 保留原页中的现场说明，不并入任何一方的发言。
@@ -6294,6 +6505,8 @@ translation_segments:
   region_id: shoko-p022-q02
   order: 5
   scan_page: 15
+  scan_box: [391, 983, 432, 1343]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.022 原页校对，按实际问答顺序录入。
@@ -6306,6 +6519,11 @@ translation_segments:
   region_id: shoko-p022-a02
   order: 6
   scan_page: 15
+  scan_box: [70, 983, 349, 1343]
+  scan_boxes:
+  - [70, 983, 349, 1343]
+  - [1099, 1395, 1257, 1755]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照 P.022 原页还原末句「数年前に『マリオスタジアム』で見た光景が目の前で！って。」，去除原文所无的「（笑）」。
@@ -6318,6 +6536,8 @@ translation_segments:
   region_id: shoko-p022-q03
   order: 7
   scan_page: 15
+  scan_box: [866, 1395, 908, 1686]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.022 原页校对，按实际问答顺序录入。
@@ -6330,6 +6550,8 @@ translation_segments:
   region_id: shoko-p022-a03
   order: 8
   scan_page: 15
+  scan_box: [783, 1395, 825, 1755]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.022 原页校对，修正口语翻译。
@@ -6342,6 +6564,8 @@ translation_segments:
   region_id: shoko-p022-q04
   order: 9
   scan_page: 15
+  scan_box: [586, 1395, 670, 1755]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.022 原页校对，按实际问答顺序录入。
@@ -6354,6 +6578,8 @@ translation_segments:
   region_id: shoko-p022-a04
   order: 10
   scan_page: 15
+  scan_box: [308, 1395, 502, 1755]
+  writing_direction: vertical
   writing_direction: vertical
   review_status: ready
   comment: 对照校正后的 P.022 原页校对，修正口语翻译。

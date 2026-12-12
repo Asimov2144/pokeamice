@@ -171,6 +171,11 @@ translation_segments:
     heading_level: 2
     region_id: page004-english-title
     scan_page: 3
+    scan_box: [48, 47, 1219, 444]
+    scan_boxes:
+    - [48, 47, 1219, 444]
+    - [94, 211, 1244, 604]
+    writing_direction: horizontal
     speaker: ''
     original: GAMEFREAKS make the world
     translation: GAME FREAK的人们创造世界
@@ -399,6 +404,11 @@ translation_segments:
     region_id: page007-r22
     order: 22
     scan_page: 6
+    scan_box: [361, 450, 1397, 757]
+    scan_boxes:
+    - [361, 450, 1397, 757]
+    - [385, 577, 1444, 942]
+    writing_direction: horizontal
     review_status: "verified"
     original: "The new world make of GAMEFREAK"
     translation: "GAME FREAK创造的新世界（原刊英文标题）"
