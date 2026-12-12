@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年宝可梦中心签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一为庆祝宝可梦20周年，将在宝可梦中心天空树城举办全国巡回签名会最终场。
-description: 增田顺一为庆祝宝可梦20周年，将在宝可梦中心天空树城举办全国巡回签名会最终场。
+translation_status: proofread
+summary: 增田顺一预告将于10月16日在宝可梦中心天空树城举办宝可梦20周年全国巡回签名会最终站，分享活动前去理发的小插曲，并提醒大家领取赠送的“增田的可达鸭”。
+description: 增田顺一预告将于10月16日在宝可梦中心天空树城举办宝可梦20周年全国巡回签名会最终站，分享活动前去理发的小插曲，并提醒大家领取赠送的“增田的可达鸭”。
 search: true
 source:
   title: 増田順一 公式ブログ · 明日のために！
@@ -35,42 +35,41 @@ source:
 entities:
   people:
   - 增田顺一
-  works:
-  - 宝可梦 金·银
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心
 ---
 <br>
-<div class="gf-lineblog-line gf-lineblog-line--center">终于到明天了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">终于就是明天了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦20周年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">带着对大家的感谢</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">怀着对各位的感谢之情</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">巡回全国宝可梦中心的签名会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最终场！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">迎来了最终站！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">10月16日（周日）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在宝可梦中心天空树城</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将在宝可梦中心天空树城</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">举办增田的签名会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">所以呢……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我正要去剪头发！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我现在正赶去剪头发！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8169063/001-0aab56f227.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8169063/001-0aab56f227.webp" alt="" loading="lazy" width="962" height="1280"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">剪完之后的样子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明天的签名会上见（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">剪完后的模样</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就留待明天的签名会上揭晓吧（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请来玩哦——！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一定要来玩哦——！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">啊，对了对了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田的可达鸭</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也请收下哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">啊，对了对了，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“增田的可达鸭”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也请记得把它领回家哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">详情请见↓</div>
@@ -82,7 +81,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年与合成器之神相会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一与合成器大师松武秀树见面，还亲手触摸了珍贵的合成器，记录这次激动人心的音乐相遇。
-description: 增田顺一与合成器大师松武秀树见面，还亲手触摸了珍贵的合成器，记录这次激动人心的音乐相遇。
+translation_status: proofread
+summary: 增田顺一在眞形先生的引荐下，终于见到自幼仰慕的“合成器之神”、前Y.M.O核心成员松武秀树，不仅合影留念，还亲手触碰并调音体验了珍贵的Moog III-c模块合成器。
+description: 增田顺一在眞形先生的引荐下，终于见到自幼仰慕的“合成器之神”、前Y.M.O核心成员松武秀树，不仅合影留念，还亲手触碰并调音体验了珍贵的Moog III-c模块合成器。
 search: true
 source:
   title: 増田順一 公式ブログ · シンセサイザーの神
@@ -37,23 +37,25 @@ source:
 entities:
   people:
   - 增田顺一
+  - 松武秀树
   organizations:
   - Game Freak
   - LINE BLOG
+  - Yellow Magic Orchestra
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真没想到……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到会有这样的一天……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">居然会有这样的一天……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天成了值得纪念的一天！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">合成器之神</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">松武秀树先生</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我竟然见到他了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我终于见到他了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -61,7 +63,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">知道吗？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">将日本音乐和电子乐传播到全世界的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将日本音乐与电子乐推向全世界的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Yellow Magic Orchestra</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">黄色魔术乐团</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -79,39 +81,39 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">小学时</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">小学时候</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我读了松武先生的书</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">憧憬起合成器</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还买了他作曲的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">专辑！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对合成器心生向往</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还买过他作曲的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">专辑呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">直到现在，我的 iTunes 里还放着</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一张名为 Logic 的专辑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直在听！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">直到现在，我的iTunes里还存着</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一张名为《Logic》的专辑</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直都在听！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6673229/001-28ee25bb68.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6673229/001-28ee25bb68.webp" alt="" loading="lazy" width="946" height="673"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">松武秀树先生和增田</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">而在我们身后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是 Moog III-c 和 Eμ system</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是Moog III-c和Eμ system</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">更令人意外的是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没想到居然……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我居然</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还能亲手摸到 Moog！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还让我亲手摸到了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这台Moog！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6673229/002-8aaf0b0b15.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6673229/002-8aaf0b0b15.webp" alt="" loading="lazy" width="633" height="848"></a></figure>
 
-感动得不得了！！发出呜呜的声音（笑）
+感动到不行！！正“嗡嗡”地调出电子音效呢（笑）
 
 
 <br></div>
@@ -119,18 +121,18 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6673229/003-77435521b7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6673229/003-77435521b7.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-这次帮我安排见到松武先生的眞形先生！
+这次牵线让我见到松武先生的眞形先生！
 
-谢谢您！
+非常感谢您！
 
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">之所以喜欢音乐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是因为喜欢合成器奏出的音色</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">甚至可以这么说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我最喜欢合成器了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我之所以喜欢音乐</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">甚至可以说是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为喜欢合成器奏出的音色！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最喜欢合成器了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6673229/004-3da87e7dfd.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6673229/004-3da87e7dfd.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -138,26 +140,26 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">蕴藏着无限可能</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">可以制作出世上不存在的声音</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一件可以尽情玩耍的乐器</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">能够创造出世上不存在的声音</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一件可以尽情把玩的乐器</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">那就是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">合成器</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6673229/005-3de2ddf88b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6673229/005-3de2ddf88b.webp" alt="" loading="lazy" width="621" height="840"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">接上电缆，一点点做出声音！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接上连接线，一点点调制出声音！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就像猫咪发出呼噜声一样</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田也对着合成器</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">呼噜呼噜（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就像猫咪舒服地发出呼噜声一样</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田对着合成器也</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">呼噜呼噜的（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和温柔的松武先生连接起来的两个人（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和温柔的松武先生连在一起的两个人（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6673229/006-83476097cd.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6673229/006-83476097cd.webp" alt="" loading="lazy" width="882" height="598"></a></figure>
 
-看得出来吗？我们是用电缆连在一起的（笑）
+看得出来吗？我们是用线连在一起的（笑）
 
-增田～松武先生～眞形先生</div>
+增田 — 松武先生 — 眞形先生</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">下次</div>
@@ -166,14 +168,14 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">一定会很开心吧……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一边这样妄想着！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一边这样畅想着！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6673229/007-451a595c97.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6673229/007-451a595c97.webp" alt="" loading="lazy" width="711" height="557"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">松武先生、眞形先生</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

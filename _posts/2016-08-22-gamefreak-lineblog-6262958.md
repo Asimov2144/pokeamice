@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦世界大会
+title: 【活动】2016宝可梦世界锦标赛最终日
 date: '2016-08-22'
 permalink: /gamefreak-director/lineblog-6262958/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 6262958
-gf_entry_title: 【活动】2016宝可梦世界大会
+gf_entry_title: 【活动】2016宝可梦世界锦标赛最终日
 gf_original_title: ポケモン世界大会 Day 3
 gf_archive: 2016-08
 gf_categories:
 - ポケモン
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦世界大会
+gf_translation_title: 【活动】2016宝可梦世界锦标赛最终日
 translation_available: true
-translation_status: openai-machine-translated
-summary: 世界大会最终日，签名会、卡牌与视频游戏决赛接连展开，增田为冠军颁发奖杯，并公布下一届举办地。
-description: 世界大会最终日，签名会、卡牌与视频游戏决赛接连展开，增田为冠军颁发奖杯，并公布下一届举办地。
+translation_status: proofread
+summary: 2016年宝可梦世界锦标赛迎来最终日，增田顺一与森本茂树举办150人抽选签名会，随后见证卡牌游戏与电子游戏各组别世界冠军诞生并在闭幕式上颁奖。大会公布2017年举办地为美国阿纳海姆，闭幕后增田顺一还与传奇选手Ray Rizzo、Aaron Zheng合影，并在晚宴品尝了皮卡丘造型面包。
+description: 2016年宝可梦世界锦标赛迎来最终日，增田顺一与森本茂树举办150人抽选签名会，随后见证卡牌游戏与电子游戏各组别世界冠军诞生并在闭幕式上颁奖。大会公布2017年举办地为美国阿纳海姆，闭幕后增田顺一还与传奇选手Ray Rizzo、Aaron Zheng合影，并在晚宴品尝了皮卡丘造型面包。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン世界大会 Day 3
@@ -37,16 +37,30 @@ source:
 entities:
   people:
   - 增田顺一
+  - 森本茂树
+  - Shunto Sadahiro
+  - Jesper Eriksen
+  - Shintaro Ito
+  - Cory Connor
+  - Carson Confer
+  - Wolfe Glick
+  - Ray Rizzo
+  - Aaron Zheng
+  works:
+  - 宝可梦集换式卡牌游戏
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 宝可梦世界锦标赛2016
+  - 宝可梦世界锦标赛2017
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">世界大会最后一天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从签名会开始！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">世界锦标赛最终日</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从签名会拉开序幕！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">抽选出的150人参加森本君和增田的签名会
+<div class="gf-lineblog-line gf-lineblog-line--center">抽选出150人参加的森本君和增田的签名会
 
 
 <br>
@@ -58,51 +72,51 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6262958/002-9d443b9bba.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6262958/002-9d443b9bba.webp" alt="" loading="lazy" width="1043" height="703"></a></figure>
 
 
-背后有可达鸭（笑）
+背后有只可达鸭（笑）
 
-签名、合影，还聊了聊天！
-
-<br>
-
+给大家签了名、合了影，还听大家聊了不少！
 
 <br>
 
 
-然后
 <br>
 
 
-这期间，卡牌游戏的
+与此同时，
+<br>
 
-大会也在继续
 
-世界第一名决出！
+卡牌游戏的
+
+比赛也在进行中，
+
+世界冠军正式诞生！
 
 <br>
 
 
-少年组是
+孩童组冠军是
 
 日本的
 
-Shunto Sadahiro 选手！ 
+Shunto Sadahiro选手！
 
 <br>
 
 
-老年组是
+少年组冠军是
 
 丹麦的
-Jesper Eriksen选手！ <br>
+Jesper Eriksen选手！<br>
 
 
 <br>
 
 
-大师组是
+大师组冠军是
 
 日本的
-Shintaro Ito 选手！ <br>
+Shintaro Ito选手！<br>
 
 
 
@@ -130,8 +144,8 @@ Shintaro Ito 选手！ <br>
 <br>
 
 
-然后是
-视频游戏世界第一名决战！
+接下来是
+电子游戏世界冠军决战！
 
 <br>
 
@@ -152,29 +166,14 @@ Shintaro Ito 选手！ <br>
 
 
 
-会场嗨到不行！
+现场气氛嗨到爆棚！
 
 <br>
 
 
-欢呼声中
+在热烈的欢呼声中，
 
-对战不断进行！
-
-<br>
-
-
-
-<br>
-
-
-
-<br>
-
-
-终于
-
-世界之巅的归属决定了！
+对战步步推进！
 
 <br>
 
@@ -187,13 +186,28 @@ Shintaro Ito 选手！ <br>
 <br>
 
 
+终于，
+
+世界之巅的归属揭晓了！
 
 <br>
 
 
-视频游戏
 
-少年组是
+<br>
+
+
+
+<br>
+
+
+
+<br>
+
+
+电子游戏
+
+孩童组冠军是
 
 美国的
 Cory Connor选手！
@@ -201,21 +215,17 @@ Cory Connor选手！
 <br>
 
 
-老年组是
+少年组冠军是
 
 美国的
-Carson Confer选手！ 
+Carson Confer选手！
 
 <br>
 
 
-大师组是
+大师组冠军是
 
-Wolfe Glick选手！ 
-
-<br>
-
-
+Wolfe Glick选手！
 
 <br>
 
@@ -224,13 +234,17 @@ Wolfe Glick选手！
 <br>
 
 
-大家
 
-不光是培育宝可梦
+<br>
 
-战略性和预判也都太厉害了！
 
-真的是非常出色的选手！
+各位选手
+
+不仅宝可梦培育得出色，
+
+战术布局与先读预判更是惊人！
+
+全都是非常出色的选手！
 
 <br>
 
@@ -246,7 +260,7 @@ Wolfe Glick选手！
 
 
 
-闭幕式上，增田颁发了奖杯！
+闭幕式上，增田为大家颁发了奖杯！
 
 
 <br>
@@ -258,7 +272,7 @@ Wolfe Glick选手！
 
 
 
-卡牌游戏和视频游戏的世界第一、第二名一起！
+卡牌游戏与电子游戏的世界冠亚军同台合影！
 
 <br>
 
@@ -267,7 +281,7 @@ Wolfe Glick选手！
 <br>
 
 
-明年的举办地点也公布了！
+明年的举办地也正式公布啦！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6262958/008-2ba0118fa3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6262958/008-2ba0118fa3.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -275,15 +289,11 @@ Wolfe Glick选手！
 <br>
 
 
-2017年是在离洛杉矶很近的
+2017年将在毗邻洛杉矶的
 
-阿纳海姆！
+阿纳海姆举办！
 
-欢迎大家来参加哦！
-
-<br>
-
-
+欢迎大家一定要来参加哦！
 
 <br>
 
@@ -300,13 +310,17 @@ Wolfe Glick选手！
 <br>
 
 
-闭幕式结束后
 
-传说中的选手
+<br>
 
-雷君和阿伦君
 
-来找我们啦！
+闭幕式结束后，
+
+传奇选手
+
+Ray和Aaron
+
+特意过来打招呼啦！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6262958/009-bfc2fd98c3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6262958/009-bfc2fd98c3.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -319,38 +333,22 @@ Wolfe Glick选手！
 
 
 
-今年的世界大会
+今年的世界锦标赛
 
 
-有这么多朋友
+同样承蒙众多朋友
 
 
-前来参加，
+前来参与，
 
 
-最终成为了一场
+成为了一场
 
 
-精彩的大会！
+精彩绝伦的大赛！
 
 
-我心中充满了感激！
-
-<br>
-
-
-<br>
-
-
-各位选手
-
-
-辛苦了！
-
-<br>
-
-
-谢谢大家！
+我心中满怀感激！
 
 <br>
 
@@ -358,10 +356,15 @@ Wolfe Glick选手！
 <br>
 
 
+各位选手，
+
+
+辛苦啦！
+
 <br>
 
 
-下回再见！
+非常感谢大家！
 
 <br>
 
@@ -372,15 +375,26 @@ Wolfe Glick选手！
 <br>
 
 
+Ciao！
+
 <br>
 
 
-（附带内容）
+<br>
+
+
+<br>
+
+
+<br>
+
+
+（小花絮）
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6262958/010-1f2ded29ec.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6262958/010-1f2ded29ec.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-全部结束后，去参加相关人员晚宴，Let's Go！
+一切圆满结束后，去参加相关人员晚宴，Let's Go！
 
 
 <br>
@@ -390,14 +404,14 @@ Wolfe Glick选手！
 <br>
 
 
-漂亮的晚宴会场里
+雅致的晚宴会场里
 
 摆满了好多面包！！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6262958/011-fab1a61af8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6262958/011-fab1a61af8.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-脸颊和耳朵也很好吃！
+脸颊和耳朵也都很好吃！
 
 
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦日月最新情报
+title: 【活动】2016年《宝可梦 太阳·月亮》最新情报
 date: '2016-09-07'
 permalink: /gamefreak-director/lineblog-6851197/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 6851197
-gf_entry_title: 【活动】2016年宝可梦日月最新情报
+gf_entry_title: 【活动】2016年《宝可梦 太阳·月亮》最新情报
 gf_original_title: サン・ムーン最新情報
 gf_archive: 2016-09
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦日月最新情报
+gf_translation_title: 【活动】2016年《宝可梦 太阳·月亮》最新情报
 translation_available: true
-translation_status: openai-machine-translated
-summary: 距离发售日渐近，增田分享太阳月亮的新情报、特别映像与新宝可梦属性：空等内容。
-description: 距离发售日渐近，增田分享太阳月亮的新情报、特别映像与新宝可梦属性：空等内容。
+translation_status: proofread
+summary: 随着发售日11月18日临近，增田顺一分享《宝可梦 太阳·月亮》最新公开的情报，包括大森滋总监的媒体访谈、特别映像《超越自我》第二弹、究极异兽与新宝可梦“属性：空”等介绍映像，以及来自《宝可梦 X·Y》的德克希欧与吉娜登场消息。
+description: 随着发售日11月18日临近，增田顺一分享《宝可梦 太阳·月亮》最新公开的情报，包括大森滋总监的媒体访谈、特别映像《超越自我》第二弹、究极异兽与新宝可梦“属性：空”等介绍映像，以及来自《宝可梦 X·Y》的德克希欧与吉娜登场消息。
 search: true
 source:
   title: 増田順一 公式ブログ · サン・ムーン最新情報
@@ -35,8 +35,10 @@ source:
 entities:
   people:
   - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 太阳·月亮
+  - 宝可梦 X·Y
   organizations:
   - Game Freak
   - LINE BLOG
@@ -49,22 +51,22 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">随着预定发售日</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">11月18日</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">越来越近</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">公布的内容也越来越丰富</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">公布的内容也越来越充实</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">总觉得</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">每次公布新情报时<br>
-都会让我心跳加速（笑）<br>
+都会心跳加速呢（笑）<br>
 <br>
 <br></div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6851197/001-317790344b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6851197/001-317790344b.webp" alt="" loading="lazy" width="953" height="811"></a></figure>
-6月参加E3的时候，我们连太阳和月亮的区别都还没说呢！
+6月参加E3的时候，我们连《太阳》和《月亮》的区别都还没透露呢！
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大森导演</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">热情地讲述了<br>标题的由来</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以及对<br>12小时时差的表现方式<br>所倾注的坚持<br>
+<div class="gf-lineblog-line gf-lineblog-line--center">大森总监</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">热情地讲述了<br>游戏标题的由来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以及对<br>12小时时差的表现方式<br>所倾注的讲究<br>
 <br>
 <br>
-从这里看！<br>
+点击这里查看！<br>
 ↓
 <br>
 Fami通</div>
@@ -93,13 +95,13 @@ INSIDE</div>
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6851197/002-1b760f62f2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6851197/002-1b760f62f2.webp" alt="" loading="lazy" width="1013" height="630"></a></figure>
 
-再次让我感受到朋友真好！
+让人再次感受到，有朋友真好啊！
 
 
 <br>
 
 
-从这里看！
+点击这里查看！
 
 ↓
 
@@ -108,21 +110,21 @@ INSIDE</div>
 <br>
 <br>
 <br>
-然后还有
+不仅如此，还有
 
 游戏介绍映像！<br>
 <br>
 这次有究极异兽
-全新宝可梦“属性：空”
-阿罗拉形态的拉达等等
-接连登场！ 
+新宝可梦“属性：空”
+阿罗拉样子的拉达等等
+接连登场！
 
 
 
 <br>
 
 
-从这里看！
+点击这里查看！
 
 ↓
 
@@ -131,26 +133,26 @@ INSIDE</div>
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6851197/003-a642451911.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6851197/003-a642451911.webp" alt="" loading="lazy" width="1069" height="587"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《X·Y》为了全球同步发售
+<div class="gf-lineblog-line gf-lineblog-line--center">制作《X·Y》时为了全球同步发售
     <br>
-考虑到本地化的便利
+考虑到本地化的便利性
     <br>
-所以把日文名做成了6个字符
+才把宝可梦的日文名上限改成了6个字符
     <br>
 
 <br>
-没想到
+可真没想到
     <br>
-竟然会给它取名为“属性：空”</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我完全没有想到
+竟然会取名为“属性：空”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我完全没料到
     <br>
-会用这个名字！
+会用这样的名字！
     <br>
 
 <br>
 听到这个名字时
     <br>
-我大喊了一声
+我脱口大喊了一声
     <br>
 “太棒了！太有创意了！”
     <br>
@@ -162,15 +164,15 @@ INSIDE</div>
 <br>
 
 <br>
-然后《X·Y》的两人也登场了！</div>
+还有《X·Y》中的那两位也登场了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6851197/004-dca1609b7d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6851197/004-dca1609b7d.webp" alt="" loading="lazy" width="965" height="598"></a></figure>
 
-我想要德克希欧的T恤！！（笑）
+好想要德克希欧那件T恤！！（笑）
 
 <br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">敬请期待今后的最新情报！
+<div class="gf-lineblog-line gf-lineblog-line--center">敬请期待今后的新情报！
     <br>
 
 <br>
@@ -178,7 +180,7 @@ INSIDE</div>
 <br>
 
 <br>
-下回再见！
+Ciao！
     <br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

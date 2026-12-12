@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016纳帕谷酒庄见闻
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一探访纳帕谷酒庄，感受葡萄酒从自然、科学到销售的创造过程，并联想到游戏制作。
-description: 增田顺一探访纳帕谷酒庄，感受葡萄酒从自然、科学到销售的创造过程，并联想到游戏制作。
+translation_status: proofread
+summary: 增田顺一在休息日探访旧金山纳帕谷的Opus One酒庄，参观葡萄园、夜间采摘照明车、分选机与酒桶，感受葡萄酒从自然、科学到宣传销售的酿造历程，并由此联想到游戏制作。
+description: 增田顺一在休息日探访旧金山纳帕谷的Opus One酒庄，参观葡萄园、夜间采摘照明车、分选机与酒桶，感受葡萄酒从自然、科学到宣传销售的酿造历程，并由此联想到游戏制作。
 search: true
 source:
   title: 増田順一 公式ブログ · Napa Valley
@@ -40,13 +40,14 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - Opus One
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">创造事物的地方</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这里</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我来过好几次了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也有很多事情让我思考</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每次都能引发我许多思考</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">是我非常喜欢的地方</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6288826/001-25d4067a9e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6288826/001-25d4067a9e.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -67,7 +68,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">农业的场所</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">科学的场所</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宣传的场所</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也是销售的地方</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也是销售的场所</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -83,91 +84,91 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">虫害和霉菌</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">该如何培育葡萄树</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">花费大量心力</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">经过数年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">倾注感情培育长大</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">倾注大量心血</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">历经数年</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">满怀爱意地悉心培育</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6288826/002-c15eceb025.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6288826/002-c15eceb025.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 充满爱意的葡萄们！又甜又好吃！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">葡萄受到悉心呵护</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">葡萄被如此悉心呵护</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">也就能明白它的价值有多高了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">而且这次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">他们还特别让我看了采摘机器（？）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">帅得像是要变形了！
+<div class="gf-lineblog-line gf-lineblog-line--center">他们还特别让我看了照明机器（？）！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">帅得简直像是要变形了！
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6288826/004-0ab19bf908.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6288826/004-0ab19bf908.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">要不要坐上去试试？   “当然！”我就坐上去了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“要不要上去试试？”“当然！”于是我就上去了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">听说会从凌晨3点开始</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">用这台机器筛选葡萄，再由许多人一起采摘</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">听说他们会从凌晨3点开始用这台机器</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">由大伙一起挑选并采摘葡萄</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">采下来的葡萄就用这台机器处理！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6288826/005-0759cb7761.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6288826/005-0759cb7761.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把葡萄逐粒分开，连筛选都能完成的机器！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">能把葡萄分成单粒、连筛选都能一并完成的机器！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6288826/006-40595b9f1c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6288826/006-40595b9f1c.webp" alt="" loading="lazy" width="845" height="453"></a></figure>
 
-巨大的罐子
+巨大的酒罐
 还有木桶
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6288826/007-531fddc11e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6288826/007-531fddc11e.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-刚好是全新的！
+正巧赶上都是全新的！
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">即使是酿造同一标签的葡萄酒</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">每年也会分析葡萄</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">改变混合葡萄的种类</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一点点构筑出当年的最佳风味</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">“科学的力量真厉害啊”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">即便是酿造同一款酒标的葡萄酒</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每年都会分析葡萄</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">调整混合葡萄的品种</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">构筑出当年的最佳风味</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“科学的力量真厉害！”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不过</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能够预先看清几年后的情况</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">并创造出成品的匠人也很厉害！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">能够预见几年后的变化</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">并亲手酿成的匠人也超厉害！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">葡萄酒</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">只有当年在那片葡萄园里收获的葡萄</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所能酿出的那么多</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">只有当年在那片葡萄园收获的葡萄</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所能酿出的产量</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6288826/008-418b3b7929.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6288826/008-418b3b7929.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也就是说，一旦被买走</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就会逐渐减少</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也就是说，不断被人买走的话</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就会逐渐售罄</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">结果</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">越受欢迎、消费得越多</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">越有人气、被消耗得越多</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">价格就会越高</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这就是自然法则吧</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来到酒庄时感受到的是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作游戏</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">用讲究和感情去创造（农业）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">与其他游戏建立联系（科学）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">通过宣传推广让它走向世间</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">再将它的价值销售出去</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来到酒庄让我感受到的是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把游戏</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">满怀讲究与爱意地制作出来（农业）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">建立起与其他游戏的关联（科学）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">通过宣传推广让世人知晓</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">再将这份价值销售出去</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然一个是数字，一个是模拟（自然）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但两者</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也有共通之处</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然分属数字与模拟（自然）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">但两者之间</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也有着共通之处</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">让我意识到它们的结构其实是一样的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -175,11 +176,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">休息日的一天</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">去了旧金山的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">纳帕谷</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我就在想这些事情</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我是增田！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一路想着这些事情的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以上是增田！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 

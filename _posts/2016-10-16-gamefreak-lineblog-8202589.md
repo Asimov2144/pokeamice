@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年晴空塔城签名会
+title: 【活动】2016年宝可梦中心晴空塔城签名会即将开始
 date: '2016-10-16'
 permalink: /gamefreak-director/lineblog-8202589/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 8202589
-gf_entry_title: 【活动】2016年晴空塔城签名会
+gf_entry_title: 【活动】2016年宝可梦中心晴空塔城签名会即将开始
 gf_original_title: ポケモンセンタースカイツリータウンまもなくサイン会！
 gf_archive: 2016-10
 gf_categories:
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016年晴空塔城签名会
+gf_translation_title: 【活动】2016年宝可梦中心晴空塔城签名会即将开始
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一来到晴空塔城宝可梦中心，迎来20周年纪念签名会的最后一场，现场令人十分期待。
-description: 增田顺一来到晴空塔城宝可梦中心，迎来20周年纪念签名会的最后一场，现场令人十分期待。
+translation_status: proofread
+summary: 增田顺一来到宝可梦中心晴空塔城，在门店标志性的异色超级烈空坐雕像下俏皮合影，并预告20周年全国签名会的收官之战即将在此拉开帷幕。
+description: 增田顺一来到宝可梦中心晴空塔城，在门店标志性的异色超级烈空坐雕像下俏皮合影，并预告20周年全国签名会的收官之战即将在此拉开帷幕。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンタースカイツリータウンまもなくサイン会！
@@ -38,6 +38,9 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心晴空塔城
+  events:
+  - 宝可梦中心晴空塔城签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -70,7 +73,7 @@ entities:
 <br>
 
 马上就要在这里
-举行签名会了！
+举办签名会了！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8202589/003-4c4ecb6df4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8202589/003-4c4ecb6df4.webp" alt="" loading="lazy" width="959" height="1278"></a></figure>
@@ -96,7 +99,7 @@ entities:
 
 <br>
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年大岛与丰缘之缘
 translation_available: true
-translation_status: openai-machine-translated
-summary: 时隔35年重返大岛，参拜宗像大社中津宫，回忆童年海岛趣事，也感受当地人的热情与丰缘之缘。
-description: 时隔35年重返大岛，参拜宗像大社中津宫，回忆童年海岛趣事，也感受当地人的热情与丰缘之缘。
+translation_status: proofread
+summary: 增田顺一时隔35年重返大岛，正式参拜宗像大社中津宫，回忆小学与初中时的海岛趣事，也在岛民的盛情款待中感受人情温暖与“丰缘”之缘。
+description: 增田顺一时隔35年重返大岛，正式参拜宗像大社中津宫，回忆小学与初中时的海岛趣事，也在岛民的盛情款待中感受人情温暖与“丰缘”之缘。
 search: true
 source:
   title: 増田順一 公式ブログ · 大島
@@ -59,8 +59,7 @@ entities:
 
 
 
-已经是35年前
-来过这里了
+其实这次来已经是时隔35年了
 <br>
 
 
@@ -89,8 +88,7 @@ entities:
 
 
 七夕织女与牛郎传说
-据说这里就是
-传说的发祥地
+据说便是发源于此的地方
 
 
 
@@ -118,13 +116,13 @@ entities:
 
 
 
-<em></em>在另一边的是牵牛神社
+<em></em>对面则是牵牛神社
 
 <br>
 
 
 两座神社都
-供奉在相当高的地方
+供奉在相当高的地方，
 让人觉得很不可思议！
 
 <br>
@@ -133,12 +131,12 @@ entities:
 <br>
 
 
-然后渡过美丽的桥，登上阶梯
+接着渡过美丽的桥，登上阶梯
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4893300/007-b65662502b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4893300/007-b65662502b.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-美丽的红豆色 红豆石！
+红豆色十分美丽的红豆石！
 
 <br>
 
@@ -164,18 +162,18 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">第一次来这里是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">小学的时候</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为是在台风过后，海浪很高</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">甚至高到船都仿佛低过了海浪！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为刚过台风，海浪很高</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">甚至高到船都比海浪还低！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">船摇得天翻地覆</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">那是我第一次晕船的回忆（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">现在想想，原来是玄界滩啊（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">现在想想，那可是玄界滩啊（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在美丽的海边玩耍</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在清澈的海边玩耍</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">和亲戚们一起BBQ</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">第一次吃了大个头的寄居蟹</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还把捕到的海胆烤成了烤海胆</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也是第一次看到萤火虫！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把捉到的海胆做成烤海胆</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还第一次看到了萤火虫！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">第二次来这里是</div>
@@ -184,33 +182,33 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">和亲戚家的哥哥一起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">坐在卡车的货台上</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">坐上卡车的货厢</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">前往秘密钓鱼点！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田拿着鱼叉</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在那里增田我拿着鱼叉</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">去浮潜</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">哥哥他们则在钓鱼！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">哥哥们则在钓鱼！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">全都是快乐回忆的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">满是快乐回忆的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大岛！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后是这次，第三次来到这里</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而这次是第三次来访</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">昨天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">渔民们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还捕来了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">满满的食材</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家在BBQ上举办了盛大宴会（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位渔民</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也捕捞来了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">满满的食材，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家办了一场BBQ大宴会（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4893300/009-0f01be4558.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4893300/009-0f01be4558.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大岛的大家都说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以后随时都要再来啊！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大岛的大家都热情地说</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“以后随时再来玩呀！”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">怎么说呢</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这份人情的温暖</div>
@@ -249,7 +247,7 @@ entities:
 <br>
 
 
-谢谢！
+谢谢你！
 
 <br>
 
@@ -267,7 +265,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br></div>
 

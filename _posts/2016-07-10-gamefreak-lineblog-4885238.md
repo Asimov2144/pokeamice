@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年宗像大社学习之旅
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在福冈宗像参加三天学习会，探访新原奴山古坟群与宗像大社，感受历史遗迹与神社的独特力量。
-description: 在福冈宗像参加三天学习会，探访新原奴山古坟群与宗像大社，感受历史遗迹与神社的独特力量。
+translation_status: proofread
+summary: 增田顺一在福冈县宗像市参加三天两夜的学习会，探访新原·奴山古坟群，并前往宗像大社边津宫正式参拜、登上高宫祭场，感受历史遗迹与神社的独特力量。
+description: 增田顺一在福冈县宗像市参加三天两夜的学习会，探访新原·奴山古坟群，并前往宗像大社边津宫正式参拜、登上高宫祭场，感受历史遗迹与神社的独特力量。
 search: true
 source:
   title: 増田順一 公式ブログ · 宗像大社
@@ -41,7 +41,7 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我现在人在九州的福冈县宗像市！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我来到九州的福冈县宗像市了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这次是为期三天两夜的学习会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -54,15 +54,15 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">首先是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">新原・奴山古坟群</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">新原·奴山古坟群</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有古坟顶部的遗迹！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">与古坟顶部的遗迹合影！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4885238/001-95bd25f8e6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4885238/001-95bd25f8e6.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 上下：Snow Peak公司的防虫连帽外套
 
-蚊子多得不得了，不过连脸也能防护住，蚊子根本靠不过来！
+蚊子多得不得了，不过连脸也能罩住，蚊子根本靠不过来！
 <br>
 
 
@@ -74,10 +74,10 @@ entities:
 <br>
 
 
-增田
-其实我很喜欢古坟
+增田我
+其实很喜欢古坟
 
-小学五年级左右
+小学5年级左右
 
 甚至还用零花钱
 买过一本将近1000日元的
@@ -97,7 +97,7 @@ entities:
 <br>
 
 
-情绪高涨起来了（笑）
+兴致高涨起来了（笑）
 
 <br>
 
@@ -153,12 +153,12 @@ entities:
 
 <br>
 
-所以说……
+或许就是因为这样吧……
 
 <br>
 
 
-总觉得我就是喜欢古坟呢！
+我就是莫名喜欢古坟呢！
 
 <br>
 
@@ -180,8 +180,8 @@ entities:
 
 <br>
 
-一直想来看看
-宗像大社边津宫（末女神）
+一直想来看看的
+宗像大社 边津宫（末女神）
 
 <br>
 
@@ -216,9 +216,9 @@ entities:
 
 <br>
 
-九州这边的人似乎都知道这里
-因为这里很有名，可以祈求行车安全，
-不过宗像大社是日本引以为傲的神圣之地
+听说在九州当地，这里以祈求交通安全
+而闻名，
+其实宗像大社更是日本引以为傲的了不起的地方
 
 <br>
 
@@ -261,22 +261,22 @@ entities:
 
 <br>
 
-空气的感觉、声音，还有场所本身的力量
+空气感、声音，还有场所本身的力量
 
 <br>
 
 
 <br>
 
-这一天不只是增长了知识
-我还感受到了宗像大社的力量！
+这一天不只是增长了知识，
+我更亲身感受到了宗像大社的力量！
 
 <br>
 
 
 <br>
 
-下回再见啦！
+Ciao！
 
 <br>
 

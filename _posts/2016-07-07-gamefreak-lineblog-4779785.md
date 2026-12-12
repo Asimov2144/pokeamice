@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年舞台彩排
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录舞台彩排现场：面对可容纳一万人的会场，大家不断调整发言内容与影像，只为让到场观众尽兴而归。
-description: 记录舞台彩排现场：面对可容纳一万人的会场，大家不断调整发言内容与影像，只为让到场观众尽兴而归。
+translation_status: proofread
+summary: 增田顺一记录Japan Expo 2016舞台彩排现场：面对连站席在内可容纳一万人的超大舞台，团队在反复彩排中不断调整演讲内容与影像，力求让到场观众尽兴而归。
+description: 增田顺一记录Japan Expo 2016舞台彩排现场：面对连站席在内可容纳一万人的超大舞台，团队在反复彩排中不断调整演讲内容与影像，力求让到场观众尽兴而归。
 search: true
 source:
   title: 増田順一 公式ブログ · リハーサル！
@@ -38,60 +38,62 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - Japan Expo 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">昨天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">看了看舞台</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看到舞台后</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">被它的规模吓了一跳（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4779785/001-136496c528.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4779785/001-136496c528.webp" alt="" loading="lazy" width="924" height="345"></a></figure>
 
-连站席也算上，场地竟然能容纳一万人！这不就超过4000人了吗（笑）</div>
+连站席算在内的话，这会场能容纳1万人！这可不止4000人啊（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一边彩排……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来现场的各位</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">什么样的内容</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">才能让大家开心？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">才能让大家满意？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">前来的观众们</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看到什么样的内容</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">才会觉得好玩？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">才会感到开心呢？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">已经有了大致流程</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然原本</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">已经有了基本流程，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">但大家一起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">交换意见</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">集思广益，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">发言内容和影像之类的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都在不断大改（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">演讲内容和影像素材等</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都在大刀阔斧地修改（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从现在开始</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">马上开始</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还要进行</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">两次左右的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">彩排！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4779785/002-c43c46bcb8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4779785/002-c43c46bcb8.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-舞台上有个向前突出的部分，感觉都可以办时装秀了！
+舞台上还有一块像能办时装秀似的延伸台！
 
-从观众席这边看舞台，是这样的！
-
-
-<br>
+从观众席这边望向舞台，就是这种感觉！
 
 
 <br>
 
-好啦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">接下来</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还要继续把内容做得更好哦！</div>
+
+<br>
+
+好啦，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接下来还要</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">继续把内容打磨得更好哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

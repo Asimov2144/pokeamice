@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年晴空塔后台
+title: 【活动】2016年宝可梦中心晴空塔城休息室
 date: '2016-10-16'
 permalink: /gamefreak-director/lineblog-8216041/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 8216041
-gf_entry_title: 【日记】2016年晴空塔后台
+gf_entry_title: 【活动】2016年宝可梦中心晴空塔城休息室
 gf_original_title: スカイツリータウン控室！
 gf_archive: 2016-10
 gf_categories:
 - イベント
 gf_source_tags: []
-gf_translation_title: 【日记】2016年晴空塔后台
+gf_translation_title: 【活动】2016年宝可梦中心晴空塔城休息室
 translation_available: true
-translation_status: openai-machine-translated
-summary: 后台发现可爱的服装与插画，还穿着纪念拍照，并向宝可梦中心晴空塔店员工致谢。
-description: 后台发现可爱的服装与插画，还穿着纪念拍照，并向宝可梦中心晴空塔店员工致谢。
+translation_status: proofread
+summary: 增田顺一晒出宝可梦中心晴空塔城签名会休息室里的惊喜布置，包括火箭队连帽衫、印有自己名字的火箭队团员名片，以及可爱的白板插画与Z招式可达鸭立牌，并向门店工作人员、主持人和摄影团队致谢。
+description: 增田顺一晒出宝可梦中心晴空塔城签名会休息室里的惊喜布置，包括火箭队连帽衫、印有自己名字的火箭队团员名片，以及可爱的白板插画与Z招式可达鸭立牌，并向门店工作人员、主持人和摄影团队致谢。
 search: true
 source:
   title: 増田順一 公式ブログ · スカイツリータウン控室！
@@ -38,14 +38,17 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心晴空塔城
+  events:
+  - 宝可梦中心晴空塔城签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">被放在这里了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">居然放着</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这个（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8216041/001-d6ace46b50.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8216041/001-d6ace46b50.webp" alt="" loading="lazy" width="1200" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这个嘛……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -56,7 +59,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">然后……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8216041/002-2eae752986.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8216041/002-2eae752986.webp" alt="" loading="lazy" width="685" height="970"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">早上的纪念合影时穿上了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">早上拍纪念合影时就穿上了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还有这个！</div>
@@ -67,7 +70,7 @@ entities:
 <br>
 
 
-这个也只能拿来发了吧（笑）
+这个也非发不可了吧（笑）
 
 <br>
 
@@ -80,8 +83,8 @@ entities:
 <br>
 
 
-然而我发给了几十个人，可是……
-没有足够的人数份……对不起！
+不过我只发给了几十位朋友……
+数量不够分给大家……真抱歉！
 
 <br>
 
@@ -94,7 +97,7 @@ entities:
 <br>
 
 
-后台还有可爱的插画哦！</div>
+休息室里还有可爱的插画！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8216041/004-3f12515259.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8216041/004-3f12515259.webp" alt="" loading="lazy" width="1600" height="1200"></a></figure>
 
 
@@ -117,7 +120,7 @@ Z招式可达鸭！！
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8216041/006-7e2c621e0b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8216041/006-7e2c621e0b.webp" alt="" loading="lazy" width="1600" height="1200"></a></figure>
 
 
-帅气！！
+太帅了！！
 
 
 <br>
@@ -127,20 +130,20 @@ Z招式可达鸭！！
 <br>
 
 
-宝可梦中心晴空塔店
-各位工作人员
-谢谢你们！！
+宝可梦中心晴空塔城的
+各位工作人员，
+真的非常感谢你们！！
 
 <br>
 
 
-MC和拍摄也谢谢大家！
-承蒙关照了！
+负责主持和摄影的各位也非常感谢！
+承蒙大家关照了！
 
 <br>
 
 
-店长也谢谢你的团扇！
+也谢谢店长送的团扇！
 
 <br>
 
@@ -149,7 +152,7 @@ MC和拍摄也谢谢大家！
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

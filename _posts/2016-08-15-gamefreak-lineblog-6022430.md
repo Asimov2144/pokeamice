@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年横滨皮卡丘狂欢
+title: 【活动】2016横滨皮卡丘大量发生中
 date: '2016-08-15'
 permalink: /gamefreak-director/lineblog-6022430/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 6022430
-gf_entry_title: 【活动】2016年横滨皮卡丘狂欢
+gf_entry_title: 【活动】2016横滨皮卡丘大量发生中
 gf_original_title: ピカチュウ大量発生チュウ2016
 gf_archive: 2016-08
 gf_categories:
 - ピカチュウ
 gf_source_tags: []
-gf_translation_title: 【活动】2016年横滨皮卡丘狂欢
+gf_translation_title: 【活动】2016横滨皮卡丘大量发生中
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一前往横滨港未来地区，记录皮卡丘大游行、冰上舞台和水花王国，感受现场热烈气氛。
-description: 增田顺一前往横滨港未来地区，记录皮卡丘大游行、冰上舞台和水花王国，感受现场热烈气氛。
+translation_status: proofread
+summary: 增田顺一在活动最终日前往横滨港未来地区参加“皮卡丘大量发生中2016”，沿途探访樱木町站与宝可梦中心横滨，观赏皇后广场的皮卡丘大游行、滑冰舞台及红砖仓库前气氛热烈的水花王国湿身演出，并与主持人爱美、Kento等人合影留念。
+description: 增田顺一在活动最终日前往横滨港未来地区参加“皮卡丘大量发生中2016”，沿途探访樱木町站与宝可梦中心横滨，观赏皇后广场的皮卡丘大游行、滑冰舞台及红砖仓库前气氛热烈的水花王国湿身演出，并与主持人爱美、Kento等人合影留念。
 search: true
 source:
   title: 増田順一 公式ブログ · ピカチュウ大量発生チュウ2016
@@ -35,9 +35,14 @@ source:
 entities:
   people:
   - 增田顺一
+  - 爱美
+  - Kento
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心横滨
+  events:
+  - 皮卡丘大量发生中
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/001-d0a3d11f06.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/001-d0a3d11f06.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
@@ -51,8 +56,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">地点是横滨港未来地区！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">……所以说
-樱木町站</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">……于是，
+前往樱木町站</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/002-8ee1f3fe89.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/002-8ee1f3fe89.webp" alt="" loading="lazy" width="1136" height="840"></a></figure>
 
@@ -69,7 +74,7 @@ entities:
 <br>
 
 
-车站前也
+车站前也有
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/003-1d82a093cb.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/003-1d82a093cb.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -88,7 +93,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/004-e8ce9a5df4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/004-e8ce9a5df4.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-纠结要不要买帽子（笑）
+纠结着要不要买帽子（笑）
 
 <br>
 
@@ -101,7 +106,7 @@ entities:
 在皇后广场
 突然
 
-                发现了皮卡丘大游行！
+偶遇皮卡丘大游行！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/005-90cdb15550.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/005-90cdb15550.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
@@ -115,23 +120,23 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/006-0a576e257b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/006-0a576e257b.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
 
 
-啪！地变换方向！</div>
+“哔！”的一声整齐转向！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘们……好厉害！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">配合得也太默契了，实在可爱！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘们……太厉害了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">配合得太默契了，可爱得不得了！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">然后是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">冰上滑冰舞台</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">滑冰主题舞台</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">微笑！微笑！微笑！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/007-0f604b4e62.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/007-0f604b4e62.webp" alt="" loading="lazy" width="875" height="591"></a></figure>
 
 会滑冰的皮卡丘
-全世界或许就这3只！？
+全世界也许只有这3只！？
 
 <br>
 
@@ -200,8 +205,8 @@ entities:
 
 
 红砖仓库前
-到处都是人！
-而且气氛热烈得不得了！
+人山人海！
+而且现场气氛热烈得不得了！
 
 <br>
 
@@ -248,7 +253,7 @@ entities:
 
 
 
-真的大量皮卡丘出现中！
+真的是皮卡丘大量发生中！
 
 <br>
 
@@ -262,7 +267,7 @@ entities:
 
 
 大家
-情绪达到最高点！！
+全都嗨到极点！！
 
 <br>
 
@@ -279,8 +284,8 @@ entities:
 <br>
 
 
-（这里水猛烈地喷了下来，
-没法拍摄（笑））
+（到这里水花劈头盖脸地泼了下来，
+根本没法拍照（笑））
 
 <br>
 
@@ -305,7 +310,7 @@ entities:
 <br>
 
 
-大家都玩得开心吧！
+大家都玩得好开心呀！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/015-25776ac1bb.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/015-25776ac1bb.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
@@ -313,7 +318,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/016-e756cd1365.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/016-e756cd1365.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-和大家见面，让快乐加倍！
+能和大家相聚，快乐加倍！
 
 <br>
 
@@ -323,7 +328,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6022430/017-1938fccf43.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6022430/017-1938fccf43.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
-                        MC爱美酱和肯特君也来了！
+还有主持人爱美和Kento！
 
 <br>
 
@@ -342,7 +347,7 @@ entities:
 
 
 
-                        真的浑身湿透了（笑）
+真是彻彻底底湿透了（笑）
 
 <br>
 
@@ -372,9 +377,9 @@ entities:
 <br>
 
 
-各种各样的
-活动虽然很多，
-但这个活动总觉得特别不一样！
+虽然各种各样的
+活动有很多，
+但这个活动总给人一种与众不同的特别感！
 
 <br>
 
@@ -387,7 +392,7 @@ entities:
 <br>
 
 
-来参加的各位
+前来参加的各位，
 谢谢你们！！
 
 <br>
@@ -397,8 +402,8 @@ entities:
 <br>
 
 
-好多皮卡丘们也
-辛苦了！
+还有那么多皮卡丘们，
+辛苦啦！
 
 <br>
 
@@ -411,7 +416,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦音乐与攻略采访
+title: 【活动】2016年宝可梦音乐与攻略本采访
 date: '2016-07-25'
 permalink: /gamefreak-director/lineblog-4991670/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4991670
-gf_entry_title: 【活动】2016年宝可梦音乐与攻略采访
+gf_entry_title: 【活动】2016年宝可梦音乐与攻略本采访
 gf_original_title: 取材
 gf_archive: 2016-07
 gf_categories:
 - 音楽
 - 映画
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦音乐与攻略采访
+gf_translation_title: 【活动】2016年宝可梦音乐与攻略本采访
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一接受两次采访，分享宝可梦红绿的作曲方法，并畅谈太阳月亮攻略本。
-description: 增田顺一接受两次采访，分享宝可梦红绿的作曲方法，并畅谈太阳月亮攻略本。
+translation_status: proofread
+summary: 增田顺一接受两场采访：在《Sound Designer》9月号中畅谈与游戏音乐的结缘及《宝可梦 红·绿》的作曲方法，并与总监大森滋一同接受将于12月发售的《宝可梦 太阳·月亮》攻略本采访。
+description: 增田顺一接受两场采访：在《Sound Designer》9月号中畅谈与游戏音乐的结缘及《宝可梦 红·绿》的作曲方法，并与总监大森滋一同接受将于12月发售的《宝可梦 太阳·月亮》攻略本采访。
 search: true
 source:
   title: 増田順一 公式ブログ · 取材
@@ -37,20 +37,22 @@ source:
 entities:
   people:
   - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 红·绿
   - 宝可梦 太阳·月亮
+  - Sound Designer
   organizations:
   - Game Freak
   - LINE BLOG
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">接受了两次采访！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接受了两场采访！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">将于下月8月9日发售的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《声音设计师》</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">9月号上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会刊登增田的内容！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将于下个月8月9日发售的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《Sound Designer》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">9月号上，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将刊登增田我的专访！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4991670/001-a73af1d4d0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4991670/001-a73af1d4d0.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -62,38 +64,38 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我与游戏和音乐的相遇</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">关于游戏音乐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 红、绿的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">作曲方法等</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">深入聊了很多！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">与游戏和音乐的相遇、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">关于游戏音乐、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 红·绿》的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">作曲方法等，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">深入畅谈了许多内容！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">对音乐感兴趣的朋友</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一定要看看！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">千万别错过！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">声音创作者必读！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 太阳、月亮的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">攻略本采访！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">攻略本的采访！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这本将于12月发售的攻略本中</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我与导演大森君</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在这本将于12月发售的攻略本里，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我和总监大森君</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">聊了个痛快！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请用这本书</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把太阳、月亮</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">尽情攻略吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请大家用这本书</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把《宝可梦 太阳·月亮》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">彻底攻略个痛快吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

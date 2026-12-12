@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年蒙特雷湾水族馆
 translation_available: true
-translation_status: openai-machine-translated
-summary: 探访蒙特雷湾水族馆，近距离接触企鹅与海獭，见到沙丁鱼群、巨藻森林和神秘海洋生物，收获满满。
-description: 探访蒙特雷湾水族馆，近距离接触企鹅与海獭，见到沙丁鱼群、巨藻森林和神秘海洋生物，收获满满。
+translation_status: proofread
+summary: 增田顺一驱车探访曾作为《海底总动员2》舞台的蒙特雷湾水族馆，参观巨藻森林、两万条沙丁鱼群及特别后台区域，首次亲手触摸企鹅Rey与海獭，深受感动。
+description: 增田顺一驱车探访曾作为《海底总动员2》舞台的蒙特雷湾水族馆，参观巨藻森林、两万条沙丁鱼群及特别后台区域，首次亲手触摸企鹅Rey与海獭，深受感动。
 search: true
 source:
   title: 増田順一 公式ブログ · Monterey Bay Aquarium
@@ -35,14 +35,17 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 海底总动员2
   organizations:
   - Game Freak
   - LINE BLOG
+  - 蒙特雷湾水族馆
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7881457/001-bb0bacf6a4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7881457/001-bb0bacf6a4.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-摸摸企鹅Rey！</div>
+摸摸小企鹅Rey！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -51,7 +54,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">我们来到了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">蒙特雷湾水族馆！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这里紧邻大海！听说原本是一座罐头工厂，后来变成了水族馆！
+<div class="gf-lineblog-line gf-lineblog-line--center">这里紧邻大海！听说原本是一座罐头工厂，后来改建成了水族馆！
 
 
 <br>
@@ -71,7 +74,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7881457/003-c5b214f425.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7881457/003-c5b214f425.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
 
-沙丁鱼一边改变队形一边游动着！
+沙丁鱼群一边变换队形一边游动着！
 
 
 <br>
@@ -81,11 +84,11 @@ entities:
 <br>
 
 
-蒙特雷湾
-特殊的环境孕育出的
-巨藻森林
-想让大家看到
-这就是最初的起点，听说是这样！
+听说这座水族馆最初的缘起，
+就是想向大家展示
+蒙特雷湾独特环境中
+孕育出的
+巨藻森林！
 
 <br>
 
@@ -94,12 +97,12 @@ entities:
 <br>
 
 
-如今已经有各种各样的鱼了！
+如今这里已经生活着各种各样的鱼儿！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7881457/004-6f88aa26ff.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7881457/004-6f88aa26ff.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-沙丁鱼有两万条，还和其他鱼一起生活着！
+两万条沙丁鱼和其他鱼类共同生活在一起！
 
 
 <br>
@@ -111,23 +114,23 @@ entities:
 
 
 
-这里既是水族馆
+这里既是水族馆，
 
-也是研究所！
-
-
-<br>
-
+也是一座研究所！
 
 
 <br>
 
 
-听说他们会保护那些
+
+<br>
+
+
+听说他们会救助那些
 受伤或与父母失散的海獭，
 等它们恢复健康后
-再送回大海，
-还会进行各种各样的处理！
+再放归大海，
+还会开展各种各样的保护工作！
 
 <br>
 
@@ -139,7 +142,7 @@ entities:
 
 我还获准特别摸了一下正在接受伤情检查的海獭，
 
-软绵绵的！！手感像猫咪一样！
+毛茸茸、软绵绵的！！它的小爪子摸起来就像猫咪一样！
 
 <br>
 
@@ -148,8 +151,8 @@ entities:
 <br>
 
 
-我之前还因为《海底总动员2》里的
-海獭笑个不停……
+之前看《海底总动员2》里的
+海獭时还笑个不停……
 
 <br>
 
@@ -158,7 +161,7 @@ entities:
 <br>
 
 
-没想到现实中的海獭
+没想到真实的海獭
 也超级超级可爱！！
 
 <br>
@@ -172,14 +175,14 @@ entities:
 <br>
 
 
-然后是
+接下来是
 企鹅！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7881457/006-b726360855.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7881457/006-b726360855.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
 
-我叫着“Rey！Rey！”，它就会过来！
+只要喊着“Rey！Rey！”，它就会主动走过来！
 
 
 <br>
@@ -189,7 +192,7 @@ entities:
 <br>
 
 
-这是我人生第一次摸企鹅！
+这是我人生中第一次摸企鹅！
 
 <br>
 
@@ -199,13 +202,13 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7881457/007-3f1c05951f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7881457/007-3f1c05951f.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
 
-身体果然像鸟一样，不过手？摸起来是凉的哦！
+身体果然像鸟一样，不过“手”？摸起来凉凉的哦！
 
 <br>
 
-糟了
+天哪
 企鹅
-好可爱！
+太可爱了！
 
 <br>
 
@@ -219,9 +222,9 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7881457/008-7d865b62a0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7881457/008-7d865b62a0.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
 
-还有好多水母！
-后台有好多
-小水母！
+水母也有好多！
+后台区域里养着许许多多
+水母宝宝！
 
 <br>
 
@@ -234,7 +237,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7881457/009-9ed7db04b2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7881457/009-9ed7db04b2.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-有好多从没见过的
+还有好多从未见过的
 鱿鱼和章鱼！
 真是不可思议的空间！
 
@@ -246,7 +249,7 @@ entities:
 
 
 这次还获准参观了
-蒙特雷湾水族馆的特别区域
+特别区域的蒙特雷湾水族馆
 
 <br>
 
@@ -256,7 +259,7 @@ entities:
 
 
 无论待上几个小时
-都不会看腻的展览
+都看不腻的精彩展览
 
 <br>
 
@@ -265,8 +268,8 @@ entities:
 <br>
 
 
-被企鹅和海獭治愈了，
-也兴奋不已
+被企鹅和海獭深深治愈，
+整个人兴奋不已
 
 <br>
 
@@ -286,7 +289,7 @@ entities:
 
 
 哎呀——
-真是学到了很多
+真是学到了好多，
 也深受感动！
 真的太棒了！
 
@@ -297,9 +300,9 @@ entities:
 <br>
 
 
-大家去旧金山的时候
+大家去旧金山的时候，
 也一定要
-去这里看看哦！
+亲自来这里看看哦！
 
 <br>
 
@@ -308,7 +311,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br></div>
 

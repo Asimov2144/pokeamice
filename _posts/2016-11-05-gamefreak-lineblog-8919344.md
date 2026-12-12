@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016地暖体验
+title: 【日记】2016年爱猫Kiki的地暖体验
 date: '2016-11-05'
 permalink: /gamefreak-director/lineblog-8919344/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 8919344
-gf_entry_title: 【日记】2016地暖体验
+gf_entry_title: 【日记】2016年爱猫Kiki的地暖体验
 gf_original_title: ここは・・
 gf_archive: 2016-11
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016地暖体验
+gf_translation_title: 【日记】2016年爱猫Kiki的地暖体验
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在温暖舒适的地方，猫咪发现传闻中的地暖，感叹科学力量真厉害。
-description: 在温暖舒适的地方，猫咪发现传闻中的地暖，感叹科学力量真厉害。
+translation_status: proofread
+summary: 增田顺一晒出爱猫Kiki趴在地板上取暖的照片，配以猫咪口吻的趣味旁白，让Kiki发现“传说中的地暖”并借用宝可梦经典台词感叹“科学的力量真厉害喵”。
+description: 增田顺一晒出爱猫Kiki趴在地板上取暖的照片，配以猫咪口吻的趣味旁白，让Kiki发现“传说中的地暖”并借用宝可梦经典台词感叹“科学的力量真厉害喵”。
 search: true
 source:
   title: 増田順一 公式ブログ · ここは・・
@@ -41,14 +41,14 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">「感觉暖洋洋的喵……」</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“总觉得暖洋洋的喵……”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8919344/001-d24d26d4a0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8919344/001-d24d26d4a0.webp" alt="" loading="lazy" width="959" height="1278"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">「为什么  这里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会这么舒服喵……」</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“为什么这里</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会这么舒服喵……”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -58,8 +58,8 @@ entities:
 <br>
 
 
-「啊！这就是传闻中的
-地暖喵？！」
+“啊！这就是传说中的
+地暖喵？！”
 
 <br>
 
@@ -68,8 +68,8 @@ entities:
 <br>
 
 
-「科学的力量
-真厉害喵！」
+“科学的力量
+真厉害喵！”
 
 <br>
 

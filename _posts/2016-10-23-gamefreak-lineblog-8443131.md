@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦交响音乐会
+title: 【活动】2016年NHK游戏交响音乐会
 date: '2016-10-23'
 permalink: /gamefreak-director/lineblog-8443131/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 8443131
-gf_entry_title: 【活动】2016宝可梦交响音乐会
+gf_entry_title: 【活动】2016年NHK游戏交响音乐会
 gf_original_title: NHK
 gf_archive: 2016-10
 gf_categories:
 - 日記
 - Music
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦交响音乐会
+gf_translation_title: 【活动】2016年NHK游戏交响音乐会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一分享参加交响音乐会的感动，回顾初代曲目，并介绍电视播出时间。
-description: 增田顺一分享参加交响音乐会的感动，回顾初代曲目，并介绍电视播出时间。
+translation_status: proofread
+summary: 增田顺一与佐藤仁美、一之濑刚、足立美奈子及Asobism的松冈耕平一同前往NHK大厅，欣赏“NHK音乐节2016 交响游戏玩家”演出，分享聆听《宝可梦 红·绿》管弦乐改编曲目的震撼感受，畅谈对游戏音乐演奏会独特魅力的思考，并预告电视播出时间。
+description: 增田顺一与佐藤仁美、一之濑刚、足立美奈子及Asobism的松冈耕平一同前往NHK大厅，欣赏“NHK音乐节2016 交响游戏玩家”演出，分享聆听《宝可梦 红·绿》管弦乐改编曲目的震撼感受，畅谈对游戏音乐演奏会独特魅力的思考，并预告电视播出时间。
 search: true
 source:
   title: 増田順一 公式ブログ · NHK
@@ -37,40 +37,51 @@ source:
 entities:
   people:
   - 增田顺一
+  - 佐藤仁美
+  - 一之濑刚
+  - 足立美奈子
+  - 松冈耕平
+  works:
+  - 宝可梦 红·绿
   organizations:
   - Game Freak
   - LINE BLOG
+  - NHK
+  - JAGMO
+  - Asobism
+  events:
+  - NHK音乐节2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">NHK音乐节2016</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">交响游戏玩家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">～驱使我们前行的冒险旋律～</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">——驱使我们前行的冒险旋律——</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
-和这些成员一起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去参加了！</div>
+和这几位伙伴一起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">去现场欣赏了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8443131/001-f78a4acb2c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8443131/001-f78a4acb2c.webp" alt="" loading="lazy" width="959" height="1278"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从左到右是佐藤先生、一之濑、增田</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">足立先生、以及Asobism的松冈先生</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从左到右是佐藤女士、一之濑、增田、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">足立女士，以及Asobism的松冈先生</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">好久没来NHK大厅了！座无虚席！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8443131/002-86a5c13306.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8443131/002-86a5c13306.webp" alt="" loading="lazy" width="1600" height="992"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
-宝可梦的部分是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">红·绿的这些曲子
+宝可梦部分带来的是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《红·绿》的这些曲目
     <br>
 
 <br>
 开场曲</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">标题
+<div class="gf-lineblog-line gf-lineblog-line--center">标题曲
     <br>
 真新镇
     <br>
 通往常青的道路
     <br>
- 自行车手
+骑自行车
     <br>
 火箭队基地
     <br>
@@ -84,40 +95,40 @@ entities:
 <br>
 
 <br>
-游戏玩家的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">心情与情感</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我一直都是以提升它们为目标作曲的</div>
+为了调动起游戏玩家的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">心情与情感，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我一直都是这样作曲的，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">但这次
     <br>
-编曲实在太棒了
+编曲实在太出色了，
     <br>
-即使是自己的曲子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也还是被彻底震撼了！！
-    <br>
-
-<br>
-
-<br>
-原曲的四个音符</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不仅被编成了管弦乐
-    <br>
-还美丽地进化了！
+哪怕是自己写的曲子，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也还是被彻底震撼到了！！
     <br>
 
 <br>
 
 <br>
-哎呀～
+原曲的4个声道</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不仅被改编成了管弦乐，
     <br>
-真的太棒了！
+还优美地进化了！
     <br>
 
 <br>
 
 <br>
-JAGMO的各位一直以来
+哎呀——
     <br>
-谢谢你们！
+真的太精彩了！
+    <br>
+
+<br>
+
+<br>
+JAGMO的各位，
+    <br>
+一直以来非常感谢！
     <br>
 
 <br>
@@ -135,21 +146,21 @@ JAGMO的各位一直以来
     <br>
 
 <br>
-电影里一小时后响起的音乐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是固定的……
+电影在一小时后响起的音乐</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是完全一样的……
     <br>
 
 <br>
-但游戏会因为玩家不同
+可游戏会因玩家而异，
     <br>
-游玩时间也各不相同</div>
+游玩时长各不相同，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">所以一小时后大概</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家都在不同的地方（笑）
     <br>
 
 <br>
-大家并没有在同一时间游玩同一个地方</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">的内容
+大家并不是在同一时间</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">游玩同一个地方
     <br>
 
 <br>
@@ -165,16 +176,16 @@ JAGMO的各位一直以来
 <br>
 
 <br>
-在演奏会上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家一边想象着同一个场景
+在演奏会上，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家虽然想象着同一个场景，
     <br>
-却拥有不同的回忆
+各自的回忆却不尽相同，
     <br>
-即便如此
+即便如此，
     <br>
-大家还是融为一体
+所有人依然融为一体，
     <br>
-我觉得这是一个非常不可思议的空间
+我觉得这真是一个非常不可思议的空间
     <br>
 
 <br>
@@ -184,15 +195,15 @@ JAGMO的各位一直以来
 <br>
 
 <br>
-这次的音乐会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">据说预定于11月6日（星期日）晚上10点50分</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在BS高级频道播出</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家一定要</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去看看那个不可思议的空间</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">哦！</div>
+这次的这场音乐会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">据说预定于11月6日（周日）晚间10点50分起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在BS Premium播出，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请大家一定要</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">欣赏一下那个</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不可思议的空间哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <br>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！
     <br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

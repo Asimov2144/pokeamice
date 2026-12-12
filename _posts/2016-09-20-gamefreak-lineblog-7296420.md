@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦游戏音乐会
+title: 【活动】2016年游戏音乐会
 date: '2016-09-20'
 permalink: /gamefreak-director/lineblog-7296420/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 7296420
-gf_entry_title: 【活动】2016宝可梦游戏音乐会
+gf_entry_title: 【活动】2016年游戏音乐会
 gf_original_title: ゲーム音楽会！
 gf_archive: 2016-09
 gf_categories:
 - 日記
 - Music
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦游戏音乐会
+gf_translation_title: 【活动】2016年游戏音乐会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 2016年，增田顺一参加宝可梦游戏音乐会，聆听初代红绿全曲演奏，感受编曲与现场演出的震撼。
-description: 2016年，增田顺一参加宝可梦游戏音乐会，聆听初代红绿全曲演奏，感受编曲与现场演出的震撼。
+translation_status: proofread
+summary: 2016年9月，增田顺一与一之濑刚一同欣赏Brass Exceed Tokyo的游戏音乐会，聆听《宝可梦 红·绿》全曲编曲及返场曲代欧奇希斯的现场演出，盛赞编曲与演奏水准。
+description: 2016年9月，增田顺一与一之濑刚一同欣赏Brass Exceed Tokyo的游戏音乐会，聆听《宝可梦 红·绿》全曲编曲及返场曲代欧奇希斯的现场演出，盛赞编曲与演奏水准。
 search: true
 source:
   title: 増田順一 公式ブログ · ゲーム音楽会！
@@ -37,28 +37,32 @@ source:
 entities:
   people:
   - 增田顺一
+  - 一之濑刚
+  - 渡边将也
   works:
   - 宝可梦 红·绿
   organizations:
   - Game Freak
   - LINE BLOG
+  - Brass Exceed Tokyo
+  - NHK交响乐团
 ---
 <br>
-<div class="gf-lineblog-line gf-lineblog-line--center">东京铜管乐团</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">与</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一同享受游戏音乐会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">与Brass Exceed Tokyo</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一同享受的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">游戏音乐会</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我去参加啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我去听啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7296420/001-b3291ccaf4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7296420/001-b3291ccaf4.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-陪在刚（一之濑刚君）身边的增田（笑）
+依偎在小刚（一之濑刚君）身边的增田（笑）
 
 <br>
 
 
-音乐真好啊！
+音乐真美好啊！
 
 <br>
 
@@ -67,7 +71,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7296420/002-893e52585f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7296420/002-893e52585f.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-开演前那种不可思议的紧张感也很喜欢（笑）
+开演前那种奇妙的紧张感我也很喜欢（笑）
 
 <br>
 
@@ -75,9 +79,9 @@ entities:
 <br>
 
 
-宝可梦的曲子中，
+宝可梦的曲子当中，
 
-不知道会演奏哪一首呢？
+究竟会演奏哪一首呢？
 <br>
 
 
@@ -96,7 +100,7 @@ entities:
 <br>
 
 
-虽然很在意……
+虽然很好奇……
 
 <br>
 
@@ -117,7 +121,7 @@ entities:
 
 <br>
 
-初代红绿的全部曲目！！！
+《红·绿》的全部曲目！！！
 
 <br>
 
@@ -135,7 +139,7 @@ entities:
 <br>
 
 
-编曲的渡边将也先生也太厉害了！
+负责编曲的渡边将也先生太厉害了！
 
 <br>
 
@@ -148,11 +152,12 @@ entities:
 <br>
 
 
-然后实际听下来，
-忠实再现原版声音的同时，
-也加入了新的声音，
-还把游戏进程和音效都编了进去，
-成就了精彩的编曲！
+而且实际听下来，
+在忠实再现原版音色的同时，
+又融入了新的声音，
+甚至连游戏进程和音效
+也都编了进去，
+成就了无比精彩的编曲！
 
 <br>
 
@@ -165,7 +170,7 @@ entities:
 <br>
 
 
-指挥家、前日本广播协会交响乐团的津坚先生，
+指挥家——前NHK交响乐团的津坚先生，
 以及各位演奏家，
 真的都太棒了！
 
@@ -181,7 +186,7 @@ entities:
 
 
 大家如果有机会，
-也一定要听听！！
+也一定要去听听！！
 
 <br>
 
@@ -195,7 +200,7 @@ entities:
 
 
 音乐就这样不断传播开来！
-这是段幸福的时光！
+真是幸福的时光！
 
 <br>
 
@@ -208,10 +213,10 @@ entities:
 <br>
 
 
-东京铜管乐团的各位，
-编曲的渡边先生，
+Brass Exceed Tokyo的各位，
+负责编曲的渡边先生，
 2083的斋藤先生，
-真的非常感谢！
+真的非常感谢你们！
 
 <br>
 
@@ -220,11 +225,11 @@ entities:
 <br>
 
 
-返场演奏的代欧奇希斯也让人浑身发麻，
+返场演奏的代欧奇希斯也
                     <br>
 
 
-太棒了！
+听得太震撼了！太棒了！
 
 <br>
 
@@ -237,7 +242,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年东京Ingress活动
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录东京大型活动现场，与川岛先生及众多玩家相聚，感受Ingress社群对定位游戏的热爱与惊人热情。
-description: 记录东京大型活动现场，与川岛先生及众多玩家相聚，感受Ingress社群对定位游戏的热爱与惊人热情。
+translation_status: proofread
+summary: 增田顺一回顾7月在东京台场举办的近万人Ingress线下活动“Aegis Nova Tokyo”，与Niantic的川岛先生及CEO约翰·汉克相聚，庆贺自己所属的Enlightened阵营获胜，并称《Ingress》堪称《Pokémon GO》的父母。
+description: 增田顺一回顾7月在东京台场举办的近万人Ingress线下活动“Aegis Nova Tokyo”，与Niantic的川岛先生及CEO约翰·汉克相聚，庆贺自己所属的Enlightened阵营获胜，并称《Ingress》堪称《Pokémon GO》的父母。
 search: true
 source:
   title: 増田順一 公式ブログ · Ingressイベント
@@ -35,18 +35,25 @@ source:
 entities:
   people:
   - 增田顺一
+  - 约翰·汉克
+  works:
+  - Ingress
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - Niantic
+  events:
+  - Aegis Nova Tokyo
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">7月在日本举办的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Ingress活动</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《Ingress》活动</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Aegis Nova Tokyo</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5309273/001-9b78954137.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5309273/001-9b78954137.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-Niantic的川岛先生！
+和Niantic的川岛先生合影！
 
 <br>
 
@@ -56,8 +63,8 @@ Niantic的川岛先生！
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5309273/002-16f83d7240.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5309273/002-16f83d7240.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 川岛先生亲自设计的
-精密逼真的超酷地图T恤，
-还请他签了名！
+印有精密实景地图的超帅T恤，
+还请他在上面签了名！
 
 <br>
 
@@ -68,7 +75,7 @@ Niantic的川岛先生！
 
 还有Ingress巴士哦！
 
-                好帅！
+真帅气！
 
 <br>
 
@@ -81,16 +88,16 @@ Niantic的川岛先生！
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5309273/004-2ed269334b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5309273/004-2ed269334b.webp" alt="" loading="lazy" width="1136" height="850"></a></figure>
 
 近1万人聚集到台场的
-这场活动
+这场盛会
 
 <br>
 
 
 <br>
 
-Ingress的热爱，
-以及热爱定位游戏的大家的
-热情真是非同寻常！
+大家对《Ingress》的爱，
+以及热爱位置信息游戏的各位，
+那股热情真是非同寻常！
 
 <br>
 
@@ -122,7 +129,7 @@ Enlightened 12级！
 
 
 
-同队获胜真让人开心！
+自己所属阵营获胜真是太开心了！
 
 
 <br>
@@ -136,13 +143,13 @@ Enlightened 12级！
 <br>
 
 
-增田也
+增田我也
 玩了两年多的
-Ingress，
-经常有人说它是
-宝可梦 GO的兄弟，
+《Ingress》，
+虽说经常被称为
+《Pokémon GO》的兄弟，
 但与其说是哥哥，不如说是
-父母的存在！
+父母般的存在！
 
 <br>
 
@@ -151,9 +158,9 @@ Ingress，
 <br>
 
 
-为什么呢，
-因为如果没有Ingress，
-宝可梦 GO就不会
+因为
+如果没有《Ingress》，
+《Pokémon GO》就绝不会
 诞生！
 
 <br>
@@ -168,18 +175,18 @@ Ingress，
 <br>
 
 
-策略性很高的酷炫定位游戏
+策略性极高的酷炫位置信息游戏
 
-Ingress
+《Ingress》
 
-推荐给大家！
-
-<br>
-
+强烈推荐给大家！
 
 <br>
 
-下回再见！</div>
+
+<br>
+
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 
