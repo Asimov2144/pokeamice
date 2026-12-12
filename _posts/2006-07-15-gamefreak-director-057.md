@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 57
-gf_entry_title: 【发售消息】2006年宝可梦钻石珍珠
+gf_entry_title: 【发售消息】《宝可梦 钻石·珍珠》发售日公布
 gf_archive: 2006-07
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田顺一宣布《宝可梦 钻石·珍珠》将于2006年9月28日发售，并邀请玩家尽情体验游戏与电影相关内容。
-gf_translation_title: 【发售消息】2006年宝可梦钻石珍珠
-gf_translation_summary: 增田顺一宣布《宝可梦 钻石·珍珠》将于2006年9月28日发售，并邀请玩家尽情体验游戏与电影相关内容。
+summary: 增田顺一宣布《宝可梦 钻石·珍珠》将于2006年9月28日发售，邀请玩家在欣赏同期上映电影的同时期待新作，并推荐了电影官方博客。
+gf_translation_title: 【发售消息】《宝可梦 钻石·珍珠》发售日公布
+gf_translation_summary: 增田顺一宣布《宝可梦 钻石·珍珠》将于2006年9月28日发售，邀请玩家在欣赏同期上映电影的同时期待新作，并推荐了电影官方博客。
 search: true
 source:
   title: 増田部長のめざめるパワー 第57回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2006/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-057
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -48,49 +48,49 @@ entities:
 
 ## 中文译文
 
-你好。
+大家好。
 
-我是渐渐清醒过来的增田。
+我是渐渐苏醒过来的增田。
 
 让大家久等了！
 
 终于，
 
-宝可梦 钻石·珍珠的发售日公布了！
+《宝可梦 钻石·珍珠》的发售日公布了！
 
-是2006年9月28日（星期四）！
+就在2006年9月28日（星期四）！
 
-一边欣赏今天上映的电影……
+一边看着今天起上映的电影……
 
 一边满怀期待……
 
 一边尽情享受暑假……
 
-还请大家再稍微等一等哦。
+还请大家再稍等一小段时间哦。
 
-我想，这会是一款可以让大家慢慢享受的游戏，
+我觉得这已经是一款值得大家细细品味、尽情游玩的游戏，
 
-所以，当然要预约！！！！！
+预约自然少不了！！！！！
 
 发售的时候，也请一定要买哦！
 
-然后，请一直玩到最后，仔仔细细地把每个细节都体验一遍！
+然后，请一直玩到最后，把每一处细节都细细玩透！
 
-对我们制作人员来说，这就是最开心不过的事了。真的。
+对我们创作者来说，这才是比什么都开心的事啊。真是这样。
 
 那么，各位！
 
-今后也请多多支持 DP！
+DP 就请大家多多关照了！
 
-这个也请看看。
+这边也请一并看看。
 
-电影《大家的咕妞妞日记》
+电影博客《大家的咕妞妞日记》
 
 [http://blog.pokemon-movie.jp/](http://blog.pokemon-movie.jp/)
 
 [http://blog.pokemon-movie.jp/archives/2006/07/post_80.html](https://web.archive.org/web/20061011022203/http://blog.pokemon-movie.jp/archives/2006/07/post_80.html)
 
-那么，再见！
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

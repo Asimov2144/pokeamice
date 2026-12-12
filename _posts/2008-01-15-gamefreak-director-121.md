@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 121
-gf_entry_title: 【开发日记】2008年宝可梦天气同步
+gf_entry_title: 【开发日记】庆生后续与1月12日特别雪景
 gf_archive: 2008-01
 gf_categories:
 - 日記
-summary: 增田分享生日蛋糕照片，并聊到《宝可梦 钻石／珍珠》中全球同步的天气变化，以及宝可梦和蛋的特别情况。
-gf_translation_title: 【开发日记】2008年宝可梦天气同步
-gf_translation_summary: 增田分享生日蛋糕照片，并聊到《宝可梦 钻石／珍珠》中全球同步的天气变化，以及宝可梦和蛋的特别情况。
+summary: 增田顺一补发两张庆生花絮照，顺带聊起网络信息时效性，并揭晓《宝可梦 钻石·珍珠》1月12日全球同步的特别雪景与宝可梦、蛋的微妙变化。
+gf_translation_title: 【开发日记】庆生后续与1月12日特别雪景
+gf_translation_summary: 增田顺一补发两张庆生花絮照，顺带聊起网络信息时效性，并揭晓《宝可梦 钻石·珍珠》1月12日全球同步的特别雪景与宝可梦、蛋的微妙变化。
 search: true
 source:
   title: 増田部長のめざめるパワー 第121回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-121
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -47,7 +47,7 @@ entities:
 
 ## 中文译文
 
-因为生日时拍的照片里只有蛋糕……所以补充一张。
+因为生日时的照片里只有蛋糕……所以再附赠两张花絮照。
 
 蜡烛点亮了。
 
@@ -55,37 +55,37 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/121/multi/123a.jpg" alt="" loading="lazy">
 
-和工作人员一起大快朵颐蛋糕的增田。
+正和工作人员一起大口吃蛋糕的增田。
 
 <img src="/assets/images/gamefreak-director/archive/121/multi/123b.jpg" alt="" loading="lazy">
 
-给过去的信息附加新信息——这样的尝试！！（开玩笑的啦）
+给过去的信息补充新信息——这就是本次的新尝试！！（开玩笑的啦）
 
-不过——
+可是啊……
 
 信息果然还是越快越让人开心呢……
 
-为什么呢？
+这是为什么呢？
 
 是因为没有真实感吗？
 
 是因为没有现场感吗？
 
-如果是报纸的话，即使是旧信息也能原谅，
+如果是报纸，哪怕是旧信息也能接受，
 
-但换成 Web 就感觉无法接受……这也真不可思议。
+可换成网络（Web）就觉得难以接受……这也真是不可思议。
 
-啊，对了对了，大家 12 号有玩《宝可梦 钻石／珍珠》吗？
+啊，对了对了，大家12号有玩《宝可梦 钻石·珍珠》吗？
 
-雪的感觉不一样了吧？
+下雪的感觉和平时不一样了吧？
 
-切锋市也变得很漂亮。
+切锋市也变得格外漂亮。
 
-也就是说，全世界的 1 月 12 日，天气在全世界都是一样的呢。（这就是我想做的！）
+也就是说，在全世界的1月12日这一天，全球各地都是同样的天气呢。（我就是想实现这个！）
 
-啊，还有，宝可梦好像也比平时多了一点，蛋应该也稍微活跃了一些。
+啊，还有，宝可梦好像也比平时稍微多了一点，蛋应该也稍微活跃了一点点。
 
-下回再见呀！
+下回再见啦！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

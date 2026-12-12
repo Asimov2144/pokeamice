@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】洛杉矶出差与开发现场
 gf_archive: 2008-07
 gf_categories:
 - 日記
-summary: 增田在纽约工作后抵达洛杉矶，分享任天堂发布会、E3行程，以及节目中介绍 GAME FREAK 开发现场的消息。
+summary: 增田顺一在纽约忙完工作后抵达洛杉矶，分享任天堂发布会与E3行程，并预告将在电视节目中介绍GAME FREAK的开发现场。
 gf_translation_title: 【开发日记】洛杉矶出差与开发现场
-gf_translation_summary: 增田在纽约工作后抵达洛杉矶，分享任天堂发布会、E3行程，以及节目中介绍 GAME FREAK 开发现场的消息。
+gf_translation_summary: 增田顺一在纽约忙完工作后抵达洛杉矶，分享任天堂发布会与E3行程，并预告将在电视节目中介绍GAME FREAK的开发现场。
 search: true
 source:
   title: 増田部長のめざめるパワー 第130回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-130
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -55,29 +55,30 @@ entities:
 
 今天早上听了任天堂的发布会，
 
-正期待着 Wii Music 的表现。
+现在正满心期待着《Wii Music》呢。
 
-明天打算去 E3。
+明天计划去E3。
 
 好期待！
 
-哎呀——不过，洛杉矶的阳光还真是强烈啊。感觉要被烤焦了……
+哎呀，不过洛杉矶的日照真是强烈啊，感觉都要被晒焦了……
 
-<img src="/assets/images/gamefreak-director/archive/130/ja/130b.jpg" alt="" loading="lazy">　<img src="/assets/images/gamefreak-director/archive/130/ja/130c.jpg" alt="" loading="lazy">　<img src="/assets/images/gamefreak-director/archive/130/ja/130d.jpg" alt="" loading="lazy">
+<img src="/assets/images/gamefreak-director/archive/130/ja/130b.jpg" alt="" loading="lazy"> <img src="/assets/images/gamefreak-director/archive/130/ja/130c.jpg" alt="" loading="lazy"> <img src="/assets/images/gamefreak-director/archive/130/ja/130d.jpg" alt="" loading="lazy">
 
 那么！！
 
-话题完全换一个……
+换个完全不同的话题……
 
-7月20日（星期日）的《宝可梦☆星期天》节目里，我会出场！
+我会出演7月20日（周日）播出的《宝可梦☆星期天》节目！
 
-还会介绍 GAME FREAK 的公司内部。
+节目中还会介绍GAME FREAK的公司内部。
 
 我们就是在这样的地方开发宝可梦的哦！
 
-虽然时间很早，但请大家一定一定要收看哦！！
+虽然是在一大早播出，但请大家一定一定要收看哦！！
 
 下回再见咯！
+
 <img src="/assets/images/gamefreak-director/archive/130/ja/130e.jpg" alt="" loading="lazy">
 
 

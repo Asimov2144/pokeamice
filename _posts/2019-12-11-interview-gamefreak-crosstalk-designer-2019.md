@@ -37,7 +37,7 @@ entities:
   works:
   - 宝可梦 黑2·白2
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: crosstalk-designer
   version: '2019-12-11'

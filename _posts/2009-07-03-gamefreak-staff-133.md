@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年第一次看音乐剧
+title: 【工作日志】人生第一次看音乐剧
 date: '2009-07-03'
 permalink: /gamefreak-staff/entry-133/
 categories:
@@ -33,12 +33,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】2009年第一次看音乐剧
+gf_entry_title: 【工作日志】人生第一次看音乐剧
 gf_original_title: 初ミュージカル
-gf_translation_title: 【工作日志】2009年第一次看音乐剧
+gf_translation_title: 【工作日志】人生第一次看音乐剧
 translation_available: true
-summary: Web开发员工分享人生首次观看音乐剧的兴奋，也谈到与各有所长的同事交流如何带来新的视野。
-translation_status: openai-machine-translated
+summary: 网站开发担当蟹子分享在同事带领下人生首次观看现场音乐剧的兴奋体验，畅谈 GAME FREAK 各领域兴趣达人彼此碰撞带来的全新视野与创作火花，并自曝正在收集某家店的筷子袋。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 初ミュージカル
@@ -46,61 +46,63 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=133
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-好久不见，我是负责 Web 开发的カニ子（蟹子）。<br>
+好久不见，我是负责网站开发的カニ子（蟹子）。<br>
 
-前几天，我人生第一次去看了音乐剧！
+前些天，我人生头一回跑去看了场音乐剧！
 
-我以前就对音乐剧很感兴趣，<br>
+我其实早就对音乐剧很感兴趣，<br>
 
-但一直不知道什么剧目适合初学者，<br>
+但一直拿不准哪类剧目适合入门新手，<br>
 
-所以始终犹豫着要不要去看。<br>
+所以迟迟下不了决心去看。<br>
 
-就在这时，我得知公司里有一位非常喜欢音乐剧的同事，<br>
+恰巧得知公司里有位超级热爱音乐剧的同事，<br>
 
-于是想着那就拜托她带我去吧，这才有了这次初次观剧的经历。<br>
+心想“那正好！”，便请对方带着我，促成了这次音乐剧初体验。<br>
 
-现场音乐剧让我从头到尾都兴奋不已，实在太棒了。
+现场演出的音乐剧让我全程热血沸腾，真是太棒了。
 
-不只是音乐剧，GAME FREAK 里还有很多人会说：<br>
+不光是音乐剧，GAME FREAK 里还有许多会拍胸脯说<br>
 
-“这个领域的事就交给我吧！”<br>
+“聊这个领域的事就包在我身上！”的同事，<br>
 
-所以每当我想体验一些新事物时，都能从他们那里得到参考。<br>
+每当想尝试点新鲜事物时，都能从他们那里收获不少参考。<br>
 
-比如有人可以负责老少女漫画方面的事，有人则是相机方面的专家。
+比如“聊经典老少女漫画就交给我”，或是“问相机方面的事找这位准没错”。
 
-如果只靠自己的话，往往会局限在自己喜欢的事物范围内，<br>
+如果只靠自己，往往只会局限于本来就喜欢的那点小圈子，<br>
 
-很难拥有新的视野，<br>
+很难开拓出新的视野；<br>
 
-但通过和 GAME FREAK 里各种兴趣方面的高手们<br>
+但和 GAME FREAK 里各路深耕不同爱好的达人们<br>
 
-交流，也能获得许多新的价值观。
+交流切磋，总能收获许多全新的价值观。
 
-即使在日常生活中，我们也会受到他人的影响，<br>
+虽说在日常生活中，我们本来就会受到他人的影响，<br>
 
-不过我总觉得 GAME FREAK 里有很多特别极端的人。<br>
+但我总觉得 GAME FREAK 里格外多那种钻研到极致的人。<br>
 
-在工作中制作东西的时候，<br>
+在工作中进行创作时，我也时常会有这样的感触：<br>
 
-有时我也会觉得，正是因为和那些拥有各种领域极端价值观的人们相互碰撞，<br>
+正是因为和这些在各自领域有着极致执着与独特价值观的伙伴相互碰撞，<br>
 
-才做出了有趣的东西。
+才得以一点点孕育出有趣的作品啊。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/133/kaniko090703-0cc91bab.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/133/kaniko090703-0cc91bab.jpg" alt="箸袋の束" loading="lazy"></a></figure>
 
 顺便一提，我是筷子袋专家。<br>
 
-其实也就是请大家把某家店的筷子袋送给我，然后收集起来而已。<br>
+其实也只是请大家把某家店的筷子袋留给我、攒起来罢了。<br>
 
-至于收集的理由，等到目标实现的那一天，我再写出来。
+至于收集的理由，就等目标达成的那一天再写给大家看吧。
 
 <br>
 </div>

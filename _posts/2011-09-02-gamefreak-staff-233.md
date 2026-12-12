@@ -35,8 +35,8 @@ gf_entry_title: 【工作日志】2011年首次挑战交响乐演出
 gf_original_title: 初！
 gf_translation_title: 【工作日志】2011年首次挑战交响乐演出
 translation_available: true
-summary: 参加PRESS START 2011，见证宝可梦乐曲首次演奏，也分享声音设计师影制作管弦乐乐谱的挑战。
-translation_status: openai-machine-translated
+summary: Jidanu 记录首次亲临游戏音乐交响音乐会“PRESS START 2011”的观演体验，见证《宝可梦》系列乐曲首次登台演奏，并赞叹声音设计师影（景山将太）利用工作之余耗时半年独立完成《宝可梦 特别组曲》管弦乐总谱的挑战精神。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 初！
@@ -45,8 +45,10 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "KAGE"
+    - "Jidanu"
+    - "景山将太"
   works:
+    - "宝可梦"
     - "宝可梦 特别组曲"
   organizations:
     - "Game Freak"
@@ -56,71 +58,71 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-大家好，我是じだぬ。
+大家好，我是 Jidanu。
 
-虽然已经过去相当一段时间了……<br>
+虽然已经过去好一阵子了……<br>
 
-前几天，我去参加了“PRESS START 2011”！
+前些日子，我去听了“PRESS START 2011”！
 
-可能有很多人已经知道了，PRESS START是<br>
+或许大家之中已经有不少人知晓，PRESS START 是一场<br>
 
-不论硬件、厂商，还是作品的新旧，<br>
+跨越主机平台、厂商与作品新旧，<br>
 
-将日本游戏音乐汇集在一起的管弦乐音乐会。<br>
+汇聚日本游戏音乐的交响音乐会。<br>
 
-今年已经是这项活动举办的第6年了。
+今年已经是这项活动举办的第6个年头了。
 
-这一次，宝可梦的乐曲终于第一次
-<br>
-在PRESS START上演奏了。
+这一次，《宝可梦》系列的乐曲首次<br>
 
-演奏的全都是名作游戏中的名曲。<br>
+登上了 PRESS START 的演奏舞台。
 
-GAME FREAK的作品能够参与其中，真的是一件无比光荣的事。
+曲目单上全都是名作游戏的经典名曲。<br>
 
-然后，到了当天。
+GAME FREAK 的作品能够跻身其中，实在令人倍感光荣。
+
+终于迎来了演出当天。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/233/jidanu01-46a11215.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/233/jidanu01-46a11215.jpg" alt="会场的样子" loading="lazy"></a></figure>
 
-震撼的现场演奏自不必说，创作者们干脆利落的谈话、<br>
+扣人心弦的现场演奏自不必说，还有各位创作者妙语连珠的对谈、<br>
 
-惊喜演出，以及加入了合唱和电吉他的曲目也都让人印象深刻。
+出人意料的惊喜编排，以及融入合唱与电吉他的曲目。
 
-其实，这是我人生中第一次欣赏管弦乐，<br>
+说起来，这其实是我人生中第一次欣赏交响乐演出，<br>
 
-但真的非常开心。
+真的让我陶醉其中、开心不已。
 
-然后……说到第一次！
+还有……说到“第一次”！
 
-这次的PRESS START上，有个人进行了人生中的第一次挑战。<br>
+在这次的 PRESS START 中，有个人完成了他人生中的一次全新挑战。<br>
 
-他就是声音设计师[KAGE（影）](https://web.archive.org/web/20101019053809/http://www.gamefreak.co.jp/blog/staff/index.php?tag=kage)。
+他就是声音设计师 [KAGE（影）](https://web.archive.org/web/20101019053809/http://www.gamefreak.co.jp/blog/staff/index.php?tag=kage)。
 
-这次演奏的“宝可梦特别组曲”，<br>
+本次演奏的《宝可梦 特别组曲》，<br>
 
-全部乐谱都是KAGE制作的。
+全曲的乐谱都是由 KAGE 亲手编制的。
 
-听说，制作管弦乐乐谱，即使对这一行的专业人士来说，<br>
+听说编写管弦乐总谱，即便是专精此道的专业人士，<br>
 
-也是一项非常艰巨的工作。
+也是一项极为繁重的工作。
 
-是他自己主动说“我想做！”，花了半年时间，在本职工作之余不断学习，<br>
+他主动请缨说“我想做！”，利用本职工作之余的时间埋头钻研了整整半年，<br>
 
-完成了乐谱，实现了参加梦寐以求的PRESS START这一愿望。对于KAGE的这份干劲，<br>
+最终完成了乐谱，实现了登上梦寐以求的 PRESS START 舞台的心愿。对于 KAGE 的这份志气与热忱，<br>
 
-作为一名同事，我实在是由衷佩服。
+作为一名同事，我实在由衷钦佩。
 
-我自己也想不断挑战第一次接手的工作，让自己不断成长。<br>
+我自己也想不断向从未接触过的新工作发起挑战，在历练中成长。<br>
 
-最近我总是这样想着。
+最近我时常这样鞭策自己。
 
-好了，说到“PRESS START 2011”，<br>
+话说回来，“PRESS START 2011”还将于<br>
 
-9月19日（周一，节假日）将在名古屋举办演出。<br>
+9月19日（周一，法定节假日）举办名古屋场演出。<br>
 
 [http://www.famitsu.com/famiweb/pressstart/outline.html](https://web.archive.org/web/20110902083322/http://www.famitsu.com/famiweb/pressstart/outline.html)
 
-感兴趣的朋友一定要去看看哦！
+感兴趣的朋友千万不要错过，一定要去现场感受一下哦！
 
 <br>
 </div>

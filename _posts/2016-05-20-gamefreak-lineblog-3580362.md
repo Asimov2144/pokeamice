@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年飞机上的无线网络
+title: 【日记】2016年机内Wi-Fi初体验
 date: '2016-05-20'
 permalink: /gamefreak-director/lineblog-3580362/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3580362
-gf_entry_title: 【日记】2016年飞机上的无线网络
+gf_entry_title: 【日记】2016年机内Wi-Fi初体验
 gf_original_title: かがくの ちからって すげー！
 gf_archive: 2016-05
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016年飞机上的无线网络
+gf_translation_title: 【日记】2016年机内Wi-Fi初体验
 translation_available: true
-translation_status: openai-machine-translated
-summary: 首次连接飞机上的无线网络，搜索、邮件、写博客、发推特都能进行，旅途突然变得舒适起来。
-description: 首次连接飞机上的无线网络，搜索、邮件、写博客、发推特都能进行，旅途突然变得舒适起来。
+translation_status: proofread
+summary: 增田顺一在飞回日本的波音777-300航班上首次连接机内Wi-Fi，搜索、收发邮件、写博客与刷推特一应俱全，不禁引用经典台词感叹“科学的力量真厉害！”。
+description: 增田顺一在飞回日本的波音777-300航班上首次连接机内Wi-Fi，搜索、收发邮件、写博客与刷推特一应俱全，不禁引用经典台词感叹“科学的力量真厉害！”。
 search: true
 source:
   title: 増田順一 公式ブログ · かがくの ちからって すげー！
@@ -41,40 +41,40 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">现在</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">如今</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">听说就连在飞机里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也能连接网络了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也能连上通信网络呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3580362/001-f68c8db286.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3580362/001-f68c8db286.webp" alt="" loading="lazy" width="636" height="850"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">B777-300机舱内</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">第一次！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">首次！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">连接机内Wi-Fi！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3580362/002-9cfc21c0f3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3580362/002-9cfc21c0f3.webp" alt="" loading="lazy" width="503" height="756"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">连接上之后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">搜索和邮件自不必说</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">连上之后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">搜索和收发邮件自不必说</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还能写博客</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还能发推特</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还能刷推特</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一下子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">机舱里变得舒适起来了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">机舱变得好舒适（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">马上就要越过国际日期变更线了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">再过大约4小时就到日本了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">马上就要越过国际日期变更线</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">再过大约4小时就到日本啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不过</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">话说回来</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">科学的力量真厉害！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

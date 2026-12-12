@@ -19,9 +19,9 @@ gf_archive: 2007-08
 gf_categories:
 - お知らせ
 - ポケモン
-summary: GAME FREAK以可达鸭交换北美的小火马，增田顺一还亲自用英语录制访谈视频，分享这次面向宝可梦粉丝的特别活动。
+summary: GAME FREAK 三名成员以可达鸭与北美玩家交换小火马，增田顺一还亲自用英语录制访谈视频，分享这次面向北美宝可梦粉丝的特别活动。
 gf_translation_title: 【活动】2007年北美宝可梦交换
-gf_translation_summary: GAME FREAK以可达鸭交换北美的小火马，增田顺一还亲自用英语录制访谈视频，分享这次面向宝可梦粉丝的特别活动。
+gf_translation_summary: GAME FREAK 三名成员以可达鸭与北美玩家交换小火马，增田顺一还亲自用英语录制访谈视频，分享这次面向北美宝可梦粉丝的特别活动。
 search: true
 source:
   title: 増田部長のめざめるパワー 第97回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-097
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -46,31 +46,31 @@ entities:
 
 ## 中文译文
 
-北美面向宝可梦粉丝的交换活动开始了！
+面向北美宝可梦粉丝的交换活动开始了！
 
-这是用 GAME FREAK 三个人的可达鸭（Psyduck）
+这是用 GAME FREAK 三名成员的可达鸭（Psyduck），
 
-和北美人们的小火马（Ponyta）进行交换的活动。
+与北美玩家的小火马（Ponyta）进行交换的活动。
 
 在“View Interview Video”中，
 
-我不好意思地用英语说了起来。（视线啊……）
+虽然有些不好意思，但我亲自用英语讲了一段。（就是视线实在有点……）
 
-一开始原本打算用日语说，再配上字幕，
+原本一开始是打算让我用日语说、再配上字幕的，
 
-但那边的孩子们很少会读字幕，
+但那边的孩子们很少看字幕，
 
-而且我也不希望字幕反而让他们觉得难懂，
+而且我也不希望加上字幕反而让他们觉得晦涩难懂，
 
-所以想着，如果连热情和真实感也能一起传达给孩子们就好了……
+同时还想着，要是能把热情和真实感一并传达给孩子们就好了……
 
-于是临时决定，全部用英语！来讲。
+于是临时决定，全程用英语来讲！
 
-我可是相当认真地练习了哦……
+我可是下功夫练了好久呢……
 
-因为请老师耐心地教了我很多遍，
+因为老师耐心地教了我一遍又一遍，
 
-现在的英语似乎已经达到了“孩子们应该也能听懂”的程度。
+总算达到了“孩子们应该也能听懂吧”的英语水平。
 
 太好了太好了……
 

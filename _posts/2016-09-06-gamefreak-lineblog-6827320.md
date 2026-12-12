@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年世田谷公园寻化石盔
 translation_available: true
-translation_status: openai-machine-translated
-summary: 为了捕捉化石盔，增田顺一首次前往世田谷公园，还邂逅了D51与飞天螳螂，留下满满收获。
-description: 为了捕捉化石盔，增田顺一首次前往世田谷公园，还邂逅了D51与飞天螳螂，留下满满收获。
+translation_status: proofread
+summary: 增田顺一为了在《Pokémon GO》中捕捉化石盔，首次在34度高温下前往距离Game Freak步行约20分钟的世田谷公园，意外邂逅喜爱的D51蒸汽机车并放置诱饵模块，还首次抓到飞天螳螂、收获3只化石盔，归途中又偶遇两只卡蒂狗。
+description: 增田顺一为了在《Pokémon GO》中捕捉化石盔，首次在34度高温下前往距离Game Freak步行约20分钟的世田谷公园，意外邂逅喜爱的D51蒸汽机车并放置诱饵模块，还首次抓到飞天螳螂、收获3只化石盔，归途中又偶遇两只卡蒂狗。
 search: true
 source:
   title: 増田順一 公式ブログ · カブト
@@ -49,9 +49,9 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">其实</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从 GAME FREAK 所在的三轩茶屋出发</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">走路大概20分钟就能到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但一直没什么机会来！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从Game Freak所在的三轩茶屋出发</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">步行大约20分钟就能到</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">却一直没什么机会来！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/001-e517cb75c4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/001-e517cb75c4.webp" alt="" loading="lazy" width="639" height="390"></a></figure></div>
@@ -62,17 +62,17 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">难怪这么热（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/002-e87bca9e18.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/002-e87bca9e18.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-蓝天和喷水让人感觉真舒服！
+蓝天和喷泉让人感觉真舒服！
 
 <br>
 
 
-到了之后马上！
+刚到没多久！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/003-534718cc94.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/003-534718cc94.webp" alt="" loading="lazy" width="358" height="614"></a></figure>
 
-第一次遇到化石盔！！
+首次遇到化石盔！！
 
 <br>
 
@@ -81,7 +81,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/004-b5557cbd71.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/004-b5557cbd71.webp" alt="" loading="lazy" width="357" height="614"></a></figure>
 
-它正看着这边
+它正盯着这边看
 超级可爱的嘛！！
 
 <br>
@@ -105,9 +105,9 @@ entities:
 <br>
 
 
-顺便把公园里的
-所有宝可梦补给站
-都去了一遍！
+难得来一趟
+就把公园里所有的
+宝可梦补给站都逛了一遍！
 
 <br>
 
@@ -138,9 +138,9 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/006-cb61764d37.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/006-cb61764d37.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-竟然有D51！
-这是一辆因“Degoichi”这个昵称而闻名的
-我最喜欢的机车！
+竟然停着一辆D51！
+就是那辆以“Degoichi”这个昵称闻名的
+我最喜欢的蒸汽机车！
 
 <br>
 
@@ -164,7 +164,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/007-807ab7ba5f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/007-807ab7ba5f.webp" alt="" loading="lazy" width="358" height="611"></a></figure>
 
-插了个模块（笑）
+放了个诱饵模块（笑）
 
 <br>
 
@@ -177,7 +177,7 @@ entities:
 <br>
 
 
-再移动了1小时……
+又接着转了1小时……
 
 <br>
 
@@ -196,7 +196,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/008-acc59a923a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/008-acc59a923a.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
 首次抓到帅气的飞天螳螂！
-还登记到道馆了哦！
+还在道馆里派驻了宝可梦哦！
 
 <br>
 
@@ -226,7 +226,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/009-64332e6943.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/009-64332e6943.webp" alt="" loading="lazy" width="358" height="598"></a></figure>
 
-化石盔有3只！
+化石盔收获了3只！
 
 <br>
 
@@ -235,9 +235,9 @@ entities:
 <br>
 
 
-想要进化的话
-前路还很长
-不过也因此了解了世田谷公园，已经非常满足了！
+想要让它进化的话
+前路还很漫长
+不过也借此认识了世田谷公园，已经非常满足了！
 
 <br>
 
@@ -248,8 +248,8 @@ entities:
 
 这里是个相当宽敞
 让人感觉很舒服的公园
-所以我也打算
-推荐给 GAME FREAK 的员工们！
+所以我打算
+也推荐给Game Freak的员工们！
 
 <br>
 
@@ -258,7 +258,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/010-0c78a11233.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/010-0c78a11233.webp" alt="" loading="lazy" width="438" height="747"></a></figure>
 
-听说周末还会有迷你蒸汽火车运行！
+听说周末还会有迷你蒸汽小火车运行！
 
 
 <br>
@@ -281,7 +281,7 @@ entities:
 <br>
 
 
-下回再见啦！
+Ciao！
 
 <br>
 
@@ -302,19 +302,19 @@ entities:
 <br>
 
 
-（附带内容）
+（附赠花絮）
 从世田谷公园
-回 GAME FREAK 的路上
+返回Game Freak的路上
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6827320/011-88e6aaa5c8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6827320/011-88e6aaa5c8.webp" alt="" loading="lazy" width="355" height="617"></a></figure>
 
-竟然有两只卡蒂狗！
+竟然同时出现了两只卡蒂狗！
 
 <br>
 
 
-感觉它们好像在保护我
+感觉它们好像在护送我一样
 真是特别开心（笑）
 
 <br></div>

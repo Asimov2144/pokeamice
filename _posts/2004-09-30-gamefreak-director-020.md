@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 20
-gf_entry_title: 【日记】2004年告别宝可梦资讯站
+gf_entry_title: 【日记】告别宝可梦资讯站
 gf_archive: 2004-09
 gf_categories:
 - 日記
-summary: 增田谈起常去的宝可梦资讯站即将关闭，也回忆起宝可梦水晶版时期服务器运营的艰难取舍。
-gf_translation_title: 【日记】2004年告别宝可梦资讯站
-gf_translation_summary: 增田谈起常去的宝可梦资讯站即将关闭，也回忆起宝可梦水晶版时期服务器运营的艰难取舍。
+summary: 增田顺一谈起常去的宝可梦资讯站即将关闭，也回忆起《宝可梦 水晶版》时期决定服务器运营时长的艰难取舍。
+gf_translation_title: 【日记】告别宝可梦资讯站
+gf_translation_summary: 增田顺一谈起常去的宝可梦资讯站即将关闭，也回忆起《宝可梦 水晶版》时期决定服务器运营时长的艰难取舍。
 search: true
 source:
   title: 増田部長のめざめるパワー 第20回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-020
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -51,37 +51,37 @@ entities:
 
 http://www.pokepale.com/
 
-似乎要关闭了。
+似乎就要关闭了。
 
-我以前经常去看，真是非常遗憾！
+我以前经常去逛，真是太遗憾了！
 
-这是个消息更新很快、非常棒的网站。
+那是个资讯更新很快、非常棒的网站。
 
 我想，运营网站一定很不容易。
 
-一旦开始了，要找准停止的时机还真难啊。
+一旦开始了，就很难把握停下来的时机呢。
 
-宝可梦水晶版时期也是如此，要把任天堂方面的服务器运营持续到什么时候？这个问题，
+《宝可梦 水晶版》那会儿也是，任天堂负责的服务器运营究竟要持续到什么时候，
 
-我记得我们曾经反复讨论过很多次，因为实在是非常难以决定。
+这个问题非常棘手，我记得我们曾反复商量过很多次。
 
 一旦开始就停不下来的东西。很难停下来的东西。
 
-寻找这样的东西，也是一件很有意思的事呢。
+去寻找这样的事物，其实也挺有意思的呢。
 
-比如喜欢的歌曲听到一半，电视、小说、运动、兜风、登山之类的。
+比如喜欢的歌听到一半，还有电视、小说、运动、兜风、登山之类的。
 
-（反过来说，只要创作出这样的东西，就有可能让人沉迷其中吧。）
+（反过来说，只要创造出这样的东西，就有可能让人沉迷其中呢。）
 
 一旦开始就停不下来的东西。
 
-嗯，这个专栏好像也有点这种感觉，不过……
+不过，这个专栏好像也有点这种感觉呢……
 
 要停下来也是需要勇气的。
 
-palette的管理员，辛苦了！
+palette 的站长，辛苦了！
 
-那么，再见！
+那么，回见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

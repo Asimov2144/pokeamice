@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 187
-gf_entry_title: 【开发日记】2011年宝可梦桥梁秘闻
+gf_entry_title: 【开发日记】《Nintendo Dream》4月号专访与桥梁诞生秘闻
 gf_archive: 2011-02
 gf_categories:
 - ポケモン
-summary: 《任天堂梦想》四月号刊登了近期采访，带来对战对决、宝可梦与角色诞生秘闻，以及增田亲自讲述的桥梁设计故事。
-gf_translation_title: 【开发日记】2011年宝可梦桥梁秘闻
-gf_translation_summary: 《任天堂梦想》四月号刊登了近期采访，带来对战对决、宝可梦与角色诞生秘闻，以及增田亲自讲述的桥梁设计故事。
+summary: 增田顺一介绍刊登于《Nintendo Dream》4月号的专访报道，涵盖编辑部对战、宝可梦与角色诞生秘闻，以及他亲自深入讲述的桥梁设计故事。
+gf_translation_title: 【开发日记】《Nintendo Dream》4月号专访与桥梁诞生秘闻
+gf_translation_summary: 增田顺一介绍刊登于《Nintendo Dream》4月号的专访报道，涵盖编辑部对战、宝可梦与角色诞生秘闻，以及他亲自深入讲述的桥梁设计故事。
 search: true
 source:
   title: 増田部長のめざめるパワー 第187回
@@ -28,16 +28,17 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-187
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
+  works:
+    - "Nintendo Dream"
   organizations:
     - "Game Freak"
-    - "任天堂"
 
 ---
 
@@ -45,25 +46,25 @@ entities:
 
 ## 中文译文
 
-2月21日发售的《任天堂梦想》4月号中，
+2月21日发售的《Nintendo Dream》4月号中，
 
-刊登了前些天进行的采访报道。
+刊登了前些天进行的专访报道。
 
-在“对战道场归来”环节，我方工作人员和《任天堂梦想》的编辑们展开了对战对决！！结果究竟如何！？
+在“对战道场归来”栏目中，我们公司的员工和《Nintendo Dream》的编辑们展开了对战对决！！胜负究竟如何！？
 
-在“宝可梦与角色诞生秘闻·正电”环节，我方的美术设计师畅谈了许多内容！！
+在“宝可梦与角色诞生秘闻 Plus”栏目中，我们的美术设计师畅聊了海量内幕！！
 
-而在“桥梁诞生秘闻”环节，我也围绕桥梁进行了深入、深入的讲述！！
+而在“桥梁诞生秘闻”栏目中，我也围绕桥梁进行了深入再深入的畅谈！！
 
-为什么会采用那座桥的设计？
+为什么要采用那座桥的设计？
 
-当时有没有想到什么样的桥？
+当时脑海里有没有作为参考原型的桥？
 
-诸如此类，内容满满。
+诸如此类，干货满满。
 
-从游戏杂志的角度来看，这大概是很不可思议的内容吧（笑）！
+从游戏杂志的角度来看，这大概是很奇妙的内容吧（笑）！
 
-内容超丰富！
+内容超级丰富！
 
 请一定要买来看看！！
 

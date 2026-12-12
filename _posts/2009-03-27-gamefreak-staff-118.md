@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2009东京马拉松初体验
 gf_original_title: 東京マラソン ～東京がひとつになる日～
 gf_translation_title: 【工作日志】2009东京马拉松初体验
 translation_available: true
-summary: 总务部员工首次挑战全程马拉松，记录从不安起跑到六个半小时完赛，以及沿途加油带来的力量。
-translation_status: openai-machine-translated
+summary: 总务部员工滑板客丸记录首次挑战2009年东京全程马拉松的经历，从不安起跑到耗时六个半小时完赛，并感慨沿途助威与同行跑者带来的力量。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 東京マラソン ～東京がひとつになる日～
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=118
   source_type: official_blog_wayback
 entities:
+  people:
+    - "滑板客丸"
   organizations:
     - "Game Freak"
   events:
@@ -53,89 +55,89 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是总务部的滑板客丸。<br>
+大家好，我是总务部的滑板客丸。<br>
 
-我参加了3月22日举办的东京马拉松。<br>
+我参加了3月22日举办的东京马拉松！<br>
 
-这可是有3万5千人参加、在东京奔跑的大型活动！！<br>
+这可是多达3万5千人在东京街头奔跑的大型盛会！！<br>
 
 而且这还是滑板客丸第一次挑战全程马拉松。
 
-目标是“跑完全程”。<br>
+我的目标是“跑完全程”。<br>
 
-或者即使没能跑完全程，也要一直跑到超越自己的极限。<br>
+哪怕最终没能完赛，也要一直跑到突破自己的极限为止。<br>
 
-（既然要做，就应该做到自己满意为止！我是这么想的）
+（我认为既然决定了要做，就一定要做到自己满意为止！）
 
-话虽如此，要跑完42.195公里这么长的距离，真是一个完全未知的世界……<br>
+话虽如此，要跑完42.195公里这么长的距离，对我而言完全是一片未知的世界……<br>
 
-我在不安和紧张中，从名为K区的最后方区域起跑了。<br>
+怀着不安与紧张，我从位于最后方的K区出发起跑了。<br>
 
-赛道两旁有许多人为选手加油，还有演奏声，<br>
+赛道沿途有大批观众呐喊助威，还有各种乐队演奏为跑者打气，<br>
 
-对于一直独自跑步的滑板客丸来说，感觉这里的气氛格外令人开心。<br>
+对平时总是一个人跑步的滑板客丸来说，现场的氛围格外热闹开心。<br>
 
-平时练习跑步时，跑过的最长距离只有区区8公里，<br>
+平时训练时，我跑过的最长距离仅仅只有8公里，<br>
 
-可这一天回过神来，竟然轻轻松松（？！）超过了10公里。<br>
+可这一天不知不觉间，竟然轻轻松松（？！）就突破了10公里。<br>
 
-到了30公里左右，我开始感觉到极限，脑海里也闪过了“也许不行了……”这样的念头，<br>
+不过跑到30公里附近时，身体还是开始触及极限，脑海里也闪过“也许撑不住了……”的念头，<br>
 
-但我还是想办法继续向前，<br>
+但我咬牙一步步向前迈进，<br>
 
-花了六个半小时，终于跑完全程了♪
+最终耗时六个半小时，成功跑完了全程♪
 
-比赛中天气变坏了，持续奔跑也让全身疼痛，<br>
+比赛途中不仅天气转差，持续奔跑也让<br>
 
-发生了各种各样的事情，<br>
+全身上下隐隐作痛，状况接连不断，<br>
 
-但其中给我留下最深印象的，<br>
+但在这一切当中，令我印象最深刻的，<br>
 
-是赛道两旁有许多人，仿佛这就是自己的事一样认真地为选手们<br>
+是赛道两旁有许许多多的观众，仿佛事关自己一般，<br>
 
-加油助威。<br>
+全心全意地为每一位跑者加油鼓劲。<br>
 
-一开始我也感到惊讶，心想明明是别人的事，为什么他们还会这样为我们加油，<br>
+起初我也有些惊讶，心想素不相识，为什么大家会如此卖力地为我们助威，<br>
 
-但那发自内心的“加油！”不知怎么的，<br>
+然而那一声声发自肺腑的“加油！”，<br>
 
-变成了推动双腿不断向前迈进的力量。<br>
+却不可思议地化作了推动双腿不断向前的力量。<br>
 
-另外，看到一起奔跑的选手即使拖着腿，<br>
+此外，看到身旁一同奔跑的选手即便拖着疲惫的双腿，<br>
 
-也仍然朝着终点前进的身影，<br>
+依然执着地朝终点迈进的身影，<br>
 
-我产生了强烈的念头：不能在这里放弃，<br>
+我心中涌起一股强烈的念头——自己绝不能在这里半途而废，<br>
 
-就这样终于抵达了终点。　<br>
+就这样一路坚持，终于抵达了终点。<br>
 
-我觉得，从心底涌出的力量真是不得了。
+发自内心的力量，真是太了不起了。
 
-我原本以为马拉松只是痛苦而已，但亲自跑过之后，<br>
+我原本以为马拉松只是纯粹的煎熬，但亲身跑过一遭后，<br>
 
-看到了只有跑过才能看到的珍贵事物。<br>
+却看到了唯有奔跑过才能看见的宝贵风景。<br>
 
-这次真的觉得，能亲自跑一趟太好了。
+这一次能够鼓起勇气参赛，真是太好了。
 
-下面是图片啦。
+下面来看看现场照片吧。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/118/border090327_01-ad05627e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/118/border090327_01-ad05627e.jpg" alt="18ｋｍあたり" loading="lazy"></a></figure><br>
 
-1）这是大约18公里处。
+1）这里大约是18公里处。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/118/border090327_02-0f95aa7f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/118/border090327_02-0f95aa7f.jpg" alt="収容さよならバス" loading="lazy"></a></figure><br>
 
-2）在最后方行驶的收容告别巴士。我想着“唯独这辆车，我可绝不上去！”一路跑了下来。
+2）紧跟在队伍最后方的收容车（“再见巴士”）。我一路都在心里默念“唯独这辆车我绝对不坐！”咬牙往前跑。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/118/border090327_03-995c519a.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/118/border090327_03-995c519a.jpg" alt="フィニッシュ" loading="lazy"></a></figure><br>
 
-3）冲过终点！拿到奖牌真开心呀～
+3）冲线完赛！拿到奖牌的那一刻太开心了！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/118/border090327_04-d8d8b7ef.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/118/border090327_04-d8d8b7ef.jpg" alt="メダルと記念の額縁" loading="lazy"></a></figure><br>
 
-4）家人送了我一个纪念相框作为礼物。<br>
+4）家人送了我一个纪念装裱相框作为礼物。<br>
 
-这个相框里会放入奖牌，以及之后寄来的成绩证明。真让人等不及想收到啊
+里面正好可以放进完赛奖牌，以及日后寄来的成绩证书。真是让人等不及想早点收到啊！
 
 <br>
 </div>

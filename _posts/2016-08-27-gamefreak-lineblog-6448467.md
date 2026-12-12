@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年静冈创作游戏
+title: 【活动】2016富士之国儿童艺术大学
 date: '2016-08-27'
 permalink: /gamefreak-director/lineblog-6448467/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 6448467
-gf_entry_title: 【活动】2016年静冈创作游戏
+gf_entry_title: 【活动】2016富士之国儿童艺术大学
 gf_original_title: ふじのくに子ども芸術大学
 gf_archive: 2016-08
 gf_categories:
 - 日記
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【活动】2016年静冈创作游戏
+gf_translation_title: 【活动】2016富士之国儿童艺术大学
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在静冈举办“创作游戏”活动，增田顺一与GAME FREAK程序员带领孩子们分组学习并完成属于自己的游戏。
-description: 在静冈举办“创作游戏”活动，增田顺一与GAME FREAK程序员带领孩子们分组学习并完成属于自己的游戏。
+translation_status: proofread
+summary: 增田顺一连续第四年受邀赴富士之国儿童艺术大学演讲，在静冈Grandship与Game Freak的三名程序员带领36名中小学生分组体验并完成“创作游戏！”工作坊。
+description: 增田顺一连续第四年受邀赴富士之国儿童艺术大学演讲，在静冈Grandship与Game Freak的三名程序员带领36名中小学生分组体验并完成“创作游戏！”工作坊。
 search: true
 source:
   title: 増田順一 公式ブログ · ふじのくに子ども芸術大学
@@ -37,17 +37,19 @@ source:
 entities:
   people:
   - 增田顺一
+  - 三枝成彰
   organizations:
   - Game Freak
   - LINE BLOG
+  - 富士之国儿童艺术大学
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">校长是天才作曲家</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">三枝成彰先生</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也正因为这段缘分</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">已经连续4年</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也因为这份缘分</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我已经连续4年</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">来这里演讲了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -62,22 +64,22 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">和前来参加的36名孩子</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">以及</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">GAME FREAK的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Game Freak的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">3名程序员一起</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">制作游戏！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">首先</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">由增田介绍工作</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">并聊了聊玩乐</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">由增田介绍工作内容</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">并聊了聊什么是“玩乐”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6448467/002-4ed26cb80f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6448467/002-4ed26cb80f.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">每4人一组</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">分成A～I队</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">分成A至I队</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">开始创作游戏！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6448467/003-1fc34a33ae.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6448467/003-1fc34a33ae.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -86,7 +88,7 @@ entities:
 <br>
 
 
-稍微做了一部分的程序
+在预先写好一部分的程序里
 学生们一边动手修改
 一边学习游戏的制作方法
 
@@ -99,8 +101,8 @@ entities:
 
 然后
 各个队伍
-互相提出创意
-逐步完成游戏！
+集思广益提出点子
+一步步把游戏完成！
 
 <br>
 
@@ -115,10 +117,10 @@ entities:
 
 
 
-        同一个游戏
+原本相同的游戏
 不断发生变化
-逐渐形成了
-各个队伍的特色！
+逐渐展现出
+各支队伍的特色！
 
 <br>
 
@@ -126,9 +128,9 @@ entities:
 <br>
 
 
-大家已经
-热热闹闹！热热闹闹！
-看来玩得很开心，太好了！
+大家都
+热热闹闹！欢声笑语！
+看大家玩得这么开心，真是再好不过了！
 
 <br>
 
@@ -136,8 +138,8 @@ entities:
 <br>
 
 
-然后
-能让大家稍微了解游戏制作
+而且
+能让大家多少了解到一点游戏制作
 真是太好了！
 
 <br>
@@ -157,7 +159,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

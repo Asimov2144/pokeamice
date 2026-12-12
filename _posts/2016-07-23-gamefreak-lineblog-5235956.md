@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年宝可梦开始游玩
+title: 【日记】2016年开玩《Pokémon GO》
 date: '2016-07-23'
 permalink: /gamefreak-director/lineblog-5235956/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 5235956
-gf_entry_title: 【日记】2016年宝可梦开始游玩
+gf_entry_title: 【日记】2016年开玩《Pokémon GO》
 gf_original_title: Pokémon GO プレイ開始！
 gf_archive: 2016-07
 gf_categories:
 - Pokémon GO
 gf_source_tags: []
-gf_translation_title: 【日记】2016年宝可梦开始游玩
+gf_translation_title: 【日记】2016年开玩《Pokémon GO》
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一亲自体验发布版《宝可梦GO》，在东京公园捕捉宝可梦，并分享AR模式与安全游玩心得。
-description: 增田顺一亲自体验发布版《宝可梦GO》，在东京公园捕捉宝可梦，并分享AR模式与安全游玩心得。
+translation_status: proofread
+summary: 增田顺一开始体验正式发布版《Pokémon GO》，捉到第一只可达鸭后前往东京广尾的有栖川宫纪念公园捕捉宝可梦，通过宝可梦补给站了解有栖川炽仁亲王铜像，并分享旋转球、AR模式拍照与安全游玩心得。
+description: 增田顺一开始体验正式发布版《Pokémon GO》，捉到第一只可达鸭后前往东京广尾的有栖川宫纪念公园捕捉宝可梦，通过宝可梦补给站了解有栖川炽仁亲王铜像，并分享旋转球、AR模式拍照与安全游玩心得。
 search: true
 source:
   title: 増田順一 公式ブログ · Pokémon GO プレイ開始！
@@ -43,20 +43,20 @@ entities:
 ---
 <br>
 增田我也
-开始体验正式发布版了！
+开始玩正式发布版了！
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5235956/001-477b97b690.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5235956/001-477b97b690.webp" alt="" loading="lazy" width="331" height="572"></a></figure>
 
-恭喜！第一只可达鸭！！
+庆祝！第一只可达鸭！！
 
 <br>
 <br>
 <br>
-推荐果然还是公园！
+最推荐的果然还是公园！
 <br>
 <br>
 <br>
-所以
+于是
 首先
 前往位于广尾的
 有栖川宫纪念公园
@@ -69,15 +69,15 @@ entities:
 地图可以放大和缩小哦！
 <br>
 <br>
-在众多蝉鸣声中
-我遇见并捕捉了
+在阵阵蝉鸣声中，
+我遇见并捉到了
 好多好多宝可梦！
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5235956/004-a895006a2a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5235956/004-a895006a2a.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
 宝可梦发动攻击时球是打不中的，要注意哦！
 
-也请挑战一下转着投出的旋转球吧！
+也来挑战一下转着投出的旋转球吧！
 
 <br>
 
@@ -86,7 +86,7 @@ entities:
 <br>
 
 
-在有些地方
+根据所处地点不同，
 请关闭AR模式！
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5235956/005-a67a1d2cc6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5235956/005-a67a1d2cc6.webp" alt="" loading="lazy" width="358" height="616"></a></figure>
 
@@ -98,9 +98,9 @@ entities:
 <br>
 
 
-在这个画面移动地点并打开AR模式后
+在这个画面下换个位置，再打开AR模式，
 
-在喜欢的地方拍照会更方便哦！
+就能轻松在喜欢的地方拍照哦！
 
 
 
@@ -125,8 +125,9 @@ entities:
 
 
 然后
-多亏了宝可梦补给站
-我第一次知道了这位大人……
+多亏了宝可梦补给站，
+让我第一次得知其存在的
+这位大人……
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5235956/007-c3fe96c82e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5235956/007-c3fe96c82e.webp" alt="" loading="lazy" width="354" height="614"></a></figure>
@@ -135,14 +136,14 @@ entities:
 <br>
 
 
-那里竟然有一尊
-非常气派的铜像！
+那里竟然矗立着
+一尊非常气派的雕像！
 
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5235956/008-9922d9f43e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5235956/008-9922d9f43e.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-有栖川熾仁亲王的铜像（1835-1895）
+有栖川炽仁亲王的铜像（1835-1895）
 
 <br>
 
@@ -159,8 +160,8 @@ entities:
 
 <br>
 
-这是一个让我至今所见的世界
-变得更加丰富的瞬间！
+这是让我一直以来所见的世界
+变得丰富了几分的瞬间！
 
 <br>
 
@@ -175,24 +176,24 @@ entities:
 
 
 <br>
-遵守规则和礼仪
-注意安全，不要给他人添麻烦
+遵守规则与礼仪，
+注意安全、不要给他人添麻烦，
 大家一起开心地玩吧！
 <br>
 <br>
 <br>
 <br>
-顺便说一下……
+顺便一提……
 <br>
 AR模式
-还有各种各样的玩法
-请试着拍下各种照片吧！
+还有各种各样的趣味玩法，
+请大家试着拍出各种照片吧！
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/5235956/009-7fcb1eb998.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/5235956/009-7fcb1eb998.webp" alt="" loading="lazy" width="358" height="617"></a></figure>
 巨大小拉达！
 <br>
 <br>
-下回再见！
+Ciao！
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

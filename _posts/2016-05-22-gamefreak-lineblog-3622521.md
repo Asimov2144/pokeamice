@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年人脸交换试玩
+title: 【日记】2016年试玩实时换脸应用
 date: '2016-05-22'
 permalink: /gamefreak-director/lineblog-3622521/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3622521
-gf_entry_title: 【日记】2016年人脸交换试玩
+gf_entry_title: 【日记】2016年试玩实时换脸应用
 gf_original_title: Let's try it!（やってみた！）
 gf_archive: 2016-05
 gf_categories:
 - 日記
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【日记】2016年人脸交换试玩
+gf_translation_title: 【日记】2016年试玩实时换脸应用
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一尝试人脸交换应用，惊叹实时变化与合成效果，并分享设置过程和意外结果。
-description: 增田顺一尝试人脸交换应用，惊叹实时变化与合成效果，并分享设置过程和意外结果。
+translation_status: proofread
+summary: 增田顺一在周日下午做音效的间隙试玩实时换脸应用“Face Swap Live”，赞叹其自然合成效果与精细特征点设置，还晒出了与爱猫Kiki换脸后形似“虎面人”的搞笑成品。
+description: 增田顺一在周日下午做音效的间隙试玩实时换脸应用“Face Swap Live”，赞叹其自然合成效果与精细特征点设置，还晒出了与爱猫Kiki换脸后形似“虎面人”的搞笑成品。
 search: true
 source:
   title: 増田順一 公式ブログ · Let's try it!（やってみた！）
@@ -43,9 +43,9 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">星期日下午</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">做音效做得有点腻了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">事到如今……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">周日下午</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">做音效做得有点腻了，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然有点后知后觉……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3622521/001-a68f6d4478.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3622521/001-a68f6d4478.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
@@ -54,13 +54,13 @@ entities:
 <br>
 
 
-试试看！
+试着玩了一下！
 
 <br>
 
 
 不过……
-基本上每个看起来都不违和（笑）
+相对来说每一张居然都没什么违和感（笑）
 
 <br>
 
@@ -81,9 +81,9 @@ entities:
 <br>
 
 
-这个应用
-可以实时变化
-合成的方式也恰到好处
+这款应用
+不仅能实时变换，
+合成处理也十分精妙，
 真是太棒了！
 
 <br>
@@ -103,8 +103,8 @@ entities:
 
         而且！
     
-即使是为了让画面看起来特别自然
-这个点数之多也让我吃了一惊！
+虽说是为了做到毫无违和感，
+但这么多定位点还是让我吓了一跳！
 
 <br>
 
@@ -113,7 +113,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3622521/002-28eda1cf0f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3622521/002-28eda1cf0f.webp" alt="" loading="lazy" width="743" height="470"></a></figure>
 
-设置起来很费劲（笑）
+逐个设置起来好费劲（笑）
 
 <br>
 
@@ -126,11 +126,11 @@ entities:
 <br>
 
 
-开发中的
-数据制作也是一样
-想要提高质量的话
-有时就会变成庞大的数据量
-也需要非常细致的作业！
+这跟开发中的
+数据制作一样，
+只要想提升品质，
+往往就会产生庞大的数据量，
+也离不开细致入微的打磨！
 
 <br>
 
@@ -143,7 +143,7 @@ entities:
 
 
 
-            总之……认真设置了一番（笑）
+            姑且……认认真真地调好了（笑）
 
 <br>
 
@@ -169,13 +169,13 @@ entities:
 <br>
 
 
-            增田和琪琪……
+            增田和Kiki……
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3622521/004-7898ef38a5.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3622521/004-7898ef38a5.webp" alt="" loading="lazy" width="358" height="638"></a></figure>
 
-哎呀呀……真是遗憾的结果……
-有点像虎面人（笑）
+哎呀呀……真是令人遗憾的结果……
+有点像虎面人呢（笑）
 
 
 <br>
@@ -200,8 +200,8 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3622521/005-216b0efdcb.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3622521/005-216b0efdcb.webp" alt="" loading="lazy" width="636" height="850"></a></figure>
 
 
-不知道哪个才是真的了
-所以把原图贴在这里（笑）
+怕大家分不清哪个才是真的，
+把原图贴在这里好了（笑）
 
 <br>
 
@@ -214,7 +214,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br>
 
@@ -231,16 +231,16 @@ entities:
 <br>
 
 
-（附赠）
-我想很多人都知道
-这个应用叫作
-"Face swap live"！
+（小彩蛋）
+我想应该很多人都知道，
+这款应用叫作
+“Face Swap Live”！
 
 <br>
 
 
-搜索“实时换脸”的话
-会出来各种各样的应用，大家可以试试看！
+搜索“实时换脸”
+能搜出一堆相关应用，大家不妨试试看！
 
 <br>
 
@@ -252,7 +252,7 @@ entities:
 <br>
 
 
-这不是广告哦！（笑）</div>
+这可不是打广告哦！（笑）</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

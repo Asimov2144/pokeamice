@@ -44,7 +44,7 @@ entities:
   works:
   - 宝可梦 太阳·月亮
   organizations:
-  - GAME FREAK
+  - Game Freak
   - 3DJuegos
   - 任天堂
 workflow:

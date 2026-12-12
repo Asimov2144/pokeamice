@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 169
-gf_entry_title: 【开发日记】宝可梦黑白预约与体验活动
+gf_entry_title: 【开发日记】《宝可梦 黑·白》预约与搜寻号体验活动
 gf_archive: 2010-08
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田记录宝可梦黑白开始预约，并分享在六本木新城体验宝可梦搜查器的兴奋与感受。
-gf_translation_title: 【开发日记】宝可梦黑白预约与体验活动
-gf_translation_summary: 增田记录宝可梦黑白开始预约，并分享在六本木新城体验宝可梦搜查器的兴奋与感受。
+summary: 增田顺一记录在宝可梦中心东京排队预约《宝可梦 黑·白》的经历，并分享在六本木新城参加宝可梦搜寻号BW完成披露活动并亲自乘车体验的兴奋感受。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》预约与搜寻号体验活动
+gf_translation_summary: 增田顺一记录在宝可梦中心东京排队预约《宝可梦 黑·白》的经历，并分享在六本木新城参加宝可梦搜寻号BW完成披露活动并亲自乘车体验的兴奋感受。
 search: true
 source:
   title: 増田部長のめざめるパワー 第169回
@@ -29,25 +29,23 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-169
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
     - "RIKACO"
-    - "三船"
-    - "木佐"
+    - "三船美佳"
+    - "木佐彩子"
   works:
     - "宝可梦 黑·白"
-    - "宝可梦搜查器 黑·白"
   organizations:
     - "Game Freak"
-    - "宝可梦中心"
-    - "任天堂"
+    - "宝可梦中心东京"
   events:
-    - "宝可梦搜查器BW完成披露活动"
+    - "宝可梦搜寻号BW完成披露活动"
 
 ---
 
@@ -55,41 +53,41 @@ entities:
 
 ## 中文译文
 
-★7月31日（星期六）BW终于开始接受预约了！！
+★7月31日（周六）《宝可梦 黑·白》终于开启预约了！！
 
-一大早，我去了阔别30年的重要表亲所在的茨城。
+一大早，我前往茨城，看望了阔别30年的重要表亲。
 
-回来后，继续工作，工作。
+回来之后，就是工作、工作。
 
-趁宝可梦中心东京还没关门，赶紧去预约。
+趁着宝可梦中心东京还没关门，赶紧跑去预约。
 
-哎呀，排队预约还真是好多年没经历过了！？
+哎呀，排队等预约这都是多少年没经历过的事了！？
 
-我也老老实实排了队，各预约了两份（笑）
+我也老老实实排了队，两个版本各预约了两份（笑）。
 
-★8月1日（星期日）15点，六本木新城。
+★8月1日（周日）15点，在六本木新城。
 
-我去参加了宝可梦搜查器BW完成披露活动！
+我去参加了“宝可梦搜寻号BW”完成披露活动！
 
-RIKACO女士、三船女士和木佐女士作为宝可梦妈妈登上了舞台。
+RIKACO女士、三船女士和木佐女士作为“宝可梦妈妈”登上了舞台。
 
-能听到有趣的谈话，真是太好了。
+能听到很有趣的现场对谈，真是太好了。
 
-然后，宝可梦搜查器BW真的非常有意思。
+而且，宝可梦搜寻号BW真的超级好玩。
 
-我还坐了两次呢！
+人家还让我一连坐了两次呢！
 
 它可不只是普通的巴士！！
 
-也不只是试玩而已！！
+也不只是试玩游戏而已！！
 
-音效也非常厉害！！
+音效也非常震撼！！
 
-这个真的希望大家都能亲自体验一下！！
+这个真的希望大家都能亲自去体验一下！！
 
 [http://www.pokemon.co.jp/event/about/searcher/?f001=flash](http://www.pokemon.co.jp/event/about/searcher/?f001=flash)
 
-活动相关新闻。
+活动相关报道。
 
 [http://headlines.yahoo.co.jp/hl?a=20100801-00000012-mantan-game](http://headlines.yahoo.co.jp/hl?a=20100801-00000012-mantan-game)
 
@@ -97,15 +95,15 @@ RIKACO女士、三船女士和木佐女士作为宝可梦妈妈登上了舞台�
 
 [http://www.famitsu.com/game/news/1238350_1124.html](https://web.archive.org/web/20100803151418/http://www.famitsu.com/game/news/1238350_1124.html)
 
-啊，特别影片又增加了哦！
+啊，特别影片又新增了哦！
 
 [http://www.pokemon-sp.jp/series/bw/](https://web.archive.org/web/20100519111512/http://www.pokemon-sp.jp/series/bw/)
 
-那么，回头见！
+那么，再见！
 
 <img src="/assets/images/gamefreak-director/archive/169/ja/169a.jpg" alt="" loading="lazy">
 
-宝可梦中心的姐姐看起来也够辛苦的！
+宝可梦中心的店员姐姐看起来也真够辛苦的！
 
 <img src="/assets/images/gamefreak-director/archive/169/ja/169b.jpg" alt="" loading="lazy">
 

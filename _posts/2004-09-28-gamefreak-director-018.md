@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 18
-gf_entry_title: 【开发随笔】2004年完成游戏的力量
+gf_entry_title: 【开发随笔】完成游戏的力量
 gf_archive: 2004-09
 gf_categories:
 - ものづくりについて
-summary: 音箱自制的旧日趣味，引出制作游戏时必须坚持收尾、真正完成作品的重要性。
-gf_translation_title: 【开发随笔】2004年完成游戏的力量
-gf_translation_summary: 音箱自制的旧日趣味，引出制作游戏时必须坚持收尾、真正完成作品的重要性。
+summary: 增田顺一从往日自制音箱的趣味聊起，谈到游戏作为内容可以无限修改，因此制作游戏更需要具备坚持收尾、完成作品的力量。
+gf_translation_title: 【开发随笔】完成游戏的力量
+gf_translation_summary: 增田顺一从往日自制音箱的趣味聊起，谈到游戏作为内容可以无限修改，因此制作游戏更需要具备坚持收尾、完成作品的力量。
 search: true
 source:
   title: 増田部長のめざめるパワー 第18回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-018
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -44,51 +44,49 @@ entities:
 
 ## 中文译文
 
-最近我有点想买一套扬声器，
+最近我一直想买一套音箱，
 
-可一直没有找到合自己心意的。
+可一直没找到合心意的。
 
-说起来，我以前经常自己制作扬声器。
+说起来，我以前经常自己做音箱。
 
-画好图纸，买来木板，再把扬声器装上去。
+画好图纸，买来木板，再装上扬声器单元。
 
-那时候我还会琢磨：把砂子装进去增加重量，能不能让低音更突出？
+那时候我也试过往里装沙子增重，想看看低音会不会出来，
 
-也试过加工扬声器的寇恩，装上一块平板，
+也试着加工扬声器的音盆，装上一块平板，
 
-用木工胶把寇恩填埋起来，或者增强磁铁，
+用木工胶把音盆填起来，或者加强磁铁，
 
-不过现在回想起来，比起改善音质，我似乎更享受声音发生变化的过程。
+说到底，比起改善音质，我似乎更享受声音发生变化的乐趣。
 
-无论是爬山、跑马拉松，还是做塑料模型、改装汽车，
+不管是爬山、跑马拉松，还是拼塑料模型、改装汽车，
 
-其实做什么都可以……
+做什么都行……
 
-但把一件事坚持到最后、彻底完成，是非常重要的。
+但坚持做到最后、把它彻底完成，是非常重要的。
 
 尤其是在制作游戏时，这一点更为重要。
 
-虽然这是理所当然的事，却很容易忘记……
+因为太理所当然，反而容易忘掉……
 
-游戏不是物质，而是一种内容。
+游戏不是物质，而是内容。
 
-可以永远追加、修改、删除。
+追加、修改、删除，可以永远做下去。
 
 想改到什么程度都可以。
 
-所以，反而更难坚持到最后，把它真正做完。
+正因如此，才更难坚持到最后把它做完。
 
-想制作游戏的人，
+想做游戏的人，
 
-最好能够掌握
+“将其完成的力量”、
 
-“完成它的力量”，
+“将其收尾打磨的力量”，
 
-以及
+我觉得最好能够掌握。
 
-“把它收尾的力量”。
-
-那么，再见！
+那么，回见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

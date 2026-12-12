@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2011年公司宝可梦对战大会后续
+title: 【工作日志】公司内部宝可梦对战大会后续
 date: '2011-02-18'
 permalink: /gamefreak-staff/entry-219/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: ほず
   zh: 阿穗
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer34-ea404d.jpg
-gf_entry_title: 【工作日志】2011年公司宝可梦对战大会后续
+gf_entry_title: 【工作日志】公司内部宝可梦对战大会后续
 gf_original_title: 社内ポケモンバトル大会 その後
-gf_translation_title: 【工作日志】2011年公司宝可梦对战大会后续
+gf_translation_title: 【工作日志】公司内部宝可梦对战大会后续
 translation_available: true
-summary: 公司内部宝可梦对战大会决出冠军，记录预选赛激战、决赛现场与强者之间的深度博弈。
-translation_status: openai-machine-translated
+summary: 员工阿穗跟进报道 GAME FREAK 公司内部宝可梦对战大会的预选赛激战与决赛盛况：六名晋级者在公司开放空间 Comet 通过电视大屏展开层层心理博弈，最终对战组组长森本茂树凭借精湛战术夺得冠军，并借此向玩家推荐宝可梦对战与 WCS2011。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 社内ポケモンバトル大会 その後
@@ -45,11 +45,16 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
+    - "阿穗"
+    - "芽芽"
     - "森本茂树"
+  works:
+    - "宝可梦 黑·白"
   organizations:
     - "Game Freak"
   events:
-    - "WCS2011"
+    - "公司内部宝可梦对战大会"
+    - "宝可梦世界锦标赛2011"
 
 ---
 
@@ -58,77 +63,77 @@ entities:
 
 这次想为大家带来[前些日子由めめた（芽芽）介绍过的公司内部宝可梦对战大会](http://www.gamefreak.co.jp/blog/staff/?p=217)的<br>
 
-后续情况！
+后续报道！
 
-为了争夺决赛淘汰赛的晋级名额，两个预选联赛中<br>
+为了争夺决赛淘汰赛的晋级席位，两个预选赛小组中<br>
 
-进行了许多场比赛，<br>
+展开了无数场交锋，<br>
 
-但无论是黑色联盟还是白色联盟，都　激　战　连　连　！！！！<br>
+无论是黑组还是白组，全都激战连连！！！！<br>
 
-有的员工凭借自己精心挑选的宝可梦奋勇作战，<br>
+有凭借自己精心挑选的爱将宝可梦奋勇拼搏的员工，<br>
 
-有的员工用经过周密计算的组合技把对手一个接一个地打倒，<br>
+有用经过精密计算的连携战术将对手接连横扫的员工，<br>
 
-还有新员工接连击败老资格员工，掀起一阵阵波澜……
+还有接连击败资深老将、掀起阵阵黑马波澜的新人员工……
 
-激烈混战持续了好一阵，<br>
+激烈的混战持续了好一阵，<br>
 
-最终，6名决赛晋级者终于确定了！
+最终，6名决赛晋级者终于尘埃落定！
 
-决赛淘汰赛的会场，是公司内部的开放空间Comet。<br>
+决赛淘汰赛的会场设在公司内部的开放空间“Comet”。<br>
 
-DS的画面被投放到电视屏幕上，淘汰赛开始了。<br>
+随着任天堂 DS 的画面被投屏到大电视上，淘汰赛正式打响。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/219/110218_hihozu01-721d4949.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/219/110218_hihozu01-721d4949.jpg" alt="" loading="lazy"></a></figure>
 
-看穿对手的行动，再反过来出其不意……<br>
+看穿对手的招数，再反其道而行之……<br>
 
-正当你这么想时，对手却看穿了更深一层……<br>
+原以为得手，对手却早又看破了更深一层……<br>
 
-而对方让你以为他看穿了这一切，其实这也在我方的计划之中！？
+可谁知让你以为自己看破了一切，其实仍在我方的算计之中！？
 
-每一步都伴随着深不见底的心理博弈，分量十足。
+每一步都交织着深不见底的心理博弈，可谓招招千钧。
 
-“哦——原来还能这么用啊。”<br>
+“哦——原来还能这么用啊！”<br>
 
-“哇，居然把对手的反向思路也看穿了！！”<br>
+“哇，连反预判中的反预判都完全读透了！！”<br>
 
-“原来如此，那个道具还可以这样用啊……”
+“原来如此，那个道具居然还有这种用法啊……”
 
-许多员工都看强者对战看得入了迷，<br>
+许多员工都被高手间的巅峰对决吸引得目不转睛，<br>
 
-不知不觉间，Comet里竟然聚起了这么多人！！<br>
+不知不觉间，Comet 里竟然围起了里三层外三层这么多人！！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/219/110218_hihozu02-e243b5bb.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/219/110218_hihozu02-e243b5bb.jpg" alt="" loading="lazy"></a></figure>
 
-……然后终于！<br>
+……终于！<br>
 
-经过漫长而激烈的战斗，公司内部宝可梦对战大会的优胜者终于决出了！<br>
+历经漫长而白热化的激战，公司内部宝可梦对战大会的冠军诞生了！<br>
 
 对宝可梦了如指掌，<br>
 
-凭借出色的战术、努力与运气，漂亮地夺得第一名的是……
+凭借高超的战术、不懈的努力与几分运气漂亮夺得第一名的正是……
 
 对战组组长，もりもと（森本）！！！<br>
 
-作为盖姆弗里克最强者的证明，他获得了奖杯和豪华奖品。<br>
+作为 GAME FREAK 最强者的证明，大会向他颁发了奖杯和豪华奖品。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/219/110218_hihozu03-5b485e90.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/219/110218_hihozu03-5b485e90.jpg" alt="" loading="lazy"></a></figure>
 
-宝可梦对战是任何人都能开始尝试的简单玩法，<br>
+宝可梦对战门槛不高，人人都能轻松上手，<br>
 
-同时也是越了解就越能发现其深度的玩法。<br>
+同时又是一门越钻研越能体会到深邃魅力的玩法。<br>
 
-无论是第一次接触的朋友，还是已经玩过的朋友，都请务必挑战一下宝可梦对战。<br>
+无论是初次尝试的新手，还是已有经验的玩家，都请务必挑战一下宝可梦对战。<br>
 
-你一定能体会到与独自游玩时截然不同的乐趣！<br>
+你一定能收获与独自通关截然不同的乐趣！<br>
 
-另外，如果你对自己的对战实力有信心，不妨参加[WCS2011](https://web.archive.org/web/20110208145316/http://www.pokemon.co.jp/wcs/2011/)<br>
+此外，如果对自己的对战身手颇有信心，不妨报名参加[WCS2011](https://web.archive.org/web/20110208145316/http://www.pokemon.co.jp/wcs/2011/)<br>
 
 怎么样？
 
-以上就是公司内部宝可梦对战大会的现场情况！
+以上，就是本次公司内部宝可梦对战大会的现场报道！
 
 <br>
 </div>

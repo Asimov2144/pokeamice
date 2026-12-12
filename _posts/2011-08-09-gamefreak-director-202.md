@@ -19,9 +19,9 @@ gf_archive: 2011-08
 gf_categories:
 - ポケモン
 - 音楽
-summary: 增田分享《宝可梦大爆笑！》中的“战斗基因M”：竹兰音乐经重新编曲并填词后，由战斗女王M帅气演唱。
+summary: 增田顺一分享《宝可梦 Smash！》中登场的歌曲《战斗基因M》：由他作曲的竹兰主题曲经宫崎慎二编曲、户田昭吾填词，并由 Battle Woman M 帅气演唱。
 gf_translation_title: 【音乐日记】竹兰主题曲登上电视舞台
-gf_translation_summary: 增田分享《宝可梦大爆笑！》中的“战斗基因M”：竹兰音乐经重新编曲并填词后，由战斗女王M帅气演唱。
+gf_translation_summary: 增田顺一分享《宝可梦 Smash！》中登场的歌曲《战斗基因M》：由他作曲的竹兰主题曲经宫崎慎二编曲、户田昭吾填词，并由 Battle Woman M 帅气演唱。
 search: true
 source:
   title: 増田部長のめざめるパワー 第202回
@@ -29,18 +29,18 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-202
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
     - "宫崎慎二"
-    - "戸田昭吾"
-    - "桃瀬美咲"
+    - "户田昭吾"
+    - "桃濑美咲"
   works:
-    - "宝可梦大爆笑！"
+    - "宝可梦 Smash"
   organizations:
     - "Game Freak"
     - "Creatures"
@@ -52,57 +52,57 @@ entities:
 
 ## 中文译文
 
-战斗基因M，你看了吗？
+《战斗基因M》，大家看了吗？
 
-有人会问：“那是什么？”！！
+心里想着“那是什么？”的人！！
 
-你没看《宝可梦大爆笑！》吧？？
+你没看《宝可梦 Smash！》吧？？
 
 每周都要看哦——！
 
-前些天，也就是7月31日的《宝可梦大爆笑！》中，
+前些天，也就是7月31日播出的《宝可梦 Smash！》中，
 
-MTM with 战斗女王M登场了！
+MTM with Battle Woman M 登场了！
 
-我作曲的竹兰音乐，
+我作曲的竹兰主题曲，
 
-由电影音乐的宫崎先生重新编曲，
+由负责电影配乐的宫崎先生重新编曲，
 
-戸田先生还为它填了词。
+户田先生还为它填了词。
 
-然后，战斗女王M帅气地把它唱了出来！
+然后，Battle Woman M 帅气地将它演唱了出来！
 
-桃濑美咲小姐的变身也非常精彩！
+桃濑美咲的变身也非常精彩！
 
-音乐能以各种不同的形式呈现出来，才更有意思，
+音乐能被大家以各种不同的形式演绎出来，才更有意思，
 
 而且也会因此拓展出更多可能性，所以我很喜欢。
 
 感觉非常棒，对吧？
 
-喜欢竹兰音乐的朋友，也请一定要唱唱看。
+喜欢竹兰主题曲的朋友，也请一定要唱唱看。
 
 还没看过的人绝对不能错过！！
 
-战斗基因M、MTM with 战斗女王M
+《战斗基因M》、MTM with Battle Woman M
 
 [http://ptcg.creatures.co.jp/column/6693](https://web.archive.org/web/20120121005353/http://ptcg.creatures.co.jp/column/6693)
 
 ※内容来自 Creatures 公司的博客。
 
-《宝可梦大爆笑！》
+《宝可梦 Smash！》
 
 [http://www.tv-tokyo.co.jp/anime/pokemon_smash/](https://web.archive.org/web/20110102150215/http://www.tv-tokyo.co.jp/anime/pokemon_smash/)
 
-《宝可梦大爆笑！》下集预告！
+《宝可梦 Smash！》下集预告！
 
 [http://www.tv-tokyo.co.jp/anime/pokemon_smash/trailer/](https://web.archive.org/web/20110802143506/http://www.tv-tokyo.co.jp/anime/pokemon_smash/trailer/)
 
-美咲小姐的博客
+美咲（Misakky）的博客
 
 [http://ameblo.jp/misaki-momose/](http://ameblo.jp/misaki-momose/)
 
-那么，下次见！
+那么，再见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

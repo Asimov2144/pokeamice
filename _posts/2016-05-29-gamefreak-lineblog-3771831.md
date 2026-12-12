@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016京都宝可梦中心
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一来到京都宝可梦中心，分享凤王与可达鸭，并向参加抽奖和签名会的大家打招呼。
-description: 增田顺一来到京都宝可梦中心，分享凤王与可达鸭，并向参加抽奖和签名会的大家打招呼。
+translation_status: proofread
+summary: 增田顺一来到宝可梦中心京都，晒出帅气的凤王与可达鸭，感谢酷暑中前来京都高岛屋屋顶参加抽奖的粉丝，并邀请大家参加下午的签名会。
+description: 增田顺一来到宝可梦中心京都，晒出帅气的凤王与可达鸭，感谢酷暑中前来京都高岛屋屋顶参加抽奖的粉丝，并邀请大家参加下午的签名会。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモセンターキョウトに来たよ！
@@ -38,6 +38,7 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心京都
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -63,7 +64,7 @@ entities:
 <br>
 
 
-然后……
+接着……
 
 <br>
 
@@ -94,7 +95,7 @@ entities:
 <br>
 
 
-今天真热！
+今天好热！
 
 <br>
 
@@ -103,7 +104,7 @@ entities:
 <br>
 
 
-听说京都放晴后会超过29度！
+京都今天晴朗，气温好像会超过29度！
 
 <br>
 
@@ -112,7 +113,9 @@ entities:
 <br>
 
 
-在这么热、这么热的天气里，特地来参加抽奖的各位，谢谢大家！
+顶着如此炎热的天气
+前来参加抽奖的各位，
+非常感谢大家！
 
 <br>
 
@@ -121,7 +124,9 @@ entities:
 <br>
 
 
-就算没抽中，也请来下午的签名会玩哦！
+就算没抽中，
+下午的签名会也欢迎
+过来玩哦！
 
 <br>
 
@@ -130,7 +135,7 @@ entities:
 <br>
 
 
-下回再见啦！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

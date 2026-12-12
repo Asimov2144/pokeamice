@@ -19,9 +19,9 @@ gf_archive: 2011-08
 gf_categories:
 - ポケモン
 - 日記
-summary: 雷雨、入境审查与堵车让旅程延误三小时，增田终于抵达圣迭戈，并悄悄探访世界锦标赛会场。
+summary: 雷雨、入境审查与堵车让旅程延误了3个小时，增田顺一终于抵达圣迭戈，并在宝可梦世界锦标赛开幕前夜悄悄探访会场。
 gf_translation_title: 【旅行日记】2011年世界锦标赛前夜
-gf_translation_summary: 雷雨、入境审查与堵车让旅程延误三小时，增田终于抵达圣迭戈，并悄悄探访世界锦标赛会场。
+gf_translation_summary: 雷雨、入境审查与堵车让旅程延误了3个小时，增田顺一终于抵达圣迭戈，并在宝可梦世界锦标赛开幕前夜悄悄探访会场。
 search: true
 source:
   title: 増田部長のめざめるパワー 第204回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-204
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -47,57 +47,57 @@ entities:
 
 ## 中文译文
 
-顺利抵达圣迭戈的酒店了！
+已顺利抵达圣迭戈的酒店！
 
-在成田听到雷声轰鸣、收到飞机延误的通知时，
+在成田机场雷声轰鸣、收到航班延误的通知时，
 
-我还兴致勃勃地想着：一定要把闪电拍下来！
+我还兴致勃勃地乐在其中，心想着“一定要把闪电拍下来！”
 
-感觉就像在玩音乐游戏一样，我看准时机，
+感觉就像在玩音乐游戏一样，算准时机，
 
-根据上一次闪光的位置、间隔和声音，瞄准按下快门的机会，
+根据上一次闪光的位置、间隔和雷声，瞄准按下快门的瞬间，
 
-结果就像大家看到的这样，拍得相当漂亮！成功把它的身影拍了下来！
+结果正如大家看到的这样，漂亮！成功把闪电的身影拍了下来！
 
 <img src="/assets/images/gamefreak-director/archive/204/multi/204a.jpg" alt="" loading="lazy">
 
-然后比预定时间晚了大约１小时抵达洛杉矶。
+之后，航班比原定时间晚了大约1个小时抵达洛杉矶。
 
-在洛杉矶，光是入境审查就等了好久……
+在洛杉矶，入境审查又让我好一阵等……
 
-而且还花了１个多小时……
+而且一等就是1个多小时……
 
-从洛杉矶到圣迭戈的巴士也遇上了堵车……
+从洛杉矶开往圣迭戈的巴士还遇上了堵车……
 
 <img src="/assets/images/gamefreak-director/archive/204/multi/204b.jpg" alt="" loading="lazy">
 
-照片里是对向车道。
+照片里拍的是对向车道。
 
 那么，单侧到底有几条车道呢？（笑）
 
-这么宽的路居然还会堵车……
+这么宽的路居然都会堵车……
 
-最后比原定计划晚了３个小时抵达酒店！
+最终比原定计划晚了3个小时才抵达酒店！
 
-一场从雷声开始的旅程。哎，不过这趟旅途还真够漫长的……
+一场从雷雨开始的旅程。哎呀，这趟旅途可真够漫长的……
 
-酒店里已经准备就绪了。
+酒店这边都已经准备就绪了。
 
 <img src="/assets/images/gamefreak-director/archive/204/multi/204c.jpg" alt="" loading="lazy">
 
-看着远处捷克罗姆前面的那两个人，就能明白这里有多宽敞了吧。
+看看远处捷克罗姆前面站着的那两个人，就能感受到这里有多宽敞了吧。
 
 完成彩排、吃过饭之后……回到酒店……
 
-偷偷地，溜进会场里面……
+再悄悄溜进会场里面……
 
 <img src="/assets/images/gamefreak-director/archive/204/multi/204d.jpg" alt="" loading="lazy">
 
-世界锦标赛将于当地时间１３日开幕。
+将于当地时间13日开幕的世界锦标赛。
 
-我们静静地等待着那一刻。
+正静静地等待着那一刻的到来。
 
-用各个国家的语言写着“欢迎光临！”
+用各国语言写着“欢迎光临！”
 
 <img src="/assets/images/gamefreak-director/archive/204/multi/204e.jpg" alt="" loading="lazy">
 
@@ -107,7 +107,7 @@ entities:
 
 外面已经彻底进入深夜了……
 
-我在海湾前线为大家发来报道！
+以上由我从海湾畔（Bayfront）为大家发来报道！
 
 那么，晚安！！
 

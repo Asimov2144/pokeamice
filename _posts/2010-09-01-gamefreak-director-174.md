@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 174
-gf_entry_title: 【开发日记】2010年夏日宝可梦巡游
+gf_entry_title: 【开发日记】2010年暑假照片特辑：夏威夷世界赛与盛夏活动
 gf_archive: 2010-09
 gf_categories:
 - 日記
-summary: 增田记录夏威夷世界赛、火山旅行、音乐活动与黑白相关工作，分享一个热闹而充实的宝可梦夏天。
-gf_translation_title: 【开发日记】2010年夏日宝可梦巡游
-gf_translation_summary: 增田记录夏威夷世界赛、火山旅行、音乐活动与黑白相关工作，分享一个热闹而充实的宝可梦夏天。
+summary: 增田顺一以22张照片回顾2010年夏天的充实行程，记录夏威夷岛宝可梦世界锦标赛（WCS）、环岛火山与咖啡烘焙见闻、莫纳克亚山登顶，以及回国后的《宝可梦☆星期天》录制、东京塔体验宝可梦搜寻号BW和a-nation音乐节现场。
+gf_translation_title: 【开发日记】2010年暑假照片特辑：夏威夷世界赛与盛夏活动
+gf_translation_summary: 增田顺一以22张照片回顾2010年夏天的充实行程，记录夏威夷岛宝可梦世界锦标赛（WCS）、环岛火山与咖啡烘焙见闻、莫纳克亚山登顶，以及回国后的《宝可梦☆星期天》录制、东京塔体验宝可梦搜寻号BW和a-nation音乐节现场。
 search: true
 source:
   title: 増田部長のめざめるパワー 第174回
@@ -28,25 +28,26 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-174
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 7
-glossary_missing_targets:
-- 拟态
-- 电视机
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
-    - "森本"
+    - "森本茂树"
+    - "古贺"
+    - "铃木亚美"
+    - "滨崎步"
   works:
     - "宝可梦 黑·白"
+    - "宝可梦☆星期天"
   organizations:
     - "Game Freak"
-    - "任天堂"
-    - "Creatures"
     - "宝可梦公司"
-    - "罗兰"
-    - "KORG"
+    - "东京电视台"
+    - "AAA"
+    - "东方神起"
   events:
     - "宝可梦世界锦标赛"
     - "a-nation"
@@ -61,15 +62,15 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174a.jpg" alt="" loading="lazy">
 
-今年夏天，这项赛事也同样气氛火热！
+今年夏天，这项大赛也同样气氛火热！
 
 8月13日至15日，
 
 宝可梦世界锦标赛（WCS）在夏威夷岛举行了！
 
-夏威夷岛是一座火山岛，像生物一样充满生命力……
+夏威夷岛是一座火山岛，宛如生物一般鲜活地“活着”……
 
-到处都是熔岩！听说还有两种不同的熔岩。
+到处都是熔岩！听说这里有两种不同的熔岩。
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174b.jpg" alt="" loading="lazy">
 
@@ -77,15 +78,15 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174c.jpg" alt="" loading="lazy">
 
-和日本不同，这里湿度低，舒服极了！
+和日本不同，这里湿度很低，舒服极了！
 
-想赶快去游泳！
+真想赶快去游泳啊！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174d.jpg" alt="" loading="lazy">
 
-在这座巨大的酒店里移动，要靠这辆电车！
+在这座巨大的酒店里移动，靠的就是这辆接驳电车！
 
-移动速度实在太慢了（笑）
+不过开得实在太慢了（笑）。
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174e.jpg" alt="" loading="lazy">
 
@@ -93,15 +94,15 @@ WCS会场！巨型皮卡丘，飘在空中啾！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174f.jpg" alt="" loading="lazy">
 
-和一只腿稍微有点长的皮卡丘合影！
+和一只腿稍微有点长的皮卡丘拍张合影！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174g.jpg" alt="" loading="lazy">
 
-趁着有时间，环游夏威夷岛中！
+趁着有空闲的日子，正在环游夏威夷岛！
 
-听说这是希洛市一家发明了夏威夷盖饭的店！
+听说这就是希洛市那家发明了夏威夷盖饭（Loco Moco）的店！
 
-这个又便宜又好吃！
+这份又便宜又好吃！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174h.jpg" alt="" loading="lazy">
 
@@ -113,37 +114,37 @@ WCS会场！巨型皮卡丘，飘在空中啾！
 
 这就是咖啡果实。
 
-剥开这个红色果实，就会露出绿色的咖啡豆。
+剥开这颗红色果实，就会露出绿色的咖啡豆。
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174j.jpg" alt="" loading="lazy">
 
 然后，用这样的机器烘焙！！没想到还挺有意思的！
 
-可以做一个咖啡烘焙游戏了（笑）
+简直可以做一款咖啡烘焙游戏了呢（笑）。
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174k.jpg" alt="" loading="lazy">
 
-现在正在攀登海拔2800米的莫纳克亚山！
+正在攀登莫纳克亚山，目前已到海拔2800米处！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174l.jpg" alt="" loading="lazy">
 
-抵达了海拔4200米，比富士山山顶还高！！真的超级冷！！
+抵达了比富士山山顶还高的海拔4200米！！真的超级冷！！
 
-能看到的四个物体是天文观测站。最左边的是日本的“昴”望远镜。
+画面里看到的四个物体是天文观测站，最左边的是日本的“昴星团望远镜”。
 
-这样一来，夏威夷岛就被我从东到西、从南到北征服了！！
+这样一来，我就纵横踏遍了整座夏威夷岛！！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174m.jpg" alt="" loading="lazy">
 
-再次来到WCS会场。森本和增田接受《宝可梦☆星期天》的采访。
+再次来到WCS会场。正在接受《宝可梦☆星期天》采访的森本和增田。
 
-这段内容预计将于9月5日在东京电视台系列频道播出。
+这段采访预计将于9月5日在东京电视台系列频道播出。
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174n.jpg" alt="" loading="lazy">
 
-签名会。来了很多很多人！
+签名会。来了许多许多朋友！
 
-谢谢大家！
+非常感谢大家！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174o.jpg" alt="" loading="lazy">
 
@@ -151,71 +152,71 @@ WCS会场！巨型皮卡丘，飘在空中啾！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174p.jpg" alt="" loading="lazy">
 
-在台上与青少年组世界第一的冠军握手。
+在台上与儿童组（Junior）世界冠军握手。
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174q.jpg" alt="" loading="lazy">
 
-大家，感谢你们带来如此热烈、水平又高的对战！！
+感谢大家带来如此热血、高水平的精彩对战！！
 
-究竟哪个国家、又究竟是谁征服了世界！？在TCG项目中，还首次出现了女性冠军！
+究竟是哪个国家、又是哪位选手问鼎世界之巅！？在集换式卡牌游戏（TCG）项目中，还首次有女孩夺得冠军！
 
-详情请见这里！
+详情请看这里！
 
 [http://www.pokemonworldchampionships.com/2010/](https://web.archive.org/web/20100812205934/http://www.pokemonworldchampionships.com/2010/)
 
-看了视频（ViDeOS），多少也能感受到那股热度吧！？
+看了视频（ViDeOS），多少也能感受到现场那股热烈的氛围吧！？
 
-我，增田，想让这个电子游戏世界大赛变得更加、更加热闹！
+我真想把这场电子游戏世界大赛办得更加热闹、更加盛大！
 
 然后……回国……
 
-8月19日，为了录制《宝可梦☆星期天》去了摄影棚。
+8月19日，前往摄影棚录制《宝可梦☆星期天》。
 
-我聊了不少关于黑白的内容哦。
+我聊了好多关于《宝可梦 黑·白》的话题哦。
 
-听说这部分预计于9月12日播出！请一定要看哦！！
+听说这期节目预计在9月12日播出！大家一定要收看哦！！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174r.jpg" alt="" loading="lazy">
 
-8月22日，我去了一趟。
+8月22日，我还是忍不住去了。
 
-宝可梦搜寻器黑白来到了东京塔！
+来到东京塔的宝可梦搜寻号BW！
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174s.jpg" alt="" loading="lazy">
 
-我问“成年人也可以乘坐吗？”然后开心地玩了第三次的增田。
+一边问着“大人也可以坐吗？”，一边开心地玩了第三回的增田。
 
-怎么说呢，做得真不错。即使是成年人，这也是个真的很开心的游乐项目。
+怎么说呢，做得真精良。哪怕是大人，这也会是个超好玩的游乐项目哦。
 
 然后……
 
-8月28日，一大早有黑白音乐录制的工作，之后……
+8月28日，一大早先去完成了《宝可梦 黑·白》的音乐录制工作，之后……
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174t.jpg" alt="" loading="lazy">
 
-我去参加了聚集了五万人的音乐活动a-nation！
+我去参加了汇聚5万名观众的音乐节“a-nation”！
 
-开心享受现场的增田和宝可梦公司株式会社的古贺先生！！
+尽情享受现场的增田和宝可梦公司的古贺先生！！
 
-※远处那些看起来像小颗粒的东西……是人！！
+※远处那些看起来像一粒粒小点的……全都是人！！
 
-铃木亚美、AAA、滨崎步，不愧是他们。现场气氛超级热烈！
+铃木亚美、AAA、滨崎步，真不愧是他们！现场气氛超级热烈！
 
-东方神起的人气也再次得到确认……
+也再次切身感受到了东方神起的人气……
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174u.jpg" alt="" loading="lazy">
 
-挥着毛巾、认真享受现场的增田！！！！！
+挥舞着毛巾、全身心享受演出的增田！！！！！
 
-毛巾……真的，太棒了。好开心……
+甩毛巾……真的，太爽了。好开心……
 
 <img src="/assets/images/gamefreak-director/archive/174/ja/174v.jpg" alt="" loading="lazy">
 
-宝可梦搜寻器黑白也来到了会场哦——！！
+宝可梦搜寻号BW也来到会场了哦——！！
 
-增田的这个夏天，就这样过去了……
+增田的这个夏天，就这样悄然度过了……
 
-然后，从今天9月1日开始，我要出差前往西雅图和伦敦！我出发啦！
+然后，从今天9月1日起，我要出差前往西雅图和伦敦！我出发啦！
 
 下回再见咯！
 

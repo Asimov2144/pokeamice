@@ -42,7 +42,7 @@ entities:
   - 宝可梦 X·Y
   - Gear Project（齿轮企划）
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 parallel_items:
 - type: image
   src: /assets/img/interviews/2013-gamefreak-recruit-3d-graphics/top_image.webp

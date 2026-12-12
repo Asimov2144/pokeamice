@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 64
-gf_entry_title: 【活动记录】宝可梦生日音乐会落幕
+gf_entry_title: 【活动日记】宝可梦快乐生日音乐会落幕
 gf_archive: 2006-12
 gf_categories:
 - 日記
-summary: 四地巡演在大雪中的北海道收官，增田顺一回顾与粉丝相聚、首次挑战的喜悦，并预告宝可梦仍将继续拓展。
-gf_translation_title: 【活动记录】宝可梦生日音乐会落幕
-gf_translation_summary: 四地巡演在大雪中的北海道收官，增田顺一回顾与粉丝相聚、首次挑战的喜悦，并预告宝可梦仍将继续拓展。
+summary: 四地巡演在大雪纷飞的北海道圆满收官，增田顺一回顾与粉丝相聚、首次挑战音乐会企划的喜悦，并表示宝可梦今后仍将不断拓展。
+gf_translation_title: 【活动日记】宝可梦快乐生日音乐会落幕
+gf_translation_summary: 四地巡演在大雪纷飞的北海道圆满收官，增田顺一回顾与粉丝相聚、首次挑战音乐会企划的喜悦，并表示宝可梦今后仍将不断拓展。
 search: true
 source:
   title: 増田部長のめざめるパワー 第64回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2006/12/index.html
   source_type: official_blog
 gf_archive_id: masuda-064
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -55,33 +55,33 @@ entities:
 
 ## 中文译文
 
-宝可梦快乐生日音乐会顺利全部结束了！
+“宝可梦快乐生日音乐会”全部顺利结束了！
 
 真的非常感谢前来参加的各位！
 
-最后一站北海道下了很大的雪，不过……
+最后一站北海道下了好大的雪，不过……
 
-还是有很多人来到了现场！
+依然有很多人来到了现场！
 
-这次我们先后在关都、城都、丰缘，最后还有神奥，
+这次我们依次在关都、城都、丰缘，最后再到神奥，
 
-在全国四个地方举办了活动。每一处都有很多人前来，
+在全国四个地方举办了演出，每一站都有众多观众前来捧场，
 
-而且大家还一起打响板，我真的特别开心。真的。
+而且大家还一起打起了响板，我真的太开心了。说真的。
 
-哎呀，第一次做这种事，实在很难习惯，也挺辛苦的，
+哎呀——第一次做这种事，实在不习惯，也挺辛苦的，
 
-但作为一次新的挑战，这是段收获满满、非常开心又美好的时光。
+但作为一次全新的挑战，这是一段收获颇丰、无比开心又美好的时光。
 
-不管怎么说，能够和各位粉丝见面，就是我最高兴的事！
+不管怎么说，能够亲眼见到各位粉丝，就是我最大的喜悦！
 
-这场音乐会从头到尾都让我自由发挥……甚至任性地去做，
+这场音乐会从头到尾都让我放手去做……甚至可以说是任性地去发挥，
 
-我一边把“这样的幸福可不是随处都有啊……”牢记在心，
+我一边把“这样的幸福可不是随处都有的啊……”牢记在心，
 
-一边又想着，我还想挑战一些新的事情啊。
+一边心里又想着：我还想再挑战点什么新事物啊。
 
-我在舞台上也说过，不过还是要再说一次！
+我在舞台上也说过，这里还要再说一次！
 
 “今后宝可梦也会继续不断拓展。请大家期待吧！”
 

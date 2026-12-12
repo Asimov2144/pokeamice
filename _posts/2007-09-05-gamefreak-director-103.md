@@ -18,9 +18,9 @@ gf_entry_title: 【公告】更正第102回的赛车信息
 gf_archive: 2007-09
 gf_categories:
 - お知らせ
-summary: 增田顺一更正前回关于乘坐F1赛车的说法，原来那是Formula Nippon规格的FN赛车，并分享了面对错误信息的想法。
+summary: 增田顺一更正前回关于乘坐F1赛车的说法，原来那辆车是日本方程式（Formula Nippon）规格的FN赛车，并分享了面对错误信息的想法。
 gf_translation_title: 【公告】更正第102回的赛车信息
-gf_translation_summary: 增田顺一更正前回关于乘坐F1赛车的说法，原来那是Formula Nippon规格的FN赛车，并分享了面对错误信息的想法。
+gf_translation_summary: 增田顺一更正前回关于乘坐F1赛车的说法，原来那辆车是日本方程式（Formula Nippon）规格的FN赛车，并分享了面对错误信息的想法。
 search: true
 source:
   title: 増田部長のめざめるパワー 第103回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-103
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -44,31 +44,31 @@ entities:
 
 ## 中文译文
 
-在前一期第102回里，我写道：我坐上了F1赛车！！
+在上一期第102回里，我写了“我坐上了F1赛车！！”，
 
 不过……
 
-那是骗人的。。。。咣——。
+其实是假的……咣当——！
 
-是机灵的工作人员帮我找到了真相。感谢！
+有位细心的工作人员帮我发现了。感谢！
 
-原来那是Formula Nippon规格的FN赛车！！
+原来那是日本方程式（Formula Nippon）规格的FN赛车！！
 
-我当时兴奋得飘飘然，根本没弄清楚！
+我当时兴奋得飘飘然，压根没分出来！
 
-所以，虽然把第102回改掉也可以……
+所以说，虽说直接把第102回改掉也可以……
 
-但我觉得，关于错误的信息，还是应该等到弄清楚之后再重新告诉大家比较好，
+但我觉得，信息出错的时候，还是在确认正确内容后再重新告知大家比较好，
 
-于是就写成了这篇指出错误的专栏。
+于是就决定专门写一篇更正错误的专栏。
 
-这个想法……也可以运用到游戏里……
+这个想法……同样可以运用到游戏里……
 
-不过不管怎么说，我还是写下了错误的信息……
+不过无论如何，我终究还是写下了错误的信息……
 
 实在非常抱歉。
 
-不过，大家也请去亲自体验一下吧————。
+不过，大家还是请去坐坐看哦——
 
 那么，再见。
 

@@ -23,8 +23,14 @@ source_checked: '2026-11-29'
 review_scope: 日文原文已核验。仅收录书目信息与原创中文阅读导引；转载、全文翻译及图片权利未核实，未收录原文全文或配图。
 summary: '来源记录与阅读导引。Pen Online 在宝可梦 30 周年特辑中采访《ぽこ あ ポケモン》（Pokémon Pokopia）三社联合开发团队，梳理跳出 RPG 对战框架、选定百变怪担任主角及以招式构筑慢生活循环的构想。'
 entities:
-  works: [Pokémon Pokopia, 宝可梦 红·绿]
-  organizations: [株式会社ポケモン, GAME FREAK, 光荣特库摩游戏, Pen Online]
+  works:
+  - Pokémon Pokopia
+  - 宝可梦 红·绿
+  organizations:
+  - 宝可梦公司
+  - Game Freak
+  - 光荣特库摩游戏
+  - Pen Online
 ---
 
 <aside class="notice--info source-record-note" role="note"><p><strong>来源记录，不是全文翻译。</strong>本站收录书目信息与原创中文阅读导引；完整访谈内容与配图请在原站阅读，未转载原文全文或图片。</p></aside>

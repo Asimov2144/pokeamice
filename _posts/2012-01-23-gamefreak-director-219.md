@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 219
-gf_entry_title: 【活动通知】全国宝可梦中心签名会
+gf_entry_title: 【活动通知】全国宝可梦中心决定举办签名会
 gf_archive: 2012-01
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田顺一回顾签名会从东北地区的提议扩展到全国宝可梦中心，并邀请大家前来见面。
-gf_translation_title: 【活动通知】全国宝可梦中心签名会
-gf_translation_summary: 增田顺一回顾签名会从东北地区的提议扩展到全国宝可梦中心，并邀请大家前来见面。
+summary: 增田顺一宣布将在日本全国的宝可梦中心举办签名会，回顾活动因推特互动从东北地区扩展至全国的经过，并邀请大家前来现场见面。
+gf_translation_title: 【活动通知】全国宝可梦中心决定举办签名会
+gf_translation_summary: 增田顺一宣布将在日本全国的宝可梦中心举办签名会，回顾活动因推特互动从东北地区扩展至全国的经过，并邀请大家前来现场见面。
 search: true
 source:
   title: 増田部長のめざめるパワー 第219回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-219
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -39,6 +39,7 @@ entities:
   organizations:
     - "Game Freak"
     - "宝可梦中心"
+  events:
     - "宝可梦世界锦标赛"
 
 ---
@@ -47,39 +48,41 @@ entities:
 
 ## 中文译文
 
-这次签名会，是在宝可梦中心东北成立的时候，
+决定在全国的宝可梦中心举办签名会！！
 
-收到了一位朋友发来的推文，问我是不是不办签名会。
+这次签名会，起因是宝可梦中心东北诞生的时候，
 
-我也一直说，想给东北地区的大家打打气！想办！可是……
+收到了一位朋友发来的推文，问：“不举办签名会吗？”
 
-没想到，在大家发来的推文推动下，
+我当时也说着“想给东北地区的大家打打气！我想办！”，不过……
 
-话题发展成了“大阪呢？福冈呢？横滨呢？”！！
+没想到，随着大家纷纷发来推文，
 
-最后，决定在全国的宝可梦中心举办，
+话题竟发展成了“大阪呢？福冈呢？横滨呢？”！！
 
-并朝着实现这一计划推进了！
+结果，就演变成了在全国的宝可梦中心举办，
 
-其实，到目前为止，包括宝可梦世界锦标赛（WCS）世界大会在内，
+并一步步朝着实现这一计划推进了！
 
-我在北美、伦敦、韩国等地都举办过签名会，
+其实在此之前，包括宝可梦世界锦标赛（WCS）世界大会在内，
 
-但在日本一次也没办过（笑）
+我在北美、伦敦、韩国等地都办过签名会，
 
-这次终于要在日本举办签名会了，可是……
+但在日本却一次也没办过呢（笑）
 
-没想到会搞得这么声势浩大（笑）
+这次终于要在日本举办签名会了，只是……
 
-Twitter果然厉害（笑）
+没想到会变得这么声势浩大（笑）
 
-那么，各位，我们宝可梦中心见！！！
+果然，Twitter 真厉害啊（笑）
 
-即使不领取签名，也请过来看看、逛逛（笑）
+那么各位，我们宝可梦中心见！！！
+
+就算不领签名，也欢迎过来逛逛、凑凑热闹哦（笑）
 
 [http://www.pokemon.co.jp/info/2012/01/120120_p02.html?a001=news](https://web.archive.org/web/20120124024909/http://www.pokemon.co.jp/info/2012/01/120120_p02.html?a001=news)
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

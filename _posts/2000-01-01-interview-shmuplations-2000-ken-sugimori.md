@@ -47,7 +47,7 @@ entities:
   - 宝可梦 红·绿
   - 宝可梦 金·银
   organizations:
-  - GAME FREAK
+  - Game Freak
   - 任天堂
 mentions:
   people:

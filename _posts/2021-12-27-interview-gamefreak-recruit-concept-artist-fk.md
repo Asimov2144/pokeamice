@@ -37,7 +37,7 @@ entities:
   works:
   - 宝可梦 究极之日·究极之月
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 parallel_items:
 - type: image
   src: /assets/img/interviews/gamefreak-recruit-fk/mv.webp

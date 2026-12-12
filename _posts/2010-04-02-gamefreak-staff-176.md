@@ -38,8 +38,8 @@ gf_entry_title: 【工作日志】2010年网站焕新与新员工
 gf_original_title: フレッシュなお話
 gf_translation_title: 【工作日志】2010年网站焕新与新员工
 translation_available: true
-summary: 记录网站改版与四月新员工加入，分享初入职场的所见所感，并预告新人将亮相员工专栏。
-translation_status: openai-machine-translated
+summary: 网站担当妮洛莉卡介绍 GAME FREAK 官方网站于4月1日焕新改版（并非愚人节企划），并欢迎四月新入职的员工，预告新人们近期将在“员工之声”栏目亮相。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · フレッシュなお話
@@ -47,6 +47,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=176
   source_type: official_blog_wayback
 entities:
+  people:
+    - "妮洛莉卡"
   organizations:
     - "Game Freak"
 
@@ -55,39 +57,39 @@ entities:
 <div data-gf-language-panel="zh-CN">
 大家好，我是にょろリカ（妮洛莉卡）。<br>
 
-不知不觉，从12月入职到现在已经4个月了。<br>
+时光飞逝，从12月入职到现在已经过去4个月了。<br>
 
-回过神来，已经到了樱花盛开、正值赏花时节的时候。
+回过神来，已然到了樱花正值最佳赏花期的时节。
 
 那么，4月1日是愚人节呢。<br>
 
-想必有不少人每年都期待着各个网站推出的“愚人节企划”吧？<br>
+想必每年都有不少人期待着各大网站推出的“愚人节企划”吧？<br>
 
-GAME FREAK 昨天对[主页](http://www.gamefreak.co.jp/)的设计进行了全面更新！<br>
+GAME FREAK 昨天对[官方网站](http://www.gamefreak.co.jp/)的视觉设计进行了全面改版！<br>
 
 大家已经看过了吗？<br>
 
-这并不是只在昨天一天开展的愚人节企划，<br>
+这可不是仅限昨天的愚人节限定企划，<br>
 
-还请大家理解。<br>
+还请大家知悉。<br>
 
-（也要向期待着 GAME FREAK 愚人节企划的<br>
+（另外，对于原本期待着 GAME FREAK 愚人节企划的<br>
 
-各位说声抱歉）<br>
+各位，实在不好意思！）<br>
 
-全新改版的 GAME FREAK 官方网站，还请大家多多关照。
+全新改版的 GAME FREAK 官方网站，今后也请大家多多关照。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/176/nyoro100402-bc43d895.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/176/nyoro100402-bc43d895.jpg" alt="新ホームページ" loading="lazy"></a></figure>
 
-说到4月1日，还有另一件值得一提的事。<br>
+另外，说到4月1日，还有一个新话题。<br>
 
-今年 GAME FREAK 也迎来了“新员工”！<br>
+今年 GAME FREAK 也迎来了“新入职员工”！<br>
 
-他们率真又青涩，闪闪发光到让人都有些不敢直视☆<br>
+他们真诚又青涩，耀眼得让人都有些不好意思直视☆<br>
 
-近期也计划请这些充满朝气的新人们<br>
+近期我们也计划请这群朝气蓬勃的新人们<br>
 
-在这里的“员工声音”栏目登场，敬请期待♪
+在这里的“员工之声”栏目登场，敬请期待♪
 
 <br>
 </div>

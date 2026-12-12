@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016花路发现罂粟果
+title: 【日记】路边花丛发现罂粟果
 date: '2016-05-02'
 permalink: /gamefreak-director/lineblog-3167791/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3167791
-gf_entry_title: 【日记】2016花路发现罂粟果
+gf_entry_title: 【日记】路边花丛发现罂粟果
 gf_original_title: キミは？
 gf_archive: 2016-05
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016花路发现罂粟果
+gf_translation_title: 【日记】路边花丛发现罂粟果
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在路边花丛中发现神秘果实，终于确认它来自罂粟花，还记录了新发现的花朵与成长中的蒲公英。
-description: 在路边花丛中发现神秘果实，终于确认它来自罂粟花，还记录了新发现的花朵与成长中的蒲公英。
+translation_status: proofread
+summary: 增田顺一在路边花丛中发现奇特的植物果实，终于查明是罂粟花的果实，并记录了新找到的路边小花与长大的蒲公英。
+description: 增田顺一在路边花丛中发现奇特的植物果实，终于查明是罂粟花的果实，并记录了新找到的路边小花与长大的蒲公英。
 search: true
 source:
   title: 増田順一 公式ブログ · キミは？
@@ -46,31 +46,31 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">路边盛开的花朵中</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">路边盛开的花丛里</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">竟然有个不可思议的物体！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟有个不可思议的物体！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3167791/002-f764574049.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3167791/002-f764574049.webp" alt="" loading="lazy" width="506" height="758"></a></figure>
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这是什么？？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是什么呀？？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">「<a class="gf-lineblog-source-link" href="http://lineblog.me/masudajunichi/archives/3101639.html" target="_blank" rel="noopener">无聊的路也！</a>」</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">写《<a class="gf-lineblog-source-link" href="http://lineblog.me/masudajunichi/archives/3101639.html" target="_blank" rel="noopener">无聊的路也！</a>》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">博客那时候我就想过了……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这篇博客的时候</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我就一直在纳闷……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天终于弄清楚了！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天终于查明了！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3167791/003-87d9d714b2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3167791/003-87d9d714b2.webp" alt="" loading="lazy" width="636" height="850"></a></figure>
 
@@ -84,11 +84,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">花名叫罂粟
 
-英文叫 Poppy
+Poppy
 
-而果实似乎
+据说它的果实
 
-被称作罂粟头……
+被称作“罂粟小和尚”……
 
 
 <br></div>
@@ -98,8 +98,8 @@ entities:
 <br>
 
 
-罂粟头……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不知怎么的，突然觉得它很可爱（笑）</div>
+“罂粟小和尚”……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不知怎么的，突然觉得它好可爱（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -110,21 +110,21 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3167791/005-cc2a74342a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3167791/005-cc2a74342a.webp" alt="" loading="lazy" width="1136" height="1130"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">发现了上次没能找到的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">发现了上次没找到的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">新花朵！
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（附带）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">前几天在“无聊的路也！”里发现的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（小彩蛋）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">前几天在《无聊的路也！》里找到的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">蒲公英！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">长大了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">已经长大啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3167791/006-256ba833e9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3167791/006-256ba833e9.webp" alt="" loading="lazy" width="500" height="754"></a></figure>
 

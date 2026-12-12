@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年火箭队入团日
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田签名会现场变身火箭队，感谢前来捧场的425位出色伙伴，留下热烈又亲切的活动记录。
-description: 增田签名会现场变身火箭队，感谢前来捧场的425位出色伙伴，留下热烈又亲切的活动记录。
+translation_status: proofread
+summary: 增田顺一身穿火箭队连帽衫现身宝可梦中心晴空塔城签名会，以“火箭队新成员入团”的趣味口吻晒出与425位到场粉丝的合影，并在结尾揭晓真相、向大家表达感谢。
+description: 增田顺一身穿火箭队连帽衫现身宝可梦中心晴空塔城签名会，以“火箭队新成员入团”的趣味口吻晒出与425位到场粉丝的合影，并在结尾揭晓真相、向大家表达感谢。
 search: true
 source:
   title: 増田順一 公式ブログ · R
@@ -38,18 +38,21 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心晴空塔城
+  events:
+  - 宝可梦中心晴空塔城签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天　我们为了加入火箭队</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">前来入团</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天，为了加入</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我们火箭队，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8198401/001-b3efe2f184.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8198401/001-b3efe2f184.webp" alt="" loading="lazy" width="959" height="1278"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
-这么多人来捧场啊！</div>
+竟然来了这么多人啊！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8198401/002-ef84729476.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8198401/002-ef84729476.webp" alt="" loading="lazy" width="1600" height="1200"></a></figure>
 
@@ -109,7 +112,7 @@ entities:
 <br>
 
 
-新的火箭队
+新火箭队的
 425位出色的伙伴们
 
 <br>
@@ -119,7 +122,7 @@ entities:
 <br>
 
 
-谢谢
+谢谢你们
 
 <br>
 
@@ -142,7 +145,7 @@ entities:
 <br>
 
 
-下回再见
+Ciao
 
 <br>
 
@@ -184,9 +187,9 @@ entities:
 
 
 其实……
-来宝可梦中心晴空塔城
+这些都是来到宝可梦中心晴空塔城
 参加增田签名会的
-是大家！
+各位朋友们！
 谢谢大家！
 
 <br></div>

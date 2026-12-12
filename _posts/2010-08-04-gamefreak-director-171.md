@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 171
-gf_entry_title: 【开发日记】2010年宝可梦黑白采访
+gf_entry_title: 【开发日记】《宝可梦 黑·白》首次采访：与AKB48成员对谈
 gf_archive: 2010-08
 gf_categories:
 - 日記
-summary: 增田顺一接受北原里英与指原莉乃采访，聊到两位资深宝可梦玩家，紧张又开心的现场内容将刊于《宝可梦Pia》。
-gf_translation_title: 【开发日记】2010年宝可梦黑白采访
-gf_translation_summary: 增田顺一接受北原里英与指原莉乃采访，聊到两位资深宝可梦玩家，紧张又开心的现场内容将刊于《宝可梦Pia》。
+summary: 增田顺一记录与AKB48成员北原里英、指原莉乃一同在GAME FREAK接受《宝可梦 黑·白》首次采访的经历，称赞两人是聊得相当深入的资深宝可梦玩家，相关内容将刊登于《宝可梦Pia》。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》首次采访：与AKB48成员对谈
+gf_translation_summary: 增田顺一记录与AKB48成员北原里英、指原莉乃一同在GAME FREAK接受《宝可梦 黑·白》首次采访的经历，称赞两人是聊得相当深入的资深宝可梦玩家，相关内容将刊登于《宝可梦Pia》。
 search: true
 source:
   title: 増田部長のめざめるパワー 第171回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-171
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -38,6 +38,7 @@ entities:
     - "北原里英"
     - "指原莉乃"
   works:
+    - "宝可梦 黑·白"
     - "宝可梦Pia"
   organizations:
     - "Game Freak"
@@ -49,29 +50,31 @@ entities:
 
 ## 中文译文
 
-没想到，我接受了AKB48北原小姐和指原小姐的采访！
+8月3日（周二）晚，《宝可梦 黑·白》首次媒体采访！！
+
+没想到，我竟然和AKB48的北原小姐、指原小姐一同接受了采访！
 
 地点就在GAME FREAK。
 
-一上来就要和两位偶像明星合影，我紧张得不行。
+一上来就要和两位偶像合影，让我紧张得不得了。
 
-※这种情况，换作任何人，绝对都会紧张的！！
+※那种场面，换作是谁都绝对会紧张的啦！！
 
-两位北原小姐和指原小姐可爱得不得了，不过，
+北原小姐和指原小姐两位真是可爱极了，不过，
 
 她们可是相当资深的宝可梦玩家！真让我吃了一惊！
 
-聊的内容真的很深（笑）
+聊的内容真的超级深入（笑）。
 
-这是一次非常愉快的采访，请大家期待吧！
+这次采访非常愉快，请大家多多期待！
 
-想知道我这张紧张的脸，以及采访中的愉快内容，
+想看看我这张满脸紧张的样子、了解这次愉快采访内容的朋友，
 
 请一定要关注预计于9月10日发售的《宝可梦Pia》！！！
 
-那么，回见！
+那么，再见！
 
-我还登上了两位的博客（笑），而且附有照片。
+我还上了两位的博客呢（笑），而且还附有照片。
 
 北原里英小姐官方博客《下午三点的点心》
 

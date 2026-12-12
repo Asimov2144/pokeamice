@@ -29,13 +29,13 @@ workflow:
   published: done
 entities:
   people:
-  - "岩尾和昌"
-  - "大森滋"
+  - 岩尾和昌
+  - 大森滋
   works:
   - 宝可梦 究极之日·究极之月
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 original_title: An Exclusive Interview with the makers of Pokémon Ultra Sun and Pokémon Ultra Moon!
 original_link: https://www.pocketmonsters.net/content/Interview_GAME_FREAK_USUM
 translator: Poke Amice Studio

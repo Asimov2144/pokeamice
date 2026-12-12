@@ -50,7 +50,7 @@ entities:
   - 宝可梦 黑2·白2
   - 宝可梦 X·Y
   organizations:
-  - GAME FREAK
+  - Game Freak
   - USgamer
   - VG247
 workflow:

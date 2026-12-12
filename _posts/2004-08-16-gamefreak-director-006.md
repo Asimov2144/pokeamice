@@ -18,9 +18,9 @@ gf_entry_title: 【活动日记】2004年横滨宝可梦庆典
 gf_archive: 2004-08
 gf_categories:
 - 日記
-summary: 增田顺一记录夏日假期的快乐时光，以及冒雨参加横滨宝可梦庆典时留下的难忘见闻。
+summary: 增田顺一记录夏日假期的快乐时光，以及冒雨参加横滨宝可梦庆典、看到大家开心游玩《宝可梦 绿宝石》时的难忘见闻。
 gf_translation_title: 【活动日记】2004年横滨宝可梦庆典
-gf_translation_summary: 增田顺一记录夏日假期的快乐时光，以及冒雨参加横滨宝可梦庆典时留下的难忘见闻。
+gf_translation_summary: 增田顺一记录夏日假期的快乐时光，以及冒雨参加横滨宝可梦庆典、看到大家开心游玩《宝可梦 绿宝石》时的难忘见闻。
 search: true
 source:
   title: 増田部長のめざめるパワー 第6回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-006
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -60,21 +60,21 @@ entities:
 
 昨天，我去了横滨的宝可梦庆典。
 
-虽然不巧遇上下雨，人比平时少了一些，
+虽然不巧遇上下雨，人比较少，
 
 但即便如此，还是有很多人前来参加。
 
-谢谢大家！
+非常感谢大家！
 
-现场还有各种各样的活动，内容非常丰富。
+现场还有各种各样的活动，内容十分丰富。
 
-舞台活动一开始，就有好多爸爸把孩子扛在肩膀上，
+舞台活动一开始，就有好多爸爸把孩子扛在肩上，
 
-不知怎么的，看起来就像一片奇妙的树林。这是给我留下最深印象的场景。
+不知怎么的，看起来就像一片奇妙的树林。这一幕给我留下了最深的印象。
 
-大家似乎也都玩得很开心，
+大家玩《宝可梦 绿宝石》的时候，看起来也都很开心，
 
-让我松了一口气，终于放心了。真是太高兴了。
+让我长舒了一口气，终于安心了。真是再高兴不过了。
 
 那么，再见。
 

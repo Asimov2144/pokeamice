@@ -23,9 +23,18 @@ source_checked: '2026-11-09'
 review_scope: 原站单页问答可读；核对书目与阅读导引，未收录全文翻译或图片。
 summary: '来源记录与阅读导引。电击采访四名开发成员，讨论实体棋盘游戏转为手机应用时的规则整理、平衡调整与 AI 开发。'
 entities:
-  people: [三浦昌幸, 大山功一, 伊藤久史, 鈴木直樹]
-  works: [Pokémon Duel]
-  organizations: [株式会社ポケモン, HEROZ, 火星工房, 電撃オンライン]
+  people:
+  - 三浦昌幸
+  - 大山功一
+  - 伊藤久史
+  - 鈴木直樹
+  works:
+  - Pokémon Duel
+  organizations:
+  - 宝可梦公司
+  - HEROZ
+  - 火星工房
+  - 电击 Online
 ---
 
 <aside class="notice--info source-record-note" role="note"><p><strong>来源记录，不是全文翻译。</strong>本站收录书目信息与简短阅读导引；完整问答请在原站阅读，未转载原文全文或图片。</p></aside>

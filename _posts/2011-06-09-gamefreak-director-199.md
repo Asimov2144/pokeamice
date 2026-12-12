@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 199
-gf_entry_title: 【活动见闻】2011年 E3现场探索
+gf_entry_title: 【活动见闻】2011年E3现场探索
 gf_archive: 2011-06
 gf_categories:
 - 日記
-summary: 增田顺一漫步 E3，探访周边设备、赛车游戏与雅达利展台，感受新技术和行业交流带来的刺激。
-gf_translation_title: 【活动见闻】2011年 E3现场探索
-gf_translation_summary: 增田顺一漫步 E3，探访周边设备、赛车游戏与雅达利展台，感受新技术和行业交流带来的刺激。
+summary: 增田顺一继续漫步2011年E3会场，探访周边设备、兰博基尼主题展区、三联屏赛车游戏、PS Vita与雅达利街机展台，感受新技术与业界切磋带来的启发。
+gf_translation_title: 【活动见闻】2011年E3现场探索
+gf_translation_summary: 增田顺一继续漫步2011年E3会场，探访周边设备、兰博基尼主题展区、三联屏赛车游戏、PS Vita与雅达利街机展台，感受新技术与业界切磋带来的启发。
 search: true
 source:
   title: 増田部長のめざめるパワー 第199回
@@ -28,11 +28,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-199
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
-glossary_missing_targets:
-- 大电视
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -48,19 +47,19 @@ entities:
 
 ## 中文译文
 
-今天也来到 E3。
+今天也来到了E3。
 
-果然，入口处还是有坦克（笑）！
+入口处果然还是停着那辆坦克（笑）！
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199a.jpg" alt="" loading="lazy">
 
-然后……参观完主要场所之后……
+接着……参观完主要展区之后……
 
-开始探索周边设备。其实我从很久以前就喜欢这些东西。
+我去探索各种周边设备。其实我从很久以前就很喜欢这些东西。
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199b.jpg" alt="" loading="lazy">
 
-哦——这种东西真想家里也有一台（笑）！
+哦，真想在家里也摆一台这种东西（笑）！
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199c.jpg" alt="" loading="lazy">
 
@@ -76,75 +75,75 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199f.jpg" alt="" loading="lazy">
 
-太棒了……真的，太厉害了！
+太赞了……真的太厉害了！
 
-另一个地方还有穹顶形的屏幕。
+在另一个地方还看到了穹顶形屏幕。
 
-影像会以 180 度展开。
+画面能以180度铺展开来。
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199g.jpg" alt="" loading="lazy">
 
 这个也好厉害！
 
-发现了！三屏赛车游戏。
+发现了！三联屏赛车游戏。
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199h.jpg" alt="" loading="lazy">
 
-啊，那边也有一台。
+啊，这边也有一台。
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199i.jpg" alt="" loading="lazy">
 
-哎呀，这里也有……一家一台，您觉得如何？
+哎呀，这里也有……一家配一台，您觉得怎么样？
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199j.jpg" alt="" loading="lazy">
 
 然后……
 
-找到了找到了。Vita。找到了！
+找到啦，找到啦。Vita。找到啦！
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199k.jpg" alt="" loading="lazy">
 
-真想做点让人开心的游戏啊……
+真想做出让人开心快乐的游戏啊……
 
-1972 年创立了世界上第一家商业游戏公司的雅达利。
+1972年创立了世界上第一家商业游戏公司的雅达利。
 
 现场还摆放着街机机台。
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199l.jpg" alt="" loading="lazy">
 
-鲤鱼旗♪
+鲤鱼——旗呀♪
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199m.jpg" alt="" loading="lazy">
 
-嗯——身材真魁梧。看来我是赢不了了。嗯。
+嗯，好魁梧的身板。看这样子我是赢不了他了。嗯。
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199n.jpg" alt="" loading="lazy">
 
-好吓人啊——。
+好吓人啊……
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199o.jpg" alt="" loading="lazy">
 
-活动设施真厉害。好吓人。
+展台布景真厉害。好吓人。
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199p.jpg" alt="" loading="lazy">
 
-大量的电视机游戏。
+许许多多的电子游戏。
 
 有很多值得一看的地方，也有很多值得学习的地方。
 
-让我受到了刺激。
+这让我大受启发。
 
-通过行业之间这样相互切磋，
+整个业界像这样彼此切磋琢磨，
 
-能够通向未来——我怀着这样的愿望，离开了今年的 E3。
+必将通往美好的未来——我怀着这样的期许，离开了今年的E3。
 
-哎呀，游戏真是最棒的娱乐！
+哎呀，游戏真是最棒的娱乐方式啊！！
 
-那么，再见！
+那么！
 
 <img src="/assets/images/gamefreak-director/archive/199/ja/199q.jpg" alt="" loading="lazy">
 
-下回再见噜！
+Ciao！！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

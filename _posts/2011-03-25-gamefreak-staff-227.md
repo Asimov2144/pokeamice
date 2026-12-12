@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2011年GAME FREAK应届招聘
+title: 【工作日志】关于2012年度应届毕业生招聘
 date: '2011-03-25'
 permalink: /gamefreak-staff/entry-227/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: にょろリカ
   zh: 妮洛莉卡
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer38-493d2f.jpg
-gf_entry_title: 【工作日志】2011年GAME FREAK应届招聘
+gf_entry_title: 【工作日志】关于2012年度应届毕业生招聘
 gf_original_title: 2012年度新卒採用のおはなし
-gf_translation_title: 【工作日志】2011年GAME FREAK应届招聘
+gf_translation_title: 【工作日志】关于2012年度应届毕业生招聘
 translation_available: true
-summary: 介绍2012年度应届毕业生招聘安排，并说明受灾地区申请材料接收期限将延期。
-translation_status: openai-machine-translated
+summary: 招聘负责人妮洛莉卡首先向在东北地方太平洋近海地震中受灾的民众致以慰问并祈愿复兴，随后宣布面向北海道、东北六县及茨城县居住者的2012年度应届招聘材料受理期限将予以延期，同时感谢在余震中坚持完成并寄送作品的应聘同学。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 2012年度新卒採用のおはなし
@@ -44,41 +44,46 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=227
   source_type: official_blog_wayback
 entities:
+  people:
+    - "妮洛莉卡"
   organizations:
     - "Game Freak"
+    - "Rikunabi"
+  events:
+    - "东北地方太平洋近海地震"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-大家好，我是负责招聘的 にょろリカ（妮洛莉卡）。
+大家好，我是招聘负责人にょろリカ（妮洛莉卡）。
 
-首先，向在3月11日（星期五）发生的东北地区太平洋近海地震中受灾的<br>
+首先，谨向在3月11日（周五）发生的东北地方太平洋近海地震中受灾的<br>
 
-各位表示慰问，<br>
+各位致以诚挚的慰问，<br>
 
-并衷心祈愿灾区早日复兴。
+并衷心祈愿灾区早日重建复兴。
 
-这次要和大家聊聊2012年度应届毕业生招聘。<br>
+这次想和大家说明一下2012年度应届毕业生招聘的安排。<br>
 
-虽然我们已经通过[GAME FREAK应届招聘页面](https://web.archive.org/web/20101211025222/http://www.gamefreak.co.jp/new_employ/index.html)和[Rikunavi 2012](http://job.rikunabi.com/2012/company/employ/r189900076/)发布了通知，<br>
+虽然此前我们已在[GAME FREAK 应届招聘页面](https://web.archive.org/web/20101211025222/http://www.gamefreak.co.jp/new_employ/index.html)与[Rikunabi 2012](http://job.rikunabi.com/2012/company/employ/r189900076/)上发布过通知，<br>
 
-居住在北海道、青森县、秋田县、岩手县、宫城县、山形县、福岛县、茨城县的<br>
+针对居住在北海道、青森县、秋田县、岩手县、宫城县、山形县、福岛县及茨城县的<br>
 
-各位，申请材料的接收期限将会延期。<br>
+各位同学，申请材料的受理期限将予以延期。<br>
 
-新的安排目前还在协调中，确定后<br>
+新的日程目前仍在协调之中，一经确定，<br>
 
-我们会通过GAME FREAK应届招聘页面和Rikunavi 2012进行通知，<br>
+我们会第一时间通过 GAME FREAK 应届招聘页面及 Rikunabi 2012 公布，<br>
 
-如果大家能继续准备应聘材料，我们将不胜感激。
+还请大家放心继续准备应聘材料。
 
-还有已经提交申请的各位。<br>
+此外，对于已经寄出申请的各位同学：<br>
 
-在余震不断的情况下，相信也有人一直在为应聘作品做最后的完善。<br>
+想必也有不少朋友是在余震不断的日子里，咬牙坚持完成了应聘作品的最后打磨吧。<br>
 
 真的非常感谢大家！
 
-今年也很期待能和许多同学见面。
+今年同样满怀期待，希望能与众多优秀的同学见面。
 
 <br>
 </div>

@@ -18,9 +18,9 @@ gf_entry_title: 【随笔】乔布斯带来的无数震撼
 gf_archive: 2011-10
 gf_categories:
 - 日記
-summary: 增田顺一回顾苹果产品与理念带来的震撼、勇气和启发，向乔布斯表达感谢与怀念。
+summary: 增田顺一悼念史蒂夫·乔布斯，回顾从 Apple II、Macintosh 到 iPhone 等产品及设计理念带来的震撼、勇气与启发，并表达深深的感谢。
 gf_translation_title: 【随笔】乔布斯带来的无数震撼
-gf_translation_summary: 增田顺一回顾苹果产品与理念带来的震撼、勇气和启发，向乔布斯表达感谢与怀念。
+gf_translation_summary: 增田顺一悼念史蒂夫·乔布斯，回顾从 Apple II、Macintosh 到 iPhone 等产品及设计理念带来的震撼、勇气与启发，并表达深深的感谢。
 search: true
 source:
   title: 増田部長のめざめるパワー 第213回
@@ -28,15 +28,14 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-213
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
-glossary_missing_targets:
-- 玛瓜
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
-    - "乔布斯"
+    - "史蒂夫·乔布斯"
   organizations:
     - "Game Freak"
     - "苹果公司"
@@ -51,9 +50,9 @@ entities:
 
 从一开始，就令人震撼。
 
-第一次遇见 Apple II 时的震撼，
+初遇 Apple II 时的震撼，
 
-第一次遇见 Macintosh 128k 时的震撼，
+初遇 Macintosh 128k 时的震撼，
 
 Macintosh SE/30 带来的震撼，
 
@@ -63,35 +62,35 @@ MacBook Air 带来的震撼，
 
 iPhone 带来的震撼，
 
-直到现在，单键鼠标依然令人震撼，
+直到现在依然坚持单键鼠标的震撼，
 
 谢谢你带来了数不清的震撼。
 
-从以前到现在都未曾改变的玛德绵菜单，
+从以前到现在始终不变的 Mac 菜单，
 
 iPhone 的操作体验，
 
-最棒的用户界面，
+最出色的用户界面，
 
-始终着眼于未来、相信未来的操作系统，
+始终着眼长远、相信未来的操作系统，
 
-以及那份比什么都更珍视用户感受的心意。谢谢你。
+以及比什么都更珍视用户感受的这份心意。谢谢你。
 
 革新的产品创造。
 
-还有，革新的环境营造。
+以及，革新的环境营造。
 
-我一直非常喜欢。
+我一直非常喜爱。
 
 你给了我许多勇气。
 
-你给了我许多刺激。
+你给了我许多启发。
 
-你教会了我，没有什么是不可能的。
+你教会了我，世上没有不可能的事。
 
 乔布斯，谢谢你。
 
-下回再见呀！
+Ciao。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

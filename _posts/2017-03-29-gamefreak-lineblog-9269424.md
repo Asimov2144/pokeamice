@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2017年王者之证
+title: 【日记】2017年王者之证与呆呆王
 date: '2017-03-29'
 permalink: /gamefreak-director/lineblog-9269424/
 categories:
@@ -20,7 +20,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9269424
-gf_entry_title: 【日记】2017年王者之证
+gf_entry_title: 【日记】2017年王者之证与呆呆王
 gf_original_title: その時がきた！
 gf_archive: 2017-03
 gf_categories: []
@@ -31,11 +31,11 @@ gf_source_tags:
 - ヤドキング
 - おうじゃのしるし
 - 進化
-gf_translation_title: 【日记】2017年王者之证
+gf_translation_title: 【日记】2017年王者之证与呆呆王
 translation_available: true
-translation_status: openai-machine-translated
-summary: 历经漫长等待，终于获得王者之证，让呆呆兽进化成呆呆王，也想起了洛奇亚电影。
-description: 历经漫长等待，终于获得王者之证，让呆呆兽进化成呆呆王，也想起了洛奇亚电影。
+translation_status: proofread
+summary: 增田顺一在《Pokémon GO》中历经漫长等待终于获得进化道具“王者之证”，成功让呆呆兽进化为呆呆王，并由此联想到剧场版《洛奇亚爆诞》中由Downtown成员滨田雅功配音的呆呆王，感叹进化的乐趣。
+description: 增田顺一在《Pokémon GO》中历经漫长等待终于获得进化道具“王者之证”，成功让呆呆兽进化为呆呆王，并由此联想到剧场版《洛奇亚爆诞》中由Downtown成员滨田雅功配音的呆呆王，感叹进化的乐趣。
 search: true
 source:
   title: 増田順一 公式ブログ · その時がきた！
@@ -45,6 +45,10 @@ source:
 entities:
   people:
   - 增田顺一
+  - 滨田雅功
+  works:
+  - Pokémon GO
+  - 洛奇亚爆诞
   organizations:
   - Game Freak
   - LINE BLOG
@@ -84,17 +88,17 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">总觉得</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想起电影了（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是洛奇亚那次吧</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">搞笑组合Downtown的滨田配的音（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会想起那部电影呢（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是洛奇亚那部吧</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是搞笑组合Downtown的滨田雅功配的音（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">果然</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">进化就是有趣！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">进化真有趣！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269424/004-012ebe0ece.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269424/004-012ebe0ece.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9902.JPG" loading="lazy" width="576" height="552"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

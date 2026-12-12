@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2007年点阵玩具热潮
+title: 【工作日志】2007年像素玩具热潮
 date: '2007-11-09'
 permalink: /gamefreak-staff/entry-42/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: スティック
   zh: 斯蒂克
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer11-3220fb.jpg
-gf_entry_title: 【工作日志】2007年点阵玩具热潮
+gf_entry_title: 【工作日志】2007年像素玩具热潮
 gf_original_title: ドッツ
-gf_translation_title: 【工作日志】2007年点阵玩具热潮
+gf_translation_title: 【工作日志】2007年像素玩具热潮
 translation_available: true
-summary: GAME FREAK员工回忆公司流行的点阵玩具，并展示亲手制作的皮卡丘与昆蒂星星面板。
-translation_status: openai-machine-translated
+summary: GAME FREAK 程序员斯蒂克回忆公司流行的像素拼插玩具“.S”（DOTS），并展示亲手制作的皮卡丘与《昆蒂》星星面板。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ドッツ
@@ -46,52 +46,53 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "斯蒂克"
+  - 斯蒂克
   works:
-    - "昆蒂"
+  - Quinty
   organizations:
-    - "Game Freak"
-
+  - Game Freak
 ---
 
 <div data-gf-language-panel="zh-CN">
-我是 GF 的程序员スティック（斯蒂克）。初次见面！
+我是 GF 的程序员スティック（斯蒂克），初次见面！
 
-大家知道「[.S](http://www.dot-s.net/)」（点阵）这种玩具吗！？
+大家知道“[.S](http://www.dot-s.net/)”（DOTS）这种玩具吗！？
 
-这是一种把大约 5 毫米的针插进面板，制作点阵图的<br>
+这是一种主打“把大约5毫米的插针插进面板里拼出像素画吧！”的<br>
 
-概念玩具，而在执着于点阵图的公司 GAME FREAK，这种玩具<br>
+创意玩具，而在对像素画格外讲究的 GAME FREAK 公司里，<br>
 
-非常流行。<br>
+这款玩具非常流行。<br>
 
-我记得大家好像还说过，什么颜色的针不够了啦，谁给我一个插针的面板啦，<br>
+我记得大家当时总在念叨什么颜色的插针不够了啦、谁能给我一块插针面板啦，<br>
 
-想要更多连接件之类的。
+或者“我还想要更多连接件啊——”之类的。
 
-我选了几件自己当时做的东西。<br>
+我挑了几件当时自己做的作品。<br>
 
-首先是皮卡丘
+首先是皮卡丘。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/42/stick01_01-6654bf57.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/42/stick01_01-6654bf57.jpg" alt="ピカチュウ" loading="lazy"></a></figure>
 
-趁着马上就要告别下北泽，<br>
+怀着对即将告别的下北泽的不舍之情，<br>
 
-我试着在外面拍了张照片。
+我特地拿到外面拍了张照片。
 
-还有这种。<br>
+此外我还做了这个。<br>
 
-大家知道这是什么吗？
+大家看得出这是什么吗？
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/42/stick01_02-40e86b71.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/42/stick01_02-40e86b71.jpg" alt="なにかな？" loading="lazy"></a></figure>
 
-答案是“红白机软件《昆蒂》的星星面板”。
+答案是“红白机游戏《昆蒂》里的星星面板”。
 
-请大家一定要好好看看 GF 主页的作品列表哦。<br>
+请大家打开 GF 官网的作品列表，<br>
 
-这种事就是 GAME FREAK 程序员的工作。才怪。
+好好仔细看一看哦。
 
-スティック！
+像这样拼玩具，就是 GAME FREAK 程序员的工作。才怪。
+
+以上，我是スティック！
 
 <br>
 </div>

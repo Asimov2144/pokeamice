@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 154
-gf_entry_title: 【影评随笔】星际迷航蓝光问世
+gf_entry_title: 【影评随笔】《星际迷航》蓝光版发售
 gf_archive: 2009-11
 gf_categories:
 - 日記
-summary: 增田顺一兴奋分享《星际迷航》蓝光，称赞其音效、音乐、剧本、画面与未来感，强烈推荐给读者。
-gf_translation_title: 【影评随笔】星际迷航蓝光问世
-gf_translation_summary: 增田顺一兴奋分享《星际迷航》蓝光，称赞其音效、音乐、剧本、画面与未来感，强烈推荐给读者。
+summary: 增田顺一兴奋分享2009年电影《星际迷航》蓝光版发售的消息，盛赞其音效、配乐、剧本、镜头叙事与未来感，并建议未看过该系列的读者先补威廉·夏特纳饰演舰长的旧作。
+gf_translation_title: 【影评随笔】《星际迷航》蓝光版发售
+gf_translation_summary: 增田顺一兴奋分享2009年电影《星际迷航》蓝光版发售的消息，盛赞其音效、配乐、剧本、镜头叙事与未来感，并建议未看过该系列的读者先补威廉·夏特纳饰演舰长的旧作。
 search: true
 source:
   title: 増田部長のめざめるパワー 第154回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-154
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -37,7 +37,7 @@ entities:
     - "增田顺一"
     - "威廉·夏特纳"
   works:
-    - "星际迷航：为何挑战"
+    - "星际迷航"
   organizations:
     - "Game Freak"
 
@@ -47,35 +47,35 @@ entities:
 
 ## 中文译文
 
-蓝光终于发售了！
+蓝光版终于发售了！
 
-《星际迷航：为何挑战》
+《星际迷航》（日版宣传语：“为何挑战”）
 
-真的太厉害了！
+真的太震撼了！
 
-制作得非常出色！
+拍得太出色了！
 
-光是开头的音效就让我起了一身鸡皮疙瘩！
+光是开场的音效就让我起了一身鸡皮疙瘩！
 
-片名出现时响起的音乐也让我起了一身鸡皮疙瘩！
+片名浮现时响起的配乐同样让我起了鸡皮疙瘩！
 
 完成度高得无可挑剔！
 
-哎呀，优秀的电影确实会给人带来刺激呢。
+哎呀，好电影确实让人深受启发呢。
 
-无论是场景、时代感，还是未来感等表现，都棒极了。
+无论是场景、时代感，还是未来感的呈现，都堪称一流。
 
-不只是靠旁白和文字，还能巧妙地把细节讲清楚，这一点也很厉害！
+不只依赖旁白和字幕，而是巧妙地把各种细节交代清楚，这一点也太厉害了！
 
-剧本的打磨、对白、画面、音乐，每一样都精彩无比！
+剧本的打磨、台词对话、画面、配乐，每一样都精彩绝伦！
 
-推荐大家看看！
+强烈推荐！
 
-※如果你还没看过《星际迷航》，
+※如果您还没看过《星际迷航》系列，
 
-建议先看威廉·夏特纳担任舰长的旧作，再来看这部。
+建议先看过威廉·夏特纳饰演舰长的旧作，再来看这部哦。
 
-下回再见咯！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

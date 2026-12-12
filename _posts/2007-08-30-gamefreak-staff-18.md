@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2007年夏威夷岛最热的一天
 gf_original_title: ハワイの島の、いちばんあつい日
 gf_translation_title: 【工作日志】2007年夏威夷岛最热的一天
 translation_available: true
-summary: 记录宝可梦卡牌游戏世界冠军赛现场，感受激烈对战、热烈气氛与夏威夷岛壮阔自然。
-translation_status: openai-machine-translated
+summary: 图形设计师小吉亲赴夏威夷岛，记录2007年宝可梦集换式卡牌游戏世界锦标赛的火热现场、杉森建与吉田宏信的签名会，以及岛上壮阔的自然风光。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ハワイの島の、いちばんあつい日
@@ -46,89 +46,89 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "杉森建"
-    - "吉田宏信"
+  - 小吉
+  - 杉森建
+  - 吉田宏信
   works:
-    - "宝可梦集换式卡牌游戏"
+  - 宝可梦集换式卡牌游戏
   organizations:
-    - "Game Freak"
+  - Game Freak
   events:
-    - "世界冠军赛 2007"
-
+  - 宝可梦世界锦标赛2007
 ---
 
 <div data-gf-language-panel="zh-CN">
-初次见面，我是 よっしー（小吉）～。
+初次见面，我是よっしー（小吉）呀。
 
 我在 GAME FREAK 担任图形设计师。<br>
 
-我的主要工作，是制作游戏画面。
+主要工作是制作游戏画面。
 
-除此之外，除了游戏画面，<br>
+不仅如此，除了游戏画面以外，<br>
 
-GAME FREAK 的图形设计师们，<br>
+GAME FREAK 的图形设计师团队，<br>
 
-也会为宝可梦卡牌游戏绘制插画哦～。
+也会为宝可梦卡牌游戏绘制插画哦。
 
-就是这样，<br>
+言归正传，<br>
 
-这次想和大家聊聊宝可梦卡牌游戏。
+这次就来和大家聊聊宝可梦卡牌游戏吧。
 
-这个月中旬，也就是 8 月 11～12 日，<br>
+本月中旬，也就是8月11日至12日，<br>
 
 宝可梦卡牌游戏的最高规格赛事<br>
 
-“世界冠军赛 2007”举办了。
+“世界锦标赛2007”盛大举行。
 
-举办地点是在夏威夷岛！
+举办地点就在夏威夷岛！
 
-来自世界 30 多个国家、一路赢过各国大赛的顶尖玩家齐聚一堂，<br>
+来自全球30多个国家、从各国大赛中脱颖而出的顶尖玩家齐聚一堂，<br>
 
-在这座炎热的南国岛屿上，展开了热烈无比的对战！
+在这座酷热的南国岛屿上，展开一场场火热激烈的对战！
 
-面对这样精彩的舞台，我，よっしー，亲自前往了现场。
+面对如此精彩的盛会，我よっしー亲自前往了现场观摩。
 
-现场会场。<br>
+在比赛现场。<br>
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/18/yoshi01_04-a08a73cf.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/18/yoshi01_04-a08a73cf.jpg" alt="ハワイ：ワールドチャンピオンシップ2007" loading="lazy"></a></figure>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/18/yoshi01_01-946572b7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/18/yoshi01_01-946572b7.jpg" alt="トロフィーとカード" loading="lazy"></a></figure><br>
-颁发给漂亮地赢得对战、一路过关斩将的玩家们的奖杯和卡牌。闪闪发亮！<br>
+颁发给一路过关斩将赢得比赛的优胜玩家的奖杯与卡牌，闪闪发亮！<br>
 
-看着那座奖杯入迷的，是 GAME FREAK 的<br>
+正对着这座奖杯看得入迷的，是 GAME FREAK 的<br>
 
-艺术总监杉森建和图形设计师吉田宏信。
+美术总监杉森建与图形设计师吉田宏信。
 
-两位这次还在卡牌大赛上举办了签名会哦～。
+两位在这次卡牌大赛上还举办了签名会哦。
 
-说到夏威夷岛，那当然就是壮阔的大自然！
+而说到夏威夷岛，当然少不了壮阔的大自然！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/18/yoshi01_02-ef27c10b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/18/yoshi01_02-ef27c10b.jpg" alt="雄大な自然" loading="lazy"></a></figure><br>
 
-亲眼看到火山喷发的遗迹和日落，我再次切身体会到大自然的辽阔，不禁深受感动。
+亲眼看到火山喷发的遗迹与壮丽的日落，我再次切身体会到大自然的辽阔无垠，不禁深受感动。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/18/yoshi01_03-934f51d6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/18/yoshi01_03-934f51d6.jpg" alt="ペトログラフ" loading="lazy"></a></figure><br>
 
-夏威夷古代人刻下并使用的岩刻文字（岩画）。<br>
+这是古代夏威夷人刻下并使用的岩刻文字（岩画）。<br>
 
-很有历史感呢。真是充满浪漫气息～。
+很有历史厚重感呢，真是充满浪漫气息呀。
 
-在卡牌大赛上活力十足的玩家们所散发出的热情，<br>
+亲身感受到卡牌大赛上神采奕奕的玩家们所散发出的热情，<br>
 
-还有夏威夷岛辽阔的大自然，我都亲身感受到了，
+以及夏威夷岛广袤壮阔的大自然，
 
-气温和情绪都热得不得了！
+无论是气温还是情绪，都热得不得了！
 
-能够遇见一个个充满活力的场景，经历各种各样的事情并为之感动，<br>
+能邂逅充满生机的场景，经历各种各样的事情并为之感动，<br>
 
-心灵也会变得更加丰盈，真好呢。
+心灵也会随之变得丰盈起来，真是件美好的事呢。
 
-今后，我也想把这么美好的点点滴滴，<br>
+今后，我也想把这样美好的养分，<br>
 
-不断地、尽可能多地加入到
+源源不断地多多融入每天的生活里——<br>
 
-每天的生活中去～
+再次深深感慨不已的よっしー如是想着。
 
-这是再次深深感慨到这一点的 よっしー。<br>
+<br>
 </div>
 
 <div data-gf-language-panel="ja" hidden>

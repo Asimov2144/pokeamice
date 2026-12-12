@@ -42,8 +42,8 @@ entities:
   - Pokémon GO
   - 宝可梦集换式卡牌游戏
   organizations:
-  - 株式会社ポケモン
-  - 台湾セブン-イレブン
+  - 宝可梦公司
+  - 台湾7-Eleven
 topics:
 - 海外拓展
 - 联名合作

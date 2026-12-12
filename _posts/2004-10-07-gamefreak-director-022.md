@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 22
-gf_entry_title: 【开发日记】2004年宝可梦新作开发
+gf_entry_title: 【开发日记】《宝可梦 钻石·珍珠》开发中
 gf_archive: 2004-10
 gf_categories:
 - 日記
-summary: 增田顺一记录任天堂DS发布会，并宣布GAME FREAK正在开发《宝可梦 钻石》和《宝可梦 珍珠》。
-gf_translation_title: 【开发日记】2004年宝可梦新作开发
-gf_translation_summary: 增田顺一记录任天堂DS发布会，并宣布GAME FREAK正在开发《宝可梦 钻石》和《宝可梦 珍珠》。
+summary: 增田顺一记录参加任天堂DS发布会的感受，并宣布 GAME FREAK 正在开发《宝可梦 钻石·珍珠》。
+gf_translation_title: 【开发日记】《宝可梦 钻石·珍珠》开发中
+gf_translation_summary: 增田顺一记录参加任天堂DS发布会的感受，并宣布 GAME FREAK 正在开发《宝可梦 钻石·珍珠》。
 search: true
 source:
   title: 増田部長のめざめるパワー 第22回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-022
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -53,27 +53,27 @@ entities:
 
 今天，我去参加了任天堂DS的发布会。
 
-再次切身感受到，这是一款配备了各种游玩工具、能让梦想不断延展的硬件。
+我再次切身感受到，这是一台配备了多种游玩道具、能让梦想不断延展的游戏主机。
 
 感觉非常棒。
 
-正如本次发布会上，宝可梦公司的石原先生宣布的那样，
+正如宝可梦公司的石原先生在本次发布会上公布的那样，
 
-宝可梦 钻石
+《宝可梦 钻石》
 
-宝可梦 珍珠
+《宝可梦 珍珠》
 
 目前正在 GAME FREAK 开发中。
 
 虽然现在还什么都不能说，
 
-但为了制作出究极的宝可梦游戏，我们正日夜努力着。
+但为了打造出究极的宝可梦游戏，我们正日以继夜地努力着。
 
-不，真的非常有趣哦。
+说真的，真的非常好玩哦。
 
-请大家继续支持我们！
+还请大家多多支持我们！
 
-那么，再见！
+那么，回见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

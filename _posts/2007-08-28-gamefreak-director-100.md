@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 100
-gf_entry_title: 【开发日记】2007年宝可梦天气机制
+gf_entry_title: 【开发日记】第100回纪念：宝可梦天气机制
 gf_archive: 2007-08
 gf_categories:
 - ポケモン
-summary: 增田庆祝专栏第100回，分享《钻石·珍珠》中让全世界玩家同日经历相同天气的小设计。
-gf_translation_title: 【开发日记】2007年宝可梦天气机制
-gf_translation_summary: 增田庆祝专栏第100回，分享《钻石·珍珠》中让全世界玩家同日经历相同天气的小设计。
+summary: 增田顺一庆祝专栏迎来第100回，分享《宝可梦 钻石·珍珠》中让全世界玩家在同一天迎来相同天气的小巧思，希望大家借此打开现实中的交流话题。
+gf_translation_title: 【开发日记】第100回纪念：宝可梦天气机制
+gf_translation_summary: 增田顺一庆祝专栏迎来第100回，分享《宝可梦 钻石·珍珠》中让全世界玩家在同一天迎来相同天气的小巧思，希望大家借此打开现实中的交流话题。
 search: true
 source:
   title: 増田部長のめざめるパワー 第100回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-100
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -46,37 +46,39 @@ entities:
 
 ## 中文译文
 
-大家一直以来都在阅读我的专栏，谢谢你们！！
+第100回纪念！
 
-所以，这次我怀着感激之情，公开一个特别的宝可梦钻石·珍珠小话题！
+谢谢大家一直以来阅读我的专栏！！
+
+因此，怀着感激之情，这次我要公开一个关于《宝可梦 钻石·珍珠》的特别小趣闻！
 
 每天都在玩的朋友，可能已经知道了……
 
-钻石·珍珠里有一个会改变天气的机制！
+在《宝可梦 钻石·珍珠》里，有着天气会发生变化的机制！
 
-北美和欧洲也已经发售了钻石·珍珠，
+北美和欧洲也已经发售了《宝可梦 钻石·珍珠》，
 
-而且那里也采用了同样条件下的天气机制。
+而且同样内置了完全相同条件的天气机制。
 
-也就是说！
+这就意味着！
 
-换句话说，
+也就是说，
 
-全世界的玩家在同一天会遇到同样的天气。
+全世界通用，大家在同一天会迎来相同的天气。
 
-这是一个能让大家用全世界通用的话题，说出“○○○市在几月几日会下大雪，对吧”的机制。
+这是一个能让全世界玩家用共同语言说出“○○○市几月几日会下大雪呢”的机制。
 
-虽然只是一个小小的设计，但和朋友一起玩的人，
+虽然只是个小小的机制，但正在和朋友一起玩的话，
 
-不妨聊聊天气的话题。
+不妨试着聊一聊天气的话题。
 
-说不定会有一些和平时不一样的新发现。
+说不定会有和平时不太一样的新发现。
 
-这也是一种不把游戏世界封闭起来，
+这也是为了不局限于游戏世界之内，
 
-而是让大家享受交流的小机关。
+而是让大家享受交谈乐趣的一个小巧思。
 
-那么，回头见！
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

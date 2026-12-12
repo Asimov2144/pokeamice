@@ -39,7 +39,7 @@ entities:
   works:
   - 宝可梦 太阳·月亮
   organizations:
-  - GAME FREAK
+  - Game Freak
   - Kotaku
 summary: 2016年10月 Kotaku 专访增田顺一，针对当年《Pokémon Uranium》等粉丝同人游戏遭 DMCA 下架风波询问 Game Freak 的看法；增田表示理解并欣赏创作者的乐趣，甚至笑邀有才华的同人开发者前来 Game Freak 应聘。
 parallel_items:

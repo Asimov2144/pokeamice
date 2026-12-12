@@ -39,7 +39,7 @@ entities:
   - 宝可梦 太阳·月亮
   - 宝可梦 究极之日·究极之月
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: projectstory-pokemon
   version: '2019-12-11'

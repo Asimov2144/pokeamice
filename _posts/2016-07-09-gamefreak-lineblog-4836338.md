@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年日本博览会见闻
+title: 【活动】2016年Japan Expo见闻
 date: '2016-07-09'
 permalink: /gamefreak-director/lineblog-4836338/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4836338
-gf_entry_title: 【活动】2016年日本博览会见闻
+gf_entry_title: 【活动】2016年Japan Expo见闻
 gf_original_title: Japan Expo見学！
 gf_archive: 2016-07
 gf_categories:
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016年日本博览会见闻
+gf_translation_title: 【活动】2016年Japan Expo见闻
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一结束采访后参观日本博览会，感受现场人潮、宝可梦展区与丰富的日本文化展示。
-description: 增田顺一结束采访后参观日本博览会，感受现场人潮、宝可梦展区与丰富的日本文化展示。
+translation_status: proofread
+summary: 增田顺一在结束媒体采访后再度走进Japan Expo 2016会场参观，记录了人山人海的任天堂展位、《宝可梦 欧米伽红宝石·阿尔法蓝宝石》专区、KUROKAWA漫画展台以及Cosplay与传统工艺等日本文化展示，并分享了从海外视角重新观察日本文化的启发。
+description: 增田顺一在结束媒体采访后再度走进Japan Expo 2016会场参观，记录了人山人海的任天堂展位、《宝可梦 欧米伽红宝石·阿尔法蓝宝石》专区、KUROKAWA漫画展台以及Cosplay与传统工艺等日本文化展示，并分享了从海外视角重新观察日本文化的启发。
 search: true
 source:
   title: 増田順一 公式ブログ · Japan Expo見学！
@@ -35,18 +35,24 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
+  - KUROKAWA
+  events:
+  - Japan Expo 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">昨天</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">活动结束后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">有5家媒体采访</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接受了5家媒体的采访</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会场结束后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为是在那之后去参观的……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">闭馆之后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我才去参观的……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4836338/001-c75e4b35e9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4836338/001-c75e4b35e9.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -54,14 +60,14 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这样的话</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">果然</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也不能算是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">参观过Japan Expo了啊……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">心想这样的话</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">果然还是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">算不上真正参观过</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Japan Expo啊……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天也去看看！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天又去逛了一趟！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4836338/002-0238fd52b8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4836338/002-0238fd52b8.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -73,7 +79,7 @@ entities:
 <br>
 
 
-人山人海！人！人！
+人山人海！人！人！人！
 
 <br>
 
@@ -82,7 +88,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4836338/004-ec5a0a809d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4836338/004-ec5a0a809d.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-Nintendo的展位也有！
+也有任天堂的展位！
 
 <br>
 
@@ -91,7 +97,7 @@ Nintendo的展位也有！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4836338/005-f7bd369665.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4836338/005-f7bd369665.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-欧米伽红宝石·阿尔法蓝宝石的专区也有！
+还有《欧米伽红宝石·阿尔法蓝宝石》的专区！
 
 <br>
 
@@ -110,9 +116,9 @@ Nintendo的展位也有！
 
 
 游戏、动画、漫画自不必说，
-服装、刀、毛绒玩偶、手办、
-Cosplay、日本料理、传统工艺，
-应有尽有！！
+从服装、日本刀、毛绒玩偶、手办，
+到Cosplay、日本料理、传统工艺，
+包罗万象！！
 
 <br>
 
@@ -126,14 +132,14 @@ Cosplay、日本料理、传统工艺，
 <br>
 
 
-舞台也有
+还有舞台
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4836338/007-5421bf6a16.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4836338/007-5421bf6a16.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
 
-Cosplay舞台，KITSUNÉ这个名字起得真棒！
+Cosplay舞台，起名为“KITSUNÉ”真是太妙了！
 
 
 
@@ -146,7 +152,7 @@ Cosplay舞台，KITSUNÉ这个名字起得真棒！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4836338/008-9050f920da.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4836338/008-9050f920da.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-还有身穿和服表演舞蹈的舞台！
+还有身穿和服表演传统舞蹈的舞台！
 
 
 <br>
@@ -158,7 +164,7 @@ Cosplay舞台，KITSUNÉ这个名字起得真棒！
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4836338/009-600e5dec52.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4836338/009-600e5dec52.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 
-在宝可梦漫画方面一直给予帮助的KUROKAWA先生
+在宝可梦漫画出版方面一直关照我们的KUROKAWA
 <br>
 
 
@@ -169,16 +175,16 @@ Cosplay舞台，KITSUNÉ这个名字起得真棒！
 
 
 
-啊——
-收获真大！
-也让我了解到日本在别人眼中是什么样子！
+哎呀——
+真是长见识了！
+让我了解到外界是如何看待日本的！
 
 <br>
 
 
-从日本以外的角度来看，
+从海外的视角看日本，
 手办和传统工艺
-似乎也变得很接近了！
+竟然会显得如此相近呢！
 
 <br>
 
@@ -188,13 +194,13 @@ Cosplay舞台，KITSUNÉ这个名字起得真棒！
 
 
 Japan Expo，
-谢谢你们！
-我受到了很多很好的刺激！
+非常感谢！
+我收获了许许多多很棒的启发！
 
 <br>
 
 
-现在要回日本了！
+我现在就要回日本了！
 
 <br>
 
@@ -203,7 +209,7 @@ Japan Expo，
 <br>
 
 
-下回再见！
+Ciao！
 
 <br></div>
 

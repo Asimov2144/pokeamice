@@ -38,8 +38,8 @@ entities:
   people: []
   works: []
   organizations:
-  - 株式会社ポケモン
-  - 一般財団法人ポケモン・ウィズ・ユー財団
+  - 宝可梦公司
+  - Pokémon with You 财团
   - 石川県
 topics:
 - 社会贡献

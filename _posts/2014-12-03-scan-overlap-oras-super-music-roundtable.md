@@ -58,10 +58,10 @@ entities:
   - 宝可梦 红宝石·蓝宝石
   - 宝可梦 X·Y
   organizations:
-  - GAME FREAK
+  - Game Freak
   - OVERLAP
   - SPICA MUSICA
-  - The Pokémon Company
+  - 宝可梦公司
 workflow:
   fetch: local-scan-visual
   translation: human-assisted

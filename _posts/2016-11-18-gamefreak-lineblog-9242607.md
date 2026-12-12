@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦日发售
+title: 【活动】2016年《宝可梦 太阳·月亮》发售
 date: '2016-11-18'
 permalink: /gamefreak-director/lineblog-9242607/
 categories:
@@ -18,7 +18,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9242607
-gf_entry_title: 【活动】2016年宝可梦日发售
+gf_entry_title: 【活动】2016年《宝可梦 太阳·月亮》发售
 gf_original_title: ポケモン サン・ムーン発売！
 gf_archive: 2016-11
 gf_categories: []
@@ -28,11 +28,11 @@ gf_source_tags:
 - 発売日
 - ポケットモンスター
 - ポケモンセンター
-gf_translation_title: 【活动】2016年宝可梦日发售
+gf_translation_title: 【活动】2016年《宝可梦 太阳·月亮》发售
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一来到宝可梦中心，与大家庆祝《宝可梦 太阳·月亮》发售，分享现场活动与冒险启程的喜悦。
-description: 增田顺一来到宝可梦中心，与大家庆祝《宝可梦 太阳·月亮》发售，分享现场活动与冒险启程的喜悦。
+translation_status: proofread
+summary: 增田顺一与总监大森滋在《宝可梦 太阳·月亮》发售当天清晨造访宝可梦中心 Mega东京与玩家一同倒计时，并携手特别嘉宾小岛瑠璃子及歌手YUPPA举办发售日活动，感谢玩家一直以来的等待与支持。
+description: 增田顺一与总监大森滋在《宝可梦 太阳·月亮》发售当天清晨造访宝可梦中心 Mega东京与玩家一同倒计时，并携手特别嘉宾小岛瑠璃子及歌手YUPPA举办发售日活动，感谢玩家一直以来的等待与支持。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン サン・ムーン発売！
@@ -42,91 +42,97 @@ source:
 entities:
   people:
   - 增田顺一
+  - 大森滋
+  - 小岛瑠璃子
+  - YUPPA
   works:
   - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心MEGA东京
+  events:
+  - 宝可梦 太阳·月亮发售日活动
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/001-599f1caeb1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/001-599f1caeb1.webp" alt="IMG_8077.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">特别嘉宾是小岛瑠璃子小姐！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">2016年11月18日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在日本和北美</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在日本和北美，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">正式发售啦！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（欧洲是23日，再等一等哦）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（欧洲地区是23日，请再等一等哦）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天一大早</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就想和大家一起</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">热闹庆祝一番</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">热闹庆祝一番，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">所以来到了宝可梦中心 Mega东京！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/002-599a752446.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/002-599a752446.webp" alt="IMG_8021.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到入口处竟然有索尔迦雷欧和露奈雅拉！</div>
-<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/003-0396862e9b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/003-0396862e9b.webp" alt="IMG_8022.JPG" loading="lazy" width="1600" height="1200"></a></figure>和导演大森君一起被露奈雅拉包围了w
+<div class="gf-lineblog-line gf-lineblog-line--center">入口处居然摆着索尔迦雷欧和露奈雅拉！</div>
+<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/003-0396862e9b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/003-0396862e9b.webp" alt="IMG_8022.JPG" loading="lazy" width="1600" height="1200"></a></figure>和总监大森君一起被露奈雅拉环抱住（笑）
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 <br>
-听说早上8点开门，所以就和大家一起倒计时！<br>
+听说早上8点开门，所以就和大家一起倒计时了！<br>
 <br>
-谢谢大家特地赶来！</div>
+谢谢专程赶来的各位！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/004-0513096dd9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/004-0513096dd9.webp" alt="IMG_8101.PNG" loading="lazy" width="1536" height="1536"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">随后，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在附近的喷泉广场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也举行了发售日活动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也举办了发售日活动！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/005-509dd155b2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/005-509dd155b2.webp" alt="IMG_8037.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/006-501564e3e7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/006-501564e3e7.webp" alt="IMG_8036.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">导演也换成了大森君<br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">伴随着全新的价值观</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和许多工作人员共同打造的作品</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">本作也改由大森君担任总监，<br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">怀着全新的价值观，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">与众多工作人员共同打造而成</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">构筑出了一个全新的世界</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">构筑起了一个全新的世界</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/007-796d7ffbe0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/007-796d7ffbe0.webp" alt="IMG_8054.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">小岛小姐扮演主角的样子也很棒！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">小岛小姐一身主角装扮也非常好看！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谜拟丘之歌也首次公开演唱</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《谜拟丘之歌》也迎来首次现场演唱，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">由YUPPA小姐倾情献唱</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的是一场非常棒的发售日活动！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">小岛小姐、YUPPA小姐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真的成为了一场非常棒的发售日活动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">小岛小姐、YUPPA小姐，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常感谢你们！</div>
 <br>
 <br>
 <br>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我一直觉得很不可思议</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但像这样正式面向世人推出后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总会有一些切实的感受</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我每次都觉得很不可思议，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每当作品像这样正式面世时，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总会有深切的实感</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">那就是……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">竟然有这么多人一直在等待</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直支持着我们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢大家！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">原来有这么多人一直在等待着我们，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直在支持着我们，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真的由衷感谢大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让你们久等了！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">希望大家能够</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">尽情享受这场冒险</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就再好不过了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">久等了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">如果大家能不急不躁、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">尽情享受这场冒险，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那就再好不过了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那么</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田我也要出发去冒险啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那么，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田我也要踏上冒险之旅啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9242607/008-456876bc8a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9242607/008-456876bc8a.webp" alt="FullSizeRender.jpg" loading="lazy" width="1600" height="1376"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">火斑喵，请多关照啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

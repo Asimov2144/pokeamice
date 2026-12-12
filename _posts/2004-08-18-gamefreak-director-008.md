@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 8
-gf_entry_title: 【开发日记】2004年游戏现场构想
+gf_entry_title: 【开发日记】打造“游戏现场空间”的构想
 gf_archive: 2004-08
 gf_categories:
 - 日記
-summary: 增田畅想打造一个能试玩作品、与玩家交流、举办签名会并提供夜间酒饮的游戏现场空间。
-gf_translation_title: 【开发日记】2004年游戏现场构想
-gf_translation_summary: 增田畅想打造一个能试玩作品、与玩家交流、举办签名会并提供夜间酒饮的游戏现场空间。
+summary: 增田顺一畅想打造一个能试玩历代作品、与玩家面对面交流、举办美术设计师签名会并在夜间提供酒饮的游戏现场空间。
+gf_translation_title: 【开发日记】打造“游戏现场空间”的构想
+gf_translation_summary: 增田顺一畅想打造一个能试玩历代作品、与玩家面对面交流、举办美术设计师签名会并在夜间提供酒饮的游戏现场空间。
 search: true
 source:
   title: 増田部長のめざめるパワー 第8回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-008
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -48,45 +48,45 @@ entities:
 
 原本就非常喜欢音乐的我，
 
-总觉得游戏里还缺了点什么！
+总觉得游戏领域里还缺了点什么！
 
 没错，
 
-就是现场感！
+就是 Live 演出！
 
-对于创作游戏的人来说，需要现场感！
+对于创作游戏的人来说，同样需要 Live 演出！
 
 怎么说呢，现在总有种只是在卖 CD 的感觉。
 
-我想，很多创作者应该都有这种感受。
+我想，很多创作者应该都有同感。
 
-很难有切身感。
+很难有真切的实感。
 
-也很难感受到自己正在创作作品所肩负的责任。
+也很难切实感受到创作一部作品所肩负的责任。
 
-于是，我稍微想了想！
+于是，我稍微构想了一下！
 
-・打造一个可以游玩的空间……
+- 打造一个可以游玩的空间……
 
-・把 GAME FREAK 过去的作品全部摆出来……
+- 把 GAME FREAK 过去的作品全部摆出来……
 
-・喜欢哪款游戏，就能尽情玩哪款……
+- 喜欢哪款游戏，就能尽情玩个痛快……
 
-・创作者和玩家可以一起聊天……
+- 创作者和玩家可以坐在一起聊天……
 
-・偶尔还可以举办什么平面设计师签名会……
+- 偶尔还可以办办美术设计师签名会之类的……
 
-・到了晚上，当然还要有可以喝酒的空间……
+- 到了晚上，当然还要有可以喝酒的空间……
 
 哦！
 
-感觉还挺不错的。
+感觉还挺不错的嘛。
 
-就是这样一个能让全体员工一起感受现场感和一体感的地方。
+就是这样一个能让全体员工一起体会现场感与一体感的地方。
 
-我真想打造这样的地方啊。
+我真想打造这样一个地方啊。
 
-不过，也不知道会不会有人来。
+虽说有点担心会不会有人来。
 
 总有一天一定要实现！！！
 

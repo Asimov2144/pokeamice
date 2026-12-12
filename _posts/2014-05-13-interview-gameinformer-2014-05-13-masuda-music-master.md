@@ -59,7 +59,7 @@ entities:
   - 宝可梦 心金·魂银
   - 宝可梦竞技场
   organizations:
-  - GAME FREAK
+  - Game Freak
   - 任天堂
   - Creatures
 mentions:

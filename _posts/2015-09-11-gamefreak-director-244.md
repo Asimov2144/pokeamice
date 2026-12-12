@@ -15,14 +15,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 244
-gf_entry_title: 【开发日记】2015年公布宝可梦GO
+gf_entry_title: 【开发日记】2015年《Pokémon GO》正式公布
 gf_archive: 2015-09
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田顺一分享《宝可梦GO》公布后的喜悦，介绍团队如何打破传统并携手Niantic，为全球玩家打造全新的冒险体验。
-gf_translation_title: 【开发日记】2015年公布宝可梦GO
-gf_translation_summary: 增田顺一分享《宝可梦GO》公布后的喜悦，介绍团队如何打破传统并携手Niantic，为全球玩家打造全新的冒险体验。
+summary: 增田顺一分享《Pokémon GO》正式公布后的欣喜与感动，介绍自己参与世界观构建、游戏设计与音乐创作的心得，并表达携手Niantic面向宝可梦20周年打造位置信息游戏佳作的决心。
+gf_translation_title: 【开发日记】2015年《Pokémon GO》正式公布
+gf_translation_summary: 增田顺一分享《Pokémon GO》正式公布后的欣喜与感动，介绍自己参与世界观构建、游戏设计与音乐创作的心得，并表达携手Niantic面向宝可梦20周年打造位置信息游戏佳作的决心。
 search: true
 source:
   title: 増田部長のめざめるパワー 第244回
@@ -30,8 +30,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2015/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-244
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -49,67 +49,67 @@ entities:
 
 ## 中文译文
 
-终于能够公布《宝可梦GO》了。
+终于能够正式公布《Pokémon GO》了。
 
 <p class="gf-director-spacer"></p>
 
-我的推特上收到了来自世界各地的留言：
+我的Twitter上收到了来自世界各地的留言：
 
-「非常期待！好兴奋！」
+“超级期待！太让人兴奋了！”
 
-「想马上出发去冒险！」
+“恨不得立刻出发去冒险！”
 
-「小时候的梦想终于变成现实了」
+“小时候的梦想终于变成了现实”
 
-等等……
+诸如此类……
 
-大家送来了许许多多令人开心的话语。
+收到了许许多多令人欣喜的话语。
 
 <p class="gf-director-spacer"></p>
 
-能够得到大家的支持，对我来说是最强大的动力。
+大家的支持，比什么都更能给我带来力量。
 
-作为一个创作者，没有什么比这更让人感到安心和振奋了。
+作为一名创作者，没有什么比这更令人倍感安心与鼓舞的了。
 
 我真的很幸福。
 
-大家，真的非常感谢你们！
+各位，真的非常感谢你们！
 
 <p class="gf-director-spacer"></p>
 
-在《宝可梦GO》中，我参与了世界观构建、游戏设计和音乐方面的工作，
+在《Pokémon GO》的开发中，我参与了世界观构建、游戏设计与音乐创作，
 
-我们打破并拆解宝可梦世界观和游戏设计中的常识，再通过全新的设计，
+我们破除并拆解了过往宝可梦世界观与游戏设计的固有常识，再以全新的设计加以重构，
 
-把它制作成一款可以作为位置类游戏来享受的作品。
-
-<p class="gf-director-spacer"></p>
-
-虽然开发还将继续很长一段时间，
-
-但为了让全世界的大家都能玩得开心，
-
-我会和Niantic一起，继续打造最棒的作品。
+将其打造成一款能够作为位置信息游戏来尽情享受的作品。
 
 <p class="gf-director-spacer"></p>
 
-无论是全世界的宝可梦粉丝、全世界的Ingress粉丝，还是从未玩过宝可梦的人。
+开发工作仍将持续很长一段时间，
 
-我都希望能够认真做好这款作品，让所有人都能享受其中。
+但为了让全世界的玩家们都能乐在其中，
 
-<p class="gf-director-spacer"></p>
-
-面向宝可梦20周年，寄托着对大家的感谢之情。
+我会继续与Niantic携手，全力打造最出色的作品。
 
 <p class="gf-director-spacer"></p>
 
-预计于2016年在智能手机（iOS、Android）上发布。
+无论是全世界的宝可梦粉丝、全世界的Ingress粉丝，还是从未玩过宝可梦的朋友，
+
+我都希望能踏踏实实地打磨这部作品，让每一个人都能感受到其中的乐趣。
+
+<p class="gf-director-spacer"></p>
+
+面向即将到来的宝可梦20周年，寄托着对大家满满的感激之情。
+
+<p class="gf-director-spacer"></p>
+
+本作预定于2016年登陆智能手机平台（iOS、Android）。
 
 敬请期待！
 
 <img src="/assets/images/gamefreak-director/archive/244/multi/0911_002.jpg" alt="" loading="lazy">
 
-发布会视频（资料：日语 / 音频：日语、英语）
+发布会影像（资料：日语 / 音频：日语、英语）
 
 [http://www.pokemon.com/us/pokemon-news/news-from-the-pokemon-go-announcement/#](http://www.pokemon.com/us/pokemon-news/news-from-the-pokemon-go-announcement/##)
 

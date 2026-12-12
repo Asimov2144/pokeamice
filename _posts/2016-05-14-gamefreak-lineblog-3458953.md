@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年替身可达鸭签名会
+title: 【日记】2016年东京湾签名会替身主题休息室
 date: '2016-05-14'
 permalink: /gamefreak-director/lineblog-3458953/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3458953
-gf_entry_title: 【日记】2016年替身可达鸭签名会
+gf_entry_title: 【日记】2016年东京湾签名会替身主题休息室
 gf_original_title: みがわりな控室
 gf_archive: 2016-05
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【日记】2016年替身可达鸭签名会
+gf_translation_title: 【日记】2016年东京湾签名会替身主题休息室
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在宝可梦中心东京湾举行签名会，后台还准备了替身可达鸭主题的可爱周边。
-description: 增田顺一在宝可梦中心东京湾举行签名会，后台还准备了替身可达鸭主题的可爱周边。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心东京湾举办签名会时，分享了工作人员精心布置的休息室，展示可爱的“替身”主题周边、替身可达鸭拼图与随行杯，还换上替身连帽衫拍照致谢。
+description: 增田顺一在宝可梦中心东京湾举办签名会时，分享了工作人员精心布置的休息室，展示可爱的“替身”主题周边、替身可达鸭拼图与随行杯，还换上替身连帽衫拍照致谢。
 search: true
 source:
   title: 増田順一 公式ブログ · みがわりな控室
@@ -38,16 +38,19 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心东京湾
+  events:
+  - 宝可梦中心东京湾签名会
 ---
 
 <br>
-今天
+今天，
 
 增田的签名会
 
 在宝可梦中心东京湾
 
-举行啦！
+顺利举行啦！
 
 <br>
 
@@ -55,9 +58,9 @@ entities:
 <br>
 
 
-今天也是
+而且今天正好也是
 
-“替身”主题商品的
+“替身”主题周边的
 
 发售日……
 
@@ -86,7 +89,7 @@ entities:
 
 <br>
 
-后台里
+在休息室里，
 
 宝可梦中心东京湾的
 
@@ -94,7 +97,7 @@ entities:
 
 为我准备了
 
-非常棒的布置！
+超棒的布置！
 
 <br>
 
@@ -108,13 +111,13 @@ entities:
 <br>
 
 
-替身可达鸭拼图
+替身可达鸭拼图，
 
-背面还有工作人员的留言！
+背面还有工作人员写给我的留言！
 
 <br>
 
-替身可达鸭随行杯！
+还有替身可达鸭随行杯！
 
 <br>
 
@@ -128,7 +131,7 @@ entities:
 
 替身可达鸭
 
-好可爱！
+真可爱！
 
 <br>
 
@@ -139,9 +142,9 @@ entities:
 <br>
 
 
-所以呢
+于是呢，
 
-增田也换了身衣服（笑）
+增田我也换了身衣服（笑）
 
 <br>
 
@@ -162,7 +165,7 @@ entities:
 
 宝可梦中心东京湾的
 
-工作人员们，谢谢你们！
+各位工作人员，谢谢你们！
 
 
 <br>
@@ -176,7 +179,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br>
 <br>

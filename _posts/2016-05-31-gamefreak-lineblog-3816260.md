@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016京都岚山学习会
+title: 【日记】2016京都学习会（一）
 date: '2016-05-31'
 permalink: /gamefreak-director/lineblog-3816260/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3816260
-gf_entry_title: 【日记】2016京都岚山学习会
+gf_entry_title: 【日记】2016京都学习会（一）
 gf_original_title: 京都勉強会 その1
 gf_archive: 2016-05
 gf_categories:
 - 勉強
 gf_source_tags: []
-gf_translation_title: 【日记】2016京都岚山学习会
+gf_translation_title: 【日记】2016京都学习会（一）
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在老师带领下，增田顺一首次游览京都岚山，体验禅寺、坐船、美食与艺伎相伴的非日常时光。
-description: 在老师带领下，增田顺一首次游览京都岚山，体验禅寺、坐船、美食与艺伎相伴的非日常时光。
+translation_status: proofread
+summary: 在老师安排下，增田顺一首次前往京都岚山参加学习会，走访天龙寺与宝严院、体验坐禅，随后泛舟听笛、品尝岚山吉兆料理，度过难忘的非日常时光。
+description: 在老师安排下，增田顺一首次前往京都岚山参加学习会，走访天龙寺与宝严院、体验坐禅，随后泛舟听笛、品尝岚山吉兆料理，度过难忘的非日常时光。
 search: true
 source:
   title: 増田順一 公式ブログ · 京都勉強会 その1
@@ -41,35 +41,35 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">要创造出东西</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">需要了解各种事情，也需要亲身体验！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">要创作作品，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">了解各种事物和亲身体验同样必不可少！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日常生活可以由自己创造</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但非日常的体验，自己却很难创造出来……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">日常生活固然可以自己营造，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">但非日常却很难靠自己创造出来……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这一次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">多亏一位老师的尽心安排</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这一次，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">承蒙一位老师的倾力安排，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我们得以体验一番非日常！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">首先</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从四条大宫站搭上岚电</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">首先，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从四条大宫站搭乘岚电，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">出发前往岚山</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">其实对增田来说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这还是人生第一次去岚山！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">其实对增田来说，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这还是人生第一次来岚山！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">首先来到的是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最先来到的是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">天龙寺</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/001-1298cdc5a5.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/001-1298cdc5a5.webp" alt="" loading="lazy" width="636" height="850"></a></figure>
 
-足利尊氏为悼念后醍醐天皇的亡灵
+足利尊氏为告慰后醍醐天皇之灵，
 
 于1339年创建的禅寺
 
@@ -79,7 +79,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/002-cea03cb7e4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/002-cea03cb7e4.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-庭院太棒了！
+庭园太棒了！
 
 <br>
 
@@ -97,7 +97,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/004-f8c01ee6a5.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/004-f8c01ee6a5.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-枫叶深浅不一的绿色也很美！
+枫叶深浅交错的绿意也很美！
 
 
 <br>
@@ -111,7 +111,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/005-6d1577b03c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/005-6d1577b03c.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
-一切都像画一样！
+处处都美如画卷！
 
 <br>
 
@@ -132,8 +132,8 @@ entities:
 <br>
 
 
-然后当然
-不只是参观……
+而且当然
+不只是参观游览……
 
 <br>
 
@@ -146,7 +146,7 @@ entities:
 <br>
 
 
-参禅也……
+还体验了参禅……
 
 <br>
 
@@ -155,14 +155,14 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/006-9248b6e2b7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/006-9248b6e2b7.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-比如，人为什么活着……之类的问题
+比如“人为什么活着……”之类
 
 <br>
 
 
-老师把这些深奥的话题
-讲得浅显易懂
-而且还非常有趣！
+深奥的话题，都为我们讲得
+浅显易懂，
+而且风趣幽默！
 
 <br>
 
@@ -171,7 +171,7 @@ entities:
 <br>
 
 
-坐禅也好，听讲也好
+无论是坐禅还是听讲，
 都让我受益匪浅！
 
 <br>
@@ -210,14 +210,14 @@ entities:
 <br>
 
 
-接下来是
+下一站是
 宝严院
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/007-8805f5bddc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/007-8805f5bddc.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
 
-苔藓很多，也很有京都的感觉
+苔藓繁茂的样子也很有京都风韵，
 大概是因为湿度很高吧
 
 
@@ -228,7 +228,7 @@ entities:
 <br>
 
 
-这样看着京都……
+这样细看京都……
 
 <br>
 
@@ -237,15 +237,15 @@ entities:
 <br>
 
 
-建筑并不是只作为建筑物
+建筑并不只是作为建筑本身
 单独存在……
 
 <br>
 
 
-建筑与植物
-彼此交织相乘
-共同构成了一幅景色
+而是建筑与植物
+相乘相融，
+共同造就了一幅绝美的风景呢
 真的太棒了！
 太美了！
 
@@ -260,13 +260,13 @@ entities:
 <br>
 
 
-然后
+接着
 前往岚山山脚
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/008-9d188bcb3b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/008-9d188bcb3b.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-原来岚山比想象中坡度还陡啊！
+岚山的山势比想象中还要陡峭！
 
 
 
@@ -283,7 +283,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/009-b8ee52cb5e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/009-b8ee52cb5e.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-首先上船！
+先上船！
 
 <br>
 
@@ -296,17 +296,17 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/010-f885bfa417.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/010-f885bfa417.webp" alt="" loading="lazy" width="946" height="944"></a></figure>
 
-祇园  有佳子小姐
+祇园 有佳子小姐
 
 <br>
 
 
-和美丽的艺伎小姐交谈……
+与美丽的艺伎小姐交谈……
 
 <br>
 
 
-聆听笛子的演奏……
+聆听笛子演奏……
 
 <br>
 
@@ -319,20 +319,20 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/011-386873b218.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/011-386873b218.webp" alt="" loading="lazy" width="916" height="1020"></a></figure>
 
-祇园  槇子小姐
+祇园 槙子小姐
 
 
 <br>
 
 
-享受船、河流、交谈、美酒
+享受小舟、河流、谈笑、美酒
 以及音乐……
 
 <br>
 
 
-人生第一次体验到的
-奢侈时光！
+人生首次体验到的
+奢华时光！
 
 <br>
 
@@ -341,7 +341,7 @@ entities:
 <br>
 
 
-这真是一次来自异次元世界的
+这简直是一次来自异次元世界的
 体验！
 
 <br>
@@ -355,7 +355,7 @@ entities:
 <br>
 
 
-然后……
+接着……
 
 <br>
 
@@ -368,7 +368,7 @@ entities:
 <br>
 
 
-更进一步！
+不仅如此！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/012-21a015d82e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/012-21a015d82e.webp" alt="" loading="lazy" width="1136" height="1132"></a></figure>
@@ -381,10 +381,10 @@ entities:
 <br>
 
 
-这下可不能马虎
+这回可不能马虎，
 
 
-吃饭礼仪也提前学习了一番（笑）
+连用餐礼仪都提前学习了一番（笑）
 
 <br>
 
@@ -400,25 +400,25 @@ entities:
 <br>
 
 
-在老师的带领下
+经由老师引领见识到的
 
 京都的历史
 
 京都的文化
 
-京都的美好
+京都的美妙之处
 
 <br>
 
 
-这一切
+一切都
 
-都远远超出了我的想象！
+远远超出了我的想象！
 
 <br>
 
 
-人生中处处都是第一次（笑）
+全都是人生头一回的体验（笑）
 
 
 
@@ -434,7 +434,7 @@ entities:
 <br>
 
 
-这个景色真不错啊！
+这番景色真迷人啊！
 
 <br>
 
@@ -443,9 +443,9 @@ entities:
 <br>
 
 
-艺伎小姐
-有佳子小姐、槇子小姐
-谢谢你们！
+艺伎
+有佳子小姐、槙子小姐，
+非常感谢你们！
 
 <br>
 
@@ -454,15 +454,7 @@ entities:
 <br>
 
 
-下回再见啦！
-
-<br>
-
-
-
-<br>
-
-
+Ciao！
 
 <br>
 
@@ -475,8 +467,16 @@ entities:
 <br>
 
 
-（附赠内容）
-详细介绍天龙寺！
+
+<br>
+
+
+
+<br>
+
+
+（小花絮）
+天龙寺详细介绍！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3816260/014-451876946a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3816260/014-451876946a.webp" alt="" loading="lazy" width="474" height="540"></a></figure></div>

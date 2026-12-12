@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年美国时差反应
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录前往美国后的严重时差，查到东西行差异与年龄影响，决定靠阳光和月光调整作息。
-description: 记录前往美国后的严重时差，查到东西行差异与年龄影响，决定靠阳光和月光调整作息。
+translation_status: proofread
+summary: 增田顺一记录自己从美国返回后遭遇严重时差反应的经历，晒出爱猫Kiki打瞌睡的照片，查明东西向飞行的时差恢复差异与年龄影响，并决定尽情沐浴阳光和月光来调整作息。
+description: 增田顺一记录自己从美国返回后遭遇严重时差反应的经历，晒出爱猫Kiki打瞌睡的照片，查明东西向飞行的时差恢复差异与年龄影响，并决定尽情沐浴阳光和月光来调整作息。
 search: true
 source:
   title: 増田順一 公式ブログ · 時差ぼけ
@@ -47,14 +47,14 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4289191/001-1f69e6b0be.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4289191/001-1f69e6b0be.webp" alt="" loading="lazy" width="1013" height="770"></a></figure>
 
-快要睡着、困得不行的琪琪（笑）</div>
+迷迷糊糊快要睡着的Kiki（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">尤其是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">去洛杉矶</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">或者旧金山</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从东边飞过去的话</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">时差反应特别严重！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">或者旧金山时，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像这样向东飞的话，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">时差反应特别难受！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">明明从日本去欧洲还比较轻松！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -67,17 +67,17 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我这么想着查了一下……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我带着这个疑问查了一下……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">听说生物钟</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">有适应长于24小时节律的倾向</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以向西飞的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从日本去欧洲</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">人体的生物钟</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">倾向于适应比24小时更长的节律，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因此向西飞的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从日本去欧洲的行程，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">时差反应会提前约20%消退
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">原来是这样！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">据说就是这样！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -92,8 +92,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还看到另一条</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">说的是……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">上面还写了另一条，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">说是……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -113,18 +113,18 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">调整过来！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（附赠内容）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想亲身体验时差反应的人请看这里↓</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（附赠）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">想体验时差反应的朋友请看下面↓</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">比如相差12小时的话……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">比如在12小时时差的情况下……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">白天11点睡觉，傍晚18点起床！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">该起床啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“请起床！”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大概就是这种感觉（笑）
     <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -133,11 +133,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">回国之后……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">晚上23点睡觉，早上6点起床！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会被这样叫醒（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“晚上23点睡觉，早上6点起床！”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">又会被这样要求（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">感觉好像挺难受的吧（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会在奇怪的时间突然睡着吧？（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是不是光听着就觉得挺难受的（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是不是感觉会在奇怪的时间突然睡着？（笑）</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

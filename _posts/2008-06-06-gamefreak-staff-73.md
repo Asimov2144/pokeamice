@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年汤汁炒面随笔
+title: 【工作日志】汤汁炒面
 date: '2008-06-06'
 permalink: /gamefreak-staff/entry-73/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: G麺
   zh: G麺
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer25-ecf8c8.gif
-gf_entry_title: 【工作日志】2008年汤汁炒面随笔
+gf_entry_title: 【工作日志】汤汁炒面
 gf_original_title: つゆやきそば
-gf_translation_title: 【工作日志】2008年汤汁炒面随笔
+gf_translation_title: 【工作日志】汤汁炒面
 translation_available: true
-summary: 规划员G面介绍心爱的汤汁炒面，边写边回味炒面与拉面汤相遇的奇妙滋味。
-translation_status: openai-machine-translated
+summary: 游戏策划G面分享自己喜爱的特色美食“汤汁炒面”，细致描绘炒面与酱油拉面汤融合后的层次风味与奇妙口感。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · つゆやきそば
@@ -51,39 +51,39 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-初次见面，感谢大家阅读员工博客！<br>
+各位正在阅读员工博客的读者，初次见面！<br>
 
-我是规划员G面。
+我是游戏策划G面。
 
-今天想写写我的“嘴中恋人”——面！！
+今天我想聊聊我的“口中恋人”——面！！
 
-最近我最喜欢的，毫无疑问就是某处的“汤汁炒面”了！
+最近我的心头好，直白地说，就是某地的“汤汁炒面”！
 
-看到这里，可能有人完全不知道这是什么，<br>
+可能有人看到这里一头雾水、压根没听说过，<br>
 
-所以请允许我简单说明一下……。
+那就容我为这些朋友简单说明一下吧……
 
 首先，请想象一下普通的炒面。
 
-不要把它盛在盘子里，而是盛进大碗。
+别把它盛在盘子里，而是装进大碗中。
 
 然后，浇上酱油味的拉面汤。
 
-最后撒上配料。把天妇罗碎屑和长葱零零散散地撒上去。
+最后是佐料。轻轻撒上天妇罗碎和大葱。
 
-完成！　大功告成！！
+做好啦！大功告成！！
 
 这大概就是“汤汁炒面”了！<br>
 
-（毕竟只是大概，如果有说错的地方，还请大家指正）
+（毕竟只是个大概，要是有说错的地方，还请大家指正）
 
-面条炒得香喷喷的，即使泡在汤里也不容易泡软，依然保持着弹性。汤是以鸡架为底，带着酱油味，调味稍微清淡一些。每当把面条挑起来时，裹在面上的酱汁就会融进汤里，一点一点为汤增添鲜味和浓郁口感。一口。两口。三口。随着筷子不断向前，汤的色泽、香气和鲜味也在不断变化。那味道乍一尝，甚至会让人觉得两者有些不搭。可不知怎么的，又带着几分怀旧，或者说，是一种温和的味道。真是种不可思议的面啊？我不禁这么想。
+面条炒得焦香扑鼻，哪怕泡在汤里也不容易变坨，依然保持着劲道。汤是以鸡架熬制的酱油底，调味稍微清淡些。每当吸溜着夹起面条时，裹在面上的酱汁便会融入汤中，一点一点为汤底增添鲜味与醇厚感。一口。两口。三口。随着一筷接一筷，色泽、香气、鲜味都在悄然变化。那味道乍一尝，甚至会让人觉得有些不搭；可不知怎的，又透着几分怀旧，或者说是一种温和的滋味。我不禁感叹，这真是一种不可思议的面啊。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/73/gmen080606-cea7d9dc.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/73/gmen080606-cea7d9dc.jpg" alt="G面画" loading="lazy"></a></figure>
 
 大家有机会的话，也请务必尝一尝！<br>
 
-虽然我已经彻底爱上它了，但拿来当作学校或职场上的聊天话题，我想应该也很合适哦——！
+我是已经彻底迷上它了，而且拿来当学校或职场里的聊天话题，我想也会很不错哦！
 
 那就下回再见！！
 

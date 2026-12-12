@@ -42,7 +42,7 @@ entities:
   - 宝可梦不可思议迷宫 时之探险队·暗之探险队
   - 宝可梦不可思议迷宫 青之救助队·赤之救助队
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
 workflow:
   fetch: live
   translation: manual

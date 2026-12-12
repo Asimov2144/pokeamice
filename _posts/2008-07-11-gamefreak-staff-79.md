@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年研修结束，正式加入
+title: 【工作日志】研修期结束！正式加入 GAME FREAK
 date: '2008-07-11'
 permalink: /gamefreak-staff/entry-79/
 categories:
@@ -36,12 +36,12 @@ gf_writers:
 - ja: いわし
   zh: 沙丁鱼
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer27-4319e9.jpg
-gf_entry_title: 【工作日志】2008年研修结束，正式加入
+gf_entry_title: 【工作日志】研修期结束！正式加入 GAME FREAK
 gf_original_title: 研修期間終了！
-gf_translation_title: 【工作日志】2008年研修结束，正式加入
+gf_translation_title: 【工作日志】研修期结束！正式加入 GAME FREAK
 translation_available: true
-summary: 新员工结束试用期，收到专属名片并正式成为 GAME FREAK 一员，分享自己的决心与未来目标。
-translation_status: openai-machine-translated
+summary: 新人游戏策划沙丁鱼结束试用期，收到印有风速狗的专属名片并正式成为 GAME FREAK 一员，立志今后努力策划出优质有趣的游戏玩法。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 研修期間終了！
@@ -57,11 +57,11 @@ entities:
 <div data-gf-language-panel="zh-CN">
 初次见面！<br>
 
-我是今年春天入职的游戏策划，我叫いわし（沙丁鱼）！
+我是今年春天入职的游戏策划いわし（沙丁鱼）！
 
-这次终于结束了试用期，<br>
+如今顺利结束了试用期，<br>
 
-能够作为 GAME FREAK 的正式一员加入大家了！
+正式成为 GAME FREAK 的一员了！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/79/iwashi080707_01-2f861296.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/79/iwashi080707_01-2f861296.jpg" alt="名刺を貰ってる所" loading="lazy"></a></figure>
 
@@ -73,7 +73,7 @@ entities:
 
 锵锵——！<br>
 
-这是我的名片，いわし的名片。
+收到啦，这就是いわし的名片。
 
 之前在[カニ子（蟹子）小姐的日记](http://www.gamefreak.co.jp/blog/staff/?p=24)里也写过，<br>
 
@@ -81,21 +81,21 @@ entities:
 
 都画着不同的宝可梦。<br>
 
-我的宝可梦是风速狗。真帅！
+いわし的宝可梦是风速狗。真帅！
 
-拿到名片，也让我下定决心：作为 GAME FREAK 的正式一员，<br>
+拿到名片之后，我也暗下决心：作为 GAME FREAK 的正式一员，<br>
 
-今后必须比以前更加努力才行！<br>
+今后必须比以往更加努力才行！<br>
 
-我现在是亚克诺姆的心情。（里希！）
+我现在真是亚克诺姆般的心情。（立志！）
 
-虽然我现在的实力还只是比新手稍微强一点点（而且只有一根毛），<br>
+虽然我目前的实力还只比门外汉略胜一毫（而且真就只有一根毛），<br>
 
-但总有一天，<br>
+但我希望有朝一日，<br>
 
-我希望能够策划出优质的游戏乐趣，送到大家手中，<br>
+能够策划出送到大家手中的优质游戏玩法，<br>
 
-今后也会抱着每天精进的心情继续努力！
+今后也会怀着每日精进的心情继续努力！
 
 <br>
 </div>

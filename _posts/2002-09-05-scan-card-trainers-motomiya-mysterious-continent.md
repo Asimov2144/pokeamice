@@ -44,11 +44,11 @@ entities:
   - 杉森建
   works:
   - 宝可梦集换式卡牌游戏
-  - 宝可梦卡牌 e
+  - 宝可梦卡牌e
   organizations:
   - ONE-UP
   - Creatures
-  - 株式会社ポケモン
+  - 宝可梦公司
   - Media Factory
 workflow:
   fetch: local-scan-visual

@@ -42,11 +42,11 @@ entities:
   - T.M.
   works:
   - TEMBO THE BADASS ELEPHANT
-  - 节奏猎人 哈莫奈特（リズムハンター ハーモナイト）
+  - 节奏猎人 和谐骑士
   - 宝可梦 X·Y
   - Gear Project（齿轮企划）
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
   - SEGA（世嘉）
 recruit:
   page: interview_01

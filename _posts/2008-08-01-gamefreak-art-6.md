@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【设定资料】骑拉帝纳电影角色设计
+title: 【设定资料】《骑拉帝纳与冰空的花束 谢米》角色设计稿
 date: '2008-08-01'
 permalink: /gamefreak-art/entry-6/
 categories:
@@ -21,12 +21,12 @@ gf_blog_categories:
 archive_type: gamefreak_legacy_blog
 gf_legacy_blog: art
 gf_legacy_post_id: 6
-gf_entry_title: 【设定资料】骑拉帝纳电影角色设计
+gf_entry_title: 【设定资料】《骑拉帝纳与冰空的花束 谢米》角色设计稿
 gf_original_title: 「ギラティナと氷空の花束 シェイミ」デザイン画
-gf_translation_title: 【设定资料】骑拉帝纳电影角色设计
+gf_translation_title: 【设定资料】《骑拉帝纳与冰空的花束 谢米》角色设计稿
 translation_available: true
-summary: 公开零、无限与因菲的动画原创角色设计，记录服装配色、机械设定与人工智能女仆的构思。
-translation_status: openai-machine-translated
+summary: 杉森建公开《骑拉帝纳与冰空的花束 谢米》的动画原创角色设计稿，分享杰洛、穆玄与印芙伊的服装配色、机械设定及人工智能女仆的构思。
+translation_status: proofread
 search: true
 source:
   title: 杉森建のお絵かき日和 · 「ギラティナと氷空の花束 シェイミ」デザイン画
@@ -34,69 +34,72 @@ source:
   archive_url: https://web.archive.org/web/20130808124032/http://www.gamefreak.co.jp/blog/art/?p=6
   source_type: official_blog_wayback
 entities:
+  people:
+    - "杉森建"
   works:
-    - "剧场版宝可梦 钻石珍珠「骑拉帝纳与冰空的花束 谢米」"
+    - "剧场版宝可梦 钻石·珍珠"
+    - "骑拉帝纳与冰空的花束 谢米"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-剧场版宝可梦 钻石珍珠<br>
+剧场版宝可梦 钻石·珍珠<br>
 
-「骑拉帝纳与冰空的花束 谢米」<br>
+《骑拉帝纳与冰空的花束 谢米》<br>
 
-这是动画原创角色的设计画！
+这是动画原创角色的设计稿！
 
-GAME FREAK 绘制的<br>
+由 GAME FREAK 绘制的<br>
 
-动画原创角色设计画大公开！<br>
+动画原创角色设计稿大公开！<br>
 
-※由于是原案设计，和实际使用的角色在<br>
+※由于是原案设计，与实际使用的角色在<br>
 
-细节及颜色等方面有所不同
+细节和配色等方面会有所不同
 
-■零<br>
+■杰洛<br>
 
-我理解为：他在渴望得到骑拉帝纳力量的过程中，<br>
+我是这样诠释的：他在渴望得到骑拉帝纳力量的过程中，<br>
 
-逐渐产生了“自己也想变成骑拉帝纳！”这种近似角色扮演的情感，<br>
+逐渐萌生了“自己也想变成骑拉帝纳！”这种近乎角色扮演的念头，<br>
 
-于是才做出了这套奇怪的服装。<br>
+于是才做出了这套奇特的服装。<br>
 
-听说他很爱干净，所以底子做得像灭菌服。<br>
+听说他很爱干净，所以服装基底做得像无菌服。<br>
 
-另外，我觉得比较成功的，是整个角色的配色。
+另外，我觉得处理得挺成功的，是角色整体的配色。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/6/zero-d24e1152.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/6/s08_02-0dc23b70.jpg" alt="ゼロ" loading="lazy"></a></figure>
 
-■无限<br>
+■穆玄<br>
 
-一个能独自在反转世界待上五年的硬派不良中年。<br>
+一位能独自在反转世界待上五年的硬朗不良中年。<br>
 
-以飘飘然又不负责任的男人为印象，所以穿了夏威夷衫和短裤。<br>
+为了营造洒脱随性、有些吊儿郎当的大叔印象，给他搭配了夏威夷衬衫配短裤。<br>
 
-背包交给机械设定人员负责了，<br>
+背包交由机械设定师负责，<br>
 
-我这里只画了大致的轮廓。
+我这边只画了大致的定位轮廓。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/6/mugen-40324ee0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/6/s08_01-ef796ccf.jpg" alt="ムゲン" loading="lazy"></a></figure>
 
-■因菲<br>
+■印芙伊<br>
 
-存在于显示器中的人工智能女仆。<br>
+存在于屏幕里的人工智能女仆。<br>
 
-因为有人对我说“可能会用 CG 作画”，<br>
+因为听说“大概会用 CG 来作画”，<br>
 
-我就擅自判断：“越是难以手绘的设计，<br>
+我便擅自断定：“手绘越难画的设计，<br>
 
-肯定越值得用 CG 处理！”<br>
+就越有做 CG 处理的价值！”<br>
 
-结果把她弄成了分色奇怪、到处都是镂空的麻烦形状。<br>
+结果把她画成了分色奇特、满是镂空的麻烦造型。<br>
 
 还好没有手绘部分。<br>
 
-主题当然是“∞（无限）”符号。
+设计原型自然是“∞（无限）”符号。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/6/infi-ca2cd506.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/6/s08_03-579fb90c.jpg" alt="インフィ" loading="lazy"></a></figure>
 </div>

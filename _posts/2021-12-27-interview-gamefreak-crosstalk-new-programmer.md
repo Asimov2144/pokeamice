@@ -41,7 +41,7 @@ entities:
   - 宝可梦 剑·盾
   - 宝可梦传说 阿尔宙斯
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: crosstalk-new-programmer
   version: '2022-04-25'

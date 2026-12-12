@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【创作】2016年宝可梦音效制作
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一分享音效制作现场，从录音与合成器到波形原理，也回忆了宝可梦红绿的声音设计。
-description: 增田顺一分享音效制作现场，从录音与合成器到波形原理，也回忆了宝可梦红绿的声音设计。
+translation_status: proofread
+summary: 增田顺一分享音效制作心得，从实地录音、合成器与波形原理谈起，并回忆了《宝可梦 红·绿》的音效与叫声设计。
+description: 增田顺一分享音效制作心得，从实地录音、合成器与波形原理谈起，并回忆了《宝可梦 红·绿》的音效与叫声设计。
 search: true
 source:
   title: 増田順一 公式ブログ · 効果音（Sound Effects）
@@ -45,37 +45,37 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">作为声音控</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这可是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">很开心的工作（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">作为声音控，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这真是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一件乐在其中的工作（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作一个声音</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">有时要花上一两天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但我一点也不觉得辛苦（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">哪怕制作一个音效</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有时要花上一两天，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我也一点都不觉得辛苦（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就算听到开门的声音
+<div class="gf-lineblog-line gf-lineblog-line--center">无论是听到开门声，
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就算听到猫的叫声</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当然还有人的声音</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我都能看见波形！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还是听到猫叫声，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">当然也包括人声，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我眼前都会浮现出波形！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">（这算职业病吗？（笑））</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就像制作电影音效一样</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">有时会录下实际的声音</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">再制作出来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就像制作电影音效那样，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有时会录制现实中的声音</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来加工制作，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">有时也会用合成器</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来制作</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不管哪一种都很开心！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来合成，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不管哪一种都乐趣十足！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -89,9 +89,9 @@ entities:
 <br>
 
 
-这是
-居然
-1秒钟的声音
+像这样
+居然只是
+1秒钟的声音！
 
 <br>
 
@@ -112,9 +112,9 @@ entities:
 
 
 
-X轴表示时间
-所以就是音高
-Y轴表示音量
+X轴代表时间，
+对应着音高；
+Y轴则代表音量。
 
 <br>
 
@@ -131,7 +131,7 @@ Y轴表示音量
 <br>
 
 
-放大之后……
+放大来看……
 
 <br>
 
@@ -140,7 +140,7 @@ Y轴表示音量
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2648469/002-e61e190d24.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2648469/002-e61e190d24.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
-（从左端起点放大）
+（以左端为起点放大）
 
 <br>
 
@@ -154,8 +154,8 @@ Y轴表示音量
 
 
 
-0.01秒之中
-居然也有这么多波！
+短短0.01秒里，
+竟然藏着这么多波形！
 
 <br>
 
@@ -175,8 +175,8 @@ Y轴表示音量
 
 
 不同音量的正弦波
-复杂地重叠在一起
-就变成了声音
+复杂地叠加在一起，
+便构成了声音。
 
 <br>
 
@@ -193,9 +193,9 @@ Y轴表示音量
 <br>
 
 
-所谓音乐是时间艺术
-音效也确实是
-时间艺术
+人们常说音乐是时间艺术，
+其实音效也同样是
+名副其实的时间艺术。
 
 <br>
 
@@ -220,20 +220,20 @@ Y轴表示音量
 <br>
 
 
-宝可梦 红·绿的时候
-我也想着要制作出
-谁都没听过的声音
-所以制作了
-战斗招式的音效
-以及信息推进的声音！
+制作《宝可梦 红·绿》的时候，
+我也想着要做出
+谁都没听过的声音，
+于是设计制作了
+战斗招式音效
+以及对话翻页音！
 
 <br>
 
-然后叫声也一样
-为了让人感受到生物的存在
-我还设想着让音高随着进化发生变化
-考虑了各种各样的事情
-开心地制作了出来！
+还有宝可梦的叫声也一样，
+为了让玩家感受到生命的真实感，
+我设想让进化后的音高随之变化，
+琢磨了各种巧思，
+乐在其中地做了出来！
 
 <br>
 
@@ -273,7 +273,7 @@ Y轴表示音量
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2648469/004-cc6accdb7d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2648469/004-cc6accdb7d.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-（在高处看热闹w）
+（居高临下地看热闹，笑）
 
 <br>
 
@@ -291,16 +291,16 @@ Y轴表示音量
 
 
 
-（附带内容）
-想详细了解声音的话
-请一定去查查
-傅里叶变换！
+（附赠）
+想深入了解声音原理的朋友，
+请一定要查一查
+“傅里叶变换”哦！
 
 <br>
 
+你会惊讶地发现，
 这个世界竟然是由噪声和正弦波
-构成的
-真是让人惊讶（笑）
+构成的（笑）
 
 <br></div>
 

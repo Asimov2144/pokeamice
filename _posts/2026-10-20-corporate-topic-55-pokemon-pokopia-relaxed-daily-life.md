@@ -40,9 +40,9 @@ entities:
   works:
   - Pokémon Pokopia
   organizations:
-  - 株式会社ポケモン
-  - 株式会社ゲームフリーク
-  - 株式会社コーエーテクモゲームス
+  - 宝可梦公司
+  - Game Freak
+  - 光荣特库摩游戏
 topics:
 - 游戏开发
 - 本地化

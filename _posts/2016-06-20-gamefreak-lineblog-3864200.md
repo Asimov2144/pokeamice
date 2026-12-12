@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016巴黎日本博览会
+title: 【活动】2016年巴黎Japan Expo
 date: '2016-06-20'
 permalink: /gamefreak-director/lineblog-3864200/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3864200
-gf_entry_title: 【活动】2016巴黎日本博览会
+gf_entry_title: 【活动】2016年巴黎Japan Expo
 gf_original_title: Japan Expo 2016!
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016巴黎日本博览会
+gf_translation_title: 【活动】2016年巴黎Japan Expo
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一宣布将参加巴黎 Japan Expo，恰逢宝可梦20周年，期待与法国及欧洲各地的玩家见面。
-description: 增田顺一宣布将参加巴黎 Japan Expo，恰逢宝可梦20周年，期待与法国及欧洲各地的玩家见面。
+translation_status: proofread
+summary: 增田顺一宣布将在宝可梦20周年之际作为电子游戏荣誉嘉宾参加7月在巴黎举办的Japan Expo 2016，期待与法国及欧洲各地的玩家见面。
+description: 增田顺一宣布将在宝可梦20周年之际作为电子游戏荣誉嘉宾参加7月在巴黎举办的Japan Expo 2016，期待与法国及欧洲各地的玩家见面。
 search: true
 source:
   title: 増田順一 公式ブログ · Japan Expo 2016!
@@ -37,11 +37,12 @@ source:
 entities:
   people:
   - 增田顺一
-  works:
-  - 宝可梦 金·银
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
+  events:
+  - Japan Expo 2016
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3864200/001-c1e80eb65f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3864200/001-c1e80eb65f.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -64,7 +65,7 @@ entities:
 
 
 
-与电子游戏界荣誉嘉宾增田顺一一起庆祝宝可梦之年
+与电子游戏荣誉嘉宾增田顺一共同庆祝宝可梦之年
 
 <br>
 
@@ -84,9 +85,9 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">7月在巴黎举行的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">7月在巴黎举办的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Japan Expo！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这是7月在巴黎举办的活动。
+<div class="gf-lineblog-line gf-lineblog-line--center">The Japan Expo is an event held in Paris in July.
 
 <br>
 
@@ -97,13 +98,13 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今年是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦20周年！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今年也是宝可梦20周年！
+<div class="gf-lineblog-line gf-lineblog-line--center">And this year is Pokémon's 20th anniversary!
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">所以呢……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以呢……
+<div class="gf-lineblog-line gf-lineblog-line--center">So that's why...
 
 
 <br>
@@ -112,23 +113,23 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我也</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">要去 Japan Expo啦！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我要去 Japan Expo！
+<div class="gf-lineblog-line gf-lineblog-line--center">我增田也</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">要去Japan Expo啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">I'm going to the Japan Expo!
 
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">公布了！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">终于公布了！
+<div class="gf-lineblog-line gf-lineblog-line--center">正式公布了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">It's finally been announced!
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3864200/004-dc88fcddc9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3864200/004-dc88fcddc9.webp" alt="" loading="lazy" width="358" height="442"></a></figure>
 
-↑这里是 Japan Expo 的官方推特
+↑这是Japan Expo的官方推特
 
-（Japan Expo 官方推特）
+(Japan Expo official Twitter)
 
 
 <br>
@@ -138,10 +139,10 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3864200/005-b65319c027.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3864200/005-b65319c027.webp" alt="" loading="lazy" width="358" height="452"></a></figure>
 
-↑这里是任天堂法国！我也转发了（笑）
+↑这是任天堂法国！我增田也转发了（笑）
 
 
-            （这是任天堂法国发的。我转发了！）
+            (This is from Nintendo France. I retweeted it!)
 <br>
 
 
@@ -154,19 +155,19 @@ entities:
 <br>
 
 
-            看来
+            听上去
         
-这个舞台似乎相当大，
-不知道会不会有人来……
-现在就开始不安了！(&gt;_&lt;)！
+舞台好像相当大，
+不知道能不能聚起人气……
+现在就已经开始忐忑了！(&gt;_&lt;)！
 
 <br>
 
 
 
-这舞台好像相当大，所以我担心
+It seems like the stage is quite big, so I'm worried if I can attract
 
-不知道能不能吸引那么多人……(&gt;_&lt;)
+that many people...(&gt;_&lt;)
 
 <br>
 
@@ -177,24 +178,24 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当然是法国</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有英国、意大利、德国、西班牙</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">法国自不必说，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有英国、意大利、德国、西班牙，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">以及
     <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">欧洲各地的大家！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来玩吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">欢迎来玩哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以，法国以及英国、意大利、德国、西班牙，还有欧洲各地的大家……
+<div class="gf-lineblog-line gf-lineblog-line--center">So everyone in France, and the UK, Italy, Germany, Spain, and all over Europe...
 
 <br>
 
 
-希望能在活动现场见到你们！</div>
+I hope to see you at the event!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao!</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

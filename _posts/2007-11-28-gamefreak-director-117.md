@@ -14,12 +14,12 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 117
-gf_entry_title: 【开发日记】2007年 新干线初体验
+gf_entry_title: 【日记】2007年新干线N700系初体验
 gf_archive: 2007-11
 gf_categories:
 - 日記
 summary: 增田顺一终于乘上梦寐以求的新干线N700系，兴奋地分享旅途见闻与车身倾斜技术带来的震撼体验。
-gf_translation_title: 【开发日记】2007年 新干线初体验
+gf_translation_title: 【日记】2007年新干线N700系初体验
 gf_translation_summary: 增田顺一终于乘上梦寐以求的新干线N700系，兴奋地分享旅途见闻与车身倾斜技术带来的震撼体验。
 search: true
 source:
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-117
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -47,7 +47,7 @@ entities:
 
 一直很想坐来着……终于坐上了！！！
 
-日本向全世界引以为傲的顶级列车，新干线N700系！！
+日本足以向全世界骄傲的顶级列车——新干线N700系！！
 
 700系我已经坐过好多次了……
 
@@ -57,7 +57,7 @@ entities:
 
 拿手机拍了个痛快！
 
-<img src="/assets/images/gamefreak-director/archive/117/ja/117a1.jpg" alt="" loading="lazy">　<img src="/assets/images/gamefreak-director/archive/117/ja/117b.jpg" alt="" loading="lazy">
+<img src="/assets/images/gamefreak-director/archive/117/ja/117a1.jpg" alt="" loading="lazy"> <img src="/assets/images/gamefreak-director/archive/117/ja/117b.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/117/ja/117d.jpg" alt="" loading="lazy">
 
@@ -67,23 +67,23 @@ entities:
 
 也就是说，是从京都开往东京的列车。
 
-听说末班车好像总是N700系……
+听说末班车好像一直都是N700系……
 
-那以后我是不是该一直坐末班车呢……之类的。
+要不以后每次都坐末班车好了……开个玩笑啦。
 
-哎——不过，真是厉害。
+哎呀，不过真是厉害。
 
-尤其是日本这种弯道很多的地方，
+尤其是针对弯道繁多的日本所独创的、
 
-通过让车身倾斜来保持速度、不减速的设计理念。实在太厉害了！
+通过倾斜车身来过弯不减速的设计理念。实在太厉害了！
 
-太帅了！
+超级帅！
 
-详情请访问新干线N700系的网站！
+详情请查看新干线N700系的网站！
 
 [http://n700.jp/](https://web.archive.org/web/20071224003014/http://n700.jp/)
 
-那么。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

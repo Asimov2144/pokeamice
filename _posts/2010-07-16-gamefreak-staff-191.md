@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年新人入社三点感受
+title: 【工作日志】2010年新人入职三点感受
 date: '2010-07-16'
 permalink: /gamefreak-staff/entry-191/
 categories:
@@ -35,12 +35,12 @@ gf_writers:
 - ja: いっちー
   zh: いっちー
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer46-9070e2.gif
-gf_entry_title: 【工作日志】2010年新人入社三点感受
+gf_entry_title: 【工作日志】2010年新人入职三点感受
 gf_original_title: 入社して思うこと…
-gf_translation_title: 【工作日志】2010年新人入社三点感受
+gf_translation_title: 【工作日志】2010年新人入职三点感受
 translation_available: true
-summary: 新人程序员分享入社三个月后的感受：办公室、开发协作，以及亲手制作儿时所玩的宝可梦。
-translation_status: openai-machine-translated
+summary: 新人程序员 Icchie 分享入职满三个月、正式转正后的三点感受：充满个性的办公环境、与多岗位密切协作的编程日常，以及亲手参与儿时所玩《宝可梦》开发的奇妙心情。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 入社して思うこと…
@@ -48,77 +48,81 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=191
   source_type: official_blog_wayback
 entities:
+  people:
+    - "Icchie"
+  works:
+    - "宝可梦"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-初次见面，我是新人程序员一树。<br>
+初次见面，我是新人程序员 Icchie。<br>
 
-4月1日入社，结束了为期3个月的培训，<br>
+我于4月1日入职，经过3个月的试用培训期，<br>
 
-并于7月1日正式成为了正式员工。<br>
+在7月1日顺利成为了正式员工。<br>
 
 今后请多多关照！
 
-那么，这次就来聊点新人的话题……<br>
+那么，这次就聊点符合新人身份的话题吧……<br>
 
-我想和大家说说，进入 GAME FREAK 后感受到的三件事。
+我想和大家谈谈自己加入 GAME FREAK 后感受到的三件事。
 
-首先说说公司内部的样子吧，会议室也太有个性了！<br>
+首先说说公司内部的环境——会议室也太有个性了！<br>
 
-因为官网和公司介绍手册里也有介绍，<br>
+因为官网和公司介绍手册里都有刊登，<br>
 
-想必很多人都知道，总之就是非常独特。<br>
+想必不少人早有耳闻，总之就是极其独特。<br>
 
-有些房间梦幻得完全不像会议室，还有些房间里<br>
+有的房间梦幻可爱得完全不像会议室，还有的房间里<br>
 
-摆放着许多武器……<br>
+摆满了各式各样的武器……<br>
 
-我当时就想，这果然是游戏公司才有的特色啊。
+让我不禁感叹，这果然是游戏公司才有的独特风格啊。
 
-另外，我每天大部分时间都会待在办公室所在的楼层，那里的隔断<br>
+此外，我每天待得最久的办公区楼层，工位隔断<br>
 
-很低，只要站起来，几乎能看见楼层里的所有人。<br>
+都很矮，只要一站起来，几乎就能把整个楼层的同事尽收眼底。<br>
 
-刚开始我对此很惊讶，不过这样和谁都容易交谈，<br>
+一开始我还挺吃惊的，但这样跟谁搭话都很方便，<br>
 
-待起来也非常舒服，所以我很喜欢。
+待起来也格外舒心，所以我非常喜欢。<br>
 
-不过嘛，办公室禁止穿户外鞋、大家都穿拖鞋这一点<br>
+不过要说最棒的一点，还得是办公室禁止穿外鞋、全员换拖鞋办公。<br>
 
-是最棒的。毕竟很轻松嘛（笑）
+实在太轻松自在啦（笑）。
 
-接下来聊聊程序方面。<br>
+接下来聊聊程序工作。<br>
 
-我觉得和学生时代最不一样的一点，就是并不是只要<br>
+我觉得和学生时代最大的不同在于，并不是光埋头<br>
 
-做编程就可以了。<br>
+写代码就万事大吉了。<br>
 
-每当有事情，就要和策划人员或平面设计师<br>
+大小事务都要随时与策划、美术设计师<br>
 
-开会商讨，每次规格发生变更，也都要进行报告。<br>
+开会对接，每当规格发生变更时也要及时汇报。<br>
 
-这些在游戏制作中都是理所当然的事情，<br>
+这些在游戏开发中本是理所当然的事，<br>
 
-但不习惯的话还真是相当困难，<br>
+可不习惯的时候做起来还真颇有难度，<br>
 
-让我深切感受到自己还远远不够成熟……
+让我深切体会到自己还远远不够成熟……
 
-最后，说到 GAME FREAK，就是宝可梦。<br>
+最后，说到 GAME FREAK，当然就是《宝可梦》啦。<br>
 
-一想到儿时开始就一直在玩的那个宝可梦，竟然是在这里制作的，<br>
+一想到从小就一直玩的那个《宝可梦》竟是在这里诞生的，<br>
 
-直到现在我仍然充满了不可思议的感觉。<br>
+直到现在我心里仍满是不可思议的感觉。<br>
 
-而从今以后，我也必须作为制作团队的一员努力才行！<br>
+而从今往后，我也必须作为创作者中的一员全力以赴！<br>
 
-就这样，我重新下定决心了。
+——以上就是重新下定决心的 Icchie。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/191/icchie100716-f444213f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/191/icchie100716-f444213f.jpg" alt="いっちーです！" loading="lazy"></a></figure>
 
-不过，玩游戏的时间变少了……真遗憾！
+不过，自己玩游戏的时间变少了……真遗憾！
 
 <br>
 </div>

@@ -19,9 +19,9 @@ gf_archive: 2010-01
 gf_categories:
 - ものづくりについて
 - 日記
-summary: 增田在生日这天聊起灵感从何而来，还分享了自己在不同场合想到点子的比例。
+summary: 增田顺一在生日当天聊起灵感诞生的瞬间，提及喜爱的FRISK电视广告，并分享自己在不同场合萌生创意的比例，其中会议室占比出人意料地高达15%。
 gf_translation_title: 【开发日记】灵感诞生的地方
-gf_translation_summary: 增田在生日这天聊起灵感从何而来，还分享了自己在不同场合想到点子的比例。
+gf_translation_summary: 增田顺一在生日当天聊起灵感诞生的瞬间，提及喜爱的FRISK电视广告，并分享自己在不同场合萌生创意的比例，其中会议室占比出人意料地高达15%。
 search: true
 source:
   title: 増田部長のめざめるパワー 第157回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-157
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -47,45 +47,36 @@ entities:
 
 今天是我的生日！
 
-所以，今天就来聊聊灵感诞生的那一刻。
+借此机会，今天就来聊聊灵感诞生的时刻。
 
-你好，灵感
+“Hello, Idea”（你好，灵感）
 
-这是 FRISK 的电视广告。
+这是FRISK的电视广告。
 
 大家看过吗？
 
-真的是非常棒的广告。我很喜欢。
+真的是非常棒的一支广告呢，我很喜欢。
 
 大家都是在什么地方想到点子的呢？
 
-我呢……
+至于我嘛……
 
-电车　　30％
+- 电车：30%
+- 浴室：25%
+- 会议室：15%
+- 床上：10%
+- 写邮件时：9%
+- 散步时：5%
+- 上网冲浪时：3%
+- 飞机上：2%
+- 厕所：1%
+- 机场：0%
 
-浴室　　25％
+出乎意料的是，还挺常在会议室里冒出点子的。
 
-会议室　15％
+这大概正是我们这种搞创作的公司开会才有的特色吧。
 
-床　　　10％
-
-写邮件时　9％
-
-散步时　　5％
-
-上网冲浪　3％
-
-飞机　　　2％
-
-厕所　　　1％
-
-机场　　　0％
-
-没想到，点子还挺常在会议室里诞生的。
-
-这大概就是只有在我们这种做东西的会议上才会有的情况吧。
-
-那么！
+那么，再见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

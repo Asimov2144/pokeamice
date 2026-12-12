@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 10
-gf_entry_title: 【开发随笔】2004年宝可梦撞墙细节
+gf_entry_title: 【开发随笔】《宝可梦》主角撞墙时的细节设计
 gf_archive: 2004-08
 gf_categories:
 - ものづくりについて
 - ポケモン
-summary: 增田顺一聊到主角撞墙时仍会缓慢前进的设计，以及用“嘟”声提示无法前进的制作思路。
-gf_translation_title: 【开发随笔】2004年宝可梦撞墙细节
-gf_translation_summary: 增田顺一聊到主角撞墙时仍会缓慢前进的设计，以及用“嘟”声提示无法前进的制作思路。
+summary: 增田顺一聊到《宝可梦》主角撞墙时仍会缓慢迈步的设计，以及用“嘟”声提示无法前进的制作思路。
+gf_translation_title: 【开发随笔】《宝可梦》主角撞墙时的细节设计
+gf_translation_summary: 增田顺一聊到《宝可梦》主角撞墙时仍会缓慢迈步的设计，以及用“嘟”声提示无法前进的制作思路。
 search: true
 source:
   title: 増田部長のめざめるパワー 第10回
@@ -29,11 +29,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-010
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 4
-glossary_missing_targets:
-- 牡丹
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -49,45 +48,45 @@ entities:
 
 ## 中文译文
 
-聊点稍微细致的话题。
+这次来聊点比较细致的话题吧。
 
-红宝石、蓝宝石，以及火红、叶绿里也都是这样，
+在《宝可梦 红宝石·蓝宝石》以及《宝可梦 火红·叶绿》里也都是这样，
 
-主角在撞墙时，
+主角撞到墙上时，
 
-会以比平时走路速度更慢的速度向前移动。
+会以比平时走路更慢的速度向前迈步。
 
-确实会向前推进。
+没错，是真的在往前迈步。
 
-我想，制作方式应该有很多种……
+虽然制作方式应该有很多种……
 
-至于我呢，
+但在我看来，
 
-既然玩家按下了十字键，正在进行输入，
+既然玩家按住了十字键、正在进行输入，
 
-我希望游戏能对此做出反应。
+游戏就应该给出“正在接收输入”的反馈。
 
-也就是说，
+因此，
 
-撞墙时，不是停下脚步，
+在撞到墙的时候，我们没有让主角停下脚步，
 
-而是以一半的速度，做出“想要前进”的动作。
+而是设定成以一半的速度做出“试图前进”的样子。
 
-不过，毕竟并不能真的前进，
+不过，毕竟并不能真的往前走，
 
-所以作为“无法前进”的提示，会用音效发出“嘟——”的声音。
+所以作为“无法前进”的提示，会用音效发出“嘟”的一声。
 
-不过说真的，我想每个人都会有各种各样的制作方式，
+当然，不同的人确实会有各种各样不同的做法，
 
-该如何留意，又该如何采取应对措施？
+究竟该留意哪些细节、又该如何去处理？
 
-这也是制作游戏时有趣的地方。
+这也是制作游戏时很有趣的地方。
 
-虽然可能很细微、很琐碎，
+这些细节或许非常微小琐碎，
 
 但我觉得非常重要。
 
-那么，就这样。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

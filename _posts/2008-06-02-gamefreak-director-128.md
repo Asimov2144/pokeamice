@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 128
-gf_entry_title: 【赛事公告】2008年宝可梦美日对战大会
+gf_entry_title: 【赛事公告】2008年宝可梦日美对战大会
 gf_archive: 2008-06
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦钻石·珍珠美日对战大会确定举办，决战将在美国奥兰多举行，日本与美国的训练家都可报名参加。
-gf_translation_title: 【赛事公告】2008年宝可梦美日对战大会
-gf_translation_summary: 宝可梦钻石·珍珠美日对战大会确定举办，决战将在美国奥兰多举行，日本与美国的训练家都可报名参加。
+summary: 《宝可梦 钻石·珍珠》电子游戏日美大赛确定举办，决赛将在美国奥兰多举行，美国赛区现正招募参赛选手。
+gf_translation_title: 【赛事公告】2008年宝可梦日美对战大会
+gf_translation_summary: 《宝可梦 钻石·珍珠》电子游戏日美大赛确定举办，决赛将在美国奥兰多举行，美国赛区现正招募参赛选手。
 search: true
 source:
   title: 増田部長のめざめるパワー 第128回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-128
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -49,17 +49,19 @@ entities:
 
 ## 中文译文
 
+喜讯！电子游戏日美大赛确定举办！
+
 名字就是——
 
 Pokemon VIDEO GAME SHOWDOWN 2008！
 
 决战地点在美国佛罗里达州的奥兰多！
 
-使用的游戏软件是《钻石／珍珠》。
+使用的游戏软件是《钻石·珍珠》。
 
-日本代表选手，是去年在日本第一争夺战中奋战过的各位顶尖选手。
+日本代表选手是去年在“日本第一争夺战”中奋战并名列前茅的各位选手。
 
-而在美国，现在正在招募参赛者。
+而美国这边目前正在招募参赛选手。
 
 官网在这里！
 
@@ -69,11 +71,11 @@ Pokemon VIDEO GAME SHOWDOWN 2008！
 
 而且，距离正式比赛的倒计时也已经开始了！
 
-真让人心跳加速啊。
+真是让人心跳加速啊。
 
 美国的各位，请务必来参加！！
 
-※只要能参加预选赛（洛杉矶或纽约）和正式比赛，哪个国家的人都可以！
+※只要能亲临预选赛（洛杉矶或纽约）和正式比赛现场，无论来自哪个国家的朋友都可以参加！
 
 这样一来，我的梦想又实现了一个！
 

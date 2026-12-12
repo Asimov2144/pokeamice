@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2010年葡萄枝的成长日记
 gf_original_title: 山梨～東京下町へ
 gf_translation_title: 【工作日志】2010年葡萄枝的成长日记
 translation_available: true
-summary: 总务部的滑板客丸带回葡萄枝，在东京公寓里见证甲州等9根枝条重新发芽生长。
-translation_status: openai-machine-translated
+summary: 总务部员工滑板客丸将在山梨酒庄修剪体验中带回的葡萄枝栽培在东京公寓里，欣喜见证甲州、梅洛等9根枝条先后发芽茁壮成长。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 山梨～東京下町へ
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=189
   source_type: official_blog_wayback
 entities:
+  people:
+    - "滑板客丸"
   organizations:
     - "Game Freak"
 
@@ -55,85 +57,85 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/189/border100702_01-0d76264d.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/189/border100702_01-0d76264d.jpg" alt="ワイナリー1" loading="lazy"></a></figure><br>
 
-那么，这里是哪里呢？<br>
+那么，请问这里是哪里呢？<br>
 
-答案是位于山梨的著名葡萄酒庄园（酿酒葡萄园）。
+答案是位于山梨县的一家著名酒庄（酿酒葡萄园）。
 
-这是稍微有些早之前的事了，<br>
+虽然是稍微早些时候的事了，<br>
 
-2月我去体验了葡萄树的修剪，4月又去体验了种树。<br>
+我2月去体验了葡萄树修剪，4月又去体验了种植葡萄树。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/189/border100702_02-de230059.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/189/border100702_02-de230059.jpg" alt="ワイナリー2" loading="lazy"></a></figure><br>
 
-滑板客丸非常喜欢这里的葡萄酒，<br>
+滑板客丸非常喜欢这家酒庄酿的葡萄酒，<br>
 
-所以参加了这个特别企划，亲手接触了结出那些葡萄酒的葡萄树！<br>
+所以参加了这个能亲手触碰酿酒葡萄树的特别企划！<br>
 
-因为实在是太难得的体验了，我兴奋不已地玩了个痛快，<br>
+体验实在太难得，我一路兴奋不已、玩得尽兴极了，<br>
 
-不过这次的故事说来话长，还是留到别的机会再说吧……
+不过那段经历说来话长，就留待下次再细聊吧……
 
-要说的重点，是这次作业时可以带回来的枝条。<br>
+今天的重点，是那次体验作业时获准带回家的葡萄枝。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/189/border100702_03-8f5f3d48.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/189/border100702_03-8f5f3d48.jpg" alt="ワイナリー3" loading="lazy"></a></figure><br>
 
-这个，你看得懂吗？<br>
+大家看得出这是什么吗？<br>
 
-左下方集中放着的，就是修剪时剪下来、从树上分离的枝条。<br>
+堆放在左下角的，就是修剪后被剪下来的枝条。<br>
 
-这次修剪中，每棵树只留下了两根枝条，<br>
+这次修剪时，每棵树只留下两根枝条，<br>
 
 其余的全都被剪掉了。<br>
 
-虽然让我稍微觉得有点可惜，<br>
+我心里多少觉得有些可惜，<br>
 
-但农场长告诉我，这是结出美味葡萄的重要步骤！
+不过农场长告诉我：“这可是种出美味葡萄的重要工序！”
 
-于是，我决定栽培这些看起来只不过是“普通枝条”的东西，<br>
+于是，我决定栽培这些看上去不过是“普通枝条”的家伙，<br>
 
-心里多少抱着一点它们将来或许会结出葡萄的期待。<br>
+心里也隐隐怀揣着一丝“将来或许会结出葡萄”的期待。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/189/border100702_04-150c32d5.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/189/border100702_04-150c32d5.jpg" alt="持ち帰った枝" loading="lazy"></a></figure><br>
 
-（↑这是带回来的枝条）
+（↑这就是带回来的枝条）
 
-之后大约一个月都完全没有变化，<br>
+之后大约一个月里毫无动静，<br>
 
-我正想着，在东京的公寓里果然还是不行吧……<br>
+我正嘀咕着“在东京的公寓里果然还是不行吧……”的时候，<br>
 
-没想到到了5月，枝条上竟然开始冒出嫩芽了。<br>
+到了5月，枝条上竟然开始冒出嫩芽了！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/189/border100702_05-c0e6a5d6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/189/border100702_05-c0e6a5d6.jpg" alt="芽がではじめました！" loading="lazy"></a></figure><br>
 
-翠绿的叶子仿佛要从枝条中爆裂开来一样冒了出来。<br>
+翠绿鲜亮的叶片，仿佛要从枝条里迸裂而出一般钻了出来。<br>
 
-最先发芽的葡萄品种是甲州，而发芽之后可就不得了了。<br>
+最先发芽的品种是“甲州”，而发芽之后更是势不可挡。<br>
 
-原来它们会以惊人的速度生长。真让人吃惊！
+它的生长速度惊人得不得了，真是把我吓了一跳！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/189/border100702_06-c291e6b2.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/189/border100702_06-c291e6b2.jpg" alt="どんどん成長します" loading="lazy"></a></figure><br>
 
-大约7天就长成这样了……<br>
+短短7天左右就长到了这般模样……<br>
 
-之后，除了甲州以外，其他枝条也接二连三地开始冒芽，<br>
+此后，除了甲州以外，其他枝条也接二连三地抽出了新芽，<br>
 
-到了6月，梅洛、霞多丽、赤霞珠等等，<br>
+到了6月，梅洛、霞多丽、赤霞珠等<br>
 
-共有9根枝条开始重新生长了！<br>
+共计9根枝条重获新生，开始茁壮生长！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/189/border100702_07-04940100.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/189/border100702_07-04940100.jpg" alt="鉢植え" loading="lazy"></a></figure>
 
-原本看起来只不过是普通枝条的东西，<br>
+亲眼看着原本不过是普通枝条的小家伙们<br>
 
-如今亲眼看着它们一天天茁壮成长，<br>
+一天天茁壮成长起来，<br>
 
-滑板客丸既感受到了生命力，也擅自觉得，无论什么事，<br>
+滑板客丸在感受到蓬勃生命力的同时，也不由得暗自感慨：<br>
 
-只要拥有意志，就一定存在着可能性。
+无论什么事，只要心怀意志，就一定存在着可能性。
 
-在终有一天能喝到这些葡萄酿成的酒之前（？！）<br>
+在终有一天能喝上这些葡萄酿成的葡萄酒之前（？！），<br>
 
-我会努力把它们好好养大——！！<br>
+我会加油把它们好好养大的！！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/189/border100702_08-5bddb3a6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/189/border100702_08-5bddb3a6.jpg" alt="ぶどうの葉とスカイツリー" loading="lazy"></a></figure>
 

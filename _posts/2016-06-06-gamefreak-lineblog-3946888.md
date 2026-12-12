@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年奇奇与猫咪日常
+title: 【日记】2016年Kiki与猫咪日常
 date: '2016-06-06'
 permalink: /gamefreak-director/lineblog-3946888/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3946888
-gf_entry_title: 【日记】2016年奇奇与猫咪日常
+gf_entry_title: 【日记】2016年Kiki与猫咪日常
 gf_original_title: ニャーチュ
 gf_archive: 2016-06
 gf_categories:
 - 猫
 gf_source_tags: []
-gf_translation_title: 【日记】2016年奇奇与猫咪日常
+gf_translation_title: 【日记】2016年Kiki与猫咪日常
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田记录爱猫奇奇陪在身边的日常，亲人又爱犯困，贴着写博客也不肯离开。
-description: 增田记录爱猫奇奇陪在身边的日常，亲人又爱犯困，贴着写博客也不肯离开。
+translation_status: proofread
+summary: 增田顺一记录爱猫Kiki陪在身边的日常：这只亲人的新加坡猫在他写博客时一直贴在左腋下犯困打盹，让人开心又不禁觉得天热。
+description: 增田顺一记录爱猫Kiki陪在身边的日常：这只亲人的新加坡猫在他写博客时一直贴在左腋下犯困打盹，让人开心又不禁觉得天热。
 search: true
 source:
   title: 増田順一 公式ブログ · ニャーチュ
@@ -42,11 +42,11 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一直陪在我身边的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">奇奇</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Kiki</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我有时候会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">叫它“奇奇喵丘！”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田我偶尔会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">叫它“Kiki喵丘！”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这样（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -59,7 +59,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">现在也是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">像这样写着博客的时候・・</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像这样写着博客的时候……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -81,7 +81,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3946888/002-6ee23a1a7e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3946888/002-6ee23a1a7e.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-“喵，有点困了”
+“开始犯困了喵”
 
 <br>
 
@@ -94,7 +94,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3946888/003-b2b1bd8c9d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3946888/003-b2b1bd8c9d.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-“要睡觉了喵……”</div>
+“要睡了喵……”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -106,8 +106,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3946888/004-a51119b911.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3946888/004-a51119b911.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 差不多
-按季节来说已经很热了哦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">奇奇喵丘（笑）</div>
+这个季节已经挺热了哦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Kiki喵丘（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>

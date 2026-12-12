@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 191
-gf_entry_title: 【开发随笔】2011年黑白登陆韩国
+gf_entry_title: 【开发随笔】震后寄语与韩国版《宝可梦 黑·白》发售
 gf_archive: 2011-04
 gf_categories:
 - 未分類
-summary: 增田顺一谈及地震后的祈愿与重建，也分享韩国版黑白发售及宝可梦全球连接连结世界的近况。
-gf_translation_title: 【开发随笔】2011年黑白登陆韩国
-gf_translation_summary: 增田顺一谈及地震后的祈愿与重建，也分享韩国版黑白发售及宝可梦全球连接连结世界的近况。
+summary: 增田顺一就东北地方太平洋近海地震向逝者致哀并慰问受灾民众，表达支援灾区重建的决心，同时分享韩国版《宝可梦 黑·白》发售与宝可梦全球连接联通世界的近况。
+gf_translation_title: 【开发随笔】震后寄语与韩国版《宝可梦 黑·白》发售
+gf_translation_summary: 增田顺一就东北地方太平洋近海地震向逝者致哀并慰问受灾民众，表达支援灾区重建的决心，同时分享韩国版《宝可梦 黑·白》发售与宝可梦全球连接联通世界的近况。
 search: true
 source:
   title: 増田部長のめざめるパワー 第191回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/04/index.html
   source_type: official_blog
 gf_archive_id: masuda-191
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -39,8 +39,6 @@ entities:
     - "宝可梦 黑·白"
   organizations:
     - "Game Freak"
-    - "任天堂"
-    - "Creatures"
 
 ---
 
@@ -48,45 +46,47 @@ entities:
 
 ## 中文译文
 
-对于这次东北地区太平洋近海地震，
+对于此次东北地方太平洋近海地震，
 
 我由衷祈愿众多逝者安息。
 
-向所有受灾的朋友，以及各位家属，致以衷心的慰问。
+谨向所有受灾的朋友及各位家属致以诚挚的慰问。
 
-我由衷祈愿大家能够安心生活的那一天早日到来，也祈愿灾区早日重建。
+我由衷祈愿大家能够安心生活的日子早日到来，也祈愿灾区早日重建。
 
 在这样一场大地震面前，
 
-游戏这种“玩乐”实在什么也做不了，
+游戏这种“玩乐”实在无能为力，
 
-但无论是作为宝可梦品牌，还是作为一家公司，我们都会尽绵薄之力，为灾后重建提供帮助。
+但无论是作为宝可梦品牌，还是作为一家公司，我们都将尽绵薄之力，为灾后重建提供协助。
 
-GAME FREAK的全体员工都平安无事，
+GAME FREAK全体员工均平安无事，
 
-不过，要恢复到能够愉快开发的状态，似乎还需要一些时间。
+不过，要恢复到能够愉快开展开发工作的状态，似乎还需要一些时间。
 
-但是，考虑到灾区的重建和日本经济，
+但是，考虑到灾区的重建与日本经济，
 
-我觉得，我们努力向前也有着重要的意义。
+我认为，我们继续努力前行是有意义的。
 
-那么，4月21日，韩国版《黑／白》终于发售了。发售当天，我去参加了韩国的活动，
+此外，4月21日，韩国版《宝可梦 黑·白》终于发售了。发售当天，我前往出席了韩国的活动，
 
-却真的被粉丝们的温柔与热情深深打动了。
+粉丝们的温柔与温暖真的令我十分惊讶。
 
-感谢大家在寒冷的天气里前来参加！
+非常感谢在寒冷天气里前来参加的各位！
 
-※韩国活动的情况，我会整理好照片后写在下一篇专栏里。
+※韩国活动的现场情况，等我整理好照片后会写在下一篇专栏里。
 
-而就在这一天，宝可梦全球连接（PGL）也连接起了全世界。
+而就在这一天，宝可梦全球连接（PGL）也正式将全世界连结在了一起。
 
 [http://www.pokemon-gl.com/languages/](http://www.pokemon-gl.com/languages/)
 
-感谢全世界支持宝可梦的朋友们，
+全世界支持着宝可梦的朋友们，
 
-也请大家为日本、为东北加油。
+请为日本、为东北地区加油。
 
-还请大家多多关照。
+在此恳请大家多多支持。
+
+株式会社GAME FREAK 董事兼开发本部长 增田顺一
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

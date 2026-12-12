@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2007年告别下北泽，搬往三轩茶屋
 gf_original_title: さよなら下北沢
 gf_translation_title: 【工作日志】2007年告别下北泽，搬往三轩茶屋
 translation_available: true
-summary: GAME FREAK 即将搬离下北泽，员工们最后一次光顾熟悉的餐馆，也向街上的宝可梦画作和旧办公地点道别。
-translation_status: openai-machine-translated
+summary: 森本记录 GAME FREAK 即将搬离下北泽前往三轩茶屋前的最后一周，员工们向常去的餐馆、旧办公楼以及商店街上孩子们画的宝可梦作品道别。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · さよなら下北沢
@@ -55,41 +55,41 @@ entities:
 <div data-gf-language-panel="zh-CN">
 我是もりもと（森本）。<br>
 
-终于要到下周了，GAME FREAK 就要搬到三轩茶屋去了。<br>
+下周，GAME FREAK 终于要搬去三轩茶屋了。<br>
 
-今晚网络也要停止运行，所以今天就是我们在下北泽的最后一篇博客了。
+今晚网络也会停掉，所以今天就是我们在下北泽更新的最后一篇博客了。
 
 GAME FREAK 从成立之初就一直在下北泽，<br>
 
 老员工们在下北泽度过的岁月，实在是非常漫长。
 
-这些员工也因为本周是最后一周，<br>
+趁着这最后一周，这些老员工们为了不给午饭留下遗憾，<br>
 
-都挑选了自己想去的店，想着可不能给午饭留下遗憾。
+各自挑选着心仪的餐馆。
 
-有每周都会去的定食店，没时间时经常光顾的中华料理店、<br>
+几乎每周都会去光顾的定食店、赶时间时常去的中餐馆，<br>
 
-还有虽然不常去，但很喜欢的咖喱店。<br>
+还有虽然不常去却很喜欢的咖喱店。<br>
 
-这周大家就去那些店，点上平时总点的东西，在心里向它们道别。
+这周大家纷纷去到这些店里，点上平时常点的菜，在心里默默向它们道别。
 
-下周开始，我们终于能用上梦寐以求的整层办公区了。<br>
+从下周起，我们终于能搬进梦寐以求的整层办公区了。<br>
 
-也要和那条从主楼走到分馆时经过的下北泽一番街商店街告别了。
+也要和以往从主楼走到分馆时必经的下北泽一番街商店街说再见了。
 
-现在，商店街里把孩子们画的画挂在街道上，<br>
+眼下，商店街的街道上正挂着孩子们画的画，<br>
 
-其中还挂着好几幅宝可梦的画。<br>
+其中也有好几幅宝可梦的画作。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/44/morim02_02-2dbe069c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/44/morim02_02-2dbe069c.jpg" alt="下北沢80周年のれん" loading="lazy"></a></figure><br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/44/morim02_03-071cb63b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/44/morim02_03-071cb63b.jpg" alt="下北沢80周年のれん" loading="lazy"></a></figure>
 
-而且，在 GF 分馆的正前方，竟然还挂着一幅梦幻的画，简直像是特意安排好的一样！
+而且，就在 GF 分馆正前方，简直像是特意安排好似的挂着一幅梦幻的画！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/44/morim02_01-6c052f74.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/44/morim02_01-6c052f74.jpg" alt="下北沢80周年のれん" loading="lazy"></a></figure>
 
-……总觉得像是要把梦幻留在这里，让もりもと有点过意不去。<br>
+……总觉得像是把梦幻独自留在这里了，もりもと心里实在有点过意不去啊。<br>
 </div>
 
 <div data-gf-language-panel="ja" hidden>

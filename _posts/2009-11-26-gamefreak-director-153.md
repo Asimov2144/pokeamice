@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 153
-gf_entry_title: 【开发日记】宝可梦金银十周年影像
+gf_entry_title: 【开发日记】《宝可梦 金·银》十周年纪念影像
 gf_archive: 2009-11
 gf_categories:
 - ポケモン
-summary: 涩谷街头四块巨型屏幕同步播放宝可梦金银十周年纪念影像，增田亲自前往观看，并介绍梦幻配信活动。
-gf_translation_title: 【开发日记】宝可梦金银十周年影像
-gf_translation_summary: 涩谷街头四块巨型屏幕同步播放宝可梦金银十周年纪念影像，增田亲自前往观看，并介绍梦幻配信活动。
+summary: 涩谷街头四块巨型屏幕同步播放《宝可梦 金·银》十周年纪念影像，增田顺一亲临现场观看，并介绍面向《宝可梦 钻石·珍珠》《宝可梦 白金》《宝可梦 心金·魂银》的梦幻赠送活动。
+gf_translation_title: 【开发日记】《宝可梦 金·银》十周年纪念影像
+gf_translation_summary: 涩谷街头四块巨型屏幕同步播放《宝可梦 金·银》十周年纪念影像，增田顺一亲临现场观看，并介绍面向《宝可梦 钻石·珍珠》《宝可梦 白金》《宝可梦 心金·魂银》的梦幻赠送活动。
 search: true
 source:
   title: 増田部長のめざめるパワー 第153回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-153
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -49,32 +49,35 @@ entities:
 
 ## 中文译文
 
+2009年11月20日（周五）晚上11点30分。
+
 东京都涩谷区，涩谷站前。
 
-涩谷十字路口的四块巨型屏幕上播放了影像。
+涩谷十字路口的四块巨型屏幕上播放了一段影像。
 
-没错，第二天的21日，就是《宝可梦 金·银》发售满10周年的日子。
+没错，次日21日，正是《宝可梦 金·银》迎来发售10周年的日子。
 
-当时播放的纪念影像就是这个！
+当时播放的纪念影像就是这段！
 
 [http://www.youtube.com/watch?v=M4xQj4WfUgI](http://www.youtube.com/watch?v=M4xQj4WfUgI)
 
-我也去看了这段影像。
+我也亲自去看了这段影像。
 
-那种怀旧感，还有自己的曲子以大音量播放出来，
+那份怀旧感，加上以超大音量响起的自己创作的乐曲，
 
-让我觉得有点开心，也十分感动。
+让我既有些欣喜，又深受感动。
 
-从2010年1月29日开始，
+从2010年1月29日起，
 
-面向《宝可梦 钻石·珍珠·白金·心金·魂银》，
+还将面向《宝可梦 钻石·珍珠》《宝可梦 白金》《宝可梦 心金·魂银》
 
-还会进行梦幻的配信，
+举办梦幻的赠送活动，
 
-所以大家也一定要获得它哦！
+大家也一定要去领取哦！
 
-下回再见呀！
-附赠内容
+Ciao！
+
+附赠花絮
 
 [http://www.famitsu.com/game/news/1229894_1124.html](https://web.archive.org/web/20091127124001/http://www.famitsu.com/game/news/1229894_1124.html)
 
@@ -84,7 +87,7 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/153/ja/091126.jpg" alt="" loading="lazy">
 
-和平！！
+耶！！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

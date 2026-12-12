@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦20周年采访
+title: 【活动】2016年宝可梦20周年CNN采访
 date: '2016-04-12'
 permalink: /gamefreak-director/lineblog-2755888/
 categories:
@@ -14,16 +14,16 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2755888
-gf_entry_title: 【活动】2016年宝可梦20周年采访
+gf_entry_title: 【活动】2016年宝可梦20周年CNN采访
 gf_original_title: CNN_Interview
 gf_archive: 2016-04
 gf_categories: []
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦20周年采访
+gf_translation_title: 【活动】2016年宝可梦20周年CNN采访
 translation_available: true
-translation_status: openai-machine-translated
-summary: 2016年，增田顺一接受CNN采访，回顾宝可梦20周年，也分享了镜头设计中的细节与现场感受。
-description: 2016年，增田顺一接受CNN采访，回顾宝可梦20周年，也分享了镜头设计中的细节与现场感受。
+translation_status: proofread
+summary: 2016年宝可梦迎来20周年之际，增田顺一接受CNN专访，分享了拍摄布光与皮卡丘倒影等巧思细节，并自嘲镜头前的表情过于严肃。
+description: 2016年宝可梦迎来20周年之际，增田顺一接受CNN专访，分享了拍摄布光与皮卡丘倒影等巧思细节，并自嘲镜头前的表情过于严肃。
 search: true
 source:
   title: 増田順一 公式ブログ · CNN_Interview
@@ -33,33 +33,32 @@ source:
 entities:
   people:
   - 增田顺一
-  works:
-  - 宝可梦 金·银
   organizations:
   - Game Freak
   - LINE BLOG
+  - CNN
 ---
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦迎来20周年之际
+<div class="gf-lineblog-line gf-lineblog-line--center">适逢宝可梦迎来20周年，
     <br>
-接受了CNN的
+我接受了CNN的
     <br>
-采访！</div>
+专访！</div>
 <br>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">接受采访时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">灯光采用间接照明</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘映入了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田身后的玻璃中</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">等等</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让我感受到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">CNN的用心！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接受采访时，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">现场特意采用了间接照明，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还巧妙地让皮卡丘映照在</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我身后的玻璃上，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从这些细节里，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真切感受到了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">CNN的讲究与用心！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不过……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田的表情不太行……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总觉得没有什么喜怒哀乐啊（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我自己的表情实在不太行……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总觉得没什么喜怒哀乐呢（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -73,7 +72,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">影像请从这里观看！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">视频请点这里观看！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2755888/001-9ea6120a17.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2755888/001-9ea6120a17.webp" alt="" loading="lazy" width="518" height="750"></a></figure>

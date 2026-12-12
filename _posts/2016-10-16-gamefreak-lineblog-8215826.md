@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016宝可梦中心签名会
+title: 【活动】2016年宝可梦中心晴空塔城签名会
 date: '2016-10-16'
 permalink: /gamefreak-director/lineblog-8215826/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 8215826
-gf_entry_title: 【日记】2016宝可梦中心签名会
+gf_entry_title: 【活动】2016年宝可梦中心晴空塔城签名会
 gf_original_title: ポケモンセンタースカイツリータウン
 gf_archive: 2016-10
 gf_categories:
 - イベント
 gf_source_tags: []
-gf_translation_title: 【日记】2016宝可梦中心签名会
+gf_translation_title: 【活动】2016年宝可梦中心晴空塔城签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在东京晴空塔城宝可梦中心，增田顺一与粉丝交流并完成全国11处、1100人的20周年签名会。
-description: 在东京晴空塔城宝可梦中心，增田顺一与粉丝交流并完成全国11处、1100人的20周年签名会。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心晴空塔城与身穿烈空坐斗篷的皮卡丘一同开启活动，记录了与来自各地的粉丝亲切交流的点滴，并在店内烈空坐雕像上留下签名，为巡回全国11家门店、共计1100人的20周年签名会画上圆满句号。
+description: 增田顺一在宝可梦中心晴空塔城与身穿烈空坐斗篷的皮卡丘一同开启活动，记录了与来自各地的粉丝亲切交流的点滴，并在店内烈空坐雕像上留下签名，为巡回全国11家门店、共计1100人的20周年签名会画上圆满句号。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンタースカイツリータウン
@@ -38,22 +38,25 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心晴空塔城
+  events:
+  - 宝可梦中心晴空塔城签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就从</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和这些皮卡丘一起开始！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">开场就和</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这些皮卡丘一起！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8215826/001-5690662102.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8215826/001-5690662102.webp" alt="" loading="lazy" width="959" height="1278"></a></figure>
 
-增田被夹在中间啦（笑）
+增田正被夹在中间（笑）
 
 
 <br>
 
 
-签名会
-前来参加的大家
+前来参加
+签名会的各位，
 真的非常感谢！
 
 <br>
@@ -72,8 +75,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8215826/003-971a83423b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8215826/003-971a83423b.webp" alt="" loading="lazy" width="930" height="1259"></a></figure>
 
-签名会的气氛，有传达给大家吗？
-（得到了许可）
+签名会的氛围有传达给大家吗？
+（已征得同意）
 
 <br>
 
@@ -82,41 +85,40 @@ entities:
 <br>
 
 
-今天生日的两位
+今天正好过生日的两位朋友
 
 <br>
 
 
-奄美大岛的松饼小哥
+来自奄美大岛的松饼小哥
 
 <br>
 
 
-因为聊起延冈话题而热烈交谈的延冈出身女孩
+聊起延冈话题特别投机的延冈出身女生
 
 <br>
 
 
 没去过群马野生动物园的
-群马县女孩
+群马县女生
 
 <br>
 
 
-还有留学生，以及从海外旅行中来找我的人
+还有留学生，以及从海外旅行途中赶来的朋友
 
 <br>
 
 
 等等
-・
-・
+……
 
 <br>
 
 
-和大家
-聊了好多好多
+能和大家
+聊这么多，
 我真的很开心！
 
 <br>
@@ -136,9 +138,9 @@ entities:
 <br>
 
 
-日本全国的宝可梦中心
-11处、为1100人签名的
-这次20周年签名会
+走遍日本全国宝可梦中心、
+在11家门店为1100人签名的
+这次20周年签名会，
 顺利结束啦！
 
 <br>
@@ -148,8 +150,8 @@ entities:
 <br>
 
 
-前来参加的大家
-真的非常感谢！
+前来参加的各位，
+真的非常感谢大家！
 
 <br>
 
@@ -188,8 +190,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8215826/006-509c13b7a7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8215826/006-509c13b7a7.webp" alt="" loading="lazy" width="1600" height="1200"></a></figure>
 
-宝可梦中心晴空塔城
-我就在这里签的名哦！
+宝可梦中心晴空塔城，
+我把名字签在这里啦！
 
 <br>
 
@@ -198,15 +200,7 @@ entities:
 <br>
 
 
-下回再见！
-
-<br>
-
-
-
-<br>
-
-
+Ciao！
 
 <br>
 
@@ -219,13 +213,21 @@ entities:
 <br>
 
 
-（附赠）
+
+<br>
+
+
+
+<br>
+
+
+（小花絮）
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/8215826/007-afac029643.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/8215826/007-afac029643.webp" alt="" loading="lazy" width="749" height="1105"></a></figure>
 
 
-穿着这身回家中（笑）</div>
+穿着这身打扮回家中（笑）</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2007年GAME FREAK年末聚会
+title: 【工作日志】2007年 GAME FREAK 年末聚会
 date: '2007-12-27'
 permalink: /gamefreak-staff/entry-50/
 categories:
@@ -35,12 +35,12 @@ gf_writers:
 - ja: つばっさ−
   zh: つばっさ−
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer16-b55bb9.jpg
-gf_entry_title: 【工作日志】2007年GAME FREAK年末聚会
+gf_entry_title: 【工作日志】2007年 GAME FREAK 年末聚会
 gf_original_title: 今年ももうすぐ終わりですね
-gf_translation_title: 【工作日志】2007年GAME FREAK年末聚会
+gf_translation_title: 【工作日志】2007年 GAME FREAK 年末聚会
 translation_available: true
-summary: 总务部员工回顾工作心得，分享 GAME FREAK 年末举办的赌场形式游戏大会与这一年的收获。
-translation_status: openai-machine-translated
+summary: 总务部员工回顾立足他人思考的工作心得，分享作为活动委员筹办 GAME FREAK 赌场主题忘年会游戏大会的盛况与这一年的收获。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 今年ももうすぐ終わりですね
@@ -58,29 +58,29 @@ entities:
 
 请多关照！
 
-我在“总务部”工作，<br>
+我在名为“总务部”的部门工作，<br>
 
-从多个方面为开发工作提供支持。<br>
+从方方面面为开发工作提供支持。<br>
 
-此外还负责各种各样的工作，不过具体内容就先略过不谈了。
+除此之外还负责涉及面很广的各项事务，具体细节在这里就先略过不提了。
 
-我做这份工作以来感受到的一点是：<br>
+从事这份工作以来，我深有体会的一点是：<br>
 
-这份工作中最重要的，是“站在他人的立场上思考”。<br>
+这份工作中最重要的，就是“站在他人的立场上思考”。<br>
 
-无论做什么工作，这都是理所当然的事，但在这份工作中尤其需要做到这一点。<br>
+这在任何工作里都是理所当然的道理，但在这份岗位上尤其看重这一点。<br>
 
-不断思考，想了又想。看起来很简单，实际上却意外地困难。<br>
+不断思考，反复推敲。听起来简单，做起来却出乎意料地难。<br>
 
-虽然工作很辛苦，但也正因为如此，才更有成就感。
+工作虽然辛苦，但也正因如此才更有成就感。
 
-好了好了，工作的话题就聊到这里，今年也快要结束了呢！<br>
+好了好了，工作的话题就先聊到这儿，今年也所剩无几了呢！<br>
 
-前些天，GAME FREAK 举办了忘年会。
+前几天，GAME FREAK 举办了忘年会。
 
-今年居然！我们包下了一家餐厅，举办了“赌场形式的游戏大会”！<br>
+今年竟然——我们包下了一家餐厅，举办了一场“赌场形式的游戏大会”！<br>
 
-游戏内容有扑克、二十一点、黑胡子危机一发等等。大家玩了各种各样的游戏。
+项目包括扑克、二十一点、黑胡子危机一发等等，玩了各种各样的游戏。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/50/tubassa_1227_01-e00463df.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/50/tubassa_1227_01-e00463df.jpg" alt="ゲーム大会の様子" loading="lazy"></a></figure><br>
 
@@ -88,43 +88,43 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/50/tubassa_1227_02-b4c5fc35.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/50/tubassa_1227_02-b4c5fc35.jpg" alt="気合入ってる" loading="lazy"></a></figure><br>
 
-因为有豪华奖品，所有工作人员都干劲十足！（笑）
+因为摆着豪华奖品，员工们个个都干劲十足！（笑）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/50/tubassa_1227_03-dc2544a6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/50/tubassa_1227_03-dc2544a6.jpg" alt="抱き合うみんな" loading="lazy"></a></figure><br>
 
-成功赢得奖品的队伍成员们！
+成功赢下奖品的优胜小组成员们！
 
-其实我属于活动委员会，这次的忘年会也是<br>
+其实我也是公司活动委员会的一员，这次的忘年会正是由<br>
 
-由活动委员们齐心协力，从策划、拟定方案到挑选会场，全程负责筹办的。
+活动委员们齐心协力，从构思策划、制定方案到挑选场地，一手包办下来的。
 
-看到工作人员们玩得很开心的样子，<br>
+看到同事们玩得那么尽兴，<br>
 
-我真的觉得之前的努力没有白费。
+我由衷觉得之前的辛苦付出全都没白费。
 
 工作也是如此，我好像很喜欢看到别人开心的笑脸。<br>
 
 也许正因为这样，我才选择了现在的职业吧。
 
-最后……大家回顾一下2007年，这是怎样的一年呢？<br>
+最后……各位回首 2007 年，这是怎样的一年呢？<br>
 
-我可以挺起胸膛说：“这是美好的一年！”<br>
+我可以昂首挺胸地说：“真是很棒的一年！”<br>
 
-虽然有过辛苦的时候，也有过开心的时候，但这是充实的一年。
+有辛苦的时候，也有开心的时候，但总体而言是非常充实的一年。
 
-为了让自己明年的“今天”也能自信地说“今年是美好的一年”，<br>
+为了到了明年的“今天”，也能自信满满地说出一句“今年真是很棒的一年”，<br>
 
-我会继续努力的。
+我会继续加油的。
 
-那么，祝愿2008年对大家来说都是美好的一年。<br>
+在此祝愿 2008 年对大家而言都是美好的一年。<br>
 
-下回再见，祝大家过个好年！<br>
+祝各位新年快乐，过个好年！<br>
 
-GF全体工作人员敬上
+GF 全体员工敬上
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/50/tubassa_1227_04-93b59b20.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/50/tubassa_1227_04-93b59b20.jpg" alt="テク" loading="lazy"></a></figure><br>
 
-虽然和正文没什么关系，这是我家养的爱犬。它叫 Teku。
+题外话，这是我家养的爱犬，名叫 Teku。
 
 <br>
 </div>

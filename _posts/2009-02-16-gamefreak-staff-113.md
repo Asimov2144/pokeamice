@@ -37,8 +37,8 @@ gf_entry_title: 【工作日志】2009年招聘说明会
 gf_original_title: 会社説明会開催しました
 gf_translation_title: 【工作日志】2009年招聘说明会
 translation_available: true
-summary: 招聘负责人佐藤记录应届毕业生说明会现场，分享与学生交流的喜悦，并介绍报名和材料筛选时间。
-translation_status: openai-machine-translated
+summary: 招聘担当佐藤回顾 GAME FREAK 面向应届毕业生举办的公司说明会，将其比作“相亲”，并提醒未参会者同样可以参加3月开启的材料筛选。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 会社説明会開催しました
@@ -56,41 +56,41 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是负责招聘的さとう（佐藤）。
+大家好，我是负责招聘的さとう（佐藤）。
 
-转眼已经是2月了。正在为求职活动忙得不可开交的同学，应该有不少吧？<br>
+转眼已经到2月了。正处在求职季白热化阶段的同学，想必有不少吧？<br>
 
-前些天，GAME FREAK也面向应届毕业生举办了公司说明会。
+前些天，GAME FREAK 也面向应届毕业生举办了公司说明会。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/113/sato_090216-32431763.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/113/sato_090216-32431763.jpg" alt="游戏公司说明会" loading="lazy"></a></figure>
 
-能够和各位同学直接见面，我感到非常开心。<br>
+能够和各位同学面对面交流，我感到非常开心。<br>
 
-感谢大家前来参加！
+感谢所有前来参加的同学！
 
-公司说明会好像经常被比作“相亲”呢。<br>
+公司说明会好像常被人比作“相亲”呢。<br>
 
-彼此还不知道将来会不会走到一起的人相遇，带着些许紧张，<br>
+彼此还不确定将来会不会走到一起的人相遇，带着几分紧张<br>
 
-试着了解对方——这些地方确实让我觉得“原来这就是相亲啊……”。<br>
+试着去了解对方——从这一点来说，我也深有同感：“确实很像相亲呢……”<br>
 
-当然，只见一次面是没法结婚的，<br>
+当然，光见一次面是结不了婚的，<br>
 
-所以也希望大家务必来应聘，让我们能够再次见面！
+所以还请大家务必投递应聘，希望我们能再次见面！
 
-这次说明会的现场情况已经刊登在[招聘页面](https://web.archive.org/web/20071019020030/http://www.gamefreak.co.jp/recruit/index.html)上了。<br>
+这次说明会的现场情况已经发布在[招聘页面](https://web.archive.org/web/20071019020030/http://www.gamefreak.co.jp/recruit/index.html)上了。<br>
 
-即使没能参加说明会，也希望能多少向大家介绍一下说明会的内容……！<br>
+我希望能把说明会的内容，哪怕只是一点点，也传达给没能到场的各位同学……！<br>
 
-当然，即使没有参加说明会，也完全不影响参加下个月的材料筛选，<br>
+当然，即便没有参加说明会，也完全不影响报名下个月的材料筛选，<br>
 
-请大家放心应聘。
+请大家放心投递。
 
-材料筛选将于3月1日开始，截止时间是3月31日（以寄达为准）。<br>
+材料筛选将于3月1日开始受理，截止日期为3月31日（以寄达为准）。<br>
 
-真的马上就到了呢？！<br>
+真的转眼就到了呢！<br>
 
-从现在开始，我就很期待能和许许多多的各位见面了！！
+从现在起，我就满怀期待能与许许多多的各位相见！！
 
 <br>
 </div>

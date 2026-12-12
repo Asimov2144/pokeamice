@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年E3普通说明会现场
+title: 【工作日志】任天堂 2008 E3 媒体说明会现场
 date: '2008-08-01'
 permalink: /gamefreak-staff/entry-82/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: ジョニ
   zh: 乔尼
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer09-57ddcf.gif
-gf_entry_title: 【工作日志】2008年E3普通说明会现场
+gf_entry_title: 【工作日志】任天堂 2008 E3 媒体说明会现场
 gf_original_title: Nintendo 2008 E3 Media Briefing
-gf_translation_title: 【工作日志】2008年E3普通说明会现场
+gf_translation_title: 【工作日志】任天堂 2008 E3 媒体说明会现场
 translation_available: true
-summary: 乔尼首次前往美国，亲历任天堂2008年E3普通说明会，记录会场演出、展示设计与现场带来的收获。
-translation_status: openai-machine-translated
+summary: 美术设计师乔尼首次前往美国，亲历任天堂 2008 E3 媒体说明会，记录柯达剧院的灯光舞美、发布会演出设计与现场收获。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · Nintendo 2008 E3 Media Briefing
@@ -51,26 +51,26 @@ entities:
     - "Game Freak"
     - "任天堂"
   events:
-    - "任天堂 2008 E3 普通说明会"
+    - "任天堂 2008 E3 媒体说明会"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-好久不见，我是负责画面的ジョニー（乔尼）。
+好久不见，我是负责美术的ジョニー（乔尼）。
 
-正如 7 月 16 日的觉醒力量中也写到的，<br>
+正如7月16日的《觉醒力量》专栏中也提到过的，<br>
 
-前两周，任天堂 2008 E3 普通说明会在美国举行，<br>
+前两周，任天堂 2008 E3 媒体说明会在美国举行，<br>
 
 ジョニー也有幸前往了洛杉矶。
 
-第一次参加，我迈着仿佛要跳起来的步子，前往会场柯达剧院。
+第一次参加这样的盛会，我迈着雀跃轻快的步子，前往会场——柯达剧院。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/82/jonny080731_01-a2d7cdd5.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/82/jonny080731_01-a2d7cdd5.jpg" alt="コダックシアター" loading="lazy"></a></figure>
 
-柯达剧院是一座美丽的剧场，每年也会在这里举行奥斯卡颁奖典礼。<br>
+柯达剧院是一座绝美的剧场，每年的奥斯卡颁奖典礼也在这里举行。<br>
 
-各处都布满了灯光等演出设备。ジョニー光是看着会场的色彩搭配，就已经陶醉其中了。
+随处都装满了灯光之类的演出设备，ジョニー光是欣赏会场的色彩搭配就已经陶醉不已。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/82/jonny080731_02-5041bbc6.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/82/jonny080731_02-5041bbc6.jpg" alt="ブリーフィング開始！" loading="lazy"></a></figure>
 
@@ -78,39 +78,39 @@ entities:
 
 看着华丽的演出和游戏画面，我正兴奋地想着“要开始啦——！”，<br>
 
-啊，说明是英语……不过这也是当然的啦！
+啊，解说全是英语……哎，那也是理所当然的啦！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/82/jonny080731_03-94ec72e0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/82/jonny080731_03-94ec72e0.jpg" alt="ブリーフィング" loading="lazy"></a></figure>
 
-不过，那可是任天堂。<br>
+不过，真不愧是任天堂。<br>
 
-通过像演出一样的展示，<br>
+凭借宛如舞台秀般的精彩演示，<br>
 
-就连英语不太行的我，也能清楚地理解其中的内容。
+就连英语不怎么好的我，也能清楚领会其中的内容。
 
-关于发布的内容，大家可以通过网络和杂志了解到，<br>
+虽然发布内容本身通过网络和杂志也能了解到，<br>
 
-但亲自来到会场参加之后，我还是对整体流程和演出方式等有了新鲜的感受。
+但亲临现场观看，整场活动的节奏与演出效果依然给了我许多新鲜的感受。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/82/jonny080731_04-04999a97.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/82/jonny080731_04-04999a97.jpg" alt="ブリーフィング" loading="lazy"></a></figure>
 
-思考着如何在有限的时间里，把既定的信息尽可能有效地传达出去，<br>
+思考如何在有限的时间内，将既定的信息以最有效的方式传达出去，<br>
 
-再配合企业形象和游戏机的理念来设计的展示，<br>
+并贴合企业形象与游戏机理念所打造的演示，<br>
 
-一定是台前的人和支持他们的工作人员齐心协力、苦思冥想后打造出来的作品吧。
+一定是台前的登台者与幕后支持他们的工作人员齐心协力、反复推敲打磨出来的作品吧。
 
-作为企业发布会，它既严谨到位，又不想忘记加入些许玩心和令人惊喜的元素；<br>
+既有着企业发布会应有的严谨扎实，又不忘融入玩心与令人惊喜的巧思——<br>
 
-我感觉，他们通过演出、舞台装置、内容和发布者的彼此结合，把那家公司特有的“风格”传达了出来。
+我感觉，通过演出、舞台装置、内容与登台者融为一体，他们把这家公司独有的“风格”传达了出来。
 
-对于以传达信息、进行表现为工作的ジョニー来说，这次经历在各个方面都是很好的学习。<br>
+对于以信息传达与视觉表现为本职工作的ジョニー来说，这次在方方面面都受益匪浅。<br>
 
-第一次前往美国，又参加了任天堂 2008 E3 普通说明会，<br>
+首次美国之行加上亲历任天堂 2008 E3 媒体说明会，<br>
 
 干劲 ↑↑↑♪<br>
 
-希望能就这样把这股劲头带到工作中，产生积极的影响。
+希望能把这股劲头延续下去，为接下来的工作带来积极的影响。
 
 <br>
 </div>

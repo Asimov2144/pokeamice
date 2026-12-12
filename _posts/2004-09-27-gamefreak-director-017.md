@@ -18,9 +18,9 @@ gf_entry_title: 【开发随笔】从优先席想到的事
 gf_archive: 2004-09
 gf_categories:
 - ものづくりについて
-summary: 从电车优先席和停车位的不同感受出发，增田顺一聊到游戏制作中如何引导玩家意识，以及让意识自然淡去的设计。
+summary: 从电车优先席与停车场优先车位的不同感受出发，增田顺一聊起游戏制作中如何引导玩家产生意识，以及何时该让玩家不刻意察觉。
 gf_translation_title: 【开发随笔】从优先席想到的事
-gf_translation_summary: 从电车优先席和停车位的不同感受出发，增田顺一聊到游戏制作中如何引导玩家意识，以及让意识自然淡去的设计。
+gf_translation_summary: 从电车优先席与停车场优先车位的不同感受出发，增田顺一聊起游戏制作中如何引导玩家产生意识，以及何时该让玩家不刻意察觉。
 search: true
 source:
   title: 増田部長のめざめるパワー 第17回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-017
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -44,33 +44,35 @@ entities:
 
 ## 中文译文
 
-虽然只是隐约觉得……
+电车上的优先席究竟是什么呢？
 
-本来“优先”虽说是优先，却感觉更接近“专用”的优先。
+只是隐约觉得……
 
-就像是在“专用”和“优先”之间。
+它原本虽然叫作“优先”，却总感觉更接近“专用”的优先。
 
-总觉得和原本的印象对不上。
+仿佛介于“专用”和“优先”之间。
 
-在电车或电梯里，不知怎么的，人们对“优先”的意识就会变淡。
+总觉得和给人的印象对不上。
+
+在电车或电梯里，不知怎的，人们对“优先”的意识总会变得淡薄。
 
 可是，当我在停车场准备停车时，
 
-如果看到醒目的优先标志和“优先”这两个字，
+如果看到醒目的优先标志和“优先”两个字，
 
-不知为何，就会觉得自己不该把车停在那里。
+不知为何，就会觉得不能把车停在那里。
 
-不知为何，正因为是“优先”，就会产生不能停车的意识。
+不知为何，心里就会浮现“因为是优先车位，所以不能停”的意识。
 
 这种意识上的差异，在制作游戏时我也能感受到。
 
-只要把印象的焦点错开，对它的意识就会变淡。
+只要把印象的焦点错开，人们对那里的意识就会淡化。
 
-有些地方要做得让人意识到，
+要刻意让人意识到的部分，
 
-有些地方则要做得不让人意识到，
+要尽量不让人意识到的部分，
 
-这两方面都很重要呢。
+这两者都很重要呢。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

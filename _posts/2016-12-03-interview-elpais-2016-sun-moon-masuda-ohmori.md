@@ -54,7 +54,7 @@ entities:
   - 宝可梦 动画系列
   - 宝可梦集换式卡牌游戏
   organizations:
-  - GAME FREAK
+  - Game Freak
   - EL PAÍS
   - 任天堂
   - Niantic

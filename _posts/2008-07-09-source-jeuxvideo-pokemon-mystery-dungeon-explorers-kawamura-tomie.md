@@ -48,7 +48,7 @@ entities:
   - 宝可梦 钻石·珍珠
   organizations:
   - Jeuxvideo.com
-  - チュンソフト
+  - Chunsoft
 relations:
   related_posts:
   - /访谈资料/来源登记/source-chunsoft-pmd-time-darkness-perfect-guide/

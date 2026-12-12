@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 131
-gf_entry_title: 【开发日记】白金版发售与世界大赛
+gf_entry_title: 【开发日记】《宝可梦 白金》发售与世界大赛
 gf_archive: 2008-09
 gf_categories:
 - ポケモン
-summary: 《宝可梦白金版》正式发售，增田分享美国电子游戏对战赛见闻，并邀请玩家参加明年的世界大赛预选。
-gf_translation_title: 【开发日记】白金版发售与世界大赛
-gf_translation_summary: 《宝可梦白金版》正式发售，增田分享美国电子游戏对战赛见闻，并邀请玩家参加明年的世界大赛预选。
+summary: 《宝可梦 白金》正式发售，增田顺一分享佛罗里达日美电子游戏对战赛见闻，并邀请玩家参加明年世界大赛的日本预选赛。
+gf_translation_title: 【开发日记】《宝可梦 白金》发售与世界大赛
+gf_translation_summary: 《宝可梦 白金》正式发售，增田顺一分享佛罗里达日美电子游戏对战赛见闻，并邀请玩家参加明年世界大赛的日本预选赛。
 search: true
 source:
   title: 増田部長のめざめるパワー 第131回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-131
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -49,23 +49,25 @@ entities:
 
 ## 中文译文
 
-终于在9月13日（星期六）发售了。
+《宝可梦 白金》
 
-开发团队日复一日地倾注努力与心血，
+终于在9月13日（周六）正式发售了。
 
-倾注最大的爱意制作出了这款游戏。
+开发团队日复一日，怀着努力与执着，
 
-还请大家尽情享受吧！
+倾注满腔热爱打造出了这款游戏。
+
+敬请大家尽情畅玩吧！
 
 另外！
 
-虽然一直忙得团团转，拖到现在才说，
+因为一直忙得团团转，拖到现在才汇报，
 
 我去了一趟佛罗里达！
 
 在宝可梦卡牌世界大赛的会场旁边，
 
-这次还首次举办了日美对战赛。
+举办了这次首届日美对战赛。
 
 “VIDEO GAME SHOW DOWN 2008”
 
@@ -73,29 +75,30 @@ entities:
 
 虽然还有各种需要改进的地方，
 
-电子游戏对战也不输卡牌赛，现场气氛同样热烈！
+但电子游戏对战丝毫不输卡牌赛，现场气氛同样火热！
 
-大家对宝可梦非常了解，对战也非常熟悉，真厉害！
+大家不仅对宝可梦了如指掌，对对战也研究得很透彻，实在太厉害了！
 
 每一场比赛都精彩极了。
 
 明年终于要举办世界大赛了。
 
-届时将只能使用白金版参赛。
+届时将限定使用《宝可梦 白金》参赛。
 
-从10月12日起，预选赛将在全国各地举行，
+从10月12日起，预选赛将在全国各地陆续举行，
 
-喜欢对战的人一定一定要来参加哦！
+喜欢对战的朋友请一定一定要报名参加哦！
 
-让我们先在日本赛区夺冠，再一起前往决赛阶段的举办地——美国西海岸吧！
+在日本赛区夺得冠军，一起前往决赛舞台——美国西海岸吧！
 
-然后向世界第一发起挑战吧！！
+然后向世界第一发起冲击吧！！
 
-详情请见世界锦标赛页面！
+详情请见世界锦标赛专题页面！
 
 [http://www.pokemon.co.jp/special/wcs0809/](https://web.archive.org/web/20080918092534/http://www.pokemon.co.jp/special/wcs0809/)
 
-下回再见噜！
+下回再见啦！
+
 <img src="/assets/images/gamefreak-director/archive/131/multi/131a.jpg" alt="" loading="lazy"><img src="/assets/images/gamefreak-director/archive/131/multi/131b.jpg" alt="" loading="lazy">
 
 

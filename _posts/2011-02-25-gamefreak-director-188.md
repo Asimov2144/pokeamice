@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 188
-gf_entry_title: 【活动公告】宝可梦十五周年钢琴演奏
+gf_entry_title: 【活动公告】宝可梦15周年与《宝可梦 黑·白》首次钢琴演奏
 gf_archive: 2011-02
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦迎来十五周年，横滨宝可梦中心将举办纪念活动，并在宾果大会前安排《黑·白》钢琴演奏。
-gf_translation_title: 【活动公告】宝可梦十五周年钢琴演奏
-gf_translation_summary: 宝可梦迎来十五周年，横滨宝可梦中心将举办纪念活动，并在宾果大会前安排《黑·白》钢琴演奏。
+summary: 增田顺一感怀宝可梦迎来15周年，预告宝可梦中心横滨店将举办纪念舞台活动，并在宾果大会前首次钢琴演奏《宝可梦 黑·白》乐曲。
+gf_translation_title: 【活动公告】宝可梦15周年与《宝可梦 黑·白》首次钢琴演奏
+gf_translation_summary: 增田顺一感怀宝可梦迎来15周年，预告宝可梦中心横滨店将举办纪念舞台活动，并在宾果大会前首次钢琴演奏《宝可梦 黑·白》乐曲。
 search: true
 source:
   title: 増田部長のめざめるパワー 第188回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-188
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -51,35 +51,35 @@ entities:
 
 2011年2月27日就是15周年了！
 
-哎呀，时间过得真快。没想到已经过去15年了。
+哎呀，时间过得真快。转眼间已经过去15年了。
 
-能一路走到今天，也多亏了大家的支持。
+能一路走到今天，全靠大家的支持。
 
 真的非常感谢大家！
 
-这一天，东京马拉松也会举办，简直就像是在为宝可梦15周年庆祝一样（笑），，，
+这一天，东京马拉松也会举办，简直就像是在为宝可梦15周年庆祝一样（笑）……
 
-横滨宝可梦中心店将举办
+宝可梦中心横滨店将举办
 
-“宝可梦舞台秀 in Landmark Plaza 2011”活动哦！
+名为“宝可梦舞台秀 in Landmark Plaza 2011”的活动哦！
 
 [http://www.pokemon.co.jp/info/2011/02/p110210_01.html?a001=news](https://web.archive.org/web/20110311131345/http://www.pokemon.co.jp/info/2011/02/p110210_01.html?a001=news)
 
-而且！没想到！！！
+而且！竟然！！！
 
-宾果大会开始前15分钟，还会有钢琴演奏！！
+在宾果大会开始前15分钟，还会有钢琴演奏！！
 
-（11点15分？、12点45分？、14点15分？、15点45分？）
+（11点15分起、12点45分起、14点15分起、15点45分起）
 
-这可一定得去听听！
+这可非去听不可！！
 
-这还是第一次演奏《宝可梦 黑·白》的音乐！
+这还是首次演奏《宝可梦 黑·白》的音乐！
 
 我计划27日中午左右去听！！好期待！！
 
 大家也一定要来玩哦！
 
-下回再见啦！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

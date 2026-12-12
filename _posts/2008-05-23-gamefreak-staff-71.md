@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】二十二层的游戏机恐惧
+title: 【工作日志】2008年22层的恐怖
 date: '2008-05-23'
 permalink: /gamefreak-staff/entry-71/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: スティック
   zh: 斯蒂克
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer11-3220fb.jpg
-gf_entry_title: 【工作日志】二十二层的游戏机恐惧
+gf_entry_title: 【工作日志】2008年22层的恐怖
 gf_original_title: 22階の恐怖
-gf_translation_title: 【工作日志】二十二层的游戏机恐惧
+gf_translation_title: 【工作日志】2008年22层的恐怖
 translation_available: true
-summary: 斯蒂克盘点办公室里的游戏机，从员工个人设备数到约三百台，最后发现还有更可怕的软件数量。
-translation_status: openai-machine-translated
+summary: 斯蒂克以悬疑口吻盘点胡萝卜塔22层办公室里的游戏机数量，从开发机与员工个人掌机一路数到约三百台，最后又惊觉抽屉里的游戏软件数量更惊人。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 22階の恐怖
@@ -57,19 +57,19 @@ entities:
 <div data-gf-language-panel="zh-CN">
 我是スティック（斯蒂克）。
 
-其实，我发现了一件可怕的事。<br>
+其实，我发现了一件毛骨悚然的事。<br>
 
-这真的相当恐怖。<br>
+这可真是相当吓人啊。<br>
 
-要说到底有什么这么恐怖，那就是 GAME FREAK 的<br>
+要说究竟可怕在哪里，那就是 GAME FREAK 这间<br>
 
-办公室里存在着的“游戏机数量”！
+办公室里存放着的“游戏机数量”！
 
-毕竟是开发游戏的公司，
+毕竟是开发游戏的公司，<br>
 
-有很多游戏机不是理所当然的吗！
+游戏机多一点不是理所当然的吗！
 
-我仿佛都能听到这样的声音，<br>
+我仿佛已经听到有人这么说了，<br>
 
 确实如此，不过还是让我们认真算一算。<br>
 
@@ -77,19 +77,21 @@ entities:
 
 首先，每位开发人员都有一套开发设备。
 
-接下来，再考虑一下大家个人拥有的数量。<br>
+接下来，再算算大家私人拥有的数量。<br>
 
-任天堂DS发售时，基本上所有人都买了一台。<br>
+任天堂DS发售的时候，几乎全员都买了一台。<br>
 
-之后DS Lite发售时，我想大家也都买了。
+后来 DS Lite 发售的时候，我想大家基本也都买了。
 
-我想，公司里大概也有一半的人会把 Game Boy Advance SP 带来吧。
+把 Game Boy Advance SP 带到公司的人，<br>
 
-至于初代 Game Boy，几乎已经没人带来公司了。
+大概也有一半左右吧。
 
-拥有 PSP 的人也大约占公司的一半。<br>
+至于初代 Game Boy，倒确实几乎没人带到公司来了。
 
-公司里设置的家用主机大约有15台。
+拥有 PSP 的员工大概也占全公司一半左右。<br>
+
+办公室里摆放的家用主机大约有15台。
 
 顺带一提，スティック的桌上有6台。<br>
 
@@ -99,21 +101,21 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/71/stick080523_02-0d366cc7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/71/stick080523_02-0d366cc7.jpg" alt="もりもとのゲーム機" loading="lazy"></a></figure>
 
-看来还有人保留着 Game Boy。
+看来还是有人带着 Game Boy 呢。
 
-这样把这个、那个和其他设备都加起来……<br>
+这么一来，把这台加上、那台加上、再把其他的全都算进去……<br>
 
-大约有300台？
+差不多有300台？
 
-也就是说，Carrot Tower 22层里放着约300台游戏机！！！<br>
+也就是说，胡萝卜塔（Carrot Tower）22层里竟然聚集着300台游戏机啊！！！<br>
 
-我觉得，很少有事情能比这更可怕。
+我觉得，世上很少有比这更可怕的事了。
 
 啊……<br>
 
-我又注意到一件更可怕的事……
+我又发觉了一件更可怕的事……
 
-那么，游戏软件的数量又是……
+那游戏软件的数量岂不是……
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/71/stick080522_last-8a49bcae.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/71/stick080522_last-8a49bcae.jpg" alt="ひきだしの中に…" loading="lazy"></a></figure>
 

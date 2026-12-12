@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【创作】2016年《游戏的人》
 translation_available: true
-translation_status: openai-machine-translated
-summary: 从“游戏的人”出发，增田顺一介绍一本创作者必读书，思考游戏、人性与文化之间的深刻联系。
-description: 从“游戏的人”出发，增田顺一介绍一本创作者必读书，思考游戏、人性与文化之间的深刻联系。
+translation_status: proofread
+summary: 增田顺一在“创作者必读书”系列第二篇中推荐约翰·赫伊津哈的《游戏的人》，从“人是游戏的存在”与“Player”一词出发，探讨游戏与人类文化之间的深刻联系。
+description: 增田顺一在“创作者必读书”系列第二篇中推荐约翰·赫伊津哈的《游戏的人》，从“人是游戏的存在”与“Player”一词出发，探讨游戏与人类文化之间的深刻联系。
 search: true
 source:
   title: 増田順一 公式ブログ · クリエイターの必読書 その2
@@ -37,6 +37,10 @@ source:
 entities:
   people:
   - 增田顺一
+  - 约翰·赫伊津哈
+  - 罗杰·卡约瓦
+  works:
+  - 游戏的人
   organizations:
   - Game Freak
   - LINE BLOG
@@ -44,10 +48,10 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">约翰·赫伊津哈<br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（Johan Huizinga)</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（Johan Huizinga）</div>
 <br>
 <br>
-<div class="gf-lineblog-line gf-lineblog-line--center">《游戏的人》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《游戏的人</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">人类文化与游戏》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2777075/001-a50a764e75.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2777075/001-a50a764e75.webp" alt="" loading="lazy" width="627" height="844"></a></figure>
 
@@ -55,7 +59,7 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Homo ludens指的是游戏的人</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所谓“游戏人”，意为“游玩的人”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">（Homo ludens）
     <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -63,14 +67,14 @@ entities:
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">游戏并不只是
-孩子的专利
-而是人的本质
-将“人是游戏的存在”
-定义为</div>
+孩子的专利，
+而是人类的本质；
+书中如此定义：
+“人是游戏的存在”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有
-“玩家”这个词……
+<div class="gf-lineblog-line gf-lineblog-line--center">此外
+“Player”这个词……
 
 玩电子游戏的人
 
@@ -80,13 +84,13 @@ entities:
 
 打棒球的人
 
-演奏的人
+演奏乐器的人
 
 ……
 
-“玩家”这个词里
+在“Player”这个词里
 
-隐藏着游戏……
+就蕴藏着“Play（游戏）”……
 
 <br>
 
@@ -97,12 +101,12 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">分析世上的各种事物</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">之后……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将世上的各种事物</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">逐一剖析之后……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">企业活动
-还有文化和战争……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从企业活动
+到文化，甚至连战争都……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">内容非常深刻
@@ -110,7 +114,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">令人惊叹！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
-下回再见！
+Ciao！
     <br>
 
 <br>

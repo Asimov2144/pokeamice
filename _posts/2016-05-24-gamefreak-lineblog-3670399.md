@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年博多中洲美食
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录在东京品尝博多中洲本店美食的会餐时光，分享猪肉、牛肉与尾汤的特别吃法。
-description: 记录在东京品尝博多中洲本店美食的会餐时光，分享猪肉、牛肉与尾汤的特别吃法。
+translation_status: proofread
+summary: 增田顺一记录在东京一家总店位于博多中洲的餐厅聚餐的时光，分享形似蛋糕的肉锅以及将猪肉、牛肉浸入牛尾汤中炖煮的特别吃法。
+description: 增田顺一记录在东京一家总店位于博多中洲的餐厅聚餐的时光，分享形似蛋糕的肉锅以及将猪肉、牛肉浸入牛尾汤中炖煮的特别吃法。
 search: true
 source:
   title: 増田順一 公式ブログ · 博多中洲
@@ -40,9 +40,9 @@ entities:
   - LINE BLOG
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">今天是会餐</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今天聚餐吃的是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">美味的肉！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">本店在博多中洲的店 @ 东京！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总店在博多中洲的餐厅 @ 东京！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3670399/001-7113ebf386.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3670399/001-7113ebf386.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -50,8 +50,8 @@ entities:
 <br>
 
 
-凄不凄？！
-肉看起来像蛋糕一样！
+是不是超厉害？！
+简直就像肉做的蛋糕一样！
 
 <br>
 
@@ -84,9 +84,9 @@ entities:
 <br>
 
 
-把肉放进中间的
-尾汤里煮熟
-然后吃掉！
+把肉拨进中间的
+牛尾汤里
+炖煮着吃！
 
 <br>
 
@@ -103,27 +103,14 @@ entities:
 <br>
 
 
-肉和蔬菜的美味组合！
+肉和蔬菜的绝妙搭配！
 
 <br>
 
 
-总觉得特别棒！
+总觉得感觉真不错！
 
-最高！！
-
-<br>
-
-
-
-<br>
-
-
-
-<br>
-
-
-※我试着把肉以外的地方调暗了（笑）
+太棒了！！
 
 <br>
 
@@ -136,7 +123,20 @@ entities:
 <br>
 
 
-下回再见啦！</div>
+※试着把肉以外的地方调暗了（笑）
+
+<br>
+
+
+
+<br>
+
+
+
+<br>
+
+
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

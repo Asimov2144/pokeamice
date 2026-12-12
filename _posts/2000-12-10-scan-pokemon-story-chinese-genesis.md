@@ -79,7 +79,7 @@ entities:
   - 勇者斗恶龙
   - 最终幻想
   organizations:
-  - GAME FREAK
+  - Game Freak
   - Creatures
   - APE
   - 任天堂

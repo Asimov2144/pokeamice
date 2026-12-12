@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 242
-gf_entry_title: 【喜讯】2014年宝可梦获英国掌机大奖
+gf_entry_title: 【喜讯】《宝可梦 X·Y》荣获2014年金摇杆奖最佳掌机游戏奖
 gf_archive: 2014-10
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦 X、Y 在英国金摇杆奖中获选掌机游戏大奖，增田顺一向玩家、工作人员和本地化团队表达由衷感谢。
-gf_translation_title: 【喜讯】2014年宝可梦获英国掌机大奖
-gf_translation_summary: 宝可梦 X、Y 在英国金摇杆奖中获选掌机游戏大奖，增田顺一向玩家、工作人员和本地化团队表达由衷感谢。
+summary: 《宝可梦 X·Y》在2014年英国金摇杆奖中荣获最佳掌机游戏大奖，增田顺一向全球玩家、开发工作人员及本地化团队致以由衷感谢。
+gf_translation_title: 【喜讯】《宝可梦 X·Y》荣获2014年金摇杆奖最佳掌机游戏奖
+gf_translation_summary: 《宝可梦 X·Y》在2014年英国金摇杆奖中荣获最佳掌机游戏大奖，增田顺一向全球玩家、开发工作人员及本地化团队致以由衷感谢。
 search: true
 source:
   title: 増田部長のめざめるパワー 第242回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2014/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-242
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -42,6 +42,7 @@ entities:
     - "Game Freak"
   events:
     - "Golden Joystick Awards 2014"
+    - "日本游戏大奖"
 
 ---
 
@@ -49,24 +50,27 @@ entities:
 
 ## 中文译文
 
-在日本，我们获得了日本游戏大奖的优秀奖、最佳销量奖和全球奖，
-在英国也有好消息！
+可喜可贺！
 
-英国游戏业界的游戏大奖颁奖典礼——
-Golden Joystick Awards 2014 举行了，
-《宝可梦 X》《宝可梦 Y》被选为掌机游戏大奖得主！！
+此前在日本，我们已经在日本游戏大奖上
+荣获了优秀奖、最佳销量奖和全球奖，
+如今在英国也传来了捷报！
 
-这是在世界上历史第二悠久的游戏大奖中获得的奖项。
+在英国游戏界的大奖颁奖典礼——
+2014年金摇杆奖（Golden Joystick Awards 2014）上，
+《宝可梦 X》《宝可梦 Y》荣获了最佳掌机游戏大奖！！
+
+这是在全世界历史第二悠久的权威游戏奖项中斩获的荣誉。
 而且，还是由玩家投票选出的奖项。
 
-真的非常感谢这么多朋友游玩，
-也感谢大家一直以来的支持。
+承蒙如此之多的玩家朋友游玩本作，
+并一直给予我们支持，我心中充满了感激之情。
 
 由衷地，谢谢大家。
 
-还有参与了这次充满挑战、十分辛苦的开发工作的各位工作人员，
-以及实现全球同步发售的本地化团队的各位，
-我们拿到了一项极具荣誉的大奖哦！
+还有参与了这次极具挑战、无比艰辛的开发工作的各位伙伴，
+以及共同促成全球同步发售的本地化团队的各位伙伴，
+我们赢得了一项极具分量的荣誉大奖哦！
 
 <img src="/assets/images/gamefreak-director/archive/242/multi/141031_01.jpg" alt="" loading="lazy">
 <img src="/assets/images/gamefreak-director/archive/242/multi/141031_02.jpg" alt="" loading="lazy">

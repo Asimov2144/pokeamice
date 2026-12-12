@@ -52,7 +52,7 @@ entities:
   - Pokémon HOME
   organizations:
   - Creatures
-  - 株式会社宝可梦
+  - 宝可梦公司
   - 任天堂
   - Ape
   - Game Freak

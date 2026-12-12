@@ -49,7 +49,7 @@ entities:
   works:
   - 宝可梦 太阳·月亮
   organizations:
-  - GAME FREAK
+  - Game Freak
   - 任天堂
 workflow:
   fetch: live

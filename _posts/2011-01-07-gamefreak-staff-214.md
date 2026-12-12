@@ -35,8 +35,8 @@ gf_entry_title: 【工作日志】2011年新年问候
 gf_original_title: 新年のご挨拶
 gf_translation_title: 【工作日志】2011年新年问候
 translation_available: true
-summary: 网站负责人分享新年假期与外甥的宝可梦对战经历，并预告公司内部对战大会。
-translation_status: openai-machine-translated
+summary: 网站负责人妮洛莉卡致以2011年新年问候，分享假期与小学四年级外甥进行《宝可梦 黑·白》对战却惨败的趣事，晒出2011年贺年卡，并预告即将报道公司内部宝可梦对战大会的盛况。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 新年のご挨拶
@@ -51,35 +51,38 @@ entities:
   organizations:
     - "Game Freak"
   events:
-    - "宝可梦对战大会"
+    - "公司内部宝可梦对战大会"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-大家，新年好！<br>
+各位，新年好！<br>
 
-我是负责网站工作的にょろリカ（妮洛莉卡）。
+我是网站负责人にょろリカ（妮洛莉卡）。
 
-正在阅读这里的各位，年末年初都是怎么度过的呢？<br>
+正在阅读这篇日志的各位，年末年初过得怎么样呢？<br>
 
-我和久未见面的外甥（小学四年级）进行了<br>
+我和久违见面的外甥（小学四年级）打了一场<br>
 
-《宝可梦黑·白》的对战，结果是<br>
+《宝可梦 黑·白》对战，结果却是<br>
 
-输得一败涂地……。<br>
+输得一败涂地……<br>
 
-就算是平等对战也赢不了，我只好让外甥的队伍减少到两只，<br>
-而我这边出战五只，才总算险胜。<br>
+连平级对战都赢不了，最后只好请外甥把同行宝可梦减到2只，<br>
+
+我这边派出5只应战，才总算险胜了一把。<br>
 
 GAME FREAK 公司内部每年都会举办“宝可梦对战大会”，<br>
-不过看来我离参赛还早得很。<br>
 
-今后我们计划为大家带来这场“公司内部宝可梦对战大会”的实况，<br>
-还请大家期待！
+不过看来我离参赛还早得很呢。<br>
+
+今后我们计划为大家带来这场“公司内部宝可梦对战大会”的实况报道，<br>
+
+敬请期待！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/214/110107_nyoro-d45405ff.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/214/110107_nyoro-d45405ff.jpg" alt="年賀状" loading="lazy"></a></figure><br>
 
-<<2011年贺年卡>>
+〈2011年贺年卡〉
 
 那么，2011年也请大家多多关照 GAME FREAK。
 

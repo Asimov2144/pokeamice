@@ -43,8 +43,8 @@ entities:
   works:
   - 宝可梦不可思议迷宫 青之救助队·赤之救助队
   organizations:
-  - 株式会社ポケモン
-  - チュンソフト
+  - 宝可梦公司
+  - Chunsoft
 relations:
   related_posts:
   - /访谈翻译/翻译/媒体专访/interview-famitsu-880-2005-ishihara-nakamura-miyamoto-pmd/

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年《钻石·珍珠》十周年
+title: 【日记】2016年《宝可梦 钻石·珍珠》十周年
 date: '2016-09-29'
 permalink: /gamefreak-director/lineblog-7586253/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 7586253
-gf_entry_title: 【日记】2016年《钻石·珍珠》十周年
+gf_entry_title: 【日记】2016年《宝可梦 钻石·珍珠》十周年
 gf_original_title: Happy 10th Anniversary to Pokémon Diamond and pearl!
 gf_archive: 2016-09
 gf_categories:
 - ポケモン
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【日记】2016年《钻石·珍珠》十周年
+gf_translation_title: 【日记】2016年《宝可梦 钻石·珍珠》十周年
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一回忆以北海道为原型的神奥地区，以及《钻石·珍珠》开发中的取材、设计与全球交换功能，感谢玩家一直以来的支持。
-description: 增田顺一回忆以北海道为原型的神奥地区，以及《钻石·珍珠》开发中的取材、设计与全球交换功能，感谢玩家一直以来的支持。
+translation_status: proofread
+summary: 增田顺一发文庆祝《宝可梦 钻石·珍珠》发售十周年，回忆以北海道为原型的神奥地区实地考察、双屏与神话主题开发历程及全球交换系统GTS，并感谢玩家多年来的支持。
+description: 增田顺一发文庆祝《宝可梦 钻石·珍珠》发售十周年，回忆以北海道为原型的神奥地区实地考察、双屏与神话主题开发历程及全球交换系统GTS，并感谢玩家多年来的支持。
 search: true
 source:
   title: 増田順一 公式ブログ · Happy 10th Anniversary to Pokémon Diamond and pearl!
@@ -44,20 +44,20 @@ entities:
   - LINE BLOG
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我忘了那一天</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我都忘了这个日子</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还是大家在推特上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">告诉我的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">提醒我的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">祝！《钻石·珍珠》十周年！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">祝贺！《钻石·珍珠》十周年！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">10年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总觉得一转眼就过去了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但开发有多辛苦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我可是记得清清楚楚（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">十年时光</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">感觉一转眼就过去了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">但当时开发有多辛苦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我可记得清清楚楚（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -74,77 +74,77 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">对了，当时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们还去北海道取材了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我们还专程去北海道实地考察了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">函馆、札幌、网走、知床、钏路</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在知床吃到的螃蟹很好吃（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在知床吃到的螃蟹特别美味（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">重点不是这个吧（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">参观了网走监狱和煤矿</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还去了钏路湿原</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">受到了许多启发</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">参观了网走监狱和煤矿，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还去了钏路湿原，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">收获了许许多多的灵感，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后感受到了北海道的辽阔与寒冷</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">并将这些运用到了游戏制作中！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">亲身感受了北海道的辽阔与寒冷，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">并将这些体会融入了游戏制作中！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7586253/001-2fe6a884c2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7586253/001-2fe6a884c2.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-两个人用身体摆出10的样子，以表达感谢之情（笑）</div>
+怀着感谢之情、用身体摆出“10”的两个人（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">关于神话</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">读了很多书</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">认真学习后创作出来的作品</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">两块屏幕该怎么用？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">读了许许多多的书</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">边学习边投入创作的经历，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以及两块屏幕该怎么运用？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">触摸屏</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">又该怎么使用？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">又该怎么活用？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">当时为此苦恼了很久</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">如今也成了美好的回忆！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以“究极”这个词为主题</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">坚硬的钻石</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和浑圆的珍珠</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">作为标题</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让代表时间与空间的究极宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">登场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还制作了可以通过 Wi-Fi 与全世界交换的 GTS</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这些也都是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以实现究极交换为目标的结果！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为此反复苦恼的日子，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">如今也都成了美好的回忆！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">对增田来说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这也是一部充满美好回忆的作品！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以“究极”一词为主题，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将坚硬的钻石</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">与正圆的珍珠</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">定为标题，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让司掌时间与空间的究极宝可梦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">登场，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还打造了可通过Wi-Fi与全世界交换的GTS，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这一切也正是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">追求“究极交换”的结果！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在推特等社交媒体上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">收到了大家许多</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对增田而言，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这也是一部充满深厚回忆的作品！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在推特等社交平台上</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">收到了大家许许多多</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">祝贺的留言！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《钻石·珍珠》能被这么多的人喜爱</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">被大家游玩</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开发团队和增田</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的都感到非常幸福！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《钻石·珍珠》能被如此多的人喜爱、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">被大家一直游玩，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">无论是开发团队还是增田本人，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都真的感到无比幸福！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今后也请继续支持我们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后也请多多支持我们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

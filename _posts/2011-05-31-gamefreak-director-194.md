@@ -18,9 +18,9 @@ gf_entry_title: 【工作日记】东京宝可梦公司见闻
 gf_archive: 2011-05
 gf_categories:
 - 日記
-summary: 增田顺一前往六本木新城工作，在强风与云层流动的东京，观察宝可梦公司的建筑与城市风景。
+summary: 增田顺一前往位于六本木新城的宝可梦公司工作，在强风与疾云的东京观察建筑设计与城市风景，并分享身为创作者的思考。
 gf_translation_title: 【工作日记】东京宝可梦公司见闻
-gf_translation_summary: 增田顺一前往六本木新城工作，在强风与云层流动的东京，观察宝可梦公司的建筑与城市风景。
+gf_translation_summary: 增田顺一前往位于六本木新城的宝可梦公司工作，在强风与疾云的东京观察建筑设计与城市风景，并分享身为创作者的思考。
 search: true
 source:
   title: 増田部長のめざめるパワー 第194回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/05/index.html
   source_type: official_blog
 gf_archive_id: masuda-194
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -45,7 +45,7 @@ entities:
 
 ## 中文译文
 
-说到这个蜘蛛造型的物件……会在哪里呢？？
+说到这座蜘蛛雕塑……会在哪里呢？？
 
 <img src="/assets/images/gamefreak-director/archive/194/ja/194a.jpg" alt="" loading="lazy">
 
@@ -53,7 +53,7 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/194/ja/194b.jpg" alt="" loading="lazy">
 
-一边为入口的巨大和设计感动不已……
+一边为入口的宏大规模与设计而赞叹……
 
 <img src="/assets/images/gamefreak-director/archive/194/ja/194c.jpg" alt="" loading="lazy">
 
@@ -61,11 +61,11 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/194/ja/194d.jpg" alt="" loading="lazy">
 
-从入口向右侧望去。这个设计也是，我一边想着“为什么要做成这样呢？？”……
+从入口向右望去。看着这个设计，我也一边琢磨着“为什么要做成这样呢？？”……
 
 <img src="/assets/images/gamefreak-director/archive/194/ja/194e.jpg" alt="" loading="lazy">
 
-在这座超级帅气的建筑物前……我一边想着，到底要怎样才能想出这样的设计呢……
+站在这座超级帅气的建筑物前……一边琢磨着“到底要怎样才能想出这样的设计呢？”……
 
 <img src="/assets/images/gamefreak-director/archive/194/ja/194f.jpg" alt="" loading="lazy">
 
@@ -85,27 +85,27 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/194/ja/194j.jpg" alt="" loading="lazy">
 
-这天的东京风特别大，云层正呼呼地飘过。
+这天的东京风特别大，云层正飞快地飘过。
 
 <img src="/assets/images/gamefreak-director/archive/194/ja/194k.jpg" alt="" loading="lazy">
 
 在东京，几乎看不到山！！
 
-说到山，也就只有富士山了！！
+要说山的话，也就只有富士山了！！
 
-这就是东京的景色！
+这就是东京的风景！
 
-如果要亲手打造一座最厉害的建筑物，会怎么做呢？？
+“如果让自己来建造一座最厉害的建筑，会怎么做呢？？”
 
 或者，
 
-生活在怎样的地区、怎样的景色之中才是最好的呢？
+“在怎样的地域、怎样的风景里生活才是最好的呢？”
 
-还有，
+像这样的问题，
 
-我觉得，对于创作者来说，思考这些事情是很有必要的。
+我觉得对于创作者来说，多去思考是非常有必要的。
 
-那么，回头见！
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

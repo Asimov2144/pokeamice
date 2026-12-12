@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年八丈岛小苍兰节
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一从羽田飞往八丈岛，参加小苍兰节活动，期待明天与10米高皮卡丘见面。
-description: 增田顺一从羽田飞往八丈岛，参加小苍兰节活动，期待明天与10米高皮卡丘见面。
+translation_status: proofread
+summary: 增田顺一在参加Game Freak全公司分享会、迎接10位新员工后，独自从羽田机场顶着恶劣天气飞抵八丈岛，满怀期待地准备参加次日的“2016八丈岛小苍兰节”及10米巨幅皮卡丘花毯活动。
+description: 增田顺一在参加Game Freak全公司分享会、迎接10位新员工后，独自从羽田机场顶着恶劣天气飞抵八丈岛，满怀期待地准备参加次日的“2016八丈岛小苍兰节”及10米巨幅皮卡丘花毯活动。
 search: true
 source:
   title: 増田順一 公式ブログ · いざ八丈島へ！
@@ -38,36 +38,38 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - 2016八丈岛小苍兰节
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">到四月了呢！<br>
+<div class="gf-lineblog-line gf-lineblog-line--center">进入四月了呢！<br>
 总觉得<br>
-这是个令人心情雀跃的季节！<br>
+这是个让人满怀期待的季节！<br>
 <br>
-就在今天<br>
-GAME FREAK</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">举行了全公司交流会！</div>
+就在今天，<br>
+Game Freak</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">举行了全公司分享会！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
-本期有10位新人加入公司。<br>
+本期有10位新人入职。<br>
 今后，他们一定会大显身手吧！<br>
-希望大家都能充满活力地努力！<br>
+希望大家都能充满朝气地加油！<br>
 期待值超高！！<br>
 <br>
 <br>
 <br>
-增田也讲了几件事……<br>
+增田也分享了几件事……<br>
 <br>
 <br>
 然后……<br>
 <br>
 <br>
 <br>
-一个人前往羽田机场！<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2484438/001-12fb4b33ae.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2484438/001-12fb4b33ae.webp" alt="IMG_1115-COLLAGE" loading="lazy" width="1200" height="1600"></a></figure><br>
+独自一人前往羽田机场！<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2484438/001-12fb4b33ae.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2484438/001-12fb4b33ae.webp" alt="IMG_1115-COLLAGE" loading="lazy" width="1200" height="1600"></a></figure><br>
 嗯？<br>
- 啊？<br>
-因为天气恶劣，可能会返航？？ <br>
+咦？<br>
+因天气恶劣，可能中途返航？？<br>
 <br>
-哎——————！！？？<br>
+哎——！！？？<br>
 <br>
 <br>
 <br>
@@ -77,8 +79,8 @@ GAME FREAK</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2484438/003-e6e0848dcc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2484438/003-e6e0848dcc.webp" alt="IMG_1130" loading="lazy" width="1600" height="929"></a></figure><br>
 <br>
  <br>
-呜哇————！<br>
-好险啊————！！！<br>
+呜哇——！<br>
+好险啊——！！！<br>
 能平安抵达真是太好了！<br>
 <br>
 <br>
@@ -87,16 +89,16 @@ GAME FREAK</div>
 <br>
 <br>
 <br>
-就是为了这个才来的！<br>
+就是为了这个才专程赶来的！<br>
 <br>
 <br>
 <br>
 好期待明天的活动！<br>
-好期待10米高的皮卡丘！<br>
+好期待10米大的皮卡丘！<br>
 <br>
 <br>
 第一次来到八丈岛！<br>
-我要好好享受这里！！！</div>
+我要尽情享受这里！！！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

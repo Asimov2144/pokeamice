@@ -18,9 +18,9 @@ gf_entry_title: 【旅行日记】拉斯维加斯最后一天
 gf_archive: 2007-11
 gf_categories:
 - 日記
-summary: 增田在拉斯维加斯游览卢克索酒店，夜登高塔欣赏壮丽夜景，还体验了惊险刺激的游乐设施，明早将启程回日本。
+summary: 增田顺一在拉斯维加斯的最后一天游览卢克索酒店，夜登平流层塔欣赏壮丽夜景，惊叹于高空惊险游乐设施，并准备翌晨启程回日本。
 gf_translation_title: 【旅行日记】拉斯维加斯最后一天
-gf_translation_summary: 增田在拉斯维加斯游览卢克索酒店，夜登高塔欣赏壮丽夜景，还体验了惊险刺激的游乐设施，明早将启程回日本。
+gf_translation_summary: 增田顺一在拉斯维加斯的最后一天游览卢克索酒店，夜登平流层塔欣赏壮丽夜景，惊叹于高空惊险游乐设施，并准备翌晨启程回日本。
 search: true
 source:
   title: 増田部長のめざめるパワー 第114回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-114
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -44,33 +44,31 @@ entities:
 
 ## 中文译文
 
-我在拉斯维加斯的最后一天。
+我是迎来拉斯维加斯最后一天的增田。
 
-今天从金字塔形的酒店——卢克索酒店开始！
+今天的行程从金字塔造型的卢克索酒店开始！
 
 哎呀，拉斯维加斯真是到处都好玩啊。
 
-我觉得这里治安很好，能让人安心待着，这一点很重要，
+治安良好、让人待得很安心，这一点想必占了很大原因，
 
-而且每家酒店都各具特色，土特产店也好，能租到兰博基尼的租车店也好，
+而且每家酒店都极具个性，纪念品店也好，能租到兰博基尼的租车店也好，
 
-处处都很有意思，值得细细品味。
+全都耐人寻味、十分有趣。
 
-就这样，我今天一整天都在到处走，虽然累得够呛，
+就这样，今天一整天到处暴走，累得够呛，
 
-但在最后的最后，就在刚才，我去了可以将拉斯维加斯尽收眼底的平流层塔
-
-！！
+不过在最后的最后，就在刚才，我登上了可以将拉斯维加斯尽收眼底的平流层塔！！
 
 夜景棒极了！
 
 超级漂亮，美极了！！
 
-而且，那些惊险刺激的游乐设施也是强得离谱……
+而且，那些惊险游乐设施也是最强级别……
 
-太夸张了……
+简直难以置信……
 
-然后，我现在在22点30分回到了酒店！！
+现在22点30分，我刚刚回到酒店！！
 
 明天要凌晨3点起床……起得来吗！？敬请期待！
 

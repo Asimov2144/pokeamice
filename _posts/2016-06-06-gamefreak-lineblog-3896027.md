@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年宝可梦中心签名会之旅
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一走访全国10处宝可梦中心举办签名会，记录与约4300位玩家见面的珍贵回忆与现场点滴。
-description: 增田顺一走访全国10处宝可梦中心举办签名会，记录与约4300位玩家见面的珍贵回忆与现场点滴。
+translation_status: proofread
+summary: 增田顺一回顾为庆祝宝可梦20周年而走访日本全国10家宝可梦中心举办签名会的旅程，总结与约4300位粉丝相聚的珍贵回忆，并向到访过的宝可梦EXPO Gym、宝可梦商店新千岁机场店及全体工作人员致谢。
+description: 增田顺一回顾为庆祝宝可梦20周年而走访日本全国10家宝可梦中心举办签名会的旅程，总结与约4300位粉丝相聚的珍贵回忆，并向到访过的宝可梦EXPO Gym、宝可梦商店新千岁机场店及全体工作人员致谢。
 search: true
 source:
   title: 増田順一 公式ブログ · 全国ポケモンセンターサイン会の旅
@@ -38,22 +38,36 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心MEGA东京
+  - 宝可梦中心广岛
+  - 宝可梦中心福冈
+  - 宝可梦中心横滨
+  - 宝可梦中心名古屋
+  - 宝可梦中心东京湾
+  - 宝可梦中心东北
+  - 宝可梦中心大阪
+  - 宝可梦中心京都
+  - 宝可梦中心札幌
+  - 宝可梦EXPO Gym
+  - 宝可梦商店新千岁机场店
+  events:
+  - 全国宝可梦中心签名会
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">全国10处</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在宝可梦中心举办的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在日本全国10家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心举办的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">增田签名会</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/001-bb15823a62.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/001-bb15823a62.webp" alt="" loading="lazy" width="621" height="840"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">到处都是可达鸭的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不可思议的签名会（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">满眼都是可达鸭的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">奇妙签名会（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">根据各家店铺提供的信息</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到总共有</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">据各家店铺统计</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没想到总计有</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大约4300位朋友</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">前来参加！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">到场参加！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -63,11 +77,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这次签名会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为是宝可梦20周年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想和大家见面，向大家表达感谢！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是因为正值宝可梦20周年</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">想亲自见到大家，向大家表达感谢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就是抱着这样的一个想法</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开始了这次活动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正是抱着这份单纯的心愿</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">开启了这次活动！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -83,8 +97,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的特别开心！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">难得有这个机会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我回顾了一下这些回忆</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">难得有此机会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我回顾了一路上的回忆</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">把它们整理出来啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -107,14 +121,14 @@ entities:
 
 
 
-果然不愧是MEGA东京！
+不愧是MEGA东京！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/004-9b51ec56d0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/004-9b51ec56d0.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-差不多有1000位朋友前来参加！
-简直就是MEGA级别！
-谢谢大家来参加！
+来了将近1000位朋友！
+名副其实的MEGA级别！
+谢谢大家专程赶来！
 
 <br>
 
@@ -158,7 +172,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/008-19d26b3916.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/008-19d26b3916.webp" alt="" loading="lazy" width="1118" height="617"></a></figure>
 
 福冈也来了好多朋友！
-谢谢大家来参加
+大家专程赶来
 真的非常感谢！
 
 <br>
@@ -179,7 +193,7 @@ entities:
 <br>
 
 
-售卖可达鸭周边商品的姐姐出现了！
+卖可达鸭的大姐姐登场！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/010-720ea699a5.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/010-720ea699a5.webp" alt="" loading="lazy" width="358" height="638"></a></figure>
@@ -215,7 +229,7 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/013-6ba613e4e3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/013-6ba613e4e3.webp" alt="" loading="lazy" width="1136" height="840"></a></figure>
 
 
-具有日照特性的增田（笑）
+拥有“日照”特性的增田（笑）
 
 <br>
 
@@ -242,8 +256,8 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/014-33e5299206.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/014-33e5299206.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-这里开始
-发售替身连帽衫和周边商品！
+正是在这里
+“替身”连帽衫与周边正式发售！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/015-c8cf0a8250.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/015-c8cf0a8250.webp" alt="" loading="lazy" width="1136" height="406"></a></figure>
@@ -266,7 +280,7 @@ entities:
 
 真的好热！
 这么热的天气里
-谢谢大家来参加！
+谢谢大家前来！
 
 <br>
 
@@ -300,17 +314,17 @@ entities:
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/021-85046166d7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/021-85046166d7.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
 
 东北店是
-绿色的传播基地！
+绿色的传递基地！
 希望能从这里
-向受灾的地方
+向受灾地区
 传递力量！
-其中寄托着这样的愿望！
+店里寄托着这样的心愿！
 
 <br>
 
-大家的力量
+感受到大家的力量
 让我非常开心！
-谢谢大家来参加！
+真的非常感谢大家前来！
 
 <br>
 
@@ -330,7 +344,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/022-9b90a97ad4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/022-9b90a97ad4.webp" alt="" loading="lazy" width="1136" height="840"></a></figure>
 
-增田变成训练家的
+增田化身训练家的
 T恤（笑）
 
 
@@ -363,14 +377,14 @@ T恤（笑）
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/025-aff47391d4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/025-aff47391d4.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-在炎热的天气里登上屋顶！
+大热天的屋顶会场！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/026-520c3474c2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/026-520c3474c2.webp" alt="" loading="lazy" width="1136" height="840"></a></figure>
 
 京都的闷热
-也同样非同寻常！
-真的非常感谢大家在这么热的天气里前来参加！
+同样非同小可！
+大热天里真的非常感谢大家！
 
 
 
@@ -401,7 +415,7 @@ T恤（笑）
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">像这样写着写着……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在全国各地遇到的朋友，还有休息室里的点点滴滴</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">各种各样的回忆都涌上心头，让我很感动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各种各样的回忆涌上心头，让我很感动！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">都要哭出来了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -411,26 +425,26 @@ T恤（笑）
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">由大家陪伴着成长的这20年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我会珍惜这段时光</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今后也会脚踏实地</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一步一个脚印地</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">由大家陪伴成长的这20年</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我会倍加珍惜</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后也会稳扎稳打</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">脚踏实地地</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">继续走下去！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今后也请继续支持宝可梦和</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后也请大家对宝可梦和</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还请多多关照！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">多多关照！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">（还有！）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大阪的宝可梦EXPO展馆！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大阪的宝可梦EXPO Gym！</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896027/029-939ac7106a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896027/029-939ac7106a.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 <br>
 宝可梦商店新千岁机场店！
@@ -453,11 +467,11 @@ T恤（笑）
 
         还有
     
-为我们布置了精彩休息室的
-工作人员们，
-以及主持人和卖可达鸭的小姑娘，
-感谢你们一直以来的照顾！
-谢谢大家！
+为我们精心布置休息室的
+各位工作人员，
+还有主持人和卖可达鸭的大姐姐，
+承蒙你们关照了！
+非常感谢！
 
 <br>
 

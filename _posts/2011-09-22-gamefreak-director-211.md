@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 211
-gf_entry_title: 【音乐随笔】2011年游戏音乐现场
+gf_entry_title: 【音乐随笔】赴名古屋参加“PRESS START 2011”游戏音乐会
 gf_archive: 2011-09
 gf_categories:
 - ポケモン
 - 音楽
-summary: 增田顺一前往名古屋参加游戏音乐音乐会，感叹精彩演出，也遗憾没能充分聊到宝可梦15周年和《黑／白》一周年。
-gf_translation_title: 【音乐随笔】2011年游戏音乐现场
-gf_translation_summary: 增田顺一前往名古屋参加游戏音乐音乐会，感叹精彩演出，也遗憾没能充分聊到宝可梦15周年和《黑／白》一周年。
+summary: 增田顺一前往名古屋参加“PRESS START 2011”游戏音乐古典音乐会，盛赞现场演出与景山将太的编曲，也遗憾因时间所限未能多聊宝可梦15周年与《宝可梦 黑·白》一周年。
+gf_translation_title: 【音乐随笔】赴名古屋参加“PRESS START 2011”游戏音乐会
+gf_translation_summary: 增田顺一前往名古屋参加“PRESS START 2011”游戏音乐古典音乐会，盛赞现场演出与景山将太的编曲，也遗憾因时间所限未能多聊宝可梦15周年与《宝可梦 黑·白》一周年。
 search: true
 source:
   title: 増田部長のめざめるパワー 第211回
@@ -29,17 +29,17 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-211
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
-    - "かげやん"
+    - "景山将太"
   works:
     - "宝可梦 黑·白"
-    - "吃豆人"
+    - "地底探险"
     - "宇宙巡航机"
     - "最终幻想IV"
   organizations:
@@ -54,51 +54,51 @@ entities:
 
 ## 中文译文
 
-9月19日（星期一），我一整天都在名古屋。
+9月19日（周一），我一整天都在名古屋。
 
-之所以会在那里，是因为……
+要问为什么……
 
-我去参加了 Fami通 Presents「PRESS START 2011」这场
+我去参加了 Fami通主办的“PRESS START 2011”
 
 游戏音乐古典音乐会！
 
 然后呢……
 
-本来还要在舞台上讲话的……
+原本安排了我上台发言……
 
-也许是因为时间关系……
+或许是因为时间关系……
 
-结果只能稍微讲了几句宝可梦的事……
+结果只稍微聊了几句宝可梦的话题……
 
-哎呀，像是15周年，还有昨天正好是《黑／白》一周年……
+哎呀，像是15周年啊，还有昨天正好是《宝可梦 黑·白》发售一周年啊……
 
-明明有好多想说的话（哭）
+明明还有好多想聊的内容呢（泪）。
 
-不过呢，
+不过嘛，
 
-这确实是一场充分展现了游戏音乐魅力的精彩音乐会！
+这依然是一场将游戏音乐魅力展现得淋漓尽致的精彩音乐会！
 
-哎呀，音乐真是美好啊。
+哎呀，音乐真是太美好了。
 
-就我个人而言，《吃豆人》《宇宙巡航机》、FF4都让我很感动……
+就我个人而言，《地底探险》（Spelunker）、《宇宙巡航机》和《最终幻想IV》都让我深受感动……
 
-太厉害了。
+简直太赞了。
 
-啊，当然，宝可梦也让我很感动。
+啊，当然，宝可梦的曲目也让我很感动。
 
-编曲是我们这边的工作人员，かげやん。
+编曲是由我们公司的员工阿景（景山将太）负责的。
 
-感觉不错～
+感觉很不错~
 
 回去的时候吃了鸡翅。
 
-这个也感觉不错～
+这个也感觉很不错~
 
-穿着舞台用的西装。在后台。
+穿着登台用的西装。摄于后台。
 
 <img src="/assets/images/gamefreak-director/archive/211/multi/211a.jpg" alt="" loading="lazy">
 
-我和かげやん。
+我和阿景。
 
 <img src="/assets/images/gamefreak-director/archive/211/multi/211b.jpg" alt="" loading="lazy">
 
@@ -106,7 +106,7 @@ entities:
 
 [http://www.famitsu.com/famiweb/pressstart/](https://web.archive.org/web/20110923151902/http://www.famitsu.com/famiweb/pressstart/)
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

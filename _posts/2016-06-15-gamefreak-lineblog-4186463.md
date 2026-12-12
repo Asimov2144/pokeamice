@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦日月E3
+title: 【活动】2016年《宝可梦 太阳·月亮》E3新情报（英文版）
 date: '2016-06-15'
 permalink: /gamefreak-director/lineblog-4186463/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4186463
-gf_entry_title: 【活动】2016宝可梦日月E3
+gf_entry_title: 【活动】2016年《宝可梦 太阳·月亮》E3新情报（英文版）
 gf_original_title: New Pokémon Sun and Moon information @ E3
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦日月E3
+gf_translation_title: 【活动】2016年《宝可梦 太阳·月亮》E3新情报（英文版）
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一记录在E3现场直播《宝可梦太阳与月亮》的紧张准备，以及首次公开的皇家对战和新宝可梦。
-description: 增田顺一记录在E3现场直播《宝可梦太阳与月亮》的紧张准备，以及首次公开的皇家对战和新宝可梦。
+translation_status: proofread
+summary: 增田顺一以英文记录在E3现场参与《宝可梦 太阳·月亮》Treehouse Live实机直播前后的幕后准备，并介绍小笃儿、猫鼬少、强颚鸡母虫与全新四人模式“皇家对战”。
+description: 增田顺一以英文记录在E3现场参与《宝可梦 太阳·月亮》Treehouse Live实机直播前后的幕后准备，并介绍小笃儿、猫鼬少、强颚鸡母虫与全新四人模式“皇家对战”。
 search: true
 source:
   title: 増田順一 公式ブログ · New Pokémon Sun and Moon information @ E3
@@ -40,6 +40,9 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
+  events:
+  - E3 2016
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4186463/001-c557333cec.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4186463/001-c557333cec.webp" alt="" loading="lazy" width="1136" height="850"></a></figure>
 
@@ -47,8 +50,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">大家都看了吗？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 太阳 &amp; 月亮</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">E3 Treehouse Live</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Treehouse Live @ E3</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -57,7 +60,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">上午7:45</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">E3展会现场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">演出开始前</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">节目开始前</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
@@ -65,9 +68,9 @@ entities:
 <br>
 
 
-在任天堂展台前
+在任天堂展台的
 
-Treehouse Live舞台前
+Treehouse Live布景前
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4186463/002-fe51a97d52.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4186463/002-fe51a97d52.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -80,7 +83,7 @@ Treehouse Live舞台前
 上午8:00
 
 
-给我化了妆（笑）
+工作人员给我化了妆（笑）
 
 <br>
 
@@ -90,7 +93,7 @@ Treehouse Live舞台前
 
 上午8:30
 
-调试耳机
+配好耳机
 
 和麦克风
 
@@ -100,8 +103,8 @@ Treehouse Live舞台前
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4186463/003-5ad04aed13.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4186463/003-5ad04aed13.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
-演出前太紧张了，
-所以没怎么笑（笑）
+开播前太紧张，
+所以没怎么笑出来（笑）
 
 
 <br>
@@ -110,11 +113,11 @@ Treehouse Live舞台前
 <br>
 
 
-然后终于
+终于，
 
 上午9:00
 
-演出开始！
+直播开始！
 <br>
 
 
@@ -124,9 +127,9 @@ Treehouse Live舞台前
 <br>
 
 
-在NicoNico Live、
+在Niconico直播、
 
-Twitch等网站进行直播！
+Twitch等平台同步播出！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4186463/004-5b1baf6e90.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4186463/004-5b1baf6e90.webp" alt="" loading="lazy" width="800" height="400"></a></figure>
@@ -148,9 +151,9 @@ Twitch等网站进行直播！
 
 <br>
 
-我们之前从没像这样
-在直播中演示游戏实机画面，
-所以很紧张（笑）！
+我们之前从未像这样
+在直播中现场演示实机画面，
+所以我很紧张（笑）！
 <br>
 
 
@@ -160,7 +163,7 @@ Twitch等网站进行直播！
 <br>
 
 
-当然也不知道
+当然，我们也不知道
 会遇到哪只宝可梦……（笑）
 <br>
 
@@ -169,7 +172,7 @@ Twitch等网站进行直播！
 
 
 
-如果只遇到芭瓢虫，大家肯定会失望的……
+要是只遇到芭瓢虫，大家肯定会失望的……
 
 <br>
 
@@ -177,7 +180,7 @@ Twitch等网站进行直播！
 <br>
 
 
-但是
+不过
 
 幸运的是，
 我们遇到了小笃儿！
@@ -232,15 +235,15 @@ Twitch等网站进行直播！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4186463/011-648ed0a36f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4186463/011-648ed0a36f.webp" alt="" loading="lazy" width="400" height="240"></a></figure>
 
-令人兴奋的四人对战！
-也可以通过 Wi-Fi 游玩！
+激动人心的四人对战！
+也可以通过Wi-Fi游玩！
 <br>
 
 
 <br>
 
 
-期待宝可梦 太阳 &amp; 月亮，
+敬请期待《宝可梦 太阳·月亮》，
 以及在阿罗拉地区的冒险吧！！
 
 <br>
@@ -249,7 +252,7 @@ Twitch等网站进行直播！
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

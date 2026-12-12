@@ -43,7 +43,7 @@ entities:
   organizations:
   - Game Freak
   - 任天堂
-  - 株式会社ポケモン
+  - 宝可梦公司
   - Creatures
   - 小学馆
 workflow:

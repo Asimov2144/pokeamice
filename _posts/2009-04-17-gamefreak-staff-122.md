@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年新人的职场日常
+title: 【工作日志】GAME FREAK的前辈们
 date: '2009-04-17'
 permalink: /gamefreak-staff/entry-122/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: ほず
   zh: 阿穗
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer34-ea404d.jpg
-gf_entry_title: 【工作日志】2009年新人的职场日常
+gf_entry_title: 【工作日志】GAME FREAK的前辈们
 gf_original_title: ゲームフリークの先輩たち
-gf_translation_title: 【工作日志】2009年新人的职场日常
+gf_translation_title: 【工作日志】GAME FREAK的前辈们
 translation_available: true
-summary: 入职两周的新人策划分享培训与前辈相处的日常，也展望着成长后回馈大家、成为独当一面的创作者。
-translation_status: openai-machine-translated
+summary: 入职两周的新人策划阿穗分享接受商务礼仪与策划培训的近况，描绘 GAME FREAK 前辈们温柔风趣又严谨的一面，并立志早日独当一面、回报前辈并照顾将来的后辈。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ゲームフリークの先輩たち
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=122
   source_type: official_blog_wayback
 entities:
+  people:
+    - "阿穗"
   organizations:
     - "Game Freak"
 
@@ -53,53 +55,53 @@ entities:
 <div data-gf-language-panel="zh-CN">
 初次见面，我是新人策划ほず（阿穗）！
 
-入职转眼已经两周了，<br>
+转眼入职已经两周了，<br>
 
-我在礼仪培训中锻炼作为职场人的本领，<br>
+我在礼仪培训中磨炼职场人的本领，<br>
 
-又在策划培训中锻炼作为工匠的本领，<br>
+在策划培训中锤炼匠人的功底，<br>
 
-为了成为一名出色的强健创作者，每天都在努力奋斗。
+以成为一名出色的“肌肉派创作者”为目标，每天都在努力奋斗。
 
-入职前，家里人还吓唬我说：“公司可是又辛苦又严格的哦？”（笑）<br>
+入职前，家人还一直吓唬我说：“上班可是又苦又严格的哦！”（笑）<br>
 
-不过，GAME FREAK的前辈们不仅温柔，还很有趣，每天都笑声不断。
+不过 GAME FREAK 的前辈们既温柔又风趣，公司里每天都笑声不断。
 
-无论早上、中午还是晚上，看到前辈们总是精神饱满、开朗明快的样子，<br>
+无论早中晚，每每看到前辈们总是精神抖擞、开朗爽快的模样，<br>
 
-我也会不由得想着：自己也要成为一个随时都能给别人带来活力的人！
+我都由衷地想：自己也要成为一个随时能带给别人活力的人！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/122/hozu090417-56ac8d57.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/122/hozu090417-56ac8d57.jpg" alt="学習中" loading="lazy"></a></figure><br>
 
-我从前辈们那里学习各种各样的事情。
+向前辈们学习各种各样的知识。
 
 当然，有时也会受到严格的指导，<br>
 
-但每一件事都让我受益匪浅。
+但每一次都让我获益匪浅。
 
-现在承蒙前辈们照顾的这些，<br>
+如今承蒙前辈们悉心关照的这份恩情，<br>
 
-我一定要在明年回馈给后辈们！
+明年我一定要回馈给新来的后辈们！
 
-……就在这时候，
+……就在这期间，
 
-正值应届毕业生招聘期间，偶尔会看到穿着西装的学生，<br>
+正值应届生校招高峰，偶尔会在公司里见到身穿西装的学生，<br>
 
-我会一边想着“明年该怎么好好照顾他们呢”，<br>
+我心里便会一边盘算着“明年要怎么好好关照他们呢”，<br>
 
-一边忍不住嘿嘿傻笑起来。
+一边忍不住偷笑起来。
 
-还真是心急，而且有点可疑呢（笑）
+真是操之过急，而且看起来还有点可疑呢（笑）。
 
-首先，我希望能一点一点地，<br>
+眼下我希望能先从点滴做起，<br>
 
-用成长和成果的形式，回报一直照顾我的前辈们。<br>
+以自己的成长与工作成果，一点点回报关照我的前辈们。<br>
 
-然后尽快成长为一个独当一面的人，<br>
+也希望自己早日独当一面，<br>
 
-也希望自己能在工作中真正派上大用场！
+在工作中真正派上大用场！
 
-我是ほず！
+以上是ほず！
 
 <br>
 </div>

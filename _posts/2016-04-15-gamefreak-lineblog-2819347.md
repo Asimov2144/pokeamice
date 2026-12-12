@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016九州地震
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一牵挂九州亲友，分享为祈愿拍下的皮卡丘照片，并向仍受余震影响的大家送上关心。
-description: 增田顺一牵挂九州亲友，分享为祈愿拍下的皮卡丘照片，并向仍受余震影响的大家送上关心。
+translation_status: proofread
+summary: 增田顺一在九州发生强震后牵挂当地民众与亲友，分享怀着祈愿拍下的皮卡丘照片，并提醒仍受余震影响的九州大家注意安全。
+description: 增田顺一在九州发生强震后牵挂当地民众与亲友，分享怀着祈愿拍下的皮卡丘照片，并提醒仍受余震影响的九州大家注意安全。
 search: true
 source:
   title: 増田順一 公式ブログ · 九州
@@ -52,9 +52,9 @@ entities:
 
 增田的父母
 在北九州出生长大
-所以那边有很多亲戚
+所以在那边有很多亲戚
 熊本也有亲戚……
-我非常担心
+真的非常担心
 
 <br>
 
@@ -63,10 +63,10 @@ entities:
 <br>
 
 
-LINE上
+因为大家在LINE上
 一直保持着联系
-所以能马上联系上大家
-太好了……
+马上就联系上了大家
+真是太好了……
 
 <br>
 
@@ -79,7 +79,7 @@ LINE上
 <br>
 
 
-担心坏了
+实在太担心了
 
 <br>
 
@@ -126,9 +126,9 @@ LINE上
 <br>
 
 
-为了哪怕能稍微消除一点不安……
+希望能帮大家哪怕稍微消除一点不安……
 怀着这份心愿
-我拍了张皮卡丘！
+拍了皮卡丘的照片！
 
 <br>
 

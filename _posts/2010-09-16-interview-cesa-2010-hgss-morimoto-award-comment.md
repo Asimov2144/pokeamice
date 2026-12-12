@@ -45,8 +45,8 @@ entities:
   - 宝可梦 心金·魂银
   - 宝可梦 金·银
   organizations:
-  - GAME FREAK
-  - 株式会社ポケモン
+  - Game Freak
+  - 宝可梦公司
   - 任天堂
   - CESA
 workflow:

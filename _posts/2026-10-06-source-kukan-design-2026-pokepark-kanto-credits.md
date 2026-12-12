@@ -40,10 +40,10 @@ entities:
   - 宝可乐园 关东
   - Pokémon WONDER
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - SIX
-  - 合同会社ポケパーク・カントー
-  - オンデザインパートナーズ
+  - PokéPark KANTO 合同会社
+  - ONDesign Partners
   - IOII architects
   - SOCI
   - 株式会社丹青社

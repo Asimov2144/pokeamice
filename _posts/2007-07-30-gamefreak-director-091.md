@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 91
-gf_entry_title: 【开发日志】欧洲版珍珠钻石发售
+gf_entry_title: 【开发日志】欧洲版《宝可梦 钻石·珍珠》发售
 gf_archive: 2007-07
 gf_categories:
 - ポケモン
-summary: 欧洲版《宝可梦 钻石／珍珠》终于发售，世界各地的玩家也通过地球网络连接起来，快来交换宝可梦吧！
-gf_translation_title: 【开发日志】欧洲版珍珠钻石发售
-gf_translation_summary: 欧洲版《宝可梦 钻石／珍珠》终于发售，世界各地的玩家也通过地球网络连接起来，快来交换宝可梦吧！
+summary: 欧洲版《宝可梦 钻石·珍珠》正式发售，增田顺一欢呼世界各地的玩家借此连成一体，并邀请大家在地球网络（Geonet）上交换宝可梦。
+gf_translation_title: 【开发日志】欧洲版《宝可梦 钻石·珍珠》发售
+gf_translation_summary: 欧洲版《宝可梦 钻石·珍珠》正式发售，增田顺一欢呼世界各地的玩家借此连成一体，并邀请大家在地球网络（Geonet）上交换宝可梦。
 search: true
 source:
   title: 増田部長のめざめるパワー 第91回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/07/index.html
   source_type: official_blog
 gf_archive_id: masuda-091
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -48,23 +48,23 @@ entities:
 
 终于！
 
-欧洲时间2007年7月27日（星期五）
+欧洲时间2007年7月27日（周五）
 
-期待已久的欧洲版《Poke’mon DIAMOND & PEARL》终于发售了！
+期待已久的欧洲版《宝可梦 钻石·珍珠》正式发售了！
 
-这样一来，地球终于连成一体了！
+这样一来，整个地球终于连成一体了！
 
-顺带一提，欧洲版包含德语、法语、西班牙语和意大利语版本，
+顺带一提，欧洲版包含德语、法语、西班牙语和意大利语这几种语言，
 
-所以我想，也会有昵称很奇妙的宝可梦来到我们身边吧。
+所以我想，应该也会有带着奇妙昵称的宝可梦来到我们身边呢。
 
-还有，请在地球网络上增加更多点数吧！
+还有，请在地球网络（Geonet）上多多增加圆点吧！
 
-那一个个点，都是宝可梦迷之间的纽带！
+那一个个点，都是宝可梦粉丝之间的联结！
 
-在同一颗星球上，让地球各地相互连接的宝可梦交换世界。
+在同一颗星球上，将整个地球连结在一起的宝可梦交换世界。
 
-请一定要试试看哦！
+大家一定要试试看哦！
 
 那么，回头见！
 

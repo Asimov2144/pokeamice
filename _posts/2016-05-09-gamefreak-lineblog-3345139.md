@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦日月新情报
+title: 【活动】《宝可梦 太阳·月亮》新情报公开倒计时24小时
 date: '2016-05-09'
 permalink: /gamefreak-director/lineblog-3345139/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3345139
-gf_entry_title: 【活动】2016宝可梦日月新情报
+gf_entry_title: 【活动】《宝可梦 太阳·月亮》新情报公开倒计时24小时
 gf_original_title: 24h
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦日月新情报
+gf_translation_title: 【活动】《宝可梦 太阳·月亮》新情报公开倒计时24小时
 translation_available: true
-translation_status: openai-machine-translated
-summary: 距离宝可梦太阳与月亮公开新情报只剩一天！增田顺一公布全球时间，倒数的心跳也越来越快。
-description: 距离宝可梦太阳与月亮公开新情报只剩一天！增田顺一公布全球时间，倒数的心跳也越来越快。
+translation_status: proofread
+summary: 距离《宝可梦 太阳·月亮》公开新情报仅剩不到24小时，增田顺一分享了世界各地的对应公开时间，难掩倒计时带来的激动与期待。
+description: 距离《宝可梦 太阳·月亮》公开新情报仅剩不到24小时，增田顺一分享了世界各地的对应公开时间，难掩倒计时带来的激动与期待。
 search: true
 source:
   title: 増田順一 公式ブログ · 24h
@@ -46,13 +46,13 @@ entities:
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">「宝可梦 太阳・月亮」</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">距离《宝可梦 太阳·月亮》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">新情报公开</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还剩1天！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">只剩1天！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -116,7 +116,7 @@ entities:
 <br>
 
 
-终于要来了
+好了
 
 
 
@@ -146,7 +146,7 @@ entities:
 <br>
 
 2016年5月10日21:00左右
-「宝可梦 太阳・月亮」
+《宝可梦 太阳·月亮》
 新情报
 敬请期待！！
 
@@ -161,18 +161,18 @@ entities:
 <br>
 
 
-啊——总觉得特别
+啊——总觉得心里
 
-心跳加速起来了！！
-
-
-<br>
-
+怦怦直跳起来了！！
 
 
 <br>
 
-下回再见！</div>
+
+
+<br>
+
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

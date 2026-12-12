@@ -18,9 +18,9 @@ gf_entry_title: 【旅行随笔】金门大桥初见
 gf_archive: 2009-03
 gf_categories:
 - 日記
-summary: 增田亲眼游览金门大桥，从三个角度欣赏它不断变化的风貌，并感叹这座桥令人震撼的美与力量。
+summary: 增田顺一实地造访金门大桥，从三个地点欣赏它随角度变化的风貌，感叹这座桥令人震撼的美与力量。
 gf_translation_title: 【旅行随笔】金门大桥初见
-gf_translation_summary: 增田亲眼游览金门大桥，从三个角度欣赏它不断变化的风貌，并感叹这座桥令人震撼的美与力量。
+gf_translation_summary: 增田顺一实地造访金门大桥，从三个地点欣赏它随角度变化的风貌，感叹这座桥令人震撼的美与力量。
 search: true
 source:
   title: 増田部長のめざめるパワー 第144回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/03/index.html
   source_type: official_blog
 gf_archive_id: masuda-144
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -44,29 +44,30 @@ entities:
 
 ## 中文译文
 
-它忽然出现在眼前。美丽而巨大，强劲又柔韧。浓重的赤铁色。
+它忽然出现在眼前。美丽而巨大，刚劲又柔韧。深浓的赤铁色。
 
-那座桥牢牢吸引住了我的目光。
+那座桥牢牢锁住了我的目光。
 
 金门大桥。
 
 那座美得令人难以置信的桥，以超乎想象的存在感震撼了我。
 
-我们开车移动，从三个地方进行观赏。
+我们开车去了三个地点观赏。
 
-随着角度不同，它展现出的神情也会千变万化。
+随着角度不同，它展现出的风貌也会千变万化。
 
 虽然已经仔细观察了一番，却还是觉得意犹未尽。
 
-主塔、锚碇、缆索等值得观赏的地方也很多。
+主塔、锚碇、缆索等值得细看之处也很多。
 
 真的太棒了。
 
-我总是觉得，在聚集着许多游客、让人忍不住想拍照的地方，总能感受到某种力量。
+我一直觉得，在吸引众多游客聚集、让人忍不住想拍照的地方，都能感受到某种力量。
 
-听说下次这座桥的中央隔离带会发生变化，看来走完这座长达 2.7 公里的桥是必不可少的。
+据说这座桥的中央隔离带还会变化，下次看来非得亲自走完这全长2.7公里的大桥不可了。
 
-下回再见啦！
+Ciao。
+
 <img src="/assets/images/gamefreak-director/archive/144/multi/144a.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/144/multi/144b.jpg" alt="" loading="lazy">

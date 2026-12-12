@@ -50,7 +50,7 @@ entities:
   - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
   - 宝可梦 钻石·珍珠
   organizations:
-  - GAME FREAK
+  - Game Freak
   - GameXplain
 workflow:
   translation: human-checked

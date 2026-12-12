@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 227
-gf_entry_title: 【开发日记】2012年原创游戏亮相
+gf_entry_title: 【开发日记】原创游戏新作《节奏猎人 和谐骑士》正式公布
 gf_archive: 2012-08
 gf_categories:
 - お知らせ
-summary: GAME FREAK 在任天堂直面会中正式公布《节奏猎人：和谐骑士》，带来不同于宝可梦的全新游戏体验。
-gf_translation_title: 【开发日记】2012年原创游戏亮相
-gf_translation_summary: GAME FREAK 在任天堂直面会中正式公布《节奏猎人：和谐骑士》，带来不同于宝可梦的全新游戏体验。
+summary: 增田顺一宣布 GAME FREAK 原创最新作《节奏猎人 和谐骑士》在任天堂直面会上正式亮相，带来不同于宝可梦的全新玩法，并同步推荐任天堂官网的特别页面与《社长问》访谈。
+gf_translation_title: 【开发日记】原创游戏新作《节奏猎人 和谐骑士》正式公布
+gf_translation_summary: 增田顺一宣布 GAME FREAK 原创最新作《节奏猎人 和谐骑士》在任天堂直面会上正式亮相，带来不同于宝可梦的全新玩法，并同步推荐任天堂官网的特别页面与《社长问》访谈。
 search: true
 source:
   title: 増田部長のめざめるパワー 第227回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-227
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -37,6 +37,7 @@ entities:
     - "增田顺一"
   works:
     - "节奏猎人 和谐骑士"
+    - "社长问"
   organizations:
     - "Game Freak"
     - "任天堂"
@@ -49,43 +50,45 @@ entities:
 
 ## 中文译文
 
-今天对 GAME FREAK 来说，是一个特别的日子。
+2012年8月29日。
 
-我们一直把
+今天对 GAME FREAK 来说，成为了一个格外特别的日子。
 
-“做出好东西来！”
+我们一直以
 
-作为共同口号，
+“做出好作品！”为共同口号，
 
 不断发起挑战。
 
-而这一切的成果，刚才已经在任天堂方面的
+而这份努力的成果，刚才已经在任天堂的
 
-“Nintendo Direct”中公布了！
+“Nintendo Direct”直面会上正式公布了！
 
-这就是不同于宝可梦的、GAME FREAK 带来的全新玩法！！
+这就是不同于宝可梦、由 GAME FREAK 带来的全新游玩体验！！
 
-GAME FREAK 倾情奉上的最新原创游戏！
+GAME FREAK 倾情奉上的原创游戏最新作！
 
-《节奏猎人：和谐骑士》
+《节奏猎人 和谐骑士》
 
-终于可以把它带给大家了。
+终于可以把它呈献给大家了。
 
-今天，成为了 GAME FREAK 向前迈出一步的日子。
+今天，成为了 GAME FREAK 向前跃出一步的日子。
 
-今后我们也会继续大步向前冲，
+今后我们也会继续劲头十足地大步向前迈进，
 
-还请大家一如既往地支持我们！
+还请各位一如既往地多多支持！
 
-从 GAME FREAK 官网首页的横幅广告，
+开发本部长 增田顺一
 
-可以跳转到《节奏猎人：和谐骑士》的
+点击 GAME FREAK 官网首页的横幅，
+
+即可跳转至《节奏猎人 和谐骑士》的
 
 任天堂特别页面！
 
-还有社长访谈哦！
+里面还有《社长问》访谈哦！
 
-[https://www.gamefreak.co.jp/](https://www.gamefreak.co.jp/)。
+[https://www.gamefreak.co.jp/](https://www.gamefreak.co.jp/)
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

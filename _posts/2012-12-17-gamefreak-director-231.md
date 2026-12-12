@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 231
-gf_entry_title: 【活动记录】2012年秋叶原签名会
+gf_entry_title: 【活动记录】2012年 Animate 秋叶原店签名会回顾
 gf_archive: 2012-12
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一记录秋叶原签名会盛况：三场活动、特别签名板、集体合影，以及宝可梦与和谐骑士开发团队和玩家的交流。
-gf_translation_title: 【活动记录】2012年秋叶原签名会
-gf_translation_summary: 增田顺一记录秋叶原签名会盛况：三场活动、特别签名板、集体合影，以及宝可梦与和谐骑士开发团队和玩家的交流。
+summary: 增田顺一回顾2012年12月16日在 Animate 秋叶原店举办的签名会盛况，记录临时加开至三场、James Turner 绘制的宝可梦与《节奏猎人 和谐骑士》联动签名板、约180人集体合影及试玩交流。
+gf_translation_title: 【活动记录】2012年 Animate 秋叶原店签名会回顾
+gf_translation_summary: 增田顺一回顾2012年12月16日在 Animate 秋叶原店举办的签名会盛况，记录临时加开至三场、James Turner 绘制的宝可梦与《节奏猎人 和谐骑士》联动签名板、约180人集体合影及试玩交流。
 search: true
 source:
   title: 増田部長のめざめるパワー 第231回
@@ -29,22 +29,21 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/12/index.html
   source_type: official_blog
 gf_archive_id: masuda-231
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
-glossary_missing_targets:
-- 泰姆
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
-    - "詹姆斯"
+    - "James Turner"
   works:
     - "节奏猎人 和谐骑士"
   organizations:
     - "Game Freak"
-    - "动画店"
+    - "Animate"
   events:
-    - "签名会活动"
+    - "Animate 秋叶原店签名会"
 
 ---
 
@@ -54,67 +53,67 @@ entities:
 
 大家好！
 
-昨天，也就是２０１２年１２月１６日（星期日），动画店秋叶原店举办了签名会活动！
+昨天，也就是2012年12月16日（星期日），在 Animate 秋叶原店举办了签名会活动！
 
-真的非常感谢大家前来参加！！
+非常感谢这么多朋友前来参加！！
 
-这次，我想一边向大家表达谢意，一边带大家看看活动当天的情况。
+这次，我想满怀对大家的感激之情，带大家回顾一下活动当天的盛况。
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_01.jpg" alt="" loading="lazy">
 
 活动当天，一大早店门前就排起了长队！！
 
-之前还担心到底能有多少人来参加，没想到现场热闹得让我又惊又喜！
+之前还一直担心到底会有多少人来，没想到现场盛况空前，真是令人又惊又喜！
 
-其中甚至有人从凌晨４点就开始排队了！！！
+其中甚至有朋友从凌晨4点就开始排队了！！！
 
-这么冷的天还要等这么久，真的辛苦大家了。
+这么冷的天让大家等了这么久，真的非常感谢。
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_02.jpg" alt="" loading="lazy">
 
-原本计划在11：00-和14：00-举办两场，
+原本计划在11:00和14:00举办两场，
 
-但因为报名人数达到了上限，没想到临时决定再加开第三场！！
+但由于很快就达到了人数上限，我们竟然临时决定加开第三场！！
 
-即便如此，还是有一些朋友没能参加，真的很抱歉。请一定期待下一次机会！
+即便如此，还是有一些朋友没能参加，实在非常抱歉。请一定要期待下一次机会！
 
-然后，１１点整。
+接着，11点整。
 
-活动终于开始了！
+活动终于正式开始！
 
-我以最近加入的等离子队成员身份登场！！
+我以最近刚加入的等离子队成员身份登场！！
 
-“宝可梦早安！！”“等离子队！！”
+“宝可梦早安！！”“等——离——子——！！”
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_03.jpg" alt="" loading="lazy">
 
-GAME FREAK 开发的最新软件《[节奏猎人 和谐骑士](https://www.gamefreak.co.jp/harmoknight/index.html)》开发团队也一同参加了活动。
+GAME FREAK 开发的最新游戏《[节奏猎人 和谐骑士](https://www.gamefreak.co.jp/harmoknight/index.html)》的开发团队也一同参加了活动。
 
-我们回答了大家事先通过推特提交的、关于宝可梦和和谐骑士的问题！
+我们回答了事先通过推特向大家征集的、关于宝可梦与《和谐骑士》的问题！
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_04.jpg" alt="" loading="lazy">
 
-接着，签名会开始了！
+接着，签名会正式开始！
 
-大家如果仔细看看照片，或许就能发现，
+如果大家仔细看看照片，或许就能发现，
 
-这次签名会用的签名板是特别规格。没想到……！！
+这次签名会所用的签名板是特别定制规格。竟然是……！！
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_05.jpg" alt="" loading="lazy">
 
-这是宝可梦与和谐骑士的联动插画签名板！
+宝可梦与《和谐骑士》的联动插画签名板！
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_06.jpg" alt="" loading="lazy">
 
-负责和谐骑士的导演和角色设计，
+担任《和谐骑士》总监兼角色设计，
 
-同时也负责宝可梦角色设计的詹姆斯，
+同时也负责《宝可梦》角色设计的詹姆斯（James Turner），
 
-专门为这次活动绘制了这幅画！
+专门为这次活动绘制了这幅插画！
 
-然后是惯例！？的集体合影时间！！
+接着是惯例！？的集体合影时间！！
 
-和到场的约180位朋友全员合影留念！
+与到场的约180位朋友全员留影纪念！
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_07.jpg" alt="" loading="lazy">
 
@@ -130,41 +129,41 @@ GAME FREAK 开发的最新软件《[节奏猎人 和谐骑士](https://www.gamef
 
 大家太棒了！太精彩了！！！！
 
-会场内还设置了《节奏猎人 和谐骑士》的体验专区，
+会场内还设置了《节奏猎人 和谐骑士》的试玩体验专区，
 
-由开发团队成员亲自为大家进行说明。
+由开发团队成员亲自为大家进行介绍。
 
-（还没有体验过的朋友，请一定去试试看哦！）
+（还没有体验过的朋友，请一定要试试看哦！）
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_13.jpg" alt="" loading="lazy">
 
-对工作人员来说，这也是一次能够和大家交流的非常宝贵的机会。
+对开发成员来说，这也是能够与大家近距离交流的非常宝贵的机会。
 
 <img src="/assets/images/gamefreak-director/archive/231/multi/121217_14.jpg" alt="" loading="lazy">
 
-每次举办这样的活动，我总会想起一件事，
+每次举办这样的活动我都会深有感触，
 
-这次大家也给了我许许多多的力量！！！
+这次也从大家身上获得了满满的力量！！！
 
-能和大家直接交谈，我真的很开心！！
+能和大家面对面直接交流，我真的很开心！！
 
 一直以来，真的非常感谢大家！！！
 
-也借这个机会，
+也借此机会，
 
-向给予我们协助的动画店，以及动画店秋叶原店的
+向给予大力协助的 Animate 以及 Animate 秋叶原店的
 
-各位工作人员表示感谢。
+各位工作人员致以诚挚的谢意。
 
-清水店长，谢谢您！！
+清水店长，非常感谢您！！
 
 如果还有机会，我一定还想再举办这样的活动！
 
-多亏了大家，这次的签名会活动也顺利结束了！
+多亏了大家，这次的签名会活动也得以圆满落幕！
 
 真的非常感谢大家！！
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年宝可梦最初伙伴
+title: 【创作】《宝可梦 太阳·月亮》最初的伙伴与三方相克
 date: '2016-05-12'
 permalink: /gamefreak-director/lineblog-3406424/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3406424
-gf_entry_title: 【创作】2016年宝可梦最初伙伴
+gf_entry_title: 【创作】《宝可梦 太阳·月亮》最初的伙伴与三方相克
 gf_original_title: 最初のパートナー（Starter Pokémon）
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【创作】2016年宝可梦最初伙伴
+gf_translation_title: 【创作】《宝可梦 太阳·月亮》最初的伙伴与三方相克
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一聊起三只最初伙伴的属性相克，并追溯猜拳与“三方僵持”概念的由来。
-description: 增田顺一聊起三只最初伙伴的属性相克，并追溯猜拳与“三方僵持”概念的由来。
+translation_status: proofread
+summary: 增田顺一由《宝可梦 太阳·月亮》木木枭、火斑喵与球球海狮的草、火、水属性相克聊起，追溯猜拳的起源与“三竦”（三方相克）这一对创作者至关重要的设计理念。
+description: 增田顺一由《宝可梦 太阳·月亮》木木枭、火斑喵与球球海狮的草、火、水属性相克聊起，追溯猜拳的起源与“三竦”（三方相克）这一对创作者至关重要的设计理念。
 search: true
 source:
   title: 増田順一 公式ブログ · 最初のパートナー（Starter Pokémon）
@@ -37,6 +37,8 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
@@ -44,123 +46,123 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">已经决定要和哪只最初的宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一起踏上冒险</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">决定好要和哪只最初的宝可梦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一起踏上冒险之旅</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">了吗？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田我……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田我嘛……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3406424/001-188d5c277c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3406424/001-188d5c277c.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">决定不了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">拿不定主意（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这次成为最初伙伴的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">3只宝可梦的属性是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这次同样，担任最初伙伴的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">3只宝可梦的属性依然是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">草、火、水</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这就是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">和猜拳一样的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">三方相克</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">三方僵持</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">相互制衡、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">三方相克（三竦）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">草胜水</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">水胜火</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">火胜草</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">草克制水</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">水克制火</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">火克制草</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">三方僵持的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">采用三方相克机制的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">“猜拳”</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">其实是一种新游戏</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">其实是一种相当新的游戏</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">据说最有力的说法是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">它在江户到明治初期</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">它是在江户至明治初期</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">于日本九州</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">被发明出来的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能迅速、不借助工具</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就把事情决定下来</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">的猜拳</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">无需借助道具、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就能迅速做出决定的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">猜拳</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">纸、剪刀、石头</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这样的比喻也</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">很棒吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常绝妙呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">海外也有用布等不同的情况</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在海外也有用“布”等不同的说法</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从日本传向全世界的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从日本传遍全世界的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">猜拳</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和它一样三方相克的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有着同样三方相克关系的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也将走向全世界！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也正走向全世界！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总觉得非常不可思议呢！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总觉得非常奇妙呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（附带）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">“三方僵持”是中国思想书籍中出现的词语</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（小花絮）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“三竦”（三方相克）这个词源自中国的思想典籍</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">蛇→青蛙→蛞蝓→蛇</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">蛇吃青蛙</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">青蛙吃蛞蝓</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">蛞蝓不受蛇毒影响</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会用黏液把蛇融化</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还会用黏液把蛇融化</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">听说过去人们好像真是这么相信的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">据说古时候人们是这样相信的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">青蛙要是吃了蛞蝓</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">之后就会被蛇吃掉</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以不能吃蛞蝓</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所以不敢吃蛞蝓</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">三者都无法动弹的这种状态</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像这样</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">三者都僵持不下、动弹不得的状态</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就叫作</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">三方相克</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">三方僵持</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“三竦”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（三方相克）！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">比如……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">要是三位训练家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让木木枭vs火斑喵vs球球海狮</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">进行对战的话……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">3只宝可梦都会互相瞪着对方！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">打个比方……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">要是3位训练家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">派木木枭 vs 火斑喵 vs 球球海狮</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">展开对战的话……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">3只宝可梦都会互相瞪着僵持不下！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">……从画面上看倒是很可爱（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">……不过这画面想想还挺可爱的（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">“三方僵持”</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">对创作者来说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是非常重要的理念</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一定要好好关注！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“三竦”（三方相克）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对创作者而言</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是非常重要的理念，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一定要好好了解一下哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

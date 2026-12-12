@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2010年夏日富士登山回忆
 gf_original_title: 夏の思い出
 gf_translation_title: 【工作日志】2010年夏日富士登山回忆
 translation_available: true
-summary: 音效部门员工回忆三次登上富士山的经历，记录云海、山顶景色与难以忘怀的成就感。
-translation_status: openai-machine-translated
+summary: 通过社会招聘加入音效团队的 Yochiyochi 回忆三次攀登富士山的难忘经历，展示云海、十合目神社、山顶火山口与日本最高峰剑峰的风光，并分享徒步登顶后的独特震撼与成就感。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 夏の思い出
@@ -45,53 +45,57 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=194
   source_type: official_blog_wayback
 entities:
+  people:
+    - "Yochiyochi"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-初次见面，我是中途入职的音效部门员工Yochiyochi。<br>
+初次见面，我是通过社会招聘加入音效组的 Yochiyochi。<br>
 
-暑热还在持续！<br>
+酷暑还在持续！<br>
 
-不知道大家的身体状况有没有出问题。
+不知道大家近来身体都还安好吗？
 
-说到夏天，就是户外活动。<br>
+说到夏天，自然少不了户外活动。<br>
 
-我想有不少人会去海边、山里游玩，<br>
+想必不少人都会趁着夏日去海边或山里游玩，<br>
 
-不过每到这个时节，<br>
+而每逢这个时节，<br>
 
-我就会想起夏天爬富士山的经历。
+总会浮现在我脑海里的便是夏日的富士山登山回忆。
 
-爬富士山常被说成是“不上山的是傻瓜，登第二次的也是傻瓜”，<br>
+关于攀登富士山，向来有“没登过的是傻瓜，登第二次的也是傻瓜”<br>
 
-而我居然爬了3次……这算是哪种傻瓜呢？
+这样的说法，<br>
 
-第一次是朋友们一时兴起，想着“去一次试试吧”，或者<br>
+可我居然爬了3次……这又该算哪一种傻瓜呢？
 
-“听说登山季的富士山上有各种各样的角色扮演装扮的登山客，<br>
+最初不过是朋友们一时兴起，念叨着“怎么着也得去爬一次吧”，或者<br>
 
-想去看看”，<br>
+“听说登山季的富士山上能看到形形色色穿着 Cosplay 服装的登山客，<br>
 
-理由大概就是这些，可是爬过一次之后就上瘾了！<br>
+真想去瞧瞧”<br>
 
-※爬富士山其实相当艰苦，真的不能抱着这么轻松的心态去。<br>
+之类的轻率念头，谁知爬过一次之后竟然上了瘾！<br>
 
-一定要做好充分准备！※
+※攀登富士山其实相当艰苦，真不能抱着这么轻松随意的心态去。<br>
 
-第一次从山梨县一侧的富士吉田口爬到十合目，<br>
+出发前务必做好万全准备！※
 
-第二次从富士吉田口爬到八合目，最后放弃。<br>
+第一次从山梨县一侧的富士吉田口出发，登到了十合目；<br>
 
-第三次则是从静冈县一侧的富士宫口出发，经过十合目，登上真正的山顶——剑峰。
+第二次同样从富士吉田口出发，爬到八合目便遗憾放弃。<br>
 
-下面是当时拍的照片。
+而第三次，则从静冈县一侧的富士宫口启程，经由十合目，一路登上了真正的山顶——剑峰。
+
+下面就是当时拍的照片。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_01-e99bdbce.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_01-e99bdbce.jpg" alt="" loading="lazy"></a></figure><br>
 
-从八合目附近看到的地面。已经在云层之上了！
+从八合目附近俯瞰地面。已经身处云海之上了！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_02-c4732f2f.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_02-c4732f2f.jpg" alt="" loading="lazy"></a></figure><br>
 
@@ -99,19 +103,19 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_04-64cfaa10.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_04-64cfaa10.jpg" alt="" loading="lazy"></a></figure><br>
 
-感觉云朵就像是在眼前生成的一样。
+仿佛就在眼前亲眼见证云朵诞生一般。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_05-8a660afe.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_05-8a660afe.jpg" alt="" loading="lazy"></a></figure><br>
 
 十合目神社。登山季里人山人海！
 
-再往上，真正的山顶——剑峰巍然耸立。
+而在它更上方，真正的最高峰——剑峰巍然耸立。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_06-47b8edea.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_06-47b8edea.jpg" alt="" loading="lazy"></a></figure><br>
 
 山顶的火山口。<br>
 
-这张照片是在8月拍的，但还留着积雪！
+这张照片拍于8月，却依然留有积雪！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_07-0f806e17.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/194/100806yoshiyoshi_07-0f806e17.jpg" alt="" loading="lazy"></a></figure><br>
 
@@ -119,35 +123,35 @@ entities:
 
 剑峰的标志
 
-虽然世上有许多高山，但富士山的景象非常独特。<br>
+世上的高山数不胜数，但富士山的景致格外独特。<br>
 
-云朵会从自己的脚下翻涌上来，<br>
+云雾会从自己脚下翻涌而上，<br>
 
-天空的蓝色也会让人觉得和往常看到的蓝完全不同，<br>
+天空的蔚蓝也与平日所见的截然不同<br>
 
-（不知不觉间，颜色好像会越来越深）<br>
+（总觉得颜色会越往高处越发深邃呢），<br>
 
-富士山山顶附近完全没有草木，<br>
+富士山山顶附近寸草不生，<br>
 
-能让人产生仿佛身处另一颗星球的错觉，<br>
+让人恍若置身于另一颗星球；<br>
 
-而且越过八合目之后，还能感觉到氧气渐渐变得稀薄，<br>
+还有越过八合目后，能明显察觉到空气渐渐稀薄的切身感受——<br>
 
-这些都让我非常感动！
+这一切都令我无比震撼感动！
 
-而且最重要的是，真的特别有成就感！<br>
+而最重要的是，那种无与伦比的成就感！<br>
 
-富士山的剑峰是日本最高的地方，<br>
+富士山的剑峰是全日本海拔最高的地方，<br>
 
-想到自己是靠双脚爬到那里的……<br>
+一想到自己是靠双脚一步步爬上来的……<br>
 
-心情实在非常舒畅。
+那种畅快舒爽的心情真是难以言喻。
 
-毕竟已经爬了3次，还站上了最高峰，<br>
+既然已经爬了3次，也站上过最高峰，<br>
 
-所以我想，应该不会再有第4次登顶了吧……<br>
+我想大概不会再有第4次登顶了吧……<br>
 
-但这确实成了一段难以忘怀的经历！
+但这确实成了一段终生难忘的珍贵经历！
 
 <br>
 </div>

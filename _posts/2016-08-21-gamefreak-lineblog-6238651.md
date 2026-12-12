@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦世界大会
+title: 【活动】2016宝可梦世界锦标赛第二天
 date: '2016-08-21'
 permalink: /gamefreak-director/lineblog-6238651/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 6238651
-gf_entry_title: 【活动】2016宝可梦世界大会
+gf_entry_title: 【活动】2016宝可梦世界锦标赛第二天
 gf_original_title: ポケモン世界大会 Day 2
 gf_archive: 2016-08
 gf_categories:
 - ポケモン
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦世界大会
+gf_translation_title: 【活动】2016宝可梦世界锦标赛第二天
 translation_available: true
-translation_status: openai-machine-translated
-summary: 旧金山宝可梦世界大会第二天，偶遇快龙并观看宝可拳决赛，见证日本选手夺冠。
-description: 旧金山宝可梦世界大会第二天，偶遇快龙并观看宝可拳决赛，见证日本选手夺冠。
+translation_status: proofread
+summary: 2016年宝可梦世界锦标赛第二天，增田顺一与森本茂树在旧金山唐人街品尝炸螃蟹，饭后散步时在《Pokémon GO》中偶遇野生快龙并将其收服命名为“快龙SF”；回到会场后，他逛了宝可梦中心WCS临时店并观战《宝可拳》决赛，见证日本选手Potetin夺得大师组冠军及英国选手Woomy!Gun拿下少年组冠军。
+description: 2016年宝可梦世界锦标赛第二天，增田顺一与森本茂树在旧金山唐人街品尝炸螃蟹，饭后散步时在《Pokémon GO》中偶遇野生快龙并将其收服命名为“快龙SF”；回到会场后，他逛了宝可梦中心WCS临时店并观战《宝可拳》决赛，见证日本选手Potetin夺得大师组冠军及英国选手Woomy!Gun拿下少年组冠军。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン世界大会 Day 2
@@ -37,28 +37,37 @@ source:
 entities:
   people:
   - 增田顺一
+  - 森本茂树
+  - Potetin
+  - Woomy!Gun
+  works:
+  - Pokémon GO
+  - 宝可拳 POKKÉN TOURNAMENT
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心
+  events:
+  - 宝可梦世界锦标赛2016
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">旧金山的唐人街</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">据说是全美最大的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以我们去吃午饭了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">听说旧金山的唐人街</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是全美最大的，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是我们去那儿吃午饭啦！</div>
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6238651/001-e6babcba6b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6238651/001-e6babcba6b.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
-在以螃蟹闻名的店里吃炸螃蟹，以及
-正在玩宝可梦GO的森木君
+以螃蟹闻名的店里的炸螃蟹，以及
+正在玩《Pokémon GO》的森本君
 <br>
 <br>
-螃蟹当然不用说
-其他每一样也都很好吃
-结果吃得太多了
-于是就在唐人街散步，没想到……
+螃蟹自不必说，
+每道菜也都太好吃了，
+一不小心吃撑了，
+于是就在唐人街散步消食，结果……
 <br>
 <br>
 <br>
-聚集了一大群人！
+聚集起一大群人！
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6238651/002-f944f2080e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6238651/002-f944f2080e.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -90,7 +99,7 @@ entities:
 
 
 
-慌忙不停地投高级球（笑）
+手忙脚乱地猛丢高级球（笑）
 
 <br>
 
@@ -105,7 +114,7 @@ entities:
 <br>
 
 
-好不容易抓到了！
+总算成功收服了！
 
 <br>
 
@@ -114,7 +123,7 @@ entities:
 <br>
 
 
-昵称改成了
+昵称取作了
 快龙SF！
 
 <br>
@@ -129,17 +138,13 @@ entities:
 
 
 
-因为是旧金山的孩子
-是特别的快龙！
-为了不把它送给博士，就加上了SF！
+因为是在旧金山遇到的，
+所以是一只特别的快龙！
+为了防止不小心传送给博士，特意加上了“SF”！
 ↑
-如果是在平时不同的地方
+在和平时不同的地方捉到宝可梦时，
 
-推荐给它加上地点名！
-
-
-<br>
-
+推荐给它加上地名哦！
 
 
 <br>
@@ -150,9 +155,13 @@ entities:
 
 
 
-然后
+<br>
+
+
+
+接着
 回到酒店参观会场！
-之前一直没去的
+去了此前还没逛过的
 宝可梦中心WCS临时店！
 
 
@@ -163,14 +172,14 @@ entities:
 <br>
 
 
-好大的皮卡丘，超级可爱！
+超大的皮卡丘，超级可爱！
 
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6238651/006-d02058c7ba.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6238651/006-d02058c7ba.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 
-抱起来也好可爱呀！
+抱在怀里也好可爱呀！
 
 <br>
 
@@ -193,9 +202,9 @@ entities:
 <br>
 
 
-今天
-决出世界第一名的
-宝可拳比赛会场！
+前往今天
+决出世界冠军的
+《宝可拳》赛场！
 
 <br>
 
@@ -210,11 +219,11 @@ entities:
 
 大师组的
 决赛是
-怪力对水晶灯火灵
+怪力对阵水晶灯火灵
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6238651/008-0e520db28e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6238651/008-0e520db28e.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
-这技术也太厉害了！
+这操作也太厉害了！
 
 
 
@@ -225,16 +234,16 @@ entities:
 <br>
 
 
-大师组的
+而大师组的
 冠军和亚军
-是两位日本人！
+由两位日本选手包揽！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6238651/010-c3e52133ab.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6238651/010-c3e52133ab.webp" alt="" loading="lazy" width="692" height="524"></a></figure>
 
-Potetin，世界第一！恭喜！！
-谢谢你们带来精彩的比赛！
-辛苦了！
+恭喜Potetin夺得世界第一！！
+感谢你们奉献了精彩的比赛！
+辛苦啦！
 
 <br>
 
@@ -243,10 +252,10 @@ Potetin，世界第一！恭喜！！
 <br>
 
 
-高级组中
+少年组冠军则是
 使用喷火龙的英国选手
 Woomy!Gun！
-恭喜！！
+恭喜你！！
 
 <br>
 
@@ -260,10 +269,10 @@ Woomy!Gun！
 
 
 
-那么
-终于到了明天
-将决出电子游戏和
-卡牌游戏的世界第一名！
+好了，
+明天终于要决出
+电子游戏和卡牌游戏的
+世界冠军啦！
 
 <br>
 
@@ -272,8 +281,8 @@ Woomy!Gun！
 <br>
 
 
-请大家也在直播间里
-为他们加油哦！
+请大家也通过Niconico直播
+为选手们加油哦！
 
 <br>
 
@@ -282,7 +291,7 @@ Woomy!Gun！
 <br>
 
 
-下回再见啦！
+Ciao！
 
 <br>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年春日赏花记
+title: 【工作日志】2010年春日赏樱记
 date: '2010-04-30'
 permalink: /gamefreak-staff/entry-180/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: いわし
   zh: 沙丁鱼
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer27-4319e9.jpg
-gf_entry_title: 【工作日志】2010年春日赏花记
+gf_entry_title: 【工作日志】2010年春日赏樱记
 gf_original_title: おはなみしました
-gf_translation_title: 【工作日志】2010年春日赏花记
+gf_translation_title: 【工作日志】2010年春日赏樱记
 translation_available: true
-summary: 策划人员分享公司同事清晨抢位赏樱的经历，也聊到樱花之美与回家后不得不面对的脏乱房间。
-translation_status: openai-machine-translated
+summary: 策划沙丁鱼分享与公司同事清晨占座、共赏盛开樱花的经历，并借花谢之美自嘲回家后依然凌乱的房间，立志早日打扫干净。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · おはなみしました
@@ -44,49 +44,63 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=180
   source_type: official_blog_wayback
 entities:
+  people:
+    - "沙丁鱼"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好！好久不见。<br>
+大家好！好久不见。<br>
 
-还记得我吗？我是策划人员的[いわし（沙丁鱼）](https://web.archive.org/web/20101019053858/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%81%84%E3%82%8F%E3%81%97)。
+大家还记得我吗？我是策划[いわし（沙丁鱼）](https://web.archive.org/web/20101019053858/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%81%84%E3%82%8F%E3%81%97)。
 
-不知不觉，4月也快结束了呢。<br>
+时光飞逝，转眼4月也快结束了呢。<br>
 
-说到4月就是樱花，但通常等到我切身体会到春天真的来了的时候<br>
-樱花已经谢了。 （大家是不是也都这样呢？）<br>
+说起4月就会想到樱花，可每当いわし切身觉得“春天真的来了”的时候，<br>
 
-而每当看到已经谢了的樱花，<br>
-我就会想：“要是早点去赏花就好了……”<br>
-每年都是这样，等到意识到的时候已经晚了。
+樱花往往早已凋谢了。（大家是不是也都这样呢？）<br>
 
-所以……。
+于是看着飘落殆尽的樱花，<br>
 
-今年一定要去！于是我赶在太晚之前，尽情赏了一次花。<br>
-公司里几位自愿参加的同事聚在一起，一大早就到东京都内某处占好了位置！<br>
-还占到了相当不错的地方，久违地喝酒、喧闹了一番。
+心里便会暗想：“早知道就该去赏花的……”<br>
+
+每年都是如此，等回过神来早就为时已晚。
+
+正因如此……
+
+今年无论如何都要去！于是我赶在花谢之前，痛痛快快地赏了一次樱花。<br>
+
+公司里几位同事自发聚在一起，一大早就到东京都内某处占好了位置！<br>
+
+占到的位置恰到好处，久违地畅饮喧闹了一番。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/180/iwashi0430_01-6f74c2b1.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/180/iwashi0430_01-6f74c2b1.jpg" alt="さくらその1" loading="lazy"></a></figure>
 
-去赏花的时候，大多都会像“花比不上团子”那样，<br>
-最后往往顾不上周围的景色，只顾着喝得醉醺醺的，<br>
-但这次去的地方，樱花的数量实在太惊人了，让人忍不住看得入了迷。<br>
-（当然，最后还是喝醉了！）
+去赏花时，大多时候就像俗话说的“赏花不如吃团子”一样，<br>
+
+最后往往顾不上周围的景色，光顾着喝得醉醺醺的，<br>
+
+但这次去的地方樱花开得铺天盖地，让人忍不住看得入了迷。<br>
+
+（当然，最后还是喝醉了就是啦！）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/180/iwashi0430_02-66ea071e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/180/iwashi0430_02-66ea071e.jpg" alt="さくらその2" loading="lazy"></a></figure>
 
-一边说着“白得太耀眼了，眼睛都要晃花了……”这种很不户外派的感想，<br>
-我还是把眼前盛开的樱花好好地印在了脑海里。<br>
-难道正因为它们终究会凋谢，才显得格外美丽吗？
+虽然嘴上说着“白得太刺眼了，晃得睁不开眼……”这种十足的宅系反应，<br>
 
-这么一想，只要改变看事物的心态，说不定什么都能看起来很美吧？<br>
-我也偶尔会这么想呢。<br>
+我还是把眼前盛放的樱花牢牢印在了脑海里。<br>
 
-不过回家后看到自己的房间，就算用那样清澈的目光去看，还是很脏。<br>
-我想总有一天，要把房间打扫得美丽到让人感受到春天。
+是不是正因为终将凋零，才显得格外美丽呢？
+
+这么一想，只要换个心境，说不定世间万物都能显得很美呢，<br>
+
+偶尔也会冒出这样的念头。<br>
+
+不过回家后看到自己的房间，哪怕用那样澄澈的目光去看，也还是脏乱不堪。<br>
+
+我打算总有一天，把房间打扫得美到能让人感受到春意。
 
 <br>
 </div>

@@ -46,7 +46,7 @@ entities:
   - 宝可梦 太阳·月亮
   - Pokémon GO
   organizations:
-  - GAME FREAK
+  - Game Freak
   - Jeuxvideo.com
 workflow:
   translation: human-checked

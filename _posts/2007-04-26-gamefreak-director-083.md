@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】GAME FREAK创立18周年
 gf_archive: 2007-04
 gf_categories:
 - ポケモン
-summary: 增田顺一分享纽约发布会的盛况，并在GAME FREAK创立18周年之际，谈到游戏、活动与创作带来的快乐。
+summary: 增田顺一在GAME FREAK创立18周年之际，分享《宝可梦 钻石·珍珠》纽约发布会的盛况，并寄语玩家感受创作与游戏的乐趣。
 gf_translation_title: 【开发日记】GAME FREAK创立18周年
-gf_translation_summary: 增田顺一分享纽约发布会的盛况，并在GAME FREAK创立18周年之际，谈到游戏、活动与创作带来的快乐。
+gf_translation_summary: 增田顺一在GAME FREAK创立18周年之际，分享《宝可梦 钻石·珍珠》纽约发布会的盛况，并寄语玩家感受创作与游戏的乐趣。
 search: true
 source:
   title: 増田部長のめざめるパワー 第83回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/04/index.html
   source_type: official_blog
 gf_archive_id: masuda-083
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -52,51 +52,53 @@ entities:
 
 ## 中文译文
 
-我是 GF 的增田。
+我是回到GF的增田。
 
-昨天，我从纽约回来了。
+昨天，我刚从纽约回来。
 
-哎呀——坐14个小时的飞机，真够辛苦的啊……
+哎呀，坐14个小时的飞机真是够呛啊……
 
-现在还在时差反应中，整个人昏昏沉沉的。
+倒时差倒得我整个人晕头转向的。
 
-不过——今天也要精神满满地开始！！
+不过——今天依然要精神满满！出发！！
 
-今天，4月26日，是 GAME FREAK 的创立纪念日！
+今天4月26日，是GAME FREAK的创立纪念日！
 
-没想到已经18周年了！！！
+居然已经18周年了！！！
 
-先来分享一个令人高兴的消息！
+值此之际，再分享一个好消息！
 
-听说在纽约举办的 Pokemon DIAMOND & PEARL 发布会，
+听说在纽约举办的《宝可梦 钻石·珍珠》发售纪念派对，
 
-大约有6000人到场！太厉害了！感谢大家！
+大约吸引了6000人到场！太厉害了！由衷感谢！
 
-美国时间22日的活动也在 pokemon.com 上进行了在线直播，
+美国时间22日的活动也在pokemon.com上进行了在线直播，
 
-没想到！一天之内的访问人数竟然达到了18万6千人！
+没想到！一天之内的访问人数竟然高达18万6千人！
 
-也就是说，全世界有18万6千人观看了活动！
+也就是说，全世界有18万多人观看了这场活动！
 
-太厉害了！太感谢了！太高兴了！谢谢大家！
+太厉害了！好感动！好高兴！衷心感谢大家！
 
-另外，听说还有人在 YouTube 上传了当时排队购买《宝可梦 钻石·珍珠》的队伍情况。
+此外，听说有人把大家在NINTENDO WORLD排队购买《宝可梦 钻石·珍珠》的盛况上传到了YouTube上。
 
-据说视频是从队伍末尾（从48街到49街，几乎绕了一圈）一直拍到入口的。
+视频似乎是从队尾（从第48街一直排到第49街，几乎绕街区一圈）一路拍到店门入口的。
 
-他们还真会做有意思的事！
+他们真做了件有意思的事！
 
-Joystiq 这个网站也拍摄并播放了活动现场的情况。
+一家名叫Joystiq的网站也拍摄并放出了活动现场的视频。
 
-请搜索“Joystiq at the Pokemon launch party in NYC”试试看。（我刚才也看了。）
+请试着搜索一下“Joystiq at the Pokemon launch party in NYC”吧。（增田我刚才也看了。）
 
 我希望通过这样的活动，
 
-能让更多人哪怕只是更深入地了解一点游戏！
+能让更多人哪怕多一点点也好，更深入地了解游戏！！
 
-而且，如果大家不仅能感受到创作的快乐，也能体会到举办活动、进行发布的快乐，并因此让哪怕多一个人产生“我也想成为创作者！”的想法，我都会非常高兴。
+不仅能体会到创作的乐趣，还能感受到举办活动和发布作品的乐趣，
 
-同时，我也希望大家能通过宝可梦这款游戏，感受到些什么。
+如果能因此哪怕多出一个人萌生“我想成为创作者！”的想法，我就会非常开心。
+
+同时，我也由衷期盼大家能通过《宝可梦》这款游戏，从中感受到些什么。
 
 那么，再见！
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010宝可梦世界锦标赛
+title: 【工作日志】2010年宝可梦世界锦标赛
 date: '2010-09-10'
 permalink: /gamefreak-staff/entry-198/
 categories:
@@ -34,12 +34,12 @@ gf_writers:
 - ja: フジワ
   zh: 藤和
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer49-9b320d.jpg
-gf_entry_title: 【工作日志】2010宝可梦世界锦标赛
+gf_entry_title: 【工作日志】2010年宝可梦世界锦标赛
 gf_original_title: ポケモンワールドチャンピオンシップス2010！
-gf_translation_title: 【工作日志】2010宝可梦世界锦标赛
+gf_translation_title: 【工作日志】2010年宝可梦世界锦标赛
 translation_available: true
-summary: GAME FREAK员工首次参加夏威夷宝可梦世界锦标赛，记录现场热情、自由对战与团队重新充满干劲的时刻。
-translation_status: openai-machine-translated
+summary: 3D图形设计师藤和分享随 GAME FREAK 团队前往夏威夷岛科纳参加“宝可梦世界锦标赛2010”的见闻，记录火热会场、24小时自由对战室、宝可梦计步器通信以及团队重燃干劲的感动。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ポケモンワールドチャンピオンシップス2010！
@@ -59,57 +59,57 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，初次见面。<br>
+大家好，初次见面。<br>
 
-我是3D图形设计师フジワ（藤和）。<br>
+我是3D图形设计师フジワ（藤和）。
 
-今年暑假，我飞离了日本炎热的夏天，<br>
+今年暑假，我飞离日本炎热的夏天，<br>
 
-和 GAME FREAK 一行人前往夏威夷岛科纳，参加了在那里举办的<br>
+随 GAME FREAK 一行人前往夏威夷岛科纳，参加了在那里举办的<br>
 
 “宝可梦世界锦标赛2010”！
 
-从神秘的夏威夷音乐开始，这场气势十足的开场让人印象深刻。<br>
+不愧是在夏威夷举办，开场伴随着神秘的夏威夷音乐，气势十足。<br>
 
-我是中途入职后的第二年，这次还是第一次参加这样的活动，<br>
+我是社招入职后的第二年，第一次参加这样的盛会，<br>
 
-面对热烈会场中的气势与热情，我都不知道自己是在感动还是在惊讶，<br>
+面对热火朝天的会场气势与热情，我都分不清自己是感动还是震惊，<br>
 
-总之，拿相机的手抖个不停，照片也全都拍糊了。<br>
+总之按快门的手抖个不停，照片全拍糊了。<br>
 
-（不过话说回来，就连程序负责人T氏也偷偷红了眼眶，<br>
+（不过话说回来，就连程序主管T先生都偷偷红了眼眶，<br>
 
-所以我觉得自己的反应应该算正常！）
+所以我的反应应该算很正常吧！）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/198/fujiwa100910_01-5b8046a9.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/198/fujiwa100910_01-5b8046a9.jpg" alt="会場" loading="lazy"></a></figure><br>
 
-↑这是热闹会场的样子。<br>
+↑人声鼎沸的会场盛况。<br>
 
-在飞驰空中的皮卡丘下方，激烈的对战正在展开！
+在腾空飞跃的皮卡丘下方，激烈的对战正火热展开！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/198/fujiwa100910_02-9d0a60b7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/198/fujiwa100910_02-9d0a60b7.jpg" alt="フリーバトル部屋" loading="lazy"></a></figure><br>
 
-↑全天24小时开放的自由对战房间。<br>
+↑全天24小时开放的自由对战室。<br>
 
-大家都沉浸在对战中，直到深夜也不肯停下来。
+大家都沉浸在对战中，直到深夜依然乐此不疲。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/198/fujiwa100910_03-d9faa040.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/198/fujiwa100910_03-d9faa040.jpg" alt="ポケウォーカー" loading="lazy"></a></figure><br>
 
-↑选手与程序员S先生通过宝可梦计步器通信的样子。
+↑参赛选手与程序员S先生用宝可梦计步器联机通信的场景。
 
-看到大家全力以赴地战斗、发自内心地享受其中的样子，<br>
+看着大家全力以赴地对战、发自内心地乐在其中，<br>
 
-总觉得在《宝可梦黑·白》的开发中燃烧殆尽的东西，<br>
+总觉得在《宝可梦 黑·白》开发期间燃尽的能量，<br>
 
-仿佛又重新充满了电。<br>
+一下子又充满了电。<br>
 
-我还看到了 GAME FREAK 成员平时在开发现场很难展现的<br>
+这次也看到了 GAME FREAK 成员平时在开发现场难得一见的<br>
 
-表情，感觉大家的团结比以前更加牢固了。
+表情，感觉大家的凝聚力比以前更强了。
 
-希望我们能做出优秀的作品，也希望还能有机会像这样再次和大家见面，<br>
+期盼着做出优秀的作品、再次以这样的方式与各位相见，<br>
 
-我想着今天也要继续努力工作。
+心里想着，今天也要继续努力工作呢。
 
 <br>
 </div>

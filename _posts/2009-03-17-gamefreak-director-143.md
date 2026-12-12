@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】2009年宝可梦海外采访
 gf_archive: 2009-03
 gf_categories:
 - 日記
-summary: 增田在旧金山结束一天八家媒体采访，分享海外采访的不同视角，并预告《白金》的北美发售与金门大桥之行。
+summary: 增田顺一在旧金山结束一天八家媒体的采访，分享海外采访的宽广视角，并预告《宝可梦 白金》北美版发售及后续的金门大桥游记。
 gf_translation_title: 【开发日记】2009年宝可梦海外采访
-gf_translation_summary: 增田在旧金山结束一天八家媒体采访，分享海外采访的不同视角，并预告《白金》的北美发售与金门大桥之行。
+gf_translation_summary: 增田顺一在旧金山结束一天八家媒体的采访，分享海外采访的宽广视角，并预告《宝可梦 白金》北美版发售及后续的金门大桥游记。
 search: true
 source:
   title: 増田部長のめざめるパワー 第143回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/03/index.html
   source_type: official_blog
 gf_archive_id: masuda-143
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -47,25 +47,31 @@ entities:
 
 ## 中文译文
 
-现在，我从早上开始接受了八家媒体的采访，回到酒店后写下了这篇专栏。
+增田@旧金山 7:10 PM
 
-今天前来采访的人也几乎都是宝可梦粉丝，
-度过了一段非常愉快的时光！
+现在，我刚结束从早上开始的8家媒体采访，回到酒店后正在写这篇专栏。
 
-海外采访比起询问游戏中的细节，
-他们更多会从更广阔的视角来提问，
-所以有不少问题让我觉得很难回答……不过这本身也是一种学习。
+今天的采访中，采访方几乎也都是宝可梦粉丝，
 
-《白金》的总监川内丸看起来有些疲惫，
-但好像受到了很大的刺激。
+让我度过了一段非常愉快的时光！
 
-《白金》的北美版将于3月22日发售！！
+在海外接受采访时，相比游戏的具体细节，
+
+对方往往会从更广阔的视角来提问，
+
+让我觉得难以回答的问题很多……不过这也是一种很好的学习。
+
+《宝可梦 白金》的总监川内丸虽然看起来有些疲惫，
+
+但似乎也从中收获了很大的启发。
+
+《宝可梦 白金》北美版将于3月22日发售！！
 
 ※啊，我还去了金门大桥！
 
-关于这件事，等我回日本后再写吧。敬请期待！
+关于这件事，等我回到日本后再写吧。敬请期待！
 
-那么，就这样。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

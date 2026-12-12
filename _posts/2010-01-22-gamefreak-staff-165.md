@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年冬日假期与员工日常
+title: 【工作日志】2010年员工们的冬假日常
 date: '2010-01-22'
 permalink: /gamefreak-staff/entry-165/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: にょろリカ
   zh: 妮洛莉卡
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer38-493d2f.jpg
-gf_entry_title: 【工作日志】2010年冬日假期与员工日常
+gf_entry_title: 【工作日志】2010年员工们的冬假日常
 gf_original_title: それぞれの冬’10！
-gf_translation_title: 【工作日志】2010年冬日假期与员工日常
+gf_translation_title: 【工作日志】2010年员工们的冬假日常
 translation_available: true
-summary: GAME FREAK 员工分享寒假里的读书、返乡、游戏、扫除和亲子旅行，记录各自轻松又充满现场感的冬日时光。
-translation_status: openai-machine-translated
+summary: 网站负责人妮洛莉卡采访小星、马修、纳吉、拉彭、佐藤、乔尼、哥哥、蟹子、仙贝和森本等员工，分享大家在2010年冬假里编程、读书、参拜、怀旧游戏、摘草莓与返乡探亲的冬日日常。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · それぞれの冬’10！
@@ -44,6 +44,18 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=165
   source_type: official_blog_wayback
 entities:
+  people:
+    - "妮洛莉卡"
+    - "小星"
+    - "马修"
+    - "纳吉"
+    - "拉彭"
+    - "佐藤"
+    - "乔尼"
+    - "哥哥"
+    - "蟹子"
+    - "仙贝"
+    - "森本茂树"
   organizations:
     - "Game Freak"
     - "TOMY"
@@ -51,147 +63,147 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是负责网站的にょろリカ（妮洛莉卡）。<br>
+大家好，我是网站负责人にょろリカ（妮洛莉卡）。<br>
 
-虽然寒假结束已经有一阵子了，但我们还是照例策划了假期结束后的特别企划<br>
+冬假结束已经有一阵子了，不过我们照例推出了节后保留企划——<br>
 
-“大家寒假都做了些什么？”于是我去问了问 GAME FREAK 的员工们！
+去问了问 GAME FREAK 的员工们：“大家冬假都干了些什么？”
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer24-eac40750.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer24-eac40750.jpg" alt="ほっしー" loading="lazy"></a></figure><br>
 
-继夏天之后，我又用 iPhone 3G S 编程，<br>
+继夏天之后，我又用 iPhone 3G S 写写程序，<br>
 
-还摸来摸去的，结果寒假就这么结束了。<br>
+还爱不释手地反复把玩，不知不觉冬假就这么过完了。<br>
 
-我已经无法离开 iPhone 活下去了！（ほっしー（小星））
+我已经离不开 iPhone 啦！（ほっしー（小星））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer23-a55742a4.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer23-a55742a4.gif" alt="マシュー" loading="lazy"></a></figure><br>
 
-有了空闲时间，就读了读书，<br>
+有了空闲时间，就看看书，<br>
 
-因为我是个喜欢待在室内的人，所以也尽量试着出门走走。<br>
+因为平时偏爱待在室内，这次也尽量多出门走走。<br>
 
-走在路上时，只要有面带笑容的人从身边经过，我也会变得开心起来。<br>
+走在路上，每当有面带笑容的人从身旁经过，我自己的心情也跟着明朗起来。<br>
 
-我想，自己每天也要尽量保持笑容！（マシュー（马修））
+我想，以后每天自己也要尽量保持微笑！（マシュー（马修））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer05-470ddfd9.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer05-470ddfd9.gif" alt="なぎー" loading="lazy"></a></figure><br>
 
-年末年初回老家去了。<br>
+年末年初回老家探亲了。<br>
 
-因为我把今年的目标之一定为“多读点书吧！”，所以马上就开始努力读书了。<br>
+我把今年的目标之一定为“多读点书！”，于是马上开始埋头读书。<br>
 
-当然，今年也还是以下这个永久循环。<br>
+当然，今年依旧逃不开下面这个死循环：<br>
 
 “边读书边上网→边读书边玩 DS→边读书边上网……”<br>
 
-也许什么都没进脑子，不过我确实读了书，对吧！？<br>
+虽然可能哪样都没进脑子，但书总归是读了，没错吧！？<br>
 
-……可不能长成这样的成年人哦！（なぎー（纳吉））
+……大家可千万别长成这样的大人哦！（なぎー（纳吉））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer06-652d88b0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer06-652d88b0.jpg" alt="ラッペン" loading="lazy"></a></figure><br>
 
-我在零点去新年参拜了，不过今年除夕？元旦那天真是冷得不得了！<br>
+我零点就去新年参拜了，今年除夕到元旦真是冷得刺骨啊！<br>
 
-参拜完之后，尽情享受了一场路边摊吃到撑之旅。<br>
+参拜结束后，痛快地逛吃了一趟庙会小吃摊。<br>
 
-炒面当然少不了，还在卖杏子糖的摊位买了好多装满李子的包装<br>
+炒面自然少不了，还在卖杏子糖的摊位囤了好多盒红李子，<br>
 
-把手和嘴都染得通红，吃了个痛快！（ラッペン（拉彭））
+把手和嘴都染得通红，吃了个过瘾！（ラッペン（拉彭））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer26-d03ced8c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer26-d03ced8c.jpg" alt="さとう" loading="lazy"></a></figure><br>
 
-回北方老家的父母家去了。<br>
+回了北方的老家探亲。<br>
 
-虽然过得很悠闲，<br>
+本来过得挺悠闲的，<br>
 
-但也有过被车站大楼里招呼客人的“生剥鬼”<br>
+结果在车站大楼里，被正在揽客的“生剥鬼”<br>
 
-追着跑，感到有点害怕的时候。（さとう（佐藤））
+追着跑，着实吓了一小跳。（さとう（佐藤））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer09-57ddcfb7.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer09-57ddcfb7.gif" alt="ジョニー" loading="lazy"></a></figure><br>
 
-我下定决心，年末不做大扫除就不能跨年！<br>
+我下定决心：“年末不搞大扫除可跨不了年！”<br>
 
-于是兴冲冲地打扫了起来。<br>
+于是干劲十足地彻底打扫了一番。<br>
 
 此外，除夕夜也和去年一样，<br>
 
-跟朋友在家一边吃火锅，一边看红白歌会。<br>
+叫上朋友在家一边涮火锅，一边看红白歌会。<br>
 
-大家热热闹闹地聊着平时不会聊的艺人之类的话题，<br>
+大家热热闹闹地聊着平时很少谈起的艺人八卦，<br>
 
-悠闲自在地迎来了新年？。（ジョニー（乔尼））
+悠闲自在地迎来了新年。（ジョニー（乔尼））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer12-70701016.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer12-70701016.jpg" alt="おにいさん" loading="lazy"></a></figure><br>
 
-寒假里有一件事是我决定绝对要做到的……<br>
+冬假里有一件事是我打定主意非做不可的……<br>
 
-那就是时隔二十多年，再玩一次我第一次接触（玩到）的电视游戏主机<br>
+那就是时隔二十多年，再玩一次我人生中第一台接触（玩到）的电子游戏机——<br>
 
-《小太（当时：TOMY）》！<br>
+“Pyuta”（当时为 TOMY 发售）！<br>
 
-我想那时候的我大概是小学四年级左右，<br>
+那时候的我大概才上小学四年级左右，<br>
 
-就是想再一次感受当时沉迷于电视游戏的那一刻、那份感动。<br>
+就是想重温当年沉迷电子游戏的那一刻、那份感动。<br>
 
-我压抑着迫不及待的心情，咔哒一声打开电源，标题画面出现的瞬间……<br>
+按捺住激动的心情，咔哒一声按下电源开关，标题画面亮起的那一瞬间……<br>
 
-那时的记忆苏醒了。<br>
+尘封的记忆涌上心头。<br>
 
-是和朋友□□君为了争先后顺序吵架，最后不欢而散的悲伤记忆。（おにいさん（哥哥））
+那是和朋友某某君为了抢谁先玩而吵翻、最后不欢而散的悲伤回忆。（おにいさん（哥哥））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer01-58a67328.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer01-58a67328.gif" alt="カニ子" loading="lazy"></a></figure><br>
 
-熟人的孩子们带我一起去摘草莓了。<br>
+熟人带我和孩子们一起去摘草莓了。<br>
 
-因为平时没有机会和小孩子待在一起，<br>
+因为平时很少有机会和小孩子待在一起，<br>
 
-他们吸收知识快得不得了、身体能力又强，让我十分惊讶。<br>
+他们惊人的求知吸收力和充沛的体能让我大开眼界。<br>
 
-而且，面对那股精力充沛的孩子劲儿，<br>
+而面对精力如此旺盛的孩子，<br>
 
-能够以更快的势头迅速照顾好孩子的妈妈，也让我大吃一惊。<br>
+能以更胜一筹的势头利落照料好孩子的妈妈，那份充沛的精力同样让我赞叹不已。<br>
 
-妈妈真厉害！还有，现摘的草莓超级好吃！（カニ子（蟹子））
+妈妈真了不起！还有，现摘的草莓超级好吃！（カニ子（蟹子））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer17-c505828e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer17-c505828e.jpg" alt="おせんべい" loading="lazy"></a></figure><br>
 
-我开车了。<br>
+我开车出门了。<br>
 
-平时大多是坐在桌前工作，所以想着做点平常不会做的事，<br>
+平时伏案工作居多，想着趁假期做点平时不做的事，<br>
 
-就开车回了老家。<br>
+便自己开车回了老家。<br>
 
-单程四小时的路程，因为平时几乎不开车，所以在高速公路上<br>
+单程四小时的路程，因为平时几乎不开车，在高速公路上<br>
 
-既感到紧张，也欣赏着景色从城市变成乡村的变化，<br>
+既感到紧张，又欣赏着窗外风光从都市渐变为乡野，<br>
 
 享受了一场小小的冒险。<br>
 
-本来在乡下也有想做的事，可雪下得实在太大，<br>
+本来在乡下也有想做的事，可惜雪下得太大，<br>
 
-结果几乎都待在家里读书了……。（おせんべい）
+结果几乎全程待在家里读书了……（仙贝）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer10_06-747a58be.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer10_06-747a58be.gif" alt="もりもと" loading="lazy"></a></figure><br>
 
-带着六月出生的儿子去了妻子的老家鹿儿岛。<br>
+带着六月出生的儿子回了妻子的娘家鹿儿岛。<br>
 
-儿子又是家里的第一个孙辈，自然被疼爱得不得了。<br>
+儿子作为家里的第一个外孙，自然被大家疼爱得不得了。<br>
 
-家人还对岳父说：“你在自己孩子小时候，可没这么上心吧。”<br>
+岳父甚至被家人打趣说：“自己孩子小时候，你可没这么上心照顾吧。”<br>
 
-“孙子比孩子更可爱”的传言，说不定是真的。<br>
+“隔辈亲，孙子比自家孩子更疼人”的传言，看来或许是真的。<br>
 
-回程的飞机上，碰巧乘坐了宝可梦飞机。<br>
+返程的航班碰巧坐上了宝可梦彩绘客机。<br>
 
-因为带着孩子，还拿到了皮卡丘束口袋哦！（もりもと（森本））
+因为带着宝宝，还领到了皮卡丘束口袋哦！（もりもと（森本））
 
-对寒假大部分时间都卧病在床的にょろリカ来说，大家的寒假真是令人羡慕不已！<br>
+对于大半个冬假都卧病在床的にょろリカ来说，大家每个人的冬假都令人羡慕不已！<br>
 
-虽然我现在已经完全康复了，但寒冷的日子还会持续一段时间，<br>
+我现在虽然已经彻底康复了，但严寒的日子还会持续一阵子，<br>
 
-也请各位正在阅读这篇文章的朋友注意预防感冒和流感。
+也请各位读者多多注意预防感冒和流感。
 
 <br>
 </div>

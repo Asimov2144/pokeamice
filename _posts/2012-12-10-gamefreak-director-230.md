@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 230
-gf_entry_title: 【活动消息】2012年代欧奇希斯提前赠送
+gf_entry_title: 【活动消息】增田加入等离子队与代欧奇希斯提前赠送
 gf_archive: 2012-12
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田宣布加入等离子队，并将原定明年春季赠送的代欧奇希斯提前至12月15日活动现场发放。
-gf_translation_title: 【活动消息】2012年代欧奇希斯提前赠送
-gf_translation_summary: 增田宣布加入等离子队，并将原定明年春季赠送的代欧奇希斯提前至12月15日活动现场发放。
+summary: 增田顺一晒出自己化身手下“加入等离子队”的趣味照片，并宣布原定次年春季赠送的幻之宝可梦代欧奇希斯将提前于12月15日起在“等离子队制压”活动会场等地先行发放。
+gf_translation_title: 【活动消息】增田加入等离子队与代欧奇希斯提前赠送
+gf_translation_summary: 增田顺一晒出自己化身手下“加入等离子队”的趣味照片，并宣布原定次年春季赠送的幻之宝可梦代欧奇希斯将提前于12月15日起在“等离子队制压”活动会场等地先行发放。
 search: true
 source:
   title: 増田部長のめざめるパワー 第230回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/12/index.html
   source_type: official_blog
 gf_archive_id: masuda-230
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -38,8 +38,7 @@ entities:
     - "增田顺一"
   organizations:
     - "Game Freak"
-    - "任天堂"
-    - "Creatures"
+    - "等离子队"
   events:
     - "等离子队制压活动"
 
@@ -49,11 +48,11 @@ entities:
 
 ## 中文译文
 
-今天我也在推特上公布了这件事，不过，
+今天我也在推特上公布了这件事：
 
-等离子队正在四处制压，
+看到等离子队正在四处“制压”，
 
-看起来挺有意思，所以我也加入等离子队了！
+感觉挺好玩的，所以我也加入等离子队了！
 
 证据照片在这里！（笑）
 
@@ -61,23 +60,23 @@ entities:
 
 我是手下！！
 
-然后……没想到！！
+而且……没想到竟然！！
 
-原定明年春天赠送的代欧奇希斯礼物，
+原定明年春天赠送的代欧奇希斯，
 
-将在12月15日（星期六）起的等离子队制压活动会场等地
+将从12月15日（周六）起，在等离子队制压活动会场等地
 
-提前送出！！
+提前开始发放！！
 
 详情请看这里！
 
 [http://www.pokemon.co.jp/info/2012/12/121210_g01.html](https://web.archive.org/web/20121214094048/http://www.pokemon.co.jp/info/2012/12/121210_g01.html)
 
-请注意训练家名（笑）！
+请留意初训家名（笑）！
 
-大家，请来活动会场哦！
+大家，一定要来活动会场哦！
 
-普拉兹玛！
+等离子——！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

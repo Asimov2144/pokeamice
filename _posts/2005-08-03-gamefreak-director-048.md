@@ -18,9 +18,9 @@ gf_entry_title: 【随笔】从前的世界与进化
 gf_archive: 2005-08
 gf_categories:
 - 日記
-summary: 增田回望没有便利店、彩色电视和游戏厅的时代，思考世界与事物究竟如何一路变化。
+summary: 增田回望没有便利店、彩色电视和条形码的从前，思考世界与事物究竟是如何一路演变的。
 gf_translation_title: 【随笔】从前的世界与进化
-gf_translation_summary: 增田回望没有便利店、彩色电视和游戏厅的时代，思考世界与事物究竟如何一路变化。
+gf_translation_summary: 增田回望没有便利店、彩色电视和条形码的从前，思考世界与事物究竟是如何一路演变的。
 search: true
 source:
   title: 増田部長のめざめるパワー 第48回
@@ -28,11 +28,10 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2005/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-048
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
-glossary_missing_targets:
-- 大电视
+glossary_missing_targets: []
 entities:
   people:
     - "增田顺一"
@@ -47,7 +46,7 @@ entities:
 
 回想起过去，真的会觉得世界发生了巨大的变化。
 
-随着年岁增长，开始想说“以前啊——”，这种心情也就能理解了吧……
+随着年岁增长，也就渐渐能理解为什么会忍不住说“以前啊——”了呢……
 
 以前啊……
 
@@ -59,39 +58,39 @@ entities:
 
 也没有空调，
 
-电视机还是黑白的显像管电视，变成彩色电视也只是最近的事，
+电视机还是黑白显像管电视，变成彩色也只是不久前的事，
 
 电视节目大约凌晨 1 点就结束了……
 
 （家里也没有这么多遥控器，对吧……）
 
-游戏厅里没有大头贴，也没有抓娃娃机，
+游戏厅里没有大头贴机，也没有抓娃娃机，
 
-没有条形码，店里每件商品的价格，都是收银员一项一项敲进收银机的……
+没有条形码，店里每件商品的价格，都是收银员一件一件敲进收银机的……
 
 美国还在和苏联进行冷战，
 
-德国也分成东西两边……
+德国也还分成东西两边……
 
-买了车票，还要让车站工作人员帮忙剪票，对吧。
+车票也还要让车站工作人员帮忙剪呢，对吧。
 
 啊，真让人怀念……
 
 而且，在怀念的同时，
 
-也会想要试着思考：究竟是什么、又是怎样进化的呢？
+也会想要思考一下：究竟是什么、又是怎样在进化的呢？
 
-那些逐渐消失的东西，以及后来诞生的东西。
+逐渐消失的东西，以及全新诞生的东西。
 
-开发速度有所提升的东西，以及没有提升的东西。
+开发速度加快的东西，以及没有加快的东西。
 
-那些本身的理念和核心要素发生了变化的东西，以及没有变化的东西。
+自身理念或核心要素发生改变的东西，以及从未改变的东西。
 
 这样一想，“以前啊——”这句话也开始变得有意思起来。
 
 大家也要不要试着想一想，属于自己的“以前啊——”呢？
 
-那么，就这样。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -35,8 +35,8 @@ gf_entry_title: 【工作日志】2010年三茶花季随笔
 gf_original_title: 三茶も花の季節です
 gf_translation_title: 【工作日志】2010年三茶花季随笔
 translation_available: true
-summary: 从樱花、杜鹃到玫瑰与绣球，电线记录三茶办公室周边的花季与阴晴变化。
-translation_status: openai-machine-translated
+summary: 电线记录2010年春夏之交三轩茶屋办公室周边的赏花光景，从樱花、白车轴草、杜鹃花到玫瑰与初绽的绣球花，分享在忽冷忽热的天气中感受草木生机的日常随想。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 三茶も花の季節です
@@ -44,6 +44,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=183
   source_type: official_blog_wayback
 entities:
+  people:
+    - "电线"
   organizations:
     - "Game Freak"
 
@@ -52,55 +54,55 @@ entities:
 <div data-gf-language-panel="zh-CN">
 好久不见，我是电线。
 
-天气一会儿变热，一会儿变冷，真够让人受不了的。大家最近有没有感冒之类的？<br>
+天气忽热忽冷，真让人吃不消。大家最近没有感冒吧？<br>
 
-虽然天气这样，植物们还是精神十足地开着花。<br>
+尽管气候如此多变，植物们依然生机勃勃地绽放着花朵。<br>
 
-梅花、油菜花、樱花、郁金香和杜鹃花的季节都过去了，<br>
+梅花、油菜花、樱花、郁金香和杜鹃花的花期相继过去，<br>
 
-现在东京都内正是玫瑰的季节。<br>
+如今东京都内正值玫瑰盛开的季节。<br>
 
-就连胡萝卜塔附近邻居家的门前，也开着玫瑰呢。
+就连胡萝卜塔附近邻居家的屋檐前，也开着玫瑰呢。
 
-有没有觉得今年每种花都开得格外有力，而且花期也似乎特别长？<br>
+大家有没有觉得，今年无论哪种花都开得格外有生命力，花期也特别长呢？<br>
 
-这是我的个人感受，不过樱花与其说开得短暂易逝，不如说开得很有力量。<br>
+就我个人的感受来说，今年的樱花与其说娇弱易逝，不如说开得格外有力量。<br>
 
-一边被温暖催促着，一边又被寒冷挽留着，<br>
+或许正是在暖意的催促与寒潮的挽留之间，<br>
 
-它们大概就是这样开出了坚强的花朵吧。
+才磨砺出如此坚韧的花朵吧。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/183/densen_4-accb51b7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/183/densen_4-accb51b7.jpg" alt="シロツメクサ" loading="lazy"></a></figure>
 
-杜鹃花也开得十分鲜艳，花形也很饱满。<br>
+杜鹃花也开得色彩明艳，花姿挺拔饱满。<br>
 
-虽然埋在叶子间，却还在顽强地坚持开放。<br>
+即便埋在枝叶间，依然顽强地绽放着。<br>
 
-早开的品种似乎已经接近花期末尾了，不过晚开的杜鹃花，<br>
+早开的品种看来已近尾声，不过晚开的杜鹃花，<br>
 
-今天和明天大概正是观赏时节吧。
+大概今明两天正值最佳观赏期吧。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/183/densen_1-19ef93ac.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/183/densen_1-19ef93ac.jpg" alt="つつじ" loading="lazy"></a></figure>
 
-然后是玫瑰。<br>
+接着便是玫瑰。<br>
 
-各处的庭院里都开出了漂亮的花。在东京圈居住的朋友，<br>
+各处庭院里都开出了娇艳的花朵。居住在东京圈的朋友，<br>
 
-如果还没有去看过，不妨到玫瑰名胜去走走，怎么样？
+如果还没去欣赏过，不妨到赏玫瑰的名胜走走看如何？
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/183/densen_2-417fe564.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/183/densen_2-417fe564.jpg" alt="薔薇" loading="lazy"></a></figure>
 
-现在正是绣球花的花蕾逐渐变大的时候。<br>
+眼下绣球花的花苞也渐渐饱满起来了。<br>
 
-有些地方也已经开始开花了。接下来应该就要进入梅雨季了。<br>
+有些地方已经悄然初绽。接下来大概就要步入梅雨季了吧。<br>
 
-雨一直下的话，从办公室的窗户连富士山的轮廓都看不见，多少有些郁闷。<br>
+若是阴雨连绵，从办公室的窗户连富士山的身影都看不到，多少令人有些郁闷。<br>
 
-至少我想一边看看路旁的绣球花，一边熬过这段时间。
+至少我想一边欣赏路旁的绣球花，一边熬过这段梅雨时节。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/183/densen_3-5c21e148.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/183/densen_3-5c21e148.jpg" alt="紫陽花" loading="lazy"></a></figure>
 
-那么，下回再见啦。
+那么，下回再见。
 
 <br>
 </div>

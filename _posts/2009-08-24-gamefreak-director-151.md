@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 151
-gf_entry_title: 【赛事日记】2009年世界锦标赛现场
+gf_entry_title: 【赛事日记】2009年宝可梦世界锦标赛现场
 gf_archive: 2009-08
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一记录在美国圣迭戈参加世界锦标赛的几天：激烈对战、签名会与闭幕式上的冠军颁奖。
-gf_translation_title: 【赛事日记】2009年世界锦标赛现场
-gf_translation_summary: 增田顺一记录在美国圣迭戈参加世界锦标赛的几天：激烈对战、签名会与闭幕式上的冠军颁奖。
+summary: 增田顺一记录在美国圣迭戈参加2009年宝可梦世界锦标赛的见闻：紧张激烈的电子游戏与卡牌对战、逾130人排队的签名会、接受《宝可梦☆星期天》采访以及在闭幕式上为世界冠军颁奖，并附上多张现场照片。
+gf_translation_title: 【赛事日记】2009年宝可梦世界锦标赛现场
+gf_translation_summary: 增田顺一记录在美国圣迭戈参加2009年宝可梦世界锦标赛的见闻：紧张激烈的电子游戏与卡牌对战、逾130人排队的签名会、接受《宝可梦☆星期天》采访以及在闭幕式上为世界冠军颁奖，并附上多张现场照片。
 search: true
 source:
   title: 増田部長のめざめるパワー 第151回
@@ -29,60 +29,63 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-151
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
   people:
-    - "增田顺一"
+  - 增田顺一
+  - 川内丸
+  works:
+  - 宝可梦☆星期天
   organizations:
-    - "Game Freak"
+  - Game Freak
   events:
-    - "2009年宝可梦世界锦标赛"
-
+  - 宝可梦世界锦标赛2009
 ---
 
 <aside class="gf-director-translation-note"><strong>中文译稿已完成校对</strong><span>译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。</span></aside>
 
 ## 中文译文
 
-8月12日至17日，我一直在美国圣迭戈！
+8月12日至17日，我去了美国圣迭戈！
 
-圣迭戈距离洛杉矶机场，往南开车大约要两个小时。
+圣迭戈位于洛杉矶机场以南，开车大约两个小时。
 
-现在这个时节，日本天气湿度很高，也非常炎热，
+现在这个时节，日本湿度很高，非常炎热，
 
-但这里完全没有那种感觉，空气很干燥，也不怎么出汗，
+但这里完全没有那种感觉，空气干燥，也不怎么出汗，
 
-是个让人过得非常舒服的地方！
+是个非常舒适宜人的地方！
 
-在那里举行的活动就是——
+在那里举办的正是……
 
 2009年宝可梦世界锦标赛！！
 
-无论是视频游戏还是卡牌游戏，现场都热闹非凡，让人兴奋不已！
+无论是电子游戏还是卡牌游戏，现场都热闹非凡，让人兴奋不已！
 
-会场上展开了一场场激烈对战，现场热气腾腾。
+会场里展开了一场场激烈的对战，热气腾腾。
 
-空调冷气开得十足！冷死了（笑）
+空调冷气开得超足！冷死啦（笑）
 
-签名会有超过130位大家排队等候，真是感激又感动！
+签名会有超过130位朋友前来排队等候，真是感激不尽、深受感动！
 
-谢谢大家！
+非常感谢大家！
 
 我还接受了《宝可梦☆星期天》的采访。
 
-播出时间是8月30日（星期日）！敬请期待！
+播出时间是8月30日（周日）！敬请期待！
 
-闭幕式上，我在台上为视频游戏世界冠军颁奖！
+闭幕式上，我还在台上为电子游戏世界冠军颁了奖！
 
 哎呀，那可是世界第一啊，真的太厉害了！
 
-今年也是一场非常棒的比赛！
+今年也是一届非常精彩的大赛！
 
-下回再见噜！
-附赠内容
+Ciao！
+
+附赠花絮
 
 [http://www.pokemon.co.jp/special/wcs0809/](https://web.archive.org/web/20080918092534/http://www.pokemon.co.jp/special/wcs0809/)
 
@@ -92,11 +95,11 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/151/multi/151a.jpg" alt="" loading="lazy">
 
-后面能看到的那家酒店，就是举办世界锦标赛的圣迭戈湾希尔顿酒店。
+远处能看到的那座酒店，就是举办世界锦标赛（WCS）的圣迭戈湾希尔顿酒店。
 
 <img src="/assets/images/gamefreak-director/archive/151/multi/151b.jpg" alt="" loading="lazy">
 
-从增田的房间望出去的景色。光是看着船只和货物装卸，时间就会在不知不觉中愉快地流逝（笑）
+从我房间望出去的景色。光是看着船只往来和货物装卸，就觉得很有意思，时间不知不觉就过去了（笑）。
 
 <img src="/assets/images/gamefreak-director/archive/151/multi/151c.jpg" alt="" loading="lazy">
 
@@ -108,7 +111,7 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/151/multi/151e.jpg" alt="" loading="lazy">
 
-今年的视频游戏和卡牌游戏在同一个会场举行。大家都在认真地对战。
+今年的电子游戏赛事和卡牌游戏在同一个会场举行。大家都在全神贯注地对战。
 
 <img src="/assets/images/gamefreak-director/archive/151/multi/151f.jpg" alt="" loading="lazy">
 
@@ -116,15 +119,15 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/151/multi/151h.jpg" alt="" loading="lazy">
 
-川内丸和增田，签名＆握手！
+川内丸和我一起为大家签名并握手！
 
 <img src="/assets/images/gamefreak-director/archive/151/multi/151g.jpg" alt="" loading="lazy">
 
-帽子上也签名了哦！
+我还在帽子上签了名哦！
 
 <img src="/assets/images/gamefreak-director/archive/151/multi/151i.jpg" alt="" loading="lazy">
 
-外面……真的，阳光特别强烈……
+外面……阳光真的太强烈了……
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

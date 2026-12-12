@@ -51,8 +51,8 @@ entities:
   - Pokémon GO
   - 宝可梦 动画系列
   organizations:
-  - 株式会社ポケモン
-  - 株式会社ゲームフリーク
+  - 宝可梦公司
+  - Game Freak
 mentions:
   people:
   - 田尻智

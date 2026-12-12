@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 234
-gf_entry_title: 【开发日记】2013年宝可梦全球同步发布
+gf_entry_title: 【开发日记】海外首次抢先公开传说的宝可梦名称
 gf_archive: 2013-01
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 《宝可梦 X·Y》全球同步发售，海外玩家首次早于日本获知传说宝可梦哲尔尼亚斯与伊裴尔塔尔的名字。
-gf_translation_title: 【开发日记】2013年宝可梦全球同步发布
-gf_translation_summary: 《宝可梦 X·Y》全球同步发售，海外玩家首次早于日本获知传说宝可梦哲尔尼亚斯与伊裴尔塔尔的名字。
+summary: 增田顺一谈及《宝可梦 X·Y》实现全球同步发售带来的历史性时刻：2013年1月9日，海外官网首次早于日本公布了传说的宝可梦“哲尔尼亚斯”与“伊裴尔塔尔”的全球统一名称。
+gf_translation_title: 【开发日记】海外首次抢先公开传说的宝可梦名称
+gf_translation_summary: 增田顺一谈及《宝可梦 X·Y》实现全球同步发售带来的历史性时刻：2013年1月9日，海外官网首次早于日本公布了传说的宝可梦“哲尔尼亚斯”与“伊裴尔塔尔”的全球统一名称。
 search: true
 source:
   title: 増田部長のめざめるパワー 第234回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2013/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-234
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -50,41 +50,42 @@ entities:
 
 世界首次。
 
-自从１９９６年《宝可梦 红·绿》发售以来，
+自1996年《宝可梦 红·绿》发售以来，
 
-宝可梦的信息发布，一直都是从日本开始的。
+宝可梦的信息发布，一直都是由日本率先开始的。
 
-因为游戏会先在日本发售。
+那是因为游戏总是在日本率先发售。
 
-但是，《宝可梦 Ｘ・Ｙ》将会在全世界同步发售。
+然而，《宝可梦 X·Y》将在全世界同步发售。
 
-２０１３年１月９日，
+2013年1月9日，
 
 在宝可梦海外官方网站 Pokémon.com 上，
 
-公布了传说宝可梦的全球统一名称。
+公布了传说的宝可梦的全球统一名称。
 
-「ＸＥＲＮＥＡＳ」　「ＹＶＥＬＴＡＬ」
+“XERNEAS” “YVELTAL”
 
-※日语读法为「哲尔尼亚斯」　「伊裴尔塔尔」
+※日语读音为“Zeruneasu”“Iberutaru”（中文名：哲尔尼亚斯、伊裴尔塔尔）
 
-你可能会想，为什么日本官方网站上没有相关信息呢？
+或许大家会想：“为什么日本官方网站上没有公布这个消息呢？”
 
-其实，在宝可梦的历史中，
+其实，在宝可梦的历史上，
 
-这是海外玩家第一次比日本玩家更早获得信息。
+这一天是海外玩家首次比日本更早获得新消息的日子。
 
-这是只有全球同步发售才能做到的事，也是已经实现的事。
+这是正因为同步发售才能做到的事，也是如今真正实现的事。
 
-从某种意义上说，这是一件大事；对海外玩家来说，也成了值得纪念的一天。
+从某种意义上说，这是一件大事；对海外玩家而言，这一天也成了值得纪念的日子。
 
-那天看到「ＸＥＲＮＥＡＳ」　「ＹＶＥＬＴＡＬ」名字的各位，
+那天率先看到“XERNEAS”与“YVELTAL”这两个名字的各位，
 
 恭喜你们！
 
 全世界第一个知道宝可梦名字的人，就是你。
 
-下回再见咯！
+Ciao！
+
 [http://www.pokemon.co.jp/ex/xy/legend/](http://www.pokemon.co.jp/ex/xy/legend/)
 
 [http://www.pokemon.com/pokemonxy/en-us](http://www.pokemon.com/pokemonxy/en-us)

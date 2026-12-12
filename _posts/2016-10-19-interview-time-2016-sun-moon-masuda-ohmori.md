@@ -51,7 +51,7 @@ entities:
   - 宝可梦 红·绿
   - 宝可梦 钻石·珍珠
   organizations:
-  - GAME FREAK
+  - Game Freak
   - TIME
 workflow:
   translation: human-checked

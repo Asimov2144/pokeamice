@@ -38,7 +38,7 @@ entities:
   - 宝可梦 钻石·珍珠
   - 宝可梦 红·绿
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: crosstalk-programmer
   version: '2019-12-11'

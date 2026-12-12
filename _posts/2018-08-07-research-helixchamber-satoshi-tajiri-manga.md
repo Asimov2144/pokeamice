@@ -667,7 +667,7 @@ entities:
   - 宝可梦 红·绿
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 original_lang: en
 workflow:
   proofreading: manual-verified

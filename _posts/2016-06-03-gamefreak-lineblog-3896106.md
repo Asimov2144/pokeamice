@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016札幌宝可梦中心
+title: 【活动】2016抵达札幌宝可梦中心
 date: '2016-06-03'
 permalink: /gamefreak-director/lineblog-3896106/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3896106
-gf_entry_title: 【活动】2016札幌宝可梦中心
+gf_entry_title: 【活动】2016抵达札幌宝可梦中心
 gf_original_title: 札幌
 gf_archive: 2016-06
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【活动】2016札幌宝可梦中心
+gf_translation_title: 【活动】2016抵达札幌宝可梦中心
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一来到札幌宝可梦中心，惊叹当地只有11度，还为次日签名会向北海道的大家发出邀请。
-description: 增田顺一来到札幌宝可梦中心，惊叹当地只有11度，还为次日签名会向北海道的大家发出邀请。
+translation_status: proofread
+summary: 增田顺一抵达宝可梦中心札幌，直呼当地气温仅11度格外寒冷，分享札幌街景与路面电车，并热情邀请北海道的大家参加次日的签名会。
+description: 增田顺一抵达宝可梦中心札幌，直呼当地气温仅11度格外寒冷，分享札幌街景与路面电车，并热情邀请北海道的大家参加次日的签名会。
 search: true
 source:
   title: 増田順一 公式ブログ · 札幌
@@ -38,11 +38,12 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心札幌
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">来啦！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心札幌店！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心札幌！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896106/001-d46317399a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896106/001-d46317399a.webp" alt="" loading="lazy" width="620" height="394"></a></figure>
 
@@ -63,7 +64,7 @@ entities:
 <br>
 
 
-あ那个……
+我说啊……
 
 <br>
 
@@ -74,8 +75,8 @@ entities:
 
 京都 30度
 东京 25度
-可是
-札幌 11度！
+结果
+札幌才11度！
 
 <br>
 
@@ -88,7 +89,7 @@ entities:
 <br>
 
 
-あ那个……
+我说啊……
 
 <br>
 
@@ -106,8 +107,8 @@ entities:
 
 
 
-套上连帽衫还是冷！
-拿可达鸭来糊弄一下（笑）
+穿上连帽衫还是冷！
+拿可达鸭来蒙混一下（笑）
 
 <br>
 
@@ -125,7 +126,7 @@ entities:
 
 
 
-宝可梦中心前的南梦宫区域里出现了皮卡丘！
+宝可梦中心门前的南梦宫区域里居然有皮卡丘！
 
 <br>
 
@@ -143,14 +144,14 @@ entities:
 
 
 札幌市中心
-有电车在路面上行驶！
+还有路面电车在行驶！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896106/007-97cd9f8ffe.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896106/007-97cd9f8ffe.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 <br>
 
 
-地址也很容易找！</div>
+地址也很好认！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3896106/008-f2d9ec1146.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3896106/008-f2d9ec1146.webp" alt="" loading="lazy" width="356" height="330"></a></figure>
 
 南3西4！
@@ -176,7 +177,7 @@ entities:
 <br>
 
 
-北海道的大家
+北海道的各位
 明天的
 <a class="gf-lineblog-source-link" href="http://voice.pokemon.co.jp/stv/2016/05/post-1308.html" target="_blank" rel="noopener">增田签名会</a>
 
@@ -190,7 +191,7 @@ entities:
 <br>
 
 
-大家一起开心地
+大家一起开开心心地
 热闹起来吧！！
 
 <br>
@@ -204,7 +205,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br>
 

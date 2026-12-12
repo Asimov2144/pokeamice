@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年过敏检查
 translation_available: true
-translation_status: openai-machine-translated
-summary: 详细检查后发现，虾蟹、鸡肉和肉类都没问题，却意外查出海螺与蛋存在延迟型过敏。
-description: 详细检查后发现，虾蟹、鸡肉和肉类都没问题，却意外查出海螺与蛋存在延迟型过敏。
+translation_status: proofread
+summary: 增田顺一请医生做了详细的延迟型食物过敏检查，发现喜爱的虾蟹、鸡肉、肉类以及大豆、小麦均无异常，却意外查出对海螺等螺类与鸡蛋存在延迟型过敏。
+description: 增田顺一请医生做了详细的延迟型食物过敏检查，发现喜爱的虾蟹、鸡肉、肉类以及大豆、小麦均无异常，却意外查出对海螺等螺类与鸡蛋存在延迟型过敏。
 search: true
 source:
   title: 増田順一 公式ブログ · アレルギー
@@ -41,22 +41,22 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">遇到医生后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">做了详细检查！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">结识了一位医生，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是请他做了次详细检查！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最喜欢的东西</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">要是不能吃了就不好了啊</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我一直担心着这个</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“要是最喜欢的食物</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以后不能吃了可真难受呀”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我一直对此提心吊胆的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">延迟型过敏</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4422192/001-73aa36ef3b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4422192/001-73aa36ef3b.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-各种喜欢的食物有很多，可是……
+我喜欢的美食有各种各样的，可是……
 
 <br>
 
@@ -70,7 +70,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4422192/002-a985af07f9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4422192/002-a985af07f9.webp" alt="" loading="lazy" width="624" height="761"></a></figure>
 
-虽然有……
+虽然有这么多……
 
 <br>
 
@@ -87,10 +87,10 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虾・螃蟹</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虾和螃蟹</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">没有延迟型过敏！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4422192/003-9533504348.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4422192/003-9533504348.webp" alt="" loading="lazy" width="633" height="848"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">太好了——！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">太好啦！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -107,7 +107,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">哦——！太好了——！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">噢！太好啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -138,7 +138,7 @@ entities:
 
 
 
-大豆和小麦也没问题！
+大豆和小麦也都没问题！
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -150,25 +150,25 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">万万没想到……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">糟糕——！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">晴天霹雳！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4422192/007-b5cb151878.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4422192/007-b5cb151878.webp" alt="" loading="lazy" width="848" height="633"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">海螺等螺类</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">竟然是延迟型过敏……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟然有延迟型过敏……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4422192/008-a34cd6a740.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4422192/008-a34cd6a740.webp" alt="" loading="lazy" width="576" height="768"></a></figure>
 
 
-蛋！
+鸡蛋！
 
 <br>
 
@@ -182,7 +182,7 @@ entities:
 
 
 
-蛋也是延迟型过敏！
+鸡蛋竟然也有延迟型过敏！
 
 <br>
 
@@ -219,9 +219,9 @@ entities:
 
 
 延迟型过敏
-真是不得了！
-不过，能知道这一点，
-也许不用彻底忌口就已经很好了！
+真是不可小觑！
+不过，哪怕不用完全忌口，
+能事先知道这件事或许也挺好的！
 
 <br>
 
@@ -230,7 +230,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4422192/009-5103136bd3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4422192/009-5103136bd3.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-我在法国吃的海鲜拼盘＆德国料理的猪肉！
+在法国吃的海鲜拼盘和德国料理的猪肉！
 
 <br>
 
@@ -240,7 +240,7 @@ entities:
 
 
 
-下回再见！</div>
+Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <br>
 

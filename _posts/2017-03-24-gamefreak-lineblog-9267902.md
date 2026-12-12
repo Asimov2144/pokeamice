@@ -33,9 +33,9 @@ gf_source_tags:
 - ポケモン
 gf_translation_title: 【日记】2017年西雅图海鲜晚餐
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在西雅图连续两晚品尝螃蟹、珍宝蟹和各种海鲜，美味到连刚煮好的螃蟹照片都忘了拍。
-description: 在西雅图连续两晚品尝螃蟹、珍宝蟹和各种海鲜，美味到连刚煮好的螃蟹照片都忘了拍。
+translation_status: proofread
+summary: 增田顺一分享在西雅图出差期间连续两晚大快朵颐活蟹、珍宝蟹、迷你扇贝与生蚝的海鲜晚餐，笑称美味到连刚煮好的珍宝蟹都忘了拍照。
+description: 增田顺一分享在西雅图出差期间连续两晚大快朵颐活蟹、珍宝蟹、迷你扇贝与生蚝的海鲜晚餐，笑称美味到连刚煮好的珍宝蟹都忘了拍照。
 search: true
 source:
   title: 増田順一 公式ブログ · シアトルなディナーって？
@@ -50,31 +50,31 @@ entities:
   - LINE BLOG
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">最近大家都知道了（笑）增田特别喜欢螃蟹、虾和贝类（笑）<br>
+<div class="gf-lineblog-line gf-lineblog-line--center">最近大家都知道了（笑），增田特别爱吃螃蟹、虾和贝类（笑）<br>
 <br>
-抵达西雅图后，会议结束的晚餐是在中餐馆吃螃蟹！<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9267902/001-06b94ca3c8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9267902/001-06b94ca3c8.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9774.PNG" loading="lazy" width="1183" height="1600"></a></figure><br>
+抵达西雅图后，开完会的晚餐是在中餐馆吃螃蟹！<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9267902/001-06b94ca3c8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9267902/001-06b94ca3c8.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9774.PNG" loading="lazy" width="1183" height="1600"></a></figure><br>
 活螃蟹在西雅图可是很少见的！<br>
-而且砂肝汤和蟹黄炒饭也都特别好吃！<br>
+而且鸡胗汤和蟹黄炒饭每一道都特别好吃！<br>
 西雅图果然棒极了！<br>
 <br>
 <br>
-然后第二天会议结束后的晚餐，是在太空针塔附近的海鲜餐馆<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9267902/002-795abe280c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9267902/002-795abe280c.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9775.PNG" loading="lazy" width="1183" height="1600"></a></figure><br>
-活的珍宝蟹！迷你扇贝和生蚝！<br>
+然后第二天开完会的晚餐，是在太空针塔附近的海鲜餐厅<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9267902/002-795abe280c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9267902/002-795abe280c.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9775.PNG" loading="lazy" width="1183" height="1600"></a></figure><br>
+鲜活的珍宝蟹！还有迷你扇贝和生蚝！<br>
 <br>
 <br>
 咦？<br>
-刚煮好的珍宝蟹照片不见了！！！<br>
+居然没有刚煮好的珍宝蟹的照片！！！<br>
 <br>
-明明吃了好多，还续了盘……<br>
-看来是因为太兴奋，忘记拍了（笑）<br>
+明明吃了好多，还又加了一份……<br>
+看来是太兴奋忘记拍了（笑）<br>
 <br>
 <br>
-喜欢螃蟹的各位！推荐去西雅图！<br>
-好吃到会忘记拍照哦（笑）<br>
+喜欢吃螃蟹的各位！强烈推荐西雅图！<br>
+好吃到连拍照都会忘记哦（笑）<br>
 <br>
 西雅图太棒了！！！<br>
 <br>
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

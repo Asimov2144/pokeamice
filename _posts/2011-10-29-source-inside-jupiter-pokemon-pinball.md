@@ -22,9 +22,13 @@ source_checked: '2026-11-09'
 review_scope: 原站单页问答可读；核对书目与阅读导引，未收录全文翻译或图片。
 summary: '来源记录与阅读导引。Jupiter 的中山社长回顾 Game Boy 振动卡带实验，以及《宝可梦弹珠台》从硬件构想到游戏题材的选择。'
 entities:
-  people: [中山誠]
-  works: [宝可梦弹珠台]
-  organizations: [Jupiter, インサイド]
+  people:
+  - 中山誠
+  works:
+  - 宝可梦弹珠台
+  organizations:
+  - Jupiter
+  - Inside
 ---
 
 <aside class="notice--info source-record-note" role="note"><p><strong>来源记录，不是全文翻译。</strong>本站收录书目信息与简短阅读导引；完整问答请在原站阅读，未转载原文全文或图片。</p></aside>

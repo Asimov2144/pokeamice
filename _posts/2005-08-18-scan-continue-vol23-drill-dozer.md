@@ -56,12 +56,12 @@ pending_review_regions: 1
 scan_set: continue-vol23
 entities:
   people:
-    - 杉森建
-    - 吉田宏信
+  - 杉森建
+  - 吉田宏信
   works:
-    - 螺旋破碎机
+  - 螺旋破坏者
   organizations:
-    - Game Freak
+  - Game Freak
 scan_reading_order: "listed"
 scan_page_order: [0, 1]
 translation_segments:

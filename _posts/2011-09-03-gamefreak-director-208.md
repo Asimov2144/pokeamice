@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 208
-gf_entry_title: 【活动预告】MTM亮相宝可梦现场
+gf_entry_title: 【活动预告】MTM亮相六本木新城宝可梦活动
 gf_archive: 2011-09
 gf_categories:
 - お知らせ
 - ポケモン
-summary: MTM将于六本木新城登台演出，现场还有超帅气的歌曲改编；无法到场的朋友也能通过 USTREAM 收看。
-gf_translation_title: 【活动预告】MTM亮相宝可梦现场
-gf_translation_summary: MTM将于六本木新城登台演出，现场还有超帅气的歌曲改编；无法到场的朋友也能通过 USTREAM 收看。
+summary: 增田顺一预告MTM将于9月4日在六本木新城《宝可梦 Smash！》活动现场登台演出多首改编乐曲，并同步通过USTREAM直播，同时提醒关注当天节目播出的WCS圣迭戈站报道。
+gf_translation_title: 【活动预告】MTM亮相六本木新城宝可梦活动
+gf_translation_summary: 增田顺一预告MTM将于9月4日在六本木新城《宝可梦 Smash！》活动现场登台演出多首改编乐曲，并同步通过USTREAM直播，同时提醒关注当天节目播出的WCS圣迭戈站报道。
 search: true
 source:
   title: 増田部長のめざめるパワー 第208回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-208
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -50,7 +50,7 @@ entities:
 
 ## 中文译文
 
-MTM确定将在 USTREAM 播出！！
+MTM 确定将在 USTREAM 直播！！
 
 9月3日、4日将在六本木新城竞技场举办
 
@@ -58,29 +58,29 @@ MTM确定将在 USTREAM 播出！！
 
 《你能说出宝可梦吗？BW》in 六本木新城！”
 
-MTM将于4日（周日）16点在会场登场。
+MTM 将于4日（周日）16点起在活动会场登场。
 
-究竟会演奏什么歌曲呢！？
+究竟会演奏哪些曲目呢！？
 
-顺带一提，可不只有一首歌！！
+顺带一提，可不止一首歌哦！！
 
-还有那首大家都知道的歌曲……也被改编得超级帅气！！
+那首大家都耳熟能详的曲子……也被改编得超级帅气！！
 
-住在附近的朋友，欢迎一定要来现场观看！
+住在附近的朋友，欢迎一定要来现场亲身欣赏！
 
-离得比较远的朋友，就请通过 USTREAM 收看吧！！
+离得较远的朋友，就请务必通过 USTREAM 收看吧！！
 
 顺带一提……
 
-听说4日的《宝可梦 Smash！》将会播出WCS圣迭戈的现场情况！
+听说4日播出的《宝可梦 Smash！》还会介绍WCS圣迭戈站的现场盛况！
 
-那边也请记得关注！关注！
+那边也别忘了关注！关注！
 
 [http://ustre.am/CGp6](http://ustre.am/CGp6)
 
 [http://www.pokemon.co.jp/info/2011/08/110826_e01.html?a001=news](https://web.archive.org/web/20110928075324/http://www.pokemon.co.jp/info/2011/08/110826_e01.html?a001=news)
 
-下回再见啦！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016京都与艺妓相遇
 translation_available: true
-translation_status: openai-machine-translated
-summary: 在京都与两位艺妓和舞妓相遇，她们不仅熟悉宝可梦红绿，还特别留意了舞妓皮卡丘的妆容设计。
-description: 在京都与两位艺妓和舞妓相遇，她们不仅熟悉宝可梦红绿，还特别留意了舞妓皮卡丘的妆容设计。
+translation_status: proofread
+summary: 增田顺一在京都与两位艺妓及一位舞妓相遇，得知她们熟悉《宝可梦 红·绿》并唱过《你能说出宝可梦吗？》，还对宝可梦中心京都限定的舞妓皮卡丘眼周红妆赞不绝口。
+description: 增田顺一在京都与两位艺妓及一位舞妓相遇，得知她们熟悉《宝可梦 红·绿》并唱过《你能说出宝可梦吗？》，还对宝可梦中心京都限定的舞妓皮卡丘眼周红妆赞不绝口。
 search: true
 source:
   title: 増田順一 公式ブログ · 非日常
@@ -35,11 +35,15 @@ source:
 entities:
   people:
   - 增田顺一
+  - Imakuni?
+  - 齐藤光辉
   works:
   - 宝可梦 红·绿
+  - 你能说出宝可梦吗？
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心京都
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
@@ -61,15 +65,15 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">光彩夺目，熠熠生辉！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">据说她们正好是宝可梦红·绿的那一代</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">知道红·绿里的宝可梦名字</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《能说出宝可梦吗？》</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">据说也唱过这首歌！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">据说她们正好是《宝可梦 红·绿》那一代人</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不仅知道《红·绿》里的宝可梦名字</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《你能说出宝可梦吗？》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">听说也唱过呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Imakuni？老师</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Imakuni？先生</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">谢谢你！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">成功啦！（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">干得漂亮！（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3819168/002-655b4b3f9f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3819168/002-655b4b3f9f.webp" alt="" loading="lazy" width="886" height="661"></a></figure>
 
@@ -79,14 +83,14 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">后来见到的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">舞妓小姐</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">也知道宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">据说在开业时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还来过宝可梦中心京都！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">听说开业的时候</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还专程来过宝可梦中心京都！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3819168/003-a52cc89b4c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3819168/003-a52cc89b4c.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真是感激！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是感激不尽！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -95,21 +99,21 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">看到宝可梦中心京都限定的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">舞妓皮卡丘</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">眼睛周围的红色妆容</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还夸道“真是厉害啊”</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">眼角的红色妆容后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">特意称赞说</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“真是太讲究了呀”！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3819168/004-42b3811b4d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3819168/004-42b3811b4d.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不愧是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://mobile.twitter.com/Kouglof0513/" target="_blank" rel="noopener">斋藤 Kōki</a>老师！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直都在做很棒的工作！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢你！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://mobile.twitter.com/Kouglof0513/" target="_blank" rel="noopener">齐藤Kouki</a>老师！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是非常出色的作品！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常感谢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -51,7 +51,7 @@ entities:
   - 结晶塔的帝王
   - 数码宝贝
   - 猫（Cats）
-  - 宝可梦音乐剧（Pokemon Live!）
+  - 宝可梦舞台剧（Pokemon Live!）
   - 魔法公主明琪桃子
   organizations:
   - WEB Anime Style

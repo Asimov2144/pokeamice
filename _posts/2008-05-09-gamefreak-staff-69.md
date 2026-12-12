@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2008年各自的黄金周
 gf_original_title: それぞれのゴールデンウィーク
 gf_translation_title: 【工作日志】2008年各自的黄金周
 translation_available: true
-summary: 记录员工们各自度过黄金周的方式，从合气道、旅行到音乐节，展现游戏公司轻松而鲜活的假日现场。
-translation_status: openai-machine-translated
+summary: 蟹子收集了德科、榎木、艺能、迪亚、拉彭、乔尼、斯蒂克、小星等同事的黄金周见闻，从合气道、手工、旅行到户外音乐节，展现员工们各具特色的假日生活。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · それぞれのゴールデンウィーク
@@ -46,7 +46,14 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
-    - "佐久间明"
+    - "佐久间晃"
+    - "蟹子"
+    - "德科"
+    - "榎木"
+    - "拉彭"
+    - "乔尼"
+    - "斯蒂克"
+    - "小星"
   works:
     - "桃太郎电铁"
   organizations:
@@ -59,13 +66,13 @@ entities:
 <div data-gf-language-panel="zh-CN">
 我是负责网站的カニ子（蟹子）。上周是黄金周！<br>
 
-我问了问 GAME FREAK 的大家：“都去哪儿了？做什么了？”
+我向 GAME FREAK 的大家打听了一下：“都去哪儿玩了？干了些什么？”
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/136/writer04-c591faa1.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/136/writer04-c591faa1.gif" alt="デコ" loading="lazy"></a></figure><br>
 
-白天一直都去了合气道道场。<br>
+白天一直泡在合气道道场里。<br>
 
-晚上和外甥女、侄子一起玩。<br>
+晚上陪外甥女、外甥玩。<br>
 
 这就是我的黄金周。（デコ（德科））
 
@@ -75,27 +82,27 @@ entities:
 
 房间里到处都是常春藤，变得像 GAME FREAK 的[盖亚（会议室）](https://web.archive.org/web/20080504100733/http://www.gamefreak.co.jp/recruit/rec_mtg.html)一样，让我觉得特别幸福。<br>
 
-另外，我还买了一个叫作迷你电磨的工具，做了些玻璃工艺品。（エノキ（榎木））
+另外，还买了个叫“迷你电磨”的工具，做了些玻璃杯雕刻手工。（エノキ（榎木））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/84/writer13-af63cbbc.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/84/writer13-af63cbbc.jpg" alt="げいのう" loading="lazy"></a></figure><br>
 
-3号在犬吠站有一个和《桃太郎电铁》有关的活动，<br>
+3号犬吠站有一场《桃太郎电铁》相关的活动，<br>
 
-我去向久未见面的佐久间明先生（以前承蒙他照顾过）打了个招呼，<br>
+为了向久未见面的佐久间晃先生（以前承蒙他多方关照）打声招呼，<br>
 
-顺便露了个面。（艺能）
+我顺道过去露了个面。（艺能）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/84/writer14-557f3455.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/84/writer14-557f3455.jpg" alt="ディア" loading="lazy"></a></figure><br>
 
 我和家人一起去观光了。<br>
 
-参观了以眠猫、“非礼勿视、非礼勿言、非礼勿听”的三猿，<br>
+把以眠猫、“非礼勿视、非礼勿言、非礼勿听”的三猿，<br>
 
-以及会鸣叫的龙等景观闻名的栃木县日光东照宫，绕着走了一圈。<br>
+以及鸣龙等闻名的栃木县日光东照宫逛了一整圈。<br>
 
-因为下了雨，天气有点冷，<br>
+因为下起雨来有点冷，<br>
 
-回去时吃了加入当地名产汤波的汤波荞麦面，暖了暖身子。（迪亚）
+回程时吃了放着当地名产腐皮（汤波）的荞麦面，暖了暖身子。（迪亚）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/165/writer06-652d88b0.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/165/writer06-652d88b0.jpg" alt="ラッペン" loading="lazy"></a></figure><br>
 
@@ -105,41 +112,45 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer09-57ddcfb7.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer09-57ddcfb7.gif" alt="ジョニー" loading="lazy"></a></figure><br>
 
-黄金周的ジョニー（乔尼）原本计划和一直去的工作室里的伙伴们一起大扫除，再去钓鱼烧烤，<br>
+这个黄金周，ジョニー（乔尼）<br>
 
-结果实际上只进行了中扫除，钓鱼也因为下雨取消了，最后成了单纯的聚会喝酒黄金周。（ジョニー）
+原本计划和常去的工作室伙伴一起大扫除、钓鱼兼烧烤，<br>
+
+结果实际只做了个“中扫除”，钓鱼也因下雨泡汤，最后成了纯粹的喝酒聚会黄金周。（ジョニー）
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/139/writer11-3220fb34.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/139/writer11-3220fb34.jpg" alt="スティック" loading="lazy"></a></figure><br>
 
 我去宫崎县高千穗町住了一晚。<br>
 
-白天去了以景色优美而闻名的高千穗峡，晚上则去看了夜神乐。<br>
+白天去了素以景致优美闻名的高千穗峡，晚上去观看了夜神乐。<br>
 
-我很惊讶，夜神乐原来有整整33种舞蹈，而且据说会持续一整晚！<br>
+得知夜神乐原本竟然有整整33段舞目、会跳上一整晚，真是让我大吃一惊！<br>
 
-虽然和前面的事没什么关系，但在特产店里，到处都是最近很有名的知事的脸。（スティック（斯蒂克））
+虽然有点跑题，但特产店里的商品上到处印着最近很出名的那位知事的脸。<br>
+
+（スティック（斯蒂克））
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/197/writer24-eac40750.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/197/writer24-eac40750.jpg" alt="ほっしー" loading="lazy"></a></figure><br>
 
-我想着趁年轻做点年轻人该做的事，<br>
+想着趁年轻做点年轻人该做的事，<br>
 
-于是去了仙台的“ARABAKI ROCK FEST.08”<br>
+我跑去仙台参加了名为“ARABAKI ROCK FEST.08”的<br>
 
-这个户外音乐节！这是我第一次看现场演出！<br>
+户外音乐节！这是我第一次看现场演出！<br>
 
-因为大家都在蹦蹦跳跳，我也不由得配合气氛蹦跶了一番。<br>
+因为大家都在跟着蹦跳，我也顺着气氛一块儿蹦跶起来。<br>
 
-第二天全身都肌肉酸痛了。（ほっしー（小星））
+结果第二天全身肌肉酸痛。（ほっしー（小星））
 
-大家度过假期的方式真是千差万别，看起来都很开心呢。<br>
+大家过节的方式真是五花八门，听起来都好开心呢。<br>
 
-カニ子则是把朋友叫到家里一起玩游戏，<br>
+至于カニ子，则是把朋友叫到家里一起打游戏，<br>
 
-还去了奥特莱斯商场，没看衣服，反倒一直看路过的狗。
+还去了奥特莱斯商场，衣服没怎么看，光顾着看路过的小狗了。
 
-度过了充实的假期之后，感觉整个人焕然一新，应该能好好工作了！<br>
+度过了充实的假期，整个人都焕然一新，感觉又能好好投入工作啦！<br>
 
-……不过，早上难受的日子还会持续一阵子。
+……不过，早上起不来犯困的日子估计还得持续一阵子。
 
 <br>
 </div>

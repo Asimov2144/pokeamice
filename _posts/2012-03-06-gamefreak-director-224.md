@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 224
-gf_entry_title: 【活动记录】2012年宝可梦签名会巡回
+gf_entry_title: 【活动记录】全国7家宝可梦中心签名会巡回与宝可梦16周年
 gf_archive: 2012-03
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一回顾全国七家宝可梦中心的签名会之旅，记录与玩家相遇的感动，以及宝可梦迎来十六周年的喜悦。
-gf_translation_title: 【活动记录】2012年宝可梦签名会巡回
-gf_translation_summary: 增田顺一回顾全国七家宝可梦中心的签名会之旅，记录与玩家相遇的感动，以及宝可梦迎来十六周年的喜悦。
+summary: 增田顺一用大量照片回顾走遍大阪、名古屋、东京、横滨、福冈、东北与札幌全国7家宝可梦中心的签名会巡回之旅，同时记录《宝可梦 黑2·白2》公布及推特上共同迎接宝可梦16周年的感动瞬间。
+gf_translation_title: 【活动记录】全国7家宝可梦中心签名会巡回与宝可梦16周年
+gf_translation_summary: 增田顺一用大量照片回顾走遍大阪、名古屋、东京、横滨、福冈、东北与札幌全国7家宝可梦中心的签名会巡回之旅，同时记录《宝可梦 黑2·白2》公布及推特上共同迎接宝可梦16周年的感动瞬间。
 search: true
 source:
   title: 増田部長のめざめるパワー 第224回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/03/index.html
   source_type: official_blog
 gf_archive_id: masuda-224
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 11
 glossary_missing_targets: []
 entities:
@@ -38,10 +38,10 @@ entities:
     - "增田顺一"
   works:
     - "宝可梦 黑2·白2"
+    - "宝可梦 Smash"
   organizations:
     - "Game Freak"
-    - "任天堂"
-    - "Creatures"
+    - "宝可梦中心"
 
 ---
 
@@ -49,33 +49,33 @@ entities:
 
 ## 中文译文
 
-全国7家宝可梦中心的签名会，顺利结束啦！！！
+全国7家宝可梦中心的签名会顺利结束啦！！！
 
-前来参加的各位，真的非常感谢大家！
+由衷感谢每一位前来参加的朋友！
 
 谢谢大家！！
 
-这次签名会的情况，我整理成一篇记录啦！
+我把这次签名会的盛况整理了下来！
 
-※其中有些照片有点模糊、、、
+※虽然有些照片拍糊了……
 
-　因为有些人被拍到了，有些人没有拍到，所以我把全部照片都放上来了！
+但因为每张照片拍到的人不太一样，所以我把照片全部传上来了！
 
-首先，让我们稍微回顾一下、、、
+首先，稍微回顾一下……
 
-就像专栏第219回里写的那样、、
+正如专栏第219回里写到的那样……
 
-有人在推特上提出了希望举办签名会的建议，
+大家在推特上表达了希望举办签名会的愿望，
 
-宝可梦运营方也说了一句：“当然要办！”
+宝可梦运营方也爽快地应允：“请务必办吧！”
 
-于是，全国7家宝可梦中心的签名会巡回就这样决定了。
+于是，全国7家宝可梦中心的签名会巡回就这样敲定了。
 
-没想到还做出了这样的海报，真让人吃惊（笑）
+没想到还专门制作了这样的海报，真让人吃惊（笑）
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/1.jpg" alt="" loading="lazy">
 
-那么，我们按顺序来！！
+那么，按顺序来介绍吧！！
 
 首先，乘坐新干线N700系前往大阪。
 
@@ -87,19 +87,19 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/3.jpg" alt="" loading="lazy">
 
-这是只有大阪店举办签名会时才会开放的秘密场所。这个通道的墙上，排列着宝可梦！
+举办签名会的大阪店专属秘密场所。这条通道的墙上排满了一整排宝可梦！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/4.jpg" alt="" loading="lazy">
 
-这里就是签名的地方！！简直就像冠军殿堂的房间！！！帅气！！
+这里就是签名的场地！！简直就像登入名人堂的房间！！！好帅气！！
 
-听说今后还会用作对战大会的会场之类的地方！
+听说今后还会用作对战大会的会场之类的哦！
 
 我就在这里一边和大家逐一聊天，一边为大家签名！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/5.jpg" alt="" loading="lazy">
 
-2月5日（星期日）13点左右的宝可梦中心大阪！
+2月5日（周日）13:00左右的宝可梦中心大阪！
 
 在提问环节的场地和大家一起比耶！！大阪队！
 
@@ -107,47 +107,47 @@ entities:
 
 大阪的大家！谢谢你们！！！
 
-然后就这样继续前往名古屋。
+随后马不停蹄地前往名古屋。
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/7.jpg" alt="" loading="lazy">
 
-2月5日（星期日）16点，宝可梦中心名古屋！！
+2月5日（周日）16:00，宝可梦中心名古屋！！
 
-在签名和提问环节的场地和大家一起比耶！！名古屋队！
+在签名与提问环节的场地和大家一起比耶！！名古屋队！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/8.jpg" alt="" loading="lazy">
 
-前来参加的人多到都要挤出场地了！
+前来参加的人多得都要挤出场地外了！
 
 名古屋的大家！谢谢你们！！！
 
-然后、、、
+接着……
 
-2月18日（星期六），宝可梦中心东京！！
+2月18日（周六），宝可梦中心东京！！
 
-提问环节结束后，和大家一起比耶！提问东京队！
+提问环节结束后，和大家一起比耶！东京提问队！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/9.jpg" alt="" loading="lazy">
 
-收到泥巴鱼的抱枕，我很开心（笑）
+看到泥巴鱼抱枕真让人开心（笑）
 
 东京提问环节的大家！谢谢你们！！！
 
-抽中签名会的各位＋最左边的Game Freak成员（笑）！
+抽中签名会的各位 + 最左边的 GAME FREAK 成员（笑）！
 
 大家一起比耶！！东京签名会队！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/10.jpg" alt="" loading="lazy">
 
-抽中签名会的各位，恭喜你们！
+恭喜抽中签名会的各位！
 
 东京签名会的大家！谢谢你们！！！
 
-坐车前往横滨！
+乘车前往横滨！
 
-当天16点开始，宝可梦中心横滨！！
+当天16:00起，宝可梦中心横滨！！
 
-在联盟交谊厅里比耶！！横滨提问队！！
+在联盟交谊厅内比耶！！横滨提问队！！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/11.jpg" alt="" loading="lazy">
 
@@ -155,7 +155,7 @@ entities:
 
 接下来是签名会！！
 
-因为队伍太长，不得不排到联盟交谊厅外面的各位，真的很抱歉！！
+队伍排得太长，只能站到联盟交谊厅外面的各位，真的很抱歉！！
 
 比耶！！横滨签名会队！！
 
@@ -163,99 +163,99 @@ entities:
 
 横滨签名会的大家！谢谢你们！！！
 
-2月25日（星期六），宝可梦中心福冈！！！
+2月25日（周六），宝可梦中心福冈！！！
 
-休息室里，竟然有这么可爱的迎接我们的装饰！
+休息室里竟然有这么可爱的欢迎布置！！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/13.jpg" alt="" loading="lazy">
 
-没想到几乎是在室外！！好冷！！！
+场地竟然几乎是在室外！！好冷！！！
 
 提问环节结束后，大家一起比耶！福冈提问队！！
 
-这么冷的天气里，谢谢你们！！！
+这么冷的天还赶过来，谢谢你们！！！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/14.jpg" alt="" loading="lazy">
 
 福冈提问环节的大家！谢谢你们！！！
 
-然后是签名会的大家！！
+接着和签名会的大家一起！！
 
 比耶！！福冈签名会队！！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/15.jpg" alt="" loading="lazy">
 
-真的很冷呢、、、
+真的好冷啊……
 
 福冈签名会的大家！谢谢你们！！！
 
-稍微潜入参观了一下宝可梦中心福冈！
+悄悄潜入参观了一下宝可梦中心福冈！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/16.jpg" alt="" loading="lazy">
 
-晚上还去看了装饰起来的山笠、、、
+晚上还去看了展示着的装饰山笠……
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/17.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/18.jpg" alt="" loading="lazy">
 
-第二天早上，又去看了屋台大军（笑）
+第二天早上，还看到了路边屋台大军（笑）
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/19.jpg" alt="" loading="lazy">
 
-在2月26日（星期日）的《宝可梦SMASH》中，
+在2月26日（周日）的《宝可梦 Smash！》节目中，
 
-《宝可梦 黑2·白2》进行了宣传！
+正式公布了《宝可梦 黑2·白2》的消息！
 
-在九州的酒店里，公布了“暗黑酋雷姆”和“焰白酋雷姆”！
+我也在九州的酒店里公布了“暗黑酋雷姆”和“焰白酋雷姆”！
 
-还不小心把“莱希拉姆”写成了“雷希拉姆”之类的（大家对不起）
+还不小心把“雷希拉姆”的日文拼写错打成了“Rejiram”（大家对不起）
 
 一路返回东京。
 
-然后是2月26日（星期日）23点59分。
+接着到了2月26日（周日）23:59。
 
-因为有人在推特上提出了一个令人开心的建议，于是大家一起倒数！
+推特上有人发起了令人开心的提议，于是大家一起倒数！
 
-2月27日（星期一）0点。
+2月27日（周一）0:00。
 
-“祝贺！宝可梦16周年！”
+“祝！宝可梦16周年！”
 
-有很多人都发推特写下了这句话！
+许许多多朋友都发推写下了这句话！
 
-宝可梦就这样在这么多人的祝福中，
+就在这么多人的祝福声中，
 
-迎来了16周年。
+宝可梦迎来了16周年。
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/20.jpg" alt="" loading="lazy">
 
-大家温暖的心意，让我既感激又感动！
+大家温暖的心意让我感激不尽、深受感动！
 
 谢谢大家！
 
-3月3日（星期六），女儿节！
+3月3日（周六），女儿节！
 
-一大早在东京站看到“隼”号，情绪就高涨起来了！！
+一大早在东京站看到新干线“隼”号，情绪立刻高涨起来！！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/21.jpg" alt="" loading="lazy">
 
-抵达仙台！呃、下雪？真的下雪了！！好冷！
+抵达仙台！下、下雪了？真的下雪了！！好冷！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/22.jpg" alt="" loading="lazy">
 
 说到宝可梦中心东北，
 
-就是戴着“治愈铃声”的比克提尼！
+就是带着“治愈铃声”的比克提尼！
 
-戴着“努力缎带”的皮卡丘！
+戴着“努力奖章”的皮卡丘！
 
-戴着“气势头带”的藤藤蛇！
+系着“气势头带”的藤藤蛇！
 
-大家一起出来迎接我们！好开心！！
+大家一起来迎接我们！好开心！！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/23.jpg" alt="" loading="lazy">
 
-11点开始，在宝可梦中心东北所在大楼的一层举行提问环节！
+11:00起，在宝可梦中心东北所在大楼的一层开始了提问环节！
 
 提问环节结束后，大家一起比耶！东北提问队！！
 
@@ -263,7 +263,7 @@ entities:
 
 东北提问环节的大家！谢谢你们！！！
 
-然后，签名会在二楼举行。
+接下来，签名会在二楼举行。
 
 东北签名会队！！比——耶！！
 
@@ -271,31 +271,31 @@ entities:
 
 东北签名会的大家！谢谢你们！！！
 
-还稍微潜入参观了一下宝可梦中心东北的店铺。
+顺便悄悄潜入参观了一下宝可梦中心东北的店铺。
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/26.jpg" alt="" loading="lazy">
 
-然后从仙台机场飞往新千岁机场，再前往札幌。
+接着从仙台机场飞往新千岁机场，前往札幌。
 
-晚上抵达的札幌，到处都是雪、雪、雪！！
+晚上抵达札幌时，满眼都是雪、雪、雪！！
 
-黑色的部分不是岩石，而是积雪凝结之后形成的、、、冰块。。。。。冰制护栏！
+黑色的部分并不是岩石，而是积雪冻实后形成的……冰块……简直是冰筑的护栏！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/27.jpg" alt="" loading="lazy">
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/28.jpg" alt="" loading="lazy">
 
-第二天，3月4日（星期日），最后一场签名会的当天。
+第二天，3月4日（周日），最后一场签名会的日子。
 
-从酒店看到的景色美极了。高楼前方，是雄伟的群山！
+从酒店望出去的景色美极了。高楼远方是雄伟的群山！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/29.jpg" alt="" loading="lazy">
 
 宝可梦中心札幌！！
 
-11点开始提问环节！！
+11:00，提问环节开始！！
 
-大家分别位于联盟交谊厅内、联盟交谊厅后方（玻璃）另一侧，以及侧面的显示器区域。
+大家分成了三块区域：联盟交谊厅内、联盟交谊厅后方玻璃窗外侧，以及侧面的显示器区域。
 
 大家一起比耶！札幌提问队！！
 
@@ -311,61 +311,61 @@ entities:
 
 札幌提问环节的大家！谢谢你们！！！
 
-然后，终于到了最后一场签名会！！
+接着，终于迎来了最后一场签名会！！
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/33.jpg" alt="" loading="lazy">
 
 札幌签名会的大家！谢谢你们！！！
 
-最后还和很多人握了手，真的非常感动！！
+最后还和许多朋友握了手，实在太感动了！！
 
-最后，我又偷偷潜入参观了第一次去的宝可梦中心札幌。
+临走前，我还偷偷潜入参观了第一次造访的宝可梦中心札幌。
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/34.jpg" alt="" loading="lazy">
 
 从札幌前往新千岁机场。
 
-在新千岁机场发现了宝可梦喷气飞机！！
+在新千岁机场发现了宝可梦彩绘客机！！
 
-它一定是在对我们说：“辛苦了！”吧（笑）
+它一定是在对我说“辛苦啦！”吧（笑）
 
 <img src="/assets/images/gamefreak-director/archive/224/multi/35.jpg" alt="" loading="lazy">
 
-就这样，签名会落下了帷幕。
+就这样，签名会巡回落下了帷幕。
 
-能够和大家相遇，我真的感到非常幸福。
+能够与大家相遇，我真的感到非常幸福。
 
-我特别开心，也非常感动。
+真的特别开心，也非常感动。
 
-也要真心感谢那些从远方专程赶来参加的各位。
+也要由衷感谢那些专门为了这场活动远道而来的各位。
 
-当然，也感谢那些从附近赶来，或是一大早就出发前来的各位。
+当然，也非常感谢从附近赶来、或是大清早就前来排队的各位。
 
-另外，东京和横滨的各位，难得特地前来，结果我却连面都没能和大家见上，
+此外，对于特意赶到现场却连面都没能见上的
 
-真的非常抱歉。
+东京和横滨的各位朋友，真的非常抱歉。
 
-如果大家在哪里看到我，请随意和我打招呼哦！！
+今后要是在哪儿碰见我，请尽管大方地跟我打招呼哦！！
 
-在大家的支持下，宝可梦迎来了16周年。
+正因为有大家的支持，宝可梦才得以迎来16周年。
 
-今后也请大家继续支持宝可梦。
+今后也请大家多多关照宝可梦。
 
-如果能和大家一起把它培育下去，那就再也没有比这更让我开心的事了。
+若能与大家一同将它培育下去，再没有比这更令人欣喜的事了。
 
-我也会用大家给予我的力量，继续努力“制作出更好的作品”。
+我也会带着大家赋予我的力量，继续努力“打造出更优秀的作品”。
 
 真的非常感谢大家！！！！
 
-最后、、、（虽然是内部话，但请让我说几句、、、）
+最后……（虽说是内部的话有些不好意思，但请容我说几句……）
 
-运营工作人员的各位，以及各家宝可梦中心的工作人员们，
+各位运营工作人员，以及各家宝可梦中心的工作人员们：
 
-多亏了大家的努力，我们才能拥有如此美好的体验。
+多亏了大家的鼎力相助，我们才收获了如此美妙的体验。
 
-今后也请继续和我们一起把宝可梦中心建设得越来越好。
+今后也请继续用心培育宝可梦中心。
 
-承蒙大家关照。由衷感谢大家。谢谢！！
+承蒙关照，由衷感谢。谢谢大家！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

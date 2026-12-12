@@ -40,7 +40,7 @@ entities:
   - 小幡敏宏
   - 田谷正夫
   works:
-  - ソリティ馬
+  - 纸牌赛马
 workflow:
   fetch: live
   translation: deepseek-chat

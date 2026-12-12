@@ -31,9 +31,9 @@ gf_source_tags:
 - ピカチュウ
 gf_translation_title: 【活动】2017仙台七夕祭与宝可梦
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一探访仙台七夕祭，欣赏宝可梦与基拉祈装饰，和粉丝相聚，还记录了烟花与宝可梦中心的新变化。
-description: 增田顺一探访仙台七夕祭，欣赏宝可梦与基拉祈装饰，和粉丝相聚，还记录了烟花与宝可梦中心的新变化。
+translation_status: proofread
+summary: 增田顺一探访仙台七夕祭，欣赏挂满各地愿望的宝可梦与基拉祈七夕装饰，造访迁至PARCO 8楼焕然一新的宝可梦中心东北并与粉丝相聚，还记录了七夕花火祭与前一日不提前挂装饰的当地传统。
+description: 增田顺一探访仙台七夕祭，欣赏挂满各地愿望的宝可梦与基拉祈七夕装饰，造访迁至PARCO 8楼焕然一新的宝可梦中心东北并与粉丝相聚，还记录了七夕花火祭与前一日不提前挂装饰的当地传统。
 search: true
 source:
   title: 増田順一 公式ブログ · 仙台七夕祭り
@@ -46,9 +46,13 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心东北
+  events:
+  - 仙台七夕祭
+  - 仙台七夕花火祭
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">每年8月6日、7日、8日举行的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每年8月6日、7日、8日举办的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">仙台七夕祭</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -61,11 +65,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还去看了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">去看了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦七夕装饰！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/001-02347b4aa4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/001-02347b4aa4.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1829.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/002-61e5dd08c2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/002-61e5dd08c2.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1825.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">装饰下面还展示了大家在全国各地宝可梦中心写下的愿望哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">装饰下面还挂着大家在全国各地宝可梦中心写下的愿望哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">壮观又可爱的宝可梦装饰！</div>
@@ -73,27 +77,27 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">公园里还有</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">基拉祈装饰！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/004-88abb1be5c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/004-88abb1be5c.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1818.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">孩子们也写下愿望贴上去了哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">孩子们写下愿望贴在上面哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">然后是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">焕然一新的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心东北！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/005-bae3ff8fa9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/005-bae3ff8fa9.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1802.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">离仙台站更近了！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在PARCO的8楼！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就在PARCO的8楼！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/006-d8f7982cf9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/006-d8f7982cf9.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1919.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为推特上的号召</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">特地来见我的大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看到推特上的号召</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">特地赶来见我的各位，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们啦！！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我真的很开心！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真的好开心！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">旁边还有</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦与你咖啡馆！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">POKÉMON with YOU咖啡馆！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/007-3e6c0e8681.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/007-3e6c0e8681.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1806.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这一天</div>
@@ -104,63 +108,63 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/009-efaccb6737.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/009-efaccb6737.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1811.JPG" loading="lazy" width="1600" height="1200"></a></figure>女孩子皮卡丘也来了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/010-5f8cc4f360.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/010-5f8cc4f360.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1812.JPG" loading="lazy" width="1600" height="1200"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/011-c9b3b37f87.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/011-c9b3b37f87.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1813.JPG" loading="lazy" width="1600" height="1200"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">背影也</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就连背影也</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">好可爱呀！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今年</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">更是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在仙台七夕花火祭上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还放了宝可梦烟花哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">绽放了宝可梦烟花哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/012-a8d7871658.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/012-a8d7871658.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1917.JPG" loading="lazy" width="1241" height="1426"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">可是・・</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">可是……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为多云又没有风</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">高空的烟花没能看到！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为多云又没风，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">高空的烟花完全看不见！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">精灵球烟花</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然没能确认</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但这个大概……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然没能看清，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不过这个大概……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">是皮卡丘吧？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">……大概吧（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">……大概是吧（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">期待下次的烟花（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">哎呀—</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">哎呀——</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">仙台太棒了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在仙台遇到的大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在仙台遇到的大家，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">感谢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（附带）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（附赠）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">听说仙台七夕祭</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不会在前一天挂上装饰</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这份坚持真是厉害！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不会在前一天提前挂好装饰，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这份讲究真了不起！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">前一天</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/013-82e63818d1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/013-82e63818d1.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1779.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">到了6日早上</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9293254/014-05ae0e018d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9293254/014-05ae0e018d.webp" alt="_var_mobile_Media_DCIM_131APPLE_IMG_1822.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">太精彩了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">太壮观了！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

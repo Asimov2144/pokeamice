@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 179
-gf_entry_title: 【开发日记】2010年黑白发售与近况
+gf_entry_title: 【开发日记】《宝可梦 黑·白》发售致谢与岁末近况
 gf_archive: 2010-12
 gf_categories:
 - ポケモン
-summary: 增田回顾《黑／白》顺利发售，向玩家致谢并为宝可梦全球链接的问题致歉，同时分享近期活动与访谈近况。
-gf_translation_title: 【开发日记】2010年黑白发售与近况
-gf_translation_summary: 增田回顾《黑／白》顺利发售，向玩家致谢并为宝可梦全球链接的问题致歉，同时分享近期活动与访谈近况。
+summary: 增田顺一在2010年岁末回顾《宝可梦 黑·白》顺利发售并向玩家致谢，就宝可梦全球连接（PGL）的运营状况致歉，同时分享造访宝可梦中心大阪店及近期杂志与访谈露面的近况。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》发售致谢与岁末近况
+gf_translation_summary: 增田顺一在2010年岁末回顾《宝可梦 黑·白》顺利发售并向玩家致谢，就宝可梦全球连接（PGL）的运营状况致歉，同时分享造访宝可梦中心大阪店及近期杂志与访谈露面的近况。
 search: true
 source:
   title: 増田部長のめざめるパワー 第179回
@@ -28,23 +28,22 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/12/index.html
   source_type: official_blog
 gf_archive_id: masuda-179
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
   people:
-    - "增田顺一"
-    - "翔子"
+  - 增田顺一
+  - 中川翔子
   works:
-    - "宝可梦 黑·白"
-    - "Da Vinci"
-    - "CoroCoro G"
+  - 宝可梦 黑·白
+  - Da Vinci
+  - CoroCoro G
   organizations:
-    - "Game Freak"
-    - "任天堂"
-    - "宝可梦中心大阪店"
-
+  - Game Freak
+  - 任天堂
+  - 宝可梦中心大阪
 ---
 
 <aside class="gf-director-translation-note"><strong>中文译稿已完成校对</strong><span>译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。</span></aside>
@@ -57,49 +56,49 @@ entities:
 
 转眼间，2010年也快要结束了。
 
-今年，也就是2010年，《黑／白》顺利发售了。
+今年，也就是2010年，我们得以顺利发售《宝可梦 黑·白》。
 
-这都多亏了一直支持我们的各位。
+这也全都多亏了一直支持我们的各位。
 
 真的非常感谢大家。
 
 还有，
 
-关于PGL的事情，给大家添了不少麻烦。
+在宝可梦全球连接（PGL）方面，给大家添了不少麻烦。
 
-好像每四个人里就有一个人在玩……
+每四位玩家里似乎就有一位在游玩……
 
-在日本竟然有这么多人……
+光是在日本就有这么多人……
 
-对不起……完全超出了我们的预想……
+真的很抱歉……远远超出了我们的预想……
 
-真的非常抱歉。
+实在万分抱歉。
 
-我们会一点一点地加以改善，所以还请大家不要灰心，继续陪伴我们。
+我们会一点一点地不断改善，还请大家不要失望，继续支持陪伴我们。
 
-今后也请多多关照。
+恳请各位今后多多关照。
 
-顺便报告一下近况……
+顺便汇报一下近况……
 
 前几天，我去了宝可梦中心大阪店。
 
-那里正在公开开发期间的插画和创意。
+那里正在展出开发时期的插画和创意构想。
 
-还有我画的那些难为情的插画（？）！
+甚至还有我画的那些让人不好意思的插画（？）！
 
 [http://www.pokemon.co.jp/gp/pokecen/osaka/](http://www.pokemon.co.jp/gp/pokecen/osaka/)
 
-目前正在发售的杂志《Da Vinci》12月6日发售号，在第132页可以看到我！
+目前正在发售的杂志《达·芬奇》（Da Vinci）12月6日发售号第132页上，可以看到我的登场！
 
-这是面向成年人的杂志。
+这是一本面向成年读者的杂志。
 
-另外，我还和翔子一起登上了《CoroCoro G》冬季号。
+另外，在《CoroCoro G》冬季号里，我也和中川翔子一起登场了。
 
-我们进行了对战。虽然我输了（笑）
+我们还进行了对战。虽然我输了（笑）。
 
-两本杂志的效果都挺不错的。
+这两期的内容效果都很不错。
 
-另外，我还参加了任天堂社长访谈的特别企划“女大学生访谈”。
+此外，我还登上了任天堂《社长问》的衍生企划“女大学生问”。
 
 [http://www.nintendo.co.jp/ds/interview/irbj/sp/index.html](http://www.nintendo.co.jp/ds/interview/irbj/sp/index.html)
 

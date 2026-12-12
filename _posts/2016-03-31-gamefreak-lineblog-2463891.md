@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年宝可梦中心头图拍摄
 translation_available: true
-translation_status: openai-machine-translated
-summary: 为了制作博客头图，增田顺一请宝可梦中心与员工协力，在闭店后的池袋店拍摄皮卡丘，记录一张照片诞生的幕后。
-description: 为了制作博客头图，增田顺一请宝可梦中心与员工协力，在闭店后的池袋店拍摄皮卡丘，记录一张照片诞生的幕后。
+translation_status: proofread
+summary: 为了拍摄LINE BLOG头图，增田顺一请位于池袋阳光城的宝可梦中心 Mega东京与Game Freak同仁MT协力，在闭店后布置出“皮卡丘大量出现”的陈列并完成拍摄，记录这张头图诞生的幕后过程。
+description: 为了拍摄LINE BLOG头图，增田顺一请位于池袋阳光城的宝可梦中心 Mega东京与Game Freak同仁MT协力，在闭店后布置出“皮卡丘大量出现”的陈列并完成拍摄，记录这张头图诞生的幕后过程。
 search: true
 source:
   title: 増田順一 公式ブログ · ヘッダー！
@@ -38,9 +38,10 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心MEGA东京
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">苦恼了好一阵。</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是伤透了脑筋。</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我觉得头图非常重要，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">于是向位于池袋阳光城的</div>
@@ -49,29 +50,29 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后说到摄影师，
+<div class="gf-lineblog-line gf-lineblog-line--center">至于摄影师，
     <br>
-要是在 GAME FREAK 拍人物，
+在Game Freak要说拍人物，
     <br>
-就得找这位！
+非这位莫属！
     <br>
-于是请来了 MT！
-    <br>
-
-<br>
-
-<br>
-相当内部（笑）
+于是拜托了MT！
     <br>
 
 <br>
 
 <br>
+简直全是自己人（笑）
+    <br>
 
 <br>
 
 <br>
-Mega东京店铺关门之后
+
+<br>
+
+<br>
+在Mega东京店闭店之后，
     <br>
 皮卡丘大量出现（笑）
     <br>
@@ -82,7 +83,7 @@ Mega东京店铺关门之后
 <br>
 
 <br>
-这个布局
+这个陈列布局
     <br>
 真的超帅吧！
     <br>
@@ -97,7 +98,7 @@ Mega东京店铺关门之后
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2463891/002-605fb2a7f8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2463891/002-605fb2a7f8.webp" alt="752A1087" loading="lazy" width="1067" height="1600"></a></figure>
 <br>
-于是拍下了照片！
+就在这里拍照！
     <br>
 
 <br>
@@ -108,7 +109,7 @@ Mega东京店铺关门之后
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2463891/003-4750226121.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2463891/003-4750226121.webp" alt="752A1123" loading="lazy" width="1067" height="1600"></a></figure>
 <br>
-还有这样的！我喜欢这个构图！
+还有这样的！我很喜欢这个构图！
     <br>
 
 <br>
@@ -123,9 +124,9 @@ Mega东京店铺关门之后
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2463891/004-866db8adcb.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2463891/004-866db8adcb.webp" alt="752A1101" loading="lazy" width="1067" height="1600"></a></figure>
 <br>
-MT还会告诉你
+MT还会说出
     <br>
-能让人露出笑容的魔法话语（笑）
+让人露出笑容的魔法话语（笑）
     <br>
 
 <br>
@@ -145,7 +146,7 @@ MT还会告诉你
 <br>
 
 <br>
-施展魔法之后！笑容！（笑）
+中了魔法之后！露出笑容！（笑）
     <br>
 
 <br>
@@ -162,19 +163,19 @@ MT还会告诉你
 <br>
 就这样，
     <br>
-头图制作完成了！
+头图一步步制作完成了！
     <br>
 
 <br>
 
 <br>
-看似简单的一张照片，
+看似简单的一张照片里，
     <br>
-却包含了许多要素，
+蕴含着众多要素、
     <br>
-许多人的协力，
+众多人的协力，
     <br>
-以及磨炼出的品味。
+以及千锤百炼的审美眼光。
     <br>
 
 <br>
@@ -182,15 +183,15 @@ MT还会告诉你
 <br>
 还有，
     <br>
-感谢 Mega东京，
+为我们营造出别样日常的
     <br>
-为我们创造了与平时不同的日常！
+Mega东京，非常感谢！
     <br>
 
 <br>
-也感谢
+帮忙拍照的
     <br>
-帮忙拍照的 MT！
+MT，也非常感谢！
     <br>
 
 <br>
@@ -202,7 +203,7 @@ MT还会告诉你
 <br>
 大家齐心协力，
     <br>
-制作出了这一张头图！感谢！
+共同完成了这一张头图！感激不尽！
     <br>
 
 <br>
@@ -217,7 +218,7 @@ MT还会告诉你
 
 <br>
 
-<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2463891/008-a3fb85a24d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2463891/008-a3fb85a24d.webp" alt="752A1018" loading="lazy" width="1600" height="1067"></a></figure>附赠！
+<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2463891/008-a3fb85a24d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2463891/008-a3fb85a24d.webp" alt="752A1018" loading="lazy" width="1600" height="1067"></a></figure>附赠一张！
     <br>
 
 <br>

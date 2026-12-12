@@ -67,7 +67,7 @@ entities:
   - Pokémon LEGENDS Z-A
   - 宝可梦 朱·紫
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 workflow:
   fetch: cedil-pdf
   translation: deepseek-chat

@@ -56,12 +56,12 @@ entities:
   - 西野弘二
   works:
   - 宝可梦 红·绿
-  - 宝可梦 皮卡丘
+  - 宝可梦 皮卡丘版
   - 宝可梦 金·银
   - 宝可梦 火红·叶绿
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 workflow:
   fetch: wayback
   translation: deepseek-chat

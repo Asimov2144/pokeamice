@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 37
-gf_entry_title: 【开发日记】2005年 E3见闻
+gf_entry_title: 【开发日记】2005年E3见闻
 gf_archive: 2005-05
 gf_categories:
 - 日記
-summary: 增田分享在洛杉矶 E3 的见闻，并思考新硬件竞争与游戏未来应当走向多元发展的可能性。
-gf_translation_title: 【开发日记】2005年 E3见闻
-gf_translation_summary: 增田分享在洛杉矶 E3 的见闻，并思考新硬件竞争与游戏未来应当走向多元发展的可能性。
+summary: 增田顺一分享在洛杉矶 E3 游戏展的见闻，并思考新硬件竞争下游戏与硬件走向多元发展的必要性。
+gf_translation_title: 【开发日记】2005年E3见闻
+gf_translation_summary: 增田顺一分享在洛杉矶 E3 游戏展的见闻，并思考新硬件竞争下游戏与硬件走向多元发展的必要性。
 search: true
 source:
   title: 増田部長のめざめるパワー 第37回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2005/05/index.html
   source_type: official_blog
 gf_archive_id: masuda-037
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -46,41 +46,23 @@ entities:
 
 ## 中文译文
 
-上周我去了在洛杉矶举行的 E3！
+上周，我去了在洛杉矶举办的 E3 游戏展！
 
-看着巨大展馆里陈列的各种游戏，我被那场面彻底震撼了，
+巨大展馆里琳琅满目的游戏让我大为震撼，也从 Revolution、Xbox 360、PS3 等新硬件上感受到了激烈的竞争。
 
-同时也从 Revolution、XBOX360、PS3 等新硬件上感受到了竞争的激烈，
+我一边在心中祈愿着“游戏的未来千万不要只被硬件的技术实力所束缚！”，一边悠闲地逛遍了整个会场，尽情享受了这场盛会。
 
-我一边祈愿着游戏的未来不要只被硬件的技术实力所束缚！
-
-一边慢慢享受了整个会场。
-
-我觉得，游戏越是变得普及，
-
-用户就越会从被画面吸引的人，到被趣味性吸引的人，
-
-朝着多个方向分化，并且越来越广泛地发展，这是一件好事。
+我觉得，游戏越是走向大众普及，玩家群体就会越发多元分化——从被精美画面吸引的玩家，到被玩法乐趣吸引的玩家，整个领域不断向各个方向拓宽壮大，这是一件好事。
 
 不过，
 
-硬件也应该一样，既有高规格的产品，
+硬件同样也应该如此——既有高规格的机型，也有虽然规格较低、却能轻松开发也方便游玩的产品，真希望能像这样朝多个方向共同成长啊。
 
-也有规格较低，却能轻松制作、轻松游玩的产品——
+否则，能让人感受到崭新游戏性的作品就会越来越难诞生，最后恐怕只会充斥着清一色的模拟类游戏了。
 
-我希望它能朝着多个方向发展，对吧。
+最重要的是，当你不断追求游戏性、将其不断提炼简化到极致时，硬件性能其实并没有多大关系。
 
-否则，
-
-就会越来越难做出让人感受到新游戏性的作品，
-
-最后只会变成清一色的模拟类游戏了。
-
-毕竟，越是追求游戏性，把游戏做得简单，
-
-硬件性能其实就没那么重要了。
-
-那就先这样。
+那么，回见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

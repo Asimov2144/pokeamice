@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦中心东北签名会
+title: 【活动】2016年宝可梦中心东北休息室
 date: '2016-05-15'
 permalink: /gamefreak-director/lineblog-3475645/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3475645
-gf_entry_title: 【活动】2016年宝可梦中心东北签名会
+gf_entry_title: 【活动】2016年宝可梦中心东北休息室
 gf_original_title: ポケモンセンタートウホク（控室）
 gf_archive: 2016-05
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦中心东北签名会
+gf_translation_title: 【活动】2016年宝可梦中心东北休息室
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一记录宝可梦中心东北签名会的休息室，细致布置与充满巧思的周边让他惊叹不已。
-description: 增田顺一记录宝可梦中心东北签名会的休息室，细致布置与充满巧思的周边让他惊叹不已。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心东北签名会前走进休息室，惊喜发现工作人员精心布置的欢迎展板、戴着比克提尼等头套的可达鸭玩偶，以及印有自己名字的定制文具和“天然水”，深受这份巧思感动。
+description: 增田顺一在宝可梦中心东北签名会前走进休息室，惊喜发现工作人员精心布置的欢迎展板、戴着比克提尼等头套的可达鸭玩偶，以及印有自己名字的定制文具和“天然水”，深受这份巧思感动。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンタートウホク（控室）
@@ -38,6 +38,9 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心东北
+  events:
+  - 宝可梦中心东北签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -46,7 +49,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">首先</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">先去休息室</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">前往休息室</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3475645/001-8d1bffa41f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3475645/001-8d1bffa41f.webp" alt="" loading="lazy" width="1136" height="1126"></a></figure>
@@ -55,7 +58,7 @@ entities:
 <br>
 
 
-这是什么情况啊！
+这可真是太惊人了！
 
 <br>
 
@@ -63,7 +66,7 @@ entities:
 <br>
 
 
-不得了（笑）
+不得了啊（笑）
 
 <br>
 
@@ -79,7 +82,7 @@ entities:
 <br>
 
 
-光是这个展板
+光是这块展板
 就已经够厉害了！
 
 <br>
@@ -98,12 +101,11 @@ entities:
 <br>
 
 
-宝可梦中心东北的3只宝可梦
+戴着宝可梦中心东北的3只宝可梦
 比克提尼
 皮卡丘
 哈力栗
-
-戴着
+头套的
 可达鸭（笑）
 
 <br>
@@ -138,7 +140,7 @@ entities:
 <br>
 
 
-连书写用具都有！
+连文具都有！
 
 <br>
 
@@ -149,7 +151,7 @@ entities:
 <br>
 
 
-多么有创意啊！
+这也太有创意了！
 
 <br>
 
@@ -189,7 +191,7 @@ entities:
 <br>
 
 
-太夸张了……
+太绝了……
 
 <br>
 
@@ -214,7 +216,7 @@ entities:
 <br>
 
 
-太夸张了……
+太绝了……
 
 <br>
 
@@ -230,7 +232,7 @@ entities:
 
 
 仔细一看
-到处都是！
+到处都是细节！
 
 <br>
 
@@ -262,7 +264,7 @@ entities:
 <br>
 
 
-精彩的创意
+这么精彩的创意
 让我深受感动！
 
 <br>
@@ -271,7 +273,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3475645/007-60926c5d9e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3475645/007-60926c5d9e.webp" alt="" loading="lazy" width="1136" height="848"></a></figure>
 
-谢谢！
+谢谢大家！
 
 <br>
 
@@ -282,7 +284,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

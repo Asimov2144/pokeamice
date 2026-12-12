@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦太阳月亮采访
+title: 【活动】2016年《宝可梦 太阳·月亮》采访
 date: '2016-07-01'
 permalink: /gamefreak-director/lineblog-4626007/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4626007
-gf_entry_title: 【活动】2016年宝可梦太阳月亮采访
+gf_entry_title: 【活动】2016年《宝可梦 太阳·月亮》采访
 gf_original_title: 取材
 gf_archive: 2016-07
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦太阳月亮采访
+gf_translation_title: 【活动】2016年《宝可梦 太阳·月亮》采访
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一接受《周刊Fami通》采访，畅谈《宝可梦 太阳／月亮》，内容刊载于7月14日发售号。
-description: 增田顺一接受《周刊Fami通》采访，畅谈《宝可梦 太阳／月亮》，内容刊载于7月14日发售号。
+translation_status: proofread
+summary: 增田顺一与总监大森滋在Game Freak罗塞塔办公室接受《周刊Fami通》采访，畅谈《宝可梦 太阳·月亮》，访谈刊载于7月14日发售号，文末并预告新官网上线与新视频公开。
+description: 增田顺一与总监大森滋在Game Freak罗塞塔办公室接受《周刊Fami通》采访，畅谈《宝可梦 太阳·月亮》，访谈刊载于7月14日发售号，文末并预告新官网上线与新视频公开。
 search: true
 source:
   title: 増田順一 公式ブログ · 取材
@@ -35,11 +35,13 @@ source:
 entities:
   people:
   - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
+  - 周刊Fami通
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">接受了《周刊Fami通》的</div>
@@ -47,37 +49,37 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4626007/001-82254466c4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4626007/001-82254466c4.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-GAME FREAK 罗塞塔办公室
+Game Freak 罗塞塔办公室
 
-（照片是在会变小的会议室（笑））</div>
+（照片拍自会让人变小的会议室（笑））</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">畅谈了《宝可梦 太阳／月亮》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">畅谈了《宝可梦 太阳·月亮》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">的相关内容！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">刊载于7月14日（周四）发售的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">刊载于7月14日（周四）发售号</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大森导演和</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田都出场啦！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正在畅谈中！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大森总监和</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">增田都有登场哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">畅所欲言！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4626007/002-fc38f0055e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4626007/002-fc38f0055e.webp" alt="" loading="lazy" width="639" height="852"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">啾！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">戳！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">敬请期待！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（附赠内容）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（附赠消息）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天晚上10点
-《宝可梦 太阳／月亮》
-新网站公开！ 
+《宝可梦 太阳·月亮》
+新官网公开！ 
 
 <br>
 
@@ -86,8 +88,8 @@ GAME FREAK 罗塞塔办公室
 <br>
 
 
-昨晚
-新视频也公开中啾！
+昨晚发布的
+新视频也正在公开中啾！
 
 <br>
 

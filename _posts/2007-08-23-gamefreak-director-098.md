@@ -18,9 +18,9 @@ gf_entry_title: 【开发随笔】从星巴克想到玩家体验
 gf_archive: 2007-08
 gf_categories:
 - ものづくりについて
-summary: 增田顺一从不同地区的星巴克体验出发，思考如何在开发中始终站在玩家角度。
+summary: 增田顺一从世界各地星巴克既统一又因地制宜的体验出发，感慨品牌为顾客着想的用心，思考如何在游戏开发中始终站在玩家的角度。
 gf_translation_title: 【开发随笔】从星巴克想到玩家体验
-gf_translation_summary: 增田顺一从不同地区的星巴克体验出发，思考如何在开发中始终站在玩家角度。
+gf_translation_summary: 增田顺一从世界各地星巴克既统一又因地制宜的体验出发，感慨品牌为顾客着想的用心，思考如何在游戏开发中始终站在玩家的角度。
 search: true
 source:
   title: 増田部長のめざめるパワー 第98回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-098
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -47,37 +47,37 @@ entities:
 
 星巴克。
 
-我真的很喜欢。
+我超级喜欢啊。
 
-即使出差到海外，我当然也会喝。星巴克拿铁。
+就算去海外出差，当然也少不了要喝。星巴克拿铁。
 
-而且……无论在哪里喝都好喝！
+而且……无论在哪里喝都很好喝！
 
 不过，不同地方的味道还是会有一点点差别，对吧。
 
-在西雅图的星巴克第一家店里，我感觉牛奶的味道浓郁一些，
+在西雅图的星巴克一号店里，我觉得牛奶的口感稍微浓郁一些，
 
-在德国，不知怎么觉得像甜甜的牛奶。
+而在德国，总觉得喝起来像是带着甜味的牛奶。
 
-不只是味道，店里的氛围也不一样。
+不只是味道，店内的氛围与布置也不一样。
 
-星巴克就是星巴克。
+星巴克还是星巴克。
 
-虽然一样……却又有些不同。
+明明是一样的……却又有一点不同。
 
 但这是因为他们一直在为顾客着想。
 
-他们充分考虑饮用者的感受，连椅子、桌子，甚至挂在墙上的画也会精心挑选。
+他们设身处地为喝咖啡的客人着想，连桌椅乃至墙上的挂画都精心挑选。
 
-为了让人待得舒服，店员也都接受了相应的培训。
+为了让客人感到舒适自在，店员也都受过细致周到的培训。
 
-这让我学到很多。
+这真的让我受益匪浅。
 
-我也想始终考虑玩家的感受。
+我也想始终替玩家着想。
 
-每次喝着一杯 Tall 拿铁，我都会产生这样的想法。
+每次喝着一杯中杯（Tall）拿铁，我都会产生这样的心情。
 
-那就这样。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

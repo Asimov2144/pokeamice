@@ -111,14 +111,14 @@ source:
   url: https://www.revistagq.com/noticias/articulos/entrevista-pokemon-sol-luna-creadores/25134
 entities:
   people:
-  - "增田顺一"
-  - "大森滋"
+  - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 太阳·月亮
   - Pokémon GO
   - 宝可梦 红·绿
   organizations:
-  - GAME FREAK
+  - Game Freak
   - GQ España
   - 任天堂
 workflow:

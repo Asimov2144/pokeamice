@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2008年年终聚会
 gf_original_title: 忘年会２００８！
 gf_translation_title: 【工作日志】2008年年终聚会
 translation_available: true
-summary: GAME FREAK员工参加赌场风格游戏大会，在欢笑与竞争中迎来2008年年终聚会。
-translation_status: openai-machine-translated
+summary: 斯蒂克记录 GAME FREAK 2008年年终聚会盛况，活动沿用广受好评的赌场形式游戏大会，员工们围绕记忆翻牌、扑克、歌牌与纸相扑展开激烈对决，增田顺一与田尻智也参与其中。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 忘年会２００８！
@@ -46,6 +46,7 @@ source:
   source_type: official_blog_wayback
 entities:
   people:
+    - "斯蒂克"
     - "增田顺一"
     - "田尻智"
   organizations:
@@ -58,43 +59,43 @@ entities:
 <div data-gf-language-panel="zh-CN">
 我是スティック（斯蒂克）！<br>
 
-一到年末，就该办年终聚会了。<br>
+一到岁末，自然少不了年终聚会。<br>
 
-说到年终聚会，就是活动委员会出场的时候！<br>
+而说到年终聚会，就该轮到活动委员会大显身手了！<br>
 
-于是今年 GAME FREAK 的年终聚会也顺利举办了。
+于是，今年的 GAME FREAK 年终聚会也顺利举办啦。
 
-据活动委员会成员说，去年举办的[赌场形式游戏大会](/gamefreak-staff/entry-50/)<br>
+据活动委员会成员介绍，[去年举办的](/gamefreak-staff/entry-50/)赌场形式游戏大会<br>
 
-大受好评，所以今年的年终聚会也采用了同样的形式。<br>
+大受好评，因此今年的年终聚会也沿用了同样的形式。<br>
 
-大家押上奖牌参加游戏，以团队为单位争取优胜。
+大家押上筹码参加各项游戏，以团队为单位角逐冠军。
 
-有去年赚到奖牌的人，也有没赚到的人，怀着各种各样的心情，<br>
+去年赢了不少筹码的人、没能赢到的人，各自怀揣着不同的心情，<br>
 
-GAME FREAK 的员工们这次也来到了较量的现场！！！
+GAME FREAK 的员工们今年也再次踏上了较量的赛场！！！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/102/stick081219_01-9306276b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/102/stick081219_01-9306276b.jpg" alt="乾杯" loading="lazy"></a></figure><br>
 
-在增田部长的祝酒声中，年终聚会开始了！
+在增田部长的祝酒声中，年终聚会正式开始！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/102/stick081219_02-4c242dbd.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/102/stick081219_02-4c242dbd.jpg" alt="全体像" loading="lazy"></a></figure><br>
 
-全景。大家全都一副志在必得的样子！
+会场全景。大家个个斗志满满、志在必得！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/102/stick081219_03-2d43fa2b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/102/stick081219_03-2d43fa2b.jpg" alt="どれだっけ" loading="lazy"></a></figure><br>
 
-记忆翻牌。啊，刚才明明看过那里的牌！<br>
+记忆翻牌。啊，刚才明明看过那张牌的！<br>
 
-是哪张来着，哪张来着。
+是哪张来着，是哪张来着。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/102/stick081219_04-64ba6d67.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/102/stick081219_04-64ba6d67.jpg" alt="ワンペア" loading="lazy"></a></figure><br>
 
-扑克。想靠这手牌获胜，就只能虚张声势了……
+扑克。想靠这副牌赢，就只能虚张声势了……
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/102/stick081219_05-9b4eded7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/102/stick081219_05-9b4eded7.jpg" alt="不敵な笑み" loading="lazy"></a></figure><br>
 
-同样是扑克。我的牌可比你的强哦——！
+同样是扑克。我的牌可比你的大哦——！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/102/stick081219_06-2b557451.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/102/stick081219_06-2b557451.jpg" alt="ハラハラ" loading="lazy"></a></figure><br>
 
@@ -102,29 +103,29 @@ GAME FREAK 的员工们这次也来到了较量的现场！！！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/102/stick081219_07-dbaa3a35.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/102/stick081219_07-dbaa3a35.jpg" alt="どこどこ" loading="lazy"></a></figure><br>
 
-甚至还有歌牌这种项目。“去旅行的话？” 哪儿？哪儿？
+甚至还有歌牌这项比赛。“出门旅行……”在哪儿？在哪儿？
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/102/stick081219_08-05fabcd1.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/102/stick081219_08-05fabcd1.jpg" alt="勝てるかな？" loading="lazy"></a></figure><br>
 
-这次的特别项目“纸相扑”。田尻社长也看得兴致勃勃。
+本次的特色项目“纸相扑”，田尻社长也看得兴致勃勃。
 
-哎呀——真开心！<br>
+哎呀——玩得真开心！<br>
 
-スティック的队伍只差3枚奖牌，就与团队优胜失之交臂了！<br>
+スティック所在的队伍仅以3枚筹码之差，与团队冠军失之交臂！<br>
 
-不甘心！
+真不甘心！
 
-我觉得，在游戏面前，任何人都能坦率地为输赢而喜忧。<br>
+我觉得，在游戏面前，无论什么人都能坦率地为胜负一喜一忧。<br>
 
-赢了就开心。输了就不甘心。<br>
+赢了就开心，输了就不甘心。<br>
 
-不分前辈后辈。可以以团队优胜为目标，<br>
+不分前辈后辈。既可以冲着团队冠军努力，<br>
 
-也可以以个人奖牌数第一为目标。
+也可以去争夺个人筹码数第一。
 
-不过，之所以能变得坦率，是因为有让人产生这种感受的游戏。<br>
+而之所以能这样坦率，正是因为有能够让人由衷投入其中的游戏。<br>
 
-这次年终聚会让我想要今后也亲自准备这样的游戏。
+这场年终聚会让我深感，今后自己也要努力打造出这样的游戏。
 
 <br>
 </div>

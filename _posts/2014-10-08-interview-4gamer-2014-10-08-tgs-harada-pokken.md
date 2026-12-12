@@ -51,7 +51,7 @@ entities:
   - 宝可梦 X·Y
   organizations:
   - 万代南梦宫
-  - 株式会社ポケモン
+  - 宝可梦公司
 workflow:
   fetch: live
   translation: manual

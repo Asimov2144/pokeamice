@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 161
-gf_entry_title: 【开发日记】2010年宝可梦黑白公布
+gf_entry_title: 【开发日记】《宝可梦 黑·白》封面宝可梦全球同步公开
 gf_archive: 2010-05
 gf_categories:
 - お知らせ
 - 日記
-summary: 黑白两款作品将于2010年9月在日本发售，封面宝可梦为莱希拉姆与捷克罗姆，全球同步公开。
-gf_translation_title: 【开发日记】2010年宝可梦黑白公布
-gf_translation_summary: 黑白两款作品将于2010年9月在日本发售，封面宝可梦为莱希拉姆与捷克罗姆，全球同步公开。
+summary: 增田顺一宣布《宝可梦 黑·白》预定于2010年9月在日本发售，封面宝可梦“雷希拉姆”与“捷克罗姆”也已面向全球同步公开。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》封面宝可梦全球同步公开
+gf_translation_summary: 增田顺一宣布《宝可梦 黑·白》预定于2010年9月在日本发售，封面宝可梦“雷希拉姆”与“捷克罗姆”也已面向全球同步公开。
 search: true
 source:
   title: 増田部長のめざめるパワー 第161回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/05/index.html
   source_type: official_blog
 gf_archive_id: masuda-161
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -51,23 +51,24 @@ entities:
 
 面向全世界同步公布了。
 
-宝可梦黑
+《宝可梦 黑》
 
-宝可梦白
+《宝可梦 白》
 
-预定于2010年9月在日本发售！！
+日本地区预定于2010年9月发售！！
 
-今天的《读卖新闻》晨刊上也“砰——！”地登出来了！
+今天的《读卖新闻》早报上也声势十足地大篇幅登出来了！
 
-封面宝可梦是“莱希拉姆”和“捷克罗姆”。
+封面宝可梦是“雷希拉姆”和“捷克罗姆”。
 
-它们会有怎样的表现呢！？
+它们将会有怎样的活跃表现呢！？
 
 敬请期待。
 
-宝可梦将在这款游戏中觉醒。
+《宝可梦》将在这部作品中觉醒。
 
-下回再见呀！
+Ciao！
+
 日本网站：
 
 [http://www.pokemon-sp.jp/](http://www.pokemon-sp.jp/)
@@ -76,7 +77,7 @@ entities:
 
 [http://www.pokemon.com/](http://www.pokemon.com/)
 
-※可以通过“SELECT　LANGUAGE”切换语言！声音也很帅气！
+※可以通过“SELECT LANGUAGE”切换语言！音效也很帅气！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

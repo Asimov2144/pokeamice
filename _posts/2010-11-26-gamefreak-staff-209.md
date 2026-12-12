@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年应届生招聘启动
+title: 【工作日志】2012年度应届生招聘启动
 date: '2010-11-26'
 permalink: /gamefreak-staff/entry-209/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: にょろリカ
   zh: 妮洛莉卡
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer38-493d2f.jpg
-gf_entry_title: 【工作日志】2010年应届生招聘启动
+gf_entry_title: 【工作日志】2012年度应届生招聘启动
 gf_original_title: 2012年度新卒採用、はじめました。
-gf_translation_title: 【工作日志】2010年应届生招聘启动
+gf_translation_title: 【工作日志】2012年度应届生招聘启动
 translation_available: true
-summary: 负责网站与招聘的员工分享2012年度应届生招聘近况，期待与各位学生见面。
-translation_status: openai-machine-translated
+summary: 负责网站运营与招聘的妮洛莉卡在《宝可梦 黑·白》开发者访谈最终回前稍作穿插，宣布 Game Freak 2012年度应届毕业生招聘正式开启，回顾入职一年来首次投身校园招聘的感悟，并期待与应聘学生见面交流。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 2012年度新卒採用、はじめました。
@@ -44,6 +44,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=209
   source_type: official_blog_wayback
 entities:
+  people:
+    - "妮洛莉卡"
   works:
     - "宝可梦 黑·白"
   organizations:
@@ -52,57 +54,57 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是负责网站工作的にょろリカ（妮洛莉卡）。<br>
+大家好，我是负责网站工作的にょろリカ（妮洛莉卡）。<br>
 
-从10月1日开始的“宝可梦 黑／白”<br>
-开发者访谈也只剩最后一期了。<br>
+从10月1日开始的《宝可梦 黑·白》<br>
+开发者访谈也只剩最后一回了。<br>
 
-不过在那之前，先休息一下，这次我想聊聊<br>
+不过在那之前先稍微歇口气，这次我想聊聊<br>
 我——にょろリカ的另一项本职工作。
 
-我负责网站工作，策划、运营员工之声和 GAME FREAK 官方网站，<br>
-除此之外，我还负责招聘工作。<br>
-可能有些读者已经知道了，10月1日起，<br>
-2012年度应届毕业生招聘开始接受报名。
+我作为网站担当，负责策划和运营 Staff Voice 与 GAME FREAK 官方网站，<br>
+除此之外，我也负责招聘工作。<br>
+也许有些读者已经知道了，从10月1日起，<br>
+2012年度应届毕业生招聘已正式开放报名。
 
 [GAME FREAK 应届毕业生招聘页面](https://web.archive.org/web/20101211025222/http://www.gamefreak.co.jp/new_employ/index.html)
 
 http://www.gamefreak.co.jp/new_employ/index.html
 
-[Rikunavi 2012 GAME FREAK](http://job.rikunabi.com/2012/company/top/r189900076/)
+[Rikunabi 2012 GAME FREAK](http://job.rikunabi.com/2012/company/top/r189900076/)
 
 http://job.rikunabi.com/2012/company/top/r189900076/
 
-话说回来，时间过得真快，明明直到前不久还在进行<br>
-2011年度应届毕业生招聘，转眼就已经是2012年度了。<br>
-我进入 GAME FREAK 也快一年了，<br>
-但从入职以来，我几乎不记得招聘应届毕业生的工作有中断过。
+话说回来，时间过得真快，明明前不久还在忙<br>
+2011年度应届毕业生招聘，转眼就已经进入2012年度了。<br>
+我加入 GAME FREAK 也快满一年了，<br>
+但从入职以来，我几乎不记得应届生招聘相关的工作曾中断过。
 
-对各位学生来说，“求职活动”应该是“第一次经历”，<br>
-不过2011年度应届毕业生招聘对我来说，也是“第一次<br>
-参与应届毕业生招聘活动”。<br>
+对各位同学来说，“求职活动”应该是“第一次经历”，<br>
+不过2011年度应届毕业生招聘对我而言，同样也是“第一次<br>
+参与应届生招聘活动”。<br>
 
-有很多事情都没能如愿，我一直思考的都是：<br>
-“要怎样做，学生们才会愿意和我们一起工作呢？”<br>
-甚至都想到做梦的程度了（笑）。<br>
-在那样的日子里，我见到了许多学生，也和他们聊了很多，<br>
-并在2011年度应届毕业生招聘中，遇到了可以说“我们一起工作吧！”的伙伴，<br>
-可一年过去了，我现在依然在思考同样的问题。
+一路上有许多事情没能尽如人意，我整天琢磨的都是：<br>
+“要怎么做，同学们才会愿意和我们一起工作呢？”<br>
+甚至连做梦都在想（笑）。<br>
+在那样的日子里，我见到了许多同学，和大家畅聊了许多，<br>
+并在2011年度应届生招聘中遇到了可以说出“一起工作吧！”的伙伴；<br>
+可一年过去了，如今我依然在思考着同样的问题。<br>
 
-如何把“GAME FREAK 的优点”毫无保留地传达给各位学生，<br>
+如何将“GAME FREAK 的优点”毫无保留地传达给各位同学，<br>
 同时又绝不加以粉饰，这个方法直到现在<br>
-我也还在摸索中；不过在2012年度，我也希望能遇见许多学生，和大家聊很多，<br>
-把“GAME FREAK 的魅力”传达给尽可能多的人。
+我也仍在摸索之中；不过在2012年度，我同样希望能遇见更多同学，和大家多多<br>
+交流，把“GAME FREAK 的魅力”传达给尽可能多的人，那我会非常开心。
 
-期待能与正在阅读这篇文章的各位学生见面。
+非常期待能与正在阅读这篇文章的各位同学见面。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/209/nyoro101126-a5e8538d.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/209/nyoro101126-a5e8538d.jpg" alt="クリックで拡大" loading="lazy"></a></figure>
 
-首先请从[Rikunavi 2012报名](https://job.rikunabi.com/2012/company/entry/r189900076/B001/)开始吧！<br>
+首先请从[Rikunabi 2012 报名](https://job.rikunabi.com/2012/company/entry/r189900076/B001/)开始吧！<br>
 
-———-<br>
+——<br>
 
-下周将为大家带来“宝可梦 黑／白”<br>
+下周将为大家带来《宝可梦 黑·白》<br>
 开发者访谈的最终回。<br>
 敬请期待！
 

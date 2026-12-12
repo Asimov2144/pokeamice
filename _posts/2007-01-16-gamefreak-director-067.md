@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 67
-gf_entry_title: 【开发日记】2007年钻石珍珠的立体感
+gf_entry_title: 【开发日记】《宝可梦 钻石·珍珠》的立体感
 gf_archive: 2007-01
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一分享获得游戏奖后的感想，并讲述《钻石》《珍珠》如何用二维与三维交织的表现营造冒险感。
-gf_translation_title: 【开发日记】2007年钻石珍珠的立体感
-gf_translation_summary: 增田顺一分享获得游戏奖后的感想，并讲述《钻石》《珍珠》如何用二维与三维交织的表现营造冒险感。
+summary: 增田顺一分享荣获“Invitation大奖”游戏奖后的感想，并讲述《宝可梦 钻石·珍珠》如何以 2D 与 3D 交织的感性表现营造冒险感。
+gf_translation_title: 【开发日记】《宝可梦 钻石·珍珠》的立体感
+gf_translation_summary: 增田顺一分享荣获“Invitation大奖”游戏奖后的感想，并讲述《宝可梦 钻石·珍珠》如何以 2D 与 3D 交织的感性表现营造冒险感。
 search: true
 source:
   title: 増田部長のめざめるパワー 第67回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-067
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -49,55 +49,55 @@ entities:
 
 ## 中文译文
 
-在六本木的东京君悦酒店，
+1月9日（周二），在六本木的东京君悦酒店，
 
 举行了“Invitation大奖”的颁奖典礼。
 
-而就在那儿！我们拿到了游戏奖！
+就在那儿！我们荣获了游戏奖！
 
-游戏行业能够作为影像行业的一员，与大家一起接受表彰，真是让人非常高兴。
+游戏行业能够作为影像行业的一员，与各界一同受到表彰，真是件非常令人高兴的事。
 
-我在那里的领奖台上也提到过……
+我在领奖台上也谈到过……
 
-《钻石》《珍珠》的画面，并不是以计算式的写实3D为目标。
+《宝可梦 钻石·珍珠》的画面，并不是以计算式的写实 3D 为目标。
 
-我们追求的是感觉上的、情感上的3D。
+我们追求的是感觉上、情感上的 3D。
 
-变成立体之后会让人觉得舒服，
+变成立体后让人觉得畅快舒适，
 
-有了高度，也会让人产生自己正在前进的感觉……等等。
+有了高度，就会让人产生自己正在向前迈进的感觉……之类的。
 
 没错。
 
 我们想要营造的，正是冒险感。
 
-所以，我们才特意采用了这种让复杂的2D与3D仿佛交织在一起的表现方式。
+为此，我们才特意采用了这种将复杂的 2D 与 3D 交织融合在一起的表现方式。
 
-场景是3D的，
+场景是 3D 的，
 
-但像主角这样的人物，则做得像2D一样。
+但主角等人物则处理得像 2D 一样。
 
-屋子内部实际上也是用3D制作的，
+屋子内部其实也是用 3D 制作的，
 
-但因为想表现出狭小房间的感觉，
+但为了表现出狭小房间的氛围，
 
-所以把它做得像2D一样平面。
+我们特意把它处理得像 2D 一样平面。
 
-话虽如此，在道馆之类的地方，我们又会让3D更加显眼。
+话虽如此，在道馆之类的地方，我们又会刻意突出 3D 的立体效果。
 
-这还真是相当辛苦呢。
+这其实相当辛苦呢。
 
-这种感觉上的真实感。
+所谓“感觉上的真实感”这件事。
 
-不过，我觉得还是有必要坚持下去，不断追求这种效果。
+但我觉得，依然有必要执着钻研、不断追求下去。
 
-因为那样会更有趣，也会更加真实。
+因为那样会更有趣，也更真实。
 
-※所以说……本月发售的《Invitation》杂志上有我增田哦——。
+※所以说……本月发售的《Invitation》杂志上有我增田的报道哦！
 
-　请一定买来读读看！
+请一定要买来读一读！
 
-那么，再见！
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

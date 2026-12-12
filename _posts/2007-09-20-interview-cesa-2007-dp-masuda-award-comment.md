@@ -44,8 +44,8 @@ entities:
   works:
   - 宝可梦 钻石·珍珠
   organizations:
-  - GAME FREAK
-  - 株式会社ポケモン
+  - Game Freak
+  - 宝可梦公司
   - 任天堂
   - CESA
 workflow:

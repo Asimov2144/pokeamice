@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年从树芽想到游戏创意
+title: 【创作】2016年从树芽想到游戏创意
 date: '2016-04-20'
 permalink: /gamefreak-director/lineblog-2923701/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2923701
-gf_entry_title: 【日记】2016年从树芽想到游戏创意
+gf_entry_title: 【创作】2016年从树芽想到游戏创意
 gf_original_title: アイディア
 gf_archive: 2016-04
 gf_categories:
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【日记】2016年从树芽想到游戏创意
+gf_translation_title: 【创作】2016年从树芽想到游戏创意
 translation_available: true
-translation_status: openai-machine-translated
-summary: 清晨散步时发现树木发芽，增田顺一由此联想到如何把自然变化与成长机制融入游戏。
-description: 清晨散步时发现树木发芽，增田顺一由此联想到如何把自然变化与成长机制融入游戏。
+translation_status: proofread
+summary: 增田顺一在清晨散步时注意到树木抽出新芽，由此联想到加速植物成长的游戏创意，并谈及创意经过程序可行性评估并相互融合后落地游戏的过程。
+description: 增田顺一在清晨散步时注意到树木抽出新芽，由此联想到加速植物成长的游戏创意，并谈及创意经过程序可行性评估并相互融合后落地游戏的过程。
 search: true
 source:
   title: 増田順一 公式ブログ · アイディア
@@ -40,33 +40,33 @@ entities:
   - LINE BLOG
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">早晨走路时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会注意到日常中的变化</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">早晨散步时</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会注意到日常生活中的变化</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就这样……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像这样……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2923701/001-e001a7580c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2923701/001-e001a7580c.webp" alt="" loading="lazy" width="547" height="711"></a></figure>
 
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一边玩游戏</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">有时也会在玩游戏时发现一些东西……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有时也能有所发现，不过……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">看看这个世界</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">又会有不同的发现！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看看外面的世界</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">又会有不一样的发现！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">秋天全部掉光的叶子……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">秋天落光了的树叶……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">长出来了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">又长出来了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2923701/002-bea86ef12f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2923701/002-bea86ef12f.webp" alt="" loading="lazy" width="503" height="756"></a></figure>
 
@@ -74,8 +74,7 @@ entities:
 <br>
 
 
-色彩也好
-大小也好
+不论颜色还是大小
 都很可爱！
 
 <br>
@@ -86,8 +85,8 @@ entities:
 
 
 然后……
-这个发现当然很重要
-还有另外一个！
+这个发现固然很重要
+但还有另一点！
 
 <br>
 
@@ -100,7 +99,7 @@ entities:
 <br>
 
 
-注意到树木发芽这件事！
+着眼于树木发芽这件事！
 
 <br>
 
@@ -113,17 +112,13 @@ entities:
 <br>
 
 
-然后
-把它
-用游戏表现出来的话……
+接着
+“如果把这个
+用游戏表现出来会怎样呢……”
 
 <br>
 
-于是我就这样想！！
-
-<br>
-
-
+我就会这样思考！！
 
 <br>
 
@@ -132,7 +127,11 @@ entities:
 <br>
 
 
-接着……
+
+<br>
+
+
+于是……
 
 <br>
 
@@ -157,16 +156,12 @@ entities:
 <br>
 
 
-主角走着走着
-树木就不断长大，怎么样？
+“主角一边走
+树木就跟着不断长大，怎么样？”
 
 <br>
 
-我这样想到
-
-<br>
-
-
+我想到了这样的点子
 
 <br>
 
@@ -175,9 +170,13 @@ entities:
 <br>
 
 
-实际需要时间的成长
-在游戏里
-作为虚构的生物
+
+<br>
+
+
+现实中原本需要耗费时间的成长
+放到游戏里
+当作虚构的生物
 试着加快它的成长速度
 
 <br>
@@ -186,7 +185,7 @@ entities:
 <br>
 
 
-这样的
+就是这样一个
 创意
 
 <br>
@@ -200,10 +199,10 @@ entities:
 <br>
 
 
-然而
-事情并不会在这里结束
-还必须通过程序
-思考技术上是否可行
+不过
+事情并不会到此为止
+还必须思考在程序上
+从技术角度来看是否可行
 
 <br>
 
@@ -232,11 +231,11 @@ entities:
 <br>
 
 
-有许多
+许许多多的
 创意
 彼此交织
 最终升华成
-一个完整的东西
+一个整体
 
 <br>
 
@@ -258,10 +257,10 @@ entities:
 
 
 
-        今后也
-    会不断想出
-    更多有趣的
-    创意哦！
+今后也
+会不断想出
+更多有趣的
+创意哦！
 
 <br>
 
@@ -274,7 +273,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

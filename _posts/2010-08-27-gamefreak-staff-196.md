@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年宝可梦搜索者体验
+title: 【工作日志】2010年宝可梦搜寻号BW体验
 date: '2010-08-27'
 permalink: /gamefreak-staff/entry-196/
 categories:
@@ -34,12 +34,12 @@ gf_writers:
 - ja: ユーリー
   zh: 尤里
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer29-d96552.jpg
-gf_entry_title: 【工作日志】2010年宝可梦搜索者体验
+gf_entry_title: 【工作日志】2010年宝可梦搜寻号BW体验
 gf_original_title: ポケモンサーチャーBW
-gf_translation_title: 【工作日志】2010年宝可梦搜索者体验
+gf_translation_title: 【工作日志】2010年宝可梦搜寻号BW体验
 translation_available: true
-summary: 尤里记录乘坐宝可梦搜索者BW的体验，介绍探索之旅中捷克罗姆与莱希拉姆的震撼魅力。
-translation_status: openai-machine-translated
+summary: 尤里分享搭乘“宝可梦搜寻号BW”宣传巴士的体验，介绍探索之旅中雷希拉姆与捷克罗姆的震撼气势及车身涂装，并预告《宝可梦 黑·白》发售。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ポケモンサーチャーBW
@@ -53,43 +53,45 @@ entities:
     - "宝可梦 黑·白"
   organizations:
     - "Game Freak"
+  events:
+    - "宝可梦搜寻号BW"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
 大家好，我是ユーリー（尤里）！
 
-大家已经体验过宝可梦搜索者BW了吗？<br>
+大家已经体验过“宝可梦搜寻号BW”了吗？<br>
 
-我也去乘坐体验过了哦？！！
+我也去乘坐体验过了哦——！！
 
-对于接下来打算体验的朋友来说，这会变成剧透，<br>
+对于接下来打算去体验的朋友来说，剧透可就不好了，<br>
 
-所以没法告诉大家详细内容，<br>
+所以没法透露详细内容，<br>
 
-不过，还是可以稍微享受一下《宝可梦黑／白》的世界哦。<br>
+但可以稍微提前感受一下《宝可梦 黑·白》的世界哦。<br>
 
-不管怎么说，探索之旅中的莱希拉姆和捷克罗姆，气势实在太震撼了！<br>
+最重要的是，探索之旅中的雷希拉姆和捷克罗姆，气势实在太震撼了！<br>
 
-巴士（搜索者）的配色也非常厉害！！
+巴士（搜索者）的涂装也非常厉害！！
 
-如果有人觉得“好像有点感兴趣……”的话，<br>
+如果大家觉得“好像有点感兴趣……”，<br>
 
-巴士会前往大家住处附近的地标或购物广场，<br>
+这辆巴士会开到大家住处附近的地标建筑或购物中心，<br>
 
-所以请大家一定一定要来参加体验哦♪<br>
+请一定一定要来参加体验哦♪<br>
 
 详细日程请参阅[这里](http://www.pokemon.co.jp/event/about/searcher/index.html)！
 
-距离9月18日发售的《宝可梦黑／白》，已经没剩多少时间了。<br>
+距离9月18日发售的《宝可梦 黑·白》，已经近在咫尺了。<br>
 
 敬请期待哦！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/196/100827yuli-0859d2cc.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/196/100827yuli-0859d2cc.jpg" alt="ゼクロム" loading="lazy"></a></figure><br>
 
-捷克罗姆，很帅气吧！<br>
+捷克罗姆真帅气呀！<br>
 
-另一侧是莱希拉姆哦。
+另一侧是雷希拉姆哦。
 
 <br>
 </div>

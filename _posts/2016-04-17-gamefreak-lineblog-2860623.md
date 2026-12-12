@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016名古屋宝可梦中心幕后
+title: 【日记】2016名古屋宝可梦中心休息室
 date: '2016-04-17'
 permalink: /gamefreak-director/lineblog-2860623/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2860623
-gf_entry_title: 【日记】2016名古屋宝可梦中心幕后
+gf_entry_title: 【日记】2016名古屋宝可梦中心休息室
 gf_original_title: ポケモンセンターナゴヤ（控室）
 gf_archive: 2016-04
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【日记】2016名古屋宝可梦中心幕后
+gf_translation_title: 【日记】2016名古屋宝可梦中心休息室
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一探访名古屋宝可梦中心，发现工作人员准备的精巧留言礼物，并分享现场的惊喜与感谢。
-description: 增田顺一探访名古屋宝可梦中心，发现工作人员准备的精巧留言礼物，并分享现场的惊喜与感谢。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心名古屋休息室里，发现工作人员仿照20周年纪念卡创作的致敬色纸与19个留言精灵球，惊喜之余也晒出与店长的合影。
+description: 增田顺一在宝可梦中心名古屋休息室里，发现工作人员仿照20周年纪念卡创作的致敬色纸与19个留言精灵球，惊喜之余也晒出与店长的合影。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターナゴヤ（控室）
@@ -38,21 +38,22 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心名古屋
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">最近真是托大家的福</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">竟然有了休息室……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最近很感激</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每次都为我准备了休息室……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">又一次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">放着高品质的东西</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">水准超高的作品</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">摆在里面！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这个</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家看得出来吗？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家看得出是什么吗？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -78,7 +79,7 @@ entities:
 <br>
 
 
-答案是……
+正确答案是……
 
 <br>
 
@@ -119,18 +120,18 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">仔细看，仔细看！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">色纸上，赤红变成了增田</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘变成了可达鸭！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">替身也是！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">连替身也变了！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心名古屋的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">工作人员们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">附上留言的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有宝可梦中心名古屋的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位工作人员</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">写满留言的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">19个精灵球！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想法和团队感</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">创意和凝聚力</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">都太棒了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -140,9 +141,9 @@ entities:
 <br>
 
 
-工作人员们
-承蒙照顾了！
-谢谢你们！
+各位工作人员
+多谢你们的关照！
+非常感谢！
 
 <br>
 
@@ -159,16 +160,16 @@ entities:
 <br>
 
 
-（附赠）
-宝可梦中心名古屋的
-店长和我！
+（小花絮）
+和宝可梦中心名古屋的
+店长合影！
 
 <br>
 
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2860623/004-640270844a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2860623/004-640270844a.webp" alt="" loading="lazy" width="727" height="669"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（不是体育老师哦w！）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（可不是体育老师哦，哈哈！）</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

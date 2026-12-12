@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 136
-gf_entry_title: 【节目预告】宝可梦节目亮相
+gf_entry_title: 【节目预告】亮相《宝可梦☆星期天》
 gf_archive: 2009-02
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田将在2月15日的宝可梦节目中短暂出镜，《白金》导演和几位开发成员也可能登场，欢迎大家关注。
-gf_translation_title: 【节目预告】宝可梦节目亮相
-gf_translation_summary: 增田将在2月15日的宝可梦节目中短暂出镜，《白金》导演和几位开发成员也可能登场，欢迎大家关注。
+summary: 增田顺一预告自己将在2月15日播出的《宝可梦☆星期天》中短暂出镜，《宝可梦 白金》导演川内丸及几位开发成员也会登场，欢迎大家关注。
+gf_translation_title: 【节目预告】亮相《宝可梦☆星期天》
+gf_translation_summary: 增田顺一预告自己将在2月15日播出的《宝可梦☆星期天》中短暂出镜，《宝可梦 白金》导演川内丸及几位开发成员也会登场，欢迎大家关注。
 search: true
 source:
   title: 増田部長のめざめるパワー 第136回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-136
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -48,21 +48,23 @@ entities:
 
 ## 中文译文
 
-2月15日（星期日）的[宝可梦☆星期天](http://www.tv-tokyo.co.jp/anime/pokemon_sunday/)节目里
+请关注下期《宝可梦☆星期天》！
 
-我也会稍微露个脸！
+在2月15日（周日）播出的[《宝可梦☆星期天》](http://www.tv-tokyo.co.jp/anime/pokemon_sunday/)里，
 
-《白金》的导演川内丸也会出场！
+我会稍微露个脸哦！
 
-另外，（如果没有被剪掉的话）开发团队应该也会有几位露脸！
+《宝可梦 白金》的导演川内丸也会出场！
+
+另外，（如果没有被剪掉的话）应该还会有几位开发成员一同出镜！
 
 如果大家能多少感受到我们公司的氛围，我就很开心了！
 
-不过话说回来……真是什么企划都有啊……
+不过话说回来……真是各种各样的企划都有啊……
 
 千万不要错过！！！
 
-那就这样。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

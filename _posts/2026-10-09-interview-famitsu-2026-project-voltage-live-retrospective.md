@@ -69,9 +69,9 @@ entities:
   - 宝可梦 feat. 初音未来 VOLTAGE Live!
   - 宝可梦 feat. 初音未来 Project VOLTAGE High↑
   - 宝可梦 feat. 初音未来 Project VOLTAGE 18 Types/Songs
-  - 宝可梦传说 Z-A
-  - 宝可梦 朱／紫
-  - 宝可梦 黑2／白2
+  - Pokémon LEGENDS Z-A
+  - 宝可梦 朱·紫
+  - 宝可梦 黑2·白2
   - 伏特攻击
   - 螺旋旋律
   - Facade Question

@@ -36,6 +36,8 @@ summary: Creatures 宝可梦 CG 工作室角色模型师 S.H. 回顾从实习到
 entities:
   people: []
   works: []
+  organizations:
+  - Creatures
 workflow:
   fetch: live
   translation: deepseek-chat

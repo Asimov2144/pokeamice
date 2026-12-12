@@ -49,7 +49,7 @@ entities:
   - 宝可梦竞技场
   - 宝可梦圆形竞技场
   organizations:
-  - GAME FREAK
+  - Game Freak
   - Official Nintendo Magazine
 workflow:
   fetch: live

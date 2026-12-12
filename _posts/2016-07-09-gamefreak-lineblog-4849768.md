@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年法国初体验
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录法国之行中一连串难忘的“第一次”：从屋顶会议、参观展会到抓到呆呆兽和见证足球狂欢。
-description: 记录法国之行中一连串难忘的“第一次”：从屋顶会议、参观展会到抓到呆呆兽和见证足球狂欢。
+translation_status: proofread
+summary: 增田顺一回顾本次法国之行中接连遇到的诸多“第一次”，包括在酒店屋顶开会、在埃菲尔铁塔用《Pokémon GO》捉到呆呆兽、登台并参观Japan Expo 2016、见证2016年欧洲杯半决赛后的球迷狂欢，以及首次登上凯旋门。
+description: 增田顺一回顾本次法国之行中接连遇到的诸多“第一次”，包括在酒店屋顶开会、在埃菲尔铁塔用《Pokémon GO》捉到呆呆兽、登台并参观Japan Expo 2016、见证2016年欧洲杯半决赛后的球迷狂欢，以及首次登上凯旋门。
 search: true
 source:
   title: 増田順一 公式ブログ · 初めて！
@@ -35,18 +35,23 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - Japan Expo 2016
+  - 2016年欧洲杯
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这次的法国</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">又是满满的第一次经历</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这次的法国之行</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">依然满是第一次的体验</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/001-743bae6e55.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/001-743bae6e55.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-在令人心情舒畅的酒店屋顶开会，还是第一次（笑）
+在惬意舒适的酒店屋顶开会，还是头一回（笑）
 
 
 <br>
@@ -56,7 +61,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/002-eb645f216e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/002-eb645f216e.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
-在这个地方拍摄，还是第一次！
+在这个地方拍照，还是第一次！
 
 
 
@@ -67,7 +72,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/003-56cd117530.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/003-56cd117530.webp" alt="" loading="lazy" width="358" height="638"></a></figure>
 
-在埃菲尔铁塔用宝可梦 GO 抓到呆呆兽，也是第一次！
+在埃菲尔铁塔用《Pokémon GO》捉到呆呆兽，也是第一次！
 
 
 
@@ -87,7 +92,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/005-a5d6f41479.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/005-a5d6f41479.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-第一次！登上 Japan Expo 的舞台！
+第一次！登上Japan Expo的舞台！
 
 <br>
 
@@ -95,7 +100,7 @@ entities:
 
 
 
-<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/006-efc0bcd65e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/006-efc0bcd65e.webp" alt="" loading="lazy" width="621" height="840"></a></figure>第一次！参观 Japan Expo！
+<figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/006-efc0bcd65e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/006-efc0bcd65e.webp" alt="" loading="lazy" width="621" height="840"></a></figure>第一次！参观Japan Expo！
 
 
 <br>
@@ -108,7 +113,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/007-c2c0f21750.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/007-c2c0f21750.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-在第一次去的店里吃了海鲜拼盘！
+在第一次去的店里吃了法式海鲜拼盘！
 
 
 <br>
@@ -118,11 +123,11 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/008-373fc2d0c1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/008-373fc2d0c1.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-还有因 EURO2016 半决赛获胜而沸腾的人们！
+还有为2016年欧洲杯半决赛获胜而沸腾的人群！
 
-爆竹和汽车喇叭一个劲儿地响，确实挺吵的（笑）
+虽然爆竹和汽车喇叭响个不停，确实挺吵的（笑）
 
-第一次看到法国人因为足球如此兴奋！
+但我还是第一次见到法国人因为足球如此狂热！
 
 
 <br>
@@ -132,7 +137,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/009-883b2fb903.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/009-883b2fb903.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-爬啊爬啊爬上螺旋楼梯之后……
+爬了好久好久的螺旋楼梯之后……
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4849768/010-7a9b4d757e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4849768/010-7a9b4d757e.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -143,7 +148,7 @@ entities:
 
 
 <br>
-↑点击进入视频！
+↑点击观看视频！
 
 
 <br>
@@ -153,10 +158,10 @@ entities:
 <br>
 
 
-好多好多的
-第一次经历
-就这样与我相遇，
-度过了美好时光！
+邂逅了许许多多的
+“第一次”，
+度过了一段
+非常美好的时光！
 
 <br>
 
@@ -166,7 +171,7 @@ entities:
 
 
 大家也
-去找找看
+试着去寻找属于自己的
 “第一次！”吧！
 
 <br>
@@ -176,9 +181,9 @@ entities:
 <br>
 
 
-其实你会发现，
+你会发现，
 这样的经历
-意外地多！
+其实意外地多哦！
 
 <br>
 
@@ -194,7 +199,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

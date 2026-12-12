@@ -36,7 +36,7 @@ entities:
   works:
   - 宝可梦 红·绿
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: message
   version: '2019-12-11'

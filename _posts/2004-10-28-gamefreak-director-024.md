@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 24
-gf_entry_title: 【开发日记】红宝石蓝宝石中的特别角色
+gf_entry_title: 【开发日记】《宝可梦 红宝石·蓝宝石》中的特别角色
 gf_archive: 2004-10
 gf_categories:
 - 日記
-summary: 增田顺一回忆在《红宝石》《蓝宝石》开发末期，将女儿名字化作琉璃市小桐的特别留言。
-gf_translation_title: 【开发日记】红宝石蓝宝石中的特别角色
-gf_translation_summary: 增田顺一回忆在《红宝石》《蓝宝石》开发末期，将女儿名字化作琉璃市小桐的特别留言。
+summary: 增田顺一回忆在《宝可梦 红宝石·蓝宝石》开发末期，以女儿的名字悄悄加入琉璃市的小桐并写下寄托心愿的台词。
+gf_translation_title: 【开发日记】《宝可梦 红宝石·蓝宝石》中的特别角色
+gf_translation_summary: 增田顺一回忆在《宝可梦 红宝石·蓝宝石》开发末期，以女儿的名字悄悄加入琉璃市的小桐并写下寄托心愿的台词。
 search: true
 source:
   title: 増田部長のめざめるパワー 第24回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-024
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 5
 glossary_missing_targets: []
 entities:
@@ -48,43 +48,43 @@ entities:
 
 丰缘地区琉璃市的小桐。
 
-我写下了那段留言。
+她的台词是我写的。
 
-送树果的留言，基本上都是我写的，
+游戏里送树果的台词，基本都是我写的，
 
-不过，小桐可是特别的。
+不过，小桐对我来说很特别。
 
-在临近完成时，我偷偷地把她加了进去。
+在游戏临近完成时，我悄悄拜托工作人员把她加了进去。
 
 其实……
 
-“小桐”是我女儿的名字，她出生于九月。
+“小桐”其实取自我女儿的名字，她是9月出生的。
 
-所以，我也把自己的愿望寄托在那段留言里了。
+所以，我也把自己的心愿寄托在了那段台词里。
 
-当时《红宝石》《蓝宝石》已经基本完成，工作主要是
+当时《宝可梦 红宝石·蓝宝石》已经基本完成，主要在进行调试工作，
 
-调试，不过还有很多事情要决定，
+但仍然还有不少需要决定的事项，
 
-甚至在妻子努力生女儿的过程中（我在旁陪产），手机邮件也会传过来，
+甚至在妻子努力生下女儿、我在一旁陪产的时候，手机上也不断收到邮件，
 
-“关于××，采用这样的设定可以吗？”
+“关于××，采用这样的规格可以吗？”
 
-之类的。
+大概就是这样。
 
-从各种意义上说，那是一次充满紧张感的经历。
+从各种意义上来说，那真是一段充满紧张感的经历啊。
 
-明明希望它传达到，却偏偏传达不了。之类的，
+明明盼着能传到，却偏偏传不到；
 
-明明不希望传达到，却偏偏传达了。之类的，
+明明不用传过来，却偏偏传到了——
 
-这种事情，很有意思对吧。
+像这样的事，还挺有意思的吧。
 
-PS：时间过得真快，女儿也两岁了。
+PS：时间过得真快，女儿也满两岁了。
 
-　　　也就是说，《红宝石》《蓝宝石》也两岁了。
+也就是说，《宝可梦 红宝石·蓝宝石》也两岁了呢。
 
-那么，先这样。
+那么，下次见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

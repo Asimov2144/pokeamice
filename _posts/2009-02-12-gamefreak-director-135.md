@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 135
-gf_entry_title: 【开发日记】白金北美版即将发售
+gf_entry_title: 【开发日记】《宝可梦 白金》北美版即将发售
 gf_archive: 2009-02
 gf_categories:
 - ポケモン
-summary: 《宝可梦 白金》即将在北美发售，增田顺一分享英文版宣传带来的新鲜感，并透露接受采访及官网即将开放的消息。
-gf_translation_title: 【开发日记】白金北美版即将发售
-gf_translation_summary: 《宝可梦 白金》即将在北美发售，增田顺一分享英文版宣传带来的新鲜感，并透露接受采访及官网即将开放的消息。
+summary: 《宝可梦 白金》即将在北美发售，增田顺一分享看到英文版包装与宣传时的兴奋心情，并透露接受媒体采访及官网即将上线的消息。
+gf_translation_title: 【开发日记】《宝可梦 白金》北美版即将发售
+gf_translation_summary: 《宝可梦 白金》即将在北美发售，增田顺一分享看到英文版包装与宣传时的兴奋心情，并透露接受媒体采访及官网即将上线的消息。
 search: true
 source:
   title: 増田部長のめざめるパワー 第135回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-135
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -50,39 +50,39 @@ entities:
 
 游戏将于3月22日发售！
 
-3月22日，《白金》将在北美发售！
+3月22日，《宝可梦 白金》将在北美发售！
 
 [http://www.pokemon.com/](http://www.pokemon.com/)
 
-看着英文版的包装和宣传资料，
+看着英文版的包装和宣传，
 
-感觉《白金》又拥有了另一副面孔，真让人兴奋！
+感觉《白金》像是又有了另一副面孔，真让人兴奋！
 
 请大家期待北美版吧！
 
 对了，前几天……
 
-我接受了 NINTENDO POWER 和 ign.com 的采访，
+我接受了《NINTENDO POWER》和 ign.com 的相关采访，
 
-其中还有些相当有意思的问题……
+其中还有不少相当有意思的问题……
 
-也很期待最后会写成什么样的报道！
+最后会写成什么样的报道，我也很期待！
 
 啊，对了，
 
 [http://www.PokemonPlatinum.com/](http://www.PokemonPlatinum.com/)
 
-也马上就要开放了。
+也马上就要上线了。
 
-2009年也请大家继续支持我！
+2009年也请大家多多支持！
 
 <img src="/assets/images/gamefreak-director/archive/135/multi/090212_01.jpg" alt="" loading="lazy">
 
-皮丘也请大家多多支持！
+皮丘也请大家多多关照！
 
 <img src="/assets/images/gamefreak-director/archive/135/multi/090212_02.jpg" alt="" loading="lazy">
 
-下回再见噜！
+下回再见咯！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

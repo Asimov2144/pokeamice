@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2017安纳海姆超市见闻
+title: 【日记】2017阿纳海姆超市见闻
 date: '2017-09-08'
 permalink: /gamefreak-director/lineblog-9297286/
 categories:
@@ -20,7 +20,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9297286
-gf_entry_title: 【日记】2017安纳海姆超市见闻
+gf_entry_title: 【日记】2017阿纳海姆超市见闻
 gf_original_title: なんやろ？
 gf_archive: 2017-09
 gf_categories: []
@@ -31,11 +31,11 @@ gf_source_tags:
 - 食材
 - 料理
 - メキシコ料理
-gf_translation_title: 【日记】2017安纳海姆超市见闻
+gf_translation_title: 【日记】2017阿纳海姆超市见闻
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一逛访安纳海姆长滩附近的超市，面对陌生食材和成堆辣椒，连连感叹这次见闻十分刺激。
-description: 增田顺一逛访安纳海姆长滩附近的超市，面对陌生食材和成堆辣椒，连连感叹这次见闻十分刺激。
+translation_status: proofread
+summary: 增田顺一探访阿纳海姆长滩附近一家以西班牙语标价的超市，面对成堆的墨西哥辣椒、酸浆番茄、仙人掌果与各式陌生蔬果连连好奇发问，直呼这是历次海外逛超市中最刺激的一次，并打算改天去尝尝墨西哥料理。
+description: 增田顺一探访阿纳海姆长滩附近一家以西班牙语标价的超市，面对成堆的墨西哥辣椒、酸浆番茄、仙人掌果与各式陌生蔬果连连好奇发问，直呼这是历次海外逛超市中最刺激的一次，并打算改天去尝尝墨西哥料理。
 search: true
 source:
   title: 増田順一 公式ブログ · なんやろ？
@@ -50,76 +50,76 @@ entities:
   - LINE BLOG
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">在安纳海姆</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">长滩附近的一家超市里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">连标签都不是英语！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为离墨西哥很近，所以是西班牙语！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">阿纳海姆</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">长滩附近的一家超市</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">连价签都不是英语！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为离墨西哥很近，所以全是西班牙语！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">摆放着的食品</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">货架上摆放的食品</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">也全都是些没见过的东西！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9297286/001-88a217b54b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9297286/001-88a217b54b.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2367.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这啥呀</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">像酸浆番茄之类的东西（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">闻起来是番茄味的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是啥呀</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像酸浆番茄一样的东西（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">闻起来是番茄的味道！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9297286/002-c8d3dd5620.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9297286/002-c8d3dd5620.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2368.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这啥呀</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">像仙人掌之类的东西（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是啥呀</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像仙人掌一样的东西（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9297286/003-4079e21ea2.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9297286/003-4079e21ea2.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2369.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">啊</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个可是超级辣的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">小辣椒！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">啊，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这个就是超辣的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">墨西哥辣椒！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也太多了吧（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这也太多了吧（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9297286/004-4bd36ab3ea.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9297286/004-4bd36ab3ea.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2370.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这啥呀？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">好多东西都搞不懂（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是啥呀？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">好多东西都认不出来（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9297286/005-604acba052.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9297286/005-604acba052.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2371.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这啥呀</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">长了毛的什么东西（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是啥呀</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">长着毛的不明东西（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9297286/006-1f4e24e821.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9297286/006-1f4e24e821.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2372.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这啥呀</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">像南瓜之类的东西（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是啥呀</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像南瓜一样的东西（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <br>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9297286/007-9ccd9f33a0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9297286/007-9ccd9f33a0.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2373.JPG" loading="lazy" width="1200" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然怎么看都</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">像一块厚厚的仙人掌（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">某种食材（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然怎么看都只像</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">厚实的仙人掌（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">反正是某种食材（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9297286/008-d8d7aedc1e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9297286/008-d8d7aedc1e.webp" alt="_var_mobile_Media_DCIM_132APPLE_IMG_2374.JPG" loading="lazy" width="1200" height="1600"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">各种辣辣辣的东西</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">齐聚一堂</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">某种辣的东西（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">某种辣东西（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">每次去不同的国家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都会说想去看看超市</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后让人带我去</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但这次的超市</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">刺激得不得了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每次去不同的国家，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我都会说想逛逛超市</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请人顺路带我去看看，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不过这次的超市</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是相——当刺激（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">基本上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">几乎什么都不知道（笑）</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真想知道到底是什么味道——！（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">几乎</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">全都没认出来是什么（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">好想知道到底是什么味道啊——！（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">墨西哥料理</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下次去吃吃看吧（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">下次找机会去尝尝吧（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

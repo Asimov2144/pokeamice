@@ -63,7 +63,7 @@ entities:
   - OLM
   - 小学馆
   - 任天堂
-  - GAME FREAK
+  - Game Freak
   - 四季剧团
 parallel_items:
 - type: "heading"

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年电压与宝可梦
+title: 【创作】2016年电压与宝可梦设计
 date: '2016-06-24'
 permalink: /gamefreak-director/lineblog-4177709/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4177709
-gf_entry_title: 【日记】2016年电压与宝可梦
+gf_entry_title: 【创作】2016年电压与宝可梦设计
 gf_original_title: 電圧
 gf_archive: 2016-06
 gf_categories:
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【日记】2016年电压与宝可梦
+gf_translation_title: 【创作】2016年电压与宝可梦设计
 translation_available: true
-translation_status: openai-machine-translated
-summary: 从各国电压谈到日本家电与宝可梦设计，增田顺一感叹取舍如何让特色更加鲜明。
-description: 从各国电压谈到日本家电与宝可梦设计，增田顺一感叹取舍如何让特色更加鲜明。
+translation_status: proofread
+summary: 增田顺一从美英与日本的电压差异聊起，谈到安全优先催生出日本家电技术，并类比《宝可梦 红·绿》时期在内存受限下以鲜明剪影塑造宝可梦设计的经历。
+description: 增田顺一从美英与日本的电压差异聊起，谈到安全优先催生出日本家电技术，并类比《宝可梦 红·绿》时期在内存受限下以鲜明剪影塑造宝可梦设计的经历。
 search: true
 source:
   title: 増田順一 公式ブログ · 電圧
@@ -35,6 +35,8 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 红·绿
   organizations:
   - Game Freak
   - LINE BLOG
@@ -43,7 +45,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4177709/001-68d26479eb.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4177709/001-68d26479eb.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-美国的插座插孔长度不同！
+美国插座左右插孔的长度不同！
 
 
 <br>
@@ -62,79 +64,79 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">电压越高</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">越能发挥力量！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">电压越高，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">越能发挥出强劲动力！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就像汽车所说的扭矩一样</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明明如此</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日本却是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">100 V</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就像汽车里的扭矩一样</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">确实</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">即便如此，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">日本却采用</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">100伏</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">毫无疑问，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">英国的电器</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">更能发挥功率！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">能发挥出更强的功率！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">但是……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">250 V这种电压很危险！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">250 V的电压其实很危险！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日本是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">湿度很高</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">水很多的国家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">建筑也多为木造</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">日本是个</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">湿度高、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">水资源丰富的国家，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">建筑过去也多为木造</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因此</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">出于安全考虑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">似乎变成了100 V</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因此，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">出于安全考量，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">似乎才定为了100 V</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也不知道是不是多亏了这个</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在100 V下</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">诞生了功率强劲的家电产品！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">冰箱　洗衣机</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">吸尘器　空调</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽说不知是否托此之福，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在100 V的条件下，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">却诞生了性能强劲的家电产品！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">日本技术之所以提高</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">冰箱、洗衣机</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">吸尘器、空调</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">推动日本技术进步的，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">或许正是优先考虑安全的结果</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">也说不定呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦红·绿的时代</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没有足够的内存容量</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在《宝可梦 红·绿》的时代，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没有充裕的内存容量</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">即使只有很少的像素点</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了让角色更加鲜明</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">仅凭轮廓也能辨认</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">各具特色的宝可梦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">哪怕只用极少的像素点，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为了让角色形象鲜明突出，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那些仅凭剪影就能辨认、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各具特色的宝可梦们</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就这样诞生了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">优先考虑某件事</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就会让另一件事更加突出！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为优先选择了某一方面，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">另一方面的特质反倒更加凸显！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">总觉得很不可思议呢！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

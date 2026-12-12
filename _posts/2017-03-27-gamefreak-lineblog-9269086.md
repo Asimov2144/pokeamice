@@ -33,9 +33,9 @@ gf_source_tags:
 - インフィオラータ
 gf_translation_title: 【活动】2017年三轩茶屋花朵皮卡丘
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一冒雨来到三轩茶屋，和大家一起铺放花瓣，完成巨大的皮卡丘花毯，还与嘉宾欢乐互动。
-description: 增田顺一冒雨来到三轩茶屋，和大家一起铺放花瓣，完成巨大的皮卡丘花毯，还与嘉宾欢乐互动。
+translation_status: proofread
+summary: 增田顺一冒雨来到三轩茶屋，与世田谷区区长、花毯画企划人藤川靖彦及到场民众齐心协力铺放花瓣，耗时两小时完成巨幅皮卡丘花毯，并在完工后与嘉宾立花Fire及Under Graph的真户原直人欢乐互动。
+description: 增田顺一冒雨来到三轩茶屋，与世田谷区区长、花毯画企划人藤川靖彦及到场民众齐心协力铺放花瓣，耗时两小时完成巨幅皮卡丘花毯，并在完工后与嘉宾立花Fire及Under Graph的真户原直人欢乐互动。
 search: true
 source:
   title: 増田順一 公式ブログ · 花ピカ！
@@ -45,59 +45,63 @@ source:
 entities:
   people:
   - 增田顺一
+  - 藤川靖彦
+  - 立花Fire
+  - 真户原直人
   organizations:
   - Game Freak
   - LINE BLOG
+  - Under Graph
 ---
 
 <br>
 <div class="gf-lineblog-line gf-lineblog-line--center">地点是三轩茶屋</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">冷得连呼出的气息都变成白色</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">冷得连呼出的气都变成了白雾</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">而且还下着雨</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">仿佛要把这样的寒冷吹散一样</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">仿佛要把这股寒意一扫而空，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家精神满满地</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">做了花朵皮卡丘！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一起制作了花朵皮卡丘！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/001-cb4f61437d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/001-cb4f61437d.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9872.JPG" loading="lazy" width="1478" height="1108"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢大家到场！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">谢谢前来参加的各位！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在打底的皮卡丘上……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在皮卡丘的底图上……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/002-ae46db5d7b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/002-ae46db5d7b.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9873.PNG" loading="lazy" width="1183" height="1600"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不断放上花瓣！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一点点铺上花瓣！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/003-92ebe1ce58.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/003-92ebe1ce58.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9881.JPG" loading="lazy" width="768" height="1024"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">拉近看，花瓣是不是更容易看清呢</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">拉近来看，花瓣是不是看得更清楚呢？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/004-e75c3b6fcc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/004-e75c3b6fcc.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9874.PNG" loading="lazy" width="1600" height="1183"></a></figure><br>
-<div class="gf-lineblog-line gf-lineblog-line--center">世田谷区区长</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">花毯藤川先生</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有我增田</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一起放上花瓣！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">世田谷区区长、</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">花毯画企划的藤川先生，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有增田，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">都一起来铺放花瓣！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">两小时后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">2小时后</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">齐心协力</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">完成！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大功告成！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/005-218711bf02.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/005-218711bf02.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9861.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">完成之后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">聊了一会儿</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和大家简单聊了几句</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/006-5eab59af60.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/006-5eab59af60.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9875.JPG" loading="lazy" width="1108" height="1478"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">嘉宾还有</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">担任嘉宾的还有</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">立花Fire君</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">以及Under Graph的真户原先生！</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/007-c5b21bbee9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/007-c5b21bbee9.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9876.JPG" loading="lazy" width="1478" height="1108"></a></figure><br>
@@ -107,22 +111,22 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">立花Fire君</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">向我发起挑战了！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">居然向我发起了对战挑战！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/008-b861dcb289.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/008-b861dcb289.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9869.JPG" loading="lazy" width="1600" height="1200"></a></figure><br></div>
 <br>
-<div class="gf-lineblog-line gf-lineblog-line--center">果然很逗（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">果然还是那么逗（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/009-8dc32fb705.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/009-8dc32fb705.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9868.JPG" loading="lazy" width="1202" height="1600"></a></figure><br>
-<div class="gf-lineblog-line gf-lineblog-line--center">就他一个人穿得很单薄（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且就他一个人穿得那么单薄（笑）</div>
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9269086/010-5ffa664450.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9269086/010-5ffa664450.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9871.JPG" loading="lazy" width="1600" height="1200"></a></figure><br>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">三轩茶屋的星期日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">度过了美好的一段时光！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在三轩茶屋的这个星期天，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">度过了一段美好的时光！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>

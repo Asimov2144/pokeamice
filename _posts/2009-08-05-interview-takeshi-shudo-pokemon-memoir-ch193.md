@@ -60,7 +60,7 @@ entities:
   - OLM
   - 小学馆
   - 任天堂
-  - GAME FREAK
+  - Game Freak
   - 皮克斯
   - 吉卜力
 parallel_items:

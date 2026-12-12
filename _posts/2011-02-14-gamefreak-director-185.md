@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 185
-gf_entry_title: 【开发日记】2011年黑白巡回活动
+gf_entry_title: 【开发日记】旧金山之行与《宝可梦 黑·白》巡回活动
 gf_archive: 2011-02
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田抵达旧金山接受《黑白》采访，参观恶魔岛并体验巡回活动，终于坐上憧憬已久的宣传卡车。
-gf_translation_title: 【开发日记】2011年黑白巡回活动
-gf_translation_summary: 增田抵达旧金山接受《黑白》采访，参观恶魔岛并体验巡回活动，终于坐上憧憬已久的宣传卡车。
+summary: 增田顺一抵达旧金山接受《宝可梦 黑·白》媒体采访，顺道游览恶魔岛与金门大桥，并探访圣何塞的巡回活动，如愿登上了憧憬已久的宣传卡车。
+gf_translation_title: 【开发日记】旧金山之行与《宝可梦 黑·白》巡回活动
+gf_translation_summary: 增田顺一抵达旧金山接受《宝可梦 黑·白》媒体采访，顺道游览恶魔岛与金门大桥，并探访圣何塞的巡回活动，如愿登上了憧憬已久的宣传卡车。
 search: true
 source:
   title: 増田部長のめざめるパワー 第185回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-185
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -42,7 +42,7 @@ entities:
   organizations:
     - "Game Freak"
   events:
-    - "宝可梦黑·白巡回活动"
+    - "宝可梦 黑·白 巡回活动"
 
 ---
 
@@ -54,9 +54,9 @@ entities:
 
 从伦敦过来花了11个小时……真远啊……
 
-在旧金山这两天，我要接受满满当当的《黑／白》采访！
+在旧金山这两天，我要满满当当地接受《宝可梦 黑·白》的媒体采访！
 
-然后……在那之前……
+不过……在那之前……
 
 先好好享受一下旧金山。
 
@@ -68,7 +68,7 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/185/ja/2011_02_14_03.jpg" alt="" loading="lazy">
 
-↑增田和海狮都在这里！！
+↑我和海狮——它们真的在这里！！
 
 <img src="/assets/images/gamefreak-director/archive/185/ja/2011_02_14_04.jpg" alt="" loading="lazy">
 
@@ -76,23 +76,23 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/185/ja/2011_02_14_05.jpg" alt="" loading="lazy">
 
-↑像两年前来《白金》时一样，又经过金门大桥！好大！真帅！
+↑像两年前为了《宝可梦 白金》来访时一样，又经过金门大桥！好大！真帅气！
 
-然后，我还去参加了《宝可梦黑／白》巡回活动！
+然后，我还去探访了《宝可梦 黑·白》巡回活动！
 
-[ﾂ?http://www.pokemon.com/us/news/bw_mall_tour-2011-01-10/](http://www.pokemon.com/us/news/bw_mall_tour-2011-01-10/)
+[http://www.pokemon.com/us/news/bw_mall_tour-2011-01-10/](http://www.pokemon.com/us/news/bw_mall_tour-2011-01-10/)
 
 <img src="/assets/images/gamefreak-director/archive/185/ja/2011_02_14_06.jpg" alt="" loading="lazy">
 
 地点是在圣何塞。
 
-终于坐上了那辆我一直憧憬的卡车……
+终于，要登上那辆憧憬已久的卡车了……
 
 <img src="/assets/images/gamefreak-director/archive/185/ja/2011_02_14_08.jpg" alt="" loading="lazy">
 
 ↑坐上去啦！！！
 
-我喜欢卡车，甚至把它放进了《黑／白》里！
+我太喜欢卡车了，甚至都把它放进了《宝可梦 黑·白》里！
 
 <img src="/assets/images/gamefreak-director/archive/185/ja/2011_02_14_07.jpg" alt="" loading="lazy">
 
@@ -106,17 +106,17 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/185/ja/2011_02_14_11.jpg" alt="" loading="lazy">
 
-↑商场里还在销售小物件！试玩版、动画、电影，还有集章活动也都安排上了！现场人气超旺！
+↑商场里还在售卖周边商品！试玩版、动画、电影，还有集章活动也都在举办！现场大获成功，人气超旺！
 
 <img src="/assets/images/gamefreak-director/archive/185/ja/2011_02_14_12.jpg" alt="" loading="lazy">
 
-↑捷克罗姆和莱希拉姆。大到感觉都能坐上去！
+↑捷克罗姆和雷希拉姆。大到感觉都能骑上去了！
 
-听说接下来会把所有东西重新装进两辆卡车，前往下一个目的地！！
+听说接下来要把所有东西重新装进两辆卡车，前往下一个目的地！！
 
 加油啊，卡车司机师傅！！！
 
-下回再见呀！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 176
-gf_entry_title: 【发售倒计时】2010年宝可梦黑白活动
+gf_entry_title: 【发售倒计时】《宝可梦 黑·白》发售前2日与相关活动预告
 gf_archive: 2010-09
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦黑白即将发售，增田分享倒计时的紧张心情，并介绍相关采访、麦当劳联动、活动与特别影片。
-gf_translation_title: 【发售倒计时】2010年宝可梦黑白活动
-gf_translation_summary: 宝可梦黑白即将发售，增田分享倒计时的紧张心情，并介绍相关采访、麦当劳联动、活动与特别影片。
+summary: 《宝可梦 黑·白》发售前2天，增田顺一分享倒计时之际紧张到做噩梦的心情，并汇总介绍任天堂《社长问》专访、台场宝可梦BW麦当劳联动、宝可梦中心东京新品以及六本木新城活动与特别影片。
+gf_translation_title: 【发售倒计时】《宝可梦 黑·白》发售前2日与相关活动预告
+gf_translation_summary: 《宝可梦 黑·白》发售前2天，增田顺一分享倒计时之际紧张到做噩梦的心情，并汇总介绍任天堂《社长问》专访、台场宝可梦BW麦当劳联动、宝可梦中心东京新品以及六本木新城活动与特别影片。
 search: true
 source:
   title: 増田部長のめざめるパワー 第176回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-176
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -39,6 +39,7 @@ entities:
     - "岩田聪"
   works:
     - "宝可梦 黑·白"
+    - "社长问"
   organizations:
     - "Game Freak"
     - "任天堂"
@@ -46,7 +47,7 @@ entities:
     - "麦当劳"
     - "东京电视台"
   events:
-    - "宝可梦祭典！Best Wishes"
+    - "宝可梦祭！超级愿望"
 
 ---
 
@@ -54,45 +55,45 @@ entities:
 
 ## 中文译文
 
-还有２天！！
+只剩2天了！！
 
 倒计时已经开始了！！
 
 [http://www.pokemon.co.jp/](http://www.pokemon.co.jp/)
 
-现在距离发售日还有　３１：２５：５７
+现在距离发售日还有 31:25:57
 
-不知怎么的，有点紧张……（笑）
+莫名有点紧张……（笑）
 
-昨晚还梦见谁都不肯买……（汗）
+昨晚甚至梦见没有一个人来买……（汗）
 
-不不。
+不对不对。
 
-调整好心情！
+打起精神来！
 
-任天堂网站上的《社长问问》已经公开了ＢＷ版。
+任天堂官网上的《社长问》已经公开了《宝可梦 黑·白》篇。
 
-我回答岩田社长的问题时，聊得还挺深入的！
+回答岩田社长的问题时，我聊得还挺深入的！
 
 [http://www.nintendo.co.jp/ds/irbj/index.html](http://www.nintendo.co.jp/ds/irbj/index.html)
 
-９月１８日（星期六）宝可梦黑·白发售！！
+9月18日（周六），《宝可梦 黑·白》正式发售！！
 
-台场的麦当劳变成“宝可梦ＢＷ麦当劳”了！
+台场的麦当劳变身成“宝可梦BW麦当劳”了！
 
-这当然得一大早去看看了！
+这可不得一大早去看看嘛！
 
 [http://www.mcd-holdings.co.jp/news/2010/promotion/promo0914b.html](https://web.archive.org/web/20100917151607/http://www.mcd-holdings.co.jp/news/2010/promotion/promo0914b.html)
 
-宝可梦中心东京好像也已经备齐新的小物件了！
+宝可梦中心东京似乎也已经上齐了全新周边商品！
 
-我要去领取预订好的ＢＷ了！
+我也要去领取之前预约好的《宝可梦 黑·白》！
 
 [http://www.pokemon.co.jp/info/2010/08/p100813_01.html](https://web.archive.org/web/20100902011332/http://www.pokemon.co.jp/info/2010/08/p100813_01.html)
 
-９月２３日（星期四）六本木新城举办活动！！
+9月23日（周四），六本木新城还将举办活动！！
 
-宝可梦祭典！Best Wishes
+宝可梦祭！超级愿望
 
 [http://www.tv-tokyo.co.jp/anime/pokemon_bw/](http://www.tv-tokyo.co.jp/anime/pokemon_bw/)
 
@@ -100,19 +101,19 @@ entities:
 
 [http://www.tv-tokyo.co.jp/](http://www.tv-tokyo.co.jp/)
 
-宝可梦搜索者ＢＷ也会来！
+宝可梦搜寻号BW也会到场！
 
-还没乘坐过的人一定要去试试！
+还没坐过的朋友一定要去体验一下！
 
-特别影片正在公开！
+特别影片正在公开中！
 
 [http://www.pokemon.co.jp/event/about/searcher/index.html?a001=main](https://web.archive.org/web/20100823072420/http://www.pokemon.co.jp/event/about/searcher/index.html?a001=main)
 
 气氛越来越热烈了！！
 
-宝可梦黑·白的相关情报和活动也
+《宝可梦 黑·白》的各项情报与活动，
 
-请大家尽情期待吧！！
+也请大家尽情享受哦！！
 
 下回再见啦！
 

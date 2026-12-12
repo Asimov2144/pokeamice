@@ -49,8 +49,8 @@ entities:
   - Pokemon Center
   - Pokemon Local Acts（宝可梦地方应援）
   organizations:
-  - 株式会社ポケモン
-  - ポケモンセンター株式会社
+  - 宝可梦公司
+  - 宝可梦中心株式会社
 parallel_items:
 - type: image
   src: /assets/img/interviews/pokemon-recruit-designer/topimg.webp

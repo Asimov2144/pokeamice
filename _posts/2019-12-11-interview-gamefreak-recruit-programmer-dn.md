@@ -38,7 +38,7 @@ entities:
   - D.N.
   works: []
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: interview-pg-dn
   version: '2019-12-11'

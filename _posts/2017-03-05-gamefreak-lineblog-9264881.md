@@ -37,9 +37,9 @@ gf_source_tags:
 - お祝い
 gf_translation_title: 【日记】2017年母亲七十七岁生日
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一记录母亲七十七岁生日，与家人临时聚餐，并写下对母亲长久以来的感激与敬意。
-description: 增田顺一记录母亲七十七岁生日，与家人临时聚餐，并写下对母亲长久以来的感激与敬意。
+translation_status: proofread
+summary: 增田顺一记录3月5日母亲77岁“喜寿”生日，与妹妹和父母临时相约前往东户冢的“木岛”聚餐，并写下对母亲长久以来守护家庭的感激与敬意。
+description: 增田顺一记录3月5日母亲77岁“喜寿”生日，与妹妹和父母临时相约前往东户冢的“木岛”聚餐，并写下对母亲长久以来守护家庭的感激与敬意。
 search: true
 source:
   title: 増田順一 公式ブログ · 77
@@ -57,23 +57,23 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9264881/001-a967fe1ad4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9264881/001-a967fe1ad4.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9607.JPG" loading="lazy" width="665" height="884"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">小时候叫她妈妈</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">后来渐渐不再这么叫</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">变成了“那个啊”之类（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">后来渐渐就不这么叫了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">改口成了“那个啊”之类（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">长大以后</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不知从什么时候起</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">叫她老妈</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开始这样称呼她</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也不知道过了多少年</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">开始这么叫她</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不知不觉已经过了多少年呢</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天是3月5日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">老妈</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">老妈的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">77岁生日</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">听说叫作“喜寿”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">听说这叫作“喜寿”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -81,21 +81,21 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">临时决定一起吃饭！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9264881/002-d6deac0bb0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9264881/002-d6deac0bb0.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9609.PNG" loading="lazy" width="1600" height="1183"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们去了东户冢的“木岛”！那里有活鱼池，鱿鱼也很好吃！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我们去了东户冢的“木岛”餐厅！那里还有活鱼池，鱿鱼也特别好吃！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">老妈是个非常顾家的人</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">做饭又快又好吃，完美！一流！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">打扫得一尘不染！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">每天洗衣服！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一直守护着这个家！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">做饭又快又好吃，简直完美！手艺一流！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">屋子也打扫得一尘不染！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">衣服也是每天必洗！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一直悉心守护着这个家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9264881/003-12c715500d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9264881/003-12c715500d.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9605.JPG" loading="lazy" width="795" height="738"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">老爸也</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总是说老妈最棒</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总是夸老妈最棒，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我也真的觉得</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">她是一位</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">非常棒的母亲！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常了不起的母亲！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -104,19 +104,19 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">谢谢你！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我一直心怀感激！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9264881/004-c0938e66b0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9264881/004-c0938e66b0.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9608.JPG" loading="lazy" width="868" height="576"></a></figure><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">对 SNOW 兴致勃勃的老妈（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对SNOW兴致勃勃的老妈（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今后也要</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">长命百岁，过上快乐的人生</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">呀！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">长命百岁，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">过上快乐的人生哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">怀着感激与敬意</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这份心情</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">带着满满的感激与敬意</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">献上这份心意</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">顺一</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

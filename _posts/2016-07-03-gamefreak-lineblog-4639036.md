@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016香港宝可梦大会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一首次来到香港，观光缆车、夜景与街景，并在宝可梦大会开幕式上和皮卡丘登台。
-description: 增田顺一首次来到香港，观光缆车、夜景与街景，并在宝可梦大会开幕式上和皮卡丘登台。
+translation_status: proofread
+summary: 增田顺一首次造访香港，乘坐缆车观光大佛、市区电脑商场与夜景，次日作为神秘嘉宾携皮卡丘登台香港宝可梦全国联赛开幕式，并向观众推介《宝可梦 太阳·月亮》。
+description: 增田顺一首次造访香港，乘坐缆车观光大佛、市区电脑商场与夜景，次日作为神秘嘉宾携皮卡丘登台香港宝可梦全国联赛开幕式，并向观众推介《宝可梦 太阳·月亮》。
 search: true
 source:
   title: 増田順一 公式ブログ · 初！香港！
@@ -37,37 +37,42 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂香港
+  events:
+  - 宝可梦世界锦标赛
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">初次来到香港！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">昨天7月2日（周六）一大早的航班</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我来到香港啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">昨天7月2日（周六）乘一大早的航班</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来到香港啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从羽田机场出发，4个半小时！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从羽田机场过来4个半小时！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦世界大会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">通往宝可梦世界大会</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">World Championships 2016</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">的全国联赛大会</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">首次在香港举办啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">的全国联赛</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">首次在香港举办！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而我作为这场活动开幕式的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我正是这场开幕式的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">神秘嘉宾！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4639036/001-355c91ddbc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4639036/001-355c91ddbc.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-从船上看到的是香港岛！
+从船上望见的就是香港岛！
 
 
 <br>
@@ -79,14 +84,14 @@ entities:
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">昨天到达机场后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去香港观光啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">昨天抵达机场后，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就去香港观光啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">乘坐了足足要坐20多分钟的长途缆车</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">坐了足足要20多分钟的超长缆车</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4639036/003-cb2bdda66d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4639036/003-cb2bdda66d.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-参观了巨大的佛像
+参观了巨大的大佛
 
 <br>
 
@@ -95,7 +100,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4639036/004-770ff433e7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4639036/004-770ff433e7.webp" alt="" loading="lazy" width="360" height="480"></a></figure>
 
-在能量点沐浴能量
+在能量圣地沐浴了一番能量
 
 <br>
 
@@ -119,7 +124,7 @@ entities:
 <br>
 
 
-去了市区……
+接着去了市区……
                 <br>
 
 
@@ -130,7 +135,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4639036/007-943ab0670e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4639036/007-943ab0670e.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-像秋叶原一样、卖着好多游戏的街机厅
+像秋叶原一样、卖着好多游戏的商场
 
 <br>
 
@@ -139,7 +144,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4639036/008-d69aa070ce.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4639036/008-d69aa070ce.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-还去了电影里经常出现的、印象中的香港地点
+还去了电影里常出现的那种印象中的香港街景
 
 <br>
 
@@ -148,9 +153,9 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4639036/009-e581f2ef41.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4639036/009-e581f2ef41.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-总之，街上的大楼数量实在惊人！
+总之，城里的高楼数量实在惊人！
 
-听说香港没有地震！
+听说香港没有地震呢！
 
 
 <br>
@@ -163,7 +168,7 @@ entities:
 
 
 
-山前就是成片的大楼！自然与建筑的和谐融合！
+山前便是高楼林立！自然与建筑的和谐交融！
 
 
 <br>
@@ -175,7 +180,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4639036/012-c32bf39294.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4639036/012-c32bf39294.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-夜景也很美！
+夜景也美极了！
 
 <br>
 
@@ -186,17 +191,17 @@ entities:
 <br>
 
 
-就是这样……
+就这样……
 
-去了几个地方
+逛了好几个地方，
 
-在香港观光后的第二天
+在香港观光后的第二天——
 
-今天
+也就是今天，
 
 我在大会开幕式上
 
-和皮卡丘一起登台！
+和皮卡丘一起登台了！
 
 
 <br>
@@ -213,9 +218,9 @@ entities:
 
 
 
-大家介绍了
+向大家
 
-我去观光的地方！
+介绍了我去观光的地方！
 
 <br>
 
@@ -236,7 +241,7 @@ entities:
 
 
 然后
-还介绍了《宝可梦 太阳／月亮》！
+还介绍了《宝可梦 太阳·月亮》！
 
 <br>
 
@@ -255,31 +260,31 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4639036/017-4b8ee1a3d6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4639036/017-4b8ee1a3d6.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-还介绍了任天堂香港亲手制作的可达鸭！
+还介绍了任天堂香港手工制作的可达鸭！
 
 
 <br>
 
 
 
-因为工作安排
+因为工作关系
                         
-我现在就要回日本了
+我现在就要回日本了，
                         
-没办法看到大会结束
+没办法把大会看到最后，
 
 <br>
 
 
-香港的大家
-请好好享受大会吧！
+香港的各位，
+请尽情享受大会吧！
 
 <br>
 
 
 <br>
 
-下回再见啦！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

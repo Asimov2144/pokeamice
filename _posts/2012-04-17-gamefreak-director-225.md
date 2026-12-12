@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 225
-gf_entry_title: 【开发日记】宝可梦黑2白2即将发售
+gf_entry_title: 【开发日记】《宝可梦 黑2·白2》发售日确定并开启预约
 gf_archive: 2012-04
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦黑2白2确定于6月23日发售并开启预订。增田介绍版本推荐、店铺特典，以及宝可梦中心限定赠品。
-gf_translation_title: 【开发日记】宝可梦黑2白2即将发售
-gf_translation_summary: 宝可梦黑2白2确定于6月23日发售并开启预订。增田介绍版本推荐、店铺特典，以及宝可梦中心限定赠品。
+summary: 增田顺一宣布《宝可梦 黑2·白2》定于6月23日发售并开启预约，转述本作总监海野隆雄关于版本选择的建议，并介绍店铺预约特典及宝可梦中心双版本预约附赠的井部真那全新绘制插画。
+gf_translation_title: 【开发日记】《宝可梦 黑2·白2》发售日确定并开启预约
+gf_translation_summary: 增田顺一宣布《宝可梦 黑2·白2》定于6月23日发售并开启预约，转述本作总监海野隆雄关于版本选择的建议，并介绍店铺预约特典及宝可梦中心双版本预约附赠的井部真那全新绘制插画。
 search: true
 source:
   title: 増田部長のめざめるパワー 第225回
@@ -29,15 +29,15 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/04/index.html
   source_type: official_blog
 gf_archive_id: masuda-225
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
   people:
-    - "海野"
     - "增田顺一"
-    - "井部"
+    - "海野隆雄"
+    - "井部真那"
   works:
     - "宝可梦 黑2·白2"
     - "宝可梦 黑·白"
@@ -53,59 +53,58 @@ entities:
 
 《宝可梦 黑2·白2》的发售日
 
-确定为6月23日（星期六），现在也已经开始接受预订了！！！
+已确定为6月23日（周六），预约也正式开启了！！！
 
-虽然这是DS游戏，但在3DS上也能玩！！
+虽然本作是DS游戏，但在3DS上也能游玩！！
 
-另外，虽然标题里有“2”，
+此外，尽管标题里带有“2”，
 
-但无论是没有玩过前作《宝可梦 黑·白》的人，
+但无论是没有玩过前作《宝可梦 黑·白》的朋友，
 
-还是第一次玩宝可梦的人，
+还是第一次游玩宝可梦的新玩家，
 
-当然也都能玩得开心！
+当然也都能充分享受其中的乐趣！
 
-这次担任总监的海野，
+关于“玩过《宝可梦 黑》的人，推荐选哪个版本呢？”
 
-对于“玩过黑版的人，推荐哪个版本呢？”这个问题——
+这个在我的推特上也有很多人问起的问题，
 
-这是增田的推特上也经常有人问到的问题——
+我去请教了这次担任总监的海野，
 
-我去问了他，
+他是这么回答的：
 
-他是这么说的：
+“玩过《宝可梦 黑》的玩家，
 
-“玩过黑版的人，
-
-　如果再玩黑2，就能体会到其中的不同，所以推荐黑2！！”
+再玩《宝可梦 黑2》就能体会到两作之间的变化，所以推荐《宝可梦 黑2》！！”
 
 不过，
 
-他也说：
+他也补充道：
 
-“因为两个版本都能玩得开心，所以两个都推荐哦！”
+“两个版本都很好玩，所以两边都推荐哦！”
 
 （笑）
 
-这次根据预订的店铺不同，特典好像也会有所区别，
+这次根据预约店铺的不同，附赠的特典好像也不一样，
 
-感兴趣的话，请去确认一下经销店的信息吧！
+感兴趣的朋友请记得查看各经销店的情报哦！
 
 [http://www.pokemon.co.jp/ex/b2w2_reserve/](https://web.archive.org/web/20120417214629/http://www.pokemon.co.jp/ex/b2w2_reserve/)
 
-啊，顺便一提，如果在宝可梦中心同时预订两款游戏，
+啊，顺便一提，如果在宝可梦中心同时预约两款版本，
 
-还会附赠 GAME FREAK 的井部先生亲自绘制的新插画哦。
+还会附赠 GAME FREAK 的井部真那全新绘制的插画哦。
 
-工作人员倾尽全力制作的
+全体员工倾尽全力打造的
 
 《宝可梦 黑2·白2》，
 
-马上就能送到大家手中了！！
+很快就能送到大家手中了！！
 
 敬请期待！！
 
-下回再见呀！
+Ciao！
+
 《宝可梦 黑2·白2》官方网站
 
 [http://www.pokemon.co.jp/ex/b2w2/?a001=msign](http://www.pokemon.co.jp/ex/b2w2/?a001=msign)

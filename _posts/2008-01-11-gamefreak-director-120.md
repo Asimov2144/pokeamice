@@ -18,9 +18,9 @@ gf_entry_title: 【日记】生日蛋糕与星巴克拿铁
 gf_archive: 2008-01
 gf_categories:
 - 日記
-summary: 生日将至，工作人员送上巧克力蛋糕和星巴克大杯拿铁，让我大呼美味并感激不已。
+summary: 增田顺一生日将至，开发团队工作人员提前送上巧克力蛋糕与星巴克中杯拿铁为他庆生，令他大呼美味、感激不已。
 gf_translation_title: 【日记】生日蛋糕与星巴克拿铁
-gf_translation_summary: 生日将至，工作人员送上巧克力蛋糕和星巴克大杯拿铁，让我大呼美味并感激不已。
+gf_translation_summary: 增田顺一生日将至，开发团队工作人员提前送上巧克力蛋糕与星巴克中杯拿铁为他庆生，令他大呼美味、感激不已。
 search: true
 source:
   title: 増田部長のめざめるパワー 第120回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2008/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-120
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -45,19 +45,19 @@ entities:
 
 ## 中文译文
 
-没想到！！
+真没想到！！
 
-现在！工作人员给我庆祝生日了！！
+就在刚刚！工作人员们给我庆祝生日了！！
 
-我明天过生日！！
+明天就是我的生日！！
 
-巧克力蛋糕和星巴克的 Tall 号拿铁！！
+巧克力蛋糕和星巴克的中杯（Tall）拿铁！！
 
-超级好吃——！！
+超级美味——！！
 
-感激万分！！
+感激不尽！！
 
-谢谢！！
+谢谢大家！！
 
 <img src="/assets/images/gamefreak-director/archive/120/ja/120a1.jpg" alt="" loading="lazy"><img src="/assets/images/gamefreak-director/archive/120/ja/120c1.jpg" alt="" loading="lazy"><img src="/assets/images/gamefreak-director/archive/120/ja/120b1.jpg" alt="" loading="lazy">
 

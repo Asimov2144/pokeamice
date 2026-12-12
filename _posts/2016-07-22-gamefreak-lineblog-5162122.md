@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦GO日本上线
+title: 【活动】2016年《Pokémon GO》日本上线
 date: '2016-07-22'
 permalink: /gamefreak-director/lineblog-5162122/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 5162122
-gf_entry_title: 【活动】2016年宝可梦GO日本上线
+gf_entry_title: 【活动】2016年《Pokémon GO》日本上线
 gf_original_title: Pokémon GO 日本リリースしました！
 gf_archive: 2016-07
 gf_categories:
 - Pokémon GO
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦GO日本上线
+gf_translation_title: 【活动】2016年《Pokémon GO》日本上线
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录《宝可梦GO》在日本上线的喜悦，感谢等待已久的玩家，并提醒大家外出游玩时遵守规则与礼仪。
-description: 记录《宝可梦GO》在日本上线的喜悦，感谢等待已久的玩家，并提醒大家外出游玩时遵守规则与礼仪。
+translation_status: proofread
+summary: 增田顺一宣布自己负责世界观构建、游戏设计与音乐的《Pokémon GO》正式在日本上线，分享与Niantic CEO约翰·汉克共同录制的开发者寄语视频，感谢耐心等待的玩家并提醒大家外出游玩时遵守规则与礼仪。
+description: 增田顺一宣布自己负责世界观构建、游戏设计与音乐的《Pokémon GO》正式在日本上线，分享与Niantic CEO约翰·汉克共同录制的开发者寄语视频，感谢耐心等待的玩家并提醒大家外出游玩时遵守规则与礼仪。
 search: true
 source:
   title: 増田順一 公式ブログ · Pokémon GO 日本リリースしました！
@@ -35,16 +35,18 @@ source:
 entities:
   people:
   - 增田顺一
+  - 约翰·汉克
   works:
   - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - Niantic
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">日本的各位</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让大家久等了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让大家久等了，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的非常抱歉</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
@@ -52,8 +54,8 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Pokemon GO</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也在日本上线了！
+<div class="gf-lineblog-line gf-lineblog-line--center">《Pokémon GO》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也在日本正式上线了！
     <br>
 
 <br></div>
@@ -61,19 +63,19 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://youtu.be/hdpYBEJMfy0" target="_blank" rel="noopener">开发者寄语</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这是Niantic CEO John Hanke先生和</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">GAME FREAK的Masuda发来的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这是Niantic CEO约翰·汉克先生与</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Game Freak增田发来的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">寄语</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br>
 由我</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">负责世界观构建、游戏设计和音乐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">的这部作品</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">负责世界观构建、游戏设计与音乐的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这部作品</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
-日本的大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能够将它带给大家
+终于能将它</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">送到日本的各位手中，
     <br>
 真的非常开心！
     <br></div>
@@ -82,16 +84,16 @@ entities:
 <br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">出门去
+<div class="gf-lineblog-line gf-lineblog-line--center">希望大家能走出家门，
     <br>
-遵守规则和礼仪</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">希望大家能尽情享受！</div>
+遵守规则与礼仪，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">尽情享受游戏的乐趣！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">向所有一直等待的各位</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">致以感谢</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">谨向所有耐心等待的各位</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">致以诚挚的感谢</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -100,21 +102,21 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下载请从这里开始↓</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://www.pokemongo.jp" target="_blank" rel="noopener">Pokemon GO官方网站</a></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">下载请点击这里↓</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://www.pokemongo.jp" target="_blank" rel="noopener">《Pokémon GO》官方网站</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">- 补充说明 -</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">- 附言 -</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">上一篇博客</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《关于Pokemon GO》中</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">给我留言的各位</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我全都认真读过了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">感谢大家提出宝贵意见
+<div class="gf-lineblog-line gf-lineblog-line--center">《关于Pokémon GO》下</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">留言的各位，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我都一一拜读过了，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">感谢大家提出的宝贵意见
     <br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

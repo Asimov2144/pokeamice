@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 237
-gf_entry_title: 【开发日记】2013年宝可梦全球同步发售
+gf_entry_title: 【开发日记】历时七年实现《宝可梦 X·Y》全球同步发售
 gf_archive: 2013-06
 gf_categories:
 - ポケモン
-summary: 历经约七年，宝可梦本地化工作终于完成，X·Y将于全球同日发售，让全世界玩家共同体验发现未知的兴奋。
-gf_translation_title: 【开发日记】2013年宝可梦全球同步发售
-gf_translation_summary: 历经约七年，宝可梦本地化工作终于完成，X·Y将于全球同日发售，让全世界玩家共同体验发现未知的兴奋。
+summary: 增田顺一回顾历时约七年重构多语言本地化体系的艰辛历程，感慨《宝可梦 X·Y》将于2013年10月12日全球同步发售，让全世界玩家共同体验发现未知时的心动与兴奋。
+gf_translation_title: 【开发日记】历时七年实现《宝可梦 X·Y》全球同步发售
+gf_translation_summary: 增田顺一回顾历时约七年重构多语言本地化体系的艰辛历程，感慨《宝可梦 X·Y》将于2013年10月12日全球同步发售，让全世界玩家共同体验发现未知时的心动与兴奋。
 search: true
 source:
   title: 増田部長のめざめるパワー 第237回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2013/06/index.html
   source_type: official_blog
 gf_archive_id: masuda-237
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -46,13 +46,13 @@ entities:
 
 ## 中文译文
 
-将日语翻译成各国语言的本地化工作。
+将日语翻译为各国语言的本地化工作。
 
-重新构建本地化的方法和组织架构。
+重新构建这套本地化流程与组织架构。
 
-在相关各家公司以及许多人的协助下，
+在相关各家公司以及众多人士的鼎力协助下，
 
-历时约7年，我们终于完成了这项工作。
+历时约7年，我们终于达成了这一目标。
 
 <p class="gf-director-spacer"></p>
 
@@ -60,25 +60,25 @@ entities:
 
 <p class="gf-director-spacer"></p>
 
-这或许听起来很简单，
+这听起来或许很简单，
 
-但对于宝可梦这款RPG来说，文本、各种名称、设定数量之多，以及全球统一名称的存在，
+但对于《宝可梦》这样一款拥有海量文本、各类名称、庞大设定，还要兼顾全球统一名称的RPG来说，
 
-如果没有参与其中的众多人士所付出的创意与努力，
+如果没有众多参与其中的人士倾注心血与创意，
 
-是绝不可能完成的。
+是绝对无法实现的。
 
-日语，
+日语文本，
 
-逐渐变成英语、法语、意大利语、德语、西班牙语和韩语。
+化作了英语、法语、意大利语、德语、西班牙语和韩语。
 
-剧本、名称、设定、本地化，
+剧情、名称、设定、本地化——
 
-参与其中的每一位，真的都辛苦了。
+参与其中的每一位，一定都付出了难以想象的辛劳。
 
-大家完成了一项真正出色的工作。
+大家完成了一项无比出色的工作。
 
-然后。
+于是。
 
 <p class="gf-director-spacer"></p>
 
@@ -86,29 +86,30 @@ entities:
 
 <p class="gf-director-spacer"></p>
 
-《宝可梦X·Y》将于全球同步发售。
+《宝可梦 X·Y》将在全球同步发售。
 
-也就是说，全世界都会在同一天发售。
+全世界将在同一天迎来它的发售。
 
-比如说，你去钓鱼，
+打个比方，当你去钓鱼的时候，
 
 钓上来一条谁都没见过的鱼，
 
-就算上网搜索也查不到，
+即使上网搜索也查不到任何资料，
 
-心里既紧张又兴奋。
+心里既忐忑又雀跃。
 
-我希望全世界的人都能体会到这样的心情。
+我希望全世界的人们都能体会到这份心情。
 
-这个愿望，终于有望实现了。
+这个愿望，终于即将成为现实。
 
-这将是一个伟大梦想的实现。
+这将是一个宏大梦想的实现。
 
-2013年10月12日，《宝可梦》将进化到下一个阶段。
+2013年10月12日，《宝可梦》将进化至全新的阶段。
 
-大家敬请期待。
+各位，敬请期待。
 
-下回再见呀！
+Ciao！
+
 <p class="gf-director-spacer"></p>
 
 

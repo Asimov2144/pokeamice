@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 192
-gf_entry_title: 【开发日记】2011年初访韩国，出席《宝可梦 黑·白》韩国版发售活动
+gf_entry_title: 【开发日记】初访韩国，出席《宝可梦 黑·白》韩国版发售活动
 gf_archive: 2011-04
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田顺一 2011 年 4 月第一次到韩国，出席韩国版《宝可梦 黑·白》发售活动：宝可梦韩国办公室、签名会，以及明洞街头写着“我们是你们的朋友”的声援旗帜。
-gf_translation_title: 【开发日记】2011年初访韩国，出席《宝可梦 黑·白》韩国版发售活动
-gf_translation_summary: 增田顺一 2011 年 4 月第一次到韩国，出席韩国版《宝可梦 黑·白》发售活动：宝可梦韩国办公室、签名会，以及明洞街头写着“我们是你们的朋友”的声援旗帜。
+summary: 增田顺一于2011年4月首次到访韩国，出席韩国版《宝可梦 黑·白》发售活动，记录了韩国美食、宝可梦韩国办公室、签名会，以及明洞街头写着“我们是你们的朋友”的声援旗帜。
+gf_translation_title: 【开发日记】初访韩国，出席《宝可梦 黑·白》韩国版发售活动
+gf_translation_summary: 增田顺一于2011年4月首次到访韩国，出席韩国版《宝可梦 黑·白》发售活动，记录了韩国美食、宝可梦韩国办公室、签名会，以及明洞街头写着“我们是你们的朋友”的声援旗帜。
 search: true
 source:
   title: 増田部長のめざめるパワー 第192回
@@ -29,9 +29,9 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/04/index.html
   source_type: official_blog
 gf_archive_id: masuda-192
-translation_status: deepseek-machine-translated
+translation_status: proofread
 ja_source_note: 日文原文是 31 张附韩文对照的文字图片；2026-10-05 用 qwen3.8-max 转写两遍，分歧逐张对照原图核定（原文笔误照录），补回此前漏收的 tx03–05；中文据转写由 DeepSeek 初译，人工改正三处
-proofread_confidence: null
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -41,8 +41,6 @@ entities:
     - "宝可梦 黑·白"
   organizations:
     - "Game Freak"
-    - "任天堂"
-    - "Creatures"
     - "宝可梦韩国"
   events:
     - "宝可梦 黑·白 韩国发售活动"
@@ -53,29 +51,29 @@ entities:
 
 ## 中文译文
 
-你好。
+你好（Annyeonghaseyo）。
 
 4月21日，韩国版《宝可梦 黑·白》发售了。
 
-为了出席那场活动，我第一次踏上了我一直想去的韩国！！
+为了出席那场发售活动，我第一次踏上了自己一直想去的韩国！！
 
-从东京羽田，飞往韩国金浦机场。
+从东京羽田飞往韩国金浦机场。
 
-一路驱车飞奔，直奔市中心。
+一路驱车疾驰，直奔市中心。
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192a.jpg" alt="" loading="lazy">
 
-途中，经过了好几座美丽的桥。
+途中经过了好几座美丽的桥。
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192b.jpg" alt="" loading="lazy">
 
 和东京别无二致的高楼群。
 
-说到韩国，那就是好吃的料理！！
+说到韩国，那当然是美味料理！！
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192c.jpg" alt="" loading="lazy">
 
-先填饱肚子。于是，我吃了活章鱼！！它还在动。。不过。。。
+先填饱肚子。于是，我吃了活章鱼！！它还在动……不过……
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192d.jpg" alt="" loading="lazy">
 
@@ -87,7 +85,7 @@ entities:
 
 员工们正干劲十足地工作着！
 
-上到楼顶，竟有这样绝佳的景色。
+上到楼顶，眼前是如此绝佳的景色。
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192f.jpg" alt="" loading="lazy">
 
@@ -103,15 +101,15 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192i.jpg" alt="" loading="lazy">
 
-从酒店望出去的景色也很棒。高楼大厦真帅。
+从酒店望出去的景色也很棒。高楼大厦真帅气。
 
-接着，发售日21日一大早。前往活动会场。
+接着，发售日21日一大早，前往活动会场。
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192j.jpg" alt="" loading="lazy">
 
 时间是早上9点。
 
-排队参加签名会的人们，据说从8点30分左右就开始排了。
+据说来排签名会的大家从8点30分左右就开始排队了。
 
 天这么冷，谢谢你们！！
 
@@ -123,11 +121,11 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192k.jpg" alt="" loading="lazy">
 
-初始三只宝可梦的玩偶装登场！！
+最初的3只宝可梦玩偶装登场！！
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192l.jpg" alt="" loading="lazy">
 
-首先，是打招呼。
+首先，向大家打招呼。
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/omb.jpg" alt="" loading="lazy">
 
@@ -135,7 +133,7 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192m.jpg" alt="" loading="lazy">
 
-莱希拉姆和捷克罗姆。中间的桌子就是增田举办签名会的座位。
+雷希拉姆和捷克罗姆。中间的桌子就是我举办签名会的座位。
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/omc.jpg" alt="" loading="lazy">
 
@@ -143,35 +141,35 @@ entities:
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192n.jpg" alt="" loading="lazy">
 
-韩文由元音、辅音、元音构成，据说记住之后马上就能读。
+韩文由元音、辅音、元音构成，据说记住之后很快就能读出来。
 
 (마=ma, 스=su, 다=da)
 
-增田的韩文初体验，就是写下一位女粉丝的名字！
+我第一次写韩文，就是写下一位女粉丝的名字！
 
-韩国的宝可梦粉丝们非常亲切，热情地迎接了我。
+韩国的宝可梦粉丝们非常亲切，热情温暖地迎接了我。
 
 也谢谢你们送来的许多信件和画作！！
 
-我从大家那里得到了许多创作好作品的能量！！
+我从大家那里获得了许多创作好作品的能量！！
 
 今后我也会继续努力！
 
-活动结束后，我去明洞，看到了这样的旗帜。
+活动结束后，我去了明洞，看到了这样一面旗帜。
 
 “日本的各位，请不要放弃。请加油。
 
-　我们是你们的朋友。”
+我们是你们的朋友。”
 
 <img src="/assets/images/gamefreak-director/archive/192/ja/192o.jpg" alt="" loading="lazy">
 
 我非常感动。
 
-韩国的各位，谢谢你们！
+韩国的各位，非常感谢你们！
 
-谢谢！
+谢谢（Kamsahamnida）！
 
-再见！
+Ciao！
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

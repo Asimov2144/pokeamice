@@ -118,13 +118,13 @@ source:
   url: https://as.com/meristation/2016/12/12/noticias/1481540400_157864.html
 entities:
   people:
-  - "大森滋"
-  - "增田顺一"
+  - 大森滋
+  - 增田顺一
   works:
   - 宝可梦 钻石·珍珠
   - 宝可梦 太阳·月亮
   organizations:
-  - GAME FREAK
+  - Game Freak
   - MeriStation
   - 任天堂
 workflow:

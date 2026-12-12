@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2007年GAME FREAK宝可梦卡牌赛
 gf_original_title: ポケモンカードゲーム大会！
 gf_translation_title: 【工作日志】2007年GAME FREAK宝可梦卡牌赛
 translation_available: true
-summary: GAME FREAK员工下班后齐聚会议室，举行宝可梦卡牌社内赛，看看冠军卡组和历代优胜者留下的名字。
-translation_status: openai-machine-translated
+summary: 小玛记录 GAME FREAK 员工下班后齐聚会议室举办宝可梦卡牌社内赛的盛况，并介绍全胜夺冠的纳吉与历届冠军卡组名称。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ポケモンカードゲーム大会！
@@ -56,37 +56,37 @@ entities:
   - 宝可梦卡牌游戏社内赛
 ---
 <div data-gf-language-panel="zh-CN">
-初次见面。我是规划师マー（小玛）。
+初次见面，我是策划マー（小玛）。
 
-前些日子，GAME FREAK举办了宝可梦卡牌游戏社内赛。<br>
+前些日子，GAME FREAK 举办了宝可梦卡牌游戏的社内大赛。<br>
 
-下班后，卡牌族们陆陆续续聚到了会议室。
+下班后，牌友们陆陆续续聚到了会议室。
 
 会议室一下子就变成了比赛会场！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/38/ma01-977f290b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/38/ma01-977f290b.jpg" alt="カード大会（１）" loading="lazy"></a></figure><br>
 
-连对战垫都铺好了，十分专业。
+连对战垫都铺得整整齐齐，十分有模有样。<br>
 
-皮卡丘和卡比兽在后面守望着比赛。
+后面还有皮卡丘和卡比兽在守望着比赛。
 
-话说回来，平日晚上说一句“来打牌吧！”<br>
+话说回来，工作日晚上喊一句“来打牌吧！”<br>
 
-就能聚来这么多人，也只有游戏公司才会有这种事吧。<br>
+就能聚来这么多人，或许也只有游戏公司才会有这种事吧。<br>
 
-能轻轻松松和一大群人一起玩游戏，マー真幸福！
+能随随便便就和一大群人一起玩游戏，マー真幸福！
 
-这次全胜夺冠的是程序员なぎー（纳吉）！<br>
+这次由程序员なぎー（纳吉）以全胜战绩夺冠！<br>
 
-这是他第二次参赛就取得的辉煌战果。真让人羡慕！<br>
+才第二次参赛就创下这样的佳绩。真叫人羡慕！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/38/ma02-1c022bdc.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/38/ma02-1c022bdc.jpg" alt="カード大会優勝者！" loading="lazy"></a></figure><br>
 
-なぎー低调地举起冠军奖杯。
+なぎー低调地举起冠军奖杯。<br>
 
-明明心里其实开心得不得了！真是的，这家伙！
+明明心里开心得不得了！真是的，这家伙、这家伙——
 
-顺带一提，奖杯上挂着的许多缎带上<br>
+顺带一提，奖杯上系着的许多缎带上，<br>
 
 写着历届冠军的名字和卡组名称。
 
@@ -94,23 +94,23 @@ entities:
 
 “香气四溢的妙蛙先生卡组”<br>
 
-“用传送丢进弃牌区的路卡纳斯卡组”<br>
+“瞬移弃牌·路卡幸福蛋卡组”<br>
 
-“烈火的喷火龙卡组”<br>
+“烈火喷火龙卡组”<br>
 
-“烧荒农业烈焰猴卡组”<br>
+“刀耕火种烈焰猴卡组”<br>
 
-“关于水边的事尽管放心♪卡组”<br>
+“有关水的事尽管放心♪卡组”<br>
 
-“一口吞光卡组”
+“一口吞下尖牙笼卡组”
 
-嗯？？怎么样……<br>
+嗯——感觉如何呢……<br>
 
-既有外面流行的卡组，<br>
+既有市面上流行的热门卡组，<br>
 
-也会有稍微有点奇特的卡组夺冠吧。
+也有一些略微奇特的卡组夺冠呢。
 
-真希望有一天自己的名字也能刻在这里啊——！
+真希望有一天，我也能把自己的名字刻在这里啊——！
 
 <br>
 </div>

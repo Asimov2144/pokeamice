@@ -592,7 +592,7 @@ entities:
   organizations:
   - Game Freak
   - Creatures
-  - The Pokémon Company
+  - 宝可梦公司
 original_lang: ja
 summary: "CGWORLD 2017年7月号专访GAME FREAK与Creatures，解析《宝可梦 太阳·月亮》的3D资产管线。海野隆雄、大森滋、氏家淳子、畠祐贵、中广健吾、植松俊介介绍了多项核心机制：GAME FREAK自研游戏引擎实现人物与宝可梦同屏对战，削减10%处理负荷；宝可梦资产总量超1000只，其中140余只为全新制作，并新增行走与奔跑动作；单只模型约1万至2万多边形、关节上限110根、单张贴图最大256×512；三社借助Alienbrain、Redmine及双周例会协同，并配套开发了Windows模型查看器与集成型招式编辑器。"
 dek: "三社协作下的《宝可梦 太阳·月亮》3D资产管线与自研引擎"

@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 110
-gf_entry_title: 【节目预告】挑战宝可梦星期天所长
+gf_entry_title: 【节目预告】与《宝可梦☆星期天》戈尔戈所长对战
 gf_archive: 2007-10
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田顺一分享与《宝可梦☆星期天》戈尔戈所长对战的经历，节目中还将公布结果并送出礼物。
-gf_translation_title: 【节目预告】挑战宝可梦星期天所长
-gf_translation_summary: 增田顺一分享与《宝可梦☆星期天》戈尔戈所长对战的经历，节目中还将公布结果并送出礼物。
+summary: 增田顺一预告自己与《宝可梦☆星期天》戈尔戈所长的对战将在10月14日节目中播出，届时还会揭晓结果并送出礼物。
+gf_translation_title: 【节目预告】与《宝可梦☆星期天》戈尔戈所长对战
+gf_translation_summary: 增田顺一预告自己与《宝可梦☆星期天》戈尔戈所长的对战将在10月14日节目中播出，届时还会揭晓结果并送出礼物。
 search: true
 source:
   title: 増田部長のめざめるパワー 第110回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/10/index.html
   source_type: official_blog
 gf_archive_id: masuda-110
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -47,7 +47,7 @@ entities:
 
 前几天，我和《宝可梦☆星期天》的戈尔戈所长对战了一场！
 
-这场对战的实况将在１０月１４日（星期日）的[宝可梦☆星期天](http://www.tv-tokyo.co.jp/anime/pokemon_sunday/)中播出！！
+这场对战的实况将在10月14日（星期日）的《[宝可梦☆星期天](http://www.tv-tokyo.co.jp/anime/pokemon_sunday/)》中播出！！
 
 结果究竟如何！！！
 
@@ -55,7 +55,7 @@ entities:
 
 大家一定要记得收看哦！！
 
-那么！
+那么，再见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

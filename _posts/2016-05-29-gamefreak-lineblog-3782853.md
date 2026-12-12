@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年京都宝可梦中心
+title: 【活动】2016京都宝可梦中心休息室
 date: '2016-05-29'
 permalink: /gamefreak-director/lineblog-3782853/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3782853
-gf_entry_title: 【活动】2016年京都宝可梦中心
+gf_entry_title: 【活动】2016京都宝可梦中心休息室
 gf_original_title: ポケモンセンターキョウト（控室）
 gf_archive: 2016-05
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【活动】2016年京都宝可梦中心
+gf_translation_title: 【活动】2016京都宝可梦中心休息室
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田穿上和服来到京都宝可梦中心后台，发现可达鸭与自己的和服、腰带都藏着惊喜。
-description: 增田穿上和服来到京都宝可梦中心后台，发现可达鸭与自己的和服、腰带都藏着惊喜。
+translation_status: proofread
+summary: 增田顺一穿好和服来到宝可梦中心京都的休息室，惊喜发现可达鸭玩偶穿着与自己同款的和服与腰带，吊牌背面还写满工作人员留言，并附赠与凤王雕像合影的趣味花絮。
+description: 增田顺一穿好和服来到宝可梦中心京都的休息室，惊喜发现可达鸭玩偶穿着与自己同款的和服与腰带，吊牌背面还写满工作人员留言，并附赠与凤王雕像合影的趣味花絮。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターキョウト（控室）
@@ -38,6 +38,7 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心京都
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3782853/001-ef8aa2ab5f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3782853/001-ef8aa2ab5f.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -46,10 +47,10 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这次</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">先穿好和服</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来到后台啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">才来到休息室啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">后台里有</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">休息室里有</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3782853/002-d0144c57a1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3782853/002-d0144c57a1.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
@@ -61,12 +62,12 @@ entities:
 的和服！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请仔细看看可达鸭♂的和服！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">仔细看看可达鸭♂的和服！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有，也请仔细看看增田的和服！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着，再仔细看看增田的和服！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3782853/003-cec2ff9146.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3782853/003-cec2ff9146.webp" alt="" loading="lazy" width="636" height="850"></a></figure>
 
@@ -74,9 +75,9 @@ entities:
 <br>
 
 
-居然
-和服是一样的！
-腰带也是一样的！！
+竟然
+和服是同款！
+腰带也是同款！！
 
 <br>
 
@@ -89,7 +90,7 @@ entities:
 <br>
 
 
-然后……
+接着……
 
 <br>
 
@@ -102,7 +103,7 @@ entities:
 <br>
 
 
-标签！
+吊牌！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3782853/004-16c6b6afa3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3782853/004-16c6b6afa3.webp" alt="" loading="lazy" width="852" height="1136"></a></figure>
@@ -124,8 +125,8 @@ entities:
 <br>
 
 
-真的是
-讲究得不得了！
+说真的，
+细节讲究得不得了！
 
 <br>
 
@@ -151,7 +152,7 @@ entities:
 <br>
 
 
-这次也被这个惊喜感动了！
+这次也被这份惊喜感动到了！
 
 <br>
 
@@ -160,8 +161,8 @@ entities:
 
 
 宝可梦中心京都的
-各位工作人员
-谢谢你们！
+各位工作人员，
+非常感谢你们！
 
 <br>
 
@@ -174,7 +175,7 @@ entities:
 <br>
 
 
-下回再见啦！
+Ciao！
 
 <br>
 
@@ -191,9 +192,9 @@ entities:
 <br>
 
 
-（附赠）
-一直想找机会试试的
-姿势终于实现了！
+（小花絮）
+一直想找机会摆一次的
+姿势终于实现啦！
 
 <br>
 

@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【创作】2016年下北泽拍摄
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录《宝可梦 红·绿 超级音乐合集》长篇采访的取景拍摄，重访下北泽，回到宝可梦诞生的地方。
-description: 记录《宝可梦 红·绿 超级音乐合集》长篇采访的取景拍摄，重访下北泽，回到宝可梦诞生的地方。
+translation_status: proofread
+summary: 增田顺一记录为《宝可梦 红·绿 超级音乐全集》长篇访谈重访下北泽拍摄小册子照片的经历，探访Disk Union与珉亭等旧地，追忆《宝可梦 红·绿》诞生之处。
+description: 增田顺一记录为《宝可梦 红·绿 超级音乐全集》长篇访谈重访下北泽拍摄小册子照片的经历，探访Disk Union与珉亭等旧地，追忆《宝可梦 红·绿》诞生之处。
 search: true
 source:
   title: 増田順一 公式ブログ · 撮影
@@ -39,6 +39,7 @@ entities:
   - 增田顺一
   works:
   - 宝可梦 红·绿
+  - 宝可梦 红·绿 超级音乐全集
   organizations:
   - Game Freak
   - LINE BLOG
@@ -50,10 +51,10 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 红·绿 超级音乐合集》
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 红·绿 超级音乐全集》
 
 
-长篇采访用的
+长篇访谈用的
 照片拍摄
 
 <br>
@@ -69,9 +70,9 @@ entities:
 
 
 
-在从那时起就已经存在的
+在当时就已经存在的
 Disk Union 门前
-拍摄
+拍了照
 
 <br>
 
@@ -80,7 +81,7 @@ Disk Union 门前
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3059194/002-f3f797bc1a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3059194/002-f3f797bc1a.webp" alt="" loading="lazy" width="636" height="850"></a></figure>
 
-        （5楼曾经是 GAME FREAK！）
+        （5楼曾经就是 GAME FREAK！）
     
 
 <br>
@@ -88,10 +89,10 @@ Disk Union 门前
 
 
 
-在可以说是
+又在堪称
 GAME FREAK 员工食堂的
-珉亭（珉亭）
-附近拍摄
+珉亭
+附近拍了照
 
 <br>
 
@@ -133,7 +134,7 @@ GAME FREAK 员工食堂的
 
 
 
-宝可梦 红·绿
+《宝可梦 红·绿》
 就是在这里
 诞生的
 
@@ -149,7 +150,7 @@ GAME FREAK 员工食堂的
 
 在这样充满回忆的地方
 拍摄的
-内页照片
+小册子照片
 
 <br>
 
@@ -161,13 +162,13 @@ GAME FREAK 员工食堂的
 
 
 
-拍摄是在2月，
+拍摄虽然是在2月
 
-不过因为发售是在4月，
+但因为发售是在4月
 
-所以虽然很冷，
+哪怕天气很冷
 
-还是一会儿穿上外套，
+还是得一会儿穿上大衣
 
 一会儿又脱下来（笑）
 
@@ -182,9 +183,9 @@ GAME FREAK 员工食堂的
 
 
 
-如果大家也能从照片中
-看见并感受到
-那种氛围，我会很开心！
+如果大家能通过照片
+一起感受到
+那里的氛围，我会很开心！
 
 <br>
 
@@ -193,7 +194,7 @@ GAME FREAK 员工食堂的
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

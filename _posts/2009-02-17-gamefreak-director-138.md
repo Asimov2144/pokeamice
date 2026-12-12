@@ -18,9 +18,9 @@ gf_entry_title: 【开发日记】2009年公司说明会
 gf_archive: 2009-02
 gf_categories:
 - 日記
-summary: 增田分享筹备公司说明会的过程，以及如何拆解电视游戏、介绍 GAME FREAK 的创作理念，并邀请志同道合者加入团队。
+summary: 增田顺一分享筹备公司说明会的过程，以及如何在会上拆解电子游戏、阐述 Game Freak 的创作理念，并邀请志同道合者加入团队。
 gf_translation_title: 【开发日记】2009年公司说明会
-gf_translation_summary: 增田分享筹备公司说明会的过程，以及如何拆解电视游戏、介绍 GAME FREAK 的创作理念，并邀请志同道合者加入团队。
+gf_translation_summary: 增田顺一分享筹备公司说明会的过程，以及如何在会上拆解电子游戏、阐述 Game Freak 的创作理念，并邀请志同道合者加入团队。
 search: true
 source:
   title: 増田部長のめざめるパワー 第138回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/02/index.html
   source_type: official_blog
 gf_archive_id: masuda-138
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -44,17 +44,17 @@ entities:
 
 ## 中文译文
 
-来介绍一下我负责的各种工作之一。
+来介绍一下我平时负责的各种工作之一吧。
 
 那就是……
 
-从去年开始制作资料……
+从去年起就开始准备资料……
 
-用 PowerPoint 整理……
+用 PowerPoint 整理汇总……
 
 一边学习……
 
-还进行了好几次彩排……
+还彩排了好几次……
 
 没错。
 
@@ -62,47 +62,47 @@ entities:
 
 [https://www.gamefreak.co.jp/recruit/rec_info090216.html](https://web.archive.org/web/20090222012901/https://www.gamefreak.co.jp/recruit/rec_info090216.html)
 
-我们把电视游戏拆分成游玩、操作、世界观、一起游玩的人这四个部分，
+我把电子游戏拆解成“游玩”“操作”“世界观”“玩伴”这四个要素，
 
-然后再把每一个部分进一步拆解，同时聊了聊游玩的重要性。
+再把每一项逐一进一步拆解，向大家讲述了“玩”的重要性。
 
-当然，后半部分讲的就是 GAME FREAK 的“创作”理念。
+后半部分讲的自然是 Game Freak 的“创作”理念。
 
-毕竟时间只有短短15分钟，我也不知道自己究竟传达了多少，
+因为只有短短15分钟，不知道自己究竟传达了多少，
 
-但如果哪怕只有一点点能够传达给大家，我也会很开心。
+但哪怕只有一点点能传达到大家心里，我也会很开心。
 
 大家真的都听得非常认真。
 
-因为这和我平时负责的开发工作完全不同，
+这和平时的开发业务完全不同，
 
-所以真的……能学到很多东西。
+真的……让我学到了很多东西。
 
-参加了说明会、并且产生共鸣的各位，
+参加了说明会、并且产生共鸣的朋友，
 
-请务必和我们一起创造全新的游玩方式吧！
+请一定来和我们一起创造全新的玩法吧！
 
 当然，没能参加这次说明会的各位，
 
 我也很期待能在面试时和大家见面哦！
 
-期待各位前来应聘！
+欢迎大家踊跃应聘！
 
 <img src="/assets/images/gamefreak-director/archive/138/multi/mz090217_01.jpg" alt="" loading="lazy">
 
-认真地拆解电视游戏。
+认认真真地拆解电子游戏。
 
 <img src="/assets/images/gamefreak-director/archive/138/multi/mz090217_02.jpg" alt="" loading="lazy">
 
-稍微休息一下……（国际论坛的建筑真帅……）
+稍微休息一下……（国际论坛的建筑真帅气……）
 
 <img src="/assets/images/gamefreak-director/archive/138/ja/mz090217_03.jpg" alt="" loading="lazy">
 
-平时在开发工作中发挥才能的员工们，也都有些疲惫了……
+平时在开发工作中施展才华的成员们，也都有点累了……
 
-说明会结束后，大家一起拍了张合影！辛苦了。
+说明会结束后，全员一起“咔嚓”合了张影！大家辛苦了。
 
-那么，回头见！
+那么，再见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

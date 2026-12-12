@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2017西雅图偶遇小山猪
+title: 【日记】2017年西雅图偶遇小山猪
 date: '2017-03-22'
 permalink: /gamefreak-director/lineblog-9267825/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9267825
-gf_entry_title: 【日记】2017西雅图偶遇小山猪
+gf_entry_title: 【日记】2017年西雅图偶遇小山猪
 gf_original_title: 何？誰？
 gf_archive: 2017-03
 gf_categories: []
 gf_source_tags:
 - ポケモン
 - ポケモンGo
-gf_translation_title: 【日记】2017西雅图偶遇小山猪
+gf_translation_title: 【日记】2017年西雅图偶遇小山猪
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在西雅图贝尔维尤意外发现大量出现的小山猪，记录下这场可爱又惊喜的偶遇。
-description: 增田顺一在西雅图贝尔维尤意外发现大量出现的小山猪，记录下这场可爱又惊喜的偶遇。
+translation_status: proofread
+summary: 增田顺一在西雅图贝尔维尤的The Pokémon Company International（TPCi）附近玩《Pokémon GO》时，发现神秘剪影并意外遇到大量出现的小山猪，记录下这场可爱又惊喜的收服经历。
+description: 增田顺一在西雅图贝尔维尤的The Pokémon Company International（TPCi）附近玩《Pokémon GO》时，发现神秘剪影并意外遇到大量出现的小山猪，记录下这场可爱又惊喜的收服经历。
 search: true
 source:
   title: 増田順一 公式ブログ · 何？誰？
@@ -37,12 +37,15 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - The Pokémon Company International
 ---
 
-<div class="gf-lineblog-line gf-lineblog-line--center">在西雅图看到的这个身影！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在西雅图看到的这个剪影！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9267825/001-936e49c008.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9267825/001-936e49c008.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9769.PNG" loading="lazy" width="1183" height="1600"></a></figure><br></div>
 <br>
@@ -54,7 +57,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那个影子居然有3个！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那个剪影居然有3个！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9267825/002-5cc9668ecf.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9267825/002-5cc9668ecf.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9773.JPG" loading="lazy" width="491" height="597"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">诶？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -66,8 +69,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">遭遇战</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">突然就来了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">相遇的时刻</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟然来得这么突然！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9267825/003-6b0327fa1d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9267825/003-6b0327fa1d.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9772.JPG" loading="lazy" width="576" height="994"></a></figure><br></div>
@@ -75,13 +78,13 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">哦——！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那个影子</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那个剪影</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">原来是你啊！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">小山猪！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">没想到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">西雅图竟然</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在西雅图竟然</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大量出现了这么多（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -89,12 +92,12 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">可爱过头啦——！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9267825/004-96bb3a8088.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9267825/004-96bb3a8088.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9771.PNG" loading="lazy" width="1183" height="1600"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在The Pokémon Company international所在的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在The Pokémon Company International所在的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">西雅图贝尔维尤</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">抓到啦！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">成功收服啦！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>

@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年台湾伴手礼
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在洛杉矶机场返日，分享从台湾带给 GAME FREAK 员工的伴手礼和自己的铁蛋。
-description: 增田顺一在洛杉矶机场返日，分享从台湾带给 GAME FREAK 员工的伴手礼和自己的铁蛋。
+translation_status: proofread
+summary: 增田顺一在洛杉矶国际机场准备返回日本，分享从台湾带给Game Freak员工的日月潭红茶麻辣花生、在淡水给自己买的铁蛋，以及在Niconico直播中收服皮卡丘用的精灵球。
+description: 增田顺一在洛杉矶国际机场准备返回日本，分享从台湾带给Game Freak员工的日月潭红茶麻辣花生、在淡水给自己买的铁蛋，以及在Niconico直播中收服皮卡丘用的精灵球。
 search: true
 source:
   title: 増田順一 公式ブログ · お土産
@@ -41,29 +41,29 @@ entities:
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">现在在洛杉矶国际机场 LAX！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">现在身在洛杉矶国际机场（LAX）！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4245921/001-0c7b539937.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4245921/001-0c7b539937.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">现在开始</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">马上就要</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">回日本啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">因为是从台湾经日本转机</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来到洛杉矶的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以伴手礼是在台湾买的！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来到洛杉矶的，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所以伴手礼都是在台湾买的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">给 GAME FREAK 员工的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">给Game Freak员工的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">伴手礼！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4245921/002-2d017aa6bd.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4245921/002-2d017aa6bd.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-台湾买的麻辣花生！
+在台湾买的麻辣花生！
 
 <br>
 
@@ -76,7 +76,7 @@ entities:
 <br>
 
 
-要说重点是……
+重点在于……
 
 <br>
 
@@ -102,7 +102,7 @@ entities:
 <br>
 
 
-不是这个……
+才不是……
 
 <br>
 
@@ -120,9 +120,9 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4245921/003-a9a69bc9ff.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4245921/003-a9a69bc9ff.webp" alt="" loading="lazy" width="364" height="250"></a></figure>
 
-产自日月潭！
+产自Sun Moon Lake（日月潭）！
 位于台湾岛中央附近的湖！
-名字就叫 Sun Moon！
+名字就叫“太阳·月亮”（Sun Moon）！
 
 <br>
 
@@ -144,8 +144,8 @@ entities:
 <br>
 
 
-然后
-自己的伴手礼是
+然后，
+买给自己的伴手礼是
 
 <br>
 
@@ -164,9 +164,9 @@ entities:
 
 
 听说
-要一直煮一直煮
-煮到变小为止
-最后会变得像铁一样！
+是要反复卤煮、
+一直煮到变小，
+最后变得像铁一样的蛋！
 
 <br>
 
@@ -206,7 +206,7 @@ entities:
 <br>
 
 
-直播时抓到皮卡丘的
+在Niconico直播中收服皮卡丘用的
 精灵球！（笑）
 
 <br>
@@ -220,11 +220,11 @@ entities:
 <br>
 
 
-那么
+那么，
 马上就要登机了！
 我要回日本啦！
 
-                稍后见！
+回头见！
 
 <br>
 
@@ -232,7 +232,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

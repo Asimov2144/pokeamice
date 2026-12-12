@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 5
-gf_entry_title: 【开发日记】2004年宝可梦全球交流
+gf_entry_title: 【开发日记】带着宝可梦与全世界交流
 gf_archive: 2004-08
 gf_categories:
 - ポケモン
 - 日記
-summary: 增田邀请出国旅行的玩家带上宝可梦，与陌生人交换或对战，借此跨越国界，和世界各地的人建立友谊。
-gf_translation_title: 【开发日记】2004年宝可梦全球交流
-gf_translation_summary: 增田邀请出国旅行的玩家带上宝可梦，与陌生人交换或对战，借此跨越国界，和世界各地的人建立友谊。
+summary: 增田顺一在广岛原爆纪念日悼念祈愿和平，随后邀请暑假出国旅行的玩家带上宝可梦，与世界各地的陌生人交换对战、跨越国界结交朋友。
+gf_translation_title: 【开发日记】带着宝可梦与全世界交流
+gf_translation_summary: 增田顺一在广岛原爆纪念日悼念祈愿和平，随后邀请暑假出国旅行的玩家带上宝可梦，与世界各地的陌生人交换对战、跨越国界结交朋友。
 search: true
 source:
   title: 増田部長のめざめるパワー 第5回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2004/08/index.html
   source_type: official_blog
 gf_archive_id: masuda-005
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 6
 glossary_missing_targets: []
 entities:
@@ -48,43 +48,43 @@ entities:
 
 ## 中文译文
 
-今天，是美国在广岛投下原子弹的日子。默哀。
+今天，是美国向广岛投下原子弹的日子。默哀。
 
-太惨痛了。不能重蹈覆辙。战争是不该发生的。
+实在太惨痛了。绝不能重蹈覆辙。战争是不该发生的。
 
-・・・・・・・・・・・・・・・・・・・・・・・・・・・・・
+……
 
-明天起 GAME FREAK 就放暑假了。
+明天起 GAME FREAK 就要放暑假了。
 
-真好啊——放假。
+真好啊，放假。
 
 那么，准备去旅行的各位！
 
-《红宝石》《蓝宝石》是这样，《火红》《叶绿》也一样，
+不仅是《红宝石·蓝宝石》，《火红·叶绿》也一样，
 
-已经可以和全世界的人对战、交换了！
+都已经可以和全世界的人对战、交换了！
 
-要去海外旅行的人！
+计划去海外旅行的朋友！
 
 请带上宝可梦卡带和 Game Boy Advance，
 
-和陌生人交换宝可梦，或者对战吧！
+去和陌生人交换宝可梦、来一场对战吧！
 
-我们相信全世界交流的可能性，
+我们坚信全世界都能彼此沟通交流，
 
-也创造了“宝可梦”“皮卡丘”“固拉多”“基拉祈”等，
+也特意创造了“宝可梦”“皮卡丘”“固拉多”“基拉祈”等
 
-全世界通用的共同语言。
+全球通用的共同语言。
 
-电影里出现的那种宝可梦，在全世界都是一样的。
+像电影里登场的那些宝可梦，名称在全世界都是共通的。
 
-请在海外也试着大声喊喊“洛奇亚”啊、“皮卡丘”啊。
+在海外时，不妨试着大声喊喊“洛奇亚”或“皮卡丘”吧。
 
 一定会有人回头看你的。
 
-所以，大人也好孩子也好，让我们和世界各地的人交朋友吧！！！
+然后，无论大人还是孩子，让我们在世界各地结交朋友吧！！！
 
-下回再见呀！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

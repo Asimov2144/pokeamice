@@ -18,7 +18,7 @@ tags:
 entities:
   people: []
   works:
-  - 宝可梦 水晶
+  - 宝可梦 水晶版
   - 宝可梦竞技场 金银
 era_skin: '2001'
 original_lang: ja

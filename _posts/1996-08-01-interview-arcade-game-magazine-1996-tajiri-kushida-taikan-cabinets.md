@@ -47,7 +47,7 @@ entities:
   - 串田理子
   - 铃木裕
   works:
-  - 孟德尔宫（Quinty）
+  - Quinty
   - 玛利欧与瓦利欧
   - Hang On
   - Space Harrier
@@ -58,7 +58,7 @@ entities:
   - Wyvern F-0
   - Darius
   organizations:
-  - GAME FREAK
+  - Game Freak
   - Arcade Game Magazine
   - SoftBank
   - Sega

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016法国宝可梦舞台
+title: 【活动】2016年Japan Expo宝可梦舞台
 date: '2016-07-08'
 permalink: /gamefreak-director/lineblog-4800598/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4800598
-gf_entry_title: 【活动】2016法国宝可梦舞台
+gf_entry_title: 【活动】2016年Japan Expo宝可梦舞台
 gf_original_title: Japan Expo 2016
 gf_archive: 2016-07
 gf_categories:
 - ポケモン
 - イベント
 gf_source_tags: []
-gf_translation_title: 【活动】2016法国宝可梦舞台
+gf_translation_title: 【活动】2016年Japan Expo宝可梦舞台
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一首次参加法国日本博览会，和皮卡丘登台分享宝可梦开发回忆、音乐故事，并首次公开夜盗火蜥。
-description: 增田顺一首次参加法国日本博览会，和皮卡丘登台分享宝可梦开发回忆、音乐故事，并首次公开夜盗火蜥。
+translation_status: proofread
+summary: 增田顺一首次参加在法国举办的Japan Expo 2016并登台任天堂大师课，在三千余名观众面前与皮卡丘同台，分享从1991年Game Freak时期、《宝可梦 红·绿》到《宝可梦 X·Y》《Pokémon GO》与《宝可梦 太阳·月亮》的开发及音乐故事，并全球首次公开新宝可梦夜盗火蜥。
+description: 增田顺一首次参加在法国举办的Japan Expo 2016并登台任天堂大师课，在三千余名观众面前与皮卡丘同台，分享从1991年Game Freak时期、《宝可梦 红·绿》到《宝可梦 X·Y》《Pokémon GO》与《宝可梦 太阳·月亮》的开发及音乐故事，并全球首次公开新宝可梦夜盗火蜥。
 search: true
 source:
   title: 増田順一 公式ブログ · Japan Expo 2016
@@ -37,33 +37,45 @@ source:
 entities:
   people:
   - 增田顺一
+  - Bertrand
+  - Florent
+  - Newtiteuf
+  works:
+  - 宝可梦 红·绿
+  - 宝可梦 钻石·珍珠
+  - 宝可梦 X·Y
+  - Pokémon GO
+  - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
+  events:
+  - Japan Expo 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">首次参加日本博览会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">首次参加Japan Expo</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/001-fdbae94c66.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/001-fdbae94c66.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在这块巨大屏幕前</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">讲述宝可梦的本次活动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">畅谈宝可梦的这场活动！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/002-ffbf7f5773.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/002-ffbf7f5773.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">被会场的规模震撼到了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/003-a2d8e5215f.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/003-a2d8e5215f.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-担任主持人的Bertrand  负责翻译的Florent
+担任主持人的Bertrand，负责翻译的Florent
 
 <br>
 
 
-两个人帮了我很多</div>
+在他们两位的帮助下</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/004-f75ab9e282.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/004-f75ab9e282.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-和皮卡丘们一起挑战的
+和皮卡丘们一同迎战的
 
 <br>
 
@@ -89,18 +101,18 @@ Japan Expo 2016</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我还担心着</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">原本还担心着</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">说不定没人会来……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没想到来了这么多人！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没想到来了这么多观众！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/005-27278fdb78.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/005-27278fdb78.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
 
-来了三千多人！
+来了3000多人！
 
 
 
@@ -112,8 +124,8 @@ Japan Expo 2016</div>
 
 
 内容方面也是
-每次彩排都
-一起商量
+每次彩排时都
+反复开会商量
 
 <br>
 
@@ -121,17 +133,17 @@ Japan Expo 2016</div>
 
 总之
 
-希望大家都能享受其中
+为了让大家都能乐在其中
 
-希望大家都能开心
+为了让大家都能感到开心
 
-就这样不断增加、删减
-反复推敲重做
+不断增补、删减
+一遍遍重新打磨
 
 <br>
 
 
-接下来就只要努力了！
+接下来只要全力以赴就好！
 <br>
 
 
@@ -147,7 +159,7 @@ Japan Expo 2016</div>
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后正式开始！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">然后，正式演出开始！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -160,7 +172,7 @@ Japan Expo 2016</div>
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一开始</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">先从1991年的增田</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以及当时的GAME FREAK</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以及当时的Game Freak</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">聊起！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -168,7 +180,7 @@ Japan Expo 2016</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">接着聊到</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">1994年的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 红·绿》</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开发期间的故事</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">开发时期的故事</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/008-c0fda947e4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/008-c0fda947e4.webp" alt="" loading="lazy" width="504" height="265"></a></figure>
 
@@ -176,7 +188,7 @@ Japan Expo 2016</div>
 <br>
 
 
-红·绿的对战
+《红·绿》的对战
 
 <br>
 
@@ -187,14 +199,14 @@ Japan Expo 2016</div>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/009-1b7d67b9c9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/009-1b7d67b9c9.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
 
-和被选中的You tuber Newtiteuf先生对战！
+和获选上台的YouTuber Newtiteuf对战！
 
 
 <br>
 
 
-还聊到了梦幻
-也聊到了钻石·珍珠时代的故事
+还聊了聊梦幻的故事，
+也聊了聊《钻石·珍珠》时期的往事
 
 <br>
 
@@ -208,8 +220,8 @@ Japan Expo 2016</div>
             <br>
 
 
-在推特上发了消息
-结果有很多粉丝聚集过来
+在Twitter上发了条推文，
+结果引来许许多多粉丝聚集相见
 
 <br>
 
@@ -223,7 +235,7 @@ Japan Expo 2016</div>
 <br>
 
 
-讲了许许多多的回忆
+分享了许许多多的回忆
 
 <br>
 
@@ -245,14 +257,14 @@ Japan Expo 2016</div>
 <br>
 
 
-以法国为主题的
+以法国为原型的
 《宝可梦 X·Y》开发秘闻！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/011-0f769b0d67.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/011-0f769b0d67.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-法国风情十足的
-道路两侧树木与洒落的阳光
+充满法国风情的
+道路两旁的树木与林间洒落的斑驳阳光
 
 <br>
 
@@ -269,7 +281,7 @@ Japan Expo 2016</div>
 
 
 
-            关于亲密度培养
+            关于“宠爱”玩法（宝可友友乐）
 一边看着当时的笔记
 
 <br>
@@ -314,7 +326,7 @@ Japan Expo 2016</div>
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/014-fac8b89cfb.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/014-fac8b89cfb.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-居然……掌声雷动（笑）
+没想到……居然掌声雷动（笑）
 
 <br>
 
@@ -337,7 +349,7 @@ Japan Expo 2016</div>
 
 
 当然
-也聊了《宝可梦 太阳·月亮》！
+也聊到了《宝可梦 太阳·月亮》！
 
 <br>
 
@@ -347,7 +359,7 @@ Japan Expo 2016</div>
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4800598/015-ba1a42d4fe.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4800598/015-ba1a42d4fe.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-开发中的三只毛绒玩偶
+开发中的3只毛绒玩偶
 
 <br>
 
@@ -367,8 +379,8 @@ Japan Expo 2016</div>
 <br>
 
 
-还展示了增田为《太阳·月亮》对战创作的
-一首未采用曲目（笑）
+还披露了增田为《太阳·月亮》对战
+创作的一首未采用曲目（笑）
 
 <br>
 
@@ -381,8 +393,8 @@ Japan Expo 2016</div>
 <br>
 
 
-一边向大家道别
-一边赠送签名精灵球！！
+一边向大家道别，
+一边送出亲笔签名精灵球！！
 
 <br>
 
@@ -400,8 +412,8 @@ Japan Expo 2016</div>
 <br>
 
 
-能有这么多人前来
-大家似乎也玩得很开心
+能有这么多观众前来，
+大家看起来也很开心，
 真的太好了！
 
 <br>
@@ -417,8 +429,8 @@ Japan Expo 2016</div>
 
 
 Japan Expo 2016
-Nintendo 大师课
-前来参加的各位
+任天堂大师课
+前来参加的各位，
 真的非常感谢！
 
 <br>
@@ -429,7 +441,7 @@ Nintendo 大师课
 
 
 还有从日本
-为我们加油的大家
+为我们加油鼓劲的大家，
 谢谢你们！
 
 <br>
@@ -439,7 +451,7 @@ Nintendo 大师课
 <br>
 
 
-下回再见！
+Ciao！
 <br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

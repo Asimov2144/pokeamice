@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年八丈岛美味再现
 translation_available: true
-translation_status: openai-machine-translated
-summary: 把八丈岛带回来的美味一一复现，蛋黄酱配海苔、酸奶饮料，还有意外变成惩罚游戏的明日叶啤酒！
-description: 把八丈岛带回来的美味一一复现，蛋黄酱配海苔、酸奶饮料，还有意外变成惩罚游戏的明日叶啤酒！
+translation_status: proofread
+summary: 增田顺一分享从八丈岛带回的各种特产伴手礼，包括爱猫Kiki也很感兴趣的海苔、搭配蛋黄酱食用的岛辣椒酱油、极品酸奶饮料，以及用明日叶粉末与朝日Super Dry自制明日叶啤酒却意外变成“惩罚游戏”的趣事。
+description: 增田顺一分享从八丈岛带回的各种特产伴手礼，包括爱猫Kiki也很感兴趣的海苔、搭配蛋黄酱食用的岛辣椒酱油、极品酸奶饮料，以及用明日叶粉末与朝日Super Dry自制明日叶啤酒却意外变成“惩罚游戏”的趣事。
 search: true
 source:
   title: 増田順一 公式ブログ · 再現！
@@ -40,16 +40,16 @@ entities:
   - LINE BLOG
 ---
 
-在八丈岛吃喝过
-觉得美味的东西
-想要把它们
+在八丈岛吃过喝过
+觉得超美味的东西，
+想在家里
 再现出来！
-给自己的奖励（笑）
+算是给自己的犒劳（笑）
 <br>
 <br>
 没错！
 
-伴手礼！！！
+就是伴手礼！！！
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2554691/001-30f1f80fd0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2554691/001-30f1f80fd0.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 <br>
@@ -71,8 +71,8 @@ entities:
 <br>
 
 
-海苔
-连奇奇也满怀兴趣！
+对海苔
+连Kiki也兴致勃勃！
 
 <br>
 
@@ -86,8 +86,8 @@ entities:
 
 
 3种海苔，还有……
-据说很适合搭配海苔的
-就是这个！
+听说很搭海苔的
+就是这一瓶！
 
 <br>
 
@@ -99,9 +99,9 @@ entities:
 <br>
 
 
-把这个
-和蛋黄酱搭配起来
-据说这样吃海苔很美味！（笑）
+包装上写着，
+把这个和蛋黄酱调在一起
+蘸海苔吃超美味！（笑）
 
 <br>
 
@@ -118,9 +118,9 @@ entities:
 <br>
 
 
-另外
-还有让我无比感动的
-八丈岛酸奶饮料！
+还有
+让我惊艳无比的
+八丈岛酸奶饮品！
 
 <br>
 
@@ -133,22 +133,16 @@ entities:
 <br>
 
 
-清爽又美味
-甜甜的，棒极了！！
+口感顺滑又好喝，
+甜味恰到好处，棒极了！！
 
 <br>
 
 
 
-                去八丈岛的话
-一定要喝喝看！
-是极品！！
-
-<br>
-
-
-<br>
-
+                要是去八丈岛，
+大家一定要尝尝看！
+堪称一绝！！
 
 <br>
 
@@ -159,7 +153,13 @@ entities:
 <br>
 
 
-然后
+<br>
+
+
+<br>
+
+
+接下来
 
 <br>
 
@@ -171,7 +171,7 @@ entities:
 
 
 我无论如何
-都想做出来的
+都想亲手复刻的
 就是明日叶啤酒！
 
 <br>
@@ -186,8 +186,8 @@ entities:
 <br>
 
 
-机场里有明日叶粉末
-所以我买来试试（笑）
+机场正好有卖明日叶粉末，
+我就买了一袋试试（笑）
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2554691/006-c861ee76ea.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2554691/006-c861ee76ea.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -196,8 +196,8 @@ entities:
 <br>
 
 
-马上
-试着做做看！
+立刻
+动手试做了一下！
 
 <br>
 
@@ -208,7 +208,7 @@ entities:
 <br>
 
 
-明日叶粉末 vs Super Dry！
+明日叶粉末 vs 朝日Super Dry！
 
 <br>
 
@@ -226,9 +226,9 @@ entities:
 
 
 
-                    先来
+                    首先
                 
-放入粉末……
+倒入粉末……
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2554691/008-4f9e33a5bf.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2554691/008-4f9e33a5bf.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -242,7 +242,7 @@ entities:
 <br>
 
 
-倒入啤酒！
+倒进啤酒！
 
 <br>
 
@@ -279,7 +279,7 @@ entities:
 <br>
 
 
-倒入啤酒！
+继续倒啤酒！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2554691/010-2c9e8b6173.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2554691/010-2c9e8b6173.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -291,14 +291,14 @@ entities:
 <br>
 
 
-哇——！！
-这是什么啊？！！
+哇啊——！！
+这是什么玩意儿？！！
 
 <br>
 
 
-这已经
-变成一杯看起来很可怕的饮料了……
+已经
+变成一杯看起来很可怕的饮品了……
 
 <br>
 
@@ -309,14 +309,14 @@ entities:
 <br>
 
 
-嗯
-也许是那个吧
+嘛，
+大概就是那个吧，
 
 <br>
 
 
-看起来和喝起来不一样的
-那个吧
+所谓“卖相和味道不一样”的
+那种吧
 
 <br>
 
@@ -328,7 +328,7 @@ entities:
 
 
 豁出去
-喝一口看看！
+喝一口试试！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2554691/011-a42711f4a7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2554691/011-a42711f4a7.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
@@ -361,7 +361,7 @@ entities:
 <br>
 
 
-哇！！
+哇啊！！
 
 <br>
 
@@ -373,7 +373,7 @@ entities:
 
 
 果然
-太难喝了！！！！
+难喝死了！！！！
 
 <br>
 
@@ -389,13 +389,13 @@ entities:
 
 完全就是
 明日叶和
-啤酒分离开来的味道！！
+啤酒各归各的味道！！
 
 <br>
 
 
 这
-完全就是惩罚游戏嘛（笑）
+彻底是惩罚游戏嘛（笑）
 
 <br>
 
@@ -420,7 +420,7 @@ entities:
 <br>
 
 
-明日叶粉末 vs 顶级麦芽啤酒！
+明日叶粉末 vs 三得利顶级麦芽啤酒！
 敬请期待！（笑）
 
 <br>

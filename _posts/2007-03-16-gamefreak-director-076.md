@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 76
-gf_entry_title: 【开发日记】《耀西的蛋》登陆Wii虚拟主机
+gf_entry_title: 【开发日记】《耀西的蛋》登陆 Wii 虚拟主机
 gf_archive: 2007-03
 gf_categories:
 - 日記
-summary: 增田回忆1991年参与制作的《耀西的蛋》登陆Wii虚拟主机，并预告再次参加《宝可梦☆星期天》节目。
-gf_translation_title: 【开发日记】《耀西的蛋》登陆Wii虚拟主机
-gf_translation_summary: 增田回忆1991年参与制作的《耀西的蛋》登陆Wii虚拟主机，并预告再次参加《宝可梦☆星期天》节目。
+summary: 增田顺一惊喜发现 Game Freak 于 1991 年制作、由自己负责音乐的《耀西的蛋》已登陆 Wii 虚拟主机，并预告再次出演《宝可梦☆星期天》。
+gf_translation_title: 【开发日记】《耀西的蛋》登陆 Wii 虚拟主机
+gf_translation_summary: 增田顺一惊喜发现 Game Freak 于 1991 年制作、由自己负责音乐的《耀西的蛋》已登陆 Wii 虚拟主机，并预告再次出演《宝可梦☆星期天》。
 search: true
 source:
   title: 増田部長のめざめるパワー 第76回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/03/index.html
   source_type: official_blog
 gf_archive_id: masuda-076
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -49,33 +49,33 @@ entities:
 
 哎呀，3月真是忙得不可开交……
 
-我一直被工作追着跑，忙得团团转……
+就在我被工作追着跑、忙得焦头烂额的时候……
 
 没想到！
 
-1991年由 GAME FREAK 制作的，
+1991年由 Game Freak 制作的
 
 《耀西的蛋》，
 
-竟然已经在 Wii 的虚拟主机上配信了！
+竟然已经在 Wii 虚拟主机上线了！
 
-哎呀，真让人吃惊！
+哎呀，真让我大吃一惊！
 
-毕竟宝可梦是在1996年发售的，所以这已经是相当久远的游戏了……
+毕竟《宝可梦》是在1996年发售的，算起来这已经是相当久远的老游戏了……
 
-不过这是款会让人上瘾的游戏，大家一定要试着玩玩看！
+不过这款游戏很容易让人玩上瘾，大家一定要试着玩玩看！
 
-顺便一提，音乐是我做的。
+顺便一提，游戏的音乐是我做的。
 
-（只有三个音，也自有一番风味，对吧？）
+（只有三个音，倒也自有一番风味呢）
 
 还有……
 
-3月18日（星期日）的《宝可梦☆星期天》节目里，我又要登场了。
+3月18日（星期日）的《宝可梦☆星期天》里，我又一次登场了。
 
-会和罗伯特三位成员一起互动。
+会和搞笑组合罗伯特（Robert）的三位成员一起互动。
 
-下回再见啦！
+下回再见咯！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

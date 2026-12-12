@@ -38,7 +38,7 @@ entities:
   works:
   - 宝可梦 朱·紫
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
 topics:
 - 品牌与设计
 - 联名合作

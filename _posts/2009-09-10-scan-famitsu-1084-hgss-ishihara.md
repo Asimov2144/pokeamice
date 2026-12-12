@@ -45,9 +45,9 @@ entities:
   - 宝可梦 金·银
   - 宝可梦 火红·叶绿
   - 宝可梦 红·绿
-  - 走路可知 生活节奏DS
+  - 步行了解 生活节奏DS
   - 宝可梦不可思议的迷宫 前进！炎之冒险团／出发！岚之冒险团／目标！光之冒险团
-  - 乱战！宝可梦大乱斗
+  - 宝可梦乱战
 workflow:
   fetch: local-scan-visual
   translation: human-assisted

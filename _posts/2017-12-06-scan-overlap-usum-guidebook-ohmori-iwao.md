@@ -53,9 +53,9 @@ entities:
   - 宝可梦 白金
   - 宝可梦 黑·白
   - 宝可梦 金·银
-  - 宝可梦GO
+  - Pokémon GO
   organizations:
-  - GAME FREAK
+  - Game Freak
   - OVERLAP
 workflow:
   fetch: local-scan-visual

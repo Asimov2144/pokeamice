@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年少女漫画与想象力
+title: 【工作日志】想读一辈子的少女漫画
 date: '2009-06-19'
 permalink: /gamefreak-staff/entry-131/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: ラッペン
   zh: 拉彭
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer06-652d88.jpg
-gf_entry_title: 【工作日志】2009年少女漫画与想象力
+gf_entry_title: 【工作日志】想读一辈子的少女漫画
 gf_original_title: 一生読みたい少女漫画
-gf_translation_title: 【工作日志】2009年少女漫画与想象力
+gf_translation_title: 【工作日志】想读一辈子的少女漫画
 translation_available: true
-summary: 拉彭分享珍藏少女漫画的乐趣，以及漫画如何在多年后悄悄磨炼了自己的想象力。
-translation_status: openai-machine-translated
+summary: 热爱溶食兽的拉彭分享自己珍藏少女漫画的兴趣，畅谈少女漫画丰富的世界观与细腻表现如何潜移默化地磨炼了自己的想象力，并在多年后的音乐创作中派上用场。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 一生読みたい少女漫画
@@ -45,70 +45,72 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=131
   source_type: official_blog_wayback
 entities:
+  people:
+    - "拉彭"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好！我是溶食兽爱好者ラッペン（拉彭）。<br>
+大家好！我是溶食兽爱好者ラッペン（拉彭）。<br>
 
-这次也要聊聊我的兴趣啦！
+这次也要大聊特聊我的个人爱好啦！
 
-我家里有很多少女漫画。<br>
+我家里收藏着许许多多的少女漫画。<br>
 
-有些是在我出生前出版的，也有最近出版的，<br>
+其中既有在我出生前就已出版的老书，也有近年来的新作，<br>
 
-不过果然还是初中、高中时代喜欢的作品占绝大多数。<br>
+不过果然还是初高中时期钟爱的作品占了压倒性多数。<br>
 
-那些不知不觉弄丢的，我也会再买回来，<br>
+那些不知何时弄丢的册子，我也重新买了回来，<br>
 
-所以我想，今后就一直留着它们，直到生命尽头吧。
+如今想着，往后就一直珍藏在身边，直到生命尽头吧。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/131/rappen090619_01-77ffa749.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/131/rappen090619_01-77ffa749.jpg" alt="本棚" loading="lazy"></a></figure>
 
 少女漫画真是一种了不起的媒介。
 
-历史、外国、体育、天文、料理、传说、哲学……<br>
+历史、异国、体育、天文、料理、传说、哲学……<br>
 
-它们所描绘的舞台实在多种多样，<br>
+故事的舞台可谓包罗万象，<br>
 
-但在这些各不相同的舞台上大显身手的女主角，大多都是非常普通的女孩子。<br>
+而在这些多姿多彩的舞台上大放异彩的女主角，大多都是再普通不过的女孩子。<br>
 
-所以不管作品讲的是怎样的世界，读起来都很容易产生共鸣，<br>
+因此无论作品描绘的是怎样的世界，读起来都很容易代入情感，<br>
 
-回过神来，就已经顺顺当当地融入那个世界了。
+不知不觉间，便已自然而然地融入那个世界之中。
 
-不仅如此，作品对每一个词语的选择都非常细腻，<br>
+不仅如此，作品的一词一句都斟酌得极为细腻，<br>
 
-小道具、名字，还有分镜的设计也都很讲究，<br>
+小物件、人名乃至分镜设计也颇费巧思，<br>
 
-能让人充分品味漫画家所构筑的世界观。
+能让读者细细品味漫画家所构筑的独特世界观。
 
-我觉得，少女漫画拥有一种让读者彻底沉浸在另一个世界里的力量。<br>
-（我在十几岁的时候，也毫无例外地沉浸其中。）
+我觉得，少女漫画拥有一种让读者彻头彻尾沉浸于另一个世界的力量。<br>
+（毫无例外，我十几岁的时候也曾深深沉醉其中。）
 
-最近我注意到一件事……<br>
+最近我忽然意识到一件事……<br>
 
-创作音乐之类的东西时，我们会先去想象它的世界观，<br>
+平时创作音乐之类的作品时，总要先在脑海里构想出相应的世界观，<br>
 
-而这种想象力，原来就是我在读漫画的过程中磨炼出来的啊——<br>
+而这份想象力，原来正是在读漫画的过程中一点点磨炼出来的啊。<br>
 
-当年拼命想象漫画里异世界的歌声、城堡的钟声，<br>
+当年读着漫画，拼命在脑海里想象异世界的歌声或是城堡的钟声，<br>
 
-没想到十几年过去后竟然派上了用场，真是不可思议。
+真没想到十几年之后竟会派上用场，实在奇妙。
 
-今后为了不忘记那段多愁善感的时期所拥有的感觉，也为了不失去想象力，<br>
+今后为了不忘却那段内心敏锐的年少时期的体会，也为了不失去这份想象力，<br>
 
-更重要的是，因为我就是喜欢，所以无论到了什么年纪，我都想继续读少女漫画！
+更重要的，单纯是因为真心喜欢——无论到了什么年纪，我都想一直把少女漫画读下去！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/131/rappen090619_02-80bd6864.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/131/rappen090619_02-80bd6864.jpg" alt="grape fruit" loading="lazy"></a></figure>
 
-是我的宝物。<br>
+这是我的珍宝。<br>
 
-因为想好好珍惜着读，所以我一年读一册。<br>
+因为想细细珍重着看，我给自己定下一年只读一册的规矩。<br>
 
-全39卷，我要长命百岁！
+全套共39卷，我一定要长命百岁！
 
 <br>
 </div>

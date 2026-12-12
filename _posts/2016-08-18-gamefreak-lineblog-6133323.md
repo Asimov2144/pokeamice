@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年金门大桥
 translation_available: true
-translation_status: openai-machine-translated
-summary: 雾中的金门大桥依然壮美，也让增田顺一感慨，不同季节与当地人的视角对创作同样重要。
-description: 雾中的金门大桥依然壮美，也让增田顺一感慨，不同季节与当地人的视角对创作同样重要。
+translation_status: proofread
+summary: 增田顺一造访旧金山金门大桥，对比2016年8月浓雾弥漫、寒意逼人的大桥与2013年9月晴朗明媚的旧照，由此感悟到唯有在不同季节造访同一地点、并与当地居民交流，才能真正了解事物本貌，这也正是创作连接人与人的意义所在。
+description: 增田顺一造访旧金山金门大桥，对比2016年8月浓雾弥漫、寒意逼人的大桥与2013年9月晴朗明媚的旧照，由此感悟到唯有在不同季节造访同一地点、并与当地居民交流，才能真正了解事物本貌，这也正是创作连接人与人的意义所在。
 search: true
 source:
   title: 増田順一 公式ブログ · Golden Gate Bridge
@@ -48,56 +48,56 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">长度</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">居然</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟然有</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">2,737米</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">到底是怎么建成的呢……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">完全无法想象……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的太厉害了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">到底是怎么建造出来的呢……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">简直无法想象……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">实在太厉害了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和国际橙</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">非常相称的美丽大桥</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来到旧金山时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我经常会去看看！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">与国际橙</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">相得益彰的美丽大桥</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">虽然听说</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个时期雾很大</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但没想到雾会这么深</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">每次来到旧金山</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我都常会去看看！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然早听说</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这个时节雾气很重，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">但没想到雾竟会这么浓，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">更没想到</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">旧金山</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">居然这么冷（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟然这么冷（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">金门大桥也</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就是这个样子！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">成了这副模样！</div>
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6133323/001-4239ab2145.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6133323/001-4239ab2145.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
-穿长袖也还是冷，冷死了！
+穿长袖都冷得不行！
 <br>
 今年的金门大桥
-上部被雾气遮住了……
+上部全被浓雾遮住了……
 <br>
 <br>
 <br>
 以前
 2013年9月去的时候
-明明是这么清爽的景色！
+明明还是这么清爽明朗的景色！
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6133323/002-2dd655035a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6133323/002-2dd655035a.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 <br>
-从下方眺望的
-金门大桥也……
+从下方仰望的
+金门大桥也是……
 <br>
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6133323/003-04a85085c7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6133323/003-04a85085c7.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
@@ -105,7 +105,7 @@ entities:
 <br>
 
 
-这个样子！
+就是这副模样！
 
 <br>
 
@@ -118,7 +118,7 @@ entities:
 <br>
 
 
-美丽！！
+太美了！！
 
 
 
@@ -126,9 +126,9 @@ entities:
 <br>
 
 
-仿佛会让人以为
-是不是给画面加了特效一样
-差别大到这种程度呢……
+差别大到简直让人怀疑
+是不是给画面
+加了特效一样呢……
 
 <br>
 
@@ -142,8 +142,8 @@ entities:
 <br>
 
 
-如果不在同一个地方
-于不同季节去看看
+同一个地方，
+若不在不同季节去亲身走走，
 就无法了解它原本的模样
 
 <br>
@@ -155,11 +155,11 @@ entities:
 <br>
 
 
-我想这也说明了
-和居住在当地的人
-交谈这件事
-对于创作来说
-也是必不可少的
+我想这也意味着，
+与居住在当地的人们
+多多交谈，
+对于创作而言
+同样是不可或缺的
 
 <br>
 
@@ -180,7 +180,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/6133323/005-bb2839a41b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/6133323/005-bb2839a41b.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-居然9月还穿短袖（笑）
+不知为何，9月反而穿着短袖（笑）
 
 
 <br>
@@ -188,7 +188,7 @@ entities:
 
 <br>
 
-下回再见！
+Ciao！
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

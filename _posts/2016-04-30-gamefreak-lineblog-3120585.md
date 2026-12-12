@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年《宝可梦》特别影像
+title: 【创作】《宝可梦 太阳·月亮》特别影像
 date: '2016-04-30'
 permalink: /gamefreak-director/lineblog-3120585/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3120585
-gf_entry_title: 【创作】2016年《宝可梦》特别影像
+gf_entry_title: 【创作】《宝可梦 太阳·月亮》特别影像
 gf_original_title: サン・ムーンの特別映像
 gf_archive: 2016-04
 gf_categories:
 - ものづくり
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【创作】2016年《宝可梦》特别影像
+gf_translation_title: 【创作】《宝可梦 太阳·月亮》特别影像
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一讲解《太阳／月亮》特别影像的制作细节，从音效、音乐到隐藏镜头，带玩家发现反复观看也有趣的新细节。
-description: 增田顺一讲解《太阳／月亮》特别影像的制作细节，从音效、音乐到隐藏镜头，带玩家发现反复观看也有趣的新细节。
+translation_status: proofread
+summary: 增田顺一拆解《宝可梦 太阳·月亮》特别影像的制作幕后，从音效、音乐编排到开发花絮与隐藏镜头，带玩家反复品味其中的匠心细节。
+description: 增田顺一拆解《宝可梦 太阳·月亮》特别影像的制作幕后，从音效、音乐编排到开发花絮与隐藏镜头，带玩家反复品味其中的匠心细节。
 search: true
 source:
   title: 増田順一 公式ブログ · サン・ムーンの特別映像
@@ -46,37 +46,37 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">讲究</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就像制作料理一样</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一步步组装影像</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">买来食材</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">进行烹调</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">再用调味料调整味道</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一步步构建影像</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">买好食材</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">精心烹调</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">再用调味料调好味道</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">影像也是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">影像也是如此</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">由创作者们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">进行拍摄</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">亲手拍摄</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">反复剪辑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">加上音乐和音效</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就这样制作完成</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">配上音乐与音效</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一点点打磨而成</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就这样</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">完成的影像</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">无论看多少次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">都能发现新的元素</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">成为一部深邃的影像</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">诞生的影像</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">无论看多少遍</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">总能发现新的细节</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">成为一部富有深度的影像作品</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">所以呢</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://lineblog.me/masudajunichi/archives/3006145.html" target="_blank" rel="noopener">找出细节</a>的方式
+<div class="gf-lineblog-line gf-lineblog-line--center">请带着<a class="gf-lineblog-source-link" href="http://lineblog.me/masudajunichi/archives/3006145.html" target="_blank" rel="noopener">去发现</a>的眼光
     <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">首先
     <br>
-请看看这个吧！</div>
+来看看这段影像吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
@@ -94,25 +94,25 @@ entities:
 <br>
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了让一切都成为最棒的样子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">创作者们一边听取各种意见
+<div class="gf-lineblog-line gf-lineblog-line--center">为了让一切都达到最棒的效果</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">创作者们采纳了各方面的意见
     <br>
-一边</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">出色地进行烹调</div>
+将所有素材</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">出色地“烹调”了出来</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了让音乐也
+<div class="gf-lineblog-line gf-lineblog-line--center">而且为了让音乐也
     <br>
 达到最棒的效果</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">增田我也</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">被叫到了录音室</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">被请到了录音室</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我来稍微解说一下吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我来简单解说一下吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3120585/001-8768599ae0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3120585/001-8768599ae0.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
 
@@ -120,13 +120,13 @@ entities:
 <br>
 
 
-宝可梦迎来20岁生日的
+在宝可梦迎来20岁生日的
 2016年2月27日 0:00
 
 <br>
 
 
-这个影像公开了
+这段影像正式公开了
 
 <br>
 
@@ -147,9 +147,9 @@ entities:
 <br>
 
 
-要把很难遇到的
+要把极难遇见的
 皮卡丘拍进影像里
-真是极其困难（笑）
+真是难上加难（笑）
 
 <br>
 
@@ -175,10 +175,10 @@ entities:
 <br>
 
 
-被打倒时会响起音效
-音乐也会淡出
-而这段无声的时间
-正是增田非常讲究的地方
+被击倒时会响起音效
+音乐随之淡出
+而这段无声的留白
+正是增田我非常讲究的地方
 
 <br>
 
@@ -186,8 +186,8 @@ entities:
 <br>
 
 
-还把被打倒时的音效
-也叠加起来并延长了
+被击倒时的音效
+我也请人做了叠加并拉长处理
 
 <br>
 
@@ -205,10 +205,10 @@ entities:
 
                 接着
             
-胜利时的
-握拳庆祝动作
-为了让气氛更加高涨
-也把声音的音量调大了！
+从胜利的
+握拳庆祝动作开始
+为了把气氛推向高潮
+也把欢呼声的音量调大了！
 
 <br>
 
@@ -221,14 +221,14 @@ entities:
 <br>
 
 
-接下来用9种语言说
+然后是9种语言的
 “成为伙伴了！”
 
 <br>
 
 
-这个音效是
-发送消息时的声音
+这个音效用的是
+推进对话时的音效
 
 <br>
 
@@ -246,14 +246,14 @@ entities:
 
 
 从这里开始
-气氛达到最高潮！
+进入最高潮！
 
 <br>
 
 
-随着帅气音乐的展开
-以及过去作品的年份
-情绪也越来越高涨
+伴随帅气的音乐演进
+以及历代作品的发售年份
+心情越来越激动高涨
 
 <br>
 
@@ -296,9 +296,9 @@ entities:
 <br>
 
 
-欸？！
-当时应该有很多人
-都觉得意外吧？
+“欸？！”
+当时心里这么想的人
+应该有不少吧？
 
 <br>
 
@@ -336,13 +336,13 @@ entities:
 <br>
 
 
-这里没有立刻说出标题
-而是变成了制作花絮影像！
+这里没有直接公布标题
+而是切入了制作花絮影像！
 
 <br>
 
 
-太精彩了！
+真是绝妙！
 
 <br>
 
@@ -359,7 +359,7 @@ entities:
 <br>
 
 
-增田正在讲解
+画面里增田我正在讨论
 宝可梦中心内部的
 设定
 
@@ -369,9 +369,9 @@ entities:
 <br>
 
 
-这个场景也拍摄了10次以上
-但最后只把其中最棒的片段
-作为一瞬间的镜头使用了
+这一幕也拍了10遍以上
+最终只挑出最棒的一条
+用成了转瞬即逝的镜头
 
 <br>
 
@@ -388,7 +388,7 @@ entities:
 <br>
 
 
-加入光线特效……
+随着光线特效切入……
 
 <br>
 
@@ -399,7 +399,7 @@ entities:
 <br>
 
 
-标题出现！
+标题亮相！
 
 <br>
 
@@ -408,7 +408,7 @@ entities:
 <br>
 
 
-然后……
+接着……
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3120585/010-3389c3910a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3120585/010-3389c3910a.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
@@ -425,10 +425,10 @@ entities:
 <br>
 
 
-这次增加了
+这一次新增了
 中文的
-繁体字和简体字
-一共9种语言
+繁体字与简体字
+一共支持9种语言
 
 <br>
 
@@ -436,12 +436,8 @@ entities:
 <br>
 
 
-希望全世界的大家
-都能开心享受！
-
-<br>
-
-
+只为让全世界的大家
+都能尽情享受！
 
 <br>
 
@@ -450,14 +446,14 @@ entities:
 <br>
 
 
-GAME FREAK
-全体工作人员
-为了把它做成最棒的作品
-正在努力开发！
 
 <br>
 
 
+Game Freak
+全体开发成员
+为了将它打造成最棒的作品
+正在全力开发！
 
 <br>
 
@@ -478,7 +474,12 @@ GAME FREAK
 <br>
 
 
-最后还有！这只手！
+
+<br>
+
+
+啊！
+最后还有这只手！
 
 <br>
 
@@ -523,7 +524,7 @@ GAME FREAK
 <br>
 
 
-这是增田的手！
+其实是增田我的手！
 
 <br>
 
@@ -541,7 +542,7 @@ GAME FREAK
 
 
 再看一遍的话
-一定还能发现新的细节！
+一定会有新的发现！
 
 <br>
 
@@ -561,7 +562,7 @@ GAME FREAK
 <br>
 
 
-下回再见！
+Ciao！
 
 <br>
 
@@ -580,19 +581,19 @@ GAME FREAK
 <br>
 
 
-（附带内容）
-其实最开始响起的声音
+（小彩蛋）
+其实最先响起的声音
 没错
 这段特别影像
-是从音效开始的！
+是以音效开场的！
 
 <br>
 
 
 而且还是
-蝉的叫声！
-这里也是创作者们
-特别讲究的地方！
+蝉鸣声！
+这里也是创作者
+暗藏的匠心讲究！
 
 <br>
 
@@ -605,8 +606,8 @@ GAME FREAK
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3120585/012-a9d653d664.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3120585/012-a9d653d664.webp" alt="" loading="lazy" width="1136" height="638"></a></figure>
 
-蝉的叫声就能
-表现出季节和气温！
+单凭蝉鸣声就能
+表现出季节与气温！
 
 <br>
 

@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年名古屋宝可梦中心投票
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一来到名古屋宝可梦中心，邀请大家投票选出喜欢或想要的宝可梦。
-description: 增田顺一来到名古屋宝可梦中心，邀请大家投票选出喜欢或想要的宝可梦。
+translation_status: proofread
+summary: 增田顺一来到宝可梦中心名古屋，亲自参与“宝可梦总选举720”投票，并呼吁大家为自己喜欢或想要的宝可梦投上一票。
+description: 增田顺一来到宝可梦中心名古屋，亲自参与“宝可梦总选举720”投票，并呼吁大家为自己喜欢或想要的宝可梦投上一票。
 search: true
 source:
   title: 増田順一 公式ブログ · 投票！
@@ -38,11 +38,14 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心名古屋
+  events:
+  - 宝可梦总选举720
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">名古屋的各位</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦，大家好！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可你好！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -112,9 +115,9 @@ entities:
 <br>
 
 大家也请
-为自己喜欢的宝可梦
-以及想要的宝可梦
-投票哦！！
+为喜欢的宝可梦
+和想要的宝可梦
+投上一票哦！！
 
 <br>
 
@@ -126,7 +129,7 @@ entities:
 
 <br>
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

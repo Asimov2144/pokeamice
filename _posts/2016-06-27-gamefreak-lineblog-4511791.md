@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年巴士扶手的理由
 translation_available: true
-translation_status: openai-machine-translated
-summary: 一次乘坐巴士时对奇妙扶手产生兴趣，从颜色、材质到弯折结构，推理它为何如此设计。
-description: 一次乘坐巴士时对奇妙扶手产生兴趣，从颜色、材质到弯折结构，推理它为何如此设计。
+translation_status: proofread
+summary: 增田顺一久违地乘坐巴士时，对车内宛如《宝可梦 X·Y》中伊裴尔塔尔与哲尔尼亚斯剧情舞台般的橙色弯折扶手产生兴趣，并从配色、材质到空间结构推理其设计理由。
+description: 增田顺一久违地乘坐巴士时，对车内宛如《宝可梦 X·Y》中伊裴尔塔尔与哲尔尼亚斯剧情舞台般的橙色弯折扶手产生兴趣，并从配色、材质到空间结构推理其设计理由。
 search: true
 source:
   title: 増田順一 公式ブログ · ものの理由
@@ -35,6 +35,8 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 X·Y
   organizations:
   - Game Freak
   - LINE BLOG
@@ -42,9 +44,9 @@ entities:
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">好久没</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">坐上巴士
-    <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4511791/001-7f9e6799bc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4511791/001-7f9e6799bc.webp" alt="" loading="lazy" width="15" height="15"></a></figure>了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">被这根柱子惊到了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">坐巴士
+    <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4511791/001-7f9e6799bc.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4511791/001-7f9e6799bc.webp" alt="" loading="lazy" width="15" height="15"></a></figure>了，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">看到这根柱子吓了一跳（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4511791/002-e3c5ce73af.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4511791/002-e3c5ce73af.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -52,8 +54,8 @@ entities:
 <br>
 
 
-从天花板把能量
-运送到座椅上似的
+仿佛有能量从天花板
+输送到座椅上似的
 
 <br>
 
@@ -62,8 +64,8 @@ entities:
 <br>
 
 
-坐下的人的能量
-又像是被巴士的天花板吸走了似的
+又仿佛坐着的人的能量
+被巴士的天花板吸走了似的
 
 <br>
 
@@ -76,11 +78,11 @@ entities:
 <br>
 
 
-宝可梦 X・Y的
+就像《宝可梦 X·Y》里
 
 伊裴尔塔尔、哲尔尼亚斯的
 
-活动舞台一样（笑）
+剧情舞台一样（笑）
 
 
 <br>
@@ -112,9 +114,9 @@ entities:
 <br>
 
 
-我很在意
-为什么会是那种
-形状，于是想了想！
+很好奇它为什么
+会做成那种形状，
+于是琢磨了一下！
 
 <br>
 
@@ -127,22 +129,22 @@ entities:
 <br>
 
 
-作为扶手
-为了让人一眼就看明白
+为了让人一眼看出
+这是扶手
 采用了橙色
 
 <br>
 
 
-为了不打滑
-同时也更卫生
-套上了橡胶外套
+为了防滑
+同时兼顾卫生
+套上了橡胶护套
 
 <br>
 
 
-因为天花板的加固部分
-和座椅的安装部分错开了
+因为天花板的加固位置
+与座椅的安装位置错开了，
 所以只能在中途把扶手弯折
 
 <br>
@@ -181,15 +183,15 @@ entities:
         <br>
 
 
-把猫想象成连在一起的哦！
+请把小猫想象成连在一起的哦！
 
-表现右侧的扶手！
+用来示意右侧的扶手！
 
 <br>
 
 
 这样一来
-作为扶手就不太好抓了
+作为扶手就不太好抓握
 
 <br>
 
@@ -225,8 +227,8 @@ entities:
         <br>
 
 
-这样也会让它离通道更远
-不太好抓
+这样也会离过道太远
+不太好抓握
 
 <br>
 
@@ -267,13 +269,14 @@ entities:
 
 
 这样一来
-通道就会变窄
+过道就会变窄
 
 <br>
 
 
-因此最终得出的
-就是这个弯了两次的形状
+由此
+推导出来的就是
+弯折两次的这种形状
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4511791/003-32cd74b08b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4511791/003-32cd74b08b.webp" alt="" loading="lazy" width="15" height="15"></a></figure> <br>
 
@@ -309,7 +312,7 @@ entities:
         <br>
 
 
-我觉得这是
+我觉得这真是
 一根设计得恰到好处的扶手！
 
 <br>
@@ -319,9 +322,9 @@ entities:
 <br>
 
 
-任何东西
-都有它之所以呈现那种形状的
-理由吧！
+任何事物
+都有它之所以做成那种形状的
+理由呢！
 
 <br>
 
@@ -330,9 +333,9 @@ entities:
 <br>
 
 
-解开其中的谜团
+解开其中的奥秘
 也是一件很开心的事！
-大家也一定要试试看！
+大家也一定要试试看哦！
 
 <br>
 
@@ -342,7 +345,7 @@ entities:
 
 
 
-        下回再见！
+        Ciao！
 
 <br></div>
 

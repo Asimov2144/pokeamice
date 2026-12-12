@@ -42,7 +42,7 @@ entities:
   - 宝可梦集换式卡牌游戏
   - 宝可盖（宝可梦井盖）
   organizations:
-  - 株式会社宝可梦
+  - 宝可梦公司
   - BUMP OF CHICKEN
   - 经济产业省
   - 腾讯游戏

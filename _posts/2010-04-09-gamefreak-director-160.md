@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 160
-gf_entry_title: 【开发日记】宝可梦黑白正式公布
+gf_entry_title: 【开发日记】《宝可梦 黑·白》正式公布
 gf_archive: 2010-04
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田顺一分享全新宝可梦作品的开发心情，希望让老玩家、新玩家以及“毕业”的玩家都能从中获得乐趣。
-gf_translation_title: 【开发日记】宝可梦黑白正式公布
-gf_translation_summary: 增田顺一分享全新宝可梦作品的开发心情，希望让老玩家、新玩家以及“毕业”的玩家都能从中获得乐趣。
+summary: 增田顺一宣布全新作品正式定名《宝可梦 黑·白》，分享团队倾注心血打造这部革新之作的心情，希望老玩家、新玩家以及曾觉得自己已从宝可梦“毕业”的玩家都能乐在其中。
+gf_translation_title: 【开发日记】《宝可梦 黑·白》正式公布
+gf_translation_summary: 增田顺一宣布全新作品正式定名《宝可梦 黑·白》，分享团队倾注心血打造这部革新之作的心情，希望老玩家、新玩家以及曾觉得自己已从宝可梦“毕业”的玩家都能乐在其中。
 search: true
 source:
   title: 増田部長のめざめるパワー 第160回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/04/index.html
   source_type: official_blog
 gf_archive_id: masuda-160
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -47,31 +47,34 @@ entities:
 
 ## 中文译文
 
-终于，我们正在开发的全新作品公布了正式名称！
+2010年4月9日。
 
-“宝可梦黑”
+终于，我们正在开发的完全新作正式公布标题了！
 
-“宝可梦白”
+《宝可梦 黑》
+
+《宝可梦 白》
 
 为了哪怕只提升一点点品质，
 
-我们现在正把大量时间投入到这部作品中。
+我们如今正将大量时间倾注在这部作品上。
 
-希望让一直以来支持我们的各位更加开心。
+希望能让一直以来喜爱宝可梦的各位更加欣喜。
 
-希望让从未玩过宝可梦的人也能满意。
+希望能让从未玩过宝可梦的人也能感到满意。
 
-而这一次，我们也希望献给那些觉得自己已经从宝可梦毕业了的各位。
+而这一次，也要献给那些觉得自己已经从宝可梦“毕业”了的各位。
 
-希望能让更多的人享受到乐趣。
+希望能让更多的人乐在其中。
 
-我们正怀着这样的心情进行制作。
+我们正怀着这样的心愿进行制作。
 
-宝可梦将通过这部作品，以革新的姿态重获新生。
+通过这部作品，《宝可梦》将以革新的姿态重获新生。
 
 敬请期待。
 
-下回再见啦！
+Ciao。
+
 [http://www.pokemon.co.jp/](http://www.pokemon.co.jp/)
 
 [http://www.pokemon.co.jp/bw/index.html](https://web.archive.org/web/20100410220140/http://www.pokemon.co.jp/bw/index.html)

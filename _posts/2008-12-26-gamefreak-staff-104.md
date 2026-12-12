@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年年末大扫除与贺年点阵赛
+title: 【工作日志】2008年年末大扫除与贺年点阵大赛
 date: '2008-12-26'
 permalink: /gamefreak-staff/entry-104/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】2008年年末大扫除与贺年点阵赛
+gf_entry_title: 【工作日志】2008年年末大扫除与贺年点阵大赛
 gf_original_title: 仕事納め／年賀ドットコンテスト告知
-gf_translation_title: 【工作日志】2008年年末大扫除与贺年点阵赛
+gf_translation_title: 【工作日志】2008年年末大扫除与贺年点阵大赛
 translation_available: true
-summary: 记录年末大扫除的现场，并介绍元旦开启的贺年点阵作品比赛，向大家送上新年祝福。
-translation_status: openai-machine-translated
+summary: 网站开发担当蟹子记录 GAME FREAK 2008年收官日的社内大扫除，畅谈日积月累的感悟，同时预告元旦开启的贺年点阵大赛并送上新年祝福。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 仕事納め／年賀ドットコンテスト告知
@@ -45,71 +45,73 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=104
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   organizations:
     - "Game Freak"
   events:
-    - "贺年点阵作品比赛"
+    - "贺年点阵大赛"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
 大家好！我是负责网站开发的カニ子（蟹子）。<br>
 
-虽然现在正值年末聚会的季节，大家有在吃螃蟹吗？
+正值年终聚会季，大家有吃螃蟹吗？
 
-不知不觉，2008年今天就要结束工作了。<br>
+时光飞逝，今天已经是2008年的最后一个工作日了。<br>
 
-GAME FREAK迎来了每年惯例的大扫除日。<br>
+这也是 GAME FREAK 每年惯例的大扫除日。<br>
 
-大家齐心协力，把公司内部打扫得干干净净。
+大家正齐心协力，把公司上下打扫得一尘不染。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/104/kani081226-f7540055.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/104/kani081226-f7540055.jpg" alt="みんなでお掃除！" loading="lazy"></a></figure>
 
-不过，一年过得真是太快了！<br>
+不过，这一年过得真是太快了！<br>
 
-总觉得每过一年，时间流逝得就更快一些。<br>
+总觉得随着年纪增长，时间流逝得越来越快了。<br>
 
-难道说，整个世界的时间正在一点一点地加速吗……
+莫非全世界的时间都在一点点加快不成……
 
-如果以一年为单位来想，1天/365天似乎微不足道，<br>
+如果以一年为单位来看，365天里的1天总显得微不足道，<br>
 
-而且很多事情并不是一天之内就能看到结果的，<br>
+再加上大多数事情都不会在一天之内见效，<br>
 
-所以有时就会产生“明天再努力也行吧——”这样的想法，<br>
+人就难免冒出“算啦，明天再努力吧——”的念头。<br>
 
-但今天这个日子，正是由无数个“昨天”积累起来的结果，<br>
+但“今天”归根结底，正是一个又一个“昨天”不断累积的结果，<br>
 
-所以还是应该珍惜一天一天持续不断的努力。
+所以我们还是应当珍惜每一天持之以恒的努力。
 
-不要想着“麻烦死了，明天再打扫吧”，<br>
+千万别想着“太麻烦了，明天再打扫吧”，<br>
 
-决定一个契机，在今天把卫生打扫掉，这才是重要的！<br>
+给自己找个契机，趁今天一口气打扫干净才是最重要的！<br>
 
-（然后，坚持勤快地打扫，保持干净也同样重要）<br>
+（而且今后坚持勤打扫、保持整洁也同样重要）<br>
 
-所以也请大家加油进行大扫除吧！<br>
+所以各位的大扫除也要加油哦！<br>
 
-至于已经化为魔境的カニ子家，等放假以后<br>
+至于已经沦为魔境的カニ子家，等放假以后<br>
 
-我也会打扫的……大……概……呼噜——（冬眠）
+我也会好好打扫的……我打……呼噜——（冬眠）
 
-感谢大家今年一直以来对GAME FREAK的支持。<br>
+衷心感谢大家今年以来对 GAME FREAK 的厚爱与支持。<br>
 
 2009年也请多多关照。
 
-从1月1日起，GAME FREAK首页<br>
+从1月1日起，GAME FREAK 官网首页<br>
 
-今年也会举办贺年点阵作品比赛，<br>
+今年也将举办贺年点阵大赛，<br>
 
-请大家趁着寒假踊跃参加吧！
+欢迎大家趁着寒假踊跃参加！
 
-所谓贺年点阵作品比赛，<br>
+所谓贺年点阵大赛，<br>
 
-就是使用GAME FREAK首页上的点阵画绘制功能举办的<br>
+就是使用 GAME FREAK 官网首页上的像素画绘制功能举办的<br>
 
-贺年卡比赛。详情请见[这里](http://www.gamefreak.co.jp/information/news_090101.html)。
+贺年卡比赛。详情请点击[这里](http://www.gamefreak.co.jp/information/news_090101.html)。
 
-那么，祝大家过个好年！
+那么，预祝大家过个好年！
 
 <br>
 </div>

@@ -48,7 +48,7 @@ entities:
   - 宝可梦集换式卡牌游戏
   organizations:
   - Creatures
-  - 株式会社ポケモン
+  - 宝可梦公司
 workflow:
   fetch: local-scan-visual
   translation: human-assisted

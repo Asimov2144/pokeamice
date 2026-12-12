@@ -36,7 +36,7 @@ entities:
   people: []
   works:
   - 宝可梦 钻石·珍珠
-  - 宝可梦 皮卡丘
+  - 宝可梦 皮卡丘版
 workflow:
   fetch: live
   translation: manual

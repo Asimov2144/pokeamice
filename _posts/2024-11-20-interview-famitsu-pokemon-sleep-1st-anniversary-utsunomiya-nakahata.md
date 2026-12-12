@@ -54,7 +54,7 @@ entities:
   - Pokémon Sleep
   - Pokémon GO
   organizations:
-  - 株式会社宝可梦
+  - 宝可梦公司
   - SELECT BUTTON
   - Pokémon Works
   - Niantic

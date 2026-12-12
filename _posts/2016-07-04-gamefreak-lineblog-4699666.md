@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年精灵球与喷火龙
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田收到四种软质精灵球，在公司偶遇喷火龙玩偶，还现场上演了一场捕获行动。
-description: 增田收到四种软质精灵球，在公司偶遇喷火龙玩偶，还现场上演了一场捕获行动。
+translation_status: proofread
+summary: 增田顺一收到Takara Tomy赠送的四种软质精灵球毛绒玩偶，在公司碰巧遇到身着喷火龙连帽卫衣的同事，还顺势上演了一场“收服”行动。
+description: 增田顺一收到Takara Tomy赠送的四种软质精灵球毛绒玩偶，在公司碰巧遇到身着喷火龙连帽卫衣的同事，还顺势上演了一场“收服”行动。
 search: true
 source:
   title: 増田順一 公式ブログ · ボール！
@@ -38,11 +38,12 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - Takara Tomy
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">6月16日的博客</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://lineblog.me/masudajunichi/archives/4229496.html" target="_blank" rel="noopener">《洛杉矶的自由时间》</a></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://lineblog.me/masudajunichi/archives/4229496.html" target="_blank" rel="noopener">《洛杉矶自由时间》</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">中</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">登场的精灵球！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -50,21 +51,21 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这个软软的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">精灵球</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">听说6月下旬</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在日本也发售了……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">听说6月下旬在日本也</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">发售了……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">没想到！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Takara Tomy居然送了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">整整4个给我！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Takara Tomy居然送了我</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">整整4个！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">拿起球之后……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一拿到球……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4699666/001-08b639b749.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4699666/001-08b639b749.webp" alt="" loading="lazy" width="793" height="838"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">兴奋的增田（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">玩嗨了的增田（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -75,7 +76,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">碰巧</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">公司里</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在公司里</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -89,12 +90,12 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">喷火龙？！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个一定要抓到！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真想收服它！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从后面悄悄地……
+<div class="gf-lineblog-line gf-lineblog-line--center">从背后悄悄地……
 
-球……</div>
+把球……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4699666/003-879497509a.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4699666/003-879497509a.webp" alt="" loading="lazy" width="1013" height="853"></a></figure>
 
@@ -102,7 +103,7 @@ entities:
 <br>
 
 
-・・・・
+……
 
 <br>
 
@@ -113,7 +114,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Gotcha! 
     <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4699666/005-47d67457e8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4699666/005-47d67457e8.webp" alt="" loading="lazy" width="15" height="15"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">喷火龙到手啦！！（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">收服喷火龙啦！！（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -135,21 +136,21 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">一共有4种！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">每一种球</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">白色的部分都会自动朝下！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">无论哪种球</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">白色的部分都一定会朝下！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">好厉害！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4699666/006-98b23d6086.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4699666/006-98b23d6086.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">价格都是1080日元</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">每种都一样</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">价格都是1,080日元</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">虽然每种都一样</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">会选哪一种球呢？？（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

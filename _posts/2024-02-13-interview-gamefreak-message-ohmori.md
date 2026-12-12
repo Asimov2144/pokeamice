@@ -41,7 +41,7 @@ entities:
   - 宝可梦传说 阿尔宙斯
   - 宝可梦 朱·紫
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: message-site
   version: '2024-02-29'

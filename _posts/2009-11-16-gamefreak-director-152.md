@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 152
-gf_entry_title: 【音乐】2009年金银版原声带
+gf_entry_title: 【音乐】《宝可梦 心金·魂银》原声带发售
 gf_archive: 2009-11
 gf_categories:
 - ポケモン
 - 音楽
-summary: 《心金》《魂银》原声带发售，收录270首精心编排与还原的曲目，增田还分享了金银音乐制作与复原过程中的幕后故事。
-gf_translation_title: 【音乐】2009年金银版原声带
-gf_translation_summary: 《心金》《魂银》原声带发售，收录270首精心编排与还原的曲目，增田还分享了金银音乐制作与复原过程中的幕后故事。
+summary: 《宝可梦 心金·魂银》原声带正式发售，共收录270首编曲与GB播放器还原的原版乐曲。增田顺一回顾了当年用Amiga与Game Boy创作《宝可梦 金·银》音乐及还原未知图腾广播曲的幕后故事。
+gf_translation_title: 【音乐】《宝可梦 心金·魂银》原声带发售
+gf_translation_summary: 《宝可梦 心金·魂银》原声带正式发售，共收录270首编曲与GB播放器还原的原版乐曲。增田顺一回顾了当年用Amiga与Game Boy创作《宝可梦 金·银》音乐及还原未知图腾广播曲的幕后故事。
 search: true
 source:
   title: 増田部長のめざめるパワー 第152回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-152
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -50,53 +50,53 @@ entities:
 
 ## 中文译文
 
-大家都玩到《心金》《魂银》的结局了吗？
+大家都玩到《宝可梦 心金·魂银》的结局了吗？
 
-上个月，也就是10月28日，《心金》《魂银》的
+上个月，也就是10月28日，《宝可梦 心金·魂银》的
 
 原声带发售了！
 
-金银时期没有制作CD，
+当年推出《宝可梦 金·银》时并没有制作CD，
 
-这是时隔10年再次发行CD。
+这次是历经10年岁月才终于迎来CD发售。
 
-※前几天我去了宝可梦中心东京，看到CD整齐地摆在那里，着实有点感动。
+※前几天我去宝可梦中心东京时，看到架子上整齐摆着这套CD，着实有点感动。
 
-我们音乐团队倾注心血编排的版本，
+我们音乐团队倾注心血打造的编曲版本，
 
-以及通过ＧＢ播放器还原的原曲……
+再加上通过GB播放器还原的原版乐曲……
 
 竟然一共有270首！！
 
 真的太厉害了！
 
-制作金银的时候，
+制作《宝可梦 金·银》的时候，
 
-我们用一台叫作Amiga的电脑作曲，
+我们用一台名叫Amiga的电脑作曲，
 
-先把MIDI数据转换，
+先将MIDI数据进行转换，
 
-再把那些数据转换成能在Game Boy上播放的格式……
+再进一步转换成能在Game Boy上播放的格式……
 
-因为我当时也亲自编程，
+因为当时也是由我自己编写程序的，
 
-有几首曲子是直接按照能在Game Boy上播放的格式创作的，
+有几首曲子是直接按能在Game Boy上播放的格式创作出来的，
 
-所以并不存在MIDI数据，想要还原出来应该也很辛苦。
+所以根本没有留下MIDI数据，想要还原出来想必也很辛苦。
 
-尤其是广播里的未知图腾曲！
+尤其是广播里的未知图腾乐曲！
 
-音色方面也通过程序做了特殊处理，
+就连音色也通过程序做了特殊处理，
 
-想必非常难还原！
+肯定非常难还原！
 
-3张一套，附赠24页小册子！
+3碟装，附赠24页小册子！
 
-（音乐团队成员（包括我）都写了寄语）
+（收录了包括我在内的音乐团队成员的感言）
 
-大家也一定要听听哦！
+大家也一定要听听看哦！
 
-下回再见啦！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

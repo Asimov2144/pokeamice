@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年推特粉丝突破二十万
 translation_available: true
-translation_status: openai-machine-translated
-summary: 回顾四年半前第一次发推文的趣事，并感谢关注者人数突破二十万，分享一路走来的惊喜与感慨。
-description: 回顾四年半前第一次发推文的趣事，并感谢关注者人数突破二十万，分享一路走来的惊喜与感慨。
+translation_status: proofread
+summary: 增田顺一回顾四年半前在鸟取县大山发出第一条推文时被手机通知惊慌到的趣事，并向突破二十万的推特关注者致谢。
+description: 增田顺一回顾四年半前在鸟取县大山发出第一条推文时被手机通知惊慌到的趣事，并向突破二十万的推特关注者致谢。
 search: true
 source:
   title: 増田順一 公式ブログ · 20万人
@@ -45,11 +45,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">2011年10月7日 上午11点</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我开始用推特啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我开始用推特了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最开始上传的是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最先上传的是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这张照片↓</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3138406/002-8c222f1b7d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3138406/002-8c222f1b7d.webp" alt="" loading="lazy" width="1136" height="848"></a></figure></div>
@@ -57,57 +57,57 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">地点是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">鸟取县日野郡江府町</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从大山的照片开始</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从一张大山的照片</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正式起步（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我当时就想着</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想听听大家的故事</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">事情就是从这里开始的……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最初只是想着“想听听大家的心声呀”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这就是一切的开始</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">不过……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">参加学习会时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我正好在这个地方</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">当时正因学习会</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来到这个地方</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大山实在太美了……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">忍不住发了条推文！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">便忍不住发了条推文！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">那时候的我</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">对推特完全不了解……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">对推特一无所知……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">智能手机</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">手机</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">响个不停（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">完全不知道</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还有通知系统……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">当时还不知道</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">还有通知机制……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">明明老师就在场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">却停不下来……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我真是慌得不行（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">明明老师还在场</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我却怎么也关不掉……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是慌得不行（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从那以后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">转眼已经过去</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">四年半</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">直到现在</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">自己还在发推文</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我都觉得惊讶！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟然还在发推文</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">连自己都觉得惊讶！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↑</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我还以为自己马上就会腻呢（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">本来还以为很快就会腻呢（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -115,8 +115,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今天</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">推特上的关注者</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">超过20万人啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">推特关注者人数</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">突破20万人啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
@@ -127,13 +127,13 @@ entities:
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一直以来真的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">非常感谢你们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">非常感谢大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">还有</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今后也请</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">今后也请大家</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">多多关照！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2017年多边兽２型升级
+title: 【日记】2017年多边兽Ⅱ升级
 date: '2017-04-11'
 permalink: /gamefreak-director/lineblog-9271045/
 categories:
@@ -17,7 +17,7 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 9271045
-gf_entry_title: 【日记】2017年多边兽２型升级
+gf_entry_title: 【日记】2017年多边兽Ⅱ升级
 gf_original_title: Up-Grade!
 gf_archive: 2017-04
 gf_categories: []
@@ -25,11 +25,11 @@ gf_source_tags:
 - ポケモン
 - ポケモンGO
 - 進化
-gf_translation_title: 【日记】2017年多边兽２型升级
+gf_translation_title: 【日记】2017年多边兽Ⅱ升级
 translation_available: true
-translation_status: openai-machine-translated
-summary: 第７天终于获得升级数据，多边兽２型登记进图鉴，增田顺一分享这份令人开心的纪念时刻。
-description: 第７天终于获得升级数据，多边兽２型登记进图鉴，增田顺一分享这份令人开心的纪念时刻。
+translation_status: proofread
+summary: 增田顺一在《Pokémon GO》中终于凭第7天奖励获得进化道具“升级数据”，成功让多边兽进化为多边兽Ⅱ并登记进图鉴，笑称连自己都仿佛跟着升级了一般开心。
+description: 增田顺一在《Pokémon GO》中终于凭第7天奖励获得进化道具“升级数据”，成功让多边兽进化为多边兽Ⅱ并登记进图鉴，笑称连自己都仿佛跟着升级了一般开心。
 search: true
 source:
   title: 増田順一 公式ブログ · Up-Grade!
@@ -39,6 +39,8 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
@@ -52,31 +54,31 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9271045/001-da76204586.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9271045/001-da76204586.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9970.JPG" loading="lazy" width="568" height="333"></a></figure>你好，多边兽２型！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9271045/001-da76204586.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9271045/001-da76204586.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9970.JPG" loading="lazy" width="568" height="333"></a></figure>你好，多边兽Ⅱ！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <br>
 <div class="gf-lineblog-line gf-lineblog-line--center">来了哦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">来了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">第７天的奖励！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">第7天的奖励！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">升级数据！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/9271045/002-9b64477351.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/9271045/002-9b64477351.webp" alt="_var_mobile_Media_DCIM_129APPLE_IMG_9972.PNG" loading="lazy" width="1183" height="1600"></a></figure><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">登记进图鉴了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真是开心的一天！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">成功登记进图鉴</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是开心的一天啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">感觉自己</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也被升级数据了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">感觉连自己</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也跟着升级了一样（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">总觉得</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">感觉特别棒～！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">莫名觉得</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">状态好极了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

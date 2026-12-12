@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2016年谷歌自动驾驶自行车
+title: 【创作】2016年谷歌自动驾驶自行车与创作品味
 date: '2016-04-19'
 permalink: /gamefreak-director/lineblog-2894164/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2894164
-gf_entry_title: 【创作】2016年谷歌自动驾驶自行车
+gf_entry_title: 【创作】2016年谷歌自动驾驶自行车与创作品味
 gf_original_title: センス
 gf_archive: 2016-04
 gf_categories:
 - ものづくり
 gf_source_tags: []
-gf_translation_title: 【创作】2016年谷歌自动驾驶自行车
+gf_translation_title: 【创作】2016年谷歌自动驾驶自行车与创作品味
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一分享谷歌自动驾驶自行车，称赞双轮设计与音效运用，细细品味创作者在细节上的巧思。
-description: 增田顺一分享谷歌自动驾驶自行车，称赞双轮设计与音效运用，细细品味创作者在细节上的巧思。
+translation_status: proofread
+summary: 增田顺一分享谷歌于4月1日公开的自动驾驶自行车企划视频，称赞其保留双轮形态的设计品味，以及在恰当时机加入电磁音效与生动动作的创意巧思。
+description: 增田顺一分享谷歌于4月1日公开的自动驾驶自行车企划视频，称赞其保留双轮形态的设计品味，以及在恰当时机加入电磁音效与生动动作的创意巧思。
 search: true
 source:
   title: 増田順一 公式ブログ · センス
@@ -38,6 +38,7 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - Google
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -56,16 +57,16 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我想，这应该是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从荷兰的自行车情况出发</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">结合荷兰的自行车现状</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">构思出来的吧</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的很有梦想</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真的充满梦想</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">让人兴奋不已！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">策划这个项目的人</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">坚持保持双轮形态的品味！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">坚持保留双轮形态的品味！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">太棒了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -73,19 +74,19 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在这段视频里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会响起几种</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会响起好几种</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">自行车的音效</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">其中有一种声音是增田很喜欢的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">其中有一种声音是增田特别喜欢的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">你知道</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那是哪个场景吗？？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家知道</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是哪个场景吗？？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作音效需要品味</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而决定要在哪里响起音效？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">同样也需要品味</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">制作音效固然需要品味</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">但“音效该在哪里响起？”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这种品味同样不可或缺</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">而这种品味</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">其实</div>
@@ -105,28 +106,28 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">“呜——嗡”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">如果真的按照现实来想</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个场景其实不加音效也可以</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真要讲究写实的话</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这个场景其实完全可以不配音效</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">不过……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">通过加入电磁力般的音效</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">通过配上电磁力般的音效</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">未来感</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以及易于理解的感觉</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以及直观易懂的感觉</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">一下子就传达出来了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把音效配在那个场景里的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把这段音效配在那个场景里的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">创作者</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">太棒了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是太棒了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">最后的场景里</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">自行车像生物一样</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">摇晃着脑袋</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">晃动着脑袋的样子</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">也很可爱！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">很有品味，对吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真是好品味吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
@@ -151,7 +152,7 @@ entities:
 
 <br>
 
-下回再见！</div>
+→未完待续，敬请期待《品味（下篇）》！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

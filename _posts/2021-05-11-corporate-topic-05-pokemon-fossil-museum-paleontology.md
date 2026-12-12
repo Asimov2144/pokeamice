@@ -41,7 +41,7 @@ entities:
   works:
   - 宝可梦系列
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - 国立科学博物館
   - 北海道三笠市立博物館
 topics:

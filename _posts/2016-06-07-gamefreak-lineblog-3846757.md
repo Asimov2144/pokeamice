@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【创作】2016年坐骑小羊的秘密
 translation_available: true
-translation_status: openai-machine-translated
-summary: 介绍《宝可梦 X·Y》中坐骑小羊牧场的隐藏出口，以及骑乘跳过破损栅栏时想带给玩家的惊喜。
-description: 介绍《宝可梦 X·Y》中坐骑小羊牧场的隐藏出口，以及骑乘跳过破损栅栏时想带给玩家的惊喜。
+translation_status: proofread
+summary: 增田顺一介绍《宝可梦 X·Y》中坐骑小羊牧场一处隐藏的破损栅栏，分享让玩家骑着坐骑小羊跃出栅栏时收获惊喜的制作初衷。
+description: 增田顺一介绍《宝可梦 X·Y》中坐骑小羊牧场一处隐藏的破损栅栏，分享让玩家骑着坐骑小羊跃出栅栏时收获惊喜的制作初衷。
 search: true
 source:
   title: 増田順一 公式ブログ · メェークル
@@ -47,8 +47,8 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">说起来……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我怀疑这件事是不是没多少人知道</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">坐骑小羊能从栅栏里出来这件事</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">有件事我怀疑是不是没多少人知道</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那就是坐骑小羊其实能跑出栅栏</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">大家知道吗？</div>
@@ -65,32 +65,32 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">有一处栅栏坏掉了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">可以跑到外面去！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">可以从那里跑到外面去！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">你玩到过吗？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家都玩到过吗？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--left"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这个</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">骑着坐骑小羊</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">跳过坏掉的栅栏的人</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这个设计</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是想让骑着坐骑小羊</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">跳过破损栅栏的人</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">「诶？！诶诶？！什么？！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这样跑出来也可以吗？」</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">——</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我就是想让大家在发现时惊讶</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以加进去了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">“诶？！诶诶？！什么？！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这样跑出来也可以吗？”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">像这样</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在发现时感到惊喜</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所以特意加进去的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">活泼的宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">跳过栅栏的感觉！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">充满活力的宝可梦</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一跃跳过栅栏的感觉！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">如果大家觉得有趣</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那就太好了！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那就再好不过了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

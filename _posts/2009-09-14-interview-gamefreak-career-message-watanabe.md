@@ -33,7 +33,7 @@ entities:
   - 渡边哲也
   works: []
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 recruit:
   page: career-message_pr
   version: '2009-09-14'

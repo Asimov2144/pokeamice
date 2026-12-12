@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦日月新情报
+title: 【活动】2016年《宝可梦 太阳·月亮》新情报预告
 date: '2016-05-21'
 permalink: /gamefreak-director/lineblog-3553810/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3553810
-gf_entry_title: 【活动】2016宝可梦日月新情报
+gf_entry_title: 【活动】2016年《宝可梦 太阳·月亮》新情报预告
 gf_original_title: More Information!（次の新情報）
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦日月新情报
+gf_translation_title: 【活动】2016年《宝可梦 太阳·月亮》新情报预告
 translation_available: true
-translation_status: openai-machine-translated
-summary: 作者预告宝可梦日月将在六月二日晚间公开新情报，并用倒计时应用记录这份期待心情。
-description: 作者预告宝可梦日月将在六月二日晚间公开新情报，并用倒计时应用记录这份期待心情。
+translation_status: proofread
+summary: 增田顺一预告《宝可梦 太阳·月亮》将于6月2日晚间公开新情报，并晒出爱猫Kiki的照片与倒计时应用截图，分享满怀期待的心情。
+description: 增田顺一预告《宝可梦 太阳·月亮》将于6月2日晚间公开新情报，并晒出爱猫Kiki的照片与倒计时应用截图，分享满怀期待的心情。
 search: true
 source:
   title: 増田順一 公式ブログ · More Information!（次の新情報）
@@ -44,25 +44,25 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳·月亮》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下一条新情报</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">预计于6月2日（周四）22:00左右公开！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">下一波新情报</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">预定于6月2日（周四）22:00左右公开！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 太阳与月亮》的更多消息将于6月2日日本时间晚上10点左右公布！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">More "Pokémon Sun and Moon" news is coming on June 2, around 10:00 p.m. JST!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3553810/001-f6f0961025.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3553810/001-f6f0961025.webp" alt="" loading="lazy" width="618" height="838"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">“咦？！新情报？好期待喵！”</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">“新情报？”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">"More information?"</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">会是什么情报呢？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">会是什么样的情报呢？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">敬请期待！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家记得关注哦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Stay tuned everybody!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">倒计时应用！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Countdown app!</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我也登记到倒计时应用里啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3553810/002-09d5973cf3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3553810/002-09d5973cf3.webp" alt="" loading="lazy" width="744" height="616"></a></figure>
 
@@ -76,11 +76,11 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最新视频也已公开！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最新宣传影像也正在公开中！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://youtu.be/2r0_F-_ClcQ" target="_blank" rel="noopener">超越自己。#01</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>

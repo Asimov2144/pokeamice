@@ -47,14 +47,14 @@ entities:
   - Pokémon Champions
   - 宝可梦竞技场
   - 宝可梦圆形竞技场
-  - 宝可拳
-  - Pokémon UNITE
+  - 宝可拳 POKKÉN TOURNAMENT
+  - 宝可梦大集结
   - Pokémon HOME
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - Eurogamer.de
-  - GAME FREAK
-  - バンダイナムコ
+  - Game Freak
+  - 万代南梦宫
 topics:
 - 游戏开发
 - 战斗系统

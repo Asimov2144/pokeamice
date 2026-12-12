@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年台场VR体验
 translation_available: true
-translation_status: openai-machine-translated
-summary: 记录增田顺一体验台场限时VR ZONE的现场感受，并畅想把宝可梦带入虚拟现实。
-description: 记录增田顺一体验台场限时VR ZONE的现场感受，并畅想把宝可梦带入虚拟现实。
+translation_status: proofread
+summary: 增田顺一受万代南梦宫娱乐之邀，前往台场DiverCity限时开放的“VR ZONE Project i Can”，体验了《Train Meister》《Argyle Shift》与高空救猫等VR项目，收获满满启发并畅想未来打造变身喷火龙与超梦对战的宝可梦VR体验。
+description: 增田顺一受万代南梦宫娱乐之邀，前往台场DiverCity限时开放的“VR ZONE Project i Can”，体验了《Train Meister》《Argyle Shift》与高空救猫等VR项目，收获满满启发并畅想未来打造变身喷火龙与超梦对战的宝可梦VR体验。
 search: true
 source:
   title: 増田順一 公式ブログ · VR ZONE
@@ -35,9 +35,17 @@ source:
 entities:
   people:
   - 增田顺一
+  - 原田胜弘
+  works:
+  - 宝可拳 POKKÉN TOURNAMENT
+  - Train Meister
+  - Argyle Shift
   organizations:
   - Game Freak
   - LINE BLOG
+  - 万代南梦宫娱乐
+  events:
+  - VR ZONE Project i Can
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">去了一趟！</div>
@@ -50,22 +58,18 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">万代南梦宫娱乐</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">的各位</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">邀请了我！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">承蒙万代南梦宫娱乐的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">盛情邀请！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3425300/001-46c38e9c0e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3425300/001-46c38e9c0e.webp" alt="" loading="lazy" width="1136" height="1126"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（从左起是万代南梦宫娱乐的鸭志田先生
+<div class="gf-lineblog-line gf-lineblog-line--center">（从左起依次是万代南梦宫娱乐的鸭志田女士
 
-最喜欢宝可梦的大石先生
+超级喜欢宝可梦的大石先生
 
-一直以来也在《宝可拳》中承蒙关照的新藤先生！
+在《宝可拳》项目上也一直关照我们的新藤先生！
 
-谢谢你们！）
-
-
-
-<br>
+非常感谢你们！）
 
 
 
@@ -81,7 +85,11 @@ entities:
 
 
 
-            VR是
+<br>
+
+
+
+VR是
 虚拟现实的简称
 
 <br>
@@ -97,8 +105,8 @@ entities:
 
 
 戴上这个之后……
-无论朝向哪里
-都会映出那个方向的画面！
+无论朝哪个方向看
+眼前都会呈现出那个方向的画面！
 
 <br>
 
@@ -115,7 +123,7 @@ entities:
 <br>
 
 
-先从不恐怖的项目开始（笑）
+先从不可怕的项目玩起（笑）
 
 <br>
 
@@ -127,7 +135,7 @@ entities:
 <br>
 
 
-可以享受驾驶山手线的
+可以体验驾驶山手线的
 《Train Meister》
 
 <br>
@@ -154,7 +162,7 @@ entities:
 <br>
 
 
-好开心！！
+太好玩了！！
 
 <br>
 
@@ -163,8 +171,8 @@ entities:
 
 
 上下左右无论看向哪里
-都有画面
-真的就像是在驾驶一样！
+全都是画面
+真的就像自己在驾驶一样！
 
 <br>
 
@@ -177,16 +185,12 @@ entities:
 <br>
 
 
-从新桥前往东京站！
+从新桥开往东京站！
 
 <br>
 
 
-情绪一下子高涨起来了！
-
-<br>
-
-
+整个人一下子就兴奋起来了！
 
 <br>
 
@@ -203,10 +207,14 @@ entities:
 <br>
 
 
-于是
-还有《宝可拳》的原田先生
-负责原案与监修的
-《阿盖尔转换》
+
+<br>
+
+
+接着是
+由《宝可拳》的原田先生
+担任原案与监修的
+《Argyle Shift》
 
 <br>
 
@@ -215,13 +223,13 @@ entities:
 <br>
 
 
-机器人的驾驶
-是男人的浪漫啊！
+驾驶机器人
+可是男人的浪漫啊！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3425300/004-2104133997.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3425300/004-2104133997.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-糟了……
+不得了……
 实在太好玩了！！
 
 <br>
@@ -235,8 +243,8 @@ entities:
 <br>
 
 
-于是机器人的导航员
-就是这个女孩子！
+而且机器人的领航员
+就是这位女孩！
 
 <br>
 
@@ -248,8 +256,8 @@ entities:
 <br>
 
 
-非常可爱
-演出也很棒！
+超级可爱
+演出效果也特别棒！
 让人心跳加速！
 
 <br>
@@ -267,7 +275,7 @@ entities:
 <br>
 
 
-于是……
+然后……
 
 <br>
 
@@ -276,7 +284,7 @@ entities:
 <br>
 
 
-虽然我不太想玩这个……
+其实我不太想玩这个……
 
 <br>
 
@@ -285,7 +293,7 @@ entities:
 <br>
 
 
-为了学习……
+不过为了学习研究……
 
 <br>
 
@@ -298,7 +306,7 @@ entities:
 <br>
 
 
-光是戴上的过程中就充满了不安（笑）
+光是穿戴设备的时候就已经满心不安了（笑）
 
 <br>
 
@@ -312,8 +320,8 @@ entities:
 
 
 乘电梯
-前往高层
-（画面）
+前往高楼层
+（画面里）
 
 <br>
 
@@ -326,7 +334,7 @@ entities:
 <br>
 
 
-于是电梯门打开后……
+接着电梯门一打开……
 
 <br>
 
@@ -339,9 +347,9 @@ entities:
 <br>
 
 
-从高层大楼的屋顶
+从高楼天台上
 伸出了一块木板！
-（画面）
+（画面里）
 
 <br>
 
@@ -358,8 +366,8 @@ entities:
 <br>
 
 
-低头一看
-远处才看得到地面……
+往下一看
+地面在好远好远的下方……
 
 <br>
 
@@ -373,26 +381,10 @@ entities:
 
 
 
-                    「呀——」
-太恐怖了……
+“呀啊——”
+太可怕了……
 
-                    到底有多高啊！
-
-<br>
-
-
-
-<br>
-
-
-
-<br>
-
-
-
-                    面对那块木板
-                
-一步都迈不出去……
+这楼到底有多高啊！
 
 <br>
 
@@ -405,7 +397,22 @@ entities:
 <br>
 
 
-糟了……
+
+朝着那块木板
+连一步都迈不出去……
+
+<br>
+
+
+
+<br>
+
+
+
+<br>
+
+
+完了……
 
 <br>
 
@@ -443,7 +450,7 @@ entities:
 <br>
 
 
-蹲着移动（笑）
+蹲着往前挪（笑）
 
 <br>
 
@@ -460,8 +467,8 @@ entities:
 <br>
 
 
-木板尽头的小猫咪，救出！
-（画面里是小猫咪）
+成功救出木板尽头的小猫！
+（画面里是只小猫）
 
 <br>
 
@@ -478,9 +485,9 @@ entities:
 <br>
 
 
-虽然我当然知道这个地方是木板
-也看到了木板
-但还是走不过去（笑）
+这里是什么地方我当然知道
+之前也亲眼看过那块木板
+可还是走不过去（笑）
 
 <br>
 
@@ -493,10 +500,10 @@ entities:
 <br>
 
 
-光靠画面
+没想到光靠画面
 竟然就能让
 心情和
-情感产生这么大的波动……
+情感产生这么大的触动……
 
 <br>
 
@@ -513,9 +520,9 @@ entities:
 <br>
 
 
-真是的——
-学到了超级多东西！
-也受到了很大的刺激！
+哎呀——
+真是学到了太多东西！
+也收获了满满的启发！
 
 <br>
 
@@ -528,10 +535,9 @@ entities:
 <br>
 
 
-宝可梦这边
-要是也能做出些什么
-感觉会很有意思
-我来想想看（笑）
+要是宝可梦这边
+也能做点什么的话感觉会很有意思
+我来构思一下（笑）
 
 <br>
 
@@ -545,9 +551,9 @@ entities:
 
 
 啊
-要是看向自己
+低头看自己时
 发现自己变成了
-喷火龙，会怎么样呢（笑）
+喷火龙，怎么样呢（笑）
 
 <br>
 
@@ -556,14 +562,14 @@ entities:
 <br>
 
 
-吹气的话
-还会喷出火焰（笑）
+一吹气
+就会喷出火焰什么的（笑）
 
 <br>
 
 
-手变成翅膀
-交叉成叉形来防御什么的（笑）
+手臂变成翅膀
+交叉成叉号来防御什么的（笑）
 
 <br>
 
@@ -583,7 +589,7 @@ entities:
 <br>
 
 
-想法一下子就膨胀起来了呢（笑）
+脑海里的点子不断涌现呢（笑）
 
 <br>
 
@@ -596,7 +602,7 @@ entities:
 <br>
 
 
-下回再见啦！
+Ciao！
 
 <br>
 
@@ -622,7 +628,7 @@ entities:
 <br>
 
 
-增田因为太害怕了，没能乘坐……
+虽然增田因为太害怕没敢上去体验……
 
 <br>
 
@@ -634,7 +640,7 @@ entities:
 <br>
 
 
-喜欢这类的人还可以体验恐怖项目！
+喜欢这类题材的朋友，这里还有恐怖项目哦！
 
 <br>
 

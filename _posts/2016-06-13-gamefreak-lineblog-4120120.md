@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016洛杉矶E3直播
+title: 【活动】2016年E3 Treehouse直播预告
 date: '2016-06-13'
 permalink: /gamefreak-director/lineblog-4120120/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4120120
-gf_entry_title: 【活动】2016洛杉矶E3直播
+gf_entry_title: 【活动】2016年E3 Treehouse直播预告
 gf_original_title: Treehouse live @ E3
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016洛杉矶E3直播
+gf_translation_title: 【活动】2016年E3 Treehouse直播预告
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一抵达洛杉矶，预告在 E3 直播开发中的宝可梦太阳与月亮，并参加宝可梦 GO 开发者问答。
-description: 增田顺一抵达洛杉矶，预告在 E3 直播开发中的宝可梦太阳与月亮，并参加宝可梦 GO 开发者问答。
+translation_status: proofread
+summary: '增田顺一抵达洛杉矶E3现场，预告将于Treehouse: Live at E3首次直播开发中的《宝可梦 太阳·月亮》实机画面，并参加《Pokémon GO》开发者问答。'
+description: '增田顺一抵达洛杉矶E3现场，预告将于Treehouse: Live at E3首次直播开发中的《宝可梦 太阳·月亮》实机画面，并参加《Pokémon GO》开发者问答。'
 search: true
 source:
   title: 増田順一 公式ブログ · Treehouse live @ E3
@@ -35,27 +35,33 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 太阳·月亮
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
+  events:
+  - E3 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--left">洛杉矶，你好！</div>
-<div class="gf-lineblog-line gf-lineblog-line--left">我现在就在 E3！</div>
+<div class="gf-lineblog-line gf-lineblog-line--left">我现在就在E3现场！</div>
 <div class="gf-lineblog-line gf-lineblog-line--left"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--left"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4120120/001-82236a6778.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4120120/001-82236a6778.webp" alt="" loading="lazy" width="639" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--left"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--left"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--left">从 6 月 14 日太平洋时间上午 9 点／东部时间中午 12 点开始，我们将直播《宝可梦 太阳》和《宝可梦 月亮》的实际游戏内容。这是首次直播仍在开发中的宝可梦游戏实机画面！</div>
+<div class="gf-lineblog-line gf-lineblog-line--left">从6月14日太平洋时间上午9点 / 东部时间中午12点开始，我们将直播《宝可梦 太阳》与《宝可梦 月亮》的实机游玩画面。这是我们首次直播仍在开发中的《宝可梦》游戏实机画面！</div>
 <div class="gf-lineblog-line gf-lineblog-line--left"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--left">然后在 6 月 15 日太平洋时间上午 10 点／东部时间下午 1 点，我会参加 <em>宝可梦 GO</em> 开发者问答</div>
+<div class="gf-lineblog-line gf-lineblog-line--left">随后在6月15日太平洋时间上午10点 / 东部时间下午1点，我还将参加《<em>Pokémon GO</em>》开发者问答。</div>
 <div class="gf-lineblog-line gf-lineblog-line--left"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--left">Treehouse：E3 现场直播将通过 <a class="gf-lineblog-source-link" href="http://www.youtube.com/nintendo" target="_blank" rel="noopener">YouTube</a>、<a class="gf-lineblog-source-link" href="http://twitch.tv/nintendo" target="_blank" rel="noopener">Twitch</a> 以及 <a class="gf-lineblog-source-link" href="https://web.archive.org/web/20160614013056/http://e3.nintendo.com/" target="_blank" rel="noopener">任天堂的 E3 网站</a> 进行直播。
+<div class="gf-lineblog-line gf-lineblog-line--left">Treehouse: Live at E3将通过<a class="gf-lineblog-source-link" href="http://www.youtube.com/nintendo" target="_blank" rel="noopener">YouTube</a>、<a class="gf-lineblog-source-link" href="http://twitch.tv/nintendo" target="_blank" rel="noopener">Twitch</a>以及<a class="gf-lineblog-source-link" href="https://web.archive.org/web/20160614013056/http://e3.nintendo.com/" target="_blank" rel="noopener">任天堂E3官网</a>同步播出。
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--left"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--left">如果你也在 E3，欢迎来现场观看！</div>
+<div class="gf-lineblog-line gf-lineblog-line--left">如果你就在E3现场，欢迎亲自过来观看！</div>
 <br>
-下回再见！
+Ciao！
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年任天堂收藏日常
+title: 【工作日志】2009年红白机终极收藏
 date: '2009-01-16'
 permalink: /gamefreak-staff/entry-108/
 categories:
@@ -33,12 +33,12 @@ gf_writers:
 - ja: おにいさん
   zh: 哥哥
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer12-707010.jpg
-gf_entry_title: 【工作日志】2009年任天堂收藏日常
+gf_entry_title: 【工作日志】2009年红白机终极收藏
 gf_original_title: 究極のコレクション
-gf_translation_title: 【工作日志】2009年任天堂收藏日常
+gf_translation_title: 【工作日志】2009年红白机终极收藏
 translation_available: true
-summary: 一位员工回顾持续多年的任天堂收藏，展示自制标签，并畅想亲手制作游戏的乐趣。
-translation_status: openai-machine-translated
+summary: 员工哥哥回顾自己持续多年的红白机收藏，因红白机早已停产而自制原创卡带标签以圆梦，还专门为员工日志赶制了一款，笑称自己做、自己收才是终极收藏。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 究極のコレクション
@@ -46,56 +46,57 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=108
   source_type: official_blog_wayback
 entities:
+  people:
+    - "哥哥"
   organizations:
     - "Game Freak"
-    - "任天堂"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好！<br>
+大家好！<br>
 
-我是那个想知道究竟是谁不知不觉把酱油渍弄到任天堂说明书上的おにいさん（哥哥）哥。<br>
+我是很想知道究竟是谁不知不觉在红白机说明书上弄了酱油渍的おにいさん（哥哥）。<br>
 
-算起来，我们已经时隔约一年没见了吧？<br>
+算起来，和大家已有约一年没见了呢。<br>
 
-大家过得还好吗？
+大家近来都好吗？
 
-我还是一如既往地继续收藏任天堂，
+我还是一如既往地坚持着我的红白机收藏，
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/108/fami_02-e543f4fc.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/108/fami_02-e543f4fc.jpg" alt="ファミコンコレクション" loading="lazy"></a></figure>
 
-收集了这么长时间，不知不觉间，“我也想制作任天堂游戏软件”的欲望<br>
+收集了这么久，不知不觉间，“我也想自己做一款红白机游戏”<br>
 
-就熊熊燃烧起来了。不过……<br>
+的欲望便熊熊燃烧起来。可是……<br>
 
-想必有些人已经知道，任天堂主机早就停产了。
+想必也有人知道，红白机其实早已停产了。
 
-所以，出于哪怕只实现一点这个无法实现的梦想的心情，也因为实在太喜欢任天堂了，<br>
+于是，怀着哪怕只实现一点点这个遥不可及的梦想的心情，也出于对红白机炽热的爱，<br>
 
-我每天都自己制作原创标签，装饰在收藏架上。
+我每天都在自制原创卡带标签，摆在收藏架上欣赏。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/108/fami_03-ce759883.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/108/fami_03-ce759883.jpg" alt="自作オリジナルラベル" loading="lazy"></a></figure><br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/108/fami_04-2386bb87.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/108/fami_04-2386bb87.jpg" alt="自作オリジナルラベル" loading="lazy"></a></figure>
 
-虽说是我自己讲，但这山寨货的气息还真是相当浓啊？<br>
+虽说是自己做的，但这股山寨味还真是相当浓啊。<br>
 
-不过我觉得这样才好嘛。<br>
+不过妙就妙在这里嘛。<br>
 
-很遗憾，从“话题”的角度来说，能拿给大家看的只有这两款，<br>
+很遗憾，从题材上来说，能拿给大家看的只有这两款，<br>
 
-所以我就赶紧做了一款，准备拿来写员工博客。
+所以我赶紧专门为员工日志又做了一款。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/108/fami090116-17ef3d03.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/108/fami090116-17ef3d03.jpg" alt="ファミコンコレクター" loading="lazy"></a></figure>
 
-不过这也是个让人实在有点难以评论的微妙话题。
+不过这一款也是个让人实在难以评价的微妙梗就是了。
 
-自己制作的软件，自己收集起来欣赏。<br>
+自己做的游戏卡带，再由自己收集起来欣赏。<br>
 
-这不就是终极收藏了吗！<br>
+这不正是终极收藏吗！<br>
 
-那么，下次再见？
+那么，下次再见啦！
 
 <br>
 </div>

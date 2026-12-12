@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 68
-gf_entry_title: 【开发日记】钻石珍珠的场景巧思
+gf_entry_title: 【开发日记】《宝可梦 钻石·珍珠》的场景巧思
 gf_archive: 2007-01
 gf_categories:
 - ものづくりについて
-summary: 增田顺一分享《钻石》《珍珠》场景中的细节设计，以及楼梯高低差处让画面产生延迟的巧思。
-gf_translation_title: 【开发日记】钻石珍珠的场景巧思
-gf_translation_summary: 增田顺一分享《钻石》《珍珠》场景中的细节设计，以及楼梯高低差处让画面产生延迟的巧思。
+summary: 增田顺一分享《宝可梦 钻石·珍珠》场景中的细节巧思，揭秘在楼梯等高低差处让画面微微延迟以营造柔和手感的设计。
+gf_translation_title: 【开发日记】《宝可梦 钻石·珍珠》的场景巧思
+gf_translation_summary: 增田顺一分享《宝可梦 钻石·珍珠》场景中的细节巧思，揭秘在楼梯等高低差处让画面微微延迟以营造柔和手感的设计。
 search: true
 source:
   title: 増田部長のめざめるパワー 第68回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-068
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -46,19 +46,19 @@ entities:
 
 ## 中文译文
 
-前面的话题中也提到过，
+上一回的话题中也提到过，
 
-3D这个东西，微妙之处非常难把握，
+3D 这种表现方式，微妙的分寸感非常难把握，
 
-而且还非常复杂。
+而且本身也非常复杂。
 
-不过，一旦做成了形，就能灵活应用了。
+不过，一旦做成了形，就能灵活运用到各种地方就是了。
 
-在《钻石》《珍珠》的场景中，
+在《宝可梦 钻石·珍珠》的场景中，
 
 为了提升游玩时的舒适感，
 
-在楼梯等有高低差的地方，我们做了某件事。
+我们在楼梯等有高低差的地方，做了某件事。
 
 来，猜猜是什么？
 
@@ -66,19 +66,19 @@ entities:
 
 那就是……
 
-我们让画面相对于主角稍微延迟一点。
+我们让画面相对于主角的移动稍微延迟了一点。
 
-实际上，看起来就像主角在画面里稍微跑到了前面。
+实际上，看起来就像主角在画面中稍微跑在了前面一点。
 
-这样一来，画面就不会显得硬邦邦的，而是呈现出柔和的感觉，
+这样一来，画面就不会显得过于死板，而是呈现出柔和的感觉，
 
-从而提升了舒适感。
+从而提升了游玩的舒适感。
 
-在楼梯等地方上下移动时，应该就能察觉到。
+在楼梯之类的地方上下走动时，大家应该就能察觉到了。
 
-虽然真的只是非常细微的一点，
+虽然真的只是一个非常细微的地方，
 
-正是靠这些细节一点点累积，才形成了那个画面。
+但正是靠着这些细微巧思的一点点累积，才造就了那样的画面。
 
 那么，再见。
 

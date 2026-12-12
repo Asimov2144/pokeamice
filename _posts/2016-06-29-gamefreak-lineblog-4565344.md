@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【日记】2016年与HAL研究所交流
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田记录与HAL研究所同仁聚餐交流，畅谈游戏行业与近期开发工作，席间吃喝谈笑，气氛十分融洽。
-description: 增田记录与HAL研究所同仁聚餐交流，畅谈游戏行业与近期开发工作，席间吃喝谈笑，气氛十分融洽。
+translation_status: proofread
+summary: 增田顺一记录与HAL研究所三津原社长、谷口及Game Freak玉田研发部长开会聚餐，围绕游戏业界与近期开发交换意见，席间推杯换盏、欢笑不断。
+description: 增田顺一记录与HAL研究所三津原社长、谷口及Game Freak玉田研发部长开会聚餐，围绕游戏业界与近期开发交换意见，席间推杯换盏、欢笑不断。
 search: true
 source:
   title: 増田順一 公式ブログ · ハルさんと！
@@ -35,19 +35,22 @@ source:
 entities:
   people:
   - 增田顺一
+  - 三津原敏
+  - 玉田庄介
   organizations:
   - Game Freak
   - LINE BLOG
+  - HAL研究所
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我一直以来都受到HAL研究所各位的关照！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">昨天也是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开会和聚餐</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从很久以前起就一直受到HAL研究所各位的关照！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">昨天也一起</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">商谈和聚餐</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4565344/001-fe7fe60332.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4565344/001-fe7fe60332.webp" alt="" loading="lazy" width="1047" height="819"></a></figure>
 
-HAL研究所 谷口先生　三津原社长　GF 增田　玉田研发部长
+HAL研究所 谷口先生、三津原社长  GF 增田、玉田研发部长
 
 
 <br>
@@ -57,22 +60,22 @@ HAL研究所 谷口先生　三津原社长　GF 增田　玉田研发部长
 <br>
 
 
-吃吃喝喝，喝喝笑笑！
+吃吃喝喝、喝个痛快、欢笑不停！
 
 <br>
 
 
 
 <br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">关于游戏业界和最近的开发工作</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">围绕游戏业界和最近的开发工作</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我们交换了各种各样的意见！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">今后也</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">让我们一起继续努力吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">让我们彼此一起继续加油吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

@@ -48,7 +48,7 @@ entities:
   - 宝可梦 白金
   - 宝可梦 钻石·珍珠
   organizations:
-  - GAME FREAK
+  - Game Freak
 workflow:
   fetch: live
   translation: manual

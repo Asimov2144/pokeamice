@@ -39,8 +39,8 @@ gf_entry_title: 【工作日志】2007年应届招聘启动
 gf_original_title: 新卒採用始めました！
 gf_translation_title: 【工作日志】2007年应届招聘启动
 translation_available: true
-summary: GAME FREAK 启动 2009 年应届招聘，并筹备首次企业说明会；新办公室将以“宇宙”为主题。
-translation_status: openai-machine-translated
+summary: 负责招聘的森本宣布 GAME FREAK 启动2009年度应届招聘并筹备首次企业说明会，还透露胡萝卜塔22楼新办公室将以“宇宙”为主题。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 新卒採用始めました！
@@ -48,6 +48,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=41
   source_type: official_blog_wayback
 entities:
+  people:
+    - "森本"
   organizations:
     - "Game Freak"
 
@@ -56,38 +58,38 @@ entities:
 <div data-gf-language-panel="zh-CN">
 我是负责招聘的もりもと（森本）。
 
-本以为 2008 年度的应届招聘已经结束了，<br>
+本以为2008年度的应届招聘才刚告一段落，<br>
 
-没想到下一个 2009 年度的应届招聘已经开始了。<br>
+没想到紧接着2009年度的应届招聘就已经开始了。<br>
 
-说到 2009 年度，那可是后年啊！！<br>
+说到2009年度，那可是后年啊！！<br>
 
-各位学生从这么早就开始忙起来了，真是不容易。
+各位学生这么早就得开始奔波，真是不容易。
 
 当然，我们这边也一样……<br>
 
-在 2009 年度的应届招聘中，我们计划举办 GF 首次企业说明会！！<br>
+在2009年度的应届招聘中，我们计划举办 GF 首次企业说明会！！<br>
 
-现在正为此做准备，忙着推进各种工作。<br>
+现在正为了筹备说明会而忙前忙后。<br>
 
-而且 11 月还要搬办公室……哎呀，真是忙啊。
+11月还要搬办公室……哎呀，真是忙得不可开交。
 
-搬迁目的地的办公室目前正在进行室内装修，<br>
+要搬去的新办公室目前正在进行室内装修，<br>
 
-预计会变成一间非常帅气的办公室。<br>
+预计会打造成一间非常帅气的办公室。<br>
 
-新办公室的主题是“宇宙”。哇——！真让人兴奋啊。<br>
+新办公室的主题是“宇宙”。哇——！真叫人兴奋啊。<br>
 
 各位应届毕业生今后就要在那间新办公室工作了，敬请期待。
 
-[Recruit Navi 2009 招聘页面请点击这里](http://rikunabi2009.yahoo.co.jp/bin/KDBG00100.cgi?KOKYAKU_ID=1509563001&MAGIC=)
+[Rikunabi 2009 招聘页面请点击这里](http://rikunabi2009.yahoo.co.jp/bin/KDBG00100.cgi?KOKYAKU_ID=1509563001&MAGIC=)
 
-这就是搬迁目的地的胡萝卜塔。<br>
+这就是我们要搬去的胡萝卜塔。<br>
 
-我们办公室预计会设在这里的 22 楼。<br>
+这里的22楼预计就是我们的新办公室。<br>
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/41/morim1023_01-ce8845be.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/41/morim1023_01-ce8845be.jpg" alt="キャロットタワー" loading="lazy"></a></figure>
 
-其实，从现在办公室的屋顶也能看到搬迁目的地的胡萝卜塔。<br>
+其实，从现在办公室的天台也能望见即将搬去的胡萝卜塔。<br>
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/41/morim1023_02-a3dd4c02.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/41/morim1023_02-a3dd4c02.jpg" alt="遠くに見えるキャロットタワー" loading="lazy"></a></figure>
 
 <br>

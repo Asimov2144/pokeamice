@@ -40,7 +40,7 @@ entities:
   works:
   - Pokémon GO
   organizations:
-  - 株式会社ポケモン
+  - 宝可梦公司
   - Niantic, Inc.
 topics:
 - 地方振兴

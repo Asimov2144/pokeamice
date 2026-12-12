@@ -51,7 +51,7 @@ entities:
   - 宝可梦竞技场
   organizations:
   - 任天堂
-  - GAME FREAK
+  - Game Freak
   - Creatures
   - 小学馆
 relations:

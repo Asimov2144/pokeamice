@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【创作】2010宝可梦X·Y的起点
+title: 【创作】2016年《宝可梦 X·Y》的制作方法 第1回
 date: '2016-07-05'
 permalink: /gamefreak-director/lineblog-2968236/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 2968236
-gf_entry_title: 【创作】2010宝可梦X·Y的起点
+gf_entry_title: 【创作】2016年《宝可梦 X·Y》的制作方法 第1回
 gf_original_title: ポケモンX・Yの作り方 第1回
 gf_archive: 2016-07
 gf_categories:
 - ものづくり
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【创作】2010宝可梦X·Y的起点
+gf_translation_title: 【创作】2016年《宝可梦 X·Y》的制作方法 第1回
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一从个人速写本出发，回顾宝可梦X·Y最初如何整理想法、确定方向并逐步展开制作。
-description: 增田顺一从个人速写本出发，回顾宝可梦X·Y最初如何整理想法、确定方向并逐步展开制作。
+translation_status: proofread
+summary: 增田顺一预告将在Japan Expo 2016分享《宝可梦 X·Y》的制作过程，并在系列第1回中公开自己2010年6月手写的速写本笔记，回顾从大框架整理想法的起点。
+description: 增田顺一预告将在Japan Expo 2016分享《宝可梦 X·Y》的制作过程，并在系列第1回中公开自己2010年6月手写的速写本笔记，回顾从大框架整理想法的起点。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンX・Yの作り方 第1回
@@ -39,30 +39,33 @@ entities:
   - 增田顺一
   works:
   - 宝可梦 X·Y
+  - 宝可梦 黑·白
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - Japan Expo 2016
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在法国巴黎举办的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">Japan Expo 2016</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我打算在那里</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">聊聊宝可梦X·Y</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以及它的制作过程</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">给大家听听！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">稍微聊聊《宝可梦 X·Y》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">讲一讲它的制作方法</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">分享给大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我想正在读这篇博客的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我想正在阅读这篇博客的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">各位应该也会感兴趣</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">所以打算分几次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">写给大家看！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">写出来分享给大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦X·Y</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 X·Y》</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">究竟是怎么</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">制作出来的呢？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一步步制作出来的呢？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2968236/001-a040a080bf.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2968236/001-a040a080bf.webp" alt="" loading="lazy" width="544" height="253"></a></figure></div>
@@ -72,10 +75,10 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">增田的情况</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就增田我的做法来说</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">在整理成文档之前</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我会先在空白的速写本上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">把想法</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">把各种想法</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">写下来！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -85,21 +88,21 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2968236/002-1f66baa3ff.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2968236/002-1f66baa3ff.webp" alt="" loading="lazy" width="850" height="636"></a></figure>
 
 
-（删掉了一部分，不好意思！）</div>
+（隐去了一部分，抱歉！）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">写下这些的日期是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">2010年6月18日</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">那时宝可梦黑白还没发售</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">开发也接近尾声了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">那是在《宝可梦 黑·白》发售前</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">开发临近尾声的时候写下的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">当然</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">作为项目
+<div class="gf-lineblog-line gf-lineblog-line--center">作为正式项目
 
-还根本没有启动（笑）
+当时还完全没有立项（笑）
 
 
 <br>
@@ -108,25 +111,22 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这就是为宝可梦X·Y</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">最初写下的东西</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这就是为《宝可梦 X·Y》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">最初写下的笔记</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">比如要在2013年推出
+<div class="gf-lineblog-line gf-lineblog-line--center">比如要在2013年推出呀
 
-想做成一款美丽的游戏！
+想做成一款美丽的游戏！之类的
 
 虽然当时已经想过一些
 
-零零碎碎的内容
+零零碎碎的点子
 
-但这是把它们
+这就是把它们
 
-汇总起来的东西
-
-
-<br>
+汇总起来的内容
 
 
 <br>
@@ -138,26 +138,29 @@ entities:
 <br>
 
 
-把它们汇总起来之后
-就更容易在想法之上
-继续叠加新的想法了！</div>
+<br>
+
+
+把想法汇总起来之后
+就更容易在已有创意之上
+继续叠加新的创意了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">首先……</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">先从大的框架入手</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">按照自己的想法思考方向</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就这样开始！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为了先从大的框架出发</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">按自己的思路理清方向</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我就是像这样开始的！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦的角色</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦角色</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">剧情</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以及各种设定，都是之后的事！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以及各项规格等，都是之后的事！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -166,10 +169,10 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回也请期待！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">下一回也请期待！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

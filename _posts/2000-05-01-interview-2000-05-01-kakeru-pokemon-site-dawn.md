@@ -38,7 +38,7 @@ entities:
   - 宝可梦 红·绿
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 parallel_items:
 - type: paragraph
   original: インターネットにおけるポケモンサイト黎明期の記憶

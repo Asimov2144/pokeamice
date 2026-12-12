@@ -33,6 +33,7 @@ names:
   - source_terms: [おにいさん]
     target: 哥哥
     variants: [哥哥, 大哥]
+    exclude_source_prefixes: [ケジメ]
   - source_terms: [ねこスQ]
     target: 猫S Q
     variants: [猫S Q]
@@ -92,6 +93,7 @@ names:
   - source_terms: [ペンギン]
     target: 企鹅
     variants: [企鹅]
+    exclude_articles: [240]
   - source_terms: [めめた]
     target: 芽芽
     variants: [芽芽, Memeta]

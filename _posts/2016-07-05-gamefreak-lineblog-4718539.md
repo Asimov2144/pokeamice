@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016法国日本动漫展出发前
+title: 【日记】2016年出发前往Japan Expo
 date: '2016-07-05'
 permalink: /gamefreak-director/lineblog-4718539/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4718539
-gf_entry_title: 【日记】2016法国日本动漫展出发前
+gf_entry_title: 【日记】2016年出发前往Japan Expo
 gf_original_title: 緊張！
 gf_archive: 2016-07
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016法国日本动漫展出发前
+gf_translation_title: 【日记】2016年出发前往Japan Expo
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一独自前往羽田机场，首次参加法国日本动漫展，还要面对四千名观众演讲，紧张又期待。
-description: 增田顺一独自前往羽田机场，首次参加法国日本动漫展，还要面对四千名观众演讲，紧张又期待。
+translation_status: proofread
+summary: 增田顺一独自在羽田机场候机，准备首次参加在法国举办的Japan Expo 2016。想起过往入境经历与要在四千名观众前独自演讲一小时等事宜，他既紧张又充满干劲。
+description: 增田顺一独自在羽田机场候机，准备首次参加在法国举办的Japan Expo 2016。想起过往入境经历与要在四千名观众前独自演讲一小时等事宜，他既紧张又充满干劲。
 search: true
 source:
   title: 増田順一 公式ブログ · 緊張！
@@ -38,6 +38,8 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - Japan Expo 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -53,25 +55,25 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">之前</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">入境法国时被拦下</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">入境法国时曾被拦下</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">行李还被全部检查了一遍</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">而且这还是我第一次参加 Japan Expo</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">而且这还是我第一次参加Japan Expo</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">要一个人在4000人面前讲一小时吗——</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">不知道会不会剩下时间？反过来会不会讲不完？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">要独自一人在4000人面前讲1小时啊——</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">时间会不会有剩？反过来会不会讲不完？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">之类的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这次坐的是 JAL 的飞机</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和以往不太一样（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这次坐的是JAL的航班</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">和平时习惯的不太一样（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在法国碰头能顺利吗？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">在法国汇合能顺利吗？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">之类的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">想着各种事情，自己就越来越紧张</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">人类真有意思啊（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">东想西想地就自己紧张起来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">人真有意思啊（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -93,7 +95,7 @@ entities:
 <br>
 
 
-下回再见咯！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

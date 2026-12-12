@@ -52,8 +52,8 @@ entities:
   - 宝可梦 太阳·月亮
   - 宝可梦 红·绿
   organizations:
-  - GAME FREAK
-  - 株式会社ポケモン
+  - Game Freak
+  - 宝可梦公司
 workflow:
   fetch: live
   translation: manual

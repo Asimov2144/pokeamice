@@ -43,8 +43,8 @@ entities:
   works:
   - 宝可乐园 关东
   organizations:
-  - 株式会社ポケモン
-  - 合同会社ポケパーク・カントー
+  - 宝可梦公司
+  - PokéPark KANTO 合同会社
   - 读卖乐园
 relations:
   related_posts:

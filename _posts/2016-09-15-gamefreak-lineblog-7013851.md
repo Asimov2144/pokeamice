@@ -25,9 +25,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【创作】2010年巴黎与闪耀洞窟
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一回忆巴黎地下墓穴之旅，讲述这段恐惧又震撼的体验如何启发闪耀洞窟的创作。
-description: 增田顺一回忆巴黎地下墓穴之旅，讲述这段恐惧又震撼的体验如何启发闪耀洞窟的创作。
+translation_status: proofread
+summary: 增田顺一在《宝可梦 X·Y》制作谈第3回中，回忆2010年10月探访巴黎地下墓穴并记下压迫感与恐惧笔记的经历，讲述这段切身体验如何反转灵感、催生出《宝可梦 X·Y》中的“闪耀洞窟”。
+description: 增田顺一在《宝可梦 X·Y》制作谈第3回中，回忆2010年10月探访巴黎地下墓穴并记下压迫感与恐惧笔记的经历，讲述这段切身体验如何反转灵感、催生出《宝可梦 X·Y》中的“闪耀洞窟”。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモン X・Yの作り方 第3回
@@ -37,6 +37,8 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 X·Y
   organizations:
   - Game Freak
   - LINE BLOG
@@ -45,7 +47,7 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">第3回
 
-「体验」
+“体验”
 
 <br>
 
@@ -54,16 +56,14 @@ entities:
 
 
 <br>
-
-来到巴黎
-
-却有个地方
 
 即使去了巴黎
 
-也不太会去吧？
+大概也不太会
 
-这样的地方
+专门造访吧？
+
+这样一个地方
 
 就是这里！
 
@@ -79,7 +79,7 @@ entities:
 <br>
 
 
-真是一栋漆黑的建筑……
+一栋漆黑的建筑……
 
 <br>
 
@@ -115,7 +115,7 @@ entities:
 <br>
 
 
-地下据说有
+据说地下安放着
 
 多达600万人的
 
@@ -128,7 +128,7 @@ entities:
 <br>
 
 
-体验很重要！
+亲身体验很重要！
 
 <br>
 
@@ -137,23 +137,23 @@ entities:
 <br>
 
 
-所以
+于是
 
-我就去参观了！
+我就进去参观了！
 <br>
 
 
 <br>
 
 
-时间来到2010年10月22日
+时间是2010年10月22日
 
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7013851/003-f6fc60b9f7.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7013851/003-f6fc60b9f7.webp" alt="" loading="lazy" width="848" height="633"></a></figure>
 
 
-参观巴黎地下墓穴后的笔记
+参观巴黎地下墓穴后写下的笔记
 
 
 <br>
@@ -163,15 +163,13 @@ entities:
 <br>
 
 
-写下了参观时的压迫感和氛围
+记录了参观时的压迫感与氛围
 
-以及伴随着恐惧
+连同那份恐惧一起
 
-对洞窟的感受
+写下了关于洞窟的
 
-<br>
-
-
+感受与构想
 
 <br>
 
@@ -184,15 +182,19 @@ entities:
 <br>
 
 
-因为当时考虑要把
 
-《宝可梦 X·Y》做成
+<br>
 
-3D作品
+
+因为当时打算将
+
+《宝可梦 X·Y》
+
+以3D形式来制作
 
 所以这次体验
 
-给了我非常大的参考
+提供了非常大的参考
 
 <br>
 
@@ -209,11 +211,11 @@ entities:
 <br>
 
 
-参考了这座巴黎地下墓穴
+参考这座巴黎地下墓穴
 
-制作出的地方
+制作出来的场景
 
-大家知道是哪里吗？
+大家猜得出是哪里吗？
 
 <br>
 
@@ -299,15 +301,15 @@ entities:
 
 
 
-把印象反转过来
+我将印象彻底反转过来
 
-做成了既美丽又舒适
+做成既美丽又惬意
 
-但又显得狭窄
+但依然保留狭窄之感
 
-在营造压迫感的同时
+在营造出压迫感的同时
 
-打造出这座洞窟！
+打造出了这座洞窟！
 
 <br>
 
@@ -322,7 +324,7 @@ entities:
 
 各种各样的体验
 
-又会变化成
+终将蜕变成
 
 全新的事物
 
@@ -335,18 +337,9 @@ entities:
 
 这也是
 
-制作事物时
+创作事物时
 
-有趣的地方呢！
-
-<br>
-
-
-
-<br>
-
-
-下回再见！
+最有趣的地方呢！
 
 <br>
 
@@ -355,6 +348,7 @@ entities:
 <br>
 
 
+Ciao！
 
 <br>
 
@@ -367,15 +361,23 @@ entities:
 <br>
 
 
-（附加内容）
+
+<br>
+
+
+
+<br>
+
+
+（附赠花絮）
 
 怕鬼的增田
 
-因为觉得既恐怖
+因为觉得既害怕
 
 又有些不敬
 
-所以连内部的照片都没有拍！
+所以里面的照片一张也没拍！
 
 
 <br>
@@ -383,18 +385,18 @@ entities:
 
 因此
 
-可能不太容易传达出
+可能不太容易让大家
 
-当时的印象
-
-<br>
-
-
+体会到当时的感觉
 
 <br>
 
 
-想了解详情的话
+
+<br>
+
+
+想详细了解的朋友
 
 请查看下面的网站！
 
@@ -404,9 +406,9 @@ entities:
 
 不过
 
-如果不擅长面对骨头和墓地
+害怕骸骨或墓地的朋友
 
-我觉得还是不要看比较好……
+还是不要点开看比较好……
 
 <br>
 
@@ -430,7 +432,7 @@ entities:
 巴黎地下墓穴
 
 
-        官方网站
+官方网站
 ↓
 <a class="gf-lineblog-source-link" href="http://www.catacombes.paris.fr" target="_blank" rel="noopener">http://www.catacombes.paris.fr</a>
 <br>
@@ -448,7 +450,7 @@ entities:
 <br>
 
 
-详情介绍网站
+详细介绍网站
 ↓
 
 <a class="gf-lineblog-source-link" href="http://dailynewsagency.com/2014/10/20/the-parisian-catacombs-the-worlds-5b5/" target="_blank" rel="noopener">http://dailynewsagency.com/2014/10/20/the-parisian-catacombs-the-worlds-5b5/</a>

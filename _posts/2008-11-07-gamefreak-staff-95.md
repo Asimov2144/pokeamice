@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2008年秘密基地新内容预告
+title: 【工作日志】GAME FREAK 秘密基地新内容预告
 date: '2008-11-07'
 permalink: /gamefreak-staff/entry-95/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】2008年秘密基地新内容预告
+gf_entry_title: 【工作日志】GAME FREAK 秘密基地新内容预告
 gf_original_title: coming soon！
-gf_translation_title: 【工作日志】2008年秘密基地新内容预告
+gf_translation_title: 【工作日志】GAME FREAK 秘密基地新内容预告
 translation_available: true
-summary: GAME FREAK员工介绍秘密基地即将公开的新内容，并分享公司内部宝可梦白金双打大会的报名与夺冠期待。
-translation_status: openai-machine-translated
+summary: 网站开发负责人蟹子预告 GAME FREAK 秘密基地即将公开的新内容“文字脸”，并分享公司内部《宝可梦 白金》双打对战大会的报名纠结与夺冠期待。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · coming soon！
@@ -57,39 +57,39 @@ entities:
 <div data-gf-language-panel="zh-CN">
 大家好，我是负责网站开发的カニ子（蟹子）。<br>
 
-GAME FREAK 在上月底前后爆发了一场感冒潮，真是有那么一瞬间陷入危机。<br>
+GAME FREAK 上月底前后爆发了一波大感冒，一时间真是岌岌可危。<br>
 
-现在大家都恢复健康了，真是太好了。健康最重要啊。
+好在现在大家都恢复健康了。健康果然最重要啊。
 
-自从点阵分享公开以来，一直安静了一阵子的<br>
+自从“点阵分享”公开以来，一直安安静静沉寂了一阵子的<br>
 
 [GAME FREAK 秘密基地](https://web.archive.org/web/20081015093724/http://secretbase.gamefreak.co.jp/)，<br>
 
-计划在星期一公开新内容。<br>
+预计将在星期一推出全新内容。<br>
 
 名字就叫“文字脸”！
 
-文字脸究竟是什么呢？<br>
+“文字脸”究竟是什么呢？<br>
 
-敬请期待星期一的公开内容！
+敬请期待星期一的正式公开！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/95/kani081107-c24088ee.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/95/kani081107-c24088ee.jpg" alt="11/10をお楽しみに！" loading="lazy"></a></figure>
 
-下周开始，公司内部将举办宝可梦 白金的<br>
+下周起，公司内部将举办《宝可梦 白金》的<br>
 
 双打对战大会，<br>
 
-而今天是报名参赛宝可梦的截止日。<br>
+而今天正是参赛宝可梦的报名截止日。<br>
 
-真苦恼该让哪孩子出场。<br>
+真纠结该派哪只宝可梦上场啊。<br>
 
-是凭感情来选，还是凭实力来选呢……
+究竟该凭喜爱来选，还是凭实力来选呢……
 
-我想之后员工之声里大概会刊登大会实录。<br>
+我想过阵子员工博客上大概会刊登大会战报。<br>
 
-到那时候，要是能说出“没想到来了一场惊天逆转，カニ子夺冠！”<br>
+到时候，要是能写上一句“爆冷大逆转，カニ子夺冠！”<br>
 
-之类的话就好了呢——。
+之类的话就好了呢。
 
 <br>
 </div>

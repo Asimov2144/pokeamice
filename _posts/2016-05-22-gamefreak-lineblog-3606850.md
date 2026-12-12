@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016宝可梦全球大奖
+title: 【活动】2016年《宝可梦消消乐》获Google Play大奖
 date: '2016-05-22'
 permalink: /gamefreak-director/lineblog-3606850/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3606850
-gf_entry_title: 【活动】2016宝可梦全球大奖
+gf_entry_title: 【活动】2016年《宝可梦消消乐》获Google Play大奖
 gf_original_title: 大賞！（Congratulations !）
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016宝可梦全球大奖
+gf_translation_title: 【活动】2016年《宝可梦消消乐》获Google Play大奖
 translation_available: true
-translation_status: openai-machine-translated
-summary: 皮卡丘现身 Google I/O，为《宝可梦消消乐》全球化表现助阵，并庆祝它夺得全球组别大奖。
-description: 皮卡丘现身 Google I/O，为《宝可梦消消乐》全球化表现助阵，并庆祝它夺得全球组别大奖。
+translation_status: proofread
+summary: 增田顺一祝贺由Genius Sonority开发运营的《宝可梦消消乐》手机版在Google I/O 2016上荣获2016 Google Play大奖“全球拓展组”大奖，并笑称现身现场的皮卡丘原来是去加油助威的。
+description: 增田顺一祝贺由Genius Sonority开发运营的《宝可梦消消乐》手机版在Google I/O 2016上荣获2016 Google Play大奖“全球拓展组”大奖，并笑称现身现场的皮卡丘原来是去加油助威的。
 search: true
 source:
   title: 増田順一 公式ブログ · 大賞！（Congratulations !）
@@ -35,13 +35,19 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦消消乐
   organizations:
   - Game Freak
   - LINE BLOG
+  - Google
+  - Genius Sonority
+  events:
+  - Google I/O 2016
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">皮卡丘？
-Pikachu？
+Pikachu?
 
 <br>
 
@@ -51,7 +57,7 @@ Pikachu？
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3606850/001-540efc6fff.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3606850/001-540efc6fff.webp" alt="" loading="lazy" width="574" height="764"></a></figure>
 
 
-※这张照片来自2015年横滨皮卡丘大量发生中
+※这张照片拍自“横滨皮卡丘大量发生中2015”
 
 
 <br>
@@ -60,7 +66,7 @@ Pikachu？
 <br>
 
 
-宝可梦官网的 Twitter……
+Pokémon.com的Twitter……
 
 
 <br>
@@ -75,8 +81,8 @@ Pikachu？
 <br>
 
 
-为什么皮卡丘会
-出现在 Google I/O 上？
+皮卡丘怎么会
+出现在Google I/O上？
 
 
 <br>
@@ -85,11 +91,10 @@ Pikachu？
 <br>
 
 
-我还在想，
-难道皮卡丘要获奖吗？（笑）
-之类的……
+难道皮卡丘要拿奖了吗？（笑）
+我本来还这么想着……
 
-        皮卡丘获奖？
+        Pikachu award?
 
 <br>
 
@@ -105,8 +110,8 @@ Pikachu？
 
         没想到！
     
-“宝可梦消消乐”手机版荣获 Google I/O 2016
-全球组别大奖！
+《宝可梦消消乐》手机版在Google I/O 2016上
+荣获全球组别大奖！
 
 <br>
 
@@ -116,7 +121,7 @@ Pikachu？
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3606850/003-218236614e.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3606850/003-218236614e.webp" alt="" loading="lazy" width="746" height="425"></a></figure>
 
 
-“Pokémon Shuffle Mobile”是北美地区的名称！
+“Pokémon Shuffle Mobile”是它在北美地区的名称！
 
 
 <br>
@@ -125,9 +130,9 @@ Pikachu？
 <br>
 
 
-        2016 Google Play 大奖得主
-全球拓展组
-“<a class="gf-lineblog-source-link" href="http://www.pokemon.com/us/pokemon-video-games/pokemon-shuffle-mobile/" target="_blank" rel="noopener">Pokémon Shuffle Mobile</a>”！！
+        2016 Google Play 大奖获奖名单
+全球拓展组（Go Global）
+《<a class="gf-lineblog-source-link" href="http://www.pokemon.com/us/pokemon-video-games/pokemon-shuffle-mobile/" target="_blank" rel="noopener">Pokémon Shuffle Mobile</a>》！！
 
 <br>
 
@@ -141,9 +146,9 @@ Pikachu？
 <br>
 
 
-因为它同时
-面向多个语言地区推出，
-所以获得了提名
+因为支持多语言
+同步发行，
+所以获得了提名呢
 
 <br>
 
@@ -155,8 +160,8 @@ Pikachu？
 
 原来如此！
 皮卡丘
-是去给它加油的啊！！
-皮卡丘为宝可梦消消乐加油了！
+是去给它加油助威的啊！！
+Pikachu cheered for Pokémon Shuffle Mobile!
 
 <br>
 
@@ -175,10 +180,10 @@ Pikachu？
 <br>
 
 
-“宝可梦消消乐”的开发与运营由
-Genius Sonority株式会社负责
+《宝可梦消消乐》的开发与运营由
+Genius Sonority株式会社负责。
 感谢你们带来
-这么有趣的软件！
+这么有趣的游戏！
 
 <br>
 
@@ -186,10 +191,10 @@ Genius Sonority株式会社负责
 <br>
 
 
-还有，
+并且
+恭喜你们荣获
 全球组别
-大奖
-恭喜你们！
+大奖！
 
 <br>
 
@@ -200,21 +205,10 @@ Genius Sonority株式会社负责
 <br>
 
 
-以各种形式
-获得认可的宝可梦，
+看到宝可梦
+在各种领域获得认可，
 
-真的让人非常开心！
-
-
-<br>
-
-
-<br>
-
-
-下回再见啦！
-
-<br>
+真的非常开心！
 
 
 <br>
@@ -223,19 +217,30 @@ Genius Sonority株式会社负责
 <br>
 
 
-<br>
-
-
-（这么值得庆祝，来宣传一下！）
+Ciao！
 
 <br>
 
 
-“宝可梦消消乐”
+<br>
 
 
-有
-3DS版　iPhone版　Android版
+<br>
+
+
+<br>
+
+
+（既然这么值得庆祝，顺便宣传一下！）
+
+<br>
+
+
+《宝可梦消消乐》
+
+
+现有
+3DS版、iPhone版、Android版！
 
 
 <br>
@@ -244,7 +249,7 @@ Genius Sonority株式会社负责
 详情请查看官方网站！
 点击这里！
 ↓
-<a class="gf-lineblog-source-link" href="http://www.pokemon.co.jp/ex/poketoru/" target="_blank" rel="noopener">“宝可梦消消乐”官方网站</a></div>
+<a class="gf-lineblog-source-link" href="http://www.pokemon.co.jp/ex/poketoru/" target="_blank" rel="noopener">《宝可梦消消乐》官方网站</a></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

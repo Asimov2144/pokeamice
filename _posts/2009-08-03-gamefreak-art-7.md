@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【设定资料】2009年阿尔宙斯角色设计
+title: 【设定资料】《阿尔宙斯 超克的时空》角色设计稿
 date: '2009-08-03'
 permalink: /gamefreak-art/entry-7/
 categories:
@@ -21,12 +21,12 @@ gf_blog_categories:
 archive_type: gamefreak_legacy_blog
 gf_legacy_blog: art
 gf_legacy_post_id: 7
-gf_entry_title: 【设定资料】2009年阿尔宙斯角色设计
+gf_entry_title: 【设定资料】《阿尔宙斯 超克的时空》角色设计稿
 gf_original_title: 「アルセウス 超克の時空へ」デザイン画
-gf_translation_title: 【设定资料】2009年阿尔宙斯角色设计
+gf_translation_title: 【设定资料】《阿尔宙斯 超克的时空》角色设计稿
 translation_available: true
-summary: 杉森建分享《阿尔宙斯：超克的时空》动画原创角色的设定取舍与绘制思路。
-translation_status: openai-machine-translated
+summary: 杉森建公开《阿尔宙斯 超克的时空》的动画原创角色设计稿，分享达莫斯、希娜、奇辛等人的设定取舍与绘制思路。
+translation_status: proofread
 search: true
 source:
   title: 杉森建のお絵かき日和 · 「アルセウス 超克の時空へ」デザイン画
@@ -37,72 +37,73 @@ entities:
   people:
     - "杉森建"
   works:
-    - "剧场版宝可梦 钻石＆珍珠 阿尔宙斯：超克的时空"
+    - "剧场版宝可梦 钻石·珍珠"
+    - "阿尔宙斯 超克的时空"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-剧场版宝可梦 钻石＆珍珠<br>
+剧场版宝可梦 钻石·珍珠<br>
 
-《阿尔宙斯：超克的时空》<br>
+《阿尔宙斯 超克的时空》<br>
 
-动画原创角色设计图。
+这是动画原创角色的设计稿。
 
-今年也公开由 GAME FREAK 绘制完成的<br>
+今年同样公开由 GAME FREAK 绘制的<br>
 
-动画原创角色设计图。<br>
+动画原创角色设计稿。<br>
 
-※由于是原案设计，和实际使用的角色在<br>
+※由于是原案设计，与实际使用的角色在<br>
 
-细节、颜色等方面有所不同
+细节和配色等方面会有所不同
 
 评论：杉森建
 
 ■达莫斯<br>
 
-采用了通过鬓角和粗眉毛来表现古人感觉的直截了当手法。<br>
+用了最直白的方法，靠鬓角和浓眉来表现古代人的感觉。<br>
 
-新月图案的吊坠没有什么特别含义，不过为了保留“天文学家”这一初期设定的痕迹，我把他设计出了仿佛对天体感兴趣的氛围。还有，也希望它看起来像精灵球。
+新月图案的吊坠其实没有什么特别含义，只是保留了“天文学家”这一早期设定的痕迹，借此营造出他对天体颇有兴趣的氛围。另外，也顺带让它看起来像一颗精灵球。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/7/damos-9ece7a72.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/7/s01-8cb3785a.jpg" alt="ダモス" loading="lazy"></a></figure>
 
 ■希娜<br>
 
-我想，“遗迹守护者”大概就是类似巫女的存在吧。不过因为是穿越时空的故事，我认为需要和古代人物形成反差，所以没有设计成太过巫女风、太过古朴的感觉，而是做成了具有气品、像制服一样的服装。<br>
+我原本觉得，“遗迹守护者”大概类似于巫女吧。不过既然是穿越时空的故事，还是需要和古代人物拉开反差，所以没有做得太像传统巫女那样古旧，而是设计成了端庄典雅、近似制服的服装。<br>
 
-她作为达莫斯后代的联系，当然是眉毛。还有眼睛的颜色。
+她作为达莫斯后代的血脉关联，当然体现在眉毛上，另外还有瞳色。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/7/si_na-4b11883a.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/7/s02-3d92d31c.jpg" alt="シーナ" loading="lazy"></a></figure>
 
-■吉辛<br>
+■奇辛<br>
 
-因为想把他设计成和达莫斯完全相反的角色，所以达莫斯是结实型，他就是瘦削型。给人一种月亮对应太阳的感觉。<br>
+因为想把他做成与达莫斯截然相反的角色，所以相对于健壮体型，他采用了瘦削体型，就像太阳之于月亮那样。<br>
 
-身体上的布料缠绕方式画起来非常麻烦，不过为了重视整体氛围，还是加了进去。
+身上布料的缠绕方式画起来实在麻烦，但为了突出氛围，还是保留了下来。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/7/gisin-36ed77e7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/7/s03-6b4147f6.jpg" alt="ギシン" loading="lazy"></a></figure>
 
-■凯文<br>
+■克宾<br>
 
-这也是现代篇的角色，所以不走肉体派路线，而是设计成身材纤细的类型。<br>
+他同样是现代篇的角色，所以不走壮实路线，而是设计成身材纤细的类型。<br>
 
-另外，我觉得和遗迹有关的人应该是文科型，再加上明明是文科型，却一直努力地担任希娜的护卫，于是脑海中浮现出了富家少爷般的形象。
+另外，我想着和遗迹打交道的人大概偏向文科气质，明明不是武斗派却依然拼命保护希娜，由此脑海里就浮现出了少爷般的形象。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/7/kebin-dc211507.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/7/s04-47f49c03.jpg" alt="ケビン" loading="lazy"></a></figure>
 
 ■塔普<br>
 
-达莫斯和吉辛都变得很严肃，我想着要是没有一个让气氛放松的角色，感觉会喘不过气来啊——于是把他设计成了一位漫画感稍微浓一些的老爷爷。
+达莫斯和奇辛的氛围都偏严肃，我觉得要是没有一个缓和气氛的角色，未免太让人喘不过气了，于是把他设计成了一位漫画感稍浓的老爷爷。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/7/tap-575c5c06.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/7/s05-b671b9f0.jpg" alt="タップ" loading="lazy"></a></figure>
 
-■宽太＆佳子<br>
+■宽太与佳子<br>
 
-主题是“暑假里在乡下遇见的当地孩子”。<br>
+主题是“暑假在乡下遇见的当地孩子”。<br>
 
-我试着以他们所携带的宝可梦为灵感来设计发型。佳子原本不在计划中，只是画了一张“如果是宽太的妹妹，大概会是这样”的写生，所以没有鞋子的细节之类，画得非常粗略。
+我试着按他们各自同行宝可梦的印象来设计发型。佳子原本并不在绘制计划里，只是随手画了一张“要是宽太的妹妹，大概就是这样吧”的草图，所以连鞋子的细节都没画，成了一张相当粗略的稿子。
 
 <figure class="gf-legacy-image gf-legacy-art-zoom"><a href="/assets/images/gamefreak-legacy/art/7/kanta-a18ee4ca.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/art/7/s06-732ac40b.jpg" alt="カンタ＆カコ" loading="lazy"></a></figure>
 

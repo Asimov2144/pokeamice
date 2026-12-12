@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016伦敦宝可梦媒体之旅
+title: 【活动】2016年伦敦宝可梦媒体之旅
 date: '2016-09-28'
 permalink: /gamefreak-director/lineblog-7558415/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 7558415
-gf_entry_title: 【活动】2016伦敦宝可梦媒体之旅
+gf_entry_title: 【活动】2016年伦敦宝可梦媒体之旅
 gf_original_title: メディアツアー @ London
 gf_archive: 2016-09
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【活动】2016伦敦宝可梦媒体之旅
+gf_translation_title: 【活动】2016年伦敦宝可梦媒体之旅
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在伦敦接受《宝可梦太阳·月亮》媒体采访，记录夜晚街景、美食与紧张兴奋的媒体巡回。
-description: 增田顺一在伦敦接受《宝可梦太阳·月亮》媒体采访，记录夜晚街景、美食与紧张兴奋的媒体巡回。
+translation_status: proofread
+summary: 增田顺一与大森滋前往伦敦展开《宝可梦 太阳·月亮》媒体巡回采访，记录摄政街夜景、品尝龙虾以及即将接受24家媒体采访并前往旧金山的行程。
+description: 增田顺一与大森滋前往伦敦展开《宝可梦 太阳·月亮》媒体巡回采访，记录摄政街夜景、品尝龙虾以及即将接受24家媒体采访并前往旧金山的行程。
 search: true
 source:
   title: 増田順一 公式ブログ · メディアツアー @ London
@@ -35,6 +35,7 @@ source:
 entities:
   people:
   - 增田顺一
+  - 大森滋
   works:
   - 宝可梦 太阳·月亮
   organizations:
@@ -42,10 +43,10 @@ entities:
   - LINE BLOG
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了接受《宝可梦 太阳・月亮》的采访</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为了接受《宝可梦 太阳·月亮》的媒体采访</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我来到伦敦啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从夜晚的摄政街发来！
+<div class="gf-lineblog-line gf-lineblog-line--center">来自夜晚的摄政街！
 
 <br>
 
@@ -57,9 +58,9 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7558415/002-15e4ac8711.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7558415/002-15e4ac8711.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-走在皮卡迪利圆环车站附近时，
+走在皮卡迪利广场站附近时，
 
-红色的双层巴士一辆接一辆地飞驰而过！真有伦敦的感觉！
+红色的双层巴士接连不断地驶过！真有伦敦的味道！
 
 
 <br>
@@ -77,7 +78,7 @@ entities:
 <br>
 
 
-靠这个来提升力量（笑）
+靠这个来补充能量（笑）
 
 <br>
 
@@ -93,7 +94,7 @@ entities:
 
 
 
-龙虾！不知为什么有三只手（笑）
+龙虾！不知为什么长了三只手（笑）
 
 
 <br>
@@ -103,22 +104,11 @@ entities:
 <br>
 
 
-从今天开始
+然后从今天开始
 
-大森君和我增田
+大森君和增田
 
-一直在接受媒体采访！
-
-<br>
-
-
-
-<br>
-
-
-关于《太阳・月亮》
-
-我们聊了各种各样的话题哦！
+接连不断地接受着媒体采访！
 
 <br>
 
@@ -127,13 +117,24 @@ entities:
 <br>
 
 
+关于《太阳·月亮》
+
+我们聊了好多话题哦！
+
+<br>
+
+
+
+<br>
 
 
 
 
 
 
-至于拍摄的内容嘛，敬请期待（笑）
+
+
+至于拍了些什么，等公开后再揭晓吧，敬请期待（笑）
 
 
 <br>
@@ -143,18 +144,18 @@ entities:
 <br>
 
 
-在伦敦接受24家媒体采访之后
+在伦敦接受完24家媒体的采访后
 
-计划前往旧金山！
-
-<br>
-
-
+计划转战旧金山！
 
 <br>
 
 
-正是
+
+<br>
+
+
+名副其实的
 
 媒体巡回之旅！
 
@@ -165,7 +166,7 @@ entities:
 <br>
 
 
-不知道会冒出什么样的问题
+不知会冒出什么样的问题
 
 真让人期待！
 
@@ -176,7 +177,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br></div>
 

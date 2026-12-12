@@ -38,7 +38,7 @@ entities:
   works:
   - 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
   organizations:
-  - 株式会社ゲームフリーク
+  - Game Freak
 parallel_items:
 - type: image
   src: /assets/img/interviews/gamefreak-recruit-kn/mv.webp

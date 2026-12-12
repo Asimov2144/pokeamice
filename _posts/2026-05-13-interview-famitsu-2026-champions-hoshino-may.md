@@ -39,7 +39,7 @@ entities:
   - 森本茂树
   works:
   - Pokémon Champions
-  - 宝可梦传说 Z-A
+  - Pokémon LEGENDS Z-A
   - 宝可梦大集结
   - 宝可拳 POKKÉN TOURNAMENT
 workflow:

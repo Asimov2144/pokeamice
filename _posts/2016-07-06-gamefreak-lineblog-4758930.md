@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年宝可梦与法国
+title: 【日记】2016年卡洛斯地区与法国
 date: '2016-07-06'
 permalink: /gamefreak-director/lineblog-4758930/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4758930
-gf_entry_title: 【日记】2016年宝可梦与法国
+gf_entry_title: 【日记】2016年卡洛斯地区与法国
 gf_original_title: カロス地方
 gf_archive: 2016-07
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016年宝可梦与法国
+gf_translation_title: 【日记】2016年卡洛斯地区与法国
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一谈法国为何成为卡洛斯地区的灵感来源，以及巴黎街景、建筑与光影带来的持续魅力。
-description: 增田顺一谈法国为何成为卡洛斯地区的灵感来源，以及巴黎街景、建筑与光影带来的持续魅力。
+translation_status: proofread
+summary: 增田顺一介绍《宝可梦 X·Y》卡洛斯地区名称源自古希腊语的“美”并采用全球统一写法，也分享了巴黎埃菲尔铁塔、教堂与夏夜光影等令自己持续着迷的法国魅力。
+description: 增田顺一介绍《宝可梦 X·Y》卡洛斯地区名称源自古希腊语的“美”并采用全球统一写法，也分享了巴黎埃菲尔铁塔、教堂与夏夜光影等令自己持续着迷的法国魅力。
 search: true
 source:
   title: 増田順一 公式ブログ · カロス地方
@@ -35,22 +35,24 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 X·Y
   organizations:
   - Game Freak
   - LINE BLOG
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">《宝可梦 X・Y》的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">灵感来源地</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">成为《宝可梦 X·Y》</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">创作原型的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">法国！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">卡洛斯地区的卡洛斯</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">源自古希腊语的“美”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">卡洛斯地区的“卡洛斯”</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">源自古希腊语中的“美”</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">因为当时目标是全球同步发售</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以卡洛斯也写作 Kalos</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为当时以全球同步发售为目标</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所以卡洛斯也写作Kalos</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">是全世界通用的名称！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -58,14 +60,14 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">为什么喜欢法国？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">最近有人这样问我</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">但实在很难解释（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">却挺难解释清楚的（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">并不是只有一个理由</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因为并不只有一个理由呀</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">天空的高远感</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">空气的感觉</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">空气的氛围</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">美丽的街景</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">树木与花朵</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">色彩</div>
@@ -81,7 +83,7 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4758930/002-195a55a98b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4758930/002-195a55a98b.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-巴黎街景！树木与建筑的和谐！
+巴黎的街景！树木与建筑的和谐！
 
 <br>
 
@@ -99,9 +101,9 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4758930/004-c3d34373e8.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4758930/004-c3d34373e8.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-电影《达·芬奇密码》中也出现的圣叙尔皮斯教堂
+电影《达·芬奇密码》中也登场过的圣叙尔皮斯教堂
 
-即使晚上9点半左右，这里也这么明亮！
+即使晚上9点半左右，天色也这么亮！
 
 <br>
 
@@ -110,7 +112,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4758930/005-da83e42775.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4758930/005-da83e42775.webp" alt="" loading="lazy" width="584" height="763"></a></figure>
 
-早上6点就已经天亮了！
+而且早上6点就已经天亮了！
 
 <br>
 
@@ -118,13 +120,13 @@ entities:
 <br>
 
 
-巴黎当然
+巴黎自不必说
 <br>
 
 
-直到现在，我也去过法国各地
+迄今为止，我也走访过
 
-去过很多地方……
+法国许许多多的地方……
 
 <br>
 
@@ -139,8 +141,8 @@ entities:
 
 
 法国
-一直持续令增田着迷
-是一个充满魅力的特别地方！
+是始终令增田我着迷、
+充满魅力的特别之地！
 
 <br>
 
@@ -149,7 +151,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

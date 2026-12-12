@@ -39,7 +39,7 @@ entities:
   - 宝可梦 太阳·月亮
   - 宝可梦 钻石·珍珠
   organizations:
-  - GAME FREAK
+  - Game Freak
   - 任天堂
   - MeriStation
 original_title: 'Entrevista Masuda y Ohmori, padres de Pokémon: "Nintendo Switch es el futuro"'

@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 159
-gf_entry_title: 【开发公告】2010年宝可梦全新作品
+gf_entry_title: 【开发公告】2010年《宝可梦》系列完全新作
 gf_archive: 2010-01
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦系列全新作品预计于2010年发售，GAME FREAK正全力开发，目标是超越《钻石·珍珠》的成绩。
-gf_translation_title: 【开发公告】2010年宝可梦全新作品
-gf_translation_summary: 宝可梦系列全新作品预计于2010年发售，GAME FREAK正全力开发，目标是超越《钻石·珍珠》的成绩。
+summary: 增田顺一宣布《宝可梦》系列完全新作正以2010年内发售为目标全力开发中，表示 GAME FREAK 开发部立志打造超越《宝可梦 钻石·珍珠》的革新之作，并预告2月7日将在《宝可梦☆星期天》中通过视频出镜。
+gf_translation_title: 【开发公告】2010年《宝可梦》系列完全新作
+gf_translation_summary: 增田顺一宣布《宝可梦》系列完全新作正以2010年内发售为目标全力开发中，表示 GAME FREAK 开发部立志打造超越《宝可梦 钻石·珍珠》的革新之作，并预告2月7日将在《宝可梦☆星期天》中通过视频出镜。
 search: true
 source:
   title: 増田部長のめざめるパワー 第159回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2010/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-159
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -38,6 +38,7 @@ entities:
     - "增田顺一"
   works:
     - "宝可梦 钻石·珍珠"
+    - "宝可梦☆星期天"
   organizations:
     - "Game Freak"
 
@@ -47,45 +48,49 @@ entities:
 
 ## 中文译文
 
+《宝可梦》系列完全新作！
+
+正以2010年内发售为目标全力开发中！！
+
 [http://www.pokemon.co.jp/index.html](http://www.pokemon.co.jp/index.html)
 
 [http://www.pokemon.co.jp/info/game/g100129_02.html](https://web.archive.org/web/20100131071650/http://www.pokemon.co.jp/info/game/g100129_02.html)
 
-终于就在今天，顺利对外公布了！！
+终于在今天顺利对外公布了！！
 
-啪啪啪！！！
+鼓掌鼓掌！！！
 
-不过，这可不是事不关己的事……（汗）
+话虽这么说，这可不是事不关己的事啊……（汗）
 
-当然，全部开发工作都是我们这边负责的。
+开发工作当然全都是由我们这边负责的。
 
-目前，GAME FREAK开发部
+目前，GAME FREAK 开发部
 
-正为了超越以往的宝可梦，
+正为了超越以往的《宝可梦》系列，
 
-以打造革新性软件为目标，竭尽全力开发中！
+以打造充满革新性的作品为目标，竭尽全力开发中！
 
-顺便一提，正如公告中所说的……
+顺带一提，正如公告中所提到的……
 
-《宝可梦 钻石·珍珠》这款软件，
+《宝可梦 钻石·珍珠》是一款
 
-在全世界的销量确实超过1715万套（日本国内超过580万套）。
+在全球创下超过1715万份（日本国内超过580万份）销量的作品。
 
-（东京人口约为1300万人）
+（东京的人口大约是1300万人）
 
-我们正抱着超越DP的干劲努力着！
+我们正怀着超越《宝可梦 钻石·珍珠》的干劲拼尽全力！
 
-请大家多多支持！
+请大家多多支持我们！
 
 敬请期待！
 
-另外，增田还会在2月7日（星期日）的《宝可梦星期天》中
+另外，在2月7日（周日）播出的《宝可梦☆星期天》中，我也将
 
-紧急视频出演？
+紧急通过视频出镜？
 
-所以请大家一定要收看哦。应该能得到一些消息！！
+大家一定要收看哦！应该能收获些新情报！！
 
-下回再见噜！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

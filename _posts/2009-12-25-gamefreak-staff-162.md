@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2009年贺年点阵图大赛
+title: 【工作日志】2010年贺年点阵大赛通知
 date: '2009-12-25'
 permalink: /gamefreak-staff/entry-162/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】2009年贺年点阵图大赛
+gf_entry_title: 【工作日志】2010年贺年点阵大赛通知
 gf_original_title: 年賀ドットコンテスト2010のお知らせ
-gf_translation_title: 【工作日志】2009年贺年点阵图大赛
+gf_translation_title: 【工作日志】2010年贺年点阵大赛通知
 translation_available: true
-summary: 蟹子宣布最后一届贺年点阵图大赛，并回顾年末更新，向读者送上新年问候。
-translation_status: openai-machine-translated
+summary: 蟹子预告最后一届贺年点阵大赛（2010）并附上投稿须知，代表 GAME FREAK 向读者致以年末问候，同时宣布自己将从网站负责人岗位毕业，由新任负责人接棒。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 年賀ドットコンテスト2010のお知らせ
@@ -44,49 +44,51 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=162
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   organizations:
     - "Game Freak"
   events:
-    - "贺年点阵图大赛"
+    - "贺年点阵大赛"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-Web开发的カニ子（蟹子）为大家带来今天的年末特别篇，<br>
+今天由负责 Web 开发的カニ子（蟹子）为大家带来年末特别篇，<br>
 
-这次将连发两篇博客。<br>
+本次将连发两篇博客。<br>
 
-一篇是这则通知，另一篇是忘年会报告。
+一篇是这则通知，另一篇是忘年会报道。
 
-那么先来说通知——今年也要举办贺年点阵图大赛！<br>
+言归正传，先来说通知——今年也要举办贺年点阵大赛！<br>
 
-这个大赛从2008年开始举办，这是第3届，<br>
+这项大赛自2008年起举办，今年已是第3届，<br>
 
-但这次将是最后一届。
+不过这次将是最后一届。
 
-我们还为获奖者准备了一份小小的礼物，<br>
+我们还为获奖者准备了一份薄礼，<br>
 
-请大家踊跃投稿。<br>
+欢迎大家踊跃投稿。<br>
 
-期待大家寄来充满乐趣的 GAME FREAK 贺年卡。<br>
+期待大家寄给 GAME FREAK 妙趣横生的贺年卡。<br>
 
-[→报名须知请看这里](http://www.gamefreak.co.jp/information/news_100101.php)
+[→投稿须知请看这里](http://www.gamefreak.co.jp/information/news_100101.php)
 
-2009年也所剩无几了，<br>
+2009年也已所剩无几，<br>
 
-今天的文章将是工作人员博客今年的最后一次更新。<br>
+今天这篇文章将是员工博客今年的最后一次更新。<br>
 
-衷心感谢大家在这一年里对 GAME FREAK 的支持与厚爱。<br>
+衷心感谢大家这一年来对 GAME FREAK 的支持与厚爱。<br>
 
-2010年也请大家多多关照。
+2010年也请多多关照。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/162/kani091225_04-f256e6c4.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/162/kani091225_04-f256e6c4.jpg" alt="カニ子です！" loading="lazy"></a></figure>
 
-カニ子今年将从 Web 负责人岗位毕业。<br>
+カニ子今年就要从 Web 负责人的岗位上毕业了。<br>
 
-从下次开始，新任 Web 开发负责人就要和大家见面了，<br>
+从下一篇开始，新任 Web 开发负责人就要和大家见面了，<br>
 
-今后的工作人员博客也请继续期待哦！
+今后的员工博客也敬请期待哦！
 
 <br>
 </div>

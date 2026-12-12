@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 31
-gf_entry_title: 【开发日记】《昆蒂》的首张迷你CD
+gf_entry_title: 【开发日记】《昆蒂》的首张迷你 CD
 gf_archive: 2005-01
 gf_categories:
 - 日記
-summary: 增田谈起 GAME FREAK 首作《昆蒂》随杂志附赠的首张迷你 CD，也回顾了它如何影响自己的音乐理念与人生。
-gf_translation_title: 【开发日记】《昆蒂》的首张迷你CD
-gf_translation_summary: 增田谈起 GAME FREAK 首作《昆蒂》随杂志附赠的首张迷你 CD，也回顾了它如何影响自己的音乐理念与人生。
+summary: 增田顺一谈起 GAME FREAK 首作《昆蒂》随杂志附赠的首张迷你 CD，并回顾这款作品如何影响自己的人生与游戏音乐理念。
+gf_translation_title: 【开发日记】《昆蒂》的首张迷你 CD
+gf_translation_summary: 增田顺一谈起 GAME FREAK 首作《昆蒂》随杂志附赠的首张迷你 CD，并回顾这款作品如何影响自己的人生与游戏音乐理念。
 search: true
 source:
   title: 増田部長のめざめるパワー 第31回
@@ -28,22 +28,21 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2005/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-031
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
   people:
-    - "田尻智"
-    - "杉森建"
-    - "增田顺一"
+  - 田尻智
+  - 杉森建
+  - 增田顺一
   works:
-    - "昆蒂"
-    - "吃豆人"
-    - "铁板阵"
+  - Quinty
+  - 吃豆人
+  - 铁板阵
   organizations:
-    - "Game Freak"
-
+  - Game Freak
 ---
 
 <aside class="gf-director-translation-note"><strong>中文译稿已完成校对</strong><span>译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。</span></aside>
@@ -52,48 +51,48 @@ entities:
 
 大家好！
 
-看到《U-GE》（USED GAMES）这本杂志的话……
+要是看到《Yu-Ge》（USED GAMES）这本杂志……
 
-请什么都别说，直接买下来！！！
+二话不说，直接买下来就对了！！！
 
-因为它附送了 GAME FREAK 第一部作品《昆蒂》的
+因为这期杂志附赠了 GAME FREAK 首部作品《昆蒂》的
 
 迷你 CD！这可是《昆蒂》的首张 CD 哦！
 
-哎呀——真让人高兴啊，这种事情。
+哎呀，这种事真让人高兴啊。
 
-《昆蒂》是我第一次创作游戏音乐，
-也是促使我确立对“游戏音乐”这一概念的思考方式的作品。
+《昆蒂》是我第一次创作游戏音乐的作品，
+也是促使我确立“游戏音乐”这一理念的契机。
 
-而且，说到底，通过开发这款游戏，
-我遇见了田尻和杉森，这才是最重要、最重大的事情。
+而且，最重要的是，正是通过这款游戏的开发，
+我结识了田尻和杉森，这对我来说才是最宝贵、影响最深远的事。
 
-无论对我的人生而言，还是对我的想法和价值观而言，都是如此。
+无论是对我的人生，还是对我的思维方式与价值观而言，都是如此。
 
-他们是非常了不起、非常优秀的人。
+他们真是非常了不起、非常棒的人。
 
-田尻跟我说起“仿效米米”这个角色的构想时，
+当年田尻跟我聊起“模仿米米”这个角色的构想时，
 
-（会模仿主角的敌人。操作时米米（敌人）也会动，停下来时米米也会停下！）
+（这是一种会模仿主角动作的敌人：玩家操作时它就跟着动，停手时它也会停下来！）
 
 我提议道：
 
-“那么，就让音乐也在停止操作时停下来吧！”
+“那干脆连音乐也做成一停手就跟着停下来吧！”
 
-不过，田尻早已知道游戏音乐的本质，
+而田尻其实早已洞悉游戏音乐的真谛，
 
-我还记得他说：“不错啊，很有意思！”
+我还记得他当时说：“不错啊，很有意思！”
 
-我想，这种想法也是从他多年游玩《吃豆人》《铁板阵》等游戏的经历中，
-产生出来的，不过那也是我确信游戏音乐与互动性之间的关系非常重要的一刻。
+我想，这种想法也是源于我多年游玩《吃豆人》《铁板阵》等游戏的经验，
+而那一刻也让我彻底确信：对于游戏音乐而言，与互动性之间的关系至关重要。
 
-而直到现在，我的音乐创作方式也没有改变。
+而且直到今天，我的音乐创作方式依然没有改变。
 
-游戏音乐，首先必须有游戏本身。我是这么想的。
+游戏音乐，归根结底是以游戏本身为前提的。我一直是这么认为的。
 
-说不定，这种思路和爵士、歌剧、芭蕾音乐的思路很接近呢。
+说不定，这种思路和爵士乐、歌剧以及芭蕾音乐的理念很接近呢。
 
-那么，下次见！
+那么，下次见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

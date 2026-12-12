@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2009年GAME FREAK桌游会
 gf_original_title: ボードゲーム会
 gf_translation_title: 【工作日志】2009年GAME FREAK桌游会
 translation_available: true
-summary: GAME FREAK员工围桌体验德国桌游，分享三款作品的规则与乐趣，以及桌游对游戏制作的启发。
-translation_status: openai-machine-translated
+summary: 纳吉记录 GAME FREAK 内部举办的桌游会，介绍《斯特罗齐》《诅咒的木乃伊》《维拉·帕莱蒂》三款德国桌游及长青作品《卡坦岛》，并分享桌游对游戏制作的启发。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ボードゲーム会
@@ -45,6 +45,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=117
   source_type: official_blog_wayback
 entities:
+  people:
+    - "纳吉"
   works:
     - "斯特罗齐"
     - "诅咒的木乃伊"
@@ -60,107 +62,107 @@ entities:
 
 我是なぎー（纳吉）。
 
-前些天，GAME FREAK 内部举办了一次桌游会，<br>
+前些天，GAME FREAK 内部举办了一场桌游会，<br>
 
 下面就来为大家介绍一下当时的情况。
 
-桌游中有许多新颖的规则，以及令人眼前一亮的心理博弈。<br>
+桌游中蕴含着许多新颖的规则与令人眼前一亮的心理博弈。<br>
 
-而且在玩桌游时，<br>
+而且在玩桌游的过程中，<br>
 
-和对手交涉等人与人之间的交流也是不可或缺的。<br>
+与对手交涉等人际交流也不可或缺。<br>
 
-一边加深彼此的情谊，一边研究桌游并将其运用到游戏制作中！<br>
+一边增进彼此的情谊，一边研究桌游并将其运用到游戏制作中！<br>
 
-这就是举办桌游会的目的。
+这便是举办这次桌游会的目的。
 
-这次我们主要玩了几款德国制作的桌游。<br>
+这次我们主要游玩了几款德国出品的桌游。<br>
 
-德国自古以来就很受欢迎，<br>
+桌游在德国向来人气颇高，<br>
 
-既有由玩家投票决定的奖项，也有由专业工作人员评选的奖项，<br>
+既有由玩家投票决定的奖项，也有由专业评审选出的奖项，<br>
 
-每年还会有几项备受瞩目的奖项评选。<br>
+每年都有好几项备受瞩目的评奖盛事。<br>
 
-正因为桌游在这样的环境中充满活力，所以有许多非常有趣的作品！
+正是在这样充满活力的桌游氛围中，诞生了许多非常有趣的作品！
 
-那么，下面就来介绍三款我们玩过的桌游。
+那么，下面就来介绍其中三款我们玩过的桌游。
 
-●斯特罗齐<br>
+●《斯特罗齐》<br>
 
-这是一款将自己看中的商船驶入贸易港的游戏。商船的速度和装载的货物是关键。<br>
+这是一款将自己看中的商船驶入贸易港的游戏，商船的航速与装载的货物是制胜关键。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/117/nagi090313_01-e606a770.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/117/nagi090313_01-e606a770.jpg" alt="ストロッツィ" loading="lazy"></a></figure><br>
 
-“哇！我本来想要那艘船的，居然被拿走了！”
+“哇！我本来想要那艘船的，居然被抢走了！”
 
-●诅咒的木乃伊<br>
+●《诅咒的木乃伊》<br>
 
 其中一名玩家扮演木乃伊，<br>
 
 目标是抓住其他玩家扮演的探险家。<br>
 
-其他玩家扮演的探险家则要避免被木乃伊抓住，<br>
+而扮演探险家的其他玩家，则要设法避开木乃伊的追捕，<br>
 
-并以收集金字塔中的宝物为目标。<br>
+努力收集金字塔中的宝物。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/117/nagi090313_02-55b786d7.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/117/nagi090313_02-55b786d7.jpg" alt="呪いのミイラ" loading="lazy"></a></figure><br>
 
-“我想要那件宝物，所以要这样躲开木乃伊……”
+“我想要那件宝物，所以得这样躲开木乃伊……”
 
-●维拉·帕莱蒂<br>
+●《维拉·帕莱蒂》<br>
 
-玩家要从下层拔出自己颜色的柱子，<br>
+玩家要从下层抽出属于自己颜色的柱子，<br>
 
-再把它搭到上层。<br>
+再稳稳搭到上层。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/117/nagi090313_03-a8b5445c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/117/nagi090313_03-a8b5445c.jpg" alt="ヴィラ・パレッティ" loading="lazy"></a></figure><br>
 
-“已经没有地方可以放了——这里应该没问题吧？”<br>
+“已经没地方放啦——这里应该撑得住吧？”<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/117/nagi090313_04-b34e4852.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/117/nagi090313_04-b34e4852.jpg" alt="ヴィラ・パレッティ" loading="lazy"></a></figure><br>
 
-“呀——不行啊——！！”
+“呀——果然不行啊——！！”
 
-还有这么多桌游呢！<br>
+现场还有这么多桌游呢！<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/117/nagi090313_05-348b197e.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/117/nagi090313_05-348b197e.jpg" alt="沢山のボードゲームたち" loading="lazy"></a></figure>
 
-斯特罗齐的关键在于判断场上的局势和商船，<br>
+《斯特罗齐》的关键在于准确判断场上局势与商船动向，<br>
 
-诅咒的木乃伊则是进行一对三的对战，<br>
+《诅咒的木乃伊》采用一对三的对战形式，<br>
 
-而维拉·帕莱蒂之类的游戏，不是靠动脑筋，平衡才是关键。<br>
+而像《维拉·帕莱蒂》这样的游戏，靠的不是绞尽脑汁，平衡感才是生命线。<br>
 
-虽然都叫桌游，但种类可是多种多样。
+虽说统称为桌游，玩法却可谓五花八门。
 
-这次介绍的游戏只有三款，<br>
+这次只介绍了三款游戏，<br>
 
-但桌游的数量多到根本玩不完，<br>
+但像这样的桌游多到根本玩不过来，<br>
 
-而且每年还在不断推出新的作品。<br>
+而且每年还在源源不断地推出新作。<br>
 
-在这些已经推出的作品中，<br>
+在已经发售的作品中，<br>
 
-也有一些即使经过多年依然保持人气，至今仍有人在玩。<br>
+更有不少历经岁月依然人气不减、至今仍广受喜爱的经典。<br>
 
-比如，卡坦岛。<br>
+比如《卡坦岛》。<br>
 
-这是一款玩家扮演殖民者，在无人岛上进行开拓的游戏。<br>
+这是一款由玩家扮演拓荒者、共同开发无人岛的游戏。<br>
 
 这款游戏于1995年发售，<br>
 
-虽然陆续推出了各种不同版本，<br>
+在陆续推出各种衍生版本的同时，<br>
 
-据说截至目前全球累计销量已经达到1000万套。<br>
+据说截至目前全球累计销量已达1000万套。<br>
 
-像这样丰富多样的作品，或许也是桌游魅力的一部分吧。
+正是这种丰富多彩的多样性，构成了桌游魅力的一部分吧。
 
-请大家也一定试着玩玩桌游。<br>
+大家也请务必找机会体验一下桌游吧。<br>
 
-大家热热闹闹地围坐在桌边一起玩游戏，<br>
+大伙儿热热闹闹地围坐桌旁一起游玩，<br>
 
-有着和玩电子游戏截然不同的乐趣哦。
+有着与玩电子游戏截然不同的乐趣哦。
 
 <br>
 </div>

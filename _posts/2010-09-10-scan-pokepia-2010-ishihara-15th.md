@@ -58,10 +58,10 @@ entities:
   - 宝可梦 心金·魂银
   - 宝可梦集换式卡牌游戏
   organizations:
-  - 株式会社ポケモン
-  - GAME FREAK
+  - 宝可梦公司
+  - Game Freak
   - Creatures
-  - ぴあ
+  - Pia
   - 任天堂
   - 万代
 workflow:

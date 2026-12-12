@@ -46,8 +46,8 @@ entities:
   - 小岛秀夫
   - 中村光一
   works:
-  - 宝可梦 红／绿
-  - 孟德尔宫（Quinty）
+  - 宝可梦 红·绿
+  - Quinty
   - 斯纳彻（Snatcher）
   - 宇宙骑警（Policenauts）
   - 潜龙谍影（Metal Gear Solid）
@@ -55,8 +55,8 @@ entities:
   - 风来的西林
   - 勇者斗恶龙
   organizations:
-  - GAME FREAK
-  - ゲーム批評
+  - Game Freak
+  - 游戏批评
   - Konami
   - Chunsoft
   - Shmuplations

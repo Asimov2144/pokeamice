@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2008年世田谷线微缩摄影
 gf_original_title: 世田谷線のミニチュア
 gf_translation_title: 【工作日志】2008年世田谷线微缩摄影
 translation_available: true
-summary: 员工分享用雪后办公室照片制作世田谷线微缩模型的尝试，以及照片加工背后的灵感与摄影见闻。
-translation_status: openai-machine-translated
+summary: 兼任音效与策划的员工分享用从办公室拍下的雪景照片模拟世田谷线微缩模型效果的尝试，以及由此聊到的移轴摄影名家。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 世田谷線のミニチュア
@@ -57,47 +57,47 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-初次见面，我是兼任音效制作的策划『っゃっゃ』。<br>
+初次见面，我是兼任音效与策划的“Tsuyatsuya”。<br>
 
-最近买到了心心念念的数码单反相机，开心得不得了。
+最近买到了朝思暮想的数码单反相机，整天乐呵呵的。
 
 那么，<br>
 
-事出突然，我试着做了一张“世田谷线微缩模型”！
+虽然有点突然，但我试着做了一个“世田谷线微缩模型”！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/59/tuya_0802_01-d9aff6a4.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/59/tuya_0802_01-d9aff6a4.jpg" alt="ミニチュア写真1" loading="lazy"></a></figure><figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/59/tuya_0802_02-f0c2fa5b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/59/tuya_0802_02-f0c2fa5b.jpg" alt="ミニチュア写真2" loading="lazy"></a></figure>
 
-为了做出这个模型的细节，可是花了非常多时间。<br>
+为了把这座模型的细节做出来，可花了我好大一番工夫。<br>
 
-那是让人头晕目眩的精细工作，要把纸样做成各种房屋和大楼的形状，<br>
+那是让人眼花缭乱、漫长到发晕的精细活儿——要把纸模剪裁折成各种民宅与大楼的形状，<br>
 
-不仅要单纯地上色，还要为了营造自然的感觉把它弄脏……几百个小时……
+不仅要上色，还得为了营造真实感特意做旧……前前后后花了几百个小时……
 
-才不是这么回事啦。<br>
+——其实根本没这回事啦，<br>
 
-其实只是把照片加工了一下而已呢——
+只不过是把照片后期处理了一下而已嘛！<br>
 
-（※当然，也有人从一开始就没觉得它像微缩模型吧……）
+（※当然，想必也有人打一开始就没觉得它像微缩模型吧……）
 
-之所以这么做……<br>
+之所以会这么尝试……<br>
 
-是因为我憧憬并模仿了本城直季先生在2006年获得木村伊兵卫摄影奖的
+是因为我很向往2006年荣获木村伊兵卫摄影奖的本城直季先生的<br>
 
-摄影集《small planet》中那种不可思议的感觉。
+摄影集《small planet》中那种不可思议的奇妙质感，于是试着模仿着做了一张。
 
-不过，怎么都做得不太好。
+不过，怎么弄都做不太像。
 
-于是，我去请教了 GAME FREAK 的摄影达人『ねこスＱさん』……
+于是我去请教了GAME FREAK的摄影达人“猫S Q”先生……
 
-他告诉我，相机镜头是特殊的，以及运用这种手法进行表现的人，<br>
+他告诉我，拍摄这种效果需要使用特殊的相机镜头，而且用这种手法创作的人里，<br>
 
-在海外有巴比耶里先生和马克·雷德先生这样的摄影家，<br>
+在海外以巴比耶里和马克·雷德这两位摄影家<br>
 
-而且他们都很有名。原来如此——
+最为知名。原来如此啊——
 
-这张照片是前些天下雪时从办公室拍的，<br>
+上面这张是前些天下雪时从办公室拍下来的照片，<br>
 
-下次我想拍一张从另一侧看到的东京铁塔，再挑战一下把它做成微缩模型。
+下次不如去拍一下另一侧能看到的东京塔，再挑战把它做成微缩模型效果吧。
 
 <br>
 </div>

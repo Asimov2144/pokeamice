@@ -47,7 +47,7 @@ entities:
   - 竹内理惠
   - 折本胜则
   works:
-  - 宝可梦立体图鉴 BW
+  - 宝可梦立体图鉴BW
   - 宝可梦 黑·白
 workflow:
   proofreading: manual-verified

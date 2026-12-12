@@ -39,8 +39,8 @@ gf_entry_title: 【工作日志】2008年皮皮牧场计划
 gf_original_title: ピッピ牧場
 gf_translation_title: 【工作日志】2008年皮皮牧场计划
 translation_available: true
-summary: 为了把电脑盒子装满皮皮，作者在《大家的宝可梦牧场》中开启了收集、交换与拍照的忙碌日常。
-translation_status: openai-machine-translated
+summary: 卡比讲述自己因筹备公司内部对战大赛而被迫中断“全皮皮盒子计划”，随着 WiiWare《大家的宝可梦牧场》发售，又开启了向1000只皮皮牧场迈进的收集与拍照日常。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ピッピ牧場
@@ -56,8 +56,6 @@ entities:
     - "大家的宝可梦牧场"
   organizations:
     - "Game Freak"
-    - "任天堂"
-    - "Creatures"
   events:
     - "公司内部宝可梦DP游戏大赛"
 
@@ -66,61 +64,61 @@ entities:
 <div data-gf-language-panel="zh-CN">
 初次见面，我是もりもと（森本）的劲敌兼策划カビ（卡比）。
 
-我既然喜欢对战，自然也喜欢强大又帅气的宝可梦，不过……<br>
+我因为喜欢对战，自然也很喜欢强大又帅气的宝可梦，不过……<br>
 
-其实，比起这些，我更喜欢可爱的宝可梦。
+其实，比起那些，我更喜欢可爱的宝可梦。
 
 皮卡丘、波克比、向尾喵，还有卷卷耳……<br>
 
-可爱的宝可梦有很多，但我最喜欢的，不管怎么说还是皮皮。
+可爱的宝可梦有很多，但要说最喜欢的，还得数皮皮。
 
-看到它那副模样，再听它叫一声“皮皮——！”，就会让我忍不住想：“呜——真是受不了，太可爱了——！”
+光看它那副模样，再听它叫一声“皮皮——！”，就会让我忍不住感叹：“呜——真是受不了，太可爱啦！”
 
-我一直想只用最喜欢的皮皮，把电脑里的盒子填满！于是<br>
+我一直梦想着只用最喜欢的皮皮把电脑盒子塞满！<br>
 
-每天都在草丛里捕捉，或者通过 GTS 和大家交换，可是……<br>
+为此每天都在草丛里捕捉，或是通过全球贸易站（GTS）和大家交换，不断努力着，可是……<br>
 
-由于发生了一个问题，我不得不中断这个计划。
+由于出现了一个问题，这个计划不得不被迫中断了。
 
-这个问题就是……[公司内部宝可梦DP游戏大赛](/gamefreak-staff/entry-56/)的举办！！
+这个问题就是……举办[公司内部宝可梦DP游戏大赛](/gamefreak-staff/entry-56/)！！
 
-如果有培养过用于对战的宝可梦，可能就会注意到了……<br>
+培育过对战用宝可梦的玩家或许都有同感……<br>
 
-一旦开始培养用于对战的宝可梦，盒子很快就会装满。
+只要一开始培育对战用宝可梦，盒子很快就会被塞满。
 
-我的盒子也在转眼间被用于培养的宝可梦们塞满了。
+我的盒子也很快就被拿来培育的宝可梦们塞得满满当当。
 
-大赛举办后的几个月……<br>
+那场大赛举办后的几个月……<br>
 
-前些日子，WiiWare 开始下载销售[《大家的宝可梦牧场》](http://www.pokemon.co.jp/special/bokujou/index.html)。
+前些日子，[《大家的宝可梦牧场》](http://www.pokemon.co.jp/special/bokujou/index.html)在 WiiWare 上开启了下载发售。
 
-听说牧场最多可以寄放1000只宝可梦，<br>
+听说牧场里最多可以寄放1000只宝可梦，<br>
 
-于是我立刻带上盒子里所有的皮皮，去牧场看了看……
+我立刻带上盒子里所有的皮皮去牧场试了试……
 
-这也太不得了吧……《大家的宝可梦牧场》实在太不得了啦！！
+这也太不得了了……《大家的宝可梦牧场》简直太让人欲罢不能了！！
 
-那些被可爱地变形简化的皮皮们，用各种动作到处跑来跑去的样子，<br>
+变成可爱Q版造型的皮皮们，做出各种动作到处跑来跑去的样子，<br>
 
-有趣又让人感到治愈，不知不觉就看得入了迷，连时间流逝都忘了。
+既有趣又治愈，让人看得入了迷，连时间的流逝都忘得一干二净。
 
-皮皮高兴起来……<br>
+皮皮开心地欢呼……<br>
 
-皮皮摔倒了……<br>
+皮皮不小心摔倒……<br>
 
 皮皮蹦蹦跳跳……
 
-精彩的拍照机会接连不断，我也拍了好多照片。
+绝佳的抓拍时机接连不断，我也一口气拍了好多照片哦。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/66/kabi080411-dc95bc45.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/66/kabi080411-dc95bc45.jpg" alt="ピッピいっぱい" loading="lazy"></a></figure><br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/66/kabi080411_02-ac13686c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/66/kabi080411_02-ac13686c.jpg" alt="牧場の果てまでピッピ" loading="lazy"></a></figure>
 
-接下来，我要以拥有1000只皮皮的牧场为目标，<br>
+接下来，为了打造拥有1000只皮皮的牧场，<br>
 
-在草丛里捕捉、通过 GTS 交换，再把它们移到牧场，每天似乎都会变得忙忙碌碌了。
+去草丛捕捉、在 GTS 交换、再转移到牧场，每天看来都要忙得不亦乐乎了。
 
-“呜——真是受不了，太可爱了——！”
+“呜——真是受不了，太可爱啦！”
 
 <br>
 </div>

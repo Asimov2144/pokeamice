@@ -59,7 +59,7 @@ entities:
   - OLM
   - 小学馆
   - 任天堂
-  - GAME FREAK
+  - Game Freak
   - 全共斗
   - 联合赤军
   - 日本放送作家协会

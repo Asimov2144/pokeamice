@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年宝可梦初始伙伴
+title: 【日记】2016年选定初始伙伴火斑喵
 date: '2016-06-18'
 permalink: /gamefreak-director/lineblog-4284549/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 4284549
-gf_entry_title: 【日记】2016年宝可梦初始伙伴
+gf_entry_title: 【日记】2016年选定初始伙伴火斑喵
 gf_original_title: キミに決めた！
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【日记】2016年宝可梦初始伙伴
+gf_translation_title: 【日记】2016年选定初始伙伴火斑喵
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一分享选择初始伙伴的纠结，并用照片展示火斑喵在放松、发怒和使出招式时竖起背毛的细节。
-description: 增田顺一分享选择初始伙伴的纠结，并用照片展示火斑喵在放松、发怒和使出招式时竖起背毛的细节。
+translation_status: proofread
+summary: 增田顺一询问大家选定了《宝可梦 太阳·月亮》的哪只初始伙伴，并晒出自家爱猫平时毛发服帖、一被用力揉挠或生气就会炸起背毛的照片，称赞火斑喵使出招式时竖起背毛的设计巧思，最终决定选择火斑喵作为初始伙伴。
+description: 增田顺一询问大家选定了《宝可梦 太阳·月亮》的哪只初始伙伴，并晒出自家爱猫平时毛发服帖、一被用力揉挠或生气就会炸起背毛的照片，称赞火斑喵使出招式时竖起背毛的设计巧思，最终决定选择火斑喵作为初始伙伴。
 search: true
 source:
   title: 増田順一 公式ブログ · キミに決めた！
@@ -38,16 +38,18 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  works:
+  - 宝可梦 太阳·月亮
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
-大家
-《宝可梦 太阳·月亮》的
-最初的3只
-陪你一同踏上冒险的最初伙伴
-决定好了吗？？
+各位，
+《宝可梦 太阳·月亮》里
+最初的3只宝可梦——
+陪你一同踏上冒险的最初伙伴，
+决定好选哪只了吗？？
 
 <br>
 
@@ -60,8 +62,8 @@ entities:
 <br>
 
 
-增田
-一直都很难做决定，可是……
+增田我虽然
+一直拿不定主意，不过……
 
 <br>
 
@@ -72,8 +74,8 @@ entities:
 <br>
 
 
-放松的时候也是</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">平时总是很利落的背影</div>
+惬意放松的时候也好，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">平时总是很平顺服帖的脊背</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4284549/002-f488be18aa.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4284549/002-f488be18aa.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
@@ -81,7 +83,7 @@ entities:
 <br>
 
 
-在音乐设备之间走来走去的时候也是
+在音乐器材之间穿行的时候也好，
 
 <br>
 
@@ -94,7 +96,7 @@ entities:
 <br>
 
 
-利落的背影
+依然是平顺服帖的脊背
 
 <br>
 
@@ -118,7 +120,7 @@ entities:
 <br>
 
 
-全身被用力挠的时候
+给它全身用力揉挠的时候
 
 <br>
 
@@ -131,7 +133,7 @@ entities:
 <br>
 
 
-尤其是用力挠腰部附近时……
+尤其是用力揉挠腰部附近时……
 
 <br>
 
@@ -149,7 +151,7 @@ entities:
 <br>
 
 
-用力挠的时候……
+用力揉挠的话……
 
 <br>
 
@@ -175,7 +177,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4284549/008-15d366a2aa.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4284549/008-15d366a2aa.webp" alt="" loading="lazy" width="1136" height="1136"></a></figure>
 
-            竖起来！
+竖起来了！
 
 <br>
 
@@ -226,7 +228,7 @@ entities:
 <br>
 
 
-使出招式时竖起的毛！
+使出招式时竖起来的背毛！
 
 <br>
 
@@ -241,8 +243,8 @@ entities:
 <br>
 
 
-点子的积累
-虽然很辛苦，但真的非常重要！
+点子的不断积累
+虽然很不容易，但真的非常重要！
 
 <br>
 
@@ -253,8 +255,8 @@ entities:
 <br>
 
 
-所以说
-增田决定
+所以说，
+增田的选择是
 
 <br>
 
@@ -272,7 +274,7 @@ entities:
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

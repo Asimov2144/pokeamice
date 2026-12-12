@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2009年创立20周年寄语
 gf_original_title: 年始のご挨拶
 gf_translation_title: 【工作日志】2009年创立20周年寄语
 translation_available: true
-summary: GAME FREAK迎来创立20周年，森本回顾《昆蒂》与公司的历程，并展望继续挑战新的玩法。
-translation_status: openai-machine-translated
+summary: 2009年年初，森本向玩家送上新年问候，回顾 GAME FREAK 自红白机游戏《昆蒂》起走过的创立20周年历程，并表达不断拓展《宝可梦》、挑战超越之作的决心。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 年始のご挨拶
@@ -45,61 +45,66 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=105
   source_type: official_blog_wayback
 entities:
+  people:
+  - 森本茂树
   works:
-  - 昆蒂
+  - Quinty
+  - 宝可梦
   organizations:
   - Game Freak
+  events:
+  - 贺年点阵大赛
 ---
 <div data-gf-language-panel="zh-CN">
 半年不见，我是もりもと（森本）。
 
-新年好！<br>
+新年快乐！<br>
 
 今年也请大家多多关照 GAME FREAK。
 
 其实今年，GAME FREAK 将迎来创立20周年！
 
-GAME FREAK 是以FC游戏《昆蒂》的发售为契机，<br>
+GAME FREAK 是以红白机游戏《昆蒂》的发售为契机<br>
 
-成立了公司的，<br>
+成立公司的，<br>
 
-也就是说，《昆蒂》发售至今已经过去20年了。
+也就是说，自《昆蒂》发售至今，转眼已经过去20年了呢。
 
-游戏业界常被称为一个起伏剧烈、非常严峻的行业，<br>
+游戏行业素来被称为一个起伏剧烈、极为严峻的行业，<br>
 
 能够在这样的行业里迎来创立20周年，<br>
 
-我觉得真的是一件非常幸福的事。
+我觉得实在是一件非常幸福的事。
 
-对于购买游戏的各位玩家，<br>
+对于购买我们游戏的各位玩家，<br>
 
 以及一直支持着 GAME FREAK 的合作公司同仁，<br>
 
-我心中充满了感激之情。
+我心中满怀感激之情。
 
-不过，我们并不会因此满足，<br>
+然而，我们并不会就此满足，<br>
 
-为了进一步发展，我们必须不断进行更多挑战。
+为了实现更大的飞跃，我们认为必须不断发起更多挑战。
 
-我们不能满足于《宝可梦》的现状，<br>
+我们不能止步于《宝可梦》的现状，<br>
 
-而是要进一步拓展“宝可梦”这种玩法，<br>
+既要将“宝可梦”这种玩法进一步发扬光大，<br>
 
-还要创造出能够超越《宝可梦》的全新玩法。
+也必须创造出能够超越《宝可梦》的全新玩法。
 
-今后如果大家也能继续关注 GAME FREAK 的动向，<br>
+今后如果大家也能继续关注 GAME FREAK 的动向，那将是我们的荣幸。<br>
 
-那将是我们的荣幸。还请大家多多关照。
+还请各位多多关照。
 
-另外，从1月1日开始的[贺年点阵图大赛](http://www.gamefreak.co.jp/information/news_090101.html)截止时间是<br>
+另外，从1月1日开始的[贺年点阵大赛](http://www.gamefreak.co.jp/information/news_090101.html)将于<br>
 
-1月15日（18时），还请大家踊跃参加！
+1月15日（18点）截止，也请大家多多捧场！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/105/morimoto090105-a2b38ca5.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/105/morimoto090105-a2b38ca5.jpg" alt="初日からフル回転" loading="lazy"></a></figure>
 
-这是年初 GAME FREAK 的情况。<br>
+这是年初开工时的 GAME FREAK。<br>
 
-大家从第一天起就已经全力投入工作啦。
+大家从第一天起就已经马力全开地投入工作啦。
 
 <br>
 </div>

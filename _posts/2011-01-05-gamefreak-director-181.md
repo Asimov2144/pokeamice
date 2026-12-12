@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 181
-gf_entry_title: 【音乐随笔】《Pulseman》的配乐
+gf_entry_title: 【音乐随笔】《脉冲超人》原声配乐与开发回忆
 gf_archive: 2011-01
 gf_categories:
 - 音楽
-summary: 增田顺一回忆1994年参与《Pulseman》开发时的程序与音乐制作，并兴奋分享收录游戏配乐的原声专辑。
-gf_translation_title: 【音乐随笔】《Pulseman》的配乐
-gf_translation_summary: 增田顺一回忆1994年参与《Pulseman》开发时的程序与音乐制作，并兴奋分享收录游戏配乐的原声专辑。
+summary: 增田顺一在2011年新年分享收录1994年作品《脉冲超人》（Pulseman）配乐的原声专辑发售喜讯，回忆当年28岁时在 UNIX 机器上兼顾程序、FM 音源作曲与音效制作的往事，并介绍 Wii 虚拟主机版及杉森建的访谈寄语。
+gf_translation_title: 【音乐随笔】《脉冲超人》原声配乐与开发回忆
+gf_translation_summary: 增田顺一在2011年新年分享收录1994年作品《脉冲超人》（Pulseman）配乐的原声专辑发售喜讯，回忆当年28岁时在 UNIX 机器上兼顾程序、FM 音源作曲与音效制作的往事，并介绍 Wii 虚拟主机版及杉森建的访谈寄语。
 search: true
 source:
   title: 増田部長のめざめるパワー 第181回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/01/index.html
   source_type: official_blog
 gf_archive_id: masuda-181
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -37,8 +37,8 @@ entities:
     - "增田顺一"
     - "杉森建"
   works:
-    - "帕尔修斯"
-    - "MEGA DRIVE？LAST ACTION HEROES"
+    - "脉冲超人"
+    - "MEGA DRIVE ~LAST ACTION HEROES~"
   organizations:
     - "Game Freak"
     - "世嘉"
@@ -56,53 +56,53 @@ entities:
 
 2011年也请多多关照。
 
-既然是新年，就来说点喜庆的事吧。
+既然是喜庆的新年，就来说件喜事吧。
 
-收录了1994年发售的《パルスマン》音乐的原声专辑
+收录了1994年发售的《脉冲超人》（Pulseman）配乐的原声专辑
 
-《MEGA DRIVE？LAST ACTION HEROES》发售了！
+《MEGA DRIVE ~LAST ACTION HEROES~》正式发售了！
 
-啪！啪！啪！啪！！！
+鼓掌！啪！啪！啪！！！
 
-好开心！！！！
+太开心啦！！！！
 
-说到1994年，那时我增田才28岁……真年轻啊。
+说起1994年，那时候我才28岁……真年轻啊。
 
 当时的我负责程序、音乐和音效。
 
-从底层系统，到命中判定、画面绘制相关的部分，
+从底层系统，到碰撞判定、画面绘制相关部分，
 
-光栅滚动、色彩变化等演出效果，
+光栅卷轴、色彩变换等演出效果，
 
-以及首领角色的动作和声音程序等等，
+以及 Boss 角色的动作和音频程序等等，
 
 写了各种各样的程序。
 
 全都是在我心爱的 UNIX 机器上完成的（笑）。
 
-所以……《パルスマン》的曲名也就变成了那种感觉。
+所以……《脉冲超人》的曲名也就成了那种风格。
 
-在编写程序的间隙，还要制作音乐！！制作音效！！
+我就在编写程序的间隙里见缝插针地制作音乐！！制作音效！！
 
 Mega Drive 内置 FM 音源，
 
-所以可以创作出有趣的声音，以及随时间变化的声音。
+能够做出很多有趣的音色，以及随时间推移产生变化的音效。
 
-一点一点调整参数，改变音色，
+一点一点调整参数、改变音色，
 
-像鼓声之类的，则是先用效果器处理，再进行采样，
+像鼓点之类的，我会先用效果器调校过再采样，
 
-我记得自己当时可是相当讲究的。
+记得自己当时在这方面可是相当讲究的。
 
-连标题曲里的鼓声也是用乐句采样制作的。
+就连标题曲里的鼓点也是用乐句采样做的。
 
-现在听起来，里面也有些曲子很像宝可梦，
+现在回头听，里面也有几首颇有宝可梦风格的曲子，
 
-但我本来可是彻头彻尾地喜欢科技舞曲路线。
+但整体上还是浓浓的、我原本就很喜欢的科技舞曲（Techno）路线。
 
-请一定买来听听看！！
+大家一定要买来听听看哦！！
 
-（世嘉商店）
+（世嘉商城）
 
 [http://ebten.jp/sega/p/4571164389950/](http://ebten.jp/sega/p/4571164389950/)
 
@@ -114,17 +114,17 @@ MEGADRIVE ~LAST ACTION HEROES~
 
 啊，顺带一提，
 
-这款在 SEGA Mega Drive 上开发的《パルスマン》，
+这款当年为世嘉 Mega Drive 开发的《脉冲超人》，
 
-现在也可以通过 Wii 的 Virtual Console 游玩了。
+现在已经可以在 Wii 虚拟主机上游玩了哦。
 
 [http://vc.sega.jp/vc_pulseman/](http://vc.sega.jp/vc_pulseman/)
 
-还有杉森先生的世嘉语音介绍。
+这里还有杉森先生在“世嘉之声”（SEGA VOICE）专栏的寄语。
 
 [http://sega.jp/segavoice/vol65/](http://sega.jp/segavoice/vol65/)
 
-那么，下次见！
+那么，再见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

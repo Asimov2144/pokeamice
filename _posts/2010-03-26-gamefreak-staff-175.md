@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年新卒招聘报名纪实
+title: 【工作日志】2010年应届生招聘报名致谢
 date: '2010-03-26'
 permalink: /gamefreak-staff/entry-175/
 categories:
@@ -31,12 +31,12 @@ gf_writers:
 - ja: さとう
   zh: 佐藤
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer26-d03ced.jpg
-gf_entry_title: 【工作日志】2010年新卒招聘报名纪实
+gf_entry_title: 【工作日志】2010年应届生招聘报名致谢
 gf_original_title: 2011年度新卒採用にたくさんのご応募ありがとうございました！
-gf_translation_title: 【工作日志】2010年新卒招聘报名纪实
+gf_translation_title: 【工作日志】2010年应届生招聘报名致谢
 translation_available: true
-summary: 记录2011年度新卒招聘报名截止后的通知，也分享招聘负责人的求职回忆与对学生的鼓励。
-translation_status: openai-machine-translated
+summary: 招聘担当佐藤通报2011年度应届毕业生招聘报名截止后的通知安排，并回忆自己当年求职的点滴，鼓励学生们享受这段经历。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 2011年度新卒採用にたくさんのご応募ありがとうございました！
@@ -52,41 +52,45 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是负责招聘的さとう（佐藤）。
+大家好，我是负责招聘的さとう（佐藤）。
 
-那么，GAME FREAK 的2011年度应届毕业生招聘，<br>
+好了，GAME FREAK 2011年度应届毕业生招聘的<br>
 
 报名材料接收已于上周五截止。<br>
 
-收到许多同学的报名和应聘申请，真是非常高兴。<br>
+收到众多同学的登记报名与投递申请，我们感到非常高兴。<br>
 
-真的非常感谢大家！！<br>
+由衷感谢大家！！<br>
 
-选拔结果只会通知通过初选的同学，<br>
+筛选结果仅会通知通过的同学，<br>
 
-我们会在3月底前通过Recruit Navi邮件与您联系，<br>
+我们会在3月底前通过 Rikunabi 邮件与大家联系，<br>
 
-还请大家再耐心等待一段时间。
+还请再耐心等待一段时间。
 
-每年到了这个时期，我都会怀念地想起自己当年以应届毕业生身份求职的日子。<br>
+每年一到这个时候，我就会怀念地想起<br>
 
-公司说明会、测试、面试，还有面试……<br>
+当年自己作为应届生求职的日子。<br>
 
-虽然当时因为紧张而失误，也有过落选和难过的时候，<br>
+企业宣讲会、笔试、面试，还有一场又一场面试……<br>
 
-但不可思议的是，我现在只记得那些美好的事情（笑）<br>
+当时肯定也有过紧张失误、惨遭落选、心里难受的时候，<br>
 
-应届毕业生求职对大多数人来说，一生只有一次，<br>
+可神奇的是，现在能想起来的竟全是美好的回忆（笑）。<br>
 
-而且我觉得能够了解这么多家公司，正是应届毕业生的特权，<br>
+对大多数人来说，应届求职一生只有一次，<br>
 
-所以希望大家都能享受这段经历。
+能够借此机会了解许许多多的企业，也正是应届生的特权，<br>
+
+所以希望大家都能乐在其中。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/175/sato100326-cdab4010.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/175/sato100326-cdab4010.jpg" alt="さとう" loading="lazy"></a></figure>
 
-顺便一提，我当时做梦也没想到自己会在游戏公司工作。
+顺带一提，那时的我做梦也没想到<br>
 
-人生真是不可思议！
+自己有朝一日会在游戏公司工作。
+
+人生真是奇妙啊！
 
 <br>
 </div>

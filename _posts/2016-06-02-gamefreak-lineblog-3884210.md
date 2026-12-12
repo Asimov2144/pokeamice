@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦太阳月亮新情报
+title: 【活动】2016年宝可梦太阳·月亮新情报
 date: '2016-06-02'
 permalink: /gamefreak-director/lineblog-3884210/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3884210
-gf_entry_title: 【活动】2016年宝可梦太阳月亮新情报
+gf_entry_title: 【活动】2016年宝可梦太阳·月亮新情报
 gf_original_title: ポケットモンスター サン・ムーン新情報！
 gf_archive: 2016-06
 gf_categories:
 - ポケモン
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦太阳月亮新情报
+gf_translation_title: 【活动】2016年宝可梦太阳·月亮新情报
 translation_available: true
-translation_status: openai-machine-translated
-summary: 阿罗拉地区、传说宝可梦与全新角色登场，洛托姆化身宝可梦图鉴，为主角提供冒险建议。
-description: 阿罗拉地区、传说宝可梦与全新角色登场，洛托姆化身宝可梦图鉴，为主角提供冒险建议。
+translation_status: proofread
+summary: 增田顺一介绍《宝可梦 太阳·月亮》公开的新情报，包括冒险舞台阿罗拉地区、传说的宝可梦索尔迦雷欧与露奈雅拉、库库伊博士、莉莉艾与哈乌，以及全新登场的洛托姆图鉴。
+description: 增田顺一介绍《宝可梦 太阳·月亮》公开的新情报，包括冒险舞台阿罗拉地区、传说的宝可梦索尔迦雷欧与露奈雅拉、库库伊博士、莉莉艾与哈乌，以及全新登场的洛托姆图鉴。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケットモンスター サン・ムーン新情報！
@@ -76,7 +76,7 @@ entities:
 <br>
 
 
-吞噬太阳的传说宝可梦</div>
+吞噬太阳的传说的宝可梦</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3884210/002-d26cd909d0.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3884210/002-d26cd909d0.webp" alt="" loading="lazy" width="1110" height="603"></a></figure>
 
 索尔迦雷欧
@@ -96,7 +96,7 @@ entities:
 <br>
 
 
-召来月亮的传说宝可梦
+邀引月亮的传说的宝可梦
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3884210/004-f1c770a1d9.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3884210/004-f1c770a1d9.webp" alt="" loading="lazy" width="1133" height="596"></a></figure>
@@ -126,12 +126,12 @@ entities:
 <br>
 
 
-说到宝可梦就是博士！
+说到宝可梦当然少不了博士！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3884210/006-9120bc74f3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3884210/006-9120bc74f3.webp" alt="" loading="lazy" width="1133" height="611"></a></figure>
 
-宝可梦博士  库库伊
+宝可梦博士 库库伊
 
 <br>
 
@@ -140,27 +140,27 @@ entities:
 <br>
 
 
-会有怎样的发展？！
+会有怎样的展开？！
 
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3884210/007-b0a8c5e558.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3884210/007-b0a8c5e558.webp" alt="" loading="lazy" width="1136" height="598"></a></figure>
 
-神秘少女  莉莉艾</div>
+神秘少女 莉莉艾</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">和增田一样？！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">贪吃鬼？</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">是个贪吃鬼？</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3884210/008-b9c170d843.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3884210/008-b9c170d843.webp" alt="" loading="lazy" width="1136" height="615"></a></figure>
 
-少年  哈乌</div>
+少年 哈乌</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">然后……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦图鉴里居然！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦图鉴里竟然！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3884210/009-de5918bc32.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3884210/009-de5918bc32.webp" alt="" loading="lazy" width="1133" height="611"></a></figure>
 
 洛托姆？！
@@ -172,7 +172,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3884210/010-7c3e523739.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3884210/010-7c3e523739.webp" alt="" loading="lazy" width="1133" height="618"></a></figure>
 
-宝可梦图鉴里？
+钻进了宝可梦图鉴里？
 
 <br>
 
@@ -208,7 +208,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br></div>
 

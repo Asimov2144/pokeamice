@@ -36,8 +36,8 @@ gf_entry_title: 【工作日志】2007年秋日溪流垂钓与烧烤
 gf_original_title: 秋のイベント♪
 gf_translation_title: 【工作日志】2007年秋日溪流垂钓与烧烤
 translation_available: true
-summary: 乔尼记录GF员工委员会组织的溪流垂钓与烧烤活动，写下钓鱼、聚餐和同事欢笑交织的秋日时光。
-translation_status: openai-machine-translated
+summary: 乔尼记录 GAME FREAK 活动委员会组织的奥多摩溪流垂钓与烧烤活动，分享巴士宾果游戏、现烤山女鱼与团队聚餐的秋日时光。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 秋のイベント♪
@@ -48,11 +48,6 @@ entities:
   people:
     - "乔尼"
     - "小吉"
-  works:
-    - "宝可梦 红·绿"
-    - "宝可梦 红宝石·蓝宝石"
-    - "宝可梦 火红·叶绿"
-    - "宝可梦 金·银"
   organizations:
     - "Game Freak"
   events:
@@ -61,81 +56,81 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是ジョニー（乔尼）。<br>
+大家好，我是ジョニー（乔尼）。<br>
 
-我是 GF 的平面设计师，也是活动委员。<br>
+我是 GF 的图形设计师，也是活动委员。<br>
 
-活动委员会是由负责策划、准备公司活动的员工组成的团队。
+活动委员会是由负责策划、筹备公司活动的员工组成的团队。
 
-这个秋天，活动委员会举办的活动是“溪流垂钓与烧烤”<br>
+这个秋天，活动委员会举办的活动是“溪流垂钓与烧烤”。<br>
 
-在十月群山渐渐染上秋色的时候，大家在宁静的溪流边悠闲地钓山女鱼，<br>
+在十月渐染秋色的山间，到宁静的溪流边悠闲地钓钓山女鱼，<br>
 
-再一起烧烤，融入大自然，好好放松一下吧——活动的宗旨是这个。
+再一起烤烤肉，融入大自然好好放松一番！——这就是活动的宗旨。
 
-然而，和悠闲的宗旨相反，集合时间可是严苛的早上9点……<br>
+然而，与悠闲的宗旨截然相反，集合时间却是严苛的早上9点……<br>
 
-不管世人如何，对于 GF 的成员来说，这可是相当辛苦的时间。
+不管外面的人怎么看，对 GF 的成员来说，这可是个相当要命的时间。
 
-坐巴士移动时玩的是宝可梦宾果游戏。<br>
+乘巴士赶路时，大家玩了宝可梦宾果游戏。<br>
 
-よっしー（小吉）亲手制作、放进活动手册里的宾果卡大显身手♪<br>
+夹在行程手册里、由よっしー（小吉）亲手制作的宾果卡大显身手♪<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/39/johnny01_01-b89d6b84.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/39/johnny01_01-b89d6b84.jpg" alt="旅のしおり" loading="lazy"></a></figure>
 
-奥多摩的山虽然位于东京都内，却完整保留着自然风貌，<br>
+奥多摩的山虽然位于东京都内，却完整保留着原始的自然风貌，<br>
 
-是个充满树木气息和溪流声的美好地方。<br>
+是个萦绕着林木清香与潺潺溪声的美妙去处。<br>
 
 那里还有野生动物出没，听说真的会有熊出现。<br>
 
-ジョニー姑且还带了些用来赶熊的装备。
+ジョニー姑且还带了些驱熊装备。
 
-然后终于要钓鱼了！有钓到，也有没钓到，不过——<br>
+接下来终于要开钓啦！虽然有的钓到了、有的没钓到——<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/39/johnny01_02-20786023.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/39/johnny01_02-20786023.jpg" alt="渓流釣り中！" loading="lazy"></a></figure>
 
-虽然名义上是以奖品为赌注的团队赛，<br>
+虽说名义上是以奖品为赌注的团队赛，<br>
 
-但着急也不会有鱼上钩，所以是一场悠闲的比赛。
+但心急也等不来鱼上钩，所以成了一场悠闲自在的比赛。
 
-钓到以后马上处理⇒穿到竹签上⇒盐烤⇒吃！<br>
+钓上来以后立刻宰杀处理→穿串→盐烤→开吃！<br>
 
-刚钓上来、刚烤好的鱼超级好吃♪<br>
+刚钓上来、现烤出炉的鱼超级美味♪<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/39/johnny01_03-4b0a6f68.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/39/johnny01_03-4b0a6f68.jpg" alt="魚焼き中！" loading="lazy"></a></figure><br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/39/johnny01_04-3a3a0c0a.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/39/johnny01_04-3a3a0c0a.jpg" alt="楽しくみんなで食事" loading="lazy"></a></figure>
 
-这才叫钓鱼，这就是秋日的浪漫。
+这才叫钓鱼，真是秋天的浪漫啊。
 
-之后就是户外活动的经典项目，烧烤时间。<br>
+之后就是户外活动的经典项目——烧烤时间。<br>
 
-从早上开始就饿着肚子，所以ジョニー也一直非常期待。<br>
+因为从早上开始就饿着肚子，ジョニー也一直满怀期待。<br>
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/39/johnny01_05-9269fff8.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/39/johnny01_05-9269fff8.jpg" alt="バーベキューで" loading="lazy"></a></figure>
 
-总之就是吃！<br>
+总之就是埋头大吃！<br>
 
-蔬菜和肉都能想吃多少就吃多少，真是满满的幸福。
+蔬菜和肉都能想吃多少吃多少，真是幸福满满。
 
-等大家都幸福满满的时候，公布比赛成绩，<br>
+等大家都吃得幸福满满时，公布比赛成绩、<br>
 
-颁发奖品，当天的活动就结束啦——
+颁发奖品，当天的活动就圆满落幕啦——
 
-回程时累得筋疲力尽，不过这是被晴朗的天空、丰富的大自然、美味的饭菜，<br>
+回程时累得筋疲力尽，但这是被晴朗天空、丰饶自然、美味佳肴，<br>
 
 以及伙伴们的笑脸包围着的快乐一天。
 
-每天忙于工作的 GF 员工们，能够通过这样的活动，<br>
+平日里忙于工作的 GF 员工们，能够通过这样的活动，<br>
 
-在平时不同的地方挑战新事物，也能留下共同的回忆，<br>
+在和平时不同的地方挑战新鲜事物，一起留下共同的回忆，<br>
 
-所以我觉得活动委员会的工作真的很有意义啊——
+所以我由衷觉得活动委员会的工作特别有成就感——
 
-一想到下次要举办什么活动，我现在就已经兴奋起来了，<br>
+一想到下次要办什么活动，我现在就已经按捺不住地兴奋起来了。<br>
 
-以上就是ジョニー的日志？。
+以上就是ジョニー的日记啦。
 
 <br>
 </div>

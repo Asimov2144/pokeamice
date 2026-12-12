@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016年宝可梦与玩家同行
+title: 【日记】2016年致支持宝可梦的大家
 date: '2016-08-12'
 permalink: /gamefreak-director/lineblog-5865812/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 5865812
-gf_entry_title: 【日记】2016年宝可梦与玩家同行
+gf_entry_title: 【日记】2016年致支持宝可梦的大家
 gf_original_title: みなさんへ
 gf_archive: 2016-08
 gf_categories:
 - お知らせ
 gf_source_tags: []
-gf_translation_title: 【日记】2016年宝可梦与玩家同行
+gf_translation_title: 【日记】2016年致支持宝可梦的大家
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一感谢大家的支持，回顾宝可梦诞生二十周年，谈及 Pokémon GO 面临的问题，并表达继续与玩家共同前行的心愿。
-description: 增田顺一感谢大家的支持，回顾宝可梦诞生二十周年，谈及 Pokémon GO 面临的问题，并表达继续与玩家共同前行的心愿。
+translation_status: proofread
+summary: 增田顺一在宝可梦诞生20周年之际致信所有支持者，坦诚曾因《Pokémon GO》引发的社交媒体意见而暂时远离社交网络并反思创作初心，感谢大家的关心与鼓励，并表示将重启社交平台活动，与玩家携手引领《Pokémon GO》走向更好的未来。
+description: 增田顺一在宝可梦诞生20周年之际致信所有支持者，坦诚曾因《Pokémon GO》引发的社交媒体意见而暂时远离社交网络并反思创作初心，感谢大家的关心与鼓励，并表示将重启社交平台活动，与玩家携手引领《Pokémon GO》走向更好的未来。
 search: true
 source:
   title: 増田順一 公式ブログ · みなさんへ
@@ -37,20 +37,21 @@ entities:
   - 增田顺一
   works:
   - Pokémon GO
+  - 宝可梦 太阳·月亮
   organizations:
   - Game Freak
   - LINE BLOG
 ---
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所有支持宝可梦的大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">所有</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">支持宝可梦的各位</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-正在玩 Pokémon GO 的大家
+正在游玩《Pokémon GO》的各位
 
 <br>
 
 
-正在期待《宝可梦 太阳／月亮》的大家
+正在期待《宝可梦 太阳·月亮》的各位
 
 <br>
 
@@ -72,20 +73,17 @@ entities:
 <br>
 
 
-在宝可梦20周年的这一年
+在宝可梦迎来20周年的今年
 
-和20年前一样
+像20年前一样
 
-宝可梦正在不断扩展
+宝可梦不断传播开来
 
 能与大家一同走过这个时代
 
-我从心底感到高兴
+我从心底感到喜悦
 
-也深深地感激大家
-
-<br>
-
+并深深地感激大家
 
 <br>
 
@@ -96,13 +94,16 @@ entities:
 <br>
 
 
-希望全世界的人都能面带笑容
+<br>
 
-享受其中
 
-我们一直怀着这样的心情制作游戏
+希望全世界的人们都能面带笑容地
 
-但是 Pokémon GO
+享受游戏的乐趣
+
+我们一直怀着这样的心愿制作游戏
+
+但《Pokémon GO》
 
 也收到了许多关于问题的指正
 
@@ -119,15 +120,15 @@ entities:
 <br>
 
 
-从大家在社交媒体等平台发表的意见中
+大家在社交媒体等平台发表的意见里
 
-也有一些
+也有一些内容
 
-令我作为创作者的身份认同产生动摇
+令我作为创作者的自我认同产生了动摇
 
 为了让自己稍微冷静下来
 
-我曾与社交媒体保持了一定距离
+我曾与社交媒体保持了一段距离
 
 <br>
 
@@ -140,37 +141,13 @@ entities:
 <br>
 
 
-认真思考之后
+这也成了一个契机
 
-什么是创作
+让我静下心来认真重新思考
 
-作为创作者应该怎么做
+创作究竟是什么
 
-这也成为了让我重新思考这些问题的契机
-
-<br>
-
-
-
-<br>
-
-
-
-希望能将这些思考连接到
-
-更好的创作上
-
-
-一件一件地
-
-努力
-
-继续走下去
-
-<br>
-
-
-
+作为创作者又该如何去做
 
 <br>
 
@@ -180,18 +157,42 @@ entities:
 
 
 
+为了能化作
+
+更好的创作
+
+
+我想脚踏实地、一件一件地
+
+不断努力
+
+继续前行
+
 <br>
 
 
-大家通过推文、博客评论
+
+
+<br>
+
+
+
+<br>
+
+
+
+<br>
+
+
+通过推文、博客评论
 
 以及书信等方式
 
-为我担心
+关心我
 
 鼓励我
 
-向我送上温暖话语
+向我送上温暖话语的各位
 
 <br>
 
@@ -202,7 +203,7 @@ entities:
 
 
 
-让大家担心了
+让大家操心了
 
 
 <br>
@@ -223,13 +224,13 @@ entities:
 <br>
 
 
-作为创作者发声
+怀着作为创作者持续发声
 
 以及
 
-想要培养未来创作者
+想要培养未来创作者的
 
-这样的心愿
+这份心愿
 
 
 
@@ -238,19 +239,15 @@ entities:
 
 
 
-重新
-    
-也会开展社交媒体上的活动
+我将重新
+
+开展社交媒体上的活动
 
 并且
 
-我也想把宝可梦粉丝们联系起来
+我也希望能把宝可梦粉丝们联系起来
 
-不断扩大这份圈子
-
-<br>
-
-
+不断扩大这份情谊的圈子
 
 <br>
 
@@ -271,11 +268,15 @@ entities:
 <br>
 
 
-Pokémon GO
+
+<br>
+
+
+《Pokémon GO》
 
 以超乎想象的势头
 
-诞生在了世上
+降生在了这个世界上
 
 <br>
 
@@ -296,9 +297,9 @@ Pokémon GO
 <br>
 
 
-不过
-        
-Pokémon GO
+然而
+
+《Pokémon GO》
 
 才刚刚诞生
 
@@ -314,29 +315,29 @@ Pokémon GO
 
 
 
-宝可梦粉丝们
+我相信
+
+
+只要宝可梦粉丝们
 
 
 以及玩家们
 
 
-团结成一体
+团结一心
 
 
 齐心协力
 
 
-让世界朝着更好的方向
-
-
-我相信我们能够推动它
+就能推动世界朝着更好的方向前进
 
 
 
-与大家一起
+如果能与大家一起
 
 
-如果能够引领它向前
+引领它走向更好的未来
 
 
 我将不胜荣幸
@@ -348,7 +349,7 @@ Pokémon GO
 
 
 
-希望所有人都能获得幸福
+愿所有人都能获得幸福
 
 
 <br>
@@ -361,7 +362,7 @@ Pokémon GO
 <br>
 
 
-大家
+各位
 
 今后也
 

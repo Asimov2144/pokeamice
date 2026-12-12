@@ -38,10 +38,10 @@ entities:
   - 電視遊戯大全
   - 宝可梦中心
   organizations:
-  - 株式会社ポケモン
-  - 株式会社クリーチャーズ
-  - 任天堂株式会社
-  - 株式会社ゲームフリーク
+  - 宝可梦公司
+  - Creatures
+  - 任天堂
+  - Game Freak
 parallel_items:
 - type: image
   src: /assets/img/interviews/2012-05-01-ishihara-corporate/ttl_interview.jpg

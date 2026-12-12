@@ -29,8 +29,16 @@ source:
 original_link: https://corporate.pokemon.co.jp/topics/detail/t-3/
 summary: 文章介绍《宝可梦 Smile》：通过摄像头监测刷牙，让宝可梦陪伴孩子养成刷牙习惯。该作由株式会社宝可梦与LITALICO共同开发，插画由卡娜赫拉绘制，支持12种语言，在全球150多个国家和地区上线。
 entities:
-  people: []
-  works: []
+  people:
+  - 卡娜赫拉
+  - 前田高志
+  - 里谷玲央
+  works:
+  - 宝可梦 Smile
+  organizations:
+  - 宝可梦公司
+  - LITALICO
+  - NASU
 workflow:
   fetch: live
   translation: deepseek-chat

@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 217
-gf_entry_title: 【公告】2011年宝可梦中心脸书页面
+gf_entry_title: 【公告】宝可梦中心东京 Facebook 官方页面限时开放
 gf_archive: 2011-12
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 增田顺一向读者送上年末问候，并介绍限时开放的宝可梦中心东京脸书官方页面与抽奖活动。
-gf_translation_title: 【公告】2011年宝可梦中心脸书页面
-gf_translation_summary: 增田顺一向读者送上年末问候，并介绍限时开放的宝可梦中心东京脸书官方页面与抽奖活动。
+summary: 增田顺一向读者送上年末问候，并介绍限时开放的宝可梦中心东京 Facebook 官方页面、自己在页面上畅谈宝可梦中心的内容，以及点赞抽皮卡丘周边的活动。
+gf_translation_title: 【公告】宝可梦中心东京 Facebook 官方页面限时开放
+gf_translation_summary: 增田顺一向读者送上年末问候，并介绍限时开放的宝可梦中心东京 Facebook 官方页面、自己在页面上畅谈宝可梦中心的内容，以及点赞抽皮卡丘周边的活动。
 search: true
 source:
   title: 増田部長のめざめるパワー 第217回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/12/index.html
   source_type: official_blog
 gf_archive_id: masuda-217
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -38,6 +38,7 @@ entities:
     - "增田顺一"
   organizations:
     - "Game Freak"
+    - "宝可梦中心东京"
 
 ---
 
@@ -45,23 +46,23 @@ entities:
 
 ## 中文译文
 
-大家！！
+各位！！
 
-这一年来也承蒙大家多方关照。
+今年一整年也承蒙大家多多关照。
 
-现在，宝可梦中心东京的 Facebook 官方页面正在限时开放，
+目前，宝可梦中心东京的 Facebook 官方页面正在限时开放，
 
-我还在这里热情地聊了聊宝可梦中心（笑）。
+我在上面热情地聊了聊宝可梦中心（笑）。
 
 [http://www.facebook.com/pokemoncentertokyo.official](http://www.facebook.com/pokemoncentertokyo.official)
 
-请一定去读一读！！
+请一定要去读一读！！
 
-啊，官方页面本身也别忘了点个“赞”哦！！
+啊，也别忘了给官方页面本身点个“赞”哦！！
 
 还有机会抽中皮卡丘周边！！
 
-[http://www.pokemon.co.jp/info/2011/11/111107_p01.html](https://web.archive.org/web/20111210174955/http://www.pokemon.co.jp/info/2011/11/111107_p01.html)。
+[http://www.pokemon.co.jp/info/2011/11/111107_p01.html](https://web.archive.org/web/20111210174955/http://www.pokemon.co.jp/info/2011/11/111107_p01.html)
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

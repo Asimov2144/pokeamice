@@ -50,7 +50,7 @@ entities:
   organizations:
   - Official髭男dism
   - Billboard JAPAN
-  - 株式会社ポケモン
+  - 宝可梦公司
 topics:
 - 音乐制作
 - 音乐与演出

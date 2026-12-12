@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 223
-gf_entry_title: 【电影资讯】2012年宝可梦双片上映
+gf_entry_title: 【电影资讯】宝可梦电影15周年豪华双片联映
 gf_archive: 2012-03
 gf_categories:
 - お知らせ
 - ポケモン
-summary: 宝可梦电影迎来15周年纪念，酋雷姆、凯路迪欧与美洛耶塔将在豪华双片联映中登场，7月14日上映。
-gf_translation_title: 【电影资讯】2012年宝可梦双片上映
-gf_translation_summary: 宝可梦电影迎来15周年纪念，酋雷姆、凯路迪欧与美洛耶塔将在豪华双片联映中登场，7月14日上映。
+summary: 增田顺一介绍将于7月14日上映的宝可梦电影15周年纪念豪华双片联映《酋雷姆VS圣剑士凯路迪欧》与《美洛耶塔的闪亮音乐会》，并表达对新登场宝可梦凯路迪欧与美洛耶塔的期待。
+gf_translation_title: 【电影资讯】宝可梦电影15周年豪华双片联映
+gf_translation_summary: 增田顺一介绍将于7月14日上映的宝可梦电影15周年纪念豪华双片联映《酋雷姆VS圣剑士凯路迪欧》与《美洛耶塔的闪亮音乐会》，并表达对新登场宝可梦凯路迪欧与美洛耶塔的期待。
 search: true
 source:
   title: 増田部長のめざめるパワー 第223回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2012/03/index.html
   source_type: official_blog
 gf_archive_id: masuda-223
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -48,37 +48,38 @@ entities:
 
 ## 中文译文
 
-今年的电影也很期待！！
+今年的电影也让人好期待！！
 
 15周年纪念超大作！
 
 《酋雷姆VS圣剑士凯路迪欧》
 
-以及，同时上映的
+以及同时上映的
 
 《美洛耶塔的闪亮音乐会》
 
 今年是豪华双片联映！
 
-说到双片联映，总觉得让人想起过去。
+说到双片联映，总让人不禁回想起从前。
 
 真怀念啊！
 
-首次登场的新宝可梦，凯路迪欧和美洛耶塔，
+首次登场的新宝可梦——凯路迪欧和美洛耶塔，
 
 究竟会是怎样的宝可梦呢？？
 
-会怎样动起来呢？
+动起来会是什么样子呢？
 
-会讲述怎样的故事呢？
+又会展开怎样的故事呢？
 
-7月14日（星期六）上映！
+将于7月14日（周六）上映！
 
-我现在就已经开始期待了！！
+我现在就已经满怀期待了！！
 
-大家也敬请期待！！！
+大家也敬请期待吧！！！
 
-下回再见噜！
+Ciao！
+
 宝可梦电影官方网站：
 
 [http://www.pokemon-movie.jp/](http://www.pokemon-movie.jp/)

@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年宝可梦GO咨询
+title: 【活动】2016年《Pokémon GO》咨询指南
 date: '2016-08-12'
 permalink: /gamefreak-director/lineblog-5460146/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 5460146
-gf_entry_title: 【活动】2016年宝可梦GO咨询
+gf_entry_title: 【活动】2016年《Pokémon GO》咨询指南
 gf_original_title: Pokémon GOへのお問い合わせ
 gf_archive: 2016-08
 gf_categories:
 - お知らせ
 gf_source_tags: []
-gf_translation_title: 【活动】2016年宝可梦GO咨询
+gf_translation_title: 【活动】2016年《Pokémon GO》咨询指南
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一说明个人博客暂不处理宝可梦GO咨询，并引导玩家前往官方帮助网站、临时热线及安全指南。
-description: 增田顺一说明个人博客暂不处理宝可梦GO咨询，并引导玩家前往官方帮助网站、临时热线及安全指南。
+translation_status: proofread
+summary: 增田顺一说明个人博客因无法妥善承接《Pokémon GO》相关意见而暂时关闭评论，并引导玩家前往Niantic官方帮助网站、宝可梦官网临时热线及安全游玩指南与常见问题页面查询。
+description: 增田顺一说明个人博客因无法妥善承接《Pokémon GO》相关意见而暂时关闭评论，并引导玩家前往Niantic官方帮助网站、宝可梦官网临时热线及安全游玩指南与常见问题页面查询。
 search: true
 source:
   title: 増田順一 公式ブログ · Pokémon GOへのお問い合わせ
@@ -35,9 +35,13 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - Pokémon GO
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦公司
+  - Niantic
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
@@ -45,19 +49,19 @@ entities:
 
 这个博客是
 
-为了广泛传达
+为了广泛分享
 
 创作的方法
 
-以及创作者日常的思考等等
+以及创作者日常的想法等，
 
-希望能够培养
+希望能借此带大家体会
 
-对创作的乐趣和
+创作的乐趣，
 
-丰富的感受力
+并培养丰富的感受力，
 
-所以由我增田个人创办的</div>
+而由我增田个人创办的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br>
 
 
@@ -67,40 +71,40 @@ entities:
 <br>
 
 
-关于宝可梦 GO
+关于《Pokémon GO》，
 
-我作为宝可梦公司的增田
+我是以宝可梦公司增田的身份
 
-参与了世界观构建、游戏设计
+协助参与了世界观构建、游戏设计、
 
-音乐、音效等方面的开发工作
+音乐与音效等方面的
 
-不过</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">正如之前所写</div>
+开发工作，但</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">正如前文所述，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这个博客</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">是由我个人运营的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以大家的意见
+<div class="gf-lineblog-line gf-lineblog-line--center">是由我个人运营的，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">因此大家的意见
 
-很难以建设性的方式
+难以以建设性的方式
 
-加以接受</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也无法进行处理</div>
+得到妥善承接，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也无法予以处理</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">和各方进行了商量之后</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家的评论留言</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">将暂时停止开放</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">经与各方商议后，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位的评论留言功能</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">将暂时关闭</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦 GO 的开发与运营
+<div class="gf-lineblog-line gf-lineblog-line--center">《Pokémon GO》的开发与运营
 
-将由
+由
 
-Niantic, Inc.负责
+Niantic, Inc.负责，
 
-给您添麻烦了，还请关于支持信息的各项内容
+给您添麻烦了，有关支持信息的一切事宜，
 
-查看由
+还请前往查看由
 
 Niantic, Inc.运营的
 
@@ -110,13 +114,13 @@ Niantic, Inc.运营的
 <br>
 
 
-※如需咨询
+※如需咨询，
 
-请从<a class="gf-lineblog-source-link" href="https://support.pokemongo.nianticlabs.com/hc/ja" target="_blank" rel="noopener">帮助网站</a>右上角的
+请点击<a class="gf-lineblog-source-link" href="https://support.pokemongo.nianticlabs.com/hc/ja" target="_blank" rel="noopener">帮助网站</a>右上角的
 
 【提交请求】
 
-进行
+进行提交
 <br>
 
 
@@ -124,39 +128,39 @@ Niantic, Inc.运营的
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">另外</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">在我写这篇博客的时候</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">另外，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">截至我撰写这篇博客时，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">宝可梦官方网站上
 
-也设置了
+也设有
 
-宝可梦 GO 临时热线</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以在这里
+《Pokémon GO》临时热线，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">特此一并
 
-也向大家介绍一下</div>
+向大家介绍</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↓</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://www.pokemongo.jp/support/" target="_blank" rel="noopener">宝可梦 GO 临时热线</a></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="http://www.pokemongo.jp/support/" target="_blank" rel="noopener">《Pokémon GO》临时热线</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">为了让大家愉快又安全地游玩</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">为了让大家愉快又安全地游玩，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">相关指南</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">请看这里</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">请见此处</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↓</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://web.archive.org/web/20160812083509/http://www.pokemongo.jp/guideline/" target="_blank" rel="noopener">指南</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这是一款什么样的应用？</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">关于安全措施等内容</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">安全措施等相关说明</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">请从这里查看</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">↓</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://web.archive.org/web/20160818191800/http://www.pokemongo.jp/faq/" target="_blank" rel="noopener">常见问题</a></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">还请大家理解并予以协助</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">拜托了</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">敬请大家理解与配合，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">拜托各位了</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">增田顺一</div>

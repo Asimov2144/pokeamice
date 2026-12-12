@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【日记】2016旧金山灯塔之旅
+title: 【日记】2016年旧金山灯塔之旅
 date: '2016-10-03'
 permalink: /gamefreak-director/lineblog-7743977/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 7743977
-gf_entry_title: 【日记】2016旧金山灯塔之旅
+gf_entry_title: 【日记】2016年旧金山灯塔之旅
 gf_original_title: LightHouse
 gf_archive: 2016-10
 gf_categories:
 - 日記
 gf_source_tags: []
-gf_translation_title: 【日记】2016旧金山灯塔之旅
+gf_translation_title: 【日记】2016年旧金山灯塔之旅
 translation_available: true
-translation_status: openai-machine-translated
-summary: 为迎接媒体采访，增田顺一在旧金山观光，探访灯塔、博物馆，品尝当地牡蛎并为接下来的工作补充能量。
-description: 为迎接媒体采访，增田顺一在旧金山观光，探访灯塔、博物馆，品尝当地牡蛎并为接下来的工作补充能量。
+translation_status: proofread
+summary: 为迎接接下来的美国媒体采访，增田顺一在周日游览旧金山一带倒时差，驱车探访雷斯角灯塔、金门大桥与华特·迪士尼博物馆，并品尝当地牡蛎和最爱的龙虾补充能量。
+description: 为迎接接下来的美国媒体采访，增田顺一在周日游览旧金山一带倒时差，驱车探访雷斯角灯塔、金门大桥与华特·迪士尼博物馆，并品尝当地牡蛎和最爱的龙虾补充能量。
 search: true
 source:
   title: 増田順一 公式ブログ · LightHouse
@@ -35,31 +35,33 @@ source:
 entities:
   people:
   - 增田顺一
+  - 华特·迪士尼
   organizations:
   - Game Freak
   - LINE BLOG
+  - 任天堂
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">旧金山是星期日</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">旧金山正值星期日</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">为了迎接明天开始的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">媒体采访</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">去观光对付时差（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">媒体采访，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">出门观光倒时差（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">这次住的酒店</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也在任天堂公司附近的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">Palo Alto地区</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">同样选在任天堂附近的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">帕洛阿尔托（Palo Alto）一带</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从那里一路向北</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">从那里一路北上，</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">来到了这里！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/001-ab7fc63cc4.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/001-ab7fc63cc4.webp" alt="" loading="lazy" width="1136" height="852"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">站在高处，脸都僵了（笑）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">站在高处，表情都僵住了（笑）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">没想到</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这里就是</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这里居然是</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/002-46b776a4a1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/002-46b776a4a1.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
 灯塔！
@@ -76,7 +78,7 @@ Point Reyes LightHouse!
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/003-44aa6cbbe6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/003-44aa6cbbe6.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-在300多级台阶的尽头！
+就在300多级台阶的尽头！
 
 
 <br>
@@ -87,8 +89,8 @@ Point Reyes LightHouse!
 
 
 
-为了看这座灯塔
-从酒店花了3个多小时
+为了看这座灯塔，
+从酒店出发花了3个多小时
 终于抵达了！
 
 <br>
@@ -98,7 +100,7 @@ Point Reyes LightHouse!
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/004-4f45b46771.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/004-4f45b46771.webp" alt="" loading="lazy" width="1136" height="840"></a></figure>
 
-一路上还有牛，也有绝美的景色，可看的东西多得不得了！
+沿途还能看到牛群和绝美的风景，一路上亮点满满！
 
 
 <br>
@@ -110,9 +112,9 @@ Point Reyes LightHouse!
 
 
 
-灯塔本身也建在相当高的地方
-真佩服他们居然能在这种地方造灯塔
-一直感叹不已！
+灯塔本身也建在相当高的地方，
+真佩服前人居然能在这种地方建起灯塔，
+令人赞叹不已！
 
 <br>
 
@@ -123,13 +125,13 @@ Point Reyes LightHouse!
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/005-e2833e8f37.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/005-e2833e8f37.webp" alt="" loading="lazy" width="621" height="840"></a></figure>
 
-在这么强的风和这么高的地方
+在这么大的强风和这么高的地方
                     <br>
 
 
-造东西……
-肯定非常辛苦
-真的很厉害
+进行建造……
+一定非常辛苦，
+真的很了不起
 
 
 <br>
@@ -141,9 +143,9 @@ Point Reyes LightHouse!
 
 
 
-感动完了
-肚子也饿了
-于是去吃午餐（笑）
+感动过后
+肚子也饿了，
+于是去吃午饭（笑）
 
 <br>
 
@@ -162,7 +164,7 @@ Point Reyes LightHouse!
 
 
 
-想吃点这片土地上的东西
+想尝尝当地的特色美食，
 于是点了牡蛎！
 
 <br>
@@ -172,21 +174,21 @@ Point Reyes LightHouse!
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/006-37ea75003b.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/006-37ea75003b.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-三种都好吃到不得了！
+三种都好吃得不得了！
 
 <br>
 
 
-                有位
+                说来也巧，
             
-吃午餐的时候
+吃午饭的时候
 一位老爷爷
-告诉我有个有趣的东西……
+告诉我附近有个有趣的东西……
 
 <br>
 
 
-去看看！
+去看了看！
 
 <br>
 
@@ -195,7 +197,7 @@ Point Reyes LightHouse!
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/007-7e54e2bcf3.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/007-7e54e2bcf3.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-沉船？好像是观光名胜……虽然我也不太明白（笑）
+搁浅的沉船？听说是个观光名胜……虽然我也没太搞懂（笑）
 
 <br>
 
@@ -207,8 +209,8 @@ Point Reyes LightHouse!
 
 
 
-                稀里糊涂地
-来到了旧金山
+                就这样一头雾水地
+前往了旧金山
 市中心（笑）
 
 <br>
@@ -232,12 +234,12 @@ Point Reyes LightHouse!
 
 
 
-金门大桥
-果然还是那么稳！
+百看不厌的
+金门大桥！
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/008-006d9942e1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/008-006d9942e1.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-不管来多少次，我都最喜欢这座桥！
+无论来多少次，我都最喜欢这座桥！
 
 <br>
 
@@ -247,9 +249,9 @@ Point Reyes LightHouse!
 
 
 
-附近的
-华特迪士尼博物馆
-我也去逛了逛！
+附近还有
+华特·迪士尼博物馆，
+我也去逛了逛哦！
 
 <br>
 
@@ -268,10 +270,10 @@ Point Reyes LightHouse!
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/7743977/011-98da2e6a1d.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/7743977/011-98da2e6a1d.webp" alt="" loading="lazy" width="1136" height="852"></a></figure>
 
-当然了解了米老鼠诞生的故事
-也充分感受到
-华特迪士尼先生
-超级制作人的一面！
+米老鼠诞生的故事自不必说，
+我也深切体会到了
+华特·迪士尼先生
+作为超级制作人的非凡功力！
 
 <br>
 
@@ -280,20 +282,16 @@ Point Reyes LightHouse!
 <br>
 
 
-我原以为
-哥哥才是实业家
-没想到他本人也是
-非常了不起的实业家
-以前完全不知道
+我原本以为
+只有他哥哥是实业家，
+没想到他本人也是位
+非常了不起的实业家，
+以前完全不知道呢
 
 <br>
 
 
-学到了很多东西！
-
-<br>
-
-
+学到了好多东西！
 
 <br>
 
@@ -303,12 +301,16 @@ Point Reyes LightHouse!
 
 
 
+<br>
+
+
+
 
 <br>
 
 
 
-然后……
+接着……
 今晚的晚餐
 
 <br>
@@ -324,8 +326,8 @@ Point Reyes LightHouse!
 
 
 为了迎接明天开始的
-媒体采访
-吃了我最喜欢、能为自己补充能量的食物！
+媒体采访，
+享用了一顿最爱吃、能带来满满能量的大餐！
 
 <br>
 
@@ -352,8 +354,8 @@ Point Reyes LightHouse!
 
 
 
-好了
-从明天开始的两天
+好了，
+明天起的两天，
 
 
 
@@ -362,12 +364,8 @@ Point Reyes LightHouse!
 
 <br>
 
-因为已经储备好能量了
-我会全力以赴！！
-
-<br>
-
-
+能量已经蓄满，
+我要火力全开加油啦！！
 
 <br>
 
@@ -377,7 +375,11 @@ Point Reyes LightHouse!
 
 
 
-下回再见！
+<br>
+
+
+
+Ciao！
 <br></div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

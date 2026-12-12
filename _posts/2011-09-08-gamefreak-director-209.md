@@ -14,14 +14,14 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 209
-gf_entry_title: 【音乐现场】MTM演奏三首宝可梦乐曲
+gf_entry_title: 【音乐现场】MTM 演奏三首宝可梦乐曲
 gf_archive: 2011-09
 gf_categories:
 - ポケモン
 - 音楽
-summary: 增田回顾MTM现场演奏三首宝可梦乐曲，竹兰与比克提尼相关曲目接连登场，现场气氛十分热烈。
-gf_translation_title: 【音乐现场】MTM演奏三首宝可梦乐曲
-gf_translation_summary: 增田回顾MTM现场演奏三首宝可梦乐曲，竹兰与比克提尼相关曲目接连登场，现场气氛十分热烈。
+summary: 增田顺一回顾9月4日 MTM 现场演奏的三首宝可梦乐曲，涵盖早年为中川翔子创作的曲目、竹兰主题曲，以及比克提尼登场的传说的宝可梦对战曲。
+gf_translation_title: 【音乐现场】MTM 演奏三首宝可梦乐曲
+gf_translation_summary: 增田顺一回顾9月4日 MTM 现场演奏的三首宝可梦乐曲，涵盖早年为中川翔子创作的曲目、竹兰主题曲，以及比克提尼登场的传说的宝可梦对战曲。
 search: true
 source:
   title: 増田部長のめざめるパワー 第209回
@@ -29,8 +29,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2011/09/index.html
   source_type: official_blog
 gf_archive_id: masuda-209
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 3
 glossary_missing_targets: []
 entities:
@@ -38,7 +38,7 @@ entities:
     - "增田顺一"
     - "中川翔子"
   works:
-    - "宝可梦冲刺赛"
+    - "宝可梦 Smash"
     - "宝可梦☆星期天"
   organizations:
     - "Game Freak"
@@ -51,43 +51,43 @@ entities:
 
 ## 中文译文
 
-9月4日的MTM演出，大家都看了吗！？
+9月4日的 MTM 现场演出，大家都看了吗！？
 
 竟然演奏了三首曲子！
 
-那还是《宝可梦冲刺！》叫作《宝可梦☆星期天》的年代。
+那还是《宝可梦 Smash！》叫作《宝可梦☆星期天》的时候。
 
-翔子来到了GAME FREAK，
+翔子来到 GAME FREAK，
 
 拜托我给她写一首曲子！
 
-于是我写了一首曲子，
+于是当时我写了一首曲子，
 
-那首曲子在MTM现场演奏了！
+那首曲子这次在 MTM 现场演出上演奏了！
 
 接下来是大家熟悉的（？）
 
-MTM with バトルウーマンM，演奏竹兰的曲子。
+由 MTM with Battle Woman M 演奏的竹兰主题曲。
 
 然后，最后是……
 
-连比克提尼也登场了，演奏传说宝可梦对战的曲子。
+比克提尼也登台亮相，演奏了传说的宝可梦对战曲。
 
 连孩子们都吓了一跳。
 
-超级电子乐（笑）
+超级电子乐（笑）。
 
-现场肯定很热烈！！大概吧。
+现场气氛肯定非常热烈！！大概吧。
 
-翔子还把它发到博客上了哦！！
+翔子也把这件事发到博客上了哦！！
 
 [http://ameblo.jp/nakagawa-shoko/entry-11008093892.html](http://ameblo.jp/nakagawa-shoko/entry-11008093892.html)
 
 [http://ameblo.jp/nakagawa-shoko/entry-11008070267.html](http://ameblo.jp/nakagawa-shoko/entry-11008070267.html)
 
-太开心了！
+真开心！
 
-下回再见呀！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

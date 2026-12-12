@@ -48,8 +48,8 @@ entities:
   - 宝可梦 红·绿
   - 宝可梦 X·Y
   organizations:
-  - GAME FREAK
-  - Nintendo of Europe
+  - Game Freak
+  - 欧洲任天堂
 workflow:
   translation: human-checked
   proofreading: manual-verified

@@ -257,16 +257,16 @@ topics:
 - "本地化"
 entities:
   people:
-  - "大洞翔一"
+  - 大洞翔一
   works:
-  - "Pokémon GO"
-  - "名侦探皮卡丘"
-  - "宝可梦 X·Y"
-  - "宝可梦 剑·盾"
-  - "宝可梦传说 阿尔宙斯"
+  - Pokémon GO
+  - 名侦探皮卡丘
+  - 宝可梦 X·Y
+  - 宝可梦 剑·盾
+  - 宝可梦传说 阿尔宙斯
   organizations:
-  - "株式会社ポケモン"
-  - "Game Freak"
+  - 宝可梦公司
+  - Game Freak
 mentions:
   people:
   - "早川和湖"

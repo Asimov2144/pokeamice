@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年大闹一番来访
+title: 【活动】2016年暴走君与大谷凛香来访
 date: '2016-05-27'
 permalink: /gamefreak-director/lineblog-3702782/
 categories:
@@ -16,18 +16,18 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3702782
-gf_entry_title: 【活动】2016年大闹一番来访
+gf_entry_title: 【活动】2016年暴走君与大谷凛香来访
 gf_original_title: Welcome! あばれる君&りんかちゃん！
 gf_archive: 2016-05
 gf_categories:
 - ポケモン
 - TV
 gf_source_tags: []
-gf_translation_title: 【活动】2016年大闹一番来访
+gf_translation_title: 【活动】2016年暴走君与大谷凛香来访
 translation_available: true
-translation_status: openai-machine-translated
-summary: 大闹一番与琳卡来到 GAME FREAK，分享欢乐时光，并预告电视节目播出日期。
-description: 大闹一番与琳卡来到 GAME FREAK，分享欢乐时光，并预告电视节目播出日期。
+translation_status: proofread
+summary: 增田顺一记录搞笑艺人暴走君与大谷凛香（凛香酱）造访Game Freak录制电视节目《宝可梦之家》的欢乐时光，并预告该期节目将于7月3日播出，有望揭晓Game Freak的秘密与《宝可梦 太阳·月亮》相关内容。
+description: 增田顺一记录搞笑艺人暴走君与大谷凛香（凛香酱）造访Game Freak录制电视节目《宝可梦之家》的欢乐时光，并预告该期节目将于7月3日播出，有望揭晓Game Freak的秘密与《宝可梦 太阳·月亮》相关内容。
 search: true
 source:
   title: 増田順一 公式ブログ · Welcome! あばれる君&りんかちゃん！
@@ -37,14 +37,20 @@ source:
 entities:
   people:
   - 增田顺一
+  - 暴走君
+  - 大谷凛香
+  works:
+  - 宝可梦 太阳·月亮
+  - 宝可梦之家
   organizations:
   - Game Freak
   - LINE BLOG
+  - 东京电视台
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center">没想到！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大闹一番和琳卡酱</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">来到 GAME FREAK 啦！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">暴走君和凛香酱</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">来到Game Freak啦！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/3702782/001-c696ad80b6.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/3702782/001-c696ad80b6.webp" alt="" loading="lazy" width="636" height="850"></a></figure>
@@ -53,19 +59,19 @@ entities:
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">超级开心！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这顶帽子</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">琳卡酱戴着也很合适</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">很可爱，对吧！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">连这顶帽子</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">凛香酱戴着也很合适，</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">好可爱对吧！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><a class="gf-lineblog-source-link" href="https://web.archive.org/web/20160508155956/http://ax-sp.android.tx-bb.com/ax/i/top/program/all/?id=203" target="_blank" rel="noopener">《宝可梦之家》</a></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">将于</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">现正于</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">每周日
 
-早上8点～8点30分
+早上8点至8点30分
 
-在东京电视台系列等频道播出中！
+在东京电视台系列等频道播出！
 
 
 <br>
@@ -84,9 +90,9 @@ entities:
 
 
 
-游戏 FREAK
+两位来访
 
-两位来访的那一期
+Game Freak的那一期节目，
 
 预定于7月3日（周日）播出！
 
@@ -96,10 +102,10 @@ entities:
 <br>
 
 
-GAME FREAK 的秘密
+Game Freak的秘密，
 
-还有《太阳·月亮》的事情
-说不定也能了解到哦！
+还有《宝可梦 太阳·月亮》的相关内容，
+说不定都能了解到哦！
 
 <br>
 
@@ -120,7 +126,7 @@ GAME FREAK 的秘密
 <br>
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

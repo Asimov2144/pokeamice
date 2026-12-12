@@ -14,13 +14,13 @@ tags:
 - 官方博客
 archive_type: gamefreak_director_column
 gf_entry_no: 146
-gf_entry_title: 【旅游排行】2008年东京宝可梦中心走红
+gf_entry_title: 【旅游排行】宝可梦中心东京位列2008热门景点第3
 gf_archive: 2009-04
 gf_categories:
 - 日記
-summary: 宝可梦中心东京在外国游客喜爱的日本景点中排名第三，增田得知这一消息后非常开心，并分享了完整的前二十名榜单。
-gf_translation_title: 【旅游排行】2008年东京宝可梦中心走红
-gf_translation_summary: 宝可梦中心东京在外国游客喜爱的日本景点中排名第三，增田得知这一消息后非常开心，并分享了完整的前二十名榜单。
+summary: 宝可梦中心东京在 TripAdvisor 统计的“2008年外国游客想去的日本旅游景点”榜单中排名第3，增田顺一得知后十分欣喜，并分享了完整的前20名榜单。
+gf_translation_title: 【旅游排行】宝可梦中心东京位列2008热门景点第3
+gf_translation_summary: 宝可梦中心东京在 TripAdvisor 统计的“2008年外国游客想去的日本旅游景点”榜单中排名第3，增田顺一得知后十分欣喜，并分享了完整的前20名榜单。
 search: true
 source:
   title: 増田部長のめざめるパワー 第146回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/04/index.html
   source_type: official_blog
 gf_archive_id: masuda-146
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 1
 glossary_missing_targets: []
 entities:
@@ -45,57 +45,59 @@ entities:
 
 ## 中文译文
 
-听说，在“外国人想去的日本旅游景点2008”中，排名第3！
+祝贺！宝可梦中心东京！
 
-这是根据 TripAdvisor 网站上用户的使用动向统计出来的。
+听说它在“2008年外国人想去的日本旅游景点”中排名第3！
+
+据说是根据 TripAdvisor 网站上用户的使用动向统计出来的。
 
 ■2008年外国人关注度较高的旅游景点综合排名
 
-1　　筑地市场　东京都 / 中央区
+1. 筑地市场（东京都 / 中央区）
 
-2　　东京迪士尼乐园　千叶县 / 浦安市
+2. 东京迪士尼乐园（千叶县 / 浦安市）
 
-3　　宝可梦中心东京　东京都 / 港区
+3. 宝可梦中心东京（东京都 / 港区）
 
-4　　六本木新城　东京都 / 港区
+4. 六本木新城（东京都 / 港区）
 
-5　　东京迪士尼海洋　千叶县 / 浦安市
+5. 东京迪士尼海洋（千叶县 / 浦安市）
 
-6　　浅草寺 浅草观音堂　东京都 / 台东区
+6. 浅草寺 浅草观音堂（东京都 / 台东区）
 
-7　　金阁寺　京都府 / 京都市
+7. 金阁寺（京都府 / 京都市）
 
-8　　伏见稻荷大社　京都府 / 京都市
+8. 伏见稻荷大社（京都府 / 京都市）
 
-9　　Spa World　大阪府 / 大阪市
+9. Spa World（大阪府 / 大阪市）
 
-10　　日本环球影城　大阪府 / 大阪市
+10. 日本环球影城（大阪府 / 大阪市）
 
-11　　大江户温泉物语　东京都 / 江东区
+11. 大江户温泉物语（东京都 / 江东区）
 
-12　　清水寺　京都府 / 京都市
+12. 清水寺（京都府 / 京都市）
 
-13　　Spa LaQua　东京都 / 文京区
+13. Spa LaQua（东京都 / 文京区）
 
-14　　大阪城　大阪府 / 大阪市
+14. 大阪城（大阪府 / 大阪市）
 
-15　　明治神宫　东京都 / 新宿区
+15. 明治神宫（东京都 / 新宿区）
 
-16　　宝川温泉　群马县 / 水上町
+16. 宝川温泉（群马县 / 水上町）
 
-17　　海游馆　大阪府 / 大阪市
+17. 海游馆（大阪府 / 大阪市）
 
-18　　四天王寺　大阪府 / 大阪市
+18. 四天王寺（大阪府 / 大阪市）
 
-19　　北海道神宫　北海道 / 札幌市
+19. 北海道神宫（北海道 / 札幌市）
 
-20　　新宿御苑　东京都 / 新宿区
+20. 新宿御苑（东京都 / 新宿区）
 
-信息：TripAdvisor [http://www.tripadvisor.jp/HotSpotsJapan](http://www.tripadvisor.jp/HotSpotsJapan)
+信息来源：TripAdvisor [http://www.tripadvisor.jp/HotSpotsJapan](http://www.tripadvisor.jp/HotSpotsJapan)
 
 真是件让人特别开心的事呢。
 
-那么，拜拜！
+那么，再见！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

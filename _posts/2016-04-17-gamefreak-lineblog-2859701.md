@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【活动】2016年名古屋签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在名古屋宝可梦中心举办签名会，与到场玩家合影、交流并签名，记录现场的温暖时光。
-description: 增田顺一在名古屋宝可梦中心举办签名会，与到场玩家合影、交流并签名，记录现场的温暖时光。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心名古屋举办签名会，与清晨冒雨赶来松坂屋楼顶的400多位玩家合影留念，并为100位中选者签名交流，被现场大家的温暖深深感动。
+description: 增田顺一在宝可梦中心名古屋举办签名会，与清晨冒雨赶来松坂屋楼顶的400多位玩家合影留念，并为100位中选者签名交流，被现场大家的温暖深深感动。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンターナゴヤ
@@ -38,6 +38,9 @@ entities:
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心名古屋
+  events:
+  - 宝可梦中心名古屋签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -46,29 +49,29 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从早上开始雨也大，风也大</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">抽签地点又是在松坂屋的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">屋顶，实在有点担心……</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一早起就风大雨大</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">抽选地点又设在松坂屋的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">楼顶，实在让人担心……</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">马上</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">前往屋顶
+<div class="gf-lineblog-line gf-lineblog-line--center">赶紧</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">前往楼顶
     <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2859701/001-52f27e35dd.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2859701/001-52f27e35dd.webp" alt="" loading="lazy" width="379" height="582"></a></figure></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">（还有皮卡丘！）</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">（皮卡丘也在！）</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">上午10:30</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">一到屋顶！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一来到楼顶！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2859701/002-70162ccfcd.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2859701/002-70162ccfcd.webp" alt="" loading="lazy" width="1136" height="272"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家竟然有400多人！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">竟聚集了400多位朋友！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">而且</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">居然没下雨！！</div>
@@ -200,25 +203,25 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2859701/015-164cce8d42.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2859701/015-164cce8d42.webp" alt="" loading="lazy" width="639" height="852"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">各位</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">冒着雨</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">从早上就赶来</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢你们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">一大早就赶过来</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢大家！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">能见到大家，我很开心！</div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">能见到大家真开心！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">然后</div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
+<div class="gf-lineblog-line gf-lineblog-line--center">接着</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">下午1:00</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">签名会开始！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">签名会正式开始！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2859701/016-a0cce7b3be.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2859701/016-a0cce7b3be.webp" alt="" loading="lazy" width="875" height="707"></a></figure>
 
 
         和上次一样
-这样的话未免太单调了……
+光看这样未免太单调了……
 
 <br>
 
@@ -226,9 +229,9 @@ entities:
 
 <br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这次也想把签名会的现场</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">告诉大家</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">所以得到了大家的配合！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这次也想把签名会的现场情形</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">分享给大家</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">于是得到了大家的配合！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/2859701/017-6fd31266a1.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/2859701/017-6fd31266a1.webp" alt="" loading="lazy" width="924" height="688"></a></figure></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -244,12 +247,12 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">没抽中的朋友们</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">也来宝可梦中心</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">玩了</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">谢谢你们！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">没抽中的朋友</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">也特地来到</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">宝可梦中心玩</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">真的很感谢你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">如果大家哪怕能感到一点开心</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">哪怕能让大家玩得开心一点点</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">我就很高兴了！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -261,17 +264,17 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center">各位朋友</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">真的非常感谢你们！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">这次在签名会期间</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">听说有人的生日时</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家还会为他鼓掌</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">大家的温暖让我深受感动！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这次签名会进行中</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">遇到有人过生日时</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">大家都会纷纷鼓掌祝贺</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">这份温暖让我深受感动！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">下次</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">我们再见吧！！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">我们再见哦！！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">下回再见！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

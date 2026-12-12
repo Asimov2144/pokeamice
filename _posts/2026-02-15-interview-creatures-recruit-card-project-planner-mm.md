@@ -37,7 +37,7 @@ summary: Creatures 2027招聘官网专访《Pokémon TCG Pocket》运营企划�
 entities:
   people: []
   works:
-  - Pokémon TCG Pocket
+  - 宝可梦集换式卡牌游戏 Pocket
   - 宝可梦集换式卡牌游戏
 workflow:
   fetch: live

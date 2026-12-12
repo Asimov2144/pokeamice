@@ -18,9 +18,9 @@ gf_entry_title: 【纪念】GAME FREAK成立20周年
 gf_archive: 2009-04
 gf_categories:
 - お知らせ
-summary: 作者感谢玩家一路以来的支持，并回顾 GAME FREAK 二十年来坚持创造有趣作品的心情。
+summary: 增田顺一庆祝 GAME FREAK 成立20周年，感谢玩家一路以来的支持，并表达了今后继续倾力打造有趣作品的决心。
 gf_translation_title: 【纪念】GAME FREAK成立20周年
-gf_translation_summary: 作者感谢玩家一路以来的支持，并回顾 GAME FREAK 二十年来坚持创造有趣作品的心情。
+gf_translation_summary: 增田顺一庆祝 GAME FREAK 成立20周年，感谢玩家一路以来的支持，并表达了今后继续倾力打造有趣作品的决心。
 search: true
 source:
   title: 増田部長のめざめるパワー 第148回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2009/04/index.html
   source_type: official_blog
 gf_archive_id: masuda-148
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 2
 glossary_missing_targets: []
 entities:
@@ -46,29 +46,29 @@ entities:
 
 2009年4月26日！
 
-托大家的福，GAME FREAK迎来了成立20周年！
+托大家的福，GAME FREAK 迎来了成立20周年！
 
-这都要归功于一直支持我们的各位，在此由衷地向大家表示深深的感谢。
+这都要归功于一直支持我们的各位，在此向大家致以由衷而深切的感谢。
 
 谢谢大家！
 
-我们不想让一切止步于创作者自己的自我满足，
+我们不愿止步于创作者单方面的自我满足，
 
-而是希望始终认真思考玩家会如何感到惊讶、如何游玩、如何享受，
+而是希望始终深入思考玩家会如何感到惊喜、如何游玩、如何享受，
 
-并踏踏实实地做好“创作”。
+并扎扎实实地做好“创作”。
 
-今后，我们也会全体员工齐心协力，面向未来不断创造新的乐趣。
+今后，我们全体员工也将齐心协力，面向未来不断创造全新的游玩乐趣。
 
-今后也请期待 GAME FREAK 的作品。
+还请一如既往地期待 GAME FREAK 的作品。
 
-这20年来，为了创造有趣的东西，
+这20年来，为了创造出有趣的作品，
 
-我一直蛮干着向前奔跑，
+我一直拼命地一路狂奔过来，
 
-今后也想继续这样蛮干着跑下去（笑）
+今后也想继续这样拼命地奔跑下去（笑）
 
-下回再见啦！
+Ciao！
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

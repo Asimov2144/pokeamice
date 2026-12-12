@@ -39,7 +39,7 @@ entities:
   - 杉森建
   - 渡边哲也
   works:
-  - ソリティ馬
+  - 纸牌赛马
 workflow:
   fetch: live
   translation: deepseek-chat

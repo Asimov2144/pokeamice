@@ -77,10 +77,10 @@ entities:
   - 西村千奈美
   - 雷蒙德·约翰逊
   works:
-  - 剧场版 宝可梦 超梦的逆袭
+  - 超梦的逆袭
   - 皮卡丘的暑假
   - 宝可梦 红·绿
-  - 宝可梦 动画
+  - 宝可梦 动画系列
   organizations:
   - 东宝
   - 皮卡丘计划98
@@ -89,7 +89,7 @@ entities:
   - 东京电视台
   - 任天堂
   - Creatures
-  - GAME FREAK
+  - Game Freak
   - OLM
   - Media Factory
   - TOMY

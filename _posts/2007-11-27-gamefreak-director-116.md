@@ -18,9 +18,9 @@ gf_entry_title: 【日记】2007年新潟之行
 gf_archive: 2007-11
 gf_categories:
 - 日記
-summary: 增田顺一记录参加新潟朱鹭展览馆活动的经历，感谢当地读者的热情款待，并期待再次品尝新潟的美酒、美食与特产。
+summary: 增田顺一记录赴新潟朱鹭展览馆参加活动的经历，感谢当地人的亲切款待与专程前来的朋友，并期待再次造访新潟品尝美酒佳肴。
 gf_translation_title: 【日记】2007年新潟之行
-gf_translation_summary: 增田顺一记录参加新潟朱鹭展览馆活动的经历，感谢当地读者的热情款待，并期待再次品尝新潟的美酒、美食与特产。
+gf_translation_summary: 增田顺一记录赴新潟朱鹭展览馆参加活动的经历，感谢当地人的亲切款待与专程前来的朋友，并期待再次造访新潟品尝美酒佳肴。
 search: true
 source:
   title: 増田部長のめざめるパワー 第116回
@@ -28,8 +28,8 @@ source:
   archive_url: https://web.archive.org/web/*/https://www.gamefreak.co.jp/blog/dir/2007/11/index.html
   source_type: official_blog
 gf_archive_id: masuda-116
-translation_status: openai-machine-translated
-proofread_confidence: null
+translation_status: proofread
+proofread_confidence: high
 glossary_match_count: 0
 glossary_missing_targets: []
 entities:
@@ -50,27 +50,27 @@ entities:
 
 我在朱鹭展览馆参加了几个活动！
 
-新潟的各位都非常亲切，我玩得很开心。
+新潟的各位都非常亲切，我度过了很开心的时光。
 
 谢谢大家！
 
-还有专程来见我的各位，我心里充满了感激。
+此外，对于专程前来见我的各位，我心里满怀感激。
 
-谢谢大家。
+真的非常感谢。
 
-我混在众多老师当中，显得特别渺小……
+置身于众多老师当中，我一直觉得自己挺渺小的……
 
-今后关于“玩乐”这件事，
+今后在“玩乐”这个领域，
 
-我也想努力成为一名能够被称作专家的人。
+我也想努力做到能被大家称作专家。
 
-天气突然变冷了，我想新潟现在应该已经积雪了吧，
+天气骤然转冷，我想新潟现在应该已经积雪了吧，
 
-为了去吃美味的日本酒、美味的大米、美味的花（菊花），
+为了品尝美味的日本酒、美味的大米、美味的食用花（菊花），
 
-还有虾等新鲜食材，我还想再去新潟玩！！
+还有鲜虾等生鲜刺身，我还想再去新潟玩！！
 
-那么，下次见。
+那么，再见。
 
 
 <details class="gf-director-language"><summary>查看日文原文</summary>

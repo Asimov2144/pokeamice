@@ -23,9 +23,9 @@ gf_categories:
 gf_source_tags: []
 gf_translation_title: 【创作】2016年棱镜塔设计随笔
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在巴黎记录密阿雷市棱镜塔的设计灵感，并为次日的日本博览会拍摄与彩排。
-description: 增田顺一在巴黎记录密阿雷市棱镜塔的设计灵感，并为次日的日本博览会拍摄与彩排。
+translation_status: proofread
+summary: 增田顺一在巴黎埃菲尔铁塔为次日的Japan Expo 2016取景拍照，回顾《宝可梦 X·Y》密阿雷市棱镜塔以埃菲尔铁塔与香水瓶为灵感的设计要求，并晒出彩排前的法式午餐。
+description: 增田顺一在巴黎埃菲尔铁塔为次日的Japan Expo 2016取景拍照，回顾《宝可梦 X·Y》密阿雷市棱镜塔以埃菲尔铁塔与香水瓶为灵感的设计要求，并晒出彩排前的法式午餐。
 search: true
 source:
   title: 増田順一 公式ブログ · Prism Tower
@@ -35,13 +35,18 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦 X·Y
   organizations:
   - Game Freak
   - LINE BLOG
+  events:
+  - Japan Expo 2016
+  - 2016年欧洲杯
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">以巴黎为主题的</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">以巴黎为原型的</div>
 <div class="gf-lineblog-line gf-lineblog-line--center">就是密阿雷市</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
@@ -50,15 +55,15 @@ entities:
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center">棱镜塔的</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">设计灵感</div>
-<div class="gf-lineblog-line gf-lineblog-line--center">就是这个！</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">原型</div>
+<div class="gf-lineblog-line gf-lineblog-line--center">就是这座！</div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
 <div class="gf-lineblog-line gf-lineblog-line--center"><figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4768508/001-d39a299518.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4768508/001-d39a299518.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-现在正值足球欧洲杯2016举办，球挂在那里了！<br>
+现在正值2016年欧洲杯举办期间，塔下挂着一颗大足球！<br>
 
 
-还有奇迹般出现的鸽子（笑）
+还有奇迹般入镜的鸽子（笑）
 
 
 <br>
@@ -68,9 +73,9 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4768508/002-b7ff5c1d90.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4768508/002-b7ff5c1d90.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-第一层那里有个洞
+第一层中间是镂空的，
 
-是我第一次来巴黎时了解到的事！
+这是我第一次来巴黎时才知道的！
 
 
 <br>
@@ -80,7 +85,7 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4768508/003-fcd631e48c.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4768508/003-fcd631e48c.webp" alt="" loading="lazy" width="639" height="852"></a></figure>
 
-即使不加图片特效，也会展现出各种表情！
+就算不加滤镜特效，它也会展现出各种各样的神采！
 
 <br>
 
@@ -107,10 +112,10 @@ entities:
 
 
 
-以香水瓶为灵感
+以香水瓶为意象
 打造一座
-美丽
-柔美
+优美、
+曼妙、
 熠熠生辉的
 美丽高塔！
 
@@ -118,8 +123,8 @@ entities:
 
 
 
-我提出了这样的要求
-请设计师帮忙做出来了！
+我提出了这样的设计要求，
+请设计师帮忙做了出来！
 
 <br>
 
@@ -134,8 +139,8 @@ entities:
 
 
 怎么样？
-是不是觉得
-就是这样的感觉？
+大家是不是也觉得
+很有那种感觉呢？
 
 <br>
 
@@ -151,9 +156,9 @@ entities:
 
 这次
 之所以来到
-埃菲尔铁塔
+埃菲尔铁塔，
 是为了拍摄
-明天日本博览会要用的
+明天Japan Expo要用的
 照片！
 
 <br>
@@ -194,20 +199,21 @@ entities:
 
 <figure class="gf-lineblog-image"><a href="/assets/images/gamefreak-lineblog/4768508/004-773bc7cedd.webp" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-lineblog/4768508/004-773bc7cedd.webp" alt="" loading="lazy" width="1024" height="661"></a></figure>
 
-Citron果汁（现榨柠檬）虽然没喝，但分量就是这么多（笑）
+鲜榨柠檬汁（Citron），一口都还没喝，端上来就只有这么多（笑）
 
-油封鸭肉和四季豆
-
-<br>
+油封鸭腿（Confit de canard）配四季豆
 
 <br>
 
 <br>
 
+<br>
 
-来吧，
-既然补充了能量，
-我要加油去彩排了！
+
+好了，
+能量补充完毕，
+彩排
+加油去啦！
 
 <br>
 
@@ -217,7 +223,7 @@ Citron果汁（现榨柠檬）虽然没喝，但分量就是这么多（笑）
 
 
 
-下回再见！</div>
+Ciao！</div>
 
 <details class="gf-director-language"><summary>查看日文原文</summary>
 

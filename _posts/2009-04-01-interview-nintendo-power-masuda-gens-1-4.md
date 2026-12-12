@@ -50,7 +50,7 @@ entities:
   - 宝可梦 红宝石·蓝宝石
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 original_title: 'Nintendo power Interview: Masuda on Developing Gens 1-4'
 original_link: http://lavacutcontent.com/masuda-interview-pokemon-platinum/
 translator: Poke Amice Studio

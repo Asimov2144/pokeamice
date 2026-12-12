@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】GAME FREAK秘密基地上线
+title: 【工作日志】GAME FREAK 秘密基地上线
 date: '2008-06-17'
 permalink: /gamefreak-staff/entry-76/
 categories:
@@ -32,12 +32,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】GAME FREAK秘密基地上线
+gf_entry_title: 【工作日志】GAME FREAK 秘密基地上线
 gf_original_title: ゲームフリークひみつきち、公開！
-gf_translation_title: 【工作日志】GAME FREAK秘密基地上线
+gf_translation_title: 【工作日志】GAME FREAK 秘密基地上线
 translation_available: true
-summary: Web负责人介绍新开放的GAME FREAK秘密基地，以及可共同绘图的点阵分享和员工日常吐槽功能。
-translation_status: openai-machine-translated
+summary: 网站负责人蟹子介绍全新开放的实验专区“GAME FREAK 秘密基地”，以及首批推出的共同像素绘图博客挂件“点阵分享”和员工每日自言自语吐槽功能。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · ゲームフリークひみつきち、公開！
@@ -51,47 +51,47 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好，我是负责网站工作的カニ子（蟹子）。<br>
+大家好，我是网站负责人カニ子（蟹子）。<br>
 
-从今天起，新增了名为[“GAME FREAK秘密基地”](https://web.archive.org/web/20081015093724/http://secretbase.gamefreak.co.jp/)的<br>
+从今天起，新增了名为[“GAME FREAK 秘密基地”](https://web.archive.org/web/20081015093724/http://secretbase.gamefreak.co.jp/)的<br>
 
 趣味内容！
 
-GAME FREAK秘密基地是 GAME FREAK<br>
+GAME FREAK 秘密基地是 GAME FREAK<br>
 
-将在网站上公开各种实验性内容的实验场。<br>
+在网页上公开各种实验性内容的试验场。<br>
 
-作为第一弹实验内容，我们公开了名为[“点阵分享”](https://web.archive.org/web/20080620063116/http://secretbase.gamefreak.co.jp/dot_share/dot_parts.php)的<br>
+作为第一弹实验内容，我们推出了名为[“点阵分享”](https://web.archive.org/web/20080620063116/http://secretbase.gamefreak.co.jp/dot_share/dot_parts.php)的<br>
 
 博客挂件。
 
-右侧显示的就是点阵分享的实际效果。<br>
+右侧展示的就是“点阵分享”的实物。<br>
 
-现在处于“仅查看模式”，<br>
+这里设置成了“仅浏览模式”，<br>
 
-但平时，前来浏览博客的客人都可以一起点阵绘图，<br>
+不过平时它能让所有来逛博客的访客一起点绘像素，<br>
 
-作为一种能够共同创作图画的小配件来使用。<br>
+作为一个供大家共同画画的小挂件来使用。<br>
 
-点阵分享的说明页面上有示例，请去玩玩看吧。
+“点阵分享”的说明页里有演示示例，欢迎去玩玩看。
 
-另外，我们还在 GAME FREAK秘密基地的首页<br>
+另外，我们还在 GAME FREAK 秘密基地的首页<br>
 
 试着加入了“自言自语吐槽功能”。<br>
 
-可以听到 GAME FREAK 员工每天更新的自言自语，<br>
+大家既能看到 GAME FREAK 员工每日轮换的自言自语，<br>
 
-用户们也可以针对这些内容一起吐槽。<br>
+也能针对这些内容亲自上前吐槽。<br>
 
-有空的时候请来吐槽一下吧。<br>
+有空的时候欢迎来吐个槽吧。<br>
 
-敲敲门，还可以看到大家的吐槽哦。
+敲敲门，也能看到大家的吐槽哦。
 
-以上就是 GAME FREAK 新增趣味内容的消息。<br>
+以上就是关于 GAME FREAK 全新趣味内容的通知。<br>
 
-今后 GAME FREAK 网站也会继续进行各种有趣的实验。<br>
+今后 GAME FREAK 官网也会继续带来各种有趣的实验。<br>
 
-敬请期待喽。
+敬请期待哦。
 
 <br>
 </div>

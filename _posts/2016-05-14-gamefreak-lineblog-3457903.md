@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-director
-title: 【活动】2016年东京湾宝可梦中心签名会
+title: 【活动】2016年宝可梦中心东京湾签名会
 date: '2016-05-14'
 permalink: /gamefreak-director/lineblog-3457903/
 categories:
@@ -15,17 +15,17 @@ tags:
 archive_type: gamefreak_masuda_lineblog
 gf_series: lineblog
 gf_lineblog_id: 3457903
-gf_entry_title: 【活动】2016年东京湾宝可梦中心签名会
+gf_entry_title: 【活动】2016年宝可梦中心东京湾签名会
 gf_original_title: ポケモンセンタートウキョーベイ
 gf_archive: 2016-05
 gf_categories:
 - ポケモンセンター
 gf_source_tags: []
-gf_translation_title: 【活动】2016年东京湾宝可梦中心签名会
+gf_translation_title: 【活动】2016年宝可梦中心东京湾签名会
 translation_available: true
-translation_status: openai-machine-translated
-summary: 增田顺一在宝可梦中心东京湾举行签名会，近四百名粉丝到场，并分享替身与可达鸭主题活动。
-description: 增田顺一在宝可梦中心东京湾举行签名会，近四百名粉丝到场，并分享替身与可达鸭主题活动。
+translation_status: proofread
+summary: 增田顺一在宝可梦中心东京湾举办签名会，近400名粉丝到场支持。当天正值“替身”主题周边发售与“增田的可达鸭”赠送开启，签名台也在粉丝的创意点子下摆满了替身玩偶。
+description: 增田顺一在宝可梦中心东京湾举办签名会，近400名粉丝到场支持。当天正值“替身”主题周边发售与“增田的可达鸭”赠送开启，签名台也在粉丝的创意点子下摆满了替身玩偶。
 search: true
 source:
   title: 増田順一 公式ブログ · ポケモンセンタートウキョーベイ
@@ -35,23 +35,28 @@ source:
 entities:
   people:
   - 增田顺一
+  works:
+  - 宝可梦集换式卡牌游戏
   organizations:
   - Game Freak
   - LINE BLOG
+  - 宝可梦中心东京湾
+  events:
+  - 宝可梦中心东京湾签名会
 ---
 
 <div class="gf-lineblog-line gf-lineblog-line--center"><br></div>
-<div class="gf-lineblog-line gf-lineblog-line--center">今天
+<div class="gf-lineblog-line gf-lineblog-line--center">今天，
 
-增田签名会举行啦！
+增田的签名会顺利举行啦！
 
 
 <br>
 
 
-今天也是“替身”周边的
-发售日，
-当然，可达鸭也有很多！
+今天也是“替身”主题周边的
+发售日，不过
+现场当然也有满满的可达鸭！
 
 <br>
 
@@ -79,7 +84,7 @@ entities:
 
 
 
-“增田的可达鸭”也开始配信啦！
+“增田的可达鸭”也同步开启赠送！
 
 <br>
 
@@ -93,9 +98,9 @@ entities:
 <br>
 
 
-然后是
+还有
 
-可达鸭销售姐姐！
+卖可达鸭的姐姐！
 
 <br>
 
@@ -114,15 +119,15 @@ entities:
 
 
 此外，
-全国各地的宝可梦中心也有活动！
+日本各地的宝可梦中心也有活动！
 
 <br>
 
 
 购买5张
-宝可梦卡牌游戏卡牌，
-就能获得宝可萌心的
-可达鸭＆增田卡牌作为礼物！
+宝可梦集换式卡牌游戏的卡牌，
+即可获赠宝可梦心动系列的
+可达鸭与增田特别卡！
 
 <br>
 
@@ -137,12 +142,12 @@ entities:
 <br>
 
 
-先来
+首先，
 
 
-和来参加签名会的大家
+和前来参加签名会的大家
 
-在抽选前合影留念！
+在抽选前拍下纪念合影！
 
 <br>
 
@@ -234,26 +239,9 @@ entities:
 
 
 
-近400位朋友
+将近400位朋友
 
-聚集到了东京湾！
-
-<br>
-
-
-<br>
-
-
-大家能来这么多，
-
-真的让我特别开心！
-
-
-<br>
-
-
-
-大家谢谢你们！！
+齐聚宝可梦中心东京湾！
 
 <br>
 
@@ -261,17 +249,34 @@ entities:
 <br>
 
 
+能有这么多朋友
+
+前来支持，真的让我非常开心！
+
+
+<br>
+
+
+
+谢谢大家！！
+
 <br>
 
 
 <br>
 
 
-然后就在宝可梦中心里的
+<br>
+
+
+<br>
+
+
+接着，就在宝可梦中心里的
 
 这里
 
-举行签名会！
+举办签名会！
 
 <br>
 
@@ -300,7 +305,7 @@ entities:
 <br>
 
 
-看得出来吗？
+大家看出来了吗？
 
 <br>
 
@@ -311,7 +316,7 @@ entities:
 <br>
 
 
-桌子上……不得了吧（笑）
+桌子上……太惊人了吧（笑）
 
 <br>
 
@@ -322,12 +327,9 @@ entities:
 <br>
 
 
-因为来参加签名会的朋友灵机一动，
+多亏前来参加签名会的朋友灵机一动，
 
-桌子上变得全是替身！
-
-<br>
-
+桌子上摆满了替身！
 
 <br>
 
@@ -338,7 +340,10 @@ entities:
 <br>
 
 
-真的到处都是替身啊（笑）
+<br>
+
+
+真的满桌都是替身啊（笑）
 
 <br>
 
@@ -351,8 +356,8 @@ entities:
 
 
 
-                    只要一个点子，
-就能变成这么有趣的空间！
+只要一个好点子，
+就能打造出如此欢乐的空间！
 太棒了！
 
 <br>
@@ -362,17 +367,17 @@ entities:
 
 
 今天也和大家
-度过了一段愉快的时光！
-谢谢大家来参加签名会，
-真的非常感谢！
+度过了一段非常愉快的时光！
+感谢大家前来参加签名会，
+真的非常谢谢你们！
 
 <br>
 
 
 
-没能抽中的大家，
+没能抽中的各位，
 
-也谢谢你们从一大早就过来！
+也很感谢你们一大早就赶过来！
 
 感谢！！
 
@@ -386,7 +391,7 @@ entities:
 <br>
 
 
-下回再见！
+Ciao！
 
 <br>
 

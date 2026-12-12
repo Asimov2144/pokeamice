@@ -25,7 +25,7 @@ entities:
   - Pokémon GO
   organizations:
   - Game Freak
-  - Nintendo
+  - 任天堂
 speakers:
 - name: 增田顺一
   role: GAME FREAK 取缔役 / 游戏总监
