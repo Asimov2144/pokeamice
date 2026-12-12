@@ -35,8 +35,8 @@ gf_entry_title: 【工作日志】2010年盛夏的新岛海风
 gf_original_title: この夏は、東京から出ないことにした。
 gf_translation_title: 【工作日志】2010年盛夏的新岛海风
 translation_available: true
-summary: 妮洛莉卡离开东京前往新岛，记录清澈港湾、白色沙滩与没有娱乐设施的悠闲岛上生活。
-translation_status: openai-machine-translated
+summary: 网站担当妮洛莉卡为了和酷爱富士山的 Yochiyochi 较劲，趁盛夏从东京都心乘高速喷射船前往同属东京都的新岛，记录清澈见底的港湾、羽伏浦纯白沙滩、雨后彩虹以及没有便利店与娱乐设施却充实悠闲的岛居时光。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · この夏は、東京から出ないことにした。
@@ -44,25 +44,28 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=195
   source_type: official_blog_wayback
 entities:
+  people:
+    - "妮洛莉卡"
+    - "Yochiyochi"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好！<br>
+大家好！<br>
 
 我是负责网站工作的にょろリカ（妮洛莉卡）。
 
-连续多日的酷暑，让人不知不觉就总想把自己关在开着空调的房间里，<br>
+连日酷暑，让人不知不觉就总想躲在空调房里不出门，<br>
 
-不过，难得是夏天嘛！所以我还是出门去玩了一趟。<br>
+不过难得正值盛夏，我还是出门小小游玩了一趟！<br>
 
-为了和富士山狂热者[よちよち](https://web.archive.org/web/20101019053705/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%82%88%E3%81%A1%E3%82%88%E3%81%A1)一较高下，にょろリカ这次的目标是“大海”。
+为了和富士山迷[Yochiyochi](https://web.archive.org/web/20101019053705/http://www.gamefreak.co.jp/blog/staff/index.php?tag=%E3%82%88%E3%81%A1%E3%82%88%E3%81%A1)一较高下，にょろリカ这次把目标定在了“大海”。
 
-那么，来出一道题。<br>
+话不多说，先来出一道题。<br>
 
-这里是哪里呢？<br>
+请问这里是哪里呢？<br>
 
 ↓<br>
 
@@ -72,91 +75,91 @@ entities:
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/195/100820nyoro_01-30687659.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/195/100820nyoro_01-30687659.jpg" alt="ここはどこでしょう？" loading="lazy"></a></figure><br>
 
-・<br>
+·<br>
 
-・<br>
+·<br>
 
-・<br>
+·<br>
 
-答案是“东京都”。<br>
+正确答案是“东京都”。<br>
 
-这里是位于东京湾以南约160公里的新岛。<br>
+这里是位于东京湾以南约160公里处的新岛。<br>
 
-从东京都心乘坐捷朵船，只需两个半小时，就能看到这样的景色。
+从东京都心搭乘高速喷射船，只需短短两个半小时，就能欣赏到这番景致。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/195/100820nyoro_02-6d5ccd3b.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/195/100820nyoro_02-6d5ccd3b.jpg" alt="水底に自分の影" loading="lazy"></a></figure><br>
 
-这可不是游泳池哦，是大海，是港口。<br>
+这可不是泳池哦，是大海，而且还是港口。<br>
 
-照片上可能不太容易看出来，<br>
+单看照片或许不太明显，<br>
 
-明明是每天都有船只和许多人进出的港口，海水却清澈到<br>
+这里虽是每天都有船只和众多旅客进出的港口，海水却清澈得<br>
 
-连自己的影子都能映在海底。
+连自己的影子都能清晰地映在海底。
 
-据说大约四分之一世纪前，这里曾经热闹地聚集着许多年轻人，<br>
+听说大约四分之一世纪以前，这里曾因大批年轻游客而热闹非凡，<br>
 
-不过那已经是很久以前的事了。<br>
+不过那也早已成为往昔旧事。<br>
 
-如今，这是一个悠闲的小岛，只能零零星星看到一些带孩子出游的家庭。
+如今的新岛成了一座悠然静谧的小岛，只零星能见到一些携家带口出游的家庭。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/195/100820nyoro_03-b25be0e9.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/195/100820nyoro_03-b25be0e9.jpg" alt="乗るしかない！このビッグウェーブに！" loading="lazy"></a></figure><br>
 
-羽伏浦是冲浪手们聚集的地方。<br>
+冲浪爱好者云集的羽伏浦海岸。<br>
 
-这里是非常有名的冲浪胜地，甚至还举办过冲浪国际大赛，<br>
+这里可是举办过冲浪国际大赛的知名胜地，<br>
 
-听说也有许多冲浪手从海外前来。<br>
+听说还有不少冲浪好手专程从海外慕名而来。<br>
 
-不会冲浪的我，不禁担心自己会不会就这样被冲到美国去，<br>
+不会冲浪的我站在这儿，忍不住暗暗担心自己会不会顺着海浪一路飘到美国去，<br>
 
 不过……
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/195/100820nyoro_04-d4fe5acc.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/195/100820nyoro_04-d4fe5acc.jpg" alt="羽伏浦" loading="lazy"></a></figure><br>
 
-绵延6.5公里的纯白沙滩，非常值得一看！
+绵延6.5公里的纯白沙滩，绝对值得一观！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/195/100820nyoro_05-471d8036.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/195/100820nyoro_05-471d8036.jpg" alt="虹" loading="lazy"></a></figure><br>
 
-雨后的港口出现了一道巨大的彩虹。不是合成的。
+雨后的港口上空挂起了一道巨大的彩虹。绝非合成哦。
 
 顺带一提，新岛上没有便利店。<br>
 
-第一次来的时候，我还想着“会不会很不方便？”，<br>
+初次登岛时我还曾嘀咕“会不会很不方便啊？”，<br>
 
-不过岛上也有几家卖日用品的店，而且晚上反正会睡觉，<br>
+但岛上其实有好几家卖日用品的商店，反正大晚上也要睡觉，<br>
 
-所以完全没有这回事。
+所以根本没觉得有什么不便。
 
-不只是便利店，电影院、游戏厅之类的<br>
+何止便利店，电影院、游戏厅之类的<br>
 
-所谓娱乐设施也都没有。<br>
+所谓娱乐设施也一概没有。<br>
 
-住的旅馆里甚至连空调和电视机都没有。<br>
+我下榻的旅馆里甚至连空调和电视都没有。<br>
 
-即便如此，逗留期间我每天早早起床，吃完美味的早餐后<br>
+即便如此，在岛上逗留期间，我每天早早起床，享用完美味早餐后<br>
 
-就去海边，回到旅馆午睡，吃过午饭之后<br>
+便奔向大海，回到旅馆美美睡个午觉，吃过午饭之后<br>
 
-再骑自行车探索小岛，或者手里拿着冰棒<br>
+再骑上自行车探索小岛，或是手握冰棒<br>
 
-在附近散散步，晚上还会放烟花，能做的事情多得不得了，<br>
+在附近悠闲散步，晚上还能放放烟花，要做的事多得数不过来，<br>
 
-每天都过得特别忙碌（笑）。
+每天都过得格外充实忙碌（笑）。
 
-所谓“真正需要的东西”，说不定其实<br>
+所谓“真正必需的东西”，说不定其实<br>
 
-并没有自己想象中那么多。
+并没有我们平时以为的那么多呢。
 
-唯一遗憾的是海钓。<br>
+唯一遗憾的便是海钓。<br>
 
-我凌晨四点半起床挑战了一番，结果漂亮地空军了……。<br>
+凌晨4点半爬起来兴冲冲地挑战了一番，结果却彻彻底底“空军”了……<br>
 
-为了报复这次失败，にょろリカ在心里决定，绝对还要再去一次这座岛。
+为了挽回这场败局一雪前耻，にょろリカ暗下决心，日后绝对还要再来这座岛。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/195/100820nyoro_06-95e0e514.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/195/100820nyoro_06-95e0e514.jpg" alt="チョビ" loading="lazy"></a></figure><br>
 
-在旅馆里，我没锁门，还把门半开着，不知不觉间竟然来了一位客人……
+在旅馆里没锁门，还把门虚掩着半开，不知不觉间竟迎来了一位小客人……
 
 <br>
 </div>

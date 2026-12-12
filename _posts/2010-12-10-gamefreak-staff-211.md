@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2010年末办公室迎来节日灯饰
+title: 【工作日志】12月！2010年末办公室迎来节日彩灯
 date: '2010-12-10'
 permalink: /gamefreak-staff/entry-211/
 categories:
@@ -34,12 +34,12 @@ gf_writers:
 - ja: カニ子
   zh: 蟹子
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer01-58a673.gif
-gf_entry_title: 【工作日志】2010年末办公室迎来节日灯饰
+gf_entry_title: 【工作日志】12月！2010年末办公室迎来节日彩灯
 gf_original_title: 12月！メリーなんとか2010
-gf_translation_title: 【工作日志】2010年末办公室迎来节日灯饰
+gf_translation_title: 【工作日志】12月！2010年末办公室迎来节日彩灯
 translation_available: true
-summary: 十二月的办公室亮起季节灯饰，作者聊到年末聚会与季节变化，并决心全力投入年末工作、尽情享受聚餐。
-translation_status: openai-machine-translated
+summary: 策划蟹子晒出12月 Game Freak 办公室入口与会议室亮起的节日彩灯，借着办公环境中的四季点缀聊起《宝可梦 黑·白》的季节变化要素，并立志在2010年最后21天全力工作、尽情享受年末聚餐。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 12月！メリーなんとか2010
@@ -47,6 +47,8 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=211
   source_type: official_blog_wayback
 entities:
+  people:
+    - "蟹子"
   works:
     - "宝可梦 黑·白"
   organizations:
@@ -55,47 +57,47 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-好久不见，我是企划的カニ子（蟹子）。<br>
+好久不见，我是策划カニ子（蟹子）。<br>
 
-现在正是年终聚会的季节，大家都在吃螃蟹吗？
+又到了忘年会的季节，各位有在吃螃蟹吗？
 
-进入12月，GAME FREAK 也亮起了宣告季节变化的<br>
+正值12月，GAME FREAK 也点亮了宣告季节更迭的<br>
 
-彩灯！
+节日彩灯！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/211/kani101210_01-37cad847.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/211/kani101210_01-37cad847.jpg" alt="エントランス" loading="lazy"></a></figure><br>
 
-< <入口>>
+〈入口〉
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/211/kani101210_02-5932ecf3.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/211/kani101210_02-5932ecf3.jpg" alt="会議室の一角" loading="lazy"></a></figure><br>
 
-< <会议室一角>>
+〈会议室一角〉
 
-春天的时候，办公室里会摆上梅花之类，悄悄告诉我们季节变化的<br>
+春天时办公室里会摆上梅花之类，这些悄悄向我们传递季节变化的<br>
 
-这些小物件，也是 GAME FREAK 里我喜欢的<br>
+小装饰，正是 GAME FREAK 里我最喜欢的<br>
 
-事情之一。<br>
+地方之一。<br>
 
-感受到季节变化的时候，心情也会雀跃起来，对吧？
+感受到季节更迭的时候，心情也会跟着雀跃起来呢。
 
-对了，在《宝可梦黑·白》中，我们也表现出了因季节<br>
+对了，在《宝可梦 黑·白》中，我们也表现出了因季节<br>
 
-变化而产生的雀跃感。<br>
+变化而生的那份雀跃感。<br>
 
-从场地的样子开始，随着季节变化，还会有一些随之改变的<br>
+从地图场景的风貌开始，还有不少会随着季节更替而改变的<br>
 
-要素，所以一定要好好关注哦！<br>
+要素，一定要好好留意哦！<br>
 
-就算已经通关的各位，也请再一次<br>
+就算已经通关的玩家，也请再一次<br>
 
-去看看《宝可梦黑·白》的世界吧。
+去看看《宝可梦 黑·白》的世界吧。
 
 今年还剩21天！<br>
 
-为了不留下遗憾，我会全力以赴投入工作。<br>
+为了不留遗憾，我会全力以赴投入工作。<br>
 
-当然也要尽情吃、尽情喝，好好享受！
+然后也要大吃大喝，尽情享受！
 
 <br>
 </div>

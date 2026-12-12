@@ -1,6 +1,6 @@
 ---
 layout: gamefreak-legacy-blog
-title: 【工作日志】2011年员工介绍页面上线
+title: 【工作日志】“员工介绍”栏目上线啦！
 date: '2011-03-04'
 permalink: /gamefreak-staff/entry-226/
 categories:
@@ -34,12 +34,12 @@ gf_writers:
 - ja: さとう
   zh: 佐藤
   avatar: /assets/images/gamefreak-legacy/staff/writers/writer26-d03ced.jpg
-gf_entry_title: 【工作日志】2011年员工介绍页面上线
+gf_entry_title: 【工作日志】“员工介绍”栏目上线啦！
 gf_original_title: 「社員紹介」はじめました！
-gf_translation_title: 【工作日志】2011年员工介绍页面上线
+gf_translation_title: 【工作日志】“员工介绍”栏目上线啦！
 translation_available: true
-summary: 招聘负责人佐藤介绍新上线的“员工介绍”页面，邀请大家了解 GAME FREAK 多样的员工与职业经历。
-translation_status: openai-machine-translated
+summary: 招聘负责人佐藤介绍 GAME FREAK 社会招聘页面新上线的“员工介绍”栏目，分享对社招员工过往经历、工作态度与入职契机的访谈，希望打破外界对公司的刻板印象，吸引更多求职者深入了解真实的团队面貌。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 「社員紹介」はじめました！
@@ -55,33 +55,45 @@ entities:
 ---
 
 <div data-gf-language-panel="zh-CN">
-你好。<br>
+大家好。<br>
 
 我是负责招聘的さとう（佐藤）。
 
-前几天，我们在 GAME FREAK 的社会招聘页面上新增了[“员工介绍”](https://web.archive.org/web/20110511124238/https://www.gamefreak.co.jp/career/person.html)！
+前些天，我们在 GAME FREAK 的社会招聘页面中新增了[“员工介绍”](https://web.archive.org/web/20110511124238/https://www.gamefreak.co.jp/career/person.html)栏目！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/226/sato110304_01-1081c750.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/226/sato110304_01-1081c750.jpg" alt="クリックでジャンプ" loading="lazy"></a></figure>
 
-这里采访并整理了通过社会招聘加入 GAME FREAK 的员工，内容包括：<br>
+这个栏目收录了对通过社会招聘加入 GAME FREAK 的员工们的访谈，内容围绕：<br>
 
-“至今积累了怎样的职业经历”<br>
+“迄今为止积累了怎样的职业经历”<br>
 
-“对工作有什么看法”<br>
+“如何看待自己的工作”<br>
 
-“为什么在人生的转折点选择了 GAME FREAK 这家公司”<br>
+“为何会在人生的转折点上选择 GAME FREAK 这家公司”<br>
 
-……等等。
+……等话题整理而成。
 
-希望大家能够了解到，GAME FREAK 里有各种各样的人！
+衷心希望大家能够了解到，<br>
 
-顺带一提，这次之所以想要刊登“员工介绍”，是因为我总觉得，有非常多的人对 GAME FREAK 抱有一种固定的印象。<br>
+GAME FREAK 里汇聚着性格各异、形形色色的伙伴！
 
-如果有人还不太了解 GAME FREAK，就觉得“这里和自己合不来……”的话，作为招聘负责人，我实在会觉得很不甘心。
+顺带一提，这次之所以决定推出“员工介绍”栏目，<br>
 
-正因如此，我们还在[社会招聘页面首页](https://web.archive.org/web/20110711141921/https://www.gamefreak.co.jp/career/index.html)醒目地放上了**“你是不是误解了？”**这句话。
+是因为我一直觉得，许多人对 GAME FREAK 都抱有<br>
 
-首先，就请从[“员工介绍”](https://web.archive.org/web/20110511124238/https://www.gamefreak.co.jp/career/person.html)开始，看看 GAME FREAK 都有哪些人在这里工作吧！
+相当固定的刻板印象。<br>
+
+如果有人尚未真正了解我们，便先入为主地觉得“这里肯定和自己合不来……”，<br>
+
+作为招聘负责人，我实在感到不甘心。
+
+正因如此，我们在[社会招聘首页](https://web.archive.org/web/20110711141921/https://www.gamefreak.co.jp/career/index.html)上，<br>
+
+醒目地放上了**“您是不是有所误解？”**这句标语。
+
+不妨先从[“员工介绍”](https://web.archive.org/web/20110511124238/https://www.gamefreak.co.jp/career/person.html)看起，<br>
+
+来了解一下 GAME FREAK 里究竟有哪些人在这里工作吧！
 
 <br>
 </div>

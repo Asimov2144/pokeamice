@@ -35,8 +35,8 @@ gf_entry_title: 【工作日志】2012年寒假与新年目标
 gf_original_title: 遅ればせながら……
 gf_translation_title: 【工作日志】2012年寒假与新年目标
 translation_available: true
-summary: GAME FREAK年轻员工分享寒假见闻与新年抱负，记录返乡、旅行、登山和游戏目标。
-translation_status: openai-machine-translated
+summary: 信息管理担当 Y 采访七位 GAME FREAK 年轻员工，汇总分享各自的寒假见闻与2012年新年抱负及目标，涵盖返乡、登山、逛水族馆、韩国旅行与游戏计划。
+translation_status: proofread
 search: true
 source:
   title: 晴れたり時々曇ったり · 遅ればせながら……
@@ -44,117 +44,123 @@ source:
   archive_url: https://web.archive.org/web/20130808162750/http://www.gamefreak.co.jp/blog/staff/?p=240
   source_type: official_blog_wayback
 entities:
+  people:
+    - "Marushio"
+    - "拉蒂"
+    - "正幸"
+    - "希特"
+    - "次郎"
+    - "Icchie"
+    - "Bene"
   organizations:
     - "Game Freak"
 
 ---
 
 <div data-gf-language-panel="zh-CN">
-新年也请多多关照！<br>
+今年也请多多关照！<br>
 
-我是负责“信息管理”的Ｙ。
+我是负责“信息管理”的 Y。
 
-我本来正在琢磨该写些什么，正好中间隔着寒假，<br>
+原本正琢磨着该写些什么，正好刚过完寒假，<br>
 
-于是就采访了 GAME FREAK 的年轻员工，请他们聊聊“寒假的度过方式”和“今年的抱负与目标”！
+于是我采访了 GAME FREAK 的年轻员工，请他们聊聊“寒假的度过方式”和“今年的抱负与目标”！
 
-<figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer57-80f88a0a.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer57-80f88a0a.gif" alt="まるしお" loading="lazy"></a></figure>**【入职第2年的平面设计师：まるしお的寒假】**<br>
+<figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer57-80f88a0a.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer57-80f88a0a.gif" alt="まるしお" loading="lazy"></a></figure>**【入职第2年的美术设计师：Marushio 的寒假】**<br>
 
 我回到了四国的老家，品尝了一圈故乡的味道。<br>
 
-妈妈做的家常菜→亲戚种的农作物→当地的蛋糕店→当地的拉面店→买当地名产当伴手礼，<br>
+妈妈做的家常菜→亲戚种的农产品→本地蛋糕店→本地拉面店→买当地特色点心当伴手礼，<br>
 
-这是我的固定路线，这次久违地全部走了一遍。<br>
+这是我的固定路线，这次久违地全部打卡了一遍。<br>
 
-一边为那份不曾改变的味道感到安心，一边以全新的心情迎接新的一年！<br>
+一边因那份一成不变的味道感到安心，一边以崭新的心情迎接新的一年！<br>
 
-今年的抱负是“趁铁热时打铁”。
+今年的抱负是“趁热打铁”。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer54-8469c5b5.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer54-8469c5b5.gif" alt="ラッティ" loading="lazy"></a></figure>**【入职第1年的策划：ラッティ（拉蒂）的寒假】**<br>
 
-2012年元旦清晨，我登上了锯山山顶。<br>
+2012年元旦一大早就登上了锯山山顶。<br>
 
-一般都会乘坐缆车到山顶，但这次我选择了后山路线。<br>
+一般大家都会坐缆车上山，但这次我特意选了后山路线。<br>
 
-沿着相当陡峭的山路爬了大约两个小时，中途还差点迷路，<br>
+沿着相当陡峭的山路爬了约两小时，中途还险些迷路，<br>
 
-最终顺利看到了新年的第一缕阳光。<br>
+最终顺利看到了新年的山顶日出。<br>
 
-第二天又去了鸭川海洋世界，看虎鲸、海豚和海豹的表演，<br>
+第二天又去了鸭川海洋世界，观赏虎鲸、海豚和海豹表演，<br>
 
-这是一个相当高强度的寒假。<br>
+过了一个相当充实紧凑的寒假。<br>
 
-今年的抱负是“主动出击”。我希望这一年无论做什么都能更加积极、主动地行动，<br>
-
-我是这样想的。
+今年的抱负是“主动出击”。我希望这一年无论做什么都能积极主动地去行动。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer51-4bdc1d7a.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer51-4bdc1d7a.jpg" alt="まさゆき" loading="lazy"></a></figure>**【入职第2年的程序员：まさゆき（正幸）的寒假】**<br>
 
-我回了老家，和家人久违地见了面，也和当地的朋友一起玩了玩。<br>
+我回了趟老家，和许久未见的家人团聚，也和家乡的朋友一起聚会玩耍。<br>
 
-每年和朋友一起去看元旦日出已经成了惯例，<br>
+每年和朋友一起去看新年首次日出已经是固定节目了，<br>
 
-但今年因为天气阴沉，没能看清楚，成了唯一的遗憾。<br>
+可惜今年阴天多云，没能看清楚，成了唯一的遗憾。<br>
 
-今年的目标是“通关12款以上今年发售的游戏”！
+今年的目标是“通关12款以上今年发售的新游戏”！
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer44-f48e11af.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer44-f48e11af.gif" alt="ヒート" loading="lazy"></a></figure>**【入职第2年的策划：ヒート（希特）的寒假】**<br>
 
-我去了水族馆，观赏了一种名叫“高脚蟹”的巨型螃蟹。它张开腿后，长度能超过2米，<br>
+我去了水族馆，一直盯着一种名叫“高脚蟹”的巨型螃蟹看——它把蟹脚伸展开来能超过2米，<br>
 
-看起来非常壮观。<br>
+体型极其庞大。<br>
 
-它实在太有气势、太帅了，以至于之后看到的ペンギン（企鹅）和海豹，<br>
+它实在太有魄力、太帅气了，以至于之后明明也看了ペンギン（企鹅）和海豹，<br>
 
-我完全没留下什么印象。<br>
+脑海里却完全没留下印象。<br>
 
-今年的目标是“年内再去看两次高脚蟹”。
+今年的目标是“年内至少再去看两次高脚蟹”。
 
 <figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer55-11cb984c.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer55-11cb984c.jpg" alt="じろ" loading="lazy"></a></figure>**【入职第1年的策划：じろ（次郎）的寒假】**<br>
 
-初次见面，你好。我是新人策划じろ。<br>
+初次见面，大家好。我是新人策划じろ。<br>
 
-我去了母亲的老家。<br>
+我去了母亲的老家玩。<br>
 
-散步逛了海岸，也在电视机前为箱根驿传加油，<br>
+在海边散散步，守在电视机前为箱根驿传加油助威，<br>
 
-度过了一个悠闲的新年假期。<br>
+度过了一个悠闲惬意的新年假期。<br>
 
 那么，我今年的抱负是“破壳”！<br>
 
-对于那些过去因为觉得困难而抱有先入为主印象的事情，今年我也要把行动力<br>
+面对过去总觉得“好像很难啊……”而心存畏惧的事情，今年我也要把行动力<br>
 
-提升两个阶段，持续大胆挑战！！
+提升2级，大胆地不断发起挑战！！
 
-<figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer46-9070e288.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer46-9070e288.gif" alt="いっちー" loading="lazy"></a></figure>**【入职第2年的程序员：いっちー的寒假】**<br>
+<figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer46-9070e288.gif" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer46-9070e288.gif" alt="いっちー" loading="lazy"></a></figure>**【入职第2年的程序员：Icchie 的寒假】**<br>
 
-明明是寒假，我既没回老家，也没去旅行，<br>
+明明放了寒假，我却既没回老家也没出门旅行，<br>
 
-而是把一群同样孤零零的人聚在一起，在家里悠闲地度过了假期。<br>
+而是和同样独自过节的伙伴们聚在家里，悠闲地虚度时光。<br>
 
-和大家一起度过假期真开心！<br>
+大家凑在一起过节真开心！<br>
 
-今年我想专心投入“宝可梦的培养与对战”！
+今年我想好好钻研“宝可梦的培育与对战！”
 
-<figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer56-eeafcfb1.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer56-eeafcfb1.jpg" alt="べね" loading="lazy"></a></figure>**【入职第1年的程序员：べね的寒假】**<br>
+<figure class="gf-legacy-image"><a href="/assets/images/gamefreak-legacy/staff/240/writer56-eeafcfb1.jpg" target="_blank" rel="noopener"><img src="/assets/images/gamefreak-legacy/staff/240/writer56-eeafcfb1.jpg" alt="べね" loading="lazy"></a></figure>**【入职第1年的程序员：Bene 的寒假】**<br>
 
-寒假期间我去韩国旅行了。<br>
+寒假期间我去韩国旅游了一趟。<br>
 
-虽然只待了短短两晚三天，但当时日元汇率较高、韩元也比较疲软，<br>
+虽然只是短短三天两晚的行程，但正好赶上日元升值、韩元贬值，<br>
 
-所以吃了很多美食，也买了很多衣服。<br>
+所以吃了很多美食，也买了不少衣服。<br>
 
-这是一次让我彻底焕然一新的美好假期！<br>
+这是一段让我身心彻底放松的美好假期！<br>
 
-今年我是生肖年男，所以会干劲十足地努力！不过，<br>
+今年正好是我的本命年，所以会干劲满满地冲刺！不过，<br>
 
-今年也是我的厄年，因此我想不急不躁、沉着冷静地不断精进。
+今年同时也是我的厄年，因此我还是会不急不躁、沉下心来踏实精进。
 
-看来大家都回了老家，或者出门旅行，度过了焕然一新的假期呢！<br>
+看来大家都回了老家或出门旅行，彻底放松充电了一番呢！<br>
 
-我也回了老家，和家人悠闲地围坐闲聊，大口吃着杂煮，度过了寒假。
+我也回了趟老家，和家人悠闲团聚，大口吃着日式年糕汤，过完了这个寒假。
 
-off之后就是on！以上是以全新心情为大家带来这篇文章的Ｙ！
+off 之后就是 on！以上，由焕发新干劲的 Y 为大家带来本期日志！
 
 <br>
 </div>
