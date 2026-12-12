@@ -1,8 +1,8 @@
 # 由 tools/build-hubs.py 生成：媒体专访（/media/）、海外媒体专访（/overseas/）和按游戏（/games/）几个横切专题页的数据。
 media:
-  total: 275
+  total: 279
   japan:
-    n: 197
+    n: 198
     from: 1999
     to: 2026
     outlets: 18
@@ -11,7 +11,7 @@ media:
       name: Nintendo DREAM
       region: 日本
       blurb: 任天堂主机专门月刊，前身是 64DREAM。
-      n: 37
+      n: 38
       from: 2003
       to: 2015
       items:
@@ -36,6 +36,18 @@ media:
         - 渡边哲也
         - 海野隆雄
         blurb: GAME FREAK 团队讲述《宝可梦 火红·叶绿》的开发秘闻，以及以「60岁也能游玩」为目标的制作理念。
+      - title: 《宝可梦 绿宝石》发售直前 6 页专题特报
+        url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2004-10-06-emerald-prelaunch-scoop/
+        date: '2004-09-06'
+        outlet: ndream
+        outlet_name: Nintendo DREAM
+        kind: scan
+        people: []
+        cover: https://gallery.pokeamice.com/scan-archive/ndream-2004-10-06-emerald-prelaunch-scoop/pages/c1_cover.jpg
+        cover_size:
+        - 1631
+        - 2048
+        blurb: 《Nintendo DREAM》2004年10月6日号（Vol.120）在《宝可梦 绿宝石》发售前十天刊出的 6 页直前专题：首发揭秘城镇对战帐篷、水舰队与熔岩队双线剧情、对战…
       - title: 宝可梦 白金 直前特报
         url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2008-10-platinum-special/
         date: '2008-08-21'
@@ -2658,10 +2670,10 @@ media:
         - 339
         blurb: CONTINUE Vol.23 第 64 页的重新分区、Qwen-VL-OCR 重识别、日中对照与人工原图校对版。
   overseas:
-    n: 78
+    n: 81
     from: 1999
     to: 2026
-    outlets: 32
+    outlets: 33
     boards:
     - key: gi
       name: Game Informer
@@ -3254,10 +3266,13 @@ media:
         - 325
         blurb: GAME FREAK 的增田顺一与菜花健作谈 Switch 新作《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》的创作理念。
     rest:
-      n: 38
+      n: 41
       outlets:
       - key: jv
         name: jeuxvideo.com
+        n: 3
+      - key: nblast
+        name: Nintendo Blast
         n: 3
       - key: gamepro
         name: GamePro
@@ -3812,6 +3827,35 @@ media:
         - 1200
         - 720
         blurb: 株式会社宝可梦首席运营官宇都宫崇人谈品牌延续数百年与拓展全球受众。
+      - title: Pokémon GO：让巴西的玩家一起出门
+        url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendoblast-2024-pokemon-go-araki-wille/
+        date: '2024-07-08'
+        outlet: nblast
+        outlet_name: Nintendo Blast
+        kind: interview
+        people:
+        - Eric Araki
+        - Leonardo Wille
+        blurb: gamescom latam 2024 完整八组问答及人物介绍，葡萄牙语原文与中文对照。
+      - title: Pokémon GO：在巴西连接玩家与城市
+        url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendoblast-pokemon-go-araki-wille/
+        date: '2025-05-03'
+        outlet: nblast
+        outlet_name: Nintendo Blast
+        kind: interview
+        people:
+        - Eric Araki
+        - Leonardo Wille
+        blurb: gamescom latam 2025 完整六组问答，葡萄牙语原文与中文对照。
+      - title: Pokémon GO：位置为何重要
+        url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendoblast-pokemon-go-alan-mandujano/
+        date: '2026-05-03'
+        outlet: nblast
+        outlet_name: Nintendo Blast
+        kind: interview
+        people:
+        - Alan Mandujano
+        blurb: gamescom latam 2026 六组完整问答，葡萄牙语原文与中文对照。
   by_stem:
     1999-02-10-interview-hobonichi-1999-ambrella-ozawa: hobonichi
     1999-05-13-interview-hobonichi-1999-jack-and-beans-snap: hobonichi
@@ -3841,6 +3885,7 @@ media:
     2004-03-21-scan-ndream-108-frlg-developer-interview: ndream
     2004-05-13-interview-2004-05-13-ign-e3-2004-pokemon-creators: ign
     2004-09-01-interview-nom-emerald-battle-frontier-evolution: nom
+    2004-09-06-scan-ndream-2004-10-06-emerald-prelaunch-scoop: ndream
     2005-04-01-interview-nom-2005-04-pokepark-producer-saito: nom
     2005-07-15-scan-corocoro-200508-diamond-pearl-scoop: corocoro
     2005-08-01-interview-nom-xd-gale-of-darkness-pokemon-festa: nom
@@ -4053,8 +4098,10 @@ media:
     2023-12-22-interview-famitsu-2023-yoasobi-takeda-sv: famitsu
     2023-12-26-interview-famitsu-project-voltage-matoba-sasaki: famitsu
     2024-03-13-interview-famitsu-2024-project-voltage-planners-part2: famitsu
+    2024-07-08-interview-nintendoblast-2024-pokemon-go-araki-wille: nblast
     2024-07-10-interview-famitsu-pjcs2024-champion-hara-hyuma-terapagos: famitsu
     2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata: famitsu
+    2025-05-03-interview-nintendoblast-pokemon-go-araki-wille: nblast
     2025-05-30-interview-famitsu-2025-project-voltage-high-teto: famitsu
     2026-01-31-interview-inside-2026-pokepark-kanto-ohno-tatsuya: inside
     2026-02-16-interview-famitsu-2026-pokopia: famitsu
@@ -4071,6 +4118,7 @@ media:
     2026-04-14-interview-dengeki-30th-ep08-2001-2002-celebi-mini-rs: dengeki
     2026-04-22-interview-dengeki-30th-ep09-2003-gamecube-colosseum: dengeki
     2026-04-30-interview-dengeki-30th-ep10-2004-frlg-emerald: dengeki
+    2026-05-03-interview-nintendoblast-pokemon-go-alan-mandujano: nblast
     2026-05-13-interview-famitsu-2026-champions-hoshino-may: famitsu
     2026-05-16-interview-dengeki-30th-ep11-2005-2006-pokepark-dp: dengeki
     2026-06-06-interview-dengeki-30th-ep12-2007-2009-platinum-hgss: dengeki
@@ -4120,6 +4168,7 @@ media:
     jv: jeuxvideo.com
     meri: MeriStation
     multi: Multiplayer.it
+    nblast: Nintendo Blast
     ndream: Nintendo DREAM
     newspicks: NewsPicks
     nlife: Nintendo Life
@@ -4140,7 +4189,7 @@ media:
     vg247: VG247
     vgc: VGC
 overseas:
-  total: 78
+  total: 81
   from: 1999
   to: 2026
   outlets:
@@ -4158,6 +4207,9 @@ overseas:
     n: 3
   - key: jv
     name: jeuxvideo.com
+    n: 3
+  - key: nblast
+    name: Nintendo Blast
     n: 3
   - key: ign
     name: IGN
@@ -4292,11 +4344,11 @@ overseas:
   - year: 2023
     n: 1
   - year: 2024
-    n: 0
-  - year: 2025
-    n: 0
-  - year: 2026
     n: 1
+  - year: 2025
+    n: 1
+  - year: 2026
+    n: 2
   max_year: 12
   people:
   - name: 增田顺一
@@ -4328,6 +4380,9 @@ overseas:
     n: 20
     icon: /assets/img/works/home-x.png
     icon2: /assets/img/works/home-y.png
+  - name: Pokémon GO
+    n: 18
+    icon: /assets/img/works/bulba-home-go-icon.png
   - name: 宝可梦 红·绿
     n: 17
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
@@ -4336,9 +4391,6 @@ overseas:
     n: 16
     icon: /assets/img/works/home-sun.png
     icon2: /assets/img/works/home-moon.png
-  - name: Pokémon GO
-    n: 15
-    icon: /assets/img/works/bulba-home-go-icon.png
   - name: 宝可梦 钻石·珍珠
     n: 11
     icon: /assets/img/works/bulba-diamond-icon.png
@@ -4356,6 +4408,55 @@ overseas:
     icon: /assets/img/works/bulba-black-icon.png
     icon2: /assets/img/works/bulba-white-icon.png
   regions:
+  - key: 葡萄牙语（巴西）
+    label: 葡萄牙语媒体（巴西）
+    note: 巴西游戏媒体的开发者与运营团队访谈。
+    n: 3
+    from: 2024
+    to: 2026
+    outlets:
+    - key: nblast
+      name: Nintendo Blast
+      n: 3
+    items:
+    - title: Pokémon GO：让巴西的玩家一起出门
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendoblast-2024-pokemon-go-araki-wille/
+      date: '2024-07-08'
+      outlet: nblast
+      outlet_name: Nintendo Blast
+      kind: interview
+      people:
+      - Eric Araki
+      - Leonardo Wille
+      works:
+      - name: Pokémon GO
+        icon: /assets/img/works/bulba-home-go-icon.png
+      blurb: gamescom latam 2024 完整八组问答及人物介绍，葡萄牙语原文与中文对照。
+    - title: Pokémon GO：在巴西连接玩家与城市
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendoblast-pokemon-go-araki-wille/
+      date: '2025-05-03'
+      outlet: nblast
+      outlet_name: Nintendo Blast
+      kind: interview
+      people:
+      - Eric Araki
+      - Leonardo Wille
+      works:
+      - name: Pokémon GO
+        icon: /assets/img/works/bulba-home-go-icon.png
+      blurb: gamescom latam 2025 完整六组问答，葡萄牙语原文与中文对照。
+    - title: Pokémon GO：位置为何重要
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendoblast-pokemon-go-alan-mandujano/
+      date: '2026-05-03'
+      outlet: nblast
+      outlet_name: Nintendo Blast
+      kind: interview
+      people:
+      - Alan Mandujano
+      works:
+      - name: Pokémon GO
+        icon: /assets/img/works/bulba-home-go-icon.png
+      blurb: gamescom latam 2026 六组完整问答，葡萄牙语原文与中文对照。
   - key: 美国
     label: 美国的游戏媒体
     note: Game Informer 一家就占了大半，其余是任天堂的官方杂志和一批门户站。
@@ -5929,12 +6030,12 @@ overseas:
       - 154
       blurb: Niantic与宝可梦公司东京圆桌会议深谈《Pokémon GO》开发幕后与未来规划。
 games:
-  docs: 995
+  docs: 1000
   n: 42
   top:
   - id: g1-1
     name: 宝可梦 红·绿
-    docs: 160
+    docs: 161
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
   - id: g6-1
@@ -5949,7 +6050,7 @@ games:
     icon2: /assets/img/works/bulba-white-icon.png
   - id: mobile-2
     name: Pokémon GO
-    docs: 69
+    docs: 72
     icon: /assets/img/works/bulba-home-go-icon.png
   - id: g2-1
     name: 宝可梦 金·银
@@ -5974,7 +6075,7 @@ games:
   - key: g1
     label: 第一世代
     sub: 红·绿·蓝·皮卡丘
-    docs: 164
+    docs: 165
     from: 1996
     to: 1998
     people:
@@ -5986,18 +6087,18 @@ games:
       n: 39
     - name: 田尻智
       slug: tajiri-satoshi
-      n: 35
+      n: 36
     - name: 首藤刚志
       slug: shudo-takeshi
       n: 31
     games:
     - name: 宝可梦 红·绿
       aliases: []
-      docs: 160
+      docs: 161
       blogs: 43
       kinds:
         interview: 139
-        scan: 9
+        scan: 10
         topic: 9
         article: 3
       picks:
@@ -6025,7 +6126,7 @@ games:
         n: 39
       - name: 田尻智
         slug: tajiri-satoshi
-        n: 35
+        n: 36
       year: 1996
       span:
       - 1996
@@ -6238,7 +6339,7 @@ games:
   - key: g3
     label: 第三世代
     sub: 宝石与火红叶绿
-    docs: 49
+    docs: 50
     from: 2002
     to: 2004
     people:
@@ -6257,11 +6358,11 @@ games:
     games:
     - name: 宝可梦 红宝石·蓝宝石
       aliases: []
-      docs: 42
+      docs: 43
       blogs: 15
       kinds:
         interview: 37
-        scan: 5
+        scan: 6
         topic: 0
         article: 0
       picks:
@@ -6303,11 +6404,11 @@ games:
       id: g3-1
     - name: 宝可梦 火红·叶绿
       aliases: []
-      docs: 13
+      docs: 14
       blogs: 14
       kinds:
         interview: 11
-        scan: 2
+        scan: 3
         topic: 0
         article: 0
       picks:
@@ -6349,11 +6450,11 @@ games:
       id: g3-2
     - name: 宝可梦 绿宝石
       aliases: []
-      docs: 7
+      docs: 8
       blogs: 11
       kinds:
         interview: 5
-        scan: 2
+        scan: 3
         topic: 0
         article: 0
       picks:
@@ -7175,7 +7276,7 @@ games:
   - key: mobile
     label: 手机与卡牌
     sub: Pokémon GO、集换式卡牌、HOME
-    docs: 123
+    docs: 126
     from: null
     to: null
     people:
@@ -7239,10 +7340,10 @@ games:
       id: mobile-1
     - name: Pokémon GO
       aliases: []
-      docs: 69
+      docs: 72
       blogs: 44
       kinds:
-        interview: 61
+        interview: 64
         scan: 0
         topic: 7
         article: 1
