@@ -108,7 +108,10 @@ layout: default
             <button type="button" data-language="ja" aria-pressed="false">日文原文</button>
             <button type="button" class="gf-cite" data-cite-open hidden>引用</button>
           </div>
+          <div class="cf-header-bar" data-pagefind-ignore>{% include article-cite-feedback.html inline_only=true %}</div>
           <div class="gf-legacy-post__body">{{ content }}</div>
+          {% include post-lore.html %}
+          {% include article-cite-feedback.html %}
           <details class="gf-legacy-source">
             <summary>来源与存档信息</summary>
             <p><a href="{{ page.source.url }}" target="_blank" rel="noopener">原始地址 ↗</a>　<a href="{{ page.source.archive_url }}" target="_blank" rel="noopener">Web Archive 快照 ↗</a></p>

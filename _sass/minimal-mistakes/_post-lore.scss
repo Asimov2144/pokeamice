@@ -130,6 +130,32 @@
 
 .lore__more { color: $ed-ink-faint; }
 
+.lore__row--topics dd {
+  gap: 5px 8px;
+}
+
+.lore__topic-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid $ed-rule;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.55;
+
+  small {
+    font-size: 10.5px;
+    font-weight: 400;
+    color: $ed-ink-faint;
+  }
+}
+
+.lore__concept-curated {
+  font-weight: 600;
+}
+
 /* ---- the articles this one is tied to ------------------------------------ */
 
 .lore__rel {

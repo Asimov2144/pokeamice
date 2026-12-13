@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>OLM</h2>
-    <span>72 篇文章 · 0 条评注 · 2010 / 2009 / 2008 / 1998</span>
+    <span>72 篇文章 · 2010 / 2009 / 2008 / 1998</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,438 +22,435 @@ search: false
     <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第223回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch223/">[访谈翻译] 首藤刚志动画创作手记 第223回：从《宝可梦》中消失的我</a></h3>
-  <span></span>
+  <span>首藤刚志回顾卸下系列脚本统筹后执笔《宝可梦》单集剧本（《铁炮鱼的天空！》《波波与大波波！飞向未见的天空！！》《呆呆兽的顿悟！小智的顿悟！》等）的瓶颈、身心状态恶化，以及某集剧本中途搁浅、自己从《宝可梦》悄然淡出的经过；同时提及离任后与剧组人员的情谊、在小田原海边意外落海获救并住院静养的插曲，最后宣布作品回顾收官，转而探讨名作电影中的“出色的既视感”。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第222回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch222/">[访谈翻译] 首藤刚志动画创作手记 第222回：极限的系列构成</a></h3>
-  <span></span>
+  <span>首藤刚志记述了纽约中央公园那场倾盆大雨之后的心境转折：深感以《宝可梦》为媒介总有表达极限，进而回顾了自己辞去剧场版第4部编剧与电视动画系列构成（脚本统筹）的经过——包括构思枯竭、早年设想过的“宝可梦斯巴达克斯式反叛”最终篇、以《喵喵的五十音》埋设伏笔的构想，以及为超梦画上句号的特别篇《超梦！我就在这里》，并坦言自己本就不擅长写对战戏码，唯独放心不下火箭队三人</span>
 </article>
 
 <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第218回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch218/">[访谈翻译] 首藤刚志动画创作手记 第218回：回过神来已在纽约</a></h3>
-  <span>本篇手记原载于 WEB Anime Style《剧本创作术——人人都能成为编剧》，由 Poke Amice 档案室完成中文翻译与段落对齐校订。</span>
+  <span>首藤刚志记述自己出院重返《宝可梦》系列构成岗位后的煎熬：面对监督计划再拍十年的长期方针，他既想不出第四部之后如何求变，又陷入食欲不振与晕眩的身心极限。此时他在“御前会议”上听闻御前样称《宝可梦》系因面向美国重新改编剪辑方才大卖，心急于查证《超梦的逆袭》的海外公映面貌，趁剧组赴洛杉矶宣传停会之机自费携家人飞往纽约，还在下榻酒店偶遇基努·里维斯。文末“昨天的我”</span>
 </article>
 
 <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第214回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch214/">[访谈翻译] 首藤刚志动画创作手记 第214回：最近是不是累垮了啊</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 214</span>
+  <span>首藤先从同行编剧对本专栏的观感谈起，阐明自己撰稿时的原则，还自嘲一直在读同站周四专栏却没记住演出家板垣伸的名字，一搜竟跳出板垣退助。随后回到《结晶塔的帝王》：谈及7亿日元制作费引来的争议、自己住院后由共同编剧接手改稿的难处与责任归属，虽肯定成片主题明晰，却坦言已对《宝可梦》剧场版筋疲力尽。文末近况栏透露，《魔法公主明琪桃子》音乐剧的著作权纠纷大概率将走上法庭</span>
 </article>
 
 <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第213回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch213/">[访谈翻译] 首藤刚志动画创作手记 第213回：我的《宝可梦》电影到《结晶塔的帝王》为止</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 213</span>
+  <span>首藤谈及执笔《结晶塔的帝王》时在人物塑造上遭遇的困境：不仅要刻画炎帝与小美的父女羁绊，还要处理小智母亲被掳走后夹在亲生儿子与孤独少女之间的微妙处境。身心俱疲之下，他请妻子代为口述笔录完成第1稿，传真发稿后旋即住院，将后续改稿托付给另一位共同编剧，并自此告别《宝可梦》剧场版剧本创作。文末近况栏追忆领自己入行的前辈编剧宫内妇贵子，同时严词抨击借《魔法公主明琪桃子</span>
 </article>
 
 <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第212回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch212/">[访谈翻译] 首藤刚志动画创作手记 第212回：剧情大纲轻松通过的《结晶塔的帝王》</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 212</span>
+  <span>首藤回顾《结晶塔的帝王》的剧情大纲：双亲不在身边的孤独少女小美借未知图腾之力筑起梦之世界，炎帝作为虚构的父亲现身。剧情大纲很快过关，剧本会议将其定调为“自我牺牲”，首藤本人却认为炎帝的所作所为更近乎“自我满足”。他还谈及竹中直人献声炎帝、科隆大教堂与巴拉德《结晶世界》的视觉意象、与女儿相差40岁的父亲心境，以及第1稿交稿延误的缘由。文末近况栏则对音乐剧《魔法</span>
 </article>
 
 <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第211回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch211/">[访谈翻译] 首藤刚志动画创作手记 第211回：从幻之第三弹到《结晶塔的帝王》</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 211</span>
+  <span>首藤刚志回忆，幻之第三部剧场版的霸王龙化石大纲竟因御前样认定“无机物寄宿意识并暴走的故事不会卖座”而被驳回。此后新作游戏仅敲定未知图腾、炎帝等四种新宝可梦，买醉消愁之际，45岁得女的他由爱女“三穗”的昵称“小美”获得灵感，构思出以父女情为核心、献给女儿的《结晶塔的帝王》。文末谈及《漫画初探物语》剧组在TBS举办的同窗会，并严词批评《魔法公主明琪桃子》音乐剧引</span>
 </article>
 
 <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第210回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch210/">[访谈翻译] 首藤刚志动画创作手记 第210回：幻之《宝可梦》电影第三弹……消失了</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 210</span>
+  <span>首藤刚志先就上回突然休载致歉，随即详述幻之第三部剧场版的完整构想：在只有宝可梦与人类的世界里发掘出一具霸王龙化石，它骤然苏醒、笔直前行，人类、宝可梦乃至火箭队全员倾力阻拦，故事借此叩问“我所生活的世界究竟是什么”；他也剖析了动画叙事中不可避免的“拟人化”困局，并透露这份耗费半年心血的大纲竟在御前样全体剧本会议上瞬间被否。文末郑重澄清自己与即将上演的《镜中之国</span>
 </article>
 
 <article class="resource-network-card">
   <p>2010 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第209回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch209/">[访谈翻译] 首藤刚志动画创作手记 第209回：医院里的电影《宝可梦》第三弹</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 209</span>
+  <span>首藤刚志回忆自己在小田原住院的那家医院曾收治过《宝可梦》红蓝闪烁事件中倒下的女孩，并坦言对3D影像的安全性仍不放心，若自己的剧本要改拍3D便会拒绝。随后他谈及住院期间构思幻之第三部剧场版的缘起：剖析游戏与动画叙事之别、小智获选皮卡丘的考量，以及为何宝可梦世界里只有人类与宝可梦，并揭示该作原案正是从发现霸王龙化石开始；文末记述《漫画初探物语》剧组筹办同窗会的近</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第205回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch205/">[访谈翻译] 首藤刚志动画创作手记 第205回：“其实只是想出风头”</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 205</span>
+  <span>首藤刚志续谈《洛奇亚爆诞》中火箭队三人组的“自我存在”意识与强行抢戏的执念：剖析他们在冰原上松手坠落、高喊“你才是主角！”与其说是自我牺牲，不如说是想帅气当一回主角的虚荣，并坦言冰面恰好裂出救命之洞正是自己作为编剧的偏心安排。此外还谈及小霞与芙芦拉、小智母亲的台词、他对雄性洛奇亚台词的别扭感、深层海流终场现身的由来、对日语版片尾曲的失望，以及影片位居全美日本</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第204回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch204/">[访谈翻译] 首藤刚志动画创作手记 第204回：与火箭队共存？</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 204</span>
+  <span>首藤刚志回顾《洛奇亚爆诞》上映十年来的变化，剖析《宝可梦》前三部剧场版在欧美大卖、第四部以后却转向本土化“安心路线”的缘由，并坦承自己的剧本素来缺少所谓日式感性。随后聚焦火箭队三人组在冰原上强行抢戏救场的桥段，揭秘急冻鸟冰原实为规避大制作人执意用CG表现平静海面而设下的伏笔，阐释自己借角色自由行动与之“共存”的创作观。文末“昨天的我”则由旧书中的日本家庭结构</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第202回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch202/">[访谈翻译] 首藤刚志动画创作手记 第202回：火箭队是主角</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 202</span>
+  <span>回顾《超梦的逆袭》中“自我存在”的主题，并阐释《洛奇亚爆诞》的深层构思：要确证自我存在，就离不开与己相异的他者，这正是他所理解的“共存”。继而切入正题，细数火箭队三人组强烈的自我意识与“我们才是主角”的执念——从拒绝将他们写成《时间飞船》式窝囊三恶人、钦点林原惠美以明琪桃子之声献声武藏，到在电视版与首部剧场版中屡遭压抑，终于决心在《洛奇亚爆诞》中顶着剧本会议</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第201回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch201/">[访谈翻译] 首藤刚志动画创作手记 第201回：对不起。我忘了。小霞的事</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 201</span>
+  <span>续谈《洛奇亚爆诞》，剖析小霞在《宝可梦》中存在感稀薄的缘由——她本是出于吸引女性观众而添入的“盘边欧芹”，加之初期编剧清一色为男性，且首藤将重心倾注于火箭队三人组。文中还揭露了《超梦的逆袭》与《洛奇亚爆诞》中他为小霞安排的补救戏份，以及海中抢救小智时怒捶胸口一幕遭删改的遗憾。文末“昨天的我”对比观影体验，吐槽手机小说改编片《天使之恋》与太宰治原作改编片《维庸</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第200回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch200/">[访谈翻译] 首藤刚志动画创作手记 第200回：终于200回</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 200</span>
+  <span>迎来第200回连载，首藤刚志首先为连续三周休载诚挚致歉，坦承自己的身体状况与趁有生之年尽快写下“非我不可”之作的焦灼心情。随后谈及《洛奇亚爆诞》是他执笔最辛苦的剧本，讲述自己为了塑造芙芦拉的姐姐这一难以捉摸的巫女角色，四处结识现实中的巫女，最终竟发觉身边出身西麻布、摩登干练的妻子小时候就曾在故乡神社当过巫女。火箭队的正题则留待下回分解。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第199回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch199/">[访谈翻译] 首藤刚志动画创作手记 第199回：《洛奇亚爆诞》的登场人物也各有个性</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 199</span>
+  <span>续谈《洛奇亚爆诞》的群像塑造：为让火箭队三人组在不显突兀的前提下脱颖而出，首藤逐一剖析小智、小霞、缺席的小刚及其替代少年，以及大木博士、小智的妈妈、收藏家吉尔露太、岛上长老、巫女芙芦拉与女船长等人的“自我本位”个性。文末“昨天的我”则聊起网上未经授权流传的影视动画，面对早年绝版作品《街角的童话》等得以重见天日，流露出编剧在著作权与让更多人看到之间的复杂心境。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第198回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch198/">[访谈翻译] 首藤刚志动画创作手记 第198回：《洛奇亚爆诞》想让火箭队显眼是好事，但是……</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 198</span>
+  <span>首藤刚志继续探讨《洛奇亚爆诞》的创作构思：从物种灭绝、人口承载与“自我存在”切入，剖析“共存”背后的悖论，进而说明自己如何在不让电影沦为外传的前提下，把所有登场人物都写成主角级、让火箭队三人组自然出彩的群像构思。专栏后半段以织田裕二主演的卖座片《阿马尔菲》未署编剧名一事为引，辛辣吐槽其漏洞百出的剧情，并回忆自己当年要求撤掉署名时日本脚本家连盟的回应。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第197回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch197/">[访谈翻译] 首藤刚志动画创作手记 第197回：《洛奇亚爆诞》以自我主张实现共存</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 197</span>
+  <span>承接上回，深入剖析《洛奇亚爆诞》的核心命题：以“自我存在”“自我主张”反思温和空泛的“共存”幻想，借老庄“庄周梦蝶”与1970年前后全共斗运动的分裂往事展开论述，并回顾如何因不满电视版将火箭队固守于挨打套路，在剧场版剧本里放手让三人组大出风头。专栏末尾辛辣批评了日本放送作家协会的剧本档案馆计划，以及摊派会费寄来的《电视作家们的50年》。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第195回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch195/">[访谈翻译] 首藤刚志动画创作手记 第195回：火箭队是共存的决定因素？</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 195</span>
+  <span>首藤刚志剖析火箭队三人组在动画中的定位：他们自尊心极高，绝非一无是处的反派，造型参照了《猿飞小忍者》而非《时间飞船》，经典退场台词更源自声优即兴发挥，并由此牵出《洛奇亚爆诞》“共存”主题与主题曲《永远的火箭队》的关联。文末专栏谈及当年某部魔法少女动画将被改编为舞台音乐剧的传闻，首藤明确表示自己并未参与，并预告下回再细说缘由。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第194回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch194/">[访谈翻译] 首藤刚志动画创作手记 第194回：用复眼来谈《洛奇亚爆诞》的主题</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 194</span>
+  <span>首藤刚志回顾《洛奇亚爆诞》中X被定为雄性后的破局之道：他在小田原渔港边喝杯装清酒边观海，悟出X的性别取决于登场人物各自的视角，于是借鉴罗伯特·奥特曼的复眼群戏结构（并与黑泽明《罗生门》作对比），让小智、小霞、芙芦拉、皮卡丘、吉尔露太及火箭队三人组在不言说主题的情况下交织出“共存”母题。文末专栏则谈及剧本著作权遭漠视与草率翻拍乱象，以及上初中的女儿对京都动画《</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第193回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch193/">[访谈翻译] 首藤刚志动画创作手记 第193回：对《洛奇亚爆诞》的期待与我的认同</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 193</span>
+  <span>首藤刚志围绕《洛奇亚爆诞》坦言自己素来只写内心认可的剧本，细述写作与酒精、镇静剂的纠葛，并追忆出道作《大江户搜查网》确立其编剧立场的往事；继而回忆第二部剧场版承载的各方期待、不知内装何物的神秘精灵球（GS球）、对标《青之6号》的早期海水CG实验、预告片差异以及X的性别僵局。文末专栏则直指编剧著作权买断潮，并以《宝可梦》对编剧及全体制作人员的优厚待遇为例，指出</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第192回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch192/">[访谈翻译] 首藤刚志动画创作手记 第192回：《宝可梦》洛奇亚是母性</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 192</span>
+  <span>首藤刚志剖析《宝可梦》第二部剧场版中X（洛奇亚）被定为雄性后的创作困境：在他构想中，X作为孕育生命的深层海流象征，唯有以母性本能才能平息三神鸟的兄弟争斗，于是借父性与母性、兄弟阋墙及《三国志》展开对照，坦言剧本因此陷入生涯首度低潮，甚至觉得只能靠自我欺骗写下去。专栏末尾悼念骤逝的动画师金田伊功，追忆两人因OVA《Birth》及其小说版结下的创作渊源。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第191回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch191/">[访谈翻译] 首藤刚志动画创作手记 第191回：《洛奇亚》是男？是女？这种事无所谓</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 191</span>
+  <span>首藤刚志详述《洛奇亚爆诞》中X（洛奇亚）性别争议的来龙去脉：在他看来，把主题直接塞进台词的剧本无异于“演说稿”，并以卓别林《大独裁者》和黑泽明《七武士》《椿三十郎》为例痛批说教式台词，主张洛奇亚只需以生命与共存的象征存在，而不必多言。然而企划会上经由御前样提议投票，洛奇亚最终以微弱票差定为男声，令首藤在执笔时倍感折磨。文末则谈及他应女儿推荐一口气看完《轻音少</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第189回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch189/">[访谈翻译] 首藤刚志动画创作手记 第189回：休载的致歉</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 189</span>
+  <span>首藤刚志因重感冒上周休载而致歉，并在尚未痊愈的状态下预告接下来的核心议题——《宝可梦》剧场版第二部剧本中的一大败笔：作为孕育生命之“深层海流”象征、本应具备母性的洛奇亚，却在成片中成了男性声音，令他在执笔时罕见地陷入无法自我认同的痛苦。文末则记述他出席日本广播作家协会聚会的见闻，对业界在大萧条与著作权买断合同蔓延之际高谈“建立剧本档案馆”提出辛辣质疑。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第188回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch188/">[访谈翻译] 首藤刚志动画创作手记 第188回：“爆诞”</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 188</span>
+  <span>前半谈《洛奇亚爆诞》片名中的“爆诞”一词：相较于多数人联想到的宇宙大爆炸，生于1949年的首藤刚志却由此想到广岛、长崎的“胎内被爆者”，回忆起在石垣岛幸存的父亲与小学时的所见，心情沉重至无法续写。后半记述当年片头署名出错后，制作公司社长丹野雄二亲自登门致歉并递上保证书与一集稿酬，以及首藤借此加入广播作家工会、关注编剧著作权的往事。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第187回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch187/">[访谈翻译] 首藤刚志动画创作手记 第187回：洛奇亚默示录</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 187</span>
+  <span>首藤刚志回顾《洛奇亚爆诞》的创作：虽被要求做成爽快的冒险活剧，他仍借小智之母的台词与“小爱”“小美”之名延续前作“自我存在”及共存的主题；解析由鹿贺丈史配音、戏份惨遭删减的收藏家吉尔露太，并提及御前样在白板上生造“爆诞”一词与美版片名《洛奇亚默示录》。专栏后半忆及前辈因片头署名误植而与制作公司社长丹野雄二交涉的往事，并谈及日活浪漫情色片路线与《无耻学园》。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第186回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch186/">[访谈翻译] 首藤刚志动画创作手记 第186回：电影第二部的“深层海流”</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 186</span>
+  <span>首藤刚志详述第2部剧场版的构思缘起：在经历《超梦的逆袭》烟酒与镇静剂并用的身心透支后，他决意借冒险活剧转换心境，同时承接前作“自我存在”的命题，以“各自自我存在的共存”为核，并从创作小说《永恒的菲蕾娜》时深入研读的“深层海流”汲取灵感。面对三神鸟易沦为“怪兽摔角”的困境，他破例提出创作代表深层海流的电影原创宝可梦“X”，竟罕见获得御前样首肯，海报一度题作“X</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第185回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch185/">[访谈翻译] 首藤刚志动画创作手记 第185回：迈向《宝可梦》电影第二部</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 185</span>
+  <span>首藤刚志交代了自己缺席《超梦的逆袭》北美庆功拉斯维加斯之旅的缘由——既不喜应酬式的招待旅行，也正忙于一部聚焦牛顿、爱迪生、居里夫人与爱因斯坦的小剧场音乐剧，由此与御前样嫌隙渐深；继而回顾新作游戏延期导致的“游戏时间”与橘子群岛篇的诞生、第2部剧场版转向冒险活剧的难题，以及高层以“细眼易让人联想到东洋人”为由撤下小刚的荒唐决定。文末专栏则续述剧本署错名字播出后</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第184回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch184/">[访谈翻译] 首藤刚志动画创作手记 第184回：《超梦的逆袭》的下一步</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 184</span>
+  <span>首藤刚志回顾《超梦的逆袭》在日本与欧美的票房纪录及来自东欧各国的剧本使用费，并首次披露他担任系列构成时为TV版《宝可梦》构想的原定结局——以皮卡丘如斯巴达克斯般率众反抗、火箭队与喵喵充当共存桥梁，最终年迈小智重返少年出发前夕收束；文中还谈及《超梦！我就在这里》的由来以及婉拒拉斯维加斯庆功之旅引发的龃龉。文末专栏则追忆他早年因稿酬低廉改去打工的往事，以及成名作</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第183回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch183/">[访谈翻译] 首藤刚志动画创作手记 第183回：《超梦的逆袭》累了。</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 183</span>
+  <span>首藤刚志坦言《超梦的逆袭》在日本超乎预期的大卖令他喜忧参半，既担忧续作承受更高的票房压力，也点破制作高层口中“生命尊严”的通俗说法与他本人聚焦的自我存在命题之间的落差；继而追忆早年凭《魔法公主明琪桃子》《猿飞小忍者》《漫画初探物语》荣膺首届日本动画大奖编剧奖时的沉重心情，并梳理《电影旬报》及英国国教会神学担当官安·理查兹对该片的评价。文末更罕见刊载了广播剧《</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第182回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch182/">[访谈翻译] 首藤刚志动画创作手记 第182回：《超梦的逆袭》公映</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 182</span>
+  <span>首藤刚志回忆《超梦的逆袭》公映时的忐忑心境：他在小田原听闻首日爆满的消息，还在影院门前将预售票赠予因满场而落泪的孩子；随后细述亲赴影院观察亲子观众反应的感受、对日本本土狂热现象的隐忧，以及影片以8000万美元登顶全美周票房榜的佳绩。文末专栏则延续编剧著作权话题，追忆他自幼写作与稿酬的渊源，以及在剧本研究所第一次撰写无酬练习剧本所受的震撼。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第181回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch181/">[访谈翻译] 首藤刚志动画创作手记 第181回：《超梦的逆袭》前夜</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 181</span>
+  <span>首藤刚志回顾《超梦的逆袭》剧本第1稿毁誉参半的处境：总导演汤山邦彦在中段补写了小智营救皮卡丘的动作戏，红蓝闪烁事件导致TV版停播后，首藤又在主标题前破格置入由市村正亲演绎的核心命题独白；文中并谈及广播剧《超梦的诞生》中角色小爱（Ai）与小美（Mii）的命名由来，以及试映会后涌来的严厉批评。专栏后半段探讨编剧著作权的本质，并顺带吐露他对市面上编剧教材与编剧学校</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第180回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch180/">[访谈翻译] 首藤刚志动画创作手记 第180回：宝可梦的眼泪与超梦的记忆抹消</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 180</span>
+  <span>首藤刚志剖析《超梦的逆袭》高潮处宝可梦们流泪的深意——并非同情或怜悯，而是因小智石化而涌现的“丧失感”，并阐释超梦决意抹消众人记忆的苦心，同时提及初稿曾引发褒贬不一的反响。文末专栏则如实梳理了他所属的日本脚本家连盟、稿酬手续费与支付明细，以及相关剧本著作权团体的基本现状。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第179回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch179/">[访谈翻译] 首藤刚志动画创作手记 第179回：《超梦的逆袭》的高潮</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 179</span>
+  <span>首藤细解《超梦的逆袭》高潮戏的群像构思：从梦幻与超梦及本尊与复制体的搏杀，到武藏、小次郎的自我投射、小智的皮卡丘拒绝还手的茫然，以及喵喵与复制体仰望满月的那份日式“侘寂”；同时对比日英两版配乐差异，并澄清小智石化绝非规避死亡的妥协，而是对战信念陷入自我矛盾后的凝滞，皮卡丘的电击则是在呼唤这位无意识打破对战法则的少年。后半专栏详解音乐与剧本的二次使用费征收机制</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第178回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch178/">[访谈翻译] 首藤刚志动画创作手记 第178回：《宝可梦》电影版要做成自己能认可的作品……</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 178</span>
+  <span>首藤回顾自己在小田原早川海边敲定《超梦的逆袭》高潮走向的心路：自陈生性不喜写作、从不违心接手需盲从原作的改编案，正因总导演与游戏方看中的正是自己的作者风格，他决意哪怕触碰对战游戏的根基，也要写出令自己信服的高潮。文末专栏续谈动画剧本买断问题，剖析行业内愈演愈烈的“坏前例”风气，并介绍剧本著作权50年保护期与1.75%二次使用费比例。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第177回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch177/">[访谈翻译] 首藤刚志动画创作手记 第177回：可以否定《宝可梦》的对战吗？</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 177</span>
+  <span>首藤剖析《超梦的逆袭》中本尊与复制体赌上自我存在的决战，指出《宝可梦》游戏本质上仍是零风险的“代理战争”式对战游戏，而电影剧情势必引向对宝可梦对战的否定。顾及游戏方与制片方的微妙立场以及总导演的处境，他罕见地面对小田原大海苦思了一整天。文末专栏则针对动画制作公司试图诱签“剧本买断合同”的动向，告诫年轻编剧切莫轻易出卖著作权。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第176回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch176/">[访谈翻译] 首藤刚志动画创作手记 第176回：休载两周的致歉</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 176</span>
+  <span>首藤就专栏连续两周休载致歉，坦承全因自己独居东京工作室、昼夜颠倒且不节制养生所致；他既忠告编剧同行与新人切勿借酒消愁、慎防酒精依赖，也详述去年两度住院及今年因昔日搭档制片人骤逝、在葬礼归途出神晕倒而被救护车送医急救的惊险经过，同时澄清休载绝非遭到《宝可梦》方面施压，还提及在葬礼上偶遇“御前样”及《漫画初探物语》等往事。随后预告下回将重拾《超梦的逆袭》高潮否定</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第175回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch175/">[访谈翻译] 首藤刚志动画创作手记 第175回：继续讲《超梦的逆袭》的剧本</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 175</span>
+  <span>续谈《超梦的逆袭》剧本：追忆告别德国小镇时那位吉普赛姑娘的最后一声道谢，阐释因全球公映而将“歧视”埋作隐性主题的缘由；进而剖析宝可梦世界中野生与家养宝可梦的鸿沟、小智皮卡丘与火箭队喵喵“违规”设定背后原本预留的全剧大结局构想，以及为便于外语翻译而力求平实易懂的台词写法，最终落回小智石化与“否定对战”的高潮转折。文末专栏部分则结合真人导演对动画缺乏远景的批评，</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第174回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch174/">[访谈翻译] 首藤刚志动画创作手记 第174回：说“歧视”，也请不要想得太夸张</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 174</span>
+  <span>首藤谈及自己为何在《超梦的逆袭》中悄悄埋入“歧视”这一主题：先由早年成对创作的青春剧本《十八岁的杀意》与《街角的童话》谈起，继而借黑泽明《七武士》调侃商业企划会议中的所谓“主题”，再述日本媒体的禁用词自肃与阿伊努犬改名风波，最后深情回忆二十岁出头旅居德国乡下小镇时，与一位吉普赛女孩萍水相逢却骤然撞见无形歧视的往事。文末专栏部分则探讨分镜定死台词时长对声优表演</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第173回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch173/">[访谈翻译] 首藤刚志动画创作手记 第173回：请不要说出《宝可梦》的主题</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 173: Please Do Not State the Theme of Pokemon Outright</span>
+  <span>首藤首先申明本专栏面向对动画剧本感兴趣的读者，普通观众不必理会编剧的多余解说，并由科波拉的《现代启示录》谈到自己从不迷信剧本“HOW TO”指南书的创作观。随后话归《超梦的逆袭》，阐述自己立志拍出连陪孩子进影院的家长也能看进去的家庭电影，并首度挑明当年连对导演都隐瞒到底的潜藏主题——真品与复制品之间所滋生的“歧视问题”。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第172回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch172/">[访谈翻译] 首藤刚志动画创作手记 第172回：复制品与本体的“自己是什么？”</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 172: What am I? Clone and Original</span>
+  <span>首藤剖析《超梦的逆袭》中超梦身为“幻之宝可梦”梦幻的复制品而深陷存在焦虑的根源，回顾梦幻从游戏“Bug”传闻化作设定的微妙来历，结合《漫画初探物语》时期的基因操作调研、克隆羊多莉与雪莱《弗兰肯斯坦》，探讨复制品与本体各自面对“自己是什么”时的心结与矛盾。文末专栏则聊起早年真人电影导演跨界执导动画的苦闷，并从剧本角度评析恩地日出夫执导的动画电影《奔向地球》。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第171回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch171/">[访谈翻译] 首藤刚志动画创作手记 第171回：《宝可梦》的超梦能通行于世界吗？</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 171: Can Mewtwo Travel Across the World?</span>
+  <span>首藤由自家兄妹的成长记忆与团块世代的时代风貌说起，叹息当下学力滑坡与“大家都一样就好”的风气，继而深入剖析《超梦的逆袭》的核心命题：无法在被坂木当作工具的处境里寻得存在价值的超梦，如何追问“自己是什么”，以及“复制品胜过真品”这一主题能否跨越宗教文化通行世界。文末专栏则谈起在Anime Style读到的业内访谈，回顾早年真人电影导演跨界执导动画时对动画的苛评</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第170回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch170/">[访谈翻译] 首藤刚志动画创作手记 第170回：今年也请多关照，若能派上用场我就很高兴</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 170: New Year Greetings and Memoir Reflection</span>
+  <span>2009年新年开篇，首藤厘清自己与当下《宝可梦》制作的距离，申明专栏所记仅是出自个人视角的早期“无印”往事，顺带谈及《漫画初探物语》的长寿纪录与女儿的观影代沟。后半篇“人人都能成为编剧”则转述编剧教师的叹息，剖析当下业界与观众读懂剧本能力的衰退、剧本作为作品入口的决定性作用，以及当年日本电影完成度虽高却仍差临门一脚的症结。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第169回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch169/">[访谈翻译] 首藤刚志动画创作手记 第169回：《宝可梦》这里是哪里？我是谁？</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 169: Pokemon - Where is this place? Who am I?</span>
+  <span>首藤讲述自己为何执意让《超梦的逆袭》以超梦的独白“这里是哪里？我是什么？”开场，并援引《哈姆雷特》与芥川龙之介的《河童》阐发“自我存在”这一主题，回溯在TV版因停播未能先行铺垫的情况下，力邀话剧名家市村正亲出演超梦的经过。文末专栏则谈及《福星小子2》的剧本与分镜疑云，以及自己对导演沟通与系列构成工作的切身体会。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第168回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch168/">[访谈翻译] 首藤刚志动画创作手记 第168回：《超梦的逆袭》市村正亲先生</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 168: Mewtwo Strikes Back and Masachika Ichimura</span>
+  <span>谈为超梦配音的市村正亲先生：先剖析剧场版动画起用明星、单独补录的做法与模式化的声优演技，再讲述市村先生的舞台演艺资历、总导演推荐他的渊源，以及《超梦的逆袭》的主题与结尾台词。文末附一则关于个人作品资料入藏小田原市立图书馆的通知。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第167回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch167/">[访谈翻译] 首藤刚志动画创作手记 第167回：《宝可梦》事件之前的《超梦的逆袭》</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 167: Mewtwo Strikes Back before the Pokemon Incident</span>
+  <span>首藤结合文艺复兴阐述《超梦的逆袭》中“我究竟是什么”这一主题的普遍性，回顾剧本第1稿中梦幻的大段台词如何在第2稿被悉数删去、导演补加小智破坏复制机一幕的由来，以及因停播四个月而急需超梦开场戏时汤山导演提名市村正亲的契机。后半详述他为《福星小子》剧场版第二部构思的取巧大纲（失忆拉姆的内心世界与友引高中众人的求生）、破例撰写分场大纲的经过，以及押井导演宣布退出后</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第166回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch166/">[访谈翻译] 首藤刚志动画创作手记 第166回：宝可梦《超梦的逆袭》的主题</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 166: The Theme of Mewtwo Strikes Back</span>
+  <span>首藤讲述《宝可梦》事件后停播4个月对剧场版《超梦的逆袭》的影响、片名先行定下而“逆袭”实指对自我存在的追问，以及他对这一主题能否在海外通用的思考；其间穿插《杜子春》创作往事与被称为“催泪首藤”的轶闻，最后灵光一闪想到文艺复兴。后半回顾撰写《福星小子》剧场版第二部剧情大纲时的种种曲折。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第165回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch165/">[访谈翻译] 首藤刚志动画创作手记 第165回：宝可梦事件催生的指南</a></h3>
-  <span></span>
+  <span>首藤讲述NHK动画也曾发生类似事件却未被报道、事件原因被归结为“帕卡帕卡”（红蓝高频闪烁）表现手法、NHK与民放联发布指南的具体内容，以及他对观看电视方式与大屏电视的思考，并引述桥本忍关于电影与电视帧数差异的见解。后半回忆编剧金春智子，以及受托撰写《福星小子》剧场版第二部大纲时与押井守的接触经历。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第163回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch163/">[访谈翻译] 首藤刚志动画创作手记 第163回：《宝可梦》动画陷入窘境的策划人</a></h3>
-  <span></span>
+  <span>首藤追忆“御前样”在早期会议上屡屡否定他人意见的手法与缘由，讲述《宝可梦》动画化拍板的内情、剧场版《超梦的逆袭》立项时的雄心，以及宝可梦事件爆发后各方隐秘的追责心理与御前样的窘境。专栏后半探讨编剧与导演的几种合作形态，并回溯自己早年婉拒《福星小子》电视动画编剧邀约的缘由。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第162回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch162/">[访谈翻译] 首藤刚志动画创作手记 第162回：宝可梦事件，相关人士们……</a></h3>
-  <span></span>
+  <span>首藤回忆动画停播后的首次剧本会议，记录总导演与自己当时的沉重反应、舆论对《宝可梦》的汹涌抨击，以及游戏制作方、电视台和幕后推手“御前样”的艰难处境，并剖析漫画与游戏动画化的潜在风险。专栏后半写他在涩谷书店偶遇某位导演的新书，进而追忆早年曾与对方有过交集却中途告吹的往事。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第161回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch161/">[访谈翻译] 首藤刚志动画创作手记 第161回：宝可梦事件第2天</a></h3>
-  <span></span>
+  <span>因病休载后恢复连载，坦述3D龙事件令自己背负沉重不安的心境，并澄清专栏从未遭到《宝可梦》相关人士施压，顺带回顾自己以写作谋生的人生信条与唯一一次来自某机器人动画制作人的投诉。随后对比展现《宝可梦》颇为规范的制作体制，回忆事发两日后电视台宣布停播、例行剧本会议气氛凝重的情形，文末则点评近期数部日本电影的剧本问题。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第160回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch160/">[访谈翻译] 首藤刚志动画创作手记 第160回：宝可梦事件 当天的医院里……</a></h3>
-  <span></span>
+  <span>讲述事件发生约一年半后，自己在小田原的医院住院时，从当年值班的护士口中得知事发当晚送医女孩的救治始末；同时穿插回忆事件次日制作公司下达媒体封口通知，以及熟人与医生友人先后致电忠告的经过。后半部分则由一部“刻意破坏剧本”的近作动画切入，结合自己童年观看《幻想曲》的体验，剖析影像洗脑与剧本的关系。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第159回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch159/">[访谈翻译] 首藤刚志动画创作手记 第159回：宝可梦事件 当夜辗转苦闷</a></h3>
-  <span></span>
+  <span>回忆3D龙事件当夜自己重看问题剧集的经过，剖析百英寸投影幕布反射光与显像管电视直射光的观感差异及“帕卡帕卡”（红蓝高频闪烁）技法，并反思自己当年在《机动战舰抚子号》中刻意避开《电子世界争霸战》式电脑世界、此次却未叫停大纲的遗憾与苦闷。文末则举《我的太太是18岁》与奥特系列剧本为例，漫谈别具一格的舞台指示。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第158回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch158/">[访谈翻译] 首藤刚志动画创作手记 第158回：宝可梦事件从“活该。啊哈哈”开始</a></h3>
-  <span></span>
+  <span>回顾写完《宝可梦》小说第1卷后，自己在人气压力与创作干劲中的心态转变、动画剧本会议上没有女性编剧的缘由，以及为火箭队角色曲《永远的火箭队》作词的始末。继而回忆1997年12月16日深夜在工作室接到神秘“活该”电话、随后从妻子来电中得知3D龙事件的经过，文末则借《明琪桃子》的一幕剖析舞台指示的写法。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第157回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch157/">[访谈翻译] 首藤刚志动画创作手记 第157回：宝可梦意料之外的事件——数个月前</a></h3>
-  <span></span>
+  <span>回顾“3D龙事件”留下的长远影响，以及《宝可梦》小说第1、2卷的创作幕后：为兼顾儿童与成人读者设计的两种文体、各章后的世界观附录、小说与动画剧本之间的取舍、初版漏印段落的绝版稀缺书，以及火箭队主题曲《永远的火箭队》的诞生。专栏后半段以上回提到的剧本范例切入，剖析动作提示的写作要领，并分享自己当年在《魔法公主明琪桃子》中写下“巨大UFO降临”这一任性场面的趣闻</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第156回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch156/">[访谈翻译] 首藤刚志动画创作手记 第156回：在《宝可梦》中初次体会到压力</a></h3>
-  <span></span>
+  <span>围绕《宝可梦》动画走红前后剧本会议气氛的变化，首藤讲述自己受总导演推荐接下系列构成、与S出版社的旧缘、对火箭队三人组作为实质主角的定位，以及小说、作词与只敲定片名的电影《超梦的逆袭》接踵而至时初次体会到的压力。专栏后半段则犀利吐槽了一本面向团块世代的编剧招生教材及其附带的糟糕范例剧本。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第155回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch155/">[访谈翻译] 首藤刚志动画创作手记 第155回：不听人类摆布的宝可梦</a></h3>
-  <span></span>
+  <span>首藤回顾第31话《好多地鼠》的构思：他最初以播出一年半、约80话完结为前提规划整体结构，将“人类与宝可梦（自然与人类）的关系”定为核心主题，并把不听人类摆布的地鼠设为通向最终回的伏笔；随着动画不断延长，这处伏笔最终失去了用武之地。文中还谈及小说版《宝可梦》的创作初衷、游戏第二作延期带来的影响，并在专栏后半探讨了剧本原创性与动画界轻视剧本的现状。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第152回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch152/">[访谈翻译] 首藤刚志动画创作手记 第152回：宝可梦的叫声是哪国语言？</a></h3>
-  <span></span>
+  <span>首藤刚志从第17话《巨大宝可梦之岛！？》的海外反响切入，深入探讨宝可梦动画的人类视角、“代理战争”式对战本质与模糊的宝可梦意志，并回忆制片人提出的“四国语言妙蛙种子”、“呆呆兽的一天”等奇思妙想。随后谈及第20话《幽灵宝可梦与夏日祭》的纯爱实验构思与第31话《好多地鼠！》，并在专栏后半段以《魔法公主明琪桃子》第46话《梦之费纳利纳萨》为例，畅谈演出与剧本的良</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第151回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch151/">[访谈翻译] 首藤刚志动画创作手记 第151回：《宝可梦》带字幕</a></h3>
-  <span></span>
+  <span>首藤刚志回顾第17话《巨大宝可梦之岛！？》为宝可梦叫声配字幕的来龙去脉：原本心存顾虑的他，却在“御前会议”上替制作团队力排众议，最终不得不亲自执笔，并受欧洲廉价酒馆的启发构思出“发牢骚”的字幕桥段。专栏后半段以《魔法公主明琪桃子》中金春智子、筒井友美的剧本为例，探讨好剧本如何激发整支制作团队的热情。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第150回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch150/">[访谈翻译] 首藤刚志动画创作手记 第150回：《宝可梦》“正辉的灯塔”</a></h3>
-  <span></span>
+  <span>首藤刚志回顾自己执笔的第13话《正辉的灯塔》，详述为何对安排研究家正辉登场颇感棘手、如何刻意回避“人类与宝可梦的关系”这一核心主题，以及向雷·布拉德伯里名作《雾笛》致敬的灯塔构思与幻之宝可梦设定。专栏后半段记述他在博客上收到关于《战国魔神豪将军》小说版与《巴黎的伊莎贝尔》的两则留言，由衷抒发坚持原创的欣慰与感慨。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第149回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch149/">[访谈翻译] 首藤刚志动画创作手记 第149回：如果让《宝可梦》稍微写实一点……？</a></h3>
-  <span></span>
+  <span>谈及第9集《宝可梦必胜手册》中霸凌描写的修改经过，以及借这一集提出“学校所学的知识在现实中究竟有没有用”的创作意图，并回顾游戏团队与其他动画业内人士的反响。后半部分探讨好莱坞电影与日本动画对待剧本的差异，以及编剧的稿酬与二次使用著作权费。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第148回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch148/">[访谈翻译] 首藤刚志动画创作手记 第148回：《宝可梦必胜手册》</a></h3>
-  <span></span>
+  <span>介绍动画第9集《宝可梦必胜手册》的剧情大纲：首藤希望在架空世界里融入现实中孩子的疑问，于是从自己10岁时对“学校所学是否有用”的困惑谈起，并附上大纲链接与过审经过。专栏末尾探讨具备独创性之人的两种类型，以及编剧写出独创剧本的意义。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第147回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch147/">[访谈翻译] 首藤刚志动画创作手记 第147回：《宝可梦》什么都没做的系列构成</a></h3>
-  <span></span>
+  <span>谈及早期担任《宝可梦》系列构成时只写了简略备忘录的往事，以第5集老人“武能”化用自《无能的人》为例，分享对圈内梗与戏仿的看法，并聊到竹中直人与《结晶塔的帝王》。后半谈及自己执笔的第9集、“读本会”与“剧本会议”的称呼之差，以及动画制作中编剧的独创性如何被分镜等后续环节改写。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第146回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch146/">[访谈翻译] 首藤刚志动画创作手记 第146回：在动画《宝可梦》中我能做什么？</a></h3>
-  <span></span>
+  <span>记述在《宝可梦》开机派对上即兴致辞、夸口“能做到151集”的往事，以及游戏团队成员对他说喜欢《偶像天使阳子》，由此确定自己作为系列构成专门撰写离经叛道剧集的定位。后半部分探讨何谓“首藤调”，并回顾重读自己早年手写原稿时的感慨。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第145回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch145/">[访谈翻译] 首藤刚志动画创作手记 第145回：在《宝可梦》的开机派对上……</a></h3>
-  <span></span>
+  <span>首藤回忆在《宝可梦》开机派对上的难忘一幕：谈及动画版原创火箭队与游戏版的区别、打造老少咸宜的合家欢动画的理念、三位声优主动承诺每集一字不差念好开场白的干劲，以及自己夹在“御前样”与游戏原作方之间的微妙处境。专栏后半则借小学四年级偷看怪兽片《大怪兽巴朗》后向同学信口胡诌的往事，道出人的记忆如何被原创性悄然改写。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第144回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch144/">[访谈翻译] 首藤刚志动画创作手记 第144回：《宝可梦》系列构成</a></h3>
-  <span></span>
+  <span>首藤回顾担任动画版《宝可梦》系列构成时异于往常的做法：将各话放手交给职业编剧与导演，自己在剧本会议与后期配音现场鲜少插嘴、也不写下集预告；同时聊及被称为“御前样”的强势制作人、严谨周到的制作体制，以及早已拟好的四话大结局构想。专栏末尾则借带女儿逛迪士尼乐园的趣事，继续畅谈“原创性”。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第143回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch143/">[访谈翻译] 首藤刚志动画创作手记 第143回：《宝可梦》第1、2话播出</a></h3>
-  <span></span>
+  <span>首藤回顾动画版《宝可梦》的创作主题：以电影《伴我同行》般的少年冒险与怀旧情怀为底色，阐述为何小智与火箭队不会变老、为何宝可梦是“理想的生物”、为何不愿让战斗喧宾夺主，并细述第1、2话的角色设定、剧本会议、后期配音直至1997年4月1日开播的幕后经过。章末则继续讨论如何检验自己的“原创性”。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第142回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch142/">[访谈翻译] 首藤刚志动画创作手记 第142回：《宝可梦》音乐剧？</a></h3>
-  <span></span>
+  <span>首藤刚志披露自己最初提交的《宝可梦》系列构成案竟是全篇以歌曲担任旁白的“音乐剧形式”，并笑谈这实则是为了替此前会议记录里遭否决的点子解围而故意抛出的烟雾弹；在随后改写的方案中，他不仅复活了火箭队的武藏、小次郎与喵喵三人组，还从游戏开场彩蛋里捕捉到电影《伴我同行》的意蕴，意图借此洗去“代理战争”的观感。文末专栏则谈及将读过的书、看过的电影融入己心后重新落笔时的</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第141回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch141/">[访谈翻译] 首藤刚志动画创作手记 第141回：试玩了游戏</a></h3>
-  <span></span>
+  <span>首藤刚志首先申明自己书写《宝可梦》动画往事的立场：全文不具恶意、仅用职称而不具实名，只以一名亲历剧本创作的个人视角出发，并对动画团队十余年如一日维持人气的持久力表示敬意。随后他回忆了购置转接装置试玩《宝可梦》游戏时的困惑、从会议记录中发现总由动画化总指挥一人接连提出异议的情形，以及在提交首份系列构成案前的思索。文末专栏则讲述如何借由表达他人的独特之处来磨炼并</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第140回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch140/">[访谈翻译] 首藤刚志动画创作手记 第140回：请爱《宝可梦》</a></h3>
-  <span></span>
+  <span>首藤刚志从初访《宝可梦》制作组便领到会议记录而非企划书的惊讶说起，详述影视动画业界围绕企划书的生态实情：制片人与年轻编剧之间的微妙关系、自己早年原创悬疑企划遭人擅自拍成电视剧后达成和解的往事，以及自己只接指名邀约的职业坚持；随后谈及《宝可梦》会议记录中那句令他倍感意外的工作人员寄语“请爱《宝可梦》”。文末专栏则探讨两个独创个体相互吸引的本质、恋爱与友情之别，</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第139回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch139/">[访谈翻译] 首藤刚志动画创作手记 第139回：对游戏动画化的想法</a></h3>
-  <span></span>
+  <span>首藤刚志回顾受邀担任《宝可梦》系列构成前的种种思绪：他对游戏开发的认知源于监修个人小说《永恒的菲蕾娜》游戏化的经历，由此剖析了游戏与动画在剧本结构上的差异、原作影像化与原作者的微妙关系，并穿插了一段责任编辑替年轻作家婉拒企划的往事。文末专栏则谈到如何用恰当的言语赞美他人独有的优点，借此发掘并印证自身的独创性。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第138回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch138/">[访谈翻译] 首藤刚志动画创作手记 第138回：谈《宝可梦》之前……</a></h3>
-  <span></span>
+  <span>首藤刚志回顾受汤山邦彦推荐出任《宝可梦》系列构成，以及这部作品严密的制作体制与版权管理，讲述了自己想在慈善绘马上画皮卡丘却被叫停的往事；继而对比音乐与剧本在海外著作权版税处理上的差异，并提及《魔法公主明琪桃子》在海外播出的情况。文末专栏部分讨论了以善意还是恶意看待他人独创性的差别。</span>
 </article>
 
 <article class="resource-network-card">
   <p>1998 · interview_translation · 劇場版ポケットモンスター ミュウツーの逆襲 劇場パンフレット（Internet Archive）</p>
   <h3><a href="/访谈翻译/翻译/官方档案/scan-toho-m01-pamphlet-mewtwo-strikes-back/">1998东宝《剧场版 宝可梦 超梦的逆袭／皮卡丘的暑假》公式剧场小册子：监修石原恒和首映寄语、1996诞生解说、故事导读与演职员全录</a></h3>
-  <span></span>
+  <span>1998年东宝发行剧场版首作《超梦的逆袭／皮卡丘的暑假》官方小册子全文转录：监修石原恒和亲笔首映寄语、1996年宝可梦诞生与跨媒介展开解说、真品与复制体对决故事导读、16位声优简介及两作完整核心演职员档案。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

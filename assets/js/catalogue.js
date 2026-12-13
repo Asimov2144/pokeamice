@@ -33,7 +33,9 @@
       year: document.getElementById("searchYearFilter"),
       source: document.getElementById("searchSourceFilter"),
       type: document.getElementById("searchTypeFilter"),
-      collection: document.getElementById("searchCollectionFilter")
+      collection: document.getElementById("searchCollectionFilter"),
+      proof: document.getElementById("searchProofFilter"),
+      lang: document.getElementById("searchLangFilter")
     };
 
     const PEOPLE_BASE = window.pokeamicePeopleBase || "/people/";
@@ -149,8 +151,34 @@
         year: filterEls.year ? filterEls.year.value : "",
         source: filterEls.source ? filterEls.source.value : "",
         type: filterEls.type ? filterEls.type.value : "",
-        collection: filterEls.collection ? filterEls.collection.value : ""
+        collection: filterEls.collection ? filterEls.collection.value : "",
+        proof: filterEls.proof ? filterEls.proof.value : "",
+        lang: filterEls.lang ? filterEls.lang.value : ""
       };
+    }
+
+    function langBucket(raw) {
+      const v = String(raw || "").toLowerCase().trim();
+      if (!v || v === "unknown") return "";
+      if (v === "ja" || v.indexOf("ja-") === 0 || v === "japanese" || v === "日语") return "ja";
+      if (v === "en" || v.indexOf("en-") === 0 || v === "english" || v === "英语") return "en";
+      if (v === "zh" || v.indexOf("zh-") === 0 || v === "chinese" || v === "中文") return "zh";
+      return "other";
+    }
+
+    function normalizeFilterParam(key, raw) {
+      const v = String(raw || "").trim();
+      if (!v) return "";
+      if (key === "proof") {
+        if (/^(done|verified|manual|已校对)$/i.test(v)) return "已校对";
+        if (/^(draft|pending|machine|初译待校)$/i.test(v)) return "初译待校";
+        return v;
+      }
+      if (key === "lang") {
+        if (/^(other|其他|其他外语)$/i.test(v)) return "other";
+        return langBucket(v) || v;
+      }
+      return v;
     }
 
     function optionList(values, fallback) {
@@ -197,9 +225,11 @@
       setSelect(filterEls.source, keep.source, true);
       setSelect(filterEls.type, keep.type, true);
       setSelect(filterEls.collection, keep.collection, false);
+      setSelect(filterEls.proof, keep.proof, false);
+      setSelect(filterEls.lang, keep.lang, false);
       if (pendingParams) {
-        ["type", "work", "person", "year", "source", "collection"].forEach(function (k) {
-          if (pendingParams.get(k) && filterEls[k]) setSelect(filterEls[k], pendingParams.get(k), false);
+        ["type", "work", "person", "year", "source", "collection", "proof", "lang"].forEach(function (k) {
+          if (pendingParams.get(k) && filterEls[k]) setSelect(filterEls[k], normalizeFilterParam(k, pendingParams.get(k)), false);
         });
         pendingParams = null;
       }
@@ -468,7 +498,7 @@
       if (!isSearchPage || !window.history || !window.history.replaceState) return;
       const params = new URLSearchParams();
       if (filters.query) params.set("q", filters.query);
-      ["type", "collection", "person", "work", "year", "source"].forEach(function (k) {
+      ["type", "collection", "person", "work", "year", "source", "proof", "lang"].forEach(function (k) {
         if (filters[k]) params.set(k, filters[k]);
       });
       const qs = params.toString();
@@ -511,7 +541,7 @@
       lastEntries = sorted;
 
       if (status && listMode) {
-        const narrowed = hasQuery || ["person", "work", "year", "source", "type", "collection"].some(function (k) { return filters[k]; });
+        const narrowed = hasQuery || ["person", "work", "year", "source", "type", "collection", "proof", "lang"].some(function (k) { return filters[k]; });
         const parts = [narrowed ? `<b>${sorted.length}</b> 条结果` : `全部 <b>${sorted.length}</b> 条`];
         if (meta && meta.relaxed) parts.push("没有同时含全部关键词的，已放宽为部分匹配");
         else if (meta && meta.pendingFulltext) parts.push("正在检索正文…");
@@ -579,6 +609,8 @@
           if (filters.source && String(it.source || "未注明来源") !== filters.source) return false;
           if (filters.type && contentType(it.type) !== filters.type) return false;
           if (filters.collection && !(it.col || []).includes(filters.collection)) return false;
+          if (filters.proof && proofLabel(it.proof) !== filters.proof) return false;
+          if (filters.lang && langBucket(it.lang) !== filters.lang) return false;
           if (filters.query) {
             const hay = normalize([it.title, it.display_title, it.original_title, it.excerpt, it.dek, (it.people || []).join(" "), (it.works || []).join(" "), (it.tags || []).join(" ")].join(" "));
             if (!filters.query.toLowerCase().split(/\s+/).every(function (t) { return hay.includes(t); })) return false;
@@ -653,10 +685,10 @@
       const params = new URLSearchParams(window.location.search);
       let any = false;
       if (params.get("q")) { queryInput.value = params.get("q"); any = true; }
-      const keys = ["type", "work", "person", "year", "source", "collection"].filter(function (k) { return params.get(k) && filterEls[k]; });
+      const keys = ["type", "work", "person", "year", "source", "collection", "proof", "lang"].filter(function (k) { return params.get(k) && filterEls[k]; });
       if (keys.length) {
         any = true;
-        if (loaded) keys.forEach(function (k) { setSelect(filterEls[k], params.get(k), false); });
+        if (loaded) keys.forEach(function (k) { setSelect(filterEls[k], normalizeFilterParam(k, params.get(k)), false); });
         else pendingParams = params;
       }
       return any;
@@ -789,7 +821,7 @@
         const item = v.closest(".fbar__item");
         if (item) item.classList.toggle("is-set", !!value);
       });
-      const any = !!(filters.query || filters.person || filters.work || filters.year || filters.source || filters.type || filters.collection);
+      const any = !!(filters.query || filters.person || filters.work || filters.year || filters.source || filters.type || filters.collection || filters.proof || filters.lang);
       document.querySelectorAll("[data-fbar-clear]").forEach(function (b) { b.hidden = !any; });
     }
 

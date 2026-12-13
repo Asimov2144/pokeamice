@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>HEROZ</h2>
-    <span>1 篇文章 · 0 条评注 · 2016</span>
+    <span>1 篇文章 · 2016</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2016 · article · 『ポケモンコマスター』の優秀すぎるAIの秘密に迫る。開発陣イチ推しのポケモンは？</p>
   <h3><a href="/访谈资料/来源登记/source-dengeki-pokemon-comaster-ai/">访谈来源：《Pokémon Duel／ポケモンコマスター》的棋盘规则与 AI</a></h3>
-  <span>&lt;aside class=&quot;notice--info source-record-note&quot; role=&quot;note&quot;&lt;p&lt;strong来源记录，不是全文翻译。&lt;/strong本站收录书目信息与简短阅读导引；完整问答请在原站阅读，未转载原文全文或图片。&lt;/p&lt;/aside 来源与受访者 - 原题：『ポケモンコマスター』の優秀すぎるAIの秘密に迫る。開発陣イチ推</span>
+  <span>来源记录与阅读导引。电击采访四名开发成员，讨论实体棋盘游戏转为手机应用时的规则整理、平衡调整与 AI 开发。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

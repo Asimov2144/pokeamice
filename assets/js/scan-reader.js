@@ -74,9 +74,23 @@
     clearHighlight();
     cropsOf(i);
   }
-  function goTo(i, andScroll) {
+  function syncPageContext(i, updateUrl) {
+    var p = plateOf(i);
+    var pageNum = i + 1;
+    var labelText = p && p.dataset.scanLabel ? p.dataset.scanLabel : String(pageNum);
+    var hash = "#scan-page-" + pageNum;
+    if (updateUrl) {
+      try { window.history.replaceState(null, "", hash); } catch (_) {}
+    }
+    window.dispatchEvent(new CustomEvent("pokeamice:context-change", {
+      detail: { hash: hash, label: "扫描第 " + labelText + " 页" }
+    }));
+  }
+
+  function goTo(i, andScroll, skipUrlUpdate) {
     show(i, "nav");
     lastTurn = Date.now();
+    syncPageContext(i, !skipUrlUpdate);
     var section = sections.find(function (s) { return Number(s.dataset.scanPageSection) === i; });
     if (andScroll && section) {
       var top = section.getBoundingClientRect().top + window.pageYOffset - 72;
@@ -286,11 +300,42 @@
   setVertical(vStored !== "0");
   if (vBtn) vBtn.addEventListener("click", function () { setVertical(!root.classList.contains("is-vertical-orig")); });
 
+  reader.querySelectorAll("[data-scan-copy-page]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var pageNum = (current >= 0 ? current : 0) + 1;
+      var hash = "#scan-page-" + pageNum;
+      var fullUrl = window.location.origin + window.location.pathname + hash;
+      syncPageContext(current >= 0 ? current : 0, true);
+      var done = function () {
+        var orig = b.textContent;
+        b.textContent = "已复制";
+        setTimeout(function () { b.textContent = orig; }, 1500);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(fullUrl).then(done, done);
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = fullUrl;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
   // ---- arriving by anchor: the page first, then the paragraph -----------------
   function byHash() {
     var h = location.hash || "";
-    var m = h.match(/^#scan-page-(\d+)$/);
-    if (m) { goTo(Number(m[1]) - 1, false); return; }
+    var m = h.match(/^#scan-page-(\d+)$/) || h.match(/^#page=(\d+)$/);
+    if (m) {
+      var targetIdx = Math.max(0, Number(m[1]) - 1);
+      goTo(targetIdx, true, true);
+      return;
+    }
     if (/^#segment-\d+$/.test(h)) {
       var el = document.getElementById(h.slice(1));
       if (el && el.dataset.scanPageIndex !== undefined) { activate(el, true); lastTurn = Date.now(); }

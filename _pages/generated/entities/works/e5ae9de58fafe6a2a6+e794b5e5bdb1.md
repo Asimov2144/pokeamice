@@ -1,32 +1,15 @@
 ---
-title: "宝可梦 电影 - 作品"
+layout: null
 permalink: "/entities/works/e5ae9de58fafe6a2a6+e794b5e5bdb1/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>作品</p>
-    <h2>宝可梦 电影</h2>
-    <span>1 篇文章 · 0 条评注 · 2007</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/works/">返回作品索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2007 · gamefreak_director_column · 増田部長のめざめるパワー 第70回</p>
-  <h3><a href="/gamefreak-director/entry-070/">[GameFreak部长专栏] 第70回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 周六上午，我去了次世代世界兴趣博览会！ 从东京出发的电车里，孩子们就已经沉浸在游戏的世界里了。 大家玩着各种各</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：宝可梦 电影</title>
+<link rel="canonical" href="{{ '/entities/works/宝可梦-电影/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/works/宝可梦-电影/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/works/宝可梦-电影/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/works/宝可梦-电影/' | relative_url }}">宝可梦 电影</a>。</p></body></html>

@@ -1,0 +1,294 @@
+---
+layout: default
+title: "找不到这一页 (404)"
+permalink: /404.html
+sitemap: false
+search: false
+crumbs: false
+robots: "noindex,follow"
+description: "请求的页面不存在或已迁移。可在站内检索访谈、杂志扫描、官方博客、人物与作品档案。"
+---
+
+<style>
+  .pa-404 {
+    max-width: 52rem;
+    margin: 2.5rem auto 4.5rem;
+    padding: 0 1.25rem;
+  }
+  .pa-404__eyebrow {
+    margin: 0 0 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6b7280;
+  }
+  .pa-404__title {
+    margin: 0 0 0.65rem;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    line-height: 1.25;
+  }
+  .pa-404__lead {
+    margin: 0 0 1.25rem;
+    color: #4b5563;
+    font-size: 0.98rem;
+    line-height: 1.7;
+  }
+  .pa-404__path {
+    display: inline-block;
+    max-width: 100%;
+    padding: 0.12rem 0.45rem;
+    border-radius: 4px;
+    background: rgba(128, 128, 128, 0.12);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.86em;
+    word-break: break-all;
+  }
+  .pa-404__form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 1.5rem 0 1.75rem;
+  }
+  .pa-404__input {
+    flex: 1 1 16rem;
+    min-width: 0;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid rgba(128, 128, 128, 0.36);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #14171c;
+    font-size: 0.95rem;
+  }
+  .pa-404__btn {
+    padding: 0.65rem 1.2rem;
+    border: 1px solid #0f4c81;
+    border-radius: 8px;
+    background: #0f4c81;
+    color: #ffffff;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .pa-404__btn:hover,
+  .pa-404__btn:focus-visible {
+    background: #0c3d68;
+  }
+  .pa-404__suggest {
+    margin: 0 0 2rem;
+    padding: 1rem 1.15rem;
+    border: 1px solid rgba(128, 128, 128, 0.22);
+    border-radius: 10px;
+    background: rgba(128, 128, 128, 0.04);
+  }
+  .pa-404__suggest h2 {
+    margin: 0 0 0.65rem;
+    font-size: 0.96rem;
+  }
+  .pa-404__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .pa-404__list li a {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.35rem 0.75rem;
+    padding: 0.45rem 0.6rem;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  .pa-404__list li a:hover,
+  .pa-404__list li a:focus-visible {
+    background: rgba(15, 76, 129, 0.08);
+  }
+  .pa-404__list small {
+    color: #6b7280;
+    font-size: 0.78rem;
+  }
+  .pa-404__sub {
+    margin: 0 0 0.75rem;
+    font-size: 1rem;
+  }
+  .pa-404__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr));
+    gap: 0.75rem;
+  }
+  .pa-404__card {
+    display: block;
+    padding: 0.85rem 1rem;
+    border: 1px solid rgba(128, 128, 128, 0.24);
+    border-radius: 9px;
+    text-decoration: none !important;
+    color: inherit !important;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .pa-404__card:hover,
+  .pa-404__card:focus-visible {
+    border-color: #0f4c81;
+    transform: translateY(-1px);
+  }
+  .pa-404__card strong {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 0.95rem;
+  }
+  .pa-404__card span {
+    display: block;
+    color: #6b7280;
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+  body.theme-bg-black .pa-404__lead,
+  body.theme-bg-black .pa-404__card span,
+  body.theme-bg-black .pa-404__list small,
+  body.theme-bg-black .pa-404__eyebrow {
+    color: #a3adb8;
+  }
+  body.theme-bg-black .pa-404__input {
+    background: #1c2026;
+    border-color: #454f5b;
+    color: #eef3f7;
+  }
+  body.theme-bg-black .pa-404__btn {
+    background: #2b6cb0;
+    border-color: #2b6cb0;
+  }
+  body.theme-bg-black .pa-404__card:hover,
+  body.theme-bg-black .pa-404__card:focus-visible {
+    border-color: #9fd7ff;
+  }
+  body.theme-bg-black .pa-404__list li a:hover,
+  body.theme-bg-black .pa-404__list li a:focus-visible {
+    background: rgba(159, 215, 255, 0.12);
+  }
+</style>
+
+<main id="main" class="pa-404" role="main">
+  <p class="pa-404__eyebrow">404 · Page Not Found</p>
+  <h1 class="pa-404__title">这页档案不在原来的位置了</h1>
+  <p class="pa-404__lead">
+    请求的地址 <code class="pa-404__path" id="pa404Path">/</code> 没有对应页面——可能是旧链接已归并重排，或者地址输入有误。可以直接在下方按关键词、人名或作品名检索全库：
+  </p>
+
+  <form class="pa-404__form" id="pa404Form" action="{{ '/search/' | relative_url }}" method="get" role="search">
+    <label class="sr-only" for="pa404Input">检索站内资料</label>
+    <input type="search" id="pa404Input" name="q" class="pa-404__input" placeholder="输入访谈标题、人物、作品或关键词…" autocomplete="off">
+    <button type="submit" class="pa-404__btn">去检索中心查找</button>
+  </form>
+
+  <section class="pa-404__suggest" id="pa404Suggest" hidden aria-labelledby="pa404SuggestTitle">
+    <h2 id="pa404SuggestTitle">你可能在找这些资料</h2>
+    <ul class="pa-404__list" id="pa404List"></ul>
+  </section>
+
+  <h2 class="pa-404__sub">常用馆藏入口</h2>
+  <div class="pa-404__grid">
+    <a class="pa-404__card" href="{{ '/' | relative_url }}">
+      <strong>首页 · 资料总览</strong>
+      <span>按专题图块、类型、人物、作品与年份浏览全部馆藏</span>
+    </a>
+    <a class="pa-404__card" href="{{ '/search/' | relative_url }}">
+      <strong>检索中心</strong>
+      <span>多维度交叉筛选访谈翻译、杂志扫描与官方博客</span>
+    </a>
+    <a class="pa-404__card" href="{{ '/people/' | relative_url }}">
+      <strong>人物库</strong>
+      <span>主创受访者与历代游戏制作名单成员档案</span>
+    </a>
+    <a class="pa-404__card" href="{{ '/works/' | relative_url }}">
+      <strong>作品库 · 制作名单</strong>
+      <span>各世代游戏条目与 Staff Credits 团队画像</span>
+    </a>
+    <a class="pa-404__card" href="{{ '/books/' | relative_url }}">
+      <strong>书刊档案</strong>
+      <span>单行本、攻略本、场刊书目与纸本杂志分期总览</span>
+    </a>
+    <a class="pa-404__card" href="{{ '/timeline/' | relative_url }}">
+      <strong>资料时间线</strong>
+      <span>从 1996 年至今按年份排开的开发史文献日历</span>
+    </a>
+  </div>
+</main>
+
+<script>
+(function () {
+  var pathEl = document.getElementById("pa404Path");
+  var input = document.getElementById("pa404Input");
+  var suggest = document.getElementById("pa404Suggest");
+  var list = document.getElementById("pa404List");
+  var rawPath = window.location.pathname || "/";
+
+  function tryDecodeHexSlug(seg) {
+    if (!/^[0-9a-f]{12,64}$/i.test(seg) || seg.length % 2 !== 0) return seg;
+    try {
+      var pct = seg.replace(/(..)/g, "%$1");
+      return decodeURIComponent(pct);
+    } catch (_) {
+      return seg;
+    }
+  }
+
+  var decodedPath = rawPath;
+  try { decodedPath = decodeURIComponent(rawPath); } catch (_) {}
+  if (pathEl) pathEl.textContent = decodedPath;
+
+  // Quick redirect safety net for legacy /entities/people/<slug>/ paths not in static map
+  if (/^\/entities\/people\/?$/i.test(rawPath)) {
+    window.location.replace("{{ '/people/' | relative_url }}");
+    return;
+  }
+
+  var stop = { "entities": 1, "people": 1, "works": 1, "organizations": 1, "events": 1, "categories": 1, "tags": 1, "tag": 1, "page": 1, "index": 1, "html": 1, "interview": 1, "scan": 1 };
+  var tokens = decodedPath
+    .split(/[\/\-_+.]+/)
+    .map(function (s) { return tryDecodeHexSlug(s).trim(); })
+    .filter(function (s) { return s.length >= 2 && !stop[s.toLowerCase()] && !/^\d{1,2}$/.test(s); });
+
+  var guess = tokens.slice(-3).join(" ").trim();
+  if (guess && input && !input.value) {
+    input.value = guess;
+  }
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  if (!tokens.length || !suggest || !list) return;
+
+  fetch("{{ '/assets/js/catalogue.json' | relative_url }}")
+    .then(function (r) { return r.ok ? r.json() : []; })
+    .then(function (items) {
+      if (!Array.isArray(items) || !items.length) return;
+      var qTerms = tokens.map(function (t) { return t.toLowerCase(); });
+      var scored = [];
+      for (var i = 0; i < items.length; i++) {
+        var it = items[i];
+        var hay = [it.title, it.display_title, it.url, (it.people || []).join(" "), (it.works || []).join(" "), it.source].join(" ").toLowerCase();
+        var sc = 0;
+        for (var j = 0; j < qTerms.length; j++) {
+          if (hay.indexOf(qTerms[j]) !== -1) sc += (String(it.url || "").toLowerCase().indexOf(qTerms[j]) !== -1 ? 3 : 2);
+        }
+        if (sc > 0) scored.push({ it: it, sc: sc });
+      }
+      scored.sort(function (a, b) { return b.sc - a.sc; });
+      var top = scored.slice(0, 5);
+      if (!top.length) return;
+      list.innerHTML = top.map(function (row) {
+        var x = row.it;
+        var meta = [x.year, x.type, x.source].filter(Boolean).join(" · ");
+        return '<li><a href="' + esc(x.url) + '"><strong>' + esc(x.display_title || x.title) + "</strong>" +
+               (meta ? "<small>" + esc(meta) + "</small>" : "") + "</a></li>";
+      }).join("");
+      suggest.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>

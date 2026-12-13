@@ -1,38 +1,15 @@
 ---
-title: "宝可梦 剧场版 超梦的逆袭 EVOLUTION - 作品"
+layout: null
 permalink: "/entities/works/evolution/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>作品</p>
-    <h2>宝可梦 剧场版 超梦的逆袭 EVOLUTION</h2>
-    <span>2 篇文章 · 0 条评注 · 2019</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/works/">返回作品索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2019 · interview_translation · 【CG初心者向け】映画『ミュウツーの逆襲 EVOLUTION』3DCG大解剖！</p>
-  <h3><a href="/访谈翻译/翻译/访谈整理/interview-cgworld-mewtwo-evolution-3dcg-olm/">CGWORLD.jp 2019：OLM Digital谈《超梦的逆袭 EVOLUTION》3DCG制作</a></h3>
-  <span></span>
-</article>
-
-<article class="resource-network-card">
-  <p>2019 · interview_translation · ロケット団声優、21年間マンネリなし　「3人で一人前」悪役意識せず互いにフォロー</p>
-  <h3><a href="/访谈翻译/翻译/媒体专访/interview-oricon-2019-team-rocket-21st-anniversary/">ORICON NEWS 2019：火箭队声优21年毫无倦怠专访——林原惠美、三木真一郎、犬山犬子谈“三人齐心”与不作反派想的默契</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：宝可梦 剧场版 超梦的逆袭 EVOLUTION</title>
+<link rel="canonical" href="{{ '/entities/works/宝可梦-剧场版-超梦的逆袭-evolution/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/works/宝可梦-剧场版-超梦的逆袭-evolution/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/works/宝可梦-剧场版-超梦的逆袭-evolution/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/works/宝可梦-剧场版-超梦的逆袭-evolution/' | relative_url }}">宝可梦 剧场版 超梦的逆袭 EVOLUTION</a>。</p></body></html>

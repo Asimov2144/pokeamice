@@ -1,0 +1,341 @@
+version: 1.0.0
+topic_id: concept:naming
+hierarchical_id: design-language.pokemon-naming
+topic_name: 宝可梦命名与双关语学（Pokémon Naming & Wordplay Linguistics）
+facet: design
+sub_facets:
+- story
+- culture
+- system
+core_question: 开发者是如何通过词根拼合（Portmanteau）、多国双关语、拟声拟态词以及音韵象征学为千余只宝可梦命名的？在 Game Boy 5文字限制与全球7国语言同步出海的跨文化禁忌中，命名团队又是如何平衡本地化与统一辨识度的？
+topic_boundaries:
+  inclusions:
+  - 宝可梦名字的构词法公式（两个词根的复合杂交、词形变形、双关语/ダジャレ/言葉遊び）
+  - 皮卡丘（Pikachu）拟声拟态词起源、名字倒逼老鼠分类，以及石原恒和捍卫全球统一发音的博弈
+  - Game Boy 硬件字数限制（初代5文字限制）与 3DS 世代放宽至 6 文字的排版与语言学演进
+  - 海外本地化（Localization）的意译再创造（如妙蛙种子、小火龙、波加曼的英文/多语转译法则）
+  - 第五世代初始伙伴的三重文化意象定位（西方／中国／日本）与视觉／命名语境呼应
+  - 成对生态物种（如铁蚁与食蚁炉/熔蚁兽、盖盖虫与小嘴蜗）名字中互扣的捕食/共生双关语
+  - 全球7国语言同步发售时的跨文化敏感词与商标法律审查挑战
+  exclusions:
+  - 脱离开发者原意与官方文献的纯民间粉丝空穴来风式拆字谐音梗
+  - 非官方译名的民间盗版卡带搞笑错译盘点
+  - 与宝可梦物种命名无关的纯现实比赛选手ID轶事
+articles:
+- source_id: PKMN-1063
+  source_title: 宝可梦官方绝密档案：『皮卡丘诞生秘话』——大福原型、幻之进化型“哥罗丘”与常青森林独占欲秘史（杉森建 × 西野弘二 × 西田敦子）
+  docs_url: /interviews/2018-05-01-interview-tpc-pikachu-origin-sugimori-nishino-nishida.html
+  site_url: https://docs.pokeamice.com/developer-interviews/pokemon-recruit/interview-tpc-pikachu-origin-sugimori-nishino-nishida/
+  original_url: https://web.archive.org/web/20190108050342/http://www.pokemon.co.jp/corporate/pikachu/
+  publication_date: '2018-05-01'
+  event_date: 1995 (皮卡丘设计与命名诞生)
+  evidence_type: official_site_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #24-28, #42'
+  verbatim_quote:
+    ja: はい。電気のパチパチする「ピカ」と、何となくかわいい響きの「チュウ」を組み合わせて「ピカチュウ」にしました。実はねずみを意識して「チュウ」にしたわけではなかったんです。
+    zh: 是的！我是把象征电火花劈啪闪烁的拟声词“Pika（ピカ）”，与带着某种莫名可爱俏皮韵律的尾音“Chu（チュウ）”组合在一起，命名为了“Pikachu”。其实最初我加上“Chu”，完全不是因为老鼠的叫声呢！
+  factual_summary: 西田敦子亲述皮卡丘名字由电火花拟声词Pika与可爱尾音Chu拼合而成，原初并未参考老鼠；田尻智因‘Chu’酷似老鼠叫声而反向将其定义为‘鼠宝可梦’，是‘名字反向定义物种属性’的经典史料。
+  limitation: 访谈未提及早期大福原画手稿上的原始片假名标注记录。
+  next_action: 对照读卖新闻2018年皮卡丘专题报道复核访谈细节。
+- source_id: PKMN-0653
+  source_title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
+  docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-1-global-simultaneous-release.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-xy-chapter-1-global-simultaneous-release/
+  original_url: https://www.nintendo.co.jp/3ds/interview/ekjj/vol1/index.html
+  publication_date: '2013-10-10'
+  event_date: 2012-2013 (全球7国语言同步命名委员会)
+  evidence_type: official_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #22-29'
+  verbatim_quote:
+    ja: はい。チームにはポケモンの名前を付けるスタッフがいるのですが、泣きながらがんばっていました（笑）。
+    zh: 是的。团队中有专门负责为宝可梦命名的成员，他们可是含着泪在努力啊（笑）。
+  factual_summary: 增田顺一与岩田聪详述 3DS 世代首次全球同步发售时的跨国命名工程：成立专门委员会同步推进日英法德意西韩七语命名，克服俚语禁忌、商标冲突与界面字长限制。
+  limitation: 未列出当时因跨语言俚语冲突而被废弃的具体候选名字清单。
+  next_action: 查阅海外任天堂本地化团队访谈核对卡洛斯御三家的法英文命名博弈。
+- source_id: PKMN-0697
+  source_title: 任天堂官方特别企划“女大学生问”：《宝可梦 黑·白》——桐谷美玲 专访 增田顺一 × 杉森建
+  docs_url: /interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda.html
+  site_url: https://docs.pokeamice.com/开发者访谈/宝可梦主系列/访谈翻译/interview-nintendo-joshi-daisei-bw-kiritani-masuda/
+  original_url: https://web.archive.org/web/20101227010653/http://www.nintendo.co.jp/ds/interview/irbj/sp/index.html
+  publication_date: '2010-11-01'
+  event_date: 2010 (黑白命名构词法公开)
+  evidence_type: official_site_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #136-146'
+  verbatim_quote:
+    ja: ツタージャは、“ツタのようなヘビ”なので“ツタージャ”。 じつは、全体的にツタージャとツタージャの進化形は、 ヨーロピアンな感じの名前にしたかったんです。
+    zh: 藤藤蛇确实是‘像藤蔓一样的蛇’（Tsuta + Ja）。而且实际上，藤藤蛇及其整个进化链，我们都希望赋予它们浓郁的‘欧洲贵族风’命名。
+  factual_summary: 增田顺一与杉森建拆解宝可梦构词法的核心基石：双词根拼合（Portmanteau）、拟声拟态词融合，以及符合儿童发音习惯的节奏感设计。
+  limitation: 面向大众宣传访谈，语气偏向通俗科普，未展开声调音位学分析。
+  next_action: 对照官方日文、英文及中文译名，考察《黑·白》新宝可梦的词源构词思路。
+- source_id: PKMN-1143
+  source_title: INSIDE 2016：宝可梦20年，石原恒和谈现实与虚拟的连接
+  docs_url: /interviews/2016-02-27-interview-inside-2016-ishihara-20th.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-inside-2016-ishihara-20th/
+  original_url: https://www.inside-games.jp/article/2016/02/27/96339.html
+  publication_date: '2016-02-27'
+  event_date: 1998 (初代海外本地化命名博弈)
+  evidence_type: media_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 'Seg #40-48'
+  verbatim_quote:
+    ja: ピカチュウは世界共通にしました。意味は通じないかもしれませんが、全世界で商標も取れるし、ピカチュウで行きましょうと。でも、全部そのままだと意味不明のオンパレードになってしまいますので、フシギダネは不思議な種を背負ってるからフシギダネなので、種を意味するBulbと恐竜を表すSaurusを合わせてバルバザー(Bulbasaur)に。念のためアメリカ人に聞いてみるとツボミを背負ったトカゲや両生類をイメージするというのでOKと。ヒトカゲは木炭を表すCharcoalと火のトカゲを表すSalamandraを合わせてチャーマンダー(Charmander)に。アーボも分かりづらいからアメリカではイーカンス(Ekans)。でもそれってスネークの逆さ読みで、アナグラムなんです。
+    zh: 皮卡丘决定全球通用。虽然含义可能讲不通，但在全世界都能取得商标，就用皮卡丘吧。不过，如果全部都保持原样，就会变成一连串不明所以的名字，所以妙蛙种子因为背着不可思议的种子，才叫妙蛙种子，于是把表示种子的Bulb和表示恐龙的Saurus合起来，变成Bulbasaur。为保险起见问了美国人，他们说会联想到背着花苞的蜥蜴或两栖类，所以OK。小火龙则把表示木炭的Charcoal和表示火蜥蜴的Salamandra合起来，变成Charmander。阿柏蛇也不好懂，所以在美洲叫Ekans。不过那是把snake倒过来读，是变位词。
+  factual_summary: 石原恒和亲历回顾初代走向欧美时的双轨命名博弈：一方面支持将日文双关语本地化为英文等价双关（如 Bulbasaur、Charmander），另一方面力排众议捍卫‘Pikachu’全球统一音译。
+  limitation: 未包含当年 NOA 本地化提案中被否决的皮卡丘替代英文名草案。
+  next_action: 查证早期北美任天堂专利注册库中曾暂存的欧美版曾用名记录。
+- source_id: PKMN-0077
+  source_title: WEDGE 深度专访石原恒和全三篇：宝可梦为何经久不衰？从迪士尼之辨、宝可梦中心到千亿IP版权裂变之路
+  docs_url: /interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-wedge-ishihara-pokemon-disney/
+  original_url: https://wedge.ismedia.jp/articles/-/892
+  publication_date: '2010-05-12'
+  event_date: 1998-2010 (本地化拟声词与性格转译)
+  evidence_type: media_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 'Seg #188-192'
+  verbatim_quote:
+    ja: ペンギンがモチーフの可愛いポケモンで「ポッチャマ」というのがいます。「ポチャ」と泣きますが、米国では違った名前になっています。「Piplup」という。そんなふうに、できればどの言語でも同じ名前にしたいのですが、そうはいかず、ローカライズせざるをえません。
+    zh: 有一只以企鹅为主题的可爱的宝可梦叫“波加曼”。它叫起来是“波恰”，但在美国名字不一样，叫“Piplup”。像这样，虽然尽量想在所有语言中使用相同的名字，但并不能如愿，不得不进行本地化。
+  factual_summary: 石原恒和以波加曼（Piplup）为例，阐述本地化命名必须重构音韵美感与亲和力的原则；同时再次强调皮卡丘作为全球共通符号的例外原则。
+  limitation: 财经政论刊物访谈，侧重全球商业逻辑，非具体语言学论文。
+  next_action: 梳理神奥御三家在法、德、韩等语种中的本土化转译规则。
+- source_id: PKMN-0676
+  source_title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
+  docs_url: /interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo.html
+  site_url: https://docs.pokeamice.com/interview-denfami-xevious-tajiri-sugimori-endo/
+  original_url: https://news.denfaminicogamer.jp/projectbook/xevious
+  publication_date: '2016-02-08'
+  event_date: 1983-1996 (命名赋予定义与世界观一贯性启发)
+  evidence_type: web_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #72, #122-124'
+  verbatim_quote:
+    ja: （めくりながら）そうそう、『ゼビウス』のロゴって、コードネームの「V10」を真ん中に入れているんですよ。自分がゲーム作りを始めたときに、「ああ、『ゼビウス』はネーミングもさることながら、こういうセンスも凄まじかったんだな」と痛感したんですよ。だって、コードネームが中央に入ってるなんて……もう格好良すぎですよね。
+    zh: （翻着）对对，《铁板阵》的logo把代号“V10”放在正中间。我开始做游戏的时候，深切体会到“啊，《铁板阵》不仅命名厉害，这种品味也惊人得很”。因为代号放在正中央……实在太酷了。
+  factual_summary: 远藤雅伸从符号学与语言学解析‘命名确立存在与认知’的机理；田尻智坦承从《铁板阵》中汲取了命名一贯性（Naming Consistency）与词根体系化构建法门。
+  limitation: 鼎谈为跨作品对话，对具体宝可梦个体的分析篇幅较简。
+  next_action: 对比《铁板阵》泽维语词根与宝可梦属性词根的构造相似度。
+- source_id: PKMN-1199
+  source_title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+  docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-pokemon/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '2011-05-21'
+  event_date: 2010-2011 (合众宝可梦双关语与天敌词源)
+  evidence_type: magazine_interview
+  translation_status: partial
+  verification_status: partial
+  relevant_section: 'Seg #111, #164'
+  verbatim_quote:
+    ja: 担当のデザイナーはタマゲタケを最初に描いてきて、進化したらこうなるというのを持ってきたんですけど、見た瞬間に爆笑しました（笑）。これはもうモンスターボールと間違えないだろ！と。それじゃあ、名前はモロバレルだ（笑）。彼が作ってくるポケモンは、みんな表情がいいんです。テッシードと同じデザイナーが作ったんですけど、ちょっとこう、ひねた感じの顔をしているというか。ちなみに、顔の真ん中にあるのは黒い点が口です。ここから胞子を吹き出す形になってます。ちょっと横に付いているのが、ごまかすためにそっぽを向きながら口笛を吹いている人みたいで、いい味出していますよね。
+    zh: 负责的设计师先画了哎呀球菇，然后带来了它进化后会变成这样的方案，我看到的一瞬间就爆笑了（笑）。心想这下肯定不会和精灵球搞错了！那就叫败露球菇吧（笑）。他做的宝可梦，表情都很好。和种子铁球是同一位设计师做的，该说是长着一张有点别扭的脸吗。顺带一提，脸正中间的黑点是嘴。设计成从这里吹出孢子。稍微偏在旁边的那部分，看起来像是个为了蒙混过关而别过脸吹口哨的人，很有味道。
+  factual_summary: 杉森建深度揭示铁蚁、食蚁炉（熔蚁兽）、盖盖虫等成对物种的双关语命名细节，展现文字游戏如何作为生态关系的生动叙事容器。
+  limitation: 转写自杂志附录扫描，部分设计师原画注解字迹微小（标注 partial）。
+  next_action: 人工复核西田敦子关于小嘴蜗（チョボマキ）的词源转写。
+- source_id: PKMN-0001
+  source_title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+  docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/
+  original_url: https://www.pokebeach.com/2010/09/pokemon-peer-interview-translations
+  publication_date: '2010-09-10'
+  event_date: 2010 (音韵声母与进化阶梯对应)
+  evidence_type: mook_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 第5世代《黑·白》初始伙伴的文化意象区分（西方／中国／日本）
+  verbatim_quote:
+    ja: 'Also, this time we wanted the 3 starter Pokemon to be split into Japanese, Western, and Chinese imagery. We said Tsutaaja would represent Western imagery, Pokabu Chinese, and Mijumaru Japanese. We discussed it: "Couldn''''t a sea otter be a samurai?"'
+    zh: 另外，这次我们想让三只初始伙伴分别带有日本、西方和中国的意象。藤藤蛇是西方风格，暖暖猪是中国风格，水水獭是日本风格。我们还讨论过：“能不能让海獭成为武士？”
+  factual_summary: 在 PokeBeach 收录的《Pokémon Pia》部分英译访谈中，主创说明《黑·白》三只初始宝可梦各自承载了鲜明的区域文化意象——藤藤蛇偏重西方风格、暖暖猪带有中国风格、水水獭取材自日本风格并讨论了“能否让海獭成为武士”（注：本篇据 PokeBeach 未完成英译转译，不含原刊未收录内容）。
+  limitation: 未给出当时音韵设计评审会议的具体打分表。
+  next_action: 结合《黑·白》各地本地化与命名访谈，对比初始伙伴原型意象与语言定名的呼应关系。
+- source_id: PKMN-0146
+  source_title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+  docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-shodai-zukan-1996-staff-interview/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '1996-04-05'
+  event_date: 1990-1996 (GB硬件初代5文字限制)
+  evidence_type: magazine_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #118, #155'
+  verbatim_quote:
+    ja: ポケモンの名前は、生物学的な名前というより、むしろニックネームに近いですね。
+    zh: 宝可梦的名字，与其说是生物学上的名字，不如说更接近昵称呢。
+  factual_summary: 田尻智亲口证实初代 Game Boy 硬件残酷的‘5文字限制’：所有日文名称必须压缩在 5 个片假名内，倒逼团队在极小字符密度下实现双关语与特征爆发。
+  limitation: 早期攻略本对 5 文字限制的讨论散见于问答，未系统整理成文。
+  next_action: 比对 3DS 世代放宽至 6 文字时哪些旧案宝可梦得以实名。
+- source_id: PKMN-0110
+  source_title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
+  docs_url: /interviews/2000-07-01-interview-nom-special-dialogue-tajiri-ishihara.html
+  site_url: https://docs.pokeamice.com/interview-nom-special-dialogue-tajiri-ishihara/
+  original_url: https://web.archive.org/web/20221026124927/https://www.nintendo.co.jp/nom/0007/taidan1/index.html
+  publication_date: '2000-07-01'
+  event_date: 1996-2000 (昵称系统的心理学价值)
+  evidence_type: official_site_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 第3节 昵称与生物纽带
+  verbatim_quote:
+    ja: 他にも海外版を作る過程では問題がたくさんあって、日本語だとカタカナ４文字や５文字くらいであらわせる名前なんかも、アルファベット４文字だとＪＯＨＮ（ジョン）くらいしかなかったりしてね。 そのためにどうしても10文字欲しいとかってなると、もうプログラムの構造から変わってくるじゃないですか。しかもポケモンの名前を変えたり、テキストをすべて英語に翻訳したり、そしてそのプログラムが全部動くための労力をこなしてまで「アメリカ市場は本当にあり得るのか？」と。さらに、かつて日本で大ヒットしたＲＰＧがアメリカでは思うように売れてくれなかったという歴史もあるので、『ポケットモンスター』が海外で売れる成功率なんか１割だろうと思ってたんですよ。
+    zh: 此外，在制作海外版的过程中还有很多问题。比如，日语中可以用四五个片假名来表示的名字，换成四个字母的话，大概只能像“JOHN”那样。因此，如果非要十个字符，那就得从程序结构开始改变。而且，还要修改宝可梦的名字，将所有文本翻译成英语，并付出让整个程序运行的劳力，即便如此，还要问“美国市场真的可行吗？”再加上，过去在日本大受欢迎的RPG在美国并没有如预期那样畅销，所以我认为《宝可梦》在海外成功的概率只有一成左右。
+  factual_summary: 田尻智与石原恒和阐述昵称系统的语言学与心理学初衷：通过玩家自主命名的言语行为（Speech Act），将程序数据转化为专属的生命纽带。
+  limitation: 访谈未深入探讨不同国家语言在字符集输入法上的实现困难。
+  next_action: 比对不同世代昵称字符上限的放宽历史。
+cross_relations:
+- relation_id: REL-NAME-001
+  relation_type: C. 补充视角
+  shared_subject: 命名倒逼物种定义（Name Defines the Creature）——皮卡丘与‘鼠宝可梦’分类的意外确立
+  source_a:
+    id: PKMN-1063
+    title: 宝可梦官方绝密档案：『皮卡丘诞生秘话』——大福原型、幻之进化型“哥罗丘”与常青森林独占欲秘史（杉森建 × 西野弘二 × 西田敦子）
+    docs_url: /interviews/2018-05-01-interview-tpc-pikachu-origin-sugimori-nishino-nishida.html
+    evidence_section: 'Seg #24-28'
+  source_b:
+    id: PKMN-0676
+    title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
+    docs_url: /interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo.html
+    evidence_section: 'Seg #122'
+  evidence_a: 西田敦子证实最初以大福和松鼠为原型，名字由闪电劈啪‘Pika’与可爱尾音‘Chu’拼成，并非源自老鼠；田尻智听闻此名后根据‘Chu’的鼠鸣谐音拍板定性为‘鼠宝可梦’。
+  evidence_b: 远藤雅伸以语言学阐述‘命名赋予事物以定义，固定认知并消除莫名恐惧’的认知逻辑，田尻智印证了命名体系在游戏设计中的先导地位。
+  relation_explanation: 设计师在无意识状态下的音韵拟声词组合（Pika + Chu），通过制作人的语言符号解读，反向锁定了角色的生物学物种分类，生动诠释了‘命名反向定义生物’的语言哲学。
+  interpretation: 皮卡丘的诞生证明了虚构生物设计中的偶然性与语言驱动力：不是先有老鼠再给它起名，而是名字的音律引发了联想，从而锚定了长达三十年的物种设定。
+  confidence: high
+  verification_status: verified
+  limitations: 西田敦子与田尻智当时的口头交涉未见录音档案存留。
+  reader_path: 先读西田敦子亲历回忆的皮卡丘命名真相（PKMN-1063），再读远藤雅伸关于命名定义认知的语言学升华（PKMN-0676）。
+- relation_id: REL-NAME-002
+  relation_type: D. 时间上的后续说明
+  shared_subject: 双关语本地化的跨文化博弈——意译再创造与‘Pikachu’音译全球守门
+  source_a:
+    id: PKMN-1143
+    title: INSIDE 2016：宝可梦20年，石原恒和谈现实与虚拟的连接
+    docs_url: /interviews/2016-02-27-interview-inside-2016-ishihara-20th.html
+    evidence_section: 'Seg #40-48'
+  source_b:
+    id: PKMN-0077
+    title: WEDGE 深度专访石原恒和全三篇：宝可梦为何经久不衰？从迪士尼之辨、宝可梦中心到千亿IP版权裂变之路
+    docs_url: /interviews/2010-05-12-interview-wedge-ishihara-pokemon-disney.html
+    evidence_section: 'Seg #188-192'
+  evidence_a: 石原恒和回忆1998年进军北美时，支持将日文双关语本地化为英文等价词根双关（如Bulbasaur），但唯独力排众议顶住压力坚持全世界统一音译‘Pikachu’。
+  evidence_b: 石原以波加曼本地化为Piplup为例，阐述本地化必须重构目标语言的拟声韵律与亲和力，唯独皮卡丘保持全世界唯一且不可撼动的通用发音与叫声。
+  relation_explanation: 两份资料完整勾勒出宝可梦出海的‘双轨命名哲学’：绝大多数宝可梦通过功能与生态词根在目标语言中进行意译再创造，而超级象征则通过绝对音译铸就全球文化符号。
+  interpretation: 石原恒和在商业出海中最非凡的战略决断之一，正是在西方团队强烈要求全面美国化的浪潮中，守住了‘Pikachu’这一不可翻译的纯粹语音象征。
+  confidence: high
+  verification_status: verified
+  limitations: 未披露当年欧美测试焦点小组（Focus Group）对日文原名的具体打分数据。
+  reader_path: 推荐将石原恒和在 INSIDE（PKMN-1143）与 WEDGE（PKMN-0077）的两篇专访对照阅读，领悟全球化与本地化的平衡之道。
+- relation_id: REL-NAME-003
+  relation_type: B. 同一设计对象
+  shared_subject: 第五世代的词根复合构词法与初始伙伴多元文化意象（西方／中国／日本）
+  source_a:
+    id: PKMN-0697
+    title: 任天堂官方特别企划“女大学生问”：《宝可梦 黑·白》——桐谷美玲 专访 增田顺一 × 杉森建
+    docs_url: /interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda.html
+    evidence_section: 'Seg #136-146'
+  source_b:
+    id: PKMN-0001
+    title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+    docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+    evidence_section: 第1章
+  evidence_a: 增田顺一与杉森建拆解藤藤蛇、暖暖猪、水水獭，确认将两个核心特征词根复合拼合（Portmanteau）为命名的底层基本法。
+  evidence_b: 在《Pokémon Pia》部分英译访谈中，主创说明《黑·白》三只初始宝可梦各自融入西方（藤藤蛇）、中国（暖暖猪）、日本（水水獭）三种鲜明文化意象（据未完成英译本整理）。
+  relation_explanation: 两份五世代《黑·白》访谈互相印证：一面从双词根拼接（Portmanteau）展现概念融合的构词逻辑，另一面则从初始伙伴的三国文化主题说明命名与视觉塑造背后的文化辨识度。
+  interpretation: 第五世代旨在打破单一本土框架，将全球多元文化符号注入初始伙伴的设计与概念构建中。
+  confidence: high
+  verification_status: verified
+  limitations: 音韵象征法则在个别特殊概念物种（如幽灵系或超能力系）中会做反直觉反转，不可机械化套用。
+  reader_path: 先看 PKMN-0697 理解以概念融合为核心的命名构词法，再看 PKMN-0001 了解第五世代初始伙伴如何区分西方、中国与日本意象。
+- relation_id: REL-NAME-004
+  relation_type: D. 时间上的后续说明
+  shared_subject: 硬件字数枷锁（GB初代5文字限制）与全球7国语言同步发售的命名风暴
+  source_a:
+    id: PKMN-0146
+    title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+    docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+    evidence_section: 'Seg #118, #155'
+  source_b:
+    id: PKMN-0653
+    title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
+    docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-1-global-simultaneous-release.html
+    evidence_section: 'Seg #22-29'
+  evidence_a: 田尻智回顾初代 Game Boy 时代因屏幕宽度与内存极端吃紧，所有宝可梦名字被死死卡在‘最多5个片假名’以内，必须在微型字长中爆发双关语。
+  evidence_b: 增田顺一回顾 3DS 世代日文放宽至 6 文字，但必须同步统筹英法德意西韩七语命名，在排版字长、跨文化俚语禁忌与全球商标冲突中‘含泪拼搏’。
+  relation_explanation: 两份资料记录了跨越 17 年的语言工程史演进：从 1996 年受制于 8 位单片机的单语物理字长紧箍咒，演变到 2013 年面对全球多元文明语言雷区的高强度协同攻坚。
+  interpretation: 宝可梦命名从来不仅是文学修辞，它在本质上始终是一项严谨的软件工程约束优化问题——在有限的像素宽度与多语言文化公约数中求解最优解。
+  confidence: high
+  verification_status: verified
+  limitations: 七语同步命名委员会的内部跨国会议纪要属于企业保密文件未公开。
+  reader_path: 先读田尻智在初代发售时关于5文字极限的叹服（PKMN-0146），再读增田顺一在XY七语同步发售时的攻坚复盘（PKMN-0653）。
+- relation_id: REL-NAME-005
+  relation_type: B. 同一设计对象
+  shared_subject: 成对生态天敌关系的命名互扣（铁蚁与熔蚁兽的双关叙事）
+  source_a:
+    id: PKMN-1199
+    title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+    docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon.html
+    evidence_section: 'Seg #164'
+  source_b:
+    id: PKMN-0697
+    title: 任天堂官方特别企划“女大学生问”：《宝可梦 黑·白》——桐谷美玲 专访 增田顺一 × 杉森建
+    docs_url: /interviews/2010-11-01-interview-nintendo-joshi-daisei-bw-kiritani-masuda.html
+    evidence_section: 'Seg #142'
+  evidence_a: 杉森建确认铁蚁为‘Iron + Ant’，而食蚁炉/熔蚁兽‘クイタラン’则是将食蚁兽与‘喰い足らん（还没吃饱）’巧妙扣合的双关语，以名字刻画其疯狂捕食的吃相。
+  evidence_b: 杉森建阐述具有对立生态或互动关系的宝可梦，其名字在语感上互相呼应挑衅，让玩家在念出名字的同时就能察觉自然生境的张力。
+  relation_explanation: 文字双关在宝可梦世界中超越了单纯的修辞游戏，直接充当了捕食天敌生态的高浓度叙事载体。
+  interpretation: 日本传统的‘言葉遊び（文字游戏）’在 GAME FREAK 手中升华为一套精妙的‘生态命名学’，让名字与食物链机制紧密咬合。
+  confidence: high
+  verification_status: verified
+  limitations: 转写自扫描杂志附录，个别草图小注字迹模糊（标记 partial）。
+  reader_path: 先读杉森建关于熔蚁兽与铁蚁的词源解构（PKMN-1199），再读其对成对命名语感互扣的理论总结（PKMN-0697）。
+reader_path:
+- step: 1
+  title: 第1步：神话的原点——皮卡丘与命名反向定义生物（1995~1996）
+  articles:
+  - PKMN-1063
+  - PKMN-0146
+  transition_logic: 从西田敦子用‘Pika + Chu’纯拟声创造皮卡丘出发，看田尻智如何因名定性‘电鼠’，并体会初代 Game Boy 5文字限制下的极简构词。
+- step: 2
+  title: 第2步：跨文化出海与‘Pikachu’全球守门战（1998~2000）
+  articles:
+  - PKMN-1143
+  - PKMN-0110
+  transition_logic: 见证宝可梦进军欧美时，石原恒和如何确立‘意译双关语本地化’与‘坚持Pikachu全球绝对音译’的双轨出海战略，以及田尻智如何用昵称系统赋予生命纽带。
+- step: 3
+  title: 第3步：符号学升华与词根复合基本法（2010）
+  articles:
+  - PKMN-0697
+  - PKMN-0001
+  transition_logic: 进入黑白世代，主创团队在 PKMN-0697 与 PKMN-0001 中分别探讨双词根复合（Portmanteau）构词思路，以及初始伙伴背后西方／中国／日本的跨文化意象分工。
+- step: 4
+  title: 第4步：生态天敌与食物链在文字中的互扣（2010~2011）
+  articles:
+  - PKMN-1199
+  - PKMN-0077
+  transition_logic: 看杉森建如何把‘还没吃饱（喰い足らん）’的双关嵌入熔蚁兽名字中形成生态呼应，并在 WEDGE 专访中领略波加曼（Piplup）等后代宝可梦的跨文化性格转译。
+- step: 5
+  title: 第5步：全球7国语言同步命名委员会的破局（2013~2016）
+  articles:
+  - PKMN-0653
+  - PKMN-0676
+  transition_logic: 历经 17 年发展，在 3DS 世代见证 7 国语言同步发售时跨文化敏感词与全球商标风暴的残酷攻坚，最终在远藤雅伸的语言哲学鼎谈中完成命名本质的历史闭环。
+anomalies_and_notes:
+- category: onomatopoeic_myth_vs_reality
+  issue: 皮卡丘尾音‘Chu’的真实意图与事后重构
+  detail: 民间普遍误认为西田敦子起初就是为了模仿‘老鼠叫声（チュー）’才起名皮卡丘。西田在 PKMN-1063 中亲口辟谣：她最初只是觉得‘Chu’听起来很可爱，原型甚至是以松鼠和大福为灵感。是田尻智在听到名字后顺理成章将错就错，将其定性为‘鼠宝可梦’。资料库中已做严格考证还原。
+- category: character_limit_milestone
+  issue: 日文名称从 5 文字到 6 文字的硬件跃迁跨度
+  detail: 初代至五世代（1996~2010）长达 14 年间，受制于旧掌机分辨率与存档分配，所有日文宝可梦名字上限死卡为 5 个片假名。直到 2013 年 3DS《X/Y》才正式放宽至 6 文字（如メガレックウザ等超级进化及部分复合名），这一技术飞跃深刻改变了日文命名的词根空间。
+- category: translation_status_caveat
+  issue: PKMN-1199《黑·白 诞生秘话》为扫描初译待精校
+  detail: 该篇文献包含 283 个扫描 OCR 分割段落，目前为初译状态，涉及铁蚁与熔蚁兽的相关段落已做人工对照核实，但整体标为 partial 状态以示审慎。

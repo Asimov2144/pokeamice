@@ -1,32 +1,15 @@
 ---
-title: "小双侠 - 作品"
+layout: null
 permalink: "/entities/works/e5b08fe58f8ce4bea0/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>作品</p>
-    <h2>小双侠</h2>
-    <span>1 篇文章 · 0 条评注 · 2009</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/works/">返回作品索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2009 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第195回</p>
-  <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch195/">[访谈翻译] 首藤刚志动画创作手记 第195回：火箭队是共存的决定因素？</a></h3>
-  <span>Takeshi Shudo Anime Memoir Serialization on WEB Anime Style Chapter 195</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：小双侠</title>
+<link rel="canonical" href="{{ '/entities/works/小双侠/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/works/小双侠/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/works/小双侠/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/works/小双侠/' | relative_url }}">小双侠</a>。</p></body></html>

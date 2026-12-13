@@ -1,32 +1,15 @@
 ---
-title: "T.K.（程序员特写） - 人物"
+layout: null
 permalink: "/entities/people/t-k/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>人物</p>
-    <h2>T.K.（程序员特写）</h2>
-    <span>1 篇文章 · 0 条评注 · 2025</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/people/">返回人物索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2025 · interview_translation · プログラマが「無理」と言ったら、どんなアイデアも実現できない。｜プログラマ社員紹介 T.K.</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-programmer-tk/">GAME FREAK 官方程序员特写 T.K.：如果程序员轻言“不可能”，那么任何天马行空的创意都将化为泡影</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：T.K.</title>
+<link rel="canonical" href="{{ '/people/t-k/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/people/t-k/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/people/t-k/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/people/t-k/' | relative_url }}">T.K.</a>。</p></body></html>

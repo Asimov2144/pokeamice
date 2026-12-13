@@ -62,6 +62,30 @@ Needs the counts of home-dimensions.html.
     </div>
   </details>
 
+  <details class="fbar__item" name="fbar">
+    <summary><span class="fbar__k">校对</span><span class="fbar__v" data-facet-val="proof"></span></summary>
+    <div class="fbar__panel">
+      <p class="fbar__cap">译文校对状态</p>
+      <div class="dims__types">
+        <button type="button" data-dim="proof" data-value="已校对">已校对</button>
+        <button type="button" data-dim="proof" data-value="初译待校">初译待校</button>
+      </div>
+    </div>
+  </details>
+
+  <details class="fbar__item" name="fbar">
+    <summary><span class="fbar__k">语种</span><span class="fbar__v" data-facet-val="lang"></span></summary>
+    <div class="fbar__panel">
+      <p class="fbar__cap">原始文献语种</p>
+      <div class="dims__types">
+        <button type="button" data-dim="lang" data-value="ja">日语 (JA)</button>
+        <button type="button" data-dim="lang" data-value="en">英语 (EN)</button>
+        <button type="button" data-dim="lang" data-value="zh">中文 (ZH)</button>
+        <button type="button" data-dim="lang" data-value="other">其他外语</button>
+      </div>
+    </div>
+  </details>
+
   {%- if include.search_page %}
   {%- comment -%} /search/ also narrows by shelf collection and by outlet (the two the home rail keeps as selects); it has no feed to shuffle {%- endcomment %}
   <details class="fbar__item" name="fbar">

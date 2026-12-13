@@ -1,32 +1,15 @@
 ---
-title: "宝可梦集换式卡牌游戏夏日嘉年华 - 事件"
+layout: null
 permalink: "/entities/events/e5ae9de58fafe6a2a6e99b86e68da2e5bc8fe58da1e7898c/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>事件</p>
-    <h2>宝可梦集换式卡牌游戏夏日嘉年华</h2>
-    <span>1 篇文章 · 0 条评注 · 2011</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/events/">返回事件索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第206回</p>
-  <h3><a href="/gamefreak-director/entry-206/">[GameFreak部长专栏] 第206回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 在圣迭戈收获满满能量、回国后的第二天。 东京真热啊！湿度高得惊人！简直像热带雨林一样！ 就在这样的天气里…… </span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：宝可梦集换式卡牌游戏夏日嘉年华</title>
+<link rel="canonical" href="{{ '/entities/events/宝可梦集换式卡牌游戏夏日嘉年华/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/events/宝可梦集换式卡牌游戏夏日嘉年华/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/events/宝可梦集换式卡牌游戏夏日嘉年华/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/events/宝可梦集换式卡牌游戏夏日嘉年华/' | relative_url }}">宝可梦集换式卡牌游戏夏日嘉年华</a>。</p></body></html>

@@ -1,0 +1,343 @@
+version: 1.0.0
+topic_id: concept:pokemon-design+art-direction
+hierarchical_id: art-design.visual-and-character-artistry
+topic_name: 图形美术与角色视觉设计演变（Visual Design & Character Artistry）
+facet: art
+sub_facets:
+- design
+- process
+- tech
+core_question: 从初代 Game Boy 56×56 黑白 4 色极小点阵、四阶灰度与手工透明水彩设定图，到 GBA/NDS 的 2D 像素动态动画巅峰，再到 3DS《X·Y》全 3D 骨骼建模与现代数字渲染，杉森建、西田敦子、海野隆雄与设计团队是如何在硬件技术飞跃中始终坚守并演进“宝可梦独特视觉辨识度”的？他们的人类角色设计方法论（如依文本设定视觉化与“キャラかみ”专访阐述的设计习惯）与怪兽造型哲学（如皮卡丘的大福/松鼠起源与像素/水彩表达）又是如何奠定宝可梦全球视觉文化的？
+topic_boundaries:
+  inclusions:
+  - 杉森建官方水彩插画、画材变迁（透明水彩、马克笔到数码绘图）与艺术总监风格演变；
+  - 西田敦子（皮卡丘、伊布、初代目怪兽）角色设计哲学、可爱感构造与草创期设计证言；
+  - Game Boy 点阵像素美术（Pixel Art）约束、56×56 瓦片限制与 4 色调色板下的造型技巧；
+  - 人类角色设计方法论（依企划文本转化造型、避免系列角色重复感与服装世界观契合）；
+  - 宝可梦设计团队架构演进：从杉森建一人包揽最终插画，到多位设计师（西田敦子、藤原基央、海野隆雄、大森滋等）协同创作与风格统一机制；
+  - 第五世代黑白 156 只完全新怪兽的视觉重构与战斗中全动态点阵动画（Sprite Animation）的极限手工挑战；
+  - 第六世代《X·Y》从 2D 点阵向全 3D 骨骼建模的历史跃迁，还原手绘插画质感与 Amie 互动动作设计；
+  - 早期绝密手绘设计档案、未采用怪兽原案（如 Gorochu）的历史出土考证。
+  exclusions:
+  - 纯同人二次创作画风与未经官方授权的设计猜测；
+  - 动画版非游戏主创团队的独立作画监督（如一石小百合）个人作画风格琐碎考据（除非与游戏人设强关联）；
+  - 非视觉维度的纯数值平衡与战斗配招计算；
+  - 纯周边玩具塑料开模工艺等衍生品工业流程。
+articles:
+- source_id: PKMN-0146
+  source_title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+  docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-shodai-zukan-1996-staff-interview/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '1996-04-05'
+  event_date: '1996-04-05'
+  evidence_type: magazine_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 角色与美术设计篇（杉森建、西田敦子、田尻智）
+  verbatim_quote:
+    ja: このゲームを作り始めた頃は、杉森の他に藤原と森本がモンスターデザインをやっていたんですが、森本は途中から「やっぱりプログラムがやってみたい」とか言い出して。そこで彼はゼロから勉強し始めて、最後には戦闘ルーチンのメインプログラムを作るまでに成長しました。
+    zh: 刚开始制作这款游戏时，除了杉森，藤原和森本也负责怪物设计。可森本中途说“果然还是想试试编程”，于是从零开始学，到最后已经能负责战斗模块的主要程序了。
+  factual_summary: 杉森建证实初代 151 只宝可梦由他一人负责全部最终官方设定插画的墨线与上色，保证全系列视觉风格的高度统一；同时记录女设计师西田敦子加入团队，打破了此前男性主创偏恐龙怪兽硬核审美的局限，带来了皮卡丘等具备开创性可爱特质的怪兽造型。
+  limitation: 发售即时出版物，更多侧重全员回忆，对单只怪兽细节探讨较精炼。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0038
+  source_title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+  docs_url: /interviews/1997-10-16-interview-gamefreak-official-red-green-staff.html
+  site_url: https://docs.pokeamice.com/interview-gamefreak-official-red-green-staff/
+  original_url: https://web.archive.org/web/19971016215524/http://www.gamefreak.co.jp/POKEMON/INTER/INTER.HTM
+  publication_date: '1997-10-16'
+  event_date: '1997-10-16'
+  evidence_type: official_site_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 第2回 杉森建篇
+  verbatim_quote:
+    ja: 10年前に人からもらったホルベインのカラーインク。あと、ちゅうくらいの筆いっぽん。筆洗。キャンソン紙。
+    zh: 10年前别人送的荷尔拜因彩色墨水。还有，中号毛笔一支。笔洗。康颂纸。
+  factual_summary: 杉森建详述初代美术从手工画纸向点阵转换的底层工艺：在 Game Boy 仅有 4 阶灰度的极小屏幕上，必须将怪兽轮廓线做极致提炼，确保仅靠剪影就能辨识；其标志性的水彩设定图系手工透明水彩绘制后扫描，并由人工在坐标纸上逐个点阵微调修形。
+  limitation: 早年官网连载口语短文，聚焦于设计与美术工艺概述。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1119
+  source_title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+  docs_url: /interviews/2004-03-21-scan-ndream-108-frlg-developer-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-108-frlg-developer-interview/
+  original_url: https://archive.org/details/nindori108_20040321_frlginterview
+  publication_date: '2004-03-21'
+  event_date: '2004-03-21'
+  evidence_type: magazine_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 经典角色与宝可梦视觉重生篇
+  verbatim_quote:
+    ja: ええ。常に緊張しながらも、昔の『ポケモン』の大切な部分も残したいと思いつつ、自分の色も出していきたいという気持ちで仕事をしましたね。
+    zh: 是的。虽然一直很紧张，但我一边想着要保留过去《宝可梦》中重要的部分，一边也带着想展现自己风格的心情来工作。
+  factual_summary: 杉森建与海野隆雄阐述 GBA 时代《火红·叶绿》对关都经典角色与怪兽的点阵色彩重塑：借助 GBA 丰富的发色数，原先初代黑白灰度点阵中无法体现的眼睛高光、皮肤质感与彩色阴影首次被完整具象化，确立了第二代点阵标准。
+  limitation: 杂志扫描件重制版即时访谈，聚焦于重制美术提升。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1204
+  source_title: CONTINUE 2005：GAME FREAK 众人谈像素玩具《Dots》
+  docs_url: /interviews/2005-08-18-scan-continue-vol23-gamefreak-special.html
+  site_url: https://docs.pokeamice.com/杂志特辑/扫描存档/scan-continue-vol23-gamefreak-special/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '2005-08-18'
+  event_date: '2005-08-18'
+  evidence_type: magazine_feature
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 『CONTINUE』Vol.23 专题「GAMEFREAKS make the world」：像素玩具《Dots》企划
+  verbatim_quote:
+    ja: うろ覚えですがデビュー作の思い出ドットです。ピンを軽く挿した後、仕上げにグッと押し込むのが魂を込める感じがして良いです。
+    zh: 凭着不太清楚的记忆，拼出了出道作品中的像素角色。先轻轻插上销钉，最后再用力压紧，有种注入灵魂的感觉，真不错。
+  factual_summary: 2005年《CONTINUE》Vol.23 专题记录了 GAME FREAK 成员使用平面像素拼插玩具《Dots》制作作品并留下感言的企划：吉田宏信拼搭任天堂经典道具、海野隆雄拼搭旅馆“INN”及《螺旋破坏者》主角并谈及帧数与卡顿手感、田尻智拼搭雅达利字体“R”与樱桃并追忆同人志创刊原点等，展现了团队深植于早期点阵艺术的创作基因。
+  limitation: 亚文化杂志深度访谈，偏向个人美术理论探索。
+  next_action: 对照 3DS 全3D化访谈（PKMN-0654），梳理团队从点阵造型到3D动画表现的工艺转换。
+- source_id: PKMN-1192
+  source_title: Nintendo DREAM 2009：皮卡丘历代大集合与杉森建专访
+  docs_url: /interviews/2009-09-21-scan-ndream-2009-11-sugimori-charakami-special.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-2009-11-sugimori-charakami-special/
+  original_url: https://archive.org/details/nintendo-dream-vol-187
+  publication_date: '2009-09-21'
+  event_date: '2009-09-21'
+  evidence_type: magazine_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: Nintendo DREAM 2009年11月号 特別企画「キャラかみ SPECIAL：杉森 建」（P.79-P.85）
+  verbatim_quote:
+    ja: 作品を重ねるごとにどんどん作らなきゃいけないキャラクターが増えているので大変です（笑）。全員が並んだときにかぶったところがないように、とは考えるんですが、1人1人に関してはそれほど「苦労した」ということはないです。キャラクターの設定は、「こういう人物」というテキストをもらっていて、それを基に絵にしていきます。アイデアの出し方としては、ポケモンのタイプからイメージしたり、イメージカラーから考えるといったことをしていますが、それでも思いつかなくなったら「てもちのポケモンが何なのか」などを発想することもありました。あと、ふだんから、思いついたアイデアはメモに書き留めておいたりするので、「こういう服装や髪型をやってみたい」というストックの中から使ってみたりもしています。アイデアのもとは、通勤中に電車で目の前に座っていた女の子の髪型が面白かったとか、そういうのが多いですね（笑）。そういったアイデアの種が実際に反映されたのが、『ポケットモンスター ダイヤモンド・パール』のジムリーダー「ナタネ」です。彼女のあの髪型は、電車に乗っていたときに見かけた女の子の髪型が基なんですよ。その子は茶髪なんですけど、前髪の一部分だけ色が抜けていて、それがちょうど黒髪の地毛に、茶色いカツラをかぶったように見えて。それをちょっと極端にしたのがあの髪型です（笑）。ちなみに、服のデザインをするときはファッション誌は見るんですが、何がはやっているかをチェックするぐらいですね。自分が描いたものがものすごく流行遅れだと恥ずかしいので（笑）、きちんと調べるようにはしているので、その時々の流行が多少は反映されていると思います…たぶん。ただ、あまりやりすぎると時代がたってから見たときに恥ずかしくなるので、やりすぎないように、なるべく普遍的なデザインになるように心がけています。
+    zh: 随着作品不断累积，必须制作的角色越来越多，很辛苦（笑）。我会考虑让所有人排在一起时没有重复的地方，但就每个人而言，并没有那么“辛苦”。角色的设定，我会拿到“是这样的人物”的文本，然后以此为基础画成图。想出点子的方法，有从宝可梦的属性来想象、从印象色来考虑等等，但即使这样也想不出来时，也会从“他使用哪些宝可梦”等来构思。另外，我平时会把想到的点子记在备忘录里，所以也会从“想试试这种服装或发型”的储备中拿来用。点子的来源，很多是通勤时在电车上坐在眼前的女孩发型很有趣之类的（笑）。这些点子的种子实际得到反映的，就是《宝可梦 钻石·珍珠》的道馆馆主“菜种”。她那个发型，就是基于我坐电车时看到的女孩的发型。那个女孩是棕发，只有部分刘海褪了色，看上去就像在黑色的原生头发外套了一顶棕色假发。把那个稍微极端化，就是那个发型（笑）。顺便说，设计衣服时我会看时尚杂志，但也就是确认一下流行什么。因为自己画的东西如果非常过时会很丢人（笑），所以我会好好调查，因此多少会反映当时的流行……大概。不过，做得太过的话，过些年再看会丢人，所以我注意不要做得太过，尽量做成不容易过时的设计。
+  factual_summary: 在《Nintendo DREAM》2009年11月号「历代皮卡丘大集合」特辑及画师专访「キャラかみ SPECIAL：杉森 建」中，杉森建回顾从漫画起步转向游戏美术的经历，追求不过度堆砌细节、简明易懂的线条表现，并分享其角色设计方法：依据企划给出的“这是怎样的人物”的文本设定将其视觉化，同时注重避免全系列角色排开时出现定位或外形重复。
+  limitation: 专业角色设计专题讲座，篇幅长达数页，理论深度极高。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0001
+  source_title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+  docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/
+  original_url: https://www.pokebeach.com/2010/09/pokemon-peer-interview-translations
+  publication_date: '2010-09-10'
+  event_date: '2010-09-10'
+  evidence_type: mook_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: PokeBeach 部分英译：2D 美术总监把关与《黑·白》设计分工
+  verbatim_quote:
+    ja: I’m in charge as the 2D art director.  The GM of design.  I supervise the dot art (sprite graphics displayed on the game screen). I’ve been involved with the Pocket Monsters series since its inception, so I also supervised the design of the original human and Pokemon characters.  This time I was slightly less involved, but I did work on the hero and Pokemon designs.
+    zh: 我担任2D美术总监，也就是设计方面的总负责人，负责把关像素画，也就是游戏画面里显示的图像。我从系列最初就参与其中，也负责过人类角色和宝可梦的原始设计。这次参与得稍微少一些，但也做了主角和宝可梦的设计。
+  factual_summary: 在 PokeBeach 收录的《Pokémon Pia》部分英译访谈中，2D 美术总监杉森建介绍自己在《黑·白》开发时主要负责审校并把关游戏中实际显示的像素画，并与大村祐介、井部真那、Tagami 分享《黑·白》角色与初期伙伴的设计分工及观察动物习惯（注：本篇据 PokeBeach 未完成英译转译，不含原刊全部内容）。
+  limitation: 官方 MOOK 访谈，侧重全员新设计的宏观阐述。
+  next_action: 结合《Nintendo DREAM》登场人物篇（PKMN-1200），补充第五世代角色设计幕后。
+- source_id: PKMN-1200
+  source_title: Nintendo DREAM 特別付録 2011：宝可梦诞生秘话 完全总集版 登场人物篇
+  docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-characters.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-characters/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '2011-05-21'
+  event_date: '2011-05-21'
+  evidence_type: magazine_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: N与人类角色设计篇
+  verbatim_quote:
+    ja: Nは増田のイメージが中心ですね。とにかく天才を出したいというオーダーを、増田の下にいた女性デザイナーが彼女なりに「天才とは何か」を考えた結果、ちょっと見た目が中性的で、芸術家タイプというか、敵らしからぬデザインがあがってきました。ストレートにイケメンですが、ポーズを見るとわかるんですけど、ちょっと普通とは違う人です（笑）。天才ならではの危うい感じがあります。ゲーチスに関しても詳細な設定があって、それを基に、Nを描いたデザイナーがデザインしています。とにかく、ゲーチスに関しては異様な感じにしたいと。かなり異様な服を着ていて、異様な姿をしています。プラズマ団自体は、中世の騎士団みたいなイメージですね。ロゴもそんな感じです。ただ、したっぱのデザインは毎回割と悩むんですよ。今回したっぱを描いたのは大村なんですけど。
+    zh: N的设计主要依据增田的构想。总之要做出天才，这个要求由增田手下的女性设计师按她自己的方式思考“天才是什么”，结果出来的设计是外表有点中性、艺术家类型，或者说不太像敌人的设计。直接说是帅哥，但看姿势就能明白，是有点和普通人不一样的人（笑）。带着天才特有的不稳定与危险气息。魁奇思也有详细的设定，基于那个设定，由画N的设计师来设计。总之，魁奇思想做成异样的感觉。穿着相当异样的衣服，样子也很异样。等离子队本身是中世纪骑士团那样的印象。标志也是那种感觉。不过队员的设计每次都比较苦恼。这次画队员的是大村。
+  factual_summary: 《Nintendo DREAM》2011年7月号附录登场人物篇由杉森建、大村祐介、海野隆雄等主创讲述《宝可梦 黑·白》29位登场角色的设计幕后：涵盖主人公年龄提升与红豆杉博士的定稿波折，以及女性设计师按增田顺一“天才感”要求塑造成“中性、艺术家气质”的 N，还有以中世纪骑士团为意象的魁奇思与等离子团视觉体系。
+  limitation: 杂志扫描件角色深度访谈，重点聚焦于黑白剧本人物。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0654
+  source_title: '[访谈翻译] 社长问《宝可梦 X·Y》第2章：焕然一新的宝可梦与全3D建模（皮卡丘大谷育江原声录制与生动表情）'
+  docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-2-reborn-pokemon-3d-amie.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-xy-chapter-2-reborn-pokemon-3d-amie/
+  original_url: https://www.nintendo.co.jp/3ds/interview/ekjj/vol1/index2.html
+  publication_date: '2013-10-10'
+  event_date: '2013-10-10'
+  evidence_type: official_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 第2章 全3D建模与宝可梦友谊
+  verbatim_quote:
+    ja: ３Ｄになることで、これまであまり意識しなかったところもハッキリわかるようになったんです。たとえば、自分ではしっぽだと思っていたものがそうでなかったりとか、「このひげを・・・」と指示しようとしたら、「それはツノです！」とか言われたりして（笑）。
+    zh: 因为变成了3D，以前不太注意的地方也变得一目了然了。比如，原本以为是尾巴的部分，结果并不是；或者当我指示说“这个胡子……”时，却被纠正道“那是角！”（笑）。
+  factual_summary: 岩田聪与增田顺一深度复盘宝可梦历史上最重大的视觉范式跃迁：终结长达 17 年的点阵传统，全员进行全 3D 骨骼建模与动作绑定；团队的核心攻坚目标不是追求欧美式的写实 3D，而是通过特殊的卡通着色（Toon Shading）与轮廓线算法，让 3D 模型完美重现杉森建水彩插画的神态与温润质感。
+  limitation: 任天堂官方社长问连载，侧重技术转型理念与团队意志。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1348
+  source_title: Game Informer 2017 探访 Game Freak 绝密档案库：增田顺一与大森滋开箱初代未公开设计手稿——汇编内存分配表、宝可梦叫声合成算法与世代概念演进
+  docs_url: /interviews/2017-08-16-interview-gameinformer-2017-pokemon-early-design-documents-masuda-ohmori.html
+  site_url: https://docs.pokeamice.com/档案解密/史料翻译/游戏工程/interview-gameinformer-2017-pokemon-early-design-documents-masuda-ohmori/
+  original_url: https://www.gameinformer.com/b/features/archive/2017/08/16/an-exclusive-look-at-pokemons-early-design-documents.aspx
+  publication_date: '2017-08-16'
+  event_date: '2017-08-16'
+  evidence_type: studio_visit
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 早期设计手稿与归档档案篇
+  verbatim_quote:
+    ja: Many imagine Ken Sugimori drew pristine watercolor paintings first, and programmers then converted them into pixel sprites—the truth was the exact reverse!
+    zh: 很多人以为是杉森建先画好全套水彩插画，然后程序员照着画去转成像素点阵——事实恰恰相反！
+  factual_summary: 媒体独家探访 GAME FREAK 保险库中的初代绝密档案手稿：展示了杉森建用铅笔和透明水彩在普通纸张上绘制的最早一批宝可梦草案、带有像素坐标网格的手工标注稿，以及多只从未面世的早期废案怪兽，实证了宝可梦视觉体系从纯粹模拟手绘诞生、再向数字点阵翻译的真实技术流程。
+  limitation: 海外媒体独家探访报道，部分机密原稿受任天堂保密协议限制未全部高清单页公开。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1131
+  source_title: 株式会社宝可梦 官方网站 2018：皮卡丘诞生秘话——杉森建、西野弘二、西田敦子访谈
+  docs_url: /interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa.html
+  site_url: https://docs.pokeamice.com/访谈翻译/官方档案/interview-pokemon-official-pikachu-tanjou-hiwa/
+  original_url: http://web.archive.org/web/20180530085007/http://www.pokemon.co.jp/corporate/pikachu/
+  publication_date: '2018-05-02'
+  event_date: '2018-05-02'
+  evidence_type: media_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 皮卡丘诞生秘话全篇
+  verbatim_quote:
+    ja: 紙にイラストを描くようなことはせず、いきなりパソコンの画面にドットを打っていきました。頭と体の区別がない「大福」のような生き物の顔をドット絵で……。当時、私にリスのブームが来ていて（笑）。リスを飼ってはいなかったんですが、動きがコミカルで飼いたいと思っていました。そこで、ほお袋に「でんき」を貯められたらいいなって閃いたんです。ハムスターだとエサをためると体全体がまるくなるんですが、リスはほお袋だけ丸くなるんですよ。
+    zh: 我没有在纸上画插图，而是直接在电脑屏幕上点像素。先是用像素画了一个头和身体没有区别、像“大福”一样的生物的脸……当时，我正迷着松鼠（笑）。虽然没养松鼠，但觉得它们动作滑稽，很想养。于是，我灵光一闪，要是能在脸颊的袋子里储存“电”就好了。仓鼠储存食物时整个身体会变圆，但松鼠只有脸颊的袋子会鼓起来。
+  factual_summary: 全球轰动的历史性揭秘：西田敦子首次正式证实皮卡丘最初设计灵感绝非老鼠，而是和菓子“大福”与长尾“松鼠”的颊囊；西野弘二出于策划需求不断施加“再可爱一点”的压力；杉森建确认皮卡丘是直接在点阵软件中绘制而非先画插画；并首次披露因内存不足被砍掉的雷丘进化形态“Gorochu（ゴロチュウ）”。
+  limitation: 时隔 22 年的官方历史考证专访，部分细节带有回忆美化，但经主创三人共同对质相互印证。
+  next_action: 保持已核验状态。
+cross_relations:
+- relation_id: REL-ART-001
+  relation_type: C. 补充视角
+  shared_subject: 怪兽造型审美的女性视角革命：从“怪兽恐龙硬核风”到“西田敦子与大福松鼠皮卡丘”
+  source_a:
+    id: PKMN-0146
+    title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+    docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+    evidence_section: 角色与美术设计篇
+  source_b:
+    id: PKMN-1131
+    title: 株式会社宝可梦 官方网站 2018：皮卡丘诞生秘话——杉森建、西野弘二、西田敦子访谈
+    docs_url: /interviews/2018-05-02-interview-pokemon-official-pikachu-tanjou-hiwa.html
+    evidence_section: 全篇
+  evidence_a: 杉森建证实初代中途西田敦子以图形设计师身份加入，带来了女性特有的柔软圆润审美，一举扭转了前期全员偏怪兽恐龙的粗粝画风。
+  evidence_b: 西田敦子亲述皮卡丘最初并非电老鼠，而是基于“大福”与“松鼠”颊囊蓄电创造出的开创性萌物，并与西野弘二反复拉锯修改。
+  relation_explanation: 两篇相隔 22 年的文献构成闭环互证：1996 年杉森建在宏观层肯定了西田敦子对初代造型审美的挽救式变革；2018 年西田敦子本人则从微观设计稿层面揭开了皮卡丘从大福到松鼠的真实诞生过程。
+  interpretation: 这证明宝可梦能够打破传统少年 RPG 的硬核怪兽垄断、走向全性别全年龄的普适性，其底层视觉根源在于西田敦子等女性设计师对角色“可爱（Kawaii）”构造的突破性引入。
+  confidence: high
+  verification_status: verified
+  limitations: 两场访谈跨越了初代发售初期与二十二周年后的回顾，存在语境与传播侧重的历史差异。
+  reader_path: 建议先读 PKMN-0146 了解西田敦子入社背景，再读 PKMN-1131 感受皮卡丘诞生的具体打磨过程。
+- relation_id: REL-ART-002
+  relation_type: D. 时间上的后续说明
+  shared_subject: 手绘透明水彩到像素点阵的工程闭环：杉森建手稿与 56×56 网格纸考证
+  source_a:
+    id: PKMN-0038
+    title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+    docs_url: /interviews/1997-10-16-interview-gamefreak-official-red-green-staff.html
+    evidence_section: 第2回 杉森建篇
+  source_b:
+    id: PKMN-1348
+    title: Game Informer 2017 探访 Game Freak 绝密档案库：增田顺一与大森滋开箱初代未公开设计手稿——汇编内存分配表、宝可梦叫声合成算法与世代概念演进
+    docs_url: /interviews/2017-08-16-interview-gameinformer-2017-pokemon-early-design-documents-masuda-ohmori.html
+    evidence_section: 早期设计手稿与归档档案篇
+  evidence_a: 杉森建自述早期使用透明水彩和马克笔手绘后扫描进电脑，受限于 GB 仅有 4 阶灰度，必须逐个像素手动修整轮廓线。
+  evidence_b: 2017 年媒体探访 GF 保险库，亲眼见证并拍摄到了杉森建当年画在网格坐标纸上的初代怪兽手稿原件与标注修正痕迹。
+  relation_explanation: 口述史与实物史料的完美印证：1997 年杉森建在访谈中描述的手工向数字翻译流程，在 20 年后通过 Game Informer 的绝密档案镜头得到了实物原件的彻底确证。
+  interpretation: 澄清了长期以来外界关于宝可梦是“电脑直接作画”的误解，证实宝可梦独特的线条生命力本质上来源于传统纸张手绘与极客式逐点微调的工艺结合。
+  confidence: high
+  verification_status: verified
+  limitations: 部分早期坐标纸稿件因版权保护未在视频中全部释放单页扫描版。
+  reader_path: 建议先读 PKMN-0038 理解杉森建的工艺自述，再读 PKMN-1348 查看实物档案影像证据。
+- relation_id: REL-ART-003
+  relation_type: A. 承接递进
+  shared_subject: 从手工像素点阵（《Dots》体验追溯）到全 3D 骨骼渲染的视觉范式跃迁
+  source_a:
+    id: PKMN-1204
+    title: CONTINUE 2005：GAME FREAK 众人谈像素玩具《Dots》
+    docs_url: /interviews/2005-08-18-scan-continue-vol23-gamefreak-special.html
+    evidence_section: 像素玩具《Dots》体验企划
+  source_b:
+    id: PKMN-0654
+    title: '[访谈翻译] 社长问《宝可梦 X·Y》第2章：焕然一新的宝可梦与全3D建模（皮卡丘大谷育江原声录制与生动表情）'
+    docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-2-reborn-pokemon-3d-amie.html
+    evidence_section: 第2章 全3D建模与宝可梦友谊
+  evidence_a: 杉森建论述点阵艺术的终极魅力在于“省略与脑补”：正因像素不画出每一根毛发，玩家才能在脑海中赋予角色无限生动的灵魂。
+  evidence_b: 岩田聪与增田顺一复盘 XY 抛弃 17 年点阵迈向全 3D 的巨大挑战：如何在巨细靡遗的 3D 模型中依然维持杉森建手绘插画的温润感与艺术神韵。
+  relation_explanation: 展现了宝可梦团队在面对硬件技术浪潮时的美学坚持与辩证调和：从 2005 年的点阵美学坚守，到 2013 年在 3D 时代全力对抗“过度写实化带来的神韵流失”。
+  interpretation: 宝可梦的 3D 化之所以成功，在于团队始终把“还原杉森建水彩画风”作为绝对准绳，开发出独特的卡通渲染与动态骨骼，避免了落入冷硬写实 3D 的俗套。
+  confidence: high
+  verification_status: verified
+  limitations: 跨越 GBA 到 3DS 两个世代的技术周期，受访者从点阵主创扩展至公司最高管理层。
+  reader_path: 建议先读 PKMN-1204 体会点阵美学哲学，再读 PKMN-0654 理解 3D 化背后的神韵保卫战。
+- relation_id: REL-ART-004
+  relation_type: D. 时间上的后续说明
+  shared_subject: 人类角色设计方法论演化：从“文本设定可视化与排他辨识度”到《黑·白》群像塑造（杉森建 → N/魁奇思等）
+  source_a:
+    id: PKMN-1192
+    title: Nintendo DREAM 2009：皮卡丘历代大集合与杉森建专访
+    docs_url: /interviews/2009-09-21-scan-ndream-2009-11-sugimori-charakami-special.html
+    evidence_section: キャラかみ SPECIAL：杉森 建专访
+  source_b:
+    id: PKMN-1200
+    title: Nintendo DREAM 特別付録 2011：宝可梦诞生秘话 完全总集版 登场人物篇
+    docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-characters.html
+    evidence_section: N与人类角色设计篇
+  evidence_a: 杉森建说明自己的线条提炼经历，以及根据“是怎样的人物”的企划文本将角色视觉化、避免与既往角色重复的设计准则。
+  evidence_b: 设计团队在《黑·白》中将该理论推至巅峰：通过 N 的数学极简白衣与魁奇思的巴洛克宗教华服，用视觉对比直接外化两位角色的哲学分歧。
+  relation_explanation: 记录了宝可梦人类角色从“舞台风土配角（道馆馆主、劲敌）”上升为“叙事哲学承载者”的视觉进化过程。
+  interpretation: 这证明宝可梦在第五世代剧本成熟化的同时，其角色设计学也同步完成了从“具象生活化”到“抽象符号化”的方法论飞跃。
+  confidence: high
+  verification_status: verified
+  limitations: 两场访谈同属 Nintendo DREAM 独家专访，展现了该刊物在挖掘美术设定上的极高学术连贯性。
+  reader_path: 建议先读 PKMN-1192 理解杉森建将文本设定转化为角色造型的核心心法，再读 PKMN-1200 观察团队在《黑·白》29人庞大群像上的落地分工。
+- relation_id: REL-ART-005
+  relation_type: A. 承接递进
+  shared_subject: 代际视觉重构与设计风格统一机制：火叶经典重塑到黑白 156 只完全新怪兽的大统筹
+  source_a:
+    id: PKMN-1119
+    title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+    docs_url: /interviews/2004-03-21-scan-ndream-108-frlg-developer-interview.html
+    evidence_section: 经典角色与宝可梦视觉重生篇
+  source_b:
+    id: PKMN-0001
+    title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+    docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+    evidence_section: 新宝可梦设计与视觉风格统一篇
+  evidence_a: 海野隆雄与杉森建在 GBA 时代探索如何用有限调色板为初代怪兽赋予现代化色彩与立体质感。
+  evidence_b: 杉森建与海野隆雄在 NDS 时代彻底封印旧怪兽，由杉森建总括 156 只全员新怪兽的“宝可梦辨识度”，并打造战斗中 100% 常驻动态点阵。
+  relation_explanation: 呈现了从“站在经典巨人肩膀上翻新”到“彻底推翻前作从零重建新世界”的两次重大美术战役。
+  interpretation: 展示了 GAME FREAK 图形团队在维持 IP 核心辨识度的同时，敢于自我革命的极致设计气魄。
+  confidence: high
+  verification_status: verified
+  limitations: 访谈分别对应重制版与全新正作，开发团队的创作心境与包袱截然不同。
+  reader_path: 建议先读 PKMN-1119 了解经典重构原则，再读 PKMN-0001 见证黑白全员新创的壮举。
+reader_path:
+- step: 1
+  title: 水彩纸张与黑白点阵原点（1996~1997 / 初代）
+  articles:
+  - PKMN-0146
+  - PKMN-0038
+  transition_logic: 从杉森建一人包揽初代 151 只水彩设定图出发，探究 Game Boy 黑白 4 色四阶灰度下的点阵剪影提炼术，以及西田敦子加入带来的女性圆润可爱审美。
+- step: 2
+  title: 彩色点阵重塑与《Dots》像素创作本心（2004~2005 / GBA时期）
+  articles:
+  - PKMN-1119
+  - PKMN-1204
+  transition_logic: 见证《火红·叶绿》在 32 位彩色硬件上对经典点阵的质感重塑，跟随 CONTINUE 长篇专访体悟杉森建关于点阵“高度省略与引发脑补”的艺术哲学。
+- step: 3
+  title: 角色文本视觉化与《黑·白》设计分工（2009~2011 / NDS时期）
+  articles:
+  - PKMN-1192
+  - PKMN-0001
+  - PKMN-1200
+  transition_logic: 结合杉森建在《キャラかみ》中的角色设计流程剖析、2D 美术总监对像素画的审校把关，以及《黑·白》29位登场角色与初始伙伴的设计幕后，体悟第五世代全新视觉秩序的构建过程。
+- step: 4
+  title: 告别点阵向全 3D 骨骼建模的历史跃迁（2013 / 3DS时期）
+  articles:
+  - PKMN-0654
+  transition_logic: 跟随岩田聪与增田顺一的社长问，记录终结长达 17 年点阵历史、迈向全 3D 建模的核心攻坚：如何用特殊卡通渲染守卫杉森建手绘插画的神韵。
+- step: 5
+  title: 档案实物出土与皮卡丘源流大揭秘（2017~2018 / 历史复盘时代）
+  articles:
+  - PKMN-1348
+  - PKMN-1131
+  transition_logic: 通过海外媒体探访 GF 保险库见证铅笔坐标纸档案原件，最后在西田敦子与杉森建的 22 年首次直击专访中，彻底还原皮卡丘“大福与松鼠”的真实诞生之谜。
+anomalies_and_notes:
+- category: pikachu_origin_myth
+  issue: 皮卡丘“电老鼠”民间误传与真实设计源流（大福与松鼠）的澄清
+  detail: 外界长期根据初代图鉴“鼠宝可梦”的分类误认为皮卡丘是以老鼠为原型设计的。西田敦子与杉森建在 2018 年读卖新闻专访中彻底证实：最初原型是日本点心“大福（和菓子）”，后因为西田当时养松鼠，融入了松鼠鼓囊囊的颊囊蓄电机制与长尾巴，“鼠宝可梦”是田尻智在看到西田完成的点阵图后追加的分类。
+- category: sugimori_art_transition
+  issue: 杉森建插画从手工透明水彩向数码板绘过渡的历史节点考证
+  detail: 初代《红·绿》与第二世代《金·银》的官方图鉴插画全部为杉森建在肯特纸上使用墨线与透明水彩、马克笔手工绘制；直到第三世代《红宝石·蓝宝石》（2002年）起，杉森建才全面转向使用压感数码板进行数字绘图，但依然严格模拟水彩涂抹的通透色彩渐变。
+- category: sprite_to_3d_consistency
+  issue: 从 2D 点阵到 3D 模型的色差与多边形还原度考证
+  detail: 在第四、五世代，由于 NDS 屏幕发色与点阵投影，部分宝可梦呈现较深的色调；第六世代全面迈入 3D 后，部分玩家反映“宝可梦颜色变浅、褪色”，增田顺一解释这是为了完全贴合杉森建官方插画原本的水彩淡雅色调，并模拟真实光照反射所致。

@@ -1,32 +1,15 @@
 ---
-title: "花祭 - 事件"
+layout: null
 permalink: "/entities/events/e88ab1e7a5ad/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>事件</p>
-    <h2>花祭</h2>
-    <span>1 篇文章 · 0 条评注 · 2010</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/events/">返回事件索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 三軒茶屋の春</p>
-  <h3><a href="/gamefreak-staff/entry-178/">【工作日志】2010年三轩茶屋的春日寻猫</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好！&lt;br 我是比一日三餐更爱“猫”“相机”和“鲜奶油”的 Tsuyatsuya。 春天来了呢，樱花的季节到了呢。（虽然现在差不多都已经长出绿叶变成叶樱了……）&lt;br 这次，我想聊聊我们 GAME FREAK 办公室所在的&lt;br “三轩茶屋的春天”。 去年的春天，大约也是这个时候，正</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：花祭</title>
+<link rel="canonical" href="{{ '/entities/events/花祭/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/events/花祭/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/events/花祭/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/events/花祭/' | relative_url }}">花祭</a>。</p></body></html>

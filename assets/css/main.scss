@@ -63,3 +63,9 @@ search: false
 @import "minimal-mistakes/source-record";
 /* 引用与引文图：文章的「引用」按钮、选中文字上的小条、引用格式对话框与引文卡片（assets/js/cite.js） */
 @import "minimal-mistakes/cite";
+/* 顶栏多级下拉菜单：排在所有主题与年代外壳之后，保持弹出菜单在各皮肤下清晰可读 */
+@import "minimal-mistakes/masthead-dropdown";
+/* 专题考证、30 年思想编年史与概念索引（/topics/**） */
+@import "minimal-mistakes/topics";
+/* 一键复制标准引用、§N 段落深链复制与上下文感知预填报错 */
+@import "minimal-mistakes/cite-feedback";

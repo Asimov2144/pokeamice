@@ -1,0 +1,100 @@
+{%- comment -%}
+Shared Citation, §N Permalink & One-Click Errata Component (_includes/article-cite-feedback.html)
+- `inline_only=true`: compact header action group (`复制引用` one-click standard citation · `更多格式` · `一键报错 ↗`)
+- default: full archive research bar (`复制标准引用` one-click · expandable `MD / BibTeX` card with live preview · `一键报错 / 译文指正 ↗` + `复制勘误卡片` for non-GitHub readers), plus loads `assets/js/cite-feedback.js` which also powers universal `§N` paragraph deep-link copy across all article layouts.
+{%- endcomment -%}
+{%- assign cf_stem = page.path | split: "/" | last | split: "." | first -%}
+{%- assign cf_id = page.interview_id | default: cf_stem -%}
+{%- assign cf_title = page.display_title | default: page.gf_entry_title | default: page.gf_translation_title | default: page.title | default: "" | strip_html | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: "[GameFreak部长专栏] " | remove: "[专栏翻译] " | strip -%}
+{%- assign cf_full_title = page.title | default: cf_title | strip_html | remove: "[访谈翻译] " | remove: "[扫描访谈] " | strip -%}
+{%- if page.gf_entry_no and page.gf_entry_title -%}
+  {%- assign cf_full_title = "増田部長のめざめるパワー 第" | append: page.gf_entry_no | append: "回：" | append: page.gf_entry_title -%}
+{%- elsif page.gf_translation_title and page.gf_translation_title != "" -%}
+  {%- assign cf_full_title = page.gf_translation_title | strip_html | strip -%}
+{%- endif -%}
+{%- assign cf_outlet = outlet_short | default: page.source_name | default: page.publication | default: page.source.publication | default: page.source.title | default: "" | split: "（" | first | split: "(" | first | strip -%}
+{%- if cf_outlet == "" or cf_outlet.size > 36 -%}
+  {%- if page.archive_type == "gamefreak_director_column" -%}{%- assign cf_outlet = "GAME FREAK 増田部長のめざめるパワー" -%}
+  {%- elsif page.archive_type == "gamefreak_masuda_lineblog" -%}{%- assign cf_outlet = "増田順一 公式ブログ (LINE BLOG)" -%}
+  {%- elsif page.archive_type == "gamefreak_legacy_blog" -%}{%- assign cf_outlet = "GAME FREAK 官方博客" -%}
+  {%- elsif page.weibo_article or page.layout == "original-article" -%}{%- assign cf_outlet = "宝可梦友会 原创长文" -%}
+  {%- elsif page.publication and page.publication != "" -%}{%- assign cf_outlet = page.publication -%}
+  {%- else -%}{%- assign cf_outlet = "原始文献" -%}{%- endif -%}
+{%- endif -%}
+{%- assign cf_orig_url = source_url | default: page.source.url | default: page.source_url | default: "" -%}
+{%- assign cf_ym = page.date | date: "%Y年%-m月" -%}
+{%- assign cf_ym_iso = page.date | date: "%Y-%m" -%}
+{%- assign cf_ymd = page.date | date: "%Y-%m-%d" -%}
+{%- assign cf_year = page.date | date: "%Y" -%}
+{%- assign cf_url = page.url | absolute_url -%}
+{%- assign cf_is_original_zh = false -%}
+{%- if page.layout == "original-article" or page.categories contains "长文分析" or page.categories contains "文档" -%}
+  {%- assign cf_is_original_zh = true -%}
+{%- endif -%}
+{%- assign cf_proof_raw = page.workflow.proofreading | default: "" | downcase -%}
+{%- assign cf_proof = "" -%}
+{%- if cf_proof_raw contains "master" or cf_proof_raw contains "professional" or cf_proof_raw contains "manual" or cf_proof_raw contains "verified" or cf_proof_raw contains "done" -%}
+  {%- assign cf_proof = "已校对" -%}
+{%- elsif cf_proof_raw contains "pending" or cf_proof_raw contains "machine" or cf_proof_raw contains "deepseek" or cf_proof_raw contains "draft" -%}
+  {%- assign cf_proof = "初译待校" -%}
+{%- endif -%}
+{%- assign cf_bibkey = cf_id | downcase | replace: "-", "_" | replace: " ", "_" | slice: 0, 42 -%}
+
+{%- if include.inline_only -%}
+<span class="cf-inline-actions" role="group" aria-label="引用与报错快捷操作" data-pagefind-ignore>
+  <button type="button" class="cf-inline-btn" data-cf-quick-copy="zh" data-tip="一键复制本文标准中文引用格式">复制引用</button>
+  <a class="cf-inline-btn cf-inline-btn--errata" href="https://github.com/Asimov2144/pokeamice/issues/new" data-errata-link target="_blank" rel="noopener" data-tip="发现译文、转写或元数据错漏？选中原句或定位段落后一键提交预填 Issue">一键报错 ↗</a>
+</span>
+{%- else -%}
+<section class="cf-panel" id="article-cite-box" aria-label="引用与勘误反馈" data-pagefind-ignore
+  data-cf-root
+  data-cf-id="{{ cf_id | escape }}"
+  data-cf-bibkey="pokeamice_{{ cf_bibkey | escape }}"
+  data-cf-title="{{ cf_full_title | escape }}"
+  data-cf-outlet="{{ cf_outlet | escape }}"
+  data-cf-ym="{{ cf_ym | escape }}"
+  data-cf-ym-iso="{{ cf_ym_iso | escape }}"
+  data-cf-ymd="{{ cf_ymd | escape }}"
+  data-cf-year="{{ cf_year | escape }}"
+  data-cf-url="{{ cf_url | escape }}"
+  data-cf-orig-url="{{ cf_orig_url | escape }}"
+  data-cf-proof="{{ cf_proof | escape }}"
+  data-cf-original-zh="{{ cf_is_original_zh }}">
+  <div class="cf-panel__bar">
+    <button type="button" class="cf-btn cf-btn--primary" data-cf-quick-copy="zh">
+      <i class="fas fa-quote-right" aria-hidden="true"></i>
+      <span data-cf-quick-label>复制标准引用</span>
+    </button>
+
+    <details class="cf-cite-details" data-cf-details>
+      <summary class="cf-btn">
+        <span>更多格式（MD / BibTeX）</span>
+      </summary>
+      <div class="cf-cite-card">
+        <div class="cf-cite-card__head">
+          <span class="cf-cite-card__label">标准引用预览（同时注明原始出处与本站地址{% if cf_proof == "初译待校" %} · <b>初译待校稿引用前请核对原文</b>{% endif %}）</span>
+          <span class="cf-cite-card__ctx-wrap" data-cf-ctx-wrap hidden>
+            <span class="cf-cite-card__ctx" data-cf-active-ctx></span>
+            <button type="button" class="cf-cite-card__reset" data-cf-reset-ctx title="取消段落锚点，改为引用整篇文章">改为整篇</button>
+          </span>
+        </div>
+        <p class="cf-cite-card__preview" data-cf-preview>〈{{ cf_full_title }}〉，{% if cf_is_original_zh %}{{ cf_outlet }}（{{ cf_ym }}），Poke Amice Docs，{% else %}原载{{ cf_outlet }}（{{ cf_ym }}），Poke Amice Docs 中译，{% endif %}{{ cf_url }}。</p>
+        <div class="cf-cite-card__actions" role="group" aria-label="选择引用格式复制">
+          <button type="button" class="cf-copy-btn is-primary" data-cf-copy="zh">复制中文标准引用</button>
+          <button type="button" class="cf-copy-btn" data-cf-copy="md">复制 Markdown</button>
+          <button type="button" class="cf-copy-btn" data-cf-copy="bib">复制 BibTeX</button>
+          <button type="button" class="cf-copy-btn cf-copy-btn--muted" data-cf-copy="errata" title="无 GitHub 账号时，可复制勘误模板通过邮件或交流群反馈">复制勘误卡片</button>
+          <span class="cf-status" data-cf-status aria-live="polite"></span>
+        </div>
+      </div>
+    </details>
+
+    <a class="cf-btn cf-btn--errata" href="https://github.com/Asimov2144/pokeamice/issues/new" data-errata-link target="_blank" rel="noopener">
+      <i class="fas fa-flag" aria-hidden="true"></i>
+      <span data-errata-label>一键报错 / 译文指正 ↗</span>
+    </a>
+    <span class="cf-live-toast" data-cf-toast aria-live="polite"></span>
+  </div>
+</section>
+<script src="{{ '/assets/js/cite-feedback.js' | relative_url }}" defer></script>
+{%- endif -%}

@@ -44,30 +44,40 @@ main:
     children:
       - title: "资料窗口"
         url: /keys/
+      - title: "检索中心"
+        url: /search/
+      - title: "专题考证"
+        url: /topics/
+      - title: "30年思想编年史"
+        url: /topics/chronology/
+      - title: "人物库"
+        url: /people/
+      - title: "作品库"
+        url: /works/
+      - title: "按游戏读"
+        url: /games/
+      - title: "制作名单"
+        url: /credits/
+      - title: "书刊档案"
+        url: /books/
+      - title: "原刊征集"
+        url: /wanted/
+      - title: "资料时间线"
+        url: /timeline/
+      - title: "关系图谱"
+        url: /resource-graph/
       - title: "使用指南"
         url: /guide/
       - title: "全部分类"
         url: /categories/
       - title: "馆藏概览"
         url: /#retrieval
-      - title: "人物索引"
-        url: /entities/people/
-      - title: "制作名单"
-        url: /credits/
-      - title: "作品库"
-        url: /works/
       - title: "组织索引"
         url: /entities/organizations/
       - title: "事件索引"
         url: /entities/events/
-      - title: "资料时间线"
-        url: /timeline/
-      - title: "原刊征集"
-        url: /wanted/
-      - title: "关系图谱"
-        url: /resource-graph/
   - title: "MOre at"
-    url: https://pokeamice.com
+    url: /about/
     children:
       - title: "关于本站"
         url: /about/

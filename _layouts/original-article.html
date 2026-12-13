@@ -36,6 +36,7 @@ layout: default
           <span>约 {{ original_minutes }} 分钟</span>
           {%- if page.source.url %}<a href="{{ page.source.url | escape }}" target="_blank" rel="nofollow noopener">微博原文 <span aria-hidden="true">↗</span></a>{% endif %}
           <button type="button" class="original-cite" data-cite-open hidden>引用</button>
+          {% include article-cite-feedback.html inline_only=true %}
         </div>
       </header>
 
@@ -47,6 +48,7 @@ layout: default
       <details class="original-appendix"><summary>本文的引用与相关资料</summary><div>{{ original_appendix }}</div></details>
       {%- endif %}
 
+      {% include article-cite-feedback.html %}
       <footer class="original-footer">
         <div class="original-footer__trail"><a href="{{ '/search/?type=站主原创' | relative_url }}">更多站主原创</a><a href="{{ '/notes/weibo/' | relative_url }}">微博碎片</a><a href="#page-title">回到篇首 ↑</a></div>
         {% include resource-related.html limit=4 %}

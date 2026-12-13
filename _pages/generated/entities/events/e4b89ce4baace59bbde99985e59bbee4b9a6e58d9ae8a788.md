@@ -1,32 +1,15 @@
 ---
-title: "东京国际图书博览会 - 事件"
+layout: null
 permalink: "/entities/events/e4b89ce4baace59bbde99985e59bbee4b9a6e58d9ae8a788/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>事件</p>
-    <h2>东京国际图书博览会</h2>
-    <span>1 篇文章 · 0 条评注 · 2009</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/events/">返回事件索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · しゃちの夏、日本の夏</p>
-  <h3><a href="/gamefreak-staff/entry-140/">【工作日志】2009年夏日与东京书展</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是程序员しゃち（沙奇）。 最近这段时间，早晚的气温已经凉爽了许多，&lt;br 近来甚至已经隐隐感受到了一丝早秋的气息。&lt;br 大家这个夏天想做的事，都好好完成了吗？ 要说しゃち嘛，我和胡蜂、大蜈蚣还有杂草们打了一场场领地争夺战，&lt;br 大快朵颐地吃着夏季蔬菜养精蓄锐，尽情享受了蓝天</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：东京国际图书博览会</title>
+<link rel="canonical" href="{{ '/entities/events/东京国际图书博览会/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/events/东京国际图书博览会/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/events/东京国际图书博览会/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/events/东京国际图书博览会/' | relative_url }}">东京国际图书博览会</a>。</p></body></html>

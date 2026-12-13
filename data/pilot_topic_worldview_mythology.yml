@@ -1,0 +1,339 @@
+version: 1.0.0
+topic_id: concept:world-building+mythology
+hierarchical_id: story-narrative.worldview-and-mythology
+topic_name: 世界观叙事与神话哲学体系（Lore, Myth & Worldview Narrative）
+facet: story
+sub_facets:
+- design
+- lore
+- philosophy
+core_question: 宝可梦的世界观叙事是如何从初代关都乡野抓虫的低魔日常，逐步演变为涵盖神奥创世神学、相对论反物质维度、合众“真实与理想”双主题、三千年古代战争与生死伦理、乃至究极异兽与平行世界支线的？首藤刚志、增田顺一、大森滋与世界概念团队又是如何在游戏体验优先的前提下，维系世界观设定与跨媒体作品间的一致性与思想深度的？
+topic_boundaries:
+  inclusions:
+  - 神奥神话体系构建：帝牙卢卡（时间）、帕路奇亚（空间）、骑拉帝纳（反物质与破损世界）与阿尔宙斯创世原典；
+  - 首藤刚志的早期动画与剧场版哲学手记：超梦存在主义拷问、洛奇亚母性自然平衡神学与人宠伦理反思；
+  - 第五世代合众双封面核心主题：莱希拉姆（真实）与捷克罗姆（理想）的黑白对立，以及 N 与等离子队人物早期设定秘闻；
+  - 第六世代卡洛斯生死哲学：AZ与花叶蒂、三千年前古代大战、吸食宝可梦生命的最终兵器与生死轮回；
+  - 第七世代阿罗拉世界观扩展：究极异兽、奈克洛兹玛与“另一个可能性的世界”平行分支展开；
+  - GAME FREAK 世界概念团队方法论：一切服务游戏实际体验、确认玩法/美术/跨媒体同生态设定的统一；
+  exclusions:
+  - 纯同人二创网络都市传说（如耿鬼是皮可西幽灵、拉达之死等未经官方确认的民间脑洞）；
+  - 非主线剧情的纯粹数值机制（如对战努力值个体值计算）；
+  - 纯支线动画短片与广告宣传片的即兴设定（除非被官方确认吸收进入世界观）；
+  - 纯衍生周边的商业授权流程。
+articles:
+- source_id: PKMN-1342
+  source_title: 首藤刚志文集与《超梦的诞生》原始企划大纲：克隆少女爱衣、存在主义拷问与“否定宝可梦对战”的剧作哲学
+  docs_url: /interviews/1999-02-12-essay-shudo-takeshi-birth-of-mewtwo-original-plot-and-philosophy.html
+  site_url: https://docs.pokeamice.com/创作者随笔/史料翻译/剧作哲学/essay-shudo-takeshi-birth-of-mewtwo-original-plot-and-philosophy/
+  original_url: http://www.style.fm/as/05_column/shudo183.shtml
+  publication_date: '1999-02-12'
+  event_date: '1999-02-12'
+  evidence_type: creator_essay
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 原始企划案与剧作存在主义篇
+  verbatim_quote:
+    ja: Following the first draft of the movie screenplay, criticisms from executives were persistent. Chief Director Kunihiko Yuyama added an action sequence in the middle where Satoshi rescues Pikachu from Mewtwo''s black balls to relieve the oppressive tone and emphasize their bond. Yet I knew this still left a narrative void regarding the roots of Mewtwo''s grief.
+    zh: 在第一版电影脚本出炉后，制作上层的否定声音不绝于耳。总监督汤山邦彦为了调和影片过于压抑的基调，在中盘亲手加入了一段小智拯救被黑球捕捉的皮卡丘的动作打斗戏，以此凸显小智与皮卡丘之间的羁绊。但我知道，这依然无法消解高层对“超梦冷酷复仇”动机的理解断层。
+  factual_summary: 动画初代总编剧首藤刚志亲笔撰写的《超梦的逆袭》前日谭与原始企划文集：深入剖析超梦的哲学痛苦——被人类基因工程造出后追问“我是谁？我为何而生？”；通过克隆少女爱衣（Ai）的消逝拷问生命伦理；提出人类驱使宝可梦残酷搏杀的道德悖论，奠定了宝可梦世界观深层存在主义反思的原点。
+  limitation: 首藤刚志个人文学随笔与广播剧企划，带有强烈的剧作者个人先锋文学色彩。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0532
+  source_title: '[访谈翻译] 首藤刚志动画创作手记 第186回：电影第二作的“深层海流”（从超梦的存在到自我共存、拒绝三大神鸟怪兽摔角与原创宝可梦“X爆诞”解禁）'
+  docs_url: /interviews/2009-05-27-interview-takeshi-shudo-pokemon-memoir-ch186.html
+  site_url: https://docs.pokeamice.com/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch186/
+  original_url: http://www.style.fm/as/05_column/shudo186.shtml
+  publication_date: '2009-05-27'
+  event_date: '2009-05-27'
+  evidence_type: memoir_serialization
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 洛奇亚爆诞与深层海流母题篇
+  verbatim_quote:
+    ja: 僕が見る海は女性である。どんなに嵐で荒れていても、海は、この小説では、命を産み出す母性でなければならなかった。
+    zh: 在我眼中，大海本身就是一位女性。无论表面上如何狂风暴雨、惊涛骇浪，在这部作品里，大海都必须是孕育抚育生命的无垠母性。
+  factual_summary: 首藤刚志复盘第二部剧场版《洛奇亚爆诞》的创作历程：在《超梦的逆袭》探讨“自我存在”之后，将第二作母题定为“异质共存”；坚决拒绝将三大神鸟写成怪兽摔跤，将急冻鸟、闪电鸟、火焰鸟的暴走隐喻为自然界能量与人类争斗的失衡；而洛奇亚（代号“爆诞X”）在神学与剧作结构上被设定为平息暴走、包容万物的深层海流与母性象征。
+  limitation: 专栏作者回忆录，详细披露了与制作委员会高层的戏剧创作冲突。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0125
+  source_title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神话世界观与Wi-Fi革命）
+  docs_url: /interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori.html
+  site_url: https://docs.pokeamice.com/interview-nom-dp-ishihara-masuda-sugimori/
+  original_url: https://www.nintendo.co.jp/nom/0609/dp/page01.html
+  publication_date: '2006-10-01'
+  event_date: '2006-10-01'
+  evidence_type: official_site_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: N.O.M 2006年10月号：《钻石·珍珠》融入“神话”精髓
+  verbatim_quote:
+    ja: 今回は神話のエッセンスを取り入れています。そこをふまえてストーリーにからんでくるポケモンに関しては一種普通ではない神々しさというかシュールで少し奇抜な雰囲気でデザインをしています。
+    zh: 这次我们融入了神话的精髓。在这个基础上，涉及主线剧情的宝可梦，设计上会带一种不一般的神圣感，或者说有点超现实、有点奇特的氛围。
+  factual_summary: 2006年任天堂官方网络杂志 N.O.M 专访《宝可梦 钻石·珍珠》三位核心主创石原恒和、增田顺一、杉森建：宣布本作主题定为“究极”与系列集大成，并在主线剧情与相关宝可梦设定上首次明确融入“神话”精髓，使涉及剧情的关键宝可梦具备与众不同的神圣感与略显超现实、奇特的氛围。
+  limitation: 官方网络杂志发售前瞻访谈，侧重世界观宏观框架公布。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1138
+  source_title: G4tv.com 2009：增田顺一与河内丸武史谈《宝可梦 白金》
+  docs_url: /interviews/2009-05-17-interview-g4tv-masuda-kawachimaru-platinum-particle-physics.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-g4tv-masuda-kawachimaru-platinum-particle-physics/
+  original_url: https://web.archive.org/web/2009/http://www.g4tv.com/thefeed/blog/post/694081/junichi-masuda-takeshi-kawachimaru-talk-pokemon-platinum-particle-physics-bridges-and-more/
+  publication_date: '2009-05-17'
+  event_date: '2009-05-17'
+  evidence_type: media_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 反转世界与“爱因斯坦的相对论 / 反物质”哲学灵感
+  verbatim_quote:
+    ja: I was the one that set the direction for Platinum. Mr. Masuda came to me and explained the original concept for the Pokemon Giratina. He mentioned anti-matter as something -- it's there, but it's something you can't see. Mr. Masuda gave me a lot of key concepts to design around -- matter, antimatter, Einstein's theory of relativity. I was the one that had to make those concepts a realization in a Pokemon game -- both visually and implementing certain tricks into the gameplay to give the player a sense of bipolarity.
+    zh: 为《白金》定下方向的人是我。增田先生来找我，解释了宝可梦骑拉帝纳的原始概念。他提到反物质是一种——它存在，但你看不见的东西。增田先生给了我很多用于设计的关键概念——物质、反物质、爱因斯坦的相对论。我必须把这些概念在宝可梦游戏中实现出来——既要在视觉上实现，也要在玩法中加入一些技巧，让玩家感受到一种两极对立。
+  factual_summary: G4tv 2009年对增田顺一与河内丸武史的专访揭秘《宝可梦 白金》“反转世界（破损世界）”及骑拉帝纳的概念来源：增田提出“反物质”、“CP破坏”与“爱因斯坦的相对论”等灵感关键词——反物质是“确实存在但看不见的东西”，由河内将其在游戏画面与玩法中具体化为表里对立的两极空间体验。
+  limitation: 欧美游戏媒体专访，主创针对西方科学语境做了针对性的概念阐释。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0045
+  source_title: 1UP.com 2010：Game Freak谈《黑／白》主角设计
+  docs_url: /interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-1up-black-white-how-pokemon-get-made/
+  original_url: http://www.1up.com/news/how-pokemon-get-made
+  publication_date: '2010-11-03'
+  event_date: '2011-03-05'
+  evidence_type: media_feature
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 1UP 转述《黑·白》主创设计谈：传奇龙的“真实”与“理想”对照
+  verbatim_quote:
+    ja: Sugimori's main design task for Black and White was Reshiram and Zekrom, the two legendary Pokemon that appear on the box art for each game. "Those were the main ones," he said. "We had previously decided they would be black and white dragons, and that they'd be Fire and Electric type. I wanted to have a pretty stark contrast between the two, so Reshiram was given a light, airy, ladylike design while Zekrom has a much tougher and manly look. The tails on both Pokemon are the central points of their respective designs -- they're based off of those electric turbines you see, and they give the impression that they're these great big generators of fire or electric energy."
+    zh: 杉森在《黑／白》中的主要设计任务是莱希拉姆和捷克罗姆，这两只传说的宝可梦分别出现在两款游戏的盒装封面上。他说：“那些是主要的设计。我们之前已经决定它们会是黑色和白色的龙，并且分别是火属性和电属性。我想让两者之间形成鲜明的对比，所以莱希拉姆被赋予了轻盈、优雅、淑女般的设计，而捷克罗姆则有着更加硬朗、阳刚的外观。这两只宝可梦的尾巴是各自设计的核心——它们基于你看到的那种电力涡轮机，给人一种它们是巨大的火焰或电能发生器的印象。”
+  factual_summary: 据 1UP 2010年11月3日转述《Fami通》对杉森建、大村祐介、海野隆雄、井部真那等设计师的采访：莱希拉姆与捷克罗姆以黑白两色对比及火／电属性分别呼应“真实（Truth）”与“理想（Ideals）”主题，角色“N”的设计与立场亦促使玩家在主线冒险中思考人与宝可梦的相处之道。
+  limitation: 海外英文深度长篇特辑，聚焦于黑白剧本哲学与怪兽设计的共生。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0086
+  source_title: '[访谈翻译] 周刊 Fami通 独家专访：增田顺一与海野隆雄《黑2·白2》发售纪念展会（N与盖奇斯的早期废案设定草图解密）'
+  docs_url: /interviews/2012-08-05-interview-famitsu-b2w2-fanmeeting-masuda-unno.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-b2w2-fanmeeting-masuda-unno/
+  original_url: https://www.famitsu.com/news/201208/05019240.html
+  publication_date: '2012-08-05'
+  event_date: '2012-08-05'
+  evidence_type: media_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 《黑2·白2》横滨粉丝见面会：N 与魁奇思（盖奇斯）早期设定与世界观问答
+  verbatim_quote:
+    ja: 2012年8月5日（日）、横浜ランドマークタワーのランドマークホールにて、“『ポケットモンスターブラック2・ホワイト2』発売記念ファンミーティング in ポケモンセンター”が開催された。このイベントは、『ポケットモンスター』シリーズの開発会社であるゲームフリークの主要スタッフ、増田順一氏と海野隆雄氏が登壇し、『ポケモンブラック2・ホワイト2』の開発エピソードを語るというもの。開発を終えたいまだから話せる制作秘話の披露や、質疑応答、記念撮影などを行い、会場に詰めかけたファンを大いに沸かせていた。増田・海野両氏によるトークでは、フェスミッションやポケウッド、ポケモンワールドトーナメントといった新たに登場した要素を中心に、制作意図や企画段階でのエピソードを披露。世界初公開となる『ポケットモンスターブラック2・ホワイト2』の企画書やイラストとともに語られる驚きのエピソードに、集まったファンは釘付け。中には、メモを取りながら話に耳を傾ける熱心な姿も見られた。
+    zh: 2012年8月5日（周日），在横滨地标大厦的地标大厅，举办了“《宝可梦 黑2·白2》发售纪念粉丝见面会 in 宝可梦中心”。本次活动邀请到《宝可梦》系列开发公司GAME FREAK的核心成员增田顺一与海野隆雄登台，畅谈《宝可梦 黑2·白2》的开发轶事。活动内容包括只有在开发结束后才能讲述的制作秘闻披露、问答环节以及纪念摄影等，令到场的粉丝们热情高涨。在增田与海野两位的谈话中，以庆典任务、宝可梦好莱坞、宝可梦世界锦标赛等新登场要素为中心，分享了制作意图与企划阶段的趣闻。配合着世界首次公开的《宝可梦 黑2·白2》企划书与插画，那些令人惊讶的轶事让在场粉丝目不转睛。其中，还能看到一边记笔记一边倾听的热心身影。
+  factual_summary: 2012年8月5日在横滨地标大厦举办的《宝可梦 黑2·白2》发售纪念粉丝见面会上，增田顺一与海野隆雄首次公开 N 与魁奇思（盖奇斯）的早期未公开设计草图（包括 N 的绿色长发与数学家原型构想），并通过现场粉丝问答分享游戏音乐、动画细节与《黑·白》世界观的幕后秘闻。
+  limitation: 线下粉丝见面会官方媒体纪要，包含大量未公开的原画手稿展示解密。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0017
+  source_title: '[访谈翻译] Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生'
+  docs_url: /interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-gameinformer-masuda-afterwords-xy/
+  original_url: https://www.gameinformer.com/b/features/archive/2014/02/14/afterwords-unabridged-pokemon-x-and-y.aspx
+  publication_date: '2014-02-14'
+  event_date: '2014-02-14'
+  evidence_type: magazine_feature
+  translation_status: complete
+  verification_status: verified
+  relevant_section: AZ与最终兵器生死轮回篇
+  verbatim_quote:
+    ja: AZ used a machine to bring his beloved Pokémon back to life. By doing so, he gave his Pokémon eternal life, and he was also affected by this. Part of that was him turning into a giant and still living even after 3,000 years have passed. However, unlike his Pokémon, he still grew old. Was living so long a good thing for AZ? Was using the machine to give his Pokémon eternal life a good thing? I wanted to express these things as well as as the differences between the encounters and losses that we experience in our lives compared to what AZ feels about the encounters and losses he has experienced over 3,000 years. However, what I most wanted to express with this character was the bonds between people and Pokémon.
+    zh: AZ使用机器让他心爱的宝可梦复活。这样做赋予了他的宝可梦永恒的生命，而他也受到了影响。其中一部分就是他变成了巨人，并且在三千年后依然活着。然而，与他的宝可梦不同，他仍然会衰老。对AZ来说，活这么久是好事吗？使用机器赋予他的宝可梦永恒的生命是好事吗？我想表达这些，也想表达我们生活中经历的相遇与失去，与AZ在三千年来所感受到的相遇与失去之间的差异。然而，我用这个角色最想表达的是人与宝可梦之间的羁绊。
+  factual_summary: 增田顺一详述第六世代《X·Y》涉及系列最沉重的神话历史：通过高大长生的人类古王 AZ 与花叶蒂跨越三千年的爱与救赎，探讨“生死（Life and Destruction）”主题；揭示以牺牲成千上万宝可梦生命为代价驱动的“最终兵器（Ultimate Weapon）”，哲尔尼亚斯注入生机、伊裴尔塔尔吸食生灵沉睡，构建起宝可梦世界生命轮回的残酷古代篇章。
+  limitation: 通关后深度回顾访谈（Afterwords），剧透全面解禁，探讨极为透彻。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0016
+  source_title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
+  docs_url: /interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-usum-ohmori-iwao-director/
+  original_url: https://www.famitsu.com/news/201710/19143850.html
+  publication_date: '2017-10-19'
+  event_date: '2017-10-19'
+  evidence_type: magazine_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 《究极之日·究极之月》：阿罗拉舞台与究极异兽、奈克洛兹玛设定扩展
+  verbatim_quote:
+    ja: 岩尾とはかなり長くいっしょに『ポケットモンスター』シリーズの開発に携わってきました。『ポケモン サン・ムーン』では、バトルのほぼすべてを彼に任せたのですが、Ｚワザやウルトラビーストなど、新たな要素をしっかりとまとめてくれて。そうした部分の信頼感があって、今回はディレクターをやってほしいと頼んだのです。
+    zh: 我和岩尾一起参与《宝可梦》系列的开发已经相当长的时间了。在《宝可梦 太阳／月亮》中，我几乎把战斗部分全部交给了他，而他很好地整合了Ｚ招式、究极异兽等新要素。正是基于这方面的信任，这次我才拜托他来担任总监。
+  factual_summary: 2017年10月 Fami通专访《宝可梦 究极之日·究极之月》制作人大森滋与总监岩尾和昌：二人谈及从《太阳·月亮》到本作如何妥善整合 Z 招式、究极异兽、奈克洛兹玛与扩充图鉴，依托前人信任交由年轻梯队统筹更庞大的主线体量与究极空间穿越体验。
+  limitation: 发售前夕权威媒体专访，侧重全新异界设定的概念导入。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0015
+  source_title: Fami通《宝可梦 究极之日·究极之月》主创剧透解密：总监岩尾和昌与主编剧杉中克考详谈阿罗拉“核心”剧情与平行世界可能性
+  docs_url: /interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets.html
+  site_url: https://docs.pokeamice.com/采访/开发者访谈/宝可梦究极日月/世界观与叙事/interview-famitsu-usum-iwao-suginaka-story-secrets/
+  original_url: https://www.famitsu.com/news/201801/02148529.html
+  publication_date: '2018-01-02'
+  event_date: '2018-01-02'
+  evidence_type: magazine_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: 《究极之日·究极之月》剧透专访：“另一个可能性的世界”分支展开
+  verbatim_quote:
+    ja: 『ポケモン サン・ムーン』では起こるはずだったことが、本作ではウルトラ調査隊がいることによって変化して、違った展開になっていくというわけです。このルザミーネの描きかたは本作のキーワードとも言える“別の可能性の世界”を表す要素になっているのです。
+    zh: 在《宝可梦 太阳·月亮》中原本必定会发生的悲剧轨迹，在本作中因为究极调查队的介入而发生了命运的蝴蝶效应，从而引导故事走向截然不同的壮丽展开。对露莎米奈这一行动逻辑的重构，正是本作核心关键词——“另一个可能性的世界”最具说服力的具象化体现。
+  factual_summary: 2018年1月 Fami通专访《究极之日·究极之月》总监岩尾和昌与编剧杉中克考：说明本作虽以《太阳·月亮》剧情为基础，但因究极调查队的介入令故事从中期转向“另一个可能性的世界”——例如露莎米奈改变了原有的行动轨迹、哈乌成长为联盟守卫者，借助究极之洞探讨同一舞台下的平行发展可能性。
+  limitation: 通关后无保留剧透专访，官方对平行宇宙概念作出了权威定调。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1007
+  source_title: GAME FREAK 官方对谈 编剧与世界观设定篇：真诚推敲创意的执着，与随时能够舍弃的轻盈（K.I. × K.M.）
+  docs_url: /interviews/2021-12-27-interview-gamefreak-crosstalk-scenario.html
+  site_url: https://docs.pokeamice.com/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-scenario/
+  original_url: https://www.gamefreak.co.jp/recruit/crosstalk-scenario/
+  publication_date: '2024-02-13'
+  event_date: '2021-12-27'
+  evidence_type: official_site_interview
+  translation_status: complete
+  verification_status: verified
+  relevant_section: GAME FREAK 官方对谈：世界概念团队的职能与“服务游戏体验”原则
+  verbatim_quote:
+    ja: 優先されるのは舞台設定ではなく、あくまでゲームとしての体験です。舞台設定やシナリオありきでゲームを作るのではなく、『ポケットモンスター』シリーズというゲームのルールをわかりやすく伝え、違和感なく楽しんでもらうために必要な設定を考えています。「自分の世界観を形にしたい」という人ではなく、『ポケモン』シリーズが好きで、「自分の想いを『ポケモン』シリーズのゲームに活かしたい」という人にぜひ来てほしいですね。
+    zh: 最优先考虑的永远不是孤立的舞台设定，而归根结底是身为一款游戏的实际体验。我们绝不是为了炫耀设定或写剧本而去生搬硬套做游戏，而是为了让玩家清晰易懂地理解《宝可梦》系列的游戏规则、毫无违和感地沉浸享受其中，才去精心设计必不可少的设定。我们热切期盼的，不是那种“一心只想将个人独创世界观强行塞给外界”的人，而是发自内心深爱《宝可梦》系列、渴望“将自己的赤诚与灵感全心奉献给《宝可梦》游戏本身”的志同道合者。
+  factual_summary: 2024年 GAME FREAK 世界概念团队对谈中，岩尾和昌与松岛贤二阐明团队的核心使命：并非为了炫耀设定而写剧本，而是以服务实际游戏体验为最高准则，构想世界观、地区风土与故事脉络，确认美术与机制（如极巨化、洛托姆手机自拍杆等）同宝可梦生态设定保持一致、监修跨媒体展开，并做到既真诚推敲创意又能在不适时果断舍弃。
+  limitation: 招聘特设官方对谈，侧重编剧方法论与团队工作哲学。
+  next_action: 保持已核验状态。
+cross_relations:
+- relation_id: REL-LORE-001
+  relation_type: A. 承接递进
+  shared_subject: 首藤刚志存在主义神学两部曲：从《超梦》的“自我存在拷问”到《洛奇亚》的“深层海流母性共存”
+  source_a:
+    id: PKMN-1342
+    title: 首藤刚志文集与《超梦的诞生》原始企划大纲：克隆少女爱衣、存在主义拷问与“否定宝可梦对战”的剧作哲学
+    docs_url: /interviews/1999-02-12-essay-shudo-takeshi-birth-of-mewtwo-original-plot-and-philosophy.html
+    evidence_section: 原始企划案与剧作存在主义篇
+  source_b:
+    id: PKMN-0532
+    title: '[访谈翻译] 首藤刚志动画创作手记 第186回：电影第二作的“深层海流”（从超梦的存在到自我共存、拒绝三大神鸟怪兽摔角与原创宝可梦“X爆诞”解禁）'
+    docs_url: /interviews/2009-05-27-interview-takeshi-shudo-pokemon-memoir-ch186.html
+    evidence_section: 洛奇亚爆诞与深层海流母题篇
+  evidence_a: 首藤在《超梦的诞生》中追问人造生命的悲剧与“人类驱使宝可梦对战的傲慢”，确立了反思自我存在的存在主义基调。
+  evidence_b: 首藤在第二部剧场版中拒绝怪兽摔跤，将三大神鸟设定为自然能量与男性争斗的失衡，洛奇亚作为平息争斗的母性海流象征，升华为“异质共存”。
+  relation_explanation: 展现了宝可梦世界观叙事史上最具文学深度的思想蜕变：从第一部的“自我否定与身份追问”，递进为第二部的“在大自然面前放下争端、实现万物共存”。
+  interpretation: 这证明宝可梦在走向全球顶峰时，其剧作灵魂被注入了严肃的文学母题，确立了神兽作为“超越人类利益的大自然神格”的庄严地位。
+  confidence: high
+  verification_status: verified
+  limitations: 两篇文献均为首藤刚志亲笔，展现了剧作家高度统一的作者性，但因其与游戏主线团队的张力需辩证看待。
+  reader_path: 建议先读 PKMN-1342 理解超梦的存在之痛，再读 PKMN-0532 体会洛奇亚的母性共存救赎。
+- relation_id: REL-LORE-002
+  relation_type: D. 时间上的后续说明
+  shared_subject: 神奥神学与理论物理的交融：从时空创世二元论到破损世界相对论与反物质
+  source_a:
+    id: PKMN-0125
+    title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神话世界观与Wi-Fi革命）
+    docs_url: /interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori.html
+    evidence_section: 神奥神话与宇宙创世篇
+  source_b:
+    id: PKMN-1138
+    title: G4tv.com 2009：增田顺一与河内丸武史谈《宝可梦 白金》
+    docs_url: /interviews/2009-05-17-interview-g4tv-masuda-kawachimaru-platinum-particle-physics.html
+    evidence_section: 反转世界与反物质物理学哲学篇
+  evidence_a: 增田顺一在珍钻中引入掌管时间（帝牙卢卡）与空间（帕路奇亚）的创世神祇，将宝可梦世界观推向宇宙神学高度。
+  evidence_b: 增田顺一在白金中进一步引入反转世界与骑拉帝纳，明确表示其灵感来自爱因斯坦相对论与粒子物理学中的反物质概念。
+  relation_explanation: 记录了宝可梦第四世代神话体系从“民间创世传说”向“现代科学哲学”的深度拓展与闭环完善。
+  interpretation: 这证明宝可梦的高阶神话并非无根之木，而是巧妙借用现代物理宇宙学模型（时间、空间、反物质），为游戏构建了宏大自洽的宇宙基石。
+  confidence: high
+  verification_status: verified
+  limitations: 两场访谈跨越了正作与资料片，主创针对白金的反转世界进行了物理学视角的重点升华。
+  reader_path: 建议先读 PKMN-0125 理解神奥时空创世原典，再读 PKMN-1138 深入反转世界的反物质物理学。
+- relation_id: REL-LORE-003
+  relation_type: A. 承接递进
+  shared_subject: 第五世代“真实／理想”双主题构想与《黑2·白2》N／魁奇思早期设定揭秘
+  source_a:
+    id: PKMN-0045
+    title: 1UP.com 2010：Game Freak谈《黑／白》主角设计
+    docs_url: /interviews/2011-03-05-interview-1up-black-white-how-pokemon-get-made.html
+    evidence_section: 1UP 转述《黑·白》主创谈：传奇龙的真实与理想对照
+  source_b:
+    id: PKMN-0086
+    title: '[访谈翻译] 周刊 Fami通 独家专访：增田顺一与海野隆雄《黑2·白2》发售纪念展会（N与盖奇斯的早期废案设定草图解密）'
+    docs_url: /interviews/2012-08-05-interview-famitsu-b2w2-fanmeeting-masuda-unno.html
+    evidence_section: 《黑2·白2》横滨粉丝见面会：N 与魁奇思早期设定
+  evidence_a: 据 1UP 转述《Fami通》访谈，设计师们指出莱希拉姆与捷克罗姆象征“真实（Truth）”与“理想（Ideals）”的双重命题，而 N 引导玩家思考自身与宝可梦的关系。
+  evidence_b: 在 2012 年粉丝见面会上，增田顺一与海野隆雄公布了 N（绿色长发与数学家原型）与魁奇思的早期草图，解答玩家对人物与设定的追问。
+  relation_explanation: 展现了合众地方神话哲学的两阶段演进：从初代的“二元对立辩证法”，深化到续作中“原初分裂之痛与填补内心空虚”的终极救赎。
+  interpretation: 第五世代主线借助“真实与理想”的价值对比与立体化的关键人物设计，拓展了宝可梦剧情的思想张力。
+  confidence: high
+  verification_status: verified
+  limitations: 访谈分别对应黑白与黑白2两个时期，增田在续作发售后才完全解禁酋雷姆的背景设定。
+  reader_path: 建议先读 PKMN-0045 了解黑白传奇宝可梦的“真实／理想”概念原点，再读 PKMN-0086 查看 N 与魁奇思早期设定及主创问答。
+- relation_id: REL-LORE-004
+  relation_type: D. 时间上的后续说明
+  shared_subject: 卡洛斯生死历史悲歌与阿罗拉异界维度冲击：终极兵器古代史到外来异兽生态入侵
+  source_a:
+    id: PKMN-0017
+    title: '[访谈翻译] Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生'
+    docs_url: /interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy.html
+    evidence_section: AZ与最终兵器生死轮回篇
+  source_b:
+    id: PKMN-0016
+    title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
+    docs_url: /interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director.html
+    evidence_section: 究极异兽与异界生态篇
+  evidence_a: 增田顺一探讨卡洛斯三千年前的古代悲剧：AZ因爱成狂制造吸收宝可梦生命的最终兵器，哲尔尼亚斯与伊裴尔塔尔构成生死轮回。
+  evidence_b: 大森滋与岩尾和昌在第七世代跳出传统历史叙事，引入“究极异兽”与异次元生态，展现未知维度对外来物种的生态冲击。
+  relation_explanation: 记录了宝可梦世界观从“古典神话古代史（神皇、战争、生死神器）”向“外宇宙异次元科幻（异兽、虫洞、平行空间）”的范式跨越。
+  interpretation: 这体现了宝可梦团队在扩展世界观边界上的持续野心：既有深沉厚重的人类古代文明创伤，又有突破想象的多元宇宙科幻冲击。
+  confidence: high
+  verification_status: verified
+  limitations: 跨越 3DS 两个代表世代，世界观主导从增田顺一逐步交接至大森滋与岩尾和昌等新生代总监。
+  reader_path: 建议先读 PKMN-0017 体会卡洛斯古代生死篇章，再读 PKMN-0016 见证阿罗拉异界维度的诞生。
+- relation_id: REL-LORE-005
+  relation_type: C. 补充视角
+  shared_subject: “另一个可能性的世界”平行分支与世界概念团队方法论的呼应
+  source_a:
+    id: PKMN-0015
+    title: Fami通《宝可梦 究极之日·究极之月》主创剧透解密：总监岩尾和昌与主编剧杉中克考详谈阿罗拉“核心”剧情与平行世界可能性
+    docs_url: /interviews/2018-01-02-interview-famitsu-usum-iwao-suginaka-story-secrets.html
+    evidence_section: 《究极之日·究极之月》“另一个可能性的世界”展开
+  source_b:
+    id: PKMN-1007
+    title: GAME FREAK 官方对谈 编剧与世界观设定篇：真诚推敲创意的执着，与随时能够舍弃的轻盈（K.I. × K.M.）
+    docs_url: /interviews/2021-12-27-interview-gamefreak-crosstalk-scenario.html
+    evidence_section: GAME FREAK 官方对谈：世界概念团队职能与“服务游戏体验”原则
+  evidence_a: 岩尾和昌在《究极之日·究极之月》中通过究极调查队介入与结局分歧，实装了同一舞台下走向不同的“另一个可能性的世界”。
+  evidence_b: 岩尾和昌与松岛贤二在对谈中强调：世界概念团队永远把玩家的游戏实际体验放在首位，为极巨化、洛托姆手机自拍杆等新玩法补全生态自洽性并敢于舍弃多余点子。
+  relation_explanation: 同一位核心主创的前后呼应：岩尾和昌既在 USUM 中推进了平行世界分歧与究极异兽等宏大设定，又在世界概念团队对谈中厘清了所有设定都必须为直观好玩的游戏体验服务的准则。
+  interpretation: 这解释了为何宝可梦能够跨越多个世代容纳截然不同的宏大企划：团队既有大胆推进异界与平行分歧的想象力，又能以严格的一致性校对与“舍弃多余设定”维持系列整体的自洽感。
+  confidence: high
+  verification_status: verified
+  limitations: 一篇为游戏剧情解密访谈，另一篇为公司内部编剧哲学探讨，两相对照极为互补。
+  reader_path: 建议先读 PKMN-0015 了解 USUM “另一个可能性的世界”设定，再读 PKMN-1007 理解 GAME FREAK 世界概念团队的日常运作准则。
+reader_path:
+- step: 1
+  title: 存在主义拷问与母性神兽奠基（1999 / 首藤刚志哲学原点）
+  articles:
+  - PKMN-1342
+  - PKMN-0532
+  transition_logic: 从首藤刚志《超梦的诞生》对生命存在意义与对战伦理的冷峻质问出发，再读《洛奇亚爆诞》如何以母性深层海流化解三神鸟争斗，确立神兽作为生态平衡神格的崇高定位。
+- step: 2
+  title: 神奥创世神学与反物质破损世界（2006~2009 / NDS神奥时期）
+  articles:
+  - PKMN-0125
+  - PKMN-1138
+  transition_logic: 见证第四世代《钻石·珍珠》将世界观扩张至掌管时间、空间的宇宙创世原典，跟随 G4TV 专访深入《白金》破损世界对爱因斯坦相对论与反物质物理学的神话映射。
+- step: 3
+  title: 真实与理想二元对比与人物设定深化（2010~2012 / NDS合众时期）
+  articles:
+  - PKMN-0045
+  - PKMN-0086
+  transition_logic: 了解第五世代如何用莱希拉姆与捷克罗姆象征“真实”与“理想”的双重主题，并在《黑2·白2》粉丝见面会中窥见 N 与魁奇思的早期设定草图及问答。
+- step: 4
+  title: 生死悲歌与卡洛斯三千年古代史（2014 / 3DS卡洛斯时期）
+  articles:
+  - PKMN-0017
+  transition_logic: 在《X·Y》开发秘话中审视古王 AZ 与花叶蒂三千年的爱与救赎，揭开吸食无数宝可梦生灵发射的“最终兵器”历史创伤，以及哲尔尼亚斯与伊裴尔塔尔的生死轮回。
+- step: 5
+  title: 异界维度冲击、平行分支与世界概念团队方法论（2017~2024 / 现代世界观架构）
+  articles:
+  - PKMN-0016
+  - PKMN-0015
+  - PKMN-1007
+  transition_logic: 观察阿罗拉舞台中究极异兽与“另一个可能性的世界”平行分支带来的世界观拓展，最后通过 GAME FREAK 世界概念团队官方对谈理解一切设定服务游戏体验的核心法则。
+anomalies_and_notes:
+- category: shudo_canon_status
+  issue: 首藤刚志动画剧作与游戏主系列正史设定的张力与互哺考据
+  detail: 首藤刚志创作的洛奇亚最初完全是剧场版原创宝可梦（代号“爆诞X”），后因其巨大成功反哺游戏正作成为《金·银》封面神兽；首藤在小说与手记中提及的“现实动物灭绝论”与“宝可梦反抗人类起义原案”由于过于尖锐沉重，未被 GAME FREAK 主系列完全采纳，但其“神兽作为大自然平衡化身”与“人宠伦理反思”深刻塑造了后续历代主系列神话的构筑哲学。
+- category: multiverse_canon_confirmation
+  issue: 宝可梦官方多元宇宙（Multiverse）概念的确立节点考证
+  detail: 宝可梦官方平行世界体系并非粉丝同人脑补，而是在第六世代《欧米伽红宝石·阿尔法蓝宝石》（2014）中由流星之民希嘉娜首次明确提出“存在一个未曾经历 Mega 进化的另一个芳缘地方”；随后在第七世代《太阳·月亮》《究极之日·究极之月》（2016~2017）中通过究极之洞、究极调查队等设定在游戏内得到深入展开（注：已收录文本 PKMN-0015 中重点阐述的是《究极之日·究极之月》“另一个可能性的世界”分歧展开）。
+unresolved_questions: []

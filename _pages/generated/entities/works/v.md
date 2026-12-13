@@ -1,32 +1,15 @@
 ---
-title: "勇者斗恶龙V 天空的新娘 - 作品"
+layout: null
 permalink: "/entities/works/v/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>作品</p>
-    <h2>勇者斗恶龙V 天空的新娘</h2>
-    <span>1 篇文章 · 0 条评注 · 2012</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/works/">返回作品索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2012 · interview_translation · 社長が訊く『ポケモン不思議のダンジョン ～マグナゲートと∞迷宮～』 3. “決定版”</p>
-  <h3><a href="/访谈翻译/翻译/访谈整理/interview-iwata-asks-gates-to-infinity-chapter-3-definitive-edition/">[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第3章：“决定版”（单一包装的魄力、Chunsoft自DQ时代传承的亲切感与难度哲学）</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：勇者斗恶龙V 天空的新娘</title>
+<link rel="canonical" href="{{ '/entities/works/勇者斗恶龙v-天空的新娘/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/works/勇者斗恶龙v-天空的新娘/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/works/勇者斗恶龙v-天空的新娘/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/works/勇者斗恶龙v-天空的新娘/' | relative_url }}">勇者斗恶龙V 天空的新娘</a>。</p></body></html>

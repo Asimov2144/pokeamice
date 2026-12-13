@@ -12,14 +12,26 @@
 {%- endcomment -%}
 {%- assign lore_stem = page.path | split: "/" | last | split: "." | first -%}
 {%- assign lore = site.data.post_lore[lore_stem] -%}
+{%- assign tback = site.data.topic_backlinks[lore_stem] -%}
+{%- assign has_lore_core = false -%}
 {%- if lore -%}
-{%- assign lf = lore.facets -%}
-{%- assign lore_people = lf.people | where_exp: "p", "p.role == 'mentioned'" -%}
-{%- if lf.pokemon.size > 0 or lf.places.size > 0 or lf.works.size > 0 or lore_people.size > 0 or lore.observations.size > 0 or lore.relations.size > 0 -%}
-<section class="lore" aria-label="本篇提到">
+  {%- assign lf = lore.facets -%}
+  {%- assign lore_people = lf.people | where_exp: "p", "p.role == 'mentioned'" -%}
+  {%- if lf.pokemon.size > 0 or lf.places.size > 0 or lf.works.size > 0 or lore_people.size > 0 or lore.observations.size > 0 or lore.relations.size > 0 -%}
+    {%- assign has_lore_core = true -%}
+  {%- endif -%}
+{%- endif -%}
+{%- assign has_tback = false -%}
+{%- if tback -%}
+  {%- if tback.topics.size > 0 or tback.eras.size > 0 or tback.concepts.size > 0 -%}
+    {%- assign has_tback = true -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if has_lore_core or has_tback -%}
+<section class="lore" aria-label="本篇提到" data-pagefind-ignore>
   <h2 class="lore__title"><span class="lore__eyebrow">Index</span> 本篇提到</h2>
 
-  {%- if lore.observations.size > 0 -%}
+  {%- if lore and lore.observations.size > 0 -%}
   <ul class="lore__obs">
     {%- for o in lore.observations -%}
       <li class="lore__ob">
@@ -31,7 +43,30 @@
   {%- endif -%}
 
   <dl class="lore__facets">
-    {%- if lore_people.size > 0 -%}
+    {%- if tback and (tback.topics.size > 0 or tback.eras.size > 0) -%}
+    <div class="lore__row lore__row--topics">
+      <dt>专题考证</dt>
+      <dd>
+        {%- for bt in tback.topics -%}
+          <a class="lore__topic-pill" href="{{ bt.url | relative_url }}" data-tip="本文作为一手实证文献收录于「{{ bt.title | escape }}」专题{% if bt.segment %}（引证 §{{ bt.segment }}）{% endif %}">{{ bt.title }}{% if bt.segment %} <small>§{{ bt.segment }}</small>{% endif %}</a>
+        {%- endfor -%}
+        {%- for be in tback.eras -%}
+          <a class="lore__topic-pill lore__topic-pill--era" href="{{ be.url | relative_url }}" data-tip="本文收录于 30 年开发思想编年史 {{ be.era_id }}（{{ be.timeframe }}）">{{ be.era_id }} · {{ be.title }}</a>
+        {%- endfor -%}
+      </dd>
+    </div>
+    {%- endif -%}
+    {%- if tback and tback.concepts.size > 0 -%}
+    <div class="lore__row">
+      <dt>概念线索</dt>
+      <dd>
+        {%- for bc in tback.concepts -%}
+          <a href="{{ bc.url | relative_url }}"{% if bc.is_topic %} class="lore__concept-curated" data-tip="已建有深度专题考证"{% else %} data-tip="查看概念说明与同主题文献"{% endif %}>{{ bc.name }}</a>
+        {%- endfor -%}
+      </dd>
+    </div>
+    {%- endif -%}
+    {%- if lore and lore_people.size > 0 -%}
     <div class="lore__row">
       <dt>人</dt>
       {%- comment -%} 动画角色与只被引述的人物（kind: character / figure）在人物库里有 slug 却没有页，不做成链接 {%- endcomment -%}
@@ -42,7 +77,7 @@
       {%- endfor -%}</dd>
     </div>
     {%- endif -%}
-    {%- if lf.works.size > 0 -%}
+    {%- if lore and lf.works.size > 0 -%}
     <div class="lore__row">
       <dt>作品</dt>
       <dd>{%- for w in lf.works limit: 12 -%}
@@ -51,7 +86,7 @@
       {%- endfor -%}</dd>
     </div>
     {%- endif -%}
-    {%- if lf.pokemon.size > 0 -%}
+    {%- if lore and lf.pokemon.size > 0 -%}
     <div class="lore__row">
       <dt>宝可梦 <b>{{ lf.pokemon.size }}</b></dt>
       <dd>{%- for k in lf.pokemon limit: 18 -%}
@@ -59,7 +94,7 @@
       {%- endfor -%}{%- if lf.pokemon.size > 18 -%}<span class="lore__more">另 {{ lf.pokemon.size | minus: 18 }} 只</span>{%- endif -%}</dd>
     </div>
     {%- endif -%}
-    {%- if lf.places.size > 0 -%}
+    {%- if lore and lf.places.size > 0 -%}
     <div class="lore__row">
       <dt>地点</dt>
       <dd>{%- for s in lf.places limit: 10 -%}
@@ -69,7 +104,7 @@
     {%- endif -%}
   </dl>
 
-  {%- if lore.relations.size > 0 -%}
+  {%- if lore and lore.relations.size > 0 -%}
   <ul class="lore__rel">
     {%- for r in lore.relations -%}
       {%- comment -%}
@@ -94,5 +129,4 @@
   </ul>
   {%- endif -%}
 </section>
-{%- endif -%}
 {%- endif -%}

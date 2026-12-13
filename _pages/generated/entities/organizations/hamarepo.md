@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>Hamarepo</h2>
-    <span>1 篇文章 · 0 条评注 · 2017</span>
+    <span>1 篇文章 · 2017</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2017 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ピカチュウって・・・</p>
   <h3><a href="/gamefreak-director/lineblog-9293902/">【活动】2017横滨皮卡丘大量发生中</a></h3>
-  <span>&lt;div class=&quot;gf-lineblog-line gf-lineblog-line--center&quot;&lt;figure class=&quot;gf-lineblog-image&quot;&lt;a href=&quot;/assets/images/gamefreak-lineblog/9293902/001-69570bbedc.webp&quot; target=&quot;blank&quot; rel=&quot;n</span>
+  <span>增田顺一于8月9日与14日造访横滨港未来“皮卡丘大量发生中”活动，记录炎热晴天下的泼水秀、Pokémon GO Park捕捉魔墙人偶与未知图腾的盛况、雨后登场的皮卡丘狂欢游行，并分享Hamarepo同行报道，感叹皮卡丘深受众人喜爱的魅力。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

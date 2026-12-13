@@ -1,44 +1,15 @@
 ---
-title: "Gear Project（齿轮企划） - 作品"
+layout: null
 permalink: "/entities/works/gear-project/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>作品</p>
-    <h2>Gear Project（齿轮企划）</h2>
-    <span>3 篇文章 · 0 条评注 · 2017 / 2015 / 2013</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/works/">返回作品索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2017 · interview_translation · ギアプロジェクト『GIGA WRECKER』開発秘話</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-gear-gigawrecker/">GAME FREAK 官方访谈 齿轮企划第2弹：Steam 物理破坏动作神作『GIGA WRECKER』开发秘话（M.O. × H.I.）</a></h3>
-  <span></span>
-</article>
-
-<article class="resource-network-card">
-  <p>2015 · interview_translation · ギアプロジェクト『TEMBO THE BADASS ELEPHANT』開発秘話</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-gear-tembo-turner/">GAME FREAK 官方访谈 齿轮企划特别篇：『TEMBO THE BADASS ELEPHANT』横版动作爆破开发秘话（James Turner × T.M.）</a></h3>
-  <span></span>
-</article>
-
-<article class="resource-network-card">
-  <p>2013 · interview_translation · 社員インタビュー 「最近、どう？」 vol.1 3Dグラフィック デザイナー篇 「ポケットモンスター」初のフル３Ｄ</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-3d-graphics-to-fk/">GAME FREAK 官方访谈 3D图形设计师篇：『宝可梦』系列首度全面3D化的巨大变革（T.O. × F.K.）</a></h3>
-  <span>&lt;!-- 底部人物背景说明 -- &lt;div class=&quot;interview-profile-card mt-4 p-4 rounded bg-light border&quot; &lt;div class=&quot;row align-items-center&quot; &lt;div class=&quot;col-md-6 border-end&quot; &lt;h4 class=&quot;fw-bold mb-1&quot;T</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：Gear Project（齿轮企划）</title>
+<link rel="canonical" href="{{ '/entities/works/gear-project-齿轮企划/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/works/gear-project-齿轮企划/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/works/gear-project-齿轮企划/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/works/gear-project-齿轮企划/' | relative_url }}">Gear Project（齿轮企划）</a>。</p></body></html>

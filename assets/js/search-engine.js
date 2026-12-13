@@ -597,6 +597,21 @@
       }
     });
 
+    (entities.topics || []).forEach(function (tp) {
+      var sc = scoreName(tp.label, tp.aliases || []);
+      if (sc > 0 && tp.url) {
+        hits.push({
+          kind: "topic",
+          label: tp.label,
+          sub: tp.sub || "开发史专题考证",
+          url: tp.url,
+          filterParam: {},
+          count: tp.count || 0,
+          score: sc + 22
+        });
+      }
+    });
+
     hits.sort(function (a, b) { return b.score - a.score || b.count - a.count; });
     return hits.slice(0, 6);
   }
@@ -779,6 +794,22 @@
     });
   }
 
+  function proofBucket(raw) {
+    var v = String(raw || "");
+    if (/master|professional|manual|verified|done|source-checked|human-checked/.test(v)) return "已校对";
+    if (/pending|machine|deepseek|draft/.test(v)) return "初译待校";
+    return "";
+  }
+
+  function langBucket(raw) {
+    var v = String(raw || "").toLowerCase().trim();
+    if (!v || v === "unknown") return "";
+    if (v === "ja" || v.indexOf("ja-") === 0 || v === "japanese" || v === "日语") return "ja";
+    if (v === "en" || v.indexOf("en-") === 0 || v === "english" || v === "英语") return "en";
+    if (v === "zh" || v.indexOf("zh-") === 0 || v === "chinese" || v === "中文") return "zh";
+    return "other";
+  }
+
   function applyFacetFilters(item, filters) {
     if (!filters) return true;
     if (filters.person && !(item.people || []).includes(filters.person)) return false;
@@ -797,6 +828,8 @@
       }
     }
     if (filters.collection && !(item.col || []).includes(filters.collection)) return false;
+    if (filters.proof && proofBucket(item.proof) !== filters.proof) return false;
+    if (filters.lang && langBucket(item.lang) !== filters.lang) return false;
     return true;
   }
 

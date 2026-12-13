@@ -1,0 +1,329 @@
+/* ==========================================================================
+   Citation Copy Panel, GitHub Errata Action & §N Paragraph Permalink Buttons
+   ========================================================================== */
+
+.cf-header-bar {
+  margin: 0.45rem 0 0.65rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.cf-inline-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+button.cf-inline-btn,
+a.cf-inline-btn {
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px dotted currentColor;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.94em;
+  font-weight: 600;
+  line-height: inherit;
+  text-decoration: none;
+  opacity: 0.82;
+  cursor: pointer;
+  transition: opacity 0.14s ease;
+}
+
+button.cf-inline-btn.cf-inline-btn--sub,
+a.cf-inline-btn.cf-inline-btn--sub {
+  font-weight: 400;
+  opacity: 0.68;
+}
+
+button.cf-inline-btn:hover,
+button.cf-inline-btn:focus-visible,
+a.cf-inline-btn:hover,
+a.cf-inline-btn:focus-visible,
+button.cf-inline-btn.is-copied {
+  opacity: 1;
+  text-decoration: none;
+}
+
+.cf-panel {
+  max-width: 42rem;
+  margin: 1.5rem auto 1.1rem;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.parallel-translation .cf-panel,
+.page__content-body .cf-panel,
+.gf-director-post .cf-panel,
+.gf-legacy-post__main .cf-panel {
+  max-width: none;
+}
+
+.cf-panel__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.cf-cite-details {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.cf-cite-details[open] {
+  flex: 1 1 100%;
+  order: 4;
+}
+
+.cf-cite-details > summary {
+  list-style: none;
+}
+
+.cf-cite-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.cf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.38rem 0.8rem;
+  border-radius: 7px;
+  border: 1px solid rgba(120, 130, 145, 0.34);
+  background: rgba(120, 130, 145, 0.06);
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.81rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.cf-btn--primary {
+  border-color: rgba(30, 78, 140, 0.48);
+  background: rgba(30, 78, 140, 0.09);
+}
+
+body.theme-bg-black .cf-btn--primary,
+.ed[data-reading-theme="dark"] .cf-btn--primary {
+  border-color: rgba(124, 179, 255, 0.45);
+  background: rgba(124, 179, 255, 0.12);
+}
+
+.cf-btn:hover,
+.cf-btn:focus-visible,
+.cf-btn.is-copied {
+  border-color: currentColor;
+  background: rgba(120, 130, 145, 0.15);
+  text-decoration: none;
+}
+
+.cf-cite-details[open] > .cf-btn {
+  border-color: currentColor;
+  background: rgba(120, 130, 145, 0.15);
+}
+
+.cf-live-toast {
+  align-self: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.cf-cite-card {
+  margin-top: 0.55rem;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(120, 130, 145, 0.28);
+  background: rgba(120, 130, 145, 0.05);
+}
+
+.cf-cite-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.77rem;
+  opacity: 0.88;
+}
+
+.cf-cite-card__ctx-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.cf-cite-card__ctx {
+  padding: 0.08rem 0.48rem;
+  border-radius: 999px;
+  border: 1px solid rgba(120, 130, 145, 0.35);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.74rem;
+}
+
+.cf-cite-card__reset {
+  padding: 0.08rem 0.42rem;
+  border-radius: 5px;
+  border: 1px solid rgba(120, 130, 145, 0.32);
+  background: transparent;
+  color: inherit;
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.cf-cite-card__reset:hover {
+  border-color: currentColor;
+}
+
+.cf-cite-card__preview {
+  margin: 0 0 0.65rem;
+  padding: 0.55rem 0.72rem;
+  border-radius: 7px;
+  border: 1px dashed rgba(120, 130, 145, 0.28);
+  background: rgba(127, 135, 148, 0.04);
+  font-size: 0.81rem;
+  line-height: 1.62;
+  word-break: break-all;
+}
+
+.cf-cite-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.cf-copy-btn {
+  padding: 0.3rem 0.68rem;
+  border-radius: 6px;
+  border: 1px solid rgba(120, 130, 145, 0.35);
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cf-copy-btn:hover,
+.cf-copy-btn:focus-visible {
+  border-color: currentColor;
+  background: rgba(120, 130, 145, 0.12);
+}
+
+.cf-copy-btn.is-primary {
+  border-color: rgba(30, 78, 140, 0.55);
+  background: rgba(30, 78, 140, 0.1);
+}
+
+.cf-copy-btn--muted {
+  font-weight: 500;
+  opacity: 0.82;
+}
+
+.cf-status {
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.92;
+}
+
+/* ==========================================================================
+   Universal §N Paragraph Permalink Copy & Target Highlight
+   ========================================================================== */
+
+[id^="segment-"] {
+  scroll-margin-top: 5.5rem;
+}
+
+[id^="segment-"]:target,
+[id^="segment-"].is-seg-pinned {
+  outline: 2px solid rgba(212, 142, 28, 0.68);
+  outline-offset: 6px;
+  border-radius: 4px;
+}
+
+.prose-segment-block,
+.has-corner-seg-copy {
+  position: relative;
+}
+
+.ed-seg-copy {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.48rem;
+  padding: 0.08rem 0.4rem;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  opacity: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  cursor: pointer;
+  vertical-align: middle;
+  white-space: nowrap;
+  transition: opacity 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+
+/* Right-margin placement when a turn has no visible speaker header (e.g. continuation turns,
+   parallel-translation turns, scan prose, or blog/article paragraphs) — sits opposite the left JA/EN toggle */
+.ed-seg-copy--corner {
+  position: absolute;
+  top: 0.12rem;
+  right: -3.2rem;
+  margin-left: 0;
+  z-index: 2;
+}
+
+@media (max-width: 960px) {
+  .ed-seg-copy--corner {
+    position: static;
+    float: right;
+    margin: 0.08rem 0 0.15rem 0.45rem;
+  }
+}
+
+[id^="segment-"]:hover > .ed-seg-copy,
+[id^="segment-"]:hover .ed-turn__who > .ed-seg-copy,
+[id^="segment-"]:hover .tf-para__who > .ed-seg-copy,
+[id^="segment-"]:hover .parallel-speaker__badge > .ed-seg-copy,
+[id^="segment-"]:hover .sc-turn__who > .ed-seg-copy,
+[id^="segment-"]:hover .sc-text__label > .ed-seg-copy,
+[id^="segment-"]:focus-within .ed-seg-copy,
+.ed-seg-copy:focus-visible,
+.ed-seg-copy.is-copied {
+  opacity: 0.74;
+}
+
+.ed-seg-copy:hover,
+.ed-seg-copy:focus-visible,
+.ed-seg-copy.is-copied {
+  opacity: 1 !important;
+  border-color: rgba(120, 130, 145, 0.42);
+  background: rgba(120, 130, 145, 0.12);
+}
+
+@media (hover: none) {
+  .ed-seg-copy {
+    opacity: 0.46;
+  }
+}
+
+.sc-stage__copy {
+  font-size: 0.74rem;
+  padding: 0.18rem 0.48rem;
+}

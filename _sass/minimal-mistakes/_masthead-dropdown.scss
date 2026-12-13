@@ -1,0 +1,250 @@
+/* ==========================================================================
+   Masthead Dropdown Submenus (POsts · KEy docs · MOre at)
+   Imported at the end of main.scss so submenu panels stay crisp and legible
+   across light mode, night mode (theme-bg-black), and all 7 Era Skins.
+   ========================================================================== */
+
+.greedy-nav {
+  .visible-links {
+    overflow: visible;
+  }
+
+  .masthead__menu-item--has-sub {
+    position: relative;
+  }
+
+  .masthead__item-row {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .visible-links > .masthead__menu-item--has-sub > .masthead__item-row > a {
+    margin-right: 0.1rem;
+  }
+
+  .masthead__sub-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 26px;
+    min-height: 28px;
+    padding: 0 0.35rem;
+    margin-right: 0.55rem;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    opacity: 0.78;
+    cursor: pointer;
+    transition: opacity 0.15s ease, background-color 0.15s ease;
+
+    &:hover,
+    &:focus-visible {
+      opacity: 1;
+      background-color: rgba(0, 0, 0, 0.06);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $primary-color;
+      outline-offset: 2px;
+    }
+  }
+
+  .masthead__chevron {
+    transition: transform 0.18s ease;
+  }
+
+  .masthead__menu-item--has-sub.is-open > .masthead__item-row > .masthead__sub-toggle .masthead__chevron {
+    transform: rotate(180deg);
+  }
+
+  .masthead__submenu {
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0.45rem;
+    z-index: 120;
+  }
+
+  /* ---- Wide inline bar: floating dropdown panel ---- */
+  .visible-links > .masthead__menu-item--has-sub {
+    > .masthead__submenu {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      min-width: 12.5rem;
+      width: max-content;
+      max-width: min(30rem, calc(100vw - 1.5rem));
+      max-height: calc(100dvh - 5rem);
+      overflow-y: auto;
+      background: #ffffff;
+      border: 1px solid rgba(20, 23, 28, 0.14);
+      border-radius: 8px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.08);
+
+      /* Invisible hover bridge across the 6px gap so moving pointer down never drops hover */
+      &::before {
+        content: "";
+        position: absolute;
+        top: -8px;
+        left: 0;
+        right: 0;
+        height: 8px;
+      }
+
+      li {
+        display: block;
+        border: 0;
+        margin: 0;
+      }
+
+      a {
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        margin: 0 !important;
+        padding: 0.46rem 0.72rem !important;
+        border: 0 !important;
+        border-radius: 5px !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        color: #1e242c !important;
+        font-size: 0.84rem !important;
+        font-weight: 500 !important;
+        line-height: 1.38 !important;
+        text-shadow: none !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+        white-space: nowrap;
+
+        &::before {
+          display: none !important;
+        }
+
+        &:hover,
+        &:focus-visible {
+          background: #f1f5f9 !important;
+          color: #0f4c81 !important;
+        }
+
+        &[aria-current="page"] {
+          background: rgba(15, 76, 129, 0.09) !important;
+          color: #0f4c81 !important;
+          font-weight: 700 !important;
+        }
+      }
+    }
+
+    &.is-flip-right > .masthead__submenu {
+      left: auto;
+      right: 0;
+    }
+
+    &.is-open > .masthead__submenu {
+      display: block;
+    }
+
+    &.is-open > .masthead__submenu.masthead__submenu--grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(9.5rem, 1fr));
+      gap: 2px 6px;
+    }
+  }
+
+  /* Progressive no-JS keyboard/hover fallback when JS has not initialized */
+  .no-js & .visible-links > .masthead__menu-item--has-sub:hover > .masthead__submenu,
+  .no-js & .visible-links > .masthead__menu-item--has-sub:focus-within > .masthead__submenu {
+    display: block;
+  }
+
+  /* ---- Collapsed mobile drawer (.hidden-links): inline disclosure ---- */
+  .hidden-links {
+    max-height: calc(100dvh - 4.75rem);
+    overflow-y: auto;
+    min-width: 14.5rem;
+    z-index: 120;
+
+    .masthead__item-row {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      width: 100%;
+
+      > a {
+        flex: 1;
+      }
+
+      > .masthead__sub-toggle {
+        min-width: 40px;
+        min-height: 40px;
+        margin: 0;
+        padding: 0 0.75rem;
+        border-left: 1px solid rgba(128, 128, 128, 0.18);
+        border-radius: 0;
+      }
+    }
+
+    .masthead__menu-item--has-sub.is-open > .masthead__submenu {
+      display: block;
+      padding: 0.25rem 0 0.45rem 0.75rem;
+      border-top: 1px dashed rgba(128, 128, 128, 0.24);
+      background: rgba(0, 0, 0, 0.025);
+
+      li {
+        border-bottom: 0;
+      }
+
+      a {
+        padding: 0.42rem 0.85rem !important;
+        font-size: 0.84rem !important;
+      }
+    }
+  }
+}
+
+/* Night theme adaptation for floating dropdown & mobile drawer */
+body.theme-bg-black:not(.archive-reproduction-theme):not([data-era]) {
+  .greedy-nav {
+    .masthead__sub-toggle {
+      color: #eef3f7;
+
+      &:hover,
+      &:focus-visible {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    .visible-links > .masthead__menu-item--has-sub > .masthead__submenu {
+      background: #242930;
+      border-color: #454f5b;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48);
+
+      a {
+        color: #e6edf3 !important;
+
+        &:hover,
+        &:focus-visible {
+          background: #323942 !important;
+          color: #9fd7ff !important;
+        }
+
+        &[aria-current="page"] {
+          background: rgba(159, 215, 255, 0.14) !important;
+          color: #9fd7ff !important;
+        }
+      }
+    }
+
+    .hidden-links .masthead__menu-item--has-sub.is-open > .masthead__submenu {
+      background: rgba(0, 0, 0, 0.22);
+      border-top-color: #3f4852;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .greedy-nav .masthead__chevron,
+  .greedy-nav .masthead__sub-toggle {
+    transition: none;
+  }
+}

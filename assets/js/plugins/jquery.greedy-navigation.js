@@ -2,6 +2,7 @@
 GreedyNav.js - https://github.com/lukejacksonn/GreedyNav
 Licensed under the MIT license - http://opensource.org/licenses/MIT
 Copyright (c) 2015 Luke Jackson http://lukejacksonn.com
+Extended with accessible nested dropdowns (desktop hover/click + narrow disclosure).
 */
 
 $(function() {
@@ -10,137 +11,245 @@ $(function() {
   var $vlinks = $("nav.greedy-nav .visible-links");
   var $hlinks = $("nav.greedy-nav .hidden-links");
   var $nav = $("nav.greedy-nav");
-  var $logo = $('nav.greedy-nav .site-logo');
-  var $logoImg = $('nav.greedy-nav .site-logo img');
+  var $logo = $("nav.greedy-nav .site-logo");
+  var $logoImg = $("nav.greedy-nav .site-logo img");
   var $title = $("nav.greedy-nav .site-title");
-  var $search = $('nav.greedy-nav button.search__toggle');
+  var $search = $("nav.greedy-nav button.search__toggle");
+
+  if (!$nav.length) return;
 
   var numOfItems, totalSpace, closingTime, breakWidths;
 
-  // This function measures both hidden and visible links and sets the navbar breakpoints
-  // This is called the first time the script runs and everytime the "check()" function detects a change of window width that reached a different CSS width breakpoint, which affects the size of navbar Items
-  // Please note that "CSS width breakpoints" (which are only 4) !== "navbar breakpoints" (which are as many as the number of items on the navbar)
-  function measureLinks(){
+  function closeDropdown(li) {
+    if (!li) return;
+    li.classList.remove("is-open", "is-flip-right");
+    delete li.dataset.hoverPreview;
+    var toggle = li.querySelector(".masthead__sub-toggle");
+    if (toggle) toggle.setAttribute("aria-expanded", "false");
+  }
+
+  function closeAllDropdowns(exceptLi) {
+    var items = $nav[0].querySelectorAll("[data-nav-dropdown].is-open");
+    for (var i = 0; i < items.length; i++) {
+      if (items[i] !== exceptLi) closeDropdown(items[i]);
+    }
+  }
+
+  function positionWideSubmenu(li) {
+    if (!li || !li.parentElement || !li.parentElement.classList.contains("visible-links")) return;
+    var sub = li.querySelector(".masthead__submenu");
+    if (!sub) return;
+    li.classList.remove("is-flip-right");
+    var rect = sub.getBoundingClientRect();
+    if (rect.right > window.innerWidth - 12) {
+      li.classList.add("is-flip-right");
+    }
+  }
+
+  function openDropdown(li, isPreview) {
+    if (!li) return;
+    var inVisible = li.parentElement && li.parentElement.classList.contains("visible-links");
+    if (inVisible) closeAllDropdowns(li);
+    li.classList.add("is-open");
+    if (isPreview) li.dataset.hoverPreview = "true";
+    else delete li.dataset.hoverPreview;
+    var toggle = li.querySelector(".masthead__sub-toggle");
+    if (toggle) toggle.setAttribute("aria-expanded", "true");
+    if (inVisible) positionWideSubmenu(li);
+  }
+
+  function measureLinks() {
     numOfItems = 0;
     totalSpace = 0;
     closingTime = 1000;
     breakWidths = [];
 
-    // Adds the width of a navItem in order to create breakpoints for the navbar
     function addWidth(i, w) {
       totalSpace += w;
       numOfItems += 1;
       breakWidths.push(totalSpace);
     }
 
-    // Measures the width of hidden links by making a temporary clone of them and positioning under visible links
-    function hiddenWidth(obj){
+    function hiddenWidth(obj) {
       var clone = obj.clone();
-      clone.css("visibility","hidden");
+      clone.removeClass("is-open");
+      clone.css("visibility", "hidden");
       $vlinks.append(clone);
       addWidth(0, clone.outerWidth());
       clone.remove();
     }
-    // Measure both visible and hidden links widths
+
     $vlinks.children().outerWidth(addWidth);
-    $hlinks.children().each(function(){hiddenWidth($(this))});
+    $hlinks.children().each(function() { hiddenWidth($(this)); });
   }
-  // Get initial state
+
   measureLinks();
 
-  var winWidth = $( window ).width();
-  // Set the last measured CSS width breakpoint: 0: <768px, 1: <1024px, 2: < 1280px, 3: >= 1280px.
+  var winWidth = $(window).width();
   var lastBreakpoint = winWidth < 768 ? 0 : winWidth < 1024 ? 1 : winWidth < 1280 ? 2 : 3;
-
   var availableSpace, numOfVisibleItems, requiredSpace, timer;
 
   function check() {
-
-    winWidth = $( window ).width();
-    // Set the current CSS width breakpoint: 0: <768px, 1: <1024px, 2: < 1280px, 3: >= 1280px.
+    winWidth = $(window).width();
     var curBreakpoint = winWidth < 768 ? 0 : winWidth < 1024 ? 1 : winWidth < 1280 ? 2 : 3;
-    // If current breakpoint is different from last measured breakpoint, measureLinks again
-    if(curBreakpoint !== lastBreakpoint) measureLinks();
-    // Set the last measured CSS width breakpoint with the current breakpoint
+    if (curBreakpoint !== lastBreakpoint) measureLinks();
     lastBreakpoint = curBreakpoint;
 
-    // Get instant state
     numOfVisibleItems = $vlinks.children().length;
-    // When era skins place .visible-links on its own full-width row (flex-basis: 100%),
-    // do not subtract the first row's logo, title, and search widths from its capacity.
-    var isWrappedRow = $vlinks.length !== 0 && (
-      $vlinks.css('flex-basis') === '100%' ||
-      ($title.length !== 0 && Math.round($vlinks.position().top) >= Math.round($title.position().top) + Math.max(12, $title.outerHeight() * 0.5))
-    );
-    // Decrease the width of visible elements from the nav innerWidth to find out the available space for navItems
-    availableSpace = /* nav */ $nav.innerWidth()
-                   - (isWrappedRow ? 0 : /* logo */ ($logo.length !== 0 ? $logo.outerWidth(true) : 0))
-                   - (isWrappedRow ? 0 : /* title */ $title.outerWidth(true))
-                   - (isWrappedRow ? 0 : /* search */ ($search.length !== 0 ? $search.outerWidth(true) : 0))
-                   - /* toggle */ (numOfVisibleItems !== breakWidths.length ? $btn.outerWidth(true) : 0);
+    availableSpace = $nav.innerWidth()
+                   - ($logo.length !== 0 ? $logo.outerWidth(true) : 0)
+                   - ($title.length !== 0 ? $title.outerWidth(true) : 0)
+                   - ($search.length !== 0 ? $search.outerWidth(true) : 0)
+                   - (numOfVisibleItems !== breakWidths.length ? $btn.outerWidth(true) : 0);
     requiredSpace = breakWidths[numOfVisibleItems - 1];
 
-    // There is not enought space
-    if (requiredSpace > availableSpace) {
-      $vlinks.children().last().prependTo($hlinks);
+    if (requiredSpace > availableSpace && numOfVisibleItems > 0) {
+      var $movedToHidden = $vlinks.children().last();
+      closeDropdown($movedToHidden[0]);
+      $movedToHidden.prependTo($hlinks);
       numOfVisibleItems -= 1;
       check();
-      // There is more than enough space. If only one element is hidden, add the toggle width to the available space
-    } else if (availableSpace + (numOfVisibleItems === breakWidths.length - 1?$btn.outerWidth(true):0) > breakWidths[numOfVisibleItems]) {
-      $hlinks.children().first().appendTo($vlinks);
+    } else if (
+      numOfVisibleItems < breakWidths.length &&
+      availableSpace + (numOfVisibleItems === breakWidths.length - 1 ? $btn.outerWidth(true) : 0) > breakWidths[numOfVisibleItems]
+    ) {
+      var $movedToVisible = $hlinks.children().first();
+      closeDropdown($movedToVisible[0]);
+      $movedToVisible.appendTo($vlinks);
       numOfVisibleItems += 1;
       check();
     }
-    // Update the button accordingly
+
     $btn.attr("count", numOfItems - numOfVisibleItems);
     if (numOfVisibleItems === numOfItems) {
-      $btn.addClass('hidden');
-    } else $btn.removeClass('hidden');
+      $btn.addClass("hidden").removeClass("close").attr("aria-expanded", "false");
+      $hlinks.addClass("hidden");
+    } else {
+      $btn.removeClass("hidden");
+    }
   }
 
-  // Window listeners
-  $(window).resize(function() {
+  $(window).on("resize", function() {
     check();
   });
 
-  $btn.on('click', function() {
-    $hlinks.toggleClass('hidden');
-    $(this).toggleClass('close');
+  $btn.on("click", function() {
+    var willOpen = $hlinks.hasClass("hidden");
+    $hlinks.toggleClass("hidden", !willOpen);
+    $(this).toggleClass("close", willOpen).attr("aria-expanded", willOpen ? "true" : "false");
+    if (!willOpen) closeAllDropdowns();
     clearTimeout(timer);
   });
 
-  $hlinks.on('mouseleave', function() {
-    // Mouse has left, start the timer
+  $hlinks.on("mouseleave", function() {
+    // Do not auto-collapse on pointerleave if a nested submenu inside hidden-links is open
+    if ($hlinks[0].querySelector("[data-nav-dropdown].is-open")) return;
     timer = setTimeout(function() {
-      $hlinks.addClass('hidden');
-      $('.greedy-nav__toggle').removeClass('close');
+      $hlinks.addClass("hidden");
+      $btn.removeClass("close").attr("aria-expanded", "false");
     }, closingTime);
-  }).on('mouseenter', function() {
-    // Mouse is back, cancel the timer
+  }).on("mouseenter", function() {
     clearTimeout(timer);
-  })
-
-  // Re-measure after fonts/images settle so links are never left falsely collapsed
-  $(window).on('load', function() {
-    measureLinks();
-    check();
   });
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(function() {
-      measureLinks();
-      check();
-    });
-  }
 
-  // check if page has a logo
-  if($logoImg.length !== 0){
-    // check if logo is not loaded
-    if(!($logoImg[0].complete || $logoImg[0].naturalWidth !== 0)){
-      // if logo is not loaded wait for logo to load or fail to check
+  // Submenu disclosure & desktop hover preview
+  var dropdownItems = Array.prototype.slice.call($nav[0].querySelectorAll("[data-nav-dropdown]"));
+  dropdownItems.forEach(function(li) {
+    var toggle = li.querySelector(".masthead__sub-toggle");
+    var leaveTimer = null;
+
+    if (toggle) {
+      toggle.addEventListener("click", function(ev) {
+        ev.stopPropagation();
+        clearTimeout(leaveTimer);
+        var isOpen = li.classList.contains("is-open");
+        if (isOpen && li.dataset.hoverPreview === "true") {
+          // Clicking while hover-previewing pins the submenu open
+          delete li.dataset.hoverPreview;
+          return;
+        }
+        if (isOpen) {
+          closeDropdown(li);
+        } else {
+          openDropdown(li, false);
+        }
+      });
+    }
+
+    li.addEventListener("pointerenter", function(ev) {
+      var inVisible = li.parentElement && li.parentElement.classList.contains("visible-links");
+      if (!inVisible) return;
+      if (ev.pointerType === "touch" || !window.matchMedia("(hover: hover)").matches) return;
+      clearTimeout(leaveTimer);
+      if (!li.classList.contains("is-open")) {
+        openDropdown(li, true);
+      }
+    });
+
+    li.addEventListener("pointerleave", function(ev) {
+      var inVisible = li.parentElement && li.parentElement.classList.contains("visible-links");
+      if (!inVisible || ev.pointerType === "touch") return;
+      if (li.dataset.hoverPreview !== "true") return;
+      clearTimeout(leaveTimer);
+      leaveTimer = setTimeout(function() {
+        if (li.dataset.hoverPreview === "true") closeDropdown(li);
+      }, 150);
+    });
+
+    li.addEventListener("focusout", function(ev) {
+      var inVisible = li.parentElement && li.parentElement.classList.contains("visible-links");
+      if (!inVisible) return;
+      if (ev.relatedTarget && !li.contains(ev.relatedTarget)) {
+        closeDropdown(li);
+      }
+    });
+
+    // Dismiss dropdown (and mobile drawer) when selecting a child destination, including same-page #hash tabs
+    var subLinks = li.querySelectorAll(".masthead__submenu a");
+    for (var j = 0; j < subLinks.length; j++) {
+      subLinks[j].addEventListener("click", function() {
+        closeDropdown(li);
+        $hlinks.addClass("hidden");
+        $btn.removeClass("close").attr("aria-expanded", "false");
+      });
+    }
+  });
+
+  // Dismiss open dropdowns & mobile drawer on outside click or Escape key
+  document.addEventListener("click", function(ev) {
+    if (!$nav[0].contains(ev.target)) {
+      closeAllDropdowns();
+      if (!$hlinks.hasClass("hidden")) {
+        $hlinks.addClass("hidden");
+        $btn.removeClass("close").attr("aria-expanded", "false");
+      }
+    }
+  });
+
+  document.addEventListener("keydown", function(ev) {
+    if (ev.key !== "Escape") return;
+    var openLi = $nav[0].querySelector("[data-nav-dropdown].is-open");
+    if (openLi) {
+      var hadFocus = openLi.contains(document.activeElement);
+      var toggle = openLi.querySelector(".masthead__sub-toggle");
+      closeDropdown(openLi);
+      if (hadFocus && toggle) toggle.focus();
+      return;
+    }
+    if (!$hlinks.hasClass("hidden")) {
+      $hlinks.addClass("hidden");
+      $btn.removeClass("close").attr("aria-expanded", "false").trigger("focus");
+    }
+  });
+
+  if ($logoImg.length !== 0) {
+    if (!($logoImg[0].complete || $logoImg[0].naturalWidth !== 0)) {
       $logoImg.one("load error", check);
-    // if logo is already loaded just check
-    } else check();
-  // if page does not have a logo just check
-  } else check();
+    } else {
+      check();
+    }
+  } else {
+    check();
+  }
 
 });

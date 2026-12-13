@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>JBL</h2>
-    <span>1 篇文章 · 0 条评注 · 2005</span>
+    <span>1 篇文章 · 2005</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2005 · gamefreak_director_column · 増田部長のめざめるパワー 第39回</p>
   <h3><a href="/gamefreak-director/entry-039/">[GameFreak部长专栏] 第39回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 前些日子，我们在公司里搭建了一间兼作会议室的影院室。 投映在120英寸大银幕上的画面堪称震撼。 再加上 JBL</span>
+  <span>增田顺一记录公司新建影院室的体验，分享震撼的画面与音响如何激发对娱乐的感受、新创意与团队交流。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

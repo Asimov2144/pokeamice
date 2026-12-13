@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>Gamasutra</h2>
-    <span>1 篇文章 · 0 条评注 · 2009</span>
+    <span>1 篇文章 · 2009</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
+    <a href="/works/">作品库</a>
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第150回</p>
   <h3><a href="/gamefreak-director/entry-150/">[GameFreak部长专栏] 第150回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 我在旧金山接受的采访已经整理成报道发表了哦。 在杂志《Game Informer》6月号上， 刊登了采访文章和</span>
+  <span>增田顺一分享在旧金山接受采访的刊载报道，并宣布美国六个地区大会圆满落幕，附上官方赛事网站供查阅。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>Screw Breaker</h2>
-    <span>1 篇文章 · 0 条评注 · 2005</span>
+    <span>1 篇文章 · 2005</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
+    <a href="/works/">作品库</a>
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2005 · gamefreak_director_column · 増田部長のめざめるパワー 第38回</p>
   <h3><a href="/gamefreak-director/entry-038/">[GameFreak部长专栏] 第38回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 由 GAME FREAK 带来的爽快动作游戏—— 《螺旋破坏者》（Screw Breaker）正式公布了！！ </span>
+  <span>增田顺一介绍 GAME FREAK 久违的非宝可梦动作游戏《螺旋破坏者》（Screw Breaker），分享团队挑战新领域的期待。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

@@ -1,32 +1,15 @@
 ---
-title: "JT生命志研究馆 - 组织"
+layout: null
 permalink: "/entities/organizations/jt/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>组织</p>
-    <h2>JT生命志研究馆</h2>
-    <span>1 篇文章 · 0 条评注 · 2007</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/organizations/">返回组织索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2007 · gamefreak_director_column · 増田部長のめざめるパワー 第85回</p>
-  <h3><a href="/gamefreak-director/entry-085/">[GameFreak部长专栏] 第85回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 前几天，我去了位于大阪府高槻市的 JT 生命志研究馆。 展示方式很有意思，里面满是生命的不可思议。 馆长中村老</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：JT生命志研究馆</title>
+<link rel="canonical" href="{{ '/entities/organizations/jt生命志研究馆/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/organizations/jt生命志研究馆/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/organizations/jt生命志研究馆/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/organizations/jt生命志研究馆/' | relative_url }}">JT生命志研究馆</a>。</p></body></html>

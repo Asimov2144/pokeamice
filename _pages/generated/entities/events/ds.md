@@ -1,32 +1,15 @@
 ---
-title: "任天堂DS发布会 - 事件"
+layout: null
 permalink: "/entities/events/ds/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>事件</p>
-    <h2>任天堂DS发布会</h2>
-    <span>1 篇文章 · 0 条评注 · 2004</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/events/">返回事件索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第22回</p>
-  <h3><a href="/gamefreak-director/entry-022/">[GameFreak部长专栏] 第22回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 今天，我去参加了任天堂DS的发布会。 我再次切身感受到，这是一台配备了多种游玩道具、能让梦想不断延展的游戏主机</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：任天堂DS发布会</title>
+<link rel="canonical" href="{{ '/entities/events/任天堂ds发布会/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/events/任天堂ds发布会/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/events/任天堂ds发布会/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/events/任天堂ds发布会/' | relative_url }}">任天堂DS发布会</a>。</p></body></html>

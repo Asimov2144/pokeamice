@@ -1,32 +1,15 @@
 ---
-title: "美国地区大会 - 事件"
+layout: null
 permalink: "/entities/events/e7be8ee59bbde59cb0e58cbae5a4a7e4bc9a/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>事件</p>
-    <h2>美国地区大会</h2>
-    <span>1 篇文章 · 0 条评注 · 2009</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/events/">返回事件索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第150回</p>
-  <h3><a href="/gamefreak-director/entry-150/">[GameFreak部长专栏] 第150回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 我在旧金山接受的采访已经整理成报道发表了哦。 在杂志《Game Informer》6月号上， 刊登了采访文章和</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：美国地区大会</title>
+<link rel="canonical" href="{{ '/entities/events/美国地区大会/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/events/美国地区大会/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/events/美国地区大会/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/events/美国地区大会/' | relative_url }}">美国地区大会</a>。</p></body></html>

@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>CoroCoro G</h2>
-    <span>1 篇文章 · 0 条评注 · 2010</span>
+    <span>1 篇文章 · 2010</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
+    <a href="/works/">作品库</a>
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第179回</p>
   <h3><a href="/gamefreak-director/entry-179/">[GameFreak部长专栏] 第179回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 大家好 已经是12月27日了呢…… 转眼间，2010年也快要结束了。 今年，也就是2010年，我们得以顺利发售</span>
+  <span>增田顺一在2010年岁末回顾《宝可梦 黑·白》顺利发售并向玩家致谢，就宝可梦全球连接（PGL）的运营状况致歉，同时分享造访宝可梦中心大阪店及近期杂志与访谈露面的近况。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

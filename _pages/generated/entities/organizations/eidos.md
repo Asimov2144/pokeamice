@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>Eidos</h2>
-    <span>1 篇文章 · 0 条评注 · 2016</span>
+    <span>1 篇文章 · 2016</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · E3 2016</p>
   <h3><a href="/gamefreak-director/lineblog-4220652/">【活动】2016年E3现场见闻</a></h3>
-  <span>&lt;div class=&quot;gf-lineblog-line gf-lineblog-line--center&quot;&lt;br&lt;/div &lt;div class=&quot;gf-lineblog-line gf-lineblog-line--center&quot;今年的E3&lt;/div &lt;div class=&quot;gf-lineblog-line gf-lineblog-line--cente</span>
+  <span>增田顺一走访E3 2016各大展台，感受VR与全新表现方式为游戏业界带来的新气象，记录戴着头戴显示器游玩超级任天堂《马力欧卡丁车》的趣事，并深入参观试玩《塞尔达传说》新作展区。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

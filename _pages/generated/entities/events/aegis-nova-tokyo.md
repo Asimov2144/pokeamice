@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>事件</p>
     <h2>Aegis Nova Tokyo</h2>
-    <span>1 篇文章 · 0 条评注 · 2016</span>
+    <span>1 篇文章 · 2016</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/events/">返回事件索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Ingressイベント</p>
   <h3><a href="/gamefreak-director/lineblog-5309273/">【活动】2016年东京Ingress活动</a></h3>
-  <span>&lt;div class=&quot;gf-lineblog-line gf-lineblog-line--center&quot;&lt;br&lt;/div &lt;div class=&quot;gf-lineblog-line gf-lineblog-line--center&quot;7月在日本举办的&lt;/div &lt;div class=&quot;gf-lineblog-line gf-lineblog-line--ce</span>
+  <span>增田顺一回顾7月在东京台场举办的近万人Ingress线下活动“Aegis Nova Tokyo”，与Niantic的川岛先生及CEO约翰·汉克相聚，庆贺自己所属的Enlightened阵营获胜，并称《Ingress》堪称《Pokémon GO》的父母。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

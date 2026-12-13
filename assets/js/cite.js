@@ -184,7 +184,7 @@
   /* ---------------------------------------------------------------- reading a selection */
   // where a passage can come from: the reading body of each article layout (a new layout can mark its own with data-cite-root)
   var ROOT_SEL = "[data-cite-root], #parallel-reading, .ed-body, .ed-prose, .gf-director-post__content, .gf-legacy-post__body, .original-article__content, .page__content, .ed-article";
-  var NOISE = "summary, button, .ed-orig-toggle, .parallel-text__note-popover, .ed-turn__who, rt, rp, script, style, noscript, [aria-hidden='true'], .cite-bar";
+  var NOISE = "summary, button, .ed-orig-toggle, .ed-seg-copy, .cf-panel, .cf-inline-actions, .cf-header-bar, .parallel-text__note-popover, .ed-turn__who, rt, rp, script, style, noscript, [aria-hidden='true'], .cite-bar";
   var PSEUDO = /^(body|caption|note|image|title|──|—+|予想)$/i;
 
   function rootOf(node) {

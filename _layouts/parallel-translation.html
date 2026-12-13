@@ -70,6 +70,7 @@ layout: default
         {% if record_language and record_language != "未标注" %}<span>{{ record_language | upcase }} 原文</span>{% endif %}
         {% if page.translator %}<span>{{ page.translator }} 译</span>{% endif %}
         <span>约 {{ reading_minutes }} 分钟</span>
+        {% include article-cite-feedback.html inline_only=true %}
       </p>
 
       {%- comment -%}
@@ -340,6 +341,7 @@ layout: default
         {% endif %}
 
         {% include resource-card.html document=page %}
+        {% include article-cite-feedback.html %}
 
         <details class="parallel-archive-record" aria-labelledby="archive-record-title">
           {%- comment -%}

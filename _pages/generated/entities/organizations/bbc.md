@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>BBC</h2>
-    <span>1 篇文章 · 0 条评注 · 2021</span>
+    <span>1 篇文章 · 2021</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2021 · interview_translation · illustration No.229 特集「イラストレーションの視点から考えるポケモンカードゲーム」インタビュー 有田満弘</p>
   <h3><a href="/访谈翻译/翻译/杂志特辑/scan-illustration-229-mitsuhiro-arita/">《illustration》No.229 专访有田满弘：从初代至今描绘超550张宝可梦卡牌的创作历程</a></h3>
-  <span></span>
+  <span>玄光社《illustration》No.229有田满弘长篇专访（pp.24–29）：自1996年初代绘制超550张卡牌的他，详谈入行转机、初代摸索、铅笔底稿、TAG TEAM GX构图、海外版包装与随身速写训练。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>MeriStation</h2>
-    <span>2 篇文章 · 0 条评注 · 2016</span>
+    <span>2 篇文章 · 2016</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,18 +22,15 @@ search: false
     <article class="resource-network-card">
   <p>2016 · interview_translation · MeriStation（西班牙权威游戏媒体）</p>
   <h3><a href="/interview-meristation-sun-moon-switch-masuda-ohmori/">MeriStation 独家深度专访增田顺一与大森滋：“Nintendo Switch 就是未来”</a></h3>
-  <span></span>
+  <span>《宝可梦 太阳·月亮》登陆欧洲一周后，MeriStation 与两位系列核心人物的二十分钟闭门对谈</span>
 </article>
 
 <article class="resource-network-card">
   <p>2016 · interview_translation · Entrevista Masuda y Ohmori, padres de Pokémon: &quot;Nintendo Switch es el futuro&quot;</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-reportajes/">[访谈翻译] Entrevista Masuda y Ohmori, padres de Pokémon: &quot;Nintendo Switch es el futuro&quot;</a></h3>
-  <span></span>
+  <span>增田顺一与大森滋谈阿罗拉、Nintendo Switch 与系列未来</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

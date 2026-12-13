@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>small planet</h2>
-    <span>1 篇文章 · 0 条评注 · 2008</span>
+    <span>1 篇文章 · 2008</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
+    <a href="/works/">作品库</a>
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 世田谷線のミニチュア</p>
   <h3><a href="/gamefreak-staff/entry-59/">【工作日志】2008年世田谷线微缩摄影</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 初次见面，我是兼任音效与策划的“Tsuyatsuya”。&lt;br 最近买到了朝思暮想的数码单反相机，整天乐呵呵的。 那么，&lt;br 虽然有点突然，但我试着做了一个“世田谷线微缩模型”！ &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/image</span>
+  <span>兼任音效与策划的员工分享用从办公室拍下的雪景照片模拟世田谷线微缩模型效果的尝试，以及由此聊到的移轴摄影名家。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

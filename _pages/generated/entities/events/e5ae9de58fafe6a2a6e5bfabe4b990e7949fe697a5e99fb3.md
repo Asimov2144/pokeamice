@@ -1,38 +1,15 @@
 ---
-title: "宝可梦快乐生日音乐会 - 事件"
+layout: null
 permalink: "/entities/events/e5ae9de58fafe6a2a6e5bfabe4b990e7949fe697a5e99fb3/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>事件</p>
-    <h2>宝可梦快乐生日音乐会</h2>
-    <span>2 篇文章 · 0 条评注 · 2006</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/events/">返回事件索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2006 · gamefreak_director_column · 増田部長のめざめるパワー 第64回</p>
-  <h3><a href="/gamefreak-director/entry-064/">[GameFreak部长专栏] 第64回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 “宝可梦快乐生日音乐会”全部顺利结束了！ 真的非常感谢前来参加的各位！ 最后一站北海道下了好大的雪，不过…… </span>
-</article>
-
-<article class="resource-network-card">
-  <p>2006 · gamefreak_director_column · 増田部長のめざめるパワー 第61回</p>
-  <h3><a href="/gamefreak-director/entry-061/">[GameFreak部长专栏] 第61回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 现在，为纪念宝可梦诞生10周年，我们正在举办“宝可梦快乐生日音乐会”。 这项活动面向宝可梦发烧友俱乐部和任天堂</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：宝可梦快乐生日音乐会</title>
+<link rel="canonical" href="{{ '/entities/events/宝可梦快乐生日音乐会/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/events/宝可梦快乐生日音乐会/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/events/宝可梦快乐生日音乐会/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/events/宝可梦快乐生日音乐会/' | relative_url }}">宝可梦快乐生日音乐会</a>。</p></body></html>

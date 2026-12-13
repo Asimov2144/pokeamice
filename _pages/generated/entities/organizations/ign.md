@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>IGN</h2>
-    <span>4 篇文章 · 0 条评注 · 2012 / 2009</span>
+    <span>4 篇文章 · 2012 / 2009</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,30 +22,27 @@ search: false
     <article class="resource-network-card">
   <p>2012 · gamefreak_director_column · 増田部長のめざめるパワー 第218回</p>
   <h3><a href="/gamefreak-director/entry-218/">[GameFreak部长专栏] 第218回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 不知不觉间！！！ 在海外娱乐资讯网站 IGN 上， “IGN&#39;s Top 30 Games People of</span>
+  <span>增田顺一意外发现自己入选海外娱乐资讯网站 IGN 评选的“2011 年游戏界 30 大人物”榜单，他对此表示欣喜，并提到《宝可梦 黑·白》的红外线对战与交换、C装置及宝可梦全球连接游戏同步等机制获得了认可。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第145回</p>
   <h3><a href="/gamefreak-director/entry-145/">[GameFreak部长专栏] 第145回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 3月22日，北美版《宝可梦 白金》顺利发售了！ 这样一来，Wi-Fi的世界又变得更广阔了。 日本和北美的玩家们</span>
+  <span>北美版《宝可梦 白金》顺利发售，增田顺一邀请玩家前往“Wi-Fi广场”体验跨国联机，并分享近期多家海外媒体的采访报道。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第141回</p>
   <h3><a href="/gamefreak-director/entry-141/">[GameFreak部长专栏] 第141回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 电子游戏是怎么做出来的。 大家是不是以为，电子游戏一下子就能全部做出来！？ 游戏也一样，并不是一开始就具备了所</span>
+  <span>增田顺一聊起电子游戏从规则与手感出发、逐步搭建起来的过程，并分享北美版《宝可梦 白金》的专访与官网上线消息。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第135回</p>
   <h3><a href="/gamefreak-director/entry-135/">[GameFreak部长专栏] 第135回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 游戏将于3月22日发售！ 3月22日，《宝可梦 白金》将在北美发售！ http://www.pokemon.c</span>
+  <span>《宝可梦 白金》即将在北美发售，增田顺一分享看到英文版包装与宣传时的兴奋心情，并透露接受媒体采访及官网即将上线的消息。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

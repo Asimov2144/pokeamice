@@ -1,32 +1,15 @@
 ---
-title: "红白歌会 - 事件"
+layout: null
 permalink: "/entities/events/e7baa2e799bde6ad8ce4bc9a/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>事件</p>
-    <h2>红白歌会</h2>
-    <span>1 篇文章 · 0 条评注 · 2009</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/events/">返回事件索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · それぞれの冬’09！</p>
-  <h3><a href="/gamefreak-staff/entry-106/">【工作日志】2009年冬日假期记录</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是负责网站开发的カニ子（蟹子）。&lt;br 又到了收假后的惯例企划。我问了问 GAME FREAK 的各位同事：&lt;br “大家放假期间都做了些什么？” &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefreak-</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：红白歌会</title>
+<link rel="canonical" href="{{ '/entities/events/红白歌会/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/events/红白歌会/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/events/红白歌会/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/events/红白歌会/' | relative_url }}">红白歌会</a>。</p></body></html>

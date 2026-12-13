@@ -39,5 +39,11 @@ sitemap: false
     {%- for c in site.data.tile_collections -%}
       {"key": {{ c.key | jsonify }}, "label": {{ c.label | jsonify }}}{% unless forloop.last %},{% endunless %}
     {%- endfor -%}
+  ],
+  "topics": [
+    {"label": "宝可梦 30 年开发思想编年史", "url": {{ '/topics/chronology/' | relative_url | jsonify }}, "sub": "1989–2026 九大思想世代", "aliases": ["思想编年史", "编年史", "思想史"], "count": {{ site.data.topics_site.chronology.total_literature | default: 28 }}}
+    {%- for tp in site.data.topics_site.topics -%}
+      ,{"label": {{ tp.title_zh | jsonify }}, "url": {{ tp.url | relative_url | jsonify }}, "sub": {{ tp.facet_label | append: " · 专题考证" | jsonify }}, "aliases": [{{ tp.title_en | jsonify }}, {{ tp.slug | jsonify }}], "count": {{ tp.articles_count | default: 10 }}}
+    {%- endfor -%}
   ]
 }

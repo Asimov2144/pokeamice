@@ -1,38 +1,15 @@
 ---
-title: "K.K. - 人物"
+layout: null
 permalink: "/entities/people/k-k/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>人物</p>
-    <h2>K.K.</h2>
-    <span>2 篇文章 · 0 条评注 · 2024 / 2017</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/people/">返回人物索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2024 · interview_translation · 新卒若手対談｜採用情報</p>
-  <h3><a href="/interviews/interview-gamefreak-crosstalk-new-graduate/">GAME FREAK 官方对谈 应届新人篇：入社动机、新人培训与成长土壤——6位年轻开发者的真实心声</a></h3>
-  <span></span>
-</article>
-
-<article class="resource-network-card">
-  <p>2017 · interview_translation · ゲームフリーク、技術開発への挑戦</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-rnd-ta-taya-kk/">GAME FREAK 官方专访：面向次世代的挑战！研究开发部与技术美术（TA）的全新合流（田谷正夫 × K.K.）</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：K.K.</title>
+<link rel="canonical" href="{{ '/people/k-k/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/people/k-k/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/people/k-k/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/people/k-k/' | relative_url }}">K.K.</a>。</p></body></html>

@@ -1,0 +1,1408 @@
+version: 1.9.0
+updated_at: '2026-11-14T02:30:00+09:00'
+title: PokeAmice Docs 试点专题全景交叉网络分析模型（14 大专题全景拓扑版）
+description: 涵盖 14 个试点专题、140 篇文献条目、107 篇独立文献、70 组跨文献关联、14x14 专题共现矩阵、19 个枢纽节点、主创双模网络及 42 组辩证演化轴。
+network_summary:
+  total_topics: 14
+  total_article_entries: 140
+  total_unique_articles: 107
+  total_internal_cross_relations: 70
+  total_hub_articles: 19
+  super_hub_article: 'PKMN-0146 (Degree: 6 / 贯穿6大专题)'
+  hub_anchored_relations_ratio: 35 / 70 (50.0%)
+topic_nodes:
+- topic_id: concept:stage-model
+  hierarchical_id: world-design.stage-model
+  topic_name: 舞台取材与地区原型（Stage Model & Regional Inspiration）
+  facet: design
+  sub_facets:
+  - world-building
+  - culture
+  - travel
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 4
+  hub_articles:
+  - PKMN-0146
+  - PKMN-0110
+  - PKMN-0054
+  - PKMN-0017
+  data_file: data/pilot_topic_stage_model.yml
+  report_file: docs/pilot_topic_verification_report.md
+- topic_id: concept:composing+cry-design
+  hierarchical_id: audio-tech.sound-design
+  topic_name: 硬件限制下的音乐与叫声设计（Sound Design & Technical Limitations）
+  facet: audio
+  sub_facets:
+  - tech
+  - process
+  - system
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 4
+  hub_articles:
+  - PKMN-0146
+  - PKMN-0038
+  - PKMN-0054
+  - PKMN-0051
+  data_file: data/pilot_topic_audio_design.yml
+  report_file: docs/pilot_topic_audio_design_report.md
+- topic_id: concept:hardware-limits+dev-cycle
+  hierarchical_id: tech-history.gen1-dev-secrets
+  topic_name: 初代开发秘辛与技术妥协（First Generation Development Secrets & Technical Compromises）
+  facet: tech
+  sub_facets:
+  - process
+  - system
+  - design
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 7
+  hub_articles:
+  - PKMN-0637
+  - PKMN-0146
+  - PKMN-1348
+  - PKMN-0038
+  - PKMN-0676
+  - PKMN-0098
+  - PKMN-1119
+  data_file: data/pilot_topic_gen1_dev_secrets.yml
+  report_file: docs/pilot_topic_gen1_dev_secrets_report.md
+- topic_id: concept:world-building+nature-and-bugs
+  hierarchical_id: design-ecology.creature-biology
+  topic_name: 宝可梦生态与拟真生物学（Pokémon Ecology & Realistic Biology）
+  facet: design
+  sub_facets:
+  - art
+  - story
+  - system
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 4
+  hub_articles:
+  - PKMN-1199
+  - PKMN-0001
+  - PKMN-0556
+  - PKMN-0098
+  data_file: data/pilot_topic_pokemon_ecology.yml
+  report_file: docs/pilot_topic_pokemon_ecology_report.md
+- topic_id: concept:naming
+  hierarchical_id: design-language.pokemon-naming
+  topic_name: 宝可梦命名与双关语学（Pokémon Naming & Wordplay Linguistics）
+  facet: design
+  sub_facets:
+  - story
+  - culture
+  - system
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 7
+  hub_articles:
+  - PKMN-0653
+  - PKMN-1143
+  - PKMN-0676
+  - PKMN-1199
+  - PKMN-0001
+  - PKMN-0146
+  - PKMN-0110
+  data_file: data/pilot_topic_pokemon_naming.yml
+  report_file: docs/pilot_topic_pokemon_naming_report.md
+- topic_id: concept:trade+cable-link
+  hierarchical_id: system-connectivity.communication-and-social
+  topic_name: 游戏通信与玩家交流（Communication, Trading & Social Connectivity）
+  facet: system
+  sub_facets:
+  - tech
+  - culture
+  - design
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 7
+  hub_articles:
+  - PKMN-0146
+  - PKMN-0038
+  - PKMN-0098
+  - PKMN-0054
+  - PKMN-1119
+  - PKMN-1143
+  - PKMN-0703
+  data_file: data/pilot_topic_game_communication.yml
+  report_file: docs/pilot_topic_game_communication_report.md
+- topic_id: concept:generations+dev-cycle
+  hierarchical_id: dev-history.generational-transition
+  topic_name: 不同世代的开发过程与范式转移（Development Process & Generational Transitions）
+  facet: process
+  sub_facets:
+  - franchise
+  - tech
+  - design
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 5
+  hub_articles:
+  - PKMN-0637
+  - PKMN-0054
+  - PKMN-0051
+  - PKMN-0125
+  - PKMN-0653
+  data_file: data/pilot_topic_generational_dev.yml
+  report_file: docs/pilot_topic_generational_dev_report.md
+- topic_id: concept:battle-system+balance
+  hierarchical_id: game-system.battle-and-balance
+  topic_name: 战斗系统与数值平衡设计（Battle Mechanics, Type Matchups & Competitive Balance）
+  facet: system
+  sub_facets:
+  - design
+  - tech
+  - competitive
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 2
+  hub_articles:
+  - PKMN-0038
+  - PKMN-0125
+  data_file: data/pilot_topic_battle_mechanics.yml
+  report_file: docs/pilot_topic_battle_mechanics_report.md
+- topic_id: concept:pokemon-design+art-direction
+  hierarchical_id: art-design.visual-and-character-artistry
+  topic_name: 图形美术与角色视觉设计演变（Visual Design & Character Artistry）
+  facet: art
+  sub_facets:
+  - design
+  - process
+  - tech
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 5
+  hub_articles:
+  - PKMN-0146
+  - PKMN-0038
+  - PKMN-1119
+  - PKMN-0001
+  - PKMN-1348
+  data_file: data/pilot_topic_character_design.yml
+  report_file: docs/pilot_topic_character_design_report.md
+- topic_id: concept:world-building+mythology
+  hierarchical_id: story-narrative.worldview-and-mythology
+  topic_name: 世界观叙事与神话哲学体系（Lore, Myth & Worldview Narrative）
+  facet: story
+  sub_facets:
+  - design
+  - lore
+  - philosophy
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 3
+  hub_articles:
+  - PKMN-0125
+  - PKMN-0017
+  - PKMN-0016
+  data_file: data/pilot_topic_worldview_mythology.yml
+  report_file: docs/pilot_topic_worldview_mythology_report.md
+- topic_id: concept:media-mix+anime
+  hierarchical_id: media-mix.anime-and-cinematic-narrative
+  topic_name: 媒介混合与动画电影叙事学（Media Mix, Anime & Cinematic Narrative）
+  facet: media_mix
+  sub_facets:
+  - anime
+  - movies
+  - production
+  - cross_media
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 1
+  hub_articles:
+  - PKMN-0556
+  data_file: data/pilot_topic_media_mix_anime.yml
+  report_file: docs/pilot_topic_media_mix_anime_report.md
+- topic_id: concept:spinoffs+outsourcing
+  hierarchical_id: spinoffs.outsourcing-and-genre-expansion
+  topic_name: 外包开发与旁支玩法扩荒（Spinoffs, Outsourcing & Genre Expansion）
+  facet: game_design
+  sub_facets:
+  - spinoff
+  - outsourcing
+  - mechanics
+  - genre_expansion
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 1
+  hub_articles:
+  - PKMN-0637
+  data_file: data/pilot_topic_spinoffs_outsourcing.yml
+  report_file: docs/pilot_topic_spinoffs_outsourcing_report.md
+- topic_id: concept:tcg+creatures
+  hierarchical_id: tcg.creatures-craft-and-card-design
+  topic_name: 宝可梦集换式卡牌与Creatures造物工艺（Trading Card Game, Creatures Craft & Card Design）
+  facet: game_design
+  sub_facets:
+  - tcg
+  - creatures
+  - craft
+  - competitive
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 1
+  hub_articles:
+  - PKMN-0703
+  data_file: data/pilot_topic_pokemon_tcg.yml
+  report_file: docs/pilot_topic_pokemon_tcg_report.md
+- topic_id: concept:studio-culture+gear-project
+  hierarchical_id: team-culture.studio-and-gear-project
+  topic_name: 工作室文化、新生代培育与 Gear Project 原创机制（Studio Culture, Next-Gen Mentoring & Gear Project）
+  facet: team
+  sub_facets:
+  - gear_project
+  - studio_culture
+  - mentoring
+  - r_and_d
+  articles_count: 10
+  relations_count: 5
+  reading_path_steps_count: 5
+  hub_articles_count: 1
+  hub_articles:
+  - PKMN-0016
+  data_file: data/pilot_topic_studio_gear_project.yml
+  report_file: docs/pilot_topic_studio_gear_project_report.md
+topic_co_occurrence_matrix:
+  concept:battle-system+balance:
+    concept:battle-system+balance: 10
+    concept:composing+cry-design: 1
+    concept:generations+dev-cycle: 1
+    concept:hardware-limits+dev-cycle: 1
+    concept:media-mix+anime: 0
+    concept:naming: 0
+    concept:pokemon-design+art-direction: 1
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 0
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 1
+    concept:world-building+mythology: 1
+    concept:world-building+nature-and-bugs: 0
+  concept:composing+cry-design:
+    concept:battle-system+balance: 1
+    concept:composing+cry-design: 10
+    concept:generations+dev-cycle: 2
+    concept:hardware-limits+dev-cycle: 2
+    concept:media-mix+anime: 0
+    concept:naming: 1
+    concept:pokemon-design+art-direction: 2
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 2
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 3
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 0
+  concept:generations+dev-cycle:
+    concept:battle-system+balance: 1
+    concept:composing+cry-design: 2
+    concept:generations+dev-cycle: 10
+    concept:hardware-limits+dev-cycle: 1
+    concept:media-mix+anime: 0
+    concept:naming: 1
+    concept:pokemon-design+art-direction: 0
+    concept:spinoffs+outsourcing: 1
+    concept:stage-model: 1
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 1
+    concept:world-building+mythology: 1
+    concept:world-building+nature-and-bugs: 0
+  concept:hardware-limits+dev-cycle:
+    concept:battle-system+balance: 1
+    concept:composing+cry-design: 2
+    concept:generations+dev-cycle: 1
+    concept:hardware-limits+dev-cycle: 10
+    concept:media-mix+anime: 0
+    concept:naming: 2
+    concept:pokemon-design+art-direction: 4
+    concept:spinoffs+outsourcing: 1
+    concept:stage-model: 1
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 4
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 1
+  concept:media-mix+anime:
+    concept:battle-system+balance: 0
+    concept:composing+cry-design: 0
+    concept:generations+dev-cycle: 0
+    concept:hardware-limits+dev-cycle: 0
+    concept:media-mix+anime: 10
+    concept:naming: 0
+    concept:pokemon-design+art-direction: 0
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 0
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 0
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 1
+  concept:naming:
+    concept:battle-system+balance: 0
+    concept:composing+cry-design: 1
+    concept:generations+dev-cycle: 1
+    concept:hardware-limits+dev-cycle: 2
+    concept:media-mix+anime: 0
+    concept:naming: 10
+    concept:pokemon-design+art-direction: 2
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 2
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 2
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 2
+  concept:pokemon-design+art-direction:
+    concept:battle-system+balance: 1
+    concept:composing+cry-design: 2
+    concept:generations+dev-cycle: 0
+    concept:hardware-limits+dev-cycle: 4
+    concept:media-mix+anime: 0
+    concept:naming: 2
+    concept:pokemon-design+art-direction: 10
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 1
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 3
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 1
+  concept:spinoffs+outsourcing:
+    concept:battle-system+balance: 0
+    concept:composing+cry-design: 0
+    concept:generations+dev-cycle: 1
+    concept:hardware-limits+dev-cycle: 1
+    concept:media-mix+anime: 0
+    concept:naming: 0
+    concept:pokemon-design+art-direction: 0
+    concept:spinoffs+outsourcing: 10
+    concept:stage-model: 0
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 0
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 0
+  concept:stage-model:
+    concept:battle-system+balance: 0
+    concept:composing+cry-design: 2
+    concept:generations+dev-cycle: 1
+    concept:hardware-limits+dev-cycle: 1
+    concept:media-mix+anime: 0
+    concept:naming: 2
+    concept:pokemon-design+art-direction: 1
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 10
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 2
+    concept:world-building+mythology: 1
+    concept:world-building+nature-and-bugs: 0
+  concept:studio-culture+gear-project:
+    concept:battle-system+balance: 0
+    concept:composing+cry-design: 0
+    concept:generations+dev-cycle: 0
+    concept:hardware-limits+dev-cycle: 0
+    concept:media-mix+anime: 0
+    concept:naming: 0
+    concept:pokemon-design+art-direction: 0
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 0
+    concept:studio-culture+gear-project: 10
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 0
+    concept:world-building+mythology: 1
+    concept:world-building+nature-and-bugs: 0
+  concept:tcg+creatures:
+    concept:battle-system+balance: 0
+    concept:composing+cry-design: 0
+    concept:generations+dev-cycle: 0
+    concept:hardware-limits+dev-cycle: 0
+    concept:media-mix+anime: 0
+    concept:naming: 0
+    concept:pokemon-design+art-direction: 0
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 0
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 10
+    concept:trade+cable-link: 1
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 0
+  concept:trade+cable-link:
+    concept:battle-system+balance: 1
+    concept:composing+cry-design: 3
+    concept:generations+dev-cycle: 1
+    concept:hardware-limits+dev-cycle: 4
+    concept:media-mix+anime: 0
+    concept:naming: 2
+    concept:pokemon-design+art-direction: 3
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 2
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 1
+    concept:trade+cable-link: 10
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 1
+  concept:world-building+mythology:
+    concept:battle-system+balance: 1
+    concept:composing+cry-design: 0
+    concept:generations+dev-cycle: 1
+    concept:hardware-limits+dev-cycle: 0
+    concept:media-mix+anime: 0
+    concept:naming: 0
+    concept:pokemon-design+art-direction: 0
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 1
+    concept:studio-culture+gear-project: 1
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 0
+    concept:world-building+mythology: 10
+    concept:world-building+nature-and-bugs: 0
+  concept:world-building+nature-and-bugs:
+    concept:battle-system+balance: 0
+    concept:composing+cry-design: 0
+    concept:generations+dev-cycle: 0
+    concept:hardware-limits+dev-cycle: 1
+    concept:media-mix+anime: 1
+    concept:naming: 2
+    concept:pokemon-design+art-direction: 1
+    concept:spinoffs+outsourcing: 0
+    concept:stage-model: 0
+    concept:studio-culture+gear-project: 0
+    concept:tcg+creatures: 0
+    concept:trade+cable-link: 1
+    concept:world-building+mythology: 0
+    concept:world-building+nature-and-bugs: 10
+multi_topic_hub_nodes:
+- source_id: PKMN-0146
+  source_title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+  docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-shodai-zukan-1996-staff-interview/
+  hub_degree: 6
+  topics_covered:
+  - concept:composing+cry-design
+  - concept:pokemon-design+art-direction
+  - concept:trade+cable-link
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:stage-model
+  hub_significance: 连接 6 个专题的跨领域枢纽文献
+- source_id: PKMN-0038
+  source_title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+  docs_url: /interviews/1997-10-16-interview-gamefreak-official-red-green-staff.html
+  site_url: https://docs.pokeamice.com/interview-gamefreak-official-red-green-staff/
+  hub_degree: 5
+  topics_covered:
+  - concept:composing+cry-design
+  - concept:battle-system+balance
+  - concept:pokemon-design+art-direction
+  - concept:trade+cable-link
+  - concept:hardware-limits+dev-cycle
+  hub_significance: 连接 5 个专题的跨领域枢纽文献
+- source_id: PKMN-0054
+  source_title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
+  docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-nom-gold-silver-gamefreak/
+  hub_degree: 4
+  topics_covered:
+  - concept:composing+cry-design
+  - concept:trade+cable-link
+  - concept:generations+dev-cycle
+  - concept:stage-model
+  hub_significance: 连接 4 个专题的跨领域枢纽文献
+- source_id: PKMN-0001
+  source_title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+  docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/
+  hub_degree: 3
+  topics_covered:
+  - concept:pokemon-design+art-direction
+  - concept:world-building+nature-and-bugs
+  - concept:naming
+  hub_significance: 连接 3 个专题的跨领域枢纽文献
+- source_id: PKMN-0098
+  source_title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
+  docs_url: /interviews/1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-time-satoshi-tajiri-ultimate-game-freak/
+  hub_degree: 3
+  topics_covered:
+  - concept:trade+cable-link
+  - concept:hardware-limits+dev-cycle
+  - concept:world-building+nature-and-bugs
+  hub_significance: 连接 3 个专题的跨领域枢纽文献
+- source_id: PKMN-0125
+  source_title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神话世界观与Wi-Fi革命）
+  docs_url: /interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori.html
+  site_url: https://docs.pokeamice.com/interview-nom-dp-ishihara-masuda-sugimori/
+  hub_degree: 3
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:generations+dev-cycle
+  - concept:world-building+mythology
+  hub_significance: 连接 3 个专题的跨领域枢纽文献
+- source_id: PKMN-0637
+  source_title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
+  docs_url: /interviews/2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium/
+  hub_degree: 3
+  topics_covered:
+  - concept:hardware-limits+dev-cycle
+  - concept:generations+dev-cycle
+  - concept:spinoffs+outsourcing
+  hub_significance: 连接 3 个专题的跨领域枢纽文献
+- source_id: PKMN-1119
+  source_title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+  docs_url: /interviews/2004-03-21-scan-ndream-108-frlg-developer-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-108-frlg-developer-interview/
+  hub_degree: 3
+  topics_covered:
+  - concept:pokemon-design+art-direction
+  - concept:trade+cable-link
+  - concept:hardware-limits+dev-cycle
+  hub_significance: 连接 3 个专题的跨领域枢纽文献
+- source_id: PKMN-0016
+  source_title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
+  docs_url: /interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-usum-ohmori-iwao-director/
+  hub_degree: 2
+  topics_covered:
+  - concept:studio-culture+gear-project
+  - concept:world-building+mythology
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-0017
+  source_title: '[访谈翻译] Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生'
+  docs_url: /interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-gameinformer-masuda-afterwords-xy/
+  hub_degree: 2
+  topics_covered:
+  - concept:stage-model
+  - concept:world-building+mythology
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-0051
+  source_title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
+  docs_url: /interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-nintendo-power-masuda-gens-1-4/
+  hub_degree: 2
+  topics_covered:
+  - concept:composing+cry-design
+  - concept:generations+dev-cycle
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-0110
+  source_title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
+  docs_url: /interviews/2000-07-01-interview-nom-special-dialogue-tajiri-ishihara.html
+  site_url: https://docs.pokeamice.com/interview-nom-special-dialogue-tajiri-ishihara/
+  hub_degree: 2
+  topics_covered:
+  - concept:naming
+  - concept:stage-model
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-0556
+  source_title: '[访谈翻译] 首藤刚志动画创作手记 第210回：“幻之宝可梦电影第三弹……化作泡影”（暴龙化石苏醒横扫真新镇、宝可梦世界消失的动物与拟人化戏剧哲学拷问）'
+  docs_url: /interviews/2010-02-03-interview-takeshi-shudo-pokemon-memoir-ch210.html
+  site_url: https://docs.pokeamice.com/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch210/
+  hub_degree: 2
+  topics_covered:
+  - concept:media-mix+anime
+  - concept:world-building+nature-and-bugs
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-0653
+  source_title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
+  docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-1-global-simultaneous-release.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-xy-chapter-1-global-simultaneous-release/
+  hub_degree: 2
+  topics_covered:
+  - concept:generations+dev-cycle
+  - concept:naming
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-0676
+  source_title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
+  docs_url: /interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo.html
+  site_url: https://docs.pokeamice.com/interview-denfami-xevious-tajiri-sugimori-endo/
+  hub_degree: 2
+  topics_covered:
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-0703
+  source_title: ORICON NEWS 2021：宝可梦25周年 石原恒和谈人与人的联系
+  docs_url: /interviews/2021-02-27-interview-oricon-2021-ishihara-25th.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-oricon-2021-ishihara-25th/
+  hub_degree: 2
+  topics_covered:
+  - concept:trade+cable-link
+  - concept:tcg+creatures
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-1143
+  source_title: INSIDE 2016：宝可梦20年，石原恒和谈现实与虚拟的连接
+  docs_url: /interviews/2016-02-27-interview-inside-2016-ishihara-20th.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-inside-2016-ishihara-20th/
+  hub_degree: 2
+  topics_covered:
+  - concept:trade+cable-link
+  - concept:naming
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-1199
+  source_title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+  docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-pokemon/
+  hub_degree: 2
+  topics_covered:
+  - concept:world-building+nature-and-bugs
+  - concept:naming
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+- source_id: PKMN-1348
+  source_title: Game Informer 2017 探访 Game Freak 绝密档案库：增田顺一与大森滋开箱初代未公开设计手稿——汇编内存分配表、宝可梦叫声合成算法与世代概念演进
+  docs_url: /interviews/2017-08-16-interview-gameinformer-2017-pokemon-early-design-documents-masuda-ohmori.html
+  site_url: https://docs.pokeamice.com/档案解密/史料翻译/游戏工程/interview-gameinformer-2017-pokemon-early-design-documents-masuda-ohmori/
+  hub_degree: 2
+  topics_covered:
+  - concept:pokemon-design+art-direction
+  - concept:hardware-limits+dev-cycle
+  hub_significance: 连接 2 个专题的跨领域枢纽文献
+creator_bipartite_network:
+- creator_name: 增田顺一
+  role: 作曲家、系统程序员、制作人、总监
+  unique_articles_count: 33
+  topics_covered_count: 9
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:composing+cry-design
+  - concept:generations+dev-cycle
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:pokemon-design+art-direction
+  - concept:stage-model
+  - concept:trade+cable-link
+  - concept:world-building+mythology
+  articles:
+  - PKMN-0017
+  - PKMN-0026
+  - PKMN-0038
+  - PKMN-0051
+  - PKMN-0053
+  - PKMN-0054
+  - PKMN-0060
+  - PKMN-0086
+  - PKMN-0122
+  - PKMN-0125
+  - PKMN-0146
+  - PKMN-0150
+  - PKMN-0200
+  - PKMN-0310
+  - PKMN-0311
+  - PKMN-0642
+  - PKMN-0650
+  - PKMN-0653
+  - PKMN-0654
+  - PKMN-0655
+  - PKMN-0655-4
+  - PKMN-0688
+  - PKMN-0697
+  - PKMN-0825
+  - PKMN-0848
+  - PKMN-1119
+  - PKMN-1123
+  - PKMN-1134
+  - PKMN-1138
+  - PKMN-1139
+  - PKMN-1200
+  - PKMN-1348
+  - PKMN-1350
+- creator_name: 杉森建
+  role: 艺术总监、角色设计师、插画师
+  unique_articles_count: 19
+  topics_covered_count: 11
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:composing+cry-design
+  - concept:generations+dev-cycle
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:pokemon-design+art-direction
+  - concept:stage-model
+  - concept:studio-culture+gear-project
+  - concept:trade+cable-link
+  - concept:world-building+mythology
+  - concept:world-building+nature-and-bugs
+  articles:
+  - PKMN-0001
+  - PKMN-0038
+  - PKMN-0054
+  - PKMN-0125
+  - PKMN-0146
+  - PKMN-0654
+  - PKMN-0676
+  - PKMN-0697
+  - PKMN-0737
+  - PKMN-1063
+  - PKMN-1119
+  - PKMN-1131
+  - PKMN-1134
+  - PKMN-1192
+  - PKMN-1199
+  - PKMN-1200
+  - PKMN-1204
+  - PKMN-1205
+  - PKMN-1348
+- creator_name: 石原恒和
+  role: 制作人、株式会社宝可梦社长
+  unique_articles_count: 17
+  topics_covered_count: 10
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:generations+dev-cycle
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:spinoffs+outsourcing
+  - concept:stage-model
+  - concept:tcg+creatures
+  - concept:trade+cable-link
+  - concept:world-building+mythology
+  - concept:world-building+nature-and-bugs
+  articles:
+  - PKMN-0026
+  - PKMN-0028
+  - PKMN-0050
+  - PKMN-0077
+  - PKMN-0110
+  - PKMN-0118
+  - PKMN-0125
+  - PKMN-0636
+  - PKMN-0637
+  - PKMN-0642
+  - PKMN-0645
+  - PKMN-0655
+  - PKMN-0664
+  - PKMN-0703
+  - PKMN-1143
+  - PKMN-1154
+  - PKMN-1166
+- creator_name: 田尻智
+  role: 创始人、制作人、游戏总监
+  unique_articles_count: 9
+  topics_covered_count: 8
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:composing+cry-design
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:pokemon-design+art-direction
+  - concept:stage-model
+  - concept:trade+cable-link
+  - concept:world-building+nature-and-bugs
+  articles:
+  - PKMN-0038
+  - PKMN-0053
+  - PKMN-0098
+  - PKMN-0110
+  - PKMN-0146
+  - PKMN-0676
+  - PKMN-1063
+  - PKMN-1206
+  - PKMN-1214
+- creator_name: 岩田聪
+  role: 任天堂社长、技术顾问、社长问主持人
+  unique_articles_count: 10
+  topics_covered_count: 7
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:generations+dev-cycle
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:pokemon-design+art-direction
+  - concept:spinoffs+outsourcing
+  - concept:trade+cable-link
+  articles:
+  - PKMN-0026
+  - PKMN-0636
+  - PKMN-0637
+  - PKMN-0642
+  - PKMN-0645
+  - PKMN-0653
+  - PKMN-0654
+  - PKMN-0655-4
+  - PKMN-0664
+  - PKMN-1162
+- creator_name: 大森滋
+  role: 地图设计、游戏总监、策划、制作人
+  unique_articles_count: 7
+  topics_covered_count: 6
+  topics_covered:
+  - concept:generations+dev-cycle
+  - concept:hardware-limits+dev-cycle
+  - concept:pokemon-design+art-direction
+  - concept:stage-model
+  - concept:studio-culture+gear-project
+  - concept:world-building+mythology
+  articles:
+  - PKMN-0016
+  - PKMN-0090
+  - PKMN-0848
+  - PKMN-1002
+  - PKMN-1165
+  - PKMN-1348
+  - PKMN-1350
+- creator_name: 森本茂树
+  role: 战斗程序员、数值平衡总监、游戏总监
+  unique_articles_count: 10
+  topics_covered_count: 8
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:composing+cry-design
+  - concept:generations+dev-cycle
+  - concept:hardware-limits+dev-cycle
+  - concept:pokemon-design+art-direction
+  - concept:spinoffs+outsourcing
+  - concept:stage-model
+  - concept:trade+cable-link
+  articles:
+  - PKMN-0038
+  - PKMN-0053
+  - PKMN-0054
+  - PKMN-0104
+  - PKMN-0122
+  - PKMN-0149
+  - PKMN-0636
+  - PKMN-0637
+  - PKMN-1113
+  - PKMN-1123
+- creator_name: 海野隆雄
+  role: 图形总监、角色总监、总监
+  unique_articles_count: 5
+  topics_covered_count: 7
+  topics_covered:
+  - concept:generations+dev-cycle
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:pokemon-design+art-direction
+  - concept:trade+cable-link
+  - concept:world-building+mythology
+  - concept:world-building+nature-and-bugs
+  articles:
+  - PKMN-0001
+  - PKMN-0086
+  - PKMN-0650
+  - PKMN-1119
+  - PKMN-1200
+- creator_name: 西野弘二
+  role: 策划、数据设计、地图与参数设定
+  unique_articles_count: 4
+  topics_covered_count: 4
+  topics_covered:
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:pokemon-design+art-direction
+  - concept:trade+cable-link
+  articles:
+  - PKMN-0053
+  - PKMN-1063
+  - PKMN-1119
+  - PKMN-1131
+- creator_name: 河内丸武史
+  role: 策划、游戏总监（白金总监）
+  unique_articles_count: 2
+  topics_covered_count: 3
+  topics_covered:
+  - concept:composing+cry-design
+  - concept:generations+dev-cycle
+  - concept:world-building+mythology
+  articles:
+  - PKMN-0051
+  - PKMN-1138
+- creator_name: 岩尾和昌
+  role: 战斗系统策划、游戏总监、世界观编剧主创
+  unique_articles_count: 4
+  topics_covered_count: 3
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:studio-culture+gear-project
+  - concept:world-building+mythology
+  articles:
+  - PKMN-0015
+  - PKMN-0016
+  - PKMN-1007
+  - PKMN-1113
+- creator_name: 一之濑刚
+  role: 作曲家、音频程序员
+  unique_articles_count: 5
+  topics_covered_count: 3
+  topics_covered:
+  - concept:composing+cry-design
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  articles:
+  - PKMN-0060
+  - PKMN-0150
+  - PKMN-0310
+  - PKMN-0676
+  - PKMN-1139
+- creator_name: 首藤刚志
+  role: 动画初代总编剧、世界观哲学建构者、作家
+  unique_articles_count: 9
+  topics_covered_count: 3
+  topics_covered:
+  - concept:media-mix+anime
+  - concept:world-building+mythology
+  - concept:world-building+nature-and-bugs
+  articles:
+  - PKMN-0488
+  - PKMN-0491
+  - PKMN-0493
+  - PKMN-0500
+  - PKMN-0501
+  - PKMN-0532
+  - PKMN-0556
+  - PKMN-0559
+  - PKMN-1342
+- creator_name: 西田敦子
+  role: 角色设计师、图形设计师（皮卡丘/伊布之母）
+  unique_articles_count: 3
+  topics_covered_count: 6
+  topics_covered:
+  - concept:composing+cry-design
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:pokemon-design+art-direction
+  - concept:stage-model
+  - concept:trade+cable-link
+  articles:
+  - PKMN-0146
+  - PKMN-1063
+  - PKMN-1131
+- creator_name: 田谷正夫
+  role: 程序员、对战系统设计
+  unique_articles_count: 3
+  topics_covered_count: 2
+  topics_covered:
+  - concept:battle-system+balance
+  - concept:studio-culture+gear-project
+  articles:
+  - PKMN-0104
+  - PKMN-1024
+  - PKMN-1113
+- creator_name: 松岛贤二
+  role: 策划、图鉴文本撰写、世界观编剧主创
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:world-building+mythology
+  articles:
+  - PKMN-1007
+- creator_name: 久保雅一
+  role: 小学馆角色事业总括、媒介混合（Media Mix）总制片人、动画出品人
+  unique_articles_count: 2
+  topics_covered_count: 1
+  topics_covered:
+  - concept:media-mix+anime
+  articles:
+  - PKMN-0106
+  - PKMN-0704
+- creator_name: 汤山邦彦
+  role: 电视动画与剧场版总监督、电影视听语言与神兽决战空间美学奠基人
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:media-mix+anime
+  articles:
+  - PKMN-0023
+- creator_name: 小泽宗明
+  role: Ambrella（雨伞社）社长、总监
+  unique_articles_count: 2
+  topics_covered_count: 1
+  topics_covered:
+  - concept:spinoffs+outsourcing
+  articles:
+  - PKMN-0118
+  - PKMN-1160
+- creator_name: 富江慎一郎
+  role: Spike Chunsoft 编剧、策划
+  unique_articles_count: 2
+  topics_covered_count: 1
+  topics_covered:
+  - concept:spinoffs+outsourcing
+  articles:
+  - PKMN-0664
+  - PKMN-1159
+- creator_name: 山名学
+  role: Genius Sonority 社长、总监
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:spinoffs+outsourcing
+  articles:
+  - PKMN-0119
+- creator_name: 原田胜弘
+  role: 万代南梦宫制作人 / 《宝可拳》总制作人
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:spinoffs+outsourcing
+  articles:
+  - PKMN-1158
+- creator_name: 中畑虎也
+  role: SELECT BUTTON 代表取缔役 / 《Pokémon Sleep》总监兼制作人
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:spinoffs+outsourcing
+  articles:
+  - PKMN-1164
+- creator_name: 长岛敦
+  role: Creatures 董事、执行创意总监 / 宝可梦卡牌游戏开发总监
+  unique_articles_count: 3
+  topics_covered_count: 1
+  topics_covered:
+  - concept:tcg+creatures
+  articles:
+  - PKMN-1173
+  - PKMN-1174
+  - PKMN-1339
+- creator_name: 田中宏和
+  role: Creatures 原社长（现任顾问）、作曲家、APE 创始成员
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:tcg+creatures
+  articles:
+  - PKMN-0028
+- creator_name: 大山功一
+  role: Creatures 宝可梦卡牌游戏元祖规则创制人、艺术总监
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:tcg+creatures
+  articles:
+  - PKMN-1166
+- creator_name: 有田满弘
+  role: 宝可梦卡牌游戏初代首席插画师（初代喷火龙原画作者）
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:tcg+creatures
+  articles:
+  - PKMN-1166
+- creator_name: 赤羽卓美
+  role: Creatures 卡牌游戏制作室室长（宝可梦卡牌e 研发统括）
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:tcg+creatures
+  articles:
+  - PKMN-0113
+- creator_name: 森井Yuka
+  role: 立体黏土造型艺术家（宝可梦卡牌长期供稿插画师）
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:tcg+creatures
+  articles:
+  - PKMN-1107
+- creator_name: 尾上将之
+  role: 第一制作组负责人、程序员、《GIGA WRECKER》总监
+  unique_articles_count: 2
+  topics_covered_count: 1
+  topics_covered:
+  - concept:studio-culture+gear-project
+  articles:
+  - PKMN-0035
+  - PKMN-0090
+- creator_name: 渡边哲也
+  role: 开发一部部长、GEAR 机制制定推进者
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:studio-culture+gear-project
+  articles:
+  - PKMN-0737
+- creator_name: James Turner
+  role: 设计师、Gear Project 跨文化总监（《HarmoKnight》《TEMBO》）
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:studio-culture+gear-project
+  articles:
+  - PKMN-1023
+- creator_name: 栃木遥
+  role: 《宝可梦传说 阿尔宙斯》CG总监、《Pokémon LEGENDS Z-A》总监
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:studio-culture+gear-project
+  articles:
+  - PKMN-1002
+- creator_name: 吉田宏信
+  role: 《螺旋破坏者》总监、设计师
+  unique_articles_count: 1
+  topics_covered_count: 1
+  topics_covered:
+  - concept:studio-culture+gear-project
+  articles:
+  - PKMN-1205
+dialectical_axes:
+- axis_id: AXIS-01
+  topics:
+  - concept:hardware-limits+dev-cycle
+  - concept:stage-model
+  axis_name: 硬件机能与地理点阵映射
+  dialectic_explanation: Game Boy 8x8 Tile点阵与极其有限的ROM显存，迫使田尻智将町田田园的捉虫记忆高度抽象为网格化城镇与草丛分布，形成了初代极简凝练的探索空间感。
+- axis_id: AXIS-02
+  topics:
+  - concept:hardware-limits+dev-cycle
+  - concept:composing+cry-design
+  axis_name: 底层硬件架构与声音驱动手写
+  dialectic_explanation: GB 仅有4声道且无音频采样硬件，增田顺一手写底层汇编驱动、用噪声道模拟打击乐，并通过共享叫声基底波形与音高频移合成出151只宝可梦叫声。
+- axis_id: AXIS-03
+  topics:
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  axis_name: 硬件显示枷锁与高密度构词法
+  dialectic_explanation: GB 屏幕与内存限制导致的日文5文字片假名上限持续14年，倒逼团队采用极致浓缩的双词根拼合（Portmanteau）与谐音双关，奠定了命名学工业化标准。
+- axis_id: AXIS-04
+  topics:
+  - concept:hardware-limits+dev-cycle
+  - concept:world-building+nature-and-bugs
+  axis_name: 技术工程妥协与非暴力生态伦理
+  dialectic_explanation: “昏厥不死亡（ひんし）”与宝可梦中心系统的确立，既承载了田尻智保护儿童心灵的生命伦理，也是GB早期无法渲染复杂尸体与死亡循环的代码工程妥协。
+- axis_id: AXIS-05
+  topics:
+  - concept:stage-model
+  - concept:composing+cry-design
+  axis_name: 地理原型与环境声景学
+  dialectic_explanation: 从城都近畿关西雅乐到卡洛斯法式手风琴与合众爵士乐，增田顺一与音频团队将现实取材地的地理人文特质转化为标志性的游戏音乐意象。
+- axis_id: AXIS-06
+  topics:
+  - concept:composing+cry-design
+  - concept:world-building+nature-and-bugs
+  axis_name: 野生生境与生物叫声演化
+  dialectic_explanation: 宝可梦叫声设计遵循严格的自然生物学法则：昆虫振翅、鸟鸣与巨兽低吼的声学拟真，以及进化变声期与体型反比的频率声波规律。
+- axis_id: AXIS-07
+  topics:
+  - concept:composing+cry-design
+  - concept:naming
+  axis_name: 文化意象与视觉/声学表达的协同
+  dialectic_explanation: 从初始伙伴跨文化意象（西方/中国/日本）、全球命名平衡到基于硬件声波演化规律塑造出的宝可梦叫声特征，名称概念与听觉表现共同服务于宝可梦的鲜明辨识度。
+- axis_id: AXIS-08
+  topics:
+  - concept:stage-model
+  - concept:world-building+nature-and-bugs
+  axis_name: 现实地貌与物种生态系分布
+  dialectic_explanation: 关东平原的昆虫群落、北海道神奥的严寒雪原与曼哈顿合众的都市野生动物，现实地理气候直接决定了虚构宝可梦物种演化与生境分布。
+- axis_id: AXIS-09
+  topics:
+  - concept:world-building+nature-and-bugs
+  - concept:naming
+  axis_name: 食物链天敌共演与双关叙事互扣
+  dialectic_explanation: 铁蚁与熔蚁兽（クイタラン / 喰い足らん，意为吃不饱）的对偶命名，将自然界残酷的捕食竞争转化为充满幽默感的多重日语熟语双关。
+- axis_id: AXIS-10
+  topics:
+  - concept:stage-model
+  - concept:naming
+  axis_name: 地域文化语言与跨国本地化风暴
+  dialectic_explanation: 关西腔、法语借词、夏威夷语与全球7国语言同步发售中的跨国命名委员会审查，展现了地区文化特征在语言符号上的投射与全球化适应。
+- axis_id: AXIS-11
+  topics:
+  - concept:hardware-limits+dev-cycle
+  - concept:trade+cable-link
+  axis_name: 硬件异步死线与通信对战死守
+  dialectic_explanation: GB 串行通信接口极其脆弱，时钟异步丢包死机险些迫使程序员砍掉通信对战，但田尻智坚信“没有通信就不是宝可梦”，硬撑完成了对战与交换底层协议。
+- axis_id: AXIS-12
+  topics:
+  - concept:trade+cable-link
+  - concept:stage-model
+  axis_name: 物理空间社交与游戏地理互换
+  dialectic_explanation: 红绿双版本、七宝群岛与火红叶绿无线适配器（联合房间），将游戏世界里的版本独占与现实物理空间中的玩家相遇高度耦合。
+- axis_id: AXIS-13
+  topics:
+  - concept:trade+cable-link
+  - concept:world-building+nature-and-bugs
+  axis_name: 昆虫采集交换与通信进化机制
+  dialectic_explanation: 田尻智将童年捉虫时“用自己多捉的独角仙交换朋友的锹形虫”的经验转化为通信交换，并通过“通信进化”强制促成现实人际破冰。
+- axis_id: AXIS-14
+  topics:
+  - concept:trade+cable-link
+  - concept:naming
+  axis_name: 交换网络中的昵称符号学与全球品牌防波堤
+  dialectic_explanation: 通过通信交换，带着玩家自定义“昵称”的宝可梦进入对方主机成为情感纽带；出海时石原力保 Pikachu 全球统一音译，确保在跨国通信交换中不会产生符号认知断裂。
+- axis_id: AXIS-15
+  topics:
+  - concept:trade+cable-link
+  - concept:composing+cry-design
+  axis_name: 通信等待声学设计与红绿蓝黄存档蜂鸣彩蛋
+  dialectic_explanation: 在通信交换与对战握手时，增田顺一设计了专属的声波提示音；二世代甚至能根据连接主机的初代版本号播放不同的存档蜂鸣音微差，展现了通信工程与声音细节的极致结合。
+- axis_id: AXIS-16
+  topics:
+  - concept:generations+dev-cycle
+  - concept:hardware-limits+dev-cycle
+  axis_name: 硬件代际跃迁与底层数据结构重构
+  dialectic_explanation: 从初代 8 位 GB 极限到 GBA 32 位底层重构（个体值/性格/特性断代），再到 NDS 双屏与 3DS 3D 多边形管线重建，硬件技术跃迁始终是驱动宝可梦系统范式转移的根本原动力。
+- axis_id: AXIS-17
+  topics:
+  - concept:generations+dev-cycle
+  - concept:stage-model
+  axis_name: 地图架构从关东平原到开放世界帕底亚
+  dialectic_explanation: 代际演进伴随着游戏世界维度的不断释放：从初代 8x8 Tile 网格，到三四世代的倾斜 2.5D，再到阿尔宙斯与朱紫的完全无缝 3D 开放世界，体现了地理探索自由度与开发工期之间的代际平衡。
+- axis_id: AXIS-18
+  topics:
+  - concept:generations+dev-cycle
+  - concept:trade+cable-link
+  axis_name: 从操场线缆到全球云端宝可梦 HOME
+  dialectic_explanation: 通信代际演进见证了玩家连接范围的几何级数爆发：从一根物理铜线、手机适配器、GTS，到跨全世代存储中枢 Pokémon HOME，通信系统完成了从局域社交到全球资产跨代沉淀的进化。
+- axis_id: AXIS-019
+  topics:
+  - concept:battle-system+balance
+  - concept:hardware-limits+dev-cycle
+  axis_name: 初代数值公式草创、内存妥协与代码Bug之困
+  dialectic_explanation: 森本茂树在 1996 年仅有 15 属性的极小代码空间中从零构建战斗伤害与属性克制表，但受限于 Game Boy 单芯片计算与测试资源匮乏，留下了幽灵打超能 0x 无效、暴风雪 90% 命中且冰冻不可解冻等历史性代码 Bug，展现了初代技术妥协对后续三十年数值迭代的深远倒逼效应。
+- axis_id: AXIS-020
+  topics:
+  - concept:battle-system+balance
+  - concept:generations+dev-cycle
+  axis_name: 代际范式转移中的规则推倒重来与颠覆性重构
+  dialectic_explanation: 不同世代对对战底层逻辑的决断性重塑：第二世代拆分特攻特防并新增恶/钢克制超能；第四世代 DP 终结“属性决定物特”的十年旧制实现招式物特解耦；第六世代 XY 时隔 14 年加入妖精属性打破龙系绝对霸权并引入 Mega 进化翻盘机制，体现了宝可梦团队在代际跨越时敢于颠覆基础规则的勇气。
+- axis_id: AXIS-021
+  topics:
+  - concept:battle-system+balance
+  - concept:trade+cable-link
+  axis_name: 民间非公式通信野战到全球 VGC 规制化与 AI 电竞观赛
+  dialectic_explanation: 通信电缆为玩家对战提供了物理链路，从早期日本全国巡回赛中玩家自发发掘努力值、个体值与催眠/冻结条款，到官方正式建立 VGC 双打锦标赛规则，再到 2024 年官方推出 Pokémon Battle Scope AI 数据观赛系统，战斗系统完成了从“黑盒数值民间博弈”到“透明电竞大众观赏”的范式升华。
+- axis_id: AXIS-022
+  topics:
+  - concept:battle-system+balance
+  - concept:world-building+nature-and-bugs
+  axis_name: 拟真生物学生殖培育与严谨赛马数值模拟的结合
+  dialectic_explanation: 宝可梦的个体差异（个体值/努力值）与遗传育种（Breeding）机制，并非来自传统奇幻 RPG，而是森本茂树受 ASCII 赛马仿真游戏《德比骏马》启发，将赛马血统遗传、隐性属性与严密数值成长公式移植入宝可梦生物繁衍中，实现了“拟真生物感”与“硬核数值竞技”的奇妙交融。
+- axis_id: AXIS-023
+  topics:
+  - concept:pokemon-design+art-direction
+  - concept:hardware-limits+dev-cycle
+  axis_name: 纸张水彩手绘到黑白 4 色点阵的工艺翻译与剪影提炼
+  dialectic_explanation: 杉森建在纸张上用透明水彩完成角色原案，但必须在 Game Boy 仅有 4 阶灰度与 56×56 瓦片空间中手动逐点微调。这种极致的硬件约束倒逼出高度洗练的轮廓线条与剪影辨识度，确立了宝可梦视觉艺术的灵魂。
+- axis_id: AXIS-024
+  topics:
+  - concept:pokemon-design+art-direction
+  - concept:generations+dev-cycle
+  axis_name: 早期点阵手工根基向全 3D 骨骼渲染的视觉跃迁
+  dialectic_explanation: 从早期 2D 像素拼搭体验回忆（《Dots》企划）到 3DS《X·Y》迈入全 3D 时，团队全力对抗写实化冷硬感，通过轮廓线着色与动作打磨，让 3D 模型重现杉森建手绘插画的质感。
+- axis_id: AXIS-025
+  topics:
+  - concept:pokemon-design+art-direction
+  - concept:world-building+nature-and-bugs
+  axis_name: 恐龙怪兽硬核写实主义到女性视角可爱美学的交融
+  dialectic_explanation: 田尻智与早期主创的怪兽设计偏向冷硬写实的恐龙与甲虫，女设计师西田敦子的加入打破了硬核藩篱，将生活中的“大福”与长尾“松鼠”灵感注入皮卡丘等角色中，让宝可梦美术兼具了拟真自然感与跨越性别的顶级亲和力。
+- axis_id: AXIS-026
+  topics:
+  - concept:pokemon-design+art-direction
+  - concept:naming
+  axis_name: 视觉造型特征与双关命名语学的音形协同
+  dialectic_explanation: 西田敦子设计的皮卡丘鼓起蓄电的双颊与黄色身体，与西野弘二赋予的“Pika（闪烁）+ Chu（老鼠吱吱叫）”拟声词命名产生了完美的音形互振，展现了宝可梦角色设计中视觉剪影与语言双关的高度契合。
+- axis_id: AXIS-027
+  topics:
+  - concept:world-building+mythology
+  - concept:hardware-limits+dev-cycle
+  axis_name: 关都乡野微观抓虫童趣到神奥宇宙创世神学的叙事维度跃迁
+  dialectic_explanation: 初代宝可梦世界观脱胎于田尻智童年捉虫与乡郊探险，设定极其克制低魔；而第四世代 NDS 硬件算力与全球视野的拓展，促使增田顺一将其升华至掌管时间、空间、反物质与创世神的宏大宇宙神学体系。
+- axis_id: AXIS-028
+  topics:
+  - concept:world-building+mythology
+  - concept:generations+dev-cycle
+  axis_name: 古代战争叙事（三千年兵器）到平行分支（“另一个可能性的世界”）的范式演变
+  dialectic_explanation: 第六世代通过古王 AZ 与最终兵器探讨人类古代史与生死伦理；第七世代则在 USUM 中引入究极异兽与“另一个可能性的世界”平行分支展开，推动了宝可梦叙事维度的持续扩展。
+- axis_id: AXIS-029
+  topics:
+  - concept:world-building+mythology
+  - concept:battle-system+balance
+  axis_name: 神话崇高神圣性与竞技对战工具性的内在张力
+  dialectic_explanation: 在剧本与神学层面，神兽（如创世神阿尔宙斯、深层海流洛奇亚）是超越人类利益的大自然与宇宙支柱；然而在竞技对战系统中，它们被赋予种族值、个体值与招式搭配，受到规则限制（禁止级神兽），形成了崇高神格与严谨数理工具的奇妙张力。
+- axis_id: AXIS-030
+  topics:
+  - concept:world-building+mythology
+  - concept:world-building+nature-and-bugs
+  axis_name: 拟真自然泛灵生态到形而上哲学思辨的融合升华
+  dialectic_explanation: 第四世代前的神兽多为自然生态的守护神（如急冻鸟/闪电鸟/火焰鸟气候调节、洛奇亚海流、丰缘海陆平衡）；第五世代起，神话进一步升华至形而上的哲学道德层面（莱希拉姆与捷克罗姆的真实与理想、酋雷姆的虚无残骸），实现了生态泛灵论与形而上哲学的融合。
+- axis_id: AXIS-031
+  topics:
+  - concept:media-mix+anime
+  - concept:world-building+nature-and-bugs
+  axis_name: 现实动物消失、恐龙化石废案与纯粹生态乌托邦的建构
+  dialectic_explanation: 首藤刚志在剧场版废案中试图用真新镇出土中生代暴龙化石迫使作品直面现实动物灭绝之谜，而官方为维持拟真生态与全年龄乌托邦自洽，坚决抹去所有现实动物痕迹，确立了唯有人类与宝可梦共生的自洽生态体系。
+- axis_id: AXIS-032
+  topics:
+  - concept:media-mix+anime
+  - concept:composing+cry-design
+  axis_name: 掌机 8 位电子合成方波到声优人声情感化发声的视听革命
+  dialectic_explanation: 增田顺一在 Game Boy 仅有 4 声道极限下用方波模拟电子蜂鸣，而在跨媒介电视动画化时，汤山邦彦力排众议决定让所有宝可梦由人类专业声优配音，使皮卡丘等角色的叫声成为极具亲和力的国际文化符号。
+- axis_id: AXIS-033
+  topics:
+  - concept:media-mix+anime
+  - concept:world-building+mythology
+  axis_name: 剧场版深层海流母性神话与游戏创世宇宙神学的多维共振
+  dialectic_explanation: 首藤刚志在《洛奇亚爆诞》中将洛奇亚设计为平息男性三神鸟暴走的母性深层海流，而在第四世代主系列游戏中增田顺一将其升华至时间、空间与反物质维度的宇宙创世神学，二者在神圣超越性与人宠共生哲学上构成了跨媒介的深层互文。
+- axis_id: AXIS-034
+  topics:
+  - concept:spinoffs+outsourcing
+  - concept:hardware-limits+dev-cycle
+  axis_name: 外包救火移植与底层硬件算力极限的破壁
+  dialectic_explanation: 从Game Freak早期4人作坊无规格书的汇编泥潭，到HAL研究所岩田聪一周逆向工程解析并搭建N64全3D宝可梦竞技场，展现了外部技术专家如何帮助初生IP攻克主机算力代差与3D渲染门槛。
+- axis_id: AXIS-035
+  topics:
+  - concept:spinoffs+outsourcing
+  - concept:world-building+nature-and-bugs
+  axis_name: 役使捕捉视角到转生为宝可梦与野生生态快照的范式倒错
+  dialectic_explanation: 从主系列人类作为训练家捕获并役使宝可梦的客体视角，到Spike Chunsoft《不可思议迷宫》让玩家醒来直接变成宝可梦体验生灵喜怒哀乐，以及HAL《宝可梦快照》以非暴力的镜头捕捉野生生态捕食与嬉戏，完成了物种关系从支配到融入的哲学反转。
+- axis_id: AXIS-036
+  topics:
+  - concept:spinoffs+outsourcing
+  - concept:battle-system+balance
+  axis_name: 传统回合制数值博弈到即时格斗与Roguelike随机机制的类型突围
+  dialectic_explanation: 从主系列基于属性相性、速度线与招式威力的严密回合制数学模型，到万代南梦宫《宝可拳》基于帧数与场地/决斗双相位的格斗动作直觉，以及Chunsoft基于踩格子回合制与随机地牢生死风险的博弈重构，展示了宝可梦底层战斗语汇在不同类型工坊中的解构与新生。
+- axis_id: AXIS-037
+  topics:
+  - concept:tcg+creatures
+  - concept:hardware-limits+dev-cycle
+  axis_name: “宝可梦卡牌e”跨界光学硬件狂热实验与“成熟技术恰逢其时”的冷静复盘
+  dialectic_explanation: 2001年Creatures与奥林巴斯、HAL研究所耗时两年在实体纸牌两侧嵌入光学条形码并经历40°C洗牌耐久测试，赋予纸牌超越胜负的隐藏数据价值；但20年后石原恒和援引横井军平“成熟技术的水平思考”，反思超前硬件嫁接因脱离彼时市场成熟节奏而留憾，成为宝可梦实体媒介史上极诚实的技术时机标本。
+- axis_id: AXIS-038
+  topics:
+  - concept:tcg+creatures
+  - concept:trade+cable-link
+  axis_name: 手剪画纸桌面面对面共弈、《红·绿》同期破屏与《PTCG Pocket》数字触感回归
+  dialectic_explanation: 1995年石原恒和与大山功一从文具店剪裁厚画纸测试起步，与《红·绿》同在1996年率先将宝可梦带出Game Boy小屏幕，让人在桌面面对面交换与对战中建立连接；近三十年后的数字手游《PTCG Pocket》则回归“每日撕开两包纸牌”的指尖物理触感与九语言收集生态，实现了实体基因对数字端产品的反哺。
+- axis_id: AXIS-039
+  topics:
+  - concept:tcg+creatures
+  - concept:battle-system+balance
+  axis_name: 二十五年不动的基本规则骨架、3张奖赏卡高风险博弈与“持续制作”体制
+  dialectic_explanation: 长岛敦阐明PTCG二十五年坚守基础游玩框架以保障退坑回流与两代同桌，同时在《太阳＆月亮》TAG TEAM GX中以“气绝被取3张奖赏卡”重塑高风险攻防数学平衡；石原恒和进一步将其归结为Creatures每年多版本维系并动态再平衡的“持续制作”能力，并依靠体验语言化流程与玩家公认裁判共同体维系长青。
+- axis_id: AXIS-040
+  topics:
+  - concept:studio-culture+gear-project
+  - concept:generations+dev-cycle
+  axis_name: 潜行式《螺旋破坏者》、3人×3个月底层提案到第一制作组人才反哺
+  dialectic_explanation: 杉森建在2005年悄悄推进《螺旋破坏者》却暴露高层推动的疲劳教训，2011年起反向制度化为“3人×3个月”的GEAR自由立项规则，进而在2019年重组为优先度高于第二制作组的第一制作组（Gear Project），迫使单一程序员在小型原创项目中获得360度总监视野后再回流撑起次世代《宝可梦》交棒。
+- axis_id: AXIS-041
+  topics:
+  - concept:studio-culture+gear-project
+  - concept:hardware-limits+dev-cycle
+  axis_name: “全员拼搏冲锋”撞墙《X·Y》全3D危机到专设R&D技术中台与Unity多平台炼兵
+  dialectic_explanation: 直到3DS《X·Y》全面3D化才让依赖全员死磕的作坊惯性触顶，促成曾领衔GEAR首作的田谷正夫创设研究开发部（R&D）提前攻坚新硬件渲染与自动化；同期James Turner等依托Gear Project率Unity涉足PS4/Xbox One/Steam多平台试水，反向弥补了主系列长期绑定单一掌机所缺失的跨平台工程能力。
+- axis_id: AXIS-042
+  topics:
+  - concept:studio-culture+gear-project
+  - concept:pokemon-design+art-direction
+  axis_name: “禅问答”与“掀桌重做”磨砺、“无年功序列”实力主义及设计跨界逆向提案
+  dialectic_explanation: 从田尻—增田学习会延续至大森滋直击游玩本源的“禅问答”培训、模拟桌游死线前绝不妥协的“掀桌重做”，再到明确废除年功序列与官僚根回并设立Concept & Visual Studio，推动设计师与新人打破“按单出图”职能茧房，直接以“宝可梦坐哪把椅子”的全生态维度逆向驱动玩法创造。

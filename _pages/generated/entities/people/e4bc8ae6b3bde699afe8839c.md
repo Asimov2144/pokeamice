@@ -1,32 +1,15 @@
 ---
-title: "伊泽景胜 - 人物"
+layout: null
 permalink: "/entities/people/e4bc8ae6b3bde699afe8839c/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>人物</p>
-    <h2>伊泽景胜</h2>
-    <span>1 篇文章 · 0 条评注 · 2016</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/people/">返回人物索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2016 · interview_translation</p>
-  <h3><a href="/developer-interviews/pokemon-recruit/interview-pokemon-recruit-staff-izawa/">宝可梦公司官方员工特写01 伊泽景胜：卡牌事业部——让触碰宝可梦的人都成为善良温柔的人</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：伊泽景胜</title>
+<link rel="canonical" href="{{ '/people/yi-ze-jing-sheng/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/people/yi-ze-jing-sheng/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/people/yi-ze-jing-sheng/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/people/yi-ze-jing-sheng/' | relative_url }}">伊泽景胜</a>。</p></body></html>

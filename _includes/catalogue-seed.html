@@ -49,6 +49,14 @@ home page, /search/, and the global Ctrl+K search modal share /assets/js/catalog
     {% elsif post.layout == "gamefreak-director" or post.layout == "gamefreak-legacy-blog" %}{% assign card_kind = "blog" %}{% endif %}
     {% if post.categories contains "杂志特辑" %}{% assign card_kind = "feature" %}{% endif %}
     {% assign proof = post.workflow.proofreading | default: "" %}
+    {% assign item_lang = post.inv_source_lang | default: post.original_lang | default: post.source.language | default: post.source_language | default: "" | downcase %}
+    {% if item_lang == "" or item_lang == "unknown" %}
+      {% if archive_type == "gamefreak_director_column" or archive_type == "gamefreak_masuda_lineblog" or archive_type == "gamefreak_legacy_blog" %}
+        {% assign item_lang = "ja" %}
+      {% elsif post.layout == "original-article" or post.categories contains "长文分析" or post.categories contains "文档" %}
+        {% assign item_lang = "zh" %}
+      {% endif %}
+    {% endif %}
     {%- comment -%} work icons from _data/works.yml, parallel to filtered works {%- endcomment -%}
     {% assign work_icons = "" | split: "" %}
     {% assign filtered_works = "" | split: "" %}
@@ -114,6 +122,7 @@ home page, /search/, and the global Ctrl+K search modal share /assets/js/catalog
       "pages": {{ pages }},
       "hits": {{ site.data.popularity[post.url] | default: 0 }},
       "proof": {{ proof | jsonify }},
+      "lang": {{ item_lang | jsonify }},
       "source_record": {% if post.source_record == true or archive_type == "source_record" %}true{% else %}false{% endif %},
       "type": {{ type_label | jsonify }}
     }{% unless forloop.last %},{% endunless %}

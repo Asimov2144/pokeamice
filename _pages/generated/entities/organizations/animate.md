@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>Animate</h2>
-    <span>2 篇文章 · 0 条评注 · 2012</span>
+    <span>2 篇文章 · 2012</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,18 +22,15 @@ search: false
     <article class="resource-network-card">
   <p>2012 · gamefreak_director_column · 増田部長のめざめるパワー 第231回</p>
   <h3><a href="/gamefreak-director/entry-231/">[GameFreak部长专栏] 第231回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 大家好！ 昨天，也就是2012年12月16日（星期日），在 Animate 秋叶原店举办了签名会活动！ 非常感</span>
+  <span>增田顺一回顾2012年12月16日在 Animate 秋叶原店举办的签名会盛况，记录临时加开至三场、James Turner 绘制的宝可梦与《节奏猎人 和谐骑士》联动签名板、约180人集体合影及试玩交流。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2012 · gamefreak_director_column · 増田部長のめざめるパワー 第229回</p>
   <h3><a href="/gamefreak-director/entry-229/">[GameFreak部长专栏] 第229回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 太开心了！！ 签名会又一次确定举办啦！！ 2012年12月16日（周日）11点和14点，将在 Animate </span>
+  <span>增田顺一宣布将于2012年12月16日在 Animate 秋叶原店首次举办签名会，并即日起在推特通过话题标签征集关于《宝可梦》与《节奏猎人 和谐骑士》的提问。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

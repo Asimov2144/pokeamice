@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>事件</p>
     <h2>a-nation</h2>
-    <span>1 篇文章 · 0 条评注 · 2010</span>
+    <span>1 篇文章 · 2010</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/events/">返回事件索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第174回</p>
   <h3><a href="/gamefreak-director/entry-174/">[GameFreak部长专栏] 第174回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 ■这次是暑假照片特辑！ &lt;img src=&quot;/assets/images/gamefreak-director</span>
+  <span>增田顺一以22张照片回顾2010年夏天的充实行程，记录夏威夷岛宝可梦世界锦标赛（WCS）、环岛火山与咖啡烘焙见闻、莫纳克亚山登顶，以及回国后的《宝可梦☆星期天》录制、东京塔体验宝可梦搜寻号BW和a-nation音乐节现场。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

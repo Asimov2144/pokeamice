@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>事件</p>
     <h2>ARABAKI ROCK FEST.08</h2>
-    <span>1 篇文章 · 0 条评注 · 2008</span>
+    <span>1 篇文章 · 2008</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/events/">返回事件索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · それぞれのゴールデンウィーク</p>
   <h3><a href="/gamefreak-staff/entry-69/">【工作日志】2008年各自的黄金周</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 我是负责网站的カニ子（蟹子）。上周是黄金周！&lt;br 我向 GAME FREAK 的大家打听了一下：“都去哪儿玩了？干了些什么？” &lt;figure class=&quot;gf-legacy-image&quot;&lt;a href=&quot;/assets/images/gamefreak-legacy/staff/1</span>
+  <span>蟹子收集了德科、榎木、艺能、迪亚、拉彭、乔尼、斯蒂克、小星等同事的黄金周见闻，从合气道、手工、旅行到户外音乐节，展现员工们各具特色的假日生活。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

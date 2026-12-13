@@ -1,32 +1,15 @@
 ---
-title: "筑波大学 - 组织"
+layout: null
 permalink: "/entities/organizations/e7ad91e6b3a2e5a4a7e5ada6/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>组织</p>
-    <h2>筑波大学</h2>
-    <span>1 篇文章 · 0 条评注 · 2021</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/organizations/">返回组织索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2021 · interview_translation · SWITCH Vol.39 No.11（2021年11月号）特集 ポケモンミュージアム 2021「石原恒和 × 落合陽一 | エンターテインメントの未来」pp.076–079</p>
-  <h3><a href="/访谈翻译/翻译/媒体专访/scan-switch-2021-ishihara-ochiai-future/">《SWITCH》宝可梦25周年特别对谈：石原恒和 × 落合阳一「娱乐的未来」</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：筑波大学</title>
+<link rel="canonical" href="{{ '/entities/organizations/筑波大学/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/organizations/筑波大学/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/organizations/筑波大学/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/organizations/筑波大学/' | relative_url }}">筑波大学</a>。</p></body></html>

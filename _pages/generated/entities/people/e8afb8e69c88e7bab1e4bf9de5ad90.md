@@ -1,32 +1,15 @@
 ---
-title: "诸月纱保子 - 人物"
+layout: null
 permalink: "/entities/people/e8afb8e69c88e7bab1e4bf9de5ad90/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>人物</p>
-    <h2>诸月纱保子</h2>
-    <span>1 篇文章 · 0 条评注 · 2012</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/people/">返回人物索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2012 · interview_translation</p>
-  <h3><a href="/developer-interviews/pokemon-recruit/interview-tpc-employee-morotsuki/">宝可梦公司官方员工特写 诸月纱保子：授权企划部——小学生眼中的宝可梦工作与跨界无尽可能</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：诸月纱保子</title>
+<link rel="canonical" href="{{ '/people/zhu-yue-sha-bao-zi/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/people/zhu-yue-sha-bao-zi/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/people/zhu-yue-sha-bao-zi/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/people/zhu-yue-sha-bao-zi/' | relative_url }}">诸月纱保子</a>。</p></body></html>

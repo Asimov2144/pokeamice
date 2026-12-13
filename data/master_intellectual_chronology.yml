@@ -1,0 +1,705 @@
+version: 1.0.0
+title: 宝可梦 30 年核心思想与世界观演化全景编年表（Master Intellectual Chronology 1989-2026）
+description: 打通全站 12 大核心专题、120 条专题实证引文（覆盖 89 篇去重一手权威文献）与 28 篇跨越九大代际时代代表性文献的全景编年史数据库。以 9 大历史时代为主轴，系统刻画宝可梦从 1989 年 GB 雏形至 2026 年现代开放世界与多维生态共存的哲学范式、底层工程突破与世界观演化。
+updated_at: '2026-11-13'
+metadata:
+  timespan: 1989-2026
+  total_eras: 9
+  covered_generations: Gen 1 ~ Gen 9 & Legends Series
+  verified_literature_count: 89
+  core_pilot_topics: 12
+  schema_version: 1.0.0
+  verified_topic_citations: 120
+  chronology_representative_docs: 28
+eras:
+- era_id: ERA-01
+  timeframe: 1989-1996
+  era_name_zh: 创生与原点时代：硬件极限下的拟真虫趣与数据实体化
+  era_name_en: 'Dawn & Genesis: Real-world Entomology & Data Materialization under Severe Hardware Constraints'
+  primary_hardware: Game Boy (DMG-01, 8-bit Sharp SM83, 160x144, 4-shade monochrome, 4-channel sound, 1Mbit Cartridge)
+  representative_titles:
+  - 《宝可梦 红·绿》（1996-02-27）
+  - 《宝可梦 蓝》（1996-10-15 / 订阅限定）
+  - 《宝可梦 皮卡丘（黄）》（1998-09-12）
+  historical_context: 田尻智自 1989 年目睹 Game Boy 通信电缆顿悟立项，历经六年半马拉松开发。Game Freak 团队经历团队解散、资金见底断炊等至暗时刻，在宫本茂指导下确立双版本分工，森本茂树瞒着所有人压哨植入梦幻，最终引爆全球现象级巨浪。
+  philosophical_paradigm: 【生态乡愁与实体连接】：田尻智将东京都町田市童年捕虫、观察昆虫交配破茧的自然记忆，转化为对抗城市都市化水泥森林的虚构生态位；拒绝血腥杀戮，确立“昏厥（Faint）不死亡”与“一对一面对面敬意交换”的生命伦理。
+  technical_breakthroughs:
+  - 1Mbit（128KB）极小只读卡带内实现 151 只怪兽点阵与完整 RPG 开放世界地图存储
+  - GB 4 声道音频芯片（双矩形波+自发波+白噪音）汇编底层编程，以纯算法拟合 151 种生物叫声（增田顺一）
+  - Game Boy 串行通信电缆通信协议首创由格斗对抗拓展为双向安全数据交换机制
+  - 赛马模拟游戏（德比骏马）离散概率分布模型移植，确立个体值（DVs）、种族值与石头剪刀布克制原点（森本茂树）
+  game_design_evolution:
+  - 日文全称 5 片假名严苛字符限制，倒逼团队创立极限双关命名学（田尻智）
+  - 双版本出现率互斥机制，迫使单机无法全图鉴，将交换确立为核心游戏玩法
+  - 以西田敦子加入为契机，打破传统怪兽霸权审美，创立皮卡丘等以“圆润拟态与可爱共情”为核心的怪兽造型学
+  worldview_and_narrative: 以日本关东地区为地理原型的“关都地方”；没有神灵降世，以“神秘未解之野生生物”与“人与伙伴的共同成长”为基底，构建起真新镇至石英高原的线性城镇公路网络。
+  key_figures_and_governance: 田尻智（总监/世界观）、增田顺一（副总监/程序员/音乐）、杉森建（艺术总监/全151插画）、森本茂树（对战程序员/梦幻）、西野弘二（地图数据/数值）、石原恒和（制作人/Creatures）。
+  supporting_literature:
+  - id: PKMN-0146
+    title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+    docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+    publication_date: '1996-04-05'
+    evidence_type: magazine_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: このゲームは、僕がゲームフリークを会社として設立したばかりの頃に企画書を書いていますから、完成までに6年かかったことになります。もちろん、そのあいだにもいくつか他のゲームを作るために『ポケットモンスター』の作業を休んでいる期間もありました。ですから、実際に作業をしていたのは、最初の1年と、最後の3年間ぐらいでしょうか。それでも4年かかってますが(笑)。
+      zh: 这款游戏的企划书，是我刚成立GAME FREAK这家公司的时候写的，算起来到完成一共花了6年。当然，这期间也有为了制作其他游戏而暂时放下《宝可梦》的时候。真正投入开发的，大概是第一年和最后三年吧。即使如此也花了4年（笑）。
+    source_id: PKMN-0146
+    source_title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+    citation_focus: 田尻智、杉森建、增田顺一、森本茂树、太田健程、渡边哲也、西野弘二、西田敦子、藤原基史等《宝可梦 红·绿》开发人员回顾历时约 6 年（实际投入作业约 4 年）的开发历程；涉及战斗画面从纯文字到等级与体力条的演变、以道路连接城镇的地图设计、通信交换与对战系统加入，以及任天堂建议推出红·绿双版本并增容 RAM 等核心史料。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-shodai-zukan-1996-staff-interview/
+  - id: PKMN-0053
+    title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
+    docs_url: /interviews/2000-07-01-interview-nom-genesis-gamefreak.html
+    publication_date: '2000-07-01'
+    evidence_type: official_web_magazine
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: サイドン、ピッピ、ラプラスなどですね。もともと、ポケモンというものは人と一緒に暮らしていて、人の暮らしを便利にするものだという設定があったんです。だから、初期のモンスターは、荷物を運ぶから怪獣っぽかったり、人を乗せて海を渡るから船っぽかったり、そういう暮らしに根ざした理由づけがありました。ピッピはペットですね。
+      zh: 钻角犀兽、皮皮、拉普拉斯这些。原本宝可梦的设定就是与人共同生活、让人们的生活更加便利的存在。所以早期的怪兽，有的因为要搬运货物而长得像怪兽，有的因为要载人渡海而形似船只，都是基于这种生活需求来设定的。皮皮就是宠物。
+    source_id: PKMN-0053
+    source_title: 任天堂官方杂志NOM专访 GAME FREAK 主创：孕育《宝可梦》的男人们（初代红绿开发秘史）
+    citation_focus: N.O.M 专访 GAME FREAK 核心主创（增田顺一、杉森建、森本茂树、渡边哲也、西野弘二）：确认早期围绕“与人共同生活”构想了钻角犀兽、皮皮、拉普拉斯等宝可梦；披露约 10 人设计团队最终定型 151 只、游戏目标从传统 RPG 转向完成图鉴，以及增田顺一谈属性机制中途加入、西野弘二调校等级平衡与稀有度、森本茂树谈剧本委托等开发秘史。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/interview-nom-genesis-gamefreak/
+  - id: PKMN-0098
+    title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
+    docs_url: /interviews/1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak.html
+    publication_date: '1999-11-22'
+    evidence_type: magazine
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: Yes, this was done on purpose. Mew was not originally included in the games for people to acquire. You had to get it from interacting with Game Freak or Nintendo. There were 150 characters, and Mew was number 151. You can't ever get a Mew without trading for it. It created a myth about the game, that there was an invisible character out there. Someone gives me Mew, then I give Mew to you, then you pass it on. Introducing a new character like that created a lot of rumors and myths about the game. It kept the interest alive.
+      zh: 是的，这是有意为之。梦幻最初并未设计为玩家可在游戏中正常获得。你必须通过与 GAME FREAK 或任天堂互动才能得到它。游戏中有150只宝可梦，而梦幻是第151只。不通过交换，你永远无法得到梦幻。这为游戏创造了一个传说，即存在一个看不见的角色。有人给我梦幻，我再给你，你再传下去。以这种方式引入新角色，制造了许多关于游戏的传闻和神话，保持了玩家的兴趣。
+    source_id: PKMN-0098
+    source_title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
+    citation_focus: 田尻智向《时代周刊》讲述童年町田捕虫经验、看到 Game Boy 连接线传递俄罗斯方块数据时浮现“活生生昆虫穿梭”的顿悟、“只有昏厥没有死亡”的非暴力游戏哲学，以及刻意将梦幻作为第 151 只隐藏宝可梦、仅通过与官方或玩家交换制造传闻与长久兴趣的构想。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-time-satoshi-tajiri-ultimate-game-freak/
+  - id: PKMN-0104
+    title: Denfami 独家专访 GAME FREAK 铁三角 × 薗部博之：森本茂树 × 田谷正夫 × 一之濑刚大谈赛马游戏精髓与独创游戏研发经
+    docs_url: /interviews/2016-04-18-interview-denfami-sonobe-gamefreak-morimoto.html
+    publication_date: '2016-04-18'
+    evidence_type: media_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 大変に共感します。『ポケモン』にバトル検定という、プレイヤーのバトルを評価して得点を出す施設があるんですけど、その最高得点は僕にも絶対に計算できないし、たぶんユーザーも計算できていないはずなんですよ。そういうものを作ると、さぁ最高点はどこまで行くんだろうと、こっちもワクワクするわけですよ。逆に最高点の理論値がわかっていると、なんだか興ざめしてしまいます。それはユーザーも同じですよね。
+      zh: 我非常能理解。在《宝可梦》里有一个叫对战检定（Battle Test）的设施，会对玩家的对战进行评价并给出分数，但那个最高分我自己绝对算不出来，恐怕玩家也算不出来。做出这种东西之后，就会想“最高分到底能到多少呢”，我们这边也会兴奋起来。反过来，如果最高分的理论值是已知的，那就有点扫兴了。玩家也是一样的吧。
+    source_id: PKMN-0104
+    source_title: Denfami 独家专访 GAME FREAK 铁三角 × 薗部博之：森本茂树 × 田谷正夫 × 一之濑刚大谈赛马游戏精髓与独创游戏研发经
+    citation_focus: ParityBit 薗部博之与 GAME FREAK 田谷正夫、一之濑刚、森本茂树对谈：追溯 1991 年《最佳赛马·德比骏马》仅以速度、耐力、胜负根性、气性四项参数构筑配种与调教系统的经验；森本茂树结合《宝可梦》对战检定等系统共鸣指出，“连开发者自己都无法轻言算尽隐藏理论最高值”的设计才能持续保持玩家探索与兴奋感。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-denfami-sonobe-gamefreak-morimoto/
+  cross_topic_resonances:
+  - topic_id: concept:hardware-limits+dev-cycle
+    resonance_summary: 初代 6 年技术妥协与 1Mbit 极限压缩直接催生了宝可梦底层系统架构与梦幻传奇。
+  - topic_id: concept:trade+cable-link
+    resonance_summary: 通信电缆不仅是外设硬件，更是田尻智将数据升华为有生命实体的社交契约。
+  - topic_id: concept:world-building+nature-and-bugs
+    resonance_summary: 田尻智童年昆虫采集与完全变态生物学直接奠定了全系列捕获、进化与昏厥伦理。
+  dialectical_tensions:
+  - 极度严苛的卡带硬件容量（1Mbit）与试图容纳整个自然生物图鉴（151只）的宏大野心之间的技术张力
+  - 传统 RPG“打倒/消灭敌人”的既有范式与“捕获/培育/交换伙伴”生命伦理之间的哲学张力
+- era_id: ERA-02
+  timeframe: 1996-2001
+  era_name_zh: 膨胀与规范化时代：跨代兼容伦理与世界观叙事确立
+  era_name_en: 'Expansion & Canonization: Cross-generational Compatibility Ethics & Mythological Narrative Foundation'
+  primary_hardware: Game Boy Color (CGB-001, 8-bit, 32,768-color palette, 8Mbit Cartridge, Built-in Real-time Clock RTC)
+  representative_titles:
+  - 《宝可梦 金·银》（1999-11-21）
+  - 《宝可梦 水晶版》（2000-12-14）
+  - 《宝可梦竞技场》系列（1998~2000 / N64）
+  historical_context: 第二世代历经三年半艰难研发，团队在从 GB 向 GBC 过渡、251 只全彩色点阵绘制与异色系统实装中濒临代码危机。岩田聪以技术顾问身份亲撰数据压缩工具并在一周内将对战系统移植至 N64，奇迹般在 8Mbit 卡带中塞入了城都与关都两块完整大陆，创造了系列史上最庞大的一作。
+  philosophical_paradigm: 【时间流逝与记忆不灭】：引入昼夜交替与星期系统，让虚拟世界时间与现实生活秒针同步；确立“绝不背叛玩家此前所倾注心血与时间”的伦理底线，通过“时光胶囊”让初代伙伴跨越代际继续同行。
+  technical_breakthroughs:
+  - 卡带集成内置硬件实时时钟（RTC），实现游戏世界随现实日光无缝流转的昼夜昼景与星期事件系统
+  - 岩田聪亲撰专用高压缩比二进制算法，释放超 50% ROM 空间，使城都地图通关后重返关都成为可能
+  - “时光胶囊（Time Capsule）”跨代双向向下兼容数据传输协议，实现跨软硬件代际的双向数据安全转换
+  - GBC 56 色同显与 251 只宝可梦异色（Shiny）闪光点阵数据生成算法
+  game_design_evolution:
+  - 引入“恶”与“钢”两大全新属性，手术式切除初代超能力属性一家独大的数值毒瘤
+  - 特攻与特防分立（由初代统一的“特殊”拆分），彻底重塑属性相克与战术博弈纵深
+  - 宝可梦携带道具系统与培育生蛋（Egg Groups / 遗传招式）确立，深层竞技基因全面成型
+  - 首创宝可梦出场动态骨骼点阵动画（水晶版）
+  worldview_and_narrative: 以日本近畿关西地区（京都、奈良、大阪、神户）为原型的“城都地方”；首度引入历史文化与神话传说体系——铃铛塔、烧焦塔、凤王、洛奇亚与三圣兽（雷公/炎帝/水君），首藤刚志剧场版《洛奇亚爆诞》与游戏设定深度互哺。
+  key_figures_and_governance: 增田顺一（总监/副制作人/音乐）、田尻智（执行制作人）、石原恒和（制作人）、岩田聪（任天堂技术救场顾问）、首藤刚志（动画总编剧）、赤羽卓美（PTCG卡牌）。
+  supporting_literature:
+  - id: PKMN-0054
+    title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
+    docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
+    publication_date: '2000-07-01'
+    evidence_type: official_web_magazine
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: カラーになったことで、プログラム的にも新しい工夫が必要になったんですよ。ポケモンのマップというのは、町ごとに独立しているのではなくて、ゲーム上ではひとつづきのエリアになっていますよね？　ですから、主人公が道路を歩いているうちに、次の町のグラフィックや、次に出会うポケモンたちのデータを読み込まなくてはいけないんです。今回、カラーになったことで町ごとに屋根の色を変えているのですが、その切り替わりがユーザーにわからないようにしなくてはならない。そこで、町の入口にゲートなどを作って、その間にデータを読み込むようにしているんです。
+      zh: 渡边哲也（程序员）因为变成了彩色，程序方面也必须下新的功夫。宝可梦的地图并不是每个城镇各自独立的，在游戏里是一整片连贯的区域，对吧？因此，主角走在道路上时，就必须读取下一个城镇的图形以及接下来会遇到的宝可梦数据。这次因为彩色化，每个城镇的屋顶颜色都不一样，但必须让玩家察觉不到这种切换。于是我们就在城镇入口设置关卡之类的东西，在那期间进行数据读取。
+    source_id: PKMN-0054
+    source_title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
+    citation_focus: 渡边哲也、增田顺一、杉森建、森本茂树与西野弘二回顾以关西为原型的《宝可梦 金·银》开发历程：攻克从黑白迈向 GBC 彩色化的技术难关，借助城镇入口门闸过渡实现连贯地图的屋顶换色与数据读取，并实现昼夜亮度与音乐差异、训练家设定及梦幻/树才怪等幕后秘闻。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-nom-gold-silver-gamefreak/
+  - id: PKMN-0637
+    title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
+    docs_url: /interviews/2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium.html
+    publication_date: '2009-09-04'
+    evidence_type: official_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 『金・銀』が発売されたとき「これでやっと自分の肩の荷が下りた」と思いましたね。ずっと『金・銀』というゴールをめざしてやってきて、ようやく『赤・緑』からつながる、いちばん大きなシリーズをしっかりつくることができたということで、田尻さんに対しても、「僕は責任を果たしたよね」と言ったくらいなんですよ。
+      zh: 《金·银》发售的时候，我想：“这下总算能卸下肩上的担子了。”一直以来都以《金·银》为目标努力着，终于成功制作出了从《赤·绿》延续下来的最大系列，所以甚至对田尻先生说过：“我算是尽到责任了吧。”
+    source_id: PKMN-0637
+    source_title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
+    citation_focus: 石原恒和回忆以《金·银》为阶段性集大成目标倾注全力；因容量与人手告急，时任 HAL 研究所社长的岩田聪亲自编写高性能数据压缩工具，不仅容纳城都还成功塞入关都地图，并在无明确规格说明的情况下于一周内参考森本茂树的源码将初代对战系统移植至 N64《宝可梦竞技场》。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium/
+  - id: PKMN-0556
+    title: '[访谈翻译] 首藤刚志动画创作手记 第210回：“幻之宝可梦电影第三弹……化作泡影”（暴龙化石苏醒横扫真新镇、宝可梦世界消失的动物与拟人化戏剧哲学拷问）'
+    docs_url: /interviews/2010-02-03-interview-takeshi-shudo-pokemon-memoir-ch210.html
+    publication_date: '2010-02-03'
+    evidence_type: memoir_serialization
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: ポケモンと人間しか動物のいない、いわば「ポケモン」ゲームが構築した架空の世界に、実在した中生代の恐竜ティラノサウルスの化石が発見される。
+      zh: 在只有宝可梦和人类这两种动物、可以说是《宝可梦》游戏所构筑的架空世界里，发现了真实存在过的中生代恐龙——霸王龙的化石。
+    source_id: PKMN-0556
+    source_title: '[访谈翻译] 首藤刚志动画创作手记 第210回：“幻之宝可梦电影第三弹……化作泡影”（暴龙化石苏醒横扫真新镇、宝可梦世界消失的动物与拟人化戏剧哲学拷问）'
+    citation_focus: 首藤刚志公开曾酝酿半年但最终被否决的“幻之剧场版第三弹”大纲：受霸王龙化石“苏”启发，构想在真新镇周边发掘出真实中生代霸王龙化石并苏醒，以冲击只有宝可梦与人类的虚构世界观，借“宝可梦本质是拟人化存在”拷问“我所生存的世界究竟为何物”。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch210/
+  cross_topic_resonances:
+  - topic_id: concept:generations+dev-cycle
+    resonance_summary: 《金·银》三年半研发树立了跨代软硬件过渡、旧世代兼容与容量救场的技术范本。
+  - topic_id: concept:stage-model
+    resonance_summary: 从关都（现代工业/东京）迈向城都（古典京都/关西），确立了以现实文化地理构筑虚拟世界的双城格局。
+  - topic_id: concept:world-building+mythology
+    resonance_summary: 凤王与洛奇亚的信仰传说，标志着宝可梦世界观从单纯的野生物种观察跃迁至神话信仰叙事。
+  dialectical_tensions:
+  - “石原恒和认为《金·银》是宝可梦最终收官之作”的心理定势与庞大商业帝国要求无限延续之间的战略张力
+  - 游戏纯粹数据表现（电子点阵）与动画/剧场版高涨的情感拟人化表达之间的视听张力
+- era_id: ERA-03
+  timeframe: 2002-2005
+  era_name_zh: 现代化与竞技成熟时代：自然天择、全32位架构与开拓区博弈
+  era_name_en: 'Modernization & Competitive Depth: Natural Selection, 32-bit Architecture & Battle Frontier Strategy'
+  primary_hardware: Game Boy Advance (AGB-001, 32-bit ARM7TDMI, 240x160, 32,768 colors, Direct Sound DMA, Wireless Adapter)
+  representative_titles:
+  - 《宝可梦 红宝石·蓝宝石》（2002-11-21）
+  - 《宝可梦 火红·叶绿》（2004-01-29）
+  - 《宝可梦 绿宝石》（2004-09-16）
+  historical_context: 增田顺一全面接棒出任游戏总监，石原恒和统筹株式会社宝可梦。硬件全面迈入 32 位元 ARM 架构，因底层数据结构重构导致首次无法向前直接通信，团队以极致的画面、自然天气系统与对战开拓区证明新生代 Game Freak 的独立自持能力。
+  philosophical_paradigm: 【自然天择与生物相克】：远赴屋久岛与九州实地采风，确立以“人与自然、陆地与海洋的大平衡”为哲学命题；抛弃静态数值，确立“特性（Abilities）”与“性格（Natures）”让每只个体具备生物天生禀赋与生理特异性。
+  technical_breakthroughs:
+  - 32 位架构全面重写宝可梦底层数据：确立 0-31 个体值（IVs）与 510 努力值（EVs）现代数值根基
+  - 引入 GBA 无线通信适配器（Wireless Adapter），首次摆脱物理通信线缆束缚，实现群聚社交交互
+  - Direct Sound DMA 软音源实装，利用 8 个硬件通道合成交响铜管乐与动态环境声波（增田顺一）
+  - 双打对战（Double Battles）底层算法实装，彻底打开竞技博弈的组合连携空间
+  game_design_evolution:
+  - 对战开拓区（Battle Frontier）首创 7 大差异化博弈设施，彻底剥离等级压制，确立纯粹战术深度（森本茂树）
+  - 性格修正（25 种性格影响 1.1x/0.9x 数值）与特性系统实装，使对战从纯招式克制演进为底层生态博弈
+  - 华丽大赛（Contest）系统登场，开辟战斗以外展现宝可梦美感与状态的平行评价体系
+  worldview_and_narrative: 以日本九州岛为原型的“丰缘地方”；构筑超古代大地（古拉顿）、海洋（盖欧卡）与天空（烈空坐）的创世神话，熔岩队与海洋队展现极端环保主义与人定胜天的意识形态对立。
+  key_figures_and_governance: 增田顺一（游戏总监/作曲）、杉森建（艺术总监）、森本茂树（对战系统总监）、一之濑刚（声音程序）、石原恒和（宝可梦会社社长）。
+  supporting_literature:
+  - id: PKMN-1134
+    title: Nintendo DREAM 2003：增田顺一、杉森建谈《红宝石·蓝宝石》
+    docs_url: /interviews/2003-02-21-scan-ndream-084-ruby-sapphire-interview.html
+    publication_date: '2003-02-21'
+    evidence_type: magazine_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 僕は実家が横浜なんですけど、両親が2人とも九州出身なんですよ。それで、夏休みに九州に行ってたときの感覚がこのゲームに結びついてるんですね。
+      zh: 我家在横滨，但父母两人都是九州出身。所以，暑假去九州时的感觉就和这款游戏联系在了一起。
+    source_id: PKMN-1134
+    source_title: Nintendo DREAM 2003：增田顺一、杉森建谈《红宝石·蓝宝石》
+    citation_focus: 增田顺一与杉森建在《红宝石·蓝宝石》发售后详述以日本九州为原型构筑丰缘地区的灵感来源（二人自身或双亲出身九州、将童年暑假赴九州的感受融入地图），并谈及道馆馆主与四天王强度调整、序盘集中投放新宝可梦及四人通信、华丽大赛等核心要素。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-084-ruby-sapphire-interview/
+  - id: PKMN-0122
+    title: 任天堂官方网络杂志 N.O.M 特辑：宝可梦总力特集——《宝可梦 绿宝石》游玩报告、宝可梦的历史与最新资讯
+    docs_url: /interviews/2004-09-01-interview-nom-emerald-battle-frontier-evolution.html
+    publication_date: '2004-09-01'
+    evidence_type: official_web_magazine
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: ９月16日に発売される『ポケットモンスター エメラルド』は、ホウエン地方が舞台。『ポケットモンスター ルビー・サファイア』でもホウエン地方が舞台だったけど、新たなエピソードや遊び方、登場人物、また新たなエリアである『バトルフロンティア』の登場などで大きくスケールアップ。これまでシリーズをプレイしてきた人はもちろん、これを入り口にしてポケモンの世界に入れば、これ以上ないほどにポケモンの魅力がわかるはず。と、わたくしコンドーもいまから大変に期待しています。
+      zh: 9月16日发售的《宝可梦 绿宝石》以丰缘地方为舞台。《宝可梦 红宝石·蓝宝石》的舞台也是丰缘地方，但本作有了新的剧情、新的玩法、新的登场人物，还有新区域“对战开拓区”登场，规模大大升级。一直玩本系列的人自不必说，以此为入口进入宝可梦世界的人，也一定能充分体会到宝可梦的魅力。我近藤现在就非常期待。
+    source_id: PKMN-0122
+    source_title: 任天堂官方网络杂志 N.O.M 特辑：宝可梦总力特集——《宝可梦 绿宝石》游玩报告、宝可梦的历史与最新资讯
+    citation_focus: 任天堂官方网络杂志 N.O.M No.74 特辑梳理自 1996 年《红·绿》以来各作沿革与幻之宝可梦历程，并通过编辑长的《宝可梦 绿宝石》实机游玩报告介绍 2 对 2 双打对战、熔岩队与海洋队再现、树果培育、导航器“登录通话”以及核心升级舞台“对战开拓区”等新要素。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/官方档案/访谈翻译/interview-nom-emerald-battle-frontier-evolution/
+  - id: PKMN-1119
+    title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+    docs_url: /interviews/2004-03-21-scan-ndream-108-frlg-developer-interview.html
+    publication_date: '2004-03-21'
+    evidence_type: magazine_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 「Fレッド・Lグリーン」は『ルビー・サファイア』の制作が終わってつくりはじめたんですが、その時点では、ずっとGBAケーブルを使うことを考えていたんです。ところが去年、任天堂の岩田社長と(株)ポケモンの石原社長と話をしていると、ジャジャジャーン！って「ワイヤレスアダプタ」を出されて、「やらない？」って。ワイヤレスアダプタを使えば面白くなるのは確かなことだとは考えたんですが、自分の中では、それがなくても結構なウリを入れることができると思ってたんですよ。
+      zh: 《火红·叶绿》是在《红宝石·蓝宝石》制作结束后开始做的，那时一直考虑的是使用GBA连接线。可是去年，和任天堂的岩田社长以及株式会社宝可梦的石原社长聊天时，他们锵锵锵！地拿出了「无线适配器」，问我们「做不做？」。用无线适配器肯定会变得更有趣，这一点我确信，但我自己觉得，就算没有它，也能加入相当多的卖点。
+    source_id: PKMN-1119
+    source_title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+    citation_focus: 增田顺一、渡边哲也、西野弘二、海野隆雄与近藤孝直回顾《火红·叶绿》开发始末：最初计划沿用 GBA 通信线，但在岩田聪社长与石原恒和社长拿出“无线适配器”后顺势打造“联盟交谊厅（ユニオンルーム）”，结合梗概功能与易懂性设计重塑无线社交与重制体验。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-108-frlg-developer-interview/
+  cross_topic_resonances:
+  - topic_id: concept:battle-system+balance
+    resonance_summary: 特性、性格与努力值/个体值现代数据结构在 GBA 时期正式确立，构筑了后世 20 年竞技博弈的基本盘。
+  - topic_id: concept:composing+cry-design
+    resonance_summary: 增田顺一与一之濑刚利用 GBA 硬件音源与铜管交响乐，创造了兼具狂野自然感与电子厚重感的音乐风格。
+  - topic_id: concept:stage-model
+    resonance_summary: 九州几何旋转与屋久岛雨林采风，奠定了宝可梦以“微观生态群落”构建大型开放岛屿的原型法。
+  dialectical_tensions:
+  - 底层数据结构彻底重构带来的“无法与前两代卡带直接通信”的历史断代阵痛，与必须在第三世代建立自洽新生态之间的矛盾
+  - 单机流程通关的低门槛友好性与对战开拓区近乎残酷的硬核战术门槛之间的受众分层
+- era_id: ERA-04
+  timeframe: 2006-2009
+  era_name_zh: 宇宙终极演进与神话巅峰时代：时空创世、全球Wi-Fi与物特分流
+  era_name_en: 'Cosmological Pinnacle & Dual Screen: Creation Myths, Global Wi-Fi GTS & Physical/Special Split'
+  primary_hardware: Nintendo DS (NTR-001, Dual ARM9/ARM7 CPUs, Dual 256x192 Displays, Touchscreen, Built-in Wi-Fi 802.11b)
+  representative_titles:
+  - 《宝可梦 钻石·珍珠》（2006-09-28）
+  - 《宝可梦 白金》（2008-09-13）
+  - 《宝可梦 心金·魂银》（2009-09-12）
+  historical_context: 宝可梦诞生十周年纪念节点，任天堂 NDS 双屏触控与 Wi-Fi 无线网络掀起全球软硬件普及风暴。增田顺一以“究极的宝可梦”为口号，将世界观直接拉升至宇宙起源高度，全球 GTS 交换让地球各端的训练家实现真正跨国互通。
+  philosophical_paradigm: 【创世神学与存在之维】：系统性构建宝可梦宇宙创世哲学——时间（帝牙卢卡）、空间（帕路奇亚）与反物质平衡（骑拉帝纳），阿尔宙斯千手创世；神奥各地石板神话与图书馆古籍，首次将宝可梦叙事升华为古典形而上学神学体系。
+  technical_breakthroughs:
+  - 利用 NDS 内置 Wi-Fi 芯片实装全球交换系统（GTS / Global Terminal），首次实现全球跨大洋异步点对点交换
+  - 物理·特殊招式彻底从“属性绑定”中解绑，按招式物理接触性质（Contact）逐一重构判定算法
+  - 双屏触控交互（下屏宝可表 Pokétch / 菜单常驻），开创下屏战术信息监控与上屏战斗演出的双重视界
+  - 微观 3D 渲染多边形地貌与 2D 精致角色点阵的混合 2.5D 引擎架构成熟
+  game_design_evolution:
+  - 物特分流使得巨牙鲨、暴鲤龙、雷伊布等大量此前被属性机制锁死潜力的宝可梦迎来新生，对战环境爆发式扩容
+  - 地下通道（Underground）实装无线多人联机挖掘化石与秘密基地交互
+  - 个体值（IVs）判定师、红线与力量之链等繁育道具逐步登上历史舞台，硬核竞技社群迎来全球化繁荣
+  worldview_and_narrative: 以日本北海道为原型的“神奥地方”，引入冠凤镇、殿陀山等崇高雪山与古代遗迹；银河队赤日提出“剥离人类不完美的情感、创造无心的新宇宙”之虚无主义理念，与守护人类情感的三圣菇（由克希/艾姆利多/亚克诺姆）形成哲学对立。
+  key_figures_and_governance: 增田顺一（总监/世界观设定）、杉森建（艺术总监）、森本茂树（对战系统）、河内丸武史（白金总监）、岩田聪（任天堂社长）。
+  supporting_literature:
+  - id: PKMN-0125
+    title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神话世界观与Wi-Fi革命）
+    docs_url: /interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori.html
+    publication_date: '2006-10-01'
+    evidence_type: official_web_magazine
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: かなり増えていますよ。当然いままでのわざもタイプの見直しも行っていますし、わざの全体的なバランスも調整しています。今回は究極をめざすということでバトルにおける全体のバランスも究極となっています。当然ゲームボーイアドバンスで連れてくるポケモン達のわざにも修正が入ります。
+      zh: 增加了很多哦。当然，以前的招式也重新看了一遍，属性也重新调整过，招式的整体平衡也调了。这次目标是做到究极，所以对战的整体平衡也做到了究极。当然，从Game Boy Advance带过来的宝可梦，它们的招式也会被修正。
+    source_id: PKMN-0125
+    source_title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神话世界观与Wi-Fi革命）
+    citation_focus: 石原恒和、增田顺一与杉森建围绕 Nintendo DS《钻石·珍珠》阐述“究极”与十周年集大成主题：结合神话世界观、物理/特殊招式分家与整体平衡重调，并实装地下世界、任天堂 Wi-Fi 连接、语音聊天及从 GBA 历代传回宝可梦（招式相应修正）等跨代功能。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/interview-nom-dp-ishihara-masuda-sugimori/
+  - id: PKMN-1138
+    title: G4tv.com 2009：增田顺一与河内丸武史谈《宝可梦 白金》
+    docs_url: /interviews/2009-05-17-interview-g4tv-masuda-kawachimaru-platinum-particle-physics.html
+    publication_date: '2009-05-17'
+    evidence_type: media_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: I was the one that set the direction for Platinum. Mr. Masuda came to me and explained the original concept for the Pokemon Giratina. He mentioned anti-matter as something -- it's there, but it's something you can't see. Mr. Masuda gave me a lot of key concepts to design around -- matter, antimatter, Einstein's theory of relativity. I was the one that had to make those concepts a realization in a Pokemon game -- both visually and implementing certain tricks into the gameplay to give the player a sense of bipolarity.
+      zh: 为《白金》定下方向的人是我。增田先生来找我，解释了宝可梦骑拉帝纳的原始概念。他提到反物质是一种——它存在，但你看不见的东西。增田先生给了我很多用于设计的关键概念——物质、反物质、爱因斯坦的相对论。我必须把这些概念在宝可梦游戏中实现出来——既要在视觉上实现，也要在玩法中加入一些技巧，让玩家感受到一种两极对立。
+    source_id: PKMN-1138
+    source_title: G4tv.com 2009：增田顺一与河内丸武史谈《宝可梦 白金》
+    citation_focus: 增田顺一与《白金》总监河内丸武史在 G4tv.com 专访中揭秘以物质、反物质、CP 破坏与爱因斯坦相对论为灵感打造骑拉帝纳“毁坏的世界”，并探讨对战开拓区、传说的宝可梦及家用机与 MMO 可能性等话题。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-g4tv-masuda-kawachimaru-platinum-particle-physics/
+  - id: PKMN-0051
+    title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
+    docs_url: /interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4.html
+    publication_date: '2009-04-01'
+    evidence_type: media_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 'Masuda: “I became sub-director for Gold & Silver versions, and then director from Crystal version on. My perception completely changed, and I started to think about how to make the game more fun. In addition to that, I started to make more decisions. I started to have more conviction in what I expressed. I’m much more affirmative with what I like now, even though I expressed my opinions when I was only in charge of music (laughs). As far as the development goes, I think about the storyline, music, and the rest individually. I think I’m using different parts of my brain for each element.”'
+      zh: 增田顺一：“我在《金／银》版本中成为副总监，然后从《水晶》版本开始担任总监。我的观念完全改变了，我开始思考如何让游戏更有趣。此外，我开始做出更多决定。我开始对自己表达的内容更有信心。我现在对自己喜欢的东西更加肯定，尽管当我只负责音乐时我也会表达自己的意见（笑）。至于开发方面，我会分别考虑故事情节、音乐和其他部分。我想我在为每个元素使用大脑的不同部分。”
+    source_id: PKMN-0051
+    source_title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
+    citation_focus: 增田顺一与河内丸武史在《Nintendo Power》访谈中复盘前四世代研发演化：增田回顾从音效程序员起步、自《水晶》出任总监的创作转变与古典音乐影响，并探讨《钻石·珍珠》“终极”主题、GTS 全球交换及《白金》毁坏的世界与对战开拓区设计。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-nintendo-power-masuda-gens-1-4/
+  cross_topic_resonances:
+  - topic_id: concept:world-building+mythology
+    resonance_summary: 神奥创世神学构成了整个宝可梦宇宙形而上学的最高神殿，成为后续世代神话叙事的终极基底。
+  - topic_id: concept:battle-system+balance
+    resonance_summary: 物理与特殊分流彻底打破了 1996 年以来的属性绑定，奠定了现代电竞环境的绝对战术范式。
+  - topic_id: concept:trade+cable-link
+    resonance_summary: GTS 与 Wi-Fi 无线联机将田尻智初代本地点对点通信升华为覆盖全球数百个国家的行星级社交网络。
+  dialectical_tensions:
+  - 神话叙事拔高至“创世神与宇宙时空”带来的至高威严感，与“小学生可以用一颗红白球将其捕获收服”的游戏机制之间的荒诞张力
+  - 全球 Wi-Fi 竞技带来的极致战术优化（个体值精确配点）与低龄向休闲玩家通关体验之间的裂隙加深
+- era_id: ERA-05
+  timeframe: 2010-2012
+  era_name_zh: 范式重置与哲学思辨时代：跨出国门、真实与理想的文明冲突
+  era_name_en: 'Reboot & Ideological Dialectic: Leaving Japan, Urban Civilization vs. Nature & The Truth/Ideal Conflict'
+  primary_hardware: Nintendo DS / DSi (TWL-001, Enhanced DSi Specs, Camera Support, Infra-Red C-Gear IR Transceiver)
+  representative_titles:
+  - 《宝可梦 黑·白》（2010-09-18）
+  - 《宝可梦 黑2·白2》（2012-06-23）
+  historical_context: NDS 晚期硬件极限榨取，增田顺一与杉森建决心实施自初代以来最大魄力的“自我归零重置”：通关前彻底雪藏前四世代全 493 只旧怪兽，仅靠全新设计的 156 只宝可梦构建全新的大陆生态；首次跨出国门以美国纽约为舞台，创下了主系列叙事深度与思想思辨的巅峰。
+  philosophical_paradigm: 【真实与理想的二元辩证】：引入等离子队与哲学青年 N，首次正面直面“人类役使宝可梦是否属于剥削”这一系列原罪般的伦理拷问；莱希拉姆代表恪守求真的“真实（Truth）”，捷克罗姆代表变革进取的“理想（Ideal）”，两者非善恶二元对立，而是文明演进必须共存的双翼。
+  technical_breakthroughs:
+  - 卡带集成内置红外线高速通信收发器（IR Transceiver），实现零等待秒级本地对战与交换
+  - 全宝可梦常驻全帧呼吸动态点阵动画（Idle Animation），实现 2D 点阵艺术的生命力巅峰
+  - 动态视角 3D 摄像机与超大规模 3D 城市（飞云市）环形街道与摩天楼无缝同屏
+  - C-Gear 系统实现下屏随时常驻无线/Wi-Fi/红外三模待机交互，首创外部网页端宝可梦梦境世界（PGL / Dream World）
+  game_design_evolution:
+  - 首度引入三打对战（Triple Battles）与轮盘对战（Rotation Battles），探索空间站位与轮盘读心的博弈可能
+  - 隐藏特性（梦特性 / Hidden Abilities）体系引入，赋予老旧宝可梦第二生命
+  - 首度推出正统续作《黑2·白2》替代传统的资料片，开创两套不同时间线剧情与跨地域探索结构
+  worldview_and_narrative: 以美国纽约曼哈顿、布鲁克林大桥及自由女神为原型的“合众地方”；大森滋担任地图与世界观总监，巧妙平衡超级现代都市文明与原野森林；音乐融入爵士乐、摇滚与百老汇音乐剧元素，展现种族与文化的大熔炉。
+  key_figures_and_governance: 增田顺一（总监/制作人/作曲）、杉森建（艺术总监）、大森滋（地图总监/副制作人）、海野隆雄（黑2白2总监）、一之濑刚（音乐）、石原恒和（制作人）。
+  supporting_literature:
+  - id: PKMN-0001
+    title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+    docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+    publication_date: '2010-09-10'
+    evidence_type: mook_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: I’m in charge as the 2D art director.  The GM of design.  I supervise the dot art (sprite graphics displayed on the game screen). I’ve been involved with the Pocket Monsters series since its inception, so I also supervised the design of the original human and Pokemon characters.  This time I was slightly less involved, but I did work on the hero and Pokemon designs.
+      zh: 我担任2D美术总监，也就是设计方面的总负责人，负责把关像素画，也就是游戏画面里显示的图像。我从系列最初就参与其中，也负责过人类角色和宝可梦的原始设计。这次参与得稍微少一些，但也做了主角和宝可梦的设计。
+    source_id: PKMN-0001
+    source_title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+    citation_focus: 杉森建、大村祐介、井部真那与田上怜子（据 PokeBeach 未完成英译转译）谈第五世代《黑·白》的设计分工：杉森建说明担任 2D 美术总监与像素画把关职责，团队亦分享初始伙伴造型构思及观察真实动物的设计经验。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/
+  - id: PKMN-0688
+    title: Nintendo DREAM 2011：增田顺一谈《宝可梦 黑·白》桥梁诞生秘话
+    docs_url: /interviews/2011-02-21-scan-ndream-2011-04-masuda-bridges.html
+    publication_date: '2011-02-21'
+    evidence_type: magazine_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: はい。『ポケモンB・W』のイッシュ地方はニューヨークをモチーフにしているのですが、そのイメージは2006年くらいからすでにありました。ニューヨークにも、ゲーム中に出てくるスカイアローブリッジ同様に、「ブルックリンブリッジ」（※2）という巨大な橋があるんです。
+      zh: 是的。《宝可梦B·W》的合众地区是以纽约为原型，而这个意象从2006年左右就已经有了。纽约也和游戏中出现的天箭桥一样，有一座名为“布鲁克林大桥”（※2）的巨大桥梁。
+    source_id: PKMN-0688
+    source_title: Nintendo DREAM 2011：增田顺一谈《宝可梦 黑·白》桥梁诞生秘话
+    citation_focus: 增田顺一证实《黑·白》合众地区以纽约为原型的意象早在 2006 年左右便已萌生；详述天箭桥参考布鲁克林大桥与彩虹大桥并融入高迪风格（返工约 3 次），并逐一解读帆巴吊桥、村庄桥、圆筒桥、奇幻桥等合众五大桥梁的原型考量与游戏相通性。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-2011-04-masuda-bridges/
+  - id: PKMN-1199
+    title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+    docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon.html
+    publication_date: '2011-05-21'
+    evidence_type: magazine_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: クイタランとアイアントは最初からワンセットで考えていました。これは僕がデザインしたんですが、はがねタイプとほのおタイプのペアなら、アリとアリクイがいいなと、割と最初から考えていました。2匹ともチャンピオンロードに出るんですが、アリが洞窟を掘り、それを捕食するためにアリクイが入り込んだというイメージが明確だったので、作るのにそんなに時間はかかっていません。昔から一番小さいポケモンとしてアリのポケモンを作りたかったんですけど、今回は大きさではなくフォルムに重点を置いています。それとはがねタイプという設定を組み合わせて、割と正統派のデザインになりましたね。ただドット絵だと動きが細かくなりすぎて、ちょっと虫っぽすぎたかもしれません。クイタランは鉄を食べるポケモンなので、製鉄所のイメージを加えました。製鉄所の写真を見ると、パイプがぐねぐねと縦横無尽に通っていますよね。パイプみたいなシッポから空気を取り入れて、火を起こしているという設定です。体がゴツくてちょっと兵器的な感じもあるので、目の形などをゆるい感じにしてバランスを取っています。
+      zh: 食蚁炉和铁蚁从一开始就是作为一组来考虑的。这个是我设计的，如果是钢属性和火属性的一对，那蚂蚁和食蚁兽就不错，这个想法算是从一开始就有了。两只都会出现在冠军之路，蚂蚁挖掘洞穴，食蚁兽为了捕食它而进入其中，这个意象很明确，所以制作上没花太多时间。我一直想做一个蚂蚁宝可梦，作为最小的宝可梦，但这次重点不在大小而在形态。再结合钢属性的设定，就形成了比较正统的设计。不过做成像素图后动作变得太细碎，可能显得有点太像虫子了。食蚁炉是吃铁的宝可梦，所以加入了钢铁厂的意象。看钢铁厂的照片，管道纵横交错、四通八达。设定上它从管道一样的尾巴吸入空气来生火。身体粗壮，带点兵器的感觉，所以把眼睛的形状等做得柔和一些来取得平衡。
+    source_id: PKMN-1199
+    source_title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+    citation_focus: 杉森建、海野隆雄与大村祐介回顾《黑·白》17 名设计师分工选拔与新宝可梦设计流程，揭秘食蚁炉与铁蚁的天敌成对构思、盖盖虫与小嘴蜗等成对联动设计，以及为生态合理性加入看似可食鱼类定位的野蛮鲈鱼等生物学考量。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-pokemon/
+  cross_topic_resonances:
+  - topic_id: concept:world-building+mythology
+    resonance_summary: 真实与理想的二元巨龙分裂，代表了宝可梦神话叙事从宏观宇宙创世转向深刻社会伦理思辨的划时代升华。
+  - topic_id: concept:stage-model
+    resonance_summary: 合众地区作为首个海外取材舞台，拉开了此后十余年 GAME FREAK 制度化全球实地考察（ロケハン）的序幕。
+  - topic_id: concept:pokemon-design+art-direction
+    resonance_summary: 156 只全新宝可梦的集中设计，展现了大村祐介、井部真那等新一代角色设计师与杉森建的风格交接。
+  dialectical_tensions:
+  - 完全剔除 493 只旧宝可梦的“彻底归零”魄力与部分追求怀旧情怀的老玩家认知接受度之间的冲突
+  - 深度反思“捕捉伙伴是否正当”的成人化道德诘问与全年龄童趣冒险底色之间的叙事张力
+- era_id: ERA-06
+  timeframe: 2013-2015
+  era_name_zh: 全球同步与 3D 美学时代：法兰西美感、七国语言与妖精属性重构
+  era_name_en: 'Global Synchronization & 3D Aesthetics: French Elegance, Simultaneous 7-Language Launch & Fairy-type Overhaul'
+  primary_hardware: Nintendo 3DS (CTR-001, Dual ARM11 CPUs, Stereoscopic Autostereoscopic 3D Screen, PICA200 GPU, StreetPass)
+  representative_titles:
+  - 《宝可梦 X·Y》（2013-10-12）
+  - 《宝可梦 终极红宝石·始源蓝宝石》（2014-11-21）
+  historical_context: 全系列首次实现历史性的“全球同日发售”，同步推出英、日、法、德、意、西、韩七国语言，彻底消灭海外长达数月乃至半年的信息差与剧透；硬件全面升级至 3DS 裸眼 3D 与 GPU 渲染管线，全 700+ 宝可梦正式由点阵迈向全多边形 3D 骨骼渲染模型。
+  philosophical_paradigm: 【生命的绚丽与美的崇高】：增田顺一以“美（Beauty）”与“生与死”为双核心母题；取景法国全境，将欧洲浪漫主义、时装定制与城堡园林融入地理；借由三千年前 AZ 最终兵器的毁灭浩劫，深刻探讨“爱意与执念导致战争、牺牲生命带来代价”的和平反思。
+  technical_breakthroughs:
+  - 全球同步本地化（Simultaneous Localization）工程攻坚：设立严格跨时区保密与统一词典管线，7 国语言同步发售
+  - 全系列自 1996 年以来所有宝可梦全量建模，由 Creatures 团队主导确立高精度统一骨骼与贴图着色管线
+  - 增田顺一主导将 1996 年沿用至今的初代芯片合成叫声，进行全量高保真混响与重制升级
+  - 玩家在线交互系统（PSS / Player Search System）实现下屏实时识别全球正在游玩玩家，随时一键发起交换对战
+  game_design_evolution:
+  - 时隔 14 年引入全新的第 18 种属性——“妖精属性（Fairy）”，外科手术式终结第四、五世代龙属性无脑霸榜的死局
+  - 超级进化（Mega Evolution）机制实装，在战斗中单回合突破种族值天花板，重振老牌冷门物种
+  - 首创宝可梦友谊系统（Pokémon-Amie / 宝友系统），允许玩家透过触控笔抚摸投喂伙伴，建立深层触觉情感互动
+  - 角色个性化换装系统登场，玩家首次能自主定制发型、服饰与文化风格
+  worldview_and_narrative: 以法国全境为原型的“卡洛斯地方”；中心城市密阿雷市映射巴黎放射状路网；哲尔尼亚斯（生命之树/X）与伊裴尔塔尔（毁灭之茧/Y）形成生命起源与归宿的生态闭环；基格尔德（Z）作为生态平衡监督者居中调停。
+  key_figures_and_governance: 增田顺一（总监/制作人/作曲）、杉森建（艺术总监）、大森滋（策划总监）、海野隆雄（角色设计总监）、岩田聪（任天堂社长）。
+  supporting_literature:
+  - id: PKMN-0017
+    title: '[访谈翻译] Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生'
+    docs_url: /interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy.html
+    publication_date: '2014-02-14'
+    evidence_type: magazine_feature
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: Yes, with France being the basis for the region, I wanted to implement some elements of romance with Shauna when playing as a boy and express a deep friendship when playing as a girl.
+      zh: 是的，由于该地区以法国为原型，我想在扮演男孩时加入一些与莎娜的浪漫元素，而在扮演女孩时则表达深厚的友谊。
+    source_id: PKMN-0017
+    source_title: '[访谈翻译] Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生'
+    citation_focus: 增田顺一在 Game Informer 第 250 期《X·Y》事后全景专访中确认卡洛斯地区以法国为原型基准：畅谈巴黎风貌的密阿雷市、巴拉法姆香殿烟花夜会依主角性别呈现的浪漫与羁绊细节、超级进化与妖精属性引入，以及与火狐狸互动的“宝可友友乐”系统诞生过程。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-gameinformer-masuda-afterwords-xy/
+  - id: PKMN-0653
+    title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
+    docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-1-global-simultaneous-release.html
+    publication_date: '2013-10-10'
+    evidence_type: official_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: まさしく長年の目標でしたので、とても感無量です。まあ、ひとことで「世界同時発売」と言いますけど、もともと僕は、この開発がはじまったときは「無理なんじゃないの？」という気持ちだったんです（笑）。
+      zh: 这确实是我们多年的目标，所以感慨万千。虽然一句话说“全球同步发售”，但其实在开发刚启动的时候，我心里想的是“这不可能吧？”（笑）。
+    source_id: PKMN-0653
+    source_title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
+    citation_focus: 岩田聪、石原恒和与增田顺一回顾《宝可梦 X·Y》实现系列首次七国语言全球同日发售的艰难历程：克服跨时区保密、全球统一命名审核与同步调试重压，将初代以来的夙愿变为现实。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-xy-chapter-1-global-simultaneous-release/
+  - id: PKMN-0655
+    title: '[访谈翻译] 社长问《宝可梦 X·Y》第3章：全新属性妖精与对战数值重构（时隔14年的对战革命与龙属性制衡）'
+    docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-3-new-battles-fairy-type.html
+    publication_date: '2013-10-10'
+    evidence_type: official_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: （しみじみと）大変でした・・・。でも、新しいタイプのポケモンが加わることで全体的なバランスをいちから見直すことになりましたし、その結果、ポケモンが育てやすくなったりととてもいい機会になったと思います。
+      zh: （感慨地）确实很辛苦……。不过，因为加入了新的宝可梦属性，我们得以从头审视整体平衡，结果宝可梦变得更容易培育了，我认为这是一个非常好的机会。
+    source_id: PKMN-0655
+    source_title: '[访谈翻译] 社长问《宝可梦 X·Y》第3章：全新属性妖精与对战数值重构（时隔14年的对战革命与龙属性制衡）'
+    citation_focus: 岩田聪与增田顺一、石原恒和拆解第六世代《X·Y》对战重构：说明时隔 14 年（继金·银后）首次引入第 18 种属性“妖精属性”以制衡龙属性优势并重审整体平衡，同时加入空中对战与群聚对战拓展战术层次。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-xy-chapter-3-new-battles-fairy-type/
+  cross_topic_resonances:
+  - topic_id: concept:stage-model
+    resonance_summary: 卡洛斯地区将欧洲中世纪古堡、巴黎时尚与凡尔赛宫廷美学融入地理设计，开创了大陆文明的华彩篇章。
+  - topic_id: concept:battle-system+balance
+    resonance_summary: 妖精属性的加入是宝可梦相克矩阵历史上最后一次重大属性重构，确立了至今沿用的 18 属性终极框架。
+  - topic_id: concept:naming
+    resonance_summary: 七国语言全球同步发售，倒逼官方团队创立统一的跨语种音韵学与双关转译保密审核体系。
+  dialectical_tensions:
+  - 全面 3D 多边形化带来的生动质感与部分玩家对昔日 2D 像素点阵极致动态微表情与留白美感的怀念
+  - 全球同步发售后官方统一赛规对玩家社群研究速度的急剧加速，导致环境战术收敛周期大幅缩短
+- era_id: ERA-07
+  timeframe: 2016-2018
+  era_name_zh: 传统解构与生态沉浸时代：诸岛巡礼、达尔文分化与代际权力交接
+  era_name_en: 'Tradition Deconstruction & Island Ecology: Island Challenge, Darwinian Divergence & Generational Leadership Transition'
+  primary_hardware: Nintendo 3DS / New Nintendo 3DS (ARM11, Upper & Lower Dual LCD Displays, Enhanced RAM & Clock on New 3DS)
+  representative_titles:
+  - 《宝可梦 太阳·月亮》（2016-11-18 / 二十周年纪念作）
+  - 《宝可梦 究极之日·究极之月》（2017-11-17）
+  - 《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》（2018-11-16 / Switch初试）
+  historical_context: 宝可梦诞生二十周年纪念，大森滋正式接替增田顺一出任主系列游戏总监，标志着核心导演话语权完成历史性代际交接；同时简繁中文历史上首次正式内置于主系列游戏中，大中华区玩家迎来官方正规化时代。
+  philosophical_paradigm: 【生态适应与多元共生】：颠覆延续二十年的传统教条，大森滋以夏威夷群岛为原型，解构了道馆与徽章系统；引入达尔文进化论与行动生态学，创造出因岛屿微气候分化而诞生的“地区形态（Region Forms）”，展现生物适应环境的演化真实感。
+  technical_breakthroughs:
+  - 完全废除延续二十年的“秘传学习器（HM / Hidden Machines）”，代以骑行装置，彻底解放玩家配招格子与队伍配置束缚
+  - 游戏内双版本实装真实的 12 小时跨时区时差（月亮版自动向后偏移 12 小时），实现光影昼夜生态的双重视界
+  - 全系列首次内置官方简繁体中文语言包，打破长达二十年的大中华区民间翻译壁垒
+  - 过场演出全面引入实时全身比例电影级分镜，废除传统的二头身/三头身 Q 版角色建模
+  game_design_evolution:
+  - 以“诸岛巡礼（Island Challenge）”与霸主宝可梦呼唤同伴协同战术，彻底重构单机主线挑战仪式
+  - Z 招式（Z-Moves）实装，打破战术死角，让任何宝可梦在特定回合均能释放扭转局势的全力一击
+  - 地区形态（阿罗拉形态）将初代经典角色（椰蛋树、九尾、嘎啦嘎啦）进行生态重塑，开启老牌角色焕新范式
+  worldview_and_narrative: 以太平洋夏威夷群岛为原型的“阿罗拉地方”；索尔迦雷欧（日）与露奈雅拉（月）引领维度跃迁，究极异兽（Ultra Beasts）与究极空间引入多元宇宙与异界生态；以莉莉艾、格拉吉欧与露莎米奈的家庭伦理为核心展开深刻情感叙事。
+  key_figures_and_governance: 大森滋（总监/游戏设计）、增田顺一（制作人/音乐）、岩尾和昌（究极日月总监）、杉森建（艺术总监）、米原善成（生态学考证）。
+  supporting_literature:
+  - id: PKMN-1165
+    title: 宝可梦官网 2016：总监大森滋谈两款软件寄托的想法
+    docs_url: /interviews/2016-09-06-interview-pokemoncojp-2016-ohmori-sm.html
+    publication_date: '2016-09-06'
+    evidence_type: media_feature
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: バージョンによって、ここまで大きな差があるというのは、初めての試みです。アローラ地方では、同じ道路でも昼と夜で出現するポケモンが異なりますので、12時間の時差があることで、まったく違った体験をすることができます。ポケモンだけではなく、イベントにも違いがありますので、それぞれの世界を楽しんでもらえればと思います。
+      zh: 不同版本之间能有如此巨大的差异，这还是首次尝试。在阿罗拉地区，即使是同一条道路，白天与夜晚出现的宝可梦也会不同，因此有了12小时的时差，就能获得完全不同的体验。不仅是宝可梦，事件也会有所不同，希望大家能享受各自的世界。
+    source_id: PKMN-1165
+    source_title: 宝可梦官网 2016：总监大森滋谈两款软件寄托的想法
+    citation_focus: 大森滋在宝可梦官网专访中阐述以“太阳、月亮”命名《太阳·月亮》的构想——通过着力表现阿罗拉的自然与街景光影刻画人与宝可梦相互影响的生命关系，并首次在双版本间引入 12 小时时差，令同一条道路因昼夜差异呈现不同的宝可梦与事件体验。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/官方档案/interview-pokemoncojp-2016-ohmori-sm/
+  - id: PKMN-0016
+    title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
+    docs_url: /interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director.html
+    publication_date: '2017-10-19'
+    evidence_type: magazine_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 岩尾とはかなり長くいっしょに『ポケットモンスター』シリーズの開発に携わってきました。『ポケモン サン・ムーン』では、バトルのほぼすべてを彼に任せたのですが、Ｚワザやウルトラビーストなど、新たな要素をしっかりとまとめてくれて。そうした部分の信頼感があって、今回はディレクターをやってほしいと頼んだのです。
+      zh: 我和岩尾一起参与《宝可梦》系列的开发已经相当长的时间了。在《宝可梦 太阳／月亮》中，我几乎把战斗部分全部交给了他，而他很好地整合了Ｚ招式、究极异兽等新要素。正是基于这方面的信任，这次我才拜托他来担任总监。
+    source_id: PKMN-0016
+    source_title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
+    citation_focus: 大森滋与岩尾和昌回顾在《究极之日·究极之月》中的代际接棒合作：大森因信任岩尾在《太阳·月亮》统筹 Z 招式与究极异兽的表现而邀请其担任正统续作总监，二人畅谈扩充至 400+ 的阿罗拉图鉴、奈克洛兹玛、究极空间穿越、巨翅飞鱼冲浪与年轻开发梯队的新气象。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-usum-ohmori-iwao-director/
+  - id: PKMN-1084
+    title: 株式会社宝可梦 官方专题 41：行动生态学解读宝可梦生态图鉴——米原善成与きのしたちひろ访谈
+    docs_url: /interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book.html
+    publication_date: '2025-08-12'
+    evidence_type: official_corporate_topic
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 株式会社ポケモンに所属する米原さんは、博士（農学）の学位を取得している行動生態学の専門家です。幼いころからポケモンに親しみ、ビデオゲーム『ポケットモンスター サン・ムーン』から登場した「リージョンフォーム※」のポケモンに、生き物としてのリアリティとおもしろさを強く感じていたと言います。
+      zh: 隶属于株式会社宝可梦的米原先生，是拥有博士（农学）学位的行动生态学专家。他从小熟悉宝可梦，并表示从电子游戏《宝可梦 太阳·月亮》开始登场的“地区形态※”宝可梦身上，强烈感受到了作为生物的真实感和趣味性。
+    source_id: PKMN-1084
+    source_title: 株式会社宝可梦 官方专题 41：行动生态学解读宝可梦生态图鉴——米原善成与きのしたちひろ访谈
+    citation_focus: 株式会社宝可梦农学博士/行动生态学者米原善成与插画师きのしたちひろ围绕《宝可梦生态图鉴》对谈：系统整理历代图鉴逾 7500 条生态信息，从行动生态学视角解析《太阳·月亮》地区形态的环境适应与野生生物行为真实感。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/官方档案/专题报道/corporate-topic-41-pokemon-ecology-illustrated-book/
+  cross_topic_resonances:
+  - topic_id: concept:world-building+nature-and-bugs
+    resonance_summary: 地区形态与诸岛生态将田尻智初代的“昆虫拟态”升华为了系统性的“达尔文岛屿地理生物分化学”。
+  - topic_id: concept:generations+dev-cycle
+    resonance_summary: 大森滋接任总监标志着主系列游戏从增田顺一时代全面迈入新一代掌舵人的现代化开拓期。
+  - topic_id: concept:naming
+    resonance_summary: 官方简繁中文（全 802 只宝可梦全国图鉴）的正式统一命名，奠定了两岸三地数亿华语玩家的共同文化认同。
+  dialectical_tensions:
+  - 废除经典道馆系统带来的清新仪式感与习惯了传统道馆推进节奏的老派玩家体验惯性之间的碰撞
+  - 电影级过场对话演出密度的急剧增加与早期宝可梦主打的“留白式自由探索”之间的节奏拉扯
+- era_id: ERA-08
+  timeframe: 2019-2021
+  era_name_zh: 旷野开拓与生活共生时代：Switch高清跃迁、旷野自由视界与现实生活融合
+  era_name_en: 'Wild Area & Lifestyle Integration: Switch HD Transition, Free-camera Open Exploration & Everyday Life Symbiosis'
+  primary_hardware: Nintendo Switch (HAC-001, Nvidia Tegra X1, 720p Handheld / 1080p TV Docked, Joy-Con Motion Sensing)
+  representative_titles:
+  - 《宝可梦 剑·盾》（2019-11-15）
+  - 《宝可梦 剑·盾 扩展票：铠之孤岛／冠之雪原》（2020）
+  - 《宝可梦 晶灿钻石·明亮珍珠》（2021-11-19 / ILCA外包）
+  - 《New 宝可梦随乐拍》（2021-04-30 / 万代南梦宫）
+  historical_context: 宝可梦正作首次告别纯掌机硬件、正式登陆任天堂家用掌机一体化平台 Nintendo Switch。画面跃迁至 1080p 全高清；面对 800+ 庞大物种池的技术压力，团队首次采取“分批登场（非全员图鉴）”的艰难抉择，并在系列历史上首推“大型 DLC 扩展票”替代传统资料片。
+  philosophical_paradigm: 【生活共生与全域渗透】：宝可梦从屏幕内的电子游戏，全面渗透进人类现实生活作息——《Pokémon GO》将户外散步娱乐化，《Pokémon Sleep》将夜间睡眠转化为生物节律观察，《Pokémon WONDER》在读卖乐园真实林地中探寻隐藏的宝可梦；游戏世界则通过“旷野地带”迈出自由视界探索的关键一步。
+  technical_breakthroughs:
+  - 首度在正作中实装 360 度自由旋转摄像机视角（Free-camera Control）与完全无缝大地图“旷野地带”
+  - 巨型多边形实时缩放与空间着色渲染技术，实装气势磅礴的“极巨化（Dynamax）”战斗演出
+  - Switch 网络底层驱动的 4 人实时协同合作“极巨团体战（Max Raid Battles）”，强化多人联机 PVE 生态
+  - 正作历史首次废弃实体卡带资料片模式，全面采用数字 DLC 扩展票进行持续内容更新与生态补完
+  game_design_evolution:
+  - 宝可梦露营（Pokémon Camp）与咖喱烹饪系统登场，将训练家与伙伴的交互拓展为野外生活社交
+  - 明雷遇敌系统（Overworld Encounters）与暗雷并行，野生宝可梦具备巡逻、追逐、逃跑等即时行为反应
+  - 薄荷（性格效果调整）、特性胶囊/膏药（特性切换）与营养饮料上限解除等系统大幅降低了竞技培育的养成门槛
+  worldview_and_narrative: 以英国大不列颠岛为原型的“伽勒尔地方”；以工业革命发源地、蒸汽朋克机械与古朴英式乡村为基底；将宝可梦对战与英国足球狂热文化相结合，将道馆挑战升华为主客场座无虚席的现代全民体育赛事；苍响、藏玛然特与无极汰那谱写暗夜英雄传说。
+  key_figures_and_governance: 大森滋（总监/游戏制作）、增田顺一（制作人/音乐）、岩尾和昌（策划总监）、宇都宫崇人（宝可梦会社 COO）、首藤まり江（Sleep团队）。
+  supporting_literature:
+  - id: PKMN-0848
+    title: '[访谈翻译] Eurogamer 独家专访：增田顺一与大森滋谈灵感来源、葱游兵与全国图鉴风波下的创作者压力'
+    docs_url: /interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd.html
+    publication_date: '2019-10-24'
+    evidence_type: web_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: There have been a few ups and downs for Game Freak, in the build up to Pokémon Sword and Shield's launch. The initial reveal of Galar, the game's UK-inspired setting, was perhaps a tad lukewarm, and the decision to move away from a full, eight or nine hundred-strong Pokédex brought outcry from the predictably noisy sections of Pokémon fans.
+      zh: 在《宝可梦 剑／盾》发售前的筹备阶段，GAME FREAK 经历了一些波折。最初公开伽勒尔地区——这个以英国为灵感的舞台时，反响或许有些平淡；而决定放弃收录全部八九百只宝可梦的全国图鉴，也引来了意料之中喧闹的宝可梦粉丝群体的强烈抗议。
+    source_id: PKMN-0848
+    source_title: '[访谈翻译] Eurogamer 独家专访：增田顺一与大森滋谈灵感来源、葱游兵与全国图鉴风波下的创作者压力'
+    citation_focus: Eurogamer 主编在伦敦专访增田顺一与大森滋：阐明伽勒尔地区的英国采风灵感（乡野、蒸汽机车与下午茶文化）及葱游兵全新骑士创想，并正面回应未收录全国图鉴带来的舆论压力与 Switch 高清化资产工作量倍增的现实挑战，兼及旷野地带在探索维度的里程碑意义。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/
+  - id: PKMN-0793
+    title: Fami通.com 2021：宝可梦WONDER策划者访谈——宝可梦×自然×冒险的新玩法
+    docs_url: /interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder.html
+    publication_date: '2021-07-17'
+    evidence_type: media_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: やはり、自然の中でどうポケモンを表現するかという部分ですね。。ここは最初から最後まで試行錯誤の連続でした。それぞれのポケモンが持つ魅力を最大限表現できるような形にしたいのですが、ポケモンが目立ちすぎると“ポケモンを探す遊び”として成立しないんです。
+      zh: 果然还是如何在自然中表现宝可梦这一部分。这里从始至终都是不断试错。我们希望以最大限度展现每只宝可梦魅力的形式来呈现，但宝可梦如果太显眼，就无法成立为“寻找宝可梦的游玩”了。
+    source_id: PKMN-0793
+    source_title: Fami通.com 2021：宝可梦WONDER策划者访谈——宝可梦×自然×冒险的新玩法
+    citation_focus: Fami通.com 专访宝可梦公司津田明子、SIX 本山敬一与 RIDDLER 藤本海右，阐述读卖乐园实地企划《Pokémon WONDER》以“惊奇之心”为主题，在真实自然环境中使用天然素材呈现隐藏的宝可梦、结合雾之演出与调查队线索解谜，兼顾野生隐蔽感与寻觅乐趣的设计实践。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-2021-pokemon-wonder/
+  - id: PKMN-0733
+    title: Fami通.com 2023：SELECT BUTTON与宝可梦团队谈《Pokémon Sleep》开发
+    docs_url: /interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team.html
+    publication_date: '2023-07-21'
+    evidence_type: media_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 寝顔ということで動きはゆっくりですから、ひとコマずつフレーム調整して作っています。また、ただ眠っているだけのアニメーションでは、かわいいけどすこし物足りないので、寝顔ひとつにつきワンアクションを付けるようにしました。ちょっと目をこすったり、あくびをしていたり。そういった部分をこだわるうちに、とにかく物量がものすごくなりました。
+      zh: 因为是睡姿，动作很缓慢，所以是一帧一帧调整制作的。另外，只是睡觉的动画虽然可爱，但稍显不足，所以我们给每个睡姿都加了一个小动作。比如揉揉眼睛、打个哈欠。在讲究这些的过程中，总之工作量变得非常惊人。
+    source_id: PKMN-0733
+    source_title: Fami通.com 2023：SELECT BUTTON与宝可梦团队谈《Pokémon Sleep》开发
+    citation_focus: Fami通.com 专访 SELECT BUTTON 与宝可梦团队：复盘历时约五年半将“睡眠计测技术”融入《Pokémon Sleep》开发的历程；团队在睡姿演出上没有单纯依赖 Spine 等骨骼自动补间，而是逐帧调整制作并为每个睡姿加入揉眼睛、打哈欠等小动作，同时携手动画监督汤山邦彦等打造睡姿图鉴。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-2023-pokemon-sleep-team/
+  cross_topic_resonances:
+  - topic_id: concept:stage-model
+    resonance_summary: 旷野地带打破了自 1996 年以来传统的单向线性道路模型，为第九世代全面开放世界奠定了镜头与空间基石。
+  - topic_id: concept:world-building+nature-and-bugs
+    resonance_summary: 《Pokémon WONDER》与《Sleep》将生物学观察直接锚定在现实树林与人类作息中，实现了虚拟物种向物理世界的降临。
+  - topic_id: concept:generations+dev-cycle
+    resonance_summary: 扩展票（DLC）制度的确立与首度由 ILCA 独立承担主系列外包重制，标志着 Game Freak 开发管线的重大重构。
+  dialectical_tensions:
+  - 全国图鉴未能全员收录（Dexit）带来的全球核心硬核玩家舆论地震与 Switch 硬件高清化开发负荷之间的严峻工程妥协
+  - 旷野地带自由视界的技术探索初试啼声与大地图远景材质加载/掉帧等优化压力之间的技术博弈
+- era_id: ERA-09
+  timeframe: 2022-2026+
+  era_name_zh: 全开放世界与多维共生未来时代：古代与未来、生态无缝漫游与都市再开发
+  era_name_en: 'Seamless Open World & Multidimensional Coexistence: Past and Future, Seamless Ecology & Urban Re-development'
+  primary_hardware: Nintendo Switch Family (OLED Model, Nvidia Tegra X1 Hardware, Internal eMMC & microSD Storage, Cloud Battle Architecture)
+  representative_titles:
+  - 《宝可梦传说 阿尔宙斯》（2022-01-28）
+  - 《宝可梦 朱·紫》（2022-11-18）
+  - 《宝可梦 朱·紫 零之秘宝：碧之假面／蓝之圆盘》（2023）
+  - 《宝可梦传说 Z-A》（2025~2026 展望期）
+  historical_context: 宝可梦主系列迎来史上最具革命性的玩法跨越：年初《传说 阿尔宙斯》彻底颠覆对战捕获规则，以古代动作 RPG 姿态揭开人与宝可梦敌对到共处的古老神话史诗；年底《朱·紫》首度实现无缝全开放世界（Open World），三条主线自由选择，太晶化带来竞技属性的大自由度时代。
+  philosophical_paradigm: 【时间的交错与多维共生】：引入帕底亚巨坑（第零区）的古代种与未来种（悖谬宝可梦 / Paradox Pokémon），将哲学思辨从空间拓展至“时间、愿望与观测者效应”；直面人与自然、古代蛮荒与未来科技的张力；《传说 Z-A》提出以密阿雷市为舞台的人宠都市共存再开发构想。
+  technical_breakthroughs:
+  - 全开放世界无缝大地形渲染引擎：全地图彻底取消城镇、道路与旷野的边界载入隔阂，实现真正无缝穿行
+  - 即时生态捕获与潜行交互机制（传说阿尔宙斯）：无需切换切入战斗画面，可在地图上直接投掷精灵球实现即时捕获
+  - 太晶化（Terastallization）宝石多面体折射实时着色器与全 18 属性单局自由转化动态算法
+  - 云端观战与电竞大数据实时追踪分析系统（WCS 官方锦标赛赛事观赛技术跃迁）
+  game_design_evolution:
+  - “冠军之路”、“传奇之路”、“星尘之路”三条主线非线性自由推进，彻底打破八个道馆固定顺序线性推进框架
+  - 太晶化机制使得任何宝可梦在保留原属性打击面的同时，瞬间改变自身受击克制属性，博弈心理博弈深度达到顶峰
+  - 四人无缝联机探索（Union Circle）实装，玩家可结伴在同一无缝开放世界中抓宠、野餐与拍照
+  worldview_and_narrative: 以古代神奥（北海道开拓史与阿伊努原住民文化）为原型的“洗翠地方”；以伊比利亚半岛（西班牙、葡萄牙）为原型的“帕底亚地方”；太晶宝珠、悖谬生物、太乐巴戈斯（Terapagos）将世界观引向平行时空与时间尽头；《传说 Z-A》回归卡洛斯密阿雷市，开启人与宝可梦共处的绿色都市更新计划。
+  key_figures_and_governance: 大森滋（朱紫制作人/总监）、岩尾和昌（阿尔宙斯总监/世界概念工作室）、松岛贤二（概念与视觉工作室）、海野隆雄（艺术与设计总监）、宇都宫崇人（宝可梦会社 COO）。
+  supporting_literature:
+  - id: PKMN-1007
+    title: GAME FREAK 官方对谈 编剧与世界观设定篇：真诚推敲创意的执着，与随时能够舍弃的轻盈（K.I. × K.M.）
+    docs_url: /interviews/2021-12-27-interview-gamefreak-crosstalk-scenario.html
+    publication_date: '2024-02-13'
+    evidence_type: official_interview
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: 優先されるのは舞台設定ではなく、あくまでゲームとしての体験です。舞台設定やシナリオありきでゲームを作るのではなく、『ポケットモンスター』シリーズというゲームのルールをわかりやすく伝え、違和感なく楽しんでもらうために必要な設定を考えています。「自分の世界観を形にしたい」という人ではなく、『ポケモン』シリーズが好きで、「自分の想いを『ポケモン』シリーズのゲームに活かしたい」という人にぜひ来てほしいですね。
+      zh: 最优先考虑的永远不是孤立的舞台设定，而归根结底是身为一款游戏的实际体验。我们绝不是为了炫耀设定或写剧本而去生搬硬套做游戏，而是为了让玩家清晰易懂地理解《宝可梦》系列的游戏规则、毫无违和感地沉浸享受其中，才去精心设计必不可少的设定。我们热切期盼的，不是那种“一心只想将个人独创世界观强行塞给外界”的人，而是发自内心深爱《宝可梦》系列、渴望“将自己的赤诚与灵感全心奉献给《宝可梦》游戏本身”的志同道合者。
+    source_id: PKMN-1007
+    source_title: GAME FREAK 官方对谈 编剧与世界观设定篇：真诚推敲创意的执着，与随时能够舍弃的轻盈（K.I. × K.M.）
+    citation_focus: Game Freak 世界概念工作室成员 K.I.（岩尾和昌）与 K.M.（松岛贤二）分享从世界观构想、地区风土到跨媒体监修的工作方式，结合《剑·盾》极巨化、洛托姆手机自拍杆等实例阐述“游戏体验优先于孤立舞台设定”与“真诚推敲同时随时能够舍弃创意”的设计准则。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-scenario/
+  - id: PKMN-1341
+    title: 宝可梦世界锦标赛 2023 横滨高层圆桌访谈：TPC 首席运营官宇都宫崇人长篇对谈——发售节奏与开发环境反思、突破千种宝可梦的无限生态与“传承数百年”的长青哲学
+    docs_url: /interviews/2023-08-13-interview-wcs-2023-yokohama-takato-utsunomiya-release-cadence-century-longevity.html
+    publication_date: '2023-08-13'
+    evidence_type: media_roundtable
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: My job? I spend all day every day thinking about Pokémon. Our goal is to keep passing on Pokémon to the next generation, over the span of hundreds of hundreds of years, for example—making sure it survives well past our lifetimes.
+      zh: 我每天的工作，就是在醒着的每一分每一秒都在思考关于宝可梦的一切。我们的终极目标，是将宝可梦代代相传，让它跨越数百年的漫长岁月——确保它在远远超越我们自身寿命的未来，依然生机勃勃地生存下去。
+    source_id: PKMN-1341
+    source_title: 宝可梦世界锦标赛 2023 横滨高层圆桌访谈：TPC 首席运营官宇都宫崇人长篇对谈——发售节奏与开发环境反思、突破千种宝可梦的无限生态与“传承数百年”的长青哲学
+    citation_focus: TPC 首席运营官宇都宫崇人在 WCS 2023 媒体圆桌访谈中正面反思自 1996 年以来近乎每年一作的发售节奏与现代开发环境下的品质把控难题，回应突破千种宝可梦后的创作空间质疑，并阐述以三方架构支撑、跨越数百年持续赢得儿童喜爱的长青哲学。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/高管专访/史料翻译/商业哲学/interview-wcs-2023-yokohama-takato-utsunomiya-release-cadence-century-longevity/
+  - id: PKMN-1077
+    title: 株式会社宝可梦 官方专题 15：AI工具PBS与宝可梦对战观战
+    docs_url: /interviews/2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports.html
+    publication_date: '2024-04-30'
+    evidence_type: official_corporate_topic
+    philosophical_resonance: 核心文献支撑该世代思想范式演进与研发哲学。
+    verbatim_evidence:
+      orig: この観戦文化をさらにおもしろくするため、株式会社ポケモンとHEROZ株式会社は『ポケットモンスター』シリーズのビデオゲーム内で行われるポケモンバトル（以下、バトル）の戦況を可視化するAIツール「Pokémon Battle Scope（以下、PBS）」を共同開発しました。
+      zh: 为了让这种观战文化更加有趣，株式会社宝可梦与HEROZ株式会社共同开发了一款AI工具“Pokémon Battle Scope（以下简称PBS）”，用于可视化《宝可梦》系列电子游戏中对战的战况。
+    source_id: PKMN-1077
+    source_title: 株式会社宝可梦 官方专题 15：AI工具PBS与宝可梦对战观战
+    citation_focus: 株式会社宝可梦与 HEROZ 团队介绍于 2024 年赛事投入使用的对战观赛可视化 AI 工具“Pokémon Battle Scope（PBS）”，让观赛者直观理解顶级选手的对战形势与博弈判断。
+    source_type: media_interview
+    site_url: https://docs.pokeamice.com/官方档案/专题报道/corporate-topic-15-pokemon-battle-scope-ai-esports/
+  cross_topic_resonances:
+  - topic_id: concept:world-building+mythology
+    resonance_summary: 《传说 阿尔宙斯》的洗翠神话与《朱·紫》第零区时间悖谬，将神学叙事实证化为玩家亲手探索的历史与未来。
+  - topic_id: concept:battle-system+balance
+    resonance_summary: 太晶化机制彻底打破了属性天生固化的枷锁，将对战博弈推向了全维度的博弈预判顶峰。
+  - topic_id: concept:stage-model
+    resonance_summary: 帕底亚全开放地图与洗翠宏大原野，标志着宝可梦彻底摆脱了持续26年的线性“城镇公路箱庭模型”。
+  dialectical_tensions:
+  - 完全无缝开放世界的自由度极大丰富与早期版本在 Switch 硬件负荷下的帧率波动及渲染优化之间的技术张力
+  - 硬核深奥的太晶化属性组合预判博弈与越来越庞大的低龄/休闲新玩家上手门槛之间的教学平衡张力

@@ -1,0 +1,322 @@
+---
+layout: library
+---
+{%- assign tp = site.data.topics_site.topics_by_slug[page.topic_slug] -%}
+<div class="tp-hub tp-detail" data-pagefind-body>
+  <header class="library__head tp-hero">
+    <p class="library__eyebrow">
+      <span><i class="fas {{ tp.facet_icon }}" aria-hidden="true"></i> {{ tp.facet_label }}</span>
+      {%- if tp.hierarchical_id != "" -%} · <code>{{ tp.hierarchical_id }}</code>{%- endif -%}
+      {%- if tp.year_span != "" -%} · 文献跨度 {{ tp.year_span }}{%- endif -%}
+    </p>
+    <h1 class="library__title">{{ tp.title_zh }}</h1>
+    {%- if tp.title_en != "" -%}<p class="tp-detail__en" lang="en">{{ tp.title_en }}</p>{%- endif -%}
+
+    <div class="tp-question" role="note" aria-label="核心研究问题">
+      <p class="tp-eyebrow">Core Question · 核心研究问题</p>
+      <p class="tp-question__text">{{ tp.core_question }}</p>
+    </div>
+
+    <p class="library__facts">
+      <span><b>{{ tp.articles_count }}</b> 篇核验一手文献</span> ·
+      <span><b>{{ tp.steps_count }}</b> 步循序导读</span> ·
+      <span><b>{{ tp.relations_count }}</b> 组跨文献互证与综合推论</span>
+    </p>
+
+    <nav class="tp-subnav" aria-label="本专题章节导航">
+      <a class="tp-subnav__link is-primary" href="#reading-path"><i class="fas fa-route" aria-hidden="true"></i> 循序导读（{{ tp.steps_count }} 步）</a>
+      <a class="tp-subnav__link" href="#primary-sources"><i class="fas fa-book-bookmark" aria-hidden="true"></i> 一手文献与原话（{{ tp.articles_count }}）</a>
+      <a class="tp-subnav__link" href="#cross-relations"><i class="fas fa-code-compare" aria-hidden="true"></i> 跨文献互证（{{ tp.relations_count }}）</a>
+      <a class="tp-subnav__link" href="#boundaries"><i class="fas fa-shield-halved" aria-hidden="true"></i> 考证边界与校勘</a>
+      <a class="tp-subnav__link" href="{{ '/topics/chronology/' | relative_url }}"><i class="fas fa-timeline" aria-hidden="true"></i> 30 年思想编年史 ↗</a>
+    </nav>
+  </header>
+
+  {%- if tp.reader_path.size > 0 -%}
+  <section class="tp-section" id="reading-path" aria-labelledby="path-heading">
+    <header class="tp-section__head">
+      <div>
+        <p class="tp-eyebrow">Guided Reading Path · 推荐阅读顺序</p>
+        <h2 id="path-heading">五步循序导读路径</h2>
+        <p class="tp-section__sub">按问题演进脉络编排的阅读路线。点击「本页引证」可先看核验摘要与双语原话，点击「直达译文」可跳至站内全文对应段落。</p>
+      </div>
+    </header>
+    <ol class="tp-path">
+      {%- for st in tp.reader_path -%}
+      <li class="tp-path__step">
+        <div class="tp-path__num" aria-hidden="true">0{{ st.step }}</div>
+        <div class="tp-path__body">
+          <h3 class="tp-path__title">{{ st.title }}</h3>
+          <p class="tp-path__logic">{{ st.transition_logic }}</p>
+          {%- if st.articles.size > 0 -%}
+          <div class="tp-path__arts">
+            {%- for sa in st.articles -%}
+            <div class="tp-path__art">
+              {%- if sa.card_anchor != "" -%}
+              <a class="tp-path__art-card" href="{{ sa.card_anchor }}"><code>{{ sa.source_id }}</code> {{ sa.title }}</a>
+              {%- else -%}
+              <span class="tp-path__art-card"><code>{{ sa.source_id }}</code> {{ sa.title }}</span>
+              {%- endif -%}
+              {%- if sa.url != "" -%}
+              <a class="tp-path__art-jump" href="{{ sa.url | relative_url }}">{% if sa.segment_anchor %}直达 §{{ sa.segment_anchor }} →{% else %}全文 →{% endif %}</a>
+              {%- endif -%}
+            </div>
+            {%- endfor -%}
+          </div>
+          {%- endif -%}
+        </div>
+      </li>
+      {%- endfor -%}
+    </ol>
+  </section>
+  {%- endif -%}
+
+  <section class="tp-section" id="primary-sources" aria-labelledby="sources-heading">
+    <header class="tp-section__head">
+      <div>
+        <p class="tp-eyebrow">Verified Primary Sources · 一手实证文献</p>
+        <h2 id="sources-heading">核验文献与双语原话（{{ tp.articles_count }} 篇）</h2>
+        <p class="tp-section__sub">每条引文均经源文件逐字核对，并标明史料事实与单篇证据局限。</p>
+      </div>
+      <button type="button" class="tp-btn" data-toggle-all-orig aria-pressed="false">全部展开原文引证</button>
+    </header>
+
+    <div class="tp-sources">
+      {%- for a in tp.articles -%}
+      <article class="tp-source" id="source-{{ a.index }}">
+        <header class="tp-source__head">
+          <span class="tp-source__num">#{% if a.index < 10 %}0{% endif %}{{ a.index }}</span>
+          <span class="tp-source__id">{{ a.source_id }}</span>
+          <span class="tp-tag">{{ a.evidence_label }}</span>
+          {%- if a.proof_label != "" -%}
+          <span class="tp-tag tp-tag--proof{% if a.proof_label contains '待' %} is-draft{% endif %}">{{ a.proof_label }}</span>
+          {%- endif -%}
+          <span class="tp-source__date">{{ a.publication_date }}{% if a.outlet != "" %} · {{ a.outlet }}{% endif %}</span>
+          {%- if a.event_date != "" -%}<span class="tp-source__era">所涉时期：{{ a.event_date }}</span>{%- endif -%}
+        </header>
+
+        <h3 class="tp-source__title">
+          {%- if a.anchor_url != "" -%}
+          <a href="{{ a.anchor_url | relative_url }}">{{ a.title }}</a>
+          {%- else -%}
+          <span>{{ a.title }}</span>
+          {%- endif -%}
+        </h3>
+
+        {%- if a.relevant_section != "" -%}
+        <p class="tp-source__sec"><i class="fas fa-bookmark" aria-hidden="true"></i> 对应章节 / 出处定位：{{ a.relevant_section }}</p>
+        {%- endif -%}
+
+        {%- if a.quote_zh != "" -%}
+        <blockquote class="tp-quote">
+          <p class="tp-quote__zh">{{ a.quote_zh }}</p>
+          {%- if a.quote_orig != "" -%}
+          <details class="tp-quote__orig" data-orig-details>
+            <summary>查看原文引证（{{ a.quote_lang | upcase }}）</summary>
+            <p lang="{{ a.quote_lang }}">{{ a.quote_orig }}</p>
+          </details>
+          {%- endif -%}
+        </blockquote>
+        {%- endif -%}
+
+        <div class="tp-source__notes">
+          {%- if a.factual_summary != "" -%}
+          <p><span class="tp-badge tp-badge--fact">史料事实</span> {{ a.factual_summary }}</p>
+          {%- endif -%}
+          {%- if a.limitation != "" -%}
+          <p><span class="tp-badge tp-badge--limit">证据边界</span> {{ a.limitation }}</p>
+          {%- endif -%}
+          {%- if a.next_action != "" -%}
+          <p class="tp-source__next"><span class="tp-badge tp-badge--guide">对读建议</span> {{ a.next_action }}</p>
+          {%- endif -%}
+        </div>
+
+        <footer class="tp-source__foot">
+          <div class="tp-source__links">
+            {%- if a.anchor_url != "" -%}
+            <a class="tp-source__jump" href="{{ a.anchor_url | relative_url }}">
+              {%- if a.segment_anchor -%}直达译文 §{{ a.segment_anchor }}{% if a.scan_page %}（扫描第 {{ a.scan_page }} 页）{% endif %} →{%- else -%}阅读站内全文 →{%- endif -%}
+            </a>
+            {%- if a.segment_anchor -%}
+            <a class="tp-source__sublink" href="{{ a.url | relative_url }}">篇首封面</a>
+            {%- endif -%}
+            {%- endif -%}
+            {%- if a.original_url != "" -%}
+            <a class="tp-source__sublink" href="{{ a.original_url | escape }}" target="_blank" rel="noopener">原始出处 ↗</a>
+            {%- endif -%}
+          </div>
+          {%- if a.other_topics.size > 0 -%}
+          <div class="tp-source__cross">
+            <span>亦收录于：</span>
+            {%- for ot in a.other_topics -%}
+            <a class="tp-mini-pill" href="{{ ot.url | relative_url }}">{{ ot.title }}</a>
+            {%- endfor -%}
+          </div>
+          {%- endif -%}
+        </footer>
+      </article>
+      {%- endfor -%}
+    </div>
+  </section>
+
+  {%- if tp.cross_relations.size > 0 -%}
+  <section class="tp-section" id="cross-relations" aria-labelledby="relations-heading">
+    <header class="tp-section__head">
+      <div>
+        <p class="tp-eyebrow">Cross-Document Synthesis · 跨文献互证与推论</p>
+        <h2 id="relations-heading">跨文献对照分析（{{ tp.relations_count }} 组）</h2>
+        <p class="tp-section__sub">将不同年份、不同受访视角的一手文献并置比对。为恪守档案严谨性，以下每组分析均明确拆分<b>单篇文献实证</b>、<b>两篇互证关系</b>、<b>编辑部综合推论</b>与<b>推论适用边界</b>。</p>
+      </div>
+    </header>
+
+    <div class="tp-relations">
+      {%- for r in tp.cross_relations -%}
+      <article class="tp-rel" id="{{ r.relation_id }}">
+        <header class="tp-rel__head">
+          <span class="tp-rel__id">{{ r.relation_id }}</span>
+          <span class="tp-tag tp-tag--rel">{{ r.relation_type }}</span>
+          <h3 class="tp-rel__title">{{ r.shared_subject }}</h3>
+        </header>
+
+        <div class="tp-rel__pair">
+          <div class="tp-rel__side">
+            <p class="tp-rel__side-head">
+              <code>{{ r.source_a.id }}</code>
+              {%- if r.source_a.url != "" -%}
+              <a href="{{ r.source_a.url | relative_url }}">{{ r.source_a.title }}{% if r.source_a.segment_anchor %} (§{{ r.source_a.segment_anchor }}){% endif %}</a>
+              {%- else -%}
+              <span>{{ r.source_a.title }}</span>
+              {%- endif -%}
+            </p>
+            <p class="tp-rel__ev">{{ r.evidence_a }}</p>
+          </div>
+          <div class="tp-rel__side">
+            <p class="tp-rel__side-head">
+              <code>{{ r.source_b.id }}</code>
+              {%- if r.source_b.url != "" -%}
+              <a href="{{ r.source_b.url | relative_url }}">{{ r.source_b.title }}{% if r.source_b.segment_anchor %} (§{{ r.source_b.segment_anchor }}){% endif %}</a>
+              {%- else -%}
+              <span>{{ r.source_b.title }}</span>
+              {%- endif -%}
+            </p>
+            <p class="tp-rel__ev">{{ r.evidence_b }}</p>
+          </div>
+        </div>
+
+        <dl class="tp-rel__synthesis">
+          <div>
+            <dt><span class="tp-badge tp-badge--fact">史料互证</span></dt>
+            <dd>{{ r.relation_explanation }}</dd>
+          </div>
+          <div>
+            <dt><span class="tp-badge tp-badge--interp">综合推论</span></dt>
+            <dd>{{ r.interpretation }}</dd>
+          </div>
+          {%- if r.limitations != "" -%}
+          <div>
+            <dt><span class="tp-badge tp-badge--limit">推论边界</span></dt>
+            <dd>{{ r.limitations }}</dd>
+          </div>
+          {%- endif -%}
+          {%- if r.reader_path != "" -%}
+          <div>
+            <dt><span class="tp-badge tp-badge--guide">对读顺序</span></dt>
+            <dd>{{ r.reader_path }}</dd>
+          </div>
+          {%- endif -%}
+        </dl>
+      </article>
+      {%- endfor -%}
+    </div>
+  </section>
+  {%- endif -%}
+
+  <section class="tp-section" id="boundaries" aria-labelledby="boundaries-heading">
+    <header class="tp-section__head">
+      <div>
+        <p class="tp-eyebrow">Scope &amp; Verification · 边界与校勘</p>
+        <h2 id="boundaries-heading">考证范围边界与校勘札记</h2>
+      </div>
+    </header>
+
+    <div class="tp-scope">
+      <div class="tp-scope__box tp-scope__box--in">
+        <h3><i class="fas fa-circle-check" aria-hidden="true"></i> 本专题纳入范围</h3>
+        <ul>
+          {%- for inc in tp.inclusions -%}
+          <li>{{ inc }}</li>
+          {%- endfor -%}
+        </ul>
+      </div>
+      <div class="tp-scope__box tp-scope__box--out">
+        <h3><i class="fas fa-circle-minus" aria-hidden="true"></i> 本专题排除范围（不作过度推演）</h3>
+        <ul>
+          {%- for exc in tp.exclusions -%}
+          <li>{{ exc }}</li>
+          {%- endfor -%}
+        </ul>
+      </div>
+    </div>
+
+    {%- if tp.notes.size > 0 -%}
+    <div class="tp-notes-box">
+      <h3><i class="fas fa-clipboard-check" aria-hidden="true"></i> 史料校勘与译文核验说明</h3>
+      <ul>
+        {%- for n in tp.notes -%}
+        <li>
+          {%- if n.issue != "" -%}<strong>{{ n.issue }}：</strong>{%- endif -%}
+          <span>{{ n.detail }}</span>
+        </li>
+        {%- endfor -%}
+      </ul>
+    </div>
+    {%- endif -%}
+
+    {%- if tp.unresolved_questions.size > 0 -%}
+    <div class="tp-notes-box tp-notes-box--open">
+      <h3><i class="fas fa-circle-question" aria-hidden="true"></i> 待补证的开放问题</h3>
+      <ul>
+        {%- for q in tp.unresolved_questions -%}
+        <li>{{ q }}</li>
+        {%- endfor -%}
+      </ul>
+    </div>
+    {%- endif -%}
+  </section>
+
+  <nav class="tp-pager" aria-label="相邻专题导航">
+    {%- if tp.prev_topic -%}
+    <a class="tp-pager__link" href="{{ tp.prev_topic.url | relative_url }}">
+      <small>← 上一专题</small>
+      <strong>{{ tp.prev_topic.title }}</strong>
+    </a>
+    {%- else -%}
+    <span></span>
+    {%- endif -%}
+    <a class="tp-pager__all" href="{{ '/topics/' | relative_url }}">全部 14 个专题</a>
+    {%- if tp.next_topic -%}
+    <a class="tp-pager__link tp-pager__link--next" href="{{ tp.next_topic.url | relative_url }}">
+      <small>下一专题 →</small>
+      <strong>{{ tp.next_topic.title }}</strong>
+    </a>
+    {%- else -%}
+    <span></span>
+    {%- endif -%}
+  </nav>
+</div>
+
+<script>
+(function () {
+  var btn = document.querySelector("[data-toggle-all-orig]");
+  if (!btn) return;
+  btn.addEventListener("click", function () {
+    var open = btn.getAttribute("aria-pressed") !== "true";
+    btn.setAttribute("aria-pressed", open ? "true" : "false");
+    btn.textContent = open ? "收起全部原文引证" : "全部展开原文引证";
+    document.querySelectorAll("[data-orig-details]").forEach(function (d) {
+      if (open) d.setAttribute("open", "");
+      else d.removeAttribute("open");
+    });
+  });
+})();
+</script>

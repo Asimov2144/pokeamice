@@ -34,6 +34,7 @@ layout: default
           </h1>
           {%- endif %}
           {% include page__meta.html %}
+          {% if page.collection == "posts" %}<div class="cf-header-bar" data-pagefind-ignore>{% include article-cite-feedback.html inline_only=true %}</div>{% endif %}
           {% include resource-card.html document=page %}
         </header>
       {% endunless %}
@@ -51,6 +52,7 @@ layout: default
           {{ content }}
           {%- comment -%} 站内长文也有图鉴条目（跑过的篇目才出，其余什么都不输出） {%- endcomment -%}
           {% include post-lore.html %}
+          {% if page.collection == "posts" %}{% include article-cite-feedback.html %}{% endif %}
           {% include article-link-analysis.html %}
           {% include article-references.html %}
           {% include resource-related.html %}

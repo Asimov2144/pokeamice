@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>TripAdvisor</h2>
-    <span>1 篇文章 · 0 条评注 · 2009</span>
+    <span>1 篇文章 · 2009</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,12 +22,9 @@ search: false
     <article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第146回</p>
   <h3><a href="/gamefreak-director/entry-146/">[GameFreak部长专栏] 第146回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 祝贺！宝可梦中心东京！ 听说它在“2008年外国人想去的日本旅游景点”中排名第3！ 据说是根据 TripAdv</span>
+  <span>宝可梦中心东京在 TripAdvisor 统计的“2008年外国游客想去的日本旅游景点”榜单中排名第3，增田顺一得知后十分欣喜，并分享了完整的前20名榜单。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

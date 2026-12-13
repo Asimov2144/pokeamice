@@ -9,10 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>事件</p>
     <h2>PRESS START 2011</h2>
-    <span>2 篇文章 · 0 条评注 · 2011</span>
+    <span>2 篇文章 · 2011</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/events/">返回事件索引</a>
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -21,18 +22,15 @@ search: false
     <article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第211回</p>
   <h3><a href="/gamefreak-director/entry-211/">[GameFreak部长专栏] 第211回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 9月19日（周一），我一整天都在名古屋。 要问为什么…… 我去参加了 Fami通主办的“PRESS START</span>
+  <span>增田顺一前往名古屋参加“PRESS START 2011”游戏音乐古典音乐会，盛赞现场演出与景山将太的编曲，也遗憾因时间所限未能多聊宝可梦15周年与《宝可梦 黑·白》一周年。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2011 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 初！</p>
   <h3><a href="/gamefreak-staff/entry-233/">【工作日志】2011年首次挑战交响乐演出</a></h3>
-  <span>&lt;div data-gf-language-panel=&quot;zh-CN&quot; 大家好，我是 Jidanu。 虽然已经过去好一阵子了……&lt;br 前些日子，我去听了“PRESS START 2011”！ 或许大家之中已经有不少人知晓，PRESS START 是一场&lt;br 跨越主机平台、厂商与作品新旧，&lt;br 汇聚日本游戏音乐的交响音乐会。&lt;br 今年已经是这项活动举办</span>
+  <span>Jidanu 记录首次亲临游戏音乐交响音乐会“PRESS START 2011”的观演体验，见证《宝可梦》系列乐曲首次登台演奏，并赞叹声音设计师影（景山将太）利用工作之余耗时半年独立完成《宝可梦 特别组曲》管弦乐总谱的挑战精神。</span>
 </article>
 
   </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
+
 </section>

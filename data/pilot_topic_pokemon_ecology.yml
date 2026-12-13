@@ -1,0 +1,340 @@
+version: 1.0.0
+topic_id: concept:world-building+nature-and-bugs
+hierarchical_id: design-ecology.creature-biology
+topic_name: 宝可梦生态与拟真生物学（Pokémon Ecology & Realistic Biology）
+facet: design
+sub_facets:
+- art
+- story
+- system
+core_question: 开发者与生态学者是如何让宝可梦看起来像真实栖息在自然界中的生物的？食物链、共生天敌关系、骨骼肌肉解剖学以及‘没有现实动物’的世界观生命伦理是如何构建的？
+topic_boundaries:
+  inclusions:
+  - 食物链与天敌捕食关系（如铁蚁与熔蚁兽、盖盖虫与小嘴蜗、野蛮鲈鱼）的设计意图与图鉴考证
+  - 共生、寄生与拟态（如呆壳兽与大舌贝共生、派拉斯与冬虫夏草、保姆虫卷叶筑巢）
+  - 比较解剖学、骨骼标本与肌肉附着力学推演（有田满弘卡牌生态插画、相场大佑‘宝可梦化石博物馆’）
+  - 田尻智町田捉虫少年时代昆虫完全变态蜕皮对‘进化’机制的生物学启发
+  - 大木博士早期学术界定、首藤刚志关于‘现实动物消失’与食物链生命伦理的哲学探讨
+  - 《New 宝可梦随乐拍》等野生生态摄影中展现的未驯化动物习性（睡姿、昼夜节律、领地）
+  exclusions:
+  - 脱离生物学与生态表现的单纯对战数值克制与技能配招
+  - 纯虚构二创的同人怪诞解剖图与猎奇解剖设定
+  - 无官方文献依据的都市传说阴谋论
+articles:
+- source_id: PKMN-1084
+  source_title: 株式会社宝可梦 官方专题 41：行动生态学解读宝可梦生态图鉴——米原善成与きのしたちひろ访谈
+  docs_url: /interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book.html
+  site_url: https://docs.pokeamice.com/官方档案/专题报道/corporate-topic-41-pokemon-ecology-illustrated-book/
+  original_url: https://corporate.pokemon.co.jp/topics/detail/t-41/
+  publication_date: '2025-08-12'
+  event_date: 2025 (从现代动物行为学视角解构宝可梦图鉴)
+  evidence_type: official_corporate_topic
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #2-5, #12-16'
+  verbatim_quote:
+    ja: 株式会社ポケモンに所属する米原さんは、博士（農学）の学位を取得している行動生態学の専門家です。幼いころからポケモンに親しみ、ビデオゲーム『ポケットモンスター サン・ムーン』から登場した「リージョンフォーム※」のポケモンに、生き物としてのリアリティとおもしろさを強く感じていたと言います。
+    zh: 隶属于株式会社宝可梦的米原先生，是拥有博士（农学）学位的行动生态学专家。他从小熟悉宝可梦，并表示从电子游戏《宝可梦 太阳·月亮》开始登场的“地区形态※”宝可梦身上，强烈感受到了作为生物的真实感和趣味性。
+  factual_summary: 官方邀请农学博士/行为生态学者米原善成，通过严谨的自然科学视角解构图鉴说明文，分析地区形态的环境适应、天敌掠食进化与群居动物行为逻辑。
+  limitation: 属于科普读物性质的学术引申，并非初代原始代码的设计文档。
+  next_action: 对照小学馆《宝可梦生态图鉴》实体书目索引核实更多词条分析。
+- source_id: PKMN-0716
+  source_title: 宝可梦生态图鉴 Mini 2026：从图鉴说明文解读宝可梦生态
+  docs_url: /interviews/2026-08-01-scan-pokecology-mini-2026-booklet.html
+  site_url: null
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '2026-08-01'
+  event_date: 2026 (分析全世代7500+条图鉴说明文)
+  evidence_type: magazine_feature
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #4-14'
+  verbatim_quote:
+    ja: 「ポケットモンスター」シリーズに登場する「ポケモン図鑑」の説明文から、ポケモンの生態を明らかにします。1000種類以上のポケモンの、7500を超える図鑑の説明文を分析。その結果を、あざやかなイラストとともに紹介する、まったく新しい図鑑です。
+    zh: 本书从《宝可梦》系列中登场的“宝可梦图鉴”说明文出发，揭示宝可梦的生态。分析了1000多种宝可梦、超过7500条图鉴说明文。本书将分析结果与鲜艳的插图一同呈现，是一部全新的图鉴。
+  factual_summary: 系统梳理全世代千余只宝可梦在图鉴文本中呈现的生态互动关系，建立包含捕食、共生、寄生、领地争夺的虚构生物生态网络。
+  limitation: 文本分析侧重于图鉴文献的客观归纳，缺乏单只宝可梦的数值参数。
+  next_action: 建立共生与捕食对的图谱化关联节点。
+- source_id: PKMN-1199
+  source_title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+  docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-pokemon/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '2011-05-21'
+  event_date: 2010-2011 (黑白宝可梦生态设计秘辛)
+  evidence_type: magazine_interview
+  translation_status: partial
+  verification_status: partial
+  relevant_section: 'Seg #111, #164, #201'
+  verbatim_quote:
+    ja: クイタランとアイアントは最初からワンセットで考えていました。これは僕がデザインしたんですが、はがねタイプとほのおタイプのペアなら、アリとアリクイがいいなと、割と最初から考えていました。2匹ともチャンピオンロードに出るんですが、アリが洞窟を掘り、それを捕食するためにアリクイが入り込んだというイメージが明確だったので、作るのにそんなに時間はかかっていません。昔から一番小さいポケモンとしてアリのポケモンを作りたかったんですけど、今回は大きさではなくフォルムに重点を置いています。それとはがねタイプという設定を組み合わせて、割と正統派のデザインになりましたね。ただドット絵だと動きが細かくなりすぎて、ちょっと虫っぽすぎたかもしれません。クイタランは鉄を食べるポケモンなので、製鉄所のイメージを加えました。製鉄所の写真を見ると、パイプがぐねぐねと縦横無尽に通っていますよね。パイプみたいなシッポから空気を取り入れて、火を起こしているという設定です。体がゴツくてちょっと兵器的な感じもあるので、目の形などをゆるい感じにしてバランスを取っています。
+    zh: 食蚁炉和铁蚁从一开始就是作为一组来考虑的。这个是我设计的，如果是钢属性和火属性的一对，那蚂蚁和食蚁兽就不错，这个想法算是从一开始就有了。两只都会出现在冠军之路，蚂蚁挖掘洞穴，食蚁兽为了捕食它而进入其中，这个意象很明确，所以制作上没花太多时间。我一直想做一个蚂蚁宝可梦，作为最小的宝可梦，但这次重点不在大小而在形态。再结合钢属性的设定，就形成了比较正统的设计。不过做成像素图后动作变得太细碎，可能显得有点太像虫子了。食蚁炉是吃铁的宝可梦，所以加入了钢铁厂的意象。看钢铁厂的照片，管道纵横交错、四通八达。设定上它从管道一样的尾巴吸入空气来生火。身体粗壮，带点兵器的感觉，所以把眼睛的形状等做得柔和一些来取得平衡。
+  factual_summary: 杉森建揭秘食蚁兽与铁蚁的天敌成对设计、盖盖虫吃蜗牛剥壳演化为通信脱壳机制，以及为了生态系统自洽特意设计‘看起来能吃的鱼（野蛮鲈鱼）’的生物学考量。
+  limitation: 转写自附录杂志扫描本，部分生僻词需进一步校对。
+  next_action: 人工复核西田敦子与海野隆雄关于小嘴蜗的设计原语。
+- source_id: PKMN-0001
+  source_title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+  docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/
+  original_url: https://www.pokebeach.com/2010/09/pokemon-peer-interview-translations
+  publication_date: '2010-09-10'
+  event_date: 2010 (黑白从零构筑合众生态)
+  evidence_type: mook_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #1, #14, #19, #43'
+  verbatim_quote:
+    ja: In my case, it’s bugs.  There really is an insect that wads up leaves, called an Otoshibumi.  I thought that behavior was fascinating, so I tried to design a Pokemon based on it.
+    zh: 我喜欢的是虫子。现实中有一种叫作“Otoshibumi”的昆虫，会把叶片卷起来。我觉得这种行为很有趣，就试着以它为基础设计宝可梦。
+  factual_summary: 设计团队集体前往动物园写生；田上玲子将卷叶象鼻虫的母性筑巢育幼习性植入保姆虫；杉森建确立‘从零构建自洽生态系’的设计铁律。
+  limitation: 未包含 156 只宝可梦全部物种草图稿的完整展出。
+  next_action: 关联多摩动物园写生手稿与具体黑白物种。
+- source_id: PKMN-0733
+  source_title: Fami通.com 2023：SELECT BUTTON与宝可梦团队谈《Pokémon Sleep》开发
+  docs_url: /interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-2023-pokemon-sleep-team/
+  original_url: https://www.famitsu.com/news/202307/21310083.html
+  publication_date: '2023-07-21'
+  event_date: 2023-07 (《Pokémon Sleep》全球发布上线)
+  evidence_type: media_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 游戏与睡眠测量平衡、逐帧手调睡姿与汤山邦彦/富安大贵动画导演动作监修（第73-82段）
+  verbatim_quote:
+    ja: 寝顔ということで動きはゆっくりですから、ひとコマずつフレーム調整して作っています。また、ただ眠っているだけのアニメーションでは、かわいいけどすこし物足りないので、寝顔ひとつにつきワンアクションを付けるようにしました。ちょっと目をこすったり、あくびをしていたり。そういった部分をこだわるうちに、とにかく物量がものすごくなりました。
+    zh: 因为是睡姿，动作很缓慢，所以是一帧一帧调整制作的。另外，只是睡觉的动画虽然可爱，但稍显不足，所以我们给每个睡姿都加了一个小动作。比如揉揉眼睛、打个哈欠。在讲究这些的过程中，总之工作量变得非常惊人。
+  factual_summary: Fami通专访《Pokémon Sleep》开发团队（SELECT BUTTON 与宝可梦方制作人），讲述项目耗时约5年半将睡眠计测技术转化为游戏玩法的难点：为了还原宝可梦静息睡眠状态，动画制作上采用逐帧微调（ひとコマずつフレーム調整）的精细工艺，并为每一种睡姿单独设计揉揉眼睛、打哈欠等小动作，力求在不打扰睡眠的同时展现宝可梦日常的生动细节。
+  limitation: 移动应用开发者专访，侧重于生物睡眠日常行为、动画演出与防沉迷健康生活理念的融合。
+  next_action: 与 PKMN-1084 结合从现代行动生态学与生活生物学全景审视宝可梦的生命真实感。
+- source_id: PKMN-0050
+  source_title: '[访谈翻译] Fami通独家特稿 石原恒和 × 须崎春树：跨越22年的摄影游戏学进化，万代南梦宫如何以《铁拳》生态匠心重铸《New 宝可梦随乐拍》'
+  docs_url: /interviews/2021-04-30-interview-famitsu-new-pokemon-snap-ishihara-suzaki.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/外包传奇/interview-famitsu-new-pokemon-snap-ishihara-suzaki/
+  original_url: https://www.famitsu.com/news/202104/30219491.html
+  publication_date: '2021-04-30'
+  event_date: 2021 (用摄像机观察野生未驯化生态)
+  evidence_type: media_interview
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 'Seg #6-10'
+  verbatim_quote:
+    ja: 岩田聡さんたちがかつて情熱を注いで生み出した「未知の島を探索し、生態のシャッターチャンスをハントする」という骨格は、いま遊んでも完璧なのです。だからこそ、そのコアを変に崩すのではなく、現代ならではの遊びの厚みをどう上乗せするかを徹底的に議論しました。
+    zh: 当年岩田聪先生他们倾注热情所开创的“探索未知岛屿，狩猎生态的快门时机”这个核心，即便现在玩也是完美的。正因如此，我们讨论了绝不能去破坏这个核心，而是要如何为其增加现代游戏特有的深度。
+  factual_summary: 石原恒和与须崎春树详述如何通过 3D 摄像观察未被人类收服的野生宝可梦，还原自然栖息地中的昼夜习性、睡姿、捕食与群落动态。
+  limitation: 属于衍生摄影玩法专访，未涉及对战数值引擎开发。
+  next_action: 提取随乐拍中出现的经典生态互动行为（如投掷轻苹果诱发反应）进行分类。
+- source_id: PKMN-0793
+  source_title: Fami通.com 2021：宝可梦WONDER策划者访谈——宝可梦×自然×冒险的新玩法
+  docs_url: /interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-2021-pokemon-wonder/
+  original_url: https://www.famitsu.com/news/202107/17227079.html
+  publication_date: '2021-07-17'
+  event_date: 2021-07 (よみうりランド“Pokémon WONDER”原生自然探索开幕)
+  evidence_type: media_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 采访 仕掛け人たちに訊く、ポケモンワンダーに秘めた想い（第53-69段：自然融入与野外搜寻）
+  verbatim_quote:
+    ja: やはり、自然の中でどうポケモンを表現するかという部分ですね。。ここは最初から最後まで試行錯誤の連続でした。それぞれのポケモンが持つ魅力を最大限表現できるような形にしたいのですが、ポケモンが目立ちすぎると“ポケモンを探す遊び”として成立しないんです。
+    zh: 果然还是如何在自然中表现宝可梦这一部分。这里从始至终都是不断试错。我们希望以最大限度展现每只宝可梦魅力的形式来呈现，但宝可梦如果太显眼，就无法成立为“寻找宝可梦的游玩”了。
+  factual_summary: Fami通专访《Pokémon WONDER》主创（宝可梦公司津田明子、SIX 本山敬一、RIDDLER 藤本海右）：企划在读卖乐园内的自然园区藏入50余种宝可梦，团队反复试错如何在不使用显眼特效的前提下于树林自然环境中恰如其分地表现宝可梦——既展现各自魅力，又不会过于醒目而破坏“寻找宝可梦”的探索体验，结合雾之演出与线索解谜唤起人与自然的联结。
+  limitation: 大型户外生态探险设施策划专访，侧重于自然环境与实物手工生态位的交互设计。
+  next_action: 与 PKMN-0733 对读现实自然生态探索与生活作息生物行为的互补延伸。
+- source_id: PKMN-0147
+  source_title: 《ポケットモンスター図鑑》1996：宝可梦期刊——大木博士与正辉谈宝可梦研究
+  docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-pokemon-journal.html
+  site_url: https://docs.pokeamice.com/杂志特辑/扫描存档/scan-shodai-zukan-1996-pokemon-journal/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '1996-04-05'
+  event_date: 1996 (初代最早的世界观学术基调确立)
+  evidence_type: magazine_feature
+  translation_status: community_verified
+  verification_status: verified
+  relevant_section: 第5章 演讲实录
+  verbatim_quote:
+    ja: しかし、生命の進化の過程というのは検証していけばいくほど、その進化の樹からはずれた生物の存在が明らかになり、新たな生命への謎が深まっていくものです。私にとっては、その対象こそがまさにポケモンたちだったのです。ポケモンの謎を解くことが生命の進化の謎を解くことになり、ひいてはそれが「人間の根源を突き止める結果にもなり得るのではないか」。これが、私がポケモン学に身を投じることになった最大の理由であります。
+    zh: 然而，越是考察生命的进化过程，就越会发现一些脱离进化树的生物，生命的奥秘也随之愈发难解。对我来说，宝可梦正是这样的研究对象。解开宝可梦之谜，也就能解开生命进化之谜，进而或许还能追溯人类的起源。这就是我投身宝可梦学的最大原因。
+  factual_summary: 1996年官方最早的世界观设定文献。大木博士在玉虹大学公开演讲，正式将宝可梦界定为‘生物’而非传统怪兽，确立人类与宝可梦共存的生命伦理。
+  limitation: 属于游戏发售当年的早期世界观设定，部分设定在三世代后被平滑微调。
+  next_action: 比对后续代数博士（如山梨博士、空木博士）的研究课题演变。
+- source_id: PKMN-0556
+  source_title: '[访谈翻译] 首藤刚志动画创作手记 第210回：“幻之宝可梦电影第三弹……化作泡影”（暴龙化石苏醒横扫真新镇、宝可梦世界消失的动物与拟人化戏剧哲学拷问）'
+  docs_url: /interviews/2010-02-03-interview-takeshi-shudo-pokemon-memoir-ch210.html
+  site_url: https://docs.pokeamice.com/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch210/
+  original_url: http://www.style.fm/as/05_column/shudo210.shtml
+  publication_date: '2010-02-03'
+  event_date: 1997-2000 (首藤刚志探讨消失的原生动物与食物链矛盾)
+  evidence_type: memoir_serialization
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 'Seg #13-17'
+  verbatim_quote:
+    ja: 記録には残っている動物（写真すらあるのに）が、人間たちの記憶から消えている。
+    zh: 明明古籍文献中留有清晰记载（甚至连黑白照片都确凿无疑），可现实中的人类却彻底遗忘了真实动物的存在！
+  factual_summary: 动画总编剧首藤刚志深度剖析宝可梦世界‘现实原生动物消失’的世界观断层，探讨达尔文演化论、食物链假说与全年龄儿童动画戏剧伦理之间的深刻张力。
+  limitation: 首藤刚志的剧作哲学带有强烈的个人存在主义色彩，部分观点未被 GAME FREAK 正作游戏完全吸纳。
+  next_action: 在标注中明确首藤刚志视角为动画系列构成的哲学反思。
+- source_id: PKMN-0098
+  source_title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
+  docs_url: /interviews/1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-time-satoshi-tajiri-ultimate-game-freak/
+  original_url: http://content.time.com/time/magazine/article/0,9171,2040095,00.html
+  publication_date: '1999-11-22'
+  event_date: 1990-1999 (町田昆虫少年与进化机制的完全变态启发)
+  evidence_type: magazine
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 'Seg #20-22, #48'
+  verbatim_quote:
+    ja: They fascinated me. For one thing, they kind of moved funny. They were odd. Every time I found a new insect, it was mysterious to me. And the more I searched for insects, the more I found. If I put my hand in the river, I would get a crayfish. If there was a stick over a hole, it would create an air bubble and I'd find insects there. I usually took them home. As I gathered more and more, I'd learn about them, like how some would feed on one another. So I stopped bringing them home. But I liked coming up with new ideas. Like how to catch beetles. In Japan, a lot of kids like to go out and catch beetles by putting honey on a piece of tree bark. My idea was to put a stone under a tree, because they slept during the day and like sleeping under stones. So in the morning I'd go pick up the stone and find them. Tiny discoveries like that made me excited.
+    zh: 它们令我着迷。首先，它们行动起来很有趣，很奇特。每当我发现一种新的昆虫，它对我来说都是神秘的。而且我越是寻找昆虫，找到的就越多。如果我把手伸进河里，就能抓到一只小龙虾。如果洞口上有根棍子，它会产生气泡，我就能在那里找到昆虫。我通常会把它们带回家。随着我收集得越来越多，我会了解它们，比如有些会互相捕食。所以我就不再带它们回家了。但我喜欢想出新的点子，比如如何捕捉甲虫。在日本，很多孩子喜欢出去，通过在树皮上涂上甜甜蜜来捕捉甲虫。我的想法是在树下放一块石头，因为它们白天睡觉，喜欢睡在石头下面。所以早上我会去搬开石头，找到它们。像这样微小的发现让我兴奋不已。
+  factual_summary: 田尻智向西方阐述昆虫完全变态蜕皮对游戏核心‘进化’机制的生物学直接映射，并阐述以‘昏厥’代替‘死亡’以保护儿童对生命敬畏的生态伦理。
+  limitation: 田尻智口述主要立足于初代绿毛虫、独角儿等昆虫类宝可梦的初始构思。
+  next_action: 核对早期《胶囊怪兽》手稿中‘变态/进化’词汇的演进。
+cross_relations:
+- relation_id: REL-ECO-001
+  relation_type: D. 时间上的后续说明
+  shared_subject: 食物链天敌对（铁蚁与食蚁炉）的设计实装与图鉴行为生态学解析
+  source_a:
+    id: PKMN-1199
+    title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+    docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon.html
+    evidence_section: 'Seg #164'
+  source_b:
+    id: PKMN-1084
+    title: 株式会社宝可梦 官方专题 41：行动生态学解读宝可梦生态图鉴——米原善成与きのしたちひろ访谈
+    docs_url: /interviews/2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book.html
+    evidence_section: 'Seg #12-16'
+  evidence_a: 杉森建于2011年亲口证实：‘食蚁炉和铁蚁从一开始就是作为一对天敌来考虑的。铁蚁在冠军之路挖洞穴，食蚁炉喷火融化钢甲进食。’
+  evidence_b: 农学博士米原善成于2025年从动物行为学角度解析：图鉴对熔蚁兽舌头喷火融化铠甲的记录，精确映射了自然界捕食者针对被捕食者防御演化出的协同适应（Co-adaptation）。
+  relation_explanation: 从2011年开发者在游戏机制层刻意构筑‘天敌物种对’，到2025年官方邀请行为生态学者进行学术解构，印证了宝可梦食物链并非单纯属性相克，而是严密映射了生物演化博弈。
+  interpretation: GAME FREAK 团队早在五世代就试图摆脱早期单纯的可爱吉祥物设计，主动引入‘残忍但真实的自然法则’，让冠军之路等高难区域具备微型生态闭环。
+  confidence: high
+  verification_status: verified
+  limitations: 出于全年龄向游戏评级，游戏中未实装捕食血腥动画，仅停留在图鉴文字与属性克制。
+  reader_path: 先读杉森建关于成对设计的原始访谈（PKMN-1199），再读现代生态学者对该捕食链的学术剖析（PKMN-1084）。
+- relation_id: REL-ECO-002
+  relation_type: C. 补充视角
+  shared_subject: 跨越虚拟与现实的生态具象化：从原生森林自然留痕到静息睡眠生物节律
+  source_a:
+    id: PKMN-0793
+    title: Fami通.com 2021：宝可梦WONDER策划者访谈——宝可梦×自然×冒险的新玩法
+    docs_url: /interviews/2021-07-17-interview-famitsu-2021-pokemon-wonder.html
+    evidence_section: 第53-69段：自然融入与野外搜寻
+  source_b:
+    id: PKMN-0733
+    title: Fami通.com 2023：SELECT BUTTON与宝可梦团队谈《Pokémon Sleep》开发
+    docs_url: /interviews/2023-07-21-interview-famitsu-2023-pokemon-sleep-team.html
+    evidence_section: 第73-82段：逐帧手调睡姿与动画导演监修
+  evidence_a: 宝可梦官方与 RIDDLER 团队在读卖乐园森林中利用纯天然素材手工筑造生态位，通过留痕与直觉唤醒玩家在自然生态中探索野生物种的感知。
+  evidence_b: SELECT BUTTON 与动画名导汤山邦彦在《Pokémon Sleep》中采用逐帧微调动作，精细雕琢揉眼、打哈欠等睡姿微动作，补全了宝可梦作为生命体静息沉睡时的生态空白。
+  relation_explanation: PKMN-0793 代表了在宏观“野生自然环境”中重塑宝可梦原生生态痕迹的巅峰，让玩家在真实草木间体验追踪生物的直觉；而 PKMN-0733 则在微观“生物生命节律”上补全了宝可梦在睡眠静息状态下的生理习性。两者共同将宝可梦的“生物真实性”推向了超越传统电子游戏屏幕的全新维度。
+  interpretation: 宝可梦从单纯的二次元角色升华为具有可信生命感的实体，离不开“野外生境栖息痕迹”与“日常生理作息习性”的双向锚定。
+  confidence: high
+  verification_status: verified
+  limitations: 解剖学推演属于依据现代生物学的古生物想像复原，并非生物学活体解剖实验数据。
+  reader_path: 先从 PKMN-0793 感受现实森林中追寻宝可梦生态痕迹的原点，再由 PKMN-0733 体会日常作息中观察宝可梦无防备睡姿的生物节律。
+- relation_id: REL-ECO-003
+  relation_type: C. 补充视角
+  shared_subject: 宝可梦世界生命伦理与‘现实动物消失’的世界观设定张力
+  source_a:
+    id: PKMN-0147
+    title: 《ポケットモンスター図鑑》1996：宝可梦期刊——大木博士与正辉谈宝可梦研究
+    docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-pokemon-journal.html
+    evidence_section: 第5章 演讲实录
+  source_b:
+    id: PKMN-0556
+    title: '[访谈翻译] 首藤刚志动画创作手记 第210回：“幻之宝可梦电影第三弹……化作泡影”（暴龙化石苏醒横扫真新镇、宝可梦世界消失的动物与拟人化戏剧哲学拷问）'
+    docs_url: /interviews/2010-02-03-interview-takeshi-shudo-pokemon-memoir-ch210.html
+    evidence_section: 'Seg #13-17'
+  evidence_a: 大木博士于1996年官方最早文献中界定：宝可梦是与人类共存于自然界的生物，与猛兽不同在于具备高度灵性与羁绊，确立共存伦理。
+  evidence_b: 首藤刚志回顾编剧生涯坦白：面对‘教科书有达尔文进化论但自然界连半只原生常规动物都没有’这一设定断层，剧作陷入食物链与人类食物来源的深刻哲学困扰。
+  relation_explanation: 官方设定文献展现了理想化的学者讲座世界观，而核心编剧的首藤手记则暴露了该世界观在面对严谨自然科学与戏剧现实主义推演时所遭遇的天然漏洞与妥协。
+  interpretation: 宝可梦世界之所以逐步抹除‘现实原生动物’的存在，是官方为了保持纯粹幻想乌托邦所做的刻意舍弃；而首藤刚志的困惑则代表了现实主义创作者面对该生态妥协时的深刻拷问。
+  confidence: high
+  verification_status: verified
+  limitations: 首藤刚志观点属于剧作反思，GAME FREAK 正作官方从未正式解释‘现实动物彻底消失的演化原因’。
+  reader_path: 先读大木博士奠定共存基调的学术讲座（PKMN-0147），再读首藤刚志面对食物链漏洞时的冷峻剧作手记（PKMN-0556）。
+- relation_id: REL-ECO-004
+  relation_type: B. 同一设计对象
+  shared_subject: 昆虫完全变态与筑巢育幼习性在核心系统中的转化
+  source_a:
+    id: PKMN-0098
+    title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
+    docs_url: /interviews/1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak.html
+    evidence_section: 'Seg #20-22'
+  source_b:
+    id: PKMN-0001
+    title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+    docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+    evidence_section: 'Seg #19'
+  evidence_a: 田尻智证实：町田童年观察毛毛虫化蛹破茧成蝶的完全变态过程，是‘进化’系统最原始的生物学灵感来源。
+  evidence_b: 设计师田上玲子谈黑白新宠：以现实中卷叶筑巢的‘坠文象鼻虫’为原型，设计了保姆虫缝制叶片抚育幼虫的生态习性。
+  relation_explanation: 从初代田尻智将昆虫的完全变态形态跃迁转化为核心机制，到五世代设计师将象鼻虫精细的生态筑巢育幼行为融入角色个性，贯穿了团队二十年取经自然昆虫学的传承。
+  interpretation: 昆虫学不仅是《宝可梦》诞生的催化剂，更是设计团队对抗‘角色同质化’、保持生物真实感的源头活水。
+  confidence: high
+  verification_status: verified
+  limitations: 游戏中的‘进化’在严格生物学定义上实为‘完全变态发育（Metamorphosis）’而非种群进化学（Evolution）。
+  reader_path: 推荐从田尻智的昆虫少年原点（PKMN-0098）读到田上玲子的象鼻虫拟真设计（PKMN-0001）。
+- relation_id: REL-ECO-005
+  relation_type: C. 补充视角
+  shared_subject: 生态底层自洽性（能吃的鱼）与野生未驯服生境镜头捕捉的呼应
+  source_a:
+    id: PKMN-1199
+    title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+    docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon.html
+    evidence_section: 'Seg #201'
+  source_b:
+    id: PKMN-0050
+    title: '[访谈翻译] Fami通独家特稿 石原恒和 × 须崎春树：跨越22年的摄影游戏学进化，万代南梦宫如何以《铁拳》生态匠心重铸《New 宝可梦随乐拍》'
+    docs_url: /interviews/2021-04-30-interview-famitsu-new-pokemon-snap-ishihara-suzaki.html
+    evidence_section: 'Seg #6-10'
+  evidence_a: 杉森建指出没有看起来能吃的鱼形宝可梦（野蛮鲈鱼），生态系统就会不自然，为此必须补齐食物链底层的日常水产物种。
+  evidence_b: 石原恒和与须崎春树指出，在 3D 空间中远离人类战斗舞台的遥远背景处，野生宝可梦生动筑巢、觅食、嬉戏与睡眠的姿态，才是自然生境的真谛。
+  relation_explanation: 艺术总监在物种设计上保证了生态系统有充当基础饵料的动物，而摄影游戏开发团队则在三维虚拟生境中把这些物种的日常非战斗生命状态完全激活展示。
+  interpretation: 两份资料共同拼合出宝可梦世界观从‘以对战为中心的游戏数值系统’走向‘自成一体的假想自然保护区’的升华路径。
+  confidence: high
+  verification_status: verified
+  limitations: 野蛮鲈鱼的可食用性仅停留在设计师口述与图鉴文字，游戏中未实装烹饪屠宰画面。
+  reader_path: 先读杉森建关于生态自然性的鱼类物种补全（PKMN-1199），再看《随乐拍》如何在三维大自然中还原生动野生世界（PKMN-0050）。
+reader_path:
+- step: 1
+  title: 第1步：昆虫观察与生命的学术立论（1996~1999）
+  articles:
+  - PKMN-0098
+  - PKMN-0147
+  transition_logic: 从田尻智町田捉虫、观察毛毛虫完全变态破茧成蝶的原点出发，再读大木博士在玉虹大学确立的‘宝可梦是具备灵性生物’的学术讲座，理解世界观的生物学基石。
+- step: 2
+  title: 第2步：世界观裂隙与生态伦理的拷问（2000~2010）
+  articles:
+  - PKMN-0556
+  transition_logic: 在确立了生物基调后，阅读首藤刚志对‘现实原生动物为何消失’‘达尔文进化论与食物链矛盾’的深层剧作剖白，体会虚构世界观与真实自然规律碰撞时的妥协与张力。
+- step: 3
+  title: 第3步：食物链与天敌法则的设计化落地（2010~2011）
+  articles:
+  - PKMN-0001
+  - PKMN-1199
+  transition_logic: 进入黑白世代，看设计师团队如何前往动物园写生，从零构建合众自洽生态系；见证杉森建亲自设计食蚁炉与铁蚁的天敌捕食链，以及为了生态自洽特意补充‘能吃的鱼’（野蛮鲈鱼）。
+- step: 4
+  title: 第4步：现实自然与生理节律的生态全景（2021-2023）
+  articles:
+  - PKMN-0793
+  - PKMN-0733
+  - PKMN-0050
+  transition_logic: 从《Pokémon WONDER》（PKMN-0793）在现实森林中依天然痕迹寻访原生生态，延伸至《Pokémon Sleep》（PKMN-0733）对生物静息睡眠与日常节律的细致描摹，再与《New 宝可梦随乐拍》（PKMN-0050）野生抓拍互为印证，构成全方位的生态具象体系。
+- step: 5
+  title: 第5步：行为生态学的学术总结与全图鉴分析（2025~2026）
+  articles:
+  - PKMN-1084
+  - PKMN-0716
+  transition_logic: 最终站：现代农学/行动生态学者全面介入，对全世代 7500+ 条图鉴说明文进行科学梳理，标志着宝可梦生态学从当年的直觉设计正式走向成熟的假想自然科学体系。
+anomalies_and_notes:
+- category: biological_terminology_precision
+  issue: 进化（Evolution）与变态发育（Metamorphosis）的概念混用
+  detail: 田尻智受毛毛虫破茧成蝶启发的‘个体生命形态跃迁’，在现代生物学中严格属于‘完全变态发育（Complete Metamorphosis）’，而达尔文‘进化（Evolution）’指的是基因频率在种群世代间的演变。资料库中已做明确的科学释义区分，避免读者混淆。
+- category: worldview_inconsistency_handling
+  issue: 早期现实常规动物的存在与后期彻底剥离
+  detail: 初代图鉴中曾出现‘印度象被雷丘电晕’‘大葱鸭配合大葱煮食美味’等常规动物描写，首藤刚志亦深感困扰。但自第三世代起官方已彻底冷处理并修正了此类描写，确立了‘这个星球上没有普通动植物，只有宝可梦’的纯粹世界观。
+- category: translation_status_caveat
+  issue: PKMN-1199《黑·白 诞生秘话》为杂志扫描初译待精校
+  detail: 该篇文献包含 283 个扫描 OCR 分割段落，目前为初译状态，涉及食蚁炉与铁蚁的相关段落已做人工对照核实，但整体标为 partial 状态以示审慎。

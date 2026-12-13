@@ -1,0 +1,383 @@
+version: 1.9.0
+updated_at: '2026-11-14T02:30:00+09:00'
+description: PokeAmice Docs 14 个试点专题全景总索引与跨专题枢纽网络（包含全部 14 个专题、140 篇文献条目、107 篇独立文献、70 组跨文献关联、70 阶读者研读路径与 19 个枢纽节点）。
+statistics:
+  total_topics: 14
+  total_article_entries: 140
+  total_unique_articles: 107
+  total_cross_relations: 70
+  total_reading_steps: 70
+  total_hub_articles: 19
+topics:
+- topic_id: concept:stage-model
+  hierarchical_id: world-design.stage-model
+  topic_name: 舞台取材与地区原型（Stage Model & Regional Inspiration）
+  facet: design
+  sub_facets:
+  - world-building
+  - culture
+  - travel
+  core_question: 开发者在设计各个宝可梦地区（关都、城都、丰缘、神奥、合众、卡洛斯、阿罗拉、伽勒尔、帕底亚）时，是如何从现实地理、人文建筑与当地生态中取材，并在虚构与写实之间进行提炼平衡的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_stage_model.yml
+  report_file: docs/pilot_topic_verification_report.md
+- topic_id: concept:composing+cry-design
+  hierarchical_id: audio-tech.sound-design
+  topic_name: 硬件限制下的音乐与叫声设计（Sound Design & Technical Limitations）
+  facet: audio
+  sub_facets:
+  - tech
+  - process
+  - system
+  core_question: 在 Game Boy 仅有 4 个声道（2 方波、1 三角波、1 噪声）且无专用采样声卡的极端硬件限制下，增田顺一与音频团队是如何手写底层汇编声音驱动（Sound Driver）、合成 151 种宝可梦叫声，并在后续世代（GBC/GBA/NDS/3DS）持续演进声音表现力的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_audio_design.yml
+  report_file: docs/pilot_topic_audio_design_report.md
+- topic_id: concept:hardware-limits+dev-cycle
+  hierarchical_id: tech-history.gen1-dev-secrets
+  topic_name: 初代开发秘辛与技术妥协（First Generation Development Secrets & Technical Compromises）
+  facet: tech
+  sub_facets:
+  - process
+  - system
+  - design
+  core_question: 在长达六年的极度贫困与 Game Boy 仅有 512KB~1MB ROM 的残酷硬件机能限制下，Game Freak 团队是如何通过手写汇编、删减调试工具塞入梦幻、拆分双版本以及克服通信难关完成初代《红·绿》的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_gen1_dev_secrets.yml
+  report_file: docs/pilot_topic_gen1_dev_secrets_report.md
+- topic_id: concept:world-building+nature-and-bugs
+  hierarchical_id: design-ecology.creature-biology
+  topic_name: 宝可梦生态与拟真生物学（Pokémon Ecology & Realistic Biology）
+  facet: design
+  sub_facets:
+  - art
+  - story
+  - system
+  core_question: 开发者与生态学者是如何让宝可梦看起来像真实栖息在自然界中的生物的？食物链、共生天敌关系、骨骼肌肉解剖学以及‘没有现实动物’的世界观生命伦理是如何构建的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_pokemon_ecology.yml
+  report_file: docs/pilot_topic_pokemon_ecology_report.md
+- topic_id: concept:naming
+  hierarchical_id: design-language.pokemon-naming
+  topic_name: 宝可梦命名与双关语学（Pokémon Naming & Wordplay Linguistics）
+  facet: design
+  sub_facets:
+  - story
+  - culture
+  - system
+  core_question: 开发者是如何通过词根拼合（Portmanteau）、多国双关语、拟声拟态词以及音韵象征学为千余只宝可梦命名的？在 Game Boy 5文字限制与全球7国语言同步出海的跨文化禁忌中，命名团队又是如何平衡本地化与统一辨识度的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_pokemon_naming.yml
+  report_file: docs/pilot_topic_pokemon_naming_report.md
+- topic_id: concept:trade+cable-link
+  hierarchical_id: system-connectivity.communication-and-social
+  topic_name: 游戏通信与玩家交流（Communication, Trading & Social Connectivity）
+  facet: system
+  sub_facets:
+  - tech
+  - culture
+  - design
+  core_question: 开发者是如何将 Game Boy 原本仅用于竞技对抗的通信线缆，改造为“促成现实人际交流”的交换与对战机制的？从拆分双版本、通信进化，到移动系统GB、无线适配器、GTS 与现实位置社交，宝可梦团队是如何通过技术迭代不断重构玩家之间的社会学纽带的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_game_communication.yml
+  report_file: docs/pilot_topic_game_communication_report.md
+- topic_id: concept:generations+dev-cycle
+  hierarchical_id: dev-history.generational-transition
+  topic_name: 不同世代的开发过程与范式转移（Development Process & Generational Transitions）
+  facet: process
+  sub_facets:
+  - franchise
+  - tech
+  - design
+  core_question: 从初代 Game Boy 的生死存亡危机，到金银的终极集大成与岩田聪代码重构，再到红蓝宝石的引擎断代阵痛、珍钻的触控双屏探索、黑白的软重启、XY的3D化全球同步，以及现代世代的开发模式转型，GAME FREAK 是如何在长达三十年的软硬件代际更迭中，克服“重制与革新”的开发危机并实现代际范式转移（Paradigm Shifts）的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_generational_dev.yml
+  report_file: docs/pilot_topic_generational_dev_report.md
+- topic_id: concept:battle-system+balance
+  hierarchical_id: game-system.battle-and-balance
+  topic_name: 战斗系统与数值平衡设计（Battle Mechanics, Type Matchups & Competitive Balance）
+  facet: system
+  sub_facets:
+  - design
+  - tech
+  - competitive
+  core_question: 开发者是如何在初代仅有15种属性且充满Bug的简单回合制基础上，构建起一套涵盖多属性相生相克、双打机制、物理特殊分离、数值平衡以及代际特殊对战机制（Mega/极巨化/太晶化）的深度竞技生态系统的？森本茂树与平衡团队又是如何在“儿童易懂性”与“硬核竞技深度”之间维持动态平衡的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_battle_mechanics.yml
+  report_file: docs/pilot_topic_battle_mechanics_report.md
+- topic_id: concept:pokemon-design+art-direction
+  hierarchical_id: art-design.visual-and-character-artistry
+  topic_name: 图形美术与角色视觉设计演变（Visual Design & Character Artistry）
+  facet: art
+  sub_facets:
+  - design
+  - process
+  - tech
+  core_question: 从初代 Game Boy 56×56 黑白 4 色极小点阵、四阶灰度与手工透明水彩设定图，到 GBA/NDS 的 2D 像素动态动画巅峰，再到 3DS《X·Y》全 3D 骨骼建模与现代数字渲染，杉森建、西田敦子、海野隆雄与设计团队是如何在硬件技术飞跃中始终坚守并演进“宝可梦独特视觉辨识度”的？他们的人类角色设计方法论（如依文本设定视觉化与“キャラかみ”专访阐述的设计习惯）与怪兽造型哲学（如皮卡丘的大福/松鼠起源与像素/水彩表达）又是如何奠定宝可梦全球视觉文化的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_character_design.yml
+  report_file: docs/pilot_topic_character_design_report.md
+- topic_id: concept:world-building+mythology
+  hierarchical_id: story-narrative.worldview-and-mythology
+  topic_name: 世界观叙事与神话哲学体系（Lore, Myth & Worldview Narrative）
+  facet: story
+  sub_facets:
+  - design
+  - lore
+  - philosophy
+  core_question: 宝可梦的世界观叙事是如何从初代关都乡野抓虫的低魔日常，逐步演变为涵盖神奥创世神学、相对论反物质维度、合众“真实与理想”双主题、三千年古代战争与生死伦理、乃至究极异兽与平行世界支线的？首藤刚志、增田顺一、大森滋与世界概念团队又是如何在游戏体验优先的前提下，维系世界观设定与跨媒体作品间的一致性与思想深度的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_worldview_mythology.yml
+  report_file: docs/pilot_topic_worldview_mythology_report.md
+- topic_id: concept:media-mix+anime
+  hierarchical_id: media-mix.anime-and-cinematic-narrative
+  topic_name: 媒介混合与动画电影叙事学（Media Mix, Anime & Cinematic Narrative）
+  facet: media_mix
+  sub_facets:
+  - anime
+  - movies
+  - production
+  - cross_media
+  core_question: 宝可梦从1996年濒临商业流产的Game Boy黑白掌机卡带，是如何通过久保雅一的小学馆策划、任天堂跨媒体协同以及首藤刚志奠定的动画叙事基石，成功蜕变为人类商业史上最成功的“媒介混合（Media Mix）”超级IP的？在动画与剧场版的创作一线，首藤刚志与汤山邦彦又是如何跳脱出“游戏促销广告片”的狭隘定位，注入《伴我同行》离家出走少年母题、火箭队边缘人存在主义、动物消失与反驯化伦理、乃至洛奇亚与结晶塔的心理学哲思，从而赋予宝可梦超越世代的生命力？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_media_mix_anime.yml
+  report_file: docs/pilot_topic_media_mix_anime_report.md
+- topic_id: concept:spinoffs+outsourcing
+  hierarchical_id: spinoffs.outsourcing-and-genre-expansion
+  topic_name: 外包开发与旁支玩法扩荒（Spinoffs, Outsourcing & Genre Expansion）
+  facet: game_design
+  sub_facets:
+  - spinoff
+  - outsourcing
+  - mechanics
+  - genre_expansion
+  core_question: 从初代Game Boy单一维度的回合制JRPG，宝可梦是如何通过与Ambrella、HAL研究所、Genius Sonority、Spike Chunsoft、万代南梦宫、SELECT BUTTON等外部顶级工作室深度合作，成功突破传统游戏类型壁垒，繁衍出涵盖语音模拟、生态摄影、3D策略竞技、Roguelike地牢、硬核街机格斗、乃至生活健康娱乐化的庞大旁支宇宙的？石原恒和与任天堂/The Pokémon Company在长达近三十年的外包监理中，又是如何既彻底放权让外包团队发挥类型专长，又严守“宝可梦生态真实感与伙伴平等”的品牌边界的？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_spinoffs_outsourcing.yml
+  report_file: docs/pilot_topic_spinoffs_outsourcing_report.md
+- topic_id: concept:tcg+creatures
+  hierarchical_id: tcg.creatures-craft-and-card-design
+  topic_name: 宝可梦集换式卡牌与Creatures造物工艺（Trading Card Game, Creatures Craft & Card Design）
+  facet: game_design
+  sub_facets:
+  - tcg
+  - creatures
+  - craft
+  - competitive
+  core_question: 宝可梦是如何在《红·绿》尚未发售的 1995 年便超前确立“实体纸牌”媒介战略，并由 Creatures、大山功一与有田满弘从手剪硬纸板与黑白点阵草图起步，锻造出风靡全球的《宝可梦集换式卡牌游戏（PTCG）》的？在长达近三十年的演进中，开发团队又如何一方面坚守基本玩法框架代代相传、一面持续推进卡面物理/数字交互（卡牌e、PTCG Pocket）、高风险博弈规则（TAG TEAM GX）、跨工种研发协作成长以及由玩家自身支撑的官方裁判/主办者赛事共同体？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_pokemon_tcg.yml
+  report_file: docs/pilot_topic_pokemon_tcg_report.md
+- topic_id: concept:studio-culture+gear-project
+  hierarchical_id: team-culture.studio-and-gear-project
+  topic_name: 工作室文化、新生代培育与 Gear Project 原创机制（Studio Culture, Next-Gen Mentoring & Gear Project）
+  facet: team
+  sub_facets:
+  - gear_project
+  - studio_culture
+  - mentoring
+  - r_and_d
+  core_question: 作为凭借《宝可梦》席卷全球的工作室，GAME FREAK 是如何通过制度化的原创孵化机制（从《螺旋破坏者》的偷偷立项到 GEAR / Gear Project 的“3人×3个月”自由提案规则，再到第一/第二制作组双轨制与研究开发部技术中台），在持续支撑超大型 IP 迭代的同时保持小作坊式的创作活力，并借由“禅问答”式思维训练、“掀桌重做”新人研修、绝对实力主义与公开协作文化完成制作人/总监/新人的代际接力？
+  articles_count: 10
+  relations_count: 5
+  data_file: data/pilot_topic_studio_gear_project.yml
+  report_file: docs/pilot_topic_studio_gear_project_report.md
+cross_topic_shared_articles:
+- source_id: PKMN-0146
+  source_title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+  docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-shodai-zukan-1996-staff-interview/
+  hub_degree: 6
+  hub_value: 贯穿 6 个专题的核心纽带文献
+  topics:
+  - concept:composing+cry-design
+  - concept:pokemon-design+art-direction
+  - concept:trade+cable-link
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+  - concept:stage-model
+- source_id: PKMN-0038
+  source_title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+  docs_url: /interviews/1997-10-16-interview-gamefreak-official-red-green-staff.html
+  site_url: https://docs.pokeamice.com/interview-gamefreak-official-red-green-staff/
+  hub_degree: 5
+  hub_value: 贯穿 5 个专题的核心纽带文献
+  topics:
+  - concept:composing+cry-design
+  - concept:battle-system+balance
+  - concept:pokemon-design+art-direction
+  - concept:trade+cable-link
+  - concept:hardware-limits+dev-cycle
+- source_id: PKMN-0054
+  source_title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
+  docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-nom-gold-silver-gamefreak/
+  hub_degree: 4
+  hub_value: 贯穿 4 个专题的核心纽带文献
+  topics:
+  - concept:composing+cry-design
+  - concept:trade+cable-link
+  - concept:generations+dev-cycle
+  - concept:stage-model
+- source_id: PKMN-0001
+  source_title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
+  docs_url: /interviews/2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/
+  hub_degree: 3
+  hub_value: 贯穿 3 个专题的核心纽带文献
+  topics:
+  - concept:pokemon-design+art-direction
+  - concept:world-building+nature-and-bugs
+  - concept:naming
+- source_id: PKMN-0098
+  source_title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
+  docs_url: /interviews/1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-time-satoshi-tajiri-ultimate-game-freak/
+  hub_degree: 3
+  hub_value: 贯穿 3 个专题的核心纽带文献
+  topics:
+  - concept:trade+cable-link
+  - concept:hardware-limits+dev-cycle
+  - concept:world-building+nature-and-bugs
+- source_id: PKMN-0125
+  source_title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神话世界观与Wi-Fi革命）
+  docs_url: /interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori.html
+  site_url: https://docs.pokeamice.com/interview-nom-dp-ishihara-masuda-sugimori/
+  hub_degree: 3
+  hub_value: 贯穿 3 个专题的核心纽带文献
+  topics:
+  - concept:battle-system+balance
+  - concept:generations+dev-cycle
+  - concept:world-building+mythology
+- source_id: PKMN-0637
+  source_title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
+  docs_url: /interviews/2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium/
+  hub_degree: 3
+  hub_value: 贯穿 3 个专题的核心纽带文献
+  topics:
+  - concept:hardware-limits+dev-cycle
+  - concept:generations+dev-cycle
+  - concept:spinoffs+outsourcing
+- source_id: PKMN-1119
+  source_title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+  docs_url: /interviews/2004-03-21-scan-ndream-108-frlg-developer-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-108-frlg-developer-interview/
+  hub_degree: 3
+  hub_value: 贯穿 3 个专题的核心纽带文献
+  topics:
+  - concept:pokemon-design+art-direction
+  - concept:trade+cable-link
+  - concept:hardware-limits+dev-cycle
+- source_id: PKMN-0016
+  source_title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
+  docs_url: /interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-usum-ohmori-iwao-director/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:studio-culture+gear-project
+  - concept:world-building+mythology
+- source_id: PKMN-0017
+  source_title: '[访谈翻译] Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生'
+  docs_url: /interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-gameinformer-masuda-afterwords-xy/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:stage-model
+  - concept:world-building+mythology
+- source_id: PKMN-0051
+  source_title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
+  docs_url: /interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-nintendo-power-masuda-gens-1-4/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:composing+cry-design
+  - concept:generations+dev-cycle
+- source_id: PKMN-0110
+  source_title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
+  docs_url: /interviews/2000-07-01-interview-nom-special-dialogue-tajiri-ishihara.html
+  site_url: https://docs.pokeamice.com/interview-nom-special-dialogue-tajiri-ishihara/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:naming
+  - concept:stage-model
+- source_id: PKMN-0556
+  source_title: '[访谈翻译] 首藤刚志动画创作手记 第210回：“幻之宝可梦电影第三弹……化作泡影”（暴龙化石苏醒横扫真新镇、宝可梦世界消失的动物与拟人化戏剧哲学拷问）'
+  docs_url: /interviews/2010-02-03-interview-takeshi-shudo-pokemon-memoir-ch210.html
+  site_url: https://docs.pokeamice.com/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch210/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:media-mix+anime
+  - concept:world-building+nature-and-bugs
+- source_id: PKMN-0653
+  source_title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
+  docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-1-global-simultaneous-release.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-xy-chapter-1-global-simultaneous-release/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:generations+dev-cycle
+  - concept:naming
+- source_id: PKMN-0676
+  source_title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
+  docs_url: /interviews/2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo.html
+  site_url: https://docs.pokeamice.com/interview-denfami-xevious-tajiri-sugimori-endo/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:hardware-limits+dev-cycle
+  - concept:naming
+- source_id: PKMN-0703
+  source_title: ORICON NEWS 2021：宝可梦25周年 石原恒和谈人与人的联系
+  docs_url: /interviews/2021-02-27-interview-oricon-2021-ishihara-25th.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-oricon-2021-ishihara-25th/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:trade+cable-link
+  - concept:tcg+creatures
+- source_id: PKMN-1143
+  source_title: INSIDE 2016：宝可梦20年，石原恒和谈现实与虚拟的连接
+  docs_url: /interviews/2016-02-27-interview-inside-2016-ishihara-20th.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-inside-2016-ishihara-20th/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:trade+cable-link
+  - concept:naming
+- source_id: PKMN-1199
+  source_title: Nintendo DREAM 特別付録 2011：宝可梦 黑·白 诞生秘话 总集篇
+  docs_url: /interviews/2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-pokemon/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:world-building+nature-and-bugs
+  - concept:naming
+- source_id: PKMN-1348
+  source_title: Game Informer 2017 探访 Game Freak 绝密档案库：增田顺一与大森滋开箱初代未公开设计手稿——汇编内存分配表、宝可梦叫声合成算法与世代概念演进
+  docs_url: /interviews/2017-08-16-interview-gameinformer-2017-pokemon-early-design-documents-masuda-ohmori.html
+  site_url: https://docs.pokeamice.com/档案解密/史料翻译/游戏工程/interview-gameinformer-2017-pokemon-early-design-documents-masuda-ohmori/
+  hub_degree: 2
+  hub_value: 贯穿 2 个专题的核心纽带文献
+  topics:
+  - concept:pokemon-design+art-direction
+  - concept:hardware-limits+dev-cycle

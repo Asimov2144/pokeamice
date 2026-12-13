@@ -1,32 +1,15 @@
 ---
-title: "Pokémon Center SHIBUYA - 作品"
+layout: null
 permalink: "/entities/works/pok-mon-center-shibuya/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>作品</p>
-    <h2>Pokémon Center SHIBUYA</h2>
-    <span>1 篇文章 · 0 条评注 · 2023</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/works/">返回作品索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2023 · interview_translation · ポケモンセンターシブヤ店長 S.O｜株式会社ポケモンセンター 採用サイト</p>
-  <h3><a href="/官方档案/访谈翻译/interview-pokemon-center-shibuya-store-manager/">株式会社宝可梦中心 官方招聘访谈 02：宝可梦中心涩谷店长 S.O</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：Pokémon Center SHIBUYA</title>
+<link rel="canonical" href="{{ '/entities/works/pokemon-center-shibuya/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/works/pokemon-center-shibuya/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/works/pokemon-center-shibuya/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/works/pokemon-center-shibuya/' | relative_url }}">Pokémon Center SHIBUYA</a>。</p></body></html>

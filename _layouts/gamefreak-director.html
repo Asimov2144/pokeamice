@@ -191,6 +191,7 @@ layout: default
             <h1>{% if page.gf_entry_no %}・第{{ page.gf_entry_no }}回・{% else %}{{ page.title }}{% endif %}</h1>
             {% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% endif %}
             <button type="button" class="gf-cite" data-cite-open hidden>引用</button>
+            <div class="cf-header-bar" data-pagefind-ignore>{% include article-cite-feedback.html inline_only=true %}</div>
           </header>
           {% if page.gf_entry_title and page.gf_series != 'lineblog' %}<p class="gf-director-post__lead">{{ page.gf_entry_title }}</p>{% endif %}
           <div class="gf-director-language-switcher" data-gf-language-switcher data-gf-default-language="{% if page.translation_available == false %}ja{% else %}zh{% endif %}" data-gf-show-english="{% if page.gf_series == 'lineblog' %}false{% else %}true{% endif %}" aria-label="阅读语言"></div>
@@ -201,6 +202,8 @@ layout: default
               {% for category in page.gf_categories %}<em>{{ category }}</em>{% endfor %}
             </footer>
           {% endif %}
+          {% include post-lore.html %}
+          {% include article-cite-feedback.html %}
           <details class="gf-director-research">
             <summary>来源、关联链接与研究信息</summary>
             {% if page.source.url %}

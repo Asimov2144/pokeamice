@@ -1,32 +1,15 @@
 ---
-title: "横山志织 - 人物"
+layout: null
 permalink: "/entities/people/e6a8aae5b1b1e5bf97e7bb87/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>人物</p>
-    <h2>横山志织</h2>
-    <span>1 篇文章 · 0 条评注 · 2003</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/people/">返回人物索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2003 · interview_translation · Genius Sonority インタビュー 【総務】</p>
-  <h3><a href="/访谈翻译/翻译/访谈整理/interview-genius-sonority-2003-12-secretary/">Genius Sonority 官网 2003：总务部横山志织专访——以自主创新的后台支撑护航《宝可梦圆形竞技场》开发团队</a></h3>
-  <span></span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：横山志织</title>
+<link rel="canonical" href="{{ '/people/yokoyama-shiori/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/people/yokoyama-shiori/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/people/yokoyama-shiori/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/people/yokoyama-shiori/' | relative_url }}">横山志织</a>。</p></body></html>

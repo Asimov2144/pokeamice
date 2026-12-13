@@ -1,15 +1,13 @@
 {% capture logo_path %}{{ site.logo }}{% endcapture %}
 
 <div class="masthead">
-  
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      
-      <nav id="site-nav" class="greedy-nav">
+      <nav id="site-nav" class="greedy-nav" aria-label="主导航">
         {% unless logo_path == empty %}
           <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
         {% endunless %}
-        
+
         <a class="site-title" href="{{ '/' | relative_url }}">
           {{ site.masthead_title | default: site.title }}
           {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle }}</span>{% endif %}
@@ -17,12 +15,49 @@
         <ul class="visible-links">
           <li class="masthead__menu-item"><a href="{{ '/en/' | relative_url }}" lang="en" hreflang="en">English</a></li>
           {%- for link in site.data.navigation.main -%}
-            <li class="masthead__menu-item">
-              <a
-                href="{{ link.url | relative_url }}"
-                {% if link.description %} title="{{ link.description }}"{% endif %}
-                {% if link.target %} target="{{ link.target }}"{% endif %}
-              >{{ link.title }}</a>
+            {%- assign has_sub = false -%}
+            {%- if link.children and link.children.size > 0 -%}{%- assign has_sub = true -%}{%- endif -%}
+            <li class="masthead__menu-item{% if has_sub %} masthead__menu-item--has-sub{% endif %}"{% if has_sub %} data-nav-dropdown{% endif %}>
+              {%- if has_sub -%}
+                <div class="masthead__item-row">
+                  <a
+                    href="{{ link.url | relative_url }}"
+                    {% if link.description %} title="{{ link.description }}"{% endif %}
+                    {% if link.target %} target="{{ link.target }}"{% endif %}
+                    {% if page.url == link.url %} aria-current="page"{% endif %}
+                  >{{ link.title }}</a>
+                  <button
+                    type="button"
+                    class="masthead__sub-toggle"
+                    aria-expanded="false"
+                    aria-controls="masthead-sub-{{ forloop.index }}"
+                    aria-label="{{ link.title }} 子菜单"
+                  >
+                    <svg class="masthead__chevron" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">
+                      <path d="M2.5 4.25L6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+                <ul id="masthead-sub-{{ forloop.index }}" class="masthead__submenu{% if link.children.size > 8 %} masthead__submenu--grid{% endif %}">
+                  {%- for child in link.children -%}
+                    {%- assign child_ext = false -%}
+                    {%- if child.url contains "://" -%}{%- assign child_ext = true -%}{%- endif -%}
+                    <li>
+                      <a
+                        href="{% if child_ext %}{{ child.url }}{% else %}{{ child.url | relative_url }}{% endif %}"
+                        {% if child_ext %} target="_blank" rel="noopener"{% elsif page.url == child.url %} aria-current="page"{% endif %}
+                      >{{ child.title }}</a>
+                    </li>
+                  {%- endfor -%}
+                </ul>
+              {%- else -%}
+                <a
+                  href="{{ link.url | relative_url }}"
+                  {% if link.description %} title="{{ link.description }}"{% endif %}
+                  {% if link.target %} target="{{ link.target }}"{% endif %}
+                  {% if page.url == link.url %} aria-current="page"{% endif %}
+                >{{ link.title }}</a>
+              {%- endif -%}
             </li>
           {%- endfor -%}
         </ul>
@@ -33,7 +68,7 @@
           <kbd class="search__kbd" aria-hidden="true">⌘K</kbd>
         </button>
         {% endif %}
-        <button class="greedy-nav__toggle hidden" type="button">
+        <button class="greedy-nav__toggle hidden" type="button" aria-expanded="false">
           <span class="visually-hidden">{{ site.data.ui-text[site.locale].menu_label | default: "Toggle menu" }}</span>
           <div class="navicon"></div>
         </button>

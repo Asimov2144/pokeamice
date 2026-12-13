@@ -1,38 +1,15 @@
 ---
-title: "索尼 - 组织"
+layout: null
 permalink: "/entities/organizations/e7b4a2e5b0bc/"
-layout: "single"
+sitemap: false
 search: false
 ---
 
-<section class="resource-network-page">
-  <div class="resource-network-hero">
-    <p>组织</p>
-    <h2>索尼</h2>
-    <span>2 篇文章 · 0 条评注 · 2011 / 2004</span>
-  </div>
-  <div class="resource-network-jump">
-    <a href="/entities/organizations/">返回组织索引</a>
-    <a href="/timeline/">时间线</a>
-    <a href="/resource-graph/">关系图谱</a>
-  </div>
-  <section class="resource-network-section">
-    <h2>相关文章</h2>
-    <article class="resource-network-card">
-  <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第198回</p>
-  <h3><a href="/gamefreak-director/entry-198/">[GameFreak部长专栏] 第198回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 从洛杉矶为大家带来最新消息与现场氛围！ 今天，首先从任天堂的发布会开始！ &lt;img src=&quot;/assets/</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第29回</p>
-  <h3><a href="/gamefreak-director/entry-029/">[GameFreak部长专栏] 第29回</a></h3>
-  <span>&lt;aside class=&quot;gf-director-translation-note&quot;&lt;strong中文译稿已完成校对&lt;/strong&lt;span译文按原文段落、换行和图片位置整理；术语表检查结果记录在来源信息中。&lt;/span&lt;/aside 中文译文 转眼间，今年剩下的时间已经不多了。 今年真的承蒙许多人的关照。 谢谢大家。 这一年从《宝可梦 火红·叶绿》的发</span>
-</article>
-
-  </section>
-  <section class="resource-network-section">
-    <h2>相关评注</h2>
-    <p class="resource-network-empty">暂无评注。</p>
-  </section>
-</section>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：索尼</title>
+<link rel="canonical" href="{{ '/entities/organizations/索尼/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/organizations/索尼/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/organizations/索尼/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/organizations/索尼/' | relative_url }}">索尼</a>。</p></body></html>

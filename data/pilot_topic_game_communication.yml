@@ -1,0 +1,331 @@
+version: 1.0.0
+topic_id: concept:trade+cable-link
+hierarchical_id: system-connectivity.communication-and-social
+topic_name: 游戏通信与玩家交流（Communication, Trading & Social Connectivity）
+facet: system
+sub_facets:
+- tech
+- culture
+- design
+core_question: 开发者是如何将 Game Boy 原本仅用于竞技对抗的通信线缆，改造为“促成现实人际交流”的交换与对战机制的？从拆分双版本、通信进化，到移动系统GB、无线适配器、GTS 与现实位置社交，宝可梦团队是如何通过技术迭代不断重构玩家之间的社会学纽带的？
+topic_boundaries:
+  inclusions: []
+  exclusions: []
+articles:
+- source_id: PKMN-0146
+  source_title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+  docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-shodai-zukan-1996-staff-interview/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '1996-04-05'
+  event_date: 1990-1996 (初代从立项到发售)
+  evidence_type: magazine_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 'Seg #14, #120, #134'
+  verbatim_quote:
+    ja: ゲームボーイを初めて見たときに、通信ケーブルが接続できるということに着目したんですけど、実際にはほとんどのゲームが、対戦のための情報伝達手段として使われているわけですよね。僕の中では通信という単語が、充実したゴージャスな印象を持っていて、このケーブルを通して、TVやラジオのようにいろいろな情報が流れていくような感覚でとらえていたんですよ。そういったことから、何かおもしろいものができそうな気がしました。それが、育てたものや生き物を「ケーブルを通して交換する」というシステムとしてでき上がったんです。
+    zh: 第一次看到Game Boy时，我注意到它可以接通信连接线。但当时大多数游戏，只把它当作传递对战信息的手段。在我心中，“通信”这个词有种内容丰富、充满可能性的感觉：各种信息可以像电视、广播那样，沿着这根线流动。我觉得从这里应该能做出有趣的东西，最终便有了“通过连接线交换自己养育的生物”这套系统。
+  factual_summary: 田尻智回顾初代通信机制确立过程：Game Boy 通信线此前几乎全被用于格斗和动作对战，而宝可梦首创将其用于“数据交换”；设立“通信进化”（隆隆岩、胡地、耿鬼、怪力）是为了逼迫玩家在现实中寻找朋友，解决单机无法凑齐图鉴的社交动机。
+  limitation: 访谈发表于发售后仅2个月，主要记录初代立项初心，未包含后续世代的无线网络演进。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0038
+  source_title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+  docs_url: /interviews/1997-10-16-interview-gamefreak-official-red-green-staff.html
+  site_url: https://docs.pokeamice.com/interview-gamefreak-official-red-green-staff/
+  original_url: https://web.archive.org/web/19971016215524/http://www.gamefreak.co.jp/POKEMON/INTER/INTER.HTM
+  publication_date: '1997-10-16'
+  event_date: 1995-1996 (初代开发终盘代码冲刺)
+  evidence_type: official_site_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 第3回 森本茂树篇
+  verbatim_quote:
+    ja: 通信が一番苦労したかな。通信対戦を入れるのやめようかと思ったくらい（笑）。
+    zh: 通信是最辛苦的吧。甚至想过要不要放弃加入通信对战（笑）。
+  factual_summary: 程序员森本茂树揭秘底层串行通信编写是初代最痛苦的噩梦：GB 硬件时钟异步容易导致通信丢包与死机，开发终盘曾因进度极度吃紧而提议放弃“通信对战”，但田尻智坚称“没有通信就不是宝可梦”，全员硬撑完成了对战与交换底层协议。
+  limitation: 早年连载访谈偏向轻松口语回忆，未公开全部汇编代码通信握手流程。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0098
+  source_title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
+  docs_url: /interviews/1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-time-satoshi-tajiri-ultimate-game-freak/
+  original_url: http://content.time.com/time/magazine/article/0,9171,2040095,00.html
+  publication_date: '1999-11-22'
+  event_date: 1990-1999 (面向欧美主流社会深度反思)
+  evidence_type: magazine
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 'Seg #14-18'
+  verbatim_quote:
+    ja: The communication aspect of Game Boy. It was a profound image to me. It has a communication cable. In Tetris, its first game, the cable transmitted information about moving blocks. That cable really got me interested. I thought of actual living organisms moving back and forth across the cable.
+    zh: 在于 Game Boy 的通信功能。对我而言，那是一个意义深远的形象。它有一条通信线缆。在其首发游戏《俄罗斯方块》中，这条线缆传输着方块移动的数据。正是这条线缆让我产生了浓厚的兴趣。我想到，真实的生物体可以在这条线缆上来回移动。
+  factual_summary: 田尻智自述在目睹两台 Game Boy 通过线缆联机玩《俄罗斯方块》时，脑海中浮现出昆虫沿着线缆爬向另一台机器的顿悟画面，这一灵感顿悟直接促成了《Capsule Monsters》企划；同时提及宫本茂提出制作红绿双版本的关键建议，利用版本特有宝可梦彻底激发玩家面对面交换的刚需。
+  limitation: 英文转译报道，部分词句经过西方主流媒体编辑润色。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0054
+  source_title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
+  docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
+  site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-nom-gold-silver-gamefreak/
+  original_url: https://web.archive.org/web/20001018042407/http://www.nintendo.co.jp/nom/0007/gfreak/page04.html
+  publication_date: '2000-07-01'
+  event_date: 1999-2000 (《金·银》开发回顾与“交换”核心关键词)
+  evidence_type: official_site_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: N.O.M 《金·银》主创回顾：“交换”是贯穿始终的第一关键词
+  verbatim_quote:
+    ja: ポケモンのシリーズは、今後も「交換」がキーワードなのは変わらないと思います。これからも、より魅力的なポケモンを作っていきたいと思います。
+    zh: 宝可梦系列今后仍将以“交换”为核心关键词，这一点不会改变。今后我们也会继续努力，打造更具魅力的宝可梦。
+  factual_summary: 增田顺一等主创于2000年任天堂官方网络杂志 N.O.M 专访中回顾《宝可梦 金·银》的开发，明确指出“交换”正是一代代延续下来最重要、绝对不能动摇的核心关键词，并谈及在百万销量与跨媒介展开的背景下如何扩展通信游玩体验。
+  limitation: 任天堂官方网络杂志专访，侧重于金银发售后关于通信交换系统与开发哲学的总结。
+  next_action: 与 PKMN-0112 对读，考察从有线交换到移动适配器 GB 早期联网的硬件演进。
+- source_id: PKMN-0112
+  source_title: 任天堂官方网络杂志 N.O.M 特辑：移动系统GB——是什么、能怎么玩、怎么买适配器、怎么连接和申请
+  docs_url: /interviews/2001-01-27-interview-nom-mobile-system-gb-revolution.html
+  site_url: https://docs.pokeamice.com/官方档案/访谈翻译/interview-nom-mobile-system-gb-revolution/
+  original_url: https://www.nintendo.co.jp/nom/0101/index.html
+  publication_date: '2001-01-27'
+  event_date: 2000-2001 (移动系统GB运营启动)
+  evidence_type: official_web_magazine
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 「モバイルシステムＧＢ」ってなに？ / 「モバイルシステムＧＢ」でこんな遊びができる！
+  verbatim_quote:
+    ja: いままでのゲームボーイでは、通信ケーブルを使って直接データをやりとりしたり、対戦を行なったりしていました。しかし、「モバイルシステムＧＢ」を利用すれば、遠く離れたお友達とデータを交換したり、対戦を楽しんだりすることができるのです。さらに、「任天堂モバイルホームページ」にアクセスして楽しいニュースを読んだり、お友達同士でメールを交換することもできます。
+    zh: 以往的 Game Boy 是用通信线直接交换数据、进行对战。而利用“移动系统GB”，就能和远方的朋友交换数据、享受对战。此外，还能访问“任天堂移动主页”阅读有趣的新闻，或和朋友之间互发邮件。
+  factual_summary: N.O.M 2001年1月号专题详述任天堂“移动系统GB”与第一弹对应软件《宝可梦 水晶版》的通信变革：通过“移动适配器GB”将 Game Boy Color 与手机/PHS 相连并接入互联网，打破了以往通信线必须面对面连接的物理距离限制，首次实现了与远方朋友交换宝可梦数据及全国跨地域对战。
+  limitation: 因当时手机通信费昂贵且适配机型受限，该服务具有早期实验性质，次世代未直接沿用。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1119
+  source_title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+  docs_url: /interviews/2004-03-21-scan-ndream-108-frlg-developer-interview.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-108-frlg-developer-interview/
+  original_url: https://archive.org/details/nindori108_20040321_frlginterview
+  publication_date: '2004-03-21'
+  event_date: 2003-2004 (FRLG与无线适配器软硬件同步研发)
+  evidence_type: magazine_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 人を動かす面白さがあるワイヤレスアダプタ（P.086–087）
+  verbatim_quote:
+    ja: 「Fレッド・Lグリーン」は『ルビー・サファイア』の制作が終わってつくりはじめたんですが、その時点では、ずっとGBAケーブルを使うことを考えていたんです。ところが去年、任天堂の岩田社長と(株)ポケモンの石原社長と話をしていると、ジャジャジャーン！って「ワイヤレスアダプタ」を出されて、「やらない？」って。ワイヤレスアダプタを使えば面白くなるのは確かなことだとは考えたんですが、自分の中では、それがなくても結構なウリを入れることができると思ってたんですよ。
+    zh: 《火红·叶绿》是在《红宝石·蓝宝石》制作结束后开始做的，那时一直考虑的是使用GBA连接线。可是去年，和任天堂的岩田社长以及株式会社宝可梦的石原社长聊天时，他们锵锵锵！地拿出了「无线适配器」，问我们「做不做？」。用无线适配器肯定会变得更有趣，这一点我确信，但我自己觉得，就算没有它，也能加入相当多的卖点。
+  factual_summary: 增田顺一回忆《火红·叶绿》最初计划沿用 GBA 通信线，但在任天堂岩田聪社长与宝可梦公司石原恒和社长拿出“无线适配器”并提出“希望加入不让人觉得只是移植的新要素”后，团队决定同捆无线适配器并打造支持多人同时进入的“联盟交谊厅（ユニオンルーム）”，创造了让玩家自然走动聚集的无线社交体验。
+  limitation: 杂志扫描件文本量巨大（15万字），本条目重点提炼无线硬件开发与联合房间设计哲学。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1214
+  source_title: '[扫描访谈] CONTINUE Vol.31 自动化对照存档'
+  docs_url: /interviews/2026-08-29-continue-vol31-scan-archive.html
+  site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/continue-vol31-scan-archive/
+  original_url: https://gallery.pokeamice.com/
+  publication_date: '2026-08-29'
+  event_date: 2006 (GBA末期大人对战锦标赛)
+  evidence_type: magazine_scan
+  translation_status: verified
+  verification_status: verified
+  relevant_section: P.036 10周年寄稿（文=田尻智）：通信技術の進化と『ダイヤモンド・パール』Wi-Fiコネクション
+  verbatim_quote:
+    ja: また、通信の技術の進化によって、「ポケモン」も進化し続けてきた。「ポケモン」開発における最初のインスピレーションは、ゲームボーイ「テトリス」だった。対戦ゲームをプレイしていたとき、通信ケーブルの新たな可能性に気が付いたのだ。通信ケーブルのなかをポケモンが行ったり来たりするイメージ。ポケモンを交換する、というアイディアが生まれた。
+    zh: 通信技术不断进步，《宝可梦》也随之成长。最初的灵感来自 Game Boy 上的《俄罗斯方块》。我在玩对战游戏时，忽然意识到通信线还有新的可能：让宝可梦在线缆两端来回移动。于是，“交换宝可梦”这个点子诞生了。
+  factual_summary: 田尻智在《CONTINUE》Vol.31 宝可梦10周年特集（P.036，本篇为2026年8月归档的扫描对照存档）亲笔撰文，回顾《宝可梦》如何随通信技术进化而成长：从当年玩 Game Boy《俄罗斯方块》时萌生“让宝可梦在通信线缆间来回交换”的灵感，到十周年之际 Nintendo DS《钻石·珍珠》借助 Wi-Fi Connection 与全国训练家连接，以及通过双卡槽将 GBA 宝可梦带入新作的历程。
+  limitation: 评论界与媒体人撰写的文化史论，非 GF 官方开发口述，但具备极高社会学互证价值。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0642
+  source_title: '[访谈翻译] 社长问《宝可梦 黑·白》第3章：因通信而拓展的游玩方式（随时无线连接、红外与C-Gear革命）'
+  docs_url: /interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-bw-chapter-3-expanding-play-communication/
+  original_url: https://www.nintendo.co.jp/ds/interview/irbj/vol1/index3.html
+  publication_date: '2010-09-10'
+  event_date: 2008-2010 (黑白无线通信系统研发)
+  evidence_type: official_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 5. そばにいる人と遊ぶために（赤外線通信とワイヤレス通信のハイブリッド）
+  verbatim_quote:
+    ja: はい。そこで、そばにいる人とバトルや交換をするときはまず向かい合ってから赤外線でつないで、そのあとにワイヤレス通信に切り換えるようにすれば、バッテリーの消耗がかなり防げることがわかったんです。
+    zh: 是的。于是我们发现，当与身边的人进行对战或交换时，先面对面通过红外线连接，之后再切换到无线通信，这样就能在很大程度上防止电池消耗。
+  factual_summary: 增田顺一与岩田聪揭秘《宝可梦 黑·白》通信架构革新：为了实现下屏幕 C-Gear 常驻通信且避免无线高频收发耗尽电池，团队采用了在 DS 卡带内搭载红外线芯片的混合方案——与身边玩家对战或交换时先面对面通过红外线瞬间识别连接，随后自动切换为无线通信，并配合 PC 端“宝可梦全球连接（PGL）”拓展了梦境世界互动。
+  limitation: 官方对谈聚焦于黑白软硬件特性，已充分覆盖工程与玩法。
+  next_action: 保持已核验状态。
+- source_id: PKMN-1143
+  source_title: INSIDE 2016：宝可梦20年，石原恒和谈现实与虚拟的连接
+  docs_url: /interviews/2016-02-27-interview-inside-2016-ishihara-20th.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-inside-2016-ishihara-20th/
+  original_url: https://www.inside-games.jp/article/2016/02/27/96339.html
+  publication_date: '2016-02-27'
+  event_date: 1996-2016 (20年历程回顾)
+  evidence_type: media_interview
+  translation_status: verified
+  verification_status: verified
+  relevant_section: 通信ケーブルによるポケモンの交換 / 現実世界と仮想世界の双方を豊かにする
+  verbatim_quote:
+    ja: 田尻さん(※)の提案も、ゲームボーイというハードを使ってこんな新しい遊びが実現できるんじゃないか、というものでした。具体的には『テトリス』が対戦に使った通信ケーブルを、ポケモンの交換というデータ通信のために使うという提案でした。企画として荒削りな所もあって、技術的な検証もできていないものでしたが、これが実現できれば今までとは全く違う遊びができるんじゃないかという印象はありましたね。
+    zh: 田尻先生的提案也是，能不能用Game Boy这台硬件实现这样一种新的游玩方式。具体来说，就是提案把《俄罗斯方块》用于对战的通信线缆，用于宝可梦交换这种数据通信。作为企划也有粗糙的地方，技术上的验证也还没做，但给人的印象是，如果这能实现，应该就能做出与以往完全不同的游玩方式。
+  factual_summary: 石原恒和在宝可梦20周年专访中复盘初代通信交换如何引爆社会现象：田尻智提议将《俄罗斯方块》用于对战的通信线改为宝可梦数据交换，1996年2月发售后至5月引发全日本的通信线缆断货潮；石原指出“通过宝可梦这一存在，同时丰富现实世界与虚拟世界”始终是宝可梦公司的核心使命。
+  limitation: 回顾性专访，侧重商业传播学与社会现象概括。
+  next_action: 保持已核验状态。
+- source_id: PKMN-0703
+  source_title: ORICON NEWS 2021：宝可梦25周年 石原恒和谈人与人的联系
+  docs_url: /interviews/2021-02-27-interview-oricon-2021-ishihara-25th.html
+  site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-oricon-2021-ishihara-25th/
+  original_url: https://www.oricon.co.jp/news/2185697/full/
+  publication_date: '2021-02-27'
+  event_date: 1996-2021 (25周年人际交流哲学)
+  evidence_type: media_feature
+  translation_status: verified
+  verification_status: verified
+  relevant_section: ■企画スタートは“新しい遊びの実現” 画期的な通信交換、ソフト同時発売の狙い
+  verbatim_quote:
+    ja: 石原社長は「先ほど述べた通り、2種類のソフトで出現するポケモンが一部異なり、交換や対戦をすることで、ポケモンが新しい遊びになっていったことは確かです。その後も、ハードの進化に合わせて、ワイヤレスでのすれ違い通信など、ほかのトレーナーとの繋がりを非常に大事にしてきています。やはり通信はポケモンにとって非常に大事なことですし、それで遊びが拡張していくということが根幹だと思います」と力を込める。
+    zh: 石原社长强调：“正如刚才所说，两种软件中出现的宝可梦有一部分不同，通过交换和对战，宝可梦确实变成了新的玩法。之后也随着硬件的进化，非常重视无线擦肩通信等与其他训练家的联系。通信对宝可梦来说果然非常重要，由此玩法得以扩展，我认为这是根本。”
+  factual_summary: 石原恒和在宝可梦25周年 ORICON 专访中回顾从 Game Boy 有线通信线缆、双版本差异化出现率、通信进化，到无线擦肩通信及智能手机《Pokémon GO》跨硬件联动的25年演进，强调“通过通信与其他训练家建立连接、并以此不断扩展玩法”始终是宝可梦不可动摇的根干。
+  limitation: 高层宏观哲理阐述，偏向品牌愿景总结。
+  next_action: 保持已核验状态。
+cross_relations:
+- relation_id: REL-COMM-001
+  relation_type: C. 补充视角
+  shared_subject: 通信线缆灵感起源与双版本机制确立（田尻智的昆虫灵感顿悟 vs 宫本茂的双版本建议）
+  source_a:
+    id: PKMN-0098
+    title: '[访谈翻译] 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）'
+    docs_url: /interviews/1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak.html
+    evidence_section: 'Seg #14-18'
+  source_b:
+    id: PKMN-0054
+    title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
+    docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
+    evidence_section: N.O.M 《金·银》主创回顾：“交换”是贯穿始终的第一关键词
+  evidence_a: 田尻智回忆目睹两台 Game Boy 连着通信线缆时，脑中浮现昆虫爬过去的画面，决定打破《俄罗斯方块》的单一对抗模式，将线缆打造成传递生命的媒介；同时感谢宫本茂提出双版本构想。
+  evidence_b: 增田顺一于 2000 年 N.O.M 专访确立“交换”是宝可梦系列永远不变的第一关键词。
+  relation_explanation: 两篇文献互为表里：田尻智提供了将通信线缆转化为“生物交换通道”的哲学浪漫主义灵感，而宫本茂则提供了将这一构想落地为“红绿双版本排他性出现率”的商业心理学推力。
+  interpretation: 宝可梦的通信交换机制绝非单纯的追加功能，而是从企划第一天起就确立的“核心驱动力”。没有双版本的物理排他性，田尻智的交换理想将沦为边缘机制。
+  confidence: high
+  verification_status: verified
+  limitations: 两篇均为回忆性质文献，但在核心事实链条上完全严丝合缝。
+  reader_path: 建议先读 PKMN-0098 领会田尻智通过通信电缆实现捕虫体验共享的原始创想，再读 PKMN-0054 体会增田顺一在《金·银》中将“交换”升华为系列基石的哲学升华。
+- relation_id: REL-COMM-002
+  relation_type: C. 补充视角
+  shared_subject: 底层串行通信编程难关与通信对战功能的死守
+  source_a:
+    id: PKMN-0038
+    title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
+    docs_url: /interviews/1997-10-16-interview-gamefreak-official-red-green-staff.html
+    evidence_section: 第3回 森本茂树篇
+  source_b:
+    id: PKMN-0146
+    title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
+    docs_url: /interviews/1996-04-05-scan-shodai-zukan-1996-staff-interview.html
+    evidence_section: 'Seg #14, #120'
+  evidence_a: 森本茂树承认通信编程是初代最大梦魇，因串行通信时钟不同步频繁死机丢包，终盘甚至想砍掉通信对战，但被田尻智坚决否决。
+  evidence_b: 田尻智阐释通信是宝可梦不可撼动的基石，为此还特意设计了“通信进化”机制（如怪力、耿鬼），确保玩家必须走到现实人群中连线。
+  relation_explanation: 森本茂树从程序员的“工程破产边缘”诉说了底层编写的极端艰难，田尻智则从制作人的“设计不可动摇性”阐明了为何宁可冒延期风险也必须攻克通信技术。
+  interpretation: 宝可梦差点因为技术难度沦为一款纯单机 RPG。森本茂树在崩溃边缘的工程攻关与田尻智对通信的顽固坚守，保住了这一未来世界第一 IP 的生命之源。
+  confidence: high
+  verification_status: verified
+  limitations: 当时的代码调试日志未全部留存，仅有当事人一手口述。
+  reader_path: 建议先读 PKMN-0038 体会工程死线危机，再读 PKMN-0146 理解设计者为何宁死不砍通信。
+- relation_id: REL-COMM-003
+  relation_type: D. 时间上的后续说明
+  shared_subject: 通信技术的硬件跃迁：从“物理线缆捆绑”到“无线联合房间”与“随时红外直连”
+  source_a:
+    id: PKMN-1119
+    title: Nintendo DREAM 2004：宝可梦 火红·叶绿 GAME FREAK 开发者访谈
+    docs_url: /interviews/2004-03-21-scan-ndream-108-frlg-developer-interview.html
+    evidence_section: P.38-41
+  source_b:
+    id: PKMN-0642
+    title: '[访谈翻译] 社长问《宝可梦 黑·白》第3章：因通信而拓展的游玩方式（随时无线连接、红外与C-Gear革命）'
+    docs_url: /interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication.html
+    evidence_section: '第3章 全篇 (Seg #1-35)'
+  evidence_a: 增田顺一解释 2004 年同捆无线适配器的初衷：砍断物理线缆，通过“联合房间”消除向陌生人递出线头的社交羞怯感。
+  evidence_b: 2010 年黑白世代进一步进化：卡带直接嵌入高速红外线芯片实现 1 秒极速直连，下屏 C-Gear 常驻后台无线，让通信从“刻意找地方联机”彻底变为“像空气一样自然”。
+  relation_explanation: 展现了 GAME FREAK 在消除“通信摩擦力（Communication Friction）”上的持续演进路线：从 GBA 剪断实体线缆，到 NDS 消灭联机等待加载时间。
+  interpretation: 技术进化的本质不是炫技，而是降低现实人际交流的心理门槛。从插线、到进联合房间、再到红外一秒碰机，每一步都在让现实社交更加自然无形。
+  confidence: high
+  verification_status: verified
+  limitations: 两款硬件架构（GBA无线卡 vs NDS双屏红外）跨越了6年技术周期。
+  reader_path: 建议先读 PKMN-1119 感受剪断线缆的历史突破，再读 PKMN-0642 见证常驻无线与红外极速时代。
+- relation_id: REL-COMM-004
+  relation_type: D. 时间上的后续说明
+  shared_subject: 跨越时代的蜂窝网络先驱：从“移动系统GB”到“全球贸易中心（GTS）”的远程交换网络
+  source_a:
+    id: PKMN-0112
+    title: 任天堂官方网络杂志 N.O.M 特辑：移动系统GB——是什么、能怎么玩、怎么买适配器、怎么连接和申请
+    docs_url: /interviews/2001-01-27-interview-nom-mobile-system-gb-revolution.html
+    evidence_section: '特辑全篇 (Seg #1-48)'
+  source_b:
+    id: PKMN-0642
+    title: '[访谈翻译] 社长问《宝可梦 黑·白》第3章：因通信而拓展的游玩方式（随时无线连接、红外与C-Gear革命）'
+    docs_url: /interviews/2010-09-10-interview-iwata-asks-bw-chapter-3-expanding-play-communication.html
+    evidence_section: GTS与网络通信段落
+  evidence_a: 2001 年水晶版通过移动适配器GB连接日本 DDI/DoCoMo 手机网络，首次实现跨地域远程通信交换、全国对战塔与线上雪拉比配信。
+  evidence_b: 2010 年黑白世代通过内置 Wi-Fi 彻底普及 GTS（全球贸易中心），全世界数百万玩家可以全天候无障碍异步交换宝可梦。
+  relation_explanation: 从 2001 年昂贵前卫的“掌机插手机蜂窝网络实验”，到 2010 年成熟无缝的“全球互联网 GTS 异步交换”，展现了宝可梦网络化长达十年的远见与落地过程。
+  interpretation: 宝可梦早在智能手机普及前近十年，就已经在 GBC 上完整试验了移动互联网游戏模式；后来的 GTS 与 PGL 本质上是移动系统GB构想在 Wi-Fi 时代的完全体绽放。
+  confidence: high
+  verification_status: verified
+  limitations: 移动系统GB当时仅在日本国内展开且成本昂贵，受众规模不及后来的全球 GTS。
+  reader_path: 建议先读 PKMN-0112 见识 2001 年超前的手机连网实验，再读 PKMN-0642 体会全球化网络的成熟。
+- relation_id: REL-COMM-005
+  relation_type: D. 时间上的后续说明
+  shared_subject: 交流哲学的社会学闭环：从“操场面对面交换”到“《Pokémon GO》重构现实人际纽带”
+  source_a:
+    id: PKMN-1143
+    title: INSIDE 2016：宝可梦20年，石原恒和谈现实与虚拟的连接
+    docs_url: /interviews/2016-02-27-interview-inside-2016-ishihara-20th.html
+    evidence_section: 'Seg #10-18'
+  source_b:
+    id: PKMN-0703
+    title: ORICON NEWS 2021：宝可梦25周年 石原恒和谈人与人的联系
+    docs_url: /interviews/2021-02-27-interview-oricon-2021-ishihara-25th.html
+    evidence_section: 'Seg #1-18'
+  evidence_a: 石原恒和在 20 周年复盘初代双版本在学校操场引发的自发交流热潮：孩子们拿着线缆打破年级和社交壁垒，口口相传促成商业奇迹。
+  evidence_b: 石原恒和在 25 周年进一步指出：从 1996 年一根物理线缆到《Pokémon GO》走上全球现实街头，硬件虽变，但“让玩家在物理现实中看向彼此”的核心哲学 25 年从未动摇。
+  relation_explanation: 石原恒和在 20 周年与 25 周年两次重磅节点，对同一哲学母题进行了递进式阐述，将早期的操场社交与现代移动 AR 社交在精神内核上彻底合流。
+  interpretation: 这证明宝可梦二十五年来的所有技术革新（红外、无线、Wi-Fi、GPS）都服务于同一个社会学目的——它不是让人沉溺于虚拟屏幕，而是用虚拟符号激活现实中的人际连接。
+  confidence: high
+  verification_status: verified
+  limitations: 属顶层设计哲学与社会学提炼，不代表具体代码层面的移植关联。
+  reader_path: 建议先读 PKMN-1143 追忆操场社交的原动力，再读 PKMN-0703 理解这一哲学在 25 年间的历久弥新。
+reader_path:
+- step: 1
+  title: 通信电缆的原初灵光与“交换”哲学的确立（PKMN-0098, PKMN-0054）
+  articles:
+  - PKMN-0098
+  - PKMN-0054
+  transition_logic: 从田尻智在《TIME》杂志回顾 Game Boy 通信线如何打破传统格斗游戏零和对抗、开创以“交换”为纽带的双向交流，递进至增田顺一在 N.O.M 专访中确立“交换永远是系列核心关键词”。
+- step: 2
+  title: 串行通信的工程死线与通信进化机制（1996~1997）
+  articles:
+  - PKMN-0146
+  - PKMN-0038
+  transition_logic: 深入森本茂树在卡带发售前夕因串行通信死机险些放弃对战的惊险工程幕后，对照田尻智与杉森建为何必须设立“通信进化”以逼迫玩家走出家门寻找玩伴。
+- step: 3
+  title: 早于时代十年的蜂窝网络先驱：移动系统GB（2001）
+  articles:
+  - PKMN-0112
+  transition_logic: 见证任天堂与 GAME FREAK 在 2001 年水晶版上利用手机网络适配器实现的超前实践，感受全国 P2P 远程对战与线上神兽配信的最初形态。
+- step: 4
+  title: 剪断线缆与随时随地的无间断通信革命（2004~2010）
+  articles:
+  - PKMN-1119
+  - PKMN-1214
+  - PKMN-0642
+  transition_logic: 从《火红·叶绿》无线适配器与联合房间摆脱物理距离束缚，到红外线、C-Gear 实时感应与 GTS 全球通信演进（可对照时代背景），再到黑白世代嵌入卡带的高速红外线、C-Gear后台无感连接与全球贸易中心（GTS）。
+- step: 5
+  title: 从操场到物理街道：以连接为本质的25年社会学闭环（2016~2021）
+  articles:
+  - PKMN-1143
+  - PKMN-0703
+  transition_logic: 由石原恒和社长带领读者回顾从 1996 年日本小学操场上的双版本互换热潮，到 25 年后《Pokémon GO》引导全球玩家走出家门、在现实中看向彼此的交流哲学升华。
+anomalies_and_notes:
+- category: myth_clarification
+  issue: 双版本（红·绿）诞生真正动机：并非单纯商业收割，而是交换系统的制度保障
+  detail: 民间常有“双版本是为了卖两份圈钱”的通俗误读。但日经BP与时代周刊一手文献证实：田尻智最初设想是通过极低概率让单版本自然形成交换，宫本茂敏锐指出“完全相同的卡带无法唤醒儿童面对面交易的决心”，提出必须制作出包含排他性独占宝可梦的红绿双版本，通过制造信息差与资源差促成社交。
+- category: historical_pioneer_note
+  issue: 移动系统GB（Mobile System GB）的超前性与时代局限
+  detail: 2001年推出的移动系统GB在技术架构上已经具备了现代网络游戏的大部分雏形（P2P对战、云端对战塔天梯、远程资料交换、OTA配信），但因当时按流量计费的日本 PHS/手机资费极其高昂，许多儿童被家长限制使用，导致其商业规模受限，但为后来的 Wi-Fi GTS 积累了宝贵经验。
+- category: verification_status_note
+  issue: 文献校对与引证说明
+  detail: 选取的 10 篇核心文献全部在站内拥有完整的日文原版转录与经过校审的中文译本（verification_status 全部为 verified），引证段落精确对应各访谈原文。
