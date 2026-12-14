@@ -13,8 +13,8 @@ $cite-moon: #3b5bdb;
 $cite-sans: "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
 $cite-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
-/* the button sits in a meta line and reads as one of its links */
-.ed-cite,
+/* the button sits in a meta line and reads as one of its links. (.ed-cite is an <a> in the
+   interview meta row and takes each era skin's own link style, like 原文 ↗ beside it.) */
 .gf-cite,
 .original-cite {
   margin: 0;
@@ -25,7 +25,6 @@ $cite-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   color: $cite-moon;
   cursor: pointer;
 }
-.ed-cite:hover,
 .gf-cite:hover,
 .original-cite:hover { text-decoration: underline; }
 .ed-cite[hidden], .gf-cite[hidden], .original-cite[hidden] { display: none; }
@@ -281,6 +280,33 @@ $cite-spring: cubic-bezier(0.2, 0.9, 0.25, 1.05);
 
 /* the reference styles: one per row, the one a copy uses marked by the orange rule */
 .cite-refs { grid-area: refs; min-width: 0; }
+/* where the article's reference points (a pinned §N or scan page), and the draft-translation note */
+.cite-dlg__pin,
+.cite-dlg__proof {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: #fff4ec;
+  color: $cite-ink;
+  font-size: 13px;
+  line-height: 1.5;
+  &[hidden] { display: none; }
+}
+.cite-dlg__proof { background: #f6f7f9; color: $cite-soft; }
+.cite-dlg__unpin {
+  margin-left: auto;
+  padding: 2px 4px;
+  border: 0;
+  background: none;
+  color: $cite-moon;
+  font: 600 13px/1.2 $cite-sans;
+  white-space: nowrap;
+  cursor: pointer;
+  &:hover { text-decoration: underline; }
+}
 .cite-ref {
   position: relative;
   padding: 11px 0 12px 12px;

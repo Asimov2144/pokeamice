@@ -5,9 +5,12 @@
     - a long copy from the article carries its source: who said it, where and when it ran, and
       a reference in the reader's chosen style (GB/T 7714 by default), with a link to the turn;
     - a small bar over a selection: copy as a quotation, make a quote card, copy the link;
-    - a "引用" dialog with the page's reference in GB/T 7714, APA, MLA and BibTeX;
+    - a "引用" dialog with the page's reference in GB/T 7714, APA, MLA, Markdown and BibTeX;
     - the quote card: a PNG drawn on a canvas - the passage, the question it answered, the
-      original wording if wanted, the speaker, and the full reference - to save, copy or share.
+      original wording if wanted, the speaker, and the full reference - to save, copy or share;
+    - §N links on every turn and paragraph, and the errata report (a prefilled GitHub issue) -
+      merged in from cite-feedback.js on 2026-12-14, so the page has one citation system:
+      header "引用 · 报错", footer "复制引用 · 引用格式 · 报错 · 复制勘误卡片" (_includes/article-cite-feedback.html).
 
   Nothing here is required to read the page; without script the "引用" button stays hidden.
 */
@@ -27,7 +30,10 @@
     question: "質問", original: "原文", dark: "ダーク", autoCopy: "長い文をコピーするとき出典を付ける",
     whole: "段落全体", onlyText: "出典なし", textCopied: "出典なしでコピーしました", formats: "引用形式", save: "保存",
     close: "閉じる", excerpt: "抜粋", q: "Q", wholeTurn: "原文（段落全体）", accessed: "閲覧",
-    origIn: "初出", origTitle: "原題", trans: "AI翻訳", sep: "、", colon: "：", page: function (p) { return "p." + p; }
+    origIn: "初出", origTitle: "原題", trans: "AI翻訳", sep: "、", colon: "：", page: function (p) { return "p." + p; },
+    refCopied: "引用をコピーしました", errataCopied: "報告テンプレートをコピーしました", citeAt: "引用箇所：", unpin: "記事全体にする", draft: "",
+    scanPage: function (n) { return "スキャン " + n + " 枚目"; }, segLink: function (n) { return "第 " + n + " 段落へのリンクをコピー（§" + n + "）"; },
+    segCopied: function (n) { return "コピー済 §" + n; }
   } : {
     cite: "引用", copyQuote: "复制引文", card: "引文图", link: "链接",
     copyFail: "没能复制，请长按文字手动复制", copied: "已复制", copiedSrc: "已复制 · 附出处", linkCopied: "已复制链接",
@@ -35,7 +41,10 @@
     question: "提问", original: "原文", dark: "深色", autoCopy: "复制长段文字时附上出处",
     whole: "整段", onlyText: "去掉出处", textCopied: "已复制 · 不带出处", formats: "引用格式", save: "保存图片",
     close: "关闭", excerpt: "节选", q: "问", wholeTurn: "原文 · 整段", accessed: "引用日期",
-    origIn: "原载", origTitle: "原题", trans: "中译", sep: "，", colon: "：", page: function (p) { return "第 " + p + " 页"; }
+    origIn: "原载", origTitle: "原题", trans: "中译", sep: "，", colon: "：", page: function (p) { return "第 " + p + " 页"; },
+    refCopied: "已复制引用", errataCopied: "已复制勘误卡片", citeAt: "引用位置：", unpin: "改为整篇", draft: "这篇是初译待校稿，引用前请核对原文。",
+    scanPage: function (n) { return "扫描第 " + n + " 页"; }, segLink: function (n) { return "复制第 " + n + " 段的链接（§" + n + "）"; },
+    segCopied: function (n) { return "已复制 §" + n; }
   };
 
   /* ---------------------------------------------------------------- settings */
@@ -152,6 +161,13 @@
         "Accessed " + dateMLA(today.getFullYear(), today.getMonth() + 1, today.getDate()) + ".";
     }
     if (style === "bibtex") return bibtex(list, url);
+    if (style === "md") {
+      var who = list.map(function (p) { return p.name; }).join(JA ? "・" : "、");
+      var pg = atPage ? T.page(atPage) : pages;
+      var src = outletFull ? T.origIn + " " + outletFull + "（" + dateZh() + (pg ? T.sep + pg : "") + "）" : dateZh();
+      var by = translated ? (JA ? translator : D.site + " " + T.trans) : D.site;
+      return (who ? who + T.colon : "") + "[" + title.replace(/([\[\]])/g, "\\$1") + "](" + url + ")" + T.sep + src + T.sep + by + T.sep + T.accessed + " " + todayISO + (JA ? "" : "。");
+    }
     // GB/T 7714-2015, electronic resource: 责任者. 题名[EB/OL]. 译者, 译. (发布日期)[引用日期]. 网址.
     var g = namesGBT(list);
     return (g ? g + ". " : "") + title + "[EB/OL]. " + (translated ? translator + ", " + (JA ? "訳" : "译") + ". " : "") + "[" + todayISO + "]. " + url + ". " + origNote(atPage);
@@ -164,6 +180,7 @@
     if (outletFull) note.push(T.origIn + T.colon + outletFull + T.sep + dateZh() + (pages ? T.sep + pages : ""));
     if (origTitle) note.push(T.origTitle + T.colon + origTitle);
     if (translated) note.push((JA ? "訳" : "译") + T.colon + translator);
+    if (D.proof === "draft" && !JA) note.push("初译待校");
     var f = [
       ["author", list.map(function (p) { return "{" + esc(p.name) + "}"; }).join(" and ")],
       ["title", "{" + esc(title) + "}"],
@@ -247,7 +264,8 @@
     var lang = "translation";
     if (blocks.length) {
       blocks.forEach(function (b) {
-        var cell = b.querySelector(".ed-trans, .parallel-text__cell--translation");
+        // a numbered prose paragraph (see paragraphLinks) is its own cell, not a turn
+        var cell = b.classList.contains("prose-segment-block") ? b : b.querySelector(".ed-trans, .parallel-text__cell--translation");
         var text = cell ? clipText(range, cell) : "";
         parts.push(cuts({ text: text, speaker: speakerOf(b), q: isQuestion(b), block: b }, cell));
       });
@@ -305,7 +323,8 @@
     parts.forEach(function (p) { if (!p.q && p.speaker && speakers.indexOf(p.speaker) < 0) speakers.push(p.speaker); });
     return {
       parts: parts, speakers: speakers, anchor: anchor, context: context, page: page, lang: lang,
-      original: original, originalPartial: partial, hasBlocks: blocks.length > 0
+      original: original, originalPartial: partial,
+      hasBlocks: blocks.some(function (b) { return !b.classList.contains("prose-segment-block"); })
     };
   }
 
@@ -524,6 +543,7 @@
     var rects = range.getClientRects();
     if (!rects.length) { hideBar(); return; }
     current = range.cloneRange();
+    noteSelection(range);
     var dock = isTouch();
     bar.querySelector("[data-act='whole']").hidden = !dock || isWhole(range);
     if (dock) {
@@ -591,7 +611,7 @@
   /* ---------------------------------------------------------------- the dialog */
   // a centred dialog on a wide screen; a sheet from the foot of a phone screen, dragged down by its head to close
   var dlg, dlgQuote = null, cardUrl = null, cardBlob = null;
-  var STYLES = [["gbt", "GB/T 7714"], ["apa", "APA"], ["mla", "MLA"], ["bibtex", "BibTeX"]];
+  var STYLES = [["gbt", "GB/T 7714"], ["apa", "APA"], ["mla", "MLA"], ["md", "Markdown"], ["bibtex", "BibTeX"]];
 
   function buildDialog() {
     dlg = document.createElement("dialog");
@@ -615,6 +635,8 @@
           "</div>" +
         "</section>" +
         '<section class="cite-refs">' +
+          '<p class="cite-dlg__pin" hidden><span data-pin-label></span><button type="button" class="cite-dlg__unpin" data-unpin>' + T.unpin + "</button></p>" +
+          (D.proof === "draft" && T.draft ? '<p class="cite-dlg__proof">' + T.draft + "</p>" : "") +
           '<button type="button" class="cite-refs__toggle" aria-expanded="true">' + T.formats + "</button>" +
           STYLES.map(function (s) {
             return '<div class="cite-ref" data-style="' + s[0] + '"><div class="cite-ref__head"><span class="cite-ref__name">' + s[1] +
@@ -635,6 +657,7 @@
         if (st !== "bibtex") { prefs.style = st; savePrefs(); markStyle(); }
         return;
       }
+      if (e.target.closest("[data-unpin]")) { unpin(); return; }
       var tg = e.target.closest(".cite-refs__toggle");
       if (tg) {
         var refs = dlg.querySelector(".cite-refs");
@@ -685,14 +708,24 @@
     Array.prototype.forEach.call(dlg.querySelectorAll(".cite-ref"), function (r) {
       r.classList.toggle("is-default", r.getAttribute("data-style") === prefs.style);
     });
+    syncCopyLabels();
+  }
+  // the quote's link, or the article's (at the pinned paragraph or page, if any)
+  function fillRefs() {
+    var q = dlgQuote;
+    var url = q ? quoteUrl(q) : articleUrl();
+    var at = q ? q.page : (pin ? pin.page : "");
+    STYLES.forEach(function (s) {
+      dlg.querySelector('.cite-ref[data-style="' + s[0] + '"] .cite-ref__text').textContent = ref(s[0], url, at);
+    });
+    var pl = dlg.querySelector(".cite-dlg__pin");
+    pl.hidden = !!q || !pin;
+    if (!q && pin) pl.querySelector("[data-pin-label]").textContent = T.citeAt + pin.label;
   }
   function openDialog(q) {
     if (!dlg) buildDialog();
     dlgQuote = q || null;
-    var url = q ? quoteUrl(q) : D.url;
-    STYLES.forEach(function (s) {
-      dlg.querySelector('.cite-ref[data-style="' + s[0] + '"] .cite-ref__text').textContent = ref(s[0], url, q ? q.page : "");
-    });
+    fillRefs();
     markStyle();
     dlg.querySelector("[data-pref='copy']").checked = !!prefs.copy;
     dlg.querySelector(".cite-dlg__title").textContent = q ? T.card : T.cite;
@@ -1025,9 +1058,193 @@
     }
   }
 
-  /* ---------------------------------------------------------------- the page's own "引用" */
-  Array.prototype.forEach.call(document.querySelectorAll("[data-cite-open]"), function (b) {
-    b.hidden = false;
-    b.addEventListener("click", function () { openDialog(null); });
+  /* ---------------------------------------------------------------- where in the article: §N and the scan page */
+  // A paragraph or a scan page the reader pointed at - a §N button, a link that arrived with #segment-N,
+  // the scan reader's page - becomes where the article's own reference points, until the reader asks
+  // for the whole article again. (Moved here from cite-feedback.js, 2026-12-14.)
+  var pin = null;
+  function scanLabel(i) { var l = D.pageLabels && D.pageLabels[i]; return l ? String(l) : ""; }
+  function placeOf(hash) {
+    var m = /^#segment-(\d+)$/.exec(hash || "");
+    if (m) {
+      var el = document.getElementById("segment-" + m[1]);
+      var pi = el ? el.getAttribute("data-scan-page-index") : null;
+      var has = pi !== null && pi !== "";
+      return { hash: hash, label: "§" + m[1], page: has ? scanLabel(pi) : "", scan: has ? Number(pi) + 1 : 0 };
+    }
+    m = /^#scan-page-(\d+)$/.exec(hash || "") || /^#page=(\d+)$/.exec(hash || "");
+    if (m) {
+      var pg = scanLabel(Number(m[1]) - 1);
+      return { hash: "#scan-page-" + m[1], label: pg ? T.page(pg) : T.scanPage(m[1]), page: pg, scan: 0 };
+    }
+    return null;
+  }
+  function articleUrl() { return D.url + (pin ? pin.hash : ""); }
+  function setPin(p) {
+    pin = p;
+    Array.prototype.forEach.call(document.querySelectorAll(".is-seg-pinned"), function (el) { el.classList.remove("is-seg-pinned"); });
+    if (p && /^#segment-/.test(p.hash)) { var el = document.getElementById(p.hash.slice(1)); if (el) el.classList.add("is-seg-pinned"); }
+    syncCopyLabels();
+    if (dlg && dlg.hasAttribute("open") && !dlgQuote) fillRefs();
+  }
+  function unpin() {
+    setPin(null);
+    if (/^#(segment-|scan-page-|page=)/.test(location.hash)) {
+      try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    }
+  }
+
+  // §N on every turn and paragraph: copies the paragraph's link and points the reference there
+  (function paragraphLinks() {
+    var blocks = Array.prototype.slice.call(document.querySelectorAll("[id^='segment-']"));
+    // prose layouts have no turns: number the body's own paragraphs, 1-based, in reading order
+    if (!blocks.length) {
+      var prose = document.querySelector(".gf-director-post__content [data-gf-language-panel='zh']") ||
+        document.querySelector(".gf-director-post__content") || document.querySelector(".gf-legacy-post__body") ||
+        document.querySelector(".ed-prose") || document.querySelector(".original-article__content") ||
+        document.querySelector(".page__content-body");
+      if (prose) {
+        var n = 0;
+        Array.prototype.forEach.call(prose.children, function (c) {
+          if (!/^(P|BLOCKQUOTE|PRE|TABLE|UL|OL)$/.test(c.tagName)) return;
+          if (c.closest(".cf-panel, .lore, .article-references, .article-link-analysis, .resource-related, .resource-card, nav, aside")) return;
+          if ((c.textContent || "").trim().length < 4) return;
+          c.id = "segment-" + (++n);
+          c.classList.add("prose-segment-block");
+          blocks.push(c);
+        });
+        // the anchor did not exist when the page arrived: go to it now
+        var arrived = /^#segment-(\d+)$/.exec(location.hash || "");
+        var target = arrived && document.getElementById("segment-" + arrived[1]);
+        if (target && target.classList.contains("prose-segment-block")) {
+          setTimeout(function () { target.scrollIntoView({ block: "center", behavior: stillMotion() ? "auto" : "smooth" }); }, 60);
+        }
+      }
+    }
+    blocks.forEach(function (b) {
+      var m = /^segment-(\d+)$/.exec(b.id);
+      if (!m || /^(FIGURE|IMG)$/.test(b.tagName) || b.querySelector("[data-seg-copy]")) return;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "ed-seg-copy";
+      btn.setAttribute("data-seg-copy", m[1]);
+      btn.setAttribute("aria-label", T.segLink(m[1]));
+      btn.title = T.segLink(m[1]);
+      btn.textContent = "§" + m[1];
+      // beside the speaker's name where the turn shows one, else in the paragraph's corner
+      var who = b.classList.contains("ed-turn--continuation") ? null :
+        b.querySelector(".ed-turn__who, .tf-para__who, .parallel-speaker__badge, .sc-turn__who, .sc-text__label");
+      if (who && who.offsetParent !== null) who.appendChild(btn);
+      else { btn.classList.add("ed-seg-copy--corner"); b.classList.add("has-corner-seg-copy"); b.insertBefore(btn, b.firstChild); }
+    });
+  })();
+
+  /* ---------------------------------------------------------------- errata: a prefilled GitHub issue */
+  // where the reader last selected or clicked in the text, and what they selected: the report starts there
+  var ISSUE = "https://github.com/Asimov2144/pokeamice/issues/new";
+  var spot = null, snippet = "";
+  function spotOf(node) {
+    var el = node && (node.nodeType === 1 ? node : node.parentElement);
+    var seg = el && el.closest ? el.closest("[id^='segment-']") : null;
+    return seg ? placeOf("#" + seg.id) : null;
+  }
+  function noteSelection(range) {
+    var s = spotOf(range.startContainer);
+    if (s) spot = s;
+    var t = clean(range.toString());
+    if (t.length >= 2) snippet = t.length > 220 ? t.slice(0, 220) + "…" : t;
+  }
+  function where(p) {
+    if (!p) return "";
+    return p.label + (p.scan ? " / " + (p.page ? T.page(p.page) : T.scanPage(p.scan)) : "");
+  }
+  function errataBody() {
+    var at = spot || pin;
+    var proof = D.proof === "checked" ? "已校对" : D.proof === "draft" ? "初译待校" : (translated ? "未标注" : "站主原创");
+    return [
+      "### 档案信息",
+      "- **篇名**：" + title,
+      "- **档案标识**：`" + (D.id || D.stem || "未标注") + "`",
+      "- **本站页面**：" + D.url + (at ? at.hash : ""),
+      "- **原始出处**：" + (outletFull || "未标注") + (D.date ? "（" + D.date + "）" : "") + (D.srcUrl ? " · " + D.srcUrl : ""),
+      "- **当前校对状态**：" + proof,
+      "- **定位段落 / 页码**：" + (where(at) || "（请填写段落号 §N 或扫描页码）"),
+      "",
+      "### 指正类型",
+      "- [ ] 译文措辞 / 专有名词译名指正",
+      "- [ ] 原文转写 / 扫描 OCR 错漏",
+      "- [ ] 元数据（受访人物、关联作品、日期、来源链接）更正",
+      "",
+      "### 具体说明",
+      "**涉及原句**：" + (snippet ? "\n> " + snippet : ""),
+      "",
+      "**修改建议与参考依据**：",
+      ""
+    ].join("\n");
+  }
+  function issueUrl() {
+    var at = where(spot || pin);
+    var t = "[勘误] " + title + (at ? " (" + at + ")" : "") + (D.id ? " [" + D.id + "]" : "");
+    return ISSUE + "?title=" + encodeURIComponent(t) + "&body=" + encodeURIComponent(errataBody());
+  }
+  // the link is filled in at the last moment, so it carries the latest selection
+  function freshen(e) {
+    var a = e.target && e.target.closest && e.target.closest("[data-errata-link]");
+    if (a) a.href = issueUrl();
+  }
+  ["pointerdown", "focusin", "click"].forEach(function (t) { document.addEventListener(t, freshen, true); });
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest || t.closest("a, button, summary, .cite-bar, .cite-dlg")) return;
+    if (rootOf(t)) { var s = spotOf(t); if (s) spot = s; }
   });
+
+  /* ---------------------------------------------------------------- the page's own controls */
+  // header: 引用 · 报错; footer: 复制引用 (in the reader's style) · 引用格式 · 报错 · 复制勘误卡片
+  function styleName(st) { for (var i = 0; i < STYLES.length; i++) if (STYLES[i][0] === st) return STYLES[i][1]; return STYLES[0][1]; }
+  function defaultStyle() { return prefs.style === "bibtex" ? "gbt" : prefs.style; }
+  function syncCopyLabels() {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-cite-copy] small"), function (s) {
+      s.textContent = styleName(defaultStyle()) + (pin ? " · " + pin.label : "");
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-cite-open], [data-cite-copy], [data-errata-copy]"), function (b) { b.hidden = false; });
+  document.addEventListener("click", function (e) {
+    var t = e.target && e.target.closest ? e.target : null;
+    if (!t) return;
+    if (t.closest("[data-cite-open]")) { e.preventDefault(); openDialog(null); return; }
+    if (t.closest("[data-cite-copy]")) {
+      copyText(ref(defaultStyle(), articleUrl(), pin ? pin.page : "")).then(function () { toast(T.refCopied); tick(); }, failed);
+      return;
+    }
+    if (t.closest("[data-errata-copy]")) {
+      copyText(errataBody()).then(function () { toast(T.errataCopied); tick(); }, failed);
+      return;
+    }
+    var seg = t.closest("[data-seg-copy]");
+    if (seg) {
+      e.preventDefault();
+      var num = seg.getAttribute("data-seg-copy"), hash = "#segment-" + num;
+      setPin(placeOf(hash));
+      spot = pin;
+      try { history.replaceState(null, "", hash); } catch (x) {}
+      copyText(D.url + hash).then(function () {
+        seg.textContent = T.segCopied(num);
+        seg.classList.add("is-copied");
+        tick();
+        setTimeout(function () { seg.textContent = "§" + num; seg.classList.remove("is-copied"); }, 1600);
+      }, failed);
+    }
+  });
+  window.addEventListener("hashchange", function () { var p = placeOf(location.hash); if (p) { spot = p; setPin(p); } });
+  // the scan reader announces the page in view
+  window.addEventListener("pokeamice:context-change", function (e) {
+    var d = e && e.detail;
+    if (!d || !d.hash) return;
+    var p = placeOf(d.hash) || { hash: d.hash, label: d.label || "", page: "", scan: 0 };
+    spot = p;
+    if (d.pinCitation !== false) setPin(p);
+  });
+  (function arrived() { var p = placeOf(location.hash); if (p) { spot = p; pin = p; } })();
+  syncCopyLabels();
 })();

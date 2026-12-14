@@ -71,24 +71,6 @@ button.cf-inline-btn.is-copied {
   gap: 0.55rem;
 }
 
-.cf-cite-details {
-  flex: 0 1 auto;
-  min-width: 0;
-}
-
-.cf-cite-details[open] {
-  flex: 1 1 100%;
-  order: 4;
-}
-
-.cf-cite-details > summary {
-  list-style: none;
-}
-
-.cf-cite-details > summary::-webkit-details-marker {
-  display: none;
-}
-
 .cf-btn {
   display: inline-flex;
   align-items: center;
@@ -127,115 +109,25 @@ body.theme-bg-black .cf-btn--primary,
   text-decoration: none;
 }
 
-.cf-cite-details[open] > .cf-btn {
-  border-color: currentColor;
-  background: rgba(120, 130, 145, 0.15);
+/* hidden until assets/js/cite.js shows them (display above would override [hidden]) */
+.cf-btn[hidden],
+.cf-inline-btn[hidden] {
+  display: none;
 }
 
-.cf-live-toast {
-  align-self: center;
-  font-size: 0.78rem;
-  font-weight: 600;
-  opacity: 0.85;
-}
-
-.cf-cite-card {
-  margin-top: 0.55rem;
-  padding: 0.85rem 1rem;
-  border-radius: 10px;
-  border: 1px solid rgba(120, 130, 145, 0.28);
-  background: rgba(120, 130, 145, 0.05);
-}
-
-.cf-cite-card__head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.45rem;
-  font-size: 0.77rem;
-  opacity: 0.88;
-}
-
-.cf-cite-card__ctx-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-}
-
-.cf-cite-card__ctx {
-  padding: 0.08rem 0.48rem;
-  border-radius: 999px;
-  border: 1px solid rgba(120, 130, 145, 0.35);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.74rem;
-}
-
-.cf-cite-card__reset {
-  padding: 0.08rem 0.42rem;
-  border-radius: 5px;
-  border: 1px solid rgba(120, 130, 145, 0.32);
-  background: transparent;
-  color: inherit;
-  font-size: 0.72rem;
-  cursor: pointer;
-}
-
-.cf-cite-card__reset:hover {
-  border-color: currentColor;
-}
-
-.cf-cite-card__preview {
-  margin: 0 0 0.65rem;
-  padding: 0.55rem 0.72rem;
-  border-radius: 7px;
-  border: 1px dashed rgba(120, 130, 145, 0.28);
-  background: rgba(127, 135, 148, 0.04);
-  font-size: 0.81rem;
-  line-height: 1.62;
-  word-break: break-all;
-}
-
-.cf-cite-card__actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem;
-}
-
-.cf-copy-btn {
-  padding: 0.3rem 0.68rem;
-  border-radius: 6px;
-  border: 1px solid rgba(120, 130, 145, 0.35);
-  background: transparent;
-  color: inherit;
-  font-family: inherit;
-  font-size: 0.78rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.cf-copy-btn:hover,
-.cf-copy-btn:focus-visible {
-  border-color: currentColor;
-  background: rgba(120, 130, 145, 0.12);
-}
-
-.cf-copy-btn.is-primary {
-  border-color: rgba(30, 78, 140, 0.55);
-  background: rgba(30, 78, 140, 0.1);
-}
-
-.cf-copy-btn--muted {
+/* the format the copy will use, and the pinned §N, beside "复制引用" */
+.cf-btn small {
+  font-size: 0.86em;
   font-weight: 500;
-  opacity: 0.82;
+  opacity: 0.7;
 }
+.cf-btn small:empty { display: none; }
 
-.cf-status {
-  font-size: 0.78rem;
-  font-weight: 600;
-  opacity: 0.92;
+.cf-btn--quiet {
+  border-color: transparent;
+  background: none;
+  font-weight: 500;
+  opacity: 0.75;
 }
 
 /* ==========================================================================
