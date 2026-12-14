@@ -11,7 +11,7 @@ body.layout--original-article {
 
   &:not(.archive-reproduction-theme):not([data-era]) .initial-content { background-color: var(--oa-paper) !important; background-image: none !important; }
   #main.original-shell { max-width: 1256px; padding: 24px 28px 84px; margin: 0 auto; animation: none; }
-  .original-shell { color: var(--oa-ink); font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+  .original-shell { color: var(--oa-ink); font-family: "Segoe UI", var(--pa-han-sans), sans-serif; }
   .original-shell > .crumbs { margin: 0 0 35px; font-size: 12px; }
   .original-shell .crumbs__link { opacity: 1; }
   .original-frame { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 744px) minmax(0, .5fr); gap: 36px; align-items: start; }

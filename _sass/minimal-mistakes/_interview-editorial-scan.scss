@@ -29,7 +29,7 @@ $sc-accent: #b45309;       /* the amber of aged newsprint */
 $sc-accent-soft: rgba(180, 83, 9, 0.14);
 $sc-review: #b91c1c;
 $sc-ready: #15803d;
-$sc-display: "Inter", "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$sc-display: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
 $sc-mono: "JetBrains Mono", "Cascadia Code", "SF Mono", Consolas, monospace;
 $sc-wide: 1180px;          /* the stage and the text side by side from here */
 $sc-phone: 900px;          /* the stage is a strip below this */

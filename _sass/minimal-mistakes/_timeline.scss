@@ -41,7 +41,7 @@ body.layout--timeline.theme-bg-black:has(.timeline-shell) {
   --tl-blog: #9aa592;
 }
 .tl:not(.tl--hub) {
-  font: 15px/1.7 "Segoe UI", "Helvetica Neue", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  font: 15px/1.7 "Segoe UI", "Helvetica Neue", var(--pa-han-sans), sans-serif;
   color: var(--tl-ink);
   min-width: 0;
   a { color: inherit; text-decoration: none; }

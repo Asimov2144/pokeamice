@@ -13,7 +13,7 @@
    every one of them with its source: that page is the reference for writing.
    ========================================================================== */
 
-$guide-display: "Inter", "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$guide-display: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
 $guide-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
 
 .layout--guide #main { max-width: 1480px; }

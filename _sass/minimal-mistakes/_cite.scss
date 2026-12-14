@@ -10,7 +10,7 @@ $cite-faint: #5b6470;
 $cite-rule: #e2e5ea;
 $cite-sun: #ff6a1f;
 $cite-moon: #3b5bdb;
-$cite-sans: "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$cite-sans: "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
 $cite-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
 /* the button sits in a meta line and reads as one of its links. (.ed-cite is an <a> in the

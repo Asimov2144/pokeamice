@@ -22,7 +22,7 @@ $e11-status: #2f9e4a;
 $e11-service: #2c7be5;
 $e11-link: #1f5fbf;
 $e11-panel: #f3f5f8;
-$e11-sans: Arial, "Helvetica Neue", "Hiragino Kaku Gothic ProN", "Microsoft YaHei", sans-serif;
+$e11-sans: Arial, "Helvetica Neue", var(--pa-han-sans), sans-serif;
 $e11-gloss: linear-gradient(180deg, #4a515b 0%, $e11-frame 50%, #23282f 51%, $e11-frame-deep 100%);
 $e11-measure: 700px;
 

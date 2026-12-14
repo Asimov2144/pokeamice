@@ -19,7 +19,7 @@ $e07-blue-dark: #1d5c90;
 $e07-sky: #e8f4fc;
 $e07-link: #1668a8;
 $e07-sun: #f4b400;
-$e07-sans: "Trebuchet MS", "Meiryo", "Hiragino Kaku Gothic ProN", "Microsoft YaHei", sans-serif;
+$e07-sans: "Trebuchet MS", var(--pa-han-sans), sans-serif;
 $e07-lit: linear-gradient(180deg, #ffffff 0%, $e07-sky 100%);
 $e07-measure: 680px;
 

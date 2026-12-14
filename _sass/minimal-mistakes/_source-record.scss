@@ -17,9 +17,9 @@ body.layout--single:has(.sr-shell) {
   --sr-rule-soft: #eef0f3;
   --sr-link-line: rgba(20, 23, 28, 0.28);
   --sr-measure: 720px;
-  --sr-display: "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
-  --sr-text: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
-  --sr-serif: "Source Han Serif SC", "Noto Serif CJK SC", "Songti SC", "STSong", Georgia, serif;
+  --sr-display: "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
+  --sr-text: "Segoe UI", var(--pa-han-sans), sans-serif;
+  --sr-serif: Georgia, var(--pa-han-serif), serif;
   --sr-mono: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace;
 
   &:not(.archive-reproduction-theme):not([data-era]) .initial-content {

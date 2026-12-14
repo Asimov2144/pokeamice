@@ -19,7 +19,7 @@ $tf-ink-faint: #8b929c;
 $tf-rule: #e2e5ea;
 $tf-band: #f5f7fa;
 $tf-accent: #0f766e;        /* a technical teal, neither Sun nor Moon */
-$tf-display: "Inter", "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$tf-display: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
 $tf-mono: "JetBrains Mono", "Cascadia Code", "SF Mono", Consolas, monospace;
 
 .layout--interview-editorial .ed--technical {

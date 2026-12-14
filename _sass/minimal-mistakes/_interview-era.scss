@@ -356,7 +356,7 @@ body.is-zen-mode {
     border-radius: 0 !important;
     border: 1px solid #c8c5bc !important;
     box-shadow: none !important;
-    font-family: Georgia, "Songti SC", SimSun, "Noto Serif SC", serif;
+    font-family: Georgia, var(--pa-han-serif), serif;
   }
 
   .parallel-speaker__badge {
@@ -522,7 +522,7 @@ body.is-zen-mode {
     border-radius: 4px !important;
     border: 1px solid #eae7e1 !important;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03) !important;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, var(--pa-han-sans), sans-serif;
   }
 
   .parallel-text__block.speaker-is-question {
@@ -681,7 +681,7 @@ body.is-zen-mode {
 .layout--parallel-translation .parallel-translation__header h1 {
   max-width: 900px;
   color: var(--interview-ink);
-  font-family: Georgia, "Songti SC", SimSun, serif;
+  font-family: Georgia, var(--pa-han-serif), serif;
   font-size: clamp(1.65rem, 3.1vw, 2.85rem);
   font-weight: 700;
   letter-spacing: -0.035em;
@@ -729,7 +729,7 @@ body.is-zen-mode {
 .parallel-transcript-heading h2 {
   margin: 0.15rem 0 0;
   color: var(--interview-ink);
-  font-family: Georgia, "Songti SC", SimSun, serif;
+  font-family: Georgia, var(--pa-han-serif), serif;
   font-size: 1.05rem;
   font-weight: 700;
 }
@@ -1130,7 +1130,7 @@ body.is-zen-mode {
 .layout--parallel-translation .parallel-translation[data-view="translation"] .parallel-text--web-article .parallel-speaker__name,
 .layout--parallel-translation .parallel-translation[data-view="original"] .parallel-text--web-article .parallel-speaker__name {
   color: var(--interview-ink);
-  font-family: Georgia, "Songti SC", SimSun, serif;
+  font-family: Georgia, var(--pa-han-serif), serif;
   font-size: 0.88rem;
   line-height: 1.35;
 }
@@ -1294,7 +1294,7 @@ body.is-zen-mode {
 
 .layout--parallel-translation .parallel-translation[data-view="parallel"] .parallel-text--web-article .parallel-speaker__name {
   color: var(--interview-ink);
-  font-family: Georgia, "Songti SC", SimSun, serif;
+  font-family: Georgia, var(--pa-han-serif), serif;
   font-size: 0.88rem;
   line-height: 1.35;
 }

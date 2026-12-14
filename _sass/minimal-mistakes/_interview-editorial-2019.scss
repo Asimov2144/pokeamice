@@ -22,7 +22,7 @@ $gf-pink: #f48fb1;
 $gf-sky: #79b8ea;
 $gf-violet: #7c5cd6;
 $gf-din: "Bahnschrift", "DIN Alternate", "DIN Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
-$gf-gothic: "Yu Gothic", "YuGothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+$gf-gothic: var(--pa-han-sans), sans-serif;
 $gf-gradient: linear-gradient(100deg, $gf-sky 0%, $gf-violet 55%, $gf-pink 100%);
 
 .layout--interview-editorial .ed[data-era-skin="2019"] {

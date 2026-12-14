@@ -15,7 +15,7 @@
   color: var(--gf-ink);
   background: #fff url("/assets/images/gamefreak-director/original/page-pattern.png") repeat;
   box-shadow: 0 18px 54px rgba(18, 24, 31, 0.12);
-  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  font-family: var(--pa-han-sans), sans-serif;
 }
 
 .gf-director-banner {
@@ -1763,7 +1763,7 @@
   background: #333;
   border: 1px solid #666;
   box-shadow: none;
-  font-family: Osaka, Verdana, "Yu Gothic", Meiryo, sans-serif;
+  font-family: Verdana, var(--pa-han-sans), sans-serif;
 }
 
 .gf-director-site[data-gf-theme="2008"] .gf-director-banner {

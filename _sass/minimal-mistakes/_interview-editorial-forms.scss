@@ -150,7 +150,7 @@
 
   /* Long-form: editorial topics carry hierarchy; small questions carry dialogue. */
   &.ed--form-longform {
-    .ed-body { font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; font-size: 18px; line-height: 1.95; }
+    .ed-body { font-family: var(--pa-han-serif), serif; font-size: 18px; line-height: 1.95; }
     .ed-chapter { margin-top: 30px; }
     .ed-chapter__head--untitled { display: none; }
     .ed-heading { margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--form-rule); font-size: 24px; line-height: 1.5; }
@@ -161,7 +161,7 @@
       line-height: 1.85;
       color: var(--form-ink);
     }
-    .ed-turn__who { font-family: "Helvetica Neue", "Microsoft YaHei", sans-serif; font-size: 12px; }
+    .ed-turn__who { font-family: "Helvetica Neue", var(--pa-han-sans), sans-serif; font-size: 12px; }
     .ed-turn--answer .ed-turn__who { color: var(--form-accent); }
     .ed-turn--question .ed-turn__who { color: var(--form-soft); }
   }
@@ -194,7 +194,7 @@
 
   /* Essays / official features are articles, with no invented Q/A hierarchy. */
   &.ed--form-narrative {
-    .ed-body { font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; font-size: 18px; line-height: 1.95; }
+    .ed-body { font-family: var(--pa-han-serif), serif; font-size: 18px; line-height: 1.95; }
     .ed-turn { margin-bottom: 16px; }
     .ed-chapter { margin-top: 46px; }
     .ed-chapter__head { background: none; border-radius: 0; border-top: 1px solid var(--form-rule); padding: 18px 0 0; }
