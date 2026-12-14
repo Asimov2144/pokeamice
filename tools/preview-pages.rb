@@ -59,6 +59,8 @@ else
   site.reader.retrieve_posts('')
   site.collections.each { |label, c| c.read unless label == 'posts' }
   site.reader.sort_files!
+  #  the short links cost nothing to work out, and the citation data prints them (_plugins/short_links.rb)
+  PokeAmice::ShortLinkGenerator.new(site.config).generate(site) if defined?(PokeAmice::ShortLinkGenerator)
 end
 docs = site.pages + site.documents
 by_permalink = lambda do |url|
@@ -114,6 +116,11 @@ targets.uniq.each do |doc|
   doc.output = Jekyll::Renderer.new(site, doc, payload).run
   doc.trigger_hooks(:post_render)
   doc.write(dest)
+  if doc.data['short_code'] && defined?(PokeAmice::ShortLinkPage)
+    FileUtils.mkdir_p(File.join(dest, 's'))
+    base = site.config['url'].to_s.chomp('/') + site.baseurl.to_s
+    File.write(File.join(dest, 's', "#{doc.data['short_code']}.html"), PokeAmice::ShortLinkPage.html(doc, base), encoding: 'UTF-8')
+  end
   puts format('  %-60s %.1f s', URI::DEFAULT_PARSER.unescape(doc.url), Time.now - t)
 end
 puts format('%d rendered into %s in %.0f s', targets.uniq.size, dest, Time.now - t0)

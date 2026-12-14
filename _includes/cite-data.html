@@ -29,11 +29,17 @@
 {% assign c_issue = page.issue | default: page.source.issue | default: "" %}
 {% assign c_pages = page.source.pages | default: "" %}
 {% if c_pages == "" and page.source_pages %}{% assign c_pages = page.source_pages | join: "、" %}{% endif %}
+{% comment %} proofreading state, for the dialog's note and the errata report {% endcomment %}
+{% assign c_proof_raw = page.workflow.proofreading | default: "" | downcase %}
+{% assign c_proof = "" %}
+{% if c_proof_raw contains "master" or c_proof_raw contains "professional" or c_proof_raw contains "manual" or c_proof_raw contains "verified" or c_proof_raw contains "done" or c_proof_raw contains "source-checked" %}{% assign c_proof = "checked" %}{% elsif c_proof_raw contains "pending" or c_proof_raw contains "machine" or c_proof_raw contains "deepseek" or c_proof_raw contains "draft" %}{% assign c_proof = "draft" %}{% endif %}
+{% assign c_stem = page.path | split: "/" | last | split: "." | first %}
 {% assign c_approx = false %}
 {% if page.recruit.date_basis or page.date_note contains "不晚于" or page.date_note contains "Wayback" %}{% assign c_approx = true %}{% endif %}
 <script type="application/json" id="cite-data">{
   "lang": {% if page.lang == "ja" %}"ja"{% else %}"zh"{% endif %},
   "url": {{ page.url | absolute_url | jsonify }},
+  "short": {{ page.short_url | default: "" | jsonify }},
   "title": {{ c_title | strip_html | strip | jsonify }},
   "fullTitle": {{ page.title | strip_html | strip | jsonify }},
   "origTitle": {{ c_orig_title | strip_html | strip | jsonify }},
@@ -56,6 +62,8 @@
   "sourceKind": {{ page.source_kind | default: page.source.source_type | default: "" | jsonify }},
   "id": {{ page.interview_id | default: page.gf_archive_id | default: "" | append: "" | jsonify }},
   "slug": {{ page.slug | default: "" | jsonify }},
+  "stem": {{ c_stem | jsonify }},
+  "proof": {{ c_proof | jsonify }},
   "site": {{ site.title | jsonify }},
   "logo": {{ site.logo | relative_url | jsonify }}
 }</script>

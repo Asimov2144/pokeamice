@@ -390,6 +390,18 @@ def main() -> int:
     check_found_print_sources(site)
     check_interview_source_records(site)
 
+    # ---- short links (/s/<code>, _plugins/short_links.rb) ---------------
+    # every article has one, its citation data prints it, and its page sends the reader to the article
+    shorts = list((site / "s").glob("*.html"))
+    check(len(shorts) >= 1400, f"short links: {len(shorts)} pages under /s/")
+    cite = article.select_one("script#cite-data")
+    data = json.loads(cite.get_text()) if cite else {}
+    code = (data.get("short") or "").rsplit("/s/", 1)[-1]
+    hop = site / "s" / (code + ".html")
+    target = urllib.parse.urlparse(data.get("url") or "").path
+    check(bool(code) and hop.exists() and target and f'location.replace("{target}"' in hop.read_text(encoding="utf-8"),
+          f"short links: the interview's /s/{code} leads to {urllib.parse.unquote(target)}")
+
     # ---- nothing leaked -------------------------------------------------
     leaks = []
     code = re.compile(r"<(code|pre)\b.*?</\1>", re.S | re.I)

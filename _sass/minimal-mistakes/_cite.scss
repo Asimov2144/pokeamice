@@ -13,8 +13,8 @@ $cite-moon: #3b5bdb;
 $cite-sans: "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
 $cite-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
-/* the button sits in a meta line and reads as one of its links */
-.ed-cite,
+/* the button sits in a meta line and reads as one of its links. (.ed-cite is an <a> in the
+   interview meta row and takes each era skin's own link style, like 原文 ↗ beside it.) */
 .gf-cite,
 .original-cite {
   margin: 0;
@@ -25,7 +25,6 @@ $cite-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   color: $cite-moon;
   cursor: pointer;
 }
-.ed-cite:hover,
 .gf-cite:hover,
 .original-cite:hover { text-decoration: underline; }
 .ed-cite[hidden], .gf-cite[hidden], .original-cite[hidden] { display: none; }
@@ -186,6 +185,7 @@ $cite-spring: cubic-bezier(0.2, 0.9, 0.25, 1.05);
 .cite-dlg__inner {
   display: grid;
   grid-template-columns: 1fr;
+  grid-template-areas: "head" "card" "refs" "pref";
   gap: 0 28px;
   padding: 18px 22px 20px;
 
@@ -281,65 +281,129 @@ $cite-spring: cubic-bezier(0.2, 0.9, 0.25, 1.05);
 
 /* the reference styles: one per row, the one a copy uses marked by the orange rule */
 .cite-refs { grid-area: refs; min-width: 0; }
-.cite-ref {
-  position: relative;
-  padding: 11px 0 12px 12px;
-  border-top: 1px solid $cite-rule;
-
-  &:first-of-type { border-top: 0; padding-top: 2px; }
-  &.is-default::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 13px;
-    bottom: 14px;
-    width: 3px;
-    background: $cite-sun;
-  }
-  &:first-of-type.is-default::before { top: 4px; }
+/* where the article's reference points (a pinned §N or scan page), and the draft-translation note */
+.cite-dlg__pin,
+.cite-dlg__proof {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: #fff4ec;
+  color: $cite-ink;
+  font-size: 13px;
+  line-height: 1.5;
+  &[hidden] { display: none; }
 }
-.cite-ref__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-.cite-ref__name { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: $cite-faint; }
-.cite-ref__copy {
+.cite-dlg__proof { background: #f6f7f9; color: $cite-soft; }
+.cite-dlg__unpin {
+  margin-left: auto;
   padding: 2px 4px;
   border: 0;
   background: none;
   color: $cite-moon;
-  font: 600 12px/1.2 $cite-sans;
+  font: 600 13px/1.2 $cite-sans;
+  white-space: nowrap;
   cursor: pointer;
   &:hover { text-decoration: underline; }
 }
+/*
+  The reference, one format at a time. The facts carry the ink - who said it (bold), what it is,
+  where and when it first ran - and the format's own words and punctuation recede, so the five
+  formats read as what they are: the same facts in five orders. The link is the copy-link control.
+*/
+.cite-ref__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.cite-fmt { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.cite-fmt__tab {
+  padding: 5px 0 4px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: $cite-faint;
+  font: 600 12.5px/1.2 $cite-sans;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+  &:hover { color: $cite-ink; }
+  &[aria-selected="true"] { color: $cite-ink; border-bottom-color: $cite-ink; }
+  &:focus { outline: none; }
+  &:focus-visible { outline: 2px solid $cite-moon; outline-offset: 2px; }
+}
+.cite-ref__copy {
+  flex: none;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: $cite-ink;
+  color: #fff;
+  font: 600 13px/1.2 $cite-sans;
+  cursor: pointer;
+  &:hover { background: #000; }
+  &:focus { outline: none; }
+  &:focus-visible { outline: 2px solid $cite-moon; outline-offset: 2px; }
+}
 .cite-ref__text {
-  margin: 4px 0 0;
-  font-size: 13px;
-  line-height: 1.65;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.85;
   color: $cite-ink;
   overflow-wrap: anywhere;
   -webkit-user-select: text;
   user-select: text;
+
+  &.is-bib {
+    max-height: 280px;
+    overflow: auto;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #f6f7f9;
+    font: 13px/1.7 $cite-mono;
+    white-space: pre-wrap;
+  }
 }
-pre.cite-ref__text {
-  max-height: 168px;
-  overflow: auto;
-  padding: 8px 10px;
-  border-radius: 6px;
-  background: #f6f7f9;
-  font: 12px/1.55 $cite-mono;
-  white-space: pre-wrap;
+/* a unit moves on its own when the format changes: a CJK character, a Latin word, a character of the link */
+.cite-u { display: inline-block; }
+.cite-g { color: #a3a9b2; }
+.cite-tk--who { font-weight: 700; }
+.cite-tk--title { font-weight: 500; }
+.cite-tk--src, .cite-tk--date, .cite-tk--page, .cite-tk--orig, .cite-tk--iv { color: #2b3038; }
+.cite-tk--by, .cite-tk--site, .cite-tk--seen { color: $cite-faint; }
+.cite-tk--url {
+  border-radius: 3px;
+  color: $cite-moon;
+  font-family: $cite-mono;
+  font-size: 0.86em;
+  cursor: copy;
+  &:hover { background: rgba(59, 91, 219, 0.08); }
+  &:focus-visible { outline: 2px solid $cite-moon; outline-offset: 2px; }
 }
 
-.cite-dlg__pref {
+.cite-dlg__prefs {
   grid-area: pref;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid $cite-rule;
+}
+.cite-dlg__pref {
   display: flex;
   align-items: center;
   gap: 7px;
-  margin-top: 10px;
-  padding-top: 10px;
-  border-top: 1px solid $cite-rule;
   font-size: 12px;
   color: $cite-faint;
   cursor: pointer;
   input { margin: 0; }
+  &[hidden] { display: none; }
 }
 
 @media (max-width: 760px) {
@@ -417,9 +481,13 @@ pre.cite-ref__text {
   }
   .cite-refs.is-folded .cite-ref { display: none; }
   .cite-dlg:not(.has-card) .cite-refs__toggle { display: none; }
-  .cite-ref:first-of-type { border-top: 0; }
-  .cite-ref__copy { min-height: 40px; margin: -10px -4px -10px 0; padding: 0 10px; font-size: 14px; }
-  .cite-ref__text { font-size: 14px; }
+  /* the five formats take the row; the copy button goes under the reference, where the thumb is */
+  .cite-ref { display: flex; flex-direction: column; }
+  .cite-ref__head { display: contents; }
+  .cite-fmt { order: 0; justify-content: space-between; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 0 14px; margin-bottom: 8px; &::-webkit-scrollbar { display: none; } }
+  .cite-fmt__tab { min-height: 40px; font-size: 13.5px; }
+  .cite-ref__text { order: 1; font-size: 15px; }
+  .cite-ref__copy { order: 2; min-height: 46px; margin-top: 14px; border-radius: 12px; font-size: 15px; }
   .cite-dlg__pref { min-height: 44px; font-size: 13px; input { width: 18px; height: 18px; } }
 }
 @keyframes cite-sheet-in { from { transform: translateY(100%); } }

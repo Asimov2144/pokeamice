@@ -35,7 +35,6 @@ layout: default
           <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>
           <span>约 {{ original_minutes }} 分钟</span>
           {%- if page.source.url %}<a href="{{ page.source.url | escape }}" target="_blank" rel="nofollow noopener">微博原文 <span aria-hidden="true">↗</span></a>{% endif %}
-          <button type="button" class="original-cite" data-cite-open hidden>引用</button>
           {% include article-cite-feedback.html inline_only=true %}
         </div>
       </header>
