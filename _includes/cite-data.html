@@ -39,6 +39,7 @@
 <script type="application/json" id="cite-data">{
   "lang": {% if page.lang == "ja" %}"ja"{% else %}"zh"{% endif %},
   "url": {{ page.url | absolute_url | jsonify }},
+  "short": {{ page.short_url | default: "" | jsonify }},
   "title": {{ c_title | strip_html | strip | jsonify }},
   "fullTitle": {{ page.title | strip_html | strip | jsonify }},
   "origTitle": {{ c_orig_title | strip_html | strip | jsonify }},
