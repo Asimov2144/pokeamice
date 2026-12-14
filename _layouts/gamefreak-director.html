@@ -320,6 +320,9 @@ layout: default
       });
       if (!hasJapanese) panels.ja.innerHTML = '<p class="gf-director-language-empty">暂无日文原文。</p>';
       if (!hasEnglish) panels.en.innerHTML = '<p class="gf-director-language-empty">该篇暂无官方英文版。</p>';
+      // the language of each panel, so its Han characters take Japanese or Chinese shapes (_han-fonts.scss)
+      if (hasJapanese) panels.ja.lang = 'ja';
+      if (hasEnglish) panels.en.lang = 'en';
       const defaultLanguage = switcher.dataset.gfDefaultLanguage === 'ja' ? 'ja' : 'zh';
       panels.zh.hidden = defaultLanguage !== 'zh';
       panels.ja.hidden = defaultLanguage !== 'ja';

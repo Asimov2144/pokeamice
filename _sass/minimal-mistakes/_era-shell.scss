@@ -102,7 +102,7 @@ body[data-era="1999"] {
   .masthead__inner-wrap {
     max-width: 860px;
     padding: 0;
-    font-family: Verdana, "Hiragino Kaku Gothic ProN", "Microsoft YaHei", sans-serif;
+    font-family: Verdana, var(--pa-han-sans), sans-serif;
   }
 
   .greedy-nav {
@@ -138,7 +138,7 @@ body[data-era="1999"] {
   .site-title,
   .masthead .site-title {
     color: $era99-gold !important;
-    font-family: Georgia, "Songti SC", SimSun, serif;
+    font-family: Georgia, var(--pa-han-serif), serif;
     font-weight: 700;
     font-size: 1.05em;
     letter-spacing: 0.02em;
@@ -234,7 +234,7 @@ body[data-era="1999"] {
   /* ---- reading surface ---- */
   .parallel-translation,
   .page__content {
-    font-family: Georgia, "Songti SC", SimSun, "Noto Serif SC", serif;
+    font-family: Georgia, var(--pa-han-serif), serif;
     color: $era99-ink;
   }
 
@@ -499,7 +499,7 @@ body[data-era="2003"] {
   .site-title,
   .masthead .site-title {
     color: #ffffff !important;
-    font-family: "Trebuchet MS", "Hiragino Kaku Gothic ProN", "Microsoft YaHei", sans-serif;
+    font-family: "Trebuchet MS", var(--pa-han-sans), sans-serif;
     font-weight: 700;
     font-size: 1.08em;
   }
@@ -684,7 +684,7 @@ body[data-era="2007"] {
   .site-title,
   .masthead .site-title {
     color: #ffffff !important;
-    font-family: "Trebuchet MS", "Hiragino Kaku Gothic ProN", "Microsoft YaHei", sans-serif;
+    font-family: "Trebuchet MS", var(--pa-han-sans), sans-serif;
     font-weight: 700;
     text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
   }
@@ -844,7 +844,7 @@ $era11-frame: #2b3038;
 $era11-frame-deep: #1c2026;
 $era11-status: #35b354;     /* the green of a connected account */
 $era11-link: #1f5fbf;
-$era11-sans: Arial, "Helvetica Neue", "Hiragino Kaku Gothic ProN", "Microsoft YaHei", sans-serif;
+$era11-sans: Arial, "Helvetica Neue", var(--pa-han-sans), sans-serif;
 
 body.theme-bg-white[data-era="2011"],
 body.theme-bg-black[data-era="2011"],
@@ -1014,7 +1014,7 @@ $era14-ink: #111111;
 $era14-ink-soft: #5a5a5a;
 $era14-rule: #e4e4e4;
 $era14-accent: #d7263d;      /* one editorial red */
-$era14-display: "Helvetica Neue", Helvetica, Arial, "Hiragino Sans GB", "PingFang SC", "Microsoft YaHei", sans-serif;
+$era14-display: "Helvetica Neue", Helvetica, Arial, var(--pa-han-sans), sans-serif;
 
 body.theme-bg-white[data-era="2014"],
 body.theme-bg-black[data-era="2014"],
@@ -1190,7 +1190,7 @@ $era19-sword: #00a2e8;
 $era19-shield: #e4007f;
 $era19-link: #0b6fb8;
 $era19-navy: #0f1a2e;
-$era19-gothic: "Yu Gothic", "YuGothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "PingFang SC", "Microsoft YaHei", sans-serif;
+$era19-gothic: var(--pa-han-sans), sans-serif;
 
 body.theme-bg-white[data-era="2019"],
 body.theme-bg-black[data-era="2019"],
@@ -1344,7 +1344,7 @@ $era26-ink: #1a1a1a;
 $era26-ink-soft: #6b6b66;
 $era26-rule: #e6e6e3;
 $era26-link: #2451b3;
-$era26-sans: "Inter", "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$era26-sans: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
 
 body.theme-bg-white[data-era="2026"],
 body.theme-bg-black[data-era="2026"],

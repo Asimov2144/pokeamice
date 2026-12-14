@@ -8,7 +8,7 @@
   --archive-accent-dark: #783324;
   color: var(--archive-ink);
   container-type: inline-size;
-  font-family: "Noto Sans CJK SC", "Noto Sans SC", "Noto Sans CJK JP", "Yu Gothic", "Microsoft YaHei", sans-serif;
+  font-family: var(--pa-han-sans), sans-serif;
 }
 
 .archive-desk a {
@@ -53,7 +53,7 @@
   max-width: 12ch;
   margin: 0.65rem 0 1rem;
   color: var(--archive-ink);
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", "Noto Serif CJK JP", "Yu Mincho", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: clamp(2.15rem, 6cqi, 3.5rem);
   font-weight: 700;
   letter-spacing: -0.045em;
@@ -129,7 +129,7 @@
 
 .archive-desk__stats dt {
   color: var(--archive-ink);
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: 1.4rem;
   font-weight: 700;
   line-height: 1;
@@ -191,7 +191,7 @@
 }
 
 .archive-desk__visual figcaption strong {
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: 1.2rem;
 }
 
@@ -214,7 +214,7 @@
 .archive-search__heading h3 {
   margin: 0.22rem 0 0;
   color: var(--archive-ink);
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: 1rem;
   line-height: 1.45;
 }
@@ -325,7 +325,7 @@
 .archive-shelf__heading h3 {
   margin: 0.25rem 0 0;
   color: var(--archive-ink);
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: clamp(1.45rem, 3vw, 2.1rem);
 }
 
@@ -417,7 +417,7 @@
 .archive-volume h4 {
   margin: 0.55rem 0 0.45rem;
   color: var(--archive-ink);
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", "Noto Serif CJK JP", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: clamp(1.05rem, 2.2vw, 1.45rem);
   line-height: 1.35;
 }
@@ -514,7 +514,7 @@
 .archive-routeboard__focus h3 {
   margin: 0.25rem 0 1.1rem;
   color: #fff;
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: 1.35rem;
 }
 
@@ -526,7 +526,7 @@
 }
 
 .archive-routeboard__focus > a strong {
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: 1.02rem;
   line-height: 1.45;
 }

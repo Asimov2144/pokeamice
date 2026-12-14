@@ -22,8 +22,8 @@ $e99-rule: #9a958a;
 $e99-rule-soft: #d8d3c6;
 $e99-link: #0000cc;
 $e99-visited: #551a8b;
-$e99-serif: Georgia, "Times New Roman", "Songti SC", SimSun, "Noto Serif SC", serif;
-$e99-sans: Verdana, Tahoma, "Hiragino Kaku Gothic ProN", "Microsoft YaHei", sans-serif;
+$e99-serif: Georgia, "Times New Roman", var(--pa-han-serif), serif;
+$e99-sans: Verdana, Tahoma, var(--pa-han-sans), sans-serif;
 $e99-measure: 600px;
 
 .layout--interview-editorial .ed[data-era-skin="1999"] {

@@ -1,0 +1,49 @@
+/* ==========================================================================
+   Han characters by the language of the text, not by the skin
+   ==========================================================================
+
+   Chinese and Japanese share most Han characters but draw many of them
+   differently (骨 直 角 写 ...), and a Japanese font has no simplified forms at
+   all (这 们 说 ...). The era skins named Japanese fonts first - Meiryo in 2007,
+   Yu Gothic in 2019, Hiragino Kaku Gothic in 1999/2003/2011 and the GAME FREAK
+   blogs - to look like the Japanese pages they imitate. On Chinese text that
+   gave Japanese shapes for the shared characters and a Chinese fallback font
+   for the rest: two fonts in one line, 68-72% of the characters in the wrong
+   one on a 2007 or 2019 page under Windows, and every Hiragino-first skin on an
+   iPhone or Mac. The Japanese originals had the opposite problem, drawn in
+   SimSun or YaHei.
+
+   So a skin chooses only its Latin face and puts one of these where the Han
+   fonts went, after its Latin faces:
+
+     font-family: Verdana, Tahoma, var(--pa-han-sans), sans-serif;
+
+   The variable is resolved on the element that declares font-family, from the
+   language around it: Chinese by default, Japanese inside lang="ja" (the
+   original-text cells, the Japanese edition, the blogs' Japanese panels).
+   Text that only inherits a font across a language boundary is caught by the
+   last rule below.
+*/
+
+:root,
+[lang|="zh"] {
+  --pa-han-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC";
+  --pa-han-serif: "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", SimSun;
+}
+
+[lang|="ja"],
+[data-gf-language-panel="ja"],
+[data-gf-language-text="ja"] {
+  --pa-han-sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", YuGothic, Meiryo, "Noto Sans CJK JP", "Noto Sans JP", "Source Han Sans JP";
+  --pa-han-serif: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif CJK JP", "Noto Serif JP", "Source Han Serif JP", "MS PMincho";
+}
+
+/* Where the language changes and nothing declares a font, the text would keep
+   the font resolved for the language outside. Zero specificity: any rule of a
+   skin that names this element wins, and resolves the variable here itself. */
+:where(:not(:lang(ja)) > [lang|="ja"], [data-gf-language-panel="ja"], [data-gf-language-text="ja"]) {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, var(--pa-han-sans), sans-serif;
+}
+:where(:lang(ja) > [lang|="zh"]) {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, var(--pa-han-sans), sans-serif;
+}

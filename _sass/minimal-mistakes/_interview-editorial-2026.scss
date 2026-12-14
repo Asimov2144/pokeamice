@@ -17,7 +17,7 @@ $e26-rule: #e6e6e3;
 $e26-rule-strong: #cfcfca;
 $e26-ground: #fbfbfa;
 $e26-link: #2451b3;
-$e26-sans: "Inter", "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$e26-sans: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
 $e26-measure: 720px;
 
 .layout--interview-editorial .ed[data-era-skin="2026"] {

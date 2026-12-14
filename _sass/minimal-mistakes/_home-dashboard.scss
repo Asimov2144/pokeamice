@@ -2599,8 +2599,8 @@ body.theme-bg-black .gf-home-library__search label {
     /* categorical, validated: CVD ΔE 12.9 protan / 24.0 normal */
     --pa-m-gf:#6b5ce7; --pa-m-scan:#d3308a; --pa-m-art:#e8930c;
 
-    --pa-serif: "Shippori Mincho", "Songti SC", "Yu Mincho", Georgia, serif;
-    --pa-sans: "Zen Kaku Gothic New", "PingFang SC", "Hiragino Sans", system-ui, sans-serif;
+    --pa-serif: Georgia, var(--pa-han-serif), serif;
+    --pa-sans: var(--pa-han-sans), system-ui, sans-serif;
     --pa-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, monospace;
     --pa-plot-h: 9rem;
     --pa-glow: 0;                      /* bloom multiplier; dark mode turns it up */

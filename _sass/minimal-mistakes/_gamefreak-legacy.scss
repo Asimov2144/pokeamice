@@ -3,7 +3,7 @@
   // Noto Sans CJK keeps the Chinese glyphs close to the Japanese original.
   // The following fallbacks cover Windows, macOS and Linux without requiring
   // a large font binary to be committed to the archive repository.
-  --gf-font-zh: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "思源黑体", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --gf-font-zh: var(--pa-han-sans), sans-serif;
   --gf-font-ja: "Noto Sans CJK JP", "Noto Sans JP", "Source Han Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
   width: min(800px, calc(100% - 24px));
   margin: 1.4rem auto 2rem;

@@ -20,7 +20,7 @@ $e03-bar-dark: #245635;
 $e03-portal: #1b4f8f;
 $e03-link: #10457f;
 $e03-panel: #eef3f7;
-$e03-sans: Verdana, Tahoma, "Hiragino Kaku Gothic ProN", "Microsoft YaHei", sans-serif;
+$e03-sans: Verdana, Tahoma, var(--pa-han-sans), sans-serif;
 $e03-measure: 660px;
 
 .layout--interview-editorial .ed[data-era-skin="2003"] {

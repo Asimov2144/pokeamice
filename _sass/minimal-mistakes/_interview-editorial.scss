@@ -25,8 +25,8 @@ $ed-paper: #ffffff;
 $ed-sun: #ff6a1f;          /* Solgaleo's cover orange: bars and rules, and text on the dark ground */
 $ed-sun-text: #c2410c;     /* the same orange where it is read on paper, 5.2:1 */
 $ed-moon: #3b5bdb;         /* Lunala's cover blue */
-$ed-display: "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
-$ed-text: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$ed-display: "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
+$ed-text: "Segoe UI", var(--pa-han-sans), sans-serif;
 $ed-measure: 704px;
 
 .layout--interview-editorial {

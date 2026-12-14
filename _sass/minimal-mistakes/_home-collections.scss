@@ -33,7 +33,7 @@
 .archive-collections__heading h3 {
   margin: 0.25rem 0 0;
   color: var(--archive-ink);
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", serif;
+  font-family: var(--pa-han-serif), serif;
   font-size: clamp(1.45rem, 3vw, 2.1rem);
 }
 
@@ -79,7 +79,7 @@
 }
 
 .archive-eras__era strong {
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", Georgia, serif;
+  font-family: Georgia, var(--pa-han-serif), serif;
   font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -172,7 +172,7 @@
 .archive-collections__tile b {
   grid-area: count;
   align-self: start;
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", Georgia, serif;
+  font-family: Georgia, var(--pa-han-serif), serif;
   font-size: 1.15rem;
   font-weight: 700;
   white-space: nowrap;
@@ -230,7 +230,7 @@
 }
 
 .hii-era__key {
-  font-family: "Noto Serif CJK SC", "Noto Serif SC", Georgia, serif;
+  font-family: Georgia, var(--pa-han-serif), serif;
   font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: -0.02em;

@@ -15,7 +15,7 @@ $tlc-rule: #e3e8ee;
 $tlc-desk: #f4f6f9;
 $tlc-accent: #2b6cb0;
 $tlc-mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-$tlc-font: "Inter", "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$tlc-font: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
 
 body.layout--timeline:has(.tlc) .timeline-shell > .crumbs { margin-bottom: 14px; }
 /* the theme's body { overflow-x: hidden } makes body a scroll container that never scrolls,

@@ -16,7 +16,7 @@ $lib-ink-faint: #8a94a0;
 $lib-rule: #e6ebf0;
 $lib-band: #f5f7fa;
 $lib-accent: #2b6cb0;
-$lib-display: "Inter", "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+$lib-display: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
 
 .library {
   gap: 18px;
