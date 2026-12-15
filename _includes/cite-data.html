@@ -36,6 +36,28 @@
 {% assign c_stem = page.path | split: "/" | last | split: "." | first %}
 {% assign c_approx = false %}
 {% if page.recruit.date_basis or page.date_note contains "不晚于" or page.date_note contains "Wayback" %}{% assign c_approx = true %}{% endif %}
+{%- comment -%}
+  The quote card's pictures. `faces`: each name that speaks on the page -> its portrait, the one nearest
+  the entry's year (person-avatar.html). `roles`: what each was at the time (_plugins/role_then.rb). `cover`: only where the page's own cover picture cannot be drawn
+  or is not in the page - a scan's first plate is on another host, so its same-origin copy
+  (tools/build-cite-covers.py); everything else cite.js takes from the page itself.
+{%- endcomment -%}
+{% assign c_names = "" | split: "" %}
+{% if page.layout == "gamefreak-director" %}{% assign c_names = c_names | push: "增田顺一" %}
+{% elsif page.layout != "gamefreak-legacy-blog" %}
+  {% assign c_seg = page.translation_segments | default: page.parallel_items %}
+  {% if c_seg %}{% assign c_names = c_seg | map: "speaker" | compact | uniq %}{% endif %}
+  {% if page.entities.people %}{% assign c_names = c_names | concat: page.entities.people | uniq %}{% endif %}
+  {% assign c_iv = page.interviewee | default: page.author | default: "" | append: "" | replace: "，", "、" | replace: ", ", "、" | split: "、" %}
+  {% for iv in c_iv %}{% assign iv_name = iv | split: "（" | first | split: "(" | first | strip %}{% unless c_names contains iv_name %}{% assign c_names = c_names | push: iv_name %}{% endunless %}{% endfor %}
+{% endif %}
+{% capture c_faces %}{% for who in c_names %}{% assign c_key = who %}{% if page.speaker_zh %}{% assign c_key = page.speaker_zh[who] | default: who %}{% endif %}{% include person-avatar.html who=c_key post=page %}{% if pa_src != "" %},{{ who | append: "" | jsonify }}: {{ pa_src | relative_url | jsonify }}{% endif %}{% endfor %}{% for w in page.gf_writers %}{% if w.avatar %},{{ w.ja | jsonify }}: {{ w.avatar | relative_url | jsonify }}{% endif %}{% endfor %}{% endcapture %}
+{% capture c_roles %}{% for who in c_names %}{% assign c_key = who %}{% if page.speaker_zh %}{% assign c_key = page.speaker_zh[who] | default: who %}{% endif %}{% assign c_role = c_key | role_then: page, page.lang %}{% if c_role and c_role != "" %},{{ who | append: "" | jsonify }}: {{ c_role | jsonify }}{% endif %}{% endfor %}{% endcapture %}
+{% assign c_cover = "" %}
+{% if page.translation_segments %}
+  {% assign c_plate = page.translation_segments | where: "type", "image" | first %}
+  {% if c_plate.image contains "://" %}{% assign c_cover = site.data.cite_covers[c_plate.image] | default: site.data.timeline_thumbnails[c_plate.image] | default: "" %}{% elsif c_plate.image %}{% assign c_cover = c_plate.image %}{% endif %}
+{% endif %}
 <script type="application/json" id="cite-data">{
   "lang": {% if page.lang == "ja" %}"ja"{% else %}"zh"{% endif %},
   "url": {{ page.url | absolute_url | jsonify }},
@@ -64,6 +86,9 @@
   "slug": {{ page.slug | default: "" | jsonify }},
   "stem": {{ c_stem | jsonify }},
   "proof": {{ c_proof | jsonify }},
+  "cover": {% if c_cover != "" %}{{ c_cover | relative_url | jsonify }}{% else %}""{% endif %},
+  "faces": { {{- c_faces | strip | remove_first: "," -}} },
+  "roles": { {{- c_roles | strip | remove_first: "," -}} },
   "site": {{ site.title | jsonify }},
-  "logo": {{ site.logo | relative_url | jsonify }}
+  "logo": {{ site.logo | replace: "-128.", "-256." | relative_url | jsonify }}
 }</script>
