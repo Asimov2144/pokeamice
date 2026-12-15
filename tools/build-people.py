@@ -144,6 +144,7 @@ def save_registry(entries):
         "# portraits 是不同时期的照片（image / year / source），avatar_source 记主头像出处；aliases 供检索；",
         "# kind=character 是动画角色、kind=figure 是只被引述的人物，都不建人物页。由 tools/build-people.py 维护：registry 只添加不覆盖，",
         "# harvest 按脚本里 PORTRAITS 表（已核对过身份的照片）裁头像；portraits 里的 post 是照片所在的条目，该条目优先显示这张。",
+        "# kind=staff 是只出现在游戏 staff 名单里的人（tools/build-credits-site.py 按门槛追加，credits_key 对 archive/credits/index.yml），建页但不进受访者目录。",
         "",
     ])
     io.open(REGISTRY, "w", encoding="utf-8", newline="\n").write(header + yaml.safe_dump(entries, allow_unicode=True, sort_keys=False, width=1000))
@@ -705,17 +706,114 @@ PORTRAITS = [
     dict(name="相场大佑", year=2021, main=True, src=_IA + "2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology/001.webp", source="宝可梦企业专栏 2021-05-11《宝可梦化石博物馆》相场大佑", post="2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology"),
     dict(name="香川爱生", year=2026, main=True, src=_IA + "2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1/002.webp", source="@DIME 2026-07-17《Pokémon Champions》对谈前篇（香川爱生）", post="2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part1"),
     dict(name="香川爱生", year=2026, src=_IA + "2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2/004.webp", source="@DIME 2026-07-17《Pokémon Champions》对谈后篇（香川爱生）", post="2026-07-17-interview-dime-2026-champions-hoshino-kagawa-part2"),
+    # 2026-12-16: people who had no picture. Identity comes from the caption, the printed name or the
+    # alt text of the page, never from the face. Initials shared by several people carry main=False and
+    # no year, so the picture shows only on the entry it was taken for.
+    dict(name="T.O.", year=2013, main=True, box=(50, 66, 51, 51), src=_IA + "2013-gamefreak-recruit-3d-graphics/profile.webp", source="GAME FREAK 採用 2013「3Dグラフィック」T.O.（照片旁印有缩写）", post="2013-11-01-interview-gamefreak-recruit-3d-graphics-to-fk"),
+    dict(name="F.K.", main=False, box=(405, 65, 50, 50), src=_IA + "2013-gamefreak-recruit-3d-graphics/profile.webp", source="GAME FREAK 採用 2013「3Dグラフィック」F.K.（动作组组长；照片旁印有缩写）", post="2013-11-01-interview-gamefreak-recruit-3d-graphics-to-fk"),
+    dict(name="T.T.", main=False, box=(43, 68, 54, 54), src=_IA + "2013-gamefreak-recruit-programmer/profile.webp", source="GAME FREAK 採用 2013「プログラマ」T.T.（照片旁印有缩写）", post="2013-11-01-interview-gamefreak-recruit-programmer-tt-mi"),
+    dict(name="M.I.", main=False, box=(410, 68, 56, 56), src=_IA + "2013-gamefreak-recruit-programmer/profile.webp", source="GAME FREAK 採用 2013「プログラマ」M.I.（图形渲染程序员；照片旁印有缩写）", post="2013-11-01-interview-gamefreak-recruit-programmer-tt-mi"),
+    dict(name="T.M.", main=False, box=(80, 29, 114, 114), src=_IA + "2015-gamefreak-gear-tembo/photo_03.webp", source="GAME FREAK ギアプロジェクト 2015《TEMBO》T.M.（3D 设计师）", post="2015-08-01-interview-gamefreak-gear-tembo-turner"),
+    dict(name="R.M.", main=False, box=(62, 53, 71, 71), src=_IA + "2015-gamefreak-recruit-planners/photo_03.webp", source="GAME FREAK 採用 2015「プランナー」R.M.", post="2015-10-01-interview-gamefreak-recruit-planners"),
+    dict(name="H.T.（2015策划访谈）", year=2015, main=True, box=(80, 50, 75, 75), src=_IA + "2015-gamefreak-recruit-planners/photo_02.webp", source="GAME FREAK 採用 2015「プランナー」H.T.", post="2015-10-01-interview-gamefreak-recruit-planners"),
+    dict(name="Y.I.", main=False, box=(70, 49, 87, 87), src=_IA + "2015-gamefreak-recruit-programmers/photo_03.webp", source="GAME FREAK 採用 2015「プログラマ」Y.I.（场地内容程序员）", post="2015-10-01-interview-gamefreak-recruit-programmers"),
+    dict(name="M.K.", year=2015, main=True, box=(74, 45, 79, 79), src=_IA + "2015-gamefreak-recruit-programmers/photo_02.webp", source="GAME FREAK 採用 2015「プログラマ」M.K.", post="2015-10-01-interview-gamefreak-recruit-programmers"),
+    dict(name="M.O.", main=False, box=(44, 32, 54, 54), src=_IA + "2017-gamefreak-gear-gigawrecker/profile_01.webp", source="GAME FREAK ギアプロジェクト 2017《GIGA WRECKER》M.O.", post="2017-03-01-interview-gamefreak-gear-gigawrecker"),
+    dict(name="H.I.", main=False, box=(40, 35, 54, 54), src=_IA + "2017-gamefreak-gear-gigawrecker/profile_02.webp", source="GAME FREAK ギアプロジェクト 2017《GIGA WRECKER》H.I.（策划）", post="2017-03-01-interview-gamefreak-gear-gigawrecker"),
+    dict(name="K.K.", main=False, box=(67, 75, 81, 81), src=_IA + "2017-gamefreak-rnd-ta/photo_03.webp", source="GAME FREAK 採用 2017「研究開発部」K.K.（技术美术）", post="2017-06-01-interview-gamefreak-rnd-ta-taya-kk"),
+    dict(name="A.I.", year=2017, main=True, box=(59, 90, 97, 97), src=_IA + "2017-gamefreak-recruit-cross-industry/keyvisual.webp", source="GAME FREAK 採用 2017「異業種からの転職」A.I.（左）", post="2017-09-01-interview-gamefreak-recruit-cross-industry"),
+    dict(name="S.A.", year=2017, main=True, box=(485, 75, 95, 95), src=_IA + "2017-gamefreak-recruit-cross-industry/keyvisual.webp", source="GAME FREAK 採用 2017「異業種からの転職」S.A.（中）", post="2017-09-01-interview-gamefreak-recruit-cross-industry"),
+    dict(name="H.I.", main=False, box=(65, 78, 61, 61), src=_IA + "2017-gamefreak-recruit-cross-industry/photo_01.webp", source="GAME FREAK 採用 2017「異業種からの転職」H.I.（角色建模师）", post="2017-09-01-interview-gamefreak-recruit-cross-industry"),
+    dict(name="Y.I.", main=False, box=(554, 61, 110, 110), src=_IA + "2019-gamefreak-recruit-pg-yi/mv.webp", source="GAME FREAK 採用 2019「プログラマ Y.I.」", post="2019-04-01-interview-gamefreak-recruit-pg-yi"),
+    dict(name="M.Y.", year=2019, main=True, box=(599, 59, 104, 104), src=_IA + "2019-gamefreak-recruit-pl-my/mv.webp", source="GAME FREAK 採用 2019「プランナー M.Y.」", post="2019-04-01-interview-gamefreak-recruit-pl-my"),
+    dict(name="T.T.", main=False, box=(155, 49, 109, 109), src=_IA + "gamefreak-crosstalk-programmer-2019/img-02-01.webp", source="GAME FREAK 採用 Crosstalk「プログラマ対談」2019 T.T.", post="2019-12-11-interview-gamefreak-crosstalk-programmer-2019"),
+    dict(name="K.I.", main=False, box=(294, 47, 116, 116), src=_IA + "gamefreak-crosstalk-programmer-2019/img-02-02.webp", source="GAME FREAK 採用 Crosstalk「プログラマ対談」2019 K.I.（游戏程序员）", post="2019-12-11-interview-gamefreak-crosstalk-programmer-2019"),
+    dict(name="A.T.", year=2024, main=True, box=(182, 133, 158, 158), src=_IA + "2021-gamefreak-crosstalk-new-graduate/member-at.webp", source="GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-at", post="2021-12-27-interview-gamefreak-crosstalk-new-graduate"),
+    dict(name="I.F.", year=2024, main=True, box=(197, 128, 160, 160), src=_IA + "2021-gamefreak-crosstalk-new-graduate/member-if.webp", source="GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-if", post="2021-12-27-interview-gamefreak-crosstalk-new-graduate"),
+    dict(name="K.K.", main=False, box=(196, 137, 161, 161), src=_IA + "2021-gamefreak-crosstalk-new-graduate/member-kk.webp", source="GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-kk", post="2021-12-27-interview-gamefreak-crosstalk-new-graduate"),
+    dict(name="R.N.", year=2024, main=True, box=(176, 124, 192, 192), src=_IA + "2021-gamefreak-crosstalk-new-graduate/member-rn.jpg", source="GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-rn", post="2021-12-27-interview-gamefreak-crosstalk-new-graduate"),
+    dict(name="R.S.", year=2024, main=True, box=(204, 148, 128, 128), src=_IA + "2021-gamefreak-crosstalk-new-graduate/member-rs.webp", source="GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-rs", post="2021-12-27-interview-gamefreak-crosstalk-new-graduate"),
+    dict(name="T.M.", main=False, box=(184, 122, 178, 178), src=_IA + "2021-gamefreak-crosstalk-new-graduate/member-tm.webp", source="GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-tm", post="2021-12-27-interview-gamefreak-crosstalk-new-graduate"),
+    dict(name="H.T.（系统程序员对谈）", year=2024, main=True, box=(230, 79, 151, 151), src=_IA + "2021-gamefreak-crosstalk-system-programmer/member-ht.webp", source="GAME FREAK 採用 Crosstalk「システムプログラマ対談」2024 member-ht", post="2021-12-27-interview-gamefreak-crosstalk-system-programmer"),
+    dict(name="K.M.", main=False, box=(205, 80, 150, 150), src=_IA + "2021-gamefreak-crosstalk-system-programmer/member-km.webp", source="GAME FREAK 採用 Crosstalk「システムプログラマ対談」2024 member-km", post="2021-12-27-interview-gamefreak-crosstalk-system-programmer"),
+    dict(name="K.I.", main=False, box=(201, 96, 171, 171), src=_IA + "2021-gamefreak-crosstalk-game-programmer/member-ki.webp", source="GAME FREAK 採用 Crosstalk「ゲームプログラマ対談」2024 member-ki", post="2021-12-27-interview-gamefreak-crosstalk-game-programmer"),
+    dict(name="M.O.", main=False, box=(199, 86, 159, 159), src=_IA + "2021-gamefreak-crosstalk-game-programmer/member-mo.webp", source="GAME FREAK 採用 Crosstalk「ゲームプログラマ対談」2024 member-mo", post="2021-12-27-interview-gamefreak-crosstalk-game-programmer"),
+    dict(name="M.O.", main=False, box=(218, 79, 160, 160), src=_IA + "2021-gamefreak-crosstalk-programmer/member-mo.webp", source="GAME FREAK 採用 Crosstalk「プログラマ対談」2024 member-mo", post="2021-12-27-interview-gamefreak-crosstalk-programmer"),
+    dict(name="T.T.", main=False, box=(196, 84, 164, 164), src=_IA + "2021-gamefreak-crosstalk-programmer/member-tt.webp", source="GAME FREAK 採用 Crosstalk「プログラマ対談」2024 member-tt", post="2021-12-27-interview-gamefreak-crosstalk-programmer"),
+    dict(name="K.F.", year=2021, main=False, box=(73, 41, 101, 101), src=_IA + "2021-gamefreak-crosstalk-planner/member-kf.jpg", source="GAME FREAK 採用 Crosstalk「プランナー対談」2021 member-kf", post="2021-12-27-interview-gamefreak-crosstalk-planner"),
+    dict(name="谷博行", year=2021, main=True, box=(88, 46, 84, 84), src=_IA + "2021-gamefreak-crosstalk-planner/member-ht.jpg", source="GAME FREAK 採用 Crosstalk「プランナー対談」2021 member-ht", post="2021-12-27-interview-gamefreak-crosstalk-planner"),
+    dict(name="T.K.（新卒程序员对谈）", year=2021, main=True, box=(93, 48, 103, 103), src=_IA + "gamefreak-crosstalk-new-programmer/member-tk.jpg", source="GAME FREAK 採用 Crosstalk「新卒プログラマ対談」2021 member-tk", post="2021-12-27-interview-gamefreak-crosstalk-new-programmer"),
+    dict(name="M.I.", main=False, box=(460, 55, 107, 107), src=_IA + "gamefreak-recruit-mi/mv.webp", source="GAME FREAK 採用 社員インタビュー M.I.", post="2021-12-27-interview-gamefreak-recruit-designer-mi"),
+    dict(name="F.K.", main=False, box=(176, 50, 127, 127), src=_IA + "gamefreak-recruit-fk/img-01.jpg", source="GAME FREAK 採用 社員インタビュー F.K.", post="2021-12-27-interview-gamefreak-recruit-concept-artist-fk"),
+    dict(name="R.M.", main=False, box=(349, 73, 99, 99), src=_IA + "gamefreak-recruit-rm/mv.webp", source="GAME FREAK 採用 社員インタビュー R.M.", post="2021-12-27-interview-gamefreak-recruit-planner-rm"),
+    dict(name="K.F.", year=2019, main=True, box=(282, 104, 92, 92), src=_IA + "gamefreak-recruit-kf/mv.webp", source="GAME FREAK 採用 社員インタビュー K.F.", post="2021-12-27-interview-gamefreak-recruit-planner-kf"),
+    dict(name="E.K.", year=2019, main=True, box=(320, 77, 113, 113), src=_IA + "gamefreak-recruit-ek/mv.webp", source="GAME FREAK 採用 社員インタビュー E.K.", post="2021-12-27-interview-gamefreak-recruit-designer-ek"),
+    dict(name="K.N.", year=2019, main=True, box=(586, 60, 97, 97), src=_IA + "gamefreak-recruit-kn/mv.webp", source="GAME FREAK 採用 社員インタビュー K.N.", post="2021-12-27-interview-gamefreak-recruit-designer-kn"),
+    dict(name="K.O.", year=2019, main=True, box=(283, 79, 85, 85), src=_IA + "gamefreak-recruit-ko/mv.webp", source="GAME FREAK 採用 社員インタビュー K.O.", post="2021-12-27-interview-gamefreak-recruit-programmer-ko"),
+    dict(name="H.T.（2019设计师特写）", year=2019, main=True, box=(577, 58, 93, 93), src=_IA + "gamefreak-recruit-ht/mv.webp", source="GAME FREAK 採用 社員インタビュー H.T.", post="2021-12-27-interview-gamefreak-recruit-designer-ht"),
+    dict(name="H.T.（2020程序员特写）", year=2020, main=True, box=(470, 57, 122, 122), src=_IA + "gamefreak-recruit-ht-pg/mv.webp", source="GAME FREAK 採用 社員インタビュー H.T.", post="2021-12-27-interview-gamefreak-recruit-programmer-ht"),
+    dict(name="T.K.（程序员特写）", year=2025, main=True, box=(418, 82, 105, 105), src=_IA + "gamefreak-recruit-tk/mv.jpg", source="GAME FREAK 採用 社員インタビュー T.K.", post="2021-12-27-interview-gamefreak-recruit-programmer-tk"),
+    dict(name="K.M.", main=False, box=(235, 99, 87, 87), src=_IA + "gamefreak-recruit-km/img-01.webp", source="GAME FREAK 採用 社員インタビュー K.M.", post="2021-12-27-interview-gamefreak-recruit-programmer-km"),
+    dict(name="D.N.", year=2019, main=True, box=(180, 57, 134, 134), src=_IA + "gamefreak-recruit-dn/img-01.webp", source="GAME FREAK 採用 社員インタビュー D.N.", post="2019-12-11-interview-gamefreak-recruit-programmer-dn"),
+    dict(name="诸月纱保子", year=2012, main=True, box=(62, 22, 45, 45), src=_IA + "2012-05-01-tpc-employee-morotsuki/main.jpg", source="株式会社ポケモン 採用サイト 2012 社員紹介（諸月）", post="2012-05-01-interview-tpc-employee-morotsuki"),
+    dict(name="大日向俊", year=2012, main=True, box=(61, 16, 46, 46), src=_IA + "2012-05-01-tpc-employee-oohinata/main.jpg", source="株式会社ポケモン 採用サイト 2012 社員紹介（大日向）", post="2012-05-01-interview-tpc-employee-oohinata"),
+    dict(name="富田裕介", year=2018, main=True, box=(345, 97, 140, 140), src=_IA + "2018-09-12-interview-businesslawyers-pokemon-legal/businesslawyers_legal_02.jpg", source="BUSINESS LAWYERS 2018-09-12 株式会社ポケモン法務 富田裕介", post="2018-09-12-interview-businesslawyers-pokemon-legal"),
+    dict(name="须藤秀希", year=2019, main=True, box=(510, 290, 300, 300), src=_IA + "2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm/002.webp", source="CGWORLD 2019-08-29 OLM Digital 须藤秀希", post="2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm"),
+    dict(name="植松俊介", year=2017, main=True, box=(133, 162, 97, 97), src=_IA + "2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline/cgworld_sm_pipeline_prof.webp", source="CGWORLD 2017-07-10《太阳·月亮》3D 管线 合影（图注自右起，最左：植松俊介）", post="2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline"),
+    dict(name="高桥伸也", year=2018, main=True, box=(454, 120, 177, 177), src=_IA + "2018-05-30-interview-gamer-pokemon-press-conference-2018/10_shinya_takahashi_pokeball_plus.jpg", source="Gamer 2018-05-30 Pokémon 新作发表会 高桥伸也（任天堂）", post="2018-05-30-interview-gamer-pokemon-press-conference-2018"),
+    dict(name="今村啓太", year=2021, main=True, box=(447, 125, 228, 228), src=_IA + "2021-11-29-newspicks/4718021.webp", source="NewsPicks 2021-11-29 今村啓太（株式会社ポケモン）", post="2021-11-29-interview-newspicks-pokemon-job-rotation"),
+    dict(name="伊藤博人", year=2019, main=True, box=(115, 50, 75, 75), src="https://web.archive.org/web/2019im_/https://www.gamefreak.co.jp/assets/recruit/img/projectstory/gw/member-02.jpg", source="GAME FREAK 採用 Project Story《GIGA WRECKER》官方成员照（Wayback Machine）", post="2019-12-11-interview-gamefreak-projectstory-giga-wrecker"),
+    dict(name="小川一美", year=2019, main=True, box=(113, 47, 76, 76), src="https://web.archive.org/web/2019im_/https://www.gamefreak.co.jp/assets/recruit/img/projectstory/gw/member-03.jpg", source="GAME FREAK 採用 Project Story《GIGA WRECKER》官方成员照（Wayback Machine）", post="2019-12-11-interview-gamefreak-projectstory-giga-wrecker"),
+    dict(name="町田", year=2024, main=True, box=(695, 186, 205, 205), src="https://recruit.pokemon.co.jp/saiyo/interview/img/designer/machida-prof.jpg", source="株式会社ポケモン 採用サイト デザイナー座談会 町田", post="2024-02-15-interview-pokemon-recruit-designer"),
+    dict(name="李", year=2024, main=True, box=(651, 120, 243, 243), src="https://recruit.pokemon.co.jp/saiyo/interview/img/designer/ri-prof.jpg", source="株式会社ポケモン 採用サイト デザイナー座談会 李", post="2024-02-15-interview-pokemon-recruit-designer"),
+    dict(name="川島", year=2024, main=True, box=(617, 127, 244, 244), src="https://recruit.pokemon.co.jp/saiyo/interview/img/designer/kawashima-prof.jpg", source="株式会社ポケモン 採用サイト デザイナー座談会 川島", post="2024-02-15-interview-pokemon-recruit-designer"),
+    dict(name="永山", year=2024, main=True, box=(682, 117, 234, 234), src="https://recruit.pokemon.co.jp/saiyo/interview/img/designer/nagayama-prof.jpg", source="株式会社ポケモン 採用サイト デザイナー座談会 永山", post="2024-02-15-interview-pokemon-recruit-designer"),
+    dict(name="為藤", year=2024, main=True, box=(694, 153, 201, 201), src="https://recruit.pokemon.co.jp/saiyo/interview/img/designer/tameto-prof.jpg", source="株式会社ポケモン 採用サイト デザイナー座談会 為藤", post="2024-02-15-interview-pokemon-recruit-designer"),
+    dict(name="长岛敦", year=2021, main=True, box=(1488, 845, 975, 975), src="https://www.pokemon-card.com/ex/25th/assets/images/interview/topic0-img-1.jpg", source="ポケモンカードゲーム 25周年特设站 访谈 长岛敦", post="2021-11-05-interview-pokemon-card-25th-nagashima"),
+    dict(name="齐藤光辉", year=2022, main=True, box=(140, 48, 100, 100), src="https://www.ptcgic-cr.com/2024/wp-content/uploads/2022/04/sixth_01-1.jpg", source="PTCG イラストレーションコンテスト 专栏第 6 回 齐藤光辉", post="2022-04-19-interview-ptcgic-2022-col06-saito-koki-komiya-tomokazu"),
+    dict(name="小宫智和", year=2022, main=True, box=(142, 44, 106, 106), src="https://www.ptcgic-cr.com/2024/wp-content/uploads/2022/04/sixth_02.jpg", source="PTCG イラストレーションコンテスト 专栏第 6 回 小宫智和", post="2022-04-19-interview-ptcgic-2022-col06-saito-koki-komiya-tomokazu"),
+    dict(name="伊泽景胜", year=2016, main=True, box=(143, 48, 126, 126), src="https://web.archive.org/web/20210122101723im_/https://recruit.pokemon.co.jp/saiyo/staff/img/staff1_bg.jpg", source="株式会社ポケモン 採用サイト 2016 社員紹介 伊泽景胜（Wayback Machine）", post="2016-01-10-interview-pokemon-recruit-staff-izawa"),
+    dict(name="吉原有香", year=2016, main=True, box=(101, 35, 146, 146), src="https://web.archive.org/web/20210122101723im_/https://recruit.pokemon.co.jp/saiyo/staff/img/staff2_bg.jpg", source="株式会社ポケモン 採用サイト 2016 社員紹介 吉原有香（Wayback Machine）", post="2016-01-10-interview-pokemon-recruit-staff-yoshihara"),
+    dict(name="早川裕崇", year=2016, main=True, box=(122, 45, 156, 156), src="https://web.archive.org/web/20210122101723im_/https://recruit.pokemon.co.jp/saiyo/staff/img/staff5_bg.jpg", source="株式会社ポケモン 採用サイト 2016 社員紹介 早川裕崇（Wayback Machine）", post="2016-01-10-interview-pokemon-recruit-staff-hayakawa"),
+    dict(name="大山功一", year=2016, main=True, box=(417, 127, 72, 72), src="https://dengekionline.com/elem/000/001/264/1264111/pokemoncomaster_01_cs1w1_720x480.jpg", source="電撃オンライン 2016-04-29《Pokémon Comaster》访谈合影（图注自左起，第三位：大山功一）", post="2016-04-29-source-dengeki-pokemon-comaster-ai"),
+    dict(name="裕木奈江", year=1997, main=True, box=(252, 273, 188, 188), src="https://archive.org/download/famimaga-64-issue-28-january-1998-600dpi-ozidual/page/n69_w1600.jpg", source="ファミマガ64 1998年1月号 田尻智×裕木奈江 对谈（Internet Archive）", post="1997-11-30-scan-famimaga64-1998-01-tajiri-yuuki-interview"),
+    dict(name="齐藤优史", year=2012, main=True, box=(222, 2176, 244, 244), src="https://archive.org/download/weeklyfamitsu1233_2012080209_b2w2interview/page/n1_w1600.jpg", source="週刊ファミ通 1233号（2012-08）《黑2·白2》访谈 齐藤优史（Internet Archive）", post="2012-07-19-scan-famitsu-1233-b2w2-interview"),
+    dict(name="近藤孝直", year=2004, main=True, box=(1916, 1692, 140, 140), src="https://archive.org/download/nindori108_20040321_frlginterview/page/n2_w1600.jpg", source="ニンテンドードリーム 108号（2004-03-21）《火红·叶绿》开发者访谈 近藤孝直（Internet Archive）", post="2004-03-21-scan-ndream-108-frlg-developer-interview"),
+    dict(name="鸟居廉功", year=2010, main=True, box=(603, 137, 156, 156), src="https://gallery.pokeamice.com/scan-archive/ndream-2010-04-creatures-ranger-interview/pages/p070_creatures_interview_p1.jpg", source="ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 鸟居廉功", post="2010-02-20-scan-ndream-2010-04-creatures-ranger-interview"),
+    dict(name="五十岚宽", year=2010, main=True, box=(934, 204, 157, 157), src="https://gallery.pokeamice.com/scan-archive/ndream-2010-04-creatures-ranger-interview/pages/p070_creatures_interview_p1.jpg", source="ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 五十岚宽", post="2010-02-20-scan-ndream-2010-04-creatures-ranger-interview"),
+    dict(name="渔康智", year=2010, main=True, box=(1264, 330, 144, 144), src="https://gallery.pokeamice.com/scan-archive/ndream-2010-04-creatures-ranger-interview/pages/p070_creatures_interview_p1.jpg", source="ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 渔康智", post="2010-02-20-scan-ndream-2010-04-creatures-ranger-interview"),
+    dict(name="饭冢雅弓", year=1998, main=True, box=(1910, 1363, 90, 90), src="https://iiif.archive.org/image/iiif/3/PokemonM01Pamphlet%2fRaw%20images%2fPage%2014.jpg/pct:0,52,100,48/2400,/0/default.jpg", source="剧场版《超梦的逆袭》场刊 1998 声优介绍 饭冢雅弓（Internet Archive）", post="1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back"),
+    dict(name="石冢运升", year=1998, main=True, box=(1791, 1350, 90, 90), src="https://iiif.archive.org/image/iiif/3/PokemonM01Pamphlet%2fRaw%20images%2fPage%2015.jpg/pct:0,52,100,48/2400,/0/default.jpg", source="剧场版《超梦的逆袭》场刊 1998 声优介绍 石冢运升（Internet Archive）", post="1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back"),
+    dict(name="糸井重里", year=2016, main=True, src="commons:File:Shigesato Itoi 2016 (cropped rotated).png"),
+    dict(name="落合阳一", year=2022, main=True, box=(92, 69, 94, 94), src="commons:File:Yoichi Ochiai 20221002 (cropped).jpg"),
+    dict(name="小田部羊一", year=2019, main=True, src="commons:File:Yoichi Kotabe.jpg"),
+    dict(name="中谷芙二子", year=2022, main=True, src="commons:File:Fujiko Nakaya.jpg"),
+    dict(name="佐佐木涉", year=2024, main=True, box=(458, 104, 174, 174), src="https://realsound.jp/wp-content/uploads/2024/12/20241212-sasaki-01.jpg", source="Real Sound 2024-12-23 佐佐木涉 专访"),
+    dict(name="藤原ヒロシ", year=2024, main=True, box=(282, 42, 446, 446), src="https://realsound.jp/wp-content/uploads/2024/03/20240315-fujiwarahiroshi-99.jpg", source="Real Sound 2024-03 藤原ヒロシ 专访"),
+    dict(name="前川贵行", main=True, box=(84, 35, 90, 90), src="https://personal.canon.jp/-/media/Project/Canon/CanonJP/Personal/product/photo-collection/photographers-e-collection/08-the-aura/image/about/who.jpg", source="キヤノン Photo Gallery「The Aura」作者介绍 前川貴行"),
+    dict(name="齋藤精一", year=2022, main=True, box=(380, 180, 177, 177), src="https://media.loom-app.com/bi/dist/images/2022/02/15/ST__4063.JPG?w=1200", source="ライフハッカー・ジャパン 2022-02-28 齋藤精一 专访"),
+    dict(name="乌龟松本", year=2021, main=True, box=(884, 855, 471, 471), src="https://lp.p.pia.jp/shared/materials/d2c1cba6-4a21-4c6e-a502-3fa7d33215bd/origin.jpg", source="ぴあ音楽 2021-08-11 ウルフルズ 专访 トータス松本（Vo/Gt）"),
+    dict(name="铃木庆一", year=2014, main=True, box=(344, 187, 125, 125), src="https://imgcp.aacdn.jp/img-a/800/auto/aa/gm/article/4/4/9/5/6/8/800__cs1.jpg", source="All About 2014-12-02 Controversial Spark 合影（图注自左起，第三位：鈴木慶一）"),
+    dict(name="斋藤直葵", year=2025, main=True, box=(589, 156, 219, 219), src="https://bunshun.ismcdn.jp/mwimgs/0/8/1500wm/img_08570983604c79e1c0b34d5eed02f51c171139.jpg", source="文春オンライン 2025-06-21 フジワラヨシト×さいとうなおき 对谈（摄影：铃木七绘）", referer="https://bunshun.jp/"),
+    dict(name="Chris Brown", year=2026, main=True, box=(598, 479, 146, 146), src="https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/08/30/35276881.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600", source="聯合新聞網 2026-08-30 Pokémon XP 旧金山 Chris Brown（记者黄筱晴摄）"),
+    dict(name="松尾谦二郎", main=True, box=(479, 98, 131, 131), src="https://images.ctfassets.net/3dzkj99ngmi9/6N66w8oFXmRPDVS6mMlNgm/9442b34411cfffe87eeffaaf8e3c6702/20240624-kenjiro-matsuo.jpg?w=1200", source="invisible designs lab. 官网成员页 松尾谦二郎"),
+    dict(name="高木公知", main=True, box=(526, 103, 139, 139), src="https://images.ctfassets.net/3dzkj99ngmi9/5vcE18IIThcffxRNxXvLM8/4239a0677e0d25e4943835dd13e6f413/kiminori_takaki.jpg?w=1200", source="invisible designs lab. 官网成员页 高木公知"),
+    dict(name="米田望", main=True, box=(498, 84, 138, 138), src="https://images.ctfassets.net/3dzkj99ngmi9/2nSOrc3wWS74ZHBeANyj2E/c65b0572c4939a171ce56d29d9e71c50/nozomu_yoneda.jpg?w=1200", source="invisible designs lab. 官网成员页 米田望"),
+    dict(name="畠山洋一郎", main=True, box=(600, 200, 135, 135), src="https://images.ctfassets.net/3dzkj99ngmi9/30aoPvZKrPErqnsXNZn8v0/34c0df95257b0543ea805c31658560d0/20240624-DSC_1487-Edit-2_small.jpg?w=1200", source="invisible designs lab. 官网成员页 畠山洋一郎"),
 ]
 
 
-def _fetch(src):
+def _fetch(src, referer=None):
     """Bytes of a picture: a repo path, a URL, commons:File:… or bulba:File:… - plus a credit
-    string for the Commons ones (author · licence)."""
+    string for the Commons ones (author · licence). referer is the page the picture sits on, for the
+    few hosts that serve it only with one."""
     import json
     import subprocess
     import urllib.parse
     import urllib.request
     hdr = {"User-Agent": "pokeamice-docs/1.0 (docs.pokeamice.com; portrait lookup)"}
+    if referer:
+        hdr["Referer"] = referer
     credit = ""
     if src.startswith("commons:") or src.startswith("bulba:"):
         api = "https://commons.wikimedia.org/w/api.php" if src.startswith("commons:") else "https://archives.bulbagarden.net/w/api.php"
@@ -794,6 +892,13 @@ def square_crop(raw, box=None, region=None):
     return buf.tobytes(), box is not None
 
 
+def _post_year(stem):
+    """The year an entry is dated to: its front matter, not the file name (that can be the day it was filed)."""
+    f = ROOT / "_posts" / f"{stem}.md"
+    m = re.search(r"^date: *['\"]?(\d{4})", f.read_text(encoding="utf-8"), re.M) if stem and f.exists() else None
+    return int(m.group(1)) if m else 9999
+
+
 def cmd_harvest(only=None, force=False):
     entries = load_registry()
     known = {e["name"]: e for e in entries}
@@ -823,7 +928,7 @@ def cmd_harvest(only=None, force=False):
         if have and (AVATARS / fname).exists() and not force:
             continue
         try:
-            raw, credit = _fetch(row["src"])
+            raw, credit = _fetch(row["src"], row.get("referer"))
             jpg, by_face = square_crop(raw, row.get("box"), row.get("region"))
         except Exception as ex:
             print(f"  !! {name}: {ex}"); continue
@@ -842,7 +947,7 @@ def cmd_harvest(only=None, force=False):
             n_new += 1
         else:
             have[0].update(entry)
-        if row.get("main") or not e.get("avatar"):
+        if row.get("main") or (row.get("main") is None and not e.get("avatar")):  # main=False: never the avatar
             (AVATARS / (e["slug"] + ".jpg")).write_bytes(jpg)
             e["avatar"] = f"/assets/img/people/{e['slug']}.jpg"
             e["avatar_source"] = source
@@ -850,7 +955,7 @@ def cmd_harvest(only=None, force=False):
         print(f"  {name:8s} {tag:>6s} {'face' if by_face else 'mid '} <- {row['src'][-60:]}")
     for e in entries:
         if e.get("portraits"):
-            e["portraits"].sort(key=lambda p: (p.get("year") or 9999, p["image"]))
+            e["portraits"].sort(key=lambda p: (p.get("year") or _post_year(p.get("post")), p["image"]))
     save_registry(entries)
     print(f"harvest: {n_new} portraits added, {n_main} main portraits set; {sum(1 for e in entries if e.get('avatar'))} people with a portrait")
 

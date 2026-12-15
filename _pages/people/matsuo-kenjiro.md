@@ -7,8 +7,8 @@ permalink: /people/matsuo-kenjiro/
 aliases:
 - 松尾謙二郎
 - Kenjiro Matsuo
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/matsuo-kenjiro.jpg
+avatar_source: invisible designs lab. 官网成员页 松尾谦二郎
 search: false
 sitemap: true
 ---

@@ -7,8 +7,8 @@ permalink: /people/ji-yuan-you-xiang/
 aliases:
 - 吉原有香
 - Yuka Yoshihara
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/ji-yuan-you-xiang.jpg
+avatar_source: 株式会社ポケモン 採用サイト 2016 社員紹介 吉原有香（Wayback Machine）
 search: false
 sitemap: true
 ---
