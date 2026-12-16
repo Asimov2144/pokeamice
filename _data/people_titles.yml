@@ -1,0 +1,35 @@
+# 公司职务，按年月。引文图（assets/js/cite.js）在名字下面写「当年的职务」时先查这里，
+# 查不到再用当年作品的署名（_plugins/role_then.rb）。
+#
+# 只填库里原文写明的：from / to 是写着这个职务的最早、最晚一篇的年月，posts 是那两篇；
+# 站外来源写在 sources。没有 to 表示最近一篇仍是这个职务。中间有空档就留空，不推测。
+# people.yml 的 org / role 是综合头衔，不分年代，不能拿来放在旧文旁边。
+
+iwata-satoru:
+- {from: 1999-05, to: 1999-12, zh: "HAL 研究所社长", ja: "HAL研究所 代表取締役社長", posts: [1999-05-13-interview-hobonichi-1999-jack-and-beans-snap]}
+- {from: 2004-03, to: 2015-07, zh: "任天堂社长", ja: "任天堂 取締役社長", posts: [2004-03-21-scan-ndream-108-frlg-developer-interview, 2015-09-10-interview-gamewatch-2015-09-10-pokemongo-press-conference]}
+
+ishihara-tsunekazu:
+- {from: 2001-11, zh: "株式会社宝可梦社长", ja: "株式会社ポケモン 代表取締役社長", posts: [2001-11-01-interview-nom-2001-ishihara-tsunekazu-pokemon-world, 2026-03-06-interview-dengeki-30th-ep03-1997-part1]}
+
+tajiri-satoshi:
+- {from: 1996-08, zh: "GAME FREAK 社长", ja: "ゲームフリーク 代表取締役社長", posts: [1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets, 2026-03-06-interview-dengeki-30th-ep03-1997-part1]}
+
+masuda-junichi:
+- {from: 2000-07, to: 2010-12, zh: "GAME FREAK 董事·开发部长", ja: "ゲームフリーク 取締役開発部長", posts: [2000-07-01-interview-nom-genesis-gamefreak, 2010-12-06-scan-davinci-2011-01-masuda-interview]}
+- {from: 2011-04, to: 2017-11, zh: "GAME FREAK 董事·开发本部长", ja: "ゲームフリーク 取締役開発本部長", posts: [2011-04-25-gamefreak-director-191, 2017-11-06-interview-2017-game-freak-dordogne-enquete]}
+- {from: 2018-09, to: 2022-05, zh: "GAME FREAK 常务董事", ja: "ゲームフリーク 常務取締役", posts: [2018-09-03-interview-sankei-2018-tajiri-portrait, 2019-10-25-interview-famitsu-sword-shield-masuda-ohmori], sources: ["https://gamebiz.jp/news/350288"]}
+# フェロー（Fellow）是公司给资深专家的职级，不是院士；没有通行的中文译名，写英文职名
+- {from: 2022-06, zh: "株式会社宝可梦 Chief Creative Fellow", ja: "株式会社ポケモン チーフ・クリエイティブ・フェロー", posts: [2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda, 2026-04-30-interview-dengeki-30th-ep10-2004-frlg-emerald], sources: ["https://gamebiz.jp/news/350288", "https://automaton-media.com/articles/newsjp/20220601-204732/"]}
+
+sugimori-ken:
+- {from: 1997-10, to: 2014-07, zh: "GAME FREAK 董事·艺术总监", ja: "ゲームフリーク 取締役・アートディレクター", posts: [1997-10-16-interview-gamefreak-official-red-green-staff, 2014-07-02-interview-gamewatch-quinty-gamefreak-origins-sugimori-masuda-morimoto]}
+- {from: 2019-12, to: 2019-12, zh: "GAME FREAK 常务董事", ja: "ゲームフリーク 常務取締役", posts: [2019-12-01-scan-overlap-swsh-guidebook-ohmori]}
+
+ohmori-shigeru:
+- {from: 2019-10, to: 2019-12, zh: "GAME FREAK 开发二部长", ja: "ゲームフリーク 開発二部長", posts: [2019-10-25-interview-famitsu-sword-shield-masuda-ohmori]}
+- {from: 2024-02, to: 2024-12, zh: "GAME FREAK 董事·开发本部长", ja: "ゲームフリーク 取締役開発本部長", posts: [2024-02-13-interview-gamefreak-message-ohmori]}
+
+utsunomiya-takato:
+- {from: 2016-08, to: 2016-12, zh: "株式会社宝可梦 专务", ja: "株式会社ポケモン 専務", posts: [2016-08-25-interview-nikkei-utsunomiya-pokemon-go]}
+- {from: 2023-08, to: 2023-11, zh: "株式会社宝可梦 代表董事·COO", ja: "株式会社ポケモン 代表取締役COO", posts: [2023-08-12-interview-famitsu-2023-wcs-utsunomiya-brown, 2023-11-20-interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years]}
