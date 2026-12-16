@@ -5,8 +5,8 @@ person: K.F.
 slug: k-f
 permalink: /people/k-f/
 aliases: []
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/k-f.jpg
+avatar_source: GAME FREAK 採用 社員インタビュー K.F.
 search: false
 sitemap: true
 ---

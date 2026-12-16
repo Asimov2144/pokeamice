@@ -51661,9 +51661,9 @@
 2021-12-27-interview-gamefreak-crosstalk-new-programmer:
   facets:
     people:
-    - name: T.K.（新卒程序员对谈）
+    - name: T.K.（程序员）
       role: speaker
-      slug: gf-tk-new-programmer-crosstalk
+      slug: gf-tk-programmer
     - name: R.H.
       role: speaker
     places: []
@@ -52143,7 +52143,7 @@
 2021-12-27-interview-gamefreak-recruit-programmer-tk:
   facets:
     people:
-    - name: T.K.（程序员特写）
+    - name: T.K.（程序员）
       role: speaker
       slug: gf-tk-programmer
     places: []

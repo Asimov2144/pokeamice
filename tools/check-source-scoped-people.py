@@ -34,11 +34,14 @@ def main():
             scoped = by_slug[slug]
             scope, name = scoped["identity_scope"], scoped["name"]
             assert not scoped.get("aliases"), f"Unscoped alias: {slug}"
-            assert name in (posts[scope].get("entities") or {}).get("people", [])
-            assert any(r.get("speaker") == name for r in posts[scope].get("parallel_items", []))
+            # several entries when they are known to be one person (say, the same photo and words)
+            scopes = scope if isinstance(scope, list) else [scope]
+            for s in scopes:
+                assert name in (posts[s].get("entities") or {}).get("people", [])
+                assert any(r.get("speaker") == name for r in posts[s].get("parallel_items", []))
             assert (ROOT / "_pages/people" / (slug + ".md")).exists()
             for stem, post in posts.items():
-                if stem != scope:
+                if stem not in scopes:
                     assert name not in (post.get("entities") or {}).get("people", []), (slug, stem)
             checked += 1
         for stem, post in posts.items():

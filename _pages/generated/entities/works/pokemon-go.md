@@ -64,7 +64,7 @@ search: false
 <article class="resource-network-card">
   <p>2025 · interview_translation · 「いつでもポケモンに会える」「手をのばせば実際に触れる」場所にこだわり…増田順一・チーフ・クリエイティブ・フェロー</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-yomiuri-2025-pokepark-kanto-masuda/">读卖新闻 2025：增田顺一谈宝可乐园 关东的构想与讲究</a></h3>
-  <span>宝可梦公司首席创意研究员增田顺一谈2026年春季开业的“宝可乐园 关东”的构想与讲究。</span>
+  <span>宝可梦公司 Chief Creative Fellow 增田顺一谈2026年春季开业的“宝可乐园 关东”的构想与讲究。</span>
 </article>
 
 <article class="resource-network-card">

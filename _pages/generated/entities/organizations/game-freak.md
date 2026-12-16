@@ -64,7 +64,7 @@ search: false
 <article class="resource-network-card">
   <p>2025 · interview_translation · プログラマが「無理」と言ったら、どんなアイデアも実現できない。｜プログラマ社員紹介 T.K.</p>
   <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-programmer-tk/">GAME FREAK 官方程序员特写 T.K.：如果程序员轻言“不可能”，那么任何天马行空的创意都将化为泡影</a></h3>
-  <span>GAME FREAK 官方程序员员工介绍：因对小团队如何在 2 至 3 年周期内持续推出全球畅销的《宝可梦》系列充满技术好奇而入职的程序员 T.K.（程序员特写），分享游戏程序员作为“通才”与研发部系统程序员“专才”紧密协作的团队开发模式；重点回顾在《宝可梦传说 阿尔宙斯》中主责玩家行为控制、与研发部携手攻克 Havok 物理引擎并解决角色在斜坡打滑飞出等难</span>
+  <span>GAME FREAK 官方程序员员工介绍：因对小团队如何在 2 至 3 年周期内持续推出全球畅销的《宝可梦》系列充满技术好奇而入职的程序员 T.K.，分享游戏程序员作为“通才”与研发部系统程序员“专才”紧密协作的团队开发模式；重点回顾在《宝可梦传说 阿尔宙斯》中主责玩家行为控制、与研发部携手攻克 Havok 物理引擎并解决角色在斜坡打滑飞出等难</span>
 </article>
 
 <article class="resource-network-card">

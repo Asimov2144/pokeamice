@@ -167,7 +167,7 @@
     post: 2026-02-05-interview-gamer-2026-pokepark-kanto-opening
   credits_key: junichi masuda
   org: 株式会社宝可梦（原 GAME FREAK）
-  role: 首席创意院士（原系列总监·制作人·作曲）
+  role: Chief Creative Fellow（原系列总监·制作人·作曲）
 - name: 杉森建
   slug: sugimori-ken
   aliases:
@@ -1314,6 +1314,13 @@
   slug: f-k
   org: GAME FREAK
   role: 动作组组长／概念原画师（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/f-k-profile.jpg
+    source: GAME FREAK 採用 2013「3Dグラフィック」F.K.（动作组组长；照片旁印有缩写）
+    post: 2013-11-01-interview-gamefreak-recruit-3d-graphics-to-fk
+  - image: /assets/img/people/f-k-img-01.jpg
+    source: GAME FREAK 採用 社員インタビュー F.K.
+    post: 2021-12-27-interview-gamefreak-recruit-concept-artist-fk
 - name: James Turner
   slug: james-turner
   aliases:
@@ -1335,6 +1342,13 @@
   slug: t-m
   org: GAME FREAK
   role: 3D 图形设计师／应届开发者（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/t-m-photo-03.jpg
+    source: GAME FREAK ギアプロジェクト 2015《TEMBO》T.M.（3D 设计师）
+    post: 2015-08-01-interview-gamefreak-gear-tembo-turner
+  - image: /assets/img/people/t-m-member-tm.jpg
+    source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-tm
+    post: 2021-12-27-interview-gamefreak-crosstalk-new-graduate
 - name: 田谷正夫
   slug: taya-masao
   aliases:
@@ -1358,26 +1372,68 @@
   slug: m-i
   org: GAME FREAK
   role: 图形渲染程序员／研究开发部（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/m-i-profile.jpg
+    source: GAME FREAK 採用 2013「プログラマ」M.I.（图形渲染程序员；照片旁印有缩写）
+    post: 2013-11-01-interview-gamefreak-recruit-programmer-tt-mi
+  - image: /assets/img/people/m-i-mv.jpg
+    source: GAME FREAK 採用 社員インタビュー M.I.
+    post: 2021-12-27-interview-gamefreak-recruit-designer-mi
 - name: A.I.
   slug: a-i
   org: GAME FREAK
   role: 动态设计师（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/a-i-2017.jpg
+    year: 2017
+    source: GAME FREAK 採用 2017「異業種からの転職」A.I.（左）
+    post: 2017-09-01-interview-gamefreak-recruit-cross-industry
+  avatar: /assets/img/people/a-i.jpg
+  avatar_source: GAME FREAK 採用 2017「異業種からの転職」A.I.（左）
 - name: R.M.
   slug: r-m
   org: GAME FREAK
   role: 场景与事件策划（《剑·盾 扩充票》组长，官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/r-m-photo-03.jpg
+    source: GAME FREAK 採用 2015「プランナー」R.M.
+    post: 2015-10-01-interview-gamefreak-recruit-planners
+  - image: /assets/img/people/r-m-mv.jpg
+    source: GAME FREAK 採用 社員インタビュー R.M.
+    post: 2021-12-27-interview-gamefreak-recruit-planner-rm
 - name: Y.I.
   slug: y-i
   org: GAME FREAK
   role: 场地内容与研发程序员（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/y-i-photo-03.jpg
+    source: GAME FREAK 採用 2015「プログラマ」Y.I.（场地内容程序员）
+    post: 2015-10-01-interview-gamefreak-recruit-programmers
+  - image: /assets/img/people/y-i-mv.jpg
+    source: GAME FREAK 採用 2019「プログラマ Y.I.」
+    post: 2019-04-01-interview-gamefreak-recruit-pg-yi
 - name: H.I.
   slug: h-i
   org: GAME FREAK
   role: 角色建模师／《GIGA WRECKER》策划（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/h-i-photo-01.jpg
+    source: GAME FREAK 採用 2017「異業種からの転職」H.I.（角色建模师）
+    post: 2017-09-01-interview-gamefreak-recruit-cross-industry
+  - image: /assets/img/people/h-i-profile-02.jpg
+    source: GAME FREAK ギアプロジェクト 2017《GIGA WRECKER》H.I.（策划）
+    post: 2017-03-01-interview-gamefreak-gear-gigawrecker
 - name: K.K.
   slug: k-k
   org: GAME FREAK
   role: 动作与技术美术（研究开发部，官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/k-k-photo-03.jpg
+    source: GAME FREAK 採用 2017「研究開発部」K.K.（技术美术）
+    post: 2017-06-01-interview-gamefreak-rnd-ta-taya-kk
+  - image: /assets/img/people/k-k-member-kk.jpg
+    source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-kk
+    post: 2021-12-27-interview-gamefreak-crosstalk-new-graduate
 - name: 凯尔·希利亚德
   slug: kai-er-xi-li-ya-de
   aliases:
@@ -1434,6 +1490,13 @@
   slug: k-m
   org: GAME FREAK
   role: 研究开发部副部长／CG 技术实验室统管（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/k-m-img-01.jpg
+    source: GAME FREAK 採用 社員インタビュー K.M.
+    post: 2021-12-27-interview-gamefreak-recruit-programmer-km
+  - image: /assets/img/people/k-m-member-km.jpg
+    source: GAME FREAK 採用 Crosstalk「システムプログラマ対談」2024 member-km
+    post: 2021-12-27-interview-gamefreak-crosstalk-system-programmer
 - name: T.K.
   slug: t-k
   kind: disambiguation
@@ -1441,7 +1504,6 @@
   disambiguation:
   - gf-tk-technical-artist
   - gf-tk-programmer
-  - gf-tk-new-programmer-crosstalk
 - name: 北村一树
   slug: kitamura-kazuki
   aliases:
@@ -1486,7 +1548,7 @@
   avatar_source: Wikimedia Commons File:Shigeru Miyamoto 20150610 (cropped).jpg · Minister's Secretariat Personnel Division · CC BY 4.0
   credits_key: miyamoto shigeru
   org: 任天堂
-  role: 代表取缔役院士／初代《宝可梦》制作人
+  role: 代表董事 Fellow／初代《宝可梦》制作人
 - name: 蒂姆·拉里默
   slug: di-mu-la-li-mo
   aliases:
@@ -1880,6 +1942,13 @@
   slug: t-o
   org: GAME FREAK
   role: 《X·Y》角色 3D 模型团队组长（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/t-o-2013.jpg
+    year: 2013
+    source: GAME FREAK 採用 2013「3Dグラフィック」T.O.（照片旁印有缩写）
+    post: 2013-11-01-interview-gamefreak-recruit-3d-graphics-to-fk
+  avatar: /assets/img/people/t-o.jpg
+  avatar_source: GAME FREAK 採用 2013「3Dグラフィック」T.O.（照片旁印有缩写）
 - name: 足立美奈子
   slug: adachi-minako
   aliases:
@@ -1937,6 +2006,13 @@
   slug: m-k
   org: GAME FREAK
   role: 场地环境与管线程序员（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/m-k-2015.jpg
+    year: 2015
+    source: GAME FREAK 採用 2015「プログラマ」M.K.
+    post: 2015-10-01-interview-gamefreak-recruit-programmers
+  avatar: /assets/img/people/m-k.jpg
+  avatar_source: GAME FREAK 採用 2015「プログラマ」M.K.
 - name: 远藤雅伸
   slug: endo-masanobu
   aliases:
@@ -1965,6 +2041,16 @@
   slug: m-o
   org: GAME FREAK
   role: 开发一部程序部门总监／《GIGA WRECKER》主创（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/m-o-profile-01.jpg
+    source: GAME FREAK ギアプロジェクト 2017《GIGA WRECKER》M.O.
+    post: 2017-03-01-interview-gamefreak-gear-gigawrecker
+  - image: /assets/img/people/m-o-member-mo-b893.jpg
+    source: GAME FREAK 採用 Crosstalk「プログラマ対談」2024 member-mo
+    post: 2021-12-27-interview-gamefreak-crosstalk-programmer
+  - image: /assets/img/people/m-o-member-mo.jpg
+    source: GAME FREAK 採用 Crosstalk「ゲームプログラマ対談」2024 member-mo
+    post: 2021-12-27-interview-gamefreak-crosstalk-game-programmer
 - name: 尾上将之
   slug: wei-shang-jiang-zhi
   credits_key: masayuki onoe
@@ -2046,6 +2132,13 @@
   slug: s-a
   org: GAME FREAK
   role: 研究开发部程序员（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/s-a-2017.jpg
+    year: 2017
+    source: GAME FREAK 採用 2017「異業種からの転職」S.A.（中）
+    post: 2017-09-01-interview-gamefreak-recruit-cross-industry
+  avatar: /assets/img/people/s-a.jpg
+  avatar_source: GAME FREAK 採用 2017「異業種からの転職」S.A.（中）
 - name: 坂木
   slug: ban-mu
   kind: character
@@ -2104,6 +2197,13 @@
   credits_key: shinya takahashi
   org: 任天堂
   role: 取缔役专务执行役员／企划制作本部长
+  portraits:
+  - image: /assets/img/people/takahashi-shinya-2018.jpg
+    year: 2018
+    source: Gamer 2018-05-30 Pokémon 新作发表会 高桥伸也（任天堂）
+    post: 2018-05-30-interview-gamer-pokemon-press-conference-2018
+  avatar: /assets/img/people/takahashi-shinya.jpg
+  avatar_source: Gamer 2018-05-30 Pokémon 新作发表会 高桥伸也（任天堂）
 - name: 松崎翼
   slug: song-qi-yi
   credits_key: matsuzaki tsubasa
@@ -2153,6 +2253,13 @@
   slug: m-y
   org: GAME FREAK
   role: 游戏策划（《Let's Go》团队，官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/m-y-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 2019「プランナー M.Y.」
+    post: 2019-04-01-interview-gamefreak-recruit-pl-my
+  avatar: /assets/img/people/m-y.jpg
+  avatar_source: GAME FREAK 採用 2019「プランナー M.Y.」
 - name: 冈崎体育
   slug: okazaki-taiiku
   aliases:
@@ -2172,6 +2279,12 @@
   aliases:
   - トータス松本
   - Tortoise Matsumoto
+  portraits:
+  - image: /assets/img/people/wu-gui-song-ben-2021.jpg
+    year: 2021
+    source: ぴあ音楽 2021-08-11 ウルフルズ 专访 トータス松本（Vo/Gt）
+  avatar: /assets/img/people/wu-gui-song-ben.jpg
+  avatar_source: ぴあ音楽 2021-08-11 ウルフルズ 专访 トータス松本（Vo/Gt）
 - name: 木村KAELA
   slug: kimura-kaela
   aliases:
@@ -2234,6 +2347,13 @@
   aliases:
   - 今村啓太
   - Keita Imamura
+  portraits:
+  - image: /assets/img/people/jin-cun-qi-tai-2021.jpg
+    year: 2021
+    source: NewsPicks 2021-11-29 今村啓太（株式会社ポケモン）
+    post: 2021-11-29-interview-newspicks-pokemon-job-rotation
+  avatar: /assets/img/people/jin-cun-qi-tai.jpg
+  avatar_source: NewsPicks 2021-11-29 今村啓太（株式会社ポケモン）
 - name: 川村元気
   slug: chuan-cun-yuan-qi
   kind: figure
@@ -2248,54 +2368,149 @@
   slug: r-s
   org: GAME FREAK
   role: 应届新人开发者（2024 官方招聘对谈受访者）
+  portraits:
+  - image: /assets/img/people/r-s-2024.jpg
+    year: 2024
+    source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-rs
+    post: 2021-12-27-interview-gamefreak-crosstalk-new-graduate
+  avatar: /assets/img/people/r-s.jpg
+  avatar_source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-rs
 - name: A.T.
   slug: a-t
   org: GAME FREAK
   role: 应届新人开发者（2024 官方招聘对谈受访者）
+  portraits:
+  - image: /assets/img/people/a-t-2024.jpg
+    year: 2024
+    source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-at
+    post: 2021-12-27-interview-gamefreak-crosstalk-new-graduate
+  avatar: /assets/img/people/a-t.jpg
+  avatar_source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-at
 - name: I.F.
   slug: i-f
   org: GAME FREAK
   role: 应届新人开发者（2024 官方招聘对谈受访者）
+  portraits:
+  - image: /assets/img/people/i-f-2024.jpg
+    year: 2024
+    source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-if
+    post: 2021-12-27-interview-gamefreak-crosstalk-new-graduate
+  avatar: /assets/img/people/i-f.jpg
+  avatar_source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-if
 - name: R.N.
   slug: r-n
   org: GAME FREAK
   role: 应届新人开发者（2024 官方招聘对谈受访者）
+  portraits:
+  - image: /assets/img/people/r-n-2024.jpg
+    year: 2024
+    source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-rn
+    post: 2021-12-27-interview-gamefreak-crosstalk-new-graduate
+  avatar: /assets/img/people/r-n.jpg
+  avatar_source: GAME FREAK 採用 Crosstalk「新卒入社 座談会」2024 member-rn
 - name: E.K.
   slug: e-k
   org: GAME FREAK
   role: UI 设计组长（《太阳·月亮》UI，官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/e-k-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 社員インタビュー E.K.
+    post: 2021-12-27-interview-gamefreak-recruit-designer-ek
+  avatar: /assets/img/people/e-k.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー E.K.
 - name: K.N.
   slug: k-n
   org: GAME FREAK
   role: 3D 场景设计师（《Let's Go》场景组长，官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/k-n-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 社員インタビュー K.N.
+    post: 2021-12-27-interview-gamefreak-recruit-designer-kn
+  avatar: /assets/img/people/k-n.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー K.N.
 - name: K.F.
   slug: k-f
   org: GAME FREAK
   role: 游戏策划／《Pokémon HOME》总监（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/k-f-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 社員インタビュー K.F.
+    post: 2021-12-27-interview-gamefreak-recruit-planner-kf
+  - image: /assets/img/people/k-f-2021.jpg
+    year: 2021
+    source: GAME FREAK 採用 Crosstalk「プランナー対談」2021 member-kf
+    post: 2021-12-27-interview-gamefreak-crosstalk-planner
+  avatar: /assets/img/people/k-f.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー K.F.
 - name: K.O.
   slug: k-o
   org: GAME FREAK
   role: 开发二部系统程序员（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/k-o-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 社員インタビュー K.O.
+    post: 2021-12-27-interview-gamefreak-recruit-programmer-ko
+  avatar: /assets/img/people/k-o.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー K.O.
 - name: 町田
   slug: ting-tian
   org: 株式会社宝可梦
   role: 开发制作部经理／艺术设计指导（2024 设计师对谈）
+  portraits:
+  - image: /assets/img/people/ting-tian-2024.jpg
+    year: 2024
+    source: 株式会社ポケモン 採用サイト デザイナー座談会 町田
+    post: 2024-02-15-interview-pokemon-recruit-designer
+  avatar: /assets/img/people/ting-tian.jpg
+  avatar_source: 株式会社ポケモン 採用サイト デザイナー座談会 町田
 - name: 李
   slug: li
   org: 株式会社宝可梦
   role: 品牌管理部经理／原创美术与卡牌艺术指导（2024 设计师对谈）
+  portraits:
+  - image: /assets/img/people/li-2024.jpg
+    year: 2024
+    source: 株式会社ポケモン 採用サイト デザイナー座談会 李
+    post: 2024-02-15-interview-pokemon-recruit-designer
+  avatar: /assets/img/people/li.jpg
+  avatar_source: 株式会社ポケモン 採用サイト デザイナー座談会 李
 - name: 川島
   slug: chuan-dao
   org: 株式会社宝可梦
   role: 卡牌事业统括部 赛事主视觉与空间设计师（2024 设计师对谈）
+  portraits:
+  - image: /assets/img/people/chuan-dao-2024.jpg
+    year: 2024
+    source: 株式会社ポケモン 採用サイト デザイナー座談会 川島
+    post: 2024-02-15-interview-pokemon-recruit-designer
+  avatar: /assets/img/people/chuan-dao.jpg
+  avatar_source: 株式会社ポケモン 採用サイト デザイナー座談会 川島
 - name: 永山
   slug: yong-shan
   org: 株式会社宝可梦
   role: 开发制作部 地图美术与 Local Acts 设计师（2024 设计师对谈）
+  portraits:
+  - image: /assets/img/people/yong-shan-2024.jpg
+    year: 2024
+    source: 株式会社ポケモン 採用サイト デザイナー座談会 永山
+    post: 2024-02-15-interview-pokemon-recruit-designer
+  avatar: /assets/img/people/yong-shan.jpg
+  avatar_source: 株式会社ポケモン 採用サイト デザイナー座談会 永山
 - name: 為藤
   slug: wei-teng
   org: 株式会社宝可梦
   role: 商品部 宝可梦中心原创商品设计师（2024 设计师对谈）
+  portraits:
+  - image: /assets/img/people/wei-teng-2024.jpg
+    year: 2024
+    source: 株式会社ポケモン 採用サイト デザイナー座談会 為藤
+    post: 2024-02-15-interview-pokemon-recruit-designer
+  avatar: /assets/img/people/wei-teng.jpg
+  avatar_source: 株式会社ポケモン 採用サイト デザイナー座談会 為藤
 - name: 村田佳奈子
   slug: murata-kanako
   aliases:
@@ -2418,6 +2633,16 @@
   slug: t-t
   org: GAME FREAK
   role: 原野系统与底层技术程序员（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/t-t-profile.jpg
+    source: GAME FREAK 採用 2013「プログラマ」T.T.（照片旁印有缩写）
+    post: 2013-11-01-interview-gamefreak-recruit-programmer-tt-mi
+  - image: /assets/img/people/t-t-img-02-01.jpg
+    source: GAME FREAK 採用 Crosstalk「プログラマ対談」2019 T.T.
+    post: 2019-12-11-interview-gamefreak-crosstalk-programmer-2019
+  - image: /assets/img/people/t-t-member-tt.jpg
+    source: GAME FREAK 採用 Crosstalk「プログラマ対談」2024 member-tt
+    post: 2021-12-27-interview-gamefreak-crosstalk-programmer
 - name: 古谷翔
   slug: gu-gu-xiang
   credits_key: furutani sho
@@ -2535,6 +2760,13 @@
   aliases:
   - 諸月紗保子
   - Sahoko Morozuki
+  portraits:
+  - image: /assets/img/people/zhu-yue-sha-bao-zi-2012.jpg
+    year: 2012
+    source: 株式会社ポケモン 採用サイト 2012 社員紹介（諸月）
+    post: 2012-05-01-interview-tpc-employee-morotsuki
+  avatar: /assets/img/people/zhu-yue-sha-bao-zi.jpg
+  avatar_source: 株式会社ポケモン 採用サイト 2012 社員紹介（諸月）
 - name: 大日向俊
   slug: da-ri-xiang-jun
   credits_key: ohinata shun
@@ -2543,6 +2775,13 @@
   aliases:
   - 大日向俊
   - Shun Ohinata
+  portraits:
+  - image: /assets/img/people/da-ri-xiang-jun-2012.jpg
+    year: 2012
+    source: 株式会社ポケモン 採用サイト 2012 社員紹介（大日向）
+    post: 2012-05-01-interview-tpc-employee-oohinata
+  avatar: /assets/img/people/da-ri-xiang-jun.jpg
+  avatar_source: 株式会社ポケモン 採用サイト 2012 社員紹介（大日向）
 - name: 鹿瀬島英介
   slug: lu-lai-dao-ying-jie
   org: 株式会社宝可梦 执行役员
@@ -2617,6 +2856,13 @@
   aliases:
   - 早川裕崇
   - Hirotaka Hayakawa
+  portraits:
+  - image: /assets/img/people/zao-chuan-yu-chong-2016.jpg
+    year: 2016
+    source: 株式会社ポケモン 採用サイト 2016 社員紹介 早川裕崇（Wayback Machine）
+    post: 2016-01-10-interview-pokemon-recruit-staff-hayakawa
+  avatar: /assets/img/people/zao-chuan-yu-chong.jpg
+  avatar_source: 株式会社ポケモン 採用サイト 2016 社員紹介 早川裕崇（Wayback Machine）
 - name: 伊泽景胜
   slug: yi-ze-jing-sheng
   credits_key: izawa kagekatsu
@@ -2625,6 +2871,13 @@
   aliases:
   - 伊澤景勝
   - Kagekatsu Izawa
+  portraits:
+  - image: /assets/img/people/yi-ze-jing-sheng-2016.jpg
+    year: 2016
+    source: 株式会社ポケモン 採用サイト 2016 社員紹介 伊泽景胜（Wayback Machine）
+    post: 2016-01-10-interview-pokemon-recruit-staff-izawa
+  avatar: /assets/img/people/yi-ze-jing-sheng.jpg
+  avatar_source: 株式会社ポケモン 採用サイト 2016 社員紹介 伊泽景胜（Wayback Machine）
 - name: 小杉要
   slug: xiao-shan-yao
   portraits:
@@ -2648,6 +2901,13 @@
   aliases:
   - 吉原有香
   - Yuka Yoshihara
+  portraits:
+  - image: /assets/img/people/ji-yuan-you-xiang-2016.jpg
+    year: 2016
+    source: 株式会社ポケモン 採用サイト 2016 社員紹介 吉原有香（Wayback Machine）
+    post: 2016-01-10-interview-pokemon-recruit-staff-yoshihara
+  avatar: /assets/img/people/ji-yuan-you-xiang.jpg
+  avatar_source: 株式会社ポケモン 採用サイト 2016 社員紹介 吉原有香（Wayback Machine）
 - name: 须贺健人
   slug: xu-he-jian-ren
   portraits:
@@ -2735,6 +2995,13 @@
   slug: k-i
   org: GAME FREAK
   role: 游戏程序员／总监（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/k-i-img-02-02.jpg
+    source: GAME FREAK 採用 Crosstalk「プログラマ対談」2019 K.I.（游戏程序员）
+    post: 2019-12-11-interview-gamefreak-crosstalk-programmer-2019
+  - image: /assets/img/people/k-i-member-ki.jpg
+    source: GAME FREAK 採用 Crosstalk「ゲームプログラマ対談」2024 member-ki
+    post: 2021-12-27-interview-gamefreak-crosstalk-game-programmer
 - name: 谷博行
   slug: gu-bo-xing
   credits_key: hiroyuki tani
@@ -2743,6 +3010,13 @@
   aliases:
   - 谷博行
   - Hiroyuki Tani
+  portraits:
+  - image: /assets/img/people/gu-bo-xing-2021.jpg
+    year: 2021
+    source: GAME FREAK 採用 Crosstalk「プランナー対談」2021 member-ht
+    post: 2021-12-27-interview-gamefreak-crosstalk-planner
+  avatar: /assets/img/people/gu-bo-xing.jpg
+  avatar_source: GAME FREAK 採用 Crosstalk「プランナー対談」2021 member-ht
 - name: 玉田荘介
   slug: tamada-sosuke
   kind: staff
@@ -3987,6 +4261,13 @@
   - さいとう まさふみ
   org: GAME FREAK
   role: 《宝可梦 黑2·白2》企划总监
+  portraits:
+  - image: /assets/img/people/saito-masafumi-2012.jpg
+    year: 2012
+    source: 週刊ファミ通 1233号（2012-08）《黑2·白2》访谈 齐藤优史（Internet Archive）
+    post: 2012-07-19-scan-famitsu-1233-b2w2-interview
+  avatar: /assets/img/people/saito-masafumi.jpg
+  avatar_source: 週刊ファミ通 1233号（2012-08）《黑2·白2》访谈 齐藤优史（Internet Archive）
 - name: Koji Kawada
   slug: kawada-koji
   kind: staff
@@ -4367,6 +4648,13 @@
   - いとう ひろと
   org: GAME FREAK
   role: 企划／《Let's Go》捕获与对战设计组长·《GIGA WRECKER》主创
+  portraits:
+  - image: /assets/img/people/ito-hiroto-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 Project Story《GIGA WRECKER》官方成员照（Wayback Machine）
+    post: 2019-12-11-interview-gamefreak-projectstory-giga-wrecker
+  avatar: /assets/img/people/ito-hiroto.jpg
+  avatar_source: GAME FREAK 採用 Project Story《GIGA WRECKER》官方成员照（Wayback Machine）
 - name: Siyoung An
   slug: an-siyoung
   kind: staff
@@ -5599,6 +5887,13 @@
   - うえまつ しゅんすけ
   org: Creatures
   role: 宝可梦 3D 美术主管／技术美术管线负责人
+  portraits:
+  - image: /assets/img/people/uematsu-shunsuke-2017.jpg
+    year: 2017
+    source: CGWORLD 2017-07-10《太阳·月亮》3D 管线 合影（图注自右起，最左：植松俊介）
+    post: 2017-07-10-interview-cgworld-pokemon-sun-moon-3d-pipeline
+  avatar: /assets/img/people/uematsu-shunsuke.jpg
+  avatar_source: CGWORLD 2017-07-10《太阳·月亮》3D 管线 合影（图注自右起，最左：植松俊介）
 - name: Tetsuya Nakajima
   slug: nakajima-tetsuya
   kind: staff
@@ -6248,6 +6543,13 @@
   role: 《宝可梦巡护员》系列核心开发
   aliases:
   - 鳥居廉功
+  portraits:
+  - image: /assets/img/people/niao-ju-lian-gong-2010.jpg
+    year: 2010
+    source: ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 鸟居廉功
+    post: 2010-02-20-scan-ndream-2010-04-creatures-ranger-interview
+  avatar: /assets/img/people/niao-ju-lian-gong.jpg
+  avatar_source: ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 鸟居廉功
 - name: 五十岚宽
   slug: wu-shi-lan-kuan
   credits_key: hiroshi igarashi
@@ -6256,12 +6558,26 @@
   aliases:
   - 五十嵐寛
   - Hiroshi Igarashi
+  portraits:
+  - image: /assets/img/people/wu-shi-lan-kuan-2010.jpg
+    year: 2010
+    source: ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 五十岚宽
+    post: 2010-02-20-scan-ndream-2010-04-creatures-ranger-interview
+  avatar: /assets/img/people/wu-shi-lan-kuan.jpg
+  avatar_source: ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 五十岚宽
 - name: 渔康智
   slug: yu-kang-zhi
   org: Creatures
   role: 《宝可梦巡护员 光之轨迹》系统与通信设计
   aliases:
   - 漁康智
+  portraits:
+  - image: /assets/img/people/yu-kang-zhi-2010.jpg
+    year: 2010
+    source: ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 渔康智
+    post: 2010-02-20-scan-ndream-2010-04-creatures-ranger-interview
+  avatar: /assets/img/people/yu-kang-zhi.jpg
+  avatar_source: ニンテンドードリーム 2010年4月号 Creatures《宝可梦巡护员 光之轨迹》访谈 渔康智
 - name: 上乡赖臣
   slug: shang-xiang-lai-chen
   portraits:
@@ -6322,6 +6638,13 @@
   slug: d-n
   org: GAME FREAK
   role: 场景程序员（官方招聘受访者）
+  portraits:
+  - image: /assets/img/people/d-n-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 社員インタビュー D.N.
+    post: 2019-12-11-interview-gamefreak-recruit-programmer-dn
+  avatar: /assets/img/people/d-n.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー D.N.
 - name: 小川一美
   slug: ogawa-kazumi
   org: GAME FREAK
@@ -6329,6 +6652,13 @@
   aliases:
   - 小川一美
   - Kazumi Ogawa
+  portraits:
+  - image: /assets/img/people/ogawa-kazumi-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 Project Story《GIGA WRECKER》官方成员照（Wayback Machine）
+    post: 2019-12-11-interview-gamefreak-projectstory-giga-wrecker
+  avatar: /assets/img/people/ogawa-kazumi.jpg
+  avatar_source: GAME FREAK 採用 Project Story《GIGA WRECKER》官方成员照（Wayback Machine）
 - name: 吉田直树
   slug: ji-tian-zhi-shu
   aliases:
@@ -6393,6 +6723,13 @@
   - Hideki Sudo
   org: OLM Digital
   role: 《超梦的逆袭 EVOLUTION》构图监修
+  portraits:
+  - image: /assets/img/people/xu-teng-xiu-xi-2019.jpg
+    year: 2019
+    source: CGWORLD 2019-08-29 OLM Digital 须藤秀希
+    post: 2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm
+  avatar: /assets/img/people/xu-teng-xiu-xi.jpg
+  avatar_source: CGWORLD 2019-08-29 OLM Digital 须藤秀希
 - name: 渡边敦
   slug: du-bian-dun
   aliases:
@@ -6475,6 +6812,12 @@
   - 藤原浩
   - 藤原 ヒロシ
   - Hiroshi Fujiwara
+  portraits:
+  - image: /assets/img/people/fujiwara-hiroshi-2024.jpg
+    year: 2024
+    source: Real Sound 2024-03 藤原ヒロシ 专访
+  avatar: /assets/img/people/fujiwara-hiroshi.jpg
+  avatar_source: Real Sound 2024-03 藤原ヒロシ 专访
 - name: 皆川壮一郎
   slug: minagawa-soichiro
   org: 株式会社みんな
@@ -6545,6 +6888,12 @@
   aliases:
   - 斋藤精一
   - 齋藤 精一
+  portraits:
+  - image: /assets/img/people/saito-seiichi-2022.jpg
+    year: 2022
+    source: ライフハッカー・ジャパン 2022-02-28 齋藤精一 专访
+  avatar: /assets/img/people/saito-seiichi.jpg
+  avatar_source: ライフハッカー・ジャパン 2022-02-28 齋藤精一 专访
 - name: 佐々木悠
   slug: zuo-mu-you
   org: DeNA
@@ -6647,6 +6996,12 @@
   slug: chris-brown
   org: The Pokémon Company International
   role: 全球电竞与活动总监（WCS 2023 统筹）
+  portraits:
+  - image: /assets/img/people/chris-brown-2026.jpg
+    year: 2026
+    source: 聯合新聞網 2026-08-30 Pokémon XP 旧金山 Chris Brown（记者黄筱晴摄）
+  avatar: /assets/img/people/chris-brown.jpg
+  avatar_source: 聯合新聞網 2026-08-30 Pokémon XP 旧金山 Chris Brown（记者黄筱晴摄）
 - name: Ayase
   slug: ayase
   portraits:
@@ -6729,30 +7084,67 @@
   slug: gf-ht-planners-2015
   role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
   identity_scope: 2015-10-01-interview-gamefreak-recruit-planners
+  portraits:
+  - image: /assets/img/people/gf-ht-planners-2015-2015.jpg
+    year: 2015
+    source: GAME FREAK 採用 2015「プランナー」H.T.
+    post: 2015-10-01-interview-gamefreak-recruit-planners
+  avatar: /assets/img/people/gf-ht-planners-2015.jpg
+  avatar_source: GAME FREAK 採用 2015「プランナー」H.T.
 - name: H.T.（2019设计师特写）
   slug: gf-ht-designer-2019
   role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
   identity_scope: 2021-12-27-interview-gamefreak-recruit-designer-ht
+  portraits:
+  - image: /assets/img/people/gf-ht-designer-2019-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 社員インタビュー H.T.
+    post: 2021-12-27-interview-gamefreak-recruit-designer-ht
+  avatar: /assets/img/people/gf-ht-designer-2019.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー H.T.
 - name: H.T.（2020程序员特写）
   slug: gf-ht-programmer-2020
   role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
   identity_scope: 2021-12-27-interview-gamefreak-recruit-programmer-ht
+  portraits:
+  - image: /assets/img/people/gf-ht-programmer-2020-2020.jpg
+    year: 2020
+    source: GAME FREAK 採用 社員インタビュー H.T.
+    post: 2021-12-27-interview-gamefreak-recruit-programmer-ht
+  avatar: /assets/img/people/gf-ht-programmer-2020.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー H.T.
 - name: H.T.（系统程序员对谈）
   slug: gf-ht-system-crosstalk
   role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
   identity_scope: 2021-12-27-interview-gamefreak-crosstalk-system-programmer
+  portraits:
+  - image: /assets/img/people/gf-ht-system-crosstalk-2024.jpg
+    year: 2024
+    source: GAME FREAK 採用 Crosstalk「システムプログラマ対談」2024 member-ht
+    post: 2021-12-27-interview-gamefreak-crosstalk-system-programmer
+  avatar: /assets/img/people/gf-ht-system-crosstalk.jpg
+  avatar_source: GAME FREAK 採用 Crosstalk「システムプログラマ対談」2024 member-ht
 - name: T.K.（技术美术特写）
   slug: gf-tk-technical-artist
   role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
   identity_scope: 2021-12-27-interview-gamefreak-recruit-ta-tk
-- name: T.K.（程序员特写）
+- name: T.K.（程序员）
   slug: gf-tk-programmer
   role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
-  identity_scope: 2021-12-27-interview-gamefreak-recruit-programmer-tk
-- name: T.K.（新卒程序员对谈）
-  slug: gf-tk-new-programmer-crosstalk
-  role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
-  identity_scope: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
+  identity_scope:
+  - 2021-12-27-interview-gamefreak-crosstalk-new-programmer
+  - 2021-12-27-interview-gamefreak-recruit-programmer-tk
+  portraits:
+  - image: /assets/img/people/gf-tk-programmer-2021.jpg
+    year: 2021
+    source: GAME FREAK 採用 Crosstalk「新卒プログラマ対談」2021 member-tk
+    post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
+  - image: /assets/img/people/gf-tk-programmer-2025.jpg
+    year: 2025
+    source: GAME FREAK 採用 社員インタビュー T.K.
+    post: 2021-12-27-interview-gamefreak-recruit-programmer-tk
+  avatar: /assets/img/people/gf-tk-programmer.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー T.K.
 - name: 前馬宏充
   slug: maeba-hiromitsu
   kind: staff
@@ -6851,6 +7243,12 @@
   aliases:
   - 中谷 芙二子
   - Fujiko Nakaya
+  portraits:
+  - image: /assets/img/people/nakaya-fujiko-2022.jpg
+    year: 2022
+    source: Wikimedia Commons File:Fujiko Nakaya.jpg · 大臣官房人事課 · CC BY 4.0
+  avatar: /assets/img/people/nakaya-fujiko.jpg
+  avatar_source: Wikimedia Commons File:Fujiko Nakaya.jpg · 大臣官房人事課 · CC BY 4.0
 - name: 松尾谦二郎
   slug: matsuo-kenjiro
   org: invisi / coton
@@ -6858,6 +7256,11 @@
   aliases:
   - 松尾謙二郎
   - Kenjiro Matsuo
+  portraits:
+  - image: /assets/img/people/matsuo-kenjiro-20240624-kenjiro-matsuo.jpg
+    source: invisible designs lab. 官网成员页 松尾谦二郎
+  avatar: /assets/img/people/matsuo-kenjiro.jpg
+  avatar_source: invisible designs lab. 官网成员页 松尾谦二郎
 - name: 濵野峻行
   slug: hamano-takayuki
   org: 株式会社coton
@@ -6871,12 +7274,22 @@
   role: 项目经理（CD HATA）
   aliases:
   - CD HATA
+  portraits:
+  - image: /assets/img/people/hatakeyama-yoichiro-20240624-dsc-1487-edit-2-small.jpg
+    source: invisible designs lab. 官网成员页 畠山洋一郎
+  avatar: /assets/img/people/hatakeyama-yoichiro.jpg
+  avatar_source: invisible designs lab. 官网成员页 畠山洋一郎
 - name: 米田望
   slug: yoneda-nozomi
   org: invisi
   role: 作曲 / 声音设计
   aliases:
   - Nozomi Yoneda
+  portraits:
+  - image: /assets/img/people/yoneda-nozomi-nozomu-yoneda.jpg
+    source: invisible designs lab. 官网成员页 米田望
+  avatar: /assets/img/people/yoneda-nozomi.jpg
+  avatar_source: invisible designs lab. 官网成员页 米田望
 - name: 长嶋海里
   slug: nagashima-kairi
   org: 株式会社coton
@@ -6889,6 +7302,11 @@
   role: 音乐制作（宝可梦主题改编）
   aliases:
   - 高木 公知
+  portraits:
+  - image: /assets/img/people/takagi-masatomo-kiminori-takaki.jpg
+    source: invisible designs lab. 官网成员页 高木公知
+  avatar: /assets/img/people/takagi-masatomo.jpg
+  avatar_source: invisible designs lab. 官网成员页 高木公知
 - name: 前川贵行
   slug: maekawa-takayuki
   aliases:
@@ -6896,6 +7314,11 @@
   - Takayuki Maekawa
   org: 野生动物摄影师
   role: 《宝可乐园·关东》官方生态视觉摄影师
+  portraits:
+  - image: /assets/img/people/maekawa-takayuki-who.jpg
+    source: キヤノン Photo Gallery「The Aura」作者介绍 前川貴行
+  avatar: /assets/img/people/maekawa-takayuki.jpg
+  avatar_source: キヤノン Photo Gallery「The Aura」作者介绍 前川貴行
 - name: 沟口烈
   slug: mizoguchi-retsu
   aliases:
@@ -7170,6 +7593,12 @@
   - Shigesato Itoi
   org: 株式会社ほぼ日
   role: 社长／文案撰稿人（《MOTHER》系列生父）
+  portraits:
+  - image: /assets/img/people/itoi-shigesato-2016.jpg
+    year: 2016
+    source: Wikimedia Commons File:Shigesato Itoi 2016 (cropped rotated).png · Stephen Georg · CC BY-SA 4.0
+  avatar: /assets/img/people/itoi-shigesato.jpg
+  avatar_source: Wikimedia Commons File:Shigesato Itoi 2016 (cropped rotated).png · Stephen Georg · CC BY-SA 4.0
 - name: 元宫秀介
   slug: motomiya-shusuke
   aliases:
@@ -7184,6 +7613,12 @@
   - Wataru Sasaki
   org: Crypton Future Media
   role: 初音未来企划制作人（Project VOLTAGE 联合统筹）
+  portraits:
+  - image: /assets/img/people/sasaki-wataru-2024.jpg
+    year: 2024
+    source: Real Sound 2024-12-23 佐佐木涉 专访
+  avatar: /assets/img/people/sasaki-wataru.jpg
+  avatar_source: Real Sound 2024-12-23 佐佐木涉 专访
 - name: 小宫智和
   slug: komiya-tomokazu
   credits_key: komiya tomokazu
@@ -7192,6 +7627,13 @@
   - Tomokazu Komiya
   org: 自由插画师
   role: 宝可梦集换式卡牌公认插画师
+  portraits:
+  - image: /assets/img/people/komiya-tomokazu-2022.jpg
+    year: 2022
+    source: PTCG イラストレーションコンテスト 专栏第 6 回 小宫智和
+    post: 2022-04-19-interview-ptcgic-2022-col06-saito-koki-komiya-tomokazu
+  avatar: /assets/img/people/komiya-tomokazu.jpg
+  avatar_source: PTCG イラストレーションコンテスト 专栏第 6 回 小宫智和
 - name: 齐藤光辉
   slug: saito-kouki
   credits_key: koki saito
@@ -7201,6 +7643,13 @@
   - Kouki Saitou
   org: 自由插画师
   role: 宝可梦集换式卡牌公认插画师
+  portraits:
+  - image: /assets/img/people/saito-kouki-2022.jpg
+    year: 2022
+    source: PTCG イラストレーションコンテスト 专栏第 6 回 齐藤光辉
+    post: 2022-04-19-interview-ptcgic-2022-col06-saito-koki-komiya-tomokazu
+  avatar: /assets/img/people/saito-kouki.jpg
+  avatar_source: PTCG イラストレーションコンテスト 专栏第 6 回 齐藤光辉
 - name: 斋藤直葵
   slug: saito-naoki
   credits_key: naoki saito
@@ -7209,6 +7658,12 @@
   - Naoki Saito
   org: 自由插画师
   role: 宝可梦集换式卡牌公认插画师
+  portraits:
+  - image: /assets/img/people/saito-naoki-2025.jpg
+    year: 2025
+    source: 文春オンライン 2025-06-21 フジワラヨシト×さいとうなおき 对谈（摄影：铃木七绘）
+  avatar: /assets/img/people/saito-naoki.jpg
+  avatar_source: 文春オンライン 2025-06-21 フジワラヨシト×さいとうなおき 对谈（摄影：铃木七绘）
 - name: 川村久仁美
   slug: kawamura-kunimi
   credits_key: kawamura kunimi
@@ -7240,6 +7695,13 @@
   - Kouichi Ooyama
   org: Creatures（原）
   role: 创始成员／初代宝可梦集换式卡牌游戏设计
+  portraits:
+  - image: /assets/img/people/oyama-koichi-2016.jpg
+    year: 2016
+    source: 電撃オンライン 2016-04-29《Pokémon Comaster》访谈合影（图注自左起，第三位：大山功一）
+    post: 2016-04-29-source-dengeki-pokemon-comaster-ai
+  avatar: /assets/img/people/oyama-koichi.jpg
+  avatar_source: 電撃オンライン 2016-04-29《Pokémon Comaster》访谈合影（图注自左起，第三位：大山功一）
 - name: 渡部恭己
   slug: watanabe-yasuki
   credits_key: watanabe yasuki
@@ -7263,6 +7725,13 @@
   org: 株式会社宝可梦
   role: 法务部门律师（知识产权与国际法务）
   credits_key: tomita yusuke
+  portraits:
+  - image: /assets/img/people/tomita-yusuke-2018.jpg
+    year: 2018
+    source: BUSINESS LAWYERS 2018-09-12 株式会社ポケモン法務 富田裕介
+    post: 2018-09-12-interview-businesslawyers-pokemon-legal
+  avatar: /assets/img/people/tomita-yusuke.jpg
+  avatar_source: BUSINESS LAWYERS 2018-09-12 株式会社ポケモン法務 富田裕介
 - name: 落合阳一
   slug: ochiai-yoichi
   aliases:
@@ -7270,6 +7739,12 @@
   - Yoichi Ochiai
   org: 筑波大学／媒体艺术家
   role: 准教授（《SWITCH》25周年对谈嘉宾）
+  portraits:
+  - image: /assets/img/people/ochiai-yoichi-2022.jpg
+    year: 2022
+    source: Wikimedia Commons File:Yoichi Ochiai 20221002 (cropped).jpg · デジタル庁 · CC BY 4.0
+  avatar: /assets/img/people/ochiai-yoichi.jpg
+  avatar_source: Wikimedia Commons File:Yoichi Ochiai 20221002 (cropped).jpg · デジタル庁 · CC BY 4.0
 - name: 长岛敦
   slug: nagashima-atsushi
   credits_key: atsushi nagashima
@@ -7278,6 +7753,13 @@
   - Atsushi Nagashima
   org: Creatures
   role: 宝可梦集换式卡牌游戏总监
+  portraits:
+  - image: /assets/img/people/nagashima-atsushi-2021.jpg
+    year: 2021
+    source: ポケモンカードゲーム 25周年特设站 访谈 长岛敦
+    post: 2021-11-05-interview-pokemon-card-25th-nagashima
+  avatar: /assets/img/people/nagashima-atsushi.jpg
+  avatar_source: ポケモンカードゲーム 25周年特设站 访谈 长岛敦
 - name: 近藤孝直
   slug: kondo-takanao
   credits_key: kondo takanao
@@ -7286,6 +7768,13 @@
   - Takanao Kondo
   org: 株式会社宝可梦
   role: 宣传负责
+  portraits:
+  - image: /assets/img/people/kondo-takanao-2004.jpg
+    year: 2004
+    source: ニンテンドードリーム 108号（2004-03-21）《火红·叶绿》开发者访谈 近藤孝直（Internet Archive）
+    post: 2004-03-21-scan-ndream-108-frlg-developer-interview
+  avatar: /assets/img/people/kondo-takanao.jpg
+  avatar_source: ニンテンドードリーム 108号（2004-03-21）《火红·叶绿》开发者访谈 近藤孝直（Internet Archive）
 - name: 铃木庆一
   slug: suzuki-keiichi
   aliases:
@@ -7293,6 +7782,12 @@
   - Keiichi Suzuki
   org: Moonriders / 音乐人
   role: 作曲家（《MOTHER》系列音乐）
+  portraits:
+  - image: /assets/img/people/suzuki-keiichi-2014.jpg
+    year: 2014
+    source: All About 2014-12-02 Controversial Spark 合影（图注自左起，第三位：鈴木慶一）
+  avatar: /assets/img/people/suzuki-keiichi.jpg
+  avatar_source: All About 2014-12-02 Controversial Spark 合影（图注自左起，第三位：鈴木慶一）
 - name: Eric Araki
   slug: eric-araki
   org: Niantic
@@ -7351,6 +7846,13 @@
   - Nae Yuuki
   org: 演员／歌手
   role: 《ファミマガ64》田尻智对谈主持嘉宾
+  portraits:
+  - image: /assets/img/people/yuuki-nae-1997.jpg
+    year: 1997
+    source: ファミマガ64 1998年1月号 田尻智×裕木奈江 对谈（Internet Archive）
+    post: 1997-11-30-scan-famimaga64-1998-01-tajiri-yuuki-interview
+  avatar: /assets/img/people/yuuki-nae.jpg
+  avatar_source: ファミマガ64 1998年1月号 田尻智×裕木奈江 对谈（Internet Archive）
 - name: 小田部羊一
   slug: kotabe-yoichi
   aliases:
@@ -7358,6 +7860,12 @@
   - Yoichi Kotabe
   org: 动画师
   role: 宝可梦电视动画与剧场版动画监修
+  portraits:
+  - image: /assets/img/people/kotabe-yoichi-2019.jpg
+    year: 2019
+    source: Wikimedia Commons File:Yoichi Kotabe.jpg · Simon Dall'Aglio · CC BY-SA 4.0
+  avatar: /assets/img/people/kotabe-yoichi.jpg
+  avatar_source: Wikimedia Commons File:Yoichi Kotabe.jpg · Simon Dall'Aglio · CC BY-SA 4.0
 - name: 石冢运升
   slug: ishizuka-unsho
   aliases:
@@ -7365,6 +7873,13 @@
   - Unsho Ishizuka
   org: 声优
   role: 宝可梦动画旁白与大木博士配音
+  portraits:
+  - image: /assets/img/people/ishizuka-unsho-1998.jpg
+    year: 1998
+    source: 剧场版《超梦的逆袭》场刊 1998 声优介绍 石冢运升（Internet Archive）
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+  avatar: /assets/img/people/ishizuka-unsho.jpg
+  avatar_source: 剧场版《超梦的逆袭》场刊 1998 声优介绍 石冢运升（Internet Archive）
 - name: 饭冢雅弓
   slug: iizuka-mayumi
   aliases:
@@ -7372,6 +7887,13 @@
   - Mayumi Iizuka
   org: 声优
   role: 宝可梦动画小霞配音
+  portraits:
+  - image: /assets/img/people/iizuka-mayumi-1998.jpg
+    year: 1998
+    source: 剧场版《超梦的逆袭》场刊 1998 声优介绍 饭冢雅弓（Internet Archive）
+    post: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+  avatar: /assets/img/people/iizuka-mayumi.jpg
+  avatar_source: 剧场版《超梦的逆袭》场刊 1998 声优介绍 饭冢雅弓（Internet Archive）
 - name: 川洋
   slug: kawayoo
   aliases:

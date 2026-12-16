@@ -7,8 +7,8 @@ permalink: /people/uematsu-shunsuke/
 aliases:
 - Shunsuke Uematsu
 - うえまつ しゅんすけ
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/uematsu-shunsuke.jpg
+avatar_source: CGWORLD 2017-07-10《太阳·月亮》3D 管线 合影（图注自右起，最左：植松俊介）
 search: false
 sitemap: true
 ---

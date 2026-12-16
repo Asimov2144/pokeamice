@@ -7,8 +7,8 @@ permalink: /people/yi-ze-jing-sheng/
 aliases:
 - 伊澤景勝
 - Kagekatsu Izawa
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/yi-ze-jing-sheng.jpg
+avatar_source: 株式会社ポケモン 採用サイト 2016 社員紹介 伊泽景胜（Wayback Machine）
 search: false
 sitemap: true
 ---

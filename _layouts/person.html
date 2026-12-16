@@ -224,8 +224,8 @@ carry a `kind` in the registry and never appear as co-interviewees.
           <h2>不同时期</h2>
           <ul>
             {% for ph in portraits %}
-              {% assign from_post = ph.post | post_by_stem %}
-              <li>{% if from_post %}<a href="{{ from_post.url | relative_url }}" title="{{ ph.source }} — {{ from_post.title }}">{% endif %}<img src="{{ ph.image | relative_url }}" alt="" loading="lazy" width="64" height="64" title="{{ ph.source }}">{% if from_post %}</a>{% endif %}<span>{{ ph.year | default: "—" }}</span></li>
+              {% assign from_post = ph.post | post_by_stem %}{% assign ph_year = ph.year %}{% if ph_year == nil and from_post %}{% assign ph_year = from_post.date | date: "%Y" %}{% endif %}
+              <li>{% if from_post %}<a href="{{ from_post.url | relative_url }}" title="{{ ph.source }} — {{ from_post.title }}">{% endif %}<img src="{{ ph.image | relative_url }}" alt="" loading="lazy" width="64" height="64" title="{{ ph.source }}">{% if from_post %}</a>{% endif %}<span>{{ ph_year | default: "—" }}</span></li>
             {% endfor %}
           </ul>
         </section>
