@@ -19251,24 +19251,15 @@
     columns: 0
     first: '2021'
     last: '2021'
-- name: T.K.（程序员特写）
+- name: T.K.（程序员）
   slug: gf-tk-programmer
   kind: person
   interviews:
-    entries: 1
-    spoken_in: 1
-    columns: 0
-    first: '2025'
-    last: '2025'
-- name: T.K.（新卒程序员对谈）
-  slug: gf-tk-new-programmer-crosstalk
-  kind: person
-  interviews:
-    entries: 1
-    spoken_in: 1
+    entries: 2
+    spoken_in: 2
     columns: 0
     first: '2021'
-    last: '2021'
+    last: '2025'
 - name: 前馬宏充
   slug: maeba-hiromitsu
   kind: staff

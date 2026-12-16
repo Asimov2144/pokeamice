@@ -1,7 +1,7 @@
 ---
 layout: person
-title: T.K.（程序员特写）
-person: T.K.（程序员特写）
+title: T.K.（程序员）
+person: T.K.（程序员）
 slug: gf-tk-programmer
 permalink: /people/gf-tk-programmer/
 aliases: []

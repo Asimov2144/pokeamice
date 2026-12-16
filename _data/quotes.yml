@@ -33359,7 +33359,7 @@ quotes:
 - id: 2021-12-27-interview-gamefreak-crosstalk-new-programmer#13
   post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
   segment: 13
-  speaker: T.K.（新卒程序员对谈）
+  speaker: T.K.（程序员）
   reported: false
   kind: quote
   hook: T.K.：阿尔宙斯没法沿用以往经验，从零积累
@@ -33374,7 +33374,7 @@ quotes:
   why: 点出《宝可梦传说 阿尔宙斯》在GAME FREAK内部是脱离既有积累的项目，并提到引入Havok处理物理与AI。
   more: 同篇T.K.提到最初完全无法控制Havok的物理，角色站坡上会滑着飞出去。
   people:
-  - T.K.（新卒程序员对谈）
+  - T.K.（程序员）
   - R.H.
   works:
   - 宝可梦 剑／盾
@@ -33382,12 +33382,12 @@ quotes:
   note: Havok 是用于物理模拟与 AI 的中间件。
   links:
   - type: person
-    name: T.K.（新卒程序员对谈）
-    slug: gf-tk-new-programmer-crosstalk
+    name: T.K.（程序员）
+    slug: gf-tk-programmer
 - id: 2021-12-27-interview-gamefreak-crosstalk-new-programmer#22
   post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
   segment: 22
-  speaker: T.K.（新卒程序员对谈）
+  speaker: T.K.（程序员）
   reported: false
   kind: quote
   hook: T.K.：开发初期三工种开启动会，规格书有时由程序员执笔
@@ -33402,7 +33402,7 @@ quotes:
   why: 说明 GAME FREAK 打破职种壁垒的扁平开发流程：策划、程序员与图形设计师共同召开实装启动会，规格书也会视情况由程序员或设计师执笔。
   more: 同篇提到开发初期策划、程序员、图形设计师一起开实现启动会议，规格书有时由程序员或设计师来写。
   people:
-  - T.K.（新卒程序员对谈）
+  - T.K.（程序员）
   - R.H.
   works:
   - 宝可梦 剑／盾
@@ -33415,7 +33415,7 @@ quotes:
 - id: 2021-12-27-interview-gamefreak-crosstalk-new-programmer#24
   post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
   segment: 24
-  speaker: T.K.（新卒程序员对谈）
+  speaker: T.K.（程序员）
   reported: false
   kind: quote
   hook: T.K.：立志成为绝不说“做不到”的程序员
@@ -33430,15 +33430,15 @@ quotes:
   why: 把“勤奋好学”列为程序员的必备素质，并说明程序员说“做不到”会让好创意胎死腹中，是招人取向的直接表述。
   more: 同篇 T.K. 说遇到困难时和研发部的前辈商量，他们一定会给出某种解决方案。
   people:
-  - T.K.（新卒程序员对谈）
+  - T.K.（程序员）
   - R.H.
   works:
   - 宝可梦 剑／盾
   - 宝可梦传说 阿尔宙斯
   links:
   - type: person
-    name: T.K.（新卒程序员对谈）
-    slug: gf-tk-new-programmer-crosstalk
+    name: T.K.（程序员）
+    slug: gf-tk-programmer
 - id: 2021-12-27-interview-gamefreak-crosstalk-planner#9
   post: 2021-12-27-interview-gamefreak-crosstalk-planner
   segment: 9
@@ -38095,7 +38095,7 @@ quotes:
 - id: 2021-12-27-interview-gamefreak-recruit-programmer-tk#9
   post: 2021-12-27-interview-gamefreak-recruit-programmer-tk
   segment: 9
-  speaker: T.K.（程序员特写）
+  speaker: T.K.（程序员）
   reported: false
   kind: quote
   hook: T.K.：最初完全无法控制Havok，角色在斜坡上一直滑出去飞走
@@ -38110,13 +38110,13 @@ quotes:
   why: 具体描述了引入 Havok 物理引擎初期的失控状态，以及研发部全程陪同攻关的过程，是《宝可梦传说 阿尔宙斯》开发中的技术细节。
   more: 同篇第8句提到《宝可梦传说 阿尔宙斯》场景规模变大、对象增多，T.K.主要负责玩家行为。
   people:
-  - T.K.（程序员特写）
+  - T.K.（程序员）
   works:
   - 宝可梦 剑·盾
   - 宝可梦传说 阿尔宙斯
   links:
   - type: person
-    name: T.K.（程序员特写）
+    name: T.K.（程序员）
     slug: gf-tk-programmer
   - type: work
     name: 宝可梦传说 阿尔宙斯

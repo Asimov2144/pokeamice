@@ -1504,7 +1504,6 @@
   disambiguation:
   - gf-tk-technical-artist
   - gf-tk-programmer
-  - gf-tk-new-programmer-crosstalk
 - name: 北村一树
   slug: kitamura-kazuki
   aliases:
@@ -7129,28 +7128,23 @@
   slug: gf-tk-technical-artist
   role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
   identity_scope: 2021-12-27-interview-gamefreak-recruit-ta-tk
-- name: T.K.（程序员特写）
+- name: T.K.（程序员）
   slug: gf-tk-programmer
   role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
-  identity_scope: 2021-12-27-interview-gamefreak-recruit-programmer-tk
+  identity_scope:
+  - 2021-12-27-interview-gamefreak-crosstalk-new-programmer
+  - 2021-12-27-interview-gamefreak-recruit-programmer-tk
   portraits:
+  - image: /assets/img/people/gf-tk-programmer-2021.jpg
+    year: 2021
+    source: GAME FREAK 採用 Crosstalk「新卒プログラマ対談」2021 member-tk
+    post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
   - image: /assets/img/people/gf-tk-programmer-2025.jpg
     year: 2025
     source: GAME FREAK 採用 社員インタビュー T.K.
     post: 2021-12-27-interview-gamefreak-recruit-programmer-tk
   avatar: /assets/img/people/gf-tk-programmer.jpg
   avatar_source: GAME FREAK 採用 社員インタビュー T.K.
-- name: T.K.（新卒程序员对谈）
-  slug: gf-tk-new-programmer-crosstalk
-  role: GAME FREAK 招聘访谈中的匿名受访者（仅限所列来源）
-  identity_scope: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
-  portraits:
-  - image: /assets/img/people/gf-tk-new-programmer-crosstalk-2021.jpg
-    year: 2021
-    source: GAME FREAK 採用 Crosstalk「新卒プログラマ対談」2021 member-tk
-    post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
-  avatar: /assets/img/people/gf-tk-new-programmer-crosstalk.jpg
-  avatar_source: GAME FREAK 採用 Crosstalk「新卒プログラマ対談」2021 member-tk
 - name: 前馬宏充
   slug: maeba-hiromitsu
   kind: staff
