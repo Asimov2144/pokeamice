@@ -7,8 +7,8 @@ permalink: /people/maekawa-takayuki/
 aliases:
 - 前川貴行
 - Takayuki Maekawa
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/maekawa-takayuki.jpg
+avatar_source: キヤノン Photo Gallery「The Aura」作者介绍 前川貴行
 search: false
 sitemap: true
 ---

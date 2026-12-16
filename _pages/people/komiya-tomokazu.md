@@ -7,8 +7,8 @@ permalink: /people/komiya-tomokazu/
 aliases:
 - こみやトモカズ
 - Tomokazu Komiya
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/komiya-tomokazu.jpg
+avatar_source: PTCG イラストレーションコンテスト 专栏第 6 回 小宫智和
 search: false
 sitemap: true
 ---

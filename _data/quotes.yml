@@ -33359,7 +33359,7 @@ quotes:
 - id: 2021-12-27-interview-gamefreak-crosstalk-new-programmer#13
   post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
   segment: 13
-  speaker: T.K.（新卒程序员对谈）
+  speaker: T.K.（程序员）
   reported: false
   kind: quote
   hook: T.K.：阿尔宙斯没法沿用以往经验，从零积累
@@ -33374,7 +33374,7 @@ quotes:
   why: 点出《宝可梦传说 阿尔宙斯》在GAME FREAK内部是脱离既有积累的项目，并提到引入Havok处理物理与AI。
   more: 同篇T.K.提到最初完全无法控制Havok的物理，角色站坡上会滑着飞出去。
   people:
-  - T.K.（新卒程序员对谈）
+  - T.K.（程序员）
   - R.H.
   works:
   - 宝可梦 剑／盾
@@ -33382,12 +33382,12 @@ quotes:
   note: Havok 是用于物理模拟与 AI 的中间件。
   links:
   - type: person
-    name: T.K.（新卒程序员对谈）
-    slug: gf-tk-new-programmer-crosstalk
+    name: T.K.（程序员）
+    slug: gf-tk-programmer
 - id: 2021-12-27-interview-gamefreak-crosstalk-new-programmer#22
   post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
   segment: 22
-  speaker: T.K.（新卒程序员对谈）
+  speaker: T.K.（程序员）
   reported: false
   kind: quote
   hook: T.K.：开发初期三工种开启动会，规格书有时由程序员执笔
@@ -33402,7 +33402,7 @@ quotes:
   why: 说明 GAME FREAK 打破职种壁垒的扁平开发流程：策划、程序员与图形设计师共同召开实装启动会，规格书也会视情况由程序员或设计师执笔。
   more: 同篇提到开发初期策划、程序员、图形设计师一起开实现启动会议，规格书有时由程序员或设计师来写。
   people:
-  - T.K.（新卒程序员对谈）
+  - T.K.（程序员）
   - R.H.
   works:
   - 宝可梦 剑／盾
@@ -33415,7 +33415,7 @@ quotes:
 - id: 2021-12-27-interview-gamefreak-crosstalk-new-programmer#24
   post: 2021-12-27-interview-gamefreak-crosstalk-new-programmer
   segment: 24
-  speaker: T.K.（新卒程序员对谈）
+  speaker: T.K.（程序员）
   reported: false
   kind: quote
   hook: T.K.：立志成为绝不说“做不到”的程序员
@@ -33430,15 +33430,15 @@ quotes:
   why: 把“勤奋好学”列为程序员的必备素质，并说明程序员说“做不到”会让好创意胎死腹中，是招人取向的直接表述。
   more: 同篇 T.K. 说遇到困难时和研发部的前辈商量，他们一定会给出某种解决方案。
   people:
-  - T.K.（新卒程序员对谈）
+  - T.K.（程序员）
   - R.H.
   works:
   - 宝可梦 剑／盾
   - 宝可梦传说 阿尔宙斯
   links:
   - type: person
-    name: T.K.（新卒程序员对谈）
-    slug: gf-tk-new-programmer-crosstalk
+    name: T.K.（程序员）
+    slug: gf-tk-programmer
 - id: 2021-12-27-interview-gamefreak-crosstalk-planner#9
   post: 2021-12-27-interview-gamefreak-crosstalk-planner
   segment: 9
@@ -38095,7 +38095,7 @@ quotes:
 - id: 2021-12-27-interview-gamefreak-recruit-programmer-tk#9
   post: 2021-12-27-interview-gamefreak-recruit-programmer-tk
   segment: 9
-  speaker: T.K.（程序员特写）
+  speaker: T.K.（程序员）
   reported: false
   kind: quote
   hook: T.K.：最初完全无法控制Havok，角色在斜坡上一直滑出去飞走
@@ -38110,13 +38110,13 @@ quotes:
   why: 具体描述了引入 Havok 物理引擎初期的失控状态，以及研发部全程陪同攻关的过程，是《宝可梦传说 阿尔宙斯》开发中的技术细节。
   more: 同篇第8句提到《宝可梦传说 阿尔宙斯》场景规模变大、对象增多，T.K.主要负责玩家行为。
   people:
-  - T.K.（程序员特写）
+  - T.K.（程序员）
   works:
   - 宝可梦 剑·盾
   - 宝可梦传说 阿尔宙斯
   links:
   - type: person
-    name: T.K.（程序员特写）
+    name: T.K.（程序员）
     slug: gf-tk-programmer
   - type: work
     name: 宝可梦传说 阿尔宙斯
@@ -39651,7 +39651,7 @@ quotes:
   reported: false
   kind: quote
   hook: 增田顺一：一边想象每只宝可梦吃什么，一边化为现实
-  zh: 株式会社宝可梦首席创意院士增田顺一则分享道：“在这 30 年的岁月里，正是因为全世界的宝可梦粉丝与支持者们发自内心地喜爱宝可梦，我们才得以建成这座《宝可乐园 关东》。我最初构想的，便是打造一个宝可梦真实存在的世界。我们一边思索每一只宝可梦的故事，一边想象着它们过着怎样的生活、在什么地方吃些什么，将其一点点化为现实。请大家务必亲眼来看看有宝可梦存在的世界是什么模样；也希望大家在想象它们各自故事的同时，找到喜欢的宝可梦，与心爱的伙伴一同踏上冒险。”
+  zh: 株式会社宝可梦 Chief Creative Fellow 增田顺一则分享道：“在这 30 年的岁月里，正是因为全世界的宝可梦粉丝与支持者们发自内心地喜爱宝可梦，我们才得以建成这座《宝可乐园 关东》。我最初构想的，便是打造一个宝可梦真实存在的世界。我们一边思索每一只宝可梦的故事，一边想象着它们过着怎样的生活、在什么地方吃些什么，将其一点点化为现实。请大家务必亲眼来看看有宝可梦存在的世界是什么模样；也希望大家在想象它们各自故事的同时，找到喜欢的宝可梦，与心爱的伙伴一同踏上冒险。”
   ja: 株式会社ポケモン チーフ・クリエイティブ・フェロー 増田からは、「30年間という年月の中で、世界中のポケモンファンの皆様、そしてポケモンを支えてくださった皆様が、本当にポケモンというものを好きでいてくれたことで、この『ポケパーク カントー』を作ることができました。一番最初に考えたことは、ポケモンが実在する世界を作ろう、ということでした。1匹1匹のストーリーを考えながら、どんな生活をしているのだろうか、どんな場所で何を食べているんだろうかと、想像しながら作り上げていきました。ポケモンがいる世界というのはどんなものか、ぜひ見に来てもらいたいと思います。ストーリーを想像してもらいながら、好きなポケモンを見つけて、そして自分のお気に入りのポケモンと一緒に冒険してもらえたらと思います」との思いが語られました。
   lang: ja
   year: 2026
@@ -39659,7 +39659,7 @@ quotes:
   publication: Gamer
   title: Gamer 2026：《宝可乐园 关东》盛大开业典礼实录——伊藤宪二郎、沟口烈、增田顺一登台致辞
   score: 4
-  why: 在宝可梦30周年节点，首席创意院士增田顺一阐释建园初衷：并非简单摆设，而是构想每只宝可梦的生活故事并具象化。
+  why: 在宝可梦30周年节点，Chief Creative Fellow 增田顺一阐释建园初衷：并非简单摆设，而是构想每只宝可梦的生活故事并具象化。
   more: 同篇记录2026年2月5日开业典礼，株式会社宝可梦的伊藤憲二郎与读卖乐园社长沟口烈亦同台致辞并参与剪彩。
   people:
   - 伊藤憲二郎
@@ -40127,7 +40127,7 @@ quotes:
   reported: true
   kind: question
   hook: 全球首个宝可梦户外常设设施最初因何构想而生？
-  zh: 园方人员：“‘在疫情期间人与人无法相见时，能否打造一处大家随时都能相聚、人与宝可梦共同游乐的空间，同时也想回馈30年来一直喜爱宝可梦的粉丝。’在主导该项目的宝可梦公司首席创意研究员增田顺一的这一构想下，以【随时都能遇见宝可梦的地方】为定位，《宝可乐园 关东》的企划由此诞生。这也是宝可梦全球首个户外常设设施。”
+  zh: 园方人员：“‘在疫情期间人与人无法相见时，能否打造一处大家随时都能相聚、人与宝可梦共同游乐的空间，同时也想回馈30年来一直喜爱宝可梦的粉丝。’在主导该项目的宝可梦公司 Chief Creative Fellow 增田顺一的这一构想下，以【随时都能遇见宝可梦的地方】为定位，《宝可乐园 关东》的企划由此诞生。这也是宝可梦全球首个户外常设设施。”
   ja: スタッフ：「"コロナ禍で人と人とが出会えなくなった時に、常にみんなで集まれて、人とポケモンが一緒に楽しめるような空間ができないか、また、30年間ポケモンを好きでいてくれたファンへの恩返しもしたい" そんなプロジェクトの陣頭指揮を執るポケモン社の増田順一・チーフ・クリエイティブ・フェローのお考えがあり、【いつでもポケモンに会える場所】として、『ポケパーク カントー』の企画が誕生しました。ポケモンとしては世界初の屋外常設施設です」
   lang: ja
   year: 2026

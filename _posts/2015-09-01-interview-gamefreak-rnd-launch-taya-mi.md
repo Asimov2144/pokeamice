@@ -84,7 +84,8 @@ parallel_items:
   translation: 我们提出的宗旨是“解决‘难做’，实现‘想做细’”。开发《宝可梦 X·Y》时，最耗费时间资源的，就是在表现技法上的反复试错。往往是企划定下来、明确了想呈现的效果之后，才开始调研实现方法；结果要是做不出来，就得从企划阶段推倒重来……如果能预先调研、积累并共享这些技术经验，团队从一开始就能构思出既可行又有趣的企划，还能把时间留给细节打磨。这正是我们努力实现的状态。
 - type: image
   image: /assets/img/interviews/2015-gamefreak-rnd-launch/photo_01.webp
-  alt: 研究开发部程序员M.I.身穿蓝白条纹长袖衫，在明亮的办公区双手比划发言
+  alt: 误采自2017年版访谈的技术美术K.K.单人照，与2015年版受访者M.I.不符
+  hidden: true
 - type: heading
   level: 2
   original: 『ポケットモンスター』にとっての理想の表現を追求
@@ -138,5 +139,6 @@ parallel_items:
   translation: 最适合的还是那种看到新技术就会由衷兴奋的人。在此之上，能够坚定投身于“做出好游戏”这个大目标，我觉得同样很重要。
 - type: image
   image: /assets/img/interviews/2015-gamefreak-rnd-launch/photo_03.webp
-  alt: 研究开发部程序员M.I.身穿蓝白条纹上衣，在访谈中露出微笑
+  alt: 误采自2017年版访谈的技术美术K.K.单人照，与2015年版受访者M.I.不符
+  hidden: true
 ---

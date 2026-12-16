@@ -7,8 +7,8 @@ permalink: /people/sasaki-wataru/
 aliases:
 - 佐々木渉
 - Wataru Sasaki
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/sasaki-wataru.jpg
+avatar_source: Real Sound 2024-12-23 佐佐木涉 专访
 search: false
 sitemap: true
 ---
