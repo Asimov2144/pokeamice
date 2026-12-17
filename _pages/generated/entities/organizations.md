@@ -16,7 +16,7 @@ search: false
     </div>
   </div>
   <div class="resource-network-index" id="entityIndexGrid">
-    <a href="/entities/organizations/game-freak/" data-entity-filter="game freak（game freak） game freak"><strong>Game Freak（GAME FREAK）</strong><span>926 条资料</span></a>
+    <a href="/entities/organizations/game-freak/" data-entity-filter="game freak（game freak） game freak"><strong>Game Freak（GAME FREAK）</strong><span>928 条资料</span></a>
 <a href="/entities/organizations/line-blog/" data-entity-filter="line blog line blog"><strong>LINE BLOG</strong><span>251 条资料</span></a>
 <a href="/entities/organizations/nintendo/" data-entity-filter="nintendo（任天堂） nintendo"><strong>Nintendo（任天堂）</strong><span>174 条资料</span></a>
 <a href="/entities/organizations/the-pokemon-company/" data-entity-filter="the pokémon company（株式会社宝可梦） the pokémon company"><strong>The Pokémon Company（株式会社宝可梦）</strong><span>82 条资料</span></a>

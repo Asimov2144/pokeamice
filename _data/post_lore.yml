@@ -59664,3 +59664,190 @@
       slug: ruby-sapphire
   id: interview-billboard-japan-2026-higedan-evergreen-pokemon-30th
   observations: []
+2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori:
+  facets:
+    people:
+    - name: 杉森建
+      role: speaker
+      slug: sugimori-ken
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 妙蛙花
+      ndex: 3
+    - name: 小火龙
+      ndex: 4
+    - name: 杰尼龟
+      ndex: 7
+    - name: 皮卡丘
+      ndex: 25
+    - name: 小磁怪
+      ndex: 81
+    - name: 三合一磁怪
+      ndex: 82
+    - name: 椰蛋树
+      ndex: 103
+    - name: 钻角犀兽
+      ndex: 112
+    - name: 拉普拉斯
+      ndex: 131
+    - name: 百变怪
+      ndex: 132
+    - name: 皮宝宝
+      ndex: 173
+    - name: 洛奇亚
+      ndex: 249
+    - name: 盖欧卡
+      ndex: 382
+    - name: 固拉多
+      ndex: 383
+    - name: 水水獭
+      ndex: 501
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 白金
+      slug: platinum
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 洛奇亚爆诞
+      slug: null
+  id: scan-pokemon-30th-artbook-vol1-sugimori
+  observations: []
+2026-12-17-scan-pokemon-30th-artbook-vol3-designers:
+  facets:
+    people:
+    - name: 安藤絵美
+      role: speaker
+      slug: ando-emi
+    - name: 阿部杏子
+      role: speaker
+      slug: abe-kyoko
+    - name: 金子智美
+      role: speaker
+      slug: kaneko-tomomi
+    - name: 橘高文美恵
+      role: speaker
+      slug: kittaka-fumie
+    - name: 橋本美咲
+      role: speaker
+      slug: hashimoto-misaki
+    - name: 杉森建
+      role: speaker
+      slug: sugimori-ken
+    - name: 全体
+      role: speaker
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 宝石海星
+      ndex: 121
+    - name: 卡比兽
+      ndex: 143
+    - name: 火暴兽
+      ndex: 157
+    - name: 沙奈朵
+      ndex: 282
+    - name: 姆克鹰
+      ndex: 398
+    - name: 艾路雷朵
+      ndex: 475
+    - name: 阿尔宙斯
+      ndex: 493
+    - name: 大剑鬼
+      ndex: 503
+    - name: 超能妙喵
+      ndex: 678
+    - name: 龟足巨铠
+      ndex: 689
+    - name: 狙射树枭
+      ndex: 724
+    - name: 夜盗火蜥
+      ndex: 757
+    - name: 美录坦
+      ndex: 808
+    - name: 美录梅塔
+      ndex: 809
+    - name: 敲音猴
+      ndex: 810
+    - name: 轰擂金刚猩
+      ndex: 812
+    - name: 炎兔儿
+      ndex: 813
+    - name: 贪心栗鼠
+      ndex: 819
+    - name: 藏饱栗鼠
+      ndex: 820
+    - name: 啃果虫
+      ndex: 840
+    - name: 苹裹龙
+      ndex: 841
+    - name: 丰蜜龙
+      ndex: 842
+    - name: 颤弦蝾螈
+      ndex: 849
+    - name: 拳拳蛸
+      ndex: 852
+    - name: 八爪武师
+      ndex: 853
+    - name: 迷布莉姆
+      ndex: 856
+    - name: 堵拦熊
+      ndex: 862
+    - name: 葱游兵
+      ndex: 865
+    - name: 大王铜象
+      ndex: 879
+    - name: 盐石宝
+      ndex: 932
+    - name: 毛崖蟹
+      ndex: 950
+    - name: 热辣娃
+      ndex: 951
+    - name: 狠辣椒
+      ndex: 952
+    - name: 拖拖蚓
+      ndex: 968
+    - name: 轻身鳕
+      ndex: 976
+    - name: 雄伟牙
+      ndex: 984
+    - name: 吼叫尾
+      ndex: 985
+    - name: 铁武者
+      ndex: 1006
+    - name: 故勒顿
+      ndex: 1007
+    - name: 密勒顿
+      ndex: 1008
+    - name: 波荡水
+      ndex: 1009
+    - name: 破空焰
+      ndex: 1020
+    - name: 猛雷鼓
+      ndex: 1021
+    works:
+    - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+      slug: lets-go
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦传说 阿尔宙斯
+      slug: legends-arceus
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+    - name: Pokémon LEGENDS Z-A
+      slug: legends-za
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+  id: scan-pokemon-30th-artbook-vol3-designers
+  observations: []

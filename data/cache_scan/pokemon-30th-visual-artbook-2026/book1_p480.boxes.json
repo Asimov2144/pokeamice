@@ -1,0 +1,21 @@
+{
+ "width": 1191,
+ "height": 2048,
+ "page_direction": "horizontal",
+ "lines": [[629,89,972,131], [628,126,998,173], [103,156,417,251], [105,214,264,275], [104,265,184,312], [99,355,158,947], [636,794,1148,839], [638,836,1141,876], [638,878,1146,911], [642,919,1147,949], [642,958,1147,987], [642,1000,940,1026], [78,1025,223,1058], [651,1034,1144,1068], [76,1054,408,1098], [644,1080,908,1106], [77,1111,279,1139], [640,1107,1148,1154], [75,1148,336,1178], [643,1144,1148,1195], [71,1193,278,1271], [642,1180,1151,1237], [649,1475,994,1521], [56,1746,201,1796], [57,1785,228,1836], [56,1810,208,1859], [56,1834,208,1884], [55,1860,271,1920], [656,1913,731,1942], [18,1926,50,1950]],
+ "regions": {
+  "book1_p480-h2": {"boxes":[[111,113,534,301]],"direction":"horizontal"},
+  "book1_p480-h3": {"boxes":[[107,352,145,926]],"direction":"vertical"},
+  "book1_p480-n4": {"boxes":[[77,1040,407,1253]],"direction":"horizontal"},
+  "book1_p480-n5": {"boxes":[[60,1751,266,1901]],"direction":"horizontal"},
+  "book1_p480-h6": {"boxes":[[634,100,998,195]],"direction":"horizontal"},
+  "book1_p480-r7": {"boxes":[[634,215,1147,487]],"direction":"horizontal"},
+  "book1_p480-r8": {"boxes":[[635,487,1147,1008]],"direction":"horizontal"},
+  "book1_p480-r9": {"boxes":[[635,1024,1147,1102]],"direction":"horizontal"},
+  "book1_p480-r10": {"boxes":[[635,1120,1149,1520]],"direction":"horizontal"},
+  "book1_p480-r11": {"boxes":[[653,1726,1153,1946]],"direction":"horizontal"}
+ },
+ "meta": {"model": "qwen3.8-max", "seconds": 9.0, "image_tokens": 2370, "completion_tokens": 457, "finish": "stop", "scale": "1000"},
+ "image": "https://gallery.pokeamice.com/scan-archive/pokemon-30th-artbook-vol1-sugimori/pages/book1_p480.jpg",
+ "page_file": "book1_p480"
+}

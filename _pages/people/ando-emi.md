@@ -5,6 +5,7 @@ person: 安藤絵美
 slug: ando-emi
 permalink: /people/ando-emi/
 aliases:
+- 安藤绘美
 - Emi Ando
 - あんどう えみ
 avatar: ''

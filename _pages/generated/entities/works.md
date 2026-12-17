@@ -16,28 +16,28 @@ search: false
     </div>
   </div>
   <div class="resource-network-index" id="entityIndexGrid">
-    <a href="/entities/works/宝可梦-红-绿/" data-entity-filter="宝可梦 红·绿 宝可梦 红·绿"><strong>宝可梦 红·绿</strong><span>204 条资料</span></a>
+    <a href="/entities/works/宝可梦-红-绿/" data-entity-filter="宝可梦 红·绿 宝可梦 红·绿"><strong>宝可梦 红·绿</strong><span>205 条资料</span></a>
 <a href="/entities/works/宝可梦-黑-白/" data-entity-filter="宝可梦 黑·白 宝可梦 黑·白"><strong>宝可梦 黑·白</strong><span>132 条资料</span></a>
 <a href="/entities/works/pokemon-go/" data-entity-filter="pokémon go pokémon go"><strong>Pokémon GO</strong><span>116 条资料</span></a>
-<a href="/entities/works/宝可梦-太阳-月亮/" data-entity-filter="宝可梦 太阳·月亮 宝可梦 太阳·月亮"><strong>宝可梦 太阳·月亮</strong><span>106 条资料</span></a>
-<a href="/entities/works/宝可梦-钻石-珍珠/" data-entity-filter="宝可梦 钻石·珍珠 宝可梦 钻石·珍珠"><strong>宝可梦 钻石·珍珠</strong><span>102 条资料</span></a>
-<a href="/entities/works/宝可梦-x-y/" data-entity-filter="宝可梦 x·y 宝可梦 x·y"><strong>宝可梦 X·Y</strong><span>96 条资料</span></a>
-<a href="/entities/works/宝可梦-金-银/" data-entity-filter="宝可梦 金·银 宝可梦 金·银"><strong>宝可梦 金·银</strong><span>85 条资料</span></a>
+<a href="/entities/works/宝可梦-太阳-月亮/" data-entity-filter="宝可梦 太阳·月亮 宝可梦 太阳·月亮"><strong>宝可梦 太阳·月亮</strong><span>107 条资料</span></a>
+<a href="/entities/works/宝可梦-钻石-珍珠/" data-entity-filter="宝可梦 钻石·珍珠 宝可梦 钻石·珍珠"><strong>宝可梦 钻石·珍珠</strong><span>103 条资料</span></a>
+<a href="/entities/works/宝可梦-x-y/" data-entity-filter="宝可梦 x·y 宝可梦 x·y"><strong>宝可梦 X·Y</strong><span>97 条资料</span></a>
+<a href="/entities/works/宝可梦-金-银/" data-entity-filter="宝可梦 金·银 宝可梦 金·银"><strong>宝可梦 金·银</strong><span>86 条资料</span></a>
 <a href="/entities/works/宝可梦集换式卡牌游戏/" data-entity-filter="宝可梦集换式卡牌游戏 宝可梦集换式卡牌游戏"><strong>宝可梦集换式卡牌游戏</strong><span>65 条资料</span></a>
 <a href="/entities/works/宝可梦-动画系列/" data-entity-filter="宝可梦 动画系列 宝可梦 动画系列"><strong>宝可梦 动画系列</strong><span>62 条资料</span></a>
-<a href="/entities/works/宝可梦-红宝石-蓝宝石/" data-entity-filter="宝可梦 红宝石·蓝宝石 宝可梦 红宝石·蓝宝石"><strong>宝可梦 红宝石·蓝宝石</strong><span>58 条资料</span></a>
-<a href="/entities/works/宝可梦-白金/" data-entity-filter="宝可梦 白金 宝可梦 白金"><strong>宝可梦 白金</strong><span>51 条资料</span></a>
+<a href="/entities/works/宝可梦-红宝石-蓝宝石/" data-entity-filter="宝可梦 红宝石·蓝宝石 宝可梦 红宝石·蓝宝石"><strong>宝可梦 红宝石·蓝宝石</strong><span>59 条资料</span></a>
+<a href="/entities/works/宝可梦-白金/" data-entity-filter="宝可梦 白金 宝可梦 白金"><strong>宝可梦 白金</strong><span>52 条资料</span></a>
 <a href="/entities/works/超梦的逆袭/" data-entity-filter="超梦的逆袭 超梦的逆袭"><strong>超梦的逆袭</strong><span>51 条资料</span></a>
 <a href="/entities/works/宝可梦-心金-魂银/" data-entity-filter="宝可梦 心金·魂银 宝可梦 心金·魂银"><strong>宝可梦 心金·魂银</strong><span>49 条资料</span></a>
-<a href="/entities/works/宝可梦-剑-盾/" data-entity-filter="宝可梦 剑·盾 宝可梦 剑·盾"><strong>宝可梦 剑·盾</strong><span>46 条资料</span></a>
+<a href="/entities/works/宝可梦-剑-盾/" data-entity-filter="宝可梦 剑·盾 宝可梦 剑·盾"><strong>宝可梦 剑·盾</strong><span>47 条资料</span></a>
 <a href="/entities/works/宝可梦/" data-entity-filter="宝可梦 宝可梦"><strong>宝可梦</strong><span>44 条资料</span></a>
-<a href="/entities/works/宝可梦-朱-紫/" data-entity-filter="宝可梦 朱·紫 宝可梦 朱·紫"><strong>宝可梦 朱·紫</strong><span>33 条资料</span></a>
+<a href="/entities/works/宝可梦-朱-紫/" data-entity-filter="宝可梦 朱·紫 宝可梦 朱·紫"><strong>宝可梦 朱·紫</strong><span>34 条资料</span></a>
 <a href="/entities/works/宝可梦-欧米伽红宝石-阿尔法蓝宝石/" data-entity-filter="宝可梦 欧米伽红宝石·阿尔法蓝宝石 宝可梦 欧米伽红宝石·阿尔法蓝宝石"><strong>宝可梦 欧米伽红宝石·阿尔法蓝宝石</strong><span>33 条资料</span></a>
-<a href="/entities/works/洛奇亚爆诞/" data-entity-filter="洛奇亚爆诞 洛奇亚爆诞"><strong>洛奇亚爆诞</strong><span>32 条资料</span></a>
+<a href="/entities/works/洛奇亚爆诞/" data-entity-filter="洛奇亚爆诞 洛奇亚爆诞"><strong>洛奇亚爆诞</strong><span>33 条资料</span></a>
 <a href="/entities/works/宝可梦-黑2-白2/" data-entity-filter="宝可梦 黑2·白2 宝可梦 黑2·白2"><strong>宝可梦 黑2·白2</strong><span>31 条资料</span></a>
 <a href="/entities/works/宝可梦-火红-叶绿/" data-entity-filter="宝可梦 火红·叶绿 宝可梦 火红·叶绿"><strong>宝可梦 火红·叶绿</strong><span>28 条资料</span></a>
-<a href="/entities/works/宝可梦传说-阿尔宙斯/" data-entity-filter="宝可梦传说 阿尔宙斯 宝可梦传说 阿尔宙斯"><strong>宝可梦传说 阿尔宙斯</strong><span>24 条资料</span></a>
-<a href="/entities/works/宝可梦-let-s-go-皮卡丘-let-s-go-伊布/" data-entity-filter="宝可梦 let&#39;s go！皮卡丘·let&#39;s go！伊布 宝可梦 let&#39;s go！皮卡丘·let&#39;s go！伊布"><strong>宝可梦 Let&#39;s Go！皮卡丘·Let&#39;s Go！伊布</strong><span>23 条资料</span></a>
+<a href="/entities/works/宝可梦传说-阿尔宙斯/" data-entity-filter="宝可梦传说 阿尔宙斯 宝可梦传说 阿尔宙斯"><strong>宝可梦传说 阿尔宙斯</strong><span>25 条资料</span></a>
+<a href="/entities/works/宝可梦-let-s-go-皮卡丘-let-s-go-伊布/" data-entity-filter="宝可梦 let&#39;s go！皮卡丘·let&#39;s go！伊布 宝可梦 let&#39;s go！皮卡丘·let&#39;s go！伊布"><strong>宝可梦 Let&#39;s Go！皮卡丘·Let&#39;s Go！伊布</strong><span>24 条资料</span></a>
 <a href="/entities/works/魔法公主明琪桃子/" data-entity-filter="魔法公主明琪桃子 魔法公主明琪桃子"><strong>魔法公主明琪桃子</strong><span>22 条资料</span></a>
 <a href="/entities/works/宝可梦-绿宝石/" data-entity-filter="宝可梦 绿宝石 宝可梦 绿宝石"><strong>宝可梦 绿宝石</strong><span>19 条资料</span></a>
 <a href="/entities/works/宝可拳-pokk-n-tournament/" data-entity-filter="宝可拳 pokkén tournament 宝可拳 pokkén tournament"><strong>宝可拳 POKKÉN TOURNAMENT</strong><span>18 条资料</span></a>
@@ -49,10 +49,10 @@ search: false
 <a href="/entities/works/宝可梦-蓝/" data-entity-filter="宝可梦 蓝 宝可梦 蓝"><strong>宝可梦 蓝</strong><span>14 条资料</span></a>
 <a href="/entities/works/宝可梦圆形竞技场/" data-entity-filter="宝可梦圆形竞技场 宝可梦圆形竞技场"><strong>宝可梦圆形竞技场</strong><span>14 条资料</span></a>
 <a href="/entities/works/名侦探皮卡丘/" data-entity-filter="名侦探皮卡丘 名侦探皮卡丘"><strong>名侦探皮卡丘</strong><span>13 条资料</span></a>
+<a href="/entities/works/pokemon-legends-z-a/" data-entity-filter="pokémon legends z-a pokémon legends z-a"><strong>Pokémon LEGENDS Z-A</strong><span>12 条资料</span></a>
 <a href="/entities/works/宝可梦-水晶版/" data-entity-filter="宝可梦 水晶版 宝可梦 水晶版"><strong>宝可梦 水晶版</strong><span>12 条资料</span></a>
 <a href="/entities/works/宝可梦竞技场/" data-entity-filter="宝可梦竞技场 宝可梦竞技场"><strong>宝可梦竞技场</strong><span>12 条资料</span></a>
 <a href="/entities/works/漫画初探物语/" data-entity-filter="漫画初探物语 漫画初探物语"><strong>漫画初探物语</strong><span>12 条资料</span></a>
-<a href="/entities/works/pokemon-legends-z-a/" data-entity-filter="pokémon legends z-a pokémon legends z-a"><strong>Pokémon LEGENDS Z-A</strong><span>11 条资料</span></a>
 <a href="/entities/works/pokemon-wonder/" data-entity-filter="pokémon wonder pokémon wonder"><strong>Pokémon WONDER</strong><span>11 条资料</span></a>
 <a href="/entities/works/宝可梦-星期天/" data-entity-filter="宝可梦☆星期天 宝可梦☆星期天"><strong>宝可梦☆星期天</strong><span>11 条资料</span></a>
 <a href="/entities/works/宝可乐园-关东/" data-entity-filter="宝可乐园 关东 宝可乐园 关东"><strong>宝可乐园 关东</strong><span>10 条资料</span></a>

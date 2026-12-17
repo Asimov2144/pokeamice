@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦 X·Y</h2>
-    <span>96 篇文章 · 2026 / 2025 / 2023 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013</span>
+    <span>97 篇文章 · 2026 / 2025 / 2023 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -20,6 +20,12 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
+  <p>2026 · scan_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）</p>
+  <h3><a href="/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/">宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流</a></h3>
+  <span>GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学</span>
+</article>
+
+<article class="resource-network-card">
   <p>2026 · interview_translation · 【ポケモン30周年記念コラム】最終回！ポケモンと歩いた30年を振り返る（1996年～2026年）ポケモンゲーム史の総まとめと『スカーレット・バイオレット』～第10世代『ウインド・ウェーブ』</p>
   <h3><a href="/翻译/interview-dengeki-30th-ep17-1996-2026-finale/">与宝可梦同行的30年 第17回（最终回）【1996～2026年】宝可梦游戏史总回顾与《朱·紫》～第10世代《风·浪》</a></h3>
   <span>全17回、逾13万字宝可梦30周年纪念连载专栏完结篇：按GB、GBA、DS、3DS至Switch五大主机世代总览1996至2024年游戏史，补全《阿尔宙斯》《朱·紫》至《LEGENDS Z-A》《Pokopia》与第10世代《风·浪》的最新篇章。</span>
@@ -237,12 +243,6 @@ search: false
 
 <article class="resource-network-card">
   <p>2016 · interview_translation</p>
-  <h3><a href="/developer-interviews/pokemon-recruit/interview-pokemon-recruit-staff-furutani/">宝可梦公司官方员工特写03 古谷翔：App事业部——知识与崭新点子，皆是创造宝可梦未来的武器</a></h3>
-  <span>宝可梦 App 事业部古谷翔谈入职契机、跨部门业务与团队协作。</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2016 · interview_translation</p>
   <h3><a href="/developer-interviews/pokemon-recruit/interview-pokemon-recruit-staff-yoshihara/">宝可梦公司官方员工特写02 吉原有香：品牌管理部——发掘足以与皮卡丘比肩的代表性宝可梦</a></h3>
   <span>品牌管理部吉原有香谈周边监修与培育新代表性宝可梦的目标。</span>
 </article>
@@ -266,6 +266,18 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2016 · interview_translation</p>
+  <h3><a href="/developer-interviews/pokemon-recruit/interview-pokemon-recruit-staff-furutani/">宝可梦公司官方员工特写03 古谷翔：App事业部——知识与崭新点子，皆是创造宝可梦未来的武器</a></h3>
+  <span>宝可梦 App 事业部古谷翔谈入职契机、跨部门业务与团队协作。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2015 · interview_translation · 研究開発部、始動！「“難しい”を解決し、“作り込みたい”を実現する」</p>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-rnd-launch-taya-mi/">GAME FREAK 招聘网站 2015：研究开发部 S.T. 与 M.I. 谈成立经过与目标</a></h3>
+  <span>GAME FREAK研究开发部部长S.T.与程序员M.I.谈成立经过、技术目标与人才期望。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2015 · interview_translation · 私がゲームフリークに入った理由 プログラマー編</p>
   <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-programmers/">GAME FREAK 官方专访：我加入游戏狂想的理由（程序员篇：Y.I. × M.K.）</a></h3>
   <span>两位2014年度社招入职的年轻程序员，畅谈加入GAME FREAK的理由与今后愿景。</span>
@@ -281,12 +293,6 @@ search: false
   <p>2015 · interview_translation · 私がゲームフリークに入った理由 グラフィックデザイナー編</p>
   <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designers/">GAME FREAK 官方专访：我加入游戏狂想的理由（图形设计师篇：T.W. × A.I. × T.A.）</a></h3>
   <span>近一年来，履历各异的创作者纷纷加入图形部门。他们为何选择GAME FREAK？</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2015 · interview_translation · 研究開発部、始動！「“難しい”を解決し、“作り込みたい”を実現する」</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-rnd-launch-taya-mi/">GAME FREAK 招聘网站 2015：研究开发部 S.T. 与 M.I. 谈成立经过与目标</a></h3>
-  <span>GAME FREAK研究开发部部长S.T.与程序员M.I.谈成立经过、技术目标与人才期望。</span>
 </article>
 
 <article class="resource-network-card">
@@ -596,5 +602,5 @@ search: false
 </article>
 
   </section>
-
+  
 </section>
