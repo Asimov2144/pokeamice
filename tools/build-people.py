@@ -744,7 +744,9 @@ PORTRAITS = [
     dict(name="谷博行", year=2021, main=True, box=(88, 46, 84, 84), src=_IA + "2021-gamefreak-crosstalk-planner/member-ht.jpg", source="GAME FREAK 採用 Crosstalk「プランナー対談」2021 member-ht", post="2021-12-27-interview-gamefreak-crosstalk-planner"),
     dict(name="T.K.（程序员）", year=2021, main=True, box=(93, 48, 103, 103), src=_IA + "gamefreak-crosstalk-new-programmer/member-tk.jpg", source="GAME FREAK 採用 Crosstalk「新卒プログラマ対談」2021 member-tk", post="2021-12-27-interview-gamefreak-crosstalk-new-programmer"),
     dict(name="M.I.", main=False, box=(460, 55, 107, 107), src=_IA + "gamefreak-recruit-mi/mv.webp", source="GAME FREAK 採用 社員インタビュー M.I.", post="2021-12-27-interview-gamefreak-recruit-designer-mi"),
-    dict(name="F.K.", main=False, box=(176, 50, 127, 127), src=_IA + "gamefreak-recruit-fk/img-01.jpg", source="GAME FREAK 採用 社員インタビュー F.K.", post="2021-12-27-interview-gamefreak-recruit-concept-artist-fk"),
+    # 2026-12-18: this F.K. (new graduate of 2016, concept art and character design) is 橘高文美恵 - the initials, the
+    # year and the job agree with the art-book interview, and the site owner confirmed it. The 2013 F.K. above is someone else.
+    dict(name="橘高文美恵", year=2019, main=True, box=(176, 50, 127, 127), src=_IA + "gamefreak-recruit-fk/img-01.jpg", source="GAME FREAK 採用 社員インタビュー F.K.（2016 年应届入职的设计师；官方只署缩写，缩写、入职年份与职务均与橘高文美恵相符）", post="2021-12-27-interview-gamefreak-recruit-concept-artist-fk"),
     dict(name="R.M.", main=False, box=(349, 73, 99, 99), src=_IA + "gamefreak-recruit-rm/mv.webp", source="GAME FREAK 採用 社員インタビュー R.M.", post="2021-12-27-interview-gamefreak-recruit-planner-rm"),
     dict(name="K.F.", year=2019, main=True, box=(282, 104, 92, 92), src=_IA + "gamefreak-recruit-kf/mv.webp", source="GAME FREAK 採用 社員インタビュー K.F.", post="2021-12-27-interview-gamefreak-recruit-planner-kf"),
     dict(name="E.K.", year=2019, main=True, box=(320, 77, 113, 113), src=_IA + "gamefreak-recruit-ek/mv.webp", source="GAME FREAK 採用 社員インタビュー E.K.", post="2021-12-27-interview-gamefreak-recruit-designer-ek"),

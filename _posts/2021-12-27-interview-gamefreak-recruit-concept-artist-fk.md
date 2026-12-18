@@ -33,7 +33,7 @@ workflow:
   proofreading: manual-verified
 entities:
   people:
-  - F.K.
+  - 橘高文美恵
   works:
   - 宝可梦 究极之日·究极之月
   organizations:
