@@ -11,7 +11,8 @@
     - links are short links (docs.pokeamice.com/s/<code>, _plugins/short_links.rb: #8 is §8, #p2
       is scan page 2) unless the reader turns them off in the dialog;
     - the quote card: a PNG drawn on a canvas - the article's cover, the speaker's portrait with
-      the name and date, the passage, the question it answered, the
+      the name and date, the passage with the pictures the selection ran over where they stand in
+      it (picturesIn; the gallery's pictures included, see loadOpen), the question it answered, the
       original wording if wanted, the speaker, and the full reference - to save, copy or share;
       with "二维码" on, the short link as a QR code in its foot (qrMatrix, written here);
     - §N links on every turn and paragraph, and the errata report (a prefilled GitHub issue) -
@@ -33,7 +34,7 @@
     cite: "引用", copyQuote: "引用をコピー", card: "引用画像", link: "リンク",
     copyFail: "コピーできませんでした。長押しでコピーしてください", copied: "コピーしました", copiedSrc: "出典付きでコピーしました", linkCopied: "リンクをコピーしました",
     copy: "コピー", download: "保存", copyImg: "画像をコピー", share: "共有", imgCopied: "画像をコピーしました",
-    question: "質問", original: "原文", dark: "ダーク", cover: "カバー", face: "顔写真", url: "URL", autoCopy: "長い文をコピーするとき出典を付ける",
+    question: "質問", original: "原文", dark: "ダーク", cover: "カバー", face: "顔写真", pics: "図版", url: "URL", autoCopy: "長い文をコピーするとき出典を付ける",
     shortPref: "短縮リンクを使う", qr: "QRコード", copyLink: "リンクをコピー",
     whole: "段落全体", onlyText: "出典なし", textCopied: "出典なしでコピーしました", formats: "引用形式", save: "保存",
     close: "閉じる", excerpt: "抜粋", q: "Q", wholeTurn: "原文（段落全体）", accessed: "閲覧",
@@ -45,7 +46,7 @@
     cite: "引用", copyQuote: "复制引文", card: "引文图", link: "链接",
     copyFail: "没能复制，请长按文字手动复制", copied: "已复制", copiedSrc: "已复制 · 附出处", linkCopied: "已复制链接",
     copy: "复制", download: "下载", copyImg: "复制图片", share: "分享", imgCopied: "已复制图片",
-    question: "提问", original: "原文", dark: "深色", cover: "封面", face: "头像", url: "网址", autoCopy: "复制长段文字时附上出处",
+    question: "提问", original: "原文", dark: "深色", cover: "封面", face: "头像", pics: "配图", url: "网址", autoCopy: "复制长段文字时附上出处",
     shortPref: "用短链接", qr: "二维码", copyLink: "复制链接",
     whole: "整段", onlyText: "去掉出处", textCopied: "已复制 · 不带出处", formats: "引用格式", save: "保存图片",
     close: "关闭", excerpt: "节选", q: "问", wholeTurn: "原文 · 整段", accessed: "引用日期",
@@ -57,7 +58,7 @@
 
   /* ---------------------------------------------------------------- settings */
   var KEY = "pa-cite";
-  var prefs = { copy: true, style: "gbt", q: true, orig: false, dark: false, short: true, qr: false, url: true, cover: true, face: true };
+  var prefs = { copy: true, style: "gbt", q: true, orig: false, dark: false, short: true, qr: false, url: true, cover: true, face: true, pics: true };
   try { var saved = JSON.parse(localStorage.getItem(KEY) || "{}"); for (var k in saved) if (k in prefs) prefs[k] = saved[k]; } catch (e) {}
   function savePrefs() { try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {} }
 
@@ -261,6 +262,93 @@
   }
   function isQuestion(block) { return block.classList.contains("ed-turn--question") || block.classList.contains("speaker-is-question"); }
 
+  /*
+    The pictures inside a passage (the quote card sets them where they stand in the text). A picture
+    counts when the selection runs right over it - text, picture, text, or a selection dragged past
+    a picture at either end - and the page is showing it. Not the article's opening picture (that is
+    the card's cover), not a whole scanned page (the scan reader's plates), not an icon or an emoji.
+  */
+  var PIC_SKIP = ".ed-hero, .sc-plate, .sc-region__crop--plate, .cite-dlg, .cite-bar, .cf-panel, [aria-hidden='true'], [hidden]";
+  var SCAN_PAGE = /\/scan-archive\/[^?#]*\/pages\//;
+  var BODY_SEL = ROOT_SEL.replace(", .ed-article", ""); // the reading text itself: not the header's portraits, not the lists after it
+  function holds(range, node) {
+    var r = document.createRange();
+    r.selectNode(node);
+    return range.compareBoundaryPoints(Range.START_TO_START, r) <= 0 && range.compareBoundaryPoints(Range.END_TO_END, r) >= 0;
+  }
+  function picturesIn(range, scope) {
+    var out = [];
+    Array.prototype.forEach.call(scope.querySelectorAll("img"), function (im) {
+      if (!range.intersectsNode(im) || !holds(range, im) || !im.closest(BODY_SEL) || im.closest(PIC_SKIP)) return;
+      var src = im.currentSrc || im.src || "";
+      if (!src || SCAN_PAGE.test(src) || !im.getClientRects().length) return;
+      var box = im.getBoundingClientRect();
+      if (im.complete && im.naturalWidth && (box.width < 60 || box.height < 40)) return; // drawn as an icon
+      var fig = im.closest("figure"), capEl = fig && fig.querySelector("figcaption"), cap = "";
+      if (capEl) {
+        var c = capEl.cloneNode(true);
+        Array.prototype.forEach.call(c.querySelectorAll(".ed-figcap-orig, " + NOISE), function (n) { n.remove(); });
+        cap = clean(c.textContent);
+      }
+      out.push({ el: im, src: src, cap: cap, capEl: cap ? capEl : null, shared: !!cap && fig.querySelectorAll("img").length > 1, im: null });
+    });
+    return out;
+  }
+  // how many lines of the selected text of `cell` come before `node`
+  function linesBefore(range, cell, node) {
+    var r = document.createRange(), at = document.createRange();
+    r.selectNodeContents(cell);
+    if (range.compareBoundaryPoints(Range.START_TO_START, r) > 0) r.setStart(range.startContainer, range.startOffset);
+    at.selectNode(node);
+    if (r.compareBoundaryPoints(Range.START_TO_START, at) >= 0) return 0;
+    r.setEnd(at.startContainer, at.startOffset);
+    var t = fragText(r.cloneContents());
+    return t ? t.split("\n").length : 0;
+  }
+  // Each part that has pictures gets a flow: [{text}, {pics}, {text}…]. A picture inside the part's
+  // own text goes after the paragraph it sits in; one between two turns after the turn before it.
+  // Its caption, where the text holds it as a line of its own, leaves the text and goes under the picture.
+  function placePictures(range, parts, shots) {
+    var plan = parts.map(function () { return { before: [], at: {}, drop: {}, after: [] }; });
+    shots.forEach(function (s) {
+      var k = -1, inside = false;
+      parts.forEach(function (p, i) {
+        if (inside) return;
+        if (p.cell && p.cell.contains(s.el)) { k = i; inside = true; return; }
+        var a = p.block || p.cell;
+        if (a && (a.compareDocumentPosition(s.el) & Node.DOCUMENT_POSITION_FOLLOWING)) k = i;
+      });
+      if (k < 0) { plan[0].before.push(s); return; }
+      if (!inside) { plan[k].after.push(s); return; }
+      var cell = parts[k].cell, lines = parts[k].text.split("\n");
+      var n = Math.min(linesBefore(range, cell, s.el), lines.length);
+      (plan[k].at[n] = plan[k].at[n] || []).push(s);
+      if (!s.capEl || !cell.contains(s.capEl) || !range.intersectsNode(s.capEl)) return;
+      var from = linesBefore(range, cell, s.capEl), own = fullText(s.capEl).split("\n");
+      var same = holds(range, s.capEl) && own.every(function (l, j) { return lines[from + j] === l; });
+      if (same) own.forEach(function (l, j) { plan[k].drop[from + j] = true; });
+      else s.cap = ""; // the text keeps what it has of the caption
+    });
+    parts.forEach(function (p, i) {
+      var pl = plan[i];
+      if (!pl.before.length && !pl.after.length && !Object.keys(pl.at).length) return;
+      var flow = [], buf = [], lines = p.text.split("\n");
+      function pics(list) {
+        if (!list || !list.length) return;
+        if (buf.length) { flow.push({ text: buf.join("\n") }); buf = []; }
+        var last = flow[flow.length - 1];
+        if (last && last.pics) last.pics = last.pics.concat(list); else flow.push({ pics: list.slice() });
+      }
+      pics(pl.before);
+      if (flow.length) flow[0].lead = true; // ahead of the turn, not inside it: the card sets it above the speaker's name
+      lines.forEach(function (l, j) { pics(pl.at[j]); if (!pl.drop[j]) buf.push(l); });
+      pics(pl.at[lines.length]);
+      if (buf.length) { flow.push({ text: buf.join("\n") }); buf = []; }
+      pics(pl.after);
+      p.flow = flow;
+    });
+  }
+
   // the passage, turn by turn: [{text, speaker, q, block}], plus where it is and what it answers
   var SENT_END = /[。！？!?…」』”）).]$/;
   function cuts(p, cell) {
@@ -285,23 +373,27 @@
         // a numbered prose paragraph (see paragraphLinks) is its own cell, not a turn
         var cell = b.classList.contains("prose-segment-block") ? b : b.querySelector(".ed-trans, .parallel-text__cell--translation");
         var text = cell ? clipText(range, cell) : "";
-        parts.push(cuts({ text: text, speaker: speakerOf(b), q: isQuestion(b), block: b }, cell));
+        parts.push(cuts({ text: text, speaker: speakerOf(b), q: isQuestion(b), block: b, cell: cell }, cell));
       });
       // the original view hides the translation: quote what the reader actually selected
       if (!parts.some(function (p) { return p.text; })) {
         lang = "original";
         parts.forEach(function (p) {
           var cell = p.block.querySelector(".ed-orig, .parallel-text__cell--original");
-          p.text = clipText(range, cell || p.block);
-          cuts(p, cell || p.block);
+          p.cell = cell || p.block;
+          p.text = clipText(range, p.cell);
+          cuts(p, p.cell);
         });
       }
     } else {
       var t = clipText(range, root);
-      if (t) parts.push(cuts({ text: t, speaker: "", q: false, block: null }, null));
+      if (t) parts.push(cuts({ text: t, speaker: "", q: false, block: null, cell: root }, null));
     }
     parts = parts.filter(function (p) { return p.text; });
     if (!parts.length) return null;
+    // the pictures the selection runs over, each where it stands in the passage
+    var shots = picturesIn(range, scope);
+    if (shots.length) placePictures(range, parts, shots);
 
     var first = parts[0].block;
     var anchor = first ? first.id : "";
@@ -341,7 +433,7 @@
     parts.forEach(function (p) { if (!p.q && p.speaker && speakers.indexOf(p.speaker) < 0) speakers.push(p.speaker); });
     return {
       parts: parts, speakers: speakers, anchor: anchor, context: context, page: page, lang: lang,
-      original: original, originalPartial: partial,
+      original: original, originalPartial: partial, pics: shots,
       hasBlocks: blocks.some(function (b) { return !b.classList.contains("prose-segment-block"); })
     };
   }
@@ -353,11 +445,17 @@
     return q.parts.map(function (p, i) {
       var who = p.q ? (p.speaker || interviewer || T.q) : p.speaker;
       var t = p.text;
-      if (marks && i === 0 && p.head) t = "……" + t;
-      if (marks && i === last && p.tail) t = t.replace(/[，、,;；:：\s]+$/, "") + "……";
+      // with pictures in the part, the same text in the pieces the pictures part it into
+      var flow = p.flow ? p.flow.map(function (f) { return f.pics ? f : { text: f.text }; }) : null;
+      var words = flow ? flow.filter(function (f) { return !f.pics; }) : [];
+      if (marks && i === 0 && p.head) { t = "……" + t; if (words.length) words[0].text = "……" + words[0].text; }
+      if (marks && i === last && p.tail) {
+        t = t.replace(/[，、,;；:：\s]+$/, "") + "……";
+        if (words.length) words[words.length - 1].text = words[words.length - 1].text.replace(/[，、,;；:：\s]+$/, "") + "……";
+      }
       var label = multi && who && who !== prev ? who : "";
       prev = who;
-      return { label: label, text: t };
+      return { label: label, text: t, flow: flow };
     });
   }
   function quoteBody(q, marks) {
@@ -653,6 +751,7 @@
           '<div class="cite-card__opts" role="group">' +
             '<button type="button" class="cite-chip" data-opt="face" aria-pressed="false" hidden>' + T.face + "</button>" +
             '<button type="button" class="cite-chip" data-opt="cover" aria-pressed="false" hidden>' + T.cover + "</button>" +
+            '<button type="button" class="cite-chip" data-opt="pics" aria-pressed="false" hidden>' + T.pics + "</button>" +
             '<button type="button" class="cite-chip" data-opt="q" aria-pressed="false">' + T.question + "</button>" +
             '<button type="button" class="cite-chip" data-opt="orig" aria-pressed="false">' + T.original + "</button>" +
             '<button type="button" class="cite-chip" data-opt="dark" aria-pressed="false">' + T.dark + "</button>" +
@@ -1134,15 +1233,42 @@
   /*
     The pictures. A card is recognised by its picture before a word of it is read, so each one stands
     with the fact it shows: a speaker's portrait beside the name (the portrait nearest the entry's
-    year), the article's cover across the top, or whole beside the article's title. Only pictures of
-    this origin: one from a host without CORS would lock the canvas against export.
+    year), the article's cover across the top, or whole beside the article's title, and the passage's
+    own pictures where they stand in it. Portraits and covers only from this origin: a picture from
+    another host, drawn as it is, would lock the canvas against export. The passage's pictures may
+    also come from the gallery (loadOpen).
   */
   var pics = {};
-  function loadPic(src) {
+  /*
+    Hosts other than this one whose pictures may be drawn. The gallery's bucket answers a request
+    that names its origin with Access-Control-Allow-Origin, but the CDN in front of it keeps the
+    first answer it saw for an address, for a year: a page showing the picture asks without an
+    origin, so the copy the CDN holds has no such header and a second, cross-origin request for
+    the same address is refused. The CDN keys its copies by the whole address, so the card asks
+    for the picture under an address of its own (?cite=1) that is only ever requested this way.
+    Any other host: its pictures are left off the card.
+  */
+  var OPEN_HOSTS = ["gallery.pokeamice.com"];
+  // fetched as data and drawn from a blob, which never locks the canvas
+  function loadOpen(u) {
+    var ask = u.origin + u.pathname + u.search + (u.search ? "&" : "?") + "cite=1";
+    if (!pics[u.href]) pics[u.href] = fetch(ask, { mode: "cors", credentials: "omit" })
+      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.blob(); })
+      .then(function (b) {
+        return new Promise(function (res) {
+          var im = new Image(), at = URL.createObjectURL(b);
+          im.onload = function () { res(im); };
+          im.onerror = function () { URL.revokeObjectURL(at); res(null); };
+          im.src = at;
+        });
+      }).catch(function () { return null; });
+    return pics[u.href];
+  }
+  function loadPic(src, open) {
     if (!src) return Promise.resolve(null);
     var u;
     try { u = new URL(src, location.href); } catch (e) { return Promise.resolve(null); }
-    if (u.origin !== location.origin) return Promise.resolve(null);
+    if (u.origin !== location.origin) return open && OPEN_HOSTS.indexOf(u.hostname) >= 0 ? loadOpen(u) : Promise.resolve(null);
     if (!pics[u.href]) pics[u.href] = new Promise(function (res) {
       var im = new Image();
       im.onload = function () { im.paWide = ownStrip(im); res(im); };
@@ -1197,6 +1323,19 @@
     return Promise.all(names.slice(0, 12).map(function (n) {
       return loadPic(faceSrc(n)).then(function (im) { if (im) out[n] = im; });
     })).then(function () { return out; });
+  }
+  // The passage's own pictures: each shot gets its image, or none - a picture that will not load, comes
+  // from a host that does not allow it, or is too small to be more than an ornament is simply not on
+  // the card. Resolves to how many there are.
+  var MAX_SHOTS = 9;
+  function loadShots(q) {
+    var list = (q.pics || []).slice(0, MAX_SHOTS);
+    return Promise.all(list.map(function (s) {
+      var late = new Promise(function (res) { setTimeout(function () { res(null); }, 8000); });
+      return Promise.race([loadPic(s.src, true), late]).then(function (im) {
+        s.im = im && Math.min(im.naturalWidth, im.naturalHeight) >= 96 ? im : null;
+      });
+    })).then(function () { return list.filter(function (s) { return s.im; }).length; });
   }
 
   // a paragraph whose last line holds a word or two is set a little narrower, in as many lines
@@ -1298,25 +1437,67 @@
     var dots = !orig && ctx.measureText("…").actualBoundingBoxAscent < 14 && ctx.measureText("⋯").actualBoundingBoxAscent > 14; // … drawn on the baseline
     // one paragraph may be narrowed for a fuller last line; several have to share a right edge, so
     // there only a stray character or two is pulled down
-    var paras = tt.length > 1 || /\n/.test(tt[0].text);
+    /*
+      The passage's own pictures stand where the article has them: whole, never cut, as wide as the
+      text allows and no more than half again their own size. Pictures that follow one another share
+      a row at one height (up to three; four make two pairs). A caption, if the article gave one,
+      goes under its picture in the small grey of the card.
+    */
+    var cover = o.cover, GUT = 16;
+    if (o.shots && cover && (q.pics || []).some(function (s) { return s.im === cover; })) cover = null; // it is in the passage already
+    var shown = o.shots ? (q.pics || []).filter(function (s) { return s.im; }).length : 0;
+    function picRows(list) {
+      var ims = list.filter(function (s) { return s.im; }), per = ims.length === 4 ? 2 : 3, out = [];
+      for (var a = 0; a < ims.length; a += set.length) {
+        // as many to a row as leaves them worth looking at: wide pictures side by side come out as slivers
+        for (var take = Math.min(per, ims.length - a); take > 0; take--) {
+          // a card with many pictures keeps each a little lower, or it runs to several screens
+          var set = ims.slice(a, a + take), sum = 0, most = take > 1 ? 520 : shown > 2 ? 600 : 720;
+          set.forEach(function (s) { sum += s.im.naturalWidth / s.im.naturalHeight; most = Math.min(most, s.im.naturalHeight * 1.5); });
+          var h = Math.round(Math.min((tw - GUT * (take - 1)) / sum, most));
+          if (take === 1 || h >= 220) break;
+        }
+        out.push({ h: h, cells: set.map(function (s) { return { s: s, w: Math.round(h * s.im.naturalWidth / s.im.naturalHeight) }; }) });
+      }
+      var one = ims.filter(function (s) { return s.shared && s.cap; })[0];
+      if (one && out.length) out[out.length - 1].cap = one.cap; // one caption for the group
+      return out;
+    }
+    // each turn as what follows what: words, pictures, words. Without pictures, the words as they were.
+    var flows = tt.map(function (t) {
+      var fl = o.shots && t.flow ? t.flow.map(function (f) { return f.pics ? { pics: picRows(f.pics), lead: f.lead } : f; })
+        .filter(function (f) { return f.pics ? f.pics.length : f.text; }) : [];
+      return fl.some(function (f) { return f.pics; }) ? fl : [{ text: t.text }];
+    });
+    var paras = flows.reduce(function (sum, fl) {
+      return sum + fl.reduce(function (c, f) { return c + (f.pics ? 0 : f.text.split("\n").length); }, 0);
+    }, 0) > 1;
     for (var i = several ? 2 : 0; i < SIZES.length; i++) {
       qs = SIZES[i][0];
       rows = [];
       n = 0;
       tt.forEach(function (t, k) {
         if (k > 0) rows.push(null);
+        function shots(f) { f.pics.forEach(function (row) { rows.push({ pic: row }); n += 2; }); }
+        var lead = flows[k][0].lead ? flows[k][0] : null;
+        if (lead) shots(lead);
         if (t.label) rows.push({ label: t.label });
         var asked = q.parts[k].q, m = asked ? null : marksFor(t.text), from = rows.length;
         ctx.font = fontOf(asked);
-        var said = dots ? t.text.replace(/…/g, "⋯") : t.text, ls = wrapEven(ctx, said, tw, qs * EM, paras ? qs * 3.2 : 0);
-        var stand = paras || ls.length > 1; // a line on its own has nothing to stand in from
-        if (!stand) ls = wrapEven(ctx, said, tw);
-        ls.forEach(function (l, at) {
-          if (l === null) { rows.push(null); return; }
-          rows.push({ line: l, q: asked, m: m, ind: stand && (!at || ls[at - 1] === null) });
-          n++;
+        flows[k].forEach(function (f) {
+          if (f === lead) return;
+          if (f.pics) { shots(f); return; }
+          var said = dots ? f.text.replace(/…/g, "⋯") : f.text, ls = wrapEven(ctx, said, tw, qs * EM, paras ? qs * 3.2 : 0);
+          var stand = paras || ls.length > 1; // a line on its own has nothing to stand in from
+          if (!stand) ls = wrapEven(ctx, said, tw);
+          ls.forEach(function (l, at) {
+            if (l === null) { rows.push(null); return; }
+            rows.push({ line: l, q: asked, m: m, ind: stand && (!at || ls[at - 1] === null) });
+            n++;
+          });
         });
-        if (m && rows.length > from) { rows[from].before = m[0]; rows[rows.length - 1].after = m[1]; }
+        var said = rows.slice(from).filter(function (r) { return r && r.line; });
+        if (m && said.length) { said[0].before = m[0]; said[said.length - 1].after = m[1]; }
       });
       if (n <= SIZES[i][1]) break;
     }
@@ -1325,20 +1506,21 @@
       if (rows[ri] && rows[ri].line && ++seen > 24) { cut = true; break; }
       kept.push(rows[ri]);
     }
-    while (kept.length && (!kept[kept.length - 1] || kept[kept.length - 1].label)) kept.pop();
+    // nothing trails the last words of a passage that was cut short, a picture included
+    while (kept.length && (!kept[kept.length - 1] || kept[kept.length - 1].label || (cut && kept[kept.length - 1].pic))) kept.pop();
     if (cut && kept.length) { var end = kept[kept.length - 1]; end.line = end.line.replace(/[\s、，。,.]*.{0,2}$/, "") + (dots ? "⋯⋯" : "……"); end.after = end.m && end.m[1]; }
 
     // a landscape cover opens the card, lower over a long passage
-    var fit = o.cover ? coverFit(o.cover) : "", cw = 0, ch = 0;
+    var fit = cover ? coverFit(cover) : "", cw = 0, ch = 0;
     if (fit === "band") {
-      var bh = Math.round(Math.min(W * o.cover.naturalHeight / o.cover.naturalWidth, n > 10 ? 420 : 540));
-      picture(o.cover, 0, 0, W, bh);
+      var bh = Math.round(Math.min(W * cover.naturalHeight / cover.naturalWidth, n > 10 ? 420 : 540));
+      picture(cover, 0, 0, W, bh);
       y = bh + 68;
     } else if (fit === "plate") {
       // any other cover stands whole beside the article's title
-      var pk = Math.min(300 / o.cover.naturalWidth, (several || !who.length ? 240 : 380) / o.cover.naturalHeight, 1.5);
-      cw = Math.round(o.cover.naturalWidth * pk);
-      ch = Math.round(o.cover.naturalHeight * pk);
+      var pk = Math.min(300 / cover.naturalWidth, (several || !who.length ? 240 : 380) / cover.naturalHeight, 1.5);
+      cw = Math.round(cover.naturalWidth * pk);
+      ch = Math.round(cover.naturalHeight * pk);
     }
     var beside = tw - (cw ? cw + 48 : 0); // the width left of the cover
 
@@ -1348,9 +1530,34 @@
       y = put(lines(q.context.text, "400 28px " + SANS, tw, 4), P, y + 36, "400 28px " + SANS, 28, 1.55, C.soft) + 36;
     }
 
-    var lh = qs >= 54 ? 1.5 : 1.62;
+    var lh = qs >= 54 ? 1.5 : 1.62, CAPTION = "400 22px " + SANS;
     kept.forEach(function (r, ri) {
       if (r === null) { y += qs * (kept[ri + 1] && kept[ri + 1].label ? 0.8 : 0.3); return; }
+      if (r.pic) {
+        var prev = kept[ri - 1], next = kept[ri + 1], x = P, under = 0, solo = r.pic.cells.length === 1;
+        if (prev && prev.line) y += qs * 0.35; // as far from the words above as from the words below
+        r.pic.cells.forEach(function (c) {
+          ops.push(["pic", c.s.im, 0, 0, c.s.im.naturalWidth, c.s.im.naturalHeight, x, y, c.w, r.pic.h]);
+          ops.push(["edge", x, y, c.w, r.pic.h, C.rule]);
+          if (c.s.cap && !c.s.shared) {
+            // beside other pictures a caption has its picture's width: one that will not fit there is left out
+            ctx.font = CAPTION;
+            var cl = clamp(ctx, wrap(ctx, c.s.cap, solo ? Math.max(c.w, Math.min(tw, 520)) : c.w), 2);
+            if (solo || !cl.cut) {
+              put(cl.lines, x, y + r.pic.h + 10, CAPTION, 22, 32 / 22, C.faint);
+              under = Math.max(under, 10 + cl.lines.length * 32);
+            }
+          }
+          x += c.w + GUT;
+        });
+        if (r.pic.cap) {
+          var gl = lines(r.pic.cap, CAPTION, tw, 2);
+          put(gl, P, y + r.pic.h + 10, CAPTION, 22, 32 / 22, C.faint);
+          under = 10 + gl.length * 32;
+        }
+        y += r.pic.h + under + (next && next.pic ? GUT : ri < kept.length - 1 ? qs * 0.65 : 0);
+        return;
+      }
       if (r.label) {
         var f = faces[r.label], s = 64;
         if (f) portrait(f, P, y, s);
@@ -1366,7 +1573,7 @@
       setLine(ctx, ops, r.line, P + (r.ind ? qs * EM : 0), y + qs, fontOf(r.q), qs, r.q ? C.soft : C.ink, r.before, r.after, C.mark);
       y += qs * lh;
     });
-    y -= qs * (lh - 1.2);
+    if (!(kept.length && kept[kept.length - 1].pic)) y -= qs * (lh - 1.2);
     if (cut) { text(T.excerpt, W - P, y + 26, "500 22px " + SANS, C.faint, "right"); y += 30; }
 
     // the original wording
@@ -1414,7 +1621,7 @@
         top = y + foot - ch;
         if (panel - top < 56) { foot = Math.max(sh, ch); top = y; }
       }
-      picture(o.cover, W - P - cw, top, cw, ch);
+      picture(cover, W - P - cw, top, cw, ch);
       ops.push(["edge", W - P - cw, top, cw, ch, C.rule]); // a white page needs its edge on a pale card
       y += foot;
     } else y += sh;
@@ -1511,14 +1718,20 @@
     if (!dlgQuote) return;
     var seq = ++renderSeq;
     dlg.querySelector(".cite-card__stage").classList.add("is-busy");
-    ["q", "orig", "dark", "qr", "url", "cover", "face"].forEach(function (k) { dlg.querySelector("[data-opt='" + k + "']").setAttribute("aria-pressed", prefs[k] ? "true" : "false"); });
+    ["q", "orig", "dark", "qr", "url", "cover", "face", "pics"].forEach(function (k) { dlg.querySelector("[data-opt='" + k + "']").setAttribute("aria-pressed", prefs[k] ? "true" : "false"); });
     var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
-    Promise.all([ready, loadLogo(), loadCover(), loadFaces(dlgQuote)]).then(function (got) {
+    Promise.all([ready, loadLogo(), loadCover(), loadFaces(dlgQuote), loadShots(dlgQuote)]).then(function (got) {
       if (seq !== renderSeq || !dlgQuote) return;
       dlg.querySelector("[data-opt='cover']").hidden = !got[2];
       dlg.querySelector("[data-opt='face']").hidden = !Object.keys(got[3]).length;
-      var cv = drawCard(dlgQuote, { q: prefs.q, orig: prefs.orig, dark: prefs.dark, url: prefs.url, qr: prefs.qr && prefs.short && !!D.short,
-        cover: prefs.cover ? got[2] : null, face: prefs.face, faces: got[3] });
+      dlg.querySelector("[data-opt='pics']").hidden = !got[4];
+      var opts = { q: prefs.q, orig: prefs.orig, dark: prefs.dark, url: prefs.url, qr: prefs.qr && prefs.short && !!D.short,
+        cover: prefs.cover ? got[2] : null, face: prefs.face, faces: got[3], shots: prefs.pics && got[4] > 0 };
+      var cv = drawCard(dlgQuote, opts);
+      // a picture that locked the canvas after all (its address led to another host): the card without them
+      if (opts.shots) {
+        try { cv.getContext("2d").getImageData(0, 0, 1, 1); } catch (e) { opts.shots = false; cv = drawCard(dlgQuote, opts); }
+      }
       encode(cv, function (blob) {
         if (!blob || seq !== renderSeq) return;
         cardBlob = blob;
