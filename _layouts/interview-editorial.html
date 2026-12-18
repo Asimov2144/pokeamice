@@ -519,6 +519,21 @@ kept on the turns even though the presentation around them is new.
               marks opened onto nothing. A note is a note when it says something.
             {%- endcomment -%}
             {% include interview-turn-note.html %}
+            {% if item.pokemon_refs and item.pokemon_refs.size > 0 %}
+              <aside class="ed-pokemon-refs" aria-label="本段提及的宝可梦官方立绘" data-pagefind-ignore>
+                <div class="ed-pokemon-refs__grid">
+                  {% for mon in item.pokemon_refs %}
+                    <figure class="ed-pokemon-card">
+                      <img src="{{ mon.image | relative_url }}" alt="{{ mon.name | escape }}官方立绘" width="280" height="280" loading="lazy" decoding="async">
+                      <figcaption>
+                        <span class="ed-pokemon-card__name">{{ mon.name }}</span>
+                        {% if mon.dex or mon.note %}<span class="ed-pokemon-card__meta">{{ mon.dex }}{% if mon.dex and mon.note %} · {% endif %}{{ mon.note }}</span>{% endif %}
+                      </figcaption>
+                    </figure>
+                  {% endfor %}
+                </div>
+              </aside>
+            {% endif %}
           </div>
           {% if item.pull %}
             <blockquote class="ed-pull">

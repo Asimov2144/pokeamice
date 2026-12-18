@@ -2,11 +2,11 @@
  "id": "scan-pokemon-30th-artbook-vol1-sugimori",
  "stem": "2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori",
  "rev": 1,
- "built": "2026-12-17",
- "kind": "scan",
+ "built": "2026-12-18",
+ "kind": "interview",
  "body": {
   "kind": "segments",
-  "n": 102
+  "n": 93
  },
  "facets": {
   "pokemon": [
@@ -14,7 +14,7 @@
     "name": "妙蛙种子",
     "ndex": 1,
     "seg": [
-     46
+     41
     ],
     "as": [
      "妙蛙种子"
@@ -25,8 +25,8 @@
     "name": "妙蛙花",
     "ndex": 3,
     "seg": [
-     41,
-     42
+     37,
+     38
     ],
     "as": [
      "妙蛙花"
@@ -37,7 +37,7 @@
     "name": "小火龙",
     "ndex": 4,
     "seg": [
-     46
+     41
     ],
     "as": [
      "小火龙"
@@ -48,7 +48,7 @@
     "name": "杰尼龟",
     "ndex": 7,
     "seg": [
-     46
+     41
     ],
     "as": [
      "杰尼龟"
@@ -59,9 +59,9 @@
     "name": "皮卡丘",
     "ndex": 25,
     "seg": [
-     22,
-     23,
-     75
+     20,
+     21,
+     68
     ],
     "as": [
      "皮卡丘"
@@ -72,7 +72,7 @@
     "name": "小磁怪",
     "ndex": 81,
     "seg": [
-     69
+     62
     ],
     "as": [
      "小磁怪"
@@ -83,7 +83,7 @@
     "name": "三合一磁怪",
     "ndex": 82,
     "seg": [
-     69
+     62
     ],
     "as": [
      "三合一磁怪"
@@ -94,7 +94,8 @@
     "name": "椰蛋树",
     "ndex": 103,
     "seg": [
-     21
+     15,
+     19
     ],
     "as": [
      "椰蛋树"
@@ -105,7 +106,7 @@
     "name": "钻角犀兽",
     "ndex": 112,
     "seg": [
-     21
+     19
     ],
     "as": [
      "钻角犀兽"
@@ -113,10 +114,21 @@
     "via": "body"
    },
    {
+    "name": "吉利蛋",
+    "ndex": 113,
+    "seg": [
+     15
+    ],
+    "as": [
+     "吉利蛋"
+    ],
+    "via": "body"
+   },
+   {
     "name": "拉普拉斯",
     "ndex": 131,
     "seg": [
-     9
+     6
     ],
     "as": [
      "拉普拉斯"
@@ -127,7 +139,7 @@
     "name": "百变怪",
     "ndex": 132,
     "seg": [
-     73
+     66
     ],
     "as": [
      "百变怪"
@@ -138,7 +150,7 @@
     "name": "皮宝宝",
     "ndex": 173,
     "seg": [
-     76
+     69
     ],
     "as": [
      "皮宝宝"
@@ -149,9 +161,9 @@
     "name": "洛奇亚",
     "ndex": 249,
     "seg": [
-     79,
-     80,
-     81
+     72,
+     73,
+     74
     ],
     "as": [
      "洛奇亚"
@@ -162,7 +174,7 @@
     "name": "盖欧卡",
     "ndex": 382,
     "seg": [
-     89
+     80
     ],
     "as": [
      "盖欧卡"
@@ -173,7 +185,7 @@
     "name": "固拉多",
     "ndex": 383,
     "seg": [
-     89
+     80
     ],
     "as": [
      "固拉多"
@@ -184,7 +196,7 @@
     "name": "水水獭",
     "ndex": 501,
     "seg": [
-     40
+     36
     ],
     "as": [
      "水水獭"
@@ -197,12 +209,12 @@
     "name": "宝可梦 红·绿",
     "slug": "red-green",
     "seg": [
-     4,
+     0,
+     2,
+     3,
      6,
-     7,
-     9,
-     10,
-     14
+     8,
+     11
     ],
     "via": "entities"
    },
@@ -210,12 +222,12 @@
     "name": "宝可梦 金·银",
     "slug": "gold-silver",
     "seg": [
-     4,
-     40,
-     46,
-     74,
-     75,
-     78
+     0,
+     36,
+     41,
+     67,
+     68,
+     71
     ],
     "via": "entities"
    },
@@ -223,12 +235,12 @@
     "name": "宝可梦 红宝石·蓝宝石",
     "slug": "ruby-sapphire",
     "seg": [
-     4,
-     33,
-     61,
-     86,
-     87,
-     88
+     0,
+     29,
+     56,
+     77,
+     78,
+     79
     ],
     "via": "entities"
    },
@@ -236,7 +248,7 @@
     "name": "宝可梦 白金",
     "slug": "platinum",
     "seg": [
-     98
+     89
     ],
     "via": "entities"
    },
@@ -244,7 +256,7 @@
     "name": "宝可梦 X·Y",
     "slug": "x-y",
     "seg": [
-     25
+     23
     ],
     "via": "entities"
    },
@@ -252,47 +264,50 @@
     "name": "洛奇亚爆诞",
     "slug": null,
     "seg": [
-     79
+     72
     ],
     "via": "entities"
    }
   ],
   "people": [
    {
+    "name": "元宫秀介",
+    "slug": "motomiya-shusuke",
+    "role": "speaker",
+    "seg": [
+     2,
+     5,
+     8,
+     11,
+     13,
+     16
+    ]
+   },
+   {
     "name": "杉森建",
     "slug": "sugimori-ken",
     "role": "speaker",
     "seg": [
-     7,
+     3,
+     6,
      9,
      12,
-     15,
-     17,
-     19
+     14,
+     17
     ]
    }
   ],
   "places": [],
   "concepts": [
    {
-    "id": "canon-consistency",
-    "name": "设定统一",
-    "facet": "franchise",
-    "seg": [
-     1
-    ],
-    "as": [
-     "设定集"
-    ],
-    "via": "body"
-   },
-   {
     "id": "planning",
     "name": "企划",
     "facet": "process",
     "seg": [
-     5,
-     6,
+     1,
+     2,
+     3,
+     4,
      7
     ],
     "as": [
@@ -305,12 +320,12 @@
     "name": "插画与设定图",
     "facet": "art",
     "seg": [
-     6,
+     2,
+     22,
+     23,
      24,
      25,
-     26,
-     27,
-     29
+     26
     ],
     "as": [
      "插画"
@@ -322,24 +337,11 @@
     "name": "世界观设定",
     "facet": "design",
     "seg": [
-     6,
-     58,
-     63
+     2,
+     58
     ],
     "as": [
      "世界观"
-    ],
-    "via": "body"
-   },
-   {
-    "id": "collaboration",
-    "name": "联动",
-    "facet": "business",
-    "seg": [
-     7
-    ],
-    "as": [
-     "携手"
     ],
     "via": "body"
    },
@@ -348,7 +350,7 @@
     "name": "开发周期",
     "facet": "process",
     "seg": [
-     7
+     3
     ],
     "as": [
      "开发初期"
@@ -360,7 +362,7 @@
     "name": "培育",
     "facet": "system",
     "seg": [
-     7
+     3
     ],
     "as": [
      "培育"
@@ -372,10 +374,22 @@
     "name": "对战系统",
     "facet": "system",
     "seg": [
-     15
+     12
     ],
     "as": [
      "战斗系统"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "ui-operation",
+    "name": "界面与操作",
+    "facet": "system",
+    "seg": [
+     12
+    ],
+    "as": [
+     "手感"
     ],
     "via": "body"
    },
@@ -384,12 +398,12 @@
     "name": "宝可梦设计",
     "facet": "design",
     "seg": [
-     16,
-     27,
-     40,
-     47,
-     48,
-     53
+     13,
+     25,
+     42,
+     54,
+     56,
+     62
     ],
     "as": [
      "宝可梦的设计",
@@ -399,33 +413,31 @@
     "via": "body"
    },
    {
-    "id": "studio-culture",
-    "name": "公司氛围",
-    "facet": "team",
-    "seg": [
-     16,
-     83
-    ],
-    "as": [
-     "公司内部",
-     "团队内部"
-    ],
-    "via": "body"
-   },
-   {
     "id": "pixel-art",
     "name": "像素画",
     "facet": "tech",
     "seg": [
-     17,
-     27,
-     75,
-     90,
-     91,
-     92
+     14,
+     25,
+     68,
+     81,
+     82,
+     83
     ],
     "as": [
      "像素画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     15
+    ],
+    "as": [
+     "社内"
     ],
     "via": "body"
    },
@@ -434,13 +446,11 @@
     "name": "收集与图鉴",
     "facet": "system",
     "seg": [
-     24,
-     46,
-     69
+     22,
+     62
     ],
     "as": [
-     "宝可梦图鉴",
-     "集齐"
+     "宝可梦图鉴"
     ],
     "via": "body"
    },
@@ -449,28 +459,10 @@
     "name": "攻略文化",
     "facet": "audience",
     "seg": [
-     24
+     22
     ],
     "as": [
      "攻略本"
-    ],
-    "via": "body"
-   },
-   {
-    "id": "hand-drawn",
-    "name": "手绘与画材",
-    "facet": "art",
-    "seg": [
-     24,
-     32,
-     34,
-     35,
-     92,
-     95
-    ],
-    "as": [
-     "手绘",
-     "草图"
     ],
     "via": "body"
    },
@@ -479,12 +471,10 @@
     "name": "完成度与打磨",
     "facet": "process",
     "seg": [
-     27,
-     60
+     25
     ],
     "as": [
-     "完成度",
-     "打磨"
+     "完成度"
     ],
     "via": "body"
    },
@@ -493,10 +483,22 @@
     "name": "日程与期限",
     "facet": "process",
     "seg": [
-     27
+     25
     ],
     "as": [
      "截止"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     27
+    ],
+    "as": [
+     "画风"
     ],
     "via": "body"
    },
@@ -505,8 +507,8 @@
     "name": "易懂与门槛",
     "facet": "design",
     "seg": [
-     36,
-     37
+     32,
+     33
     ],
     "as": [
      "门槛"
@@ -514,16 +516,16 @@
     "via": "body"
    },
    {
-    "id": "sequel",
-    "name": "续作",
-    "facet": "process",
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
     "seg": [
-     38,
-     75,
-     77
+     37,
+     45
     ],
     "as": [
-     "续作"
+     "吃惊",
+     "惊喜"
     ],
     "via": "body"
    },
@@ -532,7 +534,7 @@
     "name": "自然与昆虫采集",
     "facet": "design",
     "seg": [
-     43
+     39
     ],
     "as": [
      "生态"
@@ -544,7 +546,7 @@
     "name": "儿童玩家",
     "facet": "audience",
     "seg": [
-     46
+     41
     ],
     "as": [
      "小孩子"
@@ -556,9 +558,9 @@
     "name": "原型与试作",
     "facet": "process",
     "seg": [
-     46,
-     70,
-     71
+     41,
+     63,
+     64
     ],
     "as": [
      "原型"
@@ -570,48 +572,10 @@
     "name": "舞台取材",
     "facet": "design",
     "seg": [
-     46,
-     71
+     41
     ],
     "as": [
      "为原型"
-    ],
-    "via": "body"
-   },
-   {
-    "id": "surprise",
-    "name": "惊喜与发现",
-    "facet": "design",
-    "seg": [
-     50
-    ],
-    "as": [
-     "惊喜"
-    ],
-    "via": "body"
-   },
-   {
-    "id": "evolution-design",
-    "name": "进化的设计",
-    "facet": "design",
-    "seg": [
-     53,
-     54
-    ],
-    "as": [
-     "进化形态"
-    ],
-    "via": "body"
-   },
-   {
-    "id": "iteration",
-    "name": "推翻重做",
-    "facet": "process",
-    "seg": [
-     58
-    ],
-    "as": [
-     "反复推敲"
     ],
     "via": "body"
    },
@@ -620,22 +584,10 @@
     "name": "周边商品",
     "facet": "business",
     "seg": [
-     64
+     59
     ],
     "as": [
      "周边商品"
-    ],
-    "via": "body"
-   },
-   {
-    "id": "generations",
-    "name": "世代与代际",
-    "facet": "franchise",
-    "seg": [
-     67
-    ],
-    "as": [
-     "初代"
     ],
     "via": "body"
    },
@@ -644,25 +596,23 @@
     "name": "机能与容量",
     "facet": "tech",
     "seg": [
-     69,
-     87
+     62
     ],
     "as": [
-     "卡带",
-     "机能"
+     "卡带"
     ],
     "via": "body"
    },
    {
-    "id": "character-design",
-    "name": "角色设计",
-    "facet": "design",
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
     "seg": [
-     73,
-     100
+     68,
+     70
     ],
     "as": [
-     "角色设计"
+     "续作"
     ],
     "via": "body"
    },
@@ -671,13 +621,11 @@
     "name": "社会反响",
     "facet": "audience",
     "seg": [
-     75,
-     87,
-     89
+     68,
+     78
     ],
     "as": [
-     "热潮",
-     "批评"
+     "热潮"
     ],
     "via": "body"
    },
@@ -686,12 +634,10 @@
     "name": "作品主题",
     "facet": "story",
     "seg": [
-     75,
-     96
+     68
     ],
     "as": [
-     "主题是",
-     "想表达"
+     "主题是"
     ],
     "via": "body"
    },
@@ -700,7 +646,7 @@
     "name": "剧场版",
     "facet": "franchise",
     "seg": [
-     79
+     72
     ],
     "as": [
      "剧场版"
@@ -712,7 +658,7 @@
     "name": "漫画",
     "facet": "franchise",
     "seg": [
-     83
+     76
     ],
     "as": [
      "漫画"
@@ -724,10 +670,34 @@
     "name": "配色",
     "facet": "art",
     "seg": [
-     87
+     78
     ],
     "as": [
      "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "new-hardware",
+    "name": "新硬件",
+    "facet": "tech",
+    "seg": [
+     78
+    ],
+    "as": [
+     "硬件性能"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     86
+    ],
+    "as": [
+     "草图"
     ],
     "via": "body"
    },
@@ -736,22 +706,10 @@
     "name": "开发工具与环境",
     "facet": "tech",
     "seg": [
-     100
+     91
     ],
     "as": [
      "开发环境"
-    ],
-    "via": "body"
-   },
-   {
-    "id": "team-size",
-    "name": "团队规模",
-    "facet": "process",
-    "seg": [
-     100
-    ],
-    "as": [
-     "团队规模"
     ],
     "via": "body"
    },
@@ -760,12 +718,32 @@
     "name": "分工与协作",
     "facet": "process",
     "seg": [
-     100
+     91
     ],
     "as": [
      "分工"
     ],
     "via": "body"
+   },
+   {
+    "id": "canon-consistency",
+    "name": "设定统一",
+    "facet": "franchise",
+    "seg": [],
+    "as": [
+     "设定集"
+    ],
+    "via": "tag"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [],
+    "as": [
+     "角色设计"
+    ],
+    "via": "tag"
    }
   ]
  },

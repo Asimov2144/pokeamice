@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:53:28+09:00",
+  "generated_at": "2026-12-18T16:01:31+09:00",
   "entities": {
     "people": {
       "田尻智": {
@@ -3224,6 +3224,34 @@
         "url": "/people/nishida-atsuko/",
         "posts": [
           {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "f94fe8b8f6",
             "title": "《illustration》No.229 宝可梦集换式卡牌游戏公认插画师四人座谈会",
             "url": "/访谈翻译/翻译/杂志特辑/scan-illustration-229-four-illustrators-roundtable/",
@@ -3537,6 +3565,7 @@
         ],
         "annotations": [],
         "years": [
+          "2026",
           "2021",
           "2018",
           "2013",
@@ -19317,12 +19346,12 @@
           {
             "id": "f2c82a0d3e",
             "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
             "entities": {
               "people": [
                 "杉森建"
@@ -19343,12 +19372,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -19366,6 +19395,34 @@
                 "Pokémon LEGENDS Z-A",
                 "宝可梦 太阳·月亮",
                 "宝可梦 钻石·珍珠"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
               ],
               "organizations": [
                 "Game Freak"
@@ -20241,26 +20298,6 @@
             }
           },
           {
-            "id": "156a88baaf",
-            "title": "ニンテンドードリーム 杉森建 キャラクターデザインインタビュー（摘录）",
-            "url": "/访谈翻译/杂志摘录/interview-nintendodream-201-sugimori-bw-characters/",
-            "date": "2010-11-20",
-            "year": "2010",
-            "source": "インタビュー関係 ─ ポケモンBWシリーズ不満点まとめwiki（3代目）",
-            "type": "interview_excerpt",
-            "excerpt": "杉森建与大村祐介谈《宝可梦 黑·白》主角年龄设定、N与道馆馆主设计，附景山将太谈N的配乐构思。",
-            "entities": {
-              "people": [
-                "杉森建",
-                "大村祐介",
-                "景山将太"
-              ],
-              "works": [
-                "宝可梦 黑·白"
-              ]
-            }
-          },
-          {
             "id": "b750c183eb",
             "title": "Nintendo DREAM 2010：宝可梦 黑·白 美术与插画诞生秘闻",
             "url": "/访谈翻译/扫描存档/scan-ndream-2011-01-bw-design-secrets/",
@@ -20280,6 +20317,26 @@
               ],
               "organizations": [
                 "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "156a88baaf",
+            "title": "ニンテンドードリーム 杉森建 キャラクターデザインインタビュー（摘录）",
+            "url": "/访谈翻译/杂志摘录/interview-nintendodream-201-sugimori-bw-characters/",
+            "date": "2010-11-20",
+            "year": "2010",
+            "source": "インタビュー関係 ─ ポケモンBWシリーズ不満点まとめwiki（3代目）",
+            "type": "interview_excerpt",
+            "excerpt": "杉森建与大村祐介谈《宝可梦 黑·白》主角年龄设定、N与道馆馆主设计，附景山将太谈N的配乐构思。",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "景山将太"
+              ],
+              "works": [
+                "宝可梦 黑·白"
               ]
             }
           },
@@ -53210,6 +53267,34 @@
         "url": "/people/ohmura-yusuke/",
         "posts": [
           {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "fb1b039a34",
             "title": "《illustration》No.229 特辑开篇与画廊：点缀宝可梦集换式卡牌游戏的插画作品",
             "url": "/访谈翻译/翻译/杂志特辑/scan-illustration-229-tcg-25th-history/",
@@ -53369,6 +53454,27 @@
             }
           },
           {
+            "id": "ffcae250c4",
+            "title": "Nintendo DREAM 2011：大村祐介谈《宝可梦 黑·白》人物设计",
+            "url": "/访谈翻译/扫描存档/scan-ndream-2011-05-ohmura-character-making/",
+            "date": "2011-03-21",
+            "year": "2011",
+            "source": "第27回 キャラかみ SPECIAL：大村祐介さん 『ポケットモンスターブラック・ホワイト』人物キャラクターメイキング",
+            "type": "scan_translation",
+            "excerpt": "《宝可梦 黑·白》人物设计者大村祐介谈角色创作",
+            "entities": {
+              "people": [
+                "大村祐介"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "314897181c",
             "title": "Nintendo DREAM 2011：宝可梦 黑·白 宝可梦与角色诞生秘话EX",
             "url": "/访谈翻译/扫描存档/scan-ndream-2011-05-bw-design-secrets-ex/",
@@ -53381,27 +53487,6 @@
               "people": [
                 "杉森建",
                 "海野隆雄",
-                "大村祐介"
-              ],
-              "works": [
-                "宝可梦 黑·白"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
-            "id": "ffcae250c4",
-            "title": "Nintendo DREAM 2011：大村祐介谈《宝可梦 黑·白》人物设计",
-            "url": "/访谈翻译/扫描存档/scan-ndream-2011-05-ohmura-character-making/",
-            "date": "2011-03-21",
-            "year": "2011",
-            "source": "第27回 キャラかみ SPECIAL：大村祐介さん 『ポケットモンスターブラック・ホワイト』人物キャラクターメイキング",
-            "type": "scan_translation",
-            "excerpt": "《宝可梦 黑·白》人物设计者大村祐介谈角色创作",
-            "entities": {
-              "people": [
                 "大村祐介"
               ],
               "works": [
@@ -53456,6 +53541,26 @@
             }
           },
           {
+            "id": "156a88baaf",
+            "title": "ニンテンドードリーム 杉森建 キャラクターデザインインタビュー（摘录）",
+            "url": "/访谈翻译/杂志摘录/interview-nintendodream-201-sugimori-bw-characters/",
+            "date": "2010-11-20",
+            "year": "2010",
+            "source": "インタビュー関係 ─ ポケモンBWシリーズ不満点まとめwiki（3代目）",
+            "type": "interview_excerpt",
+            "excerpt": "杉森建与大村祐介谈《宝可梦 黑·白》主角年龄设定、N与道馆馆主设计，附景山将太谈N的配乐构思。",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "景山将太"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ]
+            }
+          },
+          {
             "id": "b750c183eb",
             "title": "Nintendo DREAM 2010：宝可梦 黑·白 美术与插画诞生秘闻",
             "url": "/访谈翻译/扫描存档/scan-ndream-2011-01-bw-design-secrets/",
@@ -53475,26 +53580,6 @@
               ],
               "organizations": [
                 "Game Freak"
-              ]
-            }
-          },
-          {
-            "id": "156a88baaf",
-            "title": "ニンテンドードリーム 杉森建 キャラクターデザインインタビュー（摘录）",
-            "url": "/访谈翻译/杂志摘录/interview-nintendodream-201-sugimori-bw-characters/",
-            "date": "2010-11-20",
-            "year": "2010",
-            "source": "インタビュー関係 ─ ポケモンBWシリーズ不満点まとめwiki（3代目）",
-            "type": "interview_excerpt",
-            "excerpt": "杉森建与大村祐介谈《宝可梦 黑·白》主角年龄设定、N与道馆馆主设计，附景山将太谈N的配乐构思。",
-            "entities": {
-              "people": [
-                "杉森建",
-                "大村祐介",
-                "景山将太"
-              ],
-              "works": [
-                "宝可梦 黑·白"
               ]
             }
           },
@@ -53648,6 +53733,7 @@
         ],
         "annotations": [],
         "years": [
+          "2026",
           "2021",
           "2013",
           "2011",
@@ -58604,6 +58690,34 @@
         "url": "/people/ibe-mana/",
         "posts": [
           {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "b84afe60dc",
             "title": "[GameFreak部长专栏] 第225回",
             "url": "/gamefreak-director/entry-225/",
@@ -58720,6 +58834,7 @@
         ],
         "annotations": [],
         "years": [
+          "2026",
           "2012",
           "2011",
           "2010"
@@ -85831,12 +85946,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -85875,12 +85990,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -85919,12 +86034,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -85963,12 +86078,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -86007,12 +86122,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -86053,12 +86168,12 @@
           {
             "id": "f2c82a0d3e",
             "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
             "entities": {
               "people": [
                 "杉森建"
@@ -92884,12 +92999,12 @@
           {
             "id": "f2c82a0d3e",
             "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
             "entities": {
               "people": [
                 "杉森建"
@@ -103815,12 +103930,12 @@
           {
             "id": "f2c82a0d3e",
             "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
             "entities": {
               "people": [
                 "杉森建"
@@ -103832,6 +103947,34 @@
                 "宝可梦 白金",
                 "宝可梦 X·Y",
                 "洛奇亚爆诞"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
               ],
               "organizations": [
                 "Game Freak"
@@ -104467,33 +104610,6 @@
             }
           },
           {
-            "id": "0814b553bc",
-            "title": "3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版",
-            "url": "/访谈翻译/翻译/媒体专访/interview-3djuegos-2014-oras-masuda-ohmori/",
-            "date": "2014-10-14",
-            "year": "2014",
-            "source": "Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!",
-            "type": "interview_translation",
-            "excerpt": "2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "大森滋"
-              ],
-              "works": [
-                "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
-                "宝可梦 红宝石·蓝宝石",
-                "宝可梦 X·Y"
-              ],
-              "organizations": [
-                "Game Freak",
-                "Nintendo",
-                "欧洲任天堂",
-                "3DJuegos"
-              ]
-            }
-          },
-          {
             "id": "e6c2f1f8fc",
             "title": "ntower.de 2014：增田顺一与大森滋谈《宝可梦 欧米伽红宝石·阿尔法蓝宝石》——3D 丰缘、原始回归、翱翔天际与管乐重录",
             "url": "/访谈翻译/翻译/媒体专访/interview-ntower-2014-oras-masuda-ohmori/",
@@ -104597,6 +104713,33 @@
                 "Nintendo",
                 "The Pokémon Company",
                 "Gameblog"
+              ]
+            }
+          },
+          {
+            "id": "0814b553bc",
+            "title": "3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版",
+            "url": "/访谈翻译/翻译/媒体专访/interview-3djuegos-2014-oras-masuda-ohmori/",
+            "date": "2014-10-14",
+            "year": "2014",
+            "source": "Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!",
+            "type": "interview_translation",
+            "excerpt": "2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "大森滋"
+              ],
+              "works": [
+                "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
+                "宝可梦 红宝石·蓝宝石",
+                "宝可梦 X·Y"
+              ],
+              "organizations": [
+                "Game Freak",
+                "Nintendo",
+                "欧洲任天堂",
+                "3DJuegos"
               ]
             }
           },
@@ -107123,14 +107266,42 @@
         "url": "/entities/works/宝可梦-钻石-珍珠/",
         "posts": [
           {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -107466,34 +107637,6 @@
             }
           },
           {
-            "id": "fd06ba07b2",
-            "title": "TIME 2016 专访增田顺一、大森滋：新作何以定名《宝可梦 太阳·月亮》",
-            "url": "/访谈翻译/翻译/媒体专访/interview-time-2016-sun-moon-masuda-ohmori/",
-            "date": "2016-10-19",
-            "year": "2016",
-            "source": "Why the New Pokémon Are Called 'Sun and Moon'",
-            "type": "interview_translation",
-            "excerpt": "《时代》杂志在《宝可梦 太阳·月亮》发售前夕专访制作人增田顺一与总监大森滋，围绕《Pokémon GO》的定位区隔、夏威夷音乐与生态灵感、取消道馆并引入考验的变革以及“太阳与月亮”背后的生命隐喻展开对谈。",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "大森滋"
-              ],
-              "works": [
-                "宝可梦 太阳·月亮",
-                "Pokémon GO",
-                "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
-                "宝可梦 红宝石·蓝宝石",
-                "宝可梦 红·绿",
-                "宝可梦 钻石·珍珠"
-              ],
-              "organizations": [
-                "Game Freak",
-                "TIME"
-              ]
-            }
-          },
-          {
             "id": "5c52a79798",
             "title": "USgamer 2016 专访大森滋、增田顺一：首次执掌全新世代的总监谈《宝可梦 太阳·月亮》",
             "url": "/访谈翻译/翻译/媒体专访/interview-usgamer-2016-ohmori-masuda-sun-moon/",
@@ -107544,6 +107687,34 @@
               "organizations": [
                 "Game Freak",
                 "GameXplain"
+              ]
+            }
+          },
+          {
+            "id": "fd06ba07b2",
+            "title": "TIME 2016 专访增田顺一、大森滋：新作何以定名《宝可梦 太阳·月亮》",
+            "url": "/访谈翻译/翻译/媒体专访/interview-time-2016-sun-moon-masuda-ohmori/",
+            "date": "2016-10-19",
+            "year": "2016",
+            "source": "Why the New Pokémon Are Called 'Sun and Moon'",
+            "type": "interview_translation",
+            "excerpt": "《时代》杂志在《宝可梦 太阳·月亮》发售前夕专访制作人增田顺一与总监大森滋，围绕《Pokémon GO》的定位区隔、夏威夷音乐与生态灵感、取消道馆并引入考验的变革以及“太阳与月亮”背后的生命隐喻展开对谈。",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "大森滋"
+              ],
+              "works": [
+                "宝可梦 太阳·月亮",
+                "Pokémon GO",
+                "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
+                "宝可梦 红宝石·蓝宝石",
+                "宝可梦 红·绿",
+                "宝可梦 钻石·珍珠"
+              ],
+              "organizations": [
+                "Game Freak",
+                "TIME"
               ]
             }
           },
@@ -107987,28 +108158,6 @@
             }
           },
           {
-            "id": "2d3c59f051",
-            "title": "[GameFreak部长专栏] 第159回",
-            "url": "/gamefreak-director/entry-159/",
-            "date": "2010-01-29",
-            "year": "2010",
-            "source": "増田部長のめざめるパワー 第159回",
-            "type": "gamefreak_director_column",
-            "excerpt": "增田顺一宣布《宝可梦》系列完全新作正以2010年内发售为目标全力开发中，表示 GAME FREAK 开发部立志打造超越《宝可梦 钻石·珍珠》的革新之作，并预告2月7日将在《宝可梦☆星期天》中通过视频出镜。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "works": [
-                "宝可梦 钻石·珍珠",
-                "宝可梦☆星期天"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
             "id": "a062ab9fe4",
             "title": "【工作日志】2010年公司内部《宝可梦 心金·魂银》对战大会",
             "url": "/gamefreak-staff/entry-166/",
@@ -108039,6 +108188,28 @@
                 "公司内部宝可梦HGSS对战大会",
                 "宝可梦白金对战大会",
                 "宝可梦DP游戏大会"
+              ]
+            }
+          },
+          {
+            "id": "2d3c59f051",
+            "title": "[GameFreak部长专栏] 第159回",
+            "url": "/gamefreak-director/entry-159/",
+            "date": "2010-01-29",
+            "year": "2010",
+            "source": "増田部長のめざめるパワー 第159回",
+            "type": "gamefreak_director_column",
+            "excerpt": "增田顺一宣布《宝可梦》系列完全新作正以2010年内发售为目标全力开发中，表示 GAME FREAK 开发部立志打造超越《宝可梦 钻石·珍珠》的革新之作，并预告2月7日将在《宝可梦☆星期天》中通过视频出镜。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦☆星期天"
+              ],
+              "organizations": [
+                "Game Freak"
               ]
             }
           },
@@ -112960,12 +113131,12 @@
           {
             "id": "f2c82a0d3e",
             "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
             "entities": {
               "people": [
                 "杉森建"
@@ -116723,12 +116894,12 @@
           {
             "id": "f2c82a0d3e",
             "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
             "entities": {
               "people": [
                 "杉森建"
@@ -124406,6 +124577,34 @@
         "type_label": "作品",
         "url": "/entities/works/宝可梦-黑-白/",
         "posts": [
+          {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
           {
             "id": "1e8092930f",
             "title": "与宝可梦同行的30年 第17回（最终回）【1996～2026年】宝可梦游戏史总回顾与《朱·紫》～第10世代《风·浪》",
@@ -132927,12 +133126,12 @@
           {
             "id": "f2c82a0d3e",
             "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
             "entities": {
               "people": [
                 "杉森建"
@@ -132944,6 +133143,34 @@
                 "宝可梦 白金",
                 "宝可梦 X·Y",
                 "洛奇亚爆诞"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
               ],
               "organizations": [
                 "Game Freak"
@@ -133482,32 +133709,6 @@
             }
           },
           {
-            "id": "c862195212",
-            "title": "GameXplain 专访增田顺一、大森滋：《宝可梦 太阳·月亮》旧金山全本问答实录",
-            "url": "/访谈翻译/翻译/媒体专访/interview-gamexplain-2016-sun-moon-masuda-ohmori/",
-            "date": "2016-10-19",
-            "year": "2016",
-            "source": "Full Interview with the Pokémon Sun & Moon Developers",
-            "type": "interview_translation",
-            "excerpt": "2016 年 10 月旧金山媒体试玩活动中，增田顺一与大森滋接受 GameXplain 专访，围绕新渲染引擎、夏威夷灵感、阿罗拉的样子、Z招式、诸岛巡礼、12 小时时差与配乐创作等 22 题展开完整对谈。",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "大森滋"
-              ],
-              "works": [
-                "宝可梦 太阳·月亮",
-                "宝可梦 X·Y",
-                "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
-                "宝可梦 钻石·珍珠"
-              ],
-              "organizations": [
-                "Game Freak",
-                "GameXplain"
-              ]
-            }
-          },
-          {
             "id": "5c52a79798",
             "title": "USgamer 2016 专访大森滋、增田顺一：首次执掌全新世代的总监谈《宝可梦 太阳·月亮》",
             "url": "/访谈翻译/翻译/媒体专访/interview-usgamer-2016-ohmori-masuda-sun-moon/",
@@ -133557,6 +133758,32 @@
               "organizations": [
                 "Game Freak",
                 "La Crème du Gaming"
+              ]
+            }
+          },
+          {
+            "id": "c862195212",
+            "title": "GameXplain 专访增田顺一、大森滋：《宝可梦 太阳·月亮》旧金山全本问答实录",
+            "url": "/访谈翻译/翻译/媒体专访/interview-gamexplain-2016-sun-moon-masuda-ohmori/",
+            "date": "2016-10-19",
+            "year": "2016",
+            "source": "Full Interview with the Pokémon Sun & Moon Developers",
+            "type": "interview_translation",
+            "excerpt": "2016 年 10 月旧金山媒体试玩活动中，增田顺一与大森滋接受 GameXplain 专访，围绕新渲染引擎、夏威夷灵感、阿罗拉的样子、Z招式、诸岛巡礼、12 小时时差与配乐创作等 22 题展开完整对谈。",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "大森滋"
+              ],
+              "works": [
+                "宝可梦 太阳·月亮",
+                "宝可梦 X·Y",
+                "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
+                "宝可梦 钻石·珍珠"
+              ],
+              "organizations": [
+                "Game Freak",
+                "GameXplain"
               ]
             }
           },
@@ -133662,28 +133889,6 @@
             }
           },
           {
-            "id": "f229f539e8",
-            "title": "【日记】2016年卡洛斯地区与法国",
-            "url": "/gamefreak-director/lineblog-4758930/",
-            "date": "2016-07-06",
-            "year": "2016",
-            "source": "増田順一 公式ブログ · カロス地方",
-            "type": "gamefreak_masuda_lineblog",
-            "excerpt": "增田顺一介绍《宝可梦 X·Y》卡洛斯地区名称源自古希腊语的“美”并采用全球统一写法，也分享了巴黎埃菲尔铁塔、教堂与夏夜光影等令自己持续着迷的法国魅力。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "works": [
-                "宝可梦 X·Y"
-              ],
-              "organizations": [
-                "Game Freak",
-                "LINE BLOG"
-              ]
-            }
-          },
-          {
             "id": "ca504318a7",
             "title": "【创作】2016年棱镜塔设计随笔",
             "url": "/gamefreak-director/lineblog-4768508/",
@@ -133706,6 +133911,28 @@
               "events": [
                 "Japan Expo 2016",
                 "2016年欧洲杯"
+              ]
+            }
+          },
+          {
+            "id": "f229f539e8",
+            "title": "【日记】2016年卡洛斯地区与法国",
+            "url": "/gamefreak-director/lineblog-4758930/",
+            "date": "2016-07-06",
+            "year": "2016",
+            "source": "増田順一 公式ブログ · カロス地方",
+            "type": "gamefreak_masuda_lineblog",
+            "excerpt": "增田顺一介绍《宝可梦 X·Y》卡洛斯地区名称源自古希腊语的“美”并采用全球统一写法，也分享了巴黎埃菲尔铁塔、教堂与夏夜光影等令自己持续着迷的法国魅力。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "works": [
+                "宝可梦 X·Y"
+              ],
+              "organizations": [
+                "Game Freak",
+                "LINE BLOG"
               ]
             }
           },
@@ -134339,33 +134566,6 @@
             }
           },
           {
-            "id": "0814b553bc",
-            "title": "3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版",
-            "url": "/访谈翻译/翻译/媒体专访/interview-3djuegos-2014-oras-masuda-ohmori/",
-            "date": "2014-10-14",
-            "year": "2014",
-            "source": "Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!",
-            "type": "interview_translation",
-            "excerpt": "2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "大森滋"
-              ],
-              "works": [
-                "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
-                "宝可梦 红宝石·蓝宝石",
-                "宝可梦 X·Y"
-              ],
-              "organizations": [
-                "Game Freak",
-                "Nintendo",
-                "欧洲任天堂",
-                "3DJuegos"
-              ]
-            }
-          },
-          {
             "id": "e6c2f1f8fc",
             "title": "ntower.de 2014：增田顺一与大森滋谈《宝可梦 欧米伽红宝石·阿尔法蓝宝石》——3D 丰缘、原始回归、翱翔天际与管乐重录",
             "url": "/访谈翻译/翻译/媒体专访/interview-ntower-2014-oras-masuda-ohmori/",
@@ -134469,6 +134669,33 @@
                 "Nintendo",
                 "The Pokémon Company",
                 "Gameblog"
+              ]
+            }
+          },
+          {
+            "id": "0814b553bc",
+            "title": "3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版",
+            "url": "/访谈翻译/翻译/媒体专访/interview-3djuegos-2014-oras-masuda-ohmori/",
+            "date": "2014-10-14",
+            "year": "2014",
+            "source": "Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!",
+            "type": "interview_translation",
+            "excerpt": "2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "大森滋"
+              ],
+              "works": [
+                "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
+                "宝可梦 红宝石·蓝宝石",
+                "宝可梦 X·Y"
+              ],
+              "organizations": [
+                "Game Freak",
+                "Nintendo",
+                "欧洲任天堂",
+                "3DJuegos"
               ]
             }
           },
@@ -134578,26 +134805,6 @@
             }
           },
           {
-            "id": "e77dc6aa33",
-            "title": "宝可梦公司官方专访 领袖篇：支撑全球事业的核心管理者谈职业轨迹与挑战志向（河本拓 × 鹿瀬岛英介 × 福嶋ゆかり）",
-            "url": "/developer-interviews/pokemon-company-recruit/interview-tpc-leaders-challenge/",
-            "date": "2014-05-01 10:00:00 +0900",
-            "year": "2014",
-            "source": "Special Interview 001 株式会社ポケモンのキーパーソンが語るそれぞれのキャリアと志向性 「これまでの挑戦、これからの挑戦」",
-            "type": "interview_translation",
-            "excerpt": "三位核心管理者谈宣发、营业与品牌监修。",
-            "entities": {
-              "people": [
-                "河本拓",
-                "鹿瀬島英介",
-                "福嶋ゆかり"
-              ],
-              "works": [
-                "宝可梦 X·Y"
-              ]
-            }
-          },
-          {
             "id": "e2b0c6358f",
             "title": "宝可梦公司官方专访 青年座谈会：由我们来改变未来（大奈路まりな × 菅野隼人 × 古谷翔）",
             "url": "/developer-interviews/pokemon-company-recruit/interview-tpc-youth-roundtable/",
@@ -134611,6 +134818,26 @@
                 "大奈路まりな",
                 "菅野隼人",
                 "古谷翔"
+              ],
+              "works": [
+                "宝可梦 X·Y"
+              ]
+            }
+          },
+          {
+            "id": "e77dc6aa33",
+            "title": "宝可梦公司官方专访 领袖篇：支撑全球事业的核心管理者谈职业轨迹与挑战志向（河本拓 × 鹿瀬岛英介 × 福嶋ゆかり）",
+            "url": "/developer-interviews/pokemon-company-recruit/interview-tpc-leaders-challenge/",
+            "date": "2014-05-01 10:00:00 +0900",
+            "year": "2014",
+            "source": "Special Interview 001 株式会社ポケモンのキーパーソンが語るそれぞれのキャリアと志向性 「これまでの挑戦、これからの挑戦」",
+            "type": "interview_translation",
+            "excerpt": "三位核心管理者谈宣发、营业与品牌监修。",
+            "entities": {
+              "people": [
+                "河本拓",
+                "鹿瀬島英介",
+                "福嶋ゆかり"
               ],
               "works": [
                 "宝可梦 X·Y"
@@ -140476,14 +140703,42 @@
         "url": "/entities/works/宝可梦-太阳-月亮/",
         "posts": [
           {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -140799,6 +141054,28 @@
             }
           },
           {
+            "id": "b8ffc84fc7",
+            "title": "GAME FREAK 官方专访 程序员特辑：从『日月』自研碰撞引擎到 R&D 前沿技术追求（Y.I.）",
+            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pg-yi/",
+            "date": "2019-12-11 10:00:00 +0900",
+            "year": "2019",
+            "source": "Game Freak 採用情報 (Wayback 历史存档)",
+            "type": "interview_translation",
+            "excerpt": "2019年 GAME FREAK 官方招聘程序员专访：曾在家用机游戏与中间件开发公司任职6年的工程师 Y.I. 讲述中途加入 GAME FREAK 后的成长历程。入职后先参与 3DS《宝可梦 太阳·月亮》，从零打造碰撞引擎；入职第3年担任 Switch 首作《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》程序分部总监，负责 150 多只宝可梦",
+            "entities": {
+              "people": [
+                "Y.I."
+              ],
+              "works": [
+                "宝可梦 太阳·月亮",
+                "宝可梦 Let's Go！皮卡丘·Let's Go！伊布"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "fd5cfd8b56",
             "title": "GAME FREAK 官方UI设计组长特写 E.K.：自由建言与持续进修，打造全年龄友好的无障碍UI体验",
             "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designer-ek/",
@@ -140837,28 +141114,6 @@
                 "宝可梦 剑·盾",
                 "宝可梦 太阳·月亮",
                 "宝可梦 究极之日·究极之月"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
-            "id": "b8ffc84fc7",
-            "title": "GAME FREAK 官方专访 程序员特辑：从『日月』自研碰撞引擎到 R&D 前沿技术追求（Y.I.）",
-            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pg-yi/",
-            "date": "2019-12-11 10:00:00 +0900",
-            "year": "2019",
-            "source": "Game Freak 採用情報 (Wayback 历史存档)",
-            "type": "interview_translation",
-            "excerpt": "2019年 GAME FREAK 官方招聘程序员专访：曾在家用机游戏与中间件开发公司任职6年的工程师 Y.I. 讲述中途加入 GAME FREAK 后的成长历程。入职后先参与 3DS《宝可梦 太阳·月亮》，从零打造碰撞引擎；入职第3年担任 Switch 首作《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》程序分部总监，负责 150 多只宝可梦",
-            "entities": {
-              "people": [
-                "Y.I."
-              ],
-              "works": [
-                "宝可梦 太阳·月亮",
-                "宝可梦 Let's Go！皮卡丘·Let's Go！伊布"
               ],
               "organizations": [
                 "Game Freak"
@@ -141572,6 +141827,33 @@
             }
           },
           {
+            "id": "f5c11432ec",
+            "title": "Vandal 2016：马德里专访增田顺一与大森滋——二十年后依然状态正佳的《宝可梦》",
+            "url": "/访谈翻译/翻译/媒体专访/interview-vandal-2016-sun-moon-masuda-ohmori/",
+            "date": "2016-12-10",
+            "year": "2016",
+            "source": "Pokémon, en plena forma 20 años después",
+            "type": "interview_translation",
+            "excerpt": "2016 年 12 月 10 日，西班牙游戏媒体 Vandal 记者 Sergio Martín 在任天堂马德里展厅专访增田顺一与大森滋，话题涵盖系列长青秘诀、画面与联机演变、虚拟现实顾虑、衍生作定位、《Pokémon GO》走红速度、任天堂3DS 与 Nintendo Switch 前景，以及新宝可梦长达半年的设计流程。",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "大森滋"
+              ],
+              "works": [
+                "宝可梦 太阳·月亮",
+                "Pokémon GO",
+                "宝可梦 红·绿",
+                "宝可拳 POKKÉN TOURNAMENT"
+              ],
+              "organizations": [
+                "Game Freak",
+                "Vandal",
+                "Nintendo"
+              ]
+            }
+          },
+          {
             "id": "2986aef9ed",
             "title": "【活动】2016年葡萄牙动漫展",
             "url": "/gamefreak-director/lineblog-9248123/",
@@ -141602,14 +141884,14 @@
             }
           },
           {
-            "id": "f5c11432ec",
-            "title": "Vandal 2016：马德里专访增田顺一与大森滋——二十年后依然状态正佳的《宝可梦》",
-            "url": "/访谈翻译/翻译/媒体专访/interview-vandal-2016-sun-moon-masuda-ohmori/",
-            "date": "2016-12-10",
+            "id": "e33303d419",
+            "title": "[访谈翻译] 2016  Entrevistamos a los responsables de Pokémon: \"No creíamos hace 20 años que un juego así pudiese triunfar en todo el mundo\" 20年前我们并不相信会如此成功",
+            "url": "/访谈翻译/翻译/访谈整理/interview-25043/",
+            "date": "2016-12-05",
             "year": "2016",
-            "source": "Pokémon, en plena forma 20 años después",
+            "source": "2016  Entrevistamos a los responsables de Pokémon: \"No creíamos hace 20 años que un juego así pudiese triunfar en todo el mundo\" 20年前我们并不相信会如此成功",
             "type": "interview_translation",
-            "excerpt": "2016 年 12 月 10 日，西班牙游戏媒体 Vandal 记者 Sergio Martín 在任天堂马德里展厅专访增田顺一与大森滋，话题涵盖系列长青秘诀、画面与联机演变、虚拟现实顾虑、衍生作定位、《Pokémon GO》走红速度、任天堂3DS 与 Nintendo Switch 前景，以及新宝可梦长达半年的设计流程。",
+            "excerpt": "增田顺一与大森滋谈宝可梦二十年与《宝可梦 太阳·月亮》",
             "entities": {
               "people": [
                 "增田顺一",
@@ -141618,13 +141900,12 @@
               "works": [
                 "宝可梦 太阳·月亮",
                 "Pokémon GO",
-                "宝可梦 红·绿",
-                "宝可拳 POKKÉN TOURNAMENT"
+                "宝可梦 红·绿"
               ],
               "organizations": [
                 "Game Freak",
-                "Vandal",
-                "Nintendo"
+                "Nintendo",
+                "GQ España"
               ]
             }
           },
@@ -141651,32 +141932,6 @@
                 "Game Freak",
                 "GQ España",
                 "Nintendo"
-              ]
-            }
-          },
-          {
-            "id": "e33303d419",
-            "title": "[访谈翻译] 2016  Entrevistamos a los responsables de Pokémon: \"No creíamos hace 20 años que un juego así pudiese triunfar en todo el mundo\" 20年前我们并不相信会如此成功",
-            "url": "/访谈翻译/翻译/访谈整理/interview-25043/",
-            "date": "2016-12-05",
-            "year": "2016",
-            "source": "2016  Entrevistamos a los responsables de Pokémon: \"No creíamos hace 20 años que un juego así pudiese triunfar en todo el mundo\" 20年前我们并不相信会如此成功",
-            "type": "interview_translation",
-            "excerpt": "增田顺一与大森滋谈宝可梦二十年与《宝可梦 太阳·月亮》",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "大森滋"
-              ],
-              "works": [
-                "宝可梦 太阳·月亮",
-                "Pokémon GO",
-                "宝可梦 红·绿"
-              ],
-              "organizations": [
-                "Game Freak",
-                "Nintendo",
-                "GQ España"
               ]
             }
           },
@@ -145906,12 +146161,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -146552,12 +146807,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -148311,12 +148566,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -151213,12 +151468,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -156544,12 +156799,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -157461,12 +157716,12 @@
           {
             "id": "f2c82a0d3e",
             "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
             "entities": {
               "people": [
                 "杉森建"
@@ -157487,12 +157742,12 @@
           {
             "id": "bf1d62a9c7",
             "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
             "date": "2026-12-17",
             "year": "2026",
             "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "scan_translation",
-            "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
             "entities": {
               "people": [
                 "安藤絵美",
@@ -157510,6 +157765,34 @@
                 "Pokémon LEGENDS Z-A",
                 "宝可梦 太阳·月亮",
                 "宝可梦 钻石·珍珠"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "dacafdf06b",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+            "entities": {
+              "people": [
+                "杉森建",
+                "大村祐介",
+                "西田敦子",
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 黑·白",
+                "宝可梦 X·Y",
+                "宝可梦 太阳·月亮",
+                "宝可梦 红宝石·蓝宝石"
               ],
               "organizations": [
                 "Game Freak"
@@ -157877,6 +158160,27 @@
             }
           },
           {
+            "id": "0e7c721b10",
+            "title": "GAME FREAK 官方动作与UI设计师特写 M.I.：不局限于美术图形，而要全盘融入游戏构筑的无限可能",
+            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designer-mi/",
+            "date": "2021-12-27 10:00:00 +0900",
+            "year": "2021",
+            "source": "入社したのは、グラフィックだけでなく、ゲームづくりを丸ごとやりたかったから。｜デザイナー社員紹介 M.I.",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 官方设计师员工介绍：因渴望不局限于图形制作、而是从企划起全盘参与游戏开发而加入 GAME FREAK 的设计师 M.I.，讲述在企业说明会上对跨工种协作氛围一见钟情的求职经历；回顾新人培训中与同期程序员组队制作迷你游戏、所做角色动作获认可并直接实装进正作的惊喜；以及配属第一年便独立负责剧情事件企划与动作设计、在“对产出严格、沟通坦率”的",
+            "entities": {
+              "people": [
+                "M.I."
+              ],
+              "works": [
+                "宝可梦 剑·盾"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "37a12a4633",
             "title": "GAME FREAK 官方对谈 新人程序员篇：不是「只是实现」，而是「解决问题」（T.K. × R.H.）",
             "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-new-programmer/",
@@ -157893,27 +158197,6 @@
               "works": [
                 "宝可梦 剑·盾",
                 "宝可梦传说 阿尔宙斯"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
-            "id": "0e7c721b10",
-            "title": "GAME FREAK 官方动作与UI设计师特写 M.I.：不局限于美术图形，而要全盘融入游戏构筑的无限可能",
-            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designer-mi/",
-            "date": "2021-12-27 10:00:00 +0900",
-            "year": "2021",
-            "source": "入社したのは、グラフィックだけでなく、ゲームづくりを丸ごとやりたかったから。｜デザイナー社員紹介 M.I.",
-            "type": "interview_translation",
-            "excerpt": "GAME FREAK 官方设计师员工介绍：因渴望不局限于图形制作、而是从企划起全盘参与游戏开发而加入 GAME FREAK 的设计师 M.I.，讲述在企业说明会上对跨工种协作氛围一见钟情的求职经历；回顾新人培训中与同期程序员组队制作迷你游戏、所做角色动作获认可并直接实装进正作的惊喜；以及配属第一年便独立负责剧情事件企划与动作设计、在“对产出严格、沟通坦率”的",
-            "entities": {
-              "people": [
-                "M.I."
-              ],
-              "works": [
-                "宝可梦 剑·盾"
               ],
               "organizations": [
                 "Game Freak"
@@ -158027,42 +158310,6 @@
             }
           },
           {
-            "id": "bdec8f5db2",
-            "title": "《illustration》No.229 特别企划：7位插画家描绘的宝可梦集换式卡牌游戏插画",
-            "url": "/访谈翻译/翻译/杂志特辑/scan-illustration-229-7-artists-concept-cards/",
-            "date": "2021-01-18",
-            "year": "2021",
-            "source": "illustration No.229 特別企画「7人のイラストレーターが描くポケモンカードゲームイラスト」",
-            "type": "interview_translation",
-            "excerpt": "玄光社《illustration》No.229特别企划（pp.42–49）：池上赖幸、Amelicart、Gemi、木原未沙纪、矢野惠司、久野遥子、石黑亚矢子7位画师自选喜爱宝可梦创作原画，由Creatures协助制作7张非卖品概念卡牌，收录创作感言与简介。",
-            "entities": {
-              "people": [
-                "池上赖幸",
-                "Amelicart",
-                "Gemi",
-                "木原未沙纪",
-                "矢野惠司",
-                "久野遥子",
-                "石黑亚矢子"
-              ],
-              "works": [
-                "宝可梦集换式卡牌游戏",
-                "宝可梦 红·绿",
-                "宝可梦 金·银",
-                "宝可梦 太阳·月亮",
-                "宝可梦 剑·盾"
-              ],
-              "organizations": [
-                "玄光社",
-                "Creatures",
-                "Nintendo",
-                "Square Enix",
-                "KADOKAWA",
-                "Game Freak"
-              ]
-            }
-          },
-          {
             "id": "5c7e243705",
             "title": "《illustration》No.229 专访有田满弘：从初代至今描绘超550张宝可梦卡牌的创作历程",
             "url": "/访谈翻译/翻译/杂志特辑/scan-illustration-229-mitsuhiro-arita/",
@@ -158098,6 +158345,42 @@
                 "Nintendo",
                 "BBC",
                 "大英博物馆"
+              ]
+            }
+          },
+          {
+            "id": "bdec8f5db2",
+            "title": "《illustration》No.229 特别企划：7位插画家描绘的宝可梦集换式卡牌游戏插画",
+            "url": "/访谈翻译/翻译/杂志特辑/scan-illustration-229-7-artists-concept-cards/",
+            "date": "2021-01-18",
+            "year": "2021",
+            "source": "illustration No.229 特別企画「7人のイラストレーターが描くポケモンカードゲームイラスト」",
+            "type": "interview_translation",
+            "excerpt": "玄光社《illustration》No.229特别企划（pp.42–49）：池上赖幸、Amelicart、Gemi、木原未沙纪、矢野惠司、久野遥子、石黑亚矢子7位画师自选喜爱宝可梦创作原画，由Creatures协助制作7张非卖品概念卡牌，收录创作感言与简介。",
+            "entities": {
+              "people": [
+                "池上赖幸",
+                "Amelicart",
+                "Gemi",
+                "木原未沙纪",
+                "矢野惠司",
+                "久野遥子",
+                "石黑亚矢子"
+              ],
+              "works": [
+                "宝可梦集换式卡牌游戏",
+                "宝可梦 红·绿",
+                "宝可梦 金·银",
+                "宝可梦 太阳·月亮",
+                "宝可梦 剑·盾"
+              ],
+              "organizations": [
+                "玄光社",
+                "Creatures",
+                "Nintendo",
+                "Square Enix",
+                "KADOKAWA",
+                "Game Freak"
               ]
             }
           },
@@ -158296,24 +158579,24 @@
             }
           },
           {
-            "id": "ed31f972dc",
-            "title": "GAME FREAK 官方对谈 设计师篇（2019 年版）：不被「设计师」概念束缚的人（T.U. × J.K.）",
-            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-designer-2019/",
+            "id": "ee64b92c29",
+            "title": "GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）",
+            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pl-my/",
             "date": "2019-12-11 10:00:00 +0900",
             "year": "2019",
-            "source": "デザイナー対談｜採用情報",
+            "source": "Game Freak 採用情報 (Wayback 历史存档)",
             "type": "interview_translation",
-            "excerpt": "GAME FREAK 的设计师不只做设计，还追求整个游戏是否好玩。",
+            "excerpt": "2019年 GAME FREAK 官方招聘策划专访：毕业于武藏野美术大学、因参加 GAME JAM 转而立志从事游戏开发的策划 M.Y. 分享入职后的工作经历。她回顾了新人培训中果断推倒重做桌游的体会、入组《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》后担任“同行”企划主负责人的过程，以及在公司原创企划公募制度 GEAR Project 社",
             "entities": {
               "people": [
-                "T.U.",
-                "J.K."
+                "M.Y."
               ],
               "works": [
-                "宝可梦 黑2·白2"
+                "宝可梦 Let's Go！皮卡丘·Let's Go！伊布"
               ],
               "organizations": [
-                "Game Freak"
+                "Game Freak",
+                "武蔵野美術大学"
               ]
             }
           },
@@ -158430,6 +158713,28 @@
             }
           },
           {
+            "id": "ed31f972dc",
+            "title": "GAME FREAK 官方对谈 设计师篇（2019 年版）：不被「设计师」概念束缚的人（T.U. × J.K.）",
+            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-designer-2019/",
+            "date": "2019-12-11 10:00:00 +0900",
+            "year": "2019",
+            "source": "デザイナー対談｜採用情報",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 的设计师不只做设计，还追求整个游戏是否好玩。",
+            "entities": {
+              "people": [
+                "T.U.",
+                "J.K."
+              ],
+              "works": [
+                "宝可梦 黑2·白2"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "b8ffc84fc7",
             "title": "GAME FREAK 官方专访 程序员特辑：从『日月』自研碰撞引擎到 R&D 前沿技术追求（Y.I.）",
             "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pg-yi/",
@@ -158448,28 +158753,6 @@
               ],
               "organizations": [
                 "Game Freak"
-              ]
-            }
-          },
-          {
-            "id": "ee64b92c29",
-            "title": "GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）",
-            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pl-my/",
-            "date": "2019-12-11 10:00:00 +0900",
-            "year": "2019",
-            "source": "Game Freak 採用情報 (Wayback 历史存档)",
-            "type": "interview_translation",
-            "excerpt": "2019年 GAME FREAK 官方招聘策划专访：毕业于武藏野美术大学、因参加 GAME JAM 转而立志从事游戏开发的策划 M.Y. 分享入职后的工作经历。她回顾了新人培训中果断推倒重做桌游的体会、入组《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》后担任“同行”企划主负责人的过程，以及在公司原创企划公募制度 GEAR Project 社",
-            "entities": {
-              "people": [
-                "M.Y."
-              ],
-              "works": [
-                "宝可梦 Let's Go！皮卡丘·Let's Go！伊布"
-              ],
-              "organizations": [
-                "Game Freak",
-                "武蔵野美術大学"
               ]
             }
           },
@@ -257765,12 +258048,12 @@
         {
           "id": "f2c82a0d3e",
           "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-          "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+          "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
           "date": "2026-12-17",
           "year": "2026",
           "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-          "type": "scan_translation",
-          "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+          "type": "interview_translation",
+          "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
           "entities": {
             "people": [
               "杉森建"
@@ -257791,12 +258074,12 @@
         {
           "id": "bf1d62a9c7",
           "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-          "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+          "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
           "date": "2026-12-17",
           "year": "2026",
           "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-          "type": "scan_translation",
-          "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+          "type": "interview_translation",
+          "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
           "entities": {
             "people": [
               "安藤絵美",
@@ -257814,6 +258097,34 @@
               "Pokémon LEGENDS Z-A",
               "宝可梦 太阳·月亮",
               "宝可梦 钻石·珍珠"
+            ],
+            "organizations": [
+              "Game Freak"
+            ]
+          }
+        },
+        {
+          "id": "dacafdf06b",
+          "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+          "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+          "date": "2026-12-17",
+          "year": "2026",
+          "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+          "type": "interview_translation",
+          "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+          "entities": {
+            "people": [
+              "杉森建",
+              "大村祐介",
+              "西田敦子",
+              "井部真那"
+            ],
+            "works": [
+              "宝可梦 钻石·珍珠",
+              "宝可梦 黑·白",
+              "宝可梦 X·Y",
+              "宝可梦 太阳·月亮",
+              "宝可梦 红宝石·蓝宝石"
             ],
             "organizations": [
               "Game Freak"
@@ -258630,6 +258941,28 @@
           }
         },
         {
+          "id": "4311622bdb",
+          "title": "访谈来源：Pen Online 采访《ぽこ あ ポケモン》三社开发团队，谈没有对战的世界",
+          "url": "/访谈资料/来源登记/source-pen-online-2026-pokopia-three-companies/",
+          "date": "2026-06-09",
+          "year": "2026",
+          "source": "話題のビデオゲーム『ぽこ あ ポケモン』 開発チームが語る誕生秘話。「バトルのない世界を描く」",
+          "type": "article",
+          "excerpt": "来源记录与阅读导引。Pen Online 在宝可梦 30 周年特辑中采访《ぽこ あ ポケモン》（Pokémon Pokopia）三社联合开发团队，梳理跳出 RPG 对战框架、选定百变怪担任主角及以招式构筑慢生活循环的构想。",
+          "entities": {
+            "works": [
+              "Pokémon Pokopia",
+              "宝可梦 红·绿"
+            ],
+            "organizations": [
+              "The Pokémon Company",
+              "Game Freak",
+              "光荣特库摩游戏",
+              "Pen Online"
+            ]
+          }
+        },
+        {
           "id": "c11d943412",
           "title": "访谈来源：Pen Online 采访建筑师佐佐木慧，在《ぽこ あ ポケモン》中为关都最初的伙伴设计共居之塔",
           "url": "/访谈资料/来源登记/source-pen-online-2026-sasaki-kei-kanto-tower/",
@@ -258648,28 +258981,6 @@
             ],
             "organizations": [
               "axonometric",
-              "Pen Online"
-            ]
-          }
-        },
-        {
-          "id": "4311622bdb",
-          "title": "访谈来源：Pen Online 采访《ぽこ あ ポケモン》三社开发团队，谈没有对战的世界",
-          "url": "/访谈资料/来源登记/source-pen-online-2026-pokopia-three-companies/",
-          "date": "2026-06-09",
-          "year": "2026",
-          "source": "話題のビデオゲーム『ぽこ あ ポケモン』 開発チームが語る誕生秘話。「バトルのない世界を描く」",
-          "type": "article",
-          "excerpt": "来源记录与阅读导引。Pen Online 在宝可梦 30 周年特辑中采访《ぽこ あ ポケモン》（Pokémon Pokopia）三社联合开发团队，梳理跳出 RPG 对战框架、选定百变怪担任主角及以招式构筑慢生活循环的构想。",
-          "entities": {
-            "works": [
-              "Pokémon Pokopia",
-              "宝可梦 红·绿"
-            ],
-            "organizations": [
-              "The Pokémon Company",
-              "Game Freak",
-              "光荣特库摩游戏",
               "Pen Online"
             ]
           }
@@ -291225,12 +291536,12 @@
     {
       "id": "f2c82a0d3e",
       "title": "宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流",
-      "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/",
+      "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/",
       "date": "2026-12-17",
       "year": "2026",
       "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）",
-      "type": "scan_translation",
-      "excerpt": "GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学",
+      "type": "interview_translation",
+      "excerpt": "GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学",
       "entities": {
         "people": [
           "杉森建"
@@ -291249,14 +291560,42 @@
       }
     },
     {
+      "id": "dacafdf06b",
+      "title": "宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程",
+      "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/",
+      "date": "2026-12-17",
+      "year": "2026",
+      "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）",
+      "type": "interview_translation",
+      "excerpt": "GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学",
+      "entities": {
+        "people": [
+          "杉森建",
+          "大村祐介",
+          "西田敦子",
+          "井部真那"
+        ],
+        "works": [
+          "宝可梦 钻石·珍珠",
+          "宝可梦 黑·白",
+          "宝可梦 X·Y",
+          "宝可梦 太阳·月亮",
+          "宝可梦 红宝石·蓝宝石"
+        ],
+        "organizations": [
+          "Game Freak"
+        ]
+      }
+    },
+    {
       "id": "bf1d62a9c7",
       "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-      "url": "/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/",
+      "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
       "date": "2026-12-17",
       "year": "2026",
       "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-      "type": "scan_translation",
-      "excerpt": "GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let's Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+      "type": "interview_translation",
+      "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
       "entities": {
         "people": [
           "安藤絵美",

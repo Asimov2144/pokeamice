@@ -117,6 +117,9 @@ html body.layout--interview-editorial:has(.ed--scan) .initial-content { max-widt
     .sc-bar { position: static; }
     /* the original toggle hangs 46px left of a paragraph; the text keeps that much room */
     .sc-pane { padding-left: 48px; }
+    /* scan_images: false - no page images, the text stands alone */
+    &.sc--text .sc-reader, .sc--text .sc-reader { display: block; }
+    &.sc--text .sc-pane, .sc--text .sc-pane { margin: 0 auto; }
   }
 
   /* the stage: sticky, as tall as the window, the page inside scrolls and pans */
@@ -273,15 +276,30 @@ html body.layout--interview-editorial:has(.ed--scan) .initial-content { max-widt
   .sc-title-block__o { display: none; margin-top: 1px; font-size: 12px; font-weight: 500; line-height: 1.5; color: $sc-ink-faint; }
 
   /* a section head inside the piece */
-  .sc-heading {
+  .sc-heading,
+  &[data-era-skin] .sc-heading.parallel-text__block {
     position: relative;
     clear: both;
-    margin: 26px 0 14px;
+    margin: 36px 0 18px;
+    padding: 11px 14px !important;
+    border: 0 !important;
+    border-left: 4px solid $sc-accent !important;
+    border-bottom: 1px solid $sc-rule !important;
+    border-radius: 0 4px 4px 0 !important;
+    background: $sc-band !important;
     font-family: $sc-display;
-    font-size: clamp(17px, 1.8vw, 20px);
-    font-weight: 700;
-    line-height: 1.35;
+    font-size: clamp(19px, 2vw, 22px);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.38;
     color: $sc-ink;
+  }
+
+  .sc-heading > .ed-trans,
+  &[data-era-skin] .sc-heading > .ed-trans,
+  .sc-title-block__t.ed-trans,
+  &[data-era-skin] .sc-title-block__t.ed-trans {
+    font-weight: inherit !important;
   }
 
   .sc-heading__orig { display: none; margin: 2px 0 0; font-size: 12px; font-weight: 500; line-height: 1.5; color: $sc-ink-faint; }
@@ -532,6 +550,7 @@ html body.layout--interview-editorial:has(.ed--scan) .initial-content { max-widt
   .sc-views__btn + .sc-views__btn { border-color: #e6e8ec; }
   .sc-views__btn.is-active, .sc-views__btn[aria-pressed="true"], .sc-pages a.is-active { background: #e6e8ec; color: #15181d; }
   .sc-pages a:hover, .sc-status, .sc-region__kind, .sc-box, .sc-crop { background: #15181d; }
+  .sc-heading, &[data-era-skin] .sc-heading.parallel-text__block { background: #15181d !important; border-bottom-color: #2a2f37 !important; border-left-color: #d97706 !important; }
   .sc-page__head, .sc-apage__head, .sc-title-block { border-color: #e6e8ec; }
   .sc-title-block { border-bottom-color: #2a2f37; }
   .sc-status dd, .sc-region__id, .sc-region__cell, .sc-title-block__title, .sc-heading, .sc-heading-block__title, .sc-box__title .ed-trans, .sc-stage__num b, .sc-stage__btn { color: #e6e8ec; }

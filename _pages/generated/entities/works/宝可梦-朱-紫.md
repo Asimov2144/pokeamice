@@ -20,9 +20,9 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
-  <p>2026 · scan_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）</p>
-  <h3><a href="/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/">宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来</a></h3>
-  <span>GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let&#39;s Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望</span>
+  <p>2026 · interview_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）</p>
+  <h3><a href="/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/">宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来</a></h3>
+  <span>GAME FREAK 开发本部五位图形设计师与杉森建详述《Let&#39;s Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望</span>
 </article>
 
 <article class="resource-network-card">

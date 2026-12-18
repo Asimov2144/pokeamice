@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦 X·Y</h2>
-    <span>97 篇文章 · 2026 / 2025 / 2023 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013</span>
+    <span>98 篇文章 · 2026 / 2025 / 2023 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -20,9 +20,15 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
-  <p>2026 · scan_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）</p>
-  <h3><a href="/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/">宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流</a></h3>
-  <span>GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学</span>
+  <p>2026 · interview_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）</p>
+  <h3><a href="/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/">宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流</a></h3>
+  <span>GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2026 · interview_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）</p>
+  <h3><a href="/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/">宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程</a></h3>
+  <span>GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学</span>
 </article>
 
 <article class="resource-network-card">
@@ -140,12 +146,6 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · interview_translation · Full Interview with the Pokémon Sun &amp; Moon Developers</p>
-  <h3><a href="/访谈翻译/翻译/媒体专访/interview-gamexplain-2016-sun-moon-masuda-ohmori/">GameXplain 专访增田顺一、大森滋：《宝可梦 太阳·月亮》旧金山全本问答实录</a></h3>
-  <span>2016 年 10 月旧金山媒体试玩活动中，增田顺一与大森滋接受 GameXplain 专访，围绕新渲染引擎、夏威夷灵感、阿罗拉的样子、Z招式、诸岛巡礼、12 小时时差与配乐创作等 22 题展开完整对谈。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · interview_translation · Interview: First-time Pokémon Director Shigeru Ohmori Opens Up About Sun and Moon</p>
   <h3><a href="/访谈翻译/翻译/媒体专访/interview-usgamer-2016-ohmori-masuda-sun-moon/">USgamer 2016 专访大森滋、增田顺一：首次执掌全新世代的总监谈《宝可梦 太阳·月亮》</a></h3>
   <span>USgamer 试玩《宝可梦 太阳·月亮》序章后专访大森滋与增田顺一，梳理新作聚焦宝可梦生命感、以考验取代道馆、辅助型Z招式、初代经宝可梦虚拟银行联动、圆庆广场承袭加盟大道以及偏爱机巧进化机制等六大要点。</span>
@@ -155,6 +155,12 @@ search: false
   <p>2016 · interview_translation · Pokemon Soleil &amp; Lune : Junichi Masuda et Shigeru Ohmori nous donnent un max de détails</p>
   <h3><a href="/访谈翻译/翻译/媒体专访/interview-lacremedugaming-2016-sun-moon-masuda-ohmori/">La Crème du Gaming 2016：增田顺一与大森滋谈《宝可梦 太阳·月亮》——最爱初始宝可梦、Z招式、夏威夷灵感与道馆改革</a></h3>
   <span>法国游戏媒体 La Crème du Gaming 在 2016 年伦敦欧洲媒体巡回期间专访增田顺一与大森滋，围绕初始宝可梦偏好、Z招式与宝可寻像器、等身比例与演出革新、以夏威夷为原型的阿罗拉地区、传闻中的《宝可梦 Z》、以考验取代道馆的难度考量，以及通关后内容与双版本时差设计展开九问九答。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · interview_translation · Full Interview with the Pokémon Sun &amp; Moon Developers</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-gamexplain-2016-sun-moon-masuda-ohmori/">GameXplain 专访增田顺一、大森滋：《宝可梦 太阳·月亮》旧金山全本问答实录</a></h3>
+  <span>2016 年 10 月旧金山媒体试玩活动中，增田顺一与大森滋接受 GameXplain 专访，围绕新渲染引擎、夏威夷灵感、阿罗拉的样子、Z招式、诸岛巡礼、12 小时时差与配乐创作等 22 题展开完整对谈。</span>
 </article>
 
 <article class="resource-network-card">
@@ -182,15 +188,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · カロス地方</p>
-  <h3><a href="/gamefreak-director/lineblog-4758930/">【日记】2016年卡洛斯地区与法国</a></h3>
-  <span>增田顺一介绍《宝可梦 X·Y》卡洛斯地区名称源自古希腊语的“美”并采用全球统一写法，也分享了巴黎埃菲尔铁塔、教堂与夏夜光影等令自己持续着迷的法国魅力。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Prism Tower</p>
   <h3><a href="/gamefreak-director/lineblog-4768508/">【创作】2016年棱镜塔设计随笔</a></h3>
   <span>增田顺一在巴黎埃菲尔铁塔为次日的Japan Expo 2016取景拍照，回顾《宝可梦 X·Y》密阿雷市棱镜塔以埃菲尔铁塔与香水瓶为灵感的设计要求，并晒出彩排前的法式午餐。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · カロス地方</p>
+  <h3><a href="/gamefreak-director/lineblog-4758930/">【日记】2016年卡洛斯地区与法国</a></h3>
+  <span>增田顺一介绍《宝可梦 X·Y》卡洛斯地区名称源自古希腊语的“美”并采用全球统一写法，也分享了巴黎埃菲尔铁塔、教堂与夏夜光影等令自己持续着迷的法国魅力。</span>
 </article>
 
 <article class="resource-network-card">
@@ -350,12 +356,6 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2014 · interview_translation · Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!</p>
-  <h3><a href="/访谈翻译/翻译/媒体专访/interview-3djuegos-2014-oras-masuda-ohmori/">3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版</a></h3>
-  <span>2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2014 · interview_translation · Interview mit Junichi Masuda und Shigeru Ohmori (Game Freak)</p>
   <h3><a href="/访谈翻译/翻译/媒体专访/interview-ntower-2014-oras-masuda-ohmori/">ntower.de 2014：增田顺一与大森滋谈《宝可梦 欧米伽红宝石·阿尔法蓝宝石》——3D 丰缘、原始回归、翱翔天际与管乐重录</a></h3>
   <span>2014 年 10 月 14 日，德国任天堂媒体 ntower.de 于法兰克福欧洲任天堂媒体日专访制作人增田顺一与总监大森滋，围绕十周年立项与一年开发周期、秘密基地联机扩展、原始回归设定、华丽大赛翻新、与《X·Y》版本区隔、水下与高空探索、铜管配乐重录以及换装皮卡丘与图鉴导航展开对谈。</span>
@@ -377,6 +377,12 @@ search: false
   <p>2014 · interview_translation · Pokémon Saphir Alpha et Rubis Oméga sur 3DS, nous y avons joué</p>
   <h3><a href="/访谈翻译/翻译/媒体专访/interview-gameblog-2014-oras-masuda-frankfurt/">Gameblog 2014：法兰克福现场接触增田顺一与《宝可梦 欧米伽红宝石·阿尔法蓝宝石》试玩问答</a></h3>
   <span>2014 年 10 月 14 日，法国游戏媒体 Gameblog 记者 Julien Inverno 在法兰克福欧洲任天堂总部再度见到制作人增田顺一并试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》，以五组问答梳理本作 3D 演出升级、新增超级进化阵容、原始回归、潜行捕捉、换装皮卡丘与 amiibo 联动动向。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2014 · interview_translation · Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-3djuegos-2014-oras-masuda-ohmori/">3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版</a></h3>
+  <span>2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。</span>
 </article>
 
 <article class="resource-network-card">
@@ -404,15 +410,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2014 · interview_translation · Special Interview 001 株式会社ポケモンのキーパーソンが語るそれぞれのキャリアと志向性 「これまでの挑戦、これからの挑戦」</p>
-  <h3><a href="/developer-interviews/pokemon-company-recruit/interview-tpc-leaders-challenge/">宝可梦公司官方专访 领袖篇：支撑全球事业的核心管理者谈职业轨迹与挑战志向（河本拓 × 鹿瀬岛英介 × 福嶋ゆかり）</a></h3>
-  <span>三位核心管理者谈宣发、营业与品牌监修。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2014 · interview_translation · Special Interview 002 若手社員座談会 「僕らが未来を変えていく」 それぞれの仕事を通じて見えてきた、若手社員が目指すものとは？</p>
   <h3><a href="/developer-interviews/pokemon-company-recruit/interview-tpc-youth-roundtable/">宝可梦公司官方专访 青年座谈会：由我们来改变未来（大奈路まりな × 菅野隼人 × 古谷翔）</a></h3>
   <span>三名青年员工谈一线业务、入职契机与五年后的目标。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2014 · interview_translation · Special Interview 001 株式会社ポケモンのキーパーソンが語るそれぞれのキャリアと志向性 「これまでの挑戦、これからの挑戦」</p>
+  <h3><a href="/developer-interviews/pokemon-company-recruit/interview-tpc-leaders-challenge/">宝可梦公司官方专访 领袖篇：支撑全球事业的核心管理者谈职业轨迹与挑战志向（河本拓 × 鹿瀬岛英介 × 福嶋ゆかり）</a></h3>
+  <span>三位核心管理者谈宣发、营业与品牌监修。</span>
 </article>
 
 <article class="resource-network-card">

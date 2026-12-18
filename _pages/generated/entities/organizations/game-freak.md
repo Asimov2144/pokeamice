@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>Game Freak（GAME FREAK）</h2>
-    <span>928 篇文章 · 2026 / 2025 / 2024 / 2022 / 2021 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004 / 2000 / 1999 / 1998 / 1997 / 1996</span>
+    <span>929 篇文章 · 2026 / 2025 / 2024 / 2022 / 2021 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004 / 2000 / 1999 / 1998 / 1997 / 1996</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
@@ -20,15 +20,21 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
-  <p>2026 · scan_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）</p>
-  <h3><a href="/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol1-sugimori/">宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流</a></h3>
-  <span>GAME FREAK 常务董事兼艺术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人宝共存、反主流精神、水彩官图、进化之理与像素画美学</span>
+  <p>2026 · interview_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK1（ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る）</p>
+  <h3><a href="/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol1-sugimori/">宝可梦30周年视觉艺术设定集 BOOK1：杉森建专访 Vol.1——探寻宝可梦的源流</a></h3>
+  <span>GAME FREAK 常务董事兼美术总监杉森建回顾《红·绿》至《红宝石·蓝宝石》的设计源流：人与宝可梦共存、反潮流精神、水彩官图、生物自然规律与像素画美学</span>
 </article>
 
 <article class="resource-network-card">
-  <p>2026 · scan_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）</p>
-  <h3><a href="/访谈翻译/扫描存档/scan-pokemon-30th-artbook-vol3-designers/">宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来</a></h3>
-  <span>GAME FREAK 五位新生代主力图形设计师与杉森建首次同台详述《Let&#39;s Go》至《LEGENDS Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望</span>
+  <p>2026 · interview_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）</p>
+  <h3><a href="/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/">宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来</a></h3>
+  <span>GAME FREAK 开发本部五位图形设计师与杉森建详述《Let&#39;s Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2026 · interview_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK2（ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる）</p>
+  <h3><a href="/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/">宝可梦30周年视觉艺术设定集 BOOK2：杉森建×大村祐介专访 Vol.2——追溯宝可梦设计的发展历程</a></h3>
+  <span>GAME FREAK 美术总监杉森建与角色设计师大村祐介回溯《钻石·珍珠》至《太阳·月亮》的世代交接：甲贺忍蛙、超级喷火龙X、究极异兽、洛托姆图鉴与 3DCG 美学</span>
 </article>
 
 <article class="resource-network-card">
@@ -128,15 +134,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2021 · interview_translation · 新卒プログラマ対談｜採用情報</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-new-programmer/">GAME FREAK 官方对谈 新人程序员篇：不是「只是实现」，而是「解决问题」（T.K. × R.H.）</a></h3>
-  <span>专才与通才并存：支撑高效协作的工具环境，与绝不轻易说“做不到”的程序员信念。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2021 · interview_translation · 入社したのは、グラフィックだけでなく、ゲームづくりを丸ごとやりたかったから。｜デザイナー社員紹介 M.I.</p>
   <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designer-mi/">GAME FREAK 官方动作与UI设计师特写 M.I.：不局限于美术图形，而要全盘融入游戏构筑的无限可能</a></h3>
   <span>GAME FREAK 官方设计师员工介绍：因渴望不局限于图形制作、而是从企划起全盘参与游戏开发而加入 GAME FREAK 的设计师 M.I.，讲述在企业说明会上对跨工种协作氛围一见钟情的求职经历；回顾新人培训中与同期程序员组队制作迷你游戏、所做角色动作获认可并直接实装进正作的惊喜；以及配属第一年便独立负责剧情事件企划与动作设计、在“对产出严格、沟通坦率”的</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2021 · interview_translation · 新卒プログラマ対談｜採用情報</p>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-new-programmer/">GAME FREAK 官方对谈 新人程序员篇：不是「只是实现」，而是「解决问题」（T.K. × R.H.）</a></h3>
+  <span>专才与通才并存：支撑高效协作的工具环境，与绝不轻易说“做不到”的程序员信念。</span>
 </article>
 
 <article class="resource-network-card">
@@ -158,15 +164,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2021 · interview_translation · illustration No.229 特別企画「7人のイラストレーターが描くポケモンカードゲームイラスト」</p>
-  <h3><a href="/访谈翻译/翻译/杂志特辑/scan-illustration-229-7-artists-concept-cards/">《illustration》No.229 特别企划：7位插画家描绘的宝可梦集换式卡牌游戏插画</a></h3>
-  <span>玄光社《illustration》No.229特别企划（pp.42–49）：池上赖幸、Amelicart、Gemi、木原未沙纪、矢野惠司、久野遥子、石黑亚矢子7位画师自选喜爱宝可梦创作原画，由Creatures协助制作7张非卖品概念卡牌，收录创作感言与简介。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2021 · interview_translation · illustration No.229 特集「イラストレーションの視点から考えるポケモンカードゲーム」インタビュー 有田満弘</p>
   <h3><a href="/访谈翻译/翻译/杂志特辑/scan-illustration-229-mitsuhiro-arita/">《illustration》No.229 专访有田满弘：从初代至今描绘超550张宝可梦卡牌的创作历程</a></h3>
   <span>玄光社《illustration》No.229有田满弘长篇专访（pp.24–29）：自1996年初代绘制超550张卡牌的他，详谈入行转机、初代摸索、铅笔底稿、TAG TEAM GX构图、海外版包装与随身速写训练。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2021 · interview_translation · illustration No.229 特別企画「7人のイラストレーターが描くポケモンカードゲームイラスト」</p>
+  <h3><a href="/访谈翻译/翻译/杂志特辑/scan-illustration-229-7-artists-concept-cards/">《illustration》No.229 特别企划：7位插画家描绘的宝可梦集换式卡牌游戏插画</a></h3>
+  <span>玄光社《illustration》No.229特别企划（pp.42–49）：池上赖幸、Amelicart、Gemi、木原未沙纪、矢野惠司、久野遥子、石黑亚矢子7位画师自选喜爱宝可梦创作原画，由Creatures协助制作7张非卖品概念卡牌，收录创作感言与简介。</span>
 </article>
 
 <article class="resource-network-card">
@@ -224,9 +230,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2019 · interview_translation · デザイナー対談｜採用情報</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-designer-2019/">GAME FREAK 官方对谈 设计师篇（2019 年版）：不被「设计师」概念束缚的人（T.U. × J.K.）</a></h3>
-  <span>GAME FREAK 的设计师不只做设计，还追求整个游戏是否好玩。</span>
+  <p>2019 · interview_translation · Game Freak 採用情報 (Wayback 历史存档)</p>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pl-my/">GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）</a></h3>
+  <span>2019年 GAME FREAK 官方招聘策划专访：毕业于武藏野美术大学、因参加 GAME JAM 转而立志从事游戏开发的策划 M.Y. 分享入职后的工作经历。她回顾了新人培训中果断推倒重做桌游的体会、入组《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》后担任“同行”企划主负责人的过程，以及在公司原创企划公募制度 GEAR Project 社</span>
 </article>
 
 <article class="resource-network-card">
@@ -260,15 +266,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2019 · interview_translation · Game Freak 採用情報 (Wayback 历史存档)</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pg-yi/">GAME FREAK 官方专访 程序员特辑：从『日月』自研碰撞引擎到 R&amp;D 前沿技术追求（Y.I.）</a></h3>
-  <span>2019年 GAME FREAK 官方招聘程序员专访：曾在家用机游戏与中间件开发公司任职6年的工程师 Y.I. 讲述中途加入 GAME FREAK 后的成长历程。入职后先参与 3DS《宝可梦 太阳·月亮》，从零打造碰撞引擎；入职第3年担任 Switch 首作《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》程序分部总监，负责 150 多只宝可梦</span>
+  <p>2019 · interview_translation · デザイナー対談｜採用情報</p>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-designer-2019/">GAME FREAK 官方对谈 设计师篇（2019 年版）：不被「设计师」概念束缚的人（T.U. × J.K.）</a></h3>
+  <span>GAME FREAK 的设计师不只做设计，还追求整个游戏是否好玩。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2019 · interview_translation · Game Freak 採用情報 (Wayback 历史存档)</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pl-my/">GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）</a></h3>
-  <span>2019年 GAME FREAK 官方招聘策划专访：毕业于武藏野美术大学、因参加 GAME JAM 转而立志从事游戏开发的策划 M.Y. 分享入职后的工作经历。她回顾了新人培训中果断推倒重做桌游的体会、入组《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》后担任“同行”企划主负责人的过程，以及在公司原创企划公募制度 GEAR Project 社</span>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pg-yi/">GAME FREAK 官方专访 程序员特辑：从『日月』自研碰撞引擎到 R&amp;D 前沿技术追求（Y.I.）</a></h3>
+  <span>2019年 GAME FREAK 官方招聘程序员专访：曾在家用机游戏与中间件开发公司任职6年的工程师 Y.I. 讲述中途加入 GAME FREAK 后的成长历程。入职后先参与 3DS《宝可梦 太阳·月亮》，从零打造碰撞引擎；入职第3年担任 Switch 首作《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》程序分部总监，负责 150 多只宝可梦</span>
 </article>
 
 <article class="resource-network-card">

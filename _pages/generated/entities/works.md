@@ -17,15 +17,15 @@ search: false
   </div>
   <div class="resource-network-index" id="entityIndexGrid">
     <a href="/entities/works/宝可梦-红-绿/" data-entity-filter="宝可梦 红·绿 宝可梦 红·绿"><strong>宝可梦 红·绿</strong><span>205 条资料</span></a>
-<a href="/entities/works/宝可梦-黑-白/" data-entity-filter="宝可梦 黑·白 宝可梦 黑·白"><strong>宝可梦 黑·白</strong><span>132 条资料</span></a>
+<a href="/entities/works/宝可梦-黑-白/" data-entity-filter="宝可梦 黑·白 宝可梦 黑·白"><strong>宝可梦 黑·白</strong><span>133 条资料</span></a>
 <a href="/entities/works/pokemon-go/" data-entity-filter="pokémon go pokémon go"><strong>Pokémon GO</strong><span>116 条资料</span></a>
-<a href="/entities/works/宝可梦-太阳-月亮/" data-entity-filter="宝可梦 太阳·月亮 宝可梦 太阳·月亮"><strong>宝可梦 太阳·月亮</strong><span>107 条资料</span></a>
-<a href="/entities/works/宝可梦-钻石-珍珠/" data-entity-filter="宝可梦 钻石·珍珠 宝可梦 钻石·珍珠"><strong>宝可梦 钻石·珍珠</strong><span>103 条资料</span></a>
-<a href="/entities/works/宝可梦-x-y/" data-entity-filter="宝可梦 x·y 宝可梦 x·y"><strong>宝可梦 X·Y</strong><span>97 条资料</span></a>
+<a href="/entities/works/宝可梦-太阳-月亮/" data-entity-filter="宝可梦 太阳·月亮 宝可梦 太阳·月亮"><strong>宝可梦 太阳·月亮</strong><span>108 条资料</span></a>
+<a href="/entities/works/宝可梦-钻石-珍珠/" data-entity-filter="宝可梦 钻石·珍珠 宝可梦 钻石·珍珠"><strong>宝可梦 钻石·珍珠</strong><span>104 条资料</span></a>
+<a href="/entities/works/宝可梦-x-y/" data-entity-filter="宝可梦 x·y 宝可梦 x·y"><strong>宝可梦 X·Y</strong><span>98 条资料</span></a>
 <a href="/entities/works/宝可梦-金-银/" data-entity-filter="宝可梦 金·银 宝可梦 金·银"><strong>宝可梦 金·银</strong><span>86 条资料</span></a>
 <a href="/entities/works/宝可梦集换式卡牌游戏/" data-entity-filter="宝可梦集换式卡牌游戏 宝可梦集换式卡牌游戏"><strong>宝可梦集换式卡牌游戏</strong><span>65 条资料</span></a>
 <a href="/entities/works/宝可梦-动画系列/" data-entity-filter="宝可梦 动画系列 宝可梦 动画系列"><strong>宝可梦 动画系列</strong><span>62 条资料</span></a>
-<a href="/entities/works/宝可梦-红宝石-蓝宝石/" data-entity-filter="宝可梦 红宝石·蓝宝石 宝可梦 红宝石·蓝宝石"><strong>宝可梦 红宝石·蓝宝石</strong><span>59 条资料</span></a>
+<a href="/entities/works/宝可梦-红宝石-蓝宝石/" data-entity-filter="宝可梦 红宝石·蓝宝石 宝可梦 红宝石·蓝宝石"><strong>宝可梦 红宝石·蓝宝石</strong><span>60 条资料</span></a>
 <a href="/entities/works/宝可梦-白金/" data-entity-filter="宝可梦 白金 宝可梦 白金"><strong>宝可梦 白金</strong><span>52 条资料</span></a>
 <a href="/entities/works/超梦的逆袭/" data-entity-filter="超梦的逆袭 超梦的逆袭"><strong>超梦的逆袭</strong><span>51 条资料</span></a>
 <a href="/entities/works/宝可梦-心金-魂银/" data-entity-filter="宝可梦 心金·魂银 宝可梦 心金·魂银"><strong>宝可梦 心金·魂银</strong><span>49 条资料</span></a>

@@ -138,6 +138,7 @@
     .ed-turn__who::before { content: none; }
     .ed-turn--question .ed-turn__who { color: var(--form-soft); }
     .ed-turn__text { min-width: 0; }
+    .ed-pokemon-refs { grid-column: 2; }
     .ed-chapter:not(:has(.ed-chapter__title)) .ed-turn--question .ed-trans {
       font-family: inherit;
       font-size: 17px;

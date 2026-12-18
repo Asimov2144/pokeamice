@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1418,
+   "value": 1419,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -72,7 +72,7 @@
    "definition_en": "Original long-form analyses (category 长文分析)."
   },
   "kind_scan": {
-   "value": 61,
+   "value": 59,
    "label": "扫描翻译",
    "label_en": "Magazine scans",
    "group": "kind",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 603,
+   "value": 606,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,20 +128,12 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 664,
+   "value": 665,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
    "definition": "首页「访谈翻译」栏目列出的条目 = 访谈翻译 + 扫描翻译。",
    "definition_en": "The home page's interview tab: interviews plus magazine scans."
-  },
-  "scan_book_interview": {
-   "value": 2,
-   "label": "book_interview",
-   "label_en": "book_interview",
-   "group": "scan",
-   "definition": "扫描翻译中 source_kind 为 book_interview 的条目；各扫描类型加起来等于扫描翻译。",
-   "definition_en": "Scans whose source_kind is book_interview; scan types add up to all scans."
   },
   "scan_magazine_feature": {
    "value": 16,
@@ -176,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1418,
+   "value": 1419,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -240,7 +232,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_ja": {
-   "value": 564,
+   "value": 565,
    "label": "原文日语",
    "label_en": "Japanese sources",
    "group": "source_lang",
@@ -264,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1415,
+   "value": 1416,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -312,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1415,
+   "value": 1416,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -352,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2401,
+   "value": 2402,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -1777,7 +1769,8 @@
   "_posts/2026-11-05-corporate-topic-56-noto-satoyama-pokemon-with-you-airport.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
   "_posts/2026-12-07-interview-billboard-japan-2026-higedan-evergreen-pokemon-30th.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
-  "_posts/2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026, "scan_type": "book_interview"},
-  "_posts/2026-12-17-scan-pokemon-30th-artbook-vol3-designers.md": {"kind": "scan", "type_label": "扫描翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026, "scan_type": "book_interview"}
+  "_posts/2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026},
+  "_posts/2026-12-17-scan-pokemon-30th-artbook-vol3-designers.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "ja", "year": 2026}
  }
 }

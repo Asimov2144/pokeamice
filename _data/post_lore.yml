@@ -59667,6 +59667,9 @@
 2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori:
   facets:
     people:
+    - name: 元宫秀介
+      role: speaker
+      slug: motomiya-shusuke
     - name: 杉森建
       role: speaker
       slug: sugimori-ken
@@ -59690,6 +59693,8 @@
       ndex: 103
     - name: 钻角犀兽
       ndex: 112
+    - name: 吉利蛋
+      ndex: 113
     - name: 拉普拉斯
       ndex: 131
     - name: 百变怪
@@ -59719,9 +59724,103 @@
       slug: null
   id: scan-pokemon-30th-artbook-vol1-sugimori
   observations: []
+2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura:
+  facets:
+    people:
+    - name: 元宫秀介
+      role: speaker
+      slug: motomiya-shusuke
+    - name: 杉森建
+      role: speaker
+      slug: sugimori-ken
+    - name: 大村祐介
+      role: speaker
+      slug: ohmura-yusuke
+    - name: 西田敦子
+      role: mentioned
+      slug: nishida-atsuko
+    - name: 井部真那
+      role: mentioned
+      slug: ibe-mana
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 阿罗拉椰蛋树
+      ndex: 103
+    - name: 黑暗鸦
+      ndex: 198
+    - name: 大嘴娃
+      ndex: 303
+    - name: 波加曼
+      ndex: 393
+    - name: 乌鸦头头
+      ndex: 430
+    - name: 洛托姆
+      ndex: 479
+    - name: 帝牙卢卡
+      ndex: 483
+    - name: 帕路奇亚
+      ndex: 484
+    - name: 水水獭
+      ndex: 501
+    - name: 大剑鬼
+      ndex: 503
+    - name: 豆豆鸽
+      ndex: 519
+    - name: 哥德宝宝
+      ndex: 574
+    - name: 哥德小童
+      ndex: 575
+    - name: 哥德小姐
+      ndex: 576
+    - name: 熔蚁兽
+      ndex: 631
+    - name: 莱希拉姆
+      ndex: 643
+    - name: 捷克罗姆
+      ndex: 644
+    - name: 美洛耶塔
+      ndex: 648
+    - name: 甲贺忍蛙
+      ndex: 658
+    - name: 哲尔尼亚斯
+      ndex: 716
+    - name: 伊裴尔塔尔
+      ndex: 717
+    - name: 花舞鸟
+      ndex: 741
+    - name: 花疗环环
+      ndex: 764
+    - name: 索尔迦雷欧
+      ndex: 791
+    - name: 露奈雅拉
+      ndex: 792
+    - name: 虚吾伊德
+      ndex: 793
+    - name: 铁火辉夜
+      ndex: 797
+    works:
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦 黑·白
+      slug: black-white
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+  id: scan-pokemon-30th-artbook-vol2-sugimori-omura
+  observations: []
 2026-12-17-scan-pokemon-30th-artbook-vol3-designers:
   facets:
     people:
+    - name: 元宫秀介
+      role: speaker
+      slug: motomiya-shusuke
     - name: 安藤絵美
       role: speaker
       slug: ando-emi
@@ -59752,7 +59851,7 @@
       ndex: 121
     - name: 卡比兽
       ndex: 143
-    - name: 火暴兽
+    - name: 洗翠火暴兽
       ndex: 157
     - name: 沙奈朵
       ndex: 282
@@ -59762,13 +59861,13 @@
       ndex: 475
     - name: 阿尔宙斯
       ndex: 493
-    - name: 大剑鬼
+    - name: 洗翠大剑鬼
       ndex: 503
     - name: 超能妙喵
       ndex: 678
     - name: 龟足巨铠
       ndex: 689
-    - name: 狙射树枭
+    - name: 洗翠狙射树枭
       ndex: 724
     - name: 夜盗火蜥
       ndex: 757
