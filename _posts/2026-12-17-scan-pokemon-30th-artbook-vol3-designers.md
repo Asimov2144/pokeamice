@@ -7,6 +7,7 @@ title_ja: ゲームフリーク Special Interview Vol.3 ポケモンのデザイ
 date: 2026-12-17
 date_note: 官方发售日为2026年12月18日（全3册同时发售）；本站于2026年12月17日据先行取得的实体书收录。
 era_skin: 2026
+featured_image: /assets/img/interviews/pokemon-30th-artbook-2026/book3-cover.webp
 categories:
 - 访谈翻译
 - 开发者访谈
