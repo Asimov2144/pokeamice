@@ -208,6 +208,7 @@ supp_sources:
   - zh: 蚊香蝌蚪
     designer: morimoto
 - label: 《ポケットモンスター ビジュアルアートブック》BOOK3（OVERLAP，2026-12-18）Special Interview Vol.3，p.454–461
+  post: 2026-12-17-scan-pokemon-30th-artbook-vol3-designers
   id: S27
   used:
   - zh: 迷布莉姆
@@ -289,6 +290,7 @@ supp_sources:
   - zh: 超级宝石海星
     designer: misaki-hashimoto
 - label: 《ポケットモンスター ビジュアルアートブック》BOOK2（OVERLAP，2026-12-18）Special Interview Vol.2，p.496–501
+  post: 2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura
   id: S28
   used:
   - zh: 帝牙卢卡
@@ -342,6 +344,7 @@ supp_sources:
   - zh: 露奈雅拉
     designer: ibe
 - label: 《ポケットモンスター ビジュアルアートブック》BOOK1（OVERLAP，2026-12-18）Special Interview Vol.1，p.480–485
+  post: 2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori
   id: S29
   used:
   - zh: 小磁怪
