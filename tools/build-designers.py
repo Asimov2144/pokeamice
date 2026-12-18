@@ -84,13 +84,14 @@ REMARK_ZH = {
 REGIONAL = {
     "Alolan": ("阿罗拉", {26: 10100, 74: 10109, 75: 10110, 76: 10111, 88: 10112, 89: 10113, 103: 10114}),
     "Galarian": ("伽勒尔", {263: 10174, 264: 10175}),
-    "Hisuian": ("洗翠", {58: 10229, 59: 10230, 215: 10235, 570: 10238, 571: 10239}),
+    "Hisuian": ("洗翠", {58: 10229, 59: 10230, 157: 10233, 215: 10235, 503: 10236, 570: 10238, 571: 10239, 724: 10244}),
     "Paldean": ("帕底亚", {128: 10250}),          # 斗战种；三个种类共用一格
 }
 SUPPLEMENT = ROOT / "archive" / "designers" / "supplement.yml"
 ROLE_ZH = {"co": "合作", "idea": "构想", "draft": "初稿", "colors": "配色"}
 # 原表出处 → 站内已收的同一篇（文件名不带 .md；只收确认是同一来源的）
 SOURCE_POSTS = {
+    1: "2000-07-01-interview-nom-gold-silver-gamefreak",
     3: "2009-09-04-interview-iwata-asks-hgss-chapter-1-red-green-mew",
     6: "2011-03-01-interview-eurogamer-masuda-sugimori-black-white-brains",
     8: "2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers",
@@ -102,23 +103,38 @@ SOURCE_POSTS = {
     19: "2011-02-21-scan-ndream-2011-04-bw-design-secrets-part2",
     20: "2011-03-21-scan-ndream-2011-05-bw-design-secrets-ex",
     21: "2011-03-05-interview-1up-black-white-how-pokemon-get-made",
-    22: "2010-11-20-interview-nintendodream-201-sugimori-bw-characters",
+    22: "2010-11-20-scan-ndream-2011-01-bw-design-secrets",          # 同一期里讲宝可梦设计的那几页
+    34: "1998-01-21-interview-gamefreak-1998-01-atsuko-nishida",
     40: "2018-06-25-interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design",
     41: "2019-11-20-interview-cit-kensaku-nabana-robotics",
     43: "2000-07-01-interview-nintendopower-gold-silver-roundtable",
+    49: "2000-01-01-interview-shmuplations-2000-ken-sugimori",
 }
+# 原表标错的出处编号：(设计者, 原编号) → 实际编号。2026-12-18 逐条核对时发现：
+# 40 是西田敦子的访谈，没有提到森次；39 是森次本人的推文，原表列了却没有条目引用
+SOURCE_FIX = {("Keiko Moritsugu", 40): 39}
 # 原表把纸本 / 视频出处写成文字，这里补中文说明
 SOURCE_ZH = {
+    4: "剧场版官方博客，2006-07（原页已下线，2026-12 未能打开存档核对）",
+    5: "宝可梦官方商店网站（原页已下线，2026-12 未能打开存档核对）",
     9: "Nintendo DREAM vol.187 访谈",
     19: "Nintendo DREAM vol.204（2011 年 4 月号）",
     20: "Nintendo DREAM vol.205（2011 年 5 月号）",
     21: "周刊 Fami通 No.1140（2010-11-11）「报道特集 宝可梦热卖的理由」",
     22: "Nintendo DREAM vol.201（2011 年 1 月号）",
+    25: "Virtual Console 联动：游戏里「森本」的台词",
+    27: "森次庆子推文（已删除，无法再核对）",
+    30: "James Turner 推文（已删除，无法再核对）",
+    32: "James Turner 推文（已删除，无法再核对）",
+    33: "James Turner 推文（已删除，无法再核对）",
+    35: "佐久间さのすけ 推文：夸鹤田的睡睡菇，上下文更像在说卡牌插画",
+    39: "森次庆子推文（已删除；截图见补充出处）",
     43: "Nintendo Power vol.134（2000 年 7 月）",
+    46: "巴黎宝可梦中心开业报道（只有现场照片，正文没写设计者）",
     52: "动画《宝可梦 起源》（2013）",
     54: "GAME FREAK 插画演示 第 1 集：杉森建 × Pulseman（YouTube）",
     71: "宝可梦集换式卡牌游戏 插画集",
-    72: "宝可梦中心在线 My151 活动",
+    72: "宝可梦中心在线 My151 活动（原页已下线，2026-12 未能打开存档核对）",
 }
 
 
@@ -187,9 +203,11 @@ def parse_snapshot(src):
 
 
 def is_design_role(role):
-    """名单里的"宝可梦设计"：看职务路径的最后一段。参数 / 叫声 / 游戏设计 / 3D / 图标 / 协调 / 动作等都不算。"""
+    """名单里的"宝可梦设计"：看职务路径的最后一段。参数 / 叫声 / 游戏设计 / 3D / 图标 / 协调 / 动作等都不算。
+    剑·盾的「Concept Design Planning: Pokémon & Character Design」（世界设定 宝可梦＆人物设计）算：
+    和阿尔宙斯的「Concept Art, Pokémon & Human Designs」是同一类栏目，所以不能按 planning 一词排除。"""
     seg = (role or "").split(" / ")[-1]
-    if re.search(r"parameter|voice|game ?design|global link|world tournament|3-?d|icon|coordinat|version|movie|motion|effect|planning", seg, re.I):
+    if re.search(r"parameter|voice|game ?design|global link|world tournament|3-?d|icon|coordinat|version|movie|motion|effect", seg, re.I):
         return False
     return bool(re.search(r"(pok[eé]mon|monster)s?\b.*design|concept art, pok[eé]mon", seg, re.I))
 
@@ -327,7 +345,8 @@ def main():
             "name": person["name"] if person else row["ja"].replace("-", "").strip(),
             "credits_key": entry["key"],
             "gens": gens,
-            "pokemon": [pokemon(i) for i in lists.get(row["anchor"], [])] if row["anchor"] else [],
+            "pokemon": [pokemon(dict(i, refs=[SOURCE_FIX.get((row["en"], n), n) for n in i["refs"]]))
+                        for i in lists.get(row["anchor"], [])] if row["anchor"] else [],
         }
         if person:
             d["person"] = person["slug"]
@@ -364,13 +383,13 @@ def main():
     # 补充条目（archive/designers/supplement.yml）：排在各人原表条目之后，出处编号 S1、S2…（原表出处写 gf<N> 的直接用 N）
     supp = yaml.safe_load(SUPPLEMENT.read_text(encoding="utf-8"))
     by_name = {d["en"]: d for d in designers}
-    supp_sources, sid = [], {}
-    for e in supp["entries"]:
-        d = by_name.get(e["designer"])
-        if not d:
-            raise SystemExit(f"补充条目的设计者不在原表里：{e['designer']}")
+    extra_by_name = {e["en"]: e for e in extra}
+    supp_sources, sid, supp_designers = [], {}, []
+
+    def refs_of(keys):
+        """出处键 → 页面编号；补充出处按第一次被引用的先后编 S1、S2…"""
         refs = []
-        for k in e["sources"]:
+        for k in keys:
             if re.fullmatch(r"gf\d+", k):
                 refs.append(int(k[2:]))
                 continue
@@ -383,6 +402,27 @@ def main():
                     raise SystemExit(f"补充出处 {k} 对应的帖子不存在：{s['post']}")
                 supp_sources.append(s)
             refs.append(sid[k])
+        return refs
+
+    for e in supp["entries"]:
+        d = by_name.get(e["designer"])
+        if not d:
+            # 原表没收、名单有宝可梦设计署名的人：仍留在 extra 表里，另给一张卡放补充的宝可梦
+            x = extra_by_name.get(e["designer"])
+            if not x:
+                raise SystemExit(f"补充条目的设计者既不在原表、也没有名单署名：{e['designer']}")
+            d = {"id": norm(x["en"]).replace(" ", "-"), "en": x["en"], "ja": x["ja"], "name": x.get("name") or x["ja"] or x["en"],
+                 "credits_key": x["credits_key"],
+                 "gens": [dict(g, state="credits" if g["games"] else "") for g in x["gens"]], "pokemon": []}
+            person = people_by_key.get(x["credits_key"])
+            if person:
+                d["person"] = person["slug"]
+                if person.get("avatar"):
+                    d["avatar"] = person["avatar"]
+            x["card"] = d["id"]
+            by_name[d["en"]] = d
+            supp_designers.append(d)
+        refs = refs_of(e["sources"])
         p = dict(resolve(f"{e['form']} {e['pokemon']}" if e.get("form") else e["pokemon"]), refs=refs, supp=True)
         if e.get("role") in ROLE_ZH:
             p["role"] = ROLE_ZH[e["role"]]
@@ -392,13 +432,17 @@ def main():
             p["unsure"] = True
         d["pokemon"].append(p)
     for a in supp.get("annotate", []):
-        hit = [p for p in by_name[a["designer"]]["pokemon"] if p["en"] == a["pokemon"] and not p.get("supp")]
+        hit = [p for p in by_name[a["designer"]]["pokemon"] if p["en"] == a["pokemon"]]
         if not hit:
-            raise SystemExit(f"annotate 对不上原表条目：{a}")
-        hit[0]["note"] = a["remark"]
+            raise SystemExit(f"annotate 对不上已有条目：{a}")
+        if a.get("remark"):
+            hit[0]["note"] = a["remark"]
+        if a.get("unsure"):
+            hit[0]["unsure"] = True
+        hit[0]["refs"] = hit[0]["refs"] + [r for r in refs_of(a.get("sources", [])) if r not in hit[0]["refs"]]
 
     used = defaultdict(list)          # 出处 → 引了它的宝可梦（出处列表里反查用）
-    for d in designers:
+    for d in designers + supp_designers:
         for p in d["pokemon"]:
             for n in p["refs"]:
                 used[n].append({"zh": p["zh"], "designer": d["id"]})
@@ -415,7 +459,7 @@ def main():
 
     # 按图鉴号的一览：同一只宝可梦（含形态）一行，列出设计者
     dex = []
-    for d in designers:
+    for d in designers + supp_designers:
         for p in d["pokemon"]:
             dex.append(dict(p, designer=d["id"], designer_name=d["name"]))
     for p in unknown:
@@ -428,7 +472,7 @@ def main():
         print(f"\n名单里有宝可梦设计署名、原表没收：{len(extra)} 人")
         for e in extra:
             print("  ", e["en"], e["ja"], e.get("person", ""), [g["short"] for x in e["gens"] for g in x["games"]])
-        print(f"\n补充条目 {len(supp['entries'])} 条、补充出处 {len(supp_sources)} 条、原表条目加注 {len(supp.get('annotate', []))} 条")
+        print(f"\n补充条目 {len(supp['entries'])} 条、补充出处 {len(supp_sources)} 条、已有条目加注或加出处 {len(supp.get('annotate', []))} 条")
         return
 
     sprites = sorted({p["sprite"] for p in dex})
@@ -456,6 +500,7 @@ def main():
         "gens": [{"gen": n, "games": [{"game": s, "short": SHORT[s], "title": games[s]["title_zh"]} for s in slugs]}
                  for n, slugs in GENS],
         "designers": designers,
+        "supp_designers": supp_designers,
         "unknown": unknown,
         "extra": extra,
         "dex": dex,

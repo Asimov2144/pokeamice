@@ -1146,6 +1146,8 @@ def build_extras(out: Path, post_ids: set[str]) -> dict:
         counts["media_items"] = media.get("total") or 0
     des = load_yaml(ROOT / "_data" / "pokemon_designers.yml") or {}
     if des:
+        #  只在补充条目里出现的设计者单独一列（网页的世代表不算他们）；App 按 id 在 designers 里找人，并进去
+        des["designers"] = (des.get("designers") or []) + (des.pop("supp_designers", None) or [])
         des = walk({k: v for k, v in des.items() if k not in ("changelog", "rejected")})
         dump(out / "designers.json", des)
         counts["designers"] = len(des.get("designers") or [])
