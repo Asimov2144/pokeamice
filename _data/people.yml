@@ -1,8 +1,3 @@
-# 人物库：站内 entities.people 的每个名字一条。slug 定 URL（/people/<slug>/），avatar 是主头像，
-# portraits 是不同时期的照片（image / year / source），avatar_source 记主头像出处；aliases 供检索；
-# kind=character 是动画角色、kind=figure 是只被引述的人物，都不建人物页。由 tools/build-people.py 维护：registry 只添加不覆盖，
-# harvest 按脚本里 PORTRAITS 表（已核对过身份的照片）裁头像；portraits 里的 post 是照片所在的条目，该条目优先显示这张。
-# kind=staff 是只出现在游戏 staff 名单里的人（tools/build-credits-site.py 按门槛追加，credits_key 对 archive/credits/index.yml），建页但不进受访者目录。
 - name: 增田顺一
   slug: masuda-junichi
   aliases:
@@ -3775,11 +3770,13 @@
   - おおの かつみ
 - name: 安藤絵美
   slug: ando-emi
-  kind: staff
   credits_key: ando emi
   aliases:
+  - 安藤绘美
   - Emi Ando
   - あんどう えみ
+  org: GAME FREAK
+  role: 图形设计师（开发本部，2013年入职）
 - name: 李贤贞
   slug: hyunjung-lee
   credits_key: hyonjyon lee
@@ -4599,11 +4596,12 @@
   - もりた あやね
 - name: 阿部杏子
   slug: abe-kyoko
-  kind: staff
   credits_key: abe kyoko
   aliases:
   - Kyoko Abe
   - あべ きょうこ
+  org: GAME FREAK
+  role: 图形设计师（开发本部，2016年入职）
 - name: 遠藤憲司
   slug: endo-kenji
   kind: staff
@@ -4708,11 +4706,13 @@
   - ふくしま ゆうや
 - name: 橘高文美恵
   slug: kittaka-fumie
-  kind: staff
   credits_key: fumie kittaka
   aliases:
+  - 橘高文美惠
   - Fumie Kittaka
   - きったか ふみえ
+  org: GAME FREAK
+  role: 图形设计师（开发本部，2016年入职）
 - name: Fumiya Takahashi
   slug: takahashi-fumiya
   kind: staff
@@ -4734,11 +4734,13 @@
   - チェン ユタン
 - name: 橋本美咲
   slug: hashimoto-misaki
-  kind: staff
   credits_key: hashimoto misaki
   aliases:
+  - 桥本美咲
   - Misaki Hashimoto
   - はしもと みさき
+  org: GAME FREAK
+  role: 图形设计师（开发本部，2016年入职）
 - name: Shinya Goto
   slug: goto-shinya
   kind: staff
@@ -4747,11 +4749,12 @@
   - ごとう しんや
 - name: 金子智美
   slug: kaneko-tomomi
-  kind: staff
   credits_key: kaneko tomomi
   aliases:
   - Tomomi Kaneko
   - かねこ ともみ
+  org: GAME FREAK
+  role: 图形设计师（开发本部，2016年入职）
 - name: Tomoya Kanehira
   slug: kanehira-tomoya
   kind: staff

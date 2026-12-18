@@ -1,0 +1,1050 @@
+{
+ "id": "scan-pokemon-30th-artbook-vol3-designers",
+ "stem": "2026-12-17-scan-pokemon-30th-artbook-vol3-designers",
+ "rev": 1,
+ "built": "2026-12-18",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 117
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     110
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0,
+     7,
+     89,
+     108
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "宝石海星",
+    "ndex": 121,
+    "seg": [
+     94,
+     96
+    ],
+    "as": [
+     "宝石海星"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡比兽",
+    "ndex": 143,
+    "seg": [
+     51
+    ],
+    "as": [
+     "卡比兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洗翠火暴兽",
+    "ndex": 157,
+    "seg": [
+     69
+    ],
+    "as": [
+     "洗翠火暴兽",
+     "火暴兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙奈朵",
+    "ndex": 282,
+    "seg": [
+     83
+    ],
+    "as": [
+     "沙奈朵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "姆克鹰",
+    "ndex": 398,
+    "seg": [
+     88
+    ],
+    "as": [
+     "姆克鹰"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "艾路雷朵",
+    "ndex": 475,
+    "seg": [
+     83
+    ],
+    "as": [
+     "艾路雷朵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "阿尔宙斯",
+    "ndex": 493,
+    "seg": [
+     0,
+     64,
+     65
+    ],
+    "as": [
+     "阿尔宙斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洗翠大剑鬼",
+    "ndex": 503,
+    "seg": [
+     70
+    ],
+    "as": [
+     "洗翠大剑鬼",
+     "大剑鬼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "超能妙喵",
+    "ndex": 678,
+    "seg": [
+     90
+    ],
+    "as": [
+     "超能妙喵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "龟足巨铠",
+    "ndex": 689,
+    "seg": [
+     91
+    ],
+    "as": [
+     "龟足巨铠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洗翠狙射树枭",
+    "ndex": 724,
+    "seg": [
+     68
+    ],
+    "as": [
+     "洗翠狙射树枭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "夜盗火蜥",
+    "ndex": 757,
+    "seg": [
+     36
+    ],
+    "as": [
+     "夜盗火蜥"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美录坦",
+    "ndex": 808,
+    "seg": [
+     7
+    ],
+    "as": [
+     "美录坦"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "美录梅塔",
+    "ndex": 809,
+    "seg": [
+     7
+    ],
+    "as": [
+     "美录梅塔"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "敲音猴",
+    "ndex": 810,
+    "seg": [
+     6
+    ],
+    "as": [
+     "敲音猴"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "轰擂金刚猩",
+    "ndex": 812,
+    "seg": [
+     43
+    ],
+    "as": [
+     "轰擂金刚猩"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炎兔儿",
+    "ndex": 813,
+    "seg": [
+     38,
+     47
+    ],
+    "as": [
+     "炎兔儿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "贪心栗鼠",
+    "ndex": 819,
+    "seg": [
+     53,
+     54,
+     55
+    ],
+    "as": [
+     "贪心栗鼠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "藏饱栗鼠",
+    "ndex": 820,
+    "seg": [
+     33,
+     53,
+     54,
+     55
+    ],
+    "as": [
+     "藏饱栗鼠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "啃果虫",
+    "ndex": 840,
+    "seg": [
+     5,
+     63
+    ],
+    "as": [
+     "啃果虫"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "苹裹龙",
+    "ndex": 841,
+    "seg": [
+     5,
+     63
+    ],
+    "as": [
+     "苹裹龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "丰蜜龙",
+    "ndex": 842,
+    "seg": [
+     5,
+     63
+    ],
+    "as": [
+     "丰蜜龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "颤弦蝾螈",
+    "ndex": 849,
+    "seg": [
+     43
+    ],
+    "as": [
+     "颤弦蝾螈"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拳拳蛸",
+    "ndex": 852,
+    "seg": [
+     4
+    ],
+    "as": [
+     "拳拳蛸"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "八爪武师",
+    "ndex": 853,
+    "seg": [
+     4
+    ],
+    "as": [
+     "八爪武师"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "迷布莉姆",
+    "ndex": 856,
+    "seg": [
+     3
+    ],
+    "as": [
+     "迷布莉姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "堵拦熊",
+    "ndex": 862,
+    "seg": [
+     43
+    ],
+    "as": [
+     "堵拦熊"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "葱游兵",
+    "ndex": 865,
+    "seg": [
+     4
+    ],
+    "as": [
+     "葱游兵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大王铜象",
+    "ndex": 879,
+    "seg": [
+     57,
+     59
+    ],
+    "as": [
+     "大王铜象"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盐石宝",
+    "ndex": 932,
+    "seg": [
+     73
+    ],
+    "as": [
+     "盐石宝"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "毛崖蟹",
+    "ndex": 950,
+    "seg": [
+     73
+    ],
+    "as": [
+     "毛崖蟹"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "热辣娃",
+    "ndex": 951,
+    "seg": [
+     85
+    ],
+    "as": [
+     "热辣娃"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "狠辣椒",
+    "ndex": 952,
+    "seg": [
+     73,
+     85
+    ],
+    "as": [
+     "狠辣椒"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拖拖蚓",
+    "ndex": 968,
+    "seg": [
+     84
+    ],
+    "as": [
+     "拖拖蚓"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "轻身鳕",
+    "ndex": 976,
+    "seg": [
+     73
+    ],
+    "as": [
+     "轻身鳕"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雄伟牙",
+    "ndex": 984,
+    "seg": [
+     79
+    ],
+    "as": [
+     "雄伟牙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "吼叫尾",
+    "ndex": 985,
+    "seg": [
+     79
+    ],
+    "as": [
+     "吼叫尾"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "铁武者",
+    "ndex": 1006,
+    "seg": [
+     83
+    ],
+    "as": [
+     "铁武者"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "故勒顿",
+    "ndex": 1007,
+    "seg": [
+     75,
+     76,
+     77
+    ],
+    "as": [
+     "故勒顿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "密勒顿",
+    "ndex": 1008,
+    "seg": [
+     75,
+     76,
+     77
+    ],
+    "as": [
+     "密勒顿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "波荡水",
+    "ndex": 1009,
+    "seg": [
+     82
+    ],
+    "as": [
+     "波荡水"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "破空焰",
+    "ndex": 1020,
+    "seg": [
+     82
+    ],
+    "as": [
+     "破空焰"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "猛雷鼓",
+    "ndex": 1021,
+    "seg": [
+     82
+    ],
+    "as": [
+     "猛雷鼓"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 Let's Go！皮卡丘·Let's Go！伊布",
+    "slug": "lets-go",
+    "seg": [
+     0,
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     39
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦传说 阿尔宙斯",
+    "slug": "legends-arceus",
+    "seg": [
+     0,
+     64,
+     65
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 朱·紫",
+    "slug": "scarlet-violet",
+    "seg": [
+     0,
+     71,
+     72,
+     73,
+     74,
+     81
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon LEGENDS Z-A",
+    "slug": "legends-za",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 太阳·月亮",
+    "slug": "sun-moon",
+    "seg": [
+     41
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 钻石·珍珠",
+    "slug": "diamond-pearl",
+    "seg": [
+     88
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "元宫秀介",
+    "slug": "motomiya-shusuke",
+    "role": "speaker",
+    "seg": [
+     2,
+     9,
+     13,
+     15,
+     20,
+     24
+    ]
+   },
+   {
+    "name": "安藤絵美",
+    "slug": "ando-emi",
+    "role": "speaker",
+    "seg": [
+     3,
+     10,
+     14,
+     17,
+     19,
+     26
+    ]
+   },
+   {
+    "name": "阿部杏子",
+    "slug": "abe-kyoko",
+    "role": "speaker",
+    "seg": [
+     4,
+     11,
+     21,
+     53,
+     55,
+     70
+    ]
+   },
+   {
+    "name": "金子智美",
+    "slug": "kaneko-tomomi",
+    "role": "speaker",
+    "seg": [
+     5,
+     23,
+     25,
+     28,
+     30,
+     41
+    ]
+   },
+   {
+    "name": "橘高文美恵",
+    "slug": "kittaka-fumie",
+    "role": "speaker",
+    "seg": [
+     6,
+     22,
+     51,
+     57,
+     59,
+     61
+    ]
+   },
+   {
+    "name": "橋本美咲",
+    "slug": "hashimoto-misaki",
+    "role": "speaker",
+    "seg": [
+     7,
+     12,
+     43,
+     54,
+     56,
+     69
+    ]
+   },
+   {
+    "name": "杉森建",
+    "slug": "sugimori-ken",
+    "role": "speaker",
+    "seg": [
+     16,
+     18,
+     31,
+     33,
+     35,
+     44
+    ]
+   },
+   {
+    "name": "全体",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     92,
+     95
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "pokemon-design",
+    "name": "宝可梦设计",
+    "facet": "design",
+    "seg": [
+     1,
+     7,
+     9,
+     12,
+     13,
+     16
+    ],
+    "as": [
+     "宝可梦设计",
+     "设计宝可梦",
+     "设计一只",
+     "宝可梦的设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     3,
+     41,
+     53,
+     56
+    ],
+    "as": [
+     "入职"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     12,
+     63
+    ],
+    "as": [
+     "惊喜",
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     14,
+     85
+    ],
+    "as": [
+     "提案"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     15
+    ],
+    "as": [
+     "指导"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     17,
+     57,
+     94
+    ],
+    "as": [
+     "草图"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     19,
+     20
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     21,
+     42,
+     43,
+     54,
+     63,
+     77
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     33
+    ],
+    "as": [
+     "新人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     42,
+     43,
+     82
+    ],
+    "as": [
+     "为原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     53
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     57
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     59,
+     96,
+     97,
+     98,
+     99,
+     100
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     63
+    ],
+    "as": [
+     "沿用"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     65,
+     66,
+     67,
+     86,
+     87,
+     88
+    ],
+    "as": [
+     "地区形态",
+     "超级进化"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     70
+    ],
+    "as": [
+     "恶属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "open-world",
+    "name": "开放世界",
+    "facet": "system",
+    "seg": [
+     72,
+     76
+    ],
+    "as": [
+     "开放世界"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     76
+    ],
+    "as": [
+     "沟通"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     79
+    ],
+    "as": [
+     "想表达"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     86
+    ],
+    "as": [
+     "大自然"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     98
+    ],
+    "as": [
+     "分工"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     113
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     115
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     116
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "canon-consistency",
+    "name": "设定统一",
+    "facet": "franchise",
+    "seg": [],
+    "as": [
+     "设定集"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

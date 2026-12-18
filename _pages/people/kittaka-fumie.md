@@ -5,6 +5,7 @@ person: 橘高文美恵
 slug: kittaka-fumie
 permalink: /people/kittaka-fumie/
 aliases:
+- 橘高文美惠
 - Fumie Kittaka
 - きったか ふみえ
 avatar: ''

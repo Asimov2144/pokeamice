@@ -84,27 +84,50 @@ def audit_scan_post(post_path: Path, root: Path = ROOT) -> dict:
     if missing_zh:
         errors.append(f"{len(missing_zh)} segments missing Chinese translation: {missing_zh[:5]}")
 
+    # Load canonical person names from _data/people.yml that legitimately contain kana (e.g. 斉藤むねお)
+    allowed_kana_names: list[str] = []
+    people_path = root / "_data" / "people.yml"
+    if people_path.exists():
+        _pdata = yaml.safe_load(people_path.read_text(encoding="utf-8")) or {}
+        _items = _pdata.values() if isinstance(_pdata, dict) else (_pdata if isinstance(_pdata, list) else [])
+        for _v in _items:
+            if isinstance(_v, dict) and _v.get("name"):
+                _nm = str(_v["name"])
+                if FORBIDDEN_ZH_RE.search(_nm):
+                    allowed_kana_names.append(_nm)
+        allowed_kana_names.sort(key=len, reverse=True)
+
+    def _strip_allowed_names(val: str) -> str:
+        for _nm in allowed_kana_names:
+            if _nm in val:
+                val = val.replace(_nm, "")
+        return val
+
     zh_char_hits = []
     for k in ("display_title", "dek", "summary"):
-        val = str(fm.get(k) or "")
+        val = _strip_allowed_names(str(fm.get(k) or ""))
         hit = FORBIDDEN_ZH_RE.search(val)
         if hit:
             zh_char_hits.append(f"fm.{k}:{repr(hit.group(0))}")
     for s in texts:
         for k in ("translation", "comment"):
-            val = str(s.get(k) or "")
+            val = _strip_allowed_names(str(s.get(k) or ""))
             hit = FORBIDDEN_ZH_RE.search(val)
             if hit:
                 zh_char_hits.append(f"{s.get('region_id')}.{k}:{repr(hit.group(0))}")
     if zh_char_hits:
         warnings.append(f"Japanese chars/punctuation in ZH fields ({len(zh_char_hits)}): {zh_char_hits[:6]}")
 
+    scan_images = fm.get("scan_images", True) is not False
     box_pct = round(100.0 * len(boxed) / max(1, len(texts)), 1)
+    checks["scan_images"] = scan_images
     checks["plates"] = len(plates)
     checks["text_segments"] = len(texts)
     checks["scan_box_coverage_pct"] = box_pct
-    if box_pct < 80.0:
+    if scan_images and box_pct < 80.0:
         warnings.append(f"Low scan_box coverage: {len(boxed)}/{len(texts)} ({box_pct}%) — run tools/scan-boxes.py")
+    if not scan_images and plates:
+        errors.append(f"scan_images is false but post still contains {len(plates)} plate image segments")
 
     stem = post_path.stem
     rel_post = f"_posts/{post_path.name}"

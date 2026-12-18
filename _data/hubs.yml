@@ -6032,22 +6032,22 @@ overseas:
       - 154
       blurb: Niantic与宝可梦公司东京圆桌会议深谈《Pokémon GO》开发幕后与未来规划。
 games:
-  docs: 1038
+  docs: 1053
   n: 55
   top:
   - id: g1-1
     name: 宝可梦 红·绿
-    docs: 161
+    docs: 162
     icon: /assets/img/works/bulba-red-vc-jp-icon.png
     icon2: /assets/img/works/bulba-green-vc-icon.png
   - id: g6-1
     name: 宝可梦 X·Y
-    docs: 76
+    docs: 78
     icon: /assets/img/works/home-x.png
     icon2: /assets/img/works/home-y.png
   - id: g5-1
     name: 宝可梦 黑·白
-    docs: 74
+    docs: 75
     icon: /assets/img/works/bulba-black-icon.png
     icon2: /assets/img/works/bulba-white-icon.png
   - id: mobile-2
@@ -6056,7 +6056,7 @@ games:
     icon: /assets/img/works/bulba-home-go-icon.png
   - id: g2-1
     name: 宝可梦 金·银
-    docs: 65
+    docs: 66
     icon: /assets/img/works/bulba-gold-vc-icon.png
     icon2: /assets/img/works/bulba-silver-vc-icon.png
   - id: anime-1
@@ -6065,7 +6065,7 @@ games:
     icon: /assets/img/works/bulba-s01-logo-jp.png
   - id: g7-1
     name: 宝可梦 太阳·月亮
-    docs: 58
+    docs: 60
     icon: /assets/img/works/home-sun.png
     icon2: /assets/img/works/home-moon.png
   - id: mobile-1
@@ -6077,7 +6077,7 @@ games:
   - key: g1
     label: 第一世代
     sub: 红·绿·蓝·皮卡丘
-    docs: 165
+    docs: 166
     from: 1996
     to: 1998
     people:
@@ -6096,10 +6096,10 @@ games:
     games:
     - name: 宝可梦 红·绿
       aliases: []
-      docs: 161
+      docs: 162
       blogs: 43
       kinds:
-        interview: 139
+        interview: 140
         scan: 10
         topic: 9
         article: 3
@@ -6231,7 +6231,7 @@ games:
   - key: g2
     label: 第二世代
     sub: 金·银·水晶
-    docs: 67
+    docs: 68
     from: 1999
     to: 2000
     people:
@@ -6246,14 +6246,14 @@ games:
       n: 17
     - name: 杉森建
       slug: sugimori-ken
-      n: 14
+      n: 15
     games:
     - name: 宝可梦 金·银
       aliases: []
-      docs: 65
+      docs: 66
       blogs: 20
       kinds:
-        interview: 58
+        interview: 59
         scan: 7
         topic: 0
         article: 0
@@ -6341,7 +6341,7 @@ games:
   - key: g3
     label: 第三世代
     sub: 宝石与火红叶绿
-    docs: 50
+    docs: 52
     from: 2002
     to: 2004
     people:
@@ -6353,17 +6353,17 @@ games:
       n: 16
     - name: 杉森建
       slug: sugimori-ken
-      n: 9
+      n: 11
     - name: 石原恒和
       slug: ishihara-tsunekazu
       n: 7
     games:
     - name: 宝可梦 红宝石·蓝宝石
       aliases: []
-      docs: 43
+      docs: 45
       blogs: 15
       kinds:
-        interview: 37
+        interview: 39
         scan: 6
         topic: 0
         article: 0
@@ -6392,7 +6392,7 @@ games:
         n: 16
       - name: 杉森建
         slug: sugimori-ken
-        n: 8
+        n: 10
       year: 2002
       span:
       - 2002
@@ -6497,7 +6497,7 @@ games:
   - key: g4
     label: 第四世代
     sub: 钻石·珍珠到心金·魂银
-    docs: 67
+    docs: 70
     from: 2006
     to: 2009
     people:
@@ -6507,19 +6507,19 @@ games:
     - name: 石原恒和
       slug: ishihara-tsunekazu
       n: 13
+    - name: 杉森建
+      slug: sugimori-ken
+      n: 11
     - name: 川内丸武史
       slug: kawachimaru-takeshi
-      n: 10
-    - name: 森本茂树
-      slug: morimoto-shigeki
       n: 10
     games:
     - name: 宝可梦 钻石·珍珠
       aliases: []
-      docs: 41
+      docs: 43
       blogs: 61
       kinds:
-        interview: 36
+        interview: 38
         scan: 4
         topic: 1
         article: 0
@@ -6543,12 +6543,12 @@ games:
       - name: 增田顺一
         slug: masuda-junichi
         n: 23
+      - name: 杉森建
+        slug: sugimori-ken
+        n: 8
       - name: 大森滋
         slug: ohmori-shigeru
         n: 7
-      - name: 杉森建
-        slug: sugimori-ken
-        n: 6
       year: 2006
       span:
       - 2005
@@ -6562,10 +6562,10 @@ games:
       id: g4-1
     - name: 宝可梦 白金
       aliases: []
-      docs: 18
+      docs: 19
       blogs: 33
       kinds:
-        interview: 14
+        interview: 15
         scan: 4
         topic: 0
         article: 0
@@ -6653,7 +6653,7 @@ games:
   - key: g5
     label: 第五世代
     sub: 黑·白与续篇
-    docs: 90
+    docs: 91
     from: 2010
     to: 2012
     people:
@@ -6662,7 +6662,7 @@ games:
       n: 49
     - name: 杉森建
       slug: sugimori-ken
-      n: 24
+      n: 25
     - name: 石原恒和
       slug: ishihara-tsunekazu
       n: 21
@@ -6672,10 +6672,10 @@ games:
     games:
     - name: 宝可梦 黑·白
       aliases: []
-      docs: 74
+      docs: 75
       blogs: 58
       kinds:
-        interview: 55
+        interview: 56
         scan: 19
         topic: 0
         article: 0
@@ -6701,7 +6701,7 @@ games:
         n: 38
       - name: 杉森建
         slug: sugimori-ken
-        n: 23
+        n: 24
       - name: 石原恒和
         slug: ishihara-tsunekazu
         n: 21
@@ -6765,7 +6765,7 @@ games:
   - key: g6
     label: 第六世代
     sub: 3D 化的 X·Y
-    docs: 88
+    docs: 90
     from: 2013
     to: 2014
     people:
@@ -6775,19 +6775,19 @@ games:
     - name: 大森滋
       slug: ohmori-shigeru
       n: 31
-    - name: 石原恒和
-      slug: ishihara-tsunekazu
-      n: 6
     - name: 杉森建
       slug: sugimori-ken
+      n: 8
+    - name: 石原恒和
+      slug: ishihara-tsunekazu
       n: 6
     games:
     - name: 宝可梦 X·Y
       aliases: []
-      docs: 76
+      docs: 78
       blogs: 20
       kinds:
-        interview: 68
+        interview: 70
         scan: 7
         topic: 1
         article: 0
@@ -6814,9 +6814,9 @@ games:
       - name: 大森滋
         slug: ohmori-shigeru
         n: 22
-      - name: 石原恒和
-        slug: ishihara-tsunekazu
-        n: 6
+      - name: 杉森建
+        slug: sugimori-ken
+        n: 8
       year: 2013
       span:
       - 2013
@@ -6873,7 +6873,7 @@ games:
   - key: g7
     label: 第七世代
     sub: 太阳·月亮与 Let's Go
-    docs: 81
+    docs: 83
     from: 2016
     to: 2018
     people:
@@ -6892,10 +6892,10 @@ games:
     games:
     - name: 宝可梦 太阳·月亮
       aliases: []
-      docs: 58
+      docs: 60
       blogs: 48
       kinds:
-        interview: 55
+        interview: 57
         scan: 1
         topic: 1
         article: 1
@@ -6980,10 +6980,10 @@ games:
       id: g7-2
     - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
       aliases: []
-      docs: 23
+      docs: 24
       blogs: 0
       kinds:
-        interview: 23
+        interview: 24
         scan: 0
         topic: 0
         article: 0
@@ -7025,7 +7025,7 @@ games:
   - key: g8
     label: 第八世代
     sub: Switch 上的剑·盾与重制
-    docs: 55
+    docs: 56
     from: 2019
     to: 2022
     people:
@@ -7044,10 +7044,10 @@ games:
     games:
     - name: 宝可梦 剑·盾
       aliases: []
-      docs: 46
+      docs: 47
       blogs: 0
       kinds:
-        interview: 44
+        interview: 45
         scan: 0
         topic: 2
         article: 0
@@ -7127,10 +7127,10 @@ games:
       id: g8-2
     - name: 宝可梦传说 阿尔宙斯
       aliases: []
-      docs: 24
+      docs: 25
       blogs: 0
       kinds:
-        interview: 22
+        interview: 23
         scan: 0
         topic: 0
         article: 2
@@ -7171,7 +7171,7 @@ games:
   - key: g9
     label: 第九世代
     sub: 朱·紫与 Z-A
-    docs: 41
+    docs: 42
     from: 2022
     to: 2025
     people:
@@ -7190,10 +7190,10 @@ games:
     games:
     - name: 宝可梦 朱·紫
       aliases: []
-      docs: 33
+      docs: 34
       blogs: 0
       kinds:
-        interview: 24
+        interview: 25
         scan: 0
         topic: 9
         article: 0
@@ -7234,10 +7234,10 @@ games:
       id: g9-1
     - name: Pokémon LEGENDS Z-A
       aliases: []
-      docs: 11
+      docs: 12
       blogs: 0
       kinds:
-        interview: 10
+        interview: 11
         scan: 0
         topic: 1
         article: 0
@@ -8498,7 +8498,7 @@ games:
   - key: anime
     label: 动画与电影
     sub: 电视动画与剧场版
-    docs: 105
+    docs: 106
     from: null
     to: null
     people:
@@ -8605,10 +8605,10 @@ games:
       id: anime-2
     - name: 洛奇亚爆诞
       aliases: []
-      docs: 31
+      docs: 32
       blogs: 1
       kinds:
-        interview: 31
+        interview: 32
         scan: 0
         topic: 0
         article: 0
@@ -8623,11 +8623,11 @@ games:
         date: '2009-07-15'
         url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%8A%A8%E7%94%BB%E7%A7%98%E8%BE%9B/%E9%A6%96%E8%97%A4%E5%88%9A%E5%BF%97%E6%89%8B%E8%AE%B0/interview-takeshi-shudo-pokemon-memoir-ch190/
         pub: WEBアニメスタイル「シナリオえーだば創作術」
-      - title: 《宝可梦随乐拍》《洛奇亚爆诞》与《金·银》发售
+      - title: 杉森建谈宝可梦设计的源流
         kind: interview
-        date: '2026-03-24'
-        url: /%E7%BF%BB%E8%AF%91/interview-dengeki-30th-ep06-1999-snap-lugia-gold-silver/
-        pub: 电击 Online
+        date: '2026-12-17'
+        url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/scan-pokemon-30th-artbook-vol1-sugimori/
+        pub: ポケットモンスター ビジュアルアートブック
       people:
       - name: 首藤刚志
         slug: shudo-takeshi

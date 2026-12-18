@@ -325,6 +325,66 @@ $ed-measure: 704px;
     max-height: min(60vh, 520px);
   }
 
+  /* Lightweight Pokémon official artwork visual-aid strip inside an interview turn */
+  .ed-pokemon-refs {
+    margin: 16px 0 8px;
+    padding: 0;
+  }
+
+  .ed-pokemon-refs__grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .ed-pokemon-card {
+    flex: 0 1 138px;
+    width: 138px;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    justify-items: center;
+    gap: 6px;
+    margin: 0;
+    padding: 10px 8px 9px;
+    border: 1px solid var(--form-rule, #{$ed-rule});
+    border-radius: 6px;
+    background: rgba(127, 127, 127, 0.045);
+    text-align: center;
+  }
+
+  .ed-pokemon-card img {
+    display: block;
+    width: 100%;
+    max-width: 108px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    margin: 0 auto;
+  }
+
+  .ed-pokemon-card figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    line-height: 1.35;
+  }
+
+  .ed-pokemon-card__name {
+    font-family: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: inherit;
+  }
+
+  .ed-pokemon-card__meta {
+    font-family: "Inter", "Helvetica Neue", "Segoe UI", var(--pa-han-sans), sans-serif;
+    font-size: 11px;
+    color: $ed-ink-faint;
+  }
+
   .ed-break {
     border: 0;
     border-top: 1px solid $ed-rule;
@@ -1079,6 +1139,9 @@ $ed-measure: 704px;
     .ed-archive, .ed-related, .ed-series-nav { border-top-color: #e6e8ec; }
     .ed-epilogue a, .ed-appendix__title, .ed-appendix__link, .ed-appendix__item.is-current, .ed-appendix__item.is-current .ed-appendix__badge--current, .ed-contents__summary, .ed-contents__list a, .ed-series-nav__link, .ed-series__link, .ed-related__title, .ed-related__card, .ed-related__name { color: #e6e8ec; }
     .ed-related__card { background: #15181d; border-top-color: #e6e8ec; }
+    .ed-pokemon-card { background: #15181d; border-color: #2a2f37; }
+    .ed-pokemon-card__name { color: #e6e8ec; }
+    .ed-pokemon-card__meta { color: $ed-grey; }
     .parallel-text__block.is-note-open .parallel-text__note-popover { background: #1c1a17; color: #d5cfc7; }
     .ed-break { border-top-color: #2a2f37; }
     .ed-turn--byline .ed-trans, .ed-turn--byline .ed-orig { color: #aeb5bf; }
@@ -1140,5 +1203,8 @@ $ed-measure: 704px;
   @media (max-width: 520px) {
     .ed-figure-grid--2,
     .ed-figure-grid--3 { grid-template-columns: 1fr; gap: 20px; }
+    .ed-pokemon-refs__grid { gap: 8px; }
+    .ed-pokemon-card { flex: 0 1 calc(50% - 4px); width: auto; max-width: 140px; }
+    .ed-pokemon-card img { max-width: 92px; }
   }
 }

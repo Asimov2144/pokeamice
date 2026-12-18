@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦 Let&#39;s Go！皮卡丘·Let&#39;s Go！伊布</h2>
-    <span>23 篇文章 · 2026 / 2022 / 2021 / 2019 / 2018</span>
+    <span>24 篇文章 · 2026 / 2022 / 2021 / 2019 / 2018</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -20,6 +20,12 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
+  <p>2026 · interview_translation · ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）</p>
+  <h3><a href="/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/">宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来</a></h3>
+  <span>GAME FREAK 开发本部五位图形设计师与杉森建详述《Let&#39;s Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望</span>
+</article>
+
+<article class="resource-network-card">
   <p>2026 · interview_translation · 【ポケモン30周年記念コラム】ポケモンと歩いた30年を振り返る（2017年-2020年）。 3DS『ウルトラサン・ウルトラムーン』～Switch世代へ突入！『ピカブイ』と第8世代『ソード・シールド』</p>
   <h3><a href="/翻译/interview-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/">与宝可梦同行的30年 第16回 【2017～2020年】从3DS《究极之日·究极之月》迈入Switch世代：《Let&#39;s Go！皮卡丘·伊布》与第8世代《剑·盾》</a></h3>
   <span>回顾2017至2020年的宝可梦游戏史：从3DS收官之作《究极之日·究极之月》与《名侦探皮卡丘》，到迈入Switch世代的《Let&#39;s Go！皮卡丘·伊布》、第8世代《剑·盾》及系列首部扩展票。</span>
@@ -38,15 +44,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2019 · interview_translation · みんなの声を活かすから、みんなに愛されるゲームになる。｜デザイナー社員紹介 K.N.</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designer-kn/">GAME FREAK 官方3D场景设计师特写 K.N.：善于倾听每一份声音，方能打磨出深获喜爱的游戏世界</a></h3>
-  <span>GAME FREAK 官方设计师员工介绍：工学部研究生阶段专攻机器人工程的 K.N.，分享因难以割舍绘画热爱而跨界加入 GAME FREAK、以逻辑思维赋能美术设计的经历；回顾在系列首款 Nintendo Switch 作品《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》中首次担任场景组长，果断返工修正数千棵树木违和感，并倾听团队创意实现骑乘</span>
-</article>
-
-<article class="resource-network-card">
   <p>2019 · interview_translation · Game Freak 採用情報 (Wayback 历史存档)</p>
   <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pl-my/">GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）</a></h3>
   <span>2019年 GAME FREAK 官方招聘策划专访：毕业于武藏野美术大学、因参加 GAME JAM 转而立志从事游戏开发的策划 M.Y. 分享入职后的工作经历。她回顾了新人培训中果断推倒重做桌游的体会、入组《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》后担任“同行”企划主负责人的过程，以及在公司原创企划公募制度 GEAR Project 社</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2019 · interview_translation · みんなの声を活かすから、みんなに愛されるゲームになる。｜デザイナー社員紹介 K.N.</p>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designer-kn/">GAME FREAK 官方3D场景设计师特写 K.N.：善于倾听每一份声音，方能打磨出深获喜爱的游戏世界</a></h3>
+  <span>GAME FREAK 官方设计师员工介绍：工学部研究生阶段专攻机器人工程的 K.N.，分享因难以割舍绘画热爱而跨界加入 GAME FREAK、以逻辑思维赋能美术设计的经历；回顾在系列首款 Nintendo Switch 作品《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》中首次担任场景组长，果断返工修正数千棵树木违和感，并倾听团队创意实现骑乘</span>
 </article>
 
 <article class="resource-network-card">
@@ -158,5 +164,5 @@ search: false
 </article>
 
   </section>
-
+  
 </section>

@@ -1,0 +1,9 @@
+{
+ "model": "qwen3.8-max",
+ "seconds": 29.4,
+ "image_tokens": 8894,
+ "completion_tokens": 935,
+ "finish": "stop",
+ "file": "book3_p460",
+ "image_md5": "d7335053ce1f4207e2f9613df58d3cfb"
+}
