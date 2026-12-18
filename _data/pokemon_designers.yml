@@ -6532,6 +6532,7 @@ supp_designers:
     - S27
     supp: true
   person: kittaka-fumie
+  avatar: /assets/img/people/kittaka-fumie.jpg
 - id: misaki-hashimoto
   en: Misaki Hashimoto
   ja: 橋本美咲

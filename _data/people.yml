@@ -1,3 +1,8 @@
+# 人物库：站内 entities.people 的每个名字一条。slug 定 URL（/people/<slug>/），avatar 是主头像，
+# portraits 是不同时期的照片（image / year / source），avatar_source 记主头像出处；aliases 供检索；
+# kind=character 是动画角色、kind=figure 是只被引述的人物，都不建人物页。由 tools/build-people.py 维护：registry 只添加不覆盖，
+# harvest 按脚本里 PORTRAITS 表（已核对过身份的照片）裁头像；portraits 里的 post 是照片所在的条目，该条目优先显示这张。
+# kind=staff 是只出现在游戏 staff 名单里的人（tools/build-credits-site.py 按门槛追加，credits_key 对 archive/credits/index.yml），建页但不进受访者目录。
 - name: 增田顺一
   slug: masuda-junichi
   aliases:
@@ -1308,14 +1313,11 @@
 - name: F.K.
   slug: f-k
   org: GAME FREAK
-  role: 动作组组长／概念原画师（官方招聘受访者）
+  role: 动作组组长（2013 年官方招聘受访者）
   portraits:
   - image: /assets/img/people/f-k-profile.jpg
     source: GAME FREAK 採用 2013「3Dグラフィック」F.K.（动作组组长；照片旁印有缩写）
     post: 2013-11-01-interview-gamefreak-recruit-3d-graphics-to-fk
-  - image: /assets/img/people/f-k-img-01.jpg
-    source: GAME FREAK 採用 社員インタビュー F.K.
-    post: 2021-12-27-interview-gamefreak-recruit-concept-artist-fk
 - name: James Turner
   slug: james-turner
   aliases:
@@ -4713,6 +4715,13 @@
   - きったか ふみえ
   org: GAME FREAK
   role: 图形设计师（开发本部，2016年入职）
+  portraits:
+  - image: /assets/img/people/kittaka-fumie-2019.jpg
+    year: 2019
+    source: GAME FREAK 採用 社員インタビュー F.K.（2016 年应届入职的设计师；官方只署缩写，缩写、入职年份与职务均与橘高文美恵相符）
+    post: 2021-12-27-interview-gamefreak-recruit-concept-artist-fk
+  avatar: /assets/img/people/kittaka-fumie.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー F.K.（2016 年应届入职的设计师；官方只署缩写，缩写、入职年份与职务均与橘高文美恵相符）
 - name: Fumiya Takahashi
   slug: takahashi-fumiya
   kind: staff
