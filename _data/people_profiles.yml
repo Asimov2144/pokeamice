@@ -11647,13 +11647,13 @@
   - 程序
 - name: 橘高文美恵
   slug: kittaka-fumie
-  kind: staff
+  kind: person
   interviews:
-    entries: 0
-    spoken_in: 0
+    entries: 2
+    spoken_in: 1
     columns: 0
-    first: null
-    last: null
+    first: '2026'
+    last: '2026'
   credits:
     games: 7
     core_games: 7
@@ -11666,8 +11666,21 @@
       games: 6
     - cat: 企划
       games: 1
+  summary: 橘高文美恵以宝可梦设计为主要工作，经手过《宝可梦 剑·盾》的敲音猴及其进化形、超极巨化卡比兽、大王铜象，以及洗翠狙射树枭等设计 [1]。习惯请多位设计师从旁给出客观意见，避免只凭自己的判断 [1]。谈到大王铜象时说，把动作也考虑进去之后，它作为宝可梦活生生的样子才浮现出来；洗翠狙射树枭则是从格斗属性出发，先改短翅膀、突出双腿 [1]。也提到游戏改成开放世界之后，设计宝可梦时开始连同它们在野外栖息的样子和周围环境一起考虑 [1]。
+  citations:
+  - n: 1
+    post: 2026-12-17-scan-pokemon-30th-artbook-vol3-designers
+    title: 宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来
+    date: '2026-12-17'
+    publication: ポケットモンスター ビジュアルアートブック
+    detail: 谈到自己负责的敲音猴及其进化形、超极巨化卡比兽、大王铜象与洗翠狙射树枭的设计。
   expertise:
   - 美术
+  - 宝可梦设计
+  - 角色设计
+  - 进化形设计
+  - 地区形态设计
+  - 超极巨化设计
 - name: Fumiya Takahashi
   slug: takahashi-fumiya
   kind: staff
