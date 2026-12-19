@@ -65,6 +65,7 @@ module PokeAmice
         'games' => games.sort_by { |game| [game['year'].to_s, game['slug']] },
         'major_games' => Array(@config['major_games']).map { |slug| games.find { |game| game['slug'] == slug } }.compact,
         'eras' => eras, 'english_originals' => rows.select { |row| row['original_en'] }.sort_by { |row| row['year'] }.reverse.first(8),
+        'english_translations' => rows.select { |row| row['en_url'] }.sort_by { |row| [row['post'].date, row['url']] },
         'recent_sources' => recovered,
         'tiles' => tiles(@site.posts.docs)
       }
@@ -118,7 +119,10 @@ module PokeAmice
       works = Array((data['entities'] || {})['works']).filter_map { |name| @games.find { |game| [game['work'], game['title_zh'], game['title']].include?(name) } }.uniq
       source_name = data['publication'] || source['publication'] || data['source_name'] || 'Archive source'
       english = %w[en en-us en-gb english 英语 英文].include?(language) && !url.nil?
-      title = if english && !data['original_title'].to_s.empty?
+      translated = data['english'].is_a?(Hash) # an English translation on the post's own page (tools/add-english.py)
+      title = if translated
+                data['english']['title']
+              elsif english && !data['original_title'].to_s.empty?
                 data['original_title']
               else
                 subjects = people.first(3).map { |person| person['name_en'] || person['name'] }
@@ -134,6 +138,8 @@ module PokeAmice
         'year' => post.date.year, 'source' => source_name, 'people' => people,
         'works' => works.map { |game| game['title'] }, 'original_en' => english,
         'original_url' => url, 'original_language' => language,
+        'en_url' => (translated ? "#{data['canonical_url'] || post.url}?lang=en" : nil),
+        'summary' => (translated ? data['english']['dek'] : nil),
         'ja_url' => (@site.data['ja_edition'] || {})[stem],
         'chinese_translation' => data['archive_type'].to_s.end_with?('_translation') ||
           !data['translator'].to_s.empty? || !data['translation_segments'].nil? || !data['parallel_items'].nil? }

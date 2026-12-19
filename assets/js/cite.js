@@ -109,6 +109,31 @@
   var pages = clean(D.pages).replace(/\s*[（(][^（）()]*[）)]\s*$/, "");
   var translated = D.translated !== false;
   var interviewer = cleanOutlet(nameRole(D.interviewer).name);
+
+  // A post that also has an English translation (D.en, _includes/interview-text-lang.html) is quoted in
+  // the language on the screen: that text, the names and the title in it, and a link that opens in it.
+  // The citation styles, the dialog and the error report keep the site's own words.
+  var EN = false, native = { title: title, people: people, interviewer: interviewer, trans: T.trans, colon: T.colon, sep: T.sep, q: T.q };
+  function enName(s) { return (D.en.names || {})[s] || s; }
+  function nativeName(s) { if (EN) for (var k in D.en.names) if (D.en.names[k] === s) return k; return s; }
+  function readLang() {
+    EN = !!D.en && !!document.querySelector('[data-text-lang="en"]');
+    title = EN ? D.en.title : native.title;
+    people = EN ? native.people.map(function (p) { return { name: enName(p.name), role: "" }; }) : native.people;
+    interviewer = EN ? enName(native.interviewer) : native.interviewer;
+    T.trans = EN ? "AI English translation" : native.trans;
+    T.colon = EN ? ": " : native.colon;
+    T.sep = EN ? ", " : native.sep;
+    T.q = EN ? "Q" : native.q;
+  }
+  if (D.en) {
+    readLang();
+    var langRoot = document.querySelector("[data-text-lang]");
+    if (langRoot) new MutationObserver(readLang).observe(langRoot, { attributes: true, attributeFilter: ["data-text-lang"] });
+  }
+  // the translation a turn shows, and what of the other language sits hidden beside it
+  function transOf(block) { return (EN && block.querySelector(".ed-trans--en")) || block.querySelector(".ed-trans, .parallel-text__cell--translation"); }
+  function hiddenLang() { return EN ? ", .in-zh" : ", .in-en"; }
   var today = new Date();
   var todayISO = today.getFullYear() + "-" + pad(today.getMonth() + 1) + "-" + pad(today.getDate());
   function pad(n) { return (n < 10 ? "0" : "") + n; }
@@ -181,7 +206,7 @@
     }
     if (style === "bibtex") return bibtex(list, url);
     if (style === "md") {
-      var who = list.map(nm).join(JA ? "・" : "、");
+      var who = list.map(nm).join(JA ? "・" : EN ? ", " : "、");
       var pg = atPage ? T.page(atPage) : pages;
       var src = outletFull ? T.origIn + " " + tk("src", outletFull) + "（" + tk("date", dateZh()) + (pg ? T.sep + tk("page", pg) : "") + "）" : tk("date", dateZh());
       var by = translated ? (JA ? tr : site + " " + T.trans) : site;
@@ -209,7 +234,7 @@
       ["url", url],
       ["urldate", tk("seen", todayISO)],
       ["note", esc(note.join("；"))],
-      ["language", JA ? "japanese" : "chinese"]
+      ["language", JA ? "japanese" : EN ? "english" : "chinese"]
     ].filter(function (r) { return r[1]; });
     return "@misc{" + key + ",\n" + f.map(function (r) {
       var v = r[0] === "month" ? r[1] : "{" + r[1] + "}";
@@ -229,7 +254,7 @@
   }
   // a fragment as text, one line per block, without the toggles, note marks and speaker labels
   function fragText(frag) {
-    Array.prototype.forEach.call(frag.querySelectorAll(NOISE), function (n) { n.remove(); });
+    Array.prototype.forEach.call(frag.querySelectorAll(NOISE + hiddenLang()), function (n) { n.remove(); });
     var out = "";
     (function walk(n) {
       for (var c = n.firstChild; c; c = c.nextSibling) {
@@ -258,7 +283,7 @@
   function fullText(el) { var r = document.createRange(); r.selectNodeContents(el); return fragText(r.cloneContents()); }
   function speakerOf(block) {
     var s = clean(block.getAttribute("data-speaker"));
-    return s && !PSEUDO.test(s) ? s : "";
+    return s && !PSEUDO.test(s) ? (EN ? enName(s) : s) : "";
   }
   function isQuestion(block) { return block.classList.contains("ed-turn--question") || block.classList.contains("speaker-is-question"); }
 
@@ -287,7 +312,7 @@
       var fig = im.closest("figure"), capEl = fig && fig.querySelector("figcaption"), cap = "";
       if (capEl) {
         var c = capEl.cloneNode(true);
-        Array.prototype.forEach.call(c.querySelectorAll(".ed-figcap-orig, " + NOISE), function (n) { n.remove(); });
+        Array.prototype.forEach.call(c.querySelectorAll(".ed-figcap-orig, " + NOISE + hiddenLang()), function (n) { n.remove(); });
         cap = clean(c.textContent);
       }
       out.push({ el: im, src: src, cap: cap, capEl: cap ? capEl : null, shared: !!cap && fig.querySelectorAll("img").length > 1, im: null });
@@ -371,7 +396,7 @@
     if (blocks.length) {
       blocks.forEach(function (b) {
         // a numbered prose paragraph (see paragraphLinks) is its own cell, not a turn
-        var cell = b.classList.contains("prose-segment-block") ? b : b.querySelector(".ed-trans, .parallel-text__cell--translation");
+        var cell = b.classList.contains("prose-segment-block") ? b : transOf(b);
         var text = cell ? clipText(range, cell) : "";
         parts.push(cuts({ text: text, speaker: speakerOf(b), q: isQuestion(b), block: b, cell: cell }, cell));
       });
@@ -404,7 +429,7 @@
       var chap = firstAnswer.block.closest(".ed-chapter");
       var qb = chap && chap.querySelector(".ed-turn--question");
       if (qb && qb !== firstAnswer.block && (qb.compareDocumentPosition(firstAnswer.block) & Node.DOCUMENT_POSITION_FOLLOWING)) {
-        var qc = qb.querySelector(".ed-trans");
+        var qc = transOf(qb);
         var qt = qc ? fullText(qc) : "";
         if (qt) context = { text: qt, speaker: speakerOf(qb) || interviewer };
       }
@@ -424,7 +449,7 @@
         if (!oc) return;
         var ot = fullText(oc);
         if (!ot) return;
-        var tc = p.block.querySelector(".ed-trans");
+        var tc = transOf(p.block);
         if (tc && clean(fullText(tc)) !== clean(p.text)) partial = true;
         original += (original ? "\n" : "") + ot;
       });
@@ -470,12 +495,13 @@
   // asked for the full one; its page turns #8 into #segment-8 and #p2 into #scan-page-2
   function link(hash) {
     hash = hash || "";
-    if (!prefs.short || !D.short) return D.url + hash;
-    return D.short + hash.replace(/^#segment-(\d+)$/, "#$1").replace(/^#scan-page-(\d+)$/, "#p$1");
+    var ask = EN ? "?lang=en" : "";
+    if (!prefs.short || !D.short) return D.url + ask + hash;
+    return D.short + ask + hash.replace(/^#segment-(\d+)$/, "#$1").replace(/^#scan-page-(\d+)$/, "#p$1");
   }
   function quoteUrl(q) { return link(q.anchor ? "#" + q.anchor : ""); }
   function attribution(q) {
-    var who = quoteWho(q).map(function (p) { return p.name; }).join(JA ? "・" : "、");
+    var who = quoteWho(q).map(function (p) { return p.name; }).join(JA ? "・" : EN ? ", " : "、");
     var where = [outletFull || D.site, dateZh()].filter(Boolean).join(T.sep) + (q.page ? T.sep + T.page(q.page) : "");
     return "——" + (who ? who + (where ? "｜" + where : "") : where);
   }
@@ -609,7 +635,7 @@
     var seg = el.closest("[id^='segment-']");
     if (seg && root.contains(seg)) {
       var view = (seg.closest("[data-view]") || document.body).getAttribute("data-view");
-      return seg.querySelector(view === "original" ? ".ed-orig" : ".ed-trans") || seg;
+      return (view === "original" ? seg.querySelector(".ed-orig") : transOf(seg)) || seg;
     }
     var b = el.closest("p, li, blockquote, h2, h3, h4, dd, figcaption, pre");
     return b && root.contains(b) ? b : null;
@@ -1182,6 +1208,7 @@
   */
   var SANS_JA = '"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","YuGothic","Meiryo","Noto Sans JP","Noto Sans CJK JP",sans-serif';
   var SANS = JA ? SANS_JA : '"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC",sans-serif';
+  var SANS_HAN = SANS, SANS_EN = '"Helvetica Neue","Segoe UI",Roboto,Arial,' + SANS_HAN; // the Han faces set ’ and … a full square wide
   var LATIN = /^en|^fr|^de|^es|^it/i.test(D.origLang || "");
   var ORIG_FACE = LATIN ? 'Georgia,"Times New Roman",serif' : SANS_JA;
   var NO_START = /^[、。，．,.;；:：!！?？)）\]］}｝」』】〉》〕”’…‥ー々〻ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ·・%％]/;
@@ -1291,6 +1318,7 @@
     return (y - 1) / n;
   }
   function faceSrc(name) {
+    name = nativeName(name);
     var f = D.faces || {}, bare = function (n) { return n.replace(/[\s·・]/g, ""); };
     if (f[name]) return f[name];
     for (var k in f) if (bare(nameRole(k).name) === bare(name)) return f[k];
@@ -1426,15 +1454,16 @@
 
     /* 1. the passage: as large as its length allows */
     // a sans of medium weight: the hairlines of a Song face break up when the card is shown at phone width
-    var orig = q.lang === "original", face = orig ? ORIG_FACE : SANS;
+    SANS = EN ? SANS_EN : SANS_HAN;
+    var orig = q.lang === "original", face = orig ? ORIG_FACE : SANS, latin = orig ? LATIN : EN;
     var SIZES = [[66, 3], [58, 5], [50, 8], [44, 12], [38, 16], [34, 24]], qs, rows, n;
     function fontOf(asked) { return (asked || (orig && LATIN) ? "400 " : "500 ") + qs + "px " + face; }
     // every paragraph stands in from the margin, as Chinese is set (two characters; one in Japanese)
-    var EM = orig && LATIN ? 0 : JA || orig ? 1 : 2;
+    var EM = latin ? 0 : JA || orig ? 1 : 2;
     // 「 」 rather than “ ”: the passage often holds “ ” of its own
-    function marksFor(str) { return orig && LATIN ? ["“", "”"] : /「/.test(str) ? ["『", "』"] : ["「", "」"]; }
+    function marksFor(str) { return latin ? ["“", "”"] : /「/.test(str) ? ["『", "』"] : ["「", "」"]; }
     ctx.font = "500 50px " + face;
-    var dots = !orig && ctx.measureText("…").actualBoundingBoxAscent < 14 && ctx.measureText("⋯").actualBoundingBoxAscent > 14; // … drawn on the baseline
+    var dots = !orig && !EN && ctx.measureText("…").actualBoundingBoxAscent < 14 && ctx.measureText("⋯").actualBoundingBoxAscent > 14; // … drawn on the baseline
     // one paragraph may be narrowed for a fuller last line; several have to share a right edge, so
     // there only a stray character or two is pulled down
     /*
@@ -1594,7 +1623,7 @@
         fw += 16;
       }
       var one = who.length === 1, NAME = "600 " + (one ? 36 : 30) + "px " + SANS, ROLE = "400 24px " + SANS;
-      var nl = lines(who.map(function (p) { return p.name; }).join(JA ? "・" : "、"), NAME, beside - fw, 3);
+      var nl = lines(who.map(function (p) { return p.name; }).join(JA ? "・" : EN ? ", " : "、"), NAME, beside - fw, 3);
       var rl = one && who[0].role ? lines(who[0].role, ROLE, beside - fw, 2) : [];
       var nh = nl.length * (one ? 48 : 42) + (rl.length ? 4 + rl.length * 34 : 0);
       var ny = put(nl, P + fw, y + Math.max(0, (fh - nh) / 2), NAME, one ? 36 : 30, one ? 48 / 36 : 1.4, C.ink);
@@ -1610,7 +1639,7 @@
     var tl = lines(title, TITLE, beside, 4);
     var sl = lines([outletFull, q.page ? T.page(q.page) : ""].filter(Boolean).join(" · "), SRC, beside, 2);
     var ol = origTitle ? lines(origTitle, ORIG, beside, 3) : [];
-    var year = String(dp[0] || ""), rest = dp[1] ? (JA ? "年" + dp[1] + "月" + dp[2] + "日" : " 年 " + dp[1] + " 月 " + dp[2] + " 日") + (D.dateApprox ? "以前" : "") : "";
+    var year = String(dp[0] || ""), rest = dp[1] ? (EN ? "." + dp[1] + "." + dp[2] : JA ? "年" + dp[1] + "月" + dp[2] + "日" : " 年 " + dp[1] + " 月 " + dp[2] + " 日") + (D.dateApprox ? "以前" : "") : "";
     var sh = 62 + tl.length * 41 + 8 + sl.length * 35 + (ol.length ? 2 + ol.length * 32 : 0);
     var sy = y;
     if (ch) {
@@ -1886,7 +1915,7 @@
     var proof = D.proof === "checked" ? "已校对" : D.proof === "draft" ? "初译待校" : (translated ? "未标注" : "站主原创");
     return [
       "### 档案信息",
-      "- **篇名**：" + title,
+      "- **篇名**：" + native.title + (EN ? "（英文译文）" : ""),
       "- **档案标识**：`" + (D.id || D.stem || "未标注") + "`",
       "- **本站页面**：" + D.url + (at ? at.hash : ""),
       "- **原始出处**：" + (outletFull || "未标注") + (D.date ? "（" + D.date + "）" : "") + (D.srcUrl ? " · " + D.srcUrl : ""),
@@ -1907,7 +1936,7 @@
   }
   function issueUrl() {
     var at = where(spot || pin);
-    var t = "[勘误] " + title + (at ? " (" + at + ")" : "") + (D.id ? " [" + D.id + "]" : "");
+    var t = "[勘误] " + native.title + (EN ? "（英文译文）" : "") + (at ? " (" + at + ")" : "") + (D.id ? " [" + D.id + "]" : "");
     return ISSUE + "?title=" + encodeURIComponent(t) + "&body=" + encodeURIComponent(errataBody());
   }
   // the link is filled in at the last moment, so it carries the latest selection

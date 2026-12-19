@@ -1,0 +1,23 @@
+{%- comment -%}
+The shelf at the end of an interview read in English: the other posts that have an English translation
+(page.english), in place of the Chinese shelf, and the way to the English side of the archive.
+{%- endcomment -%}
+{%- assign me_posts = site.posts | where_exp: "p", "p.english != nil" | where_exp: "p", "p.url != page.url" | sort: "path" -%}
+<section class="ed-related in-en" lang="en" aria-label="More in English" data-pagefind-ignore>
+  <h2 class="ed-related__title"><span class="ed-related__eyebrow">Read on</span> More in English</h2>
+  {%- if me_posts.size > 0 -%}
+  <div class="ed-related__group">
+    <div class="ed-related__cards">
+      {%- for item in me_posts limit: 6 -%}
+        {%- assign me_people = item.entities.people | default: "" -%}
+        <a class="ed-related__card" href="{{ item.url | relative_url }}?lang=en">
+          <span class="ed-related__kicker">{{ item.date | date: "%Y" }}{% if item.english.publication %} · {{ item.english.publication | escape }}{% endif %}</span>
+          <strong class="ed-related__name">{{ item.english.title | escape }}</strong>
+          {%- if me_people.size > 0 -%}<span class="ed-related__people">{% for who in me_people limit: 3 %}{{ who | speaker_en: item.english | escape }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if me_people.size > 3 %} and others{% endif %}</span>{%- endif -%}
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+  {%- endif -%}
+  <p class="ed-related__more"><a href="{{ '/en/interviews/' | relative_url }}">All interviews, from the English side of the archive →</a></p>
+</section>

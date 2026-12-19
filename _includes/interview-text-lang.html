@@ -1,0 +1,107 @@
+{%- comment -%}
+Chinese or English: the language of the translation on a post that has both (page.english, see
+_layouts/interview-editorial.html and tools/add-english.py). Separate from the view - English can be
+read alone or beside the original like the Chinese. data-text-lang on the root holds the choice;
+.in-zh / .in-en (_text-lang.scss) follow it.
+
+  part="early"   first thing inside <main>, so the page never shows one language and then the other
+  part="switch"  after interview-reader-script.html: the buttons, the tips, the title, the address
+
+?lang=en in the address asks for English on this visit (the link the English pages and the meta line
+give); only a click is remembered for the next page.
+{%- endcomment -%}
+{% if include.part == "early" %}<script>
+    (function () {
+      var lang = "";
+      try { lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("pokeamiceTextLang") || ""; } catch (_) {}
+      if (lang === "en") document.currentScript.closest("[data-text-lang]").setAttribute("data-text-lang", "en");
+    })();
+  </script>{% else %}<script>
+  (function () {
+    var root = document.querySelector("[data-parallel-translation][data-text-lang]");
+    if (!root) return;
+    var KEY = "pokeamiceTextLang";
+    var all = function (sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); };
+    var isEn = function () { return root.getAttribute("data-text-lang") === "en"; };
+    var titleZh = document.title, titleEn = {{ en.title | append: " - " | append: site.title | jsonify }};
+
+    // what is not text on the page: tips, picture descriptions, the tab's title, which button is down
+    var tips = all("[data-tip-en]"), pics = [];
+    tips.forEach(function (el) { el.setAttribute("data-tip-zh", el.getAttribute("data-tip")); });
+    all("figure").forEach(function (fig) {
+      var img = fig.querySelector("img"), cap = fig.querySelector("figcaption .in-en");
+      if (img && cap) pics.push({ img: img, zh: img.alt, en: cap.textContent });
+    });
+    function dress() {
+      var en = isEn();
+      tips.forEach(function (el) { el.setAttribute("data-tip", el.getAttribute(en ? "data-tip-en" : "data-tip-zh")); });
+      pics.forEach(function (p) { p.img.alt = en ? p.en : p.zh; });
+      document.title = en ? titleEn : titleZh;
+      all("button[data-lang-choice]").forEach(function (b) {
+        b.setAttribute("aria-pressed", b.getAttribute("data-lang-choice") === (en ? "en" : "zh") ? "true" : "false");
+      });
+      zenWords();
+    }
+
+    // the focus button's words are written by the shared script, in Chinese: say them again
+    var zen = document.getElementById("zenModeToggle");
+    function zenWords() {
+      var on = document.body.classList.contains("is-zen-mode"), exit = document.querySelector(".ed-zen-exit");
+      if (zen && isEn()) zen.textContent = zen.getAttribute(on ? "data-label-on-en" : "data-label-off-en");
+      else if (zen) zen.textContent = on ? "{{ ui.zen_off }}" : "{{ ui.zen }}";
+      if (exit) { exit.textContent = isEn() ? "{{ ui_en.zen_off }}" : "退出专注模式"; exit.setAttribute("aria-label", exit.textContent); }
+    }
+    new MutationObserver(zenWords).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+
+    // the turn at the top of the window, and how far into it the reader is: English runs to another length
+    function place() {
+      var blocks = all("#parallel-reading [id^='segment-'], #parallel-reading [id^='section-'], #parallel-reading figure, .ed-epilogue");
+      for (var i = 0; i < blocks.length; i++) {
+        var r = blocks[i].getBoundingClientRect();
+        if (r.height && r.bottom > 80) return r.top > window.innerHeight ? null : { el: blocks[i], top: r.top, into: r.top < 0 ? -r.top / r.height : 0 };
+      }
+      return null;
+    }
+    function keep(p) {
+      if (!p) return;
+      var r = p.el.getBoundingClientRect();
+      if (!r.height) return;
+      var want = p.into ? -p.into * r.height : p.top;
+      window.scrollTo({ top: window.pageYOffset + r.top - want, behavior: "instant" });
+    }
+
+    function setLang(lang) {
+      var at = window.pageYOffset > 0 ? place() : null;
+      root.setAttribute("data-text-lang", lang);
+      // picking a language while only the original shows means: show me that translation
+      if (root.getAttribute("data-view") === "original") {
+        var read = root.querySelector('[data-view-choice="translation"]');
+        if (read) read.click();
+      }
+      dress();
+      keep(at);
+      try {
+        localStorage.setItem(KEY, lang);
+        var u = new URL(location.href);
+        if (lang === "en") u.searchParams.set("lang", "en"); else u.searchParams.delete("lang");
+        history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+      } catch (_) {}
+    }
+    all("[data-lang-choice]").forEach(function (el) {
+      el.addEventListener("click", function (e) {
+        if (el.tagName === "A") {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+          e.preventDefault();
+        }
+        var lang = el.getAttribute("data-lang-choice");
+        setLang(lang);
+        // the link that was pressed has just gone: the keyboard goes on from its counterpart
+        if (el.tagName === "A" && e.detail === 0) {
+          var twin = root.querySelector('a[data-lang-choice="' + (lang === "en" ? "zh" : "en") + '"]');
+          if (twin) twin.focus({ preventScroll: true });
+        }
+      });
+    });
+    dress();
+  })();
+</script>{% endif %}

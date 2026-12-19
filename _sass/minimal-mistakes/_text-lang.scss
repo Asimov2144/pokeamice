@@ -1,0 +1,24 @@
+/* ==========================================================================
+   同一页上的中文与英文译文：帖子带 english: 块时，两种都在页面里，
+   <main data-text-lang> 决定显示哪一种（_includes/interview-text-lang.html）。
+   !important：年代皮肤与视图规则各自给这些元素写 display，这里要压过它们。
+   ========================================================================== */
+.ed:not([data-text-lang="en"]) .in-en,
+.ed[data-text-lang="en"] .in-zh { display: none !important; }
+
+/* Latin sets tighter than Han at the same size */
+.ed[data-text-lang="en"] {
+  .ed-trans--en { line-height: 1.68; }
+  /* the long forms are set in a Han serif, whose “ ” and ’ are a full square wide */
+  &.ed--form-longform .ed-trans--en,
+  &.ed--form-narrative .ed-trans--en { font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif; }
+  /* names run longer in Latin: keep them clear of the JA button in the gutter */
+  @media (min-width: 721px) {
+    &.ed--form-roundtable:not([data-view="parallel"]) .ed-turn__who { max-width: 82px; overflow-wrap: break-word; line-height: 1.4; }
+  }
+  .ed-related__more { margin: 18px 0 0; font-size: 14px; }
+  .ed-dek, .ed-epilogue, .ed-ai-note { line-height: 1.6; }
+  .ed-title.in-en { margin-top: 0; line-height: 1.16; letter-spacing: -0.012em; text-wrap: balance; }
+  .ed-chapter__title, .ed-heading { line-height: 1.28; text-wrap: balance; }
+  .ed-pull p { line-height: 1.3; text-wrap: balance; }
+}
