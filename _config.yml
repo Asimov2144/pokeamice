@@ -108,7 +108,7 @@ social:
 analytics:
   provider               : "umami" # false, "umami", "google", "google-universal", "google-gtag", "custom"
   umami:
-    website_id           : "" # 必填：Umami 后台创建的 Website ID（UUID，如 "9f8e7d6c-..."；留空时自动跳过不报错）
+    website_id           : "57ba2a30-b5ef-4796-ac25-f21578c506d5" # 必填：Umami 后台创建的 Website ID（UUID，如 "9f8e7d6c-..."；留空时自动跳过不报错）
     script_url           : "https://cloud.umami.is/script.js" # 官方云端默认地址；若在 pokeamice.com 自建可改为 "https://stats.pokeamice.com/lib.js"
     host_url             : "" # 可选：自定义上报端点（反代防拦截时使用，默认留空即可）
     domains              : "docs.pokeamice.com" # 仅统计正式域名，防止镜像站或本地构建污染数据
