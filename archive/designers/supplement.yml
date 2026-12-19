@@ -8,150 +8,212 @@
 #   pokemon   图鉴英文名（形态另写 form：Mega X / Alolan / Galarian / Paldean / Gigantamax / Shadow）
 #   designer  与原表英文名一致的设计者；原表没收的人写名单索引里的英文名（须有「宝可梦设计」署名），页面上单独给一张卡
 #   role      design（设计）/ co（合作）/ idea（构想）/ draft（初稿）/ colors（配色）
-#   remark    中文括注
+#   remark    中文括注（附 remark_en / remark_ja）
 #   sources   下面 sources 的键；gf<N> 表示直接用原表第 N 条出处
 # annotate[]：给已有条目加括注 remark（不改原表本身）、标存疑 unsure: true、或加一条佐证出处 sources（编号接在原有出处后面）
 
 sources:
   nishida-ig-alcremie:
     label: "西田敦子（@coloatsu）Instagram 帖子下的留言，2019-11-20"
+    label_en: "Atsuko Nishida (@coloatsu), comment on Instagram post, Nov 20, 2019"
+    label_ja: "にしだあつこ（@coloatsu）Instagram 投稿へのコメント（2019-11-20）"
     url: https://www.instagram.com/p/B5EnBIaAzFz/
   usum-pokedex:
     label: "《Pokémon Ultra Sun & Ultra Moon: The Official National Pokédex》（2017）杉森建访谈「What It Takes to Create a Pokémon」，p.xiii–xxi（据 Bulbapedia 转引，未见原书）"
+    label_en: "Pokémon Ultra Sun & Ultra Moon: The Official National Pokédex (2017), Ken Sugimori interview “What It Takes to Create a Pokémon,” pp. xiii–xxi (cited via Bulbapedia; print book not directly verified)"
+    label_ja: "『Pokémon Ultra Sun & Ultra Moon: The Official National Pokédex』（2017）杉森建インタビュー「What It Takes to Create a Pokémon」pp.xiii–xxi（Bulbapedia 経由・原書未確認）"
   am-gakuin-dp:
     label: "代代木动画学院「钻石·珍珠」开发人员座谈「通往钻石·珍珠之路」Vol.1"
+    label_en: "Amusement Media Academy, Pokémon Diamond & Pearl developer roundtable “Road to Diamond & Pearl” Vol. 1"
+    label_ja: "アミューズメントメディア総合学院『ダイヤモンド・パール』開発者座談会「ダイヤモンド・パールへの道」Vol.1"
     url: https://web.archive.org/web/20231129221027/https://www.amgakuin.co.jp/contents/p=1625
   turner-dondozo:
     label: "James Turner 推文：吃吼霸与其异色，2023-03"
+    label_en: "James Turner post on X/Twitter: Dondozo and its Shiny palette, Mar 2023"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：ヘイラッシャと色違い（2023-03）"
     url: https://twitter.com/JamesTurner_42/status/1634814245027172352
     also: [https://twitter.com/JamesTurner_42/status/1634841181858459648]
   turner-tatsugiri:
     label: "James Turner 推文：米立龙三种样子与其异色，2023-03"
+    label_en: "James Turner post on X/Twitter: all three forms of Tatsugiri and their Shiny palettes, Mar 2023"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：シャリタツ3種のすがたと色違い（2023-03）"
     url: https://twitter.com/JamesTurner_42/status/1634467575898710017
     also: [https://twitter.com/JamesTurner_42/status/1634470202250342402]
   turner-tauros:
     label: "James Turner 推文：帕底亚肯泰罗三个种类，2023-03-26"
+    label_en: "James Turner post on X/Twitter: all three breeds of Paldean Tauros, Mar 26, 2023"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：パルデアケンタロス3種（2023-03-26）"
     url: https://twitter.com/JamesTurner_42/status/1639923490957545472
   turner-linoone:
     label: "James Turner 推文：伽勒尔直冲熊与其异色，2021-01"
+    label_en: "James Turner post on X/Twitter: Galarian Linoone and its Shiny palette, Jan 2021"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：ガラルマッスグマと色違い（2021-01）"
     url: https://twitter.com/JamesTurner_42/status/1349616139031224320
     also: [https://twitter.com/JamesTurner_42/status/1355071104084275202]
   turner-gmax-gengar:
     label: "James Turner 推文：超极巨化耿鬼与其异色，2020-07"
+    label_en: "James Turner post on X/Twitter: Gigantamax Gengar and its Shiny palette, Jul 2020"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：キョダイマックスゲンガーと色違い（2020-07）"
     url: https://twitter.com/JamesTurner_42/status/1282081394940801025
     also: [https://twitter.com/JamesTurner_42/status/1283183146972745728]
   turner-gmax-pikachu:
     label: "James Turner 推文：超极巨化皮卡丘，2022-08"
+    label_en: "James Turner post on X/Twitter: Gigantamax Pikachu, Aug 2022"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：キョダイマックスピカチュウ（2022-08）"
     url: https://twitter.com/JamesTurner_42/status/1559091292889497602
   turner-gmax-centiskorch:
     label: "James Turner 推文：超极巨化焚焰蚣，2020-08"
+    label_en: "James Turner post on X/Twitter: Gigantamax Centiskorch, Aug 2020"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：キョダイマックスマルヤクデ（2020-08）"
     url: https://twitter.com/JamesTurner_42/status/1291859316736065536
   turner-shadow-lugia:
     label: "James Turner 推文：暗影洛奇亚（据 Hiromoto-SIN-ichi 的草图定稿、定配色），2017-08 / 2019-11"
+    label_en: "James Turner posts on X/Twitter: Shadow Lugia (finalized and colored from Hiromoto-SIN-ichi’s sketch), Aug 2017 / Nov 2019"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：ダークルギア（ヒロモト森一のラフから清書・配色、2017-08 / 2019-11）"
     url: https://twitter.com/JamesTurner_42/status/900861377333542912
     also: [https://twitter.com/JamesTurner_42/status/1201041088942723072]
   turner-sizzlipede:
     label: "James Turner 推文：烧火蚣，2023-11-21"
+    label_en: "James Turner post on X/Twitter: Sizzlipede, Nov 21, 2023"
+    label_ja: "ジェイムス・ターナー X（旧Twitter）投稿：ヤクデ（2023-11-21）"
     url: https://twitter.com/JamesTurner_42/status/1726989880151220600
   moritsugu-deleted:
     label: "森次庆子推文截图，2018-10-11（原推已删；本人列出自己设计的第五世代宝可梦）"
+    label_en: "Screenshot of deleted X/Twitter post by Keiko Moritsugu, Oct 11, 2018 (listing the Gen V Pokémon she designed)"
+    label_ja: "森次慶子 削除済みツイートスクリーンショット（2018-10-11、本人が第5世代の担当ポケモンを列挙）"
     url: https://imgur.com/a/cgf0g14
   lava-eevee:
     label: "杉森建谈伊布进化型（《EVs》2018，Dr. Lava 委托英译）"
+    label_en: "Ken Sugimori on the Eevee evolutions (EVs, 2018; English translation commissioned by Dr. Lava)"
+    label_ja: "杉森建 イーブイ進化形インタビュー（『EVs』2018、Dr. Lava 委託英訳）"
     url: https://lavacutcontent.com/ken-sugimori-eevee-origins/
   yomiuri-2018:
     label: "读卖新闻「深読み」2018-05-01 杉森建、西野弘二、西田敦子谈皮卡丘诞生（第 1 页）"
+    label_en: "Yomiuri Shimbun “Fukayomi” (May 1, 2018), Ken Sugimori, Koji Nishino, and Atsuko Nishida on Pikachu’s creation (p. 1)"
+    label_ja: "読売新聞「深読み」（2018-05-01）杉森建・西野弘二・にしだあつこ ピカチュウ誕生秘話（1ページ目）"
     url: https://www.yomiuri.co.jp/fukayomi/ichiran/20180501-OYT8T50139/1/
   nd84:
     label: "Nintendo DREAM vol.84（2003 年 3 月号）红宝石·蓝宝石开发者访谈"
+    label_en: "Nintendo DREAM Vol. 84 (March 2003), Pokémon Ruby and Sapphire developer interview"
+    label_ja: "ニンテンドードリーム Vol.84（2003年3月号）『ルビー・サファイア』開発者インタビュー"
     url: https://lavacutcontent.com/sugimori-masuda-gen-3-interview/
     post: 2003-02-21-scan-ndream-084-ruby-sapphire-interview
   ign-platinum:
     label: "IGN「Pokemon Creators on Platinum」，2009-02-24"
+    label_en: "IGN, “Pokémon Creators on Platinum,” Feb 24, 2009"
+    label_ja: "IGN「Pokemon Creators on Platinum」（2009-02-24）"
     url: https://www.ign.com/articles/2009/02/23/pokemon-creators-on-platinum
     post: 2009-02-23-interview-ign-2009-02-23-platinum-masuda-kawachimaru
   nintendo-power-2009:
     label: "Nintendo Power 2009 年增田顺一访谈"
+    label_en: "Nintendo Power (2009), Junichi Masuda interview"
+    label_ja: "Nintendo Power（2009）増田順一インタビュー"
     post: 2009-04-01-interview-nintendo-power-masuda-gens-1-4
   gametrailers-bw:
     label: "GameTrailers 2011 年对增田顺一、井部真那的黑·白访谈（2016-07-13 上传 YouTube）"
+    label_en: "GameTrailers (2011), Pokémon Black and White video interview with Junichi Masuda and Mana Ibe (YouTube upload Jul 13, 2016)"
+    label_ja: "GameTrailers（2011）増田順一・井部真那『ブラック・ホワイト』インタビュー動画（2016-07-13 YouTube 公開）"
     url: https://www.youtube.com/watch?v=FE7HCruzD_0
   peer-raim:
     label: "《Pokémon Peer》访谈的日文转录（raim2005 博客）"
+    label_en: "Japanese transcript of Pokémon Pia interview (raim2005 blog)"
+    label_ja: "『ポケモンぴあ』インタビュー書き起こし（raim2005 ブログ）"
     url: http://raim2005.blog18.fc2.com/blog-entry-911.html
   shimazaki-fidough:
     label: "島崎麻里推文：狗仔包、麻花犬与人物莱伏、米莫莎，2024-06-28"
+    label_en: "Mari Shimazaki post on X/Twitter: Fidough, Dachsbun, Ryme, and Miriam, Jun 28, 2024"
+    label_ja: "島崎麻里 X（旧Twitter）投稿：パピモッチ・バウッツェル・ライム・ミモザ（2024-06-28）"
     url: https://twitter.com/MariShimazaki/status/1806662918186188869
   tcg-exhibition:
     label: "宝可梦卡牌线上插画展：鹤田沙绫对「小箭雀」卡（Unified Minds 179）的解说（据 Bulbapedia 转引，未能核对）"
+    label_en: "Pokémon TCG Online Illustration Exhibition: Saya Tsuruta commentary on Fletchling (Unified Minds 179; cited via Bulbapedia, unverified)"
+    label_ja: "ポケモンカードゲーム オンラインイラスト展：つるたさや「ヤヤコマ」カード解説（Bulbapedia 経由・未確認）"
   tsuruta-goodra:
     label: "鹤田沙绫推文：黏美龙与黏宝宝，2021-06-18"
+    label_en: "Saya Tsuruta post on X/Twitter: Goodra and Goomy, Jun 18, 2021"
+    label_ja: "つるたさや X（旧Twitter）投稿：ヌメルゴンとヌメラ（2021-06-18）"
     url: https://twitter.com/saya_tsuruta/status/1405666612103901188
   gf-demo-2:
     label: "GAME FREAK 插画演示 第 2 集：James Turner × HarmoKnight（YouTube）"
+    label_en: "Game Freak Drawing Demo #2: James Turner × HarmoKnight (YouTube)"
+    label_ja: "ゲームフリーク お絵描きデモ 第2回：ジェイムス・ターナー × ハーモナイト（YouTube）"
     url: https://www.youtube.com/watch?v=8c1X6A2Tyh0
   iwata-xy:
     label: "社长问《宝可梦 X·Y》第 2 页"
+    label_en: "Iwata Asks: Pokémon X and Pokémon Y, Part 2"
+    label_ja: "社長が訊く『ポケットモンスター Ｘ・Ｙ』第2回"
     url: https://iwataasks.nintendo.com/interviews/3ds/pokemonxy/0/1
   game-kaigi-9:
     label: "《游戏会议》Vol.9（1997-08-20）GAME FREAK 座谈会"
+    label_en: "Game Kaigi Vol. 9 (Aug 20, 1997), Game Freak roundtable"
+    label_ja: "『ゲーム会議』Vol.9（1997-08-20）ゲームフリーク座談会"
     post: 1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable
   eurogamer-nabana:
     label: "Eurogamer.de 增田顺一、菜花健作访谈，2018-10-26"
+    label_en: "Eurogamer.de, Junichi Masuda and Kensaku Nabana interview, Oct 26, 2018"
+    label_ja: "Eurogamer.de 増田順一・菜花健作インタビュー（2018-10-26）"
     post: 2018-10-26-interview-eurogamer-masuda-nabana-lets-go
   artbook-3:
     label: "《ポケットモンスター ビジュアルアートブック》BOOK3（OVERLAP，2026-12-18）Special Interview Vol.3，p.454–461"
+    label_en: "Pokémon Visual Art Book: Book 3 (OVERLAP, Dec 18, 2026), Special Interview Vol. 3, pp. 454–461"
+    label_ja: "『ポケットモンスター ビジュアルアートブック』BOOK3（オーバーラップ、2026-12-18）Special Interview Vol.3 pp.454–461"
     post: 2026-12-17-scan-pokemon-30th-artbook-vol3-designers
   artbook-1:
     label: "《ポケットモンスター ビジュアルアートブック》BOOK1（OVERLAP，2026-12-18）Special Interview Vol.1，p.480–485"
+    label_en: "Pokémon Visual Art Book: Book 1 (OVERLAP, Dec 18, 2026), Special Interview Vol. 1, pp. 480–485"
+    label_ja: "『ポケットモンスター ビジュアルアートブック』BOOK1（オーバーラップ、2026-12-18）Special Interview Vol.1 pp.480–485"
     post: 2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori
   artbook-2:
     label: "《ポケットモンスター ビジュアルアートブック》BOOK2（OVERLAP，2026-12-18）Special Interview Vol.2，p.496–501"
+    label_en: "Pokémon Visual Art Book: Book 2 (OVERLAP, Dec 18, 2026), Special Interview Vol. 2, pp. 496–501"
+    label_ja: "『ポケットモンスター ビジュアルアートブック』BOOK2（オーバーラップ、2026-12-18）Special Interview Vol.2 pp.496–501"
     post: 2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura
   meristation-bw-ibe:
     label: "MeriStation《宝可梦 黑·白》伦敦试玩与井部真那专访，2011-02-11（正文介绍其负责的新宝可梦时列出）"
+    label_en: "MeriStation, Pokémon Black and White London preview & Mana Ibe interview, Feb 11, 2011 (listed in the article’s introduction of her new Pokémon)"
+    label_ja: "MeriStation『ポケットモンスター ブラック・ホワイト』ロンドン試遊・井部真那インタビュー（2011-02-11、担当ポケモンの紹介箇所に記載）"
     url: https://as.com/meristation/2011/02/11/avances/1297407600_014928.html
     post: 2011-02-11-interview-meristation-bw-mana-ibe
 
 entries:
   # 西田敦子
   - {pokemon: Alcremie, designer: Atsuko Nishida, sources: [nishida-ig-alcremie]}
-  - {pokemon: Raichu, form: Alolan, designer: Atsuko Nishida, remark: 构想来自貫田将文, sources: [usum-pokedex]}
+  - {pokemon: Raichu, form: Alolan, designer: Atsuko Nishida, remark: 构想来自貫田将文, remark_en: "Concept by Masafumi Nukita", remark_ja: "原案は貫田将文", sources: [usum-pokedex]}
   # 吉田绘美
   - {pokemon: Happiny, designer: Emi Yoshida, sources: [am-gakuin-dp]}
   # James Turner
   - {pokemon: Guzzlord, designer: James Turner, sources: [gf31, gf-demo-2]}
   - {pokemon: Dondozo, designer: James Turner, sources: [turner-dondozo]}
-  - {pokemon: Tatsugiri, designer: James Turner, remark: 三种样子, sources: [turner-tatsugiri]}
-  - {pokemon: Tauros, form: Paldean, designer: James Turner, remark: 三个种类, sources: [turner-tauros]}
+  - {pokemon: Tatsugiri, designer: James Turner, remark: 三种样子, remark_en: "All three forms", remark_ja: "3種のすがた", sources: [turner-tatsugiri]}
+  - {pokemon: Tauros, form: Paldean, designer: James Turner, remark: 三个种类, remark_en: "All three breeds", remark_ja: "3種すべて", sources: [turner-tauros]}
   - {pokemon: Linoone, form: Galarian, designer: James Turner, sources: [turner-linoone]}
   - {pokemon: Sizzlipede, designer: James Turner, sources: [turner-sizzlipede]}
   - {pokemon: Gengar, form: Gigantamax, designer: James Turner, sources: [turner-gmax-gengar]}
   - {pokemon: Pikachu, form: Gigantamax, designer: James Turner, sources: [turner-gmax-pikachu]}
   - {pokemon: Centiskorch, form: Gigantamax, designer: James Turner, sources: [turner-gmax-centiskorch]}
-  - {pokemon: Lugia, form: Shadow, designer: James Turner, remark: 据 Hiromoto-SIN-ichi 的草图定稿、定配色, sources: [turner-shadow-lugia]}
+  - {pokemon: Lugia, form: Shadow, designer: James Turner, remark: 据 Hiromoto-SIN-ichi 的草图定稿、定配色, remark_en: "Finalized and colored from Hiromoto-SIN-ichi’s sketch", remark_ja: "ヒロモト森一のラフから清書・配色", sources: [turner-shadow-lugia]}
   # 杉森建
-  - {pokemon: Lapras, designer: Ken Sugimori, remark: 原话是「只想得到超梦、暴鲤龙、卡比兽、拉普拉斯这类粗犷的」, sources: [yomiuri-2018]}
-  - {pokemon: Rhydon, designer: Ken Sugimori, remark: 最早一批草图里留下来的, sources: [gf49]}
-  - {pokemon: Nidoking, designer: Ken Sugimori, remark: 最早一批草图里留下来的, sources: [gf49]}
+  - {pokemon: Lapras, designer: Ken Sugimori, remark: 原话是「只想得到超梦、暴鲤龙、卡比兽、拉普拉斯这类粗犷的」, remark_en: "Quoted as saying he only came up with tough types like Mewtwo, Gyarados, Snorlax, and Lapras", remark_ja: "「ミュウツー、ギャラドス、カビゴン、ラプラスなどごついものしか思いつかなかった」と発言", sources: [yomiuri-2018]}
+  - {pokemon: Rhydon, designer: Ken Sugimori, remark: 最早一批草图里留下来的, remark_en: "Carried over from the earliest batch of sketches", remark_ja: "最初期のラフから残った1匹", sources: [gf49]}
+  - {pokemon: Nidoking, designer: Ken Sugimori, remark: 最早一批草图里留下来的, remark_en: "Carried over from the earliest batch of sketches", remark_ja: "最初期のラフから残った1匹", sources: [gf49]}
   - {pokemon: Gyarados, designer: Ken Sugimori, sources: [yomiuri-2018]}
   - {pokemon: Mewtwo, designer: Ken Sugimori, sources: [yomiuri-2018]}
   - {pokemon: Snorlax, designer: Ken Sugimori, sources: [yomiuri-2018]}
-  - {pokemon: Magnemite, designer: Ken Sugimori, remark: 构想来自田尻智, sources: [usum-pokedex]}
+  - {pokemon: Magnemite, designer: Ken Sugimori, remark: 构想来自田尻智, remark_en: "Concept by Satoshi Tajiri", remark_ja: "原案は田尻智", sources: [usum-pokedex]}
   - {pokemon: Exeggutor, form: Alolan, designer: Ken Sugimori, sources: [usum-pokedex]}
-  - {pokemon: Pichu, designer: Ken Sugimori, role: idea, unsure: true, remark: 增田顺一说是杉森建想出来的；没说由谁画, sources: [ign-platinum, nintendo-power-2009]}
-  - {pokemon: Blaziken, designer: Ken Sugimori, remark: 红宝石·蓝宝石最早定下的一只, sources: [nd84]}
-  - {pokemon: Umbreon, designer: Ken Sugimori, role: colors, unsure: true, remark: 原话是金·银的上色「大概是我」，没有单指这一只, sources: [lava-eevee]}
+  - {pokemon: Pichu, designer: Ken Sugimori, role: idea, unsure: true, remark: 增田顺一说是杉森建想出来的；没说由谁画, remark_en: "Junichi Masuda said Sugimori came up with the idea; illustrator unspecified", remark_ja: "増田順一は杉森建の発案と証言（作画担当は不明）", sources: [ign-platinum, nintendo-power-2009]}
+  - {pokemon: Blaziken, designer: Ken Sugimori, remark: 红宝石·蓝宝石最早定下的一只, remark_en: "First Pokémon finalized for Ruby and Sapphire", remark_ja: "『ルビー・サファイア』で最初に決まった1匹", sources: [nd84]}
+  - {pokemon: Umbreon, designer: Ken Sugimori, role: colors, unsure: true, remark: 原话是金·银的上色「大概是我」，没有单指这一只, remark_en: "Said he “probably” handled coloring in Gold & Silver, without naming Umbreon specifically", remark_ja: "金・銀の彩色は「たぶん自分」と発言（ブラッキー単体への言及なし）", sources: [lava-eevee]}
   # 森次庆子
-  - {pokemon: Reshiram, designer: Keiko Moritsugu, role: draft, remark: 只做了原案；本人说定稿和自己的设计差得很远, sources: [moritsugu-deleted]}
-  - {pokemon: Zekrom, designer: Keiko Moritsugu, role: draft, remark: 只做了原案；本人说定稿大体照原样, sources: [moritsugu-deleted]}
+  - {pokemon: Reshiram, designer: Keiko Moritsugu, role: draft, remark: 只做了原案；本人说定稿和自己的设计差得很远, remark_en: "Initial draft only; she noted the final design differs greatly from hers", remark_ja: "原案のみ。本人は決定稿とは大きく異なると言及", sources: [moritsugu-deleted]}
+  - {pokemon: Zekrom, designer: Keiko Moritsugu, role: draft, remark: 只做了原案；本人说定稿大体照原样, remark_en: "Initial draft only; she noted the final design stayed close to hers", remark_ja: "原案のみ。本人は決定稿もほぼそのままだったと言及", sources: [moritsugu-deleted]}
   # 大村祐介
-  - {pokemon: Xerneas, designer: Yūsuke Ōmura, role: co, remark: 杉森建起稿、收尾；大村补细节, sources: [gf13, iwata-xy]}
-  - {pokemon: Yveltal, designer: Yūsuke Ōmura, role: co, remark: 杉森建起稿、收尾；大村补细节, sources: [gf13, iwata-xy]}
+  - {pokemon: Xerneas, designer: Yūsuke Ōmura, role: co, remark: 杉森建起稿、收尾；大村补细节, remark_en: "Drafted and finished by Ken Sugimori; details refined by Ohmura", remark_ja: "杉森建が起稿・仕上げ、大村がディテールを担当", sources: [gf13, iwata-xy]}
+  - {pokemon: Yveltal, designer: Yūsuke Ōmura, role: co, remark: 杉森建起稿、收尾；大村补细节, remark_en: "Drafted and finished by Ken Sugimori; details refined by Ohmura", remark_ja: "杉森建が起稿・仕上げ、大村がディテールを担当", sources: [gf13, iwata-xy]}
   # 井部真那
-  - {pokemon: Herdier, designer: Mana Ibe, unsure: true, remark: Pokémon Peer 里她只说交了一只狗型宝可梦；点名哈约克的是 GameTrailers 视频访谈（未逐字核对）, sources: [peer-raim, gametrailers-bw]}
+  - {pokemon: Herdier, designer: Mana Ibe, unsure: true, remark: Pokémon Peer 里她只说交了一只狗型宝可梦；点名哈约克的是 GameTrailers 视频访谈（未逐字核对）, remark_en: "In Pokémon Pia she only mentioned submitting a dog Pokémon; Herdier is named in the GameTrailers video (not verified verbatim)", remark_ja: "『ポケモンぴあ』では犬型ポケモンのみ言及。ハーデリアと名指ししたのは GameTrailers 動画（逐語未確認）", sources: [peer-raim, gametrailers-bw]}
   # 田上怜子
-  - {pokemon: Sewaddle, designer: Reiko Tanoue, remark: 访谈原文是 Kurumiru（虫宝包）, sources: [gf8]}
+  - {pokemon: Sewaddle, designer: Reiko Tanoue, remark: 访谈原文是 Kurumiru（虫宝包）, remark_en: "Original interview names Kurumiru (Sewaddle)", remark_ja: "インタビュー原文は「クルミル」", sources: [gf8]}
   # 島崎麻里
   - {pokemon: Fidough, designer: Mari Shimazaki, sources: [shimazaki-fidough]}
   - {pokemon: Dachsbun, designer: Mari Shimazaki, sources: [shimazaki-fidough]}
@@ -162,7 +224,7 @@ entries:
   - {pokemon: Bouffalant, designer: Takao Unno, sources: [gf-demo-2]}
   - {pokemon: Zeraora, designer: Takao Unno, sources: [gf-demo-2]}
   # 森本茂树
-  - {pokemon: Poliwag, designer: Shigeki Morimoto, remark: 原话是「想了几只，比如蚊香蝌蚪和猴怪」, sources: [game-kaigi-9]}
+  - {pokemon: Poliwag, designer: Shigeki Morimoto, remark: 原话是「想了几只，比如蚊香蝌蚪和猴怪」, remark_en: "Quoted as saying he came up with a few, such as Poliwag and Mankey", remark_ja: "「ニョロモやマンキーなど何匹か考えた」と発言", sources: [game-kaigi-9]}
 
   # —— 以下 2026-12-17 据《ビジュアルアートブック》BOOK3 五位设计师本人的说明补入。
   # 只收本人明确说由自己负责的；超级雷丘 Y、故勒顿 / 密勒顿等见 rejected。
@@ -170,28 +232,28 @@ entries:
   - {pokemon: Hatenna, designer: Emi Ando, sources: [artbook-3]}
   - {pokemon: Hattrem, designer: Emi Ando, sources: [artbook-3]}
   - {pokemon: Hatterene, designer: Emi Ando, sources: [artbook-3]}
-  - {pokemon: Salandit, designer: Emi Ando, remark: 第一只得到杉森建认可的设计, sources: [artbook-3]}
-  - {pokemon: Scorbunny, designer: Emi Ando, remark: 贴创可贴的点子来自另一位设计师, sources: [artbook-3]}
-  - {pokemon: Orthworm, designer: Emi Ando, remark: 眼睛由杉森建加上, sources: [artbook-3]}
+  - {pokemon: Salandit, designer: Emi Ando, remark: 第一只得到杉森建认可的设计, remark_en: "First of her designs approved by Ken Sugimori", remark_ja: "杉森建に初めて認められたデザイン", sources: [artbook-3]}
+  - {pokemon: Scorbunny, designer: Emi Ando, remark: 贴创可贴的点子来自另一位设计师, remark_en: "Bandage motif suggested by another designer", remark_ja: "絆創膏のアイデアは別のデザイナーから", sources: [artbook-3]}
+  - {pokemon: Orthworm, designer: Emi Ando, remark: 眼睛由杉森建加上, remark_en: "Eyes added by Ken Sugimori", remark_ja: "目は杉森建が追加", sources: [artbook-3]}
   - {pokemon: Meowstic, form: Mega, designer: Emi Ando, sources: [artbook-3]}
   # 阿部杏子
   - {pokemon: Clobbopus, designer: Kyoko Abe, sources: [artbook-3]}
   - {pokemon: Grapploct, designer: Kyoko Abe, sources: [artbook-3]}
   - {pokemon: "Sirfetch'd", designer: Kyoko Abe, sources: [artbook-3]}
-  - {pokemon: Greedent, designer: Kyoko Abe, remark: 原案；杉森建定稿, sources: [artbook-3]}
+  - {pokemon: Greedent, designer: Kyoko Abe, remark: 原案；杉森建定稿, remark_en: "Initial design; finalized by Ken Sugimori", remark_ja: "原案。杉森建が清書", sources: [artbook-3]}
   - {pokemon: Samurott, form: Hisuian, designer: Kyoko Abe, sources: [artbook-3]}
-  - {pokemon: Iron Valiant, designer: Kyoko Abe, remark: 骑士的方向来自杉森建, sources: [artbook-3]}
+  - {pokemon: Iron Valiant, designer: Kyoko Abe, remark: 骑士的方向来自杉森建, remark_en: "Knight direction suggested by Ken Sugimori", remark_ja: "騎士の方向性は杉森建から", sources: [artbook-3]}
   - {pokemon: Barbaracle, form: Mega, designer: Kyoko Abe, sources: [artbook-3]}
   # 金子智美
-  - {pokemon: Applin, designer: Tomomi Kaneko, remark: 第一只设计的宝可梦, sources: [artbook-3]}
+  - {pokemon: Applin, designer: Tomomi Kaneko, remark: 第一只设计的宝可梦, remark_en: "First Pokémon she designed", remark_ja: "最初にデザインしたポケモン", sources: [artbook-3]}
   - {pokemon: Flapple, designer: Tomomi Kaneko, sources: [artbook-3]}
-  - {pokemon: Appletun, designer: Tomomi Kaneko, remark: 垂眼像耳朵的点子来自杉森建, sources: [artbook-3]}
+  - {pokemon: Appletun, designer: Tomomi Kaneko, remark: 垂眼像耳朵的点子来自杉森建, remark_en: "Drooping ear-like eyes suggested by Ken Sugimori", remark_ja: "垂れ目を耳のように見せる案は杉森建から", sources: [artbook-3]}
   - {pokemon: Flapple, form: Gigantamax, designer: Tomomi Kaneko, sources: [artbook-3]}
   - {pokemon: Appletun, form: Gigantamax, designer: Tomomi Kaneko, sources: [artbook-3]}
-  - {pokemon: Clodsire, designer: Tomomi Kaneko, remark: 起初是沼王的地区形态，杉森建建议改成新进化, sources: [artbook-3]}
+  - {pokemon: Clodsire, designer: Tomomi Kaneko, remark: 起初是沼王的地区形态，杉森建建议改成新进化, remark_en: "Began as a regional Quagsire; Sugimori suggested making it a new evolution", remark_ja: "当初はヌオーのリージョンフォーム案。杉森建の提案で新進化に", sources: [artbook-3]}
   - {pokemon: Staraptor, form: Mega, designer: Tomomi Kaneko, sources: [artbook-3]}
   # 橘高文美恵
-  - {pokemon: Copperajah, designer: Fumie Kittaka, remark: 第一只设计的宝可梦；后腿站立的姿势来自杉森建, sources: [artbook-3]}
+  - {pokemon: Copperajah, designer: Fumie Kittaka, remark: 第一只设计的宝可梦；后腿站立的姿势来自杉森建, remark_en: "First Pokémon she designed; rearing pose suggested by Ken Sugimori", remark_ja: "最初にデザインしたポケモン。後ろ脚立ちのポーズは杉森建から", sources: [artbook-3]}
   - {pokemon: Grookey, designer: Fumie Kittaka, sources: [artbook-3]}
   - {pokemon: Thwackey, designer: Fumie Kittaka, sources: [artbook-3]}
   - {pokemon: Rillaboom, designer: Fumie Kittaka, sources: [artbook-3]}
@@ -205,20 +267,20 @@ entries:
   - {pokemon: Raichu X, form: Mega, designer: Fumie Kittaka, sources: [artbook-3]}
   # 橋本美咲
   - {pokemon: Meltan, designer: Misaki Hashimoto, sources: [artbook-3]}
-  - {pokemon: Melmetal, designer: Misaki Hashimoto, remark: 原案, sources: [artbook-3]}
-  - {pokemon: Skwovet, designer: Misaki Hashimoto, remark: 原案；杉森建定稿, sources: [artbook-3]}
+  - {pokemon: Melmetal, designer: Misaki Hashimoto, remark: 原案, remark_en: "Initial design", remark_ja: "原案", sources: [artbook-3]}
+  - {pokemon: Skwovet, designer: Misaki Hashimoto, remark: 原案；杉森建定稿, remark_en: "Initial design; finalized by Ken Sugimori", remark_ja: "原案。杉森建が清書", sources: [artbook-3]}
   - {pokemon: Typhlosion, form: Hisuian, designer: Misaki Hashimoto, sources: [artbook-3]}
   - {pokemon: Scovillain, designer: Misaki Hashimoto, sources: [artbook-3]}
-  - {pokemon: Starmie, form: Mega, designer: Misaki Hashimoto, remark: 依照策划给的草图, sources: [artbook-3]}
+  - {pokemon: Starmie, form: Mega, designer: Misaki Hashimoto, remark: 依照策划给的草图, remark_en: "Based on a rough sketch from the planners", remark_ja: "プランナーのラフを基に制作", sources: [artbook-3]}
 
   # —— 以下据同一套书 BOOK2 杉森建、大村祐介本人的说明补入；只举例、没说由谁画的见 rejected。
   # 大村祐介
-  - {pokemon: Honchkrow, designer: Yūsuke Ōmura, remark: 点子来自与同事的闲聊, sources: [artbook-2]}
-  - {pokemon: Mawile, form: Mega, designer: Yūsuke Ōmura, remark: 自己主动开始画的, sources: [artbook-2]}
+  - {pokemon: Honchkrow, designer: Yūsuke Ōmura, remark: 点子来自与同事的闲聊, remark_en: "Idea came from casual chat with colleagues", remark_ja: "同僚との雑談から発想", sources: [artbook-2]}
+  - {pokemon: Mawile, form: Mega, designer: Yūsuke Ōmura, remark: 自己主动开始画的, remark_en: "Started drawing it on his own initiative", remark_ja: "自ら描き始めたデザイン", sources: [artbook-2]}
   - {pokemon: Solgaleo, designer: Yūsuke Ōmura, sources: [artbook-2]}
-  - {pokemon: Lunala, designer: Yūsuke Ōmura, remark: 部分点子来自井部真那, sources: [artbook-2]}
+  - {pokemon: Lunala, designer: Yūsuke Ōmura, remark: 部分点子来自井部真那, remark_en: "Some ideas contributed by Mana Ibe", remark_ja: "アイデアの一部は井部真那から", sources: [artbook-2]}
   # 井部真那
-  - {pokemon: Lunala, designer: Mana Ibe, role: idea, remark: 提供部分点子；大村祐介设计, sources: [artbook-2]}
+  - {pokemon: Lunala, designer: Mana Ibe, role: idea, remark: 提供部分点子；大村祐介设计, remark_en: "Contributed ideas; designed by Yusuke Ohmura", remark_ja: "一部アイデアを提供（デザインは大村祐介）", sources: [artbook-2]}
   # 杉森建
   - {pokemon: Gothita, designer: Ken Sugimori, sources: [artbook-2]}
   - {pokemon: Gothorita, designer: Ken Sugimori, sources: [artbook-2]}
@@ -226,8 +288,8 @@ entries:
   - {pokemon: Meloetta, designer: Ken Sugimori, sources: [artbook-2]}
 
   # —— 以下据 BOOK1 杉森建本人的说明补入。
-  - {pokemon: Magneton, designer: Ken Sugimori, unsure: true, remark: 与小磁怪一起由田尻智写的文字催生；访谈没明说由谁画, sources: [artbook-1]}
-  - {pokemon: Lugia, designer: Ken Sugimori, remark: 与剧场版制作同步设计, sources: [artbook-1]}
+  - {pokemon: Magneton, designer: Ken Sugimori, unsure: true, remark: 与小磁怪一起由田尻智写的文字催生；访谈没明说由谁画, remark_en: "Prompted alongside Magnemite by Satoshi Tajiri’s written brief; artist not explicitly stated", remark_ja: "コイルと並び田尻智のテキストから誕生（作画担当は明言なし）", sources: [artbook-1]}
+  - {pokemon: Lugia, designer: Ken Sugimori, remark: 与剧场版制作同步设计, remark_en: "Designed concurrently with the film production", remark_ja: "劇場版の制作と並行してデザイン", sources: [artbook-1]}
   - {pokemon: Groudon, designer: Ken Sugimori, sources: [artbook-1]}
   - {pokemon: Kyogre, designer: Ken Sugimori, sources: [artbook-1]}
 
@@ -239,26 +301,26 @@ entries:
   - {pokemon: Alomomola, designer: Mana Ibe, sources: [meristation-bw-ibe]}
 
 annotate:
-  - {designer: Reiko Tanoue, pokemon: Swadloon, unsure: true, remark: 访谈只提到虫宝包，没有提宝包茧}
-  - {designer: Atsuko Nishida, pokemon: Herdier, remark: 也有说法是井部真那}
-  - {designer: Atsuko Nishida, pokemon: Umbreon, remark: 配色可能是杉森建定的}
-  - {designer: Ken Sugimori, pokemon: Reshiram, remark: 初稿出自森次庆子, sources: [artbook-2]}
-  - {designer: Ken Sugimori, pokemon: Zekrom, remark: 初稿出自森次庆子, sources: [artbook-2]}
+  - {designer: Reiko Tanoue, pokemon: Swadloon, unsure: true, remark: 访谈只提到虫宝包，没有提宝包茧, remark_en: "Interview mentions Sewaddle only, not Swadloon", remark_ja: "インタビューで言及されたのはクルミルのみでクルマユはなし"}
+  - {designer: Atsuko Nishida, pokemon: Herdier, remark: 也有说法是井部真那, remark_en: "Also attributed to Mana Ibe in another source", remark_ja: "井部真那とする説もあり"}
+  - {designer: Atsuko Nishida, pokemon: Umbreon, remark: 配色可能是杉森建定的, remark_en: "Coloring may have been handled by Ken Sugimori", remark_ja: "配色は杉森建の可能性あり"}
+  - {designer: Ken Sugimori, pokemon: Reshiram, remark: 初稿出自森次庆子, remark_en: "Initial draft by Keiko Moritsugu", remark_ja: "初稿は森次慶子", sources: [artbook-2]}
+  - {designer: Ken Sugimori, pokemon: Zekrom, remark: 初稿出自森次庆子, remark_en: "Initial draft by Keiko Moritsugu", remark_ja: "初稿は森次慶子", sources: [artbook-2]}
   # 2026-12-18 逐条核对出处后补的
   - {designer: Keiko Moritsugu, pokemon: Reuniclus, sources: [moritsugu-deleted]}
   - {designer: Keiko Moritsugu, pokemon: Sigilyph, sources: [moritsugu-deleted]}
   - {designer: Keiko Moritsugu, pokemon: Klink, sources: [moritsugu-deleted]}
   - {designer: Keiko Moritsugu, pokemon: Klang, sources: [moritsugu-deleted]}
   - {designer: Keiko Moritsugu, pokemon: Klinklang, sources: [moritsugu-deleted]}
-  - {designer: Kensaku Nabana, pokemon: Golisopod, remark: 花了半年多, sources: [eurogamer-nabana]}
-  - {designer: Saya Tsuruta, pokemon: Morelull, unsure: true, remark: 出处更像在说卡牌插画；本人公布的设计名单里没有}
-  - {designer: Atsuko Nishida, pokemon: Hisuian Zorua, remark: 原话是「设计原案」}
-  - {designer: Atsuko Nishida, pokemon: Hisuian Zoroark, remark: 原话是「设计原案」}
-  - {designer: Atsuko Nishida, pokemon: Karrablast, remark: 出处说的是点子来自西田}
-  - {designer: Mana Ibe, pokemon: Klefki, remark: 出处说的是点子来自井部}
-  - {designer: Shigeki Morimoto, pokemon: Diglett, remark: 原话是小时候自己想出来的角色}
-  - {designer: Shigeki Morimoto, pokemon: Tauros, remark: 原话是「想出来的」}
-  - {designer: Shigeki Morimoto, pokemon: Shuckle, remark: 原话是「想出来的」}
+  - {designer: Kensaku Nabana, pokemon: Golisopod, remark: 花了半年多, remark_en: "Took over half a year to design", remark_ja: "半年以上かけて制作", sources: [eurogamer-nabana]}
+  - {designer: Saya Tsuruta, pokemon: Morelull, unsure: true, remark: 出处更像在说卡牌插画；本人公布的设计名单里没有, remark_en: "Source likely refers to TCG artwork; omitted from her own list of designed Pokémon", remark_ja: "出典はカードイラストへの言及に近く、本人の担当一覧にはなし"}
+  - {designer: Atsuko Nishida, pokemon: Hisuian Zorua, remark: 原话是「设计原案」, remark_en: "Credited specifically as “initial design concept”", remark_ja: "原文は「デザイン原案」"}
+  - {designer: Atsuko Nishida, pokemon: Hisuian Zoroark, remark: 原话是「设计原案」, remark_en: "Credited specifically as “initial design concept”", remark_ja: "原文は「デザイン原案」"}
+  - {designer: Atsuko Nishida, pokemon: Karrablast, remark: 出处说的是点子来自西田, remark_en: "Source credits Nishida with the concept", remark_ja: "出典ではにしだのアイデアと言及"}
+  - {designer: Mana Ibe, pokemon: Klefki, remark: 出处说的是点子来自井部, remark_en: "Source credits Ibe with the concept", remark_ja: "出典では井部のアイデアと言及"}
+  - {designer: Shigeki Morimoto, pokemon: Diglett, remark: 原话是小时候自己想出来的角色, remark_en: "Described as a character he invented as a child", remark_ja: "子どもの頃に考えたキャラクターと発言"}
+  - {designer: Shigeki Morimoto, pokemon: Tauros, remark: 原话是「想出来的」, remark_en: "Described as one he came up with", remark_ja: "「考えた」と発言"}
+  - {designer: Shigeki Morimoto, pokemon: Shuckle, remark: 原话是「想出来的」, remark_en: "Described as one he came up with", remark_ja: "「考えた」と発言"}
   # BOOK1 里杉森建又讲到的旧条目
   - {designer: Ken Sugimori, pokemon: Magnemite, sources: [artbook-1]}
   - {designer: Muneo Saitō, pokemon: Raikou, sources: [artbook-1]}
@@ -270,15 +332,15 @@ annotate:
   - {designer: Ken Sugimori, pokemon: Heatmor, sources: [artbook-2]}
   - {designer: Ken Sugimori, pokemon: Xerneas, sources: [artbook-2]}
   - {designer: Ken Sugimori, pokemon: Yveltal, sources: [artbook-2]}
-  - {designer: Ken Sugimori, pokemon: Alolan Exeggutor, remark: 大村祐介委托，要求把脖子画得极长, sources: [artbook-2]}
+  - {designer: Ken Sugimori, pokemon: Alolan Exeggutor, remark: 大村祐介委托，要求把脖子画得极长, remark_en: "Requested by Yusuke Ohmura with an extremely long neck", remark_ja: "大村祐介から首を極端に長くしてほしいと依頼", sources: [artbook-2]}
   - {designer: Yūsuke Ōmura, pokemon: Piplup, sources: [artbook-2]}
   - {designer: Yūsuke Ōmura, pokemon: Oshawott, sources: [artbook-2]}
   - {designer: Yūsuke Ōmura, pokemon: Dewott, sources: [artbook-2]}
-  - {designer: Yūsuke Ōmura, pokemon: Samurott, remark: 四足的点子来自水族馆的海狮表演, sources: [artbook-2]}
-  - {designer: Yūsuke Ōmura, pokemon: Greninja, remark: 第一只设定画未经修改就采用的, sources: [artbook-2]}
+  - {pokemon: Samurott, designer: Yūsuke Ōmura, remark: 四足的点子来自水族馆的海狮表演, remark_en: "Quadrupedal stance inspired by a sea lion show at an aquarium", remark_ja: "四足歩行の着想は水族館のアシカショーから", sources: [artbook-2]}
+  - {designer: Yūsuke Ōmura, pokemon: Greninja, remark: 第一只设定画未经修改就采用的, remark_en: "First of his concept designs approved without revisions", remark_ja: "設定画が修正なしで採用された初のポケモン", sources: [artbook-2]}
   - {designer: Yūsuke Ōmura, pokemon: Xerneas, sources: [artbook-2]}
   - {designer: Yūsuke Ōmura, pokemon: Yveltal, sources: [artbook-2]}
-  - {designer: Atsuko Nishida, pokemon: Mega Charizard X, remark: 看过超级喷火龙 Y 后自己提出的方案, sources: [artbook-2]}
+  - {designer: Atsuko Nishida, pokemon: Mega Charizard X, remark: 看过超级喷火龙 Y 后自己提出的方案, remark_en: "Proposed by Nishida after seeing Mega Charizard Y", remark_ja: "メガリザードンYを見た後に自ら提案", sources: [artbook-2]}
   # MeriStation 2011-02-11 伦敦专访里同段列出的其余四只井部真那旧条目
   - {designer: Mana Ibe, pokemon: Victini, sources: [meristation-bw-ibe]}
   - {designer: Mana Ibe, pokemon: Darmanitan, sources: [meristation-bw-ibe]}
@@ -288,38 +350,110 @@ annotate:
 # 查过但不收的线索（留着，免得下次再查一遍）
 rejected:
   - lead: 大舌头（Bulbapedia 记为杉森建设计）
+    lead_en: "Lickitung (credited to Ken Sugimori on Bulbapedia)"
+    lead_ja: "ベロリンガ（Bulbapedia で杉森建担当と記載）"
     why: 它引的 NOM 第 2 页和《游戏大师》Vol.4 英译里都没有提到大舌头
+    why_en: "Neither page 2 of the cited Nintendo Online Magazine interview nor the English translation of Game Maestro Vol. 4 mentions Lickitung."
+    why_ja: "引用先の NOM 2ページ目および『ゲーム・マエストロ』Vol.4 英訳のいずれにもベロリンガの言及がない。"
   - lead: Bulbapedia 把约 20 只初代宝可梦（水箭龟、风速狗、卡拉卡拉、耿鬼、尼多后、独角犀牛…）记为杉森建设计
+    lead_en: "Roughly 20 Gen I Pokémon (Blastoise, Arcanine, Cubone, Gengar, Nidoqueen, Rhyhorn, etc.) credited to Ken Sugimori on Bulbapedia"
+    lead_ja: "Bulbapedia で杉森建担当とされる初代ポケモン約20匹（カメックス、ウインディ、カラカラ、ゲンガー、ニドクイン、サイホーンほか）"
     why: 唯一出处是粉丝 Lewtwo（@Lewchube）2023-04-26 的推文，原话是「从年代看这批精灵图应该都是杉森建画的」——是推测，不是证据
+    why_en: "Sole citation is an Apr 26, 2023 fan post by Lewtwo (@Lewchube) inferring from dates that Sugimori likely drew those sprites—speculation rather than primary evidence."
+    why_ja: "唯一の根拠はファン Lewtwo（@Lewchube）の2023-04-26投稿による時期からの推測であり、一次証拠ではない。"
   - lead: KirisAki、Tika Matsuno 的「设计的宝可梦」
+    lead_en: "“Pokémon designs” attributed to KirisAki and Tika Matsuno"
+    lead_ja: "KirisAki・Tika Matsuno の「担当ポケモン」"
     why: 是宝可梦大集结的服装（Holowear），不是宝可梦本身的设计
+    why_en: "These are Pokémon UNITE Holowear costumes, not original Pokémon designs."
+    why_ja: "『ポケモンユナイト』のホロウェア（衣装）であり、ポケモン本体のデザインではない。"
   - lead: 斉藤コーキ（Kouki Saitou）设计的「宝可梦中心飞行员皮卡丘」
+    lead_en: "“Pokémon Center Pilot Pikachu” by Kouki Saitou"
+    lead_ja: "斉藤コーキによる「ポケモンセンター パイロットピカチュウ」"
     why: 周边商品造型，不是宝可梦设计
+    why_en: "Merchandise outfit design rather than a Pokémon species design."
+    why_ja: "グッズ用の衣装デザインであり、ポケモン本体のデザインではない。"
   - lead: 超级雷丘 Y（橘高文美恵）
+    lead_en: "Mega Raichu Y (Fumie Kittaka)"
+    lead_ja: "メガライチュウY（橘高文美恵）"
     why: 《ビジュアルアートブック》BOOK3 里本人说由公司外的设计师设计，自己只做最后调整；那位设计师没有点名
+    why_en: "In Pokémon Visual Art Book: Book 3, Kittaka states an external designer created it and she only made final adjustments; the designer is not named."
+    why_ja: "『ビジュアルアートブック』BOOK3 で、社外デザイナーが制作し本人は最終調整のみ担当したと明言（社外担当者は非公表）。"
   - lead: 故勒顿、密勒顿（橘高文美恵、阿部杏子）
+    lead_en: "Koraidon and Miraidon (Fumie Kittaka, Kyoko Abe)"
+    lead_ja: "コライドン・ミライドン（橘高文美恵・阿部杏子）"
     why: 同一篇访谈里两人讲了设计经过，但没有说由谁负责
+    why_en: "Both discuss the design process in the same interview without naming who was responsible for designing them."
+    why_ja: "同インタビューで制作経緯を語っているが、誰がデザインを担当したかは明言されていない。"
   - lead: 其余古代 / 未来悖谬宝可梦（橘高文美恵 / 阿部杏子）
+    lead_en: "Other Past / Future Paradox Pokémon (Fumie Kittaka / Kyoko Abe)"
+    lead_ja: "その他の古代・未来パラドックスポケモン（橘高文美恵・阿部杏子）"
     why: 同一篇访谈说两人分别负责古代与未来，没有逐只点名；这里只收点到名字的
+    why_en: "The interview notes they handled Past and Future Paradox Pokémon respectively, without naming each species; only explicitly named ones are listed."
+    why_ja: "同インタビューで古代・未来をそれぞれ担当したと言及はあるが、個別の名前が挙げられたもののみ収録。"
   - lead: 齿轮儿、齿轮组、齿轮怪的构想（杉森建）
+    lead_en: "Klink, Klang, and Klinklang concept (Ken Sugimori)"
+    lead_ja: "ギアル・ギギアル・ギギギアルの原案（杉森建）"
     why: 2026-10-30 曾收录，2026-12-18 撤下。Nintendo DREAM vol.204 里杉森只说过程中冒出了齿轮的点子，没说是谁想的；森次的推文把这三只列为自己的设计，没有提到杉森
+    why_en: "Added Oct 30, 2026; removed Dec 18, 2026. In Nintendo DREAM Vol. 204, Sugimori only said the gear idea came up during development without naming who proposed it, while Moritsugu’s post lists the line as her own design."
+    why_ja: "2026-10-30収録、2026-12-18撤回。『ニンテンドードリーム』Vol.204で杉森は歯車の案が出たと述べるのみで発案者は不明。森次の投稿では自身の担当として記載。"
   - lead: 妙蛙草（杉森建）
+    lead_en: "Ivysaur (Ken Sugimori)"
+    lead_ja: "フシギソウ（杉森建）"
     why: 2026-10-30 曾收录，2026-12-17 撤下。Bulbapedia 引的是 GameSpot「How Pokemon Cards Are Made」，原文当时和这次都没能打开，没有核对过；内部编号靠前（#9）只说明做得早，不说明是谁设计的
+    why_en: "Added Oct 30, 2026; removed Dec 17, 2026. Bulbapedia cites GameSpot’s “How Pokemon Cards Are Made,” which could not be accessed or verified; its early internal index (#9) shows timing, not authorship."
+    why_ja: "2026-10-30収録、2026-12-17撤回。Bulbapedia引用元のGameSpot記事が閲覧・検証不能。内部番号（#9）の早さは制作順を示すのみで担当者の根拠にならない。"
   - lead: 关都的椰蛋树（杉森建）
+    lead_en: "Kantonian Exeggutor (Ken Sugimori)"
+    lead_ja: "ナッシー（カントーのすがた、杉森建）"
     why: 2026-10-30 曾收录，2026-12-17 撤下。Bulbapedia 给它的依据是上面那条粉丝推测的推文，《日月》图鉴书的引用对应的是阿罗拉的样子；BOOK1 里杉森只谈到它得票之高，没说是自己设计的
+    why_en: "Added Oct 30, 2026; removed Dec 17, 2026. Bulbapedia relies on the fan-speculation post above, while the Sun & Moon Pokédex citation refers to Alolan Exeggutor; in Book 1, Sugimori only notes its high poll vote count."
+    why_ja: "2026-10-30収録、2026-12-17撤回。Bulbapediaの根拠は上記のファン推測投稿で、図鑑書の出典はアローラのすがた。BOOK1でも人気投票での得票数に触れたのみで担当は明言なし。"
   - lead: 妙蛙花、耿鬼、百变怪（杉森建）
+    lead_en: "Venusaur, Gengar, and Ditto (Ken Sugimori)"
+    lead_ja: "フシギバナ・ゲンガー・メタモン（杉森建）"
     why: 《ビジュアルアートブック》BOOK1 里杉森谈了对这几只设计的看法，没有说由谁设计
+    why_en: "In Pokémon Visual Art Book: Book 1, Sugimori comments on their designs without stating who created them."
+    why_ja: "『ビジュアルアートブック』BOOK1でデザインへの感想を述べたのみで、担当者は明言されていない。"
   - lead: 超级喷火龙 Y、超级超梦 X（杉森建）
+    lead_en: "Mega Charizard Y and Mega Mewtwo X (Ken Sugimori)"
+    lead_ja: "メガリザードンY・メガミュウツーX（杉森建）"
     why: 《ビジュアルアートブック》BOOK2 里杉森讲了构思经过，但没有明说由谁画；前者只说是 GAME FREAK 社内做的
+    why_en: "In Pokémon Visual Art Book: Book 2, Sugimori explains the concept process without naming the illustrator; Mega Charizard Y is only described as made in-house at Game Freak."
+    why_ja: "『ビジュアルアートブック』BOOK2で発想の経緯を語ったが作画担当は明言なし。前者はゲームフリーク社内制作とのみ言及。"
   - lead: 超级超梦 Y（杉森建）
+    lead_en: "Mega Mewtwo Y (Ken Sugimori)"
+    lead_ja: "メガミュウツーY（杉森建）"
     why: 同一篇访谈只讲了「变强反而变小」的想法；原表据北風友裕本人的推文记为北風，维持不变
+    why_en: "The same interview only mentions the idea of growing smaller when powering up; kept under Tomohiro Kitakaze per his own post in the original list."
+    why_ja: "同インタビューは「強くなると小さくなる」発想のみ言及。元一覧の北風友裕（本人投稿に基づく記載）を維持。"
   - lead: 花舞鸟、花疗环环、虚吾伊德、铁火辉夜（大村祐介）
+    lead_en: "Oricorio, Comfey, Nihilego, and Celesteela (Yusuke Ohmura)"
+    lead_ja: "オドリドリ・キュワワー・ウツロイド・テッカグヤ（大村祐介）"
     why: 同一篇访谈里是作为南国主题与究极异兽的例子提到的；大村负责整体方向，没有说这几只由自己设计
+    why_en: "Mentioned in the same interview as examples of tropical themes and Ultra Beasts; Ohmura directed the overall vision without claiming individual designs."
+    why_ja: "同インタビューでは南国モチーフやウルトラビーストの例として挙がったのみ。大村は全体ディレクション担当で個別デザインとは明言なし。"
   - lead: 布里卡隆、妖火红狐（杉森建 / 大村祐介）
+    lead_en: "Chesnaught and Delphox (Ken Sugimori / Yusuke Ohmura)"
+    lead_ja: "ブリガロン・マフォクシー（杉森建／大村祐介）"
     why: 同一篇访谈只说最初三只的最终进化取材于战士、魔法师、忍者，没有说由谁设计
+    why_en: "The interview only notes the starter final evolutions drew on warrior, mage, and ninja archetypes, without naming their designers."
+    why_ja: "同インタビューでは御三家最終進化が戦士・魔法使い・忍者モチーフであることのみ言及し、担当者は未記載。"
   - lead: 洛托姆图鉴（杉森建）
+    lead_en: "Rotom Pokédex (Ken Sugimori)"
+    lead_ja: "ロトム図鑑（杉森建）"
     why: 杉森说是自己的成果，但它是图鉴的造型，不是单独一只宝可梦；写在来源记录里
+    why_en: "Sugimori claims credit for it, but it is a device design rather than a separate Pokémon species; noted in the source record."
+    why_ja: "杉森が自身の成果と語っているが、独立したポケモンではなく図鑑のデザインのため出典記録のみに記載。"
   - lead: 猛恶菇、雷吼龙、铁磐岩等「以某只为原型」的条目
+    lead_en: "“Based on another Pokémon” entries (Brute Bonnet, Iron Boulder, etc.)"
+    lead_ja: "アラブルタケ・テツノイワオなど「元ポケモンに基づく」項目"
     why: 只是说原型是谁设计的，不是这只本身的设计者
+    why_en: "Credits only the designer of the original species, not the designer of the derived Pokémon itself."
+    why_ja: "元となったポケモンの担当者を指すのみで、該当ポケモン本体の担当者ではない。"
   - lead: 洛托姆（杉森建）、掘掘兔（李ヒョンジョン）
+    lead_en: "Rotom (Ken Sugimori) and Bunnelby (Hyun-Jung Lee)"
+    lead_ja: "ロトム（杉森建）・ホルビー（イ・ヒョンジョン）"
     why: Bulbapedia 正文里是注释掉的待核句子，没有出处
+    why_en: "Commented-out unverified lines in Bulbapedia’s source markup with no citation."
+    why_ja: "Bulbapedia本文中でコメントアウトされた未検証記述であり、出典なし。"

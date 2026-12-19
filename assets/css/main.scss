@@ -52,6 +52,8 @@ search: false
 @import "minimal-mistakes/ja";
 /* 同一页上的中文 / 英文译文切换 */
 @import "minimal-mistakes/text-lang";
+/* 资料页（/credits/**、/people/**）内置中 / EN / 日语言切换 */
+@import "minimal-mistakes/ref-lang";
 /* 原刊征集：/wanted/ 的通缉令卡片与采访链 */
 @import "minimal-mistakes/wanted";
 /* GAME FREAK 招聘站版本档案：文章页的版本说明与 /keys/gamefreak-recruit-archive/ */

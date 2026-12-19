@@ -2,6 +2,7 @@
 - slug: red-green
   title: Pokémon Red and Green
   title_zh: 宝可梦 红·绿
+  title_ja: ポケットモンスター 赤・緑
   year: 1996
   developer: Game Freak
   core: true
@@ -12,6 +13,7 @@
 - slug: blue-jp
   title: Pokémon Blue (JP)
   title_zh: 宝可梦 蓝
+  title_ja: ポケットモンスター 青
   year: 1996
   developer: Game Freak
   core: true
@@ -22,6 +24,7 @@
 - slug: yellow
   title: Pokémon Yellow
   title_zh: 宝可梦 皮卡丘版
+  title_ja: ポケットモンスター ピカチュウ
   year: 1998
   developer: Game Freak
   core: true
@@ -32,17 +35,21 @@
 - slug: red-blue
   title: Pokémon Red and Blue
   title_zh: 宝可梦 红·蓝（海外版）
+  title_ja: ポケットモンスター 赤・青（海外版）
   year: 1998
   developer: Game Freak
   core: true
   count: 86
   source: https://bulbapedia.bulbagarden.net/wiki/Staff_of_Pokémon_Red_and_Blue
   note: 海外版：含本地化人员
+  note_en: International release; includes localization staff
+  note_ja: 海外版：ローカライズ担当を含む
   icon: /assets/img/works/bulba-red-vc-icon.png
   icon2: /assets/img/works/bulba-blue-vc-icon.png
 - slug: gold-silver
   title: Pokémon Gold and Silver
   title_zh: 宝可梦 金·银
+  title_ja: ポケットモンスター 金・銀
   year: 1999
   developer: Game Freak
   core: true
@@ -53,6 +60,7 @@
 - slug: crystal
   title: Pokémon Crystal
   title_zh: 宝可梦 水晶版
+  title_ja: ポケットモンスター クリスタルバージョン
   year: 2000
   developer: Game Freak
   core: true
@@ -63,6 +71,7 @@
 - slug: ruby-sapphire
   title: Pokémon Ruby and Sapphire
   title_zh: 宝可梦 红宝石·蓝宝石
+  title_ja: ポケットモンスター ルビー・サファイア
   year: 2002
   developer: Game Freak
   core: true
@@ -73,6 +82,7 @@
 - slug: box
   title: Pokémon Box Ruby & Sapphire
   title_zh: 宝可梦盒子 红宝石·蓝宝石
+  title_ja: ポケモンボックス ルビー&サファイア
   year: 2003
   developer: Nintendo × Game Freak
   core: true
@@ -80,10 +90,13 @@
   source: https://bulbapedia.bulbagarden.net/wiki/Staff_of_Pokémon_Box_Ruby_&_Sapphire
   source_ja: https://wiki.pokemonwiki.com/wiki/ポケモンボックス_ルビー&サファイアのスタッフクレジット
   note: 任天堂与 Game Freak 共同开发
+  note_en: Co-developed by Nintendo and Game Freak
+  note_ja: 任天堂・ゲームフリーク共同開発
   gf_count: 16
 - slug: firered-leafgreen
   title: Pokémon FireRed and LeafGreen
   title_zh: 宝可梦 火红·叶绿
+  title_ja: ポケットモンスター ファイアレッド・リーフグリーン
   year: 2004
   developer: Game Freak
   core: true
@@ -94,6 +107,7 @@
 - slug: emerald
   title: Pokémon Emerald
   title_zh: 宝可梦 绿宝石
+  title_ja: ポケットモンスター エメラルド
   year: 2004
   developer: Game Freak
   core: true
@@ -104,6 +118,7 @@
 - slug: diamond-pearl
   title: Pokémon Diamond and Pearl
   title_zh: 宝可梦 钻石·珍珠
+  title_ja: ポケットモンスター ダイヤモンド・パール
   year: 2006
   developer: Game Freak
   core: true
@@ -114,6 +129,7 @@
 - slug: platinum
   title: Pokémon Platinum
   title_zh: 宝可梦 白金
+  title_ja: ポケットモンスター プラチナ
   year: 2008
   developer: Game Freak
   core: true
@@ -124,6 +140,7 @@
 - slug: heartgold-soulsilver
   title: Pokémon HeartGold and SoulSilver
   title_zh: 宝可梦 心金·魂银
+  title_ja: ポケットモンスター ハートゴールド・ソウルシルバー
   year: 2009
   developer: Game Freak
   core: true
@@ -134,6 +151,7 @@
 - slug: black-white
   title: Pokémon Black and White
   title_zh: 宝可梦 黑·白
+  title_ja: ポケットモンスターブラック・ホワイト
   year: 2010
   developer: Game Freak
   core: true
@@ -144,6 +162,7 @@
 - slug: black2-white2
   title: Pokémon Black 2 and White 2
   title_zh: 宝可梦 黑2·白2
+  title_ja: ポケットモンスターブラック2・ホワイト2
   year: 2012
   developer: Game Freak
   core: true
@@ -154,6 +173,7 @@
 - slug: dream-radar
   title: Pokémon Dream Radar
   title_zh: 宝可梦AR搜寻器
+  title_ja: ポケモンARサーチャー
   year: 2012
   developer: Game Freak
   core: true
@@ -164,6 +184,7 @@
 - slug: x-y
   title: Pokémon X and Y
   title_zh: 宝可梦 X·Y
+  title_ja: ポケットモンスター X・Y
   year: 2013
   developer: Game Freak
   core: true
@@ -174,6 +195,7 @@
 - slug: oras
   title: Pokémon Omega Ruby and Alpha Sapphire
   title_zh: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+  title_ja: ポケットモンスター オメガルビー・アルファサファイア
   year: 2014
   developer: Game Freak
   core: true
@@ -184,6 +206,7 @@
 - slug: sun-moon
   title: Pokémon Sun and Moon
   title_zh: 宝可梦 太阳·月亮
+  title_ja: ポケットモンスター サン・ムーン
   year: 2016
   developer: Game Freak
   core: true
@@ -194,6 +217,7 @@
 - slug: usum
   title: Pokémon Ultra Sun and Ultra Moon
   title_zh: 宝可梦 究极之日·究极之月
+  title_ja: ポケットモンスター ウルトラサン・ウルトラムーン
   year: 2017
   developer: Game Freak
   core: true
@@ -204,6 +228,7 @@
 - slug: lets-go
   title: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
   title_zh: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+  title_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
   year: 2018
   developer: Game Freak
   core: true
@@ -214,6 +239,7 @@
 - slug: sword-shield
   title: Pokémon Sword and Shield
   title_zh: 宝可梦 剑·盾
+  title_ja: ポケットモンスター ソード・シールド
   year: 2019
   developer: Game Freak
   core: true
@@ -224,6 +250,7 @@
 - slug: bdsp
   title: Pokémon Brilliant Diamond and Shining Pearl
   title_zh: 宝可梦 晶灿钻石·明亮珍珠
+  title_ja: ポケットモンスター ブリリアントダイヤモンド・シャイニングパール
   year: 2021
   developer: ILCA
   core: true
@@ -232,10 +259,13 @@
   work: 宝可梦 晶灿钻石·明亮珍珠
   source_ja: https://wiki.pokemonwiki.com/wiki/ポケットモンスター_ブリリアントダイヤモンド・シャイニングパールのスタッフクレジット
   note: 对照组：非 Game Freak 开发
+  note_en: Reference title; not developed by Game Freak
+  note_ja: 対照タイトル：ゲームフリーク非開発
   gf_count: 14
 - slug: legends-arceus
   title: 'Pokémon Legends: Arceus'
   title_zh: 宝可梦传说 阿尔宙斯
+  title_ja: Pokémon LEGENDS アルセウス
   year: 2022
   developer: Game Freak
   core: true
@@ -246,6 +276,7 @@
 - slug: scarlet-violet
   title: Pokémon Scarlet and Violet
   title_zh: 宝可梦 朱·紫
+  title_ja: ポケットモンスター スカーレット・バイオレット
   year: 2022
   developer: Game Freak
   core: true
@@ -256,6 +287,7 @@
 - slug: area-zero
   title: The Hidden Treasure of Area Zero
   title_zh: 宝可梦 朱·紫 零之秘宝
+  title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
   year: 2023
   developer: Game Freak
   core: true
@@ -263,10 +295,13 @@
   source: https://bulbapedia.bulbagarden.net/wiki/Staff_of_The_Hidden_Treasure_of_Area_Zero
   source_ja: https://wiki.pokemonwiki.com/wiki/ポケットモンスター_スカーレット・バイオレット_ゼロの秘宝のスタッフクレジット
   note: 朱·紫 DLC
+  note_en: Scarlet & Violet DLC
+  note_ja: スカーレット・バイオレット DLC
   icon_work: 宝可梦 朱·紫
 - slug: legends-za
   title: 'Pokémon Legends: Z-A'
   title_zh: Pokémon LEGENDS Z-A
+  title_ja: Pokémon LEGENDS Z-A
   year: 2025
   developer: Game Freak
   core: true
@@ -277,6 +312,7 @@
 - slug: pokopia
   title: Pokémon Pokopia
   title_zh: Pokémon Pokopia
+  title_ja: ぽこ あ ポケモン
   year: 2026
   developer: Koei Tecmo × Game Freak
   core: true
@@ -285,10 +321,13 @@
   work: Pokémon Pokopia
   source_ja: https://wiki.pokemonwiki.com/wiki/ぽこ_あ_ポケモンのスタッフクレジット
   note: Koei Tecmo（OMEGA FORCE）与 Game Freak 共同开发；GF 深度参与
+  note_en: Co-developed by Koei Tecmo (Omega Force) and Game Freak, with major Game Freak involvement
+  note_ja: コーエーテクモ（Ω-Force）・ゲームフリーク共同開発（GF主要関与）
   gf_count: 35
 - slug: champions
   title: Pokémon Champions
   title_zh: Pokémon Champions
+  title_ja: Pokémon Champions
   year: 2026
   developer: Game Freak
   core: true
@@ -298,6 +337,7 @@
 - slug: hey-you-pikachu
   title: Hey You, Pikachu!
   title_zh: 皮卡丘啾有精神
+  title_ja: ピカチュウげんきでちゅう
   year: 1998
   developer: Ambrella
   core: false
@@ -308,6 +348,7 @@
 - slug: stadium-japanese
   title: Pokémon Stadium (Japanese)
   title_zh: 宝可梦竞技场（1998 日版）
+  title_ja: ポケモンスタジアム
   year: 1998
   developer: Nintendo
   core: false
@@ -318,6 +359,7 @@
 - slug: trading-card-game
   title: Pokémon Trading Card Game
   title_zh: 宝可梦卡牌GB
+  title_ja: ポケモンカードGB
   year: 1998
   developer: Hudson Soft
   core: false
@@ -329,16 +371,20 @@
 - slug: picross-gbc
   title: Pokémon Picross (GBC)
   title_zh: 宝可梦绘图方块（GBC，未发售）
+  title_ja: ポケモンピクロス（GBC・未発売）
   year: 1999
   developer: Jupiter Corporation
   core: false
   count: 44
   source: https://bulbapedia.bulbagarden.net/wiki/Staff_of_Pokémon_Picross_(GBC)
   note: 未发售
+  note_en: Unreleased
+  note_ja: 未発売
   gf_count: 3
 - slug: pinball
   title: Pokémon Pinball
   title_zh: 宝可梦弹珠台
+  title_ja: ポケモンピンボール
   year: 1999
   developer: Jupiter Corporation, HAL Laboratory
   core: false
@@ -349,6 +395,7 @@
 - slug: snap
   title: Pokémon Snap
   title_zh: 宝可梦随乐拍
+  title_ja: ポケモンスナップ
   year: 1999
   developer: HAL Laboratory
   core: false
@@ -360,6 +407,7 @@
 - slug: stadium
   title: Pokémon Stadium
   title_zh: 宝可梦竞技场
+  title_ja: ポケモンスタジアム2
   year: 1999
   developer: Nintendo
   core: false
@@ -371,6 +419,7 @@
 - slug: puzzle-challenge
   title: Pokémon Puzzle Challenge
   title_zh: 宝可梦拼图挑战
+  title_ja: ポケモンでパネポン
   year: 2000
   developer: Intelligent Systems
   core: false
@@ -382,6 +431,7 @@
 - slug: puzzle-league
   title: Pokémon Puzzle League
   title_zh: 宝可梦拼图联盟
+  title_ja: Pokémon Puzzle League
   year: 2000
   developer: Nintendo Software Technology
   core: false
@@ -392,6 +442,7 @@
 - slug: stadium-2
   title: Pokémon Stadium 2
   title_zh: 宝可梦竞技场 金银
+  title_ja: ポケモンスタジアム金銀
   year: 2000
   developer: Nintendo
   core: false
@@ -402,6 +453,7 @@
 - slug: trading-card-game-2-the-invasion-of-team-gr
   title: 'Pokémon Trading Card Game 2: The Invasion of Team GR!'
   title_zh: 宝可梦卡牌GB2 GR团登场！
+  title_ja: ポケモンカードGB2
   year: 2001
   developer: Hudson Soft
   core: false
@@ -412,6 +464,7 @@
 - slug: tetris
   title: Pokémon Tetris
   title_zh: 宝可梦震撼俄罗斯方块
+  title_ja: ポケモンショックテトリス
   year: 2002
   developer: Nintendo
   core: false
@@ -421,6 +474,7 @@
 - slug: channel
   title: Pokémon Channel
   title_zh: 宝可梦频道
+  title_ja: ポケモンチャンネル
   year: 2003
   developer: Ambrella
   core: false
@@ -432,6 +486,7 @@
 - slug: colosseum
   title: Pokémon Colosseum
   title_zh: 宝可梦圆形竞技场
+  title_ja: ポケモンコロシアム
   year: 2003
   developer: Genius Sonority
   core: false
@@ -443,6 +498,7 @@
 - slug: pinball-ruby-sapphire
   title: 'Pokémon Pinball: Ruby & Sapphire'
   title_zh: 宝可梦弹珠台 红宝石·蓝宝石
+  title_ja: ポケモンピンボール ルビー&サファイア
   year: 2003
   developer: Jupiter Corporation
   core: false
@@ -454,6 +510,7 @@
 - slug: dash
   title: Pokémon Dash
   title_zh: 宝可梦冲刺赛
+  title_ja: ポケモンダッシュ
   year: 2004
   developer: Ambrella
   core: false
@@ -465,6 +522,7 @@
 - slug: masters-arena
   title: Pokémon Masters Arena
   title_zh: 宝可梦大师竞技场
+  title_ja: Pokémon Masters Arena
   year: 2004
   developer: ImaginEngine Corp
   core: false
@@ -474,6 +532,7 @@
 - slug: mystery-dungeon-red-rescue-team-and-blue-rescue-team
   title: 'Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team'
   title_zh: 宝可梦不可思议迷宫
+  title_ja: ポケモン不思議のダンジョン 青の救助隊・赤の救助隊
   year: 2005
   developer: The Pokémon Company/Chunsoft
   core: false
@@ -485,6 +544,7 @@
 - slug: team-turbo
   title: Pokémon Team Turbo
   title_zh: 宝可梦组队涡轮
+  title_ja: Pokémon Team Turbo
   year: 2005
   developer: ImaginEngine Corp
   core: false
@@ -494,6 +554,7 @@
 - slug: trozei
   title: Pokémon Trozei!
   title_zh: 宝可梦益智方块
+  title_ja: ポケモントローゼ
   year: 2005
   developer: Genius Sonority
   core: false
@@ -505,6 +566,7 @@
 - slug: xd
   title: Pokémon XD
   title_zh: 宝可梦XD 暗之旋风 黑暗洛奇亚
+  title_ja: ポケモンXD 闇の旋風ダーク・ルギア
   year: 2005
   developer: Genius Sonority
   core: false
@@ -515,6 +577,7 @@
 - slug: battle-revolution
   title: Pokémon Battle Revolution
   title_zh: 宝可梦对战革命
+  title_ja: ポケモンバトルレボリューション
   year: 2006
   developer: Genius Sonority
   core: false
@@ -526,6 +589,7 @@
 - slug: ranger
   title: Pokémon Ranger
   title_zh: 宝可梦巡护员
+  title_ja: ポケモンレンジャー
   year: 2006
   developer: HAL Laboratory, Creatures, Inc.
   core: false
@@ -537,6 +601,7 @@
 - slug: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
   title: 'Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness'
   title_zh: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+  title_ja: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊
   year: 2007
   developer: The Pokémon Company/Chunsoft
   core: false
@@ -548,6 +613,7 @@
 - slug: my-pokemon-ranch
   title: My Pokémon Ranch
   title_zh: 大家的宝可梦牧场
+  title_ja: みんなのポケモン牧場
   year: 2008
   developer: Ambrella
   core: false
@@ -559,6 +625,7 @@
 - slug: ranger-shadows-of-almia
   title: 'Pokémon Ranger: Shadows of Almia'
   title_zh: 宝可梦巡护员 风涌篇
+  title_ja: ポケモンレンジャー バトナージ
   year: 2008
   developer: Creatures, Inc.
   core: false
@@ -570,6 +637,7 @@
 - slug: mystery-dungeon-explorers-of-sky
   title: 'Pokémon Mystery Dungeon: Explorers of Sky'
   title_zh: 宝可梦不可思议迷宫 空之探险队
+  title_ja: ポケモン不思議のダンジョン 空の探検隊
   year: 2009
   developer: The Pokémon Company/Chunsoft
   core: false
@@ -581,6 +649,7 @@
 - slug: mystery-dungeon-wiiware
   title: Pokémon Mystery Dungeon (WiiWare)
   title_zh: 宝可梦不可思议迷宫 炎·岚·光之冒险团（WiiWare）
+  title_ja: ポケモン不思議のダンジョン すすめ! 炎の冒険団・いくぞ! 嵐の冒険団・めざせ! 光の冒険団
   year: 2009
   developer: The Pokémon Company/Chunsoft
   core: false
@@ -592,6 +661,7 @@
 - slug: pokepark-wii
   title: PokéPark Wii
   title_zh: 宝可公园Wii 皮卡丘的大冒险
+  title_ja: ポケパークWii 〜ピカチュウの大冒険〜
   year: 2009
   developer: Creatures, Inc.
   core: false
@@ -603,6 +673,7 @@
 - slug: rumble
   title: Pokémon Rumble
   title_zh: 宝可梦乱战
+  title_ja: 乱戦! ポケモンスクランブル
   year: 2009
   developer: Ambrella
   core: false
@@ -614,6 +685,7 @@
 - slug: ranger-guardian-signs
   title: 'Pokémon Ranger: Guardian Signs'
   title_zh: 宝可梦巡护员 光的轨迹
+  title_ja: ポケモンレンジャー 光の軌跡
   year: 2010
   developer: Creatures, Inc.
   core: false
@@ -625,6 +697,7 @@
 - slug: learn-with-pokemon-typing-adventure
   title: 'Learn with Pokémon: Typing Adventure'
   title_zh: 宝可梦打字DS
+  title_ja: バトル&ゲット! ポケモンタイピングDS
   year: 2011
   developer: Genius Sonority
   core: false
@@ -636,6 +709,7 @@
 - slug: pokedex-3d
   title: Pokédex 3D
   title_zh: 宝可梦立体图鉴BW
+  title_ja: ポケモン立体図鑑BW
   year: 2011
   developer: Creatures, Inc.
   core: false
@@ -646,6 +720,7 @@
 - slug: pokepark-2
   title: PokéPark 2
   title_zh: 宝可公园2 ～Beyond the World～
+  title_ja: ポケパーク2 〜Beyond the World〜
   year: 2011
   developer: Creatures, Inc.
   core: false
@@ -656,6 +731,7 @@
 - slug: rumble-blast
   title: Pokémon Rumble Blast
   title_zh: 超级宝可梦乱战
+  title_ja: スーパーポケモンスクランブル
   year: 2011
   developer: Ambrella
   core: false
@@ -667,6 +743,7 @@
 - slug: conquest
   title: Pokémon Conquest
   title_zh: 宝可梦+信长的野望
+  title_ja: ポケモン+ノブナガの野望
   year: 2012
   developer: Tecmo Koei
   core: false
@@ -678,6 +755,7 @@
 - slug: mystery-dungeon-gates-to-infinity
   title: 'Pokémon Mystery Dungeon: Gates to Infinity'
   title_zh: 宝可梦不可思议迷宫 极大之门与无限迷宫
+  title_ja: ポケモン不思議のダンジョン 〜マグナゲートと∞迷宮〜
   year: 2012
   developer: Spike Chunsoft
   core: false
@@ -689,6 +767,7 @@
 - slug: pokedex-3d-pro
   title: Pokédex 3D Pro
   title_zh: 宝可梦全国图鉴专业版
+  title_ja: ポケモン全国図鑑Pro
   year: 2012
   developer: Creatures, Inc.
   core: false
@@ -699,6 +778,7 @@
 - slug: rumble-u
   title: Pokémon Rumble U
   title_zh: 宝可梦大乱战U
+  title_ja: ポケモンスクランブル U
   year: 2013
   developer: Ambrella
   core: false
@@ -710,6 +790,7 @@
 - slug: art-academy
   title: Pokémon Art Academy
   title_zh: 宝可梦美术学院
+  title_ja: ポケモンアートアカデミー
   year: 2014
   developer: Headstrong Games
   core: false
@@ -720,6 +801,7 @@
 - slug: battle-trozei
   title: Pokémon Battle Trozei
   title_zh: 宝可梦战斗益智方块
+  title_ja: ポケモンバトルトローゼ
   year: 2014
   developer: Genius Sonority
   core: false
@@ -731,6 +813,7 @@
 - slug: the-thieves-and-the-1000-pokemon
   title: The Thieves and the 1000 Pokémon
   title_zh: 盗贼与1000只宝可梦
+  title_ja: とうぞくと1000びきのポケモン
   year: 2014
   developer: Ambrella
   core: false
@@ -742,6 +825,7 @@
 - slug: picross
   title: Pokémon Picross
   title_zh: 宝可梦绘图方块
+  title_ja: ポケモンピクロス
   year: 2015
   developer: Jupiter Corporation
   core: false
@@ -753,6 +837,7 @@
 - slug: pokken-tournament
   title: Pokkén Tournament
   title_zh: 宝可拳 POKKÉN TOURNAMENT
+  title_ja: ポッ拳 POKKÉN TOURNAMENT
   year: 2015
   developer: Bandai Namco Entertainment
   core: false
@@ -764,6 +849,7 @@
 - slug: rumble-world
   title: Pokémon Rumble World
   title_zh: 大家的宝可梦大乱战
+  title_ja: みんなのポケモンスクランブル
   year: 2015
   developer: Ambrella
   core: false
@@ -775,6 +861,7 @@
 - slug: shuffle
   title: Pokémon Shuffle
   title_zh: 宝可消消乐
+  title_ja: ポケとる
   year: 2015
   developer: Genius Sonority
   core: false
@@ -786,6 +873,7 @@
 - slug: super-mystery-dungeon
   title: Pokémon Super Mystery Dungeon
   title_zh: 宝可梦超级不可思议迷宫
+  title_ja: ポケモン超不思議のダンジョン
   year: 2015
   developer: Spike Chunsoft
   core: false
@@ -797,6 +885,7 @@
 - slug: detective-pikachu
   title: Detective Pikachu
   title_zh: 名侦探皮卡丘
+  title_ja: 名探偵ピカチュウ
   year: 2016
   developer: Creatures, Inc.
   core: false
@@ -808,6 +897,7 @@
 - slug: detective-pikachu-birth-of-a-new-duo
   title: Detective Pikachu – Birth of a New Duo
   title_zh: 名侦探皮卡丘 ～新搭档诞生～
+  title_ja: 名探偵ピカチュウ 〜新コンビ誕生〜
   year: 2016
   developer: Creatures, Inc.
   core: false
@@ -819,6 +909,7 @@
 - slug: duel
   title: Pokémon Duel
   title_zh: 宝可梦战棋大师
+  title_ja: ポケモンコマスター
   year: 2016
   developer: HEROZ
   core: false
@@ -829,6 +920,7 @@
 - slug: magikarp-jump
   title: 'Pokémon: Magikarp Jump'
   title_zh: 跳跃吧！鲤鱼王
+  title_ja: はねろ! コイキング
   year: 2017
   developer: SELECT BUTTON inc.
   core: false
@@ -840,6 +932,7 @@
 - slug: pokken-tournament-dx
   title: Pokkén Tournament DX
   title_zh: 宝可拳 POKKÉN TOURNAMENT DX
+  title_ja: ポッ拳 POKKÉN TOURNAMENT DX
   year: 2017
   developer: Bandai Namco Entertainment
   core: false
@@ -851,6 +944,7 @@
 - slug: quest
   title: Pokémon Quest
   title_zh: 宝可梦探险寻宝
+  title_ja: ポケモンクエスト
   year: 2018
   developer: Game Freak
   core: false
@@ -861,6 +955,7 @@
 - slug: rumble-rush
   title: Pokémon Rumble Rush
   title_zh: 宝可梦大乱战SP
+  title_ja: ポケモンスクランブルSP
   year: 2019
   developer: Ambrella
   core: false
@@ -871,6 +966,7 @@
 - slug: tcg-card-dex
   title: Pokémon TCG Card Dex
   title_zh: 宝可梦集换式卡牌游戏 卡牌图鉴
+  title_ja: ポケモンカードゲーム カード図鑑
   year: 2019
   developer: The Pokémon Company International
   core: false
@@ -881,6 +977,7 @@
 - slug: cafe-remix
   title: Pokémon Café ReMix
   title_zh: 宝可缤纷趣（Pokémon Café ReMix）
+  title_ja: ようこそ！ポケモンカフェ 〜まぜまぜパズル〜
   year: 2020
   developer: Genius Sonority
   core: false
@@ -892,6 +989,7 @@
 - slug: mystery-dungeon-rescue-team-dx
   title: 'Pokémon Mystery Dungeon: Rescue Team DX'
   title_zh: 宝可梦不可思议迷宫 救助队DX
+  title_ja: ポケモン不思議のダンジョン 救助隊DX
   year: 2020
   developer: Spike Chunsoft
   core: false
@@ -903,6 +1001,7 @@
 - slug: smile
   title: Pokémon Smile
   title_zh: Pokémon Smile
+  title_ja: ポケモンスマイル
   year: 2020
   developer: The Pokémon Company
   core: false
@@ -914,6 +1013,7 @@
 - slug: new-pokemon-snap
   title: New Pokémon Snap
   title_zh: New 宝可梦随乐拍
+  title_ja: New ポケモンスナップ
   year: 2021
   developer: Bandai Namco Studios
   core: false
@@ -925,6 +1025,7 @@
 - slug: detective-pikachu-returns
   title: Detective Pikachu Returns
   title_zh: 名侦探皮卡丘 闪电回归
+  title_ja: 帰ってきた 名探偵ピカチュウ
   year: 2023
   developer: Creatures, Inc.
   core: false
@@ -936,6 +1037,7 @@
 - slug: sleep
   title: Pokémon Sleep
   title_zh: Pokémon Sleep
+  title_ja: Pokémon Sleep
   year: 2023
   developer: SELECT BUTTON inc. (2023-2024), The Pokémon Works (2024-present)
   core: false
@@ -947,6 +1049,7 @@
 - slug: trading-card-game-pocket
   title: Pokémon Trading Card Game Pocket
   title_zh: 宝可梦集换式卡牌游戏 Pocket
+  title_ja: Pokémon Trading Card Game Pocket
   year: 2024
   developer: Creatures, Inc., DeNA Co., Ltd.
   core: false
@@ -958,6 +1061,7 @@
 - slug: friends
   title: Pokémon Friends
   title_zh: Pokémon Friends
+  title_ja: ポケモンフレンズ
   year: 2025
   developer: The Pokémon Company, Wonderfy
   core: false
@@ -969,6 +1073,7 @@
 - slug: goita-tutorial-app
   title: 'Pokémon GOITA: Tutorial App'
   title_zh: Pokémon GOITA 教程App
+  title_ja: Pokémon GOITA チュートリアルアプリ
   year: 2025
   developer: The Pokémon Company, PUZZLING
   core: false

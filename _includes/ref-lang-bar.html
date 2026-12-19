@@ -1,0 +1,39 @@
+{%- comment -%}
+Top bar for reference/data pages (/credits/**, /people/**):
+  - Left: localized breadcrumb trail (existing crumbs.html for zh + JSON-LD untouched; clean EN/JA trails alongside)
+  - Right: segmented 中 / EN / 日 language switcher (.ref-lang-sw) that docks subtly when scrolled past (e.g. #d-ibe).
+Parameters:
+  section_en, section_ja, section_url_en, section_url_ja (optional middle crumb)
+  here_en, here_ja (current page label in EN/JA)
+{%- endcomment -%}
+{%- capture rl_crumbs_zh %}{% include crumbs.html %}{% endcapture -%}
+<div class="ref-topbar" data-ref-topbar>
+  <div class="ref-topbar__crumbs">
+    {{ rl_crumbs_zh | replace_first: 'class="crumbs"', 'class="crumbs rl-zh"' }}
+    <nav class="crumbs rl-en" lang="en" aria-label="Breadcrumb">
+      <ol class="crumbs__list">
+        <li class="crumbs__item"><a class="crumbs__link" href="{{ '/en/' | relative_url }}">Home</a></li>
+        {%- if include.section_en %}
+        <li class="crumbs__item"><a class="crumbs__link" href="{{ include.section_url_en | default: include.section_url | relative_url }}">{{ include.section_en | escape }}</a></li>
+        {%- endif %}
+        <li class="crumbs__item crumbs__item--here" aria-current="page"><span class="crumbs__here">{{ include.here_en | escape }}</span></li>
+      </ol>
+    </nav>
+    <nav class="crumbs rl-ja" lang="ja" aria-label="パンくずリスト">
+      <ol class="crumbs__list">
+        <li class="crumbs__item"><a class="crumbs__link" href="{{ '/ja/' | relative_url }}">ホーム</a></li>
+        {%- if include.section_ja %}
+        <li class="crumbs__item"><a class="crumbs__link" href="{{ include.section_url_ja | default: include.section_url | relative_url }}">{{ include.section_ja | escape }}</a></li>
+        {%- endif %}
+        <li class="crumbs__item crumbs__item--here" aria-current="page"><span class="crumbs__here">{{ include.here_ja | escape }}</span></li>
+      </ol>
+    </nav>
+  </div>
+  <div class="ref-lang-slot" data-ref-lang-slot>
+    <div class="ref-lang-sw" role="group" aria-label="页面语言 · Language · 言語" data-ref-lang-sw>
+      <button type="button" data-ref-lang-choice="zh" lang="zh-CN" aria-pressed="true" title="中文">中</button>
+      <button type="button" data-ref-lang-choice="en" lang="en" aria-pressed="false" title="English">EN</button>
+      <button type="button" data-ref-lang-choice="ja" lang="ja" aria-pressed="false" title="日本語">日</button>
+    </div>
+  </div>
+</div>

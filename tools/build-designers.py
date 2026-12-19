@@ -61,6 +61,22 @@ SHORT = {
     "sword-shield": "剑盾", "bdsp": "晶灿明亮", "legends-arceus": "阿尔宙斯", "scarlet-violet": "朱紫",
     "area-zero": "零之秘宝", "legends-za": "Z-A",
 }
+SHORT_EN = {
+    "red-green": "RG", "blue-jp": "Blue JP", "yellow": "Yellow", "gold-silver": "GS", "crystal": "Crystal",
+    "ruby-sapphire": "RS", "firered-leafgreen": "FRLG", "emerald": "Emerald", "diamond-pearl": "DP",
+    "platinum": "Platinum", "heartgold-soulsilver": "HGSS", "black-white": "BW", "black2-white2": "B2W2",
+    "x-y": "XY", "oras": "ORAS", "sun-moon": "SM", "usum": "USUM", "lets-go": "LGPE",
+    "sword-shield": "SwSh", "bdsp": "BDSP", "legends-arceus": "LA", "scarlet-violet": "SV",
+    "area-zero": "DLC", "legends-za": "Z-A",
+}
+SHORT_JA = {
+    "red-green": "赤・緑", "blue-jp": "青", "yellow": "ピカチュウ", "gold-silver": "金・銀", "crystal": "クリスタル",
+    "ruby-sapphire": "RS", "firered-leafgreen": "FRLG", "emerald": "エメラルド", "diamond-pearl": "DP",
+    "platinum": "プラチナ", "heartgold-soulsilver": "HGSS", "black-white": "BW", "black2-white2": "B2W2",
+    "x-y": "XY", "oras": "ORAS", "sun-moon": "SM", "usum": "USUM", "lets-go": "ピカブイ",
+    "sword-shield": "剣盾", "bdsp": "BDSP", "legends-arceus": "アルセウス", "scarlet-violet": "SV",
+    "area-zero": "ゼロの秘宝", "legends-za": "Z-A",
+}
 
 # 名单索引里没合并上的同一人（片假名转写 / 错拼 / 头衔混进名字），这里并到正身上；
 # 根治是加进 archive/credits/merges.yml 重跑 build-credits.py index
@@ -71,14 +87,14 @@ INDEX_ALIASES = {
 }
 # 原表的拼写错误
 NAME_FIX = {"Wobbufett": "Wobbuffet", "Foonguss": "Foongus"}
-# 原表括注 → 中文
-REMARK_ZH = {
-    "w/ Yūsuke Ōmura": "与大村祐介合作",
-    "or Ibe?": "也可能是井部真那",
-    "her favorite": "她最喜欢的一只",
-    "finalized design; original by 'female designer'": "定稿；原案出自一位「女性设计师」",
-    "draft design, finished by Game Freak": "草案，由 Game Freak 定稿",
-    "as part of a team": "团队合作",
+# 原表括注 → 中 / 英 / 日
+REMARK_I18N = {
+    "w/ Yūsuke Ōmura": ("与大村祐介合作", "w/ Yusuke Ohmura", "大村祐介と共同"),
+    "or Ibe?": ("也可能是井部真那", "or Mana Ibe?", "井部真那の可能性も"),
+    "her favorite": ("她最喜欢的一只", "her favorite", "本人のお気に入り"),
+    "finalized design; original by 'female designer'": ("定稿；原案出自一位「女性设计师」", "finalized design; original by a female designer", "清書；原案は別の女性デザイナー"),
+    "draft design, finished by Game Freak": ("草案，由 Game Freak 定稿", "draft design, finished by Game Freak", "原案（ゲームフリークが清書）"),
+    "as part of a team": ("团队合作", "as part of a team", "チーム共同"),
 }
 # 地区形态 → PokeAPI 形态号（与 App 的 src/pokemonForms.ts 同一套）
 REGIONAL = {
@@ -88,7 +104,12 @@ REGIONAL = {
     "Paldean": ("帕底亚", {128: 10250}),          # 斗战种；三个种类共用一格
 }
 SUPPLEMENT = ROOT / "archive" / "designers" / "supplement.yml"
-ROLE_ZH = {"co": "合作", "idea": "构想", "draft": "初稿", "colors": "配色"}
+ROLE_I18N = {
+    "co": ("合作", "Co-design", "共同"),
+    "idea": ("构想", "Concept", "原案"),
+    "draft": ("初稿", "Draft", "ラフ"),
+    "colors": ("配色", "Colors", "配色"),
+}
 # 原表出处 → 站内已收的同一篇（文件名不带 .md；只收确认是同一来源的）
 SOURCE_POSTS = {
     1: "2000-07-01-interview-nom-gold-silver-gamefreak",
@@ -113,28 +134,68 @@ SOURCE_POSTS = {
 # 原表标错的出处编号：(设计者, 原编号) → 实际编号。2026-12-18 逐条核对时发现：
 # 40 是西田敦子的访谈，没有提到森次；39 是森次本人的推文，原表列了却没有条目引用
 SOURCE_FIX = {("Keiko Moritsugu", 40): 39}
-# 原表把纸本 / 视频出处写成文字，这里补中文说明
-SOURCE_ZH = {
-    4: "剧场版官方博客，2006-07（原页已下线，2026-12 未能打开存档核对）",
-    5: "宝可梦官方商店网站（原页已下线，2026-12 未能打开存档核对）",
-    9: "Nintendo DREAM vol.187 访谈",
-    19: "Nintendo DREAM vol.204（2011 年 4 月号）",
-    20: "Nintendo DREAM vol.205（2011 年 5 月号）",
-    21: "周刊 Fami通 No.1140（2010-11-11）「报道特集 宝可梦热卖的理由」",
-    22: "Nintendo DREAM vol.201（2011 年 1 月号）",
-    25: "Virtual Console 联动：游戏里「森本」的台词",
-    27: "森次庆子推文（已删除，无法再核对）",
-    30: "James Turner 推文（已删除，无法再核对）",
-    32: "James Turner 推文（已删除，无法再核对）",
-    33: "James Turner 推文（已删除，无法再核对）",
-    35: "佐久间さのすけ 推文：夸鹤田的睡睡菇，上下文更像在说卡牌插画",
-    39: "森次庆子推文（已删除；截图见补充出处）",
-    43: "Nintendo Power vol.134（2000 年 7 月）",
-    46: "巴黎宝可梦中心开业报道（只有现场照片，正文没写设计者）",
-    52: "动画《宝可梦 起源》（2013）",
-    54: "GAME FREAK 插画演示 第 1 集：杉森建 × Pulseman（YouTube）",
-    71: "宝可梦集换式卡牌游戏 插画集",
-    72: "宝可梦中心在线 My151 活动（原页已下线，2026-12 未能打开存档核对）",
+# 原表把纸本 / 视频出处写成文字，这里补中 / 英 / 日说明
+SOURCE_I18N = {
+    4: ("剧场版官方博客，2006-07（原页已下线，2026-12 未能打开存档核对）",
+        "Official Pokémon movie blog, Jul 2006 (page offline; archive could not be verified in Dec 2026)",
+        "劇場版公式ブログ（2006-07、元ページ閉鎖・2026-12時点でアーカイブ未確認）"),
+    5: ("宝可梦官方商店网站（原页已下线，2026-12 未能打开存档核对）",
+        "Official Pokémon store website (page offline; archive could not be verified in Dec 2026)",
+        "ポケモン公式ショップサイト（元ページ閉鎖・2026-12時点でアーカイブ未確認）"),
+    9: ("Nintendo DREAM vol.187 访谈",
+        "Nintendo DREAM Vol. 187 interview",
+        "ニンテンドードリーム Vol.187 インタビュー"),
+    19: ("Nintendo DREAM vol.204（2011 年 4 月号）",
+         "Nintendo DREAM Vol. 204 (April 2011)",
+         "ニンテンドードリーム Vol.204（2011年4月号）"),
+    20: ("Nintendo DREAM vol.205（2011 年 5 月号）",
+         "Nintendo DREAM Vol. 205 (May 2011)",
+         "ニンテンドードリーム Vol.205（2011年5月号）"),
+    21: ("周刊 Fami通 No.1140（2010-11-11）「报道特集 宝可梦热卖的理由」",
+         "Weekly Famitsu No. 1140 (Nov 11, 2010), “Why Pokémon Sells” feature",
+         "週刊ファミ通 No.1140（2010-11-11）「報道特集 ポケモンが売れる理由」"),
+    22: ("Nintendo DREAM vol.201（2011 年 1 月号）",
+         "Nintendo DREAM Vol. 201 (January 2011)",
+         "ニンテンドードリーム Vol.201（2011年1月号）"),
+    25: ("Virtual Console 联动：游戏里「森本」的台词",
+         "Virtual Console link dialogue from in-game NPC Morimoto",
+         "バーチャルコンソール連動：ゲーム内「モリモト」のセリフ"),
+    27: ("森次庆子推文（已删除，无法再核对）",
+         "Keiko Moritsugu post on X/Twitter (deleted; no longer verifiable)",
+         "森次慶子ツイート（削除済み・再確認不可）"),
+    30: ("James Turner 推文（已删除，无法再核对）",
+         "James Turner post on X/Twitter (deleted; no longer verifiable)",
+         "ジェイムス・ターナー ツイート（削除済み・再確認不可）"),
+    32: ("James Turner 推文（已删除，无法再核对）",
+         "James Turner post on X/Twitter (deleted; no longer verifiable)",
+         "ジェイムス・ターナー ツイート（削除済み・再確認不可）"),
+    33: ("James Turner 推文（已删除，无法再核对）",
+         "James Turner post on X/Twitter (deleted; no longer verifiable)",
+         "ジェイムス・ターナー ツイート（削除済み・再確認不可）"),
+    35: ("佐久间さのすけ 推文：夸鹤田的睡睡菇，上下文更像在说卡牌插画",
+         "Sanosuke Sakuma post praising Tsuruta’s Morelull (context likely refers to TCG artwork)",
+         "佐久間さのすけ ツイート：つるたのネマシュを称賛（文脈上カードイラストへの言及に近い）"),
+    39: ("森次庆子推文（已删除；截图见补充出处）",
+         "Keiko Moritsugu post on X/Twitter (deleted; see screenshot in supplementary sources)",
+         "森次慶子ツイート（削除済み・スクリーンショットは補足出典を参照）"),
+    43: ("Nintendo Power vol.134（2000 年 7 月）",
+         "Nintendo Power Vol. 134 (July 2000)",
+         "Nintendo Power Vol.134（2000年7月）"),
+    46: ("巴黎宝可梦中心开业报道（只有现场照片，正文没写设计者）",
+         "Pokémon Center Paris opening report (event photos only; article text does not name a designer)",
+         "ポケモンセンターパリ開店記事（現場写真のみで本文にデザイナー記載なし）"),
+    52: ("动画《宝可梦 起源》（2013）",
+         "Pokémon Origins anime (2013)",
+         "アニメ『ポケットモンスター THE ORIGIN』（2013）"),
+    54: ("GAME FREAK 插画演示 第 1 集：杉森建 × Pulseman（YouTube）",
+         "Game Freak Drawing Demo #1: Ken Sugimori × Pulseman (YouTube)",
+         "ゲームフリーク お絵描きデモ 第1回：杉森建 × パルスマン（YouTube）"),
+    71: ("宝可梦集换式卡牌游戏 插画集",
+         "Pokémon Trading Card Game Illustrations",
+         "ポケモンカードゲーム イラストコレクション"),
+    72: ("宝可梦中心在线 My151 活动（原页已下线，2026-12 未能打开存档核对）",
+         "Pokémon Center Online My151 campaign (page offline; archive could not be verified in Dec 2026)",
+         "ポケモンセンターオンライン My151 企画（元ページ閉鎖・2026-12時点でアーカイブ未確認）"),
 }
 
 
@@ -303,10 +364,9 @@ def main():
         unsure = remark == "?" or not item["refs"]
         out = dict(resolve(name), refs=item["refs"])
         if remark and remark != "?":
-            if remark not in REMARK_ZH:
-                raise SystemExit(f"原表括注没有中文：{remark!r}")
-            out["remark"] = REMARK_ZH[remark]
-            out["remark_en"] = remark
+            if remark not in REMARK_I18N:
+                raise SystemExit(f"原表括注没有多语言翻译：{remark!r}")
+            out["remark"], out["remark_en"], out["remark_ja"] = REMARK_I18N[remark]
         if unsure:
             out["unsure"] = True
         return out
@@ -320,7 +380,8 @@ def main():
         person = people_by_key.get(entry["key"])
         gens = []
         for (n, slugs), gf in zip(GENS, row["gens"]):
-            credited = [{"game": s, "short": SHORT[s], "title": games[s]["title_zh"],
+            credited = [{"game": s, "short": SHORT[s], "short_en": SHORT_EN[s], "short_ja": SHORT_JA[s],
+                         "title": games[s]["title_zh"], "title_en": games[s]["title"], "title_ja": games[s].get("title_ja") or games[s]["title"],
                          "role": dc[s][0].get("role", "").split(" / ")[-1], "role_ja": dc[s][0].get("role_ja") or ""}
                         for s in slugs if dc.get(s)]
             cell = {"gen": n, "gf": gf, "games": credited}
@@ -330,7 +391,7 @@ def main():
                     if c["game"] in slugs:
                         r = c.get("role", "").split(" / ")[-1]
                         if r not in [o["role"] for o in other]:
-                            other.append({"game": c["game"], "short": SHORT[c["game"]], "role": r})
+                            other.append({"game": c["game"], "short": SHORT[c["game"]], "short_en": SHORT_EN[c["game"]], "short_ja": SHORT_JA[c["game"]], "role": r})
                 cell["other"] = other[:3]
             cell["state"] = ("both" if gf and credited else "gf" if gf else "credits" if credited else "")
             gens.append(cell)
@@ -368,8 +429,9 @@ def main():
         person = people_by_key.get(p["key"])
         by_gen = defaultdict(list)
         for s in dc:
-            by_gen[gen_of[s]].append({"game": s, "short": SHORT[s], "title": games[s]["title_zh"],
-                                      "role": dc[s][0].get("role", "").split(" / ")[-1]})
+            by_gen[gen_of[s]].append({"game": s, "short": SHORT[s], "short_en": SHORT_EN[s], "short_ja": SHORT_JA[s],
+                                      "title": games[s]["title_zh"], "title_en": games[s]["title"], "title_ja": games[s].get("title_ja") or games[s]["title"],
+                                      "role": dc[s][0].get("role", "").split(" / ")[-1], "role_ja": dc[s][0].get("role_ja") or ""})
         e = {"en": p["name"], "ja": (p.get("kanji") or [""])[0], "credits_key": p["key"],
              "gens": [{"gen": n, "games": by_gen.get(n, [])} for n, _ in GENS]}
         if person:
@@ -424,10 +486,14 @@ def main():
             supp_designers.append(d)
         refs = refs_of(e["sources"])
         p = dict(resolve(f"{e['form']} {e['pokemon']}" if e.get("form") else e["pokemon"]), refs=refs, supp=True)
-        if e.get("role") in ROLE_ZH:
-            p["role"] = ROLE_ZH[e["role"]]
+        if e.get("role") in ROLE_I18N:
+            p["role"], p["role_en"], p["role_ja"] = ROLE_I18N[e["role"]]
         if e.get("remark"):
             p["remark"] = e["remark"]
+        if e.get("remark_en"):
+            p["remark_en"] = e["remark_en"]
+        if e.get("remark_ja"):
+            p["remark_ja"] = e["remark_ja"]
         if e.get("unsure"):
             p["unsure"] = True
         d["pokemon"].append(p)
@@ -437,6 +503,10 @@ def main():
             raise SystemExit(f"annotate 对不上已有条目：{a}")
         if a.get("remark"):
             hit[0]["note"] = a["remark"]
+        if a.get("remark_en"):
+            hit[0]["note_en"] = a["remark_en"]
+        if a.get("remark_ja"):
+            hit[0]["note_ja"] = a["remark_ja"]
         if a.get("unsure"):
             hit[0]["unsure"] = True
         hit[0]["refs"] = hit[0]["refs"] + [r for r in refs_of(a.get("sources", [])) if r not in hit[0]["refs"]]
@@ -445,15 +515,15 @@ def main():
     for d in designers + supp_designers:
         for p in d["pokemon"]:
             for n in p["refs"]:
-                used[n].append({"zh": p["zh"], "designer": d["id"]})
+                used[n].append({"zh": p["zh"], "en": p["en"], "ja": p["ja"], "designer": d["id"]})
     for s in sources:
         s["used"] = used.get(s["n"], [])
         if s["n"] in SOURCE_POSTS:
             s["post"] = SOURCE_POSTS[s["n"]]
             if not (ROOT / "_posts" / f"{s['post']}.md").exists():
                 raise SystemExit(f"出处 {s['n']} 对应的帖子不存在：{s['post']}")
-        if s["n"] in SOURCE_ZH:
-            s["zh"] = SOURCE_ZH[s["n"]]
+        if s["n"] in SOURCE_I18N:
+            s["zh"], s["en"], s["ja"] = SOURCE_I18N[s["n"]]
     for s in supp_sources:
         s["used"] = used.get(s["id"], [])
 
@@ -461,9 +531,9 @@ def main():
     dex = []
     for d in designers + supp_designers:
         for p in d["pokemon"]:
-            dex.append(dict(p, designer=d["id"], designer_name=d["name"]))
+            dex.append(dict(p, designer=d["id"], designer_name=d["name"], designer_en=d["en"], designer_ja=d.get("ja") or d["name"]))
     for p in unknown:
-        dex.append(dict(p, designer="unknown-a", designer_name="不明人物 A"))
+        dex.append(dict(p, designer="unknown-a", designer_name="不明人物 A", designer_en="Unknown designer A", designer_ja="不明のデザイナー A"))
     dex.sort(key=lambda p: (p["ndex"], p["sprite"]))
 
     if args.report:
@@ -497,7 +567,8 @@ def main():
         "supp_sources": supp_sources,
         "rejected": supp.get("rejected", []),
         "sprite_base": SPRITE_URL,
-        "gens": [{"gen": n, "games": [{"game": s, "short": SHORT[s], "title": games[s]["title_zh"]} for s in slugs]}
+        "gens": [{"gen": n, "games": [{"game": s, "short": SHORT[s], "short_en": SHORT_EN[s], "short_ja": SHORT_JA[s],
+                                       "title": games[s]["title_zh"], "title_en": games[s]["title"], "title_ja": games[s].get("title_ja") or games[s]["title"]} for s in slugs]}
                  for n, slugs in GENS],
         "designers": designers,
         "supp_designers": supp_designers,

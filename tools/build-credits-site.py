@@ -40,6 +40,31 @@ ZH_TITLES = {
     "red-blue": "宝可梦 红·蓝（海外版）", "box": "宝可梦盒子 红宝石·蓝宝石", "dream-radar": "宝可梦AR搜寻器",
     "area-zero": "宝可梦 朱·紫 零之秘宝", "champions": "Pokémon Champions", "legends-za": "Pokémon LEGENDS Z-A",
 }
+# 没有日文 wiki 来源页（或需覆盖）时的官方日文标题
+JA_TITLES = {
+    "red-blue": "ポケットモンスター 赤・青（海外版）",
+    "champions": "Pokémon Champions",
+    "picross-gbc": "ポケモンピクロス（GBC・未発売）",
+    "tetris": "ポケモンショックテトリス",
+    "masters-arena": "Pokémon Masters Arena",
+    "team-turbo": "Pokémon Team Turbo",
+    "pokedex-3d": "ポケモン立体図鑑BW",
+    "pokedex-3d-pro": "ポケモン全国図鑑Pro",
+    "art-academy": "ポケモンアートアカデミー",
+    "duel": "ポケモンコマスター",
+    "rumble-rush": "ポケモンスクランブルSP",
+    "tcg-card-dex": "ポケモンカードゲーム カード図鑑",
+    "cafe-remix": "ようこそ！ポケモンカフェ 〜まぜまぜパズル〜",
+    "goita-tutorial-app": "Pokémon GOITA チュートリアルアプリ",
+}
+NOTE_I18N = {
+    "海外版：含本地化人员": ("International release; includes localization staff", "海外版：ローカライズ担当を含む"),
+    "任天堂与 Game Freak 共同开发": ("Co-developed by Nintendo and Game Freak", "任天堂・ゲームフリーク共同開発"),
+    "对照组：非 Game Freak 开发": ("Reference title; not developed by Game Freak", "対照タイトル：ゲームフリーク非開発"),
+    "朱·紫 DLC": ("Scarlet & Violet DLC", "スカーレット・バイオレット DLC"),
+    "Koei Tecmo（OMEGA FORCE）与 Game Freak 共同开发；GF 深度参与": ("Co-developed by Koei Tecmo (Omega Force) and Game Freak, with major Game Freak involvement", "コーエーテクモ（Ω-Force）・ゲームフリーク共同開発（GF主要関与）"),
+    "未发售": ("Unreleased", "未発売"),
+}
 ICON_ALIAS = {"area-zero": "宝可梦 朱·紫"}
 CAT_ZH = {"Dir": "总监/制作人", "Plan": "企划", "Prog": "程序", "Art": "美术", "Sound": "音乐", "Mgmt": "管理/协调",
           "Debug": "调试", "Loc/QA": "本地化/海外QA", "Thanks": "特别感谢", "Other": "其他"}
@@ -93,6 +118,18 @@ def game_title_zh(g):
         return ZH_TITLES[g["slug"]]
     if g.get("title_zh"):
         return g["title_zh"]
+    return g["title"].replace("Staff of ", "")
+
+
+def game_title_ja(g):
+    if g["slug"] in JA_TITLES:
+        return JA_TITLES[g["slug"]]
+    if g.get("title_ja"):
+        return g["title_ja"]
+    s = g.get("source_ja") or ""
+    m = re.search(r"/wiki/(.+?)のスタッフクレジット$", s)
+    if m:
+        return m.group(1).replace("_", " ")
     return g["title"].replace("Staff of ", "")
 
 
@@ -288,7 +325,7 @@ def main():
     glist = []
     for slug in core_order + sorted((s for s in games if not games[s].get("core")), key=lambda s: (games[s].get("year") or 0, s)):
         g = games[slug]
-        row = {"slug": slug, "title": g["title"].replace("Staff of ", ""), "title_zh": game_title_zh(g), "year": g["year"], "developer": g["developer"],
+        row = {"slug": slug, "title": g["title"].replace("Staff of ", ""), "title_zh": game_title_zh(g), "title_ja": game_title_ja(g), "year": g["year"], "developer": g["developer"],
                "core": bool(g.get("core")), "count": g["count"], "source": g["source"]}
         if g.get("work"):
             row["work"] = g["work"]
@@ -296,6 +333,8 @@ def main():
             row["source_ja"] = g["source_ja"]
         if g.get("note"):
             row["note"] = g["note"]
+            if g["note"] in NOTE_I18N:
+                row["note_en"], row["note_ja"] = NOTE_I18N[g["note"]]
         if g["developer"] != "Game Freak":
             row["gf_count"] = gf_count.get(slug, 0)
         if slug in credit_icons and not g.get("work"):
