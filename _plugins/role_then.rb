@@ -52,6 +52,15 @@ module PokeAmice
       '企划' => 'プランニング', '程序' => 'プログラム', '音效' => 'サウンドエフェクト', '美术总监' => 'アートディレクター',
       '企划总监' => 'プランニングディレクター', '图形总监' => 'グラフィックディレクター'
     }.freeze
+    # for a quotation of an English original (cite.js sets the speaker's name and post in the language quoted)
+    RANK_EN = {
+      '总监' => 'Director', '制作人' => 'Producer', '执行制作人' => 'Executive Producer',
+      '总制作人' => 'General Producer', '副总监' => 'Sub Director', '宝可梦设计' => 'Pokémon Design',
+      '角色设计' => 'Character Design', '游戏设计' => 'Game Design', '剧本' => 'Scenario', '作曲' => 'Music',
+      '企划' => 'Planning', '程序' => 'Programming', '音效' => 'Sound Effects', '美术总监' => 'Art Director',
+      '企划总监' => 'Planning Director', '图形总监' => 'Graphics Director', '地图设计' => 'Map Design',
+      '对战设计' => 'Battle Design', '系统设计' => 'System Design', '界面设计' => 'UI Design'
+    }.freeze
 
     class << self
       def text(data, name, post, lang = 'zh')
@@ -120,6 +129,13 @@ module PokeAmice
 
           return "『#{title}』#{names.join('・')}"
         end
+        if lang == 'en'
+          names = names.filter_map { |n| RANK_EN[n] }
+          title = game['title'].to_s.sub(/\s*\(JP\)\z/, '')
+          return nil if names.empty? || title.empty?
+
+          return "#{names.join(' / ')}, #{title}"
+        end
         "《#{game['work'] || game['title_zh']}》#{names.join('·')}"
       end
     end
@@ -127,7 +143,8 @@ module PokeAmice
 
   module RoleThenFilters
     def role_then(name, post, lang = 'zh')
-      RoleThen.text(@context.registers[:site].data, name.to_s, post, lang.to_s.start_with?('ja') ? 'ja' : 'zh')
+      code = lang.to_s
+      RoleThen.text(@context.registers[:site].data, name.to_s, post, code.start_with?('ja') ? 'ja' : code.start_with?('en') ? 'en' : 'zh')
     end
   end
 end

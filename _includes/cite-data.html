@@ -34,6 +34,9 @@
 {% assign c_proof = "" %}
 {% if c_proof_raw contains "master" or c_proof_raw contains "professional" or c_proof_raw contains "manual" or c_proof_raw contains "verified" or c_proof_raw contains "done" or c_proof_raw contains "source-checked" %}{% assign c_proof = "checked" %}{% elsif c_proof_raw contains "pending" or c_proof_raw contains "machine" or c_proof_raw contains "deepseek" or c_proof_raw contains "draft" %}{% assign c_proof = "draft" %}{% endif %}
 {% assign c_stem = page.path | split: "/" | last | split: "." | first %}
+{% comment %} the language of the original: Game Freak's own blogs were written in Japanese {% endcomment %}
+{% assign c_orig_lang = page.original_lang | default: page.source.language | default: "" %}
+{% if c_orig_lang == "" %}{% if page.layout == "gamefreak-director" or page.layout == "gamefreak-legacy-blog" %}{% assign c_orig_lang = "ja" %}{% endif %}{% endif %}
 {% assign c_approx = false %}
 {% if page.recruit.date_basis or page.date_note contains "不晚于" or page.date_note contains "Wayback" %}{% assign c_approx = true %}{% endif %}
 {%- comment -%}
@@ -53,6 +56,21 @@
 {% endif %}
 {% capture c_faces %}{% for who in c_names %}{% assign c_key = who %}{% if page.speaker_zh %}{% assign c_key = page.speaker_zh[who] | default: who %}{% endif %}{% include person-avatar.html who=c_key post=page %}{% if pa_src != "" %},{{ who | append: "" | jsonify }}: {{ pa_src | relative_url | jsonify }}{% endif %}{% endfor %}{% for w in page.gf_writers %}{% if w.avatar %},{{ w.ja | jsonify }}: {{ w.avatar | relative_url | jsonify }}{% endif %}{% endfor %}{% endcapture %}
 {% capture c_roles %}{% for who in c_names %}{% assign c_key = who %}{% if page.speaker_zh %}{% assign c_key = page.speaker_zh[who] | default: who %}{% endif %}{% assign c_role = c_key | role_then: page, page.lang %}{% if c_role and c_role != "" %},{{ who | append: "" | jsonify }}: {{ c_role | jsonify }}{% endif %}{% endfor %}{% endcapture %}
+{%- comment -%}
+  The same people and the same publication as the original names them, for a quotation of the
+  original (_plugins/cite_names.rb, _data/cite_names.yml): `names` and `rolesIn` by language for
+  each name that speaks or is credited, `outletIn` for the publication. Only what differs from the
+  page's own wording is written; cite.js falls back to the page's.
+{%- endcomment -%}
+{% assign c_asked = page.interviewer | default: "" | append: "" | split: "（" | first | split: "(" | first | strip %}
+{% assign c_named = c_names %}
+{% if c_asked != "" %}{% unless c_named contains c_asked %}{% assign c_named = c_named | push: c_asked %}{% endunless %}{% endif %}
+{% capture c_names_ja %}{% unless page.lang == "ja" %}{% for who in c_named %}{% assign c_n = who | cite_name: "ja" %}{% if c_n != "" and c_n != who %},{{ who | append: "" | jsonify }}: {{ c_n | jsonify }}{% endif %}{% endfor %}{% endunless %}{% endcapture %}
+{% capture c_names_en %}{% for who in c_named %}{% assign c_key = who %}{% if page.speaker_zh %}{% assign c_key = page.speaker_zh[who] | default: who %}{% endif %}{% assign c_n = c_key | cite_name: "en" %}{% if c_n != "" and c_n != who %},{{ who | append: "" | jsonify }}: {{ c_n | jsonify }}{% endif %}{% endfor %}{% endcapture %}
+{% capture c_roles_ja %}{% unless page.lang == "ja" %}{% for who in c_names %}{% assign c_role = who | role_then: page, "ja" %}{% if c_role and c_role != "" %},{{ who | append: "" | jsonify }}: {{ c_role | jsonify }}{% endif %}{% endfor %}{% endunless %}{% endcapture %}
+{% capture c_roles_en %}{% for who in c_names %}{% assign c_key = who %}{% if page.speaker_zh %}{% assign c_key = page.speaker_zh[who] | default: who %}{% endif %}{% assign c_role = c_key | role_then: page, "en" %}{% if c_role and c_role != "" %},{{ who | append: "" | jsonify }}: {{ c_role | jsonify }}{% endif %}{% endfor %}{% endcapture %}
+{% assign c_outlet_ja = c_outlet | strip_html | strip | cite_terms: "ja" %}
+{% assign c_outlet_en = c_outlet | strip_html | strip | cite_terms: "en" %}
 {% assign c_cover = "" %}
 {% if page.translation_segments %}
   {% assign c_plate = page.translation_segments | where: "type", "image" | first %}
@@ -79,7 +97,7 @@
   "archiveUrl": {{ page.source.archive_url | default: "" | jsonify }},
   "translated": {% if page.layout == "original-article" %}false{% else %}true{% endif %},
   "translator": {{ page.translator | default: "" | jsonify }},
-  "origLang": {{ page.original_lang | default: page.source.language | default: "" | jsonify }},
+  "origLang": {{ c_orig_lang | jsonify }},
   "kind": {{ page.archive_type | default: "" | jsonify }},
   "sourceKind": {{ page.source_kind | default: page.source.source_type | default: "" | jsonify }},
   "id": {{ page.interview_id | default: page.gf_archive_id | default: "" | append: "" | jsonify }},
@@ -89,6 +107,9 @@
   "cover": {% if c_cover != "" %}{{ c_cover | relative_url | jsonify }}{% else %}""{% endif %},
   "faces": { {{- c_faces | strip | remove_first: "," -}} },
   "roles": { {{- c_roles | strip | remove_first: "," -}} },
+  "names": { "ja": { {{- c_names_ja | strip | remove_first: "," -}} }, "en": { {{- c_names_en | strip | remove_first: "," -}} } },
+  "rolesIn": { "ja": { {{- c_roles_ja | strip | remove_first: "," -}} }, "en": { {{- c_roles_en | strip | remove_first: "," -}} } },
+  "outletIn": { "ja": {{ c_outlet_ja | jsonify }}, "en": {{ c_outlet_en | jsonify }} },
   "site": {{ site.title | jsonify }},
   "logo": {{ site.logo | replace: "-128.", "-256." | relative_url | jsonify }}
 }</script>

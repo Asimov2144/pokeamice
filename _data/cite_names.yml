@@ -1,0 +1,115 @@
+# 引原文时用的原文写法（引文图、复制的引文、引用格式）。读它的是 _plugins/cite_names.rb，
+# 写进每页的引用记录（_includes/cite-data.html 的 names / rolesIn / outletIn），assets/js/cite.js 取用。
+#
+# 人名先查人物库：staff 名单里的写法（credits_people.yml 的 kanji / name），再是 people.yml 的
+# aliases（第一个日文写法、第一个拉丁字母写法）。这里只补那两处查不到的，和不是人名的标签。
+# 查不到的不猜：图上仍用站内写法。
+#
+# people：站内名字 → 各语言写法（人物库查不到或查错时手填，优先于人物库）
+# labels：不是人名的说话人标签，整个标签相同才替换
+# terms： 刊物名和标签里的词，按顺序逐个替换（长的写在前面）；刊物有通行名的用通行名，
+#         没列到的词原样保留。ja 是日文原名，en 是英文通行名；只在那种语言里不同才需要写。
+
+people:
+  椙山浩一: {ja: すぎやまこういち, en: Koichi Sugiyama}
+  约翰·汉克: {ja: ジョン・ハンケ, en: John Hanke}
+  宫崎骏: {ja: 宮崎駿, en: Hayao Miyazaki}
+  堀井雄二: {ja: 堀井雄二, en: Yuji Horii}
+  樱井政博: {ja: 桜井政博, en: Masahiro Sakurai}
+  苍井优: {ja: 蒼井優, en: Yu Aoi}
+  宫崎慎二: {ja: 宮崎慎二, en: Shinji Miyazaki}
+
+labels:
+  众人: {ja: 一同, en: All}
+  全体: {ja: 一同, en: All}
+  全员: {ja: 一同, en: All}
+  一同: {ja: 一同, en: All}
+  提问: {ja: 質問, en: Question}
+  问: {ja: 問, en: Q}
+  采访者: {ja: 聞き手, en: Interviewer}
+  主持人: {ja: 司会, en: Host}
+  旁白: {ja: ナレーション, en: Narration}
+  编辑部: {ja: 編集部, en: Editors}
+  编者注: {ja: 編注, en: "Editor's note"}
+  原文作者: {ja: 筆者, en: Author}
+  读者: {ja: 読者, en: Reader}
+  记者: {ja: 記者, en: Reporter}
+  图说: {ja: キャプション, en: Caption}
+  N.O.M采访者: {ja: N.O.M, en: N.O.M}
+  NicoNico采访者: {ja: ニコニコ, en: Niconico}
+  电Fami: {ja: 電ファミ, en: Denfaminicogamer}
+  时代周刊: {ja: TIME, en: TIME}
+
+terms:
+  # 任天堂
+  - {zh: "任天堂官方网络杂志NOM", ja: "任天堂ホームページ「N.O.M」", en: "Nintendo Online Magazine"}
+  - {zh: "任天堂官网《社长问》", ja: "任天堂ホームページ「社長が訊く」", en: "Iwata Asks (Nintendo)"}
+  - {zh: "任天堂官网“社长问”", ja: "任天堂ホームページ「社長が訊く」", en: "Iwata Asks (Nintendo)"}
+  - {zh: "任天堂官网「社長が訊く」", ja: "任天堂ホームページ「社長が訊く」", en: "Iwata Asks (Nintendo)"}
+  - {zh: "任天堂官网《N.O.M》", ja: "任天堂ホームページ「N.O.M」", en: "Nintendo Online Magazine"}
+  - {zh: "任天堂官网「N.O.M」", ja: "任天堂ホームページ「N.O.M」", en: "Nintendo Online Magazine"}
+  - {zh: "任天堂官网", ja: "任天堂ホームページ", en: "Nintendo website"}
+  # 宝可梦公司、GAME FREAK、Creatures
+  - {zh: "株式会社宝可梦 官方网站“注目话题”（Topics）", ja: "株式会社ポケモン コーポレートサイト 注目の話題（Topics）", en: "The Pokémon Company corporate site, Topics"}
+  - {zh: "株式会社宝可梦 企业官网编辑部", ja: "株式会社ポケモン コーポレート編集部", en: "The Pokémon Company corporate site editors"}
+  - {zh: "株式会社宝可梦 官网编辑部", ja: "株式会社ポケモン コーポレート編集部", en: "The Pokémon Company corporate site editors"}
+  - {zh: "株式会社宝可梦 企业信息·招聘官网", ja: "株式会社ポケモン 企業情報・採用サイト", en: "The Pokémon Company corporate and recruitment site"}
+  - {zh: "株式会社宝可梦 招聘官网", ja: "株式会社ポケモン 採用サイト", en: "The Pokémon Company recruitment site"}
+  - {zh: "株式会社宝可梦 官方网站", ja: "株式会社ポケモン 公式サイト", en: "The Pokémon Company official website"}
+  - {zh: "宝可梦公司 招聘信息", ja: "株式会社ポケモン 採用情報", en: "The Pokémon Company recruitment site"}
+  - {zh: "株式会社宝可梦", ja: "株式会社ポケモン", en: "The Pokémon Company"}
+  - {zh: "Game Freak 株式会社ゲームフリーク 官方招聘专栏 Crosstalk", ja: "ゲームフリーク 採用情報「クロストーク」", en: "Game Freak recruitment site, Crosstalk"}
+  - {zh: "官方招聘专栏", ja: "採用情報", en: "recruitment site"}
+  - {zh: "増田部長のめざめるパワー（GAME FREAK 官网）", ja: "増田部長のめざめるパワー（ゲームフリーク 公式サイト）", en: "HIDDEN POWER of masuda (Game Freak official website)"}
+  - {zh: "（GAME FREAK 官网）", ja: "（ゲームフリーク 公式サイト）", en: " (Game Freak official website)"}
+  - {zh: "増田順一 公式ブログ（LINE BLOG）", en: "Junichi Masuda Official Blog (LINE BLOG)"}
+  - {zh: "GAME FREAK 招聘网站", ja: "ゲームフリーク 採用情報", en: "Game Freak recruitment site"}
+  - {zh: "GAME FREAK 官方网站", ja: "ゲームフリーク 公式サイト", en: "Game Freak official website"}
+  - {zh: "GAME FREAK 官网", ja: "ゲームフリーク 公式サイト", en: "Game Freak official website"}
+  - {zh: "Creatures 招聘网站“员工访谈”", ja: "クリーチャーズ 採用サイト「社員インタビュー」", en: "Creatures recruitment site, staff interviews"}
+  - {zh: "Creatures 招聘网站“董事访谈”", ja: "クリーチャーズ 採用サイト「役員インタビュー」", en: "Creatures recruitment site, executive interviews"}
+  - {zh: "Creatures 招聘网站“对谈”", ja: "クリーチャーズ 採用サイト「対談」", en: "Creatures recruitment site, talks"}
+  - {zh: "Creatures 招聘网站", ja: "クリーチャーズ 採用サイト", en: "Creatures recruitment site"}
+  - {zh: "Creatures 官网", ja: "クリーチャーズ 公式サイト", en: "Creatures official website"}
+  - {zh: "Genius Sonority 官方网站", ja: "ジニアス・ソノリティ 公式サイト", en: "Genius Sonority official website"}
+  - {zh: "Pokemon.com（美国官网）", ja: "Pokemon.com", en: "Pokemon.com"}
+  - {zh: "Pokemon.com 官方特辑", ja: "Pokemon.com", en: "Pokemon.com"}
+  # 杂志、报纸、网站
+  - {zh: "周刊Fami通", ja: "週刊ファミ通", en: "Weekly Famitsu"}
+  - {zh: "週刊Fami通", ja: "週刊ファミ通", en: "Weekly Famitsu"}
+  - {zh: "週刊ファミ通", ja: "週刊ファミ通", en: "Weekly Famitsu"}
+  - {zh: "Fami通编辑部", ja: "ファミ通編集部", en: "Famitsu editors"}
+  - {zh: "Fami通.com", ja: "ファミ通.com", en: "Famitsu.com"}
+  - {zh: "ファミ通.com", ja: "ファミ通.com", en: "Famitsu.com"}
+  - {zh: "Fami通", ja: "ファミ通", en: "Famitsu"}
+  - {zh: "电击 Online（30周年纪念专栏）", ja: "電撃オンライン（30周年記念連載）", en: "Dengeki Online (30th anniversary series)"}
+  - {zh: "电击 Online", ja: "電撃オンライン", en: "Dengeki Online"}
+  - {zh: "电击Online", ja: "電撃オンライン", en: "Dengeki Online"}
+  - {zh: "電撃オンライン", ja: "電撃オンライン", en: "Dengeki Online"}
+  - {zh: "电Fami Nico Gamer", ja: "電ファミニコゲーマー", en: "Denfaminicogamer"}
+  - {zh: "产经新闻（産経ニュース）", ja: "産経ニュース", en: "Sankei News"}
+  - {zh: "产经新闻", ja: "産経新聞", en: "Sankei Shimbun"}
+  - {zh: "産経新聞", ja: "産経新聞", en: "Sankei Shimbun"}
+  - {zh: "读卖新闻", ja: "読売新聞", en: "Yomiuri Shimbun"}
+  - {zh: "几乎日刊糸井新闻（Hobonichi）", ja: "ほぼ日刊イトイ新聞", en: "Hobo Nikkan Itoi Shinbun"}
+  - {zh: "ほぼ日刊イトイ新聞", ja: "ほぼ日刊イトイ新聞", en: "Hobo Nikkan Itoi Shinbun"}
+  - {zh: "《时代周刊》(TIME Magazine) 1999年11月22日号", ja: "TIME 1999年11月22日号", en: "TIME"}
+  - {zh: "《时代周刊》(TIME Magazine)", ja: "TIME", en: "TIME"}
+  - {zh: "El País（西班牙国家报）", ja: "El País", en: "El País"}
+  - {zh: "La Repubblica（意大利《共和国报》科技版）", ja: "La Repubblica", en: "La Repubblica"}
+  - {zh: "Nintendo Power 杂志第 ", ja: "Nintendo Power No.", en: "Nintendo Power No. "}
+  - {zh: "Official Nintendo Magazine 西班牙版", ja: "Official Nintendo Magazine（スペイン版）", en: "Official Nintendo Magazine (Spain)"}
+  - {zh: "JDN（设计情报网站）", ja: "JDN", en: "JDN"}
+  - {zh: "（Shmuplations 英文归档）", ja: "（Shmuplations 英訳）", en: " (Shmuplations translation)"}
+  - {zh: "（英译）", ja: "（英訳）", en: " (English translation)"}
+  # 通用的词
+  - {zh: "(Wayback 历史存档)", ja: "（Wayback Machine）", en: "(Wayback Machine)"}
+  - {zh: "（Wayback Machine 历史存档）", ja: "（Wayback Machine）", en: " (Wayback Machine)"}
+  - {zh: "编辑部", ja: "編集部", en: "editors"}
+  - {zh: "编辑长", ja: "編集長", en: "editor-in-chief"}
+  - {zh: " 编者按", ja: " 編注", en: ", editor's note"}
+  - {zh: "记者", ja: "記者", en: " reporter"}
+  - {zh: "采访者", ja: "", en: ""}
+  - {zh: "官方 note", ja: "公式note", en: "official note"}
+  - {zh: "官方网站", ja: "公式サイト", en: "official website"}
+  - {zh: "官网", ja: "公式サイト", en: "official website"}

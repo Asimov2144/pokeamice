@@ -14,6 +14,8 @@
       the name and date, the passage with the pictures the selection ran over where they stand in
       it (picturesIn; the gallery's pictures included, see loadOpen), the question it answered, the
       original wording if wanted, the speaker, and the full reference - to save, copy or share;
+      a passage is read as the page shows it (the "原文" view, a language tab), so the original can
+      be quoted as readily as the translation, and is set in its own language's manner (WRITING);
       with "二维码" on, the short link as a QR code in its foot (qrMatrix, written here);
     - §N links on every turn and paragraph, and the errata report (a prefilled GitHub issue) -
       merged in from cite-feedback.js on 2026-12-14, so the page has one citation system:
@@ -38,6 +40,8 @@
     shortPref: "短縮リンクを使う", qr: "QRコード", copyLink: "リンクをコピー",
     whole: "段落全体", onlyText: "出典なし", textCopied: "出典なしでコピーしました", formats: "引用形式", save: "保存",
     close: "閉じる", excerpt: "抜粋", q: "Q", wholeTurn: "原文（段落全体）", accessed: "閲覧",
+    translation: "訳文", wholeTrans: "訳文（段落全体）",
+    langs: { ja: "日本語", en: "英語", zh: "中国語", ko: "韓国語", fr: "フランス語", de: "ドイツ語", es: "スペイン語", it: "イタリア語", pt: "ポルトガル語", ru: "ロシア語" },
     origIn: "初出", origTitle: "原題", trans: "AI翻訳", sep: "、", colon: "：", page: function (p) { return "p." + p; },
     refCopied: "引用をコピーしました", errataCopied: "報告テンプレートをコピーしました", citeAt: "引用箇所：", unpin: "記事全体にする", draft: "",
     scanPage: function (n) { return "スキャン " + n + " 枚目"; }, segLink: function (n) { return "第 " + n + " 段落へのリンクをコピー（§" + n + "）"; },
@@ -50,6 +54,8 @@
     shortPref: "用短链接", qr: "二维码", copyLink: "复制链接",
     whole: "整段", onlyText: "去掉出处", textCopied: "已复制 · 不带出处", formats: "引用格式", save: "保存图片",
     close: "关闭", excerpt: "节选", q: "问", wholeTurn: "原文 · 整段", accessed: "引用日期",
+    translation: "译文", wholeTrans: "译文 · 整段",
+    langs: { ja: "日文", en: "英文", zh: "中文", ko: "韩文", fr: "法文", de: "德文", es: "西班牙文", it: "意大利文", pt: "葡萄牙文", ru: "俄文" },
     origIn: "原载", origTitle: "原题", trans: "中译", sep: "，", colon: "：", page: function (p) { return "第 " + p + " 页"; },
     refCopied: "已复制引用", errataCopied: "已复制勘误卡片", citeAt: "引用位置：", unpin: "改为整篇", draft: "这篇是初译待校稿，引用前请核对原文。",
     scanPage: function (n) { return "扫描第 " + n + " 页"; }, segLink: function (n) { return "复制第 " + n + " 段的链接（§" + n + "）"; },
@@ -116,7 +122,60 @@
   var MON = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
   var MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   var dp = (D.date || "").split("-").map(Number);
-  function dateZh() { return (D.dateApprox ? (JA ? "" : "不晚于 ") : "") + D.date + (D.dateApprox && JA ? " 以前" : ""); }
+  /*
+    The language the facts are given in. A quotation of the translation - and the page's own
+    reference - speaks as the page does: SAY is "". A quotation of the original speaks the
+    original's language (speak): the people under the names the original gives them, the title it
+    ran under, the publication's own name, no translator, and the reference's few words of its own
+    in that language too. Names, posts and publications come from the page's record (cite-data.html:
+    names / rolesIn / outletIn, filled from _data/cite_names.yml and the people library); where the
+    record has none the page's wording stands.
+  */
+  var SAY = "";
+  function speak(lang, fn) { var was = SAY; SAY = lang || ""; try { return fn(); } finally { SAY = was; } }
+  // the column of the record a language reads: Japanese its own, every language in Latin letters the English
+  function column(lang) { return lang === "ja" ? "ja" : !lang || /^(zh|ko)/.test(lang) ? "" : "en"; }
+  function nameIn(name, lang) {
+    var c = column(lang === undefined ? SAY : lang);
+    return (c && D.names && D.names[c] && D.names[c][name]) || name;
+  }
+  // a post is given only in a language the record has it in: nothing is better than a Chinese title under an English name
+  function roleIn(name, lang) {
+    lang = lang === undefined ? SAY : lang;
+    if (!lang) return roleAt(name);
+    return ((D.rolesIn || {})[lang] || {})[name] || "";
+  }
+  function outletIn() {
+    var c = column(SAY), o = c && D.outletIn && cleanOutlet(D.outletIn[c]);
+    if (!o) return outletFull;
+    return o + (issue && o.indexOf(issue) < 0 ? " " + issue : "");
+  }
+  // the reference's own words
+  var WORDS = {
+    zh: { origIn: "原载", origTitle: "原题", sep: "，", colon: "：", accessed: "引用日期", etal: ", 等", and: "、", by: "译", stop: "。", q: "问", excerpt: "节选", bib: "chinese",
+      page: function (p) { return "第 " + p + " 页"; }, upTo: function (d) { return "不晚于 " + d; } },
+    ja: { origIn: "初出", origTitle: "原題", sep: "、", colon: "：", accessed: "閲覧", etal: ", ほか", and: "・", by: "訳", stop: "", q: "Q", excerpt: "抜粋", bib: "japanese",
+      page: function (p) { return "p." + p; }, upTo: function (d) { return d + " 以前"; } },
+    en: { origIn: "First published in", origTitle: "Original title", sep: ", ", colon: ": ", accessed: "accessed", etal: ", et al.", and: ", ", by: "trans.", stop: ".", q: "Q", excerpt: "excerpt", bib: "english",
+      page: function (p) { return "p. " + p; }, upTo: function (d) { return "by " + d; } }
+  };
+  var BIB = { fr: "french", de: "german", es: "spanish", it: "italian", pt: "portuguese", ko: "korean" };
+  function words(lang) {
+    lang = lang === undefined ? SAY : lang;
+    return WORDS[lang === "ja" || lang === "zh" ? lang : lang ? "en" : JA ? "ja" : "zh"];
+  }
+  // the language a quotation speaks: the original's, when it is the original throughout
+  function tongueOf(q) { return q && q.lang === "original" && q.parts[0].lang !== PAGE_LANG ? q.parts[0].lang : ""; }
+  // the page-wide reference follows the view: the original view, or the original's own tab, cites the original
+  function viewLang() {
+    var orig = primary(D.origLang), root = document.querySelector("[data-parallel-translation]");
+    if (!orig || orig === PAGE_LANG) return "";
+    if (root && root.getAttribute("data-view") === "original") return orig;
+    var tab = document.querySelector("[data-gf-language-panel]:not([hidden])");
+    return tab && primary(tab.getAttribute("lang") || tab.getAttribute("data-gf-language-panel")) === orig ? orig : "";
+  }
+  function titleIn() { return SAY && origTitle ? origTitle : title; }
+  function dateZh() { return D.dateApprox ? words().upTo(D.date) : D.date; }
   function dateAPA() { return D.dateApprox ? "ca. " + dp[0] : dp[0] + ", " + MONTH[dp[1] - 1] + " " + dp[2]; }
   function dateMLA(y, m, d) { return d + " " + MON[m - 1] + " " + y; }
 
@@ -135,10 +194,10 @@
   // built with MARK off and carry no marks.
   var MARK = false;
   function tk(role, s) { return MARK && s ? "\u0001" + role + "\u0002" + s + "\u0003" : s; }
-  function nm(p) { return tk("who", p.name); }
+  function nm(p) { return tk("who", nameIn(p.name)); }
   function namesGBT(list) {
     var n = list.map(nm);
-    return n.length > 3 ? n.slice(0, 3).join(", ") + (JA ? ", ほか" : ", 等") : n.join(", ");
+    return n.length > 3 ? n.slice(0, 3).join(", ") + words().etal : n.join(", ");
   }
   function namesAPA(list) {
     var n = list.map(nm);
@@ -155,61 +214,63 @@
   function endDot(s) { return /[.。!?！？]\u0003?$/.test(s) ? s : s + "."; }
   // GB/T 7714 gives the page quoted (引文页码) where a quotation has one, else the article's pages
   function origNote(atPage) {
-    var bits = [], pg = atPage || pages;
-    if (outletFull) bits.push(T.origIn + ": " + tk("src", outletFull) + ", " + tk("date", dateZh()) + (pg ? ": " + tk("page", pg) : ""));
-    if (origTitle) bits.push(T.origTitle + ": " + tk("orig", origTitle));
+    var bits = [], pg = atPage || pages, W = words(), out = outletIn();
+    if (out) bits.push(W.origIn + ": " + tk("src", out) + ", " + tk("date", dateZh()) + (pg ? ": " + tk("page", pg) : ""));
+    if (origTitle && !SAY) bits.push(W.origTitle + ": " + tk("orig", origTitle)); // an original is cited under that title already
     return bits.map(endDot).join(" ");
   }
 
   function ref(style, url, atPage) {
     var list = people;
     url = tk("url", url || link(""));
-    var ti = tk("title", title), tr = tk("by", translator), site = tk("site", D.site);
+    var ti = tk("title", titleIn()), tr = tk("by", translator), site = tk("site", D.site);
+    var W = words(), out = outletIn(), asTrans = translated && !SAY; // the words quoted are the original's: no translator to name
     if (style === "apa") {
       var a = namesAPA(list);
       var head = a ? endDot(a) + " (" + tk("date", dateAPA()) + "). " + ti : ti + ". (" + tk("date", dateAPA()) + ")";
-      return head + (kindWord ? " [" + kindWord + "]" : "") + (translated ? " (" + tr + ", Trans.)" : "") + ". " + site + ". " + url +
-        (outletFull ? " (Original work published in " + tk("src", outletFull) + ")" : "");
+      return head + (kindWord ? " [" + kindWord + "]" : "") + (asTrans ? " (" + tr + ", Trans.)" : "") + ". " + site + ". " + url +
+        (out ? " (Original work published in " + tk("src", out) + ")" : "");
     }
     if (style === "mla") {
       var m = namesMLA(list);
       return (m ? endDot(m) + " " : "") + "“" + endDot(ti) + "” " +
-        (kindWord === "Interview" && interviewer ? "Interview by " + endDot(tk("iv", interviewer)) + " " : "") +
-        (translated ? "Translated by " + tr + ", " : "") + site + ", " + url + ". " +
-        (outletFull ? "Originally published in " + tk("src", outletFull) + ", " + tk("date", D.dateApprox ? "ca. " + dp[0] : dateMLA(dp[0], dp[1], dp[2])) + ". " : "") +
+        (kindWord === "Interview" && interviewer ? "Interview by " + endDot(tk("iv", nameIn(interviewer))) + " " : "") +
+        (asTrans ? "Translated by " + tr + ", " : "") + site + ", " + url + ". " +
+        (out ? "Originally published in " + tk("src", out) + ", " + tk("date", D.dateApprox ? "ca. " + dp[0] : dateMLA(dp[0], dp[1], dp[2])) + ". " : "") +
         "Accessed " + tk("seen", dateMLA(today.getFullYear(), today.getMonth() + 1, today.getDate())) + ".";
     }
     if (style === "bibtex") return bibtex(list, url);
     if (style === "md") {
-      var who = list.map(nm).join(JA ? "・" : "、");
-      var pg = atPage ? T.page(atPage) : pages;
-      var src = outletFull ? T.origIn + " " + tk("src", outletFull) + "（" + tk("date", dateZh()) + (pg ? T.sep + tk("page", pg) : "") + "）" : tk("date", dateZh());
-      var by = translated ? (JA ? tr : site + " " + T.trans) : site;
-      return (who ? who + T.colon : "") + "[" + tk("title", title.replace(/([\[\]])/g, "\\$1")) + "](" + url + ")" + T.sep + src + T.sep + by + T.sep + T.accessed + " " + tk("seen", todayISO) + (JA ? "" : "。");
+      var who = list.map(nm).join(W.and);
+      var pg = atPage ? W.page(atPage) : pages;
+      var wide = W === WORDS.en ? [" (", ")"] : ["（", "）"];
+      var src = out ? W.origIn + " " + tk("src", out) + wide[0] + tk("date", dateZh()) + (pg ? W.sep + tk("page", pg) : "") + wide[1] : tk("date", dateZh());
+      var by = asTrans ? (JA ? tr : site + " " + T.trans) : site;
+      return (who ? who + W.colon : "") + "[" + tk("title", titleIn().replace(/([\[\]])/g, "\\$1")) + "](" + url + ")" + W.sep + src + W.sep + by + W.sep + W.accessed + " " + tk("seen", todayISO) + W.stop;
     }
     // GB/T 7714-2015, electronic resource: 责任者. 题名[EB/OL]. 译者, 译. (发布日期)[引用日期]. 网址.
     var g = namesGBT(list);
-    return (g ? g + ". " : "") + ti + "[EB/OL]. " + (translated ? tr + ", " + (JA ? "訳" : "译") + ". " : "") + "[" + tk("seen", todayISO) + "]. " + url + ". " + origNote(atPage);
+    return (g ? g + ". " : "") + ti + "[EB/OL]. " + (asTrans ? tr + ", " + W.by + ". " : "") + "[" + tk("seen", todayISO) + "]. " + url + ". " + origNote(atPage);
   }
 
   function bibtex(list, url) {
     var key = "pokeamice:" + (D.date || "").replace(/-/g, "") + (D.slug ? "-" + String(D.slug).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 32) : "");
     var esc = function (s) { return String(s).replace(/([{}])/g, "\\$1"); };
-    var note = [];
-    if (outletFull) note.push(T.origIn + T.colon + tk("src", outletFull) + T.sep + tk("date", dateZh()) + (pages ? T.sep + tk("page", pages) : ""));
-    if (origTitle) note.push(T.origTitle + T.colon + tk("orig", origTitle));
-    if (translated) note.push((JA ? "訳" : "译") + T.colon + tk("by", translator));
-    if (D.proof === "draft" && !JA) note.push("初译待校");
+    var note = [], W = words(), out = outletIn();
+    if (out) note.push(W.origIn + W.colon + tk("src", out) + W.sep + tk("date", dateZh()) + (pages ? W.sep + tk("page", pages) : ""));
+    if (origTitle && !SAY) note.push(W.origTitle + W.colon + tk("orig", origTitle));
+    if (translated && !SAY) note.push(W.by + W.colon + tk("by", translator));
+    if (D.proof === "draft" && !JA && !SAY) note.push("初译待校");
     var f = [
-      ["author", list.map(function (p) { return "{" + tk("who", esc(p.name)) + "}"; }).join(" and ")],
-      ["title", "{" + tk("title", esc(title)) + "}"],
+      ["author", list.map(function (p) { return "{" + tk("who", esc(nameIn(p.name))) + "}"; }).join(" and ")],
+      ["title", "{" + tk("title", esc(titleIn())) + "}"],
       ["howpublished", tk("site", esc(D.site))],
       ["year", tk("date", String(dp[0] || ""))],
       ["month", D.dateApprox ? "" : tk("date", (MONTH[dp[1] - 1] || "").slice(0, 3).toLowerCase())],
       ["url", url],
       ["urldate", tk("seen", todayISO)],
-      ["note", esc(note.join("；"))],
-      ["language", JA ? "japanese" : "chinese"]
+      ["note", esc(note.join(W === WORDS.en ? "; " : "；"))],
+      ["language", BIB[SAY] || W.bib]
     ].filter(function (r) { return r[1]; });
     return "@misc{" + key + ",\n" + f.map(function (r) {
       var v = r[0] === "month" ? r[1] : "{" + r[1] + "}";
@@ -222,18 +283,20 @@
   var ROOT_SEL = "[data-cite-root], #parallel-reading, .ed-body, .ed-prose, .gf-director-post__content, .gf-legacy-post__body, .original-article__content, .page__content, .ed-article";
   var NOISE = "summary, button, .ed-orig-toggle, .ed-seg-copy, .cf-panel, .cf-inline-actions, .cf-header-bar, .parallel-text__note-popover, .ed-turn__who, rt, rp, script, style, noscript, [aria-hidden='true'], .cite-bar";
   var PSEUDO = /^(body|caption|note|image|title|──|—+|予想)$/i;
+  // a turn's two wordings
+  var TRANS_CELL = ".ed-trans, .parallel-text__cell--translation", ORIG_CELL = ".ed-orig, .parallel-text__cell--original", CELLS = TRANS_CELL + ", " + ORIG_CELL;
 
   function rootOf(node) {
     var el = node && (node.nodeType === 1 ? node : node.parentElement);
     return el && el.closest ? el.closest(ROOT_SEL) : null;
   }
   // a fragment as text, one line per block, without the toggles, note marks and speaker labels
-  function fragText(frag) {
-    Array.prototype.forEach.call(frag.querySelectorAll(NOISE), function (n) { n.remove(); });
+  function fragText(frag, keep) {
+    Array.prototype.forEach.call(frag.querySelectorAll(NOISE + ", [" + OFF + "]"), function (n) { n.remove(); });
     var out = "";
     (function walk(n) {
       for (var c = n.firstChild; c; c = c.nextSibling) {
-        if (c.nodeType === 3) out += c.nodeValue.replace(/\s+/g, " ");
+        if (c.nodeType === 3) out += c.nodeValue.replace(keep ? /[^\S\n]+/g : /\s+/g, " ");
         else if (c.nodeType === 1) {
           var tag = c.tagName;
           if (tag === "BR") { out += "\n"; continue; }
@@ -246,16 +309,87 @@
     })(frag);
     return out.split("\n").map(function (l) { return l.trim(); }).filter(Boolean).join("\n");
   }
+  /*
+    A selection takes in more than the reader sees. The "原文" view hides each turn's translation
+    and leaves it in the document; a language tab hides the other languages' panels; a closed
+    <details> keeps its text. A range dragged over two turns runs through all of it, so the words
+    are read as the page shows them: what is not laid out is not part of the passage.
+  */
+  var OFF = "data-cite-off";
+  function laidOut(el) {
+    if (el.checkVisibility) return el.checkVisibility() || getComputedStyle(el).display === "contents";
+    var up = el.parentElement;
+    return getComputedStyle(el).display !== "none" && !(up && up.tagName === "DETAILS" && !up.open && el.tagName !== "SUMMARY");
+  }
+  // the outermost elements of el that the range touches and the page does not show
+  function unseenIn(r, el) {
+    var out = [];
+    (function walk(n) {
+      for (var c = n.firstElementChild; c; c = c.nextElementSibling) {
+        if (!r.intersectsNode(c)) continue;
+        if (laidOut(c)) walk(c); else out.push(c);
+      }
+    })(el);
+    return out;
+  }
+  // a text typed line by line and shown so (white-space: pre-line - the staff blogs' originals): its
+  // line ends are the text's own, not the file's
+  function keepsLines(range, el) {
+    var at = range.startContainer.nodeType === 1 ? range.startContainer : range.startContainer.parentElement;
+    return /pre|break-spaces/.test(getComputedStyle(at && el.contains(at) ? at : el).whiteSpace);
+  }
+  // the text of r, all of it or only what is shown: the copy is taken with the hidden parts marked, and loses them
+  function rangeText(r, el, seen) {
+    var off = seen ? unseenIn(r, el) : [];
+    off.forEach(function (n) { n.setAttribute(OFF, ""); });
+    var frag = r.cloneContents();
+    off.forEach(function (n) { n.removeAttribute(OFF); });
+    return fragText(frag, keepsLines(r, el));
+  }
   function clipText(range, el) {
-    if (!range.intersectsNode(el)) return "";
+    if (!range.intersectsNode(el) || !(el.checkVisibility ? el.checkVisibility() : el.getClientRects().length)) return "";
     var r = document.createRange();
     r.selectNodeContents(el);
     if (range.compareBoundaryPoints(Range.START_TO_START, r) > 0) r.setStart(range.startContainer, range.startOffset);
     if (range.compareBoundaryPoints(Range.END_TO_END, r) < 0) r.setEnd(range.endContainer, range.endOffset);
     if (r.collapsed) return "";
-    return fragText(r.cloneContents());
+    return rangeText(r, el, true);
   }
-  function fullText(el) { var r = document.createRange(); r.selectNodeContents(el); return fragText(r.cloneContents()); }
+  // a whole cell: every word of it, shown or not (the other language of a turn is usually folded away), unless `seen`
+  function fullText(el, seen) { var r = document.createRange(); r.selectNodeContents(el); return rangeText(r, el, seen); }
+
+  /*
+    Which language a passage is in, and so how the card sets it. The page says it where it can -
+    lang on a turn's original, on a language panel - and the characters say it where the page
+    does not. A new language needs a line in WRITING (and a name in T.langs), nothing else.
+  */
+  var PAGE_LANG = primary(D.lang || document.documentElement.lang) || "zh";
+  function primary(tag) {
+    tag = String(tag || "").trim().toLowerCase();
+    var named = { japanese: "ja", english: "en", chinese: "zh", korean: "ko", french: "fr", german: "de", spanish: "es", italian: "it", "日本語": "ja", "日文": "ja", "日语": "ja", "英文": "en", "英语": "en", "英語": "en", "中文": "zh" };
+    return named[tag] || (/^[a-z]{2,3}(-|_|$)/.test(tag) ? tag.split(/[-_]/)[0] : "");
+  }
+  var KANA = /[\u3040-\u30ff]/, HANGUL = /[\uac00-\ud7af]/, HAN = /[\u3400-\u9fff]/, LETTERS = /[A-Za-z\u00c0-\u024f\u0370-\u03ff\u0400-\u04ff]/;
+  // {lang: "ja", script: "ja" | "hans" | "hant" | "ko" | "latin"}
+  // `hint`: the language the entry names for its original, when the passage is one
+  function writingOf(cell, text, hint, sure) {
+    var el = cell && cell.closest ? cell.closest("[lang]") : null;
+    var tag = el && el !== document.documentElement && el !== document.body ? el.getAttribute("lang") : "";
+    var lang = primary(tag), cjk = KANA.test(text) || HAN.test(text) || HANGUL.test(text);
+    // a label the words contradict (an English credit in a Japanese column) gives way to the words
+    if (lang && !sure && /^(ja|zh|ko)$/.test(lang) !== cjk && (cjk || LETTERS.test(text))) lang = "";
+    if (!lang) {
+      var h = primary(hint), mine = /^(ja|zh)$/.test(PAGE_LANG) ? PAGE_LANG : "ja";
+      tag = "";
+      if (KANA.test(text)) lang = "ja";
+      else if (HANGUL.test(text)) lang = "ko";
+      else if (HAN.test(text)) { lang = /^(ja|zh)$/.test(h) ? h : mine; tag = lang === h ? hint : document.documentElement.lang; } // Han alone: the entry's word for it, else the page's
+      else if (LETTERS.test(text)) lang = h && !/^(ja|zh|ko)$/.test(h) ? h : "en";
+      else lang = PAGE_LANG;
+    }
+    var script = lang === "ja" ? "ja" : lang === "ko" ? "ko" : lang !== "zh" ? "latin" : /hant|[-_](tw|hk|mo)\b/i.test(tag) ? "hant" : "hans";
+    return { lang: lang, script: script };
+  }
   function speakerOf(block) {
     var s = clean(block.getAttribute("data-speaker"));
     return s && !PSEUDO.test(s) ? s : "";
@@ -354,7 +488,7 @@
   function cuts(p, cell) {
     p.head = p.tail = false;
     if (!cell || !p.text) return p;
-    var full = clean(fullText(cell)), t = clean(p.text), at = full.indexOf(t);
+    var full = clean(fullText(cell, true)), t = clean(p.text), at = full.indexOf(t);
     if (at > 0) p.head = !SENT_END.test(full.slice(0, at).trim());
     if (at >= 0 && at + t.length < full.length) p.tail = !SENT_END.test(t);
     return p;
@@ -367,30 +501,50 @@
       return range.intersectsNode(b) && !b.parentElement.closest("[id^='segment-']");
     });
     var parts = [];
-    var lang = "translation";
     if (blocks.length) {
+      /*
+        A turn holds its translation and its original, and the view decides which of them shows.
+        The passage is what the reader took of what shows: turn by turn the translation, else the
+        original - the "原文" view, or a turn whose original was unfolded and selected. A selection
+        that begins and ends in originals (the right-hand column of the side-by-side view) is the
+        original all the way, though it runs over the translations between them.
+      */
+      var ends = [range.startContainer, range.endContainer].map(function (n) { return (n.nodeType === 1 ? n : n.parentElement).closest(CELLS); });
+      var side = ends[0] && ends[0].matches(ORIG_CELL) && ends[1] && ends[1].matches(ORIG_CELL) ? ORIG_CELL : TRANS_CELL;
       blocks.forEach(function (b) {
         // a numbered prose paragraph (see paragraphLinks) is its own cell, not a turn
-        var cell = b.classList.contains("prose-segment-block") ? b : b.querySelector(".ed-trans, .parallel-text__cell--translation");
-        var text = cell ? clipText(range, cell) : "";
-        parts.push(cuts({ text: text, speaker: speakerOf(b), q: isQuestion(b), block: b, cell: cell }, cell));
-      });
-      // the original view hides the translation: quote what the reader actually selected
-      if (!parts.some(function (p) { return p.text; })) {
-        lang = "original";
-        parts.forEach(function (p) {
-          var cell = p.block.querySelector(".ed-orig, .parallel-text__cell--original");
-          p.cell = cell || p.block;
-          p.text = clipText(range, p.cell);
-          cuts(p, p.cell);
+        var prose = b.classList.contains("prose-segment-block"), cell = null, text = "";
+        (prose ? [b] : [side, side === ORIG_CELL ? TRANS_CELL : ORIG_CELL]).some(function (c) {
+          cell = prose ? c : b.querySelector(c);
+          text = cell ? clipText(range, cell) : "";
+          return text;
         });
+        var orig = !!text && !prose && cell.matches(ORIG_CELL);
+        parts.push(cuts({ text: text, speaker: speakerOf(b), q: isQuestion(b), block: b, cell: cell, orig: orig }, cell));
+      });
+      // turns that are neither (a scan's untranslated lines): as they stand
+      if (!parts.some(function (p) { return p.text; })) {
+        parts.forEach(function (p) { p.cell = p.block; p.text = clipText(range, p.block); p.orig = true; cuts(p, p.cell); });
       }
     } else {
       var t = clipText(range, root);
-      if (t) parts.push(cuts({ text: t, speaker: "", q: false, block: null, cell: root }, null));
+      if (t) parts.push(cuts({ text: t, speaker: "", q: false, block: null, cell: (range.startContainer.nodeType === 1 ? range.startContainer : range.startContainer.parentElement) || root, orig: false }, null));
     }
     parts = parts.filter(function (p) { return p.text; });
     if (!parts.length) return null;
+    // the language of each part; a page with no turns shows its original in a panel of its own (the director's blog)
+    var origLang = primary(D.origLang);
+    parts.forEach(function (p) {
+      // a translation is in the language its cell names, whatever a few words of it look like
+      var w = writingOf(p.cell, p.text, p.orig ? D.origLang : "", !p.orig && !!p.block && p.cell.matches(TRANS_CELL));
+      p.lang = w.lang;
+      p.script = w.script;
+      if (!p.orig && w.lang !== PAGE_LANG && (!origLang || origLang === w.lang)) p.orig = true;
+      p.typed = keepsLines(range, p.cell);
+      if (!p.block) p.cell = root;
+    });
+    // "translation": the page's own language throughout; "original": the original throughout; else "mixed"
+    var lang = parts.every(function (p) { return p.lang === PAGE_LANG && !p.orig; }) ? "translation" : parts.every(function (p) { return p.orig; }) ? "original" : "mixed";
     // the pictures the selection runs over, each where it stands in the passage
     var shots = picturesIn(range, scope);
     if (shots.length) placePictures(range, parts, shots);
@@ -404,9 +558,11 @@
       var chap = firstAnswer.block.closest(".ed-chapter");
       var qb = chap && chap.querySelector(".ed-turn--question");
       if (qb && qb !== firstAnswer.block && (qb.compareDocumentPosition(firstAnswer.block) & Node.DOCUMENT_POSITION_FOLLOWING)) {
-        var qc = qb.querySelector(".ed-trans");
+        // in the language of the answer
+        var qc = (firstAnswer.orig && qb.querySelector(".ed-orig")) || qb.querySelector(".ed-trans");
         var qt = qc ? fullText(qc) : "";
-        if (qt) context = { text: qt, speaker: speakerOf(qb) || interviewer };
+        var qw = qt ? writingOf(qc, qt, qc.matches(ORIG_CELL) ? D.origLang : "", !qc.matches(ORIG_CELL)) : null;
+        if (qt) context = { text: qt, speaker: speakerOf(qb) || interviewer, script: qw.script, lang: qc.matches(ORIG_CELL) && qw.lang !== PAGE_LANG ? qw.lang : "" };
       }
     }
     // the printed page, where the scan says which one it is
@@ -415,56 +571,92 @@
       var lab = D.pageLabels[first.getAttribute("data-scan-page-index")];
       if (lab) page = String(lab);
     }
-    // the original wording of the turns touched (whole turns: a partial selection cannot be mapped)
-    var original = "", partial = false;
-    if (lang === "translation") {
+    // the same turns in their other wording - the original of a translation, the translation of an
+    // original (whole turns: a partial selection cannot be mapped)
+    var original = "", partial = false, otherScript = "";
+    if (lang !== "mixed") {
+      var mine = lang === "original" ? ".ed-orig" : ".ed-trans", theirs = lang === "original" ? ".ed-trans" : ".ed-orig";
       parts.forEach(function (p) {
         if (!p.block) return;
-        var oc = p.block.querySelector(".ed-orig");
+        var oc = p.block.querySelector(theirs);
         if (!oc) return;
         var ot = fullText(oc);
         if (!ot) return;
-        var tc = p.block.querySelector(".ed-trans");
+        var tc = p.block.querySelector(mine);
         if (tc && clean(fullText(tc)) !== clean(p.text)) partial = true;
         original += (original ? "\n" : "") + ot;
+        if (!otherScript) otherScript = writingOf(oc, ot, lang === "original" ? "" : D.origLang, lang === "original").script;
       });
     }
     var speakers = [];
     parts.forEach(function (p) { if (!p.q && p.speaker && speakers.indexOf(p.speaker) < 0) speakers.push(p.speaker); });
     return {
       parts: parts, speakers: speakers, anchor: anchor, context: context, page: page, lang: lang,
-      original: original, originalPartial: partial, pics: shots,
+      original: original, originalPartial: partial, otherScript: otherScript, pics: shots,
       hasBlocks: blocks.some(function (b) { return !b.classList.contains("prose-segment-block"); })
     };
   }
 
   // marks: an ellipsis where the passage starts or stops inside a sentence (the card; a copy keeps the reader's own selection)
+  // A typist's line ends inside a sentence (the director's blog in English is broken every eight
+  // words or so) are run together again for the card: a line goes on into the next when the next
+  // begins in lower case, or when it does not itself end a sentence.
+  function rejoin(text) {
+    return text.split("\n").reduce(function (out, l) {
+      var prev = out[out.length - 1];
+      if (prev !== undefined && (/^[a-z\u00df-\u00ff]/.test(l) || !/[.!?…:)\]”"’']$/.test(prev))) out[out.length - 1] = prev + " " + l;
+      else out.push(l);
+      return out;
+    }, []).join("\n");
+  }
   function turns(q, marks) {
     var multi = q.parts.some(function (p) { return p.q; }) || q.speakers.length > 1;
     var last = q.parts.length - 1, prev = null;
     return q.parts.map(function (p, i) {
       var who = p.q ? (p.speaker || interviewer || T.q) : p.speaker;
-      var t = p.text;
+      var joined = marks && p.typed && (p.script === "latin" || p.script === "ko");
+      var t = joined ? rejoin(p.text) : p.text;
       // with pictures in the part, the same text in the pieces the pictures part it into
-      var flow = p.flow ? p.flow.map(function (f) { return f.pics ? f : { text: f.text }; }) : null;
+      var flow = p.flow ? p.flow.map(function (f) { return f.pics ? f : { text: joined ? rejoin(f.text) : f.text }; }) : null;
       var words = flow ? flow.filter(function (f) { return !f.pics; }) : [];
-      if (marks && i === 0 && p.head) { t = "……" + t; if (words.length) words[0].text = "……" + words[0].text; }
+      // six dots between Han characters; one ellipsis and a space between words
+      var worded = p.script === "latin" || p.script === "ko", pre = worded ? "… " : "……", post = worded ? " …" : "……";
+      if (marks && i === 0 && p.head) { t = pre + t; if (words.length) words[0].text = pre + words[0].text; }
       if (marks && i === last && p.tail) {
-        t = t.replace(/[，、,;；:：\s]+$/, "") + "……";
-        if (words.length) words[words.length - 1].text = words[words.length - 1].text.replace(/[，、,;；:：\s]+$/, "") + "……";
+        t = t.replace(/[，、,;；:：\s]+$/, "") + post;
+        if (words.length) words[words.length - 1].text = words[words.length - 1].text.replace(/[，、,;；:：\s]+$/, "") + post;
       }
       var label = multi && who && who !== prev ? who : "";
       prev = who;
-      return { label: label, text: t, flow: flow };
+      // `label` is the page's name for the speaker (the key to the portrait and the post); `shown` is
+      // that name in the language of the turn
+      var lang = p.orig && p.lang !== PAGE_LANG ? p.lang : "";
+      var shown = !label ? "" : p.q && !p.speaker && !interviewer ? words(lang).q : nameIn(label, lang);
+      return { label: label, shown: shown, lang: lang, text: t, flow: flow };
     });
   }
+  // what the passage is, for the line beside the site's name: the site's translation, or the
+  // original and the language it is in
+  function wordingOf(q, both) {
+    var out = [];
+    q.parts.forEach(function (p) {
+      var name = T.langs[p.lang] || "";
+      var l = p.orig ? name + T.original : p.lang !== PAGE_LANG ? name : !JA && translated ? T.trans : "";
+      if (l && out.indexOf(l) < 0) out.push(l);
+    });
+    // an original with the site's translation set under it
+    if (both && q.lang === "original" && q.original && !JA && translated) out.push(T.trans);
+    return out.join(" · ");
+  }
   function quoteBody(q, marks) {
-    return turns(q, marks).map(function (t) { return (t.label ? t.label + T.colon : "") + t.text; }).join("\n\n");
+    return speak(tongueOf(q), function () {
+      return turns(q, marks).map(function (t) { return (t.label ? t.shown + words(t.lang).colon : "") + t.text; }).join("\n\n");
+    });
   }
   // who the passage is attributed to: the turns' speakers; narration is the outlet's; a page with no turns is its author's
   function quoteWho(q) {
-    if (q.hasBlocks) return q.speakers.map(function (s) { return { name: s, role: roleAt(s) }; });
-    return people.map(function (p) { return { name: p.name, role: p.role || roleAt(p.name) }; });
+    if (q.hasBlocks) return q.speakers.map(function (s) { return { name: s, role: roleIn(s) }; });
+    return people.map(function (p) { return { name: p.name, role: SAY ? roleIn(p.name) : p.role || roleAt(p.name) }; });
   }
   // the address a reader shares: the short link (/s/<code>, _plugins/short_links.rb) unless they
   // asked for the full one; its page turns #8 into #segment-8 and #p2 into #scan-page-2
@@ -475,15 +667,19 @@
   }
   function quoteUrl(q) { return link(q.anchor ? "#" + q.anchor : ""); }
   function attribution(q) {
-    var who = quoteWho(q).map(function (p) { return p.name; }).join(JA ? "・" : "、");
-    var where = [outletFull || D.site, dateZh()].filter(Boolean).join(T.sep) + (q.page ? T.sep + T.page(q.page) : "");
-    return "——" + (who ? who + (where ? "｜" + where : "") : where);
+    return speak(tongueOf(q), function () {
+      var W = words(), who = quoteWho(q).map(function (p) { return nameIn(p.name); }).join(W.and);
+      var where = [outletIn() || D.site, dateZh()].filter(Boolean).join(W.sep) + (q.page ? W.sep + W.page(q.page) : "");
+      return "——" + (who ? who + (where ? "｜" + where : "") : where);
+    });
   }
   function compose(q, style) {
     var body = quoteBody(q);
     var url = quoteUrl(q);
     var line = attribution(q);
-    var reference = style === "link" ? title + " · " + D.site + "\n" + url : ref(style === "bibtex" ? "gbt" : style, url, q.page);
+    var reference = speak(tongueOf(q), function () {
+      return style === "link" ? titleIn() + " · " + D.site + "\n" + url : ref(style === "bibtex" ? "gbt" : style, url, q.page);
+    });
     var text = body + "\n\n" + line + "\n" + reference;
     var esc = function (s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); };
     var html = "<blockquote>" + body.split(/\n+/).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</blockquote>" +
@@ -879,10 +1075,12 @@
     var q = dlgQuote;
     var url = q ? quoteUrl(q) : articleUrl();
     var at = q ? q.page : (pin ? pin.page : "");
-    STYLES.forEach(function (s) {
-      refPlain[s[0]] = ref(s[0], url, at);
-      MARK = true;
-      try { refMarked[s[0]] = ref(s[0], url, at); } finally { MARK = false; }
+    speak(q ? tongueOf(q) : viewLang(), function () {
+      STYLES.forEach(function (s) {
+        refPlain[s[0]] = ref(s[0], url, at);
+        MARK = true;
+        try { refMarked[s[0]] = ref(s[0], url, at); } finally { MARK = false; }
+      });
     });
     var pl = dlg.querySelector(".cite-dlg__pin");
     pl.hidden = !!q || !pin;
@@ -990,7 +1188,9 @@
     dlg.style.transform = dlg.style.transition = "";
     if (q) {
       dlg.querySelector("[data-opt='q']").hidden = !q.context;
-      dlg.querySelector("[data-opt='orig']").hidden = !q.original;
+      var other = dlg.querySelector("[data-opt='orig']"); // the same turns' other wording
+      other.hidden = !q.original;
+      other.textContent = q.lang === "original" ? T.translation : T.original;
       var stage = dlg.querySelector(".cite-card__stage");
       stage.classList.add("is-empty");
       dlg.querySelector(".cite-card__img").removeAttribute("src");
@@ -1181,9 +1381,24 @@
     phone width. Only a Latin original keeps a serif.
   */
   var SANS_JA = '"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","YuGothic","Meiryo","Noto Sans JP","Noto Sans CJK JP",sans-serif';
-  var SANS = JA ? SANS_JA : '"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC",sans-serif';
-  var LATIN = /^en|^fr|^de|^es|^it/i.test(D.origLang || "");
-  var ORIG_FACE = LATIN ? 'Georgia,"Times New Roman",serif' : SANS_JA;
+  var SANS_SC = '"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC",sans-serif';
+  var SANS = JA ? SANS_JA : SANS_SC; // the card's own words: names, dates, the source
+  /*
+    How a passage is set, by the language it is in (writingOf): the face, how far a paragraph
+    stands in from the margin (two characters in Chinese, one in Japanese and Korean, none between
+    words), the weight, and the marks around it - corner brackets among Han characters, since such
+    a passage often holds “ ” of its own; “ ” around words. A language not listed here is set as
+    `latin` is; give it a line of its own when it needs one.
+  */
+  var WRITING = {
+    hans: { face: SANS_SC, em: 2, weight: "500", marks: ["「", "」"], inner: ["『", "』"] },
+    hant: { face: '"PingFang TC","Hiragino Sans CNS","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC","Source Han Sans TC",sans-serif', em: 2, weight: "500", marks: ["「", "」"], inner: ["『", "』"] },
+    ja: { face: SANS_JA, em: 1, weight: "500", marks: ["「", "」"], inner: ["『", "』"] },
+    ko: { face: '"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif', em: 1, weight: "500", marks: ["“", "”"], worded: true },
+    latin: { face: 'Georgia,"Times New Roman",serif', em: 0, weight: "400", marks: ["“", "”"], worded: true }
+  };
+  var PAGE_WRITING = WRITING[JA ? "ja" : writingOf(null, "", "").script] || WRITING.hans;
+  function setting(script) { return WRITING[script] || PAGE_WRITING; }
   var NO_START = /^[、。，．,.;；:：!！?？)）\]］}｝」』】〉》〕”’…‥ー々〻ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ·・%％]/;
   var NO_END = /[（(\[［{｛「『【〈《〔“‘]+$/;
   var logoImg = null;
@@ -1191,7 +1406,7 @@
   function wrap(ctx, text, maxW0, indent) {
     var lines = [];
     String(text).split("\n").forEach(function (para, pi) {
-      var toks = para.match(/[A-Za-z0-9À-ɏͰ-ϿЀ-ӿ][A-Za-z0-9À-ɏͰ-ϿЀ-ӿ'’\-_.:\/%&?=#~+]*|\s+|[\s\S]/g) || [];
+      var toks = para.match(/[A-Za-z0-9À-ɏͰ-ϿЀ-ӿ가-힯][A-Za-z0-9À-ɏͰ-ϿЀ-ӿ가-힯'’\-_.:\/%&?=#~+]*|\s+|[\s\S]/g) || [];
       var line = "", from = lines.length;
       function room() { return maxW0 - (indent && lines.length === from ? indent : 0); }
       toks.forEach(function (tok) {
@@ -1388,8 +1603,13 @@
       3. the site, in one small line. The address and its QR code can be left out: some
          platforms hold back a picture that carries a link.
   */
-  function layoutCard(ctx, q, o) {
+  function layoutCard(ctx, q, o) { return speak(tongueOf(q), function () { return layCard(ctx, q, o); }); }
+  // the card's own words - names, posts, the publication - in a face that has their characters:
+  // a Japanese name in a Chinese face comes out in Chinese shapes
+  function labelFace(script) { return script === "ja" || script === "hant" || script === "ko" ? setting(script).face : SANS; }
+  function layCard(ctx, q, o) {
     var W = 1080, P = 84, ops = [], y = 92, tw = W - P * 2;
+    var UI = SAY ? labelFace(q.parts[0].script) : SANS;
     var C = o.dark
       ? { bg: "#14171c", panel: "#1e232a", ink: "#f4f5f7", soft: "#b9bfc8", faint: "#8b929c", rule: "#323944", mark: "#ff8a4c" }
       : { bg: "#fdfcfa", panel: "#f0ede6", ink: "#14171c", soft: "#4b535e", faint: "#676e78", rule: "#dcd7cb", mark: "#e8590c" };
@@ -1426,15 +1646,20 @@
 
     /* 1. the passage: as large as its length allows */
     // a sans of medium weight: the hairlines of a Song face break up when the card is shown at phone width
-    var orig = q.lang === "original", face = orig ? ORIG_FACE : SANS;
+    // each turn in the setting of its own language (WRITING): a passage can be the translation, the
+    // original, or one after the other
+    var sets = q.parts.map(function (p) { return setting(p.script); });
     var SIZES = [[66, 3], [58, 5], [50, 8], [44, 12], [38, 16], [34, 24]], qs, rows, n;
-    function fontOf(asked) { return (asked || (orig && LATIN) ? "400 " : "500 ") + qs + "px " + face; }
-    // every paragraph stands in from the margin, as Chinese is set (two characters; one in Japanese)
-    var EM = orig && LATIN ? 0 : JA || orig ? 1 : 2;
-    // 「 」 rather than “ ”: the passage often holds “ ” of its own
-    function marksFor(str) { return orig && LATIN ? ["“", "”"] : /「/.test(str) ? ["『", "』"] : ["「", "」"]; }
-    ctx.font = "500 50px " + face;
-    var dots = !orig && ctx.measureText("…").actualBoundingBoxAscent < 14 && ctx.measureText("⋯").actualBoundingBoxAscent > 14; // … drawn on the baseline
+    function fontOf(k, asked) { return (asked ? "400" : sets[k].weight) + " " + qs + "px " + sets[k].face; }
+    function marksFor(k, str) { var w = sets[k]; return w.inner && str.indexOf(w.marks[0]) >= 0 ? w.inner : w.marks; }
+    // a translation whose face draws … on the baseline has it raised to the middle of the line
+    var dotted = {};
+    function dots(k) {
+      var f = sets[k].face;
+      if (q.parts[k].orig || sets[k].worded) return false;
+      if (!(f in dotted)) { ctx.font = "500 50px " + f; dotted[f] = ctx.measureText("…").actualBoundingBoxAscent < 14 && ctx.measureText("⋯").actualBoundingBoxAscent > 14; }
+      return dotted[f];
+    }
     // one paragraph may be narrowed for a fuller last line; several have to share a right edge, so
     // there only a stray character or two is pulled down
     /*
@@ -1481,18 +1706,18 @@
         function shots(f) { f.pics.forEach(function (row) { rows.push({ pic: row }); n += 2; }); }
         var lead = flows[k][0].lead ? flows[k][0] : null;
         if (lead) shots(lead);
-        if (t.label) rows.push({ label: t.label });
-        var asked = q.parts[k].q, m = asked ? null : marksFor(t.text), from = rows.length;
-        ctx.font = fontOf(asked);
+        if (t.label) rows.push({ label: t.label, shown: t.shown, lang: t.lang, k: k });
+        var asked = q.parts[k].q, m = asked ? null : marksFor(k, t.text), from = rows.length, EM = sets[k].em, mid = dots(k);
+        ctx.font = fontOf(k, asked);
         flows[k].forEach(function (f) {
           if (f === lead) return;
           if (f.pics) { shots(f); return; }
-          var said = dots ? f.text.replace(/…/g, "⋯") : f.text, ls = wrapEven(ctx, said, tw, qs * EM, paras ? qs * 3.2 : 0);
+          var said = mid ? f.text.replace(/…/g, "⋯") : f.text, ls = wrapEven(ctx, said, tw, qs * EM, paras ? qs * 3.2 : 0);
           var stand = paras || ls.length > 1; // a line on its own has nothing to stand in from
           if (!stand) ls = wrapEven(ctx, said, tw);
           ls.forEach(function (l, at) {
             if (l === null) { rows.push(null); return; }
-            rows.push({ line: l, q: asked, m: m, ind: stand && (!at || ls[at - 1] === null) });
+            rows.push({ line: l, q: asked, m: m, k: k, ind: stand && (!at || ls[at - 1] === null) });
             n++;
           });
         });
@@ -1508,7 +1733,7 @@
     }
     // nothing trails the last words of a passage that was cut short, a picture included
     while (kept.length && (!kept[kept.length - 1] || kept[kept.length - 1].label || (cut && kept[kept.length - 1].pic))) kept.pop();
-    if (cut && kept.length) { var end = kept[kept.length - 1]; end.line = end.line.replace(/[\s、，。,.]*.{0,2}$/, "") + (dots ? "⋯⋯" : "……"); end.after = end.m && end.m[1]; }
+    if (cut && kept.length) { var end = kept[kept.length - 1]; end.line = sets[end.k].worded ? end.line.replace(/[\s,.;:]*\S*$/, "") + " …" : end.line.replace(/[\s、，。,.]*.{0,2}$/, "") + (dots(end.k) ? "⋯⋯" : "……"); end.after = end.m && end.m[1]; }
 
     // a landscape cover opens the card, lower over a long passage
     var fit = cover ? coverFit(cover) : "", cw = 0, ch = 0;
@@ -1526,8 +1751,9 @@
 
     // the question it answered
     if (o.q && q.context) {
-      text((q.context.speaker || T.q).toUpperCase(), P, y + 22, "600 22px " + SANS, C.faint);
-      y = put(lines(q.context.text, "400 28px " + SANS, tw, 4), P, y + 36, "400 28px " + SANS, 28, 1.55, C.soft) + 36;
+      var ASKED = "400 28px " + setting(q.context.script).face, cl = q.context.lang || "";
+      text((q.context.speaker ? nameIn(q.context.speaker, cl) : words(cl).q).toUpperCase(), P, y + 22, "600 22px " + (cl ? labelFace(q.context.script) : SANS), C.faint);
+      y = put(lines(q.context.text, ASKED, tw, 4), P, y + 36, ASKED, 28, 1.55, C.soft) + 36;
     }
 
     var lh = qs >= 54 ? 1.5 : 1.62, CAPTION = "400 22px " + SANS;
@@ -1561,26 +1787,28 @@
       if (r.label) {
         var f = faces[r.label], s = 64;
         if (f) portrait(f, P, y, s);
-        var tx = f ? P + s + 24 : P, ty = f ? y + s / 2 + 10 : y + 24, LABEL = "600 26px " + SANS, WAS = "400 22px " + SANS;
-        text(r.label, tx, ty, LABEL, f || q.speakers.indexOf(r.label) >= 0 ? C.soft : C.faint);
+        var lf = r.lang ? labelFace(q.parts[r.k].script) : SANS;
+        var tx = f ? P + s + 24 : P, ty = f ? y + s / 2 + 10 : y + 24, LABEL = "600 26px " + lf, WAS = "400 22px " + lf;
+        text(r.shown, tx, ty, LABEL, f || q.speakers.indexOf(r.label) >= 0 ? C.soft : C.faint);
         ctx.font = LABEL;
-        tx += ctx.measureText(r.label).width + 18;
-        var was = roleAt(r.label);
+        tx += ctx.measureText(r.shown).width + 18;
+        var was = roleIn(r.label, r.lang);
         if (was) text(lines(was, WAS, W - P - tx, 1)[0] || "", tx, ty, WAS, C.faint);
         y += f ? s + 12 : 38;
         return;
       }
-      setLine(ctx, ops, r.line, P + (r.ind ? qs * EM : 0), y + qs, fontOf(r.q), qs, r.q ? C.soft : C.ink, r.before, r.after, C.mark);
+      setLine(ctx, ops, r.line, P + (r.ind ? qs * sets[r.k].em : 0), y + qs, fontOf(r.k, r.q), qs, r.q ? C.soft : C.ink, r.before, r.after, C.mark);
       y += qs * lh;
     });
     if (!(kept.length && kept[kept.length - 1].pic)) y -= qs * (lh - 1.2);
-    if (cut) { text(T.excerpt, W - P, y + 26, "500 22px " + SANS, C.faint, "right"); y += 30; }
+    if (cut) { text(words().excerpt, W - P, y + 26, "500 22px " + UI, C.faint, "right"); y += 30; }
 
-    // the original wording
+    // the other wording: the original under a translation, the translation under an original
     if (o.orig && q.original) {
+      var rev = q.lang === "original", OTHER = "400 27px " + setting(q.otherScript).face;
       y += 40;
-      text(q.originalPartial ? T.wholeTurn : T.original, P, y + 20, "600 20px " + SANS, C.faint);
-      y = put(lines(q.original, "400 27px " + ORIG_FACE, tw, 8), P, y + 34, "400 27px " + ORIG_FACE, 27, 1.6, C.soft);
+      text(rev ? (q.originalPartial ? T.wholeTrans : T.translation) : (q.originalPartial ? T.wholeTurn : T.original), P, y + 20, "600 20px " + SANS, C.faint);
+      y = put(lines(q.original, OTHER, tw, 8), P, y + 34, OTHER, 27, 1.6, C.soft);
     }
 
     // whoever said it
@@ -1593,8 +1821,8 @@
         ims.forEach(function (im) { var f = faceSize(im, each); portrait(im, P + fw, y, f); fw += f + 14; fh = Math.max(fh, f); });
         fw += 16;
       }
-      var one = who.length === 1, NAME = "600 " + (one ? 36 : 30) + "px " + SANS, ROLE = "400 24px " + SANS;
-      var nl = lines(who.map(function (p) { return p.name; }).join(JA ? "・" : "、"), NAME, beside - fw, 3);
+      var one = who.length === 1, NAME = "600 " + (one ? 36 : 30) + "px " + UI, ROLE = "400 24px " + UI;
+      var nl = lines(who.map(function (p) { return nameIn(p.name); }).join(words().and), NAME, beside - fw, 3);
       var rl = one && who[0].role ? lines(who[0].role, ROLE, beside - fw, 2) : [];
       var nh = nl.length * (one ? 48 : 42) + (rl.length ? 4 + rl.length * 34 : 0);
       var ny = put(nl, P + fw, y + Math.max(0, (fh - nh) / 2), NAME, one ? 36 : 30, one ? 48 / 36 : 1.4, C.ink);
@@ -1606,11 +1834,18 @@
     var panel = y + (byTop ? 48 : 64), ground = ["r", 0, panel, W, 0, C.panel];
     ops.push(ground);
     y = panel + 46;
-    var TITLE = "600 28px " + SANS, SRC = "400 23px " + SANS, ORIG = "400 21px " + SANS;
-    var tl = lines(title, TITLE, beside, 4);
-    var sl = lines([outletFull, q.page ? T.page(q.page) : ""].filter(Boolean).join(" · "), SRC, beside, 2);
-    var ol = origTitle ? lines(origTitle, ORIG, beside, 3) : [];
-    var year = String(dp[0] || ""), rest = dp[1] ? (JA ? "年" + dp[1] + "月" + dp[2] + "日" : " 年 " + dp[1] + " 月 " + dp[2] + " 日") + (D.dateApprox ? "以前" : "") : "";
+    // an original is quoted under its own title and dated as its language dates: the site's title
+    // for it goes to the small line where the original title otherwise stands
+    var own = q.lang === "original", back = own && !!origTitle, was = own ? q.parts[0].script : JA ? "ja" : "hans";
+    var TITLE = "600 28px " + (back ? setting(writingOf(null, origTitle, D.origLang).script).face : SANS), SRC = "400 23px " + UI, ORIG = "400 21px " + SANS;
+    var tl = lines(back ? origTitle : title, TITLE, beside, 4);
+    var sl = lines([outletIn(), q.page ? words().page(q.page) : ""].filter(Boolean).join(" · "), SRC, beside, 2);
+    var ol = origTitle ? lines(back ? title : origTitle, ORIG, beside, 3) : [];
+    var year = String(dp[0] || ""), rest = !dp[1] ? ""
+      : was === "ja" ? "年" + dp[1] + "月" + dp[2] + "日" + (D.dateApprox ? "以前" : "")
+      : was === "ko" ? "년 " + dp[1] + "월 " + dp[2] + "일" + (D.dateApprox ? " 이전" : "")
+      : was === "latin" ? " " + MONTH[dp[1] - 1] + " " + dp[2] + (D.dateApprox ? " or earlier" : "")
+      : " 年 " + dp[1] + " 月 " + dp[2] + " 日" + (D.dateApprox ? "以前" : "");
     var sh = 62 + tl.length * 41 + 8 + sl.length * 35 + (ol.length ? 2 + ol.length * 32 : 0);
     var sy = y;
     if (ch) {
@@ -1629,7 +1864,7 @@
     var YEAR = "700 46px " + SANS;
     text(year, P, sy + 38, YEAR, C.ink);
     ctx.font = YEAR;
-    text(rest, P + ctx.measureText(year).width + (JA ? 6 : 0), sy + 38, SRC, C.soft);
+    text(rest, P + ctx.measureText(year).width + (was === "ja" ? 6 : was === "latin" ? 4 : 0), sy + 38, SRC, C.soft);
     sy = put(tl, P, sy + 62, TITLE, 28, 41 / 28, C.ink) + 8;
     sy = put(sl, P, sy, SRC, 23, 35 / 23, C.soft);
     if (ol.length) put(ol, P, sy + 2, ORIG, 21, 32 / 21, C.faint);
@@ -1650,7 +1885,8 @@
     ctx.font = NAMEF;
     var nameW = ctx.measureText(D.site).width;
     text(D.site, lx, by + 31, NAMEF, C.ink);
-    if (!JA && translated) text(T.trans, lx + nameW + 16, by + 30, BYF, C.faint);
+    var wording = wordingOf(q, o.orig); // 中译, or 日文原文
+    if (wording) text(wording, lx + nameW + 16, by + 30, BYF, C.faint);
     put(under, lx, by + 44, BYF, 21, 28 / 21, C.faint);
     if (qm) ops.push(["qr", qm, W - P - qrS, row + (rh - qrS) / 2, qrS]);
     y = row + Math.max(rh, bh2);
@@ -1937,7 +2173,7 @@
     if (!t) return;
     if (t.closest("[data-cite-open]")) { e.preventDefault(); openDialog(null); return; }
     if (t.closest("[data-cite-copy]")) {
-      copyText(ref(defaultStyle(), articleUrl(), pin ? pin.page : "")).then(function () { toast(T.refCopied); tick(); }, failed);
+      copyText(speak(viewLang(), function () { return ref(defaultStyle(), articleUrl(), pin ? pin.page : ""); })).then(function () { toast(T.refCopied); tick(); }, failed);
       return;
     }
     if (t.closest("[data-errata-copy]")) {
