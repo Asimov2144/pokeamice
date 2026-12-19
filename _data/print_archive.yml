@@ -1,0 +1,2765 @@
+# 由 tools/build-print-archive.py 自动生成，请勿手改；书籍书目源在 _data/books_catalog.yml
+stats:
+  books_total: 30
+  books_scan: 14
+  books_source: 3
+  books_biblio: 8
+  books_wanted: 5
+  book_direct_posts: 26
+  book_mentions: 51
+  magazines_total: 14
+  issues_total: 91
+  issues_scan: 40
+  issues_text: 15
+  issues_wanted: 25
+  issues_candidate: 11
+  mag_posts: 84
+shelves:
+- key: monographs
+  name: 开发思想、传记与行业史
+  en: Monographs & History
+  blurb: 主创个人游戏设计论、同人志历史原点、GAME FREAK 社史与商业纪实、官方人物传记漫画及世界观小说。版权单行本仅收录公开书目、结构索引与站内关联访谈，不搬运全书正文或扫描页图。
+  books:
+  - id: shin-game-design-1996
+    shelf: monographs
+    title: '新ゲームデザイン : TVゲーム制作のための発想法'
+    title_zh: 新游戏设计：电视游戏制作的发想法
+    author: 田尻智 著
+    publisher: エニックス（Enix）
+    date: 1996-01
+    status: source
+    summary: 田尻智在《宝可梦 红·绿》发售前夕（1995 年末–1996 年 1 月）由 Enix 出版的游戏设计方法论专著。全书分两部：第一部剖析硬件制约、题材与动机、游戏设计深渊、类型定义、画面与音乐角色；第二部结合 GAME FREAK 早期作品（《Quinty》《耀西的蛋》《马力欧与瓦力欧》《脉冲超人》等）及发售前夕的《宝可梦》谈一线制作实践。版权书不在本站转载正文与页图，仅做公开书目档案、官方阅览导引及站内关联访谈索引。
+    people:
+    - 田尻智
+    - 杉森建
+    works:
+    - 宝可梦 红·绿
+    - Quinty
+    posts:
+    - stem: 1996-01-01-source-shin-game-design-tajiri
+      title: 《新游戏设计》书目档案与站内关联索引
+      url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-shin-game-design-tajiri/
+      date: '1996-01-01'
+      kind: source
+    mentions:
+    - stem: 2008-08-21-scan-ndream-2008-10-tajiri-famicom-25th
+      title: 田尻智与任天堂的25年
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2008-10-tajiri-famicom-25th/
+      date: '2008-08-21'
+      kind: scan
+      pub: Nintendo DREAM
+      note: 田尻智专访人物简介栏将该书列为代表性游戏开发著作。
+    - stem: 2013-10-08-interview-4gamer-2013-solitiba
+      title: Game Freak的原点回归
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-4gamer-2013-solitiba/
+      date: '2013-10-08'
+      kind: interview
+      pub: 4Gamer.net
+      note: 4Gamer 记者在采访杉森建与渡边哲也时，完整引述本书关于 1980 年代“计分通胀破坏计分系统价值”的段落，并由此展开对“玩腻的速度”的讨论。
+    - stem: 2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo
+      title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
+      url: /interview-denfami-xevious-tajiri-sugimori-endo/
+      date: '2016-02-08'
+      kind: interview
+      pub: ''
+      note: 记者与远藤雅伸援引本书名言“创造新游戏就是创造动词”（以《Quinty》的“翻面”为例），将其解读为概念主导／动态主导的日本游戏设计观。
+    - stem: 2016-04-18-interview-denfami-sonobe-gamefreak-morimoto
+      title: Denfami 对谈：《德比骏马》之父薗部博之 × GAME FREAK《纸牌赛马》主创与森本茂树
+      url: /developer-interviews/official-archives/interview-denfami-sonobe-gamefreak-morimoto/
+      date: '2016-04-18'
+      kind: interview
+      pub: ''
+      note: 编者注中提及田尻智由游戏撰稿人出身并著有本作。
+    - stem: 2026-08-29-continue-vol31-scan-archive
+      title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/continue-vol31-scan-archive/
+      date: '2026-08-29'
+      kind: interview
+      pub: CONTINUE
+      note: 《CONTINUE》Vol.31 田尻智档案中并列提及《新游戏设计》与《在吃豆人乐园捕获》。
+    - stem: 2022-07-17-tajiri-sugimori-endo-2016-interview-review
+      title: 2016年 田尻智X杉森建X《铁板阵》之父远藤雅伸对谈
+      url: /%E9%95%BF%E6%96%87%E5%88%86%E6%9E%90/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%8F%8B%E4%BC%9A/tajiri-sugimori-endo-2016-interview-review/
+      date: '2022-07-17'
+      kind: article
+      pub: 微博头条文章 · 宝可梦友会
+    mention_total: 6
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆数字馆藏（NDL 永续链接 · 需个人送信登录阅览）
+      url: https://dl.ndl.go.jp/pid/14171035
+    - label: CiNii Books 书目记录（NCID BA37996180）
+      url: https://ci.nii.ac.jp/ncid/BA37996180
+    - label: 国立国会图书馆 Search 书目检索（ISBN 4-87025-858-7）
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=4870258587
+    featured: true
+    pages: 156p
+    isbn: 978-4-87025-858-7（ISBN-10：4-87025-858-7）
+    toc:
+    - 1. ＴＶゲームを読み解くヒント（解读电视游戏的线索）
+    - 　・ＴＶゲームとハードウェアの関係（电视游戏与硬件的关系）
+    - 　・ＴＶゲームの題材と動機（电视游戏的题材与动机）
+    - 　・ゲームデザインの深淵（游戏设计的深渊）
+    - 　・ジャンルの定義を考える（思考游戏类型的定义）
+    - 　・グラフィックの特異性（游戏画面的特异性）
+    - 　・ゲーム音楽の役割とは（游戏音乐的作用是什么）
+    - 2. ＴＶゲーム制作の現場 — 実践の個人的な背景（电视游戏制作现场：实践的个人背景）
+  - id: gamefreak-fanzine-1983
+    shelf: monographs
+    title: 同人誌『ゲームフリーク（GAME FREAK）』
+    title_zh: 游戏同人志《GAME FREAK》（1983–1986）
+    author: 田尻智、杉森建、とみさわ昭仁、森本茂树 等
+    publisher: ゲームフリーク（同人社团自费刊行）
+    date: '1983'
+    status: biblio
+    summary: 田尻智于 1983 年手写复印创办的游戏攻略与评论同人志，杉森建随后加入负责插画与漫画。连载至 1986 年后促成 GAME FREAK 由同人社团转型为游戏开发公司，也是田尻智、杉森建等早期核心成员的集结地。
+    people:
+    - 田尻智
+    - 杉森建
+    - 森本茂树
+    works:
+    - 宝可梦 红·绿
+    - Quinty
+    posts: []
+    mentions:
+    - stem: 1996-01-01-source-shin-game-design-tajiri
+      title: 《新游戏设计》书目档案与站内关联索引
+      url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-shin-game-design-tajiri/
+      date: '1996-01-01'
+      kind: article
+      pub: エニックス
+    - stem: 1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak
+      title: 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-time-satoshi-tajiri-ultimate-game-freak/
+      date: '1999-11-22'
+      kind: interview
+      pub: 《时代周刊》
+    - stem: 2000-07-01-interview-nom-special-dialogue-tajiri-ishihara
+      title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
+      url: /interview-nom-special-dialogue-tajiri-ishihara/
+      date: '2000-07-01'
+      kind: interview
+      pub: ''
+    - stem: 2000-12-10-scan-pokemon-story-chinese-genesis
+      title: 《口袋中的秘密 POKEMON STORY》中文选译本：宝可梦创世与卡牌崛起
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-pokemon-story-chinese-genesis/
+      date: '2000-12-10'
+      kind: interview
+      pub: 日经BP社《ポケモン・ストーリー》
+    - stem: 2003-02-21-scan-ndream-084-ruby-sapphire-interview
+      title: 宝可梦 红宝石·蓝宝石 大热纪念长访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-084-ruby-sapphire-interview/
+      date: '2003-02-21'
+      kind: scan
+      pub: Nintendo DREAM
+    - stem: 2005-08-18-scan-continue-vol23-gamefreak-special
+      title: GAME FREAK 玩《Dots》
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-continue-vol23-gamefreak-special/
+      date: '2005-08-18'
+      kind: scan
+      pub: CONTINUE
+    - stem: 2008-08-21-scan-ndream-2008-10-tajiri-famicom-25th
+      title: 田尻智与任天堂的25年
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2008-10-tajiri-famicom-25th/
+      date: '2008-08-21'
+      kind: scan
+      pub: Nintendo DREAM
+    - stem: 2009-09-21-scan-ndream-2009-11-sugimori-charakami-special
+      title: 皮卡丘历代大集合与杉森建
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2009-11-sugimori-charakami-special/
+      date: '2009-09-21'
+      kind: scan
+      pub: Nintendo DREAM
+    - stem: 2013-05-29-interview-glitterberri-early-concept-art
+      title: 宝可梦诞生前的概念设计
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-glitterberri-early-concept-art/
+      date: '2013-05-29'
+      kind: interview
+      pub: GlitterBerri
+    - stem: 2014-07-02-interview-gamewatch-quinty-gamefreak-origins-sugimori-masuda-morimoto
+      title: 红白机名作《Quinty》归来！杉森建与增田顺一回顾 GAME FREAK 创业原点
+      url: /%E8%AE%BF%E8%B0%88/%E5%88%9B%E4%B8%9A%E5%8E%86%E5%8F%B2/interview-gamewatch-quinty-gamefreak-origins-sugimori-masuda-morimoto/
+      date: '2014-07-02'
+      kind: interview
+      pub: ''
+    - stem: 2014-08-22-interview-gameatsumaru-masuda-indie-gamefreak-origins
+      title: 增田顺一谈宝可梦与游戏音乐
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gameatsumaru-masuda-indie-gamefreak-origins/
+      date: '2014-08-22'
+      kind: interview
+      pub: NicoNico自制游戏节
+    - stem: 2014-08-22-interview-niconico-gamefreak-origins-masuda
+      title: NicoNico专访 GAME FREAK 增田顺一：曾有一群自制红白机游戏的人，以及游戏音乐与“游玩”
+      url: /interview-niconico-gamefreak-origins-masuda/
+      date: '2014-08-22'
+      kind: interview
+      pub: ''
+    mention_total: 17
+    blog_mention_count: 0
+    external_links:
+    - label: 本站人物档案 · 田尻智
+      url: /people/tajiri-satoshi/
+  - id: tv-game-taizen-1988
+    shelf: monographs
+    title: テレビゲーム 電視遊戯大全
+    title_zh: 电视游戏：电视游戏大全
+    author: テレビゲーム・ミュージアム・プロジェクト 编著（石原恒和 总监督／三浦明彦 责任编辑）
+    publisher: ユー・ピー・ユー（UPU）
+    date: '1988'
+    status: biblio
+    summary: 石原恒和在 SEDIC 时期统筹总监督的日本早期电子游戏文化史与视觉资料大型编著，记录了街机与家用机黎明期的大量游戏档案，也是石原踏入游戏制作界并结识糸井重里、宫本茂与田尻智的关键起点。
+    people:
+    - 石原恒和
+    works:
+    - 宝可梦 红·绿
+    posts: []
+    mentions:
+    - stem: 2000-12-10-scan-pokemon-story-chinese-genesis
+      title: 《口袋中的秘密 POKEMON STORY》中文选译本：宝可梦创世与卡牌崛起
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-pokemon-story-chinese-genesis/
+      date: '2000-12-10'
+      kind: interview
+      pub: 日经BP社《ポケモン・ストーリー》
+      note: 记述石原恒和自筑波大学及 SEDIC 时期筹划编纂《电视游戏大全》的经过。
+    - stem: 2010-05-12-interview-wedge-ishihara-pokemon-disney
+      title: WEDGE 深度专访石原恒和全三篇：宝可梦为何经久不衰？从迪士尼之辨、宝可梦中心到全球版权经营
+      url: /developer-interviews/official-archives/interview-wedge-ishihara-pokemon-disney/
+      date: '2010-05-12'
+      kind: interview
+      pub: WEDGE
+      note: 石原恒和回忆编著该书及投身游戏产业的早期契机。
+    - stem: 2012-05-01-interview-tpc-president-ishihara-what-we-do
+      title: 宝可梦公司官方社长专访 石原恒和：宝可梦公司究竟是一家做什么的公司？——从《电视游戏大全》、大葱鸭次元跃迁到游戏与现实的优雅融合
+      url: /developer-interviews/pokemon-company-recruit/interview-tpc-president-ishihara-what-we-do/
+      date: '2012-05-01'
+      kind: interview
+      pub: 株式会社宝可梦 企业信息·招聘官网
+    - stem: 2021-11-08-interview-creatures-history-special-ishihara-tanaka
+      title: Creatures 25周年特别对谈
+      url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%89%91%E7%9B%BE/%E5%85%AC%E5%8F%B8%E4%B8%8E%E6%88%98%E7%95%A5/interview-creatures-history-special-ishihara-tanaka/
+      date: '2021-11-08'
+      kind: interview
+      pub: Creatures 官网
+    - stem: 2023-09-25-interview-tsukuba-newspaper-2023-ishihara-tsunekazu
+      title: 筑波大七年，奠定游戏展开之基——石原恒和专访
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-tsukuba-newspaper-2023-ishihara-tsunekazu/
+      date: '2023-09-25'
+      kind: interview
+      pub: 筑波大学新闻 第378号
+    mention_total: 5
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆 Search 书目检索
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=%E3%83%86%E3%83%AC%E3%83%93%E3%82%B2%E3%83%BC%E3%83%A0+%E9%9B%BB%E8%A6%96%E9%81%8A%E6%88%AF%E5%A4%A7%E5%85%A8
+    pages: 200p + 14p
+    isbn: 978-4-946432-31-6（ISBN-10：4-946432-31-0）
+  - id: packland-de-tsukamaete-1990
+    shelf: monographs
+    title: パックランドでつかまえて テレビゲームの青春物語
+    title_zh: 在吃豆人乐园捕获：电视游戏的青春物语
+    author: 田尻智 著（2002 年复刻版附中泽新一评论）
+    publisher: JICC 出版局（1990 初版）／エンターブレイン（2002 新装版）
+    date: '1990'
+    status: biblio
+    summary: 收录田尻智在游戏撰稿人时代写就的街机厅与红白机青春纪实散文，记录了《铁板阵》《吃豆人》热潮及同人志《GAME FREAK》前后一代游戏少年的真实记忆；2002 年 Enterbrain 复刻版卷末收录中泽新一评论《游戏狂人与 Bug 嬉戏》。
+    people:
+    - 田尻智
+    - 杉森建
+    works:
+    - 宝可梦 红·绿
+    posts: []
+    mentions:
+    - stem: 2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo
+      title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
+      url: /interview-denfami-xevious-tajiri-sugimori-endo/
+      date: '2016-02-08'
+      kind: interview
+      pub: ''
+      note: 田尻智与杉森建在《铁板阵》鼎谈中回顾本书创作初衷，并讨论卷末中泽新一的评论文章。
+    - stem: 2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage
+      title: 电Fami访谈：大森滋 × 尾上将之谈《太阳／月亮》、齿轮企划与 GAME FREAK 的传承（四页访谈）
+      url: /developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/
+      date: '2017-07-03'
+      kind: interview
+      pub: ''
+      note: 后辈开发者谈 GAME FREAK 创始传承时提及本作。
+    - stem: 1996-01-01-source-shin-game-design-tajiri
+      title: 《新游戏设计》书目档案与站内关联索引
+      url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-shin-game-design-tajiri/
+      date: '1996-01-01'
+      kind: article
+      pub: エニックス
+    - stem: 1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets
+      title: 体感框体回望录：田尻智 × 串田理子 1996 年街机访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets/
+      date: '1996-08-01'
+      kind: interview
+      pub: Arcade Game Magazine
+    - stem: 2026-08-29-continue-vol31-scan-archive
+      title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/continue-vol31-scan-archive/
+      date: '2026-08-29'
+      kind: interview
+      pub: CONTINUE
+    mention_total: 5
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆 Search 书目检索
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=%E3%83%91%E3%83%83%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%89%E3%81%A7%E3%81%A4%E3%81%8B%E3%81%BE%E3%81%88%E3%81%A6
+    pages: 208p（2002 新装版）
+    isbn: 978-4-7577-1004-7（2002 エンターブレイン版）
+  - id: shudo-pokemon-the-animation-1997
+    shelf: monographs
+    title: ポケットモンスター The Animation（Vol.1 旅立ち／Vol.2 仲間）
+    title_zh: 宝可梦 The Animation（第 1 卷 启程／第 2 卷 伙伴）
+    author: 首藤刚志 著
+    publisher: 小学館（スーパークエスト文庫）
+    date: 1997-11
+    status: biblio
+    summary: 电视动画初代系列构成首藤刚志亲自执笔的小说化作品（全 2 卷，1997 年 11 月与 1999 年 10 月发行），系统展开了动画正片未能尽述的宝可梦世界社会制度、训练家资格、大木博士与小智家庭等深层设定，与本站收录的首藤刚志《剧本江户川创作术》连载手记互为表里。
+    people:
+    - 首藤刚志
+    works:
+    - 宝可梦 动画系列
+    posts: []
+    mentions:
+    - stem: 2008-03-12-interview-takeshi-shudo-pokemon-memoir-ch140
+      title: 首藤刚志动画创作手记 第140回：请爱《宝可梦》
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%8A%A8%E7%94%BB%E7%A7%98%E8%BE%9B/%E9%A6%96%E8%97%A4%E5%88%9A%E5%BF%97%E6%89%8B%E8%AE%B0/interview-takeshi-shudo-pokemon-memoir-ch140/
+      date: '2008-03-12'
+      kind: interview
+      pub: WEBアニメスタイル「シナリオえーだば創作術」
+    - stem: 2008-04-16-interview-takeshi-shudo-pokemon-memoir-ch144
+      title: 首藤刚志动画创作手记 第144回：《宝可梦》系列构成
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%8A%A8%E7%94%BB%E7%A7%98%E8%BE%9B/%E9%A6%96%E8%97%A4%E5%88%9A%E5%BF%97%E6%89%8B%E8%AE%B0/interview-takeshi-shudo-pokemon-memoir-ch144/
+      date: '2008-04-16'
+      kind: interview
+      pub: WEBアニメスタイル「シナリオえーだば創作術」
+    - stem: 2008-08-06-interview-takeshi-shudo-pokemon-memoir-ch155
+      title: 首藤刚志动画创作手记 第155回：不听人类摆布的宝可梦
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%8A%A8%E7%94%BB%E7%A7%98%E8%BE%9B/%E9%A6%96%E8%97%A4%E5%88%9A%E5%BF%97%E6%89%8B%E8%AE%B0/interview-takeshi-shudo-pokemon-memoir-ch155/
+      date: '2008-08-06'
+      kind: interview
+      pub: WEBアニメスタイル「シナリオえーだば創作術」
+    - stem: 2009-05-27-interview-takeshi-shudo-pokemon-memoir-ch186
+      title: 首藤刚志动画创作手记 第186回：电影第二部的“深层海流”
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%8A%A8%E7%94%BB%E7%A7%98%E8%BE%9B/%E9%A6%96%E8%97%A4%E5%88%9A%E5%BF%97%E6%89%8B%E8%AE%B0/interview-takeshi-shudo-pokemon-memoir-ch186/
+      date: '2009-05-27'
+      kind: interview
+      pub: WEBアニメスタイル「シナリオえーだば創作術」
+    mention_total: 4
+    blog_mention_count: 0
+    external_links:
+    - label: 本站首藤刚志手记全辑（人物档案）
+      url: /people/shudo-takeshi/
+    - label: 国立国会图书馆 Search 书目检索
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC+The+Animation
+    isbn: 978-4-09-440541-5（Vol.1）／978-4-09-440542-2（Vol.2）
+  - id: gamefreak-tomisawa-2000
+    shelf: monographs
+    title: ゲームフリーク 遊びの世界標準を塗り替えるクリエイティブ集団
+    title_zh: GAME FREAK：改写全球娱乐标准的创意团队
+    author: とみさわ昭仁（富泽昭仁）著
+    publisher: メディアファクトリー（2000 初版）／太田出版（2025 复刊）
+    date: 2000-08
+    status: biblio
+    summary: 由 GAME FREAK 创始元老、曾参与同人志时期及早期企划的富泽昭仁执笔的社史纪实著作，详述团队从同人社团起家、开发《Quinty》到历时六年攻坚《宝可梦 红·绿》并走向世界的内部群像。2025 年由太田出版推出复刊版。
+    people:
+    - 田尻智
+    - 杉森建
+    - 增田顺一
+    - 森本茂树
+    works:
+    - 宝可梦 红·绿
+    - Quinty
+    posts: []
+    mentions:
+    - stem: 1996-04-05-scan-shodai-zukan-1996-staff-interview
+      title: 花费6年岁月的怪物们
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-shodai-zukan-1996-staff-interview/
+      date: '1996-04-05'
+      kind: scan
+      pub: ポケットモンスター図鑑
+    - stem: 2018-08-07-research-helixchamber-satoshi-tajiri-manga
+      title: Helix Chamber 深度特写：解读田尻智自传漫画——初代胶囊怪兽草案、1992年内部人气投票与失落原案全考证
+      url: /developer-interviews/research-archives/research-helixchamber-satoshi-tajiri-manga/
+      date: '2018-08-07'
+      kind: interview
+      pub: ''
+    - stem: 2025-02-27-kanto-trip-game-freak-pilgrimage
+      title: 长文/攻略 | 关都地区游记＆Game Freak三址巡礼
+      url: /%E9%95%BF%E6%96%87%E5%88%86%E6%9E%90/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%8F%8B%E4%BC%9A/kanto-trip-game-freak-pilgrimage/
+      date: '2025-02-27'
+      kind: article
+      pub: 微博头条文章 · 宝可梦友会
+    mention_total: 3
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆 Search 书目检索
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AA%E3%83%BC%E3%82%AF+%E9%81%8A%E3%81%B3%E3%81%AE%E4%B8%96%E7%95%8C%E6%A8%99%E6%BA%96
+    pages: 352p（2025 复刊版）
+    isbn: 4-8401-0118-3（2000 初版）／978-4-7783-4018-6（2025 太田出版复刊版）
+  - id: pokemon-story-2000
+    shelf: monographs
+    title: ポケモン・ストーリー（POKEMON STORY）
+    title_zh: 宝可梦物语／《口袋中的秘密 POKEMON STORY》（中文选译本）
+    author: 畠山けんじ、久保雅一 著
+    publisher: 日経BP社（2000 原著）／《口袋迷》PM 工作室（2006 中文选译别册）
+    date: '2000-12-10'
+    status: scan
+    summary: 记录《宝可梦》从 1990 年《胶囊怪兽》企划起步到游戏、集换式卡牌、动画与海外发行席卷全球的长篇商业与开发纪实。本站已完整校录 2006 年《口袋迷》十周年中文选译别册 26 页扫描档案（《游戏创始人》《制作人》《发表》《PCG》四章核心选段）。
+    people:
+    - 田尻智
+    - 石原恒和
+    - 久保雅一
+    - 川口孝司
+    - 杉森建
+    works:
+    - 宝可梦 红·绿
+    - 宝可梦集换式卡牌游戏
+    posts:
+    - stem: 2000-12-10-scan-pokemon-story-chinese-genesis
+      title: 《口袋中的秘密 POKEMON STORY》中文选译本：宝可梦创世与卡牌崛起
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-pokemon-story-chinese-genesis/
+      date: '2000-12-10'
+      kind: interview
+      pages: 封面、pp.12-13, 25-33, 42-43, 52, 56-59, 72-80
+    mentions:
+    - stem: 1997-05-23-interview-famimaga-tajiri-pokemon2-secret
+      title: 初代宝可梦黎明期杂志报道整理（1995–2000）：田尻智谈〈宝可梦2〉早期构想、红绿开发秘话与裕木奈江特别对谈
+      url: /developer-interviews/official-archives/interview-famimaga-tajiri-pokemon2-secret/
+      date: '1997-05-23'
+      kind: interview
+      pub: ''
+    - stem: 2000-05-01-interview-2000-05-01-kakeru-pokemon-site-dawn
+      title: 宝可梦互联网络黎明期记忆：从初代红绿通信论坛、梦幻都市传说到金银发售狂热全记录
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-2000-05-01-kakeru-pokemon-site-dawn/
+      date: '2000-05-01'
+      kind: interview
+      pub: ''
+    - stem: 2008-03-19-interview-takeshi-shudo-pokemon-memoir-ch141
+      title: 首藤刚志动画创作手记 第141回：试玩了游戏
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%8A%A8%E7%94%BB%E7%A7%98%E8%BE%9B/%E9%A6%96%E8%97%A4%E5%88%9A%E5%BF%97%E6%89%8B%E8%AE%B0/interview-takeshi-shudo-pokemon-memoir-ch141/
+      date: '2008-03-19'
+      kind: interview
+      pub: WEBアニメスタイル「シナリオえーだば創作術」
+    - stem: 2008-11-12-interview-takeshi-shudo-pokemon-memoir-ch163
+      title: 首藤刚志动画创作手记 第163回：《宝可梦》动画陷入窘境的策划人
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%8A%A8%E7%94%BB%E7%A7%98%E8%BE%9B/%E9%A6%96%E8%97%A4%E5%88%9A%E5%BF%97%E6%89%8B%E8%AE%B0/interview-takeshi-shudo-pokemon-memoir-ch163/
+      date: '2008-11-12'
+      kind: interview
+      pub: WEBアニメスタイル「シナリオえーだば創作術」
+    - stem: 2019-05-10-interview-slashfilm-2019-detective-pikachu-hernandez-samit
+      title: /Film 2019：编剧丹·赫尔南德斯、本吉·萨米特谈《大侦探皮卡丘》选角、悬疑线与父子情
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-slashfilm-2019-detective-pikachu-hernandez-samit/
+      date: '2019-05-10'
+      kind: interview
+      pub: /Film
+    mention_total: 5
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆 Search 书目检索
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC
+    pages: 542p（日文原著）
+    isbn: 978-4-8222-4199-5（ISBN-10：4-8222-4199-8）
+  - id: tajiri-manga-bio-2018
+    shelf: monographs
+    title: 小学館版 学習まんがスペシャル ポケモンをつくった男 田尻智
+    title_zh: 创造宝可梦的男人：田尻智（小学馆学习漫画传记）
+    author: 菊田洋之 构成／田中顕 漫画／宫本茂 解说／GAME FREAK 监修
+    publisher: 小学館
+    date: '2018-05-16'
+    status: biblio
+    summary: 由 GAME FREAK 官方监修、宫本茂撰写解说的田尻智传记漫画。除了面向青少年讲述田尻童年捕虫、办同人志与创立 GAME FREAK 的经历外，书中穿插还原了多幅《胶囊怪兽》早期企划书与红绿开发原稿画面，是考据第一世代废案与原型的重要参照。
+    people:
+    - 田尻智
+    - 杉森建
+    - 宫本茂
+    - 石原恒和
+    works:
+    - 宝可梦 红·绿
+    posts:
+    - stem: 2018-08-07-research-helixchamber-satoshi-tajiri-manga
+      title: Helix Chamber 深度特写：解读田尻智自传漫画——初代胶囊怪兽草案、1992年内部人气投票与失落原案全考证
+      url: /developer-interviews/research-archives/research-helixchamber-satoshi-tajiri-manga/
+      date: '2018-08-07'
+      kind: interview
+    mentions:
+    - stem: 2000-01-01-interview-shmuplations-2000-ken-sugimori
+      title: 从“特摄怪兽伙伴”到欧洲之星上的通信线：杉森建 2000 年宝可梦设计专访
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-shmuplations-2000-ken-sugimori/
+      date: '2000-01-01'
+      kind: interview
+      pub: Shmuplations
+    - stem: 2000-07-01-interview-nintendopower-gold-silver-roundtable
+      title: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金／银》百余只废案重构与千禧年全员座谈会
+      url: /developer-interviews/official-archives/interview-nintendopower-gold-silver-roundtable/
+      date: '2000-07-01'
+      kind: interview
+      pub: ''
+    - stem: 2013-05-29-interview-glitterberri-early-concept-art
+      title: 宝可梦诞生前的概念设计
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-glitterberri-early-concept-art/
+      date: '2013-05-29'
+      kind: interview
+      pub: GlitterBerri
+    - stem: 2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto
+      title: 宫本茂谈田尻智：“游戏是一个动词”，与红绿双版本诞生的台前幕后
+      url: /%E7%BD%B2%E5%90%8D%E5%AF%84%E8%AF%AD/%E7%BF%BB%E8%AF%91/message-tajiri-manga-2018-shigeru-miyamoto/
+      date: '2018-05-16'
+      kind: article
+      pub: 小学馆学习漫画特别篇《创造宝可梦的男人 田尻智》书末解说
+    - stem: 2018-06-08-interview-denfaminicogamer-pokemon-go-server-miracle
+      title: “我打破了坚持二十多年的铁律”：石原恒和 × 川岛优志 × 增田顺一谈《Pokémon GO》的创作原点与现实体验（第3页）
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-denfaminicogamer-pokemon-go-server-miracle/
+      date: '2018-06-08'
+      kind: interview
+      pub: 电Fami Nico Gamer
+    mention_total: 5
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆 Search 书目检索
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%92%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%9F%E7%94%B7+%E7%94%B0%E5%B0%BB%E6%99%BA
+    pages: 160p
+    isbn: 978-4-09-270130-4（ISBN-10：4-09-270130-6）
+  n: 8
+  scan_n: 1
+- key: guidebooks
+  name: 官方图鉴、攻略本与设定画集
+  en: Guidebooks & Artbooks
+  blurb: 含卷末开发者访谈、员工图鉴或设定资料的任天堂／小学馆／Chunsoft／OVERLAP 官方攻略本、初代图鉴、卡牌 20 周年画册及宝可梦生态图鉴。
+  books:
+  - id: pokemon-30th-visual-artbook-2026
+    shelf: guidebooks
+    title: ポケットモンスター ビジュアルアートブック（30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK）BOOK1–BOOK3
+    title_zh: 宝可梦30周年视觉艺术设定集（全3册：BOOK1—BOOK3）
+    author: 元宮秀介＆ワンナップ 编集／GAME FREAK・株式会社ポケモン 监修
+    publisher: 株式会社オーバーラップ（OVERLAP）
+    date: '2026-12-18'
+    status: scan
+    summary: 纪念《宝可梦》系列诞生 30 周年、全三册同步刊行的 GAME FREAK 官方视觉艺术设定画集。三册卷末分别收录由元宫秀介主持的三场重量级特别专访：BOOK1（pp.480–485）专访杉森建追溯《红·绿》至《红宝石·蓝宝石》的设计源流与像素画美学；BOOK2（pp.496–501）由杉森建与大村祐介对谈《钻石·珍珠》至《太阳·月亮》的世代交接与 3DCG 转型；BOOK3（pp.454–461）由开发本部五位新生代设计师（安藤绘美、阿部杏子、金子智美、橘高文美惠、桥本美咲）与杉森建详解《Let's Go》至《传说 Z-A》的设计归属及《宝可梦风与波》视觉展望。本站已完整收录三册卷末访谈的中日英三语对照译本。
+    people:
+    - 杉森建
+    - 大村祐介
+    - 安藤绘美
+    - 阿部杏子
+    - 金子智美
+    - 橘高文美惠
+    - 桥本美咲
+    - 元宫秀介
+    works:
+    - 宝可梦 红·绿
+    - 宝可梦 钻石·珍珠
+    - 宝可梦 黑·白
+    - 宝可梦 剑·盾
+    - 宝可梦 朱·紫
+    - Pokémon LEGENDS Z-A
+    posts:
+    - stem: 2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori
+      title: 杉森建谈宝可梦设计的源流
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/scan-pokemon-30th-artbook-vol1-sugimori/
+      date: '2026-12-17'
+      kind: interview
+      pages: BOOK1 P.480–P.485（6 页）
+    - stem: 2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura
+      title: 杉森建与大村祐介谈宝可梦设计
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/scan-pokemon-30th-artbook-vol2-sugimori-omura/
+      date: '2026-12-17'
+      kind: interview
+      pages: BOOK2 P.496–P.501（6 页）
+    - stem: 2026-12-17-scan-pokemon-30th-artbook-vol3-designers
+      title: 新生代设计师与杉森建谈宝可梦设计
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/scan-pokemon-30th-artbook-vol3-designers/
+      date: '2026-12-17'
+      kind: interview
+      pages: BOOK3 P.454–P.461（8 页）
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 本站宝可梦设计者出处总表
+      url: /credits/designers/
+    - label: 英文版译文入口（English Edition）
+      url: /en/interviews/
+    featured: true
+    cover: /assets/img/interviews/pokemon-30th-artbook-2026/book1-cover.webp
+    toc:
+    - BOOK1 卷末（pp.480–485）：ゲームフリーク Special Interview Vol.1 ポケモンの源流を探る（杉森建）
+    - BOOK2 卷末（pp.496–501）：ゲームフリーク Special Interview Vol.2 ポケモンのデザインの発展をたどる（杉森建 × 大村祐介）
+    - BOOK3 卷末（pp.454–461）：ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ（安藤絵美・阿部杏子・金子智美・橘高文美恵・橋本美咲・杉森建）
+  - id: shodai-zukan-1996
+    shelf: guidebooks
+    title: ポケットモンスター図鑑
+    title_zh: 宝可梦图鉴（1996 初代官方图鉴）
+    author: アスペクト 编／GAME FREAK 监修
+    publisher: アスペクト（Aspect）
+    date: '1996-04-05'
+    status: scan
+    summary: 《宝可梦 红·绿》发售仅一个多月后出版的第一本官方世界观图鉴。第 5 章《宝可梦日志》以虚构讲演记录关都生物观与大木博士设定；第 6 章（pp.135–143）为田尻智、杉森建、增田顺一、西野弘二、森本茂树等 8 位核心成员的创世长访《花费 6 年岁月的怪物们》。本站已完整扫描转译。
+    people:
+    - 田尻智
+    - 杉森建
+    - 增田顺一
+    - 西野弘二
+    - 森本茂树
+    works:
+    - 宝可梦 红·绿
+    posts:
+    - stem: 1996-04-05-scan-shodai-zukan-1996-pokemon-journal
+      title: 宝可梦日志：大木博士与正辉
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-shodai-zukan-1996-pokemon-journal/
+      date: '1996-04-05'
+      kind: scan
+      pages: 虚构讲演 P129–134；同书资料插页 P2–5
+    - stem: 1996-04-05-scan-shodai-zukan-1996-staff-interview
+      title: 花费6年岁月的怪物们
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-shodai-zukan-1996-staff-interview/
+      date: '1996-04-05'
+      kind: scan
+      pages: P135–143；另附封面、目录及版权页
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 原刊征集链（1996–2000）
+      url: /wanted/#chain
+    pages: 143p
+    isbn: 978-4-89366-494-5（ISBN-10：4-89366-494-8）
+    cover: /assets/img/wanted/shodai-zukan-1996.jpg
+  - id: gs-guidebook-1999
+    shelf: guidebooks
+    title: 任天堂公式ガイドブック ポケットモンスター 金・銀 ポケモンずかん
+    title_zh: 任天堂官方攻略本《宝可梦 金·银》宝可梦图鉴
+    author: 小学館 编（ワンダーライフスペシャル）
+    publisher: 小学館
+    date: '2000-03-10'
+    status: scan
+    summary: 第二世代《宝可梦 金·银》小学馆官方图鉴攻略本，卷末特集（pp.192–203）收录森本茂树、杉森建、增田顺一、西野弘二四人直击采访与《开发人员图鉴＆宝可梦日志临时增刊》。本站已完整扫描转译两篇卷末文献。
+    people:
+    - 森本茂树
+    - 杉森建
+    - 增田顺一
+    - 西野弘二
+    works:
+    - 宝可梦 金·银
+    posts:
+    - stem: 1999-12-01-scan-gs-guidebook-1999-developer-interview
+      title: 金·银开发访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-gs-guidebook-1999-developer-interview/
+      date: '1999-12-01'
+      kind: scan
+      pages: P193–197
+    - stem: 1999-12-01-scan-gs-guidebook-1999-staff-zukan-journal
+      title: 金·银开发人员图鉴
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-gs-guidebook-1999-staff-zukan-journal/
+      date: '1999-12-01'
+      kind: scan
+      pages: P198–203；附录P192
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 原刊征集链（1996–2000）
+      url: /wanted/#chain
+    isbn: 978-4-09-102834-1（ISBN-10：4-09-102834-9）
+  - id: nintendo-rs-guidebook-2003
+    shelf: guidebooks
+    title: 任天堂公式ガイドブック ポケットモンスター ルビー・サファイア
+    title_zh: 任天堂官方攻略本《宝可梦 红宝石·蓝宝石》（攻略篇／图鉴篇）
+    author: 小学館 编（ワンダーライフスペシャル）
+    publisher: 小学館
+    date: '2003-01-20'
+    status: wanted
+    summary: 第三世代《红宝石·蓝宝石》小学馆任天堂官方攻略本系列（含地图攻略篇与丰缘全国图鉴篇），承接初代与《金·银》官方攻略本传统，待核查与补扫卷末开发团队设定附录或主创评注原页。
+    people:
+    - 增田顺一
+    - 杉森建
+    - 森本茂树
+    works:
+    - 宝可梦 红宝石·蓝宝石
+    posts: []
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆 Search 书目检索（ISBN 4-09-106082-X）
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=409106082X
+    - label: 原刊征集与线索反馈
+      url: /wanted/#how
+    isbn: 978-4-09-106082-2
+  - id: chunsoft-pmd-time-darkness-2007
+    shelf: guidebooks
+    title: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊 公式パーフェクトガイド
+    title_zh: 宝可梦不可思议迷宫 时之探险队·暗之探险队 官方完全攻略
+    author: Studio BentStuff 编著
+    publisher: チュンソフト（Chunsoft）
+    date: '2007-11-15'
+    status: source
+    summary: 卷末特典 3（pp.686–691）刊载長畑成一郎、冨江慎一郎、石神宏紀、川村久仁美四人开发访谈，谈“时与暗”命名取舍、放弃 DS／Wii 双平台及 Wi-Fi 救助设计。本站按合规原则建立来源记录与阅读导引页。
+    people:
+    - 長畑成一郎
+    - 冨江慎一郎
+    - 石神宏紀
+    - 川村久仁美
+    works:
+    - 宝可梦不可思议迷宫 时之探险队·暗之探险队
+    posts:
+    - stem: 2007-11-15-source-chunsoft-pmd-time-darkness-perfect-guide
+      title: 访谈来源：《时之探险队／暗之探险队》官方完全攻略的开发者访谈
+      url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-chunsoft-pmd-time-darkness-perfect-guide/
+      date: '2007-11-15'
+      kind: source
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: Studio BentStuff 官方书目页
+      url: https://www.bent.co.jp/lineup_day/%E4%BD%9C%E5%93%81%E7%B4%B9%E4%BB%8B%E8%A9%B3%E7%B4%B0%E3%80%80fd09/
+    isbn: 978-4-924978-56-0
+  - id: chunsoft-pmd-sky-2009
+    shelf: guidebooks
+    title: ポケモン不思議のダンジョン 空の探検隊 公式パーフェクトガイド
+    title_zh: 宝可梦不可思议迷宫 空之探险队 官方完全攻略
+    author: Studio BentStuff 编著
+    publisher: チュンソフト（Chunsoft）
+    date: '2009-05-22'
+    status: source
+    summary: 卷末特典 5（pp.1036–1042）刊载長畑成一郎、石神宏紀、冨江慎一郎、田中絵美子、川村久仁美五人开发访谈，详述保留主线增设特别篇及晃晃斑咖啡馆设定的由来。本站建有来源记录与阅读导引页。
+    people:
+    - 長畑成一郎
+    - 石神宏紀
+    - 冨江慎一郎
+    - 田中絵美子
+    - 川村久仁美
+    works:
+    - 宝可梦不可思议迷宫 空之探险队
+    posts:
+    - stem: 2009-05-22-source-chunsoft-pmd-sky-perfect-guide
+      title: 访谈来源：《空之探险队》官方完全攻略的开发者访谈
+      url: /%E8%AE%BF%E8%B0%88%E8%B5%84%E6%96%99/%E6%9D%A5%E6%BA%90%E7%99%BB%E8%AE%B0/source-chunsoft-pmd-sky-perfect-guide/
+      date: '2009-05-22'
+      kind: source
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: Studio BentStuff 官方书目页
+      url: https://www.bent.co.jp/lineup_day/%E4%BD%9C%E5%93%81%E7%B4%B9%E4%BB%8B%E8%A9%B3%E7%B4%B0%E3%80%80fd13/
+    isbn: 978-4-924978-61-4
+  - id: overlap-xy-guidebook-2013
+    shelf: guidebooks
+    title: ポケットモンスター X・Y 公式ガイドブック 完全ストーリー攻略ガイド
+    title_zh: OVERLAP《宝可梦 X·Y》官方攻略本 完全剧情攻略指南
+    author: 元宮秀介＆ワンナップ 著／株式会社ポケモン・GAME FREAK 监修
+    publisher: オーバーラップ（OVERLAP）
+    date: '2013-11-09'
+    status: scan
+    summary: OVERLAP 官方攻略本系列第一作，卷末（pp.516–523）收录总监增田顺一特别专访，阐述第六世代全 3D 化、全球同步发售、“美”的主题与超级进化设计理念。本站已收录扫描译文。
+    people:
+    - 增田顺一
+    works:
+    - 宝可梦 X·Y
+    posts:
+    - stem: 2013-11-09-scan-overlap-xy-guidebook-masuda
+      title: 主题是“美”“羁绊”“进化”
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%94%BB%E7%95%A5%E6%9C%AC%E8%AE%BF%E8%B0%88/scan-overlap-xy-guidebook-masuda/
+      date: '2013-11-09'
+      kind: interview
+      pages: p.516–523（含扉页 p.515，共 9 页）
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links: []
+    isbn: 978-4-906866-38-0
+  - id: overlap-oras-guidebook-2014
+    shelf: guidebooks
+    title: ポケットモンスター オメガルビー・アルファサファイア 公式ガイドブック 完全ストーリー攻略ガイド
+    title_zh: OVERLAP《宝可梦 OR·AS》官方攻略本 完全剧情攻略指南
+    author: 元宮秀介＆ワンナップ 著／株式会社ポケモン・GAME FREAK 监修
+    publisher: オーバーラップ（OVERLAP）
+    date: '2014-11-22'
+    status: scan
+    summary: 卷末（pp.681–691）收录制作人增田顺一与新任总监大森滋 11 页深度对谈，完整回顾丰缘重制交棒过程、三角篇剧情与超级裂空座的构思。本站已收录扫描译文。
+    people:
+    - 增田顺一
+    - 大森滋
+    works:
+    - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+    posts:
+    - stem: 2014-11-22-scan-overlap-oras-guidebook-masuda-ohmori
+      title: 增田顺一 × 大森滋：用“共存”重塑丰缘的丰饶（ORAS官方攻略本专访）
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%94%BB%E7%95%A5%E6%9C%AC%E8%AE%BF%E8%B0%88/scan-overlap-oras-guidebook-masuda-ohmori/
+      date: '2014-11-22'
+      kind: interview
+      pages: pp.681–691
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links: []
+    isbn: 978-4-86554-005-5
+  - id: tcg-art-collection-2016
+    shelf: guidebooks
+    title: ポケモンカードゲーム アートコレクション
+    title_zh: 宝可梦集换式卡牌游戏 20 周年官方画集（Art Collection）
+    author: 株式会社クリーチャーズ 企划编集／株式会社ポケモン 监修
+    publisher: オーバーラップ（OVERLAP）
+    date: '2016-09-16'
+    status: biblio
+    summary: 为纪念宝可梦集换式卡牌游戏 20 周年推出的官方大型画集，精选 350 余幅历代经典卡面插画，并收录石原恒和、大山功一、有田满弘等核心主创的访谈与画师评注，是研究 TCG 视觉史的基石文献。
+    people:
+    - 石原恒和
+    - 大山功一
+    - 有田满弘
+    works:
+    - 宝可梦集换式卡牌游戏
+    posts: []
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆 Search 书目检索（ISBN 978-4-86554-155-7）
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=9784865541557
+    isbn: 978-4-86554-155-7
+  - id: overlap-sm-guidebook-2016
+    shelf: guidebooks
+    title: ポケットモンスター サン・ムーン 公式ガイドブック 上・下 完全ストーリー攻略／完全アローラ図鑑
+    title_zh: OVERLAP《宝可梦 太阳·月亮》官方攻略本 上·下卷套装
+    author: 元宮秀介＆ワンナップ 著／株式会社ポケモン・GAME FREAK 监修
+    publisher: オーバーラップ（OVERLAP）
+    date: '2016-12-14'
+    status: wanted
+    summary: 第七世代《太阳·月亮》OVERLAP 官方攻略本上下卷，延续《X·Y》《OR·AS》卷末主创开发访谈与设定资料惯例，原刊卷末访谈页码核对与高清扫描待补。
+    people:
+    - 大森滋
+    - 增田顺一
+    works:
+    - 宝可梦 太阳·月亮
+    posts: []
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 国立国会图书馆 Search 书目检索（ISBN 978-4-86554-174-8）
+      url: https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=9784865541748
+    - label: 原刊征集与线索反馈
+      url: /wanted/#how
+    isbn: 978-4-86554-174-8
+  - id: overlap-usum-guidebook-2017
+    shelf: guidebooks
+    title: ポケットモンスター ウルトラサン・ウルトラムーン 公式ガイドブック 完全ストーリー攻略＋アローラ図鑑
+    title_zh: OVERLAP《宝可梦 究极之日·究极之月》官方完全攻略＋阿罗拉图鉴
+    author: 元宮秀介＆ワンナップ 著／株式会社ポケモン・GAME FREAK 监修
+    publisher: オーバーラップ（OVERLAP）
+    date: '2017-12-06'
+    status: scan
+    summary: 卷末（pp.615–624）收录制作人大森滋与总监岩尾和昌 10 页对谈，详解究极之洞、彩虹火箭队集结历代反派以及阿罗拉篇收官构想。本站已收录扫描译文。
+    people:
+    - 大森滋
+    - 岩尾和昌
+    works:
+    - 宝可梦 究极之日·究极之月
+    posts:
+    - stem: 2017-12-06-scan-overlap-usum-guidebook-ohmori-iwao
+      title: 《宝可梦 究极之日·究极之月》官方创作者访谈：核心与集大成
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%94%BB%E7%95%A5%E6%9C%AC%E8%AE%BF%E8%B0%88/scan-overlap-usum-guidebook-ohmori-iwao/
+      date: '2017-12-06'
+      kind: interview
+      pages: pp.615–624
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links: []
+    isbn: 978-4-86554-277-6
+  - id: overlap-lgpe-guidebook-2018
+    shelf: guidebooks
+    title: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ “完全版”公式ガイドブック
+    title_zh: OVERLAP《宝可梦 Let's Go! 皮卡丘·伊布》完全版官方攻略本
+    author: 元宮秀介＆ワンナップ 著／株式会社ポケモン・GAME FREAK 监修
+    publisher: オーバーラップ（OVERLAP）
+    date: '2018-12-01'
+    status: scan
+    summary: 卷末（pp.521–528）收录总监增田顺一公式创作者专访，谈首次登陆 Switch 主机、与《Pokémon GO》联动以及“向家庭客厅回归”的设计意图。本站已收录扫描译文。
+    people:
+    - 增田顺一
+    works:
+    - 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+    posts:
+    - stem: 2018-12-01-scan-overlap-lgpe-guidebook-masuda
+      title: 《Let's Go！皮卡丘·伊布》官方攻略本增田顺一专访
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%94%BB%E7%95%A5%E6%9C%AC%E8%AE%BF%E8%B0%88/scan-overlap-lgpe-guidebook-masuda/
+      date: '2018-12-01'
+      kind: interview
+      pages: pp.521-528
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links: []
+    isbn: 978-4-86554-412-1
+  - id: overlap-swsh-guidebook-2019
+    shelf: guidebooks
+    title: ポケットモンスター ソード・シールド 公式ガイドブック 完全ストーリー攻略＋ガラル図鑑
+    title_zh: OVERLAP《宝可梦 剑·盾》官方攻略本 完全剧情攻略＋伽勒尔图鉴
+    author: 元宮秀介＆ワンナップ 著／株式会社ポケモン・GAME FREAK 监修
+    publisher: オーバーラップ（OVERLAP）
+    date: '2019-12-07'
+    status: wanted
+    summary: 出版社官方书目确认卷末刊载总监大森滋访谈，谈《剑·盾》开发意图与发售后方能公开的剧情幕后；为 2019 年剑盾之后三个已确认的纸本访谈节点之一，原刊页码与扫描待补。
+    people:
+    - 大森滋
+    works:
+    - 宝可梦 剑·盾
+    posts: []
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: OVERLAP 官方书目页
+      url: https://over-lap.co.jp/book/ss/
+    - label: 本站剑盾之后实体访谈档案
+      url: /keys/pokemon-post-swsh-print-interviews/#nodes
+    - label: 原刊征集卡片（guide-swsh）
+      url: /wanted/#guide-swsh
+    pages: 928p
+    isbn: 978-4-86554-581-4
+  - id: pokecology-2025
+    shelf: guidebooks
+    title: ポケモン生態図鑑（附：ハッピーセット特別編集『ポケモン生態図鑑ミニ』）
+    title_zh: 宝可梦生态图鉴
+    author: 米原善成（博士·农学）企画·构成·执笔／きのしたちひろ 插画
+    publisher: 小学館
+    date: '2025-06-18'
+    status: biblio
+    summary: 由宝可梦公司行动生态学博士米原善成系统整理《红·绿》至《朱·紫》逾 7,500 条图鉴说明文、携手动物插画师きのしたちひろ打造的首部生态学视角官方图鉴。站内已收录株式会社宝可梦官方专题 41 深度制作访谈。
+    people: []
+    works:
+    - 宝可梦 红·绿
+    - 宝可梦 朱·紫
+    posts:
+    - stem: 2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book
+      title: 用行为生态学解读宝可梦
+      url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-41-pokemon-ecology-illustrated-book/
+      date: '2025-08-12'
+      kind: topic
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 小学馆官方书目页
+      url: https://www.shogakukan.co.jp/books/09227426
+    pages: 192p
+    isbn: 978-4-09-227426-6
+  n: 14
+  scan_n: 7
+- key: mooks
+  name: MOOK、剧场场刊、原声带附册与会刊
+  en: Mooks, Pamphlets & Booklets
+  blurb: 剧场版公式场刊、官方卡牌会刊、品牌别册 MOOK、原声带付属小册子与主题特刊，多收有一手主创对谈与制作笔记。
+  books:
+  - id: toho-m01-pamphlet-1998
+    shelf: mooks
+    title: 劇場版『ポケットモンスター ミュウツーの逆襲／ピカチュウのなつやすみ』公式劇場パンフレット
+    title_zh: 东宝剧场版《超梦的逆袭／皮卡丘的暑假》1998 公式剧场场刊
+    author: 東宝株式会社 出版・商品事業室 编
+    publisher: 東宝株式会社
+    date: '1998-07-18'
+    status: scan
+    summary: 宝可梦首部剧场版公映场刊，收录石原恒和寄语、田尻智、汤山邦彦、首藤刚志、小田部羊一、杉森建等主创留言与幕后文献。本站已完整扫描转译。
+    people:
+    - 石原恒和
+    - 田尻智
+    - 汤山邦彦
+    - 首藤刚志
+    - 小田部羊一
+    - 杉森建
+    works:
+    - 超梦的逆袭
+    posts:
+    - stem: 1998-07-18-scan-toho-m01-pamphlet-mewtwo-strikes-back
+      title: 《超梦的逆袭》1998公式剧场小册子：石原恒和寄语与全篇文献
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/scan-toho-m01-pamphlet-mewtwo-strikes-back/
+      date: '1998-07-18'
+      kind: interview
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links: []
+  - id: toho-m02-pamphlet-1999
+    shelf: mooks
+    title: 劇場版『ポケットモンスター 幻のポケモン ルギア爆誕／ピカチュウたんけんたい』公式劇場パンフレット
+    title_zh: 东宝剧场版《梦幻的宝可梦 洛奇亚爆诞》1999 公式剧场场刊
+    author: 東宝株式会社 出版・商品事業室 编
+    publisher: 東宝株式会社
+    date: '1999-07-17'
+    status: wanted
+    summary: 宝可梦第二部剧场版公映公式场刊，刊载汤山邦彦、首藤刚志、石原恒和、田尻智等核心主创寄语、世界观设定图与制作幕后访谈。目前站内仅有首藤刚志回忆录侧记，原刊场刊页图与全文转译待补。
+    people:
+    - 汤山邦彦
+    - 首藤刚志
+    - 石原恒和
+    - 田尻智
+    works:
+    - 洛奇亚爆诞
+    posts: []
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 原刊征集与场刊补扫投递
+      url: /wanted/#how
+  - id: toho-m03-pamphlet-2000
+    shelf: mooks
+    title: 劇場版『ポケットモンスター 結晶塔の帝王 ENTEI／ピチューとピカチュウ』公式劇場パンフレット
+    title_zh: 东宝剧场版《结晶塔的帝王 炎帝》2000 公式剧场场刊
+    author: 東宝株式会社 出版・商品事業室 编
+    publisher: 東宝株式会社
+    date: '2000-07-08'
+    status: wanted
+    summary: 宝可梦第三部剧场版（亦为首藤刚志独立主笔剧本的剧场版收官作）公映公式场刊，含导演汤山邦彦、编剧首藤刚志及游戏原作团队评论与美术设定，原刊扫描与逐页转译待补。
+    people:
+    - 汤山邦彦
+    - 首藤刚志
+    - 石原恒和
+    works:
+    - 结晶塔的帝王
+    posts: []
+    mentions:
+    - stem: 2026-04-02-interview-dengeki-30th-ep07-2000-crystal-stadium-gs
+      title: 20世纪尾声：《水晶版》与《宝可梦竞技场 金·银》
+      url: /%E7%BF%BB%E8%AF%91/interview-dengeki-30th-ep07-2000-crystal-stadium-gs/
+      date: '2026-04-02'
+      kind: interview
+      pub: 电击 Online
+    mention_total: 1
+    blog_mention_count: 0
+    external_links:
+    - label: 原刊征集与场刊补扫投递
+      url: /wanted/#how
+  - id: pokemon-card-trainers-2002
+    shelf: mooks
+    title: Pokémon Card Trainers（ポケモンカードトレーナーズ）Vol.14–18
+    title_zh: 官方卡牌会员刊《Pokémon Card Trainers》Vol.14–18（卡牌 e 时期）
+    author: 株式会社ポケモン／メディアファクトリー 编
+    publisher: 株式会社ポケモン／メディアファクトリー
+    date: '2002-09-05'
+    status: scan
+    summary: 宝可梦卡牌官方俱乐部定期会刊，卡牌 e 世代各期（Vol.14–18）刊载赤羽卓美连载专栏《card game production note》、e 码迷你游戏卡组解体新书与元宫秀介“神秘大陆”连载特辑。本站已归档 3 篇完整扫描。
+    people:
+    - 赤羽卓美
+    - 元宫秀介
+    - 原田绿
+    works:
+    - 宝可梦集换式卡牌游戏
+    posts:
+    - stem: 2002-09-05-scan-card-trainers-akabane-production-notes
+      title: 卡牌游戏制作笔记：宝可梦卡牌 e 幕后谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-card-trainers-akabane-production-notes/
+      date: '2002-09-05'
+      kind: interview
+      pages: Vol.15 p.5（2002年3月5日发行）、Vol.17 pp.36–37（2002年7…
+    - stem: 2002-09-05-scan-card-trainers-deck-card-e-anatomy
+      title: 宝可梦卡牌e系统机制、e码迷你游戏与卡组解体新书
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-card-trainers-deck-card-e-anatomy/
+      date: '2002-09-05'
+      kind: interview
+    - stem: 2002-09-05-scan-card-trainers-motomiya-mysterious-continent
+      title: 元宫秀介探寻宝可梦卡牌 e“神秘大陆”的秘密
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-card-trainers-motomiya-mysterious-continent/
+      date: '2002-09-05'
+      kind: interview
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links: []
+  - id: pokepia-2010
+    shelf: mooks
+    title: PIA MOOK『ポケモンぴあ』
+    title_zh: PIA MOOK《宝可梦 Pia》（15 周年纪念特刊）
+    author: ぴあ 编
+    publisher: ぴあ株式会社
+    date: '2010-09-10'
+    status: scan
+    summary: 迎接《黑·白》发售与系列 15 周年的官方 MOOK，收录杉森建、大森滋等核心设计师长篇圆桌（pp.34–41）与石原恒和 15 周年专访（pp.58–62）。本站已收录两篇完整扫描译文。
+    people:
+    - 石原恒和
+    - 杉森建
+    - 大森滋
+    - 增田顺一
+    works:
+    - 宝可梦 黑·白
+    posts:
+    - stem: 2010-09-10-scan-pokepia-2010-designers-roundtable
+      title: 宝可梦的画法——GAME FREAK 四位设计师座谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-pokepia-2010-designers-roundtable/
+      date: '2010-09-10'
+      kind: interview
+    - stem: 2010-09-10-scan-pokepia-2010-ishihara-15th
+      title: 知晓宝可梦一切的男人
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-pokepia-2010-ishihara-15th/
+      date: '2010-09-10'
+      kind: interview
+      pages: pp.58–62
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 3
+    external_links: []
+    pages: 63p
+    isbn: 978-4-8356-1356-7
+  - id: we-love-pokemon-2013
+    shelf: mooks
+    title: WE LOVE! Pokémon -BLANKET-（宝島社ブランドムック）
+    title_zh: 宝岛社官方粉丝 MOOK《WE LOVE! Pokémon -BLANKET-》
+    author: 宝島社 编
+    publisher: 宝島社
+    date: '2013-10-31'
+    status: scan
+    summary: 配合《宝可梦 X·Y》发售推出的宝岛社公式品牌 MOOK，pp.2–7 与 pp.42–43 收录增田顺一与杉森建对谈及设定资料。本站已收录扫描译文。
+    people:
+    - 增田顺一
+    - 杉森建
+    works:
+    - 宝可梦 X·Y
+    posts:
+    - stem: 2013-10-31-scan-we-love-pokemon-xy-masuda-sugimori
+      title: 《宝可梦 X・Y》发售纪念访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E6%89%AB%E6%8F%8F/scan-we-love-pokemon-xy-masuda-sugimori/
+      date: '2013-10-31'
+      kind: scan
+      pages: p.02-07, p.42-43
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 原刊征集链（2013 · X·Y）
+      url: /wanted/#chain
+    isbn: 978-4-8002-1835-3
+  - id: oras-super-music-booklet-2014
+    shelf: mooks
+    title: ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート 付属ブックレット
+    title_zh: 《宝可梦 OR·AS》超级音乐完全版 OST 付属小册子（OVCP-0004）
+    author: オーバーラップ 编／GAME FREAK 声音团队
+    publisher: オーバーラップ（OVERLAP）
+    date: '2014-12-03'
+    status: scan
+    summary: 6CD 原声带套装（编号 OVCP-0004）付属 28 页全彩解说册，pp.18–21 与 pp.26–27 刊载增田顺一、景山将太、足立美奈子、佐藤仁美等声音团队座谈与曲目解说。本站已收录扫描译文。
+    people:
+    - 增田顺一
+    - 景山将太
+    - 足立美奈子
+    works:
+    - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+    posts:
+    - stem: 2014-12-03-scan-overlap-oras-super-music-roundtable
+      title: 《宝可梦 OR·AS 超级音乐全集》创作者座谈会与专栏
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%8E%9F%E5%A3%B0%E5%B8%A6%E8%AE%BF%E8%B0%88/scan-overlap-oras-super-music-roundtable/
+      date: '2014-12-03'
+      kind: interview
+      pages: p.18-21, p.26-27
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links: []
+  - id: pokemon-life-2015
+    shelf: mooks
+    title: ポケモンLife 創刊号（小学館スペシャル 2015年9月号）
+    title_zh: 《Pokémon Life》创刊号（面向成年粉丝的官方主题特刊）
+    author: 小学館 编
+    publisher: 小学館
+    date: '2015-07-30'
+    status: scan
+    summary: 小学馆推出的面向初代成长起来的成年玩家之官方特刊创刊号，pp.17–27 刊载总监大森滋谈《欧米伽红宝石·阿尔法蓝宝石》“共存”主题并首次公开剧情高潮绘分镜稿。本站已收录 11 页扫描译文。
+    people:
+    - 大森滋
+    works:
+    - 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+    posts:
+    - stem: 2015-07-30-scan-pokemon-life-2015-07-ohmori-oras
+      title: 与大森滋探寻ORAS魅力
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-pokemon-life-2015-07-ohmori-oras/
+      date: '2015-07-30'
+      kind: scan
+      pages: P.17–P.27（11 页；2048px 页图）
+    mentions: []
+    mention_total: 0
+    blog_mention_count: 0
+    external_links:
+    - label: 原刊征集链（2014–2015 · ORAS）
+      url: /wanted/#chain
+    pages: 80p
+    isbn: 杂志码 JAN 4910047130959
+  n: 8
+  scan_n: 6
+magazines:
+- key: ndream
+  name: Nintendo DREAM
+  region: 日本
+  publisher: アンビット / 毎日コミュニケーションズ
+  note: 任天堂系核心月刊（前身为 The 64 DREAM），长期刊载 GAME FREAK 深度开发秘话与角色/音乐专访。
+  n: 24
+  scan_n: 18
+  post_n: 36
+  from: '2003'
+  to: '2026'
+  issues:
+  - key: ndream-84
+    label: Vol.84（2003年2月21日・3月6日合併号）
+    date: '2003-02-21'
+    status: scan
+    posts:
+    - stem: 2003-02-21-scan-ndream-084-ruby-sapphire-interview
+      title: 宝可梦 红宝石·蓝宝石 大热纪念长访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-084-ruby-sapphire-interview/
+      date: '2003-02-21'
+      kind: scan
+      pages: P.118–125
+    people:
+    - 增田顺一
+    - 杉森建
+    wanted_id: ndream-84
+  - key: ndream-108
+    label: Vol.108（2004年3月21日号）
+    date: '2004-03-21'
+    status: scan
+    posts:
+    - stem: 2004-03-21-scan-ndream-108-frlg-developer-interview
+      title: 火红·叶绿 开发者访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-108-frlg-developer-interview/
+      date: '2004-03-21'
+      kind: scan
+      pages: P.88–95（8 个印刷页）
+    people:
+    - 增田顺一
+    - 渡边哲也
+    - 海野隆雄
+    - 西野弘二
+    - 近藤孝直
+    wanted_id: ndream-108
+  - key: ndream-120
+    label: Vol.120（2004年10月6日号）
+    date: '2004-09-06'
+    status: scan
+    posts:
+    - stem: 2004-09-06-scan-ndream-2004-10-06-emerald-prelaunch-scoop
+      title: 《宝可梦 绿宝石》发售直前 6 页专题特报
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2004-10-06-emerald-prelaunch-scoop/
+      date: '2004-09-06'
+      kind: scan
+      pages: 表紙、目次（P.3）、P.24–P.29
+    people: []
+  - key: ndream-174
+    label: Vol.174（2008年10月号）
+    date: '2008-08-21'
+    status: scan
+    posts:
+    - stem: 2008-08-21-scan-ndream-2008-10-tajiri-famicom-25th
+      title: 田尻智与任天堂的25年
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2008-10-tajiri-famicom-25th/
+      date: '2008-08-21'
+      kind: scan
+      pages: P36–45
+    - stem: 2008-08-21-scan-ndream-2008-10-platinum-special
+      title: 宝可梦 白金 直前特报
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2008-10-platinum-special/
+      date: '2008-08-21'
+      kind: scan
+      pages: P6–13；另附封面、目录
+    people:
+    - 田尻智
+    wanted_id: ndream-174
+  - key: ndream-176
+    label: Vol.176（2008年12月号）
+    date: '2008-10-21'
+    status: scan
+    posts:
+    - stem: 2008-10-21-scan-ndream-2008-12-masuda-rainbow-bridge
+      title: 增田顺一喜欢彩虹大桥
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2008-12-masuda-rainbow-bridge/
+      date: '2008-10-21'
+      kind: scan
+      pages: P102–103；P103右下角独立连载《アルキメX》不收入访谈正文
+    - stem: 2008-10-21-scan-ndream-2008-12-platinum-battle-dojo
+      title: GAME FREAK对战专访
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2008-12-platinum-battle-dojo/
+      date: '2008-10-21'
+      kind: scan
+      pages: P71–75；另附封面和目录
+    - stem: 2008-10-21-scan-ndream-2008-12-game-freak-interview
+      title: GAME FREAK谈宝可梦白金
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2008-12-game-freak-interview/
+      date: '2008-10-21'
+      kind: scan
+      pages: P76–79
+    people:
+    - 增田顺一
+    - 河内丸武史
+    - 川内丸武史
+    - 太田哲司
+    - 西野弘二
+    - 中津井优
+    wanted_id: ndream-176
+  - key: ndream-181
+    label: Vol.181（2009-05）
+    date: '2009-04-21'
+    status: text
+    posts:
+    - stem: 2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft
+      title: 《宝可梦不可思议迷宫》的过去、现在与未来：《空之探险队》开发团队长篇座谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-ndream-2009-04-issue181-pmd-sky-chunsoft/
+      date: '2009-04-21'
+      kind: interview
+    people:
+    - 長畑成一郎
+    - 石神宏紀
+    - 冨江慎一郎
+    - 川村久仁美
+    - 长畑成一郎
+    - 富江慎一郎
+    wanted_id: ndream-181
+    wanted_need: true
+  - key: ndream-187
+    label: Vol.187（2009年11月号）
+    date: '2009-09-21'
+    status: scan
+    posts:
+    - stem: 2009-09-21-scan-ndream-2009-11-hgss-developer-interview
+      title: 心金·魂银开发访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2009-11-hgss-developer-interview/
+      date: '2009-09-21'
+      kind: scan
+      pages: P.69–P.78
+    - stem: 2009-09-21-scan-ndream-2009-11-sugimori-charakami-special
+      title: 皮卡丘历代大集合与杉森建
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2009-11-sugimori-charakami-special/
+      date: '2009-09-21'
+      kind: scan
+      pages: P.79–P.85（7 页；2048px 页图）
+    people:
+    - 增田顺一
+    - 森本茂树
+    - 海野隆雄
+    - 森彰人
+    - 松岛贤二
+    - 一之濑刚
+    cover: /assets/img/wanted/ndream-187.jpg
+    wanted_id: ndream-187
+  - key: ndream-192
+    label: Vol.192（2010年4月号）
+    date: '2010-02-20'
+    status: scan
+    posts:
+    - stem: 2010-02-20-scan-ndream-2010-04-creatures-ranger-interview
+      title: 直击Creatures：宝可梦巡护员全解
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2010-04-creatures-ranger-interview/
+      date: '2010-02-20'
+      kind: scan
+      pages: P.69–P.75（7 页；2048px 页图）
+    - stem: 2010-02-20-scan-ndream-2010-04-pokemon-bw-first-reveal
+      title: 《宝可梦》完全新作始动
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2010-04-pokemon-bw-first-reveal/
+      date: '2010-02-20'
+      kind: scan
+      pages: P.6–9（4个印刷页，另附封面与目录图版）
+    - stem: 2010-02-20-scan-ndream-2010-04-pokemon-ranger-retrospective
+      title: 宝可梦巡护员系列通史
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2010-04-pokemon-ranger-retrospective/
+      date: '2010-02-20'
+      kind: scan
+      pages: P.76–P.83（8 页；2048px 页图）
+    people:
+    - 入江胜义
+    - 鸟居廉功
+    - 五十岚宽
+    - 渔康智
+    - 一同
+    - 予想
+    wanted_id: ndream-192
+  - key: ndream-199
+    label: Vol.199（2010年11月号）
+    date: '2010-09-21'
+    status: scan
+    posts:
+    - stem: 2010-09-21-scan-ndream-2010-11-five-regions-guide
+      title: 宝可梦五大地区观光指南
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2010-11-five-regions-guide/
+      date: '2010-09-21'
+      kind: scan
+      pages: P.69–P.83
+    people: []
+  - key: ndream-201
+    label: Vol.201（2011年1月号）
+    date: 2011-01
+    status: scan
+    posts:
+    - stem: 2010-11-20-scan-ndream-2011-01-bw-sound-gakkyoku-damashii
+      title: 宝可梦 黑·白 乐曲魂特别篇
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-01-bw-sound-gakkyoku-damashii/
+      date: '2010-11-20'
+      kind: scan
+      pages: P.18–P.23（6 页；2048px 页图）
+    - stem: 2010-11-20-scan-ndream-2011-01-bw-design-secrets
+      title: 宝可梦 黑·白 美术诞生秘闻
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-01-bw-design-secrets/
+      date: '2010-11-20'
+      kind: scan
+      pages: P.6–P.17
+    people:
+    - 杉森建
+    - 海野隆雄
+    - 大村祐介
+    - 景山将太
+    cover: /assets/img/wanted/ndream-201.jpg
+    wanted_id: ndream-201
+  - key: ndream-204
+    label: Vol.204（2011年4月号）
+    date: '2011-02-21'
+    status: scan
+    posts:
+    - stem: 2011-02-21-scan-ndream-2011-04-bw-design-secrets-part2
+      title: 宝可梦黑·白诞生秘话
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-04-bw-design-secrets-part2/
+      date: '2011-02-21'
+      kind: scan
+      pages: P.71–P.79
+    - stem: 2011-02-21-scan-ndream-2011-04-masuda-bridges
+      title: 增田顺一谈宝可梦桥梁设计
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-04-masuda-bridges/
+      date: '2011-02-21'
+      kind: scan
+      pages: P.80–P.83（4 页；2048px 页图）
+    people:
+    - 杉森建
+    - 海野隆雄
+    - 大村祐介
+    - 增田顺一
+    cover: /assets/img/wanted/ndream-204.jpg
+    wanted_id: ndream-204
+  - key: ndream-205
+    label: Vol.205（2011年5月号）
+    date: '2011-03-21'
+    status: scan
+    posts:
+    - stem: 2011-03-21-scan-ndream-2011-05-pokemon-typing-ds
+      title: 宝可梦打字DS 最新情报
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-05-pokemon-typing-ds/
+      date: '2011-03-21'
+      kind: scan
+      pages: P.64–65（2个印刷页）
+    - stem: 2011-03-21-scan-ndream-2011-05-bw-design-secrets-ex
+      title: 宝可梦 黑·白 诞生秘话EX
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-05-bw-design-secrets-ex/
+      date: '2011-03-21'
+      kind: scan
+      pages: P.69–P.81
+    - stem: 2011-03-21-scan-ndream-2011-05-ohmura-character-making
+      title: 角色之神：大村祐介
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-05-ohmura-character-making/
+      date: '2011-03-21'
+      kind: scan
+      pages: P.82–P.84（3 页；2048px 页图）
+    people:
+    - 杉森建
+    - 海野隆雄
+    - 大村祐介
+    cover: /assets/img/wanted/ndream-205.jpg
+    wanted_id: ndream-205
+  - key: ndream-bw-tanjou-hiwa
+    label: 2011年7月号 特別付録（Vol.207）『ポケモン誕生秘話』完全総集版
+    date: '2011-05-21'
+    status: scan
+    posts:
+    - stem: 2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-pokemon
+      title: 宝可梦诞生秘话 总集篇
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-bw-tanjou-hiwa-2011-pokemon/
+      date: '2011-05-21'
+      kind: scan
+      pages: P.18–P.37
+    - stem: 2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-characters
+      title: 宝可梦诞生秘话 29个角色的幕后
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-bw-tanjou-hiwa-2011-characters/
+      date: '2011-05-21'
+      kind: scan
+      pages: P.38–P.46（9 页；2048px 页图）
+    - stem: 2011-05-21-scan-ndream-bw-tanjou-hiwa-2011-popularity-poll
+      title: 合众地区宝可梦人气投票结果
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-bw-tanjou-hiwa-2011-popularity-poll/
+      date: '2011-05-21'
+      kind: scan
+      pages: P.4–P.17（10 页；2048px 页图）
+    people:
+    - 杉森建
+    - 海野隆雄
+    - 大村祐介
+    cover: /assets/img/wanted/ndream-bw-tanjou-hiwa.jpg
+    wanted_id: ndream-bw-tanjou-hiwa
+  - key: ndream-221
+    label: Vol.221（2012年9月号）
+    date: '2012-07-21'
+    status: scan
+    posts:
+    - stem: 2012-07-21-scan-ndream-221-b2w2-developer-interview
+      title: 宝可梦 黑2·白2 开发者访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-221-b2w2-developer-interview/
+      date: '2012-07-21'
+      kind: scan
+      pages: P.12–16
+    - stem: 2012-07-21-scan-ndream-2012-09-b2w2-developer-interview
+      title: 只有《2》才能做到的冒险
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2012-09-b2w2-developer-interview/
+      date: '2012-07-21'
+      kind: scan
+      pages: P.12–16访谈，P.17同刊攻略附页，另保留封面和目录图版
+    people:
+    - 增田顺一
+    - 海野隆雄
+    - 一之濑刚
+    - 佐藤仁美
+    cover: /assets/img/wanted/ndream-221.jpg
+    wanted_id: ndream-221
+  - key: ndream-222
+    label: Vol.222（2012年10月号）
+    date: '2012-08-21'
+    status: scan
+    posts:
+    - stem: 2012-08-21-scan-ndream-2012-10-b2w2-pickup-secrets
+      title: 合众任务与宝可好莱坞秘闻
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2012-10-b2w2-pickup-secrets/
+      date: '2012-08-21'
+      kind: scan
+      pages: P.22–27
+    - stem: 2012-08-21-scan-ndream-222-b2w2-pwt-pokewood
+      title: 宝可梦B2·W2 开发秘闻与攻略
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-222-b2w2-pwt-pokewood/
+      date: '2012-08-21'
+      kind: scan
+      pages: P.22–29（8 个印刷页）
+    - stem: 2012-08-21-scan-ndream-2012-10-pokemon-music-interview
+      title: 宝可梦音乐以进化为目标
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2012-10-pokemon-music-interview/
+      date: '2012-08-21'
+      kind: scan
+      pages: P.28–29（2个印刷页）
+    people:
+    - 增田顺一
+    - 海野隆雄
+    - 一之濑刚
+    - 佐藤仁美
+    cover: /assets/img/wanted/ndream-222.jpg
+    wanted_id: ndream-222
+  - key: ndream-235
+    label: Vol.235（2013年11月号 別冊付録）
+    date: '2013-09-21'
+    status: scan
+    posts:
+    - stem: 2013-09-21-scan-ndream-235-xy-developer-interview
+      title: 增田顺一与森本茂树谈《宝可梦 X·Y》对战
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-235-xy-developer-interview/
+      date: '2013-09-21'
+      kind: scan
+      pages: P.4–13（10 个印刷页，5 张跨页图）
+    people:
+    - 增田顺一
+    - 森本茂树
+    pages: 扫描记录 P.1–P.5
+    wanted_id: ndream-235
+  - key: ndream-236
+    label: Vol.236（2013年12月号）
+    date: '2013-10-21'
+    status: scan
+    posts:
+    - stem: 2013-10-21-scan-ndream-2013-12-xy-character-design-interview
+      title: 卡洛斯人物开发秘话
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2013-12-xy-character-design-interview/
+      date: '2013-10-21'
+      kind: scan
+      pages: P.12–P.17
+    people:
+    - 杉森建
+    - 大村祐介
+    - 中津井优
+    cover: /assets/img/wanted/ndream-236.jpg
+    pages: 12–17
+    wanted_id: ndream-236
+  - key: ndream-237
+    label: Vol.237（2014年1月号）
+    date: 2014-01
+    status: scan
+    posts:
+    - stem: 2013-11-21-scan-ndream-2014-01-lumiose-city-guide
+      title: 密阿雷市完全观光指南
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2014-01-lumiose-city-guide/
+      date: '2013-11-21'
+      kind: scan
+      pages: P.16–P.19（4 页；2048px 页图）
+    - stem: 2013-11-21-scan-ndream-2014-01-xy-sound-team-interview
+      title: 宝可梦X·Y声音团队访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2014-01-xy-sound-team-interview/
+      date: '2013-11-21'
+      kind: scan
+      pages: P.20–P.25
+    - stem: 2013-11-21-scan-ndream-2014-01-mega-evolution-special
+      title: 超级进化宝可梦彻底解析
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2014-01-mega-evolution-special/
+      date: '2013-11-21'
+      kind: scan
+      pages: P.6–P.15（10 页；2048px 页图）
+    people:
+    - 景山将太
+    - 佐藤仁美
+    - 足立美奈子
+    cover: /assets/img/wanted/ndream-237.jpg
+    wanted_id: ndream-237
+  - key: ndream-250
+    label: Vol.250（2015-02）
+    date: 2015-02
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    wanted_id: ndream-250
+    wanted_title: ORAS「收集攻略本」附册中的声音访谈
+    wanted_need: true
+  - key: ndream-254
+    label: Vol.254（2015-04-21）
+    date: '2015-04-21'
+    status: scan
+    posts:
+    - stem: 2015-04-21-scan-ndream-254-oras-ohmori-sugimori-morimoto-iwao
+      title: ORAS开发者圆桌：超级进化、角色秘闻与对战生态
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-254-oras-ohmori-sugimori-morimoto-iwao/
+      date: '2015-04-21'
+      kind: scan
+      pages: p.44-51
+    people:
+    - 大森滋
+    - 杉森建
+    - 森本茂树
+    - 岩尾和昌
+    pages: p.44-51
+    wanted_id: ndream-254
+  - key: ndream-expansion-2020
+    label: 2020年4月号
+    date: 2020-04
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: ndream-expansion-2020
+    wanted_title: 铠之孤岛／冠之雪原：先查采访栏目
+    wanted_need: true
+  - key: ndream-bdsp-2021
+    label: 2021年11–12月号
+    date: 2021-11
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: ndream-bdsp-2021
+    wanted_title: BDSP：先查 ILCA／主创访谈
+    wanted_need: true
+  - key: ndream-357
+    label: Vol.357（2024-02）
+    date: 2024-02
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: ndream-357
+    wanted_title: 零之秘宝／四天王特集：采访待确认
+    wanted_need: true
+  - key: ndream-za-388
+    label: Vol.388／2026年9月号
+    date: 2026-09
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: ndream-za-388
+    wanted_title: 《Z-A》企划：先查工作人员原话
+    wanted_need: true
+- key: famitsu
+  name: 週刊ファミ通
+  region: 日本
+  publisher: エンターブレイン / KADOKAWA
+  note: 日本综合游戏周刊，覆盖历代发售纪念长访、别册附录与增刊号声音/系统专题。
+  n: 27
+  scan_n: 7
+  post_n: 13
+  from: '2004'
+  to: '2025'
+  issues:
+  - key: famitsu-823
+    label: No.823
+    date: '2004'
+    status: known
+    posts: []
+    people: []
+    pages: 147–151
+    wanted_id: famitsu-823
+    wanted_title: 《绿宝石》发售前访谈
+    wanted_need: true
+  - key: famitsu-880
+    label: No.880（2005年10月28日号）
+    date: '2005-10-14'
+    status: text
+    posts:
+    - stem: 2005-10-14-interview-famitsu-880-2005-ishihara-nakamura-miyamoto-pmd
+      title: 支撑《宝可梦不可思议迷宫》的三张面孔齐聚——石原恒和 × 中村光一 × 宫本茂对谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-famitsu-880-2005-ishihara-nakamura-miyamoto-pmd/
+      date: '2005-10-14'
+      kind: interview
+    people:
+    - 石原恒和
+    - 中村光一
+    - 宫本茂
+    - 椙山浩一
+  - key: famitsu-955
+    label: No.955
+    date: '2007'
+    status: known
+    posts: []
+    people: []
+    wanted_id: famitsu-955
+    wanted_title: 《宝可梦不可思议迷宫》开发者访谈（2007 年）
+    wanted_need: true
+  - key: famitsu-2007
+    label: No.2007
+    date: '2007-04-06'
+    status: text
+    posts:
+    - stem: 2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel
+      title: 石原恒和 × 中村光一谈《宝可梦不可思议迷宫》550万热销与 DS 双版续作
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-2007-04-06-ishihara-pmd-sequel/
+      date: '2007-04-06'
+      kind: interview
+    people:
+    - 石原恒和
+    - 中村光一
+  - key: famitsu-1084
+    label: No.1084（2009年9月24日号）
+    date: '2009-09-24'
+    status: scan
+    posts:
+    - stem: 2009-09-10-scan-famitsu-1084-hgss-ishihara
+      title: 石原恒和谈《心金·魂银》十年沉淀与宝可梦计步器
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/scan-famitsu-1084-hgss-ishihara/
+      date: '2009-09-10'
+      kind: interview
+    people:
+    - 石原恒和
+    - 岩田聪
+    wanted_id: famitsu-2009-09-24
+  - key: famitsu-1085
+    label: No.1085（2009年10月1日号）
+    date: '2009-10-01'
+    status: scan
+    posts:
+    - stem: 2009-09-17-scan-famitsu-1085-hgss-morimoto-developers
+      title: 直击 GAME FREAK 开发团队：《心金·魂银》的魅力就在这里
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/scan-famitsu-1085-hgss-morimoto-developers/
+      date: '2009-09-17'
+      kind: interview
+    people:
+    - 森本茂树
+    - 增田顺一
+    - 松岛贤二
+    - 森彰人
+    wanted_id: famitsu-2009-10-01
+  - key: famitsu-1137
+    label: No.1137（2010年9月30日号）
+    date: '2010-09-30'
+    status: scan
+    posts:
+    - stem: 2010-09-16-scan-famitsu-1137-bw-launch-interview
+      title: 宝可梦迈向新生
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-famitsu-1137-bw-launch-interview/
+      date: '2010-09-16'
+      kind: scan
+      pages: P.176–177（2 个印刷页）
+    people:
+    - 石原恒和
+    - 增田顺一
+    wanted_id: famitsu-1137
+  - key: famitsu-1138
+    label: No.1138（2010年10月7日号）
+    date: '2010-10-07'
+    status: scan
+    posts:
+    - stem: 2010-09-23-scan-famitsu-1138-bw-secrets-interview
+      title: 增田顺一谈宝可梦黑白的革新
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-famitsu-1138-bw-secrets-interview/
+      date: '2010-09-23'
+      kind: scan
+      pages: P.114–115（2 个印刷页）
+    people:
+    - 增田顺一
+    wanted_id: famitsu-1138
+  - key: famitsu-1146
+    label: No.1146（2010年12月16日号）
+    date: '2010-12-16'
+    status: text
+    posts:
+    - stem: 2010-12-02-interview-famitsu-1146-matsumiya-bw-scenario
+      title: 剧本负责人松宫稔展专访
+      url: /%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E4%B8%BB%E7%B3%BB%E5%88%97/%E5%AE%9E%E4%BD%93%E6%9D%82%E5%BF%97%E4%B8%93%E8%AE%BF/interview-famitsu-1146-matsumiya-bw-scenario/
+      date: '2010-12-02'
+      kind: interview
+    people:
+    - 松宮稔展
+    - 松宫稔展
+    wanted_id: famitsu-1146
+    wanted_need: true
+  - key: famitsu-1153
+    label: No.1153（2011年1月）
+    date: '2011-01-06'
+    status: text
+    posts:
+    - stem: 2011-01-06-interview-famitsu-1153-ota-ohmori-c-gear
+      title: 通信开发内幕与瞬间交错通信
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E6%91%98%E5%BD%95/interview-famitsu-1153-ota-ohmori-c-gear/
+      date: '2011-01-06'
+      kind: interview
+    people:
+    - 太田哲司
+    - 大森滋
+    wanted_id: famitsu-1153
+    wanted_need: true
+  - key: famitsu-1155
+    label: No.1155（2011年2月3日号）
+    date: '2011-02-03'
+    status: text
+    posts:
+    - stem: 2011-01-20-interview-famitsu-1155-morimoto-taya-iwao-battle-secrets
+      title: 开发团队讲述对战的秘密
+      url: /%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E4%B8%BB%E7%B3%BB%E5%88%97/%E5%AE%9E%E4%BD%93%E6%9D%82%E5%BF%97%E4%B8%93%E8%AE%BF/interview-famitsu-1155-morimoto-taya-iwao-battle-secrets/
+      date: '2011-01-20'
+      kind: interview
+    people:
+    - 森本茂树
+    - 田谷正夫
+    - 岩尾和昌
+    - 增田顺一
+    wanted_id: famitsu-1155
+    wanted_need: true
+  - key: famitsu-1229
+    label: No.1229
+    date: '2012-07-05'
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 海野隆雄
+    wanted_id: famitsu-1229
+    wanted_title: 開発キーパーソンインタビュー 1 · 制作人与总监
+    wanted_need: true
+  - key: famitsu-1230
+    label: No.1230
+    date: '2012-07-12'
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 海野隆雄
+    wanted_id: famitsu-1230
+    wanted_title: 開発キーパーソンインタビュー 2 · 方向 · 角色 · 世界
+    wanted_need: true
+  - key: famitsu-1232
+    label: No.1232
+    date: '2012-07-26'
+    status: known
+    posts: []
+    people:
+    - 大村祐介
+    - 大久保智彦
+    wanted_id: famitsu-1232
+    wanted_title: 開発キーパーソンインタビュー 3 · 设计与美术
+    wanted_need: true
+  - key: famitsu-1233
+    label: No.1233（2012年8月2日・9日合併号）
+    date: '2012-08-02'
+    status: scan
+    posts:
+    - stem: 2012-07-19-scan-famitsu-1233-b2w2-interview
+      title: 黑2·白2开发访谈：策划篇
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-famitsu-1233-b2w2-interview/
+      date: '2012-07-19'
+      kind: scan
+      pages: P.190–191（2 个印刷页）
+    people:
+    - 斉藤優史
+    - 齐藤优史
+    wanted_id: famitsu-1233
+  - key: famitsu-1235
+    label: No.1235
+    date: '2012-08-16'
+    status: known
+    posts: []
+    people:
+    - 佐藤仁美
+    - 一之濑刚
+    wanted_id: famitsu-1235
+    wanted_title: 開発キーパーソンインタビュー 5 · 声音
+    wanted_need: true
+  - key: famitsu-2013-10-24
+    label: 2013年10月24日号
+    date: '2013-10-24'
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    wanted_id: famitsu-2013-10-24
+    wanted_title: 《X·Y》发售直前增田顺一访谈
+    wanted_need: true
+  - key: famitsu-2013-11-07-14
+    label: 2013年11月7・14日合併号
+    date: '2013-11-07'
+    status: known
+    posts: []
+    people: []
+    wanted_id: famitsu-2013-11-07-14
+    wanted_title: 《X·Y》开发关键人物访谈
+    wanted_need: true
+  - key: famitsu-1355
+    label: No.1355（2014年12月4日号 別冊付録 冒険ナビBOOK）
+    date: '2014-11-20'
+    status: scan
+    posts:
+    - stem: 2014-11-20-scan-famitsu-1355-supp-oras-masuda-ohmori
+      title: 开发关键人物访谈：系列最新作的秘密
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-famitsu-1355-supp-oras-masuda-ohmori/
+      date: '2014-11-20'
+      kind: scan
+      pages: p.46-50
+    people:
+    - 增田顺一
+    - 大森滋
+    pages: p.46-50
+    wanted_id: famitsu-2014-12-04
+  - key: famitsu-1361
+    label: No.1361（2015年1月15日増刊号）
+    date: '2014-12-25'
+    status: scan
+    posts:
+    - stem: 2014-12-25-scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi
+      title: 《宝可梦 OR·AS》声音的秘密
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E6%89%AB%E6%8F%8F/scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi/
+      date: '2014-12-25'
+      kind: scan
+      pages: p.266-268
+    people:
+    - 增田顺一
+    - 大森滋
+    - 景山
+    - 足立
+    - 增田
+    - 大森
+  - key: famitsu-2016-07-28
+    label: 2016年7月28日号
+    date: '2016-07-28'
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 大森滋
+    wanted_id: famitsu-2016-07-28
+    wanted_title: 《太阳·月亮》发售前增田 × 大森访谈
+    wanted_need: true
+  - key: famitsu-2016-12-01
+    label: 2016年12月1日号
+    date: '2016-12-01'
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 大森滋
+    wanted_id: famitsu-2016-12-01
+    wanted_title: 《太阳·月亮》发售特集中的开发者采访
+    wanted_need: true
+  - key: famitsu-2019-11-28
+    label: 2019年11月28日号（剑·盾发售纪念特集）
+    date: '2019-11-28'
+    status: text
+    posts:
+    - stem: 2019-10-25-interview-famitsu-2019-swsh-autosave
+      title: 增田顺一与大森滋谈剑盾培育
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-2019-swsh-autosave/
+      date: '2019-10-25'
+      kind: interview
+    people:
+    - 増田順一
+    - 大森滋
+    - 增田顺一
+    wanted_id: famitsu-2019-11-28
+    wanted_need: true
+  - key: famitsu-bdsp-2022
+    label: 2022年2月3日号
+    date: '2022-02-03'
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: famitsu-bdsp-2022
+    wanted_title: BDSP 神奥回顾特集：采访待确认
+    wanted_need: true
+  - key: famitsu-pla-2022
+    label: 2022年2月10日号
+    date: '2022-02-10'
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: famitsu-pla-2022
+    wanted_title: 《阿尔宙斯》发售纪念特集：采访待确认
+    wanted_need: true
+  - key: famitsu-1772
+    label: No.1772／2022年12月1日号
+    date: '2022-12-01'
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: famitsu-1772
+    wanted_title: 《朱·紫》发售特集：采访待确认
+    wanted_need: true
+  - key: famitsu-1918
+    label: No.1918／2025年10月23日号
+    date: '2025-10-23'
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: famitsu-1918
+    wanted_title: 《Z-A》发售前冒险指南：采访待确认
+    wanted_need: true
+- key: famimaga
+  name: ファミマガ64 / FC Magazine
+  region: 日本
+  publisher: 徳間書店
+  note: 初代至金银黎明期的重要任天堂系刊物，刊有田尻智×裕木奈江对谈与早期《宝可梦2》传真问答。
+  n: 4
+  scan_n: 2
+  post_n: 2
+  from: '1996'
+  to: '1998'
+  issues:
+  - key: famicom-magazine-1996-13
+    label: ファミリーコンピュータMagazine No.13
+    date: '1996-06-28'
+    status: known
+    posts: []
+    people:
+    - 田尻智
+    wanted_id: famicom-magazine-1996-13
+    wanted_title: 初代相关访谈 / FAX 问答
+    wanted_need: true
+  - key: famimaga64-1996-08
+    label: ファミマガ64 No.4・5
+    date: '1996-08-23'
+    status: known
+    posts: []
+    people:
+    - 田尻智
+    pages: 30–31
+    wanted_id: famimaga64-1996-08
+    wanted_title: 《宝可梦2》制作中的田尻智 · FAX 问答
+    wanted_need: true
+  - key: famimaga64-26
+    label: ファミマガ64 Issue 26（1997年11月号）
+    date: '1997-09-30'
+    status: scan
+    posts:
+    - stem: 1997-09-30-scan-famimaga64-1997-11-tajiri-interview
+      title: 田尻智谈《宝可梦》原点与续作
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-famimaga64-1997-11-tajiri-interview/
+      date: '1997-09-30'
+      kind: scan
+      pages: 目次 + P.6–P.13
+    people:
+    - 田尻智
+    - 裕木奈江
+    wanted_id: famimaga64-26
+  - key: famimaga64-28
+    label: ファミマガ64 Issue 28（1998年1月号）
+    date: 1998-01
+    status: scan
+    posts:
+    - stem: 1997-11-30-scan-famimaga64-1998-01-tajiri-yuuki-interview
+      title: 田尻智与裕木奈江的《宝可梦》机密访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-famimaga64-1998-01-tajiri-yuuki-interview/
+      date: '1997-11-30'
+      kind: scan
+      pages: P.70
+    people:
+    - 田尻智
+    - 裕木奈江
+    pages: '70'
+    wanted_id: famimaga64-28
+- key: 64dream
+  name: The 64 DREAM
+  region: 日本
+  publisher: 毎日コミュニケーションズ
+  note: 《Nintendo DREAM》前身，收录 2000 年《金·银》发售期核心开发访谈。
+  n: 1
+  scan_n: 1
+  post_n: 1
+  from: '2000'
+  to: '2000'
+  issues:
+  - key: 64dream-41
+    label: '#41（2000年2月号）'
+    date: '2000-02-01'
+    status: scan
+    posts:
+    - stem: 2000-02-01-scan-64dream-41-gold-silver-developer-interview
+      title: '《宝可梦 金·银》四人开发专访（The 64 DREAM #41）'
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E6%89%AB%E6%8F%8F/scan-64dream-41-gold-silver-developer-interview/
+      date: '2000-02-01'
+      kind: scan
+      pages: p.71-73
+    people:
+    - 增田顺一
+    - 渡边哲也
+    - 森本茂树
+    - 西野弘二
+    - 杉森建
+    - 田尻智
+    wanted_id: 64dream-41
+- key: continue
+  name: CONTINUE
+  region: 日本
+  publisher: 太田出版
+  note: 流行文化与游戏深度访谈双月刊，多次推出 GAME FREAK 专题、田尻智访谈与森本茂树／杉森建长访。
+  n: 3
+  scan_n: 3
+  post_n: 6
+  from: '2005'
+  to: '2007'
+  issues:
+  - key: continue-23
+    label: Vol.23（2005年8月号）
+    date: '2005-08-18'
+    status: scan
+    posts:
+    - stem: 2026-08-29-continue-vol23-tuya-scan-archive
+      title: CONTINUE Vol.23《名誉无职，行走于永田町》修正版
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/continue-vol23-tuya-scan-archive/
+      date: '2026-08-30'
+      kind: interview
+      pages: 1 页（Docs 仅展示插图裁片）
+    - stem: 2005-08-18-scan-continue-vol23-gamefreak-special
+      title: GAME FREAK 玩《Dots》
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-continue-vol23-gamefreak-special/
+      date: '2005-08-18'
+      kind: scan
+      pages: P.65–70（6个印刷页，另保留封面图版）
+    - stem: 2005-08-18-scan-continue-vol23-drill-dozer
+      title: GAME FREAK的钻头动作游戏
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-continue-vol23-drill-dozer/
+      date: '2005-08-18'
+      kind: scan
+      pages: P.71–72
+    people:
+    - 田尻智
+    - 杉森建
+    - 增田顺一
+    - 海野隆雄
+    - 吉田宏信
+    - 江尾可奈子
+    wanted_id: continue-23
+  - key: continue-31
+    label: Vol.31（2006年12月号）
+    date: '2006-12-01'
+    status: scan
+    posts:
+    - stem: 2006-11-01-continue-vol31-aoi-yu-pikachu
+      title: 苍井优 × 皮卡丘
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/continue-vol31-aoi-yu-pikachu/
+      date: '2006-11-01'
+      kind: scan
+      pages: P.14–15（照片页与访谈页）
+    - stem: 2026-08-29-continue-vol31-scan-archive
+      title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/continue-vol31-scan-archive/
+      date: '2026-08-29'
+      kind: interview
+      pages: 原始扫描共18份（16组跨页扫描＋封面、封底）
+    people:
+    - 苍井优
+    - 犬山犬子
+    - 中川翔子
+    - 田尻智
+    - 古泉智浩
+    - 杉森建
+  - key: continue-32
+    label: Vol.32（2007年2月号）
+    date: '2007-02-24'
+    status: scan
+    posts:
+    - stem: 2026-08-29-continue-vol32-scan-archive
+      title: 田尻智与中川翔子对谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/continue-vol32-scan-archive/
+      date: '2007-02-24'
+      kind: scan
+      pages: P.100–P.112
+    people:
+    - 田尻智
+    - 中川翔子
+    cover: /assets/img/wanted/continue-32.jpg
+    wanted_id: continue-32
+- key: illustration
+  name: illustration（イラストレーション）
+  region: 日本
+  publisher: 玄光社
+  note: 日本插画专业双月刊，No.229 推出宝可梦集换式卡牌 25 周年大型特辑，含 8 篇画师与 Creatures 专访。
+  n: 1
+  scan_n: 1
+  post_n: 8
+  from: '2021'
+  to: '2021'
+  issues:
+  - key: illustration-229
+    label: No.229（2021年3月号・宝可梦卡牌25周年特辑）
+    date: '2021-01-18'
+    status: scan
+    posts:
+    - stem: 2021-01-18-scan-illustration-229-20-illustrators-best-cards
+      title: 20位宝可梦卡牌公认插画师亲选：我最喜爱的一张卡
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-illustration-229-20-illustrators-best-cards/
+      date: '2021-01-18'
+      kind: interview
+    - stem: 2021-01-18-scan-illustration-229-four-illustrators-roundtable
+      title: 宝可梦卡牌公认插画师四人座谈：姬野影丸 × 齐藤Kouki × kirisAki × sowsow
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-illustration-229-four-illustrators-roundtable/
+      date: '2021-01-18'
+      kind: interview
+    - stem: 2021-01-18-scan-illustration-229-mitsuhiro-arita
+      title: 专访有田满弘：描绘宝可梦集换式卡牌游戏二十余年
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-illustration-229-mitsuhiro-arita/
+      date: '2021-01-18'
+      kind: interview
+    - stem: 2021-01-18-scan-illustration-229-creatures-tcg-workflow
+      title: 宝可梦集换式卡牌游戏诞生之地与插画制作流程
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-illustration-229-creatures-tcg-workflow/
+      date: '2021-01-18'
+      kind: interview
+      pages: pp.30–35
+    - stem: 2021-01-18-scan-illustration-229-satoru-nagaya
+      title: 专访《宝可梦集换式卡牌游戏》艺术总监长屋悟：向插画师寻求什么
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-illustration-229-satoru-nagaya/
+      date: '2021-01-18'
+      kind: interview
+      pages: pp.38–41
+    - stem: 2021-01-18-scan-illustration-229-7-artists-concept-cards
+      title: 特别企划：7位插画家描绘的《宝可梦集换式卡牌游戏》插画
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-illustration-229-7-artists-concept-cards/
+      date: '2021-01-18'
+      kind: interview
+      pages: pp.42–49
+    - stem: 2021-01-18-scan-illustration-229-tcg-25th-history
+      title: 点缀《宝可梦集换式卡牌游戏》的插画作品
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-illustration-229-tcg-25th-history/
+      date: '2021-01-18'
+      kind: interview
+      pages: pp.4–23
+    - stem: 2021-01-18-scan-illustration-229-yuu-nishida
+      title: 专访西田Yuu：从宝可梦卡牌插画大奖赛夺冠到公认插画师之路
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/scan-illustration-229-yuu-nishida/
+      date: '2021-01-18'
+      kind: interview
+      pages: pp.50–51
+    people:
+    - Anesaki Dynamic
+    - Hideki Ishikawa
+    - 伊里日叶
+    - 江川晃
+    - 木村直代
+    - 楠部文
+- key: switch
+  name: SWITCH
+  region: 日本
+  publisher: スイッチ・パブリッシング
+  note: 文化与视觉杂志，Vol.39 No.11 推出宝可梦 25 周年大型特辑，涵盖化石博物馆、POKÉTOON 与石原恒和对谈。
+  n: 1
+  scan_n: 1
+  post_n: 3
+  from: '2021'
+  to: '2021'
+  issues:
+  - key: switch-39-11
+    label: Vol.39 No.11（2021年11月号・宝可梦25周年特辑）
+    date: '2021-10-20'
+    status: scan
+    posts:
+    - stem: 2021-10-20-scan-switch-2021-aiba-daisuke-fossil-museum
+      title: SWITCH 2021：“宝可梦化石博物馆”特辑与相场大佑专访
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/scan-switch-2021-aiba-daisuke-fossil-museum/
+      date: '2021-10-20'
+      kind: interview
+    - stem: 2021-10-20-scan-switch-2021-ishihara-ochiai-future
+      title: 石原恒和 × 落合阳一：娱乐的未来
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/scan-switch-2021-ishihara-ochiai-future/
+      date: '2021-10-20'
+      kind: interview
+    - stem: 2021-10-20-scan-switch-2021-poketoon-directors
+      title: 《SWITCH》POKÉTOON 七部动画短片导演访谈
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/scan-switch-2021-poketoon-directors/
+      date: '2021-10-20'
+      kind: interview
+    people:
+    - 相场大佑
+    - 久保匡
+    - G. Masukawa
+    - INO SHIN
+    - KATO JUNPEI
+    - 石原恒和
+- key: dengeki
+  name: 電撃系杂志（GAMES / N64 / DS）
+  region: 日本
+  publisher: アスキー・メディアワークス
+  note: 涵盖《電撃GAMES》《電撃NINTENDO64》《電撃DS&Wii》《デンゲキニンテンドーDS》等电击系纸本刊物。
+  n: 4
+  scan_n: 1
+  post_n: 1
+  from: '2000'
+  to: '2010'
+  issues:
+  - key: dengeki-n64-2000-01
+    label: 電撃NINTENDO64 2000年1月号
+    date: 2000-01
+    status: known
+    posts: []
+    people: []
+    wanted_id: dengeki-n64-2000-01
+    wanted_title: 苦労話インタビュー 『ポケモン 金・銀』開発秘話!!
+    wanted_need: true
+  - key: dengeki-dswii-3
+    label: 電撃DS&Wii Vol.3（2008年10月号）
+    date: 2008-10
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: dengeki-dswii-3
+    wanted_title: 《白金》专题（附《ポケットモンスター エントリーブック》）
+    wanted_need: true
+  - key: dengeki-ds-2009
+    label: デンゲキニンテンドーDS 2009年9–10月号
+    date: 2009-09
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: dengeki-ds-2009
+    wanted_title: 《心金·魂银》专题
+    wanted_need: true
+  - key: dengeki-games-14
+    label: 電撃GAMES Vol.14（2010年10月15日発行）
+    date: '2010-10-15'
+    status: scan
+    posts:
+    - stem: 2010-10-15-scan-dengeki-games-vol14-bw-gamefreak-interview
+      title: 宝可梦 黑·白 改变与不变
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-dengeki-games-vol14-bw-gamefreak-interview/
+      date: '2010-10-15'
+      kind: scan
+      pages: P.252–P.253
+    people:
+    - 增田顺一
+    - 杉森建
+    - 大森滋
+    - 太田哲司
+    - 水口舞
+    cover: /assets/img/wanted/dengeki-games-14.jpg
+    wanted_id: dengeki-games-14
+- key: corocoro
+  name: コロコロコミック
+  region: 日本
+  publisher: 小学館
+  note: 《快乐龙》月刊及别册附录，长期承担宝可梦新作独家首发情报与早期开发访谈。
+  n: 1
+  scan_n: 1
+  post_n: 1
+  from: '2005'
+  to: '2005'
+  issues:
+  - key: corocoro-2005-08
+    label: 2005 年 8 月号 别册附录
+    date: '2005-07-15'
+    status: scan
+    posts:
+    - stem: 2005-07-15-scan-corocoro-200508-diamond-pearl-scoop
+      title: 宝可梦 钻石·珍珠 紧急采访
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-corocoro-200508-diamond-pearl-scoop/
+      date: '2005-07-15'
+      kind: scan
+      pages: P.25–28
+    people:
+    - 增田顺一
+    wanted_id: corocoro-2005-08
+- key: cgworld
+  name: CGWORLD
+  region: 日本
+  publisher: ボーンデジタル
+  note: 日本 3DCG 专业月刊，刊载宝可梦 3D 制作管线与美术技术专题。
+  n: 1
+  scan_n: 1
+  post_n: 1
+  from: '2017'
+  to: '2017'
+  issues:
+  - key: cgworld-227
+    label: Vol.227（2017年7月号）
+    date: '2017-06-10'
+    status: scan
+    posts:
+    - stem: 2017-06-10-scan-cgworld-2017-07-game-graphics-studio-extra
+      title: 宝可梦3D资产制作现场
+      url: /%E6%9D%82%E5%BF%97%E7%89%B9%E8%BE%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-cgworld-2017-07-game-graphics-studio-extra/
+      date: '2017-06-10'
+      kind: scan
+      pages: 原刊4页PR专题
+    people:
+    - 海野隆雄
+    cover: /assets/img/wanted/cgworld-227.jpg
+    wanted_id: cgworld-227
+- key: critique
+  name: ゲーム批評 / ゲーム会議
+  region: 日本
+  publisher: マイクロデザイン出版局 / 新紀元社
+  note: 1990 年代末硬核游戏评论志，收录杉森建封面画家专访与 GAME FREAK 四人座谈。
+  n: 3
+  scan_n: 1
+  post_n: 1
+  from: '1997'
+  to: '1997'
+  issues:
+  - key: gamehihyou-14
+    label: ゲーム批評 Vol.14
+    date: '1997-04-10'
+    status: known
+    posts: []
+    people:
+    - 杉森建
+    pages: '53'
+    wanted_id: gamehihyou-14
+    wanted_title: COVER ARTIST INTERVIEW · 杉森建
+    wanted_need: true
+  - key: game-kaigi-9-tajiri
+    label: ゲーム会議 Vol.9（1997年8月号）
+    date: 1997-08
+    status: known
+    posts: []
+    people:
+    - 田尻智
+    wanted_id: game-kaigi-9-tajiri
+    wanted_title: 同期特辑中的田尻智访谈
+    wanted_need: true
+  - key: game-kaigi-9
+    label: ゲーム会議 Vol.9（1997年8月号）
+    date: '1997-08-20'
+    status: scan
+    posts:
+    - stem: 1997-08-20-scan-game-kaigi-1997-09-gamefreak-roundtable
+      title: 为交换而生的《宝可梦》
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-game-kaigi-1997-09-gamefreak-roundtable/
+      date: '1997-08-20'
+      kind: scan
+      pages: 表紙 + P.4–P.11
+    people:
+    - 杉森建
+    - 森本茂树
+    - 增田顺一
+    - 太田健程
+    wanted_id: game-kaigi-9
+- key: culture
+  name: ダ・ヴィンチ / オトナファミ
+  region: 日本
+  publisher: メディアファクトリー / エンターブレイン
+  note: 大众阅读与娱乐文化月刊，黑白世代前后刊载多篇增田顺一与杉森建面向大众读者的专访。
+  n: 3
+  scan_n: 3
+  post_n: 3
+  from: '2011'
+  to: '2011'
+  issues:
+  - key: davinci-2011-01
+    label: ダ・ヴィンチ 2011年1月号（通巻201号）
+    date: 2011-01
+    status: scan
+    posts:
+    - stem: 2010-12-06-scan-davinci-2011-01-masuda-interview
+      title: 大人也爱宝可梦
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-davinci-2011-01-masuda-interview/
+      date: '2010-12-06'
+      kind: scan
+      pages: P.132–P.133
+    people:
+    - 增田顺一
+    cover: /assets/img/wanted/davinci-2011-01.jpg
+    wanted_id: davinci-2011-01
+  - key: davinci-2011-02
+    label: ダ・ヴィンチ 2011年2月号
+    date: '2011-01-06'
+    status: scan
+    posts:
+    - stem: 2011-01-06-scan-davinci-201102-masuda-comment
+      title: 大人也着迷的《宝可梦》
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-davinci-201102-masuda-comment/
+      date: '2011-01-06'
+      kind: scan
+      pages: P.132–133（2 个印刷页）
+    people:
+    - 增田顺一
+    wanted_id: davinci-2011-02
+  - key: otonafami-2011-03
+    label: オトナファミ 2011年3月号
+    date: '2011-01-20'
+    status: scan
+    posts:
+    - stem: 2011-01-20-scan-otonafamily-201103-masuda-bw-adults
+      title: 最初三只的诞生
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-otonafamily-201103-masuda-bw-adults/
+      date: '2011-01-20'
+      kind: scan
+      pages: P.12（1 个印刷页）
+    people:
+    - 杉森建
+    - 增田顺一
+    wanted_id: otonafami-2011-03
+- key: overseas
+  name: 海外纸本杂志（NP / GI / Acción 等）
+  region: 海外
+  publisher: Nintendo of America / Game Informer / Axel Springer 等
+  note: 北美与欧洲实体游戏杂志：Nintendo Power、Game Informer、Nintendo Acción、ONM、N-ZONE、GamesMaster、TIME 等。
+  n: 17
+  scan_n: 0
+  post_n: 7
+  from: '1999'
+  to: '2022'
+  issues:
+  - key: time-1999-11-22
+    label: TIME Magazine（1999年11月22日号）
+    date: '1999-11-22'
+    status: text
+    posts:
+    - stem: 1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak
+      title: 《时代周刊》(TIME) 独家专访宝可梦之父田尻智：究极的 Game Freak（町田田园昆虫少年、GB通信线顿悟与无暴力游戏哲学）
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-time-satoshi-tajiri-ultimate-game-freak/
+      date: '1999-11-22'
+      kind: interview
+    people:
+    - 田尻智
+    - 宫本茂
+    - 蒂姆·拉里默
+  - key: np-215
+    label: 'Nintendo Power #215'
+    date: 2007-05
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 杉森建
+    - 大森滋
+    - 海野隆雄
+    pages: 含 p.37
+    wanted_id: np-215
+    wanted_title: Pearls of Wisdom
+    wanted_need: true
+  - key: np-240
+    label: 'Nintendo Power #240（2009年4月号）'
+    date: '2009-04-01'
+    status: text
+    posts:
+    - stem: 2009-04-01-interview-nintendo-power-masuda-gens-1-4
+      title: 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监…
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendo-power-masuda-gens-1-4/
+      date: '2009-04-01'
+      kind: interview
+    people:
+    - 增田顺一
+    - 河内丸武史
+    - 川内丸武史
+    - 杉森建
+    - 田尻智
+    pages: 42–44
+    wanted_id: np-240
+  - key: accion-199
+    label: 'Nintendo Acción #199'
+    date: '2009-05-15'
+    status: text
+    posts:
+    - stem: 2009-05-15-interview-nintendoaccion-199-masuda-kawachimaru-platinum
+      title: 增田顺一、川内丸武史谈《宝可梦 白金》
+      url: /%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E4%B8%BB%E7%B3%BB%E5%88%97/%E5%AE%9E%E4%BD%93%E6%9D%82%E5%BF%97%E4%B8%93%E8%AE%BF/interview-nintendoaccion-199-masuda-kawachimaru-platinum/
+      date: '2009-05-15'
+      kind: interview
+    people:
+    - 增田顺一
+    - 河内丸武史
+    - 川内丸武史
+    wanted_id: accion-199
+    wanted_need: true
+  - key: onm-65
+    label: 'Official Nintendo Magazine（英国） #65'
+    date: 2011-02
+    status: known
+    posts: []
+    people:
+    - 杉森建
+    wanted_id: onm-65
+    wanted_title: GAME FREAK 本社独家采访
+    wanted_need: true
+  - key: accion-220
+    label: 'Nintendo Acción #220'
+    date: 2011-03
+    status: found
+    posts: []
+    people:
+    - 增田顺一
+    - 井部真那
+    pages: 30–31
+    wanted_id: accion-220
+    wanted_title: Crear Pokémon es toda una responsabilidad
+  - key: np-265
+    label: 'Nintendo Power #265（2011年3月号）'
+    date: '2011-03-01'
+    status: text
+    posts:
+    - stem: 2011-03-01-interview-nintendo-power-bw-masuda-sugimori
+      title: Nintendo Power 专访增田顺一与杉森建：《宝可梦 黑·白》设计理念与百余只全新宝可梦
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-nintendo-power-bw-masuda-sugimori/
+      date: '2011-03-01'
+      kind: interview
+    people:
+    - 增田顺一
+    - 杉森建
+    pages: 18–20
+    wanted_id: np-265
+  - key: gi-2011-03-07
+    label: Game Informer（2011-03）
+    date: '2011-03-07'
+    status: text
+    posts:
+    - stem: 2011-03-07-interview-gameinformer-masuda-past-present-future
+      title: Game Informer 专访增田顺一与井部真那：宝可梦 15 年的过去、现在与未来
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gameinformer-masuda-past-present-future/
+      date: '2011-03-07'
+      kind: interview
+    people:
+    - 增田顺一
+    - 井部真那
+  - key: onm-68
+    label: 'Official Nintendo Magazine（英国） #68'
+    date: 2011-05
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 杉森建
+    wanted_id: onm-68
+    wanted_title: 增田顺一 × 杉森建 读者问答
+    wanted_need: true
+  - key: gi-2014-02-14
+    label: Game Informer（2014-02）
+    date: '2014-02-14'
+    status: text
+    posts:
+    - stem: 2014-02-14-interview-gameinformer-masuda-afterwords-xy
+      title: Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gameinformer-masuda-afterwords-xy/
+      date: '2014-02-14'
+      kind: interview
+    people:
+    - 增田顺一
+  - key: gamestm-180-check
+    label: 'gamesTM #180（待原刊确认）'
+    date: 2016-11
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 大森滋
+    wanted_id: gamestm-180-check
+    wanted_title: 《太阳·月亮》增田 × 大森访谈
+    wanted_need: true
+  - key: nzone-235
+    label: 'N-ZONE #235（11/2016）'
+    date: 2016-11
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 大森滋
+    wanted_id: nzone-235
+    wanted_title: 《太阳·月亮》增田 × 大森问答
+    wanted_need: true
+  - key: gamesmaster-310
+    label: 'GamesMaster #310'
+    date: 2016-12
+    status: known
+    posts: []
+    people: []
+    pages: 专题 44–53
+    wanted_id: gamesmaster-310
+    wanted_title: 《太阳·月亮》专题中的开发者采访
+    wanted_need: true
+  - key: hobbyconsolas-305
+    label: 'Hobby Consolas #305'
+    date: 2016-12
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 大森滋
+    wanted_id: hobbyconsolas-305
+    wanted_title: 《太阳·月亮》增田 × 大森纸本采访
+    wanted_need: true
+  - key: revista-nintendo-sm
+    label: 'Revista Oficial Nintendo（西班牙） #291 / #292（待定）'
+    date: 2016-12
+    status: known
+    posts: []
+    people:
+    - 增田顺一
+    - 大森滋
+    wanted_id: revista-nintendo-sm
+    wanted_title: 《太阳·月亮》增田 × 大森采访
+    wanted_need: true
+  - key: gameinformer-319
+    label: 'Game Informer #319（2019年11月号）'
+    date: '2019-11-13'
+    status: text
+    posts:
+    - stem: 2019-11-13-interview-gi-2019-going-big
+      title: 打造终极宝可梦
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gi-2019-going-big/
+      date: '2019-11-13'
+      kind: interview
+    people:
+    - 大森滋
+    - 增田顺一
+    - 岩尾和昌
+    - James Turner
+    wanted_id: gameinformer-319
+    wanted_need: true
+  - key: nzone-sv-308-310
+    label: 'N-ZONE #308–310'
+    date: 2022-12
+    status: candidate
+    posts: []
+    people: []
+    wanted_id: nzone-sv-308-310
+    wanted_title: 《朱·紫》封面／专题：采访待确认
+    wanted_need: true
+- key: other
+  name: 其他纸本刊物与别册
+  region: 其他
+  publisher: 各发行机构
+  note: 大学宣传刊《筑波通信》、剧场版别册宣传特集等非定期或跨界纸本刊物。
+  n: 1
+  scan_n: 0
+  post_n: 1
+  from: '2009'
+  to: '2009'
+  issues:
+  - key: tsukucomm-3
+    label: 筑波大学《筑波通信》Vol.3（2009年4月号）
+    date: '2009-04-01'
+    status: text
+    posts:
+    - stem: 2009-04-01-interview-tsukucomm-2009-ishihara-tsunekazu
+      title: 展翅高飞的校友：石原恒和谈筑波大学求学记忆与初代《宝可梦》制作
+      url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BF/interview-tsukucomm-2009-ishihara-tsunekazu/
+      date: '2009-04-01'
+      kind: interview
+    people:
+    - 石原恒和
+    - 糸井重里

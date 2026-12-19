@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>Ingress</h2>
-    <span>6 篇文章 · 2018 / 2016</span>
+    <span>9 篇文章 · 2018 / 2016</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -35,6 +35,24 @@ search: false
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 季節</p>
   <h3><a href="/gamefreak-director/lineblog-9246403/">【日记】2016年季节与新发现</a></h3>
   <span>增田顺一分享自己曾在《Ingress》申请为传送门、如今也成为《Pokémon GO》宝可梦补给站的目青不动尊从初夏绣球花到深秋红叶的季节变化，并畅谈以季节视角欣赏创作的新发现与乐趣。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · interview_translation · メンバーの面識ないところから始まった『Pokémon GO』プロジェクト──世界で熱狂を巻き起こしたチームの秘訣とは？ | サイボウズチームワーク総研</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-cybozushiki-2016-pokemon-go-niantic-team/">《サイボウズ式》Pokémon GO 跨国团队座谈会：村井说人 × 须贺健人 × 远藤宪司——从谷歌地图愚人节彩蛋到席卷全球的协作秘话</a></h3>
+  <span>2016年11月14日，Cybozu式采访了Niantic与宝可梦公司的成员，回顾《Pokémon GO》从2014年愚人节企划到全球发布的历程。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · interview_translation · 「Pokémon GO」はなぜこんなにも人々の心を掴んだのか――その裏側とこれからの方向性を開発者に聞く</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-4gamer-2016-pokemon-go-niantic-tpc-roundtable/">4Gamer.net 深度特写［来日圆桌］：《Pokémon GO》何以如此震撼世界俘获人心——Niantic（野村达雄 × 河合敬一）× 宝可梦公司（宇都宫崇人 × 曾羽孝则）详述开发内幕与未来方向</a></h3>
+  <span>4Gamer.net 采访 Niantic 与宝可梦公司开发者，探讨《Pokémon GO》的开发内幕与未来方向。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · interview_translation · 「ポケモンGO」現状は「やりたいことの1割」！ ゲームディレクター野村達雄氏が話す</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-gamewatch-2016-pokemon-go-nomura/">GAME Watch 独家特写：『Pokémon GO』现状仅实现了我想做的“一成”！——Niantic 游戏总监野村达雄详谈全球同步、交换、对战与增强现实终极愿景</a></h3>
+  <span>Niantic 游戏总监野村达雄与宝可梦「Pokémon GO」推进室室长江上周作在圆桌讨论中回顾开发历程，坦言现状仅达理想一成。</span>
 </article>
 
 <article class="resource-network-card">

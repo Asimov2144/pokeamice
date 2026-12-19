@@ -9,5 +9,6 @@
 <ul class="visible-links"><li class="masthead__menu-item"><a href="{{ '/en/interviews/' | relative_url }}">Interviews</a></li><li class="masthead__menu-item"><a href="{{ '/en/people/' | relative_url }}">People</a></li><li class="masthead__menu-item"><a href="{{ '/en/credits/' | relative_url }}">Credits</a></li><li class="masthead__menu-item"><a href="{{ '/en/archive/' | relative_url }}">Sources</a></li></ul>
 {% include lang-switch.html %}
 {% if page.layout == "language-home" %}<button class="lh-find" type="button" data-lh-find title="{{ site.data.language_home.en.search.go }}"><span class="visually-hidden">{{ site.data.language_home.en.search.go }}</span><i class="fas fa-search" aria-hidden="true"></i></button>{% endif %}
+<button class="masthead__theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark theme" title="Toggle light / dark theme"><i class="fas fa-moon masthead__theme-icon--moon" aria-hidden="true"></i><i class="fas fa-sun masthead__theme-icon--sun" aria-hidden="true"></i></button>
 <button class="greedy-nav__toggle hidden" type="button"><span class="visually-hidden">Menu</span><div class="navicon"></div></button><ul class="hidden-links hidden"></ul>
 </nav></div></div></div>

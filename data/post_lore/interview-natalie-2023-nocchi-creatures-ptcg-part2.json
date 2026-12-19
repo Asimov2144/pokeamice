@@ -1,0 +1,573 @@
+{
+ "id": "interview-natalie-2023-nocchi-creatures-ptcg-part2",
+ "stem": "2023-12-04-interview-natalie-2023-nocchi-creatures-ptcg-part2",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 160
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     26,
+     85,
+     115
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水箭龟",
+    "ndex": 9,
+    "seg": [
+     115
+    ],
+    "as": [
+     "水箭龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "绿毛虫",
+    "ndex": 10,
+    "seg": [
+     33
+    ],
+    "as": [
+     "绿毛虫"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     32
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "猫老大",
+    "ndex": 53,
+    "seg": [
+     100
+    ],
+    "as": [
+     "猫老大"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小磁怪",
+    "ndex": 81,
+    "seg": [
+     35,
+     40
+    ],
+    "as": [
+     "小磁怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "黑暗鸦",
+    "ndex": 198,
+    "seg": [
+     96
+    ],
+    "as": [
+     "黑暗鸦"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呆火鳄",
+    "ndex": 909,
+    "seg": [
+     72
+    ],
+    "as": [
+     "呆火鳄"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炙烫鳄",
+    "ndex": 910,
+    "seg": [
+     72
+    ],
+    "as": [
+     "炙烫鳄"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "骨纹巨声鳄",
+    "ndex": 911,
+    "seg": [
+     72
+    ],
+    "as": [
+     "骨纹巨声鳄"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "润水鸭",
+    "ndex": 912,
+    "seg": [
+     11,
+     31
+    ],
+    "as": [
+     "润水鸭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盐石宝",
+    "ndex": 932,
+    "seg": [
+     76,
+     79
+    ],
+    "as": [
+     "盐石宝"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "电海燕",
+    "ndex": 940,
+    "seg": [
+     96
+    ],
+    "as": [
+     "电海燕"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "故勒顿",
+    "ndex": 1007,
+    "seg": [
+     16,
+     68
+    ],
+    "as": [
+     "故勒顿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "密勒顿",
+    "ndex": 1008,
+    "seg": [
+     16,
+     68,
+     137
+    ],
+    "as": [
+     "密勒顿"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     16,
+     19
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "のっち",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     4,
+     6,
+     8,
+     11,
+     13,
+     15
+    ]
+   },
+   {
+    "name": "小林",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     5,
+     10,
+     12,
+     14,
+     17,
+     26
+    ]
+   },
+   {
+    "name": "塚本",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     7,
+     9,
+     16,
+     19,
+     21,
+     23
+    ]
+   },
+   {
+    "name": "小林康平",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     62,
+     67,
+     96,
+     99,
+     101,
+     117
+    ]
+   },
+   {
+    "name": "塚本启太",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     64,
+     66,
+     68,
+     70,
+     98,
+     100
+    ]
+   },
+   {
+    "name": "大本彩乃",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     97,
+     102,
+     106,
+     108,
+     110,
+     115
+    ]
+   },
+   {
+    "name": "塚本啓太",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     4,
+     16,
+     17,
+     19,
+     20
+    ],
+    "as": [
+     "宝可梦卡牌",
+     "卡牌游戏"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     4,
+     5,
+     14,
+     16,
+     18,
+     19
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     6
+    ],
+    "as": [
+     "铅笔"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     6,
+     148
+    ],
+    "as": [
+     "抽到"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     10,
+     62,
+     139
+    ],
+    "as": [
+     "容易理解"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     12
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "remake",
+    "name": "复刻与重制",
+    "facet": "process",
+    "seg": [
+     17
+    ],
+    "as": [
+     "重新制作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     26,
+     27,
+     137
+    ],
+    "as": [
+     "火属性",
+     "恶属性",
+     "水属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     36
+    ],
+    "as": [
+     "办公室"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     38,
+     154
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     41
+    ],
+    "as": [
+     "新鲜感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     62
+    ],
+    "as": [
+     "生态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "open-world",
+    "name": "开放世界",
+    "facet": "system",
+    "seg": [
+     62
+    ],
+    "as": [
+     "开放世界"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     77,
+     80
+    ],
+    "as": [
+     "宝可梦图鉴",
+     "集齐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     83,
+     154
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     127
+    ],
+    "as": [
+     "平衡性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     127
+    ],
+    "as": [
+     "老玩家"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     152
+    ],
+    "as": [
+     "主题曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     153
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     155
+    ],
+    "as": [
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "schedule",
+    "name": "日程与期限",
+    "facet": "process",
+    "seg": [
+     159
+    ],
+    "as": [
+     "截止"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

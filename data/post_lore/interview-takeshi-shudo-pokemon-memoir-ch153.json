@@ -1,0 +1,100 @@
+{
+ "id": "interview-takeshi-shudo-pokemon-memoir-ch153",
+ "stem": "2008-06-18-interview-takeshi-shudo-pokemon-memoir-ch153",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 33
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "地鼠",
+    "ndex": 50,
+    "seg": [],
+    "as": [
+     "地鼠"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 动画系列",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "首藤刚志",
+    "slug": "shudo-takeshi",
+    "role": "mentioned",
+    "seg": []
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     3
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     4,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "as": [
+     "编剧",
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     23
+    ],
+    "as": [
+     "系列构成"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

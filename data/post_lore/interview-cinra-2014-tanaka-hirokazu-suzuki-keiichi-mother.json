@@ -1,0 +1,291 @@
+{
+ "id": "interview-cinra-2014-tanaka-hirokazu-suzuki-keiichi-mother",
+ "stem": "2014-09-09-interview-cinra-2014-tanaka-hirokazu-suzuki-keiichi-mother",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 95
+ },
+ "facets": {
+  "pokemon": [],
+  "works": [
+   {
+    "name": "MOTHER",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     10
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "MOTHER2",
+    "slug": null,
+    "seg": [
+     1,
+     4,
+     33
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "田中宏和",
+    "slug": "tanaka-hirokazu",
+    "role": "mentioned",
+    "seg": [
+     1
+    ]
+   },
+   {
+    "name": "铃木庆一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     1,
+     52
+    ]
+   },
+   {
+    "name": "糸井重里",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     1,
+     47
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     1,
+     23,
+     27,
+     34,
+     47,
+     48
+    ],
+    "as": [
+     "配乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     1,
+     18,
+     19,
+     22,
+     23,
+     28
+    ],
+    "as": [
+     "作曲",
+     "编曲",
+     "创作音乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     1,
+     23
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sound-hardware",
+    "name": "音源与机能",
+    "facet": "audio",
+    "seg": [
+     3,
+     11,
+     12,
+     47
+    ],
+    "as": [
+     "音源",
+     "声道"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     11
+    ],
+    "as": [
+     "手机游戏"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "programming",
+    "name": "程序实现",
+    "facet": "tech",
+    "seg": [
+     16
+    ],
+    "as": [
+     "编程"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     23,
+     24
+    ],
+    "as": [
+     "卡带",
+     "容量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     23
+    ],
+    "as": [
+     "免费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     26
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     26
+    ],
+    "as": [
+     "完成度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     47
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     60
+    ],
+    "as": [
+     "进公司"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     61
+    ],
+    "as": [
+     "小孩子"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "cable-link",
+    "name": "通信线缆",
+    "facet": "tech",
+    "seg": [
+     68
+    ],
+    "as": [
+     "通信功能"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "schedule",
+    "name": "日程与期限",
+    "facet": "process",
+    "seg": [
+     83
+    ],
+    "as": [
+     "日程"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

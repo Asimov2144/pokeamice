@@ -1,0 +1,151 @@
+{
+ "id": "interview-4gamer-2011-cedec-awards-tajiri-ishihara",
+ "stem": "2011-08-31-interview-4gamer-2011-cedec-awards-tajiri-ishihara",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 24
+ },
+ "facets": {
+  "pokemon": [],
+  "works": [],
+  "people": [
+   {
+    "name": "田尻智",
+    "slug": "tajiri-satoshi",
+    "role": "mentioned",
+    "seg": [
+     0,
+     6,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": [
+     0,
+     6,
+     9,
+     11
+    ]
+   },
+   {
+    "name": "中嶋谦互",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     0,
+     6,
+     9,
+     16,
+     18
+    ]
+   },
+   {
+    "name": "和田洋一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     8
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "schedule",
+    "name": "日程与期限",
+    "facet": "process",
+    "seg": [
+     7,
+     23
+    ],
+    "as": [
+     "截止"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     13,
+     14,
+     15
+    ],
+    "as": [
+     "儿童"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     13
+    ],
+    "as": [
+     "昆虫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     17,
+     18,
+     19
+    ],
+    "as": [
+     "在线",
+     "联网"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "programming",
+    "name": "程序实现",
+    "facet": "tech",
+    "seg": [
+     19,
+     22
+    ],
+    "as": [
+     "编程"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-tools",
+    "name": "开发工具与环境",
+    "facet": "tech",
+    "seg": [
+     22
+    ],
+    "as": [
+     "开发环境"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

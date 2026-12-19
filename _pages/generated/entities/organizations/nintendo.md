@@ -13,7 +13,7 @@ search: false
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
-    
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -1070,5 +1070,5 @@ search: false
 </article>
 
   </section>
-  
+
 </section>

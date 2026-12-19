@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>Pokémon HOME</h2>
-    <span>16 篇文章 · 2026 / 2022 / 2021 / 2019</span>
+    <span>17 篇文章 · 2026 / 2025 / 2022 / 2021 / 2019</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -53,6 +53,12 @@ search: false
   <p>2026 · interview_translation · Pokémon Champions: Die Krönung des Rundenkampfs – Produzent Masaaki Hoshino im Interview</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-eurogamer-de-2026-champions-hoshino/">Eurogamer.de 2026：制作人星野正昭专访——《Pokémon Champions》回合制对战的集大成之作</a></h3>
   <span>2026 年 3 月 25 日 Eurogamer.de 于伦敦 EUIC 现场独家专访《Pokémon Champions》制作人星野正昭。从《宝可梦竞技场》《宝可梦圆形竞技场》与《宝可拳》汲取的灵感、与初代战斗元老森本茂树协作传承 1996 年核心规则、跨主机与移动端的技术权衡，到直面回应画面争议、亲审全部招式特效，以及《Pokémon HOME》双向联</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2025 · interview_translation · 【ポケスリ】『ポケモンスリープ』2周年とちょっとインタビュー！ お仕事でポケモンを描きたい方、UIデザイナー、『ポケスリ』の未来を創るプランナー・エンジニアを大募集チュウ！</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-famitsu-2025-pokemon-sleep-2nd-anniversary/">Fami通.com 2025：《Pokémon Sleep》两周年核心四人专访——Pokémon Works京都工作室启航、睡姿五道工序与社会时差研究</a></h3>
+  <span>2025年11月13日Fami通.com专访株式会社宝可梦高草真生、小泽菜朋与Pokémon Works京都工作室藤井亚未、宫原佑辅，回顾达克莱伊与2周年活动幕后、揭秘OLM分镜与矢量Spine睡姿五步工序、筑波大学社会时差1万亿日元经济损失联合研究及开发移交体制。</span>
 </article>
 
 <article class="resource-network-card">

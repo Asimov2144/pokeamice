@@ -42,6 +42,7 @@ where the gap is. A post whose text came from a transcript points here (intervie
       {%- endfor %}
     </ul>
     <p class="wanted-rights">收到的照片和扫描只用于资料研究、书目核对与翻译整理，会标明出处与提供者。请只分享你自己持有的刊物。</p>
+    <p class="wanted-also"><strong>早期攻略本与剧场版场刊联动：</strong>除下方纸本杂志单期征集外，本站还在 <a href="{{ '/books/?status=wanted&kind=book' | relative_url }}">书刊档案 · 待补书目清单</a> 中追踪早期官方攻略本（如《红宝石·蓝宝石》小学馆攻略本、《太阳·月亮》《剑·盾》OVERLAP 攻略本卷末访谈）与东宝早期剧场版公式场刊（《洛奇亚爆诞》《结晶塔的帝王》等）；也可前往 <a href="{{ '/books/#magazines' | relative_url }}">书刊档案 · 纸本杂志分期总览</a> 按刊物对照已收与缺页期号。</p>
   </section>
 
   <section class="wanted-board" id="board" aria-labelledby="wanted-board-title">

@@ -1,0 +1,132 @@
+{
+ "id": "interview-corocoro-2019-matsumoto-rica-alola-champion",
+ "stem": "2019-09-15-interview-corocoro-2019-matsumoto-rica-alola-champion",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 31
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     17
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "烈焰猴",
+    "ndex": 392,
+    "seg": [
+     13
+    ],
+    "as": [
+     "烈焰猴"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "电击魔兽",
+    "ndex": 466,
+    "seg": [
+     13
+    ],
+    "as": [
+     "电击魔兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "木木枭",
+    "ndex": 722,
+    "seg": [
+     13
+    ],
+    "as": [
+     "木木枭"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 动画系列",
+    "slug": null,
+    "seg": [
+     14
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "松本梨香",
+    "slug": "matsumoto-rica",
+    "role": "mentioned",
+    "seg": [
+     1,
+     4
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     1,
+     5,
+     20
+    ],
+    "as": [
+     "声优",
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     16,
+     20,
+     21
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [],
+    "as": [
+     "オンライン"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

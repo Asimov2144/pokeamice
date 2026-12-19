@@ -1,10 +1,19 @@
 # 由 tools/build-feed.py 生成：每篇条目首次进入 git 的日期，按天分组（新在前）；每天只留最新 8 篇的 stem，count 是当天总数，types 是当天按类型的篇数
 - date: '2026-12-20'
-  count: 1
+  count: 206
   types:
-    访谈翻译: 1
+    访谈翻译: 202
+    扫描翻译: 3
+    文章: 1
   posts:
-  - 2011-02-11-interview-meristation-bw-mana-ibe
+  - 2026-11-11-interview-hokudai-costep-2026-kosugi-pokemon-sleep
+  - 2026-10-22-interview-automaton-2026-gamefreak-narita-fluid-sim
+  - 2026-09-14-interview-oricon-2026-pokemon-sleep-pokeball-hotel
+  - 2026-08-31-interview-screenrant-2026-champions-hoshino
+  - 2026-07-22-interview-cedil-2026-tcg-pocket-card-logic
+  - 2026-03-25-interview-vgc-2026-champions-hoshino
+  - 2026-03-25-interview-hypebeast-2026-champions-hoshino
+  - 2026-03-25-interview-gamesradar-2026-champions-hoshino
 - date: '2026-12-18'
   count: 3
   types:

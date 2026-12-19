@@ -1,0 +1,349 @@
+{
+ "id": "interview-famitsu-2015-tsubakigame-harada-pokken",
+ "stem": "2015-07-16-interview-famitsu-2015-tsubakigame-harada-pokken",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 47
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     24,
+     39,
+     40
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可拳 POKKÉN TOURNAMENT",
+    "slug": "pokken-tournament",
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     9,
+     12
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 X·Y",
+    "slug": "x-y",
+    "seg": [
+     4,
+     16
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
+    "slug": "oras",
+    "seg": [
+     16
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "铁拳7",
+    "slug": null,
+    "seg": [
+     0,
+     20
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "铁拳X街头霸王",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "椿姫彩菜",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11
+    ]
+   },
+   {
+    "name": "原田勝弘",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ]
+   },
+   {
+    "name": "原田",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34
+    ]
+   },
+   {
+    "name": "椿姫",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     25,
+     27,
+     29,
+     31,
+     33,
+     35
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "星野正昭",
+    "slug": "hoshino-masaaki",
+    "role": "mentioned",
+    "seg": [
+     12
+    ],
+    "kind": "staff"
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     0,
+     24
+    ],
+    "as": [
+     "核心玩家",
+     "玩家群体"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "community",
+    "name": "玩家社群",
+    "facet": "audience",
+    "seg": [
+     4,
+     8
+    ],
+    "as": [
+     "社群"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-freedom",
+    "name": "玩家的自由",
+    "facet": "design",
+    "seg": [
+     4
+    ],
+    "as": [
+     "自由地"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     8
+    ],
+    "as": [
+     "社会现象"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     10
+    ],
+    "as": [
+     "卡牌游戏"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     12,
+     14
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     13
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     15
+    ],
+    "as": [
+     "小孩子"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     16
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     20,
+     21
+    ],
+    "as": [
+     "通信对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     24,
+     28
+    ],
+    "as": [
+     "测试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-cycle",
+    "name": "开发周期",
+    "facet": "process",
+    "seg": [
+     36,
+     44
+    ],
+    "as": [
+     "开发初期"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     40
+    ],
+    "as": [
+     "提案"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     43,
+     45
+    ],
+    "as": [
+     "属性相克"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     46
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

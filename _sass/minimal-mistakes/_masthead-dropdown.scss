@@ -202,9 +202,144 @@
   }
 }
 
+/* Global Masthead Day / Night Toggle + CSS-driven icon branching (no JS flicker) */
+body.theme-bg-black .masthead__theme-icon--moon {
+  display: none !important;
+}
+
+body:not(.theme-bg-black) .masthead__theme-icon--sun {
+  display: none !important;
+}
+
+body.archive-reproduction-theme .masthead__theme-toggle {
+  display: none !important;
+}
+
+.greedy-nav .masthead__theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  margin-left: 0.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  opacity: 0.84;
+  transition: opacity 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    background-color: rgba(128, 128, 128, 0.12);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary-color;
+    outline-offset: 2px;
+  }
+}
+
+/* Era-skinned pages in dark reading mode: harmonize outer desk, masthead, and footer */
+body[data-era]:has([data-reading-theme="dark"]) {
+  color-scheme: dark;
+  background: #0f1115 !important;
+
+  .initial-content {
+    background-image: none !important;
+    background-color: #0f1115 !important;
+    border-color: #252a32 !important;
+    box-shadow: none !important;
+  }
+
+  .masthead {
+    background: #14181e !important;
+    border-color: #2a313b !important;
+    color: #e6edf3 !important;
+    box-shadow: none !important;
+
+    .greedy-nav,
+    .greedy-nav .visible-links {
+      background: transparent !important;
+      border-color: #2a313b !important;
+    }
+
+    .greedy-nav a,
+    .greedy-nav .site-title,
+    .site-subtitle,
+    .search__toggle,
+    .masthead__theme-toggle,
+    .masthead__sub-toggle,
+    .greedy-nav__toggle {
+      color: #e6edf3 !important;
+      background-color: transparent !important;
+      text-shadow: none !important;
+    }
+
+    .greedy-nav a:hover,
+    .search__toggle:hover,
+    .masthead__theme-toggle:hover,
+    .masthead__sub-toggle:hover {
+      color: #9fd7ff !important;
+    }
+
+    .navicon,
+    .navicon::before,
+    .navicon::after {
+      background-color: #e6edf3 !important;
+    }
+
+    .greedy-nav__toggle.close .navicon {
+      background-color: transparent !important;
+    }
+
+    .visible-links > .masthead__menu-item--has-sub > .masthead__submenu {
+      background: #1f242c !important;
+      border-color: #3a4350 !important;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.52) !important;
+
+      a {
+        color: #e6edf3 !important;
+
+        &:hover,
+        &:focus-visible {
+          background: #2c333e !important;
+          color: #9fd7ff !important;
+        }
+      }
+    }
+
+    .hidden-links {
+      background: #1c2128 !important;
+      border-color: #363e49 !important;
+
+      li {
+        border-bottom-color: #2d3540 !important;
+      }
+    }
+  }
+
+  .page__footer {
+    background: #12161c !important;
+    border-top-color: #252a32 !important;
+    color: #aeb6c2 !important;
+
+    a {
+      color: #dce4ee !important;
+    }
+  }
+}
+
 /* Night theme adaptation for floating dropdown & mobile drawer */
 body.theme-bg-black:not(.archive-reproduction-theme):not([data-era]) {
   .greedy-nav {
+    .masthead__theme-toggle,
     .masthead__sub-toggle {
       color: #eef3f7;
 

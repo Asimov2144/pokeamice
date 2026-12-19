@@ -1,0 +1,190 @@
+{
+ "id": "interview-4gamer-2025-cedec-tcg-pocket-dena",
+ "stem": "2025-07-26-interview-4gamer-2025-cedec-tcg-pocket-dena",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 38
+ },
+ "facets": {
+  "pokemon": [],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏 Pocket",
+    "slug": "trading-card-game-pocket",
+    "seg": [
+     1,
+     2,
+     3
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "竹内爱",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   },
+   {
+    "name": "今别府德尼斯幸生",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     3,
+     4,
+     8
+    ],
+    "as": [
+     "TCG",
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "work-style",
+    "name": "工作方式",
+    "facet": "team",
+    "seg": [
+     0,
+     7,
+     8,
+     9,
+     11,
+     15
+    ],
+    "as": [
+     "远程"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-cycle",
+    "name": "开发周期",
+    "facet": "process",
+    "seg": [
+     9,
+     12
+    ],
+    "as": [
+     "开发初期",
+     "开发阶段"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     10
+    ],
+    "as": [
+     "团队内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     12
+    ],
+    "as": [
+     "协作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "team-size",
+    "name": "团队规模",
+    "facet": "process",
+    "seg": [
+     20
+    ],
+    "as": [
+     "人数增加"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "schedule",
+    "name": "日程与期限",
+    "facet": "process",
+    "seg": [
+     23,
+     29
+    ],
+    "as": [
+     "日程",
+     "期限"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     31
+    ],
+    "as": [
+     "试玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     33
+    ],
+    "as": [
+     "提案"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     33
+    ],
+    "as": [
+     "品质"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

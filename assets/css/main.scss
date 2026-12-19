@@ -56,6 +56,10 @@ search: false
 @import "minimal-mistakes/ref-lang";
 /* 原刊征集：/wanted/ 的通缉令卡片与采访链 */
 @import "minimal-mistakes/wanted";
+/* 书刊档案：/books/ 的单行本、攻略本、场刊书目与纸本杂志分期总览 */
+@import "minimal-mistakes/books";
+/* 音视频访谈时间轴：播放器横栏、章节跳转轨道与段落 [MM:SS] 时间戳联动 */
+@import "minimal-mistakes/media-transcript";
 /* GAME FREAK 招聘站版本档案：文章页的版本说明与 /keys/gamefreak-recruit-archive/ */
 @import "minimal-mistakes/recruit";
 /* Station-owner long articles; independent of interviews and Weibo fragments. */

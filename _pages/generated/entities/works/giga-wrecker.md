@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>GIGA WRECKER</h2>
-    <span>4 篇文章 · 2019 / 2017</span>
+    <span>5 篇文章 · 2019 / 2017</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -29,6 +29,12 @@ search: false
   <p>2017 · interview_translation · ゲームフリークの伝説と若き才能：大森滋×尾上将之</p>
   <h3><a href="/developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/">电Fami访谈：大森滋 × 尾上将之谈《太阳／月亮》、齿轮企划与 GAME FREAK 的传承（四页访谈）</a></h3>
   <span>大森滋与尾上将之谈《宝可梦 太阳·月亮》、齿轮企划与 GAME FREAK 的设计传承。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2017 · interview_translation · ゲームフリーク尾上将之氏インタビュー。『ポケモン』開発会社の新作『GIGA WRECKER』SteamリリースはGoogle翻訳から始まった</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-automaton-2017-onoue-giga-wrecker/">AUTOMATON 独家专访：GAME FREAK 尾上将之长访——从《GIGA WRECKER》看内部独立项目与前沿技术反哺机制</a></h3>
+  <span>GAME FREAK 程序员兼总监尾上将之讲述《GIGA WRECKER》从内部企划制度“Gear Project”中诞生、以3人起步最终10人团队完成开发，并挑战 Steam 早期访问的经过。</span>
 </article>
 
 <article class="resource-network-card">

@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>Pokémon GO</h2>
-    <span>116 篇文章 · 2026 / 2025 / 2024 / 2023 / 2022 / 2021 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015</span>
+    <span>138 篇文章 · 2026 / 2025 / 2024 / 2023 / 2022 / 2021 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -50,6 +50,36 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2026 · interview_translation · 自由度が高く、やりたい仕事を任せてもらえる</p>
+  <h3><a href="/访谈翻译/官方档案/interview-creatures-recruit-digitalgame-ta-uk/">Creatures 招聘网站 2027：技术美术 U.K. 谈十年进阶史——从卡牌印刷级高精度模型、Python 管线到跨平台通用3D宝可梦母版</a></h3>
+  <span>纯艺绘画出身、零CG基础入职的 Creatures 技术美术兼主美 U.K. 以时间线复盘2013年至今的四段跃迁：从街机渲染入行，到操刀卡牌印刷及预渲染高精度宝可梦模型、自学Python为《Pokémon GO》打造导出工具，直至执掌跨平台通用宝可梦3D模型制作管线。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2026 · interview_translation · ライフステージとともに変わる働き方と、 ポケモンの世界をつくる喜び</p>
+  <h3><a href="/访谈翻译/官方档案/interview-creatures-recruit-digitalgame-pm-sm/">Creatures 招聘网站 2027：项目室长 S.M. 谈统筹《Pokémon GO》全宝可梦模型与换装道具、育儿弹性复职及迷上《宝可梦XD》黑鲁加往事</a></h3>
+  <span>自2009年兼职卡牌测试员一路成长为室长的 S.M.，揭秘 Creatures 负责《Pokémon GO》全宝可梦3D模型及角色换装道具研发、与 TPC 及 Niantic 跨国协作的幕后；并讲述产育假两年后阶梯式复职的温暖经历，以及因《宝可梦XD》黑鲁加模型结缘的惊喜发现。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2026 · interview_translation · 「ゲーム禁止」の幼少期からポケモンに夢中。 クリーチャーズだから挑める表現で、新しい遊びをつくる</p>
+  <h3><a href="/访谈翻译/官方档案/interview-creatures-recruit-digitalgame-game-designer-yy/">Creatures 招聘网站 2027：游戏设计师 Y.Y. 谈童年去公民馆抄官网手制卡牌结缘、大叔音皮卡丘与跨虚实玩法野望</a></h3>
+  <span>童年禁玩游戏、在公民馆借电脑将宝可梦卡牌官网抄满笔记本手制纸牌并记下“Creatures”校名的策划 Y.Y.，分享参与《名侦探皮卡丘》及其续作《闪电回归》的锋锐创意、自制全宝可梦图鉴PDF，以及曾用纸箱自制Switch枪型手柄追求“跨越屏幕”玩法的故事。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2025 · interview_translation · Interview with Gail Tilden</p>
+  <h3><a href="/访谈翻译/翻译/海外专访/interview-johtotimes-2025-gail-tilden/">Johto Times 2025：北美任天堂前副总裁盖尔·蒂尔登专访——宝可梦欧美首发、真新镇与蚊香蝌蚪命名始末及 4Kids 合作幕后</a></h3>
+  <span>2025年12月18日 Johto Times 专访北美任天堂前副总裁、《Nintendo Power》初代主编兼宝可梦欧美首发总负责人盖尔·蒂尔登（Gail Tilden）全本（58段完整校译）：回顾 1997–1998 年将《Pocket Monsters》引入欧美时的涂鸦风提案、蚊香蝌蚪进化链与“Pallet Town”（真新镇）及火箭队搭档命名由来、</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2025 · interview_translation · App Store Awards，今年のベストiPhoneゲームは「ポケポケ」。紙のカードゲームを原点に，アプリに込めたこだわりを制作陣が語った</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-4gamer-2025-app-store-awards-tcg-pocket/">4Gamer.net 独家特写［App Store Awards］：从纸质卡牌到数字触感——制作团队详谈『宝可梦卡牌 Pocket』斩获年度最佳 iPhone 游戏背后的触觉与收藏美学</a></h3>
+  <span>Apple 于 2025 年 12 月 10 日在东京 Apple 表参道举办 App Store Awards 2025 庆祝活动，会上『宝可梦卡牌 Pocket』制作团队分享了开发历程与讲究。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2025 · interview_translation · 役員インタビュー：ポケモンという無限大の世界へ 〜ポケモンをつくり、育てる〜</p>
   <h3><a href="/访谈翻译/官方档案/interview-creatures-recruit-director/">Creatures 招聘网站：董事氏家淳子谈宝可梦 CG 工作室</a></h3>
   <span>Creatures 董事氏家淳子回顾二十余年宝可梦 3DCG 制作历程、工作室创立初衷与人才培养。</span>
@@ -80,9 +110,21 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2025 · interview_translation · ポケモンは「50年、100年と続いていける」　成功と今後の展望をトップが語る - BBCニュース</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-bbc-2025-ishihara-50-100-years/">BBC新闻 2025：石原恒和29周年专访——非上市“100%再投资”、二手转卖与“宝可梦能延续50年、100年”</a></h3>
+  <span>2025年3月5日BBC新闻日语版刊发29周年宝可梦日前夕对株式会社宝可梦社长石原恒和的专访：提出“宝可梦是本司All of them，利润100%再投资”的非上市优势、坦承管控卡牌转卖之难与严厉维权立场、回应小智与皮卡丘仍在镜头外继续旅行，并警示墨守成规将导致衰退。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2024 · interview_translation · 【ポケスリ】『ポケモンスリープ』ポケモンCOO宇都宮崇人氏＆SELECT BUTTONインタビュー。初期イメージやカビゴンのごはん事情など、リリース1年とちょっとを振り返る。今後の展望と開発移管についても言及</p>
   <h3><a href="/采访/开发者访谈/宝可梦sleep/生活娱乐化/interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/">【ポケスリ】『ポケモンスリープ』ポケモンCOO宇都宮崇人氏＆SELECT BUTTONインタビュー。初期イメージやカビゴンのごはん事情など、リリース1年とちょっとを振り返る。今後の展望と開発移管についても言及</a></h3>
   <span>《Pokémon Sleep》上线一年有余，宇都宫崇人与 SELECT BUTTON 主创回顾开发秘话，并谈及向宝可梦 Works 移交开发主轴的长期愿景。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2024 · interview_translation · 株式会社ポケモンCEO石原恒和が語る、工芸とポケモンの「かがく反応」</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-hillslife-2024-ishihara-pokemon-craftsmanship/">HILLS LIFE 2024：宝可梦社长石原恒和专访——工艺与宝可梦的“化学反应”、亲手制陶与手书初代 151 只宝可梦中文名</a></h3>
+  <span>2024年11月14日 HILLS LIFE 麻布台之丘“宝可梦×工艺展”专访石原恒和：详述2019年主动拜访国立工艺馆立项始末、疫情期间师从陶艺家并练字用中文写出初代151只宝可梦、剖析工艺品“使用者关系”与训练家羁绊的共通，以及从GB黑白4阶点阵回归原点再出发的愿景。</span>
 </article>
 
 <article class="resource-network-card">
@@ -110,6 +152,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2024 · interview_translation · Interview with Dave Hillenbrand (Former General Manager, Pokémon USA)</p>
+  <h3><a href="/访谈翻译/翻译/海外专访/interview-johtotimes-2024-dave-hillenbrand-pokemon-usa/">Johto Times 2024：Pokémon USA 前总经理 Dave Hillenbrand 专访——从零打造洛克菲勒中心宝可梦中心纽约店与 9·11 后的如期开业</a></h3>
+  <span>2024年3月7日 Johto Times 英文口述史专访全本（64段完整校译）：专访曾于 2001 年 5 月至 2002 年 11 月担任 Pokémon USA 总经理的 Dave Hillenbrand，回顾他从百视达区域经理跨界加入宝可梦、从空会议室与一台笔记本电脑起步筹建洛克菲勒中心宝可梦中心纽约店（PCNY）、9·11 事件后坚持按期开业、与威</span>
+</article>
+
+<article class="resource-network-card">
   <p>2024 · interview_translation · 知らない道を歩く、冒険を楽しむ『ポケモン GO』</p>
   <h3><a href="/官方档案/专题报道/corporate-topic-12-pokemon-go-asakusa-official-routes/">株式会社宝可梦 官方专题 12：《Pokémon GO》“浅草路线八景”——漫步陌生街巷，乐享现实冒险</a></h3>
   <span>2024 年 2 月 2 日株式会社宝可梦官方专题报道。围绕《Pokémon GO》新功能“路线（ルート）”与东京浅草联动企划“Pokémon GO 浅草路线八景”，详述团队如何借由浮世绘风大型路线绘卷与街巷指引旗、结合美食名店的卡比兽“满腹路线”、避开窄道的安全动线设计，以及“怪力车”人力车与传统叮咚屋宣传，打造出只属于浅草的虚实交融漫游体验。</span>
@@ -122,6 +170,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2023 · interview_translation · ポケモン宇都宮COOに聞く、Pokemon GOからの8年と世界戦略</p>
+  <h3><a href="/访谈翻译/翻译/商业专访/interview-forbes-japan-2023-utsunomiya-pokemon-strategy/">Forbes JAPAN 2023：株式会社宝可梦 COO 宇都宫崇人专访——《Pokémon GO》后的八年、两代同游与让大人坦然言爱宝可梦的全球战略</a></h3>
+  <span>2023年9月6日 Forbes JAPAN 宝可梦 WCS 2023 横滨现场专访（全4页完整版）：宇都宫崇人 COO 解析2,345亿日元创纪录营收背后“不追短期数字、只做觉得有趣之事”的理念，谈亲子两代同乐卡牌、打破成人羞于言爱宝可梦的壁垒，以及从《Pokémon GO》到《Pokémon Sleep》的全球化布局。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2023 · interview_translation · 【ポケモンWCS2023】開会式・会場風景リポート／ポケモン・宇都宮崇人氏（COO）＆クリス・ブラウン氏インタビュー 「ポケモンの歴史のひとつを作る存在として、選手の方には全力を尽くしてがんばってほしい」</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-famitsu-2023-wcs-utsunomiya-brown/">Fami通.com 2023：宝可梦WCS2023开幕式与宇都宫崇人、克丽丝·布朗访谈</a></h3>
   <span>宝可梦WCS2023首次在日本举办，宇都宫崇人与克里斯·布朗谈办赛经过与对选手的期待。</span>
@@ -131,6 +185,12 @@ search: false
   <p>2023 · interview_translation · 『ポケモンスリープ』インタビュー。ゲームとしてのおもしろさを追求しつつ、長時間遊ばせない睡眠計測アプリならではの工夫とは。アニメ『ポケットモンスター』湯山監督など豪華制作協力陣も判明</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-famitsu-2023-pokemon-sleep-team/">Fami通.com 2023：SELECT BUTTON与宝可梦团队谈《Pokémon Sleep》开发</a></h3>
   <span>开发团队谈将睡眠娱乐化的构思、与 Pokémon GO Plus + 的联动，以及不让人过度游玩的巧思。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2023 · interview_translation · 『ポケモンスリープ』開発担当者に聞いた　開発秘話や“睡眠のエンターテインメント化”の狙い（2023年7月20日掲載）｜日テレNEWS NNN</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-ntv-2023-pokemon-sleep-launch-shudo/">日本电视台 NEWS NNN 2023：《Pokémon Sleep》上线当日开发担当专访——“睡眠娱乐化”构想与属性睡眠分类</a></h3>
+  <span>2023年7月20日《Pokémon Sleep》上线当日，日本电视台NEWS NNN采访株式会社宝可梦开发负责人首藤，详解继《Pokémon GO》将“行走”娱乐化后进军“睡眠”的契机，以及借鉴睡眠学权威柳泽正史生物学知识划分三种睡眠类型的幕后设定。</span>
 </article>
 
 <article class="resource-network-card">
@@ -236,6 +296,18 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2019 · interview_translation · John Mathieson BSC/&#39;Pokémon Detective Pikachu&#39;</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-kodak-2019-john-mathieson-detective-pikachu-35mm/">Kodak 2019：约翰·马西森 BSC 专访——以柯达 35mm 胶片拍出《大侦探皮卡丘》的新黑色视觉美学</a></h3>
+  <span>2019年7月24日柯达官方 Motion Picture Blog 刊载的英国摄影指导约翰·马西森（John Mathieson BSC）专访全本（37 段完整校译）：详解如何打消成本顾虑、以柯达 35mm 胶片拍摄富含约 1550 个 CG 与视觉特效镜头的《大侦探皮卡丘》，回溯在伦敦酒馆初遇导演罗伯·莱特曼与特效总监埃里克·诺德比的经过，剖析借鉴《银翼</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2019 · interview_translation · Pokémon Detective Pikachu writers share secret to cracking huge, franchise-based screenplay</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-screenwritingmag-2019-detective-pikachu-hernandez-samit/">Screenwriting Magazine 2019：《大侦探皮卡丘》编剧访谈——攻克庞大系列改编剧本的秘诀</a></h3>
+  <span>2019年5月18日 Screenwriting Magazine 刊载的《大侦探皮卡丘》编剧丹·赫尔南德斯（Dan Hernandez）与本吉·萨米特（Benji Samit）专访全本（20 段完整校译）：在影片打破影史游戏改编电影首周末票房纪录之际，两位编剧回顾从布朗大学结缘到接手项目的历程，拆解以父子情感锚定奇幻世界、挑选焦虑易爆的可达鸭作为喜剧担当，</span>
+</article>
+
+<article class="resource-network-card">
   <p>2018 · interview_translation · 株式会社ポケモン 採用サイト (Wayback 历史存档)</p>
   <h3><a href="/developer-interviews/pokemon-recruit/interview-pokemon-recruit-communication-egami/">宝可梦公司官方专访 『Pokémon GO』特别篇：以现实为舞台、连接全球人际纽带的沟通奇迹（江上周作）</a></h3>
   <span>Pokémon GO 推进室室长江上周作回顾上线两年后的社区激活、友情礼物、美录坦惊喜登场与训练家对战。</span>
@@ -245,6 +317,12 @@ search: false
   <p>2018 · interview_translation · ポケットモンスター Let&#39;s Go! ピカチュウ・Let&#39;s Go! イーブイ “完全版”公式ガイドブック 公式クリエイターインタビュー</p>
   <h3><a href="/访谈翻译/翻译/攻略本访谈/scan-overlap-lgpe-guidebook-masuda/">OVERLAP 官方完全版攻略本专访：增田顺一谈《宝可梦 Let&#39;s Go！皮卡丘·Let&#39;s Go！伊布》的客厅同乐设计与本篇定位</a></h3>
   <span>OVERLAP《宝可梦 Let&#39;s Go！皮卡丘·Let&#39;s Go！伊布》完全版官方攻略本卷末专访（pp.521–528）：总监增田顺一谈以《皮卡丘》为蓝本登陆 Switch、选定伊布作搭档、明雷遇敌与精灵球 Plus 体感捕捉，并重申本作属系列本篇。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2018 · interview_translation · ついに本日11月16日発売！ 「ポケットモンスター Let&#39;s Go! ピカチュウ・イーブイ」発売記念イベントレポート</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-akiba-souken-2018-lgpe-launch-event/">AKIBA总研 2018：《宝可梦 Let&#39;s Go! 皮卡丘／伊布》发售纪念活动全实录——增田顺一、大森滋、齐藤优史、海野隆雄谈 1:1 八米大岩蛇与客厅同乐</a></h3>
+  <span>2018年11月16日池袋阳光城发售纪念活动（AKIBA总研 Wayback 完整存档）：增田顺一、大森滋、齐藤优史与海野隆雄登台畅谈一年半研发历程、1:1 还原 8 米大岩蛇的震撼挑战、面向客厅大屏的柔和画风设计、精灵球 Plus 投球教学与美录坦联动。</span>
 </article>
 
 <article class="resource-network-card">
@@ -272,9 +350,21 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2018 · interview_translation · 「ポケモンGO」開発企業が“ARゲームの任天堂”を目指す理由 ── キーマン川島氏に聞く未来予想図</p>
+  <h3><a href="/访谈翻译/翻译/商业专访/interview-business-insider-2018-kawashima-niantic-ar/">Business Insider Japan 2018：《Pokémon GO》开发公司为何志在成为“AR 游戏的任天堂”——专访 Niantic 亚洲总负责人川岛优志</a></h3>
+  <span>2018年8月1日 Business Insider Japan 科技记者西田宗千佳采写的深度专访全本（31 段完整校译）：Niantic 亚洲统括本部长川岛优志携手东京工作室工程团队，解读 Real World Platform 空间计算布局，并直言以任天堂“平台＋第一方示范作”模式为标杆。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2018 · interview_translation · Creator Profile: The Creators of Pikachu</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-creators-of-pikachu/">[访谈翻译] 宝可梦官方专访：皮卡丘诞生秘辛 —— 专访杉森建、西田敦子与西野弘二</a></h3>
   <span>2018年Pokemon.com发布的官方英文版皮卡丘创作者专访（译自日文原版《皮卡丘诞生秘话》）。杉森建、西田敦子与西野弘二回顾皮卡丘的诞生过程：从最初团子般圆润的像素轮廓、以松鼠颊囊为灵感的蓄电设计、被删去的二段进化形态“戈洛丘”，到西野弘二因偏爱而调低常青森林出现率的开发往事。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2018 · interview_translation · 『Pokémon GO』開発者・野村達雄氏が語るキャリアの転機――ギークなエンジニアからプロダクトマネジャーへ</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-type-2018-nomura-tatsuo-pokemon-go/">Engineer type 2018：《Pokémon GO》核心开发者野村达雄专访——从极客工程师到产品经理的职业转折</a></h3>
+  <span>2018年7月5日刊于工程师职业媒体 Engineer type 的深度专访（33 段完整校译）：一手策划 2014 年谷歌地图愚人节宝可梦彩蛋并出任《Pokémon GO》高级产品经理的野村达雄，坦诚讲述放弃纯技术舒适区转向全局产品决策的心路与工程哲学。</span>
 </article>
 
 <article class="resource-network-card">
@@ -302,6 +392,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2018 · interview_translation · ポケモンセンタートウキョーDX ＆ ポケモンカフェオープン! 新社長・上郷頼臣氏に聞く、20年目のポケモンセンター</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-famitsu-2018-pokemon-center-dx-kamigo/">Fami通 2018：宝可梦中心东京DX &amp; 宝可梦咖啡厅开业！新任社长上乡赖臣专访——步入第20年的宝可梦中心</a></h3>
+  <span>2018年3月27日Fami通刊载的株式会社宝可梦中心新任社长上乡赖臣专访全本（60段完整校译）：详解回归发源地日本桥的“宝可梦中心东京DX”与首家常设宝可梦咖啡厅规划、线上线下协同增长，以及《Pokémon GO》带动的入境游热潮与未来布局。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2018 · interview_translation · NewsPicks</p>
   <h3><a href="/interview-newspicks-pokemon-utsunomiya-kawamoto/">正因为“唯有宝可梦”才有趣：将一切押注在宝可梦身上的两位领舵人</a></h3>
   <span>日本商业媒体 NewsPicks 对株式会社宝可梦（The Pokémon Company）首席运营官（COO）宇都宫崇人与商业合作部执行董事河本拓的专访。两人分别来自博思艾伦咨询公司（Booz Allen Hamilton）与外资医疗厂商强生，分享了从“对宝可梦一无所知”到“将一切押注在宝可梦身上”的心路历程。访谈探讨了：1. 株式会社宝可梦的定位是“让宝</span>
@@ -314,9 +410,21 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2017 · interview_translation · The Future of Pokémon Video Games - Bloomberg Technology Interviews CEO Tsunekazu Ishihara</p>
+  <h3><a href="/访谈翻译/翻译/海外专访/interview-bloomberg-2017-ishihara-switch-pokemon-go/">彭博社（Bloomberg）2017 石原恒和专访原话实录：《Pokémon GO》只完成 10%、Switch 高清客厅构想与下一代感官 AR 愿景</a></h3>
+  <span>2017年9月5日 Bloomberg Technology（记者中村裕二）专访石原恒和英文原话摘录（PocketMonsters.net 2017-09-06 实录）：石原剖析发电厂刷皮卡丘的现实安全难题、Switch 从个人掌机迈向客厅同乐与配套外设可能（预示精灵球 Plus），并前瞻皮卡丘跃上桌面投下阴影的下一代 AR 及语音助手娱乐。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2017 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモン世界大会(Pokémon GO)</p>
   <h3><a href="/gamefreak-director/lineblog-9296031/">【活动】2017宝可梦世界锦标赛（Pokémon GO）</a></h3>
   <span>增田顺一分享2017年阿纳海姆宝可梦世界锦标赛期间的《Pokémon GO》活动盛况。现场不仅吸引了大批玩家到场、花瓣漫天飞舞，还在会场周边出现了肯泰罗、澳大利亚限定袋兽以及“WORLDS”未知图腾；增田借此抓到袋兽，集齐《宝可梦 红·绿》的150只宝可梦，只差梦幻。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2017 · interview_translation · ［CEDEC 2017］「Pokémon GO」に至るNianticの道のりを日本人スタッフが紹介した基調講演をレポート</p>
+  <h3><a href="/访谈翻译/翻译/讲座实录/interview-4gamer-2017-cedec-niantic-pokemon-go/">4Gamer 2017［CEDEC 2017］基调演讲“GO OUTSIDE”全程实录：Niantic 日本核心团队亲述走向《Pokémon GO》之路</a></h3>
+  <span>2017年9月1日 4Gamer.net 刊载的 CEDEC 2017 基调演讲详尽实录（48 段完整校译）：Niantic 川岛优志、野村达雄、须贺健人等日本核心主创齐聚横滨，回顾从谷歌地图愚人节彩蛋与《Ingress》走向《Pokémon GO》的跨界历险，阐释“把人们带到户外、用游戏改变世界”的研发信念。</span>
 </article>
 
 <article class="resource-network-card">
@@ -494,6 +602,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2016 · interview_translation · メンバーの面識ないところから始まった『Pokémon GO』プロジェクト──世界で熱狂を巻き起こしたチームの秘訣とは？ | サイボウズチームワーク総研</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-cybozushiki-2016-pokemon-go-niantic-team/">《サイボウズ式》Pokémon GO 跨国团队座谈会：村井说人 × 须贺健人 × 远藤宪司——从谷歌地图愚人节彩蛋到席卷全球的协作秘话</a></h3>
+  <span>2016年11月14日，Cybozu式采访了Niantic与宝可梦公司的成员，回顾《Pokémon GO》从2014年愚人节企划到全球发布的历程。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2016 · article · Nintendo 3DS, la saga infinita: Dopo Pokémon Go ecco &#39;Luna&#39; e &#39;Sole&#39;</p>
   <h3><a href="/访谈资料/来源登记/source-repubblica-2016-sun-moon-masuda-ohmori/">访谈来源：意大利《共和国报》伦敦专访增田顺一与大森滋，谈《宝可梦 太阳·月亮》与二十周年</a></h3>
   <span>来源记录与阅读导引。意大利《共和国报》记者 Deborah Ameri 在 2016 年《宝可梦 太阳·月亮》欧洲伦敦媒体巡回期间专访增田顺一与大森滋，原站现设付费墙，本站仅登记书目出处与公开导语信息。</span>
@@ -524,6 +638,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2016 · interview_translation · 「Pokémon GO」はなぜこんなにも人々の心を掴んだのか――その裏側とこれからの方向性を開発者に聞く</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-4gamer-2016-pokemon-go-niantic-tpc-roundtable/">4Gamer.net 深度特写［来日圆桌］：《Pokémon GO》何以如此震撼世界俘获人心——Niantic（野村达雄 × 河合敬一）× 宝可梦公司（宇都宫崇人 × 曾羽孝则）详述开发内幕与未来方向</a></h3>
+  <span>4Gamer.net 采访 Niantic 与宝可梦公司开发者，探讨《Pokémon GO》的开发内幕与未来方向。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Media interviews in London!</p>
   <h3><a href="/gamefreak-director/lineblog-7651386/">【活动】2016年伦敦媒体采访</a></h3>
   <span>增田顺一与大森滋在伦敦完成24家欧洲媒体关于《宝可梦 太阳·月亮》的采访，并分享白金汉宫留念、《Pokémon GO》趣闻、晚霞及公园动物等旅途见闻，准备启程前往旧金山。</span>
@@ -533,6 +653,12 @@ search: false
   <p>2016 · interview_translation · 巴哈姆特電玩資訊站 (GNN新聞)</p>
   <h3><a href="/采访/开发者访谈/宝可梦go/策划与运营/interview-gnn-pokemon-go-tokyo-roundtable/">巴哈姆特GNN 现场直击：Niantic × 宝可梦东京圆桌会议——《Pokémon GO》完成度仅10%？热潮超预期百倍与未来生态展望</a></h3>
   <span>Niantic与宝可梦公司东京圆桌会议深谈《Pokémon GO》开发幕后与未来规划。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · interview_translation · 「ポケモンGO」現状は「やりたいことの1割」！ ゲームディレクター野村達雄氏が話す</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-gamewatch-2016-pokemon-go-nomura/">GAME Watch 独家特写：『Pokémon GO』现状仅实现了我想做的“一成”！——Niantic 游戏总监野村达雄详谈全球同步、交换、对战与增强现实终极愿景</a></h3>
+  <span>Niantic 游戏总监野村达雄与宝可梦「Pokémon GO」推进室室长江上周作在圆桌讨论中回顾开发历程，坦言现状仅达理想一成。</span>
 </article>
 
 <article class="resource-network-card">
@@ -572,15 +698,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · みなさんへ</p>
-  <h3><a href="/gamefreak-director/lineblog-5865812/">【日记】2016年致支持宝可梦的大家</a></h3>
-  <span>增田顺一在宝可梦诞生20周年之际致信所有支持者，坦诚曾因《Pokémon GO》引发的社交媒体意见而暂时远离社交网络并反思创作初心，感谢大家的关心与鼓励，并表示将重启社交平台活动，与玩家携手引领《Pokémon GO》走向更好的未来。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Pokémon GOへのお問い合わせ</p>
   <h3><a href="/gamefreak-director/lineblog-5460146/">【活动】2016年《Pokémon GO》咨询指南</a></h3>
   <span>增田顺一说明个人博客因无法妥善承接《Pokémon GO》相关意见而暂时关闭评论，并引导玩家前往Niantic官方帮助网站、宝可梦官网临时热线及安全游玩指南与常见问题页面查询。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · みなさんへ</p>
+  <h3><a href="/gamefreak-director/lineblog-5865812/">【日记】2016年致支持宝可梦的大家</a></h3>
+  <span>增田顺一在宝可梦诞生20周年之际致信所有支持者，坦诚曾因《Pokémon GO》引发的社交媒体意见而暂时远离社交网络并反思创作初心，感谢大家的关心与鼓励，并表示将重启社交平台活动，与玩家携手引领《Pokémon GO》走向更好的未来。</span>
 </article>
 
 <article class="resource-network-card">
@@ -671,6 +797,12 @@ search: false
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Treehouse live @ E3</p>
   <h3><a href="/gamefreak-director/lineblog-4120120/">【活动】2016年E3 Treehouse直播预告</a></h3>
   <span>增田顺一抵达洛杉矶E3现场，预告将于Treehouse: Live at E3首次直播开发中的《宝可梦 太阳·月亮》实机画面，并参加《Pokémon GO》开发者问答。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · interview_translation · 「Pokémon GO」は“ポケモンが世の中にいる”を実現するライフツール。ジョン・ハンケ氏と宇都宮氏が語る新しいポケモンのカタチ</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-4gamer-2016-pokemon-go-hanke-utsunomiya/">4Gamer 2016：约翰·汉克 × 宇都宫崇人《Pokémon GO》上线前夜专访——实现“宝可梦就在世间”的生活工具与现实探索原点</a></h3>
+  <span>2016年6月10日《Pokémon GO》全球上线前夕 4Gamer.net 独家合访 Niantic CEO 约翰·汉克与株式会社宝可梦宇都宫崇人：揭秘从初代“科学的力量真厉害”与昆虫采集原点出发，如何将手机位置服务化作让玩家走出家门、邂逅现实中宝可梦的新形态生活工具。</span>
 </article>
 
 <article class="resource-network-card">

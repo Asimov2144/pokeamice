@@ -1,0 +1,218 @@
+{
+ "id": "interview-cgworld-2024-brave-asagi-3dcg-part1",
+ "stem": "2024-03-22-interview-cgworld-2024-brave-asagi-3dcg-part1",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 15
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "新叶喵",
+    "ndex": 906,
+    "seg": [
+     12
+    ],
+    "as": [
+     "新叶喵"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 地平线",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "川崎崇由",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   },
+   {
+    "name": "高桥峻",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   },
+   {
+    "name": "矢伏勇贵",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   },
+   {
+    "name": "谷﨑咲织",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   },
+   {
+    "name": "芦田徳之",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   },
+   {
+    "name": "髙尾克己",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     8
+    ]
+   },
+   {
+    "name": "由利聪",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     0,
+     2
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     2,
+     3,
+     8
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "iteration",
+    "name": "推翻重做",
+    "facet": "process",
+    "seg": [
+     3
+    ],
+    "as": [
+     "反复推敲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "three-d",
+    "name": "3D 与建模",
+    "facet": "tech",
+    "seg": [
+     3,
+     5,
+     7
+    ],
+    "as": [
+     "3D模型",
+     "建模"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-tools",
+    "name": "开发工具与环境",
+    "facet": "tech",
+    "seg": [
+     5
+    ],
+    "as": [
+     "内部工具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     5
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     12
+    ],
+    "as": [
+     "配色"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     12
+    ],
+    "as": [
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     12
+    ],
+    "as": [
+     "提案"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

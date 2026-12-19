@@ -9,11 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>Game Freak（GAME FREAK）</h2>
-    <span>930 篇文章 · 2026 / 2025 / 2024 / 2022 / 2021 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004 / 2000 / 1999 / 1998 / 1997 / 1996</span>
+    <span>933 篇文章 · 2026 / 2025 / 2024 / 2022 / 2021 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004 / 2000 / 1999 / 1998 / 1997 / 1996</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
-    
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -230,9 +230,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2019 · interview_translation · Game Freak 採用情報 (Wayback 历史存档)</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pl-my/">GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）</a></h3>
-  <span>2019年 GAME FREAK 官方招聘策划专访：毕业于武藏野美术大学、因参加 GAME JAM 转而立志从事游戏开发的策划 M.Y. 分享入职后的工作经历。她回顾了新人培训中果断推倒重做桌游的体会、入组《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》后担任“同行”企划主负责人的过程，以及在公司原创企划公募制度 GEAR Project 社</span>
+  <p>2019 · interview_translation · デザイナー対談｜採用情報</p>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-designer-2019/">GAME FREAK 官方对谈 设计师篇（2019 年版）：不被「设计师」概念束缚的人（T.U. × J.K.）</a></h3>
+  <span>GAME FREAK 的设计师不只做设计，还追求整个游戏是否好玩。</span>
 </article>
 
 <article class="resource-network-card">
@@ -266,15 +266,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2019 · interview_translation · デザイナー対談｜採用情報</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-designer-2019/">GAME FREAK 官方对谈 设计师篇（2019 年版）：不被「设计师」概念束缚的人（T.U. × J.K.）</a></h3>
-  <span>GAME FREAK 的设计师不只做设计，还追求整个游戏是否好玩。</span>
+  <p>2019 · interview_translation · Game Freak 採用情報 (Wayback 历史存档)</p>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pg-yi/">GAME FREAK 官方专访 程序员特辑：从『日月』自研碰撞引擎到 R&amp;D 前沿技术追求（Y.I.）</a></h3>
+  <span>2019年 GAME FREAK 官方招聘程序员专访：曾在家用机游戏与中间件开发公司任职6年的工程师 Y.I. 讲述中途加入 GAME FREAK 后的成长历程。入职后先参与 3DS《宝可梦 太阳·月亮》，从零打造碰撞引擎；入职第3年担任 Switch 首作《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》程序分部总监，负责 150 多只宝可梦</span>
 </article>
 
 <article class="resource-network-card">
   <p>2019 · interview_translation · Game Freak 採用情報 (Wayback 历史存档)</p>
-  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pg-yi/">GAME FREAK 官方专访 程序员特辑：从『日月』自研碰撞引擎到 R&amp;D 前沿技术追求（Y.I.）</a></h3>
-  <span>2019年 GAME FREAK 官方招聘程序员专访：曾在家用机游戏与中间件开发公司任职6年的工程师 Y.I. 讲述中途加入 GAME FREAK 后的成长历程。入职后先参与 3DS《宝可梦 太阳·月亮》，从零打造碰撞引擎；入职第3年担任 Switch 首作《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》程序分部总监，负责 150 多只宝可梦</span>
+  <h3><a href="/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pl-my/">GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）</a></h3>
+  <span>2019年 GAME FREAK 官方招聘策划专访：毕业于武藏野美术大学、因参加 GAME JAM 转而立志从事游戏开发的策划 M.Y. 分享入职后的工作经历。她回顾了新人培训中果断推倒重做桌游的体会、入组《宝可梦 Let&#39;s Go! 皮卡丘·Let&#39;s Go! 伊布》后担任“同行”企划主负责人的过程，以及在公司原创企划公募制度 GEAR Project 社</span>
 </article>
 
 <article class="resource-network-card">
@@ -323,6 +323,12 @@ search: false
   <p>2018 · interview_translation · グラフィックデザイナー・イラストレーター にしだあつこ対談 - 中川翔子のポップカルチャー・ラボ</p>
   <h3><a href="/访谈翻译/角色设计/对谈/interview-funsproject-atsuko-nishida-shoko-nakagawa-character-design/">FUN&#39;S PROJECT 独家对谈：皮卡丘之母西田敦子 × 中川翔子角色设计特辑——从大福饼、松鼠颊囊到点阵原画与女性创作者心得</a></h3>
   <span>西田敦子与中川翔子对谈皮卡丘、仙子伊布、剪影法则与像素画原点。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2018 · interview_translation · 株式会社ゲームフリーク（ポケモン原作者の貴重資料保存）様</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-seisyou-gamefreak-tajiri-archive/">诚胜 2018：GAME FREAK 经营管理部原口志保访谈——田尻智同人志与早期企划资料数字化保存</a></h3>
+  <span>GAME FREAK 经营管理部原口志保介绍公司如何委托非破坏扫描服务，保存田尻智学生时代的同人志《GAME FREAK》与《宝可梦》诞生前的纸本开发资料。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1454,9 +1460,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Workshop in Kyoto!</p>
-  <h3><a href="/gamefreak-director/lineblog-3819036/">【活动】2016京都工作坊之旅</a></h3>
-  <span>增田顺一用英文分享京都学习会之旅，提到京都是《宝可梦 金·银》的灵感来源，并晒出首次造访岚山、天龙寺、金阁寺以及与艺伎合影的照片。</span>
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 京都勉強会 その1</p>
+  <h3><a href="/gamefreak-director/lineblog-3816260/">【日记】2016京都学习会（一）</a></h3>
+  <span>在老师安排下，增田顺一首次前往京都岚山参加学习会，走访天龙寺与宝严院、体验坐禅，随后泛舟听笛、品尝岚山吉兆料理，度过难忘的非日常时光。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1466,15 +1472,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 京都勉強会 その1</p>
-  <h3><a href="/gamefreak-director/lineblog-3816260/">【日记】2016京都学习会（一）</a></h3>
-  <span>在老师安排下，增田顺一首次前往京都岚山参加学习会，走访天龙寺与宝严院、体验坐禅，随后泛舟听笛、品尝岚山吉兆料理，度过难忘的非日常时光。</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターキョウト</p>
-  <h3><a href="/gamefreak-director/lineblog-3772142/">【活动】2016京都宝可梦中心签名会</a></h3>
-  <span>增田顺一在宝可梦中心京都举办签名会，收到店长准备的和服惊喜，人生首次换上和服亮相屋顶抽奖会场与签名会，与到场粉丝合影交流。</span>
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Workshop in Kyoto!</p>
+  <h3><a href="/gamefreak-director/lineblog-3819036/">【活动】2016京都工作坊之旅</a></h3>
+  <span>增田顺一用英文分享京都学习会之旅，提到京都是《宝可梦 金·银》的灵感来源，并晒出首次造访岚山、天龙寺、金阁寺以及与艺伎合影的照片。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1484,9 +1484,21 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターキョウト</p>
+  <h3><a href="/gamefreak-director/lineblog-3772142/">【活动】2016京都宝可梦中心签名会</a></h3>
+  <span>增田顺一在宝可梦中心京都举办签名会，收到店长准备的和服惊喜，人生首次换上和服亮相屋顶抽奖会场与签名会，与到场粉丝合影交流。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターキョウト（控室）</p>
   <h3><a href="/gamefreak-director/lineblog-3782853/">【活动】2016京都宝可梦中心休息室</a></h3>
   <span>增田顺一穿好和服来到宝可梦中心京都的休息室，惊喜发现可达鸭玩偶穿着与自己同款的和服与腰带，吊牌背面还写满工作人员留言，并附赠与凤王雕像合影的趣味花絮。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターオーサカ（控室）</p>
+  <h3><a href="/gamefreak-director/lineblog-3750246/">【活动】2016大阪宝可梦中心休息室</a></h3>
+  <span>增田顺一来到宝可梦中心大阪的休息室，收到满屋替身可达鸭、工作人员留言色纸与定制T恤，并临时决定穿着这件T恤参加签名会。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1505,12 +1517,6 @@ search: false
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターオーサカ</p>
   <h3><a href="/gamefreak-director/lineblog-3744040/">【活动】2016年宝可梦中心大阪签名会</a></h3>
   <span>增田顺一记录在宝可梦中心大阪举办个人签名会的盛况，清晨近450名粉丝到场参与抽签，现场展示了全新的宝可梦中心原创可达鸭玩偶，增田顺一也与粉丝们握手、合影、畅聊宝可梦回忆，并感谢大家送上的信件、插画与伴手礼。</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターオーサカ（控室）</p>
-  <h3><a href="/gamefreak-director/lineblog-3750246/">【活动】2016大阪宝可梦中心休息室</a></h3>
-  <span>增田顺一来到宝可梦中心大阪的休息室，收到满屋替身可达鸭、工作人员留言色纸与定制T恤，并临时决定穿着这件T恤参加签名会。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1538,15 +1544,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 博多中洲</p>
-  <h3><a href="/gamefreak-director/lineblog-3670399/">【日记】2016年博多中洲美食</a></h3>
-  <span>增田顺一记录在东京一家总店位于博多中洲的餐厅聚餐的时光，分享形似蛋糕的肉锅以及将猪肉、牛肉浸入牛尾汤中炖煮的特别吃法。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 皇居で月光浴！</p>
   <h3><a href="/gamefreak-director/lineblog-3654479/">【日记】2016年皇居月光浴</a></h3>
   <span>增田顺一到访平日难得一去的千代田区观光协会，听取森川会长分享并共进晚餐，在毗邻皇居与日本武道馆的绝美月色下，与大家一同享受月光浴。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 博多中洲</p>
+  <h3><a href="/gamefreak-director/lineblog-3670399/">【日记】2016年博多中洲美食</a></h3>
+  <span>增田顺一记录在东京一家总店位于博多中洲的餐厅聚餐的时光，分享形似蛋糕的肉锅以及将猪肉、牛肉浸入牛尾汤中炖煮的特别吃法。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1556,15 +1562,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 大賞！（Congratulations !）</p>
-  <h3><a href="/gamefreak-director/lineblog-3606850/">【活动】2016年《宝可梦消消乐》获Google Play大奖</a></h3>
-  <span>增田顺一祝贺由Genius Sonority开发运营的《宝可梦消消乐》手机版在Google I/O 2016上荣获2016 Google Play大奖“全球拓展组”大奖，并笑称现身现场的皮卡丘原来是去加油助威的。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Let&#39;s try it!（やってみた！）</p>
   <h3><a href="/gamefreak-director/lineblog-3622521/">【日记】2016年试玩实时换脸应用</a></h3>
   <span>增田顺一在周日下午做音效的间隙试玩实时换脸应用“Face Swap Live”，赞叹其自然合成效果与精细特征点设置，还晒出了与爱猫Kiki换脸后形似“虎面人”的搞笑成品。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 大賞！（Congratulations !）</p>
+  <h3><a href="/gamefreak-director/lineblog-3606850/">【活动】2016年《宝可梦消消乐》获Google Play大奖</a></h3>
+  <span>增田顺一祝贺由Genius Sonority开发运营的《宝可梦消消乐》手机版在Google I/O 2016上荣获2016 Google Play大奖“全球拓展组”大奖，并笑称现身现场的皮卡丘原来是去加油助威的。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1574,21 +1580,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Goodbye San Francisco!</p>
-  <h3><a href="/gamefreak-director/lineblog-3571634/">【日记】2016年告别旧金山</a></h3>
-  <span>增田顺一告别旧金山并相约8月的2016年宝可梦世界锦标赛，临行前拍下港口、恶魔岛、海湾大桥与天空中的太阳和月亮，准备跨越时差返回日本。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · かがくの ちからって すげー！</p>
   <h3><a href="/gamefreak-director/lineblog-3580362/">【日记】2016年机内Wi-Fi初体验</a></h3>
   <span>增田顺一在飞回日本的波音777-300航班上首次连接机内Wi-Fi，搜索、收发邮件、写博客与刷推特一应俱全，不禁引用经典台词感叹“科学的力量真厉害！”。</span>
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · カモメ（Seagull runaway!）</p>
-  <h3><a href="/gamefreak-director/lineblog-3556962/">【日记】2016年偶遇海鸥与谷歌街景车</a></h3>
-  <span>增田顺一在旧金山街头偶遇海鸥并拍下它散步的视频，意外发现视频中途有一辆谷歌街景车驶过。</span>
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Goodbye San Francisco!</p>
+  <h3><a href="/gamefreak-director/lineblog-3571634/">【日记】2016年告别旧金山</a></h3>
+  <span>增田顺一告别旧金山并相约8月的2016年宝可梦世界锦标赛，临行前拍下港口、恶魔岛、海湾大桥与天空中的太阳和月亮，准备跨越时差返回日本。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1598,15 +1598,21 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · おめでとう！</p>
-  <h3><a href="/gamefreak-director/lineblog-3538077/">【日记】2016年旧金山为David庆生</a></h3>
-  <span>增田顺一在旧金山出差期间，为一直担任舞台与采访翻译的The Pokémon Company International成员David庆祝生日，共享他最爱的熟成牛肉与龙虾大餐并送上生日祝福。</span>
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · カモメ（Seagull runaway!）</p>
+  <h3><a href="/gamefreak-director/lineblog-3556962/">【日记】2016年偶遇海鸥与谷歌街景车</a></h3>
+  <span>增田顺一在旧金山街头偶遇海鸥并拍下它散步的视频，意外发现视频中途有一辆谷歌街景车驶过。</span>
 </article>
 
 <article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 路面電車（Tram）</p>
   <h3><a href="/gamefreak-director/lineblog-3526852/">【日记】2016年旧金山路面电车</a></h3>
   <span>增田顺一在旧金山出差开会间隙，分享湾区晴朗的景色与造型可爱的各式路面电车，并查到当地还使用着来自费城、米兰以及日本的阪堺电气轨道Mo151型电车，对“151”这个数字倍感亲切。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · おめでとう！</p>
+  <h3><a href="/gamefreak-director/lineblog-3538077/">【日记】2016年旧金山为David庆生</a></h3>
+  <span>增田顺一在旧金山出差期间，为一直担任舞台与采访翻译的The Pokémon Company International成员David庆祝生日，共享他最爱的熟成牛肉与龙虾大餐并送上生日祝福。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1628,6 +1634,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンタートウホク</p>
+  <h3><a href="/gamefreak-director/lineblog-3476333/">【活动】2016年宝可梦中心东北签名会</a></h3>
+  <span>增田顺一在宝可梦中心东北举办宝可梦20周年签名会，在仙台青叶祭的热闹氛围中与近350位玩家在抽选前合影留念，并分享了现场各式可达鸭玩偶与粉丝来信、伴手礼。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンタートウホク来たよ！</p>
   <h3><a href="/gamefreak-director/lineblog-3470766/">【活动】2016年到访宝可梦中心东北</a></h3>
   <span>增田顺一到访宝可梦中心东北，介绍这座以“森林基地”为意象打造、旨在为灾区传递力量的门店，并表示很期待当天在此举办的签名会。</span>
@@ -1640,15 +1652,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンタートウホク</p>
-  <h3><a href="/gamefreak-director/lineblog-3476333/">【活动】2016年宝可梦中心东北签名会</a></h3>
-  <span>增田顺一在宝可梦中心东北举办宝可梦20周年签名会，在仙台青叶祭的热闹氛围中与近350位玩家在抽选前合影留念，并分享了现场各式可达鸭玩偶与粉丝来信、伴手礼。</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · みがわりな控室</p>
-  <h3><a href="/gamefreak-director/lineblog-3458953/">【日记】2016年东京湾签名会替身主题休息室</a></h3>
-  <span>增田顺一在宝可梦中心东京湾举办签名会时，分享了工作人员精心布置的休息室，展示可爱的“替身”主题周边、替身可达鸭拼图与随行杯，还换上替身连帽衫拍照致谢。</span>
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンタートウキョーベイ</p>
+  <h3><a href="/gamefreak-director/lineblog-3457903/">【活动】2016年宝可梦中心东京湾签名会</a></h3>
+  <span>增田顺一在宝可梦中心东京湾举办签名会，近400名粉丝到场支持。当天正值“替身”主题周边发售与“增田的可达鸭”赠送开启，签名台也在粉丝的创意点子下摆满了替身玩偶。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1658,9 +1664,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンタートウキョーベイ</p>
-  <h3><a href="/gamefreak-director/lineblog-3457903/">【活动】2016年宝可梦中心东京湾签名会</a></h3>
-  <span>增田顺一在宝可梦中心东京湾举办签名会，近400名粉丝到场支持。当天正值“替身”主题周边发售与“增田的可达鸭”赠送开启，签名台也在粉丝的创意点子下摆满了替身玩偶。</span>
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · みがわりな控室</p>
+  <h3><a href="/gamefreak-director/lineblog-3458953/">【日记】2016年东京湾签名会替身主题休息室</a></h3>
+  <span>增田顺一在宝可梦中心东京湾举办签名会时，分享了工作人员精心布置的休息室，展示可爱的“替身”主题周边、替身可达鸭拼图与随行杯，还换上替身连帽衫拍照致谢。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1742,15 +1748,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · たんご</p>
-  <h3><a href="/gamefreak-director/lineblog-3249955/">【日记】端午节习俗</a></h3>
-  <span>增田顺一查阅维基百科梳理端午节的由来，聊起菖蒲、铠甲头盔、鲤鱼旗、粽子与柏饼等习俗，并萌生了将这些传统融入游戏活动的想法。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · こどもの日</p>
   <h3><a href="/gamefreak-director/lineblog-3244941/">【日记】儿童节与皮卡丘头盔</a></h3>
   <span>增田顺一在儿童节亲手折出报纸头盔戴在皮卡丘玩偶头上，回忆童年父亲为自己折大头盔的往事，并为熊本及九州祈愿早日恢复日常。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · たんご</p>
+  <h3><a href="/gamefreak-director/lineblog-3249955/">【日记】端午节习俗</a></h3>
+  <span>增田顺一查阅维基百科梳理端午节的由来，聊起菖蒲、铠甲头盔、鲤鱼旗、粽子与柏饼等习俗，并萌生了将这些传统融入游戏活动的想法。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1760,15 +1766,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ヨコシマ</p>
-  <h3><a href="/gamefreak-director/lineblog-3205071/">【日记】世界各地的斑马线</a></h3>
-  <span>增田顺一整理了从旧照片中发现的美国、加拿大、法国、德国、西班牙、英国与日本各地人行横道样式，感叹每一种设计背后都有缘由。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · にゃ？！</p>
   <h3><a href="/gamefreak-director/lineblog-3211604/">【日记】地暖上的猫咪</a></h3>
   <span>增田顺一用多张照片配以猫咪口吻的趣味旁白，记录猫咪享受地暖、被抚摸后又精神抖擞求陪玩的日常瞬间。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ヨコシマ</p>
+  <h3><a href="/gamefreak-director/lineblog-3205071/">【日记】世界各地的斑马线</a></h3>
+  <span>增田顺一整理了从旧照片中发现的美国、加拿大、法国、德国、西班牙、英国与日本各地人行横道样式，感叹每一种设计背后都有缘由。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1820,15 +1826,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · コンピュータ</p>
-  <h3><a href="/gamefreak-director/lineblog-3070457/">【创作】2016年计算机与宝可梦</a></h3>
-  <span>增田顺一用皮卡丘灯的开关与0、1组合浅显解释计算机原理，并展示宝可梦十六进制音乐数据，感叹海量0和1竟能驱动游戏、打动人心。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 失効</p>
   <h3><a href="/gamefreak-director/lineblog-3065571/">【日记】2016年驾驶证失效</a></h3>
   <span>增田顺一发现驾驶证不知不觉过期失效，冒雨前往鲛洲驾驶证考试场办理补办手续，顺利领证后享用美味午餐庆祝。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · コンピュータ</p>
+  <h3><a href="/gamefreak-director/lineblog-3070457/">【创作】2016年计算机与宝可梦</a></h3>
+  <span>增田顺一用皮卡丘灯的开关与0、1组合浅显解释计算机原理，并展示宝可梦十六进制音乐数据，感叹海量0和1竟能驱动游戏、打动人心。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1862,15 +1868,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · アイディアの話２（重ねる）</p>
-  <h3><a href="/gamefreak-director/lineblog-2955963/">【创作】2016年创意话题2：叠加点子</a></h3>
-  <span>增田顺一以此前构思的树木成长点子为例，说明如何在外观创意上不断叠加树果、随机掉落与限时竞速等玩法机制，增添游戏深度并延长游玩时间。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 猫</p>
   <h3><a href="/gamefreak-director/lineblog-2969118/">【日记】2016年猫咪日常</a></h3>
   <span>增田顺一分享家中5岁新加坡猫“琪琪”的活泼日常：一早便四处奔跑、爬上合成器，又喝水撒娇、钻进纸箱，最后径自走开，自在惬意。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · アイディアの話２（重ねる）</p>
+  <h3><a href="/gamefreak-director/lineblog-2955963/">【创作】2016年创意话题2：叠加点子</a></h3>
+  <span>增田顺一以此前构思的树木成长点子为例，说明如何在外观创意上不断叠加树果、随机掉落与限时竞速等玩法机制，增添游戏深度并延长游玩时间。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1916,9 +1922,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターナゴヤ</p>
-  <h3><a href="/gamefreak-director/lineblog-2859701/">【活动】2016年名古屋签名会</a></h3>
-  <span>增田顺一在宝可梦中心名古屋举办签名会，与清晨冒雨赶来松坂屋楼顶的400多位玩家合影留念，并为100位中选者签名交流，被现场大家的温暖深深感动。</span>
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 投票！</p>
+  <h3><a href="/gamefreak-director/lineblog-2855415/">【活动】2016年名古屋宝可梦中心投票</a></h3>
+  <span>增田顺一来到宝可梦中心名古屋，亲自参与“宝可梦总选举720”投票，并呼吁大家为自己喜欢或想要的宝可梦投上一票。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1928,9 +1934,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 投票！</p>
-  <h3><a href="/gamefreak-director/lineblog-2855415/">【活动】2016年名古屋宝可梦中心投票</a></h3>
-  <span>增田顺一来到宝可梦中心名古屋，亲自参与“宝可梦总选举720”投票，并呼吁大家为自己喜欢或想要的宝可梦投上一票。</span>
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターナゴヤ</p>
+  <h3><a href="/gamefreak-director/lineblog-2859701/">【活动】2016年名古屋签名会</a></h3>
+  <span>增田顺一在宝可梦中心名古屋举办签名会，与清晨冒雨赶来松坂屋楼顶的400多位玩家合影留念，并为100位中选者签名交流，被现场大家的温暖深深感动。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターのお姉さん</p>
+  <h3><a href="/gamefreak-director/lineblog-2833478/">【活动】2016年宝可梦中心横滨的可达鸭售货员</a></h3>
+  <span>增田顺一在宝可梦中心横滨举办签名会前，记录下宝可梦中心姐姐推着可达鸭玩偶在队列旁当售货员的有趣一幕，并向她致谢。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1952,12 +1964,6 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケモンセンターのお姉さん</p>
-  <h3><a href="/gamefreak-director/lineblog-2833478/">【活动】2016年宝可梦中心横滨的可达鸭售货员</a></h3>
-  <span>增田顺一在宝可梦中心横滨举办签名会前，记录下宝可梦中心姐姐推着可达鸭玩偶在队列旁当售货员的有趣一幕，并向她致谢。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 九州</p>
   <h3><a href="/gamefreak-director/lineblog-2819347/">【日记】2016九州地震</a></h3>
   <span>增田顺一在九州发生强震后牵挂当地民众与亲友，分享怀着祈愿拍下的皮卡丘照片，并提醒仍受余震影响的九州大家注意安全。</span>
@@ -1976,15 +1982,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · CNN_Interview</p>
-  <h3><a href="/gamefreak-director/lineblog-2755888/">【活动】2016年宝可梦20周年CNN采访</a></h3>
-  <span>2016年宝可梦迎来20周年之际，增田顺一接受CNN专访，分享了拍摄布光与皮卡丘倒影等巧思细节，并自嘲镜头前的表情过于严肃。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · 素敵な二人</p>
   <h3><a href="/gamefreak-director/lineblog-2722533/">【日记】2016年宝可梦聚餐</a></h3>
   <span>增田顺一与宝可梦活动熟面孔主持人Kento、爱美及Creatures的制作团队首次聚餐，畅聊宝可梦电子游戏与卡牌游戏，度过了欢乐又温暖的时光。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · CNN_Interview</p>
+  <h3><a href="/gamefreak-director/lineblog-2755888/">【活动】2016年宝可梦20周年CNN采访</a></h3>
+  <span>2016年宝可梦迎来20周年之际，增田顺一接受CNN专访，分享了拍摄布光与皮卡丘倒影等巧思细节，并自嘲镜头前的表情过于严肃。</span>
 </article>
 
 <article class="resource-network-card">
@@ -2156,21 +2162,21 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2014 · interview_translation · 2083WEB (Game Music Web)</p>
-  <h3><a href="/采访/开发者访谈/宝可梦oras/音乐与设计/interview-2083-gamefreak-sound-team-red-green-to-oras/">2083WEB 专访 GAME FREAK 声音团队：传承十八载的宝可梦音乐接力棒——从《红·绿》芯片音到《欧米伽红宝石·阿尔法蓝宝石》</a></h3>
-  <span>GAME FREAK声音团队谈宝可梦音乐与传承</span>
-</article>
-
-<article class="resource-network-card">
   <p>2014 · gamefreak_director_column · 増田部長のめざめるパワー 第242回</p>
   <h3><a href="/gamefreak-director/entry-242/">[GameFreak部长专栏] 第242回</a></h3>
   <span>《宝可梦 X·Y》在2014年英国金摇杆奖中荣获最佳掌机游戏大奖，增田顺一向全球玩家、开发工作人员及本地化团队致以由衷感谢。</span>
 </article>
 
 <article class="resource-network-card">
-  <p>2014 · interview_translation · Pokémon Saphir Alpha et Rubis Oméga sur 3DS, nous y avons joué</p>
-  <h3><a href="/访谈翻译/翻译/媒体专访/interview-gameblog-2014-oras-masuda-frankfurt/">Gameblog 2014：法兰克福现场接触增田顺一与《宝可梦 欧米伽红宝石·阿尔法蓝宝石》试玩问答</a></h3>
-  <span>2014 年 10 月 14 日，法国游戏媒体 Gameblog 记者 Julien Inverno 在法兰克福欧洲任天堂总部再度见到制作人增田顺一并试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》，以五组问答梳理本作 3D 演出升级、新增超级进化阵容、原始回归、潜行捕捉、换装皮卡丘与 amiibo 联动动向。</span>
+  <p>2014 · interview_translation · 2083WEB (Game Music Web)</p>
+  <h3><a href="/采访/开发者访谈/宝可梦oras/音乐与设计/interview-2083-gamefreak-sound-team-red-green-to-oras/">2083WEB 专访 GAME FREAK 声音团队：传承十八载的宝可梦音乐接力棒——从《红·绿》芯片音到《欧米伽红宝石·阿尔法蓝宝石》</a></h3>
+  <span>GAME FREAK声音团队谈宝可梦音乐与传承</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2014 · interview_translation · Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-3djuegos-2014-oras-masuda-ohmori/">3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版</a></h3>
+  <span>2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。</span>
 </article>
 
 <article class="resource-network-card">
@@ -2192,9 +2198,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2014 · interview_translation · Pokémon Rubí Omega / Zafiro Alfa: Dos MegaRemakes!!</p>
-  <h3><a href="/访谈翻译/翻译/媒体专访/interview-3djuegos-2014-oras-masuda-ohmori/">3DJuegos 2014：增田顺一与大森滋法兰克福专访与试玩——不只是重制版</a></h3>
-  <span>2014 年 10 月 14 日，西班牙游戏媒体 3DJuegos 赴法兰克福欧洲任天堂总部试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》两小时并采访增田顺一与大森滋，记录两人谈及重制缘起、“日本夏日”色彩基调、难度微调、类比摇杆潜行与图鉴导航的构思渊源，以及翱翔天际与竞技环境平衡。</span>
+  <p>2014 · interview_translation · Pokémon Saphir Alpha et Rubis Oméga sur 3DS, nous y avons joué</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-gameblog-2014-oras-masuda-frankfurt/">Gameblog 2014：法兰克福现场接触增田顺一与《宝可梦 欧米伽红宝石·阿尔法蓝宝石》试玩问答</a></h3>
+  <span>2014 年 10 月 14 日，法国游戏媒体 Gameblog 记者 Julien Inverno 在法兰克福欧洲任天堂总部再度见到制作人增田顺一并试玩《宝可梦 欧米伽红宝石·阿尔法蓝宝石》，以五组问答梳理本作 3D 演出升级、新增超级进化阵容、原始回归、潜行捕捉、换装皮卡丘与 amiibo 联动动向。</span>
 </article>
 
 <article class="resource-network-card">
@@ -2486,15 +2492,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第213回</p>
-  <h3><a href="/gamefreak-director/entry-213/">[GameFreak部长专栏] 第213回</a></h3>
-  <span>增田顺一悼念史蒂夫·乔布斯，回顾从 Apple II、Macintosh 到 iPhone 等产品及设计理念带来的震撼、勇气与启发，并表达深深的感谢。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第214回</p>
   <h3><a href="/gamefreak-director/entry-214/">[GameFreak部长专栏] 第214回</a></h3>
   <span>增田顺一宣布开通个人 Twitter 账号，邀请大家关注，并希望大家继续支持他的官方专栏与 Twitter。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第213回</p>
+  <h3><a href="/gamefreak-director/entry-213/">[GameFreak部长专栏] 第213回</a></h3>
+  <span>增田顺一悼念史蒂夫·乔布斯，回顾从 Apple II、Macintosh 到 iPhone 等产品及设计理念带来的震撼、勇气与启发，并表达深深的感谢。</span>
 </article>
 
 <article class="resource-network-card">
@@ -2510,15 +2516,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第210回</p>
-  <h3><a href="/gamefreak-director/entry-210/">[GameFreak部长专栏] 第210回</a></h3>
-  <span>增田顺一回顾2011年日本游戏大奖颁奖典礼，介绍石原恒和、《宝可梦 心金·魂银》与《宝可梦 黑·白》在宝可梦相关奖项中共斩获四项大奖的喜讯，并附现场照片向广大粉丝致谢。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第211回</p>
   <h3><a href="/gamefreak-director/entry-211/">[GameFreak部长专栏] 第211回</a></h3>
   <span>增田顺一前往名古屋参加“PRESS START 2011”游戏音乐古典音乐会，盛赞现场演出与景山将太的编曲，也遗憾因时间所限未能多聊宝可梦15周年与《宝可梦 黑·白》一周年。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第210回</p>
+  <h3><a href="/gamefreak-director/entry-210/">[GameFreak部长专栏] 第210回</a></h3>
+  <span>增田顺一回顾2011年日本游戏大奖颁奖典礼，介绍石原恒和、《宝可梦 心金·魂银》与《宝可梦 黑·白》在宝可梦相关奖项中共斩获四项大奖的喜讯，并附现场照片向广大粉丝致谢。</span>
 </article>
 
 <article class="resource-network-card">
@@ -2702,15 +2708,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2011 · scan_translation · 第27回 キャラかみ SPECIAL：大村祐介さん 『ポケットモンスターブラック・ホワイト』人物キャラクターメイキング</p>
-  <h3><a href="/访谈翻译/扫描存档/scan-ndream-2011-05-ohmura-character-making/">Nintendo DREAM 2011：大村祐介谈《宝可梦 黑·白》人物设计</a></h3>
-  <span>《宝可梦 黑·白》人物设计者大村祐介谈角色创作</span>
-</article>
-
-<article class="resource-network-card">
   <p>2011 · scan_translation · ALL ABOUT ポケットモンスターブラック・ホワイト Part 3：ポケモン＆キャラクター誕生秘話 EX ＆ 人気投票</p>
   <h3><a href="/访谈翻译/扫描存档/scan-ndream-2011-05-bw-design-secrets-ex/">Nintendo DREAM 2011：宝可梦 黑·白 宝可梦与角色诞生秘话EX</a></h3>
   <span>四天王与30只宝可梦的诞生秘话，及读者人气投票</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2011 · scan_translation · 第27回 キャラかみ SPECIAL：大村祐介さん 『ポケットモンスターブラック・ホワイト』人物キャラクターメイキング</p>
+  <h3><a href="/访谈翻译/扫描存档/scan-ndream-2011-05-ohmura-character-making/">Nintendo DREAM 2011：大村祐介谈《宝可梦 黑·白》人物设计</a></h3>
+  <span>《宝可梦 黑·白》人物设计者大村祐介谈角色创作</span>
 </article>
 
 <article class="resource-network-card">
@@ -2729,6 +2735,12 @@ search: false
   <p>2011 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 「社員紹介」はじめました！</p>
   <h3><a href="/gamefreak-staff/entry-226/">【工作日志】“员工介绍”栏目上线啦！</a></h3>
   <span>招聘负责人佐藤介绍 GAME FREAK 社会招聘页面新上线的“员工介绍”栏目，分享对社招员工过往经历、工作态度与入职契机的访谈，希望打破外界对公司的刻板印象，吸引更多求职者深入了解真实的团队面貌。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2011 · interview_translation · Nintendo Accion 220 Interview: &quot;Creating Pokemon is a responsibility&quot;</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-nintendoaccion-220-masuda-ibe-bw/">Nintendo Acción #220（2011）：增田顺一 × 井部真那谈《宝可梦 黑·白》——“创造宝可梦是一份责任”</a></h3>
+  <span>增田顺一与设计师井部真那在伦敦宣传《宝可梦 黑·白》期间接受西班牙杂志《Nintendo Acción》220（pp.30–31）专访，谈150只新宝可梦的百张草图流程、C装置、三打与轮盘对战及全球化三要素；已对照 Internet Archive 西语原刊核实页码及 p.31《与宝可梦同行15年》侧栏。</span>
 </article>
 
 <article class="resource-network-card">
@@ -5420,15 +5432,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第15回</p>
-  <h3><a href="/gamefreak-director/entry-015/">[GameFreak部长专栏] 第15回</a></h3>
-  <span>增田顺一回忆童年在九州捕捉生物的快乐时光，并讲述这些经历如何成为丰缘地区及其名称设计的灵感。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第14回</p>
   <h3><a href="/gamefreak-director/entry-014/">[GameFreak部长专栏] 第14回</a></h3>
   <span>增田顺一回顾《宝可梦》地图设计的由来，并谈到容量、同行宝可梦数量与招式上限等限制，如何打磨出绝妙的游戏平衡。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2004 · gamefreak_director_column · 増田部長のめざめるパワー 第15回</p>
+  <h3><a href="/gamefreak-director/entry-015/">[GameFreak部长专栏] 第15回</a></h3>
+  <span>增田顺一回忆童年在九州捕捉生物的快乐时光，并讲述这些经历如何成为丰缘地区及其名称设计的灵感。</span>
 </article>
 
 <article class="resource-network-card">
@@ -5558,15 +5570,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>1998 · interview_translation · Kouji Nishino interview — Interview Mr.Nishino about 『POCKET MONSTERS』!?</p>
-  <h3><a href="/访谈翻译/翻译/访谈整理/interview-gamefreak-1998-01-koji-nishino/">GAME FREAK 官网 1998：皮卡丘特派记者专访西野弘二——“卡比兽原型”自述把皮卡丘藏在常磐森林的私心</a></h3>
-  <span>1998 年 GAME FREAK 官方网站“皮卡丘记者”系列专访，直击被称为“卡比兽原型”的游戏企划西野弘二。他笑谈给卡比兽起名“型男”、养着名叫“肉包”“豆沙包”的两只皮皮、偏爱劲敌的姐姐，更首度坦白当初把皮卡丘以极低概率藏在多虫易中毒的常磐森林，原本竟是打算“只留给自己独享”。</span>
-</article>
-
-<article class="resource-network-card">
   <p>1998 · interview_translation · Atsuko Nishida interview — Interview Ms.Nishida about 『POCKET MONSTERS』!?</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-gamefreak-1998-01-atsuko-nishida/">GAME FREAK 官网 1998：皮卡丘特派记者专访西田敦子——皮卡丘“变可爱”的诞生秘话与初代角色设计</a></h3>
   <span>1998 年 GAME FREAK 官方网站“皮卡丘记者”系列专访，采访被称为“皮卡丘生母”的角色设计师西田敦子。她首度在官网披露皮卡丘从近似老鼠与兔子的初稿、因西野弘二一句“想要更可爱的”反复打磨成形的经过，细数小火龙至喷火龙、杰尼龟至卡咪龟等初代担当角色，并聊及养了三只鼬的“敦五郎王国”日常与常用画具。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>1998 · interview_translation · Kouji Nishino interview — Interview Mr.Nishino about 『POCKET MONSTERS』!?</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-gamefreak-1998-01-koji-nishino/">GAME FREAK 官网 1998：皮卡丘特派记者专访西野弘二——“卡比兽原型”自述把皮卡丘藏在常磐森林的私心</a></h3>
+  <span>1998 年 GAME FREAK 官方网站“皮卡丘记者”系列专访，直击被称为“卡比兽原型”的游戏企划西野弘二。他笑谈给卡比兽起名“型男”、养着名叫“肉包”“豆沙包”的两只皮皮、偏爱劲敌的姐姐，更首度坦白当初把皮卡丘以极低概率藏在多虫易中毒的常磐森林，原本竟是打算“只留给自己独享”。</span>
 </article>
 
 <article class="resource-network-card">
@@ -5599,6 +5611,12 @@ search: false
   <span>《宝可梦》开发人员回顾六年制作历程与系统取舍</span>
 </article>
 
+<article class="resource-network-card">
+  <p>1996 · article · 新ゲームデザイン : TVゲーム制作のための発想法</p>
+  <h3><a href="/访谈资料/来源登记/source-shin-game-design-tajiri/">书目档案：田尻智《新ゲームデザイン : TVゲーム制作のための発想法》（1996）</a></h3>
+  <span>书目来源档案与站内关联索引。记录田尻智于《宝可梦 红·绿》发售前夕由 Enix 出版的游戏设计专著《新ゲームデザイン》的公开书目、章节目录结构、NDL 官方阅览入口，以及本站六篇既有访谈与分析对该书的明确引述。</span>
+</article>
+
   </section>
-  
+
 </section>

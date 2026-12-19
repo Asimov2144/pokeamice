@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>New 宝可梦随乐拍</h2>
-    <span>3 篇文章 · 2026 / 2021</span>
+    <span>4 篇文章 · 2026 / 2024 / 2021</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -23,6 +23,12 @@ search: false
   <p>2026 · interview_translation · 【ポケモン30周年記念コラム】最終回！ポケモンと歩いた30年を振り返る（1996年～2026年）ポケモンゲーム史の総まとめと『スカーレット・バイオレット』～第10世代『ウインド・ウェーブ』</p>
   <h3><a href="/翻译/interview-dengeki-30th-ep17-1996-2026-finale/">与宝可梦同行的30年 第17回（最终回）【1996～2026年】宝可梦游戏史总回顾与《朱·紫》～第10世代《风·浪》</a></h3>
   <span>全17回、逾13万字宝可梦30周年纪念连载专栏完结篇：按GB、GBA、DS、3DS至Switch五大主机世代总览1996至2024年游戏史，补全《阿尔宙斯》《朱·紫》至《LEGENDS Z-A》《Pokopia》与第10世代《风·浪》的最新篇章。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2024 · interview_translation · Interview with Tsukasa Hosono</p>
+  <h3><a href="/访谈翻译/翻译/海外专访/interview-johtotimes-2024-tsukasa-hosono-snap-charmander/">Johto Times 2024：细野司专访——1999 年《64 马力欧竞技场》〈宝可梦随乐拍〉摄影大赛与全球仅 15 张的小火龙获奖卡往事</a></h3>
+  <span>2024年5月9日 Johto Times 专访全本（54段完整校译）：采访 1999 年东京电视台《64 马力欧竞技场》〈宝可梦随乐拍〉最佳照片大赛优胜者细野司，回顾用 4 张贴纸照片寄出明信片投稿、接到节目组核验存档来电并获赠《宝可梦竞技场 2》、收到全球仅印制 15 张的署名小火龙卡牌、早年赠予亲友与在数学学具盒中幸存珍藏，以及伴随宝可梦成长的童年记忆</span>
 </article>
 
 <article class="resource-network-card">

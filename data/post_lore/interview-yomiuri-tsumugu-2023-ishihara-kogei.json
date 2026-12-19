@@ -1,0 +1,92 @@
+{
+ "id": "interview-yomiuri-tsumugu-2023-ishihara-kogei",
+ "stem": "2023-05-11-interview-yomiuri-tsumugu-2023-ishihara-kogei",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 13
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     4
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     11
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": [
+     0,
+     11
+    ]
+   },
+   {
+    "name": "桝本佳子",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "国立工艺馆",
+    "id": "venue_ea32e0a339",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     0
+    ],
+    "via": "gazetteer"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     2
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

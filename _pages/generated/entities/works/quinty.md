@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>Quinty</h2>
-    <span>15 篇文章 · 2018 / 2016 / 2014 / 2011 / 2009 / 2008 / 2007 / 2005 / 1999 / 1996</span>
+    <span>16 篇文章 · 2018 / 2016 / 2014 / 2011 / 2009 / 2008 / 2007 / 2005 / 1999 / 1996</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -107,6 +107,12 @@ search: false
   <p>1996 · interview_translation · What is Game Design? Three Perspectives</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design/">ゲーム批評 1996：什么是游戏设计？——小岛秀夫 × 中村光一 × 田尻智三视角访谈</a></h3>
   <span>1996 年日本游戏评论杂志《ゲーム批評》经典企划（据 Shmuplations 英文归档译本对照翻译）。围绕“何谓游戏设计”，分别访谈正值巅峰期的三位名制作人：Konami 小岛秀夫以“主题”与电影手法统御交互体验，Chunsoft 中村光一探讨玩法根基、视觉价值与硬件潜能，GAME FREAK 田尻智则给出“游戏设计＝制定并化解规则矛盾”的硬核定义。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>1996 · article · 新ゲームデザイン : TVゲーム制作のための発想法</p>
+  <h3><a href="/访谈资料/来源登记/source-shin-game-design-tajiri/">书目档案：田尻智《新ゲームデザイン : TVゲーム制作のための発想法》（1996）</a></h3>
+  <span>书目来源档案与站内关联索引。记录田尻智于《宝可梦 红·绿》发售前夕由 Enix 出版的游戏设计专著《新ゲームデザイン》的公开书目、章节目录结构、NDL 官方阅览入口，以及本站六篇既有访谈与分析对该书的明确引述。</span>
 </article>
 
   </section>

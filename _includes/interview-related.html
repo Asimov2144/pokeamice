@@ -112,11 +112,11 @@ group it qualifies for. Manual relations.related_posts come first.
   <h2 class="ed-related__title"><span class="ed-related__eyebrow">Read on</span> 同类资料</h2>
 
   {%- if series_posts.size > 1 -%}
-  <div class="ed-related__group ed-related__group--series">
-    <h3 class="ed-related__head">本系列 <small>共 {{ series_posts.size }} {{ series_unit | default: "章" }}</small></h3>
+  <div class="ed-related__group ed-related__group--series" id="ed-series-list">
+    <h3 class="ed-related__head">本系列{% if series_label != "" %} · {{ series_label }}{% endif %} <small>共 {{ series_posts.size }} {{ series_unit | default: "章" }}</small></h3>
     <ol class="ed-series">
       {%- for member in series_posts -%}
-        {%- assign member_title = member.display_title | default: member.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: series_label | strip -%}
+        {%- assign member_title = member.series.short | default: member.display_title | default: member.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: series_label | strip -%}
         <li class="ed-series__item{% if member.url == page.url %} is-current{% endif %}">
           {%- if member.url == page.url -%}
             <span class="ed-series__link" aria-current="page">{{ member_title }}</span>

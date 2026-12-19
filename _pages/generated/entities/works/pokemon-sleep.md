@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>Pokémon Sleep</h2>
-    <span>8 篇文章 · 2026 / 2024 / 2023 / 2021</span>
+    <span>15 篇文章 · 2026 / 2025 / 2024 / 2023 / 2021</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -20,6 +20,12 @@ search: false
   <section class="resource-network-section">
     <h2>相关文章</h2>
     <article class="resource-network-card">
+  <p>2026 · interview_translation · モジュール3-4「睡眠ゲームアプリ『Pokémon Sleep』の立ち上げストーリー」（10月7日）小杉要先生講義レポート</p>
+  <h3><a href="/访谈翻译/翻译/讲座实录/interview-hokudai-costep-2026-kosugi-pokemon-sleep/">北海道大学 CoSTEP 2026：小杉要讲义实录《〈Pokémon Sleep〉立项故事》——3,500 万下载背后的功能“减法”、反氪金代睡与五大体验设计原则</a></h3>
+  <span>2026年11月11日北海道大学 CoSTEP 发布的《Pokémon Sleep》制作人小杉要10月7日特邀讲义详录：复盘手游红海破局、披露累计突破3,500万下载、揭秘功能“减法”与刻意设计“收手节点”、拒绝花钱买睡眠的防作弊伦理，以及携手筑波大学柳泽教授提炼的五大促行体验设计法则。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2026 · interview_translation · 【ポケモン30周年記念コラム】最終回！ポケモンと歩いた30年を振り返る（1996年～2026年）ポケモンゲーム史の総まとめと『スカーレット・バイオレット』～第10世代『ウインド・ウェーブ』</p>
   <h3><a href="/翻译/interview-dengeki-30th-ep17-1996-2026-finale/">与宝可梦同行的30年 第17回（最终回）【1996～2026年】宝可梦游戏史总回顾与《朱·紫》～第10世代《风·浪》</a></h3>
   <span>全17回、逾13万字宝可梦30周年纪念连载专栏完结篇：按GB、GBA、DS、3DS至Switch五大主机世代总览1996至2024年游戏史，补全《阿尔宙斯》《朱·紫》至《LEGENDS Z-A》《Pokopia》与第10世代《风·浪》的最新篇章。</span>
@@ -29,6 +35,24 @@ search: false
   <p>2026 · interview_translation · 『雨のちハレ女』大森滋インタビュー：『ポケモン』タイトルを作りながら、美少女ゲーム作ってました…ってどういうこと！？</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-denfami-2026-ame-nochi-hareonna-ohmori/">电Fami Nico Gamer 2026：大森滋谈《雨のちハレ女》——一边做《宝可梦》一边做美少女游戏</a></h3>
   <span>GAME FREAK的大森滋讲述在制作《宝可梦》系列的同时开发美少女游戏《雨后晴女》的经过与思路。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2026 · interview_translation · 「ポケモンはどんな気持ち？」開発陣が語る“モンスターボール型ホテル”制作の舞台裏  | オリコンニュース（ORICON NEWS）</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-oricon-2026-pokemon-sleep-pokeball-hotel/">ORICON NEWS 2026：“宝可梦在里面是什么感受？”小杉要 × NOT A HOTEL谈30周年精灵球型酒店制作幕后</a></h3>
+  <span>2026年9月14日ORICON NEWS（原始首发源，替代失效地方报转载）报道宝可梦30周年×《Pokémon Sleep》3周年北海道苫小牧“精灵球型酒店”媒体内览会：TPC小杉要与NOT A HOTEL饭冢英治、上野裕理讲述将私密睡眠化为现实球体空间的创意与建筑攻关。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2025 · interview_translation · 【ポケスリ】『ポケモンスリープ』2周年とちょっとインタビュー！ お仕事でポケモンを描きたい方、UIデザイナー、『ポケスリ』の未来を創るプランナー・エンジニアを大募集チュウ！</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-famitsu-2025-pokemon-sleep-2nd-anniversary/">Fami通.com 2025：《Pokémon Sleep》两周年核心四人专访——Pokémon Works京都工作室启航、睡姿五道工序与社会时差研究</a></h3>
+  <span>2025年11月13日Fami通.com专访株式会社宝可梦高草真生、小泽菜朋与Pokémon Works京都工作室藤井亚未、宫原佑辅，回顾达克莱伊与2周年活动幕后、揭秘OLM分镜与矢量Spine睡姿五步工序、筑波大学社会时差1万亿日元经济损失联合研究及开发移交体制。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2025 · interview_translation · 2025年度メディア創造学会 総会・講演会 小杉要氏講演会 睡眠ゲームアプリ『Pokémon Sleep』の立ち上げストーリー</p>
+  <h3><a href="/访谈翻译/翻译/讲座实录/interview-dwc-2025-kosugi-pokemon-sleep-lecture/">同志社女子大学 2025：小杉要演讲实录《〈Pokémon Sleep〉立项故事》——从索尼 SIE、宝可梦衬衫到“创作型制片”与“营销型制片”</a></h3>
+  <span>2025年8月8日同志社女子大学媒体创造学会发布的7月3日小杉要特邀演讲实录：披露其从京都大学、索尼互动娱乐生产管理转投株式会社宝可梦并同时启动“Pokémon Shirts”与《Pokémon Sleep》的履历，精辟提出制作人“创作型制片（つくる）”与“营销型制片（うる）”双轨职责论。</span>
 </article>
 
 <article class="resource-network-card">
@@ -50,6 +74,18 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2023 · interview_translation · 株式会社ポケモンの宇都宮COOが語る「世界をつなげるポケモンの魅力」</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-dime-2023-utsunomiya-coo/">@DIME 独家高管专访：株式会社宝可梦 COO 宇都宫崇人详谈“连接世界的宝可梦魅力”——跨越语言国界、数码与实体并进的三十年长青企业使命</a></h3>
+  <span>株式会社宝可梦 COO 宇都宫崇人接受 @DIME 专访，阐述宝可梦作为“生物”的魅力与公司使命。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2023 · interview_translation · ポケモン宇都宮COOに聞く、Pokemon GOからの8年と世界戦略</p>
+  <h3><a href="/访谈翻译/翻译/商业专访/interview-forbes-japan-2023-utsunomiya-pokemon-strategy/">Forbes JAPAN 2023：株式会社宝可梦 COO 宇都宫崇人专访——《Pokémon GO》后的八年、两代同游与让大人坦然言爱宝可梦的全球战略</a></h3>
+  <span>2023年9月6日 Forbes JAPAN 宝可梦 WCS 2023 横滨现场专访（全4页完整版）：宇都宫崇人 COO 解析2,345亿日元创纪录营收背后“不追短期数字、只做觉得有趣之事”的理念，谈亲子两代同乐卡牌、打破成人羞于言爱宝可梦的壁垒，以及从《Pokémon GO》到《Pokémon Sleep》的全球化布局。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2023 · interview_translation · ポケモンセンター出張所ができるまで K.K｜株式会社ポケモンセンター 採用サイト</p>
   <h3><a href="/官方档案/访谈翻译/interview-pokemon-center-pop-up-store-project/">株式会社宝可梦中心 官方招聘访谈 03：活动企划部 K.K——宝可梦中心出张所的企划与运营</a></h3>
   <span>活动企划部K.K谈入职契机、电商运营与店铺经验，以及出张所企划。</span>
@@ -59,6 +95,12 @@ search: false
   <p>2023 · interview_translation · 『ポケモンスリープ』インタビュー。ゲームとしてのおもしろさを追求しつつ、長時間遊ばせない睡眠計測アプリならではの工夫とは。アニメ『ポケットモンスター』湯山監督など豪華制作協力陣も判明</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-famitsu-2023-pokemon-sleep-team/">Fami通.com 2023：SELECT BUTTON与宝可梦团队谈《Pokémon Sleep》开发</a></h3>
   <span>开发团队谈将睡眠娱乐化的构思、与 Pokémon GO Plus + 的联动，以及不让人过度游玩的巧思。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2023 · interview_translation · 『ポケモンスリープ』開発担当者に聞いた　開発秘話や“睡眠のエンターテインメント化”の狙い（2023年7月20日掲載）｜日テレNEWS NNN</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-ntv-2023-pokemon-sleep-launch-shudo/">日本电视台 NEWS NNN 2023：《Pokémon Sleep》上线当日开发担当专访——“睡眠娱乐化”构想与属性睡眠分类</a></h3>
+  <span>2023年7月20日《Pokémon Sleep》上线当日，日本电视台NEWS NNN采访株式会社宝可梦开发负责人首藤，详解继《Pokémon GO》将“行走”娱乐化后进军“睡眠”的契机，以及借鉴睡眠学权威柳泽正史生物学知识划分三种睡眠类型的幕后设定。</span>
 </article>
 
 <article class="resource-network-card">

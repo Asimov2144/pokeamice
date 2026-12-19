@@ -15,7 +15,7 @@ $(function() {
   var $logoImg = $("nav.greedy-nav .site-logo img");
   var $title = $("nav.greedy-nav .site-title");
   var $search = $("nav.greedy-nav button.search__toggle");
-  var $extras = $("nav.greedy-nav .lang-sw, nav.greedy-nav .lh-find"); // the English and Japanese mastheads
+  var $extras = $("nav.greedy-nav .lang-sw, nav.greedy-nav .lh-find, nav.greedy-nav .masthead__theme-toggle"); // language switcher, find & theme toggle
 
   if (!$nav.length) return;
 
@@ -101,7 +101,7 @@ $(function() {
                    - ($logo.length !== 0 ? $logo.outerWidth(true) : 0)
                    - ($title.length !== 0 ? $title.outerWidth(true) : 0)
                    - ($search.length !== 0 ? $search.outerWidth(true) : 0)
-                   - $extras.get().reduce(function(sum, el) { return sum + $(el).outerWidth() + 20; }, 0) // not (true): an auto margin measures as the free space itself
+                   - $extras.get().reduce(function(sum, el) { return sum + ($(el).is(":visible") ? $(el).outerWidth() + 12 : 0); }, 0) // not (true): an auto margin measures as the free space itself
                    - (numOfVisibleItems !== breakWidths.length ? $btn.outerWidth(true) : 0);
     // the two oldest period mastheads keep the links on a row of their own: the whole row is free
     if ($extras.length && winWidth >= 768 && $title.length && $vlinks[0].offsetTop >= $title[0].offsetTop + $title[0].offsetHeight) {

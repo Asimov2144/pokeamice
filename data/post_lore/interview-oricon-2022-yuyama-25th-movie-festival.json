@@ -1,0 +1,230 @@
+{
+ "id": "interview-oricon-2022-yuyama-25th-movie-festival",
+ "stem": "2022-08-12-interview-oricon-2022-yuyama-25th-movie-festival",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 11
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     1
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙漠蜻蜓",
+    "ndex": 330,
+    "seg": [
+     7
+    ],
+    "as": [
+     "沙漠蜻蜓"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝亚斯",
+    "ndex": 380,
+    "seg": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "as": [
+     "拉帝亚斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝欧斯",
+    "ndex": 381,
+    "seg": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "as": [
+     "拉帝欧斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "固拉多",
+    "ndex": 383,
+    "seg": [
+     7
+    ],
+    "as": [
+     "固拉多"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "基拉祈",
+    "ndex": 385,
+    "seg": [
+     0,
+     2,
+     4,
+     7
+    ],
+    "as": [
+     "基拉祈"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "帕路奇亚",
+    "ndex": 484,
+    "seg": [
+     0,
+     2,
+     4,
+     8
+    ],
+    "as": [
+     "帕路奇亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "达克莱伊",
+    "ndex": 491,
+    "seg": [
+     0,
+     2,
+     4,
+     8
+    ],
+    "as": [
+     "达克莱伊"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "剧场版 宝可梦 水都的守护神 拉帝亚斯与拉帝欧斯",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "汤山邦彦",
+    "slug": "yuyama-kunihiko",
+    "role": "speaker",
+    "seg": [
+     4,
+     6,
+     7,
+     8,
+     10
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     0,
+     8,
+     9
+    ],
+    "as": [
+     "剧场版",
+     "大银幕"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     3
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     4
+    ],
+    "as": [
+     "配乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     6
+    ],
+    "as": [
+     "迷宫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     6
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     8
+    ],
+    "as": [
+     "为蓝本"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

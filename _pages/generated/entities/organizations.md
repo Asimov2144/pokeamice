@@ -9,18 +9,18 @@ search: false
   <div class="resource-network-hero">
     <p>组织 Index</p>
     <h2>组织索引</h2>
-    <span>开发商、发行方、协力工作室、媒体与相关机构（共 292 家，已合并同名中英日写法，按资料数量排列）。</span>
+    <span>开发商、发行方、协力工作室、媒体与相关机构（共 301 家，已合并同名中英日写法，按资料数量排列）。</span>
     <div style="margin-top:0.85rem;">
       <label for="entityIndexFilter" class="sr-only">筛选组织</label>
       <input type="search" id="entityIndexFilter" placeholder="筛选组织名称…" autocomplete="off" style="max-width:22rem;width:100%;padding:0.45rem 0.75rem;border:1px solid rgba(128,128,128,0.35);border-radius:6px;background:transparent;color:inherit;">
     </div>
   </div>
   <div class="resource-network-index" id="entityIndexGrid">
-    <a href="/entities/organizations/game-freak/" data-entity-filter="game freak（game freak） game freak"><strong>Game Freak（GAME FREAK）</strong><span>930 条资料</span></a>
+    <a href="/entities/organizations/game-freak/" data-entity-filter="game freak（game freak） game freak"><strong>Game Freak（GAME FREAK）</strong><span>933 条资料</span></a>
 <a href="/entities/organizations/line-blog/" data-entity-filter="line blog line blog"><strong>LINE BLOG</strong><span>251 条资料</span></a>
 <a href="/entities/organizations/nintendo/" data-entity-filter="nintendo（任天堂） nintendo"><strong>Nintendo（任天堂）</strong><span>175 条资料</span></a>
-<a href="/entities/organizations/the-pokemon-company/" data-entity-filter="the pokémon company（株式会社宝可梦） the pokémon company"><strong>The Pokémon Company（株式会社宝可梦）</strong><span>82 条资料</span></a>
-<a href="/entities/organizations/olm/" data-entity-filter="olm olm"><strong>OLM</strong><span>72 条资料</span></a>
+<a href="/entities/organizations/the-pokemon-company/" data-entity-filter="the pokémon company（株式会社宝可梦） the pokémon company"><strong>The Pokémon Company（株式会社宝可梦）</strong><span>83 条资料</span></a>
+<a href="/entities/organizations/olm/" data-entity-filter="olm olm"><strong>OLM</strong><span>74 条资料</span></a>
 <a href="/entities/organizations/小学馆/" data-entity-filter="小学馆 小学馆"><strong>小学馆</strong><span>68 条资料</span></a>
 <a href="/entities/organizations/东京电视台/" data-entity-filter="东京电视台 东京电视台"><strong>东京电视台</strong><span>52 条资料</span></a>
 <a href="/entities/organizations/creatures/" data-entity-filter="creatures（株式会社クリーチャーズ） creatures"><strong>Creatures（株式会社クリーチャーズ）</strong><span>39 条资料</span></a>
@@ -63,6 +63,7 @@ search: false
 <a href="/entities/organizations/小田原文学馆/" data-entity-filter="小田原文学馆 小田原文学馆"><strong>小田原文学馆</strong><span>4 条资料</span></a>
 <a href="/entities/organizations/日本放送作家协会/" data-entity-filter="日本放送作家协会 日本放送作家协会"><strong>日本放送作家协会</strong><span>4 条资料</span></a>
 <a href="/entities/organizations/罗兰/" data-entity-filter="罗兰 罗兰"><strong>罗兰</strong><span>4 条资料</span></a>
+<a href="/entities/organizations/4gamer-net/" data-entity-filter="4gamer.net 4gamer.net"><strong>4Gamer.net</strong><span>3 条资料</span></a>
 <a href="/entities/organizations/akb48/" data-entity-filter="akb48 akb48"><strong>AKB48</strong><span>3 条资料</span></a>
 <a href="/entities/organizations/fami通/" data-entity-filter="fami通 fami通"><strong>Fami通</strong><span>3 条资料</span></a>
 <a href="/entities/organizations/jr/" data-entity-filter="jr jr"><strong>JR</strong><span>3 条资料</span></a>
@@ -109,12 +110,15 @@ search: false
 <a href="/entities/organizations/鸭川海洋世界/" data-entity-filter="鸭川海洋世界 鸭川海洋世界"><strong>鸭川海洋世界</strong><span>2 条资料</span></a>
 <a href="/entities/organizations/1up-com/" data-entity-filter="1up.com 1up.com"><strong>1UP.com</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/2083web/" data-entity-filter="2083web 2083web"><strong>2083WEB</strong><span>1 条资料</span></a>
+<a href="/entities/organizations/4gamer/" data-entity-filter="4gamer 4gamer"><strong>4Gamer</strong><span>1 条资料</span></a>
+<a href="/entities/organizations/4gamer编辑部/" data-entity-filter="4gamer编辑部 4gamer编辑部"><strong>4Gamer编辑部</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/7-eleven/" data-entity-filter="7-eleven 7-eleven"><strong>7-Eleven</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/aaa/" data-entity-filter="aaa aaa"><strong>AAA</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/amd/" data-entity-filter="amd amd"><strong>AMD</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/ascii/" data-entity-filter="ascii ascii"><strong>ASCII</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/atl-kyoei/" data-entity-filter="atl-kyoei atl-kyoei"><strong>ATL-KYOEI</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/allied-telesis/" data-entity-filter="allied telesis allied telesis"><strong>Allied Telesis</strong><span>1 条资料</span></a>
+<a href="/entities/organizations/amazon-web-services-llc/" data-entity-filter="amazon web services llc amazon web services llc"><strong>Amazon Web Services LLC</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/ape-2/" data-entity-filter="ape ape"><strong>Ape</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/arcade-game-magazine/" data-entity-filter="arcade game magazine arcade game magazine"><strong>Arcade Game Magazine</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/asobism/" data-entity-filter="asobism asobism"><strong>Asobism</strong><span>1 条资料</span></a>
@@ -125,6 +129,7 @@ search: false
 <a href="/entities/organizations/brass-exceed-tokyo/" data-entity-filter="brass exceed tokyo brass exceed tokyo"><strong>Brass Exceed Tokyo</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/clamp/" data-entity-filter="clamp clamp"><strong>CLAMP</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/cnn/" data-entity-filter="cnn cnn"><strong>CNN</strong><span>1 条资料</span></a>
+<a href="/entities/organizations/cri-middleware-cri-adx2-开发团队/" data-entity-filter="cri·middleware“cri adx2”开发团队 cri·middleware“cri adx2”开发团队"><strong>CRI·Middleware“CRI ADX2”开发团队</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/dec/" data-entity-filter="dec dec"><strong>DEC</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/el-pais-2/" data-entity-filter="el país el país"><strong>EL PAÍS</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/eidos/" data-entity-filter="eidos eidos"><strong>Eidos</strong><span>1 条资料</span></a>
@@ -205,11 +210,13 @@ search: false
 <a href="/entities/organizations/takara-tomy/" data-entity-filter="takara tomy takara tomy"><strong>Takara Tomy</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/the-prodigy/" data-entity-filter="the prodigy the prodigy"><strong>The Prodigy</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/topofarmer/" data-entity-filter="topofarmer topofarmer"><strong>Topofarmer</strong><span>1 条资料</span></a>
+<a href="/entities/organizations/toucharcade/" data-entity-filter="toucharcade toucharcade"><strong>TouchArcade</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/tripadvisor/" data-entity-filter="tripadvisor tripadvisor"><strong>TripAdvisor</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/usgamer/" data-entity-filter="usgamer usgamer"><strong>USgamer</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/ultravox/" data-entity-filter="ultravox ultravox"><strong>Ultravox</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/under-graph/" data-entity-filter="under graph under graph"><strong>Under Graph</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/underground/" data-entity-filter="underground underground"><strong>Underground</strong><span>1 条资料</span></a>
+<a href="/entities/organizations/unity-technologies/" data-entity-filter="unity technologies unity technologies"><strong>Unity Technologies</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/vg247/" data-entity-filter="vg247 vg247"><strong>VG247</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/vandal/" data-entity-filter="vandal vandal"><strong>Vandal</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/whattheyplay/" data-entity-filter="whattheyplay whattheyplay"><strong>WhatTheyPlay</strong><span>1 条资料</span></a>
@@ -222,6 +229,7 @@ search: false
 <a href="/entities/organizations/moog/" data-entity-filter="moog moog"><strong>moog</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/ntower/" data-entity-filter="ntower ntower"><strong>ntower</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/口袋迷-pm-工作室/" data-entity-filter="《口袋迷》pm 工作室 《口袋迷》pm 工作室"><strong>《口袋迷》PM 工作室</strong><span>1 条资料</span></a>
+<a href="/entities/organizations/エニックス/" data-entity-filter="エニックス エニックス"><strong>エニックス</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/万代/" data-entity-filter="万代 万代"><strong>万代</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/万代南梦宫娱乐/" data-entity-filter="万代南梦宫娱乐 万代南梦宫娱乐"><strong>万代南梦宫娱乐</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/三笠市立博物馆/" data-entity-filter="三笠市立博物馆 三笠市立博物馆"><strong>三笠市立博物馆</strong><span>1 条资料</span></a>
@@ -245,6 +253,7 @@ search: false
 <a href="/entities/organizations/南梦宫/" data-entity-filter="南梦宫 南梦宫"><strong>南梦宫</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/卡内基音乐厅/" data-entity-filter="卡内基音乐厅 卡内基音乐厅"><strong>卡内基音乐厅</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/卡普空/" data-entity-filter="卡普空 卡普空"><strong>卡普空</strong><span>1 条资料</span></a>
+<a href="/entities/organizations/卡普空-街头霸王iv-系列设计团队/" data-entity-filter="卡普空《街头霸王iv》系列设计团队 卡普空《街头霸王iv》系列设计团队"><strong>卡普空《街头霸王IV》系列设计团队</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/台湾7-eleven/" data-entity-filter="台湾7-eleven 台湾7-eleven"><strong>台湾7-Eleven</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/名铁/" data-entity-filter="名铁 名铁"><strong>名铁</strong><span>1 条资料</span></a>
 <a href="/entities/organizations/哈佛大学/" data-entity-filter="哈佛大学 哈佛大学"><strong>哈佛大学</strong><span>1 条资料</span></a>

@@ -7971,7 +7971,7 @@ concept_facets:
     - slug: worldview-mythology
       title: 世界观叙事与神话哲学体系
       url: /topics/worldview-mythology/
-    post_count: 220
+    post_count: 257
     sample_posts:
     - title: 一边做《宝可梦》，一边做美少女游戏
       url: /访谈翻译/翻译/访谈整理/interview-denfami-2026-ame-nochi-hareonna-ohmori/
@@ -7995,7 +7995,7 @@ concept_facets:
     - slug: pokemon-ecology
       title: 宝可梦生态与拟真生物学
       url: /topics/pokemon-ecology/
-    post_count: 144
+    post_count: 169
     sample_posts:
     - title: 用行为生态学解读宝可梦
       url: /官方档案/专题报道/corporate-topic-41-pokemon-ecology-illustrated-book/
@@ -8003,28 +8003,6 @@ concept_facets:
     - title: 《Pokémon WONDER》策划团队专访
       url: /访谈翻译/翻译/访谈整理/interview-famitsu-2021-pokemon-wonder/
       year: '2021'
-  - id: cry-design
-    name: 叫声
-    facet: design
-    description: ''
-    aliases:
-    - 叫声
-    - 鸣叫声
-    - 鳴き声
-    search_q: 叫声
-    is_broad: false
-    topics:
-    - slug: audio-design
-      title: 硬件限制下的音乐与叫声设计
-      url: /topics/audio-design/
-    post_count: 98
-    sample_posts:
-    - title: 《宝可梦》世界的音响设计
-      url: /访谈翻译/翻译/访谈整理/interview-cedec-2023-sound-design-ichinose-paldea/
-      year: '2023'
-    - title: 《宝可梦》世界环境音的制作幕后
-      url: /访谈翻译/翻译/访谈整理/interview-famitsu-2023-cedec-sound/
-      year: '2023'
   - id: stage-model
     name: 舞台取材
     facet: design
@@ -8042,7 +8020,7 @@ concept_facets:
     - slug: stage-model
       title: 舞台取材与地区原型
       url: /topics/stage-model/
-    post_count: 93
+    post_count: 103
     sample_posts:
     - title: GAME FREAK 官方对谈 编剧与世界观设定篇：真诚推敲创意的执着，与随时能够舍弃的轻盈（K.I. × K.M.）
       url: /developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-scenario/
@@ -8050,6 +8028,28 @@ concept_facets:
     - title: 汤山邦彦谈《光轮的超魔神 胡帕》
       url: /developer-interviews/official-archives/interview-movie18-yuyama-hoopa-model-sheets/
       year: '2015'
+  - id: cry-design
+    name: 叫声
+    facet: design
+    description: ''
+    aliases:
+    - 叫声
+    - 鸣叫声
+    - 鳴き声
+    search_q: 叫声
+    is_broad: false
+    topics:
+    - slug: audio-design
+      title: 硬件限制下的音乐与叫声设计
+      url: /topics/audio-design/
+    post_count: 102
+    sample_posts:
+    - title: 《宝可梦》世界的音响设计
+      url: /访谈翻译/翻译/访谈整理/interview-cedec-2023-sound-design-ichinose-paldea/
+      year: '2023'
+    - title: 《宝可梦》世界环境音的制作幕后
+      url: /访谈翻译/翻译/访谈整理/interview-famitsu-2023-cedec-sound/
+      year: '2023'
   - id: pokemon-design
     name: 宝可梦设计
     facet: design
@@ -8067,14 +8067,14 @@ concept_facets:
     - slug: character-design
       title: 图形美术与角色视觉设计演变
       url: /topics/character-design/
-    post_count: 85
+    post_count: 97
     sample_posts:
+    - title: 《宝可梦 X・Y》发售纪念访谈
+      url: /访谈翻译/翻译/杂志扫描/scan-we-love-pokemon-xy-masuda-sugimori/
+      year: '2013'
     - title: 宝可梦的画法——GAME FREAK 四位设计师座谈
       url: /访谈翻译/翻译/杂志特辑/scan-pokepia-2010-designers-roundtable/
       year: '2010'
-    - title: Game Informer 独家特写：Game Freak 是如何设计宝可梦的？——杉森建与增田顺一深度复盘生物设计法则、评审委员会机制与 3D 演进
-      url: /访谈翻译/角色设计/开发历史/interview-gameinformer-how-game-freak-designs-pokemon-creatures/
-      year: '2017'
   - id: naming
     name: 命名
     facet: design
@@ -8091,7 +8091,7 @@ concept_facets:
     - slug: pokemon-naming
       title: 宝可梦命名与双关语学
       url: /topics/pokemon-naming/
-    post_count: 78
+    post_count: 82
     sample_posts:
     - title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
       url: /访谈翻译/扫描存档/continue-vol31-scan-archive/
@@ -8111,7 +8111,7 @@ concept_facets:
     search_q: 惊喜与发现
     is_broad: false
     topics: []
-    post_count: 198
+    post_count: 224
     sample_posts:
     - title: Pokémon GO：在巴西连接玩家与城市
       url: /访谈翻译/翻译/访谈整理/interview-nintendoblast-pokemon-go-araki-wille/
@@ -8133,7 +8133,7 @@ concept_facets:
     search_q: 易懂与门槛
     is_broad: false
     topics: []
-    post_count: 173
+    post_count: 207
     sample_posts:
     - title: Inside Games 专访《宝可拳 POKKÉN TOURNAMENT》主创：星野正昭 × 须崎春树 × 宇都宫崇人 × 桥本拓也
       url: /developer-interviews/official-archives/interview-inside-pokken-tournament-developers/
@@ -8154,14 +8154,14 @@ concept_facets:
     search_q: 人与人的连接
     is_broad: false
     topics: []
-    post_count: 141
+    post_count: 172
     sample_posts:
     - title: 社长问《宝可梦 黑·白》第3章：因通信而拓展的游玩方式（随时无线连接、红外与C-Gear革命）
       url: /访谈翻译/翻译/访谈整理/interview-iwata-asks-bw-chapter-3-expanding-play-communication/
       year: '2010'
-    - title: 增田顺一谈《宝可梦 黑·白》
-      url: /访谈翻译/翻译/访谈整理/interview-weekly-ascii-masuda-bw-secrets/
-      year: '2010'
+    - title: 4Gamer 2019：宝可梦卡牌热潮解析——长岛敦 × 冈本康太 × 小火马石井
+      url: /访谈翻译/翻译/媒体专访/interview-4gamer-2019-nagashima-okamoto-ponita-ptcg/
+      year: '2019'
   - id: type-matchup
     name: 属性相性
     facet: design
@@ -8176,7 +8176,7 @@ concept_facets:
     search_q: 属性相性
     is_broad: false
     topics: []
-    post_count: 109
+    post_count: 126
     sample_posts:
     - title: Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）
       url: /developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/
@@ -8197,7 +8197,7 @@ concept_facets:
     search_q: 角色设计
     is_broad: false
     topics: []
-    post_count: 95
+    post_count: 105
     sample_posts:
     - title: fullfrontal.moe 2023：中野悟史长篇专访——从《宝可梦 太阳＆月亮》到《犬王》与 BUG FILMS
       url: /访谈翻译/翻译/媒体专访/interview-fullfrontal-2023-satoshi-nakano-sun-moon/
@@ -8219,7 +8219,7 @@ concept_facets:
     search_q: 进化的设计
     is_broad: false
     topics: []
-    post_count: 83
+    post_count: 97
     sample_posts:
     - title: 与宝可梦同行的30年 第15回：《欧米伽红宝石·阿尔法蓝宝石》、20周年与《Pokémon GO》狂潮
       url: /翻译/interview-dengeki-30th-ep15-2014-2016-oras-go-sm/
@@ -8239,7 +8239,7 @@ concept_facets:
     search_q: 生死的表述
     is_broad: false
     topics: []
-    post_count: 44
+    post_count: 49
     sample_posts:
     - title: 首藤刚志动画创作手记 第197回：《洛奇亚爆诞》以自我主张实现共存
       url: /访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch197/
@@ -8259,7 +8259,7 @@ concept_facets:
     search_q: 神秘感
     is_broad: false
     topics: []
-    post_count: 42
+    post_count: 44
     sample_posts:
     - title: Helix Chamber 深度特写：解读田尻智自传漫画——初代胶囊怪兽草案、1992年内部人气投票与失落原案全考证
       url: /developer-interviews/research-archives/research-helixchamber-satoshi-tajiri-manga/
@@ -8279,7 +8279,7 @@ concept_facets:
     search_q: 玩家的自由
     is_broad: false
     topics: []
-    post_count: 30
+    post_count: 35
     sample_posts:
     - title: 与宝可梦悠闲共度的日常：《Pokémon Pokopia》
       url: /官方档案/专题报道/corporate-topic-55-pokemon-pokopia-relaxed-daily-life/
@@ -8318,7 +8318,7 @@ concept_facets:
     - slug: battle-mechanics
       title: 战斗系统与数值平衡设计
       url: /topics/battle-mechanics/
-    post_count: 178
+    post_count: 201
     sample_posts:
     - title: 让所有人轻松体验正统宝可梦对战：《Pokémon Champions》
       url: /官方档案/专题报道/corporate-topic-53-pokemon-champions-accessible-battles/
@@ -8342,7 +8342,7 @@ concept_facets:
     - slug: game-communication
       title: 游戏通信与玩家交流
       url: /topics/game-communication/
-    post_count: 108
+    post_count: 115
     sample_posts:
     - title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
       url: /访谈翻译/扫描存档/continue-vol31-scan-archive/
@@ -8367,14 +8367,14 @@ concept_facets:
     - slug: battle-mechanics
       title: 战斗系统与数值平衡设计
       url: /topics/battle-mechanics/
-    post_count: 84
+    post_count: 103
     sample_posts:
     - title: 星野正昭谈《Pokémon Champions》
       url: /访谈翻译/翻译/访谈整理/interview-famitsu-2026-champions-hoshino-1/
       year: '2026'
-    - title: Denfami 对谈：《德比骏马》之父薗部博之 × GAME FREAK《纸牌赛马》主创与森本茂树
-      url: /developer-interviews/official-archives/interview-denfami-sonobe-gamefreak-morimoto/
-      year: '2016'
+    - title: Fami通 2019：宝可梦卡牌研发幕后——长岛敦 × 冈本康太
+      url: /访谈翻译/翻译/媒体专访/interview-famitsu-2019-nagashima-okamoto-ptcg/
+      year: '2019'
   - id: items
     name: 道具与精灵球
     facet: system
@@ -8386,13 +8386,13 @@ concept_facets:
     search_q: 道具与精灵球
     is_broad: false
     topics: []
-    post_count: 222
+    post_count: 250
     sample_posts:
+    - title: 30周年精灵球型酒店制作幕后专访
+      url: /访谈翻译/翻译/访谈整理/interview-oricon-2026-pokemon-sleep-pokeball-hotel/
+      year: '2026'
     - title: 宝可梦战斗系统的共通基础
       url: /访谈翻译/翻译/访谈整理/interview-4gamer-2026-cedec-battle/
-      year: '2026'
-    - title: 宝可梦战斗系统基础设计
-      url: /访谈翻译/翻译/访谈整理/interview-cedec-2026-battle-system-deck/
       year: '2026'
   - id: main-story
     name: 主线流程
@@ -8406,7 +8406,7 @@ concept_facets:
     search_q: 主线流程
     is_broad: false
     topics: []
-    post_count: 210
+    post_count: 235
     sample_posts:
     - title: Pokémon GO：让巴西的玩家一起出门
       url: /访谈翻译/翻译/访谈整理/interview-nintendoblast-2024-pokemon-go-araki-wille/
@@ -8428,7 +8428,7 @@ concept_facets:
     search_q: 培育
     is_broad: false
     topics: []
-    post_count: 159
+    post_count: 188
     sample_posts:
     - title: 让所有人轻松体验正统宝可梦对战：《Pokémon Champions》
       url: /官方档案/专题报道/corporate-topic-53-pokemon-champions-accessible-battles/
@@ -8450,7 +8450,7 @@ concept_facets:
     search_q: 地图与关卡
     is_broad: false
     topics: []
-    post_count: 151
+    post_count: 169
     sample_posts:
     - title: 与宝可梦同行的30年 第16回：从3DS《究极之日·究极之月》迈入Switch《剑·盾》时代
       url: /翻译/interview-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/
@@ -8472,7 +8472,7 @@ concept_facets:
     search_q: 收集与图鉴
     is_broad: false
     topics: []
-    post_count: 139
+    post_count: 168
     sample_posts:
     - title: 增田顺一与大森滋谈灵感、葱游兵与来自粉丝的压力
       url: /访谈翻译/翻译/访谈整理/interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/
@@ -8492,14 +8492,14 @@ concept_facets:
     search_q: 随机与运气
     is_broad: false
     topics: []
-    post_count: 128
+    post_count: 152
     sample_posts:
+    - title: 官方专栏：大山功一《大山战棋大师研究所》（全 7 回完结）
+      url: /访谈翻译/翻译/官方专栏/interview-comaster-2016-ohyama-lab/
+      year: '2016'
     - title: 能玩1000次的RPG如何诞生
       url: /访谈翻译/翻译/访谈整理/interview-denfami-2016-mystery-dungeon-nakamura-nagahata/
       year: '2016'
-    - title: 回合制对战的集大成之作：《Pokémon Champions》星野正昭专访
-      url: /访谈翻译/翻译/访谈整理/interview-eurogamer-de-2026-champions-hoshino/
-      year: '2026'
   - id: difficulty
     name: 难易度
     facet: system
@@ -8513,7 +8513,7 @@ concept_facets:
     search_q: 难易度
     is_broad: false
     topics: []
-    post_count: 120
+    post_count: 136
     sample_posts:
     - title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
       url: /interview-denfami-xevious-tajiri-sugimori-endo/
@@ -8534,7 +8534,7 @@ concept_facets:
     search_q: 界面与操作
     is_broad: false
     topics: []
-    post_count: 115
+    post_count: 132
     sample_posts:
     - title: 与宝可梦围坐餐桌
       url: /官方档案/专题报道/corporate-topic-34-pokemon-cafe-hospitality-experience/
@@ -8542,6 +8542,26 @@ concept_facets:
     - title: 帕底亚走进志摩西班牙村
       url: /官方档案/专题报道/corporate-topic-25-shima-spain-village-paldea-crossover/
       year: '2024'
+  - id: multiplayer
+    name: 多人同乐
+    facet: system
+    description: ''
+    aliases:
+    - 多人游戏
+    - 多名玩家
+    - 一起玩
+    - 合作游玩
+    search_q: 多人同乐
+    is_broad: false
+    topics: []
+    post_count: 121
+    sample_posts:
+    - title: Pokémon GO：让巴西的玩家一起出门
+      url: /访谈翻译/翻译/访谈整理/interview-nintendoblast-2024-pokemon-go-araki-wille/
+      year: '2024'
+    - title: 4Gamer 2019：宝可梦卡牌热潮解析——长岛敦 × 冈本康太 × 小火马石井
+      url: /访谈翻译/翻译/媒体专访/interview-4gamer-2019-nagashima-okamoto-ponita-ptcg/
+      year: '2019'
   - id: camera
     name: 视角与镜头
     facet: system
@@ -8555,53 +8575,14 @@ concept_facets:
     search_q: 视角与镜头
     is_broad: false
     topics: []
-    post_count: 104
+    post_count: 119
     sample_posts:
+    - title: 'PTCGIC 专栏 #3：公认插画师对谈——江川晃 × 佐藤成美'
+      url: /访谈翻译/翻译/官方专栏/interview-ptcgic-2022-col03-egawa-akira-sato-narumi/
+      year: '2021'
     - title: 社长问《宝可梦立体图鉴BW》第3章：“一目了然被看穿也无妨”（石原恒和现场手绘比克提尼AR码、开发者直呼“欢迎破解”与可成长的图鉴）
       url: /访谈翻译/翻译/访谈整理/interview-iwata-asks-pokedex-3d-bw-chapter-3-obvious-animation/
       year: '2011'
-    - title: fullfrontal.moe 2023：中野悟史长篇专访——从《宝可梦 太阳＆月亮》到《犬王》与 BUG FILMS
-      url: /访谈翻译/翻译/媒体专访/interview-fullfrontal-2023-satoshi-nakano-sun-moon/
-      year: '2023'
-  - id: multiplayer
-    name: 多人同乐
-    facet: system
-    description: ''
-    aliases:
-    - 多人游戏
-    - 多名玩家
-    - 一起玩
-    - 合作游玩
-    search_q: 多人同乐
-    is_broad: false
-    topics: []
-    post_count: 103
-    sample_posts:
-    - title: Pokémon GO：让巴西的玩家一起出门
-      url: /访谈翻译/翻译/访谈整理/interview-nintendoblast-2024-pokemon-go-araki-wille/
-      year: '2024'
-    - title: 电Fami访谈：大森滋 × 尾上将之谈《宝可梦 太阳·月亮》、齿轮企划与 GAME FREAK 的传承
-      url: /developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/
-      year: '2017'
-  - id: level-exp
-    name: 等级与经验
-    facet: system
-    description: ''
-    aliases:
-    - 经验值
-    - 升级
-    - 等级
-    search_q: 等级与经验
-    is_broad: false
-    topics: []
-    post_count: 100
-    sample_posts:
-    - title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
-      url: /访谈翻译/扫描存档/continue-vol31-scan-archive/
-      year: '2026'
-    - title: 打造终极宝可梦
-      url: /访谈翻译/翻译/访谈整理/interview-gi-2019-going-big/
-      year: '2019'
   - id: competitive
     name: 竞技与官方大赛
     facet: system
@@ -8616,7 +8597,7 @@ concept_facets:
     search_q: 竞技与官方大赛
     is_broad: false
     topics: []
-    post_count: 97
+    post_count: 113
     sample_posts:
     - title: 星野正昭谈Pokémon Champions运营与PP重构
       url: /访谈翻译/翻译/访谈整理/interview-famitsu-2026-champions-hoshino-may/
@@ -8624,6 +8605,25 @@ concept_facets:
     - title: 宝可梦WCS首次登陆日本
       url: /访谈翻译/翻译/访谈整理/interview-famitsu-2023-wcs-utsunomiya-brown/
       year: '2023'
+  - id: level-exp
+    name: 等级与经验
+    facet: system
+    description: ''
+    aliases:
+    - 经验值
+    - 升级
+    - 等级
+    search_q: 等级与经验
+    is_broad: false
+    topics: []
+    post_count: 109
+    sample_posts:
+    - title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
+      url: /访谈翻译/扫描存档/continue-vol31-scan-archive/
+      year: '2026'
+    - title: 宝可梦大集结：团队策略对战的关键人物访谈
+      url: /访谈翻译/翻译/访谈整理/interview-dime-2020-pokemon-unite-hoshino/
+      year: '2020'
   - id: distribution-gift
     name: 配信与赠送
     facet: system
@@ -8636,14 +8636,14 @@ concept_facets:
     search_q: 配信与赠送
     is_broad: false
     topics: []
-    post_count: 82
+    post_count: 92
     sample_posts:
     - title: 与宝可梦同行的30年 第15回：《欧米伽红宝石·阿尔法蓝宝石》、20周年与《Pokémon GO》狂潮
       url: /翻译/interview-dengeki-30th-ep15-2014-2016-oras-go-sm/
       year: '2026'
-    - title: 与宝可梦同行的30年 第14回：从《黑2·白2》到3DS《X·Y》的新世代跃迁
-      url: /翻译/interview-dengeki-30th-ep14-2012-2013-b2w2-xy/
-      year: '2026'
+    - title: 『Pokémon GO』现状仅实现“一成”理想
+      url: /访谈翻译/翻译/访谈整理/interview-gamewatch-2016-pokemon-go-nomura/
+      year: '2016'
   - id: link-battle
     name: 通信对战
     facet: system
@@ -8658,7 +8658,7 @@ concept_facets:
     search_q: 通信对战
     is_broad: false
     topics: []
-    post_count: 75
+    post_count: 84
     sample_posts:
     - title: 《宝可拳》试玩与原田、星野访谈
       url: /访谈翻译/翻译/访谈整理/interview-4gamer-pokken-tournament-harada-hoshino/
@@ -8678,7 +8678,7 @@ concept_facets:
     search_q: 两个版本
     is_broad: false
     topics: []
-    post_count: 66
+    post_count: 68
     sample_posts:
     - title: 石原恒和 × 中村光一谈《宝可梦不可思议迷宫》550万热销与 DS 双版续作
       url: /访谈翻译/翻译/访谈整理/interview-famitsu-2007-04-06-ishihara-pmd-sequel/
@@ -8698,7 +8698,7 @@ concept_facets:
     search_q: 通关之后
     is_broad: false
     topics: []
-    post_count: 44
+    post_count: 45
     sample_posts:
     - title: 《宝可梦 究极之日·究极之月》官方创作者访谈：核心与集大成
       url: /访谈翻译/翻译/攻略本访谈/scan-overlap-usum-guidebook-ohmori-iwao/
@@ -8717,7 +8717,7 @@ concept_facets:
     search_q: 开放世界
     is_broad: false
     topics: []
-    post_count: 30
+    post_count: 33
     sample_posts:
     - title: 《宝可梦 朱·紫》视觉表现全解
       url: /访谈翻译/翻译/访谈整理/interview-denfami-2023-cedec-visual/
@@ -8752,7 +8752,7 @@ concept_facets:
     - slug: gen1-dev-secrets
       title: 初代开发秘辛与技术妥协
       url: /topics/gen1-dev-secrets/
-    post_count: 187
+    post_count: 205
     sample_posts:
     - title: 【2010～2011年】剧场版先行登场的索罗亚克、《黑·白》与双版本剧场版同步公映
       url: /翻译/interview-dengeki-30th-ep13-2010-2011-bw-zoroark/
@@ -8775,7 +8775,7 @@ concept_facets:
     - slug: game-communication
       title: 游戏通信与玩家交流
       url: /topics/game-communication/
-    post_count: 70
+    post_count: 79
     sample_posts:
     - title: 通信开发内幕与瞬间交错通信
       url: /访谈翻译/杂志摘录/interview-famitsu-1153-ota-ohmori-c-gear/
@@ -8797,14 +8797,14 @@ concept_facets:
     search_q: 联网服务
     is_broad: false
     topics: []
-    post_count: 132
+    post_count: 168
     sample_posts:
+    - title: 宝可梦大集结：团队策略对战的关键人物访谈
+      url: /访谈翻译/翻译/访谈整理/interview-dime-2020-pokemon-unite-hoshino/
+      year: '2020'
     - title: 电Fami访谈：大森滋 × 尾上将之谈《宝可梦 太阳·月亮》、齿轮企划与 GAME FREAK 的传承
       url: /developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/
       year: '2017'
-    - title: 增田顺一谈《宝可梦 黑·白》
-      url: /访谈翻译/翻译/访谈整理/interview-weekly-ascii-masuda-bw-secrets/
-      year: '2010'
   - id: programming
     name: 程序实现
     facet: tech
@@ -8819,7 +8819,7 @@ concept_facets:
     search_q: 程序实现
     is_broad: false
     topics: []
-    post_count: 114
+    post_count: 133
     sample_posts:
     - title: Denfami 对谈：《德比骏马》之父薗部博之 × GAME FREAK《纸牌赛马》主创与森本茂树
       url: /developer-interviews/official-archives/interview-denfami-sonobe-gamefreak-morimoto/
@@ -8839,7 +8839,7 @@ concept_facets:
     search_q: 掌机这件事
     is_broad: false
     topics: []
-    post_count: 102
+    post_count: 111
     sample_posts:
     - title: 【2005～2006年】迈向DS时代：“PokéPark”、黑暗洛奇亚、路卡利欧与《钻石·珍珠》
       url: /翻译/interview-dengeki-30th-ep11-2005-2006-pokepark-dp/
@@ -8860,7 +8860,7 @@ concept_facets:
     search_q: 3D 与建模
     is_broad: false
     topics: []
-    post_count: 85
+    post_count: 105
     sample_posts:
     - title: 《宝可梦集换式卡牌游戏 Pocket》卡牌表现制作手法
       url: /访谈翻译/翻译/访谈整理/interview-gamemakers-cedec-2025-ptcg-pocket-cards/
@@ -8868,6 +8868,27 @@ concept_facets:
     - title: Creatures设计负责人谈宝可梦开发
       url: /访谈翻译/翻译/访谈整理/interview-geeq-creatures-design-leader-watanabe/
       year: '2019'
+  - id: debugging
+    name: 调试与除错
+    facet: tech
+    description: ''
+    aliases:
+    - 调试
+    - 除错
+    - 漏洞
+    - バグ
+    - デバッグ
+    search_q: 调试与除错
+    is_broad: false
+    topics: []
+    post_count: 77
+    sample_posts:
+    - title: 4Gamer 2015 岩田聪追悼座谈：石原×田中×三津原×川上
+      url: /访谈翻译/翻译/纪念座谈/interview-4gamer-2015-iwata-memorial-ishihara-tanaka/
+      year: '2015'
+    - title: 《宝可梦》世界环境音的制作幕后
+      url: /访谈翻译/翻译/访谈整理/interview-famitsu-2023-cedec-sound/
+      year: '2023'
   - id: wireless
     name: 无线与擦肩
     facet: tech
@@ -8882,7 +8903,7 @@ concept_facets:
     search_q: 无线与擦肩
     is_broad: false
     topics: []
-    post_count: 70
+    post_count: 74
     sample_posts:
     - title: 4Gamer 2015 岩田聪追悼座谈：石原×田中×三津原×川上
       url: /访谈翻译/翻译/纪念座谈/interview-4gamer-2015-iwata-memorial-ishihara-tanaka/
@@ -8890,27 +8911,6 @@ concept_facets:
     - title: 社长问《宝可梦 黑·白》第3章：因通信而拓展的游玩方式（随时无线连接、红外与C-Gear革命）
       url: /访谈翻译/翻译/访谈整理/interview-iwata-asks-bw-chapter-3-expanding-play-communication/
       year: '2010'
-  - id: debugging
-    name: 调试与除错
-    facet: tech
-    description: ''
-    aliases:
-    - 调试
-    - 除错
-    - 漏洞
-    - バグ
-    - デバッグ
-    search_q: 调试与除错
-    is_broad: false
-    topics: []
-    post_count: 67
-    sample_posts:
-    - title: 4Gamer 2015 岩田聪追悼座谈：石原×田中×三津原×川上
-      url: /访谈翻译/翻译/纪念座谈/interview-4gamer-2015-iwata-memorial-ishihara-tanaka/
-      year: '2015'
-    - title: 《宝可梦》世界环境音的制作幕后
-      url: /访谈翻译/翻译/访谈整理/interview-famitsu-2023-cedec-sound/
-      year: '2023'
   - id: pixel-art
     name: 像素画
     facet: tech
@@ -8923,7 +8923,7 @@ concept_facets:
     search_q: 像素画
     is_broad: false
     topics: []
-    post_count: 63
+    post_count: 71
     sample_posts:
     - title: Helix Chamber 深度特写：解读田尻智自传漫画——初代胶囊怪兽草案、1992年内部人气投票与失落原案全考证
       url: /developer-interviews/research-archives/research-helixchamber-satoshi-tajiri-manga/
@@ -8944,7 +8944,7 @@ concept_facets:
     search_q: 数据与存档
     is_broad: false
     topics: []
-    post_count: 54
+    post_count: 60
     sample_posts:
     - title: 增田顺一与大森滋谈剑盾培育
       url: /访谈翻译/翻译/访谈整理/interview-famitsu-2019-swsh-autosave/
@@ -8952,26 +8952,6 @@ concept_facets:
     - title: 宝可梦互联网络黎明期记忆：从初代红绿通信论坛、梦幻都市传说到金银发售狂热全记录
       url: /访谈翻译/翻译/访谈整理/interview-2000-05-01-kakeru-pokemon-site-dawn/
       year: '2000'
-  - id: new-hardware
-    name: 新硬件
-    facet: tech
-    description: ''
-    aliases:
-    - 新硬件
-    - 新主机
-    - 硬件性能
-    - 新机种
-    search_q: 新硬件
-    is_broad: false
-    topics: []
-    post_count: 53
-    sample_posts:
-    - title: 如何让系列常保新鲜：增田顺一与大森滋谈《欧米伽红宝石·阿尔法蓝宝石》
-      url: /访谈翻译/翻译/媒体专访/interview-gamesradar-2014-10-oras-masuda-ohmori/
-      year: '2014'
-    - title: 与宝可梦同行的30年 第17回（最终回）：30年全世代总览与迈向《风·浪》的未来
-      url: /翻译/interview-dengeki-30th-ep17-1996-2026-finale/
-      year: '2026'
   - id: dev-tools
     name: 开发工具与环境
     facet: tech
@@ -8984,7 +8964,7 @@ concept_facets:
     search_q: 开发工具与环境
     is_broad: false
     topics: []
-    post_count: 50
+    post_count: 57
     sample_posts:
     - title: 4Gamer 2015 岩田聪追悼座谈：石原×田中×三津原×川上
       url: /访谈翻译/翻译/纪念座谈/interview-4gamer-2015-iwata-memorial-ishihara-tanaka/
@@ -8992,6 +8972,26 @@ concept_facets:
     - title: 深信自身的持续成长，必然带动 GAME FREAK 整体的飞跃。
       url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-programmer-ko/
       year: '2019'
+  - id: new-hardware
+    name: 新硬件
+    facet: tech
+    description: ''
+    aliases:
+    - 新硬件
+    - 新主机
+    - 硬件性能
+    - 新机种
+    search_q: 新硬件
+    is_broad: false
+    topics: []
+    post_count: 57
+    sample_posts:
+    - title: 如何让系列常保新鲜：增田顺一与大森滋谈《欧米伽红宝石·阿尔法蓝宝石》
+      url: /访谈翻译/翻译/媒体专访/interview-gamesradar-2014-10-oras-masuda-ohmori/
+      year: '2014'
+    - title: 与宝可梦同行的30年 第17回（最终回）：30年全世代总览与迈向《风·浪》的未来
+      url: /翻译/interview-dengeki-30th-ep17-1996-2026-finale/
+      year: '2026'
   - id: multilingual
     name: 多语言与字库
     facet: tech
@@ -9005,14 +9005,14 @@ concept_facets:
     search_q: 多语言与字库
     is_broad: false
     topics: []
-    post_count: 15
+    post_count: 22
     sample_posts:
+    - title: 官方专访 2017：《跳跃吧！鲤鱼王》开发幕后
+      url: /访谈翻译/翻译/官方专访/interview-pokemon-daisuki-2017-magikarp-jump-developers/
+      year: '2017'
     - title: Nintendo Power 专访增田顺一、石原恒和与杉森建：《宝可梦 金／银》百余只废案重构与千禧年全员座谈会
       url: /developer-interviews/official-archives/interview-nintendopower-gold-silver-roundtable/
       year: '2000'
-    - title: 【2005～2006年】迈向DS时代：“PokéPark”、黑暗洛奇亚、路卡利欧与《钻石·珍珠》
-      url: /翻译/interview-dengeki-30th-ep11-2005-2006-pokepark-dp/
-      year: '2026'
 - key: art
   label: 美术与造型
   en: Art & Character Design
@@ -9039,14 +9039,14 @@ concept_facets:
     - slug: character-design
       title: 图形美术与角色视觉设计演变
       url: /topics/character-design/
-    post_count: 125
+    post_count: 152
     sample_posts:
     - title: 'PTCGIC 专栏 #6：传奇公认插画师对谈——齐藤光辉 × 小宫智和'
       url: /访谈翻译/翻译/官方专栏/interview-ptcgic-2022-col06-saito-koki-komiya-tomokazu/
       year: '2022'
-    - title: 《纸牌赛马》开发访谈
-      url: /访谈翻译/翻译/访谈整理/interview-famitsu-2013-solitiba/
-      year: '2013'
+    - title: O.H.谈实体卡牌与TCG Pocket设计团队整合
+      url: /访谈翻译/官方档案/interview-creatures-recruit-card-graphic-design-oh/
+      year: '2026'
   - id: illustration
     name: 插画与设定图
     facet: art
@@ -9060,14 +9060,14 @@ concept_facets:
     search_q: 插画与设定图
     is_broad: false
     topics: []
-    post_count: 169
+    post_count: 205
     sample_posts:
     - title: Fami通.com 2026：PokéMiku Live! 企划团队复盘与全 27 曲演出秘话
       url: /访谈翻译/翻译/媒体专访/interview-famitsu-2026-project-voltage-live-retrospective/
       year: '2026'
-    - title: 守护品牌与孩子的卡牌艺术
-      url: /访谈翻译/官方档案/interview-creatures-recruit-card-illustration-production/
-      year: '2025'
+    - title: H.A.谈TCG Pocket插画指导与沉浸式卡牌
+      url: /访谈翻译/官方档案/interview-creatures-recruit-pokepoke-illustration-director-ha/
+      year: '2026'
   - id: screen-look
     name: 画面表现
     facet: art
@@ -9081,7 +9081,7 @@ concept_facets:
     search_q: 画面表现
     is_broad: false
     topics: []
-    post_count: 153
+    post_count: 167
     sample_posts:
     - title: 能玩1000次的RPG如何诞生
       url: /访谈翻译/翻译/访谈整理/interview-denfami-2016-mystery-dungeon-nakamura-nagahata/
@@ -9100,14 +9100,14 @@ concept_facets:
     search_q: 配色
     is_broad: false
     topics: []
-    post_count: 136
+    post_count: 160
     sample_posts:
+    - title: 'PTCGIC 专栏 #2：江川晃详解《美纳斯》卡牌插画诞生全流程'
+      url: /访谈翻译/翻译/官方专栏/interview-ptcgic-2022-col02-egawa-akira-making-milotic/
+      year: '2021'
     - title: 专访西田Yuu：从宝可梦卡牌插画大奖赛夺冠到公认插画师之路
       url: /访谈翻译/翻译/杂志特辑/scan-illustration-229-yuu-nishida/
       year: '2021'
-    - title: 【2003年】GameCube新作连发：基拉祈与三款主机新作
-      url: /翻译/interview-dengeki-30th-ep09-2003-gamecube-colosseum/
-      year: '2026'
   - id: hand-drawn
     name: 手绘与画材
     facet: art
@@ -9121,13 +9121,13 @@ concept_facets:
     search_q: 手绘与画材
     is_broad: false
     topics: []
-    post_count: 91
+    post_count: 108
     sample_posts:
+    - title: 'PTCGIC 专栏 #9：takuyoa 揭秘《甲贺忍蛙 ex》3DCG 卡面幕后'
+      url: /访谈翻译/翻译/官方专栏/interview-ptcgic-2024-col09-takuyoa-making-greninja-ex/
+      year: '2023'
     - title: Johto Times 专访 Craig Turvey：卡比兽宣传卡征稿比赛的冠军
       url: /访谈翻译/翻译/海外专访/interview-johtotimes-2023-craig-turvey-snorlax-contest/
-      year: '2023'
-    - title: fullfrontal.moe 2023：中野悟史长篇专访——从《宝可梦 太阳＆月亮》到《犬王》与 BUG FILMS
-      url: /访谈翻译/翻译/媒体专访/interview-fullfrontal-2023-satoshi-nakano-sun-moon/
       year: '2023'
   - id: motion
     name: 动作设计
@@ -9141,14 +9141,14 @@ concept_facets:
     search_q: 动作设计
     is_broad: false
     topics: []
-    post_count: 23
+    post_count: 28
     sample_posts:
-    - title: GAME FREAK 官方访谈 3D图形设计师篇：『宝可梦』系列首度全面3D化的巨大变革（T.O. × F.K.）
-      url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-3d-graphics-to-fk/
-      year: '2013'
-    - title: 《宝可梦 朱·紫》动作制作幕后（Part 3）
-      url: /访谈翻译/翻译/访谈整理/interview-cgworld-2023-sv-making-3/
-      year: '2023'
+    - title: K.R.谈《明耀之星》动作演出与900+宝可梦动画
+      url: /访谈翻译/官方档案/interview-creatures-recruit-digitalgame-animator-kr/
+      year: '2026'
+    - title: S.S.谈宝可梦模块化绑定与动画重定向
+      url: /访谈翻译/官方档案/interview-creatures-recruit-digitalgame-technical-artist-ss/
+      year: '2026'
 - key: audio
   label: 音乐与声音
   en: Music & Sound Design
@@ -9174,14 +9174,14 @@ concept_facets:
     - slug: audio-design
       title: 硬件限制下的音乐与叫声设计
       url: /topics/audio-design/
-    post_count: 145
+    post_count: 157
     sample_posts:
     - title: 多和田吏谈作曲人生
       url: /访谈翻译/翻译/访谈整理/interview-drpez-tsukasa-tawada-pokemon-colosseum-genius-sonority/
       year: '2026'
-    - title: 《宝可梦 OR·AS 超级音乐全集》创作者座谈会与专栏
-      url: /访谈翻译/翻译/原声带访谈/scan-overlap-oras-super-music-roundtable/
-      year: '2014'
+    - title: 田中宏和谈《目标是宝可梦大师》与动画神曲
+      url: /访谈翻译/翻译/访谈整理/interview-mikiki-2024-hirokazu-tanaka-more-lost-tapes/
+      year: '2024'
   - id: sfx
     name: 音效
     facet: audio
@@ -9194,7 +9194,7 @@ concept_facets:
     search_q: 音效
     is_broad: false
     topics: []
-    post_count: 124
+    post_count: 136
     sample_posts:
     - title: 用声音让人沉浸宝可梦世界
       url: /访谈翻译/官方档案/interview-creatures-recruit-sound-creator/
@@ -9214,7 +9214,7 @@ concept_facets:
     search_q: 背景音乐
     is_broad: false
     topics: []
-    post_count: 94
+    post_count: 113
     sample_posts:
     - title: Fami通.com 2026：PokéMiku Live! 企划团队复盘与全 27 曲演出秘话
       url: /访谈翻译/翻译/媒体专访/interview-famitsu-2026-project-voltage-live-retrospective/
@@ -9234,14 +9234,14 @@ concept_facets:
     search_q: 配音
     is_broad: false
     topics: []
-    post_count: 73
+    post_count: 86
     sample_posts:
     - title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
       url: /访谈翻译/扫描存档/continue-vol31-scan-archive/
       year: '2026'
-    - title: 汤山邦彦谈《光轮的超魔神 胡帕》
-      url: /developer-interviews/official-archives/interview-movie18-yuyama-hoopa-model-sheets/
-      year: '2015'
+    - title: 松本梨香献声小智26载专访汇编
+      url: /访谈翻译/翻译/访谈整理/interview-oricon-2023-matsumoto-rica-satoshi-26-years/
+      year: '2023'
   - id: sound-hardware
     name: 音源与机能
     facet: audio
@@ -9254,14 +9254,14 @@ concept_facets:
     search_q: 音源与机能
     is_broad: false
     topics: []
-    post_count: 67
+    post_count: 75
     sample_posts:
-    - title: 2083WEB 专访 GAME FREAK 声音团队：传承十八载的宝可梦音乐接力棒——从《红·绿》芯片音到《欧米伽红宝石·阿尔法蓝宝石》
-      url: /采访/开发者访谈/宝可梦oras/音乐与设计/interview-2083-gamefreak-sound-team-red-green-to-oras/
+    - title: Qetic 2017：Chip Tanaka 首张个人专辑《Django》长篇专访
+      url: /访谈翻译/翻译/媒体专访/interview-qetic-2017-chip-tanaka-django/
+      year: '2017'
+    - title: 《宝可梦 OR·AS》声音的秘密
+      url: /访谈翻译/翻译/杂志扫描/scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi/
       year: '2014'
-    - title: 几乎日刊糸井新闻 2003：铃木庆一 × 田中宏和 × 糸井重里《MOTHER 的音乐太魔鬼了》全十三回
-      url: /访谈翻译/翻译/人物对谈/interview-hobonichi-2003-mother-music-suzuki-tanaka-itoi/
-      year: '2003'
 - key: story
   label: 叙事与世界观
   en: Worldview & Narrative
@@ -9286,7 +9286,7 @@ concept_facets:
     search_q: 作品主题
     is_broad: false
     topics: []
-    post_count: 123
+    post_count: 144
     sample_posts:
     - title: 主题是“美”“羁绊”“进化”
       url: /访谈翻译/翻译/攻略本访谈/scan-overlap-xy-guidebook-masuda/
@@ -9305,7 +9305,7 @@ concept_facets:
     search_q: 台词
     is_broad: false
     topics: []
-    post_count: 96
+    post_count: 107
     sample_posts:
     - title: Denfami 对谈：《德比骏马》之父薗部博之 × GAME FREAK《纸牌赛马》主创与森本茂树
       url: /developer-interviews/official-archives/interview-denfami-sonobe-gamefreak-morimoto/
@@ -9325,7 +9325,7 @@ concept_facets:
     search_q: 对手与反派
     is_broad: false
     topics: []
-    post_count: 89
+    post_count: 97
     sample_posts:
     - title: Fami通.com 2025：PokéMiku 企划团队谈重音 Teto 联动与新曲展望
       url: /访谈翻译/翻译/媒体专访/interview-famitsu-2025-project-voltage-high-teto/
@@ -9347,7 +9347,7 @@ concept_facets:
     search_q: 动画的写法
     is_broad: false
     topics: []
-    post_count: 73
+    post_count: 83
     sample_posts:
     - title: 宝可梦诞生前的概念设计
       url: /访谈翻译/翻译/访谈整理/interview-glitterberri-early-concept-art/
@@ -9367,7 +9367,7 @@ concept_facets:
     search_q: 文本量
     is_broad: false
     topics: []
-    post_count: 13
+    post_count: 16
     sample_posts:
     - title: 増田順一氏作曲のバトル曲が判明！『ポケットモンスター ウルトラサン・ウルトラムーン』の制作秘話が語られたファンミーティングの様子をレポート
       url: /采访/现场活动/宝可梦究极日月/音乐与设计/interview-famitsu-usum-fanmeeting-masuda-battle-music/
@@ -9387,7 +9387,7 @@ concept_facets:
     search_q: 剧本
     is_broad: true
     topics: []
-    post_count: 200
+    post_count: 217
     sample_posts:
     - title: 《宝可梦集换式卡牌游戏 Pocket》卡牌表现制作手法
       url: /访谈翻译/翻译/访谈整理/interview-gamemakers-cedec-2025-ptcg-pocket-cards/
@@ -9425,7 +9425,7 @@ concept_facets:
     - slug: generational-dev
       title: 不同世代的开发过程与范式转移
       url: /topics/generational-dev/
-    post_count: 101
+    post_count: 123
     sample_posts:
     - title: 《Pokémon Sleep》一周年专访：宇都宫崇人 × SELECT BUTTON 回顾开发历程与移交展望
       url: /采访/开发者访谈/宝可梦sleep/生活娱乐化/interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/
@@ -9448,14 +9448,14 @@ concept_facets:
     - slug: spinoffs-outsourcing
       title: 外包开发与旁支玩法扩荒
       url: /topics/spinoffs-outsourcing/
-    post_count: 17
+    post_count: 21
     sample_posts:
     - title: fullfrontal.moe 2023：中野悟史长篇专访——从《宝可梦 太阳＆月亮》到《犬王》与 BUG FILMS
       url: /访谈翻译/翻译/媒体专访/interview-fullfrontal-2023-satoshi-nakano-sun-moon/
       year: '2023'
-    - title: 【长文】近世代宝可梦模型考察（二＆三）——图形资源库＆模型动画
-      url: /长文分析/宝可梦友会/model-study-part-2-3/
-      year: '2022'
+    - title: M.K.谈Creatures IT架构与极速远程转型
+      url: /访谈翻译/官方档案/interview-creatures-recruit-staff-it-mk/
+      year: '2026'
   - id: quality
     name: 完成度与打磨
     facet: process
@@ -9469,7 +9469,7 @@ concept_facets:
     search_q: 完成度与打磨
     is_broad: false
     topics: []
-    post_count: 252
+    post_count: 315
     sample_posts:
     - title: Fami通.com 2026：PokéMiku Live! 企划团队复盘与全 27 曲演出秘话
       url: /访谈翻译/翻译/媒体专访/interview-famitsu-2026-project-voltage-live-retrospective/
@@ -9477,26 +9477,6 @@ concept_facets:
     - title: 《Z-A》密阿雷市渲染技术
       url: /访谈翻译/翻译/访谈整理/interview-cedec-2026-za-lumiose-rendering-deck/
       year: '2026'
-  - id: prototype
-    name: 原型与试作
-    facet: process
-    description: ''
-    aliases:
-    - 原型
-    - 试作
-    - 样品
-    - プロトタイプ
-    search_q: 原型与试作
-    is_broad: false
-    topics: []
-    post_count: 152
-    sample_posts:
-    - title: 4Gamer《宝可梦 剑·盾》发售纪念专访：大森滋与增田顺一详解“最强”设计哲学、极巨化与伽勒尔生态
-      url: /访谈翻译/翻译/访谈整理/interview-4gamer-sword-shield-ohmori-masuda-strongest/
-      year: '2019'
-    - title: GAME FREAK STAFF 日记
-      url: /访谈翻译/翻译/访谈整理/interview-staff-diary/
-      year: '2013'
   - id: teamwork
     name: 分工与协作
     facet: process
@@ -9511,7 +9491,7 @@ concept_facets:
     search_q: 分工与协作
     is_broad: false
     topics: []
-    post_count: 144
+    post_count: 177
     sample_posts:
     - title: 4Gamer 2015 岩田聪追悼座谈：石原×田中×三津原×川上
       url: /访谈翻译/翻译/纪念座谈/interview-4gamer-2015-iwata-memorial-ishihara-tanaka/
@@ -9519,6 +9499,26 @@ concept_facets:
     - title: 用声音与皮卡丘对话
       url: /访谈翻译/翻译/访谈整理/interview-hobonichi-1999-ambrella-ozawa/
       year: '1999'
+  - id: prototype
+    name: 原型与试作
+    facet: process
+    description: ''
+    aliases:
+    - 原型
+    - 试作
+    - 样品
+    - プロトタイプ
+    search_q: 原型与试作
+    is_broad: false
+    topics: []
+    post_count: 175
+    sample_posts:
+    - title: 4Gamer《宝可梦 剑·盾》发售纪念专访：大森滋与增田顺一详解“最强”设计哲学、极巨化与伽勒尔生态
+      url: /访谈翻译/翻译/访谈整理/interview-4gamer-sword-shield-ohmori-masuda-strongest/
+      year: '2019'
+    - title: GAME FREAK STAFF 日记
+      url: /访谈翻译/翻译/访谈整理/interview-staff-diary/
+      year: '2013'
   - id: planning
     name: 企划
     facet: process
@@ -9532,7 +9532,7 @@ concept_facets:
     search_q: 企划
     is_broad: false
     topics: []
-    post_count: 141
+    post_count: 170
     sample_posts:
     - title: “那一刻”究竟发生了什么？石原恒和 × 川岛优志 × 增田顺一谈《Pokémon GO》热潮幕后（前·中篇）
       url: /访谈翻译/翻译/访谈整理/interview-denfaminicogamer-pokemon-go-miracle/
@@ -9540,6 +9540,26 @@ concept_facets:
     - title: 电Fami访谈：大森滋 × 尾上将之谈《宝可梦 太阳·月亮》、齿轮企划与 GAME FREAK 的传承
       url: /developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/
       year: '2017'
+  - id: testing
+    name: 测试与试玩
+    facet: process
+    description: ''
+    aliases:
+    - 测试
+    - 试玩
+    - 检查游戏
+    - プレイテスト
+    search_q: 测试与试玩
+    is_broad: false
+    topics: []
+    post_count: 161
+    sample_posts:
+    - title: 《Pokémon Sleep》一周年专访：宇都宫崇人 × SELECT BUTTON 回顾开发历程与移交展望
+      url: /采访/开发者访谈/宝可梦sleep/生活娱乐化/interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/
+      year: '2024'
+    - title: 4Gamer 2016：汉克 × 宇都宫谈《Pokémon GO》
+      url: /访谈翻译/翻译/媒体专访/interview-4gamer-2016-pokemon-go-hanke-utsunomiya/
+      year: '2016'
   - id: sequel
     name: 续作
     facet: process
@@ -9553,7 +9573,7 @@ concept_facets:
     search_q: 续作
     is_broad: false
     topics: []
-    post_count: 134
+    post_count: 157
     sample_posts:
     - title: 与宝可梦同行的30年 第17回（最终回）：30年全世代总览与迈向《风·浪》的未来
       url: /翻译/interview-dengeki-30th-ep17-1996-2026-finale/
@@ -9561,26 +9581,26 @@ concept_facets:
     - title: 与宝可梦同行的30年 第14回：从《黑2·白2》到3DS《X·Y》的新世代跃迁
       url: /翻译/interview-dengeki-30th-ep14-2012-2013-b2w2-xy/
       year: '2026'
-  - id: testing
-    name: 测试与试玩
+  - id: reuse
+    name: 沿用与继承
     facet: process
     description: ''
     aliases:
-    - 测试
-    - 试玩
-    - 检查游戏
-    - プレイテスト
-    search_q: 测试与试玩
+    - 沿用
+    - 继承
+    - 前作的
+    - 以前的素材
+    search_q: 沿用与继承
     is_broad: false
     topics: []
     post_count: 129
     sample_posts:
-    - title: 《Pokémon Sleep》一周年专访：宇都宫崇人 × SELECT BUTTON 回顾开发历程与移交展望
-      url: /采访/开发者访谈/宝可梦sleep/生活娱乐化/interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata/
-      year: '2024'
-    - title: 任天堂无线键盘诞生记
-      url: /访谈翻译/官方档案/interview-iwata-asks-pokemon-typing-ds-vol1-wireless-keyboard/
-      year: '2011'
+    - title: 社长问《宝可梦 黑2·白2》第4章：为什么在3DS已上市时坚守NDS硬件（桧扇市全新开局、宝可梦本质与三神器联动）
+      url: /访谈翻译/翻译/访谈整理/interview-iwata-asks-b2w2-chapter-4-staying-on-ds-three-sacred-treasures/
+      year: '2012'
+    - title: 一边做《宝可梦》，一边做美少女游戏
+      url: /访谈翻译/翻译/访谈整理/interview-denfami-2026-ame-nochi-hareonna-ohmori/
+      year: '2026'
   - id: iteration
     name: 推翻重做
     facet: process
@@ -9595,7 +9615,7 @@ concept_facets:
     search_q: 推翻重做
     is_broad: false
     topics: []
-    post_count: 109
+    post_count: 122
     sample_posts:
     - title: 黑色皮卡丘的诞生
       url: /访谈翻译/翻译/访谈整理/interview-shueisha-2025-fragment-university-thunderbolt/
@@ -9603,26 +9623,6 @@ concept_facets:
     - title: Pokémon.com 官方专访增田顺一与海野隆雄：《宝可梦 黑2／白2》双续篇革新、好莱坞之星与合众两年变迁
       url: /developer-interviews/official-archives/interview-pokemon-com-b2w2-masuda-unno/
       year: '2012'
-  - id: reuse
-    name: 沿用与继承
-    facet: process
-    description: ''
-    aliases:
-    - 沿用
-    - 继承
-    - 前作的
-    - 以前的素材
-    search_q: 沿用与继承
-    is_broad: false
-    topics: []
-    post_count: 106
-    sample_posts:
-    - title: 社长问《宝可梦 黑2·白2》第4章：为什么在3DS已上市时坚守NDS硬件（桧扇市全新开局、宝可梦本质与三神器联动）
-      url: /访谈翻译/翻译/访谈整理/interview-iwata-asks-b2w2-chapter-4-staying-on-ds-three-sacred-treasures/
-      year: '2012'
-    - title: 一边做《宝可梦》，一边做美少女游戏
-      url: /访谈翻译/翻译/访谈整理/interview-denfami-2026-ame-nochi-hareonna-ohmori/
-      year: '2026'
   - id: schedule
     name: 日程与期限
     facet: process
@@ -9635,7 +9635,7 @@ concept_facets:
     search_q: 日程与期限
     is_broad: false
     topics: []
-    post_count: 82
+    post_count: 95
     sample_posts:
     - title: 星野正昭谈手机版与PJCS2026
       url: /访谈翻译/翻译/访谈整理/interview-famitsu-2026-champions-hoshino-2/
@@ -9655,7 +9655,7 @@ concept_facets:
     search_q: 复刻与重制
     is_broad: false
     topics: []
-    post_count: 68
+    post_count: 76
     sample_posts:
     - title: 与宝可梦同行的30年 第17回（最终回）：30年全世代总览与迈向《风·浪》的未来
       url: /翻译/interview-dengeki-30th-ep17-1996-2026-finale/
@@ -9675,7 +9675,7 @@ concept_facets:
     search_q: 延期
     is_broad: false
     topics: []
-    post_count: 32
+    post_count: 35
     sample_posts:
     - title: 【1999年】《宝可梦随乐拍》《洛奇亚爆诞》与《金·银》发售
       url: /翻译/interview-dengeki-30th-ep06-1999-snap-lugia-gold-silver/
@@ -9696,7 +9696,7 @@ concept_facets:
     search_q: 团队规模
     is_broad: false
     topics: []
-    post_count: 26
+    post_count: 30
     sample_posts:
     - title: GAME FREAK 官方对谈 程序员篇：创造“崭新玩法”永无止境——程序员是其真正的原动力（T.T. × M.O.）
       url: /developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-programmer/
@@ -9714,7 +9714,7 @@ concept_facets:
     search_q: 移植
     is_broad: false
     topics: []
-    post_count: 21
+    post_count: 22
     sample_posts:
     - title: 4Gamer 2015 岩田聪追悼座谈：石原×田中×三津原×川上
       url: /访谈翻译/翻译/纪念座谈/interview-4gamer-2015-iwata-memorial-ishihara-tanaka/
@@ -9749,7 +9749,7 @@ concept_facets:
     - slug: studio-gear-project
       title: 工作室文化、新生代培育与 Gear Project 原创机制
       url: /topics/studio-gear-project/
-    post_count: 220
+    post_count: 265
     sample_posts:
     - title: 离开株式会社 Creatures，成为（自称）独立游戏创作者
       url: /开发者自述/翻译/memoir-note-2022-watanabe-yasuki-creatures-pokepark/
@@ -9771,7 +9771,7 @@ concept_facets:
     search_q: 进公司之前
     is_broad: false
     topics: []
-    post_count: 204
+    post_count: 258
     sample_posts:
     - title: Creatures数字开发本部新卒三人对谈
       url: /访谈翻译/官方档案/interview-creatures-recruit-digital-newgrad-crosstalk/
@@ -9792,14 +9792,14 @@ concept_facets:
     search_q: 招聘与新人
     is_broad: false
     topics: []
-    post_count: 196
+    post_count: 243
     sample_posts:
     - title: Creatures职能部门部长三人对谈
       url: /访谈翻译/官方档案/interview-creatures-recruit-management-crosstalk/
       year: '2026'
-    - title: 宝可梦公司官方专访 职场成长特别篇：自那时起五年——我们在千亿舞台上的当下坐标（林祐衣 × 髙草真生 × 的场昴树 × 寺田佑贵 × 小岛彬）
-      url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-growth/
-      year: '2022'
+    - title: K.A.谈Creatures人事革新与新人研修
+      url: /访谈翻译/官方档案/interview-creatures-recruit-staff-hr-ka/
+      year: '2026'
   - id: mentoring
     name: 带人与培养
     facet: team
@@ -9812,7 +9812,7 @@ concept_facets:
     search_q: 带人与培养
     is_broad: false
     topics: []
-    post_count: 118
+    post_count: 146
     sample_posts:
     - title: 专访有田满弘：描绘宝可梦集换式卡牌游戏二十余年
       url: /访谈翻译/翻译/杂志特辑/scan-illustration-229-mitsuhiro-arita/
@@ -9832,14 +9832,14 @@ concept_facets:
     search_q: 工作方式
     is_broad: false
     topics: []
-    post_count: 60
+    post_count: 70
     sample_posts:
     - title: Creatures职能部门部长三人对谈
       url: /访谈翻译/官方档案/interview-creatures-recruit-management-crosstalk/
       year: '2026'
-    - title: 用声音让人沉浸宝可梦世界
-      url: /访谈翻译/官方档案/interview-creatures-recruit-sound-creator/
-      year: '2025'
+    - title: Creatures员工工作方式三人对谈
+      url: /访谈翻译/官方档案/interview-creatures-recruit-workstyle-crosstalk/
+      year: '2026'
 - key: business
   label: 商业与企划
   en: Business & Publishing
@@ -9862,7 +9862,7 @@ concept_facets:
     - slug: media-mix-anime
       title: 媒介混合与动画电影叙事学
       url: /topics/media-mix-anime/
-    post_count: 25
+    post_count: 26
     sample_posts:
     - title: 宝可梦25年：连接人与人的核心
       url: /访谈翻译/翻译/访谈整理/interview-oricon-2021-ishihara-25th/
@@ -9882,7 +9882,7 @@ concept_facets:
     search_q: 宣传
     is_broad: false
     topics: []
-    post_count: 195
+    post_count: 218
     sample_posts:
     - title: 【2010～2011年】剧场版先行登场的索罗亚克、《黑·白》与双版本剧场版同步公映
       url: /翻译/interview-dengeki-30th-ep13-2010-2011-bw-zoroark/
@@ -9902,7 +9902,7 @@ concept_facets:
     search_q: 联动
     is_broad: false
     topics: []
-    post_count: 152
+    post_count: 178
     sample_posts:
     - title: Fami通.com 2025：PokéMiku 企划团队谈重音 Teto 联动与新曲展望
       url: /访谈翻译/翻译/媒体专访/interview-famitsu-2025-project-voltage-high-teto/
@@ -9923,14 +9923,14 @@ concept_facets:
     search_q: 版权与监修
     is_broad: false
     topics: []
-    post_count: 139
+    post_count: 165
     sample_posts:
-    - title: 宝可梦集换式卡牌游戏诞生之地与插画制作流程
-      url: /访谈翻译/翻译/杂志特辑/scan-illustration-229-creatures-tcg-workflow/
-      year: '2021'
-    - title: 宝可梦公司官方专访 商业篇：游戏×角色×授权——宝可梦商业彻底解剖（长田英树 × 陆川和男 × 藤井健）
-      url: /developer-interviews/pokemon-company-recruit/interview-pokemon-recruit-business-anatomy/
-      year: '2015'
+    - title: 盖尔·提尔登口述史
+      url: /访谈翻译/翻译/访谈整理/interview-vghf-2024-ep126-gail-tilden-transcript/
+      year: '2024'
+    - title: 'PTCGIC 专栏 #8：古泽敦详解《风速狗》2D 卡牌插画制作幕后'
+      url: /访谈翻译/翻译/官方专栏/interview-ptcgic-2024-col08-furusawa-atsushi-making-arcanine/
+      year: '2023'
   - id: merchandise
     name: 周边商品
     facet: business
@@ -9943,7 +9943,7 @@ concept_facets:
     search_q: 周边商品
     is_broad: false
     topics: []
-    post_count: 139
+    post_count: 162
     sample_posts:
     - title: 【2010～2011年】剧场版先行登场的索罗亚克、《黑·白》与双版本剧场版同步公映
       url: /翻译/interview-dengeki-30th-ep13-2010-2011-bw-zoroark/
@@ -9951,6 +9951,26 @@ concept_facets:
     - title: 第3回 【1997年 前篇】《蓝》与动画版皮卡丘
       url: /翻译/interview-dengeki-30th-ep03-1997-part1/
       year: '2026'
+  - id: sales
+    name: 销量
+    facet: business
+    description: ''
+    aliases:
+    - 销量
+    - 出货
+    - 卖了
+    - 销售数字
+    search_q: 销量
+    is_broad: false
+    topics: []
+    post_count: 104
+    sample_posts:
+    - title: SPOnG 2007：石原恒和《钻石·珍珠》伦敦长访
+      url: /访谈翻译/翻译/海外专访/interview-spong-2007-ishihara-diamond-pearl/
+      year: '2007'
+    - title: 《口袋中的秘密 POKEMON STORY》中文选译本：宝可梦创世与卡牌崛起
+      url: /访谈翻译/翻译/杂志特辑/scan-pokemon-story-chinese-genesis/
+      year: '2000'
   - id: live-events
     name: 线下活动
     facet: business
@@ -9964,7 +9984,7 @@ concept_facets:
     search_q: 线下活动
     is_broad: false
     topics: []
-    post_count: 91
+    post_count: 100
     sample_posts:
     - title: Pokémon GO：在巴西连接玩家与城市
       url: /访谈翻译/翻译/访谈整理/interview-nintendoblast-pokemon-go-araki-wille/
@@ -9972,26 +9992,6 @@ concept_facets:
     - title: SWITCH 2021：“宝可梦化石博物馆”特辑与相场大佑专访
       url: /访谈翻译/翻译/媒体专访/scan-switch-2021-aiba-daisuke-fossil-museum/
       year: '2021'
-  - id: sales
-    name: 销量
-    facet: business
-    description: ''
-    aliases:
-    - 销量
-    - 出货
-    - 卖了
-    - 销售数字
-    search_q: 销量
-    is_broad: false
-    topics: []
-    post_count: 90
-    sample_posts:
-    - title: 《口袋中的秘密 POKEMON STORY》中文选译本：宝可梦创世与卡牌崛起
-      url: /访谈翻译/翻译/杂志特辑/scan-pokemon-story-chinese-genesis/
-      year: '2000'
-    - title: 【2007～2009年】神明之战剧场版三部曲、《白金》与《心金·魂银》
-      url: /翻译/interview-dengeki-30th-ep12-2007-2009-platinum-hgss/
-      year: '2026'
   - id: overseas
     name: 海外发行
     facet: business
@@ -10005,7 +10005,7 @@ concept_facets:
     search_q: 海外发行
     is_broad: false
     topics: []
-    post_count: 84
+    post_count: 95
     sample_posts:
     - title: 全球同步发售的幕后
       url: /developer-interviews/pokemon-company-recruit/interview-tpc-global-business-hirobe/
@@ -10026,13 +10026,13 @@ concept_facets:
     search_q: 免费与付费
     is_broad: false
     topics: []
-    post_count: 77
+    post_count: 95
     sample_posts:
     - title: 与宝可梦同行的30年 第15回：《欧米伽红宝石·阿尔法蓝宝石》、20周年与《Pokémon GO》狂潮
       url: /翻译/interview-dengeki-30th-ep15-2014-2016-oras-go-sm/
       year: '2026'
-    - title: Pokémon GO：让巴西的玩家一起出门
-      url: /访谈翻译/翻译/访谈整理/interview-nintendoblast-2024-pokemon-go-araki-wille/
+    - title: 盖尔·提尔登口述史
+      url: /访谈翻译/翻译/访谈整理/interview-vghf-2024-ep126-gail-tilden-transcript/
       year: '2024'
   - id: localization
     name: 本地化
@@ -10046,14 +10046,14 @@ concept_facets:
     search_q: 本地化
     is_broad: true
     topics: []
-    post_count: 57
+    post_count: 67
     sample_posts:
     - title: Eurogamer 独家专访：增田顺一与杉森建谈《宝可梦 黑·白》幕后心智（纽约曼哈顿采风、156只全新宝可梦大换血的决断与成熟叙事）
       url: /访谈翻译/翻译/访谈整理/interview-eurogamer-masuda-sugimori-black-white-brains/
       year: '2011'
-    - title: 主题是“美”“羁绊”“进化”
-      url: /访谈翻译/翻译/攻略本访谈/scan-overlap-xy-guidebook-masuda/
-      year: '2013'
+    - title: 'PTCGIC 专栏 #4：长岛敦 × 巴里·萨姆斯回望宝可梦卡牌 25 周年'
+      url: /访谈翻译/翻译/官方专栏/interview-ptcgic-2022-col04-nagashima-sams-global-ptcg-25th/
+      year: '2021'
 - key: audience
   label: 玩家与体验
   en: Audience & Experience
@@ -10073,7 +10073,7 @@ concept_facets:
     search_q: 社会反响
     is_broad: false
     topics: []
-    post_count: 141
+    post_count: 172
     sample_posts:
     - title: 第3回 【1997年 前篇】《蓝》与动画版皮卡丘
       url: /翻译/interview-dengeki-30th-ep03-1997-part1/
@@ -10095,13 +10095,13 @@ concept_facets:
     search_q: 老玩家与新玩家
     is_broad: false
     topics: []
-    post_count: 125
+    post_count: 151
     sample_posts:
     - title: Pokémon GO：让巴西的玩家一起出门
       url: /访谈翻译/翻译/访谈整理/interview-nintendoblast-2024-pokemon-go-araki-wille/
       year: '2024'
-    - title: GamePro.de 2016：《宝可梦 太阳·月亮》新作专访——旨在为老玩家带来惊喜
-      url: /访谈翻译/翻译/媒体专访/interview-gamepro-2016-sun-moon-masuda-ohmori/
+    - title: 《Pokémon GO》为何能俘获人心——开发者访谈
+      url: /访谈翻译/翻译/访谈整理/interview-4gamer-2016-pokemon-go-niantic-tpc-roundtable/
       year: '2016'
   - id: family
     name: 家庭与亲子
@@ -10115,14 +10115,14 @@ concept_facets:
     search_q: 家庭与亲子
     is_broad: false
     topics: []
-    post_count: 103
+    post_count: 125
     sample_posts:
-    - title: 首藤刚志动画创作手记 第221回：纽约的宝可梦
-      url: /访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch221/
-      year: '2010'
-    - title: 首藤刚志动画创作手记 第204回：与火箭队共存？
-      url: /访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch204/
-      year: '2009'
+    - title: 快乐快乐官网 2020：矢嶋哲生监督谈剧场版《可可》亲子物语
+      url: /访谈翻译/翻译/媒体专访/interview-corocoro-2020-yajima-tetsuo-movie-coco/
+      year: '2020'
+    - title: 4Gamer 2019：宝可梦卡牌热潮解析——长岛敦 × 冈本康太 × 小火马石井
+      url: /访谈翻译/翻译/媒体专访/interview-4gamer-2019-nagashima-okamoto-ponita-ptcg/
+      year: '2019'
   - id: nostalgia
     name: 怀旧
     facet: audience
@@ -10137,7 +10137,7 @@ concept_facets:
     search_q: 怀旧
     is_broad: false
     topics: []
-    post_count: 102
+    post_count: 124
     sample_posts:
     - title: 首藤刚志动画创作手记 第218回：回过神来已在纽约
       url: /访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch218/
@@ -10158,7 +10158,7 @@ concept_facets:
     search_q: 玩家社群
     is_broad: false
     topics: []
-    post_count: 92
+    post_count: 109
     sample_posts:
     - title: Pokémon GO：在巴西连接玩家与城市
       url: /访谈翻译/翻译/访谈整理/interview-nintendoblast-pokemon-go-araki-wille/
@@ -10178,7 +10178,7 @@ concept_facets:
     search_q: 攻略文化
     is_broad: false
     topics: []
-    post_count: 73
+    post_count: 84
     sample_posts:
     - title: Denfami 对谈：《德比骏马》之父薗部博之 × GAME FREAK《纸牌赛马》主创与森本茂树
       url: /developer-interviews/official-archives/interview-denfami-sonobe-gamefreak-morimoto/
@@ -10198,14 +10198,14 @@ concept_facets:
     search_q: 教育与育儿
     is_broad: false
     topics: []
-    post_count: 47
+    post_count: 59
     sample_posts:
     - title: 键盘是乐器，也是地图
       url: /访谈翻译/官方档案/interview-iwata-asks-pokemon-typing-ds-vol2-genius-sonority-yamana/
       year: '2011'
-    - title: 畅所欲言发表意见，随心所欲钻研学习。这是最让人开心的职场。
-      url: /developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-designer-ek/
-      year: '2019'
+    - title: Creatures员工工作方式三人对谈
+      url: /访谈翻译/官方档案/interview-creatures-recruit-workstyle-crosstalk/
+      year: '2026'
   - id: fan-works
     name: 二创与同人
     facet: audience
@@ -10218,7 +10218,7 @@ concept_facets:
     search_q: 二创与同人
     is_broad: false
     topics: []
-    post_count: 42
+    post_count: 47
     sample_posts:
     - title: 电玩迷电玩「游戏的企划书」第1回：没有《铁板阵》就没有《宝可梦》？！——远藤雅伸 × 田尻智 × 杉森建 传奇鼎谈
       url: /interview-denfami-xevious-tajiri-sugimori-endo/
@@ -10259,7 +10259,7 @@ concept_facets:
     search_q: 儿童玩家
     is_broad: true
     topics: []
-    post_count: 280
+    post_count: 321
     sample_posts:
     - title: CONTINUE Vol.31（2006）《宝可梦 钻石·珍珠》大特集：苍井优、中川翔子专访，宝可梦公司探访与田尻智十周年寄语
       url: /访谈翻译/扫描存档/continue-vol31-scan-archive/
@@ -10285,6 +10285,30 @@ concept_facets:
     url: /topics/pokemon-tcg/
     articles_count: 10
   concepts:
+  - id: tcg
+    name: 集换式卡牌
+    facet: franchise
+    description: ''
+    aliases:
+    - 集换式卡牌
+    - 卡牌游戏
+    - 卡片游戏
+    - 宝可梦卡牌
+    - TCG
+    search_q: 集换式卡牌
+    is_broad: false
+    topics:
+    - slug: pokemon-tcg
+      title: 宝可梦集换式卡牌与Creatures造物工艺
+      url: /topics/pokemon-tcg/
+    post_count: 217
+    sample_posts:
+    - title: 【2001～2002年】迈向GBA时代：时拉比、拉帝亚斯与拉帝欧斯、《红宝石·蓝宝石》
+      url: /翻译/interview-dengeki-30th-ep08-2001-2002-celebi-mini-rs/
+      year: '2026'
+    - title: 第2回 【1996年 后篇】初代《红·绿》与幻之宝可梦梦幻
+      url: /翻译/interview-dengeki-30th-ep02-1996-part2/
+      year: '2026'
   - id: generations
     name: 世代与代际
     facet: franchise
@@ -10302,37 +10326,13 @@ concept_facets:
     - slug: generational-dev
       title: 不同世代的开发过程与范式转移
       url: /topics/generational-dev/
-    post_count: 186
+    post_count: 214
     sample_posts:
     - title: 与宝可梦同行的30年 第17回（最终回）：30年全世代总览与迈向《风·浪》的未来
       url: /翻译/interview-dengeki-30th-ep17-1996-2026-finale/
       year: '2026'
     - title: 【2005～2006年】迈向DS时代：“PokéPark”、黑暗洛奇亚、路卡利欧与《钻石·珍珠》
       url: /翻译/interview-dengeki-30th-ep11-2005-2006-pokepark-dp/
-      year: '2026'
-  - id: tcg
-    name: 集换式卡牌
-    facet: franchise
-    description: ''
-    aliases:
-    - 集换式卡牌
-    - 卡牌游戏
-    - 卡片游戏
-    - 宝可梦卡牌
-    - TCG
-    search_q: 集换式卡牌
-    is_broad: false
-    topics:
-    - slug: pokemon-tcg
-      title: 宝可梦集换式卡牌与Creatures造物工艺
-      url: /topics/pokemon-tcg/
-    post_count: 163
-    sample_posts:
-    - title: 【2001～2002年】迈向GBA时代：时拉比、拉帝亚斯与拉帝欧斯、《红宝石·蓝宝石》
-      url: /翻译/interview-dengeki-30th-ep08-2001-2002-celebi-mini-rs/
-      year: '2026'
-    - title: 第2回 【1996年 后篇】初代《红·绿》与幻之宝可梦梦幻
-      url: /翻译/interview-dengeki-30th-ep02-1996-part2/
       year: '2026'
   - id: anime
     name: 电视动画
@@ -10349,7 +10349,7 @@ concept_facets:
     - slug: media-mix-anime
       title: 媒介混合与动画电影叙事学
       url: /topics/media-mix-anime/
-    post_count: 120
+    post_count: 153
     sample_posts:
     - title: 与宝可梦同行的30年 第16回：从3DS《究极之日·究极之月》迈入Switch《剑·盾》时代
       url: /翻译/interview-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/
@@ -10369,7 +10369,7 @@ concept_facets:
     search_q: 剧场版
     is_broad: false
     topics: []
-    post_count: 134
+    post_count: 156
     sample_posts:
     - title: 与宝可梦同行的30年 第16回：从3DS《究极之日·究极之月》迈入Switch《剑·盾》时代
       url: /翻译/interview-dengeki-30th-ep16-2017-2020-usum-lgpe-swsh/
@@ -10388,7 +10388,7 @@ concept_facets:
     search_q: 漫画
     is_broad: false
     topics: []
-    post_count: 110
+    post_count: 123
     sample_posts:
     - title: 编辑的才能是做普通人
       url: /访谈翻译/翻译/访谈整理/interview-hobonichi-2021-kubo/
@@ -10408,7 +10408,7 @@ concept_facets:
     search_q: 手机应用
     is_broad: false
     topics: []
-    post_count: 90
+    post_count: 114
     sample_posts:
     - title: 星野正昭谈手机版与PJCS2026
       url: /访谈翻译/翻译/访谈整理/interview-famitsu-2026-champions-hoshino-2/
@@ -10428,7 +10428,7 @@ concept_facets:
     search_q: 音乐剧与演出
     is_broad: false
     topics: []
-    post_count: 68
+    post_count: 73
     sample_posts:
     - title: Fami通.com 2026：PokéMiku Live! 企划团队复盘与全 27 曲演出秘话
       url: /访谈翻译/翻译/媒体专访/interview-famitsu-2026-project-voltage-live-retrospective/
@@ -10448,7 +10448,7 @@ concept_facets:
     search_q: 外传作品
     is_broad: false
     topics: []
-    post_count: 30
+    post_count: 37
     sample_posts:
     - title: Famitsu 专访《名侦探皮卡丘 归来》：石原恒和×阵内弘之——大叔皮卡丘是“会说人类语言的宝可梦”的终点，兼谈《赤·绿》诞生秘话与《Pokémon Sleep》
       url: /访谈/主创对话/interview-famitsu-detective-pikachu-returns-ishihara-jinnai/
@@ -10468,7 +10468,7 @@ concept_facets:
     search_q: 设定统一
     is_broad: false
     topics: []
-    post_count: 3
+    post_count: 6
     sample_posts:
     - title: 『宝可梦传说 Z-A』PV2逐帧分析
       url: /长文分析/宝可梦友会/za-pv2-frame-analysis/

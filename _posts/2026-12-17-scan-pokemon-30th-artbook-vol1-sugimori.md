@@ -8,6 +8,15 @@ date: 2026-12-17
 date_note: 官方发售日为2026年12月18日（全3册同时发售）；本站于2026年12月17日据先行取得的实体书收录。
 era_skin: 2026
 featured_image: /assets/img/interviews/pokemon-30th-artbook-2026/book1-cover.webp
+series:
+  key: pokemon-30th-visual-artbook-2026
+  title: 宝可梦30周年视觉艺术设定集 卷末特别专访
+  title_en: Pokémon 30th Visual Art Book — Special Interviews
+  unit: 册
+  unit_en: Book
+  order: 1
+  short: "BOOK 1 · 杉森建谈宝可梦设计的源流"
+  short_en: "Book 1 · Ken Sugimori on the Origins of Pokémon Design"
 categories:
 - 访谈翻译
 - 开发者访谈

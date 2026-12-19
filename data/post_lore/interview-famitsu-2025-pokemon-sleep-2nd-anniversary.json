@@ -1,0 +1,651 @@
+{
+ "id": "interview-famitsu-2025-pokemon-sleep-2nd-anniversary",
+ "stem": "2025-11-13-interview-famitsu-2025-pokemon-sleep-2nd-anniversary",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 93
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "嘟嘟利",
+    "ndex": 85,
+    "seg": [
+     28
+    ],
+    "as": [
+     "嘟嘟利"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨沼怪",
+    "ndex": 260,
+    "seg": [
+     27
+    ],
+    "as": [
+     "巨沼怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大颚蚁",
+    "ndex": 328,
+    "seg": [
+     22
+    ],
+    "as": [
+     "大颚蚁"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "宝贝龙",
+    "ndex": 371,
+    "seg": [
+     22
+    ],
+    "as": [
+     "宝贝龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "帕路奇亚",
+    "ndex": 484,
+    "seg": [
+     8
+    ],
+    "as": [
+     "帕路奇亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "克雷色利亚",
+    "ndex": 488,
+    "seg": [
+     5,
+     22
+    ],
+    "as": [
+     "克雷色利亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "达克莱伊",
+    "ndex": 491,
+    "seg": [
+     4,
+     5,
+     8,
+     11,
+     12,
+     22
+    ],
+    "as": [
+     "达克莱伊"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "梦梦蚀",
+    "ndex": 518,
+    "seg": [
+     26
+    ],
+    "as": [
+     "梦梦蚀"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "石居蟹",
+    "ndex": 557,
+    "seg": [
+     22
+    ],
+    "as": [
+     "石居蟹"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "新叶喵",
+    "ndex": 906,
+    "seg": [
+     29
+    ],
+    "as": [
+     "新叶喵"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "Pokémon Sleep",
+    "slug": "sleep",
+    "seg": [
+     0,
+     6,
+     7,
+     9,
+     15,
+     17
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 朱·紫",
+    "slug": "scarlet-violet",
+    "seg": [
+     55,
+     56,
+     57
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon Champions",
+    "slug": "champions",
+    "seg": [
+     52
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon HOME",
+    "slug": null,
+    "seg": [
+     52
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "ファミ通",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     5,
+     8,
+     10,
+     12,
+     14,
+     16
+    ]
+   },
+   {
+    "name": "藤井亚未",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     6,
+     7,
+     9,
+     15,
+     17,
+     20
+    ]
+   },
+   {
+    "name": "宫原佑辅",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     11,
+     13,
+     28,
+     39,
+     56,
+     72
+    ]
+   },
+   {
+    "name": "小泽菜朋",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     18,
+     24,
+     27,
+     59,
+     61,
+     62
+    ]
+   },
+   {
+    "name": "高草真生",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     19,
+     26,
+     35,
+     36,
+     41,
+     43
+    ]
+   },
+   {
+    "name": "宇都宫崇人",
+    "slug": "utsunomiya-takato",
+    "role": "mentioned",
+    "seg": [
+     35
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "智能手机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     7
+    ],
+    "as": [
+     "BGM"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     7
+    ],
+    "as": [
+     "指导"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     8
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     8,
+     90
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-cycle",
+    "name": "开发周期",
+    "facet": "process",
+    "seg": [
+     10,
+     19,
+     78
+    ],
+    "as": [
+     "开发阶段",
+     "工期"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     11,
+     52
+    ],
+    "as": [
+     "联动",
+     "携手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     11
+    ],
+    "as": [
+     "服务器"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     11
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     11
+    ],
+    "as": [
+     "协作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     13
+    ],
+    "as": [
+     "门槛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     15
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     15
+    ],
+    "as": [
+     "升级"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     16,
+     65,
+     69,
+     78,
+     80,
+     89
+    ],
+    "as": [
+     "打磨",
+     "品质"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     22,
+     26
+    ],
+    "as": [
+     "生态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     43
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "outsourcing",
+    "name": "外包与协力",
+    "facet": "process",
+    "seg": [
+     55
+    ],
+    "as": [
+     "委托开发"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     59,
+     62,
+     63,
+     64
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     59
+    ],
+    "as": [
+     "社内"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     60,
+     71
+    ],
+    "as": [
+     "招聘"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     61
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     63,
+     68,
+     69
+    ],
+    "as": [
+     "草图",
+     "手绘"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     64
+    ],
+    "as": [
+     "周边商品"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     68
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     68
+    ],
+    "as": [
+     "分镜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     68
+    ],
+    "as": [
+     "脚本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     71
+    ],
+    "as": [
+     "平衡调整"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     76
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "team-size",
+    "name": "团队规模",
+    "facet": "process",
+    "seg": [
+     77
+    ],
+    "as": [
+     "全公司"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "education",
+    "name": "教育与育儿",
+    "facet": "audience",
+    "seg": [
+     87
+    ],
+    "as": [
+     "教材"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     91
+    ],
+    "as": [
+     "家长"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

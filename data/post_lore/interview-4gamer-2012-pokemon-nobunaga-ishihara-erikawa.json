@@ -1,0 +1,335 @@
+{
+ "id": "interview-4gamer-2012-pokemon-nobunaga-ishihara-erikawa",
+ "stem": "2012-01-19-interview-4gamer-2012-pokemon-nobunaga-ishihara-erikawa",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 63
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     47
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "急冻鸟",
+    "ndex": 144,
+    "seg": [
+     51
+    ],
+    "as": [
+     "急冻鸟"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦+信长的野望",
+    "slug": "conquest",
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     12,
+     18
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "信长之野望",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     6,
+     8
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "战国无双",
+    "slug": null,
+    "seg": [
+     20,
+     32,
+     33,
+     42,
+     52,
+     53
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "襟川阳一",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     31,
+     40
+    ]
+   },
+   {
+    "name": "鲤沼久史",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     33,
+     41
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "speaker",
+    "seg": [
+     35,
+     37,
+     39
+    ]
+   },
+   {
+    "name": "南明奈",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     45,
+     47,
+     49,
+     51,
+     53,
+     55
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     3
+    ],
+    "as": [
+     "试玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     4
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     5
+    ],
+    "as": [
+     "一起做"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     10,
+     40,
+     61
+    ],
+    "as": [
+     "简单易懂",
+     "第一次接触",
+     "易上手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     17
+    ],
+    "as": [
+     "升级"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     17,
+     27
+    ],
+    "as": [
+     "道馆",
+     "通关"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     20,
+     53
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     21
+    ],
+    "as": [
+     "回合"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     27
+    ],
+    "as": [
+     "容量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     27
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     31
+    ],
+    "as": [
+     "培养"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     34
+    ],
+    "as": [
+     "小孩子"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     40
+    ],
+    "as": [
+     "亲子"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     40
+    ],
+    "as": [
+     "通信对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     48
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     48,
+     49
+    ],
+    "as": [
+     "配音",
+     "声优"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

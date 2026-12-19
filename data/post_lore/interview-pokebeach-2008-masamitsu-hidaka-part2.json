@@ -1,0 +1,342 @@
+{
+ "id": "interview-pokebeach-2008-masamitsu-hidaka-part2",
+ "stem": "2008-07-04-interview-pokebeach-2008-masamitsu-hidaka-part2",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 32
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "巴大蝶",
+    "ndex": 12,
+    "seg": [
+     19
+    ],
+    "as": [
+     "巴大蝶"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大比鸟",
+    "ndex": 18,
+    "seg": [
+     19
+    ],
+    "as": [
+     "大比鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     30
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "勇基拉",
+    "ndex": 64,
+    "seg": [
+     20
+    ],
+    "as": [
+     "勇基拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "迷唇姐",
+    "ndex": 124,
+    "seg": [
+     11
+    ],
+    "as": [
+     "迷唇姐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "时拉比",
+    "ndex": 251,
+    "seg": [
+     5,
+     6
+    ],
+    "as": [
+     "时拉比"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "波加曼",
+    "ndex": 393,
+    "seg": [
+     18
+    ],
+    "as": [
+     "波加曼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "阿尔宙斯",
+    "ndex": 493,
+    "seg": [
+     29
+    ],
+    "as": [
+     "阿尔宙斯"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦剧场版：时拉比 穿梭时空的相遇",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "日高政光",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "小智",
+    "slug": "xiao-zhi",
+    "role": "mentioned",
+    "seg": [
+     5,
+     6,
+     12,
+     13,
+     18,
+     30
+    ],
+    "kind": "character"
+   },
+   {
+    "name": "小刚",
+    "slug": "xiao-gang",
+    "role": "mentioned",
+    "seg": [
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "kind": "character"
+   },
+   {
+    "name": "小遥",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     13
+    ]
+   },
+   {
+    "name": "时拉比",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     5,
+     6
+    ]
+   },
+   {
+    "name": "库尔特",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     6
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     1,
+     8,
+     16
+    ],
+    "as": [
+     "分镜",
+     "每集"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "community",
+    "name": "玩家社群",
+    "facet": "audience",
+    "seg": [
+     1,
+     2
+    ],
+    "as": [
+     "论坛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     5,
+     6,
+     17,
+     19
+    ],
+    "as": [
+     "编剧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "debugging",
+    "name": "调试与除错",
+    "facet": "tech",
+    "seg": [
+     6
+    ],
+    "as": [
+     "漏洞"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     6
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     8,
+     16,
+     24,
+     25
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     21,
+     22,
+     23
+    ],
+    "as": [
+     "反派"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     25,
+     28
+    ],
+    "as": [
+     "背景音乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "spinoff",
+    "name": "外传作品",
+    "facet": "franchise",
+    "seg": [
+     27
+    ],
+    "as": [
+     "外传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     28
+    ],
+    "as": [
+     "创作音乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     30
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     31
+    ],
+    "as": [
+     "同人"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

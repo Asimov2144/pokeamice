@@ -179,6 +179,7 @@ kept on the turns even though the presentation around them is new.
   0.92rem and hid every original toggle before this was removed.
 {%- endcomment -%}
 <main class="ed ed--form-{{ interview_template }}{% if is_technical %} ed--technical{% endif %}{% if is_scan %} ed--scan{% endif %}" role="main" data-parallel-translation data-view="{{ default_view }}" data-era-skin="{{ era_skin }}" data-source-kind="{{ source_kind }}" data-interview-template="{{ interview_template }}"{% if items.size == 0 %} data-prose-only{% endif %}{% if en %} data-text-lang="zh"{% endif %}>
+  <script>(function(){try{var r=document.querySelector("[data-parallel-translation]");if(!r)return;var t=localStorage.getItem("pokeamiceReadingTheme")||"auto";if(t==="dark"||(t==="auto"&&document.body.classList.contains("theme-bg-black")))r.setAttribute("data-reading-theme","dark");else if(t==="paper"||t==="clean")r.setAttribute("data-reading-theme",t);}catch(e){}})();</script>
   {% if en %}{% include interview-text-lang.html part="early" %}{% endif %}
   {%- comment -%} where this piece sits: section › year › series or outlet {%- endcomment -%}
   {% if ja %}
@@ -342,6 +343,63 @@ kept on the turns even though the presentation around them is new.
       </figure>
     {% endif %}
 
+    {% if series_posts.size > 1 %}
+      <nav class="ed-series-top{% if en %} in-zh{% endif %}" aria-label="本系列篇章切换" data-pagefind-ignore>
+        <div class="ed-series-top__head">
+          <span class="ed-series-top__badge">系列 · 第 {{ series_index }} / {{ series_posts.size }} {{ series_unit | default: "章" }}</span>
+          {% if series_label != "" %}<strong class="ed-series-top__title">{{ series_label }}</strong>{% endif %}
+        </div>
+        {% if series_posts.size <= 6 %}
+          <ol class="ed-series-top__list">
+            {% for member in series_posts %}
+              {% assign m_short = member.series.short | default: member.display_title | default: member.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: series_label | strip %}
+              <li class="ed-series-top__item">
+                {% if member.url == page.url %}
+                  <span class="ed-series-top__pill is-current" aria-current="page"><b>0{{ forloop.index }}</b><span>{{ m_short }}</span></span>
+                {% else %}
+                  <a class="ed-series-top__pill" href="{{ member.url | relative_url }}"><b>0{{ forloop.index }}</b><span>{{ m_short }}</span></a>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ol>
+        {% else %}
+          <div class="ed-series-top__compact">
+            {% if series_prev %}<a class="ed-series-top__step" href="{{ series_prev.url | relative_url }}" rel="prev">← 上一{{ series_unit | default: "章" }}</a>{% endif %}
+            <a class="ed-series-top__step ed-series-top__step--all" href="#ed-series-list">查看全部 {{ series_posts.size }} {{ series_unit | default: "章" }}目录 ↓</a>
+            {% if series_next %}<a class="ed-series-top__step" href="{{ series_next.url | relative_url }}" rel="next">下一{{ series_unit | default: "章" }} →</a>{% endif %}
+          </div>
+        {% endif %}
+      </nav>
+      {% if en %}
+      <nav class="ed-series-top in-en" lang="en" aria-label="Series navigation" data-pagefind-ignore>
+        <div class="ed-series-top__head">
+          <span class="ed-series-top__badge">Series · {{ series_unit_en | default: "Part" }} {{ series_index }} of {{ series_posts.size }}</span>
+          {% if series_label_en != "" %}<strong class="ed-series-top__title">{{ series_label_en }}</strong>{% endif %}
+        </div>
+        {% if series_posts.size <= 6 %}
+          <ol class="ed-series-top__list">
+            {% for member in series_posts %}
+              {% assign m_short_en = member.series.short_en | default: member.english.title | default: member.series.short | default: member.display_title | default: member.title %}
+              <li class="ed-series-top__item">
+                {% if member.url == page.url %}
+                  <span class="ed-series-top__pill is-current" aria-current="page"><b>0{{ forloop.index }}</b><span>{{ m_short_en }}</span></span>
+                {% else %}
+                  <a class="ed-series-top__pill" href="{{ member.url | relative_url }}{% if member.english %}?lang=en{% endif %}"><b>0{{ forloop.index }}</b><span>{{ m_short_en }}</span></a>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ol>
+        {% else %}
+          <div class="ed-series-top__compact">
+            {% if series_prev %}<a class="ed-series-top__step" href="{{ series_prev.url | relative_url }}{% if series_prev.english %}?lang=en{% endif %}" rel="prev">← Previous {{ series_unit_en | default: "part" | downcase }}</a>{% endif %}
+            <a class="ed-series-top__step ed-series-top__step--all" href="#ed-series-list-en">All {{ series_posts.size }} {{ series_unit_en | default: "part" | downcase }}s ↓</a>
+            {% if series_next %}<a class="ed-series-top__step" href="{{ series_next.url | relative_url }}{% if series_next.english %}?lang=en{% endif %}" rel="next">Next {{ series_unit_en | default: "part" | downcase }} →</a>{% endif %}
+          </div>
+        {% endif %}
+      </nav>
+      {% endif %}
+    {% endif %}
+    {% include interview-media-player.html %}
     {% include interview-topic-nav.html %}
     {% if topic_count < 2 and contents.size >= 6 %}
       <details class="ed-contents" data-pagefind-ignore>
@@ -494,9 +552,9 @@ kept on the turns even though the presentation around them is new.
               <span class="ed-chapter__num">{% if chapter < 10 %}0{% endif %}{{ chapter }}</span>
               {% if item.chapter %}<h2 class="ed-chapter__title">{{ item.chapter | bi: item.chapter_en }}</h2>{% endif %}
             </header>
-            <div class="ed-turn ed-turn--question parallel-text__block has-speaker speaker-is-question" id="segment-{{ forloop.index }}" data-speaker="{{ item.speaker | default: interviewer_label | escape }}">
+            <div class="ed-turn ed-turn--question parallel-text__block has-speaker speaker-is-question" id="segment-{{ forloop.index }}" data-speaker="{{ item.speaker | default: interviewer_label | escape }}"{% if item.timestamp %} data-timestamp="{{ item.timestamp | escape }}"{% endif %}>
               {% assign who_zh = item.speaker | default: interviewer_label %}{% assign who_en = who_zh | speaker_en: en %}
-              <p class="ed-turn__who">{{ who_zh | bi: who_en }}</p>
+              <p class="ed-turn__who">{{ who_zh | bi: who_en }}{% if item.timestamp %}<button type="button" class="ed-ts-chip" data-media-seek="{{ item.timestamp | escape }}" data-segment-id="segment-{{ forloop.index }}" title="跳转至时间轴 {{ item.timestamp }}" data-pagefind-ignore>⏱ {{ item.timestamp }}</button>{% endif %}</p>
               <div class="ed-turn__text parallel-text__pair">
                 {% assign seg_lang = item.original_lang | default: original_lang %}
                 <details class="parallel-text__cell parallel-text__cell--original"{% if seg_lang != "" %} lang="{{ seg_lang }}"{% endif %}>
@@ -521,7 +579,7 @@ kept on the turns even though the presentation around them is new.
           {% if is_commentary %}{% assign is_answer = false %}{% endif %}
           {% assign classes = "ed-turn parallel-text__block" %}
           {% if is_answer %}{% assign classes = classes | append: " ed-turn--answer has-speaker speaker-is-guest" %}{% endif %}
-          {% if is_answer and forloop.index0 > 0 %}
+          {% if is_answer and forloop.index0 > 0 and item.timestamp == nil %}
             {% assign previous_index = forloop.index0 | minus: 1 %}{% assign previous_item = items[previous_index] %}
             {% if previous_item.role == "answer" and previous_item.speaker == item.speaker %}{% assign classes = classes | append: " ed-turn--continuation" %}{% endif %}
           {% endif %}
@@ -531,8 +589,8 @@ kept on the turns even though the presentation around them is new.
           {% if lead_done == false and is_answer == false and is_commentary == false and item.byline != true and chapter == 0 %}
             {% assign classes = classes | append: " ed-lead" %}{% assign lead_done = true %}
           {% endif %}
-          <div class="{{ classes }}" id="segment-{{ forloop.index }}"{% if item.speaker %} data-speaker="{{ item.speaker | escape }}"{% endif %}>
-            {% if is_commentary %}<p class="ed-turn__who">{% if item.speaker %}{{ item.speaker }} · {% endif %}作者解说</p>{% elsif item.speaker %}{% assign who_en = item.speaker | speaker_en: en %}<p class="ed-turn__who">{{ item.speaker | bi: who_en }}</p>{% endif %}
+          <div class="{{ classes }}" id="segment-{{ forloop.index }}"{% if item.speaker %} data-speaker="{{ item.speaker | escape }}"{% endif %}{% if item.timestamp %} data-timestamp="{{ item.timestamp | escape }}"{% endif %}>
+            {% if is_commentary %}<p class="ed-turn__who">{% if item.speaker %}{{ item.speaker }} · {% endif %}作者解说{% if item.timestamp %}<button type="button" class="ed-ts-chip" data-media-seek="{{ item.timestamp | escape }}" data-segment-id="segment-{{ forloop.index }}" title="跳转至时间轴 {{ item.timestamp }}" data-pagefind-ignore>⏱ {{ item.timestamp }}</button>{% endif %}</p>{% elsif item.speaker %}{% assign who_en = item.speaker | speaker_en: en %}<p class="ed-turn__who">{{ item.speaker | bi: who_en }}{% if item.timestamp %}<button type="button" class="ed-ts-chip" data-media-seek="{{ item.timestamp | escape }}" data-segment-id="segment-{{ forloop.index }}" title="跳转至时间轴 {{ item.timestamp }}" data-pagefind-ignore>⏱ {{ item.timestamp }}</button>{% endif %}</p>{% elsif item.timestamp %}<p class="ed-turn__who"><button type="button" class="ed-ts-chip" data-media-seek="{{ item.timestamp | escape }}" data-segment-id="segment-{{ forloop.index }}" title="跳转至时间轴 {{ item.timestamp }}" data-pagefind-ignore>⏱ {{ item.timestamp }}</button></p>{% endif %}
             <div class="ed-turn__text parallel-text__pair">
               {% assign seg_lang = item.original_lang | default: original_lang %}
               {% assign orig_rendered = item.original | markdownify %}
@@ -585,21 +643,38 @@ kept on the turns even though the presentation around them is new.
 
     {%- comment -%} One chapter of several: where the reader goes next, before anything else. {%- endcomment -%}
     {% if series_posts.size > 1 %}
-      <nav class="ed-series-nav" aria-label="本系列">
+      <nav class="ed-series-nav{% if en %} in-zh{% endif %}" aria-label="本系列" data-pagefind-ignore>
         {% if series_prev %}
           <a class="ed-series-nav__link ed-series-nav__link--prev" href="{{ series_prev.url | relative_url }}" rel="prev">
             <span class="ed-series-nav__label">← 上一{{ series_unit | default: "章" }}</span>
-            <span class="ed-series-nav__title">{{ series_prev.display_title | default: series_prev.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: series_label | strip }}</span>
+            <span class="ed-series-nav__title">{{ series_prev.series.short | default: series_prev.display_title | default: series_prev.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: series_label | strip }}</span>
           </a>
         {% else %}<span class="ed-series-nav__spacer"></span>{% endif %}
         <span class="ed-series-nav__pos">第 {{ series_index }} / {{ series_posts.size }} {{ series_unit | default: "章" }}</span>
         {% if series_next %}
           <a class="ed-series-nav__link ed-series-nav__link--next" href="{{ series_next.url | relative_url }}" rel="next">
             <span class="ed-series-nav__label">下一{{ series_unit | default: "章" }} →</span>
-            <span class="ed-series-nav__title">{{ series_next.display_title | default: series_next.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: series_label | strip }}</span>
+            <span class="ed-series-nav__title">{{ series_next.series.short | default: series_next.display_title | default: series_next.title | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: series_label | strip }}</span>
           </a>
         {% else %}<span class="ed-series-nav__spacer"></span>{% endif %}
       </nav>
+      {% if en %}
+      <nav class="ed-series-nav in-en" lang="en" aria-label="Series navigation" data-pagefind-ignore>
+        {% if series_prev %}
+          <a class="ed-series-nav__link ed-series-nav__link--prev" href="{{ series_prev.url | relative_url }}{% if series_prev.english %}?lang=en{% endif %}" rel="prev">
+            <span class="ed-series-nav__label">← Previous {{ series_unit_en | default: "part" | downcase }}</span>
+            <span class="ed-series-nav__title">{{ series_prev.series.short_en | default: series_prev.english.title | default: series_prev.series.short | default: series_prev.display_title | default: series_prev.title }}</span>
+          </a>
+        {% else %}<span class="ed-series-nav__spacer"></span>{% endif %}
+        <span class="ed-series-nav__pos">{{ series_unit_en | default: "Part" }} {{ series_index }} of {{ series_posts.size }}</span>
+        {% if series_next %}
+          <a class="ed-series-nav__link ed-series-nav__link--next" href="{{ series_next.url | relative_url }}{% if series_next.english %}?lang=en{% endif %}" rel="next">
+            <span class="ed-series-nav__label">Next {{ series_unit_en | default: "part" | downcase }} →</span>
+            <span class="ed-series-nav__title">{{ series_next.series.short_en | default: series_next.english.title | default: series_next.series.short | default: series_next.display_title | default: series_next.title }}</span>
+          </a>
+        {% else %}<span class="ed-series-nav__spacer"></span>{% endif %}
+      </nav>
+      {% endif %}
     {% endif %}
 
     {%- comment -%} Epilogue: the editor's framing, after the interview rather than in front of it. A technical feature already led with its summary. {%- endcomment -%}

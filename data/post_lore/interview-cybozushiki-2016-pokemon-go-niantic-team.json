@@ -1,0 +1,445 @@
+{
+ "id": "interview-cybozushiki-2016-pokemon-go-niantic-team",
+ "stem": "2016-11-14-interview-cybozushiki-2016-pokemon-go-niantic-team",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 51
+ },
+ "facets": {
+  "pokemon": [],
+  "works": [
+   {
+    "name": "Pokémon GO",
+    "slug": null,
+    "seg": [
+     2,
+     4,
+     6,
+     18,
+     20,
+     21
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Google Maps: Pokémon Challenge",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "Ingress",
+    "slug": null,
+    "seg": [
+     11,
+     15,
+     20,
+     33,
+     45
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "村井説人",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     7,
+     11,
+     16,
+     20,
+     22
+    ]
+   },
+   {
+    "name": "須賀健人",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     8,
+     10,
+     23
+    ]
+   },
+   {
+    "name": "遠藤憲司",
+    "slug": "endo-kenji",
+    "role": "speaker",
+    "seg": [
+     12,
+     15,
+     18,
+     21
+    ],
+    "kind": "staff"
+   },
+   {
+    "name": "远藤宪司",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     24,
+     26,
+     31,
+     32,
+     35,
+     46
+    ]
+   },
+   {
+    "name": "村井说人",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     25,
+     27,
+     33,
+     37,
+     42,
+     44
+    ]
+   },
+   {
+    "name": "增田顺一",
+    "slug": "masuda-junichi",
+    "role": "speaker",
+    "seg": [
+     30,
+     36,
+     40
+    ]
+   },
+   {
+    "name": "须贺健人",
+    "slug": "xu-he-jian-ren",
+    "role": "speaker",
+    "seg": [
+     41
+    ]
+   },
+   {
+    "name": "野村達雄",
+    "slug": "nomura-tatsuo",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "ジョン・ハンケ",
+    "slug": null,
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "川島優志",
+    "slug": "kawashima-masashi",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "宇都宮崇人",
+    "slug": "utsunomiya-takato",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "増田順一",
+    "slug": "masuda-junichi",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "江上周作",
+    "slug": "egami-shusaku",
+    "role": "mentioned",
+    "seg": [
+     16
+    ]
+   },
+   {
+    "name": "小川慧",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     18
+    ]
+   },
+   {
+    "name": "吉川佳一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     18
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     4,
+     7,
+     11,
+     41,
+     42
+    ],
+    "as": [
+     "智能手机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     4,
+     6
+    ],
+    "as": [
+     "社会现象",
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     4,
+     8,
+     46,
+     50
+    ],
+    "as": [
+     "团队合作",
+     "一起做",
+     "协作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     9,
+     16
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "programming",
+    "name": "程序实现",
+    "facet": "tech",
+    "seg": [
+     12
+    ],
+    "as": [
+     "编程"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     14
+    ],
+    "as": [
+     "提案"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     15
+    ],
+    "as": [
+     "门槛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     15,
+     31
+    ],
+    "as": [
+     "公司内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     18
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     22
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     30
+    ],
+    "as": [
+     "系列最新作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "debugging",
+    "name": "调试与除错",
+    "facet": "tech",
+    "seg": [
+     31
+    ],
+    "as": [
+     "调试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     31,
+     32,
+     33
+    ],
+    "as": [
+     "测试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     33,
+     46
+    ],
+    "as": [
+     "家庭",
+     "亲子"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     42
+    ],
+    "as": [
+     "服务器"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     45
+    ],
+    "as": [
+     "儿童"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     45
+    ],
+    "as": [
+     "培养"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     46
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "distribution-gift",
+    "name": "配信与赠送",
+    "facet": "system",
+    "seg": [
+     50
+    ],
+    "as": [
+     "分发"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

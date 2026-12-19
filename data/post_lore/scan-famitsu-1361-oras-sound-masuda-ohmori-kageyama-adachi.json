@@ -1,0 +1,336 @@
+{
+ "id": "scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi",
+ "stem": "2014-12-25-scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 53
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "雷吉洛克",
+    "ndex": 377,
+    "seg": [
+     12
+    ],
+    "as": [
+     "雷吉洛克"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉艾斯",
+    "ndex": 378,
+    "seg": [
+     12
+    ],
+    "as": [
+     "雷吉艾斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷吉斯奇鲁",
+    "ndex": 379,
+    "seg": [
+     12
+    ],
+    "as": [
+     "雷吉斯奇鲁"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盖欧卡",
+    "ndex": 382,
+    "seg": [
+     20,
+     22
+    ],
+    "as": [
+     "盖欧卡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "固拉多",
+    "ndex": 383,
+    "seg": [
+     20,
+     22
+    ],
+    "as": [
+     "固拉多"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "代欧奇希斯",
+    "ndex": 386,
+    "seg": [
+     12
+    ],
+    "as": [
+     "代欧奇希斯"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
+    "slug": "oras",
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红宝石·蓝宝石",
+    "slug": "ruby-sapphire",
+    "seg": [
+     3,
+     8,
+     18
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 X·Y",
+    "slug": "x-y",
+    "seg": [
+     15,
+     24
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "增田",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     3,
+     11,
+     14,
+     28,
+     41,
+     44
+    ]
+   },
+   {
+    "name": "大森",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     4,
+     8,
+     20,
+     22,
+     24,
+     37
+    ]
+   },
+   {
+    "name": "景山",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     5,
+     7,
+     12,
+     16,
+     18,
+     25
+    ]
+   },
+   {
+    "name": "足立",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     6,
+     10,
+     26,
+     48,
+     51
+    ]
+   },
+   {
+    "name": "增田顺一",
+    "slug": "masuda-junichi",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "大森滋",
+    "slug": "ohmori-shigeru",
+    "role": "mentioned",
+    "seg": []
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     0,
+     16
+    ],
+    "as": [
+     "系列最新作",
+     "完全新作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sound-hardware",
+    "name": "音源与机能",
+    "facet": "audio",
+    "seg": [
+     4,
+     6,
+     7,
+     12,
+     13,
+     33
+    ],
+    "as": [
+     "音源"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     5,
+     6,
+     26,
+     28,
+     46,
+     48
+    ],
+    "as": [
+     "编曲",
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     18,
+     26,
+     38,
+     42
+    ],
+    "as": [
+     "BGM",
+     "主题曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     24,
+     25,
+     30,
+     32
+    ],
+    "as": [
+     "音效"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "ui-operation",
+    "name": "界面与操作",
+    "facet": "system",
+    "seg": [
+     24
+    ],
+    "as": [
+     "菜单"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     33,
+     38,
+     41,
+     42,
+     52
+    ],
+    "as": [
+     "内存",
+     "容量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     36,
+     42
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     37
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     43
+    ],
+    "as": [
+     "完成度"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

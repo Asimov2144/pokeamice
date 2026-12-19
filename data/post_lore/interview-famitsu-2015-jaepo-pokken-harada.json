@@ -1,0 +1,205 @@
+{
+ "id": "interview-famitsu-2015-jaepo-pokken-harada",
+ "stem": "2015-02-14-interview-famitsu-2015-jaepo-pokken-harada",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 10
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0,
+     1,
+     5,
+     8
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙奈朵",
+    "ndex": 282,
+    "seg": [
+     5
+    ],
+    "as": [
+     "沙奈朵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "路卡利欧",
+    "ndex": 448,
+    "seg": [
+     5
+    ],
+    "as": [
+     "路卡利欧"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可拳 POKKÉN TOURNAMENT",
+    "slug": "pokken-tournament",
+    "seg": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "铁拳",
+    "slug": null,
+    "seg": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "太鼓达人",
+    "slug": null,
+    "seg": [
+     6
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "铁拳7",
+    "slug": null,
+    "seg": [
+     9
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "原田胜弘",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     1,
+     5,
+     8
+    ]
+   },
+   {
+    "name": "星野正昭",
+    "slug": "hoshino-masaaki",
+    "role": "mentioned",
+    "seg": [
+     5,
+     8
+    ],
+    "kind": "staff"
+   },
+   {
+    "name": "椿姫彩菜",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": []
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     6
+    ],
+    "as": [
+     "易上手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     6
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     6
+    ],
+    "as": [
+     "提案"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     9
+    ],
+    "as": [
+     "在线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     9
+    ],
+    "as": [
+     "年龄层"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

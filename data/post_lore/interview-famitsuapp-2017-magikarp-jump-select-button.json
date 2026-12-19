@@ -1,0 +1,368 @@
+{
+ "id": "interview-famitsuapp-2017-magikarp-jump-select-button",
+ "stem": "2017-06-28-interview-famitsuapp-2017-magikarp-jump-select-button",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 61
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "比比鸟",
+    "ndex": 17,
+    "seg": [
+     51
+    ],
+    "as": [
+     "比比鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     30,
+     45
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鲤鱼王",
+    "ndex": 129,
+    "seg": [
+     5,
+     10,
+     12,
+     13,
+     14,
+     16
+    ],
+    "as": [
+     "鲤鱼王"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "卡比兽",
+    "ndex": 143,
+    "seg": [
+     30
+    ],
+    "as": [
+     "卡比兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "丑丑鱼",
+    "ndex": 349,
+    "seg": [
+     30
+    ],
+    "as": [
+     "丑丑鱼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛纳霏",
+    "ndex": 490,
+    "seg": [
+     30
+    ],
+    "as": [
+     "玛纳霏"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "跳跃吧！鲤鱼王",
+    "slug": "magikarp-jump",
+    "seg": [
+     5,
+     37,
+     41,
+     47,
+     60
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "活下去！翻车鱼",
+    "slug": null,
+    "seg": [
+     6,
+     36
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "中畑",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     5,
+     39
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     11,
+     12,
+     18,
+     19,
+     22,
+     23
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     12,
+     15,
+     16,
+     21,
+     56
+    ],
+    "as": [
+     "培养"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     13,
+     26,
+     28,
+     33
+    ],
+    "as": [
+     "随机",
+     "运气"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     28,
+     47,
+     48,
+     49
+    ],
+    "as": [
+     "测试",
+     "试玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     31
+    ],
+    "as": [
+     "通关"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "competitive",
+    "name": "竞技与官方大赛",
+    "facet": "system",
+    "seg": [
+     40
+    ],
+    "as": [
+     "对战大会"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dev-cycle",
+    "name": "开发周期",
+    "facet": "process",
+    "seg": [
+     41,
+     42
+    ],
+    "as": [
+     "开发周期"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     42
+    ],
+    "as": [
+     "容量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     42
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     42
+    ],
+    "as": [
+     "服务器"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     43,
+     45
+    ],
+    "as": [
+     "提案",
+     "企划书"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     44
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "community",
+    "name": "玩家社群",
+    "facet": "audience",
+    "seg": [
+     51
+    ],
+    "as": [
+     "社交网络"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     53
+    ],
+    "as": [
+     "小孩子"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     53
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     55
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     56
+    ],
+    "as": [
+     "大主题"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [],
+    "as": [
+     "手机游戏"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

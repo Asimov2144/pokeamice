@@ -9,11 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>The Pokémon Company（株式会社宝可梦）</h2>
-    <span>82 篇文章 · 2026 / 2025 / 2024 / 2023 / 2022 / 2021 / 2020 / 2018 / 2017 / 2016 / 2015 / 2014 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2005 / 2004 / 2002</span>
+    <span>83 篇文章 · 2026 / 2025 / 2024 / 2023 / 2022 / 2021 / 2020 / 2018 / 2017 / 2016 / 2015 / 2014 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2005 / 2004 / 2002</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
-    
+
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -170,12 +170,6 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2021 · interview_translation · Pokémon Fossil Museum ポケモン化石博物館／INTERVIEW 相場大佑｜化石とカセキをつなぐ</p>
-  <h3><a href="/访谈翻译/翻译/媒体专访/scan-switch-2021-aiba-daisuke-fossil-museum/">SWITCH 2021年11月号“宝可梦化石博物馆”特辑与相场大佑专访：连接现实化石与宝可梦化石</a></h3>
-  <span>SWITCH Vol.39 No.11（pp.040–055）“宝可梦化石博物馆”特辑与专访：三笠市立博物馆古生物学者相场大佑导览怪颚龙、护城龙、菊石兽、始祖小鸟与骨骼想象图，并详述全国巡展企划始末与展示理念。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2021 · interview_translation · ANIMATION POKÉTOON ポケトゥーン</p>
   <h3><a href="/访谈翻译/翻译/媒体专访/scan-switch-2021-poketoon-directors/">《SWITCH》2021年11月号 POKÉTOON 动画导演访谈特辑：七部短片的创意与表达</a></h3>
   <span>《SWITCH》25周年特辑（pp.064–071）刊载官方网络动画《POKÉTOON》导演访谈，井上卓、山元隼一、山下清悟、薮本和彦、川野达朗与平冈政展细述七部短片的美术风格、演出构思与制作幕后。</span>
@@ -185,6 +179,12 @@ search: false
   <p>2021 · interview_translation · SWITCH Vol.39 No.11（2021年11月号）特集 ポケモンミュージアム 2021「石原恒和 × 落合陽一 | エンターテインメントの未来」pp.076–079</p>
   <h3><a href="/访谈翻译/翻译/媒体专访/scan-switch-2021-ishihara-ochiai-future/">《SWITCH》宝可梦25周年特别对谈：石原恒和 × 落合阳一「娱乐的未来」</a></h3>
   <span>《SWITCH》宝可梦25周年特辑特别对谈（pp.076–079）：株式会社宝可梦社长石原恒和与媒体艺术家、筑波大学准教授落合阳一围绕筑波求学渊源、《红·绿》现实映射、《Pokémon GO》虚实交融、技术采用时机与疫情后娱乐变局展开对话。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2021 · interview_translation · Pokémon Fossil Museum ポケモン化石博物館／INTERVIEW 相場大佑｜化石とカセキをつなぐ</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/scan-switch-2021-aiba-daisuke-fossil-museum/">SWITCH 2021年11月号“宝可梦化石博物馆”特辑与相场大佑专访：连接现实化石与宝可梦化石</a></h3>
+  <span>SWITCH Vol.39 No.11（pp.040–055）“宝可梦化石博物馆”特辑与专访：三笠市立博物馆古生物学者相场大佑导览怪颚龙、护城龙、菊石兽、始祖小鸟与骨骼想象图，并详述全国巡展企划始末与展示理念。</span>
 </article>
 
 <article class="resource-network-card">
@@ -410,6 +410,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2011 · interview_translation · Nintendo Accion 220 Interview: &quot;Creating Pokemon is a responsibility&quot;</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-nintendoaccion-220-masuda-ibe-bw/">Nintendo Acción #220（2011）：增田顺一 × 井部真那谈《宝可梦 黑·白》——“创造宝可梦是一份责任”</a></h3>
+  <span>增田顺一与设计师井部真那在伦敦宣传《宝可梦 黑·白》期间接受西班牙杂志《Nintendo Acción》220（pp.30–31）专访，谈150只新宝可梦的百张草图流程、C装置、三打与轮盘对战及全球化三要素；已对照 Internet Archive 西语原刊核实页码及 p.31《与宝可梦同行15年》侧栏。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2010 · interview_translation · 日本ゲーム大賞2010 &gt; 受賞作品 &gt; 年間作品部門 — ポケットモンスター ハートゴールド・ソウルシルバー</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-cesa-2010-hgss-morimoto-award-comment/">日本游戏大赏 2010（CESA 官方页）：《宝可梦 心金·魂银》优秀奖评语与森本茂树感言</a></h3>
   <span>2010 年日本游戏大赏“年度作品部门”优秀奖官方获奖页全文译校。收录 CESA 评选委员会围绕“宝可梦计步器”与跨代玩家支持的获奖理由、作品介绍，以及总监森本茂树畅谈重制版“超规格体量”与众多新增要素的获奖感言。</span>
@@ -512,5 +518,5 @@ search: false
 </article>
 
   </section>
-  
+
 </section>

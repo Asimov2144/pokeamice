@@ -1,0 +1,250 @@
+{
+ "id": "interview-oricon-2023-matsumoto-rica-satoshi-26-years",
+ "stem": "2023-01-14-interview-oricon-2023-matsumoto-rica-satoshi-26-years",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 29
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0,
+     1,
+     2,
+     20,
+     25,
+     27
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 太阳·月亮",
+    "slug": "sun-moon",
+    "seg": [
+     12
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 旅途",
+    "slug": null,
+    "seg": [
+     0,
+     2,
+     21
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "剧场版 宝可梦 大家的故事",
+    "slug": null,
+    "seg": [
+     4
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "松本梨香",
+    "slug": "matsumoto-rica",
+    "role": "speaker",
+    "seg": [
+     5,
+     13,
+     17,
+     26
+    ]
+   },
+   {
+    "name": "山寺宏一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     8
+    ]
+   },
+   {
+    "name": "小野大辅",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     22
+    ]
+   },
+   {
+    "name": "铃村健一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     24
+    ]
+   },
+   {
+    "name": "大谷育江",
+    "slug": "otani-ikue",
+    "role": "mentioned",
+    "seg": [
+     20,
+     25,
+     27
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     0,
+     4,
+     6,
+     7,
+     10,
+     11
+    ],
+    "as": [
+     "声优",
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     4,
+     7,
+     8
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     6,
+     8,
+     9
+    ],
+    "as": [
+     "新人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     8,
+     9,
+     12
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     13
+    ],
+    "as": [
+     "家庭"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     16
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     18
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     20,
+     21,
+     26
+    ],
+    "as": [
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     27
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "programming",
+    "name": "程序实现",
+    "facet": "tech",
+    "seg": [],
+    "as": [
+     "汇编"
+    ],
+    "via": "title"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

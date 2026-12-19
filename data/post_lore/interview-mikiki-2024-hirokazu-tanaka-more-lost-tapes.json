@@ -1,0 +1,359 @@
+{
+ "id": "interview-mikiki-2024-hirokazu-tanaka-more-lost-tapes",
+ "stem": "2024-04-20-interview-mikiki-2024-hirokazu-tanaka-more-lost-tapes",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 67
+ },
+ "facets": {
+  "pokemon": [],
+  "works": [
+   {
+    "name": "目标是宝可梦大师",
+    "slug": null,
+    "seg": [
+     35,
+     42,
+     44,
+     45,
+     46,
+     50
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "More Lost Tapes",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     25,
+     53
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Lost Tapes",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     25,
+     53,
+     62
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "MOTHER",
+    "slug": null,
+    "seg": [
+     0,
+     23,
+     31,
+     32,
+     33,
+     36
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Dr. Mario",
+    "slug": null,
+    "seg": [
+     0,
+     23,
+     66
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "田中宏和",
+    "slug": "tanaka-hirokazu",
+    "role": "speaker",
+    "seg": [
+     4,
+     6,
+     8,
+     10,
+     13,
+     15
+    ]
+   },
+   {
+    "name": "佐藤優介",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     0,
+     44,
+     66
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     0,
+     4,
+     36,
+     42,
+     44,
+     45
+    ],
+    "as": [
+     "主题曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     0,
+     2,
+     9,
+     13,
+     14,
+     31
+    ],
+    "as": [
+     "作曲",
+     "编曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     0
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     3,
+     13
+    ],
+    "as": [
+     "学生时代",
+     "进公司"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sound-hardware",
+    "name": "音源与机能",
+    "facet": "audio",
+    "seg": [
+     11,
+     23
+    ],
+    "as": [
+     "和音",
+     "音源"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     13
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     13,
+     66
+    ],
+    "as": [
+     "音效"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     22
+    ],
+    "as": [
+     "随机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "programming",
+    "name": "程序实现",
+    "facet": "tech",
+    "seg": [
+     23
+    ],
+    "as": [
+     "编程"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "remake",
+    "name": "复刻与重制",
+    "facet": "process",
+    "seg": [
+     31
+    ],
+    "as": [
+     "复刻"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     31
+    ],
+    "as": [
+     "演唱会"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     42
+    ],
+    "as": [
+     "社会现象"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     43
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     45
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     46
+    ],
+    "as": [
+     "强度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     46
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     47,
+     50,
+     51
+    ],
+    "as": [
+     "劲敌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     50
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

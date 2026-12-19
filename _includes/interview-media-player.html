@@ -1,0 +1,148 @@
+{%- comment -%}
+  Timestamped Audio / Video Media Bar & Chapter Rail for broadcast, podcast,
+  video roundtable, and Nintendo Direct / Pokémon Presents developer interviews.
+
+  Activates automatically when:
+    1) `page.media` is declared in front matter, OR
+    2) Any item in `items` carries `item.timestamp` (e.g. "03:45" or "1:02:10").
+{%- endcomment -%}
+{%- assign m_cfg = page.media -%}
+{%- assign has_turn_ts = false -%}
+{%- for _it in items -%}
+  {%- if _it.timestamp and _it.timestamp != "" -%}
+    {%- assign has_turn_ts = true -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- if m_cfg or has_turn_ts -%}
+  {%- assign m_provider = m_cfg.provider | default: "" | downcase -%}
+  {%- assign m_yt = m_cfg.embed_id | default: m_cfg.youtube | default: "" -%}
+  {%- assign m_bvid = m_cfg.bvid | default: "" -%}
+  {%- assign m_src = m_cfg.src | default: "" -%}
+  {%- assign m_url = m_cfg.url | default: source_url | default: "" -%}
+  {%- if m_provider == "" -%}
+    {%- if m_yt != "" -%}{%- assign m_provider = "youtube" -%}
+    {%- elsif m_bvid != "" -%}{%- assign m_provider = "bilibili" -%}
+    {%- elsif m_src contains ".mp3" or m_src contains ".m4a" or m_src contains ".ogg" or m_src contains ".wav" -%}{%- assign m_provider = "audio" -%}
+    {%- elsif m_src != "" -%}{%- assign m_provider = "video" -%}
+    {%- else -%}{%- assign m_provider = "external" -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- if m_provider == "youtube" and m_url == "" and m_yt != "" -%}
+    {%- assign m_url = "https://www.youtube.com/watch?v=" | append: m_yt -%}
+  {%- elsif m_provider == "bilibili" and m_url == "" and m_bvid != "" -%}
+    {%- assign m_url = "https://www.bilibili.com/video/" | append: m_bvid | append: "/" -%}
+  {%- endif -%}
+  {%- assign has_visual_embed = false -%}
+  {%- if m_provider == "youtube" or m_provider == "bilibili" or m_provider == "video" -%}
+    {%- assign has_visual_embed = true -%}
+  {%- endif -%}
+
+  <section class="ed-media" data-media-player data-media-provider="{{ m_provider }}"{% if m_url != "" %} data-media-url="{{ m_url | escape }}"{% endif %}{% if m_bvid != "" %} data-media-bvid="{{ m_bvid | escape }}"{% endif %} aria-label="音视频时间轴与播放器" data-pagefind-ignore>
+    <header class="ed-media__bar">
+      <div class="ed-media__info">
+        <span class="ed-media__badge">
+          <i class="fas {% if m_provider == 'audio' %}fa-headphones{% else %}fa-play-circle{% endif %}" aria-hidden="true"></i>
+          {% if m_cfg.kind_label %}{{ m_cfg.kind_label }}{% elsif m_provider == "audio" %}音频访谈 · 时间轴联动{% else %}影像访谈 · 时间轴联动{% endif %}
+        </span>
+        {%- if m_cfg.title %}<strong class="ed-media__title">{{ m_cfg.title }}</strong>{% endif -%}
+        {%- if m_cfg.duration %}<span class="ed-media__duration">时长 {{ m_cfg.duration }}</span>{% endif -%}
+      </div>
+      <div class="ed-media__actions">
+        {%- if has_visual_embed -%}
+          <button type="button" class="ed-media__toggle" data-media-collapse aria-expanded="true">收起画面</button>
+        {%- endif -%}
+        {%- if m_url != "" -%}
+          <a class="ed-media__ext" href="{{ m_url | escape }}" target="_blank" rel="noopener" data-media-ext-link>
+            原片地址 <span aria-hidden="true">↗</span>
+          </a>
+        {%- endif -%}
+      </div>
+    </header>
+
+    {%- if m_provider == "youtube" and m_yt != "" -%}
+      <div class="ed-media__stage" data-media-stage>
+        <iframe
+          class="ed-media__iframe"
+          data-media-youtube
+          src="https://www.youtube-nocookie.com/embed/{{ m_yt | escape }}?enablejsapi=1&rel=0"
+          title="{{ m_cfg.title | default: page.title | escape }}"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    {%- elsif m_provider == "bilibili" and m_bvid != "" -%}
+      <div class="ed-media__stage" data-media-stage>
+        <iframe
+          class="ed-media__iframe"
+          data-media-bilibili
+          src="https://player.bilibili.com/player.html?bvid={{ m_bvid | escape }}&autoplay=0"
+          title="{{ m_cfg.title | default: page.title | escape }}"
+          allowfullscreen
+        ></iframe>
+      </div>
+    {%- elsif m_provider == "video" and m_src != "" -%}
+      <div class="ed-media__stage" data-media-stage>
+        <video
+          class="ed-media__video"
+          data-media-html5
+          controls
+          width="1280"
+          height="720"
+          preload="metadata"
+          {% if m_cfg.poster %}poster="{{ m_cfg.poster | relative_url }}"{% endif %}
+          src="{% if m_src contains '://' %}{{ m_src | escape }}{% else %}{{ m_src | relative_url }}{% endif %}"
+        ></video>
+      </div>
+    {%- elsif m_provider == "audio" and m_src != "" -%}
+      <div class="ed-media__audio-wrap">
+        <audio
+          class="ed-media__audio"
+          data-media-html5
+          controls
+          preload="metadata"
+          aria-label="{{ m_cfg.title | default: page.title | escape }}"
+          src="{% if m_src contains '://' %}{{ m_src | escape }}{% else %}{{ m_src | relative_url }}{% endif %}"
+        ></audio>
+      </div>
+    {%- endif -%}
+
+    {%- if m_cfg.chapters and m_cfg.chapters.size > 0 -%}
+      <nav class="ed-media__chapters" aria-label="节目章节时间轴">
+        <span class="ed-media__chapters-label">章节跳转</span>
+        <div class="ed-media__chapters-track">
+          {%- for ch in m_cfg.chapters -%}
+            <button type="button" class="ed-media__chapter" data-media-seek="{{ ch.time | escape }}"{% if ch.segment %} data-target-segment="segment-{{ ch.segment }}"{% endif %}>
+              <time class="ed-media__chapter-time">{{ ch.time }}</time>
+              <span class="ed-media__chapter-title">{{ ch.title }}</span>
+            </button>
+          {%- endfor -%}
+        </div>
+      </nav>
+    {%- elsif has_turn_ts -%}
+      <nav class="ed-media__chapters" aria-label="访谈时间节点">
+        <span class="ed-media__chapters-label">时间节点</span>
+        <div class="ed-media__chapters-track">
+          {%- assign _ts_emitted = 0 -%}
+          {%- for _it in items -%}
+            {%- if _it.hidden == true or _it.timestamp == nil or _it.timestamp == "" -%}{%- continue -%}{%- endif -%}
+            {%- if _ts_emitted >= 18 -%}{%- break -%}{%- endif -%}
+            {%- assign _label = _it.chapter | default: "" -%}
+            {%- if _label == "" and _it.role == "question" -%}
+              {%- assign _label = _it.translation | strip_html | strip | truncate: 22 -%}
+            {%- elsif _label == "" -%}
+              {%- assign _label = _it.speaker | default: "段落" | append: " #" | append: forloop.index -%}
+            {%- endif -%}
+            <button type="button" class="ed-media__chapter" data-media-seek="{{ _it.timestamp | escape }}" data-target-segment="segment-{{ forloop.index }}">
+              <time class="ed-media__chapter-time">{{ _it.timestamp }}</time>
+              <span class="ed-media__chapter-title">{{ _label }}</span>
+            </button>
+            {%- assign _ts_emitted = _ts_emitted | plus: 1 -%}
+          {%- endfor -%}
+        </div>
+      </nav>
+    {%- endif -%}
+  </section>
+  <script src="{{ '/assets/js/media-transcript.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
+{%- endif -%}

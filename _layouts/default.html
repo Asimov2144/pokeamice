@@ -32,7 +32,7 @@
   {%- endcomment -%}
   <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}{% if archive_reproduction_theme_locked %} archive-reproduction-theme{% else %} theme-bg-white{% endif %}"{% if era_skin != "" %} data-era="{{ era_skin }}"{% endif %}>
     {%- unless archive_reproduction_theme_locked %}
-    <script>(function(){try{var t=localStorage.getItem("selectedTheme");if(t==="black"){document.body.classList.replace("theme-bg-white","theme-bg-black");}else if(t==="default"){document.body.classList.remove("theme-bg-white");}}catch(e){}})();</script>
+    <script>(function(){try{var t=localStorage.getItem("selectedTheme");var m=document.querySelector('meta[name="color-scheme"]');var sys=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(t==="black"||(!t&&sys)){document.body.classList.replace("theme-bg-white","theme-bg-black");if(m&&t==="black")m.content="dark";}else if(t==="default"){document.body.classList.remove("theme-bg-white");if(m)m.content="light";}else if(t==="white"&&m){m.content="light";}}catch(e){}})();</script>
     {%- endunless %}
     {% include_cached skip-links.html lang=page.lang %}
     {% if page.lang == "ja" %}{% include masthead-ja.html %}{% elsif page.lang == "en" %}{% include masthead-en.html %}{% else %}{% include_cached masthead.html %}{% endif %}

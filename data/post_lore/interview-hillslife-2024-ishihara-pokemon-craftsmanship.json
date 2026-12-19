@@ -1,0 +1,282 @@
+{
+ "id": "interview-hillslife-2024-ishihara-pokemon-craftsmanship",
+ "stem": "2024-11-14-interview-hillslife-2024-ishihara-pokemon-craftsmanship",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 49
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "暴鲤龙",
+    "ndex": 130,
+    "seg": [
+     31
+    ],
+    "as": [
+     "暴鲤龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水伊布",
+    "ndex": 134,
+    "seg": [
+     30
+    ],
+    "as": [
+     "水伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷伊布",
+    "ndex": 135,
+    "seg": [
+     29,
+     30
+    ],
+    "as": [
+     "雷伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火伊布",
+    "ndex": 136,
+    "seg": [
+     30
+    ],
+    "as": [
+     "火伊布"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [
+     33
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon GO",
+    "slug": null,
+    "seg": [
+     6,
+     45
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": [
+     0,
+     7
+    ]
+   },
+   {
+    "name": "唐泽昌宏",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     6
+    ]
+   },
+   {
+    "name": "中里隆",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     15
+    ]
+   },
+   {
+    "name": "吉田泰一郎",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     29,
+     30
+    ]
+   },
+   {
+    "name": "满田晴穗",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     31
+    ]
+   },
+   {
+    "name": "池本一三",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     33,
+     34,
+     35
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "国立工艺馆",
+    "id": "venue_ea32e0a339",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     4,
+     6,
+     8,
+     11
+    ],
+    "via": "gazetteer",
+    "when": "after"
+   },
+   {
+    "name": "七条甘春堂",
+    "id": "venue_7b8b1e88a1",
+    "entity": null,
+    "category": "venue",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     48
+    ],
+    "via": "gazetteer"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     4,
+     33,
+     42,
+     48
+    ],
+    "as": [
+     "联动",
+     "携手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "live-events",
+    "name": "线下活动",
+    "facet": "business",
+    "seg": [
+     11
+    ],
+    "as": [
+     "巡展"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     16
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     19
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     21
+    ],
+    "as": [
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     24
+    ],
+    "as": [
+     "分工"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     33
+    ],
+    "as": [
+     "通关"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     38
+    ],
+    "as": [
+     "亲子"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

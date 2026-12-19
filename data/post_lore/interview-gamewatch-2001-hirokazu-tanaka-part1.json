@@ -1,0 +1,307 @@
+{
+ "id": "interview-gamewatch-2001-hirokazu-tanaka-part1",
+ "stem": "2001-02-13-interview-gamewatch-2001-hirokazu-tanaka-part1",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 50
+ },
+ "facets": {
+  "pokemon": [],
+  "works": [
+   {
+    "name": "MOTHER",
+    "slug": null,
+    "seg": [
+     1,
+     7,
+     12
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "MOTHER2",
+    "slug": null,
+    "seg": [
+     12
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "小小外星人",
+    "slug": null,
+    "seg": [
+     2,
+     6,
+     7,
+     13,
+     20,
+     27
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "马力欧绘图",
+    "slug": null,
+    "seg": [
+     12
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "田中宏和",
+    "slug": "tanaka-hirokazu",
+    "role": "speaker",
+    "seg": [
+     10,
+     11,
+     12,
+     13,
+     16,
+     17
+    ]
+   },
+   {
+    "name": "宫本茂",
+    "slug": "miyamoto-shigeru",
+    "role": "mentioned",
+    "seg": [
+     11
+    ]
+   },
+   {
+    "name": "横井军平",
+    "slug": "yokoi-gunpei",
+    "role": "mentioned",
+    "seg": [
+     12
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": [
+     13
+    ]
+   },
+   {
+    "name": "铃木庆一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "糸井重里",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     5
+    ],
+    "as": [
+     "办公室"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     6
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "wireless",
+    "name": "无线与擦肩",
+    "facet": "tech",
+    "seg": [
+     6
+    ],
+    "as": [
+     "红外线通信"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     7
+    ],
+    "as": [
+     "音效"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sound-hardware",
+    "name": "音源与机能",
+    "facet": "audio",
+    "seg": [
+     7,
+     8,
+     15,
+     18
+    ],
+    "as": [
+     "和音",
+     "音源"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     11
+    ],
+    "as": [
+     "进公司"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     11
+    ],
+    "as": [
+     "一起做"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     13
+    ],
+    "as": [
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     13
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sales",
+    "name": "销量",
+    "facet": "business",
+    "seg": [
+     18
+    ],
+    "as": [
+     "卖了"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "programming",
+    "name": "程序实现",
+    "facet": "tech",
+    "seg": [
+     24
+    ],
+    "as": [
+     "代码"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     26
+    ],
+    "as": [
+     "新人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     30,
+     34
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     32
+    ],
+    "as": [
+     "试玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     45
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

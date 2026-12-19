@@ -1,0 +1,807 @@
+/* ==========================================================================
+   BOOKS & PRINT MAGAZINES ARCHIVE - /books/
+   (_pages/books.md, _includes/book-card.html, _data/print_archive.yml)
+
+   Sits inside the timeline hub shell (.tl.tl--hub.books-hub), sharing typography
+   and ink tokens with _library.scss / _timeline-hub.scss / _wanted.scss.
+   ========================================================================== */
+
+$bk-scan: #2f855a;
+$bk-scan-soft: #e3f3ea;
+$bk-source: #1e5a9e;
+$bk-source-soft: #e6f0fb;
+$bk-biblio: #6b46c1;
+$bk-biblio-soft: #ede8fa;
+$bk-text: #b7791f;
+$bk-text-soft: #fbeedc;
+$bk-wanted: #c53030;
+$bk-wanted-soft: #fde8e8;
+$bk-candidate: #64748b;
+$bk-candidate-soft: #eef2f6;
+$bk-paper: #fdfaf3;
+$bk-paper-edge: #d8ccb8;
+
+.books-hub {
+  --bk-c: #{$lib-ink-faint};
+  --bk-bg: #{$lib-band};
+
+  .bst-scan, .mst-scan { --bk-c: #{$bk-scan}; --bk-bg: #{$bk-scan-soft}; }
+  .bst-source { --bk-c: #{$bk-source}; --bk-bg: #{$bk-source-soft}; }
+  .bst-biblio { --bk-c: #{$bk-biblio}; --bk-bg: #{$bk-biblio-soft}; }
+  .mst-text { --bk-c: #{$bk-text}; --bk-bg: #{$bk-text-soft}; }
+  .bst-wanted, .mst-known { --bk-c: #{$bk-wanted}; --bk-bg: #{$bk-wanted-soft}; }
+  .mst-candidate { --bk-c: #{$bk-candidate}; --bk-bg: #{$bk-candidate-soft}; }
+
+  .bk-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--bk-c);
+    flex: none;
+  }
+
+  .bk-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--bk-bg);
+    color: var(--bk-c);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+
+  .bk-badge--accent {
+    background: #1a2430;
+    color: #fff;
+  }
+
+  .books-stats a {
+    gap: 6px;
+    color: $lib-ink;
+    &:hover { border-color: var(--bk-c); color: var(--bk-c); }
+  }
+
+  .books-policy {
+    margin: 12px 0 0;
+    padding: 10px 14px;
+    border-left: 3px solid $bk-source;
+    background: $bk-paper;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.84rem;
+    line-height: 1.7;
+    color: $lib-ink-soft;
+    strong { color: $lib-ink; }
+  }
+
+  /* ---- filter bar & quick jumps ---- */
+  .books-controls {
+    margin: 18px 0 24px;
+    padding: 14px 16px;
+    border: 1px solid $lib-rule;
+    border-radius: 14px;
+    background: #fff;
+  }
+
+  .books-controls__row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .books-filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .bk-pill {
+    appearance: none;
+    border: 1px solid $lib-rule;
+    border-radius: 999px;
+    padding: 5px 12px;
+    background: #fff;
+    color: $lib-ink-soft;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    &:hover { border-color: $lib-ink; color: $lib-ink; }
+    &:focus-visible { outline: 2px solid $lib-accent; outline-offset: 2px; }
+    &.is-active {
+      background: $lib-ink;
+      border-color: $lib-ink;
+      color: #fff;
+    }
+  }
+
+  .books-search {
+    flex: 1 1 220px;
+    margin: 0;
+    input {
+      width: 100%;
+      padding: 6px 12px;
+      border: 1px solid $lib-rule;
+      border-radius: 999px;
+      font-size: 13px;
+      color: $lib-ink;
+      background: $lib-band;
+      &:focus {
+        outline: 2px solid $lib-accent;
+        outline-offset: 1px;
+        background: #fff;
+      }
+    }
+  }
+
+  .books-controls__status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 10px;
+    font-size: 12px;
+    color: $lib-ink-faint;
+  }
+
+  .books-reset {
+    appearance: none;
+    border: 1px solid $lib-rule;
+    border-radius: 6px;
+    padding: 2px 10px;
+    background: #fff;
+    color: $lib-ink;
+    font-size: 12px;
+    cursor: pointer;
+    &:hover { border-color: $lib-ink; }
+  }
+
+  .books-jumps {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid $lib-rule;
+  }
+
+  .books-jumps__group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 9px;
+      border: 1px solid $lib-rule;
+      border-radius: 999px;
+      background: $lib-band;
+      color: $lib-ink;
+      font-size: 12px;
+      line-height: 1.5;
+      b { color: $lib-ink-faint; font-size: 11px; }
+      &:hover { border-color: $lib-accent; color: $lib-accent; }
+    }
+  }
+
+  .books-jumps__label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: $lib-ink-faint;
+    margin-right: 4px;
+  }
+
+  /* ---- major parts ---- */
+  .books-part {
+    margin-top: 28px;
+    scroll-margin-top: 72px;
+  }
+
+  .books-part__head {
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid $lib-ink;
+    h2 {
+      margin: 2px 0 6px;
+      font-size: 1.3rem;
+      color: $lib-ink;
+    }
+    p {
+      margin: 0;
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: $lib-ink-soft;
+      a { color: $lib-accent; text-decoration: underline; text-underline-offset: 2px; }
+    }
+  }
+
+  .books-part__eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $lib-ink-faint;
+  }
+
+  /* ---- book cards grid ---- */
+  .books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+    gap: 16px;
+  }
+
+  .book-card {
+    container-type: inline-size;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px 16px;
+    padding: 16px 18px 14px;
+    border: 1px solid $lib-rule;
+    border-top: 3px solid var(--bk-c);
+    border-radius: 12px;
+    background: #fff;
+    scroll-margin-top: 84px;
+
+    &:target {
+      outline: 3px solid $lib-accent;
+      outline-offset: 2px;
+    }
+  }
+
+  .book-card--featured {
+    grid-column: 1 / -1;
+    background: $bk-paper;
+    border-color: $bk-paper-edge;
+  }
+
+  .book-card__cover {
+    width: 96px;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid $lib-rule;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Adapt cards with a cover image based on the card's own inline size */
+  @container (min-width: 440px) {
+    .book-card:has(> .book-card__cover) {
+      grid-template-columns: 96px minmax(0, 1fr);
+      .book-card__cover {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        align-self: start;
+      }
+      .book-card__head,
+      .book-card__content,
+      .book-card__foot {
+        grid-column: 2;
+      }
+    }
+  }
+
+  .book-card__meta-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+    margin: 0 0 6px;
+    font-size: 12px;
+    color: $lib-ink-faint;
+  }
+
+  .book-card__date {
+    font-weight: 700;
+    color: $lib-ink-soft;
+  }
+
+  .book-card__title {
+    margin: 0;
+    font-size: 1.04rem;
+    line-height: 1.4;
+    color: $lib-ink;
+  }
+
+  .book-card__zh {
+    margin: 2px 0 0;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: $lib-ink-soft;
+  }
+
+  .book-card__bib {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 10px;
+    margin: 6px 0 0;
+    font-size: 12px;
+    color: $lib-ink-faint;
+    .book-card__isbn {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+    }
+  }
+
+  .book-card__summary {
+    margin: 0;
+    font-size: 0.86rem;
+    line-height: 1.72;
+    color: $lib-ink-soft;
+  }
+
+  .book-card__people {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 6px;
+    margin: 10px 0 0;
+    font-size: 12px;
+    color: $lib-ink-soft;
+    a { color: $lib-ink; font-weight: 600; &:hover { color: $lib-accent; } }
+    i { font-style: normal; color: $lib-ink-faint; }
+  }
+
+  .book-card__label {
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: $lib-band;
+    font-size: 11px;
+    color: $lib-ink-faint;
+  }
+
+  .book-card__direct {
+    margin-top: 10px;
+    padding: 9px 11px;
+    border-radius: 8px;
+    background: $lib-band;
+  }
+
+  .book-card__sublabel {
+    margin: 0 0 6px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: $lib-ink-soft;
+  }
+
+  .book-card__postlist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    li a {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px;
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: $lib-ink;
+      &:hover .bk-post-title { color: $lib-accent; text-decoration: underline; }
+      small { font-size: 11.5px; color: $lib-ink-faint; }
+    }
+  }
+
+  .bk-kind {
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    background: #fff;
+    border: 1px solid $lib-rule;
+    color: $lib-ink-soft;
+    flex: none;
+  }
+  .bk-kind--scan { color: $bk-scan; border-color: rgba($bk-scan, 0.35); }
+  .bk-kind--source { color: $bk-source; border-color: rgba($bk-source, 0.35); }
+
+  /* ---- native <details> disclosure (accordion guidance) ---- */
+  .book-disclosure {
+    margin-top: 10px;
+    border: 1px solid $lib-rule;
+    border-radius: 8px;
+    background: #fff;
+    padding: 0 11px;
+
+    > summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.55ch;
+      padding: 7px 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: $lib-ink;
+      cursor: pointer;
+
+      &::-webkit-details-marker { display: none; }
+
+      &::before {
+        content: "";
+        inline-size: 0.5em;
+        block-size: 0.5em;
+        flex-shrink: 0;
+        border-right: 2px solid currentColor;
+        border-bottom: 2px solid currentColor;
+        transform: rotate(-45deg);
+        margin-right: 3px;
+      }
+
+      &:focus-visible { outline: 2px solid $lib-accent; outline-offset: 2px; border-radius: 4px; }
+    }
+
+    &[open] > summary::before {
+      transform: rotate(45deg);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      > summary::before { transition: transform 0.18s ease; }
+      &::details-content {
+        transition: block-size 0.24s ease, content-visibility 0.24s ease;
+        transition-behavior: allow-discrete;
+      }
+    }
+
+    &::details-content {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      contain: layout;
+    }
+
+    &:not([open])::details-content {
+      block-size: 0;
+    }
+  }
+
+  .book-toc {
+    margin: 0 0 9px;
+    padding: 0 0 0 4px;
+    list-style: none;
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: $lib-ink-soft;
+    li { margin: 2px 0; }
+    .book-toc__sub { color: $lib-ink-faint; padding-left: 8px; }
+  }
+
+  .book-mentions {
+    margin: 0 0 10px;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    li {
+      padding-top: 6px;
+      border-top: 1px dashed $lib-rule;
+      &:first-child { border-top: 0; padding-top: 2px; }
+    }
+    a {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 8px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: $lib-ink;
+      &:hover .book-mentions__title { color: $lib-accent; text-decoration: underline; }
+      small { font-size: 11px; color: $lib-ink-faint; }
+    }
+  }
+
+  .book-mentions__date {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11.5px;
+    color: $lib-ink-faint;
+    flex: none;
+  }
+
+  .book-mentions__title { font-weight: 600; }
+
+  .book-mentions__note {
+    margin: 3px 0 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: $lib-ink-soft;
+  }
+
+  .book-mentions__more {
+    margin: 0 0 8px;
+    font-size: 11.5px;
+    color: $lib-ink-faint;
+  }
+
+  .book-card__foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 8px;
+    padding-top: 8px;
+    border-top: 1px solid $lib-rule;
+  }
+
+  .book-ext {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border: 1px solid $lib-rule;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 12px;
+    color: $lib-ink;
+    &:hover { border-color: $lib-accent; color: $lib-accent; }
+  }
+
+  .book-ext--local {
+    background: $lib-band;
+  }
+
+  /* ---- Part II: print magazines by issue ---- */
+  .mag-board--deferred {
+    content-visibility: auto;
+    contain-intrinsic-size: auto none auto 360px;
+  }
+
+  .mag-issues {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+    gap: 12px;
+  }
+
+  .mag-issue {
+    container-type: inline-size;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px 12px;
+    padding: 12px 14px;
+    border: 1px solid $lib-rule;
+    border-left: 3px solid var(--bk-c);
+    border-radius: 10px;
+    background: #fff;
+    scroll-margin-top: 84px;
+  }
+
+  .mag-issue__cover {
+    width: 60px;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid $lib-rule;
+    object-fit: cover;
+    display: block;
+  }
+
+  @container (min-width: 280px) {
+    .mag-issue:has(> .mag-issue__cover) {
+      grid-template-columns: 60px minmax(0, 1fr);
+      .mag-issue__cover {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        align-self: start;
+      }
+      .mag-issue__head,
+      .mag-issue__body,
+      .mag-issue__foot {
+        grid-column: 2;
+      }
+    }
+  }
+
+  .mag-issue__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 8px;
+    margin: 0 0 4px;
+    font-size: 11.5px;
+    color: $lib-ink-faint;
+  }
+
+  .mag-issue__title {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.4;
+    color: $lib-ink;
+  }
+
+  .mag-issue__posts {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    li a {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 6px;
+      font-size: 0.83rem;
+      line-height: 1.5;
+      color: $lib-ink;
+      &:hover span { color: $lib-accent; text-decoration: underline; }
+      small { font-size: 11px; color: $lib-ink-faint; }
+    }
+  }
+
+  .mag-issue__lead {
+    margin: 0;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: $lib-ink-soft;
+  }
+
+  .mag-issue__people {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px 5px;
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    color: $lib-ink-faint;
+    a { color: $lib-ink-soft; &:hover { color: $lib-accent; } }
+    i { font-style: normal; }
+  }
+
+  .mag-issue__foot {
+    padding-top: 6px;
+    border-top: 1px dashed $lib-rule;
+    a {
+      font-size: 12px;
+      font-weight: 600;
+      color: $bk-wanted;
+      &:hover { text-decoration: underline; }
+    }
+  }
+
+  .books-empty {
+    margin: 24px 0;
+    padding: 20px;
+    border: 1px dashed $lib-rule;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: $lib-ink-soft;
+  }
+}
+
+/* Night theme (body.theme-bg-black) adaptation for /books/ */
+body.theme-bg-black .books-hub {
+  .bst-scan, .mst-scan { --bk-c: #68d391; --bk-bg: rgba(72, 187, 120, 0.16); }
+  .bst-source { --bk-c: #90cdf4; --bk-bg: rgba(99, 179, 237, 0.16); }
+  .bst-biblio { --bk-c: #d6bcfa; --bk-bg: rgba(183, 148, 244, 0.16); }
+  .mst-text { --bk-c: #fbd38d; --bk-bg: rgba(237, 137, 54, 0.18); }
+  .bst-wanted, .mst-known { --bk-c: #feb2b2; --bk-bg: rgba(245, 101, 101, 0.18); }
+  .mst-candidate { --bk-c: #cbd5e1; --bk-bg: rgba(148, 163, 184, 0.16); }
+
+  .bk-badge--accent {
+    background: #334155;
+    color: #f8fafc;
+  }
+
+  .books-stats a {
+    color: #e6edf3;
+  }
+
+  .books-policy {
+    background: #1e242c;
+    border-left-color: #63b3ed;
+    color: #b8c2cc;
+    strong { color: #eef3f7; }
+  }
+
+  .books-controls,
+  .book-card,
+  .mag-issue,
+  .book-disclosure {
+    background: #1f242c;
+    border-color: #38424f;
+    color: #dce4ee;
+  }
+
+  .book-card--featured {
+    background: #232831;
+    border-color: #4a5568;
+  }
+
+  .bk-pill,
+  .books-reset,
+  .book-ext {
+    background: #272e38;
+    border-color: #414d5c;
+    color: #dce4ee;
+    &:hover {
+      border-color: #9fd7ff;
+      color: #9fd7ff;
+    }
+  }
+
+  .bk-pill.is-active {
+    background: #9fd7ff;
+    border-color: #9fd7ff;
+    color: #14181e;
+  }
+
+  .books-search input {
+    background: #161a20;
+    border-color: #414d5c;
+    color: #eef3f7;
+    &:focus {
+      background: #14181e;
+      outline-color: #9fd7ff;
+    }
+  }
+
+  .books-jumps {
+    border-top-color: #343d49;
+  }
+
+  .books-jumps__group a,
+  .book-card__label,
+  .book-card__direct,
+  .book-ext--local {
+    background: #272e38;
+    border-color: #3e4957;
+    color: #dce4ee;
+  }
+
+  .books-part__head {
+    border-bottom-color: #4a5568;
+    h2 { color: #eef3f7; }
+    p { color: #b8c2cc; a { color: #9fd7ff; } }
+  }
+
+  .book-card__title,
+  .mag-issue__title,
+  .book-disclosure > summary,
+  .book-card__people a,
+  .book-card__postlist li a,
+  .book-mentions a,
+  .mag-issue__posts li a {
+    color: #eef3f7;
+  }
+
+  .book-card__zh,
+  .book-card__summary,
+  .book-card__sublabel,
+  .book-toc,
+  .book-mentions__note,
+  .mag-issue__lead,
+  .books-empty {
+    color: #b8c2cc;
+  }
+
+  .book-card__meta-top,
+  .book-card__date,
+  .book-card__bib,
+  .book-toc .book-toc__sub,
+  .book-mentions__date,
+  .book-mentions__more,
+  .mag-issue__meta,
+  .mag-issue__people,
+  .mag-issue__people a {
+    color: #94a3b8;
+  }
+
+  .bk-kind {
+    background: #1b2028;
+    border-color: #414d5c;
+    color: #cbd5e1;
+  }
+
+  .book-mentions li,
+  .book-card__foot,
+  .mag-issue__foot {
+    border-top-color: #343d49;
+  }
+
+  .mag-issue__foot a {
+    color: #feb2b2;
+  }
+}

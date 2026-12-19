@@ -1,10 +1,33 @@
 {%- comment -%}
-The shelf at the end of an interview read in English: the other posts that have an English translation
-(page.english), in place of the Chinese shelf, and the way to the English side of the archive.
+The shelf at the end of an interview read in English: the other volumes/chapters of the current series
+(if any, preserving ?lang=en), followed by other posts that have an English translation (page.english).
 {%- endcomment -%}
-{%- assign me_posts = site.posts | where_exp: "p", "p.english != nil" | where_exp: "p", "p.url != page.url" | sort: "path" -%}
+{%- assign me_posts = "" | split: "" -%}
+{%- assign me_all = site.posts | where_exp: "p", "p.english != nil" | where_exp: "p", "p.url != page.url" | sort: "path" -%}
+{%- for cand in me_all -%}
+  {%- unless series_posts contains cand -%}
+    {%- assign me_posts = me_posts | push: cand -%}
+  {%- endunless -%}
+{%- endfor -%}
 <section class="ed-related in-en" lang="en" aria-label="More in English" data-pagefind-ignore>
   <h2 class="ed-related__title"><span class="ed-related__eyebrow">Read on</span> More in English</h2>
+  {%- if series_posts.size > 1 -%}
+  <div class="ed-related__group ed-related__group--series" id="ed-series-list-en">
+    <h3 class="ed-related__head">This series{% if series_label_en != "" %} · {{ series_label_en }}{% endif %} <small>{{ series_posts.size }} {{ series_unit_en | default: "Part" }}s</small></h3>
+    <ol class="ed-series">
+      {%- for member in series_posts -%}
+        {%- assign member_en_title = member.series.short_en | default: member.english.title | default: member.series.short | default: member.display_title | default: member.title -%}
+        <li class="ed-series__item{% if member.url == page.url %} is-current{% endif %}">
+          {%- if member.url == page.url -%}
+            <span class="ed-series__link" aria-current="page">{{ member_en_title }}</span>
+          {%- else -%}
+            <a class="ed-series__link" href="{{ member.url | relative_url }}{% if member.english %}?lang=en{% endif %}">{{ member_en_title }}</a>
+          {%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+  {%- endif -%}
   {%- if me_posts.size > 0 -%}
   <div class="ed-related__group">
     <div class="ed-related__cards">

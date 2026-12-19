@@ -1,5 +1,34 @@
 // _sass/minimal-mistakes/_custom-themes.scss
 
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+}
+
+// Visually stable x-height matching when mixing Latin/CJK prose with inline monospace code
+@supports (font-size-adjust: from-font) {
+  .page__content :not(pre) > code,
+  .ed-article :is(code, kbd, samp),
+  .parallel-translation__article :is(code, kbd, samp) {
+    font-size-adjust: from-font;
+  }
+}
+
+@supports not (font-size-adjust: from-font) {
+  .ed-article :is(code, kbd, samp),
+  .parallel-translation__article :is(code, kbd, samp) {
+    font-size: 0.9em;
+    line-height: inherit;
+  }
+}
+
 .initial-content {
   // Default state for .initial-content, mirroring _masthead.scss but with !important
   // to ensure it applies when no theme class on body makes the below rules active.

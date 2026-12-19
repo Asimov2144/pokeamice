@@ -1,0 +1,414 @@
+{
+ "id": "interview-ptcgic-2024-col09-takuyoa-making-greninja-ex",
+ "stem": "2023-11-21-interview-ptcgic-2024-col09-takuyoa-making-greninja-ex",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 62
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "大比鸟",
+    "ndex": 18,
+    "seg": [
+     41,
+     42
+    ],
+    "as": [
+     "大比鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "路卡利欧",
+    "ndex": 448,
+    "seg": [
+     7
+    ],
+    "as": [
+     "路卡利欧"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "自爆磁怪",
+    "ndex": 462,
+    "seg": [
+     8
+    ],
+    "as": [
+     "自爆磁怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盖诺赛克特",
+    "ndex": 649,
+    "seg": [
+     15,
+     39
+    ],
+    "as": [
+     "盖诺赛克特"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "甲贺忍蛙",
+    "ndex": 658,
+    "seg": [
+     1,
+     4,
+     29,
+     32
+    ],
+    "as": [
+     "甲贺忍蛙"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "鬃岩狼人",
+    "ndex": 745,
+    "seg": [
+     9
+    ],
+    "as": [
+     "鬃岩狼人"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "新叶喵",
+    "ndex": 906,
+    "seg": [
+     7
+    ],
+    "as": [
+     "新叶喵"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "爱吃豚",
+    "ndex": 915,
+    "seg": [
+     3
+    ],
+    "as": [
+     "爱吃豚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "操陷蛛",
+    "ndex": 918,
+    "seg": [
+     6
+    ],
+    "as": [
+     "操陷蛛"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "普隆隆姆",
+    "ndex": 966,
+    "seg": [
+     44,
+     45
+    ],
+    "as": [
+     "普隆隆姆"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     0,
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "takuyoa",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     1,
+     2,
+     4,
+     6,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "元宫秀介",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     61
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     0,
+     1,
+     3,
+     5,
+     10,
+     11
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "as": [
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     14,
+     16,
+     21
+    ],
+    "as": [
+     "门槛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     19,
+     60
+    ],
+    "as": [
+     "免费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     25,
+     26,
+     27,
+     28,
+     31,
+     32
+    ],
+    "as": [
+     "草图",
+     "手绘"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     25,
+     33,
+     35,
+     52
+    ],
+    "as": [
+     "监修"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     26,
+     29,
+     31,
+     52
+    ],
+    "as": [
+     "完成度",
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "iteration",
+    "name": "推翻重做",
+    "facet": "process",
+    "seg": [
+     29
+    ],
+    "as": [
+     "反复推敲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "motion",
+    "name": "动作设计",
+    "facet": "art",
+    "seg": [
+     29
+    ],
+    "as": [
+     "动作表现"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     34
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     39
+    ],
+    "as": [
+     "画面上"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     43,
+     44
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     44
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     44
+    ],
+    "as": [
+     "为原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     44
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     49
+    ],
+    "as": [
+     "水属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     50,
+     51
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

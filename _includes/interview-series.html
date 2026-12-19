@@ -1,53 +1,118 @@
 {%- comment -%}
-Which chapters this interview belongs with, decided from the titles.
+Which chapters or volumes this interview belongs with.
 
-The series posts - 社長が訊く, N.O.M, the recruit rounds - carry no series
-field; what they share is a title up to "第N章". So the key is the title
-before the first 第 whose next characters are a chapter number, and the
-series is every interview whose title contains that key. Sorted by title,
-which orders single-digit chapters correctly; none of the series runs past 9.
-A serialised column (first N回, the Shudo memoir) is the same shape but runs
-to three digits, so that kind is sorted by date instead.
+Supports two mechanisms:
+1) Explicit `page.series` front matter (recommended for multi-volume books, numbered
+   feature trilogies, or multipart interviews whose titles don't share a "第N章" stem):
+     series:
+       key: pokemon-30th-visual-artbook-2026
+       title: 宝可梦30周年视觉艺术设定集 卷末特别专访
+       title_en: Pokémon 30th Visual Art Book — Special Interviews
+       unit: 册
+       unit_en: Book
+       order: 1
+       short: "BOOK 1 · 杉森建谈宝可梦设计的源流"
+       short_en: "Book 1 · Ken Sugimori on the Origins of Pokémon Design"
+2) Automatic title stem detection:
+   - Titles sharing a prefix before "第N章" (sorted by title) or "第N回" (sorted by date,
+     e.g. Shudo's memoir or Dengeki's 30th column).
+   - Titles sharing a prefix before "BOOK1..N" / "BOOK 1..N" (unit: 册 / Book).
 
-Sets series_key, series_label, series_unit (章 or 回), series_posts, series_index (1-based),
-series_prev, series_next. Empty when the post is not part of a series.
+Sets: series_key, series_label, series_label_en, series_unit, series_unit_en,
+      series_posts, series_index (1-based), series_prev, series_next.
 {%- endcomment -%}
 {%- assign series_key = "" -%}
 {%- assign series_label = "" -%}
+{%- assign series_label_en = "" -%}
 {%- assign series_posts = "" | split: "" -%}
 {%- assign series_prev = nil -%}
 {%- assign series_next = nil -%}
 {%- assign series_index = 0 -%}
-{%- comment -%} 第N章 for the interview series; 第N回 for a serialised column such as the Shudo memoir {%- endcomment -%}
 {%- assign series_by = "title" -%}
 {%- assign series_unit = "章" -%}
-{%- if page.title contains "第" -%}
-  {%- assign series_head = page.title | split: "第" | first | strip -%}
-  {%- assign series_tail = page.title | remove_first: series_head | strip | remove_first: "第" | slice: 0, 5 -%}
-  {%- assign series_head_len = series_head | size -%}
-  {%- if series_tail contains "回" -%}{%- assign series_by = "date" -%}{%- assign series_unit = "回" -%}{%- endif -%}
-  {%- if series_head_len >= 6 and series_tail contains "章" or series_head_len >= 6 and series_tail contains "回" -%}
-    {%- assign series_key = series_head -%}
-    {%- comment -%} the key without the archive's own prefix, for stripping off member titles that have lost theirs {%- endcomment -%}
-    {%- assign series_label = series_head | remove: "[访谈翻译] " | remove: "[扫描访谈] " | strip -%}
-  {%- endif -%}
+{%- assign series_unit_en = "Chapter" -%}
+
+{%- assign explicit_series_key = "" -%}
+{%- if page.series.key -%}
+  {%- assign explicit_series_key = page.series.key | strip -%}
+  {%- assign series_label = page.series.title | default: explicit_series_key | strip -%}
+  {%- assign series_label_en = page.series.title_en | default: "" | strip -%}
+  {%- assign series_unit = page.series.unit | default: "篇" -%}
+  {%- assign series_unit_en = page.series.unit_en | default: "Part" -%}
+{%- elsif page.series and page.series != "" -%}
+  {%- assign explicit_series_key = page.series | strip -%}
+  {%- assign series_label = explicit_series_key -%}
+  {%- assign series_unit = "篇" -%}
+  {%- assign series_unit_en = "Part" -%}
 {%- endif -%}
-{%- if series_key != "" -%}
+
+{%- if explicit_series_key != "" -%}
+  {%- assign series_key = explicit_series_key -%}
   {%- assign series_found = "" | split: "" -%}
-  {%- assign series_pool = site.posts | where_exp: "p", "p.layout == 'interview-editorial' or p.layout == 'parallel-translation'" | where_exp: "p", "p.archive_type != 'media_feature'" -%}
-  {%- for candidate in series_pool -%}
-    {%- if candidate.title contains series_key -%}
+  {%- for candidate in site.posts -%}
+    {%- assign cand_skey = candidate.series.key | default: candidate.series | default: "" | strip -%}
+    {%- if cand_skey == explicit_series_key -%}
       {%- assign series_found = series_found | push: candidate -%}
     {%- endif -%}
   {%- endfor -%}
   {%- if series_found.size > 1 -%}
-    {%- assign series_posts = series_found | sort: series_by -%}
-    {%- for member in series_posts -%}
-      {%- if member.url == page.url -%}
-        {%- assign series_index = forloop.index -%}
-        {%- unless forloop.first -%}{%- assign prev_i = forloop.index0 | minus: 1 -%}{%- assign series_prev = series_posts[prev_i] -%}{%- endunless -%}
-        {%- unless forloop.last -%}{%- assign series_next = series_posts[forloop.index] -%}{%- endunless -%}
-      {%- endif -%}
+    {%- comment -%} Sort by padded series.order (0001..9999) + path so multi-digit orders sort numerically {%- endcomment -%}
+    {%- assign keyed_rows = "" | split: "" -%}
+    {%- for m in series_found -%}
+      {%- assign ord_num = m.series.order | default: 999 | plus: 10000 -%}
+      {%- assign row_token = ord_num | append: "::" | append: m.path -%}
+      {%- assign keyed_rows = keyed_rows | push: row_token -%}
+    {%- endfor -%}
+    {%- assign keyed_sorted = keyed_rows | sort -%}
+    {%- for tok in keyed_sorted -%}
+      {%- assign m_path = tok | split: "::" | last -%}
+      {%- assign m_obj = series_found | where: "path", m_path | first -%}
+      {%- if m_obj -%}{%- assign series_posts = series_posts | push: m_obj -%}{%- endif -%}
     {%- endfor -%}
   {%- endif -%}
+{%- else -%}
+  {%- if page.title contains "第" -%}
+    {%- assign series_head = page.title | split: "第" | first | strip -%}
+    {%- assign series_tail = page.title | remove_first: series_head | strip | remove_first: "第" | slice: 0, 5 -%}
+    {%- assign series_head_len = series_head | size -%}
+    {%- if series_tail contains "回" -%}{%- assign series_by = "date" -%}{%- assign series_unit = "回" -%}{%- assign series_unit_en = "Installment" -%}{%- endif -%}
+    {%- if series_head_len >= 6 and series_tail contains "章" or series_head_len >= 6 and series_tail contains "回" -%}
+      {%- assign series_key = series_head -%}
+      {%- assign series_label = series_head | remove: "[访谈翻译] " | remove: "[扫描访谈] " | remove: "[专栏翻译] " | strip -%}
+    {%- endif -%}
+  {%- elsif page.title contains "BOOK" -%}
+    {%- assign series_head = page.title | split: "BOOK" | first | strip -%}
+    {%- assign series_tail = page.title | remove_first: series_head | strip | remove_first: "BOOK" | strip | slice: 0, 2 -%}
+    {%- assign tail_d = series_tail | slice: 0, 1 -%}
+    {%- assign series_head_len = series_head | size -%}
+    {%- if series_head_len >= 6 and "123456789" contains tail_d -%}
+      {%- assign series_key = series_head -%}
+      {%- assign series_label = series_head | remove: "[访谈翻译] " | remove: "[扫描访谈] " | strip -%}
+      {%- assign series_unit = "册" -%}
+      {%- assign series_unit_en = "Book" -%}
+    {%- endif -%}
+  {%- endif -%}
+
+  {%- if series_key != "" -%}
+    {%- assign series_found = "" | split: "" -%}
+    {%- assign series_pool = site.posts | where_exp: "p", "p.layout == 'interview-editorial' or p.layout == 'parallel-translation'" | where_exp: "p", "p.archive_type != 'media_feature'" -%}
+    {%- for candidate in series_pool -%}
+      {%- if candidate.title contains series_key -%}
+        {%- assign series_found = series_found | push: candidate -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if series_found.size > 1 -%}
+      {%- assign series_posts = series_found | sort: series_by -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endif -%}
+
+{%- if series_posts.size > 1 -%}
+  {%- for member in series_posts -%}
+    {%- if member.url == page.url -%}
+      {%- assign series_index = forloop.index -%}
+      {%- unless forloop.first -%}{%- assign prev_i = forloop.index0 | minus: 1 -%}{%- assign series_prev = series_posts[prev_i] -%}{%- endunless -%}
+      {%- unless forloop.last -%}{%- assign series_next = series_posts[forloop.index] -%}{%- endunless -%}
+    {%- endif -%}
+  {%- endfor -%}
 {%- endif -%}

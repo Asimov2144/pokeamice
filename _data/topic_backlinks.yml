@@ -546,6 +546,28 @@
     name: 美术风格
     url: /topics/character-design/
     is_topic: true
+2000-02-01-scan-64dream-41-gold-silver-developer-interview:
+  concepts:
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: naming
+    name: 命名
+    url: /topics/pokemon-naming/
+    is_topic: true
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
 2000-05-01-interview-2000-05-01-kakeru-pokemon-site-dawn:
   concepts:
   - id: tcg
@@ -889,6 +911,50 @@
   - id: online-service
     name: 联网服务
     url: /topics/#concept-online-service
+    is_topic: false
+2001-02-13-interview-gamewatch-2001-hirokazu-tanaka-part1:
+  concepts:
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: sound-hardware
+    name: 音源与机能
+    url: /topics/#concept-sound-hardware
+    is_topic: false
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+2001-02-14-interview-gamewatch-2001-hirokazu-tanaka-part2:
+  concepts:
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: merchandise
+    name: 周边商品
+    url: /topics/#concept-merchandise
+    is_topic: false
+  - id: color-work
+    name: 配色
+    url: /topics/#concept-color-work
+    is_topic: false
+  - id: reuse
+    name: 沿用与继承
+    url: /topics/#concept-reuse
     is_topic: false
 2001-11-01-interview-nom-2001-ishihara-tsunekazu-pokemon-world:
   concepts:
@@ -1560,6 +1626,28 @@
   - id: debugging
     name: 调试与除错
     url: /topics/#concept-debugging
+    is_topic: false
+2004-11-01-interview-zaidan-2004-kubo-masakazu-waseda-lecture:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: licensing
+    name: 版权与监修
+    url: /topics/#concept-licensing
     is_topic: false
 2004-12-13-gamefreak-director-026:
   concepts:
@@ -2301,6 +2389,28 @@
     name: 完成度与打磨
     url: /topics/#concept-quality
     is_topic: false
+2007-06-14-interview-spong-2007-ishihara-diamond-pearl:
+  concepts:
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: trade
+    name: 通信交换
+    url: /topics/game-communication/
+    is_topic: true
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
 2007-06-15-gamefreak-director-088:
   concepts:
   - id: trade
@@ -3531,6 +3641,16 @@
     name: 配色
     url: /topics/#concept-color-work
     is_topic: false
+2008-06-18-interview-takeshi-shudo-pokemon-memoir-ch153:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: anime-writing
+    name: 动画的写法
+    url: /topics/#concept-anime-writing
+    is_topic: false
 2008-07-01-gamefreak-staff-78:
   concepts:
   - id: recruiting
@@ -3544,6 +3664,28 @@
   - id: surprise
     name: 惊喜与发现
     url: /topics/#concept-surprise
+    is_topic: false
+2008-07-04-interview-pokebeach-2008-masamitsu-hidaka-part2:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: voice
+    name: 配音
+    url: /topics/#concept-voice
+    is_topic: false
+  - id: anime-writing
+    name: 动画的写法
+    url: /topics/#concept-anime-writing
+    is_topic: false
+  - id: antagonist
+    name: 对手与反派
+    url: /topics/#concept-antagonist
+    is_topic: false
+  - id: bgm
+    name: 背景音乐
+    url: /topics/#concept-bgm
     is_topic: false
 2008-07-09-source-jeuxvideo-pokemon-mystery-dungeon-explorers-kawamura-tomie:
   concepts:
@@ -3588,6 +3730,20 @@
   - id: joining
     name: 进公司之前
     url: /topics/#concept-joining
+    is_topic: false
+2008-07-30-interview-takeshi-shudo-pokemon-memoir-ch154:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: anime-writing
+    name: 动画的写法
+    url: /topics/#concept-anime-writing
+    is_topic: false
+  - id: randomness
+    name: 随机与运气
+    url: /topics/#concept-randomness
     is_topic: false
 2008-08-01-gamefreak-art-6:
   concepts:
@@ -5549,6 +5705,28 @@
   - id: sfx
     name: 音效
     url: /topics/#concept-sfx
+    is_topic: false
+2009-08-01-interview-iwata-asks-dsi-vol8-yoichi-kotabe:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: hand-drawn
+    name: 手绘与画材
+    url: /topics/#concept-hand-drawn
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
     is_topic: false
 2009-08-03-gamefreak-art-7:
   concepts:
@@ -7705,6 +7883,28 @@
     name: 无线与擦肩
     url: /topics/#concept-wireless
     is_topic: false
+2010-09-08-interview-gff-2010-cc2-intern-tani:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: programming
+    name: 程序实现
+    url: /topics/#concept-programming
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: reuse
+    name: 沿用与继承
+    url: /topics/#concept-reuse
+    is_topic: false
+  - id: schedule
+    name: 日程与期限
+    url: /topics/#concept-schedule
+    is_topic: false
 2010-09-10-gamefreak-staff-198:
   concepts:
   - id: joining
@@ -8811,6 +9011,28 @@
     name: 通信交换
     url: /topics/game-communication/
     is_topic: true
+2011-02-11-interview-meristation-bw-mana-ibe:
+  concepts:
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: testing
+    name: 测试与试玩
+    url: /topics/#concept-testing
+    is_topic: false
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
+    is_topic: false
+  - id: handheld
+    name: 掌机这件事
+    url: /topics/#concept-handheld
+    is_topic: false
 2011-02-14-gamefreak-director-185:
   concepts:
   - id: testing
@@ -8972,6 +9194,28 @@
   - id: dev-cycle
     name: 开发周期
     url: /topics/gen1-dev-secrets/
+    is_topic: true
+2011-03-01-interview-nintendoaccion-220-masuda-ibe-bw:
+  concepts:
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
     is_topic: true
 2011-03-04-gamefreak-staff-226:
   concepts:
@@ -9326,6 +9570,28 @@
     name: 作曲
     url: /topics/audio-design/
     is_topic: true
+2011-05-31-interview-4gamer-2011-amd-award-bw-masuda:
+  concepts:
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: sales
+    name: 销量
+    url: /topics/#concept-sales
+    is_topic: false
+  - id: mentoring
+    name: 带人与培养
+    url: /topics/#concept-mentoring
+    is_topic: false
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
 2011-06-01-gamefreak-director-195:
   concepts:
   - id: online-service
@@ -9654,6 +9920,28 @@
     name: 两个版本
     url: /topics/#concept-version-pair
     is_topic: false
+2011-08-31-interview-4gamer-2011-cedec-awards-tajiri-ishihara:
+  concepts:
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: programming
+    name: 程序实现
+    url: /topics/#concept-programming
+    is_topic: false
+  - id: schedule
+    name: 日程与期限
+    url: /topics/#concept-schedule
+    is_topic: false
+  - id: dev-tools
+    name: 开发工具与环境
+    url: /topics/#concept-dev-tools
+    is_topic: false
 2011-09-02-gamefreak-staff-233:
   concepts:
   - id: live-events
@@ -9678,6 +9966,34 @@
     name: 对战系统
     url: /topics/battle-mechanics/
     is_topic: true
+2011-09-08-interview-famitsu-2011-cedec-awards-tajiri-ishihara:
+  concepts:
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+2011-09-08-interview-gamewatch-2011-cedec-awards-tajiri-ishihara:
+  concepts:
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: programming
+    name: 程序实现
+    url: /topics/#concept-programming
+    is_topic: false
 2011-09-16-gamefreak-staff-234:
   concepts:
   - id: sfx
@@ -9699,6 +10015,28 @@
   - id: joining
     name: 进公司之前
     url: /topics/#concept-joining
+    is_topic: false
+2011-10-01-interview-fukuoka-game-2011-young-creator-tani:
+  concepts:
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: recruiting
+    name: 招聘与新人
+    url: /topics/#concept-recruiting
+    is_topic: false
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: level-design
+    name: 地图与关卡
+    url: /topics/#concept-level-design
+    is_topic: false
+  - id: manga
+    name: 漫画
+    url: /topics/#concept-manga
     is_topic: false
 2011-10-07-gamefreak-director-213:
   concepts:
@@ -9807,6 +10145,28 @@
   - id: programming
     name: 程序实现
     url: /topics/#concept-programming
+    is_topic: false
+2012-01-19-interview-4gamer-2012-pokemon-nobunaga-ishihara-erikawa:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+  - id: character-design
+    name: 角色设计
+    url: /topics/#concept-character-design
+    is_topic: false
+  - id: main-story
+    name: 主线流程
+    url: /topics/#concept-main-story
     is_topic: false
 2012-01-19-interview-gamewatch-2012-pokemon-nobunaga-presentation:
   concepts:
@@ -9949,6 +10309,28 @@
   - id: connection
     name: 人与人的连接
     url: /topics/#concept-connection
+    is_topic: false
+2012-05-18-interview-gamecity-2012-shibusawa-kou-pokemon-nobunaga:
+  concepts:
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: type-matchup
+    name: 属性相性
+    url: /topics/#concept-type-matchup
+    is_topic: false
+  - id: main-story
+    name: 主线流程
+    url: /topics/#concept-main-story
+    is_topic: false
+  - id: guides
+    name: 攻略文化
+    url: /topics/#concept-guides
+    is_topic: false
+  - id: level-design
+    name: 地图与关卡
+    url: /topics/#concept-level-design
     is_topic: false
 2012-06-15-gamefreak-staff-242:
   concepts:
@@ -10556,6 +10938,28 @@
     name: 插画与设定图
     url: /topics/#concept-illustration
     is_topic: false
+2013-06-12-interview-gamewatch-2013-e3-xy-ishihara-masuda:
+  concepts:
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: stage-model
+    name: 舞台取材
+    url: /topics/stage-model/
+    is_topic: true
+  - id: trade
+    name: 通信交换
+    url: /topics/game-communication/
+    is_topic: true
 2013-06-18-gamefreak-director-237:
   concepts:
   - id: overseas
@@ -10770,6 +11174,28 @@
     name: 机能与容量
     url: /topics/gen1-dev-secrets/
     is_topic: true
+2013-10-09-interview-cinra-2013-akabane-takumi-editing:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: outsourcing
+    name: 外包与协力
+    url: /topics/spinoffs-outsourcing/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: bgm
+    name: 背景音乐
+    url: /topics/#concept-bgm
+    is_topic: false
 2013-10-10-interview-gamasutra-xy-monster-design:
   concepts:
   - id: pokemon-design
@@ -10937,6 +11363,28 @@
     name: 分工与协作
     url: /topics/#concept-teamwork
     is_topic: false
+2013-10-31-scan-we-love-pokemon-xy-masuda-sugimori:
+  concepts:
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: trade
+    name: 通信交换
+    url: /topics/game-communication/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
 2013-11-01-interview-gamefreak-recruit-3d-graphics-to-fk:
   concepts:
   - id: art-direction
@@ -11446,6 +11894,28 @@
     name: 世界观设定
     url: /topics/pokemon-ecology/
     is_topic: true
+2014-09-09-interview-cinra-2014-tanaka-hirokazu-suzuki-keiichi-mother:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
+  - id: bgm
+    name: 背景音乐
+    url: /topics/#concept-bgm
+    is_topic: false
 2014-09-18-interview-cesa-2014-09-18-xy-masuda-ohmori-speeches:
   concepts:
   - id: dev-cycle
@@ -11742,6 +12212,28 @@
     name: 通信对战
     url: /topics/#concept-link-battle
     is_topic: false
+2014-11-21-interview-famitsu-2014-oras-launch-masuda-ohmori:
+  concepts:
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
+  - id: stage-model
+    name: 舞台取材
+    url: /topics/stage-model/
+    is_topic: true
+  - id: nostalgia
+    name: 怀旧
+    url: /topics/#concept-nostalgia
+    is_topic: false
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+  - id: items
+    name: 道具与精灵球
+    url: /topics/#concept-items
+    is_topic: false
 2014-11-22-scan-overlap-oras-guidebook-masuda-ohmori:
   concepts:
   - id: world-building
@@ -11763,6 +12255,28 @@
   - id: composing
     name: 作曲
     url: /topics/audio-design/
+    is_topic: true
+2014-11-28-interview-millenium-fr-2014-oras-masuda-ohmori:
+  concepts:
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: trade
+    name: 通信交换
+    url: /topics/game-communication/
     is_topic: true
 2014-12-03-scan-overlap-oras-super-music-roundtable:
   concepts:
@@ -11786,6 +12300,50 @@
     name: 舞台取材
     url: /topics/stage-model/
     is_topic: true
+2014-12-25-scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: sound-hardware
+    name: 音源与机能
+    url: /topics/#concept-sound-hardware
+    is_topic: false
+  - id: bgm
+    name: 背景音乐
+    url: /topics/#concept-bgm
+    is_topic: false
+  - id: sfx
+    name: 音效
+    url: /topics/#concept-sfx
+    is_topic: false
+2015-02-14-interview-famitsu-2015-jaepo-pokken-harada:
+  concepts:
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+  - id: marketing
+    name: 宣传
+    url: /topics/#concept-marketing
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: planning
+    name: 企划
+    url: /topics/#concept-planning
+    is_topic: false
+  - id: player-segments
+    name: 老玩家与新玩家
+    url: /topics/#concept-player-segments
+    is_topic: false
 2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino:
   topics:
   - slug: spinoffs-outsourcing
@@ -11858,6 +12416,28 @@
     name: 集换式卡牌
     url: /topics/pokemon-tcg/
     is_topic: true
+2015-06-24-interview-famitsu-2015-solitiba-masao-taya-jga:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
+    is_topic: false
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+  - id: iteration
+    name: 推翻重做
+    url: /topics/#concept-iteration
+    is_topic: false
 2015-07-14-interview-movie18-yuyama-hoopa-model-sheets:
   topics:
   - slug: media-mix-anime
@@ -11885,6 +12465,28 @@
   - id: voice
     name: 配音
     url: /topics/#concept-voice
+    is_topic: false
+2015-07-16-interview-famitsu-2015-tsubakigame-harada-pokken:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: community
+    name: 玩家社群
+    url: /topics/#concept-community
+    is_topic: false
+  - id: link-battle
+    name: 通信对战
+    url: /topics/#concept-link-battle
+    is_topic: false
+  - id: player-segments
+    name: 老玩家与新玩家
+    url: /topics/#concept-player-segments
     is_topic: false
 2015-07-30-scan-pokemon-life-2015-07-ohmori-oras:
   concepts:
@@ -12061,6 +12663,28 @@
   - id: online-service
     name: 联网服务
     url: /topics/#concept-online-service
+    is_topic: false
+2015-12-03-interview-kindaipicks-2015-shoma-honami-biela:
+  concepts:
+  - id: competitive
+    name: 竞技与官方大赛
+    url: /topics/#concept-competitive
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: mentoring
+    name: 带人与培养
+    url: /topics/#concept-mentoring
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
     is_topic: false
 2015-12-26-interview-4gamer-2015-iwata-memorial-ishihara-tanaka:
   concepts:
@@ -12251,6 +12875,28 @@
   - id: naming
     name: 命名
     url: /topics/pokemon-naming/
+    is_topic: true
+2016-03-03-interview-gamebusiness-2016-ishihara-20th-anniversary:
+  concepts:
+  - id: cable-link
+    name: 通信线缆
+    url: /topics/game-communication/
+    is_topic: true
+  - id: trade
+    name: 通信交换
+    url: /topics/game-communication/
+    is_topic: true
+  - id: naming
+    name: 命名
+    url: /topics/pokemon-naming/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
     is_topic: true
 2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata:
   concepts:
@@ -12816,6 +13462,28 @@
     name: 线下活动
     url: /topics/#concept-live-events
     is_topic: false
+2016-06-10-interview-4gamer-2016-pokemon-go-hanke-utsunomiya:
+  concepts:
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: trade
+    name: 通信交换
+    url: /topics/game-communication/
+    is_topic: true
+  - id: items
+    name: 道具与精灵球
+    url: /topics/#concept-items
+    is_topic: false
+  - id: main-story
+    name: 主线流程
+    url: /topics/#concept-main-story
+    is_topic: false
 2016-06-11-gamefreak-lineblog-4062329:
   concepts:
   - id: composing
@@ -13120,6 +13788,28 @@
     name: 手机应用
     url: /topics/#concept-mobile-app
     is_topic: false
+2016-07-15-interview-animeanime-2016-xyz-volcanion-matsumoto:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: cry-design
+    name: 叫声
+    url: /topics/audio-design/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: voice
+    name: 配音
+    url: /topics/#concept-voice
+    is_topic: false
+  - id: dialogue
+    name: 台词
+    url: /topics/#concept-dialogue
+    is_topic: false
 2016-07-22-gamefreak-lineblog-5162122:
   concepts:
   - id: world-building
@@ -13400,6 +14090,28 @@
     name: 音乐剧与演出
     url: /topics/#concept-stage-music
     is_topic: false
+2016-09-27-interview-gamewatch-2016-pokemon-go-nomura:
+  concepts:
+  - id: distribution-gift
+    name: 配信与赠送
+    url: /topics/#concept-distribution-gift
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: items
+    name: 道具与精灵球
+    url: /topics/#concept-items
+    is_topic: false
+  - id: marketing
+    name: 宣传
+    url: /topics/#concept-marketing
+    is_topic: false
+  - id: testing
+    name: 测试与试玩
+    url: /topics/#concept-testing
+    is_topic: false
 2016-09-29-gamefreak-lineblog-7586253:
   concepts:
   - id: stage-model
@@ -13449,6 +14161,28 @@
   - id: ui-operation
     name: 界面与操作
     url: /topics/#concept-ui-operation
+    is_topic: false
+2016-10-13-interview-4gamer-2016-pokemon-go-niantic-tpc-roundtable:
+  concepts:
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: items
+    name: 道具与精灵球
+    url: /topics/#concept-items
+    is_topic: false
+  - id: player-segments
+    name: 老玩家与新玩家
+    url: /topics/#concept-player-segments
+    is_topic: false
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
     is_topic: false
 2016-10-16-gamefreak-lineblog-8198401:
   concepts:
@@ -13772,6 +14506,28 @@
     name: 分工与协作
     url: /topics/#concept-teamwork
     is_topic: false
+2016-11-14-interview-cybozushiki-2016-pokemon-go-niantic-team:
+  concepts:
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: teamwork
+    name: 分工与协作
+    url: /topics/#concept-teamwork
+    is_topic: false
+  - id: testing
+    name: 测试与试玩
+    url: /topics/#concept-testing
+    is_topic: false
+  - id: family
+    name: 家庭与亲子
+    url: /topics/#concept-family
+    is_topic: false
+  - id: prototype
+    name: 原型与试作
+    url: /topics/#concept-prototype
+    is_topic: false
 2016-11-14-source-repubblica-2016-sun-moon-masuda-ohmori:
   concepts:
   - id: price-model
@@ -13831,6 +14587,28 @@
   - id: merchandise
     name: 周边商品
     url: /topics/#concept-merchandise
+    is_topic: false
+2016-12-01-interview-comaster-2016-ohyama-lab:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: randomness
+    name: 随机与运气
+    url: /topics/#concept-randomness
+    is_topic: false
+  - id: level-design
+    name: 地图与关卡
+    url: /topics/#concept-level-design
+    is_topic: false
+  - id: life-and-death
+    name: 生死的表述
+    url: /topics/#concept-life-and-death
     is_topic: false
 2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon:
   concepts:
@@ -14198,6 +14976,24 @@
     name: 怀旧
     url: /topics/#concept-nostalgia
     is_topic: false
+2017-03-08-interview-dengeki-2017-award-2016-sun-moon-masuda-ohmori:
+  concepts:
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: evolution-design
+    name: 进化的设计
+    url: /topics/#concept-evolution-design
+    is_topic: false
+  - id: main-story
+    name: 主线流程
+    url: /topics/#concept-main-story
+    is_topic: false
+  - id: sequel
+    name: 续作
+    url: /topics/#concept-sequel
+    is_topic: false
 2017-03-28-gamefreak-lineblog-9268015:
   concepts:
   - id: merchandise
@@ -14242,6 +15038,28 @@
     name: 销量
     url: /topics/#concept-sales
     is_topic: false
+2017-04-23-interview-4gamer-2017-genius-sonority-yamana-manabu:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: player-segments
+    name: 老玩家与新玩家
+    url: /topics/#concept-player-segments
+    is_topic: false
 2017-04-30-gamefreak-lineblog-9272876:
   concepts:
   - id: nature-and-bugs
@@ -14270,6 +15088,28 @@
     name: 自然与昆虫采集
     url: /topics/pokemon-ecology/
     is_topic: true
+2017-05-23-interview-pokemon-daisuki-2017-magikarp-jump-developers:
+  concepts:
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: pixel-art
+    name: 像素画
+    url: /topics/#concept-pixel-art
+    is_topic: false
+  - id: teamwork
+    name: 分工与协作
+    url: /topics/#concept-teamwork
+    is_topic: false
 2017-06-01-interview-gamefreak-rnd-ta-taya-kk:
   concepts:
   - id: joining
@@ -14313,6 +15153,50 @@
   - id: three-d
     name: 3D 与建模
     url: /topics/#concept-three-d
+    is_topic: false
+2017-06-15-interview-automaton-2017-onoue-giga-wrecker:
+  concepts:
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: marketing
+    name: 宣传
+    url: /topics/#concept-marketing
+    is_topic: false
+  - id: ui-operation
+    name: 界面与操作
+    url: /topics/#concept-ui-operation
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+2017-06-28-interview-famitsuapp-2017-magikarp-jump-select-button:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
+    is_topic: false
+  - id: mentoring
+    name: 带人与培养
+    url: /topics/#concept-mentoring
     is_topic: false
 2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage:
   topics:
@@ -14378,6 +15262,28 @@
     name: 版权与监修
     url: /topics/#concept-licensing
     is_topic: false
+2017-07-14-interview-woman-excite-2017-yuyama-pikachu-pokeball:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: movie
+    name: 剧场版
+    url: /topics/#concept-movie
+    is_topic: false
+  - id: theme
+    name: 作品主题
+    url: /topics/#concept-theme
+    is_topic: false
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
+    is_topic: false
 2017-07-15-interview-cgworld-creatures-3d-character-life:
   concepts:
   - id: art-direction
@@ -14399,6 +15305,50 @@
   - id: illustration
     name: 插画与设定图
     url: /topics/#concept-illustration
+    is_topic: false
+2017-07-23-interview-cinematoday-2017-yuyama-i-choose-you-origin:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: movie
+    name: 剧场版
+    url: /topics/#concept-movie
+    is_topic: false
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
+    is_topic: false
+2017-07-30-interview-animeanime-2017-kimi-ni-kimeta-matsumoto:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: bgm
+    name: 背景音乐
+    url: /topics/#concept-bgm
+    is_topic: false
+  - id: movie
+    name: 剧场版
+    url: /topics/#concept-movie
+    is_topic: false
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: family
+    name: 家庭与亲子
+    url: /topics/#concept-family
     is_topic: false
 2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon:
   concepts:
@@ -14620,6 +15570,28 @@
     name: 线下活动
     url: /topics/#concept-live-events
     is_topic: false
+2017-09-01-interview-4gamer-2017-cedec-niantic-pokemon-go:
+  concepts:
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: community
+    name: 玩家社群
+    url: /topics/#concept-community
+    is_topic: false
 2017-09-01-interview-gamefreak-recruit-cross-industry:
   concepts:
   - id: joining
@@ -14683,6 +15655,28 @@
   - id: live-events
     name: 线下活动
     url: /topics/#concept-live-events
+    is_topic: false
+2017-09-06-interview-bloomberg-2017-ishihara-switch-pokemon-go:
+  concepts:
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: sales
+    name: 销量
+    url: /topics/#concept-sales
     is_topic: false
 2017-09-08-gamefreak-lineblog-9297286:
   concepts:
@@ -14822,6 +15816,46 @@
   - id: antagonist
     name: 对手与反派
     url: /topics/#concept-antagonist
+    is_topic: false
+2017-11-16-interview-qetic-2017-chip-tanaka-django:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: naming
+    name: 命名
+    url: /topics/pokemon-naming/
+    is_topic: true
+2017-11-17-interview-famitsu-2017-usum-launch-masuda-ohmori-iwao:
+  concepts:
+  - id: merchandise
+    name: 周边商品
+    url: /topics/#concept-merchandise
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: sequel
+    name: 续作
+    url: /topics/#concept-sequel
+    is_topic: false
+  - id: surprise
+    name: 惊喜与发现
+    url: /topics/#concept-surprise
     is_topic: false
 2017-12-06-scan-overlap-usum-guidebook-ohmori-iwao:
   concepts:
@@ -15038,6 +16072,28 @@
     name: 地图与关卡
     url: /topics/#concept-level-design
     is_topic: false
+2018-06-06-interview-seisyou-gamefreak-tajiri-archive:
+  concepts:
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: outsourcing
+    name: 外包与协力
+    url: /topics/spinoffs-outsourcing/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: fan-works
+    name: 二创与同人
+    url: /topics/#concept-fan-works
+    is_topic: false
+  - id: planning
+    name: 企划
+    url: /topics/#concept-planning
+    is_topic: false
 2018-06-08-interview-denfaminicogamer-pokemon-go-miracle:
   concepts:
   - id: world-building
@@ -15104,6 +16160,50 @@
     name: 命名
     url: /topics/pokemon-naming/
     is_topic: true
+2018-07-05-interview-type-2018-nomura-tatsuo-pokemon-go:
+  concepts:
+  - id: programming
+    name: 程序实现
+    url: /topics/#concept-programming
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: prototype
+    name: 原型与试作
+    url: /topics/#concept-prototype
+    is_topic: false
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
+    is_topic: false
+  - id: social-impact
+    name: 社会反响
+    url: /topics/#concept-social-impact
+    is_topic: false
+2018-07-14-interview-mantanweb-2018-yuyama-yajima-pokemon-movie:
+  concepts:
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+  - id: licensing
+    name: 版权与监修
+    url: /topics/#concept-licensing
+    is_topic: false
+  - id: movie
+    name: 剧场版
+    url: /topics/#concept-movie
+    is_topic: false
 2018-07-26-interview-creators-of-pikachu:
   concepts:
   - id: anime
@@ -15132,6 +16232,28 @@
     name: 宝可梦设计
     url: /topics/character-design/
     is_topic: true
+2018-08-01-interview-business-insider-2018-kawashima-niantic-ar:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: screen-look
+    name: 画面表现
+    url: /topics/#concept-screen-look
+    is_topic: false
+  - id: social-impact
+    name: 社会反响
+    url: /topics/#concept-social-impact
+    is_topic: false
+  - id: spinoff
+    name: 外传作品
+    url: /topics/#concept-spinoff
+    is_topic: false
 2018-08-07-research-helixchamber-satoshi-tajiri-manga:
   concepts:
   - id: cry-design
@@ -15154,6 +16276,28 @@
     name: 宝可梦设计
     url: /topics/character-design/
     is_topic: true
+2018-08-22-interview-cho-animedia-2018-yuyama-yajima-power-of-us:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: movie
+    name: 剧场版
+    url: /topics/#concept-movie
+    is_topic: false
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
+    is_topic: false
+  - id: anime-writing
+    name: 动画的写法
+    url: /topics/#concept-anime-writing
+    is_topic: false
 2018-09-03-interview-sankei-2018-tajiri-portrait:
   concepts:
   - id: nature-and-bugs
@@ -15308,6 +16452,50 @@
     name: 老玩家与新玩家
     url: /topics/#concept-player-segments
     is_topic: false
+2018-11-16-interview-akiba-souken-2018-lgpe-launch-event:
+  concepts:
+  - id: cry-design
+    name: 叫声
+    url: /topics/audio-design/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: stage-model
+    name: 舞台取材
+    url: /topics/stage-model/
+    is_topic: true
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: surprise
+    name: 惊喜与发现
+    url: /topics/#concept-surprise
+    is_topic: false
+2018-12-01-interview-4gamer-2018-lets-go-soundtrack-masuda-kageyama:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: bgm
+    name: 背景音乐
+    url: /topics/#concept-bgm
+    is_topic: false
+  - id: data-management
+    name: 数据与存档
+    url: /topics/#concept-data-management
+    is_topic: false
+  - id: live-events
+    name: 线下活动
+    url: /topics/#concept-live-events
+    is_topic: false
 2018-12-01-interview-pokemon-recruit-communication-egami:
   concepts:
   - id: trade
@@ -15373,6 +16561,72 @@
   - id: illustration
     name: 插画与设定图
     url: /topics/#concept-illustration
+    is_topic: false
+2019-03-14-interview-famitsu-2019-nagashima-okamoto-ptcg:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+2019-03-18-interview-4gamer-2019-nagashima-okamoto-ponita-ptcg:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: family
+    name: 家庭与亲子
+    url: /topics/#concept-family
+    is_topic: false
+2019-03-30-interview-vantan-2019-arita-mitsuhiro-live-drawing:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: community
+    name: 玩家社群
+    url: /topics/#concept-community
     is_topic: false
 2019-04-01-interview-gamefreak-recruit-pg-yi:
   concepts:
@@ -15484,6 +16738,28 @@
     name: 世界观设定
     url: /topics/pokemon-ecology/
     is_topic: true
+2019-06-13-interview-pokemon-com-2019-e3-swsh-masuda-ohmori:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: stage-model
+    name: 舞台取材
+    url: /topics/stage-model/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
 2019-07-15-interview-oricon-2019-team-rocket-21st-anniversary:
   concepts:
   - id: anime
@@ -15528,6 +16804,72 @@
     name: 背景音乐
     url: /topics/#concept-bgm
     is_topic: false
+2019-07-24-interview-famitsu-app-2019-pokemon-masters-sasaki:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: evolution-design
+    name: 进化的设计
+    url: /topics/#concept-evolution-design
+    is_topic: false
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
+    is_topic: false
+2019-07-25-interview-4gamer-2019-pokemon-masters-sasaki-qa:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
+    is_topic: false
+  - id: evolution-design
+    name: 进化的设计
+    url: /topics/#concept-evolution-design
+    is_topic: false
+  - id: main-story
+    name: 主线流程
+    url: /topics/#concept-main-story
+    is_topic: false
+2019-08-05-interview-gamespot-2019-arita-mitsuhiro-hidden-stories:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
 2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm:
   concepts:
   - id: art-direction
@@ -15550,6 +16892,16 @@
     name: 3D 与建模
     url: /topics/#concept-three-d
     is_topic: false
+2019-09-15-interview-corocoro-2019-matsumoto-rica-alola-champion:
+  concepts:
+  - id: voice
+    name: 配音
+    url: /topics/#concept-voice
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
 2019-09-18-interview-fukko-design-2019-talk-kasejima:
   concepts:
   - id: marketing
@@ -15560,11 +16912,51 @@
     name: 免费与付费
     url: /topics/#concept-price-model
     is_topic: false
+2019-09-27-interview-automaton-2019-creatures-detective-pikachu:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: planning
+    name: 企划
+    url: /topics/#concept-planning
+    is_topic: false
+  - id: recruiting
+    name: 招聘与新人
+    url: /topics/#concept-recruiting
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
 2019-10-01-interview-gi-2019-dexit:
   concepts:
   - id: collection
     name: 收集与图鉴
     url: /topics/#concept-collection
+    is_topic: false
+2019-10-10-interview-choanimedia-2019-sun-moon-daiki-tomiyasu:
+  concepts:
+  - id: anime-writing
+    name: 动画的写法
+    url: /topics/#concept-anime-writing
+    is_topic: false
+  - id: character-design
+    name: 角色设计
+    url: /topics/#concept-character-design
+    is_topic: false
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+  - id: randomness
+    name: 随机与运气
+    url: /topics/#concept-randomness
     is_topic: false
 2019-10-19-interview-gamefreak-rnd-2019:
   concepts:
@@ -15775,6 +17167,46 @@
   - id: family
     name: 家庭与亲子
     url: /topics/#concept-family
+    is_topic: false
+2019-10-25-interview-gamewatch-2019-sword-shield-media-preview:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: sequel
+    name: 续作
+    url: /topics/#concept-sequel
+    is_topic: false
+  - id: marketing
+    name: 宣传
+    url: /topics/#concept-marketing
+    is_topic: false
+  - id: antagonist
+    name: 对手与反派
+    url: /topics/#concept-antagonist
+    is_topic: false
+2019-11-03-interview-corocoro-2019-matsumoto-rica-professor-oak:
+  concepts:
+  - id: anime-writing
+    name: 动画的写法
+    url: /topics/#concept-anime-writing
+    is_topic: false
+  - id: theme
+    name: 作品主题
+    url: /topics/#concept-theme
+    is_topic: false
+  - id: voice
+    name: 配音
+    url: /topics/#concept-voice
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
     is_topic: false
 2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest:
   concepts:
@@ -16036,6 +17468,28 @@
     name: 手机应用
     url: /topics/#concept-mobile-app
     is_topic: false
+2020-07-12-interview-dime-2020-pokemon-unite-hoshino:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: competitive
+    name: 竞技与官方大赛
+    url: /topics/#concept-competitive
+    is_topic: false
+  - id: level-exp
+    name: 等级与经验
+    url: /topics/#concept-level-exp
+    is_topic: false
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
 2020-08-07-interview-pokemon-2020-twilight-wings-04-yamashita-watanabe:
   concepts:
   - id: anime
@@ -16123,6 +17577,28 @@
   - id: nostalgia
     name: 怀旧
     url: /topics/#concept-nostalgia
+    is_topic: false
+2020-12-23-interview-corocoro-2020-yajima-tetsuo-movie-coco:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: family
+    name: 家庭与亲子
+    url: /topics/#concept-family
+    is_topic: false
+  - id: movie
+    name: 剧场版
+    url: /topics/#concept-movie
+    is_topic: false
+  - id: education
+    name: 教育与育儿
+    url: /topics/#concept-education
+    is_topic: false
+  - id: voice
+    name: 配音
+    url: /topics/#concept-voice
     is_topic: false
 2020-12-25-interview-corocoro-coco-okazaki-taiiku:
   concepts:
@@ -16415,6 +17891,28 @@
     name: 联网服务
     url: /topics/#concept-online-service
     is_topic: false
+2021-05-07-interview-pashplus-2021-tomiyasu-daiki-yamashita-daiki:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: voice
+    name: 配音
+    url: /topics/#concept-voice
+    is_topic: false
+  - id: competitive
+    name: 竞技与官方大赛
+    url: /topics/#concept-competitive
+    is_topic: false
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
 2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology:
   concepts:
   - id: collaboration
@@ -16579,6 +18077,28 @@
     name: 完成度与打磨
     url: /topics/#concept-quality
     is_topic: false
+2021-07-26-interview-ptcgic-2022-col01-directors-illustration-points:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
 2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure:
   concepts:
   - id: nature-and-bugs
@@ -16641,6 +18161,28 @@
     name: 自然与昆虫采集
     url: /topics/pokemon-ecology/
     is_topic: true
+2021-09-27-interview-ptcgic-2022-col02-egawa-akira-making-milotic:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: hand-drawn
+    name: 手绘与画材
+    url: /topics/#concept-hand-drawn
+    is_topic: false
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
 2021-10-20-scan-switch-2021-aiba-daisuke-fossil-museum:
   concepts:
   - id: generations
@@ -16813,6 +18355,28 @@
     name: 背景音乐
     url: /topics/#concept-bgm
     is_topic: false
+2021-11-15-interview-ptcgic-2022-col03-egawa-akira-sato-narumi:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
+    is_topic: false
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
 2021-11-29-interview-newspicks-pokemon-job-rotation:
   concepts:
   - id: world-building
@@ -16834,6 +18398,28 @@
   - id: recruiting
     name: 招聘与新人
     url: /topics/#concept-recruiting
+    is_topic: false
+2021-12-20-interview-ptcgic-2022-col04-nagashima-sams-global-ptcg-25th:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: social-impact
+    name: 社会反响
+    url: /topics/#concept-social-impact
     is_topic: false
 2021-12-27-interview-gamefreak-crosstalk-designer:
   topics:
@@ -17343,6 +18929,28 @@
     name: 配色
     url: /topics/#concept-color-work
     is_topic: false
+2022-02-27-interview-ptcgic-2022-col05-grand-prix-winners-dialogue:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: hand-drawn
+    name: 手绘与画材
+    url: /topics/#concept-hand-drawn
+    is_topic: false
+  - id: color-work
+    name: 配色
+    url: /topics/#concept-color-work
+    is_topic: false
 2022-03-01-interview-tpc-recruit-new-generation:
   concepts:
   - id: nature-and-bugs
@@ -17587,6 +19195,28 @@
     name: 自然与昆虫采集
     url: /topics/pokemon-ecology/
     is_topic: true
+2022-08-12-interview-oricon-2022-yuyama-25th-movie-festival:
+  concepts:
+  - id: stage-model
+    name: 舞台取材
+    url: /topics/stage-model/
+    is_topic: true
+  - id: movie
+    name: 剧场版
+    url: /topics/#concept-movie
+    is_topic: false
+  - id: bgm
+    name: 背景音乐
+    url: /topics/#concept-bgm
+    is_topic: false
+  - id: level-design
+    name: 地图与关卡
+    url: /topics/#concept-level-design
+    is_topic: false
+  - id: prototype
+    name: 原型与试作
+    url: /topics/#concept-prototype
+    is_topic: false
 2022-08-25-interview-cedec-2022-legends-arceus-scarlet-violet-pipeline:
   concepts:
   - id: art-direction
@@ -17622,6 +19252,28 @@
   - id: color-work
     name: 配色
     url: /topics/#concept-color-work
+    is_topic: false
+2022-09-13-interview-hobonichi-2022-ishihara-rice-coffee:
+  concepts:
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+  - id: family
+    name: 家庭与亲子
+    url: /topics/#concept-family
+    is_topic: false
+  - id: marketing
+    name: 宣传
+    url: /topics/#concept-marketing
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
     is_topic: false
 2022-09-18-live-a-pokemon-explorers-reflection:
   concepts:
@@ -17711,6 +19363,28 @@
     name: 完成度与打磨
     url: /topics/#concept-quality
     is_topic: false
+2022-10-18-interview-cgworld-2022-cedec-maeza-pla-sv:
+  concepts:
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: dev-tools
+    name: 开发工具与环境
+    url: /topics/#concept-dev-tools
+    is_topic: false
+  - id: difficulty
+    name: 难易度
+    url: /topics/#concept-difficulty
+    is_topic: false
+  - id: mentoring
+    name: 带人与培养
+    url: /topics/#concept-mentoring
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
 2022-11-15-model-study-part-1:
   concepts:
   - id: art-direction
@@ -17755,6 +19429,112 @@
     name: 机能与容量
     url: /topics/gen1-dev-secrets/
     is_topic: true
+2023-01-14-interview-oricon-2023-matsumoto-rica-satoshi-26-years:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: voice
+    name: 配音
+    url: /topics/#concept-voice
+    is_topic: false
+2023-01-18-interview-gamewatch-2023-solitiba-ride-on-taya:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: three-d
+    name: 3D 与建模
+    url: /topics/#concept-three-d
+    is_topic: false
+  - id: price-model
+    name: 免费与付费
+    url: /topics/#concept-price-model
+    is_topic: false
+2023-01-20-interview-toucharcade-2023-pocket-card-jockey-ride-on-taya:
+  concepts:
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: data-management
+    name: 数据与存档
+    url: /topics/#concept-data-management
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: port
+    name: 移植
+    url: /topics/#concept-port
+    is_topic: false
+  - id: price-model
+    name: 免费与付费
+    url: /topics/#concept-price-model
+    is_topic: false
+2023-01-24-interview-4gamer-2023-solitiba-ride-on-taya:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: difficulty
+    name: 难易度
+    url: /topics/#concept-difficulty
+    is_topic: false
+2023-02-14-interview-axios-2023-game-freak-pocket-card-jockey:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: life-and-death
+    name: 生死的表述
+    url: /topics/#concept-life-and-death
+    is_topic: false
+  - id: remake
+    name: 复刻与重制
+    url: /topics/#concept-remake
+    is_topic: false
 2023-03-01-interview-pokemon-center-president-kamigo-yamaoka:
   concepts:
   - id: world-building
@@ -17798,6 +19578,28 @@
   - id: marketing
     name: 宣传
     url: /topics/#concept-marketing
+    is_topic: false
+2023-04-01-interview-creatures-kitano-yuji-top-message:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: teamwork
+    name: 分工与协作
+    url: /topics/#concept-teamwork
+    is_topic: false
+  - id: mentoring
+    name: 带人与培养
+    url: /topics/#concept-mentoring
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: three-d
+    name: 3D 与建模
+    url: /topics/#concept-three-d
     is_topic: false
 2023-04-19-interview-cgworld-2023-sv-making-1:
   concepts:
@@ -17865,6 +19667,12 @@
     name: 原型与试作
     url: /topics/#concept-prototype
     is_topic: false
+2023-05-11-interview-yomiuri-tsumugu-2023-ishihara-kogei:
+  concepts:
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
 2023-06-01-interview-pokemon-center-shibuya-store-manager:
   concepts:
   - id: world-building
@@ -17886,6 +19694,28 @@
   - id: planning
     name: 企划
     url: /topics/#concept-planning
+    is_topic: false
+2023-07-20-interview-ntv-2023-pokemon-sleep-launch-shudo:
+  concepts:
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
+  - id: licensing
+    name: 版权与监修
+    url: /topics/#concept-licensing
+    is_topic: false
+  - id: mobile-app
+    name: 手机应用
+    url: /topics/#concept-mobile-app
+    is_topic: false
+  - id: type-matchup
+    name: 属性相性
+    url: /topics/#concept-type-matchup
     is_topic: false
 2023-07-21-interview-famitsu-2023-pokemon-sleep-team:
   topics:
@@ -17964,6 +19794,50 @@
   - id: reuse
     name: 沿用与继承
     url: /topics/#concept-reuse
+    is_topic: false
+2023-08-17-interview-ptcgic-2024-col07-directors-illustration-points:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+2023-08-24-interview-cedil-2023-sv-openworld-sound-ichinose:
+  concepts:
+  - id: cry-design
+    name: 叫声
+    url: /topics/audio-design/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: debugging
+    name: 调试与除错
+    url: /topics/#concept-debugging
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: open-world
+    name: 开放世界
+    url: /topics/#concept-open-world
     is_topic: false
 2023-08-24-interview-denfami-2023-cedec-visual:
   concepts:
@@ -18085,6 +19959,50 @@
     name: 带人与培养
     url: /topics/#concept-mentoring
     is_topic: false
+2023-09-02-interview-famitsu-2023-cedec-sv-visual-pipeline:
+  concepts:
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+2023-09-06-interview-forbes-japan-2023-utsunomiya-pokemon-strategy:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: social-impact
+    name: 社会反响
+    url: /topics/#concept-social-impact
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
 2023-09-10-interview-pokemon-recruit-data:
   concepts:
   - id: nature-and-bugs
@@ -18106,6 +20024,28 @@
   - id: collaboration
     name: 联动
     url: /topics/#concept-collaboration
+    is_topic: false
+2023-09-15-interview-dime-2023-utsunomiya-coo:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: licensing
+    name: 版权与监修
+    url: /topics/#concept-licensing
     is_topic: false
 2023-09-25-interview-tsukuba-newspaper-2023-ishihara-tsunekazu:
   concepts:
@@ -18165,12 +20105,56 @@
     name: 版权与监修
     url: /topics/#concept-licensing
     is_topic: false
+2023-10-25-interview-ptcgic-2024-col08-furusawa-atsushi-making-arcanine:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: hand-drawn
+    name: 手绘与画材
+    url: /topics/#concept-hand-drawn
+    is_topic: false
 2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center:
   concepts:
   - id: merchandise
     name: 周边商品
     url: /topics/#concept-merchandise
     is_topic: false
+2023-11-01-interview-guardian-2023-creatures-how-pokemon-cards-are-made:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
 2023-11-16-interview-johtotimes-2023-craig-turvey-snorlax-contest:
   concepts:
   - id: tcg
@@ -18237,6 +20221,72 @@
     name: 企划
     url: /topics/#concept-planning
     is_topic: false
+2023-11-21-interview-ptcgic-2024-col09-takuyoa-making-greninja-ex:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: stage-model
+    name: 舞台取材
+    url: /topics/stage-model/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: hand-drawn
+    name: 手绘与画材
+    url: /topics/#concept-hand-drawn
+    is_topic: false
+2023-12-04-interview-natalie-2023-nocchi-creatures-ptcg-part2:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+2023-12-20-interview-ptcgic-2024-col10-ptcgic-2022-winners-interview:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
 2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music:
   concepts:
   - id: composing
@@ -18391,6 +20441,28 @@
     name: 世界观设定
     url: /topics/pokemon-ecology/
     is_topic: true
+2024-02-16-interview-pokemonryuoh-2024-ishihara-fujii-sota:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: randomness
+    name: 随机与运气
+    url: /topics/#concept-randomness
+    is_topic: false
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
+  - id: competitive
+    name: 竞技与官方大赛
+    url: /topics/#concept-competitive
+    is_topic: false
 2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft:
   concepts:
   - id: anime
@@ -18435,6 +20507,46 @@
     name: 配色
     url: /topics/#concept-color-work
     is_topic: false
+2024-03-22-interview-cgworld-2024-brave-asagi-3dcg-part1:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
+    is_topic: false
+  - id: three-d
+    name: 3D 与建模
+    url: /topics/#concept-three-d
+    is_topic: false
+  - id: color-work
+    name: 配色
+    url: /topics/#concept-color-work
+    is_topic: false
+  - id: dev-tools
+    name: 开发工具与环境
+    url: /topics/#concept-dev-tools
+    is_topic: false
+2024-03-22-interview-cgworld-2024-brave-asagi-3dcg-part2:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: three-d
+    name: 3D 与建模
+    url: /topics/#concept-three-d
+    is_topic: false
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
+    is_topic: false
+  - id: mystery
+    name: 神秘感
+    url: /topics/#concept-mystery
+    is_topic: false
 2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility:
   concepts:
   - id: screen-look
@@ -18456,6 +20568,28 @@
   - id: quality
     name: 完成度与打磨
     url: /topics/#concept-quality
+    is_topic: false
+2024-04-20-interview-mikiki-2024-hirokazu-tanaka-more-lost-tapes:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: bgm
+    name: 背景音乐
+    url: /topics/#concept-bgm
+    is_topic: false
+  - id: antagonist
+    name: 对手与反派
+    url: /topics/#concept-antagonist
     is_topic: false
 2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports:
   topics:
@@ -18755,6 +20889,28 @@
     name: 竞技与官方大赛
     url: /topics/#concept-competitive
     is_topic: false
+2024-08-21-interview-vghf-2024-ep126-gail-tilden-transcript:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: naming
+    name: 命名
+    url: /topics/pokemon-naming/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
 2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports:
   concepts:
   - id: tcg
@@ -18820,6 +20976,28 @@
   - id: mobile-app
     name: 手机应用
     url: /topics/#concept-mobile-app
+    is_topic: false
+2024-11-14-interview-hillslife-2024-ishihara-pokemon-craftsmanship:
+  concepts:
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: family
+    name: 家庭与亲子
+    url: /topics/#concept-family
+    is_topic: false
+  - id: items
+    name: 道具与精灵球
+    url: /topics/#concept-items
+    is_topic: false
+  - id: live-events
+    name: 线下活动
+    url: /topics/#concept-live-events
     is_topic: false
 2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata:
   topics:
@@ -18961,6 +21139,28 @@
     name: 家庭与亲子
     url: /topics/#concept-family
     is_topic: false
+2025-01-30-interview-googleplay-2025-tcg-pocket-tsujikawa-nagaya:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
+  - id: color-work
+    name: 配色
+    url: /topics/#concept-color-work
+    is_topic: false
 2025-01-31-corporate-topic-31-ana-in-flight-safety-video:
   concepts:
   - id: art-direction
@@ -19040,6 +21240,28 @@
   - id: antagonist
     name: 对手与反派
     url: /topics/#concept-antagonist
+    is_topic: false
+2025-03-05-interview-bbc-2025-ishihara-50-100-years:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: merchandise
+    name: 周边商品
+    url: /topics/#concept-merchandise
+    is_topic: false
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
     is_topic: false
 2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china:
   concepts:
@@ -19221,6 +21443,28 @@
     name: 属性相性
     url: /topics/#concept-type-matchup
     is_topic: false
+2025-06-18-interview-timetree-2025-chip-tanaka-sion:
+  concepts:
+  - id: composing
+    name: 作曲
+    url: /topics/audio-design/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
 2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda:
   concepts:
   - id: composing
@@ -19305,6 +21549,28 @@
     name: 周边商品
     url: /topics/#concept-merchandise
     is_topic: false
+2025-07-26-interview-4gamer-2025-cedec-tcg-pocket-dena:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: work-style
+    name: 工作方式
+    url: /topics/#concept-work-style
+    is_topic: false
+  - id: schedule
+    name: 日程与期限
+    url: /topics/#concept-schedule
+    is_topic: false
+  - id: planning
+    name: 企划
+    url: /topics/#concept-planning
+    is_topic: false
 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards:
   concepts:
   - id: tcg
@@ -19327,6 +21593,24 @@
     name: 自然与昆虫采集
     url: /topics/pokemon-ecology/
     is_topic: true
+2025-08-08-interview-dwc-2025-kosugi-pokemon-sleep-lecture:
+  concepts:
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: overseas
+    name: 海外发行
+    url: /topics/#concept-overseas
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
 2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book:
   topics:
   - slug: pokemon-ecology
@@ -19397,6 +21681,28 @@
     name: 版权与监修
     url: /topics/#concept-licensing
     is_topic: false
+2025-10-25-interview-dime-2025-tcg-pocket-tpc-creatures-dena:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: media-mix
+    name: 媒体展开
+    url: /topics/media-mix-anime/
+    is_topic: true
 2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history:
   concepts:
   - id: collaboration
@@ -19419,6 +21725,28 @@
     name: 家庭与亲子
     url: /topics/#concept-family
     is_topic: false
+2025-11-13-interview-famitsu-2025-pokemon-sleep-2nd-anniversary:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: outsourcing
+    name: 外包与协力
+    url: /topics/spinoffs-outsourcing/
+    is_topic: true
 2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii:
   topics:
   - slug: pokemon-tcg
@@ -19607,6 +21935,28 @@
     name: 日程与期限
     url: /topics/#concept-schedule
     is_topic: false
+2025-12-12-interview-4gamer-2025-app-store-awards-tcg-pocket:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: sfx
+    name: 音效
+    url: /topics/#concept-sfx
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
 2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy:
   concepts:
   - id: battle-system
@@ -19628,6 +21978,38 @@
   - id: screen-look
     name: 画面表现
     url: /topics/#concept-screen-look
+    is_topic: false
+2026-01-01-interview-tpc-recruit-top-message-ishihara:
+  concepts:
+  - id: trade
+    name: 通信交换
+    url: /topics/game-communication/
+    is_topic: true
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
+    is_topic: false
+  - id: surprise
+    name: 惊喜与发现
+    url: /topics/#concept-surprise
+    is_topic: false
+  - id: recruiting
+    name: 招聘与新人
+    url: /topics/#concept-recruiting
+    is_topic: false
+2026-01-20-interview-inside-2026-ishihara-nyga-legend-award:
+  concepts:
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: nostalgia
+    name: 怀旧
+    url: /topics/#concept-nostalgia
     is_topic: false
 2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy:
   concepts:
@@ -19691,6 +22073,94 @@
     name: 教育与育儿
     url: /topics/#concept-education
     is_topic: false
+2026-02-15-interview-creatures-recruit-card-game-designer-qa-is:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+2026-02-15-interview-creatures-recruit-card-game-designer-sy:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: social-impact
+    name: 社会反响
+    url: /topics/#concept-social-impact
+    is_topic: false
+2026-02-15-interview-creatures-recruit-card-graphic-design-oh:
+  concepts:
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+2026-02-15-interview-creatures-recruit-card-graphic-designer-nu:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
 2026-02-15-interview-creatures-recruit-card-illustration-kr:
   concepts:
   - id: tcg
@@ -19712,6 +22182,116 @@
   - id: marketing
     name: 宣传
     url: /topics/#concept-marketing
+    is_topic: false
+2026-02-15-interview-creatures-recruit-card-illustration-sy:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: licensing
+    name: 版权与监修
+    url: /topics/#concept-licensing
+    is_topic: false
+2026-02-15-interview-creatures-recruit-card-pm-ns:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: teamwork
+    name: 分工与协作
+    url: /topics/#concept-teamwork
+    is_topic: false
+  - id: competitive
+    name: 竞技与官方大赛
+    url: /topics/#concept-competitive
+    is_topic: false
+  - id: dev-tools
+    name: 开发工具与环境
+    url: /topics/#concept-dev-tools
+    is_topic: false
+2026-02-15-interview-creatures-recruit-card-pm-tm:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: teamwork
+    name: 分工与协作
+    url: /topics/#concept-teamwork
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+2026-02-15-interview-creatures-recruit-card-product-planner-sy:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: education
+    name: 教育与育儿
+    url: /topics/#concept-education
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+2026-02-15-interview-creatures-recruit-card-progress-sr:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
     is_topic: false
 2026-02-15-interview-creatures-recruit-card-project-planner-mm:
   concepts:
@@ -19757,6 +22337,94 @@
     name: 原型与试作
     url: /topics/#concept-prototype
     is_topic: false
+2026-02-15-interview-creatures-recruit-cg-animator-oy:
+  concepts:
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: three-d
+    name: 3D 与建模
+    url: /topics/#concept-three-d
+    is_topic: false
+  - id: motion
+    name: 动作设计
+    url: /topics/#concept-motion
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+2026-02-15-interview-creatures-recruit-cg-character-modeler-os:
+  concepts:
+  - id: anime
+    name: 电视动画
+    url: /topics/media-mix-anime/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: level-design
+    name: 地图与关卡
+    url: /topics/#concept-level-design
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+2026-02-15-interview-creatures-recruit-cg-uiux-designer-nj:
+  concepts:
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: planning
+    name: 企划
+    url: /topics/#concept-planning
+    is_topic: false
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
+  - id: items
+    name: 道具与精灵球
+    url: /topics/#concept-items
+    is_topic: false
+2026-02-15-interview-creatures-recruit-cg-vfx-designer-bj:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: dev-tools
+    name: 开发工具与环境
+    url: /topics/#concept-dev-tools
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: planning
+    name: 企划
+    url: /topics/#concept-planning
+    is_topic: false
 2026-02-15-interview-creatures-recruit-digital-newgrad-crosstalk:
   concepts:
   - id: nature-and-bugs
@@ -19778,6 +22446,226 @@
   - id: testing
     name: 测试与试玩
     url: /topics/#concept-testing
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-animator-kr:
+  concepts:
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: motion
+    name: 动作设计
+    url: /topics/#concept-motion
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: anime-writing
+    name: 动画的写法
+    url: /topics/#concept-anime-writing
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-game-designer-st:
+  concepts:
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: sequel
+    name: 续作
+    url: /topics/#concept-sequel
+    is_topic: false
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
+    is_topic: false
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-game-designer-yy:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-pm-hy:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: main-story
+    name: 主线流程
+    url: /topics/#concept-main-story
+    is_topic: false
+  - id: mentoring
+    name: 带人与培养
+    url: /topics/#concept-mentoring
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-pm-sm:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: work-style
+    name: 工作方式
+    url: /topics/#concept-work-style
+    is_topic: false
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: education
+    name: 教育与育儿
+    url: /topics/#concept-education
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-programmer-kk:
+  concepts:
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: programming
+    name: 程序实现
+    url: /topics/#concept-programming
+    is_topic: false
+  - id: camera
+    name: 视角与镜头
+    url: /topics/#concept-camera
+    is_topic: false
+  - id: color-work
+    name: 配色
+    url: /topics/#concept-color-work
+    is_topic: false
+  - id: dialogue
+    name: 台词
+    url: /topics/#concept-dialogue
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-programmer-kt:
+  concepts:
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: programming
+    name: 程序实现
+    url: /topics/#concept-programming
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: sequel
+    name: 续作
+    url: /topics/#concept-sequel
+    is_topic: false
+  - id: testing
+    name: 测试与试玩
+    url: /topics/#concept-testing
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-programmer-sh:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: programming
+    name: 程序实现
+    url: /topics/#concept-programming
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: mentoring
+    name: 带人与培养
+    url: /topics/#concept-mentoring
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-ta-uk:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: three-d
+    name: 3D 与建模
+    url: /topics/#concept-three-d
+    is_topic: false
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+2026-02-15-interview-creatures-recruit-digitalgame-technical-artist-ss:
+  concepts:
+  - id: motion
+    name: 动作设计
+    url: /topics/#concept-motion
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: planning
+    name: 企划
+    url: /topics/#concept-planning
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: reuse
+    name: 沿用与继承
+    url: /topics/#concept-reuse
     is_topic: false
 2026-02-15-interview-creatures-recruit-management-crosstalk:
   concepts:
@@ -19801,6 +22689,28 @@
     name: 易懂与门槛
     url: /topics/#concept-easy-to-grasp
     is_topic: false
+2026-02-15-interview-creatures-recruit-pokepoke-illustration-director-ha:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: illustration
+    name: 插画与设定图
+    url: /topics/#concept-illustration
+    is_topic: false
+  - id: mentoring
+    name: 带人与培养
+    url: /topics/#concept-mentoring
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
 2026-02-15-interview-creatures-recruit-pokepoke-product-planner:
   concepts:
   - id: tcg
@@ -19822,6 +22732,116 @@
   - id: teamwork
     name: 分工与协作
     url: /topics/#concept-teamwork
+    is_topic: false
+2026-02-15-interview-creatures-recruit-staff-general-affairs-ym:
+  concepts:
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: difficulty
+    name: 难易度
+    url: /topics/#concept-difficulty
+    is_topic: false
+  - id: connection
+    name: 人与人的连接
+    url: /topics/#concept-connection
+    is_topic: false
+  - id: education
+    name: 教育与育儿
+    url: /topics/#concept-education
+    is_topic: false
+  - id: stage-music
+    name: 音乐剧与演出
+    url: /topics/#concept-stage-music
+    is_topic: false
+2026-02-15-interview-creatures-recruit-staff-hr-ka:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: recruiting
+    name: 招聘与新人
+    url: /topics/#concept-recruiting
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: merchandise
+    name: 周边商品
+    url: /topics/#concept-merchandise
+    is_topic: false
+  - id: education
+    name: 教育与育儿
+    url: /topics/#concept-education
+    is_topic: false
+2026-02-15-interview-creatures-recruit-staff-it-mk:
+  concepts:
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: outsourcing
+    name: 外包与协力
+    url: /topics/spinoffs-outsourcing/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
+2026-02-15-interview-creatures-recruit-staff-it-nn:
+  concepts:
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: multiplayer
+    name: 多人同乐
+    url: /topics/#concept-multiplayer
+    is_topic: false
+  - id: online-service
+    name: 联网服务
+    url: /topics/#concept-online-service
+    is_topic: false
+  - id: planning
+    name: 企划
+    url: /topics/#concept-planning
+    is_topic: false
+2026-02-15-interview-creatures-recruit-workstyle-crosstalk:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: recruiting
+    name: 招聘与新人
+    url: /topics/#concept-recruiting
+    is_topic: false
+  - id: work-style
+    name: 工作方式
+    url: /topics/#concept-work-style
+    is_topic: false
+  - id: education
+    name: 教育与育儿
+    url: /topics/#concept-education
     is_topic: false
 2026-02-16-corporate-topic-49-line-stickers-unique-cuteness:
   concepts:
@@ -20075,6 +23095,72 @@
     name: 进化的设计
     url: /topics/#concept-evolution-design
     is_topic: false
+2026-03-25-interview-gamesradar-2026-champions-hoshino:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: easy-to-grasp
+    name: 易懂与门槛
+    url: /topics/#concept-easy-to-grasp
+    is_topic: false
+  - id: evolution-design
+    name: 进化的设计
+    url: /topics/#concept-evolution-design
+    is_topic: false
+2026-03-25-interview-hypebeast-2026-champions-hoshino:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: evolution-design
+    name: 进化的设计
+    url: /topics/#concept-evolution-design
+    is_topic: false
+  - id: raising
+    name: 培育
+    url: /topics/#concept-raising
+    is_topic: false
+  - id: testing
+    name: 测试与试玩
+    url: /topics/#concept-testing
+    is_topic: false
+2026-03-25-interview-vgc-2026-champions-hoshino:
+  concepts:
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: generations
+    name: 世代与代际
+    url: /topics/generational-dev/
+    is_topic: true
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
 2026-03-26-interview-sankei-ishihara-pokemon-30th:
   concepts:
   - id: cable-link
@@ -20515,6 +23601,24 @@
     name: 联动
     url: /topics/#concept-collaboration
     is_topic: false
+2026-07-22-interview-cedil-2026-tcg-pocket-card-logic:
+  concepts:
+  - id: tcg
+    name: 集换式卡牌
+    url: /topics/pokemon-tcg/
+    is_topic: true
+  - id: programming
+    name: 程序实现
+    url: /topics/#concept-programming
+    is_topic: false
+  - id: joining
+    name: 进公司之前
+    url: /topics/#concept-joining
+    is_topic: false
+  - id: recruiting
+    name: 招聘与新人
+    url: /topics/#concept-recruiting
+    is_topic: false
 2026-07-22-interview-denfami-2026-cedec-battle:
   concepts:
   - id: battle-system
@@ -20773,6 +23877,28 @@
     name: 机能与容量
     url: /topics/gen1-dev-secrets/
     is_topic: true
+2026-08-31-interview-screenrant-2026-champions-hoshino:
+  concepts:
+  - id: balance
+    name: 平衡调整
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: competitive
+    name: 竞技与官方大赛
+    url: /topics/#concept-competitive
+    is_topic: false
+  - id: color-work
+    name: 配色
+    url: /topics/#concept-color-work
+    is_topic: false
+  - id: community
+    name: 玩家社群
+    url: /topics/#concept-community
+    is_topic: false
 2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival:
   concepts:
   - id: world-building
@@ -20794,6 +23920,24 @@
   - id: items
     name: 道具与精灵球
     url: /topics/#concept-items
+    is_topic: false
+2026-09-14-interview-oricon-2026-pokemon-sleep-pokeball-hotel:
+  concepts:
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: items
+    name: 道具与精灵球
+    url: /topics/#concept-items
+    is_topic: false
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: surprise
+    name: 惊喜与发现
+    url: /topics/#concept-surprise
     is_topic: false
 2026-09-17-interview-cgworld-2026-cedec-pkmnza:
   concepts:
@@ -20959,6 +24103,28 @@
     name: 易懂与门槛
     url: /topics/#concept-easy-to-grasp
     is_topic: false
+2026-10-22-interview-automaton-2026-gamefreak-narita-fluid-sim:
+  concepts:
+  - id: hardware-limits
+    name: 机能与容量
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: testing
+    name: 测试与试玩
+    url: /topics/#concept-testing
+    is_topic: false
+  - id: screen-look
+    name: 画面表现
+    url: /topics/#concept-screen-look
+    is_topic: false
+  - id: sequel
+    name: 续作
+    url: /topics/#concept-sequel
+    is_topic: false
 2026-11-02-interview-dengeki-30th-ep17-1996-2026-finale:
   concepts:
   - id: generations
@@ -21003,6 +24169,24 @@
     name: 配信与赠送
     url: /topics/#concept-distribution-gift
     is_topic: false
+2026-11-11-interview-hokudai-costep-2026-kosugi-pokemon-sleep:
+  concepts:
+  - id: collaboration
+    name: 联动
+    url: /topics/#concept-collaboration
+    is_topic: false
+  - id: collection
+    name: 收集与图鉴
+    url: /topics/#concept-collection
+    is_topic: false
+  - id: quality
+    name: 完成度与打磨
+    url: /topics/#concept-quality
+    is_topic: false
+  - id: surprise
+    name: 惊喜与发现
+    url: /topics/#concept-surprise
+    is_topic: false
 2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design:
   concepts:
   - id: world-building
@@ -21046,4 +24230,70 @@
   - id: sfx
     name: 音效
     url: /topics/#concept-sfx
+    is_topic: false
+2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori:
+  concepts:
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: battle-system
+    name: 对战系统
+    url: /topics/battle-mechanics/
+    is_topic: true
+  - id: dev-cycle
+    name: 开发周期
+    url: /topics/gen1-dev-secrets/
+    is_topic: true
+2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura:
+  concepts:
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: stage-model
+    name: 舞台取材
+    url: /topics/stage-model/
+    is_topic: true
+  - id: world-building
+    name: 世界观设定
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: evolution-design
+    name: 进化的设计
+    url: /topics/#concept-evolution-design
+    is_topic: false
+2026-12-17-scan-pokemon-30th-artbook-vol3-designers:
+  concepts:
+  - id: pokemon-design
+    name: 宝可梦设计
+    url: /topics/character-design/
+    is_topic: true
+  - id: stage-model
+    name: 舞台取材
+    url: /topics/stage-model/
+    is_topic: true
+  - id: art-direction
+    name: 美术风格
+    url: /topics/character-design/
+    is_topic: true
+  - id: nature-and-bugs
+    name: 自然与昆虫采集
+    url: /topics/pokemon-ecology/
+    is_topic: true
+  - id: evolution-design
+    name: 进化的设计
+    url: /topics/#concept-evolution-design
     is_topic: false

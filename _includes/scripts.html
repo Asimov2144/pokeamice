@@ -24,6 +24,8 @@
   <script src="{{ '/assets/js/article-annotations.js' | relative_url }}"></script>
 {% endif %}
 
+{%- comment -%} global light / dark theme toggle & reader synchronization {%- endcomment -%}
+<script src="{{ '/assets/js/theme-sync.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
 {%- comment -%} tooltips and the person / game hover cards, on every page {%- endcomment -%}
 <script src="{{ '/assets/js/tip.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
 {%- comment -%} quote and cite an article: a long copy carries its source, a selection becomes a quotation or a quote card {%- endcomment -%}

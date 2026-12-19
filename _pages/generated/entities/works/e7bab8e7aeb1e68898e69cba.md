@@ -1,0 +1,15 @@
+---
+layout: null
+permalink: "/entities/works/e7bab8e7aeb1e68898e69cba/"
+sitemap: false
+search: false
+---
+
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>已并入：纸箱战机</title>
+<link rel="canonical" href="{{ '/entities/works/纸箱战机/' | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/entities/works/纸箱战机/' | relative_url }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ '/entities/works/纸箱战机/' | relative_url }}");</script>
+</head><body><p>该页面已统一并入<a href="{{ '/entities/works/纸箱战机/' | relative_url }}">纸箱战机</a>。</p></body></html>

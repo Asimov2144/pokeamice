@@ -1,0 +1,597 @@
+{
+ "id": "interview-4gamer-2016-pokemon-go-niantic-tpc-roundtable",
+ "stem": "2016-10-13-interview-4gamer-2016-pokemon-go-niantic-tpc-roundtable",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 178
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     163,
+     164
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小火龙",
+    "ndex": 4,
+    "seg": [
+     140,
+     164
+    ],
+    "as": [
+     "小火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "杰尼龟",
+    "ndex": 7,
+    "seg": [
+     164
+    ],
+    "as": [
+     "杰尼龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     136,
+     138,
+     139,
+     140
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "派拉斯",
+    "ndex": 46,
+    "seg": [
+     39
+    ],
+    "as": [
+     "派拉斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "可达鸭",
+    "ndex": 54,
+    "seg": [
+     170
+    ],
+    "as": [
+     "可达鸭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鲤鱼王",
+    "ndex": 129,
+    "seg": [
+     172
+    ],
+    "as": [
+     "鲤鱼王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡比兽",
+    "ndex": 143,
+    "seg": [
+     100,
+     167
+    ],
+    "as": [
+     "卡比兽"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "Pokémon GO",
+    "slug": null,
+    "seg": [
+     0,
+     3,
+     5,
+     8,
+     11,
+     17
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     23,
+     41,
+     163
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Ingress",
+    "slug": null,
+    "seg": [
+     13,
+     32,
+     47,
+     49,
+     80,
+     83
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "野村达雄",
+    "slug": "nomura-tatsuo",
+    "role": "speaker",
+    "seg": [
+     10,
+     13,
+     15,
+     17,
+     19,
+     21
+    ]
+   },
+   {
+    "name": "宇都宫崇人",
+    "slug": "utsunomiya-takato",
+    "role": "speaker",
+    "seg": [
+     27,
+     36,
+     38,
+     40,
+     49,
+     51
+    ]
+   },
+   {
+    "name": "4Gamer",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     48,
+     50,
+     52,
+     54,
+     57,
+     61
+    ]
+   },
+   {
+    "name": "河合敬一",
+    "slug": "he-he-jing-yi",
+    "role": "speaker",
+    "seg": [
+     59,
+     64,
+     76,
+     91,
+     100,
+     124
+    ]
+   },
+   {
+    "name": "曾羽孝则",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     83,
+     85,
+     87,
+     89,
+     111,
+     112
+    ]
+   },
+   {
+    "name": "野村氏",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     145,
+     147,
+     150,
+     152,
+     154,
+     156
+    ]
+   },
+   {
+    "name": "曾羽氏",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     163,
+     165
+    ]
+   },
+   {
+    "name": "4Gamer编辑部",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     8,
+     11,
+     12,
+     14,
+     16,
+     18
+    ]
+   },
+   {
+    "name": "4Gamer.net",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     25,
+     28,
+     29,
+     31,
+     33,
+     35
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     1,
+     118
+    ],
+    "as": [
+     "测试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     3
+    ],
+    "as": [
+     "亲子"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     3,
+     69,
+     113,
+     114,
+     117,
+     118
+    ],
+    "as": [
+     "精灵球",
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     3,
+     43
+    ],
+    "as": [
+     "智能手机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     3,
+     46,
+     67,
+     130,
+     131,
+     132
+    ],
+    "as": [
+     "核心玩家",
+     "年龄层"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "price-model",
+    "name": "免费与付费",
+    "facet": "business",
+    "seg": [
+     11,
+     71,
+     108,
+     109
+    ],
+    "as": [
+     "免费",
+     "付费"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     17,
+     24
+    ],
+    "as": [
+     "儿童",
+     "小学生"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "multiplayer",
+    "name": "多人同乐",
+    "facet": "system",
+    "seg": [
+     20,
+     85,
+     92,
+     94
+    ],
+    "as": [
+     "一起玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "raising",
+    "name": "培育",
+    "facet": "system",
+    "seg": [
+     32
+    ],
+    "as": [
+     "培育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     46
+    ],
+    "as": [
+     "社会现象"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     47,
+     52
+    ],
+    "as": [
+     "门槛",
+     "容易理解"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     54
+    ],
+    "as": [
+     "宝可梦图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     54,
+     133,
+     148
+    ],
+    "as": [
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     54
+    ],
+    "as": [
+     "培养"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "reuse",
+    "name": "沿用与继承",
+    "facet": "process",
+    "seg": [
+     55
+    ],
+    "as": [
+     "继承"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "online-service",
+    "name": "联网服务",
+    "facet": "tech",
+    "seg": [
+     56,
+     63,
+     83
+    ],
+    "as": [
+     "服务器",
+     "联网"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     73
+    ],
+    "as": [
+     "昆虫"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     83,
+     98,
+     101,
+     157
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "guides",
+    "name": "攻略文化",
+    "facet": "audience",
+    "seg": [
+     83
+    ],
+    "as": [
+     "攻略"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     92
+    ],
+    "as": [
+     "一起做"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     138,
+     139
+    ],
+    "as": [
+     "声优"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     145
+    ],
+    "as": [
+     "平衡调整"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "live-events",
+    "name": "线下活动",
+    "facet": "business",
+    "seg": [
+     148
+    ],
+    "as": [
+     "举办活动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     154
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

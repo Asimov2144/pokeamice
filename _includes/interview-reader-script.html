@@ -96,30 +96,57 @@ same script instead of a copy. It binds to data attributes and the
       updateProgress();
     }
 
-    // 2. Ambient Reading Themes (Paper / Dark / Clean / Auto)
+    // 2. Ambient Reading Themes (Paper / Dark / Clean / Auto — synced with global body.theme-bg-black)
     var themeButtons = Array.prototype.slice.call(root.querySelectorAll("[data-theme-choice]"));
     var themeStorageKey = "pokeamiceReadingTheme";
-    function setTheme(theme) {
+    function setTheme(theme, opts) {
+      var options = opts || {};
       if (["auto", "paper", "dark", "clean"].indexOf(theme) === -1) theme = "auto";
-      if (theme === "auto") {
+      var globalDark = document.body.classList.contains("theme-bg-black");
+      var effective = (theme === "auto") ? (globalDark ? "dark" : "") : theme;
+      if (!effective) {
         root.removeAttribute("data-reading-theme");
       } else {
-        root.setAttribute("data-reading-theme", theme);
+        root.setAttribute("data-reading-theme", effective);
       }
       themeButtons.forEach(function (b) {
-        b.classList.toggle("is-active", b.getAttribute("data-theme-choice") === theme);
-        b.setAttribute("aria-pressed", b.getAttribute("data-theme-choice") === theme ? "true" : "false");
+        var match = b.getAttribute("data-theme-choice") === theme;
+        b.classList.toggle("is-active", match);
+        b.setAttribute("aria-pressed", match ? "true" : "false");
       });
-      try { localStorage.setItem(themeStorageKey, theme); } catch (_) {}
+      try {
+        if (theme === "auto") localStorage.removeItem(themeStorageKey);
+        else localStorage.setItem(themeStorageKey, theme);
+      } catch (_) {}
+
+      if (options.userInitiated && window.PokeAmiceTheme) {
+        if (theme === "dark") {
+          window.PokeAmiceTheme.setDark(true, { fromReader: true });
+        } else if (theme === "clean" || theme === "paper") {
+          window.PokeAmiceTheme.setDark(false, { fromReader: true });
+        }
+      }
     }
     themeButtons.forEach(function (b) {
       b.addEventListener("click", function () {
-        setTheme(b.getAttribute("data-theme-choice"));
+        setTheme(b.getAttribute("data-theme-choice"), { userInitiated: true });
       });
     });
     var storedTheme = "auto";
     try { storedTheme = window.localStorage.getItem(themeStorageKey) || "auto"; } catch (_) {}
     setTheme(storedTheme);
+
+    window.addEventListener("pokeamice:theme-change", function (ev) {
+      var detail = (ev && ev.detail) || {};
+      if (detail.fromReader) return;
+      if (detail.resetReader) {
+        setTheme("auto");
+        return;
+      }
+      var cur = "auto";
+      try { cur = window.localStorage.getItem(themeStorageKey) || "auto"; } catch (_) {}
+      if (cur === "auto") setTheme("auto");
+    });
 
     // 3. Zen / Focus Theater Mode (per-page only — never silently hide site nav across navigations)
     var zenBtn = document.getElementById("zenModeToggle");

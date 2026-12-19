@@ -1,0 +1,111 @@
+{%- comment -%}
+  One book / monograph / guidebook / mook bibliographic card (_data/print_archive.yml),
+  rendered on /books/. Uses semantic <article>, container queries for cover layout,
+  and native non-exclusive <details> disclosures (no headings inside <summary>).
+{%- endcomment -%}
+{%- assign b = include.book -%}
+{%- case b.status -%}
+  {%- when "scan" -%}{%- assign st_label = "已收扫描" -%}{%- assign st_group = "scan" -%}
+  {%- when "source" -%}{%- assign st_label = "来源档案" -%}{%- assign st_group = "biblio" -%}
+  {%- when "wanted" -%}{%- assign st_label = "原刊待补" -%}{%- assign st_group = "wanted" -%}
+  {%- else -%}{%- assign st_label = "书目索引" -%}{%- assign st_group = "biblio" -%}
+{%- endcase -%}
+{%- capture b_search -%}{{ b.title }} {{ b.title_zh }} {{ b.author }} {{ b.publisher }} {{ b.isbn }} {{ b.date }} {{ b.people | join: " " }} {{ b.works | join: " " }}{%- endcapture -%}
+<article class="book-card bst-{{ b.status }}{% if b.featured %} book-card--featured{% endif %}" id="{{ b.id }}" data-item-kind="book" data-item-status="{{ st_group }}" data-search="{{ b_search | downcase | escape }}">
+  {%- if b.cover -%}
+  <img class="book-card__cover" src="{{ b.cover | relative_url }}" alt="{{ b.title }} 封面" width="96" loading="lazy" decoding="async">
+  {%- endif -%}
+  <header class="book-card__head">
+    <p class="book-card__meta-top">
+      <span class="bk-badge bst-{{ b.status }}"><i class="bk-dot" aria-hidden="true"></i>{{ st_label }}</span>
+      <time class="book-card__date">{{ b.date }}</time>
+      {%- if b.pages %}<span class="book-card__pages">{{ b.pages }}</span>{% endif -%}
+      {%- if b.featured %}<span class="bk-badge bk-badge--accent">重点书目</span>{% endif -%}
+    </p>
+    <h3 class="book-card__title">{{ b.title }}</h3>
+    {%- if b.title_zh and b.title_zh != b.title %}<p class="book-card__zh">{{ b.title_zh }}</p>{% endif -%}
+    <p class="book-card__bib">
+      {%- if b.author %}<span>{{ b.author }}</span>{% endif -%}
+      {%- if b.publisher %}<span>{{ b.publisher }}</span>{% endif -%}
+      {%- if b.isbn %}<span class="book-card__isbn">ISBN {{ b.isbn }}</span>{% endif -%}
+    </p>
+  </header>
+
+  <div class="book-card__content">
+    <p class="book-card__summary">{{ b.summary }}</p>
+
+    {%- if b.people.size > 0 -%}
+    <p class="book-card__people">
+      <span class="book-card__label">关联人物</span>
+      {%- for n in b.people -%}
+        {%- assign bp = n | person_identity -%}
+        {%- if bp -%}<a href="{{ bp.url | relative_url }}">{% include person-name.html person=n %}</a>{%- else -%}<span>{{ n | escape }}</span>{%- endif -%}
+        {%- unless forloop.last %}<i aria-hidden="true">·</i>{% endunless -%}
+      {%- endfor -%}
+    </p>
+    {%- endif -%}
+
+    {%- if b.posts.size > 0 -%}
+    <div class="book-card__direct">
+      <p class="book-card__sublabel">站内收录条目（{{ b.posts.size }}）</p>
+      <ul class="book-card__postlist">
+        {%- for p in b.posts %}
+        <li>
+          <a href="{{ p.url | relative_url }}">
+            <span class="bk-kind bk-kind--{{ p.kind }}">{% if p.kind == "source" %}来源档案{% elsif p.kind == "scan" %}扫描{% else %}文章{% endif %}</span>
+            <span class="bk-post-title">{{ p.title }}</span>
+            {%- if p.pages %}<small>{{ p.pages }}</small>{% endif -%}
+          </a>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif -%}
+
+    {%- if b.toc and b.toc.size > 0 -%}
+    <details class="book-disclosure"{% if b.featured %} open{% endif %}>
+      <summary>公开目录结构（{{ b.toc.size }} 项）</summary>
+      <ul class="book-toc">
+        {%- for line in b.toc %}
+        <li{% if line contains "・" %} class="book-toc__sub"{% endif %}>{{ line | escape }}</li>
+        {%- endfor %}
+      </ul>
+    </details>
+    {%- endif -%}
+
+    {%- if b.mention_total > 0 or b.blog_mention_count > 0 -%}
+    <details class="book-disclosure"{% if b.featured %} open{% endif %}>
+      <summary>站内关联访谈与提及（{{ b.mention_total }} 篇{% if b.blog_mention_count > 0 %} · 另有 {{ b.blog_mention_count }} 篇官方博客提及{% endif %}）</summary>
+      {%- if b.mentions.size > 0 -%}
+      <ul class="book-mentions">
+        {%- for m in b.mentions %}
+        <li>
+          <a href="{{ m.url | relative_url }}">
+            <span class="book-mentions__date">{{ m.date | slice: 0, 7 }}</span>
+            <span class="book-mentions__title">{{ m.title }}</span>
+            {%- if m.pub != "" %}<small>{{ m.pub }}</small>{% endif -%}
+          </a>
+          {%- if m.note %}<p class="book-mentions__note">{{ m.note }}</p>{% endif -%}
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- if b.mention_total > b.mentions.size -%}
+      <p class="book-mentions__more">仅展示前 {{ b.mentions.size }} 篇核心关联，共命中 {{ b.mention_total }} 篇文献。</p>
+      {%- endif -%}
+      {%- endif -%}
+    </details>
+    {%- endif -%}
+  </div>
+
+  {%- if b.external_links.size > 0 -%}
+  <footer class="book-card__foot">
+    {%- for lk in b.external_links -%}
+      {%- if lk.url contains "://" -%}
+      <a class="book-ext" href="{{ lk.url }}" target="_blank" rel="noopener">{{ lk.label }} ↗</a>
+      {%- else -%}
+      <a class="book-ext book-ext--local" href="{{ lk.url | relative_url }}">{{ lk.label }} →</a>
+      {%- endif -%}
+    {%- endfor -%}
+  </footer>
+  {%- endif -%}
+</article>

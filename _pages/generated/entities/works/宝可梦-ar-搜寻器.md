@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦 AR 搜寻器</h2>
-    <span>4 篇文章 · 2026 / 2013 / 2012</span>
+    <span>5 篇文章 · 2026 / 2013 / 2012</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -23,6 +23,12 @@ search: false
   <p>2026 · interview_translation · 【ポケモン30周年記念コラム】ポケモンと歩いた30年を振り返る（2012年-2013年）。『ブラック2・ホワイト2』とケルディオ、メロエッタ、ゲノセクト。そして、フェアリータイプとメガシンカ『X・Y』</p>
   <h3><a href="/翻译/interview-dengeki-30th-ep14-2012-2013-b2w2-xy/">与宝可梦同行的30年 第14回 【2012～2013年】《黑2·白2》与凯路迪欧、美洛耶塔、盖诺赛克特，以及妖精属性与超级进化《X·Y》</a></h3>
   <span>回顾2012至2013年的宝可梦游戏史：从系列首部正统编号续作《黑2·白2》与三只幻之宝可梦齐聚，到移师3DS、首次全球同步发售并引入妖精属性与超级进化的第6世代《X·Y》。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2013 · interview_translation · 【E3 2013】ポケモン石原氏とゲームフリーク増田氏が「X・Y」を解説</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-gamewatch-2013-e3-xy-ishihara-masuda/">GAME Watch 独家特写［E3 2013］：宝可梦社长石原恒和 × GAME FREAK 增田顺一深度解说《宝可梦 X／Y》——通信技术进化史、PSS 玩家检索系统与全球同步发行</a></h3>
+  <span>在 E3 2013 的 Developer Roundtable 上，石原恒和与增田顺一回顾系列通信史，并介绍《宝可梦 X／Y》的 PSS、3D 化与群聚对战等新要素。</span>
 </article>
 
 <article class="resource-network-card">

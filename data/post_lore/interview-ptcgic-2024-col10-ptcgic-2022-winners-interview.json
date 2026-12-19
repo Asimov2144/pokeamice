@@ -1,0 +1,464 @@
+{
+ "id": "interview-ptcgic-2024-col10-ptcgic-2022-winners-interview",
+ "stem": "2023-12-20-interview-ptcgic-2024-col10-ptcgic-2022-winners-interview",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 84
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     10,
+     48,
+     60,
+     73
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "风速狗",
+    "ndex": 59,
+    "seg": [
+     46
+    ],
+    "as": [
+     "风速狗"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "烈焰马",
+    "ndex": 78,
+    "seg": [
+     50
+    ],
+    "as": [
+     "烈焰马"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "海刺龙",
+    "ndex": 117,
+    "seg": [
+     26
+    ],
+    "as": [
+     "海刺龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛力露丽",
+    "ndex": 184,
+    "seg": [
+     26
+    ],
+    "as": [
+     "玛力露丽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巨沼怪",
+    "ndex": 260,
+    "seg": [
+     26
+    ],
+    "as": [
+     "巨沼怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "优雅猫",
+    "ndex": 301,
+    "seg": [
+     26
+    ],
+    "as": [
+     "优雅猫"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "波士可多拉",
+    "ndex": 306,
+    "seg": [
+     7
+    ],
+    "as": [
+     "波士可多拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "毒蔷薇",
+    "ndex": 315,
+    "seg": [
+     26
+    ],
+    "as": [
+     "毒蔷薇"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "吼吼鲸",
+    "ndex": 320,
+    "seg": [
+     25
+    ],
+    "as": [
+     "吼吼鲸"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝亚斯",
+    "ndex": 380,
+    "seg": [
+     26,
+     30
+    ],
+    "as": [
+     "拉帝亚斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝欧斯",
+    "ndex": 381,
+    "seg": [
+     30
+    ],
+    "as": [
+     "拉帝欧斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "甲贺忍蛙",
+    "ndex": 658,
+    "seg": [
+     47,
+     56,
+     68
+    ],
+    "as": [
+     "甲贺忍蛙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "木木枭",
+    "ndex": 722,
+    "seg": [
+     4
+    ],
+    "as": [
+     "木木枭"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "古月鸟",
+    "ndex": 845,
+    "seg": [
+     50
+    ],
+    "as": [
+     "古月鸟"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     4,
+     7,
+     10,
+     14
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "REND",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2,
+     13,
+     17,
+     22,
+     24,
+     29
+    ]
+   },
+   {
+    "name": "笠井大河",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     5,
+     14,
+     25
+    ]
+   },
+   {
+    "name": "朱莉·杭",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     8,
+     15,
+     27
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     0,
+     1,
+     3,
+     4,
+     6,
+     7
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     1,
+     4,
+     7,
+     10,
+     14
+    ],
+    "as": [
+     "集换式卡牌",
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     15,
+     24,
+     30
+    ],
+    "as": [
+     "动画电影",
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     16,
+     18,
+     19,
+     56
+    ],
+    "as": [
+     "画材",
+     "草图",
+     "铅笔"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     24
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     24
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     30
+    ],
+    "as": [
+     "第一次接触"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     31,
+     37
+    ],
+    "as": [
+     "宝可梦图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     33
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     34
+    ],
+    "as": [
+     "强度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     34
+    ],
+    "as": [
+     "人对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     37
+    ],
+    "as": [
+     "生态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     38
+    ],
+    "as": [
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     47
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     52,
+     53,
+     80
+    ],
+    "as": [
+     "完成度",
+     "品质",
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "schedule",
+    "name": "日程与期限",
+    "facet": "process",
+    "seg": [
+     62
+    ],
+    "as": [
+     "截止"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

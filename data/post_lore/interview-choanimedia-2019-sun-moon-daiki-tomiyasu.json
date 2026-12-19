@@ -1,0 +1,249 @@
+{
+ "id": "interview-choanimedia-2019-sun-moon-daiki-tomiyasu",
+ "stem": "2019-10-10-interview-choanimedia-2019-sun-moon-daiki-tomiyasu",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 32
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     14,
+     15,
+     27
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "果然翁",
+    "ndex": 202,
+    "seg": [
+     28
+    ],
+    "as": [
+     "果然翁"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洛托姆",
+    "ndex": 479,
+    "seg": [
+     27
+    ],
+    "as": [
+     "洛托姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "好坏星",
+    "ndex": 747,
+    "seg": [
+     13
+    ],
+    "as": [
+     "好坏星"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "爆焰龟兽",
+    "ndex": 776,
+    "seg": [
+     21
+    ],
+    "as": [
+     "爆焰龟兽"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 太阳·月亮",
+    "slug": "sun-moon",
+    "seg": [
+     0,
+     25,
+     30
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "冨安大贵",
+    "slug": null,
+    "role": "speaker",
+    "seg": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11
+    ]
+   },
+   {
+    "name": "小智",
+    "slug": "xiao-zhi",
+    "role": "mentioned",
+    "seg": [
+     3,
+     4,
+     6,
+     7,
+     15,
+     16
+    ],
+    "kind": "character"
+   },
+   {
+    "name": "库库伊",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     3,
+     11,
+     17,
+     27
+    ]
+   },
+   {
+    "name": "芭内特",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     17,
+     29
+    ]
+   },
+   {
+    "name": "伊利马",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "卡奇",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     7,
+     21,
+     27
+    ]
+   },
+   {
+    "name": "格拉吉欧",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     7,
+     29
+    ]
+   },
+   {
+    "name": "哈乌",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "武藏",
+    "slug": "wu-cang",
+    "role": "mentioned",
+    "seg": [
+     8,
+     28
+    ],
+    "kind": "character"
+   },
+   {
+    "name": "小次郎",
+    "slug": "xiao-ci-lang",
+    "role": "mentioned",
+    "seg": [
+     8,
+     13,
+     28
+    ],
+    "kind": "character"
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     3
+    ],
+    "as": [
+     "门槛"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     6
+    ],
+    "as": [
+     "概率"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     26
+    ],
+    "as": [
+     "系列构成"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     26
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

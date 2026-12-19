@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>OLM</h2>
-    <span>72 篇文章 · 2010 / 2009 / 2008 / 1998</span>
+    <span>74 篇文章 · 2010 / 2009 / 2008 / 1998</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
@@ -353,6 +353,18 @@ search: false
   <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第155回</p>
   <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch155/">[访谈翻译] 首藤刚志动画创作手记 第155回：不听人类摆布的宝可梦</a></h3>
   <span>首藤回顾第31话《好多地鼠》的构思：他最初以播出一年半、约80话完结为前提规划整体结构，将“人类与宝可梦（自然与人类）的关系”定为核心主题，并把不听人类摆布的地鼠设为通向最终回的伏笔；随着动画不断延长，这处伏笔最终失去了用武之地。文中还谈及小说版《宝可梦》的创作初衷、游戏第二作延期带来的影响，并在专栏后半探讨了剧本原创性与动画界轻视剧本的现状。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第154回</p>
+  <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch154/">[访谈翻译] 首藤刚志动画创作手记 第154回：长期休载致歉与恢复连载通知</a></h3>
+  <span>首藤刚志回顾独自在工作室病倒急诊入院的经历，感叹生命有限并宣布恢复《宝可梦》动画连载，同时预告后文将触及震动社会的大事件。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2008 · interview_translation · WEBアニメスタイル「シナリオえーだば創作術――だれでもできる脚本家」第153回</p>
+  <h3><a href="/访谈翻译/动画秘辛/首藤刚志手记/interview-takeshi-shudo-pokemon-memoir-ch153/">[访谈翻译] 首藤刚志动画创作手记 第153回：本期休载致歉与地鼠单集分派始末</a></h3>
+  <span>首藤刚志因病休载前留下的开篇草稿：回顾TV动画第20集后如何分配151只宝可梦的单集编剧，以及自己主动接下“地鼠”一集与小说版企划的渊源。</span>
 </article>
 
 <article class="resource-network-card">

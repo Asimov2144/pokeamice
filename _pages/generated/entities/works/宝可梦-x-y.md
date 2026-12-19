@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可梦 X·Y</h2>
-    <span>98 篇文章 · 2026 / 2025 / 2023 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013</span>
+    <span>104 篇文章 · 2026 / 2025 / 2024 / 2023 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -53,6 +53,12 @@ search: false
   <p>2025 · interview_translation · 「ポケモンカフェ」がつくり出す、かけがえのない体験価値</p>
   <h3><a href="/官方档案/专题报道/corporate-topic-34-pokemon-cafe-hospitality-experience/">株式会社宝可梦 官方专题 34：宝可梦咖啡馆负责人谈体验价值</a></h3>
   <span>宝可梦咖啡馆（Pokémon Cafe）如何把与宝可梦共餐的想象化为现实，并极致打磨无可替代的体验价值。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2024 · interview_translation · 【ポケミク】『ミライどんなだろう』Mitchie Mさん＆MV制作チームにインタビュー。“ポケモン感”を詰め込むための過酷な制作秘話を訊く</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-famitsu-2024-project-voltage-mitchie-m/">Fami通 2024：《未来会怎样》Mitchie M ＆ MV 制作团队专访——凝聚“宝可梦味”的创作幕后</a></h3>
+  <span>2024年1月22日Fami通官网刊载的《宝可梦 feat. 初音未来 Project VOLTAGE》专题专访全本（107段完整校译）：词曲作者Mitchie M与插画师波多Hiro、MV导演TSO、ONda、takeko详解从零通关历代游戏、融入历代BGM与双关歌词，到在MV中埋下海量宝可梦彩蛋的幕后故事。</span>
 </article>
 
 <article class="resource-network-card">
@@ -146,6 +152,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2016 · interview_translation · Full Interview with the Pokémon Sun &amp; Moon Developers</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-gamexplain-2016-sun-moon-masuda-ohmori/">GameXplain 专访增田顺一、大森滋：《宝可梦 太阳·月亮》旧金山全本问答实录</a></h3>
+  <span>2016 年 10 月旧金山媒体试玩活动中，增田顺一与大森滋接受 GameXplain 专访，围绕新渲染引擎、夏威夷灵感、阿罗拉的样子、Z招式、诸岛巡礼、12 小时时差与配乐创作等 22 题展开完整对谈。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2016 · interview_translation · Interview: First-time Pokémon Director Shigeru Ohmori Opens Up About Sun and Moon</p>
   <h3><a href="/访谈翻译/翻译/媒体专访/interview-usgamer-2016-ohmori-masuda-sun-moon/">USgamer 2016 专访大森滋、增田顺一：首次执掌全新世代的总监谈《宝可梦 太阳·月亮》</a></h3>
   <span>USgamer 试玩《宝可梦 太阳·月亮》序章后专访大森滋与增田顺一，梳理新作聚焦宝可梦生命感、以考验取代道馆、辅助型Z招式、初代经宝可梦虚拟银行联动、圆庆广场承袭加盟大道以及偏爱机巧进化机制等六大要点。</span>
@@ -155,12 +167,6 @@ search: false
   <p>2016 · interview_translation · Pokemon Soleil &amp; Lune : Junichi Masuda et Shigeru Ohmori nous donnent un max de détails</p>
   <h3><a href="/访谈翻译/翻译/媒体专访/interview-lacremedugaming-2016-sun-moon-masuda-ohmori/">La Crème du Gaming 2016：增田顺一与大森滋谈《宝可梦 太阳·月亮》——最爱初始宝可梦、Z招式、夏威夷灵感与道馆改革</a></h3>
   <span>法国游戏媒体 La Crème du Gaming 在 2016 年伦敦欧洲媒体巡回期间专访增田顺一与大森滋，围绕初始宝可梦偏好、Z招式与宝可寻像器、等身比例与演出革新、以夏威夷为原型的阿罗拉地区、传闻中的《宝可梦 Z》、以考验取代道馆的难度考量，以及通关后内容与双版本时差设计展开九问九答。</span>
-</article>
-
-<article class="resource-network-card">
-  <p>2016 · interview_translation · Full Interview with the Pokémon Sun &amp; Moon Developers</p>
-  <h3><a href="/访谈翻译/翻译/媒体专访/interview-gamexplain-2016-sun-moon-masuda-ohmori/">GameXplain 专访增田顺一、大森滋：《宝可梦 太阳·月亮》旧金山全本问答实录</a></h3>
-  <span>2016 年 10 月旧金山媒体试玩活动中，增田顺一与大森滋接受 GameXplain 专访，围绕新渲染引擎、夏威夷灵感、阿罗拉的样子、Z招式、诸岛巡礼、12 小时时差与配乐创作等 22 题展开完整对谈。</span>
 </article>
 
 <article class="resource-network-card">
@@ -188,15 +194,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Prism Tower</p>
-  <h3><a href="/gamefreak-director/lineblog-4768508/">【创作】2016年棱镜塔设计随笔</a></h3>
-  <span>增田顺一在巴黎埃菲尔铁塔为次日的Japan Expo 2016取景拍照，回顾《宝可梦 X·Y》密阿雷市棱镜塔以埃菲尔铁塔与香水瓶为灵感的设计要求，并晒出彩排前的法式午餐。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · カロス地方</p>
   <h3><a href="/gamefreak-director/lineblog-4758930/">【日记】2016年卡洛斯地区与法国</a></h3>
   <span>增田顺一介绍《宝可梦 X·Y》卡洛斯地区名称源自古希腊语的“美”并采用全球统一写法，也分享了巴黎埃菲尔铁塔、教堂与夏夜光影等令自己持续着迷的法国魅力。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · Prism Tower</p>
+  <h3><a href="/gamefreak-director/lineblog-4768508/">【创作】2016年棱镜塔设计随笔</a></h3>
+  <span>增田顺一在巴黎埃菲尔铁塔为次日的Japan Expo 2016取景拍照，回顾《宝可梦 X·Y》密阿雷市棱镜塔以埃菲尔铁塔与香水瓶为灵感的设计要求，并晒出彩排前的法式午餐。</span>
 </article>
 
 <article class="resource-network-card">
@@ -245,6 +251,12 @@ search: false
   <p>2016 · gamefreak_masuda_lineblog · 増田順一 公式ブログ · ポケパルレ！(Happy b-day)</p>
   <h3><a href="/gamefreak-director/lineblog-2596460/">【日记】2016年宝可友友乐与Kiki</a></h3>
   <span>增田顺一为满5岁的爱猫Kiki庆生，分享平时与Kiki互动的可爱日常，并揭秘《宝可梦 X·Y》“宝可友友乐”中宝可梦被放置不管时会自行回到精灵球的创意灵感正来源于Kiki钻回纸箱小屋的习惯。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2016 · interview_translation · 『名探偵ピカチュウ ～新コンビ誕生～』インタビュー。オッサンみたいなピカチュウが誕生した理由とは？</p>
+  <h3><a href="/访谈翻译/翻译/媒体专访/interview-dengeki-2016-detective-pikachu-miyashita/">电击Online 2016：《名侦探皮卡丘 ～新搭档诞生～》宫下尚生总监专访——“大叔味”皮卡丘诞生的幕后秘闻</a></h3>
+  <span>2016年2月26日电击Online刊载的《名侦探皮卡丘 ～新搭档诞生～》发售专访全本（74段完整校译）：Creatures总监宫下尚生详述“大叔皮卡丘”企划从忐忑到自信的转折、表情捕捉与人体表演捕捉的3D建模重塑、大川透选角幕后，以及莱姆市生活感营造与面向20周年的全新探索。</span>
 </article>
 
 <article class="resource-network-card">
@@ -308,15 +320,33 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2015 · interview_translation · “椿姫彩菜のゲームの話”第18回バンダイナムコエンターテインメント原田勝弘氏その1  『ポッ拳』からあの『鉄スト』の話題まで！ | ゲーム・エンタメ最新情報のファミ通.com</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-famitsu-2015-tsubakigame-harada-pokken/">《宝可梦铁拳》原田胜弘 × 石原恒和长访：打破回合制，格斗大厂如何雕琢皮卡丘的肌肉与打击感</a></h3>
+  <span>万代南梦宫原田胜弘与宝可梦石原恒和畅谈《宝可梦铁拳》的诞生背景与开发理念。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2015 · scan_translation · 2号連続ネタバレ企画！ 今だから言える真実も明かされた 開発者インタビュー『ポケットモンスター オメガルビー・アルファサファイア』</p>
   <h3><a href="/访谈翻译/扫描存档/scan-ndream-254-oras-ohmori-sugimori-morimoto-iwao/">Nintendo DREAM：《宝可梦 欧米伽红宝石·阿尔法蓝宝石》开发者访谈——连续两期剧透企划</a></h3>
   <span>《Nintendo DREAM》直击采访大森滋、杉森建、森本茂树、岩尾和昌四位GAME FREAK主创，畅谈超级进化宝可梦的设计与对战考量、希嘉娜与“德尔塔篇”秘闻、胡帕设定及最新对战动态。</span>
 </article>
 
 <article class="resource-network-card">
+  <p>2014 · scan_translation · ポケモンふぁみちゅう団『ポケモン OR・AS』サウンドのヒミツ 開発スタッフに聞く</p>
+  <h3><a href="/访谈翻译/翻译/杂志扫描/scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi/">宝可梦Fami通团：《宝可梦 欧米伽红宝石·阿尔法蓝宝石》声音的秘密 采访开发人员</a></h3>
+  <span>采访GAME FREAK的增田顺一制作人、大森滋导演以及负责声音制作的景山和足立，探寻《宝可梦 欧米伽红宝石·阿尔法蓝宝石》乐曲的秘密。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2014 · interview_translation · ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート 付属ブックレット</p>
   <h3><a href="/访谈翻译/翻译/原声带访谈/scan-overlap-oras-super-music-roundtable/">《宝可梦 欧米伽红宝石·阿尔法蓝宝石 超级音乐全集》官方小册子：创作者特别座谈会、专栏与附加曲解说</a></h3>
   <span>2014年12月随《宝可梦 欧米伽红宝石·阿尔法蓝宝石 超级音乐全集》附赠的官方小册子全收录：增田顺一、一之濑刚、足立美奈子座谈会，景山将太、黑田英明专栏，以及佐藤仁美、足立美奈子附加曲解说。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2014 · interview_translation · Pokémon : Interview des producteurs - Millenium</p>
+  <h3><a href="/访谈翻译/翻译/欧美媒体专访/interview-millenium-fr-2014-oras-masuda-ohmori/">Millenium（法国）2014独家法语专访：增田顺一 × 大森滋谈《ORAS》高空翱翔灵感日、德尔塔篇与WCS对战平衡</a></h3>
+  <span>2014年11月28日法国游戏媒体Millenium刊发《宝可梦 欧米伽红宝石·阿尔法蓝宝石》发售法语专访：大森滋披露2012年11月21日十周年当天受命重制并构想高空翱翔、谈第三世代首次实现日法跨区通信交换、原始回归与德尔塔篇、熔岩队/海洋队表情细节及观战WCS冠军队后的平衡性反思。</span>
 </article>
 
 <article class="resource-network-card">
@@ -458,6 +488,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2013 · interview_translation · 4Gamer.net</p>
+  <h3><a href="/采访/现场活动/宝可梦xy/音乐与设计/interview-4gamer-xy-music-fanmeeting-masuda-kageyama/">4Gamer 现场直击：增田顺一与景山将太谈《宝可梦 X·Y》音乐制作秘辛、布拉塔诺博士设定与横滨粉丝见面会全记录</a></h3>
+  <span>增田顺一与景山将太在横滨谈《宝可梦 X·Y》音乐与设定。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2013 · interview_translation · ファミ通.com 特集記事：『ポケモン』音楽のさまざまな秘密が語られたファンミーティングが開催</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-famitsu-xy-music-fanmeeting-masuda-kageyama/">[访谈翻译] 周刊 Fami通 独家专访：增田顺一与景山将太谈《宝可梦 X·Y》音频制作秘辛与卡洛斯法兰西音乐美学</a></h3>
   <span>2013年11月16日，GAME FREAK 总监增田顺一与声音总监景山将太在宝可梦中心横滨出席《宝可梦 X·Y》粉丝见面会（第3场），围绕11月13日发售的原声带《任天堂3DS 宝可梦 X·Y 超级音乐合辑》畅谈系列音乐制作。增田谈及发售一个月后的心境、为调整对战平衡加入妖精属性的初衷，以及自《宝可梦 红·绿》3声部音源以来区分城镇与野外氛围的配乐理念；景</span>
@@ -470,27 +506,21 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2013 · interview_translation · 4Gamer.net</p>
-  <h3><a href="/采访/现场活动/宝可梦xy/音乐与设计/interview-4gamer-xy-music-fanmeeting-masuda-kageyama/">4Gamer 现场直击：增田顺一与景山将太谈《宝可梦 X·Y》音乐制作秘辛、布拉塔诺博士设定与横滨粉丝见面会全记录</a></h3>
-  <span>增田顺一与景山将太在横滨谈《宝可梦 X·Y》音乐与设定。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2013 · interview_translation · 『ポケットモンスター X・Y』公式ガイドブック 完全ストーリー攻略ガイド スペシャルインタビュー</p>
   <h3><a href="/访谈翻译/翻译/攻略本访谈/scan-overlap-xy-guidebook-masuda/">《宝可梦 X·Y 官方完全故事攻略本》特别访谈：增田顺一谈“美、羁绊、进化”、妖精属性与全球同步发售</a></h3>
   <span>OVERLAP《宝可梦 X·Y 官方完全故事攻略本》卷末专访（pp.516–523）：总监增田顺一详述3D化挑战、以法国为原型的卡洛斯美学、超级进化与宝可梦友友乐、闪焰队与AZ构想、新增妖精属性及历时七年筹备全球同步发售的幕后。</span>
 </article>
 
 <article class="resource-network-card">
-  <p>2013 · interview_translation · Hobby Consolas（西班牙最大游戏媒体）</p>
-  <h3><a href="/interview-hobbyconsolas-xy-masuda/">专访宝可梦系列的“灵魂”增田顺一：历时三年五百人打造的全球同步奇迹——《Hobby Consolas》西班牙专访</a></h3>
-  <span>增田顺一谈《宝可梦 X·Y》全球同步发售与设计幕后</span>
-</article>
-
-<article class="resource-network-card">
   <p>2013 · interview_translation · La entrevista a Junichi Masuda, director de Pokémon X/Y, también en texto</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-pokemaster-xy-masuda-barcelona/">Pokémaster（西班牙） 2013：增田顺一谈《宝可梦 X/Y》开发与同步发售</a></h3>
   <span>GAME FREAK 的增田顺一谈《宝可梦 X·Y》全球同步发售的挑战、卡洛斯地区的灵感来源，以及 Wii U 平台的可能性。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2013 · interview_translation · Hobby Consolas（西班牙最大游戏媒体）</p>
+  <h3><a href="/interview-hobbyconsolas-xy-masuda/">专访宝可梦系列的“灵魂”增田顺一：历时三年五百人打造的全球同步奇迹——《Hobby Consolas》西班牙专访</a></h3>
+  <span>增田顺一谈《宝可梦 X·Y》全球同步发售与设计幕后</span>
 </article>
 
 <article class="resource-network-card">
@@ -596,6 +626,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2013 · interview_translation · 【E3 2013】ポケモン石原氏とゲームフリーク増田氏が「X・Y」を解説</p>
+  <h3><a href="/访谈翻译/翻译/访谈整理/interview-gamewatch-2013-e3-xy-ishihara-masuda/">GAME Watch 独家特写［E3 2013］：宝可梦社长石原恒和 × GAME FREAK 增田顺一深度解说《宝可梦 X／Y》——通信技术进化史、PSS 玩家检索系统与全球同步发行</a></h3>
+  <span>在 E3 2013 的 Developer Roundtable 上，石原恒和与增田顺一回顾系列通信史，并介绍《宝可梦 X／Y》的 PSS、3D 化与群聚对战等新要素。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2013 · gamefreak_director_column · 増田部長のめざめるパワー 第234回</p>
   <h3><a href="/gamefreak-director/entry-234/">[GameFreak部长专栏] 第234回</a></h3>
   <span>增田顺一谈及《宝可梦 X·Y》实现全球同步发售带来的历史性时刻：2013年1月9日，海外官网首次早于日本公布了传说的宝可梦“哲尔尼亚斯”与“伊裴尔塔尔”的全球统一名称。</span>
@@ -608,5 +644,5 @@ search: false
 </article>
 
   </section>
-  
+
 </section>

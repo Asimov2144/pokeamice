@@ -26,6 +26,7 @@ layout: default
 <div class="interview-reading-progress" id="readingProgressBar" aria-hidden="true"></div>
 
 <main class="parallel-translation" role="main" data-parallel-translation data-view="{{ default_view }}" data-era-skin="{{ era_skin }}" data-source-kind="{{ source_kind }}">
+  <script>(function(){try{var r=document.querySelector("[data-parallel-translation]");if(!r)return;var t=localStorage.getItem("pokeamiceReadingTheme")||"auto";if(t==="dark"||(t==="auto"&&document.body.classList.contains("theme-bg-black")))r.setAttribute("data-reading-theme","dark");else if(t==="paper"||t==="clean")r.setAttribute("data-reading-theme",t);}catch(e){}})();</script>
   <article class="parallel-translation__article"{% if page.locale %} lang="{{ page.locale }}"{% endif %}{% if page.search != false and page.lang != "en" and page.lang != "ja" %} data-pagefind-body{% endif %}>
     {% include crumbs.html %}
     <header class="parallel-translation__header">

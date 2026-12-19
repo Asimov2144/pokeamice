@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>作品</p>
     <h2>宝可拳 POKKÉN TOURNAMENT</h2>
-    <span>18 篇文章 · 2026 / 2021 / 2017 / 2016 / 2015 / 2014</span>
+    <span>19 篇文章 · 2026 / 2021 / 2017 / 2016 / 2015 / 2014</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/works/">返回作品索引</a>
@@ -35,6 +35,12 @@ search: false
   <p>2026 · interview_translation · 『ポケモンチャンピオンズ』プロデューサー・星野正昭氏インタビュー。ポケモン＆持ち物の追加タイミングやシングルバトル公式大会の開催など新情報公開！ 時間切れ時の引き分けについても言及</p>
   <h3><a href="/访谈翻译/翻译/访谈整理/interview-famitsu-2026-champions-hoshino-may/">Fami通.com 2026年5月：星野正昭谈《Pokémon Champions》超时平局、单打官方大赛与全招式PP重构</a></h3>
   <span>《Pokémon Champions》Switch版上线满月后，制作人星野正昭接受Fami通.com专访，披露官方大赛72万人参战、平均单局4分钟、超时平局机制背景、单打月度挑战赛计划、超级大竺葵特性“超级日光”由来及全招式PP对战化重构。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2026 · interview_translation · Pokémon Champions’ director tells us how he’s bringing Pokémon’s best-kept secret to the masses | VGC</p>
+  <h3><a href="/访谈翻译/翻译/欧美媒体专访/interview-vgc-2026-champions-hoshino/">VGC 2026（EUIC现场专访）：星野正昭谈《Pokémon Champions》如何用格斗游戏精神让宝可梦竞技走向大众</a></h3>
+  <span>2026年3月25日VGC刊发欧洲国际锦标赛（EUIC）现场专访与全球首批试玩报道：星野正昭回顾在南梦宫开发《灵魂能力》并组建社内宝可梦社团的往事，谈及与森本茂树合作守护回合制核心、简化培育门槛、参考《宝可梦竞技场》、全能手环整合历代机制及长期轮换环境构想。</span>
 </article>
 
 <article class="resource-network-card">

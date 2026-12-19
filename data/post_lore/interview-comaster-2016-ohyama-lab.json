@@ -1,0 +1,666 @@
+{
+ "id": "interview-comaster-2016-ohyama-lab",
+ "stem": "2016-12-01-interview-comaster-2016-ohyama-lab",
+ "rev": 1,
+ "built": "2026-11-28",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 239
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     49
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "杰尼龟",
+    "ndex": 7,
+    "seg": [
+     30,
+     53
+    ],
+    "as": [
+     "杰尼龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水箭龟",
+    "ndex": 9,
+    "seg": [
+     30,
+     53
+    ],
+    "as": [
+     "水箭龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     13,
+     31
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "穿山鼠",
+    "ndex": 27,
+    "seg": [
+     28
+    ],
+    "as": [
+     "穿山鼠"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "隆隆岩",
+    "ndex": 76,
+    "seg": [
+     30
+    ],
+    "as": [
+     "隆隆岩"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鬼斯通",
+    "ndex": 93,
+    "seg": [
+     11
+    ],
+    "as": [
+     "鬼斯通"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "霹雳电球",
+    "ndex": 100,
+    "seg": [
+     141
+    ],
+    "as": [
+     "霹雳电球"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "飞天螳螂",
+    "ndex": 123,
+    "seg": [
+     31
+    ],
+    "as": [
+     "飞天螳螂"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉普拉斯",
+    "ndex": 131,
+    "seg": [
+     29
+    ],
+    "as": [
+     "拉普拉斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "化石盔",
+    "ndex": 140,
+    "seg": [
+     53
+    ],
+    "as": [
+     "化石盔"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "月桂叶",
+    "ndex": 153,
+    "seg": [
+     29
+    ],
+    "as": [
+     "月桂叶"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "圆丝蛛",
+    "ndex": 167,
+    "seg": [
+     142
+    ],
+    "as": [
+     "圆丝蛛"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "黑暗鸦",
+    "ndex": 198,
+    "seg": [
+     28,
+     49,
+     59,
+     115
+    ],
+    "as": [
+     "黑暗鸦"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "果然翁",
+    "ndex": 202,
+    "seg": [
+     30,
+     141
+    ],
+    "as": [
+     "果然翁"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洛奇亚",
+    "ndex": 249,
+    "seg": [
+     29,
+     59
+    ],
+    "as": [
+     "洛奇亚"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火焰鸡",
+    "ndex": 257,
+    "seg": [
+     213
+    ],
+    "as": [
+     "火焰鸡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "狡猾天狗",
+    "ndex": 275,
+    "seg": [
+     30
+    ],
+    "as": [
+     "狡猾天狗"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "波士可多拉",
+    "ndex": 306,
+    "seg": [
+     30,
+     46,
+     53
+    ],
+    "as": [
+     "波士可多拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "沙漠蜻蜓",
+    "ndex": 330,
+    "seg": [
+     213
+    ],
+    "as": [
+     "沙漠蜻蜓"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "怨影娃娃",
+    "ndex": 353,
+    "seg": [
+     28,
+     42,
+     44,
+     115,
+     136,
+     137
+    ],
+    "as": [
+     "怨影娃娃"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝亚斯",
+    "ndex": 380,
+    "seg": [
+     28,
+     42,
+     49,
+     88,
+     130,
+     132
+    ],
+    "as": [
+     "拉帝亚斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉帝欧斯",
+    "ndex": 381,
+    "seg": [
+     143
+    ],
+    "as": [
+     "拉帝欧斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "土台龟",
+    "ndex": 389,
+    "seg": [
+     46
+    ],
+    "as": [
+     "土台龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "帝王拿波",
+    "ndex": 395,
+    "seg": [
+     30,
+     40
+    ],
+    "as": [
+     "帝王拿波"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "路卡利欧",
+    "ndex": 448,
+    "seg": [
+     59
+    ],
+    "as": [
+     "路卡利欧"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "玛狃拉",
+    "ndex": 461,
+    "seg": [
+     55
+    ],
+    "as": [
+     "玛狃拉"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "鸭嘴炎兽",
+    "ndex": 467,
+    "seg": [
+     29,
+     59
+    ],
+    "as": [
+     "鸭嘴炎兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "冰伊布",
+    "ndex": 471,
+    "seg": [
+     142
+    ],
+    "as": [
+     "冰伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火狐狸",
+    "ndex": 653,
+    "seg": [
+     49
+    ],
+    "as": [
+     "火狐狸"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "妖火红狐",
+    "ndex": 655,
+    "seg": [
+     29
+    ],
+    "as": [
+     "妖火红狐"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "仙子伊布",
+    "ndex": 700,
+    "seg": [
+     55
+    ],
+    "as": [
+     "仙子伊布"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "哲尔尼亚斯",
+    "ndex": 716,
+    "seg": [
+     55
+    ],
+    "as": [
+     "哲尔尼亚斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "伊裴尔塔尔",
+    "ndex": 717,
+    "seg": [
+     55
+    ],
+    "as": [
+     "伊裴尔塔尔"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦战棋大师",
+    "slug": null,
+    "seg": [
+     2,
+     3,
+     6,
+     97,
+     99,
+     109
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦集换式手办游戏",
+    "slug": null,
+    "seg": [
+     2,
+     99
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "大山功一",
+    "slug": null,
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "prototype",
+    "name": "原型与试作",
+    "facet": "process",
+    "seg": [
+     2,
+     99
+    ],
+    "as": [
+     "原型"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     12,
+     182
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     27
+    ],
+    "as": [
+     "分工"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     44,
+     50,
+     83,
+     90,
+     130,
+     135
+    ],
+    "as": [
+     "回合"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "randomness",
+    "name": "随机与运气",
+    "facet": "system",
+    "seg": [
+     74,
+     78,
+     109,
+     113,
+     119,
+     130
+    ],
+    "as": [
+     "概率",
+     "随机",
+     "运气"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     83
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     101
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body",
+    "reviewed": true
+   },
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     101
+    ],
+    "as": [
+     "家长"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     101,
+     102
+    ],
+    "as": [
+     "属性相克"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     109
+    ],
+    "as": [
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "pokemon-design",
+    "name": "宝可梦设计",
+    "facet": "design",
+    "seg": [
+     111
+    ],
+    "as": [
+     "设计宝可梦"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     115
+    ],
+    "as": [
+     "团队内部"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "overseas",
+    "name": "海外发行",
+    "facet": "business",
+    "seg": [
+     121
+    ],
+    "as": [
+     "海外版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     150
+    ],
+    "as": [
+     "想传达"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     183
+    ],
+    "as": [
+     "小时候玩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "life-and-death",
+    "name": "生死的表述",
+    "facet": "design",
+    "seg": [
+     217,
+     218
+    ],
+    "as": [
+     "昏厥"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-11-13",
+  "tour_places": "2026-11-13",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}
