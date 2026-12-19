@@ -5569,6 +5569,12 @@
   aliases:
   - Teruo Taniguchi
   - たにぐち てるお
+  portraits:
+  - image: /assets/img/people/taniguchi-teruo-2021.jpg
+    year: 2021
+    source: SuperSweep 谷口輝雄肖像（经 VGMPF / K-ble Jungle 2021 访谈）
+  avatar: /assets/img/people/taniguchi-teruo.jpg
+  avatar_source: SuperSweep 谷口輝雄肖像（经 VGMPF / K-ble Jungle 2021 访谈）
 - name: Natsumi Inoue
   slug: inoue-natsumi
   kind: staff
@@ -5765,6 +5771,12 @@
   credits_key: murayama rei
   aliases:
   - むらやま れい
+  portraits:
+  - image: /assets/img/people/murayama-rei-2022.jpg
+    year: 2022
+    source: GAME FREAK 採用 社員インタビュー（2022，经 Bulbagarden Archives）
+  avatar: /assets/img/people/murayama-rei.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー（2022，经 Bulbagarden Archives）
 - name: Akira Katsuta
   slug: katsuta-akira
   kind: staff
@@ -6426,6 +6438,12 @@
   credits_key: habuka yuri
   aliases:
   - はぶか ゆり
+  portraits:
+  - image: /assets/img/people/habuka-yuri-2024.jpg
+    year: 2024
+    source: カレント（Current Inc.）官网 羽深由理官方档案照
+  avatar: /assets/img/people/habuka-yuri.jpg
+  avatar_source: カレント（Current Inc.）官网 羽深由理官方档案照
 - name: Hiro Nakamura (NOA)
   slug: nakamura-hiro-noa
   kind: staff
@@ -7058,6 +7076,15 @@
   aliases:
   - Morikazu Aoki
   - あおき もりかず
+  portraits:
+  - image: /assets/img/people/aoki-morikazu-1999.jpg
+    year: 1999
+    source: 《金·银 任天堂官方攻略本》1999 制作人员图鉴 FILE No.014 青木森一
+    post: 1999-12-01-scan-gs-guidebook-1999-staff-zukan-journal
+  - image: /assets/img/people/aoki-morikazu-morikazu-aoki.jpg
+    source: Bulbagarden Archives（File:Morikazu Aoki.png）
+  avatar: /assets/img/people/aoki-morikazu.jpg
+  avatar_source: Bulbagarden Archives（File:Morikazu Aoki.png）
 - name: 大賀智章
   slug: oga-tomoaki
   kind: staff
@@ -7066,6 +7093,11 @@
   aliases:
   - Tomoaki Oga
   - 大贺智章
+  portraits:
+  - image: /assets/img/people/oga-tomoaki-tomoaki-oga.jpg
+    source: Bulbagarden Archives（File:Tomoaki Oga.png）
+  avatar: /assets/img/people/oga-tomoaki.jpg
+  avatar_source: Bulbagarden Archives（File:Tomoaki Oga.png）
 - name: 黑田英明
   slug: kuroda-hideaki
   credits_key: hideaki kuroda
@@ -7077,6 +7109,11 @@
   - 黑田英明
   org: GAME FREAK
   role: 作曲家（《X·Y》《ORAS》《太阳·月亮》音乐）
+  portraits:
+  - image: /assets/img/people/kuroda-hideaki-about-photo.jpg
+    source: 黑田英明官网（hideakikuroda.net）个人照片
+  avatar: /assets/img/people/kuroda-hideaki.jpg
+  avatar_source: 黑田英明官网（hideakikuroda.net）个人照片
 - name: 橘田拓人
   slug: kitsuta-takuto
   kind: staff
@@ -7085,6 +7122,12 @@
   aliases:
   - Takuto Kitsuta
   - きつた たくと
+  portraits:
+  - image: /assets/img/people/kitsuta-takuto-2009.jpg
+    year: 2009
+    source: 《心金·魂银》Super Music Collection 附册（经 Bulbagarden Archives）
+  avatar: /assets/img/people/kitsuta-takuto.jpg
+  avatar_source: 《心金·魂银》Super Music Collection 附册（经 Bulbagarden Archives）
 - name: 福田淳
   slug: fukuda-jun
   kind: staff
@@ -7166,6 +7209,11 @@
   - Hiromitsu Maeba
   - まえば ひろみつ
   - 前马宏充
+  portraits:
+  - image: /assets/img/people/maeba-hiromitsu-hiromitsu-maeba.jpg
+    source: Bulbagarden Archives（File:Hiromitsu Maeba.png）
+  avatar: /assets/img/people/maeba-hiromitsu.jpg
+  avatar_source: Bulbagarden Archives（File:Hiromitsu Maeba.png）
 - name: Toby Fox
   slug: fox-toby
   kind: staff
@@ -7173,6 +7221,15 @@
   pinned: true
   aliases:
   - トビー フォックス
+  portraits:
+  - image: /assets/img/people/fox-toby-2016.jpg
+    year: 2016
+    source: Wikimedia Commons File:Toby Fox 2016 1 (cropped).png · Stephen Georg · CC BY-SA 4.0
+  - image: /assets/img/people/fox-toby-2017.jpg
+    year: 2017
+    source: Wikimedia Commons File:Toby Fox 2017 (cropped 3).jpg · FangamerSupport · CC BY-SA 4.0
+  avatar: /assets/img/people/fox-toby.jpg
+  avatar_source: Wikimedia Commons File:Toby Fox 2016 1 (cropped).png · Stephen Georg · CC BY-SA 4.0
 - name: 細江慎治
   slug: hosoe-shinji
   kind: staff
@@ -7182,6 +7239,11 @@
   - Shinji Hosoe
   - ほそえ しんじ
   - 细江慎治
+  portraits:
+  - image: /assets/img/people/hosoe-shinji-shinji-hosoe-1.jpg
+    source: 細江慎治 工作室肖像（经 VGMPF）
+  avatar: /assets/img/people/hosoe-shinji.jpg
+  avatar_source: 細江慎治 工作室肖像（经 VGMPF）
 - name: 佐宗綾子
   slug: saso-ayako
   kind: staff
@@ -7191,6 +7253,12 @@
   - Ayako Saso
   - さそう あやこ
   - 佐宗绫子
+  portraits:
+  - image: /assets/img/people/saso-ayako-2021.jpg
+    year: 2021
+    source: K-ble Jungle 2021-06 SuperSweep 专访 佐宗綾子
+  avatar: /assets/img/people/saso-ayako.jpg
+  avatar_source: K-ble Jungle 2021-06 SuperSweep 专访 佐宗綾子
 - name: 江口孝宏
   slug: eguchi-takahiro
   kind: staff
@@ -7199,6 +7267,12 @@
   aliases:
   - Takahiro Eguchi
   - えぐち たかひろ
+  portraits:
+  - image: /assets/img/people/eguchi-takahiro-2021.jpg
+    year: 2021
+    source: K-ble Jungle 2021-06 SuperSweep 专访 江口孝宏
+  avatar: /assets/img/people/eguchi-takahiro.jpg
+  avatar_source: K-ble Jungle 2021-06 SuperSweep 专访 江口孝宏
 - name: Carlos Eiene
   slug: eiene-carlos
   kind: staff
@@ -7206,6 +7280,12 @@
   pinned: true
   aliases:
   - カルロス イーニ
+  portraits:
+  - image: /assets/img/people/eiene-carlos-2025.jpg
+    year: 2025
+    source: Carlos Eiene（insaneintherainmusic）2025 自拍公告照（经 Bulbagarden Archives）
+  avatar: /assets/img/people/eiene-carlos.jpg
+  avatar_source: Carlos Eiene（insaneintherainmusic）2025 自拍公告照（经 Bulbagarden Archives）
 - name: 岡本圭太
   slug: okamoto-keita
   kind: staff

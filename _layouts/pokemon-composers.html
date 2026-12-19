@@ -43,7 +43,7 @@ Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
           {% assign d_ja = d.ja | default: d.name %}{% if d_ja == "" %}{% assign d_ja = d.name %}{% endif %}
           <article class="dz-person cp-person" id="c-{{ d.id }}" data-q="{{ d.name }} {{ d.ja }} {{ d.en | downcase }}{% for x in d.games %} {{ x.title }} {{ x.title_en | downcase }} {{ x.title_ja }}{% endfor %}">
             <header class="dz-person__head">
-              {% if d.avatar %}<img class="dz-person__avatar" src="{{ d.avatar | relative_url }}" alt="" width="52" height="52" loading="lazy">{% else %}<span class="dz-person__avatar is-blank" aria-hidden="true">{{ d.name | slice: 0, 1 }}</span>{% endif %}
+              {% if d.avatar %}<img class="dz-person__avatar" src="{{ d.avatar | relative_url }}" alt="" width="52" height="52" loading="lazy"{% if d.avatar_source %} title="{{ d.avatar_source | escape }}"{% endif %}>{% else %}<span class="dz-person__avatar is-blank" aria-hidden="true">{{ d.name | slice: 0, 1 }}</span>{% endif %}
               <div class="dz-person__id">
                 <h3 class="dz-person__name">
                   {% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name | escape | tri: d.en, d_ja }}</a>{% else %}{{ d.name | escape | tri: d.en, d_ja }}{% endif %}

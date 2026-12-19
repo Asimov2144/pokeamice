@@ -7,8 +7,8 @@ permalink: /people/aoki-morikazu/
 aliases:
 - Morikazu Aoki
 - あおき もりかず
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/aoki-morikazu.jpg
+avatar_source: Bulbagarden Archives（File:Morikazu Aoki.png）
 search: false
 sitemap: true
 ---

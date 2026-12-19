@@ -1,0 +1,160 @@
+# 作曲家名单页（/credits/composers/）中未建人物页作曲家的头像来源登记。
+# 由 tools/build-composers.py 读取（--harvest 从 src 裁切 240×240 JPG 写入 assets/img/composers/）。
+# 已在 _data/people.yml 建有个人页的作曲家，其头像统一登记在 tools/build-people.py，不重复列于此。
+# 2026-12-20 首次整理，共 23 位，每张均经身份、作品署名与视觉构图核验。
+
+ito-keisuke:
+  name: Keisuke Ito（いとうけいすけ）
+  avatar: /assets/img/composers/ito-keisuke.jpg
+  src: bulba:File:Keisuke Ito.png
+  year: 2019
+  source: ノイジークローク（noisycroak）官方成员照（经 Bulbagarden Archives）
+
+arata-iyoshi:
+  name: Arata Iiyoshi（飯吉新）
+  avatar: /assets/img/composers/arata-iyoshi.jpg
+  src: https://remywiki.com/images/9/93/Arata_Iiyoshi.jpg
+  source: 飯吉新 工作室肖像（经 RemyWiki）
+
+kenta-nagata:
+  name: Kenta Nagata（永田権太）
+  avatar: /assets/img/composers/kenta-nagata.jpg
+  src: https://www.nintendo.co.jp/3ds/interview/amkj/vol2/img/photo3.jpg
+  year: 2011
+  source: 任天堂「社長が訊く『マリオカート7』社内スタッフ篇」永田権太
+
+ichiro-shimakura:
+  name: 嶋倉一朗（Ichiro Shimakura）
+  avatar: /assets/img/composers/ichiro-shimakura.jpg
+  src: https://mario.wiki.gallery/images/a/a9/Ichiro_Shimakura.png
+  source: 嶋倉一朗 官方肖像（经 Super Mario Wiki）
+
+hajime-wakai:
+  name: 若井淑（Hajime Wakai）
+  avatar: /assets/img/composers/hajime-wakai.jpg
+  src: https://www.vgmpf.com/Wiki/images/2/2c/Hajime_Wakai_-_01.png
+  source: 若井淑 访谈肖像（经 VGMPF）
+
+hideki-sakamoto:
+  name: Hideki Sakamoto（坂本英城）
+  avatar: /assets/img/composers/hideki-sakamoto.jpg
+  src: https://www.noisycroak.co.jp/upload/Sakamoto_Face.jpg
+  source: ノイジークローク（noisycroak）官网成员页 坂本英城
+
+hamamoto-rio:
+  name: Rio Hamamoto（濱本理央）
+  avatar: /assets/img/composers/hamamoto-rio.jpg
+  src: https://www.4gamer.net/games/421/G042156/20190731106/TN/013.jpg
+  referer: https://www.4gamer.net/games/421/G042156/20190731106/
+  year: 2019
+  source: 4Gamer.net 2019-07-31《DAEMON X MACHINA》BNS 音乐团队专访 濱本理央
+
+inoe-taku:
+  name: Taku Inoue（井上拓）
+  avatar: /assets/img/composers/inoe-taku.jpg
+  src: https://ogre.natalie.mu/media/pp/static/music/takuinoue/photo01s.jpg
+  year: 2021
+  source: 音楽ナタリー 2021-07 TAKU INOUE 专访肖像
+
+hikino-mitsuhiro:
+  name: Mitsuhiro Hikino（疋野光啓）
+  avatar: /assets/img/composers/hikino-mitsuhiro.jpg
+  src: https://www.vgmpf.com/Wiki/images/9/92/Mitsuhiro_Hikino_-_01.jpg
+  box: [80, 20, 68, 68]
+  source: 疋野光啓 访谈肖像（经 VGMPF）
+
+toshiyuki-ueno:
+  name: Toshiyuki Ueno（上野利幸）
+  avatar: /assets/img/composers/toshiyuki-ueno.jpg
+  src: https://www.vgmpf.com/Wiki/images/c/c5/Toshiyuki_Ueno_-_1.jpg
+  source: 上野利幸 个人肖像（经 VGMPF）
+
+brian-steckler:
+  name: Brian Steckler
+  avatar: /assets/img/composers/brian-steckler.jpg
+  src: commons:File:Brian Steckler portrait at WikiPortraits Studio at Sundance 2025.jpg
+  box: [310, 210, 410, 410]
+  year: 2025
+  source: Wikimedia Commons · Kevin Payravi · CC BY-SA 4.0（WikiPortraits Studio at Sundance 2025）
+
+jon-loeffler:
+  name: John Loeffler
+  avatar: /assets/img/composers/jon-loeffler.jpg
+  src: bulba:File:John Loeffler.jpg
+  box: [25, 20, 64, 64]
+  source: Bulbagarden Archives（File:John Loeffler.jpg）
+
+lawrence-schwedler:
+  name: Lawrence Schwedler
+  avatar: /assets/img/composers/lawrence-schwedler.jpg
+  src: https://www.vgmpf.com/Wiki/images/7/7c/Lawrence_Schwedler_-_01.jpg
+  source: Lawrence Schwedler 官方肖像（经 VGMPF）
+
+jason-neil:
+  name: Neil Jason
+  avatar: /assets/img/composers/jason-neil.jpg
+  src: commons:File:Neil Jason Roxy Music 2022.jpg
+  box: [160, 110, 220, 220]
+  year: 2022
+  source: Wikimedia Commons · Raph_PH · CC BY 2.0（Roxy Music, The O2, 2022）
+
+ralph-schuckechit:
+  name: Ralph Schuckett
+  avatar: /assets/img/composers/ralph-schuckechit.jpg
+  src: commons:File:Ralph Schuckett (cropped).jpg
+  box: [36, 36, 68, 68]
+  year: 2011
+  source: Wikimedia Commons · Michael Borkson · CC BY 2.0（Utopia, Boston, 2011）
+
+david-earl:
+  name: David Earl
+  avatar: /assets/img/composers/david-earl.jpg
+  src: https://www.vgmpf.com/Wiki/images/b/b4/David_Earl.jpg
+  source: David Earl 工作室肖像（经 VGMPF）
+
+nakamura-ryoma:
+  name: Ryoma Nakamura（中村龍馬）
+  avatar: /assets/img/composers/nakamura-ryoma.jpg
+  src: https://www.vgmpf.com/Wiki/images/6/67/Ryoma_Nakamura_-_1.jpg
+  box: [45, 22, 88, 88]
+  source: 中村龍馬 个人肖像（经 VGMPF）
+
+kiyota-manami:
+  name: Manami Kiyota（清田愛未）
+  avatar: /assets/img/composers/kiyota-manami.jpg
+  src: https://www.xenoserieswiki.org/w/images/e/e6/Manami_Kiyota.jpg
+  box: [80, 95, 165, 165]
+  source: 清田愛未 官方宣传照（经 Xeno Series Wiki）
+
+iwata-masaharu:
+  name: Masaharu Iwata（岩田匡治）
+  avatar: /assets/img/composers/iwata-masaharu.jpg
+  src: https://www.vgmpf.com/Wiki/images/9/9e/Masaharu_Iwata_-_02.jpg
+  source: ベイシスケイプ（Basiscape）官方档案照 岩田匡治（经 VGMPF）
+
+masaru-tajima:
+  name: Masaru Tajima（田島賢）
+  avatar: /assets/img/composers/masaru-tajima.jpg
+  src: https://www.vgmpf.com/Wiki/images/7/73/Masaru_Tajima.jpg
+  box: [35, 35, 88, 88]
+  source: 田島賢 个人肖像（经 VGMPF）
+
+hiroyuki-kawada:
+  name: Hiroyuki Kawada（川田宏行）
+  avatar: /assets/img/composers/hiroyuki-kawada.jpg
+  src: https://www.vgmpf.com/Wiki/images/a/a2/Hiroyuki_Kawada_-_02.jpg
+  source: 川田宏行 肖像照（经 VGMPF）
+
+junichi-nakatsuru:
+  name: Junichi Nakatsuru（中鶴潤一）
+  avatar: /assets/img/composers/junichi-nakatsuru.jpg
+  src: https://www.4gamer.net/games/421/G042156/20190731106/TN/012.jpg
+  referer: https://www.4gamer.net/games/421/G042156/20190731106/
+  year: 2019
+  source: 4Gamer.net 2019-07-31《DAEMON X MACHINA》BNS 音乐团队专访 中鶴潤一
+
+lindaaicue:
+  name: 石川哲彦（LindaAI-CUE）
+  avatar: /assets/img/composers/lindaaicue.jpg
+  src: https://www.vgmpf.com/Wiki/images/6/6b/Akihiko_Ishikawa_-_01.jpg
+  source: 石川哲彦（LindaAI-CUE）个人肖像（经 VGMPF）
