@@ -1,0 +1,310 @@
+{
+ "id": "interview-pokemoncard-2020-my-favorite-pokeca-imakuni",
+ "stem": "2020-08-12-interview-pokemoncard-2020-my-favorite-pokeca-imakuni",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 44
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "胡地",
+    "ndex": 65,
+    "seg": [],
+    "as": [
+     "胡地"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "腕力",
+    "ndex": 66,
+    "seg": [],
+    "as": [
+     "腕力"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "波皇子",
+    "ndex": 394,
+    "seg": [
+     14
+    ],
+    "as": [
+     "波皇子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "帝王拿波",
+    "ndex": 395,
+    "seg": [
+     30
+    ],
+    "as": [
+     "帝王拿波"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "花岩怪",
+    "ndex": 442,
+    "seg": [
+     30
+    ],
+    "as": [
+     "花岩怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "炎武王",
+    "ndex": 500,
+    "seg": [
+     30
+    ],
+    "as": [
+     "炎武王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大剑鬼",
+    "ndex": 503,
+    "seg": [
+     30
+    ],
+    "as": [
+     "大剑鬼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "爆炸头水牛",
+    "ndex": 626,
+    "seg": [
+     30
+    ],
+    "as": [
+     "爆炸头水牛"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "龙卷云",
+    "ndex": 641,
+    "seg": [
+     30
+    ],
+    "as": [
+     "龙卷云"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "雷电云",
+    "ndex": 642,
+    "seg": [
+     30
+    ],
+    "as": [
+     "雷电云"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "莱希拉姆",
+    "ndex": 643,
+    "seg": [
+     28,
+     30
+    ],
+    "as": [
+     "莱希拉姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "捷克罗姆",
+    "ndex": 644,
+    "seg": [
+     28
+    ],
+    "as": [
+     "捷克罗姆"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "酋雷姆",
+    "ndex": 646,
+    "seg": [
+     22
+    ],
+    "as": [
+     "酋雷姆"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "田中未树",
+    "slug": "tian-zhong-wei-shu",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "伊东进太郎",
+    "slug": "yi-dong-jin-tai-lang",
+    "role": "mentioned",
+    "seg": [
+     43
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0,
+     1,
+     3,
+     4,
+     7,
+     12
+    ],
+    "as": [
+     "宝可梦卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "spinoff",
+    "name": "外传作品",
+    "facet": "franchise",
+    "seg": [
+     1
+    ],
+    "as": [
+     "番外"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     7
+    ],
+    "as": [
+     "怀旧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "life-and-death",
+    "name": "生死的表述",
+    "facet": "design",
+    "seg": [
+     8
+    ],
+    "as": [
+     "昏厥"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     9
+    ],
+    "as": [
+     "人对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     12,
+     14,
+     21,
+     23,
+     29,
+     30
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     19,
+     20
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "remake",
+    "name": "复刻与重制",
+    "facet": "process",
+    "seg": [
+     27
+    ],
+    "as": [
+     "复刻"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     34
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

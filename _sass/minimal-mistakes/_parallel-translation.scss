@@ -229,8 +229,25 @@
   line-height: 1.82;
 }
 
+/* Keep <details> mounted in the DOM (never display: none) so native Find-in-Page (Ctrl+F / ⌘F)
+   and URL text fragments automatically reveal folded Japanese/English originals (search-hidden-content). */
 .parallel-translation[data-view="translation"] .parallel-text__cell--original:not([open]) {
-  display: none;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.parallel-text__block.is-search-hit {
+  outline: 2px solid rgba(217, 119, 6, 0.45);
+  outline-offset: 6px;
+  border-radius: 6px;
+}
+
+::highlight(pa-search-find) {
+  background-color: rgba(250, 204, 21, 0.48);
+  color: inherit;
 }
 
 .parallel-translation[data-view="translation"] .parallel-text__cell--original[open] {

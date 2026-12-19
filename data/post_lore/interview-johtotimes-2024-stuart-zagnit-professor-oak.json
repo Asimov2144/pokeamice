@@ -1,0 +1,335 @@
+{
+ "id": "interview-johtotimes-2024-stuart-zagnit-professor-oak",
+ "stem": "2024-12-26-interview-johtotimes-2024-stuart-zagnit-professor-oak",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 62
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     14,
+     38
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "洛奇亚",
+    "ndex": 249,
+    "seg": [
+     19
+    ],
+    "as": [
+     "洛奇亚"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 动画系列",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦随乐拍",
+    "slug": "snap",
+    "seg": [
+     1,
+     13,
+     17
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦益智联盟",
+    "slug": null,
+    "seg": [
+     1,
+     13,
+     29
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 超级愿望",
+    "slug": null,
+    "seg": [
+     32
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "Stuart Zagnit",
+    "slug": "stuart-zagnit",
+    "role": "speaker",
+    "seg": [
+     4,
+     6,
+     7,
+     9,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Larry Juris",
+    "slug": "larry-juris",
+    "role": "mentioned",
+    "seg": [
+     28
+    ]
+   },
+   {
+    "name": "Veronica Taylor",
+    "slug": "veronica-taylor",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "Eric Stuart",
+    "slug": "eric-stuart",
+    "role": "mentioned",
+    "seg": []
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     1,
+     2,
+     4,
+     28,
+     30,
+     51
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     1,
+     2,
+     4,
+     5,
+     10,
+     11
+    ],
+    "as": [
+     "配音",
+     "声优"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     7,
+     24,
+     42,
+     44
+    ],
+    "as": [
+     "音乐剧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     9
+    ],
+    "as": [
+     "反派"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "education",
+    "name": "教育与育儿",
+    "facet": "audience",
+    "seg": [
+     13
+    ],
+    "as": [
+     "教育"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     13
+    ],
+    "as": [
+     "ROM"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     13,
+     19,
+     41
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     14
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     14,
+     19,
+     20,
+     25,
+     26
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     15,
+     16
+    ],
+    "as": [
+     "指导"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     25
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     36,
+     58
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "fan-works",
+    "name": "二创与同人",
+    "facet": "audience",
+    "seg": [
+     38
+    ],
+    "as": [
+     "同人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "live-events",
+    "name": "线下活动",
+    "facet": "business",
+    "seg": [
+     38
+    ],
+    "as": [
+     "线下活动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     47
+    ],
+    "as": [
+     "授权"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "community",
+    "name": "玩家社群",
+    "facet": "audience",
+    "seg": [
+     58
+    ],
+    "as": [
+     "社群"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

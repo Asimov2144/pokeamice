@@ -1,0 +1,769 @@
+{
+ "id": "interview-famitsu-2024-project-voltage-mitchie-m",
+ "stem": "2024-01-22-interview-famitsu-2024-project-voltage-mitchie-m",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 107
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙草",
+    "ndex": 2,
+    "seg": [
+     86,
+     88,
+     93
+    ],
+    "as": [
+     "妙蛙草"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     30
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "巴大蝶",
+    "ndex": 12,
+    "seg": [
+     65
+    ],
+    "as": [
+     "巴大蝶"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     93
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "喇叭芽",
+    "ndex": 69,
+    "seg": [
+     58,
+     66
+    ],
+    "as": [
+     "喇叭芽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小拳石",
+    "ndex": 74,
+    "seg": [
+     93
+    ],
+    "as": [
+     "小拳石"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "嘟嘟利",
+    "ndex": 85,
+    "seg": [
+     89
+    ],
+    "as": [
+     "嘟嘟利"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大岩蛇",
+    "ndex": 95,
+    "seg": [
+     58
+    ],
+    "as": [
+     "大岩蛇"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "椰蛋树",
+    "ndex": 103,
+    "seg": [
+     93
+    ],
+    "as": [
+     "椰蛋树"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "拉普拉斯",
+    "ndex": 131,
+    "seg": [
+     73
+    ],
+    "as": [
+     "拉普拉斯"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "卡比兽",
+    "ndex": 143,
+    "seg": [
+     38
+    ],
+    "as": [
+     "卡比兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "火焰鸟",
+    "ndex": 146,
+    "seg": [
+     73
+    ],
+    "as": [
+     "火焰鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "迷唇娃",
+    "ndex": 238,
+    "seg": [
+     85
+    ],
+    "as": [
+     "迷唇娃"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "水跃鱼",
+    "ndex": 258,
+    "seg": [
+     82
+    ],
+    "as": [
+     "水跃鱼"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盖欧卡",
+    "ndex": 382,
+    "seg": [
+     64
+    ],
+    "as": [
+     "盖欧卡"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "固拉多",
+    "ndex": 383,
+    "seg": [
+     64
+    ],
+    "as": [
+     "固拉多"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "含羞苞",
+    "ndex": 406,
+    "seg": [
+     30
+    ],
+    "as": [
+     "含羞苞"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "圆陆鲨",
+    "ndex": 443,
+    "seg": [
+     32,
+     34
+    ],
+    "as": [
+     "圆陆鲨"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "轻飘飘",
+    "ndex": 592,
+    "seg": [
+     86
+    ],
+    "as": [
+     "轻飘飘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "好啦鱿",
+    "ndex": 686,
+    "seg": [
+     83
+    ],
+    "as": [
+     "好啦鱿"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "无极汰那",
+    "ndex": 890,
+    "seg": [
+     67
+    ],
+    "as": [
+     "无极汰那"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呆火鳄",
+    "ndex": 909,
+    "seg": [
+     36
+    ],
+    "as": [
+     "呆火鳄"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "密勒顿",
+    "ndex": 1008,
+    "seg": [
+     53
+    ],
+    "as": [
+     "密勒顿",
+     "Miraidon"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     20,
+     26,
+     49,
+     88
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红宝石·蓝宝石",
+    "slug": "ruby-sapphire",
+    "seg": [
+     20,
+     86,
+     88
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 钻石·珍珠",
+    "slug": "diamond-pearl",
+    "seg": [
+     20,
+     40,
+     49
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 黑2·白2",
+    "slug": "black2-white2",
+    "seg": [
+     51,
+     93,
+     94
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 X·Y",
+    "slug": "x-y",
+    "seg": [
+     20,
+     49
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 欧米伽红宝石·阿尔法蓝宝石",
+    "slug": "oras",
+    "seg": [
+     40
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [
+     20
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 朱·紫",
+    "slug": "scarlet-violet",
+    "seg": [
+     28,
+     32,
+     42
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 feat. 初音未来 Project VOLTAGE",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "未来会怎样",
+    "slug": null,
+    "seg": [
+     2,
+     3,
+     21,
+     26,
+     38,
+     52
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "Mitchie M",
+    "slug": "mitchie-m",
+    "role": "mentioned",
+    "seg": [
+     2,
+     3,
+     6,
+     8,
+     18,
+     20
+    ]
+   },
+   {
+    "name": "波多Hiro",
+    "slug": "bo-duo-hiro",
+    "role": "mentioned",
+    "seg": [
+     8,
+     11,
+     13,
+     16,
+     26,
+     28
+    ]
+   },
+   {
+    "name": "TSO",
+    "slug": "tso",
+    "role": "mentioned",
+    "seg": [
+     8,
+     9,
+     15,
+     31,
+     32,
+     34
+    ]
+   },
+   {
+    "name": "ONda",
+    "slug": "onda",
+    "role": "mentioned",
+    "seg": [
+     9,
+     39,
+     40,
+     42,
+     45,
+     46
+    ]
+   },
+   {
+    "name": "takeko",
+    "slug": "takeko",
+    "role": "mentioned",
+    "seg": [
+     9,
+     35,
+     36,
+     38,
+     62,
+     67
+    ]
+   },
+   {
+    "name": "DECO*27",
+    "slug": "deco-27",
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "Jin",
+    "slug": "jin",
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     0,
+     5,
+     6,
+     53
+    ],
+    "as": [
+     "联动"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     3,
+     67,
+     70,
+     71,
+     104
+    ],
+    "as": [
+     "打磨",
+     "完成度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "iteration",
+    "name": "推翻重做",
+    "facet": "process",
+    "seg": [
+     4
+    ],
+    "as": [
+     "从零开始"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     8,
+     10,
+     89,
+     101
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     14
+    ],
+    "as": [
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     20,
+     93,
+     94
+    ],
+    "as": [
+     "通关",
+     "道馆"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     24,
+     26,
+     50,
+     78,
+     88,
+     94
+    ],
+    "as": [
+     "配乐",
+     "主题曲",
+     "BGM"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     26
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "open-world",
+    "name": "开放世界",
+    "facet": "system",
+    "seg": [
+     28
+    ],
+    "as": [
+     "开放世界"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "pokemon-design",
+    "name": "宝可梦设计",
+    "facet": "design",
+    "seg": [
+     34
+    ],
+    "as": [
+     "宝可梦的设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "handheld",
+    "name": "掌机这件事",
+    "facet": "tech",
+    "seg": [
+     40
+    ],
+    "as": [
+     "掌机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     40
+    ],
+    "as": [
+     "卡带"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     42
+    ],
+    "as": [
+     "宝可梦图鉴"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "link-battle",
+    "name": "通信对战",
+    "facet": "system",
+    "seg": [
+     42
+    ],
+    "as": [
+     "联机对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     49
+    ],
+    "as": [
+     "交响"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     57
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     65,
+     66,
+     67,
+     68,
+     73
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     68
+    ],
+    "as": [
+     "分镜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     68
+    ],
+    "as": [
+     "精灵球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     68
+    ],
+    "as": [
+     "企划阶段"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     80
+    ],
+    "as": [
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     83,
+     84
+    ],
+    "as": [
+     "进化条件"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-exp",
+    "name": "等级与经验",
+    "facet": "system",
+    "seg": [
+     83
+    ],
+    "as": [
+     "升级"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

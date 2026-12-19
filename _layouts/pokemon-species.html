@@ -1,0 +1,138 @@
+---
+layout: default
+---
+{%- comment -%}
+/pokemon/: Per-species Pokémon Creation History Dossier.
+Bridges _data/pokemon_designers.yml (official designer attributions + primary citations)
+with data/post_lore/*.json & inline pokemon_refs (every developer interview, magazine scan,
+and column paragraph #segment-N mentioning that Pokémon).
+Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
+{%- endcomment -%}
+{% assign S = site.data.pokemon_species_summary %}
+
+<div id="main" role="main" data-ref-lang="zh" data-title-zh="宝可梦物种创作史反查 - {{ site.title | escape }}" data-title-en="Pokémon Species Creation History - {{ site.title | escape }}" data-title-ja="ポケモン種族別・制作史索引 - {{ site.title | escape }}">
+  {% include ref-lang-script.html part="early" %}
+  <div class="archive archive--person archive--credits archive--pokemon-species">
+    {% include ref-lang-bar.html section_en="Credits" section_ja="スタッフクレジット" section_url="/credits/" here_en="Species Creation History" here_ja="ポケモン制作史索引" %}
+
+    <section class="people credits pkdex" data-pkdex-root data-index-url="{{ '/assets/data/pokemon-species-index.json' | relative_url }}" data-sprite-base="{{ '/assets/img/pokemon-sprites/' | relative_url }}" data-search-url="{{ '/search/' | relative_url }}">
+      <header class="people__head">
+        <p class="person__kicker">{{ "创作史档案 · 物种反查" | tri: "Creation Dossiers · Species Lookup", "制作史アーカイブ · 種族別逆引き" }}</p>
+        <h1 class="person__name">{{ "宝可梦物种创作史反查" | tri: "Pokémon Species Creation History", "ポケモン種族別・制作史逆引き索引" }}</h1>
+
+        <p class="people__lede rl-zh">
+          按<strong>单只宝可梦物种</strong>打通本站两套一手证据链：<a href="{{ '/credits/designers/' | relative_url }}">宝可梦设计者溯源表</a>（{{ S.stats.with_designer }} 种已确认设计者及一手出处）与全站访谈文献段落索引（共覆盖 <strong>{{ S.stats.species }}</strong> 种宝可梦、<strong>{{ S.stats.interview_links }}</strong> 处专访/原刊扫描提及，其中 <strong>{{ S.stats.with_both }}</strong> 种兼具「官方设计者 + 专访段落」双实证）。点击任一物种即可展开其设计者、形态分工、原始出处与所有谈及它的访谈精确段落 <code>§N</code>。
+        </p>
+        <p class="people__lede rl-en" lang="en">
+          A species-by-species research index joining two primary evidence streams: our <a href="{{ '/credits/designers/?lang=en' | relative_url }}">Pokémon Designers provenance table</a> ({{ S.stats.with_designer }} species with verified designers and primary citations) and paragraph-level mentions across the interview archive (<strong>{{ S.stats.species }}</strong> species and <strong>{{ S.stats.interview_links }}</strong> interview/magazine-scan citations, including <strong>{{ S.stats.with_both }}</strong> dual-verified species). Select any Pokémon to inspect its confirmed designer(s), regional/form notes, primary sources, and direct <code>§N</code> paragraph deep links.
+        </p>
+        <p class="people__lede rl-ja" lang="ja">
+          <strong>ポケモン1匹ごと</strong>に当サイトの2つの一次資料データを横断検索できる逆引き索引です。<a href="{{ '/credits/designers/?lang=ja' | relative_url }}">ポケモンデザイナー出典表</a>（デザイナー確認済み {{ S.stats.with_designer }} 種）と全インタビュー・雑誌スキャン記事の段落索引（計 <strong>{{ S.stats.species }}</strong> 種・<strong>{{ S.stats.interview_links }}</strong> 件の言及、うちデザイナーと記事言及の双方がある種族 <strong>{{ S.stats.with_both }}</strong> 種）を統合。カードを開くと担当デザイナー・一次出典・言及段落（<code>§N</code>）へ直接移動できます。
+        </p>
+
+        <div class="pkdex-stats" aria-label="收录统计">
+          <div class="pkdex-stat">
+            <strong>{{ S.stats.species }}</strong>
+            <span>{{ "收录物种" | tri: "Indexed species", "収録ポケモン" }}</span>
+          </div>
+          <div class="pkdex-stat">
+            <strong>{{ S.stats.with_designer }}</strong>
+            <span>{{ "已确认设计者" | tri: "Verified designer", "デザイナー判明" }}</span>
+          </div>
+          <div class="pkdex-stat">
+            <strong>{{ S.stats.with_both }}</strong>
+            <span>{{ "设计者 × 访谈双实证" | tri: "Designer + interview", "出典＋記事言及" }}</span>
+          </div>
+          <div class="pkdex-stat">
+            <strong>{{ S.stats.interview_links }}</strong>
+            <span>{{ "专访/扫描篇目关联" | tri: "Interview / scan links", "記事・雑誌言及" }}</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="pkdex-controls" id="pkdex-controls">
+        <div class="pkdex-search-row">
+          <label for="pkdexQuery" class="visually-hidden">搜索宝可梦物种、图鉴编号或设计者</label>
+          <input
+            type="search"
+            id="pkdexQuery"
+            class="pkdex-search"
+            placeholder="搜宝可梦（中 / 日 / 英名、#0025）或设计者（如 西田敦子、杉森建、James Turner）…"
+            data-ph-en="Search Pokémon (EN / JA / ZH / #0025) or designer (Nishida, Sugimori, Turner)…"
+            data-ph-ja="ポケモン名（日・英・中・#0025）またはデザイナー名で検索…"
+            autocomplete="off"
+            spellcheck="false"
+          >
+          <select id="pkdexSort" class="pkdex-sort" aria-label="排序方式" data-aria-en="Sort order" data-aria-ja="並び順">
+            <option value="mentions" data-text-en="Most interview mentions" data-text-ja="インタビュー言及順">按专访提及数优先</option>
+            <option value="dex" data-text-en="National Pokédex #" data-text-ja="全国図鑑番号順">按全国图鉴编号</option>
+          </select>
+          <span class="pkdex-count" id="pkdexCount" aria-live="polite"></span>
+        </div>
+
+        <div class="pkdex-filter-row">
+          <div class="pkdex-pills" role="group" aria-label="实证筛选" data-aria-en="Evidence filter" data-aria-ja="資料フィルタ">
+            <button type="button" class="pkdex-pill is-on" aria-pressed="true" data-pkdex-evidence="all">{{ "全部" | tri: "All", "すべて" }} <small>{{ S.stats.species }}</small></button>
+            <button type="button" class="pkdex-pill" aria-pressed="false" data-pkdex-evidence="both">{{ "设计者 + 专访双实证" | tri: "Designer + Interview", "デザイナー＋記事言及" }} <small>{{ S.stats.with_both }}</small></button>
+            <button type="button" class="pkdex-pill" aria-pressed="false" data-pkdex-evidence="designer">{{ "已确认设计者" | tri: "Verified Designer", "デザイナー判明" }} <small>{{ S.stats.with_designer }}</small></button>
+            <button type="button" class="pkdex-pill" aria-pressed="false" data-pkdex-evidence="interview">{{ "有专访/扫描提及" | tri: "In Interviews / Scans", "インタビュー言及あり" }}</button>
+          </div>
+
+          <div class="pkdex-gens" role="group" aria-label="世代筛选" data-aria-en="Generation filter" data-aria-ja="世代フィルタ">
+            <button type="button" class="pkdex-gen is-on" aria-pressed="true" data-pkdex-gen="0">{{ "全世代" | tri: "All Gens", "全世代" }}</button>
+            {% for g in (1..9) %}
+              <button type="button" class="pkdex-gen" aria-pressed="false" data-pkdex-gen="{{ g }}">G{{ g }}</button>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+
+      {%- comment -%} Focused Dossier Drawer (opens automatically on #ndex-N or card click) {%- endcomment -%}
+      <section class="pkdex-spotlight" id="pkdexSpotlight" hidden aria-live="polite"></section>
+
+      {%- comment -%} Static crawlable featured cards rendered immediately before full index hydrates {%- endcomment -%}
+      <div class="pkdex-grid" id="pkdexGrid">
+        {% for f in S.featured %}
+          <article class="pkdex-card" id="ndex-{{ f.ndex }}" data-ndex="{{ f.ndex }}">
+            <div class="pkdex-card__top">
+              {% if f.sprite %}
+                <img class="pkdex-card__sprite" src="{{ '/assets/img/pokemon-sprites/' | append: f.sprite | append: '.png' | relative_url }}" alt="" width="72" height="72" loading="lazy" decoding="async">
+              {% else %}
+                <span class="pkdex-card__crest" aria-hidden="true">#{{ f.ndex | prepend: '000' | slice: -4, 4 }}</span>
+              {% endif %}
+              <div class="pkdex-card__title-wrap">
+                <span class="pkdex-card__dex">#{{ f.ndex | prepend: '000' | slice: -4, 4 }} · Gen {{ f.gen }}</span>
+                <h2 class="pkdex-card__name">{{ f.zh | escape | tri: f.en, f.ja }}</h2>
+                <p class="pkdex-card__sub">
+                  <span class="rl-zh">{{ f.ja }} · {{ f.en }}</span>
+                  <span class="rl-en" lang="en">{{ f.ja }} · {{ f.zh }}</span>
+                  <span class="rl-ja" lang="ja">{{ f.en }} · {{ f.zh }}</span>
+                </p>
+              </div>
+            </div>
+            {% if f.designers_zh != "" %}
+              <p class="pkdex-card__designer">
+                <span class="pkdex-card__badge">{{ "设计者" | tri: "Designer", "デザイナー" }}</span>
+                <strong>{{ f.designers_zh | escape | tri: f.designers_en, f.designers_ja }}</strong>
+              </p>
+            {% endif %}
+            <ul class="pkdex-card__samples">
+              {% for m in f.top_mentions %}
+                <li>
+                  <a href="{{ m.url | relative_url }}{% if m.anchor %}#segment-{{ m.anchor }}{% endif %}">{{ m.title | escape | bi: m.title_en }}</a>
+                  {% if m.anchor %}<span class="pkdex-seg">§{{ m.anchor }}</span>{% endif %}
+                </li>
+              {% endfor %}
+            </ul>
+          </article>
+        {% endfor %}
+      </div>
+
+      <div class="pkdex-more-wrap">
+        <button type="button" class="pkdex-more" id="pkdexMore" hidden>{{ "加载更多物种档案" | tri: "Show more species", "さらに表示" }}</button>
+      </div>
+    </section>
+  </div>
+  {% include ref-lang-script.html part="init" %}
+</div>
+<script src="{{ '/assets/js/pokemon-species.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>

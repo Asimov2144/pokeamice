@@ -1,0 +1,393 @@
+{
+ "id": "interview-kodak-2019-john-mathieson-detective-pikachu-35mm",
+ "stem": "2019-07-24-interview-kodak-2019-john-mathieson-detective-pikachu-35mm",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 37
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     6,
+     7
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     6,
+     16
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon GO",
+    "slug": null,
+    "seg": [
+     4
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "银翼杀手",
+    "slug": null,
+    "seg": [
+     1,
+     17
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "角斗士",
+    "slug": null,
+    "seg": [
+     15,
+     23
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "天国王朝",
+    "slug": null,
+    "seg": [
+     15,
+     23
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "玛丽女王",
+    "slug": null,
+    "seg": [
+     8
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "约翰·马西森",
+    "slug": "yue-han-ma-xi-sen",
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   },
+   {
+    "name": "罗伯·莱特曼",
+    "slug": "luo-bo-lai-te-man",
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   },
+   {
+    "name": "埃里克·诺德比",
+    "slug": "ai-li-ke-nuo-de-bi",
+    "role": "mentioned",
+    "seg": [
+     10
+    ]
+   },
+   {
+    "name": "雷德利·斯科特",
+    "slug": "lei-de-li-si-ke-te",
+    "role": "mentioned",
+    "seg": [
+     15,
+     17
+    ]
+   },
+   {
+    "name": "乔丹·克罗嫩韦斯",
+    "slug": "qiao-dan-ke-luo-nen-wei-si",
+    "role": "mentioned",
+    "seg": [
+     17
+    ]
+   },
+   {
+    "name": "瑞安·雷诺兹",
+    "slug": "rui-an-lei-nuo-zi",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "贾斯蒂斯·史密斯",
+    "slug": "jia-si-di-si-shi-mi-si",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "凯瑟琳·纽顿",
+    "slug": "kai-se-lin-niu-dun",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "苏琪·沃特豪斯",
+    "slug": "su-qi-wo-te-hao-si",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "奥马尔·查帕罗",
+    "slug": "ao-ma-er-cha-pa-luo",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "克里斯·吉尔",
+    "slug": "ke-li-si-ji-er",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "渡边谦",
+    "slug": "du-bian-qian",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "比尔·奈伊",
+    "slug": "bi-er-nai-yi",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "奈杰尔·菲尔普斯",
+    "slug": "nai-jie-er-fei-er-pu-si",
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "萨尔瓦托雷·托蒂诺",
+    "slug": "sa-er-wa-tuo-lei-tuo-di-nuo",
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "斯基普·金博尔",
+    "slug": "si-ji-pu-jin-bo-er",
+    "role": "mentioned",
+    "seg": [
+     32
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     0,
+     3,
+     9,
+     17,
+     24,
+     30
+    ],
+    "as": [
+     "指导"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "color-work",
+    "name": "配色",
+    "facet": "art",
+    "seg": [
+     1,
+     2,
+     22,
+     29,
+     31
+    ],
+    "as": [
+     "色彩"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     4
+    ],
+    "as": [
+     "版权"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     6
+    ],
+    "as": [
+     "携手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     7
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     10,
+     18,
+     19,
+     25,
+     33
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     11
+    ],
+    "as": [
+     "面试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "work-style",
+    "name": "工作方式",
+    "facet": "team",
+    "seg": [
+     15,
+     30,
+     32
+    ],
+    "as": [
+     "加班",
+     "工作方式",
+     "远程"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mystery",
+    "name": "神秘感",
+    "facet": "design",
+    "seg": [
+     17
+    ],
+    "as": [
+     "神秘感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     21
+    ],
+    "as": [
+     "测试"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     22
+    ],
+    "as": [
+     "办公室"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "handheld",
+    "name": "掌机这件事",
+    "facet": "tech",
+    "seg": [
+     24
+    ],
+    "as": [
+     "掌机"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

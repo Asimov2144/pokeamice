@@ -1,0 +1,337 @@
+{
+ "id": "interview-ign-jp-2019-rob-letterman-detective-pikachu",
+ "stem": "2019-05-07-interview-ign-jp-2019-rob-letterman-detective-pikachu",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 32
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0,
+     1,
+     4,
+     6,
+     7,
+     14
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "可达鸭",
+    "ndex": 54,
+    "seg": [
+     4,
+     5,
+     6
+    ],
+    "as": [
+     "可达鸭",
+     "Psyduck"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "魔墙人偶",
+    "ndex": 122,
+    "seg": [
+     13
+    ],
+    "as": [
+     "魔墙人偶"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "超梦",
+    "ndex": 150,
+    "seg": [],
+    "as": [
+     "超梦"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     0,
+     1,
+     6,
+     7,
+     26,
+     31
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "超梦的逆袭",
+    "slug": null,
+    "seg": [
+     22,
+     24,
+     25,
+     26
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "鲨鱼黑帮",
+    "slug": null,
+    "seg": [
+     2
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "鸡皮疙瘩",
+    "slug": null,
+    "seg": [
+     2
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "可达鸭",
+    "slug": null,
+    "seg": [
+     4,
+     5,
+     6
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "魔墙人偶",
+    "slug": null,
+    "seg": [
+     13
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "罗伯·莱特曼",
+    "slug": "luo-bo-lai-te-man",
+    "role": "speaker",
+    "seg": [
+     5,
+     7,
+     8,
+     10,
+     11,
+     13
+    ]
+   },
+   {
+    "name": "杉森建",
+    "slug": "sugimori-ken",
+    "role": "mentioned",
+    "seg": [
+     11
+    ]
+   },
+   {
+    "name": "氏家淳子",
+    "slug": "shi-jia-chun-zi",
+    "role": "mentioned",
+    "seg": [
+     11
+    ]
+   },
+   {
+    "name": "瑞安·雷诺兹",
+    "slug": "rui-an-lei-nuo-zi",
+    "role": "mentioned",
+    "seg": [
+     15,
+     19
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     2,
+     24
+    ],
+    "as": [
+     "儿童",
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     2
+    ],
+    "as": [
+     "年龄层"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     6,
+     7
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     7
+    ],
+    "as": [
+     "主线剧情"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     7
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     10
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     11
+    ],
+    "as": [
+     "整体平衡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     19
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     22
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     24,
+     26
+    ],
+    "as": [
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "iteration",
+    "name": "推翻重做",
+    "facet": "process",
+    "seg": [
+     28
+    ],
+    "as": [
+     "从零开始"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     28
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     30
+    ],
+    "as": [
+     "社会现象"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

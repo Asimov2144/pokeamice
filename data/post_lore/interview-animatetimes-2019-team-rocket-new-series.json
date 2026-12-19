@@ -1,0 +1,228 @@
+{
+ "id": "interview-animatetimes-2019-team-rocket-new-series",
+ "stem": "2019-10-25-interview-animatetimes-2019-team-rocket-new-series",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 13
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     6
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     1,
+     2,
+     10
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蚊香君",
+    "ndex": 61,
+    "seg": [
+     7
+    ],
+    "as": [
+     "蚊香君"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "蚊香蛙皇",
+    "ndex": 186,
+    "seg": [
+     7
+    ],
+    "as": [
+     "蚊香蛙皇"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "向日花怪",
+    "ndex": 192,
+    "seg": [
+     10
+    ],
+    "as": [
+     "向日花怪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "果然翁",
+    "ndex": 202,
+    "seg": [
+     1
+    ],
+    "as": [
+     "果然翁"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "土龙弟弟",
+    "ndex": 206,
+    "seg": [
+     8
+    ],
+    "as": [
+     "土龙弟弟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "石丸子",
+    "ndex": 524,
+    "seg": [
+     8
+    ],
+    "as": [
+     "石丸子"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 动画系列",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "林原惠美",
+    "slug": "hayashibara-megumi",
+    "role": "mentioned",
+    "seg": [
+     3,
+     4,
+     6
+    ]
+   },
+   {
+    "name": "三木真一郎",
+    "slug": "miki-shinichiro",
+    "role": "mentioned",
+    "seg": [
+     3,
+     4,
+     7
+    ]
+   },
+   {
+    "name": "犬山犬子",
+    "slug": "inuyama-inuko",
+    "role": "mentioned",
+    "seg": [
+     3,
+     4,
+     8
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     0,
+     1
+    ],
+    "as": [
+     "反派"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-freedom",
+    "name": "玩家的自由",
+    "facet": "design",
+    "seg": [
+     6
+    ],
+    "as": [
+     "自由度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "cry-design",
+    "name": "叫声",
+    "facet": "design",
+    "seg": [
+     7
+    ],
+    "as": [
+     "叫声"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     11
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [],
+    "as": [
+     "声优"
+    ],
+    "via": "title"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

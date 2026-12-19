@@ -1,0 +1,366 @@
+{
+ "id": "interview-ndw-2025-dragonite-and-the-postman-kimura-nana",
+ "stem": "2025-02-20-interview-ndw-2025-dragonite-and-the-postman-kimura-nana",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 39
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "快龙",
+    "ndex": 149,
+    "seg": [],
+    "as": [
+     "快龙"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "盖欧卡",
+    "ndex": 382,
+    "seg": [
+     9,
+     10,
+     18
+    ],
+    "as": [
+     "盖欧卡"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "来电汪",
+    "ndex": 835,
+    "seg": [
+     18
+    ],
+    "as": [
+     "来电汪"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "呆火鳄",
+    "ndex": 909,
+    "seg": [
+     29
+    ],
+    "as": [
+     "呆火鳄"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "土王",
+    "ndex": 980,
+    "seg": [],
+    "as": [
+     "土王"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [
+     4
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "快龙与邮差",
+    "slug": null,
+    "seg": [
+     0,
+     38
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "剧场版 宝可梦：超梦的逆袭",
+    "slug": null,
+    "seg": [
+     18
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "木村拓",
+    "slug": "mu-cun-tuo",
+    "role": "mentioned",
+    "seg": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "name": "七健太郎",
+    "slug": "qi-jian-tai-lang",
+    "role": "mentioned",
+    "seg": [
+     0,
+     1,
+     2,
+     4,
+     7,
+     9
+    ]
+   },
+   {
+    "name": "福本莉子",
+    "slug": "fu-ben-li-zi",
+    "role": "mentioned",
+    "seg": [
+     31,
+     32
+    ]
+   },
+   {
+    "name": "Evan Call",
+    "slug": "evan-call",
+    "role": "mentioned",
+    "seg": [
+     10
+    ]
+   },
+   {
+    "name": "suis",
+    "slug": "suis",
+    "role": "mentioned",
+    "seg": [
+     10
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     0,
+     1,
+     2,
+     7,
+     9,
+     12
+    ],
+    "as": [
+     "编剧",
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     2
+    ],
+    "as": [
+     "分镜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     4,
+     25,
+     37
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "motion",
+    "name": "动作设计",
+    "facet": "art",
+    "seg": [
+     6
+    ],
+    "as": [
+     "动画表现"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     6
+    ],
+    "as": [
+     "大自然"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     7,
+     18
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     10
+    ],
+    "as": [
+     "配乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     10
+    ],
+    "as": [
+     "演出效果"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     14
+    ],
+    "as": [
+     "学生时代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     18,
+     37
+    ],
+    "as": [
+     "剧场版",
+     "大银幕"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     23
+    ],
+    "as": [
+     "想表达"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     24,
+     31,
+     32,
+     33,
+     34
+    ],
+    "as": [
+     "配音",
+     "声优"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     25
+    ],
+    "as": [
+     "一起商量"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "balance",
+    "name": "平衡调整",
+    "facet": "system",
+    "seg": [
+     32
+    ],
+    "as": [
+     "整体平衡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "cry-design",
+    "name": "叫声",
+    "facet": "design",
+    "seg": [
+     33,
+     34
+    ],
+    "as": [
+     "叫声"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     33
+    ],
+    "as": [
+     "指导"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

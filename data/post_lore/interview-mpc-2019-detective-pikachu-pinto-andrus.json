@@ -1,0 +1,105 @@
+{
+ "id": "interview-mpc-2019-detective-pikachu-pinto-andrus",
+ "stem": "2019-05-31-interview-mpc-2019-detective-pikachu-pinto-andrus",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 11
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     5
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "土台龟",
+    "ndex": 389,
+    "seg": [
+     1,
+     2,
+     3
+    ],
+    "as": [
+     "土台龟"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     5
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "Francesco Pinto",
+    "slug": "francesco-pinto",
+    "role": "mentioned",
+    "seg": [
+     0,
+     1
+    ]
+   },
+   {
+    "name": "Curtis Andrus",
+    "slug": "curtis-andrus",
+    "role": "mentioned",
+    "seg": [
+     0,
+     5
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     2
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     10
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

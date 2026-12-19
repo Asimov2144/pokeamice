@@ -1,0 +1,357 @@
+{
+ "id": "interview-slashfilm-2019-detective-pikachu-hernandez-samit",
+ "stem": "2019-05-10-interview-slashfilm-2019-detective-pikachu-hernandez-samit",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 35
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     15,
+     21
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0,
+     9,
+     11,
+     20,
+     23,
+     25
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "大嘴蝠",
+    "ndex": 42,
+    "seg": [
+     17,
+     18
+    ],
+    "as": [
+     "大嘴蝠"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "可达鸭",
+    "ndex": 54,
+    "seg": [
+     21
+    ],
+    "as": [
+     "可达鸭"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "魔墙人偶",
+    "ndex": 122,
+    "seg": [
+     19,
+     20,
+     21
+    ],
+    "as": [
+     "魔墙人偶"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     0,
+     9,
+     11,
+     20,
+     23,
+     25,
+     29
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "全面回忆",
+    "slug": null,
+    "seg": [
+     4
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "超级蜱人",
+    "slug": null,
+    "seg": [
+     25
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "盖里甘的岛",
+    "slug": null,
+    "seg": [
+     29,
+     32
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "Dan Hernandez",
+    "slug": "dan-hernandez",
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   },
+   {
+    "name": "Benji Samit",
+    "slug": "benji-samit",
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   },
+   {
+    "name": "Fred Topel",
+    "slug": "fred-topel",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "罗伯·莱特曼",
+    "slug": "luo-bo-lai-te-man",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "Justice Smith",
+    "slug": "justice-smith",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "Ryan Reynolds",
+    "slug": "ryan-reynolds",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "Josh Gad",
+    "slug": "josh-gad",
+    "role": "mentioned",
+    "seg": []
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     0,
+     29
+    ],
+    "as": [
+     "剧场版",
+     "电影版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     0,
+     2,
+     6,
+     15,
+     18,
+     21
+    ],
+    "as": [
+     "编剧",
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "集换式卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     0
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     2
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     4,
+     6
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     9
+    ],
+    "as": [
+     "通关"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     11
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     15
+    ],
+    "as": [
+     "进化形态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     21
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     23
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     34
+    ],
+    "as": [
+     "续作"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

@@ -79,7 +79,7 @@ def scalar(text, indent):
 
 
 def strip_english(lines):
-    """The post without any English this tool wrote."""
+    """The post without any English this tool wrote (supports 0- or 2-space list items)."""
     out, skip, end = [], None, len(lines)
     while end and not lines[end - 1].strip():  # the line end before the closing --- is nobody's
         end -= 1
@@ -91,24 +91,33 @@ def strip_english(lines):
         if line.startswith("english:"):
             skip = 0
             continue
-        m = re.match(r"^  (%s)_en:" % "|".join(FIELDS), line)
-        if m:
-            skip = 2
+        m = re.match(r"^( +)(%s)_en:" % "|".join(FIELDS), line)
+        if m and len(m.group(1)) in (2, 4):
+            skip = len(m.group(1))
             continue
         out.append(line)
     return out + lines[end:]
 
 
+def list_key_of(data):
+    if "parallel_items" in data:
+        return "parallel_items"
+    if "translation_segments" in data:
+        return "translation_segments"
+    return None
+
+
 def without_english(data):
+    lkey = list_key_of(data)
     data = {k: v for k, v in data.items() if k != "english"}
-    data["parallel_items"] = [{k: v for k, v in it.items() if k not in {f + "_en" for f in FIELDS}}
-                              for it in data["parallel_items"]]
+    data[lkey] = [{k: v for k, v in it.items() if k not in {f + "_en" for f in FIELDS}}
+                  for it in data[lkey]]
     return data
 
 
 def merge(front, page, turns):
     lines = strip_english(front.split("\n"))
-    start = next(i for i, l in enumerate(lines) if l.startswith("parallel_items:"))
+    start = next(i for i, l in enumerate(lines) if l.startswith("parallel_items:") or l.startswith("translation_segments:"))
     head, body, tail = lines[:start], lines[start + 1:], []
     for i, l in enumerate(body):
         if TOP.match(l):
@@ -119,6 +128,13 @@ def merge(front, page, turns):
         block += f"  {k}: {scalar(page[k], 4)}".split("\n")
     while body and not body[-1].strip():  # the line end before the closing ---, not part of the last turn
         tail.insert(0, body.pop())
+
+    first_item = next((l for l in body if re.match(r"^ *- ", l)), "- ")
+    base_pad = len(first_item) - len(first_item.lstrip(" "))
+    item_prefix = " " * base_pad + "- "
+    field_pad = base_pad + 2
+    item_key_re = re.compile(r"^(?:%s|%s)([A-Za-z_]+):(.*)$" % (re.escape(item_prefix), " " * field_pad))
+
     out, n, pending = [], 0, None
 
     def settle():
@@ -128,14 +144,16 @@ def merge(front, page, turns):
             pending = None
 
     for line in body:
-        m = KEY.match(line)
-        if m or line.startswith("- "):
+        m = item_key_re.match(line)
+        is_new_item = line.startswith(item_prefix)
+        if m or is_new_item:
             settle()
-            if line.startswith("- "):
+            if is_new_item:
                 n += 1
             text = m and turns.get(n, {}).get(m[1])
             if text:
-                pending = f"  {m[1]}_en: {scalar(text, 4)}".split("\n")
+                pad_str = " " * field_pad
+                pending = f"{pad_str}{m[1]}_en: {scalar(text, field_pad + 2)}".split("\n")
         out.append(line)
     settle()
     return "\n".join(head + block + lines[start:start + 1] + out + tail)
@@ -154,7 +172,8 @@ def main():
     text = raw.replace("\r\n", "\n")
     _, front, rest = text.split("---\n", 2)
     before = yaml.safe_load(front)
-    items = before.get("parallel_items") or sys.exit(f"{post}: no parallel_items")
+    lkey = list_key_of(before)
+    items = (before.get(lkey) if lkey else None) or sys.exit(f"{post}: no parallel_items or translation_segments")
     page, turns = read_english(args.english)
 
     problems = [f"the page has no @{k}" for k in ("title", "dek") if k not in page]
@@ -178,7 +197,7 @@ def main():
     if without_english(after) != without_english(before):
         sys.exit(f"{post.name}: not written - something other than the English would change")
     wanted = [{f + "_en": t for f, t in turns.get(i, {}).items()} for i in range(1, len(items) + 1)]
-    got = [{k: v for k, v in it.items() if k.endswith("_en")} for it in after["parallel_items"]]
+    got = [{k: v for k, v in it.items() if k.endswith("_en")} for it in after[lkey]]
     if got != wanted or after["english"] != page:
         sys.exit(f"{post.name}: not written - the English would not read back as it was given")
 

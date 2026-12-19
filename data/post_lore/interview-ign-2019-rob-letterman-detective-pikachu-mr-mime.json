@@ -1,0 +1,277 @@
+{
+ "id": "interview-ign-2019-rob-letterman-detective-pikachu-mr-mime",
+ "stem": "2019-04-19-interview-ign-2019-rob-letterman-detective-pikachu-mr-mime",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 23
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     21
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     21
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     1,
+     2,
+     3,
+     6,
+     8,
+     9
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "魔墙人偶",
+    "ndex": 122,
+    "seg": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "as": [
+     "魔墙人偶"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     6
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 大侦探皮卡丘",
+    "slug": null,
+    "seg": [
+     1,
+     2
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "七宗罪",
+    "slug": null,
+    "seg": [
+     6
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "复仇者联盟4：终局之战",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "罗伯·莱特曼",
+    "slug": "luo-bo-lai-te-man",
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   },
+   {
+    "name": "石原恒和",
+    "slug": "ishihara-tsunekazu",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "Joshua Yehl",
+    "slug": "joshua-yehl",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "瑞安·雷诺兹",
+    "slug": "rui-an-lei-nuo-zi",
+    "role": "mentioned",
+    "seg": [
+     11
+    ]
+   },
+   {
+    "name": "贾斯蒂斯·史密斯",
+    "slug": "jia-si-di-si-shi-mi-si",
+    "role": "mentioned",
+    "seg": [
+     11
+    ]
+   },
+   {
+    "name": "Trigby",
+    "slug": "trigby",
+    "role": "mentioned",
+    "seg": [
+     11
+    ]
+   },
+   {
+    "name": "布拉德·皮特",
+    "slug": "bu-la-de-pi-te",
+    "role": "mentioned",
+    "seg": [
+     6
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "media-mix",
+    "name": "媒体展开",
+    "facet": "business",
+    "seg": [
+     1
+    ],
+    "as": [
+     "跨媒体"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     3
+    ],
+    "as": [
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     6
+    ],
+    "as": [
+     "反派"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "items",
+    "name": "道具与精灵球",
+    "facet": "system",
+    "seg": [
+     6
+    ],
+    "as": [
+     "道具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     6,
+     11
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     11
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     18
+    ],
+    "as": [
+     "关卡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "planning",
+    "name": "企划",
+    "facet": "process",
+    "seg": [
+     19
+    ],
+    "as": [
+     "提案"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [],
+    "as": [
+     "角色设计"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

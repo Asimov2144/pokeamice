@@ -42,6 +42,7 @@ en:
   index: {title: Index, hide: Hide sidebar, show: Show sidebar}
   index_links:
     - {icon: fa-user, label: People, inv: people, url: /en/people/}
+    - {icon: fa-paw, label: Species history, sub: Designers × interviews, url: '/pokemon/?lang=en'}
     - {icon: fa-cube, label: Games, inv: works, url: /works/}
     - {icon: fa-clock, label: Timeline, sub: 1996–2026, url: /timeline/}
     - {icon: fa-project-diagram, label: Connections, sub: who made what, url: /resource-graph/}
@@ -92,6 +93,7 @@ ja:
   index: {title: 索引, hide: サイドバーを隠す, show: サイドバーを表示}
   index_links:
     - {icon: fa-user, label: 人物, inv: people, unit: 人, url: /people/}
+    - {icon: fa-paw, label: ポケモン制作史, sub: デザイナー × 言及, url: '/pokemon/?lang=ja'}
     - {icon: fa-cube, label: ゲーム, inv: works, unit: 作, url: /works/}
     - {icon: fa-clock, label: 年表, sub: 1996–2026, url: /timeline/}
     - {icon: fa-project-diagram, label: 相関図, sub: 人物 × ゲーム, url: /resource-graph/}
@@ -126,9 +128,13 @@ skip_en: [2018-08-07-research-helixchamber-satoshi-tajiri-manga]
 # Outlet names for the English cards (shared by /en/ and /en/interviews/; see design/english-style-guide.md).
 # Normalized here so outlets stay clean English and never fracture across spelling variants.
 outlets:
+  1996-04-05-scan-shodai-zukan-1996-staff-interview: Pokédex (1996 Official Book)
   1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design: Game Hihyō
   1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets: Arcade Game Magazine
+  1998-01-21-interview-gamefreak-1998-01-atsuko-nishida: Game Freak Official Site
   1999-11-22-interview-time-satoshi-tajiri-ultimate-game-freak: TIME
+  1999-12-01-scan-gs-guidebook-1999-developer-interview: Nintendo Official Guidebook
+  2000-02-01-scan-64dream-41-gold-silver-developer-interview: The 64 DREAM
   2000-07-01-interview-nintendopower-gold-silver-roundtable: Nintendo Power
   2004-05-13-interview-2004-05-13-ign-e3-2004-pokemon-creators: IGN
   2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel: Weekly Famitsu
@@ -158,6 +164,7 @@ outlets:
   2018-11-01-interview-pokemoncom-2018-letsgo-makers: Pokémon.com
   2019-05-09-interview-vgc-gamefreak-gear-project: VGC
   2019-05-18-interview-siliconera-harmoknight-drill-dozer: Siliconera
+  2026-08-29-continue-vol32-scan-archive: CONTINUE
   2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori: Pokémon Visual Art Book
   2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura: Pokémon Visual Art Book
   2026-12-17-scan-pokemon-30th-artbook-vol3-designers: Pokémon Visual Art Book

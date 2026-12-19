@@ -1,0 +1,265 @@
+{
+ "id": "interview-cinematoday-2020-tetsuo-yajima-movie-coco",
+ "stem": "2020-12-23-interview-cinematoday-2020-tetsuo-yajima-movie-coco",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 15
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "贪心栗鼠",
+    "ndex": 819,
+    "seg": [
+     13,
+     14
+    ],
+    "as": [
+     "贪心栗鼠"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "萨戮德",
+    "ndex": 893,
+    "seg": [
+     2,
+     4,
+     5,
+     7,
+     8,
+     14
+    ],
+    "as": [
+     "萨戮德"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [
+     14
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "剧场版 宝可梦 皮卡丘和可可的冒险",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "未来的未来",
+    "slug": null,
+    "seg": [
+     8
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "韦驮天：东京奥运故事",
+    "slug": null,
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "矢岛哲生",
+    "slug": "shi-dao-zhe-sheng",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "中村勘九郎",
+    "slug": "zhong-cun-kan-jiu-lang",
+    "role": "mentioned",
+    "seg": [
+     6,
+     7
+    ]
+   },
+   {
+    "name": "上白石萌歌",
+    "slug": "shang-bai-shi-meng-ge",
+    "role": "mentioned",
+    "seg": [
+     6,
+     8
+    ]
+   },
+   {
+    "name": "细田守",
+    "slug": "xi-tian-shou",
+    "role": "mentioned",
+    "seg": [
+     8
+    ]
+   },
+   {
+    "name": "吉田唯",
+    "slug": "ji-tian-wei",
+    "role": "mentioned",
+    "seg": [
+     14
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "宝可梦乐园",
+    "id": null,
+    "entity": null,
+    "category": null,
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     2
+    ],
+    "via": "extra",
+    "what": "期间限定的主题乐园"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "family",
+    "name": "家庭与亲子",
+    "facet": "audience",
+    "seg": [
+     0,
+     2,
+     4,
+     14
+    ],
+    "as": [
+     "亲子",
+     "家长",
+     "家庭"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     0,
+     8
+    ],
+    "as": [
+     "剧场版",
+     "动画电影"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     0
+    ],
+    "as": [
+     "主题是"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "education",
+    "name": "教育与育儿",
+    "facet": "audience",
+    "seg": [
+     1,
+     2,
+     4
+    ],
+    "as": [
+     "育儿"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     6,
+     7,
+     8
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     8,
+     9
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     10,
+     13
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     13
+    ],
+    "as": [
+     "原画"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

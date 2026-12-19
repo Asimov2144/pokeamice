@@ -1,0 +1,371 @@
+{
+ "id": "interview-johtotimes-2024-tsukasa-hosono-snap-charmander",
+ "stem": "2024-05-09-interview-johtotimes-2024-tsukasa-hosono-snap-charmander",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 54
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     12
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "小火龙",
+    "ndex": 4,
+    "seg": [
+     1,
+     2,
+     10,
+     12,
+     18,
+     24
+    ],
+    "as": [
+     "小火龙"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "杰尼龟",
+    "ndex": 7,
+    "seg": [
+     1
+    ],
+    "as": [
+     "杰尼龟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     27,
+     32,
+     34
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "穿山王",
+    "ndex": 28,
+    "seg": [
+     12
+    ],
+    "as": [
+     "穿山王"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "瓦斯弹",
+    "ndex": 109,
+    "seg": [
+     1
+    ],
+    "as": [
+     "瓦斯弹"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "吉利蛋",
+    "ndex": 113,
+    "seg": [
+     1
+    ],
+    "as": [
+     "吉利蛋"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "多边兽",
+    "ndex": 137,
+    "seg": [
+     37
+    ],
+    "as": [
+     "多边兽"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "急冻鸟",
+    "ndex": 144,
+    "seg": [
+     1
+    ],
+    "as": [
+     "急冻鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "润水鸭",
+    "ndex": 912,
+    "seg": [
+     41
+    ],
+    "as": [
+     "润水鸭"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦随乐拍",
+    "slug": "snap",
+    "seg": [
+     1,
+     23,
+     32,
+     40,
+     47
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "New 宝可梦随乐拍",
+    "slug": "new-pokemon-snap",
+    "seg": [
+     47
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦集换式卡牌游戏",
+    "slug": null,
+    "seg": [
+     43
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "超梦的逆袭",
+    "slug": null,
+    "seg": [
+     42
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "64 马力欧竞技场",
+    "slug": null,
+    "seg": [
+     3,
+     6,
+     7,
+     9,
+     20,
+     51
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦竞技场 2",
+    "slug": null,
+    "seg": [
+     22
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "细野司",
+    "slug": "xi-ye-si",
+    "role": "speaker",
+    "seg": [
+     5,
+     7,
+     9,
+     10,
+     12,
+     14
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     1,
+     23,
+     24,
+     43,
+     49
+    ],
+    "as": [
+     "宝可梦卡牌",
+     "集换式卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     3
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     14
+    ],
+    "as": [
+     "插画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     14
+    ],
+    "as": [
+     "热潮"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "data-management",
+    "name": "数据与存档",
+    "facet": "tech",
+    "seg": [
+     17,
+     21
+    ],
+    "as": [
+     "存档"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hardware-limits",
+    "name": "机能与容量",
+    "facet": "tech",
+    "seg": [
+     21,
+     22
+    ],
+    "as": [
+     "卡带"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     22,
+     32,
+     36
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     25
+    ],
+    "as": [
+     "小孩子"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collection",
+    "name": "收集与图鉴",
+    "facet": "system",
+    "seg": [
+     32
+    ],
+    "as": [
+     "集齐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     35
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     44
+    ],
+    "as": [
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "localization",
+    "name": "本地化",
+    "facet": "business",
+    "seg": [
+     53
+    ],
+    "as": [
+     "翻译"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

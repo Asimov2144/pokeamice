@@ -55,13 +55,21 @@
     }
   });
 
-  // Debounced site-search term tracking (⌘K modal & /search/ page)
+  // Debounced site-search term tracking (⌘K modal, /search/ page & /en/ /ja/ home search)
   var searchTimer = null;
   var lastLogged = "";
+  var SEARCH_INPUTS = {
+    paSearchModalInput: "modal",
+    paSearchInput: "modal",
+    filteredSearchQuery: "page",
+    searchLabInput: "page",
+    lhQuery: "lang-home",
+    pkdexQuery: "pokemon"
+  };
   document.addEventListener("input", function (ev) {
     var el = ev.target;
-    if (!el || (el.id !== "paSearchInput" && el.id !== "searchLabInput")) return;
-    var surface = el.id === "paSearchInput" ? "modal" : "page";
+    var surface = el && el.id ? SEARCH_INPUTS[el.id] : "";
+    if (!surface) return;
     clearTimeout(searchTimer);
     searchTimer = setTimeout(function () {
       var q = sanitizeQuery(el.value);

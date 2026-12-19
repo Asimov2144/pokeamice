@@ -1,0 +1,360 @@
+{
+ "id": "interview-pen-online-2024-pokemon-fossil-museum",
+ "stem": "2024-08-15-interview-pen-online-2024-pokemon-fossil-museum",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 23
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "化石翼龙",
+    "ndex": 142,
+    "seg": [
+     18
+    ],
+    "as": [
+     "化石翼龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "盾甲龙",
+    "ndex": 410,
+    "seg": [
+     5,
+     7
+    ],
+    "as": [
+     "盾甲龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "护城龙",
+    "ndex": 411,
+    "seg": [
+     5,
+     7
+    ],
+    "as": [
+     "护城龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "始祖大鸟",
+    "ndex": 567,
+    "seg": [
+     20
+    ],
+    "as": [
+     "始祖大鸟"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "怪颚龙",
+    "ndex": 697,
+    "seg": [
+     19
+    ],
+    "as": [
+     "怪颚龙"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "冰雪巨龙",
+    "ndex": 699,
+    "seg": [
+     21
+    ],
+    "as": [
+     "冰雪巨龙"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦化石博物馆",
+    "slug": null,
+    "seg": [
+     0,
+     3,
+     9,
+     12,
+     22
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 红·绿",
+    "slug": "red-green",
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "相场大佑",
+    "slug": "aiba-daisuke",
+    "role": "mentioned",
+    "seg": [
+     9
+    ]
+   },
+   {
+    "name": "有贺等",
+    "slug": "you-he-deng",
+    "role": "mentioned",
+    "seg": [
+     14
+    ]
+   },
+   {
+    "name": "服部悦哉",
+    "slug": "fu-bu-yue-zai",
+    "role": "mentioned",
+    "seg": [
+     13
+    ]
+   }
+  ],
+  "places": [
+   {
+    "name": "三笠市立博物馆",
+    "id": "venue_22a2d60d7e",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     4,
+     10,
+     12,
+     13,
+     15
+    ],
+    "via": "gazetteer",
+    "when": "after"
+   },
+   {
+    "name": "国立科学博物馆",
+    "id": "venue_ed45f4c724",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     4,
+     13
+    ],
+    "via": "gazetteer",
+    "when": "after"
+   },
+   {
+    "name": "岐阜县博物馆",
+    "id": "venue_193c170704",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     4,
+     22
+    ],
+    "via": "gazetteer"
+   },
+   {
+    "name": "群马县立自然史博物馆",
+    "id": "venue_aa3c2a757e",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     4,
+     13
+    ],
+    "via": "gazetteer",
+    "when": "after"
+   },
+   {
+    "name": "御船町恐龙博物馆",
+    "id": "venue_213163c9ca",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     5
+    ],
+    "via": "gazetteer"
+   },
+   {
+    "name": "丰桥市自然史博物馆",
+    "id": "venue_1266aa718c",
+    "entity": null,
+    "category": "ex",
+    "world": "real",
+    "scale": "spot",
+    "seg": [
+     13
+    ],
+    "via": "gazetteer"
+   }
+  ],
+  "concepts": [
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     1
+    ],
+    "as": [
+     "惊喜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "live-events",
+    "name": "线下活动",
+    "facet": "business",
+    "seg": [
+     4,
+     13,
+     16
+    ],
+    "as": [
+     "巡展"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nature-and-bugs",
+    "name": "自然与昆虫采集",
+    "facet": "design",
+    "seg": [
+     5
+    ],
+    "as": [
+     "生态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     10
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "nostalgia",
+    "name": "怀旧",
+    "facet": "audience",
+    "seg": [
+     10
+    ],
+    "as": [
+     "童年"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     12
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "character-design",
+    "name": "角色设计",
+    "facet": "design",
+    "seg": [
+     14
+    ],
+    "as": [
+     "角色设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     14
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     14,
+     15
+    ],
+    "as": [
+     "插画",
+     "主视觉"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     14
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "delay",
+    "name": "延期",
+    "facet": "process",
+    "seg": [
+     15
+    ],
+    "as": [
+     "推迟"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

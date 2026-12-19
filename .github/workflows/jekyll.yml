@@ -61,8 +61,10 @@ jobs:
         env:
           PYTHONHASHSEED: '0'
       # 站点清单：首页、资料窗口、英文层、sitemap 上的数字都从这里来，见 tools/site_inventory.py
-      - name: Build site inventory
-        run: python tools/site_inventory.py build
+      - name: Build site inventory & species archive
+        run: |
+          python tools/build-pokemon-archive.py
+          python tools/site_inventory.py build
       - name: Inject optional analytics & search verification variables
         env:
           UMAMI_WEBSITE_ID: ${{ vars.UMAMI_WEBSITE_ID }}

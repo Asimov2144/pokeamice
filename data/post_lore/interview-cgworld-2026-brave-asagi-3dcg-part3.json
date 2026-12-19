@@ -1,0 +1,221 @@
+{
+ "id": "interview-cgworld-2026-brave-asagi-3dcg-part3",
+ "stem": "2026-01-29-interview-cgworld-2026-brave-asagi-3dcg-part3",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 19
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "喷火龙",
+    "ndex": 6,
+    "seg": [
+     12,
+     13
+    ],
+    "as": [
+     "喷火龙"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 地平线",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "川崎崇由",
+    "slug": "chuan-qi-chong-you",
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   },
+   {
+    "name": "高桥峻",
+    "slug": "gao-qiao-jun",
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   },
+   {
+    "name": "矢伏勇贵",
+    "slug": "shi-fu-yong-gui",
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   },
+   {
+    "name": "谷﨑咲织",
+    "slug": "gu-xiao-zhi",
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   },
+   {
+    "name": "芦田德之",
+    "slug": "lu-tian-de-zhi-2",
+    "role": "mentioned",
+    "seg": [
+     3
+    ]
+   },
+   {
+    "name": "髙尾克己",
+    "slug": "gao-wei-ke-ji",
+    "role": "mentioned",
+    "seg": [
+     3,
+     10
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     1,
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     2,
+     6,
+     8
+    ],
+    "as": [
+     "分镜"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     2,
+     6,
+     8,
+     12,
+     13,
+     15
+    ],
+    "as": [
+     "手绘"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "three-d",
+    "name": "3D 与建模",
+    "facet": "tech",
+    "seg": [
+     2,
+     3,
+     10
+    ],
+    "as": [
+     "3D模型",
+     "建模"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     4
+    ],
+    "as": [
+     "画面表现"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "data-management",
+    "name": "数据与存档",
+    "facet": "tech",
+    "seg": [
+     18
+    ],
+    "as": [
+     "数据管理"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "naming",
+    "name": "命名",
+    "facet": "design",
+    "seg": [
+     18
+    ],
+    "as": [
+     "命名"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "studio-culture",
+    "name": "公司氛围",
+    "facet": "team",
+    "seg": [
+     18
+    ],
+    "as": [
+     "社内"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

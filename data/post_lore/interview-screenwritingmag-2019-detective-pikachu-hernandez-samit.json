@@ -1,0 +1,295 @@
+{
+ "id": "interview-screenwritingmag-2019-detective-pikachu-hernandez-samit",
+ "stem": "2019-05-18-interview-screenwritingmag-2019-detective-pikachu-hernandez-samit",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 20
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     1,
+     2,
+     5,
+     12,
+     19
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "可达鸭",
+    "ndex": 54,
+    "seg": [
+     14,
+     15
+    ],
+    "as": [
+     "可达鸭"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     1,
+     2,
+     5,
+     19
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "Pokémon GO",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "超级蜱人",
+    "slug": null,
+    "seg": [
+     4
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "活在当下",
+    "slug": null,
+    "seg": [
+     4
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "乐高大电影",
+    "slug": null,
+    "seg": [
+     18
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "小马宝莉",
+    "slug": null,
+    "seg": [
+     17
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "星球大战",
+    "slug": null,
+    "seg": [
+     17
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "Dan Hernandez",
+    "slug": "dan-hernandez",
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "Benji Samit",
+    "slug": "benji-samit",
+    "role": "mentioned",
+    "seg": [
+     2
+    ]
+   },
+   {
+    "name": "Shanee Edwards",
+    "slug": "shanee-edwards",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "Justice Smith",
+    "slug": "justice-smith",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "Ryan Reynolds",
+    "slug": "ryan-reynolds",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "凯瑟琳·纽顿",
+    "slug": "kai-se-lin-niu-dun",
+    "role": "mentioned",
+    "seg": []
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "mobile-app",
+    "name": "手机应用",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "智能手机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     0
+    ],
+    "as": [
+     "风靡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "tcg",
+    "name": "集换式卡牌",
+    "facet": "franchise",
+    "seg": [
+     0
+    ],
+    "as": [
+     "集换式卡牌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     2,
+     3,
+     4,
+     5,
+     10,
+     14
+    ],
+    "as": [
+     "编剧",
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     3
+    ],
+    "as": [
+     "舞台剧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     6
+    ],
+    "as": [
+     "孩子们"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     7
+    ],
+    "as": [
+     "大银幕"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     8
+    ],
+    "as": [
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "easy-to-grasp",
+    "name": "易懂与门槛",
+    "facet": "design",
+    "seg": [
+     9
+    ],
+    "as": [
+     "第一次接触"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     12
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     18
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

@@ -1,6 +1,30 @@
 # 每篇文章的图鉴条目：提到的宝可梦 / 作品 / 地点 / 人（带段号），一两条带段号的观察，与别的文章的关系。
 # 由 tools/build-post-lore.py 生成（规则 + DeepSeek，data/post_lore/<id>.json 是单篇的原件，可手改）。
 # 表：宝可梦写法 2026-09-23 / 旅图地点 2026-09-23
+1996-01-01-source-shin-game-design-tajiri:
+  facets:
+    people:
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    - name: 杉森建
+      role: mentioned
+      slug: sugimori-ken
+    - name: 远藤雅伸
+      role: mentioned
+      slug: endo-masanobu
+    - name: 渡边哲也
+      role: mentioned
+      slug: watanabe-tetsuya
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: Quinty
+      slug: null
+  id: source-shin-game-design-tajiri
+  observations: []
 1996-04-05-scan-shodai-zukan-1996-pokemon-journal:
   facets:
     people:
@@ -1370,6 +1394,46 @@
       slug: gold-silver
   id: interview-shmuplations-2000-ken-sugimori
   observations: []
+2000-02-01-scan-64dream-41-gold-silver-developer-interview:
+  facets:
+    people:
+    - name: 森本茂树
+      role: speaker
+      slug: morimoto-shigeki
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 渡边哲也
+      role: speaker
+      slug: watanabe-tetsuya
+    - name: 西野弘二
+      role: speaker
+      slug: nishino-koji
+    - name: 杉森建
+      role: mentioned
+      slug: sugimori-ken
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    places: []
+    pokemon:
+    - name: 霸王花
+      ndex: 45
+    - name: 可达鸭
+      ndex: 54
+    - name: 瓦斯弹
+      ndex: 109
+    - name: 卡比兽
+      ndex: 143
+    - name: 未知图腾
+      ndex: 201
+    works:
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: scan-64dream-41-gold-silver-developer-interview
+  observations: []
 2000-05-01-interview-2000-05-01-kakeru-pokemon-site-dawn:
   facets:
     people:
@@ -1952,6 +2016,47 @@
   - anchor: 15
     seg: 14
     text: 田尻看到《魔界塔士SaGa》后认为Game Boy上也能做非动作游戏
+2000-10-01-interview-awn-2000-alfred-kahn-4kids:
+  facets:
+    people:
+    - name: Alfred Kahn
+      role: mentioned
+      slug: alfred-kahn
+    - name: Brett Rogers
+      role: mentioned
+      slug: brett-rogers
+    - name: Joseph Garrity
+      role: mentioned
+      slug: joseph-garrity
+    - name: Peter Cuneo
+      role: mentioned
+      slug: peter-cuneo
+    - name: Donna Friedman
+      role: mentioned
+      slug: donna-friedman
+    places: []
+    pokemon:
+    - name: 小火龙
+      ndex: 4
+    - name: 皮卡丘
+      ndex: 25
+    - name: 洛奇亚
+      ndex: 249
+    works:
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦 皮卡丘版
+      slug: yellow
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦：城都之旅
+      slug: null
+    - name: 宝可梦方块联盟
+      slug: null
+    - name: 你好，皮卡丘！
+      slug: null
+  id: interview-awn-2000-alfred-kahn-4kids
+  observations: []
 2000-12-10-scan-pokemon-story-chinese-genesis:
   facets:
     people:
@@ -2111,6 +2216,58 @@
   - anchor: 8
     seg: 7
     text: 系统注册费400日元，互联网连接费10日元／分钟。
+2001-02-13-interview-gamewatch-2001-hirokazu-tanaka-part1:
+  facets:
+    people:
+    - name: 田中宏和
+      role: speaker
+      slug: tanaka-hirokazu
+    - name: 宫本茂
+      role: mentioned
+      slug: miyamoto-shigeru
+    - name: 横井军平
+      role: mentioned
+      slug: yokoi-gunpei
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 铃木庆一
+      role: mentioned
+    - name: 糸井重里
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: MOTHER
+      slug: null
+    - name: MOTHER2
+      slug: null
+    - name: 小小外星人
+      slug: null
+    - name: 马力欧绘图
+      slug: null
+  id: interview-gamewatch-2001-hirokazu-tanaka-part1
+  observations: []
+2001-02-14-interview-gamewatch-2001-hirokazu-tanaka-part2:
+  facets:
+    people:
+    - name: 田中宏和
+      role: speaker
+      slug: tanaka-hirokazu
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 小小外星人
+      slug: null
+    - name: MOTHER
+      slug: null
+  id: interview-gamewatch-2001-hirokazu-tanaka-part2
+  observations: []
 2001-11-01-interview-nom-2001-ishihara-tsunekazu-pokemon-world:
   facets:
     people:
@@ -4264,6 +4421,25 @@
     title: 第15回
     url: /gamefreak-director/entry-015/
     why: 丰缘地区以九州为原型，琉璃市属丰缘
+2004-11-01-interview-zaidan-2004-kubo-masakazu-waseda-lecture:
+  facets:
+    people:
+    - name: 久保雅一
+      role: mentioned
+      slug: kubo-masakazu
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-zaidan-2004-kubo-masakazu-waseda-lecture
+  observations: []
 2004-12-07-gamefreak-director-025:
   facets:
     people:
@@ -6977,6 +7153,32 @@
     text: 达·芬奇特别展正在东京国立博物馆展出
   - seg: 16
     text: 展览本周末17日（周日）结束
+2007-06-14-interview-spong-2007-ishihara-diamond-pearl:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    places: []
+    pokemon:
+    - name: 草苗龟
+      ndex: 387
+    - name: 小火焰猴
+      ndex: 390
+    - name: 波加曼
+      ndex: 393
+    works:
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦对战革命
+      slug: battle-revolution
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-spong-2007-ishihara-diamond-pearl
+  observations: []
 2007-06-15-gamefreak-director-088:
   facets:
     people:
@@ -10298,6 +10500,23 @@
     text: 自称负责网站工作的カニ子（蟹子）
   - seg: 5
     text: 第一弹实验内容公开的是博客挂件
+2008-06-18-interview-takeshi-shudo-pokemon-memoir-ch153:
+  facets:
+    people:
+    - name: 首藤刚志
+      role: mentioned
+      slug: shudo-takeshi
+    places: []
+    pokemon:
+    - name: 地鼠
+      ndex: 50
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-takeshi-shudo-pokemon-memoir-ch153
+  observations: []
 2008-06-27-gamefreak-director-129:
   facets:
     people:
@@ -10381,6 +10600,48 @@
     title: 【工作日志】宝可梦白金版明日发售
     url: /gamefreak-staff/entry-87/
     why: 同为工作日志，记录白金发售前夜
+2008-07-04-interview-pokebeach-2008-masamitsu-hidaka-part2:
+  facets:
+    people:
+    - name: 日高政光
+      role: mentioned
+    - kind: character
+      name: 小智
+      role: mentioned
+      slug: xiao-zhi
+    - kind: character
+      name: 小刚
+      role: mentioned
+      slug: xiao-gang
+    - name: 小遥
+      role: mentioned
+    - name: 时拉比
+      role: mentioned
+    - name: 库尔特
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 巴大蝶
+      ndex: 12
+    - name: 大比鸟
+      ndex: 18
+    - name: 皮卡丘
+      ndex: 25
+    - name: 勇基拉
+      ndex: 64
+    - name: 迷唇姐
+      ndex: 124
+    - name: 时拉比
+      ndex: 251
+    - name: 波加曼
+      ndex: 393
+    - name: 阿尔宙斯
+      ndex: 493
+    works:
+    - name: 宝可梦剧场版：时拉比 穿梭时空的相遇
+      slug: null
+  id: interview-pokebeach-2008-masamitsu-hidaka-part2
+  observations: []
 2008-07-09-source-jeuxvideo-pokemon-mystery-dungeon-explorers-kawamura-tomie:
   facets:
     people:
@@ -10514,6 +10775,19 @@
     text: ほっしー自称入社第二年的程序员
   - seg: 11
     text: 首次鬼压床发生在中学马拉松大会当天深夜
+2008-07-30-interview-takeshi-shudo-pokemon-memoir-ch154:
+  facets:
+    people:
+    - name: 首藤刚志
+      role: mentioned
+      slug: shudo-takeshi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+  id: interview-takeshi-shudo-pokemon-memoir-ch154
+  observations: []
 2008-08-01-gamefreak-art-6:
   facets:
     people:
@@ -16573,6 +16847,26 @@
     text: じだぬ自称入职还不到3个月的新人
   - seg: 2
     text: じだぬ的工作是负责“信息管理”
+2009-08-01-interview-iwata-asks-dsi-vol8-yoichi-kotabe:
+  facets:
+    people:
+    - name: 岩田聪
+      role: speaker
+      slug: iwata-satoru
+    - name: 小田部羊一
+      role: speaker
+    - name: 宫本茂
+      role: speaker
+      slug: miyamoto-shigeru
+    - name: 小泉
+      role: speaker
+    places: []
+    pokemon: []
+    works:
+    - name: 动感笔记
+      slug: null
+  id: interview-iwata-asks-dsi-vol8-yoichi-kotabe
+  observations: []
 2009-08-03-gamefreak-art-7:
   facets:
     people:
@@ -23367,6 +23661,17 @@
   - anchor: 33
     seg: 32
     text: 石原说《宝可梦》一开始只考虑卡牌游戏化，其余展开未定。
+2010-09-08-interview-gff-2010-cc2-intern-tani:
+  facets:
+    people:
+    - name: 谷博行
+      role: mentioned
+      slug: gu-bo-xing
+    places: []
+    pokemon: []
+    works: []
+  id: interview-gff-2010-cc2-intern-tani
+  observations: []
 2010-09-10-gamefreak-director-175:
   facets:
     people:
@@ -27361,6 +27666,30 @@
     title: Eurogamer 独家专访：增田顺一与杉森建谈《宝可梦 黑·白》幕后心智（纽约曼哈顿采风、156只全新宝可梦大换血的决断与成熟叙事）
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-eurogamer-masuda-sugimori-black-white-brains/
     why: 同谈黑·白封印旧宝可梦与156只新设计
+2011-03-01-interview-nintendoaccion-220-masuda-ibe-bw:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 井部真那
+      role: speaker
+      slug: ibe-mana
+    places: []
+    pokemon:
+    - name: 索罗亚
+      ndex: 570
+    - name: 索罗亚克
+      ndex: 571
+    works:
+    - name: 宝可梦 黑·白
+      slug: black-white
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-nintendoaccion-220-masuda-ibe-bw
+  observations: []
 2011-03-04-gamefreak-staff-226:
   facets:
     people:
@@ -29111,6 +29440,29 @@
     title: 第184回
     url: /gamefreak-director/entry-184/
     why: 同为増田部長のめざめるパワー系列，第184回
+2011-05-31-interview-4gamer-2011-amd-award-bw-masuda:
+  facets:
+    people:
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 襟川惠子
+      role: mentioned
+    - name: 中川具隆
+      role: mentioned
+    - name: 门间纯一
+      role: mentioned
+    - name: 平冈秀夫
+      role: mentioned
+    - name: 滨野保树
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 黑·白
+      slug: black-white
+  id: interview-4gamer-2011-amd-award-bw-masuda
+  observations: []
 2011-06-01-gamefreak-director-195:
   facets:
     people:
@@ -30140,6 +30492,24 @@
     title: 宝可梦黑·白诞生秘话
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2011-04-bw-design-secrets-part2/
     why: 同刊开发访谈，谈黑白设定背景
+2011-08-31-interview-4gamer-2011-cedec-awards-tajiri-ishihara:
+  facets:
+    people:
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 中嶋谦互
+      role: mentioned
+    - name: 和田洋一
+      role: mentioned
+    places: []
+    pokemon: []
+    works: []
+  id: interview-4gamer-2011-cedec-awards-tajiri-ishihara
+  observations: []
 2011-09-02-gamefreak-staff-233:
   facets:
     people:
@@ -30216,6 +30586,68 @@
     text: MTM演奏了三首曲子
   - seg: 4
     text: 翔子拜托增田顺一给她写一首曲子
+2011-09-08-interview-famitsu-2011-cedec-awards-tajiri-ishihara:
+  facets:
+    people:
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 中嶋謙互
+      role: mentioned
+    - name: 日野晃博
+      role: mentioned
+    - name: 田尻智、石原恒和
+      role: mentioned
+    - name: Unity Technologies
+      role: mentioned
+    - name: 卡普空《街头霸王IV》系列设计团队
+      role: mentioned
+    - name: CRI·Middleware“CRI ADX2”开发团队
+      role: mentioned
+    - name: Amazon Web Services LLC
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 在线游戏支撑技术 宏大游戏空间的幕后
+      slug: null
+  id: interview-famitsu-2011-cedec-awards-tajiri-ishihara
+  observations: []
+2011-09-08-interview-gamewatch-2011-cedec-awards-tajiri-ishihara:
+  facets:
+    people:
+    - name: 田尻智
+      role: speaker
+      slug: tajiri-satoshi
+    - name: 石原恒和
+      role: speaker
+      slug: ishihara-tsunekazu
+    - name: 吉冈直人
+      role: mentioned
+    - name: 中嶋谦互
+      role: mentioned
+    - name: David Helganson
+      role: mentioned
+    - name: 绫野智章
+      role: mentioned
+    - name: 日野晃博
+      role: mentioned
+    - name: 押见正雄
+      role: mentioned
+    - name: 小岛英辉
+      role: mentioned
+    - name: 安田俊亮
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-gamewatch-2011-cedec-awards-tajiri-ishihara
+  observations: []
 2011-09-16-gamefreak-staff-234:
   facets:
     people:
@@ -30314,6 +30746,21 @@
     text: ペンギン说自己最近开始慢跑
   - seg: 3
     text: 每周两三天早起跑步，已进入第三个月
+2011-10-01-interview-fukuoka-game-2011-young-creator-tani:
+  facets:
+    people:
+    - name: 谷博行
+      role: mentioned
+      slug: gu-bo-xing
+    - name: 福嶋祐纪
+      role: mentioned
+    - name: 塩崎裕理
+      role: mentioned
+    places: []
+    pokemon: []
+    works: []
+  id: interview-fukuoka-game-2011-young-creator-tani
+  observations: []
 2011-10-07-gamefreak-director-213:
   facets:
     people:
@@ -30590,6 +31037,33 @@
     text: IGN评选了2011年游戏界人士Top 30
   - seg: 8
     text: 《宝可梦黑／白》加入红外线对战交换、C装置、PGL同步等机制
+2012-01-19-interview-4gamer-2012-pokemon-nobunaga-ishihara-erikawa:
+  facets:
+    people:
+    - name: 襟川阳一
+      role: speaker
+    - name: 鲤沼久史
+      role: speaker
+    - name: 石原恒和
+      role: speaker
+      slug: ishihara-tsunekazu
+    - name: 南明奈
+      role: speaker
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 急冻鸟
+      ndex: 144
+    works:
+    - name: 宝可梦+信长的野望
+      slug: conquest
+    - name: 信长之野望
+      slug: null
+    - name: 战国无双
+      slug: null
+  id: interview-4gamer-2012-pokemon-nobunaga-ishihara-erikawa
+  observations: []
 2012-01-19-interview-gamewatch-2012-pokemon-nobunaga-presentation:
   facets:
     people:
@@ -30658,6 +31132,32 @@
   - anchor: 26
     seg: 25
     text: 襟川阳一称最先开口的是自己，项目从3年前开始具体启动
+2012-01-19-interview-inside-2012-pokemon-conquest-koinuma:
+  facets:
+    people:
+    - name: 鲤沼久史
+      role: mentioned
+      slug: li-zhao-jiu-shi
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 襟川阳一
+      role: mentioned
+      slug: jin-chuan-yang-yi
+    - name: 南明奈
+      role: mentioned
+      slug: nan-ming-nai
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦+信长的野望
+      slug: conquest
+    - name: 信长之野望
+      slug: null
+    - name: 三国志
+      slug: null
+  id: interview-inside-2012-pokemon-conquest-koinuma
+  observations: []
 2012-01-20-gamefreak-staff-240:
   facets:
     people:
@@ -30936,6 +31436,21 @@
     text: 全国7家宝可梦中心的签名会结束
   - seg: 25
     text: 2月5日13点左右在宝可梦中心大阪
+2012-04-08-interview-mantan-2012-pokemon-conquest-koinuma:
+  facets:
+    people:
+    - name: 鲤沼久史
+      role: mentioned
+      slug: li-zhao-jiu-shi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦+信长的野望
+      slug: conquest
+    - name: 信长之野望
+      slug: null
+  id: interview-mantan-2012-pokemon-conquest-koinuma
+  observations: []
 2012-04-17-gamefreak-director-225:
   facets:
     people:
@@ -31101,6 +31616,23 @@
   - anchor: 11
     seg: 10
     text: 石原恒和称与电子游戏的渊源要追溯到25年前以上。
+2012-05-18-interview-gamecity-2012-shibusawa-kou-pokemon-nobunaga:
+  facets:
+    people:
+    - name: 涩泽光
+      role: mentioned
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦+信长之野望
+      slug: null
+    - name: 信长之野望
+      slug: null
+  id: interview-gamecity-2012-shibusawa-kou-pokemon-nobunaga
+  observations: []
 2012-06-15-gamefreak-staff-242:
   facets:
     people:
@@ -33218,6 +33750,30 @@
     title: 第237回
     url: /gamefreak-director/entry-237/
     why: 交代X·Y全球同日发售与本地化完成
+2013-06-12-interview-gamewatch-2013-e3-xy-ishihara-masuda:
+  facets:
+    people:
+    - name: 石原恒和
+      role: speaker
+      slug: ishihara-tsunekazu
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦 黑2·白2
+      slug: black2-white2
+    - name: 宝可梦AR搜寻器
+      slug: dream-radar
+    - name: 宝可梦全国图鉴专业版
+      slug: pokedex-3d-pro
+  id: interview-gamewatch-2013-e3-xy-ishihara-masuda
+  observations: []
 2013-06-18-gamefreak-director-237:
   facets:
     people:
@@ -33960,6 +34516,25 @@
   - anchor: 98
     seg: 97
     text: 一之濑从《宝可梦 红·绿》时期就在公司，约20年
+2013-10-09-interview-cinra-2013-akabane-takumi-editing:
+  facets:
+    people:
+    - name: 赤羽卓美
+      role: mentioned
+      slug: chi-yu-zhuo-mei
+    - name: 松冈正刚
+      role: mentioned
+    - name: 糸井重里
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: MOTHER2
+      slug: null
+  id: interview-cinra-2013-akabane-takumi-editing
+  observations: []
 2013-10-10-interview-gamasutra-xy-monster-design:
   facets:
     people:
@@ -34325,6 +34900,60 @@
     title: 卡洛斯人物开发秘话
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E6%89%AB%E6%8F%8F%E5%AD%98%E6%A1%A3/scan-ndream-2013-12-xy-character-design-interview/
     why: 同为杉森建、大村祐介谈《X·Y》设计的同期访谈
+2013-10-31-scan-we-love-pokemon-xy-masuda-sugimori:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 柏木日向
+      role: speaker
+    - name: 杉森建
+      role: speaker
+      slug: sugimori-ken
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 小火龙
+      ndex: 4
+    - name: 杰尼龟
+      ndex: 7
+    - name: 皮卡丘
+      ndex: 25
+    - name: 卡比兽
+      ndex: 143
+    - name: 大尾立
+      ndex: 162
+    - name: 长尾怪手
+      ndex: 190
+    - name: 烈焰猴
+      ndex: 392
+    - name: 帝牙卢卡
+      ndex: 483
+    - name: 达克莱伊
+      ndex: 491
+    - name: 火狐狸
+      ndex: 653
+    - name: 呱呱泡蛙
+      ndex: 656
+    - name: 烈箭鹰
+      ndex: 663
+    - name: 仙子伊布
+      ndex: 700
+    - name: 哲尔尼亚斯
+      ndex: 716
+    - name: 伊裴尔塔尔
+      ndex: 717
+    works:
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 金·银
+      slug: gold-silver
+  id: scan-we-love-pokemon-xy-masuda-sugimori
+  observations: []
 2013-11-01-interview-gamefreak-recruit-3d-graphics-to-fk:
   facets:
     people:
@@ -35742,6 +36371,25 @@
     title: Game Freak’s Origins And Its Pre-Pokémon Games
     url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E7%BA%A2%E7%BB%BF/game%20freak/interview-game-informer-game-freak-origins-pre-pokemon/
     why: 同述GAME FREAK由同人志起步及《Quinty》南梦宫发行
+2014-09-09-interview-cinra-2014-tanaka-hirokazu-suzuki-keiichi-mother:
+  facets:
+    people:
+    - name: 田中宏和
+      role: mentioned
+      slug: tanaka-hirokazu
+    - name: 铃木庆一
+      role: mentioned
+    - name: 糸井重里
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: MOTHER
+      slug: null
+    - name: MOTHER2
+      slug: null
+  id: interview-cinra-2014-tanaka-hirokazu-suzuki-keiichi-mother
+  observations: []
 2014-09-18-interview-cesa-2014-09-18-xy-masuda-ohmori-speeches:
   facets:
     people:
@@ -36317,6 +36965,35 @@
       slug: ruby-sapphire
   id: interview-famitsu-2014-11-21-oras-nicofarre-countdown
   observations: []
+2014-11-21-interview-famitsu-2014-oras-launch-masuda-ohmori:
+  facets:
+    people:
+    - name: ファミ通
+      role: speaker
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 大森滋
+      role: speaker
+      slug: ohmori-shigeru
+    places:
+    - entity: pokemon_center_tokyo
+      name: 宝可梦中心东京
+      world: real
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 吼鲸王
+      ndex: 321
+    works:
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+  id: interview-famitsu-2014-oras-launch-masuda-ohmori
+  observations: []
 2014-11-22-scan-overlap-oras-guidebook-masuda-ohmori:
   facets:
     people:
@@ -36353,6 +37030,44 @@
     - name: 宝可梦 黑2·白2
       slug: black2-white2
   id: scan-overlap-oras-guidebook-masuda-ohmori
+  observations: []
+2014-11-28-interview-millenium-fr-2014-oras-masuda-ohmori:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 大森滋
+      role: speaker
+      slug: ohmori-shigeru
+    places: []
+    pokemon:
+    - name: 雷吉洛克
+      ndex: 377
+    - name: 雷吉艾斯
+      ndex: 378
+    - name: 雷吉斯奇鲁
+      ndex: 379
+    - name: 拉帝亚斯
+      ndex: 380
+    - name: 拉帝欧斯
+      ndex: 381
+    - name: 盖欧卡
+      ndex: 382
+    - name: 固拉多
+      ndex: 383
+    - name: 烈空坐
+      ndex: 384
+    - name: 雷吉奇卡斯
+      ndex: 486
+    works:
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 X·Y
+      slug: x-y
+  id: interview-millenium-fr-2014-oras-masuda-ohmori
   observations: []
 2014-12-03-scan-overlap-oras-super-music-roundtable:
   facets:
@@ -36395,6 +37110,79 @@
     - name: 宝可梦 X·Y
       slug: x-y
   id: scan-overlap-oras-super-music-roundtable
+  observations: []
+2014-12-25-scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi:
+  facets:
+    people:
+    - name: 增田
+      role: speaker
+    - name: 大森
+      role: speaker
+    - name: 景山
+      role: speaker
+    - name: 足立
+      role: speaker
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 大森滋
+      role: mentioned
+      slug: ohmori-shigeru
+    places: []
+    pokemon:
+    - name: 雷吉洛克
+      ndex: 377
+    - name: 雷吉艾斯
+      ndex: 378
+    - name: 雷吉斯奇鲁
+      ndex: 379
+    - name: 盖欧卡
+      ndex: 382
+    - name: 固拉多
+      ndex: 383
+    - name: 代欧奇希斯
+      ndex: 386
+    works:
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 X·Y
+      slug: x-y
+  id: scan-famitsu-1361-oras-sound-masuda-ohmori-kageyama-adachi
+  observations: []
+2015-02-14-interview-famitsu-2015-jaepo-pokken-harada:
+  facets:
+    people:
+    - name: 原田胜弘
+      role: mentioned
+    - kind: staff
+      name: 星野正昭
+      role: mentioned
+      slug: hoshino-masaaki
+    - name: 椿姫彩菜
+      role: mentioned
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 沙奈朵
+      ndex: 282
+    - name: 路卡利欧
+      ndex: 448
+    works:
+    - name: 宝可拳 POKKÉN TOURNAMENT
+      slug: pokken-tournament
+    - name: 铁拳
+      slug: null
+    - name: 太鼓达人
+      slug: null
+    - name: 铁拳7
+      slug: null
+  id: interview-famitsu-2015-jaepo-pokken-harada
   observations: []
 2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino:
   facets:
@@ -36566,6 +37354,21 @@
   - anchor: 12
     seg: 7
     text: 1996年初代发售前，与朋友打游戏几乎只有输赢对抗
+2015-06-24-interview-famitsu-2015-solitiba-masao-taya-jga:
+  facets:
+    people:
+    - name: 田谷正夫
+      role: speaker
+      slug: taya-masao
+    places: []
+    pokemon: []
+    works:
+    - name: 接龙赛马
+      slug: null
+    - name: TEMBO THE BADASS ELEPHANT
+      slug: null
+  id: interview-famitsu-2015-solitiba-masao-taya-jga
+  observations: []
 2015-07-14-interview-movie18-yuyama-hoopa-model-sheets:
   facets:
     people:
@@ -36622,6 +37425,41 @@
   - anchor: 76
     seg: 75
     text: 汤山说从最初想到主意算起已做了19(?)年
+2015-07-16-interview-famitsu-2015-tsubakigame-harada-pokken:
+  facets:
+    people:
+    - name: 椿姫彩菜
+      role: speaker
+    - name: 原田勝弘
+      role: speaker
+    - name: 原田
+      role: speaker
+    - name: 椿姫
+      role: speaker
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - kind: staff
+      name: 星野正昭
+      role: mentioned
+      slug: hoshino-masaaki
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可拳 POKKÉN TOURNAMENT
+      slug: pokken-tournament
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+    - name: 铁拳7
+      slug: null
+    - name: 铁拳X街头霸王
+      slug: null
+  id: interview-famitsu-2015-tsubakigame-harada-pokken
+  observations: []
 2015-07-30-scan-pokemon-life-2015-07-ohmori-oras:
   facets:
     people:
@@ -37018,6 +37856,18 @@
     title: GAME FREAK 官方专访：研究开发部（R&D）正式始动！「解决所有“困难”，实现所有“极致考究”」（田谷正夫 × M.I.）
     url: /developer-interviews/gamefreak-recruit/interview-gamefreak-rnd-launch-taya-mi/
     why: 同栏目技术架构篇，R&D与程序员背景
+2015-12-03-interview-kindaipicks-2015-shoma-honami-biela:
+  facets:
+    people:
+    - name: 帆波翔馬
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works: []
+  id: interview-kindaipicks-2015-shoma-honami-biela
+  observations: []
 2015-12-26-interview-4gamer-2015-iwata-memorial-ishihara-tanaka:
   facets:
     people:
@@ -37309,6 +38159,58 @@
     title: 宝可梦公司官方员工特写05 早川裕崇：法务部——构筑守护全球宝可梦世界观的法律长城
     url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-staff-hayakawa/
     why: 同为2016年官方员工特写系列，本篇为第05篇
+2016-01-27-interview-cgworld-2016-olm-xyz-digital-animation:
+  facets:
+    people:
+    - name: 加藤浩幸
+      role: mentioned
+      slug: jia-teng-hao-xing
+    - name: 室冈辰一
+      role: mentioned
+      slug: shi-gang-chen-yi
+    - name: 小川智树
+      role: mentioned
+      slug: xiao-chuan-zhi-shu
+    - name: 四仓达夫
+      role: mentioned
+      slug: si-cang-da-fu
+    - name: Oh Jin-gu
+      role: mentioned
+      slug: oh-jin-gu
+    - name: 富安大贵
+      role: mentioned
+      slug: fu-an-da-gui
+    - name: 汤山邦彦
+      role: mentioned
+      slug: yuyama-kunihiko
+    - name: 矢岛哲生
+      role: mentioned
+      slug: shi-dao-zhe-sheng
+    - name: 草皆健太郎
+      role: mentioned
+      slug: cao-jie-jian-tai-lang
+    - name: 齐藤美绘
+      role: mentioned
+      slug: qi-teng-mei-hui
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 表演家通信
+      slug: null
+    - name: 贵妇皮卡丘
+      slug: null
+    - name: 妖怪手表
+      slug: null
+    - name: Toon Boom Storyboard Pro
+      slug: null
+    - name: Toon Boom Harmony
+      slug: null
+  id: interview-cgworld-2016-olm-xyz-digital-animation
+  observations: []
 2016-02-17-interview-denfami-xevious-tajiri-sugimori-endo:
   facets:
     people:
@@ -37408,6 +38310,36 @@
   - anchor: 14
     seg: 13
     text: 风营法未修订时游戏中心24小时营业，远藤周六在新宿街头转悠
+2016-02-26-interview-dengeki-2016-detective-pikachu-miyashita:
+  facets:
+    people:
+    - name: 宫下尚生
+      role: mentioned
+      slug: miyashita-naoki
+    - name: 阵内弘之
+      role: mentioned
+      slug: jinnai-hiroyuki
+    - name: 三间雅文
+      role: mentioned
+      slug: san-jian-ya-wen
+    - name: 大川透
+      role: mentioned
+      slug: da-chuan-tou
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦竞技场
+      slug: stadium
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 名侦探皮卡丘 ～新搭档诞生～
+      slug: null
+  id: interview-dengeki-2016-detective-pikachu-miyashita
+  observations: []
 2016-02-27-interview-inside-2016-ishihara-20th:
   facets:
     people:
@@ -37497,6 +38429,40 @@
     title: 宝可梦25年：连接人与人的核心
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-oricon-2021-ishihara-25th/
     why: 25周年回顾，同样提到1990年左右开始开发
+2016-03-03-interview-gamebusiness-2016-ishihara-20th-anniversary:
+  facets:
+    people:
+    - name: 石原恒和
+      role: speaker
+      slug: ishihara-tsunekazu
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    - name: 糸井重里
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 小火龙
+      ndex: 4
+    - name: 喷火龙
+      ndex: 6
+    - name: 小拉达
+      ndex: 19
+    - name: 阿柏蛇
+      ndex: 23
+    - name: 皮卡丘
+      ndex: 25
+    - name: 大葱鸭
+      ndex: 83
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 俄罗斯方块
+      slug: null
+  id: interview-gamebusiness-2016-ishihara-20th-anniversary
+  observations: []
 2016-03-07-interview-denfami-2016-mystery-dungeon-nakamura-nagahata:
   facets:
     people:
@@ -40840,6 +41806,28 @@
     text: 皮卡丘在横滨大量出现
   - seg: 46
     text: 妮可伦也一起跳，大家一起跳舞的2015年
+2016-06-10-interview-4gamer-2016-pokemon-go-hanke-utsunomiya:
+  facets:
+    people:
+    - name: 约翰·汉克
+      role: mentioned
+      slug: john-hanke
+    - name: 宇都宫崇人
+      role: mentioned
+      slug: utsunomiya-takato
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 多边兽
+      ndex: 137
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-4gamer-2016-pokemon-go-hanke-utsunomiya
+  observations: []
 2016-06-11-gamefreak-lineblog-4062329:
   facets:
     people:
@@ -42230,6 +43218,37 @@
     title: 【活动】2016年宝可梦GO开启新世界
     url: /gamefreak-director/lineblog-2483480/
     why: 同系列宝可梦GO，前篇写日本启动实地测试
+2016-07-15-interview-animeanime-2016-xyz-volcanion-matsumoto:
+  facets:
+    people:
+    - name: 松本梨香
+      role: speaker
+      slug: matsumoto-rica
+    - name: 市川染五郎
+      role: mentioned
+    - name: あばれる君
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 卡拉卡拉
+      ndex: 104
+    - name: 冰鬼护
+      ndex: 362
+    - name: 甲贺忍蛙
+      ndex: 658
+    - name: 波尔凯尼恩
+      ndex: 721
+    - name: 玛机雅娜
+      ndex: 801
+    works:
+    - name: 波尔凯尼恩与机巧的玛机雅娜
+      slug: null
+    - name: 宝可梦 动画系列
+      slug: null
+  id: interview-animeanime-2016-xyz-volcanion-matsumoto
+  observations: []
 2016-07-22-gamefreak-lineblog-5162122:
   facets:
     people:
@@ -43194,6 +44213,36 @@
     title: 【创作】2016年下北泽拍摄
     url: /gamefreak-director/lineblog-3059194/
     why: 同为其博客，记录红绿音乐合集采访拍摄
+2016-09-27-interview-gamewatch-2016-pokemon-go-nomura:
+  facets:
+    people:
+    - name: 野村达雄
+      role: mentioned
+      slug: nomura-tatsuo
+    - name: 江上周作
+      role: mentioned
+      slug: egami-shusaku
+    - name: 川岛优志
+      role: mentioned
+      slug: kawashima-masashi
+    - name: 约翰·汉克
+      role: mentioned
+      slug: john-hanke
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 须贺健人
+      role: mentioned
+      slug: xu-he-jian-ren
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: Ingress
+      slug: null
+  id: interview-gamewatch-2016-pokemon-go-nomura
+  observations: []
 2016-09-28-gamefreak-lineblog-7558415:
   facets:
     people:
@@ -43439,6 +44488,57 @@
     text: 增田顺一摸了企鹅Rey
   - seg: 14
     text: 沙丁鱼有两万条，还和其他鱼一起生活
+2016-10-13-interview-4gamer-2016-pokemon-go-niantic-tpc-roundtable:
+  facets:
+    people:
+    - name: 野村达雄
+      role: speaker
+      slug: nomura-tatsuo
+    - name: 宇都宫崇人
+      role: speaker
+      slug: utsunomiya-takato
+    - name: 4Gamer
+      role: speaker
+    - name: 河合敬一
+      role: speaker
+      slug: he-he-jing-yi
+    - name: 曾羽孝则
+      role: speaker
+    - name: 野村氏
+      role: speaker
+    - name: 曾羽氏
+      role: speaker
+    - name: 4Gamer编辑部
+      role: mentioned
+    - name: 4Gamer.net
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 小火龙
+      ndex: 4
+    - name: 杰尼龟
+      ndex: 7
+    - name: 皮卡丘
+      ndex: 25
+    - name: 派拉斯
+      ndex: 46
+    - name: 可达鸭
+      ndex: 54
+    - name: 鲤鱼王
+      ndex: 129
+    - name: 卡比兽
+      ndex: 143
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: Ingress
+      slug: null
+  id: interview-4gamer-2016-pokemon-go-niantic-tpc-roundtable
+  observations: []
 2016-10-15-gamefreak-lineblog-8169063:
   facets:
     people:
@@ -43989,6 +45089,62 @@
     text: 增田顺一写亲戚美和酱是虎鲸训练师，并在现场大显身手。
   - seg: 62
     text: 增田顺一在文中向美和酱和虎鲸拉拉道谢。
+2016-11-14-interview-cybozushiki-2016-pokemon-go-niantic-team:
+  facets:
+    people:
+    - name: 村井説人
+      role: speaker
+    - name: 須賀健人
+      role: speaker
+    - kind: staff
+      name: 遠藤憲司
+      role: speaker
+      slug: endo-kenji
+    - name: 远藤宪司
+      role: speaker
+    - name: 村井说人
+      role: speaker
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 须贺健人
+      role: speaker
+      slug: xu-he-jian-ren
+    - name: 野村達雄
+      role: mentioned
+      slug: nomura-tatsuo
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: ジョン・ハンケ
+      role: mentioned
+    - name: 川島優志
+      role: mentioned
+      slug: kawashima-masashi
+    - name: 宇都宮崇人
+      role: mentioned
+      slug: utsunomiya-takato
+    - name: 増田順一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 江上周作
+      role: mentioned
+      slug: egami-shusaku
+    - name: 小川慧
+      role: mentioned
+    - name: 吉川佳一
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: 'Google Maps: Pokémon Challenge'
+      slug: null
+    - name: Ingress
+      slug: null
+  id: interview-cybozushiki-2016-pokemon-go-niantic-team
+  observations: []
 2016-11-14-source-repubblica-2016-sun-moon-masuda-ohmori:
   facets:
     people:
@@ -44112,6 +45268,88 @@
     title: 【活动】2016年宝可梦日月新情报
     url: /gamefreak-director/lineblog-3375970/
     why: 5月10日新情报公开，前篇预告后篇发布
+2016-12-01-interview-comaster-2016-ohyama-lab:
+  facets:
+    people:
+    - name: 大山功一
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 杰尼龟
+      ndex: 7
+    - name: 水箭龟
+      ndex: 9
+    - name: 皮卡丘
+      ndex: 25
+    - name: 穿山鼠
+      ndex: 27
+    - name: 隆隆岩
+      ndex: 76
+    - name: 鬼斯通
+      ndex: 93
+    - name: 霹雳电球
+      ndex: 100
+    - name: 飞天螳螂
+      ndex: 123
+    - name: 拉普拉斯
+      ndex: 131
+    - name: 化石盔
+      ndex: 140
+    - name: 月桂叶
+      ndex: 153
+    - name: 圆丝蛛
+      ndex: 167
+    - name: 黑暗鸦
+      ndex: 198
+    - name: 果然翁
+      ndex: 202
+    - name: 洛奇亚
+      ndex: 249
+    - name: 火焰鸡
+      ndex: 257
+    - name: 狡猾天狗
+      ndex: 275
+    - name: 波士可多拉
+      ndex: 306
+    - name: 沙漠蜻蜓
+      ndex: 330
+    - name: 怨影娃娃
+      ndex: 353
+    - name: 拉帝亚斯
+      ndex: 380
+    - name: 拉帝欧斯
+      ndex: 381
+    - name: 土台龟
+      ndex: 389
+    - name: 帝王拿波
+      ndex: 395
+    - name: 路卡利欧
+      ndex: 448
+    - name: 玛狃拉
+      ndex: 461
+    - name: 鸭嘴炎兽
+      ndex: 467
+    - name: 冰伊布
+      ndex: 471
+    - name: 火狐狸
+      ndex: 653
+    - name: 妖火红狐
+      ndex: 655
+    - name: 仙子伊布
+      ndex: 700
+    - name: 哲尔尼亚斯
+      ndex: 716
+    - name: 伊裴尔塔尔
+      ndex: 717
+    works:
+    - name: 宝可梦战棋大师
+      slug: null
+    - name: 宝可梦集换式手办游戏
+      slug: null
+  id: interview-comaster-2016-ohyama-lab
+  observations: []
 2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon:
   facets:
     people:
@@ -44902,6 +46140,32 @@
     works: []
   id: gamefreak-lineblog-9264881
   observations: []
+2017-03-08-interview-dengeki-2017-award-2016-sun-moon-masuda-ohmori:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 大森滋
+      role: speaker
+      slug: ohmori-shigeru
+    places: []
+    pokemon:
+    - name: 洛托姆
+      ndex: 479
+    works:
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: 女神异闻录5
+      slug: null
+    - name: Fate/EXTELLA
+      slug: null
+    - name: Fate/Grand Order
+      slug: null
+    - name: Shadowverse
+      slug: null
+  id: interview-dengeki-2017-award-2016-sun-moon-masuda-ohmori
+  observations: []
 2017-03-21-gamefreak-lineblog-9267822:
   facets:
     people:
@@ -45149,6 +46413,21 @@
   observations:
   - seg: 0
     text: 正文点名作品《宝可梦 太阳·月亮》
+2017-04-23-interview-4gamer-2017-genius-sonority-yamana-manabu:
+  facets:
+    people:
+    - name: 山名学
+      role: mentioned
+      slug: shan-ming-xue
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可消消乐
+      slug: shuffle
+    - name: New 电波人间 RPG
+      slug: null
+  id: interview-4gamer-2017-genius-sonority-yamana-manabu
+  observations: []
 2017-04-30-gamefreak-lineblog-9272876:
   facets:
     people:
@@ -45234,6 +46513,39 @@
     title: 宝可梦公司官方专访 『Pokémon GO』特别篇：开启次时代大门的那一天（江上周作）
     url: /developer-interviews/pokemon-company-recruit/interview-pokemon-recruit-world-egami/
     why: 寺田谈的GO上线前封测，此篇讲上线后运营
+2017-05-23-interview-pokemon-daisuki-2017-magikarp-jump-developers:
+  facets:
+    people:
+    - name: 村田佳奈子
+      role: mentioned
+      slug: murata-kanako
+    places: []
+    pokemon:
+    - name: 铁甲蛹
+      ndex: 11
+    - name: 比比鸟
+      ndex: 17
+    - name: 皮卡丘
+      ndex: 25
+    - name: 呆呆兽
+      ndex: 79
+    - name: 鲤鱼王
+      ndex: 129
+    - name: 暴鲤龙
+      ndex: 130
+    - name: 丑丑鱼
+      ndex: 349
+    - name: 波加曼
+      ndex: 393
+    - name: 玛纳霏
+      ndex: 490
+    - name: 弱丁鱼
+      ndex: 746
+    works:
+    - name: 跳跃吧！鲤鱼王
+      slug: magikarp-jump
+  id: interview-pokemon-daisuki-2017-magikarp-jump-developers
+  observations: []
 2017-06-01-interview-gamefreak-rnd-ta-taya-kk:
   facets:
     people:
@@ -45339,6 +46651,53 @@
     pokemon: []
     works: []
   id: scan-cgworld-2017-07-pokemon-3d-pipeline
+  observations: []
+2017-06-15-interview-automaton-2017-onoue-giga-wrecker:
+  facets:
+    people:
+    - name: 尾上将之
+      role: speaker
+      slug: wei-shang-jiang-zhi
+    - name: 渡边
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: GIGA WRECKER
+      slug: null
+    - name: TEMBO THE BADASS ELEPHANT
+      slug: null
+    - name: 螺旋破坏者 轰振钻头
+      slug: null
+    - name: 节奏猎人 和谐骑士
+      slug: null
+  id: interview-automaton-2017-onoue-giga-wrecker
+  observations: []
+2017-06-28-interview-famitsuapp-2017-magikarp-jump-select-button:
+  facets:
+    people:
+    - name: 中畑
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 比比鸟
+      ndex: 17
+    - name: 皮卡丘
+      ndex: 25
+    - name: 鲤鱼王
+      ndex: 129
+    - name: 卡比兽
+      ndex: 143
+    - name: 丑丑鱼
+      ndex: 349
+    - name: 玛纳霏
+      ndex: 490
+    works:
+    - name: 跳跃吧！鲤鱼王
+      slug: magikarp-jump
+    - name: 活下去！翻车鱼
+      slug: null
+  id: interview-famitsuapp-2017-magikarp-jump-select-button
   observations: []
 2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage:
   facets:
@@ -45509,6 +46868,41 @@
     works: []
   id: gamefreak-lineblog-9288581
   observations: []
+2017-07-14-interview-woman-excite-2017-yuyama-pikachu-pokeball:
+  facets:
+    people:
+    - name: 汤山邦彦
+      role: speaker
+      slug: yuyama-kunihiko
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 小火龙
+      ndex: 4
+    - name: 杰尼龟
+      ndex: 7
+    - name: 皮卡丘
+      ndex: 25
+    - name: 拉普拉斯
+      ndex: 131
+    - name: 拉帝亚斯
+      ndex: 380
+    - name: 拉帝欧斯
+      ndex: 381
+    - name: 波加曼
+      ndex: 393
+    - name: 路卡利欧
+      ndex: 448
+    - name: 炽焰咆哮虎
+      ndex: 727
+    works:
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 剧场版 宝可梦 就决定是你了！
+      slug: null
+  id: interview-woman-excite-2017-yuyama-pikachu-pokeball
+  observations: []
 2017-07-15-interview-cgworld-creatures-3d-character-life:
   facets:
     people:
@@ -45558,6 +46952,30 @@
     title: CGWORLD 独家专访 GAME FREAK × Creatures：〈精灵宝可梦 太阳／月亮〉3D 资产构建工业管线与三社协同革新
     url: /developer-interviews/official-archives/interview-cgworld-pokemon-sun-moon-3d-pipeline/
     why: 同为2017年CGWORLD专访Creatures，氏家淳子受访
+2017-07-23-interview-cinematoday-2017-yuyama-i-choose-you-origin:
+  facets:
+    people:
+    - name: シネマトゥデイ
+      role: speaker
+    - name: 汤山邦彦
+      role: speaker
+      slug: yuyama-kunihiko
+    - name: 杉森建
+      role: mentioned
+      slug: sugimori-ken
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 剧场版 宝可梦 就决定是你了！
+      slug: null
+  id: interview-cinematoday-2017-yuyama-i-choose-you-origin
+  observations: []
 2017-07-24-gamefreak-lineblog-9290179:
   facets:
     people:
@@ -45576,6 +46994,39 @@
       ndex: 249
     works: []
   id: gamefreak-lineblog-9290179
+  observations: []
+2017-07-30-interview-animeanime-2017-kimi-ni-kimeta-matsumoto:
+  facets:
+    people:
+    - name: 松本梨香
+      role: speaker
+      slug: matsumoto-rica
+    - kind: character
+      name: 小智
+      role: mentioned
+      slug: xiao-zhi
+    - kind: character
+      name: 皮卡丘
+      role: mentioned
+      slug: pi-ka-qiu
+    - name: 玛夏多
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 巴大蝶
+      ndex: 12
+    - name: 皮卡丘
+      ndex: 25
+    - name: 甲贺忍蛙
+      ndex: 658
+    - name: 玛夏多
+      ndex: 802
+    works:
+    - name: 剧场版宝可梦 就决定是你了！
+      slug: null
+    - name: 目标是宝可梦大师
+      slug: null
+  id: interview-animeanime-2017-kimi-ni-kimeta-matsumoto
   observations: []
 2017-08-09-interview-game-informer-game-freak-origins-pre-pokemon:
   facets:
@@ -46090,6 +47541,30 @@
   observations:
   - seg: 0
     text: 标题写宝可梦世界锦标赛，地点写安纳海姆
+2017-09-01-interview-4gamer-2017-cedec-niantic-pokemon-go:
+  facets:
+    people:
+    - name: 川岛优志
+      role: mentioned
+      slug: kawashima-masashi
+    - name: 野村达雄
+      role: mentioned
+      slug: nomura-tatsuo
+    - name: 须贺健人
+      role: mentioned
+      slug: xu-he-jian-ren
+    - name: 约翰·汉克
+      role: mentioned
+      slug: john-hanke
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: Pokémon GO
+      slug: null
+  id: interview-4gamer-2017-cedec-niantic-pokemon-go
+  observations: []
 2017-09-01-interview-gamefreak-recruit-cross-industry:
   facets:
     people:
@@ -46203,6 +47678,23 @@
   observations:
   - seg: 0
     text: 正文开头列出宝可梦世界锦标赛与阿纳海姆两个词
+2017-09-06-interview-bloomberg-2017-ishihara-switch-pokemon-go:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 中村裕二
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: Pokémon GO
+      slug: null
+  id: interview-bloomberg-2017-ishihara-switch-pokemon-go
+  observations: []
 2017-09-08-gamefreak-lineblog-9297286:
   facets:
     people:
@@ -46588,6 +48080,42 @@
     title: Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-usum-ohmori-iwao-director/
     why: 同为USUM发售前大森滋与岩尾和昌访谈
+2017-11-16-interview-qetic-2017-chip-tanaka-django:
+  facets:
+    people:
+    - name: 田中宏和
+      role: mentioned
+      slug: tanaka-hirokazu
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: MOTHER
+      slug: null
+  id: interview-qetic-2017-chip-tanaka-django
+  observations: []
+2017-11-17-interview-famitsu-2017-usum-launch-masuda-ohmori-iwao:
+  facets:
+    people:
+    - name: 增田顺一
+      role: speaker
+      slug: masuda-junichi
+    - name: 大森滋
+      role: speaker
+      slug: ohmori-shigeru
+    - name: 岩尾和昌
+      role: speaker
+      slug: iwao-kazumasa
+    places: []
+    pokemon:
+    - name: 奈克洛兹玛
+      ndex: 800
+    works:
+    - name: 宝可梦 究极之日·究极之月
+      slug: usum
+  id: interview-famitsu-2017-usum-launch-masuda-ohmori-iwao
+  observations: []
 2017-12-06-scan-overlap-usum-guidebook-ohmori-iwao:
   facets:
     people:
@@ -46767,6 +48295,54 @@
     title: 日经商务 独家专访宝可梦公司开发总监宇都宫崇人：〈Pokémon GO〉引爆全球狂潮的日美协同内幕（全两篇完整收录）
     url: /developer-interviews/official-archives/interview-nikkei-utsunomiya-pokemon-go/
     why: 宇都宫谈宝可梦公司日美协同，可补其职务背景
+2018-03-27-interview-famitsu-2018-pokemon-center-dx-kamigo:
+  facets:
+    people:
+    - name: 上乡赖臣
+      role: mentioned
+      slug: shang-xiang-lai-chen
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 杉森建
+      role: mentioned
+      slug: sugimori-ken
+    places:
+    - id: pc_tokyo_dx
+      name: 宝可梦中心东京DX
+      world: real
+    - name: 日本桥
+      what: 初代宝可梦中心所在
+      world: real
+    - id: pc_tokyo_bay
+      name: 宝可梦中心东京湾
+      world: real
+    - id: pc_tokyo_dx
+      name: 日本桥高岛屋
+      what: 宝可梦中心东京DX所在
+      world: real
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 鲤鱼王
+      ndex: 129
+    - name: 木木枭
+      ndex: 722
+    - name: 火斑喵
+      ndex: 725
+    - name: 球球海狮
+      ndex: 728
+    - name: 谜拟丘
+      ndex: 778
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦 究极之日·究极之月
+      slug: usum
+    - name: 宝可梦咖啡厅
+      slug: null
+  id: interview-famitsu-2018-pokemon-center-dx-kamigo
+  observations: []
 2018-03-30-interview-famitsu-detective-pikachu-jinnai-miyashita:
   facets:
     people:
@@ -47210,6 +48786,21 @@
     title: 宝可梦 Let's Go 开发者访谈
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/interview-pokemoncom-2018-letsgo-makers/
     why: 同为Let's Go皮卡丘·伊布增田顺一访谈
+2018-06-06-interview-seisyou-gamefreak-tajiri-archive:
+  facets:
+    people:
+    - name: 原口志保
+      role: speaker
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-seisyou-gamefreak-tajiri-archive
+  observations: []
 2018-06-08-interview-denfaminicogamer-pokemon-go-miracle:
   facets:
     people:
@@ -47513,6 +49104,80 @@
     title: 宝可梦官方专访：皮卡丘诞生秘辛 —— 专访杉森建、西田敦子与西野弘二
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-creators-of-pikachu/
     why: 同为西田敦子等三人复盘皮卡丘诞生
+2018-07-05-interview-type-2018-nomura-tatsuo-pokemon-go:
+  facets:
+    people:
+    - name: 野村达雄
+      role: mentioned
+      slug: nomura-tatsuo
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 约翰·汉克
+      role: mentioned
+      slug: john-hanke
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon GO
+      slug: null
+  id: interview-type-2018-nomura-tatsuo-pokemon-go
+  observations: []
+2018-07-12-interview-itmedia-2018-tetsuo-yajima-power-of-us:
+  facets:
+    people:
+    - name: 矢岛哲生
+      role: mentioned
+      slug: shi-dao-zhe-sheng
+    - name: 汤山邦彦
+      role: mentioned
+      slug: yuyama-kunihiko
+    places: []
+    pokemon: []
+    works:
+    - name: 剧场版 宝可梦 就决定是你了！
+      slug: null
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 剧场版 宝可梦 大家的故事
+      slug: null
+    - name: 宝可梦 超级愿望
+      slug: null
+    - name: 进击的巨人
+      slug: null
+  id: interview-itmedia-2018-tetsuo-yajima-power-of-us
+  observations: []
+2018-07-14-interview-mantanweb-2018-yuyama-yajima-pokemon-movie:
+  facets:
+    people:
+    - name: 汤山邦彦
+      role: mentioned
+      slug: yuyama-kunihiko
+    - name: 矢嶋哲生
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 尼多王
+      ndex: 34
+    - name: 洛奇亚
+      ndex: 249
+    - name: 捷拉奥拉
+      ndex: 807
+    works:
+    - name: 剧场版宝可梦 我们的故事
+      slug: null
+    - name: 超梦的逆袭
+      slug: null
+    - name: 剧场版宝可梦 就决定是你了！
+      slug: null
+    - name: 宝可梦 X·Y
+      slug: x-y
+  id: interview-mantanweb-2018-yuyama-yajima-pokemon-movie
+  observations: []
 2018-07-26-interview-creators-of-pikachu:
   facets:
     people:
@@ -47606,6 +49271,23 @@
   - anchor: 8
     seg: 7
     text: 水水獭脸颊有三颗雀斑，去掉会更可爱但不易被记住
+2018-08-01-interview-business-insider-2018-kawashima-niantic-ar:
+  facets:
+    people:
+    - name: 川岛优志
+      role: mentioned
+      slug: kawashima-masashi
+    - name: 西田宗千佳
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: Pokémon GO
+      slug: null
+  id: interview-business-insider-2018-kawashima-niantic-ar
+  observations: []
 2018-08-07-research-helixchamber-satoshi-tajiri-manga:
   facets:
     people:
@@ -47774,6 +49456,31 @@
   - anchor: 5
     seg: 4
     text: 第一次投票于1992年10月举行，椰蛋树被选为最喜欢宝可梦
+2018-08-22-interview-cho-animedia-2018-yuyama-yajima-power-of-us:
+  facets:
+    people:
+    - name: 矢嶋哲生
+      role: speaker
+    - name: 汤山邦彦
+      role: speaker
+      slug: yuyama-kunihiko
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 海星星
+      ndex: 120
+    - name: 树才怪
+      ndex: 185
+    - name: 班基拉斯
+      ndex: 248
+    - name: 捷拉奥拉
+      ndex: 807
+    works:
+    - name: 宝可梦 X·Y
+      slug: x-y
+  id: interview-cho-animedia-2018-yuyama-yajima-power-of-us
+  observations: []
 2018-09-03-interview-sankei-2018-tajiri-portrait:
   facets:
     people:
@@ -48168,6 +49875,63 @@
     title: Eurogamer 独家专访增田顺一 × 菜花健作：〈宝可梦 Let's Go！皮卡丘／伊布〉——通向大师训练家的漫长之路与新世代设计哲学
     url: /developer-interviews/official-archives/interview-eurogamer-masuda-nabana-lets-go/
     why: 同期Eurogamer专访增田与菜花，谈同一作
+2018-11-16-interview-akiba-souken-2018-lgpe-launch-event:
+  facets:
+    people:
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 大森滋
+      role: mentioned
+      slug: ohmori-shigeru
+    - name: 齐藤优史
+      role: mentioned
+    - name: 海野隆雄
+      role: mentioned
+      slug: unno-takao
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 大岩蛇
+      ndex: 95
+    - name: 美录坦
+      ndex: 808
+    works:
+    - name: 宝可梦 皮卡丘版
+      slug: yellow
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦 Let's Go! 皮卡丘／伊布
+      slug: null
+  id: interview-akiba-souken-2018-lgpe-launch-event
+  observations: []
+2018-12-01-interview-4gamer-2018-lets-go-soundtrack-masuda-kageyama:
+  facets:
+    people:
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 景山将太
+      role: mentioned
+      slug: kageyama-shota
+    - name: 白须今
+      role: mentioned
+    - name: 堤博明
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+      slug: lets-go
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 皮卡丘版
+      slug: yellow
+  id: interview-4gamer-2018-lets-go-soundtrack-masuda-kageyama
+  observations: []
 2018-12-01-interview-pokemon-recruit-communication-egami:
   facets:
     people:
@@ -48245,6 +50009,21 @@
       slug: null
   id: scan-overlap-lgpe-guidebook-masuda
   observations: []
+2018-12-20-interview-pokemonjp-2018-pokemon-special-kusaka-hidenori:
+  facets:
+    people:
+    - name: 日下秀宪
+      role: mentioned
+      slug: ri-xia-xiu-xian
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦特别篇
+      slug: null
+    - name: 宝可梦特别篇 太阳·月亮
+      slug: null
+  id: interview-pokemonjp-2018-pokemon-special-kusaka-hidenori
+  observations: []
 2019-02-12-interview-jdn-arita-pokemon-card-illustrator:
   facets:
     people:
@@ -48274,6 +50053,156 @@
   - anchor: 7
     seg: 6
     text: 从下单到交付的周期大约2个月。
+2019-03-14-interview-famitsu-2019-nagashima-okamoto-ptcg:
+  facets:
+    people:
+    - name: 长岛敦
+      role: mentioned
+    - name: 冈本康太
+      role: mentioned
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 猫老大
+      ndex: 53
+    - name: 小磁怪
+      ndex: 81
+    - name: 霹雳电球
+      ndex: 100
+    - name: 顽皮雷弹
+      ndex: 101
+    - name: 飞腿郎
+      ndex: 106
+    - name: 快拳郎
+      ndex: 107
+    - name: 吉利蛋
+      ndex: 113
+    - name: 闪电鸟
+      ndex: 145
+    - name: 战舞郎
+      ndex: 237
+    - name: 基拉祈
+      ndex: 385
+    - name: 黑夜魔灵
+      ndex: 477
+    - name: 灯火幽灵
+      ndex: 608
+    - name: 莱希拉姆
+      ndex: 643
+    - name: 捷克罗姆
+      ndex: 644
+    - name: 南瓜精
+      ndex: 710
+    - name: 火斑喵
+      ndex: 725
+    - name: 玛夏多
+      ndex: 802
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-famitsu-2019-nagashima-okamoto-ptcg
+  observations: []
+2019-03-18-interview-4gamer-2019-nagashima-okamoto-ponita-ptcg:
+  facets:
+    people:
+    - name: 长岛敦
+      role: mentioned
+    - name: 冈本康太
+      role: mentioned
+    - name: 小火马石井
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 小火马
+      ndex: 77
+    - name: 狡猾天狗
+      ndex: 275
+    - name: 聒噪鸟
+      ndex: 441
+    - name: 捷克罗姆
+      ndex: 644
+    - name: 仙子伊布
+      ndex: 700
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-4gamer-2019-nagashima-okamoto-ponita-ptcg
+  observations: []
+2019-03-18-interview-ign-2019-detective-pikachu-set-visit-phelps-letterman:
+  facets:
+    people:
+    - name: 格雷格·巴克斯特
+      role: mentioned
+      slug: ge-lei-ge-ba-ke-si-te
+    - name: 奈杰尔·菲尔普斯
+      role: mentioned
+      slug: nai-jie-er-fei-er-pu-si
+    - name: 阿里·门德斯
+      role: mentioned
+      slug: a-li-men-de-si
+    - name: 罗伯·莱特曼
+      role: mentioned
+      slug: luo-bo-lai-te-man
+    - name: Joshua Yehl
+      role: mentioned
+      slug: joshua-yehl
+    - name: 瑞安·雷诺兹
+      role: mentioned
+      slug: rui-an-lei-nuo-zi
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 魔墙人偶
+      ndex: 122
+    - name: 超梦
+      ndex: 150
+    - name: 乐天河童
+      ndex: 272
+    - name: 打击鬼
+      ndex: 539
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 大侦探皮卡丘
+      slug: null
+    - name: 权力的游戏
+      slug: null
+    - name: 蓝精灵
+      slug: null
+    - name: 鼠来宝
+      slug: null
+    - name: 神奇动物
+      slug: null
+  id: interview-ign-2019-detective-pikachu-set-visit-phelps-letterman
+  observations: []
+2019-03-30-interview-vantan-2019-arita-mitsuhiro-live-drawing:
+  facets:
+    people:
+    - name: 有田满弘
+      role: mentioned
+      slug: you-tian-man-hong
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 捷克罗姆
+      ndex: 644
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-vantan-2019-arita-mitsuhiro-live-drawing
+  observations: []
 2019-04-01-interview-gamefreak-recruit-pg-yi:
   facets:
     people:
@@ -48337,6 +50266,177 @@
   - anchor: 10
     seg: 9
     text: M.Y.在《走吧！皮卡丘／走吧！伊布》中主导宝可梦跟随行走系统。
+2019-04-19-interview-ign-2019-rob-letterman-detective-pikachu-mr-mime:
+  facets:
+    people:
+    - name: 罗伯·莱特曼
+      role: mentioned
+      slug: luo-bo-lai-te-man
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: Joshua Yehl
+      role: mentioned
+      slug: joshua-yehl
+    - name: 瑞安·雷诺兹
+      role: mentioned
+      slug: rui-an-lei-nuo-zi
+    - name: 贾斯蒂斯·史密斯
+      role: mentioned
+      slug: jia-si-di-si-shi-mi-si
+    - name: Trigby
+      role: mentioned
+      slug: trigby
+    - name: 布拉德·皮特
+      role: mentioned
+      slug: bu-la-de-pi-te
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 魔墙人偶
+      ndex: 122
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 宝可梦 大侦探皮卡丘
+      slug: null
+    - name: 七宗罪
+      slug: null
+    - name: 复仇者联盟4：终局之战
+      slug: null
+  id: interview-ign-2019-rob-letterman-detective-pikachu-mr-mime
+  observations: []
+2019-05-01-interview-screenonline-2019-rob-letterman-detective-pikachu:
+  facets:
+    people:
+    - name: 罗伯·莱特曼
+      role: speaker
+      slug: luo-bo-lai-te-man
+    - name: 杰克·布莱克
+      role: mentioned
+      slug: jie-ke-bu-lai-ke
+    - name: 氏家淳子
+      role: mentioned
+      slug: shi-jia-chun-zi
+    - kind: figure
+      name: 黑泽明
+      role: mentioned
+      slug: hei-ze-ming
+    - name: 埃里克·诺德比
+      role: mentioned
+      slug: ai-li-ke-nuo-de-bi
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 可达鸭
+      ndex: 54
+    - name: 魔墙人偶
+      ndex: 122
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 格列佛游记
+      slug: null
+    - name: 鸡皮疙瘩
+      slug: null
+    - name: 第三人
+      slug: null
+    - name: 银翼杀手
+      slug: null
+    - name: 阿基拉
+      slug: null
+    - name: 2001太空漫游
+      slug: null
+    - name: 天国与地狱
+      slug: null
+    - name: 魔墙人偶
+      slug: null
+    - name: 可达鸭
+      slug: null
+  id: interview-screenonline-2019-rob-letterman-detective-pikachu
+  observations: []
+2019-05-02-interview-pia-2019-rob-letterman-detective-pikachu-design:
+  facets:
+    people:
+    - name: 罗伯·莱特曼
+      role: mentioned
+      slug: luo-bo-lai-te-man
+    - name: 贾斯蒂斯·史密斯
+      role: mentioned
+      slug: jia-si-di-si-shi-mi-si
+    - name: 凯瑟琳·纽顿
+      role: mentioned
+      slug: kai-se-lin-niu-dun
+    - name: 瑞安·雷诺兹
+      role: mentioned
+      slug: rui-an-lei-nuo-zi
+    - name: 渡边谦
+      role: mentioned
+      slug: du-bian-qian
+    - name: 竹内凉真
+      role: mentioned
+      slug: zhu-nei-liang-zhen
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 大战外星人
+      slug: null
+    - name: 格列佛游记
+      slug: null
+    - name: 哥斯拉
+      slug: null
+  id: interview-pia-2019-rob-letterman-detective-pikachu-design
+  observations: []
+2019-05-07-interview-ign-jp-2019-rob-letterman-detective-pikachu:
+  facets:
+    people:
+    - name: 罗伯·莱特曼
+      role: speaker
+      slug: luo-bo-lai-te-man
+    - name: 杉森建
+      role: mentioned
+      slug: sugimori-ken
+    - name: 氏家淳子
+      role: mentioned
+      slug: shi-jia-chun-zi
+    - name: 瑞安·雷诺兹
+      role: mentioned
+      slug: rui-an-lei-nuo-zi
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 可达鸭
+      ndex: 54
+    - name: 魔墙人偶
+      ndex: 122
+    - name: 超梦
+      ndex: 150
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 超梦的逆袭
+      slug: null
+    - name: 鲨鱼黑帮
+      slug: null
+    - name: 鸡皮疙瘩
+      slug: null
+    - name: 可达鸭
+      slug: null
+    - name: 魔墙人偶
+      slug: null
+  id: interview-ign-jp-2019-rob-letterman-detective-pikachu
+  observations: []
 2019-05-09-interview-vgc-gamefreak-gear-project:
   facets:
     people:
@@ -48368,6 +50468,97 @@
   - anchor: 13
     seg: 12
     text: 第一制作组专注 Gear Project，第二制作组负责宝可梦业务
+2019-05-10-interview-slashfilm-2019-detective-pikachu-hernandez-samit:
+  facets:
+    people:
+    - name: Dan Hernandez
+      role: mentioned
+      slug: dan-hernandez
+    - name: Benji Samit
+      role: mentioned
+      slug: benji-samit
+    - name: Fred Topel
+      role: mentioned
+      slug: fred-topel
+    - name: 罗伯·莱特曼
+      role: mentioned
+      slug: luo-bo-lai-te-man
+    - name: Justice Smith
+      role: mentioned
+      slug: justice-smith
+    - name: Ryan Reynolds
+      role: mentioned
+      slug: ryan-reynolds
+    - name: Josh Gad
+      role: mentioned
+      slug: josh-gad
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 皮卡丘
+      ndex: 25
+    - name: 大嘴蝠
+      ndex: 42
+    - name: 可达鸭
+      ndex: 54
+    - name: 魔墙人偶
+      ndex: 122
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 全面回忆
+      slug: null
+    - name: 超级蜱人
+      slug: null
+    - name: 盖里甘的岛
+      slug: null
+  id: interview-slashfilm-2019-detective-pikachu-hernandez-samit
+  observations: []
+2019-05-18-interview-screenwritingmag-2019-detective-pikachu-hernandez-samit:
+  facets:
+    people:
+    - name: Dan Hernandez
+      role: mentioned
+      slug: dan-hernandez
+    - name: Benji Samit
+      role: mentioned
+      slug: benji-samit
+    - name: Shanee Edwards
+      role: mentioned
+      slug: shanee-edwards
+    - name: Justice Smith
+      role: mentioned
+      slug: justice-smith
+    - name: Ryan Reynolds
+      role: mentioned
+      slug: ryan-reynolds
+    - name: 凯瑟琳·纽顿
+      role: mentioned
+      slug: kai-se-lin-niu-dun
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 可达鸭
+      ndex: 54
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: Pokémon GO
+      slug: null
+    - name: 超级蜱人
+      slug: null
+    - name: 活在当下
+      slug: null
+    - name: 乐高大电影
+      slug: null
+    - name: 小马宝莉
+      slug: null
+    - name: 星球大战
+      slug: null
+  id: interview-screenwritingmag-2019-detective-pikachu-hernandez-samit
+  observations: []
 2019-05-18-interview-siliconera-harmoknight-drill-dozer:
   facets:
     people:
@@ -48403,6 +50594,130 @@
   - anchor: 2
     seg: 1
     text: 《节奏猎鹰》的设计文档通过一部简短漫画展示游戏玩法
+2019-05-29-interview-kotaku-2019-rj-palmer-detective-pikachu-venusaur:
+  facets:
+    people:
+    - name: RJ Palmer
+      role: mentioned
+      slug: rj-palmer
+    - name: Cecilia D'Anastasio
+      role: mentioned
+      slug: cecilia-d-anastasio
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 妙蛙花
+      ndex: 3
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 妙蛙花
+      slug: null
+    - name: 妙蛙种子
+      slug: null
+  id: interview-kotaku-2019-rj-palmer-detective-pikachu-venusaur
+  observations: []
+2019-05-30-interview-gizmodo-2019-detective-pikachu-vfx-dionne-nordby:
+  facets:
+    people:
+    - name: Pete Dionne
+      role: mentioned
+      slug: pete-dionne
+    - name: James Whitbrook
+      role: mentioned
+      slug: james-whitbrook
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 胡地
+      ndex: 65
+    - name: 魔墙人偶
+      ndex: 122
+    - name: 超梦
+      ndex: 150
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 蓝
+      slug: blue-jp
+  id: interview-gizmodo-2019-detective-pikachu-vfx-dionne-nordby
+  observations: []
+2019-05-31-interview-mpc-2019-detective-pikachu-pinto-andrus:
+  facets:
+    people:
+    - name: Francesco Pinto
+      role: mentioned
+      slug: francesco-pinto
+    - name: Curtis Andrus
+      role: mentioned
+      slug: curtis-andrus
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 土台龟
+      ndex: 389
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+  id: interview-mpc-2019-detective-pikachu-pinto-andrus
+  observations: []
+2019-06-06-interview-skwigly-2019-framestore-dale-newton-detective-pikachu:
+  facets:
+    people:
+    - name: Dale Newton
+      role: speaker
+      slug: dale-newton
+    - name: 瑞安·雷诺兹
+      role: mentioned
+      slug: rui-an-lei-nuo-zi
+    - name: 罗伯·莱特曼
+      role: mentioned
+      slug: luo-bo-lai-te-man
+    - name: Jonathan Fawkner
+      role: mentioned
+      slug: jonathan-fawkner
+    - name: 埃里克·诺德比
+      role: mentioned
+      slug: ai-li-ke-nuo-de-bi
+    - name: 格雷格·巴克斯特
+      role: mentioned
+      slug: ge-lei-ge-ba-ke-si-te
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 杰尼龟
+      ndex: 7
+    - name: 皮卡丘
+      ndex: 25
+    - name: 胖丁
+      ndex: 39
+    - name: 可达鸭
+      ndex: 54
+    - name: 长尾怪手
+      ndex: 190
+    - name: 木守宫
+      ndex: 252
+    - name: 吼爆弹
+      ndex: 294
+    - name: 扒手猫
+      ndex: 509
+    - name: 毛头小鹰
+      ndex: 627
+    - name: 顽皮熊猫
+      ndex: 674
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+  id: interview-skwigly-2019-framestore-dale-newton-detective-pikachu
+  observations: []
 2019-06-13-interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori:
   facets:
     people:
@@ -48482,6 +50797,73 @@
     title: 宝可梦剑盾开发访谈
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-polygon-2019-swsh/
     why: 后续解释遗留宝可梦缺席原因
+2019-06-13-interview-pokemon-com-2019-e3-swsh-masuda-ohmori:
+  facets:
+    people:
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 大森滋
+      role: mentioned
+      slug: ohmori-shigeru
+    - name: 一之濑刚
+      role: mentioned
+      slug: ichinose-go
+    - name: 足立美奈子
+      role: mentioned
+      slug: adachi-minako
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 敲音猴
+      ndex: 810
+    - name: 炎兔儿
+      ndex: 813
+    - name: 泪眼蜥
+      ndex: 816
+    - name: 毛辫羊
+      ndex: 831
+    works:
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: 宝可梦 Let's Go! 皮卡丘／伊布
+      slug: null
+  id: interview-pokemon-com-2019-e3-swsh-masuda-ohmori
+  observations: []
+2019-07-12-interview-pia-2019-kunihiko-yuyama-mewtwo-evolution-3dcg:
+  facets:
+    people:
+    - name: 汤山邦彦
+      role: mentioned
+      slug: yuyama-kunihiko
+    - name: 榊原干典
+      role: mentioned
+      slug: shen-yuan-gan-dian
+    - name: 矶部正和
+      role: mentioned
+      slug: ji-bu-zheng-he
+    places: []
+    pokemon:
+    - name: 胖丁
+      ndex: 39
+    - name: 喵喵
+      ndex: 52
+    - name: 超梦
+      ndex: 150
+    works:
+    - name: 剧场版 宝可梦 超梦的逆袭
+      slug: null
+    - name: 剧场版 宝可梦 大家的故事
+      slug: null
+    - name: 黑猫鲁道夫
+      slug: null
+    - name: 美女与野兽
+      slug: null
+  id: interview-pia-2019-kunihiko-yuyama-mewtwo-evolution-3dcg
+  observations: []
 2019-07-15-interview-oricon-2019-team-rocket-21st-anniversary:
   facets:
     people:
@@ -48554,6 +50936,150 @@
   - anchor: 23
     seg: 22
     text: 发售时预定可玩到第18章，故事止于WPM本选途中
+2019-07-24-interview-famitsu-app-2019-pokemon-masters-sasaki:
+  facets:
+    people:
+    - name: 佐佐木悠
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 班基拉斯
+      ndex: 248
+    - name: 路卡利欧
+      ndex: 448
+    works:
+    - name: 宝可梦大师
+      slug: null
+  id: interview-famitsu-app-2019-pokemon-masters-sasaki
+  observations: []
+2019-07-24-interview-kodak-2019-john-mathieson-detective-pikachu-35mm:
+  facets:
+    people:
+    - name: 约翰·马西森
+      role: mentioned
+      slug: yue-han-ma-xi-sen
+    - name: 罗伯·莱特曼
+      role: mentioned
+      slug: luo-bo-lai-te-man
+    - name: 埃里克·诺德比
+      role: mentioned
+      slug: ai-li-ke-nuo-de-bi
+    - name: 雷德利·斯科特
+      role: mentioned
+      slug: lei-de-li-si-ke-te
+    - name: 乔丹·克罗嫩韦斯
+      role: mentioned
+      slug: qiao-dan-ke-luo-nen-wei-si
+    - name: 瑞安·雷诺兹
+      role: mentioned
+      slug: rui-an-lei-nuo-zi
+    - name: 贾斯蒂斯·史密斯
+      role: mentioned
+      slug: jia-si-di-si-shi-mi-si
+    - name: 凯瑟琳·纽顿
+      role: mentioned
+      slug: kai-se-lin-niu-dun
+    - name: 苏琪·沃特豪斯
+      role: mentioned
+      slug: su-qi-wo-te-hao-si
+    - name: 奥马尔·查帕罗
+      role: mentioned
+      slug: ao-ma-er-cha-pa-luo
+    - name: 克里斯·吉尔
+      role: mentioned
+      slug: ke-li-si-ji-er
+    - name: 渡边谦
+      role: mentioned
+      slug: du-bian-qian
+    - name: 比尔·奈伊
+      role: mentioned
+      slug: bi-er-nai-yi
+    - name: 奈杰尔·菲尔普斯
+      role: mentioned
+      slug: nai-jie-er-fei-er-pu-si
+    - name: 萨尔瓦托雷·托蒂诺
+      role: mentioned
+      slug: sa-er-wa-tuo-lei-tuo-di-nuo
+    - name: 斯基普·金博尔
+      role: mentioned
+      slug: si-ji-pu-jin-bo-er
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: Pokémon GO
+      slug: null
+    - name: 银翼杀手
+      slug: null
+    - name: 角斗士
+      slug: null
+    - name: 天国王朝
+      slug: null
+    - name: 玛丽女王
+      slug: null
+  id: interview-kodak-2019-john-mathieson-detective-pikachu-35mm
+  observations: []
+2019-07-25-interview-4gamer-2019-pokemon-masters-sasaki-qa:
+  facets:
+    people:
+    - name: 佐佐木悠
+      role: speaker
+    - name: 4Gamer.net
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 班基拉斯
+      ndex: 248
+    - name: 路卡利欧
+      ndex: 448
+    works:
+    - name: 宝可梦大师
+      slug: null
+  id: interview-4gamer-2019-pokemon-masters-sasaki-qa
+  observations: []
+2019-08-05-interview-gamespot-2019-arita-mitsuhiro-hidden-stories:
+  facets:
+    people:
+    - name: 有田满弘
+      role: mentioned
+      slug: you-tian-man-hong
+    - name: 杉森建
+      role: mentioned
+      slug: sugimori-ken
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 可达鸭
+      ndex: 54
+    - name: 呆呆兽
+      ndex: 79
+    - name: 超梦
+      ndex: 150
+    - name: 月亮伊布
+      ndex: 197
+    - name: 路卡利欧
+      ndex: 448
+    - name: 达克莱伊
+      ndex: 491
+    - name: 莱希拉姆
+      ndex: 643
+    - name: 捷克罗姆
+      ndex: 644
+    - name: 美录梅塔
+      ndex: 809
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+  id: interview-gamespot-2019-arita-mitsuhiro-hidden-stories
+  observations: []
 2019-08-29-interview-cgworld-mewtwo-evolution-3dcg-olm:
   facets:
     people:
@@ -48637,6 +51163,27 @@
   - anchor: 24
     seg: 23
     text: 小刚的细眼最终用生长大量粗硬睫毛来表现。
+2019-09-15-interview-corocoro-2019-matsumoto-rica-alola-champion:
+  facets:
+    people:
+    - name: 松本梨香
+      role: mentioned
+      slug: matsumoto-rica
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 烈焰猴
+      ndex: 392
+    - name: 电击魔兽
+      ndex: 466
+    - name: 木木枭
+      ndex: 722
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+  id: interview-corocoro-2019-matsumoto-rica-alola-champion
+  observations: []
 2019-09-18-interview-fukko-design-2019-talk-kasejima:
   facets:
     people:
@@ -48652,6 +51199,33 @@
     - name: Pokémon GO
       slug: null
   id: interview-fukko-design-2019-talk-kasejima
+  observations: []
+2019-09-27-interview-automaton-2019-creatures-detective-pikachu:
+  facets:
+    people:
+    - name: 伊藤康博
+      role: speaker
+    - name: 杉山央
+      role: speaker
+    places:
+    - name: 宝可梦乐园
+      what: 期间限定的主题乐园
+      world: real
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 结草儿
+      ndex: 412
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦巡护员
+      slug: ranger
+  id: interview-automaton-2019-creatures-detective-pikachu
   observations: []
 2019-10-01-interview-gi-2019-dexit:
   facets:
@@ -48690,6 +51264,105 @@
     title: Eurogamer 独家专访：增田顺一与大森滋谈灵感来源、葱游兵与全国图鉴风波下的创作者压力
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/
     why: Eurogamer再访增田回应全国图鉴删减风波
+2019-10-09-interview-image-engine-2019-detective-pikachu-case-study:
+  facets:
+    people:
+    - name: 伯恩哈德·金巴赫
+      role: mentioned
+      slug: bo-en-ha-de-jin-ba-he
+    - name: 理查德·斯普里格斯
+      role: mentioned
+      slug: li-cha-de-si-pu-li-ge-si
+    - name: 凯·佩德森
+      role: mentioned
+      slug: kai-pei-de-sen
+    - name: 杰夫·安德森
+      role: mentioned
+      slug: jie-fu-an-de-sen
+    - name: 赫里伯特·拉布
+      role: mentioned
+      slug: he-li-bo-te-la-bu
+    - name: 莉兹·罗伯茨
+      role: mentioned
+      slug: li-zi-luo-bo-ci
+    - name: 罗伯·莱特曼
+      role: mentioned
+      slug: luo-bo-lai-te-man
+    - name: 瑞安·雷诺兹
+      role: mentioned
+      slug: rui-an-lei-nuo-zi
+    - name: 大谷育江
+      role: mentioned
+      slug: otani-ikue
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 伊布
+      ndex: 133
+    - name: 火伊布
+      ndex: 136
+    - name: 超梦
+      ndex: 150
+    - name: 甲贺忍蛙
+      ndex: 658
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 伊布
+      slug: null
+    - name: 火伊布
+      slug: null
+    - name: 甲贺忍蛙
+      slug: null
+  id: interview-image-engine-2019-detective-pikachu-case-study
+  observations: []
+2019-10-10-interview-choanimedia-2019-sun-moon-daiki-tomiyasu:
+  facets:
+    people:
+    - name: 冨安大贵
+      role: speaker
+    - kind: character
+      name: 小智
+      role: mentioned
+      slug: xiao-zhi
+    - name: 库库伊
+      role: mentioned
+    - name: 芭内特
+      role: mentioned
+    - name: 伊利马
+      role: mentioned
+    - name: 卡奇
+      role: mentioned
+    - name: 格拉吉欧
+      role: mentioned
+    - name: 哈乌
+      role: mentioned
+    - kind: character
+      name: 武藏
+      role: mentioned
+      slug: wu-cang
+    - kind: character
+      name: 小次郎
+      role: mentioned
+      slug: xiao-ci-lang
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 果然翁
+      ndex: 202
+    - name: 洛托姆
+      ndex: 479
+    - name: 好坏星
+      ndex: 747
+    - name: 爆焰龟兽
+      ndex: 776
+    works:
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+  id: interview-choanimedia-2019-sun-moon-daiki-tomiyasu
+  observations: []
 2019-10-19-interview-gamefreak-rnd-2019:
   facets:
     people:
@@ -49174,6 +51847,41 @@
     title: 宝可梦剑盾开发访谈
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-polygon-2019-swsh/
     why: 同日Polygon剑盾主创访谈
+2019-10-25-interview-animatetimes-2019-team-rocket-new-series:
+  facets:
+    people:
+    - name: 林原惠美
+      role: mentioned
+      slug: hayashibara-megumi
+    - name: 三木真一郎
+      role: mentioned
+      slug: miki-shinichiro
+    - name: 犬山犬子
+      role: mentioned
+      slug: inuyama-inuko
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 皮卡丘
+      ndex: 25
+    - name: 蚊香君
+      ndex: 61
+    - name: 蚊香蛙皇
+      ndex: 186
+    - name: 向日花怪
+      ndex: 192
+    - name: 果然翁
+      ndex: 202
+    - name: 土龙弟弟
+      ndex: 206
+    - name: 石丸子
+      ndex: 524
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+  id: interview-animatetimes-2019-team-rocket-new-series
+  observations: []
 2019-10-25-interview-famitsu-2019-swsh-autosave:
   facets:
     people:
@@ -49269,6 +51977,47 @@
     title: Fami通 E3 2019 现场直击增田顺一与大森滋：正面回应宝可梦登场方针转变（全国图鉴决策）、极巨团体战与旷野地带革新
     url: /%E9%87%87%E8%AE%BF/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E5%89%91%E7%9B%BE/%E4%B8%96%E4%BB%A3%E5%8F%98%E9%9D%A9/interview-famitsu-e3-2019-pokemon-sword-shield-masuda-ohmori/
     why: E3采访说明高清化致图鉴缩减，为本文背景
+2019-10-25-interview-gamewatch-2019-sword-shield-media-preview:
+  facets:
+    people:
+    - name: 增田顺一
+      role: mentioned
+      slug: masuda-junichi
+    - name: 大森滋
+      role: mentioned
+      slug: ohmori-shigeru
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+      slug: lets-go
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+  id: interview-gamewatch-2019-sword-shield-media-preview
+  observations: []
+2019-11-03-interview-corocoro-2019-matsumoto-rica-professor-oak:
+  facets:
+    people:
+    - name: 松本梨香
+      role: mentioned
+      slug: matsumoto-rica
+    - name: 石冢运升
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+  id: interview-corocoro-2019-matsumoto-rica-professor-oak
+  observations: []
 2019-11-12-interview-4gamer-sword-shield-ohmori-masuda-strongest:
   facets:
     people:
@@ -49644,6 +52393,25 @@
   - anchor: 4
     seg: 3
     text: D.N. 19岁作为交换留学生来到上智大学。
+2020-01-01-interview-fca-shuhei-yasuda-olm-character-design:
+  facets:
+    people:
+    - name: 安田周平
+      role: mentioned
+      slug: an-tian-zhou-ping
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: ONE PIECE
+      slug: null
+    - name: 凉宫春日
+      slug: null
+    - name: SoltyRei
+      slug: null
+  id: interview-fca-shuhei-yasuda-olm-character-design
+  observations: []
 2020-03-01-interview-tpc-business-professionals:
   facets:
     people:
@@ -49716,6 +52484,132 @@
   - anchor: 18
     seg: 17
     text: 访客区入内部办公区分为中庭与栖息地两区
+2020-07-10-interview-pokemon-2020-twilight-wings-01-azuma:
+  facets:
+    people:
+    - name: 东 Mizutamari
+      role: mentioned
+      slug: dong-mizutamari
+    - name: 山下清悟
+      role: mentioned
+      slug: yamashita-shingo
+    places: []
+    pokemon:
+    - name: 美纳斯
+      ndex: 350
+    works:
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 薄明之翼
+      slug: null
+  id: interview-pokemon-2020-twilight-wings-01-azuma
+  observations: []
+2020-07-12-interview-dime-2020-pokemon-unite-hoshino:
+  facets:
+    people:
+    - kind: staff
+      name: 星野正昭
+      role: speaker
+      slug: hoshino-masaaki
+    - name: 末永康典
+      role: speaker
+    - name: 伊藤宪二郎
+      role: speaker
+    places: []
+    pokemon:
+    - name: 小火龙
+      ndex: 4
+    - name: 火恐龙
+      ndex: 5
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦大集结
+      slug: null
+    - name: 宝可拳 POKKÉN TOURNAMENT
+      slug: pokken-tournament
+    - name: League of Legends
+      slug: null
+  id: interview-dime-2020-pokemon-unite-hoshino
+  observations: []
+2020-07-17-interview-pokemon-2020-twilight-wings-02-kinoshita:
+  facets:
+    people:
+    - name: 木下爽
+      role: mentioned
+      slug: mu-xia-shuang
+    - name: 岸本卓
+      role: mentioned
+      slug: an-ben-zhuo
+    - name: 山下清悟
+      role: mentioned
+      slug: yamashita-shingo
+    - name: 渡边叶
+      role: mentioned
+      slug: du-bian-ye
+    places: []
+    pokemon:
+    - name: 小火龙
+      ndex: 4
+    - name: 皮卡丘
+      ndex: 25
+    - name: 毛辫羊
+      ndex: 831
+    works:
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 薄明之翼
+      slug: null
+    - name: 皮卡丘的欢乐假期
+      slug: null
+    - name: 企鹅公路
+      slug: null
+    - name: 想哭的我戴上了猫的面具
+      slug: null
+  id: interview-pokemon-2020-twilight-wings-02-kinoshita
+  observations: []
+2020-08-05-interview-pokemon-2020-twilight-wings-03-conisch:
+  facets:
+    people:
+    - name: Conisch
+      role: mentioned
+      slug: conisch
+    - name: 山下清悟
+      role: mentioned
+      slug: yamashita-shingo
+    - name: 江崎敏子
+      role: mentioned
+      slug: jiang-qi-min-zi
+    - name: 夏田昌和
+      role: mentioned
+      slug: xia-tian-chang-he
+    - name: 菱沼尚子
+      role: mentioned
+      slug: ling-zhao-shang-zi
+    - name: 山口博史
+      role: mentioned
+      slug: shan-kou-bo-shi
+    places: []
+    pokemon:
+    - name: 美纳斯
+      ndex: 350
+    works:
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 薄明之翼
+      slug: null
+  id: interview-pokemon-2020-twilight-wings-03-conisch
+  observations: []
 2020-08-07-interview-pokemon-2020-twilight-wings-04-yamashita-watanabe:
   facets:
     people:
@@ -49750,6 +52644,48 @@
     - name: 薄明之翼
       slug: null
   id: interview-pokemon-2020-twilight-wings-04-yamashita-watanabe
+  observations: []
+2020-08-12-interview-pokemoncard-2020-my-favorite-pokeca-imakuni:
+  facets:
+    people:
+    - name: 田中未树
+      role: mentioned
+      slug: tian-zhong-wei-shu
+    - name: 伊东进太郎
+      role: mentioned
+      slug: yi-dong-jin-tai-lang
+    places: []
+    pokemon:
+    - name: 胡地
+      ndex: 65
+    - name: 腕力
+      ndex: 66
+    - name: 波皇子
+      ndex: 394
+    - name: 帝王拿波
+      ndex: 395
+    - name: 花岩怪
+      ndex: 442
+    - name: 炎武王
+      ndex: 500
+    - name: 大剑鬼
+      ndex: 503
+    - name: 爆炸头水牛
+      ndex: 626
+    - name: 龙卷云
+      ndex: 641
+    - name: 雷电云
+      ndex: 642
+    - name: 莱希拉姆
+      ndex: 643
+    - name: 捷克罗姆
+      ndex: 644
+    - name: 酋雷姆
+      ndex: 646
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-pokemoncard-2020-my-favorite-pokeca-imakuni
   observations: []
 2020-08-18-corporate-topic-01-pokefuta-manhole-travel:
   facets:
@@ -49980,6 +52916,103 @@
   - anchor: 8
     seg: 7
     text: 父亲围棋为业余五段乃至六段，石原的围棋由父亲启蒙
+2020-12-23-interview-cinematoday-2020-tetsuo-yajima-movie-coco:
+  facets:
+    people:
+    - name: 矢岛哲生
+      role: mentioned
+      slug: shi-dao-zhe-sheng
+    - name: 中村勘九郎
+      role: mentioned
+      slug: zhong-cun-kan-jiu-lang
+    - name: 上白石萌歌
+      role: mentioned
+      slug: shang-bai-shi-meng-ge
+    - name: 细田守
+      role: mentioned
+      slug: xi-tian-shou
+    - name: 吉田唯
+      role: mentioned
+      slug: ji-tian-wei
+    places:
+    - name: 宝可梦乐园
+      what: 期间限定的主题乐园
+      world: real
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 贪心栗鼠
+      ndex: 819
+    - name: 萨戮德
+      ndex: 893
+    works:
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 剧场版 宝可梦 皮卡丘和可可的冒险
+      slug: null
+    - name: 未来的未来
+      slug: null
+    - name: 韦驮天：东京奥运故事
+      slug: null
+  id: interview-cinematoday-2020-tetsuo-yajima-movie-coco
+  observations: []
+2020-12-23-interview-corocoro-2020-yajima-tetsuo-movie-coco:
+  facets:
+    people:
+    - name: 矢嶋哲生
+      role: mentioned
+    - name: 富冈淳广
+      role: mentioned
+    - name: 冈崎体育
+      role: mentioned
+      slug: okazaki-taiiku
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 萨戮德
+      ndex: 893
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+  id: interview-corocoro-2020-yajima-tetsuo-movie-coco
+  observations: []
+2020-12-23-interview-natalie-2020-okazaki-taiiku-yajima-tetsuo-coco:
+  facets:
+    people:
+    - name: 冈崎体育
+      role: mentioned
+      slug: okazaki-taiiku
+    - name: 矢岛哲生
+      role: mentioned
+      slug: shi-dao-zhe-sheng
+    - name: Tortoise 松本
+      role: mentioned
+      slug: tortoise-song-ben
+    - name: Beverly
+      role: mentioned
+      slug: beverly
+    - name: 木村KAELA
+      role: mentioned
+      slug: kimura-kaela
+    - name: 仓嶌孝彦
+      role: mentioned
+      slug: cang-dao-xiao-yan
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 轻飘飘
+      ndex: 592
+    - name: 萨戮德
+      ndex: 893
+    works:
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: 宝可梦 动画系列
+      slug: null
+  id: interview-natalie-2020-okazaki-taiiku-yajima-tetsuo-coco
+  observations: []
 2020-12-25-interview-corocoro-coco-okazaki-taiiku:
   facets:
     people:
@@ -50516,6 +53549,54 @@
       slug: null
   id: scan-illustration-229-yuu-nishida
   observations: []
+2021-02-26-interview-pokemonjp-2021-bandai-scale-world-nakatani:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 杰尼龟
+      ndex: 7
+    - name: 皮卡丘
+      ndex: 25
+    - name: 皮可西
+      ndex: 36
+    - name: 吉利蛋
+      ndex: 113
+    - name: 多边兽
+      ndex: 137
+    - name: 菊草叶
+      ndex: 152
+    - name: 天然雀
+      ndex: 177
+    - name: 木守宫
+      ndex: 252
+    - name: 吼鲸王
+      ndex: 321
+    - name: 美纳斯
+      ndex: 350
+    - name: 巨金怪
+      ndex: 376
+    - name: 盖欧卡
+      ndex: 382
+    - name: 固拉多
+      ndex: 383
+    - name: 炎兔儿
+      ndex: 813
+    - name: 铝钢龙
+      ndex: 884
+    works:
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+      slug: lets-go
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦比例世界
+      slug: null
+    - name: 宝可梦Kids
+      slug: null
+  id: interview-pokemonjp-2021-bandai-scale-world-nakatani
+  observations: []
 2021-02-27-interview-oricon-2021-ishihara-25th:
   facets:
     people:
@@ -50662,6 +53743,37 @@
     - name: New 宝可梦随乐拍
       slug: new-pokemon-snap
   id: source-bunshun-new-pokemon-snap-suzaki
+  observations: []
+2021-05-07-interview-pashplus-2021-tomiyasu-daiki-yamashita-daiki:
+  facets:
+    people:
+    - name: 富安大贵
+      role: mentioned
+    - name: 山下大辉
+      role: mentioned
+    - name: 杉森建
+      role: mentioned
+      slug: sugimori-ken
+    places: []
+    pokemon:
+    - name: 洛奇亚
+      ndex: 249
+    - name: 时拉比
+      ndex: 251
+    - name: 炎兔儿
+      ndex: 813
+    - name: 腾蹴小将
+      ndex: 814
+    - name: 闪焰王牌
+      ndex: 815
+    - name: 泪眼蜥
+      ndex: 816
+    - name: 千面避役
+      ndex: 818
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+  id: interview-pashplus-2021-tomiyasu-daiki-yamashita-daiki
   observations: []
 2021-05-11-corporate-topic-05-pokemon-fossil-museum-paleontology:
   facets:
@@ -50941,6 +54053,25 @@
   - anchor: 11
     seg: 10
     text: 一次体验可调查3个区域，共有5个区域，每进入新区域会得到对应地图。
+2021-07-26-interview-ptcgic-2022-col01-directors-illustration-points:
+  facets:
+    people:
+    - name: 长屋悟
+      role: mentioned
+      slug: zhang-wu-wu
+    - name: 齐藤春
+      role: mentioned
+    - name: 克里斯·弗兰克
+      role: mentioned
+    - name: 元宫秀介
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2022-col01-directors-illustration-points
+  observations: []
 2021-08-13-corporate-topic-07-pokemon-wonder-nature-forest-adventure:
   facets:
     people:
@@ -51053,6 +54184,22 @@
       ndex: 899
     works: []
   id: pla-pv2-frame-analysis
+  observations: []
+2021-09-27-interview-ptcgic-2022-col02-egawa-akira-making-milotic:
+  facets:
+    people:
+    - name: 江川晃
+      role: mentioned
+    - name: 元宫秀介
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 美纳斯
+      ndex: 350
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2022-col02-egawa-akira-making-milotic
   observations: []
 2021-10-20-scan-switch-2021-aiba-daisuke-fossil-museum:
   facets:
@@ -51487,6 +54634,32 @@
     title: Famitsu 专访《名侦探皮卡丘 归来》：石原恒和×阵内弘之——大叔皮卡丘是“会说人类语言的宝可梦”的终点，兼谈《赤·绿》诞生秘话与《Pokémon Sleep》
     url: /%E8%AE%BF%E8%B0%88/%E4%B8%BB%E5%88%9B%E5%AF%B9%E8%AF%9D/interview-famitsu-detective-pikachu-returns-ishihara-jinnai/
     why: 同涉Creatures成立与《红·绿》发售秘话
+2021-11-15-interview-ptcgic-2022-col03-egawa-akira-sato-narumi:
+  facets:
+    people:
+    - name: 江川晃
+      role: mentioned
+    - name: 佐藤成美
+      role: mentioned
+    - name: 元宫秀介
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 水箭龟
+      ndex: 9
+    - name: 冰伊布
+      ndex: 471
+    - name: 玛纳霏
+      ndex: 490
+    - name: 始祖大鸟
+      ndex: 567
+    - name: 炽焰咆哮虎
+      ndex: 727
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2022-col03-egawa-akira-sato-narumi
+  observations: []
 2021-11-29-interview-newspicks-pokemon-job-rotation:
   facets:
     people:
@@ -51551,6 +54724,42 @@
   - anchor: 5
     seg: 4
     text: 多数应届员工30岁前经历3个部门
+2021-12-20-interview-ptcgic-2022-col04-nagashima-sams-global-ptcg-25th:
+  facets:
+    people:
+    - name: 长岛敦
+      role: mentioned
+    - name: 巴里·萨姆斯
+      role: mentioned
+    - name: 元宫秀介
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 急冻鸟
+      ndex: 144
+    - name: 闪电鸟
+      ndex: 145
+    - name: 火焰鸟
+      ndex: 146
+    - name: 班基拉斯
+      ndex: 248
+    - name: 电击魔兽
+      ndex: 466
+    - name: 鸭嘴炎兽
+      ndex: 467
+    - name: 炒炒猪
+      ndex: 499
+    - name: 捷克罗姆
+      ndex: 644
+    - name: 哈力栗
+      ndex: 650
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2022-col04-nagashima-sams-global-ptcg-25th
+  observations: []
 2021-12-27-interview-gamefreak-crosstalk-designer:
   facets:
     people:
@@ -52312,6 +55521,43 @@
     works: []
   id: swsh-legendary-design-analysis-2
   observations: []
+2022-02-27-interview-ptcgic-2022-col05-grand-prix-winners-dialogue:
+  facets:
+    people:
+    - name: 佐须茂次郎
+      role: mentioned
+    - name: 西田悠
+      role: mentioned
+    - name: 元宫秀介
+      role: mentioned
+    places:
+    - entity: pokemon_center_tohoku
+      name: 宝可梦中心东北
+      world: real
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 水伊布
+      ndex: 134
+    - name: 沙奈朵
+      ndex: 282
+    - name: 基拉祈
+      ndex: 385
+    - name: 达克莱伊
+      ndex: 491
+    - name: 哭哭面具
+      ndex: 562
+    - name: 轻飘飘
+      ndex: 592
+    - name: 武道熊师
+      ndex: 892
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2022-col05-grand-prix-winners-dialogue
+  observations: []
 2022-03-01-interview-tpc-recruit-new-generation:
   facets:
     people:
@@ -52422,6 +55668,35 @@
   - anchor: 10
     seg: 9
     text: Pokémon DP Sound Library可免费欣赏钻石·珍珠BGM及效果音全部149曲
+2022-03-31-interview-locdandloaded-2022-nob-ogasawara:
+  facets:
+    people:
+    - name: 小笠原信
+      role: speaker
+      slug: xiao-li-yuan-xin
+    - name: Peter Main
+      role: mentioned
+      slug: peter-main
+    - name: Wes Nihei
+      role: mentioned
+      slug: wes-nihei
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 红·蓝
+      slug: red-blue
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦 白金
+      slug: platinum
+    - name: 宝可梦不可思议迷宫
+      slug: mystery-dungeon-red-rescue-team-and-blue-rescue-team
+    - name: 天地创造
+      slug: null
+  id: interview-locdandloaded-2022-nob-ogasawara
+  observations: []
 2022-04-05-pla-gameplay-revisited:
   facets:
     people: []
@@ -52774,6 +56049,35 @@
     works: []
   id: sv-pv3-frame-analysis
   observations: []
+2022-08-12-interview-oricon-2022-yuyama-25th-movie-festival:
+  facets:
+    people:
+    - name: 汤山邦彦
+      role: speaker
+      slug: yuyama-kunihiko
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 沙漠蜻蜓
+      ndex: 330
+    - name: 拉帝亚斯
+      ndex: 380
+    - name: 拉帝欧斯
+      ndex: 381
+    - name: 固拉多
+      ndex: 383
+    - name: 基拉祈
+      ndex: 385
+    - name: 帕路奇亚
+      ndex: 484
+    - name: 达克莱伊
+      ndex: 491
+    works:
+    - name: 剧场版 宝可梦 水都的守护神 拉帝亚斯与拉帝欧斯
+      slug: null
+  id: interview-oricon-2022-yuyama-25th-movie-festival
+  observations: []
 2022-08-25-interview-cedec-2022-legends-arceus-scarlet-violet-pipeline:
   facets:
     people:
@@ -52877,6 +56181,25 @@
     title: 宝可梦朱紫的动画制作
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cgworld-2023-sv-making-1/
     why: 同讲朱紫宝可梦3D资产与动作规格
+2022-09-13-interview-hobonichi-2022-ishihara-rice-coffee:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 糸井重里
+      role: mentioned
+    - name: 幡野广志
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 小火龙
+      ndex: 4
+    - name: 火恐龙
+      ndex: 5
+    works: []
+  id: interview-hobonichi-2022-ishihara-rice-coffee
+  observations: []
 2022-09-18-live-a-pokemon-explorers-reflection:
   facets:
     people: []
@@ -53021,6 +56344,25 @@
     title: 日经商务 独家专访宝可梦公司开发总监宇都宫崇人：〈Pokémon GO〉引爆全球狂潮的日美协同内幕（全两篇完整收录）
     url: /developer-interviews/official-archives/interview-nikkei-utsunomiya-pokemon-go/
     why: 宇都宫崇人谈Pokémon GO日美合作经过
+2022-10-18-interview-cgworld-2022-cedec-maeza-pla-sv:
+  facets:
+    people:
+    - name: 前泽圭一
+      role: mentioned
+      slug: maezawa-keiichi
+    places: []
+    pokemon:
+    - name: 阿尔宙斯
+      ndex: 493
+    works:
+    - name: 宝可梦传说 阿尔宙斯
+      slug: legends-arceus
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+  id: interview-cgworld-2022-cedec-maeza-pla-sv
+  observations: []
 2022-11-15-model-study-part-1:
   facets:
     people: []
@@ -53109,6 +56451,104 @@
     works: []
   id: model-study-part-2-3
   observations: []
+2023-01-14-interview-oricon-2023-matsumoto-rica-satoshi-26-years:
+  facets:
+    people:
+    - name: 松本梨香
+      role: speaker
+      slug: matsumoto-rica
+    - name: 山寺宏一
+      role: mentioned
+    - name: 小野大辅
+      role: mentioned
+    - name: 铃村健一
+      role: mentioned
+    - name: 大谷育江
+      role: mentioned
+      slug: otani-ikue
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 太阳·月亮
+      slug: sun-moon
+    - name: 宝可梦 旅途
+      slug: null
+    - name: 剧场版 宝可梦 大家的故事
+      slug: null
+  id: interview-oricon-2023-matsumoto-rica-satoshi-26-years
+  observations: []
+2023-01-18-interview-gamewatch-2023-solitiba-ride-on-taya:
+  facets:
+    people:
+    - name: 田谷正夫
+      role: speaker
+      slug: taya-masao
+    - name: 一之濑刚
+      role: mentioned
+      slug: ichinose-go
+    places: []
+    pokemon: []
+    works:
+    - name: 接龙赛马
+      slug: null
+  id: interview-gamewatch-2023-solitiba-ride-on-taya
+  observations: []
+2023-01-20-interview-toucharcade-2023-pocket-card-jockey-ride-on-taya:
+  facets:
+    people:
+    - name: 田谷正夫
+      role: speaker
+      slug: taya-masao
+    - name: 斋藤雅文
+      role: speaker
+    - name: TouchArcade
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 阿尔宙斯
+      ndex: 493
+    works:
+    - name: 接龙赛马
+      slug: null
+  id: interview-toucharcade-2023-pocket-card-jockey-ride-on-taya
+  observations: []
+2023-01-24-interview-4gamer-2023-solitiba-ride-on-taya:
+  facets:
+    people:
+    - name: 田谷正夫
+      role: speaker
+      slug: taya-masao
+    - name: 4Gamer.net
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 接龙赛马
+      slug: null
+  id: interview-4gamer-2023-solitiba-ride-on-taya
+  observations: []
+2023-02-14-interview-axios-2023-game-freak-pocket-card-jockey:
+  facets:
+    people:
+    - name: 田谷正夫
+      role: speaker
+      slug: taya-masao
+    - name: 一之濑刚
+      role: mentioned
+      slug: ichinose-go
+    places: []
+    pokemon: []
+    works:
+    - name: 接龙赛马
+      slug: null
+    - name: 螺旋破坏者 轰振钻头
+      slug: null
+    - name: 节奏猎人 和谐骑士
+      slug: null
+  id: interview-axios-2023-game-freak-pocket-card-jockey
+  observations: []
 2023-03-01-interview-pokemon-center-president-kamigo-yamaoka:
   facets:
     people:
@@ -53183,6 +56623,18 @@
     title: CGWORLD 独家专访 Creatures 核心建模与动画团队：从骨骼绑定、进食动作到宝可梦清爽乐的“生命赋予”技术
     url: /developer-interviews/official-archives/interview-cgworld-creatures-3d-character-life/
     why: 同属Creatures建模与动作团队专访，提供工作室与人员背景
+2023-04-01-interview-creatures-kitano-yuji-top-message:
+  facets:
+    people:
+    - name: 北野祐司
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-creatures-kitano-yuji-top-message
+  observations: []
 2023-04-19-interview-cgworld-2023-sv-making-1:
   facets:
     people:
@@ -53390,6 +56842,26 @@
     title: 宝可梦朱紫动作制作幕后
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cgworld-2023-sv-making-2/
     why: 同为CGWORLD对Creatures动画师访谈的续篇
+2023-05-11-interview-yomiuri-tsumugu-2023-ishihara-kogei:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 桝本佳子
+      role: mentioned
+    places:
+    - id: venue_ea32e0a339
+      name: 国立工艺馆
+      world: real
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-yomiuri-tsumugu-2023-ishihara-kogei
+  observations: []
 2023-06-01-interview-pokemon-center-shibuya-store-manager:
   facets:
     people:
@@ -53428,6 +56900,38 @@
   - anchor: 7
     seg: 6
     text: 入职第一年被分配到池袋的宝可梦中心MEGA TOKYO，不久新冠开始流行
+2023-07-18-interview-cgworld-2023-olm-digital-rd-part1:
+  facets:
+    people:
+    - name: 四仓达夫
+      role: speaker
+      slug: si-cang-da-fu
+    - name: 痴山紘史
+      role: mentioned
+      slug: chi-shan-hong-shi
+    places: []
+    pokemon: []
+    works:
+    - name: 妖怪手表
+      slug: null
+    - name: OLM Smoother
+      slug: null
+  id: interview-cgworld-2023-olm-digital-rd-part1
+  observations: []
+2023-07-20-interview-ntv-2023-pokemon-sleep-launch-shudo:
+  facets:
+    people:
+    - name: 柳泽正史
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon Sleep
+      slug: sleep
+    - name: Pokémon GO
+      slug: null
+  id: interview-ntv-2023-pokemon-sleep-launch-shudo
+  observations: []
 2023-07-21-interview-famitsu-2023-pokemon-sleep-team:
   facets:
     people:
@@ -53605,6 +57109,43 @@
     title: '‘Our goal is to keep Pokémon alive for hundreds of years’: inside the secretive world of Pokémon'
     url: /%E9%87%87%E8%AE%BF/%E9%AB%98%E7%AE%A1%E4%B8%93%E8%AE%BF/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E6%9C%B1%E7%B4%AB/%E5%93%81%E7%89%8C%E6%88%98%E7%95%A5/interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/
     why: 同届横滨WCS，均提2000名参赛者
+2023-08-17-interview-ptcgic-2024-col07-directors-illustration-points:
+  facets:
+    people:
+    - name: 长屋悟
+      role: mentioned
+      slug: zhang-wu-wu
+    - name: 齐藤春
+      role: mentioned
+    - name: 凯文·拉里
+      role: mentioned
+    - name: 元宫秀介
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2024-col07-directors-illustration-points
+  observations: []
+2023-08-24-interview-cedil-2023-sv-openworld-sound-ichinose:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 阿尔宙斯
+      ndex: 493
+    works:
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+    - name: 宝可梦传说 阿尔宙斯
+      slug: legends-arceus
+  id: interview-cedil-2023-sv-openworld-sound-ichinose
+  observations: []
 2023-08-24-interview-denfami-2023-cedec-visual:
   facets:
     people:
@@ -53962,6 +57503,29 @@
       slug: null
   id: interview-fullfrontal-2023-satoshi-nakano-sun-moon
   observations: []
+2023-08-28-interview-cgworld-2023-olm-digital-rd-part2:
+  facets:
+    people:
+    - name: 四仓达夫
+      role: speaker
+      slug: si-cang-da-fu
+    - name: 痴山紘史
+      role: speaker
+      slug: chi-shan-hong-shi
+    - name: 田岛光二
+      role: mentioned
+      slug: tian-dao-guang-er
+    places: []
+    pokemon: []
+    works:
+    - name: OLM Open Tools
+      slug: null
+    - name: OLM Smoother
+      slug: null
+    - name: OLM Peg Hole Stabilizer
+      slug: null
+  id: interview-cgworld-2023-olm-digital-rd-part2
+  observations: []
 2023-09-01-interview-pokemon-center-pop-up-store-project:
   facets:
     people:
@@ -53997,6 +57561,58 @@
   - anchor: 8
     seg: 7
     text: K.K入职第1年被分配到宝可梦中心东京DX，第2年调到电商网站运营部门
+2023-09-02-interview-famitsu-2023-cedec-sv-visual-pipeline:
+  facets:
+    people:
+    - name: 前泽圭一
+      role: mentioned
+      slug: maezawa-keiichi
+    places: []
+    pokemon:
+    - name: 阿尔宙斯
+      ndex: 493
+    - name: 润水鸭
+      ndex: 912
+    - name: 苍炎刃鬼
+      ndex: 937
+    - name: 虫甲圣
+      ndex: 954
+    works:
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦传说 阿尔宙斯
+      slug: legends-arceus
+  id: interview-famitsu-2023-cedec-sv-visual-pipeline
+  observations: []
+2023-09-06-interview-forbes-japan-2023-utsunomiya-pokemon-strategy:
+  facets:
+    people:
+    - name: 宇都宫崇人
+      role: mentioned
+      slug: utsunomiya-takato
+    places:
+    - entity: pokemon_center_tokyo
+      name: 宝可梦中心东京
+      world: real
+    - id: pc_tokyo_dx
+      name: 宝可梦中心东京DX
+      world: real
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: Pokémon Sleep
+      slug: sleep
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-forbes-japan-2023-utsunomiya-pokemon-strategy
+  observations: []
 2023-09-10-interview-pokemon-recruit-data:
   facets:
     people:
@@ -54018,6 +57634,35 @@
   - anchor: 16
     seg: 10
     text: 水口参加数据项目时负责商品企划，此前曾在影视企划部工作约三年。
+2023-09-15-interview-dime-2023-utsunomiya-coo:
+  facets:
+    people:
+    - name: 宇都宫崇人
+      role: speaker
+      slug: utsunomiya-takato
+    - name: 峯亮佑
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 呆呆兽
+      ndex: 79
+    - name: 鲤鱼王
+      ndex: 129
+    - name: 海豹球
+      ndex: 363
+    - name: 阿尔宙斯
+      ndex: 493
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: Pokémon Sleep
+      slug: sleep
+    - name: 宝可梦传说 阿尔宙斯
+      slug: legends-arceus
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+  id: interview-dime-2023-utsunomiya-coo
+  observations: []
 2023-09-25-interview-tsukuba-newspaper-2023-ishihara-tsunekazu:
   facets:
     people:
@@ -54156,6 +57801,36 @@
     title: 社长问《宝可梦 心金·魂银》第1章：岩田聪 × 石原恒和 × 森本茂树——赶上末班车的赤绿与偷塞“梦幻”的真相
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-iwata-asks-hgss-chapter-1-red-green-mew/
     why: 同谈1996年《红·绿》发售与开发期回忆
+2023-10-25-interview-ptcgic-2024-col08-furusawa-atsushi-making-arcanine:
+  facets:
+    people:
+    - name: 古泽敦
+      role: mentioned
+    - name: 元宫秀介
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 风速狗
+      ndex: 59
+    - name: 小磁怪
+      ndex: 81
+    - name: 拉普拉斯
+      ndex: 131
+    - name: 姆克鹰
+      ndex: 398
+    - name: 阿尔宙斯
+      ndex: 493
+    - name: 颤弦蝾螈
+      ndex: 849
+    - name: 莫鲁贝可
+      ndex: 877
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2024-col08-furusawa-atsushi-making-arcanine
+  observations: []
 2023-10-31-corporate-topic-10-my-pikachu-plush-pokemon-center:
   facets:
     people: []
@@ -54165,6 +57840,34 @@
       ndex: 25
     works: []
   id: corporate-topic-10-my-pikachu-plush-pokemon-center
+  observations: []
+2023-11-01-interview-guardian-2023-creatures-how-pokemon-cards-are-made:
+  facets:
+    people:
+    - name: 长岛敦
+      role: mentioned
+    - name: 齐藤春
+      role: mentioned
+    - name: 小林幸平
+      role: mentioned
+    - name: 井上悟
+      role: mentioned
+    - name: 森井由佳
+      role: mentioned
+    - name: Gidora
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 水箭龟
+      ndex: 9
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-guardian-2023-creatures-how-pokemon-cards-are-made
   observations: []
 2023-11-16-interview-johtotimes-2023-craig-turvey-snorlax-contest:
   facets:
@@ -54276,6 +57979,140 @@
     title: 宝可梦公司官方专访 数据活用特别篇：以数据开拓未来——IT与业务部门的深度共振（寺田佑贵 × 水口 × 坂上）
     url: /developer-interviews/pokemon-recruit/interview-pokemon-recruit-data/
     why: 同为2023年宝可梦公司官方专访系列，分数据篇与IT篇
+2023-11-21-interview-ptcgic-2024-col09-takuyoa-making-greninja-ex:
+  facets:
+    people:
+    - name: takuyoa
+      role: mentioned
+    - name: 元宫秀介
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 大比鸟
+      ndex: 18
+    - name: 路卡利欧
+      ndex: 448
+    - name: 自爆磁怪
+      ndex: 462
+    - name: 盖诺赛克特
+      ndex: 649
+    - name: 甲贺忍蛙
+      ndex: 658
+    - name: 鬃岩狼人
+      ndex: 745
+    - name: 新叶喵
+      ndex: 906
+    - name: 爱吃豚
+      ndex: 915
+    - name: 操陷蛛
+      ndex: 918
+    - name: 普隆隆姆
+      ndex: 966
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2024-col09-takuyoa-making-greninja-ex
+  observations: []
+2023-12-04-interview-natalie-2023-nocchi-creatures-ptcg-part2:
+  facets:
+    people:
+    - name: のっち
+      role: speaker
+    - name: 小林
+      role: speaker
+    - name: 塚本
+      role: speaker
+    - name: 小林康平
+      role: speaker
+    - name: 塚本启太
+      role: speaker
+    - name: 大本彩乃
+      role: speaker
+    - name: 塚本啓太
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 水箭龟
+      ndex: 9
+    - name: 绿毛虫
+      ndex: 10
+    - name: 皮卡丘
+      ndex: 25
+    - name: 猫老大
+      ndex: 53
+    - name: 小磁怪
+      ndex: 81
+    - name: 黑暗鸦
+      ndex: 198
+    - name: 呆火鳄
+      ndex: 909
+    - name: 炙烫鳄
+      ndex: 910
+    - name: 骨纹巨声鳄
+      ndex: 911
+    - name: 润水鸭
+      ndex: 912
+    - name: 盐石宝
+      ndex: 932
+    - name: 电海燕
+      ndex: 940
+    - name: 故勒顿
+      ndex: 1007
+    - name: 密勒顿
+      ndex: 1008
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-natalie-2023-nocchi-creatures-ptcg-part2
+  observations: []
+2023-12-20-interview-ptcgic-2024-col10-ptcgic-2022-winners-interview:
+  facets:
+    people:
+    - name: REND
+      role: mentioned
+    - name: 笠井大河
+      role: mentioned
+    - name: 朱莉·杭
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 风速狗
+      ndex: 59
+    - name: 烈焰马
+      ndex: 78
+    - name: 海刺龙
+      ndex: 117
+    - name: 玛力露丽
+      ndex: 184
+    - name: 巨沼怪
+      ndex: 260
+    - name: 优雅猫
+      ndex: 301
+    - name: 波士可多拉
+      ndex: 306
+    - name: 毒蔷薇
+      ndex: 315
+    - name: 吼吼鲸
+      ndex: 320
+    - name: 拉帝亚斯
+      ndex: 380
+    - name: 拉帝欧斯
+      ndex: 381
+    - name: 甲贺忍蛙
+      ndex: 658
+    - name: 木木枭
+      ndex: 722
+    - name: 古月鸟
+      ndex: 845
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-ptcgic-2024-col10-ptcgic-2022-winners-interview
+  observations: []
 2023-12-22-corporate-topic-11-project-voltage-hatsune-miku-music:
   facets:
     people: []
@@ -54449,6 +58286,49 @@
       slug: scarlet-violet
   id: interview-famitsu-project-voltage-matoba-sasaki
   observations: []
+2023-12-29-interview-netflix-2023-pokemon-concierge-making:
+  facets:
+    people:
+    - name: 小川育
+      role: mentioned
+      slug: xiao-chuan-yu
+    - name: 上杉忠弘
+      role: mentioned
+      slug: shang-shan-zhong-hong
+    - name: 原田脩平
+      role: mentioned
+      slug: yuan-tian-xiu-ping
+    - name: 土城温美
+      role: mentioned
+      slug: tu-cheng-wen-mei
+    - name: Non
+      role: mentioned
+      slug: non
+    - name: 菲鲁兹·蓝
+      role: mentioned
+      slug: fei-lu-zi-lan
+    - name: 奥野瑛太
+      role: mentioned
+      slug: ao-ye-ying-tai
+    - name: 竹村叔子
+      role: mentioned
+      slug: zhu-cun-shu-zi
+    - name: 竹内玛莉亚
+      role: mentioned
+      slug: zhu-nei-ma-li-ya
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 可达鸭
+      ndex: 54
+    works:
+    - name: 宝可梦礼宾部
+      slug: null
+    - name: 鬼妈妈
+      slug: null
+  id: interview-netflix-2023-pokemon-concierge-making
+  observations: []
 2024-01-15-interview-pokemon-center-overseas-taipei-singapore:
   facets:
     people:
@@ -54495,6 +58375,149 @@
   - anchor: 23
     seg: 22
     text: 新员工培训约3周，含远程和店铺培训
+2024-01-22-interview-famitsu-2024-project-voltage-mitchie-m:
+  facets:
+    people:
+    - name: Mitchie M
+      role: mentioned
+      slug: mitchie-m
+    - name: 波多Hiro
+      role: mentioned
+      slug: bo-duo-hiro
+    - name: TSO
+      role: mentioned
+      slug: tso
+    - name: ONda
+      role: mentioned
+      slug: onda
+    - name: takeko
+      role: mentioned
+      slug: takeko
+    - name: DECO*27
+      role: mentioned
+      slug: deco-27
+    - name: Jin
+      role: mentioned
+      slug: jin
+    places: []
+    pokemon:
+    - name: 妙蛙草
+      ndex: 2
+    - name: 喷火龙
+      ndex: 6
+    - name: 巴大蝶
+      ndex: 12
+    - name: 皮卡丘
+      ndex: 25
+    - name: 喇叭芽
+      ndex: 69
+    - name: 小拳石
+      ndex: 74
+    - name: 嘟嘟利
+      ndex: 85
+    - name: 大岩蛇
+      ndex: 95
+    - name: 椰蛋树
+      ndex: 103
+    - name: 拉普拉斯
+      ndex: 131
+    - name: 卡比兽
+      ndex: 143
+    - name: 火焰鸟
+      ndex: 146
+    - name: 迷唇娃
+      ndex: 238
+    - name: 水跃鱼
+      ndex: 258
+    - name: 盖欧卡
+      ndex: 382
+    - name: 固拉多
+      ndex: 383
+    - name: 含羞苞
+      ndex: 406
+    - name: 圆陆鲨
+      ndex: 443
+    - name: 轻飘飘
+      ndex: 592
+    - name: 好啦鱿
+      ndex: 686
+    - name: 无极汰那
+      ndex: 890
+    - name: 呆火鳄
+      ndex: 909
+    - name: 密勒顿
+      ndex: 1008
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦 黑2·白2
+      slug: black2-white2
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+      slug: oras
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+    - name: 宝可梦 feat. 初音未来 Project VOLTAGE
+      slug: null
+    - name: 未来会怎样
+      slug: null
+  id: interview-famitsu-2024-project-voltage-mitchie-m
+  observations: []
+2024-01-26-interview-famitsu-2024-project-voltage-deco27:
+  facets:
+    people:
+    - name: DECO*27
+      role: mentioned
+      slug: deco-27
+    - name: Jin
+      role: mentioned
+      slug: jin
+    - name: Mitchie M
+      role: mentioned
+      slug: mitchie-m
+    - name: 稻叶昙
+      role: mentioned
+      slug: dao-ye-tan
+    places: []
+    pokemon:
+    - name: 巴大蝶
+      ndex: 12
+    - name: 皮卡丘
+      ndex: 25
+    - name: 蚊香君
+      ndex: 61
+    - name: 呆火鳄
+      ndex: 909
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 蓝
+      slug: blue-jp
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦 心金·魂银
+      slug: heartgold-soulsilver
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+    - name: 宝可梦不可思议迷宫
+      slug: mystery-dungeon-red-rescue-team-and-blue-rescue-team
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 feat. 初音未来 Project VOLTAGE
+      slug: null
+    - name: 宝可梦特别篇
+      slug: null
+  id: interview-famitsu-2024-project-voltage-deco27
+  observations: []
 2024-02-02-corporate-topic-12-pokemon-go-asakusa-official-routes:
   facets:
     people: []
@@ -54582,6 +58605,27 @@
   - anchor: 14
     seg: 13
     text: 町田毕业于综合大学工学部设计学科，入职后最初被分配到商品部
+2024-02-16-interview-pokemonryuoh-2024-ishihara-fujii-sota:
+  facets:
+    people:
+    - name: 藤井聪太
+      role: speaker
+    - name: 石原恒和
+      role: speaker
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+    - name: 宝可梦大集结
+      slug: null
+  id: interview-pokemonryuoh-2024-ishihara-fujii-sota
+  observations: []
 2024-02-29-corporate-topic-13-pokemon-concierge-stop-motion-craft:
   facets:
     people:
@@ -54617,6 +58661,29 @@
   - anchor: 5
     seg: 4
     text: 制作团队请来以《多摩君》闻名的dwarf studios
+2024-03-07-interview-johtotimes-2024-dave-hillenbrand-pokemon-usa:
+  facets:
+    people:
+    - name: Dave Hillenbrand
+      role: speaker
+      slug: dave-hillenbrand
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 巨钳螳螂
+      ndex: 212
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦竞技场
+      slug: stadium
+    - name: 宝可梦 水晶版
+      slug: crystal
+    - name: Pokémon GO
+      slug: null
+  id: interview-johtotimes-2024-dave-hillenbrand-pokemon-usa
+  observations: []
 2024-03-13-interview-famitsu-2024-project-voltage-planners-part2:
   facets:
     people:
@@ -54664,6 +58731,52 @@
       slug: null
   id: interview-famitsu-2024-project-voltage-planners-part2
   observations: []
+2024-03-22-interview-cgworld-2024-brave-asagi-3dcg-part1:
+  facets:
+    people:
+    - name: 川崎崇由
+      role: mentioned
+    - name: 高桥峻
+      role: mentioned
+    - name: 矢伏勇贵
+      role: mentioned
+    - name: 谷﨑咲织
+      role: mentioned
+    - name: 芦田徳之
+      role: mentioned
+    - name: 髙尾克己
+      role: mentioned
+    - name: 由利聪
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 新叶喵
+      ndex: 906
+    works:
+    - name: 宝可梦 地平线
+      slug: null
+  id: interview-cgworld-2024-brave-asagi-3dcg-part1
+  observations: []
+2024-03-22-interview-cgworld-2024-brave-asagi-3dcg-part2:
+  facets:
+    people:
+    - name: 矢伏勇贵
+      role: speaker
+    - name: 川崎崇由
+      role: mentioned
+    - name: 高桥峻
+      role: mentioned
+    - name: 谷﨑咲织
+      role: mentioned
+    - name: 芦田徳之
+      role: mentioned
+    - name: 髙尾克己
+      role: mentioned
+    places: []
+    pokemon: []
+    works: []
+  id: interview-cgworld-2024-brave-asagi-3dcg-part2
+  observations: []
 2024-03-29-corporate-topic-14-toyota-miraidon-project-future-mobility:
   facets:
     people: []
@@ -54698,6 +58811,143 @@
     title: AI让观战更精彩
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-15-pokemon-battle-scope-ai-esports/
     why: Topics第15篇，紧接本篇第14篇的系列下一篇
+2024-04-03-interview-jff-2024-masafumi-mima-pokemon-sound-director:
+  facets:
+    people:
+    - name: 三间雅文
+      role: mentioned
+      slug: san-jian-ya-wen
+    - name: 鹿岛由衣
+      role: mentioned
+      slug: lu-dao-you-yi
+    - name: 明田川进
+      role: mentioned
+      slug: ming-tian-chuan-jin
+    - name: 斯波重治
+      role: mentioned
+      slug: si-bo-zhong-zhi
+    - name: 松浦典良
+      role: mentioned
+      slug: song-pu-dian-liang
+    - name: 本田保则
+      role: mentioned
+      slug: ben-tian-bao-ze
+    - name: 河森正治
+      role: mentioned
+      slug: he-sen-zheng-zhi
+    - name: 今敏
+      role: mentioned
+      slug: jin-min
+    - name: 林祐一郎
+      role: mentioned
+      slug: lin-you-yi-lang
+    - name: 荒木哲郎
+      role: mentioned
+      slug: huang-mu-zhe-lang
+    - name: 井上雄彦
+      role: mentioned
+      slug: jing-shang-xiong-yan
+    - name: 浦泽直树
+      role: mentioned
+      slug: pu-ze-zhi-shu
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 进击的巨人
+      slug: null
+    - name: 风之谷
+      slug: null
+    - name: 天空之城
+      slug: null
+    - name: 机动战士高达
+      slug: null
+    - name: 艾尔玛的冒险
+      slug: null
+    - name: 龙珠超
+      slug: null
+    - name: 樱桃小丸子
+      slug: null
+    - name: 蓝宝石王子
+      slug: null
+    - name: 阿基拉
+      slug: null
+    - name: 超时空要塞 Plus
+      slug: null
+    - name: 钢之炼金术师
+      slug: null
+    - name: 未麻的部屋
+      slug: null
+    - name: 千年女优
+      slug: null
+    - name: 红辣椒
+      slug: null
+    - name: THE FIRST SLAM DUNK
+      slug: null
+    - name: 勇者斗恶龙
+      slug: null
+    - name: PLUTO 冥王
+      slug: null
+    - name: 铁臂阿童木
+      slug: null
+  id: interview-jff-2024-masafumi-mima-pokemon-sound-director
+  observations: []
+2024-04-20-interview-mikiki-2024-hirokazu-tanaka-more-lost-tapes:
+  facets:
+    people:
+    - name: 田中宏和
+      role: speaker
+      slug: tanaka-hirokazu
+    - name: 佐藤優介
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 目标是宝可梦大师
+      slug: null
+    - name: More Lost Tapes
+      slug: null
+    - name: Lost Tapes
+      slug: null
+    - name: MOTHER
+      slug: null
+    - name: Dr. Mario
+      slug: null
+  id: interview-mikiki-2024-hirokazu-tanaka-more-lost-tapes
+  observations: []
+2024-04-25-interview-johtotimes-2024-nick-roberts-pokemon-world-magazine:
+  facets:
+    people:
+    - name: Nick Roberts
+      role: speaker
+      slug: nick-roberts
+    - name: Joe Merrick
+      role: mentioned
+      slug: joe-merrick
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 帝牙卢卡
+      ndex: 483
+    - name: 帕路奇亚
+      ndex: 484
+    - name: 达克莱伊
+      ndex: 491
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 黑·白
+      slug: black-white
+    - name: Pokémon World
+      slug: null
+    - name: Pocket World
+      slug: null
+    - name: Serebii.net
+      slug: null
+  id: interview-johtotimes-2024-nick-roberts-pokemon-world-magazine
+  observations: []
 2024-04-30-corporate-topic-15-pokemon-battle-scope-ai-esports:
   facets:
     people: []
@@ -54718,6 +58968,49 @@
   - anchor: 11
     seg: 10
     text: 击中要害约4%概率增加伤害，另有麻痹、毒、灼伤、睡眠等状态异常
+2024-05-09-interview-johtotimes-2024-tsukasa-hosono-snap-charmander:
+  facets:
+    people:
+    - name: 细野司
+      role: speaker
+      slug: xi-ye-si
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 小火龙
+      ndex: 4
+    - name: 杰尼龟
+      ndex: 7
+    - name: 皮卡丘
+      ndex: 25
+    - name: 穿山王
+      ndex: 28
+    - name: 瓦斯弹
+      ndex: 109
+    - name: 吉利蛋
+      ndex: 113
+    - name: 多边兽
+      ndex: 137
+    - name: 急冻鸟
+      ndex: 144
+    - name: 润水鸭
+      ndex: 912
+    works:
+    - name: 宝可梦随乐拍
+      slug: snap
+    - name: New 宝可梦随乐拍
+      slug: new-pokemon-snap
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 超梦的逆袭
+      slug: null
+    - name: 64 马力欧竞技场
+      slug: null
+    - name: 宝可梦竞技场 2
+      slug: null
+  id: interview-johtotimes-2024-tsukasa-hosono-snap-charmander
+  observations: []
 2024-05-10-corporate-topic-16-pokemon-kyo-gashi-shichijo-kanshundo:
   facets:
     people: []
@@ -54828,6 +59121,52 @@
     title: 皮卡丘头盔送到能登
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-17-noto-earthquake-pikachu-kabuto-children-support/
     why: Topics第17篇，本篇为第18篇，前后相邻
+2024-06-06-interview-johtotimes-2024-tim-street-pokemon-official-magazine:
+  facets:
+    people:
+    - name: Tim Street
+      role: speaker
+      slug: tim-street
+    - name: Dave McComb
+      role: mentioned
+      slug: dave-mccomb
+    - name: Andy McVittie
+      role: mentioned
+      slug: andy-mcvittie
+    - name: Alan Morrison
+      role: mentioned
+      slug: alan-morrison
+    places: []
+    pokemon:
+    - name: 妙蛙种子
+      ndex: 1
+    - name: 皮卡丘
+      ndex: 25
+    - name: 基拉祈
+      ndex: 385
+    - name: 代欧奇希斯
+      ndex: 386
+    works:
+    - name: 宝可梦 红·蓝
+      slug: red-blue
+    - name: 宝可梦 水晶版
+      slug: crystal
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: 宝可梦 火红·叶绿
+      slug: firered-leafgreen
+    - name: 宝可梦冲刺赛
+      slug: dash
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 七夜的许愿星 基拉祈
+      slug: null
+    - name: Pokémon Official Magazine
+      slug: null
+    - name: Nintendo Official Magazine
+      slug: null
+  id: interview-johtotimes-2024-tim-street-pokemon-official-magazine
+  observations: []
 2024-06-14-corporate-topic-19-shibuya-tsutaya-pokemon-card-lounge:
   facets:
     people: []
@@ -55059,6 +59398,58 @@
   - anchor: 11
     seg: 10
     text: 暴鲤龙首次登场，由3名表演者配合创造动感动作
+2024-08-01-interview-nerima-2024-tomioka-atsuhiro-part1:
+  facets:
+    people:
+    - name: 富冈淳广
+      role: mentioned
+      slug: fu-gang-chun-guang
+    - name: 松本梨香
+      role: mentioned
+      slug: matsumoto-rica
+    - name: 樋口达人
+      role: mentioned
+      slug: tong-kou-da-ren
+    - name: 山口宏
+      role: mentioned
+      slug: shan-kou-hong
+    - name: 森地夏美
+      role: mentioned
+      slug: sen-di-xia-mei
+    - name: 古怒田健志
+      role: mentioned
+      slug: gu-nu-tian-jian-zhi
+    - name: 冢田英明
+      role: mentioned
+      slug: zhong-tian-ying-ming
+    - name: 久慈丽人
+      role: mentioned
+      slug: jiu-ci-li-ren
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 阿尔宙斯
+      ndex: 493
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 爆上战队奔奔者
+      slug: null
+    - name: 闪电十一人
+      slug: null
+    - name: 风都侦探
+      slug: null
+    - name: 假面骑士W
+      slug: null
+    - name: 手机搜查官7
+      slug: null
+  id: interview-nerima-2024-tomioka-atsuhiro-part1
+  observations: []
 2024-08-15-corporate-topic-23-nousaku-tin-casting-craftsmanship:
   facets:
     people: []
@@ -55091,6 +59482,87 @@
   - anchor: 18
     seg: 17
     text: 两家公司反复沟通，制作周期长达约一年
+2024-08-15-interview-johtotimes-2024-carol-monahan-wotc:
+  facets:
+    people:
+    - name: Carol Monahan
+      role: speaker
+      slug: carol-monahan
+    - name: 彼得·阿德基森
+      role: mentioned
+      slug: bi-de-a-de-ji-sen
+    - name: James Ernest
+      role: mentioned
+      slug: james-ernest
+    - name: Rich Fukutaki
+      role: mentioned
+      slug: rich-fukutaki
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    - name: 水箭龟
+      ndex: 9
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 万智牌
+      slug: null
+  id: interview-johtotimes-2024-carol-monahan-wotc
+  observations: []
+2024-08-15-interview-pen-online-2024-pokemon-fossil-museum:
+  facets:
+    people:
+    - name: 相场大佑
+      role: mentioned
+      slug: aiba-daisuke
+    - name: 有贺等
+      role: mentioned
+      slug: you-he-deng
+    - name: 服部悦哉
+      role: mentioned
+      slug: fu-bu-yue-zai
+    places:
+    - id: venue_22a2d60d7e
+      name: 三笠市立博物馆
+      world: real
+    - id: venue_ed45f4c724
+      name: 国立科学博物馆
+      world: real
+    - id: venue_193c170704
+      name: 岐阜县博物馆
+      world: real
+    - id: venue_aa3c2a757e
+      name: 群马县立自然史博物馆
+      world: real
+    - id: venue_213163c9ca
+      name: 御船町恐龙博物馆
+      world: real
+    - id: venue_1266aa718c
+      name: 丰桥市自然史博物馆
+      world: real
+    pokemon:
+    - name: 化石翼龙
+      ndex: 142
+    - name: 盾甲龙
+      ndex: 410
+    - name: 护城龙
+      ndex: 411
+    - name: 始祖大鸟
+      ndex: 567
+    - name: 怪颚龙
+      ndex: 697
+    - name: 冰雪巨龙
+      ndex: 699
+    works:
+    - name: 宝可梦化石博物馆
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-pen-online-2024-pokemon-fossil-museum
+  observations: []
 2024-08-15-ptcg-wcs-2024-virtual-prep:
   facets:
     people: []
@@ -55161,6 +59633,36 @@
     works: []
   id: ptcg-wcs-2024-virtual-prep
   observations: []
+2024-08-21-interview-vghf-2024-ep126-gail-tilden-transcript:
+  facets:
+    people:
+    - name: 弗兰克·西法尔迪
+      role: speaker
+    - name: 盖尔·提尔登
+      role: speaker
+    - name: 霍华德·菲利普斯
+      role: mentioned
+    places: []
+    pokemon:
+    - name: 小火龙
+      ndex: 4
+    - name: 火恐龙
+      ndex: 5
+    - name: 喷火龙
+      ndex: 6
+    - name: 皮卡丘
+      ndex: 25
+    - name: 时拉比
+      ndex: 251
+    works:
+    - name: 马力欧的水泥工厂
+      slug: null
+    - name: 雷达scope
+      slug: null
+    - name: 天空skipper
+      slug: null
+  id: interview-vghf-2024-ep126-gail-tilden-transcript
+  observations: []
 2024-08-28-corporate-topic-24-pokemon-unite-koshien-high-school-esports:
   facets:
     people: []
@@ -55179,6 +59681,61 @@
   - anchor: 4
     seg: 3
     text: 《Pokémon UNITE》全球下载量已突破1亿5000万次
+2024-08-30-interview-nerima-2024-tomioka-atsuhiro-part2:
+  facets:
+    people:
+    - name: 富冈淳广
+      role: mentioned
+      slug: fu-gang-chun-guang
+    - name: 汤山邦彦
+      role: mentioned
+      slug: yuyama-kunihiko
+    - name: 松田悟志
+      role: mentioned
+      slug: song-tian-wu-zhi
+    - name: 福岛幸典
+      role: mentioned
+      slug: fu-dao-xing-dian
+    - name: 神山修一
+      role: mentioned
+      slug: shen-shan-xiu-yi
+    - name: 三池崇史
+      role: mentioned
+      slug: san-chi-chong-shi
+    - name: 庵野秀明
+      role: mentioned
+      slug: an-ye-xiu-ming
+    - name: 井内悠阳
+      role: mentioned
+      slug: jing-nei-you-yang
+    - name: 宫泽佑
+      role: mentioned
+      slug: gong-ze-you
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 阿尔宙斯
+      ndex: 493
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 宝可梦 钻石·珍珠
+      slug: diamond-pearl
+    - name: 宝可梦 X·Y
+      slug: x-y
+    - name: 目标是宝可梦大师
+      slug: null
+    - name: 爆上战队奔奔者
+      slug: null
+    - name: 手机搜查官7
+      slug: null
+    - name: 闪电十一人
+      slug: null
+    - name: 纸箱战机
+      slug: null
+  id: interview-nerima-2024-tomioka-atsuhiro-part2
+  observations: []
 2024-09-25-corporate-topic-25-shima-spain-village-paldea-crossover:
   facets:
     people: []
@@ -55366,6 +59923,47 @@
     text: 文章开头写明故事将从水脉图书馆一路讲到百代市
   - seg: 5
     text: 作者称本文三年前LA发售时就起了稿，无需借助泄露线索
+2024-11-14-interview-hillslife-2024-ishihara-pokemon-craftsmanship:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - name: 唐泽昌宏
+      role: mentioned
+    - name: 中里隆
+      role: mentioned
+    - name: 吉田泰一郎
+      role: mentioned
+    - name: 满田晴穗
+      role: mentioned
+    - name: 池本一三
+      role: mentioned
+    places:
+    - id: venue_ea32e0a339
+      name: 国立工艺馆
+      world: real
+    - id: venue_7b8b1e88a1
+      name: 七条甘春堂
+      world: real
+    pokemon:
+    - name: 暴鲤龙
+      ndex: 130
+    - name: 水伊布
+      ndex: 134
+    - name: 雷伊布
+      ndex: 135
+    - name: 火伊布
+      ndex: 136
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 剑·盾
+      slug: sword-shield
+    - name: Pokémon GO
+      slug: null
+  id: interview-hillslife-2024-ishihara-pokemon-craftsmanship
+  observations: []
 2024-11-20-interview-famitsu-pokemon-sleep-1st-anniversary-utsunomiya-nakahata:
   facets:
     people:
@@ -55557,6 +60155,25 @@
     text: 站点已开源，仓库地址为 github.com/Asimov2144/pokeamice
   - seg: 0
     text: 背景图随机方案取自已逝去的宝衬衫项目壁纸图库
+2024-12-14-interview-famitsu-2024-tcg-pocket-hanawa:
+  facets:
+    people:
+    - name: 塙谅介
+      role: speaker
+      slug: que-liang-jie
+    places: []
+    pokemon:
+    - name: 拉普拉斯
+      ndex: 131
+    works:
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦卡牌 Pocket
+      slug: null
+  id: interview-famitsu-2024-tcg-pocket-hanawa
+  observations: []
 2024-12-17-corporate-topic-29-pokemon-stand-vending-machines:
   facets:
     people: []
@@ -55585,6 +60202,38 @@
     text: 点开卡图后可发现静态链接格式，如151 001
   - seg: 7
     text: 脚本用for i in range(1,151)循环，zfill(3)补零
+2024-12-26-interview-johtotimes-2024-stuart-zagnit-professor-oak:
+  facets:
+    people:
+    - name: Stuart Zagnit
+      role: speaker
+      slug: stuart-zagnit
+    - name: Larry Juris
+      role: mentioned
+      slug: larry-juris
+    - name: Veronica Taylor
+      role: mentioned
+      slug: veronica-taylor
+    - name: Eric Stuart
+      role: mentioned
+      slug: eric-stuart
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 洛奇亚
+      ndex: 249
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: 宝可梦随乐拍
+      slug: snap
+    - name: 宝可梦益智联盟
+      slug: null
+    - name: 宝可梦 超级愿望
+      slug: null
+  id: interview-johtotimes-2024-stuart-zagnit-professor-oak
+  observations: []
 2024-12-27-corporate-topic-30-pokemon-india-cricket-festivals-expansion:
   facets:
     people:
@@ -55705,6 +60354,22 @@
     title: 打造终极宝可梦
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-gi-2019-going-big/
     why: 剑盾正式开发开始后大森与岩尾谈剑盾
+2025-01-30-interview-googleplay-2025-tcg-pocket-tsujikawa-nagaya:
+  facets:
+    people:
+    - name: 辻川亮
+      role: speaker
+    - name: 永谷聪
+      role: speaker
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-googleplay-2025-tcg-pocket-tsujikawa-nagaya
+  observations: []
 2025-01-31-corporate-topic-31-ana-in-flight-safety-video:
   facets:
     people: []
@@ -55735,6 +60400,48 @@
   - anchor: 12
     seg: 11
     text: 怪力因体型无法容纳经济舱座位，改在商务舱担任安装肩带
+2025-02-12-interview-osaka-u-2025-tsuda-akiko-part1:
+  facets:
+    people:
+    - name: 津田明子
+      role: mentioned
+      slug: jin-tian-ming-zi
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦本地应援 Acts
+      slug: null
+    - name: 宝可梦奇境
+      slug: null
+    - name: Pokémon Kids TV
+      slug: null
+  id: interview-osaka-u-2025-tsuda-akiko-part1
+  observations: []
+2025-02-12-interview-osaka-u-2025-tsuda-akiko-part2:
+  facets:
+    people:
+    - name: 津田明子
+      role: mentioned
+      slug: jin-tian-ming-zi
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 飞翔皮卡丘计划
+      slug: null
+    - name: Pikachu's Indonesia Journey
+      slug: null
+    - name: 宝可梦本地应援 Acts
+      slug: null
+    - name: 宝可梦奇境
+      slug: null
+  id: interview-osaka-u-2025-tsuda-akiko-part2
+  observations: []
 2025-02-20-corporate-topic-32-pokemon-kids-sports-project:
   facets:
     people:
@@ -55752,6 +60459,45 @@
     - name: 宝可梦 朱·紫
       slug: scarlet-violet
   id: corporate-topic-32-pokemon-kids-sports-project
+  observations: []
+2025-02-20-interview-ndw-2025-dragonite-and-the-postman-kimura-nana:
+  facets:
+    people:
+    - name: 木村拓
+      role: mentioned
+      slug: mu-cun-tuo
+    - name: 七健太郎
+      role: mentioned
+      slug: qi-jian-tai-lang
+    - name: 福本莉子
+      role: mentioned
+      slug: fu-ben-li-zi
+    - name: Evan Call
+      role: mentioned
+      slug: evan-call
+    - name: suis
+      role: mentioned
+      slug: suis
+    places: []
+    pokemon:
+    - name: 快龙
+      ndex: 149
+    - name: 盖欧卡
+      ndex: 382
+    - name: 来电汪
+      ndex: 835
+    - name: 呆火鳄
+      ndex: 909
+    - name: 土王
+      ndex: 980
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 快龙与邮差
+      slug: null
+    - name: 剧场版 宝可梦：超梦的逆袭
+      slug: null
+  id: interview-ndw-2025-dragonite-and-the-postman-kimura-nana
   observations: []
 2025-02-27-kanto-trip-game-freak-pilgrimage:
   facets:
@@ -55865,6 +60611,25 @@
       ndex: 682
     works: []
   id: za-pv2-frame-analysis
+  observations: []
+2025-03-05-interview-bbc-2025-ishihara-50-100-years:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: Pokémon LEGENDS Z-A
+      slug: legends-za
+    - name: Pokémon Champions
+      slug: champions
+    - name: Pokémon GO
+      slug: null
+  id: interview-bbc-2025-ishihara-50-100-years
   observations: []
 2025-03-14-corporate-topic-33-pokemon-shanghai-tcg-masters-china:
   facets:
@@ -56158,6 +60923,23 @@
   - anchor: 6
     seg: 5
     text: 福岛县吉利蛋公园以带来幸福（福）的吉利蛋为主题
+2025-06-18-interview-timetree-2025-chip-tanaka-sion:
+  facets:
+    people:
+    - name: 田中宏和
+      role: mentioned
+      slug: tanaka-hirokazu
+    - name: Sion
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 动画系列
+      slug: null
+    - name: MOTHER
+      slug: null
+  id: interview-timetree-2025-chip-tanaka-sion
+  observations: []
 2025-07-22-interview-yomiuri-2025-pokepark-kanto-masuda:
   facets:
     people:
@@ -56337,6 +61119,20 @@
   - anchor: 5
     seg: 4
     text: 活动配合韩国儿童节于2024年首次举办，今年是第二届
+2025-07-26-interview-4gamer-2025-cedec-tcg-pocket-dena:
+  facets:
+    people:
+    - name: 竹内爱
+      role: mentioned
+    - name: 今别府德尼斯幸生
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+  id: interview-4gamer-2025-cedec-tcg-pocket-dena
+  observations: []
 2025-08-04-interview-gamemakers-cedec-2025-ptcg-pocket-cards:
   facets:
     people:
@@ -56373,6 +61169,19 @@
   - anchor: 317
     seg: 316
     text: 项目初期用Maya工作流，引入Houdini后工时削减约60%
+2025-08-08-interview-dwc-2025-kosugi-pokemon-sleep-lecture:
+  facets:
+    people:
+    - name: 小杉要
+      role: mentioned
+      slug: xiao-shan-yao
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon Sleep
+      slug: sleep
+  id: interview-dwc-2025-kosugi-pokemon-sleep-lecture
+  observations: []
 2025-08-12-corporate-topic-41-pokemon-ecology-illustrated-book:
   facets:
     people:
@@ -56452,6 +61261,74 @@
       slug: friends
   id: source-wonderfy-pokemon-friends-roundtable
   observations: []
+2025-09-29-interview-otocoto-2025-ogawa-iku-pokemon-concierge:
+  facets:
+    people:
+    - name: 小川育
+      role: mentioned
+      slug: xiao-chuan-yu
+    - name: 池之边直子
+      role: mentioned
+      slug: chi-zhi-bian-zhi-zi
+    - name: 冈田由里子
+      role: mentioned
+      slug: gang-tian-you-li-zi
+    - name: Non
+      role: mentioned
+      slug: non
+    - name: 山下达郎
+      role: mentioned
+      slug: shan-xia-da-lang
+    - name: 竹内玛莉亚
+      role: mentioned
+      slug: zhu-nei-ma-li-ya
+    - name: 佐佐木尚绘
+      role: mentioned
+      slug: zuo-zuo-mu-shang-hui
+    - name: 菲鲁兹·蓝
+      role: mentioned
+      slug: fei-lu-zi-lan
+    - name: 奥野瑛太
+      role: mentioned
+      slug: ao-ye-ying-tai
+    - name: 竹村叔子
+      role: mentioned
+      slug: zhu-cun-shu-zi
+    - name: 町田启太
+      role: mentioned
+      slug: ting-tian-qi-tai
+    - name: 山路和弘
+      role: mentioned
+      slug: shan-lu-he-hong
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 可达鸭
+      ndex: 54
+    works:
+    - name: 宝可梦礼宾部
+      slug: null
+    - name: 轻松熊与游乐园
+      slug: null
+    - name: HIDARI
+      slug: null
+  id: interview-otocoto-2025-ogawa-iku-pokemon-concierge
+  observations: []
+2025-10-25-interview-dime-2025-tcg-pocket-tpc-creatures-dena:
+  facets:
+    people:
+    - name: 宝可梦公司制作人
+      role: speaker
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    works:
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+  id: interview-dime-2025-tcg-pocket-tpc-creatures-dena
+  observations: []
 2025-11-07-corporate-topic-44-pokemon-daisuki-club-20-years-history:
   facets:
     people: []
@@ -56498,6 +61375,55 @@
   - anchor: 11
     seg: 10
     text: 最盛时期会员数超过300万人
+2025-11-13-interview-famitsu-2025-pokemon-sleep-2nd-anniversary:
+  facets:
+    people:
+    - name: ファミ通
+      role: speaker
+    - name: 藤井亚未
+      role: speaker
+    - name: 宫原佑辅
+      role: speaker
+    - name: 小泽菜朋
+      role: speaker
+    - name: 高草真生
+      role: speaker
+    - name: 宇都宫崇人
+      role: mentioned
+      slug: utsunomiya-takato
+    places: []
+    pokemon:
+    - name: 嘟嘟利
+      ndex: 85
+    - name: 巨沼怪
+      ndex: 260
+    - name: 大颚蚁
+      ndex: 328
+    - name: 宝贝龙
+      ndex: 371
+    - name: 帕路奇亚
+      ndex: 484
+    - name: 克雷色利亚
+      ndex: 488
+    - name: 达克莱伊
+      ndex: 491
+    - name: 梦梦蚀
+      ndex: 518
+    - name: 石居蟹
+      ndex: 557
+    - name: 新叶喵
+      ndex: 906
+    works:
+    - name: Pokémon Sleep
+      slug: sleep
+    - name: 宝可梦 朱·紫
+      slug: scarlet-violet
+    - name: Pokémon Champions
+      slug: champions
+    - name: Pokémon HOME
+      slug: null
+  id: interview-famitsu-2025-pokemon-sleep-2nd-anniversary
+  observations: []
 2025-11-26-corporate-topic-45-ditto-cup-design-philosophy-yuka-morii:
   facets:
     people:
@@ -56520,6 +61446,38 @@
   - anchor: 24
     seg: 23
     text: 百变怪杯2025年5月发售后在社交网络引起巨大反响
+2025-11-27-interview-johtotimes-2025-carol-rogalski-wotc:
+  facets:
+    people:
+    - name: Carol Rogalski
+      role: speaker
+      slug: carol-rogalski
+    - name: Charlotte Stuyvenberg
+      role: mentioned
+      slug: charlotte-stuyvenberg
+    - name: Richard Garfield
+      role: mentioned
+      slug: richard-garfield
+    - name: 彼得·阿德基森
+      role: mentioned
+      slug: bi-de-a-de-ji-sen
+    - name: Sean Vanderdasson
+      role: mentioned
+      slug: sean-vanderdasson
+    - name: Rich Henry
+      role: mentioned
+      slug: rich-henry
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 万智牌
+      slug: null
+    - name: 龙与地下城
+      slug: null
+  id: interview-johtotimes-2025-carol-rogalski-wotc
+  observations: []
 2025-12-06-interview-creatures-recruit-card-management-cross-talk:
   facets:
     people:
@@ -56669,6 +61627,80 @@
   - anchor: 6
     seg: 5
     text: 在制造业起步，辞职去专门学校学CG，做家用机3DCG建模约8年
+2025-12-12-interview-4gamer-2025-app-store-awards-tcg-pocket:
+  facets:
+    people:
+    - name: 冈本康太
+      role: mentioned
+    - name: 辻川亮
+      role: mentioned
+    - name: 齐藤春
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-4gamer-2025-app-store-awards-tcg-pocket
+  observations: []
+2025-12-18-interview-johtotimes-2025-gail-tilden:
+  facets:
+    people:
+    - name: 盖尔·提尔登
+      role: mentioned
+      slug: gai-er-ti-er-deng
+    - name: 田尻智
+      role: mentioned
+      slug: tajiri-satoshi
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    - kind: staff
+      name: Hiro Nakamura (NOA)
+      role: mentioned
+      slug: nakamura-hiro-noa
+    - name: Chris Maple
+      role: mentioned
+      slug: chris-maple
+    - name: Norman Grossfeld
+      role: mentioned
+      slug: norman-grossfeld
+    - name: Al Kahn
+      role: mentioned
+      slug: al-kahn
+    - kind: staff
+      name: 大久保賢司
+      role: mentioned
+      slug: okubo-kenji
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 蚊香蝌蚪
+      ndex: 60
+    - name: 蚊香君
+      ndex: 61
+    - name: 蚊香泳士
+      ndex: 62
+    - name: 多边兽
+      ndex: 137
+    works:
+    - name: 宝可梦 红·蓝
+      slug: red-blue
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: Pokémon GO
+      slug: null
+    - name: Pokémon Live!
+      slug: null
+  id: interview-johtotimes-2025-gail-tilden
+  observations: []
 2025-12-24-corporate-topic-46-pokemon-center-original-goods-philosophy:
   facets:
     people: []
@@ -56693,6 +61725,32 @@
   - anchor: 4
     seg: 3
     text: 原创周边在宝可梦中心、宝可梦商店等直营店销售
+2026-01-01-interview-tpc-recruit-top-message-ishihara:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon: []
+    works: []
+  id: interview-tpc-recruit-top-message-ishihara
+  observations: []
+2026-01-20-interview-inside-2026-ishihara-nyga-legend-award:
+  facets:
+    people:
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 宝可梦 蓝
+      slug: blue-jp
+  id: interview-inside-2026-ishihara-nyga-legend-award
+  observations: []
 2026-01-23-corporate-topic-47-pokemon-observatory-naoj-astronomy:
   facets:
     people: []
@@ -56735,6 +61793,36 @@
     title: 宝可梦与童子军的自然体验
     url: /%E5%AE%98%E6%96%B9%E6%A1%A3%E6%A1%88/%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93/corporate-topic-51-boy-scouts-nature-pokemon-trainer-program/
     why: 同属My First Pokémon项目系列特展与活动
+2026-01-29-interview-cgworld-2026-brave-asagi-3dcg-part3:
+  facets:
+    people:
+    - name: 川崎崇由
+      role: mentioned
+      slug: chuan-qi-chong-you
+    - name: 高桥峻
+      role: mentioned
+      slug: gao-qiao-jun
+    - name: 矢伏勇贵
+      role: mentioned
+      slug: shi-fu-yong-gui
+    - name: 谷﨑咲织
+      role: mentioned
+      slug: gu-xiao-zhi
+    - name: 芦田德之
+      role: mentioned
+      slug: lu-tian-de-zhi-2
+    - name: 髙尾克己
+      role: mentioned
+      slug: gao-wei-ke-ji
+    places: []
+    pokemon:
+    - name: 喷火龙
+      ndex: 6
+    works:
+    - name: 宝可梦 地平线
+      slug: null
+  id: interview-cgworld-2026-brave-asagi-3dcg-part3
+  observations: []
 2026-01-31-interview-inside-2026-pokepark-kanto-ohno-tatsuya:
   facets:
     people:
@@ -56813,6 +61901,52 @@
   - anchor: 25
     seg: 24
     text: 上线1个月下载量突破100万，支持9种语言
+2026-02-15-interview-creatures-recruit-card-game-designer-qa-is:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-creatures-recruit-card-game-designer-qa-is
+  observations: []
+2026-02-15-interview-creatures-recruit-card-game-designer-sy:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+  id: interview-creatures-recruit-card-game-designer-sy
+  observations: []
+2026-02-15-interview-creatures-recruit-card-graphic-design-oh:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+  id: interview-creatures-recruit-card-graphic-design-oh
+  observations: []
+2026-02-15-interview-creatures-recruit-card-graphic-designer-nu:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-creatures-recruit-card-graphic-designer-nu
+  observations: []
 2026-02-15-interview-creatures-recruit-card-illustration-kr:
   facets:
     people: []
@@ -56822,6 +61956,72 @@
     - name: 宝可梦集换式卡牌游戏
       slug: null
   id: interview-creatures-recruit-card-illustration-kr
+  observations: []
+2026-02-15-interview-creatures-recruit-card-illustration-sy:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 茸茸羊
+      ndex: 180
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 金·银
+      slug: gold-silver
+  id: interview-creatures-recruit-card-illustration-sy
+  observations: []
+2026-02-15-interview-creatures-recruit-card-pm-ns:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-creatures-recruit-card-pm-ns
+  observations: []
+2026-02-15-interview-creatures-recruit-card-pm-tm:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 逐电犬
+      ndex: 836
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-creatures-recruit-card-pm-tm
+  observations: []
+2026-02-15-interview-creatures-recruit-card-product-planner-sy:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-creatures-recruit-card-product-planner-sy
+  observations: []
+2026-02-15-interview-creatures-recruit-card-progress-sr:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 大牙狸
+      ndex: 399
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+  id: interview-creatures-recruit-card-progress-sr
   observations: []
 2026-02-15-interview-creatures-recruit-card-project-planner-mm:
   facets:
@@ -56857,6 +62057,38 @@
   - anchor: 3
     seg: 2
     text: 入职后培训从动画基础教起，现负责为宝可梦添加动作
+2026-02-15-interview-creatures-recruit-cg-animator-oy:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works: []
+  id: interview-creatures-recruit-cg-animator-oy
+  observations: []
+2026-02-15-interview-creatures-recruit-cg-character-modeler-os:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works: []
+  id: interview-creatures-recruit-cg-character-modeler-os
+  observations: []
+2026-02-15-interview-creatures-recruit-cg-uiux-designer-nj:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works: []
+  id: interview-creatures-recruit-cg-uiux-designer-nj
+  observations: []
+2026-02-15-interview-creatures-recruit-cg-vfx-designer-bj:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works: []
+  id: interview-creatures-recruit-cg-vfx-designer-bj
+  observations: []
 2026-02-15-interview-creatures-recruit-digital-newgrad-crosstalk:
   facets:
     people:
@@ -56879,6 +62111,170 @@
       slug: yellow
   id: interview-creatures-recruit-digital-newgrad-crosstalk
   observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-animator-kr:
+  facets:
+    people: []
+    places:
+    - name: 宝可梦乐园
+      what: 期间限定的主题乐园
+      world: real
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 宝可梦Ga-Olé
+      slug: null
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 宝可梦 究极之日·究极之月
+      slug: usum
+    - name: 宝可梦对战革命
+      slug: battle-revolution
+    - name: 宝可梦明耀之星
+      slug: null
+    - name: 宝可梦乐园Wii：皮卡丘的大冒险
+      slug: null
+  id: interview-creatures-recruit-digitalgame-animator-kr
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-game-designer-st:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 宝可梦 火红·叶绿
+      slug: firered-leafgreen
+    - name: MOTHER
+      slug: null
+  id: interview-creatures-recruit-digitalgame-game-designer-st
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-game-designer-yy:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 宝可梦 金·银
+      slug: gold-silver
+    - name: Pokémon GO
+      slug: null
+    - name: 名侦探皮卡丘 闪电回归
+      slug: null
+  id: interview-creatures-recruit-digitalgame-game-designer-yy
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-pm-hy:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works:
+    - name: 大家的声音！皮卡丘
+      slug: hey-you-pikachu
+    - name: 宝可梦冲刺赛
+      slug: dash
+    - name: 大家的宝可梦牧场
+      slug: my-pokemon-ranch
+    - name: 宝可梦乱战
+      slug: rumble
+    - name: 宝可梦频道 ～与皮卡丘在一起！～
+      slug: null
+  id: interview-creatures-recruit-digitalgame-pm-hy
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-pm-sm:
+  facets:
+    people: []
+    places:
+    - name: 宝可梦乐园
+      what: 期间限定的主题乐园
+      world: real
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 黑鲁加
+      ndex: 229
+    - name: 洛奇亚
+      ndex: 249
+    works:
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦XD 暗之旋风 黑暗洛奇亚
+      slug: xd
+    - name: 宝可梦乐园Wii：皮卡丘的大冒险
+      slug: null
+    - name: 宝可梦乐园2：超越世界
+      slug: null
+  id: interview-creatures-recruit-digitalgame-pm-sm
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-programmer-kk:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 顽皮雷弹
+      ndex: 101
+    works:
+    - name: 名侦探皮卡丘
+      slug: detective-pikachu
+    - name: 宝可梦 红·绿
+      slug: red-green
+    - name: 名侦探皮卡丘 闪电回归
+      slug: null
+  id: interview-creatures-recruit-digitalgame-programmer-kk
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-programmer-kt:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works: []
+  id: interview-creatures-recruit-digitalgame-programmer-kt
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-programmer-sh:
+  facets:
+    people: []
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    works: []
+  id: interview-creatures-recruit-digitalgame-programmer-sh
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-ta-uk:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红宝石·蓝宝石
+      slug: ruby-sapphire
+    - name: Pokémon GO
+      slug: null
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-creatures-recruit-digitalgame-ta-uk
+  observations: []
+2026-02-15-interview-creatures-recruit-digitalgame-technical-artist-ss:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works: []
+  id: interview-creatures-recruit-digitalgame-technical-artist-ss
+  observations: []
 2026-02-15-interview-creatures-recruit-management-crosstalk:
   facets:
     people: []
@@ -56886,6 +62282,18 @@
     pokemon: []
     works: []
   id: interview-creatures-recruit-management-crosstalk
+  observations: []
+2026-02-15-interview-creatures-recruit-pokepoke-illustration-director-ha:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-creatures-recruit-pokepoke-illustration-director-ha
   observations: []
 2026-02-15-interview-creatures-recruit-pokepoke-product-planner:
   facets:
@@ -56911,6 +62319,60 @@
   - anchor: 6
     seg: 5
     text: 2021年入职，现为副经理并承担团队管理
+2026-02-15-interview-creatures-recruit-staff-general-affairs-ym:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 金·银
+      slug: gold-silver
+  id: interview-creatures-recruit-staff-general-affairs-ym
+  observations: []
+2026-02-15-interview-creatures-recruit-staff-hr-ka:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-creatures-recruit-staff-hr-ka
+  observations: []
+2026-02-15-interview-creatures-recruit-staff-it-mk:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 红·绿
+      slug: red-green
+  id: interview-creatures-recruit-staff-it-mk
+  observations: []
+2026-02-15-interview-creatures-recruit-staff-it-nn:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works: []
+  id: interview-creatures-recruit-staff-it-nn
+  observations: []
+2026-02-15-interview-creatures-recruit-workstyle-crosstalk:
+  facets:
+    people:
+    - name: H.A.
+      role: speaker
+    - name: K.Y.
+      role: speaker
+    - name: S.H.
+      role: speaker
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏
+      slug: null
+  id: interview-creatures-recruit-workstyle-crosstalk
+  observations: []
 2026-02-16-corporate-topic-49-line-stickers-unique-cuteness:
   facets:
     people: []
@@ -57321,6 +62783,84 @@
     title: 星野正昭谈手机版与PJCS
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-famitsu-2026-champions-hoshino-2/
     why: 同由星野正昭谈《Pokémon Champions》手机版与PJCS运营
+2026-03-25-interview-gamesradar-2026-champions-hoshino:
+  facets:
+    people:
+    - kind: staff
+      name: 星野正昭
+      role: mentioned
+      slug: hoshino-masaaki
+    - name: 森本茂树
+      role: mentioned
+      slug: morimoto-shigeki
+    places: []
+    pokemon:
+    - name: 阿尔宙斯
+      ndex: 493
+    works:
+    - name: Pokémon Champions
+      slug: champions
+    - name: 宝可梦竞技场
+      slug: stadium
+    - name: Pokémon LEGENDS Z-A
+      slug: legends-za
+    - name: 宝可梦传说 阿尔宙斯
+      slug: legends-arceus
+  id: interview-gamesradar-2026-champions-hoshino
+  observations: []
+2026-03-25-interview-hypebeast-2026-champions-hoshino:
+  facets:
+    people:
+    - kind: staff
+      name: 星野正昭
+      role: speaker
+      slug: hoshino-masaaki
+    - name: 森本茂树
+      role: mentioned
+      slug: morimoto-shigeki
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon Champions
+      slug: champions
+    - name: Pokémon LEGENDS Z-A
+      slug: legends-za
+    - name: 宝可梦大集结
+      slug: null
+    - name: 宝可梦 风与波
+      slug: null
+  id: interview-hypebeast-2026-champions-hoshino
+  observations: []
+2026-03-25-interview-vgc-2026-champions-hoshino:
+  facets:
+    people:
+    - kind: staff
+      name: 星野正昭
+      role: mentioned
+      slug: hoshino-masaaki
+    - name: 森本茂树
+      role: mentioned
+      slug: morimoto-shigeki
+    - name: 石原恒和
+      role: mentioned
+      slug: ishihara-tsunekazu
+    places: []
+    pokemon:
+    - name: 皮卡丘
+      ndex: 25
+    - name: 仆刀将军
+      ndex: 983
+    works:
+    - name: Pokémon Champions
+      slug: champions
+    - name: 宝可拳 POKKÉN TOURNAMENT
+      slug: pokken-tournament
+    - name: 宝可梦大集结
+      slug: null
+    - name: 宝可梦竞技场
+      slug: stadium
+  id: interview-vgc-2026-champions-hoshino
+  observations: []
 2026-03-26-interview-sankei-ishihara-pokemon-30th:
   facets:
     people:
@@ -58249,6 +63789,16 @@
     title: 密阿雷市如何被画出来
     url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E7%BF%BB%E8%AF%91/%E8%AE%BF%E8%B0%88%E6%95%B4%E7%90%86/interview-cgworld-2026-cedec-pkmnza/
     why: 同为CEDEC2026《Z-A》渲染讲演报道
+2026-07-22-interview-cedil-2026-tcg-pocket-card-logic:
+  facets:
+    people: []
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦集换式卡牌游戏 Pocket
+      slug: trading-card-game-pocket
+  id: interview-cedil-2026-tcg-pocket-card-logic
+  observations: []
 2026-07-22-interview-denfami-2026-cedec-battle:
   facets:
     people:
@@ -59101,6 +64651,20 @@
       slug: null
   id: interview-dengeki-30th-ep15-2014-2016-oras-go-sm
   observations: []
+2026-08-31-interview-screenrant-2026-champions-hoshino:
+  facets:
+    people:
+    - kind: staff
+      name: 星野正昭
+      role: mentioned
+      slug: hoshino-masaaki
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon Champions
+      slug: champions
+  id: interview-screenrant-2026-champions-hoshino
+  observations: []
 2026-09-01-corporate-topic-54-noto-goita-traditional-game-revival:
   facets:
     people: []
@@ -59128,6 +64692,23 @@
   - anchor: 19
     seg: 18
     text: 为确定棋子尺寸厚度形状，反复做了30种左右试制品
+2026-09-14-interview-oricon-2026-pokemon-sleep-pokeball-hotel:
+  facets:
+    people:
+    - name: 小杉要
+      role: mentioned
+      slug: xiao-shan-yao
+    - name: 饭冢英治
+      role: mentioned
+    - name: 上野裕理
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon Sleep
+      slug: sleep
+  id: interview-oricon-2026-pokemon-sleep-pokeball-hotel
+  observations: []
 2026-09-17-interview-cgworld-2026-cedec-pkmnza:
   facets:
     people:
@@ -59544,6 +65125,20 @@
       slug: pokopia
   id: corporate-topic-55-pokemon-pokopia-relaxed-daily-life
   observations: []
+2026-10-22-interview-automaton-2026-gamefreak-narita-fluid-sim:
+  facets:
+    people:
+    - name: 成田史弥
+      role: mentioned
+    - name: 金井崇
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: 宝可梦 风与浪
+      slug: null
+  id: interview-automaton-2026-gamefreak-narita-fluid-sim
+  observations: []
 2026-11-02-interview-dengeki-30th-ep17-1996-2026-finale:
   facets:
     people: []
@@ -59623,6 +65218,21 @@
       ndex: 700
     works: []
   id: corporate-topic-56-noto-satoyama-pokemon-with-you-airport
+  observations: []
+2026-11-11-interview-hokudai-costep-2026-kosugi-pokemon-sleep:
+  facets:
+    people:
+    - name: 小杉要
+      role: mentioned
+      slug: xiao-shan-yao
+    - name: 柳泽正史
+      role: mentioned
+    places: []
+    pokemon: []
+    works:
+    - name: Pokémon Sleep
+      slug: sleep
+  id: interview-hokudai-costep-2026-kosugi-pokemon-sleep
   observations: []
 2026-11-27-interview-markezine-2026-pokepark-kanto-experience-design:
   facets:

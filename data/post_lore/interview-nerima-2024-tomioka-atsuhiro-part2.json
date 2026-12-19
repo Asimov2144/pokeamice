@@ -1,0 +1,503 @@
+{
+ "id": "interview-nerima-2024-tomioka-atsuhiro-part2",
+ "stem": "2024-08-30-interview-nerima-2024-tomioka-atsuhiro-part2",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 64
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     41
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "阿尔宙斯",
+    "ndex": 493,
+    "seg": [
+     41
+    ],
+    "as": [
+     "阿尔宙斯"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 动画系列",
+    "slug": null,
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 钻石·珍珠",
+    "slug": "diamond-pearl",
+    "seg": [
+     41
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 X·Y",
+    "slug": "x-y",
+    "seg": [
+     41
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "目标是宝可梦大师",
+    "slug": null,
+    "seg": [
+     41
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "爆上战队奔奔者",
+    "slug": null,
+    "seg": [
+     4,
+     52,
+     53,
+     59,
+     61
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "手机搜查官7",
+    "slug": null,
+    "seg": [
+     1,
+     4,
+     5,
+     9,
+     10,
+     28
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "闪电十一人",
+    "slug": null,
+    "seg": [
+     4,
+     31,
+     42,
+     43
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "纸箱战机",
+    "slug": null,
+    "seg": [
+     4,
+     44,
+     45
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "富冈淳广",
+    "slug": "fu-gang-chun-guang",
+    "role": "mentioned",
+    "seg": [
+     29,
+     53
+    ]
+   },
+   {
+    "name": "汤山邦彦",
+    "slug": "yuyama-kunihiko",
+    "role": "mentioned",
+    "seg": [
+     29,
+     41
+    ]
+   },
+   {
+    "name": "松田悟志",
+    "slug": "song-tian-wu-zhi",
+    "role": "mentioned",
+    "seg": [
+     2,
+     29,
+     38,
+     39
+    ]
+   },
+   {
+    "name": "福岛幸典",
+    "slug": "fu-dao-xing-dian",
+    "role": "mentioned",
+    "seg": [
+     29,
+     30
+    ]
+   },
+   {
+    "name": "神山修一",
+    "slug": "shen-shan-xiu-yi",
+    "role": "mentioned",
+    "seg": [
+     29,
+     32
+    ]
+   },
+   {
+    "name": "三池崇史",
+    "slug": "san-chi-chong-shi",
+    "role": "mentioned",
+    "seg": [
+     5,
+     29,
+     56
+    ]
+   },
+   {
+    "name": "庵野秀明",
+    "slug": "an-ye-xiu-ming",
+    "role": "mentioned",
+    "seg": [
+     55
+    ]
+   },
+   {
+    "name": "井内悠阳",
+    "slug": "jing-nei-you-yang",
+    "role": "mentioned",
+    "seg": [
+     53,
+     59
+    ]
+   },
+   {
+    "name": "宫泽佑",
+    "slug": "gong-ze-you",
+    "role": "mentioned",
+    "seg": [
+     53,
+     61
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "level-design",
+    "name": "地图与关卡",
+    "facet": "system",
+    "seg": [
+     1,
+     2
+    ],
+    "as": [
+     "路线"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     1,
+     5,
+     8,
+     9,
+     13,
+     29
+    ],
+    "as": [
+     "编剧",
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     2,
+     9
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     5,
+     9,
+     10,
+     29,
+     31,
+     33
+    ],
+    "as": [
+     "分集",
+     "分镜",
+     "系列构成",
+     "动画剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     5
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "surprise",
+    "name": "惊喜与发现",
+    "facet": "design",
+    "seg": [
+     7
+    ],
+    "as": [
+     "吃惊"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     9,
+     29,
+     53
+    ],
+    "as": [
+     "声优",
+     "配音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "children",
+    "name": "儿童玩家",
+    "facet": "audience",
+    "seg": [
+     11,
+     57
+    ],
+    "as": [
+     "孩子们",
+     "儿童"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "difficulty",
+    "name": "难易度",
+    "facet": "system",
+    "seg": [
+     13
+    ],
+    "as": [
+     "难度"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     21
+    ],
+    "as": [
+     "画风"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "movie",
+    "name": "剧场版",
+    "facet": "franchise",
+    "seg": [
+     21,
+     25,
+     39,
+     49,
+     55,
+     63
+    ],
+    "as": [
+     "动画电影",
+     "剧场版"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     23,
+     25,
+     27,
+     31,
+     33,
+     35
+    ],
+    "as": [
+     "动画系列",
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     23,
+     27,
+     49,
+     51
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "media-mix",
+    "name": "媒体展开",
+    "facet": "business",
+    "seg": [
+     23,
+     27
+    ],
+    "as": [
+     "跨媒体"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "licensing",
+    "name": "版权与监修",
+    "facet": "business",
+    "seg": [
+     25
+    ],
+    "as": [
+     "版权"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     29
+    ],
+    "as": [
+     "携手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     31,
+     61
+    ],
+    "as": [
+     "交响",
+     "舞台剧"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "antagonist",
+    "name": "对手与反派",
+    "facet": "story",
+    "seg": [
+     41
+    ],
+    "as": [
+     "劲敌"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     45
+    ],
+    "as": [
+     "风靡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     47
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sequel",
+    "name": "续作",
+    "facet": "process",
+    "seg": [
+     63
+    ],
+    "as": [
+     "系列最新作"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

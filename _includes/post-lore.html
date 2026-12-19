@@ -90,8 +90,8 @@
     <div class="lore__row">
       <dt>宝可梦 <b>{{ lf.pokemon.size }}</b></dt>
       <dd>{%- for k in lf.pokemon limit: 18 -%}
-        <a href="{{ '/search/?q=' | append: k.name | uri_escape | relative_url }}" data-tip="全国图鉴 No.{{ k.ndex }}">{{ k.name }}</a>
-      {%- endfor -%}{%- if lf.pokemon.size > 18 -%}<span class="lore__more">另 {{ lf.pokemon.size | minus: 18 }} 只</span>{%- endif -%}</dd>
+        <a href="{{ '/pokemon/#ndex-' | append: k.ndex | relative_url }}" data-tip="全国图鉴 No.{{ k.ndex }} · 查看设计者与全站访谈提及">{{ k.name }}</a>
+      {%- endfor -%}{%- if lf.pokemon.size > 18 -%}<a class="lore__more" href="{{ '/pokemon/' | relative_url }}">另 {{ lf.pokemon.size | minus: 18 }} 只 →</a>{%- endif -%}</dd>
     </div>
     {%- endif -%}
     {%- if lore and lf.places.size > 0 -%}

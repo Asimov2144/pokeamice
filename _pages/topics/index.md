@@ -7,7 +7,7 @@ description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双�
 ---
 {%- assign ts = site.data.topics_site -%}
 {%- assign sum = ts.summary -%}
-<div class="tp-hub" data-pagefind-body>
+<div class="tp-hub" data-pagefind-body data-pagefind-filter="edition:zh">
   <header class="library__head tp-hero">
     <p class="library__eyebrow">Research Dossiers · 专题考证与概念索引</p>
     <h1 class="library__title">专题考证</h1>

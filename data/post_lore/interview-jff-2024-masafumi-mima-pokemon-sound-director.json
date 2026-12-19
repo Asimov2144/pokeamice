@@ -1,0 +1,570 @@
+{
+ "id": "interview-jff-2024-masafumi-mima-pokemon-sound-director",
+ "stem": "2024-04-03-interview-jff-2024-masafumi-mima-pokemon-sound-director",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 45
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     17,
+     18,
+     19
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "进击的巨人",
+    "slug": null,
+    "seg": [
+     0,
+     29,
+     30,
+     32,
+     40,
+     44
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "风之谷",
+    "slug": null,
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "天空之城",
+    "slug": null,
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "机动战士高达",
+    "slug": null,
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "艾尔玛的冒险",
+    "slug": null,
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "龙珠超",
+    "slug": null,
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "樱桃小丸子",
+    "slug": null,
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "蓝宝石王子",
+    "slug": null,
+    "seg": [
+     10
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "阿基拉",
+    "slug": null,
+    "seg": [
+     10
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "超时空要塞 Plus",
+    "slug": null,
+    "seg": [
+     14
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "钢之炼金术师",
+    "slug": null,
+    "seg": [
+     16
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "未麻的部屋",
+    "slug": null,
+    "seg": [
+     22,
+     44
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "千年女优",
+    "slug": null,
+    "seg": [
+     25
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "红辣椒",
+    "slug": null,
+    "seg": [
+     27,
+     30
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "THE FIRST SLAM DUNK",
+    "slug": null,
+    "seg": [
+     38,
+     39,
+     42
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "勇者斗恶龙",
+    "slug": null,
+    "seg": [
+     44
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "PLUTO 冥王",
+    "slug": null,
+    "seg": [
+     44
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "铁臂阿童木",
+    "slug": null,
+    "seg": [
+     44
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "三间雅文",
+    "slug": "san-jian-ya-wen",
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   },
+   {
+    "name": "鹿岛由衣",
+    "slug": "lu-dao-you-yi",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "明田川进",
+    "slug": "ming-tian-chuan-jin",
+    "role": "mentioned",
+    "seg": [
+     5,
+     10
+    ]
+   },
+   {
+    "name": "斯波重治",
+    "slug": "si-bo-zhong-zhi",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "松浦典良",
+    "slug": "song-pu-dian-liang",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "本田保则",
+    "slug": "ben-tian-bao-ze",
+    "role": "mentioned",
+    "seg": [
+     7
+    ]
+   },
+   {
+    "name": "河森正治",
+    "slug": "he-sen-zheng-zhi",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "今敏",
+    "slug": "jin-min",
+    "role": "mentioned",
+    "seg": [
+     20,
+     22,
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   {
+    "name": "林祐一郎",
+    "slug": "lin-you-yi-lang",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "荒木哲郎",
+    "slug": "huang-mu-zhe-lang",
+    "role": "mentioned",
+    "seg": [
+     35
+    ]
+   },
+   {
+    "name": "井上雄彦",
+    "slug": "jing-shang-xiong-yan",
+    "role": "mentioned",
+    "seg": [
+     43
+    ]
+   },
+   {
+    "name": "浦泽直树",
+    "slug": "pu-ze-zhi-shu",
+    "role": "mentioned",
+    "seg": [
+     44
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     0,
+     7,
+     44
+    ],
+    "as": [
+     "动画系列",
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     0,
+     3,
+     4
+    ],
+    "as": [
+     "背景音乐",
+     "配乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     0,
+     4,
+     9,
+     23
+    ],
+    "as": [
+     "音效"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     0,
+     4,
+     13,
+     14,
+     19,
+     27
+    ],
+    "as": [
+     "配音",
+     "声优"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     3,
+     4
+    ],
+    "as": [
+     "作曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     3,
+     4,
+     14,
+     36
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "mentoring",
+    "name": "带人与培养",
+    "facet": "team",
+    "seg": [
+     4,
+     12
+    ],
+    "as": [
+     "指导"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sound-hardware",
+    "name": "音源与机能",
+    "facet": "audio",
+    "seg": [
+     4
+    ],
+    "as": [
+     "和音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     5
+    ],
+    "as": [
+     "职业生涯"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "work-style",
+    "name": "工作方式",
+    "facet": "team",
+    "seg": [
+     8
+    ],
+    "as": [
+     "工作方式"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     9,
+     33,
+     36
+    ],
+    "as": [
+     "完成度",
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "life-and-death",
+    "name": "生死的表述",
+    "facet": "design",
+    "seg": [
+     13,
+     20
+    ],
+    "as": [
+     "死亡",
+     "昏厥"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime-writing",
+    "name": "动画的写法",
+    "facet": "story",
+    "seg": [
+     18
+    ],
+    "as": [
+     "动画剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "scenario",
+    "name": "剧本",
+    "facet": "story",
+    "seg": [
+     18,
+     19
+    ],
+    "as": [
+     "剧本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     19
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "recruiting",
+    "name": "招聘与新人",
+    "facet": "team",
+    "seg": [
+     23
+    ],
+    "as": [
+     "新人"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     30
+    ],
+    "as": [
+     "社会现象"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "teamwork",
+    "name": "分工与协作",
+    "facet": "process",
+    "seg": [
+     34
+    ],
+    "as": [
+     "协作"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     43,
+     44
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     44
+    ],
+    "as": [
+     "为蓝本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [],
+    "as": [
+     "交流"
+    ],
+    "via": "tag"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

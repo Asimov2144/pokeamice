@@ -612,6 +612,25 @@
       }
     });
 
+    (entities.pokemon || []).forEach(function (sp) {
+      var sc = scoreName(sp.zh, sp.aliases || []);
+      if (sc > 0 && sp.url) {
+        hits.push({
+          kind: "pokemon",
+          ndex: sp.ndex,
+          label: sp.zh + (sp.en && sp.en !== sp.zh ? " · " + sp.en : ""),
+          labelEn: (sp.en || sp.zh) + (sp.ja ? " · " + sp.ja : ""),
+          labelJa: (sp.ja || sp.zh) + (sp.en ? " · " + sp.en : ""),
+          sub: sp.sub || ("#" + sp.ndex),
+          url: sp.url,
+          avatar: sp.sprite || "",
+          filterParam: {},
+          count: 0,
+          score: sc + Math.min(20, (sp.count || 0) * 0.6)
+        });
+      }
+    });
+
     hits.sort(function (a, b) { return b.score - a.score || b.count - a.count; });
     return hits.slice(0, 6);
   }
@@ -731,31 +750,81 @@
     return state.pagefindPromise;
   }
 
-  // Run Pagefind full-text query (both canonical expanded query and raw query if distinct)
-  function queryPagefind(parsed, limit) {
+  // Pinpoint the nearest #segment-N (or heading id) from Pagefind's d.anchors + d.locations
+  function resolvePagefindAnchor(d) {
+    var anchors = Array.isArray(d && d.anchors) ? d.anchors : [];
+    var locs = Array.isArray(d && d.locations) && d.locations.length
+      ? d.locations
+      : (Array.isArray(d && d.weighted_locations) ? d.weighted_locations.map(function (w) { return w.location; }) : []);
+    if (!anchors.length || !locs.length) return null;
+    var firstLoc = locs[0];
+    var bestSeg = null;
+    var bestAny = null;
+    for (var i = 0; i < anchors.length; i++) {
+      var a = anchors[i];
+      if (!a || !a.id || typeof a.location !== "number") continue;
+      if (a.location <= firstLoc + 2) {
+        bestAny = a.id;
+        if (/^segment-\d+$/.test(a.id)) bestSeg = a.id;
+      }
+    }
+    return bestSeg || bestAny;
+  }
+
+  function buildDeepResultUrl(baseUrl, rawQuery, anchorId, extraParams) {
+    if (!baseUrl) return "";
+    var cleanBase = String(baseUrl).replace(/#.*$/, "");
+    var sep = cleanBase.indexOf("?") === -1 ? "?" : "&";
+    var parts = [];
+    if (extraParams) {
+      Object.keys(extraParams).forEach(function (k) {
+        if (extraParams[k] != null && extraParams[k] !== "") {
+          parts.push(encodeURIComponent(k) + "=" + encodeURIComponent(extraParams[k]));
+        }
+      });
+    }
+    var q = String(rawQuery || "").trim();
+    if (q) parts.push("find=" + encodeURIComponent(q.slice(0, 80)));
+    var out = cleanBase + (parts.length ? sep + parts.join("&") : "");
+    if (anchorId) out += "#" + anchorId;
+    return out;
+  }
+
+  // Run Pagefind full-text query (canonical, normalized, AND literal raw query so Japanese Shinjitai/kana match .ed-orig)
+  function queryPagefind(parsed, limit, editionFilter) {
     var maxItems = limit || 30;
+    var edition = editionFilter === undefined ? "zh" : editionFilter;
     if (!parsed || !parsed.terms.length) return Promise.resolve(new Map());
     return loadPagefind().then(function (pf) {
       if (!pf) return new Map();
       var queries = [];
-      if (parsed.canonicalQuery) queries.push(parsed.canonicalQuery);
+      var rawTrim = String(parsed.raw || "").trim();
+      if (rawTrim && (/[\u3040-\u30ff]/.test(rawTrim) || rawTrim.toLowerCase() !== parsed.normalized)) {
+        queries.push(rawTrim);
+      }
+      if (parsed.canonicalQuery && queries.indexOf(parsed.canonicalQuery) === -1) {
+        queries.push(parsed.canonicalQuery);
+      }
       if (parsed.normalized && queries.indexOf(parsed.normalized) === -1) {
         queries.push(parsed.normalized);
       }
-      // For two-word aliases where canonical has a middle dot (e.g. "宝可梦 欧米伽红宝石·阿尔法蓝宝石"),
-      // also strip the "宝可梦 " prefix for cleaner Pagefind matching
       var compactCanon = parsed.canonicalQuery.replace(/宝可梦\s+/g, "").replace(/·/g, " ").trim();
       if (compactCanon && queries.indexOf(compactCanon) === -1) {
         queries.push(compactCanon);
       }
 
-      return Promise.all(queries.slice(0, 3).map(function (qStr) {
-        return pf.search(qStr).catch(function () { return null; });
+      var searchOpts = edition ? { filters: { edition: edition } } : undefined;
+
+      return Promise.all(queries.slice(0, 4).map(function (qStr) {
+        return (searchOpts ? pf.search(qStr, searchOpts) : pf.search(qStr)).catch(function () {
+          // Graceful fallback if filter index was built without edition tags
+          return searchOpts ? pf.search(qStr).catch(function () { return null; }) : null;
+        });
       })).then(function (responses) {
         var bestById = new Map();
         responses.forEach(function (res, qIdx) {
           if (!res || !Array.isArray(res.results)) return;
-          var weight = qIdx === 0 ? 1.0 : 0.92;
+          var weight = qIdx === 0 ? 1.0 : 0.94;
           res.results.slice(0, maxItems).forEach(function (r) {
             var prev = bestById.get(r.id);
             var sc = (typeof r.score === "number" ? r.score : 0.5) * weight;
@@ -771,10 +840,15 @@
 
         return Promise.all(topEntries.map(function (entry) {
           return entry.result.data().then(function (d) {
+            var anchorId = resolvePagefindAnchor(d);
+            var segMatch = anchorId && /^segment-(\d+)$/.exec(anchorId);
             return {
               urlKey: normalizeUrl(d.url),
               url: d.url,
               title: (d.meta && d.meta.title) || "",
+              meta: d.meta || {},
+              anchorId: anchorId || "",
+              segmentNum: segMatch ? segMatch[1] : "",
               excerptHtml: sanitizeSnippetHtml(d.excerpt || ""),
               score: entry.score
             };
@@ -851,11 +925,16 @@
       var pfHit = pf.get(s.urlKey) || null;
       var sc = scoreItem(item, parsed, pfHit);
       if (sc.matched) {
+        var anchorId = (pfHit && pfHit.anchorId) || "";
+        var segNum = (pfHit && pfHit.segmentNum) || "";
         strict.push({
           item: item,
           score: sc.score,
           snippetHtml: (pfHit && pfHit.excerptHtml) || highlightPlainText(item.excerpt || item.dek || "", parsed, 150),
-          fromPagefind: sc.fromPagefind
+          fromPagefind: sc.fromPagefind,
+          anchorId: anchorId,
+          segmentNum: segNum,
+          deepUrl: sc.fromPagefind ? buildDeepResultUrl(item.url, parsed.raw, anchorId) : item.url
         });
       } else if (sc.matchedCount > 0 && parsed.terms.length > 1) {
         partial.push({
@@ -924,7 +1003,7 @@
         });
       }
 
-      return queryPagefind(parsed, pfLimit).then(function (pfMap) {
+      return queryPagefind(parsed, pfLimit, opts.edition === undefined ? "zh" : opts.edition).then(function (pfMap) {
         var fused = rankCatalogue(items, parsed, filters, pfMap);
         return {
           query: parsed,
@@ -934,6 +1013,119 @@
           usedPagefind: fused.usedPagefind
         };
       });
+    });
+  }
+
+  // Isolated edition full-text search for /en/* and /ja/* (with local metadata fallback if Pagefind is absent)
+  function searchEdition(rawQuery, edition, options) {
+    var opts = options || {};
+    var ed = edition === "ja" ? "ja" : "en";
+    var pfLimit = opts.pagefindLimit || 35;
+    var parsed = parseQuery(rawQuery);
+    if (!parsed.terms.length) {
+      return Promise.resolve({ query: parsed, entities: [], results: [], relaxed: false, usedPagefind: false, edition: ed });
+    }
+
+    return Promise.all([loadEntities(), loadCatalogue().catch(function () { return []; }), queryPagefind(parsed, pfLimit, ed)]).then(function (triple) {
+      var entities = triple[0];
+      var items = triple[1] || [];
+      var pfMap = triple[2] || new Map();
+      var entityHits = matchEntities(parsed, entities, state.entityCounts).map(function (ent) {
+        var copy = Object.assign({}, ent);
+        if (ed === "en" && copy.labelEn) copy.label = copy.labelEn;
+        if (ed === "ja" && copy.labelJa) copy.label = copy.labelJa;
+        if (copy.url && copy.url.indexOf("/pokemon/") === 0) {
+          copy.url = "/pokemon/?lang=" + ed + (copy.url.indexOf("#") !== -1 ? copy.url.slice(copy.url.indexOf("#")) : "");
+        } else if (copy.url && copy.url.indexOf("/people/") === 0 && ed !== "zh") {
+          copy.url = copy.url + "?lang=" + ed;
+        }
+        return copy;
+      });
+
+      var results = [];
+      var seenUrls = new Set();
+
+      pfMap.forEach(function (pfHit) {
+        var cat = (state.catalogueByUrl && state.catalogueByUrl.get(pfHit.urlKey)) || null;
+        var meta = pfHit.meta || {};
+        var title, outlet, date, typeLabel, deepUrl;
+        if (ed === "en") {
+          var isLangEn = meta.en_mode === "lang";
+          title = meta.en_title || (cat && cat.original_title) || pfHit.title;
+          outlet = meta.outlet || (cat && (cat.publication || cat.source)) || "";
+          date = meta.date || (cat && cat.date) || "";
+          typeLabel = isLangEn ? "English Translation" : "English Original";
+          deepUrl = buildDeepResultUrl(pfHit.url, parsed.raw, pfHit.anchorId, isLangEn ? { lang: "en" } : { view: "original" });
+        } else {
+          var isJaPage = meta.ja_mode === "ja_page" || String(pfHit.url || "").indexOf("/ja/") === 0;
+          title = meta.ja_title || (cat && cat.original_title) || pfHit.title;
+          outlet = meta.outlet || (cat && (cat.publication || cat.source)) || "";
+          date = meta.date || (cat && cat.date) || "";
+          typeLabel = isJaPage ? "日本語版（AI翻訳）" : "日本語原文";
+          deepUrl = buildDeepResultUrl(pfHit.url, parsed.raw, pfHit.anchorId, isJaPage ? null : { view: "original" });
+        }
+        seenUrls.add(pfHit.urlKey);
+        results.push({
+          item: {
+            url: pfHit.url,
+            title: title,
+            publication: outlet,
+            date: date,
+            type: typeLabel
+          },
+          typeLabel: typeLabel,
+          score: pfHit.score * 100,
+          snippetHtml: pfHit.excerptHtml,
+          fromPagefind: true,
+          anchorId: pfHit.anchorId,
+          segmentNum: pfHit.segmentNum,
+          deepUrl: deepUrl
+        });
+      });
+
+      // Local fallback when Pagefind is unavailable (e.g. local jekyll serve without pagefind build)
+      if (!results.length && items.length) {
+        for (var i = 0; i < items.length; i++) {
+          var it = items[i];
+          var itLang = langBucket(it.lang);
+          if (ed === "en" && itLang !== "en") continue;
+          if (ed === "ja" && itLang !== "ja") continue;
+          var sc = scoreItem(it, parsed, null);
+          if (!sc.matched) continue;
+          var uKey = normalizeUrl(it.url);
+          if (seenUrls.has(uKey)) continue;
+          seenUrls.add(uKey);
+          results.push({
+            item: {
+              url: it.url,
+              title: it.original_title || it.title,
+              publication: it.publication || it.source || "",
+              date: it.date || "",
+              type: ed === "en" ? "English Original" : "日本語原文"
+            },
+            typeLabel: ed === "en" ? "English Original" : "日本語原文",
+            score: sc.score,
+            snippetHtml: highlightPlainText(it.excerpt || it.dek || "", parsed, 140),
+            fromPagefind: false,
+            anchorId: "",
+            segmentNum: "",
+            deepUrl: buildDeepResultUrl(it.url, parsed.raw, "", { view: "original" })
+          });
+        }
+      }
+
+      results.sort(function (a, b) {
+        return b.score - a.score || String(b.item.date || "").localeCompare(String(a.item.date || ""));
+      });
+
+      return {
+        query: parsed,
+        entities: entityHits,
+        results: results,
+        relaxed: false,
+        usedPagefind: pfMap.size > 0,
+        edition: ed
+      };
     });
   }
 
@@ -1081,7 +1273,10 @@
     loadCatalogue: loadCatalogue,
     loadEntities: loadEntities,
     loadPagefind: loadPagefind,
+    resolvePagefindAnchor: resolvePagefindAnchor,
+    buildDeepResultUrl: buildDeepResultUrl,
     search: search,
+    searchEdition: searchEdition,
     getConfig: getConfig,
     getRecentQueries: getRecentQueries,
     saveRecentQuery: saveRecentQuery,

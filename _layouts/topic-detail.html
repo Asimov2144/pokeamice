@@ -2,7 +2,7 @@
 layout: library
 ---
 {%- assign tp = site.data.topics_site.topics_by_slug[page.topic_slug] -%}
-<div class="tp-hub tp-detail" data-pagefind-body>
+<div class="tp-hub tp-detail" data-pagefind-body data-pagefind-filter="edition:zh">
   <header class="library__head tp-hero">
     <p class="library__eyebrow">
       <span><i class="fas {{ tp.facet_icon }}" aria-hidden="true"></i> {{ tp.facet_label }}</span>

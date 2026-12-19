@@ -31,6 +31,11 @@ research_datasets:
     url: /credits/staff/
     summary: Explore connections between people through the games in which they are credited, with links back to the underlying staff rolls.
     download: /assets/data/credits-relations.json
+  - title: Pokémon species creation history
+    icon: fa-paw
+    url: /pokemon/?lang=en
+    summary: Look up individual Pokémon species across verified designer attributions, primary citations, and paragraph-level interview and magazine-scan mentions.
+    download: /assets/data/pokemon-species-index.json
   - title: Searchable archive catalogue
     icon: fa-magnifying-glass
     url: /search/

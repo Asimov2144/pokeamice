@@ -1,0 +1,264 @@
+{
+ "id": "interview-screenonline-2019-rob-letterman-detective-pikachu",
+ "stem": "2019-05-01-interview-screenonline-2019-rob-letterman-detective-pikachu",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 16
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     8,
+     10,
+     13
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "可达鸭",
+    "ndex": 54,
+    "seg": [
+     15
+    ],
+    "as": [
+     "可达鸭"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "魔墙人偶",
+    "ndex": 122,
+    "seg": [
+     15
+    ],
+    "as": [
+     "魔墙人偶"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     10
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "格列佛游记",
+    "slug": null,
+    "seg": [
+     1
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "鸡皮疙瘩",
+    "slug": null,
+    "seg": [
+     1
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "第三人",
+    "slug": null,
+    "seg": [
+     11
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "银翼杀手",
+    "slug": null,
+    "seg": [
+     11
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "阿基拉",
+    "slug": null,
+    "seg": [
+     11
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "2001太空漫游",
+    "slug": null,
+    "seg": [
+     11
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "天国与地狱",
+    "slug": null,
+    "seg": [
+     11
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "魔墙人偶",
+    "slug": null,
+    "seg": [
+     15
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "可达鸭",
+    "slug": null,
+    "seg": [
+     15
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "罗伯·莱特曼",
+    "slug": "luo-bo-lai-te-man",
+    "role": "speaker",
+    "seg": [
+     2,
+     4,
+     6,
+     8,
+     11,
+     13
+    ]
+   },
+   {
+    "name": "杰克·布莱克",
+    "slug": "jie-ke-bu-lai-ke",
+    "role": "mentioned",
+    "seg": [
+     1
+    ]
+   },
+   {
+    "name": "氏家淳子",
+    "slug": "shi-jia-chun-zi",
+    "role": "mentioned",
+    "seg": [
+     4
+    ]
+   },
+   {
+    "name": "黑泽明",
+    "slug": "hei-ze-ming",
+    "role": "mentioned",
+    "seg": [
+     11
+    ],
+    "kind": "figure"
+   },
+   {
+    "name": "埃里克·诺德比",
+    "slug": "ai-li-ke-nuo-de-bi",
+    "role": "mentioned",
+    "seg": [
+     13
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     4
+    ],
+    "as": [
+     "沟通"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "player-segments",
+    "name": "老玩家与新玩家",
+    "facet": "audience",
+    "seg": [
+     4
+    ],
+    "as": [
+     "年龄层"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "quality",
+    "name": "完成度与打磨",
+    "facet": "process",
+    "seg": [
+     6
+    ],
+    "as": [
+     "打磨"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     10
+    ],
+    "as": [
+     "为蓝本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     10
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "testing",
+    "name": "测试与试玩",
+    "facet": "process",
+    "seg": [
+     15
+    ],
+    "as": [
+     "测试"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

@@ -41,11 +41,13 @@ sitemap: false
     {%- endfor -%}
   ],
   "topics": [
+    {"label": "宝可梦物种创作史反查", "url": {{ '/pokemon/' | relative_url | jsonify }}, "sub": "按单只宝可梦聚合官方设计者、一手出处与全站访谈段落 #segment-N", "aliases": ["宝可梦创作史", "物种反查", "图鉴反查", "宝可梦设计", "species creation history", "pokemon designers lookup"], "count": {{ site.data.pokemon_species_summary.stats.species | default: 831 }}},
     {"label": "宝可梦 30 年开发思想编年史", "url": {{ '/topics/chronology/' | relative_url | jsonify }}, "sub": "1989–2026 九大思想世代", "aliases": ["思想编年史", "编年史", "思想史"], "count": {{ site.data.topics_site.chronology.total_literature | default: 28 }}},
     {"label": "书刊档案", "url": {{ '/books/' | relative_url | jsonify }}, "sub": "单行本 · 官方攻略本 · 剧场版场刊 · 纸本杂志分期总览", "aliases": ["攻略本", "场刊", "纸本杂志", "单行本", "MOOK", "books"], "count": {{ site.data.print_archive.stats.books_total | plus: site.data.print_archive.stats.issues_total | default: 119 }}},
     {"label": "资料元数据与校对验收规范（V2）", "url": {{ '/metadata-schema/' | relative_url | jsonify }}, "sub": "Front Matter 字段 · 音视频时间轴 · 八道零伪造验收门禁", "aliases": ["元数据规范", "验收规范", "V2规范", "metadata schema"], "count": 8}
     {%- for tp in site.data.topics_site.topics -%}
       ,{"label": {{ tp.title_zh | jsonify }}, "url": {{ tp.url | relative_url | jsonify }}, "sub": {{ tp.facet_label | append: " · 专题考证" | jsonify }}, "aliases": [{{ tp.title_en | jsonify }}, {{ tp.slug | jsonify }}], "count": {{ tp.articles_count | default: 10 }}}
     {%- endfor -%}
-  ]
+  ],
+  "pokemon": {{ site.data.pokemon_species_summary.search_entities | default: empty | jsonify }}
 }

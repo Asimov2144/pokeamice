@@ -109,7 +109,58 @@
       var any = terms.length > 0 || !!src || Object.keys(pick).length > 0;
       all("[data-lh-any]").forEach(function (b) { b.hidden = !any; });
       if (full) full.href = fullUrl + (query.value.trim() ? "?q=" + encodeURIComponent(query.value.trim()) : "");
+      scheduleFulltextSearch(query.value.trim());
       masonry();
+    }
+
+    // Live isolated Pagefind full-text matches on /en/ and /ja/ home pages
+    var ftBox = null, ftTimer = null, ftSeq = 0;
+    function ensureFtBox() {
+      if (ftBox) return ftBox;
+      ftBox = document.createElement("div");
+      ftBox.className = "lh-fulltext";
+      ftBox.hidden = true;
+      list.parentNode.insertBefore(ftBox, list);
+      return ftBox;
+    }
+    function scheduleFulltextSearch(rawQ) {
+      clearTimeout(ftTimer);
+      var pageEd = String(document.documentElement.lang || "").toLowerCase().indexOf("ja") === 0 ? "ja" : "en";
+      if (!rawQ || rawQ.length < 2 || !window.PokeAmiceSearch || typeof window.PokeAmiceSearch.searchEdition !== "function") {
+        if (ftBox) { ftBox.hidden = true; ftBox.innerHTML = ""; }
+        return;
+      }
+      var mySeq = ++ftSeq;
+      ftTimer = setTimeout(function () {
+        window.PokeAmiceSearch.searchEdition(rawQ, pageEd, { pagefindLimit: 8 }).then(function (payload) {
+          if (mySeq !== ftSeq) return;
+          var hits = (payload && payload.results) ? payload.results.filter(function (r) { return r.fromPagefind && r.snippetHtml; }).slice(0, 6) : [];
+          var box = ensureFtBox();
+          if (!hits.length) {
+            box.hidden = true;
+            box.innerHTML = "";
+            return;
+          }
+          var esc = window.PokeAmiceSearch.escapeHtml;
+          var headLabel = pageEd === "ja" ? "本文・日本語原文からの一致箇所" : "Full-text transcript matches";
+          box.innerHTML =
+            '<div class="lh-fulltext__head" style="margin:0 0 8px;font-size:0.82rem;font-weight:700;opacity:0.82;">' + esc(headLabel) + "</div>" +
+            '<ul class="lh-fulltext__list" style="list-style:none;margin:0 0 16px;padding:0;display:grid;gap:8px;">' +
+            hits.map(function (entry) {
+              var it = entry.item;
+              var seg = entry.segmentNum ? " §" + esc(entry.segmentNum) : "";
+              return (
+                '<li style="padding:10px 12px;border:1px solid rgba(128,128,128,0.22);border-radius:8px;">' +
+                  '<div style="font-size:0.76rem;opacity:0.75;margin-bottom:2px;">' + esc(entry.typeLabel || "") + (it.publication ? " · " + esc(it.publication) : "") + (it.date ? " · " + esc(it.date) : "") + "<strong>" + seg + "</strong></div>" +
+                  '<a href="' + esc(entry.deepUrl || it.url) + '" style="font-weight:700;font-size:0.92rem;">' + esc(it.title) + "</a>" +
+                  '<p style="margin:4px 0 0;font-size:0.82rem;opacity:0.88;line-height:1.45;">' + entry.snippetHtml + "</p>" +
+                "</li>"
+              );
+            }).join("") +
+            "</ul>";
+          box.hidden = false;
+        }).catch(function () {});
+      }, 200);
     }
     // a person picked from the 人物別 tab who is not among the filter bar's portraits
     function nameOf(key) {

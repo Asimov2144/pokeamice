@@ -1,0 +1,381 @@
+{
+ "id": "interview-otocoto-2025-ogawa-iku-pokemon-concierge",
+ "stem": "2025-09-29-interview-otocoto-2025-ogawa-iku-pokemon-concierge",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 60
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     14
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   },
+   {
+    "name": "可达鸭",
+    "ndex": 54,
+    "seg": [
+     0,
+     17,
+     25
+    ],
+    "as": [
+     "可达鸭"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦礼宾部",
+    "slug": null,
+    "seg": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "轻松熊与游乐园",
+    "slug": null,
+    "seg": [
+     54
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "HIDARI",
+    "slug": null,
+    "seg": [
+     54
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "小川育",
+    "slug": "xiao-chuan-yu",
+    "role": "mentioned",
+    "seg": [
+     1,
+     2,
+     56
+    ]
+   },
+   {
+    "name": "池之边直子",
+    "slug": "chi-zhi-bian-zhi-zi",
+    "role": "mentioned",
+    "seg": [
+     2,
+     52
+    ]
+   },
+   {
+    "name": "冈田由里子",
+    "slug": "gang-tian-you-li-zi",
+    "role": "mentioned",
+    "seg": [
+     6
+    ]
+   },
+   {
+    "name": "Non",
+    "slug": "non",
+    "role": "mentioned",
+    "seg": [
+     1,
+     32,
+     35,
+     58
+    ]
+   },
+   {
+    "name": "山下达郎",
+    "slug": "shan-xia-da-lang",
+    "role": "mentioned",
+    "seg": [
+     1,
+     38
+    ]
+   },
+   {
+    "name": "竹内玛莉亚",
+    "slug": "zhu-nei-ma-li-ya",
+    "role": "mentioned",
+    "seg": [
+     38
+    ]
+   },
+   {
+    "name": "佐佐木尚绘",
+    "slug": "zuo-zuo-mu-shang-hui",
+    "role": "mentioned",
+    "seg": [
+     52
+    ]
+   },
+   {
+    "name": "菲鲁兹·蓝",
+    "slug": "fei-lu-zi-lan",
+    "role": "mentioned",
+    "seg": [
+     58
+    ]
+   },
+   {
+    "name": "奥野瑛太",
+    "slug": "ao-ye-ying-tai",
+    "role": "mentioned",
+    "seg": [
+     58
+    ]
+   },
+   {
+    "name": "竹村叔子",
+    "slug": "zhu-cun-shu-zi",
+    "role": "mentioned",
+    "seg": [
+     58
+    ]
+   },
+   {
+    "name": "町田启太",
+    "slug": "ting-tian-qi-tai",
+    "role": "mentioned",
+    "seg": [
+     58
+    ]
+   },
+   {
+    "name": "山路和弘",
+    "slug": "shan-lu-he-hong",
+    "role": "mentioned",
+    "seg": [
+     58
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     1,
+     38
+    ],
+    "as": [
+     "主题曲"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "overseas",
+    "name": "海外发行",
+    "facet": "business",
+    "seg": [
+     1,
+     10
+    ],
+    "as": [
+     "面向全球"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     1,
+     31,
+     32,
+     35,
+     37,
+     58
+    ],
+    "as": [
+     "配音",
+     "声优"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     5
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "theme",
+    "name": "作品主题",
+    "facet": "story",
+    "seg": [
+     6,
+     13
+    ],
+    "as": [
+     "主题是",
+     "想传达"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "battle-system",
+    "name": "对战系统",
+    "facet": "system",
+    "seg": [
+     11
+    ],
+    "as": [
+     "宝可梦对战"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     13,
+     17
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     14
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     17,
+     35
+    ],
+    "as": [
+     "镜头",
+     "摄像机"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "screen-look",
+    "name": "画面表现",
+    "facet": "art",
+    "seg": [
+     17
+    ],
+    "as": [
+     "画面上"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "joining",
+    "name": "进公司之前",
+    "facet": "team",
+    "seg": [
+     21,
+     43
+    ],
+    "as": [
+     "学生时代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "main-story",
+    "name": "主线流程",
+    "facet": "system",
+    "seg": [
+     25
+    ],
+    "as": [
+     "主线剧情"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "collaboration",
+    "name": "联动",
+    "facet": "business",
+    "seg": [
+     31
+    ],
+    "as": [
+     "携手"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     35
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "hand-drawn",
+    "name": "手绘与画材",
+    "facet": "art",
+    "seg": [
+     46
+    ],
+    "as": [
+     "手绘"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

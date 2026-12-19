@@ -1,0 +1,274 @@
+{
+ "id": "interview-pokemon-2020-twilight-wings-03-conisch",
+ "stem": "2020-08-05-interview-pokemon-2020-twilight-wings-03-conisch",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 31
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "美纳斯",
+    "ndex": 350,
+    "seg": [
+     16,
+     24
+    ],
+    "as": [
+     "美纳斯"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "宝可梦 剑·盾",
+    "slug": "sword-shield",
+    "seg": [],
+    "via": "entities"
+   },
+   {
+    "name": "宝可梦 动画系列",
+    "slug": null,
+    "seg": [
+     12
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "薄明之翼",
+    "slug": null,
+    "seg": [
+     1,
+     5,
+     7,
+     15,
+     16,
+     19
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "Conisch",
+    "slug": "conisch",
+    "role": "mentioned",
+    "seg": [
+     0,
+     29
+    ]
+   },
+   {
+    "name": "山下清悟",
+    "slug": "yamashita-shingo",
+    "role": "mentioned",
+    "seg": []
+   },
+   {
+    "name": "江崎敏子",
+    "slug": "jiang-qi-min-zi",
+    "role": "mentioned",
+    "seg": [
+     12
+    ]
+   },
+   {
+    "name": "夏田昌和",
+    "slug": "xia-tian-chang-he",
+    "role": "mentioned",
+    "seg": [
+     30
+    ]
+   },
+   {
+    "name": "菱沼尚子",
+    "slug": "ling-zhao-shang-zi",
+    "role": "mentioned",
+    "seg": [
+     30
+    ]
+   },
+   {
+    "name": "山口博史",
+    "slug": "shan-kou-bo-shi",
+    "role": "mentioned",
+    "seg": [
+     30
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "bgm",
+    "name": "背景音乐",
+    "facet": "audio",
+    "seg": [
+     0,
+     2,
+     5,
+     6,
+     15,
+     17
+    ],
+    "as": [
+     "配乐",
+     "背景音乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "composing",
+    "name": "作曲",
+    "facet": "audio",
+    "seg": [
+     0,
+     6,
+     12,
+     16,
+     30
+    ],
+    "as": [
+     "作曲",
+     "创作音乐"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "dialogue",
+    "name": "台词",
+    "facet": "story",
+    "seg": [
+     2
+    ],
+    "as": [
+     "台词"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     2,
+     4
+    ],
+    "as": [
+     "声优"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "manga",
+    "name": "漫画",
+    "facet": "franchise",
+    "seg": [
+     6
+    ],
+    "as": [
+     "漫画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "sfx",
+    "name": "音效",
+    "facet": "audio",
+    "seg": [
+     8
+    ],
+    "as": [
+     "效果音"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "anime",
+    "name": "电视动画",
+    "facet": "franchise",
+    "seg": [
+     12
+    ],
+    "as": [
+     "电视动画"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     12
+    ],
+    "as": [
+     "广告"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "merchandise",
+    "name": "周边商品",
+    "facet": "business",
+    "seg": [
+     12
+    ],
+    "as": [
+     "玩具"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-music",
+    "name": "音乐剧与演出",
+    "facet": "franchise",
+    "seg": [
+     14
+    ],
+    "as": [
+     "交响"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "world-building",
+    "name": "世界观设定",
+    "facet": "design",
+    "seg": [
+     14,
+     16
+    ],
+    "as": [
+     "世界观"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "connection",
+    "name": "人与人的连接",
+    "facet": "design",
+    "seg": [
+     28
+    ],
+    "as": [
+     "交流"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

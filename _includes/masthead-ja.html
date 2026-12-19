@@ -21,7 +21,7 @@
           <li class="masthead__menu-item"><a href="{{ '/ja/' | relative_url }}#nenpyo" data-scroll-ignore>年表</a></li>
         </ul>
         {% include lang-switch.html %}
-        {% if page.layout == "language-home" %}<button class="lh-find" type="button" data-lh-find title="{{ site.data.language_home.ja.search.go }}"><span class="visually-hidden">{{ site.data.language_home.ja.search.go }}</span><i class="fas fa-search" aria-hidden="true"></i></button>{% endif %}
+        <button class="search__toggle" type="button" aria-haspopup="dialog" aria-controls="paSearchDialog" title="日本語版・日本語原文から全文検索（Ctrl+K / ⌘K）"><span class="visually-hidden">検索</span><i class="fas fa-search" aria-hidden="true"></i><kbd class="search__kbd" aria-hidden="true">⌘K</kbd></button>
         <button class="masthead__theme-toggle" type="button" data-theme-toggle aria-label="ライト／ダークモード切替" title="ライト／ダークモード切替">
           <i class="fas fa-moon masthead__theme-icon--moon" aria-hidden="true"></i>
           <i class="fas fa-sun masthead__theme-icon--sun" aria-hidden="true"></i>

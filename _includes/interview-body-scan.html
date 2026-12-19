@@ -57,15 +57,15 @@ shown and the text reads as it always did.
   {%- comment -%} the two views, and the page strip for READ {%- endcomment -%}
   <div class="sc-bar" role="group" aria-label="视图">
     <div class="sc-views">
-      <button type="button" class="sc-views__btn is-active" data-scan-view-choice="read" aria-pressed="true">阅读</button>
-      <button type="button" class="sc-views__btn" data-scan-view-choice="archive" aria-pressed="false">档案</button>
+      <button type="button" class="sc-views__btn is-active" data-scan-view-choice="read" aria-pressed="true">{% if en %}{{ "阅读" | bi: "Read" }}{% else %}阅读{% endif %}</button>
+      <button type="button" class="sc-views__btn" data-scan-view-choice="archive" aria-pressed="false">{% if en %}{{ "档案" | bi: "OCR Record" }}{% else %}档案{% endif %}</button>
     </div>
     <nav class="sc-pages" aria-label="页码" data-scan-strip>
       {% for idx in scan_order %}
         {% assign i = idx | plus: 1 %}{% assign scan_label = page.scan_page_labels[idx] | default: i %}
         <a href="#scan-page-{{ i }}" data-scan-goto="{{ idx }}"{% if forloop.first %} class="is-active"{% endif %}>{{ scan_label }}</a>
       {% endfor %}
-      <span class="sc-pages__total">共 {{ page_total }} {% if text_only %}页{% else %}张{% endif %}</span>
+      <span class="sc-pages__total">{% if en %}<span class="in-zh">共 {{ page_total }} {% if text_only %}页{% else %}张{% endif %}</span><span class="in-en" lang="en">{{ page_total }} pp.</span>{% else %}共 {{ page_total }} {% if text_only %}页{% else %}张{% endif %}{% endif %}</span>
     </nav>
   </div>
 
@@ -136,13 +136,13 @@ shown and the text reads as it always did.
       {% assign grp = "" %}
       <section class="sc-page" id="scan-page-{{ i }}" data-scan-page-section="{{ idx }}">
         <header class="sc-page__head">
-          <span class="sc-page__num">第 {{ scan_label }} 页</span>
-          <span class="sc-page__of">第 {{ forloop.index }} / {{ page_total }} {% if text_only %}页{% else %}张{% endif %}</span>
+          <span class="sc-page__num">{% if en %}<span class="in-zh">第 {{ scan_label }} 页</span><span class="in-en" lang="en">Page {{ scan_label }}</span>{% else %}第 {{ scan_label }} 页{% endif %}</span>
+          <span class="sc-page__of">{% if en %}<span class="in-zh">第 {{ forloop.index }} / {{ page_total }} {% if text_only %}页{% else %}张{% endif %}</span><span class="in-en" lang="en">{{ forloop.index }} of {{ page_total }}</span>{% else %}第 {{ forloop.index }} / {{ page_total }} {% if text_only %}页{% else %}张{% endif %}{% endif %}</span>
         </header>
         {%- comment -%} a cover or a contents page: the picture is the record, there is no text to set {%- endcomment -%}
         {% assign has_text = false %}
         {% for s in segs %}{% assign display_sp = s.reading_page | default: s.scan_page | default: 0 %}{% if display_sp == idx and s.image == nil %}{% assign has_text = true %}{% break %}{% endif %}{% endfor %}
-        {% unless has_text %}<p class="sc-page__empty">这一页只有页图——封面、目次或整版图片，见页图。</p>{% endunless %}
+        {% unless has_text %}<p class="sc-page__empty">{% if en %}{{ "这一页只有页图——封面、目次或整版图片，见页图。" | bi: "Full-page plate (cover, contents, or illustration) — see the scan stage." }}{% else %}这一页只有页图——封面、目次或整版图片，见页图。{% endif %}</p>{% endunless %}
         {% for s in segs %}
           {% assign seg_n = forloop.index %}
           {% assign sp = s.scan_page | default: 0 %}
@@ -189,16 +189,25 @@ shown and the text reads as it always did.
             {% assign o_head = o_first | remove_first: "【" | strip %}
             {% assign o_body = o_body | remove_first: o_first | remove_first: "】" | strip %}
           {% endif %}
+          {% assign te_head = "" %}{% assign te_body = s.translation_en | default: "" %}
+          {% assign te_open = te_body | slice: 0, 1 %}
+          {% if te_open == "【" and te_body contains "】" %}
+            {% assign te_first = te_body | split: "】" | first %}
+            {% assign te_head = te_first | remove_first: "【" | strip %}
+            {% assign te_body = te_body | remove_first: te_first | remove_first: "】" | strip %}
+          {% endif %}
           {% if is_q %}
             {%- comment -%} the question is the bracket line; what follows it is a credit {%- endcomment -%}
-            {% assign t_text = t_head | default: t_body %}{% assign o_text = o_head | default: o_body %}
+            {% assign t_text = t_head | default: t_body %}{% assign o_text = o_head | default: o_body %}{% assign te_text = te_head | default: te_body %}
             {% if t_head == "" %}{% assign t_text = t_body %}{% assign t_body = "" %}{% endif %}
+            {% if te_head == "" %}{% assign te_text = te_body %}{% assign te_body = "" %}{% endif %}
             {% if o_head == "" %}{% assign o_text = o_body %}{% endif %}
             {%- comment -%} the interviewer's name is over the turn; the dash that stood for it in print is not needed twice {%- endcomment -%}
             {% assign t_text = t_text | remove_first: "──" | remove_first: "——" | strip %}
+            {% assign te_text = te_text | remove_first: "──" | remove_first: "——" | strip %}
             {% assign o_text = o_text | remove_first: "──" | remove_first: "——" | strip %}
           {% else %}
-            {% assign t_text = t_body %}{% assign o_text = o_body %}
+            {% assign t_text = t_body %}{% assign o_text = o_body %}{% assign te_text = te_body %}
           {% endif %}
           {% assign seg_lang = s.original_lang | default: original_lang %}
           {%- comment -%} where the region sits on the page, for the stage {%- endcomment -%}
@@ -261,28 +270,25 @@ shown and the text reads as it always did.
               </details>
             </div>
           {% elsif g == "title" %}
-            {%- comment -%}
-              One line of the headline. The scan importer puts the line in
-              `speaker` (translated with the page) and a second rendering of
-              the same line in `translation`; the line is shown once, the
-              original under it in the views that show originals.
-            {%- endcomment -%}
             {% assign line_t = who %}{% if line_t == "" %}{% assign line_t = t_text %}{% endif %}
-            <span class="sc-title-block__line parallel-text__block" id="segment-{{ seg_n }}"{{ seg_at }}><span class="sc-title-block__t ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ line_t }}</span>{% if o_text != "" and o_text != line_t %}<span class="sc-title-block__o parallel-text__cell parallel-text__cell--original"{% if seg_lang != "" %} lang="{{ seg_lang }}"{% endif %}>{{ o_text }}</span>{% endif %}</span>
+            {% assign line_te = "" %}{% if en and te_text != "" %}{% assign line_te = te_text %}{% endif %}
+            <span class="sc-title-block__line parallel-text__block" id="segment-{{ seg_n }}"{{ seg_at }}><span class="sc-title-block__t ed-trans{% if line_te != '' %} in-zh{% endif %} parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ line_t }}</span>{% if line_te != "" %}<span class="sc-title-block__t ed-trans ed-trans--en in-en parallel-text__cell parallel-text__cell--translation" lang="en">{{ line_te | escape }}</span>{% endif %}{% if o_text != "" and o_text != line_t %}<span class="sc-title-block__o parallel-text__cell parallel-text__cell--original"{% if seg_lang != "" %} lang="{{ seg_lang }}"{% endif %}>{{ o_text }}</span>{% endif %}</span>
           {% elsif is_head and s.heading_level == 3 %}
             {%- comment -%} a section head inside the piece {%- endcomment -%}
             {% assign line_t = who %}{% if line_t == "" %}{% assign line_t = t_text %}{% endif %}
-            <h3 class="sc-heading parallel-text__block" id="segment-{{ seg_n }}"{{ seg_at }}><span class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ line_t }}</span>{% if o_text != "" and o_text != line_t %} <span class="sc-heading__orig parallel-text__cell parallel-text__cell--original"{% if seg_lang != "" %} lang="{{ seg_lang }}"{% endif %}>{{ o_text }}</span>{% endif %}</h3>
+            {% assign line_te = "" %}{% if en and te_text != "" %}{% assign line_te = te_text %}{% endif %}
+            <h3 class="sc-heading parallel-text__block" id="segment-{{ seg_n }}"{{ seg_at }}><span class="ed-trans{% if line_te != '' %} in-zh{% endif %} parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ line_t }}</span>{% if line_te != "" %}<span class="ed-trans ed-trans--en in-en parallel-text__cell parallel-text__cell--translation" lang="en">{{ line_te | escape }}</span>{% endif %}{% if o_text != "" and o_text != line_t %} <span class="sc-heading__orig parallel-text__cell parallel-text__cell--original"{% if seg_lang != "" %} lang="{{ seg_lang }}"{% endif %}>{{ o_text }}</span>{% endif %}</h3>
           {% elsif is_head %}
             {%- comment -%} the proofread sets: the section title is the speaker field, the text under it is the standfirst {%- endcomment -%}
             <header class="sc-heading-block" id="segment-{{ seg_n }}"{{ seg_at }}>
-              {% if who != "" %}<h2 class="sc-heading-block__title">{{ who }}</h2>{% endif %}
+              {% if who != "" %}{% assign head_en = te_head %}{% if head_en == "" and t_text == "" %}{% assign head_en = te_text %}{% endif %}<h2 class="sc-heading-block__title">{{ who | bi: head_en }}</h2>{% endif %}
               {% if t_text == "" and o_text != "" %}<p class="sc-heading__orig"{% if seg_lang != "" %} lang="{{ seg_lang }}"{% endif %}>{{ o_text }}</p>{% endif %}
               {% if t_text != "" %}
               <div class="sc-text sc-text--standfirst parallel-text__block">
                 <div class="ed-turn__text parallel-text__pair">
                   {{ orig_cell }}
-                  <div class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ t_text | newline_to_br }}</div>
+                  <div class="ed-trans{% if en and te_text != '' %} in-zh{% endif %} parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ t_text | newline_to_br }}</div>
+                  {% if en and te_text != "" %}<div class="ed-trans ed-trans--en in-en parallel-text__cell parallel-text__cell--translation" lang="en">{{ te_text | escape | newline_to_br }}</div>{% endif %}
                 </div>
               </div>
               {% endif %}
@@ -292,17 +298,19 @@ shown and the text reads as it always did.
               {% if s.scan_box %}<span class="sc-crop" data-scan-crop data-scan-page-index="{{ sp }}" data-scan-box="{{ s.scan_box | join: ',' }}" aria-hidden="true"></span>{% endif %}
               <div class="sc-caption__text ed-turn__text parallel-text__pair">
                 {{ orig_cell }}
-                <div class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ t_text | newline_to_br }}</div>
+                <div class="ed-trans{% if en and te_text != '' %} in-zh{% endif %} parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ t_text | newline_to_br }}</div>
+                {% if en and te_text != "" %}<div class="ed-trans ed-trans--en in-en parallel-text__cell parallel-text__cell--translation" lang="en">{{ te_text | escape | newline_to_br }}</div>{% endif %}
               </div>
             </li>
           {% elsif g == "box" %}
             {%- comment -%} a paragraph of the 囲み; a short first line is its title {%- endcomment -%}
             {% assign t_len = t_text | size %}
             <div class="sc-box__para sc-text parallel-text__block{% if t_len <= 20 %} sc-box__title{% endif %}" id="segment-{{ seg_n }}"{{ seg_at }}>
-              {% if label != "" %}<p class="sc-text__label">{{ label }}</p>{% endif %}
+              {% if label != "" %}{% assign label_en = label | speaker_en: en %}<p class="sc-text__label">{{ label | bi: label_en }}</p>{% endif %}
               <div class="ed-turn__text parallel-text__pair">
                 {{ orig_cell }}
-                <div class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ t_text | newline_to_br }}</div>
+                <div class="ed-trans{% if en and te_text != '' %} in-zh{% endif %} parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ t_text | newline_to_br }}</div>
+                {% if en and te_text != "" %}<div class="ed-trans ed-trans--en in-en parallel-text__cell parallel-text__cell--translation" lang="en">{{ te_text | escape | newline_to_br }}</div>{% endif %}
               </div>
             </div>
           {% elsif t_text != "" %}
@@ -311,12 +319,13 @@ shown and the text reads as it always did.
             {% elsif who != "" %}{% assign classes = classes | append: " ed-turn ed-turn--answer sc-turn sc-turn--answer has-speaker speaker-is-guest" %}
             {% elsif kind == "note" or kind == "caption" or label != "" %}{% assign classes = classes | append: " sc-text--aside" %}{% endif %}
             <div class="{{ classes }}" id="segment-{{ seg_n }}"{{ seg_at }}{% if who != "" %} data-speaker="{% if is_q %}{{ interviewer_label | escape }}{% else %}{{ who | escape }}{% endif %}"{% endif %}>
-              {% if is_q %}<p class="ed-turn__who sc-turn__who">{{ interviewer_label }}</p>{% elsif who != "" %}<p class="ed-turn__who sc-turn__who">{{ who }}</p>{% elsif label != "" %}<p class="sc-text__label">{{ label }}</p>{% endif %}
+              {% if is_q %}{% assign il_en = interviewer_label | speaker_en: en %}<p class="ed-turn__who sc-turn__who">{{ interviewer_label | bi: il_en }}</p>{% elsif who != "" %}{% assign who_en = who | speaker_en: en %}<p class="ed-turn__who sc-turn__who">{{ who | bi: who_en }}</p>{% elsif label != "" %}{% assign label_en = label | speaker_en: en %}<p class="sc-text__label">{{ label | bi: label_en }}</p>{% endif %}
               <div class="ed-turn__text parallel-text__pair">
                 {{ orig_cell }}
-                <div class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ t_text | newline_to_br }}</div>
+                <div class="ed-trans{% if en and te_text != '' %} in-zh{% endif %} parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ t_text | newline_to_br }}</div>
+                {% if en and te_text != "" %}<div class="ed-trans ed-trans--en in-en parallel-text__cell parallel-text__cell--translation" lang="en">{{ te_text | escape | newline_to_br }}</div>{% endif %}
               </div>
-              {% if is_q and t_body != "" %}<p class="sc-turn__credit">{{ t_body | newline_to_br }}</p>{% endif %}
+              {% if is_q and t_body != "" %}<p class="sc-turn__credit">{{ t_body | newline_to_br | bi: te_body }}</p>{% endif %}
             </div>
           {% elsif o_text != "" %}
             {%- comment -%} a region with no translation yet: the original alone, so nothing on the page goes missing {%- endcomment -%}
@@ -330,7 +339,7 @@ shown and the text reads as it always did.
         {% case grp %}{% when "title" %}</h2></header>{% when "captions" %}</ul>{% when "box" %}</aside>{% endcase %}
         {% unless forloop.last %}
           {% assign next_idx = scan_order[forloop.index] %}
-          <a class="sc-page__next" href="#scan-page-{{ next_idx | plus: 1 }}" data-scan-goto="{{ next_idx }}">下一页 →</a>
+          <a class="sc-page__next" href="#scan-page-{{ next_idx | plus: 1 }}" data-scan-goto="{{ next_idx }}">{% if en %}{{ "下一页 →" | bi: "Next page →" }}{% else %}下一页 →{% endif %}</a>
         {% endunless %}
       </section>
     {% endfor %}

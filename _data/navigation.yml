@@ -58,6 +58,8 @@ main:
         url: /games/
       - title: "制作名单"
         url: /credits/
+      - title: "宝可梦创作史"
+        url: /pokemon/
       - title: "书刊档案"
         url: /books/
       - title: "原刊征集"

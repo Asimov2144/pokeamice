@@ -27,7 +27,12 @@ layout: default
 
 <main class="parallel-translation" role="main" data-parallel-translation data-view="{{ default_view }}" data-era-skin="{{ era_skin }}" data-source-kind="{{ source_kind }}">
   <script>(function(){try{var r=document.querySelector("[data-parallel-translation]");if(!r)return;var t=localStorage.getItem("pokeamiceReadingTheme")||"auto";if(t==="dark"||(t==="auto"&&document.body.classList.contains("theme-bg-black")))r.setAttribute("data-reading-theme","dark");else if(t==="paper"||t==="clean")r.setAttribute("data-reading-theme",t);}catch(e){}})();</script>
-  <article class="parallel-translation__article"{% if page.locale %} lang="{{ page.locale }}"{% endif %}{% if page.search != false and page.lang != "en" and page.lang != "ja" %} data-pagefind-body{% endif %}>
+  {% assign orig_lc = original_lang | downcase %}
+  <article class="parallel-translation__article"{% if page.locale %} lang="{{ page.locale }}"{% endif %}{% if page.search != false and page.lang != "en" and page.lang != "ja" %} data-pagefind-body data-pagefind-filter="edition:zh"{% endif %}>
+    {% if page.search != false and page.lang != "en" and page.lang != "ja" %}
+      {% if orig_lc == "en" or orig_lc == "en-us" or orig_lc == "en-gb" or orig_lc == "english" %}<span hidden data-pagefind-filter="edition:en" data-pagefind-meta="en_title:{{ page.original_title | default: page.title | escape }},en_mode:orig,date:{{ page.date | date: '%Y-%m-%d' }}"></span>{% endif %}
+      {% if orig_lc == "ja" or orig_lc == "ja-jp" or orig_lc == "japanese" %}<span hidden data-pagefind-filter="edition:ja" data-pagefind-meta="ja_title:{{ page.title_ja | default: page.original_title | default: page.title | escape }},ja_mode:orig,date:{{ page.date | date: '%Y-%m-%d' }}"></span>{% endif %}
+    {% endif %}
     {% include crumbs.html %}
     <header class="parallel-translation__header">
       <div class="parallel-era-masthead">

@@ -219,7 +219,8 @@ same script instead of a copy. It binds to data attributes and the
 
     // ?view=original: the English home page opens an English interview on its English text. Only this visit - the
     // reader's own choice of view stays as it was.
-    var asked = new URLSearchParams(window.location.search).get("view");
+    var urlParams = new URLSearchParams(window.location.search);
+    var asked = urlParams.get("view");
     var kept = null;
     try { kept = window.localStorage.getItem(storageKey); } catch (_) {}
     if (asked === "original" && buttons.some(function (b) { return b.getAttribute("data-view-choice") === asked; })) {
@@ -228,5 +229,78 @@ same script instead of a copy. It binds to data attributes and the
     } else {
       setView(kept || root.getAttribute("data-view"));
     }
+
+    // 5. Auto-expand folded Japanese/English original <details> when arriving from cross-language search (?find=...)
+    function revealSearchMatch() {
+      var findRaw = "";
+      try { findRaw = (new URLSearchParams(window.location.search).get("find") || "").trim(); } catch (_) {}
+      if (!findRaw) return;
+      var qClean = findRaw.slice(0, 80);
+      var tokens = qClean.toLowerCase().split(/\s+/).filter(function (w) { return w.length >= 2 || /[\u3040-\u30ff\u3400-\u9fff]/.test(w); });
+      if (!tokens.length) return;
+      var hasKana = /[\u3040-\u30ff]/.test(qClean);
+
+      var hashId = (window.location.hash || "").replace(/^#/, "");
+      var hashEl = hashId ? document.getElementById(hashId) : null;
+      var blocks = Array.prototype.slice.call(root.querySelectorAll(".parallel-text__block"));
+      var candidates = hashEl && hashEl.classList.contains("parallel-text__block")
+        ? [hashEl].concat(blocks.filter(function (b) { return b !== hashEl; }))
+        : blocks;
+
+      var matchedBlocks = [];
+      for (var i = 0; i < candidates.length; i++) {
+        var blk = candidates[i];
+        var origDetails = blk.querySelector("details.parallel-text__cell--original, details.sc-table__orig");
+        var origText = origDetails ? (origDetails.textContent || "").toLowerCase() : "";
+        var transNodes = blk.querySelectorAll(".parallel-text__cell--translation");
+        var transText = "";
+        for (var ti = 0; ti < transNodes.length; ti++) transText += " " + (transNodes[ti].textContent || "").toLowerCase();
+
+        var hitOrig = origDetails && tokens.some(function (tok) { return origText.indexOf(tok) !== -1; });
+        var hitTrans = tokens.some(function (tok) { return transText.indexOf(tok) !== -1; });
+
+        if (hitOrig && (hasKana || !hitTrans || blk === hashEl)) {
+          origDetails.setAttribute("open", "");
+          matchedBlocks.push(blk);
+        } else if (blk === hashEl && (hitOrig || hitTrans)) {
+          if (hitOrig && !hitTrans && origDetails) origDetails.setAttribute("open", "");
+          matchedBlocks.push(blk);
+        }
+        if (matchedBlocks.length >= 4) break;
+      }
+
+      var primaryTarget = hashEl || matchedBlocks[0];
+      if (primaryTarget) {
+        primaryTarget.classList.add("is-search-hit");
+        // Modern CSS Custom Highlight API (zero DOM mutation)
+        if (window.CSS && CSS.highlights && typeof window.Highlight === "function" && document.createTreeWalker) {
+          try {
+            var hl = new Highlight();
+            (matchedBlocks.length ? matchedBlocks : [primaryTarget]).forEach(function (scopeEl) {
+              var walker = document.createTreeWalker(scopeEl, NodeFilter.SHOW_TEXT, null);
+              var node;
+              while ((node = walker.nextNode())) {
+                var val = (node.nodeValue || "").toLowerCase();
+                tokens.forEach(function (tok) {
+                  var pos = val.indexOf(tok);
+                  if (pos !== -1 && hl.size < 24) {
+                    var rng = new Range();
+                    rng.setStart(node, pos);
+                    rng.setEnd(node, pos + tok.length);
+                    hl.add(rng);
+                  }
+                });
+              }
+            });
+            if (hl.size) CSS.highlights.set("pa-search-find", hl);
+          } catch (_) {}
+        }
+        requestAnimationFrame(function () {
+          var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          primaryTarget.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+        });
+      }
+    }
+    revealSearchMatch();
   })();
 </script>

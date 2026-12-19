@@ -1,0 +1,171 @@
+{
+ "id": "interview-kotaku-2019-rj-palmer-detective-pikachu-venusaur",
+ "stem": "2019-05-29-interview-kotaku-2019-rj-palmer-detective-pikachu-venusaur",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 8
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "妙蛙种子",
+    "ndex": 1,
+    "seg": [
+     1
+    ],
+    "as": [
+     "妙蛙种子"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "妙蛙花",
+    "ndex": 3,
+    "seg": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "as": [
+     "妙蛙花"
+    ],
+    "via": "tag"
+   },
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "body"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "妙蛙花",
+    "slug": null,
+    "seg": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "妙蛙种子",
+    "slug": null,
+    "seg": [
+     1
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "RJ Palmer",
+    "slug": "rj-palmer",
+    "role": "mentioned",
+    "seg": [
+     0,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "name": "Cecilia D'Anastasio",
+    "slug": "cecilia-d-anastasio",
+    "role": "mentioned",
+    "seg": []
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "evolution-design",
+    "name": "进化的设计",
+    "facet": "design",
+    "seg": [
+     1,
+     2
+    ],
+    "as": [
+     "进化形态"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "type-matchup",
+    "name": "属性相性",
+    "facet": "design",
+    "seg": [
+     1
+    ],
+    "as": [
+     "草属性"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "generations",
+    "name": "世代与代际",
+    "facet": "franchise",
+    "seg": [
+     2
+    ],
+    "as": [
+     "初代"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "marketing",
+    "name": "宣传",
+    "facet": "business",
+    "seg": [
+     2
+    ],
+    "as": [
+     "宣传"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}

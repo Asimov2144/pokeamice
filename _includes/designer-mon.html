@@ -9,7 +9,7 @@ Data: _data/pokemon_designers.yml.
 <li class="dz-mon{% if p.unsure %} is-unsure{% endif %}{% if p.form %} is-form{% endif %}{% if p.supp %} is-supp{% endif %}" data-q="{{ p.zh }} {{ p.ja }} {{ p.en | downcase }} {{ p.ndex }}{% if include.who %} {{ p.designer_name | downcase }} {{ p.designer_en | downcase }} {{ p.designer_ja }}{% endif %}">
   {%- if p.supp %}<span class="dz-mon__tag" title="原表没有、本站据原始出处补充" data-title-en="Added from primary sources (not in the original gfworks list)" data-title-ja="元一覧に未掲載のため一次出典から補足">{{ "补" | tri: "Add", "補" }}</span>{% endif %}
   <img class="dz-mon__sprite" src="{{ site.data.pokemon_designers.sprite_base | append: p.sprite | append: '.png' | relative_url }}" alt="" width="96" height="96" loading="lazy" decoding="async">
-  <span class="dz-mon__name">{{ p.zh | escape | tri: p.en, p.ja }}</span>
+  <span class="dz-mon__name"><a href="{{ '/pokemon/#ndex-' | append: p.ndex | relative_url }}" title="查看 #{{ p.ndex }} 创作史与全站访谈提及" data-title-en="View #{{ p.ndex }} creation history &amp; interview mentions" data-title-ja="#{{ p.ndex }} の制作史・インタビュー言及を見る">{{ p.zh | escape | tri: p.en, p.ja }}</a></span>
   <span class="dz-mon__meta">#{{ p.ndex | prepend: '000' | slice: -4, 4 }}<span class="rl-zh" lang="ja" title="{{ p.ja | escape }}">{{ p.ja | escape }}</span><span class="rl-en" lang="ja" title="{{ p.ja | escape }}">{{ p.ja | escape }}</span><span class="rl-ja" lang="en" title="{{ p.en | escape }}">{{ p.en | escape }}</span></span>
   {%- if p.role %}<span class="dz-mon__role">{{ p.role | tri: p.role_en, p.role_ja }}</span>{% endif %}
   {%- if p.remark %}<span class="dz-mon__remark">{{ p.remark | escape | tri: p.remark_en, p.remark_ja }}</span>{% endif %}

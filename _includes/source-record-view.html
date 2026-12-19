@@ -62,7 +62,7 @@
 <main id="main" class="sr-shell" role="main">
   {% include crumbs.html %}
 
-  <article class="sr-article"{% if page.locale %} lang="{{ page.locale }}"{% endif %}{% if page.collection == "posts" and page.search != false and page.lang != "en" and page.lang != "ja" %} data-pagefind-body{% endif %}>
+  <article class="sr-article"{% if page.locale %} lang="{{ page.locale }}"{% endif %}{% if page.collection == "posts" and page.search != false and page.lang != "en" and page.lang != "ja" %} data-pagefind-body data-pagefind-filter="edition:zh"{% endif %}>
     <header class="sr-cover">
       <p class="sr-kicker">
         <span>来源登记</span>

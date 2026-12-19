@@ -276,12 +276,12 @@
       }
       entityHost.hidden = false;
       entityHost.innerHTML =
-        '<div class="search-lab__entities-head">直达人物 / 作品 / 专题</div>' +
+        '<div class="search-lab__entities-head">直达人物 / 宝可梦 / 作品 / 专题</div>' +
         '<div class="pa-entity-strip">' +
         entities.map(function (ent) {
-          const badge = ent.kind === "person" ? "人物" : ent.kind === "work" ? "作品" : "专题";
+          const badge = ent.kind === "person" ? "人物" : ent.kind === "pokemon" ? "宝可梦" : ent.kind === "work" ? "作品" : "专题";
           let media = "";
-          if (ent.kind === "person" && ent.avatar) {
+          if ((ent.kind === "person" || ent.kind === "pokemon") && ent.avatar) {
             media = `<img class="pa-entity-card__avatar" src="${escapeHtml(ent.avatar)}" alt="" loading="lazy">`;
           } else if (ent.kind === "work" && ent.icon) {
             media = `<img class="pa-entity-card__icon" src="${escapeHtml(ent.icon)}" alt="" loading="lazy">`;
@@ -357,7 +357,8 @@
       let snippetHtml = "";
       if (hasQuery) snippetHtml = tidySnippet(entry.snippetHtml) || (api() ? api().highlightPlainText(leadPlain, lastParsed, 150) : escapeHtml(leadPlain));
       else if (leadPlain) snippetHtml = escapeHtml(leadPlain.length > 150 ? leadPlain.slice(0, 150) + "…" : leadPlain);
-      const where = (hasQuery && entry.fromPagefind) ? '<b class="srow__where">正文</b>' : "";
+      const where = (hasQuery && entry.fromPagefind) ? `<b class="srow__where">正文${entry.segmentNum ? " §" + escapeHtml(entry.segmentNum) : ""}</b>` : "";
+      const targetHref = (hasQuery && entry.deepUrl) ? entry.deepUrl : item.url;
 
       const names = item.people || [];
       const people = names.slice(0, 3).map(function (name, i) {
@@ -374,7 +375,7 @@
         <article data-pb-url="${escapeHtml(item.url)}" data-pb-title="${escapeHtml(item.title)}" data-pb-lead="${escapeHtml(String(leadPlain).slice(0, 220))}" data-pb-pub="${escapeHtml(pub)}" data-pb-orig="${escapeHtml(item.original_title || "")}" class="search-result-card search-result-card--row is-type-${typeClass(type)}${cover ? "" : " is-bare"}">
           <div class="search-result-card__body">
             <p class="srow__meta">${meta.join("")}</p>
-            <h2 class="srow__title"><a href="${escapeHtml(item.url)}">${titleHtml}</a></h2>
+            <h2 class="srow__title"><a href="${escapeHtml(targetHref)}">${titleHtml}</a></h2>
             ${snippetHtml ? `<p class="search-result-card__snippet srow__snippet">${where}${snippetHtml}</p>` : ""}
             ${people ? `<p class="srow__people">${people}</p>` : ""}
           </div>

@@ -6,7 +6,7 @@ permalink: /topics/chronology/
 description: "1989–2026 宝可梦开发思想演进九大世代总编年表：硬件约束、哲学范式、系统突破、一手双语原话证据与辩证张力。"
 ---
 {%- assign ch = site.data.topics_site.chronology -%}
-<div class="tp-hub tp-chrono" data-pagefind-body>
+<div class="tp-hub tp-chrono" data-pagefind-body data-pagefind-filter="edition:zh">
   <header class="library__head tp-hero">
     <p class="library__eyebrow">Intellectual Chronology · 1989–2026</p>
     <h1 class="library__title">宝可梦 30 年开发思想编年史</h1>

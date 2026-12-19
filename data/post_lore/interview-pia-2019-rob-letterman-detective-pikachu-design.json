@@ -1,0 +1,214 @@
+{
+ "id": "interview-pia-2019-rob-letterman-detective-pikachu-design",
+ "stem": "2019-05-02-interview-pia-2019-rob-letterman-detective-pikachu-design",
+ "rev": 1,
+ "built": "2026-12-20",
+ "kind": "interview",
+ "body": {
+  "kind": "segments",
+  "n": 10
+ },
+ "facets": {
+  "pokemon": [
+   {
+    "name": "皮卡丘",
+    "ndex": 25,
+    "seg": [
+     0,
+     1,
+     3,
+     5
+    ],
+    "as": [
+     "皮卡丘"
+    ],
+    "via": "tag"
+   }
+  ],
+  "works": [
+   {
+    "name": "名侦探皮卡丘",
+    "slug": "detective-pikachu",
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "大战外星人",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "格列佛游记",
+    "slug": null,
+    "seg": [
+     0
+    ],
+    "via": "entities"
+   },
+   {
+    "name": "哥斯拉",
+    "slug": null,
+    "seg": [
+     7
+    ],
+    "via": "entities"
+   }
+  ],
+  "people": [
+   {
+    "name": "罗伯·莱特曼",
+    "slug": "luo-bo-lai-te-man",
+    "role": "mentioned",
+    "seg": [
+     0
+    ]
+   },
+   {
+    "name": "贾斯蒂斯·史密斯",
+    "slug": "jia-si-di-si-shi-mi-si",
+    "role": "mentioned",
+    "seg": [
+     1,
+     5
+    ]
+   },
+   {
+    "name": "凯瑟琳·纽顿",
+    "slug": "kai-se-lin-niu-dun",
+    "role": "mentioned",
+    "seg": [
+     5
+    ]
+   },
+   {
+    "name": "瑞安·雷诺兹",
+    "slug": "rui-an-lei-nuo-zi",
+    "role": "mentioned",
+    "seg": [
+     5
+    ]
+   },
+   {
+    "name": "渡边谦",
+    "slug": "du-bian-qian",
+    "role": "mentioned",
+    "seg": [
+     6,
+     7
+    ]
+   },
+   {
+    "name": "竹内凉真",
+    "slug": "zhu-nei-liang-zhen",
+    "role": "mentioned",
+    "seg": [
+     6,
+     8
+    ]
+   }
+  ],
+  "places": [],
+  "concepts": [
+   {
+    "id": "illustration",
+    "name": "插画与设定图",
+    "facet": "art",
+    "seg": [
+     0
+    ],
+    "as": [
+     "主视觉"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "social-impact",
+    "name": "社会反响",
+    "facet": "audience",
+    "seg": [
+     0
+    ],
+    "as": [
+     "风靡"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "stage-model",
+    "name": "舞台取材",
+    "facet": "design",
+    "seg": [
+     0
+    ],
+    "as": [
+     "为蓝本"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "art-direction",
+    "name": "美术风格",
+    "facet": "art",
+    "seg": [
+     3
+    ],
+    "as": [
+     "真实感"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "camera",
+    "name": "视角与镜头",
+    "facet": "system",
+    "seg": [
+     3,
+     4
+    ],
+    "as": [
+     "镜头"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "pokemon-design",
+    "name": "宝可梦设计",
+    "facet": "design",
+    "seg": [
+     4
+    ],
+    "as": [
+     "宝可梦的设计"
+    ],
+    "via": "body"
+   },
+   {
+    "id": "voice",
+    "name": "配音",
+    "facet": "audio",
+    "seg": [
+     5,
+     6
+    ],
+    "as": [
+     "配音"
+    ],
+    "via": "body"
+   }
+  ]
+ },
+ "observations": [],
+ "relations": [],
+ "sources": {
+  "pokemon_names": "2026-09-23",
+  "tour_places": "2026-09-23",
+  "model": null,
+  "concepts": "2026-09-26"
+ },
+ "edited": false
+}
