@@ -5,6 +5,7 @@ holds, who and what it is about, and which languages it can be read in as small 
 {%- endcomment -%}
 {% assign rc = include.record %}
 {% assign rp = rc.post %}
+{% assign rhref = rc.en_url | default: rc.url %}
 {% assign ric = "" %}
 {% assign cf_kind = "" %}
 {% if rp %}
@@ -25,18 +26,19 @@ holds, who and what it is about, and which languages it can be read in as small 
 {%- comment -%} a portrait the library only has as a small magazine crop reads worse than no face at all (_data/english_discovery.yml) {%- endcomment -%}
 {% if cf_kind == 'portrait' and site.data.english_discovery.portrait_skip contains ric %}{% assign ric = '' %}{% assign cf_kind = '' %}{% endif %}
 <article class="en-rec en-rec--{{ rc.kind | default: 'interview' }}{% if ric == '' %} en-rec--bare{% endif %}">
-  <a class="en-rec__cover{% if cf_kind == 'tile' or cf_kind == 'portrait' %} en-rec__cover--{{ cf_kind }}{% endif %}" href="{{ rc.url | relative_url }}" tabindex="-1" aria-hidden="true">
+  <a class="en-rec__cover{% if cf_kind == 'tile' or cf_kind == 'portrait' %} en-rec__cover--{{ cf_kind }}{% endif %}" href="{{ rhref | relative_url }}" tabindex="-1" aria-hidden="true">
     {% if rpics.size > 1 %}<img src="{{ rpics[0] | relative_url }}" alt="" loading="lazy" decoding="async"><span class="en-rec__thumbs">{% for rpic in rpics offset: 1 %}<img src="{{ rpic | relative_url }}" alt="" loading="lazy" decoding="async">{% endfor %}</span>{% elsif ric != '' %}<img src="{{ ric | relative_url }}" alt="" loading="lazy" decoding="async">{% else %}<span><i class="fas {% if rc.kind == 'scan' %}fa-newspaper{% elsif rc.kind == 'blog' %}fa-pen-nib{% else %}fa-comments{% endif %}"></i><em>{{ rc.source | escape | truncate: 26 }}</em><small>{{ rc.year }}</small></span>{% endif %}
   </a>
   <div class="en-rec__body">
     <p class="en-rec__kicker"><span class="en-rec__kind">{% if rc.kind == 'scan' %}Magazine scan{% elsif rc.kind == 'blog' %}Game Freak blog{% else %}Interview{% endif %}</span>{{ rc.year }} · {{ rc.source | escape }}</p>
-    <h3><a href="{{ rc.url | relative_url }}">{{ rc.title | escape }}</a></h3>
+    <h3><a href="{{ rhref | relative_url }}">{{ rc.title | escape }}</a></h3>
     {% if rc.summary %}<p class="en-rec__sum">{{ rc.summary }}</p>{% endif %}
     {% if rc.works.size > 0 %}<p class="en-rec__line"><i class="fas fa-gamepad" aria-hidden="true"></i><span>Works discussed: {{ rc.works | join: '; ' | escape }}.</span></p>{% endif %}
     {% if rc.people.size > 0 %}<p class="en-rec__line"><i class="fas fa-user-group" aria-hidden="true"></i><span>People in this record: {% for person in rc.people %}<a href="{{ person.url | relative_url }}">{{ person.name_en | default: person.name | escape }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.</span></p>{% endif %}
     <p class="en-native" lang="zh-CN">{{ rc.chinese_title | escape }}</p>
     <ul class="en-langs" aria-label="Available source languages">
       {% if rc.original_en %}<li><a href="{{ rc.original_url | escape }}" lang="en" rel="noopener"><b>EN</b>Original English available</a></li>{% endif %}
+      {% if rc.en_url %}<li><a href="{{ rc.en_url | relative_url }}" lang="en"><b>EN</b>English AI translation</a></li>{% endif %}
       <li><a href="{{ rc.url | relative_url }}" lang="zh-CN"><b>中</b>{% if rc.chinese_translation %}Chinese translation available{% else %}Chinese archive record{% endif %}</a></li>
       {% if rc.ja_url %}<li><a href="{{ rc.ja_url | relative_url }}" lang="ja"><b>日</b>Japanese translation available</a></li>{% endif %}
     </ul>

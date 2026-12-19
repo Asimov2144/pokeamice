@@ -1,0 +1,247 @@
+@title
+Ken Sugimori and Yusuke Ohmura on Designing Pokémon
+@publication
+Pokémon Visual Art Book, BOOK 2
+@dek
+Game Freak's art director and the character designer who came to lead the Pokémon designs trace the road from Diamond and Pearl to Sun and Moon: Greninja, Mega Charizard X, the Ultra Beasts, the Rotom Dex, and the move to 3D CG
+@summary
+The Vol. 2 interview at the back of BOOK 2 of the 30th-anniversary Pokémon art book. Shusuke Motomiya talks with Ken Sugimori and Yusuke Ohmura about how the design team was handed on between *Diamond* and *Pearl* and *Sun* and *Moon*: Sugimori as the "finisher" who found less and less to correct, Ohmura as the one who ended up directing Sugimori. Along the way come Honchkrow, Dialga and Palkia, the fresh start of *Black* and *White*, Samurott's sea lion, Reshiram and Zekrom's generator tails, Greninja's pose, the two Mega Mewtwo, Atsuko Nishida's Mega Charizard X, Mega Mawile, Alolan Exeggutor, the Ultra Beasts, Solgaleo and Lunala, the Rotom Dex, and what 3D CG does well and badly.
+@1
+GAME FREAK Special Interview Vol. 2<br>
+Ken Sugimori, Managing Director and Art Director, GAME FREAK inc.<br>
+Yusuke Ohmura, character designer
+
+Interview and text: Shusuke Motomiya<br>
+◆ Main titles discussed: *Pokémon Diamond* and *Pearl*, *Pokémon Black* and *White*, *Pokémon X* and *Y*, *Pokémon Sun* and *Moon*
+@2
+Directing many talents so that they stay true to the world of Pokémon
+@3
+I've heard that from the development of *Pokémon Diamond* and *Pearl* onward, you actively brought in younger designers to work on the Pokémon.
+@4
+A designer's personality often carries over into the character of a Pokémon, so the more people take part, the better the chance of creating many different kinds. Since around *Ruby* and *Sapphire* I had been painfully aware that diversity doesn't come from me alone being fired up.
+
+I've never had formal training in drawing. As in the game industry generally at the time, at Game Freak it was simply the people in the organization who were good at drawing who served as designers. When people who had studied art seriously came into a place like that, I simply couldn't match them in skill (laughs). I won't say I wasn't frustrated, but I became able to leave things to the younger designers with confidence.
+@5
+Many talents come together, and you direct them so that they stay true to the world of Pokémon. So this setup is very effective both for protecting that world and for expanding it at the same time.
+@6
+In terms of drawing technique, it's only natural that people better than me will come along. But I had been working on Pokémon since the very beginning, so I took some pride in thinking that, for now at least, I had the most experience when it came to seeing the world of Pokémon in high resolution. So it became my role to guide the people who were good at drawing: “Please do it this way.”
+@7.caption
+The Game Freak design team around 2014 (front row center, Ken Sugimori; front row right, Yusuke Ohmura)
+@8
+When you directed Pokémon design proposals from other designers, what kind of advice or instructions did you actually give?
+@9
+The designers would come up with proposals, we would go back and forth on them from various angles, and at the end I would fine-tune the design and put it together as a model sheet. That role is called the finisher.
+
+But with someone as good as Yusuke Ohmura, there isn't much left to touch. Gradually I came to simply trace Ohmura-san's proposals as they were, and I started to worry: “What on earth am I doing? Isn't this wasted work...?” (laughs)
+@10
+How did Ohmura-san come to be so deeply involved in the designs of the *Pokémon* series?
+@11
+Around *Diamond* and *Pearl*, Ohmura-san was producing a lot of good designs, and so naturally came to hold an important position.
+
+For *Black* and *White*, I also asked Ohmura-san to design the human characters. One reason was that Ohmura-san had told me, “I want to do character design.” Of course, I had also judged for myself that “Ohmura-san will be fine.” The range of what I entrusted to Ohmura-san kept growing, and by *Sun* and *Moon* it was at the level of an art director.
+@12
+What qualities does a Pokémon designer need?
+@13
+Sugimori-san, what qualities do you look for in younger designers?
+@14
+When you create a character, whether a Pokémon or a person in the game, a good design is a given. Beyond that you need to think about it as a whole: what kind of creature it is, what its characteristics are, how it relates to people. Ohmura-san could do that. I was impressed: “This is someone who creates characters by thinking every element all the way through.”
+@15
+Ohmura-san, you were entrusted with designing both the Pokémon and the human characters. What was the work actually like?
+@16
+First of all, what I remember is that I went at it in a very positive spirit and enjoyed it. I joined Game Freak while *Diamond* and *Pearl* was in development. In those days designers also made all kinds of materials for the game. You were expected to do a bit of everything, and at one point I was making field and UI (user interface) assets too.
+
+In that situation I had the feeling that “what I love most is the job of drawing characters,” and I harbored an ambition: “Someday I'm going to be someone whose main job is character design.”
+@17
+You came across as really hungry for it (laughs).
+@18
+Well, I had ambition (laughs). I was wishing so hard, “I want to do character design, I want to, I want to,” and then I was entrusted with it, so I really enjoyed the work.
+@19
+Ohmura-san, what matters to you when you design Pokémon, and when you design human characters?
+@20
+It isn't all that interesting when I put it into words, but it's that the character's features come across clearly. What I care about is finishing it so that you can see how it lives and what its personality is, and find something interesting there. By interesting I mean many things: it might be cool, or funny, or so mysterious that it makes your heart race.
+@21
+How did the two of you actually work together at the time?
+@22
+On *Sun* and *Moon*, I was mainly in charge of designing the Pokémon, and Sugimori-san oversaw the human characters.
+@23
+As far as *Sun* and *Moon* goes, it felt more like I was helping Ohmura-san out.
+@24
+So Ohmura-san was directing you as well, Sugimori-san.
+@25
+That's right. So it came to be me asking Ohmura-san, “Is this all right?”
+@26
+It gave me a truly strange feeling. “Why am I telling Sugimori-san, one of the people who gave birth to Pokémon, ‘Please fix this part of the Pokémon's design’?” (laughs)
+@27
+We had decided to make it under that setup, so there's nothing particularly strange about it (laughs).
+@28
+If you're asking when the two of us did something like real teamwork, maybe it was around *X* and *Y*.
+@29
+It does feel as though we were joining forces then.
+@30
+How did that teamwork on *X* and *Y* actually go?
+@31
+The design of the Pokémon on a game's packaging is strongly influenced by the game's title. For *Diamond* and *Pearl*, for example, it's a Pokémon based on a diamond and a Pokémon based on a pearl. For *Black* and *White* it's black and white, for *Sun* and *Moon* it's the sun and the moon: to some extent it gets decided naturally. But *X* and *Y* was the one title that gave us trouble. “What are X and Y...?” For a while no ideas came.
+@32
+And those became Xerneas and Yveltal, who appear on the packaging of *X* and *Y*.
+@33
+For Xerneas and Yveltal, I made the base form, Ohmura-san added the details, and I did the finishing.
+@34
+I see. So Xerneas and Yveltal were born entirely of the two of you working together.
+@35
+Looking back at Pokémon design, from Pokémon Diamond and Pearl to Pokémon Sun and Moon
+@36
+In *Diamond* and *Pearl* there was the fun, and the emotional impact, of seeing Pokémon evolve that had never evolved before.
+@37
+The theme of *Ruby* and *Sapphire* was a reboot. We designed those Pokémon with a sense of starting afresh, whereas with *Diamond* and *Pearl*, including the evolutions of familiar Pokémon, the thinking was “let's bring it back a little toward the classic path.” Looking back, we felt we had gone too far into the eccentric with *Ruby* and *Sapphire*, and wanted to take another look at the simple, good feeling of the early days. I think that mindset led to having existing Pokémon evolve.
+@38
+Conversely, are the Pokémon that haven't evolved being deliberately kept from evolving?
+@39
+Pokémon that don't evolve have a unique presence, don't they? They're a little mysterious. But I also think it's a waste for them to stay where they are, so we are always considering the possibility of evolution, Mega Evolution included.
+@40
+Of the Pokémon that appeared in *Diamond* and *Pearl*, which are you attached to?
+@41
+The idea for Honchkrow came out of a casual chat with colleagues at the time, and I gave it form. Murkrow is designed to look as if it's wearing a hat, a bit like a witch, right? When we imagined it evolving into something like a wizard, the talk turned to “That's too obvious, it's boring,” so the boss of an evil organization became the motif.
+@42
+Our contrary streak coming out, I guess (laughs). But I think being contrary is an important mindset. Ordinary is no fun.
+@43
+When I was at Game Freak I heard that kind of thing a lot. “That's just ordinary,” or “That's a bit too literal.” It even made me stop and wonder, “Is ordinary bad?”
+@44
+It's hard to judge how much of a twist to give something. Depending on the character's role, sometimes it's better for it to be ordinary or plain.
+@45
+Which Pokémon from *Diamond* and *Pearl* are you attached to, Sugimori-san?
+@46
+Dialga and Palkia. I couldn't complete them even with the deadline right on top of me, and finished them by working through the night. How do you reflect the title *Diamond* and *Pearl* in the design of the Pokémon? How do you set the two dragons apart, and how do you express their characteristics, time and space? On top of that, they appear on the packaging, so there's an understanding that they have to look suitably impressive. Meeting all those requirements was really hard.
+
+I'm fairly contrary myself, so I didn't want to make the usual sort of dragon. My rebellious side kicked in, and I suffered for it (laughs).
+@47
+Was there a consistent theme to the designs of the Pokémon introduced in *Black* and *White*?
+@48
+*Black* and *White* was a fresh start too, in a different sense from *Ruby* and *Sapphire*. It was the title where we took on the challenge of “no existing Pokémon appear until you enter the Hall of Fame.” We wanted to avoid a situation where a player starts a completely new *Pokémon* game and runs into the same familiar Pokémon, so it became a world where “only new Pokémon appear from the start.”
+
+Until then, the likes of Pidgey had played the role of the Pokémon you meet early on. We would express that role with a different species, such as Pidove. If there was a theme, that was it. It took a lot of work, but I think we managed to finish without it feeling too similar to the past games.
+@49
+Of the Pokémon that appeared in *Black* and *White*, which are you attached to?
+@50
+For me it's Oshawott and its evolutions. As for how to design the first three that become your adventure partners, I had caught hold of a feeling when I designed Piplup for *Diamond* and *Pearl*: “In real life it would be hard to keep one, but it would be fun if you could.” That seemed like the right feeling. Following that line, I designed Oshawott based on a sea otter. The price was that Samurott's design just wouldn't come together...
+@51
+Just a sea otter that got bigger wouldn't do (laughs).
+@52
+The hint came from the powerful movements of the sea lions in a show I saw at an aquarium. Instead of a grown sea otter standing on two legs, it would evolve into Samurott, based on a sea lion, and go on all fours. That was the idea I hit on.
+@53
+How about you, Sugimori-san?
+@54
+The ones in *Black* and *White* where I came up with the idea from scratch and designed it are... Gothita, Gothorita and Gothitelle, and Heatmor. And Meloetta, I suppose.
+@55
+You drew a lot of model sheets, Sugimori-san.
+@56
+I was the finisher for the model sheets at that point, after all. For Reshiram and Zekrom there was an original draft, but the forms hadn't reached what the theme called for, so I finished them by heightening elements such as “pure white and pure black” and “the energy of enormous fire and electricity.”
+
+Once I hit on the rule that “the tail is the generator for each one's energy,” the shape came together all at once. For color, I added details like scales and fur, and worked in accents other than black and white, so that they wouldn't look flat. I still think, “They turned out cool.”
+@57
+What theme runs through the new Pokémon you designed for *X* and *Y*?
+@58
+We tried to bring in fantasy elements. We had always avoided making a fantasy-style role-playing game (RPG), but the setting, the Kalos region, has castles, so I thought, “That actually makes it interesting.” What would happen if we took the classic fantasy RPG route with Pokémon? With that in mind, we designed the evolutions of the first three based on a warrior, a mage and a ninja.
+@59
+Which of the Pokémon from *X* and *Y* are you attached to?
+@60
+Personally, Greninja. Greninja is the first Pokémon whose model sheet was adopted just as it was, without any corrections.
+@61
+Greninja's pose in the official artwork is striking.
+@62
+Greninja's design was born from that pose. When I managed to draw it, I knew I had something.
+@63
+For a Pokémon, I think the pose is so important that you could call it one of its characteristics.
+@64
+With Pokémon and human characters alike, Sugimori-san would tell me every so often that “the pose matters.” The one where that fell into place perfectly is Greninja.
+@65
+What about the designs of the Mega-Evolved Pokémon?
+@66
+The initial idea for Mega Evolution was to have existing Pokémon evolve one more stage. I thought that if we did that, the earlier evolutions might lose their value. After discussion, Mega Evolution became a timed evolution that reverts to the original form when the battle ends, which is how it works now.
+
+There are lots of stories behind the Mega Evolution designs. Take Mega Mewtwo X and Mega Mewtwo Y. At first I had designed only Mega Mewtwo Y. I thought, “As Mewtwo's intelligence and psychic powers increase, wouldn't it be interesting if it got smaller instead?” But I was told, “Too much of a twist,” and “It isn't cool in a straightforward way” (laughs). Taking those opinions on board, we made Mega Mewtwo X an orthodox one that powers up physically.
+@67
+There's an interesting story behind Charizard's Mega Evolution, too. At first we were making only Mega Charizard Y in-house at Game Freak, but when I asked the character designer Atsuko Nishida (who created Charizard's original design) for an opinion, the answer was “If it were me...” and out came the design that is now Mega Charizard X. I thought, “That's Nishida-san for you.”
+
+When we designed Mega Charizard Y, we worked out its shape from a rationale: the wings evolve and its ability to fly improves. Nishida-san's Mega Charizard X has no such rationale, but it's insanely cool. It brought home to me that “there's a strength in design that can wrestle logic to the ground.” I thought it would strike a chord with the fans, and decided we should adopt this one as well.
+@67.pull
+There's a strength in design that can wrestle logic to the ground.
+@68
+I was completely absorbed in designing Mega Mawile. I had always liked Mawile and had long been exploring designs for a pre-evolution or an evolution, but I felt “it's just not right” and had given up. Then the Mega Evolution project started, so I thought, “Let me give it one more try,” and began designing it of my own accord (laughs).
+
+I came up with several versions and finally settled on the present form, where the two jaws are like twin tails. I think I managed to express the sense of increased fighting power in a way that's easy to grasp. But I do wonder what the person who designed the original Mawile thinks of it, even now.
+@69
+That kind of conflict always comes with tampering with someone else's design.
+@70
+Is there a theme running through the new Pokémon you designed for *Sun* and *Moon*?
+@71
+Basically, a tropical feel. When we were developing *Sun* and *Moon* we went to the Hawaiian Islands for research, and as you'd expect, the birds, the flowers and the sea made the strongest impression. I felt we needed that tropical brilliance: bird-based Pokémon like Oricorio, flower-based Pokémon like Comfey.
+
+It was also my first time directing, so personally I had the feeling “I want to make this something like my own *Red* and *Green*.” I wanted to add more characters that are simple yet interesting and that people would love for a long time.
+@72
+What ideas were behind the designs of the regional forms? No matter how many times I see Alolan Exeggutor, it still makes me grin.
+@73
+Alolan Exeggutor is a special case. I asked Sugimori-san to design it, and the moment I said, “Please make Exeggutor's neck incredibly long,” I was already thinking, “This is going to be fun” (laughs).
+@74
+The fun of regional forms is that you can mix in humor. With the rationale that “because it's this land, it came to look like this,” you express something that comes from the place, and at the same time you get to add some humor. I enjoy that (laughs).
+@75
+What was the thinking behind the Ultra Beasts (UBs)?
+@76
+They came after Mega Evolution, so there was pressure to put in something out of the ordinary...
+@77
+Was it that you wanted to do things you couldn't do with regular Pokémon?
+@78
+“Try the things Sugimori-san wouldn't normally OK,” in other words. This applies to all of *Sun* and *Moon*: when it was settled that I would direct the Pokémon, I thought I had to carry on the design aesthetic that Sugimori-san had led until then, and at the same time show the point of my doing it. Within that, I think the Ultra Beasts are the sharpest edge.
+@79
+What makes an Ultra Beast an Ultra Beast?
+@80
+Ultra Beasts are beings whose expressions are hard to read. Some have no face, like Nihilego; some have their eyes hidden, like Celesteela. The standard for their design was that, compared with other Pokémon, they give off an air of “you probably can't communicate with this.” One of the basics of Pokémon design is that “it looks as if it could become your friend,” so I thought that if we turned that upside down, we could give them a different kind of thrill from the Pokémon before them.
+@80.pull
+One of the basics of Pokémon design is that “it looks as if it could become your friend,” so I thought that if we turned that upside down, we could give them a different kind of thrill from the Pokémon before them.
+@81
+Having them be creatures from a line apart from Pokémon is fair game as a setting, too, so I think the Ultra Beasts were a good thing.
+@82
+While I was designing them I felt nothing but fear: “Is this really OK...?” (laughs)
+@83
+Of the Pokémon that appeared in *Sun* and *Moon*, which are you especially attached to?
+@84
+The ones I'm attached to are Solgaleo and Lunala.
+
+I had always thought, “I can't draw shapes as beautiful as Sugimori-san's,” but with these two I think I produced designs that hold their own. For part of Lunala I was given an idea by Mana Ibe (a graphic designer in the Development Division of GAME FREAK inc.), so it isn't entirely my own work. But I poured in everything I had built up until then, and I feel a sense of achievement at having made it a culmination of my designs.
+@85
+In *Sun* and *Moon*, the thing I think I achieved great results with, both as a game system and as a design, is the Rotom Dex. Until then Rotom had gotten into home appliances. If we could put it into a Pokédex, I thought, couldn't we create a Pokédex with a mind of its own that would explain the game, guide you through the story, and even deliver system messages?
+
+But at first the development staff weren't very receptive. I was told all sorts of things: “Is it OK for a Pokémon to talk?” “When it's in the Pokédex, does it count as part of your party? How does that work?” ... In the end, it turned the Pokédex into a character and became an idea that led to today's Rotom Phone, so I'm glad. I think we were able to redefine the presence of the Pokédex.
+@86
+What makes 3D CG Pokémon appealing, and what to look for in them
+@87
+This volume, BOOK 2, includes many Pokémon, characters and field maps rendered in 3D CG. Please tell us what is appealing about 3D CG.
+@88
+What's interesting about Pokémon rendered in 3D CG comes down to their motion. How a Pokémon moves strengthens its character. When a talented animator brings them to life, wonderful expression comes out of it.
+@89
+The Pokémon are alive. The level of expression is in another league. In exchange, drawing the model sheets became a lot of work (laughs).
+@90
+We had to raise the density of the model sheets, so the designers' workload went up. 3D CG takes time to produce, so the deadlines for Pokémon designs moved earlier.
+@91
+Is there anything difficult about rendering Pokémon in 3D CG?
+@92
+When a manga character's hairstyle is reproduced on a figure, something feels a little off, right? That kind of “two-dimensional lie” makes the shape fall apart when you see it from all 360 degrees, so it's harder to get away with.
+@93
+Sugimori-san, you used to work things out in clay, didn't you? I folded origami.
+@94
+I still use clay sometimes. From certain angles, I can't work out the exact shape in my head. These days, though, the staff who do a temporary model in 3D software may be the majority, so mine is an ancient technique...
+@95
+What should we look for when looking at Pokémon in 3D CG?
+@96
+What 3D CG is bad at is reproducing nuance. It's good at rendering a shape accurately, but something like “the left-right asymmetry that arises naturally in a hand-drawn picture” is hard to express. For example, if the corners of a Pokémon's mouth are raised a few millimeters, it looks as if it's smiling, right? It's not good at expressing that kind of nuance. And nuance is very important for things like conveying cuteness.
+
+Pikachu as an illustration, for example, gives off a soft feel precisely because of the natural distortions of hand drawing, but in 3D CG the shape is all too accurate, and it can end up looking hard. Some of that can be covered by adding texture or with motion, but “how do we make it feel soft?” is the part that takes effort.
+@97
+Pokémon with a lot of relief look better now than they did as pixel art. Xerneas's antlers, for example, were designed with 3D CG in mind, in a form whose appeal would come across to the fullest once it was in 3D CG.
+@98
+In the pixel-art days we didn't do many designs with depth. In the pixel-art era, I think Xerneas's antlers would have been a flat, simple shape. Thanks to 3D CG, even a complex design like Xerneas's, with another antler behind the antler, can now be expressed on screen.
+@99
+When did the *Pokémon* series begin trying out 3D CG?
+@100
+From *Diamond* and *Pearl* we began rendering the fields in 3D CG. With *Black* and *White* we were conscious that “this will probably be the last of the pixel art,” and so it became a game that pursued pixel-art expression to its limit.
+@101
+[Continued in BOOK 3: the new generation of designers and Ken Sugimori, Vol. 3 →](/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/?lang=en)

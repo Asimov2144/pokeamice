@@ -34,6 +34,14 @@ kept on the turns even though the presentation around them is new.
 {% assign post_stem = page.path | split: "/" | last | split: "." | first %}
 {% assign ja_url = nil %}{% unless ja %}{% assign ja_url = site.data.ja_edition[post_stem] %}{% endunless %}
 {%- comment -%}
+  English beside the Chinese on the same page: a post with an `english:` block (tools/add-english.py)
+  carries translation_en on its turns. Both are printed, `zh | bi: en`, and data-text-lang on the root
+  says which shows; without the block `bi` returns the Chinese as it came (_plugins/bilingual.rb).
+  The prose body only: a scan or a technical report has its own body.
+{%- endcomment -%}
+{% assign en = nil %}{% assign ui_en = nil %}
+{% if page.english and ja == false %}{% assign en = page.english %}{% assign ui_en = site.data.ed_ui.en %}{% endif %}
+{%- comment -%}
   The source language, from wherever the post keeps it. GameSpot declared
   `en` under source.language and still showed "JA" beside English, because
   only original_lang was read and its default was Japanese. There is no
@@ -103,6 +111,8 @@ kept on the turns even though the presentation around them is new.
 {% endif %}
 {%- comment -%} the scan body shows every region crop in place; a cover photograph would repeat page one {%- endcomment -%}
 {% if is_scan %}{% assign hero = nil %}{% assign is_technical = false %}{% endif %}
+{% if is_scan or is_technical %}{% assign en = nil %}{% assign ui_en = nil %}{% endif %}
+{% if en %}{% assign reading_minutes_en = items | map: "translation_en" | join: " " | number_of_words | divided_by: 220 | at_least: 1 %}{% endif %}
 {% include interview-template.html %}
 {% include era-skin.html %}
 {%- comment -%} the other chapters of this piece, if it has any - for the nav after the body and the shelf at the end {%- endcomment -%}
@@ -134,7 +144,7 @@ kept on the turns even though the presentation around them is new.
   in bold, and a note on the cover says what the page is.
 {%- endcomment -%}
 {% assign digest = false %}{% if page.archive_type == "interview_excerpt" %}{% assign digest = true %}{% endif %}
-{% assign contents = "" | split: "" %}
+{% assign contents = "" | split: "" %}{% assign contents_en = "" | split: "" %}
 {% unless is_technical or is_scan %}
   {% for item in items %}
     {% if item.hidden == true %}{% continue %}{% endif %}
@@ -148,10 +158,12 @@ kept on the turns even though the presentation around them is new.
       {% if c_chap %}
         {% assign c_title = item.translation | default: item.title | default: item.original | strip_html | truncate: 48 %}
         {% assign contents = contents | push: c_title %}
+        {% if en %}{% assign c_title_en = item.translation_en | default: "" | truncate: 90 %}{% assign contents_en = contents_en | push: c_title_en %}{% endif %}
       {% endif %}
     {% elsif item.role == "question" %}
       {% assign c_title = item.chapter | default: item.translation | strip_html | strip | truncate: 48 %}
       {% assign contents = contents | push: c_title %}
+      {% if en %}{% assign c_title_en = item.chapter_en | default: item.translation_en | default: "" | truncate: 90 %}{% assign contents_en = contents_en | push: c_title_en %}{% endif %}
     {% endif %}
   {% endfor %}
 {% endunless %}
@@ -166,7 +178,8 @@ kept on the turns even though the presentation around them is new.
   whole [data-view] rule family - it did, and set this page's answers to
   0.92rem and hid every original toggle before this was removed.
 {%- endcomment -%}
-<main class="ed ed--form-{{ interview_template }}{% if is_technical %} ed--technical{% endif %}{% if is_scan %} ed--scan{% endif %}" role="main" data-parallel-translation data-view="{{ default_view }}" data-era-skin="{{ era_skin }}" data-source-kind="{{ source_kind }}" data-interview-template="{{ interview_template }}"{% if items.size == 0 %} data-prose-only{% endif %}>
+<main class="ed ed--form-{{ interview_template }}{% if is_technical %} ed--technical{% endif %}{% if is_scan %} ed--scan{% endif %}" role="main" data-parallel-translation data-view="{{ default_view }}" data-era-skin="{{ era_skin }}" data-source-kind="{{ source_kind }}" data-interview-template="{{ interview_template }}"{% if items.size == 0 %} data-prose-only{% endif %}{% if en %} data-text-lang="zh"{% endif %}>
+  {% if en %}{% include interview-text-lang.html part="early" %}{% endif %}
   {%- comment -%} where this piece sits: section › year › series or outlet {%- endcomment -%}
   {% if ja %}
   <nav class="crumbs" aria-label="現在位置">
@@ -176,7 +189,18 @@ kept on the turns even though the presentation around them is new.
     </ol>
   </nav>
   {% else %}
+  {% if en %}
+  <nav class="crumbs in-en" lang="en" aria-label="Where you are">
+    <ol class="crumbs__list">
+      <li class="crumbs__item"><a class="crumbs__link" href="{{ '/en/' | relative_url }}">English</a></li>
+      <li class="crumbs__item"><a class="crumbs__link" href="{{ '/en/interviews/' | relative_url }}">Interviews</a></li>
+      <li class="crumbs__item crumbs__item--here" aria-current="page"><span class="crumbs__here">{{ en.title | escape }}</span></li>
+    </ol>
+  </nav>
+  {% capture crumbs_zh %}{% include crumbs.html %}{% endcapture %}{{ crumbs_zh | replace_first: 'class="crumbs"', 'class="crumbs in-zh"' }}
+  {% else %}
   {% include crumbs.html %}
+  {% endif %}
   {% endif %}
 
   {%- comment -%}
@@ -188,28 +212,32 @@ kept on the turns even though the presentation around them is new.
     <summary class="ed-tools__summary">
       <span class="ed-tools__view"{% if items.size > 0 %} data-ed-current-view{% endif %}>{% if items.size > 0 %}{{ ui.v_translation }}{% else %}{{ ui.g_reading }}{% endif %}</span>
       <span class="ed-tools__gear" aria-hidden="true">⚙</span>
-      <span class="screen-reader-text">{{ ui.tools }}</span>
+      <span class="screen-reader-text">{{ ui.tools | bi: ui_en.tools }}</span>
     </summary>
     <div class="ed-tools__panel parallel-tools__panel">
+      {% if en %}<div class="ed-tools__group" role="group" aria-label="译文语言 {{ ui_en.g_lang }}">
+        <button type="button" class="ed-tools__btn" data-lang-choice="zh" aria-pressed="true" lang="zh-CN" data-tip="{{ ui_en.tip_zh }}">{{ ui_en.zh }}</button>
+        <button type="button" class="ed-tools__btn" data-lang-choice="en" aria-pressed="false" lang="en" data-tip="{{ ui_en.tip_en }}">{{ ui_en.en }}</button>
+      </div>{% endif %}
       {% if items.size > 0 %}<div class="ed-tools__group" role="group" aria-label="{{ ui.g_version }}">
-        <button type="button" class="ed-tools__btn is-active" data-view-choice="translation" aria-pressed="true" data-tip="{{ ui.tip_translation }}">{{ ui.v_translation }}</button>
-        <button type="button" class="ed-tools__btn" data-view-choice="parallel" aria-pressed="false" data-tip="{{ ui.tip_parallel }}">{{ ui.v_parallel }}</button>
-        <button type="button" class="ed-tools__btn" data-view-choice="original" aria-pressed="false" data-tip="{{ ui.tip_original }}">{{ ui.v_original }}</button>
+        <button type="button" class="ed-tools__btn is-active" data-view-choice="translation" aria-pressed="true" data-tip="{{ ui.tip_translation }}"{% if en %} data-tip-en="{{ ui_en.tip_translation }}"{% endif %}>{{ ui.v_translation | bi: ui_en.v_translation }}</button>
+        <button type="button" class="ed-tools__btn" data-view-choice="parallel" aria-pressed="false" data-tip="{{ ui.tip_parallel }}"{% if en %} data-tip-en="{{ ui_en.tip_parallel }}"{% endif %}>{{ ui.v_parallel | bi: ui_en.v_parallel }}</button>
+        <button type="button" class="ed-tools__btn" data-view-choice="original" aria-pressed="false" data-tip="{{ ui.tip_original }}"{% if en %} data-tip-en="{{ ui_en.tip_original }}"{% endif %}>{{ ui.v_original | bi: ui_en.v_original }}</button>
       </div>{% endif %}
       <div class="ed-tools__group" role="group" aria-label="{{ ui.g_theme }}">
-        <button type="button" class="ed-tools__btn is-active" data-theme-choice="auto" aria-pressed="true" data-tip="{% if ja %}{{ ui.tip_era }}{% else %}按原刊年代换版式：{{ era_label | default: '早期网页、杂志、Switch 时代各一套' }}{% endif %}">{{ ui.theme_auto }}</button>
-        <button type="button" class="ed-tools__btn" data-theme-choice="dark" aria-pressed="false" data-tip="{{ ui.tip_dark }}">{{ ui.theme_dark }}</button>
-        <button type="button" class="ed-tools__btn" data-theme-choice="clean" aria-pressed="false" data-tip="{{ ui.tip_clean }}">{{ ui.theme_clean }}</button>
+        <button type="button" class="ed-tools__btn is-active" data-theme-choice="auto" aria-pressed="true" data-tip="{% if ja %}{{ ui.tip_era }}{% else %}按原刊年代换版式：{{ era_label | default: '早期网页、杂志、Switch 时代各一套' }}{% endif %}">{{ ui.theme_auto | bi: ui_en.theme_auto }}</button>
+        <button type="button" class="ed-tools__btn" data-theme-choice="dark" aria-pressed="false" data-tip="{{ ui.tip_dark }}"{% if en %} data-tip-en="{{ ui_en.tip_dark }}"{% endif %}>{{ ui.theme_dark | bi: ui_en.theme_dark }}</button>
+        <button type="button" class="ed-tools__btn" data-theme-choice="clean" aria-pressed="false" data-tip="{{ ui.tip_clean }}"{% if en %} data-tip-en="{{ ui_en.tip_clean }}"{% endif %}>{{ ui.theme_clean | bi: ui_en.theme_clean }}</button>
       </div>
       <div class="ed-tools__group" role="group" aria-label="{{ ui.g_reading }}">
-        <button type="button" class="ed-tools__btn parallel-toolbar__zen-btn" id="zenModeToggle" aria-pressed="false" data-tip="{{ ui.tip_zen }}"{% if ja %} data-label-on="{{ ui.zen_off }}" data-label-off="{{ ui.zen }}"{% endif %}>{{ ui.zen }}</button>
+        <button type="button" class="ed-tools__btn parallel-toolbar__zen-btn" id="zenModeToggle" aria-pressed="false" data-tip="{{ ui.tip_zen }}"{% if ja %} data-label-on="{{ ui.zen_off }}" data-label-off="{{ ui.zen }}"{% elsif en %} data-tip-en="{{ ui_en.tip_zen }}" data-label-on-en="{{ ui_en.zen_off }}" data-label-off-en="{{ ui_en.zen }}"{% endif %}>{{ ui.zen | bi: ui_en.zen }}</button>
         {% if is_scan %}<button type="button" class="ed-tools__btn is-active" data-vertical-toggle aria-pressed="true" title="纵排区域的原文按原刊竖排">竖排原文</button>{% endif %}
       </div>
       {% if answerers.size > 0 %}
         <div class="ed-tools__group parallel-cast-bar" role="group" aria-label="{{ ui.g_cast }}">
-          <span class="ed-tools__label">{{ ui.cast }}</span>
-          {% for sp in answerers %}
-            <button type="button" class="ed-tools__btn parallel-cast-chip parallel-cast-chip--guest" data-speaker="{{ sp | escape }}" aria-pressed="false" data-tip="{{ ui.tip_cast_a }}{{ sp }}{{ ui.tip_cast_b }}">{{ sp }}</button>
+          <span class="ed-tools__label">{{ ui.cast | bi: ui_en.cast }}</span>
+          {% for sp in answerers %}{% assign sp_en = sp | speaker_en: en %}
+            <button type="button" class="ed-tools__btn parallel-cast-chip parallel-cast-chip--guest" data-speaker="{{ sp | escape }}" aria-pressed="false" data-tip="{{ ui.tip_cast_a }}{{ sp }}{{ ui.tip_cast_b }}"{% if en %} data-tip-en="{{ ui_en.tip_cast_a }}{{ sp_en }}{{ ui_en.tip_cast_b }}"{% endif %}>{{ sp | bi: sp_en }}</button>
           {% endfor %}
         </div>
       {% endif %}
@@ -221,11 +249,11 @@ kept on the turns even though the presentation around them is new.
     {%- comment -%} Cover: when, where, who, what - before a single control. {%- endcomment -%}
     <header class="ed-cover" data-era-word="{% if era_skin == "2019" %}{% if page.source_kind == "official_corporate_topic" %}TOPICS{% elsif page.archive_type == "developer_memoir" %}MEMOIR{% elsif page.archive_type == "developer_message" %}MESSAGE{% else %}INTERVIEW{% endif %}{% endif %}">
       <p class="ed-kicker">
-        <span class="ed-format">{{ template_info.name }}</span>
+        <span class="ed-format">{{ template_info.name | bi: ui_en.forms[interview_template] }}</span>
         <span>{{ page.date | date: "%Y" }}</span>
         {% if page.dateline %}<span>{{ page.dateline }}</span>{% endif %}
-        {% if outlet_short != "" %}<span>{{ outlet_short }}</span>{% endif %}
-        {% if ja %}<span class="ed-kicker__ai">AI翻訳</span>{% endif %}
+        {% if outlet_short != "" %}<span>{{ outlet_short | bi: en.publication }}</span>{% endif %}
+        {% if ja %}<span class="ed-kicker__ai">AI翻訳</span>{% endif %}{% if en %}<span class="ed-kicker__ai in-en" lang="en">{{ ui_en.note_b }}</span>{% endif %}
       </p>
       {%- comment -%}
         The display title can be the line itself - "Nintendo Switch 就是未来" -
@@ -234,7 +262,9 @@ kept on the turns even though the presentation around them is new.
         in the headline; the kicker and the dek already do.
       {%- endcomment -%}
       {%- comment -%} the inner span lets an era paint a highlight band behind each line {%- endcomment -%}
-      <h1 class="ed-title" data-pagefind-weight="8"><span class="ed-title__text">{{ page.display_title | default: page.title }}</span></h1>
+      <h1 class="ed-title{% if en %} in-zh{% endif %}" data-pagefind-weight="8"><span class="ed-title__text">{{ page.display_title | default: page.title }}</span></h1>
+      {%- comment -%} the English headline beside it, not inside it: the h1 is what search and the citation read {%- endcomment -%}
+      {% if en %}<p class="ed-title in-en" lang="en" role="heading" aria-level="1" data-pagefind-ignore><span class="ed-title__text">{{ en.title | escape }}</span></p>{% endif %}
       {%- comment -%}
         Who the piece is about. An interview names the people who answer; a
         technical feature has no answers, so it names the presenters the post
@@ -254,7 +284,7 @@ kept on the turns even though the presentation around them is new.
             {% if identity %}<a class="ed-person" href="{{ identity.url | relative_url }}">{% else %}<span class="ed-person">{% endif %}
               {% include person-avatar.html who=who_key post=page %}
               {% if pa_src != "" %}<img class="ed-person__avatar" src="{{ pa_src | relative_url }}" alt="" loading="lazy" width="28" height="28">{% endif %}
-              {% include person-name.html person=who_key native=who_native %}
+              {% if en %}<span class="in-zh">{% include person-name.html person=who_key native=who_native %}</span><span class="in-en" lang="en">{{ who | speaker_en: en | escape }}</span>{% else %}{% include person-name.html person=who_key native=who_native %}{% endif %}
             {% if identity %}</a>{% else %}</span>{% endif %}
             {% unless forloop.last %}<span class="ed-people__x"> × </span>{% endunless %}
           {% endfor %}
@@ -265,17 +295,19 @@ kept on the turns even though the presentation around them is new.
         <p class="ed-people">{{ page.interviewee | replace: "、", " × " | replace: ", ", " × " }}</p>
       {% endif %}
       {% if dek != "" %}
-        <p class="ed-dek">{{ dek }}</p>
+        <p class="ed-dek">{{ dek | bi: en.dek }}</p>
       {% endif %}
       <p class="ed-meta" data-pagefind-ignore>
-        {% if outlet_short != "" %}<span>{{ outlet_short }}</span>{% endif %}
+        {% if outlet_short != "" %}<span>{{ outlet_short | bi: en.publication }}</span>{% endif %}
         <span>{% if page.recruit.date_basis %}<a href="#recruit-version" data-tip="{{ page.recruit.date_basis | escape }}">约 {{ page.date | date: "%Y.%m" }}</a>{% else %}{{ page.date | date: "%Y.%m.%d" }}{% endif %}</span>
-        <span data-tip="{{ ui.read_tip }}">{{ ui.read_a }}{{ reading_minutes }}{{ ui.read_b }}</span>
+        {% if en %}<span data-tip="{{ ui.read_tip }}" data-tip-en="{{ ui_en.read_tip }}"><span class="in-zh">{{ ui.read_a }}{{ reading_minutes }}{{ ui.read_b }}</span><span class="in-en" lang="en">{{ reading_minutes_en }}{{ ui_en.read_b }}</span></span>{% else %}<span data-tip="{{ ui.read_tip }}">{{ ui.read_a }}{{ reading_minutes }}{{ ui.read_b }}</span>{% endif %}
         {% if source_url != "" %}<a href="{{ source_url | escape }}" target="_blank" rel="noopener" data-tip="{{ ui.src_tip }}{% if record_language != "" %}（{{ record_language | upcase }}）{% endif %}">{% if source_is_archive %}{% if ja %}原文のアーカイブ{% else %}原文存档{% endif %}{% else %}{{ ui.src_link }}{% endif %}</a>{% endif %}
-        <a class="ed-cite" href="#article-cite-box" role="button" data-cite-open hidden>引用</a>{% unless ja %}{% include article-cite-feedback.html errata_only=true %}{% endunless %}
+        <a class="ed-cite" href="#article-cite-box" role="button" data-cite-open hidden>{{ "引用" | bi: ui_en.cite }}</a>{% unless ja %}{% capture errata_link %}{% include article-cite-feedback.html errata_only=true %}{% endcapture %}{% if en %}{% assign errata_zh = "报错 ↗" %}{% assign errata_bi = errata_zh | bi: ui_en.errata %}{% assign errata_link = errata_link | replace: errata_zh, errata_bi | replace: "data-errata-link", ui_en.errata_attr %}{% endif %}{{ errata_link }}{% endunless %}
         {% if ja %}<a class="ed-lang" href="{{ page.zh_url | relative_url }}" hreflang="zh-CN" lang="zh-CN" data-tip="同一篇的中文版">中文</a>{% elsif ja_url %}<a class="ed-lang" href="{{ ja_url | relative_url }}" hreflang="ja" lang="ja" data-tip="同一篇的日文版（AI 翻译）">日本語</a>{% endif %}
+        {%- if en %}<a class="ed-lang in-zh" href="?lang=en" lang="en" data-lang-choice="en" data-tip="{{ ui_en.switch_to_en }}">{{ ui_en.en }}</a><a class="ed-lang in-en" href="{{ page.url | relative_url }}" lang="zh-CN" data-lang-choice="zh" data-tip="{{ ui_en.switch_to_zh }}">{{ ui_en.zh }}</a>{% endif %}
       </p>
       {% if ja %}<aside class="ed-digest-note ed-ai-note" role="note"><b>AI翻訳</b>この記事は、{{ outlet_short }}に{{ page.original_lang_name }}で掲載されたインタビューを、AI（機械翻訳）で日本語に訳したものです。人による校正は行っていません。発言は日本語で語られたものではなく、表現や細部が原文と異なる場合があります。正確な内容は{% if source_url != "" %}<a href="{{ source_url | escape }}" target="_blank" rel="noopener">原文</a>{% else %}原文{% endif %}をご確認ください。</aside>{% endif %}
+      {% if en %}<aside class="ed-digest-note ed-ai-note in-en" role="note" lang="en" data-pagefind-ignore><b>{{ ui_en.note_b }}</b>An AI translation made directly from the {{ page.english.from | default: "Japanese" }}, not through the Chinese. No one has proofread it yet, so check the original before quoting: “{{ ui_en.v_parallel }}” in the reading settings sets the two next to each other.</aside>{% endif %}
       {% if digest %}<aside class="ed-digest-note" role="note"><b>要点整理</b>本篇是玩家 wiki 对这篇杂志访谈的笔记式整理，条目和小标题沿用了 wiki 的写法，不是杂志原文的全文。要读原话，请以杂志为准。</aside>{% endif %}
       {%- comment -%} a magazine interview the archive only has from a transcript: ask for the page itself (_data/wanted.yml, /wanted/) {%- endcomment -%}
       {% unless ja %}{% assign wanted_hit = site.data.wanted.items | where: "post", post_stem | first %}{% if wanted_hit and wanted_hit.status == "text" %}<aside class="ed-digest-note ed-wanted-note" role="note"><b>原刊征集</b>本篇来自网上的转录或摘录，还缺《{{ wanted_hit.pub }}》{{ wanted_hit.issue }}的原刊页来核对。手上有这一期的话，<a href="{{ '/wanted/' | relative_url }}#{{ wanted_hit.id }}">看看缺哪几页 →</a></aside>{% endif %}{% endunless %}
@@ -302,7 +334,7 @@ kept on the turns even though the presentation around them is new.
       {% assign hero_cap_orig = hero.caption_original | default: hero.original_caption %}
       <figure class="ed-hero">
         <img src="{{ hero_src | relative_url }}" alt="{{ hero.alt | default: hero.caption | default: page.title | escape }}" fetchpriority="high" decoding="async">
-        {% if hero.caption %}<figcaption>{{ hero.caption }}{% if hero_cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ hero_cap_orig }}</span>{% endif %}</figcaption>{% endif %}
+        {% if hero.caption %}<figcaption>{{ hero.caption | bi: hero.caption_en }}{% if hero_cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ hero_cap_orig }}</span>{% endif %}</figcaption>{% endif %}
       </figure>
     {% elsif hero_custom_src %}
       <figure class="ed-hero">
@@ -313,10 +345,10 @@ kept on the turns even though the presentation around them is new.
     {% include interview-topic-nav.html %}
     {% if topic_count < 2 and contents.size >= 6 %}
       <details class="ed-contents" data-pagefind-ignore>
-        <summary class="ed-contents__summary"><span class="ed-contents__eyebrow">Contents</span> {{ ui.contents_a }}{{ contents.size }}{{ ui.contents_b }}</summary>
+        <summary class="ed-contents__summary"><span class="ed-contents__eyebrow">Contents</span> {% if en %}<span class="in-zh">{{ ui.contents_a }}{{ contents.size }}{{ ui.contents_b }}</span><span class="in-en" lang="en">{{ contents.size }} {{ ui_en.contents }}</span>{% else %}{{ ui.contents_a }}{{ contents.size }}{{ ui.contents_b }}{% endif %}</summary>
         <ol class="ed-contents__list">
           {% for c_title in contents %}
-            <li><a href="#chapter-{{ forloop.index }}">{{ c_title }}</a></li>
+            <li><a href="#chapter-{{ forloop.index }}">{{ c_title | bi: contents_en[forloop.index0] }}</a></li>
           {% endfor %}
         </ol>
       </details>
@@ -346,7 +378,7 @@ kept on the turns even though the presentation around them is new.
               {% if item.pair == "start" %}<div class="ed-figure-row">{% endif %}
               <figure class="ed-figure">
                 <img src="{{ src | relative_url }}" alt="{{ item.alt | default: item.caption | default: page.title | escape }}" loading="lazy" decoding="async">
-                {% if item.caption %}<figcaption>{{ item.caption }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
+                {% if item.caption %}<figcaption>{{ item.caption | bi: item.caption_en }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
               </figure>
               {% if item.pair == "end" %}</div>{% endif %}
             {% else %}
@@ -390,13 +422,13 @@ kept on the turns even though the presentation around them is new.
                 {% else %}
                   <figure class="ed-figure">
                     <img src="{{ src | relative_url }}" alt="{{ item.alt | default: item.caption | default: page.title | escape }}" loading="lazy" decoding="async">
-                    {% if item.caption %}<figcaption>{{ item.caption }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
+                    {% if item.caption %}<figcaption>{{ item.caption | bi: item.caption_en }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
                   </figure>
                 {% endif %}
                 {% assign fig_run_rem = fig_run_rem | minus: 1 %}
                 {% if fig_run_rem == 0 %}
                   {% if fig_run_shared %}
-                    </div>{% if item.caption %}<figcaption>{{ item.caption }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}</figure>
+                    </div>{% if item.caption %}<figcaption>{{ item.caption | bi: item.caption_en }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}</figure>
                   {% else %}
                     </div>
                   {% endif %}
@@ -405,7 +437,7 @@ kept on the turns even though the presentation around them is new.
               {% else %}
                 <figure class="ed-figure">
                   <img src="{{ src | relative_url }}" alt="{{ item.alt | default: item.caption | default: page.title | escape }}" loading="lazy" decoding="async">
-                  {% if item.caption %}<figcaption>{{ item.caption }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
+                  {% if item.caption %}<figcaption>{{ item.caption | bi: item.caption_en }}{% if cap_orig %}<span class="ed-figcap-orig" lang="{{ page.original_lang | default: "ja" }}">{{ cap_orig }}</span>{% endif %}</figcaption>{% endif %}
                 </figure>
               {% endif %}
             {% endif %}
@@ -431,10 +463,10 @@ kept on the turns even though the presentation around them is new.
             <section class="ed-chapter" id="chapter-{{ chapter }}">
               <header class="ed-chapter__head">
                 <span class="ed-chapter__num">{% if chapter < 10 %}0{% endif %}{{ chapter }}</span>
-                <h2 class="ed-chapter__title">{{ heading_text }}</h2>
+                <h2 class="ed-chapter__title">{{ heading_text | bi: item.translation_en }}</h2>
               </header>
           {% else %}
-            {% if digest %}<h3 class="ed-heading ed-heading--sub" id="section-{{ forloop.index }}">{{ heading_text }}</h3>{% else %}<h2 class="ed-heading" id="section-{{ forloop.index }}">{{ heading_text }}</h2>{% endif %}
+            {% if digest %}<h3 class="ed-heading ed-heading--sub" id="section-{{ forloop.index }}">{{ heading_text | bi: item.translation_en }}</h3>{% else %}<h2 class="ed-heading" id="section-{{ forloop.index }}">{{ heading_text | bi: item.translation_en }}</h2>{% endif %}
           {% endif %}
 
         {% elsif item_type == "video" %}
@@ -460,17 +492,19 @@ kept on the turns even though the presentation around them is new.
           <section class="ed-chapter" id="chapter-{{ chapter }}">
             <header class="ed-chapter__head{% unless item.chapter %} ed-chapter__head--untitled{% endunless %}">
               <span class="ed-chapter__num">{% if chapter < 10 %}0{% endif %}{{ chapter }}</span>
-              {% if item.chapter %}<h2 class="ed-chapter__title">{{ item.chapter }}</h2>{% endif %}
+              {% if item.chapter %}<h2 class="ed-chapter__title">{{ item.chapter | bi: item.chapter_en }}</h2>{% endif %}
             </header>
             <div class="ed-turn ed-turn--question parallel-text__block has-speaker speaker-is-question" id="segment-{{ forloop.index }}" data-speaker="{{ item.speaker | default: interviewer_label | escape }}">
-              <p class="ed-turn__who">{{ item.speaker | default: interviewer_label }}</p>
+              {% assign who_zh = item.speaker | default: interviewer_label %}{% assign who_en = who_zh | speaker_en: en %}
+              <p class="ed-turn__who">{{ who_zh | bi: who_en }}</p>
               <div class="ed-turn__text parallel-text__pair">
                 {% assign seg_lang = item.original_lang | default: original_lang %}
                 <details class="parallel-text__cell parallel-text__cell--original"{% if seg_lang != "" %} lang="{{ seg_lang }}"{% endif %}>
                   <summary class="ed-orig-toggle parallel-text__original-toggle" aria-label="{{ ui.orig_toggle }}"><span aria-hidden="true">{% if seg_lang != "" %}{{ seg_lang | slice: 0, 2 | upcase }}{% else %}原{% endif %}</span></summary>
                   <div class="ed-orig">{{ item.original | markdownify }}</div>
                 </details>
-                <div class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ item.translation | markdownify }}</div>
+                <div class="ed-trans{% if en and item.translation_en %} in-zh{% endif %} parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ item.translation | markdownify }}</div>
+                {% if en and item.translation_en %}<div class="ed-trans ed-trans--en in-en parallel-text__cell parallel-text__cell--translation" lang="en">{{ item.translation_en | markdownify }}</div>{% endif %}
               </div>
               {% include interview-turn-note.html %}
             </div>
@@ -498,7 +532,7 @@ kept on the turns even though the presentation around them is new.
             {% assign classes = classes | append: " ed-lead" %}{% assign lead_done = true %}
           {% endif %}
           <div class="{{ classes }}" id="segment-{{ forloop.index }}"{% if item.speaker %} data-speaker="{{ item.speaker | escape }}"{% endif %}>
-            {% if is_commentary %}<p class="ed-turn__who">{% if item.speaker %}{{ item.speaker }} · {% endif %}作者解说</p>{% elsif item.speaker %}<p class="ed-turn__who">{{ item.speaker }}</p>{% endif %}
+            {% if is_commentary %}<p class="ed-turn__who">{% if item.speaker %}{{ item.speaker }} · {% endif %}作者解说</p>{% elsif item.speaker %}{% assign who_en = item.speaker | speaker_en: en %}<p class="ed-turn__who">{{ item.speaker | bi: who_en }}</p>{% endif %}
             <div class="ed-turn__text parallel-text__pair">
               {% assign seg_lang = item.original_lang | default: original_lang %}
               {% assign orig_rendered = item.original | markdownify %}
@@ -511,7 +545,8 @@ kept on the turns even though the presentation around them is new.
                 <summary class="ed-orig-toggle parallel-text__original-toggle" aria-label="{{ ui.orig_toggle }}"><span aria-hidden="true">{% if seg_lang != "" %}{{ seg_lang | slice: 0, 2 | upcase }}{% else %}原{% endif %}</span></summary>
                 <div class="ed-orig">{{ orig_rendered }}</div>
               </details>
-              <div class="ed-trans parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ trans_rendered }}</div>
+              <div class="ed-trans{% if en and item.translation_en %} in-zh{% endif %} parallel-text__cell parallel-text__cell--translation" lang="{{ translation_lang }}">{{ trans_rendered }}</div>
+              {% if en and item.translation_en %}<div class="ed-trans ed-trans--en in-en parallel-text__cell parallel-text__cell--translation" lang="en">{{ item.translation_en | markdownify }}</div>{% endif %}
             </div>
             {%- comment -%}
               The import pipeline writes `note: ""` on every turn, and an
@@ -522,12 +557,12 @@ kept on the turns even though the presentation around them is new.
             {% if item.pokemon_refs and item.pokemon_refs.size > 0 %}
               <aside class="ed-pokemon-refs" aria-label="本段提及的宝可梦官方立绘" data-pagefind-ignore>
                 <div class="ed-pokemon-refs__grid">
-                  {% for mon in item.pokemon_refs %}
+                  {% for mon in item.pokemon_refs %}{% assign mon_en = mon.name | pokemon_en: en %}{% assign mon_note_en = mon.note | pokemon_en: en %}
                     <figure class="ed-pokemon-card">
                       <img src="{{ mon.image | relative_url }}" alt="{{ mon.name | escape }}官方立绘" width="280" height="280" loading="lazy" decoding="async">
                       <figcaption>
-                        <span class="ed-pokemon-card__name">{{ mon.name }}</span>
-                        {% if mon.dex or mon.note %}<span class="ed-pokemon-card__meta">{{ mon.dex }}{% if mon.dex and mon.note %} · {% endif %}{{ mon.note }}</span>{% endif %}
+                        <span class="ed-pokemon-card__name">{{ mon.name | bi: mon_en }}</span>
+                        {% if mon.dex or mon.note %}<span class="ed-pokemon-card__meta">{{ mon.dex }}{% if mon.dex and mon.note %} · {% endif %}{{ mon.note | bi: mon_note_en }}</span>{% endif %}
                       </figcaption>
                     </figure>
                   {% endfor %}
@@ -537,8 +572,8 @@ kept on the turns even though the presentation around them is new.
           </div>
           {% if item.pull %}
             <blockquote class="ed-pull">
-              <p>{{ item.pull }}</p>
-              {% if item.speaker %}<footer>— {{ item.speaker }}</footer>{% endif %}
+              <p>{{ item.pull | bi: item.pull_en }}</p>
+              {% if item.speaker %}<footer>— {{ item.speaker | bi: who_en }}</footer>{% endif %}
             </blockquote>
           {% endif %}
         {% endif %}
@@ -579,12 +614,18 @@ kept on the turns even though the presentation around them is new.
         {{ page.summary | markdownify }}
       </aside>
     {% elsif summary_len > 140 and is_technical == false %}
-      <aside class="ed-epilogue">
+      <aside class="ed-epilogue{% if en %} in-zh{% endif %}">
         <h2>{{ ui.summary_h }}</h2>
         {{ summary_text | markdownify }}
       </aside>
+      {% if en.summary %}<aside class="ed-epilogue in-en" lang="en" data-pagefind-ignore>
+        <h2>{{ ui_en.summary_h }}</h2>
+        {{ en.summary | markdownify }}
+      </aside>{% endif %}
     {% endif %}
-    {% if content != "" and items.size > 0 %}
+    {%- comment -%} An empty body still comes out of Markdown as a line break, which used to draw an empty box here. {%- endcomment -%}
+    {% assign body_note = content | strip %}
+    {% if body_note != "" and items.size > 0 %}
       <aside class="ed-epilogue parallel-translation__note">{{ content }}</aside>
     {% endif %}
 
@@ -593,16 +634,21 @@ kept on the turns even though the presentation around them is new.
     {% endif %}
 
     {%- comment -%} What this piece names, and what it is tied to: the same index the App's dex machine reads. {%- endcomment -%}
-    {% unless ja %}{% include post-lore.html %}{% endunless %}
+    {% if en %}<div class="in-zh">{% include post-lore.html %}</div>{% else %}{% unless ja %}{% include post-lore.html %}{% endunless %}{% endif %}
 
     {%- comment -%} The shelf: the rest of the series, the same people, the same game, the same outlet. {%- endcomment -%}
-    {% if ja %}{% include ja-related.html %}{% else %}{% include interview-related.html %}{% endif %}
+    {% if ja %}{% include ja-related.html %}{% elsif en %}<div class="in-zh">{% include interview-related.html %}</div>{% include interview-more-english.html %}{% else %}{% include interview-related.html %}{% endif %}
 
     {%- comment -%} Archive layer: for whoever comes to check, not to read. {%- endcomment -%}
     <footer class="ed-archive">
-      {% unless ja %}{% include article-cite-feedback.html %}{% endunless %}
+      {% if en %}{% capture cite_bar %}{% include article-cite-feedback.html %}{% endcapture %}
+        {%- for pair in ui_en.cite_bar -%}
+          {%- assign bar_zh = pair[0] -%}{%- assign bar_bi = bar_zh | bi: pair[1] -%}
+          {%- assign bar_from = ">" | append: bar_zh -%}{%- assign bar_to = ">" | append: bar_bi -%}
+          {%- assign cite_bar = cite_bar | replace: bar_from, bar_to -%}
+        {%- endfor -%}{{ cite_bar }}{% else %}{% unless ja %}{% include article-cite-feedback.html %}{% endunless %}{% endif %}
       <details class="ed-archive__record parallel-archive-record">
-        <summary class="parallel-archive-record__heading"><span class="parallel-archive-record__eyebrow">Archive</span> {{ ui.archive }}</summary>
+        <summary class="parallel-archive-record__heading"><span class="parallel-archive-record__eyebrow">Archive</span> {{ ui.archive | bi: ui_en.archive }}</summary>
         <dl class="parallel-archive-record__grid">
           <div><dt>Date</dt><dd>{{ page.date | date: "%Y.%m.%d" }}</dd></div>
           <div><dt>Source</dt><dd>{% if source_url != "" %}<a href="{{ source_url | escape }}" target="_blank" rel="noopener">{{ record_source_title }}</a>{% else %}{{ record_source_title }}{% endif %}</dd></div>
@@ -621,9 +667,10 @@ kept on the turns even though the presentation around them is new.
         <a href="{{ page.zh_url | relative_url }}" hreflang="zh-CN">中文版</a>
         <a href="#parallel-reading">ページの先頭へ</a>
         {% else %}
-        <a href="{{ '/search/?type=访谈翻译' | relative_url }}">访谈索引</a>
-        <a href="{{ '/timeline/' | relative_url }}">时间线</a>
-        <a href="#parallel-reading">回到开头</a>
+        {% if en %}<a class="in-en" href="{{ '/en/interviews/' | relative_url }}" lang="en">{{ ui_en.route_index }}</a>{% endif %}
+        <a{% if en %} class="in-zh"{% endif %} href="{{ '/search/?type=访谈翻译' | relative_url }}">访谈索引</a>
+        <a{% if en %} class="in-zh"{% endif %} href="{{ '/timeline/' | relative_url }}">时间线</a>
+        <a href="#parallel-reading">{{ "回到开头" | bi: ui_en.route_top }}</a>
         {% endif %}
       </nav>
       {% unless ja %}{% include article-references.html %}{% endunless %}
@@ -632,6 +679,7 @@ kept on the turns even though the presentation around them is new.
 </main>
 
 {% include interview-reader-script.html %}
+{% if en %}{% include interview-text-lang.html part="switch" %}{% endif %}
 <script>
   // The summary shows the current view as a word; keep it in step with the
   // shared script, which sets data-view on the root.
@@ -640,8 +688,11 @@ kept on the turns even though the presentation around them is new.
     var label = document.querySelector("[data-ed-current-view]");
     if (!root || !label) return;
     var names = { translation: "{{ ui.v_translation }}", parallel: "{{ ui.v_parallel }}", original: "{{ ui.v_original }}" };
-    var sync = function () { label.textContent = names[root.getAttribute("data-view")] || "{{ ui.v_translation }}"; };
+    {% if en %}var namesEn = { translation: "{{ ui_en.v_translation }}", parallel: "{{ ui_en.v_parallel }}", original: "{{ ui_en.v_original }}" };
+    var sync = function () { label.textContent = (root.getAttribute("data-text-lang") === "en" ? namesEn : names)[root.getAttribute("data-view")] || "{{ ui.v_translation }}"; };
+    new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ["data-view", "data-text-lang"] });
+    {% else %}var sync = function () { label.textContent = names[root.getAttribute("data-view")] || "{{ ui.v_translation }}"; };
     new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ["data-view"] });
-    sync();
+    {% endif %}    sync();
   })();
 </script>

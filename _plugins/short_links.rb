@@ -91,6 +91,8 @@ module PokeAmice
       title = CGI.escapeHTML(doc.data['title'].to_s)
       lang = doc.collection.label == 'ja' ? 'ja' : 'zh-CN'
       go = path.to_json
+      # a post with an English translation passes the asked-for language on (?lang=en, assets/js/cite.js)
+      go += '+(/[?&]lang=en\b/.test(location.search)?"?lang=en":"")' if doc.data['english']
       <<~HTML
         <!DOCTYPE html>
         <html lang="#{lang}"><head><meta charset="utf-8">

@@ -70,3 +70,68 @@ ja:
   summary_h: 概要
   archive: 記事情報
   archive_route: 関連ページ
+# 中文页里英文译文那一面的界面文字（帖子带 english: 块才用得上；见 _plugins/bilingual.rb）。
+# 版式里是「中文 | bi: 英文」成对输出，缺一条就只显示中文。
+en:
+  tools: Reading settings
+  g_lang: Translation language
+  zh: 中文
+  en: English
+  tip_zh: 译文用中文
+  tip_en: 译文换成英文（AI 译，未经人工校对）
+  switch_to_en: 切到英文译文（AI 译，未经人工校对）
+  switch_to_zh: Back to the Chinese translation
+  g_version: Version
+  v_translation: Translation
+  v_parallel: Side by side
+  v_original: Original
+  tip_translation: The English translation only
+  tip_parallel: Original and English, paragraph by paragraph
+  tip_original: The original text only
+  g_theme: Theme
+  theme_auto: Period style
+  theme_dark: Dark
+  tip_dark: Dark paper, for reading at night
+  theme_clean: Plain
+  tip_clean: White page, no period styling
+  g_reading: Reading
+  zen: Focus
+  zen_off: Leave focus
+  tip_zen: Hide the site’s menus and keep the text
+  cast: "Only "
+  tip_cast_a: "Show only the turns of "
+  tip_cast_b: " (click again to show everyone)"
+  read_tip: Estimated from the length of the English, at 220 words a minute
+  read_b: " min read"
+  src_link: Original ↗
+  cite: Cite
+  errata: Report an error ↗
+  errata_attr: 'data-errata-link data-tip-en="A wrong word, name or date? Select the sentence first, then send the prefilled issue"'
+  # 页脚引用条（_includes/article-cite-feedback.html）的按钮，左边要和那里的字一样
+  cite_bar:
+    复制引用: Copy citation
+    引用格式: Citation formats
+    报错 / 译文指正 ↗: Report an error ↗
+    复制勘误卡片: Copy an error report
+  archive: Record
+  route_index: All interviews
+  route_top: Back to the top
+  topics: In this interview
+  contents: chapters
+  summary_h: About this interview
+  note_b: AI translation
+  # 宝可梦系列访谈里不是人名的发言人
+  names:
+    全体: Everyone
+    全员: Everyone
+    众人: Everyone
+    一同: Everyone
+    编辑部: Editors
+  # _data/interview_templates.yml 的内容形式
+  forms:
+    conversation: Interview
+    roundtable: Roundtable
+    longform: Feature interview
+    profile: Profile
+    annotated: Annotated excerpts
+    narrative: Feature

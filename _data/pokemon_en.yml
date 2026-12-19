@@ -1,0 +1,106 @@
+# 宝可梦名的英文，按站内用的简体中文名查。给有英文译文的访谈用：段落里官方立绘卡片的名字与小字
+# （pokemon_refs 的 name / note），_plugins/bilingual.rb 的 pokemon_en 取它。英文名以官方英文图鉴为准。
+names:
+  妙蛙种子: Bulbasaur
+  妙蛙花: Venusaur
+  小火龙: Charmander
+  杰尼龟: Squirtle
+  皮卡丘: Pikachu
+  皮皮: Clefairy
+  小磁怪: Magnemite
+  三合一磁怪: Magneton
+  耿鬼: Gengar
+  椰蛋树: Exeggutor
+  钻角犀兽: Rhydon
+  宝石海星: Starmie
+  拉普拉斯: Lapras
+  百变怪: Ditto
+  卡比兽: Snorlax
+  火暴兽: Typhlosion
+  皮丘: Pichu
+  皮宝宝: Cleffa
+  乌波: Wooper
+  黑暗鸦: Murkrow
+  雷公: Raikou
+  炎帝: Entei
+  水君: Suicune
+  洛奇亚: Lugia
+  盖欧卡: Kyogre
+  固拉多: Groudon
+  波加曼: Piplup
+  乌鸦头头: Honchkrow
+  洛托姆图鉴: Rotom Dex
+  帝牙卢卡: Dialga
+  帕路奇亚: Palkia
+  水水獭: Oshawott
+  大剑鬼: Samurott
+  哥德宝宝: Gothita
+  哥德小姐: Gothitelle
+  熔蚁兽: Heatmor
+  莱希拉姆: Reshiram
+  捷克罗姆: Zekrom
+  美洛耶塔: Meloetta
+  甲贺忍蛙: Greninja
+  哲尔尼亚斯: Xerneas
+  伊裴尔塔尔: Yveltal
+  狙射树枭: Decidueye
+  花舞鸟: Oricorio
+  夜盗火蜥: Salandit
+  花疗环环: Comfey
+  索尔迦雷欧: Solgaleo
+  露奈雅拉: Lunala
+  虚吾伊德: Nihilego
+  铁火辉夜: Celesteela
+  美录坦: Meltan
+  美录梅塔: Melmetal
+  敲音猴: Grookey
+  轰擂金刚猩: Rillaboom
+  炎兔儿: Scorbunny
+  贪心栗鼠: Skwovet
+  藏饱栗鼠: Greedent
+  啃果虫: Applin
+  苹裹龙: Flapple
+  丰蜜龙: Appletun
+  颤弦蝾螈: Toxtricity
+  拳拳蛸: Clobbopus
+  八爪武师: Grapploct
+  迷布莉姆: Hatenna
+  布莉姆温: Hatterene
+  堵拦熊: Obstagoon
+  葱游兵: Sirfetch’d
+  大王铜象: Copperajah
+  盐石宝: Nacli
+  毛崖蟹: Klawf
+  热辣娃: Capsakid
+  狠辣椒: Scovillain
+  拖拖蚓: Orthworm
+  缠红鹤: Flamigo
+  轻身鳕: Veluza
+  土王: Clodsire
+  雄伟牙: Great Tusk
+  吼叫尾: Scream Tail
+  铁武者: Iron Valiant
+  故勒顿: Koraidon
+  密勒顿: Miraidon
+  波荡水: Walking Wake
+  破空焰: Gouging Fire
+  猛雷鼓: Raging Bolt
+  超级喷火龙X: Mega Charizard X
+  超级喷火龙Y: Mega Charizard Y
+  超级超梦X: Mega Mewtwo X
+  超级超梦Y: Mega Mewtwo Y
+  超级大嘴娃: Mega Mawile
+  超级雷丘X: Mega Raichu X
+  超级雷丘Y: Mega Raichu Y
+  超级宝石海星: Mega Starmie
+  超级姆克鹰: Mega Staraptor
+  超级超能妙喵: Mega Meowstic
+  超级龟足巨铠: Mega Barbaracle
+  超极巨化苹裹龙／丰蜜龙: Gigantamax Flapple / Appletun
+notes:
+  脸颊雀斑: Freckled cheeks
+  阿罗拉的样子: Alolan Form
+  洗翠的样子: Hisuian Form
+  帕底亚的样子: Paldean Form
+  超极巨化的样子: Gigantamax
+  呼拉风格: Pa’u Style

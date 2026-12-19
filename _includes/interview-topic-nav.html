@@ -19,7 +19,8 @@ No topics invented and no source text moved. A short piece needs no menu.
       {% unless digest and t_chap == false %}
         {% assign topic_count = topic_count | plus: 1 %}
         {% assign t_label = t.translation | default: t.title | default: t.original | strip_html %}
-        {% capture t_link %}<li><a href="#{{ t_id }}">{{ t_label | escape }}</a></li>{% endcapture %}
+        {% assign t_label = t_label | escape %}
+        {% capture t_link %}<li><a href="#{{ t_id }}">{{ t_label | bi: t.translation_en }}</a></li>{% endcapture %}
         {% assign topic_links = topic_links | append: t_link %}
       {% endunless %}
     {% elsif t.role == "question" %}{% assign topic_chapter = topic_chapter | plus: 1 %}{% endif %}
@@ -27,7 +28,7 @@ No topics invented and no source text moved. A short piece needs no menu.
 {% endif %}
 {% if topic_count >= 2 %}
   <details class="ed-topic-nav" data-pagefind-ignore{% if topic_count <= 6 %} open{% endif %}>
-    <summary>本篇话题 <span>{{ topic_count }}</span></summary>
+    <summary>{{ "本篇话题" | bi: ui_en.topics }} <span>{{ topic_count }}</span></summary>
     <nav aria-label="本篇话题"><ol>{{ topic_links }}</ol></nav>
   </details>
 {% endif %}

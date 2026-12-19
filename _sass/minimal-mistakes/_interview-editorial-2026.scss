@@ -188,6 +188,8 @@ $e26-measure: 720px;
   .ed-title, .ed-chapter__title, .ed-chapter:not(:has(.ed-chapter__title)) .ed-turn--question .ed-trans, .ed-turn--question .ed-trans, .ed-lead .ed-trans, .ed-pull p, .ed-turn--answer .ed-turn__who, .ed-related__name, .ed-series__link, .ed-contents__summary, .ed-contents__list a, .ed-meta a, .ed-archive .parallel-archive-route a { color: #f2f2ee; }
   .ed-meta, .ed-contents, .ed-epilogue, .ed-series, .ed-series__item, .ed-related__card { border-color: #33332f; }
   .ed-orig-toggle, .ed-tools__summary, .ed-tools__btn, .ed-tools[open] .ed-tools__panel, .parallel-text__block.is-note-open .parallel-text__note-popover { background: #1c1c1a; border-color: #44443f; color: #c9c9c4; }
+  .ed-tools__btn.is-active, .ed-tools__btn[aria-pressed="true"], .ed-tools__btn.is-filter-active { background: #e8e8e4; border-color: #e8e8e4; color: #1c1c1a; }
+  .ed-dek, .ed-kicker { color: #b4b4ae; }
   .ed-related__card:hover { border-top-color: #f2f2ee; }
   .ed-meta, .ed-contents__eyebrow, .ed-related__eyebrow, .ed-pull footer, .ed-series-nav__label, .ed-epilogue h2, .ed-related__kicker, .ed-series__item.is-current::before, .ed-series__item.is-current .ed-series__link::after { color: $e26-ink-faint; }
 }

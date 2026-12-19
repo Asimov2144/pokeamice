@@ -50,6 +50,8 @@ search: false
 @import "minimal-mistakes/guide";
 /* 日文版：入口页列表、语言切换与 AI 翻译标注 */
 @import "minimal-mistakes/ja";
+/* 同一页上的中文 / 英文译文切换 */
+@import "minimal-mistakes/text-lang";
 /* 原刊征集：/wanted/ 的通缉令卡片与采访链 */
 @import "minimal-mistakes/wanted";
 /* GAME FREAK 招聘站版本档案：文章页的版本说明与 /keys/gamefreak-recruit-archive/ */
