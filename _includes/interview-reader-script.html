@@ -190,10 +190,16 @@ same script instead of a copy. It binds to data attributes and the
       });
     });
 
-    try {
-      setView(window.localStorage.getItem(storageKey) || root.getAttribute("data-view"));
-    } catch (_) {
-      setView(root.getAttribute("data-view"));
+    // ?view=original: the English home page opens an English interview on its English text. Only this visit - the
+    // reader's own choice of view stays as it was.
+    var asked = new URLSearchParams(window.location.search).get("view");
+    var kept = null;
+    try { kept = window.localStorage.getItem(storageKey); } catch (_) {}
+    if (asked === "original" && buttons.some(function (b) { return b.getAttribute("data-view-choice") === asked; })) {
+      setView(asked);
+      try { if (kept) window.localStorage.setItem(storageKey, kept); else window.localStorage.removeItem(storageKey); } catch (_) {}
+    } else {
+      setView(kept || root.getAttribute("data-view"));
     }
   })();
 </script>

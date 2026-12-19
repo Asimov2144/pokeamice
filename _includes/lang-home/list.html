@@ -1,0 +1,43 @@
+{%- comment -%}
+A tab that is a set of doors (the .me-card of the Chinese home's 方法与说明). English People and Credits open the
+profile or the staff roll; the Japanese edition has no pages of its own behind a person or a game, so there a card
+narrows the overview to it. include.kind: people, credits, games.
+{%- endcomment -%}
+<div class="me lh-list">
+{%- if include.kind == "people" and page.lang == "en" %}
+  <header class="co-head"><h2>People</h2><p class="co-more"><a href="{{ '/en/people/' | relative_url }}">All developers and staff →</a></p></header>
+  <div class="me-grid">
+    {%- for p in site.data.en_discovery.people %}
+    <a class="me-card" href="{{ p.url | relative_url }}">{% if p.avatar %}<img src="{{ p.avatar | relative_url }}" alt="" width="46" height="46" loading="lazy">{% else %}<i class="fas fa-user" aria-hidden="true"></i>{% endif %}<span><b>{{ p.name_en | default: p.name | escape }}</b><em>{{ p.interviews }} interviews{% if p.credited_games > 0 %} · {{ p.credited_games }} games{% endif %}{% if p.roles.size > 0 %}<br>{{ p.roles | join: ", " | capitalize }}{% endif %}</em></span></a>
+    {%- endfor %}
+  </div>
+{%- elsif include.kind == "people" %}
+  <header class="co-head"><h2>人物別</h2></header>
+  <div class="me-grid">
+    {%- for p in lh.people %}
+    <a class="me-card" href="#overview" data-dim="who" data-value="{{ p.key | escape }}" data-lh-jump data-scroll-ignore>{% if p.avatar %}<img src="{{ p.avatar | relative_url }}" alt="" width="46" height="46" loading="lazy">{% else %}<i class="fas fa-user" aria-hidden="true"></i>{% endif %}<span><b>{{ p.name | escape }}</b><em>{{ p.count }}本</em></span></a>
+    {%- endfor %}
+  </div>
+{%- elsif include.kind == "games" %}
+  <header class="co-head"><h2>ゲーム別</h2></header>
+  <div class="me-grid">
+    {%- for w in lh.works %}
+    <a class="me-card" href="#overview" data-dim="work" data-value="{{ w.title | escape }}" data-lh-jump data-scroll-ignore><img class="lh-icon" src="{{ w.icon | relative_url }}" alt="" width="46" height="46" loading="lazy"><span><b>{{ w.title | escape }}</b><em>{{ w.count }}本</em></span></a>
+    {%- endfor %}
+  </div>
+{%- else %}
+  <header class="co-head"><h2>Credits</h2><p class="co-more"><a href="{{ '/en/credits/' | relative_url }}">About the staff rolls →</a></p></header>
+  {%- assign core_games = site.data.en_discovery.games | where: "core", true %}
+  {%- assign other_games = site.data.en_discovery.games | where_exp: "g", "g.core != true" %}
+  {%- for group in (1..2) %}{% if group == 1 %}{% assign games = core_games %}{% else %}{% assign games = other_games %}{% endif %}
+  <section class="me-group">
+    <h3>{% if group == 1 %}Main games{% else %}Spin-offs{% endif %}</h3>
+    <div class="me-grid">
+      {%- for g in games %}{% assign gw = site.data.works_by_name[g.work] %}
+      <a class="me-card" href="{{ g.url | relative_url }}">{% if gw.icon %}<img class="lh-icon" src="{{ gw.icon | relative_url }}" alt="" width="46" height="46" loading="lazy">{% else %}<i class="fas fa-gamepad" aria-hidden="true"></i>{% endif %}<span><b>{{ g.title | escape }}</b><em>Staff credits · {{ g.year }} · {{ g.count }} entries</em></span></a>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endfor %}
+{%- endif %}
+</div>

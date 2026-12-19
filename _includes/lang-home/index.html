@@ -1,0 +1,29 @@
+{%- comment -%} Every entry of this language by date: the shelves of _includes/home-interview-index.html under a bar for each year. {%- endcomment -%}
+<div class="section-heading">
+  <h2>{% if page.lang == "ja" %}年表{% else %}Interviews{% endif %}</h2>
+  <p class="section-lead">{% if page.lang == "ja" %}原文の掲載日順に{{ lh.count }}本。棒を押すと、その年のインタビューだけを総覧に表示します。{% else %}{{ lh.count }} interviews that can be read in English, by date. The whole collection, with its Japanese sources, is in the <a href="{{ '/en/interviews/' | relative_url }}">developer interview archive</a>.{% endif %}</p>
+</div>
+<div class="co lh-years"><section class="co-block">
+  <div class="co-years" style="--n: {{ lh.years.size }}">
+    {%- for y in lh.years %}{% assign m = y.year | modulo: 5 %}
+    {% if y.count > 0 %}<a class="co-year" id="y{{ y.year }}" href="#overview" data-dim="year" data-value="{{ y.year }}" data-lh-jump data-scroll-ignore title="{{ y.year }} · {{ y.count }}{{ t.unit }}">{% else %}<span class="co-year">{% endif %}<i style="height: {{ y.pct }}%"></i><span>{% if m == 0 or forloop.first or forloop.last %}{{ y.year | append: "" | slice: 2, 2 }}{% endif %}</span>{% if y.count > 0 %}</a>{% else %}</span>{% endif %}
+    {%- endfor %}
+  </div>
+</section></div>
+<div class="hii">
+  <nav class="hii-strip" aria-label="{{ t.facets.year }}">
+    {%- for era in lh.eras %}
+    <a class="hii-strip__era" href="#era-{{ era.key }}" data-era-key="{{ era.key }}" data-lh-tab data-scroll-ignore><strong>{{ era.key }}</strong><span>{{ era.range }}</span><em>{{ era.count }}{{ t.unit }}</em></a>
+    {%- endfor %}
+  </nav>
+  {%- for era in lh.eras %}
+  <section class="hii-era" id="era-{{ era.key }}" data-era-key="{{ era.key }}">
+    <header class="hii-era__head"><span class="hii-era__key">{{ era.key }}</span><h3 class="hii-era__name">{{ era.range }} · {{ t.eras[era.key] }}</h3><span class="hii-era__count">{{ era.count }}{{ t.unit }}</span></header>
+    <ol class="hii-list">
+      {%- for e in era.entries %}
+      <li class="hii-item"><span class="hii-item__year">{{ e.year }}</span><a class="hii-item__title" href="{{ e.url | relative_url }}">{{ e.title | escape }}</a><span class="hii-item__meta">{% if e.text != "en" %}<b class="hii-item__kind">{{ e.note }}</b>{% endif %}{% if e.outlet != "" %}<span>{{ e.outlet | escape }}</span>{% endif %}{% if e.people.size > 0 %}<span>{% for p in e.people limit: 3 %}{{ p.name | escape }}{% unless forloop.last %} × {% endunless %}{% endfor %}{% if e.people.size > 3 %} …{% endif %}</span>{% endif %}</span></li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</div>

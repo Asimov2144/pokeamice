@@ -1,0 +1,30 @@
+/* only what the Chinese home page does not have: the language switch in the masthead */
+.lang-sw { display: inline-flex; flex: none; margin: 0 10px 0 4px; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background: #fff; }
+.masthead .lang-sw a { margin: 0; min-width: 2.7em; padding: 4px 8px; text-align: center; white-space: nowrap; font-size: 14px; line-height: 1.5; color: #475569; text-decoration: none; }
+.lang-sw a + a { border-left: 1px solid #e2e8f0; }
+.masthead .lang-sw a::before { content: none; }
+.lang-sw a:hover { background: #f1f5f9; }
+.lang-sw a[aria-current] { background: #1e293b; color: #fff; }
+.theme-bg-black .lang-sw { background: #1b2027; border-color: #3a444f; }
+.theme-bg-black .lang-sw a { color: #c7ccd4; border-color: #3a444f; }
+body.theme-bg-black .masthead #site-nav .lang-sw a[aria-current] { background: #e6e8ec; color: #15181d !important; }
+body.theme-bg-black .front__count b { color: #f1f5f9; }
+/* the one word the Chinese style sheet writes itself */
+html[lang="en"] .search-result-card__works::before { content: "Games" !important; white-space: nowrap; }
+html[lang="ja"] .search-result-card__works::before { content: "作品" !important; }
+/* a book cover stands upright; the card keeps the picture's landscape frame */
+.nb-card--long > img { align-self: stretch; height: auto; min-height: 100%; max-height: 152px; object-fit: cover; object-position: 50% 12%; }
+.home-featured-people strong { margin-right: 16px; }
+/* the sample has no greedy navigation script: the links fold into the menu at one width */
+.greedy-nav__toggle { display: none; }
+@media (max-width: 900px) {
+  .masthead .visible-links { display: none; }
+  .greedy-nav__toggle { display: block; }
+  .lang-sw { margin-left: auto; }
+}
+@media (max-width: 600px) {
+  .masthead .site-title { white-space: nowrap; }
+  .masthead .site-subtitle { display: none; }
+  .masthead .lang-sw a { min-width: 2.1em; padding: 3px 6px; font-size: 13px; }
+  .lang-sw { margin-right: 0; }
+}

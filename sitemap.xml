@@ -26,7 +26,7 @@ sitemap: false
 {%- endfor %}
 {%- for page in site.html_pages %}
   {%- assign seg = page.url | split: "/" %}
-  {%- unless seg[1] == "people" or seg[1] == "credits" or page.layout == "english-discovery" %}{% continue %}{% endunless %}
+  {%- unless seg[1] == "people" or seg[1] == "credits" or page.layout == "english-discovery" or page.url == "/en/" %}{% continue %}{% endunless %}
   {%- if page.sitemap == false %}{% continue %}{% endif %}
   {%- assign sitemap_lastmod = page.last_modified_at %}
   {%- if page.layout == "credits-game" and sitemap_lastmod == nil %}

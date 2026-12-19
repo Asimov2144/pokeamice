@@ -1,0 +1,163 @@
+# The English and Japanese home pages (/en/, /ja/): _layouts/language-home.html, _plugins/language_home.rb.
+# Same page as the Chinese home; only the words and the entries differ. Every number is counted at build time.
+
+en:
+  subtitle: Pokémon development research
+  kind: Interview
+  switch: {label: Language}
+  tabs:
+    - {id: overview, label: Overview}
+    - {id: interviews, label: Interviews, count: entries}
+    - {id: people, label: People, inv: people}
+    - {id: credits, label: Credits, inv: credits_games}
+    - {id: sources, label: Sources}
+  search: {placeholder: "Search people, games, magazines…", go: Search, full: Full search}
+  count: "<b>%entries%</b> interviews in English · <b>%outlets%</b> outlets · %first%–%last%"
+  developers: Developers
+  author: {section: Site author, note: Corrections and sources welcome, mail: Email, day: Switch to day, night: Switch to night}
+  filter: Filter
+  outlet: Outlet
+  all_outlets: All outlets
+  sort: Sort
+  sorts: [Recommended, Newest first, Oldest first, Title]
+  shuffle: Shuffle
+  clear: Clear
+  more: Show more
+  status: "%n% of %t%"
+  empty: Nothing matches. Try a shorter word, or clear the filters.
+  facets: {text: Text, year: Year, who: People, work: Games}
+  texts:
+    en: English original
+    tr: English translation
+    ai: AI translation
+  states:
+    en: The English text as first published.
+    tr: An English translation published elsewhere; the interview was given in another language.
+    ai: Translated into English by AI, not proofread by a person.
+  look: Quick look (long press to share)
+  works_label: Games
+  rail_links:
+    - {label: People, url: /en/people/}
+    - {label: Connections, url: /resource-graph/}
+  index: {title: Index, hide: Hide sidebar, show: Show sidebar}
+  index_links:
+    - {icon: fa-user, label: People, inv: people, url: /en/people/}
+    - {icon: fa-cube, label: Games, inv: works, url: /works/}
+    - {icon: fa-clock, label: Timeline, sub: 1996–2026, url: /timeline/}
+    - {icon: fa-project-diagram, label: Connections, sub: who made what, url: /resource-graph/}
+    - {icon: fa-archive, label: Director blog, sub: Junichi Masuda, url: /gamefreak-director/}
+    - {icon: fa-pencil-alt, label: Art blog, sub: Ken Sugimori, url: /gamefreak-art/}
+    - {icon: fa-users, label: Staff blog, sub: "%staff% posts", url: /gamefreak-staff/}
+  eras: {'1999': Early web, '2003': Portal years, '2007': DS web, '2011': Connected web, '2014': Editorial web, '2019': Switch era, '2026': Modern archive}
+  unit: ''
+  # The long card under the tiles: a set of new translations. Without one of these posts the newest entry stands here.
+  feature:
+    stems: [2026-12-17-scan-pokemon-30th-artbook-vol3-designers, 2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura, 2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori]
+    title: Pokémon Visual Art Book
+    text: Ken Sugimori, Yusuke Ohmura and five younger designers on thirty years of Pokémon design
+  door: {new: New, kicker: English originals, title: "%n% interviews as first printed", url: /en/interviews/}
+
+ja:
+  subtitle: ポケモン開発資料室
+  kind: インタビュー
+  switch: {label: 言語}
+  tabs:
+    - {id: overview, label: 総覧, count: entries}
+    - {id: games, label: ゲーム別}
+    - {id: people, label: 人物別}
+    - {id: nenpyo, label: 年表}
+    - {id: sources, label: 掲載元}
+  search: {placeholder: 題名・人物・ゲーム・媒体で探す, go: 検索}
+  count: "<b>%entries%</b>本 · <b>%outlets%</b>媒体 · %first%–%last%"
+  developers: 開発者
+  author: {section: 運営者, note: 誤訳・資料のご連絡はこちら, mail: メール, day: 昼の表示にする, night: 夜の表示にする}
+  filter: 絞り込み
+  outlet: 掲載元
+  all_outlets: すべての媒体
+  sort: 並べ替え
+  sorts: [おすすめ, 新しい順, 古い順, 題名]
+  shuffle: 入れ替える
+  clear: 解除
+  more: もっと見る
+  status: "%t%本中 %n%本"
+  empty: 条件に合うインタビューはありません。言葉を短くするか、絞り込みを解除してください。
+  facets: {text: 原文, year: 年, who: 人物, work: ゲーム}
+  state: AI による翻訳で、人による校正はしていません。引用の前に原文をご確認ください。
+  look: 概要を見る（長押しで共有）
+  works_label: 作品
+  rail_links:
+    - {label: 人物, url: /people/}
+    - {label: 年表, url: /timeline/}
+    - {label: 相関図, url: /resource-graph/}
+  index: {title: 索引, hide: サイドバーを隠す, show: サイドバーを表示}
+  index_links:
+    - {icon: fa-user, label: 人物, inv: people, unit: 人, url: /people/}
+    - {icon: fa-cube, label: ゲーム, inv: works, unit: 作, url: /works/}
+    - {icon: fa-clock, label: 年表, sub: 1996–2026, url: /timeline/}
+    - {icon: fa-project-diagram, label: 相関図, sub: 人物 × ゲーム, url: /resource-graph/}
+    - {icon: fa-archive, label: 部長コラム, sub: 増田順一, url: /gamefreak-director/}
+    - {icon: fa-pencil-alt, label: 美術ブログ, sub: 杉森建, url: /gamefreak-art/}
+    - {icon: fa-users, label: スタッフブログ, sub: "%staff%本", url: /gamefreak-staff/}
+  eras: {'1999': ウェブ黎明期, '2003': ポータルの時代, '2007': DS の時代, '2011': つながるウェブ, '2014': 読みものウェブ, '2019': Switch の時代, '2026': いまの時代}
+  unit: 本
+  door: {new: 新着, kicker: 海外メディア, title: "%outlets%媒体、%langs%言語", url: '#nenpyo'}
+
+# The three names under the tiles, on both pages.
+developers: [masuda-junichi, ohmori-shigeru, sugimori-ken]
+
+# English entries. A post is on the English home when its text can be read in English: an English original,
+# a published English translation of an interview given in another language (`translated`), or a post with an
+# `english:` block (tools/add-english.py).
+translated:
+  - 1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design
+  - 1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets
+  - 1997-11-27-interview-glitterberri-spaceworld-pokemon2-en
+  - 2000-01-01-interview-shmuplations-2000-ken-sugimori
+  - 2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel
+  - 2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft
+  - 2010-08-04-interview-cd-anime-ost-miyazaki-soundteam
+  - 2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers
+  - 2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon
+  - 2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto
+  - 2018-07-27-interview-yomiuri-siliconera-sugimori-monster-balance
+# a fan study of a manga biography, not an interview
+skip_en: [2018-08-07-research-helixchamber-satoshi-tajiri-manga]
+
+# Outlet names for the English cards where `publication` is in Chinese or Japanese, or holds the page's title.
+# The Japanese edition's source_name is used first, then this list, then `publication` up to its first bracket.
+outlets:
+  1996-07-01-interview-game-hihyou-1996-tajiri-kojima-nakamura-game-design: Game Hihyō
+  1996-08-01-interview-arcade-game-magazine-1996-tajiri-kushida-taikan-cabinets: Arcade Game Magazine
+  2007-04-06-interview-famitsu-2007-04-06-ishihara-pmd-sequel: Weekly Famitsu
+  2008-04-20-interview-explorers-guide-2008-shinichiro-tomie: PMD Explorer's Guide
+  2008-04-20-interview-explorers-guide-2008-tsunekazu-ishihara: PMD Explorer's Guide
+  2009-04-03-interview-gamasutra-2009-04-03-masuda-art-of-balance: Gamasutra
+  2009-04-21-interview-ndream-2009-04-issue181-pmd-sky-chunsoft: Nintendo DREAM
+  2010-08-04-interview-cd-anime-ost-miyazaki-soundteam: PocketMonsters.net
+  2010-09-10-interview-pokemon-peer-sugimori-ohmori-designers: Pokémon Pia
+  2016-12-01-interview-lavacut-onm-spain-masuda-ohmori-sun-moon: Official Nintendo Magazine (Spain)
+  2018-05-16-message-tajiri-manga-2018-shigeru-miyamoto: Shogakukan
+  2018-07-27-interview-yomiuri-siliconera-sugimori-monster-balance: Siliconera
+  2019-05-18-interview-siliconera-harmoknight-drill-dozer: Siliconera
+  2026-12-17-scan-pokemon-30th-artbook-vol1-sugimori: Pokémon Visual Art Book, BOOK 1
+  2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura: Pokémon Visual Art Book, BOOK 2
+  2026-12-17-scan-pokemon-30th-artbook-vol3-designers: Pokémon Visual Art Book, BOOK 3
+
+# English titles the post has no original_title for (as printed on the source page).
+titles:
+  2000-07-01-interview-nintendopower-gold-silver-roundtable: Nintendo Power Chats with Pokémon Bigwigs
+  2010-08-04-interview-cd-anime-ost-miyazaki-soundteam: "Shinji Miyazaki × Game Freak Sound Team: “Talk about Pokémon Music”"
+  2017-11-09-interview-pokemon-com-usum-ohmori-iwao: An Exclusive Interview with the Makers of Pokémon Ultra Sun and Pokémon Ultra Moon
+
+# Names of the works that have no staff roll to take them from (_data/credits_games.yml), and the Japanese
+# names the staff roll's address does not give.
+works:
+  宝可梦不可思议迷宫 青之救助队·赤之救助队: {en: "Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team", ja: ポケモン不思議のダンジョン 青の救助隊・赤の救助隊}
+  皮卡丘2 GS: {en: Pokémon Pikachu 2 GS, ja: ポケットピカチュウ カラー 金・銀といっしょ！}
+  宝可梦 动画系列: {en: Pokémon the Series, ja: アニメ「ポケットモンスター」}
+  宝可梦 剧场版 光轮的超魔神 胡帕: {en: "Pokémon the Movie: Hoopa and the Clash of Ages", ja: 光輪の超魔神 フーパ}
+  宝可梦大师: {en: Pokémon Masters EX, ja: ポケモンマスターズ EX}
+  宝可梦集换式卡牌游戏: {en: Pokémon Trading Card Game, ja: ポケモンカードゲーム}
+  Pokémon Bank: {en: Pokémon Bank, ja: ポケモンバンク}
+  Pokémon GO: {en: Pokémon GO, ja: Pokémon GO}
+  Pokémon HOME: {en: Pokémon HOME, ja: Pokémon HOME}

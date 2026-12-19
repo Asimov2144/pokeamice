@@ -1,0 +1,60 @@
+---
+layout: default
+classes: layout--home
+---
+{%- comment -%}
+  The English and Japanese home pages (_pages/en/index.html, _pages/ja-index.html): the Chinese home page's
+  frame and style sheets (_layouts/home.html, _includes/home-front.html) around the entries that can be read in
+  that language. Words: _data/language_home.yml. Entries and counts: _plugins/language_home.rb. Filter, search,
+  sort and tabs: assets/js/language-home.js (every card is in the page, so nothing is fetched). The few rules
+  the Chinese page does not need: assets/css/language-home.css.
+{%- endcomment -%}
+{% assign lh = site.data.lang_home[page.lang] %}
+{% assign t = site.data.language_home[page.lang] %}
+<link rel="stylesheet" href="{{ '/assets/css/home-recent.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/home-tabs.css' | relative_url }}">
+<div id="main" role="main">
+<div class="archive">
+<h1 id="page-title" class="visually-hidden">{{ page.title }}</h1>
+<div class="home-dashboard" data-hide="{{ t.index.hide }}" data-show="{{ t.index.show }}">
+  <script>(function(){try{if(localStorage.getItem("homeSidebarCollapsed")==="true"){document.currentScript.parentElement.classList.add("sidebar-collapsed");}}catch(e){}})();</script>
+  <main class="home-feed" id="main-content">
+    <nav class="home-section-switcher" aria-label="{{ t.index.title }}">
+      {%- for tab in t.tabs %}
+      <a href="#{{ tab.id }}" class="home-nav-link{% if forloop.first %} active{% endif %}" data-scroll-ignore><span>{{ tab.label }}</span>{% if tab.count %}<strong>{{ lh.count }}</strong>{% elsif tab.inv %}{% include inv.html key=tab.inv lang=page.lang tag="strong" %}{% endif %}</a>
+      {%- endfor %}
+    </nav>
+    {%- for tab in t.tabs %}
+    <section class="home-section{% if tab.id == 'overview' %} home-overview is-active{% endif %}" id="{{ tab.id }}">
+      {% if tab.id == "overview" %}{% include lang-home/front.html %}
+      {% elsif tab.id == "interviews" or tab.id == "nenpyo" %}{% include lang-home/index.html %}
+      {% elsif tab.id == "sources" and page.lang == "en" %}{% include lang-home/about-en.html %}
+      {% elsif tab.id == "sources" %}{% include lang-home/about-ja.html %}
+      {% else %}{% include lang-home/list.html kind=tab.id %}{% endif %}
+    </section>
+    {%- endfor %}
+  </main>
+
+  <aside class="home-sidebar" aria-label="{{ t.index.title }}">
+    <button class="sidebar-toggle" type="button" aria-expanded="true" aria-controls="homeSidebarPanels" title="{{ t.index.hide }}">
+      <span class="sidebar-toggle-icon" aria-hidden="true">›</span>
+      <span class="sidebar-toggle-text">{{ t.index.hide }}</span>
+    </button>
+    <div class="home-sidebar-panels" id="homeSidebarPanels">
+      <div class="sidebar-context active">
+        <section class="sidebar-panel">
+          <h2>{{ t.index.title }}</h2>
+          {% assign staff_posts = site.posts | where: "gf_legacy_blog", "staff" | where: "archive_type", "gamefreak_legacy_blog" %}
+          <div class="sidebar-reader-grid">
+            {%- for link in t.index_links %}
+            <a href="{{ link.url | relative_url }}"><i class="fas {{ link.icon }}" aria-hidden="true"></i><strong>{{ link.label }}</strong><span>{% if link.inv %}{% include inv.html key=link.inv lang=page.lang %}{{ link.unit }}{% else %}{{ link.sub | replace: "%staff%", staff_posts.size }}{% endif %}</span></a>
+            {%- endfor %}
+          </div>
+        </section>
+      </div>
+    </div>
+  </aside>
+</div>
+</div>
+</div>
+<script src="{{ '/assets/js/language-home.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}" defer></script>
