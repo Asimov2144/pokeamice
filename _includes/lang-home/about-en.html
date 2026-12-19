@@ -1,0 +1,27 @@
+{%- comment -%} The Sources tab of the English home: what the archive holds, where it came from, what can be downloaded. {%- endcomment -%}
+{% assign src = site.data.english_discovery %}
+<div class="co lh-list">
+  <header class="co-head"><div><h2>{{ page.title }}</h2><p class="co-lead">{{ page.description }}</p></div></header>
+  <div class="co-kpis">
+    <a class="co-kpi" href="{{ '/search/' | relative_url }}"><i class="fas fa-layer-group" aria-hidden="true"></i>{% include inv.html key="total" lang="en" tag="strong" %}<span>records</span></a>
+    <a class="co-kpi" href="{{ '/en/interviews/' | relative_url }}"><i class="fas fa-comments" aria-hidden="true"></i>{% include inv.html key="kind_interview" lang="en" tag="strong" %}<span>interviews</span></a>
+    <a class="co-kpi" href="{{ '/en/archive/' | relative_url }}"><i class="fas fa-newspaper" aria-hidden="true"></i>{% include inv.html key="kind_scan" lang="en" tag="strong" %}<span>magazine scans</span></a>
+    <a class="co-kpi" href="{{ '/ja/' | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>{% include inv.html key="lang_ja" lang="en" tag="strong" %}<span>Japanese editions</span></a>
+  </div>
+  <section class="me-group"><h3>Collections</h3><div class="me-grid">
+    {%- for c in src.collections %}
+    <a class="me-card" href="{{ c.url | relative_url }}"><img src="{{ '/assets/img/topics/' | append: c.img | append: '.jpg' | relative_url }}" alt="" width="46" height="46" loading="lazy"><span><b>{{ c.title }}</b><em>{{ c.summary }}</em></span></a>
+    {%- endfor %}
+  </div></section>
+  <section class="me-group"><h3>Recovered sources<a href="{{ '/en/archive/' | relative_url }}">All recovered sources and the source recovery guide →</a></h3><div class="me-grid">
+    {%- for r in site.data.en_discovery.recent_sources %}
+    <a class="me-card" href="{{ r.url | relative_url }}"><i class="fas {% if r.kind == 'scan' %}fa-newspaper{% else %}fa-box-archive{% endif %}" aria-hidden="true"></i><span><b>{{ r.title | escape }}</b><em>{{ r.year }} · {{ r.summary }}</em></span></a>
+    {%- endfor %}
+  </div></section>
+  <section class="me-group"><h3>Data</h3><div class="me-grid">
+    {%- for d in src.research_datasets %}
+    <a class="me-card" href="{{ d.download | relative_url }}"><i class="fas {{ d.icon | default: 'fa-database' }}" aria-hidden="true"></i><span><b>{{ d.title }}</b><em>{{ d.summary }}</em></span></a>
+    {%- endfor %}
+  </div></section>
+  {% include inv-definitions.html lang="en" %}
+</div>

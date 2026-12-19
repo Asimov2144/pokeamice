@@ -1,0 +1,74 @@
+/* The English and Japanese pages: the language switch in the masthead (_includes/lang-switch.html), and the few
+   rules their home pages (_layouts/language-home.html) need beside the Chinese home's own style sheets. */
+
+/* ---- 中 / EN / 日 ---- */
+.lang-sw { display: inline-flex; flex: none; margin: 0 10px 0 4px; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background: #fff; }
+.masthead .lang-sw a { margin: 0; min-width: 2.7em; padding: 4px 8px; text-align: center; white-space: nowrap; font-size: 14px; line-height: 1.5; color: #475569; text-decoration: none; }
+.masthead .lang-sw a::before { content: none; }
+.masthead .lang-sw a + a { border-left: 1px solid #e2e8f0; }
+.masthead .lang-sw a:hover { background: #f1f5f9; }
+.masthead .lang-sw a[aria-current] { background: #1e293b; color: #fff; }
+body.theme-bg-black:not([data-era]) .lang-sw { background: #1b2027; border-color: #3a444f; }
+body.theme-bg-black:not([data-era]) .masthead .lang-sw a { color: #c7ccd4; border-color: #3a444f; }
+body.theme-bg-black:not([data-era]) .masthead .lang-sw a:hover { background: #2a323c; }
+body.theme-bg-black:not([data-era]) .masthead #site-nav .lang-sw a[aria-current] { background: #e6e8ec; color: #15181d !important; }
+.lh-find { flex: none; margin: 0 10px; padding: 0; width: 34px; height: 34px; border: 0; background: transparent; color: inherit; font-size: 16px; cursor: pointer; }
+.lh-find:hover { color: #b91c1c; }
+body.theme-bg-black:not([data-era]) .lh-find { color: #e6e8ec; }
+/* an interview in its period's dress (_era-shell.scss) keeps its own masthead colours by night too; the two oldest
+   set the links on a line of their own, with the rest of the bar in a given order above it */
+body[data-era="1999"] .greedy-nav .lang-sw, body[data-era="2003"] .greedy-nav .lang-sw { order: 3; align-self: center; margin: 0 10px 0 auto; }
+.masthead .site-title { white-space: nowrap; }
+.masthead .site-logo { flex: none; }
+@media (max-width: 600px) {
+  body[data-era="2014"] .masthead #site-nav .site-title { font-size: 13px; letter-spacing: 0; }
+  .masthead .site-title .site-subtitle { display: none; }
+  .masthead .lang-sw { margin: 0 0 0 auto; }
+  .masthead .lang-sw a { min-width: 2.1em; padding: 3px 6px; font-size: 13px; }
+}
+@media (max-width: 420px) {
+  .masthead .greedy-nav .site-logo, .masthead .greedy-nav .site-title { margin-right: 6px; }
+  .masthead .lang-sw a { min-width: 2em; padding: 3px 4px; }
+  .lh-find { margin: 0 2px; width: 30px; }
+}
+@media (max-width: 350px) { .lh-find, .masthead .greedy-nav .site-logo { display: none; } } /* the search box is right below */
+
+/* ---- the home pages ---- */
+/* cards past the first page wait for "show more"; without scripts they are all there */
+html.js .lh-later { display: none; }
+/* the one word the Chinese style sheet writes itself */
+html[lang="en"] .search-result-card__works::before { content: "Games" !important; white-space: nowrap; }
+html[lang="ja"] .search-result-card__works::before { content: "作品" !important; }
+/* a person without a portrait: the page loads a newer Font Awesome than the glyph's style names */
+.front .search-result-card__tags .is-person::before { font-family: "Font Awesome 7 Free", "Font Awesome 6 Free"; }
+.front .search-result-card__tags .is-person.has-avatar::before { content: none; }
+body.theme-bg-black .front__count b { color: #f1f5f9; }
+/* a book cover stands upright; the card keeps the picture's landscape frame */
+.front .nb-card--long > img { align-self: stretch; height: auto; min-height: 100%; max-height: 152px; object-fit: cover; object-position: 50% 12%; }
+.front .home-featured-people strong { margin-right: 16px; }
+.dims__years button[disabled] { cursor: default; opacity: .45; }
+
+/* the tabs that are lists of doors */
+.lh-list .co-head { align-items: baseline; }
+.lh-list .co-head .co-more { margin: 0; }
+.lh-list .me-group h3 a { margin-left: auto; font-size: 13px; font-weight: 600; color: var(--rc-accent); text-decoration: none; }
+.lh-list .me-group h3 a:hover { text-decoration: underline; }
+.lh-list .me-card { grid-template-columns: 46px minmax(0, 1fr); align-items: start; }
+.lh-list .me-card > img { width: 46px; height: 46px; margin: 0; border-radius: 10px; object-fit: cover; object-position: 50% 20%; }
+.lh-list .me-card > img.lh-icon { object-fit: contain; }
+.lh-list .me-card > i { width: 46px; height: 46px; font-style: normal; font-weight: 700; }
+.lh-list .me-card > span { align-self: center; }
+.lh-list.co { --rc-accent: #b91c1c; }
+.lh-note p { margin: 0 0 10px; max-width: 46em; font-size: 14.5px; line-height: 1.8; color: var(--rc-soft); }
+.lh-note p:last-child { margin-bottom: 0; }
+.lh-years { margin: 0 0 20px; }
+
+/* ---- the night theme: the tabs' white cards and their inks ---- */
+body.theme-bg-black .lh-list, body.theme-bg-black .lh-years { --rc-ink: #eef3f7; --rc-soft: #c4ccd4; --rc-faint: #9aa5b1; --rc-rule: #46505a; --rc-accent: #fca5a5; }
+body.theme-bg-black .lh-list .co-kpi, body.theme-bg-black .lh-list .co-block, body.theme-bg-black .lh-years .co-block, body.theme-bg-black .lh-list .co-foot a { background: #2a2f35; }
+body.theme-bg-black .lh-list .co-kpi i { background: #23272c; }
+body.theme-bg-black .lh-list h2, body.theme-bg-black .lh-list h3 { color: var(--rc-ink) !important; }
+body.theme-bg-black .lh-years .co-year i { background: #5b6672; }
+body.theme-bg-black .lh-years .co-year:hover i { background: var(--rc-accent); }
+body.theme-bg-black .lh-years + .hii { --hii-ink: #eef3f7; --hii-muted: #9aa5b1; --hii-rule: #46505a; --hii-accent: #fca5a5; }
+body.theme-bg-black .lh-years + .hii .hii-strip, body.theme-bg-black .lh-years + .hii .hii-strip__era { background: #2a2f35; }

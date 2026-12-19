@@ -1,0 +1,27 @@
+{%- comment -%}
+The picture of an entry, by the rule of the Chinese card (_includes/entry-card.html): a scan's first plate, else
+the post's own image, else the first picture in the body, else its collection's tile or a portrait
+(cover-fallback.html). Sets lc_cover, lc_kind, lc_dim and lc_shape.
+{%- endcomment -%}
+{%- assign lc_post = include.post -%}
+{%- assign lc_cover = lc_post.image | default: lc_post.featured_image | default: lc_post.hero_image | default: "" -%}
+{%- if lc_post.translation_segments -%}
+  {%- assign lc_plates = lc_post.translation_segments | where: "type", "image" -%}
+  {%- if lc_plates.first.image -%}{%- assign lc_cover = lc_plates.first.image -%}{%- endif -%}
+{%- elsif lc_cover == "" and lc_post.parallel_items -%}
+  {%- assign lc_pics = lc_post.parallel_items | where: "type", "image" | where_exp: "i", "i.hidden != true" -%}
+  {%- assign lc_cover = lc_pics.first.image | default: lc_pics.first.src | default: lc_pics.first.original | default: "" -%}
+{%- endif -%}
+{%- capture lc_quiet -%}{% include cover-fallback.html post=lc_post cover=lc_cover %}{%- endcapture -%}
+{%- assign lc_cover = cf_cover -%}
+{%- assign lc_kind = cf_kind -%}
+{%- assign lc_dim = cf_size | default: site.data.covers[lc_cover] -%}
+{%- assign lc_shape = "text" -%}
+{%- if lc_cover != "" -%}
+  {%- assign lc_shape = "tall" -%}
+  {%- if lc_dim -%}
+    {%- assign lc_w = lc_dim[0] | times: 100 -%}
+    {%- assign lc_ratio = lc_w | divided_by: lc_dim[1] -%}
+    {%- if lc_ratio > 140 -%}{%- assign lc_shape = "wide" -%}{%- endif -%}
+  {%- endif -%}
+{%- endif -%}

@@ -1,0 +1,56 @@
+{%- comment -%} The overview of the English / Japanese home page: _includes/home-front.html with the words of `t` and the entries of `lh`. {%- endcomment -%}
+<section class="front">
+  <form class="front__bar" role="search" action="{{ '/search/' | relative_url }}" method="get" data-lh-form>
+    <i class="fas fa-search" aria-hidden="true"></i>
+    <label for="lhQuery" class="visually-hidden">{{ t.search.go }}</label>
+    <input type="search" id="lhQuery" name="q" placeholder="{{ t.search.placeholder }}" autocomplete="off" enterkeyhint="search">
+    <button type="submit">{{ t.search.go }}</button>
+    <span class="front__count">{{ t.count | replace: "%entries%", lh.count | replace: "%outlets%", lh.outlets.size | replace: "%first%", lh.first_year | replace: "%last%", lh.last_year }}</span>
+  </form>
+
+  <nav class="front__topics" aria-label="{{ t.index.title }}">
+    {%- for tile in site.data.en_discovery.tiles -%}
+      {%- if tile.q -%}{%- capture tile_href -%}/search/?q={{ tile.q | uri_escape }}{%- endcapture -%}{%- else -%}{%- assign tile_href = tile.url -%}{%- endif -%}
+      {%- capture tile_img -%}{% if tile.img_src %}{{ tile.img_src }}{% else %}/assets/img/topics/{{ tile.img }}.jpg{% endif %}{%- endcapture -%}
+      {%- if page.lang == "ja" and tile.ja -%}{%- assign tile_kind = tile.ja.kind -%}{%- assign tile_label = tile.ja.label -%}{%- else -%}{%- assign tile_kind = tile.kind -%}{%- assign tile_label = tile.short | default: tile.label -%}{%- endif %}
+    <a class="front__tile" href="{{ tile_href | relative_url }}"><img src="{{ tile_img | relative_url }}" alt="" width="336" height="192" decoding="async"><span class="front__tile-kind">{{ tile_kind }}</span><strong>{{ tile_label }}</strong>{% if tile.count %}<b>{{ tile.count }}</b>{% endif %}</a>
+    {%- endfor %}
+  </nav>
+
+  {%- comment -%} two doors: the newest translation, and the press it was first printed in {%- endcomment -%}
+  {% assign fe = lh.feature.entry %}{% assign fp = fe.post %}{% include lang-home/cover.html post=fp %}
+  <section class="nb">
+    <a class="nb-card nb-card--long" href="{{ fe.url | relative_url }}">
+      {% if lc_cover != "" %}<img src="{{ lc_cover | relative_url }}" alt="" width="336" height="192" decoding="async">{% endif %}
+      <span class="nb-card__text"><span class="nb-kicker"><i class="fas fa-language" aria-hidden="true"></i>{{ t.door.new }} · {% if page.lang == "ja" %}AI翻訳{% else %}{{ fe.note }}{% endif %}</span><strong>{{ lh.feature.title | default: fe.title | escape }}</strong><em>{% if lh.feature.text %}{{ lh.feature.text }}{% else %}{{ fe.outlet | escape }}{% if page.lang == "ja" %} · {{ fe.text }}{% endif %}{% endif %}</em><small>{% if lh.feature.title %}{{ fe.title | escape }}{% elsif page.lang == "ja" %}{{ fe.people | map: "name" | join: "、" }}{% else %}{{ fe.people | map: "name" | join: ", " }}{% endif %}</small></span>
+    </a>
+    <a class="nb-card nb-card--frag" href="{% if t.door.url contains '#' %}{{ t.door.url }}{% else %}{{ t.door.url | relative_url }}{% endif %}"{% if t.door.url contains '#' %} data-lh-tab data-scroll-ignore{% endif %}>
+      <span class="nb-stickers" aria-hidden="true">{% for w in lh.works limit: 4 %}<img src="{{ w.icon | relative_url }}" alt="" loading="lazy">{% endfor %}</span>
+      <span class="nb-card__text"><span class="nb-kicker"><i class="fas fa-newspaper" aria-hidden="true"></i>{{ t.door.kicker }}</span><strong>{{ t.door.title | replace: "%n%", lh.door.n | replace: "%outlets%", lh.door.outlet_count | replace: "%langs%", lh.door.langs }}</strong><em>{% if page.lang == "ja" %}{{ lh.door.outlets | join: "、" }}{% else %}{{ lh.door.outlets | join: ", " }}{% endif %}</em><small>{{ lh.door.first }}–{{ lh.door.last }}</small></span>
+    </a>
+  </section>
+
+  <section class="home-featured-people"><strong>{{ t.developers }}</strong> {% for slug in site.data.language_home.developers %}{% assign who = slug | person_identity %}<a href="{{ who.url | relative_url }}">{% if page.lang == "ja" %}{{ who.name_ja | default: who.name_zh }}{% else %}{{ who.name_en }}{% endif %}</a> {% endfor %}</section>
+
+  <div class="front__grid search-lab search-lab--split">
+    <aside class="front__rail search-lab__rail">
+      {% include home-author.html words=t.author %}
+      <details class="front__rail-fold" open>
+        <script>(function(){try{if(window.matchMedia("(max-width: 900px)").matches){document.currentScript.parentElement.removeAttribute("open");}}catch(e){}})();</script>
+        <summary>{{ t.filter }}<span id="lhStatus" class="front__status" aria-live="polite"></span></summary>
+        <section class="search-lab__filters">
+          <label><span>{{ t.outlet }}</span><select id="lhOutlet"><option value="">{{ t.all_outlets }}</option>{% for o in lh.outlets %}<option value="{{ o.name | escape }}">{{ o.name | escape }} · {{ o.count }}</option>{% endfor %}</select></label>
+          <label><span>{{ t.sort }}</span><select id="lhSort">{% for s in t.sorts %}<option value="{{ forloop.index0 }}">{{ s }}</option>{% endfor %}</select></label>
+        </section>
+        <section class="search-lab__tools"><button type="button" data-lh-shuffle>{{ t.shuffle }}</button><button type="button" data-lh-clear>{{ t.clear }}</button>{% if t.search.full %}<a href="{{ '/search/' | relative_url }}" data-lh-full>{{ t.search.full }}</a>{% endif %}{% for link in t.rail_links %}<a href="{{ link.url | relative_url }}">{{ link.label }}</a>{% endfor %}</section>
+      </details>
+    </aside>
+    <div class="front__main search-lab__main">
+      {% include lang-home/facets.html %}
+      <div class="search-lab__results front__results" id="list" data-page-size="36" data-status="{{ t.status }}" data-empty="{{ t.empty }}">
+        {%- for entry in lh.entries %}{% include lang-home/card.html entry=entry at=forloop.index0 %}{% endfor %}
+      </div>
+      <div class="search-lab__more"><button type="button" id="lhMore" hidden>{{ t.more }}</button></div>
+    </div>
+  </div>
+</section>

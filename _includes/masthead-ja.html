@@ -1,7 +1,7 @@
 {%- comment -%}
-  The masthead of the Japanese edition: the same bar as masthead.html, with the site's Chinese
-  sections replaced by the way into the Japanese pages and back to the Chinese site. No search
-  button - the site search indexes the Chinese pages.
+  The masthead of the Japanese edition: the same bar as masthead.html, with the tabs of the Japanese home page
+  in place of the site's Chinese sections, and 中 / EN / 日. The magnifier is on the home page only, where it goes
+  to that page's own search box (assets/js/language-home.js) - the site search indexes the Chinese pages.
 {%- endcomment -%}
 <div class="masthead">
   <div class="masthead__inner-wrap">
@@ -12,13 +12,16 @@
         {% endif %}
         <a class="site-title" href="{{ '/ja/' | relative_url }}">
           {{ site.title }}
-          <span class="site-subtitle">日本語版</span>
+          <span class="site-subtitle">{{ site.data.language_home.ja.subtitle }}</span>
         </a>
         <ul class="visible-links">
-          <li class="masthead__menu-item"><a href="{{ '/en/' | relative_url }}" lang="en" hreflang="en">English</a></li>
-          <li class="masthead__menu-item"><a href="{{ '/ja/' | relative_url }}">インタビュー一覧</a></li>
-          <li class="masthead__menu-item"><a href="{{ '/' | relative_url }}" hreflang="zh-CN" lang="zh-CN">中文站</a></li>
+          <li class="masthead__menu-item"><a href="{{ '/ja/' | relative_url }}#list" data-scroll-ignore>インタビュー</a></li>
+          <li class="masthead__menu-item"><a href="{{ '/ja/' | relative_url }}#people" data-scroll-ignore>人物</a></li>
+          <li class="masthead__menu-item"><a href="{{ '/ja/' | relative_url }}#games" data-scroll-ignore>ゲーム</a></li>
+          <li class="masthead__menu-item"><a href="{{ '/ja/' | relative_url }}#nenpyo" data-scroll-ignore>年表</a></li>
         </ul>
+        {% include lang-switch.html %}
+        {% if page.layout == "language-home" %}<button class="lh-find" type="button" data-lh-find title="{{ site.data.language_home.ja.search.go }}"><span class="visually-hidden">{{ site.data.language_home.ja.search.go }}</span><i class="fas fa-search" aria-hidden="true"></i></button>{% endif %}
         <button class="greedy-nav__toggle hidden" type="button">
           <span class="visually-hidden">メニュー</span>
           <div class="navicon"></div>

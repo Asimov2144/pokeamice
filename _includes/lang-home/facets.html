@@ -1,0 +1,31 @@
+{%- comment -%}
+The filter bar above the cards and the chip rows a phone shows in its place: _includes/home-facets.html and the
+strip of home-dimensions.html, counted over this language's entries (_plugins/language_home.rb).
+{%- endcomment -%}
+{%- assign faces = lh.people | where_exp: "p", "p.avatar" -%}
+<div class="fbar" aria-label="{{ t.filter }}">
+  <details class="fbar__item" name="fbar">
+    <summary><span class="fbar__pre fbar__pre--dots" aria-hidden="true"><i style="background:#2b6cb0"></i><i style="background:#b45309"></i><i style="background:#2f855a"></i></span><span class="fbar__k">{{ t.facets.text }}</span><span class="fbar__v" data-val="text"></span></summary>
+    <div class="fbar__panel"><div class="dims__types">{% for x in lh.texts %}<button type="button" data-dim="text" data-value="{{ x.key | escape }}"><span>{{ x.label }}</span> <b>{{ x.count }}</b></button>{% endfor %}</div></div>
+  </details>
+  <details class="fbar__item" name="fbar">
+    {% assign from = lh.years.size | minus: 16 | at_least: 0 %}<summary><span class="fbar__pre fbar__pre--bars" aria-hidden="true">{% for y in lh.years offset: from %}<i style="height: {{ y.pct | at_least: 10 }}%"></i>{% endfor %}</span><span class="fbar__k">{{ t.facets.year }}</span><span class="fbar__v" data-val="year"></span></summary>
+    <div class="fbar__panel"><div class="dims__years" role="group" aria-label="{{ t.facets.year }}">{% for y in lh.years %}<button type="button" data-dim="year" data-value="{{ y.year }}" data-y="{{ y.year }}" data-n="{{ y.count }}{{ t.unit }}" title="{{ y.year }} · {{ y.count }}{{ t.unit }}"{% if y.count == 0 %} disabled{% endif %}><i style="height: {{ y.pct }}%"></i><span>{{ y.year | append: "" | slice: 2, 2 }}</span></button>{% endfor %}</div></div>
+  </details>
+  <details class="fbar__item" name="fbar">
+    <summary><span class="fbar__pre fbar__pre--faces" aria-hidden="true">{% for p in faces limit: 3 %}<img src="{{ p.avatar | relative_url }}" alt="" width="22" height="22" loading="lazy">{% endfor %}</span><span class="fbar__k">{{ t.facets.who }}</span><span class="fbar__v" data-val="who"></span></summary>
+    <div class="fbar__panel"><ul class="dims__people">{% for p in faces limit: 14 %}<li><button type="button" data-dim="who" data-value="{{ p.key | escape }}"><img src="{{ p.avatar | relative_url }}" alt="" loading="lazy" width="30" height="30"><span>{{ p.name | escape }}</span><b>{{ p.count }}</b></button></li>{% endfor %}</ul></div>
+  </details>
+  <details class="fbar__item" name="fbar">
+    <summary><span class="fbar__pre fbar__pre--faces fbar__pre--icons" aria-hidden="true">{% for w in lh.works limit: 3 %}<img src="{{ w.icon | relative_url }}" alt="" width="22" height="22" loading="lazy">{% endfor %}</span><span class="fbar__k">{{ t.facets.work }}</span><span class="fbar__v" data-val="work"></span></summary>
+    <div class="fbar__panel"><ul class="dims__works">{% for w in lh.works limit: 18 %}<li><button type="button" data-dim="work" data-value="{{ w.title | escape }}"><img src="{{ w.icon | relative_url }}" alt="" loading="lazy" width="28" height="28"><span>{{ w.short | escape }}</span>{% if w.icon2 %}<img src="{{ w.icon2 | relative_url }}" alt="" loading="lazy" width="28" height="28">{% endif %}<b>{{ w.count }}</b></button></li>{% endfor %}</ul></div>
+  </details>
+  <button type="button" class="fbar__shuffle" data-lh-shuffle>↻ {{ t.shuffle }}</button>
+  <button type="button" class="fbar__clear" data-lh-clear data-lh-any hidden>{{ t.clear }}</button>
+</div>
+<div class="front__dims" aria-label="{{ t.filter }}">
+  <div class="front__dims-row front__dims-row--types">{% for x in lh.texts %}<button type="button" data-dim="text" data-value="{{ x.key | escape }}">{{ x.label }} <b>{{ x.count }}</b></button>{% endfor %}</div>
+  <div class="front__dims-row front__dims-row--years">{% for y in lh.years reversed %}{% if y.count > 0 %}<button type="button" data-dim="year" data-value="{{ y.year }}">{{ y.year }}<b>{{ y.count }}</b></button>{% endif %}{% endfor %}</div>
+  <div class="front__dims-row front__dims-row--people">{% for p in faces limit: 14 %}<button type="button" data-dim="who" data-value="{{ p.key | escape }}"><img src="{{ p.avatar | relative_url }}" alt="" loading="lazy" width="22" height="22">{{ p.name | escape }}<b>{{ p.count }}</b></button>{% endfor %}</div>
+  <div class="front__dims-row front__dims-row--works">{% for w in lh.works limit: 18 %}<button type="button" data-dim="work" data-value="{{ w.title | escape }}"><img src="{{ w.icon | relative_url }}" alt="" loading="lazy" width="22" height="22">{{ w.short | escape }}<b>{{ w.count }}</b></button>{% endfor %}</div>
+</div>

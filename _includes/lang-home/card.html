@@ -1,0 +1,17 @@
+{%- comment -%}
+One entry on the English / Japanese home page: the compact card of _includes/entry-card.html in the page's own
+language. data-* are what assets/js/language-home.js filters by and assets/js/pb-button.js shows. `at` is its
+place in the list: past the first page it waits for "show more".
+{%- endcomment -%}
+{%- assign e = include.entry -%}
+{%- include lang-home/cover.html post=e.post -%}
+{%- capture e_find %}{% for p in e.people %}{{ p.aliases }} {% endfor %}{% for w in e.works %}{{ w.title }} {{ w.zh }} {% endfor %}{{ e.original_title }} {{ e.host }}{% endcapture %}
+<article data-year="{{ e.year }}" data-date="{{ e.date }}" data-src="{{ e.outlet | escape }}" data-text="{{ e.text | escape }}" data-who="{{ e.people | map: 'key' | join: '|' | escape }}" data-work="{{ e.works | map: 'title' | join: '|' | escape }}" data-find="{{ e_find | strip | escape }}" data-pb-url="{{ e.url | relative_url | escape }}" data-pb-title="{{ e.title | escape }}" data-pb-lead="{{ e.dek | strip_html | strip_newlines | truncate: 220 | escape }}" data-pb-pub="{{ e.outlet | escape }}" data-pb-orig="{{ e.original_title | escape }}" data-pb-state="{{ e.state | escape }}" class="search-result-card search-result-card--interview is-type-interview search-result-card--compact search-result-card--{{ lc_shape }}{% if include.at >= 36 %} lh-later{% endif %}">
+  {% if lc_cover != "" %}<a class="search-result-card__cover{% if lc_kind == "tile" or lc_kind == "portrait" %} search-result-card__cover--{{ lc_kind }}{% endif %}" href="{{ e.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ lc_cover | relative_url }}" alt=""{% if lc_dim %} width="{{ lc_dim[0] }}" height="{{ lc_dim[1] }}"{% endif %} loading="lazy" decoding="async"></a>{% endif %}
+  <div class="search-result-card__body">
+    <div class="search-result-card__kicker"><span>{{ t.kind }}</span>{% if e.outlet != "" %}<span>{{ e.outlet | escape }}</span>{% endif %}</div>
+    <h2><a href="{{ e.url | relative_url }}">{{ e.title | escape }}</a></h2>
+    {% if e.people.size > 0 %}<div class="search-result-card__tags">{% for p in e.people limit: 4 %}{% capture lc_quiet %}{% include person-avatar.html who=p.key post=e.post %}{% endcapture %}{% if p.url %}<a class="is-person{% if pa_src != "" %} has-avatar{% endif %}" href="{{ p.url | relative_url }}">{% else %}<span class="is-person">{% endif %}{% if pa_src != "" %}<img src="{{ pa_src | relative_url }}" alt="" loading="lazy">{% endif %}{{ p.name | escape }}{% if p.url %}</a>{% else %}</span>{% endif %}{% endfor %}</div>{% endif %}
+  </div>
+  <div class="search-result-card__facts"><button type="button" class="pb-btn{% if e.text == "en" %} is-done{% elsif page.lang == "ja" or e.text == "ai" %} is-draft{% endif %}" aria-label="{{ t.look }}" aria-expanded="false"></button><span>{{ e.date }}</span><span><i data-tip="{{ e.state | escape }}">{{ e.note }}</i></span>{% if e.works.size > 0 %}<span class="search-result-card__works">{% for w in e.works limit: 4 %}<i class="is-mark" title="{{ w.title | escape }}"><img src="{{ w.icon | relative_url }}" alt="{{ w.title | escape }}" loading="lazy">{% if w.icon2 %}<img src="{{ w.icon2 | relative_url }}" alt="" loading="lazy">{% endif %}</i>{% endfor %}</span>{% endif %}</div>
+</article>

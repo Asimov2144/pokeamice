@@ -1,0 +1,25 @@
+{%- comment -%} The 掲載元 tab of the Japanese home: the outlets, how the translations were made, who keeps the site. {%- endcomment -%}
+<div class="co lh-list">
+  <header class="co-head"><div><h2>{{ page.title }}</h2><p class="co-lead">{{ page.description }}</p></div></header>
+  <section class="me-group"><h3>媒体</h3><div class="me-grid">
+    {%- for o in lh.outlets %}
+    <a class="me-card" href="#overview" data-outlet="{{ o.name | escape }}" data-lh-jump data-scroll-ignore><i aria-hidden="true">{{ o.name | slice: 0 }}</i><span><b>{{ o.name | escape }}</b><em>{{ o.count }}本{% if o.host != "" %} · {{ o.host }}{% endif %}</em></span></a>
+    {%- endfor %}
+  </div></section>
+  <section class="co-block lh-note" id="notes"><h3>この日本語版について</h3>
+    <p>Poke Amice Docs（宝可梦友会）は、ポケモンの開発者インタビュー、ゲームのスタッフクレジット、雑誌のスキャン、失われた GAME FREAK のウェブ資料を集める独立した研究アーカイブです。</p>
+    <p>日本語版には、海外のメディアに{% for x in lh.texts %}{{ x.label }}{% unless forloop.last %}・{% endunless %}{% endfor %}で掲載され、日本語では読めなかったインタビュー{{ lh.count }}本を訳して載せています。日本語で発表されたものは、日本語版では再掲載していません。</p>
+    <p>いずれも AI（機械翻訳）による訳文で、人による校正は行っていません。発言は日本語で語られたものではなく、表現や細部が原文と異なる場合があります。各ページから原文（掲載元）と中国語版に移動できます。</p>
+  </section>
+  <section class="co-block lh-note" id="operator"><h3>運営者情報</h3>
+    <p>{{ site.author.name }}（Poke Amice Docs 運営）。コミュニティに有益な情報を届けることを目的に、ポケモン開発者のインタビューとクレジットを集めて整理しています。誤訳や欠けている資料は、各リンクからお知らせください。</p>
+    <p class="co-more">{% for link in site.author.links %}{% if link.label != "Email" and link.label != "Website" %}<a href="{{ link.url }}" rel="noopener" target="_blank">{{ link.label }}</a>{% endif %}{% endfor %}</p>
+  </section>
+  <footer class="co-foot">
+    <a href="{{ '/' | relative_url }}" hreflang="zh-CN" lang="zh-CN">中文站</a>
+    <a href="{{ '/people/' | relative_url }}" hreflang="zh-CN">人物（中国語）</a>
+    <a href="{{ '/credits/' | relative_url }}" hreflang="zh-CN">スタッフクレジット（中国語）</a>
+    <a href="{{ '/keys/gamefreak-recruit-archive/' | relative_url }}" hreflang="zh-CN">GAME FREAK 採用サイトの復元資料（中国語）</a>
+    <a href="{{ '/en/' | relative_url }}" lang="en" hreflang="en">English</a>
+  </footer>
+</div>

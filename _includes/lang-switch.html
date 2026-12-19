@@ -1,0 +1,6 @@
+{%- comment -%} 中 / EN / 日 in the masthead of the English and Japanese pages: the three home pages (_data/language_homes.yml). Look: assets/css/language-home.css. {%- endcomment -%}
+<span class="lang-sw" role="group" aria-label="{{ site.data.language_home[page.lang].switch.label }}">
+  <a href="{{ site.data.language_homes['zh-CN'] | relative_url }}" lang="zh-CN" hreflang="zh-CN" title="中文">中</a>
+  <a href="{{ site.data.language_homes['en'] | relative_url }}" lang="en" hreflang="en" title="English"{% if page.lang == "en" %} aria-current="true"{% endif %}>EN</a>
+  <a href="{{ site.data.language_homes['ja'] | relative_url }}" lang="ja" hreflang="ja" title="日本語"{% if page.lang == "ja" %} aria-current="true"{% endif %}>日</a>
+</span>

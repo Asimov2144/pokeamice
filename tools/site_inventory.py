@@ -188,7 +188,7 @@ def build_inventory(now: dt.datetime | None = None) -> dict:
             fm = front_matter(path)
             if fm.get("published") is not False:
                 pages.append((page_url(path, fm), fm))
-    en_pages = [(u, fm) for u, fm in pages if fm.get("layout") == "english-discovery"]
+    en_pages = [(u, fm) for u, fm in pages if fm.get("layout") in ("english-discovery", "language-home") and fm.get("lang") == "en"]
 
     def section_pages(name: str) -> int:
         return sum(1 for u, fm in pages if u.split("/")[1:2] == [name] and fm.get("sitemap") is not False)

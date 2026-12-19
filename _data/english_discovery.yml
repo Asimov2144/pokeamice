@@ -58,16 +58,16 @@ recent_sources:
 # archive_types, legacy_blog (a Game Freak legacy blog), tag, pub (any substring of publication / source title / title).
 # url opens an index; q opens the search page for that phrase.
 tiles:
-  - {label: "Director's columns", kind: Blog, img: director, url: /gamefreak-director/, archive_types: [gamefreak_director_column, gamefreak_masuda_lineblog]}
-  - {label: Staff blog, kind: Blog, img: staff, url: /gamefreak-staff/, archive_types: [gamefreak_legacy_blog], legacy_blog: staff}
-  - {label: Art blog, kind: Blog, img: art, url: /gamefreak-art/, archive_types: [gamefreak_legacy_blog], legacy_blog: art}
-  - {label: Iwata Asks, kind: Official, img: iwata, q: 社长问, pub: ['社長が訊く', '社长问']}
-  - {label: Magazine scans, kind: Scans, img: scan, url: /search/?type=%E6%89%AB%E6%8F%8F%E7%BF%BB%E8%AF%91, archive_types: [scan_translation]}
-  - {label: Nintendo DREAM, kind: Magazine, img: ndream, q: Nintendo DREAM, pub: ['Nintendo DREAM']}
-  - {label: Famitsu, kind: Magazine, img: famitsu, q: ファミ通, pub: ['ファミ通', 'Fami通']}
-  - {label: Dengeki, kind: Magazine, img: dengeki, q: 電撃, pub: ['電撃', '电击']}
-  - {label: Game Informer, kind: Magazine, img: gi, q: Game Informer, pub: ['Game Informer']}
-  - {label: CEDEC talks, kind: Talks, img: cedec, q: CEDEC, pub: ['CEDEC']}
-  - {label: Game Freak recruiting, kind: Archive, img_src: /assets/img/interviews/2015-gamefreak-recruit-designers/keyvisual.jpg, q: Game Freak 採用情報, tag: 招聘访谈, pub: ['Game Freak', 'GAME FREAK']}
+  - {label: "Director's columns", kind: Blog, img: director, url: /gamefreak-director/, archive_types: [gamefreak_director_column, gamefreak_masuda_lineblog], short: Director blog, ja: {kind: ブログ, label: 部長コラム}}
+  - {label: Staff blog, kind: Blog, img: staff, url: /gamefreak-staff/, archive_types: [gamefreak_legacy_blog], legacy_blog: staff, ja: {kind: ブログ, label: スタッフブログ}}
+  - {label: Art blog, kind: Blog, img: art, url: /gamefreak-art/, archive_types: [gamefreak_legacy_blog], legacy_blog: art, ja: {kind: ブログ, label: 杉森建ブログ}}
+  - {label: Iwata Asks, kind: Official, img: iwata, q: 社长问, pub: ['社長が訊く', '社长问'], ja: {kind: 公式, label: 社長が訊く}}
+  - {label: Magazine scans, kind: Scans, img: scan, url: /search/?type=%E6%89%AB%E6%8F%8F%E7%BF%BB%E8%AF%91, archive_types: [scan_translation], ja: {kind: スキャン, label: 雑誌スキャン}}
+  - {label: Nintendo DREAM, kind: Magazine, img: ndream, q: Nintendo DREAM, pub: ['Nintendo DREAM'], ja: {kind: 雑誌, label: ニンドリ}}
+  - {label: Famitsu, kind: Magazine, img: famitsu, q: ファミ通, pub: ['ファミ通', 'Fami通'], ja: {kind: 雑誌, label: ファミ通}}
+  - {label: Dengeki, kind: Magazine, img: dengeki, q: 電撃, pub: ['電撃', '电击'], ja: {kind: 雑誌, label: 電撃}}
+  - {label: Game Informer, kind: Magazine, img: gi, q: Game Informer, pub: ['Game Informer'], ja: {kind: 雑誌, label: Game Informer}}
+  - {label: CEDEC talks, kind: Talks, img: cedec, q: CEDEC, pub: ['CEDEC'], ja: {kind: 講演, label: CEDEC}}
+  - {label: Game Freak recruiting, kind: Archive, img_src: /assets/img/interviews/2015-gamefreak-recruit-designers/keyvisual.jpg, q: Game Freak 採用情報, tag: 招聘访谈, pub: ['Game Freak', 'GAME FREAK'], short: GF recruiting, ja: {kind: 採用, label: ゲームフリーク採用}}
 # Portraits left off the record covers: only a 240px magazine crop exists, and blown up it frightens more than it identifies.
 portrait_skip: [/assets/img/people/tajiri-satoshi.jpg, /assets/img/people/tajiri-satoshi-1996.jpg]

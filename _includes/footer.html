@@ -21,10 +21,10 @@
 </div>
 
 {%- comment -%} the pages about the site itself, on every page: /about/ is where the site explains itself {%- endcomment -%}
-<nav class="page__footer-site" aria-label="{% if ui_loc == 'ja' %}このサイトについて{% else %}关于本站{% endif %}">
-  <a href="{{ '/about/' | relative_url }}">{% if ui_loc == 'ja' %}このサイトについて（中国語）{% else %}关于本站{% endif %}</a>
-  <a href="{{ '/references/' | relative_url }}">{% if ui_loc == 'ja' %}参考サイト（中国語）{% else %}参考与同类站{% endif %}</a>
-  <a href="{{ '/news/' | relative_url }}">{% if ui_loc == 'ja' %}更新情報（中国語）{% else %}站点动态{% endif %}</a>
+<nav class="page__footer-site" aria-label="{% if ui_loc == 'ja' %}このサイトについて{% elsif ui_loc == 'en' %}About this site{% else %}关于本站{% endif %}">
+  <a href="{{ '/about/' | relative_url }}">{% if ui_loc == 'ja' %}このサイトについて（中国語）{% elsif ui_loc == 'en' %}About this site (Chinese){% else %}关于本站{% endif %}</a>
+  <a href="{{ '/references/' | relative_url }}">{% if ui_loc == 'ja' %}参考サイト（中国語）{% elsif ui_loc == 'en' %}References (Chinese){% else %}参考与同类站{% endif %}</a>
+  <a href="{{ '/news/' | relative_url }}">{% if ui_loc == 'ja' %}更新情報（中国語）{% elsif ui_loc == 'en' %}Updates (Chinese){% else %}站点动态{% endif %}</a>
   <a href="https://github.com/Asimov2144/pokeamice">GitHub</a>
 </nav>
 
