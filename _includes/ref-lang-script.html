@@ -54,6 +54,10 @@ Built-in trilingual (zh / en / ja) switcher script for reference/data pages.
   tipEls.forEach(function (el) {
     if (!el.hasAttribute("data-tip-zh")) el.setAttribute("data-tip-zh", el.getAttribute("data-tip") || "");
   });
+  var textEls = Array.prototype.slice.call(root.querySelectorAll("[data-text-en], [data-text-ja]"));
+  textEls.forEach(function (el) {
+    if (!el.hasAttribute("data-text-zh")) el.setAttribute("data-text-zh", el.textContent);
+  });
 
   function applyAttrs(lang) {
     var k = lang;
@@ -74,6 +78,10 @@ Built-in trilingual (zh / en / ja) switcher script for reference/data pages.
     tipEls.forEach(function (el) {
       var v = el.getAttribute("data-tip-" + k) || el.getAttribute("data-tip-zh") || "";
       if (v) el.setAttribute("data-tip", v);
+    });
+    textEls.forEach(function (el) {
+      var v = el.getAttribute("data-text-" + k);
+      el.textContent = v != null ? v : (el.getAttribute("data-text-zh") || "");
     });
     Array.prototype.forEach.call(root.querySelectorAll("button[data-ref-lang-choice]"), function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-ref-lang-choice") === k ? "true" : "false");

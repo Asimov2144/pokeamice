@@ -390,11 +390,11 @@ Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
         <section class="person__card person__stats-card" aria-label="收录概况" data-aria-en="Archive summary" data-aria-ja="収録概要">
           <h2>{{ "收录概况" | tri: "Archive Summary", "収録概要" }}</h2>
           <dl class="person__stats">
-            <div><dt>{{ "收录" | tri: "Entries", "収録" }}</dt><dd>{{ mine.size }}</dd></div>
-            {% if by_year.size > 0 %}<div><dt>{{ "年份" | tri: "Years", "期間" }}</dt><dd>{{ years_first.name }}{% if years_last.name != years_first.name %}–{{ years_last.name | slice: 2, 2 }}{% endif %}</dd></div>{% endif %}
-            <div><dt>{{ "作品" | tri: "Works", "関連作" }}</dt><dd>{{ works_u.size }}</dd></div>
-            <div><dt>{{ "来源" | tri: "Outlets", "媒体" }}</dt><dd>{{ source_total }}</dd></div>
-            {% if cr %}<div><dt>{{ "署名" | tri: "Credits", "参加作" }}</dt><dd>{{ cr.games }}<small><span class="rl-zh"> 作</span><span class="rl-en" lang="en"></span><span class="rl-ja" lang="ja"> 作</span></small></dd></div><div><dt>{{ "署名年份" | tri: "Credited", "活動年" }}</dt><dd>{{ cr.first }}–{{ cr.last | slice: 2, 2 }}</dd></div>{% endif %}
+            <div><dt data-text-en="Entries" data-text-ja="収録">收录</dt><dd>{{ mine.size }}</dd></div>
+            {% if by_year.size > 0 %}<div><dt data-text-en="Years" data-text-ja="期間">年份</dt><dd>{{ years_first.name }}{% if years_last.name != years_first.name %}–{{ years_last.name | slice: 2, 2 }}{% endif %}</dd></div>{% endif %}
+            <div><dt data-text-en="Works" data-text-ja="関連作">作品</dt><dd>{{ works_u.size }}</dd></div>
+            <div><dt data-text-en="Outlets" data-text-ja="媒体">来源</dt><dd>{{ source_total }}</dd></div>
+            {% if cr %}<div><dt data-text-en="Credits" data-text-ja="参加作">署名</dt><dd>{{ cr.games }}<small><span class="rl-zh"> 作</span><span class="rl-en" lang="en"></span><span class="rl-ja" lang="ja"> 作</span></small></dd></div><div><dt data-text-en="Credited" data-text-ja="活動年">署名年份</dt><dd>{{ cr.first }}–{{ cr.last | slice: 2, 2 }}</dd></div>{% endif %}
           </dl>
           {% if by_year.size > 1 %}
           <ol class="person__chart" aria-label="按年份" data-aria-en="Entries by year" data-aria-ja="年別本数">
@@ -414,10 +414,10 @@ Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
           <div class="person__src">
             <p class="person__src-kind"><span>{{ "开发者博客" | tri: "Developer Blogs", "開発者ブログ" }}</span><b>{{ blogs.size }}</b></p>
             <ul>
-              {% if stream_dir.size > 0 %}<li><a href="#stream-dir"><span>{{ "部长专栏" | tri: "Director’s Column", "増田部長のめざめるパワー" }}</span><b>{{ stream_dir.size }}</b></a></li>{% endif %}
-              {% if stream_staff.size > 0 %}<li><a href="#stream-staff"><span>{{ "员工博客《晴时偶有阴》" | tri: "Game Freak Staff Blog", "スタッフブログ" }}</span><b>{{ stream_staff.size }}</b></a></li>{% endif %}
-              {% if stream_line.size > 0 %}<li><a href="#stream-line"><span>{{ "增田顺一 LINE 博客" | tri: "Masuda LINE Blog", "増田順一 公式ブログ" }}</span><b>{{ stream_line.size }}</b></a></li>{% endif %}
-              {% if stream_art.size > 0 %}<li><a href="#stream-art"><span>{{ "杉森建的お絵かき日和" | tri: "Sugimori Art Blog", "杉森建のお絵かき日和" }}</span><b>{{ stream_art.size }}</b></a></li>{% endif %}
+              {% if stream_dir.size > 0 %}<li><a href="#stream-dir"><span data-text-en="Director’s Column" data-text-ja="増田部長のめざめるパワー">部长专栏</span><b>{{ stream_dir.size }}</b></a></li>{% endif %}
+              {% if stream_staff.size > 0 %}<li><a href="#stream-staff"><span data-text-en="Game Freak Staff Blog" data-text-ja="スタッフブログ">员工博客《晴时偶有阴》</span><b>{{ stream_staff.size }}</b></a></li>{% endif %}
+              {% if stream_line.size > 0 %}<li><a href="#stream-line"><span data-text-en="Masuda LINE Blog" data-text-ja="増田順一 公式ブログ">增田顺一 LINE 博客</span><b>{{ stream_line.size }}</b></a></li>{% endif %}
+              {% if stream_art.size > 0 %}<li><a href="#stream-art"><span data-text-en="Sugimori Art Blog" data-text-ja="杉森建のお絵かき日和">杉森建のお絵かき日和</span><b>{{ stream_art.size }}</b></a></li>{% endif %}
             </ul>
           </div>
           {% endif %}
