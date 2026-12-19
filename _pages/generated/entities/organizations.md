@@ -16,9 +16,9 @@ search: false
     </div>
   </div>
   <div class="resource-network-index" id="entityIndexGrid">
-    <a href="/entities/organizations/game-freak/" data-entity-filter="game freak（game freak） game freak"><strong>Game Freak（GAME FREAK）</strong><span>929 条资料</span></a>
+    <a href="/entities/organizations/game-freak/" data-entity-filter="game freak（game freak） game freak"><strong>Game Freak（GAME FREAK）</strong><span>930 条资料</span></a>
 <a href="/entities/organizations/line-blog/" data-entity-filter="line blog line blog"><strong>LINE BLOG</strong><span>251 条资料</span></a>
-<a href="/entities/organizations/nintendo/" data-entity-filter="nintendo（任天堂） nintendo"><strong>Nintendo（任天堂）</strong><span>174 条资料</span></a>
+<a href="/entities/organizations/nintendo/" data-entity-filter="nintendo（任天堂） nintendo"><strong>Nintendo（任天堂）</strong><span>175 条资料</span></a>
 <a href="/entities/organizations/the-pokemon-company/" data-entity-filter="the pokémon company（株式会社宝可梦） the pokémon company"><strong>The Pokémon Company（株式会社宝可梦）</strong><span>82 条资料</span></a>
 <a href="/entities/organizations/olm/" data-entity-filter="olm olm"><strong>OLM</strong><span>72 条资料</span></a>
 <a href="/entities/organizations/小学馆/" data-entity-filter="小学馆 小学馆"><strong>小学馆</strong><span>68 条资料</span></a>
@@ -37,11 +37,11 @@ search: false
 <a href="/entities/organizations/genius-sonority/" data-entity-filter="genius sonority genius sonority"><strong>Genius Sonority</strong><span>6 条资料</span></a>
 <a href="/entities/organizations/nhk/" data-entity-filter="nhk nhk"><strong>NHK</strong><span>6 条资料</span></a>
 <a href="/entities/organizations/tbs电视台/" data-entity-filter="tbs电视台 tbs电视台"><strong>TBS电视台</strong><span>6 条资料</span></a>
+<a href="/entities/organizations/the-pokemon-company-international/" data-entity-filter="the pokémon company international the pokémon company international"><strong>The Pokémon Company International</strong><span>6 条资料</span></a>
 <a href="/entities/organizations/宝可梦中心东北/" data-entity-filter="宝可梦中心东北 宝可梦中心东北"><strong>宝可梦中心东北</strong><span>6 条资料</span></a>
 <a href="/entities/organizations/宝可梦中心大阪/" data-entity-filter="宝可梦中心大阪 宝可梦中心大阪"><strong>宝可梦中心大阪</strong><span>6 条资料</span></a>
 <a href="/entities/organizations/日本脚本家联盟/" data-entity-filter="日本脚本家联盟 日本脚本家联盟"><strong>日本脚本家联盟</strong><span>6 条资料</span></a>
 <a href="/entities/organizations/media-factory/" data-entity-filter="media factory media factory"><strong>Media Factory</strong><span>5 条资料</span></a>
-<a href="/entities/organizations/the-pokemon-company-international/" data-entity-filter="the pokémon company international the pokémon company international"><strong>The Pokémon Company International</strong><span>5 条资料</span></a>
 <a href="/entities/organizations/吉卜力工作室/" data-entity-filter="吉卜力工作室 吉卜力工作室"><strong>吉卜力工作室</strong><span>5 条资料</span></a>
 <a href="/entities/organizations/宝可梦中心东京湾/" data-entity-filter="宝可梦中心东京湾 宝可梦中心东京湾"><strong>宝可梦中心东京湾</strong><span>5 条资料</span></a>
 <a href="/entities/organizations/宝可梦中心京都/" data-entity-filter="宝可梦中心京都 宝可梦中心京都"><strong>宝可梦中心京都</strong><span>5 条资料</span></a>
@@ -66,6 +66,7 @@ search: false
 <a href="/entities/organizations/akb48/" data-entity-filter="akb48 akb48"><strong>AKB48</strong><span>3 条资料</span></a>
 <a href="/entities/organizations/fami通/" data-entity-filter="fami通 fami通"><strong>Fami通</strong><span>3 条资料</span></a>
 <a href="/entities/organizations/jr/" data-entity-filter="jr jr"><strong>JR</strong><span>3 条资料</span></a>
+<a href="/entities/organizations/meristation/" data-entity-filter="meristation meristation"><strong>MeriStation</strong><span>3 条资料</span></a>
 <a href="/entities/organizations/pok-park-kanto-合同会社/" data-entity-filter="poképark kanto 合同会社 poképark kanto 合同会社"><strong>PokéPark KANTO 合同会社</strong><span>3 条资料</span></a>
 <a href="/entities/organizations/switch/" data-entity-filter="switch switch"><strong>SWITCH</strong><span>3 条资料</span></a>
 <a href="/entities/organizations/宝可梦中心株式会社/" data-entity-filter="宝可梦中心株式会社 宝可梦中心株式会社"><strong>宝可梦中心株式会社</strong><span>3 条资料</span></a>
@@ -79,7 +80,6 @@ search: false
 <a href="/entities/organizations/gq-espana/" data-entity-filter="gq españa gq españa"><strong>GQ España</strong><span>2 条资料</span></a>
 <a href="/entities/organizations/gameblog/" data-entity-filter="gameblog gameblog"><strong>Gameblog</strong><span>2 条资料</span></a>
 <a href="/entities/organizations/jeuxvideo-com/" data-entity-filter="jeuxvideo.com jeuxvideo.com"><strong>Jeuxvideo.com</strong><span>2 条资料</span></a>
-<a href="/entities/organizations/meristation/" data-entity-filter="meristation meristation"><strong>MeriStation</strong><span>2 条资料</span></a>
 <a href="/entities/organizations/pia/" data-entity-filter="pia pia"><strong>Pia</strong><span>2 条资料</span></a>
 <a href="/entities/organizations/shmuplations/" data-entity-filter="shmuplations shmuplations"><strong>Shmuplations</strong><span>2 条资料</span></a>
 <a href="/entities/organizations/square-enix/" data-entity-filter="square enix square enix"><strong>Square Enix</strong><span>2 条资料</span></a>

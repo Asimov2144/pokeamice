@@ -26744,6 +26744,43 @@
     text: 欧洲和北美几乎同时发售，是宝可梦史上首次
   - seg: 14
     text: 昨天有8家公司，今天也差不多
+2011-02-11-interview-meristation-bw-mana-ibe:
+  facets:
+    people:
+    - name: 井部真那
+      role: mentioned
+      slug: ibe-mana
+    places: []
+    pokemon:
+    - name: 小锯鳄
+      ndex: 158
+    - name: 比克提尼
+      ndex: 494
+    - name: 藤藤蛇
+      ndex: 495
+    - name: 暖暖猪
+      ndex: 498
+    - name: 水水獭
+      ndex: 501
+    - name: 达摩狒狒
+      ndex: 555
+    - name: 迭失棺
+      ndex: 563
+    - name: 电飞鼠
+      ndex: 587
+    - name: 轻飘飘
+      ndex: 592
+    - name: 胖嘟嘟
+      ndex: 593
+    - name: 保姆曼波
+      ndex: 594
+    - name: 斧牙龙
+      ndex: 611
+    works:
+    - name: 宝可梦 黑·白
+      slug: black-white
+  id: interview-meristation-bw-mana-ibe
+  observations: []
 2011-02-14-gamefreak-director-185:
   facets:
     people:

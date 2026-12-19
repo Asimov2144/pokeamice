@@ -9,11 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>Nintendo（任天堂）</h2>
-    <span>174 篇文章 · 2025 / 2022 / 2021 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004 / 2000 / 1998</span>
+    <span>175 篇文章 · 2025 / 2022 / 2021 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004 / 2000 / 1998</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
-
+    
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -401,6 +401,12 @@ search: false
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第189回</p>
   <h3><a href="/gamefreak-director/entry-189/">[GameFreak部长专栏] 第189回</a></h3>
   <span>增田顺一记录《宝可梦 黑·白》在欧洲与北美发售期间的伦敦、纽约行程，分享签名会、现场演出以及海外玩家们手捧新作欢笑的难忘时刻。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2011 · interview_translation · Pokémon Blanco &amp; Negro, Impresiones</p>
+  <h3><a href="/interview-meristation-bw-mana-ibe/">MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用</a></h3>
+  <span>《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。</span>
 </article>
 
 <article class="resource-network-card">
@@ -1064,5 +1070,5 @@ search: false
 </article>
 
   </section>
-
+  
 </section>

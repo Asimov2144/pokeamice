@@ -48,7 +48,7 @@
  ],
  "metrics": {
   "total": {
-   "value": 1419,
+   "value": 1420,
    "label": "条目",
    "label_en": "records",
    "group": "total",
@@ -88,7 +88,7 @@
    "definition_en": "Video and media features (archive_type media_feature)."
   },
   "kind_interview": {
-   "value": 606,
+   "value": 607,
    "label": "访谈翻译",
    "label_en": "Interviews",
    "group": "kind",
@@ -128,7 +128,7 @@
    "definition_en": "Everything not in the classes above."
   },
   "interview_shelf": {
-   "value": 665,
+   "value": 666,
    "label": "访谈与杂志扫描",
    "label_en": "interviews and scans",
    "group": "kind",
@@ -168,7 +168,7 @@
    "definition_en": "Scans without a source_kind; scan types add up to all scans."
   },
   "lang_zh": {
-   "value": 1419,
+   "value": 1420,
    "label": "中文版",
    "label_en": "Chinese pages",
    "group": "lang",
@@ -208,7 +208,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "source_lang_es": {
-   "value": 14,
+   "value": 15,
    "label": "原文西班牙语",
    "label_en": "Spanish sources",
    "group": "source_lang",
@@ -256,7 +256,7 @@
    "definition_en": "Public records by source language; languages add up to all records."
   },
   "indexed": {
-   "value": 1416,
+   "value": 1417,
    "label": "提交收录",
    "label_en": "submitted to search engines",
    "group": "public",
@@ -304,7 +304,7 @@
    "definition_en": "The home page /."
   },
   "sitemap_posts": {
-   "value": 1416,
+   "value": 1417,
    "label": "sitemap · 帖子",
    "label_en": "sitemap · posts",
    "group": "sitemap",
@@ -344,7 +344,7 @@
    "definition_en": "Japanese editions plus /ja/."
   },
   "sitemap_total": {
-   "value": 2402,
+   "value": 2403,
    "label": "sitemap 网址",
    "label_en": "sitemap URLs",
    "group": "sitemap",
@@ -956,6 +956,7 @@
   "_posts/2011-01-28-gamefreak-staff-217.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2011},
   "_posts/2011-02-04-gamefreak-staff-218.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2011},
   "_posts/2011-02-10-gamefreak-director-184.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2011},
+  "_posts/2011-02-11-interview-meristation-bw-mana-ibe.md": {"kind": "interview", "type_label": "访谈翻译", "listed": true, "indexed": true, "source_lang": "es", "year": 2011},
   "_posts/2011-02-14-gamefreak-director-185.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2011},
   "_posts/2011-02-17-gamefreak-director-186.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2011},
   "_posts/2011-02-18-gamefreak-staff-219.md": {"kind": "blog", "type_label": "Game Freak 博客", "listed": true, "indexed": true, "source_lang": "unknown", "year": 2011},

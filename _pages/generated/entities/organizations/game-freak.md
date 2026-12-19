@@ -9,7 +9,7 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>Game Freak（GAME FREAK）</h2>
-    <span>929 篇文章 · 2026 / 2025 / 2024 / 2022 / 2021 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004 / 2000 / 1999 / 1998 / 1997 / 1996</span>
+    <span>930 篇文章 · 2026 / 2025 / 2024 / 2022 / 2021 / 2020 / 2019 / 2018 / 2017 / 2016 / 2015 / 2014 / 2013 / 2012 / 2011 / 2010 / 2009 / 2008 / 2007 / 2006 / 2005 / 2004 / 2000 / 1999 / 1998 / 1997 / 1996</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
@@ -2780,6 +2780,12 @@ search: false
 </article>
 
 <article class="resource-network-card">
+  <p>2011 · interview_translation · Pokémon Blanco &amp; Negro, Impresiones</p>
+  <h3><a href="/interview-meristation-bw-mana-ibe/">MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用</a></h3>
+  <span>《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。</span>
+</article>
+
+<article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第184回</p>
   <h3><a href="/gamefreak-director/entry-184/">[GameFreak部长专栏] 第184回</a></h3>
   <span>增田顺一宣布《宝可梦 黑·白》将于3月4日在欧洲、3月6日在北美接连发售，创下系列首次欧美几乎同期发售的先例，并分享自己正在伦敦密集接受媒体采访的近况，期盼作品将全世界的玩家连接在一起。</span>
@@ -2816,15 +2822,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2011 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 新年のご挨拶</p>
-  <h3><a href="/gamefreak-staff/entry-214/">【工作日志】2011年新年问候</a></h3>
-  <span>网站负责人妮洛莉卡致以2011年新年问候，分享假期与小学四年级外甥进行《宝可梦 黑·白》对战却惨败的趣事，晒出2011年贺年卡，并预告即将报道公司内部宝可梦对战大会的盛况。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2011 · gamefreak_director_column · 増田部長のめざめるパワー 第182回</p>
   <h3><a href="/gamefreak-director/entry-182/">[GameFreak部长专栏] 第182回</a></h3>
   <span>增田顺一预告1月9日播出的东京电视台综艺节目《宝可梦 Smash！》将呈现索罗亚克造访 GAME FREAK 的内容，他本人不仅会出镜发言，还将首次挑战演技。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2011 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 新年のご挨拶</p>
+  <h3><a href="/gamefreak-staff/entry-214/">【工作日志】2011年新年问候</a></h3>
+  <span>网站负责人妮洛莉卡致以2011年新年问候，分享假期与小学四年级外甥进行《宝可梦 黑·白》对战却惨败的趣事，晒出2011年贺年卡，并预告即将报道公司内部宝可梦对战大会的盛况。</span>
 </article>
 
 <article class="resource-network-card">
@@ -2984,9 +2990,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第175回</p>
-  <h3><a href="/gamefreak-director/entry-175/">[GameFreak部长专栏] 第175回</a></h3>
-  <span>增田顺一宣布特刊《宝可梦Pia》正式发售，介绍AKB48成员、杉森建等美术团队及本人访谈等收录内容，并预告将于9月12日出演《宝可梦☆星期天》特别节目公开最新情报。</span>
+  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ポケモンワールドチャンピオンシップス2010！</p>
+  <h3><a href="/gamefreak-staff/entry-198/">【工作日志】2010年宝可梦世界锦标赛</a></h3>
+  <span>3D图形设计师藤和分享随 GAME FREAK 团队前往夏威夷岛科纳参加“宝可梦世界锦标赛2010”的见闻，记录火热会场、24小时自由对战室、宝可梦计步器通信以及团队重燃干劲的感动。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3002,9 +3008,9 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ポケモンワールドチャンピオンシップス2010！</p>
-  <h3><a href="/gamefreak-staff/entry-198/">【工作日志】2010年宝可梦世界锦标赛</a></h3>
-  <span>3D图形设计师藤和分享随 GAME FREAK 团队前往夏威夷岛科纳参加“宝可梦世界锦标赛2010”的见闻，记录火热会场、24小时自由对战室、宝可梦计步器通信以及团队重燃干劲的感动。</span>
+  <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第175回</p>
+  <h3><a href="/gamefreak-director/entry-175/">[GameFreak部长专栏] 第175回</a></h3>
+  <span>增田顺一宣布特刊《宝可梦Pia》正式发售，介绍AKB48成员、杉森建等美术团队及本人访谈等收录内容，并预告将于9月12日出演《宝可梦☆星期天》特别节目公开最新情报。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3032,12 +3038,6 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第173回</p>
-  <h3><a href="/gamefreak-director/entry-173/">[GameFreak部长专栏] 第173回</a></h3>
-  <span>GAME FREAK即将进入暑假，增田顺一预告将于8月12日至18日前往夏威夷参加2010年宝可梦世界锦标赛（WCS），并附上赛事官网链接供读者关注战况。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2010 · gamefreak_legacy_blog · 杉森建のお絵かき日和 · 「幻影の覇者 ゾロアーク」デザイン画</p>
   <h3><a href="/gamefreak-art/entry-8/">【设定资料】《幻影的霸者 索罗亚克》角色设计稿</a></h3>
   <span>杉森建公开《幻影的霸者 索罗亚克》中由 GAME FREAK 绘制的动画原创角色设计稿，分享寇泰、库鲁特、莉欧卡等人的构思与细节。</span>
@@ -3047,6 +3047,12 @@ search: false
   <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 夏の思い出</p>
   <h3><a href="/gamefreak-staff/entry-194/">【工作日志】2010年夏日富士登山回忆</a></h3>
   <span>通过社会招聘加入音效团队的 Yochiyochi 回忆三次攀登富士山的难忘经历，展示云海、十合目神社、山顶火山口与日本最高峰剑峰的风光，并分享徒步登顶后的独特震撼与成就感。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第173回</p>
+  <h3><a href="/gamefreak-director/entry-173/">[GameFreak部长专栏] 第173回</a></h3>
+  <span>GAME FREAK即将进入暑假，增田顺一预告将于8月12日至18日前往夏威夷参加2010年宝可梦世界锦标赛（WCS），并附上赛事官网链接供读者关注战况。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3080,15 +3086,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ぶらり“中途”乗車の旅</p>
-  <h3><a href="/gamefreak-staff/entry-193/">【工作日志】2010年GAME FREAK的中途列车之旅</a></h3>
-  <span>通过社会招聘加入 GAME FREAK 的程序员塔皮奥卡借假日悠闲换乘电车、沿途品尝布丁与芝士蛋糕的见闻，将公司比作乘坐舒适的列车，介绍优秀的同事、丰富的挑战机会与广大玩家带来的成就感，并顺势邀请读者关注程序员社招与宝可梦集章拉力赛。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第168回</p>
   <h3><a href="/gamefreak-director/entry-168/">[GameFreak部长专栏] 第168回</a></h3>
   <span>增田顺一计划在预约首日前去宝可梦中心东京预约《宝可梦 黑·白》，还分享了收录恢复音效与叫声的雷希拉姆、捷克罗姆配色声音挂件，以及宝可梦发烧友俱乐部的相关资讯。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ぶらり“中途”乗車の旅</p>
+  <h3><a href="/gamefreak-staff/entry-193/">【工作日志】2010年GAME FREAK的中途列车之旅</a></h3>
+  <span>通过社会招聘加入 GAME FREAK 的程序员塔皮奥卡借假日悠闲换乘电车、沿途品尝布丁与芝士蛋糕的见闻，将公司比作乘坐舒适的列车，介绍优秀的同事、丰富的挑战机会与广大玩家带来的成就感，并顺势邀请读者关注程序员社招与宝可梦集章拉力赛。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3230,15 +3236,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 春！社会人10年生です</p>
-  <h3><a href="/gamefreak-staff/entry-177/">【工作日志】2010年春季职场十年随笔</a></h3>
-  <span>策划蟹子迎来步入职场第十个春天，回忆起入行第一年一本正经胡诌“法国句号规则”的糗事，并以自身经历鼓励职场新人放松心态、享受工作。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第160回</p>
   <h3><a href="/gamefreak-director/entry-160/">[GameFreak部长专栏] 第160回</a></h3>
   <span>增田顺一宣布全新作品正式定名《宝可梦 黑·白》，分享团队倾注心血打造这部革新之作的心情，希望老玩家、新玩家以及曾觉得自己已从宝可梦“毕业”的玩家都能乐在其中。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 春！社会人10年生です</p>
+  <h3><a href="/gamefreak-staff/entry-177/">【工作日志】2010年春季职场十年随笔</a></h3>
+  <span>策划蟹子迎来步入职场第十个春天，回忆起入行第一年一本正经胡诌“法国句号规则”的糗事，并以自身经历鼓励职场新人放松心态、享受工作。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3308,15 +3314,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 社内ポケモンHGSSバトル大会！</p>
-  <h3><a href="/gamefreak-staff/entry-166/">【工作日志】2010年公司内部《宝可梦 心金·魂银》对战大会</a></h3>
-  <span>纳吉报道 GAME FREAK 按宝可梦世界锦标赛2010规则举办的公司内部《宝可梦 心金·魂银》对战大会，记录森本与卡比的决赛逆转战况，并盘点赛场热门的传说的宝可梦。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2010 · gamefreak_director_column · 増田部長のめざめるパワー 第159回</p>
   <h3><a href="/gamefreak-director/entry-159/">[GameFreak部长专栏] 第159回</a></h3>
   <span>增田顺一宣布《宝可梦》系列完全新作正以2010年内发售为目标全力开发中，表示 GAME FREAK 开发部立志打造超越《宝可梦 钻石·珍珠》的革新之作，并预告2月7日将在《宝可梦☆星期天》中通过视频出镜。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2010 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 社内ポケモンHGSSバトル大会！</p>
+  <h3><a href="/gamefreak-staff/entry-166/">【工作日志】2010年公司内部《宝可梦 心金·魂银》对战大会</a></h3>
+  <span>纳吉报道 GAME FREAK 按宝可梦世界锦标赛2010规则举办的公司内部《宝可梦 心金·魂银》对战大会，记录森本与卡比的决赛逆转战况，并盘点赛场热门的传说的宝可梦。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3362,15 +3368,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 年賀ドットコンテスト2010のお知らせ</p>
-  <h3><a href="/gamefreak-staff/entry-162/">【工作日志】2010年贺年点阵大赛通知</a></h3>
-  <span>蟹子预告最后一届贺年点阵大赛（2010）并附上投稿须知，代表 GAME FREAK 向读者致以年末问候，同时宣布自己将从网站负责人岗位毕业，由新任负责人接棒。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 2009年ゲームフリーク忘年会</p>
   <h3><a href="/gamefreak-staff/entry-161/">【工作日志】2009年 GAME FREAK 忘年会</a></h3>
   <span>蟹子记录2009年 GAME FREAK 忘年会盛况，包括活动委员会主办的团队赌场对抗赛、总监森本茂树为庆祝《宝可梦 心金·魂银》发售开启香槟，以及妙趣横生的奇趣问答大会。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 年賀ドットコンテスト2010のお知らせ</p>
+  <h3><a href="/gamefreak-staff/entry-162/">【工作日志】2010年贺年点阵大赛通知</a></h3>
+  <span>蟹子预告最后一届贺年点阵大赛（2010）并附上投稿须知，代表 GAME FREAK 向读者致以年末问候，同时宣布自己将从网站负责人岗位毕业，由新任负责人接棒。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3404,15 +3410,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ＨＧ・ＳＳ 語っちゃいます！ 番外編</p>
-  <h3><a href="/gamefreak-staff/entry-156/">【工作日志】畅谈《宝可梦 心金·魂银》！（番外篇）：开发初期采风记</a></h3>
-  <span>策划小玛回顾《宝可梦 心金·魂银》开发初期全员前往古都实地采风与深夜头脑风暴的经历，并分享火箭队乔装剧情等趣味事件的创意雏形。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第153回</p>
   <h3><a href="/gamefreak-director/entry-153/">[GameFreak部长专栏] 第153回</a></h3>
   <span>涩谷街头四块巨型屏幕同步播放《宝可梦 金·银》十周年纪念影像，增田顺一亲临现场观看，并介绍面向《宝可梦 钻石·珍珠》《宝可梦 白金》《宝可梦 心金·魂银》的梦幻赠送活动。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ＨＧ・ＳＳ 語っちゃいます！ 番外編</p>
+  <h3><a href="/gamefreak-staff/entry-156/">【工作日志】畅谈《宝可梦 心金·魂银》！（番外篇）：开发初期采风记</a></h3>
+  <span>策划小玛回顾《宝可梦 心金·魂银》开发初期全员前往古都实地采风与深夜头脑风暴的经历，并分享火箭队乔装剧情等趣味事件的创意雏形。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3764,15 +3770,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ゲームフリークの先輩たち</p>
-  <h3><a href="/gamefreak-staff/entry-122/">【工作日志】GAME FREAK的前辈们</a></h3>
-  <span>入职两周的新人策划阿穗分享接受商务礼仪与策划培训的近况，描绘 GAME FREAK 前辈们温柔风趣又严谨的一面，并立志早日独当一面、回报前辈并照顾将来的后辈。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第147回</p>
   <h3><a href="/gamefreak-director/entry-147/">[GameFreak部长专栏] 第147回</a></h3>
   <span>4月19日，增田顺一将再次亮相东京电视台系列节目《宝可梦☆星期天》，全球首次公开与阿尔宙斯有关的影像，敬请收看。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ゲームフリークの先輩たち</p>
+  <h3><a href="/gamefreak-staff/entry-122/">【工作日志】GAME FREAK的前辈们</a></h3>
+  <span>入职两周的新人策划阿穗分享接受商务礼仪与策划培训的近况，描绘 GAME FREAK 前辈们温柔风趣又严谨的一面，并立志早日独当一面、回报前辈并照顾将来的后辈。</span>
 </article>
 
 <article class="resource-network-card">
@@ -3866,15 +3872,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ボードゲーム会</p>
-  <h3><a href="/gamefreak-staff/entry-117/">【工作日志】2009年GAME FREAK桌游会</a></h3>
-  <span>纳吉记录 GAME FREAK 内部举办的桌游会，介绍《斯特罗齐》《诅咒的木乃伊》《维拉·帕莱蒂》三款德国桌游及长青作品《卡坦岛》，并分享桌游对游戏制作的启发。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2009 · gamefreak_director_column · 増田部長のめざめるパワー 第142回</p>
   <h3><a href="/gamefreak-director/entry-142/">[GameFreak部长专栏] 第142回</a></h3>
   <span>增田顺一预告将与中川翔子及两位执行制作人一同登上《宝可梦☆星期天》，首次公开秘密情报，随后还将前往旧金山接受《宝可梦 白金》的媒体采访。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2009 · gamefreak_legacy_blog · 晴れたり時々曇ったり · ボードゲーム会</p>
+  <h3><a href="/gamefreak-staff/entry-117/">【工作日志】2009年GAME FREAK桌游会</a></h3>
+  <span>纳吉记录 GAME FREAK 内部举办的桌游会，介绍《斯特罗齐》《诅咒的木乃伊》《维拉·帕莱蒂》三款德国桌游及长青作品《卡坦岛》，并分享桌游对游戏制作的启发。</span>
 </article>
 
 <article class="resource-network-card">
@@ -4034,15 +4040,15 @@ search: false
 </article>
 
 <article class="resource-network-card">
-  <p>2008 · gamefreak_director_column · 増田部長のめざめるパワー 第134回</p>
-  <h3><a href="/gamefreak-director/entry-134/">[GameFreak部长专栏] 第134回</a></h3>
-  <span>增田顺一回望2008年，深入思考电子游戏的本质与可能，并怀着对制作游戏的热爱，展望继续前行的2009年。</span>
-</article>
-
-<article class="resource-network-card">
   <p>2008 · gamefreak_legacy_blog · 晴れたり時々曇ったり · 仕事納め／年賀ドットコンテスト告知</p>
   <h3><a href="/gamefreak-staff/entry-104/">【工作日志】2008年年末大扫除与贺年点阵大赛</a></h3>
   <span>网站开发担当蟹子记录 GAME FREAK 2008年收官日的社内大扫除，畅谈日积月累的感悟，同时预告元旦开启的贺年点阵大赛并送上新年祝福。</span>
+</article>
+
+<article class="resource-network-card">
+  <p>2008 · gamefreak_director_column · 増田部長のめざめるパワー 第134回</p>
+  <h3><a href="/gamefreak-director/entry-134/">[GameFreak部长专栏] 第134回</a></h3>
+  <span>增田顺一回望2008年，深入思考电子游戏的本质与可能，并怀着对制作游戏的热爱，展望继续前行的2009年。</span>
 </article>
 
 <article class="resource-network-card">

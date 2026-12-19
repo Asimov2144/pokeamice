@@ -17,7 +17,7 @@ search: false
   </div>
   <div class="resource-network-index" id="entityIndexGrid">
     <a href="/entities/works/宝可梦-红-绿/" data-entity-filter="宝可梦 红·绿 宝可梦 红·绿"><strong>宝可梦 红·绿</strong><span>205 条资料</span></a>
-<a href="/entities/works/宝可梦-黑-白/" data-entity-filter="宝可梦 黑·白 宝可梦 黑·白"><strong>宝可梦 黑·白</strong><span>133 条资料</span></a>
+<a href="/entities/works/宝可梦-黑-白/" data-entity-filter="宝可梦 黑·白 宝可梦 黑·白"><strong>宝可梦 黑·白</strong><span>134 条资料</span></a>
 <a href="/entities/works/pokemon-go/" data-entity-filter="pokémon go pokémon go"><strong>Pokémon GO</strong><span>116 条资料</span></a>
 <a href="/entities/works/宝可梦-太阳-月亮/" data-entity-filter="宝可梦 太阳·月亮 宝可梦 太阳·月亮"><strong>宝可梦 太阳·月亮</strong><span>108 条资料</span></a>
 <a href="/entities/works/宝可梦-钻石-珍珠/" data-entity-filter="宝可梦 钻石·珍珠 宝可梦 钻石·珍珠"><strong>宝可梦 钻石·珍珠</strong><span>104 条资料</span></a>

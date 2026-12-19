@@ -9,7 +9,7 @@ cells:
   both: 126
   credits: 20
   gf: 0
-supp_count: 89
+supp_count: 93
 supp_sources:
 - label: 西田敦子（@coloatsu）Instagram 帖子下的留言，2019-11-20
   url: https://www.instagram.com/p/B5EnBIaAzFz/
@@ -363,9 +363,30 @@ supp_sources:
     designer: saitou
   - zh: 水君
     designer: saitou
+- label: MeriStation《宝可梦 黑·白》伦敦试玩与井部真那专访，2011-02-11（正文介绍其负责的新宝可梦时列出）
+  url: https://as.com/meristation/2011/02/11/avances/1297407600_014928.html
+  post: 2011-02-11-interview-meristation-bw-mana-ibe
+  id: S30
+  used:
+  - zh: 斧牙龙
+    designer: ibe
+  - zh: 达摩狒狒
+    designer: ibe
+  - zh: 轻飘飘
+    designer: ibe
+  - zh: 比克提尼
+    designer: ibe
+  - zh: 迭失棺
+    designer: ibe
+  - zh: 电飞鼠
+    designer: ibe
+  - zh: 胖嘟嘟
+    designer: ibe
+  - zh: 保姆曼波
+    designer: ibe
 - label: Eurogamer.de 增田顺一、菜花健作访谈，2018-10-26
   post: 2018-10-26-interview-eurogamer-masuda-nabana-lets-go
-  id: S30
+  id: S31
   used:
   - zh: 具甲武者
     designer: nabana
@@ -825,7 +846,7 @@ designers:
     ja: クイタラン
     ndex: 631
     sprite: 631
-    refs: &id218
+    refs: &id222
     - 20
     - S28
   - en: Durant
@@ -833,7 +854,7 @@ designers:
     ja: アイアント
     ndex: 632
     sprite: 632
-    refs: &id219
+    refs: &id223
     - 20
   - en: Sawk
     zh: 打击鬼
@@ -854,7 +875,7 @@ designers:
     ja: レシラム
     ndex: 643
     sprite: 643
-    refs: &id223
+    refs: &id227
     - 21
     - S28
     note: 初稿出自森次庆子
@@ -863,7 +884,7 @@ designers:
     ja: ゼクロム
     ndex: 644
     sprite: 644
-    refs: &id225
+    refs: &id229
     - 21
     - S28
     note: 初稿出自森次庆子
@@ -872,7 +893,7 @@ designers:
     ja: ゼルネアス
     ndex: 716
     sprite: 716
-    refs: &id251
+    refs: &id255
     - 13
     - S28
     remark: 与大村祐介合作
@@ -882,7 +903,7 @@ designers:
     ja: イベルタル
     ndex: 717
     sprite: 717
-    refs: &id253
+    refs: &id257
     - 13
     - S28
     remark: 与大村祐介合作
@@ -996,7 +1017,7 @@ designers:
     ja: ゴチム
     ndex: 574
     sprite: 574
-    refs: &id184
+    refs: &id185
     - S28
     supp: true
   - en: Gothorita
@@ -1004,7 +1025,7 @@ designers:
     ja: ゴチミル
     ndex: 575
     sprite: 575
-    refs: &id185
+    refs: &id186
     - S28
     supp: true
   - en: Gothitelle
@@ -1012,7 +1033,7 @@ designers:
     ja: ゴチルゼル
     ndex: 576
     sprite: 576
-    refs: &id186
+    refs: &id187
     - S28
     supp: true
   - en: Meloetta
@@ -1020,7 +1041,7 @@ designers:
     ja: メロエッタ
     ndex: 648
     sprite: 648
-    refs: &id227
+    refs: &id231
     - S28
     supp: true
   - en: Magneton
@@ -1547,7 +1568,7 @@ designers:
     ja: ニンフィア
     ndex: 700
     sprite: 700
-    refs: &id245
+    refs: &id249
     - 13
     - 16
   - en: Dratini
@@ -1583,7 +1604,7 @@ designers:
     ja: ゾロア
     ndex: 570
     sprite: 570
-    refs: &id178
+    refs: &id179
     - 40
   - en: Hisuian Zorua
     zh: 洗翠索罗亚
@@ -1591,7 +1612,7 @@ designers:
     ndex: 570
     sprite: 10238
     form: 洗翠的样子
-    refs: &id179
+    refs: &id180
     - 62
     note: 原话是「设计原案」
   - en: Zoroark
@@ -1599,7 +1620,7 @@ designers:
     ja: ゾロアーク
     ndex: 571
     sprite: 571
-    refs: &id180
+    refs: &id181
     - 40
   - en: Hisuian Zoroark
     zh: 洗翠索罗亚克
@@ -1607,7 +1628,7 @@ designers:
     ndex: 571
     sprite: 10239
     form: 洗翠的样子
-    refs: &id181
+    refs: &id182
     - 62
     note: 原话是「设计原案」
   - en: Cottonee
@@ -1643,14 +1664,14 @@ designers:
     ja: チラーミィ
     ndex: 572
     sprite: 572
-    refs: &id182
+    refs: &id183
     - 22
   - en: Cinccino
     zh: 奇诺栗鼠
     ja: チラチーノ
     ndex: 573
     sprite: 573
-    refs: &id183
+    refs: &id184
     - 22
   - en: Munna
     zh: 食梦梦
@@ -1671,7 +1692,7 @@ designers:
     ja: カブルモ
     ndex: 588
     sprite: 588
-    refs: &id191
+    refs: &id193
     - 22
     note: 出处说的是点子来自西田
   - en: Lillipup
@@ -1705,49 +1726,49 @@ designers:
     ja: パモ
     ndex: 921
     sprite: 921
-    refs: &id320
+    refs: &id324
     - 78
   - en: Pawmo
     zh: 布土拨
     ja: パモット
     ndex: 922
     sprite: 922
-    refs: &id321
+    refs: &id325
     - 78
   - en: Pawmot
     zh: 巴布土拨
     ja: パーモット
     ndex: 923
     sprite: 923
-    refs: &id322
+    refs: &id326
     - 78
   - en: Tadbulb
     zh: 光蚪仔
     ja: ズピカ
     ndex: 938
     sprite: 938
-    refs: &id333
+    refs: &id337
     - 78
   - en: Bellibolt
     zh: 电肚蛙
     ja: ハラバリー
     ndex: 939
     sprite: 939
-    refs: &id334
+    refs: &id338
     - 78
   - en: Flittle
     zh: 飘飘雏
     ja: ヒラヒナ
     ndex: 955
     sprite: 955
-    refs: &id336
+    refs: &id340
     - 78
   - en: Alcremie
     zh: 霜奶仙
     ja: マホイップ
     ndex: 869
     sprite: 869
-    refs: &id307
+    refs: &id311
     - S1
     supp: true
   - en: Alolan Raichu
@@ -2721,42 +2742,42 @@ designers:
     ja: ワシボン
     ndex: 627
     sprite: 627
-    refs: &id214
+    refs: &id218
     - 20
   - en: Braviary
     zh: 勇士雄鹰
     ja: ウォーグル
     ndex: 628
     sprite: 628
-    refs: &id215
+    refs: &id219
     - 20
   - en: Cobalion
     zh: 勾帕路翁
     ja: コバルオン
     ndex: 638
     sprite: 638
-    refs: &id220
+    refs: &id224
     - 19
   - en: Terrakion
     zh: 代拉基翁
     ja: テラキオン
     ndex: 639
     sprite: 639
-    refs: &id221
+    refs: &id225
     - 19
   - en: Virizion
     zh: 毕力吉翁
     ja: ビリジオン
     ndex: 640
     sprite: 640
-    refs: &id222
+    refs: &id226
     - 19
   - en: Bouffalant
     zh: 爆炸头水牛
     ja: バッフロン
     ndex: 626
     sprite: 626
-    refs: &id213
+    refs: &id217
     - S4
     supp: true
   - en: Zeraora
@@ -2764,7 +2785,7 @@ designers:
     ja: ゼラオラ
     ndex: 807
     sprite: 807
-    refs: &id276
+    refs: &id280
     - S4
     supp: true
   person: unno-takao
@@ -3255,35 +3276,35 @@ designers:
     ja: シビシラス
     ndex: 602
     sprite: 602
-    refs: &id202
+    refs: &id206
     - 20
   - en: Eelektrik
     zh: 麻麻鳗
     ja: シビビール
     ndex: 603
     sprite: 603
-    refs: &id203
+    refs: &id207
     - 20
   - en: Eelektross
     zh: 麻麻鳗鱼王
     ja: シビルドン
     ndex: 604
     sprite: 604
-    refs: &id204
+    refs: &id208
     - 20
   - en: Froakie
     zh: 呱呱泡蛙
     ja: ケロマツ
     ndex: 656
     sprite: 656
-    refs: &id228
+    refs: &id232
     - 71
   - en: Greninja
     zh: 甲贺忍蛙
     ja: ゲッコウガ
     ndex: 658
     sprite: 658
-    refs: &id229
+    refs: &id233
     - 46
     - S28
     note: 第一只设定画未经修改就采用的
@@ -3292,35 +3313,35 @@ designers:
     ja: ザシアン
     ndex: 888
     sprite: 888
-    refs: &id315
+    refs: &id319
     - 47
   - en: Zamazenta
     zh: 藏玛然特
     ja: ザマゼンタ
     ndex: 889
     sprite: 889
-    refs: &id316
+    refs: &id320
     - 47
   - en: Kubfu
     zh: 熊徒弟
     ja: ダクマ
     ndex: 891
     sprite: 891
-    refs: &id317
+    refs: &id321
     - 53
   - en: Urshifu
     zh: 武道熊师
     ja: ウーラオス
     ndex: 892
     sprite: 892
-    refs: &id318
+    refs: &id322
     - 53
   - en: Xerneas
     zh: 哲尔尼亚斯
     ja: ゼルネアス
     ndex: 716
     sprite: 716
-    refs: &id252
+    refs: &id256
     - 13
     - S20
     - S28
@@ -3332,7 +3353,7 @@ designers:
     ja: イベルタル
     ndex: 717
     sprite: 717
-    refs: &id254
+    refs: &id258
     - 13
     - S20
     - S28
@@ -3363,7 +3384,7 @@ designers:
     ja: ソルガレオ
     ndex: 791
     sprite: 791
-    refs: &id267
+    refs: &id271
     - S28
     supp: true
   - en: Lunala
@@ -3371,7 +3392,7 @@ designers:
     ja: ルナアーラ
     ndex: 792
     sprite: 792
-    refs: &id268
+    refs: &id272
     - S28
     supp: true
     remark: 部分点子来自井部真那
@@ -3435,7 +3456,7 @@ designers:
     ja: ランクルス
     ndex: 579
     sprite: 579
-    refs: &id187
+    refs: &id188
     - 27
     - 39
     - S19
@@ -3452,7 +3473,7 @@ designers:
     ja: ギアル
     ndex: 599
     sprite: 599
-    refs: &id199
+    refs: &id203
     - 39
     - S19
   - en: Klang
@@ -3460,7 +3481,7 @@ designers:
     ja: ギギアル
     ndex: 600
     sprite: 600
-    refs: &id200
+    refs: &id204
     - 39
     - S19
   - en: Klinklang
@@ -3468,7 +3489,7 @@ designers:
     ja: ギギギアル
     ndex: 601
     sprite: 601
-    refs: &id201
+    refs: &id205
     - 39
     - S19
   - en: Reshiram
@@ -3476,7 +3497,7 @@ designers:
     ja: レシラム
     ndex: 643
     sprite: 643
-    refs: &id224
+    refs: &id228
     - S19
     supp: true
     role: 初稿
@@ -3486,7 +3507,7 @@ designers:
     ja: ゼクロム
     ndex: 644
     sprite: 644
-    refs: &id226
+    refs: &id230
     - S19
     supp: true
     role: 初稿
@@ -3791,14 +3812,14 @@ designers:
     ja: シュバルゴ
     ndex: 589
     sprite: 589
-    refs: &id192
+    refs: &id194
     - 55
   - en: Shelmet
     zh: 小嘴蜗
     ja: チョボマキ
     ndex: 616
     sprite: 616
-    refs: &id208
+    refs: &id212
     - 28
   - en: Mega Mewtwo Y
     zh: 超级超梦Y
@@ -3813,21 +3834,21 @@ designers:
     ja: カルボウ
     ndex: 935
     sprite: 935
-    refs: &id330
+    refs: &id334
     - 76
   - en: Armarouge
     zh: 红莲铠骑
     ja: グレンアルマ
     ndex: 936
     sprite: 936
-    refs: &id331
+    refs: &id335
     - 76
   - en: Ceruledge
     zh: 苍炎刃鬼
     ja: ソウブレイズ
     ndex: 937
     sprite: 937
-    refs: &id332
+    refs: &id336
     - 76
   person: kitakaze-tomohiro
 - id: hyunjung
@@ -4008,21 +4029,22 @@ designers:
     ja: キバゴ
     ndex: 610
     sprite: 610
-    refs: &id205
+    refs: &id209
     - 19
   - en: Fraxure
     zh: 斧牙龙
     ja: オノンド
     ndex: 611
     sprite: 611
-    refs: &id206
+    refs: &id210
     - 19
+    - S30
   - en: Haxorus
     zh: 双斧战龙
     ja: オノノクス
     ndex: 612
     sprite: 612
-    refs: &id207
+    refs: &id211
     - 19
   - en: Darumaka
     zh: 火红不倒翁
@@ -4038,13 +4060,15 @@ designers:
     sprite: 555
     refs: &id176
     - 19
+    - S30
   - en: Frillish
     zh: 轻飘飘
     ja: プルリル
     ndex: 592
     sprite: 592
-    refs: &id195
+    refs: &id197
     - 19
+    - S30
   - en: Victini
     zh: 比克提尼
     ja: ビクティニ
@@ -4053,12 +4077,13 @@ designers:
     refs: &id144
     - 6
     - 46
+    - S30
   - en: Klefki
     zh: 钥圈儿
     ja: クレッフィ
     ndex: 707
     sprite: 707
-    refs: &id248
+    refs: &id252
     - 17
     note: 出处说的是点子来自井部
   - en: Stunfisk
@@ -4066,7 +4091,7 @@ designers:
     ja: マッギョ
     ndex: 618
     sprite: 618
-    refs: &id209
+    refs: &id213
     - 7
     - 19
   - en: Herdier
@@ -4085,11 +4110,43 @@ designers:
     ja: ルナアーラ
     ndex: 792
     sprite: 792
-    refs: &id269
+    refs: &id273
     - S28
     supp: true
     role: 构想
     remark: 提供部分点子；大村祐介设计
+  - en: Cofagrigus
+    zh: 迭失棺
+    ja: デスカーン
+    ndex: 563
+    sprite: 563
+    refs: &id178
+    - S30
+    supp: true
+  - en: Emolga
+    zh: 电飞鼠
+    ja: エモンガ
+    ndex: 587
+    sprite: 587
+    refs: &id192
+    - S30
+    supp: true
+  - en: Jellicent
+    zh: 胖嘟嘟
+    ja: ブルンゲル
+    ndex: 593
+    sprite: 593
+    refs: &id198
+    - S30
+    supp: true
+  - en: Alomomola
+    zh: 保姆曼波
+    ja: ママンボウ
+    ndex: 594
+    sprite: 594
+    refs: &id199
+    - S30
+    supp: true
   person: ibe-mana
   avatar: /assets/img/people/ibe-mana.jpg
 - id: mizutani
@@ -4175,14 +4232,14 @@ designers:
     ja: コジョンド
     ndex: 620
     sprite: 620
-    refs: &id210
+    refs: &id214
     - 71
   - en: Pancham
     zh: 顽皮熊猫
     ja: ヤンチャム
     ndex: 674
     sprite: 674
-    refs: &id231
+    refs: &id235
     - 46
     - 71
   - en: Mimikyu
@@ -4190,7 +4247,7 @@ designers:
     ja: ミミッキュ
     ndex: 778
     sprite: 778
-    refs: &id263
+    refs: &id267
     - 72
   - en: Hisuian Growlithe
     zh: 洗翠卡蒂狗
@@ -4213,35 +4270,35 @@ designers:
     ja: ワッカネズミ
     ndex: 924
     sprite: 924
-    refs: &id323
+    refs: &id327
     - 73
   - en: Maushold
     zh: 一家鼠
     ja: イッカネズミ
     ndex: 925
     sprite: 925
-    refs: &id324
+    refs: &id328
     - 73
   - en: Tinkatink
     zh: 小锻匠
     ja: カヌチャン
     ndex: 957
     sprite: 957
-    refs: &id338
+    refs: &id342
     - 73
   - en: Tinkatuff
     zh: 巧锻匠
     ja: ナカヌチャン
     ndex: 958
     sprite: 958
-    refs: &id339
+    refs: &id343
     - 73
   - en: Tinkaton
     zh: 巨锻匠
     ja: デカヌチャン
     ndex: 959
     sprite: 959
-    refs: &id340
+    refs: &id344
     - 73
   person: mizutani-megumi
 - id: tsuruta
@@ -4324,14 +4381,14 @@ designers:
     ja: デンチュラ
     ndex: 596
     sprite: 596
-    refs: &id196
+    refs: &id200
     - 42
   - en: Aromatisse
     zh: 芳香精
     ja: フレフワン
     ndex: 683
     sprite: 683
-    refs: &id237
+    refs: &id241
     - 37
     - 42
   - en: Goomy
@@ -4339,7 +4396,7 @@ designers:
     ja: ヌメラ
     ndex: 704
     sprite: 704
-    refs: &id246
+    refs: &id250
     - 36
     - 42
   - en: Morelull
@@ -4347,7 +4404,7 @@ designers:
     ja: ネマシュ
     ndex: 755
     sprite: 755
-    refs: &id259
+    refs: &id263
     - 35
     unsure: true
     note: 出处更像在说卡牌插画；本人公布的设计名单里没有
@@ -4356,14 +4413,14 @@ designers:
     ja: イエッサン
     ndex: 876
     sprite: 876
-    refs: &id309
+    refs: &id313
     - 48
   - en: Fletchling
     zh: 小箭雀
     ja: ヤヤコマ
     ndex: 661
     sprite: 661
-    refs: &id230
+    refs: &id234
     - S24
     supp: true
   - en: Goodra
@@ -4371,7 +4428,7 @@ designers:
     ja: ヌメルゴン
     ndex: 706
     sprite: 706
-    refs: &id247
+    refs: &id251
     - S25
     supp: true
   person: tsuruta-saya
@@ -4466,7 +4523,7 @@ designers:
     ja: バルチャイ
     ndex: 629
     sprite: 629
-    refs: &id216
+    refs: &id220
     - 18
     - 20
   - en: Mandibuzz
@@ -4474,7 +4531,7 @@ designers:
     ja: バルジーナ
     ndex: 630
     sprite: 630
-    refs: &id217
+    refs: &id221
     - 18
     - 20
   - en: Golett
@@ -4482,7 +4539,7 @@ designers:
     ja: ゴビット
     ndex: 622
     sprite: 622
-    refs: &id211
+    refs: &id215
     - 18
     - 31
   - en: Golurk
@@ -4490,7 +4547,7 @@ designers:
     ja: ゴルーグ
     ndex: 623
     sprite: 623
-    refs: &id212
+    refs: &id216
     - 18
     - 31
   - en: Vanillite
@@ -4498,7 +4555,7 @@ designers:
     ja: バニプッチ
     ndex: 582
     sprite: 582
-    refs: &id188
+    refs: &id189
     - 18
     - 31
   - en: Vanillish
@@ -4506,7 +4563,7 @@ designers:
     ja: バニリッチ
     ndex: 583
     sprite: 583
-    refs: &id189
+    refs: &id190
     - 18
     - 31
   - en: Vanilluxe
@@ -4514,7 +4571,7 @@ designers:
     ja: バイバニラ
     ndex: 584
     sprite: 584
-    refs: &id190
+    refs: &id191
     - 18
     - 31
   - en: Phantump
@@ -4522,21 +4579,21 @@ designers:
     ja: ボクレー
     ndex: 708
     sprite: 708
-    refs: &id249
+    refs: &id253
     - 45
   - en: Trevenant
     zh: 朽木妖
     ja: オーロット
     ndex: 709
     sprite: 709
-    refs: &id250
+    refs: &id254
     - 45
   - en: Bruxish
     zh: 磨牙彩皮鱼
     ja: ハギギシリ
     ndex: 779
     sprite: 779
-    refs: &id264
+    refs: &id268
     - 33
     remark: 定稿；原案出自一位「女性设计师」
     remark_en: finalized design; original by 'female designer'
@@ -4545,14 +4602,14 @@ designers:
     ja: マッシブーン
     ndex: 794
     sprite: 794
-    refs: &id270
+    refs: &id274
     - 31
   - en: Poipole
     zh: 毒贝比
     ja: ベベノム
     ndex: 803
     sprite: 803
-    refs: &id274
+    refs: &id278
     - 30
     - 31
   - en: Naganadel
@@ -4560,42 +4617,42 @@ designers:
     ja: アーゴヨン
     ndex: 804
     sprite: 804
-    refs: &id275
+    refs: &id279
     - 32
   - en: Centiskorch
     zh: 焚焰蚣
     ja: マルヤクデ
     ndex: 851
     sprite: 851
-    refs: &id296
+    refs: &id300
     - 50
   - en: Sinistea
     zh: 来悲茶
     ja: ヤバチャ
     ndex: 854
     sprite: 854
-    refs: &id300
+    refs: &id304
     - 57
   - en: Polteageist
     zh: 怖思壶
     ja: ポットデス
     ndex: 855
     sprite: 855
-    refs: &id301
+    refs: &id305
     - 58
   - en: Obstagoon
     zh: 堵拦熊
     ja: タチフサグマ
     ndex: 862
     sprite: 862
-    refs: &id305
+    refs: &id309
     - 60
   - en: Guzzlord
     zh: 恶食大王
     ja: アクジキング
     ndex: 799
     sprite: 799
-    refs: &id271
+    refs: &id275
     - 31
     - S4
     supp: true
@@ -4604,7 +4661,7 @@ designers:
     ja: ヘイラッシャ
     ndex: 977
     sprite: 977
-    refs: &id348
+    refs: &id352
     - S5
     supp: true
   - en: Tatsugiri
@@ -4612,7 +4669,7 @@ designers:
     ja: シャリタツ
     ndex: 978
     sprite: 978
-    refs: &id349
+    refs: &id353
     - S6
     supp: true
     remark: 三种样子
@@ -4640,7 +4697,7 @@ designers:
     ja: ヤクデ
     ndex: 850
     sprite: 850
-    refs: &id295
+    refs: &id299
     - S9
     supp: true
   - en: Gigantamax Gengar
@@ -4667,7 +4724,7 @@ designers:
     ndex: 851
     sprite: 851
     form: 超极巨化
-    refs: &id297
+    refs: &id301
     - S12
     supp: true
   - en: Shadow Lugia
@@ -4879,77 +4936,77 @@ designers:
     ja: オオニューラ
     ndex: 903
     sprite: 903
-    refs: &id319
+    refs: &id323
     - 63
   - en: Pangoro
     zh: 霸道熊猫
     ja: ゴロンダ
     ndex: 675
     sprite: 675
-    refs: &id232
+    refs: &id236
     - 11
   - en: Inkay
     zh: 好啦鱿
     ja: マーイーカ
     ndex: 686
     sprite: 686
-    refs: &id238
+    refs: &id242
     - 11
   - en: Malamar
     zh: 乌贼王
     ja: カラマネロ
     ndex: 687
     sprite: 687
-    refs: &id239
+    refs: &id243
     - 11
   - en: Honedge
     zh: 独剑鞘
     ja: ヒトツキ
     ndex: 679
     sprite: 679
-    refs: &id234
+    refs: &id238
     - 11
   - en: Doublade
     zh: 双剑鞘
     ja: ニダンギル
     ndex: 680
     sprite: 680
-    refs: &id235
+    refs: &id239
     - 11
   - en: Aegislash
     zh: 坚盾剑怪
     ja: ギルガルド
     ndex: 681
     sprite: 681
-    refs: &id236
+    refs: &id240
     - 11
   - en: Tyrunt
     zh: 宝宝暴龙
     ja: チゴラス
     ndex: 696
     sprite: 696
-    refs: &id241
+    refs: &id245
     - 11
   - en: Tyrantrum
     zh: 怪颚龙
     ja: ガチゴラス
     ndex: 697
     sprite: 697
-    refs: &id242
+    refs: &id246
     - 11
   - en: Amaura
     zh: 冰雪龙
     ja: アマルス
     ndex: 698
     sprite: 698
-    refs: &id243
+    refs: &id247
     - 11
   - en: Aurorus
     zh: 冰雪巨龙
     ja: アマルルガ
     ndex: 699
     sprite: 699
-    refs: &id244
+    refs: &id248
     - 11
   - en: Mega Beedrill
     zh: 超级大针蜂
@@ -5004,35 +5061,35 @@ designers:
     ja: アゴジムシ
     ndex: 736
     sprite: 736
-    refs: &id256
+    refs: &id260
     - 24
   - en: Charjabug
     zh: 虫电宝
     ja: デンヂムシ
     ndex: 737
     sprite: 737
-    refs: &id257
+    refs: &id261
     - 24
   - en: Vikavolt
     zh: 锹农炮虫
     ja: クワガノン
     ndex: 738
     sprite: 738
-    refs: &id258
+    refs: &id262
     - 24
   - en: Minior
     zh: 小陨星
     ja: メテノ
     ndex: 774
     sprite: 774
-    refs: &id262
+    refs: &id266
     - 24
   - en: Drampa
     zh: 老翁龙
     ja: ジジーロン
     ndex: 780
     sprite: 780
-    refs: &id265
+    refs: &id269
     - 24
   - en: Mega Drampa
     zh: 超级老翁龙
@@ -5040,14 +5097,14 @@ designers:
     ndex: 780
     sprite: 780
     form: 超级进化
-    refs: &id266
+    refs: &id270
     - 79
   - en: Necrozma
     zh: 奈克洛兹玛
     ja: ネクロズマ
     ndex: 800
     sprite: 800
-    refs: &id272
+    refs: &id276
     - 67
     remark: 草案，由 Game Freak 定稿
     remark_en: draft design, finished by Game Freak
@@ -5057,7 +5114,7 @@ designers:
     ndex: 800
     sprite: 800
     form: 究极
-    refs: &id273
+    refs: &id277
     - 59
     remark: 团队合作
     remark_en: as part of a team
@@ -5066,21 +5123,21 @@ designers:
     ja: ココガラ
     ndex: 821
     sprite: 821
-    refs: &id285
+    refs: &id289
     - 66
   - en: Corvisquire
     zh: 蓝鸦
     ja: アオガラス
     ndex: 822
     sprite: 822
-    refs: &id286
+    refs: &id290
     - 66
   - en: Corviknight
     zh: 钢铠鸦
     ja: アーマーガア
     ndex: 823
     sprite: 823
-    refs: &id287
+    refs: &id291
     - 44
     - 66
   - en: Dracozolt
@@ -5088,70 +5145,70 @@ designers:
     ja: パッチラゴン
     ndex: 880
     sprite: 880
-    refs: &id311
+    refs: &id315
     - 56
   - en: Arctozolt
     zh: 雷鸟海兽
     ja: パッチルドン
     ndex: 881
     sprite: 881
-    refs: &id312
+    refs: &id316
     - 56
   - en: Dracovish
     zh: 鳃鱼龙
     ja: ウオノラゴン
     ndex: 882
     sprite: 882
-    refs: &id313
+    refs: &id317
     - 56
   - en: Arctovish
     zh: 鳃鱼海兽
     ja: ウオチルドン
     ndex: 883
     sprite: 883
-    refs: &id314
+    refs: &id318
     - 56
   - en: Nacli
     zh: 盐石宝
     ja: コジオ
     ndex: 932
     sprite: 932
-    refs: &id327
+    refs: &id331
     - 70
   - en: Naclstack
     zh: 盐石垒
     ja: ジオヅム
     ndex: 933
     sprite: 933
-    refs: &id328
+    refs: &id332
     - 70
   - en: Garganacl
     zh: 盐石巨灵
     ja: キョジオーン
     ndex: 934
     sprite: 934
-    refs: &id329
+    refs: &id333
     - 70
   - en: Espathra
     zh: 超能艳鸵
     ja: クエスパトラ
     ndex: 956
     sprite: 956
-    refs: &id337
+    refs: &id341
     - 70
   - en: Flutter Mane
     zh: 振翼发
     ja: ハバタクカミ
     ndex: 987
     sprite: 987
-    refs: &id353
+    refs: &id357
     - 75
   - en: Ogerpon
     zh: 厄鬼椪
     ja: オーガポン
     ndex: 1017
     sprite: 1017
-    refs: &id356
+    refs: &id360
     - 77
   person: ariga-hitoshi
 - id: emi-ando
@@ -5242,7 +5299,7 @@ designers:
     ja: ミブリム
     ndex: 856
     sprite: 856
-    refs: &id302
+    refs: &id306
     - S27
     supp: true
   - en: Hattrem
@@ -5250,7 +5307,7 @@ designers:
     ja: テブリム
     ndex: 857
     sprite: 857
-    refs: &id303
+    refs: &id307
     - S27
     supp: true
   - en: Hatterene
@@ -5258,7 +5315,7 @@ designers:
     ja: ブリムオン
     ndex: 858
     sprite: 858
-    refs: &id304
+    refs: &id308
     - S27
     supp: true
   - en: Salandit
@@ -5266,7 +5323,7 @@ designers:
     ja: ヤトウモリ
     ndex: 757
     sprite: 757
-    refs: &id260
+    refs: &id264
     - S27
     supp: true
     remark: 第一只得到杉森建认可的设计
@@ -5275,7 +5332,7 @@ designers:
     ja: ヒバニー
     ndex: 813
     sprite: 813
-    refs: &id282
+    refs: &id286
     - S27
     supp: true
     remark: 贴创可贴的点子来自另一位设计师
@@ -5284,7 +5341,7 @@ designers:
     ja: ミミズズ
     ndex: 968
     sprite: 968
-    refs: &id343
+    refs: &id347
     - S27
     supp: true
     remark: 眼睛由杉森建加上
@@ -5294,7 +5351,7 @@ designers:
     ndex: 678
     sprite: 678
     form: 超级进化
-    refs: &id233
+    refs: &id237
     - S27
     supp: true
   person: ando-emi
@@ -5513,9 +5570,9 @@ designers:
     ja: グソクムシャ
     ndex: 768
     sprite: 768
-    refs: &id261
+    refs: &id265
     - 41
-    - S30
+    - S31
     note: 花了半年多
   person: nabana-kensaku
   avatar: /assets/img/people/nabana-kensaku.jpg
@@ -5873,49 +5930,49 @@ designers:
     ja: エレズン
     ndex: 848
     sprite: 848
-    refs: &id293
+    refs: &id297
     - 65
   - en: Toxtricity
     zh: 颤弦蝾螈
     ja: ストリンダー
     ndex: 849
     sprite: 849
-    refs: &id294
+    refs: &id298
     - 65
   - en: Falinks
     zh: 列阵兵
     ja: タイレーツ
     ndex: 870
     sprite: 870
-    refs: &id308
+    refs: &id312
     - 65
   - en: Varoom
     zh: 噗隆隆
     ja: ブロロン
     ndex: 965
     sprite: 965
-    refs: &id341
+    refs: &id345
     - 74
   - en: Revavroom
     zh: 普隆隆姆
     ja: ブロロローム
     ndex: 966
     sprite: 966
-    refs: &id342
+    refs: &id346
     - 74
   - en: Cetoddle
     zh: 走鲸
     ja: アルクジラ
     ndex: 974
     sprite: 974
-    refs: &id346
+    refs: &id350
     - 74
   - en: Cetitan
     zh: 浩大鲸
     ja: ハルクジラ
     ndex: 975
     sprite: 975
-    refs: &id347
+    refs: &id351
     - 74
 - id: ami
   en: ami
@@ -6023,14 +6080,14 @@ designers:
     ja: ボチ
     ndex: 971
     sprite: 971
-    refs: &id344
+    refs: &id348
     - 68
   - en: Houndstone
     zh: 墓扬犬
     ja: ハカドッグ
     ndex: 972
     sprite: 972
-    refs: &id345
+    refs: &id349
     - 69
 - id: ryosuke-oshiro
   en: Ryosuke Ōshiro
@@ -6133,7 +6190,7 @@ designers:
     ja: パピモッチ
     ndex: 926
     sprite: 926
-    refs: &id325
+    refs: &id329
     - S23
     supp: true
   - en: Dachsbun
@@ -6141,7 +6198,7 @@ designers:
     ja: バウッツェル
     ndex: 927
     sprite: 927
-    refs: &id326
+    refs: &id330
     - S23
     supp: true
 supp_designers:
@@ -6204,7 +6261,7 @@ supp_designers:
     ja: タタッコ
     ndex: 852
     sprite: 852
-    refs: &id298
+    refs: &id302
     - S27
     supp: true
   - en: Grapploct
@@ -6212,7 +6269,7 @@ supp_designers:
     ja: オトスパス
     ndex: 853
     sprite: 853
-    refs: &id299
+    refs: &id303
     - S27
     supp: true
   - en: Sirfetch'd
@@ -6220,7 +6277,7 @@ supp_designers:
     ja: ネギガナイト
     ndex: 865
     sprite: 865
-    refs: &id306
+    refs: &id310
     - S27
     supp: true
   - en: Greedent
@@ -6228,7 +6285,7 @@ supp_designers:
     ja: ヨクバリス
     ndex: 820
     sprite: 820
-    refs: &id284
+    refs: &id288
     - S27
     supp: true
     remark: 原案；杉森建定稿
@@ -6246,7 +6303,7 @@ supp_designers:
     ja: テツノブジン
     ndex: 1006
     sprite: 1006
-    refs: &id354
+    refs: &id358
     - S27
     supp: true
     remark: 骑士的方向来自杉森建
@@ -6256,7 +6313,7 @@ supp_designers:
     ndex: 689
     sprite: 689
     form: 超级进化
-    refs: &id240
+    refs: &id244
     - S27
     supp: true
   person: abe-kyoko
@@ -6319,7 +6376,7 @@ supp_designers:
     ja: カジッチュ
     ndex: 840
     sprite: 840
-    refs: &id288
+    refs: &id292
     - S27
     supp: true
     remark: 第一只设计的宝可梦
@@ -6328,7 +6385,7 @@ supp_designers:
     ja: アップリュー
     ndex: 841
     sprite: 841
-    refs: &id289
+    refs: &id293
     - S27
     supp: true
   - en: Appletun
@@ -6336,7 +6393,7 @@ supp_designers:
     ja: タルップル
     ndex: 842
     sprite: 842
-    refs: &id291
+    refs: &id295
     - S27
     supp: true
     remark: 垂眼像耳朵的点子来自杉森建
@@ -6346,7 +6403,7 @@ supp_designers:
     ndex: 841
     sprite: 841
     form: 超极巨化
-    refs: &id290
+    refs: &id294
     - S27
     supp: true
   - en: Gigantamax Appletun
@@ -6355,7 +6412,7 @@ supp_designers:
     ndex: 842
     sprite: 842
     form: 超极巨化
-    refs: &id292
+    refs: &id296
     - S27
     supp: true
   - en: Clodsire
@@ -6363,7 +6420,7 @@ supp_designers:
     ja: ドオー
     ndex: 980
     sprite: 980
-    refs: &id350
+    refs: &id354
     - S27
     supp: true
     remark: 起初是沼王的地区形态，杉森建建议改成新进化
@@ -6436,7 +6493,7 @@ supp_designers:
     ja: ダイオウドウ
     ndex: 879
     sprite: 879
-    refs: &id310
+    refs: &id314
     - S27
     supp: true
     remark: 第一只设计的宝可梦；后腿站立的姿势来自杉森建
@@ -6445,7 +6502,7 @@ supp_designers:
     ja: サルノリ
     ndex: 810
     sprite: 810
-    refs: &id279
+    refs: &id283
     - S27
     supp: true
   - en: Thwackey
@@ -6453,7 +6510,7 @@ supp_designers:
     ja: バチンキー
     ndex: 811
     sprite: 811
-    refs: &id280
+    refs: &id284
     - S27
     supp: true
   - en: Rillaboom
@@ -6461,7 +6518,7 @@ supp_designers:
     ja: ゴリランダー
     ndex: 812
     sprite: 812
-    refs: &id281
+    refs: &id285
     - S27
     supp: true
   - en: Gigantamax Snorlax
@@ -6479,7 +6536,7 @@ supp_designers:
     ndex: 724
     sprite: 10244
     form: 洗翠的样子
-    refs: &id255
+    refs: &id259
     - S27
     supp: true
   - en: Great Tusk
@@ -6487,7 +6544,7 @@ supp_designers:
     ja: イダイナキバ
     ndex: 984
     sprite: 984
-    refs: &id351
+    refs: &id355
     - S27
     supp: true
   - en: Scream Tail
@@ -6495,7 +6552,7 @@ supp_designers:
     ja: サケブシッポ
     ndex: 985
     sprite: 985
-    refs: &id352
+    refs: &id356
     - S27
     supp: true
   - en: Walking Wake
@@ -6503,7 +6560,7 @@ supp_designers:
     ja: ウネルミナモ
     ndex: 1009
     sprite: 1009
-    refs: &id355
+    refs: &id359
     - S27
     supp: true
   - en: Gouging Fire
@@ -6511,7 +6568,7 @@ supp_designers:
     ja: ウガツホムラ
     ndex: 1020
     sprite: 1020
-    refs: &id357
+    refs: &id361
     - S27
     supp: true
   - en: Raging Bolt
@@ -6519,7 +6576,7 @@ supp_designers:
     ja: タケルライコ
     ndex: 1021
     sprite: 1021
-    refs: &id358
+    refs: &id362
     - S27
     supp: true
   - en: Mega Raichu X
@@ -6596,7 +6653,7 @@ supp_designers:
     ja: メルタン
     ndex: 808
     sprite: 808
-    refs: &id277
+    refs: &id281
     - S27
     supp: true
   - en: Melmetal
@@ -6604,7 +6661,7 @@ supp_designers:
     ja: メルメタル
     ndex: 809
     sprite: 809
-    refs: &id278
+    refs: &id282
     - S27
     supp: true
     remark: 原案
@@ -6613,7 +6670,7 @@ supp_designers:
     ja: ホシガリス
     ndex: 819
     sprite: 819
-    refs: &id283
+    refs: &id287
     - S27
     supp: true
     remark: 原案；杉森建定稿
@@ -6631,7 +6688,7 @@ supp_designers:
     ja: スコヴィラン
     ndex: 952
     sprite: 952
-    refs: &id335
+    refs: &id339
     - S27
     supp: true
   - en: Mega Starmie
@@ -6651,28 +6708,28 @@ unknown:
   ja: タマゲタケ
   ndex: 590
   sprite: 590
-  refs: &id193 []
+  refs: &id195 []
   unsure: true
 - en: Amoonguss
   zh: 败露球菇
   ja: モロバレル
   ndex: 591
   sprite: 591
-  refs: &id194 []
+  refs: &id196 []
   unsure: true
 - en: Ferroseed
   zh: 种子铁球
   ja: テッシード
   ndex: 597
   sprite: 597
-  refs: &id197 []
+  refs: &id201 []
   unsure: true
 - en: Ferrothorn
   zh: 坚果哑铃
   ja: ナットレイ
   ndex: 598
   sprite: 598
-  refs: &id198 []
+  refs: &id202 []
   unsure: true
 extra:
 - en: Misaki Hashimoto
@@ -8402,12 +8459,21 @@ dex:
   refs: *id177
   designer: moritsugu
   designer_name: 森次慶子
+- en: Cofagrigus
+  zh: 迭失棺
+  ja: デスカーン
+  ndex: 563
+  sprite: 563
+  refs: *id178
+  supp: true
+  designer: ibe
+  designer_name: 井部真那
 - en: Zorua
   zh: 索罗亚
   ja: ゾロア
   ndex: 570
   sprite: 570
-  refs: *id178
+  refs: *id179
   designer: nishida
   designer_name: 西田敦子
 - en: Hisuian Zorua
@@ -8416,7 +8482,7 @@ dex:
   ndex: 570
   sprite: 10238
   form: 洗翠的样子
-  refs: *id179
+  refs: *id180
   note: 原话是「设计原案」
   designer: nishida
   designer_name: 西田敦子
@@ -8425,7 +8491,7 @@ dex:
   ja: ゾロアーク
   ndex: 571
   sprite: 571
-  refs: *id180
+  refs: *id181
   designer: nishida
   designer_name: 西田敦子
 - en: Hisuian Zoroark
@@ -8434,7 +8500,7 @@ dex:
   ndex: 571
   sprite: 10239
   form: 洗翠的样子
-  refs: *id181
+  refs: *id182
   note: 原话是「设计原案」
   designer: nishida
   designer_name: 西田敦子
@@ -8443,7 +8509,7 @@ dex:
   ja: チラーミィ
   ndex: 572
   sprite: 572
-  refs: *id182
+  refs: *id183
   designer: nishida
   designer_name: 西田敦子
 - en: Cinccino
@@ -8451,7 +8517,7 @@ dex:
   ja: チラチーノ
   ndex: 573
   sprite: 573
-  refs: *id183
+  refs: *id184
   designer: nishida
   designer_name: 西田敦子
 - en: Gothita
@@ -8459,7 +8525,7 @@ dex:
   ja: ゴチム
   ndex: 574
   sprite: 574
-  refs: *id184
+  refs: *id185
   supp: true
   designer: sugimori
   designer_name: 杉森建
@@ -8468,7 +8534,7 @@ dex:
   ja: ゴチミル
   ndex: 575
   sprite: 575
-  refs: *id185
+  refs: *id186
   supp: true
   designer: sugimori
   designer_name: 杉森建
@@ -8477,7 +8543,7 @@ dex:
   ja: ゴチルゼル
   ndex: 576
   sprite: 576
-  refs: *id186
+  refs: *id187
   supp: true
   designer: sugimori
   designer_name: 杉森建
@@ -8486,7 +8552,7 @@ dex:
   ja: ランクルス
   ndex: 579
   sprite: 579
-  refs: *id187
+  refs: *id188
   designer: moritsugu
   designer_name: 森次慶子
 - en: Vanillite
@@ -8494,7 +8560,7 @@ dex:
   ja: バニプッチ
   ndex: 582
   sprite: 582
-  refs: *id188
+  refs: *id189
   designer: turner
   designer_name: James Turner
 - en: Vanillish
@@ -8502,7 +8568,7 @@ dex:
   ja: バニリッチ
   ndex: 583
   sprite: 583
-  refs: *id189
+  refs: *id190
   designer: turner
   designer_name: James Turner
 - en: Vanilluxe
@@ -8510,15 +8576,24 @@ dex:
   ja: バイバニラ
   ndex: 584
   sprite: 584
-  refs: *id190
+  refs: *id191
   designer: turner
   designer_name: James Turner
+- en: Emolga
+  zh: 电飞鼠
+  ja: エモンガ
+  ndex: 587
+  sprite: 587
+  refs: *id192
+  supp: true
+  designer: ibe
+  designer_name: 井部真那
 - en: Karrablast
   zh: 盖盖虫
   ja: カブルモ
   ndex: 588
   sprite: 588
-  refs: *id191
+  refs: *id193
   note: 出处说的是点子来自西田
   designer: nishida
   designer_name: 西田敦子
@@ -8527,7 +8602,7 @@ dex:
   ja: シュバルゴ
   ndex: 589
   sprite: 589
-  refs: *id192
+  refs: *id194
   designer: kitakaze
   designer_name: 北風友裕
 - en: Foongus
@@ -8535,7 +8610,7 @@ dex:
   ja: タマゲタケ
   ndex: 590
   sprite: 590
-  refs: *id193
+  refs: *id195
   unsure: true
   designer: unknown-a
   designer_name: 不明人物 A
@@ -8544,7 +8619,7 @@ dex:
   ja: モロバレル
   ndex: 591
   sprite: 591
-  refs: *id194
+  refs: *id196
   unsure: true
   designer: unknown-a
   designer_name: 不明人物 A
@@ -8553,7 +8628,25 @@ dex:
   ja: プルリル
   ndex: 592
   sprite: 592
-  refs: *id195
+  refs: *id197
+  designer: ibe
+  designer_name: 井部真那
+- en: Jellicent
+  zh: 胖嘟嘟
+  ja: ブルンゲル
+  ndex: 593
+  sprite: 593
+  refs: *id198
+  supp: true
+  designer: ibe
+  designer_name: 井部真那
+- en: Alomomola
+  zh: 保姆曼波
+  ja: ママンボウ
+  ndex: 594
+  sprite: 594
+  refs: *id199
+  supp: true
   designer: ibe
   designer_name: 井部真那
 - en: Galvantula
@@ -8561,7 +8654,7 @@ dex:
   ja: デンチュラ
   ndex: 596
   sprite: 596
-  refs: *id196
+  refs: *id200
   designer: tsuruta
   designer_name: つるたさや
 - en: Ferroseed
@@ -8569,7 +8662,7 @@ dex:
   ja: テッシード
   ndex: 597
   sprite: 597
-  refs: *id197
+  refs: *id201
   unsure: true
   designer: unknown-a
   designer_name: 不明人物 A
@@ -8578,7 +8671,7 @@ dex:
   ja: ナットレイ
   ndex: 598
   sprite: 598
-  refs: *id198
+  refs: *id202
   unsure: true
   designer: unknown-a
   designer_name: 不明人物 A
@@ -8587,7 +8680,7 @@ dex:
   ja: ギアル
   ndex: 599
   sprite: 599
-  refs: *id199
+  refs: *id203
   designer: moritsugu
   designer_name: 森次慶子
 - en: Klang
@@ -8595,7 +8688,7 @@ dex:
   ja: ギギアル
   ndex: 600
   sprite: 600
-  refs: *id200
+  refs: *id204
   designer: moritsugu
   designer_name: 森次慶子
 - en: Klinklang
@@ -8603,7 +8696,7 @@ dex:
   ja: ギギギアル
   ndex: 601
   sprite: 601
-  refs: *id201
+  refs: *id205
   designer: moritsugu
   designer_name: 森次慶子
 - en: Tynamo
@@ -8611,7 +8704,7 @@ dex:
   ja: シビシラス
   ndex: 602
   sprite: 602
-  refs: *id202
+  refs: *id206
   designer: ohmura
   designer_name: 大村祐介
 - en: Eelektrik
@@ -8619,7 +8712,7 @@ dex:
   ja: シビビール
   ndex: 603
   sprite: 603
-  refs: *id203
+  refs: *id207
   designer: ohmura
   designer_name: 大村祐介
 - en: Eelektross
@@ -8627,7 +8720,7 @@ dex:
   ja: シビルドン
   ndex: 604
   sprite: 604
-  refs: *id204
+  refs: *id208
   designer: ohmura
   designer_name: 大村祐介
 - en: Axew
@@ -8635,7 +8728,7 @@ dex:
   ja: キバゴ
   ndex: 610
   sprite: 610
-  refs: *id205
+  refs: *id209
   designer: ibe
   designer_name: 井部真那
 - en: Fraxure
@@ -8643,7 +8736,7 @@ dex:
   ja: オノンド
   ndex: 611
   sprite: 611
-  refs: *id206
+  refs: *id210
   designer: ibe
   designer_name: 井部真那
 - en: Haxorus
@@ -8651,7 +8744,7 @@ dex:
   ja: オノノクス
   ndex: 612
   sprite: 612
-  refs: *id207
+  refs: *id211
   designer: ibe
   designer_name: 井部真那
 - en: Shelmet
@@ -8659,7 +8752,7 @@ dex:
   ja: チョボマキ
   ndex: 616
   sprite: 616
-  refs: *id208
+  refs: *id212
   designer: kitakaze
   designer_name: 北風友裕
 - en: Stunfisk
@@ -8667,7 +8760,7 @@ dex:
   ja: マッギョ
   ndex: 618
   sprite: 618
-  refs: *id209
+  refs: *id213
   designer: ibe
   designer_name: 井部真那
 - en: Mienshao
@@ -8675,7 +8768,7 @@ dex:
   ja: コジョンド
   ndex: 620
   sprite: 620
-  refs: *id210
+  refs: *id214
   designer: mizutani
   designer_name: 水谷恵
 - en: Golett
@@ -8683,7 +8776,7 @@ dex:
   ja: ゴビット
   ndex: 622
   sprite: 622
-  refs: *id211
+  refs: *id215
   designer: turner
   designer_name: James Turner
 - en: Golurk
@@ -8691,7 +8784,7 @@ dex:
   ja: ゴルーグ
   ndex: 623
   sprite: 623
-  refs: *id212
+  refs: *id216
   designer: turner
   designer_name: James Turner
 - en: Bouffalant
@@ -8699,7 +8792,7 @@ dex:
   ja: バッフロン
   ndex: 626
   sprite: 626
-  refs: *id213
+  refs: *id217
   supp: true
   designer: unno
   designer_name: 海野隆雄
@@ -8708,7 +8801,7 @@ dex:
   ja: ワシボン
   ndex: 627
   sprite: 627
-  refs: *id214
+  refs: *id218
   designer: unno
   designer_name: 海野隆雄
 - en: Braviary
@@ -8716,7 +8809,7 @@ dex:
   ja: ウォーグル
   ndex: 628
   sprite: 628
-  refs: *id215
+  refs: *id219
   designer: unno
   designer_name: 海野隆雄
 - en: Vullaby
@@ -8724,7 +8817,7 @@ dex:
   ja: バルチャイ
   ndex: 629
   sprite: 629
-  refs: *id216
+  refs: *id220
   designer: turner
   designer_name: James Turner
 - en: Mandibuzz
@@ -8732,7 +8825,7 @@ dex:
   ja: バルジーナ
   ndex: 630
   sprite: 630
-  refs: *id217
+  refs: *id221
   designer: turner
   designer_name: James Turner
 - en: Heatmor
@@ -8740,7 +8833,7 @@ dex:
   ja: クイタラン
   ndex: 631
   sprite: 631
-  refs: *id218
+  refs: *id222
   designer: sugimori
   designer_name: 杉森建
 - en: Durant
@@ -8748,7 +8841,7 @@ dex:
   ja: アイアント
   ndex: 632
   sprite: 632
-  refs: *id219
+  refs: *id223
   designer: sugimori
   designer_name: 杉森建
 - en: Cobalion
@@ -8756,7 +8849,7 @@ dex:
   ja: コバルオン
   ndex: 638
   sprite: 638
-  refs: *id220
+  refs: *id224
   designer: unno
   designer_name: 海野隆雄
 - en: Terrakion
@@ -8764,7 +8857,7 @@ dex:
   ja: テラキオン
   ndex: 639
   sprite: 639
-  refs: *id221
+  refs: *id225
   designer: unno
   designer_name: 海野隆雄
 - en: Virizion
@@ -8772,7 +8865,7 @@ dex:
   ja: ビリジオン
   ndex: 640
   sprite: 640
-  refs: *id222
+  refs: *id226
   designer: unno
   designer_name: 海野隆雄
 - en: Reshiram
@@ -8780,7 +8873,7 @@ dex:
   ja: レシラム
   ndex: 643
   sprite: 643
-  refs: *id223
+  refs: *id227
   note: 初稿出自森次庆子
   designer: sugimori
   designer_name: 杉森建
@@ -8789,7 +8882,7 @@ dex:
   ja: レシラム
   ndex: 643
   sprite: 643
-  refs: *id224
+  refs: *id228
   supp: true
   role: 初稿
   remark: 只做了原案；本人说定稿和自己的设计差得很远
@@ -8800,7 +8893,7 @@ dex:
   ja: ゼクロム
   ndex: 644
   sprite: 644
-  refs: *id225
+  refs: *id229
   note: 初稿出自森次庆子
   designer: sugimori
   designer_name: 杉森建
@@ -8809,7 +8902,7 @@ dex:
   ja: ゼクロム
   ndex: 644
   sprite: 644
-  refs: *id226
+  refs: *id230
   supp: true
   role: 初稿
   remark: 只做了原案；本人说定稿大体照原样
@@ -8820,7 +8913,7 @@ dex:
   ja: メロエッタ
   ndex: 648
   sprite: 648
-  refs: *id227
+  refs: *id231
   supp: true
   designer: sugimori
   designer_name: 杉森建
@@ -8829,7 +8922,7 @@ dex:
   ja: ケロマツ
   ndex: 656
   sprite: 656
-  refs: *id228
+  refs: *id232
   designer: ohmura
   designer_name: 大村祐介
 - en: Greninja
@@ -8837,7 +8930,7 @@ dex:
   ja: ゲッコウガ
   ndex: 658
   sprite: 658
-  refs: *id229
+  refs: *id233
   note: 第一只设定画未经修改就采用的
   designer: ohmura
   designer_name: 大村祐介
@@ -8846,7 +8939,7 @@ dex:
   ja: ヤヤコマ
   ndex: 661
   sprite: 661
-  refs: *id230
+  refs: *id234
   supp: true
   designer: tsuruta
   designer_name: つるたさや
@@ -8855,7 +8948,7 @@ dex:
   ja: ヤンチャム
   ndex: 674
   sprite: 674
-  refs: *id231
+  refs: *id235
   designer: mizutani
   designer_name: 水谷恵
 - en: Pangoro
@@ -8863,7 +8956,7 @@ dex:
   ja: ゴロンダ
   ndex: 675
   sprite: 675
-  refs: *id232
+  refs: *id236
   designer: ariga
   designer_name: ありがひとし
 - en: Mega Meowstic
@@ -8872,7 +8965,7 @@ dex:
   ndex: 678
   sprite: 678
   form: 超级进化
-  refs: *id233
+  refs: *id237
   supp: true
   designer: emi-ando
   designer_name: 安藤絵美
@@ -8881,7 +8974,7 @@ dex:
   ja: ヒトツキ
   ndex: 679
   sprite: 679
-  refs: *id234
+  refs: *id238
   designer: ariga
   designer_name: ありがひとし
 - en: Doublade
@@ -8889,7 +8982,7 @@ dex:
   ja: ニダンギル
   ndex: 680
   sprite: 680
-  refs: *id235
+  refs: *id239
   designer: ariga
   designer_name: ありがひとし
 - en: Aegislash
@@ -8897,7 +8990,7 @@ dex:
   ja: ギルガルド
   ndex: 681
   sprite: 681
-  refs: *id236
+  refs: *id240
   designer: ariga
   designer_name: ありがひとし
 - en: Aromatisse
@@ -8905,7 +8998,7 @@ dex:
   ja: フレフワン
   ndex: 683
   sprite: 683
-  refs: *id237
+  refs: *id241
   designer: tsuruta
   designer_name: つるたさや
 - en: Inkay
@@ -8913,7 +9006,7 @@ dex:
   ja: マーイーカ
   ndex: 686
   sprite: 686
-  refs: *id238
+  refs: *id242
   designer: ariga
   designer_name: ありがひとし
 - en: Malamar
@@ -8921,7 +9014,7 @@ dex:
   ja: カラマネロ
   ndex: 687
   sprite: 687
-  refs: *id239
+  refs: *id243
   designer: ariga
   designer_name: ありがひとし
 - en: Mega Barbaracle
@@ -8930,7 +9023,7 @@ dex:
   ndex: 689
   sprite: 689
   form: 超级进化
-  refs: *id240
+  refs: *id244
   supp: true
   designer: kyoko-abe
   designer_name: 阿部杏子
@@ -8939,7 +9032,7 @@ dex:
   ja: チゴラス
   ndex: 696
   sprite: 696
-  refs: *id241
+  refs: *id245
   designer: ariga
   designer_name: ありがひとし
 - en: Tyrantrum
@@ -8947,7 +9040,7 @@ dex:
   ja: ガチゴラス
   ndex: 697
   sprite: 697
-  refs: *id242
+  refs: *id246
   designer: ariga
   designer_name: ありがひとし
 - en: Amaura
@@ -8955,7 +9048,7 @@ dex:
   ja: アマルス
   ndex: 698
   sprite: 698
-  refs: *id243
+  refs: *id247
   designer: ariga
   designer_name: ありがひとし
 - en: Aurorus
@@ -8963,7 +9056,7 @@ dex:
   ja: アマルルガ
   ndex: 699
   sprite: 699
-  refs: *id244
+  refs: *id248
   designer: ariga
   designer_name: ありがひとし
 - en: Sylveon
@@ -8971,7 +9064,7 @@ dex:
   ja: ニンフィア
   ndex: 700
   sprite: 700
-  refs: *id245
+  refs: *id249
   designer: nishida
   designer_name: 西田敦子
 - en: Goomy
@@ -8979,7 +9072,7 @@ dex:
   ja: ヌメラ
   ndex: 704
   sprite: 704
-  refs: *id246
+  refs: *id250
   designer: tsuruta
   designer_name: つるたさや
 - en: Goodra
@@ -8987,7 +9080,7 @@ dex:
   ja: ヌメルゴン
   ndex: 706
   sprite: 706
-  refs: *id247
+  refs: *id251
   supp: true
   designer: tsuruta
   designer_name: つるたさや
@@ -8996,7 +9089,7 @@ dex:
   ja: クレッフィ
   ndex: 707
   sprite: 707
-  refs: *id248
+  refs: *id252
   note: 出处说的是点子来自井部
   designer: ibe
   designer_name: 井部真那
@@ -9005,7 +9098,7 @@ dex:
   ja: ボクレー
   ndex: 708
   sprite: 708
-  refs: *id249
+  refs: *id253
   designer: turner
   designer_name: James Turner
 - en: Trevenant
@@ -9013,7 +9106,7 @@ dex:
   ja: オーロット
   ndex: 709
   sprite: 709
-  refs: *id250
+  refs: *id254
   designer: turner
   designer_name: James Turner
 - en: Xerneas
@@ -9021,7 +9114,7 @@ dex:
   ja: ゼルネアス
   ndex: 716
   sprite: 716
-  refs: *id251
+  refs: *id255
   remark: 与大村祐介合作
   remark_en: w/ Yūsuke Ōmura
   designer: sugimori
@@ -9031,7 +9124,7 @@ dex:
   ja: ゼルネアス
   ndex: 716
   sprite: 716
-  refs: *id252
+  refs: *id256
   supp: true
   role: 合作
   remark: 杉森建起稿、收尾；大村补细节
@@ -9042,7 +9135,7 @@ dex:
   ja: イベルタル
   ndex: 717
   sprite: 717
-  refs: *id253
+  refs: *id257
   remark: 与大村祐介合作
   remark_en: w/ Yūsuke Ōmura
   designer: sugimori
@@ -9052,7 +9145,7 @@ dex:
   ja: イベルタル
   ndex: 717
   sprite: 717
-  refs: *id254
+  refs: *id258
   supp: true
   role: 合作
   remark: 杉森建起稿、收尾；大村补细节
@@ -9064,7 +9157,7 @@ dex:
   ndex: 724
   sprite: 10244
   form: 洗翠的样子
-  refs: *id255
+  refs: *id259
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
@@ -9073,7 +9166,7 @@ dex:
   ja: アゴジムシ
   ndex: 736
   sprite: 736
-  refs: *id256
+  refs: *id260
   designer: ariga
   designer_name: ありがひとし
 - en: Charjabug
@@ -9081,7 +9174,7 @@ dex:
   ja: デンヂムシ
   ndex: 737
   sprite: 737
-  refs: *id257
+  refs: *id261
   designer: ariga
   designer_name: ありがひとし
 - en: Vikavolt
@@ -9089,7 +9182,7 @@ dex:
   ja: クワガノン
   ndex: 738
   sprite: 738
-  refs: *id258
+  refs: *id262
   designer: ariga
   designer_name: ありがひとし
 - en: Morelull
@@ -9097,7 +9190,7 @@ dex:
   ja: ネマシュ
   ndex: 755
   sprite: 755
-  refs: *id259
+  refs: *id263
   unsure: true
   note: 出处更像在说卡牌插画；本人公布的设计名单里没有
   designer: tsuruta
@@ -9107,7 +9200,7 @@ dex:
   ja: ヤトウモリ
   ndex: 757
   sprite: 757
-  refs: *id260
+  refs: *id264
   supp: true
   remark: 第一只得到杉森建认可的设计
   designer: emi-ando
@@ -9117,7 +9210,7 @@ dex:
   ja: グソクムシャ
   ndex: 768
   sprite: 768
-  refs: *id261
+  refs: *id265
   note: 花了半年多
   designer: nabana
   designer_name: 菜花健作
@@ -9126,7 +9219,7 @@ dex:
   ja: メテノ
   ndex: 774
   sprite: 774
-  refs: *id262
+  refs: *id266
   designer: ariga
   designer_name: ありがひとし
 - en: Mimikyu
@@ -9134,7 +9227,7 @@ dex:
   ja: ミミッキュ
   ndex: 778
   sprite: 778
-  refs: *id263
+  refs: *id267
   designer: mizutani
   designer_name: 水谷恵
 - en: Bruxish
@@ -9142,7 +9235,7 @@ dex:
   ja: ハギギシリ
   ndex: 779
   sprite: 779
-  refs: *id264
+  refs: *id268
   remark: 定稿；原案出自一位「女性设计师」
   remark_en: finalized design; original by 'female designer'
   designer: turner
@@ -9152,7 +9245,7 @@ dex:
   ja: ジジーロン
   ndex: 780
   sprite: 780
-  refs: *id265
+  refs: *id269
   designer: ariga
   designer_name: ありがひとし
 - en: Mega Drampa
@@ -9161,7 +9254,7 @@ dex:
   ndex: 780
   sprite: 780
   form: 超级进化
-  refs: *id266
+  refs: *id270
   designer: ariga
   designer_name: ありがひとし
 - en: Solgaleo
@@ -9169,7 +9262,7 @@ dex:
   ja: ソルガレオ
   ndex: 791
   sprite: 791
-  refs: *id267
+  refs: *id271
   supp: true
   designer: ohmura
   designer_name: 大村祐介
@@ -9178,7 +9271,7 @@ dex:
   ja: ルナアーラ
   ndex: 792
   sprite: 792
-  refs: *id268
+  refs: *id272
   supp: true
   remark: 部分点子来自井部真那
   designer: ohmura
@@ -9188,7 +9281,7 @@ dex:
   ja: ルナアーラ
   ndex: 792
   sprite: 792
-  refs: *id269
+  refs: *id273
   supp: true
   role: 构想
   remark: 提供部分点子；大村祐介设计
@@ -9199,7 +9292,7 @@ dex:
   ja: マッシブーン
   ndex: 794
   sprite: 794
-  refs: *id270
+  refs: *id274
   designer: turner
   designer_name: James Turner
 - en: Guzzlord
@@ -9207,7 +9300,7 @@ dex:
   ja: アクジキング
   ndex: 799
   sprite: 799
-  refs: *id271
+  refs: *id275
   supp: true
   designer: turner
   designer_name: James Turner
@@ -9216,7 +9309,7 @@ dex:
   ja: ネクロズマ
   ndex: 800
   sprite: 800
-  refs: *id272
+  refs: *id276
   remark: 草案，由 Game Freak 定稿
   remark_en: draft design, finished by Game Freak
   designer: ariga
@@ -9227,7 +9320,7 @@ dex:
   ndex: 800
   sprite: 800
   form: 究极
-  refs: *id273
+  refs: *id277
   remark: 团队合作
   remark_en: as part of a team
   designer: ariga
@@ -9237,7 +9330,7 @@ dex:
   ja: ベベノム
   ndex: 803
   sprite: 803
-  refs: *id274
+  refs: *id278
   designer: turner
   designer_name: James Turner
 - en: Naganadel
@@ -9245,7 +9338,7 @@ dex:
   ja: アーゴヨン
   ndex: 804
   sprite: 804
-  refs: *id275
+  refs: *id279
   designer: turner
   designer_name: James Turner
 - en: Zeraora
@@ -9253,7 +9346,7 @@ dex:
   ja: ゼラオラ
   ndex: 807
   sprite: 807
-  refs: *id276
+  refs: *id280
   supp: true
   designer: unno
   designer_name: 海野隆雄
@@ -9262,7 +9355,7 @@ dex:
   ja: メルタン
   ndex: 808
   sprite: 808
-  refs: *id277
+  refs: *id281
   supp: true
   designer: misaki-hashimoto
   designer_name: 橋本美咲
@@ -9271,7 +9364,7 @@ dex:
   ja: メルメタル
   ndex: 809
   sprite: 809
-  refs: *id278
+  refs: *id282
   supp: true
   remark: 原案
   designer: misaki-hashimoto
@@ -9281,7 +9374,7 @@ dex:
   ja: サルノリ
   ndex: 810
   sprite: 810
-  refs: *id279
+  refs: *id283
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
@@ -9290,7 +9383,7 @@ dex:
   ja: バチンキー
   ndex: 811
   sprite: 811
-  refs: *id280
+  refs: *id284
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
@@ -9299,7 +9392,7 @@ dex:
   ja: ゴリランダー
   ndex: 812
   sprite: 812
-  refs: *id281
+  refs: *id285
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
@@ -9308,7 +9401,7 @@ dex:
   ja: ヒバニー
   ndex: 813
   sprite: 813
-  refs: *id282
+  refs: *id286
   supp: true
   remark: 贴创可贴的点子来自另一位设计师
   designer: emi-ando
@@ -9318,7 +9411,7 @@ dex:
   ja: ホシガリス
   ndex: 819
   sprite: 819
-  refs: *id283
+  refs: *id287
   supp: true
   remark: 原案；杉森建定稿
   designer: misaki-hashimoto
@@ -9328,7 +9421,7 @@ dex:
   ja: ヨクバリス
   ndex: 820
   sprite: 820
-  refs: *id284
+  refs: *id288
   supp: true
   remark: 原案；杉森建定稿
   designer: kyoko-abe
@@ -9338,7 +9431,7 @@ dex:
   ja: ココガラ
   ndex: 821
   sprite: 821
-  refs: *id285
+  refs: *id289
   designer: ariga
   designer_name: ありがひとし
 - en: Corvisquire
@@ -9346,7 +9439,7 @@ dex:
   ja: アオガラス
   ndex: 822
   sprite: 822
-  refs: *id286
+  refs: *id290
   designer: ariga
   designer_name: ありがひとし
 - en: Corviknight
@@ -9354,7 +9447,7 @@ dex:
   ja: アーマーガア
   ndex: 823
   sprite: 823
-  refs: *id287
+  refs: *id291
   designer: ariga
   designer_name: ありがひとし
 - en: Applin
@@ -9362,7 +9455,7 @@ dex:
   ja: カジッチュ
   ndex: 840
   sprite: 840
-  refs: *id288
+  refs: *id292
   supp: true
   remark: 第一只设计的宝可梦
   designer: tomomi-kaneko
@@ -9372,7 +9465,7 @@ dex:
   ja: アップリュー
   ndex: 841
   sprite: 841
-  refs: *id289
+  refs: *id293
   supp: true
   designer: tomomi-kaneko
   designer_name: 金子智美
@@ -9382,7 +9475,7 @@ dex:
   ndex: 841
   sprite: 841
   form: 超极巨化
-  refs: *id290
+  refs: *id294
   supp: true
   designer: tomomi-kaneko
   designer_name: 金子智美
@@ -9391,7 +9484,7 @@ dex:
   ja: タルップル
   ndex: 842
   sprite: 842
-  refs: *id291
+  refs: *id295
   supp: true
   remark: 垂眼像耳朵的点子来自杉森建
   designer: tomomi-kaneko
@@ -9402,7 +9495,7 @@ dex:
   ndex: 842
   sprite: 842
   form: 超极巨化
-  refs: *id292
+  refs: *id296
   supp: true
   designer: tomomi-kaneko
   designer_name: 金子智美
@@ -9411,7 +9504,7 @@ dex:
   ja: エレズン
   ndex: 848
   sprite: 848
-  refs: *id293
+  refs: *id297
   designer: kozaki
   designer_name: コザキユースケ
 - en: Toxtricity
@@ -9419,7 +9512,7 @@ dex:
   ja: ストリンダー
   ndex: 849
   sprite: 849
-  refs: *id294
+  refs: *id298
   designer: kozaki
   designer_name: コザキユースケ
 - en: Sizzlipede
@@ -9427,7 +9520,7 @@ dex:
   ja: ヤクデ
   ndex: 850
   sprite: 850
-  refs: *id295
+  refs: *id299
   supp: true
   designer: turner
   designer_name: James Turner
@@ -9436,7 +9529,7 @@ dex:
   ja: マルヤクデ
   ndex: 851
   sprite: 851
-  refs: *id296
+  refs: *id300
   designer: turner
   designer_name: James Turner
 - en: Gigantamax Centiskorch
@@ -9445,7 +9538,7 @@ dex:
   ndex: 851
   sprite: 851
   form: 超极巨化
-  refs: *id297
+  refs: *id301
   supp: true
   designer: turner
   designer_name: James Turner
@@ -9454,7 +9547,7 @@ dex:
   ja: タタッコ
   ndex: 852
   sprite: 852
-  refs: *id298
+  refs: *id302
   supp: true
   designer: kyoko-abe
   designer_name: 阿部杏子
@@ -9463,7 +9556,7 @@ dex:
   ja: オトスパス
   ndex: 853
   sprite: 853
-  refs: *id299
+  refs: *id303
   supp: true
   designer: kyoko-abe
   designer_name: 阿部杏子
@@ -9472,7 +9565,7 @@ dex:
   ja: ヤバチャ
   ndex: 854
   sprite: 854
-  refs: *id300
+  refs: *id304
   designer: turner
   designer_name: James Turner
 - en: Polteageist
@@ -9480,7 +9573,7 @@ dex:
   ja: ポットデス
   ndex: 855
   sprite: 855
-  refs: *id301
+  refs: *id305
   designer: turner
   designer_name: James Turner
 - en: Hatenna
@@ -9488,7 +9581,7 @@ dex:
   ja: ミブリム
   ndex: 856
   sprite: 856
-  refs: *id302
+  refs: *id306
   supp: true
   designer: emi-ando
   designer_name: 安藤絵美
@@ -9497,7 +9590,7 @@ dex:
   ja: テブリム
   ndex: 857
   sprite: 857
-  refs: *id303
+  refs: *id307
   supp: true
   designer: emi-ando
   designer_name: 安藤絵美
@@ -9506,7 +9599,7 @@ dex:
   ja: ブリムオン
   ndex: 858
   sprite: 858
-  refs: *id304
+  refs: *id308
   supp: true
   designer: emi-ando
   designer_name: 安藤絵美
@@ -9515,7 +9608,7 @@ dex:
   ja: タチフサグマ
   ndex: 862
   sprite: 862
-  refs: *id305
+  refs: *id309
   designer: turner
   designer_name: James Turner
 - en: Sirfetch'd
@@ -9523,7 +9616,7 @@ dex:
   ja: ネギガナイト
   ndex: 865
   sprite: 865
-  refs: *id306
+  refs: *id310
   supp: true
   designer: kyoko-abe
   designer_name: 阿部杏子
@@ -9532,7 +9625,7 @@ dex:
   ja: マホイップ
   ndex: 869
   sprite: 869
-  refs: *id307
+  refs: *id311
   supp: true
   designer: nishida
   designer_name: 西田敦子
@@ -9541,7 +9634,7 @@ dex:
   ja: タイレーツ
   ndex: 870
   sprite: 870
-  refs: *id308
+  refs: *id312
   designer: kozaki
   designer_name: コザキユースケ
 - en: Indeedee
@@ -9549,7 +9642,7 @@ dex:
   ja: イエッサン
   ndex: 876
   sprite: 876
-  refs: *id309
+  refs: *id313
   designer: tsuruta
   designer_name: つるたさや
 - en: Copperajah
@@ -9557,7 +9650,7 @@ dex:
   ja: ダイオウドウ
   ndex: 879
   sprite: 879
-  refs: *id310
+  refs: *id314
   supp: true
   remark: 第一只设计的宝可梦；后腿站立的姿势来自杉森建
   designer: fumie-kittaka
@@ -9567,7 +9660,7 @@ dex:
   ja: パッチラゴン
   ndex: 880
   sprite: 880
-  refs: *id311
+  refs: *id315
   designer: ariga
   designer_name: ありがひとし
 - en: Arctozolt
@@ -9575,7 +9668,7 @@ dex:
   ja: パッチルドン
   ndex: 881
   sprite: 881
-  refs: *id312
+  refs: *id316
   designer: ariga
   designer_name: ありがひとし
 - en: Dracovish
@@ -9583,7 +9676,7 @@ dex:
   ja: ウオノラゴン
   ndex: 882
   sprite: 882
-  refs: *id313
+  refs: *id317
   designer: ariga
   designer_name: ありがひとし
 - en: Arctovish
@@ -9591,7 +9684,7 @@ dex:
   ja: ウオチルドン
   ndex: 883
   sprite: 883
-  refs: *id314
+  refs: *id318
   designer: ariga
   designer_name: ありがひとし
 - en: Zacian
@@ -9599,7 +9692,7 @@ dex:
   ja: ザシアン
   ndex: 888
   sprite: 888
-  refs: *id315
+  refs: *id319
   designer: ohmura
   designer_name: 大村祐介
 - en: Zamazenta
@@ -9607,7 +9700,7 @@ dex:
   ja: ザマゼンタ
   ndex: 889
   sprite: 889
-  refs: *id316
+  refs: *id320
   designer: ohmura
   designer_name: 大村祐介
 - en: Kubfu
@@ -9615,7 +9708,7 @@ dex:
   ja: ダクマ
   ndex: 891
   sprite: 891
-  refs: *id317
+  refs: *id321
   designer: ohmura
   designer_name: 大村祐介
 - en: Urshifu
@@ -9623,7 +9716,7 @@ dex:
   ja: ウーラオス
   ndex: 892
   sprite: 892
-  refs: *id318
+  refs: *id322
   designer: ohmura
   designer_name: 大村祐介
 - en: Sneasler
@@ -9631,7 +9724,7 @@ dex:
   ja: オオニューラ
   ndex: 903
   sprite: 903
-  refs: *id319
+  refs: *id323
   designer: ariga
   designer_name: ありがひとし
 - en: Pawmi
@@ -9639,7 +9732,7 @@ dex:
   ja: パモ
   ndex: 921
   sprite: 921
-  refs: *id320
+  refs: *id324
   designer: nishida
   designer_name: 西田敦子
 - en: Pawmo
@@ -9647,7 +9740,7 @@ dex:
   ja: パモット
   ndex: 922
   sprite: 922
-  refs: *id321
+  refs: *id325
   designer: nishida
   designer_name: 西田敦子
 - en: Pawmot
@@ -9655,7 +9748,7 @@ dex:
   ja: パーモット
   ndex: 923
   sprite: 923
-  refs: *id322
+  refs: *id326
   designer: nishida
   designer_name: 西田敦子
 - en: Tandemaus
@@ -9663,7 +9756,7 @@ dex:
   ja: ワッカネズミ
   ndex: 924
   sprite: 924
-  refs: *id323
+  refs: *id327
   designer: mizutani
   designer_name: 水谷恵
 - en: Maushold
@@ -9671,7 +9764,7 @@ dex:
   ja: イッカネズミ
   ndex: 925
   sprite: 925
-  refs: *id324
+  refs: *id328
   designer: mizutani
   designer_name: 水谷恵
 - en: Fidough
@@ -9679,7 +9772,7 @@ dex:
   ja: パピモッチ
   ndex: 926
   sprite: 926
-  refs: *id325
+  refs: *id329
   supp: true
   designer: mari-shimazaki
   designer_name: 島崎麻里
@@ -9688,7 +9781,7 @@ dex:
   ja: バウッツェル
   ndex: 927
   sprite: 927
-  refs: *id326
+  refs: *id330
   supp: true
   designer: mari-shimazaki
   designer_name: 島崎麻里
@@ -9697,7 +9790,7 @@ dex:
   ja: コジオ
   ndex: 932
   sprite: 932
-  refs: *id327
+  refs: *id331
   designer: ariga
   designer_name: ありがひとし
 - en: Naclstack
@@ -9705,7 +9798,7 @@ dex:
   ja: ジオヅム
   ndex: 933
   sprite: 933
-  refs: *id328
+  refs: *id332
   designer: ariga
   designer_name: ありがひとし
 - en: Garganacl
@@ -9713,7 +9806,7 @@ dex:
   ja: キョジオーン
   ndex: 934
   sprite: 934
-  refs: *id329
+  refs: *id333
   designer: ariga
   designer_name: ありがひとし
 - en: Charcadet
@@ -9721,7 +9814,7 @@ dex:
   ja: カルボウ
   ndex: 935
   sprite: 935
-  refs: *id330
+  refs: *id334
   designer: kitakaze
   designer_name: 北風友裕
 - en: Armarouge
@@ -9729,7 +9822,7 @@ dex:
   ja: グレンアルマ
   ndex: 936
   sprite: 936
-  refs: *id331
+  refs: *id335
   designer: kitakaze
   designer_name: 北風友裕
 - en: Ceruledge
@@ -9737,7 +9830,7 @@ dex:
   ja: ソウブレイズ
   ndex: 937
   sprite: 937
-  refs: *id332
+  refs: *id336
   designer: kitakaze
   designer_name: 北風友裕
 - en: Tadbulb
@@ -9745,7 +9838,7 @@ dex:
   ja: ズピカ
   ndex: 938
   sprite: 938
-  refs: *id333
+  refs: *id337
   designer: nishida
   designer_name: 西田敦子
 - en: Bellibolt
@@ -9753,7 +9846,7 @@ dex:
   ja: ハラバリー
   ndex: 939
   sprite: 939
-  refs: *id334
+  refs: *id338
   designer: nishida
   designer_name: 西田敦子
 - en: Scovillain
@@ -9761,7 +9854,7 @@ dex:
   ja: スコヴィラン
   ndex: 952
   sprite: 952
-  refs: *id335
+  refs: *id339
   supp: true
   designer: misaki-hashimoto
   designer_name: 橋本美咲
@@ -9770,7 +9863,7 @@ dex:
   ja: ヒラヒナ
   ndex: 955
   sprite: 955
-  refs: *id336
+  refs: *id340
   designer: nishida
   designer_name: 西田敦子
 - en: Espathra
@@ -9778,7 +9871,7 @@ dex:
   ja: クエスパトラ
   ndex: 956
   sprite: 956
-  refs: *id337
+  refs: *id341
   designer: ariga
   designer_name: ありがひとし
 - en: Tinkatink
@@ -9786,7 +9879,7 @@ dex:
   ja: カヌチャン
   ndex: 957
   sprite: 957
-  refs: *id338
+  refs: *id342
   designer: mizutani
   designer_name: 水谷恵
 - en: Tinkatuff
@@ -9794,7 +9887,7 @@ dex:
   ja: ナカヌチャン
   ndex: 958
   sprite: 958
-  refs: *id339
+  refs: *id343
   designer: mizutani
   designer_name: 水谷恵
 - en: Tinkaton
@@ -9802,7 +9895,7 @@ dex:
   ja: デカヌチャン
   ndex: 959
   sprite: 959
-  refs: *id340
+  refs: *id344
   designer: mizutani
   designer_name: 水谷恵
 - en: Varoom
@@ -9810,7 +9903,7 @@ dex:
   ja: ブロロン
   ndex: 965
   sprite: 965
-  refs: *id341
+  refs: *id345
   designer: kozaki
   designer_name: コザキユースケ
 - en: Revavroom
@@ -9818,7 +9911,7 @@ dex:
   ja: ブロロローム
   ndex: 966
   sprite: 966
-  refs: *id342
+  refs: *id346
   designer: kozaki
   designer_name: コザキユースケ
 - en: Orthworm
@@ -9826,7 +9919,7 @@ dex:
   ja: ミミズズ
   ndex: 968
   sprite: 968
-  refs: *id343
+  refs: *id347
   supp: true
   remark: 眼睛由杉森建加上
   designer: emi-ando
@@ -9836,7 +9929,7 @@ dex:
   ja: ボチ
   ndex: 971
   sprite: 971
-  refs: *id344
+  refs: *id348
   designer: kurashima
   designer_name: 倉島一幸
 - en: Houndstone
@@ -9844,7 +9937,7 @@ dex:
   ja: ハカドッグ
   ndex: 972
   sprite: 972
-  refs: *id345
+  refs: *id349
   designer: kurashima
   designer_name: 倉島一幸
 - en: Cetoddle
@@ -9852,7 +9945,7 @@ dex:
   ja: アルクジラ
   ndex: 974
   sprite: 974
-  refs: *id346
+  refs: *id350
   designer: kozaki
   designer_name: コザキユースケ
 - en: Cetitan
@@ -9860,7 +9953,7 @@ dex:
   ja: ハルクジラ
   ndex: 975
   sprite: 975
-  refs: *id347
+  refs: *id351
   designer: kozaki
   designer_name: コザキユースケ
 - en: Dondozo
@@ -9868,7 +9961,7 @@ dex:
   ja: ヘイラッシャ
   ndex: 977
   sprite: 977
-  refs: *id348
+  refs: *id352
   supp: true
   designer: turner
   designer_name: James Turner
@@ -9877,7 +9970,7 @@ dex:
   ja: シャリタツ
   ndex: 978
   sprite: 978
-  refs: *id349
+  refs: *id353
   supp: true
   remark: 三种样子
   designer: turner
@@ -9887,7 +9980,7 @@ dex:
   ja: ドオー
   ndex: 980
   sprite: 980
-  refs: *id350
+  refs: *id354
   supp: true
   remark: 起初是沼王的地区形态，杉森建建议改成新进化
   designer: tomomi-kaneko
@@ -9897,7 +9990,7 @@ dex:
   ja: イダイナキバ
   ndex: 984
   sprite: 984
-  refs: *id351
+  refs: *id355
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
@@ -9906,7 +9999,7 @@ dex:
   ja: サケブシッポ
   ndex: 985
   sprite: 985
-  refs: *id352
+  refs: *id356
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
@@ -9915,7 +10008,7 @@ dex:
   ja: ハバタクカミ
   ndex: 987
   sprite: 987
-  refs: *id353
+  refs: *id357
   designer: ariga
   designer_name: ありがひとし
 - en: Iron Valiant
@@ -9923,7 +10016,7 @@ dex:
   ja: テツノブジン
   ndex: 1006
   sprite: 1006
-  refs: *id354
+  refs: *id358
   supp: true
   remark: 骑士的方向来自杉森建
   designer: kyoko-abe
@@ -9933,7 +10026,7 @@ dex:
   ja: ウネルミナモ
   ndex: 1009
   sprite: 1009
-  refs: *id355
+  refs: *id359
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
@@ -9942,7 +10035,7 @@ dex:
   ja: オーガポン
   ndex: 1017
   sprite: 1017
-  refs: *id356
+  refs: *id360
   designer: ariga
   designer_name: ありがひとし
 - en: Gouging Fire
@@ -9950,7 +10043,7 @@ dex:
   ja: ウガツホムラ
   ndex: 1020
   sprite: 1020
-  refs: *id357
+  refs: *id361
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
@@ -9959,7 +10052,7 @@ dex:
   ja: タケルライコ
   ndex: 1021
   sprite: 1021
-  refs: *id358
+  refs: *id362
   supp: true
   designer: fumie-kittaka
   designer_name: 橘高文美恵
