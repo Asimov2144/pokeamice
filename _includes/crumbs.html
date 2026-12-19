@@ -221,14 +221,14 @@ caller needs.
 {%- elsif c_layout == "topic-detail" -%}
   {%- assign c_names = c_names | push: "专题考证" -%}
   {%- assign c_urls = c_urls | push: "/topics/" -%}
-  {%- assign c_tips = c_tips | push: "14 个经双语原话核验的开发史专题、30 年思想编年史与概念索引" -%}
+  {%- assign c_tips = c_tips | push: "14 个经双语原话核验的开发史专题、30 年开发编年史与概念索引" -%}
   {%- assign c_here = page.crumb | default: page.title -%}
 {%- elsif c_layout == "library" -%}
   {%- assign c_lib_parts = page.url | split: "/" -%}
   {%- if c_lib_parts[1] == "topics" and page.url != "/topics/" -%}
     {%- assign c_names = c_names | push: "专题考证" -%}
     {%- assign c_urls = c_urls | push: "/topics/" -%}
-    {%- assign c_tips = c_tips | push: "14 个经双语原话核验的开发史专题、30 年思想编年史与概念索引" -%}
+    {%- assign c_tips = c_tips | push: "14 个经双语原话核验的开发史专题、30 年开发编年史与概念索引" -%}
   {%- endif -%}
   {%- comment -%} page.crumb names a library page that is not the resource window (关于本站, 站点动态, 专题考证) {%- endcomment -%}
   {%- assign c_here = page.crumb | default: "资料窗口" -%}

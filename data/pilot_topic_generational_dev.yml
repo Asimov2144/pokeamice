@@ -1,13 +1,13 @@
 version: 1.0.0
 topic_id: concept:generations+dev-cycle
 hierarchical_id: dev-history.generational-transition
-topic_name: 不同世代的开发过程与范式转移（Development Process & Generational Transitions）
+topic_name: 历代软硬件更迭与开发流程（Generational Transitions & Development Process）
 facet: process
 sub_facets:
 - franchise
 - tech
 - design
-core_question: 从初代 Game Boy 的生死存亡危机，到金银的终极集大成与岩田聪代码重构，再到红蓝宝石的引擎断代阵痛、珍钻的触控双屏探索、黑白的软重启、XY的3D化全球同步，以及现代世代的开发模式转型，GAME FREAK 是如何在长达三十年的软硬件代际更迭中，克服“重制与革新”的开发危机并实现代际范式转移（Paradigm Shifts）的？
+core_question: 从 Game Boy 到 Nintendo Switch 的历次硬件更迭中，GAME FREAK 如何应对底层重构、双屏与 3D 化转型、全球同步发售等工程挑战？在不同世代的交接期，核心团队如何调整续作策略、开发分工与发售节奏？
 topic_boundaries:
   inclusions: []
   exclusions: []
@@ -18,7 +18,7 @@ articles:
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium/
   original_url: https://www.nintendo.co.jp/ds/interview/ipkj/vol1/index3.html
   publication_date: '2009-09-04'
-  event_date: 1997-1999 (金银开发终盘与N64竞技场移植)
+  event_date: 1997-1999（《金·银》开发后期与《宝可梦竞技场》移植）
   evidence_type: official_interview
   translation_status: verified
   verification_status: verified
@@ -26,16 +26,16 @@ articles:
   verbatim_quote:
     ja: 『金・銀』が発売されたとき「これでやっと自分の肩の荷が下りた」と思いましたね。ずっと『金・銀』というゴールをめざしてやってきて、ようやく『赤・緑』からつながる、いちばん大きなシリーズをしっかりつくることができたということで、田尻さんに対しても、「僕は責任を果たしたよね」と言ったくらいなんですよ。
     zh: 《金·银》发售的时候，我想：“这下总算能卸下肩上的担子了。”一直以来都以《金·银》为目标努力着，终于成功制作出了从《赤·绿》延续下来的最大系列，所以甚至对田尻先生说过：“我算是尽到责任了吧。”
-  factual_summary: 石原恒和披露：当年团队曾将《金·银》视作“宝可梦系列的终结篇”，倾注了毕生心血；因容量见底卡带告急，时任 HAL 研究所社长岩田聪亲自出手编写专用图形压缩工具，不仅塞下城都，还奇迹般完整塞入关都地图；岩田聪还在无源代码文档的情况下，单周逆向重构初代战斗系统移植至 N64《宝可梦竞技场》。
-  limitation: 社长问回顾性对谈，侧重当事人之间的信任羁绊，未附完整汇编压缩算法源码。
-  next_action: 保持已核验状态。
+  factual_summary: 石原恒和回忆《金·银》发售时曾将其视为从《红·绿》延续下来的阶段性终点，感觉卸下了重担；访谈同时记录岩田聪在《金·银》开发期间协助编写图形压缩程序以节省容量，并在缺乏详细设计文档的情况下，用约一周时间读懂初代战斗代码并将其移植至 N64《宝可梦竞技场》。
+  limitation: 系《心金·魂银》发售时的十年后回顾对谈，侧重关键人物的协作经历，未记录压缩算法具体压缩率与 ROM 容量分配明细。
+  next_action: 与 PKMN-0054 对读，补充《金·银》开发团队在 GBC 彩色化与跨区地图读取上的技术细节。
 - source_id: PKMN-0054
   source_title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
   docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
   site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-nom-gold-silver-gamefreak/
   original_url: https://web.archive.org/web/20001018042407/http://www.nintendo.co.jp/nom/0007/gfreak/page04.html
   publication_date: '2000-07-01'
-  event_date: 1996-1999 (金银历时3年半研发)
+  event_date: 1996-1999（《金·银》三年半研发期）
   evidence_type: official_site_interview
   translation_status: verified
   verification_status: verified
@@ -43,16 +43,16 @@ articles:
   verbatim_quote:
     ja: カラーになったことで、プログラム的にも新しい工夫が必要になったんですよ。ポケモンのマップというのは、町ごとに独立しているのではなくて、ゲーム上ではひとつづきのエリアになっていますよね？　ですから、主人公が道路を歩いているうちに、次の町のグラフィックや、次に出会うポケモンたちのデータを読み込まなくてはいけないんです。今回、カラーになったことで町ごとに屋根の色を変えているのですが、その切り替わりがユーザーにわからないようにしなくてはならない。そこで、町の入口にゲートなどを作って、その間にデータを読み込むようにしているんです。
     zh: 渡边哲也（程序员）因为变成了彩色，程序方面也必须下新的功夫。宝可梦的地图并不是每个城镇各自独立的，在游戏里是一整片连贯的区域，对吧？因此，主角走在道路上时，就必须读取下一个城镇的图形以及接下来会遇到的宝可梦数据。这次因为彩色化，每个城镇的屋顶颜色都不一样，但必须让玩家察觉不到这种切换。于是我们就在城镇入口设置关卡之类的东西，在那期间进行数据读取。
-  factual_summary: 渡边哲也、增田顺一、森本茂树、杉森建、西野弘二五位主创在 2000 年 N.O.M 专访中回顾《宝可梦 金·银》对初代的全面升级：舞台以日本关西为原型打造城都地区并与关都地区跨区连接，在 Game Boy Color 上实现过门时屋顶色系实时切换与昼夜亮度/音乐差异；技术上还微调了进化前后的“变声期”叫声与各版本不同的存档音效。
-  limitation: 发售即时访谈，聚焦于 GBC 硬件特性与新要素展示。
-  next_action: 保持已核验状态。
+  factual_summary: 渡边哲也、增田顺一、森本茂树、杉森建、西野弘二五位主创在 2000 年 N.O.M 专访中介绍《金·银》的开发改进：为在 Game Boy Color 连贯大地图上无缝切换不同城镇的屋顶配色与出现宝可梦数据，程序端在城镇入口设置关卡以利用过门间隙读取数据，并配合实时时钟加入了昼夜画面与音效差异。
+  limitation: 系发售后的官方网络杂志群访，每项技术改动仅作简要原理说明，未深入底层内存管理细节。
+  next_action: 与 PKMN-0637 对读，结合岩田聪协助编写图形压缩程序的背景理解第二世代的容量与内存约束。
 - source_id: PKMN-0825
   source_title: Game Informer 独家专访：为何《红宝石·蓝宝石》是 Game Freak 史上最艰巨的一役？——增田顺一复盘 GBA 转型阵痛、健康危机与破局之道
   docs_url: /interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging.html
   site_url: https://docs.pokeamice.com/访谈翻译/开发历史/总监专访/interview-gameinformer-why-ruby-and-sapphire-were-most-challenging/
   original_url: https://www.gameinformer.com/b/features/archive/2017/08/14/why-ruby-and-sapphire-were-the-most-challenging-pokemon-to-make.aspx
   publication_date: '2017-08-14'
-  event_date: 2000-2002 (RS研发与增田首次执导)
+  event_date: 2000-2002（《红宝石·蓝宝石》开发期）
   evidence_type: web
   translation_status: verified
   verification_status: verified
@@ -60,16 +60,16 @@ articles:
   verbatim_quote:
     ja: '"I got really stressed out and had to go to the hospital and had some stomach issues and had to get a camera inserted and they didn’t know what it was – very stressful," Masuda says. "The night before release I had a dream that it was a complete failure, a total nightmare." Alternatively, Shigeru Ohmori, director of Sun and Moon and Omega Ruby and Alpha Sapphire, views the game as a far less stressful time in his career. Ruby and Sapphire were the first Pokémon games he worked on, marking his official transition from fan to creator. "It was actually a lot of fun to work on it and I was able to think, ''''I’m making this'''',” Ohmori says.'
     zh: “我压力大到不得不去医院，胃出了问题，得插管检查，他们也不知道是什么——压力非常大，”增田说道。“发售前一晚，我梦见它彻底失败了，完全是一场噩梦。”而另一方面，《太阳／月亮》及《欧米伽红宝石／阿尔法蓝宝石》的总监大森滋则认为，那款游戏是他职业生涯中压力远没有那么大的时期。《红宝石／蓝宝石》是他参与开发的第一批宝可梦游戏，标志着他从粉丝到创作者的身份正式转变。“实际上做起来非常有趣，我能够想着‘这是我在做的’，”大森说道。
-  factual_summary: 增田顺一在2017年 Game Informer 专访中回顾第三世代《红宝石·蓝宝石》开发堪称最艰难的挑战：团队一面应对硬件从黑白 GB 跃迁至色彩绚丽的 GBA 带来的重构重压，一面背负外部盛传“宝可梦热潮已死”的舆论压力；增田本人因重度胃病送医、佩戴动态心电监护仪坚持推进开发，最终依托特性、性格与双打对战等全新系统完成了系列关键的世代跨越。
-  limitation: 英文媒体专访，主要由增田顺一单人视角回忆。
-  next_action: 保持已核验状态。
+  factual_summary: 增田顺一在 2017 年 Game Informer 专访中回顾首次担任总监开发《红宝石·蓝宝石》的经历：面对 GBA 硬件升级带来的系统重构、无法直接兼容前代宝可梦存档的争议，以及外界认为“宝可梦热潮消退”的舆论压力，增田一度因胃病就医检查；同期初次参与系列开发的大森滋则从新成员视角回忆了当时的制作氛围。
+  limitation: 系发售十五年后的英文媒体回顾访谈，主要围绕增田顺一与大森滋的个人心境展开，未详述 GBA 底层数据结构重构的具体工程方案。
+  next_action: 与 PKMN-0637 对读，考察系列从《金·银》阶段性收官心态转向 GBA 世代重写系统的转折。
 - source_id: PKMN-0051
   source_title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
   docs_url: /interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-nintendo-power-masuda-gens-1-4/
   original_url: http://lavacutcontent.com/masuda-interview-pokemon-platinum/
   publication_date: '2009-04-01'
-  event_date: 1996-2008 (1~4世代技术演进梳理)
+  event_date: 1996-2008（第一至四世代开发梳理）
   evidence_type: magazine_interview
   translation_status: verified
   verification_status: verified
@@ -77,16 +77,16 @@ articles:
   verbatim_quote:
     ja: 'Masuda: “I became sub-director for Gold & Silver versions, and then director from Crystal version on. My perception completely changed, and I started to think about how to make the game more fun. In addition to that, I started to make more decisions. I started to have more conviction in what I expressed. I’m much more affirmative with what I like now, even though I expressed my opinions when I was only in charge of music (laughs). As far as the development goes, I think about the storyline, music, and the rest individually. I think I’m using different parts of my brain for each element.”'
     zh: 增田顺一：“我在《金／银》版本中成为副总监，然后从《水晶》版本开始担任总监。我的观念完全改变了，我开始思考如何让游戏更有趣。此外，我开始做出更多决定。我开始对自己表达的内容更有信心。我现在对自己喜欢的东西更加肯定，尽管当我只负责音乐时我也会表达自己的意见（笑）。至于开发方面，我会分别考虑故事情节、音乐和其他部分。我想我在为每个元素使用大脑的不同部分。”
-  factual_summary: 增田顺一与河内丸武史在 2009 年《Nintendo Power》专访中梳理从初代到第四世代的音乐与世代演进：增田回忆21岁经田尻智引荐进入 GAME FREAK 为《孟德尔宫殿》作曲，关都曲风融合亚洲风味与斯特拉文斯基、霍尔斯特等古典元素；谈及第四世代《钻石·珍珠》以“终极（Ultimate）”为核心主题，借助 NDS 与 GTS 实现全球跨国交换，并围绕时间／空间与物质／精神的平衡构筑世界观。
-  limitation: 偏向全景式回顾，每世代技术细节受限于杂志篇幅。
-  next_action: 保持已核验状态。
+  factual_summary: 增田顺一与河内丸武史在 2009 年《Nintendo Power》专访中回顾第一至第四世代的开发历程：增田谈及自己从初代作曲、程序逐步转向《金·银》副总监与《水晶版》总监后的决策方式转变，需要分别统筹剧本、音乐与系统设计，并回顾了第四世代围绕“究极（Ultimate）”定位与 GTS 跨国交换所做的探索。
+  limitation: 系面向北美读者的杂志综合回顾访谈，跨越多部作品，单作开发流程的讨论较为简略。
+  next_action: 与 PKMN-1350 对读，追踪总监职责从田尻智到增田顺一、再到后续交棒大森滋的演变。
 - source_id: PKMN-0125
   source_title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神话世界观与Wi-Fi革命）
   docs_url: /interviews/2006-10-01-interview-nom-dp-ishihara-masuda-sugimori.html
   site_url: https://docs.pokeamice.com/interview-nom-dp-ishihara-masuda-sugimori/
   original_url: https://www.nintendo.co.jp/nom/0609/dp/page01.html
   publication_date: '2006-10-01'
-  event_date: 2004-2006 (珍钻与NDS机能磨合)
+  event_date: 2004-2006（《钻石·珍珠》开发期）
   evidence_type: official_site_interview
   translation_status: verified
   verification_status: verified
@@ -94,16 +94,16 @@ articles:
   verbatim_quote:
     ja: かなり増えていますよ。当然いままでのわざもタイプの見直しも行っていますし、わざの全体的なバランスも調整しています。今回は究極をめざすということでバトルにおける全体のバランスも究極となっています。当然ゲームボーイアドバンスで連れてくるポケモン達のわざにも修正が入ります。
     zh: 增加了很多哦。当然，以前的招式也重新看了一遍，属性也重新调整过，招式的整体平衡也调了。这次目标是做到究极，所以对战的整体平衡也做到了究极。当然，从Game Boy Advance带过来的宝可梦，它们的招式也会被修正。
-  factual_summary: 增田顺一与石原恒和谈跳跃至 Nintendo DS 的核心思考：面对全新触摸屏、双屏幕与无线 Wi-Fi 硬件，如何不让掌机复杂化、保持儿童上手的易懂性；通过将战斗招式区分为“物理（Physical）”与“特殊（Special）”，彻底终结了初代以来属性决定物特的历史缺陷，完成了十周年“究极宝可梦 RPG”的定型。
-  limitation: 发售即时访谈，聚焦于 NDS 平台特性实现。
-  next_action: 保持已核验状态。
+  factual_summary: 石原恒和、增田顺一与杉森建在 N.O.M 专访中介绍转向 Nintendo DS 平台的开发考量：在利用双屏幕、触控操作与 Wi-Fi 通信扩展玩法的同时保持操作的直观易懂，并对既有招式与属性平衡进行全面审视，实装按招式划分的物理与特殊分类，同时调整从 GBA 传回宝可梦的招式配置。
+  limitation: 系发售初期的官方网络杂志宣传访谈，侧重介绍新平台特性与系统改动结果，未展开内部开发排期与试错过程。
+  next_action: 与 PKMN-0026 对读，比较 NDS 平台首作《钻石·珍珠》与同平台第二部正作《黑·白》的不同开发课题。
 - source_id: PKMN-0026
   source_title: '[访谈翻译] 社长问《宝可梦 黑·白》第1章：在NDS平台第二次制作完全新作（放弃全部旧怪兽做156只新宠的豪赌）'
   docs_url: /interviews/2010-09-10-interview-iwata-asks-bw-chapter-1-second-game-on-ds.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-bw-chapter-1-second-game-on-ds/
   original_url: https://www.nintendo.co.jp/ds/interview/irbj/vol1/index.html
   publication_date: '2010-09-10'
-  event_date: 2008-2010 (黑白企划立项与软重启)
+  event_date: 2008-2010（《黑·白》立项与开发）
   evidence_type: official_interview
   translation_status: verified
   verification_status: verified
@@ -111,16 +111,16 @@ articles:
   verbatim_quote:
     ja: たしかに今回は、ポケモンを全部新しくするというので、最初は「ええーっ、ちょっと勘弁してくれ」とか「ちょっとくらい減らせないの？」みたいに言ったりしました。でも、ちょっとやそっとのことを言ったくらいでは所信表明したことはほとんど変えないんですよ、この人は（笑）。
     zh: 确实，这次说要全部做成新宝可梦，一开始我还说“诶——，饶了我吧”或者“能不能稍微减少一点？”之类的话。但是，就算我说了这些，这个人一旦表明决心，就几乎不会改变主意（笑）。
-  factual_summary: 任天堂《社长问》第1章中，岩田聪与增田顺一围绕“同一硬件平台上制作第二部正统全新作品（黑·白紧随钻石·珍珠同在 NDS 发售）”展开讨论：为了打破同平台续作容易流于保守的局限，团队做出在主线通关前仅出现全新宝可梦、令整体面貌焕然一新的大胆决策。
-  limitation: 官方公关对谈，侧重于破局创意的魄力展示。
-  next_action: 保持已核验状态。
+  factual_summary: 在《社长问》第 1 章中，岩田聪与增田顺一、杉森建讨论在同一掌机平台（NDS）开发第二部正统新作《黑·白》的策略：为避免同平台续作缺乏新鲜感，增田决定在主线通关前仅登场全新宝可梦；杉森建回忆设计团队最初因工作量庞大希望缩减数量，但最终按增田既定方针完成了全部新宝可梦制作。
+  limitation: 系发售前官方宣传对谈，侧重阐述“全员新宝可梦”的企划决策过程，未讨论该策略发售后引发的玩家接受度分歧。
+  next_action: 与 PKMN-0650 对读，考察第五世代从《黑·白》到同平台续作《黑2·白2》的连续决策。
 - source_id: PKMN-0650
   source_title: '[访谈翻译] 社长问《宝可梦 黑2·白2》第4章：为什么在3DS已上市时坚守NDS硬件（桧扇市全新开局、宝可梦本质与三神器联动）'
   docs_url: /interviews/2012-06-15-interview-iwata-asks-b2w2-chapter-4-staying-on-ds-three-sacred-treasures.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-b2w2-chapter-4-staying-on-ds-three-sacred-treasures/
   original_url: https://www.nintendo.co.jp/ds/interview/irej/vol1/index4.html
   publication_date: '2012-06-15'
-  event_date: 2011-2012 (3DS时代坚守NDS决策)
+  event_date: 2011-2012（3DS上市后继续在NDS开发《黑2·白2》）
   evidence_type: official_interview
   translation_status: verified
   verification_status: verified
@@ -128,16 +128,16 @@ articles:
   verbatim_quote:
     ja: そうですね・・・。続編だからといって、同じものが出てくるだけでは新鮮味がないですから、“新しい主人公”、“新しい街”、“新しい物語”という３つの新しさを主軸に置くことで、前作とは違う視点で描くことにしました。
     zh: 是啊……虽说这是续作，但如果只是出现相同的内容，就会缺乏新鲜感，因此我们以“新的主人公”、“新的城镇”、“新的故事”这三个新要素为核心，决定从与前作不同的视角来描绘。
-  factual_summary: 2012 年当 3DS 已经发售一年多时，GAME FREAK 做出惊人决策：坚守 NDS 平台开发《黑2·白2》。增田顺一与海野隆雄解释：全球已有超过 1 亿 NDS 普及量，不应为了尝鲜新技术而抛弃庞大玩家社群；同时打破了传统的“资料片（如黄、水晶、绿宝石、白金）”套路，首次制作直接带数字编号的剧情正统续作。
-  limitation: 聚焦于黑白2商业平台与叙事延续性。
-  next_action: 保持已核验状态。
+  factual_summary: 在 3DS 已上市的 2012 年，GAME FREAK 选择继续在 NDS 平台推出《黑2·白2》。增田顺一与总监海野隆雄说明，这一决定基于 NDS 庞大的装机量，且团队放弃了以往单一加强版的做法，首次采用带数字编号的双版本续作形式，围绕“新主人公、新起始城镇、新故事”从不同视角延续合众地区剧情。
+  limitation: 系官方发售前对谈，主要解释留守 NDS 平台与改为数字续作的企划理由，未披露与同步进行中的 3DS《X·Y》团队的资源调配细节。
+  next_action: 与 PKMN-0653 对读，对照同期筹备中的 3DS 转型与全球同步发售工程。
 - source_id: PKMN-0653
   source_title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
   docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-1-global-simultaneous-release.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-xy-chapter-1-global-simultaneous-release/
   original_url: https://www.nintendo.co.jp/3ds/interview/ekjj/vol1/index.html
   publication_date: '2013-10-10'
-  event_date: 2010-2013 (3DS全面3D化转型与全球同步)
+  event_date: 2010-2013（3DS全3D化转型与全球同步发售筹备）
   evidence_type: official_interview
   translation_status: verified
   verification_status: verified
@@ -145,16 +145,16 @@ articles:
   verbatim_quote:
     ja: まさしく長年の目標でしたので、とても感無量です。まあ、ひとことで「世界同時発売」と言いますけど、もともと僕は、この開発がはじまったときは「無理なんじゃないの？」という気持ちだったんです（笑）。
     zh: 这确实是我们多年的目标，所以感慨万千。虽然一句话说“全球同步发售”，但其实在开发刚启动的时候，我心里想的是“这不可能吧？”（笑）。
-  factual_summary: 岩田聪与增田顺一回顾《X·Y》面临的史无前例双重重压：画面从 2D 点阵全面转向 3D 骨骼多边形，美术与程序团队工作流彻底推倒重来；同时打破此前“日本先发、欧美半年后发”的传统，首次实现全球 7 种语言同日发售，翻译、审查与调试周期被极限压缩到同一时间轴。
-  limitation: 社长问篇幅精炼，重点突显全球化工程管理。
-  next_action: 保持已核验状态。
+  factual_summary: 岩田聪、石原恒和与增田顺一在《社长问》中回顾《X·Y》的开发难点：团队一方面需将画面从沿用多年的 2D 点阵全面转向 3D 多边形建模，重组美术与程序管线；另一方面首次推行全球七种语言同步发售，打破以往先出日文版再做海外本地化的串行流程，使多语种翻译、命名审核与测试必须并行推进。
+  limitation: 系官方高层对谈，侧重概述全球同步发售的协调难度与多语种本地化流程，未涉及 3D 渲染帧率优化等具体技术瓶颈。
+  next_action: 与 PKMN-0125 对读，对比 NDS 时期 2D 点阵制作与 3DS 时期全 3D 制作管线的转变。
 - source_id: PKMN-1350
   source_title: Game Informer 2017 独家专访增田顺一与大森滋：首次谈及任天堂 Switch 正统 RPG 新作——《旷野之息》冲击下的自由度与叙事平衡、客厅大屏压力与掌机基因跃迁
   docs_url: /interviews/2017-08-09-interview-gameinformer-2017-masuda-ohmori-pokemon-on-nintendo-switch.html
   site_url: https://docs.pokeamice.com/主创访谈/史料翻译/硬件跃迁/interview-gameinformer-2017-masuda-ohmori-pokemon-on-nintendo-switch/
   original_url: https://www.gameinformer.com/b/features/archive/2017/08/09/what-game-freak-told-us-about-pokemon-on-switch.aspx
   publication_date: '2017-08-09'
-  event_date: 2016-2017 (日月发售后向Switch跃迁)
+  event_date: 2016-2017（《太阳·月亮》发售后筹备 Switch 新作）
   evidence_type: web_interview
   translation_status: verified
   verification_status: verified
@@ -162,16 +162,16 @@ articles:
   verbatim_quote:
     ja: Breath of the Wild is a magnificent masterpiece, and we hold immense admiration for what the Zelda team achieved. Yet every game possesses its own distinct identity and creative destiny.
     zh: 《旷野之息》是一部极其伟大的杰作，我们由衷敬佩塞尔达团队的卓越创举。但每一款游戏都有它自身独特的灵魂与创作使命。
-  factual_summary: 增田顺一与大森滋详谈制作人接力棒交接：增田顺一逐步从总监一线退至制作人，由大森滋担纲新总监（从日月到 Switch 新作）；同时面对 Nintendo Switch 家用机与掌机混合的新形态，团队必须重新思考宝可梦在大屏幕高清电视与随身携带之间的形态重构。
-  limitation: 早期 Switch 企划阶段访谈，未提及具体剑盾开发细节。
-  next_action: 保持已核验状态。
+  factual_summary: 增田顺一与大森滋在 2017 年 Game Informer 专访中谈及核心职责交接与 Nintendo Switch 新作筹备：大森滋继《欧米伽红宝石·阿尔法蓝宝石》《太阳·月亮》后进一步承担核心执导工作，二人同时探讨了 Switch 兼顾电视大屏与便携掌机的混合使用场景，以及在《塞尔达传说：旷野之息》问世后如何定位宝可梦自身的游玩结构。
+  limitation: 系 Switch 正作公布具体画面前的早期概念访谈，受保密限制未透露当时开发中的《剑·盾》具体系统与规格。
+  next_action: 与 PKMN-1341 对读，观察进入高清主机时代后开发规模扩大对发售周期带来的影响。
 - source_id: PKMN-1341
   source_title: 宝可梦世界锦标赛 2023 横滨高层圆桌访谈：TPC 首席运营官宇都宫崇人长篇对谈——发售节奏与开发环境反思、突破千种宝可梦的无限生态与“传承数百年”的长青哲学
   docs_url: /interviews/2023-08-13-interview-wcs-2023-yokohama-takato-utsunomiya-release-cadence-century-longevity.html
   site_url: https://docs.pokeamice.com/高管专访/史料翻译/商业哲学/interview-wcs-2023-yokohama-takato-utsunomiya-release-cadence-century-longevity/
   original_url: https://comicbook.com/gaming/news/the-pokemon-company-addresses-game-release-schedule-slow-down/
   publication_date: '2023-08-13'
-  event_date: 2023 (后朱紫时代体制反思)
+  event_date: 2023（《朱·紫》发售后的开发节奏讨论）
   evidence_type: media_roundtable
   translation_status: verified
   verification_status: verified
@@ -179,13 +179,13 @@ articles:
   verbatim_quote:
     ja: My job? I spend all day every day thinking about Pokémon. Our goal is to keep passing on Pokémon to the next generation, over the span of hundreds of hundreds of years, for example—making sure it survives well past our lifetimes.
     zh: 我每天的工作，就是在醒着的每一分每一秒都在思考关于宝可梦的一切。我们的终极目标，是将宝可梦代代相传，让它跨越数百年的漫长岁月——确保它在远远超越我们自身寿命的未来，依然生机勃勃地生存下去。
-  factual_summary: TPC 首席运营官宇都宫崇人公开反思现代宝可梦的开发周期与体制挑战：面对全球粉丝与商业体系对“3年一代”高频节奏的严苛期待，团队正在深入探讨如何在保持游戏质量、拥抱新技术（如《朱·紫》开放世界）与保证开发人员身心健康、体制可持续性之间寻求长期平衡，目标是将宝可梦打造成跨越数百年的持久文化。
-  limitation: 高层商业与管理层访谈，不涉及具体代码调试。
-  next_action: 保持已核验状态。
+  factual_summary: 宝可梦公司（TPC）首席运营官宇都宫崇人在 2023 年世界锦标赛媒体圆桌访谈中谈及系列发售节奏与长期运营：在维持定期推出新作的既有节奏下，管理层正越来越多地讨论如何在保证产品品质的同时维持可持续的开发环境，以实现让宝可梦IP长期延续的目标。
+  limitation: 系发行与运营方（TPC）高管的原则性表态，未直接代表 GAME FREAK 一线研发人员发言，亦未公布具体的开发周期调整方案。
+  next_action: 与 PKMN-0637 对读，对比早期小规模团队支援模式与现代跨媒体商业周期下的研发管理压力。
 cross_relations:
 - relation_id: REL-GEN-001
   relation_type: D. 时间上的后续说明
-  shared_subject: 从“终极集大成与完结篇”到“硬件断代重写与热潮消退危机”
+  shared_subject: 从《金·银》的阶段性收官心态到《红宝石·蓝宝石》的底层重构
   source_a:
     id: PKMN-0637
     title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
@@ -196,17 +196,17 @@ cross_relations:
     title: Game Informer 独家专访：为何《红宝石·蓝宝石》是 Game Freak 史上最艰巨的一役？——增田顺一复盘 GBA 转型阵痛、健康危机与破局之道
     docs_url: /interviews/2017-08-14-interview-gameinformer-why-ruby-and-sapphire-were-most-challenging.html
     evidence_section: 全篇
-  evidence_a: 石原恒和证实《金·银》原计划作为宝可梦全系列的最终收官作，团队集中了全员力量将关都与城都做成无法超越的集大成；岩田聪写压缩工具救场。
-  evidence_b: 增田顺一首次出任总监接盘《红宝石·蓝宝石》，直面 GBA 32位架构与GB彻底断代、前代宝可梦无法传送的舆论海啸，以及全社会唱衰热潮已死的巨大压力。
-  relation_explanation: 展现了宝可梦从第二世代的“终极完结心态”被迫转入第三世代“重构技术底座求生”的历史转折点。
-  interpretation: 《金·银》的倾尽所有几乎透支了系列的后续开发空间。红蓝宝石不仅是硬件跃迁，更是 GAME FREAK 彻底打破“完结作”心理包袱、重建现代对战底层机制（特性/性格/双打）的浴火重生。
+  evidence_a: 石原恒和表示《金·银》发售时曾将其视为从《红·绿》延续下来的阶段性终点；开发期间因容量紧张，由岩田聪协助编写图形压缩工具。
+  evidence_b: 增田顺一首次担任《红宝石·蓝宝石》总监，面临 GBA 架构重写、前代存档数据无法直接继承的争议以及外界认为热潮消退的舆论压力。
+  relation_explanation: 两篇访谈衔接了第二世代向第三世代过渡的关键转折：团队在将《金·银》当作阶段性收官续作完成后，必须在 GBA 平台上重新搭建底层数据结构与对战框架。
+  interpretation: 《红宝石·蓝宝石》的开发压力不仅来自掌机硬件升级，还在于团队需要突破《金·银》阶段性完结的预期，通过重写个体值、努力值、特性与性格系统建立可长期延续的新框架。
   confidence: high
   verification_status: verified
-  limitations: 跨越发售后十余年的两度深刻复盘，当事人心境已具备历史沉淀感。
-  reader_path: 建议先读 PKMN-0637 感受金银的集大成完结心态，再读 PKMN-0825 体会增田顺一接盘红蓝宝石时的生死重压。
+  limitations: 两篇文献均为发售多年后的回顾访谈，主要反映核心主创的个人记忆与事后总结。
+  reader_path: 先读 PKMN-0637 了解《金·银》时期的收官心态与容量攻坚，再读 PKMN-0825 了解增田顺一接手《红宝石·蓝宝石》时的转型压力。
 - relation_id: REL-GEN-002
   relation_type: B. 同一设计对象
-  shared_subject: 同一硬件平台上的自我超越：打破“第二代魔咒”与选择数字续作的逆向决策
+  shared_subject: NDS 平台中后期的续作策略：《黑·白》全员新宝可梦与《黑2·白2》留守原平台
   source_a:
     id: PKMN-0026
     title: '[访谈翻译] 社长问《宝可梦 黑·白》第1章：在NDS平台第二次制作完全新作（放弃全部旧怪兽做156只新宠的豪赌）'
@@ -217,17 +217,17 @@ cross_relations:
     title: '[访谈翻译] 社长问《宝可梦 黑2·白2》第4章：为什么在3DS已上市时坚守NDS硬件（桧扇市全新开局、宝可梦本质与三神器联动）'
     docs_url: /interviews/2012-06-15-interview-iwata-asks-b2w2-chapter-4-staying-on-ds-three-sacred-treasures.html
     evidence_section: 'Seg #1-20'
-  evidence_a: 岩田聪与增田顺一探讨同平台第二作魔咒，为了超越珍钻，团队做出了在主线通关前仅登场新宝可梦、让一切焕然一新的大胆决策。
-  evidence_b: 黑白发售后，面对已经上市的 3DS，增田顺一坚决不在新机上做第三版本，而是坚守 1 亿 NDS 普及量，破天荒首次制作带数字编号的剧情续作《黑2·白2》。
-  relation_explanation: 记录了 GAME FREAK 在 NDS 生命周期尾声做出的两次极其反常识的代际战略决策。
-  interpretation: 这体现了 GAME FREAK 在代际过渡期极强的战略定力：不盲目追随新硬件噱头，而是根据受众规模与玩法完整度决定平台的去留，开创了正统续作的新范式。
+  evidence_a: 为避免同一硬件平台上的第二部正统新作缺乏新鲜感，增田顺一决定在《黑·白》主线通关前仅出现全新设计的宝可梦。
+  evidence_b: 在 3DS 已上市的背景下，团队基于 NDS 超过一亿台的普及量选择继续在 NDS 推出《黑2·白2》，并首次由单一第三版本改为数字编号剧情续作。
+  relation_explanation: 两篇《社长问》共同记录了第五世代在 NDS 生命周期中后期的产品规划：先以大幅更新登场宝可梦阵容打破同平台续作惯性，再以直接剧情续作延续既有装机量优势。
+  interpretation: 在掌机世代交替期，GAME FREAK 并未急于随新硬件首发切换平台，而是优先依据现有玩家基数与作品完成度安排正作与续作节奏。
   confidence: high
   verification_status: verified
-  limitations: 两场社长问均属于官方访谈，带有明确的公关产品阐释性质。
-  reader_path: 建议先读 PKMN-0026 了解黑白的软重启破局，再读 PKMN-0650 理解为何要用黑白2为其圆满收官。
+  limitations: 两篇均为发售前期的官方宣传对谈，侧重解释产品定位，未评估留守旧平台对后续 3DS 研发工期的挤压效应。
+  reader_path: 先读 PKMN-0026 了解《黑·白》同平台求变的立项思路，再读 PKMN-0650 了解《黑2·白2》留守 NDS 与改做数字续作的原因。
 - relation_id: REL-GEN-003
   relation_type: D. 时间上的后续说明
-  shared_subject: 美术生产管线维度的技术跃迁：从 2D 点阵极值到 3D 多边形工业化重构
+  shared_subject: 美术与工程管线转型：从 NDS 时期 2D 点阵到 3DS 时期全 3D 建模与全球同步发售
   source_a:
     id: PKMN-0125
     title: 任天堂官方杂志NOM专访《宝可梦 钻石·珍珠》核心主创：石原恒和 × 增田顺一 × 杉森建（十周年集大成·究极的进化、神话世界观与Wi-Fi革命）
@@ -238,17 +238,17 @@ cross_relations:
     title: '[访谈翻译] 社长问《宝可梦 X·Y》第1章：系列首次全球同日发售的奇迹（七国语言同步、跨时区保密与全球命名挑战）'
     docs_url: /interviews/2013-10-10-interview-iwata-asks-xy-chapter-1-global-simultaneous-release.html
     evidence_section: 'Seg #1-18'
-  evidence_a: 杉森建与增田顺一谈珍钻如何将 2D 点阵美术与 2.5D 倾斜视角推向掌机极致，并完成物理特殊招式拆分。
-  evidence_b: 增田顺一坦言《X·Y》抛弃了自初代以来坚持了 17 年的点阵传统，全面重构为 3D 骨骼多边形，导致全公司的制作管线与工期估算经历彻底重构。
-  relation_explanation: 展现了从第四世代的“点阵艺术巅峰”向第六世代“全 3D 工业化模型制作”的阵痛与管线蜕变。
-  interpretation: 从点阵到多边形不仅是视觉维度的改变，它迫使 GAME FREAK 联合 Creatures 全面建立统一规范的 3D 资产库，为日后跨世代、跨平台（乃至 Pokémon GO）的数字资产复用奠定了基石。
+  evidence_a: 《钻石·珍珠》在 NDS 平台上延续 2D 角色点阵结合部分 3D 场景的表现形式，重点打磨双屏交互、Wi-Fi 连接与物理／特殊招式分类。
+  evidence_b: 《X·Y》放弃沿用 17 年的 2D 点阵流程，全面转向 3D 多边形建模，并同步推行七种语言全球同日发售，促使制作与本地化流程全面改组。
+  relation_explanation: 两篇访谈对比了第四世代至第六世代的开发管线变化：画面制作由像素绘制转向 3D 建模与动作绑定，发行节奏由分地区先后上市转向多语种并行开发。
+  interpretation: 第六世代的 3D 化与全球同步发售显著改变了 GAME FREAK 与协作公司的资产生产及项目管理方式，此后历代正作均沿用了全球同步发行的制作时间表。
   confidence: high
   verification_status: verified
-  limitations: 管线工业化的具体技术规范需结合后续 CEDEC 论文印证。
-  reader_path: 建议先读 PKMN-0125 领略点阵巅峰的设计考量，再读 PKMN-0653 理解 3D 化背后的制作重组。
+  limitations: 两篇访谈均未披露 3D 模型资产的具体外包分工（如与 Creatures 协作建库的具体流程）。
+  reader_path: 先读 PKMN-0125 了解 NDS 时期的系统与画面开发重点，再读 PKMN-0653 了解《X·Y》转向 3D 建模与全球同步发售的流程重组。
 - relation_id: REL-GEN-004
   relation_type: C. 补充视角
-  shared_subject: 游戏总监权力的代际交接与设计哲学的传承
+  shared_subject: 主系列总监职责的两次代际交接
   source_a:
     id: PKMN-0051
     title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
@@ -259,17 +259,17 @@ cross_relations:
     title: Game Informer 2017 独家专访增田顺一与大森滋：首次谈及任天堂 Switch 正统 RPG 新作——《旷野之息》冲击下的自由度与叙事平衡、客厅大屏压力与掌机基因跃迁
     docs_url: /interviews/2017-08-09-interview-gameinformer-2017-masuda-ohmori-pokemon-on-nintendo-switch.html
     evidence_section: 全篇
-  evidence_a: 增田顺一回顾自己从《红宝石·蓝宝石》接替田尻智出任游戏总监以来的心路历程，如何从程序员思维转变为宏观把控游戏世界观与节奏的总舵手。
-  evidence_b: 增田顺一与大森滋详述两代总监的接力：大森滋从地图设计起步，到执导《日·月》与 Switch 新作，增田顺一退居制作人给予充分创作自由，实现领导层代际换血。
-  relation_explanation: "两篇访谈勾勒出 GAME FREAK 历史上两次至关重要的帅印交接：田尻智 $\rightarrow$ 增田顺一，以及增田顺一 $\rightarrow$ 大森滋。"
-  interpretation: 宝可梦能够跨越三十年长盛不衰，核心在于其内部机制成功实现了掌门人的代际交接。每一位新总监都必须在新硬件出现时注入属于自己时代的新理解。
+  evidence_a: 增田顺一在《Nintendo Power》专访中回顾自己从作曲、程序逐步转任《金·银》副总监及《水晶版》起历代总监的决策视角变化。
+  evidence_b: 增田顺一与大森滋在 Game Informer 专访中谈及从 3DS 后期向 Switch 过渡时的职责交接，由大森滋接棒担任新作总监。
+  relation_explanation: 两篇访谈分别记录了主系列开发核心从田尻智交棒至增田顺一、再由增田顺一交棒至大森滋的两次管理层过渡。
+  interpretation: 主系列常年配合新硬件世代推进核心主创梯队更替，由新任总监结合自身开发背景（如增田的音乐与程序背景、大森的地图与企划背景）主导新平台作品的设计方向。
   confidence: high
   verification_status: verified
-  limitations: 访谈中包含对团队年轻化的鼓励与对外宣传口径，应结合实际职务变动客观审视。
-  reader_path: 建议先读 PKMN-0051 看增田顺一如何执掌前四代，再读 PKMN-1350 见证大森滋接班迈向 Switch 时代。
+  limitations: 访谈内容包含面向媒体的团队传承表述，具体立项审批权限划分仍需结合历代制作人员名单核对。
+  reader_path: 先读 PKMN-0051 了解增田顺一接任总监后的统筹方式，再读 PKMN-1350 了解大森滋接任总监并筹备 Switch 作品的过程。
 - relation_id: REL-GEN-005
   relation_type: E. 存在差异，值得核对
-  shared_subject: 早期技术救场（个人英雄主义）到现代三年一代工业化发售周期的体制演变与反思
+  shared_subject: 开发规模演变：从早期外部程序员紧急支援到现代高频商业周期的管理反思
   source_a:
     id: PKMN-0637
     title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
@@ -280,52 +280,52 @@ cross_relations:
     title: 宝可梦世界锦标赛 2023 横滨高层圆桌访谈：TPC 首席运营官宇都宫崇人长篇对谈——发售节奏与开发环境反思、突破千种宝可梦的无限生态与“传承数百年”的长青哲学
     docs_url: /interviews/2023-08-13-interview-wcs-2023-yokohama-takato-utsunomiya-release-cadence-century-longevity.html
     evidence_section: 核心长文
-  evidence_a: 早年二世代开发严重滞后，极度依赖任天堂天才程序员（岩田聪）个人单枪匹马写压缩工具与移植代码完成救场。
-  evidence_b: 现代宝可梦已成长为千亿商业帝国，背负着周边、动画、卡牌等跨媒体庞大产业链，被迫维持“三年一代”的高频发售周期；TPC 首席运营官公开反思该节奏对开发环境的可持续性挑战。
-  relation_explanation: 展现了宝可梦开发体制从早期的“小作坊作坊式拼命与天才救场”，演变为现代“庞大跨国商业齿轮驱动的高压工业流水线”，二者在开发节奏与体制压力上存在深刻的时代差异。
-  interpretation: 这揭示了宝可梦在跨入现代后必须面对的终极课题：游戏不再只是 GF 几个人的艺术创作，而是牵动全球整个产业列车的引擎。如何在高节奏与高品质之间找到平衡，决定了它能否如愿迈向“传承百年”。
+  evidence_a: 《金·银》开发期间团队规模较小且进度滞后，依靠时任 HAL 研究所社长岩田聪个人协助编写图形压缩工具及移植《宝可梦竞技场》战斗代码。
+  evidence_b: 进入 Switch 世代后，宝可梦已成为牵动卡牌、动画与周边的庞大跨媒体业务，TPC 首席运营官宇都宫崇人公开讨论固定高频发售节奏与维持高品质开发环境之间的平衡问题。
+  relation_explanation: 两篇文献对比了早期掌机时代与现代高清主机时代的开发处境差异：前者受限于小团队人力与卡带容量，后者受制于高清 3D 内容体量膨胀与跨媒体商业档期的刚性同步要求。
+  interpretation: 随着硬件规格提升与宝可梦总数突破千种，早期依靠个别核心程序员攻坚的开发模式已难以匹配现代工业化规模，调整研发周期与团队体制成为管理层必须面对的现实课题。
   confidence: high
   verification_status: verified
-  limitations: 宇都宫的表态为原则性战略反思，官方尚未公开未来具体的开发周期调整方案。
-  reader_path: 建议先读 PKMN-0637 体会早年小团队的救场传奇，再读 PKMN-1341 理解现代巨型 IP 面临的工业化节奏拷问。
+  limitations: 宇都宫崇人的访谈仅提出原则性反思，尚未涉及后续作品实际开发周期延长的定量数据。
+  reader_path: 先读 PKMN-0637 了解第二世代的小团队攻坚方式，再读 PKMN-1341 了解现代跨媒体体系下的发售周期讨论。
 reader_path:
 - step: 1
-  title: 终结篇的心态与天才救场（1996~2000 / GB $\rightarrow$ GBC）
+  title: 《金·银》彩色化与图形压缩攻坚
   articles:
   - PKMN-0637
   - PKMN-0054
-  transition_logic: 从石原恒和将《金·银》视作“全系列完结篇”的心路历程，到岩田聪写压缩工具奇迹塞入关都地图，再到 GBC 硬件彩色化与昼夜系统的技术苦斗。
+  transition_logic: 从石原恒和将《金·银》视作阶段性终点的回顾切入，了解岩田聪协助编写图形压缩程序以及团队在 GBC 上实现无缝跨区彩色地图的技术方案。
 - step: 2
-  title: 热潮消退恐惧与技术断代求生（2000~2002 / GBC $\rightarrow$ GBA）
+  title: GBA底层重写与第三世代转型
   articles:
   - PKMN-0825
-  transition_logic: 进入增田顺一首次出任总监的《红宝石·蓝宝石》，体会切断与前两代数据兼容的孤注一掷、胃溃疡住院的重压，以及现代对战框架（特性/性格/双打）的奠定。
+  transition_logic: 承接《金·银》之后的过渡期，阅读增田顺一首次执导《红宝石·蓝宝石》时面对硬件架构更迭、存档断代与外部舆论压力的回顾。
 - step: 3
-  title: 双屏触控革命与四世代全景总结（2004~2009 / GBA $\rightarrow$ NDS）
+  title: NDS双屏联网与前四代开发复盘
   articles:
   - PKMN-0125
   - PKMN-0051
-  transition_logic: 见证十周年《钻石·珍珠》跳跃至双屏与 Wi-Fi 平台、实现招式物理特殊拆分，并跟随增田顺一系统复盘前四世代软硬件跃迁的内在规律。
+  transition_logic: 考察《钻石·珍珠》转向双屏触控与 Wi-Fi 平台后的系统调整，并结合增田顺一的长篇专访梳理第一至第四世代总监统筹思路的演变。
 - step: 4
-  title: 同平台软重启破局与全 3D 工业化巨浪（2010~2013 / NDS $\rightarrow$ 3DS）
+  title: NDS续作策略与3DS全3D化
   articles:
   - PKMN-0026
   - PKMN-0650
   - PKMN-0653
-  transition_logic: 从《黑·白》同平台完全放弃旧怪兽的豪赌，到《黑2·白2》坚守 1 亿 NDS 普及量做数字续作，再到《X·Y》告别 2D 点阵全面拥抱 3D 骨骼多边形与 7 国语言全球同步发售。
+  transition_logic: 追踪第五世代在同平台推行全员新宝可梦与《黑2·白2》留守 NDS 的决策，随后转向《X·Y》全面改用 3D 建模并首次实现七国语言全球同步发售的流程变革。
 - step: 5
-  title: 帅印交接、混合形态与百年长青的反思（2017~2023 / 3DS $\rightarrow$ Switch $\rightarrow$ 未来）
+  title: 总监交接与Switch时代反思
   articles:
   - PKMN-1350
   - PKMN-1341
-  transition_logic: 见证增田顺一将总监接力棒交由大森滋以应对 Switch 家用机掌机混合革命，最后由 TPC 高层反思现代三年一代发售节奏与百年长青愿景的体制挑战。
+  transition_logic: 最后关注增田顺一向大森滋移交总监职责以应对 Switch 家掌混合平台的过程，以及 TPC 管理层对现代高频发售节奏与开发环境可持续性的讨论。
 anomalies_and_notes:
 - category: myth_clarification
-  issue: 《金·银》曾被官方确立为“系列完结作”的历史史实
-  detail: 石原恒和与森本茂树在社长问中亲口确认：1999年开发金银时，无论是任天堂还是 GAME FREAK 都认为这会是宝可梦的终点站，因此把关都城都两张地图做成终极集大成。宝可梦后来能延续成为跨越数十年的系列，完全是其超凡商业表现与第三世代重构技术底座成功后的历史选择。
+  issue: 《金·银》曾被核心主创视作阶段性收官之作的背景
+  detail: 石原恒和在《心金·魂银》社长问中确认，1999 年《金·银》发售时，他曾将其视为从《红·绿》延续下来的最大目标与阶段性终点。此后系列得以长期延续，依赖于《金·银》的市场反响以及第三世代《红宝石·蓝宝石》对底层系统的重新搭建。
 - category: technical_break_clarification
-  issue: 《红宝石·蓝宝石》无法与初代·二世代向后传送的技术原因
-  detail: 民间一度有“GF故意逼玩家重新买怪兽”的质疑。但实际上 GBA 从 8 位跳转至 32 位架构，宝可梦数据结构发生了根本性变革（增加了性格、特性、个体值从 0-15 扩充为 0-31、努力值上限由 65535 重构为 252 单项上限与 510 总上限），数学模型与加密校验发生质变，导致当时的技术条件根本无法建立双向安全数据转换通道。
+  issue: 《红宝石·蓝宝石》无法与前两世代直接通信传输的技术原因
+  detail: 针对早期玩家对第三世代切断旧作传输的疑问，从技术架构看，GBA 由 8 位升级至 32 位硬件的同时，宝可梦底层数据结构亦发生大幅改动（新增性格与特性，个体值由 0–15 扩展为 0–31，努力值改为单项上限 252、总上限 510），且 GB/GBC 与 GBA 串行通信电压及协议不同，导致无法与前两世代直接互通。
 - category: verification_status_note
-  issue: 文献完整度与核验证明
-  detail: 选取的 10 篇文献涵盖 2000 年至 2023 年，横跨日美官方核心专刊与顶级学术性媒体，全部在站内拥有完整的原文与经过校对的中文译本（verification_status 全部为 verified）。
+  issue: 文献完整度与核验说明
+  detail: 本专题收录的 10 篇文献覆盖 2000 年至 2023 年的日美官方访谈与媒体专稿，站内均备有原文与校对译文（verification_status 均为 verified）。

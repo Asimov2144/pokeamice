@@ -8,7 +8,7 @@ ref_lang: true
 ref_here_en: "Research Dossiers"
 ref_here_ja: "テーマ考証"
 permalink: /topics/
-description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双语原话核验的研究专题、1989–2026 九大思想世代编年史，以及 11 维开发概念索引。"
+description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双语原话核验的研究专题、1989–2026 开发编年史，以及 11 维开发概念索引。"
 ---
 {%- assign ts = site.data.topics_site -%}
 {%- assign sum = ts.summary -%}
@@ -17,9 +17,9 @@ description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双�
   <header class="library__head tp-hero">
     <p class="library__eyebrow">{{ "Research Dossiers · 专题考证与概念索引" | tri: "Research Dossiers & Concept Atlas", "テーマ考証・開発概念インデックス" }}</p>
     <h1 class="library__title">{{ "专题考证" | tri: "Research Dossiers", "テーマ考証" }}</h1>
-    <p class="library__lead rl-zh">围绕宝可梦系列三十余年开发史的核心命题，从站内一手访谈、杂志扫描与官方专栏中遴选实证文献，梳理为 <b>{{ sum.topics_count }}</b> 个专题考证档案与 <b>{{ sum.eras_count }}</b> 个世代的思想编年史。每条论据均附中英/中日双语原话与段落级深链（<code>§N</code>），并严格区分<b>史料事实</b>、<b>跨文献综合推论</b>与<b>证据边界</b>。</p>
-    <p class="library__lead rl-en" lang="en">Curated research dossiers tracing three decades of Pokémon development across <b>{{ sum.topics_count }}</b> thematic dossiers and a <b>{{ sum.eras_count }}</b>-era intellectual chronology. Every citation anchors to verified primary-source quotes (with original Japanese/English text) and exact <code>§N</code> paragraph links, clearly separating factual records, cross-source synthesis, and evidential boundaries.</p>
-    <p class="library__lead rl-ja" lang="ja">ポケモン開発史30余年の核心的テーマを、一次インタビュー・雑誌スキャン・公式コラムから検証した <b>{{ sum.topics_count }}</b> 本のテーマ考証と <b>{{ sum.eras_count }}</b> 世代の思想編年史として体系化。各論拠に原文引用と段落リンク（<code>§N</code>）を付し、史料事実・総合推論・証拠限界を明確に区分しています。</p>
+    <p class="library__lead rl-zh">围绕宝可梦系列三十余年开发史的具体问题，从站内一手访谈、杂志扫描与官方专栏中选取文献，整理为 <b>{{ sum.topics_count }}</b> 个专题考证档案与 <b>{{ sum.eras_count }}</b> 个阶段的开发编年史。每条引证均附中英/中日双语原话与段落深链（<code>§N</code>），并区分<b>史料事实</b>、<b>跨文献推论</b>与<b>证据边界</b>。</p>
+    <p class="library__lead rl-en" lang="en">Curated research dossiers addressing key questions across three decades of Pokémon development: <b>{{ sum.topics_count }}</b> thematic dossiers and a <b>{{ sum.eras_count }}</b>-stage development chronology. Every citation anchors to verified primary-source quotes (with original Japanese/English text) and exact <code>§N</code> paragraph links, clearly separating primary facts, cross-source synthesis, and evidential boundaries.</p>
+    <p class="library__lead rl-ja" lang="ja">ポケモン開発史30余年の具体的な論点を一次インタビュー・雑誌スキャン・公式コラムから検証した <b>{{ sum.topics_count }}</b> 本のテーマ考証と <b>{{ sum.eras_count }}</b> 段階の開発編年史。各引用に原文と段落リンク（<code>§N</code>）を付し、史料事実・総合推論・証拠限界を区別しています。</p>
     <p class="library__facts">
       <span><b>{{ sum.topics_count }}</b> {{ "个核验专题" | tri: "verified dossiers", "件の考証テーマ" }}</span> ·
       <span class="rl-zh"><b>{{ sum.article_entries_count }}</b> 条一手文献引证（覆盖 <b>{{ sum.unique_articles_count }}</b> 篇独立档案）</span><span class="rl-en" lang="en"><b>{{ sum.article_entries_count }}</b> primary citations (<b>{{ sum.unique_articles_count }}</b> unique documents)</span><span class="rl-ja" lang="ja"><b>{{ sum.article_entries_count }}</b> 件の一次引用（独立文献 <b>{{ sum.unique_articles_count }}</b> 本）</span> ·
@@ -28,24 +28,24 @@ description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双�
     </p>
     <nav class="tp-subnav" aria-label="本页区块与编年史入口" data-aria-en="Page sections and chronology" data-aria-ja="ページ内移動・編年史">
       <a class="tp-subnav__link is-primary" href="#dossiers"><i class="fas fa-book-open" aria-hidden="true"></i> <span class="rl-zh">{{ sum.topics_count }} 个考证专题</span><span class="rl-en" lang="en">{{ sum.topics_count }} Research Dossiers</span><span class="rl-ja" lang="ja">{{ sum.topics_count }} 件のテーマ考証</span></a>
-      <a class="tp-subnav__link tp-subnav__link--accent" href="{{ '/topics/chronology/' | relative_url }}"><i class="fas fa-timeline" aria-hidden="true"></i> {{ "30 年思想编年史（1989–2026）→" | tri: "30-Year Intellectual Chronology (1989–2026) →", "30年開発思想編年史（1989–2026）→" }}</a>
+      <a class="tp-subnav__link tp-subnav__link--accent" href="{{ '/topics/chronology/' | relative_url }}"><i class="fas fa-timeline" aria-hidden="true"></i> {{ "30 年开发编年史（1989–2026）→" | tri: "30-Year Development Chronology (1989–2026) →", "30年開発編年史（1989–2026）→" }}</a>
       <a class="tp-subnav__link" href="#hubs"><i class="fas fa-diagram-project" aria-hidden="true"></i> {{ "跨专题枢纽文献" | tri: "Cross-Topic Anchors", "横断ハブ文献" }}（{{ sum.hub_articles_count }}）</a>
       <a class="tp-subnav__link" href="#concepts"><i class="fas fa-compass" aria-hidden="true"></i> {{ "11 维概念索引" | tri: "11-Facet Concept Atlas", "11軸コンセプト索引" }}（{{ sum.concepts_count }}）</a>
     </nav>
   </header>
 
-  <section class="tp-chrono-callout" aria-label="30年开发思想编年史" data-aria-en="30-Year Intellectual Chronology" data-aria-ja="30年開発思想編年史">
+  <section class="tp-chrono-callout" aria-label="30年开发编年史" data-aria-en="30-Year Development Chronology" data-aria-ja="30年開発編年史">
     <div class="tp-chrono-callout__head">
       <div>
-        <p class="tp-eyebrow">Intellectual Chronology · 1989–2026</p>
-        <h2><a href="{{ '/topics/chronology/' | relative_url }}">{{ "宝可梦 30 年开发思想编年史（九大世代范式演进）" | tri: "30-Year Pokémon Intellectual Chronology (9 Generational Paradigms)", "ポケモン30年開発思想編年史（9つの世代パラダイム変遷）" }}</a></h2>
-        <p class="rl-zh">按硬件约束、哲学范式、系统突破与辩证张力纵向串联从 Game Boy 通信线缆到无缝开放世界的三十年演进脉络，{{ ts.chronology.total_literature }} 处关键转折均锚定一手访谈原话。</p>
-        <p class="rl-en" lang="en">Tracing three decades of hardware constraints, design philosophies, technical breakthroughs, and creative tensions—from Game Boy link cables to seamless open worlds—anchored by {{ ts.chronology.total_literature }} primary interview excerpts.</p>
-        <p class="rl-ja" lang="ja">ゲームボーイの通信ケーブルからシームレスなオープンワールドまで、ハード制約・設計思想・技術革新の30年を縦断整理。{{ ts.chronology.total_literature }} 箇所の転換点を一次インタビュー原文で裏付けています。</p>
+        <p class="tp-eyebrow">Development Chronology · 1989–2026</p>
+        <h2><a href="{{ '/topics/chronology/' | relative_url }}">{{ "宝可梦 30 年开发编年史（1989–2026 九阶段脉络）" | tri: "30-Year Pokémon Development Chronology (9 Stages, 1989–2026)", "ポケモン30年開発編年史（1989–2026・9段階の歩み）" }}</a></h2>
+        <p class="rl-zh">按硬件条件、设计重心、系统变化与开发取舍纵向梳理从 Game Boy 通信线缆到开放世界地图的三十年脉络，{{ ts.chronology.total_literature }} 处节点均附一手访谈原话。</p>
+        <p class="rl-en" lang="en">Tracing three decades of hardware conditions, design focus, system changes, and trade-offs—from Game Boy link cables to open-world maps—anchored by {{ ts.chronology.total_literature }} primary interview excerpts.</p>
+        <p class="rl-ja" lang="ja">ゲームボーイの通信ケーブルからオープンワールドまで、ハード条件・設計の軸・システム変化と開発上の取捨選択を縦断整理。{{ ts.chronology.total_literature }} 箇所の節目を一次インタビュー原文で裏付けています。</p>
       </div>
       <a class="tp-btn tp-btn--primary" href="{{ '/topics/chronology/' | relative_url }}">{{ "阅读完整编年史 →" | tri: "Read Full Chronology →", "編年史を読む →" }}</a>
     </div>
-    <ol class="tp-era-strip" aria-label="九大思想世代快速跳转" data-aria-en="Jump to any of the 9 eras" data-aria-ja="9つの時代へ移動">
+    <ol class="tp-era-strip" aria-label="九阶段快速跳转" data-aria-en="Jump to any of the 9 stages" data-aria-ja="9つの段階へ移動">
       {%- for era in ts.chronology.eras -%}
       {%- assign ei = ti.eras[era.era_id] -%}
       <li>
@@ -112,9 +112,9 @@ description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双�
       <div>
         <p class="tp-eyebrow">Cross-Topic Anchors · {{ "枢纽史料" | tri: "Key Multi-Topic Sources", "横断ハブ史料" }}</p>
         <h2 id="hubs-heading">{{ "跨专题枢纽文献" | tri: "Cross-Topic Anchor Sources", "複数テーマを横断する重要文献" }}</h2>
-        <p class="tp-section__sub rl-zh">同一篇核心访谈往往同时回答了世界观、硬件限制、命名与通信机制等多个维度的命题。以下 {{ ts.hub_articles.size }} 篇文献在多个专题中被交叉引证：</p>
-        <p class="tp-section__sub rl-en" lang="en">Foundational interviews often illuminate hardware constraints, worldbuilding, naming, and connectivity at once. These {{ ts.hub_articles.size }} anchor documents are cross-cited across multiple dossiers:</p>
-        <p class="tp-section__sub rl-ja" lang="ja">重要な一次インタビューは世界観・ハード制約・命名・通信など複数の論点にまたがります。以下 {{ ts.hub_articles.size }} 本は複数テーマで重複引用される中核文献です：</p>
+        <p class="tp-section__sub rl-zh">同一篇访谈常同时涉及舞台设定、硬件限制、命名规则与通信机制等多个问题。以下 {{ ts.hub_articles.size }} 篇文献在多个专题中被交叉引证：</p>
+        <p class="tp-section__sub rl-en" lang="en">Foundational interviews often illuminate regional inspiration, hardware constraints, naming rules, and connectivity at once. These {{ ts.hub_articles.size }} anchor documents are cross-cited across multiple dossiers:</p>
+        <p class="tp-section__sub rl-ja" lang="ja">重要な一次インタビューは舞台設定・ハード制約・命名ルール・通信機能など複数の論点にまたがります。以下 {{ ts.hub_articles.size }} 本は複数テーマで重複引用される中核文献です：</p>
       </div>
     </header>
     <div class="tp-hubs-list">

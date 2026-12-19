@@ -1,8 +1,8 @@
 ---
 layout: topic-detail
-title: "宝可梦集换式卡牌与Creatures造物工艺"
-crumb: "宝可梦集换式卡牌与Creatures造物工艺"
+title: "集换式卡牌开发与 Creatures 制作体系"
+crumb: "集换式卡牌开发与 Creatures 制作体系"
 topic_slug: "pokemon-tcg"
 permalink: /topics/pokemon-tcg/
-description: "宝可梦是如何在《红·绿》尚未发售的 1995 年便超前确立“实体纸牌”媒介战略，并由 Creatures、大山功一与有田满弘从手剪硬纸板与黑白点阵草图起步，锻造出风靡全球的《宝可梦集换式卡牌游戏（PTCG）》的？在长达近三十年的演进中，开发团队又如何一方面坚守基本玩法框架代代相传、一面持续推进卡面物理/数字交互（卡牌e、PTCG Pocket）、高风险博弈规则（TAG TEAM GX）、跨工种研发协作成长以及由玩家自身支撑的官方裁判/主办者赛事共同体？"
+description: "《宝可梦集换式卡牌游戏》在1995至1996年如何从手剪画纸原型与点阵参考图起步确立基础规则？在长期运营中，Creatures 与宝可梦公司又如何兼顾跨代不变的底层玩法、新机制平衡、实体与数字交互及玩家裁判赛事体系？"
 ---

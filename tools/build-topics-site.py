@@ -611,13 +611,14 @@ def main() -> int:
     hub_articles: list[dict] = []
     for item in master.get("cross_topic_shared_articles", []):
         sid = str(item.get("source_id") or "")
-        rec = resolve_post(sid, "", by_id, by_stem, by_slug)
+        durl = str(item.get("docs_url") or "")
+        rec = resolve_post(sid, durl, by_id, by_stem, by_slug)
         if not rec or rec["is_unpublished"]:
             continue
         linked_topics = article_topic_memberships.get(sid, [])
         hub_articles.append({
             "source_id": sid,
-            "title": clean_title(item.get("title") or rec["full_title"]),
+            "title": clean_title(item.get("title") or item.get("source_title") or rec["full_title"]),
             "url": rec["url"],
             "date": rec["date"],
             "outlet": rec["outlet"],
@@ -742,7 +743,7 @@ def main() -> int:
             "id": cid,
             "name": cname,
             "facet": str(c.get("facet") or "design"),
-            "description": str(c.get("description") or "").strip(),
+            "description": str(c.get("description") or c.get("gloss") or "").strip(),
             "aliases": aliases[:6],
             "search_q": search_q,
             "is_broad": cid in BROAD_CONCEPT_IDS,
@@ -860,7 +861,7 @@ def main() -> int:
         "topics_by_slug": topics_by_slug,
         "hub_articles": hub_articles,
         "chronology": {
-            "title": str(chrono_raw.get("title") or "宝可梦30年开发思想史总编年表（1989–2026）"),
+            "title": str(chrono_raw.get("title") or "宝可梦 30 年开发编年史（1989–2026）"),
             "subtitle": str(chrono_raw.get("subtitle") or ""),
             "total_eras": len(compiled_eras),
             "total_literature": chrono_lit_total,

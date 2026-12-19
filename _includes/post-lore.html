@@ -51,7 +51,7 @@
           <a class="lore__topic-pill" href="{{ bt.url | relative_url }}" data-tip="本文作为一手实证文献收录于「{{ bt.title | escape }}」专题{% if bt.segment %}（引证 §{{ bt.segment }}）{% endif %}">{{ bt.title }}{% if bt.segment %} <small>§{{ bt.segment }}</small>{% endif %}</a>
         {%- endfor -%}
         {%- for be in tback.eras -%}
-          <a class="lore__topic-pill lore__topic-pill--era" href="{{ be.url | relative_url }}" data-tip="本文收录于 30 年开发思想编年史 {{ be.era_id }}（{{ be.timeframe }}）">{{ be.era_id }} · {{ be.title }}</a>
+          <a class="lore__topic-pill lore__topic-pill--era" href="{{ be.url | relative_url }}" data-tip="本文收录于 30 年开发编年史 {{ be.era_id }}（{{ be.timeframe }}）">{{ be.era_id }} · {{ be.title }}</a>
         {%- endfor -%}
       </dd>
     </div>

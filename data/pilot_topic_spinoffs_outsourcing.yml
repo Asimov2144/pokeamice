@@ -1,29 +1,29 @@
 version: 1.0.0
 topic_id: concept:spinoffs+outsourcing
 hierarchical_id: spinoffs.outsourcing-and-genre-expansion
-topic_name: 外包开发与旁支玩法扩荒（Spinoffs, Outsourcing & Genre Expansion）
+topic_name: 外部合作开发与衍生作品拓展（Spin-offs, External Studios & Genre Expansion）
 facet: game_design
 sub_facets:
 - spinoff
 - outsourcing
 - mechanics
 - genre_expansion
-core_question: 从初代Game Boy单一维度的回合制JRPG，宝可梦是如何通过与Ambrella、HAL研究所、Genius Sonority、Spike Chunsoft、万代南梦宫、SELECT BUTTON等外部顶级工作室深度合作，成功突破传统游戏类型壁垒，繁衍出涵盖语音模拟、生态摄影、3D策略竞技、Roguelike地牢、硬核街机格斗、乃至生活健康娱乐化的庞大旁支宇宙的？石原恒和与任天堂/The Pokémon Company在长达近三十年的外包监理中，又是如何既彻底放权让外包团队发挥类型专长，又严守“宝可梦生态真实感与伙伴平等”的品牌边界的？
+core_question: 《宝可梦》如何通过与多家外部工作室合作，将衍生作品拓展至语音交互、生态摄影、不可思议迷宫、动作格斗与睡眠记录等不同类型？石原恒和与宝可梦公司在合作中又如何平衡外部团队的类型专长与品牌监修边界？
 topic_boundaries:
   inclusions:
-  - Ambrella（雨伞社）语音与日常交互实验：从《大家的声音！皮卡丘》（Hey You, Pikachu!）首创非服从性VRS语音识别到《宝可梦频道》（Pokémon Channel）伴随式电视生活；
-  - HAL研究所与Marigul技术承托与类型重构：岩田聪一周手写汇编逆向工程解密初代红绿对战代码完成《宝可梦竞技场》N64移植，以及将濒死废案《杰克与魔豆》重铸为《宝可梦快照》（Pokémon Snap）的3年半血泪史；
-  - Genius Sonority的暗黑成人化RPG扩荒：《宝可梦圆形竞技场》（Pokémon Colosseum）欧雷荒漠硬派世界观、盗窃与净化的“暗影宝可梦”系统；
-  - Chunsoft / Spike Chunsoft地牢叙事革命：石原恒和千次《不可思议迷宫》游玩契机、“醒来变成宝可梦”的物种身份倒错、以及富江慎一郎执笔让成年玩家泪崩的Roguelike离别叙事学；
-  - Ambrella极简主义动作实验：《超级宝可梦乱战》（Super Pokémon Rumble）发条玩具世界观与如捏气泡纸般单键割草的极简纯粹快感；
-  - 万代南梦宫格斗动作电竞化：《宝可拳》（Pokkén Tournament）原田胜弘与星野正昭将《铁拳》底层动作与“场地/决斗”双相位切换、专用双手手柄相结合的门槛破壁；
-  - SELECT BUTTON生活娱乐化伴随：《Pokémon Sleep》历时近十年构想与苦战，将“睡眠”转化为全年龄放置娱乐的克制游戏学；
-  - The Pokémon Company（TPC）与任天堂的外包监理哲学：类型专长彻底放权与“无流血、无死亡、生态自洽”品牌红线的动态平衡。
+  - Ambrella 的语音与日常陪伴尝试：N64《大家的声音！皮卡丘》的麦克风语音交互与“非顺从”行为设计，以及 GC《宝可梦频道》结合主机时钟的室内陪伴玩法；
+  - HAL 研究所与 Marigul 的早期 3D 化与摄影玩法开发：岩田聪解析初代《红·绿》对战逻辑协助《宝可梦竞技场》移植，以及《杰克与魔豆》摄影原型改制为《宝可梦快照》的过程；
+  - Genius Sonority 的家用机 3D RPG 尝试：GC《宝可梦圆形竞技场》的欧雷地区设定、17岁主角以及“抢夺”与“净化”暗影宝可梦的机制；
+  - Chunsoft / Spike Chunsoft 的迷宫 RPG 合作：石原恒和游玩《不可思议迷宫》系列的合作契机、“玩家醒来变成宝可梦”的视角设定，以及富江慎一郎兼顾迷宫游戏性的剧本写作；
+  - Ambrella 的轻度动作设计：《超级宝可梦乱战》的“发条玩具宝可梦”设定与双按键简化操作；
+  - 万代南梦宫的 3D 格斗设计：《宝可拳》结合《铁拳》开发经验设计的“场地相位/决斗相位”切换、街机专用手柄与角色成长要素；
+  - SELECT BUTTON 的生活记录应用开发：《Pokémon Sleep》应对“睡眠中零输入”难题的放置玩法设计与避免诱导熬夜的规则限制；
+  - 宝可梦公司（TPC）与任天堂的外部合作监修原则：发挥合作团队既有类型经验与维护宝可梦世界观规范之间的协调。
   exclusions:
-  - 纯同人二创自制MOD及非官方改版游戏；
-  - 非独立完整游戏形态的纯衍生联动APP或简单电子说明书；
-  - 主系列正统正作的内部开发分工（已收录于世代演进专题）；
-  - 街机与实体玩具代工厂纯硬件制造流水线细节。
+  - 民间自制改版（ROM Hack）、同人游戏及非官方 MOD；
+  - 不构成独立游戏产品的纯宣传网页、简易联动小工具或电子说明书；
+  - 主系列正统作品在 GAME FREAK 内部的开发分工（归入世代演进与工作室文化专题）；
+  - 街机框体与实体周边硬件的代工制造与供应链细节。
 articles:
 - source_id: PKMN-1160
   source_title: '[访谈翻译] 糸井重里对话Ambrella社长小泽宗明：《大家的声音！皮卡丘》世界首创声控代表作与“非服从性”生物交互哲学'
@@ -31,274 +31,274 @@ articles:
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/外包传奇/interview-1101-hey-you-pikachu-ambrella-ozawa/
   original_url: https://www.1101.com/nintendo/nin3/index.htm
   publication_date: '1999-01-15'
-  event_date: '1999-01-15'
+  event_date: 1996-1998 (N64《大家的声音！皮卡丘》语音识别交互研发至发售)
   evidence_type: media_interview
   translation_status: complete
   verification_status: verified
-  relevant_section: 麦克风语音识别与非服从性生物哲学篇
+  relevant_section: 麦克风语音交互与“非顺从”行为设计
   verbatim_quote:
     ja: そこが一番こだわった哲学なんです。『目の前にあるキノコのほうが大事だと、ピカチュウが思うこと』。これこそが、生き物としてのリアリティなんです。もしコントローラーのAボタンを押したら必ず前に歩くロボットのような存在なら、それは道具であって相棒ではありません。ピカチュウにはピカチュウ自身の好奇心や都合があるわけです。
     zh: 这正是我们最讲究的哲学。“皮卡丘觉得眼前的蘑菇更重要”，这才是作为生物的真实感。如果做成按下手柄A键就必定往前走的机器人那样的存在，那它就只是工具而不是搭档了。皮卡丘也有皮卡丘自己的好奇心和步调。
-  factual_summary: Ambrella（雨伞社）社长小泽宗明详述世界首款家庭电视语音识别游戏《大家的声音！皮卡丘》（Hey You, Pikachu!）的划时代研发哲学：力排众议打破传统手柄按钮输入，采用麦克风采集儿童声波；更颠覆性地确立了“非服从性”AI逻辑——皮卡丘绝不是对玩家百依百顺的玩具奴隶，它会因为贪吃眼前的蘑菇或被蝴蝶吸引而对玩家的呼唤置若罔闻，正是这种“不听话的留白”塑造了生灵的真实存在感。
-  limitation: ほぼ日早期创社访谈，生动反映了N64外设前沿期外包工作室的先锋探索。
-  next_action: 保持已核验状态。
+  factual_summary: Ambrella 社长小泽宗明在访谈中阐述 N64《大家的声音！皮卡丘》的设计思路：游戏放弃传统按键直接控制角色行动的方式，改用麦克风识别玩家语音；同时刻意加入“皮卡丘觉得眼前的蘑菇更重要而不听指挥”的自主反应，避免将其做成按指令机械行动的工具，以此表现生物的真实感与搭档关系。
+  limitation: 系发售初期的“几乎日刊”对谈，侧重开发理念与交互构想阐述，未披露N64语音识别模块的具体识别率指标与技术规格。
+  next_action: 结合 PKMN-0118 查看 Ambrella 如何在 GC《宝可梦频道》中延续日常陪伴方向的开发。
 - source_id: PKMN-1162
   source_title: '[访谈翻译] ほぼ日经典特稿：N64《宝可梦快照》从摄影废案《杰克与魔豆》到换皮重生的3年半血泪史（岩田聪 × 宫本茂 × 糸井重里 × 现场团队）'
   docs_url: /interviews/1999-04-20-interview-1101-pokemon-snap-jack-and-beanstalk-iwata.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/外包传奇/interview-1101-pokemon-snap-jack-and-beanstalk-iwata/
   original_url: https://www.1101.com/nintendo/nin5/nin5-1.htm
   publication_date: '1999-04-20'
-  event_date: '1999-04-20'
+  event_date: 1995-1999 (摄影原型《杰克与魔豆》研发及改制为N64《宝可梦快照》)
   evidence_type: media_interview
   translation_status: complete
   verification_status: verified
-  relevant_section: 杰克与魔豆原型转型与拍照游戏学诞生篇
+  relevant_section: 《杰克与魔豆》原型转型与拍照玩法设计
   verbatim_quote:
     ja: 作ってる間は進めることで精一杯で、途中はものがよく見えてなかったという状態でしょうか。「写真を撮るゲーム」って一口にいっても、そんなゲームはまだ世の中にないので、どうなるかなんて分からないじゃないですか。「本当にゲームになるのか？」というところから始まって、毎日が手探りでした。
     zh: 在制作的时候，我们光是往前推进就已经拼尽全力了，中途其实是处于一种两眼一抹黑的状态吧。虽说叫“拍照游戏”，但那时候市面上根本没这种游戏，谁知道最后会做成啥样啊。所以我们完全是从“这玩意儿真能做成游戏吗？”开始的，每天都在摸着石头过河。
-  factual_summary: ほぼ日长篇专题完整解密《宝可梦快照》（Pokémon Snap）的逆境重生史：本作底层玩法源自HAL研究所旗下合资公司Marigul历时3年半研发、因缺乏核心吸引力濒临被砍的摄影原型《杰克与魔豆》（Jack and the Beanstalk）；宫本茂与岩田聪敏锐意识到“拍摄无名物体索然无味，但拍摄有生命的宝可梦将引发核爆级兴趣”，毅然推动换皮改造；团队攻克了第一人称轨道运镜、胶卷评分算法与野生宝可梦行为AI，开创了生态摄影这一全新品类。
-  limitation: 一线研发团队在游戏发售初期的复盘，完整记录了废案挽救与类型创立的工业细节。
-  next_action: 保持已核验状态。
+  factual_summary: 开发团队与岩田聪、宫本茂在“几乎日刊”特稿中回顾 N64《宝可梦快照》的制作经过：该项目最初是耗时三年半摸索“拍照能否成立为游戏”的原创原型《杰克与魔豆》，因缺乏明确拍摄对象吸引力而推进困难；此后团队将拍摄对象改为野生宝可梦，围绕轨道移动取景、照片评分与宝可梦生态反应完成改制。
+  limitation: 系游戏发售初期的开发团队群访，聚焦原型改制过程与现场试错感受，未涉及具体立项预算与后期市场销量数据。
+  next_action: 搭配 PKMN-0637 了解岩田聪与 HAL 研究所在 N64 时期参与的另一项核心技术协作《宝可梦竞技场》。
 - source_id: PKMN-0637
   source_title: '[访谈翻译] 社长问《宝可梦 心金·魂银》第3章：岩田聪亲述当年为《金·银》写压缩代码救场与一周移植宝可梦竞技场'
   docs_url: /interviews/2009-09-04-interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-hgss-chapter-3-iwata-compression-stadium/
   original_url: https://www.nintendo.co.jp/ds/interview/ipkj/vol1/index3.html
   publication_date: '2009-09-04'
-  event_date: '2009-09-04'
+  event_date: 1998-1999 (N64《宝可梦竞技场》对战逻辑解析移植与《金·银》压缩协助回顾)
   evidence_type: official_interview
   translation_status: complete
   verification_status: verified
-  relevant_section: 宝可梦竞技场代码逆向工程移植篇
+  relevant_section: 《宝可梦竞技场》对战代码解析与移植
   verbatim_quote:
     ja: はい（笑）。ＮＩＮＴＥＮＤＯ６４で『ポケモンスタジアム』を出すことになって、まず『赤・緑』のバトルのロジックを解析して、宮本（茂）さんたちのチームに渡さなきゃいけないんですけど、当然のことながら仕様書なんかありませんでしたから・・・。
     zh: 是的（笑）。决定在NINTENDO 64上推出《宝可梦竞技场》后，首先必须解析《红·绿》的对战逻辑，然后交给宫本（茂）先生的团队，但理所当然的，并没有规格说明书……。
-  factual_summary: 任天堂社长岩田聪亲历复盘HAL研究所在宝可梦早期3D化进程中的绝密功绩：在1998年开发《宝可梦竞技场》（Pokémon Stadium）时，面对Game Freak仅有4名程序员且无任何正式规格说明书的窘境，岩田聪凭借天神级的汇编功底，在短短一周之内彻底逆向工程解析了初代《红·绿》复杂的底层战斗判定算法与数据结构，并将其成功移植给N64多边形开发团队，开创了宝可梦在主机大屏幕上全3D竞技的辉煌时代。
-  limitation: 官方高层历史回顾访谈，聚焦任天堂与外部核心技术伙伴的救火协同。
-  next_action: 保持已核验状态。
+  factual_summary: 岩田聪在《社长问》中回顾1998年前后协助开发 N64《宝可梦竞技场》的经历：由于初代《红·绿》开发时并未留下现成的战斗规格说明书，岩田聪直接阅读《红·绿》底层程序代码，在约一周时间内解析出完整的对战判定逻辑并移交宫本茂团队，使掌机对战规则得以准确还原至家用机 3D 环境中。
+  limitation: 系十余年后任天堂官方《社长问》中的口述追述，仅简要概括代码解析过程，未展开具体的程序结构与移植技术细节。
+  next_action: 与 PKMN-1162 并读，对照 HAL 研究所及相关团队在 N64 时代的技术移植与衍生新玩法开发。
 - source_id: PKMN-0118
   source_title: N.O.M 2003年8月号：GC《宝可梦频道》开发访谈——石原恒和、小泽、松村
   docs_url: /interviews/2003-08-01-interview-nom-2003-pokemon-channel-staff.html
   site_url: https://docs.pokeamice.com/访谈翻译/官方档案/interview-nom-2003-pokemon-channel-staff/
   original_url: https://www.nintendo.co.jp/nom/0308/p_inter/index.html
   publication_date: '2003-08-01'
-  event_date: '2003-08-01'
+  event_date: 2002-2003 (GC《宝可梦频道》企划开发至2003年夏发售)
   evidence_type: official_web_magazine
   translation_status: complete
   verification_status: verified
-  relevant_section: 电视伴随体验与同室生活日常篇
+  relevant_section: 电视观看体验与室内日常交流设计
   verbatim_quote:
     ja: まずポケモンのゲームとしては、これがニンテンドーゲームキューブ（以下：GC）で出るはじめてのソフトだということですね。NINTEND64からGCにハードが移って、そこで一体なにが出来るのか、という部分からのスタートでした。これはまずプレイヤーがいて、テレビのなかにテレビがあって、それを一緒に観るピカチュウがいる。そのなかでコミュニケーションしていくというゲームなんです。
     zh: 首先，作为宝可梦的游戏，这是第一款在任天堂GameCube（以下简称GC）上推出的软件。硬件从NINTENDO64转移到GC，我们就是从“在那里究竟能做出什么”这一点出发的。这个游戏首先是玩家在那里，电视里还有一台电视，还有一只皮卡丘和你一起看它。玩家就在其中进行交流。
-  factual_summary: 石原恒和与Ambrella小泽宗明、松村等主创详述NGC名作《宝可梦频道》（Pokémon Channel）的“反通关”日常哲学：打破所有传统打怪升级框架，开创“在电视里的电视机前与皮卡丘并肩看节目”的极致慢节奏陪伴；游戏与NGC内部真实时钟联动，皮卡丘会在不同时间打瞌睡、做体操、看特摄剧，并根据玩家换台做出喜怒哀乐的微表情，将外包探索推向了“电子室内宠物”的治愈极境。
-  limitation: 任天堂官方网络杂志访谈，展现了早期外包作品对客厅生活陪伴维度的极端实验。
-  next_action: 保持已核验状态。
+  factual_summary: 石原恒和与 Ambrella 主创小泽、松村在《N.O.M》访谈中介绍首款登陆 GameCube 的宝可梦软件《宝可梦频道》：团队从新硬件能实现何种不同体验出发，设计了“电视画面中还有一台电视，玩家与皮卡丘一起看节目并交流”的核心框架，结合主机实时时钟呈现不同时段的节目内容与皮卡丘的日常反应。
+  limitation: 系任天堂官方网络杂志发售期宣传访谈，侧重玩法概念介绍，未涉及玩家长期游玩的留存反馈与后续市场评价。
+  next_action: 对照同年稍晚发售的 PKMN-0119，比较同在 GameCube 平台上日常陪伴与少年向 3D RPG 两种截然不同的衍生方向。
 - source_id: PKMN-0119
   source_title: N.O.M 2003年11月号：Genius Sonority谈《宝可梦圆形竞技场》开发
   docs_url: /interviews/2003-11-01-interview-nom-2003-pokemon-colosseum-staff.html
   site_url: https://docs.pokeamice.com/访谈翻译/官方档案/interview-nom-2003-pokemon-colosseum-staff/
   original_url: https://www.nintendo.co.jp/nom/0311/soft/interv.html
   publication_date: '2003-11-01'
-  event_date: '2003-11-01'
+  event_date: 2002-2003 (GC《宝可梦圆形竞技场》企划开发至2003年秋发售)
   evidence_type: official_web_magazine
   translation_status: complete
   verification_status: verified
-  relevant_section: 暗影宝可梦与抢夺伦理篇
+  relevant_section: 年长主角设定、抢夺机制与暗影宝可梦
   verbatim_quote:
     ja: これまでのポケモンの世界とはちょっと違う、少し背伸びしたストーリーを作りたいなというのがあって。だから主人公の年齢も17歳くらいで、服の色もややダークというか、少しお兄さんというか。内容的にも、"スナッチ"という要素が入ってきますから、いままでのポケモンワールドのイメージとはちょっと違うかもしれません。
     zh: 我一直想做一个和以往的宝可梦世界稍有不同的、稍微成熟一点的故事。所以主角的年龄也定在17岁左右，衣服颜色也偏暗一些，或者说更像大哥哥一些。内容上也会加入“抢夺”这个要素，所以或许和以往宝可梦世界的印象有些不同。
-  factual_summary: 由《勇者斗恶龙》主程序员山名学创立的Genius Sonority团队复盘《宝可梦圆形竞技场》（Pokémon Colosseum）的暗黑硬派美学：受命打造宝可梦首部家用机全3D大型RPG，团队大胆将舞台设在缺乏野生草丛的欧雷荒漠；开创主系列被列为绝对禁忌的“从他人手中抢夺宝可梦（Snatch）”机制，并通过关闭心灵的“暗影宝可梦（Dark Pokémon）”与战斗中的“净化（Relive）”系统，构筑了直击成年玩家的灰色道德冲突与救赎物语。
-  limitation: 展示了外包团队如何在得到石原恒和授权后，突破正统作儿童友好桎梏、涉足暗黑犯罪题材。
-  next_action: 保持已核验状态。
+  factual_summary: Genius Sonority 开发团队在《N.O.M》访谈中说明 GC《宝可梦圆形竞技场》的差异化定位：为打造比以往更偏成熟风格的家用机故事，团队将主角设定为约17岁、服装色调偏暗的青年，以荒漠化的欧雷地区为舞台，并引入从反派手中“抢夺（Snatch）”被封闭心灵的“暗影宝可梦”再加以净化的核心机制。
+  limitation: 系发售同期的官方杂志专访，主要介绍设定初衷与新机制概貌，未具体披露宝可梦公司对“抢夺他人宝可梦”设定的内部监修尺度细节。
+  next_action: 结合 PKMN-1158 观察后续外部工作室如何在另一硬核类型（街机 3D 格斗）中拓展偏年长向的对战体验。
 - source_id: PKMN-0664
   source_title: '[访谈翻译] 社长问《宝可梦不可思议迷宫 极大之门与∞迷宫》第1章：不可思议的组合（石原恒和千次游玩之缘与醒来变成宝可梦的原点）'
   docs_url: /interviews/2012-11-22-interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-gates-to-infinity-chapter-1-impossible-combination/
   original_url: https://www.nintendo.co.jp/3ds/interview/apdj/vol1/index.html
   publication_date: '2012-11-22'
-  event_date: '2012-11-22'
+  event_date: 2004-2012 (《宝可梦不可思议迷宫》初代立项渊源回顾至3DS新作发售)
   evidence_type: official_interview
   translation_status: complete
   verification_status: verified
-  relevant_section: 千次迷宫相遇与变成宝可梦原点篇
+  relevant_section: 千次游玩契机与“玩家变成宝可梦”设定原点
   verbatim_quote:
     ja: 当時、「１０００回遊べるゲーム」というキャッチコピーでしたけど、僕も本当に１０００回は遊んだんです。それで『ポケモン』をつくるようになって、「いつか『不思議のダンジョン』シリーズと『ポケモン』が結びつくゲームをつくりたいなぁ」と考えていたところに誕生したのが、『ポケモン不思議のダンジョン』です。
     zh: 当年那款游戏的宣传语叫“可以玩1000次的游戏”，而我自己是真的扎扎实实地玩了超过1000次。后来我开始投身制作《宝可梦》，心里就一直琢磨着：“总有一天，好想做一款把《不可思议迷宫》系列与《宝可梦》结合在一起的游戏啊。”在这样的心愿推动下最终诞生的，就是《宝可梦不可思议迷宫》。
-  factual_summary: 石原恒和与Spike Chunsoft长畑成一郎、富江慎一郎详述《宝可梦不可思议迷宫》的创生契机：源于石原恒和对Chunsoft名作《特鲁尼克大冒险》沉迷逾千次的骨灰级玩家热情；两家工作室面对“Rogue类硬核随机机制”与“宝可梦全年龄亲和力”的巨大鸿沟，由富江慎一郎提出石破天惊的核心创意——“让玩家在某一天醒来，发现自己变成了宝可梦”，一举打破人类对宝可梦的客体支配，奠定了整个救助队/探险队系列的叙事地基。
-  limitation: 任天堂官方社长对谈，系统回顾了宝可梦史上最成功旁支系列的立项机缘。
-  next_action: 保持已核验状态。
+  factual_summary: 石原恒和与 Spike Chunsoft 长畑成一郎、富江慎一郎在《社长问》中回顾《宝可梦不可思议迷宫》系列的诞生契机：石原曾游玩《特鲁尼克大冒险》逾千次，一直希望将《不可思议迷宫》与《宝可梦》结合；针对随机迷宫玩法如何融入宝可梦世界的问题，开发方提出“玩家某天醒来发现自己变成了宝可梦”的开篇设定，确立了该系列以宝可梦自身视角展开冒险的框架。
+  limitation: 系3DS《极大之门与∞迷宫》发售期的官方对谈，对初代立项经过属事后概括回顾，未详述早期原型阶段的规则调整记录。
+  next_action: 衔接 PKMN-1159 阅读编剧富江慎一郎关于如何在随机迷宫框架下编写剧本的个人访谈。
 - source_id: PKMN-1159
   source_title: Seafoam Gaming 2022：Spike Chunsoft 富江慎一郎访谈
   docs_url: /interviews/2022-04-17-interview-seafoam-gaming-pokemon-mystery-dungeon-tomie-yamamoto.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-seafoam-gaming-pokemon-mystery-dungeon-tomie-yamamoto/
   original_url: https://seafoamgaming.com/2022/04/17/interview-with-shinichiro-tomie-from-spike-chunsoft/
   publication_date: '2022-04-17'
-  event_date: '2022-04-17'
+  event_date: 2005-2022 (富江慎一郎回顾《宝可梦不可思议迷宫》系列剧本写作经验)
   evidence_type: media_interview
   translation_status: complete
   verification_status: verified
-  relevant_section: 剧本与数值博弈平衡及离别叙事篇
+  relevant_section: 迷宫游戏性与剧本叙事的平衡原则
   verbatim_quote:
     ja: 'ST A5: とても独特なデザインだと思います。ライターの視点で言うと、ゲーム性がとても大切なものなので、それを壊さないようなシナリオを書くことを心がけています。'
     zh: ST A5：我认为这是非常独特的设计。从编剧的角度来说，游戏性是非常重要的东西，所以我注意编写不会破坏它的剧本。
-  factual_summary: Seafoam Gaming 对 Spike Chunsoft《不可思议迷宫》资深编剧富江慎一郎的长篇专访（并转达了当年程序员山本的一句问候）：富江回顾自己在 Tecmo 及 Chunsoft 的早期经历、《风来的西林》创作积累，以及撰写《宝可梦不可思议迷宫》系列剧本与角色刻画的心得——强调剧情必须服务并紧贴 Roguelike 迷宫探索体验，避免脚本凌驾于游戏性之上。
-  limitation: 海外游戏媒体对外包功勋编剧的深度长访，披露了大量此前未公开的剧作心路。
-  next_action: 保持已核验状态。
+  factual_summary: Spike Chunsoft 资深编剧富江慎一郎在 Seafoam Gaming 专访中回顾其从《风来的西林》到《宝可梦不可思议迷宫》系列的写作经历：他强调《不可思议迷宫》的核心在于随机迷宫探索的游戏性，因此编剧在塑造搭档情感与剧情高潮时，必须注意不破坏底层游玩节奏与机制体验。
+  limitation: 系海外游戏媒体的书面问答访谈，篇幅精炼，主要谈及编剧创作原则而未逐作拆解各代结局大纲的修改过程。
+  next_action: 回看 PKMN-0664 对照出品人石原恒和与导演长畑成一郎对同一系列立项原点的叙述。
 - source_id: PKMN-0645
   source_title: '[访谈翻译] 社长问《超级宝可梦乱战》第1章：“连我家太太也着迷”（发条玩具设定、捏气泡纸般的爽快感与周末潜行数值大调整）'
   docs_url: /interviews/2011-08-04-interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-iwata-asks-super-pokemon-rumble-chapter-1-even-my-wife/
   original_url: https://www.nintendo.co.jp/3ds/interview/accj/vol1/index.html
   publication_date: '2011-08-04'
-  event_date: '2011-08-04'
+  event_date: 2009-2011 (WiiWare初代《宝可梦乱战》设定创立至3DS《超级宝可梦乱战》开发)
   evidence_type: official_interview
   translation_status: complete
   verification_status: verified
-  relevant_section: 发条玩具世界观与极简割草手感篇
+  relevant_section: “发条玩具宝可梦”设定与简化动作手感
   verbatim_quote:
     ja: そうです。でも、Wiiウェアで『乱戦！ポケモンスクランブル』をつくるときに、「ネジで動くおもちゃのポケモン」という新しい設定が生まれて、それで実現できたわけなんですけど、その結果、万人が触って遊べるものができたと感じました。
     zh: 完全正确！然而在筹划WiiWare版《乱战！宝可梦乱战》时，团队灵光乍现提炼出了“由发条上链驱动的玩具宝可梦”这一颠覆性的世界观设定，这一道死结瞬间迎刃而解！而最终呈现出来的成果，让我发自肺腑地确信：这真的是一款全世界男女老少人人都能上手即玩的奇迹之作！
-  factual_summary: 2011年8月任天堂《社长问》特别企划中，岩田聪专访石原恒和与 Ambrella（雨伞社）核心主创小泽达雄、松村直树，揭秘 3DS《超级宝可梦乱战》的极简主义设计思路：通过原创“发条玩具宝可梦”世界观与移动+双按键极简操作去除复杂上手门槛，追求宛如“捏气泡纸”般纯粹本能的触觉爽快感，让平时不碰动作游戏的石原太太也爱不释手。
-  limitation: 社长问3DS时代官方访谈，记录了Ambrella在外包动作游戏手感微调上的执着。
-  next_action: 保持已核验状态。
+  factual_summary: 岩田聪在《社长问》中访谈石原恒和与 Ambrella 主创小泽达雄、松村直树，回顾《宝可梦乱战》系列的构思：团队在筹划 WiiWare 初代时提出“靠发条驱动的玩具宝可梦”这一设定，借此化解了宝可梦群体混战碰撞的世界观违和感，并采用方向移动加双按键的简化操作，追求像“捏气泡纸”一样直观轻松的动作手感，吸引平时较少接触动作游戏的轻度玩家。
+  limitation: 系3DS版发售期的官方宣传访谈，聚焦设定巧思与上手门槛调优，未涉及后期关卡重复度等玩家评测议题。
+  next_action: 对比 PKMN-1158 查看同样面向即时动作领域、但针对街机格斗深度设计的《宝可拳》方案。
 - source_id: PKMN-1158
   source_title: 4Gamer.net 2015：宝可拳试玩与原田胜弘、星野正昭访谈
   docs_url: /interviews/2015-02-16-interview-4gamer-pokken-tournament-harada-hoshino.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-4gamer-pokken-tournament-harada-hoshino/
   original_url: https://www.4gamer.net/games/271/G027121/20150216076/
   publication_date: '2015-02-16'
-  event_date: '2015-02-16'
+  event_date: 2013-2015 (街机版《宝可拳》企划研发至2015年初场测期)
   evidence_type: media_interview
   translation_status: complete
   verification_status: verified
-  relevant_section: 场地决斗双相位与专用双手手柄设计篇
+  relevant_section: 场地/决斗双相位切换、专用手柄与成长要素
   verbatim_quote:
     ja: あと，ポケモンのスピンオフ作品は幾つかありますが，原作のような成長要素を備えたものって実は珍しいんです。そういう意味では，これもポケモンファンのために入れた要素だったりします。
     zh: 另外，宝可梦的衍生作品虽然有几款，但具备原作那样成长要素的其实很少见。从这个意义上说，这也是为宝可梦粉丝加入的要素。
-  factual_summary: 万代南梦宫《铁拳》王牌制作人原田胜弘与星野正昭深度剖析《宝可拳》（Pokkén Tournament）如何攻克“格斗游戏门槛过高”与“宝可梦全年龄受众”的世纪难题：独创“远距离全方位游走（场地相位）”与“近距离硬核攻防猜拳（决斗相位）”的无缝切换系统；在街机框体上破天荒废弃摇杆、量身定制双手手柄；并在街机对战中兼顾微成长数值与段位匹配，实现了硬核格斗机制与宝可梦粉丝文化的平衡。
-  limitation: 街机场测阶段4Gamer对万代核心制作人的深度专访，具有极高的格斗动作设计学价值。
-  next_action: 保持已核验状态。
+  factual_summary: 万代南梦宫制作人原田胜弘与星野正昭在 4Gamer 访谈中说明街机版《宝可拳》的设计方案：为降低传统格斗游戏的搓招与摇杆门槛，游戏结合全方位移动的“场地相位”与近身攻防的“决斗相位”切换机制，并为街机框体专门配备双手握持手柄而非传统摇杆；同时在衍生格斗玩法中保留了贴近原作粉丝习惯的角色成长要素。
+  limitation: 系街机场测阶段媒体访谈，主要反映上线前的系统设计意图，未涵盖家用机移植版及后续电竞赛事阶段的平衡调整。
+  next_action: 对照 PKMN-0645，比较宝可梦动作衍生作品在轻度大众化与街机格斗竞技化两端的不同取舍。
 - source_id: PKMN-1164
   source_title: '[访谈翻译] Fami通独家特稿 宇都宫崇人 × SELECT BUTTON：历经5年半构想与4年半苦战，《Pokémon Sleep》如何实现“绝不让人沉迷”的克制游戏学与生活陪伴'
   docs_url: /interviews/2024-11-15-interview-famitsu-pokemon-sleep-utsunomiya-select-button.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/外包传奇/interview-famitsu-pokemon-sleep-utsunomiya-select-button/
   original_url: https://www.famitsu.com/article/202411/23904
   publication_date: '2024-11-15'
-  event_date: '2024-11-15'
+  event_date: 2014-2024 (《Pokémon Sleep》历经5年半构想与4年半开发至上线一周年复盘)
   evidence_type: media_interview
   translation_status: complete
   verification_status: verified
-  relevant_section: 无输入睡眠转化与克制生活游戏学篇
+  relevant_section: “睡眠中零输入”难题与克制型放置玩法设计
   verbatim_quote:
     ja: 最初は、睡眠をテーマにした何かいいアイディアはないか、というご相談だったのですが、考えてみると睡眠とゲームを組み合わせるのはものすごく難しかったのです。ゲームって何かしらプレイヤーが画面を触ったり考えたりするインプットがあって、それに対してゲーム側から何らかのアウトプットがあることで成立するものじゃないですか。でも睡眠中はプレイヤーからのインプットが一切ない。
     zh: 一开始宇都宫先生来找我们，是问“以睡眠为主题，有没有什么好点子？”但仔细一琢磨，要把睡眠和游戏结合起来真的超级难。毕竟游戏这东西，得玩家去点屏幕、去思考，有某种“输入”，然后游戏再给你一个“输出”，这样才成立嘛。但人睡觉的时候，玩家是给不出任何输入的呀。
-  factual_summary: 2024年11月 Fami通专访中，TPC 首席运营官宇都宫崇人与开发主力 SELECT BUTTON 三位创始人（CEO 中畑虎也、CTO 宫川佳祐、CCO 冢田拓实）全景复盘《Pokémon Sleep》历时多年的制作历程：团队将“睡眠中玩家零输入”的困境与放置类游戏设计经验结合，坚守不惩罚熬夜或诱导兴奋作息的克制底线，通过加速度计与声音传感记录在清晨呈现各类睡姿，实现日常健康陪伴。
-  limitation: 游戏运营一周年Fami通万字特写，详述了移动互联网时代TPC对外包新锐的孵化与监理哲学。
-  next_action: 保持已核验状态。
+  factual_summary: TPC 首席运营官宇都宫崇人与 SELECT BUTTON 三位创始人（中畑虎也、宫川佳祐、冢田拓实）在 Fami通专访中回顾《Pokémon Sleep》的开发过程：针对“玩家在睡眠期间没有任何操作输入”的难题，团队结合放置类游戏经验，将重点放在次日清晨查看宝可梦睡姿的收集反馈上，并坚持不设置迫使玩家熬夜或打断睡眠的惩罚机制。
+  limitation: 系上线一周年节点的官方与开发方联合专访，侧重核心理念与早期构想攻坚，未披露传感器睡眠分期算法的具体技术误差范围。
+  next_action: 回看 PKMN-1160 与 PKMN-0118，梳理宝可梦衍生作品从客厅陪伴到日常作息记录的长期演进脉络。
 cross_relations:
 - relation_id: REL-SPINOFF-001
   relation_type: causal_complement
-  shared_subject: 非服从性生物交互与客厅日常陪伴的进阶演化：从麦克风喊话到“电视里看电视”
+  shared_subject: Ambrella 从语音互动到客厅电视陪伴的日常化交互探索
   source_a: PKMN-1160
   source_b: PKMN-0118
-  evidence_a: 小泽宗明在《大家的声音！皮卡丘》中确立“皮卡丘不听话的留白”才是真实生物感与深层爱意的来源（PKMN-1160）。
-  evidence_b: 石原恒和与小泽宗明在《宝可梦频道》中借助GameCube算力，构筑玩家在客厅与皮卡丘并排坐在沙发上看电视的极致慢节奏陪伴（PKMN-0118）。
-  relation_explanation: Ambrella通过两款GC/N64划时代实验作，彻底颠覆了“宝可梦必须被关在精灵球里随时听候对战差遣”的传统从属逻辑。在《大家的声音！皮卡丘》中，通过语音识别与“偶尔不听话”确立皮卡丘作为独立有血有肉生灵的主体性；在《宝可梦频道》中更进一步，连外界探险与战斗任务也全盘卸除，将全部游戏性收敛至“同一个屋檐下生活”。二者构成了旁支游戏中对“伙伴日常感”探索的连续阶梯。
-  interpretation: 证明宝可梦旁支作品从一开始就承载着主系列JRPG无法实现的“前沿交互实验”功能，以“反功能主义”的陪伴感确立了生命真实性。
+  evidence_a: 小泽宗明在《大家的声音！皮卡丘》中采用麦克风语音输入，并设计皮卡丘因关注眼前蘑菇而不听指令的自主反应（PKMN-1160）。
+  evidence_b: 石原恒和与 Ambrella 团队在《宝可梦频道》中围绕主机实时时钟，设计玩家与皮卡丘共同观看电视节目的室内日常互动（PKMN-0118）。
+  relation_explanation: 两篇访谈来自同一外部开发商 Ambrella 在 N64 与 GameCube 两代主机上的连续尝试：前者通过语音识别与“不完全服从”建立皮卡丘作为独立生物的相处感，后者则进一步剥离冒险与对战任务，将互动场景集中于日常起居与看电视陪伴。
+  interpretation: 说明早期衍生作品承担了主系列回合制 RPG 难以容纳的交互试验职能，尝试以日常共处而非胜负养成来表现人与宝可梦的关系。
   confidence: high
   verification_status: verified
-  limitations: 来自同一外包工作室Ambrella的连续两代研发复盘，完整印证了交互哲学的内在继承性。
+  limitations: 两份材料均围绕皮卡丘单角色互动作品展开，适用范围集中于早期家用机轻度陪伴品类。
   reader_path: step_2_to_step_3
 - relation_id: REL-SPINOFF-002
   relation_type: structural_contrast
-  shared_subject: 从冰冷汇编代码移植到摄影游戏学重构：HAL研究所的技术破局双轨
+  shared_subject: HAL 研究所体系在 N64 时代的对战代码移植与生态摄影玩法改制
   source_a: PKMN-0637
   source_b: PKMN-1162
-  evidence_a: 岩田聪亲述在没有规格说明书的绝境下一周逆向工程解析初代红绿汇编代码，成功在N64上搭建全3D宝可梦竞技场模型对战（PKMN-0637）。
-  evidence_b: 宫本茂与岩田聪将濒临废案的摄影原型《杰克与魔豆》与宝可梦生态深度融合，3年半苦战开拓出全球首款“第一人称生态快照”游戏（PKMN-1162）。
-  relation_explanation: HAL研究所在N64时代承担了宝可梦从2D向3D跃迁的关键外包救火重任。在《宝可梦竞技场》中，岩田聪以惊人的程序员底功攻克了“忠实还原主系列复杂战斗公式并完成全3D多边形化”的工程奇迹；而在《宝可梦快照》中，团队完全跳出战斗框架，将镜头作为玩家唯一的交互武器，记录野生宝可梦在自然生态下的捕食、嬉戏与求偶。一硬一软、一战一摄，展现了同一外包工坊在主干技术承托与旁支玩法扩荒上的双重维度。
-  interpretation: 确立了宝可梦3D化早期的双重范式转移——既有以竞技场为代表的“战斗视觉化增强”，更有以快照为代表的“生态交互化重塑”。
+  evidence_a: 岩田聪在缺乏规格说明书的情况下，用约一周时间解析初代《红·绿》程序中的对战逻辑，协助宫本茂团队在 N64《宝可梦竞技场》还原 3D 对战（PKMN-0637）。
+  evidence_b: 岩田聪、宫本茂与开发团队将耗时三年半摸索的摄影原型《杰克与魔豆》改制为拍摄野生宝可梦生态的《宝可梦快照》（PKMN-1162）。
+  relation_explanation: 两则史料分别记录了 HAL 研究所及相关团队在宝可梦首次迈向 N64 3D 平台时的两类工作：《宝可梦竞技场》侧重准确解析并移植掌机底层战斗逻辑，《宝可梦快照》则跳出对战框架，将原有摄影玩法原型与宝可梦生态表现结合。
+  interpretation: 可见早期外部技术伙伴既在工程层面支撑了主系列对战向家用机 3D 画面的延伸，也通过导入外部原型拓展了非战斗类的观察摄影玩法。
   confidence: high
   verification_status: verified
-  limitations: 两份史料分别来自官方社长访谈与ほぼ日特稿，时间跨度十余年，但由岩田聪核心技术线索严密串联。
+  limitations: PKMN-0637 为十余年后的简要口述追忆，PKMN-1162 为发售初期团队群访，两者记录详略程度不同。
   reader_path: step_1_to_step_2
 - relation_id: REL-SPINOFF-003
   relation_type: synergistic_evolution
-  shared_subject: “醒来变成宝可梦”的视角倒错与Roguelike随机机制的催泪叙事升华
+  shared_subject: 《宝可梦不可思议迷宫》“变成宝可梦”的开篇设定与迷宫叙事平衡
   source_a: PKMN-0664
   source_b: PKMN-1159
-  evidence_a: 石原恒和回忆自己沉迷《不可思议迷宫》上千次，与长畑成一郎一拍即合敲定“人类变成宝可梦”的核心原点（PKMN-0664）。
-  evidence_b: 首席编剧富江慎一郎详述如何在不破坏底层高难度Roguelike数值平衡的前提下，借助伙伴誓约与必定来临的“时空离别”让全网成年玩家泪崩（PKMN-1159）。
-  relation_explanation: 《宝可梦不可思议迷宫》系列成功开辟了旁支作品中最具独立灵魂的叙事高峰。在第一步中，石原恒和与Chunsoft大胆打破主系列“训练家捕捉宝可梦”的绝对上帝视角，让玩家自身转生为宝可梦，从“支配者”变为“局内生灵”；在第二步中，富江慎一郎为原本被视为硬核、冷酷、不断死亡重开的Roguelike随机地牢，注入了深沉的命运悲剧性——玩家与搭档共同建立营地、拯救世界，却在结局不得不面对抹去存在、回到人类世界的离别创伤。机制的冷峻与情感的炙热达成了不可思议的化学反应。
-  interpretation: 证明了类型跨界绝非简单的IP换皮，而是通过世界观视角的本质置换（人变成宝可梦），使既有硬核玩法焕发出超越母体的文学情感深度。
+  evidence_a: 石原恒和因个人长期喜爱《不可思议迷宫》促成与 Chunsoft 合作，并确立“玩家醒来变成宝可梦”的核心设定（PKMN-0664）。
+  evidence_b: 系列编剧富江慎一郎强调在编写剧情与搭档互动时，必须以不破坏随机迷宫探索的游戏性为前提（PKMN-1159）。
+  relation_explanation: PKMN-0664 说明了跨公司合作的缘起以及将玩家身份由“人类训练家”转换为“宝可梦自身”的切入点；PKMN-1159 则从剧本实操角度补充了如何在硬核随机迷宫循环中嵌入角色故事而不喧宾夺主。
+  interpretation: 该系列的长期延续既依托 Chunsoft 成熟的随机迷宫机制，也得益于“人类变为宝可梦”这一视角转换使剧情表达与迷宫探索形成了互补。
   confidence: high
   verification_status: verified
-  limitations: 涵盖出品人石原恒和与核心编剧富江慎一郎的双重视角，史料自洽度极高。
+  limitations: 两篇访谈相隔近十年，分别侧重立项源起与编剧个人心得，未涵盖迷宫数值平衡团队的具体调优记录。
   reader_path: step_3_to_step_4
 - relation_id: REL-SPINOFF-004
   relation_type: thematic_deepening
-  shared_subject: 成年硬核玩家视角的战斗重塑：欧雷荒漠暗黑RPG与格斗街机电竞的双重硬派探索
+  shared_subject: 外部团队面向偏年长与核心玩家群体的世界观及动作格斗拓展
   source_a: PKMN-0119
   source_b: PKMN-1158
-  evidence_a: 山名学在《宝可梦圆形竞技场》中设计成年硬汉主角、荒凉废土世界观以及违背主系列伦理的“抢夺（Snatch）暗影宝可梦并净化”的禁忌系统（PKMN-0119）。
-  evidence_b: 原田胜弘与星野正昭将《铁拳》底层动作骨骼与街机手柄结合，通过“场地相/决斗相”无缝切换将宝可梦推向全3D即时格斗电竞巅峰（PKMN-1158）。
-  relation_explanation: 两部作品分别在主机JRPG和街机格斗领域，代表了宝可梦旁支对外包硬核团队“最彻底的类型放权”。Genius Sonority由《勇者斗恶龙》资深团队组成，在任天堂NGC上反常态地构筑了一个充斥着机车党、偷窃犯与基因暗影改造的黑暗末世欧雷地区，主角甚至被设定为从反派组织叛逃的冷面硬汉；万代南梦宫则由《铁拳》原班人马操刀，将回合制彻底粉碎为拳拳到肉的帧数判定动作对决，并由销售部门量身定做双手专用手柄降低街机门槛。
-  interpretation: 展现了宝可梦作为超级IP在面对青少年与成年硬核玩家时的大胆类型下潜——敢于在旁支作品中涉足“黑暗犯罪救赎”与“即时硬核格斗”，拓宽了品牌的包容力边界。
+  evidence_a: Genius Sonority 在《宝可梦圆形竞技场》中采用17岁主角与欧雷地区设定，并引入“抢夺”与净化暗影宝可梦的机制（PKMN-0119）。
+  evidence_b: 万代南梦宫《铁拳》团队在《宝可拳》中设计“场地/决斗”双相位切换、街机专用双手手柄与成长要素（PKMN-1158）。
+  relation_explanation: 两部作品分别由具有传统 RPG 与 3D 格斗专长的外部团队操刀：Genius Sonority 在单机 RPG 叙事上尝试了比主系列更偏青年向的主角与冲突设定，万代南梦宫则在即时格斗领域用双相位机制与定制手柄兼顾格斗博弈和大众上手门槛。
+  interpretation: 反映出宝可梦公司在衍生作品中允许具备特定类型经验的外部工作室探索更成熟的叙事基调或即时对抗玩法，同时通过净化或成长等设计保持与品牌特征的衔接。
   confidence: high
   verification_status: verified
-  limitations: 跨越NGC单机时代与现代街机电竞时代，展现了不同历史阶段外包硬派化尝试的共性。
+  limitations: 两作分属2003年家用机RPG与2015年街机格斗，时代背景与目标硬件差异较大，仅在受众拓展方向上构成对照。
   reader_path: step_4_to_step_5
 - relation_id: REL-SPINOFF-005
   relation_type: philosophical_convergence
-  shared_subject: 从街机极简触觉快感到零负担生活陪伴：外包极简主义设计哲学的终极返璞归真
+  shared_subject: 简化操作门槛与降低游玩负担的轻度衍生设计取向
   source_a: PKMN-0645
   source_b: PKMN-1164
-  evidence_a: 小泽达雄、松村直树在《超级宝可梦乱战》中确立“发条玩具”世界观，通过单键割草、如捏气泡纸般的极简纯粹快感让万千轻度玩家沉迷（PKMN-0645）。
-  evidence_b: 宇都宫崇人与中畑虎也等 SELECT BUTTON 创始人历时多年打磨，坚持在《Pokémon Sleep》中不设置任何强迫醒来或打扰睡眠的惩罚机制，以极度克制的游戏学实现健康生活陪伴（PKMN-1164）。
-  relation_explanation: 在旁支作品演化的两极——“高烈度即时动作”与“极度轻度生活应用”中，Ambrella与SELECT BUTTON殊途同归地展现了宝可梦外包设计的最高境界：去芜存菁的“极简克制美学”。《大乱战》去掉了繁复的技能学习、属性计算与升级树，仅仅保留“发条上紧、冲撞弹开、捡起金币”的童年玩具触觉快感；而《Pokémon Sleep》则面对“睡眠中玩家没有任何输入”的绝境，彻底放弃了传统手游诱导沉迷的焦虑机制，将晨起观察宝可梦睡姿变为温暖的治愈仪式。
-  interpretation: 标志着宝可梦旁支从“游戏类型的空间征服”（格斗、战棋、地牢）最终回归至“人类日常生活的深情依恋”，达成了跨媒介与生活陪伴的终极哲学闭环。
+  evidence_a: Ambrella 在《宝可梦乱战》中以“发条玩具宝可梦”设定合理化混战演出，并用移动加双按键简化动作操作（PKMN-0645）。
+  evidence_b: TPC 与 SELECT BUTTON 在《Pokémon Sleep》中围绕“睡眠中零输入”设计清晨收集睡姿的放置反馈，避免诱导熬夜或频繁操作（PKMN-1164）。
+  relation_explanation: PKMN-0645 与 PKMN-1164 虽一为3DS即时动作游戏、一为智能手机睡眠记录应用，但都体现了针对非核心玩家做减法的设计思路：前者删繁就简保留直观的碰撞操作手感，后者主动限制交互频率以适配日常睡眠场景。
+  interpretation: 说明宝可梦衍生作品除了向核心玩法纵深拓展外，也持续通过简化规则与降低负担来触达不常接触传统电子游戏的日常人群。
   confidence: high
   verification_status: verified
-  limitations: Ambrella动作作品与SELECT BUTTON健康放置作品在形态上差异极大，但其底层设计克制哲学深度呼应。
+  limitations: 两款产品相隔十余年且软件形态完全不同，主要体现设计取向上的相似性而非直接的技术承继。
   reader_path: step_5_terminal
 reader_path:
 - step: 1
-  title: 技术救火与硬件跨越：主机 3D 竞技场与摄影学废案奇迹（1998-1999）
+  title: 早期3D移植与生态摄影改制
   articles:
   - PKMN-0637
   - PKMN-1162
-  transition_logic: 从岩田聪一周逆向工程移植红绿战斗算法，到宫本茂将摄影废案《杰克与魔豆》重铸为《宝可梦快照》，理解早期外包技术伙伴如何奠定3D与生态地基。
+  transition_logic: 先阅读岩田聪解析《红·绿》对战代码协助《宝可梦竞技场》移植，以及《杰克与魔豆》原型改制为《宝可梦快照》的经过，了解 N64 时期外部团队的技术支持与新类型尝试。
 - step: 2
-  title: 生物交互与日常陪伴：Ambrella 的非服从性语音与客厅生态（1999-2003）
+  title: 语音交互与客厅日常陪伴
   articles:
   - PKMN-1160
   - PKMN-0118
-  transition_logic: 从小泽宗明首创VRS语音识别与皮卡丘“不听话的留白”，走向NGC《宝可梦频道》并排看电视的治愈日常，体会外包对伙伴陪伴感的探索。
+  transition_logic: 从 N64 摄影观察转向日常相处互动，通过 Ambrella 的《大家的声音！皮卡丘》与《宝可梦频道》两篇访谈，查看麦克风语音及主机时钟陪伴玩法的设计思路。
 - step: 3
-  title: 暗黑异色与硬派扩荒：Genius Sonority 的暗影救赎与成年史诗（2003）
+  title: 家用机青年向RPG与暗影设定
   articles:
   - PKMN-0119
-  transition_logic: 从山名学带领勇者斗恶龙元老打造欧雷荒漠废土、引入抢夺暗影宝可梦禁忌系统，见证外包作品对成年玩家硬核伦理冲突的开拓。
+  transition_logic: 对比同在 GameCube 平台的日常陪伴路线，阅读 Genius Sonority 如何以17岁主角、“抢夺”与暗影宝可梦净化机制探索偏成熟风格的 3D RPG。
 - step: 4
-  title: 视角倒错与催泪地牢：Spike Chunsoft 的“人变宝可梦”与离别叙事（2012-2022）
+  title: 不可思议迷宫的视角转换与叙事
   articles:
   - PKMN-0664
   - PKMN-1159
-  transition_logic: 从石原千次游玩促成Roguelike跨界与“醒来变成宝可梦”的视角置换，走向富江慎一郎执笔的时空离别悲剧，领略地牢叙事学的巅峰。
+  transition_logic: 继续转向与成熟游戏类型的跨公司结合，了解石原恒和与 Spike Chunsoft 如何确立“玩家变成宝可梦”的设定，并在随机迷宫玩法中平衡剧本叙事。
 - step: 5
-  title: 类型破壁与生活陪伴：万代格斗对决、发条极简与睡眠治愈（2011-2024）
+  title: 轻度动作、3D格斗与睡眠记录
   articles:
   - PKMN-0645
   - PKMN-1158
   - PKMN-1164
-  transition_logic: 从发条玩具大乱斗的极简触觉快感、铁拳团队打造的即时格斗电竞，走向完全不诱导沉迷的睡眠健康陪伴，透视宝可梦旁支作品向全人类生活方式的终极升华。
+  transition_logic: 最后并读《超级宝可梦乱战》的发条玩具简化动作、《宝可拳》的双相位街机格斗与《Pokémon Sleep》的睡眠记录设计，观察衍生作品在竞技化与日常生活化两端的拓展。
 anomalies_and_notes:
 - category: studio_history
-  issue: Ambrella（雨伞社）从神级实验先锋到技术断代的悲情兴衰
-  detail: Ambrella作为任天堂旗下Marigul投资成立的专门外包工坊，凭借《大家的声音！皮卡丘》《宝可梦频道》《宝可梦大乱战》开创了宝可梦语音AI交互与发条极简动作的辉煌时代；然而在Wii U与移动端时代，由于技术转型缓慢、团队规模极小且对3D高清管线适应不良，最终在《宝可梦大乱战SP》后于2020年被Creatures全资收购吸收并解散注销，成为宝可梦外包史上令人唏嘘的技术殉道者。
+  issue: 外部合作开发商 Ambrella 的长期协作与后续吸收合并
+  detail: Ambrella 自 N64 时期起先后开发了《大家的声音！皮卡丘》《宝可梦频道》及《宝可梦乱战》系列等多款衍生作品；2020年，该公司由 Creatures 吸收合并并解散法人主体，相关业务与资产并入宝可梦体系内部。
 - category: prototype_rebranding
-  issue: 《宝可梦快照》脱胎于原创失败废案《杰克与魔豆》的工业换皮公案
-  detail: 几乎日刊与宫本茂一手史料证实，《宝可梦快照》的核心玩法最初并非为宝可梦量身定做，而是HAL研究所开发了3年半、因缺乏核心吸引力濒临流产的原创N64摄影冒险游戏《杰克与魔豆》（Jack and the Beanstalk）；宫本茂与岩田聪力排众议决定将摄影镜头对准宝可梦，赋予原本干瘪的场景以充满生机的151只点阵生物，创造了游戏史上最成功的“换皮重生”商业神话。
+  issue: 《宝可梦快照》由非宝可梦原创原型《杰克与魔豆》改制而成
+  detail: 据“几乎日刊”开发团队与宫本茂、岩田聪访谈证实，《宝可梦快照》最初并非按宝可梦衍生作立项，而是耗时三年半摸索拍照玩法的原创 N64 项目《杰克与魔豆》；开发后期因导入宝可梦作为拍摄对象才解决了拍摄动机不足的问题并顺利完成商品化。
 - category: brand_supervision
-  issue: “不可思议迷宫”对宝可梦主系列不可逾越之品牌红线的绝对妥协
-  detail: 在Chunsoft与任天堂的跨界合作中，石原恒和与Game Freak对品牌边界设立了严密的铁律：宝可梦绝不可流血、绝对不可出现真正意义上的“死亡”（在迷宫中击倒只能表现为“化作清风离去”或“失去战斗能力逃离”）、且宝可梦之间的对话必须严格遵守官方设定的性格与人设图鉴，富江慎一郎在编写数百万字宏大剧情时必须在严密的审查监修下完成文学表达。
+  issue: 外部衍生作品中的世界观监修边界与表现尺度协调
+  detail: 从《宝可梦圆形竞技场》以封闭心灵的“暗影宝可梦”和净化机制解释“抢夺他人宝可梦”，到《宝可梦乱战》以“发条玩具”设定规避群体冲撞违和感，再到《不可思议迷宫》不破坏既有生物定位的台词与迷宫退场表现，外部团队在引入各自类型玩法时均需配合宝可梦公司的品牌监修规范调整设定。

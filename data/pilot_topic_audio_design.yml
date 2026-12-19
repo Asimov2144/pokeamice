@@ -7,18 +7,18 @@ sub_facets:
 - tech
 - process
 - system
-core_question: 在 Game Boy 仅有 4 个声道（2 方波、1 三角波、1 噪声）且无专用采样声卡的极端硬件限制下，增田顺一与音频团队是如何手写底层汇编声音驱动（Sound Driver）、合成 151 种宝可梦叫声，并在后续世代（GBC/GBA/NDS/3DS）持续演进声音表现力的？
+core_question: 在 Game Boy 仅有 4 个声道（2 方波、1 三角波、1 噪声）的硬件条件下，增田顺一与声音团队如何编写声音驱动程序、合成宝可梦叫声，并在后续掌机世代逐步调整作曲与音频制作流程？
 topic_boundaries:
   inclusions:
-  - Game Boy 4 声道（2 矩形波、1 三角波、1 噪声）硬件架构下的作曲与编曲技法；
-  - 增田顺一自研汇编音频驱动程序（Sound Driver）与声道动态抢占逻辑；
-  - 宝可梦叫声（Cries）的参数化波形合成、进化变声期设计与 1-bit 皮卡丘人声采样黑科技；
-  - GBA/NDS 时代 simultaneous voices（同时发音数）控制与 Cubase 自动化精简脚本；
-  - 3DS《X·Y》随着全球同步发售与音源提升，采用全球统一的皮卡丘叫声与以“美”“羁绊”为主题的编曲转向。
+  - Game Boy 4 声道（2 方波、1 三角波、1 噪声）硬件条件下的作曲与配器做法
+  - 增田顺一编写底层声音驱动程序（Sound Driver）及管理音效与音乐播放的方式
+  - 宝可梦叫声（Cries）的波形合成、进化前后的音色变化设计与《皮卡丘版》1-bit 语音实现
+  - NDS 世代在数据容量与同时发音数限制下的 Cubase 音频工程流程
+  - 3DS《X·Y》配合全球同步发售与硬件音源升级，采用全球统一皮卡丘叫声及现场乐器录音的变化
   exclusions:
-  - 与游戏硬件及声音设计无关的纯商业唱片销量统计；
-  - 动画主题曲歌手的纯个人演艺经历（不涉及游戏音频联动的部分）；
-  - 非官方同人混音或模拟器外部音源替换补丁。
+  - 与游戏硬件及声音设计无关的商业唱片销量统计
+  - 不涉及游戏音频联动的动画主题曲歌手个人演艺经历
+  - 非官方同人混音或模拟器外部音源替换补丁
 articles:
 - source_id: PKMN-0146
   source_title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
@@ -34,9 +34,9 @@ articles:
   verbatim_quote:
     ja: 増田 すべてのモンスターがいろんな声で鳴き声を聞かせてくれます。ぜひ一度は、ヘッドホンをつないでプレイしてみてくださいね。
     zh: 增田：每只宝可梦都有各自不同的叫声。请一定试着接上耳机玩一次。
-  factual_summary: 增田顺一在1996年初代图鉴访谈中阐明：所有宝可梦登场时都会发出各不相同的叫声，且即使外形相似的宝可梦也能通过叫声加以分辨；同时强烈推荐玩家插上耳机体验初代专门针对左右声道设计的立体声（Stereo）音响效果。
-  limitation: 聚焦于叫声辨识度与立体声体验，未展开底层寄存器代码细节。
-  next_action: 结合 PKMN-0310 部长专栏对 GB 四声道架构的技术拆解。
+  factual_summary: 增田顺一在1996年初代图鉴访谈中表示，游戏中所有宝可梦登场时都会发出各不相同的叫声，外形相似的宝可梦也可通过叫声区分，并建议玩家接上耳机体验针对左右声道设计的立体声效果。
+  limitation: 仅面向玩家介绍叫声辨识度与耳机立体声体验，未涉及底层波形参数或寄存器实现细节。
+  next_action: 可与 PKMN-0310 中增田顺一对初代 Game Boy 四声道编制的拆解对照阅读。
 - source_id: PKMN-0038
   source_title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
   docs_url: /interviews/1997-10-16-interview-gamefreak-official-red-green-staff.html
@@ -51,9 +51,9 @@ articles:
   verbatim_quote:
     ja: んー、いっぱいあるなぁ。フシギダネ、フシギソウ、フシギバナ。この３つは進化なので、同じ声質なんだ。コダック。「デンドンデー」って鳴くから好き。ＣＭでもおなじみ。あとはヤドン、ナッシー、ニドキングなど。
     zh: 嗯，有很多呢。妙蛙种子、妙蛙草、妙蛙花。这三个因为是进化关系，所以声质是一样的。可达鸭。因为它叫起来像“登咚登”，所以喜欢。广告里也常听到。还有呆呆兽、椰蛋树、尼多王等等。
-  factual_summary: 增田顺一在官网专访中揭秘宝可梦进化链叫声的声学规律：例如妙蛙种子、妙蛙草、妙蛙花三段进化共享同一基底声质，但随进化使音色愈发浑厚深沉；同时透露战斗曲的紧迫感汲取了斯特拉文斯基《春之祭》与硬核电子乐的灵感。
-  limitation: 官网面向小读者的问答体裁，技术参数以通俗比喻表述。
-  next_action: 与 PKMN-0054 金银时期的“变声期”概念对照阅读。
+  factual_summary: 增田顺一在早期官网访谈中说明进化链宝可梦的叫声规律：例如妙蛙种子、妙蛙草、妙蛙花因存在进化关系而采用相同声质，并列举了可达鸭等自己喜爱的叫声；访谈中他还提到战斗曲参考了斯特拉文斯基《春之祭》等作品。
+  limitation: 系早期官网面向儿童读者的简短问答，仅用“声质相同”概括进化链叫声，未说明具体波形调制参数。
+  next_action: 可与 PKMN-0054 中《金·银》时期关于宝可梦“变声期”的说明对照阅读。
 - source_id: PKMN-0150
   source_title: 《宝可梦 金·银》官方攻略本 1999：开发人员图鉴与宝可梦研究报告
   docs_url: /interviews/1999-12-01-scan-gs-guidebook-1999-staff-zukan-journal.html
@@ -68,16 +68,16 @@ articles:
   verbatim_quote:
     ja: いちのせ ごう①はなげポケモン♂ ②57m／550t ③娯楽型 ④犬吠岬、東京ジョイポリス、WINS ⑤作曲・アレンジ／ピアノ演奏／年に数回、万馬券をとる／会社にすむ／目ビーム
     zh: 一之濑 刚①鼻毛宝可梦♂ ②57m／550t ③娱乐型 ④犬吠埼、东京Joypolis、WINS ⑤作曲・编曲／钢琴演奏／每年数次中万马券／住在公司／目光光束
-  factual_summary: 1999年小学馆《宝可梦 金·银》官方攻略本卷末特集「かいはつスタッフずかん」以“开发人员图鉴”形式介绍18位 GAME FREAK 开发者：P.198 介绍增田顺一负责音效程序等音乐统括工作；P.199 介绍一之濑刚负责 BGM 作曲与部分音效制作，并记述其每天工作十多小时、在电脑与音源设备围绕下创作的日常。
-  limitation: 属杂志趣味开发室探访档案，侧重人员分工与性格侧写。
-  next_action: 配合官网与攻略本其他开发者访谈，对照初代至金·银声音团队的分工扩展。
+  factual_summary: 1999年小学馆《宝可梦 金·银》官方攻略本卷末特集以“开发人员图鉴”形式介绍18位 GAME FREAK 成员：增田顺一负责音效程序等音乐统括工作，新加入的一之濑刚负责 BGM 作曲与部分音效制作。
+  limitation: 属攻略本卷末的趣味人员简介，仅列出职责分工与个人轶事，未记录具体曲目创作经过。
+  next_action: 可与 PKMN-1139 对照考察声音团队从第二世代双人分工到第六世代多人协作的演变。
 - source_id: PKMN-0054
   source_title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
   docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
   site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-nom-gold-silver-gamefreak/
   original_url: https://web.archive.org/web/20001018042407/http://www.nintendo.co.jp/nom/0007/gfreak/page04.html
   publication_date: '2000-07-01'
-  event_date: 1997-1999 (进化“变声期”与四版本存档提示音微差彩蛋)
+  event_date: 1997-1999 (进化“变声”设计与四版本存档提示音差异)
   evidence_type: official_site_interview
   translation_status: verified
   verification_status: verified
@@ -85,9 +85,9 @@ articles:
   verbatim_quote:
     ja: ポケモンは進化すると鳴き声が変わることに気づいたかな？　人間が声変わりをするように、ポケモンも声変わりをするのだ。進化したポケモンは、子どものときよりはちょっと太い声になっていたり、高くなっているはず。気をつけて聴いてみて。
     zh: 你注意到宝可梦进化后叫声会改变了吗？就像人类会经历变声期一样，宝可梦也会变声。进化后的宝可梦，叫声应该会比小时候稍微粗一些，或者变得更高。请仔细听听看。
-  factual_summary: 增田顺一在 N.O.M 专访中提出宝可梦进化的“变声期（声変わり）”概念：宝可梦进化后叫声由高亢清脆变得低沉粗犷；同时首次披露《红》《绿》《蓝》《皮卡丘》四个版本的存档保存提示音存在极其细微的音调差异彩蛋。
-  limitation: 存档音差异未列出具体赫兹数值，属程序员埋藏的听觉彩蛋。
-  next_action: 与 PKMN-0038 的妙蛙种子进化链声质说明互证。
+  factual_summary: 增田顺一在 N.O.M 专访中以人类“变声期”比喻宝可梦进化前后的叫声变化，指出进化后的叫声会比幼年阶段更粗或更高；同时提到初代《红》《绿》《蓝》《皮卡丘》四个版本的存档提示音设有细微的音调差异。
+  limitation: 未披露各版本存档提示音的具体频率数值，仅作为面向玩家的听觉细节提示。
+  next_action: 可与 PKMN-0038 中关于妙蛙种子进化链同声质的记述对照阅读。
 - source_id: PKMN-0310
   source_title: '[GameFreak部长专栏] 第125回'
   docs_url: /interviews/2008-02-28-gamefreak-director-125.html
@@ -102,9 +102,9 @@ articles:
   verbatim_quote:
     ja: 音数は全部で４音。２音矩形波、１音三角波、１音ノイズという編成でした。
     zh: 总共只有 4 个音轨：2 个方波、1 个三角波和 1 个噪声音轨。
-  factual_summary: 增田顺一在部长专栏第125回（12周年纪念企划第1弹）对比历代作品开场曲与标题曲的变化，并亲自拆解初代 Game Boy 音频硬件限制：受限于同时只能发出4个音色（2个方波、1个三角波、1个噪声）的条件，他在单条音轨内快速交替高低音程形成和声错觉，并用噪声音轨模拟军鼓等打击乐音色。
-  limitation: 短篇技术随笔，聚焦于编曲配器层面的声道复用技巧。
-  next_action: 紧接阅读第126回（PKMN-0311）关于《皮卡丘版》1-bit 语音播放的技术细节。
+  factual_summary: 增田顺一在部长专栏第125回中回顾初代 Game Boy 的音频规格：受限于同时只能发出4个音（2个方波、1个三角波、1个噪声），他在单条音轨内快速交替高低音程以营造和声感，并使用噪声音轨模拟军鼓等打击乐音色。
+  limitation: 系短篇博客随笔，仅以开场曲为例概述四声道编曲手法，未列出完整乐谱或字节数据。
+  next_action: 可与紧接其后的第126回专栏（PKMN-0311）中关于《皮卡丘版》1-bit 语音实现的记述连读。
 - source_id: PKMN-0311
   source_title: '[GameFreak部长专栏] 第126回'
   docs_url: /interviews/2008-02-29-gamefreak-director-126.html
@@ -119,9 +119,9 @@ articles:
   verbatim_quote:
     ja: 音声を１ビットデータにするコンバータを作成し、
     zh: 制作了一个把声音转换成1比特数据的转换器，
-  factual_summary: 增田顺一在部长专栏第126回（12周年纪念企划第2弹）揭秘《宝可梦 皮卡丘版》如何在没有高性能采样功能的 Game Boy 上实现皮卡丘发出“皮卡丘”语音：他编写软件将语音转换为 1-bit 开/关数据，利用声音电路切换产生的点击噪音持续高频控制扬声器振动发声；但由于需高频驱动电路并倾尽 CPU 资源，发声时画面会暂处于静止状态。
-  limitation: 以开发者第一人称回顾为主，极具工程史料价值。
-  next_action: 对照 15 年后 3DS《X·Y》（PKMN-1139）正式将皮卡丘原声常态化的历史跨越。
+  factual_summary: 增田顺一在部长专栏第126回中说明《宝可梦 皮卡丘版》如何在缺乏高性能采样功能的 Game Boy 上播放“皮卡丘”人声：他编写转换工具将语音转为 1-bit 开/关数据，利用声音电路高频切换产生的脉冲杂音（Click Noise）驱动扬声器发声；由于发声时需高频占用 CPU 控制电路，游戏画面在此期间会暂时静止。
+  limitation: 系十年后的第一人称技术追忆，仅概述 1-bit 转换与脉冲发声原理，未公开采样率及转换器源码。
+  next_action: 可与 PKMN-1139 中 3DS《X·Y》采用全球统一皮卡丘叫声的记述对照阅读。
 - source_id: PKMN-0051
   source_title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
   docs_url: /interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4.html
@@ -136,9 +136,9 @@ articles:
   verbatim_quote:
     ja: 'Masuda: “I developed a program we called ‘Sound Driver’ in order to play music and sound in the games, and also oversaw all the Pokemon voices and other sound effects. Soon after, I started to program the actual game as well. As for the concept, Tajiri asked ‘What if you could exchange creatures?’, and it sounded quite exciting. Back in the day, there were only games where you could battle against each other, so the concept of ‘trading’ was intriguing. At the time, trading was done by a link cable. The idea of transferring a creature through the cable cord was exciting, and it’s actually depicted in the game as well.”'
     zh: 增田顺一：“我开发了一个我们称之为‘声音驱动’的程序，用于在游戏中播放音乐和声音，同时也负责所有宝可梦的叫声和其他音效。不久之后，我也开始编写实际游戏的程序。至于概念，田尻智问‘如果你们能交换生物会怎样？’，这听起来非常令人兴奋。在那个年代，只有玩家之间对战的游戏，所以‘交换’的概念非常吸引人。当时，交换是通过连接线进行的。通过线缆传递生物的想法令人兴奋，这在游戏中也得到了体现。”
-  factual_summary: 增田顺一在《Nintendo Power》专访中回顾自己早年兼具程序员与作曲家的独特背景：在初代开发时亲手编写了名为“Sound Driver”的底层声音驱动程序，将乐谱直接转化为十六进制代码输入 ROM，并包揽了全部音乐、音效与宝可梦叫声的编程实现。
-  limitation: 英文刊物专访，侧重宏观职业生涯与技术职责回顾。
-  next_action: 与 PKMN-0060 探讨电子合成器启蒙经历相互印证。
+  factual_summary: 增田顺一在《Nintendo Power》专访中回顾初代开发职责：他编写了名为“Sound Driver”的底层声音驱动程序，用于在游戏内播放音乐与声音，同时统括全部宝可梦叫声与音效制作，随后亦参与了游戏本体的程序编写。
+  limitation: 系英文杂志对前四世代历程的概括性专访，未展开 Sound Driver 的内部指令格式与内存占用数据。
+  next_action: 可与 PKMN-0310 及 PKMN-0060 中关于初代硬件声道与早期合成器经验的记述对照阅读。
 - source_id: PKMN-0060
   source_title: 动画作曲家宫崎慎二 × GAME FREAK声音团队圆桌座谈：宝可梦交响改编、游戏原声与旋律之魂
   docs_url: /interviews/2010-08-04-interview-cd-anime-ost-miyazaki-soundteam.html
@@ -153,9 +153,9 @@ articles:
   verbatim_quote:
     ja: It was when I entered junior high school, I think. I had pestered my parents into buying a synthesizer called MS-10 for me. And since there was someone at school who liked those things as well, we used our two cassette decks to do multiple recordings together (laughs). So I never actually studied music as my specialty.
     zh: 我想那应该是我升上初中的时候。我缠着父母给我买了一台叫MS-10的合成器。学校里正好也有喜欢这些东西的人，我们就用两台卡带录音机一起做多重录音（笑）。所以我其实并没有把音乐当作专业来正经学过。
-  factual_summary: 在《电视动画 宝可梦 原声音乐精选集 1997-2010》小册子圆桌座谈中，增田顺一回忆自己童年反复恳求父母买下名为“MS-10”的单音模拟合成器，并借此摸索波形与音色塑形；四人随后共同回顾《红·绿》仅3音加噪声的硬件创作，以及动画作曲家宫崎慎二将其改编为管弦乐的协作历程。
-  limitation: 海外媒体专访，聚焦于个人音乐启蒙与合成器渊源。
-  next_action: 衔接 PKMN-0066 观察 NDS 时代音频团队向现代 DAW 工作流的演进。
+  factual_summary: 在动画原声精选集小册子座谈中，增田顺一回忆初中时请求父母购入单音模拟合成器 MS-10，并与同学用两台卡带录音机尝试多重录音，说明自己并非音乐科班出身；座谈成员还共同讨论了初代有限声道旋律改编为动画管弦乐的过程。
+  limitation: 系原声带附册圆桌对谈（经英文转译），侧重早年音乐启蒙与动画编曲交流，未涉及具体游戏音频代码。
+  next_action: 可与 PKMN-0066 对照观察声音团队从早期硬件合成向现代数字音频工作站（DAW）流程的转变。
 - source_id: PKMN-0066
   source_title: Steinberg 深度专访 GAME FREAK 声音团队：走进《宝可梦 黑／白》音频工作流与叫声设计幕后
   docs_url: /interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase.html
@@ -170,9 +170,9 @@ articles:
   verbatim_quote:
     ja: Cubase の MIDI 機能はすごく気に入っていて、ピアノロールやリスト表示の見やすさは抜群だと思います。ゲーム制作環境では、常にデータ容量と同時発音数との闘いなので、ロジカルエディターを使うとデータを間引いたり、一括で音符を短くしたりできるので便利ですね。ロジカルエディターはそれだけで本が書けるとか言われるくらい奥が深い機能だと思うのですが、トップノートやルート音だけを選択して、エディットできるとさらにいいなと思います。私が Cubase を使い続けている理由のひとつには周りに使っている人が多いこともあります。ゲーム音楽制作者の中にもたくさんいらっしゃるので、情報交換できていいですね。また、エントリーからハイエンド用までガイドブックなど書籍が豊富なのは、それだけ使っている人がたくさんいらっしゃってサポートが充実しているんだと思います。
     zh: 我非常喜欢Cubase的MIDI功能，钢琴卷帘窗和列表显示的可视性极为出色。在游戏制作环境中，我们始终要与数据容量和同时发音数作斗争，使用逻辑编辑器可以精简数据、批量缩短音符时值，非常方便。逻辑编辑器被认为深奥到足以单独写一本书，而我觉得如果能仅选择最高音或根音进行编辑就更好了。我持续使用Cubase的原因之一，是身边使用它的人很多。游戏音乐制作者中也有不少人使用，便于交换信息。此外，从入门到高端用途，指南书等书籍非常丰富，这也说明使用者众多、支持体系完善。
-  factual_summary: Steinberg 对 GAME FREAK 声音设计师景山将太的专访指出，声音团队4名成员统一使用 Cubase 与 Windows 7 64-bit（搭配 Omnisphere、KOMPLETE 6 等音源插件）；景山说明在 NDS 世代音频创作仍是与数据容量和同时发声数的博弈，团队甚至将大量自制音色按单音拆分压缩以实现比《心金·魂银》更立体的交响与空间感，并广泛活用 Cubase 的宏（Macro）功能提高制作效率与统一音质。
-  limitation: 聚焦于第五世代 NDS 音源与工程管线优化。
-  next_action: 继续阅读 PKMN-1139 见证 3DS 世代音源的全面跃升。
+  factual_summary: Steinberg 对声音设计师景山将太的专访记录了《黑·白》4人声音团队的工作环境：团队统一使用 Windows 7 64-bit 与 Cubase 搭配软音源插件；景山指出游戏音频制作始终受数据容量与同时发音数制约，因此团队利用 Cubase 逻辑编辑器与宏命令批量精简音符数据、拆分压缩自制音色，以在 NDS 硬件限制下提升空间感与制作效率。
+  limitation: 系音频软件厂商（Steinberg）发布的专题访谈，侧重 Cubase 工具链应用，未披露 NDS 声音芯片的具体通道分配参数。
+  next_action: 可与 PKMN-1139 对照了解声音团队进入 3DS 世代后的制作分工与音源变化。
 - source_id: PKMN-1139
   source_title: Nintendo DREAM 2013：《宝可梦 X·Y》声音团队访谈「乐曲魂」特别篇
   docs_url: /interviews/2013-11-21-scan-ndream-2014-01-xy-sound-team-interview.html
@@ -187,13 +187,13 @@ articles:
   verbatim_quote:
     ja: ああ、そのお話をしましたね…。ほんとうに世界中の方々にやっていただけてるっていう喜び。今回、ピカチュウの鳴き声についても、世界共通の鳴き声はピカチュウだけだからこそ、世界同時発売の象徴としてピカチュウの鳴き声を入れようっていうアイデアが、増田を含め開発から出てきたんです。そういうことも含めて、今回は世界を意識して作ってたところが、プレッシャーでしたけど、こんなにやりがいのあるプロジェクトはなかったなと感じますね。それが、なによりうれしいです。
     zh: 啊，是说过那件事……。那种能让全世界的玩家一起游玩的喜悦。这次关于皮卡丘的叫声，正因为全世界共通的叫声只有皮卡丘，所以包括增田在内，开发团队提出了把皮卡丘的叫声作为全球同步发售象征加入进去的想法。包括这些在内，这次是意识到全球来制作的，虽然压力很大，但我觉得没有比这更有价值的项目了。这一点比什么都让我高兴。
-  factual_summary: 《宝可梦 X·Y》声音团队（景山将太、佐藤仁美、足立美奈子）在 Nintendo DREAM 访谈中回顾自2010年10月启动、历时约3年的制作历程：景山任声音总监并赴法国取材，以“美”与“羁绊”为基调，增田顺一负责的道馆馆主战采用现场吉他录音，足立负责的闪焰队曲风引发了团队对“何为像宝可梦的声音”的深入讨论；随着《X·Y》全球同步发售及音源进步，游戏中皮卡丘的叫声也采用了全球统一的“皮卡丘”声效。
-  limitation: 聚焦于第六世代 3DS 音频革新与皮卡丘语音决策。
-  next_action: 与 PKMN-0311 黄版 1-bit 皮卡丘语音形成跨越 15 年的技术闭环。
+  factual_summary: 《宝可梦 X·Y》声音团队（景山将太、佐藤仁美、足立美奈子）在访谈中回顾自2010年10月起历时约3年的音频制作：景山担任声音总监并赴法国取材，全作以“美”与“羁绊”为基调，道馆馆主战引入现场吉他录音；同时开发团队将皮卡丘叫声改为全球统一的“皮卡丘”语音，作为系列首次全球同步发售的象征。
+  limitation: 主要围绕《X·Y》乐曲风格与皮卡丘语音决策展开，未详述旧世代数百只宝可梦电子叫声重制的具体声学参数。
+  next_action: 可与 PKMN-0311 对照考察皮卡丘人声叫声从 1998 年《皮卡丘版》到 2013 年《X·Y》的实现变化。
 cross_relations:
 - relation_id: REL-AUD-001
   relation_type: C. 补充视角
-  shared_subject: 初代 Game Boy 4 声道硬件极限下的声音驱动程序（Sound Driver）与编曲魔术
+  shared_subject: 初代 Game Boy 四声道硬件条件下的声音驱动程序与编曲手法
   source_a:
     id: PKMN-0310
     title: '[GameFreak部长专栏] 第125回'
@@ -204,17 +204,17 @@ cross_relations:
     title: '[访谈翻译] 《任天堂力量》(Nintendo Power) 独家专访：增田顺一与河内丸武史复盘前四世代演化与《宝可梦 白金》破灭的世界（从芯片音效程序员到全系列总监的破局之道）'
     docs_url: /interviews/2009-04-01-interview-nintendo-power-masuda-gens-1-4.html
     evidence_section: Sound Driver 段落
-  evidence_a: 增田顺一详细拆解初代 GB 的 2 方波、1 三角波、1 噪声共 4 个声道，说明如何通过快速高低音切换与噪声音轨模拟打击乐。
-  evidence_b: 增田顺一说明自己身兼程序员与作曲家，亲自编写了底层“Sound Driver”程序以在极小内存中驱动全部音乐与叫声。
-  relation_explanation: 两篇文献分别从“声学编曲配器”与“底层驱动程序编写”两个维度，完整还原了初代宝可梦芯片音乐的工程原貌。
-  interpretation: 正是因为增田顺一同时精通汇编编程与作曲，才得以绕开标准音源库的僵化限制，压榨出超越 Game Boy 纸面性能的听觉表现。
+  evidence_a: 增田顺一拆解初代 GB 的 2 方波、1 三角波、1 噪声共 4 个声道，说明如何通过单轨高低音快速交替与噪声音轨模拟打击乐。
+  evidence_b: 增田顺一说明自己兼具程序员与作曲职责，亲自编写“Sound Driver”程序在游戏内驱动音乐、叫声与音效。
+  relation_explanation: 两篇文献分别从编曲配器手法与底层播放程序两个层面，补充说明初代《红·绿》音频在 4 声道硬件上的实现方式。
+  interpretation: 增田顺一同时负责声音驱动编程与作曲，使其能够针对自研驱动的发声特性直接设计分轨与波形切换，从而在有限声道内兼顾旋律、伴奏与音效。
   confidence: high
   verification_status: verified
-  limitations: 未公开底层汇编源码清单。
-  reader_path: 先读 PKMN-0051 理解 Sound Driver 的诞生背景，再读 PKMN-0310 了解 4 声道编曲技法。
+  limitations: 两篇均为事后回顾性文字，未公开初代 Sound Driver 的汇编源码或具体内存占用数值。
+  reader_path: 可先读 PKMN-0051 了解 Sound Driver 的开发背景，再读 PKMN-0310 查看四声道的具体配器做法。
 - relation_id: REL-AUD-002
   relation_type: A. 承接递进
-  shared_subject: 宝可梦进化链叫声的生物声学设计：从初代“同声质波形变奏”到金银“生物变声期”
+  shared_subject: 进化链宝可梦叫声的音色关联：从“同声质”到“变声期”比喻
   source_a:
     id: PKMN-0038
     title: GAME FREAK 早期官网初代开发访谈：创造宝可梦的人们（皮卡丘特别记者会全5回）
@@ -225,17 +225,17 @@ cross_relations:
     title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
     docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
     evidence_section: ポケモンの「声変わり」
-  evidence_a: 增田顺一以妙蛙种子、妙蛙草、妙蛙花为例，说明进化链宝可梦共享同一声质基底但随进化改变音高与共鸣。
-  evidence_b: 增田顺一在《金·银》专访中进一步将其概括为拟真生物学的“变声期（声変わり）”，使叫声成为生命成长的听觉表征。
-  relation_explanation: 展现了宝可梦叫声设计从技术层面的“节省波形内存参数复用”升华为世界观层面的“生物成长变声期”的过程。
-  interpretation: 硬件妥协催生的参数化合成叫声，反而成就了宝可梦进化系统高度统一的生物声学逻辑。
+  evidence_a: 增田顺一在1997年以妙蛙种子进化链为例，指出同一进化系的宝可梦采用相同声质。
+  evidence_b: 增田顺一在2000年《金·银》访谈中以人类“变声期”作比，说明宝可梦进化后叫声会比幼年更粗或更高。
+  relation_explanation: 两篇访谈前后呼应，既说明了进化链共用基础音色参数的做法，也阐明了通过改变音高与粗细来体现成长阶段的设计意图。
+  interpretation: 复用同一基底声质并调整音高参数，既降低了卡带内叫声数据的存储开销，也在听觉上建立了进化前后物种的连续性。
   confidence: high
   verification_status: verified
-  limitations: 聚焦于前两世代合成器叫声。
-  reader_path: 先读 PKMN-0038 理解同声质波形规律，再读 PKMN-0054 体会生物变声期概念。
+  limitations: 两篇访谈均面向普通玩家以通俗比喻作答，未列出各进化链叫声的具体频率或调制字节。
+  reader_path: 可先读 PKMN-0038 了解进化系共用声质的例子，再读 PKMN-0054 查看“变声期”的通俗解释。
 - relation_id: REL-AUD-003
   relation_type: D. 时间上的后续说明
-  shared_subject: 皮卡丘人声化叫声的跨代演进：从 1998《皮卡丘版》1-bit 阻塞方案到 2013《X·Y》全球统一声效
+  shared_subject: 皮卡丘人声叫声的跨世代实现：从 1998《皮卡丘版》1-bit 转换到 2013《X·Y》全球统一语音
   source_a:
     id: PKMN-0311
     title: '[GameFreak部长专栏] 第126回'
@@ -246,17 +246,17 @@ cross_relations:
     title: Nintendo DREAM 2013：《宝可梦 X·Y》声音团队访谈「乐曲魂」特别篇
     docs_url: /interviews/2013-11-21-scan-ndream-2014-01-xy-sound-team-interview.html
     evidence_section: 世界同時発売の象徴としてのピカチュウの鳴き声
-  evidence_a: 1998年《皮卡丘版》为实现动画风“皮卡丘”人声，增田编写 1-bit 转换器利用高频点击杂音发声，代价是发声期间画面处于静止状态。
-  evidence_b: 2013年《X·Y》配合全球同步发售与 3DS 音频能力升级，团队正式在游戏内采用全世界统一的皮卡丘声效。
-  relation_explanation: 跨越 15 年的两篇文献完整串联起皮卡丘真人语音在主系列中的两次历史性登场及其背后的技术与文化动因。
-  interpretation: 从 GB 时代赌上全部 CPU 算力的极限黑客技术，到 3DS 时代连接全球玩家的听觉符号，皮卡丘的叫声浓缩了掌机音频硬件的进化史。
+  evidence_a: 1998年《皮卡丘版》为播放“皮卡丘”语音，由增田编写 1-bit 转换器利用电路切换脉冲发声，发声期间游戏画面需暂时静止。
+  evidence_b: 2013年《X·Y》借助 3DS 音频性能并在全球同步发售背景下，将皮卡丘叫声统一设定为全球共通的人声语音。
+  relation_explanation: 两篇文献相隔 15 年，分别记录了皮卡丘人声叫声在早期 8 位掌机上的特殊技术折中方案，以及在 3DS 世代成为常规音频资源的背景。
+  interpretation: 皮卡丘人声叫声在主系列中的两次引入，分别对应了动画联动初期的硬件妥协与第六世代全球同步发售的品牌统一需求。
   confidence: high
   verification_status: verified
-  limitations: 仅皮卡丘（及后来的伊布一度）享受人声配音特例，其余宝可梦仍保持合成电子叫声传统。
-  reader_path: 先读 PKMN-0311 惊叹于 1998 年的 1-bit 黑科技，再读 PKMN-1139 见证 2013 年全球同步的声学圆梦。
+  limitations: 仅皮卡丘（及后续个别作品中的伊布）曾采用人声配音，其余宝可梦仍沿用电子合成叫声，不宜将此个案外推为全图鉴叫声规律。
+  reader_path: 可先读 PKMN-0311 了解 1998 年的 1-bit 脉冲发声方案，再读 PKMN-1139 了解 2013 年全球统一语音的采用背景。
 - relation_id: REL-AUD-004
   relation_type: A. 承接递进
-  shared_subject: 从个人模拟合成器启蒙到现代多轨数字音频工作站（DAW）工业化管线
+  shared_subject: 游戏音频制作工具与流程的演变：从早期单音合成器经验到 NDS 时代的 DAW 协作
   source_a:
     id: PKMN-0060
     title: 动画作曲家宫崎慎二 × GAME FREAK声音团队圆桌座谈：宝可梦交响改编、游戏原声与旋律之魂
@@ -267,17 +267,17 @@ cross_relations:
     title: Steinberg 深度专访 GAME FREAK 声音团队：走进《宝可梦 黑／白》音频工作流与叫声设计幕后
     docs_url: /interviews/2010-11-20-interview-steinberg-gamefreak-sound-cubase.html
     evidence_section: 同時発音数とCubaseマクロ
-  evidence_a: 增田顺一早年通过单音合成器 MS-10 接触波形调制，后来独立包办《红·绿》音乐与音效。
-  evidence_b: 至第五世代《黑·白》，景山将太、一之濑刚、佐藤仁美等组成的声音团队使用 Cubase 宏脚本管理 16 轨并发上限与大容量曲库。
-  relation_explanation: 记录了 GAME FREAK 音频部门从“创始人单兵硬件合成”到“多作曲家现代 DAW 工业化协作”的代际传承。
-  interpretation: 尽管工具从十六进制手写升级为 Cubase 工作站，“在有限同时发音数内保持主旋律高度抓耳”的核心理念始终一脉相承。
+  evidence_a: 增田顺一回忆中学时期使用单音模拟合成器 MS-10 与双卡座录音机摸索音色与多重录音，此后独立承担初代《红·绿》作曲与音效。
+  evidence_b: 至第五世代《黑·白》，景山将太等4人声音团队统一使用 Cubase 与宏命令管理大容量曲库及 NDS 同时发音数限制。
+  relation_explanation: 两篇访谈对比了初代单人合成器与驱动编程模式，与第五世代多人依托数字音频工作站（DAW）分工协作的工程管线差异。
+  interpretation: 尽管制作工具从底层代码与硬件合成演进为现代 DAW 软件，数据容量与同时发音数管理在掌机世代仍是影响编曲取舍的主要技术约束。
   confidence: high
   verification_status: verified
-  limitations: 跨越 GB 至 NDS 多个硬件世代。
-  reader_path: 先读 PKMN-0060 了解合成器初心，再读 PKMN-0066 考察现代音频团队的工程管线。
+  limitations: 两篇文献横跨初代至第五世代，中间缺乏 GBA 与早期 NDS（第四世代）音频工具过渡阶段的直接访谈记录。
+  reader_path: 可先读 PKMN-0060 了解增田顺一早年的合成器经历，再读 PKMN-0066 查看 NDS 时代声音团队的 Cubase 工作流。
 - relation_id: REL-AUD-005
   relation_type: C. 补充视角
-  shared_subject: 音频团队核心成员的代际交接：从增田顺一独挑大梁到一之濑刚、景山将太接棒
+  shared_subject: GAME FREAK 声音团队人员构成从《金·银》到《X·Y》的扩展
   source_a:
     id: PKMN-0150
     title: 《宝可梦 金·银》官方攻略本 1999：开发人员图鉴与宝可梦研究报告
@@ -288,45 +288,45 @@ cross_relations:
     title: Nintendo DREAM 2013：《宝可梦 X·Y》声音团队访谈「乐曲魂」特别篇
     docs_url: /interviews/2013-11-21-scan-ndream-2014-01-xy-sound-team-interview.html
     evidence_section: サウンドチーム座談会
-  evidence_a: 1999年《金·银》时期一之濑刚正式加盟，与增田顺一形成双人作曲体制。
-  evidence_b: 2013年《X·Y》时期由景山将太担任声音总监，携一之濑刚、足立美奈子、佐藤仁美共同完成 3DS 全新音源转型。
-  relation_explanation: 串联起 GAME FREAK 声音团队从第二世代扩编至第六世代成熟团队的组织演进脉络。
-  interpretation: 一之濑刚自《金·银》起长达十余年的坚守，构成了连接增田顺一初代芯片美学与景山将太3DS管弦时代的桥梁。
+  evidence_a: 1999年《金·银》官方攻略本记录一之濑刚加入，与负责音乐统括及音效程序的增田顺一形成双人音频分工。
+  evidence_b: 2013年《X·Y》访谈记录景山将太出任声音总监，与佐藤仁美、足立美奈子等人分担作曲、编曲及海外采风任务，增田顺一仅负责少量核心战斗曲。
+  relation_explanation: 两份资料前后对照，呈现了 GAME FREAK 音频部门从第二世代增补专职作曲家，到第六世代由新生代声音总监主导团队协作的组织变化。
+  interpretation: 随着增田顺一逐步转向全系列游戏总监职责，主系列日常配乐与音源升级工作由一之濑刚、景山将太等后续成员分批承接。
   confidence: high
   verification_status: verified
-  limitations: 侧重团队成员构成与职责演变。
-  reader_path: 先读 PKMN-0150 认识金银时期初登场的一之濑刚，再读 PKMN-1139 了解3DS时期的完整声音团队。
+  limitations: PKMN-0150 仅为简短人员卡片，两篇材料均未提供历代全部曲目的具体署名分配表。
+  reader_path: 可先读 PKMN-0150 查看《金·银》时期双人分工记录，再读 PKMN-1139 了解 3DS 时期的声音团队协作方式。
 reader_path:
 - step: 1
-  title: 初代 4 声道芯片极限与 Sound Driver 诞生（1996~1997）
+  title: 初代四声道硬件与声音驱动开发
   articles:
   - PKMN-0146
   - PKMN-0038
   - PKMN-0051
   - PKMN-0060
-  transition_logic: 从1996年初代图鉴访谈与1997年官网专访出发，结合增田顺一对 MS-10 合成器与早期 Sound Driver 的回顾，理解 151 种叫声与经典战斗曲如何在 4 声道 GB 上诞生。
+  transition_logic: 从1996年初代图鉴访谈与1997年官网问答出发，结合增田顺一对 MS-10 合成器与自研 Sound Driver 的回顾，了解初代配乐与151种叫声的硬件起点。
 - step: 2
-  title: 一之濑刚加盟与进化“变声期”声学世界观（1999~2000）
+  title: 双人作曲分工与进化“变声”设计
   articles:
   - PKMN-0150
   - PKMN-0054
-  transition_logic: 见证一之濑刚在《金·银》时期加入音频团队，叫声设计由单纯的物理波形变奏升华为拟真生物学的“变声期”，并埋下四版本存档音微差彩蛋。
+  transition_logic: 进入《金·银》时期，了解一之濑刚加入后的双人音频分工，以及增田顺一如何用“变声期”概括宝可梦进化前后的叫声变化。
 - step: 3
-  title: 十年后的工程师底牌揭秘：4声道配器与 1-bit 皮卡丘（2008）
+  title: 四声道配器与1-bit皮卡丘语音
   articles:
   - PKMN-0310
   - PKMN-0311
-  transition_logic: 阅读增田顺一部长专栏第125、126回，深入理解 GB 噪声音轨模拟军鼓的原理，以及《皮卡丘版》利用 1-bit 高频脉冲杂音并令画面静止来播放“皮卡丘”语音的巧思。
+  transition_logic: 阅读增田顺一2008年两篇纪念专栏，具体拆解初代用噪声音轨模拟打击乐的手法，以及《皮卡丘版》牺牲画面动态来实现 1-bit 人声播放的技术方案。
 - step: 4
-  title: NDS 时代的数字音频工作站（DAW）工业化（2010）
+  title: NDS容量限制与音频工作流
   articles:
   - PKMN-0066
-  transition_logic: 跟随 Steinberg 对景山将太的专访，考察《黑·白》4人声音团队如何统一使用 Cubase 宏脚本管理数据容量与同时发声数限制，兼顾宏阔交响感。
+  transition_logic: 转向第五世代《黑·白》，通过景山将太专访考察4人声音团队如何借助 Cubase 逻辑编辑器与宏命令应对数据容量与同时发音数限制。
 - step: 5
-  title: 3DS 世代的声学解放与全球同步皮卡丘原声（2013）
+  title: 3DS音源升级与皮卡丘统一叫声
   articles:
   - PKMN-1139
-  transition_logic: 历经 15 年硬件演进，当年的 1-bit 特例在《X·Y》全球同步发售中正式成为标配，伴随全图鉴 700+ 种叫声重制达成历史闭环。
+  transition_logic: 最后延伸至第六世代《X·Y》，了解声音团队在 3DS 平台上引入现场乐器录音的制作变化，以及配合全球同步发售采用统一皮卡丘语音的决策。
 anomalies_and_notes:
 - category: terminology_translation
   issue: Sound Driver 与 Click Noise 的专业术语规范
@@ -336,4 +336,4 @@ anomalies_and_notes:
   detail: PKMN-0066 实为 Steinberg 日本官方新闻稿网站发布对声音团队代表景山将太的线上专访（2011年2月）；PKMN-1139 则来源于《Nintendo DREAM》2014年1月号（P.20-P.25）对景山将太、佐藤仁美、足立美奈子三人的实刊扫描件分块转写与校对，两者技术逻辑与双语原话均已核对。
 - category: easter_egg
   issue: 红绿蓝黄版本间存档蜂鸣音微差
-  detail: PKMN-0054 中增田提及各版本保存提示音有微弱音调差异，为程序员专属彩蛋，建议作为“彩蛋（Easter Eggs）”标签归档。
+  detail: PKMN-0054 中增田提及各版本保存提示音有微弱音调差异，属开发人员留下的细微设定，可作为“彩蛋（Easter Eggs）”标签归档。

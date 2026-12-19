@@ -1,8 +1,8 @@
 ---
 layout: topic-detail
-title: "初代开发秘辛与技术妥协"
-crumb: "初代开发秘辛与技术妥协"
+title: "初代开发经过与硬件取舍"
+crumb: "初代开发经过与硬件取舍"
 topic_slug: "gen1-dev-secrets"
 permalink: /topics/gen1-dev-secrets/
-description: "在长达六年的极度贫困与 Game Boy 仅有 512KB~1MB ROM 的残酷硬件机能限制下，Game Freak 团队是如何通过手写汇编、删减调试工具塞入梦幻、拆分双版本以及克服通信难关完成初代《红·绿》的？"
+description: "初代《宝可梦 红·绿》在1990至1996年开发期间，面对小规模团队、资金压力与 Game Boy 卡带容量及通信硬件限制，在程序设计、图鉴数量、双版本拆分与调试收尾上作出了哪些具体取舍？"
 ---

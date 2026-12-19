@@ -1,27 +1,27 @@
 ---
 layout: library
-title: "宝可梦 30 年开发思想编年史"
-title_en: "30-Year Pokémon Intellectual Chronology"
-title_ja: "ポケモン30年開発思想編年史"
-crumb: "30年思想编年史"
+title: "宝可梦 30 年开发编年史"
+title_en: "30-Year Pokémon Development Chronology"
+title_ja: "ポケモン30年開発編年史"
+crumb: "30年开发编年史"
 ref_lang: true
 ref_section_en: "Research Dossiers"
 ref_section_ja: "テーマ考証"
 ref_section_url: "/topics/"
 ref_here_en: "30-Year Chronology"
-ref_here_ja: "30年思想編年史"
+ref_here_ja: "30年開発編年史"
 permalink: /topics/chronology/
-description: "1989–2026 宝可梦开发思想演进九大世代总编年表：硬件约束、哲学范式、系统突破、一手双语原话证据与辩证张力。"
+description: "1989–2026 宝可梦开发脉络九阶段编年表：硬件条件、设计重心、系统变化、开发取舍与一手双语原话摘录。"
 ---
 {%- assign ch = site.data.topics_site.chronology -%}
 {%- assign ti = site.data.topics_i18n -%}
 <div class="tp-hub tp-chrono" data-pagefind-body data-pagefind-filter="edition:zh">
   <header class="library__head tp-hero">
-    <p class="library__eyebrow">Intellectual Chronology · 1989–2026</p>
-    <h1 class="library__title">{{ "宝可梦 30 年开发思想编年史" | tri: "30-Year Pokémon Intellectual Chronology", "ポケモン30年開発思想編年史" }}</h1>
-    <p class="library__lead rl-zh">从 1989 年《Capsule Monsters》企划书与 Game Boy 通信线缆起步，直至无缝开放世界与都市共生构想：将三十余年的开发史划分为 <b>{{ ch.total_eras }}</b> 个思想世代，横向对齐每一世代的<b>硬件边界、核心哲学范式、底层技术突破、设计演进与内在辩证张力</b>，并以 <b>{{ ch.total_literature }}</b> 处经核验的一手双语原话锚定历史现场。</p>
-    <p class="library__lead rl-en" lang="en">From the 1989 <i>Capsule Monsters</i> pitch and Game Boy link cable to seamless open worlds: three decades of development mapped into <b>{{ ch.total_eras }}</b> eras, aligning hardware constraints, design paradigms, technical breakthroughs, and creative tensions—anchored by <b>{{ ch.total_literature }}</b> verified primary quotes.</p>
-    <p class="library__lead rl-ja" lang="ja">1989 年の『カプセルモンスターズ』企画書とゲームボーイの通信ケーブルから、シームレスなオープンワールドと都市共生構想まで。30余年の開発史を <b>{{ ch.total_eras }}</b> の思想世代に整理し、ハード制約・設計思想・技術革新を <b>{{ ch.total_literature }}</b> 件の一次原文で裏付けています。</p>
+    <p class="library__eyebrow">Development Chronology · 1989–2026</p>
+    <h1 class="library__title">{{ "宝可梦 30 年开发编年史" | tri: "30-Year Pokémon Development Chronology", "ポケモン30年開発編年史" }}</h1>
+    <p class="library__lead rl-zh">从 1989 年《Capsule Monsters》企划书与 Game Boy 通信线缆起步，到近年无缝开放世界地图与即时动作玩法尝试：将三十余年开发历程划分为 <b>{{ ch.total_eras }}</b> 个阶段，梳理各阶段的<b>硬件条件、设计重心、技术做法、系统变化与开发取舍</b>，并以 <b>{{ ch.total_literature }}</b> 处经核验的一手双语原话对照具体访谈出处。</p>
+    <p class="library__lead rl-en" lang="en">From the 1989 <i>Capsule Monsters</i> pitch and Game Boy link cable to seamless open-world maps and real-time action experiments: three decades of development mapped into <b>{{ ch.total_eras }}</b> stages covering hardware conditions, design focus, engineering methods, system changes, and trade-offs—anchored by <b>{{ ch.total_literature }}</b> verified primary quotes.</p>
+    <p class="library__lead rl-ja" lang="ja">1989 年の『カプセルモンスターズ』企画書とゲームボーイの通信ケーブルから、シームレスなオープンワールドやアクション性の模索まで。30余年の開発史を <b>{{ ch.total_eras }}</b> 段階に分け、ハード条件・設計の軸・技術手法・システム変化と取捨選択を <b>{{ ch.total_literature }}</b> 件の一次原文と照合して整理しています。</p>
     <p class="ref-lang-note rl-en" lang="en">Analytical commentary is currently in Chinese; click “Expand all original quotes” below to inspect every original Japanese/English primary quote inline.</p>
     <p class="ref-lang-note rl-ja" lang="ja">解説文は中国語ベースですが、下のボタンからすべての一次資料の原文引用（日本語・英語）を一括展開して確認できます。</p>
     <div class="tp-toolbar">
@@ -30,7 +30,7 @@ description: "1989–2026 宝可梦开发思想演进九大世代总编年表：
     </div>
   </header>
 
-  <nav class="tp-eranav" aria-label="按思想世代跳转" data-aria-en="Jump by era" data-aria-ja="時代別に移動">
+  <nav class="tp-eranav" aria-label="按开发阶段跳转" data-aria-en="Jump by stage" data-aria-ja="段階別に移動">
     {%- for era in ch.eras -%}
     {%- assign ei = ti.eras[era.era_id] -%}
     <a class="tp-eranav__item" href="#{{ era.era_id }}">
@@ -66,17 +66,17 @@ description: "1989–2026 宝可梦开发思想演进九大世代总编年表：
       </header>
 
       <div class="tp-era__paradigm">
-        <p class="tp-eyebrow">{{ "核心哲学范式 · Philosophical Paradigm" | tri: "Philosophical Paradigm", "哲学的パラダイム・設計思想" }}</p>
+        <p class="tp-eyebrow">{{ "本阶段设计重心 · Design Focus" | tri: "Design Focus", "この段階の設計方針" }}</p>
         <p class="tp-era__paradigm-text">{{ era.philosophical_paradigm }}</p>
-        <p class="tp-era__context"><b>{{ "时代背景：" | tri: "Historical Context: ", "時代背景：" }}</b>{{ era.historical_context }}</p>
+        <p class="tp-era__context"><b>{{ "开发背景：" | tri: "Development Context: ", "開発背景：" }}</b>{{ era.historical_context }}</p>
         {%- if era.key_figures_and_governance != "" -%}
-        <p class="tp-era__figures"><b>{{ "关键主创与治理架构：" | tri: "Key Creators & Governance: ", "主要クリエイター・体制：" }}</b>{{ era.key_figures_and_governance }}</p>
+        <p class="tp-era__figures"><b>{{ "主要主创与分工：" | tri: "Key Creators & Roles: ", "主要クリエイター・分担：" }}</b>{{ era.key_figures_and_governance }}</p>
         {%- endif -%}
       </div>
 
       <div class="tp-era__cols">
         <div class="tp-era__box">
-          <h3><i class="fas fa-code" aria-hidden="true"></i> {{ "底层技术突破" | tri: "Technical Breakthroughs", "技術的ブレイクスルー" }}</h3>
+          <h3><i class="fas fa-code" aria-hidden="true"></i> {{ "硬件条件与技术做法" | tri: "Hardware & Technical Approaches", "ハード条件と技術手法" }}</h3>
           <ul>
             {%- for tb in era.technical_breakthroughs -%}
             <li>{{ tb }}</li>
@@ -84,7 +84,7 @@ description: "1989–2026 宝可梦开发思想演进九大世代总编年表：
           </ul>
         </div>
         <div class="tp-era__box">
-          <h3><i class="fas fa-chess-board" aria-hidden="true"></i> {{ "游戏设计演进" | tri: "Game Design Evolution", "ゲームデザインの進化" }}</h3>
+          <h3><i class="fas fa-chess-board" aria-hidden="true"></i> {{ "系统与玩法变化" | tri: "Systems & Gameplay Changes", "システムと遊びの変化" }}</h3>
           <ul>
             {%- for gd in era.game_design_evolution -%}
             <li>{{ gd }}</li>
@@ -95,14 +95,14 @@ description: "1989–2026 宝可梦开发思想演进九大世代总编年表：
 
       {%- if era.worldview_and_narrative != "" -%}
       <div class="tp-era__narrative">
-        <h3><i class="fas fa-earth-asia" aria-hidden="true"></i> {{ "世界观与叙事转向" | tri: "Worldview & Narrative Shifts", "世界観と物語構造の転換" }}</h3>
+        <h3><i class="fas fa-earth-asia" aria-hidden="true"></i> {{ "舞台与叙事设定" | tri: "Setting & Narrative", "舞台と物語設定" }}</h3>
         <p>{{ era.worldview_and_narrative }}</p>
       </div>
       {%- endif -%}
 
       {%- if era.dialectical_tensions.size > 0 -%}
       <div class="tp-era__tensions">
-        <h3><i class="fas fa-scale-balanced" aria-hidden="true"></i> {{ "世代内在辩证张力" | tri: "Generational Tensions", "世代内の緊張関係・ジレンマ" }}</h3>
+        <h3><i class="fas fa-scale-balanced" aria-hidden="true"></i> {{ "开发中的取舍与矛盾" | tri: "Development Trade-offs & Tensions", "開発上の取捨選択と課題" }}</h3>
         <ul>
           {%- for dt in era.dialectical_tensions -%}
           <li>{{ dt }}</li>
@@ -113,7 +113,7 @@ description: "1989–2026 宝可梦开发思想演进九大世代总编年表：
 
       {%- if era.supporting_literature.size > 0 -%}
       <div class="tp-era__lit">
-        <h3><i class="fas fa-quote-left" aria-hidden="true"></i> {{ "核心支撑文献与一手原话" | tri: "Primary Sources & Original Quotes", "中核一次資料と原文引用" }}（{{ era.supporting_literature.size }}）</h3>
+        <h3><i class="fas fa-quote-left" aria-hidden="true"></i> {{ "代表文献与原话摘录" | tri: "Representative Sources & Quotes", "代表文献と原文抜粋" }}（{{ era.supporting_literature.size }}）</h3>
         <div class="tp-sources">
           {%- for lit in era.supporting_literature -%}
           <article class="tp-source tp-source--compact">
@@ -158,7 +158,7 @@ description: "1989–2026 宝可梦开发思想演进九大世代总编年表：
       {%- endif -%}
 
       {%- if era.cross_topic_resonances.size > 0 -%}
-      <footer class="tp-era__resonances" aria-label="跨专题共振" data-aria-en="Linked dossiers" data-aria-ja="関連テーマ考証">
+      <footer class="tp-era__resonances" aria-label="关联考证专题" data-aria-en="Related dossiers" data-aria-ja="関連テーマ考証">
         <span class="tp-era__res-label">{{ "关联考证专题：" | tri: "Related Dossiers: ", "関連テーマ考証：" }}</span>
         <div class="tp-era__res-list">
           {%- for res in era.cross_topic_resonances -%}

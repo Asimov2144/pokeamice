@@ -200,7 +200,7 @@ parallel_items:
    - `people`、`works`、`organizations`、`events` 由 `ruby tools/build-resource-index.rb` 汇总生成 `_data/resource-index.json`，驱动 [人物库](/people/)、[作品库](/works/) 与文章底部自动关联推荐；人物统一归并至规范 `/people/<slug>/` 档案页，消除异名与旧路径分叉。
 2. **本篇提及图鉴层（`_data/post_lore.yml`）**：
    - 记录单篇访谈实际谈及的宝可梦物种、招式、特性、地点与设计概念，在文章末尾渲染可折叠的「本篇提到」图鉴卡片层。
-3. **专题考证与 30 年思想编年史（`/topics/`）**：
+3. **专题考证与 30 年开发编年史（`/topics/`）**：
    - 专题考证源数据位于 `data/pilot_topic_*.yml`、`data/master_intellectual_chronology.yml` 与 `data/cross_topic_network_analysis.yml`，由 `python tools/build-topics-site.py` 交叉核验全库文献并生成 `_data/topics_site.yml` 与 `_data/topic_backlinks.yml`。
    - 每条专题引文必须具备可核验的 `interview_id` 与原文锚点，自动精确回链至站内文章的 `#segment-N` 具体对话回合；尚未托管全文的原刊摘录须显式标记 `is_unpublished`，绝不生成死链。
 
@@ -249,7 +249,7 @@ references:
 # 1. 更新实体索引与人物/作品/组织/事件聚合页
 ruby tools/build-resource-index.rb
 
-# 2. 更新 14 个研究专题、30 年思想编年史与文章 #segment-N 回链
+# 2. 更新 14 个研究专题、30 年开发编年史与文章 #segment-N 回链
 python tools/build-topics-site.py
 
 # 3. 更新书刊档案（/books/）书目交叉引用与纸本杂志分期总表

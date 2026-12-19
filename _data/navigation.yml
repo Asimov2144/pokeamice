@@ -48,7 +48,7 @@ main:
         url: /search/
       - title: "专题考证"
         url: /topics/
-      - title: "30年思想编年史"
+      - title: "30年开发编年史"
         url: /topics/chronology/
       - title: "人物库"
         url: /people/

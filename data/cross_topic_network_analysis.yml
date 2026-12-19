@@ -1,7 +1,7 @@
 version: 1.9.0
-updated_at: '2026-11-14T02:30:00+09:00'
-title: PokeAmice Docs 试点专题全景交叉网络分析模型（14 大专题全景拓扑版）
-description: 涵盖 14 个试点专题、140 篇文献条目、107 篇独立文献、70 组跨文献关联、14x14 专题共现矩阵、19 个枢纽节点、主创双模网络及 42 组辩证演化轴。
+updated_at: '2026-12-20T05:15:00+09:00'
+title: PokeAmice Docs 14 个开发史研究专题交叉引证网络数据
+description: 汇总 14 个研究专题、140 条文献引证、107 篇独立文献、70 组跨文献对照、14x14 共现矩阵与 19 篇多专题共享文献。
 network_summary:
   total_topics: 14
   total_article_entries: 140
@@ -51,7 +51,7 @@ topic_nodes:
   report_file: docs/pilot_topic_audio_design_report.md
 - topic_id: concept:hardware-limits+dev-cycle
   hierarchical_id: tech-history.gen1-dev-secrets
-  topic_name: 初代开发秘辛与技术妥协（First Generation Development Secrets & Technical Compromises）
+  topic_name: 初代开发经过与硬件取舍（First-Generation Development & Hardware Trade-offs）
   facet: tech
   sub_facets:
   - process
@@ -73,7 +73,7 @@ topic_nodes:
   report_file: docs/pilot_topic_gen1_dev_secrets_report.md
 - topic_id: concept:world-building+nature-and-bugs
   hierarchical_id: design-ecology.creature-biology
-  topic_name: 宝可梦生态与拟真生物学（Pokémon Ecology & Realistic Biology）
+  topic_name: 宝可梦生态设定与生物学参考（Pokémon Ecology & Biological References）
   facet: design
   sub_facets:
   - art
@@ -92,7 +92,7 @@ topic_nodes:
   report_file: docs/pilot_topic_pokemon_ecology_report.md
 - topic_id: concept:naming
   hierarchical_id: design-language.pokemon-naming
-  topic_name: 宝可梦命名与双关语学（Pokémon Naming & Wordplay Linguistics）
+  topic_name: 宝可梦命名规则与多语本地化（Pokémon Naming & Multilingual Localization）
   facet: design
   sub_facets:
   - story
@@ -136,7 +136,7 @@ topic_nodes:
   report_file: docs/pilot_topic_game_communication_report.md
 - topic_id: concept:generations+dev-cycle
   hierarchical_id: dev-history.generational-transition
-  topic_name: 不同世代的开发过程与范式转移（Development Process & Generational Transitions）
+  topic_name: 历代软硬件更迭与开发流程（Generational Transitions & Development Process）
   facet: process
   sub_facets:
   - franchise
@@ -173,7 +173,7 @@ topic_nodes:
   report_file: docs/pilot_topic_battle_mechanics_report.md
 - topic_id: concept:pokemon-design+art-direction
   hierarchical_id: art-design.visual-and-character-artistry
-  topic_name: 图形美术与角色视觉设计演变（Visual Design & Character Artistry）
+  topic_name: 美术设定与角色视觉设计演变（Visual Design & Character Art Direction）
   facet: art
   sub_facets:
   - design
@@ -193,7 +193,7 @@ topic_nodes:
   report_file: docs/pilot_topic_character_design_report.md
 - topic_id: concept:world-building+mythology
   hierarchical_id: story-narrative.worldview-and-mythology
-  topic_name: 世界观叙事与神话哲学体系（Lore, Myth & Worldview Narrative）
+  topic_name: 世界观设定与传说叙事演变（Worldbuilding, Lore & Mythological Narrative）
   facet: story
   sub_facets:
   - design
@@ -211,7 +211,7 @@ topic_nodes:
   report_file: docs/pilot_topic_worldview_mythology_report.md
 - topic_id: concept:media-mix+anime
   hierarchical_id: media-mix.anime-and-cinematic-narrative
-  topic_name: 媒介混合与动画电影叙事学（Media Mix, Anime & Cinematic Narrative）
+  topic_name: 跨媒体展开与动画剧场版创作（Media Mix, Anime & Movie Production）
   facet: media_mix
   sub_facets:
   - anime
@@ -228,7 +228,7 @@ topic_nodes:
   report_file: docs/pilot_topic_media_mix_anime_report.md
 - topic_id: concept:spinoffs+outsourcing
   hierarchical_id: spinoffs.outsourcing-and-genre-expansion
-  topic_name: 外包开发与旁支玩法扩荒（Spinoffs, Outsourcing & Genre Expansion）
+  topic_name: 外部合作开发与衍生作品拓展（Spin-offs, External Studios & Genre Expansion）
   facet: game_design
   sub_facets:
   - spinoff
@@ -245,7 +245,7 @@ topic_nodes:
   report_file: docs/pilot_topic_spinoffs_outsourcing_report.md
 - topic_id: concept:tcg+creatures
   hierarchical_id: tcg.creatures-craft-and-card-design
-  topic_name: 宝可梦集换式卡牌与Creatures造物工艺（Trading Card Game, Creatures Craft & Card Design）
+  topic_name: 集换式卡牌开发与 Creatures 制作体系（Pokémon TCG Development & Creatures Production）
   facet: game_design
   sub_facets:
   - tcg
@@ -262,7 +262,7 @@ topic_nodes:
   report_file: docs/pilot_topic_pokemon_tcg_report.md
 - topic_id: concept:studio-culture+gear-project
   hierarchical_id: team-culture.studio-and-gear-project
-  topic_name: 工作室文化、新生代培育与 Gear Project 原创机制（Studio Culture, Next-Gen Mentoring & Gear Project）
+  topic_name: 工作室文化、新人培养与 Gear Project 制度（Studio Culture, Staff Training & Gear Project）
   facet: team
   sub_facets:
   - gear_project

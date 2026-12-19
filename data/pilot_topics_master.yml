@@ -1,6 +1,6 @@
 version: 1.9.0
-updated_at: '2026-11-14T02:30:00+09:00'
-description: PokeAmice Docs 14 个试点专题全景总索引与跨专题枢纽网络（包含全部 14 个专题、140 篇文献条目、107 篇独立文献、70 组跨文献关联、70 阶读者研读路径与 19 个枢纽节点）。
+updated_at: '2026-12-20T05:15:00+09:00'
+description: PokeAmice Docs 14 个开发史研究专题总索引与跨专题共享文献表（含 14 个专题、140 条文献引证、107 篇独立文献、70 组跨文献对照、70 步导读与 19 篇枢纽文献）。
 statistics:
   total_topics: 14
   total_article_entries: 140
@@ -17,7 +17,7 @@ topics:
   - world-building
   - culture
   - travel
-  core_question: 开发者在设计各个宝可梦地区（关都、城都、丰缘、神奥、合众、卡洛斯、阿罗拉、伽勒尔、帕底亚）时，是如何从现实地理、人文建筑与当地生态中取材，并在虚构与写实之间进行提炼平衡的？
+  core_question: 《宝可梦》历代主系列在设计游戏地区时，如何从日本地方与海外国家、城市的现实地理、建筑地标和自然生态中取材，并将其转化为游戏地图与地方设定？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_stage_model.yml
@@ -30,46 +30,46 @@ topics:
   - tech
   - process
   - system
-  core_question: 在 Game Boy 仅有 4 个声道（2 方波、1 三角波、1 噪声）且无专用采样声卡的极端硬件限制下，增田顺一与音频团队是如何手写底层汇编声音驱动（Sound Driver）、合成 151 种宝可梦叫声，并在后续世代（GBC/GBA/NDS/3DS）持续演进声音表现力的？
+  core_question: 在 Game Boy 仅有 4 个声道（2 方波、1 三角波、1 噪声）的硬件条件下，增田顺一与声音团队如何编写声音驱动程序、合成宝可梦叫声，并在后续掌机世代逐步调整作曲与音频制作流程？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_audio_design.yml
   report_file: docs/pilot_topic_audio_design_report.md
 - topic_id: concept:hardware-limits+dev-cycle
   hierarchical_id: tech-history.gen1-dev-secrets
-  topic_name: 初代开发秘辛与技术妥协（First Generation Development Secrets & Technical Compromises）
+  topic_name: 初代开发经过与硬件取舍（First-Generation Development & Hardware Trade-offs）
   facet: tech
   sub_facets:
   - process
   - system
   - design
-  core_question: 在长达六年的极度贫困与 Game Boy 仅有 512KB~1MB ROM 的残酷硬件机能限制下，Game Freak 团队是如何通过手写汇编、删减调试工具塞入梦幻、拆分双版本以及克服通信难关完成初代《红·绿》的？
+  core_question: 初代《宝可梦 红·绿》在1990至1996年开发期间，面对小规模团队、资金压力与 Game Boy 卡带容量及通信硬件限制，在程序设计、图鉴数量、双版本拆分与调试收尾上作出了哪些具体取舍？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_gen1_dev_secrets.yml
   report_file: docs/pilot_topic_gen1_dev_secrets_report.md
 - topic_id: concept:world-building+nature-and-bugs
   hierarchical_id: design-ecology.creature-biology
-  topic_name: 宝可梦生态与拟真生物学（Pokémon Ecology & Realistic Biology）
+  topic_name: 宝可梦生态设定与生物学参考（Pokémon Ecology & Biological References）
   facet: design
   sub_facets:
   - art
   - story
   - system
-  core_question: 开发者与生态学者是如何让宝可梦看起来像真实栖息在自然界中的生物的？食物链、共生天敌关系、骨骼肌肉解剖学以及‘没有现实动物’的世界观生命伦理是如何构建的？
+  core_question: 开发团队如何参考现实昆虫与动物习性，在宝可梦造型、图鉴说明文及衍生作品中构建捕食、共生与日常作息等生态设定？在“没有普通现实动物”的世界观下，这些生物设定又存在哪些取舍与边界？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_pokemon_ecology.yml
   report_file: docs/pilot_topic_pokemon_ecology_report.md
 - topic_id: concept:naming
   hierarchical_id: design-language.pokemon-naming
-  topic_name: 宝可梦命名与双关语学（Pokémon Naming & Wordplay Linguistics）
+  topic_name: 宝可梦命名规则与多语本地化（Pokémon Naming & Multilingual Localization）
   facet: design
   sub_facets:
   - story
   - culture
   - system
-  core_question: 开发者是如何通过词根拼合（Portmanteau）、多国双关语、拟声拟态词以及音韵象征学为千余只宝可梦命名的？在 Game Boy 5文字限制与全球7国语言同步出海的跨文化禁忌中，命名团队又是如何平衡本地化与统一辨识度的？
+  core_question: 开发团队如何运用双词根拼合、拟声拟态词与双关语为宝可梦命名？面对早期掌机字数上限及多国语言同步发售时的语音、文化与商标差异，团队又如何权衡意译本地化与全球统一名称？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_pokemon_naming.yml
@@ -82,20 +82,20 @@ topics:
   - tech
   - culture
   - design
-  core_question: 开发者是如何将 Game Boy 原本仅用于竞技对抗的通信线缆，改造为“促成现实人际交流”的交换与对战机制的？从拆分双版本、通信进化，到移动系统GB、无线适配器、GTS 与现实位置社交，宝可梦团队是如何通过技术迭代不断重构玩家之间的社会学纽带的？
+  core_question: 开发者如何将 Game Boy 原本多用于对抗的通信连接线，拓展为以交换和对战为核心的联机机制？从双版本拆分、通信进化，到移动系统GB、无线适配器、红外通信与全球交换网络，通信硬件与联机玩法经历了怎样的演进？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_game_communication.yml
   report_file: docs/pilot_topic_game_communication_report.md
 - topic_id: concept:generations+dev-cycle
   hierarchical_id: dev-history.generational-transition
-  topic_name: 不同世代的开发过程与范式转移（Development Process & Generational Transitions）
+  topic_name: 历代软硬件更迭与开发流程（Generational Transitions & Development Process）
   facet: process
   sub_facets:
   - franchise
   - tech
   - design
-  core_question: 从初代 Game Boy 的生死存亡危机，到金银的终极集大成与岩田聪代码重构，再到红蓝宝石的引擎断代阵痛、珍钻的触控双屏探索、黑白的软重启、XY的3D化全球同步，以及现代世代的开发模式转型，GAME FREAK 是如何在长达三十年的软硬件代际更迭中，克服“重制与革新”的开发危机并实现代际范式转移（Paradigm Shifts）的？
+  core_question: 从 Game Boy 到 Nintendo Switch 的历次硬件更迭中，GAME FREAK 如何应对底层重构、双屏与 3D 化转型、全球同步发售等工程挑战？在不同世代的交接期，核心团队如何调整续作策略、开发分工与发售节奏？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_generational_dev.yml
@@ -108,89 +108,89 @@ topics:
   - design
   - tech
   - competitive
-  core_question: 开发者是如何在初代仅有15种属性且充满Bug的简单回合制基础上，构建起一套涵盖多属性相生相克、双打机制、物理特殊分离、数值平衡以及代际特殊对战机制（Mega/极巨化/太晶化）的深度竞技生态系统的？森本茂树与平衡团队又是如何在“儿童易懂性”与“硬核竞技深度”之间维持动态平衡的？
+  core_question: 宝可梦的战斗系统如何从初代的 15 种属性与基础数值公式，逐步演进出新属性增补、物理与特殊按招式划分、双打与多打以及超级进化等机制？森本茂树与战斗团队如何在降低培育门槛与维持策略深度之间调节平衡？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_battle_mechanics.yml
   report_file: docs/pilot_topic_battle_mechanics_report.md
 - topic_id: concept:pokemon-design+art-direction
   hierarchical_id: art-design.visual-and-character-artistry
-  topic_name: 图形美术与角色视觉设计演变（Visual Design & Character Artistry）
+  topic_name: 美术设定与角色视觉设计演变（Visual Design & Character Art Direction）
   facet: art
   sub_facets:
   - design
   - process
   - tech
-  core_question: 从初代 Game Boy 56×56 黑白 4 色极小点阵、四阶灰度与手工透明水彩设定图，到 GBA/NDS 的 2D 像素动态动画巅峰，再到 3DS《X·Y》全 3D 骨骼建模与现代数字渲染，杉森建、西田敦子、海野隆雄与设计团队是如何在硬件技术飞跃中始终坚守并演进“宝可梦独特视觉辨识度”的？他们的人类角色设计方法论（如依文本设定视觉化与“キャラかみ”专访阐述的设计习惯）与怪兽造型哲学（如皮卡丘的大福/松鼠起源与像素/水彩表达）又是如何奠定宝可梦全球视觉文化的？
+  core_question: 从初代四阶灰度点阵与透明水彩原画，到彩色像素动画与 3DS 全 3D 建模，设计团队如何在硬件更迭中维持统一的视觉风格？杉森建、西田敦子等主创在宝可梦造型与人类角色设定上形成了怎样的创作流程与分工机制？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_character_design.yml
   report_file: docs/pilot_topic_character_design_report.md
 - topic_id: concept:world-building+mythology
   hierarchical_id: story-narrative.worldview-and-mythology
-  topic_name: 世界观叙事与神话哲学体系（Lore, Myth & Worldview Narrative）
+  topic_name: 世界观设定与传说叙事演变（Worldbuilding, Lore & Mythological Narrative）
   facet: story
   sub_facets:
   - design
   - lore
   - philosophy
-  core_question: 宝可梦的世界观叙事是如何从初代关都乡野抓虫的低魔日常，逐步演变为涵盖神奥创世神学、相对论反物质维度、合众“真实与理想”双主题、三千年古代战争与生死伦理、乃至究极异兽与平行世界支线的？首藤刚志、增田顺一、大森滋与世界概念团队又是如何在游戏体验优先的前提下，维系世界观设定与跨媒体作品间的一致性与思想深度的？
+  core_question: 宝可梦的传说叙事如何从早期动画剧场版的生命反思，逐步扩展至神奥时空神话、合众“真实与理想”、卡洛斯古代史以及阿罗拉异界与平行分支设定？世界概念团队如何在游戏体验优先的原则下保持生态与跨媒体设定的一致性？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_worldview_mythology.yml
   report_file: docs/pilot_topic_worldview_mythology_report.md
 - topic_id: concept:media-mix+anime
   hierarchical_id: media-mix.anime-and-cinematic-narrative
-  topic_name: 媒介混合与动画电影叙事学（Media Mix, Anime & Cinematic Narrative）
+  topic_name: 跨媒体展开与动画剧场版创作（Media Mix, Anime & Movie Production）
   facet: media_mix
   sub_facets:
   - anime
   - movies
   - production
   - cross_media
-  core_question: 宝可梦从1996年濒临商业流产的Game Boy黑白掌机卡带，是如何通过久保雅一的小学馆策划、任天堂跨媒体协同以及首藤刚志奠定的动画叙事基石，成功蜕变为人类商业史上最成功的“媒介混合（Media Mix）”超级IP的？在动画与剧场版的创作一线，首藤刚志与汤山邦彦又是如何跳脱出“游戏促销广告片”的狭隘定位，注入《伴我同行》离家出走少年母题、火箭队边缘人存在主义、动物消失与反驯化伦理、乃至洛奇亚与结晶塔的心理学哲思，从而赋予宝可梦超越世代的生命力？
+  core_question: 《宝可梦》早期如何通过小学馆杂志联动、制作委员会协同与动画立项建立跨媒体展开体系？在TV动画与剧场版创作中，首藤刚志与汤山邦彦又如何围绕《伴我同行》母题、火箭队三人组、声优叫声与人宠关系构建叙事与视听表达？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_media_mix_anime.yml
   report_file: docs/pilot_topic_media_mix_anime_report.md
 - topic_id: concept:spinoffs+outsourcing
   hierarchical_id: spinoffs.outsourcing-and-genre-expansion
-  topic_name: 外包开发与旁支玩法扩荒（Spinoffs, Outsourcing & Genre Expansion）
+  topic_name: 外部合作开发与衍生作品拓展（Spin-offs, External Studios & Genre Expansion）
   facet: game_design
   sub_facets:
   - spinoff
   - outsourcing
   - mechanics
   - genre_expansion
-  core_question: 从初代Game Boy单一维度的回合制JRPG，宝可梦是如何通过与Ambrella、HAL研究所、Genius Sonority、Spike Chunsoft、万代南梦宫、SELECT BUTTON等外部顶级工作室深度合作，成功突破传统游戏类型壁垒，繁衍出涵盖语音模拟、生态摄影、3D策略竞技、Roguelike地牢、硬核街机格斗、乃至生活健康娱乐化的庞大旁支宇宙的？石原恒和与任天堂/The Pokémon Company在长达近三十年的外包监理中，又是如何既彻底放权让外包团队发挥类型专长，又严守“宝可梦生态真实感与伙伴平等”的品牌边界的？
+  core_question: 《宝可梦》如何通过与多家外部工作室合作，将衍生作品拓展至语音交互、生态摄影、不可思议迷宫、动作格斗与睡眠记录等不同类型？石原恒和与宝可梦公司在合作中又如何平衡外部团队的类型专长与品牌监修边界？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_spinoffs_outsourcing.yml
   report_file: docs/pilot_topic_spinoffs_outsourcing_report.md
 - topic_id: concept:tcg+creatures
   hierarchical_id: tcg.creatures-craft-and-card-design
-  topic_name: 宝可梦集换式卡牌与Creatures造物工艺（Trading Card Game, Creatures Craft & Card Design）
+  topic_name: 集换式卡牌开发与 Creatures 制作体系（Pokémon TCG Development & Creatures Production）
   facet: game_design
   sub_facets:
   - tcg
   - creatures
   - craft
   - competitive
-  core_question: 宝可梦是如何在《红·绿》尚未发售的 1995 年便超前确立“实体纸牌”媒介战略，并由 Creatures、大山功一与有田满弘从手剪硬纸板与黑白点阵草图起步，锻造出风靡全球的《宝可梦集换式卡牌游戏（PTCG）》的？在长达近三十年的演进中，开发团队又如何一方面坚守基本玩法框架代代相传、一面持续推进卡面物理/数字交互（卡牌e、PTCG Pocket）、高风险博弈规则（TAG TEAM GX）、跨工种研发协作成长以及由玩家自身支撑的官方裁判/主办者赛事共同体？
+  core_question: 《宝可梦集换式卡牌游戏》在1995至1996年如何从手剪画纸原型与点阵参考图起步确立基础规则？在长期运营中，Creatures 与宝可梦公司又如何兼顾跨代不变的底层玩法、新机制平衡、实体与数字交互及玩家裁判赛事体系？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_pokemon_tcg.yml
   report_file: docs/pilot_topic_pokemon_tcg_report.md
 - topic_id: concept:studio-culture+gear-project
   hierarchical_id: team-culture.studio-and-gear-project
-  topic_name: 工作室文化、新生代培育与 Gear Project 原创机制（Studio Culture, Next-Gen Mentoring & Gear Project）
+  topic_name: 工作室文化、新人培养与 Gear Project 制度（Studio Culture, Staff Training & Gear Project）
   facet: team
   sub_facets:
   - gear_project
   - studio_culture
   - mentoring
   - r_and_d
-  core_question: 作为凭借《宝可梦》席卷全球的工作室，GAME FREAK 是如何通过制度化的原创孵化机制（从《螺旋破坏者》的偷偷立项到 GEAR / Gear Project 的“3人×3个月”自由提案规则，再到第一/第二制作组双轨制与研究开发部技术中台），在持续支撑超大型 IP 迭代的同时保持小作坊式的创作活力，并借由“禅问答”式思维训练、“掀桌重做”新人研修、绝对实力主义与公开协作文化完成制作人/总监/新人的代际接力？
+  core_question: GAME FREAK 如何通过“3人×3个月”的 Gear Project 制度、双制作组与研究开发部推进原创开发与多平台技术积累？工作室又如何借助新人桌游研修、“禅问答”训练与实力评价机制培养年轻总监与开发人才？
   articles_count: 10
   relations_count: 5
   data_file: data/pilot_topic_studio_gear_project.yml

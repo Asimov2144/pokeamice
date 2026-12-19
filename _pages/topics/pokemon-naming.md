@@ -1,8 +1,8 @@
 ---
 layout: topic-detail
-title: "宝可梦命名与双关语学"
-crumb: "宝可梦命名与双关语学"
+title: "宝可梦命名规则与多语本地化"
+crumb: "宝可梦命名规则与多语本地化"
 topic_slug: "pokemon-naming"
 permalink: /topics/pokemon-naming/
-description: "开发者是如何通过词根拼合（Portmanteau）、多国双关语、拟声拟态词以及音韵象征学为千余只宝可梦命名的？在 Game Boy 5文字限制与全球7国语言同步出海的跨文化禁忌中，命名团队又是如何平衡本地化与统一辨识度的？"
+description: "开发团队如何运用双词根拼合、拟声拟态词与双关语为宝可梦命名？面对早期掌机字数上限及多国语言同步发售时的语音、文化与商标差异，团队又如何权衡意译本地化与全球统一名称？"
 ---
