@@ -1,24 +1,24 @@
 version: 1.0.0
 topic_id: concept:studio-culture+gear-project
 hierarchical_id: team-culture.studio-and-gear-project
-topic_name: 工作室文化、新生代培育与 Gear Project 原创机制（Studio Culture, Next-Gen Mentoring & Gear Project）
+topic_name: 工作室文化、新人培养与 Gear Project 制度（Studio Culture, Staff Training & Gear Project）
 facet: team
 sub_facets:
 - gear_project
 - studio_culture
 - mentoring
 - r_and_d
-core_question: 作为凭借《宝可梦》席卷全球的工作室，GAME FREAK 是如何通过制度化的原创孵化机制（从《螺旋破坏者》的偷偷立项到 GEAR / Gear Project 的“3人×3个月”自由提案规则，再到第一/第二制作组双轨制与研究开发部技术中台），在持续支撑超大型 IP 迭代的同时保持小作坊式的创作活力，并借由“禅问答”式思维训练、“掀桌重做”新人研修、绝对实力主义与公开协作文化完成制作人/总监/新人的代际接力？
+core_question: GAME FREAK 如何通过“3人×3个月”的 Gear Project 制度、双制作组与研究开发部推进原创开发与多平台技术积累？工作室又如何借助新人桌游研修、“禅问答”训练与实力评价机制培养年轻总监与开发人才？
 topic_boundaries:
   inclusions:
-  - 前 Gear Project 原创原点：2005 年《螺旋破坏者》在《宝可梦》系列开发空窗期由杉森建低调发起、以《Quinty》动作原点回流实现全社全员锻炼与原创突破；
-  - GEAR / Gear Project 制度设计：2011 年前后确立跨职种员工“集齐3人即获3个月原型制作权”并配套自主发行的机制，对比谷歌“20%法则”的赛制差异，以及《纸牌马》《TEMBO》《GIGA WRECKER》的多平台/多类型试水；
-  - 技术中台与双轨反馈：2013 年《X·Y》全3D化危机促成研究开发部（R&D）设立与后续 TA 融入，以及 2019 年确立“第一制作组（Gear Project）”优先定位与第二制作组（宝可梦）间技术、视角与总监才能的反哺环路；
-  - 新生代培育法与“绝对实力主义”：从田尻智—增田顺一学习会与赫伊津哈《游戏的人》书单，到大森滋的“禅问答”新人启发、策划新人的模拟桌游“掀桌重做”研修、《USUM》年轻化交棒与增田顺一要点把关、“无年功序列/无事前通气”及 2024 应届新人多工种协作生态。
+  - Gear Project 之前的原创尝试：2005年《螺旋破坏者》在《宝可梦》开发空窗期由杉森建低调发起，延续《Quinty》动作游戏起点进行团队练兵；
+  - GEAR / Gear Project 制度规则与作品实践：2010年前后确立“集齐含本人在内3人即可获3个月原型制作期”的提案机制及自主发行尝试，与谷歌“20%法则”的差异，以及《纸牌马》《TEMBO》《GIGA WRECKER》的多平台开发经验；
+  - 研究开发部（R&D）与双制作组协同：受《X·Y》全3D化开发规模扩大触动而设立研究开发部，以及2019年披露的第一制作组（Gear Project）与第二制作组（宝可梦）分工、人员混编与技术回流；
+  - 新人培养方法与内部评价文化：田尻智与增田顺一延续的内部学习会及《游戏的人》阅读传统、大森滋“禅问答”式连续追问、策划新人的实体桌游“掀桌重做”研修、《究极之日·究极之月》年轻制作人/总监接棒，以及不设年功序列、无需事前私下通气（根回）的跨工种协作环境。
   exclusions:
-  - 具体单一《宝可梦》正统世代的技术参数、图鉴数量或战斗数值平衡细节（分别归入初代秘辛、世代演进与战斗系统专题）；
-  - 外部合作商或宝可梦公司（TPC）内部商业岗位轮调（TPC 轮岗等已另见参考资料，本专题核心聚焦 GAME FREAK 内部开发组织、Gear Project 与育人文化）；
-  - 非一线开发者言论验证的外部坊间职场流言、匿名招聘评价或财务营收推测。
+  - 《宝可梦》主系列各世代的具体图鉴规模、图形参数或对战数值平衡细节（分别归入初代开发、世代演进与对战系统相关专题）；
+  - 外部合作工作室或宝可梦公司（TPC）内部的商业部门轮岗制度（本专题聚焦 GAME FREAK 内部研发组织、Gear Project 与人才培养）；
+  - 未经一线开发者访谈印证的外部职场传闻、匿名求职社区评价或财务营收推测。
 articles:
 - source_id: PKMN-1205
   source_title: CONTINUE 2005：GAME FREAK《螺旋破坏者》杉森建、吉田宏信访谈
@@ -26,7 +26,7 @@ articles:
   site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-continue-vol23-drill-dozer/
   original_url: 杂志扫描存档（CONTINUE Vol.23 / 2005-08-18）
   publication_date: '2005-08-18'
-  event_date: 2003-2005 (GBA《螺旋破坏者》原案潜行开发至发售前夕)
+  event_date: 2003-2005 (GBA《螺旋破坏者》企划开发至发售前夕)
   evidence_type: magazine_interview
   translation_status: complete
   verification_status: verified
@@ -34,16 +34,16 @@ articles:
   verbatim_quote:
     ja: 不安はすごくありました。でも、ウチはもともとアクションゲームから出発した会社だし、自分たちで作った『クインティ』をナムコさんに持ち込んで、ウチの会社の基礎ができたってこともあるわけで。そういう意味で原点回帰というか、こっそりと作って。で、あらカタできあがったところで、任天堂さんに持ち込んでっていう……。
     zh: 非常不安。不过我们本来就是从动作游戏起家的公司，把自己做的《Quinty》拿给南梦宫，才打下了公司的基础。从这个意义上说是回归原点，就悄悄做了。等大致成形之后，再拿给任天堂……
-  factual_summary: 在 Gear Project 制度尚未正式诞生之前的 2005 年，杉森建与吉田宏信详细复盘了 GBA 原创 2D 动作游戏《螺旋破坏者》的诞生契机：趁《宝可梦》大工程告一段落的空窗，杉森出于“想做连自己这名‘3D难民’都能乐在其中的 2D 动作游戏”与“跳脱既有角色武器框限”的冲动，仅向田尻智私下报备便启动制作，在大致成形后再呈交任天堂，让以《Quinty》起家却长期深耕 RPG 的团队重新唤醒动作开发肌群。
-  limitation: 2005 年同期杂志宣传访谈，未及反思该作发售后由上而下推动机制所暴露出的组织磨合问题。
-  next_action: 结合 PKMN-0737 阅读杉森建八年后对《螺旋破坏者》顶层推动教训与 GEAR 制度革新的深刻复盘。
+  factual_summary: 在 Gear Project 制度建立前的2005年，杉森建与吉田宏信回顾了 GBA 原创 2D 动作游戏《螺旋破坏者》的开发缘起：趁《宝可梦》项目告一段落的空档，杉森建希望制作一款跳出既有角色框架的 2D 动作游戏，回归公司早年以动作游戏《Quinty》起家的传统，遂仅向田尻智私下报备后低调启动试作，待原型大致成形后再提交任天堂发行。
+  limitation: 系2005年游戏发售前期的杂志宣传访谈，未涉及发售后团队对该项目由管理层自上而下推动所产生负荷的反思。
+  next_action: 结合 PKMN-0737 阅读杉森建八年后对《螺旋破坏者》开发组织经验的复盘及 GEAR 制度的创立原因。
 - source_id: PKMN-0737
   source_title: 4Gamer.net 2013：Game Freak杉森建与渡边哲也谈原点回归与自主发行
   docs_url: /interviews/2013-10-08-interview-4gamer-2013-solitiba.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-4gamer-2013-solitiba/
   original_url: https://www.4gamer.net/games/226/G022607/20131007064/
   publication_date: '2013-10-08'
-  event_date: 2010-2013 (GEAR内部制度设立约3年至首部自主发行作《纸牌马》问世)
+  event_date: 2010-2013 (GEAR内部制度运行约三年至首款自主发行作《纸牌马》推出)
   evidence_type: web_interview
   translation_status: complete
   verification_status: verified
@@ -51,16 +51,16 @@ articles:
   verbatim_quote:
     ja: まず「GEAR」という取り組みについてご説明しますと，これは，プログラマーだろうがデザイナーだろうが，企画書を書いて，それに賛同する人が自分を含めて3人以上集められれば，3か月間そのゲームを作ってよいという，ゲームフリーク社内の新しい制度です。新しいといっても，もう3年くらい前からやっているんですけど。
     zh: 先介绍一下 GEAR。这是公司内部的一项制度：不管是程序员还是设计师，只要写出企划书，并找到包括自己在内至少三个人认同这个点子，就可以用三个月的时间做这款游戏。说是新制度，其实大概三年前就已经开始了。
-  factual_summary: 杉森建与开发一部部长渡边哲也首次面向媒体系统揭秘 GEAR 制度的真实源起与运作法则：反省《螺旋破坏者》靠高层推动令现场陷入被动与高负荷的教训后，公司决定反向授权一线员工——不论程序员还是设计师，只要写好企划并凑齐含本人在内至少 3 名志同道合者，即可获批 3 个月原型开发期（并设后续 3 个月深化筛选），以“少人数竞标淘汰而非平均分配工时”区别于谷歌“20%法则”，最终孵化出田谷正夫与一之濑刚打造、公司首次自主发行的 3DS 黑马《纸牌马》。
-  limitation: 聚焦 2013 年机制草创期与《纸牌马》个案，尚未涉及多平台扩展及第一制作组设立后的体系进化。
-  next_action: 保持已核验状态，作为确立 GEAR 正式制度边界（3人×3个月）的奠基文件。
+  factual_summary: 杉森建与开发一部部长渡边哲也在 4Gamer 访谈中系统介绍内部“GEAR”制度的来历与规则：总结《螺旋破坏者》由高层主导导致现场被动且负担较重的经验后，公司改为向基层员工开放提案权——无论程序员还是设计师，只要撰写企划书并召集包括自己在内至少3名认同者，即可获得3个月原型制作期（通过筛选后再追加3个月深化）；该机制以少数人提案竞争区别于全员均摊时间的谷歌“20%法则”，并由此孵化出田谷正夫与一之濑刚开发、公司首次自主发行的 3DS 作品《纸牌马》。
+  limitation: 系2013年《纸牌马》推出节点的媒体访谈，主要反映 GEAR 制度初期规则，尚未涵盖后续多平台主机开发及第一制作组建制。
+  next_action: 衔接 PKMN-1023 与 PKMN-0035，查看该制度如何从掌机小品扩展至多平台开发与常设第一制作组。
 - source_id: PKMN-1023
   source_title: GAME FREAK 官方访谈 齿轮企划特别篇：『TEMBO THE BADASS ELEPHANT』横版动作爆破开发秘话（James Turner × T.M.）
   docs_url: /interviews/2015-08-01-interview-gamefreak-gear-tembo-turner.html
   site_url: https://docs.pokeamice.com/developer-interviews/gamefreak-recruit/interview-gamefreak-gear-tembo-turner/
   original_url: https://www.gamefreak.co.jp/recruit/interview_01.html
   publication_date: '2015-10-12'
-  event_date: 2014-2015 (《TEMBO》以Gear Project立项并用Unity挑战三平台同步研发)
+  event_date: 2014-2015 (《TEMBO》依托Gear Project立项并使用Unity同步开发三平台版本)
   evidence_type: official_recruit_interview
   translation_status: complete
   verification_status: verified
@@ -68,16 +68,16 @@ articles:
   verbatim_quote:
     ja: マルチプラットフォームは初めてだったので、やっぱり苦労しました。PC上だと動くのに、Xbox Oneだとうまく動かない、カクカクする、うまく表示されない、など。開発前は、Unityを使えば比較的楽に派手なものが作れるだろうと思っていたんですが、実際には同時に3種類のプラットフォームに向けて開発するのはかなり大変でした。
     zh: 因为是多平台，第一次做，所以还是很辛苦。在 PC 上能运行，但在 Xbox One 上却运行不好、卡顿、显示不正常等等。开发前我以为用 Unity 就能比较轻松地做出华丽的东西，但实际上同时面向 3 种平台开发是相当困难的。
-  factual_summary: 2009 年入职的英国籍设计师 James Turner 在执导《HarmoKnight》后再次依托 Gear Project 担任《TEMBO THE BADASS ELEPHANT》总监，并与 3D 图形设计师 T.M. 复盘“从提案到发售全程主导”的罕见体验：团队首次使用 Unity 同时面向 PS4、Xbox One 与 Steam 三大高规格平台，直面多平台性能调优与世嘉海外发行协同的艰巨考验，印证了 Gear Project 对“跨文化人才担任总监”与“任天堂生态外新引擎/多平台实战练兵”的独特制度红利。
-  limitation: 招聘官网宣传专栏，对后期商业反响着墨较轻，部分非关键员工仅以首字母署名。
-  next_action: 搭配 PKMN-1024 与 PKMN-0035 阅读 multi-platform 开发经验如何反哺研究开发部（R&D）与主系列工程管线。
+  factual_summary: 2009年入职的英国籍设计师 James Turner 在执导《节奏猎人》后再次通过 Gear Project 担任《TEMBO THE BADASS ELEPHANT》总监，并与 3D 设计师 T.M. 回顾开发过程：团队首次采用 Unity 引擎同步面向 PS4、Xbox One 与 Steam 三个平台开发，在跨硬件性能优化及与世嘉合作海外发行上经历了较多摸索，也让设计师出身的主创积累了从企划提案到发售全程统筹的经验。
+  limitation: 系公司招聘官网访谈，侧重开发历练与个人成长体验，未披露项目开发成本与发售后具体销量数据，部分员工仅以首字母署名。
+  next_action: 搭配 PKMN-1024 与 PKMN-0035 阅读多平台开发经验如何与研究开发部（R&D）及《宝可梦》主系列产生协同。
 - source_id: PKMN-1024
   source_title: GAME FREAK 招聘网站 2015：研究开发部 S.T. 与 M.I. 谈成立经过与目标
   docs_url: /interviews/2015-09-01-interview-gamefreak-rnd-launch-taya-mi.html
   site_url: https://docs.pokeamice.com/developer-interviews/gamefreak-recruit/interview-gamefreak-rnd-launch-taya-mi/
   original_url: http://www.gamefreak.co.jp/recruit/interview_02.html
   publication_date: '2015-10-21'
-  event_date: 2013-2015 (受《宝可梦 X·Y》全3D开发规模危机触动而创设研究开发部)
+  event_date: 2013-2015 (《宝可梦 X·Y》全3D化后提议并设立研究开发部)
   evidence_type: official_recruit_interview
   translation_status: complete
   verification_status: verified
@@ -85,16 +85,16 @@ articles:
   verbatim_quote:
     ja: 研究開発部の必要性を痛感したのは、『ポケットモンスター Ｘ・Ｙ』の開発の時です。フル3D化したために過去最大の開発規模になり、単に「全社員が全力投球する」だけでは、開発が間に合わなくなってきたと実感しました。 ではどうすればいいのか？ 新しい表現・ハードに詳しいプログラマを集め、プロジェクトに先んじてターゲットハードウェアに関する研究を進めて行けば、『X・Y』の時に発生した問題の多くを解決できるはずだ、と。それで、研究開発部の創設を提案しました。
     zh: 我切实感到研究开发部有必要，是在《宝可梦 X・Y》开发的时候。因为全面3D化，开发规模成了过去最大，光靠“全体员工全力投入”已经赶不上开发进度了。那该怎么办？把熟悉新表现和新硬件的程序员聚起来，先于项目去研究目标硬件，应该就能解决《X・Y》时出现的很多问题。所以我提议成立研究开发部。
-  factual_summary: 曾通过 GEAR 制度执导《纸牌马》的老牌系统工程师 S.T.（田谷正夫）与图形程序员 M.I. 阐释 GAME FREAK 创立专职“研究开发部（R&D）”的组织转折点：在《X·Y》因全面 3D 化遭遇史上最大开发规模、单靠全员拼搏已难以为继后，研发团队从手工人海战升级为专设技术中台，抢先研究新硬件渲染引擎、Maya 插件工具与自动化测试，并承担多平台 Gear Project 与主系列共通基础设施的重任。
-  limitation: 早期以英文缩写 S.T. 匿名，结合 PKMN-1029、PKMN-0751 与 PKMN-0770 可确证 S.T. 即田谷正夫。
-  next_action: 保持已核验状态，作为理解工作室从“手工作坊全员冲锋”迈向“R&D 技术底座支撑”的核心组织史证言。
+  factual_summary: 曾执导《纸牌马》的系统程序员 S.T.（田谷正夫）与图形程序员 M.I. 介绍 GAME FREAK 设立“研究开发部（R&D）”的背景：在《宝可梦 X·Y》首次全面转向 3D 化、开发规模大幅扩张后，团队意识到仅靠全员突击已难以赶上开发周期，遂由 S.T. 提议抽调熟悉新硬件与图形表现的程序员组建专职研发部门，提前于具体项目开展目标硬件、渲染引擎、Maya 工具插件及自动化测试研究。
+  limitation: 系招聘官网内部访谈，受访者最初以英文首字母 S.T. 与 M.I. 署名（经与 PKMN-0737、PKMN-1029 等档案对照可确认 S.T. 为田谷正夫）。
+  next_action: 结合 PKMN-1023 对照同年 Gear Project 多平台项目与研究开发部在底层技术储备上的配合。
 - source_id: PKMN-0090
   source_title: 电ファミ访谈：大森滋 × 尾上将之谈《太阳／月亮》、齿轮企划与 GAME FREAK 的传承（四页访谈）
   docs_url: /interviews/2017-07-03-interview-denfami-ohmori-onoue-gamefreak-heritage.html
   site_url: https://docs.pokeamice.com/developer-interviews/official-archives/interview-denfami-ohmori-onoue-gamefreak-heritage/
   original_url: https://news.denfaminicogamer.jp/interview/170703
   publication_date: '2017-07-03'
-  event_date: 2016-2017 (《太阳·月亮》与《GIGA WRECKER》世代交替节点对话)
+  event_date: 2016-2017 (《太阳·月亮》与《GIGA WRECKER》发售后关于内部人才培养的对谈)
   evidence_type: media_interview
   translation_status: complete
   verification_status: verified
@@ -102,16 +102,16 @@ articles:
   verbatim_quote:
     ja: 例えば、新人研修のときに、「最近、家が建っていくのを見るのが面白いんですよ」と、ふわっとしたことを言われたんです。僕はすかさず「どこが楽しいの？」と聞きました。すると、「ちょっとずつ変わっていくのが楽しいんですよ」と答えてきた。だから、僕は「どの段階が楽しいの？」と聞く。相手は「３日目ぐらいです。ちょっと土台ができて、柱が建ったぐらいが一番面白いですね」と答える。こういうやり取りをどんどん詰めていくんです。
     zh: 比如，新人培训时，有人笼统地说：“最近我觉得，看房子一点点盖起来挺有趣。”我马上就问：“哪里有趣？”他说：“看着它一点点变化，就很有意思。”我接着问：“哪个阶段最有趣？”他想了想说：“大概第三天，地基有了、柱子立起来的时候。”我们就像这样，一步步把话说具体。
-  factual_summary: 36 岁的《太阳·月亮》总监大森滋与 29 岁借助齿轮企划升任《GIGA WRECKER》总监的尾上将之展开四页深度对谈，完整勾勒出 GAME FREAK 隐性的育人与方法论传承链条：一端是田尻智—增田顺一传下的定期“学习会”与赫伊津哈《游戏的人》学术视野，一端是“用机智/小聪明解决困难（トンチを使え）”的团队行话与齿轮企划实战跃升，另一端则是大森滋对新人施行苏格拉底式连续追问（“禅问答”），强迫新人从日常模糊兴奋提炼出普遍游戏趣味根源。
-  limitation: 对谈聚焦策划、总监视角，未覆盖美术与纯技术工种内部的细致考核条目。
-  next_action: 与 PKMN-0016 交叉比对，观察大森滋如何在仅隔三个月后的《究极之日·究极之月》中把这套培养理念推进为最高权限放权。
+  factual_summary: 《太阳·月亮》总监大森滋与通过 Gear Project 执导《GIGA WRECKER》的尾上将之在对谈中梳理 GAME FREAK 的内部培养传统：包括自田尻智、增田顺一时期延续下来的内部学习会与阅读赫伊津哈《游戏的人》等理论书籍、鼓励“用巧思化解难题（トンチを使え）”的工作习惯，以及大森滋在新人培训中通过连续追问“究竟哪里有趣、哪个阶段最有趣”（“禅问答”）引导新人将模糊感受拆解为具体游戏设计的方法。
+  limitation: 系围绕两位总监与策划视角展开的媒体对谈，未具体涉及美术、音效或底层工程岗位的技能考核细则。
+  next_action: 结合三个月后的 PKMN-0016，观察大森滋如何在《究极之日·究极之月》中推进核心主创岗位的年轻化交接。
 - source_id: PKMN-0016
   source_title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
   docs_url: /interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-famitsu-usum-ohmori-iwao-director/
   original_url: https://www.famitsu.com/news/201710/19143850.html
   publication_date: '2017-10-19'
-  event_date: 2016-2017 (《究极之日·究极之月》首任年轻制作人与总监接棒开发期)
+  event_date: 2016-2017 (《究极之日·究极之月》由年轻制作人与总监接棒开发)
   evidence_type: media_interview
   translation_status: complete
   verification_status: verified
@@ -119,16 +119,16 @@ articles:
   verbatim_quote:
     ja: そうですね。増田（増田順一氏。ゲームフリーク開発本部長）から引き継いで。ただし、増田がまったく本作を見ていないわけではなくて、全体を監修する役割で参加しています。
     zh: 是的。我从增田（增田顺一先生，GAME FREAK开发本部长）那里接手。不过，增田并非完全不参与本作，他以监修整体的角色参与其中。
-  factual_summary: 在《宝可梦 究极之日·究极之月》发售后，37 岁的大森滋首次接棒增田顺一担任正统作品制作人，同时将总导演重担托付给此前在《太阳·月亮》任战斗导演的年轻中坚岩尾和昌，而增田本部长则退后一步仅在关键演出与核心节奏上给予极其精准的点穴式指摘（连博士站位与出场走路的微妙演出都能敏锐点破），确立了宝可梦主系列“高阶资深者把关边界、年轻一代实权掌舵”的安全交接班范式。（兼跨“世界观塑造与神兽神话”专题枢纽）
-  limitation: 游戏发售后宣传期联合访谈，未及详述《USUM》后大森与岩尾进一步各自牵头的后续分工。
-  next_action: 保持已核验状态，作为串联组织交棒史与世界观演变史的跨专题枢纽文献。
+  factual_summary: 在《宝可梦 究极之日·究极之月》发售后访谈中，大森滋与岩尾和昌介绍了主系列开发体制的交接：大森滋首次从开发本部长增田顺一手中接任正统作品制作人，并由曾在《太阳·月亮》担任战斗总监的岩尾和昌出任总监；增田顺一则转为整体监修角色，在关键演出节奏与人物站位等细节上提供把关意见。
+  limitation: 系游戏发售期的媒体宣传访谈，主要介绍核心主创职责分工，未涉及此后 Switch 世代多线并行开发时的具体编制调整。
+  next_action: 与 PKMN-0090 并读，理解内部方法论培养与正统作品制作人/总监岗位交接之间的衔接。
 - source_id: PKMN-0035
   source_title: VGC 专访 GAME FREAK 尾上将之：GEAR PROJECT 机制与第一制作组的原创野心——追求超越宝可梦的冲击力
   docs_url: /interviews/2019-05-09-interview-vgc-gamefreak-gear-project.html
   site_url: https://docs.pokeamice.com/采访/开发者访谈/宝可梦剑盾/公司与战略/interview-vgc-gamefreak-gear-project/
   original_url: VGC 英文专访档案（2019-05-09）
   publication_date: '2019-05-09'
-  event_date: 2018-2019 (重组第一/第二制作组后将Gear Project提升至优先战略位置)
+  event_date: 2018-2019 (划分第一/第二制作组并将Gear Project列为优先发展方向)
   evidence_type: web_interview
   translation_status: complete
   verification_status: verified
@@ -136,16 +136,16 @@ articles:
   verbatim_quote:
     ja: Exactly. There are two different production teams here, simply named Production Team 1 and Production Team 2. Team 1 is fully dedicated to Gear Project, while Team 2 is for the Pokémon operation. What that means is that Game Freak as a company is prioritising Gear Project, which is production team number one, more than Pokémon in general.
     zh: 确实如此。我们这里有两个不同的制作团队，就叫第一制作组和第二制作组。1组完全专注 Gear Project，2组负责《宝可梦》业务。也就是说，GAME FREAK 作为一家公司，把第一制作组的 Gear Project 放在比《宝可梦》总体上更高的优先位置。
-  factual_summary: 在 2019 年初 VGC 专访中，兼任《GIGA WRECKER》总监的尾上将之罕见明确地揭示出 GAME FREAK 内部的组织构架：工作室被划分为专攻原创游戏的第一制作组（Production Team 1 / Gear Project）与主理《宝可梦》的第二制作组（Production Team 2），公司甚至战略性地将前者置于极高优先序；尾上同时指出，程序员出身的他因主导 Gear Project 而获得 360 度全局视野，而第一制作组探索的 PS4/Xbox/Steam/Unity 与外包库技术正反向输入团队混合后的第二制作组。
-  limitation: 围绕 2019 年《GIGA WRECKER Alt.》与《小镇英雄》发售节点展开，关于日后部分开发重组的演进需结合 2022–2024 年招聘对谈观察。
-  next_action: 与 PKMN-0737 对照“小规模业余孵化（GEAR）”向“正规常设第一制作组”体制化升级的六年跨度。
+  factual_summary: 《GIGA WRECKER》总监尾上将之在2019年 VGC 专访中说明 GAME FREAK 当时的双制作组架构：第一制作组专门负责 Gear Project 原创项目，第二制作组负责《宝可梦》系列开发，公司还将第一制作组置于很高的战略优先级；尾上表示，程序员出身的自己通过执导小型原创项目获得了统筹全局的视野，而第一制作组在 PS4、Xbox One、Steam、Unity 及外部协作中积累的技术经验，也会通过人员混编回流至第二制作组。
+  limitation: 系2019年《GIGA WRECKER Alt.》与《小镇英雄》宣传期的外媒专访，仅反映当时的双制作组编制，后续部门重组情况需结合2022至2024年资料观察。
+  next_action: 与 PKMN-0737 对照，梳理 GEAR 从早期3个月业余提案制度到常设第一制作组的演变跨度。
 - source_id: PKMN-1032
   source_title: GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）
   docs_url: /interviews/2019-04-01-interview-gamefreak-recruit-pl-my.html
   site_url: https://docs.pokeamice.com/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-pl-my/
   original_url: http://web.archive.org/web/20200804213443/https://www.gamefreak.co.jp/recruit/interview/my/
   publication_date: '2019-12-11'
-  event_date: 2017-2019 (年轻策划新人经历研修并在《LGPE》主导同行玩法及社长奖参赛)
+  event_date: 2017-2019 (策划新人经历桌游研修、负责《LGPE》搭档跟随玩法及参加社长奖竞赛)
   evidence_type: official_recruit_interview
   translation_status: complete
   verification_status: verified
@@ -153,16 +153,16 @@ articles:
   verbatim_quote:
     ja: 入社後の研修で印象に残っているのは、プランナーの同期とともに、アナログゲームをつくった時のこと。ほとんど完成に近づいていたのに、終盤でちゃぶ台返しをして、一からつくり直すことにしたのです。このままでは、どうやっても面白くならないと思ったからです。提出期限まで時間がない中で、勇気がいる行動でしたが、自分たちが自信を持って面白いと思えないものは外には出せません。最初に決めた要素に捉われず、時に思い切った決断が求められる仕事だと痛感しました。
     zh: 入社后的新人培训中，令我记忆犹新的是与同届策划新人一起手工制作实体桌游（Analog Game）原型的经历。当时作品已经极其接近完工，但在最后的收官阶段，我们毅然决定“掀桌重做（ちゃぶ台返し）”，彻底从零推倒重来。因为我们非常清楚：如果按照现有路径继续走下去，无论如何都绝不可能变得真正好玩！在距离最终提交死线所剩无几的关键节点，这无疑需要极大的勇气与魄力；但如果我们自己都无法打心底里笃定它好玩，就绝不能把它推向外界。这次刻骨铭心的经历让我深深领悟到：游戏策划这项工作绝不能被最初敲定的条条框框所束缚，在关键时刻必须拥有敢于壮士断腕、大破大立的决断力！
-  factual_summary: 毕业于美术大学映像专业、因 Game Jam 迷上游戏交互的策划 M.Y. 现身说法，浓缩展现了 GAME FREAK 如何训练并快速信任超级新人：先以实体桌游研修教导新人“宁可在死线前掀桌重做也不推出连自己都不信好玩的作品”，随后在 Switch 首作《Let's Go! 皮卡丘·伊布》中放心将“大地图宝可梦跟随行走交互”核心板块交给她担当；同时她借助 Slack 开放频道跨工种讨论与参加 Gear Project“社长奖竞赛”（获优秀奖）淬炼自我，公开树立了“成为《宝可梦》系列首位女性总监”的远大目标。
-  limitation: 招聘官网个人专题页面以首字母匿名呈现，受篇幅限制未详述社长奖参赛原型的具体机制玩法。
-  next_action: 结合 PKMN-1008 对比 2019 年个人策划叙事与 2024 年跨工种应届群体对 Slack、新人研修与 Gear Project 的集体记忆。
+  factual_summary: 美术大学映像专业出身的年轻策划 M.Y. 在招聘访谈中回顾入职初期的历练：在新人培训与同期策划合作制作实体桌游原型时，因判断既有方案无法做得足够有趣而在提交期限临近前决定“掀桌重做（推倒重来）”；培训结束后，她在 Switch《Let's Go! 皮卡丘·伊布》中负责大地图宝可梦跟随行走玩法，并利用公司开放的 Slack 频道跨工种交流、参加 Gear Project“社长奖”内部竞赛获奖，提出希望未来成为系列首位女性总监。
+  limitation: 系公司招聘官网个人专访，受访者以首字母 M.Y. 匿名，且未具体披露其参加社长奖竞赛原型的玩法规则细节。
+  next_action: 结合 PKMN-1008 对比2019年策划个人经历与2024年多工种应届新人对培训和内部沟通环境的描述。
 - source_id: PKMN-1002
   source_title: GAME FREAK 官方对谈 设计师篇：超越职能边界，不是为了画“画”，而是为了创造“游戏”（大森滋 × H.T.）
   docs_url: /interviews/2021-12-27-interview-gamefreak-crosstalk-designer.html
   site_url: https://docs.pokeamice.com/developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-designer/
   original_url: GAME FREAK 招聘站官方档案（2022-10-15 版 crosstalk-designer）
   publication_date: '2022-10-15'
-  event_date: 2022 (《宝可梦传说 阿尔宙斯》发售后与Concept & Visual Studio新设期)
+  event_date: 2022 (《宝可梦传说 阿尔宙斯》发售后与Concept & Visual Studio设立期)
   evidence_type: official_recruit_interview
   translation_status: complete
   verification_status: verified
@@ -170,16 +170,16 @@ articles:
   verbatim_quote:
     ja: ゲームフリークは、本当に分かりやすく実力主義な会社だなと思っています。きちんと関係者に伝達して協力してもらえれば変な根回しは不要だし、年功序列も一切ない。上司である現場のクリエイターが直接実力を評価しているから、良い意味でやりたいことをやっている人が評価されていく。自分の持ち場ではなくても、ゲームとしての完成度を上げていくためにどんどん首を突っ込んでいくような人が活躍していますね。
     zh: GAME FREAK 是一间极其纯粹透明、直截了当的“绝对实力主义”公司。只要你清晰透明地将构想传达给相关同仁并获得协同，在内部完全不需要搞任何复杂官僚的私下斡旋游说，更没有任何论资排辈的陈规陋习。作为你上司的管理层本身就是战斗在一线的顶尖创作者，他们是以创作者的眼光直接评判你的硬核实绩；因此，在最正面的意义上，那些全情投入在自己真正热爱之事物上的人，自然会收获最高的评价与晋升。即便不属于自己分内职责，只要是为了把游戏的完成度推向更高峰就敢于主动“多管闲事”、大刀阔斧介入攻坚的人，在我们这里无一不是最耀眼的主角。
-  factual_summary: 围绕《阿尔宙斯》与组织升级期，开发部长大森滋与已晋升《阿尔宙斯》CG 总监（日后出任《LEGENDS Z-A》总监）的栃木遥（H.T.）深度剖析工作室内部的评价哲学与职责文化：一方面完全废除年功序列与私下“根回（事前游说）”，由仍身处创作一线的上位制作者直接凭作品与积极性评价人才；另一方面鼓励美术与设计师破除“按需求画画”的流水线心态，不仅参与策划“逆向提案”，公司更在 2022 年顺势创立聚焦视觉与玩法原点共创的“Concept & Visual Studio”。
-  limitation: 招聘官网对谈篇名及页内最初以 H.T. 署名，本站按其公开履历核对对应为栃木遥。
-  next_action: 保持已核验状态，与 PKMN-0090 合参，追踪大森滋如何从一线总监“禅问答育人者”进化为推动整套组织与视觉工作室落地的高层领导。
+  factual_summary: 开发部长大森滋与担任《宝可梦传说 阿尔宙斯》CG 总监的 H.T.（栃木遥）在招聘对谈中介绍公司的评价机制与跨职能协作文化：内部不设年功序列，也无需事前私下斡旋通气（根回），由仍在一线参与创作的上司直接依据成果和主动性评价成员；公司鼓励设计师跳出单纯按需求作图的职责边界向策划反向提案，并在2022年设立“Concept & Visual Studio”以加强早期视觉概念与玩法构想的共同开发。
+  limitation: 系官方招聘宣传对谈，侧重展现扁平化与实力导向的组织理念，页内 H.T. 署名系结合公开演职员履历核对为栃木遥。
+  next_action: 结合 PKMN-1008 查看这套跨工种协作与评价理念在后续应届新人培训和项目分配中的实际体现。
 - source_id: PKMN-1008
   source_title: GAME FREAK 官方对谈 应届新人篇：入社动机、新人培训与成长土壤——6位年轻开发者的真实心声
   docs_url: /interviews/2021-12-27-interview-gamefreak-crosstalk-new-graduate.html
   site_url: https://docs.pokeamice.com/interviews/interview-gamefreak-crosstalk-new-graduate/
   original_url: https://www.gamefreak.co.jp/recruit/crosstalk-new-graduate/
   publication_date: '2024-02-13'
-  event_date: 2021-2024 (跨越《朱·紫》与近期新人研修、R&D机器学习及Gear机制吸引新世代入职)
+  event_date: 2021-2024 (《朱·紫》开发周期内应届新人的入职培训与跨工种协作访谈)
   evidence_type: official_recruit_interview
   translation_status: complete
   verification_status: verified
@@ -187,13 +187,13 @@ articles:
   verbatim_quote:
     ja: 私は絵を描くことが好きで、グラフィック制作に携わりたくて入社しました。入社後の研修がとても印象的で、『ポケモン』シリーズの新作を作るという想定のもと、コンセプトアートから人物、ポケモンのデザインを幅広く体験する機会を与えられました。そのなかで、「お店のテーブルとイスは人間用のものだけ？ポケモンはどこに座るの？」というフィードバックをいただいたんです。「私の仕事は、ゲームのデザインをするだけじゃなく、ポケモンが棲む世界を構築することなんだ」と気付かされ、大きな学びになりました。
     zh: 我喜欢画画，想参与图形制作，所以进了公司。入职后的培训让我印象很深，公司以制作《宝可梦》系列新作为前提，给了我一个从概念图到人物、宝可梦设计都能广泛体验的机会。其中我收到过这样的反馈：“店里的桌子和椅子只有给人用的吗？宝可梦坐哪里？”这让我意识到，“我的工作不只是做游戏设计，还要构建宝可梦生活的世界”，这成了很大的收获。
-  factual_summary: 2024 年全新发布的六位多工种应届新人圆桌对谈（涵盖策划、设计、R&D/动画程序、UI、3D 动画与音效）证明了过去十年制度革新的持续回响：Gear Project 让即便图形设计师也能从概念期主导原创游戏成为强烈入社磁石；长达三个月的模拟新世代《宝可梦》研发研修以“宝可梦坐哪一把椅子”等世界观灵魂拷问塑造新手全局观；研修结束即在《朱·紫》核心玩法、自拍与野生生态开发担任重要角色，辅以面向全公司开放留言讨论的 Slack 环境实现扁平加速成长。
-  limitation: 六位年轻成员按招募规定均以角色工种代称发言，属于经过品牌部门编审的官方招募对谈。
-  next_action: 保持已核验状态，为全专题近二十年（2005–2024）的组织与育人演化谱系收束出鲜活的Z世代现场闭环。
+  factual_summary: 2024年发布的六位应届新人（涵盖策划、设计、R&D/动画程序、UI、3D 动画与音效）圆桌对谈展示了近年的入职培养流程：不少新人因 Gear Project 允许不同工种发起原创企划而投递简历；入职后需经历以“构想《宝可梦》新作”为题的三个月综合培训，期间通过“店里桌椅只有人类尺寸，宝可梦坐哪里”等反馈强化构建完整生态世界的意识；培训结束后新人即在《朱·紫》核心功能、拍照或野生生态模块承担具体开发任务，并通过全社公开的 Slack 频道跨部门讨论。
+  limitation: 系经过企业招聘部门编审的官方新人座谈，六名受访者均仅以工种代称发言，主要呈现正向成长体验。
+  next_action: 回看 PKMN-0737 至 PKMN-1002，梳理 Gear Project、新人研修与跨工种沟通机制十余年来的延续与变化。
 cross_relations:
 - relation_id: REL-STUDIO-001
   relation_type: institutional_evolution
-  shared_subject: 从《螺旋破坏者》“私下瞒着高调立项”到 GEAR“3人×3个月”制度化赋权
+  shared_subject: 从《螺旋破坏者》高层私下启动试作到 GEAR“3人×3个月”基层提案制度
   source_a:
     id: PKMN-1205
     title: CONTINUE 2005：GAME FREAK《螺旋破坏者》杉森建、吉田宏信访谈
@@ -204,17 +204,17 @@ cross_relations:
     title: 4Gamer.net 2013：Game Freak杉森建与渡边哲也谈原点回归与自主发行
     docs_url: /interviews/2013-10-08-interview-4gamer-2013-solitiba.html
     evidence_section: GAME FREAK社内新制度「GEAR」机制与自主发行背景问答
-  evidence_a: 2005 年《螺旋破坏者》期间，杉森建借开发空窗私下向田尻智报备、回归《Quinty》2D动作原点悄然制作，再持成品向任天堂提案。
-  evidence_b: 2013 年杉森建与渡边哲也反省当时由高层强推导致的团队被动感，改以“任何员工凑齐3人即获3个月自由原型时间”的 GEAR 制度向基层放权并迈向自主发行《纸牌马》。
-  relation_explanation: 跨越八年完成同一位元老（杉森建）主导的两次原创体制对比：从依靠总监个人偷偷摸索与全社动员的“自上而下救场式原创”，蜕变为常态化、民主化“自下而上（Bottom-Up）”的创新筛选管道。
-  interpretation: Gear Project 并非突如其来的企业公关口号，而是 GAME FREAK 面对长期深耕单一超级 IP 所潜藏的创造力惰性与人才断层风险，通过一次真实组织教训迭代出的免疫机制。
+  evidence_a: 2005年《螺旋破坏者》开发时，杉森建趁项目空档仅向田尻智私下报备便启动 2D 动作游戏制作，待大致成形后再交任天堂提案（PKMN-1205）。
+  evidence_b: 2013年杉森建与渡边哲也反思当年由高层推动原创项目造成现场被动与高负荷，遂改为“任何员工集齐3人即可获3个月原型期”的 GEAR 制度，并自主发行《纸牌马》（PKMN-0737）。
+  relation_explanation: 两篇相隔八年的访谈均由杉森建参与，前后对照揭示了 GAME FREAK 原创开发机制的转变：从早期依赖核心元老趁空窗期私下发起、自上而下带动团队的项目模式，调整为面向全体员工开放提案、以小团队竞标筛选的自下而上制度。
+  interpretation: 说明 Gear Project 的确立并非单纯的对外宣传口号，而是针对《螺旋破坏者》时期由管理层单向推动原创所暴露的团队负荷问题做出的制度修正。
   confidence: high
   verification_status: verified
-  limitations: PKMN-1205 为发售后早期热忱回顾，PKMN-0737 侧重总结其后组织阵痛，两者互证方能还原全貌。
+  limitations: PKMN-1205 为发售前期的创作访谈，PKMN-0737 为八年后的制度复盘，关于《螺旋破坏者》发售后内部检讨的具体时间节点仅见于事后追述。
   reader_path: step_1_to_step_2
 - relation_id: REL-STUDIO-002
   relation_type: technical_organizational_synergy
-  shared_subject: Gear Project 多平台试错与研究开发部（R&D）技术中台的双向驱动
+  shared_subject: Gear Project 多平台实战与研究开发部（R&D）技术储备的相互配合
   source_a:
     id: PKMN-1023
     title: GAME FREAK 官方访谈 齿轮企划特别篇：『TEMBO THE BADASS ELEPHANT』横版动作爆破开发秘话（James Turner × T.M.）
@@ -225,17 +225,17 @@ cross_relations:
     title: GAME FREAK 招聘网站 2015：研究开发部 S.T. 与 M.I. 谈成立经过与目标
     docs_url: /interviews/2015-09-01-interview-gamefreak-rnd-launch-taya-mi.html
     evidence_section: “解决‘困难’，实现‘想要深入制作’”研究开发部创设经过问答
-  evidence_a: 《TEMBO》以 Gear Project 名义借助 Unity 同时登陆 PS4、Xbox One 与 Steam，在一线倒逼出跨平台性能调优与西方发行合作经验。
-  evidence_b: 同样曾主导 GEAR 项目（《纸牌马》）的田谷正夫有感于《X·Y》3D开发规模危机，同期组建研究开发部提前储备多平台引擎、插件与自动化能力。
-  relation_explanation: 两条同在 2015 年秋天发布的官方证言精准咬合出 GAME FREAK 的“技术演进双螺旋”——《宝可梦》本身长期锁定单一任天堂掌机架构，唯独依赖 Gear Project 在外部多平台、新引擎战场上的真刀真枪试水，并与专职 R&D 部门形成底层技术双向回流。
-  interpretation: 没有 R&D 中台的底层工具化，3 人小规模的 Gear 原型极难跨越高清多平台门槛；反过来，Gear 的多平台严苛环境也成了验证 R&D 技术有效性的天然试验场。
+  evidence_a: 《TEMBO》依托 Gear Project 首次使用 Unity 引擎同步面向 PS4、Xbox One 与 Steam 三个平台开发，积累跨硬件调优与外部发行协作经验（PKMN-1023）。
+  evidence_b: 曾执导 GEAR 作品《纸牌马》的田谷正夫（S.T.）针对《宝可梦 X·Y》全3D化带来的规模压力，提议设立研究开发部提前攻关目标硬件、渲染引擎与自动化工具（PKMN-1024）。
+  relation_explanation: 两篇同在2015年秋发布的官方访谈展示了技术积累的两条互补路径：《宝可梦》主系列长期集中于任天堂单一硬件平台，而 Gear Project 提供了在外部多平台与通用引擎上实战练兵的机会，研究开发部则从底层工具、插件与硬件预研层面提供集中支持。
+  interpretation: 小型原创项目的多平台开发尝试与专职 R&D 部门的设立同期推进，共同服务于工作室在高清 3D 时代扩展引擎与跨硬件工程能力的需要。
   confidence: high
   verification_status: verified
-  limitations: 均为 2015 年 10 月招聘官方网站同步上线的一手内部访谈。
+  limitations: 两篇文献均出自2015年10月公司招聘官网，未具体说明《TEMBO》开发期间 R&D 部门介入支援的工时占比。
   reader_path: step_2_to_step_3
 - relation_id: REL-STUDIO-003
   relation_type: generational_mentoring
-  shared_subject: 从“禅问答”思维磨砺到《究极之日·究极之月》实权交棒的代际传递
+  shared_subject: “禅问答”新人思维训练与《究极之日·究极之月》核心岗位交接
   source_a:
     id: PKMN-0090
     title: 电ファミ访谈：大森滋 × 尾上将之谈《太阳／月亮》、齿轮企划与 GAME FREAK 的传承（四页访谈）
@@ -246,17 +246,17 @@ cross_relations:
     title: '[访谈翻译] Fami通《宝可梦 究极之日·究极之月》开发团队深度访谈：大森滋与岩尾和昌谈阿罗拉终极进化与年轻体制'
     docs_url: /interviews/2017-10-19-interview-famitsu-usum-ohmori-iwao-director.html
     evidence_section: 最新作开发体制、代际交棒与增田顺一监修定位问答
-  evidence_a: 大森滋剖析自己承袭田尻—增田“学习会”精神并与新人反复进行直击快乐根源的“禅问答”对话，同时对照尾上将之通过 Gear Project 直升总监的快速通道。
-  evidence_b: 同年秋季《USUM》正式实施全系列年轻化体制——大森滋接棒增田顺一初任制作人、岩尾和昌首掌总监兵符，而增田则转为高维全局把控与精准演出点拨。
-  relation_explanation: 相隔仅三个月的两篇里程碑式长访谈，从“方法论内化（如何教出真正懂得寻找乐趣的新人）”与“组织权力实操（如何在百亿级旗舰作中放心交给年轻人执行并划定高阶监修安全网）”两面拼出了 GAME FREAK 成功完成第二、三代核心接班的完整闭环。
-  interpretation: 这种既敢放权给三十岁左右中坚担当正传核心决策、又保留元祖团队在最后体验细部给予点睛微调的模式，避免了“一放就乱”与“一元老永久垄断”的双重陷阱。
+  evidence_a: 大森滋介绍内部延续田尻—增田时期的学习会传统，并在培训中以连续追问乐趣具体来源的“禅问答”训练新人，同时对照尾上将之通过 Gear Project 出任总监的路径（PKMN-0090）。
+  evidence_b: 同年秋《究极之日·究极之月》由大森滋接替增田顺一首任制作人、年轻中坚岩尾和昌出任总监，增田转为整体监修并在关键演出细节上把关（PKMN-0016）。
+  relation_explanation: 两篇相隔三个月的访谈分别呈现了人才培养的方法论与岗位交接的落地结果：PKMN-0090 说明工作室如何训练年轻成员拆解游戏乐趣并通过小型项目历练总监，PKMN-0016 则展示了正统主系列如何据此完成制作人与总监年轻化，同时保留资深负责人整体监修的把关机制。
+  interpretation: 日常设计思维训练、小型项目主创历练与资深制作人退居监修位把关三者结合，降低了核心商业系列在主创代际更替时的决策风险。
   confidence: high
   verification_status: verified
-  limitations: PKMN-0090 侧重思维培养与学派渊源，PKMN-0016 侧重具体项目职权分配。
+  limitations: PKMN-0090 侧重理念总结，PKMN-0016 聚焦单部资料片性质作品的职权分工，后续全新世代主机正作的交接复杂度更高。
   reader_path: step_3_to_step_4
 - relation_id: REL-STUDIO-004
   relation_type: structural_feedback_loop
-  shared_subject: 第一/第二制作组制度分化后的 360 度人才反哺与新人“掀桌”练兵
+  shared_subject: 双制作组混编回流机制与新人在桌游研修及主系列模块中的早期历练
   source_a:
     id: PKMN-0035
     title: VGC 专访 GAME FREAK 尾上将之：GEAR PROJECT 机制与第一制作组的原创野心——追求超越宝可梦的冲击力
@@ -267,17 +267,17 @@ cross_relations:
     title: GAME FREAK 官方专访 策划特辑：我的提案在宝可梦中生根发芽，立志成为系列首位女性总监（M.Y.）
     docs_url: /interviews/2019-04-01-interview-gamefreak-recruit-pl-my.html
     evidence_section: 虽出身美院但任策划 / 新人模拟桌游研修“掀桌重做”回顾
-  evidence_a: 尾上将之证实第一制作组专注 Gear Project 且被公司赋予极高战略权重，让原本在主系列担任单点程序的成员历练成具备 360 度全局观的总监，并透过混编机制回流赋能第二制作组。
-  evidence_b: 同年入职不久的年轻策划 M.Y. 先经实体桌游“掀桌重做”脱胎换骨，旋即担纲《LGPE》搭档跟随玩法并借 Gear 社长奖竞赛孵化个人原创，立誓成为系列首位女性总监。
-  relation_explanation: 将 2019 年外媒高管访谈（宏观组织战略与团队混编）与同年度日方内部新人手记（微观培训痛感、主系列早期担纲及 Gear 社长奖跑道）拼合后，“做原创不是为了逃离宝可梦，而是为了给主系列造血并锻造下一任全能总监”这一双重意图豁然朗现。
-  interpretation: 当大项目高度精细分工很容易把年轻人锁死在单个按钮或单个数值表时，实体桌游小团队“推倒重来”与小型 Gear 项目全流程操盘构成了抵抗大厂螺丝钉化的双保险。
+  evidence_a: 尾上将之说明第一制作组专注 Gear Project 并帮助单点技术人员建立全局总监视野，其多平台经验再通过人员混编回流支持负责《宝可梦》的第二制作组（PKMN-0035）。
+  evidence_b: 年轻策划 M.Y. 在新人培训中经历实体桌游期限前“掀桌重做”，随后即在《Let's Go! 皮卡丘·伊布》负责搭档跟随玩法并参加 Gear 社长奖竞赛（PKMN-1032）。
+  relation_explanation: 将2019年管理层对外说明的双制作组宏观机制（PKMN-0035）与同年年轻策划的个人成长轨迹（PKMN-1032）对照可见，小型全流程原型试制（无论是新人实体桌游还是 Gear 竞赛/第一制作组项目）与主系列核心功能委任在内部形成了前后衔接的培养通道。
+  interpretation: 在大型项目分工日趋细化的背景下，小规模原型全流程试制为年轻员工提供了整体设计视角，有助于避免新人在大型团队中仅局限于单一局部工序。
   confidence: high
   verification_status: verified
-  limitations: 2019 年后 Gear Project 实际商业发片频率相比《宝可梦》主机化转型期有所收缩调整，但内部“社长奖/竞赛”孵化机制仍延续。
+  limitations: 2019年后随着 Switch 主系列开发规模继续扩大，Gear Project 对外商业发行作品数量有所减少，但内部社长奖竞赛等提案培训形式仍在延续。
   reader_path: step_4_to_step_5
 - relation_id: REL-STUDIO-005
   relation_type: cultural_continuity
-  shared_subject: 高层确立的“无年功序列/无事前通气”实力准则在 2024 应届新人现场的落地兑现
+  shared_subject: 管理层倡导的无年功序列与跨职能提案文化在2024应届新人现场的印证
   source_a:
     id: PKMN-1002
     title: GAME FREAK 官方对谈 设计师篇：超越职能边界，不是为了画“画”，而是为了创造“游戏”（大森滋 × H.T.）
@@ -288,52 +288,52 @@ cross_relations:
     title: GAME FREAK 官方对谈 应届新人篇：入社动机、新人培训与成长土壤——6位年轻开发者的真实心声
     docs_url: /interviews/2021-12-27-interview-gamefreak-crosstalk-new-graduate.html
     evidence_section: “印象深刻的新人培训。培训后不断被委以重要工作。”设计师感言段
-  evidence_a: 大森滋与栃木遥强调只要一切为了作品完成度，无需搞官僚“根回（事前通气）”且不问资历深浅，设计师亦可跨越职责逆向提案并依托 Concept & Visual Studio 共创。
-  evidence_b: 2024 年 6 位应届毕业生现身印证“不只是做设计而是构造宝可梦生活世界”的三个月研修洗礼后，迅速获委任主系列关键职责并在开放透明的 Slack 讨论场域中积极建言。
-  relation_explanation: 将领导层单向宣讲的企业文化原则（“实力主义”“跨界提案”“Concept & Visual Studio”）投放到两年后 6 名跨职能Z世代新人的现身说法中交叉验证，证实了新人在高自由度与高期望压力下切实获得的初期舞台权与心理安全感。
-  interpretation: 这种“新人研修即逼你思考宏观生态、入组初期即分配关键功能、线上全员频道实时拆解反馈”的一体化流程，正对应了现代主机超大规模 3D 宝可梦开发时代无法继续单靠师徒手把手摸索的新人才生产公式。
+  evidence_a: 大森滋与栃木遥表示公司不讲年功序列、无需事前私下通气（根回），鼓励设计师跨出绘图职责反向提案，并新设 Concept & Visual Studio（PKMN-1002）。
+  evidence_b: 2024年六位跨工种应届新人回顾“构建宝可梦生活世界”的三个月模拟新作培训，并在入组后迅速承担《朱·紫》具体模块开发、通过公开 Slack 频道跨部门建言（PKMN-1008）。
+  relation_explanation: PKMN-1002 阐述了部门管理层在评价标准与跨工种提案上的原则，PKMN-1008 则从两年后六个不同工种应届毕业生的亲身经历出发，印证了综合生态视角培训、早期实务委任与公开线上讨论渠道在基层开发现场的运行情况。
+  interpretation: 将世界观构建意识前置到三个月新人培训，并配合扁平的线上公开讨论与早期功能担当，是工作室适应主机 3D 时代多工种大规模协作的人才培养方式。
   confidence: high
   verification_status: verified
-  limitations: 两者皆刊于官方招聘专栏，天生带有向潜在求职者展示理想一面的组织叙事倾向。
+  limitations: 两篇材料均刊载于 GAME FREAK 官方招聘网站，受招募宣传定位影响，未涉及高压排期下的考核淘汰或跨部门分歧案例。
   reader_path: step_5_terminal
 reader_path:
 - step: 1
-  title: 原创突围原点与 GEAR 民主化立项（2005 vs 2013）
+  title: 早期原创试作与GEAR制度建立
   articles:
   - PKMN-1205
   - PKMN-0737
-  transition_logic: 先回溯《螺旋破坏者》如何在不惊动常规立项流程下低调启动 2D 动作练兵（PKMN-1205），再经杉森建与渡边哲也复盘其组织摩擦教训并正式创立“3人×3个月”的 GEAR 底层自由提案规则（PKMN-0737）。
+  transition_logic: 先阅读2005年杉森建低调启动《螺旋破坏者》2D 动作游戏试作的访谈（PKMN-1205），再对照2013年杉森建与渡边哲也反思该作开发负荷并确立“3人×3个月”GEAR 提案制度及自主发行《纸牌马》的经过（PKMN-0737）。
 - step: 2
-  title: 多平台拓荒试错与 R&D 技术中台建制（2015）
+  title: 多平台开发练兵与R&D部门设立
   articles:
   - PKMN-1023
   - PKMN-1024
-  transition_logic: 先随跨文化总监 James Turner 与 T.M. 直面借助 Unity 攻坚 PS4/Xbox/Steam 三平台的阵痛与成长（PKMN-1023），继而读懂同年受《X·Y》全3D危机触动而诞生、同样源于 GEAR 老兵田谷正夫提案的 R&D 部门架构（PKMN-1024）。
+  transition_logic: 在制度建立之后，通过2015年《TEMBO》采用 Unity 同步开发 PS4/Xbox One/Steam 版本的访谈（PKMN-1023）与同年因《X·Y》全3D化设立研究开发部的回顾（PKMN-1024），了解原创小项目与底层技术部门的配合。
 - step: 3
-  title: “禅问答”传承心法与核心代际掌舵交棒（2017）
+  title: 新人追问训练与主创岗位交接
   articles:
   - PKMN-0090
   - PKMN-0016
-  transition_logic: 通过大森滋与尾上将之的四页对谈透视学习会文化与用“禅问答”追问娱乐本质的秘诀（PKMN-0090），再转入数月后《究极之日·究极之月》中大森滋、岩尾和昌实际接下正统作制作人/总监重任并与增田顺一达成精准监修协作（PKMN-0016）。
+  transition_logic: 从技术架构转向人才培养，先看大森滋与尾上将之谈内部学习会与“禅问答”追问训练（PKMN-0090），再看三个月后《究极之日·究极之月》中大森滋、岩尾和昌接任制作人/总监并由增田顺一监修把关的分工落地（PKMN-0016）。
 - step: 4
-  title: 双制作组战略优先序与新人桌游大破大立（2019）
+  title: 双制作组协同与新人桌游研修
   articles:
   - PKMN-0035
   - PKMN-1032
-  transition_logic: 从尾上将之对第一制作组（Gear）优先定位及 360 度跨组协同的组织全景（PKMN-0035），下沉到同期新人策划 M.Y. 亲历“死线前掀桌重做”实体桌游、担纲《LGPE》跟随玩法并在社长奖竞赛冲击女性总监理想的一线成长样本（PKMN-1032）。
+  transition_logic: 进一步结合2019年尾上将之披露的第一/第二制作组划分与人员回流机制（PKMN-0035），以及同期策划新人 M.Y. 经历实体桌游“掀桌重做”、负责《LGPE》搭档跟随玩法并参与社长奖竞赛的个案（PKMN-1032），观察宏观编制与个人历练的衔接。
 - step: 5
-  title: 绝对实力主义与 Z 世代多工种入职生态（2022-2024）
+  title: 实力导向评价与近年新人培养
   articles:
   - PKMN-1002
   - PKMN-1008
-  transition_logic: 先听大森滋与栃木遥拆解废除年功序列与官僚根回、推动 Concept & Visual Studio 跨职能创造的文化内核（PKMN-1002），最后落脚 2024 年六位跨职能应届生受 Gear Project 感召入职、受“宝可梦坐哪儿”研修启发并依托 Slack 敏捷担纲主系列开发的当代现场（PKMN-1008）。
+  transition_logic: 最后并读大森滋与栃木遥关于不设年功序列、跨职能提案与设立 Concept & Visual Studio 的对谈（PKMN-1002），以及2024年六位跨工种应届新人对三个月模拟新作研修和 Slack 开放协作的回顾（PKMN-1008）。
 anomalies_and_notes:
 - category: entity_identification
-  issue: 招聘站匿名首字母署名人物的档案实名对照核验（S.T. / H.T. / J.T. / M.Y.）
-  detail: GAME FREAK 早期及 2022 招聘官网惯常对现役核心人员采用英文缩写匿名策略：结合站内档案 `PKMN-0751`、`PKMN-0737`、`PKMN-1029` 与 `PKMN-0770` 交叉互证，`PKMN-1024` 的研发部长 `S.T.` 可确证为田谷正夫（Masao Taya；注：`PKMN-0770` 日文原标题偶印误字“田谷正樹”，英文仍为 Masao Taya）；`PKMN-1002` 的 `H.T.` 与 `S.O.` 在站内按公开履历明确对应栃木遥与大森滋；`PKMN-1023` 中的 `J.T.` 在正文与实体标签中标明为 James Turner，而 `T.M.`、`M.I.`、`M.Y.` 及 `PKMN-1008` 中的六位新卒则严格尊重原文保留匿名代号与工种标签，绝不强行猜测指派具体人名。
+  issue: 招聘官网首字母缩写署名受访者的档案交叉核对（S.T. / H.T. / J.T. / M.Y.）
+  detail: GAME FREAK 早期及2022年前后的招聘官网常以英文首字母隐去在职人员全名。经与站内 `PKMN-0737`、`PKMN-0751`、`PKMN-1029` 及 `PKMN-0770` 交叉核对，`PKMN-1024` 中的研究开发部长 `S.T.` 可确认为田谷正夫（Masao Taya；注：`PKMN-0770` 日文标题偶见误植“田谷正樹”，英文仍作 Masao Taya）；`PKMN-1002` 中的 `H.T.` 与 `S.O.` 按公开履历对应栃木遥与大森滋；`PKMN-1023` 中的 `J.T.` 在正文中已标明为 James Turner；其余 `T.M.`、`M.I.`、`M.Y.` 及 `PKMN-1008` 中的六位应届新人则依原文保留缩写或工种代称，不作无据推认。
 - category: institutional_history
-  issue: 内部命名从“GEAR”到“Gear Project”及后续部门编制的历时演化细节
-  detail: 在 2013 年 4Gamer 访谈（`PKMN-0737`）中该机制直呼为 `GEAR`（即 2011 年前后面世、以 3人×3个月为核心），而至 2015 年起官方招聘（`PKMN-1023`）及 2017–2019 年采访（`PKMN-0090` / `PKMN-0035`）均统一启用 `Gear Project（ギアプロジェクト）` 称谓，并在内部正式演化出社长奖竞赛（`PKMN-1032`）乃至专责的第一制作组建制（`PKMN-0035`）；其底层目标也由单一原创抒发逐渐扩充为包含多平台技术实战、跨界人才培养及主系列经验反哺的双向循环系统。
+  issue: 内部名称从“GEAR”到“Gear Project”及组织编制的演变
+  detail: 2013年 4Gamer 访谈（`PKMN-0737`）将该制度称为 `GEAR`（约2010年前后启动，核心规则为“3人×3个月”）；自2015年官方招聘页面（`PKMN-1023`）及2017至2019年媒体访谈（`PKMN-0090`、`PKMN-0035`）起，名称统一为 `Gear Project（ギアプロジェクト）`，并陆续延伸出内部“社长奖”竞赛（`PKMN-1032`）与专责的第一制作组（`PKMN-0035`），功能也从原创企划孵化扩展至多平台技术练兵、年轻总监培养与主系列经验回流。
 - category: archival_cross_reference
-  issue: 延展阅读建议：技术美术（TA）、工程师自主主张与 TPC 商业轮岗对照
-  detail: 若需沿着本专题继续深挖特定工种或关联公司的组织细节，可在全库进一步交叉检索：`PKMN-1029`（2017 R&D 技术美术 TA 协同 `K.K.` × `田谷正夫`）、`PKMN-1337`（2023 HAL 东京《朱·紫》开发者谈“程序员绝不唯策划是从”的工程讨论氛围）、`PKMN-0751` 与 `PKMN-0770`（《纸牌马》跨越十年的 Gear 原型诞生与 Apple Arcade 重生），以及 `PKMN-0078`（宝可梦公司 TPC “30岁前历练3个部门”与 GAME FREAK 工匠导向体制的鲜明制度对比）。
+  issue: 延伸检索建议：技术美术（TA）、程序员讨论文化与 TPC 轮岗制度对比
+  detail: 如需继续检索特定工种或关联公司的组织资料，可参考站内 `PKMN-1029`（2017年研究开发部技术美术 TA `K.K.` 与田谷正夫对谈）、`PKMN-1337`（2023年《朱·紫》程序员谈工程团队与策划的讨论方式）、`PKMN-0751` 与 `PKMN-0770`（《纸牌马》十年开发与 Apple Arcade 版回顾），以及 `PKMN-0078`（宝可梦公司 TPC“30岁前轮岗3个部门”与 GAME FREAK 研发人才培养模式的对比）。

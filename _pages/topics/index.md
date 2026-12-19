@@ -3,7 +3,7 @@ layout: library
 title: "专题考证与概念索引"
 crumb: "专题考证"
 permalink: /topics/
-description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双语原话核验的研究专题、1989–2026 九大思想世代编年史，以及 11 维开发概念索引。"
+description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双语原话核验的研究专题、1989–2026 开发编年史，以及 11 维开发概念索引。"
 ---
 {%- assign ts = site.data.topics_site -%}
 {%- assign sum = ts.summary -%}
@@ -11,7 +11,7 @@ description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双�
   <header class="library__head tp-hero">
     <p class="library__eyebrow">Research Dossiers · 专题考证与概念索引</p>
     <h1 class="library__title">专题考证</h1>
-    <p class="library__lead">围绕宝可梦系列三十余年开发史的核心命题，从站内一手访谈、杂志扫描与官方专栏中遴选实证文献，梳理为 <b>{{ sum.topics_count }}</b> 个专题考证档案与 <b>{{ sum.eras_count }}</b> 个世代的思想编年史。每条论据均附中英/中日双语原话与段落级深链（<code>§N</code>），并严格区分<b>史料事实</b>、<b>跨文献综合推论</b>与<b>证据边界</b>。</p>
+    <p class="library__lead">围绕宝可梦系列三十余年开发史的具体问题，从站内一手访谈、杂志扫描与官方专栏中选取文献，整理为 <b>{{ sum.topics_count }}</b> 个专题考证档案与 <b>{{ sum.eras_count }}</b> 个阶段的开发编年史。每条引证均附中英/中日双语原话与段落深链（<code>§N</code>），并区分<b>史料事实</b>、<b>跨文献推论</b>与<b>证据边界</b>。</p>
     <p class="library__facts">
       <span><b>{{ sum.topics_count }}</b> 个核验专题</span> ·
       <span><b>{{ sum.article_entries_count }}</b> 条一手文献引证（覆盖 <b>{{ sum.unique_articles_count }}</b> 篇独立档案）</span> ·
@@ -20,22 +20,22 @@ description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双�
     </p>
     <nav class="tp-subnav" aria-label="本页区块与编年史入口">
       <a class="tp-subnav__link is-primary" href="#dossiers"><i class="fas fa-book-open" aria-hidden="true"></i> {{ sum.topics_count }} 个考证专题</a>
-      <a class="tp-subnav__link tp-subnav__link--accent" href="{{ '/topics/chronology/' | relative_url }}"><i class="fas fa-timeline" aria-hidden="true"></i> 30 年思想编年史（1989–2026）→</a>
+      <a class="tp-subnav__link tp-subnav__link--accent" href="{{ '/topics/chronology/' | relative_url }}"><i class="fas fa-timeline" aria-hidden="true"></i> 30 年开发编年史（1989–2026）→</a>
       <a class="tp-subnav__link" href="#hubs"><i class="fas fa-diagram-project" aria-hidden="true"></i> 跨专题枢纽文献（{{ sum.hub_articles_count }}）</a>
       <a class="tp-subnav__link" href="#concepts"><i class="fas fa-compass" aria-hidden="true"></i> 11 维概念索引（{{ sum.concepts_count }}）</a>
     </nav>
   </header>
 
-  <section class="tp-chrono-callout" aria-label="30年开发思想编年史">
+  <section class="tp-chrono-callout" aria-label="30年开发编年史">
     <div class="tp-chrono-callout__head">
       <div>
-        <p class="tp-eyebrow">Intellectual Chronology · 1989–2026</p>
-        <h2><a href="{{ '/topics/chronology/' | relative_url }}">宝可梦 30 年开发思想编年史（九大世代范式演进）</a></h2>
-        <p>按硬件约束、哲学范式、系统突破与辩证张力纵向串联从 Game Boy 通信线缆到无缝开放世界的三十年演进脉络，{{ ts.chronology.total_literature }} 处关键转折均锚定一手访谈原话。</p>
+        <p class="tp-eyebrow">Development Chronology · 1989–2026</p>
+        <h2><a href="{{ '/topics/chronology/' | relative_url }}">宝可梦 30 年开发编年史（1989–2026 九阶段脉络）</a></h2>
+        <p>按硬件条件、设计重心、系统变化与开发取舍纵向梳理从 Game Boy 通信线缆到开放世界地图的三十年脉络，{{ ts.chronology.total_literature }} 处节点均附一手访谈原话。</p>
       </div>
       <a class="tp-btn tp-btn--primary" href="{{ '/topics/chronology/' | relative_url }}">阅读完整编年史 →</a>
     </div>
-    <ol class="tp-era-strip" aria-label="九大思想世代快速跳转">
+    <ol class="tp-era-strip" aria-label="九阶段快速跳转">
       {%- for era in ts.chronology.eras -%}
       <li>
         <a href="{{ '/topics/chronology/' | append: '#' | append: era.era_id | relative_url }}">
@@ -94,7 +94,7 @@ description: "Poke Amice Docs 开发史专题考证：14 个经一手文献双�
       <div>
         <p class="tp-eyebrow">Cross-Topic Anchors · 枢纽史料</p>
         <h2 id="hubs-heading">跨专题枢纽文献</h2>
-        <p class="tp-section__sub">同一篇核心访谈往往同时回答了世界观、硬件限制、命名与通信机制等多个维度的命题。以下 {{ ts.hub_articles.size }} 篇文献在多个专题中被交叉引证：</p>
+        <p class="tp-section__sub">同一篇访谈常同时涉及舞台设定、硬件限制、命名规则与通信机制等多个问题。以下 {{ ts.hub_articles.size }} 篇文献在多个专题中被交叉引证：</p>
       </div>
     </header>
     <div class="tp-hubs-list">

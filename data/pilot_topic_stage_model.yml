@@ -7,18 +7,18 @@ sub_facets:
 - world-building
 - culture
 - travel
-core_question: 开发者在设计各个宝可梦地区（关都、城都、丰缘、神奥、合众、卡洛斯、阿罗拉、伽勒尔、帕底亚）时，是如何从现实地理、人文建筑与当地生态中取材，并在虚构与写实之间进行提炼平衡的？
+core_question: 《宝可梦》历代主系列在设计游戏地区时，如何从日本地方与海外国家、城市的现实地理、建筑地标和自然生态中取材，并将其转化为游戏地图与地方设定？
 topic_boundaries:
   inclusions:
-  - 开发者（田尻智、增田顺一、杉森建、大森滋等）官方实地取材（ロケハン / Location Scouting）记录
-  - 游戏地图坐标、地标建筑与现实地理原型的直接对照说明
-  - 现实气候、人文风俗与当地宝可梦生态分布的融合机制
-  - 关都到城都从“地方都市”向“历史古都”扩展的设计演进
-  - 合众（纽约）、卡洛斯（法国）、阿罗拉（夏威夷）、伽勒尔（英国）、帕底亚（西班牙/葡萄牙）海外取材的文化提炼与妥协
+  - 主创团队（田尻智、增田顺一、杉森建、大森滋等）关于实地取材（ロケハン）与地域经验的访谈记录
+  - 游戏地图布局、地标建筑与现实地理原型的对应说明
+  - 现实气候、地方风俗与游戏内野生宝可梦分布及地区形态的关联设计
+  - 前四世代以日本国内地域（关东、关西、九州、北海道）为原型的舞台设定
+  - 第五世代起转向海外城市与国家（纽约、法国、夏威夷、英国等）的取材方式与设计取舍
   exclusions:
-  - 脱离地理原型的纯战斗机制与种族值数值平衡
-  - 玩家民间无实证对照的推测地名考据（如纯几何相似图）
-  - 未公开具体取材细节的单纯动画原创地点
+  - 与地区原型无关的对战机制与数值平衡设计
+  - 缺乏官方访谈或资料佐证的民间地名与地图推测
+  - 未公开取材背景的动画或衍生作品原创地点
 articles:
 - source_id: PKMN-0146
   source_title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
@@ -34,16 +34,16 @@ articles:
   verbatim_quote:
     ja: それは、最初に3人か4人でやっていた頃にひねり出したアイデアなんですけど、僕らが住む現実の世界では、〇〇街道とか、国道〇号線とか、道路に名前がついていますよね。さらに、そういった道でそれぞれの町と町が結ばれている。そういう感覚がゲームの中でも表現できないかと考えて、マップを作ったんです。結果的に、この方法はマップの広さのわりに思ったほど容量を使わないという利点もありましたね。
     zh: 那是最初三四个人做的时候想出来的点子。在我们生活的现实世界里，有某某街道、国道几号线之类的，道路都有名字。而且，这些道路把各个城镇连接起来。我就想能不能在游戏里也表现出这种感觉，于是做了地图。结果，这种方法还有一个好处，就是相对于地图的广阔程度，并没有占用想象中那么多的容量。
-  factual_summary: 田尻智回顾初代关都地区地图设计的原点：在仅三四人开发初期，受现实世界中“某某街道”“国道几号线”连接各城镇的日常体验启发，决定在游戏内为每条道路编号并串联起各个城镇，奠定了宝可梦地区舞台的基本地理框架。
-  limitation: 聚焦于道路编号与城镇连接理念，未逐一列举关都各城镇与关东现实市镇的一一映射表。
-  next_action: 结合 2000 年 N.O.M 特别对谈（PKMN-0110）中的町田童年记忆共同参阅。
+  factual_summary: 田尻智说明初代地图的构思经过：在最初三四人开发阶段，他参照现实中“某某街道”“国道几号线”连接城镇的方式，在游戏内为道路命名编号以串联各个城镇，同时指出这种做法在表现广阔地图时占用的容量比预期更少。
+  limitation: 仅说明道路编号与城镇连接的总体思路，未列举关都各城镇与日本关东现实市镇的具体对应关系。
+  next_action: 可与 PKMN-0110 中田尻智关于东京町田童年自然环境的记述对照阅读。
 - source_id: PKMN-0110
   source_title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
   docs_url: /interviews/2000-07-01-interview-nom-special-dialogue-tajiri-ishihara.html
   site_url: https://docs.pokeamice.com/interview-nom-special-dialogue-tajiri-ishihara/
   original_url: https://web.archive.org/web/20221026124927/https://www.nintendo.co.jp/nom/0007/taidan1/index.html
   publication_date: '2000-07-01'
-  event_date: 1970s-1996 (东京町田自然环境与关都原风景)
+  event_date: 1970s-1996 (东京町田自然环境与早期创作背景)
   evidence_type: official_site_interview
   translation_status: verified
   verification_status: verified
@@ -51,9 +51,9 @@ articles:
   verbatim_quote:
     ja: それに僕が育った場所が、東京のなかでも町田というかなり自然の残っている土地だったのも大きいと思います。それこそ名前もわからないような生き物がいっぱいいて、そこでオタマジャクシを捕ったり、ザリガニを釣ったりして育った。それはたぶん、僕より８年早く生まれていた石原さんの少年時代とそれほど変わりはなかったんだと思います。
     zh: 而且，我成长的地方，在东京之中也是町田这样自然留存相当多的土地，这一点也很重要。那里有无数连名字都不知道的生物，我就是在那里抓蝌蚪、钓小龙虾长大的。我想，那大概和比我早出生八年的石原先生的少年时代没有太大差别吧。
-  factual_summary: 田尻智亲述成长地东京町田市的自然风貌如何成为宝可梦世界的现实土壤：在尚存丰富自然生态的町田郊野捕捉蝌蚪、钓小龙虾、采集无名昆虫的童年经历，直接化作了真新镇及关都乡野水路与草丛探索的舞台原风景。
-  limitation: 以创作者童年原风景回忆为主，未展开具体游戏地图网格坐标。
-  next_action: 对照 PKMN-0146 中关于道路网连接城镇的机制说明。
+  factual_summary: 田尻智谈到自己成长于东京仍保留较多自然环境的町田一带，童年时在当地抓蝌蚪、钓小龙虾、接触各类未知生物的经历，成为其日后构思《宝可梦》野外探索体验的重要生活背景。
+  limitation: 系创作者对童年成长环境的追忆，未涉及关都地区具体地图结构或城镇原型。
+  next_action: 可与 PKMN-0146 中关于道路编号连接城镇的地图设计说明对照阅读。
 - source_id: PKMN-0054
   source_title: 任天堂官方网络杂志NOM专访GAME FREAK：《宝可梦 金／银》开拓之路·从关都迈向城都的技术飞跃与幕后秘闻
   docs_url: /interviews/2000-07-01-interview-nom-gold-silver-gamefreak.html
@@ -68,16 +68,16 @@ articles:
   verbatim_quote:
     ja: ユーザーは新しいマップでの新しいポケモンとの出会いを望んでいると思うので、前回の「カントー」から今回は「ジョウト」という関西をモチーフにした町が舞台になっています。
     zh: 我认为玩家们期盼的是在新地图上与新的宝可梦相遇，因此上次以“关都”为舞台，这次则将背景设定在以关西为原型的“城都”地区。
-  factual_summary: 增田顺一明确指出，为了回应玩家在新地图邂逅新宝可梦的期待，《金·银》从前作以关东为原型的“关都”地区，转向以日本关西地区为原型的“城都”地区，通过无缝卷轴地图将东西两大地域连接为统一整体。
-  limitation: 简明扼要地确认了城都地区的关西原型，未按单个城市逐一拆解古迹名称。
-  next_action: 结合 PKMN-0116 五大地区观光指南中的城都古都风貌介绍。
+  factual_summary: 受访者表示，为满足玩家在新地图遇见新宝可梦的期待，《金·银》在初代“关都”地区之后，将新舞台设定为以日本关西地区为原型的“城都”地区。
+  limitation: 仅概括说明城都地区以关西为原型，未逐一拆解各城市与关西现实古迹的对应细节。
+  next_action: 可与 PKMN-0116 中关于城都与其余地区风貌的横向整理对照阅读。
 - source_id: PKMN-1134
   source_title: Nintendo DREAM 2003：增田顺一、杉森建谈《红宝石·蓝宝石》
   docs_url: /interviews/2003-02-21-scan-ndream-084-ruby-sapphire-interview.html
   site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-084-ruby-sapphire-interview/
   original_url: https://archive.org/details/nintendo-dream-vol.-84-pokemon-p-3-4
   publication_date: '2003-02-21'
-  event_date: 2001-2002 (丰缘地区九州原型与横置地图构想)
+  event_date: 2001-2002 (丰缘地区九州原型与地图构想)
   evidence_type: magazine_interview
   translation_status: verified
   verification_status: verified
@@ -85,16 +85,16 @@ articles:
   verbatim_quote:
     ja: 僕は実家が横浜なんですけど、両親が2人とも九州出身なんですよ。それで、夏休みに九州に行ってたときの感覚がこのゲームに結びついてるんですね。
     zh: 我家在横滨，但父母两人都是九州出身。所以，暑假去九州时的感觉就和这款游戏联系在了一起。
-  factual_summary: 增田顺一与杉森建在《Nintendo DREAM》Vol.84 访谈中详解《红宝石·蓝宝石》舞台“丰缘地方”的灵感来源：增田顺一父母均出身九州福冈，杉森建生于福冈且幼时在长崎生活过；团队将童年暑假去九州乡下的旅行印象融入气候、地形与自然感塑造（同时谈及故意增加道馆馆主与四天王挑战度、序盘仅安排新宝可梦、四人通信与华丽大赛等设计考量）。
-  limitation: 以开发者九州渊源与温泉、方言等地域元素为主。
-  next_action: 对照增田顺一部长专栏第15回（PKMN-0200）关于“丰缘”命名涵义的亲笔随笔。
+  factual_summary: 增田顺一与杉森建在访谈中说明《红宝石·蓝宝石》“丰缘地区”的取材背景：增田父母均出身九州，其童年暑假前往九州的体验被融入游戏的气候、温泉与自然环境设定中；访谈同时提及序盘优先配置新宝可梦、调整道馆难度及加入华丽大赛等设计考量。
+  limitation: 侧重主创个人与九州的渊源及地域氛围参考，未提供丰缘各城镇与九州各地点的完整对照表。
+  next_action: 可与 PKMN-0200 中增田顺一关于“丰缘”命名涵义与地图横置原因的专栏文章对照阅读。
 - source_id: PKMN-0200
   source_title: '[GameFreak部长专栏] 第15回'
   docs_url: /interviews/2004-09-09-gamefreak-director-015.html
   site_url: https://docs.pokeamice.com/gamefreak-director/entry-015/
   original_url: https://www.gamefreak.co.jp/blog/dir/?p=15
   publication_date: '2004-09-09'
-  event_date: 2001-2004 (丰缘九州夏日记忆与“丰缘”命名哲学)
+  event_date: 2001-2004 (丰缘地区的九州取材与命名由来)
   evidence_type: official_blog
   translation_status: verified
   verification_status: verified
@@ -102,16 +102,16 @@ articles:
   verbatim_quote:
     ja: 九州は山が多くて、海や川もすごく綺麗で、生き物が豊富。
     zh: 九州多山，海和河都特别漂亮，生物也很丰富。
-  factual_summary: 增田顺一在个人专栏中亲笔回顾童年暑假赴福冈县鞍手郡亲戚家潜海叉鱼、夜捕河鱼、捕捉甲虫的经历，阐明将九州选为《红宝石·蓝宝石·绿宝石》丰缘地区舞台的初衷，并解释“丰缘（豊縁）”寓意“宝可梦与人、人与人之间缘分丰厚之地”，地图横置则是出于提高游戏性的判断。
-  limitation: 为总监个人随笔，聚焦于九州自然人文意象与地区命名本源。
-  next_action: 结合 PKMN-1134 中杉森建与增田顺一关于九州人脉的对话。
+  factual_summary: 增田顺一在个人专栏中回顾童年暑假前往福冈县鞍手郡亲戚家捕鱼捉虫的经历，说明以九州多山临海、生物丰富的自然环境作为《红宝石·蓝宝石·绿宝石》丰缘地区的原型；同时解释“丰缘（豊縁）”取“人与宝可梦、人与人缘分丰厚之地”之意，而将九州轮廓旋转横置则是出于地图游玩体验的考量。
+  limitation: 系总监个人博客随笔，侧重创作动机与命名释义，未涉及具体关卡与城镇布局数据。
+  next_action: 可与 PKMN-1134 中增田顺一与杉森建谈及九州地域元素的杂志访谈对照阅读。
 - source_id: PKMN-0116
   source_title: Nintendo DREAM 2010：宝可梦五大地区观光指南
   docs_url: /interviews/2010-09-21-scan-ndream-2010-11-five-regions-guide.html
   site_url: https://docs.pokeamice.com/杂志特辑/扫描存档/scan-ndream-2010-11-five-regions-guide/
   original_url: https://gallery.pokeamice.com/
   publication_date: '2010-09-21'
-  event_date: 1996-2010 (合众与关都、城都、丰缘、神奥五大地区全景对比)
+  event_date: 1996-2010 (合众与前四世代地区的横向对比)
   evidence_type: magazine_feature
   translation_status: verified
   verification_status: verified
@@ -119,16 +119,16 @@ articles:
   verbatim_quote:
     ja: まずは最新作『ポケモンＢ・Ｗ』の舞台となるイッシュ地方。ほかの地方からはかなり離れているということもあり、これまで見たこともない施設やポケモンがプレイヤーを待っているぞ。
     zh: 首先是最新作《宝可梦 黑·白》的舞台——合众地区。由于这里与其它地区相距甚远，至今从未见过的设施和宝可梦正等待着玩家。
-  factual_summary: 在《宝可梦 黑·白》发售之际，以观光导览形式系统梳理并横向比较了合众、关都、城都、丰缘、神奥五大地区的地理风貌、自然奇观、名胜古迹与特产美食，指出合众地区作为远离以往四大日本本土原型的全新舞台，带来了前所未见的都市设施与生态分布。
-  limitation: 属于官方杂志专题导览，侧重五地区风貌横向归纳。
-  next_action: 结合 PKMN-0688 增田顺一关于合众地区纽约原型的深度专访。
+  factual_summary: 《Nintendo DREAM》在《黑·白》发售前夕以观光指南形式横向梳理了合众、关都、城都、丰缘、神奥五个地区的地理景观、地标设施与地方特产，指出合众地区在设定上远离前四个地区，包含以往未曾出现的都市设施与宝可梦分布。
+  limitation: 属杂志面向玩家的导览特辑，侧重游戏内景观归纳，未直接披露开发团队的海外取材过程。
+  next_action: 可与 PKMN-0688 中增田顺一确认合众地区以纽约为原型的访谈对照阅读。
 - source_id: PKMN-0688
   source_title: Nintendo DREAM 2011：增田顺一谈《宝可梦 黑·白》桥梁诞生秘话
   docs_url: /interviews/2011-02-21-scan-ndream-2011-04-masuda-bridges.html
   site_url: https://docs.pokeamice.com/访谈翻译/扫描存档/scan-ndream-2011-04-masuda-bridges/
   original_url: https://gallery.pokeamice.com/
   publication_date: '2011-02-21'
-  event_date: 2006-2010 (合众地区纽约原型与天箭桥/布鲁克林大桥映射)
+  event_date: 2006-2010 (合众地区纽约原型与桥梁取景)
   evidence_type: magazine_interview
   translation_status: verified
   verification_status: verified
@@ -136,33 +136,33 @@ articles:
   verbatim_quote:
     ja: はい。『ポケモンB・W』のイッシュ地方はニューヨークをモチーフにしているのですが、そのイメージは2006年くらいからすでにありました。ニューヨークにも、ゲーム中に出てくるスカイアローブリッジ同様に、「ブルックリンブリッジ」（※2）という巨大な橋があるんです。
     zh: 是的。《宝可梦B·W》的合众地区是以纽约为原型，而这个意象从2006年左右就已经有了。纽约也和游戏中出现的天箭桥一样，有一座名为“布鲁克林大桥”（※2）的巨大桥梁。
-  factual_summary: 增田顺一亲口证实《黑·白》合众地区以纽约为原型的构想早在2006年（《钻石·珍珠》发售后）便已萌生；详述天箭桥（Skyarrow Bridge）直接取景自连接曼哈顿与布鲁克林的布鲁克林大桥，并逐一解说了合众五大桥梁在地理跨度、建筑结构与专属音乐编配上的现实映射。
-  limitation: 聚焦于纽约都市与桥梁群的地理建筑与声景设计。
-  next_action: 对照 PKMN-0017 了解第六世代从美国纽约转向欧洲法国的海外取材演进。
+  factual_summary: 增田顺一在访谈中确认《黑·白》的合众地区以纽约为原型，该构想自2006年前后便已形成；他指出游戏中的天箭桥参考了连接曼哈顿与布鲁克林的布鲁克林大桥，并分别说明了合众五座桥梁的建筑结构原型与配乐思路。
+  limitation: 主要围绕纽约都市意象与五座桥梁的建筑及音乐设计展开，未涵盖合众外围城镇的全部原型。
+  next_action: 可与 PKMN-0017 中增田顺一谈第六世代法国取材的访谈对照阅读。
 - source_id: PKMN-0017
   source_title: '[访谈翻译] Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生'
   docs_url: /interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-gameinformer-masuda-afterwords-xy/
   original_url: https://www.gameinformer.com/b/features/archive/2014/02/14/afterwords-unabridged-pokemon-x-and-y.aspx
   publication_date: '2014-02-14'
-  event_date: 2011-2014 (3DS卡洛斯法国取材与全球同步发售)
+  event_date: 2011-2014 (3DS《X·Y》卡洛斯地区的法国取材)
   evidence_type: magazine_feature
   translation_status: verified
   verification_status: verified
-  relevant_section: 全篇（增田顺一深度复盘法国采风与卡洛斯美学）
+  relevant_section: 全篇（增田顺一谈法国取材与卡洛斯地区设定）
   verbatim_quote:
     ja: Yes, with France being the basis for the region, I wanted to implement some elements of romance with Shauna when playing as a boy and express a deep friendship when playing as a girl.
     zh: 是的，由于该地区以法国为原型，我想在扮演男孩时加入一些与莎娜的浪漫元素，而在扮演女孩时则表达深厚的友谊。
-  factual_summary: 增田顺一在 Game Informer 第250期未删节通关后专访中确认卡洛斯地方以法国为灵感原型，围绕“美（Beauty）”的主题展现当地文化氛围——包括巴黎地标与巴拉法姆香殿烟花夜会的演出氛围、与莎娜的情感互动表达，以及三千年前古大战、AZ 国王与 Mega 进化等卡洛斯核心剧情与美术抉择。
-  limitation: 海外英文权威媒体通关后独家专访，侧重于设计哲学与世界观原型的宏观回顾。
-  next_action: 与 PKMN-0688 对读纽约与巴黎两大国际都市的舞台转化。
+  factual_summary: 增田顺一在《Game Informer》通关后专访中确认《X·Y》的卡洛斯地区以法国为原型，说明团队围绕“美”的主题呈现当地风貌，包括巴拉法姆香殿烟花演出、不同性别主角与莎娜的情感互动差异，以及三千年前大战与超级进化等剧情设定。
+  limitation: 系英文媒体专访（经日英口译转述），侧重通关后剧情与主题回顾，未详列法国实地考察的具体行程与地点清单。
+  next_action: 可与 PKMN-0688 对照考察第五、六世代从纽约转向法国的海外地区取材思路。
 - source_id: PKMN-1165
   source_title: 宝可梦官网 2016：总监大森滋谈两款软件寄托的想法
   docs_url: /interviews/2016-09-06-interview-pokemoncojp-2016-ohmori-sm.html
   site_url: https://docs.pokeamice.com/访谈翻译/官方档案/interview-pokemoncojp-2016-ohmori-sm/
   original_url: https://www.pokemon.co.jp/ex/sun_moon/topics/160906_01.html
   publication_date: '2016-09-06'
-  event_date: 2014-2016 (阿罗拉地区自然光影与昼夜生态设计)
+  event_date: 2014-2016 (阿罗拉地区昼夜生态与双版本时差设计)
   evidence_type: media_feature
   translation_status: verified
   verification_status: verified
@@ -170,16 +170,16 @@ articles:
   verbatim_quote:
     ja: バージョンによって、ここまで大きな差があるというのは、初めての試みです。アローラ地方では、同じ道路でも昼と夜で出現するポケモンが異なりますので、12時間の時差があることで、まったく違った体験をすることができます。ポケモンだけではなく、イベントにも違いがありますので、それぞれの世界を楽しんでもらえればと思います。
     zh: 不同版本之间能有如此巨大的差异，这还是首次尝试。在阿罗拉地区，即使是同一条道路，白天与夜晚出现的宝可梦也会不同，因此有了12小时的时差，就能获得完全不同的体验。不仅是宝可梦，事件也会有所不同，希望大家能享受各自的世界。
-  factual_summary: 大森滋阐述《太阳·月亮》阿罗拉地区的舞台表现核心：延续并深化对自然光影、气候与生命感的刻画，首次在双版本间引入12小时时差机制，使阿罗拉同一条道路在昼夜呈现出截然不同的野生宝可梦生态与事件体验。
-  limitation: 发售前官方专访，侧重阿罗拉昼夜光影与生态体验设计。
-  next_action: 对照 PKMN-0848 了解第八世代伽勒尔地区的英国舞台背景。
+  factual_summary: 总监大森滋介绍《太阳·月亮》阿罗拉地区的环境设计：游戏强调自然光影与时间变化，首次在双版本间引入12小时时差机制，使同一条道路在昼夜出现不同的野生宝可梦与事件。
+  limitation: 系发售前官方宣传短访，聚焦双版本时差与昼夜出现率机制，未详述夏威夷实地取材细节。
+  next_action: 可与 PKMN-0848 中大森滋与增田顺一谈伽勒尔地区生态设定的访谈对照阅读。
 - source_id: PKMN-0848
   source_title: '[访谈翻译] Eurogamer 独家专访：增田顺一与大森滋谈灵感来源、葱游兵与全国图鉴风波下的创作者压力'
   docs_url: /interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd.html
   site_url: https://docs.pokeamice.com/访谈翻译/翻译/访谈整理/interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd/
   original_url: https://www.eurogamer.net/pokemon-sword-and-shield-junichi-masuda-shigeru-ohmori-interview
   publication_date: '2019-10-24'
-  event_date: 2017-2019 (伽勒尔地区英国原型与地区形态生态)
+  event_date: 2017-2019 (伽勒尔地区英国原型与地区进化设定)
   evidence_type: web_interview
   translation_status: verified
   verification_status: verified
@@ -187,13 +187,13 @@ articles:
   verbatim_quote:
     ja: There have been a few ups and downs for Game Freak, in the build up to Pokémon Sword and Shield's launch. The initial reveal of Galar, the game's UK-inspired setting, was perhaps a tad lukewarm, and the decision to move away from a full, eight or nine hundred-strong Pokédex brought outcry from the predictably noisy sections of Pokémon fans.
     zh: 在《宝可梦 剑／盾》发售前的筹备阶段，GAME FREAK 经历了一些波折。最初公开伽勒尔地区——这个以英国为灵感的舞台时，反响或许有些平淡；而决定放弃收录全部八九百只宝可梦的全国图鉴，也引来了意料之中喧闹的宝可梦粉丝群体的强烈抗议。
-  factual_summary: 增田顺一与大森滋围绕以英国为灵感的伽勒尔地区（Galar）展开探讨，解说了毛辫羊（Wooloo）、伽勒尔小火马以及因在伽勒尔地区栖息着粗壮葱茎植物而进化为骑士姿态的葱游兵（Sirfetch'd）如何将英国自然风土与宝可梦演化深度结合。
-  limitation: 英文媒体访谈，聚焦于英国风土催生的代表性宝可梦与地区生态适应。
-  next_action: 结合第八世代道馆体育场馆文化进一步考察英国足球文化映射。
+  factual_summary: 增田顺一与大森滋在 Eurogamer 专访中谈及以英国为原型的伽勒尔地区，说明毛辫羊、伽勒尔小火马以及大葱鸭因当地粗壮葱茎植物与骑士文化而进化为葱游兵等设计，如何将地域风土与宝可梦生态结合，并回应了缩减全国图鉴引发的争议。
+  limitation: 系英文媒体报道与问答穿插的专访，仅举出少数代表性宝可梦说明英国风土影响，未展开伽勒尔全境地图原型。
+  next_action: 可与 PKMN-1165 对照阅读第七、八世代将地域环境与宝可梦形态演化相绑定的设计思路。
 cross_relations:
 - relation_id: REL-STG-001
   relation_type: C. 补充视角
-  shared_subject: 关都地区的双重原点：町田童年自然原风景与现实道路网连接城镇的系统抽象
+  shared_subject: 初代关都地区的两类现实来源：道路编号路网与东京町田自然环境
   source_a:
     id: PKMN-0146
     title: 《ポケットモンスター図鑑》1996：开发人员访谈「花费6年岁月的怪物们」
@@ -204,17 +204,17 @@ cross_relations:
     title: N.O.M 2000年7月号：田尻智 × 石原恒和 特别对谈（二人的相遇、六年长征与生命感哲学）
     docs_url: /interviews/2000-07-01-interview-nom-special-dialogue-tajiri-ishihara.html
     evidence_section: 田尻智の原体験と東京・町田の自然
-  evidence_a: 田尻智阐述从现实世界的街道与国道编号汲取灵感，用编号道路将各个独立城镇串联为完整世界。
-  evidence_b: 田尻智回忆成长地东京町田市的自然残存环境，在稻田与河流间捉蝌蚪、钓小龙虾的体验成为关都地图的生态底色。
-  relation_explanation: 两篇文献分别从“交通路网结构”与“自然生态肌理”两个维度，完整拼合出初代关都地区如何将日本关东与东京町田的现实记忆转化为游戏空间。
-  interpretation: 证明宝可梦的舞台设计自初代起就兼具现实地理秩序感（国道编号）与创作者个人童年乡愁（町田自然）。
+  evidence_a: 田尻智说明自己参照现实中的街道与国道编号，用带编号的道路将各个城镇连接成游戏地图。
+  evidence_b: 田尻智回忆童年生活在自然尚存较多的东京町田，在河边与田野抓蝌蚪、钓小龙虾的经历构成其创作背景。
+  relation_explanation: 两篇访谈分别从空间结构（道路与城镇的连接方式）和自然环境（郊野水路与生物采集体验）两个侧面，说明初代关都舞台的现实参考来源。
+  interpretation: 初代地图并非单纯照搬关东行政区划，而是将现实交通路网的编号秩序与创作者熟悉的郊野自然环境结合为RPG探索空间。
   confidence: high
   verification_status: verified
-  limitations: 均为回顾性访谈，侧重设计理念而非具体地图网格手稿。
-  reader_path: 先读 PKMN-0110 体会町田自然原风景，再读 PKMN-0146 理解道路连接城镇的空间抽象。
+  limitations: 两篇均为事后回顾访谈，仅涉及总体构思，未提供初代地图网格手稿或各城镇的具体原型清单。
+  reader_path: 可先读 PKMN-0110 了解田尻智在町田的童年自然体验，再读 PKMN-0146 了解道路连接城镇的地图设计。
 - relation_id: REL-STG-002
   relation_type: D. 时间上的后续说明
-  shared_subject: 丰缘地区的九州原型考证：从开发组九州人脉对谈到总监亲笔揭秘“丰缘”命名与横置地图
+  shared_subject: 丰缘地区的九州原型、命名由来与横置地图考量
   source_a:
     id: PKMN-1134
     title: Nintendo DREAM 2003：增田顺一、杉森建谈《红宝石·蓝宝石》
@@ -225,17 +225,17 @@ cross_relations:
     title: '[GameFreak部长专栏] 第15回'
     docs_url: /interviews/2004-09-09-gamefreak-director-015.html
     evidence_section: 増田部長のめざめるパワー 第15回
-  evidence_a: 增田顺一与杉森建在2003年访谈中透露父母出身福冈饭塚，暑假赴九州的回忆及温泉、九州方言被融入丰缘地区。
-  evidence_b: 增田顺一在2004年《绿宝石》发售前夕亲笔撰写专栏，详述在九州潜海捕鱼捉虫的童年记忆，并阐明“丰缘”寓意“人与宝可梦缘分丰厚之地”及地图横置的游戏性考量。
-  relation_explanation: 从杂志问答到总监个人随笔，完整还原了第三世代丰缘地区如何将主创的九州血脉与夏日自然体验升华为游戏舞台。
-  interpretation: 继田尻智的町田关都之后，增田顺一将自己的第二故乡九州注入丰缘，确立了历代总监以切身地域体验塑造宝可梦舞台的传统。
+  evidence_a: 增田顺一与杉森建在2003年访谈中谈到两人与九州的家庭渊源，指出童年暑假赴九州的感受及温泉等地域元素被融入丰缘地区。
+  evidence_b: 增田顺一在2004年个人专栏中进一步记述赴福冈乡间捕鱼捉虫的经历，解释“丰缘”寓意“缘分丰厚之地”，并说明地图横置是为了兼顾游戏性。
+  relation_explanation: 2003年杂志访谈先确认了丰缘地区与主创九州背景的关联，2004年总监专栏则补充了地区命名含义与地图旋转横置的设计原因。
+  interpretation: 第三世代延续了主创从自身熟悉的日本地方风貌中取材的做法，并在还原九州多山临海特征的同时根据玩法需要调整了地理方位。
   confidence: high
   verification_status: verified
-  limitations: 聚焦于宏观地理原型与人文情感，未列出所有城镇的逐一对应表。
-  reader_path: 先读 PKMN-1134 了解主创九州渊源，再读 PKMN-0200 深入体悟“丰缘”命名哲学。
+  limitations: 两篇文献均侧重整体风貌与个人记忆，未逐一列出丰缘各城市与九州现实地点的对应表。
+  reader_path: 可先读 PKMN-1134 了解主创的九州背景，再读 PKMN-0200 查看“丰缘”命名与地图横置的具体说明。
 - relation_id: REL-STG-003
   relation_type: A. 承接递进
-  shared_subject: 从日本本土四大地区到海外大都会原型：合众地区告别日本原型迈向纽约曼哈顿与布鲁克林大桥
+  shared_subject: 系列舞台从日本本土转向海外城市：合众地区的纽约原型与桥梁取景
   source_a:
     id: PKMN-0116
     title: Nintendo DREAM 2010：宝可梦五大地区观光指南
@@ -246,17 +246,17 @@ cross_relations:
     title: Nintendo DREAM 2011：增田顺一谈《宝可梦 黑·白》桥梁诞生秘话
     docs_url: /interviews/2011-02-21-scan-ndream-2011-04-masuda-bridges.html
     evidence_section: イッシュ地方のモチーフ・ニューヨークと5つの橋
-  evidence_a: 系统对比关都、城都、丰缘、神奥四大日本本土地区与“遥远新世界”合众地区的地理与文化差异。
-  evidence_b: 增田顺一揭秘合众地区以美国纽约为原型，天箭桥直接取景自纽约布鲁克林大桥，早在2006年便已构思。
-  relation_explanation: 清晰记录了宝可梦舞台设计史上的最大分水岭：在前四世代走遍日本关东、关西、九州、北海道后，第五世代正式开启以世界名城与国家为原型的全球化取材纪元。
-  interpretation: 舞台跨出日本本土不仅是为了视觉奇观（摩天大楼与跨海巨桥），更是为了匹配宝可梦作为全球多元文化交汇IP的时代定位。
+  evidence_a: 2010年杂志特辑横向对比关都、城都、丰缘、神奥与新作合众地区，指出合众在设定上远离前四个地区，呈现高楼都市与大型设施风貌。
+  evidence_b: 增田顺一在2011年访谈中确认合众地区以美国纽约为原型，该构想始于2006年前后，其中天箭桥直接参考了布鲁克林大桥。
+  relation_explanation: PKMN-0116 从游戏内景观对比展示了合众与前四代日本原型地区的差异，PKMN-0688 则从开发者角度说明了这一差异背后的纽约原型与桥梁取景细节。
+  interpretation: 在前四世代依次取材日本关东、关西、九州、北海道之后，第五世代首次改以海外大都市作为主系列地区原型。
   confidence: high
   verification_status: verified
-  limitations: 侧重纽约大都会与五座桥梁的建筑声景解析。
-  reader_path: 先读 PKMN-0116 俯瞰五大地区格局，再读 PKMN-0688 剖析纽约桥梁原型细节。
+  limitations: PKMN-0116 为媒体导览特辑，PKMN-0688 则主要聚焦五座桥梁，均未完整覆盖合众全境各城镇的现实对应地点。
+  reader_path: 可先读 PKMN-0116 对比前五代地区风貌差异，再读 PKMN-0688 了解纽约与布鲁克林大桥的具体转化。
 - relation_id: REL-STG-004
   relation_type: A. 承接递进
-  shared_subject: 海外实地采风（ロケハン）的深化：从纽约摩天巨桥到法国全境采风铸就卡洛斯“美”的追求
+  shared_subject: 第五、六世代海外取材的延续：从纽约桥梁建筑到法国地域文化主题
   source_a:
     id: PKMN-0688
     title: Nintendo DREAM 2011：增田顺一谈《宝可梦 黑·白》桥梁诞生秘话
@@ -266,18 +266,18 @@ cross_relations:
     id: PKMN-0017
     title: '[访谈翻译] Game Informer 独家专访增田顺一：《宝可梦 X·Y》全景事后解密与宝可友友乐诞生'
     docs_url: /interviews/2014-02-14-interview-gameinformer-masuda-afterwords-xy.html
-    evidence_section: 全篇（增田顺一深度复盘法国采风与卡洛斯美学）
-  evidence_a: 增田顺一将纽约布鲁克林大桥等土木工程奇迹转化为合众地区标志性的3D跨海桥梁。
-  evidence_b: 增田顺一确认卡洛斯以法国为原型，围绕“美”的主题展开实地采风，融入巴黎风格风貌与巴拉法姆香殿等浪漫演出场景。
-  relation_explanation: 展现了3DS全3D化世代如何通过深入欧洲腹地的实地考察，将舞台取材从地标建筑延伸至国民生活美学与时尚文化。
-  interpretation: 实地采风（Location Scouting）成为第六世代后GAME FREAK构建高密度3D地区景观的标准工业流程。
+    evidence_section: 全篇（增田顺一谈法国取材与卡洛斯地区设定）
+  evidence_a: 增田顺一说明合众地区以纽约为原型，将布鲁克林大桥等城市基础设施转化为游戏内的3D桥梁场景与动态配乐。
+  evidence_b: 增田顺一说明卡洛斯地区以法国为原型，围绕“美”的主题设计了巴拉法姆香殿等场景及角色情感互动演出。
+  relation_explanation: 两篇访谈记录了第五至第六世代连续以欧美代表性城市与国家为原型的设计实践，取材重点也从都市地标建筑扩展到当地文化氛围与剧情主题。
+  interpretation: 自第五、六世代起，围绕特定海外国家或城市确定地区视觉基调与核心母题，逐渐成为主系列构建新地区的常规做法。
   confidence: high
   verification_status: verified
-  limitations: 均以总监增田顺一视角叙述，未附带全部美术团队采风照片集。
-  reader_path: 建议先读 PKMN-0688 理解合众纽约的多元文化碰撞，再读 PKMN-0017 领略卡洛斯法国的古典美之哲学。
+  limitations: 两篇均出自总监增田顺一单一视角，未收录美术与地图团队实地考察的一手记录或图稿。
+  reader_path: 可先读 PKMN-0688 了解合众地区的纽约桥梁设计，再读 PKMN-0017 考察卡洛斯地区的法国主题设定。
 - relation_id: REL-STG-005
   relation_type: A. 承接递进
-  shared_subject: 新生代总监的地域生态叙事：从阿罗拉群岛的昼夜自然光影到伽勒尔英国风土演化的地区形态
+  shared_subject: 第七、八世代地区环境与宝可梦生态及形态演化的结合
   source_a:
     id: PKMN-1165
     title: 宝可梦官网 2016：总监大森滋谈两款软件寄托的想法
@@ -288,50 +288,50 @@ cross_relations:
     title: '[访谈翻译] Eurogamer 独家专访：增田顺一与大森滋谈灵感来源、葱游兵与全国图鉴风波下的创作者压力'
     docs_url: /interviews/2019-10-24-interview-eurogamer-masuda-ohmori-sword-shield-dex-sirfetchd.html
     evidence_section: Galar's UK-inspired setting & Sirfetch'd
-  evidence_a: 大森滋在阿罗拉地区利用12小时时差与自然光影变化，使同一条道路在昼夜呈现截然不同的宝可梦生态。
-  evidence_b: 大森滋与增田顺一在以英国为原型的伽勒尔地区，结合当地植物与骑士文化塑造出大葱鸭的地区进化葱游兵（Sirfetch'd）。
-  relation_explanation: 体现了大森滋接棒总监后，舞台取材与生物演化（昼夜生态位、地区形态与地区进化）的高度耦合。
-  interpretation: 现代宝可梦地区的原型取材已不再局限于建筑背景板，而是直接作为驱动物种变异与生态演化的内生规则。
+  evidence_a: 大森滋说明阿罗拉地区利用12小时双版本时差与自然光影变化，使同一道路在昼夜呈现不同的野生宝可梦分布与事件。
+  evidence_b: 大森滋与增田顺一说明在以英国为原型的伽勒尔地区，结合当地粗壮葱茎植物与骑士文化设定了大葱鸭的地区进化葱游兵。
+  relation_explanation: 两篇访谈共同反映出大森滋担任总监时期，地区取材不仅用于塑造城镇与自然景观，也直接参与决定当地宝可梦的昼夜出没规律、地区形态与专属进化。
+  interpretation: 第七、八世代将地域原型与物种变异机制（地区形态及地区进化）绑定，使地方风土直接体现在图鉴物种设定上。
   confidence: high
   verification_status: verified
-  limitations: 侧重系统体验与代表性宝可梦案例。
-  reader_path: 先读 PKMN-1165 了解阿罗拉昼夜自然生态，再读 PKMN-0848 考察伽勒尔英国风土演化。
+  limitations: 两篇访谈篇幅有限，主要围绕版本机制与个别代表性宝可梦展开，未涉及完整地区生态规划文档。
+  reader_path: 可先读 PKMN-1165 了解阿罗拉昼夜出现率与时差机制，再读 PKMN-0848 了解伽勒尔风土与地区进化的关联。
 reader_path:
 - step: 1
-  title: 关都乡野原风景与道路编号骨架（1996~2004 / 初代关都）
+  title: 关都道路路网与町田自然背景
   articles:
   - PKMN-0146
   - PKMN-0110
-  transition_logic: 从1996年初代职员访谈出发，理解田尻智如何受现实街道与国道启发确立关都地图骨架，再回到田尻智成长地东京町田市的自然记忆，体会抓蝌蚪、钓小龙虾的乡野原风景如何成为关都生态的灵魂。
+  transition_logic: 从1996年初代开发访谈与2000年田尻智对谈入手，了解关都地区如何参考现实国道编号连接城镇，并以东京町田的郊野自然环境作为早期探索体验的参考。
 - step: 2
-  title: 关西古都巡礼与九州横置的夏日记忆（2000~2004 / 城都与丰缘）
+  title: 城都关西原型与丰缘九州取材
   articles:
   - PKMN-0054
   - PKMN-1134
   - PKMN-0200
-  transition_logic: 见证《金·银》首次跳出关东迈向以关西为原型的城都地区，随后结合 Nintendo DREAM 专访与增田顺一部长专栏，探究《红宝石·蓝宝石》如何将增田顺一与杉森建的九州童年回忆与自然风物融入丰缘地区。
+  transition_logic: 承接初代关都，考察《金·银》转向关西原型“城都地区”的考量，以及《红宝石·蓝宝石》如何将主创熟悉的九州山水、温泉与个人暑期记忆融入横置的丰缘地图。
 - step: 3
-  title: 日本五大地区体系的整理与跨向海外舞台的前夜（2010 /《Nintendo DREAM》特辑）
+  title: 前五世代地区风貌的横向对比
   articles:
   - PKMN-0116
-  transition_logic: 阅读 2010 年《Nintendo DREAM》五大地区观光专题（PKMN-0116），系统对比关都、城都、丰缘、神奥与刚刚开启海外视野的合众地区特色风貌。
+  transition_logic: 通过2010年《Nintendo DREAM》五地区导览特辑，集中对比关都、城都、丰缘、神奥四个日本本土原型地区与首个海外原型地区“合众”的景观差异。
 - step: 4
-  title: 跨洋远航与欧洲古典美学（合众与卡洛斯时期 / 2011~2014）
+  title: 合众纽约与卡洛斯法国的海外取材
   articles:
   - PKMN-0688
   - PKMN-0017
-  transition_logic: 从增田顺一以纽约曼哈顿为原型打造合众地方的现代多元大都会，跃迁至以法国与巴黎为原型的卡洛斯地方，见证宝可梦舞台取材从“日本本土”全面走向“全球文明”的历史飞跃。
+  transition_logic: 在五地区横向对比的基础上，阅读增田顺一对纽约桥梁原型与法国“美”之主题的说明，考察系列在第五、六世代转向欧美城市与国家取材的具体做法。
 - step: 5
-  title: 岛屿昼夜光影与英伦风土演化（2016~2019 / 阿罗拉与伽勒尔）
+  title: 阿罗拉与伽勒尔的风土生态绑定
   articles:
   - PKMN-1165
   - PKMN-0848
-  transition_logic: 跟随新生代总监大森滋，考察《太阳·月亮》如何将夏威夷自然光影与12小时时差融入阿罗拉群岛，以及《剑·盾》如何结合英国乡村植物与骑士精神塑造伽勒尔地区进化葱游兵。
+  transition_logic: 进一步延伸至大森滋执导的第七、八世代，观察阿罗拉昼夜时差与伽勒尔英国风土如何与野生生态分布、地区形态及地区进化直接结合。
 anomalies_and_notes:
 - category: geographic_distortion
 - category: location_scouting_evolution
-  issue: 早期个人乡愁 vs 中后期制度化海外采风的区别
-  detail: 前三世代（关都 PKMN-0146/0110、城都 PKMN-0054、丰缘 PKMN-1134/0200）更多依托主创在日本本土的童年记忆与国内生活体验；在2010年《Nintendo DREAM》五大地区总览（PKMN-0116）之后，从五世代纽约（PKMN-0688）及六世代法国（PKMN-0017）开始，GAME FREAK 建立起严格的出国实地考察制度（ロケハン）。
+  issue: 早期日本本土经验取材与中后期海外实地考察的差异
+  detail: 前三世代（关都 PKMN-0146/0110、城都 PKMN-0054、丰缘 PKMN-1134/0200）主要依托主创在日本国内的成长记忆与生活经验；自第五世代取材纽约（PKMN-0688）、第六世代取材法国（PKMN-0017）起，开发团队逐步转向针对目标国家与城市的专题海外取材（ロケハン）。
 - category: kaipan_translation_fix
   issue: Nintendo DREAM Vol.84 专访（PKMN-1134）Segment 125「カイパンやろう」误译已修正
   detail: 原文「北海道の海でカイパンやろうが出てくると、ちょっとツライかも（笑）」中的「カイパンやろう（海パン野郎）」为宝可梦经典路人训练家「泳裤小子」，早期机器初译曾误作「盖欧卡」，现已在源文件中正式修正为「泳裤小子（海パン野郎）」。
