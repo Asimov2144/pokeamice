@@ -1,0 +1,26 @@
+{%- comment -%}
+  Umami Privacy-First Web Analytics (_includes/analytics-providers/umami.html)
+  - Cookie-free, ~3 KB deferred script, compliant without cookie banners.
+  - Supports both Umami Cloud (https://cloud.umami.is/script.js) and self-hosted
+    instances (e.g. https://stats.pokeamice.com/lib.js).
+  - Gracefully outputs nothing until `analytics.umami.website_id` is configured,
+    preventing empty requests before setup is completed.
+{%- endcomment -%}
+{%- assign umami_cfg = site.analytics.umami -%}
+{%- assign umami_id = umami_cfg.website_id | default: "" | strip -%}
+{%- if umami_id != "" -%}
+  {%- assign umami_src = umami_cfg.script_url | default: "" | strip -%}
+  {%- if umami_src == "" -%}{%- assign umami_src = "https://cloud.umami.is/script.js" -%}{%- endif -%}
+  {%- assign umami_domains = umami_cfg.domains | default: "" | strip -%}
+  {%- assign umami_host = umami_cfg.host_url | default: "" | strip -%}
+<script
+  defer
+  src="{{ umami_src | escape }}"
+  data-website-id="{{ umami_id | escape }}"
+  {%- if umami_domains != "" %} data-domains="{{ umami_domains | escape }}"{% endif -%}
+  {%- if umami_host != "" %} data-host-url="{{ umami_host | escape }}"{% endif -%}
+></script>
+{%- unless umami_cfg.track_events == false -%}
+<script defer src="{{ '/assets/js/umami-events.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H' }}"></script>
+{%- endunless -%}
+{%- endif -%}

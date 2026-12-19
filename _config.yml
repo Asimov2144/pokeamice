@@ -80,9 +80,9 @@ algolia:
 google:
   search_engine_id       : # YOUR_SEARCH_ENGINE_ID
   instant_search         : # false (default), true
-# SEO Related
-google_site_verification :
-bing_site_verification   :
+# SEO Related (填入验证码字符串本身即可，如 "abc123..."；也可在 GitHub 仓库 Settings -> Variables 配置 GOOGLE_SITE_VERIFICATION / BING_SITE_VERIFICATION)
+google_site_verification : # Google Search Console HTML 标签验证值（content="..." 引号内的字符串）
+bing_site_verification   : # Bing Webmaster Tools msvalidate.01 验证值（content="..." 引号内的字符串）
 naver_site_verification  :
 yandex_site_verification :
 baidu_site_verification  :
@@ -102,9 +102,17 @@ social:
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
 
-# Analytics
+# Analytics (仅在 JEKYLL_ENV=production 线上构建时生效，本地预览不触发，不在前台显示阅读数字)
+# 方式 A：直接在此填写 website_id（若自建则把 script_url 改为 https://stats.pokeamice.com/lib.js）
+# 方式 B：不改文件，在 GitHub 仓库 Settings -> Secrets and variables -> Actions -> Variables 新建 UMAMI_WEBSITE_ID（及可选 UMAMI_SCRIPT_URL）后重新部署
 analytics:
-  provider               : false # false (default), "google", "google-universal", "google-gtag", "custom"
+  provider               : "umami" # false, "umami", "google", "google-universal", "google-gtag", "custom"
+  umami:
+    website_id           : "" # 必填：Umami 后台创建的 Website ID（UUID，如 "9f8e7d6c-..."；留空时自动跳过不报错）
+    script_url           : "https://cloud.umami.is/script.js" # 官方云端默认地址；若在 pokeamice.com 自建可改为 "https://stats.pokeamice.com/lib.js"
+    host_url             : "" # 可选：自定义上报端点（反代防拦截时使用，默认留空即可）
+    domains              : "docs.pokeamice.com" # 仅统计正式域名，防止镜像站或本地构建污染数据
+    track_events         : true # 匿名统计站内高价值研究动作（检索词、复制引用、§N 段落深链、切英/日文、画集系列切卷）
   google:
     tracking_id          :
     anonymize_ip         : # true, false (default)

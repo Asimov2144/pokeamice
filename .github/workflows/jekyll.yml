@@ -63,6 +63,44 @@ jobs:
       # 站点清单：首页、资料窗口、英文层、sitemap 上的数字都从这里来，见 tools/site_inventory.py
       - name: Build site inventory
         run: python tools/site_inventory.py build
+      - name: Inject optional analytics & search verification variables
+        env:
+          UMAMI_WEBSITE_ID: ${{ vars.UMAMI_WEBSITE_ID }}
+          UMAMI_SCRIPT_URL: ${{ vars.UMAMI_SCRIPT_URL }}
+          UMAMI_HOST_URL: ${{ vars.UMAMI_HOST_URL }}
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+          BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, re
+          cfg_path = pathlib.Path("_config.yml")
+          txt = cfg_path.read_text(encoding="utf-8")
+          def clean_verify(val):
+              val = (val or "").strip()
+              m = re.search(r"""content\s*=\s*["']([^"']+)["']""", val, flags=re.I)
+              return m.group(1).strip() if m else val
+          def set_top(text, key, val):
+              if not val:
+                  return text
+              return re.sub(rf"^({re.escape(key)}\s*:).*$", lambda m: f"{m.group(1)} {json.dumps(val)}", text, count=1, flags=re.M)
+          def set_umami(text, key, val):
+              val = (val or "").strip()
+              if not val:
+                  return text
+              return re.sub(
+                  rf"(^\s*umami:\r?\n(?:^\s{{4,}}.*\r?\n)*?^\s{{4,}}{re.escape(key)}\s*:).*$",
+                  lambda m: f"{m.group(1)} {json.dumps(val)}",
+                  text,
+                  count=1,
+                  flags=re.M,
+              )
+          txt = set_umami(txt, "website_id", os.environ.get("UMAMI_WEBSITE_ID"))
+          txt = set_umami(txt, "script_url", os.environ.get("UMAMI_SCRIPT_URL"))
+          txt = set_umami(txt, "host_url", os.environ.get("UMAMI_HOST_URL"))
+          txt = set_top(txt, "google_site_verification", clean_verify(os.environ.get("GOOGLE_SITE_VERIFICATION")))
+          txt = set_top(txt, "bing_site_verification", clean_verify(os.environ.get("BING_SITE_VERIFICATION")))
+          cfg_path.write_text(txt, encoding="utf-8")
+          PY
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
         run: bundle exec jekyll build

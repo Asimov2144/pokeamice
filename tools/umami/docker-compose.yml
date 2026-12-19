@@ -1,0 +1,55 @@
+# 自建 Umami 访客统计一键部署配置（可选，供部署在 pokeamice.com 服务器时使用）
+# 启动方式：
+#   1. 修改下方 POSTGRES_PASSWORD 与 APP_SECRET 为随机长字符串
+#   2. 运行 `docker compose up -d`（默认仅监听本机 127.0.0.1:3000，通过 Nginx 暴露 https://stats.pokeamice.com）
+#   3. 首次登录默认账号 `admin` / 密码 `umami`，立即修改密码并添加站点 `docs.pokeamice.com`
+#   4. 将生成的 Website ID 填入仓库 `_config.yml`（或 GitHub Actions 变量 `UMAMI_WEBSITE_ID`），
+#      并将 `script_url` 设为 `https://stats.pokeamice.com/lib.js`（配合下方 Nginx 别名规避广告拦截器误杀）
+
+services:
+  umami:
+    image: ghcr.io/umami-software/umami:postgresql-latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      DATABASE_URL: postgresql://umami:${POSTGRES_PASSWORD:-change_this_db_password}@db:5432/umami
+      DATABASE_TYPE: postgresql
+      APP_SECRET: ${APP_SECRET:-replace_with_a_random_32_char_secret_string}
+      TRACKER_SCRIPT_NAME: lib.js
+      COLLECT_API_ENDPOINT: /api/collect
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: umami
+      POSTGRES_USER: umami
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_this_db_password}
+    volumes:
+      - umami-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U umami -d umami"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  umami-db-data:
+
+# 参考 Nginx 反向代理配置（务必传递 X-Real-IP / X-Forwarded-For，否则独立访客 UV 会全部被识别为 127.0.0.1）：
+# server {
+#     listen 443 ssl http2;
+#     server_name stats.pokeamice.com;
+#     # ssl_certificate / ssl_certificate_key ...
+#     location / {
+#         proxy_pass http://127.0.0.1:3000;
+#         proxy_set_header Host $host;
+#         proxy_set_header X-Real-IP $remote_addr;
+#         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+#         proxy_set_header X-Forwarded-Proto $scheme;
+#     }
+# }
