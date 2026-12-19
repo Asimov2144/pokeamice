@@ -1,6 +1,6 @@
 # 由 tools/build-hubs.py 生成：媒体专访（/media/）、海外媒体专访（/overseas/）和按游戏（/games/）几个横切专题页的数据。
 media:
-  total: 279
+  total: 280
   japan:
     n: 198
     from: 1999
@@ -2672,7 +2672,7 @@ media:
         - 339
         blurb: CONTINUE Vol.23 第 64 页的重新分区、Qwen-VL-OCR 重识别、日中对照与人工原图校对版。
   overseas:
-    n: 81
+    n: 82
     from: 1999
     to: 2026
     outlets: 33
@@ -3268,10 +3268,13 @@ media:
         - 325
         blurb: GAME FREAK 的增田顺一与菜花健作谈 Switch 新作《宝可梦 Let's Go! 皮卡丘·Let's Go! 伊布》的创作理念。
     rest:
-      n: 41
+      n: 42
       outlets:
       - key: jv
         name: jeuxvideo.com
+        n: 3
+      - key: meri
+        name: MeriStation
         n: 3
       - key: nblast
         name: Nintendo Blast
@@ -3305,9 +3308,6 @@ media:
         n: 2
       - key: gq
         name: GQ 西班牙
-        n: 2
-      - key: meri
-        name: MeriStation
         n: 2
       - key: time
         name: 《时代周刊》
@@ -3468,6 +3468,15 @@ media:
         - 624
         - 324
         blurb: GAME FREAK 设计师谈《宝可梦 黑·白》的宝可梦设计流程。
+      - title: 我们一直想把情感传达给玩家。
+        url: /interview-meristation-bw-mana-ibe/
+        date: '2011-02-11'
+        outlet: meri
+        outlet_name: MeriStation
+        kind: interview
+        people:
+        - 井部真那
+        blurb: 《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。
       - title: 伦敦首发夜谈《宝可梦 黑／白》重启原点、掌机社交哲学与比克提尼之爱
         url: /developer-interviews/official-archives/interview-spong-bw-launch-masuda-sugimori/
         date: '2011-03-04'
@@ -3944,6 +3953,7 @@ media:
     2011-01-06-scan-davinci-201102-masuda-comment: davinci
     2011-01-20-interview-famitsu-1155-morimoto-taya-iwao-battle-secrets: famitsu
     2011-01-20-scan-otonafamily-201103-masuda-bw-adults: otonafami
+    2011-02-11-interview-meristation-bw-mana-ibe: meri
     2011-02-21-interview-nintendodream-bw-bridges-masuda: ndream
     2011-02-21-scan-ndream-2011-04-bw-design-secrets-part2: ndream
     2011-02-21-scan-ndream-2011-04-masuda-bridges: ndream
@@ -4191,7 +4201,7 @@ media:
     vg247: VG247
     vgc: VGC
 overseas:
-  total: 81
+  total: 82
   from: 1999
   to: 2026
   outlets:
@@ -4209,6 +4219,9 @@ overseas:
     n: 3
   - key: jv
     name: jeuxvideo.com
+    n: 3
+  - key: meri
+    name: MeriStation
     n: 3
   - key: nblast
     name: Nintendo Blast
@@ -4248,9 +4261,6 @@ overseas:
     n: 2
   - key: gq
     name: GQ 西班牙
-    n: 2
-  - key: meri
-    name: MeriStation
     n: 2
   - key: polygon
     name: Polygon
@@ -4320,7 +4330,7 @@ overseas:
   - year: 2010
     n: 3
   - year: 2011
-    n: 4
+    n: 5
   - year: 2012
     n: 3
   - year: 2013
@@ -4397,6 +4407,10 @@ overseas:
     n: 11
     icon: /assets/img/works/bulba-diamond-icon.png
     icon2: /assets/img/works/bulba-pearl-icon.png
+  - name: 宝可梦 黑·白
+    n: 10
+    icon: /assets/img/works/bulba-black-icon.png
+    icon2: /assets/img/works/bulba-white-icon.png
   - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
     n: 10
     icon: /assets/img/works/home-lets-go-pikachu.png
@@ -4405,10 +4419,6 @@ overseas:
     n: 9
     icon: /assets/img/works/ball-ruby-sapphire.png
     icon2: /assets/img/works/ball-ruby-sapphire-2.png
-  - name: 宝可梦 黑·白
-    n: 9
-    icon: /assets/img/works/bulba-black-icon.png
-    icon2: /assets/img/works/bulba-white-icon.png
   regions:
   - key: 葡萄牙语（巴西）
     label: 葡萄牙语媒体（巴西）
@@ -5544,15 +5554,15 @@ overseas:
   - key: 西班牙语
     label: 西班牙语媒体
     note: 西班牙的杂志、报纸和游戏站；原文是西班牙语，本站译成中文。
-    n: 8
+    n: 9
     from: 2009
     to: 2016
     outlets:
-    - key: gq
-      name: GQ 西班牙
-      n: 2
     - key: meri
       name: MeriStation
+      n: 3
+    - key: gq
+      name: GQ 西班牙
       n: 2
     - key: accion
       name: Nintendo Acción
@@ -5580,6 +5590,19 @@ overseas:
       - name: 宝可梦 白金
         icon: /assets/img/works/bulba-platinum-icon.png
       blurb: “没有二流的宝可梦。每一只都品质很高、设计出色。”——增田顺一
+    - title: 我们一直想把情感传达给玩家。
+      url: /interview-meristation-bw-mana-ibe/
+      date: '2011-02-11'
+      outlet: meri
+      outlet_name: MeriStation
+      kind: interview
+      people:
+      - 井部真那
+      works:
+      - name: 宝可梦 黑·白
+        icon: /assets/img/works/bulba-black-icon.png
+        icon2: /assets/img/works/bulba-white-icon.png
+      blurb: 《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。
     - title: 专访宝可梦系列的“灵魂”增田顺一：历时三年五百人打造的全球同步奇迹——《Hobby Consolas》西班牙专访
       url: /interview-hobbyconsolas-xy-masuda/
       date: '2013-11-06'
@@ -6032,7 +6055,7 @@ overseas:
       - 154
       blurb: Niantic与宝可梦公司东京圆桌会议深谈《Pokémon GO》开发幕后与未来规划。
 games:
-  docs: 1053
+  docs: 1054
   n: 55
   top:
   - id: g1-1
@@ -6047,7 +6070,7 @@ games:
     icon2: /assets/img/works/home-y.png
   - id: g5-1
     name: 宝可梦 黑·白
-    docs: 75
+    docs: 76
     icon: /assets/img/works/bulba-black-icon.png
     icon2: /assets/img/works/bulba-white-icon.png
   - id: mobile-2
@@ -6653,7 +6676,7 @@ games:
   - key: g5
     label: 第五世代
     sub: 黑·白与续篇
-    docs: 91
+    docs: 92
     from: 2010
     to: 2012
     people:
@@ -6672,10 +6695,10 @@ games:
     games:
     - name: 宝可梦 黑·白
       aliases: []
-      docs: 75
+      docs: 76
       blogs: 58
       kinds:
-        interview: 56
+        interview: 57
         scan: 19
         topic: 0
         article: 0
@@ -7135,11 +7158,6 @@ games:
         topic: 0
         article: 2
       picks:
-      - title: 程序员说“做不到”，再好的点子也无法实现
-        kind: interview
-        date: '2021-12-27'
-        url: /developer-interviews/gamefreak-recruit/interview-gamefreak-crosstalk-new-programmer/
-        pub: Game Freak 採用情報
       - title: 《宝可梦 朱·紫》动作制作幕后（Part 1）
         kind: interview
         date: '2023-04-19'
@@ -7150,6 +7168,11 @@ games:
         date: '2023-11-20'
         url: /%E9%87%87%E8%AE%BF/%E9%AB%98%E7%AE%A1%E4%B8%93%E8%AE%BF/%E5%AE%9D%E5%8F%AF%E6%A2%A6%E6%9C%B1%E7%B4%AB/%E5%93%81%E7%89%8C%E6%88%98%E7%95%A5/interview-guardian-pokemon-chief-utsunomiya-hundreds-of-years/
         pub: The Guardian
+      - title: 新生代设计师与杉森建谈宝可梦设计
+        kind: interview
+        date: '2026-12-17'
+        url: /%E8%AE%BF%E8%B0%88%E7%BF%BB%E8%AF%91/%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%BF%E8%B0%88/scan-pokemon-30th-artbook-vol3-designers/
+        pub: ポケットモンスター ビジュアルアートブック
       people:
       - name: 前泽圭一
         slug: maezawa-keiichi

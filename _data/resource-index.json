@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:01:31+09:00",
+  "generated_at": "2026-12-20T00:43:39+09:00",
   "entities": {
     "people": {
       "田尻智": {
@@ -58783,6 +58783,30 @@
             }
           },
           {
+            "id": "e26c2eb6e9",
+            "title": "MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用",
+            "url": "/interview-meristation-bw-mana-ibe/",
+            "date": "2011-02-11",
+            "year": "2011",
+            "source": "Pokémon Blanco & Negro, Impresiones",
+            "type": "interview_translation",
+            "excerpt": "《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。",
+            "entities": {
+              "people": [
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak",
+                "MeriStation",
+                "Nintendo",
+                "The Pokémon Company International"
+              ]
+            }
+          },
+          {
             "id": "e702d0bd95",
             "title": "Pokémon Pia 设计师访谈（据 PokeBeach 未完成英译转译）",
             "url": "/developer-interviews/official-archives/interview-pokemon-peer-sugimori-ohmori-designers/",
@@ -61373,27 +61397,6 @@
         "url": "/people/f-k/",
         "posts": [
           {
-            "id": "cc3661e038",
-            "title": "GAME FREAK 官方概念原画师特写 F.K.：入社伊始，便被托付了『宝可梦』概念原画的大任",
-            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-concept-artist-fk/",
-            "date": "2019-12-11 10:00:00 +0900",
-            "year": "2019",
-            "source": "『ポケモン』のコンセプトアートをのびのびと。｜デザイナー社員紹介 F.K.",
-            "type": "interview_translation",
-            "excerpt": "GAME FREAK 官方设计师员工介绍：因热爱生物设计与游戏世界而加入 GAME FREAK 的概念原画师 F.K.，回顾入社考试时考官针对原创怪物食性、栖息地与动作细节接连追问的经历；讲述刚入职便参与《宝可梦 究极之日·究极之月》异星世界概念美术创作的挑战与成就感；以及在公司主办电影观赏会、每年赴秘鲁、墨西哥、埃及与南非实地考察遗迹与街景尺度，以拓宽创作",
-            "entities": {
-              "people": [
-                "F.K."
-              ],
-              "works": [
-                "宝可梦 究极之日·究极之月"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
             "id": "1e06ee4a12",
             "title": "GAME FREAK 官方访谈 3D图形设计师篇：『宝可梦』系列首度全面3D化的巨大变革（T.O. × F.K.）",
             "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-3d-graphics-to-fk/",
@@ -61420,7 +61423,6 @@
         ],
         "annotations": [],
         "years": [
-          "2019",
           "2013"
         ]
       },
@@ -76921,6 +76923,72 @@
           "2024"
         ]
       },
+      "橘高文美恵": {
+        "name": "橘高文美恵",
+        "type": "people",
+        "type_label": "人物",
+        "url": "/people/kittaka-fumie/",
+        "posts": [
+          {
+            "id": "bf1d62a9c7",
+            "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
+            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
+            "date": "2026-12-17",
+            "year": "2026",
+            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
+            "entities": {
+              "people": [
+                "安藤絵美",
+                "阿部杏子",
+                "金子智美",
+                "橘高文美恵",
+                "橋本美咲",
+                "杉森建"
+              ],
+              "works": [
+                "宝可梦 Let's Go！皮卡丘·Let's Go！伊布",
+                "宝可梦 剑·盾",
+                "宝可梦传说 阿尔宙斯",
+                "宝可梦 朱·紫",
+                "Pokémon LEGENDS Z-A",
+                "宝可梦 太阳·月亮",
+                "宝可梦 钻石·珍珠"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "cc3661e038",
+            "title": "GAME FREAK 官方概念原画师特写 F.K.：入社伊始，便被托付了『宝可梦』概念原画的大任",
+            "url": "/developer-interviews/gamefreak-recruit/interview-gamefreak-recruit-concept-artist-fk/",
+            "date": "2019-12-11 10:00:00 +0900",
+            "year": "2019",
+            "source": "『ポケモン』のコンセプトアートをのびのびと。｜デザイナー社員紹介 F.K.",
+            "type": "interview_translation",
+            "excerpt": "GAME FREAK 官方设计师员工介绍：因热爱生物设计与游戏世界而加入 GAME FREAK 的概念原画师 F.K.，回顾入社考试时考官针对原创怪物食性、栖息地与动作细节接连追问的经历；讲述刚入职便参与《宝可梦 究极之日·究极之月》异星世界概念美术创作的挑战与成就感；以及在公司主办电影观赏会、每年赴秘鲁、墨西哥、埃及与南非实地考察遗迹与街景尺度，以拓宽创作",
+            "entities": {
+              "people": [
+                "橘高文美恵"
+              ],
+              "works": [
+                "宝可梦 究极之日·究极之月"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          }
+        ],
+        "annotations": [],
+        "years": [
+          "2026",
+          "2019"
+        ]
+      },
       "E.K.": {
         "name": "E.K.",
         "type": "people",
@@ -86030,50 +86098,6 @@
         "type": "people",
         "type_label": "人物",
         "url": "/people/kaneko-tomomi/",
-        "posts": [
-          {
-            "id": "bf1d62a9c7",
-            "title": "宝可梦30周年视觉艺术设定集 BOOK3：新生代设计师与杉森建座谈 Vol.3——宝可梦设计的当下与未来",
-            "url": "/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol3-designers/",
-            "date": "2026-12-17",
-            "year": "2026",
-            "source": "ポケットモンスター ビジュアルアートブック — 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK BOOK3（ゲームフリーク Special Interview Vol.3 ポケモンのデザインの現在地とその先へ）",
-            "type": "interview_translation",
-            "excerpt": "GAME FREAK 开发本部五位图形设计师与杉森建详述《Let's Go》至《宝可梦传说 Z-A》的设计幕后、代表作归属，以及《宝可梦风与波》的画面展望",
-            "entities": {
-              "people": [
-                "安藤絵美",
-                "阿部杏子",
-                "金子智美",
-                "橘高文美恵",
-                "橋本美咲",
-                "杉森建"
-              ],
-              "works": [
-                "宝可梦 Let's Go！皮卡丘·Let's Go！伊布",
-                "宝可梦 剑·盾",
-                "宝可梦传说 阿尔宙斯",
-                "宝可梦 朱·紫",
-                "Pokémon LEGENDS Z-A",
-                "宝可梦 太阳·月亮",
-                "宝可梦 钻石·珍珠"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          }
-        ],
-        "annotations": [],
-        "years": [
-          "2026"
-        ]
-      },
-      "橘高文美恵": {
-        "name": "橘高文美恵",
-        "type": "people",
-        "type_label": "人物",
-        "url": "/people/kittaka-fumie/",
         "posts": [
           {
             "id": "bf1d62a9c7",
@@ -126140,6 +126164,30 @@
             }
           },
           {
+            "id": "e26c2eb6e9",
+            "title": "MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用",
+            "url": "/interview-meristation-bw-mana-ibe/",
+            "date": "2011-02-11",
+            "year": "2011",
+            "source": "Pokémon Blanco & Negro, Impresiones",
+            "type": "interview_translation",
+            "excerpt": "《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。",
+            "entities": {
+              "people": [
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak",
+                "MeriStation",
+                "Nintendo",
+                "The Pokémon Company International"
+              ]
+            }
+          },
+          {
             "id": "83d99d15d4",
             "title": "[GameFreak部长专栏] 第184回",
             "url": "/gamefreak-director/entry-184/",
@@ -145692,7 +145740,7 @@
             "excerpt": "GAME FREAK 官方设计师员工介绍：因热爱生物设计与游戏世界而加入 GAME FREAK 的概念原画师 F.K.，回顾入社考试时考官针对原创怪物食性、栖息地与动作细节接连追问的经历；讲述刚入职便参与《宝可梦 究极之日·究极之月》异星世界概念美术创作的挑战与成就感；以及在公司主办电影观赏会、每年赴秘鲁、墨西哥、埃及与南非实地考察遗迹与街景尺度，以拓宽创作",
             "entities": {
               "people": [
-                "F.K."
+                "橘高文美恵"
               ],
               "works": [
                 "宝可梦 究极之日·究极之月"
@@ -158442,7 +158490,7 @@
             "excerpt": "GAME FREAK 官方设计师员工介绍：因热爱生物设计与游戏世界而加入 GAME FREAK 的概念原画师 F.K.，回顾入社考试时考官针对原创怪物食性、栖息地与动作细节接连追问的经历；讲述刚入职便参与《宝可梦 究极之日·究极之月》异星世界概念美术创作的挑战与成就感；以及在公司主办电影观赏会、每年赴秘鲁、墨西哥、埃及与南非实地考察遗迹与街景尺度，以拓宽创作",
             "entities": {
               "people": [
-                "F.K."
+                "橘高文美恵"
               ],
               "works": [
                 "宝可梦 究极之日·究极之月"
@@ -168522,6 +168570,30 @@
             }
           },
           {
+            "id": "e26c2eb6e9",
+            "title": "MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用",
+            "url": "/interview-meristation-bw-mana-ibe/",
+            "date": "2011-02-11",
+            "year": "2011",
+            "source": "Pokémon Blanco & Negro, Impresiones",
+            "type": "interview_translation",
+            "excerpt": "《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。",
+            "entities": {
+              "people": [
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak",
+                "MeriStation",
+                "Nintendo",
+                "The Pokémon Company International"
+              ]
+            }
+          },
+          {
             "id": "83d99d15d4",
             "title": "[GameFreak部长专栏] 第184回",
             "url": "/gamefreak-director/entry-184/",
@@ -168644,6 +168716,28 @@
             }
           },
           {
+            "id": "82d38b5935",
+            "title": "[GameFreak部长专栏] 第182回",
+            "url": "/gamefreak-director/entry-182/",
+            "date": "2011-01-07",
+            "year": "2011",
+            "source": "増田部長のめざめるパワー 第182回",
+            "type": "gamefreak_director_column",
+            "excerpt": "增田顺一预告1月9日播出的东京电视台综艺节目《宝可梦 Smash！》将呈现索罗亚克造访 GAME FREAK 的内容，他本人不仅会出镜发言，还将首次挑战演技。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "works": [
+                "宝可梦 Smash"
+              ],
+              "organizations": [
+                "Game Freak",
+                "东京电视台"
+              ]
+            }
+          },
+          {
             "id": "b300c76e8b",
             "title": "【工作日志】2011年新年问候",
             "url": "/gamefreak-staff/entry-214/",
@@ -168664,28 +168758,6 @@
               ],
               "events": [
                 "公司内部宝可梦对战大会"
-              ]
-            }
-          },
-          {
-            "id": "82d38b5935",
-            "title": "[GameFreak部长专栏] 第182回",
-            "url": "/gamefreak-director/entry-182/",
-            "date": "2011-01-07",
-            "year": "2011",
-            "source": "増田部長のめざめるパワー 第182回",
-            "type": "gamefreak_director_column",
-            "excerpt": "增田顺一预告1月9日播出的东京电视台综艺节目《宝可梦 Smash！》将呈现索罗亚克造访 GAME FREAK 的内容，他本人不仅会出镜发言，还将首次挑战演技。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "works": [
-                "宝可梦 Smash"
-              ],
-              "organizations": [
-                "Game Freak",
-                "东京电视台"
               ]
             }
           },
@@ -169315,28 +169387,26 @@
             }
           },
           {
-            "id": "3d1fac39b7",
-            "title": "[GameFreak部长专栏] 第175回",
-            "url": "/gamefreak-director/entry-175/",
+            "id": "88c64b6f41",
+            "title": "【工作日志】2010年宝可梦世界锦标赛",
+            "url": "/gamefreak-staff/entry-198/",
             "date": "2010-09-10",
             "year": "2010",
-            "source": "増田部長のめざめるパワー 第175回",
-            "type": "gamefreak_director_column",
-            "excerpt": "增田顺一宣布特刊《宝可梦Pia》正式发售，介绍AKB48成员、杉森建等美术团队及本人访谈等收录内容，并预告将于9月12日出演《宝可梦☆星期天》特别节目公开最新情报。",
+            "source": "晴れたり時々曇ったり · ポケモンワールドチャンピオンシップス2010！",
+            "type": "gamefreak_legacy_blog",
+            "excerpt": "3D图形设计师藤和分享随 GAME FREAK 团队前往夏威夷岛科纳参加“宝可梦世界锦标赛2010”的见闻，记录火热会场、24小时自由对战室、宝可梦计步器通信以及团队重燃干劲的感动。",
             "entities": {
               "people": [
-                "增田顺一",
-                "指原莉乃",
-                "北原里英",
-                "杉森建"
+                "藤和"
               ],
               "works": [
-                "宝可梦Pia",
-                "宝可梦☆星期天"
+                "宝可梦 黑·白"
               ],
               "organizations": [
-                "AKB48",
                 "Game Freak"
+              ],
+              "events": [
+                "宝可梦世界锦标赛"
               ]
             }
           },
@@ -169402,26 +169472,28 @@
             }
           },
           {
-            "id": "88c64b6f41",
-            "title": "【工作日志】2010年宝可梦世界锦标赛",
-            "url": "/gamefreak-staff/entry-198/",
+            "id": "3d1fac39b7",
+            "title": "[GameFreak部长专栏] 第175回",
+            "url": "/gamefreak-director/entry-175/",
             "date": "2010-09-10",
             "year": "2010",
-            "source": "晴れたり時々曇ったり · ポケモンワールドチャンピオンシップス2010！",
-            "type": "gamefreak_legacy_blog",
-            "excerpt": "3D图形设计师藤和分享随 GAME FREAK 团队前往夏威夷岛科纳参加“宝可梦世界锦标赛2010”的见闻，记录火热会场、24小时自由对战室、宝可梦计步器通信以及团队重燃干劲的感动。",
+            "source": "増田部長のめざめるパワー 第175回",
+            "type": "gamefreak_director_column",
+            "excerpt": "增田顺一宣布特刊《宝可梦Pia》正式发售，介绍AKB48成员、杉森建等美术团队及本人访谈等收录内容，并预告将于9月12日出演《宝可梦☆星期天》特别节目公开最新情报。",
             "entities": {
               "people": [
-                "藤和"
+                "增田顺一",
+                "指原莉乃",
+                "北原里英",
+                "杉森建"
               ],
               "works": [
-                "宝可梦 黑·白"
+                "宝可梦Pia",
+                "宝可梦☆星期天"
               ],
               "organizations": [
+                "AKB48",
                 "Game Freak"
-              ],
-              "events": [
-                "宝可梦世界锦标赛"
               ]
             }
           },
@@ -169533,27 +169605,6 @@
             }
           },
           {
-            "id": "f055afc188",
-            "title": "[GameFreak部长专栏] 第173回",
-            "url": "/gamefreak-director/entry-173/",
-            "date": "2010-08-06",
-            "year": "2010",
-            "source": "増田部長のめざめるパワー 第173回",
-            "type": "gamefreak_director_column",
-            "excerpt": "GAME FREAK即将进入暑假，增田顺一预告将于8月12日至18日前往夏威夷参加2010年宝可梦世界锦标赛（WCS），并附上赛事官网链接供读者关注战况。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "organizations": [
-                "Game Freak"
-              ],
-              "events": [
-                "宝可梦世界锦标赛"
-              ]
-            }
-          },
-          {
             "id": "1b161fcf67",
             "title": "【设定资料】《幻影的霸者 索罗亚克》角色设计稿",
             "url": "/gamefreak-art/entry-8/",
@@ -169591,6 +169642,27 @@
               ],
               "organizations": [
                 "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "f055afc188",
+            "title": "[GameFreak部长专栏] 第173回",
+            "url": "/gamefreak-director/entry-173/",
+            "date": "2010-08-06",
+            "year": "2010",
+            "source": "増田部長のめざめるパワー 第173回",
+            "type": "gamefreak_director_column",
+            "excerpt": "GAME FREAK即将进入暑假，增田顺一预告将于8月12日至18日前往夏威夷参加2010年宝可梦世界锦标赛（WCS），并附上赛事官网链接供读者关注战况。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "organizations": [
+                "Game Freak"
+              ],
+              "events": [
+                "宝可梦世界锦标赛"
               ]
             }
           },
@@ -169718,6 +169790,29 @@
             }
           },
           {
+            "id": "9525d3e38b",
+            "title": "[GameFreak部长专栏] 第168回",
+            "url": "/gamefreak-director/entry-168/",
+            "date": "2010-07-30",
+            "year": "2010",
+            "source": "増田部長のめざめるパワー 第168回",
+            "type": "gamefreak_director_column",
+            "excerpt": "增田顺一计划在预约首日前去宝可梦中心东京预约《宝可梦 黑·白》，还分享了收录恢复音效与叫声的雷希拉姆、捷克罗姆配色声音挂件，以及宝可梦发烧友俱乐部的相关资讯。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak",
+                "宝可梦中心东京",
+                "宝可梦发烧友俱乐部"
+              ]
+            }
+          },
+          {
             "id": "521fe5052e",
             "title": "【工作日志】2010年GAME FREAK的中途列车之旅",
             "url": "/gamefreak-staff/entry-193/",
@@ -169738,29 +169833,6 @@
               ],
               "events": [
                 "宝可梦集章拉力赛"
-              ]
-            }
-          },
-          {
-            "id": "9525d3e38b",
-            "title": "[GameFreak部长专栏] 第168回",
-            "url": "/gamefreak-director/entry-168/",
-            "date": "2010-07-30",
-            "year": "2010",
-            "source": "増田部長のめざめるパワー 第168回",
-            "type": "gamefreak_director_column",
-            "excerpt": "增田顺一计划在预约首日前去宝可梦中心东京预约《宝可梦 黑·白》，还分享了收录恢复音效与叫声的雷希拉姆、捷克罗姆配色声音挂件，以及宝可梦发烧友俱乐部的相关资讯。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "works": [
-                "宝可梦 黑·白"
-              ],
-              "organizations": [
-                "Game Freak",
-                "宝可梦中心东京",
-                "宝可梦发烧友俱乐部"
               ]
             }
           },
@@ -170249,24 +170321,6 @@
             }
           },
           {
-            "id": "e4df6bf6ce",
-            "title": "【工作日志】2010年春季职场十年随笔",
-            "url": "/gamefreak-staff/entry-177/",
-            "date": "2010-04-09",
-            "year": "2010",
-            "source": "晴れたり時々曇ったり · 春！社会人10年生です",
-            "type": "gamefreak_legacy_blog",
-            "excerpt": "策划蟹子迎来步入职场第十个春天，回忆起入行第一年一本正经胡诌“法国句号规则”的糗事，并以自身经历鼓励职场新人放松心态、享受工作。",
-            "entities": {
-              "people": [
-                "蟹子"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
             "id": "a8fbf4378e",
             "title": "[GameFreak部长专栏] 第160回",
             "url": "/gamefreak-director/entry-160/",
@@ -170281,6 +170335,24 @@
               ],
               "works": [
                 "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "e4df6bf6ce",
+            "title": "【工作日志】2010年春季职场十年随笔",
+            "url": "/gamefreak-staff/entry-177/",
+            "date": "2010-04-09",
+            "year": "2010",
+            "source": "晴れたり時々曇ったり · 春！社会人10年生です",
+            "type": "gamefreak_legacy_blog",
+            "excerpt": "策划蟹子迎来步入职场第十个春天，回忆起入行第一年一本正经胡诌“法国句号规则”的糗事，并以自身经历鼓励职场新人放松心态、享受工作。",
+            "entities": {
+              "people": [
+                "蟹子"
               ],
               "organizations": [
                 "Game Freak"
@@ -170512,6 +170584,28 @@
             }
           },
           {
+            "id": "2d3c59f051",
+            "title": "[GameFreak部长专栏] 第159回",
+            "url": "/gamefreak-director/entry-159/",
+            "date": "2010-01-29",
+            "year": "2010",
+            "source": "増田部長のめざめるパワー 第159回",
+            "type": "gamefreak_director_column",
+            "excerpt": "增田顺一宣布《宝可梦》系列完全新作正以2010年内发售为目标全力开发中，表示 GAME FREAK 开发部立志打造超越《宝可梦 钻石·珍珠》的革新之作，并预告2月7日将在《宝可梦☆星期天》中通过视频出镜。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦☆星期天"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
             "id": "a062ab9fe4",
             "title": "【工作日志】2010年公司内部《宝可梦 心金·魂银》对战大会",
             "url": "/gamefreak-staff/entry-166/",
@@ -170542,28 +170636,6 @@
                 "公司内部宝可梦HGSS对战大会",
                 "宝可梦白金对战大会",
                 "宝可梦DP游戏大会"
-              ]
-            }
-          },
-          {
-            "id": "2d3c59f051",
-            "title": "[GameFreak部长专栏] 第159回",
-            "url": "/gamefreak-director/entry-159/",
-            "date": "2010-01-29",
-            "year": "2010",
-            "source": "増田部長のめざめるパワー 第159回",
-            "type": "gamefreak_director_column",
-            "excerpt": "增田顺一宣布《宝可梦》系列完全新作正以2010年内发售为目标全力开发中，表示 GAME FREAK 开发部立志打造超越《宝可梦 钻石·珍珠》的革新之作，并预告2月7日将在《宝可梦☆星期天》中通过视频出镜。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "works": [
-                "宝可梦 钻石·珍珠",
-                "宝可梦☆星期天"
-              ],
-              "organizations": [
-                "Game Freak"
               ]
             }
           },
@@ -170723,27 +170795,6 @@
             }
           },
           {
-            "id": "52dffc9aef",
-            "title": "【工作日志】2010年贺年点阵大赛通知",
-            "url": "/gamefreak-staff/entry-162/",
-            "date": "2009-12-25",
-            "year": "2009",
-            "source": "晴れたり時々曇ったり · 年賀ドットコンテスト2010のお知らせ",
-            "type": "gamefreak_legacy_blog",
-            "excerpt": "蟹子预告最后一届贺年点阵大赛（2010）并附上投稿须知，代表 GAME FREAK 向读者致以年末问候，同时宣布自己将从网站负责人岗位毕业，由新任负责人接棒。",
-            "entities": {
-              "people": [
-                "蟹子"
-              ],
-              "organizations": [
-                "Game Freak"
-              ],
-              "events": [
-                "GAME FREAK 贺年点阵大赛"
-              ]
-            }
-          },
-          {
             "id": "26828930db",
             "title": "【工作日志】2009年 GAME FREAK 忘年会",
             "url": "/gamefreak-staff/entry-161/",
@@ -170766,6 +170817,27 @@
               ],
               "events": [
                 "GAME FREAK 忘年会"
+              ]
+            }
+          },
+          {
+            "id": "52dffc9aef",
+            "title": "【工作日志】2010年贺年点阵大赛通知",
+            "url": "/gamefreak-staff/entry-162/",
+            "date": "2009-12-25",
+            "year": "2009",
+            "source": "晴れたり時々曇ったり · 年賀ドットコンテスト2010のお知らせ",
+            "type": "gamefreak_legacy_blog",
+            "excerpt": "蟹子预告最后一届贺年点阵大赛（2010）并附上投稿须知，代表 GAME FREAK 向读者致以年末问候，同时宣布自己将从网站负责人岗位毕业，由新任负责人接棒。",
+            "entities": {
+              "people": [
+                "蟹子"
+              ],
+              "organizations": [
+                "Game Freak"
+              ],
+              "events": [
+                "GAME FREAK 贺年点阵大赛"
               ]
             }
           },
@@ -170888,27 +170960,6 @@
             }
           },
           {
-            "id": "a539f3b344",
-            "title": "【工作日志】畅谈《宝可梦 心金·魂银》！（番外篇）：开发初期采风记",
-            "url": "/gamefreak-staff/entry-156/",
-            "date": "2009-11-26",
-            "year": "2009",
-            "source": "晴れたり時々曇ったり · ＨＧ・ＳＳ 語っちゃいます！ 番外編",
-            "type": "gamefreak_legacy_blog",
-            "excerpt": "策划小玛回顾《宝可梦 心金·魂银》开发初期全员前往古都实地采风与深夜头脑风暴的经历，并分享火箭队乔装剧情等趣味事件的创意雏形。",
-            "entities": {
-              "people": [
-                "小玛"
-              ],
-              "works": [
-                "宝可梦 心金·魂银"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
             "id": "ac202e7324",
             "title": "[GameFreak部长专栏] 第153回",
             "url": "/gamefreak-director/entry-153/",
@@ -170925,6 +170976,27 @@
                 "宝可梦 金·银",
                 "宝可梦 钻石·珍珠",
                 "宝可梦 白金",
+                "宝可梦 心金·魂银"
+              ],
+              "organizations": [
+                "Game Freak"
+              ]
+            }
+          },
+          {
+            "id": "a539f3b344",
+            "title": "【工作日志】畅谈《宝可梦 心金·魂银》！（番外篇）：开发初期采风记",
+            "url": "/gamefreak-staff/entry-156/",
+            "date": "2009-11-26",
+            "year": "2009",
+            "source": "晴れたり時々曇ったり · ＨＧ・ＳＳ 語っちゃいます！ 番外編",
+            "type": "gamefreak_legacy_blog",
+            "excerpt": "策划小玛回顾《宝可梦 心金·魂银》开发初期全员前往古都实地采风与深夜头脑风暴的经历，并分享火箭队乔装剧情等趣味事件的创意雏形。",
+            "entities": {
+              "people": [
+                "小玛"
+              ],
+              "works": [
                 "宝可梦 心金·魂银"
               ],
               "organizations": [
@@ -172315,24 +172387,6 @@
             }
           },
           {
-            "id": "e2dd547a62",
-            "title": "【工作日志】GAME FREAK的前辈们",
-            "url": "/gamefreak-staff/entry-122/",
-            "date": "2009-04-17",
-            "year": "2009",
-            "source": "晴れたり時々曇ったり · ゲームフリークの先輩たち",
-            "type": "gamefreak_legacy_blog",
-            "excerpt": "入职两周的新人策划阿穗分享接受商务礼仪与策划培训的近况，描绘 GAME FREAK 前辈们温柔风趣又严谨的一面，并立志早日独当一面、回报前辈并照顾将来的后辈。",
-            "entities": {
-              "people": [
-                "阿穗"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
             "id": "e48e3c6488",
             "title": "[GameFreak部长专栏] 第147回",
             "url": "/gamefreak-director/entry-147/",
@@ -172351,6 +172405,24 @@
               "organizations": [
                 "Game Freak",
                 "东京电视台"
+              ]
+            }
+          },
+          {
+            "id": "e2dd547a62",
+            "title": "【工作日志】GAME FREAK的前辈们",
+            "url": "/gamefreak-staff/entry-122/",
+            "date": "2009-04-17",
+            "year": "2009",
+            "source": "晴れたり時々曇ったり · ゲームフリークの先輩たち",
+            "type": "gamefreak_legacy_blog",
+            "excerpt": "入职两周的新人策划阿穗分享接受商务礼仪与策划培训的近况，描绘 GAME FREAK 前辈们温柔风趣又严谨的一面，并立志早日独当一面、回报前辈并照顾将来的后辈。",
+            "entities": {
+              "people": [
+                "阿穗"
+              ],
+              "organizations": [
+                "Game Freak"
               ]
             }
           },
@@ -172720,30 +172792,6 @@
             }
           },
           {
-            "id": "93e59ce1d1",
-            "title": "【工作日志】2009年GAME FREAK桌游会",
-            "url": "/gamefreak-staff/entry-117/",
-            "date": "2009-03-13",
-            "year": "2009",
-            "source": "晴れたり時々曇ったり · ボードゲーム会",
-            "type": "gamefreak_legacy_blog",
-            "excerpt": "纳吉记录 GAME FREAK 内部举办的桌游会，介绍《斯特罗齐》《诅咒的木乃伊》《维拉·帕莱蒂》三款德国桌游及长青作品《卡坦岛》，并分享桌游对游戏制作的启发。",
-            "entities": {
-              "people": [
-                "纳吉"
-              ],
-              "works": [
-                "斯特罗齐",
-                "诅咒的木乃伊",
-                "维拉·帕莱蒂",
-                "卡坦岛"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
             "id": "6ea46e5402",
             "title": "[GameFreak部长专栏] 第142回",
             "url": "/gamefreak-director/entry-142/",
@@ -172765,6 +172813,30 @@
                 "Game Freak",
                 "Nintendo",
                 "东京电视台"
+              ]
+            }
+          },
+          {
+            "id": "93e59ce1d1",
+            "title": "【工作日志】2009年GAME FREAK桌游会",
+            "url": "/gamefreak-staff/entry-117/",
+            "date": "2009-03-13",
+            "year": "2009",
+            "source": "晴れたり時々曇ったり · ボードゲーム会",
+            "type": "gamefreak_legacy_blog",
+            "excerpt": "纳吉记录 GAME FREAK 内部举办的桌游会，介绍《斯特罗齐》《诅咒的木乃伊》《维拉·帕莱蒂》三款德国桌游及长青作品《卡坦岛》，并分享桌游对游戏制作的启发。",
+            "entities": {
+              "people": [
+                "纳吉"
+              ],
+              "works": [
+                "斯特罗齐",
+                "诅咒的木乃伊",
+                "维拉·帕莱蒂",
+                "卡坦岛"
+              ],
+              "organizations": [
+                "Game Freak"
               ]
             }
           },
@@ -173377,24 +173449,6 @@
             }
           },
           {
-            "id": "39edd49eaa",
-            "title": "[GameFreak部长专栏] 第134回",
-            "url": "/gamefreak-director/entry-134/",
-            "date": "2008-12-26",
-            "year": "2008",
-            "source": "増田部長のめざめるパワー 第134回",
-            "type": "gamefreak_director_column",
-            "excerpt": "增田顺一回望2008年，深入思考电子游戏的本质与可能，并怀着对制作游戏的热爱，展望继续前行的2009年。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "organizations": [
-                "Game Freak"
-              ]
-            }
-          },
-          {
             "id": "d007845cff",
             "title": "【工作日志】2008年年末大扫除与贺年点阵大赛",
             "url": "/gamefreak-staff/entry-104/",
@@ -173412,6 +173466,24 @@
               ],
               "events": [
                 "GAME FREAK 贺年点阵大赛"
+              ]
+            }
+          },
+          {
+            "id": "39edd49eaa",
+            "title": "[GameFreak部长专栏] 第134回",
+            "url": "/gamefreak-director/entry-134/",
+            "date": "2008-12-26",
+            "year": "2008",
+            "source": "増田部長のめざめるパワー 第134回",
+            "type": "gamefreak_director_column",
+            "excerpt": "增田顺一回望2008年，深入思考电子游戏的本质与可能，并怀着对制作游戏的热爱，展望继续前行的2009年。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "organizations": [
+                "Game Freak"
               ]
             }
           },
@@ -185580,6 +185652,30 @@
               "events": [
                 "宝可梦 黑·白 欧洲发售活动",
                 "宝可梦 黑·白 北美发售活动"
+              ]
+            }
+          },
+          {
+            "id": "e26c2eb6e9",
+            "title": "MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用",
+            "url": "/interview-meristation-bw-mana-ibe/",
+            "date": "2011-02-11",
+            "year": "2011",
+            "source": "Pokémon Blanco & Negro, Impresiones",
+            "type": "interview_translation",
+            "excerpt": "《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。",
+            "entities": {
+              "people": [
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak",
+                "MeriStation",
+                "Nintendo",
+                "The Pokémon Company International"
               ]
             }
           },
@@ -202946,6 +203042,243 @@
           "2011"
         ]
       },
+      "MeriStation": {
+        "name": "MeriStation",
+        "type": "organizations",
+        "type_label": "组织",
+        "url": "/entities/organizations/meristation/",
+        "posts": [
+          {
+            "id": "57e61e37cd",
+            "title": "MeriStation 独家深度专访增田顺一与大森滋：“Nintendo Switch 就是未来”",
+            "url": "/interview-meristation-sun-moon-switch-masuda-ohmori/",
+            "date": "2016-12-12",
+            "year": "2016",
+            "source": "MeriStation（西班牙权威游戏媒体）",
+            "type": "interview_translation",
+            "excerpt": "《宝可梦 太阳·月亮》登陆欧洲一周后，MeriStation 与两位系列核心人物的二十分钟闭门对谈",
+            "entities": {
+              "people": [
+                "大森滋",
+                "增田顺一"
+              ],
+              "works": [
+                "宝可梦 钻石·珍珠",
+                "宝可梦 太阳·月亮"
+              ],
+              "organizations": [
+                "Game Freak",
+                "MeriStation",
+                "Nintendo"
+              ]
+            }
+          },
+          {
+            "id": "5d5d898237",
+            "title": "[访谈翻译] Entrevista Masuda y Ohmori, padres de Pokémon: \"Nintendo Switch es el futuro\"",
+            "url": "/访谈翻译/翻译/访谈整理/interview-reportajes/",
+            "date": "2016-12-12",
+            "year": "2016",
+            "source": "Entrevista Masuda y Ohmori, padres de Pokémon: \"Nintendo Switch es el futuro\"",
+            "type": "interview_translation",
+            "excerpt": "增田顺一与大森滋谈阿罗拉、Nintendo Switch 与系列未来",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "大森滋"
+              ],
+              "works": [
+                "宝可梦 太阳·月亮",
+                "宝可梦 钻石·珍珠"
+              ],
+              "organizations": [
+                "Game Freak",
+                "Nintendo",
+                "MeriStation"
+              ]
+            }
+          },
+          {
+            "id": "e26c2eb6e9",
+            "title": "MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用",
+            "url": "/interview-meristation-bw-mana-ibe/",
+            "date": "2011-02-11",
+            "year": "2011",
+            "source": "Pokémon Blanco & Negro, Impresiones",
+            "type": "interview_translation",
+            "excerpt": "《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。",
+            "entities": {
+              "people": [
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak",
+                "MeriStation",
+                "Nintendo",
+                "The Pokémon Company International"
+              ]
+            }
+          }
+        ],
+        "annotations": [],
+        "years": [
+          "2016",
+          "2011"
+        ]
+      },
+      "The Pokémon Company International": {
+        "name": "The Pokémon Company International",
+        "type": "organizations",
+        "type_label": "组织",
+        "url": "/entities/organizations/the-pokemon-company-international/",
+        "posts": [
+          {
+            "id": "ff4c43bc52",
+            "title": "【日记】2017年西雅图偶遇小山猪",
+            "url": "/gamefreak-director/lineblog-9267825/",
+            "date": "2017-03-22",
+            "year": "2017",
+            "source": "増田順一 公式ブログ · 何？誰？",
+            "type": "gamefreak_masuda_lineblog",
+            "excerpt": "增田顺一在西雅图贝尔维尤的The Pokémon Company International（TPCi）附近玩《Pokémon GO》时，发现神秘剪影并意外遇到大量出现的小山猪，记录下这场可爱又惊喜的收服经历。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "works": [
+                "Pokémon GO"
+              ],
+              "organizations": [
+                "Game Freak",
+                "LINE BLOG",
+                "The Pokémon Company International"
+              ]
+            }
+          },
+          {
+            "id": "271542f2f3",
+            "title": "【活动】2017年探访西雅图TPCi办公室",
+            "url": "/gamefreak-director/lineblog-9267822/",
+            "date": "2017-03-21",
+            "year": "2017",
+            "source": "増田順一 公式ブログ · TPCiに行って来た！",
+            "type": "gamefreak_masuda_lineblog",
+            "excerpt": "增田顺一时隔三年重返西雅图，造访位于贝尔维尤、焕然一新的The Pokémon Company International（TPCi）总部办公室，分享充满宝可梦元素的装潢、马赛克艺术墙及顺利推进的会议见闻。",
+            "entities": {
+              "people": [
+                "增田顺一"
+              ],
+              "organizations": [
+                "Game Freak",
+                "LINE BLOG",
+                "The Pokémon Company International"
+              ]
+            }
+          },
+          {
+            "id": "595ce4db63",
+            "title": "【日记】2016年伦敦与日月之旅",
+            "url": "/gamefreak-director/lineblog-9246836/",
+            "date": "2016-12-04",
+            "year": "2016",
+            "source": "増田順一 公式ブログ · Sun and Moon and London",
+            "type": "gamefreak_masuda_lineblog",
+            "excerpt": "增田顺一与大森滋为参加《宝可梦 太阳·月亮》活动及采访从日本飞往伦敦，途中在机舱内邂逅日月同辉的奇景，抵达后漫步圣诞氛围浓郁的伦敦街头，并出席The Pokémon Company International伦敦办公室的圣诞派对。",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "大森滋"
+              ],
+              "works": [
+                "宝可梦 太阳·月亮"
+              ],
+              "organizations": [
+                "Game Freak",
+                "LINE BLOG",
+                "The Pokémon Company International"
+              ]
+            }
+          },
+          {
+            "id": "c3b9748d0e",
+            "title": "GamePro.de 2016：《宝可梦 太阳·月亮》专访报道——大森滋谈诸岛巡礼考验、霸主宝可梦与阿罗拉的样子",
+            "url": "/访谈翻译/翻译/媒体专访/interview-gamepro-2016-sun-moon-masuda-ohmori/",
+            "date": "2016-10-19",
+            "year": "2016",
+            "source": "Pokémon Sonne & Mond - Das neue RPG will alte Fans überraschen",
+            "type": "interview_translation",
+            "excerpt": "2016年10月19日德国游戏媒体 GamePro.de 刊载的伦敦试玩与专访报道：记者 Linda Sprenger 采访大森滋与增田顺一，聚焦以诸岛巡礼考验取代传统道馆、霸主宝可梦的战术对抗、阿罗拉四座岛屿的差异化探索，以及受加拉帕戈斯群岛生态启发的阿罗拉的样子。",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "大森滋"
+              ],
+              "works": [
+                "宝可梦 太阳·月亮"
+              ],
+              "organizations": [
+                "Game Freak",
+                "GamePro.de",
+                "The Pokémon Company International"
+              ]
+            }
+          },
+          {
+            "id": "4bbf916b0a",
+            "title": "【日记】2016年旧金山为David庆生",
+            "url": "/gamefreak-director/lineblog-3538077/",
+            "date": "2016-05-18",
+            "year": "2016",
+            "source": "増田順一 公式ブログ · おめでとう！",
+            "type": "gamefreak_masuda_lineblog",
+            "excerpt": "增田顺一在旧金山出差期间，为一直担任舞台与采访翻译的The Pokémon Company International成员David庆祝生日，共享他最爱的熟成牛肉与龙虾大餐并送上生日祝福。",
+            "entities": {
+              "people": [
+                "增田顺一",
+                "David"
+              ],
+              "organizations": [
+                "Game Freak",
+                "LINE BLOG",
+                "The Pokémon Company International"
+              ]
+            }
+          },
+          {
+            "id": "e26c2eb6e9",
+            "title": "MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用",
+            "url": "/interview-meristation-bw-mana-ibe/",
+            "date": "2011-02-11",
+            "year": "2011",
+            "source": "Pokémon Blanco & Negro, Impresiones",
+            "type": "interview_translation",
+            "excerpt": "《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。",
+            "entities": {
+              "people": [
+                "井部真那"
+              ],
+              "works": [
+                "宝可梦 黑·白"
+              ],
+              "organizations": [
+                "Game Freak",
+                "MeriStation",
+                "Nintendo",
+                "The Pokémon Company International"
+              ]
+            }
+          }
+        ],
+        "annotations": [],
+        "years": [
+          "2017",
+          "2016",
+          "2011"
+        ]
+      },
       "GameStop": {
         "name": "GameStop",
         "type": "organizations",
@@ -212221,131 +212554,6 @@
           "2016"
         ]
       },
-      "The Pokémon Company International": {
-        "name": "The Pokémon Company International",
-        "type": "organizations",
-        "type_label": "组织",
-        "url": "/entities/organizations/the-pokemon-company-international/",
-        "posts": [
-          {
-            "id": "ff4c43bc52",
-            "title": "【日记】2017年西雅图偶遇小山猪",
-            "url": "/gamefreak-director/lineblog-9267825/",
-            "date": "2017-03-22",
-            "year": "2017",
-            "source": "増田順一 公式ブログ · 何？誰？",
-            "type": "gamefreak_masuda_lineblog",
-            "excerpt": "增田顺一在西雅图贝尔维尤的The Pokémon Company International（TPCi）附近玩《Pokémon GO》时，发现神秘剪影并意外遇到大量出现的小山猪，记录下这场可爱又惊喜的收服经历。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "works": [
-                "Pokémon GO"
-              ],
-              "organizations": [
-                "Game Freak",
-                "LINE BLOG",
-                "The Pokémon Company International"
-              ]
-            }
-          },
-          {
-            "id": "271542f2f3",
-            "title": "【活动】2017年探访西雅图TPCi办公室",
-            "url": "/gamefreak-director/lineblog-9267822/",
-            "date": "2017-03-21",
-            "year": "2017",
-            "source": "増田順一 公式ブログ · TPCiに行って来た！",
-            "type": "gamefreak_masuda_lineblog",
-            "excerpt": "增田顺一时隔三年重返西雅图，造访位于贝尔维尤、焕然一新的The Pokémon Company International（TPCi）总部办公室，分享充满宝可梦元素的装潢、马赛克艺术墙及顺利推进的会议见闻。",
-            "entities": {
-              "people": [
-                "增田顺一"
-              ],
-              "organizations": [
-                "Game Freak",
-                "LINE BLOG",
-                "The Pokémon Company International"
-              ]
-            }
-          },
-          {
-            "id": "595ce4db63",
-            "title": "【日记】2016年伦敦与日月之旅",
-            "url": "/gamefreak-director/lineblog-9246836/",
-            "date": "2016-12-04",
-            "year": "2016",
-            "source": "増田順一 公式ブログ · Sun and Moon and London",
-            "type": "gamefreak_masuda_lineblog",
-            "excerpt": "增田顺一与大森滋为参加《宝可梦 太阳·月亮》活动及采访从日本飞往伦敦，途中在机舱内邂逅日月同辉的奇景，抵达后漫步圣诞氛围浓郁的伦敦街头，并出席The Pokémon Company International伦敦办公室的圣诞派对。",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "大森滋"
-              ],
-              "works": [
-                "宝可梦 太阳·月亮"
-              ],
-              "organizations": [
-                "Game Freak",
-                "LINE BLOG",
-                "The Pokémon Company International"
-              ]
-            }
-          },
-          {
-            "id": "c3b9748d0e",
-            "title": "GamePro.de 2016：《宝可梦 太阳·月亮》专访报道——大森滋谈诸岛巡礼考验、霸主宝可梦与阿罗拉的样子",
-            "url": "/访谈翻译/翻译/媒体专访/interview-gamepro-2016-sun-moon-masuda-ohmori/",
-            "date": "2016-10-19",
-            "year": "2016",
-            "source": "Pokémon Sonne & Mond - Das neue RPG will alte Fans überraschen",
-            "type": "interview_translation",
-            "excerpt": "2016年10月19日德国游戏媒体 GamePro.de 刊载的伦敦试玩与专访报道：记者 Linda Sprenger 采访大森滋与增田顺一，聚焦以诸岛巡礼考验取代传统道馆、霸主宝可梦的战术对抗、阿罗拉四座岛屿的差异化探索，以及受加拉帕戈斯群岛生态启发的阿罗拉的样子。",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "大森滋"
-              ],
-              "works": [
-                "宝可梦 太阳·月亮"
-              ],
-              "organizations": [
-                "Game Freak",
-                "GamePro.de",
-                "The Pokémon Company International"
-              ]
-            }
-          },
-          {
-            "id": "4bbf916b0a",
-            "title": "【日记】2016年旧金山为David庆生",
-            "url": "/gamefreak-director/lineblog-3538077/",
-            "date": "2016-05-18",
-            "year": "2016",
-            "source": "増田順一 公式ブログ · おめでとう！",
-            "type": "gamefreak_masuda_lineblog",
-            "excerpt": "增田顺一在旧金山出差期间，为一直担任舞台与采访翻译的The Pokémon Company International成员David庆祝生日，共享他最爱的熟成牛肉与龙虾大餐并送上生日祝福。",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "David"
-              ],
-              "organizations": [
-                "Game Freak",
-                "LINE BLOG",
-                "The Pokémon Company International"
-              ]
-            }
-          }
-        ],
-        "annotations": [],
-        "years": [
-          "2017",
-          "2016"
-        ]
-      },
       "千代田区观光协会": {
         "name": "千代田区观光协会",
         "type": "organizations",
@@ -214353,68 +214561,6 @@
                 "Game Freak",
                 "Vandal",
                 "Nintendo"
-              ]
-            }
-          }
-        ],
-        "annotations": [],
-        "years": [
-          "2016"
-        ]
-      },
-      "MeriStation": {
-        "name": "MeriStation",
-        "type": "organizations",
-        "type_label": "组织",
-        "url": "/entities/organizations/meristation/",
-        "posts": [
-          {
-            "id": "57e61e37cd",
-            "title": "MeriStation 独家深度专访增田顺一与大森滋：“Nintendo Switch 就是未来”",
-            "url": "/interview-meristation-sun-moon-switch-masuda-ohmori/",
-            "date": "2016-12-12",
-            "year": "2016",
-            "source": "MeriStation（西班牙权威游戏媒体）",
-            "type": "interview_translation",
-            "excerpt": "《宝可梦 太阳·月亮》登陆欧洲一周后，MeriStation 与两位系列核心人物的二十分钟闭门对谈",
-            "entities": {
-              "people": [
-                "大森滋",
-                "增田顺一"
-              ],
-              "works": [
-                "宝可梦 钻石·珍珠",
-                "宝可梦 太阳·月亮"
-              ],
-              "organizations": [
-                "Game Freak",
-                "MeriStation",
-                "Nintendo"
-              ]
-            }
-          },
-          {
-            "id": "5d5d898237",
-            "title": "[访谈翻译] Entrevista Masuda y Ohmori, padres de Pokémon: \"Nintendo Switch es el futuro\"",
-            "url": "/访谈翻译/翻译/访谈整理/interview-reportajes/",
-            "date": "2016-12-12",
-            "year": "2016",
-            "source": "Entrevista Masuda y Ohmori, padres de Pokémon: \"Nintendo Switch es el futuro\"",
-            "type": "interview_translation",
-            "excerpt": "增田顺一与大森滋谈阿罗拉、Nintendo Switch 与系列未来",
-            "entities": {
-              "people": [
-                "增田顺一",
-                "大森滋"
-              ],
-              "works": [
-                "宝可梦 太阳·月亮",
-                "宝可梦 钻石·珍珠"
-              ],
-              "organizations": [
-                "Game Freak",
-                "Nintendo",
-                "MeriStation"
               ]
             }
           }
@@ -241795,6 +241941,29 @@
           }
         },
         {
+          "id": "dbabefc2bc",
+          "title": "[访谈翻译] 社长问《宝可梦立体图鉴BW》第1章：三分钟极速下载的挑战（石原恒和要求3DS出厂预装、SpotPass每日空降与图鉴复制机制）",
+          "url": "/访谈翻译/翻译/访谈整理/interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download/",
+          "date": "2011-06-16",
+          "year": "2011",
+          "source": "任天堂公式ウェブサイト「社長が訊く」『ポケモン立体図鑑BW』 第1回",
+          "type": "interview_translation",
+          "excerpt": "2011年6月任天堂官网《社长问》专访中，岩田聪走访株式会社宝可梦总部，与社长石原恒和及株式会社Creatures开发成员小笠原博之、竹内理惠、折本胜则展开对谈。第1章回顾了为《宝可梦 黑·白》153只新宝可梦制作任天堂3DS免费软件《宝可梦立体图鉴 BW》的缘起：石原恒和一度希望将图鉴预装进3DS主机，并提出“能在3分钟内下载完”的苛刻要求；小笠原博之等人",
+          "entities": {
+            "people": [
+              "岩田聪",
+              "石原恒和",
+              "小笠原博之",
+              "竹内理惠",
+              "折本胜则"
+            ],
+            "works": [
+              "宝可梦立体图鉴BW",
+              "宝可梦 黑·白"
+            ]
+          }
+        },
+        {
           "id": "7f27185df9",
           "title": "[访谈翻译] 社长问《宝可梦立体图鉴BW》第4章：宏愿是装进每一台3DS（加速度计自适应贴墙AR、任天堂内部惊呼“为何免费”与全国版蓝图）",
           "url": "/访谈翻译/翻译/访谈整理/interview-iwata-asks-pokedex-3d-bw-chapter-4-ambition-for-all/",
@@ -241864,29 +242033,6 @@
               "宝可梦 黑·白",
               "宝可梦竞技场",
               "宝可梦随乐拍"
-            ]
-          }
-        },
-        {
-          "id": "dbabefc2bc",
-          "title": "[访谈翻译] 社长问《宝可梦立体图鉴BW》第1章：三分钟极速下载的挑战（石原恒和要求3DS出厂预装、SpotPass每日空降与图鉴复制机制）",
-          "url": "/访谈翻译/翻译/访谈整理/interview-iwata-asks-pokedex-3d-bw-chapter-1-three-minute-download/",
-          "date": "2011-06-16",
-          "year": "2011",
-          "source": "任天堂公式ウェブサイト「社長が訊く」『ポケモン立体図鑑BW』 第1回",
-          "type": "interview_translation",
-          "excerpt": "2011年6月任天堂官网《社长问》专访中，岩田聪走访株式会社宝可梦总部，与社长石原恒和及株式会社Creatures开发成员小笠原博之、竹内理惠、折本胜则展开对谈。第1章回顾了为《宝可梦 黑·白》153只新宝可梦制作任天堂3DS免费软件《宝可梦立体图鉴 BW》的缘起：石原恒和一度希望将图鉴预装进3DS主机，并提出“能在3分钟内下载完”的苛刻要求；小笠原博之等人",
-          "entities": {
-            "people": [
-              "岩田聪",
-              "石原恒和",
-              "小笠原博之",
-              "竹内理惠",
-              "折本胜则"
-            ],
-            "works": [
-              "宝可梦立体图鉴BW",
-              "宝可梦 黑·白"
             ]
           }
         },
@@ -242069,6 +242215,29 @@
           }
         },
         {
+          "id": "ed5330ddf4",
+          "title": "Nintendo DREAM 特別付録 2011：宝可梦诞生秘话 完全总集版 登场人物篇",
+          "url": "/访谈翻译/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-characters/",
+          "date": "2011-05-21",
+          "year": "2011",
+          "source": "『ポケモン誕生秘話 完全総集版』登場人物編：29キャラの裏話が満載!!",
+          "type": "scan_translation",
+          "excerpt": "杉森建、大村祐介谈《宝可梦 黑·白》29个角色的设计幕后。",
+          "entities": {
+            "people": [
+              "杉森建",
+              "海野隆雄",
+              "大村祐介"
+            ],
+            "works": [
+              "宝可梦 黑·白"
+            ],
+            "organizations": [
+              "Game Freak"
+            ]
+          }
+        },
+        {
           "id": "4468e7341e",
           "title": "Nintendo DREAM 特別付録 2011：宝可梦诞生秘话 人气投票结果",
           "url": "/杂志特辑/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-popularity-poll/",
@@ -242092,29 +242261,6 @@
           "source": "『ポケモン誕生秘話 ポケットモンスターブラック・ホワイト 完全総集版』ポケモン誕生秘話 総集編",
           "type": "scan_translation",
           "excerpt": "GAME FREAK三人谈《宝可梦 黑·白》设计幕后",
-          "entities": {
-            "people": [
-              "杉森建",
-              "海野隆雄",
-              "大村祐介"
-            ],
-            "works": [
-              "宝可梦 黑·白"
-            ],
-            "organizations": [
-              "Game Freak"
-            ]
-          }
-        },
-        {
-          "id": "ed5330ddf4",
-          "title": "Nintendo DREAM 特別付録 2011：宝可梦诞生秘话 完全总集版 登场人物篇",
-          "url": "/访谈翻译/扫描存档/scan-ndream-bw-tanjou-hiwa-2011-characters/",
-          "date": "2011-05-21",
-          "year": "2011",
-          "source": "『ポケモン誕生秘話 完全総集版』登場人物編：29キャラの裏話が満載!!",
-          "type": "scan_translation",
-          "excerpt": "杉森建、大村祐介谈《宝可梦 黑·白》29个角色的设计幕后。",
           "entities": {
             "people": [
               "杉森建",
@@ -242687,6 +242833,30 @@
           }
         },
         {
+          "id": "e26c2eb6e9",
+          "title": "MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用",
+          "url": "/interview-meristation-bw-mana-ibe/",
+          "date": "2011-02-11",
+          "year": "2011",
+          "source": "Pokémon Blanco & Negro, Impresiones",
+          "type": "interview_translation",
+          "excerpt": "《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。",
+          "entities": {
+            "people": [
+              "井部真那"
+            ],
+            "works": [
+              "宝可梦 黑·白"
+            ],
+            "organizations": [
+              "Game Freak",
+              "MeriStation",
+              "Nintendo",
+              "The Pokémon Company International"
+            ]
+          }
+        },
+        {
           "id": "83d99d15d4",
           "title": "[GameFreak部长专栏] 第184回",
           "url": "/gamefreak-director/entry-184/",
@@ -242773,25 +242943,6 @@
           }
         },
         {
-          "id": "1de6601af3",
-          "title": "オトナファミ 2011：杉森建谈《宝可梦 黑·白》最初三只设计",
-          "url": "/访谈翻译/扫描存档/scan-otonafamily-201103-masuda-bw-adults/",
-          "date": "2011-01-20",
-          "year": "2011",
-          "source": "あなたはどの子を選ぶ？",
-          "type": "scan_translation",
-          "excerpt": "《宝可梦 黑·白》美术总监杉森建讲述全面替换宝可梦与最初三只的设计经过。",
-          "entities": {
-            "people": [
-              "杉森建",
-              "增田顺一"
-            ],
-            "works": [
-              "宝可梦 黑·白"
-            ]
-          }
-        },
-        {
           "id": "9bf60380a1",
           "title": "週刊Fami通 No.1155「比克提尼也大吃一惊！开发团队讲述对战的秘密」：森本茂树、田谷正夫、岩尾和昌谈三打对战、轮转对战、大爆炸削弱与梦特性",
           "url": "/开发者访谈/宝可梦主系列/实体杂志专访/interview-famitsu-1155-morimoto-taya-iwao-battle-secrets/",
@@ -242805,6 +242956,25 @@
               "森本茂树",
               "田谷正夫",
               "岩尾和昌",
+              "增田顺一"
+            ],
+            "works": [
+              "宝可梦 黑·白"
+            ]
+          }
+        },
+        {
+          "id": "1de6601af3",
+          "title": "オトナファミ 2011：杉森建谈《宝可梦 黑·白》最初三只设计",
+          "url": "/访谈翻译/扫描存档/scan-otonafamily-201103-masuda-bw-adults/",
+          "date": "2011-01-20",
+          "year": "2011",
+          "source": "あなたはどの子を選ぶ？",
+          "type": "scan_translation",
+          "excerpt": "《宝可梦 黑·白》美术总监杉森建讲述全面替换宝可梦与最初三只的设计经过。",
+          "entities": {
+            "people": [
+              "杉森建",
               "增田顺一"
             ],
             "works": [
@@ -253806,7 +253976,7 @@
           "excerpt": "GAME FREAK 官方设计师员工介绍：因热爱生物设计与游戏世界而加入 GAME FREAK 的概念原画师 F.K.，回顾入社考试时考官针对原创怪物食性、栖息地与动作细节接连追问的经历；讲述刚入职便参与《宝可梦 究极之日·究极之月》异星世界概念美术创作的挑战与成就感；以及在公司主办电影观赏会、每年赴秘鲁、墨西哥、埃及与南非实地考察遗迹与街景尺度，以拓宽创作",
           "entities": {
             "people": [
-              "F.K."
+              "橘高文美恵"
             ],
             "works": [
               "宝可梦 究极之日·究极之月"
@@ -273411,6 +273581,30 @@
       }
     },
     {
+      "id": "e26c2eb6e9",
+      "title": "MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用",
+      "url": "/interview-meristation-bw-mana-ibe/",
+      "date": "2011-02-11",
+      "year": "2011",
+      "source": "Pokémon Blanco & Negro, Impresiones",
+      "type": "interview_translation",
+      "excerpt": "《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。",
+      "entities": {
+        "people": [
+          "井部真那"
+        ],
+        "works": [
+          "宝可梦 黑·白"
+        ],
+        "organizations": [
+          "Game Freak",
+          "MeriStation",
+          "Nintendo",
+          "The Pokémon Company International"
+        ]
+      }
+    },
+    {
       "id": "124e386081",
       "title": "[GameFreak部长专栏] 第185回",
       "url": "/gamefreak-director/entry-185/",
@@ -287557,7 +287751,7 @@
       "excerpt": "GAME FREAK 官方设计师员工介绍：因热爱生物设计与游戏世界而加入 GAME FREAK 的概念原画师 F.K.，回顾入社考试时考官针对原创怪物食性、栖息地与动作细节接连追问的经历；讲述刚入职便参与《宝可梦 究极之日·究极之月》异星世界概念美术创作的挑战与成就感；以及在公司主办电影观赏会、每年赴秘鲁、墨西哥、埃及与南非实地考察遗迹与街景尺度，以拓宽创作",
       "entities": {
         "people": [
-          "F.K."
+          "橘高文美恵"
         ],
         "works": [
           "宝可梦 究极之日·究极之月"

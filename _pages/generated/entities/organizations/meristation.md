@@ -9,11 +9,11 @@ search: false
   <div class="resource-network-hero">
     <p>组织</p>
     <h2>MeriStation</h2>
-    <span>2 篇文章 · 2016</span>
+    <span>3 篇文章 · 2016 / 2011</span>
   </div>
   <div class="resource-network-jump">
     <a href="/entities/organizations/">返回组织索引</a>
-
+    
     <a href="/timeline/">时间线</a>
     <a href="/resource-graph/">关系图谱</a>
   </div>
@@ -31,6 +31,12 @@ search: false
   <span>增田顺一与大森滋谈阿罗拉、Nintendo Switch 与系列未来</span>
 </article>
 
-  </section>
+<article class="resource-network-card">
+  <p>2011 · interview_translation · Pokémon Blanco &amp; Negro, Impresiones</p>
+  <h3><a href="/interview-meristation-bw-mana-ibe/">MeriStation 伦敦试玩与井部真那专访：《宝可梦 黑·白》3D 视觉革新、第五世代宝可梦设计流程与招式学习器无限次使用</a></h3>
+  <span>《宝可梦 黑·白》欧洲发售前夕，MeriStation 赴伦敦乾草市场酒店试玩英文版并专访设计师井部真那，记录她所负责的第五世代宝可梦名单及开发幕后。</span>
+</article>
 
+  </section>
+  
 </section>

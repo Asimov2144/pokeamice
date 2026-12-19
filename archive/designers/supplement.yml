@@ -2,7 +2,7 @@
 #
 # 线索来自 tools/research-designers.py 对 Bulbapedia 的整理（archive/designers/bulbapedia-candidates.json）
 # 和本站已收访谈；收录的标准是能指到原始出处（本人帖子、访谈、官方书刊、视频），Bulbapedia 本身不算出处。
-# 2026-10-30 整理；2026-12-17 据《ビジュアルアートブック》三册增补，并撤下两条没读到原文的旧条目（妙蛙草、关都椰蛋树）。
+# 2026-10-30 整理；2026-12-17 据《ビジュアルアートブック》三册增补，并撤下两条没读到原文的旧条目（妙蛙草、关都椰蛋树）；2026-12-20 据 MeriStation 2011 伦敦专访增补井部真那条目。
 #
 # entries[]：
 #   pokemon   图鉴英文名（形态另写 form：Mega X / Alolan / Galarian / Paldean / Gigantamax / Shadow）
@@ -108,6 +108,10 @@ sources:
   artbook-2:
     label: "《ポケットモンスター ビジュアルアートブック》BOOK2（OVERLAP，2026-12-18）Special Interview Vol.2，p.496–501"
     post: 2026-12-17-scan-pokemon-30th-artbook-vol2-sugimori-omura
+  meristation-bw-ibe:
+    label: "MeriStation《宝可梦 黑·白》伦敦试玩与井部真那专访，2011-02-11（正文介绍其负责的新宝可梦时列出）"
+    url: https://as.com/meristation/2011/02/11/avances/1297407600_014928.html
+    post: 2011-02-11-interview-meristation-bw-mana-ibe
 
 entries:
   # 西田敦子
@@ -227,6 +231,13 @@ entries:
   - {pokemon: Groudon, designer: Ken Sugimori, sources: [artbook-1]}
   - {pokemon: Kyogre, designer: Ken Sugimori, sources: [artbook-1]}
 
+  # —— 以下 2026-12-20 据 MeriStation 2011-02-11 伦敦专访补入（其余四只比克提尼、达摩狒狒、斧牙龙、轻飘飘原表已有，见 annotate）。
+  # 井部真那
+  - {pokemon: Cofagrigus, designer: Mana Ibe, sources: [meristation-bw-ibe]}
+  - {pokemon: Emolga, designer: Mana Ibe, sources: [meristation-bw-ibe]}
+  - {pokemon: Jellicent, designer: Mana Ibe, sources: [meristation-bw-ibe]}
+  - {pokemon: Alomomola, designer: Mana Ibe, sources: [meristation-bw-ibe]}
+
 annotate:
   - {designer: Reiko Tanoue, pokemon: Swadloon, unsure: true, remark: 访谈只提到虫宝包，没有提宝包茧}
   - {designer: Atsuko Nishida, pokemon: Herdier, remark: 也有说法是井部真那}
@@ -268,6 +279,11 @@ annotate:
   - {designer: Yūsuke Ōmura, pokemon: Xerneas, sources: [artbook-2]}
   - {designer: Yūsuke Ōmura, pokemon: Yveltal, sources: [artbook-2]}
   - {designer: Atsuko Nishida, pokemon: Mega Charizard X, remark: 看过超级喷火龙 Y 后自己提出的方案, sources: [artbook-2]}
+  # MeriStation 2011-02-11 伦敦专访里同段列出的其余四只井部真那旧条目
+  - {designer: Mana Ibe, pokemon: Victini, sources: [meristation-bw-ibe]}
+  - {designer: Mana Ibe, pokemon: Darmanitan, sources: [meristation-bw-ibe]}
+  - {designer: Mana Ibe, pokemon: Frillish, sources: [meristation-bw-ibe]}
+  - {designer: Mana Ibe, pokemon: Fraxure, sources: [meristation-bw-ibe]}
 
 # 查过但不收的线索（留着，免得下次再查一遍）
 rejected:
