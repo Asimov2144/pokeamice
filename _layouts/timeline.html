@@ -3,18 +3,50 @@ layout: default
 ---
 {%- comment -%}
 The timeline (/timeline/ and /timeline/<year>/) has its own shell and script since the 2026-09-30
-redesign. The other pages on this layout - the recruit archive, 按游戏读 - still sit in the library's
-shell (.library.front, the head and the compact cards are the library's own) with card-grid.js for
-their card walls; the layout name is what puts them under 时间线 in the crumbs.
+redesign. The other pages on this layout - the recruit archive, 按游戏读, 媒体专访, 书刊档案 - still sit
+in the library's shell (.library.front) with card-grid.js for their card walls; the layout name is what
+puts them under 时间线 in the crumbs.
+Built-in zh / en / ja switching (_includes/ref-lang-bar.html) activates automatically on /timeline/**
+and on any hub page that sets `ref_lang: true` in front matter.
 {%- endcomment -%}
 {%- assign tl_route = page.url | slice: 0, 10 -%}
 {%- assign tl_own = false -%}{%- if tl_route == "/timeline/" -%}{%- assign tl_own = true -%}{%- endif -%}
+{%- assign use_ref_lang = false -%}
+{%- if tl_own or page.ref_lang -%}{%- assign use_ref_lang = true -%}{%- endif -%}
 {% if tl_own %}{% assign tl = site.data.timeline %}
 {% assign tl_by_year = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}{% endif %}
-<div id="main" role="main">
+{%- if use_ref_lang -%}
+  {%- if page.timeline_year -%}
+    {%- assign rl_title_zh = page.timeline_year | append: " 年 - 资料时间线 - " | append: site.title -%}
+    {%- assign rl_title_en = page.timeline_year | append: " - Archive Timeline - " | append: site.title -%}
+    {%- assign rl_title_ja = page.timeline_year | append: "年 - 資料年表 - " | append: site.title -%}
+    {%- assign rl_sec_en = "Timeline" -%}{%- assign rl_sec_ja = "資料年表" -%}{%- assign rl_sec_url = "/timeline/" -%}
+    {%- assign rl_here_en = page.timeline_year | append: "" -%}{%- assign rl_here_ja = page.timeline_year | append: "年" -%}
+  {%- elsif page.url == "/timeline/" -%}
+    {%- assign rl_title_zh = "资料时间线 - " | append: site.title -%}
+    {%- assign rl_title_en = "Archive Timeline - " | append: site.title -%}
+    {%- assign rl_title_ja = "資料年表 - " | append: site.title -%}
+    {%- assign rl_sec_en = nil -%}{%- assign rl_sec_ja = nil -%}{%- assign rl_sec_url = nil -%}
+    {%- assign rl_here_en = "Timeline" -%}{%- assign rl_here_ja = "資料年表" -%}
+  {%- else -%}
+    {%- assign rl_title_zh = page.title | append: " - " | append: site.title -%}
+    {%- assign rl_title_en = page.title_en | default: page.title | append: " - " | append: site.title -%}
+    {%- assign rl_title_ja = page.title_ja | default: page.title | append: " - " | append: site.title -%}
+    {%- assign rl_sec_en = page.ref_section_en -%}{%- assign rl_sec_ja = page.ref_section_ja -%}{%- assign rl_sec_url = page.ref_section_url -%}
+    {%- assign rl_here_en = page.ref_here_en | default: page.title_en | default: page.title -%}
+    {%- assign rl_here_ja = page.ref_here_ja | default: page.title_ja | default: page.title -%}
+  {%- endif -%}
+{%- endif -%}
+<div id="main" role="main"{% if use_ref_lang %} data-ref-lang="zh" data-title-zh="{{ rl_title_zh | escape }}" data-title-en="{{ rl_title_en | escape }}" data-title-ja="{{ rl_title_ja | escape }}"{% endif %}>
+  {% if use_ref_lang %}{% include ref-lang-script.html part="early" %}{% endif %}
   <div class="{% if tl_own %}timeline-shell{% else %}library front{% endif %}">
-    {% include crumbs.html %}
+    {% if use_ref_lang %}
+      {% include ref-lang-bar.html section_en=rl_sec_en section_ja=rl_sec_ja section_url=rl_sec_url here_en=rl_here_en here_ja=rl_here_ja %}
+    {% else %}
+      {% include crumbs.html %}
+    {% endif %}
     {{ content }}
   </div>
+  {% if use_ref_lang %}{% include ref-lang-script.html part="init" %}{% endif %}
 </div>
 {% if page.url == "/timeline/" %}<script src="{{ '/assets/js/timeline-calendar.js' | relative_url }}" defer></script>{% elsif tl_own %}<script src="{{ '/assets/js/timeline.js' | relative_url }}" defer></script>{% else %}<script src="{{ '/assets/js/card-grid.js' | relative_url }}" defer></script>{% endif %}

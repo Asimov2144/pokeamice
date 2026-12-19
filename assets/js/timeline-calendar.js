@@ -18,29 +18,82 @@
   var esc = function (s) { return String(s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
 
   // ---- today: time of day and season ----------------------------------------------
+  var getLang = function () { return typeof window.pokeamiceRefLang === "function" ? window.pokeamiceRefLang() : "zh"; };
   var now = new Date();
   var h = now.getHours();
   var TOD = h >= 4 && h < 10 ? "morning" : h >= 10 && h < 17 ? "day" : h >= 17 && h < 19 ? "evening" : "night";
   var TOD_TEXT = {
-    morning: ["MORNING · 清晨", "eevee", "伊布：亲密度够高时，白天升级进化成太阳伊布，夜里升级进化成月亮伊布。"],
-    day: ["DAY · 白天", "espeon", "太阳伊布：白天进化的伊布。"],
-    evening: ["EVENING · 傍晚", "lycanroc-dusk", "黄昏的鬃岩狼人：只在傍晚进化出来的形态。"],
-    night: ["NIGHT · 夜里", "umbreon", "月亮伊布：夜里进化的伊布。"]
+    morning: {
+      img: "eevee",
+      zh: ["MORNING · 清晨", "伊布：亲密度够高时，白天升级进化成太阳伊布，夜里升级进化成月亮伊布。"],
+      en: ["MORNING", "Eevee: with high friendship, it evolves into Espeon by day and Umbreon by night."],
+      ja: ["MORNING・朝", "イーブイ：なつき度が高いと昼にエーフィ、夜にブラッキーへ進化します。"]
+    },
+    day: {
+      img: "espeon",
+      zh: ["DAY · 白天", "太阳伊布：白天进化的伊布。"],
+      en: ["DAY", "Espeon: the daytime evolution of Eevee."],
+      ja: ["DAY・昼", "エーフィ：昼になつき進化するイーブイ。"]
+    },
+    evening: {
+      img: "lycanroc-dusk",
+      zh: ["EVENING · 傍晚", "黄昏的鬃岩狼人：只在傍晚进化出来的形态。"],
+      en: ["EVENING", "Dusk Form Lycanroc: the form that evolves only at dusk."],
+      ja: ["EVENING・夕方", "ルガルガン（たそがれのすがた）：夕方の限られた時間だけ進化する姿。"]
+    },
+    night: {
+      img: "umbreon",
+      zh: ["NIGHT · 夜里", "月亮伊布：夜里进化的伊布。"],
+      en: ["NIGHT", "Umbreon: the nighttime evolution of Eevee."],
+      ja: ["NIGHT・夜", "ブラッキー：夜になつき進化するイーブイ。"]
+    }
   };
   var m = now.getMonth() + 1, d = now.getDate();
-  var SEASON = m >= 3 && m <= 5 ? ["spring", "SPRING · 春"] : m >= 6 && m <= 8 ? ["summer", "SUMMER · 夏"] : m >= 9 && m <= 11 ? ["autumn", "AUTUMN · 秋"] : ["winter", "WINTER · 冬"];
+  var SEASON_KEY = m >= 3 && m <= 5 ? "spring" : m >= 6 && m <= 8 ? "summer" : m >= 9 && m <= 11 ? "autumn" : "winter";
+  var SEASON_LABEL = {
+    spring: { zh: "SPRING · 春", en: "SPRING", ja: "SPRING・春" },
+    summer: { zh: "SUMMER · 夏", en: "SUMMER", ja: "SUMMER・夏" },
+    autumn: { zh: "AUTUMN · 秋", en: "AUTUMN", ja: "AUTUMN・秋" },
+    winter: { zh: "WINTER · 冬", en: "WINTER", ja: "WINTER・冬" }
+  };
+  var WEEKDAYS = {
+    zh: ["周日", "周一", "周二", "周三", "周四", "周五", "周六"],
+    en: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    ja: ["日", "月", "火", "水", "木", "金", "土"]
+  };
   var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+  var otdState = null;
   var sky = $(".tlc-sky");
-  if (sky) {
-    sky.setAttribute("data-tod", TOD);
-    $("[data-tlc-tod]").textContent = TOD_TEXT[TOD][0] + "  " + pad(h) + ":" + pad(now.getMinutes());
-    $("[data-tlc-date]").textContent = pad(m) + "." + pad(d);
-    $("[data-tlc-weekday]").textContent = "周" + "日一二三四五六".charAt(now.getDay());
-    $("[data-tlc-season]").textContent = SEASON[1];
-    $("[data-tlc-season-img]").src = art + "deerling-" + SEASON[0] + ".png";
-    $("[data-tlc-actor]").src = art + TOD_TEXT[TOD][1] + ".png";
-    $("[data-tlc-actor-note]").textContent = TOD_TEXT[TOD][2];
+  function renderTodayLocale() {
+    var L = getLang();
+    var td = TOD_TEXT[TOD];
+    var copy = td[L] || td.zh;
+    if (sky) {
+      sky.setAttribute("data-tod", TOD);
+      $("[data-tlc-tod]").textContent = copy[0] + "  " + pad(h) + ":" + pad(now.getMinutes());
+      $("[data-tlc-date]").textContent = pad(m) + "." + pad(d);
+      $("[data-tlc-weekday]").textContent = (WEEKDAYS[L] || WEEKDAYS.zh)[now.getDay()];
+      $("[data-tlc-season]").textContent = SEASON_LABEL[SEASON_KEY][L] || SEASON_LABEL[SEASON_KEY].zh;
+      $("[data-tlc-season-img]").src = art + "deerling-" + SEASON_KEY + ".png";
+      $("[data-tlc-actor]").src = art + td.img + ".png";
+      $("[data-tlc-actor-note]").textContent = copy[1];
+    }
+    if (otdState) {
+      var lbl = $("[data-tlc-otd-label]");
+      if (lbl) {
+        if (otdState.back === 0) {
+          lbl.textContent = L === "en" ? "On This Day" : L === "ja" ? "今日は何の日" : "历史上的今天";
+        } else {
+          var mm = otdState.day.getMonth() + 1, dd = otdState.day.getDate();
+          lbl.textContent = L === "en" ? ("Nearest Day · " + pad(mm) + "/" + pad(dd))
+            : L === "ja" ? ("直近の記録・" + mm + "月" + dd + "日")
+            : ("最近的一天 · " + mm + " 月 " + dd + " 日");
+        }
+      }
+    }
   }
+  renderTodayLocale();
+  window.addEventListener("pokeamice:ref-lang", renderTodayLocale);
 
   // ---- 历史上的今天 ------------------------------------------------------------------
   var otd = $("[data-tlc-otd]");
@@ -52,7 +105,8 @@
         var list = days[pad(day.getMonth() + 1) + pad(day.getDate())];
         if (!list || !list.length) continue;
         list = list.slice().sort(function (a, b) { return a.y - b.y; }).slice(0, 3);
-        $("[data-tlc-otd-label]").textContent = back === 0 ? "历史上的今天" : "最近的一天 · " + (day.getMonth() + 1) + " 月 " + day.getDate() + " 日";
+        otdState = { back: back, day: day };
+        renderTodayLocale();
         otd.innerHTML = list.map(function (e) {
           return '<li><time>' + esc(e.y) + '</time><a href="' + esc(e.u) + '">' + esc(e.t) + "</a></li>";
         }).join("");

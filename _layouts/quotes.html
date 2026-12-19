@@ -5,28 +5,34 @@ layout: default
 Every line the library has picked out (_data/quotes.yml), newest first: the hook, the
 line, who said it and where, each linked to its row in the entry. The list is drawn
 in the browser from assets/js/quotes.json (the same pool the home card reaches for),
-which already carries every quote's URL - a thousand where_exp lookups in Liquid would
-cost the build minutes for nothing. A filter box narrows by any word.
+which already carries every quote's URL and original text (`j`). Supports built-in
+zh / en / ja switching (_includes/ref-lang-bar.html): JA surfaces Japanese originals,
+EN surfaces English originals + original-language excerpts alongside translations.
 {%- endcomment -%}
 {%- assign qs_all = site.data.quotes.quotes -%}
-<div id="main" role="main">
+{%- assign qs_posts = qs_all | map: "post" | uniq | size -%}
+<div id="main" role="main" data-ref-lang="zh" data-title-zh="金句库 - {{ site.title | escape }}" data-title-en="Quote Archive - {{ site.title | escape }}" data-title-ja="発言抜粋・名言集 - {{ site.title | escape }}">
+  {% include ref-lang-script.html part="early" %}
   <div class="archive archive--person archive--quotes">
-    {% include crumbs.html %}
+    {% include ref-lang-bar.html here_en="Quotes" here_ja="発言抜粋" %}
     <section class="people quotes">
       <header class="people__head">
-        <p class="person__kicker"><a href="{{ '/' | relative_url }}">首页</a></p>
-        <h1 class="person__name">{{ page.title }}</h1>
-        <p class="people__lede">访谈里值得单独拿出来读的句子，共 {{ qs_all.size }} 句，来自 {{ qs_all | map: "post" | uniq | size }} 篇。每句链到条目里的原位；首页的「今日一句」从这里轮流推送。钩子与解析按本站译文归纳（DeepSeek 初稿），原文可在条目里对照。</p>
+        <p class="person__kicker"><a href="{{ '/' | relative_url }}" class="rl-zh">首页</a><a href="{{ '/en/' | relative_url }}" class="rl-en" lang="en">Home</a><a href="{{ '/ja/' | relative_url }}" class="rl-ja" lang="ja">ホーム</a></p>
+        <h1 class="person__name">{{ page.title | escape | tri: "Quote Archive", "発言抜粋" }}</h1>
+        <p class="people__lede rl-zh">访谈里值得单独拿出来读的句子，共 {{ qs_all.size }} 句，来自 {{ qs_posts }} 篇。每句链到条目里的原位；首页的「今日一句」从这里轮流推送。钩子与解析按本站译文归纳（DeepSeek 初稿），原文可在条目里对照。</p>
+        <p class="people__lede rl-en" lang="en">{{ qs_all.size }} notable quotes curated from {{ qs_posts }} developer interviews and archive articles, each deep-linked to its exact paragraph. English-source quotes show their original text first; Japanese-source quotes display the verified original text alongside the Chinese summary.</p>
+        <p class="people__lede rl-ja" lang="ja">開発者インタビューや記事 {{ qs_posts }} 本から抜粋した {{ qs_all.size }} 件の注目発言を収録。各項目は元記事の該当段落（<code>§N</code>）へ直接リンクしています。日本語原典の発言は日本語原文を優先表示します。</p>
       </header>
       <div class="quotes__controls">
-        <input type="search" id="quotes-q" placeholder="搜钩子、句子、人物、作品、年份…" autocomplete="off" aria-label="筛选">
-        <label><input type="checkbox" id="quotes-questions"> 只看疑问句</label>
-        <span id="quotes-count" class="credits__count">{{ qs_all.size }} 句</span>
+        <input type="search" id="quotes-q" placeholder="搜钩子、句子、人物、作品、年份…" data-ph-en="Filter by quote, original text, speaker, title, or year…" data-ph-ja="発言・原文・話者・記事名・年代で絞り込み…" autocomplete="off" aria-label="筛选" data-aria-en="Filter quotes" data-aria-ja="発言を絞り込み">
+        <label><input type="checkbox" id="quotes-questions"> {{ "只看疑问句" | tri: "Questions only", "疑問・問いかけのみ" }}</label>
+        <span id="quotes-count" class="credits__count">{{ qs_all.size }} {{ "句" | tri: "quotes", "件" }}</span>
       </div>
-      <ol class="quotes__list" id="quotes-list" data-quotes="{{ '/assets/js/quotes.json' | relative_url }}"><li class="quotes__loading">正在载入句库…</li></ol>
-      <p class="credits__more"><button type="button" id="quotes-more" hidden>再显示 100 句</button></p>
+      <ol class="quotes__list" id="quotes-list" data-quotes="{{ '/assets/js/quotes.json' | relative_url }}"><li class="quotes__loading">{{ "正在载入句库…" | tri: "Loading quotes…", "発言集を読み込み中…" }}</li></ol>
+      <p class="credits__more"><button type="button" id="quotes-more" hidden>{{ "再显示 100 句" | tri: "Show 100 more", "さらに 100 件表示" }}</button></p>
     </section>
   </div>
+  {% include ref-lang-script.html part="init" %}
 </div>
 <script>
 (function () {
@@ -34,27 +40,60 @@ cost the build minutes for nothing. A filter box narrows by any word.
       count = document.getElementById("quotes-count"), more = document.getElementById("quotes-more");
   if (!list) return;
   var all = [], view = [], shown = 0, PAGE = 100;
+  function lang() { return typeof window.pokeamiceRefLang === "function" ? window.pokeamiceRefLang() : "zh"; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+  function speakerName(x, L) {
+    if (!x.w) return "";
+    if (L === "en") return x.we || x.w;
+    if (L === "ja") return x.wj || x.w;
+    return x.w;
+  }
+  function countLabel(n, L) {
+    if (L === "en") return n === 1 ? "1 quote" : (n + " quotes");
+    if (L === "ja") return n + " 件";
+    return n + " 句";
+  }
+  function reportedTag(L) {
+    if (L === "en") return ' <small>(reported)</small>';
+    if (L === "ja") return ' <small>（報道記事）</small>';
+    return ' <small>（报道文字）</small>';
+  }
   function item(x) {
+    var L = lang();
+    var sp = speakerName(x, L);
+    var srcLang = (x.lg || "").toLowerCase();
+    var orig = (x.j || "").trim();
+    var body = "";
+    if (L === "ja" && orig && srcLang === "ja") {
+      body = '<p class="quotes__zh" lang="ja">' + esc(orig) + '</p>';
+    } else if (L === "en" && orig && srcLang === "en") {
+      body = '<p class="quotes__zh" lang="en">' + esc(orig) + '</p>';
+    } else if ((L === "en" || L === "ja") && orig) {
+      body = '<p class="quotes__zh">' + esc(x.z) + '</p>' +
+        '<p class="quotes__orig"' + (srcLang ? ' lang="' + esc(srcLang) + '"' : '') + '>' + esc(orig) + '</p>';
+    } else {
+      body = '<p class="quotes__zh">' + esc(x.z) + '</p>';
+    }
     return '<li class="quotes__item is-kind-' + esc(x.k) + '"><a class="quotes__hook" href="' + esc(x.u) + '">' + esc(x.h) + '</a>' +
-      '<p class="quotes__zh">' + esc(x.z) + '</p>' +
-      '<p class="quotes__src">' + (x.w ? '<b>' + esc(x.w) + '</b> · ' : '') + '<a href="' + esc(x.u) + '">' + esc(x.t) + '</a>' + (x.p ? ' · ' + esc(x.p) : '') + ' · ' + esc(x.y) + (x.r ? ' <small>（报道文字）</small>' : '') + '</p></li>';
+      body +
+      '<p class="quotes__src">' + (sp ? '<b>' + esc(sp) + '</b> · ' : '') + '<a href="' + esc(x.u) + '">' + esc(x.t) + '</a>' + (x.p ? ' · ' + esc(x.p) : '') + ' · ' + esc(x.y) + (x.r ? reportedTag(L) : '') + '</p></li>';
   }
   function render(reset) {
+    var L = lang();
     if (reset) { list.innerHTML = ""; shown = 0; }
     var end = Math.min(view.length, shown + PAGE), h = "";
     for (var i = shown; i < end; i++) h += item(view[i]);
     list.insertAdjacentHTML("beforeend", h);
     shown = end;
     more.hidden = shown >= view.length;
-    count.textContent = view.length + " 句";
+    count.textContent = countLabel(view.length, L);
   }
   function apply() {
     var s = (q.value || "").trim().toLowerCase(), qq = onlyQ && onlyQ.checked;
     view = all.filter(function (x) {
       if (qq && x.k !== "question") return false;
       if (!s) return true;
-      return [x.h, x.z, x.w, x.t, x.p, x.y].join(" ").toLowerCase().indexOf(s) >= 0;
+      return [x.h, x.z, x.j, x.w, x.we, x.wj, x.t, x.p, x.y].join(" ").toLowerCase().indexOf(s) >= 0;
     });
     render(true);
   }
@@ -64,6 +103,21 @@ cost the build minutes for nothing. A filter box narrows by any word.
     q.addEventListener("input", apply);
     if (onlyQ) onlyQ.addEventListener("change", apply);
     more.addEventListener("click", function () { render(false); });
-  }).catch(function () { list.innerHTML = '<li class="quotes__loading">句库载入失败</li>'; });
+    window.addEventListener("pokeamice:ref-lang", function () {
+      var prev = shown || PAGE;
+      list.innerHTML = "";
+      shown = 0;
+      var end = Math.min(view.length, prev), h = "";
+      for (var i = 0; i < end; i++) h += item(view[i]);
+      list.insertAdjacentHTML("beforeend", h);
+      shown = end;
+      more.hidden = shown >= view.length;
+      count.textContent = countLabel(view.length, lang());
+    });
+  }).catch(function () {
+    var L = lang();
+    var msg = L === "en" ? "Failed to load quote archive." : L === "ja" ? "発言集の読み込みに失敗しました。" : "句库载入失败";
+    list.innerHTML = '<li class="quotes__loading">' + msg + '</li>';
+  });
 })();
 </script>

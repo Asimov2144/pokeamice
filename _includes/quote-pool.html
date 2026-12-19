@@ -28,11 +28,20 @@ with `where`, so a thousand quotes cost one pass over the library.
   {%- include cover-fallback.html post=qp_post cover=qp_cover -%}
   {%- for q in qp_hits -%}
     {%- assign qp_av = "" -%}
+    {%- assign qp_we = "" -%}
+    {%- assign qp_wj = "" -%}
     {%- if q.speaker -%}
-      {%- assign qp_who = site.data.people | where: "name", q.speaker | first -%}
+      {%- assign qp_id = q.speaker | person_identity -%}
+      {%- if qp_id -%}
+        {%- assign qp_we = qp_id.name_en | default: "" -%}
+        {%- assign qp_wj = qp_id.name_ja | default: "" -%}
+        {%- assign qp_who = site.data.person_records[qp_id.slug] -%}
+      {%- else -%}
+        {%- assign qp_who = site.data.people | where: "name", q.speaker | first -%}
+      {%- endif -%}
       {%- if qp_who.avatar -%}{%- assign qp_av = qp_who.avatar -%}{%- endif -%}
     {%- endif -%}
     {%- unless qp_first -%},{%- endunless -%}{%- assign qp_first = false -%}
-    {"id":{{ q.id | jsonify }},"u":{{ qp_post.url | relative_url | append: "#segment-" | append: q.segment | jsonify }},"h":{{ q.hook | jsonify }},"z":{{ q.zh | jsonify }},"j":{{ q.ja | jsonify }},"w":{{ q.speaker | jsonify }},"a":{{ qp_av | jsonify }},"t":{{ q.title | jsonify }},"p":{{ q.publication | jsonify }},"y":{{ q.year | jsonify }},"d":{{ q.date | jsonify }},"k":{{ q.kind | jsonify }},"r":{{ q.reported | jsonify }},"e":{{ q.why | jsonify }},"m":{{ q.more | jsonify }},"l":{{ q.links | jsonify }},"c":{{ cf_cover | jsonify }},"ck":{{ cf_kind | jsonify }}}
+    {"id":{{ q.id | jsonify }},"u":{{ qp_post.url | relative_url | append: "#segment-" | append: q.segment | jsonify }},"h":{{ q.hook | jsonify }},"z":{{ q.zh | jsonify }},"j":{{ q.ja | jsonify }},"lg":{{ q.lang | jsonify }},"w":{{ q.speaker | jsonify }},"we":{{ qp_we | jsonify }},"wj":{{ qp_wj | jsonify }},"a":{{ qp_av | jsonify }},"t":{{ q.title | jsonify }},"p":{{ q.publication | jsonify }},"y":{{ q.year | jsonify }},"d":{{ q.date | jsonify }},"k":{{ q.kind | jsonify }},"r":{{ q.reported | jsonify }},"e":{{ q.why | jsonify }},"m":{{ q.more | jsonify }},"l":{{ q.links | jsonify }},"c":{{ cf_cover | jsonify }},"ck":{{ cf_kind | jsonify }}}
   {%- endfor -%}
 {%- endfor -%}

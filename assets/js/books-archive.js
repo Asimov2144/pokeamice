@@ -14,6 +14,18 @@
   var parts = Array.prototype.slice.call(root.querySelectorAll("[data-part]"));
 
   var state = { kind: "all", status: "all", query: "" };
+  var getLang = function () { return typeof window.pokeamiceRefLang === "function" ? window.pokeamiceRefLang() : "zh"; };
+  var lastCounts = { books: 0, mags: 0 };
+
+  function renderCount(booksShown, magsShown) {
+    lastCounts.books = booksShown;
+    lastCounts.mags = magsShown;
+    if (!countEl) return;
+    var L = getLang();
+    if (L === "en") countEl.textContent = "Showing " + booksShown + " books & " + magsShown + " magazine issues";
+    else if (L === "ja") countEl.textContent = "書籍 " + booksShown + " 冊・雑誌 " + magsShown + " 号を表示中";
+    else countEl.textContent = "当前显示 " + booksShown + " 部书籍与 " + magsShown + " 期杂志档案";
+  }
 
   function syncButtons(btns, attr, current) {
     btns.forEach(function (btn) {
@@ -59,10 +71,13 @@
     var filtered = state.kind !== "all" || state.status !== "all" || terms.length > 0;
     if (resetBtn) resetBtn.hidden = !filtered;
     if (emptyEl) emptyEl.hidden = (booksShown + magsShown) > 0;
-    if (countEl) {
-      countEl.textContent = "当前显示 " + booksShown + " 部书籍与 " + magsShown + " 期杂志档案";
-    }
+    renderCount(booksShown, magsShown);
   }
+  window.addEventListener("pokeamice:ref-lang", function () {
+    if (lastCounts.books || lastCounts.mags || state.kind !== "all" || state.status !== "all" || state.query) {
+      renderCount(lastCounts.books, lastCounts.mags);
+    }
+  });
 
   kindBtns.forEach(function (btn) {
     btn.addEventListener("click", function () {

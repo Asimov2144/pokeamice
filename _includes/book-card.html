@@ -1,26 +1,26 @@
 {%- comment -%}
   One book / monograph / guidebook / mook bibliographic card (_data/print_archive.yml),
   rendered on /books/. Uses semantic <article>, container queries for cover layout,
-  and native non-exclusive <details> disclosures (no headings inside <summary>).
+  and native non-exclusive <details> disclosures. Supports built-in zh / en / ja switching.
 {%- endcomment -%}
 {%- assign b = include.book -%}
 {%- case b.status -%}
-  {%- when "scan" -%}{%- assign st_label = "已收扫描" -%}{%- assign st_group = "scan" -%}
-  {%- when "source" -%}{%- assign st_label = "来源档案" -%}{%- assign st_group = "biblio" -%}
-  {%- when "wanted" -%}{%- assign st_label = "原刊待补" -%}{%- assign st_group = "wanted" -%}
-  {%- else -%}{%- assign st_label = "书目索引" -%}{%- assign st_group = "biblio" -%}
+  {%- when "scan" -%}{%- assign st_label = "已收扫描" -%}{%- assign st_en = "Scan Archived" -%}{%- assign st_ja = "スキャン収録済" -%}{%- assign st_group = "scan" -%}
+  {%- when "source" -%}{%- assign st_label = "来源档案" -%}{%- assign st_en = "Source Dossier" -%}{%- assign st_ja = "出典アーカイブ" -%}{%- assign st_group = "biblio" -%}
+  {%- when "wanted" -%}{%- assign st_label = "原刊待补" -%}{%- assign st_en = "Wanted Print" -%}{%- assign st_ja = "原刊募集" -%}{%- assign st_group = "wanted" -%}
+  {%- else -%}{%- assign st_label = "书目索引" -%}{%- assign st_en = "Bibliography" -%}{%- assign st_ja = "書誌索引" -%}{%- assign st_group = "biblio" -%}
 {%- endcase -%}
 {%- capture b_search -%}{{ b.title }} {{ b.title_zh }} {{ b.author }} {{ b.publisher }} {{ b.isbn }} {{ b.date }} {{ b.people | join: " " }} {{ b.works | join: " " }}{%- endcapture -%}
 <article class="book-card bst-{{ b.status }}{% if b.featured %} book-card--featured{% endif %}" id="{{ b.id }}" data-item-kind="book" data-item-status="{{ st_group }}" data-search="{{ b_search | downcase | escape }}">
   {%- if b.cover -%}
-  <img class="book-card__cover" src="{{ b.cover | relative_url }}" alt="{{ b.title }} 封面" width="96" loading="lazy" decoding="async">
+  <img class="book-card__cover" src="{{ b.cover | relative_url }}" alt="{{ b.title }}" width="96" loading="lazy" decoding="async">
   {%- endif -%}
   <header class="book-card__head">
     <p class="book-card__meta-top">
-      <span class="bk-badge bst-{{ b.status }}"><i class="bk-dot" aria-hidden="true"></i>{{ st_label }}</span>
+      <span class="bk-badge bst-{{ b.status }}"><i class="bk-dot" aria-hidden="true"></i>{{ st_label | tri: st_en, st_ja }}</span>
       <time class="book-card__date">{{ b.date }}</time>
       {%- if b.pages %}<span class="book-card__pages">{{ b.pages }}</span>{% endif -%}
-      {%- if b.featured %}<span class="bk-badge bk-badge--accent">重点书目</span>{% endif -%}
+      {%- if b.featured %}<span class="bk-badge bk-badge--accent">{{ "重点书目" | tri: "Key Volume", "主要書誌" }}</span>{% endif -%}
     </p>
     <h3 class="book-card__title">{{ b.title }}</h3>
     {%- if b.title_zh and b.title_zh != b.title %}<p class="book-card__zh">{{ b.title_zh }}</p>{% endif -%}
@@ -36,10 +36,10 @@
 
     {%- if b.people.size > 0 -%}
     <p class="book-card__people">
-      <span class="book-card__label">关联人物</span>
+      <span class="book-card__label">{{ "关联人物" | tri: "People", "関連人物" }}</span>
       {%- for n in b.people -%}
         {%- assign bp = n | person_identity -%}
-        {%- if bp -%}<a href="{{ bp.url | relative_url }}">{% include person-name.html person=n %}</a>{%- else -%}<span>{{ n | escape }}</span>{%- endif -%}
+        {%- if bp -%}<a href="{{ bp.url | relative_url }}"><span class="rl-zh">{% include person-name.html person=n %}</span><span class="rl-en" lang="en">{{ bp.name_en | default: bp.name | default: n | escape }}</span><span class="rl-ja" lang="ja">{{ bp.name_ja | default: bp.name | default: n | escape }}</span></a>{%- else -%}<span>{{ n | escape }}</span>{%- endif -%}
         {%- unless forloop.last %}<i aria-hidden="true">·</i>{% endunless -%}
       {%- endfor -%}
     </p>
@@ -47,12 +47,12 @@
 
     {%- if b.posts.size > 0 -%}
     <div class="book-card__direct">
-      <p class="book-card__sublabel">站内收录条目（{{ b.posts.size }}）</p>
+      <p class="book-card__sublabel">{{ "站内收录条目" | tri: "Archived Entries", "収録記事" }}（{{ b.posts.size }}）</p>
       <ul class="book-card__postlist">
         {%- for p in b.posts %}
         <li>
           <a href="{{ p.url | relative_url }}">
-            <span class="bk-kind bk-kind--{{ p.kind }}">{% if p.kind == "source" %}来源档案{% elsif p.kind == "scan" %}扫描{% else %}文章{% endif %}</span>
+            <span class="bk-kind bk-kind--{{ p.kind }}">{% if p.kind == "source" %}{{ "来源档案" | tri: "Source", "出典" }}{% elsif p.kind == "scan" %}{{ "扫描" | tri: "Scan", "スキャン" }}{% else %}{{ "文章" | tri: "Article", "記事" }}{% endif %}</span>
             <span class="bk-post-title">{{ p.title }}</span>
             {%- if p.pages %}<small>{{ p.pages }}</small>{% endif -%}
           </a>
@@ -64,7 +64,7 @@
 
     {%- if b.toc and b.toc.size > 0 -%}
     <details class="book-disclosure"{% if b.featured %} open{% endif %}>
-      <summary>公开目录结构（{{ b.toc.size }} 项）</summary>
+      <summary><span class="rl-zh">公开目录结构（{{ b.toc.size }} 项）</span><span class="rl-en" lang="en">Table of Contents ({{ b.toc.size }} items)</span><span class="rl-ja" lang="ja">公開目次構成（{{ b.toc.size }} 項目）</span></summary>
       <ul class="book-toc">
         {%- for line in b.toc %}
         <li{% if line contains "・" %} class="book-toc__sub"{% endif %}>{{ line | escape }}</li>
@@ -75,7 +75,7 @@
 
     {%- if b.mention_total > 0 or b.blog_mention_count > 0 -%}
     <details class="book-disclosure"{% if b.featured %} open{% endif %}>
-      <summary>站内关联访谈与提及（{{ b.mention_total }} 篇{% if b.blog_mention_count > 0 %} · 另有 {{ b.blog_mention_count }} 篇官方博客提及{% endif %}）</summary>
+      <summary><span class="rl-zh">站内关联访谈与提及（{{ b.mention_total }} 篇{% if b.blog_mention_count > 0 %} · 另有 {{ b.blog_mention_count }} 篇官方博客提及{% endif %}）</span><span class="rl-en" lang="en">Cross-referenced interviews &amp; mentions ({{ b.mention_total }}{% if b.blog_mention_count > 0 %} + {{ b.blog_mention_count }} blog mentions{% endif %})</span><span class="rl-ja" lang="ja">サイト内関連インタビュー・言及（{{ b.mention_total }} 本{% if b.blog_mention_count > 0 %}・公式ブログ {{ b.blog_mention_count }} 件{% endif %}）</span></summary>
       {%- if b.mentions.size > 0 -%}
       <ul class="book-mentions">
         {%- for m in b.mentions %}
@@ -90,7 +90,9 @@
         {%- endfor %}
       </ul>
       {%- if b.mention_total > b.mentions.size -%}
-      <p class="book-mentions__more">仅展示前 {{ b.mentions.size }} 篇核心关联，共命中 {{ b.mention_total }} 篇文献。</p>
+      <p class="book-mentions__more rl-zh">仅展示前 {{ b.mentions.size }} 篇核心关联，共命中 {{ b.mention_total }} 篇文献。</p>
+      <p class="book-mentions__more rl-en" lang="en">Showing top {{ b.mentions.size }} of {{ b.mention_total }} matching documents.</p>
+      <p class="book-mentions__more rl-ja" lang="ja">主要 {{ b.mentions.size }} 本を表示（全 {{ b.mention_total }} 本）。</p>
       {%- endif -%}
       {%- endif -%}
     </details>

@@ -7,44 +7,44 @@
 # head 是立绘里头朝哪边（人工看图定的；按轮廓自动判断会被张开的翅膀骗）：页面把剪影翻成头朝里，免得头被纸边裁掉。
 # colors 取那一作的版本色（works.yml 有的照抄，没有的按包装色手定）；label 是世代，who 是年份页小标签上的字。
 # Z-A 的包装是密阿雷市和主角，没有神兽，用名字里的“Z”——基格尔德四种形态；ぽこ あ ポケモン 的主角是变成人形的百变怪。
-- {from: 1996, to: 1998, label: 第一世代, game: 红·绿 / 蓝 / 皮卡丘, colors: ['#d8262a', '#2f9e44'], legends: [
-    {dex: 150, name: 超梦, head: left}, {dex: 151, name: 梦幻, head: left}]}
-- {from: 1999, to: 1999, label: 第二世代, game: 金·银, colors: ['#d4a72c', '#a8adb5'], legends: [
-    {dex: 250, name: 凤王, head: right}, {dex: 249, name: 洛奇亚, head: left}]}
-- {from: 2000, to: 2001, label: 第二世代, game: 水晶, who: 水君 · 水晶, colors: ['#4fb3d9', '#a8adb5'], legends: [
-    {dex: 245, name: 水君, head: left}, {dex: 249, name: 洛奇亚, head: left}, {dex: 250, name: 凤王, head: right}]}
-- {from: 2002, to: 2003, label: 第三世代, game: 红宝石·蓝宝石, colors: ['#c9302c', '#2b6cb0'], legends: [
-    {dex: 383, name: 固拉多, head: right}, {dex: 382, name: 盖欧卡, head: left}]}
-- {from: 2004, to: 2005, label: 第三世代, game: 绿宝石, who: 烈空坐 · 绿宝石, colors: ['#2f9e6a', '#d4a72c'], legends: [
-    {dex: 384, name: 烈空坐, head: left}, {dex: 382, name: 盖欧卡, head: left}, {dex: 383, name: 固拉多, head: right}]}
-- {from: 2006, to: 2007, label: 第四世代, game: 钻石·珍珠, colors: ['#4f7fc9', '#c98ab6'], legends: [
-    {dex: 483, name: 帝牙卢卡, head: right}, {dex: 484, name: 帕路奇亚, head: left}]}
-- {from: 2008, to: 2009, label: 第四世代, game: 白金, who: 骑拉帝纳 · 白金, colors: ['#8a93a3', '#c4a24c'], legends: [
-    {dex: 487, form: 10007, name: 骑拉帝纳（起源形态）, head: left}, {dex: 484, name: 帕路奇亚, head: left}, {dex: 483, name: 帝牙卢卡, head: right}]}
-- {from: 2010, to: 2011, label: 第五世代, game: 黑·白, colors: ['#3a3a3a', '#c9ced6'], legends: [
-    {dex: 643, name: 莱希拉姆, head: right}, {dex: 644, name: 捷克罗姆, head: right}]}
-- {from: 2012, to: 2012, label: 第五世代, game: 黑2·白2, who: 酋雷姆 · 黑2·白2, colors: ['#2a2a2a', '#9fc3e6'], legends: [
-    {dex: 646, form: 10022, name: 暗黑酋雷姆, head: right}, {dex: 646, form: 10023, name: 焰白酋雷姆, head: left}, {dex: 646, name: 酋雷姆, head: left}]}
-- {from: 2013, to: 2013, label: 第六世代, game: X·Y, colors: ['#1e5aa8', '#c8282e'], legends: [
-    {dex: 716, name: 哲尔尼亚斯, head: left}, {dex: 717, name: 伊裴尔塔尔, head: right}]}
-- {from: 2014, to: 2015, label: 第六世代, game: 欧米伽红宝石·阿尔法蓝宝石, who: 原始回归 · ORAS, colors: ['#b3261e', '#1f4f9e'], legends: [
-    {dex: 383, form: 10078, name: 原始固拉多, head: right}, {dex: 382, form: 10077, name: 原始盖欧卡, head: left}]}
-- {from: 2016, to: 2016, label: 第七世代, game: 太阳·月亮, colors: ['#f08a1c', '#6a4bb5'], legends: [
-    {dex: 791, name: 索尔迦雷欧, head: right}, {dex: 792, name: 露奈雅拉, head: center}]}
-- {from: 2017, to: 2017, label: 第七世代, game: 究极之日·究极之月, who: 奈克洛兹玛 · 究极日月, colors: ['#e3672b', '#4a3a9a'], legends: [
-    {dex: 800, form: 10155, name: 黄昏之鬃奈克洛兹玛, head: left}, {dex: 800, form: 10156, name: 拂晓之翼奈克洛兹玛, head: center}, {dex: 800, form: 10157, name: 究极奈克洛兹玛, head: center}]}
-- {from: 2018, to: 2018, label: 第七世代, game: "Let's Go！皮卡丘·伊布", who: "皮卡丘 · 伊布", colors: ['#f2c94c', '#b97a3e'], legends: [
-    {dex: 25, name: 皮卡丘, head: left}, {dex: 133, name: 伊布, head: center}]}
-- {from: 2019, to: 2019, label: 第八世代, game: 剑·盾, colors: ['#2f7fd0', '#c2185b'], legends: [
-    {dex: 888, form: 10188, name: 苍响（剑之王）, head: right}, {dex: 889, form: 10189, name: 藏玛然特（盾之王）, head: left}]}
-- {from: 2020, to: 2021, label: 第八世代, game: 冠之雪原, who: 蕾冠王 · 冠之雪原, colors: ['#7fc4e8', '#4a3d75'], legends: [
-    {dex: 898, name: 蕾冠王, head: center}, {dex: 898, form: 10193, name: 骑白马的蕾冠王, head: left}, {dex: 898, form: 10194, name: 骑黑马的蕾冠王, head: left}]}
-- {from: 2022, to: 2022, label: 第九世代, game: 朱·紫, colors: ['#d23a2f', '#7a3fa6'], legends: [
-    {dex: 1007, name: 故勒顿, head: right}, {dex: 1008, name: 密勒顿, head: left}, {dex: 493, name: 阿尔宙斯, head: left}]}
-- {from: 2023, to: 2024, label: 第九世代, game: 零之秘宝, who: 太乐巴戈斯 · 零之秘宝, colors: ['#3a8fd6', '#e8b84a'], legends: [
-    {dex: 1024, name: 太乐巴戈斯, head: left}, {dex: 1008, name: 密勒顿, head: left}, {dex: 1007, name: 故勒顿, head: right}]}
-- {from: 2025, to: 2025, label: Z-A, game: Pokémon LEGENDS Z-A, who: 基格尔德 四形态, colors: ['#39b36b', '#1b2a3a'], legends: [
-    {dex: 718, form: 10120, name: 基格尔德（完全体形态）, head: left}, {dex: 718, name: 基格尔德（50%形态）, head: left},
-    {dex: 718, form: 10181, name: 基格尔德（10%形态）, head: left}, {dex: 718, form: 10301, name: 超级基格尔德, head: center}]}
-- {from: 2026, to: 2026, label: 2026, game: ぽこ あ ポケモン, who: 百变怪 · Pokopia, colors: ['#b48ad8', '#7cc576'], legends: [
-    {dex: 132, name: 百变怪, head: center}, {dex: 132, file: pokopia-ditto, name: 百变怪（Pokopia 插画）, head: center}]}
+- {from: 1996, to: 1998, label: 第一世代, label_en: Generation I, label_ja: 第1世代, game: 红·绿 / 蓝 / 皮卡丘, colors: ['#d8262a', '#2f9e44'], legends: [
+    {dex: 150, name: 超梦, name_en: Mewtwo, name_ja: ミュウツー, head: left}, {dex: 151, name: 梦幻, name_en: Mew, name_ja: ミュウ, head: left}]}
+- {from: 1999, to: 1999, label: 第二世代, label_en: Generation II, label_ja: 第2世代, game: 金·银, colors: ['#d4a72c', '#a8adb5'], legends: [
+    {dex: 250, name: 凤王, name_en: Ho-Oh, name_ja: ホウオウ, head: right}, {dex: 249, name: 洛奇亚, name_en: Lugia, name_ja: ルギア, head: left}]}
+- {from: 2000, to: 2001, label: 第二世代, label_en: Generation II, label_ja: 第2世代, game: 水晶, who: 水君 · 水晶, who_en: Suicune · Crystal, who_ja: スイクン・クリスタル, colors: ['#4fb3d9', '#a8adb5'], legends: [
+    {dex: 245, name: 水君, name_en: Suicune, name_ja: スイクン, head: left}, {dex: 249, name: 洛奇亚, name_en: Lugia, name_ja: ルギア, head: left}, {dex: 250, name: 凤王, name_en: Ho-Oh, name_ja: ホウオウ, head: right}]}
+- {from: 2002, to: 2003, label: 第三世代, label_en: Generation III, label_ja: 第3世代, game: 红宝石·蓝宝石, colors: ['#c9302c', '#2b6cb0'], legends: [
+    {dex: 383, name: 固拉多, name_en: Groudon, name_ja: グラードン, head: right}, {dex: 382, name: 盖欧卡, name_en: Kyogre, name_ja: カイオーガ, head: left}]}
+- {from: 2004, to: 2005, label: 第三世代, label_en: Generation III, label_ja: 第3世代, game: 绿宝石, who: 烈空坐 · 绿宝石, who_en: Rayquaza · Emerald, who_ja: レックウザ・エメラルド, colors: ['#2f9e6a', '#d4a72c'], legends: [
+    {dex: 384, name: 烈空坐, name_en: Rayquaza, name_ja: レックウザ, head: left}, {dex: 382, name: 盖欧卡, name_en: Kyogre, name_ja: カイオーガ, head: left}, {dex: 383, name: 固拉多, name_en: Groudon, name_ja: グラードン, head: right}]}
+- {from: 2006, to: 2007, label: 第四世代, label_en: Generation IV, label_ja: 第4世代, game: 钻石·珍珠, colors: ['#4f7fc9', '#c98ab6'], legends: [
+    {dex: 483, name: 帝牙卢卡, name_en: Dialga, name_ja: ディアルガ, head: right}, {dex: 484, name: 帕路奇亚, name_en: Palkia, name_ja: パルキア, head: left}]}
+- {from: 2008, to: 2009, label: 第四世代, label_en: Generation IV, label_ja: 第4世代, game: 白金, who: 骑拉帝纳 · 白金, who_en: Giratina · Platinum, who_ja: ギラティナ・プラチナ, colors: ['#8a93a3', '#c4a24c'], legends: [
+    {dex: 487, form: 10007, name: 骑拉帝纳（起源形态）, name_en: Giratina (Origin Forme), name_ja: ギラティナ（オリジンフォルム）, head: left}, {dex: 484, name: 帕路奇亚, name_en: Palkia, name_ja: パルキア, head: left}, {dex: 483, name: 帝牙卢卡, name_en: Dialga, name_ja: ディアルガ, head: right}]}
+- {from: 2010, to: 2011, label: 第五世代, label_en: Generation V, label_ja: 第5世代, game: 黑·白, colors: ['#3a3a3a', '#c9ced6'], legends: [
+    {dex: 643, name: 莱希拉姆, name_en: Reshiram, name_ja: レシラム, head: right}, {dex: 644, name: 捷克罗姆, name_en: Zekrom, name_ja: ゼクロム, head: right}]}
+- {from: 2012, to: 2012, label: 第五世代, label_en: Generation V, label_ja: 第5世代, game: 黑2·白2, who: 酋雷姆 · 黑2·白2, who_en: Kyurem · B2W2, who_ja: キュレム・ブラック2・ホワイト2, colors: ['#2a2a2a', '#9fc3e6'], legends: [
+    {dex: 646, form: 10022, name: 暗黑酋雷姆, name_en: Black Kyurem, name_ja: ブラックキュレム, head: right}, {dex: 646, form: 10023, name: 焰白酋雷姆, name_en: White Kyurem, name_ja: ホワイトキュレム, head: left}, {dex: 646, name: 酋雷姆, name_en: Kyurem, name_ja: キュレム, head: left}]}
+- {from: 2013, to: 2013, label: 第六世代, label_en: Generation VI, label_ja: 第6世代, game: X·Y, colors: ['#1e5aa8', '#c8282e'], legends: [
+    {dex: 716, name: 哲尔尼亚斯, name_en: Xerneas, name_ja: ゼルネアス, head: left}, {dex: 717, name: 伊裴尔塔尔, name_en: Yveltal, name_ja: イベルタル, head: right}]}
+- {from: 2014, to: 2015, label: 第六世代, label_en: Generation VI, label_ja: 第6世代, game: 欧米伽红宝石·阿尔法蓝宝石, who: 原始回归 · ORAS, who_en: Primal Reversion · ORAS, who_ja: ゲンシカイキ・ORAS, colors: ['#b3261e', '#1f4f9e'], legends: [
+    {dex: 383, form: 10078, name: 原始固拉多, name_en: Primal Groudon, name_ja: ゲンシグラードン, head: right}, {dex: 382, form: 10077, name: 原始盖欧卡, name_en: Primal Kyogre, name_ja: ゲンシカイオーガ, head: left}]}
+- {from: 2016, to: 2016, label: 第七世代, label_en: Generation VII, label_ja: 第7世代, game: 太阳·月亮, colors: ['#f08a1c', '#6a4bb5'], legends: [
+    {dex: 791, name: 索尔迦雷欧, name_en: Solgaleo, name_ja: ソルガレオ, head: right}, {dex: 792, name: 露奈雅拉, name_en: Lunala, name_ja: ルナアーラ, head: center}]}
+- {from: 2017, to: 2017, label: 第七世代, label_en: Generation VII, label_ja: 第7世代, game: 究极之日·究极之月, who: 奈克洛兹玛 · 究极日月, who_en: Necrozma · USUM, who_ja: ネクロズマ・USUM, colors: ['#e3672b', '#4a3a9a'], legends: [
+    {dex: 800, form: 10155, name: 黄昏之鬃奈克洛兹玛, name_en: Dusk Mane Necrozma, name_ja: ネクロズマ（たそがれのたてがみ）, head: left}, {dex: 800, form: 10156, name: 拂晓之翼奈克洛兹玛, name_en: Dawn Wings Necrozma, name_ja: ネクロズマ（あかつきのつばさ）, head: center}, {dex: 800, form: 10157, name: 究极奈克洛兹玛, name_en: Ultra Necrozma, name_ja: ウルトラネクロズマ, head: center}]}
+- {from: 2018, to: 2018, label: 第七世代, label_en: Generation VII, label_ja: 第7世代, game: "Let's Go！皮卡丘·伊布", who: "皮卡丘 · 伊布", who_en: "Pikachu · Eevee", who_ja: "ピカチュウ・イーブイ", colors: ['#f2c94c', '#b97a3e'], legends: [
+    {dex: 25, name: 皮卡丘, name_en: Pikachu, name_ja: ピカチュウ, head: left}, {dex: 133, name: 伊布, name_en: Eevee, name_ja: イーブイ, head: center}]}
+- {from: 2019, to: 2019, label: 第八世代, label_en: Generation VIII, label_ja: 第8世代, game: 剑·盾, colors: ['#2f7fd0', '#c2185b'], legends: [
+    {dex: 888, form: 10188, name: 苍响（剑之王）, name_en: Zacian, name_ja: ザシアン, head: right}, {dex: 889, form: 10189, name: 藏玛然特（盾之王）, name_en: Zamazenta, name_ja: ザマゼンタ, head: left}]}
+- {from: 2020, to: 2021, label: 第八世代, label_en: Generation VIII, label_ja: 第8世代, game: 冠之雪原, who: 蕾冠王 · 冠之雪原, who_en: Calyrex · Crown Tundra, who_ja: バドレックス・冠の雪原, colors: ['#7fc4e8', '#4a3d75'], legends: [
+    {dex: 898, name: 蕾冠王, name_en: Calyrex, name_ja: バドレックス, head: center}, {dex: 898, form: 10193, name: 骑白马的蕾冠王, name_en: Ice Rider Calyrex, name_ja: バドレックス（はくばじょうのすがた）, head: left}, {dex: 898, form: 10194, name: 骑黑马的蕾冠王, name_en: Shadow Rider Calyrex, name_ja: バドレックス（こくばじょうのすがた）, head: left}]}
+- {from: 2022, to: 2022, label: 第九世代, label_en: Generation IX, label_ja: 第9世代, game: 朱·紫, colors: ['#d23a2f', '#7a3fa6'], legends: [
+    {dex: 1007, name: 故勒顿, name_en: Koraidon, name_ja: コライドン, head: right}, {dex: 1008, name: 密勒顿, name_en: Miraidon, name_ja: ミライドン, head: left}, {dex: 493, name: 阿尔宙斯, name_en: Arceus, name_ja: アルセウス, head: left}]}
+- {from: 2023, to: 2024, label: 第九世代, label_en: Generation IX, label_ja: 第9世代, game: 零之秘宝, who: 太乐巴戈斯 · 零之秘宝, who_en: Terapagos · Hidden Treasure, who_ja: テラパゴス・ゼロの秘宝, colors: ['#3a8fd6', '#e8b84a'], legends: [
+    {dex: 1024, name: 太乐巴戈斯, name_en: Terapagos, name_ja: テラパゴス, head: left}, {dex: 1008, name: 密勒顿, name_en: Miraidon, name_ja: ミライドン, head: left}, {dex: 1007, name: 故勒顿, name_en: Koraidon, name_ja: コライドン, head: right}]}
+- {from: 2025, to: 2025, label: Z-A, label_en: Z-A, label_ja: Z-A, game: Pokémon LEGENDS Z-A, who: 基格尔德 四形态, who_en: Zygarde Forms, who_ja: ジガルデ 4フォルム, colors: ['#39b36b', '#1b2a3a'], legends: [
+    {dex: 718, form: 10120, name: 基格尔德（完全体形态）, name_en: Zygarde (Complete), name_ja: ジガルデ（パーフェクトフォルム）, head: left}, {dex: 718, name: 基格尔德（50%形态）, name_en: Zygarde (50%), name_ja: ジガルデ（50%フォルム）, head: left},
+    {dex: 718, form: 10181, name: 基格尔德（10%形态）, name_en: Zygarde (10%), name_ja: ジガルデ（10%フォルム）, head: left}, {dex: 718, form: 10301, name: 超级基格尔德, name_en: Mega Zygarde, name_ja: メガジガルデ, head: center}]}
+- {from: 2026, to: 2026, label: "2026", label_en: "2026", label_ja: "2026", game: ぽこ あ ポケモン, who: 百变怪 · Pokopia, who_en: Ditto · Pokopia, who_ja: メタモン・ぽこ あ ポケモン, colors: ['#b48ad8', '#7cc576'], legends: [
+    {dex: 132, name: 百变怪, name_en: Ditto, name_ja: メタモン, head: center}, {dex: 132, file: pokopia-ditto, name: 百变怪（Pokopia 插画）, name_en: Ditto (Pokopia), name_ja: メタモン（ぽこ あ ポケモン）, head: center}]}

@@ -19,6 +19,7 @@
   var clear = root.querySelector("[data-tl-clear-query]");
   var kind = "all";
   var savedOpen = null;
+  var getLang = function () { return typeof window.pokeamiceRefLang === "function" ? window.pokeamiceRefLang() : "zh"; };
   var normalize = function (text) {
     text = String(text || "");
     if (text.normalize) text = text.normalize("NFKC");
@@ -31,6 +32,12 @@
     if (kind === "all") url.searchParams.delete("k"); else url.searchParams.set("k", kind);
     if (query && query.value.trim()) url.searchParams.set("q", query.value.trim()); else url.searchParams.delete("q");
     try { history.replaceState(null, "", url.pathname + url.search + url.hash); } catch (error) {}
+  }
+  function statusText(visible, total, hasTerms) {
+    var L = getLang();
+    if (L === "en") return visible + " / " + total + " entries · " + (hasTerms ? "search results" : "chronological order");
+    if (L === "ja") return visible + " / " + total + " 件の記録・" + (hasTerms ? "検索結果" : "公開日順");
+    return visible + " / " + total + " 篇记录 · " + (hasTerms ? "搜索结果" : "按发表日期从早到晚排列");
   }
   function update(writeURL) {
     var terms = normalize(query && query.value).split(" ").filter(Boolean);
@@ -68,11 +75,11 @@
     if (blogSection) { blogSection.hidden = !blogCount; blogSection.querySelector("[data-tl-blog-count]").textContent = blogCount; }
     array("[data-tl-blog-link]").forEach(function (link) {
       dim(link, !blogCount);
-      var count = link.querySelector("span");
+      var count = link.querySelector("[data-tl-blog-nav-count]") || link.querySelector(":scope > span");
       if (count && count.textContent.trim() !== "↓") count.textContent = blogCount;
     });
     if (empty) empty.hidden = visible > 0 || items.length === 0;
-    if (status) status.textContent = visible + " / " + items.length + " 篇记录 · " + (terms.length ? "搜索结果" : "按发表日期从早到晚排列");
+    if (status) status.textContent = statusText(visible, items.length, terms.length > 0);
     if (clear) clear.hidden = !query.value;
     if (writeURL) syncURL();
     markSection();
@@ -107,20 +114,26 @@
   var esc = function (s) { return String(s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var passers = root.querySelector("[data-tl-passers]");
   function sheet() {
+    var L = getLang();
     var now = new Date(), h = now.getHours(), m = now.getMonth() + 1, d = now.getDate();
     var art = root.getAttribute("data-art") || "/assets/img/timeline/";
-    // the reader's time of day and season, as on the overview's today sheet (timeline-calendar.js)
-    var tod = h >= 4 && h < 10 ? ["morning", "MORNING · 清晨"] : h >= 10 && h < 17 ? ["day", "DAY · 白天"] : h >= 17 && h < 19 ? ["evening", "EVENING · 傍晚"] : ["night", "NIGHT · 夜里"];
-    var season = m >= 3 && m <= 5 ? ["spring", "春"] : m >= 6 && m <= 8 ? ["summer", "夏"] : m >= 9 && m <= 11 ? ["autumn", "秋"] : ["winter", "冬"];
+    var TOD_MAP = {
+      morning: { zh: "MORNING · 清晨", en: "MORNING", ja: "MORNING・朝" },
+      day: { zh: "DAY · 白天", en: "DAY", ja: "DAY・昼" },
+      evening: { zh: "EVENING · 傍晚", en: "EVENING", ja: "EVENING・夕方" },
+      night: { zh: "NIGHT · 夜里", en: "NIGHT", ja: "NIGHT・夜" }
+    };
+    var todKey = h >= 4 && h < 10 ? "morning" : h >= 10 && h < 17 ? "day" : h >= 17 && h < 19 ? "evening" : "night";
+    var seasonKey = m >= 3 && m <= 5 ? "spring" : m >= 6 && m <= 8 ? "summer" : m >= 9 && m <= 11 ? "autumn" : "winter";
+    var MONTHS_EN = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
     var sky = root.querySelector("[data-tl-sky]");
     if (sky) {
-      sky.setAttribute("data-tod", tod[0]);
+      sky.setAttribute("data-tod", todKey);
       var label = root.querySelector("[data-tl-tod]");
-      if (label) label.textContent = tod[1] + " " + pad(h) + ":" + pad(now.getMinutes());
+      if (label) label.textContent = (TOD_MAP[todKey][L] || TOD_MAP[todKey].zh) + " " + pad(h) + ":" + pad(now.getMinutes());
     }
     // this day, or this month, of the year on the sheet
     var year = +root.getAttribute("data-tl-year"), ago = now.getFullYear() - year;
-    var when = ago > 0 ? ago + " 年前的" : "";
     var tab = root.querySelector('.tlc-months [data-month="' + m + '"]');
     if (tab) tab.classList.add("is-now");
     var line = root.querySelector("[data-tl-thismonth]");
@@ -129,13 +142,24 @@
     var today = Array.prototype.slice.call(month.querySelectorAll(".tl-entry")).filter(function (item) {
       return (item.querySelector("time") || {}).getAttribute("datetime") === year + "-" + pad(m) + "-" + pad(d);
     });
-    var img = '<img src="' + esc(art) + "deerling-" + season[0] + '.png" alt="" width="14" height="22">';
+    var img = '<img src="' + esc(art) + "deerling-" + seasonKey + '.png" alt="" width="14" height="22">';
     if (today.length) {
       var a = today[0].querySelector(".tl-entry__title a");
-      line.innerHTML = img + "<span>" + (when ? when + "今天" : "今天") + "：</span>" + '<a href="' + esc(a.getAttribute("href")) + '">' + esc(a.textContent) + "</a>";
+      var titleEl = a && (a.querySelector(".rl-" + L) || a);
+      var titleText = titleEl ? titleEl.textContent : "";
+      var prefix = L === "en" ? (ago > 0 ? ago + " years ago today: " : "Today: ")
+        : L === "ja" ? (ago > 0 ? ago + "年前の今日：" : "今日：")
+        : (ago > 0 ? ago + " 年前的今天：" : "今天：");
+      line.innerHTML = img + "<span>" + prefix + "</span>" + '<a href="' + esc(a.getAttribute("href")) + '">' + esc(titleText) + "</a>";
     } else {
       var n = month.querySelectorAll(".tl-entry").length;
-      line.innerHTML = img + "<span>" + (when ? when + "这个月" : "这个月") + "：</span>" + '<a href="#' + month.id + '">' + m + " 月的 " + n + " 篇 ↓</a>";
+      if (L === "en") {
+        line.innerHTML = img + "<span>" + (ago > 0 ? ago + " years ago this month: " : "This month: ") + "</span>" + '<a href="#' + month.id + '">' + n + " in " + MONTHS_EN[m] + " ↓</a>";
+      } else if (L === "ja") {
+        line.innerHTML = img + "<span>" + (ago > 0 ? ago + "年前の今月：" : "今月：") + "</span>" + '<a href="#' + month.id + '">' + m + "月の " + n + " 件 ↓</a>";
+      } else {
+        line.innerHTML = img + "<span>" + (ago > 0 ? ago + " 年前的这个月：" : "这个月：") + "</span>" + '<a href="#' + month.id + '">' + m + " 月的 " + n + " 篇 ↓</a>";
+      }
     }
     line.hidden = false;
   }
@@ -184,6 +208,10 @@
     if (clear) clear.addEventListener("click", function () { query.value = ""; update(true); query.focus(); });
     array("[data-tl-reset]").forEach(function (button) { button.addEventListener("click", function () { kind = "all"; if (query) query.value = ""; update(true); if (query) query.focus(); }); });
     window.addEventListener("popstate", readURL);
+    window.addEventListener("pokeamice:ref-lang", function () {
+      sheet();
+      if (status) update(false);
+    });
     var scheduled = false;
     window.addEventListener("scroll", function () {
       if (scheduled) return;

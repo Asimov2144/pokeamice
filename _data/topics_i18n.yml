@@ -1,0 +1,119 @@
+# 专题考证（/topics/、/topics/chronology/、/topics/<slug>/）的英文与日文映射表。
+# 独立于自动生成的 _data/topics_site.yml，便于重跑生成脚本时不丢失多语言标题。
+
+topics:
+  stage-model:
+    en: "Stage Model & Regional Inspiration"
+    ja: "舞台取材と地方のモデル"
+  audio-design:
+    en: "Sound Design & Technical Limitations"
+    ja: "ハード制約下の音楽と鳴き声設計"
+  gen1-dev-secrets:
+    en: "First Generation Development Secrets & Technical Compromises"
+    ja: "初代開発秘話と技術的妥協"
+  pokemon-ecology:
+    en: "Pokémon Ecology & Realistic Biology"
+    ja: "ポケモンの生態と擬似生物学"
+  pokemon-naming:
+    en: "Pokémon Naming & Wordplay Linguistics"
+    ja: "ポケモン命名法と言葉遊び"
+  game-communication:
+    en: "Communication, Trading & Social Connectivity"
+    ja: "通信交換とプレイヤー間の交流"
+  generational-dev:
+    en: "Development Process & Generational Transitions"
+    ja: "世代別の開発体制とパラダイム転換"
+  battle-mechanics:
+    en: "Battle Mechanics, Type Matchups & Competitive Balance"
+    ja: "バトルシステムと数値バランス設計"
+  character-design:
+    en: "Visual Design & Character Artistry"
+    ja: "グラフィック美術とキャラクター造形の変遷"
+  worldview-mythology:
+    en: "Lore, Myth & Worldview Narrative"
+    ja: "世界観・物語構造と神話体系"
+  media-mix-anime:
+    en: "Media Mix, Anime & Cinematic Narrative"
+    ja: "メディアミックスとアニメ・映画の物語論"
+  spinoffs-outsourcing:
+    en: "Spin-offs, Outsourcing & Genre Expansion"
+    ja: "外部協業とスピンオフ作品の開拓"
+  pokemon-tcg:
+    en: "Trading Card Game, Creatures Craft & Card Design"
+    ja: "ポケモンカードゲームとクリーチャーズの造形"
+  studio-gear-project:
+    en: "Studio Culture, Next-Gen Mentoring & Gear Project"
+    ja: "スタジオ文化・次世代育成とギアプロジェクト"
+
+facets:
+  design:
+    en: "Design Philosophy"
+    ja: "デザイン理念"
+  system:
+    en: "Systems & Mechanics"
+    ja: "システム・仕組み"
+  tech:
+    en: "Technology & Hardware"
+    ja: "技術・ハードウェア"
+  art:
+    en: "Art & Character Design"
+    ja: "美術・造形"
+  audio:
+    en: "Music & Sound Design"
+    ja: "音楽・サウンド"
+  story:
+    en: "Worldview & Narrative"
+    ja: "世界観・物語"
+  process:
+    en: "Development Process"
+    ja: "開発プロセス"
+  team:
+    en: "Studio & Organization"
+    ja: "チーム・組織"
+  business:
+    en: "Business & Publishing"
+    ja: "ビジネス・企画"
+  audience:
+    en: "Audience & Experience"
+    ja: "プレイヤー体験"
+  franchise:
+    en: "Media Mix & Franchise"
+    ja: "メディアミックス"
+
+eras:
+  ERA-01:
+    short_en: "Dawn & Genesis"
+    short_ja: "創生と原点"
+    name_ja: "創生と原点：ハード限界下の虫採り体験とデータ実体化"
+  ERA-02:
+    short_en: "Expansion & Canonization"
+    short_ja: "拡張と規範化"
+    name_ja: "拡張と規範化：世代間互換の倫理と世界観・神話の確立"
+  ERA-03:
+    short_en: "Modernization & Depth"
+    short_ja: "現代化と競技深化"
+    name_ja: "現代化と競技深化：32bit 基盤とバトルフロンティアの駆け引き"
+  ERA-04:
+    short_en: "Cosmological Pinnacle"
+    short_ja: "神話と通信の頂点"
+    name_ja: "神話と2画面の頂点：時空創世・世界Wi-Fi通信と物理特殊分化"
+  ERA-05:
+    short_en: "Reboot & Dialectic"
+    short_ja: "再定義と思想的対話"
+    name_ja: "再定義と思想的対話：海外舞台への飛躍と「真実と理想」"
+  ERA-06:
+    short_en: "Global Sync & 3D"
+    short_ja: "世界同時発売と3D美学"
+    name_ja: "世界同時発売と3D美学：7言語展開とフェアリータイプ再構築"
+  ERA-07:
+    short_en: "Deconstruction & Ecology"
+    short_ja: "伝統の解体と生態没入"
+    name_ja: "伝統の解体と生態没入：島めぐり・リージョンフォームと世代交代"
+  ERA-08:
+    short_en: "Wild Area & Symbiosis"
+    short_ja: "ワイルドエリアと生活共生"
+    name_ja: "ワイルドエリアと生活共生：Switch HD移行と自由視点探索"
+  ERA-09:
+    short_en: "Seamless Open World"
+    short_ja: "完全オープンワールドと未来"
+    name_ja: "完全オープンワールドと多層共生：過去と未来・都市再開発"

@@ -8,6 +8,7 @@ games whose credits are in, the staff roll (count, year, developer). Games
 with a staff roll come first in release order; the rest (anime, cards, the
 side series) follow by coverage. The long tail of works mentioned only in
 post metadata stays on the generated entity index, linked at the end.
+Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
 {%- endcomment -%}
 {% assign games = "" | split: "" %}
 {% assign others = "" | split: "" %}
@@ -27,17 +28,20 @@ post metadata stays on the generated entity index, linked at the end.
 {% assign games = games | sort %}
 {% assign others = others | sort | reverse %}
 
-<div id="main" role="main">
+<div id="main" role="main" data-ref-lang="zh" data-title-zh="作品 - {{ site.title | escape }}" data-title-en="Works &amp; Games - {{ site.title | escape }}" data-title-ja="作品一覧 - {{ site.title | escape }}">
+  {% include ref-lang-script.html part="early" %}
   <div class="archive archive--person archive--works">
-    {% include crumbs.html %}
+    {% include ref-lang-bar.html here_en="Works" here_ja="作品一覧" %}
     <section class="people works">
       <header class="people__head">
-        <p class="person__kicker">作品库</p>
-        <h1 class="person__name">作品</h1>
-        <p class="people__lede">{{ games.size | plus: others.size }} 部作品：每张卡片写站内收录了多少条目；有制作名单的游戏另标署名人数，点「名单」看整份 credits。图标是 Pokémon HOME 的作品图标或版本色精灵球。</p>
+        <p class="person__kicker">{{ "作品库" | tri: "Works Library", "作品ライブラリ" }}</p>
+        <h1 class="person__name">{{ "作品" | tri: "Works", "作品一覧" }}</h1>
+        <p class="people__lede rl-zh">{{ games.size | plus: others.size }} 部作品：每张卡片写站内收录了多少条目；有制作名单的游戏另标署名人数，点「名单」看整份 credits。图标是 Pokémon HOME 的作品图标或版本色精灵球。</p>
+        <p class="people__lede rl-en" lang="en">{{ games.size | plus: others.size }} works across games, anime, films, and the TCG: each card shows how many archived entries discuss it, and titles with staff rolls also display their credited headcount. Icons come from Pokémon HOME or version-colored Poké Balls.</p>
+        <p class="people__lede rl-ja" lang="ja">ゲーム・アニメ・映画・TCG を含む全 {{ games.size | plus: others.size }} 作品。各カードにサイト内収録記事数を表示し、スタッフクレジット収録タイトルには記載人数も併記しています。</p>
       </header>
 
-      <h2 class="people__h2">有制作名单的游戏 <small>{{ games.size }}</small></h2>
+      <h2 class="people__h2">{{ "有制作名单的游戏" | tri: "Games with Staff Credits", "スタッフクレジット収録作品" }} <small>{{ games.size }}</small></h2>
       <ul class="works__grid">
         {% for r in games %}
           {% assign parts = r | split: "|" %}
@@ -46,23 +50,25 @@ post metadata stays on the generated entity index, linked at the end.
           {% assign name = w.name %}
           {% assign cg = site.data.credits_games | where: "work", name | first %}
           {% assign mine = site.posts | where_exp: "p", "p.entities.works contains name" %}
+          {% assign w_en = w.name_en | default: cg.title | default: name %}
+          {% assign w_ja = w.name_ja | default: cg.title_ja | default: name %}
           <li class="works__card">
             <a class="works__icon" href="{{ '/credits/' | append: cg.slug | append: '/' | relative_url }}">
               {% if w.icon %}<img src="{{ w.icon | relative_url }}" alt="" loading="lazy" width="56" height="56">{% if w.icon2 %}<img src="{{ w.icon2 | relative_url }}" alt="" loading="lazy" width="56" height="56">{% endif %}{% elsif w.color %}<i class="work-swatch" style="background: linear-gradient(90deg, {{ w.color }} 50%, {{ w.color2 | default: w.color }} 50%)"></i>{% endif %}
             </a>
             <div class="works__body">
-              <strong>{{ name }}</strong>
+              <strong>{{ name | escape | tri: w_en, w_ja }}</strong>
               <small>{{ cg.year }} · {{ cg.developer }}</small>
               <p class="works__links">
-                <a href="{{ '/credits/' | append: cg.slug | append: '/' | relative_url }}">名单 <b>{{ cg.count }}</b></a>
-                {% if mine.size > 0 %}<a href="{{ '/search/?work=' | append: name | relative_url }}">条目 <b>{{ mine.size }}</b></a>{% endif %}
+                <a href="{{ '/credits/' | append: cg.slug | append: '/' | relative_url }}">{{ "名单" | tri: "Credits", "スタッフ" }} <b>{{ cg.count }}</b></a>
+                {% if mine.size > 0 %}<a href="{{ '/search/?work=' | append: name | relative_url }}">{{ "条目" | tri: "Entries", "記事" }} <b>{{ mine.size }}</b></a>{% endif %}
               </p>
             </div>
           </li>
         {% endfor %}
       </ul>
 
-      <h2 class="people__h2">其他作品 <small>{{ others.size }}</small></h2>
+      <h2 class="people__h2">{{ "其他作品" | tri: "Other Works", "その他の作品" }} <small>{{ others.size }}</small></h2>
       <ul class="works__grid works__grid--compact">
         {% for r in others %}
           {% assign parts = r | split: "|" %}
@@ -70,19 +76,24 @@ post metadata stays on the generated entity index, linked at the end.
           {% assign i = parts[1] | plus: 0 %}
           {% assign w = site.data.works[i] %}
           {% assign name = w.name %}
+          {% assign w_en = w.name_en | default: name %}
+          {% assign w_ja = w.name_ja | default: name %}
           <li class="works__card">
             <a class="works__icon" href="{{ '/search/?work=' | append: name | relative_url }}">
               {% if w.icon %}<img src="{{ w.icon | relative_url }}" alt="" loading="lazy" width="44" height="44">{% elsif w.color %}<i class="work-swatch" style="background: linear-gradient(90deg, {{ w.color }} 50%, {{ w.color2 | default: w.color }} 50%)"></i>{% else %}<span class="works__blank" aria-hidden="true">{{ name | slice: 0, 1 }}</span>{% endif %}
             </a>
             <div class="works__body">
-              <strong>{{ name }}</strong>
-              <p class="works__links">{% if n > 0 %}<a href="{{ '/search/?work=' | append: name | relative_url }}">条目 <b>{{ n }}</b></a>{% else %}<span>尚无条目</span>{% endif %}</p>
+              <strong>{{ name | escape | tri: w_en, w_ja }}</strong>
+              <p class="works__links">{% if n > 0 %}<a href="{{ '/search/?work=' | append: name | relative_url }}">{{ "条目" | tri: "Entries", "記事" }} <b>{{ n }}</b></a>{% else %}<span>{{ "尚无条目" | tri: "No entries yet", "記事未収録" }}</span>{% endif %}</p>
             </div>
           </li>
         {% endfor %}
       </ul>
 
-      <p class="works__foot">文章元数据里提到的全部作品（含杂志、企划名）见<a href="{{ '/entities/works/' | relative_url }}">作品索引</a>；{{ site.data.credits_games | size }} 部有 staff 名单的游戏（含外传）见<a href="{{ '/credits/' | relative_url }}">制作名单</a>。</p>
+      <p class="works__foot rl-zh">文章元数据里提到的全部作品（含杂志、企划名）见<a href="{{ '/entities/works/' | relative_url }}">作品索引</a>；{{ site.data.credits_games | size }} 部有 staff 名单的游戏（含外传）见<a href="{{ '/credits/' | relative_url }}">制作名单</a>。</p>
+      <p class="works__foot rl-en" lang="en">For every work mentioned in entry metadata (including magazines and projects), see the <a href="{{ '/entities/works/' | relative_url }}">full works index</a>; for all {{ site.data.credits_games | size }} archived game staff rolls (including spin-offs), see <a href="{{ '/credits/' | relative_url }}">Staff Credits</a>.</p>
+      <p class="works__foot rl-ja" lang="ja">記事メタデータに登場する全作品（雑誌・企画名含む）は<a href="{{ '/entities/works/' | relative_url }}">作品索引</a>、スタッフクレジット収録済みの全 {{ site.data.credits_games | size }} タイトル（外伝含む）は<a href="{{ '/credits/' | relative_url }}">スタッフクレジット</a>をご覧ください。</p>
     </section>
   </div>
+  {% include ref-lang-script.html part="init" %}
 </div>
