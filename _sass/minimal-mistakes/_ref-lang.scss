@@ -1,0 +1,209 @@
+/* ==========================================================================
+   Reference / data pages built-in language switcher (zh / en / ja)
+   Used by /credits/** and /people/** (_includes/ref-lang-bar.html,
+   _includes/ref-lang-script.html). Default static HTML renders in zh-CN;
+   [data-ref-lang] on #main controls which language spans are shown with
+   zero flash before paint.
+   ========================================================================== */
+
+[data-ref-lang="zh"] .rl-en,
+[data-ref-lang="zh"] .rl-ja,
+[data-ref-lang="en"] .rl-zh,
+[data-ref-lang="en"] .rl-ja,
+[data-ref-lang="ja"] .rl-zh,
+[data-ref-lang="ja"] .rl-en {
+  display: none !important;
+}
+
+/* Hide parenthetical Chinese role glosses on staff rolls & profiles in EN / JA */
+[data-ref-lang="en"] .credits__zh-role,
+[data-ref-lang="ja"] .credits__zh-role,
+[data-ref-lang="en"] .atlas__zh,
+[data-ref-lang="ja"] .atlas__zh,
+[data-ref-lang="en"] .atlas__head h2 > small,
+[data-ref-lang="en"] .atlas__card:not(.atlas__anatomy) > h3 > small {
+  display: none !important;
+}
+
+/* Keep /credits/staff/ filter controls crisp without wrapping in EN/JA */
+.credits__controls #credits-q {
+  min-width: 240px;
+}
+.credits__controls label {
+  white-space: nowrap;
+}
+
+/* Japanese Han glyphs when viewing a reference page in Japanese (mirrors _han-fonts.scss) */
+[data-ref-lang="ja"] {
+  --pa-han-sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", YuGothic, Meiryo, "Noto Sans CJK JP", "Noto Sans JP", "Source Han Sans JP";
+  --pa-han-serif: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif CJK JP", "Noto Serif JP", "Source Han Serif JP", "MS PMincho";
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, var(--pa-han-sans), sans-serif;
+}
+
+[data-ref-lang="en"] {
+  .people__lede,
+  .credits__help,
+  .cp-method,
+  .credits__notes {
+    line-height: 1.65;
+  }
+}
+
+/* Top bar: breadcrumbs on the left, compact language switcher on the right */
+.ref-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 6px 0 0;
+  margin: 0 0 14px;
+}
+
+.ref-topbar__crumbs {
+  flex: 1 1 auto;
+  min-width: 0;
+
+  .crumbs {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+.ref-lang-slot {
+  flex: 0 0 auto;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ref-lang-sw {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+
+  button {
+    appearance: none;
+    margin: 0;
+    min-width: 2.8em;
+    min-height: 30px;
+    padding: 4px 10px;
+    border: 0;
+    background: transparent;
+    color: #475569;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.12s ease, color 0.12s ease;
+
+    & + button {
+      border-left: 1px solid #e2e8f0;
+    }
+
+    &:hover {
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $primary-color;
+      outline-offset: -2px;
+      position: relative;
+      z-index: 1;
+    }
+
+    &[aria-pressed="true"] {
+      background: #1e293b;
+      color: #fff;
+    }
+  }
+
+  /* When the user lands on a deep anchor (e.g. #d-ibe) or scrolls past the top bar,
+     dock the switcher cleanly in the top-right corner so language toggling is always one click away. */
+  &.is-floating {
+    position: fixed;
+    top: 12px;
+    right: 16px;
+    z-index: 950;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.14);
+  }
+}
+
+/* Isolate reflow during language toggles & search filtering on long card lists
+   (Modern Web Guidance: interactions-in-complex-layouts) */
+.dz-person {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
+}
+
+@supports not (content-visibility: auto) {
+  .dz-person {
+    contain: layout style paint;
+  }
+}
+
+@media (max-width: 600px) {
+  .ref-topbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .ref-lang-sw button {
+    min-width: 2.4em;
+    padding: 4px 8px;
+    font-size: 12.5px;
+  }
+  .ref-lang-sw.is-floating {
+    top: auto;
+    bottom: 14px;
+    right: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ref-lang-sw button {
+    transition: none;
+  }
+}
+
+@media print {
+  .ref-lang-slot,
+  .ref-lang-sw {
+    display: none !important;
+  }
+}
+
+body.theme-bg-black {
+  .ref-lang-sw {
+    background: #1b2027;
+    border-color: #3a444f;
+
+    button {
+      color: #c7ccd4;
+      border-color: #3a444f;
+
+      &:hover {
+        background: #2a323c;
+        color: #f1f5f9;
+      }
+
+      &[aria-pressed="true"] {
+        background: #e6e8ec;
+        color: #15181d;
+      }
+    }
+
+    &.is-floating {
+      background: rgba(27, 32, 39, 0.92);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+    }
+  }
+}

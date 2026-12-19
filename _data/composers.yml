@@ -13,6 +13,8 @@ composers:
   games:
   - game: blue-jp
     title: 宝可梦 蓝
+    title_en: Pokémon Blue (JP)
+    title_ja: ポケットモンスター 青
     year: 1996
     tier: A
     role: Music
@@ -20,6 +22,8 @@ composers:
     core: true
   - game: red-green
     title: 宝可梦 红·绿
+    title_en: Pokémon Red and Green
+    title_ja: ポケットモンスター 赤・緑
     year: 1996
     tier: A
     role: Music
@@ -27,6 +31,8 @@ composers:
     core: true
   - game: red-blue
     title: 宝可梦 红·蓝（海外版）
+    title_en: Pokémon Red and Blue
+    title_ja: ポケットモンスター 赤・青（海外版）
     year: 1998
     tier: A
     role: Music
@@ -34,6 +40,8 @@ composers:
     core: true
   - game: yellow
     title: 宝可梦 皮卡丘版
+    title_en: Pokémon Yellow
+    title_ja: ポケットモンスター ピカチュウ
     year: 1998
     tier: A
     role: Music
@@ -41,6 +49,8 @@ composers:
     core: true
   - game: gold-silver
     title: 宝可梦 金·银
+    title_en: Pokémon Gold and Silver
+    title_ja: ポケットモンスター 金・銀
     year: 1999
     tier: A
     role: Music
@@ -48,6 +58,8 @@ composers:
     core: true
   - game: crystal
     title: 宝可梦 水晶版
+    title_en: Pokémon Crystal
+    title_ja: ポケットモンスター クリスタルバージョン
     year: 2000
     tier: A
     role: Music
@@ -55,6 +67,8 @@ composers:
     core: true
   - game: ruby-sapphire
     title: 宝可梦 红宝石·蓝宝石
+    title_en: Pokémon Ruby and Sapphire
+    title_ja: ポケットモンスター ルビー・サファイア
     year: 2002
     tier: A
     role: Music Composition
@@ -62,6 +76,8 @@ composers:
     core: true
   - game: emerald
     title: 宝可梦 绿宝石
+    title_en: Pokémon Emerald
+    title_ja: ポケットモンスター エメラルド
     year: 2004
     tier: A
     role: Music Composition
@@ -69,6 +85,8 @@ composers:
     core: true
   - game: firered-leafgreen
     title: 宝可梦 火红·叶绿
+    title_en: Pokémon FireRed and LeafGreen
+    title_ja: ポケットモンスター ファイアレッド・リーフグリーン
     year: 2004
     tier: A
     role: Music Composition
@@ -76,6 +94,8 @@ composers:
     core: true
   - game: diamond-pearl
     title: 宝可梦 钻石·珍珠
+    title_en: Pokémon Diamond and Pearl
+    title_ja: ポケットモンスター ダイヤモンド・パール
     year: 2006
     tier: A
     role: Music Composition
@@ -83,6 +103,8 @@ composers:
     core: true
   - game: platinum
     title: 宝可梦 白金
+    title_en: Pokémon Platinum
+    title_ja: ポケットモンスター プラチナ
     year: 2008
     tier: A
     role: Music Composition
@@ -90,6 +112,8 @@ composers:
     core: true
   - game: heartgold-soulsilver
     title: 宝可梦 心金·魂银
+    title_en: Pokémon HeartGold and SoulSilver
+    title_ja: ポケットモンスター ハートゴールド・ソウルシルバー
     year: 2009
     tier: A
     role: Music Composition
@@ -97,6 +121,8 @@ composers:
     core: true
   - game: black-white
     title: 宝可梦 黑·白
+    title_en: Pokémon Black and White
+    title_ja: ポケットモンスターブラック・ホワイト
     year: 2010
     tier: A
     role: Music · All Battle Music
@@ -104,6 +130,8 @@ composers:
     core: true
   - game: black2-white2
     title: 宝可梦 黑2·白2
+    title_en: Pokémon Black 2 and White 2
+    title_ja: ポケットモンスターブラック2・ホワイト2
     year: 2012
     tier: A
     role: Pokémon Black and White Version Music
@@ -111,6 +139,8 @@ composers:
     core: true
   - game: x-y
     title: 宝可梦 X·Y
+    title_en: Pokémon X and Y
+    title_ja: ポケットモンスター X・Y
     year: 2013
     tier: A
     role: Music
@@ -118,6 +148,8 @@ composers:
     core: true
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: A
     role: Music
@@ -125,6 +157,8 @@ composers:
     core: true
   - game: lets-go
     title: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+    title_en: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
+    title_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
     year: 2018
     tier: A
     role: Original Music
@@ -132,6 +166,8 @@ composers:
     core: true
   - game: bdsp
     title: 宝可梦 晶灿钻石·明亮珍珠
+    title_en: Pokémon Brilliant Diamond and Shining Pearl
+    title_ja: ポケットモンスター ブリリアントダイヤモンド・シャイニングパール
     year: 2021
     tier: A
     role: Music
@@ -139,6 +175,8 @@ composers:
     core: true
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: A
     role: Composers
@@ -158,6 +196,8 @@ composers:
   games:
   - game: gold-silver
     title: 宝可梦 金·银
+    title_en: Pokémon Gold and Silver
+    title_ja: ポケットモンスター 金・銀
     year: 1999
     tier: A
     role: Music
@@ -165,6 +205,8 @@ composers:
     core: true
   - game: pinball
     title: 宝可梦弹珠台
+    title_en: Pokémon Pinball
+    title_ja: ポケモンピンボール
     year: 1999
     tier: A
     role: Music
@@ -172,6 +214,8 @@ composers:
     core: false
   - game: crystal
     title: 宝可梦 水晶版
+    title_en: Pokémon Crystal
+    title_ja: ポケットモンスター クリスタルバージョン
     year: 2000
     tier: A
     role: Music
@@ -179,6 +223,8 @@ composers:
     core: true
   - game: ruby-sapphire
     title: 宝可梦 红宝石·蓝宝石
+    title_en: Pokémon Ruby and Sapphire
+    title_ja: ポケットモンスター ルビー・サファイア
     year: 2002
     tier: A
     role: Music Composition
@@ -186,6 +232,8 @@ composers:
     core: true
   - game: emerald
     title: 宝可梦 绿宝石
+    title_en: Pokémon Emerald
+    title_ja: ポケットモンスター エメラルド
     year: 2004
     tier: A
     role: Music Composition
@@ -193,6 +241,8 @@ composers:
     core: true
   - game: firered-leafgreen
     title: 宝可梦 火红·叶绿
+    title_en: Pokémon FireRed and LeafGreen
+    title_ja: ポケットモンスター ファイアレッド・リーフグリーン
     year: 2004
     tier: A
     role: Music Composition
@@ -200,6 +250,8 @@ composers:
     core: true
   - game: diamond-pearl
     title: 宝可梦 钻石·珍珠
+    title_en: Pokémon Diamond and Pearl
+    title_ja: ポケットモンスター ダイヤモンド・パール
     year: 2006
     tier: A
     role: Music Leader
@@ -207,6 +259,8 @@ composers:
     core: true
   - game: platinum
     title: 宝可梦 白金
+    title_en: Pokémon Platinum
+    title_ja: ポケットモンスター プラチナ
     year: 2008
     tier: A
     role: Music Composition
@@ -214,6 +268,8 @@ composers:
     core: true
   - game: heartgold-soulsilver
     title: 宝可梦 心金·魂银
+    title_en: Pokémon HeartGold and SoulSilver
+    title_ja: ポケットモンスター ハートゴールド・ソウルシルバー
     year: 2009
     tier: A
     role: Music Leader · Music Composition
@@ -221,6 +277,8 @@ composers:
     core: true
   - game: black-white
     title: 宝可梦 黑·白
+    title_en: Pokémon Black and White
+    title_ja: ポケットモンスターブラック・ホワイト
     year: 2010
     tier: A
     role: Music · Music--Opelucid City, Anville Town, Village Bridge, and More
@@ -228,6 +286,8 @@ composers:
     core: true
   - game: black2-white2
     title: 宝可梦 黑2·白2
+    title_en: Pokémon Black 2 and White 2
+    title_ja: ポケットモンスターブラック2・ホワイト2
     year: 2012
     tier: A
     role: Music · Music--Humilau City, Route 23 and more music
@@ -235,6 +295,8 @@ composers:
     core: true
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: A
     role: Music
@@ -242,6 +304,8 @@ composers:
     core: true
   - game: legends-arceus
     title: 宝可梦传说 阿尔宙斯
+    title_en: 'Pokémon Legends: Arceus'
+    title_ja: Pokémon LEGENDS アルセウス
     year: 2022
     tier: A
     role: Composers
@@ -249,6 +313,8 @@ composers:
     core: true
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: A
     role: Composers
@@ -256,6 +322,8 @@ composers:
     core: true
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: A
     role: Composers
@@ -275,6 +343,8 @@ composers:
   games:
   - game: emerald
     title: 宝可梦 绿宝石
+    title_en: Pokémon Emerald
+    title_ja: ポケットモンスター エメラルド
     year: 2004
     tier: A
     role: Music Composition
@@ -282,6 +352,8 @@ composers:
     core: true
   - game: diamond-pearl
     title: 宝可梦 钻石·珍珠
+    title_en: Pokémon Diamond and Pearl
+    title_ja: ポケットモンスター ダイヤモンド・パール
     year: 2006
     tier: A
     role: Music Composition
@@ -289,6 +361,8 @@ composers:
     core: true
   - game: platinum
     title: 宝可梦 白金
+    title_en: Pokémon Platinum
+    title_ja: ポケットモンスター プラチナ
     year: 2008
     tier: A
     role: Music Composition
@@ -296,6 +370,8 @@ composers:
     core: true
   - game: heartgold-soulsilver
     title: 宝可梦 心金·魂银
+    title_en: Pokémon HeartGold and SoulSilver
+    title_ja: ポケットモンスター ハートゴールド・ソウルシルバー
     year: 2009
     tier: A
     role: Music Composition
@@ -303,6 +379,8 @@ composers:
     core: true
   - game: black-white
     title: 宝可梦 黑·白
+    title_en: Pokémon Black and White
+    title_ja: ポケットモンスターブラック・ホワイト
     year: 2010
     tier: A
     role: Music · Music--Bicycle, Poké Transfer Lab, Lacunosa Town, and More
@@ -310,6 +388,8 @@ composers:
     core: true
   - game: black2-white2
     title: 宝可梦 黑2·白2
+    title_en: Pokémon Black 2 and White 2
+    title_ja: ポケットモンスターブラック2・ホワイト2
     year: 2012
     tier: A
     role: Music · Music--Route 19, Join Avenue and more music
@@ -317,6 +397,8 @@ composers:
     core: true
   - game: x-y
     title: 宝可梦 X·Y
+    title_en: Pokémon X and Y
+    title_ja: ポケットモンスター X・Y
     year: 2013
     tier: A
     role: Music
@@ -324,6 +406,8 @@ composers:
     core: true
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: A
     role: Music
@@ -331,6 +415,8 @@ composers:
     core: true
   - game: legends-arceus
     title: 宝可梦传说 阿尔宙斯
+    title_en: 'Pokémon Legends: Arceus'
+    title_ja: Pokémon LEGENDS アルセウス
     year: 2022
     tier: A
     role: Composers
@@ -338,6 +424,8 @@ composers:
     core: true
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: A
     role: Composers
@@ -345,6 +433,8 @@ composers:
     core: true
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: A
     role: Composers
@@ -352,6 +442,8 @@ composers:
     core: true
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: A
     role: Composers
@@ -371,6 +463,8 @@ composers:
   games:
   - game: heartgold-soulsilver
     title: 宝可梦 心金·魂银
+    title_en: Pokémon HeartGold and SoulSilver
+    title_ja: ポケットモンスター ハートゴールド・ソウルシルバー
     year: 2009
     tier: A
     role: Music Composition
@@ -378,6 +472,8 @@ composers:
     core: true
   - game: black-white
     title: 宝可梦 黑·白
+    title_en: Pokémon Black and White
+    title_ja: ポケットモンスターブラック・ホワイト
     year: 2010
     tier: A
     role: Music · Music--Entralink, Route 10, Ending Theme, and More
@@ -385,6 +481,8 @@ composers:
     core: true
   - game: black2-white2
     title: 宝可梦 黑2·白2
+    title_en: Pokémon Black 2 and White 2
+    title_ja: ポケットモンスターブラック2・ホワイト2
     year: 2012
     tier: A
     role: Pokémon Black and White Version Music
@@ -392,6 +490,8 @@ composers:
     core: true
   - game: x-y
     title: 宝可梦 X·Y
+    title_en: Pokémon X and Y
+    title_ja: ポケットモンスター X・Y
     year: 2013
     tier: A
     role: Music
@@ -399,6 +499,8 @@ composers:
     core: true
   - game: oras
     title: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+    title_en: Pokémon Omega Ruby and Alpha Sapphire
+    title_ja: ポケットモンスター オメガルビー・アルファサファイア
     year: 2014
     tier: A
     role: Music
@@ -406,6 +508,8 @@ composers:
     core: true
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Guest Music Composer
@@ -413,6 +517,8 @@ composers:
     core: false
   - game: duel
     title: 宝可梦战棋大师
+    title_en: Pokémon Duel
+    title_ja: ポケモンコマスター
     year: 2016
     tier: A
     role: Music Composer
@@ -420,6 +526,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Guest Music Compose
@@ -427,6 +535,8 @@ composers:
     core: false
   - game: lets-go
     title: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+    title_en: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
+    title_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
     year: 2018
     tier: A
     role: Music
@@ -434,6 +544,8 @@ composers:
     core: true
   - game: bdsp
     title: 宝可梦 晶灿钻石·明亮珍珠
+    title_en: Pokémon Brilliant Diamond and Shining Pearl
+    title_ja: ポケットモンスター ブリリアントダイヤモンド・シャイニングパール
     year: 2021
     tier: A
     role: Music
@@ -441,6 +553,8 @@ composers:
     core: true
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: A
     role: Composers
@@ -460,6 +574,8 @@ composers:
   games:
   - game: black-white
     title: 宝可梦 黑·白
+    title_en: Pokémon Black and White
+    title_ja: ポケットモンスターブラック・ホワイト
     year: 2010
     tier: A
     role: Music
@@ -467,6 +583,8 @@ composers:
     core: true
   - game: black2-white2
     title: 宝可梦 黑2·白2
+    title_en: Pokémon Black 2 and White 2
+    title_ja: ポケットモンスターブラック2・ホワイト2
     year: 2012
     tier: A
     role: Pokémon Black and White Version Music
@@ -474,6 +592,8 @@ composers:
     core: true
   - game: x-y
     title: 宝可梦 X·Y
+    title_en: Pokémon X and Y
+    title_ja: ポケットモンスター X・Y
     year: 2013
     tier: A
     role: Music
@@ -481,6 +601,8 @@ composers:
     core: true
   - game: oras
     title: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+    title_en: Pokémon Omega Ruby and Alpha Sapphire
+    title_ja: ポケットモンスター オメガルビー・アルファサファイア
     year: 2014
     tier: A
     role: Music
@@ -488,6 +610,8 @@ composers:
     core: true
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: A
     role: Music
@@ -495,6 +619,8 @@ composers:
     core: true
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: A
     role: Composers
@@ -502,6 +628,8 @@ composers:
     core: true
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: A
     role: Composers
@@ -509,6 +637,8 @@ composers:
     core: true
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: A
     role: Composers
@@ -528,6 +658,8 @@ composers:
   games:
   - game: heartgold-soulsilver
     title: 宝可梦 心金·魂银
+    title_en: Pokémon HeartGold and SoulSilver
+    title_ja: ポケットモンスター ハートゴールド・ソウルシルバー
     year: 2009
     tier: A
     role: Music Composition
@@ -535,6 +667,8 @@ composers:
     core: true
   - game: pokepark-2
     title: 宝可公园2 ～Beyond the World～
+    title_en: PokéPark 2
+    title_ja: ポケパーク2 〜Beyond the World〜
     year: 2011
     tier: A
     role: Music
@@ -542,6 +676,8 @@ composers:
     core: false
   - game: detective-pikachu
     title: 名侦探皮卡丘
+    title_en: Detective Pikachu
+    title_ja: 名探偵ピカチュウ
     year: 2016
     tier: A
     role: Music
@@ -549,6 +685,8 @@ composers:
     core: false
   - game: detective-pikachu-birth-of-a-new-duo
     title: 名侦探皮卡丘 ～新搭档诞生～
+    title_en: Detective Pikachu – Birth of a New Duo
+    title_ja: 名探偵ピカチュウ 〜新コンビ誕生〜
     year: 2016
     tier: A
     role: Music
@@ -556,6 +694,8 @@ composers:
     core: false
   - game: detective-pikachu-returns
     title: 名侦探皮卡丘 闪电回归
+    title_en: Detective Pikachu Returns
+    title_ja: 帰ってきた 名探偵ピカチュウ
     year: 2023
     tier: A
     role: Music
@@ -563,6 +703,8 @@ composers:
     core: false
   - game: trading-card-game-pocket
     title: 宝可梦集换式卡牌游戏 Pocket
+    title_en: Pokémon Trading Card Game Pocket
+    title_ja: Pokémon Trading Card Game Pocket
     year: 2024
     tier: A
     role: Music
@@ -581,6 +723,8 @@ composers:
   games:
   - game: colosseum
     title: 宝可梦圆形竞技场
+    title_en: Pokémon Colosseum
+    title_ja: ポケモンコロシアム
     year: 2003
     tier: A
     role: Music Director
@@ -588,6 +732,8 @@ composers:
     core: false
   - game: trozei
     title: 宝可梦益智方块
+    title_en: Pokémon Trozei!
+    title_ja: ポケモントローゼ
     year: 2005
     tier: A
     role: Music Director
@@ -595,6 +741,8 @@ composers:
     core: false
   - game: xd
     title: 宝可梦XD 暗之旋风 黑暗洛奇亚
+    title_en: Pokémon XD
+    title_ja: ポケモンXD 闇の旋風ダーク・ルギア
     year: 2005
     tier: A
     role: Music Director
@@ -602,6 +750,8 @@ composers:
     core: false
   - game: battle-revolution
     title: 宝可梦对战革命
+    title_en: Pokémon Battle Revolution
+    title_ja: ポケモンバトルレボリューション
     year: 2006
     tier: A
     role: Music Director
@@ -609,6 +759,8 @@ composers:
     core: false
   - game: battle-trozei
     title: 宝可梦战斗益智方块
+    title_en: Pokémon Battle Trozei
+    title_ja: ポケモンバトルトローゼ
     year: 2014
     tier: A
     role: Music
@@ -627,6 +779,8 @@ composers:
   games:
   - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
     title: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness'
+    title_ja: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊
     year: 2007
     tier: A
     role: Composition & SE
@@ -634,6 +788,8 @@ composers:
     core: false
   - game: mystery-dungeon-explorers-of-sky
     title: 宝可梦不可思议迷宫 空之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Sky'
+    title_ja: ポケモン不思議のダンジョン 空の探検隊
     year: 2009
     tier: A
     role: Composition & SE
@@ -641,6 +797,8 @@ composers:
     core: false
   - game: mystery-dungeon-gates-to-infinity
     title: 宝可梦不可思议迷宫 极大之门与无限迷宫
+    title_en: 'Pokémon Mystery Dungeon: Gates to Infinity'
+    title_ja: ポケモン不思議のダンジョン 〜マグナゲートと∞迷宮〜
     year: 2012
     tier: A
     role: Music composition
@@ -648,6 +806,8 @@ composers:
     core: false
   - game: super-mystery-dungeon
     title: 宝可梦超级不可思议迷宫
+    title_en: Pokémon Super Mystery Dungeon
+    title_ja: ポケモン超不思議のダンジョン
     year: 2015
     tier: A
     role: Music Composition
@@ -655,6 +815,8 @@ composers:
     core: false
   - game: mystery-dungeon-rescue-team-dx
     title: 宝可梦不可思议迷宫 救助队DX
+    title_en: 'Pokémon Mystery Dungeon: Rescue Team DX'
+    title_ja: ポケモン不思議のダンジョン 救助隊DX
     year: 2020
     tier: A
     role: Music Arrangement & Composition
@@ -671,6 +833,8 @@ composers:
   games:
   - game: mystery-dungeon-red-rescue-team-and-blue-rescue-team
     title: 宝可梦不可思议迷宫
+    title_en: 'Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team'
+    title_ja: ポケモン不思議のダンジョン 青の救助隊・赤の救助隊
     year: 2005
     tier: A
     role: Music
@@ -678,6 +842,8 @@ composers:
     core: false
   - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
     title: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness'
+    title_ja: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊
     year: 2007
     tier: A
     role: Composition & SE
@@ -685,6 +851,8 @@ composers:
     core: false
   - game: mystery-dungeon-explorers-of-sky
     title: 宝可梦不可思议迷宫 空之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Sky'
+    title_ja: ポケモン不思議のダンジョン 空の探検隊
     year: 2009
     tier: A
     role: Composition & SE
@@ -692,6 +860,8 @@ composers:
     core: false
   - game: mystery-dungeon-rescue-team-dx
     title: 宝可梦不可思议迷宫 救助队DX
+    title_en: 'Pokémon Mystery Dungeon: Rescue Team DX'
+    title_ja: ポケモン不思議のダンジョン 救助隊DX
     year: 2020
     tier: A
     role: Original Music Composition
@@ -708,6 +878,8 @@ composers:
   games:
   - game: legends-arceus
     title: 宝可梦传说 阿尔宙斯
+    title_en: 'Pokémon Legends: Arceus'
+    title_ja: Pokémon LEGENDS アルセウス
     year: 2022
     tier: A
     role: Composers
@@ -715,6 +887,8 @@ composers:
     core: true
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: A
     role: Composers
@@ -722,6 +896,8 @@ composers:
     core: true
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: A
     role: Composers
@@ -729,6 +905,8 @@ composers:
     core: true
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: A
     role: Composers
@@ -746,6 +924,8 @@ composers:
   games:
   - game: stadium-japanese
     title: 宝可梦竞技场（1998 日版）
+    title_en: Pokémon Stadium (Japanese)
+    title_ja: ポケモンスタジアム
     year: 1998
     tier: A
     role: Music
@@ -753,6 +933,8 @@ composers:
     core: false
   - game: stadium
     title: 宝可梦竞技场
+    title_en: Pokémon Stadium
+    title_ja: ポケモンスタジアム2
     year: 1999
     tier: A
     role: Sound Composers
@@ -760,6 +942,8 @@ composers:
     core: false
   - game: box
     title: 宝可梦盒子 红宝石·蓝宝石
+    title_en: Pokémon Box Ruby & Sapphire
+    title_ja: ポケモンボックス ルビー&サファイア
     year: 2003
     tier: A
     role: Sound Arrangement
@@ -777,6 +961,8 @@ composers:
   games:
   - game: crystal
     title: 宝可梦 水晶版
+    title_en: Pokémon Crystal
+    title_ja: ポケットモンスター クリスタルバージョン
     year: 2000
     tier: A
     role: Music
@@ -784,6 +970,8 @@ composers:
     core: true
   - game: ruby-sapphire
     title: 宝可梦 红宝石·蓝宝石
+    title_en: Pokémon Ruby and Sapphire
+    title_ja: ポケットモンスター ルビー・サファイア
     year: 2002
     tier: A
     role: Music Composition
@@ -791,6 +979,8 @@ composers:
     core: true
   - game: emerald
     title: 宝可梦 绿宝石
+    title_en: Pokémon Emerald
+    title_ja: ポケットモンスター エメラルド
     year: 2004
     tier: A
     role: Music Composition
@@ -809,6 +999,8 @@ composers:
   games:
   - game: pokepark-wii
     title: 宝可公园Wii 皮卡丘的大冒险
+    title_en: PokéPark Wii
+    title_ja: ポケパークWii 〜ピカチュウの大冒険〜
     year: 2009
     tier: A
     role: Music
@@ -816,6 +1008,8 @@ composers:
     core: false
   - game: ranger-guardian-signs
     title: 宝可梦巡护员 光的轨迹
+    title_en: 'Pokémon Ranger: Guardian Signs'
+    title_ja: ポケモンレンジャー 光の軌跡
     year: 2010
     tier: A
     role: Music
@@ -823,6 +1017,8 @@ composers:
     core: false
   - game: pokepark-2
     title: 宝可公园2 ～Beyond the World～
+    title_en: PokéPark 2
+    title_ja: ポケパーク2 〜Beyond the World〜
     year: 2011
     tier: A
     role: Music
@@ -839,6 +1035,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Lead Music Composer
@@ -846,6 +1044,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Lead Music Compose
@@ -853,6 +1053,8 @@ composers:
     core: false
   - game: new-pokemon-snap
     title: New 宝可梦随乐拍
+    title_en: New Pokémon Snap
+    title_ja: New ポケモンスナップ
     year: 2021
     tier: A
     role: Lead Music Composer
@@ -869,6 +1071,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Music Composers
@@ -876,6 +1080,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Music Compose
@@ -883,6 +1089,8 @@ composers:
     core: false
   - game: new-pokemon-snap
     title: New 宝可梦随乐拍
+    title_en: New Pokémon Snap
+    title_ja: New ポケモンスナップ
     year: 2021
     tier: A
     role: Sound Design & Music Composers
@@ -899,6 +1107,8 @@ composers:
   games:
   - game: trading-card-game
     title: 宝可梦卡牌GB
+    title_en: Pokémon Trading Card Game
+    title_ja: ポケモンカードGB
     year: 1998
     tier: A
     role: Music
@@ -906,6 +1116,8 @@ composers:
     core: false
   - game: trading-card-game-2-the-invasion-of-team-gr
     title: 宝可梦卡牌GB2 GR团登场！
+    title_en: 'Pokémon Trading Card Game 2: The Invasion of Team GR!'
+    title_ja: ポケモンカードGB2
     year: 2001
     tier: A
     role: Music
@@ -923,6 +1135,8 @@ composers:
   games:
   - game: stadium
     title: 宝可梦竞技场
+    title_en: Pokémon Stadium
+    title_ja: ポケモンスタジアム2
     year: 1999
     tier: A
     role: Sound Composers
@@ -930,6 +1144,8 @@ composers:
     core: false
   - game: stadium-2
     title: 宝可梦竞技场 金银
+    title_en: Pokémon Stadium 2
+    title_ja: ポケモンスタジアム金銀
     year: 2000
     tier: A
     role: Sound Composer
@@ -947,6 +1163,8 @@ composers:
   games:
   - game: mystery-dungeon-red-rescue-team-and-blue-rescue-team
     title: 宝可梦不可思议迷宫
+    title_en: 'Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team'
+    title_ja: ポケモン不思議のダンジョン 青の救助隊・赤の救助隊
     year: 2005
     tier: A
     role: Music
@@ -954,6 +1172,8 @@ composers:
     core: false
   - game: mystery-dungeon-rescue-team-dx
     title: 宝可梦不可思议迷宫 救助队DX
+    title_en: 'Pokémon Mystery Dungeon: Rescue Team DX'
+    title_ja: ポケモン不思議のダンジョン 救助隊DX
     year: 2020
     tier: A
     role: Original Music Composition
@@ -970,6 +1190,8 @@ composers:
   games:
   - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
     title: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness'
+    title_ja: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊
     year: 2007
     tier: A
     role: Composition & SE
@@ -977,6 +1199,8 @@ composers:
     core: false
   - game: mystery-dungeon-explorers-of-sky
     title: 宝可梦不可思议迷宫 空之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Sky'
+    title_ja: ポケモン不思議のダンジョン 空の探検隊
     year: 2009
     tier: A
     role: Composition & SE
@@ -993,6 +1217,8 @@ composers:
   games:
   - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
     title: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness'
+    title_ja: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊
     year: 2007
     tier: A
     role: Composition & SE
@@ -1000,6 +1226,8 @@ composers:
     core: false
   - game: mystery-dungeon-explorers-of-sky
     title: 宝可梦不可思议迷宫 空之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Sky'
+    title_ja: ポケモン不思議のダンジョン 空の探検隊
     year: 2009
     tier: A
     role: Composition & SE
@@ -1016,6 +1244,8 @@ composers:
   games:
   - game: pokepark-wii
     title: 宝可公园Wii 皮卡丘的大冒险
+    title_en: PokéPark Wii
+    title_ja: ポケパークWii 〜ピカチュウの大冒険〜
     year: 2009
     tier: A
     role: Music
@@ -1023,6 +1253,8 @@ composers:
     core: false
   - game: pokepark-2
     title: 宝可公园2 ～Beyond the World～
+    title_en: PokéPark 2
+    title_ja: ポケパーク2 〜Beyond the World〜
     year: 2011
     tier: A
     role: Music
@@ -1039,6 +1271,8 @@ composers:
   games:
   - game: mystery-dungeon-gates-to-infinity
     title: 宝可梦不可思议迷宫 极大之门与无限迷宫
+    title_en: 'Pokémon Mystery Dungeon: Gates to Infinity'
+    title_ja: ポケモン不思議のダンジョン 〜マグナゲートと∞迷宮〜
     year: 2012
     tier: A
     role: Music composition
@@ -1046,6 +1280,8 @@ composers:
     core: false
   - game: super-mystery-dungeon
     title: 宝可梦超级不可思议迷宫
+    title_en: Pokémon Super Mystery Dungeon
+    title_ja: ポケモン超不思議のダンジョン
     year: 2015
     tier: A
     role: Music Composition
@@ -1056,12 +1292,14 @@ composers:
   first: 2012
   last: 2015
 - id: hideaki-kuroda
-  name: 黒田英明
+  name: 黑田英明
   en: Hideaki Kuroda
   credits_key: hideaki kuroda
   games:
   - game: oras
     title: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+    title_en: Pokémon Omega Ruby and Alpha Sapphire
+    title_ja: ポケットモンスター オメガルビー・アルファサファイア
     year: 2014
     tier: A
     role: Music
@@ -1069,6 +1307,8 @@ composers:
     core: true
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: A
     role: Music
@@ -1087,6 +1327,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Music Composers
@@ -1094,6 +1336,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Music Compose
@@ -1110,6 +1354,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Music Composers
@@ -1117,6 +1363,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Music Compose
@@ -1133,6 +1381,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Music Composers
@@ -1140,6 +1390,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Music Compose
@@ -1156,6 +1408,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Music Composers
@@ -1163,6 +1417,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Music Compose
@@ -1179,6 +1435,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Music Composers
@@ -1186,6 +1444,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Music Compose
@@ -1202,6 +1462,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Music Composers
@@ -1209,6 +1471,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: A
     role: Music Compose
@@ -1225,6 +1489,8 @@ composers:
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: A
     role: Composers
@@ -1232,6 +1498,8 @@ composers:
     core: true
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: A
     role: Composers
@@ -1249,6 +1517,8 @@ composers:
   games:
   - game: stadium-japanese
     title: 宝可梦竞技场（1998 日版）
+    title_en: Pokémon Stadium (Japanese)
+    title_ja: ポケモンスタジアム
     year: 1998
     tier: A
     role: Music
@@ -1266,6 +1536,8 @@ composers:
   games:
   - game: picross-gbc
     title: 宝可梦绘图方块（GBC，未发售）
+    title_en: Pokémon Picross (GBC)
+    title_ja: ポケモンピクロス（GBC・未発売）
     year: 1999
     tier: A
     role: Sound Composer
@@ -1282,6 +1554,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1298,6 +1572,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Music Producer
@@ -1314,6 +1590,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1330,6 +1608,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1346,6 +1626,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1362,6 +1644,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1378,6 +1662,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1394,6 +1680,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1410,6 +1698,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1426,6 +1716,8 @@ composers:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: A
     role: Original Musical Score
@@ -1442,6 +1734,8 @@ composers:
   games:
   - game: pinball-ruby-sapphire
     title: 宝可梦弹珠台 红宝石·蓝宝石
+    title_en: 'Pokémon Pinball: Ruby & Sapphire'
+    title_ja: ポケモンピンボール ルビー&サファイア
     year: 2003
     tier: A
     role: Sound Composition
@@ -1458,6 +1752,8 @@ composers:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: A
     role: Composed By · Music Producer
@@ -1477,6 +1773,8 @@ composers:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: A
     role: Music
@@ -1493,6 +1791,8 @@ composers:
   games:
   - game: pinball-ruby-sapphire
     title: 宝可梦弹珠台 红宝石·蓝宝石
+    title_en: 'Pokémon Pinball: Ruby & Sapphire'
+    title_ja: ポケモンピンボール ルビー&サファイア
     year: 2003
     tier: A
     role: Sound Composition
@@ -1509,6 +1809,8 @@ composers:
   games:
   - game: box
     title: 宝可梦盒子 红宝石·蓝宝石
+    title_en: Pokémon Box Ruby & Sapphire
+    title_ja: ポケモンボックス ルビー&サファイア
     year: 2003
     tier: A
     role: Sound Arrangement
@@ -1525,6 +1827,8 @@ composers:
   games:
   - game: masters-arena
     title: 宝可梦大师竞技场
+    title_en: Pokémon Masters Arena
+    title_ja: Pokémon Masters Arena
     year: 2004
     tier: A
     role: Music
@@ -1541,6 +1845,8 @@ composers:
   games:
   - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
     title: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness'
+    title_ja: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊
     year: 2007
     tier: A
     role: Composition & SE
@@ -1557,6 +1863,8 @@ composers:
   games:
   - game: platinum
     title: 宝可梦 白金
+    title_en: Pokémon Platinum
+    title_ja: ポケットモンスター プラチナ
     year: 2008
     tier: A
     role: Music Composition
@@ -1575,6 +1883,8 @@ composers:
   games:
   - game: pokepark-wii
     title: 宝可公园Wii 皮卡丘的大冒险
+    title_en: PokéPark Wii
+    title_ja: ポケパークWii 〜ピカチュウの大冒険〜
     year: 2009
     tier: A
     role: Music
@@ -1591,6 +1901,8 @@ composers:
   games:
   - game: mystery-dungeon-explorers-of-sky
     title: 宝可梦不可思议迷宫 空之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Sky'
+    title_ja: ポケモン不思議のダンジョン 空の探検隊
     year: 2009
     tier: A
     role: Composition & SE
@@ -1607,6 +1919,8 @@ composers:
   games:
   - game: ranger-guardian-signs
     title: 宝可梦巡护员 光的轨迹
+    title_en: 'Pokémon Ranger: Guardian Signs'
+    title_ja: ポケモンレンジャー 光の軌跡
     year: 2010
     tier: A
     role: Music
@@ -1623,6 +1937,8 @@ composers:
   games:
   - game: ranger-guardian-signs
     title: 宝可梦巡护员 光的轨迹
+    title_en: 'Pokémon Ranger: Guardian Signs'
+    title_ja: ポケモンレンジャー 光の軌跡
     year: 2010
     tier: A
     role: Music
@@ -1639,6 +1955,8 @@ composers:
   games:
   - game: learn-with-pokemon-typing-adventure
     title: 宝可梦打字DS
+    title_en: 'Learn with Pokémon: Typing Adventure'
+    title_ja: バトル&ゲット! ポケモンタイピングDS
     year: 2011
     tier: A
     role: Music Director · Music Composition
@@ -1655,6 +1973,8 @@ composers:
   games:
   - game: learn-with-pokemon-typing-adventure
     title: 宝可梦打字DS
+    title_en: 'Learn with Pokémon: Typing Adventure'
+    title_ja: バトル&ゲット! ポケモンタイピングDS
     year: 2011
     tier: A
     role: Music Composition
@@ -1671,6 +1991,8 @@ composers:
   games:
   - game: learn-with-pokemon-typing-adventure
     title: 宝可梦打字DS
+    title_en: 'Learn with Pokémon: Typing Adventure'
+    title_ja: バトル&ゲット! ポケモンタイピングDS
     year: 2011
     tier: A
     role: Voice CompositionJP
@@ -1687,6 +2009,8 @@ composers:
   games:
   - game: learn-with-pokemon-typing-adventure
     title: 宝可梦打字DS
+    title_en: 'Learn with Pokémon: Typing Adventure'
+    title_ja: バトル&ゲット! ポケモンタイピングDS
     year: 2011
     tier: A
     role: Music Composition
@@ -1703,6 +2027,8 @@ composers:
   games:
   - game: art-academy
     title: 宝可梦美术学院
+    title_en: Pokémon Art Academy
+    title_ja: ポケモンアートアカデミー
     year: 2014
     tier: A
     role: Music
@@ -1719,6 +2045,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: A
     role: Music Composers
@@ -1735,6 +2063,8 @@ composers:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: B
     role: Flute, Fretless Bass, Gut Guitar
@@ -1742,6 +2072,8 @@ composers:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: B
     role: Flute, Fretless Bass, Gut Guitar
@@ -1749,6 +2081,8 @@ composers:
     core: false
   - game: new-pokemon-snap
     title: New 宝可梦随乐拍
+    title_en: New Pokémon Snap
+    title_ja: New ポケモンスナップ
     year: 2021
     tier: A
     role: Music Composers
@@ -1765,6 +2099,8 @@ composers:
   games:
   - game: super-mystery-dungeon
     title: 宝可梦超级不可思议迷宫
+    title_en: Pokémon Super Mystery Dungeon
+    title_ja: ポケモン超不思議のダンジョン
     year: 2015
     tier: A
     role: Music Composition
@@ -1781,6 +2117,8 @@ composers:
   games:
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: A
     role: Music
@@ -1788,6 +2126,8 @@ composers:
     core: true
   - game: usum
     title: 宝可梦 究极之日·究极之月
+    title_en: Pokémon Ultra Sun and Ultra Moon
+    title_ja: ポケットモンスター ウルトラサン・ウルトラムーン
     year: 2017
     tier: B
     role: Guitar
@@ -1806,6 +2146,8 @@ composers:
   games:
   - game: new-pokemon-snap
     title: New 宝可梦随乐拍
+    title_en: New Pokémon Snap
+    title_ja: New ポケモンスナップ
     year: 2021
     tier: A
     role: Music Composers
@@ -1822,6 +2164,8 @@ composers:
   games:
   - game: new-pokemon-snap
     title: New 宝可梦随乐拍
+    title_en: New Pokémon Snap
+    title_ja: New ポケモンスナップ
     year: 2021
     tier: A
     role: Sound Design & Music Composers
@@ -1839,6 +2183,8 @@ composers:
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: A
     role: Composers
@@ -1857,6 +2203,8 @@ composers:
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: A
     role: Main Theme Arrangement
@@ -1874,6 +2222,8 @@ composers:
   games:
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: A
     role: Composers
@@ -1891,6 +2241,8 @@ composers:
   games:
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: A
     role: Composers
@@ -1908,6 +2260,8 @@ composers:
   games:
   - game: trading-card-game-pocket
     title: 宝可梦集换式卡牌游戏 Pocket
+    title_en: Pokémon Trading Card Game Pocket
+    title_ja: Pokémon Trading Card Game Pocket
     year: 2024
     tier: A
     role: Music
@@ -1924,6 +2278,8 @@ composers:
   games:
   - game: trading-card-game-pocket
     title: 宝可梦集换式卡牌游戏 Pocket
+    title_en: Pokémon Trading Card Game Pocket
+    title_ja: Pokémon Trading Card Game Pocket
     year: 2024
     tier: A
     role: Composer/Sound Designer
@@ -1940,6 +2296,8 @@ composers:
   games:
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: A
     role: Composers
@@ -1957,6 +2315,8 @@ composers:
   games:
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: A
     role: Composers
@@ -1974,6 +2334,8 @@ composers:
   games:
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: A
     role: Composers
@@ -1991,6 +2353,8 @@ composers:
   games:
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: A
     role: Composers
@@ -2008,6 +2372,8 @@ composers:
   games:
   - game: pokopia
     title: Pokémon Pokopia
+    title_en: Pokémon Pokopia
+    title_ja: ぽこ あ ポケモン
     year: 2026
     tier: A
     role: Sound Director & Composer
@@ -2024,6 +2390,8 @@ composers:
   games:
   - game: pokopia
     title: Pokémon Pokopia
+    title_en: Pokémon Pokopia
+    title_ja: ぽこ あ ポケモン
     year: 2026
     tier: A
     role: Sound Design & Composer
@@ -2041,6 +2409,8 @@ others:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: B
     role: Mastering Engineer
@@ -2048,6 +2418,8 @@ others:
     core: false
   - game: duel
     title: 宝可梦战棋大师
+    title_en: Pokémon Duel
+    title_ja: ポケモンコマスター
     year: 2016
     tier: B
     role: Mixing Engineer
@@ -2055,6 +2427,8 @@ others:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: B
     role: Mastering Engineering
@@ -2062,6 +2436,8 @@ others:
     core: false
   - game: lets-go
     title: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+    title_en: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
+    title_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
     year: 2018
     tier: B
     role: Mixing Engineer
@@ -2069,6 +2445,8 @@ others:
     core: true
   - game: bdsp
     title: 宝可梦 晶灿钻石·明亮珍珠
+    title_en: Pokémon Brilliant Diamond and Shining Pearl
+    title_ja: ポケットモンスター ブリリアントダイヤモンド・シャイニングパール
     year: 2021
     tier: B
     role: Mixing Engineer
@@ -2076,6 +2454,8 @@ others:
     core: true
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: B
     role: ”Kiseki” Sound Recording Engineer
@@ -2092,6 +2472,8 @@ others:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: B
     role: Acoustic & Electric Guitar, Mandolin
@@ -2099,6 +2481,8 @@ others:
     core: false
   - game: duel
     title: 宝可梦战棋大师
+    title_en: Pokémon Duel
+    title_ja: ポケモンコマスター
     year: 2016
     tier: B
     role: Acoustic & Electric Guitar Player
@@ -2106,6 +2490,8 @@ others:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: B
     role: Acoustic & Electric Guitar, Mandolin
@@ -2113,6 +2499,8 @@ others:
     core: false
   - game: lets-go
     title: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+    title_en: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
+    title_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
     year: 2018
     tier: B
     role: Guitar
@@ -2120,6 +2508,8 @@ others:
     core: true
   - game: bdsp
     title: 宝可梦 晶灿钻石·明亮珍珠
+    title_en: Pokémon Brilliant Diamond and Shining Pearl
+    title_ja: ポケットモンスター ブリリアントダイヤモンド・シャイニングパール
     year: 2021
     tier: B
     role: Guitar
@@ -2136,6 +2526,8 @@ others:
   games:
   - game: trading-card-game
     title: 宝可梦卡牌GB
+    title_en: Pokémon Trading Card Game
+    title_ja: ポケモンカードGB
     year: 1998
     tier: B
     role: Mastering
@@ -2143,6 +2535,8 @@ others:
     core: false
   - game: trading-card-game-2-the-invasion-of-team-gr
     title: 宝可梦卡牌GB2 GR团登场！
+    title_en: 'Pokémon Trading Card Game 2: The Invasion of Team GR!'
+    title_ja: ポケモンカードGB2
     year: 2001
     tier: B
     role: Mastering
@@ -2159,6 +2553,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Sound Recording Director
@@ -2166,6 +2562,8 @@ others:
     core: false
   - game: detective-pikachu-birth-of-a-new-duo
     title: 名侦探皮卡丘 ～新搭档诞生～
+    title_en: Detective Pikachu – Birth of a New Duo
+    title_ja: 名探偵ピカチュウ 〜新コンビ誕生〜
     year: 2016
     tier: B
     role: Sound Recording Director
@@ -2184,6 +2582,8 @@ others:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: B
     role: Violin
@@ -2191,6 +2591,8 @@ others:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: B
     role: Violin
@@ -2207,6 +2609,8 @@ others:
   games:
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     tier: B
     role: Mastering Engineer
@@ -2214,6 +2618,8 @@ others:
     core: false
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     tier: B
     role: Mastering Engineering
@@ -2230,6 +2636,8 @@ others:
   games:
   - game: detective-pikachu
     title: 名侦探皮卡丘
+    title_en: Detective Pikachu
+    title_ja: 名探偵ピカチュウ
     year: 2016
     tier: B
     role: Sound Recording
@@ -2237,6 +2645,8 @@ others:
     core: false
   - game: detective-pikachu-birth-of-a-new-duo
     title: 名侦探皮卡丘 ～新搭档诞生～
+    title_en: Detective Pikachu – Birth of a New Duo
+    title_ja: 名探偵ピカチュウ 〜新コンビ誕生〜
     year: 2016
     tier: B
     role: Sound Recording
@@ -2253,6 +2663,8 @@ others:
   games:
   - game: duel
     title: 宝可梦战棋大师
+    title_en: Pokémon Duel
+    title_ja: ポケモンコマスター
     year: 2016
     tier: B
     role: Mastering Engineer
@@ -2260,6 +2672,8 @@ others:
     core: false
   - game: lets-go
     title: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+    title_en: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
+    title_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
     year: 2018
     tier: B
     role: Mastering Engineer
@@ -2276,6 +2690,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Recording & Mixing & Mastering
@@ -2283,6 +2699,8 @@ others:
     core: true
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: B
     role: Music Recording Engineer
@@ -2299,6 +2717,8 @@ others:
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: B
     role: Ending Theme
@@ -2306,6 +2726,8 @@ others:
     core: true
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: B
     role: Ending Theme
@@ -2322,6 +2744,8 @@ others:
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: B
     role: Ending Theme
@@ -2329,6 +2753,8 @@ others:
     core: true
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     tier: B
     role: Ending Theme
@@ -2345,6 +2771,8 @@ others:
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: B
     role: Musicians
@@ -2352,6 +2780,8 @@ others:
     core: true
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: B
     role: Musicians
@@ -2368,6 +2798,8 @@ others:
   games:
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     tier: B
     role: Music Production Coordinator
@@ -2384,6 +2816,8 @@ others:
   games:
   - game: trading-card-game-2-the-invasion-of-team-gr
     title: 宝可梦卡牌GB2 GR团登场！
+    title_en: 'Pokémon Trading Card Game 2: The Invasion of Team GR!'
+    title_ja: ポケモンカードGB2
     year: 2001
     tier: B
     role: Music Programmer
@@ -2401,6 +2835,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Sound Recording
@@ -2417,6 +2853,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: French Vocals By
@@ -2433,6 +2871,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: German Vocals By
@@ -2449,6 +2889,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Italian Vocals By
@@ -2465,6 +2907,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: German Vocals By
@@ -2481,6 +2925,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: German Vocals By
@@ -2497,6 +2943,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Italian Vocals By
@@ -2513,6 +2961,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Spanish Vocals By
@@ -2529,6 +2979,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Spanish Vocals By
@@ -2545,6 +2997,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: English Vocals By
@@ -2561,6 +3015,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Italian Vocals By
@@ -2577,6 +3033,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Italian Vocals By
@@ -2593,6 +3051,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Sound Recording Producer
@@ -2609,6 +3069,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: French Vocals By
@@ -2625,6 +3087,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: English Vocals By
@@ -2641,6 +3105,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: French Vocals By
@@ -2657,6 +3123,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: English Vocals By
@@ -2673,6 +3141,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Sound Recording
@@ -2689,6 +3159,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Italian Vocals By
@@ -2705,6 +3177,8 @@ others:
   games:
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     tier: B
     role: Spanish Vocals By
@@ -2721,6 +3195,8 @@ others:
   games:
   - game: learn-with-pokemon-typing-adventure
     title: 宝可梦打字DS
+    title_en: 'Learn with Pokémon: Typing Adventure'
+    title_ja: バトル&ゲット! ポケモンタイピングDS
     year: 2011
     tier: B
     role: Music Supervisor
@@ -2737,6 +3213,8 @@ others:
   games:
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: B
     role: Vocal Recording
@@ -2753,6 +3231,8 @@ others:
   games:
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: B
     role: Vocal Recording
@@ -2769,6 +3249,8 @@ others:
   games:
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: B
     role: Vocal Recording
@@ -2785,6 +3267,8 @@ others:
   games:
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: B
     role: Vocal Recording
@@ -2801,6 +3285,8 @@ others:
   games:
   - game: duel
     title: 宝可梦战棋大师
+    title_en: Pokémon Duel
+    title_ja: ポケモンコマスター
     year: 2016
     tier: B
     role: Acoustic & Electric Bass Player
@@ -2817,6 +3303,8 @@ others:
   games:
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     tier: B
     role: Vocal Recording
@@ -2833,6 +3321,8 @@ others:
   games:
   - game: usum
     title: 宝可梦 究极之日·究极之月
+    title_en: Pokémon Ultra Sun and Ultra Moon
+    title_ja: ポケットモンスター ウルトラサン・ウルトラムーン
     year: 2017
     tier: B
     role: Bass Trombone
@@ -2849,6 +3339,8 @@ others:
   games:
   - game: lets-go
     title: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+    title_en: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
+    title_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
     year: 2018
     tier: B
     role: Violin
@@ -2865,6 +3357,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -2881,6 +3375,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -2897,6 +3393,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Music Preparation
@@ -2913,6 +3411,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -2929,6 +3429,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -2945,6 +3447,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -2961,6 +3465,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -2977,6 +3483,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -2993,6 +3501,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -3009,6 +3519,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -3025,6 +3537,8 @@ others:
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     tier: B
     role: Musician
@@ -3041,6 +3555,8 @@ others:
   games:
   - game: bdsp
     title: 宝可梦 晶灿钻石·明亮珍珠
+    title_en: Pokémon Brilliant Diamond and Shining Pearl
+    title_ja: ポケットモンスター ブリリアントダイヤモンド・シャイニングパール
     year: 2021
     tier: B
     role: Mixing Engineer
@@ -3057,6 +3573,8 @@ others:
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: B
     role: Musicians
@@ -3073,6 +3591,8 @@ others:
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     tier: B
     role: Main Theme Recording Engineer
@@ -3090,6 +3610,8 @@ others:
   games:
   - game: detective-pikachu-returns
     title: 名侦探皮卡丘 闪电回归
+    title_en: Detective Pikachu Returns
+    title_ja: 帰ってきた 名探偵ピカチュウ
     year: 2023
     tier: B
     role: Sound Recording
@@ -3106,6 +3628,8 @@ others:
   games:
   - game: detective-pikachu-returns
     title: 名侦探皮卡丘 闪电回归
+    title_en: Detective Pikachu Returns
+    title_ja: 帰ってきた 名探偵ピカチュウ
     year: 2023
     tier: B
     role: Sound Recording
@@ -3122,6 +3646,8 @@ others:
   games:
   - game: detective-pikachu-returns
     title: 名侦探皮卡丘 闪电回归
+    title_en: Detective Pikachu Returns
+    title_ja: 帰ってきた 名探偵ピカチュウ
     year: 2023
     tier: B
     role: Sound Recording
@@ -3138,6 +3664,8 @@ others:
   games:
   - game: detective-pikachu-returns
     title: 名侦探皮卡丘 闪电回归
+    title_en: Detective Pikachu Returns
+    title_ja: 帰ってきた 名探偵ピカチュウ
     year: 2023
     tier: B
     role: Sound Recording
@@ -3154,6 +3682,8 @@ others:
   games:
   - game: detective-pikachu-returns
     title: 名侦探皮卡丘 闪电回归
+    title_en: Detective Pikachu Returns
+    title_ja: 帰ってきた 名探偵ピカチュウ
     year: 2023
     tier: B
     role: Sound Recording
@@ -3170,6 +3700,8 @@ others:
   games:
   - game: sleep
     title: Pokémon Sleep
+    title_en: Pokémon Sleep
+    title_ja: Pokémon Sleep
     year: 2023
     tier: B
     role: Musician
@@ -3186,6 +3718,8 @@ others:
   games:
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     tier: B
     role: Musicians
@@ -3202,6 +3736,8 @@ others:
   games:
   - game: pokopia
     title: Pokémon Pokopia
+    title_en: Pokémon Pokopia
+    title_ja: ぽこ あ ポケモン
     year: 2026
     tier: B
     role: Flute, Recorder
@@ -3218,6 +3754,8 @@ others:
   games:
   - game: pokopia
     title: Pokémon Pokopia
+    title_en: Pokémon Pokopia
+    title_ja: ぽこ あ ポケモン
     year: 2026
     tier: B
     role: Guitar, Mandolin
@@ -3230,1153 +3768,1837 @@ others:
 by_game:
 - gen: 1
   label: 第一世代
+  label_en: Generation I
+  label_ja: 第1世代
   games:
   - game: blue-jp
     title: 宝可梦 蓝
+    title_en: Pokémon Blue (JP)
+    title_ja: ポケットモンスター 青
     year: 1996
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     musicians: []
   - game: red-green
     title: 宝可梦 红·绿
+    title_en: Pokémon Red and Green
+    title_ja: ポケットモンスター 赤・緑
     year: 1996
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     musicians: []
   - game: red-blue
     title: 宝可梦 红·蓝（海外版）
+    title_en: Pokémon Red and Blue
+    title_ja: ポケットモンスター 赤・青（海外版）
     year: 1998
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     musicians: []
   - game: yellow
     title: 宝可梦 皮卡丘版
+    title_en: Pokémon Yellow
+    title_ja: ポケットモンスター ピカチュウ
     year: 1998
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     musicians: []
 - gen: 2
   label: 第二世代
+  label_en: Generation II
+  label_ja: 第2世代
   games:
   - game: gold-silver
     title: 宝可梦 金·银
+    title_en: Pokémon Gold and Silver
+    title_ja: ポケットモンスター 金・銀
     year: 1999
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music
     musicians: []
   - game: crystal
     title: 宝可梦 水晶版
+    title_en: Pokémon Crystal
+    title_ja: ポケットモンスター クリスタルバージョン
     year: 2000
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music
     - name: 青木森一
+      en: Morikazu Aoki
+      ja: 青木森一
       person: aoki-morikazu
       role: Music
     musicians: []
 - gen: 3
   label: 第三世代
+  label_en: Generation III
+  label_ja: 第3世代
   games:
   - game: ruby-sapphire
     title: 宝可梦 红宝石·蓝宝石
+    title_en: Pokémon Ruby and Sapphire
+    title_ja: ポケットモンスター ルビー・サファイア
     year: 2002
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music Composition
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music Composition
     - name: 青木森一
+      en: Morikazu Aoki
+      ja: 青木森一
       person: aoki-morikazu
       role: Music Composition
     musicians: []
   - game: box
     title: 宝可梦盒子 红宝石·蓝宝石
+    title_en: Pokémon Box Ruby & Sapphire
+    title_ja: ポケモンボックス ルビー&サファイア
     year: 2003
     composers:
     - name: Kenta Nagata
+      en: Kenta Nagata
+      ja: 峰岸透 / 永田権太
       person: ''
       role: Sound Arrangement
     - name: Toru Asakawa
+      en: Toru Asakawa
+      ja: Toru Asakawa
       person: ''
       role: Sound Arrangement
     musicians: []
   - game: emerald
     title: 宝可梦 绿宝石
+    title_en: Pokémon Emerald
+    title_ja: ポケットモンスター エメラルド
     year: 2004
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music Composition
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Music Composition
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music Composition
     - name: 青木森一
+      en: Morikazu Aoki
+      ja: 青木森一
       person: aoki-morikazu
       role: Music Composition
     musicians: []
   - game: firered-leafgreen
     title: 宝可梦 火红·叶绿
+    title_en: Pokémon FireRed and LeafGreen
+    title_ja: ポケットモンスター ファイアレッド・リーフグリーン
     year: 2004
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music Composition
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music Composition
     musicians: []
 - gen: 4
   label: 第四世代
+  label_en: Generation IV
+  label_ja: 第4世代
   games:
   - game: diamond-pearl
     title: 宝可梦 钻石·珍珠
+    title_en: Pokémon Diamond and Pearl
+    title_ja: ポケットモンスター ダイヤモンド・パール
     year: 2006
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music Composition
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Music Composition
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music Leader
     musicians: []
   - game: platinum
     title: 宝可梦 白金
+    title_en: Pokémon Platinum
+    title_ja: ポケットモンスター プラチナ
     year: 2008
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music Composition
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Music Composition
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music Composition
     - name: 野原悟史
+      en: Satoshi Nohara
+      ja: 野原悟史
       person: nohara-satoshi
       role: Music Composition
     musicians: []
   - game: heartgold-soulsilver
     title: 宝可梦 心金·魂银
+    title_en: Pokémon HeartGold and SoulSilver
+    title_ja: ポケットモンスター ハートゴールド・ソウルシルバー
     year: 2009
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music Composition
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Music Composition
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music Leader · Music Composition
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Music Composition
     - name: 橘田拓人
+      en: Takuto Kitsuta
+      ja: 橘田拓人
       person: kitsuta-takuto
       role: Music Composition
     musicians: []
 - gen: 5
   label: 第五世代
+  label_en: Generation V
+  label_ja: 第5世代
   games:
   - game: black-white
     title: 宝可梦 黑·白
+    title_en: Pokémon Black and White
+    title_ja: ポケットモンスターブラック・ホワイト
     year: 2010
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music · All Battle Music
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Music · Music--Bicycle, Poké Transfer Lab, Lacunosa Town, and More
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music · Music--Opelucid City, Anville Town, Village Bridge, and More
     - name: 足立美奈子
+      en: Minako Adachi
+      ja: 足立美奈子
       person: adachi-minako
       role: Music
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Music · Music--Entralink, Route 10, Ending Theme, and More
     musicians: []
   - game: black2-white2
     title: 宝可梦 黑2·白2
+    title_en: Pokémon Black 2 and White 2
+    title_ja: ポケットモンスターブラック2・ホワイト2
     year: 2012
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Pokémon Black and White Version Music
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Music · Music--Route 19, Join Avenue and more music
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music · Music--Humilau City, Route 23 and more music
     - name: 足立美奈子
+      en: Minako Adachi
+      ja: 足立美奈子
       person: adachi-minako
       role: Pokémon Black and White Version Music
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Pokémon Black and White Version Music
     musicians: []
 - gen: 6
   label: 第六世代
+  label_en: Generation VI
+  label_ja: 第6世代
   games:
   - game: x-y
     title: 宝可梦 X·Y
+    title_en: Pokémon X and Y
+    title_ja: ポケットモンスター X・Y
     year: 2013
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Music
     - name: 足立美奈子
+      en: Minako Adachi
+      ja: 足立美奈子
       person: adachi-minako
       role: Music
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Music
     musicians: []
   - game: oras
     title: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+    title_en: Pokémon Omega Ruby and Alpha Sapphire
+    title_ja: ポケットモンスター オメガルビー・アルファサファイア
     year: 2014
     composers:
     - name: 足立美奈子
+      en: Minako Adachi
+      ja: 足立美奈子
       person: adachi-minako
       role: Music
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Music
-    - name: 黒田英明
+    - name: 黑田英明
+      en: Hideaki Kuroda
+      ja: 黒田英明
       person: kuroda-hideaki
       role: Music
     musicians: []
 - gen: 7
   label: 第七世代
+  label_en: Generation VII
+  label_ja: 第7世代
   games:
   - game: sun-moon
     title: 宝可梦 太阳·月亮
+    title_en: Pokémon Sun and Moon
+    title_ja: ポケットモンスター サン・ムーン
     year: 2016
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Music
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music
     - name: 足立美奈子
+      en: Minako Adachi
+      ja: 足立美奈子
       person: adachi-minako
       role: Music
-    - name: 黒田英明
+    - name: 黑田英明
+      en: Hideaki Kuroda
+      ja: 黒田英明
       person: kuroda-hideaki
       role: Music
     - name: 大賀智章
+      en: Tomoaki Oga
+      ja: 大賀智章
       person: oga-tomoaki
       role: Music
     musicians:
     - name: KYOtaro
+      en: KYOtaro
+      ja: KYOtaro
       person: ''
       role: Vocal Recording
     - name: Lisa Ooki
+      en: Lisa Ooki
+      ja: Lisa Ooki
       person: ''
       role: Vocal Recording
     - name: Masayuki Okazaki
+      en: Masayuki Okazaki
+      ja: Masayuki Okazaki
       person: ''
       role: Vocal Recording
     - name: Naoto Fuga
+      en: Naoto Fuga
+      ja: Naoto Fuga
       person: ''
       role: Vocal Recording
     - name: Yuu Uchida
+      en: Yuu Uchida
+      ja: Yuu Uchida
       person: ''
       role: Vocal Recording
   - game: usum
     title: 宝可梦 究极之日·究极之月
+    title_en: Pokémon Ultra Sun and Ultra Moon
+    title_ja: ポケットモンスター ウルトラサン・ウルトラムーン
     year: 2017
     composers: []
     musicians:
     - name: 大賀智章
+      en: Tomoaki Oga
+      ja: 大賀智章
       person: oga-tomoaki
       role: Guitar
     - name: Keitaro Ichitani
+      en: Keitaro Ichitani
+      ja: Keitaro Ichitani
       person: ''
       role: Bass Trombone
   - game: lets-go
     title: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+    title_en: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
+    title_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
     year: 2018
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Original Music
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Music
     musicians:
     - name: Yoshiyuki Watanabe
+      en: Yoshiyuki Watanabe
+      ja: Yoshiyuki Watanabe
       person: ''
       role: Mixing Engineer
     - name: Hiroaki Tsutsumi
+      en: Hiroaki Tsutsumi
+      ja: Hiroaki Tsutsumi
       person: ''
       role: Guitar
     - name: Takahiro Uchida
+      en: Takahiro Uchida
+      ja: Takahiro Uchida
       person: ''
       role: Mastering Engineer
     - name: Kon Shirasu
+      en: Kon Shirasu
+      ja: Kon Shirasu
       person: ''
       role: Violin
 - gen: 8
   label: 第八世代
+  label_en: Generation VIII
+  label_ja: 第8世代
   games:
   - game: sword-shield
     title: 宝可梦 剑·盾
+    title_en: Pokémon Sword and Shield
+    title_ja: ポケットモンスター ソード・シールド
     year: 2019
     composers: []
     musicians:
     - name: Takahiro Oshima
+      en: Takahiro Oshima
+      ja: Takahiro Oshima
       person: ''
       role: Recording & Mixing & Mastering
     - name: Hironori "Guts" Anazawa
+      en: Hironori "Guts" Anazawa
+      ja: Hironori "Guts" Anazawa
       person: ''
       role: Music Preparation
     - name: Chiemi Monguchi
+      en: Chiemi Monguchi
+      ja: Chiemi Monguchi
       person: ''
       role: Musician
     - name: Daisuke Miyazaki
+      en: Daisuke Miyazaki
+      ja: Daisuke Miyazaki
       person: ''
       role: Musician
     - name: Hirotake Homma
+      en: Hirotake Homma
+      ja: Hirotake Homma
       person: ''
       role: Musician
     - name: Ken-ichi Kanou
+      en: Ken-ichi Kanou
+      ja: Ken-ichi Kanou
       person: ''
       role: Musician
     - name: Masao Kuroda
+      en: Masao Kuroda
+      ja: Masao Kuroda
       person: ''
       role: Musician
     - name: Shu Asaoka
+      en: Shu Asaoka
+      ja: Shu Asaoka
       person: ''
       role: Musician
     - name: Shunsuke Takeuchi
+      en: Shunsuke Takeuchi
+      ja: Shunsuke Takeuchi
       person: ''
       role: Musician
     - name: Yoshiaki Gosha
+      en: Yoshiaki Gosha
+      ja: Yoshiaki Gosha
       person: ''
       role: Musician
     - name: Yoshito Kiyono
+      en: Yoshito Kiyono
+      ja: Yoshito Kiyono
       person: ''
       role: Musician
     - name: Yuki Sugiyama
+      en: Yuki Sugiyama
+      ja: Yuki Sugiyama
       person: ''
       role: Musician
   - game: bdsp
     title: 宝可梦 晶灿钻石·明亮珍珠
+    title_en: Pokémon Brilliant Diamond and Shining Pearl
+    title_ja: ポケットモンスター ブリリアントダイヤモンド・シャイニングパール
     year: 2021
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Music
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Music
     musicians:
     - name: Yoshiyuki Watanabe
+      en: Yoshiyuki Watanabe
+      ja: Yoshiyuki Watanabe
       person: ''
       role: Mixing Engineer
     - name: Hiroaki Tsutsumi
+      en: Hiroaki Tsutsumi
+      ja: Hiroaki Tsutsumi
       person: ''
       role: Guitar
     - name: Syncstudio
+      en: Syncstudio
+      ja: Syncstudio
       person: ''
       role: Mixing Engineer
   - game: legends-arceus
     title: 宝可梦传说 阿尔宙斯
+    title_en: 'Pokémon Legends: Arceus'
+    title_ja: Pokémon LEGENDS アルセウス
     year: 2022
     composers:
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Composers
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Composers
     - name: 前馬宏充
+      en: Hiromitsu Maeba
+      ja: 前馬宏充
       person: maeba-hiromitsu
       role: Composers
     musicians: []
 - gen: 9
   label: 第九世代
+  label_en: Generation IX
+  label_ja: 第9世代
   games:
   - game: scarlet-violet
     title: 宝可梦 朱·紫
+    title_en: Pokémon Scarlet and Violet
+    title_ja: ポケットモンスター スカーレット・バイオレット
     year: 2022
     composers:
     - name: 增田顺一
+      en: Jun'ichi Masuda
+      ja: 増田順一
       person: masuda-junichi
       role: Composers
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Composers
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Composers
     - name: 足立美奈子
+      en: Minako Adachi
+      ja: 足立美奈子
       person: adachi-minako
       role: Composers
     - name: 谷口輝雄
+      en: Teruo Taniguchi
+      ja: 谷口輝雄
       person: taniguchi-teruo
       role: Composers
     - name: 前馬宏充
+      en: Hiromitsu Maeba
+      ja: 前馬宏充
       person: maeba-hiromitsu
       role: Composers
     - name: Toby Fox
+      en: Toby Fox
+      ja: Toby Fox
       person: fox-toby
       role: Composers
     - name: Yuri Habuka
+      en: Yuri Habuka
+      ja: Yuri Habuka
       person: habuka-yuri
       role: Main Theme Arrangement
     musicians:
     - name: Takahiro Oshima
+      en: Takahiro Oshima
+      ja: Takahiro Oshima
       person: ''
       role: Music Recording Engineer
     - name: Celestial
+      en: Celestial
+      ja: Celestial
       person: ''
       role: Ending Theme
     - name: Sorao Mori
+      en: Sorao Mori
+      ja: Sorao Mori
       person: ''
       role: Musicians
     - name: Ed Sheeran
+      en: Ed Sheeran
+      ja: Ed Sheeran
       person: ''
       role: Ending Theme
     - name: Junnosuke Fujita
+      en: Junnosuke Fujita
+      ja: Junnosuke Fujita
       person: ''
       role: Musicians
     - name: Shunsuke Tanaka
+      en: Shunsuke Tanaka
+      ja: Shunsuke Tanaka
       person: tanaka-shunsuke
       role: Main Theme Recording Engineer
   - game: area-zero
     title: 宝可梦 朱·紫 零之秘宝
+    title_en: The Hidden Treasure of Area Zero
+    title_ja: ポケットモンスター スカーレット・バイオレット ゼロの秘宝
     year: 2023
     composers:
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Composers
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Composers
     - name: 足立美奈子
+      en: Minako Adachi
+      ja: 足立美奈子
       person: adachi-minako
       role: Composers
     - name: Rei Murayama
+      en: Rei Murayama
+      ja: Rei Murayama
       person: murayama-rei
       role: Composers
     - name: 前馬宏充
+      en: Hiromitsu Maeba
+      ja: 前馬宏充
       person: maeba-hiromitsu
       role: Composers
     - name: Toby Fox
+      en: Toby Fox
+      ja: Toby Fox
       person: fox-toby
       role: Composers
     - name: 添田悠
+      en: Haruka Soeda
+      ja: 添田悠
       person: soeda-haruka
       role: Composers
     musicians:
     - name: Celestial
+      en: Celestial
+      ja: Celestial
       person: ''
       role: Ending Theme
     - name: Ed Sheeran
+      en: Ed Sheeran
+      ja: Ed Sheeran
       person: ''
       role: Ending Theme
   - game: legends-za
     title: Pokémon LEGENDS Z-A
+    title_en: 'Pokémon Legends: Z-A'
+    title_ja: Pokémon LEGENDS Z-A
     year: 2025
     composers:
     - name: 佐藤仁美
+      en: Hitomi Satō
+      ja: 佐藤仁美
       person: sato-hitomi
       role: Composers
     - name: 足立美奈子
+      en: Minako Adachi
+      ja: 足立美奈子
       person: adachi-minako
       role: Composers
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Composers
     - name: 前馬宏充
+      en: Hiromitsu Maeba
+      ja: 前馬宏充
       person: maeba-hiromitsu
       role: Composers
     - name: 細江慎治
+      en: Shinji Hosoe
+      ja: 細江慎治
       person: hosoe-shinji
       role: Composers
     - name: 江口孝宏
+      en: Takahiro Eguchi
+      ja: 江口孝宏
       person: eguchi-takahiro
       role: Composers
     - name: 佐宗綾子
+      en: Ayako Saso
+      ja: 佐宗綾子
       person: saso-ayako
       role: Composers
     - name: Carlos Eiene
+      en: Carlos Eiene
+      ja: Carlos Eiene
       person: eiene-carlos
       role: Composers
     musicians:
     - name: Yoshiyuki Watanabe
+      en: Yoshiyuki Watanabe
+      ja: Yoshiyuki Watanabe
       person: ''
       role: ”Kiseki” Sound Recording Engineer
     - name: Sorao Mori
+      en: Sorao Mori
+      ja: Sorao Mori
       person: ''
       role: Musicians
     - name: Yasu Nakajima
+      en: Yasu Nakajima
+      ja: Yasu Nakajima
       person: ''
       role: Musicians
   - game: pokopia
     title: Pokémon Pokopia
+    title_en: Pokémon Pokopia
+    title_ja: ぽこ あ ポケモン
     year: 2026
     composers:
     - name: Hiromu Akaba
+      en: Hiromu Akaba
+      ja: Hiromu Akaba
       person: ''
       role: Sound Director & Composer
     - name: Jieun Kim
+      en: Jieun Kim
+      ja: Jieun Kim
       person: ''
       role: Sound Design & Composer
     musicians:
     - name: Saki Shimura
+      en: Saki Shimura
+      ja: Saki Shimura
       person: ''
       role: Flute, Recorder
     - name: Yugen Umemura
+      en: Yugen Umemura
+      ja: Yugen Umemura
       person: ''
       role: Guitar, Mandolin
 - gen: 99
   label: 外传与其他
+  label_en: Spin-offs & Others
+  label_ja: 外伝・その他
   games:
   - game: stadium-japanese
     title: 宝可梦竞技场（1998 日版）
+    title_en: Pokémon Stadium (Japanese)
+    title_ja: ポケモンスタジアム
     year: 1998
     composers:
     - name: Kenta Nagata
+      en: Kenta Nagata
+      ja: 峰岸透 / 永田権太
       person: ''
       role: Music
     - name: Mitsuhiro Hikino
+      en: Mitsuhiro Hikino
+      ja: ひきのみつひろ / 疋野光啓
       person: ''
       role: Music
     musicians: []
   - game: trading-card-game
     title: 宝可梦卡牌GB
+    title_en: Pokémon Trading Card Game
+    title_ja: ポケモンカードGB
     year: 1998
     composers:
     - name: 嶋倉一朗
+      en: Ichiro Shimakura
+      ja: 嶋倉一朗
       person: ''
       role: Music
     musicians:
     - name: Tetsuya Komatsu
+      en: Tetsuya Komatsu
+      ja: Tetsuya Komatsu
       person: ''
       role: Mastering
   - game: picross-gbc
     title: 宝可梦绘图方块（GBC，未发售）
+    title_en: Pokémon Picross (GBC)
+    title_ja: ポケモンピクロス（GBC・未発売）
     year: 1999
     composers:
     - name: Toshiyuki Ueno
+      en: Toshiyuki Ueno
+      ja: Toshiyuki Ueno
       person: ''
       role: Sound Composer
     musicians: []
   - game: pinball
     title: 宝可梦弹珠台
+    title_en: Pokémon Pinball
+    title_ja: ポケモンピンボール
     year: 1999
     composers:
     - name: 一之濑刚
+      en: Gō Ichinose
+      ja: 一之瀬剛
       person: ichinose-go
       role: Music
     musicians: []
   - game: stadium
     title: 宝可梦竞技场
+    title_en: Pokémon Stadium
+    title_ja: ポケモンスタジアム2
     year: 1999
     composers:
     - name: Kenta Nagata
+      en: Kenta Nagata
+      ja: 峰岸透 / 永田権太
       person: ''
       role: Sound Composers
     - name: 若井淑
+      en: Hajime Wakai
+      ja: 若井淑
       person: ''
       role: Sound Composers
     musicians: []
   - game: puzzle-league
     title: 宝可梦拼图联盟
+    title_en: Pokémon Puzzle League
+    title_ja: Pokémon Puzzle League
     year: 2000
     composers:
     - name: Brian Steckler
+      en: Brian Steckler
+      ja: Brian Steckler
       person: ''
       role: Original Musical Score
     - name: John Loeffler
+      en: John Loeffler
+      ja: John Loeffler
       person: ''
       role: Music Producer
     - name: John Siegler
+      en: John Siegler
+      ja: John Siegler
       person: ''
       role: Original Musical Score
     - name: Ken Cumminos
+      en: Ken Cumminos
+      ja: Ken Cumminos
       person: ''
       role: Original Musical Score
     - name: Lawrence Schwedler
+      en: Lawrence Schwedler
+      ja: Lawrence Schwedler
       person: ''
       role: Original Musical Score
     - name: Louis Cortelezzi
+      en: Louis Cortelezzi
+      ja: Louis Cortelezzi
       person: ''
       role: Original Musical Score
     - name: Marry Corallo
+      en: Marry Corallo
+      ja: Marry Corallo
       person: ''
       role: Original Musical Score
     - name: Michael Whalen
+      en: Michael Whalen
+      ja: Michael Whalen
       person: ''
       role: Original Musical Score
     - name: Neil Jason
+      en: Neil Jason
+      ja: Neil Jason
       person: ''
       role: Original Musical Score
     - name: Ralph Schucketit
+      en: Ralph Schucketit
+      ja: Ralph Schucketit
       person: ''
       role: Original Musical Score
     musicians:
     - name: Julian Schwars
+      en: Julian Schwars
+      ja: Julian Schwars
       person: ''
       role: Music Production Coordinator
   - game: stadium-2
     title: 宝可梦竞技场 金银
+    title_en: Pokémon Stadium 2
+    title_ja: ポケモンスタジアム金銀
     year: 2000
     composers:
     - name: 若井淑
+      en: Hajime Wakai
+      ja: 若井淑
       person: ''
       role: Sound Composer
     musicians: []
   - game: trading-card-game-2-the-invasion-of-team-gr
     title: 宝可梦卡牌GB2 GR团登场！
+    title_en: 'Pokémon Trading Card Game 2: The Invasion of Team GR!'
+    title_ja: ポケモンカードGB2
     year: 2001
     composers:
     - name: 嶋倉一朗
+      en: Ichiro Shimakura
+      ja: 嶋倉一朗
       person: ''
       role: Music
     musicians:
     - name: Tetsuya Komatsu
+      en: Tetsuya Komatsu
+      ja: Tetsuya Komatsu
       person: ''
       role: Mastering
     - name: 星恵太
+      en: Keita Hoshi
+      ja: 星恵太
       person: ''
       role: Music Programmer
   - game: channel
     title: 宝可梦频道
+    title_en: Pokémon Channel
+    title_ja: ポケモンチャンネル
     year: 2003
     composers:
     - name: 田中宏和
+      en: Hirokazu Tanaka
+      ja: 田中宏和
       person: tanaka-hirokazu
       role: Composed By · Music Producer
     - name: Jun Umebori
+      en: Jun Umebori
+      ja: Jun Umebori
       person: ''
       role: Music
     musicians:
     - name: 三間雅文
+      en: Masafumi Mima
+      ja: 三間雅文
       person: mima-masafumi
       role: Sound Recording Director
     - name: Ryoko Nashimoto
+      en: Ryoko Nashimoto
+      ja: Ryoko Nashimoto
       person: ''
       role: Sound Recording
     - name: Akiko Nakamura
+      en: Akiko Nakamura
+      ja: Akiko Nakamura
       person: ''
       role: Sound Recording
     - name: Gerhard Acktun
+      en: Gerhard Acktun
+      ja: Gerhard Acktun
       person: ''
       role: German Vocals By
     - name: Catherine Conet
+      en: Catherine Conet
+      ja: Catherine Conet
       person: ''
       role: French Vocals By
     - name: Conny K. / Rickie kinnen
+      en: Conny K. / Rickie kinnen
+      ja: Conny K. / Rickie kinnen
       person: ''
       role: German Vocals By
     - name: Daniele Blandino
+      en: Daniele Blandino
+      ja: Daniele Blandino
       person: ''
       role: Italian Vocals By
     - name: Ecco di Lorenzo
+      en: Ecco di Lorenzo
+      ja: Ecco di Lorenzo
       person: ''
       role: German Vocals By
     - name: Giuseppe Calvetti
+      en: Giuseppe Calvetti
+      ja: Giuseppe Calvetti
       person: ''
       role: Italian Vocals By
     - name: José Escobosa
+      en: José Escobosa
+      ja: José Escobosa
       person: ''
       role: Spanish Vocals By
     - name: Luisa Bodega
+      en: Luisa Bodega
+      ja: Luisa Bodega
       person: ''
       role: Spanish Vocals By
     - name: Maddie Blaustein
+      en: Maddie Blaustein
+      ja: Maddie Blaustein
       person: ''
       role: English Vocals By
     - name: Marco Casati
+      en: Marco Casati
+      ja: Marco Casati
       person: ''
       role: Italian Vocals By
     - name: Marco Leurini
+      en: Marco Leurini
+      ja: Marco Leurini
       person: ''
       role: Italian Vocals By
     - name: Michiyoshi Minamisawa
+      en: Michiyoshi Minamisawa
+      ja: Michiyoshi Minamisawa
       person: ''
       role: Sound Recording Producer
     - name: Nessym Guetat
+      en: Nessym Guetat
+      ja: Nessym Guetat
       person: ''
       role: French Vocals By
     - name: Peter Thom
+      en: Peter Thom
+      ja: Peter Thom
       person: ''
       role: English Vocals By
     - name: Pierre Bodson
+      en: Pierre Bodson
+      ja: Pierre Bodson
       person: ''
       role: French Vocals By
     - name: Rachael Lillis
+      en: Rachael Lillis
+      ja: Rachael Lillis
       person: ''
       role: English Vocals By
     - name: Serena Clerici
+      en: Serena Clerici
+      ja: Serena Clerici
       person: ''
       role: Italian Vocals By
     - name: Victoria Bodega
+      en: Victoria Bodega
+      ja: Victoria Bodega
       person: ''
       role: Spanish Vocals By
   - game: colosseum
     title: 宝可梦圆形竞技场
+    title_en: Pokémon Colosseum
+    title_ja: ポケモンコロシアム
     year: 2003
     composers:
     - name: 多和田吏
+      en: Tsukasa Tawada
+      ja: 多和田吏
       person: tawada-tsukasa
       role: Music Director
     musicians: []
   - game: pinball-ruby-sapphire
     title: 宝可梦弹珠台 红宝石·蓝宝石
+    title_en: 'Pokémon Pinball: Ruby & Sapphire'
+    title_ja: ポケモンピンボール ルビー&サファイア
     year: 2003
     composers:
     - name: Kazuya Suyama
+      en: Kazuya Suyama
+      ja: Kazuya Suyama
       person: ''
       role: Sound Composition
     - name: Ayumi Sano
+      en: Ayumi Sano
+      ja: Ayumi Sano
       person: ''
       role: Sound Composition
     musicians: []
   - game: masters-arena
     title: 宝可梦大师竞技场
+    title_en: Pokémon Masters Arena
+    title_ja: Pokémon Masters Arena
     year: 2004
     composers:
     - name: David Earl
+      en: David Earl
+      ja: David Earl
       person: ''
       role: Music
     musicians: []
   - game: mystery-dungeon-red-rescue-team-and-blue-rescue-team
     title: 宝可梦不可思议迷宫
+    title_en: 'Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team'
+    title_ja: ポケモン不思議のダンジョン 青の救助隊・赤の救助隊
     year: 2005
     composers:
     - name: Arata Iiyoshi
+      en: Arata Iiyoshi
+      ja: Arata Iiyoshi
       person: ''
       role: Music
     - name: Atsuhiro Ishizuna
+      en: Atsuhiro Ishizuna
+      ja: Atsuhiro Ishizuna
       person: ''
       role: Music
     musicians: []
   - game: trozei
     title: 宝可梦益智方块
+    title_en: Pokémon Trozei!
+    title_ja: ポケモントローゼ
     year: 2005
     composers:
     - name: 多和田吏
+      en: Tsukasa Tawada
+      ja: 多和田吏
       person: tawada-tsukasa
       role: Music Director
     musicians: []
   - game: xd
     title: 宝可梦XD 暗之旋风 黑暗洛奇亚
+    title_en: Pokémon XD
+    title_ja: ポケモンXD 闇の旋風ダーク・ルギア
     year: 2005
     composers:
     - name: 多和田吏
+      en: Tsukasa Tawada
+      ja: 多和田吏
       person: tawada-tsukasa
       role: Music Director
     musicians: []
   - game: battle-revolution
     title: 宝可梦对战革命
+    title_en: Pokémon Battle Revolution
+    title_ja: ポケモンバトルレボリューション
     year: 2006
     composers:
     - name: 多和田吏
+      en: Tsukasa Tawada
+      ja: 多和田吏
       person: tawada-tsukasa
       role: Music Director
     musicians: []
   - game: mystery-dungeon-explorers-of-time-and-explorers-of-darkness
     title: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness'
+    title_ja: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊
     year: 2007
     composers:
     - name: Hideki Sakamoto
+      en: Hideki Sakamoto
+      ja: Hideki Sakamoto
       person: ''
       role: Composition & SE
     - name: Keisuke Ito
+      en: Keisuke Ito
+      ja: Keisuke Ito
       person: ''
       role: Composition & SE
     - name: Ryoma Nakamura
+      en: Ryoma Nakamura
+      ja: Ryoma Nakamura
       person: ''
       role: Composition & SE
     - name: Arata Iiyoshi
+      en: Arata Iiyoshi
+      ja: Arata Iiyoshi
       person: ''
       role: Composition & SE
     - name: Ken-ichi Saito
+      en: Ken-ichi Saito
+      ja: Ken-ichi Saito
       person: ''
       role: Composition & SE
     musicians: []
   - game: mystery-dungeon-explorers-of-sky
     title: 宝可梦不可思议迷宫 空之探险队
+    title_en: 'Pokémon Mystery Dungeon: Explorers of Sky'
+    title_ja: ポケモン不思議のダンジョン 空の探検隊
     year: 2009
     composers:
     - name: Hideki Sakamoto
+      en: Hideki Sakamoto
+      ja: Hideki Sakamoto
       person: ''
       role: Composition & SE
     - name: Keisuke Ito
+      en: Keisuke Ito
+      ja: Keisuke Ito
       person: ''
       role: Composition & SE
     - name: Arata Iiyoshi
+      en: Arata Iiyoshi
+      ja: Arata Iiyoshi
       person: ''
       role: Composition & SE
     - name: Ken-ichi Saito
+      en: Ken-ichi Saito
+      ja: Ken-ichi Saito
       person: ''
       role: Composition & SE
     - name: Yoshihiro Maeda
+      en: Yoshihiro Maeda
+      ja: Yoshihiro Maeda
       person: ''
       role: Composition & SE
     musicians: []
   - game: pokepark-wii
     title: 宝可公园Wii 皮卡丘的大冒险
+    title_en: PokéPark Wii
+    title_ja: ポケパークWii 〜ピカチュウの大冒険〜
     year: 2009
     composers:
     - name: Ken-ichi Koyano
+      en: Ken-ichi Koyano
+      ja: Ken-ichi Koyano
       person: ''
       role: Music
     - name: SIGERO
+      en: SIGERO
+      ja: SIGERO
       person: ''
       role: Music
     - name: Manami Kiyota
+      en: Manami Kiyota
+      ja: Manami Kiyota
       person: ''
       role: Music
     musicians: []
   - game: ranger-guardian-signs
     title: 宝可梦巡护员 光的轨迹
+    title_en: 'Pokémon Ranger: Guardian Signs'
+    title_ja: ポケモンレンジャー 光の軌跡
     year: 2010
     composers:
     - name: Ken-ichi Koyano
+      en: Ken-ichi Koyano
+      ja: Ken-ichi Koyano
       person: ''
       role: Music
     - name: Keisuke Oku
+      en: Keisuke Oku
+      ja: Keisuke Oku
       person: ''
       role: Music
     - name: Shigerou Yoshida
+      en: Shigerou Yoshida
+      ja: Shigerou Yoshida
       person: ''
       role: Music
     musicians: []
   - game: learn-with-pokemon-typing-adventure
     title: 宝可梦打字DS
+    title_en: 'Learn with Pokémon: Typing Adventure'
+    title_ja: バトル&ゲット! ポケモンタイピングDS
     year: 2011
     composers:
     - name: Azusa Chiba
+      en: Azusa Chiba
+      ja: Azusa Chiba
       person: ''
       role: Music Director · Music Composition
     - name: Kimihiro Abe
+      en: Kimihiro Abe
+      ja: Kimihiro Abe
       person: ''
       role: Music Composition
     - name: Kiyoto Ohtani
+      en: Kiyoto Ohtani
+      ja: Kiyoto Ohtani
       person: ''
       role: Voice CompositionJP
     - name: Masaharu Iwata
+      en: Masaharu Iwata
+      ja: Masaharu Iwata
       person: ''
       role: Music Composition
     musicians:
     - name: Hitoshi Sakimoto
+      en: Hitoshi Sakimoto
+      ja: Hitoshi Sakimoto
       person: ''
       role: Music Supervisor
   - game: pokepark-2
     title: 宝可公园2 ～Beyond the World～
+    title_en: PokéPark 2
+    title_ja: ポケパーク2 〜Beyond the World〜
     year: 2011
     composers:
     - name: 橘田拓人
+      en: Takuto Kitsuta
+      ja: 橘田拓人
       person: kitsuta-takuto
       role: Music
     - name: Ken-ichi Koyano
+      en: Ken-ichi Koyano
+      ja: Ken-ichi Koyano
       person: ''
       role: Music
     - name: SIGERO
+      en: SIGERO
+      ja: SIGERO
       person: ''
       role: Music
     musicians: []
   - game: mystery-dungeon-gates-to-infinity
     title: 宝可梦不可思议迷宫 极大之门与无限迷宫
+    title_en: 'Pokémon Mystery Dungeon: Gates to Infinity'
+    title_ja: ポケモン不思議のダンジョン 〜マグナゲートと∞迷宮〜
     year: 2012
     composers:
     - name: Keisuke Ito
+      en: Keisuke Ito
+      ja: Keisuke Ito
       person: ''
       role: Music composition
     - name: Yasuhiro Kawagoe
+      en: Yasuhiro Kawagoe
+      ja: Yasuhiro Kawagoe
       person: ''
       role: Music composition
     musicians: []
   - game: art-academy
     title: 宝可梦美术学院
+    title_en: Pokémon Art Academy
+    title_ja: ポケモンアートアカデミー
     year: 2014
     composers:
     - name: Masaru Tajima
+      en: Masaru Tajima
+      ja: Masaru Tajima
       person: ''
       role: Music
     musicians: []
   - game: battle-trozei
     title: 宝可梦战斗益智方块
+    title_en: Pokémon Battle Trozei
+    title_ja: ポケモンバトルトローゼ
     year: 2014
     composers:
     - name: 多和田吏
+      en: Tsukasa Tawada
+      ja: 多和田吏
       person: tawada-tsukasa
       role: Music
     musicians: []
   - game: pokken-tournament
     title: 宝可拳 POKKÉN TOURNAMENT
+    title_en: Pokkén Tournament
+    title_ja: ポッ拳 POKKÉN TOURNAMENT
     year: 2015
     composers:
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Guest Music Composer
     - name: Hiroki Hashimoto
+      en: Hiroki Hashimoto
+      ja: Hiroki Hashimoto
       person: ''
       role: Lead Music Composer
     - name: Rio Hamamoto
+      en: Rio Hamamoto
+      ja: Rio Hamamoto
       person: ''
       role: Music Composers
     - name: Yoshinori Hirai
+      en: Yoshinori Hirai
+      ja: Yoshinori Hirai
       person: ''
       role: Music Composers
     - name: Hiroyuki Kawada
+      en: Hiroyuki Kawada
+      ja: Hiroyuki Kawada
       person: ''
       role: Music Composers
     - name: Mitsuhiro Kitadani
+      en: Mitsuhiro Kitadani
+      ja: Mitsuhiro Kitadani
       person: ''
       role: Music Composers
     - name: Takafumi Sato
+      en: Takafumi Sato
+      ja: Takafumi Sato
       person: ''
       role: Music Composers
     - name: Taku Inoue
+      en: Taku Inoue
+      ja: Taku Inoue
       person: ''
       role: Music Composers
     - name: Torine
+      en: Torine
+      ja: Torine
       person: ''
       role: Music Composers
     - name: Yu Sugimoto
+      en: Yu Sugimoto
+      ja: Yu Sugimoto
       person: ''
       role: Music Composers
     musicians:
     - name: Yoshiyuki Watanabe
+      en: Yoshiyuki Watanabe
+      ja: Yoshiyuki Watanabe
       person: ''
       role: Mastering Engineer
     - name: Hiroaki Tsutsumi
+      en: Hiroaki Tsutsumi
+      ja: Hiroaki Tsutsumi
       person: ''
       role: Acoustic & Electric Guitar, Mandolin
     - name: Jesahm
+      en: Jesahm
+      ja: Jesahm
       person: ''
       role: Flute, Fretless Bass, Gut Guitar
     - name: Yuma Ito
+      en: Yuma Ito
+      ja: Yuma Ito
       person: ''
       role: Violin
     - name: su-kei
+      en: su-kei
+      ja: su-kei
       person: ''
       role: Mastering Engineer
   - game: super-mystery-dungeon
     title: 宝可梦超级不可思议迷宫
+    title_en: Pokémon Super Mystery Dungeon
+    title_ja: ポケモン超不思議のダンジョン
     year: 2015
     composers:
     - name: Keisuke Ito
+      en: Keisuke Ito
+      ja: Keisuke Ito
       person: ''
       role: Music Composition
     - name: Yasuhiro Kawagoe
+      en: Yasuhiro Kawagoe
+      ja: Yasuhiro Kawagoe
       person: ''
       role: Music Composition
     - name: Noriko Murakami
+      en: Noriko Murakami
+      ja: Noriko Murakami
       person: ''
       role: Music Composition
     musicians: []
   - game: detective-pikachu
     title: 名侦探皮卡丘
+    title_en: Detective Pikachu
+    title_ja: 名探偵ピカチュウ
     year: 2016
     composers:
     - name: 橘田拓人
+      en: Takuto Kitsuta
+      ja: 橘田拓人
       person: kitsuta-takuto
       role: Music
     musicians:
     - name: Fujio Yamada
+      en: Fujio Yamada
+      ja: Fujio Yamada
       person: ''
       role: Sound Recording
   - game: detective-pikachu-birth-of-a-new-duo
     title: 名侦探皮卡丘 ～新搭档诞生～
+    title_en: Detective Pikachu – Birth of a New Duo
+    title_ja: 名探偵ピカチュウ 〜新コンビ誕生〜
     year: 2016
     composers:
     - name: 橘田拓人
+      en: Takuto Kitsuta
+      ja: 橘田拓人
       person: kitsuta-takuto
       role: Music
     musicians:
     - name: 三間雅文
+      en: Masafumi Mima
+      ja: 三間雅文
       person: mima-masafumi
       role: Sound Recording Director
     - name: Fujio Yamada
+      en: Fujio Yamada
+      ja: Fujio Yamada
       person: ''
       role: Sound Recording
   - game: duel
     title: 宝可梦战棋大师
+    title_en: Pokémon Duel
+    title_ja: ポケモンコマスター
     year: 2016
     composers:
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Music Composer
     musicians:
     - name: Yoshiyuki Watanabe
+      en: Yoshiyuki Watanabe
+      ja: Yoshiyuki Watanabe
       person: ''
       role: Mixing Engineer
     - name: Hiroaki Tsutsumi
+      en: Hiroaki Tsutsumi
+      ja: Hiroaki Tsutsumi
       person: ''
       role: Acoustic & Electric Guitar Player
     - name: Takahiro Uchida
+      en: Takahiro Uchida
+      ja: Takahiro Uchida
       person: ''
       role: Mastering Engineer
     - name: Yoshinori Uchida
+      en: Yoshinori Uchida
+      ja: Yoshinori Uchida
       person: ''
       role: Acoustic & Electric Bass Player
   - game: pokken-tournament-dx
     title: 宝可拳 POKKÉN TOURNAMENT DX
+    title_en: Pokkén Tournament DX
+    title_ja: ポッ拳 POKKÉN TOURNAMENT DX
     year: 2017
     composers:
     - name: 景山将太
+      en: Shota Kageyama
+      ja: 景山将太
       person: kageyama-shota
       role: Guest Music Compose
     - name: Hiroki Hashimoto
+      en: Hiroki Hashimoto
+      ja: Hiroki Hashimoto
       person: ''
       role: Lead Music Compose
     - name: Rio Hamamoto
+      en: Rio Hamamoto
+      ja: Rio Hamamoto
       person: ''
       role: Music Compose
     - name: Yoshinori Hirai
+      en: Yoshinori Hirai
+      ja: Yoshinori Hirai
       person: ''
       role: Music Compose
     - name: Mitsuhiro Kitadani
+      en: Mitsuhiro Kitadani
+      ja: Mitsuhiro Kitadani
       person: ''
       role: Music Compose
     - name: Takafumi Sato
+      en: Takafumi Sato
+      ja: Takafumi Sato
       person: ''
       role: Music Compose
     - name: Taku Inoue
+      en: Taku Inoue
+      ja: Taku Inoue
       person: ''
       role: Music Compose
     - name: Torine
+      en: Torine
+      ja: Torine
       person: ''
       role: Music Compose
     - name: Yu Sugimoto
+      en: Yu Sugimoto
+      ja: Yu Sugimoto
       person: ''
       role: Music Compose
     musicians:
     - name: Yoshiyuki Watanabe
+      en: Yoshiyuki Watanabe
+      ja: Yoshiyuki Watanabe
       person: ''
       role: Mastering Engineering
     - name: Hiroaki Tsutsumi
+      en: Hiroaki Tsutsumi
+      ja: Hiroaki Tsutsumi
       person: ''
       role: Acoustic & Electric Guitar, Mandolin
     - name: Jesahm
+      en: Jesahm
+      ja: Jesahm
       person: ''
       role: Flute, Fretless Bass, Gut Guitar
     - name: Yuma Ito
+      en: Yuma Ito
+      ja: Yuma Ito
       person: ''
       role: Violin
     - name: su-kei
+      en: su-kei
+      ja: su-kei
       person: ''
       role: Mastering Engineering
   - game: mystery-dungeon-rescue-team-dx
     title: 宝可梦不可思议迷宫 救助队DX
+    title_en: 'Pokémon Mystery Dungeon: Rescue Team DX'
+    title_ja: ポケモン不思議のダンジョン 救助隊DX
     year: 2020
     composers:
     - name: Keisuke Ito
+      en: Keisuke Ito
+      ja: Keisuke Ito
       person: ''
       role: Music Arrangement & Composition
     - name: Arata Iiyoshi
+      en: Arata Iiyoshi
+      ja: Arata Iiyoshi
       person: ''
       role: Original Music Composition
     - name: Atsuhiro Ishizuna
+      en: Atsuhiro Ishizuna
+      ja: Atsuhiro Ishizuna
       person: ''
       role: Original Music Composition
     musicians: []
   - game: new-pokemon-snap
     title: New 宝可梦随乐拍
+    title_en: New Pokémon Snap
+    title_ja: New ポケモンスナップ
     year: 2021
     composers:
     - name: Hiroki Hashimoto
+      en: Hiroki Hashimoto
+      ja: Hiroki Hashimoto
       person: ''
       role: Lead Music Composer
     - name: Jesahm
+      en: Jesahm
+      ja: Jesahm
       person: ''
       role: Music Composers
     - name: 石川哲彦
+      en: LindaAI-CUE
+      ja: 石川哲彦
       person: ''
       role: Sound Design & Music Composers
     - name: Yoshinori Hirai
+      en: Yoshinori Hirai
+      ja: Yoshinori Hirai
       person: ''
       role: Sound Design & Music Composers
     - name: Junichi Nakatsuru
+      en: Junichi Nakatsuru
+      ja: Junichi Nakatsuru
       person: ''
       role: Music Composers
     musicians: []
   - game: detective-pikachu-returns
     title: 名侦探皮卡丘 闪电回归
+    title_en: Detective Pikachu Returns
+    title_ja: 帰ってきた 名探偵ピカチュウ
     year: 2023
     composers:
     - name: 橘田拓人
+      en: Takuto Kitsuta
+      ja: 橘田拓人
       person: kitsuta-takuto
       role: Music
     musicians:
     - name: Wakaba Kuriyama
+      en: Wakaba Kuriyama
+      ja: Wakaba Kuriyama
       person: ''
       role: Sound Recording
     - name: Hideyuki Hachisuka
+      en: Hideyuki Hachisuka
+      ja: Hideyuki Hachisuka
       person: ''
       role: Sound Recording
     - name: Yuji Tagami
+      en: Yuji Tagami
+      ja: Yuji Tagami
       person: ''
       role: Sound Recording
     - name: Sayaka Ninomiya
+      en: Sayaka Ninomiya
+      ja: Sayaka Ninomiya
       person: ''
       role: Sound Recording
     - name: Fuji Yamada
+      en: Fuji Yamada
+      ja: Fuji Yamada
       person: ''
       role: Sound Recording
   - game: sleep
     title: Pokémon Sleep
+    title_en: Pokémon Sleep
+    title_ja: Pokémon Sleep
     year: 2023
     composers: []
     musicians:
     - name: yas nakajima
+      en: yas nakajima
+      ja: yas nakajima
       person: ''
       role: Musician
   - game: trading-card-game-pocket
     title: 宝可梦集换式卡牌游戏 Pocket
+    title_en: Pokémon Trading Card Game Pocket
+    title_ja: Pokémon Trading Card Game Pocket
     year: 2024
     composers:
     - name: 橘田拓人
+      en: Takuto Kitsuta
+      ja: 橘田拓人
       person: kitsuta-takuto
       role: Music
     - name: Haruna Moriya
+      en: Haruna Moriya
+      ja: Haruna Moriya
       person: ''
       role: Music
     - name: dattxua
+      en: dattxua
+      ja: dattxua
       person: ''
       role: Composer/Sound Designer
     musicians: []

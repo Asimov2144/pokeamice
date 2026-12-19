@@ -9,6 +9,7 @@ the list and a "Pokémon design" credit agree, tinted when only the roll has
 it, hatched when only the list does. Everything comes from
 _data/pokemon_designers.yml (tools/build-designers.py); the search box and
 the by-designer / by-dex switch are the script at the bottom.
+Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
 {%- endcomment -%}
 {% assign D = site.data.pokemon_designers %}
 {% assign with_mons = D.designers | where_exp: "d", "d.pokemon.size > 0" %}
@@ -17,40 +18,71 @@ the by-designer / by-dex switch are the script at the bottom.
 {% assign gen_only = D.designers | where_exp: "d", "d.pokemon.size == 0" %}
 {% assign no_ref = D.dex | where_exp: "p", "p.refs.size == 0" %}
 {% assign original = D.dex | where_exp: "p", "p.supp != true" %}
+{% assign gf_total = D.cells.both | plus: D.cells.gf %}
 
-<div id="main" role="main">
+<div id="main" role="main" data-ref-lang="zh" data-title-zh="宝可梦设计者 - {{ site.title | escape }}" data-title-en="Pokémon Designers - {{ site.title | escape }}" data-title-ja="ポケモンデザイナー一覧 - {{ site.title | escape }}">
+  {% include ref-lang-script.html part="early" %}
   <div class="archive archive--person archive--credits archive--designers">
-    {% include crumbs.html %}
+    {% include ref-lang-bar.html section_en="Credits" section_ja="スタッフクレジット" section_url="/credits/" here_en="Pokémon Designers" here_ja="ポケモンデザイナー" %}
     <section class="people credits designers">
       <header class="people__head">
-        <p class="person__kicker">制作名单</p>
-        <h1 class="person__name">宝可梦设计者</h1>
-        <p class="people__lede">哪只宝可梦是谁设计的。清单整理自 gfworks 的 <a href="{{ D.source.url }}" rel="noopener">Pokémon Primary Designers</a>（原表更新至 {{ D.source.updated }}，{{ D.source.fetched }} 抓取；主站另有<a href="{{ D.source.mirror }}" rel="noopener">中文版</a>）：{{ D.designers.size }} 位设计者、{{ original.size }} 只宝可梦，{% if no_ref.size > 0 %}除 {{ no_ref.size }} 只原表没注出处的以外，{% endif %}每一只都带原表的出处编号，站内已有译文的出处直接连到译文。
+        <p class="person__kicker">{{ "制作名单" | tri: "Staff Credits", "スタッフクレジット" }}</p>
+        <h1 class="person__name">{{ "宝可梦设计者" | tri: "Pokémon Designers", "ポケモンデザイナー一覧" }}</h1>
+        <p class="people__lede rl-zh">哪只宝可梦是谁设计的。清单整理自 gfworks 的 <a href="{{ D.source.url }}" rel="noopener">Pokémon Primary Designers</a>（原表更新至 {{ D.source.updated }}，{{ D.source.fetched }} 抓取；主站另有<a href="{{ D.source.mirror }}" rel="noopener">中文版</a>）：{{ D.designers.size }} 位设计者、{{ original.size }} 只宝可梦，{% if no_ref.size > 0 %}除 {{ no_ref.size }} 只原表没注出处的以外，{% endif %}每一只都带原表的出处编号，站内已有译文的出处直接连到译文。
           原表没收的，本站按 Bulbapedia、访谈与官方书刊里的线索逐条追到原始出处，<a href="#supp-sources">补充了 {{ D.supp_count }} 条</a>（标「补」，出处编号 S1、S2…）；只有二手说法的没有收。
-          下面的世代表按本站<a href="{{ '/credits/' | relative_url }}">历作 staff 名单</a>逐作核对过：原表记的 {{ D.cells.both | plus: D.cells.gf }} 格里{% if D.cells.gf == 0 %}每一格都{% else %}有 {{ D.cells.both }} 格{% endif %}在名单里找得到「宝可梦设计」类署名{% if D.cells.gf > 0 %}，{{ D.cells.gf }} 格没找到{% endif %}；名单多出来的 {{ D.cells.credits }} 格和原表没收的 {{ D.extra.size }} 人另外标出。</p>
+          下面的世代表按本站<a href="{{ '/credits/' | relative_url }}">历作 staff 名单</a>逐作核对过：原表记的 {{ gf_total }} 格里{% if D.cells.gf == 0 %}每一格都{% else %}有 {{ D.cells.both }} 格{% endif %}在名单里找得到「宝可梦设计」类署名{% if D.cells.gf > 0 %}，{{ D.cells.gf }} 格没找到{% endif %}；名单多出来的 {{ D.cells.credits }} 格和原表没收的 {{ D.extra.size }} 人另外标出。</p>
+        <p class="people__lede rl-en" lang="en">Who designed which Pokémon. Compiled from gfworks’s <a href="{{ D.source.url }}" rel="noopener">Pokémon Primary Designers</a> (list updated {{ D.source.updated }}, archived {{ D.source.fetched }}; Chinese mirror on the <a href="{{ D.source.mirror }}" rel="noopener">main site</a>): {{ D.designers.size }} designers and {{ original.size }} Pokémon,{% if no_ref.size > 0 %} all with original citation numbers except {{ no_ref.size }} uncited entries{% else %} each carrying its original citation number{% endif %}, linked directly when the interview is archived here.
+          For entries omitted from the original list, we traced leads from Bulbapedia, developer interviews, and official art books back to primary sources and <a href="#supp-sources">added {{ D.supp_count }} entries</a> (marked “Add,” sources S1, S2…); secondhand claims without primary sources are excluded.
+          The generation grid below is cross-checked against our <a href="{{ '/credits/' | relative_url }}">game staff rolls</a>: {% if D.cells.gf == 0 %}all {{ gf_total }}{% else %}{{ D.cells.both }} of {{ gf_total }}{% endif %} cells from the original list match a Pokémon design credit{% if D.cells.gf > 0 %} ({{ D.cells.gf }} unmatched){% endif %}; {{ D.cells.credits }} additional credited cells and {{ D.extra.size }} other credited designers are highlighted separately.</p>
+        <p class="people__lede rl-ja" lang="ja">どのポケモンを誰がデザインしたかの一覧。gfworks の <a href="{{ D.source.url }}" rel="noopener">Pokémon Primary Designers</a>（元表更新 {{ D.source.updated }}・取得 {{ D.source.fetched }}、<a href="{{ D.source.mirror }}" rel="noopener">中国語版ミラー</a>あり）を基に、{{ D.designers.size }} 名のデザイナー・{{ original.size }} 匹を収録しています。{% if no_ref.size > 0 %}元表に出典記載のない {{ no_ref.size }} 匹を除き、{% endif %}すべての項目に元表の出典番号を付し、当サイトに収録済みのインタビューへ直接リンクしています。
+          元表にない項目は Bulbapedia・インタビュー・公式書籍の手がかりを一次出典までさかのぼって確認し、<a href="#supp-sources">{{ D.supp_count }} 件を補足</a>（「補」マーク、出典番号 S1・S2…）しました。二次情報のみのものは収録していません。
+          下の世代別一覧は当サイトの<a href="{{ '/credits/' | relative_url }}">歴代スタッフクレジット</a>と作品ごとに照合済みです：元表の {{ gf_total }} マスのうち{% if D.cells.gf == 0 %}すべて{% else %}{{ D.cells.both }} マス{% endif %}にポケモンデザイン系のクレジットが確認でき{% if D.cells.gf > 0 %}（{{ D.cells.gf }} マス未確認）{% endif %}、クレジットにのみ記載のある {{ D.cells.credits }} マスと元表未収録の {{ D.extra.size }} 名を分けて示しています。</p>
       </header>
 
-      <h2 class="credits__h2" id="grid">世代分工 <small>原表 × 名单</small></h2>
-      <p class="credits__help">一行一位设计者，一格一个世代；格子里的小方块是该世代的各部作品（如第 4 世代：钻石珍珠 / 白金 / 心金魂银），实心 = 那一作的名单里署名了宝可梦设计。悬停看职务原文，点格子跳到这个人。
+      <h2 class="credits__h2" id="grid"><span class="rl-zh">世代分工 <small>原表 × 名单</small></span><span class="rl-en" lang="en">Generation Matrix <small>gfworks × Staff Rolls</small></span><span class="rl-ja" lang="ja">世代別担当 <small>元一覧 × クレジット照合</small></span></h2>
+      <p class="credits__help rl-zh">一行一位设计者，一格一个世代；格子里的小方块是该世代的各部作品（如第 4 世代：钻石珍珠 / 白金 / 心金魂银），实心 = 那一作的名单里署名了宝可梦设计。悬停看职务原文，点格子跳到这个人。
         重制和续作会把原班设计者再署一遍（心金魂银、零之秘宝、Z-A），所以名单的格子比原表多。</p>
-      <p class="dz-legend"><i class="dz-key is-both"></i> 原表与名单一致　<i class="dz-key is-credits"></i> 名单有、原表没记{% if D.cells.gf > 0 %}　<i class="dz-key is-gf"></i> 原表有、名单没找到{% endif %}</p>
+      <p class="credits__help rl-en" lang="en">One row per designer, one cell per generation; each small pip represents a game in that generation (e.g., Gen 4: Diamond &amp; Pearl / Platinum / HeartGold &amp; SoulSilver), filled when the roll credits them for Pokémon design. Hover to read the exact credit title; click a cell to jump to that designer.
+        Remakes and expansions often carry forward original designers (HeartGold &amp; SoulSilver, The Hidden Treasure of Area Zero, Legends: Z-A), which is why staff rolls fill more cells than the original list.</p>
+      <p class="credits__help rl-ja" lang="ja">1行につき1名のデザイナー、1マスが1世代です。マス内の小さな四角はその世代の各作品（例：第4世代＝DP／プラチナ／HGSS）を示し、塗りつぶしはその作品のクレジットにポケモンデザイン系の記載があることを表します。ホバーで役職原文を表示、クリックで該当デザイナーへ移動します。
+        リメイクや追加コンテンツでは過去作のデザイナーも再掲されるため（HGSS・ゼロの秘宝・Z-A など）、クレジット側のマスが元表より多くなります。</p>
+      <p class="dz-legend">
+        <span class="rl-zh"><i class="dz-key is-both"></i> 原表与名单一致　<i class="dz-key is-credits"></i> 名单有、原表没记{% if D.cells.gf > 0 %}　<i class="dz-key is-gf"></i> 原表有、名单没找到{% endif %}</span>
+        <span class="rl-en" lang="en"><i class="dz-key is-both"></i> Both list &amp; roll &nbsp; <i class="dz-key is-credits"></i> Staff roll only{% if D.cells.gf > 0 %} &nbsp; <i class="dz-key is-gf"></i> Original list only{% endif %}</span>
+        <span class="rl-ja" lang="ja"><i class="dz-key is-both"></i> 元一覧・クレジット一致　<i class="dz-key is-credits"></i> クレジットのみ{% if D.cells.gf > 0 %}　<i class="dz-key is-gf"></i> 元一覧のみ{% endif %}</span>
+      </p>
       <div class="dz-scroll">
         <table class="dz-matrix">
           <thead>
             <tr>
-              <th scope="col" class="dz-name">设计者</th>
-              {% for g in D.gens %}<th scope="col" class="dz-gen g{{ g.gen }}" title="{% for x in g.games %}{{ x.title }}{% unless forloop.last %} / {% endunless %}{% endfor %}">{{ g.gen }}<small>世代</small></th>{% endfor %}
-              <th scope="col" class="dz-num" title="列出的宝可梦数（含本站补充）">只</th>
+              <th scope="col" class="dz-name">{{ "设计者" | tri: "Designer", "デザイナー" }}</th>
+              {% for g in D.gens %}
+                {% capture gt_zh %}{% for x in g.games %}{{ x.title }}{% unless forloop.last %} / {% endunless %}{% endfor %}{% endcapture %}
+                {% capture gt_en %}{% for x in g.games %}{{ x.title_en | default: x.title }}{% unless forloop.last %} / {% endunless %}{% endfor %}{% endcapture %}
+                {% capture gt_ja %}{% for x in g.games %}{{ x.title_ja | default: x.title_en }}{% unless forloop.last %} / {% endunless %}{% endfor %}{% endcapture %}
+                <th scope="col" class="dz-gen g{{ g.gen }}" title="{{ gt_zh | escape }}" data-title-en="{{ gt_en | escape }}" data-title-ja="{{ gt_ja | escape }}"><span class="rl-zh">{{ g.gen }}<small>世代</small></span><span class="rl-en" lang="en">{{ g.gen }}<small>Gen</small></span><span class="rl-ja" lang="ja">{{ g.gen }}<small>世代</small></span></th>
+              {% endfor %}
+              <th scope="col" class="dz-num" title="列出的宝可梦数（含本站补充）" data-title-en="Listed Pokémon (including site additions)" data-title-ja="掲載ポケモン数（補足を含む）">{{ "只" | tri: "Mons", "匹" }}</th>
             </tr>
           </thead>
           <tbody>
             {% for d in D.designers %}
+              {% assign d_ja = d.ja | default: d.name %}{% if d_ja == "" %}{% assign d_ja = d.name %}{% endif %}
               <tr>
-                <th scope="row" class="dz-name"><a href="#d-{{ d.id }}">{{ d.name }}</a><small lang="en">{{ d.en }}</small></th>
+                <th scope="row" class="dz-name">
+                  <a href="#d-{{ d.id }}">{{ d.name | escape | tri: d.en, d_ja }}</a>
+                  <small class="rl-zh" lang="en">{{ d.en }}</small>
+                  <small class="rl-en" lang="ja">{{ d_ja }}</small>
+                  <small class="rl-ja" lang="en">{{ d.en }}</small>
+                </th>
                 {% for c in d.gens %}
                   {% assign gg = D.gens[forloop.index0] %}
-                  {% capture tip %}第 {{ c.gen }} 世代{% if c.state == "both" %}：原表与名单一致{% elsif c.state == "credits" %}：名单有、原表没记{% elsif c.state == "gf" %}：原表有，名单里没有宝可梦设计署名{% endif %}{% for x in c.games %}&#10;{{ x.title }} · {{ x.role }}{% endfor %}{% for x in c.other %}&#10;{{ x.short }} · {{ x.role }}{% endfor %}{% endcapture %}
-                  <td class="dz-cell g{{ c.gen }}{% if c.state != '' %} is-{{ c.state }}{% endif %}"{% if c.state != '' %} title="{{ tip | strip }}"{% endif %}>
+                  {% if c.state != '' %}
+                    {% capture tip_zh %}第 {{ c.gen }} 世代{% if c.state == "both" %}：原表与名单一致{% elsif c.state == "credits" %}：名单有、原表没记{% elsif c.state == "gf" %}：原表有，名单里没有宝可梦设计署名{% endif %}{% for x in c.games %}&#10;{{ x.title }} · {{ x.role }}{% endfor %}{% for x in c.other %}&#10;{{ x.short }} · {{ x.role }}{% endfor %}{% endcapture %}
+                    {% capture tip_en %}Gen {{ c.gen }}{% if c.state == "both" %}: in both list and staff roll{% elsif c.state == "credits" %}: in staff roll only{% elsif c.state == "gf" %}: in original list only (no design credit found){% endif %}{% for x in c.games %}&#10;{{ x.title_en | default: x.title }} · {{ x.role }}{% endfor %}{% for x in c.other %}&#10;{{ x.short_en | default: x.short }} · {{ x.role }}{% endfor %}{% endcapture %}
+                    {% capture tip_ja %}第{{ c.gen }}世代{% if c.state == "both" %}：元一覧・クレジット一致{% elsif c.state == "credits" %}：クレジットのみ{% elsif c.state == "gf" %}：元一覧のみ（デザイン記載なし）{% endif %}{% for x in c.games %}&#10;{{ x.title_ja | default: x.title_en }} · {{ x.role_ja | default: x.role }}{% endfor %}{% for x in c.other %}&#10;{{ x.short_ja | default: x.short }} · {{ x.role }}{% endfor %}{% endcapture %}
+                  {% endif %}
+                  <td class="dz-cell g{{ c.gen }}{% if c.state != '' %} is-{{ c.state }}{% endif %}"{% if c.state != '' %} title="{{ tip_zh | strip }}" data-title-en="{{ tip_en | strip }}" data-title-ja="{{ tip_ja | strip }}"{% endif %}>
                     {%- if c.state != '' -%}
                       <a href="#d-{{ d.id }}"><span class="dz-pips">{% for x in gg.games %}{% assign hit = c.games | where: "game", x.game | first %}<i{% if hit %} class="on"{% endif %}></i>{% endfor %}</span></a>
                     {%- endif -%}
@@ -64,25 +96,32 @@ the by-designer / by-dex switch are the script at the bottom.
       </div>
 
       <div class="dz-bar" id="pokemon">
-        <div class="om-seg" role="group" aria-label="怎么排">
-          <button type="button" class="is-on" data-dz-view="person">按设计者</button><button type="button" data-dz-view="dex">按图鉴编号</button>
+        <div class="om-seg" role="group" aria-label="视图切换" data-aria-en="View mode" data-aria-ja="表示切替">
+          <button type="button" class="is-on" aria-pressed="true" data-dz-view="person">{{ "按设计者" | tri: "By designer", "デザイナー別" }}</button><button type="button" aria-pressed="false" data-dz-view="dex">{{ "按图鉴编号" | tri: "By Pokédex #", "図鑑番号順" }}</button>
         </div>
-        <input type="search" id="dz-q" placeholder="搜宝可梦或设计者：中 / 日 / 英名、图鉴号" autocomplete="off">
-        <span class="dz-count" id="dz-count"></span>
+        <input type="search" id="dz-q" aria-label="搜索宝可梦或设计者" data-aria-en="Search Pokémon or designers" data-aria-ja="ポケモン・デザイナーを検索" placeholder="搜宝可梦或设计者：中 / 日 / 英名、图鉴号" data-ph-en="Search Pokémon or designers (EN / JA / ZH / #dex)" data-ph-ja="ポケモン・デザイナーを検索（日・英・中・図鑑番号）" autocomplete="off">
+        <span class="dz-count" id="dz-count" aria-live="polite"></span>
       </div>
-      <p class="credits__help">数字是下面「出处」里的编号，S 开头的是<a href="#supp-sources">补充出处</a>；角上标「补」的是原表没有、本站补充的；虚线框是原表自己打了问号、没注出处，或出处只说了一半的。精灵图里超级进化、超极巨化、究极与暗影宝可梦用原形代替。</p>
+      <p class="credits__help rl-zh">数字是下面「出处」里的编号，S 开头的是<a href="#supp-sources">补充出处</a>；角上标「补」的是原表没有、本站补充的；虚线框是原表自己打了问号、没注出处，或出处只说了一半的。精灵图里超级进化、超极巨化、究极与暗影宝可梦用原形代替。</p>
+      <p class="credits__help rl-en" lang="en">Numbers link to the <a href="#sources">Sources</a> list below; S-prefixed codes link to <a href="#supp-sources">Supplementary sources</a>. Cards tagged “Add” were added from primary sources beyond the original list; dashed borders mark uncertain, uncited, or partially verified attributions. Mega, Gigantamax, Ultra, and Shadow forms use their base species sprite.</p>
+      <p class="credits__help rl-ja" lang="ja">番号は下の<a href="#sources">出典</a>に対応し、S 始まりの番号は<a href="#supp-sources">補足出典</a>です。「補」タグは元一覧に未掲載で一次出典から補足した項目、破線枠は元表に疑問符があるもの・出典未記載・一部未確認の項目を示します。メガシンカ・キョダイマックス・ウルトラ・ダークの姿は通常の姿のスプライトで代用しています。</p>
 
       <div class="dz-view" data-dz-pane="person">
         {% for d in with_mons %}
+          {% assign d_ja = d.ja | default: d.name %}{% if d_ja == "" %}{% assign d_ja = d.name %}{% endif %}
           <article class="dz-person" id="d-{{ d.id }}" data-q="{{ d.name }} {{ d.ja }} {{ d.en | downcase }}">
             <header class="dz-person__head">
               {% if d.avatar %}<img class="dz-person__avatar" src="{{ d.avatar | relative_url }}" alt="" width="52" height="52" loading="lazy">{% else %}<span class="dz-person__avatar is-blank" aria-hidden="true">{{ d.name | slice: 0 }}</span>{% endif %}
               <div class="dz-person__id">
-                <h3 class="dz-person__name">{% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name }}</a>{% else %}{{ d.name }}{% endif %}
-                  <small>{% if d.ja != d.name %}<span lang="ja">{{ d.ja }}</span> · {% endif %}<span lang="en">{{ d.en }}</span> · {{ d.pokemon.size }} 只</small></h3>
-                <p class="dz-person__credits">名单署名
+                <h3 class="dz-person__name">
+                  {% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name | escape | tri: d.en, d_ja }}</a>{% else %}{{ d.name | escape | tri: d.en, d_ja }}{% endif %}
+                  <small class="rl-zh">{% if d.ja != "" and d.ja != d.name %}<span lang="ja">{{ d.ja }}</span> · {% endif %}<span lang="en">{{ d.en }}</span> · {{ d.pokemon.size }} 只</small>
+                  <small class="rl-en" lang="en">{% if d_ja != d.en %}<span lang="ja">{{ d_ja }}</span> · {% endif %}{{ d.pokemon.size }} Pokémon</small>
+                  <small class="rl-ja" lang="ja"><span lang="en">{{ d.en }}</span> · {{ d.pokemon.size }} 匹</small>
+                </h3>
+                <p class="dz-person__credits">{{ "名单署名" | tri: "Credited in", "クレジット" }}
                   {%- for c in d.gens -%}{%- for x in c.games -%}
-                    <a class="{% if c.state == 'credits' %}is-credits{% endif %}" href="{{ '/credits/' | append: x.game | append: '/' | relative_url }}" title="{{ x.title }} · {{ x.role }}{% if x.role_ja != '' %}（{{ x.role_ja }}）{% endif %}">{{ x.short }}</a>
+                    <a class="{% if c.state == 'credits' %}is-credits{% endif %}" href="{{ '/credits/' | append: x.game | append: '/' | relative_url }}" title="{{ x.title }} · {{ x.role }}{% if x.role_ja != '' %}（{{ x.role_ja }}）{% endif %}" data-title-en="{{ x.title_en | default: x.title | escape }} · {{ x.role | escape }}" data-title-ja="{{ x.title_ja | default: x.title_en | escape }} · {{ x.role_ja | default: x.role | escape }}">{{ x.short | escape | tri: x.short_en, x.short_ja }}</a>
                   {%- endfor -%}{%- endfor -%}
                 </p>
               </div>
@@ -94,12 +133,16 @@ the by-designer / by-dex switch are the script at the bottom.
         {% endfor %}
 
         {% if D.unknown.size > 0 %}
-          <article class="dz-person" id="d-unknown-a" data-q="不明人物 unknown">
+          <article class="dz-person" id="d-unknown-a" data-q="不明人物 unknown 不明">
             <header class="dz-person__head">
               <span class="dz-person__avatar is-blank" aria-hidden="true">?</span>
               <div class="dz-person__id">
-                <h3 class="dz-person__name">不明人物 A <small><span lang="en">unknown person A</span> · {{ D.unknown.size }} 只</small></h3>
-                <p class="dz-person__credits">原表认为这几只出自同一位尚未查明的设计者，没有注出处。</p>
+                <h3 class="dz-person__name">{{ "不明人物 A" | tri: "Unknown Designer A", "不明のデザイナー A" }}
+                  <small class="rl-zh"><span lang="en">unknown person A</span> · {{ D.unknown.size }} 只</small>
+                  <small class="rl-en" lang="en">{{ D.unknown.size }} Pokémon</small>
+                  <small class="rl-ja" lang="ja"><span lang="en">unknown person A</span> · {{ D.unknown.size }} 匹</small>
+                </h3>
+                <p class="dz-person__credits">{{ "原表认为这几只出自同一位尚未查明的设计者，没有注出处。" | tri: "Grouped together in the original list as the work of one unidentified designer; no source cited.", "元一覧では同一の未特定デザイナーによるものとされていますが、出典の記載はありません。" }}</p>
               </div>
             </header>
             <ul class="dz-mons">
@@ -109,16 +152,19 @@ the by-designer / by-dex switch are the script at the bottom.
         {% endif %}
 
         <section class="dz-genonly" aria-labelledby="genonly">
-          <h3 class="dz-sub" id="genonly">只知道参与世代的设计者 <small>{{ gen_only.size }}</small></h3>
-          <p class="credits__help">原表把这些人列进了世代表，但没有列出他们设计的具体宝可梦。</p>
+          <h3 class="dz-sub" id="genonly">{{ "只知道参与世代的设计者" | tri: "Designers known by generation only", "参加世代のみ判明しているデザイナー" }} <small>{{ gen_only.size }}</small></h3>
+          <p class="credits__help">{{ "原表把这些人列进了世代表，但没有列出他们设计的具体宝可梦。" | tri: "Included in gfworks’s generation table, without specific Pokémon attributions.", "元一覧の世代別表に掲載されていますが、担当した個別のポケモンは記載されていません。" }}</p>
           <ul class="dz-genonly__list">
             {% for d in gen_only %}
+              {% assign d_ja = d.ja | default: d.name %}{% if d_ja == "" %}{% assign d_ja = d.name %}{% endif %}
               <li id="d-{{ d.id }}" data-q="{{ d.name }} {{ d.ja }} {{ d.en | downcase }}">
-                <b>{% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name }}</a>{% else %}{{ d.name }}{% endif %}</b>
-                <small lang="en">{{ d.en }}</small>
+                <b>{% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name | escape | tri: d.en, d_ja }}</a>{% else %}{{ d.name | escape | tri: d.en, d_ja }}{% endif %}</b>
+                <small class="rl-zh" lang="en">{{ d.en }}</small>
+                <small class="rl-en" lang="ja">{{ d_ja }}</small>
+                <small class="rl-ja" lang="en">{{ d.en }}</small>
                 <span class="dz-person__credits">
                   {%- for c in d.gens -%}{%- for x in c.games -%}
-                    <a class="{% if c.state == 'credits' %}is-credits{% endif %}" href="{{ '/credits/' | append: x.game | append: '/' | relative_url }}" title="{{ x.title }} · {{ x.role }}{% if x.role_ja != '' %}（{{ x.role_ja }}）{% endif %}">{{ x.short }}</a>
+                    <a class="{% if c.state == 'credits' %}is-credits{% endif %}" href="{{ '/credits/' | append: x.game | append: '/' | relative_url }}" title="{{ x.title }} · {{ x.role }}{% if x.role_ja != '' %}（{{ x.role_ja }}）{% endif %}" data-title-en="{{ x.title_en | default: x.title | escape }} · {{ x.role | escape }}" data-title-ja="{{ x.title_ja | default: x.title_en | escape }} · {{ x.role_ja | default: x.role | escape }}">{{ x.short | escape | tri: x.short_en, x.short_ja }}</a>
                   {%- endfor -%}{%- endfor -%}
                 </span>
               </li>
@@ -132,26 +178,40 @@ the by-designer / by-dex switch are the script at the bottom.
           {% for p in D.dex %}{% include designer-mon.html p=p who=true %}{% endfor %}
         </ul>
       </div>
-      <p class="dz-empty" id="dz-empty" hidden>没有找到。原表只收了有公开出处的设计者，大多数宝可梦的设计者没有公开。</p>
+      <p class="dz-empty" id="dz-empty" hidden>{{ "没有找到。原表只收了有公开出处的设计者，大多数宝可梦的设计者没有公开。" | tri: "No matches found. Only Pokémon with publicly documented designers are listed here; most species remain unattributed.", "該当する項目が見つかりませんでした。出典が確認されたポケモンを中心に収録しているため、多くのポケモンはデザイナー非公表です。" }}</p>
 
       {% if D.extra.size > 0 %}
-        <h2 class="credits__h2" id="extra">名单里还有这些人 <small>{{ D.extra.size }}</small></h2>
-        <p class="credits__help">核心作品名单里署名了宝可梦设计、原表没有收的人。从剑·盾起，名单里有些栏目把宝可梦和人物设计并在一起（剑·盾 Concept Design Planning: Pokémon &amp; Character Design、阿尔宙斯 Concept Art, Pokémon &amp; Human Designs 等），署在这些栏里的人不一定都画过宝可梦，所以这一批多在第 8、9 世代；{% if extra_cards.size > 0 %}其中 {{ extra_cards.size }} 人后来在访谈里说明了自己设计的宝可梦，名字连到上面的卡片；其余的人{% else %}他们{% endif %}具体画了哪只没有公开出处。悬停格子看职务原文。</p>
+        <h2 class="credits__h2" id="extra">{{ "名单里还有这些人" | tri: "Also credited for Pokémon design", "クレジット掲載のその他のデザイナー" }} <small>{{ D.extra.size }}</small></h2>
+        <p class="credits__help rl-zh">核心作品名单里署名了宝可梦设计、原表没有收的人。从剑·盾起，名单里有些栏目把宝可梦和人物设计并在一起（剑·盾 Concept Design Planning: Pokémon &amp; Character Design、阿尔宙斯 Concept Art, Pokémon &amp; Human Designs 等），署在这些栏里的人不一定都画过宝可梦，所以这一批多在第 8、9 世代；{% if extra_cards.size > 0 %}其中 {{ extra_cards.size }} 人后来在访谈里说明了自己设计的宝可梦，名字连到上面的卡片；其余的人{% else %}他们{% endif %}具体画了哪只没有公开出处。悬停格子看职务原文。</p>
+        <p class="credits__help rl-en" lang="en">Staff credited under Pokémon design roles in core game rolls who are absent from gfworks’s list. From Pokémon Sword and Shield onward, several credit sections combine Pokémon and human character design (such as “Concept Design Planning: Pokémon &amp; Character Design” and “Concept Art, Pokémon &amp; Human Designs”), so not everyone listed necessarily designed Pokémon—hence the concentration in Generations 8 and 9. {% if extra_cards.size > 0 %}{{ extra_cards.size }} of them later identified their Pokémon in interviews and link to their cards above; the rest{% else %}The rest{% endif %} have no publicly documented species attributions. Hover any cell to see the exact credit.</p>
+        <p class="credits__help rl-ja" lang="ja">本編スタッフクレジットにポケモンデザイン系の記載があり、元一覧には未収録のスタッフです。『ソード・シールド』以降はポケモンと人物のデザイン欄が統合されている例が多く（Concept Design Planning: Pokémon &amp; Character Design など）、全員がポケモンを担当したとは限らないため第8・9世代に集中しています。{% if extra_cards.size > 0 %}このうち {{ extra_cards.size }} 名はインタビュー等で担当ポケモンが判明しており上のカードへリンクしています。{% endif %}セルにホバーすると役職原文を確認できます。</p>
         <div class="dz-scroll dz-scroll--extra">
           <table class="dz-matrix dz-matrix--extra">
             <thead>
               <tr>
-                <th scope="col" class="dz-name">名单署名者</th>
-                {% for g in D.gens %}<th scope="col" class="dz-gen g{{ g.gen }}">{{ g.gen }}<small>世代</small></th>{% endfor %}
+                <th scope="col" class="dz-name">{{ "名单署名者" | tri: "Credited staff", "クレジット掲載者" }}</th>
+                {% for g in D.gens %}<th scope="col" class="dz-gen g{{ g.gen }}"><span class="rl-zh">{{ g.gen }}<small>世代</small></span><span class="rl-en" lang="en">{{ g.gen }}<small>Gen</small></span><span class="rl-ja" lang="ja">{{ g.gen }}<small>世代</small></span></th>{% endfor %}
               </tr>
             </thead>
             <tbody>
               {% for e in D.extra %}
+                {% assign e_zh = e.name | default: e.ja | default: e.en %}
+                {% assign e_ja = e.ja | default: e.name | default: e.en %}{% if e_ja == "" %}{% assign e_ja = e.en %}{% endif %}
                 <tr>
-                  <th scope="row" class="dz-name">{% if e.card %}<a href="#d-{{ e.card }}">{{ e.name | default: e.ja }}</a>{% elsif e.person %}<a href="{{ '/people/' | append: e.person | append: '/' | relative_url }}">{{ e.name | default: e.en }}</a>{% else %}{{ e.ja | default: e.en }}{% endif %}<small lang="en">{{ e.en }}</small></th>
+                  <th scope="row" class="dz-name">
+                    {% if e.card %}<a href="#d-{{ e.card }}">{{ e_zh | escape | tri: e.en, e_ja }}</a>{% elsif e.person %}<a href="{{ '/people/' | append: e.person | append: '/' | relative_url }}">{{ e_zh | escape | tri: e.en, e_ja }}</a>{% else %}{{ e_zh | escape | tri: e.en, e_ja }}{% endif %}
+                    <small class="rl-zh" lang="en">{{ e.en }}</small>
+                    {% if e_ja != e.en %}<small class="rl-en" lang="ja">{{ e_ja }}</small>{% endif %}
+                    <small class="rl-ja" lang="en">{{ e.en }}</small>
+                  </th>
                   {% for c in e.gens %}
                     {% assign gg = D.gens[forloop.index0] %}
-                    <td class="dz-cell g{{ c.gen }}{% if c.games.size > 0 %} is-credits{% endif %}"{% if c.games.size > 0 %} title="{% for x in c.games %}{{ x.title }} · {{ x.role }}{% unless forloop.last %}&#10;{% endunless %}{% endfor %}"{% endif %}>
+                    {% if c.games.size > 0 %}
+                      {% capture etip_zh %}{% for x in c.games %}{{ x.title }} · {{ x.role }}{% unless forloop.last %}&#10;{% endunless %}{% endfor %}{% endcapture %}
+                      {% capture etip_en %}{% for x in c.games %}{{ x.title_en | default: x.title }} · {{ x.role }}{% unless forloop.last %}&#10;{% endunless %}{% endfor %}{% endcapture %}
+                      {% capture etip_ja %}{% for x in c.games %}{{ x.title_ja | default: x.title_en }} · {{ x.role_ja | default: x.role }}{% unless forloop.last %}&#10;{% endunless %}{% endfor %}{% endcapture %}
+                    {% endif %}
+                    <td class="dz-cell g{{ c.gen }}{% if c.games.size > 0 %} is-credits{% endif %}"{% if c.games.size > 0 %} title="{{ etip_zh | escape }}" data-title-en="{{ etip_en | escape }}" data-title-ja="{{ etip_ja | escape }}"{% endif %}>
                       {%- if c.games.size > 0 -%}<span class="dz-pips">{% for x in gg.games %}{% assign hit = c.games | where: "game", x.game | first %}<i{% if hit %} class="on"{% endif %}></i>{% endfor %}</span>{%- endif -%}
                     </td>
                   {% endfor %}
@@ -162,55 +222,115 @@ the by-designer / by-dex switch are the script at the bottom.
         </div>
       {% endif %}
 
-      <h2 class="credits__h2" id="sources">出处 <small>{{ D.sources.size }}</small></h2>
-      <p class="credits__help">编号与原表一致。<b>本站译文</b>是站内已收录的同一篇访谈；推特等社交网站的帖子可能已删除或需要登录。</p>
+      <h2 class="credits__h2" id="sources">{{ "出处" | tri: "Sources", "出典" }} <small>{{ D.sources.size }}</small></h2>
+      <p class="credits__help rl-zh">编号与原表一致。<b>本站译文</b>是站内已收录的同一篇访谈；推特等社交网站的帖子可能已删除或需要登录。</p>
+      <p class="credits__help rl-en" lang="en">Numbered to match gfworks’s original list. <b>Archived here</b> links to the same interview in our library (with English text when available); social media posts may be deleted or require sign-in.</p>
+      <p class="credits__help rl-ja" lang="ja">番号は元一覧と一致します。<b>当サイト収録</b>は同一インタビューの当サイト内ページへのリンクです（日本語版がある場合は直接リンクします）。SNS 投稿は削除済みやログイン必須の場合があります。</p>
       <ol class="dz-sources">
         {% for s in D.sources %}
           <li id="src-{{ s.n }}" value="{{ s.n }}">
-            {% if s.zh %}<b>{{ s.zh }}</b>{% elsif s.text != "" %}<b>{{ s.text }}</b>{% endif %}
-            {% if s.post %}{% assign sp_path = "_posts/" | append: s.post | append: ".md" %}{% assign sp = site.posts | where: "path", sp_path | first %}{% if sp %}<a class="dz-src__post" href="{{ sp.url | relative_url }}"><small>本站译文</small>{{ sp.title }}</a>{% endif %}{% endif %}
-            {% for l in s.links %}<a class="dz-src__link" href="{{ l.url }}" rel="noopener">{{ l.label }}</a>{% if l.archived %}<small class="dz-src__tag">存档</small>{% endif %}{% endfor %}
-            {% if s.used.size > 0 %}<span class="dz-src__used">{% for u in s.used %}<a href="#d-{{ u.designer }}">{{ u.zh }}</a>{% unless forloop.last %}、{% endunless %}{% endfor %}</span>{% endif %}
+            {% if s.zh %}<b>{{ s.zh | escape | tri: s.en, s.ja }}</b>{% elsif s.text != "" %}<b>{{ s.text | escape }}</b>{% endif %}
+            {% if s.post %}
+              {% assign sp = s.post | post_by_stem %}
+              {% if sp %}
+                {% assign ja_u = site.data.ja_edition[s.post] %}
+                <a class="dz-src__post rl-zh" href="{{ sp.url | relative_url }}"><small>本站译文</small>{{ sp.title | escape }}</a>
+                {% if sp.english %}
+                  <a class="dz-src__post rl-en" lang="en" href="{{ sp.url | relative_url }}?lang=en"><small>English translation</small>{{ sp.english.title | escape }}</a>
+                {% else %}
+                  <a class="dz-src__post rl-en" lang="en" href="{{ sp.url | relative_url }}"><small>Archived here (ZH)</small>{{ sp.title | escape }}</a>
+                {% endif %}
+                {% if ja_u %}
+                  <a class="dz-src__post rl-ja" lang="ja" href="{{ ja_u | relative_url }}"><small>日本語版</small>{{ sp.source.title | default: sp.title | escape }}</a>
+                {% else %}
+                  <a class="dz-src__post rl-ja" lang="ja" href="{{ sp.url | relative_url }}"><small>当サイト収録（中国語）</small>{{ sp.title | escape }}</a>
+                {% endif %}
+              {% endif %}
+            {% endif %}
+            {% for l in s.links %}<a class="dz-src__link" href="{{ l.url }}" rel="noopener">{{ l.label | escape }}</a>{% if l.archived %}<small class="dz-src__tag">{{ "存档" | tri: "Archived", "アーカイブ" }}</small>{% endif %}{% endfor %}
+            {% if s.used.size > 0 %}
+              <span class="dz-src__used rl-zh">{% for u in s.used %}<a href="#d-{{ u.designer }}">{{ u.zh | escape }}</a>{% unless forloop.last %}、{% endunless %}{% endfor %}</span>
+              <span class="dz-src__used rl-en" lang="en">{% for u in s.used %}<a href="#d-{{ u.designer }}">{{ u.en | default: u.zh | escape }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+              <span class="dz-src__used rl-ja" lang="ja">{% for u in s.used %}<a href="#d-{{ u.designer }}">{{ u.ja | default: u.zh | escape }}</a>{% unless forloop.last %}、{% endunless %}{% endfor %}</span>
+            {% endif %}
           </li>
         {% endfor %}
       </ol>
 
       {% if D.supp_sources.size > 0 %}
-        <h2 class="credits__h2" id="supp-sources">补充出处 <small>{{ D.supp_sources.size }}</small></h2>
-        <p class="credits__help">标「补」的条目用的出处。线索多来自 Bulbapedia 的设计者与宝可梦条目，但这里只列它们所引的原始出处（本人帖子、访谈、官方书刊、视频）；2026 年 12 月逐条对过原话，没能看到原文的会在出处后面注明。补充条目也会直接用上面原表的出处编号。</p>
+        <h2 class="credits__h2" id="supp-sources">{{ "补充出处" | tri: "Supplementary Sources", "補足出典" }} <small>{{ D.supp_sources.size }}</small></h2>
+        <p class="credits__help rl-zh">标「补」的条目用的出处。线索多来自 Bulbapedia 的设计者与宝可梦条目，但这里只列它们所引的原始出处（本人帖子、访谈、官方书刊、视频）；2026 年 12 月逐条对过原话，没能看到原文的会在出处后面注明。补充条目也会直接用上面原表的出处编号。</p>
+        <p class="credits__help rl-en" lang="en">Primary sources for entries marked “Add.” Leads mostly came from Bulbapedia’s designer and species pages, but only the underlying primary sources (creator posts, interviews, official books, videos) are cited here. Every quote was re-checked in December 2026; sources we could not verify directly are explicitly noted. Supplementary entries may also cite original source numbers above.</p>
+        <p class="credits__help rl-ja" lang="ja">「補」タグ付き項目の出典です。手がかりの多くは Bulbapedia から得ていますが、ここでは本人の投稿・インタビュー・公式書籍・動画などの一次出典のみを掲載しています。2026年12月に原文を1件ずつ照合し、原典を直接確認できなかったものは明記しています。</p>
         <ol class="dz-sources dz-sources--supp">
           {% for s in D.supp_sources %}
             <li id="src-{{ s.id }}">
-              <b class="dz-src__id">{{ s.id }}</b><b>{{ s.label }}</b>
-              {% if s.post %}{% assign sp_path = "_posts/" | append: s.post | append: ".md" %}{% assign sp = site.posts | where: "path", sp_path | first %}{% if sp %}<a class="dz-src__post" href="{{ sp.url | relative_url }}"><small>{% if sp.source_record %}来源记录{% else %}本站译文{% endif %}</small>{{ sp.title }}</a>{% endif %}{% endif %}
-              {% if s.url %}<a class="dz-src__link" href="{{ s.url }}" rel="noopener">{{ s.url | remove: "https://" | remove: "http://" | remove: "www." | truncate: 64 }}</a>{% if s.url contains "web.archive.org" %}<small class="dz-src__tag">存档</small>{% endif %}{% endif %}
-              {% for u in s.also %}<a class="dz-src__link" href="{{ u }}" rel="noopener">另一条</a>{% endfor %}
-              {% if s.used.size > 0 %}<span class="dz-src__used">{% for u in s.used %}<a href="#d-{{ u.designer }}">{{ u.zh }}</a>{% unless forloop.last %}、{% endunless %}{% endfor %}</span>{% endif %}
+              <b class="dz-src__id">{{ s.id }}</b><b>{{ s.label | escape | tri: s.label_en, s.label_ja }}</b>
+              {% if s.post %}
+                {% assign sp = s.post | post_by_stem %}
+                {% if sp %}
+                  {% assign ja_u = site.data.ja_edition[s.post] %}
+                  <a class="dz-src__post rl-zh" href="{{ sp.url | relative_url }}"><small>{% if sp.source_record %}来源记录{% else %}本站译文{% endif %}</small>{{ sp.title | escape }}</a>
+                  {% if sp.english %}
+                    <a class="dz-src__post rl-en" lang="en" href="{{ sp.url | relative_url }}?lang=en"><small>English translation</small>{{ sp.english.title | escape }}</a>
+                  {% else %}
+                    <a class="dz-src__post rl-en" lang="en" href="{{ sp.url | relative_url }}"><small>{% if sp.source_record %}Source record (ZH){% else %}Archived here (ZH){% endif %}</small>{{ sp.title | escape }}</a>
+                  {% endif %}
+                  {% if ja_u %}
+                    <a class="dz-src__post rl-ja" lang="ja" href="{{ ja_u | relative_url }}"><small>日本語版</small>{{ sp.source.title | default: sp.title | escape }}</a>
+                  {% else %}
+                    <a class="dz-src__post rl-ja" lang="ja" href="{{ sp.url | relative_url }}"><small>{% if sp.source_record %}出典記録（中国語）{% else %}当サイト収録（中国語）{% endif %}</small>{{ sp.title | escape }}</a>
+                  {% endif %}
+                {% endif %}
+              {% endif %}
+              {% if s.url %}<a class="dz-src__link" href="{{ s.url }}" rel="noopener">{{ s.url | remove: "https://" | remove: "http://" | remove: "www." | truncate: 64 }}</a>{% if s.url contains "web.archive.org" %}<small class="dz-src__tag">{{ "存档" | tri: "Archived", "アーカイブ" }}</small>{% endif %}{% endif %}
+              {% for u in s.also %}<a class="dz-src__link" href="{{ u }}" rel="noopener">{{ "另一条" | tri: "Additional post", "別投稿" }}</a>{% endfor %}
+              {% if s.used.size > 0 %}
+                <span class="dz-src__used rl-zh">{% for u in s.used %}<a href="#d-{{ u.designer }}">{{ u.zh | escape }}</a>{% unless forloop.last %}、{% endunless %}{% endfor %}</span>
+                <span class="dz-src__used rl-en" lang="en">{% for u in s.used %}<a href="#d-{{ u.designer }}">{{ u.en | default: u.zh | escape }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+                <span class="dz-src__used rl-ja" lang="ja">{% for u in s.used %}<a href="#d-{{ u.designer }}">{{ u.ja | default: u.zh | escape }}</a>{% unless forloop.last %}、{% endunless %}{% endfor %}</span>
+              {% endif %}
             </li>
           {% endfor %}
         </ol>
         {% if D.rejected.size > 0 %}
           <details class="dz-changelog">
-            <summary>查过但没有收的线索（{{ D.rejected.size }} 条）</summary>
-            <ul>{% for r in D.rejected %}<li><b>{{ r.lead }}</b>：{{ r.why }}</li>{% endfor %}</ul>
+            <summary><span class="rl-zh">查过但没有收的线索（{{ D.rejected.size }} 条）</span><span class="rl-en" lang="en">Checked but excluded leads ({{ D.rejected.size }})</span><span class="rl-ja" lang="ja">確認済み・未収録の手がかり（{{ D.rejected.size }} 件）</span></summary>
+            <ul>
+              {% for r in D.rejected %}
+                <li>
+                  <span class="rl-zh"><b>{{ r.lead | escape }}</b>：{{ r.why | escape }}</span>
+                  <span class="rl-en" lang="en"><b>{{ r.lead_en | default: r.lead | escape }}</b>: {{ r.why_en | default: r.why | escape }}</span>
+                  <span class="rl-ja" lang="ja"><b>{{ r.lead_ja | default: r.lead | escape }}</b>：{{ r.why_ja | default: r.why | escape }}</span>
+                </li>
+              {% endfor %}
+            </ul>
           </details>
         {% endif %}
       {% endif %}
 
       <details class="dz-changelog">
-        <summary>原表更新记录（{{ D.changelog.size }} 条，英文原文）</summary>
-        <ul>{% for c in D.changelog %}<li><time datetime="{{ c.date }}">{{ c.date }}</time> {{ c.text }}</li>{% endfor %}</ul>
+        <summary><span class="rl-zh">原表更新记录（{{ D.changelog.size }} 条，英文原文）</span><span class="rl-en" lang="en">Original list changelog ({{ D.changelog.size }} entries)</span><span class="rl-ja" lang="ja">元一覧の更新履歴（{{ D.changelog.size }} 件・英語原文）</span></summary>
+        <ul>{% for c in D.changelog %}<li><time datetime="{{ c.date }}">{{ c.date }}</time> {{ c.text | escape }}</li>{% endfor %}</ul>
       </details>
-      <p class="credits__help dz-colophon">数据：<code>tools/build-designers.py</code> 读原表快照 <code>archive/designers/gfworks-designer.html</code>、补充条目 <code>archive/designers/supplement.yml</code>、历作名单索引与人物库生成；宝可梦中文名取自 52poke。补充线索由 <code>tools/research-designers.py</code> 从 Bulbapedia 收集。原表或名单更新后重跑脚本即可。</p>
+      <p class="credits__help dz-colophon rl-zh">数据：<code>tools/build-designers.py</code> 读原表快照 <code>archive/designers/gfworks-designer.html</code>、补充条目 <code>archive/designers/supplement.yml</code>、历作名单索引与人物库生成；宝可梦中文名取自 52poke。补充线索由 <code>tools/research-designers.py</code> 从 Bulbapedia 收集。原表或名单更新后重跑脚本即可。</p>
+      <p class="credits__help dz-colophon rl-en" lang="en">Data pipeline: built by <code>tools/build-designers.py</code> from the archived gfworks snapshot (<code>archive/designers/gfworks-designer.html</code>), supplementary primary sources (<code>archive/designers/supplement.yml</code>), game staff rolls, and the people registry; Chinese species names from 52poke. Re-run when the source list or credits update.</p>
+      <p class="credits__help dz-colophon rl-ja" lang="ja">データ生成：<code>tools/build-designers.py</code> により元一覧スナップショット（<code>archive/designers/gfworks-designer.html</code>）、補足データ（<code>archive/designers/supplement.yml</code>）、歴代クレジット索引・人物データベースから自動生成しています。</p>
     </section>
   </div>
 </div>
 
+{% include ref-lang-script.html part="init" %}
 <script>
 (function () {
   var q = document.getElementById("dz-q"), count = document.getElementById("dz-count"), empty = document.getElementById("dz-empty");
   var panes = document.querySelectorAll("[data-dz-pane]"), buttons = document.querySelectorAll("[data-dz-view]");
   var view = "person";
+  function lang() { return window.pokeamiceRefLang ? window.pokeamiceRefLang() : "zh"; }
+  function fmtCount(n) {
+    var l = lang();
+    return l === "en" ? n + " Pokémon" : (l === "ja" ? n + " 匹" : n + " 只");
+  }
   function pane() { return document.querySelector('[data-dz-pane="' + view + '"]'); }
   function apply() {
     var term = q.value.trim().toLowerCase(), shown = 0, root = pane();
@@ -232,18 +352,23 @@ the by-designer / by-dex switch are the script at the bottom.
     var gen = root.querySelector(".dz-genonly");
     if (gen) gen.hidden = !!term && !gen.querySelector("li:not([hidden])");
     var genHit = gen && !gen.hidden && term;
-    count.textContent = term ? shown + " 只" : "";
+    count.textContent = term ? fmtCount(shown) : "";
     empty.hidden = !term || shown > 0 || genHit;
   }
   buttons.forEach(function (b) {
     b.addEventListener("click", function () {
       view = b.getAttribute("data-dz-view");
-      buttons.forEach(function (x) { x.classList.toggle("is-on", x === b); });
+      buttons.forEach(function (x) {
+        var on = x === b;
+        x.classList.toggle("is-on", on);
+        x.setAttribute("aria-pressed", on ? "true" : "false");
+      });
       panes.forEach(function (p) { p.hidden = p.getAttribute("data-dz-pane") !== view; });
       apply();
     });
   });
   q.addEventListener("input", apply);
+  window.addEventListener("pokeamice:ref-lang", apply);
   // a link into a designer (from the grid, the by-dex list or a source) shows the by-designer view and clears a
   // filter that hides the target. On click, in the capture phase: the theme's smooth scroll takes over in-page
   // links (pushState, no hashchange) and measures the target as it is at that moment.

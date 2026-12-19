@@ -86,9 +86,14 @@ def main():
     gen_names = staff["gens"]
     by_key = {p["credits_key"]: p for p in registry if p.get("credits_key")}
 
+    GEN_EN = {1: "Generation I", 2: "Generation II", 3: "Generation III", 4: "Generation IV", 5: "Generation V",
+              6: "Generation VI", 7: "Generation VII", 8: "Generation VIII", 9: "Generation IX"}
+    GEN_JA = {1: "第1世代", 2: "第2世代", 3: "第3世代", 4: "第4世代", 5: "第5世代",
+              6: "第6世代", 7: "第7世代", 8: "第8世代", 9: "第9世代"}
+
     def group_of(slug):
         n = gen_of.get(slug)
-        return (int(n), gen_names[str(n)]) if n else (99, "外传与其他")
+        return (int(n), gen_names[str(n)], GEN_EN.get(int(n), f"Generation {n}"), GEN_JA.get(int(n), f"第{n}世代")) if n else (99, "外传与其他", "Spin-offs & Others", "外伝・その他")
 
     people = []
     seen = {}
@@ -130,8 +135,9 @@ def main():
                 d["avatar"] = reg["avatar"]
         for slug, m in mine.items():
             g = games[slug]
-            d["games"].append({"game": slug, "title": g.get("title_zh") or g["title"], "year": g["year"],
-                               "tier": m["tier"], "role": " · ".join(m["roles"][:3]),
+            d["games"].append({"game": slug, "title": g.get("title_zh") or g["title"],
+                               "title_en": g["title"], "title_ja": g.get("title_ja") or g["title"],
+                               "year": g["year"], "tier": m["tier"], "role": " · ".join(m["roles"][:3]),
                                "gen": group_of(slug)[0], "core": bool(g.get("core"))})
         # 同名（去掉残片前缀、不分大小写）的两条合成一人
         twin = seen.get(en_name.lower())
@@ -163,17 +169,18 @@ def main():
     for p in people:
         for x in p["games"]:
             by_game[x["game"]]["a" if x["tier"] == "A" else "b"].append(
-                {"name": p["name"], "person": p.get("person", ""), "role": x["role"]})
+                {"name": p["name"], "en": p["en"], "ja": p.get("ja") or p["name"], "person": p.get("person", ""), "role": x["role"]})
     groups = defaultdict(list)
     for slug, v in by_game.items():
         g = games[slug]
         gi = group_of(slug)
-        groups[gi].append({"game": slug, "title": g.get("title_zh") or g["title"], "year": g["year"],
-                           "composers": v["a"], "musicians": v["b"]})
+        groups[gi].append({"game": slug, "title": g.get("title_zh") or g["title"],
+                           "title_en": g["title"], "title_ja": g.get("title_ja") or g["title"],
+                           "year": g["year"], "composers": v["a"], "musicians": v["b"]})
     by_game_out = []
-    for (n, label), items in sorted(groups.items()):
+    for (n, label, label_en, label_ja), items in sorted(groups.items()):
         items.sort(key=lambda x: (x["year"], x["game"]))
-        by_game_out.append({"gen": n, "label": label, "games": items})
+        by_game_out.append({"gen": n, "label": label, "label_en": label_en, "label_ja": label_ja, "games": items})
 
     n_games = len({x["game"] for p in composers for x in p["games"] if x["tier"] == "A"})
     out = {

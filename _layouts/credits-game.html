@@ -6,16 +6,19 @@ One game's staff roll. The list itself is rendered into the page body by
 tools/build-credits-site.py (the data is too big to walk in Liquid); this
 layout supplies the head, the neighbours and the sources. Names that have a
 person page are already linked in the body.
+Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
 {%- endcomment -%}
 {% assign g = site.data.credits_games | where: "slug", page.game | first %}
 {% assign wi = site.data.works | where: "name", g.work | first %}
 {% if wi == nil and g.icon_work %}{% assign wi = site.data.works | where: "name", g.icon_work | first %}{% endif %}
 {% assign core = site.data.credits_games | where: "core", true %}
 {% assign spin = site.data.credits_games | where: "core", false %}
+{% assign g_ja = g.title_ja | default: g.title %}
 
-<div id="main" role="main">
+<div id="main" role="main" data-ref-lang="zh" data-title-zh="{{ g.title_zh | escape }} 制作名单 - {{ site.title | escape }}" data-title-en="{{ g.title | escape }} Staff Credits - {{ site.title | escape }}" data-title-ja="{{ g_ja | escape }} スタッフクレジット - {{ site.title | escape }}">
+  {% include ref-lang-script.html part="early" %}
   <div class="archive archive--person archive--credits">
-    {% include crumbs.html %}
+    {% include ref-lang-bar.html section_en="Credits" section_ja="スタッフクレジット" section_url="/credits/" here_en=g.title here_ja=g_ja %}
     <article class="credits credits--game">
       <header class="person__head credits__head">
         {% if wi.icon %}
@@ -26,11 +29,17 @@ person page are already linked in the body.
           <span class="credits__icon credits__icon--blank" aria-hidden="true">{{ g.year }}</span>
         {% endif %}
         <div class="person__id">
-          <h1 class="person__name">{{ g.title_zh }}</h1>
-          <p class="person__aliases">{{ g.title }} · {{ g.year }} · {{ g.developer }}{% if g.note %} · {{ g.note }}{% endif %}</p>
-          {% if page.credits_japanese_name %}<p class="person__aliases">日文名单名：<a href="{{ g.source_ja }}" rel="noopener">{{ page.credits_japanese_name }}</a></p>{% endif %}
-          <p class="credits__meta">{{ g.count }} 条署名{% if g.core %} · 核心作品{% else %} · 外传{% endif %}{% if page.gf_count %} · <img class="credits__gf credits__gf--head" src="{{ '/assets/img/works/gamefreak-mark.svg' | relative_url }}" alt="Game Freak"> Game Freak 成员 {{ page.gf_count }} 人{% endif %}
-            · 来源：<a href="{{ g.source }}" rel="noopener">Bulbapedia</a>{% if g.source_ja %} · <a href="{{ g.source_ja }}" rel="noopener">ポケモンWiki</a>{% endif %}</p>
+          <h1 class="person__name">{{ g.title_zh | escape | tri: g.title, g_ja }}</h1>
+          <p class="person__aliases rl-zh">{{ g.title }} · {{ g.year }} · {{ g.developer }}{% if g.note %} · {{ g.note }}{% endif %}</p>
+          <p class="person__aliases rl-en" lang="en">{% if g_ja != g.title %}<span lang="ja">{{ g_ja | escape }}</span> · {% endif %}{{ g.year }} · {{ g.developer }}{% if g.note_en %} · {{ g.note_en | escape }}{% elsif g.note %} · {{ g.note | escape }}{% endif %}</p>
+          <p class="person__aliases rl-ja" lang="ja">{% if g.title != g_ja %}<span lang="en">{{ g.title | escape }}</span> · {% endif %}{{ g.year }} · {{ g.developer }}{% if g.note_ja %} · {{ g.note_ja | escape }}{% elsif g.note %} · {{ g.note | escape }}{% endif %}</p>
+          {% if page.credits_japanese_name %}<p class="person__aliases">{{ "日文名单名：" | tri: "Japanese roll title: ", "日本語クレジット表記：" }}<a href="{{ g.source_ja }}" rel="noopener">{{ page.credits_japanese_name }}</a></p>{% endif %}
+          <p class="credits__meta">
+            <span class="rl-zh">{{ g.count }} 条署名{% if g.core %} · 核心作品{% else %} · 外传{% endif %}{% if page.gf_count %} · <img class="credits__gf credits__gf--head" src="{{ '/assets/img/works/gamefreak-mark.svg' | relative_url }}" alt="Game Freak"> Game Freak 成员 {{ page.gf_count }} 人{% endif %} · 来源：</span>
+            <span class="rl-en" lang="en">{{ g.count }} credited entries{% if g.core %} · Core game{% else %} · Spin-off{% endif %}{% if page.gf_count %} · <img class="credits__gf credits__gf--head" src="{{ '/assets/img/works/gamefreak-mark.svg' | relative_url }}" alt="Game Freak"> {{ page.gf_count }} Game Freak staff{% endif %} · Sources: </span>
+            <span class="rl-ja" lang="ja">{{ g.count }} 件のクレジット{% if g.core %} · 本編{% else %} · 外伝{% endif %}{% if page.gf_count %} · <img class="credits__gf credits__gf--head" src="{{ '/assets/img/works/gamefreak-mark.svg' | relative_url }}" alt="Game Freak"> ゲームフリーク関係者 {{ page.gf_count }} 名{% endif %} · 出典：</span>
+            <a href="{{ g.source }}" rel="noopener">Bulbapedia</a>{% if g.source_ja %} · <a href="{{ g.source_ja }}" rel="noopener">ポケモンWiki</a>{% endif %}
+          </p>
         </div>
       </header>
 
@@ -39,12 +48,14 @@ person page are already linked in the body.
           {%- comment -%} 部门与职能图：assets/js/credits-orgmap.js 画，数据 assets/data/credits-orgmap/<game>.json（tools/build-atlas-pages.py） {%- endcomment -%}
           <section class="om" id="orgmap" data-orgmap data-src="{{ '/assets/data/credits-orgmap/' | append: page.game | append: '.json' | relative_url }}">
             <header class="om-head">
-              <h2 class="credits__h2">部门与职能 <small>Org Map</small></h2>
-              <p>这一作的名单按部门（或职能）摆开：块越大人越多，颜色是职能。点一格看这一组有谁，「找人」看一个人坐在哪几格。</p>
+              <h2 class="credits__h2"><span class="rl-zh">部门与职能 <small>Org Map</small></span><span class="rl-en" lang="en">Org Map <small>Departments &amp; Disciplines</small></span><span class="rl-ja" lang="ja">部門・職種マップ <small>Org Map</small></span></h2>
+              <p class="rl-zh">这一作的名单按部门（或职能）摆开：块越大人越多，颜色是职能。点一格看这一组有谁，「找人」看一个人坐在哪几格。</p>
+              <p class="rl-en" lang="en">This staff roll grouped by department (or discipline): tile size reflects headcount and color reflects discipline. Click any tile to inspect its team, or use Find to highlight every seat a person holds.</p>
+              <p class="rl-ja" lang="ja">本作のクレジットを部門別（または職種別）に可視化したマップです。タイルが大きいほど人数が多く、色は職種を示します。タイルをクリックするとメンバー一覧を表示し、「検索」で特定人物の担当箇所を強調できます。</p>
             </header>
             <div class="om-bar" data-om-bar></div>
             <div class="om-body">
-              <div class="om-stage" data-om-stage><p class="om-empty">正在读取组织图…</p></div>
+              <div class="om-stage" data-om-stage><p class="om-empty">{{ "正在读取组织图…" | tri: "Loading org map…", "組織マップを読み込み中…" }}</p></div>
               <aside class="om-panel" data-om-panel aria-live="polite"></aside>
             </div>
           </section>
@@ -52,27 +63,35 @@ person page are already linked in the body.
           {% capture atlas_file %}atlas/{{ page.game }}.html{% endcapture %}
           {% capture atlas_html %}{% include {{ atlas_file }} %}{% endcapture %}
           {{ atlas_html | person_links }}
-          <h2 class="credits__h2" id="roll">名单 <small>{{ g.count }} 条署名</small></h2>
+          <h2 class="credits__h2" id="roll"><span class="rl-zh">名单 <small>{{ g.count }} 条署名</small></span><span class="rl-en" lang="en">Staff Roll <small>{{ g.count }} entries</small></span><span class="rl-ja" lang="ja">スタッフロール <small>{{ g.count }} 件</small></span></h2>
           {{ content | person_links }}
         </div>
 
         <aside class="person__side credits__side">
-          <section class="person__card" aria-label="说明">
-            <h2>怎么读</h2>
-            <p class="credits__help">职务名按英文版 credits 的层级排列，右侧小字是日文版的职务名（ポケモンWiki）。名字下的小字是假名读法或汉字；<b>Lead</b> 是英文版标出的组长。有人物页的名字可以点开看这个人在历作的职务。</p>
-            {% if page.gf_count %}<p class="credits__help"><img class="credits__gf" src="{{ '/assets/img/works/gamefreak-mark.svg' | relative_url }}" alt="Game Freak"> 标记的是 Game Freak 成员——按名单推断：在至少两部 Game Freak 自研作品里有企划 / 程序 / 美术 / 音乐 / 总监类署名（或一部里任 lead 以上）。悬停看署名作数与首次年份；固定合作的外协成员也可能被标上。</p>{% endif %}
-            <p class="credits__help">同名同姓无法区分，罗马字拼法不同的同一人可能被拆成两条；见 <a href="{{ '/credits/staff/' | relative_url }}">历作 staff 总表</a>。</p>
+          <section class="person__card" aria-label="说明" data-aria-en="How to read" data-aria-ja="見方">
+            <h2>{{ "怎么读" | tri: "How to read", "見方" }}</h2>
+            <p class="credits__help rl-zh">职务名按英文版 credits 的层级排列，右侧小字是日文版的职务名（ポケモンWiki）。名字下的小字是假名读法或汉字；<b>Lead</b> 是英文版标出的组长。有人物页的名字可以点开看这个人在历作的职务。</p>
+            <p class="credits__help rl-en" lang="en">Sections follow the English credits hierarchy, with Japanese titles (from Pokémon Wiki) beside them where available. Kanji and kana readings appear under each name; <b>Lead</b> marks team leads. Linked names open that person’s cross-game profile.</p>
+            <p class="credits__help rl-ja" lang="ja">見出しは英語クレジットの階層順で、横に日本語クレジットの役職名（ポケモンWiki 準拠）を併記しています。氏名の横は漢字・読み仮名、<b>Lead</b> はリード表記です。リンク付きの名前は人物ページへ移動できます。</p>
+            {% if page.gf_count %}
+            <p class="credits__help rl-zh"><img class="credits__gf" src="{{ '/assets/img/works/gamefreak-mark.svg' | relative_url }}" alt="Game Freak"> 标记的是 Game Freak 成员——按名单推断：在至少两部 Game Freak 自研作品里有企划 / 程序 / 美术 / 音乐 / 总监类署名（或一部里任 lead 以上）。悬停看署名作数与首次年份；固定合作的外协成员也可能被标上。</p>
+            <p class="credits__help rl-en" lang="en"><img class="credits__gf" src="{{ '/assets/img/works/gamefreak-mark.svg' | relative_url }}" alt="Game Freak"> marks inferred Game Freak staff: credited in core development roles on at least two Game Freak titles (or as Lead+ on one). Hover for game count and debut year; long-term partner staff may also appear.</p>
+            <p class="credits__help rl-ja" lang="ja"><img class="credits__gf" src="{{ '/assets/img/works/gamefreak-mark.svg' | relative_url }}" alt="Game Freak"> はゲームフリーク関係者の推定マーク（同社開発2作以上で企画・プログラム・アート・サウンド・ディレクター系、または1作以上でリード以上）。ホバーで参加作数と初出年を表示します。</p>
+            {% endif %}
+            <p class="credits__help rl-zh">同名同姓无法区分，罗马字拼法不同的同一人可能被拆成两条；见 <a href="{{ '/credits/staff/' | relative_url }}">历作 staff 总表</a>。</p>
+            <p class="credits__help rl-en" lang="en">Identical names cannot always be disambiguated, and spelling variants may occasionally split one person; see the <a href="{{ '/credits/staff/' | relative_url }}">cross-game staff matrix</a>.</p>
+            <p class="credits__help rl-ja" lang="ja">同姓同名は区別できない場合があり、ローマ字表記の違いで同一人物が分割されることがあります。詳しくは<a href="{{ '/credits/staff/' | relative_url }}">歴代スタッフ総覧表</a>をご覧ください。</p>
           </section>
-          <section class="person__card" aria-label="核心作品">
-            <h2>核心作品</h2>
+          <section class="person__card" aria-label="核心作品" data-aria-en="Core games" data-aria-ja="本編作品">
+            <h2>{{ "核心作品" | tri: "Core Games", "本編作品" }}</h2>
             <ul class="credits__list">
-              {% for x in core %}<li{% if x.slug == g.slug %} class="is-current"{% endif %}><a href="{{ '/credits/' | append: x.slug | append: '/' | relative_url }}">{{ x.title_zh }}</a><span>{{ x.year }}</span></li>{% endfor %}
+              {% for x in core %}<li{% if x.slug == g.slug %} class="is-current"{% endif %}><a href="{{ '/credits/' | append: x.slug | append: '/' | relative_url }}">{{ x.title_zh | escape | tri: x.title, x.title_ja }}</a><span>{{ x.year }}</span></li>{% endfor %}
             </ul>
           </section>
-          <section class="person__card" aria-label="外传">
-            <h2>外传 <small>{{ spin.size }}</small></h2>
+          <section class="person__card" aria-label="外传" data-aria-en="Spin-offs" data-aria-ja="外伝作品">
+            <h2>{{ "外传" | tri: "Spin-offs", "外伝作品" }} <small>{{ spin.size }}</small></h2>
             <ul class="credits__list credits__list--compact">
-              {% for x in spin %}<li{% if x.slug == g.slug %} class="is-current"{% endif %}><a href="{{ '/credits/' | append: x.slug | append: '/' | relative_url }}">{{ x.title_zh }}</a><span>{{ x.year }}</span></li>{% endfor %}
+              {% for x in spin %}<li{% if x.slug == g.slug %} class="is-current"{% endif %}><a href="{{ '/credits/' | append: x.slug | append: '/' | relative_url }}">{{ x.title_zh | escape | tri: x.title, x.title_ja }}</a><span>{{ x.year }}</span></li>{% endfor %}
             </ul>
           </section>
         </aside>
@@ -80,5 +99,12 @@ person page are already linked in the body.
     </article>
   </div>
 </div>
+<script>
+window.__paCreditsTitles = {
+{% for x in site.data.credits_games %}{{ x.slug | jsonify }}:{zh:{{ x.title_zh | jsonify }},en:{{ x.title | jsonify }},ja:{{ x.title_ja | default: x.title | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+};
+</script>
+{% include ref-lang-script.html part="init" %}
 <script src="{{ '/assets/js/atlas.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/credits-orgmap.js' | relative_url }}" defer></script>

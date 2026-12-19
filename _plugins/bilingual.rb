@@ -16,6 +16,20 @@ module PokeAmice
       %(<span class="in-zh">#{native}</span><span class="in-en" lang="en">#{CGI.escapeHTML(en)}</span>)
     end
 
+    # {{ "中文" | tri: "English", "日本語" }} - inline trilingual switcher for reference pages
+    # (_includes/ref-lang-bar.html, _includes/ref-lang-script.html, _ref-lang.scss).
+    # Static HTML keeps all three inside .rl-zh / .rl-en / .rl-ja; [data-ref-lang] hides the inactive two.
+    def tri(zh, english = nil, japanese = nil)
+      z = zh.to_s
+      e = english.to_s
+      j = japanese.to_s
+      e = z if e.strip.empty?
+      j = z if j.strip.empty?
+      return z if e == z && j == z
+
+      %(<span class="rl-zh">#{z}</span><span class="rl-en" lang="en">#{CGI.escapeHTML(e)}</span><span class="rl-ja" lang="ja">#{CGI.escapeHTML(j)}</span>)
+    end
+
     # A speaker's name in English: the post's own list first, then the people registry. Nil without an
     # English block, and the name as it stands where nobody has recorded a romanization.
     def speaker_en(name, english)

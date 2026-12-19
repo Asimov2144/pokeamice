@@ -9,30 +9,33 @@ planner), every role on hover and in the card. The data is
 assets/data/credits-staff.json (tools/build-credits-site.py); the table is
 built in the browser because 3000 x 28 cells is far past what Liquid should
 render. Sorting, filtering and paging are all client side.
-
-Reading aids: the scroll box is sized to the viewport so the header rows
-(generation + game) and the name column stay put on both axes; game columns
-are tinted by generation, and hovering a cell lights up its whole column and
-row so a mark can be traced back to its game and person.
+Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
 {%- endcomment -%}
-<div id="main" role="main">
+<div id="main" role="main" data-ref-lang="zh" data-title-zh="历作 staff 总表 - {{ site.title | escape }}" data-title-en="Cross-Game Staff Matrix - {{ site.title | escape }}" data-title-ja="歴代スタッフ総覧表 - {{ site.title | escape }}">
+  {% include ref-lang-script.html part="early" %}
   <div class="archive archive--person archive--credits archive--credits-staff">
-    {% include crumbs.html %}
+    {% include ref-lang-bar.html section_en="Credits" section_ja="スタッフクレジット" section_url="/credits/" here_en="Staff Matrix" here_ja="歴代スタッフ総覧表" %}
     <section class="people credits credits--staff">
       <header class="people__head">
-        <h1 class="person__name">历作 staff 总表</h1>
-        <p class="people__lede">Game Freak 核心作品的每一位署名者一行，一作一格：格子写主职的类别和级别，身兼数职时其余类别画成圆点，悬停看全部职务。
+        <h1 class="person__name">{{ "历作 staff 总表" | tri: "Cross-Game Staff Matrix", "歴代スタッフ総覧表" }}</h1>
+        <p class="people__lede rl-zh">Game Freak 核心作品的每一位署名者一行，一作一格：格子写主职的类别和级别，身兼数职时其余类别画成圆点，悬停看全部职务。
           默认按参与作数排序；用上面的框搜名字、假名或汉字。有人物页的名字可以点开。表头与人名列固定不动，列底色按世代交替，悬停会点亮整列整行。</p>
+        <p class="people__lede rl-en" lang="en">One row per person credited on a core Pokémon title, one cell per game: each cell shows the primary discipline and seniority mark, with colored dots for additional roles held on the same title. Hover or click any cell to inspect all credits.
+          Sorted by number of core games by default; search by romanized name, kanji, or kana. Click linked names to open developer profiles. Headers and the name column stay pinned while scrolling.</p>
+        <p class="people__lede rl-ja" lang="ja">ゲームフリーク本編作品にクレジットされた全スタッフを1人1行・1作品1セルで表示します。セル内は主職種と役職ランクを示し、兼任した他職種はドットで表示されます。ホバーまたはクリックで全役職を確認できます。
+          初期順は参加作品数順。ローマ字・漢字・かなで検索でき、人物ページがある名前はクリックで開けます。</p>
       </header>
 
       <div class="credits__controls">
-        <input type="search" id="credits-q" placeholder="搜名字 / 假名 / 汉字" autocomplete="off">
-        <label>至少 <select id="credits-min"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="5">5</option><option value="10">10</option></select> 部核心作品</label>
-        <label>类别 <select id="credits-cat"><option value="">全部</option><option value="Dir">总监/制作人</option><option value="Plan">企划</option><option value="Prog">程序</option><option value="Art">美术</option><option value="Sound">音乐</option><option value="Mgmt">管理/协调</option><option value="Debug">调试</option><option value="Loc/QA">本地化/海外QA</option></select></label>
-        <label><input type="checkbox" id="credits-lead"> 只看 lead 以上</label>
-        <span id="credits-count" class="credits__count"></span>
+        <input type="search" id="credits-q" aria-label="搜索姓名、假名或汉字" data-aria-en="Search by name, kanji, or kana" data-aria-ja="氏名・漢字・かなで検索" placeholder="搜名字 / 假名 / 汉字" data-ph-en="Search name / kanji / kana" data-ph-ja="氏名・漢字・かなで検索" autocomplete="off">
+        <label><span class="rl-zh">至少 </span><span class="rl-en" lang="en">Min </span><span class="rl-ja" lang="ja">本編 </span><select id="credits-min"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="5">5</option><option value="10">10</option></select><span class="rl-zh"> 部核心作品</span><span class="rl-en" lang="en"> core games</span><span class="rl-ja" lang="ja"> 作以上</span></label>
+        <label><span class="rl-zh">类别 </span><span class="rl-en" lang="en">Discipline </span><span class="rl-ja" lang="ja">職種 </span><select id="credits-cat"><option value="">全部</option><option value="Dir">总监/制作人</option><option value="Plan">企划</option><option value="Prog">程序</option><option value="Art">美术</option><option value="Sound">音乐</option><option value="Mgmt">管理/协调</option><option value="Debug">调试</option><option value="Loc/QA">本地化/海外QA</option></select></label>
+        <label><input type="checkbox" id="credits-lead"> {{ "只看 lead 以上" | tri: "Leads & above only", "リード以上のみ" }}</label>
+        <span id="credits-count" class="credits__count" aria-live="polite"></span>
       </div>
-      <p class="credits__legend"><i class="credits__legend-dots"><b class="cat-Sound"></b><b class="cat-Plan"></b></i> 主职之外的职务类别（悬停或点开看全部）· 类别：<i class="cat-Dir">Dir</i> 总监/制作人 · <i class="cat-Plan">Plan</i> 企划 · <i class="cat-Prog">Prog</i> 程序 · <i class="cat-Art">Art</i> 美术 · <i class="cat-Sound">Sound</i> 音乐 · <i class="cat-Mgmt">Mgmt</i> 管理 · <i class="cat-Debug">Debug</i> 调试 · <i class="cat-Loc/QA">Loc</i> 本地化/QA · <i class="cat-Thanks">Thx</i> 特别感谢　级别：<code>*</code> lead · <code>^</code> section / art director · <code>!</code> director / producer · <code>!!</code> executive producer</p>
+      <p class="credits__legend rl-zh"><i class="credits__legend-dots"><b class="cat-Sound"></b><b class="cat-Plan"></b></i> 主职之外的职务类别（悬停或点开看全部）· 类别：<i class="cat-Dir">Dir</i> 总监/制作人 · <i class="cat-Plan">Plan</i> 企划 · <i class="cat-Prog">Prog</i> 程序 · <i class="cat-Art">Art</i> 美术 · <i class="cat-Sound">Sound</i> 音乐 · <i class="cat-Mgmt">Mgmt</i> 管理 · <i class="cat-Debug">Debug</i> 调试 · <i class="cat-Loc/QA">Loc</i> 本地化/QA · <i class="cat-Thanks">Thx</i> 特别感谢　级别：<code>*</code> lead · <code>^</code> section / art director · <code>!</code> director / producer · <code>!!</code> executive producer</p>
+      <p class="credits__legend rl-en" lang="en"><i class="credits__legend-dots"><b class="cat-Sound"></b><b class="cat-Plan"></b></i> Additional disciplines on that game (hover or click for full roles) · Disciplines: <i class="cat-Dir">Dir</i> Direction / Prod. · <i class="cat-Plan">Plan</i> Planning · <i class="cat-Prog">Prog</i> Programming · <i class="cat-Art">Art</i> Art · <i class="cat-Sound">Sound</i> Sound · <i class="cat-Mgmt">Mgmt</i> Management · <i class="cat-Debug">Debug</i> Debug · <i class="cat-Loc/QA">Loc</i> Loc / QA · <i class="cat-Thanks">Thx</i> Special Thanks &nbsp; Ranks: <code>*</code> lead · <code>^</code> section / art director · <code>!</code> director / producer · <code>!!</code> executive producer</p>
+      <p class="credits__legend rl-ja" lang="ja"><i class="credits__legend-dots"><b class="cat-Sound"></b><b class="cat-Plan"></b></i> 兼任職種（ホバー・クリックで全役職を表示）· 職種：<i class="cat-Dir">Dir</i> ディレクター/制作 · <i class="cat-Plan">Plan</i> 企画 · <i class="cat-Prog">Prog</i> プログラム · <i class="cat-Art">Art</i> アート · <i class="cat-Sound">Sound</i> サウンド · <i class="cat-Mgmt">Mgmt</i> 管理 · <i class="cat-Debug">Debug</i> デバッグ · <i class="cat-Loc/QA">Loc</i> ローカライズ/QA · <i class="cat-Thanks">Thx</i> スペシャルサンクス　ランク：<code>*</code> lead · <code>^</code> section / art director · <code>!</code> director / producer · <code>!!</code> executive producer</p>
 
       <div class="credits__scroll" id="credits-scroll">
         <table class="credits__table" id="credits-table">
@@ -41,19 +44,26 @@ row so a mark can be traced back to its game and person.
         </table>
         <style id="credits-hover"></style>
       </div>
-      <p class="credits__more"><button type="button" id="credits-more">再显示 200 行</button></p>
+      <p class="credits__more"><button type="button" id="credits-more">{{ "再显示 200 行" | tri: "Show 200 more rows", "さらに 200 行を表示" }}</button></p>
     </section>
   </div>
 </div>
 
-<div class="credits__card" id="credits-card" hidden role="dialog" aria-label="署名详情">
-  <button type="button" class="credits__card-close" id="credits-card-close" aria-label="关闭">×</button>
+<div class="credits__card" id="credits-card" hidden role="dialog" aria-label="署名详情" data-aria-en="Credit details" data-aria-ja="クレジット詳細">
+  <button type="button" class="credits__card-close" id="credits-card-close" aria-label="关闭" data-aria-en="Close" data-aria-ja="閉じる">×</button>
   <div class="credits__card-game" id="credits-card-game"></div>
   <div class="credits__card-person" id="credits-card-person"></div>
   <dl class="credits__card-facts" id="credits-card-facts"></dl>
   <p class="credits__card-trail" id="credits-card-trail"></p>
 </div>
 
+<script>
+window.__paCreditsTitles = {
+{% for g in site.data.credits_games %}{{ g.slug | jsonify }}:{zh:{{ g.title_zh | jsonify }},en:{{ g.title | jsonify }},ja:{{ g.title_ja | default: g.title | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+};
+</script>
+{% include ref-lang-script.html part="init" %}
 <script>
 (function () {
   var personLabels = {% include person-labels-json.html %};
@@ -65,10 +75,82 @@ row so a mark can be traced back to its game and person.
   var data = null, view = [], shown = 0, PAGE = 200, sortKey = "c", sortDir = -1;
   var MARK = ["", "*", "^", "!", "!!"];
   var CAT_ORDER = ["Dir", "Plan", "Prog", "Art", "Sound", "Mgmt", "Debug", "Loc/QA", "Thanks", "Other"];
+
+  var ABBR_EN = { "red-green":"RG","blue-jp":"Blue","yellow":"Y","red-blue":"RB","gold-silver":"GS","crystal":"C","ruby-sapphire":"RS","box":"Box","firered-leafgreen":"FRLG","emerald":"E","diamond-pearl":"DP","platinum":"Pt","heartgold-soulsilver":"HGSS","black-white":"BW","black2-white2":"B2W2","dream-radar":"DR","x-y":"XY","oras":"ORAS","sun-moon":"SM","usum":"USUM","lets-go":"LGPE","sword-shield":"SwSh","bdsp":"BDSP","legends-arceus":"LA","scarlet-violet":"SV","area-zero":"DLC","legends-za":"Z-A","pokopia":"Pokopia","champions":"Champ" };
+  var ABBR_JA = { "red-green":"赤緑","blue-jp":"青","yellow":"黄","red-blue":"海外赤青","gold-silver":"金銀","crystal":"水晶","ruby-sapphire":"RS","box":"Box","firered-leafgreen":"FRLG","emerald":"Em","diamond-pearl":"DP","platinum":"Pt","heartgold-soulsilver":"HGSS","black-white":"BW","black2-white2":"B2W2","dream-radar":"AR","x-y":"XY","oras":"ORAS","sun-moon":"SM","usum":"USUM","lets-go":"ピカブイ","sword-shield":"剣盾","bdsp":"BDSP","legends-arceus":"LA","scarlet-violet":"SV","area-zero":"DLC","legends-za":"Z-A","pokopia":"ぽこあ","champions":"Champ" };
+  var UI = {
+    zh: {
+      cols: ["人", "作", "首", "末"],
+      gens: {"1":"第一世代","2":"第二世代","3":"第三世代","4":"第四世代","5":"第五世代","6":"第六世代","7":"第七世代","8":"第八世代","9":"第九世代"},
+      cats: {"":"全部","Dir":"总监/制作人","Plan":"企划","Prog":"程序","Art":"美术","Sound":"音乐","Mgmt":"管理/协调","Debug":"调试","Loc/QA":"本地化/海外QA","Thanks":"特别感谢","Other":"其他"},
+      ranks: {"1":"lead","2":"section/art director","3":"director/producer","4":"executive producer"},
+      count: function (n, s) { return n + " 人，显示 " + s; },
+      fail: "名单数据加载失败",
+      facts: ["该作职务", "类别 · 级别", "首次参与", "最近参与", "参与作数"],
+      earlier: function (y) { return "外传更早：" + y; },
+      later: function (y) { return "外传更晚：" + y; },
+      gamesCount: function (c, g) { return "核心 " + c + " 作" + (g > c ? " · 含外传 " + g + " 作" : ""); },
+      sep: "、"
+    },
+    en: {
+      cols: ["Name", "Games", "First", "Last"],
+      gens: {"1":"Gen I","2":"Gen II","3":"Gen III","4":"Gen IV","5":"Gen V","6":"Gen VI","7":"Gen VII","8":"Gen VIII","9":"Gen IX"},
+      cats: {"":"All","Dir":"Direction / Prod.","Plan":"Planning","Prog":"Programming","Art":"Art","Sound":"Sound","Mgmt":"Management","Debug":"Debug","Loc/QA":"Loc / QA","Thanks":"Special Thanks","Other":"Other"},
+      ranks: {"1":"Lead","2":"Section / Art Director","3":"Director / Producer","4":"Executive Producer"},
+      count: function (n, s) { return n + " people · showing " + s; },
+      fail: "Failed to load staff credits data.",
+      facts: ["Role(s)", "Discipline · Rank", "First credit", "Latest credit", "Total titles"],
+      earlier: function (y) { return "Earlier spin-off: " + y; },
+      later: function (y) { return "Later spin-off: " + y; },
+      gamesCount: function (c, g) { return c + " core" + (g > c ? " · " + g + " incl. spin-offs" : ""); },
+      sep: ", "
+    },
+    ja: {
+      cols: ["氏名", "作", "初", "末"],
+      gens: {"1":"第1世代","2":"第2世代","3":"第3世代","4":"第4世代","5":"第5世代","6":"第6世代","7":"第7世代","8":"第8世代","9":"第9世代"},
+      cats: {"":"すべて","Dir":"ディレクター/制作","Plan":"企画","Prog":"プログラム","Art":"アート","Sound":"サウンド","Mgmt":"管理/進行","Debug":"デバッグ","Loc/QA":"ローカライズ/QA","Thanks":"スペシャルサンクス","Other":"その他"},
+      ranks: {"1":"リード","2":"セクション/アートD","3":"ディレクター/P","4":"エグゼクティブP"},
+      count: function (n, s) { return n + " 名中 " + s + " 名表示"; },
+      fail: "スタッフデータの読み込みに失敗しました。",
+      facts: ["担当役職", "職種・ランク", "初参加", "最新参加", "参加作品数"],
+      earlier: function (y) { return "外伝初出：" + y; },
+      later: function (y) { return "外伝最新：" + y; },
+      gamesCount: function (c, g) { return "本編 " + c + " 作" + (g > c ? "・外伝含め " + g + " 作" : ""); },
+      sep: "、"
+    }
+  };
+  function lang() { return window.pokeamiceRefLang ? window.pokeamiceRefLang() : "zh"; }
+  function ui() { return UI[lang()] || UI.zh; }
+  function gTitle(g) {
+    var l = lang();
+    var m = window.__paCreditsTitles && window.__paCreditsTitles[g.slug];
+    return (m && m[l]) || (l === "en" ? g.short : g.title);
+  }
+  function gAbbr(g) {
+    var l = lang();
+    return l === "en" ? (ABBR_EN[g.slug] || g.abbr) : (l === "ja" ? (ABBR_JA[g.slug] || g.abbr) : g.abbr);
+  }
+  function pDisplay(p) {
+    var l = lang();
+    if (l === "en") return p.n;
+    if (l === "ja") return p.k || p.n;
+    return (p.s && personLabels[p.s]) || p.n;
+  }
+  function pSub(p) {
+    var l = lang();
+    if (l === "en") return [p.k, p.y].filter(Boolean);
+    if (l === "ja") return [p.n !== (p.k || p.n) ? p.n : "", p.y].filter(Boolean);
+    return [p.k, p.y].filter(Boolean);
+  }
+  function syncSelect() {
+    var u = ui();
+    Array.prototype.forEach.call(cat.options, function (opt) {
+      if (u.cats[opt.value] != null) opt.textContent = u.cats[opt.value];
+    });
+  }
+
   function abbr(c) { return c === "Loc/QA" ? "Loc" : (c === "Thanks" ? "Thx" : c); }
-  // the roles of a cell: [role, ja, cat, rank] each (older data: [role, ja] - then the primary's cat and rank stand for all)
   function rolesOf(r) { return (r[3] || [[r[2]]]).map(function (x) { return {role: x[0], ja: x[1], cat: x[2] || r[0], rank: x[3] == null ? r[1] : x[3]}; }); }
-  // the categories a cell holds beyond the primary's, in department order, each with its best rank
   function alsoOf(r) {
     var best = {};
     rolesOf(r).forEach(function (x) { if (x.cat !== r[0] && (best[x.cat] == null || x.rank > best[x.cat])) best[x.cat] = x.rank; });
@@ -79,23 +161,21 @@ row so a mark can be traced back to its game and person.
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
   function tint(g) { return " gen-" + (g.gen % 2 ? "odd" : "even"); }
 
-  // the box takes the rest of the viewport, so the page itself never has to scroll past the table:
-  // that is what keeps the sticky header rows and the sticky name column in view
   function fit() {
-    // nearly a full viewport: scroll the page to the table and it fills the screen, header rows and name column pinned
     box.style.height = Math.max(420, window.innerHeight - 96) + "px";
   }
 
   function buildHead() {
-    var g = "", h = '<th class="is-name" data-sort="n">人</th><th class="is-num" data-sort="c">作</th><th class="is-num" data-sort="f">首</th><th class="is-num" data-sort="l">末</th>';
-    var runs = [], i;
+    var u = ui();
+    var g = "", h = '<th class="is-name" data-sort="n">' + esc(u.cols[0]) + '</th><th class="is-num" data-sort="c">' + esc(u.cols[1]) + '</th><th class="is-num" data-sort="f">' + esc(u.cols[2]) + '</th><th class="is-num" data-sort="l">' + esc(u.cols[3]) + '</th>';
+    var runs = [];
     data.games.forEach(function (x, k) {
       var last = runs[runs.length - 1];
       if (last && last.gen === x.gen) last.n++; else runs.push({gen: x.gen, n: 1});
-      h += '<th class="is-game' + tint(x) + '" data-col="' + k + '" title="' + esc(x.title) + '（' + x.year + '）"><span>' + esc(x.abbr) + '</span><small>' + x.year + '</small></th>';
+      h += '<th class="is-game' + tint(x) + '" data-col="' + k + '" title="' + esc(gTitle(x)) + ' (' + x.year + ')"><span>' + esc(gAbbr(x)) + '</span><small>' + x.year + '</small></th>';
     });
     g = '<th class="is-name" colspan="4"></th>';
-    runs.forEach(function (r) { g += '<th class="is-gen' + tint(r) + '" colspan="' + r.n + '">' + esc(data.gens[r.gen] || "") + '</th>'; });
+    runs.forEach(function (r) { g += '<th class="is-gen' + tint(r) + '" colspan="' + r.n + '">' + esc(u.gens[String(r.gen)] || data.gens[r.gen] || "") + '</th>'; });
     gens.innerHTML = g;
     head.innerHTML = h;
     Array.prototype.forEach.call(head.querySelectorAll("th[data-sort]"), function (th) {
@@ -113,7 +193,6 @@ row so a mark can be traced back to its game and person.
       if (p.c < m) return false;
       if (s && !((p.n || "").toLowerCase().indexOf(s) >= 0 || (personLabels[p.s] || "").toLowerCase().indexOf(s) >= 0 || (p.k || "").indexOf(s) >= 0 || (p.y || "").indexOf(s) >= 0)) return false;
       if (c || onlyLead) {
-        // any of the person's roles on any game, not the primary alone
         var ok = false;
         for (var g in p.r) { if (anyRole(p.r[g], c, onlyLead)) { ok = true; break; } }
         if (!ok) return false;
@@ -129,16 +208,18 @@ row so a mark can be traced back to its game and person.
   }
 
   function row(p, i) {
+    var u = ui();
     rowIndex[i] = p;
-    var name = p.s ? '<a href="{{ '/people/' | relative_url }}' + esc(p.s) + '/">' + esc(personLabels[p.s] || p.n) + '</a>' : esc(p.n);
-    var sub = [p.k, p.y].filter(Boolean).map(esc).join(" · ");
+    var disp = pDisplay(p);
+    var name = p.s ? '<a href="{{ '/people/' | relative_url }}' + esc(p.s) + '/">' + esc(disp) + '</a>' : esc(disp);
+    var sub = pSub(p).map(esc).join(" · ");
     var h = '<tr data-i="' + i + '"><td class="is-name">' + name + (sub ? '<small>' + sub + '</small>' : '') + '</td><td class="is-num">' + p.c + '</td><td class="is-num">' + p.f + '</td><td class="is-num">' + p.l + '</td>';
     data.games.forEach(function (g, k) {
       var r = p.r[g.slug];
       if (!r) { h += '<td class="is-game is-empty' + tint(g) + '" data-col="' + k + '"></td>'; return; }
       var all = rolesOf(r), also = alsoOf(r);
-      var tip = esc(p.n) + ' · ' + esc(g.title) + '（' + g.year + '）：' + esc(all.map(function (x) { return x.role; }).join(" / "));
-      var dots = also.length ? '<i class="credits__also">' + also.map(function (x) { return '<b class="cat-' + esc(x.cat) + '" title="' + esc(data.cat_zh[x.cat] || x.cat) + '"></b>'; }).join("") + '</i>' : '';
+      var tip = esc(disp) + ' · ' + esc(gTitle(g)) + ' (' + g.year + '): ' + esc(all.map(function (x) { return lang() === "ja" && x.ja ? x.ja : x.role; }).join(" / "));
+      var dots = also.length ? '<i class="credits__also">' + also.map(function (x) { return '<b class="cat-' + esc(x.cat) + '" title="' + esc(u.cats[x.cat] || x.cat) + '"></b>'; }).join("") + '</i>' : '';
       h += '<td class="is-game' + tint(g) + (also.length ? ' has-also' : '') + '" data-col="' + k + '" title="' + tip + '"><span class="cat-' + esc(r[0]) + (r[1] >= 1 ? ' rank-' + r[1] : '') + '">' + esc(abbr(r[0])) + MARK[r[1]] + '</span>' + dots + '</td>';
     });
     return h + "</tr>";
@@ -151,12 +232,11 @@ row so a mark can be traced back to its game and person.
     body.insertAdjacentHTML("beforeend", h);
     shown = end;
     more.style.display = shown < view.length ? "" : "none";
-    count.textContent = view.length + " 人，显示 " + shown;
+    count.textContent = ui().count(view.length, shown);
   }
 
   function apply() { filter(); render(true); }
 
-  // crosshair: light up the hovered column (header included) and row
   var lastCol = null;
   body.addEventListener("mouseover", function (e) {
     var td = e.target.closest("td");
@@ -168,42 +248,41 @@ row so a mark can be traced back to its game and person.
   });
   body.addEventListener("mouseleave", function () { lastCol = null; hover.textContent = ""; });
 
-  // the card: click a mark to see the game, the person and the credit spelled out
   var card = document.getElementById("credits-card"), cardGame = document.getElementById("credits-card-game"),
       cardPerson = document.getElementById("credits-card-person"), cardFacts = document.getElementById("credits-card-facts"),
       cardTrail = document.getElementById("credits-card-trail"), peopleBase = "{{ '/people/' | relative_url }}", creditsBase = "{{ '/credits/' | relative_url }}";
-  var rowIndex = {};  // name → person, filled at render
-
-  function gameOf(slug) { for (var i = 0; i < data.games.length; i++) if (data.games[i].slug === slug) return data.games[i]; return null; }
+  var rowIndex = {};
 
   function showCard(p, g, cell) {
-    var r = p.r[g.slug];
+    var u = ui(), l = lang(), r = p.r[g.slug];
+    var gt = gTitle(g);
+    var subGame = l === "en" ? g.year + ' · ' + g.developer : g.short + ' · ' + g.year + ' · ' + g.developer;
     cardGame.innerHTML = (g.icon ? '<img src="' + esc(g.icon) + '" alt="" width="40" height="40">' : '<span class="credits__card-blank">' + g.year + '</span>') +
-      '<div><b><a href="' + creditsBase + esc(g.slug) + '/">' + esc(g.title) + '</a></b><small>' + esc(g.short) + ' · ' + g.year + ' · ' + esc(g.developer) + '</small></div>';
+      '<div><b><a href="' + creditsBase + esc(g.slug) + '/">' + esc(gt) + '</a></b><small>' + esc(subGame) + '</small></div>';
+    var disp = pDisplay(p);
     var initial = (p.k || p.n || "?").charAt(0);
+    var subP = pSub(p);
     cardPerson.innerHTML = (p.a ? '<img src="' + esc(p.a) + '" alt="" width="44" height="44">' : '<span class="credits__card-initial" aria-hidden="true">' + esc(initial) + '</span>') +
-      '<div><b>' + (p.s ? '<a href="' + peopleBase + esc(p.s) + '/">' + esc(personLabels[p.s] || p.n) + '</a>' : esc(p.n)) + '</b>' +
-      ([p.k, p.y].filter(Boolean).length ? '<small>' + [p.k, p.y].filter(Boolean).map(esc).join(" · ") + '</small>' : '') + '</div>';
+      '<div><b>' + (p.s ? '<a href="' + peopleBase + esc(p.s) + '/">' + esc(disp) + '</a>' : esc(disp)) + '</b>' +
+      (subP.length ? '<small>' + subP.map(esc).join(" · ") + '</small>' : '') + '</div>';
     var roles = rolesOf(r).map(function (x) { return '<span><i class="cat-' + esc(x.cat) + '">' + esc(abbr(x.cat)) + MARK[x.rank] + '</i>' + esc(x.role) + (x.ja ? '<small>' + esc(x.ja) + '</small>' : '') + '</span>'; }).join("");
-    // every category the person held on this game, the primary first, each with its best rank
-    var cats = [{cat: r[0], rank: r[1]}].concat(alsoOf(r)).map(function (x) { return esc(data.cat_zh[x.cat] || x.cat) + (x.rank ? '（' + esc(data.rank_zh[x.rank] || "") + '）' : ''); }).join("、");
+    var cats = [{cat: r[0], rank: r[1]}].concat(alsoOf(r)).map(function (x) { return esc(u.cats[x.cat] || x.cat) + (x.rank ? ' (' + esc(u.ranks[String(x.rank)] || "") + ')' : ''); }).join(u.sep);
     var first = null, last = null, trail = "";
     data.games.forEach(function (x) {
       var c = p.r[x.slug];
       if (!c) return;
       if (!first) first = x;
       last = x;
-      trail += '<i class="cat-' + esc(c[0]) + (x.slug === g.slug ? ' is-here' : '') + '" title="' + esc(x.title) + '（' + x.year + '）：' + esc(c[2]) + '">' + esc(x.abbr) + MARK[c[1]] + '</i>';
+      trail += '<i class="cat-' + esc(c[0]) + (x.slug === g.slug ? ' is-here' : '') + '" title="' + esc(gTitle(x)) + ' (' + x.year + '): ' + esc(c[2]) + '">' + esc(gAbbr(x)) + MARK[c[1]] + '</i>';
     });
     cardFacts.innerHTML =
-      '<div><dt>该作职务</dt><dd class="is-roles">' + roles + '</dd></div>' +
-      '<div><dt>类别 · 级别</dt><dd>' + cats + '</dd></div>' +
-      '<div><dt>首次参与</dt><dd>' + esc(first.title) + '（' + first.year + '）' + (p.f < first.year ? '<small>外传更早：' + p.f + '</small>' : '') + '</dd></div>' +
-      '<div><dt>最近参与</dt><dd>' + esc(last.title) + '（' + last.year + '）' + (p.l > last.year ? '<small>外传更晚：' + p.l + '</small>' : '') + '</dd></div>' +
-      '<div><dt>参与作数</dt><dd>核心 ' + p.c + ' 作' + (p.g > p.c ? ' · 含外传 ' + p.g + ' 作' : '') + '</dd></div>';
+      '<div><dt>' + esc(u.facts[0]) + '</dt><dd class="is-roles">' + roles + '</dd></div>' +
+      '<div><dt>' + esc(u.facts[1]) + '</dt><dd>' + cats + '</dd></div>' +
+      '<div><dt>' + esc(u.facts[2]) + '</dt><dd>' + esc(gTitle(first)) + ' (' + first.year + ')' + (p.f < first.year ? '<small>' + esc(u.earlier(p.f)) + '</small>' : '') + '</dd></div>' +
+      '<div><dt>' + esc(u.facts[3]) + '</dt><dd>' + esc(gTitle(last)) + ' (' + last.year + ')' + (p.l > last.year ? '<small>' + esc(u.later(p.l)) + '</small>' : '') + '</dd></div>' +
+      '<div><dt>' + esc(u.facts[4]) + '</dt><dd>' + esc(u.gamesCount(p.c, p.g)) + '</dd></div>';
     cardTrail.innerHTML = trail;
     card.hidden = false;
-    // place it under the cell, flipping above / clamping sideways when the viewport runs out
     var rect = cell.getBoundingClientRect(), W = card.offsetWidth, H = card.offsetHeight, pad = 8;
     var left = Math.min(Math.max(pad, rect.left), window.innerWidth - W - pad);
     var top = rect.bottom + 6;
@@ -226,11 +305,18 @@ row so a mark can be traced back to its game and person.
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") hideCard(); });
   box.addEventListener("scroll", hideCard, {passive: true});
 
+  syncSelect();
+  window.addEventListener("pokeamice:ref-lang", function () {
+    syncSelect();
+    hideCard();
+    if (data) { buildHead(); apply(); }
+  });
+
   fetch(url).then(function (r) { return r.json(); }).then(function (d) {
     data = d; buildHead(); apply(); fit();
     [q, min, cat, lead].forEach(function (el) { el.addEventListener(el === q ? "input" : "change", function () { hideCard(); apply(); }); });
     more.addEventListener("click", function () { render(false); });
     window.addEventListener("resize", function () { fit(); hideCard(); });
-  }).catch(function () { count.textContent = "名单数据加载失败"; });
+  }).catch(function () { count.textContent = ui().fail; });
 })();
 </script>

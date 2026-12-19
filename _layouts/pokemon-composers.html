@@ -7,41 +7,53 @@ alone. Data: _data/composers.yml (tools/build-composers.py), read from the staff
 job titles - Composer / Music / Arrangement count as composition (A); musicians,
 vocals and music recording count as performance (B). Plain "Sound" credits do not:
 in many rolls composers and sound-effects staff are listed together under that word.
-The by-person / by-game switch and the search box are the script at the bottom.
+Supports built-in zh / en / ja language switching (_includes/ref-lang-bar.html).
 {%- endcomment -%}
 {% assign C = site.data.composers %}
 
-<div id="main" role="main">
+<div id="main" role="main" data-ref-lang="zh" data-title-zh="作曲家名单 - {{ site.title | escape }}" data-title-en="Pokémon Composers - {{ site.title | escape }}" data-title-ja="作曲家一覧 - {{ site.title | escape }}">
+  {% include ref-lang-script.html part="early" %}
   <div class="archive archive--person archive--credits archive--composers">
-    {% include crumbs.html %}
+    {% include ref-lang-bar.html section_en="Credits" section_ja="スタッフクレジット" section_url="/credits/" here_en="Composers" here_ja="作曲家一覧" %}
     <section class="people credits composers">
       <header class="people__head">
-        <p class="person__kicker">制作名单</p>
-        <h1 class="person__name">作曲家名单</h1>
-        <p class="people__lede">{{ C.counts.games_total }} 部作品的 <a href="{{ '/credits/' | relative_url }}">staff 名单</a>里，职务写着作曲、编曲、音乐的人：<b>{{ C.counts.composers }}</b> 位，覆盖 <b>{{ C.counts.games_with_a }}</b> 部作品；其中 {{ C.counts.linked }} 位有<a href="{{ '/people/' | relative_url }}">人物页</a>。另有 {{ C.counts.others }} 位只署了演奏、演唱或录音，列在<a href="#others">最后</a>。</p>
-        <p class="credits__help">只按名单上的职务字样判断，没有套用别处的作曲家名单。很多作品的名单只署「Sound」一个词（第四世代以后的核心作大多如此），作曲和音效没法在名单上分开，所以这类作品的作曲者<b>不在</b>这里——去各作名单的「Sound」栏看，或看下面的<a href="#method">方法说明</a>。</p>
+        <p class="person__kicker">{{ "制作名单" | tri: "Staff Credits", "スタッフクレジット" }}</p>
+        <h1 class="person__name">{{ "作曲家名单" | tri: "Pokémon Composers", "作曲家一覧" }}</h1>
+        <p class="people__lede rl-zh">{{ C.counts.games_total }} 部作品的 <a href="{{ '/credits/' | relative_url }}">staff 名单</a>里，职务写着作曲、编曲、音乐的人：<b>{{ C.counts.composers }}</b> 位，覆盖 <b>{{ C.counts.games_with_a }}</b> 部作品；其中 {{ C.counts.linked }} 位有<a href="{{ '/people/' | relative_url }}">人物页</a>。另有 {{ C.counts.others }} 位只署了演奏、演唱或录音，列在<a href="#others">最后</a>。</p>
+        <p class="people__lede rl-en" lang="en">Across {{ C.counts.games_total }} <a href="{{ '/credits/' | relative_url }}">game staff rolls</a>, <b>{{ C.counts.composers }}</b> people are explicitly credited for music composition or arrangement across <b>{{ C.counts.games_with_a }}</b> titles ({{ C.counts.linked }} with <a href="{{ '/people/' | relative_url }}">developer profiles</a>). Another {{ C.counts.others }} people credited only for performance, vocals, or recording are listed <a href="#others">below</a>.</p>
+        <p class="people__lede rl-ja" lang="ja">{{ C.counts.games_total }} 作品の<a href="{{ '/credits/' | relative_url }}">スタッフクレジット</a>から、作曲・編曲・音楽の役職が明記された <b>{{ C.counts.composers }}</b> 名（対象 <b>{{ C.counts.games_with_a }}</b> 作品、うち {{ C.counts.linked }} 名に<a href="{{ '/people/' | relative_url }}">人物ページ</a>あり）を抽出しました。演奏・歌唱・録音のみの {{ C.counts.others }} 名は<a href="#others">末尾</a>にまとめています。</p>
+        <p class="credits__help rl-zh">只按名单上的职务字样判断，没有套用别处的作曲家名单。很多作品的名单只署「Sound」一个词（第四世代以后的核心作大多如此），作曲和音效没法在名单上分开，所以这类作品的作曲者<b>不在</b>这里——去各作名单的「Sound」栏看，或看下面的<a href="#method">方法说明</a>。</p>
+        <p class="credits__help rl-en" lang="en">Determined strictly from credit titles rather than external discographies. Many titles—especially core games from Generation IV onward—credit composers and sound-effects staff together under “Sound,” so those composers are <b>not</b> listed here; check each game’s Sound section or read the <a href="#method">methodology</a> below.</p>
+        <p class="credits__help rl-ja" lang="ja">外部リストではなくクレジットの役職表記のみを基に判定しています。第4世代以降の本編を中心に「Sound」と一括表記される作品が多く、作曲と効果音を区別できないため該当作品の作曲者はここに<b>含まれません</b>。各作品の Sound 欄または下の<a href="#method">方法と限界</a>をご覧ください。</p>
       </header>
 
       <div class="dz-bar" id="list">
-        <div class="om-seg" role="group" aria-label="怎么排">
-          <button type="button" class="is-on" data-cp-view="person">按人</button><button type="button" data-cp-view="game">按作品</button>
+        <div class="om-seg" role="group" aria-label="视图切换" data-aria-en="View mode" data-aria-ja="表示切替">
+          <button type="button" class="is-on" aria-pressed="true" data-cp-view="person">{{ "按人" | tri: "By person", "人物別" }}</button><button type="button" aria-pressed="false" data-cp-view="game">{{ "按作品" | tri: "By game", "作品別" }}</button>
         </div>
-        <input type="search" id="cp-q" placeholder="搜人或作品：中 / 日 / 英名、作品名" autocomplete="off">
-        <span class="dz-count" id="cp-count"></span>
+        <input type="search" id="cp-q" aria-label="搜索人名或作品" data-aria-en="Search composers or games" data-aria-ja="人物・作品を検索" placeholder="搜人或作品：中 / 日 / 英名、作品名" data-ph-en="Search people or games (EN / JA / ZH)" data-ph-ja="人物・作品を検索（日・英・中・作品名）" autocomplete="off">
+        <span class="dz-count" id="cp-count" aria-live="polite"></span>
       </div>
 
       <div class="cp-view" data-cp-pane="person">
-        <p class="credits__help">按署名作品数排。蓝色是作曲·编曲署名，浅色是同一作里只署了演奏或录音；鼠标停在上面看原名单的职务，点进去是那部作品的完整名单。</p>
+        <p class="credits__help rl-zh">按署名作品数排。蓝色是作曲·编曲署名，浅色是同一作里只署了演奏或录音；鼠标停在上面看原名单的职务，点进去是那部作品的完整名单。</p>
+        <p class="credits__help rl-en" lang="en">Sorted by number of credited titles. Dark blue pills denote composition/arrangement credits; light pills denote performance or recording credits only. Hover for the exact credit title; click to open that game’s full staff roll.</p>
+        <p class="credits__help rl-ja" lang="ja">クレジット作品数順。濃青は作曲・編曲、淡青は演奏・録音のみの記載です。ホバーで役職原文を表示、クリックで各作品のスタッフクレジットを開きます。</p>
         {% for d in C.composers %}
-          <article class="dz-person cp-person" id="c-{{ d.id }}" data-q="{{ d.name }} {{ d.ja }} {{ d.en | downcase }}{% for x in d.games %} {{ x.title }}{% endfor %}">
+          {% assign d_ja = d.ja | default: d.name %}{% if d_ja == "" %}{% assign d_ja = d.name %}{% endif %}
+          <article class="dz-person cp-person" id="c-{{ d.id }}" data-q="{{ d.name }} {{ d.ja }} {{ d.en | downcase }}{% for x in d.games %} {{ x.title }} {{ x.title_en | downcase }} {{ x.title_ja }}{% endfor %}">
             <header class="dz-person__head">
               {% if d.avatar %}<img class="dz-person__avatar" src="{{ d.avatar | relative_url }}" alt="" width="52" height="52" loading="lazy">{% else %}<span class="dz-person__avatar is-blank" aria-hidden="true">{{ d.name | slice: 0, 1 }}</span>{% endif %}
               <div class="dz-person__id">
-                <h3 class="dz-person__name">{% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name }}</a>{% else %}{{ d.name }}{% endif %}
-                  <small>{% if d.ja and d.ja != d.name %}<span lang="ja">{{ d.ja }}</span> · {% endif %}{% if d.en != d.name %}<span lang="en">{{ d.en }}</span> · {% endif %}{{ d.n }} 作 · {% if d.first == d.last %}{{ d.first }}{% else %}{{ d.first }}–{{ d.last }}{% endif %}</small></h3>
-                <p class="dz-person__credits">名单署名
+                <h3 class="dz-person__name">
+                  {% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name | escape | tri: d.en, d_ja }}</a>{% else %}{{ d.name | escape | tri: d.en, d_ja }}{% endif %}
+                  <small class="rl-zh">{% if d.ja and d.ja != d.name %}<span lang="ja">{{ d.ja }}</span> · {% endif %}{% if d.en != d.name %}<span lang="en">{{ d.en }}</span> · {% endif %}{{ d.n }} 作 · {% if d.first == d.last %}{{ d.first }}{% else %}{{ d.first }}–{{ d.last }}{% endif %}</small>
+                  <small class="rl-en" lang="en">{% if d_ja != d.en %}<span lang="ja">{{ d_ja }}</span> · {% endif %}{{ d.n }} {% if d.n == 1 %}game{% else %}games{% endif %} · {% if d.first == d.last %}{{ d.first }}{% else %}{{ d.first }}–{{ d.last }}{% endif %}</small>
+                  <small class="rl-ja" lang="ja">{% if d.en != d_ja %}<span lang="en">{{ d.en }}</span> · {% endif %}{{ d.n }} 作 · {% if d.first == d.last %}{{ d.first }}{% else %}{{ d.first }}–{{ d.last }}{% endif %}</small>
+                </h3>
+                <p class="dz-person__credits">{{ "名单署名" | tri: "Credited in", "クレジット" }}
                   {%- for x in d.games -%}
-                    <a class="{% if x.tier == 'B' %}is-credits{% endif %}" href="{{ '/credits/' | append: x.game | append: '/' | relative_url }}" title="{{ x.title }} · {{ x.role }}">{{ x.title }}</a>
+                    <a class="{% if x.tier == 'B' %}is-credits{% endif %}" href="{{ '/credits/' | append: x.game | append: '/' | relative_url }}" title="{{ x.title }} · {{ x.role }}" data-title-en="{{ x.title_en | default: x.title | escape }} · {{ x.role | escape }}" data-title-ja="{{ x.title_ja | default: x.title_en | escape }} · {{ x.role | escape }}">{{ x.title | escape | tri: x.title_en, x.title_ja }}</a>
                   {%- endfor -%}
                 </p>
               </div>
@@ -51,37 +63,42 @@ The by-person / by-game switch and the search box are the script at the bottom.
       </div>
 
       <div class="cp-view" data-cp-pane="game" hidden>
-        <p class="credits__help">按作品看：每部作品名单里署了作曲·编曲的人。没有列出的作品，是名单上没有单独的作曲职务（多半只署「Sound」）。</p>
+        <p class="credits__help rl-zh">按作品看：每部作品名单里署了作曲·编曲的人。没有列出的作品，是名单上没有单独的作曲职务（多半只署「Sound」）。</p>
+        <p class="credits__help rl-en" lang="en">By game: staff explicitly credited for composition or arrangement. Omitted games have no separate music-composition credit in their staff roll (usually grouped under “Sound”).</p>
+        <p class="credits__help rl-ja" lang="ja">作品別：クレジットに作曲・編曲の役職がある担当者の一覧です。掲載のない作品は作曲の独立した役職表記がありません（多くは「Sound」一括表記）。</p>
         {% for grp in C.by_game %}
           <section class="cp-gen" aria-labelledby="g-{{ grp.gen }}">
-            <h3 class="dz-sub" id="g-{{ grp.gen }}">{{ grp.label }} <small>{{ grp.games.size }} 部</small></h3>
+            <h3 class="dz-sub" id="g-{{ grp.gen }}">{{ grp.label | escape | tri: grp.label_en, grp.label_ja }} <small><span class="rl-zh">{{ grp.games.size }} 部</span><span class="rl-en" lang="en">{{ grp.games.size }} {% if grp.games.size == 1 %}game{% else %}games{% endif %}</span><span class="rl-ja" lang="ja">{{ grp.games.size }} 作</span></small></h3>
             <ul class="cp-games">
               {% for g in grp.games %}
-                <li class="cp-game" data-q="{{ g.title }}{% for p in g.composers %} {{ p.name }}{% endfor %}{% for p in g.musicians %} {{ p.name }}{% endfor %}">
-                  <b><a href="{{ '/credits/' | append: g.game | append: '/' | relative_url }}">{{ g.title }}</a></b> <small>{{ g.year }}</small>
+                <li class="cp-game" data-q="{{ g.title }} {{ g.title_en | downcase }} {{ g.title_ja }}{% for p in g.composers %} {{ p.name }} {{ p.en | downcase }} {{ p.ja }}{% endfor %}{% for p in g.musicians %} {{ p.name }} {{ p.en | downcase }} {{ p.ja }}{% endfor %}">
+                  <b><a href="{{ '/credits/' | append: g.game | append: '/' | relative_url }}">{{ g.title | escape | tri: g.title_en, g.title_ja }}</a></b> <small>{{ g.year }}</small>
                   {% if g.composers.size > 0 %}
-                    <span class="cp-names">{% for p in g.composers %}<span class="cp-name" title="{{ p.role }}">{% if p.person != '' %}<a href="{{ '/people/' | append: p.person | append: '/' | relative_url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</span>{% unless forloop.last %}、{% endunless %}{% endfor %}</span>
-                  {% else %}<span class="cp-none">名单上没有单独的作曲职务</span>{% endif %}
-                  {% if g.musicians.size > 0 %}<span class="cp-music" title="演奏、演唱、录音">演奏·录音：{% for p in g.musicians %}{{ p.name }}{% unless forloop.last %}、{% endunless %}{% endfor %}</span>{% endif %}
+                    <span class="cp-names">{% for p in g.composers %}<span class="cp-name" title="{{ p.role | escape }}">{% if p.person != '' %}<a href="{{ '/people/' | append: p.person | append: '/' | relative_url }}">{{ p.name | escape | tri: p.en, p.ja }}</a>{% else %}{{ p.name | escape | tri: p.en, p.ja }}{% endif %}</span>{% unless forloop.last %}<span class="rl-zh">、</span><span class="rl-en">, </span><span class="rl-ja">、</span>{% endunless %}{% endfor %}</span>
+                  {% else %}<span class="cp-none">{{ "名单上没有单独的作曲职务" | tri: "No separate composition credit in roll", "クレジットに独立した作曲表記なし" }}</span>{% endif %}
+                  {% if g.musicians.size > 0 %}<span class="cp-music" title="演奏、演唱、录音" data-title-en="Performance, vocals, and recording" data-title-ja="演奏・歌唱・録音">{{ "演奏·录音：" | tri: "Performance / Recording: ", "演奏・録音：" }}{% for p in g.musicians %}{{ p.name | escape | tri: p.en, p.ja }}{% unless forloop.last %}<span class="rl-zh">、</span><span class="rl-en">, </span><span class="rl-ja">、</span>{% endunless %}{% endfor %}</span>{% endif %}
                 </li>
               {% endfor %}
             </ul>
           </section>
         {% endfor %}
       </div>
-      <p class="dz-empty" id="cp-empty" hidden>没有找到。名单上没有作曲职务的人不在这里。</p>
+      <p class="dz-empty" id="cp-empty" hidden>{{ "没有找到。名单上没有作曲职务的人不在这里。" | tri: "No matches found. Staff without explicit music credits in the rolls are not listed here.", "該当する項目が見つかりませんでした。クレジットに作曲表記のない担当者は掲載されていません。" }}</p>
 
       <section class="dz-genonly cp-others" id="others" aria-labelledby="others-h">
-        <h2 class="credits__h2" id="others-h">只署演奏、演唱或录音的人 <small>{{ C.others.size }}</small></h2>
-        <p class="credits__help">这些人的名单职务是乐器演奏、演唱、音乐录音或母带，没有作曲·编曲署名。</p>
+        <h2 class="credits__h2" id="others-h">{{ "只署演奏、演唱或录音的人" | tri: "Performance, vocals &amp; recording only", "演奏・歌唱・録音のみのクレジット" }} <small>{{ C.others.size }}</small></h2>
+        <p class="credits__help">{{ "这些人的名单职务是乐器演奏、演唱、音乐录音或母带，没有作曲·编曲署名。" | tri: "Credited only for instrumental performance, vocals, music recording, or mastering, without composition or arrangement credits.", "楽器演奏・歌唱・レコーディング・マスタリングのみの記載で、作曲・編曲クレジットがない担当者です。" }}</p>
         <ul class="dz-genonly__list">
           {% for d in C.others %}
+            {% assign d_ja = d.ja | default: d.name %}{% if d_ja == "" %}{% assign d_ja = d.name %}{% endif %}
             <li id="c-{{ d.id }}" data-q="{{ d.name }} {{ d.ja }} {{ d.en | downcase }}">
-              <b>{% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name }}</a>{% else %}{{ d.name }}{% endif %}</b>
-              {% if d.en != d.name %}<small lang="en">{{ d.en }}</small>{% endif %}
+              <b>{% if d.person %}<a href="{{ '/people/' | append: d.person | append: '/' | relative_url }}">{{ d.name | escape | tri: d.en, d_ja }}</a>{% else %}{{ d.name | escape | tri: d.en, d_ja }}{% endif %}</b>
+              {% if d.en != d.name %}<small class="rl-zh" lang="en">{{ d.en }}</small>{% endif %}
+              {% if d_ja != d.en %}<small class="rl-en" lang="ja">{{ d_ja }}</small>{% endif %}
+              {% if d.en != d_ja %}<small class="rl-ja" lang="en">{{ d.en }}</small>{% endif %}
               <span class="dz-person__credits">
                 {%- for x in d.games -%}
-                  <a class="is-credits" href="{{ '/credits/' | append: x.game | append: '/' | relative_url }}" title="{{ x.title }} · {{ x.role }}">{{ x.title }}</a>
+                  <a class="is-credits" href="{{ '/credits/' | append: x.game | append: '/' | relative_url }}" title="{{ x.title }} · {{ x.role }}" data-title-en="{{ x.title_en | default: x.title | escape }} · {{ x.role | escape }}" data-title-ja="{{ x.title_ja | default: x.title_en | escape }} · {{ x.role | escape }}">{{ x.title | escape | tri: x.title_en, x.title_ja }}</a>
                 {%- endfor -%}
               </span>
             </li>
@@ -89,8 +106,8 @@ The by-person / by-game switch and the search box are the script at the bottom.
         </ul>
       </section>
 
-      <h2 class="credits__h2" id="method">方法与局限</h2>
-      <ul class="cp-method">
+      <h2 class="credits__h2" id="method">{{ "方法与局限" | tri: "Methodology &amp; Limitations", "方法と限界" }}</h2>
+      <ul class="cp-method rl-zh">
         <li><b>来源</b>：本站 <a href="{{ '/credits/' | relative_url }}">{{ C.counts.games_total }} 部作品的 staff 名单</a>（Bulbapedia 与日文 wiki 整理的各作名单），按职务字样判断，不引入别处的作曲家名单。</li>
         <li><b>算作曲·编曲</b>：职务里有 Composer、Music、Music Composition、Arrangement、Original Music 一类字样，或日文写着作曲、編曲、音楽；音乐总监、Music Leader 也算在内。</li>
         <li><b>算演奏·录音</b>：Musician、乐器名、Vocals、Ending Theme（片尾曲署名多是演唱者，不一定是作曲）、Music Recording、Music Preparation、Mastering 一类。职务只看最后一段，前面的部门名和公司名（如 Music &amp; Sound Effect / 某公司）不算人。</li>
@@ -98,15 +115,39 @@ The by-person / by-game switch and the search box are the script at the bottom.
         <li><b>同一个人</b>：同名拼写不同已按名单合并；日文名单里一个罗马字名对着几个汉字写法的，页面不猜哪个对，把汉字都列出来。</li>
         <li>数据由 <code>tools/build-composers.py</code> 生成，名单更新后重跑即可。</li>
       </ul>
+      <ul class="cp-method rl-en" lang="en">
+        <li><b>Source</b>: Derived strictly from our <a href="{{ '/credits/' | relative_url }}">{{ C.counts.games_total }} archived staff rolls</a> (sourced from Bulbapedia and Pokémon Wiki), without importing external composer databases.</li>
+        <li><b>Counted as composition / arrangement</b>: Credit lines containing Composer, Music, Music Composition, Arrangement, Original Music, or Japanese 作曲 / 編曲 / 音楽, as well as Music Director and Music Leader.</li>
+        <li><b>Counted as performance / recording</b>: Musician, instrument credits, Vocals, Ending Theme (typically vocalists rather than composers), Music Recording, Music Preparation, and Mastering. Only the final role segment is evaluated so parent department names do not inflate counts.</li>
+        <li><b>Excluded</b>: Generic audio roles such as Sound, Sound Effects, Sound Director, Sound Programming, and Voice. Because most core games from Gen IV onward credit music and SFX together under “Sound,” composers from those rolls—and musicians credited only in OST booklets—do not appear here.</li>
+        <li><b>Identity resolution</b>: Spelling variants are merged using the credits index; when Japanese rolls map one romanized name to multiple kanji variants, all kanji forms are listed rather than guessed.</li>
+        <li>Generated by <code>tools/build-composers.py</code>.</li>
+      </ul>
+      <ul class="cp-method rl-ja" lang="ja">
+        <li><b>データ元</b>：当サイト収録の <a href="{{ '/credits/' | relative_url }}">{{ C.counts.games_total }} 作品のスタッフクレジット</a>（Bulbapedia・ポケモンWiki 準拠）の役職表記のみから抽出しています。</li>
+        <li><b>作曲・編曲に含む</b>：Composer・Music・Music Composition・Arrangement・Original Music や、日本語の「作曲」「編曲」「音楽」、Music Director・Music Leader など。</li>
+        <li><b>演奏・録音に含む</b>：Musician・各楽器名・Vocals・Ending Theme（歌唱クレジットが多いため）・Music Recording・Music Preparation・Mastering など。部門名や会社名を除いた末尾の役職名で判定しています。</li>
+        <li><b>対象外</b>：Sound・Sound Effects・Sound Director・Sound Programming・Voice など。第4世代以降の本編は「Sound」一括表記が多く作曲者と効果音担当を分離できないため、また OST ブックレットのみに記載された担当者は含まれません。</li>
+        <li><b>名寄せ</b>：表記揺れはクレジット索引に基づき統合しています。日本語クレジットで複数の漢字表記がある場合は推測せず併記しています。</li>
+        <li><code>tools/build-composers.py</code> により自動生成。</li>
+      </ul>
     </section>
   </div>
 </div>
 
+{% include ref-lang-script.html part="init" %}
 <script>
 (function () {
   var q = document.getElementById("cp-q"), count = document.getElementById("cp-count"), empty = document.getElementById("cp-empty");
   var panes = document.querySelectorAll("[data-cp-pane]"), buttons = document.querySelectorAll("[data-cp-view]");
   var view = "person";
+  function lang() { return window.pokeamiceRefLang ? window.pokeamiceRefLang() : "zh"; }
+  function fmtCount(shown, othersShown) {
+    var l = lang();
+    if (l === "en") return shown + (shown === 1 ? " match" : " matches") + (othersShown ? " · +" + othersShown + " perf./rec." : "");
+    if (l === "ja") return shown + " 件" + (othersShown ? " · ほか演奏/録音 " + othersShown + " 名" : "");
+    return shown + " 条" + (othersShown ? " · 另 " + othersShown + " 位演奏/录音" : "");
+  }
   function apply() {
     var term = q.value.trim().toLowerCase(), shown = 0;
     document.querySelector('[data-cp-pane="' + view + '"]').querySelectorAll(view === "person" ? ".cp-person" : ".cp-game").forEach(function (el) {
@@ -119,18 +160,23 @@ The by-person / by-game switch and the search box are the script at the bottom.
       var ok = !term || li.getAttribute("data-q").toLowerCase().indexOf(term) >= 0;
       li.hidden = !ok; if (ok) othersShown++;
     });
-    count.textContent = term ? shown + " 条" + (othersShown ? " · 另 " + othersShown + " 位演奏/录音" : "") : "";
+    count.textContent = term ? fmtCount(shown, othersShown) : "";
     empty.hidden = !term || shown > 0 || othersShown > 0;
   }
   buttons.forEach(function (b) {
     b.addEventListener("click", function () {
       view = b.getAttribute("data-cp-view");
-      buttons.forEach(function (x) { x.classList.toggle("is-on", x === b); });
+      buttons.forEach(function (x) {
+        var on = x === b;
+        x.classList.toggle("is-on", on);
+        x.setAttribute("aria-pressed", on ? "true" : "false");
+      });
       panes.forEach(function (p) { p.hidden = p.getAttribute("data-cp-pane") !== view; });
       apply();
     });
   });
   q.addEventListener("input", apply);
+  window.addEventListener("pokeamice:ref-lang", apply);
   // a link into a person (#c-…) shows the by-person view and clears a filter that hides the target
   function reveal(id) {
     var t = document.getElementById(id);

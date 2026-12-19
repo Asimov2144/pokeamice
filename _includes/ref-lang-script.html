@@ -1,0 +1,152 @@
+{%- comment -%}
+Built-in trilingual (zh / en / ja) switcher script for reference/data pages.
+  part="early"  Place immediately inside [data-ref-lang="zh"] before first paint (zero FOUC).
+  part="init"   Place near the end of the layout to wire buttons, title, localized attrs,
+                hash-preserving URL updates, floating dock on deep anchors (#d-ibe), and
+                pokeamice:ref-lang events for interactive widgets.
+{%- endcomment -%}
+{% if include.part == "early" %}<script>
+(function () {
+  var lang = "";
+  try {
+    var p = new URLSearchParams(location.search).get("lang");
+    if (p === "zh" || p === "en" || p === "ja") lang = p;
+    else {
+      var saved = localStorage.getItem("pokeamiceRefLang");
+      if (saved === "zh" || saved === "en" || saved === "ja") lang = saved;
+      else if (localStorage.getItem("pokeamiceTextLang") === "en") lang = "en";
+    }
+  } catch (_) {}
+  var root = document.currentScript && document.currentScript.closest("[data-ref-lang]");
+  if (root && (lang === "en" || lang === "ja")) root.setAttribute("data-ref-lang", lang);
+  window.pokeamiceRefLang = function () {
+    return (root && root.getAttribute("data-ref-lang")) || "zh";
+  };
+})();
+</script>{% else %}<script>
+(function () {
+  var root = document.querySelector("[data-ref-lang]");
+  if (!root) return;
+  var REF_KEY = "pokeamiceRefLang";
+  var TEXT_KEY = "pokeamiceTextLang";
+  var VALID = { zh: 1, en: 1, ja: 1 };
+  var titleDefault = document.title;
+
+  function current() {
+    var v = root.getAttribute("data-ref-lang");
+    return VALID[v] ? v : "zh";
+  }
+  window.pokeamiceRefLang = current;
+
+  var phEls = Array.prototype.slice.call(root.querySelectorAll("[data-ph-en], [data-ph-ja]"));
+  phEls.forEach(function (el) {
+    if (!el.hasAttribute("data-ph-zh")) el.setAttribute("data-ph-zh", el.getAttribute("placeholder") || "");
+  });
+  var titleEls = Array.prototype.slice.call(root.querySelectorAll("[data-title-en], [data-title-ja]"));
+  titleEls.forEach(function (el) {
+    if (!el.hasAttribute("data-title-zh")) el.setAttribute("data-title-zh", el.getAttribute("title") || "");
+  });
+  var ariaEls = Array.prototype.slice.call(root.querySelectorAll("[data-aria-en], [data-aria-ja]"));
+  ariaEls.forEach(function (el) {
+    if (!el.hasAttribute("data-aria-zh")) el.setAttribute("data-aria-zh", el.getAttribute("aria-label") || "");
+  });
+  var tipEls = Array.prototype.slice.call(root.querySelectorAll("[data-tip-en], [data-tip-ja]"));
+  tipEls.forEach(function (el) {
+    if (!el.hasAttribute("data-tip-zh")) el.setAttribute("data-tip-zh", el.getAttribute("data-tip") || "");
+  });
+  var textEls = Array.prototype.slice.call(root.querySelectorAll("[data-text-en], [data-text-ja]"));
+  textEls.forEach(function (el) {
+    if (!el.hasAttribute("data-text-zh")) el.setAttribute("data-text-zh", el.textContent);
+  });
+
+  function applyAttrs(lang) {
+    var k = lang;
+    var docTitle = root.getAttribute("data-title-" + k);
+    document.title = docTitle || titleDefault;
+    phEls.forEach(function (el) {
+      var v = el.getAttribute("data-ph-" + k) || el.getAttribute("data-ph-zh") || "";
+      el.setAttribute("placeholder", v);
+    });
+    titleEls.forEach(function (el) {
+      var v = el.getAttribute("data-title-" + k) || el.getAttribute("data-title-zh") || "";
+      if (v) el.setAttribute("title", v);
+    });
+    ariaEls.forEach(function (el) {
+      var v = el.getAttribute("data-aria-" + k) || el.getAttribute("data-aria-zh") || "";
+      if (v) el.setAttribute("aria-label", v);
+    });
+    tipEls.forEach(function (el) {
+      var v = el.getAttribute("data-tip-" + k) || el.getAttribute("data-tip-zh") || "";
+      if (v) el.setAttribute("data-tip", v);
+    });
+    textEls.forEach(function (el) {
+      var v = el.getAttribute("data-text-" + k);
+      el.textContent = v != null ? v : (el.getAttribute("data-text-zh") || "");
+    });
+    Array.prototype.forEach.call(root.querySelectorAll("button[data-ref-lang-choice]"), function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-ref-lang-choice") === k ? "true" : "false");
+    });
+  }
+
+  // Keep the reader anchored on the same visible section/card when switching languages mid-page (e.g. #d-ibe)
+  function captureAnchor() {
+    if (window.pageYOffset < 100) return null;
+    var blocks = root.querySelectorAll("article[id], section[id], h2[id], tr[id]");
+    for (var i = 0; i < blocks.length; i++) {
+      var r = blocks[i].getBoundingClientRect();
+      if (r.height && r.bottom > 60) {
+        return r.top > window.innerHeight ? null : { el: blocks[i], top: r.top };
+      }
+    }
+    return null;
+  }
+  function restoreAnchor(a) {
+    if (!a) return;
+    var r = a.el.getBoundingClientRect();
+    if (!r.height) return;
+    window.scrollTo({ top: window.pageYOffset + r.top - a.top, behavior: "instant" });
+  }
+
+  function setLang(lang, persist) {
+    if (!VALID[lang]) lang = "zh";
+    var anchor = persist ? captureAnchor() : null;
+    root.setAttribute("data-ref-lang", lang);
+    applyAttrs(lang);
+    try {
+      window.dispatchEvent(new CustomEvent("pokeamice:ref-lang", { detail: { lang: lang } }));
+    } catch (_) {}
+    if (persist) {
+      restoreAnchor(anchor);
+      try {
+        localStorage.setItem(REF_KEY, lang);
+        if (lang === "zh" || lang === "en") localStorage.setItem(TEXT_KEY, lang);
+        var u = new URL(location.href);
+        if (lang === "zh") u.searchParams.delete("lang");
+        else u.searchParams.set("lang", lang);
+        history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+      } catch (_) {}
+    }
+  }
+
+  Array.prototype.forEach.call(root.querySelectorAll("button[data-ref-lang-choice]"), function (b) {
+    b.addEventListener("click", function () {
+      var target = b.getAttribute("data-ref-lang-choice");
+      if (target && target !== current()) setLang(target, true);
+    });
+  });
+
+  // Dock the switcher in the corner whenever the topbar scrolls out of view (deep anchors like #d-ibe)
+  var slot = root.querySelector("[data-ref-lang-slot]");
+  var sw = root.querySelector("[data-ref-lang-sw]");
+  if (slot && sw && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      var e = entries[0];
+      if (!e) return;
+      var above = !e.isIntersecting && e.boundingClientRect.bottom < 0;
+      sw.classList.toggle("is-floating", above);
+    }, { threshold: 0 }).observe(slot);
+  }
+
+  applyAttrs(current());
+})();
+</script>{% endif %}
