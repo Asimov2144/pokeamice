@@ -1,281 +1,281 @@
 @title
-Game Freak's New Generation of Designers and Ken Sugimori on Designing Pokémon
+Book 3: Five Designers and Ken Sugimori on Pokémon Design Today and Beyond
 @publication
-Pokémon Visual Art Book, BOOK 3
+Pokémon Visual Art Book, Book 3
 @dek
-Five graphic designers and their art director on the designs from Let's Go to Pokémon Legends: Z-A, who drew which Pokémon, and where the look of the series goes with Pokémon Winds and Pokémon Waves
+Five graphic designers and art director Ken Sugimori discuss Pokémon design from Let’s Go through Pokémon Legends: Z-A, who designed which Pokémon, and where the series’ visuals are headed with Pokémon Winds and Pokémon Waves.
 @summary
-The Vol. 3 interview at the back of BOOK 3 of the 30th-anniversary Pokémon art book. Shusuke Motomiya talks with five graphic designers of Game Freak's Development Division (Emi Ando, Kyoko Abe, Tomomi Kaneko, Fumie Kittaka and Misaki Hashimoto) and art director Ken Sugimori. They say who designed what, from Meltan and Applin to the Paradox Pokémon and the new Mega Evolutions, and how the work changed after Yusuke Ohmura left and Sugimori handed over the finishing. They also cover James Turner and the UK flavor of *Sword* and *Shield*, the rules for drawing the official artwork, and Sugimori's view of where the graphics are headed: neither photorealism nor manga, but whatever best serves immersion.
+The Vol. 3 interview at the back of Book 3 of the 30th-anniversary *Pokémon Visual Art Book*. Shusuke Motomiya speaks with five graphic designers from Game Freak’s Development Division (Emi Ando, Kyoko Abe, Tomomi Kaneko, Fumie Kittaka, and Misaki Hashimoto) alongside art director Ken Sugimori. They talk through who designed what—from Meltan and Applin to the Paradox Pokémon and the new Mega Evolutions—and how the team’s workflow shifted after Yusuke Ohmura left and Sugimori stepped back from the finisher role. They also discuss James Turner and the British flavor of *Sword* and *Shield*, the guidelines for drawing official artwork, and Sugimori’s view of where the series’ visuals are headed: neither photorealism nor manga, but whatever best serves immersion.
 @1
 GAME FREAK Special Interview Vol. 3<br>
-Emi Ando, Kyoko Abe, Tomomi Kaneko, Fumie Kittaka and Misaki Hashimoto, graphic designers, Development Division, GAME FREAK inc.<br>
+Emi Ando, Kyoko Abe, Tomomi Kaneko, Fumie Kittaka, and Misaki Hashimoto, Graphic Designers, Development Division, GAME FREAK inc.<br>
 Ken Sugimori, Managing Director and Art Director, GAME FREAK inc.
 
 Interview and text: Shusuke Motomiya<br>
-◆ Main titles discussed: *Pokémon: Let's Go, Pikachu!* and *Let's Go, Eevee!*, *Pokémon Sword* and *Shield*, *Pokémon Legends: Arceus*, *Pokémon Scarlet* and *Violet*, *Pokémon Legends: Z-A*
+◆ Main titles discussed: *Pokémon: Let’s Go, Pikachu!* and *Let’s Go, Eevee!*, *Pokémon Sword* and *Shield*, *Pokémon Legends: Arceus*, *Pokémon Scarlet* and *Violet*, *Pokémon Legends: Z-A*
 @2
-Young designers at the core of Pokémon design
+Younger Designers at the Core of Pokémon Design
 @3
-Please tell us about your careers, and the main Pokémon you've designed so far.
+Could you tell us about your backgrounds and the signature Pokémon you’ve designed so far?
 @4
-All five of us joined Game Freak straight out of school. I joined in 2013, and the other four in 2016. The ones I consider my signature work are Hatenna and its evolutions, from *Pokémon Sword* and *Shield*.
+All five of us joined Game Freak straight out of school. I joined in 2013, and the other four joined in 2016. The ones I consider my signature work are Hatenna and its evolutions from *Pokémon Sword* and *Shield*.
 @5
-Of the Pokémon I've been in charge of designing, the ones I'm most attached to are Clobbopus, Grapploct and Sirfetch'd, who appeared in *Sword* and *Shield*.
+Among the Pokémon I’ve been in charge of designing, the ones I’m most attached to are Clobbopus, Grapploct, and Sirfetch’d from *Sword* and *Shield*.
 @6
-The first Pokémon I designed were Applin and its evolutions, from *Sword* and *Shield*. I also designed Gigantamax Flapple and Appletun.
+The first Pokémon I designed were Applin and its evolutions from *Sword* and *Shield*. I also designed Gigantamax Flapple and Gigantamax Appletun.
 @7
-I'd name Grookey and its evolutions, which I worked on for *Sword* and *Shield*.
+I’d name Grookey and its evolutions, which I designed for *Sword* and *Shield*.
 @8
-I've been involved in Pokémon design since *Pokémon: Let's Go, Pikachu!* and *Let's Go, Eevee!* The first ones I was in charge of were Meltan and Melmetal (original concept), so I'm attached to them.
+I’ve been involved in Pokémon design since *Pokémon: Let’s Go, Pikachu!* and *Let’s Go, Eevee!* The first ones I worked on were Meltan and Melmetal (original concept), so I’m especially attached to them.
 @9
-Creating new Pokémon through close teamwork, drawing on the views of many designers
+Creating New Pokémon Through Close Teamwork and Shared Perspectives
 @10
-What do you find rewarding about designing Pokémon?
+What do you find most rewarding about designing Pokémon?
 @11
-For instance, when I pass someone in the street and a plush of a Pokémon I designed is hanging from their bag, I'm overjoyed inside! Every time I get a real sense that it has reached someone, I feel truly glad I do this.
+For example, when I pass someone on the street and see a plush of a Pokémon I designed hanging from their bag, I’m overjoyed inside! Every time I feel my work has genuinely reached someone, I’m truly glad I do this job.
 @12
-Each new game brings a large number of new Pokémon, so there are lots of chances to take on new ideas and designs. I think that's what keeps it from getting stale and makes it rewarding.
+Each new game introduces a large number of new Pokémon, which means plenty of chances to try fresh ideas and designs. That’s what keeps the work from getting stale and makes it so rewarding.
 @13
-I think a big part of why I enjoy designing Pokémon is the influence of the people around me. All sorts of people put forward ideas for Pokémon, and they're really interesting. Every time I see one I'd never have thought of, it's one surprise and discovery after another.
+For me, a big part of why designing Pokémon is so enjoyable is the people around me. All sorts of colleagues pitch ideas for Pokémon, and they’re genuinely fun to see. Whenever I come across an idea I’d never have thought of myself, it’s one surprise and discovery after another.
 @14
-Please walk us through how a Pokémon's design comes together. Does it begin with a request from a planner (game planner): “Please make a Pokémon like this”?
+Could you walk us through how a Pokémon design comes together? Does it always start with a request from a game planner saying, “Please make a Pokémon like this”?
 @15
-There are two main patterns. In the first, we come up with a design to fit a setting the planner has prepared. In the second, designers propose ideas themselves, either on their own initiative or in response to an open call, and the idea gets adopted.
+There are two main patterns. In the first, we design a Pokémon to fit a brief the planner has prepared. In the second, designers propose ideas themselves—either on their own initiative or in response to an open call—and the idea gets adopted.
 @16
-A question for Sugimori-san. What is your style of direction now? Please tell us along with the reasons it has changed.
+A question for Sugimori-san: what is your direction style like today, and why has it changed?
 @17
-It used to be that once a design had gotten to a certain point, I would take it over from the person in charge and make fine adjustments while turning it into a model sheet. That's how we made Pokémon, but lately I hardly do the finisher's job at all. More often I just show the direction and leave it to them to the very end. They're all excellent, so I no longer need to do much with my own hands.
+In the past, once a design reached a certain stage, I would take it over from the designer and make fine adjustments while drawing the model sheet. That’s how we used to make Pokémon, but lately I hardly play the “finisher” role at all. More often I just point out a direction and leave the rest to them through the end. Everyone here is so capable that I no longer need to step in much with my own hands.
 @18
-Sometimes while we're working on a design, Sugimori-san hands us a drawing and asks, “Couldn't it go something like this?” and it's a big revelation: “So that's what you mean!”
+Sometimes while we’re working on a design, Sugimori-san hands us a quick sketch and asks, “Could it go something like this?”—and it’s an immediate lightbulb moment: “Oh, so that’s what you mean!”
 @19
-I try not to make those instructions too specific. If I lock the design down, it just becomes my own taste.
+I try not to make those instructions too specific. If I nail down every detail, it just turns into my own personal taste.
 @20
-Lately that's often how it goes: Sugimori-san's view of Pokémon and each designer's view of Pokémon mix together, and a single Pokémon takes shape.
+Lately that’s often how it goes: Sugimori-san’s sense of Pokémon and each designer’s own sense of Pokémon blend together, and a single Pokémon takes shape.
 @21
-To go back to the beginning, how do you come up with a Pokémon's design, how do you refine it, and how do you get it to the point where you can submit it to Sugimori-san?
+Going back to the beginning, how do you come up with a Pokémon design, refine it, and get it ready to show Sugimori-san?
 @22
-I start by thinking of a motif, and then let the associations spread from there. “I want it to have this kind of move,” or “I want to do this as a play on words.” I work on the design with the idea that I'm definitely going to put in one hook that I myself find interesting.
+I start by picking a motif and letting associations branch out from there—“I want it to learn this kind of move,” or “I want to work in this pun.” I always build a design around making sure there’s at least one hook that I personally find fun.
 @23
-I have a lot of designers look at mine, and I often ask for an objective judgment: “Is this a self-indulgent design that only works for me?”
+I ask plenty of other designers to look at my drafts and give me an objective check: “Is this a self-indulgent design that only makes sense to me?”
 @24
-We have something like a shared understanding that we've gained through designing Pokémon. When it comes to “we're going to finish this idea as a Pokémon,” I feel there's a certain common standard for how you tighten up the logic.
+We’ve built up a shared sensibility through designing Pokémon together. When it comes time to turn an idea into a finished Pokémon, I feel we share a common standard for tightening up the design logic.
 @25
-When you hit a wall, when you can't arrive at a design you're satisfied with or can't get an OK from Sugimori-san, how do you get past it?
+When you hit a wall—when you can’t reach a design you’re happy with or can’t get an OK from Sugimori-san—how do you push through it?
 @26
-The road from letting an idea grow to the point where I can think “I can finish this” or “if I keep at it, this might take shape” is extremely long. First I have to meet my own standard. There's a long period of trial and error: “This isn't a Pokémon,” “It isn't interesting, it isn't easy to grasp, and it has no appeal.” When I have an idea but can't see the path to finishing it, I ask other designers for advice. Once it reaches the stage where I think “this might work,” I show it to Sugimori-san for the first time.
+It takes a long time to grow an idea to the point where I feel, “I can finish this,” or “If I keep pushing, this might come together.” First I have to clear my own bar. There’s a long stretch of trial and error—“This doesn’t feel like a Pokémon,” “It isn’t interesting, it isn’t clear, it has no charm.” When I have an idea but can’t see how to land it, I ask other designers for advice. Only once it reaches the point where I think “this might work” do I show it to Sugimori-san for the first time.
 @27
-When I'm stuck on a Pokémon's design, I also turn to the people around me. Lately that often includes Sugimori-san. Sugimori-san will tell me, “This won't do as it is,” but then keeps thinking it through with me until it's finished.
+When I’m stuck on a design, I lean on the people around me too—and lately that often includes Sugimori-san. He’ll tell me straight, “This won’t work as it is,” and then keep thinking it through with me until it’s finished.
 @28
-Your teamwork is very good, then.
+Sounds like the teamwork here is great.
 @29
-It is.
+It really is.
 @30
-These days it may have become less common for one person to finish a single Pokémon's design entirely alone.
+These days it’s probably less common for one person to finish a Pokémon’s design completely on their own.
 @31
-We can tell each other without holding back, “Isn't that boring?” or “Like this, it's too creepy,” so it's very easy to work.
+We can tell each other candidly, “Isn’t that a bit dull?” or “Like this, it’s too creepy,” which makes it a very easy team to work on.
 @32
-That's what character creation is like on this team. In the old days it relied largely on each designer's individual work.
+That’s how character creation works on this team now. Back in the old days, it relied much more on each designer working solo.
 @33
-A question for Sugimori-san. Among the Pokémon everyone here has worked on, were there any designs that left a particular impression, such as “this Pokémon comes from a sensibility I don't have”?
+A question for Sugimori-san: among the Pokémon everyone here has created, were there any that really stood out to you as coming from a sensibility you didn’t have yourself?
 @34
-Greedent, I suppose. That time I took on the finisher's role, drawing the model sheet, as an example for everyone, who were newcomers then, and I finished it marveling, “This feel would never come out of me.” I remember thinking, “Let's take good care of this quality.”
+Greedent, I’d say. At the time I stepped into the finisher role to draw the model sheet as an example for the team, who were still newcomers then, and I remember marveling as I finished it: “This vibe would never have come out of me.” I told myself, “We need to preserve this quality.”
 @35
 Moments like that must make you happy.
 @36
-They do. But there's also some inner conflict. When something new appears, somewhere in your heart you want to reject it, don't you? At times like that I take a deep breath and think again: “This is good in its own way.”
+They do—though there’s a bit of inner conflict too. Whenever something unfamiliar shows up, part of you instinctively wants to push back, right? At times like that I take a deep breath and rethink: “Actually, this is good in its own way.”
 
-Young people now have grown up surrounded by Pokémon since childhood, so many of them draw deftly, in a way that's very Pokémon-like. But I'm happier when it isn't like that, and it leaves more of an impression on me.
+Young designers today grew up surrounded by Pokémon from childhood, so many of them can effortlessly draw in a very “Pokémon-like” style. Yet I’m actually happier—and more impressed—when someone brings in something that breaks away from that.
 @37
-The ideas I drew thinking “Pokémon are like this, right?” never got through. I decided to step away from that for a while and “try doing what I want to do,” and the first design that got an OK from Sugimori-san was Salandit. It really brought home to me that when you “make Pokémon out of Pokémon,” nothing good comes of it.
+The ideas I drew thinking “This is what a Pokémon is supposed to look like, right?” never got approved. Once I stepped away from that and tried just drawing what I wanted to draw, the very first design to get an OK from Sugimori-san was Salandit. It really drove home for me that when you “make Pokémon out of Pokémon,” nothing good comes of it.
 @37.pull
 When you “make Pokémon out of Pokémon,” nothing good comes of it.
 @38
-Is there a Pokémon that could only have come about because several designers were involved?
+Is there a Pokémon that could only have happened because several designers pitched in together?
 @39
-Getting a bit of advice from someone passing by is common enough, but the first three, the partners for your adventure, are the ones we really take on as a group: “Let's put together a team for this.” The designers in charge of each type and the planners get together and go round and round: “Not like that, not like this either.” I was in charge of Scorbunny, and for a long time it wasn't going well. While I was agonizing over “How do you bring out a sense of mischief?”, it was another designer who gave me the idea of putting an adhesive bandage on it.
+Getting quick advice from someone walking past your desk happens all the time, of course, but the first three partner Pokémon are the ones we truly tackle as a group—forming a dedicated team for them. The designers handling each type and the planners sit down together and go back and forth endlessly: “Not like that, not like this either.” I was in charge of Scorbunny, and for a long time it wasn’t clicking. While I was wrestling with how to bring out a mischievous feel, another designer suggested putting a little bandage on it.
 @40
-Looking back at Pokémon design, from Pokémon Sword and Shield to Pokémon Legends: Z-A – Mega Dimension
+Looking Back at Pokémon Design: From Pokémon Sword and Shield to Pokémon Legends: Z-A – Mega Dimension
 @41
-What theme runs through the new Pokémon you designed for *Sword* and *Shield*?
+What theme ran through the new Pokémon you designed for *Sword* and *Shield*?
 @42
-From the perspective of the development floor, *Sword* and *Shield* began at the point when *Sun* and *Moon* had finished development and Yusuke Ohmura was leaving Game Freak. It was also just then that the four of us got to take part in Pokémon design for the first time since joining, and that Sugimori-san moved to a setup where each designer was entrusted with the finisher's role.
+From our perspective on the development floor, *Sword* and *Shield* began right as *Sun* and *Moon* wrapped up and Yusuke Ohmura was leaving Game Freak. That was also when the four of us got to take part in Pokémon design for the first time since joining, and when Sugimori-san shifted to a setup where each designer acted as their own finisher.
 
-Compared with the design line of the Pokémon in *Sun* and *Moon*, which Ohmura-san directed, I think the designs in *Sword* and *Shield*, partly under the influence of the new setup, had a feeling of newness and freedom, with each designer's individuality seeping through.
+Compared with the design direction Ohmura-san led on *Sun* and *Moon*, I think *Sword* and *Shield*—partly thanks to that new setup—had a fresh, freewheeling energy, with each designer’s individuality coming through.
 @43
-When designing the Pokémon of *Sword* and *Shield*, did you set out to add a flavor of the UK, which the Galar region is modeled on?
+When designing the Pokémon of *Sword* and *Shield*, did you deliberately weave in a British flavor to match the Galar region?
 @44
-We do sometimes bring elements of the country or region that serves as the motif into Pokémon designs. For *Sword* and *Shield* we designed Pokémon that take in UK culture, too. We kept working UK-like elements into the Pokémon, and before we knew it, we could form a rock band out of Pokémon alone (laughs). That's Rillaboom, Toxtricity, Obstagoon and company.
+We do sometimes fold elements of the country or region serving as a game’s inspiration into the Pokémon. For *Sword* and *Shield*, we designed Pokémon drawing on UK culture as well. As we kept adding British touches, before we knew it we could form a whole rock band out of Pokémon alone (laughs)—Rillaboom, Toxtricity, Obstagoon, and the rest.
 @45
-James Turner, who is from the UK, was at Game Freak until around then.
+James Turner, who’s from the UK, was still at Game Freak back then.
 @46
-The person who was art director on *Sword* and *Shield*.
+He served as art director on *Sword* and *Shield*, didn’t he?
 @47
-I asked him, “What do children in the UK look up to?” He said, “Things like soccer and bands,” and I thought, “I see.”
+I asked him, “What do kids in the UK look up to?” He told me, “Things like soccer and bands,” and I thought, “Aha, that makes sense.”
 @48
-Speaking of soccer, that's Scorbunny and its evolutions.
+Speaking of soccer, that led to Scorbunny and its evolutions.
 @49
-The atmosphere of the stadiums as well. He took the lead and directed the UK flavor.
+The stadium atmosphere too. He took the lead in directing that British flavor.
 @50
-What's fun about designing Gigantamax Pokémon?
+What was fun about designing Gigantamax Pokémon?
 @51
-It was a really enjoyable theme that you could approach from a simple idea: “What would happen if this Pokémon became gigantic?” Gigantamax Pokémon share a common rule: they're “so gigantic they pierce the clouds.” The red clouds included in the designs express that.
+It was a really fun theme you could approach from a simple prompt: “What would happen if this Pokémon grew gigantic?” Gigantamax Pokémon share a common rule—they’re so massive they pierce the clouds, which is what the red clouds in their designs represent.
 
-Being “too gigantic” is also something many people find scary. In ordinary Pokémon design, anything that frightens people too much is out of bounds. But with Gigantamax Pokémon it's easy to treat even scariness as part of the appeal, “so gigantic it's a little scary, but attractive and cool,” and I think that made it fun in a different way from designing ordinary Pokémon.
+Being overwhelmingly huge is also something many people find intimidating. In regular Pokémon design, anything too scary is off-limits. With Gigantamax Pokémon, though, we could turn that eeriness into part of the appeal—“so big it’s a little scary, yet captivating and cool.” That made it fun in a completely different way from designing regular Pokémon.
 @52
-I designed Gigantamax Snorlax on the simple theme of “Snorlax becomes like a mountain.” Sugimori-san gave me the direction “make it like a diorama,” so I gave the trees on its belly a miniature-model feel.
+I designed Gigantamax Snorlax around the simple idea of Snorlax becoming like a mountain. Sugimori-san told me, “Make it feel like a diorama,” so I gave the trees on its belly a miniature-model look.
 @53
-Among the Pokémon that appeared in *Sword* and *Shield*, please tell us about ones you were in charge of and are attached to.
+Among the Pokémon you worked on for *Sword* and *Shield*, which ones are you especially attached to?
 @54
-At the end of my first year at the company, there was a design competition for Skwovet and Greedent. It was decided to use Hashimoto-san's idea for the pre-evolution and mine for the evolution.
+Near the end of my first year at the company, there was an internal design competition for Skwovet and Greedent. They decided to use Hashimoto-san’s concept for the pre-evolution and mine for the evolution.
 @55
-So I was in charge of the original concept for Skwovet and Abe-san for Greedent, and we went ahead with the designs. Squirrels, the motif, are apparently sometimes treated as pests in the UK.
+So I handled the original concept for Skwovet and Abe-san handled Greedent, and we moved forward together. Squirrels, their motif, are apparently sometimes treated as pests in the UK.
 @56
-Skwovet and Greedent have slightly irritating faces, and a planner's verdict was, “With this feel, it won't hurt no matter how many you defeat early in the story.” So we went with that design.
+Skwovet and Greedent have slightly smug, irritating faces, and a planner remarked, “With a look like that, you won’t feel bad knocking out a bunch of them early in the story.” That sealed the design.
 @57
-I think it strikes an exquisite balance: likable, and yet slightly irritating (laughs). Sugimori-san respected the uniqueness of the faces and kept them, then finished the designs by adding drawings that made their movement and personality easy to understand. When Sugimori-san touches a design, there really is a moment when it suddenly becomes a Pokémon, so getting to experience that in my first year meant a great deal to me.
+I think they hit an exquisite balance—likable, yet slightly annoying (laughs). Sugimori-san respected the quirks of their faces and kept them, then finished the designs by adding drawings that brought out their movement and personality. When Sugimori-san touches a design, there’s a genuine moment when it suddenly clicks into being a Pokémon. Getting to witness that in my very first year meant a lot to me.
 @58
-The first one I designed was Copperajah. A planner gave me the setting, “Please design an elephant that's like a power shovel,” and I set to work. I didn't know the first thing about character design then, so I couldn't pull it together. That was when Sugimori-san walked past behind my desk and drew a wonderful picture for me.
+The first Pokémon I designed was Copperajah. A planner gave me the brief—“Please design an elephant that’s like an excavator”—and I got to work. I didn’t know the first thing about character design yet, so I couldn’t pull it together. That’s when Sugimori-san walked past my desk and sketched a wonderful drawing for me.
 @59
-Huh, did I (laughs)?
+Wait, I did (laughs)?
 @60
-The way Copperajah stands on two legs, as in the official artwork, is what Sugimori-san drew for me.
+The way Copperajah stands up on its hind legs, just like in the official artwork, is what Sugimori-san sketched for me.
 @61
-What was I thinking... Maybe I was trying to solve it with the pose (laughs).
+What was I thinking back then… Maybe I was trying to solve it through the pose (laughs).
 @62
-I had been going through trial and error on the shape the whole time, but when I considered movement as well, I could suddenly see it living as a Pokémon. It's a very precious experience for me.
+I had been wrestling purely with its silhouette the whole time, so once I thought about movement as well, I could suddenly see it alive as a Pokémon. That’s a really treasured memory for me.
 @63
-In designing Pokémon, things sometimes work out once you hit on a pose. Even when you think, “It's not very striking,” there are times it clicks when you've found the pose that suits that Pokémon.
+In Pokémon design, hitting on the right pose can unlock the whole thing. Even when a draft seems unremarkable, finding the pose that suits that Pokémon can make everything click into place.
 @64
-The first one I designed was Applin. It had been decided that the motif would be “a bug that has gotten inside an apple,” but I couldn't summon the courage to draw a Pokémon that at first glance is simply an apple... While I was struggling, Kittaka-san came over and drew it for me: “Isn't it like this?” (laughs) I was being rigid, so I was astonished: “We're allowed to do this!?” I was moved to learn that you could make flimsy, paper-thin eyes its defining feature.
+The first Pokémon I designed was Applin. The motif had already been set as “a bug that crawled inside an apple,” yet I couldn’t summon the courage to draw a Pokémon that looked like an ordinary apple at first glance… While I was struggling, Kittaka-san came over and drew it for me: “Isn’t it just like this?” (laughs) I had been thinking way too rigidly, so I was amazed: “Wait, we’re allowed to do that?!” It really moved me to realize you could make flat, paper-thin eyes a Pokémon’s defining trait.
 
-So for the evolutions, Flapple and Appletun, I used the paper-thin eyes as a shared motif as well. Appletun's eyes droop and look like ears, and that was an idea Sugimori-san gave me. Fans were delighted too, saying “the weird bits are cute,” and I learned something: “So you have to go this far!”
+So for its evolutions, Flapple and Appletun, I carried those paper-thin eyes over as a shared motif. Having Appletun’s eyes droop down like ears was an idea Sugimori-san gave me. Fans loved them too, saying the weird details were cute, and it taught me a lesson: “So you really have to commit that far!”
 @65
-Of the Pokémon that appeared in *Pokémon Legends: Arceus*, please tell us about ones you worked on and the stories behind their creation.
+Could you tell us about the Pokémon you designed for *Pokémon Legends: Arceus*, and the stories behind them?
 @66
-In *Legends: Arceus* we tried regional forms for the evolutions of the first three Pokémon for the first time.
+In *Legends: Arceus*, we tried giving regional forms to the evolutions of the first three partner Pokémon for the first time.
 @67
-The first and middle stages are the same as before and only the final stage becomes a regional form. That was the difficult part.
+The first and middle stages stay the same as before, and only the final stage becomes a regional form—that was the tricky part.
 @68
-For the final-stage regional forms, the themes were “Japanese style” and “a form adapted to the harsh land of the Hisui region.”
+For those final-stage regional forms, our themes were “Japanese style” and “adapted to the harsh land of Hisui.”
 @69
-For Hisuian Decidueye, the order was “We'd like it to be a Fighting type.” I thought, “If it's a Fighting type, it would probably use its legs,” and shortened the wings so that the legs would stand out. That was the starting point of the design. I treated the short wings as a straw raincoat, put a conical straw hat on it, and gave it a rough-hewn look, as if it hunts in mountains deep in snow.
+For Hisuian Decidueye, the brief was to make it a Fighting type. I figured a Fighting type would probably use its legs, so shortening its wings to make the legs stand out was my starting point. I treated the short wings like a straw raincoat, gave it a conical straw hat, and aimed for a rugged look—like a hunter stalking snowbound mountains.
 @70
-I was in charge of Hisuian Typhlosion. The direction was settled early on, and I think the design went smoothly. The original Typhlosion has flames that come out around its neck, so for the Hisuian form I made those the kind of undulating flames you often see in Japanese painting. The Ghost type was being added, too, so I thought, “I want something bewitching as well,” and changed the color of the flames to purple. Part of what's good about Typhlosion is its simple impression, and I wanted to keep that, so I changed what could be changed little by little until the design was finished.
+I was in charge of Hisuian Typhlosion. The direction came together early, and the design went smoothly. Regular Typhlosion has flames around its neck, so for the Hisuian form I shaped them like the curling flames you often see in traditional Japanese painting. Since the Ghost type was being added, I wanted an eerie, bewitching quality as well, and shifted the flames to purple. Part of Typhlosion’s appeal is its clean, simple silhouette, so I preserved that while tweaking whatever I could bit by bit until it was done.
 @71
-I was in charge of Hisuian Samurott. The order was “add the Dark type to Samurott.” Samurott is samurai-like to begin with, so I built on that and thought, “Let's make it an *ochimusha*,” a defeated warrior on the run. I broke the helmet-like thing on its head and made its body black, and then got the comment, “This is too far removed from Samurott.”
+I handled Hisuian Samurott. The brief was to add the Dark type to Samurott. Because Samurott already looks like a samurai, I pushed that further and thought of turning it into an *ochimusha*—a defeated warrior on the run. I cracked the helmet-like crest on its head and turned its body black, only to get feedback that it had drifted too far from Samurott.
 
-As a result, the talk turned to “Couldn't the only part that changes from Samurott be the seashell?” We settled on a seashell that doesn't suit the land of Hisui and has turned black and crookedly twisted: that much was just right. In the end I finished it with the image of a black knight.
+That led us to ask, “What if only the seashells changed?” We settled on a seashell warped and blackened by the harsh environment of Hisui—just that much turned out to be the right balance. In the end, I finished it with the image of a dark knight in mind.
 @72
-What theme runs through the new Pokémon you designed for *Pokémon Scarlet* and *Violet*?
+What theme ran through the new Pokémon you designed for *Pokémon Scarlet* and *Violet*?
 @73
-The games became open world with *Scarlet* and *Violet*, so we began designing Pokémon with an awareness that they “inhabit the field.” For example, “Flamigo live in flocks, so they also become scenery.” More often now, we design not just the Pokémon alone but the surrounding environment along with it.
+Because *Scarlet* and *Violet* moved to an open world, we started designing Pokémon with a stronger sense of how they inhabit the field—for instance, Flamigo living in flocks so they become part of the scenery themselves. More and more, we design not just the Pokémon in isolation, but the surrounding environment alongside it.
 @74
-In *Scarlet* and *Violet* there's a sandwich-making activity, and it's an important element in the story as well. Much about food in the world of Pokémon hasn't been revealed yet, and so that we could depict it in the game, the request came up: “We'd like Pokémon that could be sandwich ingredients.” Klawf, Veluza, Nacli, Scovillain and so on.
+*Scarlet* and *Violet* features sandwich-making, which also plays a major role in the story. Not much had been shown about food in the Pokémon world yet, so to help depict it in-game, someone requested Pokémon that could serve as sandwich ingredients—that’s where Klawf, Veluza, Nacli, Scovillain, and others came from.
 @75
-My impression is that a lot of Pokémon that bring ingredients to mind were adopted in *Scarlet* and *Violet*.
+My impression is that quite a few ingredient-inspired Pokémon made the cut in *Scarlet* and *Violet*.
 @76
-Please tell us the intentions behind the designs of Koraidon and Miraidon, and the story of how they were born.
+Could you tell us about the thinking behind Koraidon and Miraidon, and how they came to be?
 @77
-The game had become open world, so the question came up: “Could the main character use a motorcycle to get around?” Designing something that's a motorcycle and also a Pokémon you can communicate with raised all sorts of challenges. I think Legendary Pokémon until then had an unapproachable air, but Koraidon and Miraidon are Pokémon that adventure with the main character from early on, so we gave them a friendliness there hadn't been before.
+Once the game became open world, the question came up: “Could the protagonist ride a motorcycle to get around?” Designing a creature that works as a motorcycle while still being a Pokémon you can bond with brought all sorts of challenges. Earlier Legendary Pokémon often had an unapproachable aura, whereas Koraidon and Miraidon travel with the protagonist right from the start, so we gave them a warmth and friendliness we hadn’t done before.
 
-The director's order was, “I want their faces softened so they can make a variety of expressions.” To make expressions easier, we put something like eyebrows into the design around the face. We also made the eyeballs spheres so that we could create eyelids in different shapes. On top of that, Koraidon and Miraidon get around in many different ways. They don't just run on land; they can fly, and they can cross water. Working all of those forms into a convincing design was extremely difficult.
+The director asked us to soften their faces so they could display a wide range of expressions. To make that easier, we built brow-like features into their faces and made their eyeballs spherical so we could shape different eyelids around them. On top of that, Koraidon and Miraidon travel in all sorts of ways—not just running on land, but gliding through the air and crossing water. Making every one of those forms feel believable in a single design was genuinely difficult.
 @78
-Originally, because of the project's circumstances, Miraidon was going to run on its legs like Koraidon. I thought, “Miraidon's motif is a robot from the future, so it would definitely use tires,” and persuaded the project side to have it run on tires.
+Originally, for project reasons, Miraidon was going to run on its legs just like Koraidon. I thought, “Miraidon is modeled on a robot from the future—it would definitely roll on tires,” so I convinced the project side to let it use tires.
 @79
-Please tell us about the trial and error, and the stories from development, that led to the final designs of the Paradox Pokémon.
+Could you share the trial and error and development stories behind the Paradox Pokémon?
 @80
-At first I was working on concept proposals for both the ancient and the future ones. The image was that the ancient ones would be like feathered dinosaurs and the future ones high-tech robots. When it came to firming up that image, we had Abe-san join. I took charge of designing the ancient Paradox Pokémon, and Abe-san the future ones.
+At first I was drafting concepts for both the ancient and future Paradox Pokémon—imagining the ancient ones like feathered dinosaurs and the future ones as high-tech robots. When it came time to solidify that direction, Abe-san joined in: I took charge of the ancient Paradox Pokémon, and Abe-san took the future ones.
 
-Ancient or future, they're paradoxes in the end, so they aren't in the real flow of evolution, and they aren't the ancestors or descendants of Pokémon. We designed them with the nuance of “they might have looked like this, too.”
+Ancient or future, they’re paradoxes, so they don’t sit on the actual tree of evolution and aren’t literal ancestors or descendants of existing Pokémon. We designed them with a nuance of “they might have looked like this, too.”
 
-As for the ancient ones, when I showed Sugimori-san the design for Great Tusk, the advice was, “It'd be good if it felt as if it were about to go extinct.” From there I brought in a sense of lost balance, and made Great Tusk's tusks and Scream Tail's curl as long as I possibly could.
+For the ancient ones, when I showed Sugimori-san my draft for Great Tusk, he suggested, “It’d be nice if it felt like it were on the verge of extinction.” From there I leaned into an exaggerated, off-balance look, stretching Great Tusk’s tusks and Scream Tail’s curl as long as I possibly could.
 @81
-For the future Paradox Pokémon, I first pictured future mecha as streamlined, or as smooth silicone without any bumps. But with silicone and streamlined shapes, the more strongly you stylize, the more you run into the problem that “it doesn't look like a machine.”
+For the future Paradox Pokémon, I initially pictured futuristic mecha as sleek, streamlined, or smooth like seamless silicone. The trouble with silicone and streamlined shapes, though, is that the more you stylize them, the less they look like machines.
 
-Next I tried a sturdy, machine-like design made of iron, but that gave the impression that a person was riding inside it, and it was no longer a mechanical life-form. At the end of all this trial and error, I kept them sturdy and made of iron, but had parts of the body glow with circulating energy, so that you could tell they were moving on their own.
+Next I tried a sturdy, iron-clad mechanical look, but that made it seem as if someone were piloting it from inside rather than being a mechanical life-form. After all that trial and error, I kept the sturdy iron build and added glowing parts powered by circulating energy so you could tell they move of their own accord.
 
-...To tell the truth, I had no experience at all drawing mecha, so I really struggled (laughs). When we were talking about “Why did I end up in charge of the future Paradox Pokémon?”, Sugimori-san told me, “I thought that someone without knowledge of mecha might be able to draw machines that seem alive,” and that was such a relief!
+…Truth be told, I had zero experience drawing mecha, so I really struggled (laughs). When we were talking about how I’d ended up in charge of the future Paradox Pokémon, Sugimori-san told me, “I thought someone without mecha expertise might be able to draw machines that feel alive”—and that was such a relief!
 @81.pull
-Someone without knowledge of mecha might be able to draw machines that seem alive.
+I thought someone without mecha expertise might be able to draw machines that feel alive.
 @82
-Among the Pokémon that appeared in *Scarlet* and *Violet*, please tell us about ones you were in charge of and are attached to.
+Among the Pokémon you worked on for *Scarlet* and *Violet*, which ones are you especially attached to?
 @83
-Walking Wake, Gouging Fire and Raging Bolt. These three were planned to be added in *The Hidden Treasure of Area Zero*, so I wanted designs the fans wouldn't predict. I also wanted a lineup that says “THE dinosaurs,” so I took theropods, ceratopsians and sauropods as motifs.
+Walking Wake, Gouging Fire, and Raging Bolt. Since the three of them were planned for *The Hidden Treasure of Area Zero*, I wanted designs fans wouldn’t see coming. I also wanted a lineup of classic, unmistakable dinosaurs, so I drew on theropods, ceratopsians, and sauropods as motifs.
 @84
-Among the future Paradox Pokémon, the one I'm attached to is Iron Valiant. The order for Iron Valiant was, “We want a Pokémon that combines Gardevoir and Gallade and is turned into a machine.” After trying to combine them, we came round to the view that it was better not to lean toward either one. Sugimori-san was saying, “Why not make it a princess's knight?” So its hair is in twin tails, which is girlish, but by giving it an overall knightly feel, I think it struck a really good balance.
+Among the future Paradox Pokémon, the one I’m most attached to is Iron Valiant. The brief was for a mechanical Pokémon combining Gardevoir and Gallade. After trying to merge them, we came around to the idea that it shouldn’t lean too far toward either one. Sugimori-san suggested, “Why not make it a princess’s knight?” So it has girlish twin-tail hair paired with an overall knightly silhouette—I think it struck a really nice balance.
 @85
-I had been nursing the idea of an earthworm motif, and we decided, “Let's do it now.” Real earthworms actually have hairs on them, and I thought it would be nice if, through the Pokémon, people had a chance to learn about the creature behind it.
+I had been sitting on an earthworm motif for a while, and we decided this was the time to try it. Real earthworms actually have tiny bristles on them, and I thought it’d be nice if players learned a bit about the real creature through the Pokémon.
 
-Orthworm lives in the ground, so I drew it thinking, “All right, the motif is a subway train!” But when I showed the first draft, I was told, “It's too scary” (laughs). As I kept adjusting it, it occurred to me, “Wouldn't a round, long form like the Shinkansen be better?”, and finally Orthworm's design was completed. When I left blank spaces on its face, meaning them to serve as lights, Sugimori-san put eyes in those blanks and said, “That makes it nicely comical.”
+Since Orthworm lives underground, I started out thinking, “All right, let’s base it on a subway train!”—only to be told the first draft was way too scary (laughs). As I kept revising it, I thought, “Wouldn’t a round, elongated shape like a Shinkansen bullet train work better?” and that brought Orthworm together. When I left blank spaces on its face meant to act as headlights, Sugimori-san drew eyes inside them and said, “That gives it a nice comical touch.”
 @86
-I designed Scovillain. At first I wanted to make “a Grass- and Fire-type Pokémon,” and chose the habanero, a spicy plant, as the motif. That the seeds are the edible part is a setting that has remained since I submitted the idea, but the shape has become quite different. It originally looked like a cherry, with two fruits joined together. As the design progressed, we decided to make it a character with a slightly bad look, and it came together with the pre-evolution, Capsakid, as a “little brat” and Scovillain as a “delinquent.”
+I designed Scovillain. I started out wanting to make a Grass- and Fire-type Pokémon and chose the habanero, a spicy pepper, as its motif. The detail that its seeds are the edible part has stayed since my very first pitch, though the shape changed quite a bit. Originally it looked like a pair of cherries joined together. As the design evolved, we decided to give it a slightly mischievous edge, landing on Capsakid as a little brat and Scovillain as a full-blown delinquent.
 @87
-I'd pick Clodsire. In the latter half of development, a planner came to me: “Could you make a brownish Pokémon that suits the great outdoors of the field, as a regional form to go with the Paldea setting?” Because they suited the setting, and out of personal attachment, I proposed Wooper and Quagsire, and the idea was adopted.
+I’d pick Clodsire. Late in development, a planner asked me, “Could you make a brownish regional form that blends into the great outdoors of Paldea?” Because they suited the backdrop—and out of personal fondness—I pitched Wooper and Quagsire, and the proposal was approved.
 
-At first I was going ahead with a Quagsire that had spikes, but Sugimori-san's feedback was, “In that case, rather than a regional form, wouldn't it be better to make it a new Pokémon that evolves from Wooper?” and that's how Clodsire came about. I think it gave me my first grasp of the right balance between a Pokémon's cuteness and its strangeness.
+At first I was designing a Quagsire covered in spikes, but Sugimori-san gave me feedback: “If you’re going that far, wouldn’t it be better as a brand-new evolution of Wooper rather than a regional form?” And that’s how Clodsire was born. I feel it gave me my first real grasp of how to balance a Pokémon’s cuteness with its quirkiness.
 @88
-Next, please tell us about the designs of the Mega-Evolved Pokémon in *Pokémon Legends: Z-A*.
+Next, could you tell us about designing the Mega-Evolved Pokémon for *Pokémon Legends: Z-A*?
 @89
-I was in charge of Mega Staraptor, which debuted in *Pokémon Legends: Z-A – Mega Dimension*. The planner's order was, “We want to Mega Evolve a bird Pokémon,” and I started from choosing among the bird Pokémon that had appeared so far. Looking over them all and asking myself, “Which Pokémon would people be happy to see Mega Evolve?”, I proposed Staraptor, partly because I'm of the *Diamond* and *Pearl* generation myself. I had an image of it as strong, able to use Fighting-type moves, so I gave it features that would extend that.
+I was in charge of Mega Staraptor, which debuted in *Pokémon Legends: Z-A – Mega Dimension*. The planner’s brief was simply, “We want to Mega Evolve a bird Pokémon,” so I started by picking from all the bird Pokémon so far. Looking over the lineup and asking which one players would be happiest to see Mega Evolve, I suggested Staraptor—partly because I grew up with the *Diamond* and *Pearl* generation myself. I pictured it as strong and capable of using Fighting-type moves, so I leaned into features that played up that strength.
 @90
-I was in charge of Mega Raichu X and Mega Raichu Y. The design process for these two was irregular. A designer outside the company designed Mega Raichu Y, and I was in charge of the final adjustments. Mega Raichu Y looks close to Pikachu, but I thought, “It would be nice to also have one that Mega Evolved in a Raichu-like way,” and when I proposed it, it was adopted as Mega Raichu X. I adjusted the balance between the two again and again, and finished them so that Pikachu and Raichu feel nicely mixed.
+I handled Mega Raichu X and Mega Raichu Y. Their design process was unusual: an outside designer created Mega Raichu Y, and I handled the final adjustments. Because Mega Raichu Y looks quite close to Pikachu, I thought it would be nice to also have one that Mega Evolved in a more Raichu-like way, and when I pitched it, it was adopted as Mega Raichu X. I adjusted the balance between the two over and over so that Pikachu and Raichu feel harmoniously blended across them.
 @91
-I was in charge of Mega Meowstic. At first, working from its pre-evolution Espurr, I proposed a Mega Evolution that leaned toward cuteness, with the image of a “strong baby.” But when Sugimori-san looked at it, I was told, “Meowstic's design has the image of a cool psychic hero in it, you know,” and I thought, “Uh-oh, this is serious” (laughs).
+I was in charge of Mega Meowstic. At first, working from its pre-evolution Espurr, I pitched a cuter Mega Evolution modeled on a “powerful baby.” When Sugimori-san saw it, though, he told me, “Meowstic’s design actually carries the image of a cool psychic hero, you know”—and I thought, “Uh-oh, I’m in trouble!” (laughs)
 
-I rethought it from the beginning: “What would a cool Mega Meowstic look like?” The Mega Evolution also had to be shared by male and female, so I took that into account too. I went through a lot of trial and error, but it just wouldn't sit right, and when I thought, “All right, let's just split it clean in two” (gesturing with a hand brought straight down), it fell into place, and I completed it in one go from there.
+I went back to square one and asked myself what a cool Mega Meowstic would look like, while also accounting for the fact that male and female Meowstic had to share a single Mega Evolution. After plenty of trial and error, nothing quite clicked—until I thought, “All right, let’s just slice it cleanly down the middle” (making a vertical chopping gesture). Everything fell into place, and I finished it in one go from there.
 @92
-I'd like to talk about Mega Barbaracle. It started with the order “We want a Rock-type Mega-Evolved Pokémon.” There are few Rock-type Pokémon that don't have a different form or regional form, and from those I chose Barbaracle. I set to work wanting it to “Mega Evolve into a form anyone would think is cool.” As I went, I was thinking, “Its arms are bound to multiply when it Mega Evolves.” Actually, at first I had put eyes on every one of Mega Barbaracle's arms.
+I’d like to talk about Mega Barbaracle. It began with a brief for a Rock-type Mega-Evolved Pokémon. Not many Rock-type Pokémon lacked an alternate or regional form, and from that shortlist I picked Barbaracle, hoping to Mega Evolve it into something anyone would think looked cool. As I worked on it, I figured its arms were bound to multiply—and originally I had put eyes on every single one of Mega Barbaracle’s arms.
 @93
 (Laughter.)
 @94
-Sugimori-san commented, “One feature of Mega Evolution is that it returns to its original form after battle, so if there are eyes on all the arms, it'll look as if lives have been lost when it goes back. That idea isn't good.” I thought, “That's so true,” and made some of them dummy arms without eyes.
+Sugimori-san pointed out, “Part of Mega Evolution is reverting to its normal form after battle, so if every arm has an eye on it, it’ll look like lives vanished when it changes back. That’s not a great idea.” I thought, “He’s completely right,” and turned several of them into dummy arms without eyes.
 @95
-I was in charge of Mega Starmie. But there isn't much I can say about it (laughs). That's because when the planner's order came, “Please design Mega Starmie along these lines,” I had them draw me a rough image. And it was at a level hardly different from the Mega Starmie that's out in the world (laughs).
+I was in charge of Mega Starmie—though there isn’t much I can tell you about it (laughs). When the planner sent over the brief—“Please design Mega Starmie along these lines”—I asked them to sketch a rough visual. And it turned out practically identical to the final Mega Starmie you see in the game (laughs).
 @96
 (Laughter.)
 @97
-Hardly different, I say, but a lot of adjustments went into making it work as a character. It's a small thing, but the texture has been changed from the regular Starmie. Kaneko-san drew the official artwork, and if you compare the two, I think you can see that Mega Starmie is a little glossier. Someone with real passion did Mega Starmie's motion, and I'm glad it turned out to be a fun Pokémon.
+I say “practically identical,” yet a lot of fine adjustments still went into making it work as a character. It’s a subtle touch, but we changed its texture compared with regular Starmie. Kaneko-san drew the official artwork, and if you compare the two side by side, you can tell Mega Starmie looks a bit glossier. Someone with real passion handled Mega Starmie’s animations too, and I’m glad it turned into such a fun Pokémon.
 @98
-How has the official artwork been drawn since Pokémon Sword and Shield?
+How Official Artwork Has Been Drawn Since Pokémon Sword and Shield
 @99
 How is the work of drawing the official Pokémon artwork divided up these days?
 @100
-Since *Sword* and *Shield*, it has been all hands on deck: we all draw it.
+Since *Sword* and *Shield*, it’s been all hands on deck—we all draw it together.
 @101
-We draw aiming for something that won't look inferior even when set beside the official artwork Sugimori-san has drawn.
+We draw aiming for a standard that won’t look out of place even when placed right beside Sugimori-san’s official artwork.
 @102
-Some Pokémon are posed in their official artwork. What rules decide whether a Pokémon gets a pose?
+Some Pokémon have dynamic poses in their official artwork. What rules govern how a Pokémon is posed?
 @103
-When we took over the official artwork, Sugimori-san taught us, “Think of it as the pictures in an illustrated encyclopedia of living things.” It's better if all of the Pokémon's details can be seen. We learned that you should avoid a situation where you fuss over the pose so much that the details can't be made out. We hold to that idea, and draw while searching for a pose that shows the details and also lets the Pokémon's individuality shine.
+When we took over the official artwork, Sugimori-san taught us, “Think of them as illustrations in a wildlife field guide.” Every detail of the Pokémon should be readable, so we learned not to get so carried away with a pose that the details become hard to see. Keeping that in mind, we look for a pose that shows the details clearly while still letting the Pokémon’s personality shine.
 @104
-One hardship when several people share the official artwork is that, unexpectedly, they end up facing the same direction. “Oh no! Every Pokémon is facing left!” (laughs)
+One tricky thing when several people share the official artwork is that, surprisingly often, everyone’s Pokémon end up facing the same direction. “Oh no—every single Pokémon is facing left!” (laughs)
 @105
-Or “Every Pokémon is looking back over its shoulder” (laughs).
+Or “Every single one is looking back over its shoulder!” (laughs)
 @106
-We've even put out an edict: “No more of this pose from here on” (laughs).
+We’ve even had to put out a notice: “No more of this pose!” (laughs)
 @107
-Also, the person who does the design and the person who does the official artwork aren't necessarily the same. For example, I might hand the model sheet for a Pokémon I designed to Kaneko-san, and have Kaneko-san draw the official artwork in what Kaneko-san sees as that Pokémon's best pose. Seeing that is one of the pleasures of creating, I think.
+Also, the designer of a Pokémon and the artist who draws its official artwork aren’t always the same person. For example, I might hand the model sheet for a Pokémon I designed to Kaneko-san and let Kaneko-san draw the official artwork in whatever pose Kaneko-san feels suits it best. Seeing how another artist brings it out is one of the real joys of the job.
 @108
-Creating new Pokémon, and the goals beyond
+Creating New Pokémon, and the Goals Beyond
 @109
-A question for everyone except Sugimori-san. What kind of Pokémon would you like to create from now on? We'd love to hear your aspirations, for example, “I want to create a Pokémon that becomes the face of the series, like Pikachu.”
+A question for everyone except Sugimori-san: what kind of Pokémon would you like to create going forward? We’d love to hear your ambitions—say, creating a Pokémon that becomes a face of the series like Pikachu.
 @110
-My goal is to design Pokémon that are simple but have individuality and stay in the minds of those who see them. Lately, as the number of species has grown, there's a tendency to add more and more elements to set them apart. I want to go the opposite way: simple, but new. Creating Pokémon like that is my goal.
+My goal is to design Pokémon that are simple yet full of character, the kind that linger in people’s minds. Lately, as the roster has grown, there’s a pull to keep adding more elements just to differentiate them. I want to go the opposite way—simple, yet new. Creating Pokémon like that is my goal.
 @111
-I've been designing Pokémon that are a little odd but have something cute about them. My dream is that next time, with my own idea, “it'd be great to propose a cool Pokémon like Charizard and get it out into the world.”
+So far I’ve mostly designed Pokémon that are a little odd yet cute. My dream for next time is to pitch a cool Pokémon like Charizard from my own idea and send it out into the world.
 @112
-A design that can become the face of the series is of course a goal too, but if I may be greedy, I want to create Pokémon that stay forever as a memory for someone who has seen them, even if it's just one person.
+Creating a face of the series is certainly a goal too, though if I may be greedy, I’d love to create Pokémon that stay forever as a cherished memory for someone who encounters them—even if it’s just one person.
 @113
-I want to make a cool Pokémon, one the fans will name when they say, “If you're talking cool, it's that one, right?”
+I want to design a cool Pokémon—the one fans immediately name when someone says, “If we’re talking cool, it’s gotta be that one, right?”
 @114
-Partly because I had a child a few years ago, my dream is to make a Pokémon that even a small child can draw. Also, when I design Pokémon to my own taste, they often end up in the zone of “the people who like it like it,” so my other goal is to design Pokémon that make people think, straightforwardly and at first sight, “Cool!” or “Cute!”
+Partly because I had a child a few years ago, my dream is to create a Pokémon so clear that even a young child can draw it. Also, when I follow my own tastes, my designs often end up with niche appeal—the kind where “the people who like it really like it”—so my other goal is to design Pokémon that make people think, instantly and straightforwardly, “Cool!” or “Cute!”
 @115
-What “Pokémon” has always held dear, and what lies ahead
+What “Pokémon” Has Always Held Dear, and What Lies Ahead
 @116
-One last question for Sugimori-san. In the first trailer for *Pokémon Winds* and *Pokémon Waves*, due for release in 2027, the depiction of the scenery appears to have taken on a true-to-life realism, drawing on the expressive power of Nintendo Switch 2. How will the graphics of the *Pokémon* series be depicted from here on?
+One last question for Sugimori-san. In the first trailer for *Pokémon Winds* and *Pokémon Waves*, scheduled for release in 2027, the scenery seems to embrace a lifelike realism powered by the Nintendo Switch 2. Where will the visual style of the *Pokémon* series go from here?
 @117
-The *Pokémon* series belongs to the genre of role-playing games (RPGs). What has been consistent from the beginning is that it is “the player's story.”
+The *Pokémon* series belongs to the role-playing game (RPG) genre, and what has stayed constant from day one is that it is “the player’s story.”
 
-What we value is immersion. We've valued it since *Red* and *Green*. On the battle screen, for example, we've always insisted on a composition in which the player is seeing through their own eyes. For the sake of immersion, we have taken on any challenge. From here on, too, I want to keep working out how players can immerse themselves in the world of the game and experience it as their own story.
+What we value most is immersion. We’ve valued it since *Red* and *Green*. On the battle screen, for instance, we’ve always insisted on a composition that lets the player look out through their own eyes. For the sake of immersion, we’ve been willing to take on any challenge. Going forward, too, I want to keep thinking carefully about how players can immerse themselves in the game world and experience it as their own story.
 
-If the graphics move in a realistic direction as the hardware improves, a gap could open up between the Pokémon and the scenery, and that could take away from the immersion. So if you ask whether it will become photorealistic from here, I don't think so, and going more manga-like may not be right either. I want to keep searching, era by era, for the expression that makes it easiest to become emotionally invested.
+If the graphics move too far toward realism as hardware improves, a gap could open between the Pokémon and the scenery around them, which risks weakening that immersion. So if you ask whether we’re heading toward photorealism, I don’t think so—and going overly manga-like may not be right either. Era by era, I want to keep searching for the visual expression that makes it easiest for players to invest their emotions.
