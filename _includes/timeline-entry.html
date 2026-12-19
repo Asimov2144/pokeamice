@@ -1,6 +1,12 @@
 {%- assign tep = include.post -%}
 {%- include timeline-kind.html post=tep -%}
 {%- assign te_kind = tl_kind -%}{%- assign te_label = tl_kind_label -%}
+{%- case te_kind -%}
+  {%- when "scan" -%}{%- assign te_en = "Magazine Scan" -%}{%- assign te_ja = "雑誌スキャン" -%}
+  {%- when "topic" -%}{%- assign te_en = "Official Feature" -%}{%- assign te_ja = "公式特集" -%}
+  {%- when "interview" -%}{%- assign te_en = "Interview" -%}{%- assign te_ja = "インタビュー" -%}
+  {%- else -%}{%- assign te_en = "Article" -%}{%- assign te_ja = "記事" -%}
+{%- endcase -%}
 {%- assign te_cover = tep.image | default: tep.featured_image | default: tep.hero_image | default: "" -%}
 {%- if te_cover == "" -%}
   {%- assign te_images = tep.translation_segments | default: tep.parallel_items | where: "type", "image" | where_exp: "i", "i.hidden != true" -%}
@@ -11,16 +17,17 @@
 {%- assign te_prefix = te_cover | slice: 0, 8 -%}
 {%- unless te_prefix == "/assets/" -%}{%- assign te_cover = "" -%}{%- endunless -%}
 {%- assign te_title = tep.display_title | default: tep.title | strip_html -%}
+{%- assign te_title_en = tep.english.title | default: "" | strip_html -%}
 {%- assign te_pub = tep.publication | default: tep.source.publication | default: tep.source.title | default: "" | strip_html -%}
-{%- capture te_search -%}{{ te_title }} {{ te_pub }} {{ tep.entities.people | join: " " }} {{ tep.entities.works | join: " " }} {{ tep.summary | default: tep.dek | strip_html }}{%- endcapture -%}
+{%- capture te_search -%}{{ te_title }} {{ te_title_en }} {{ te_pub }} {{ tep.entities.people | join: " " }} {{ tep.entities.works | join: " " }} {{ tep.summary | default: tep.dek | strip_html }}{%- endcapture -%}
 <li class="tl-entry tl-item{% if include.compact %} tl-entry--compact{% endif %}{% if te_cover != '' %} has-cover{% endif %}" data-kind="{{ te_kind }}" data-tl-search="{{ te_search | strip_newlines | escape }}">
   <time class="tl-entry__date" datetime="{{ tep.date | date: '%Y-%m-%d' }}">{{ tep.date | date: "%m.%d" }}</time>
   <div class="tl-entry__body">
-    <p class="tl-entry__meta"><span class="tl-entry__kind">{{ te_label }}</span>{% if te_pub != "" %}<span>{{ te_pub | escape }}</span>{% endif %}{% if tep.issue %}<span>{{ tep.issue | escape }}</span>{% endif %}</p>
-    <h3 class="tl-entry__title"><a href="{{ tep.url | relative_url }}">{{ te_title | escape }}</a></h3>
+    <p class="tl-entry__meta"><span class="tl-entry__kind">{{ te_label | tri: te_en, te_ja }}</span>{% if te_pub != "" %}<span>{{ te_pub | escape }}</span>{% endif %}{% if tep.issue %}<span>{{ tep.issue | escape }}</span>{% endif %}</p>
+    <h3 class="tl-entry__title"><a href="{{ tep.url | relative_url }}">{% if te_title_en != "" %}{{ te_title | escape | tri: te_title_en, te_title }}{% else %}{{ te_title | escape }}{% endif %}</a></h3>
     {% unless include.compact %}
       {% if tep.dek or tep.summary %}<p class="tl-entry__summary">{{ tep.dek | default: tep.summary | strip_html | truncate: 150 }}</p>{% endif %}
-      {% if tep.entities.people.size > 0 %}<p class="tl-entry__people">{% for who in tep.entities.people limit: 4 %}{{ who }}{% unless forloop.last %}<span aria-hidden="true"> / </span>{% endunless %}{% endfor %}</p>{% endif %}
+      {% if tep.entities.people.size > 0 %}<p class="tl-entry__people">{% for who in tep.entities.people limit: 4 %}{% assign wid = who | person_identity %}{{ who | escape | tri: wid.name_en, wid.name_ja }}{% unless forloop.last %}<span aria-hidden="true"> / </span>{% endunless %}{% endfor %}</p>{% endif %}
     {% endunless %}
   </div>
   {% if te_cover != "" %}<span class="tl-entry__image" aria-hidden="true"><img src="{{ te_cover | relative_url }}" alt="" width="88" height="104" loading="lazy" decoding="async"></span>{% endif %}

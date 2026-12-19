@@ -2,33 +2,42 @@
 layout: library
 ---
 {%- assign tp = site.data.topics_site.topics_by_slug[page.topic_slug] -%}
+{%- assign ti = site.data.topics_i18n -%}
+{%- assign t_i = ti.topics[page.topic_slug] -%}
+{%- assign f_i = ti.facets[tp.facet] -%}
+{%- assign t_en = t_i.en | default: tp.title_en | default: tp.title_zh -%}
+{%- assign t_ja = t_i.ja | default: tp.title_zh -%}
 <div class="tp-hub tp-detail" data-pagefind-body data-pagefind-filter="edition:zh">
   <header class="library__head tp-hero">
     <p class="library__eyebrow">
-      <span><i class="fas {{ tp.facet_icon }}" aria-hidden="true"></i> {{ tp.facet_label }}</span>
+      <span><i class="fas {{ tp.facet_icon }}" aria-hidden="true"></i> {{ tp.facet_label | escape | tri: f_i.en, f_i.ja }}</span>
       {%- if tp.hierarchical_id != "" -%} · <code>{{ tp.hierarchical_id }}</code>{%- endif -%}
-      {%- if tp.year_span != "" -%} · 文献跨度 {{ tp.year_span }}{%- endif -%}
+      {%- if tp.year_span != "" -%} · {{ "文献跨度" | tri: "Coverage", "文献年代" }} {{ tp.year_span }}{%- endif -%}
     </p>
-    <h1 class="library__title">{{ tp.title_zh }}</h1>
-    {%- if tp.title_en != "" -%}<p class="tp-detail__en" lang="en">{{ tp.title_en }}</p>{%- endif -%}
+    <h1 class="library__title">{{ tp.title_zh | escape | tri: t_en, t_ja }}</h1>
+    {%- if tp.title_en != "" -%}<p class="tp-detail__en rl-zh" lang="en">{{ tp.title_en }}</p>{%- endif -%}
+    <p class="tp-detail__en rl-en">{{ tp.title_zh }}</p>
+    {%- if tp.title_en != "" -%}<p class="tp-detail__en rl-ja" lang="en">{{ tp.title_en }}</p>{%- endif -%}
 
-    <div class="tp-question" role="note" aria-label="核心研究问题">
-      <p class="tp-eyebrow">Core Question · 核心研究问题</p>
+    <div class="tp-question" role="note" aria-label="核心研究问题" data-aria-en="Core Research Question" data-aria-ja="核心研究課題">
+      <p class="tp-eyebrow">{{ "Core Question · 核心研究问题" | tri: "Core Research Question", "核心となる問い" }}</p>
       <p class="tp-question__text">{{ tp.core_question }}</p>
     </div>
 
     <p class="library__facts">
-      <span><b>{{ tp.articles_count }}</b> 篇核验一手文献</span> ·
-      <span><b>{{ tp.steps_count }}</b> 步循序导读</span> ·
-      <span><b>{{ tp.relations_count }}</b> 组跨文献互证与综合推论</span>
+      <span><b>{{ tp.articles_count }}</b> {{ "篇核验一手文献" | tri: "verified primary sources", "本の検証済み一次文献" }}</span> ·
+      <span><b>{{ tp.steps_count }}</b> {{ "步循序导读" | tri: "guided steps", "ステップの導読" }}</span> ·
+      <span><b>{{ tp.relations_count }}</b> {{ "组跨文献互证与综合推论" | tri: "cross-source syntheses", "組の文献相互検証" }}</span>
     </p>
+    <p class="ref-lang-note rl-en" lang="en">Editorial synthesis and notes are written in Chinese; every primary citation below includes expandable original Japanese/English quotes and deep links.</p>
+    <p class="ref-lang-note rl-ja" lang="ja">考証本文・まとめは中国語ベースですが、各一次文献カードから原文引用（日本語・英語）および段落リンクを確認できます。</p>
 
-    <nav class="tp-subnav" aria-label="本专题章节导航">
-      <a class="tp-subnav__link is-primary" href="#reading-path"><i class="fas fa-route" aria-hidden="true"></i> 循序导读（{{ tp.steps_count }} 步）</a>
-      <a class="tp-subnav__link" href="#primary-sources"><i class="fas fa-book-bookmark" aria-hidden="true"></i> 一手文献与原话（{{ tp.articles_count }}）</a>
-      <a class="tp-subnav__link" href="#cross-relations"><i class="fas fa-code-compare" aria-hidden="true"></i> 跨文献互证（{{ tp.relations_count }}）</a>
-      <a class="tp-subnav__link" href="#boundaries"><i class="fas fa-shield-halved" aria-hidden="true"></i> 考证边界与校勘</a>
-      <a class="tp-subnav__link" href="{{ '/topics/chronology/' | relative_url }}"><i class="fas fa-timeline" aria-hidden="true"></i> 30 年开发编年史 ↗</a>
+    <nav class="tp-subnav" aria-label="本专题章节导航" data-aria-en="Dossier sections" data-aria-ja="特集内ナビゲーション">
+      <a class="tp-subnav__link is-primary" href="#reading-path"><i class="fas fa-route" aria-hidden="true"></i> <span class="rl-zh">循序导读（{{ tp.steps_count }} 步）</span><span class="rl-en" lang="en">Reading Path ({{ tp.steps_count }} steps)</span><span class="rl-ja" lang="ja">ガイド手順（{{ tp.steps_count }} 歩）</span></a>
+      <a class="tp-subnav__link" href="#primary-sources"><i class="fas fa-book-bookmark" aria-hidden="true"></i> {{ "一手文献与原话" | tri: "Primary Sources", "一次文献と原文" }}（{{ tp.articles_count }}）</a>
+      <a class="tp-subnav__link" href="#cross-relations"><i class="fas fa-code-compare" aria-hidden="true"></i> {{ "跨文献互证" | tri: "Cross-Source Synthesis", "文献相互検証" }}（{{ tp.relations_count }}）</a>
+      <a class="tp-subnav__link" href="#boundaries"><i class="fas fa-shield-halved" aria-hidden="true"></i> {{ "考证边界与校勘" | tri: "Scope & Verification", "考証範囲と校勘" }}</a>
+      <a class="tp-subnav__link" href="{{ '/topics/chronology/' | relative_url }}"><i class="fas fa-timeline" aria-hidden="true"></i> {{ "30 年开发编年史 ↗" | tri: "30-Year Development Chronology ↗", "30年開発編年史 ↗" }}</a>
     </nav>
   </header>
 
@@ -36,9 +45,11 @@ layout: library
   <section class="tp-section" id="reading-path" aria-labelledby="path-heading">
     <header class="tp-section__head">
       <div>
-        <p class="tp-eyebrow">Guided Reading Path · 推荐阅读顺序</p>
-        <h2 id="path-heading">五步循序导读路径</h2>
-        <p class="tp-section__sub">按问题演进脉络编排的阅读路线。点击「本页引证」可先看核验摘要与双语原话，点击「直达译文」可跳至站内全文对应段落。</p>
+        <p class="tp-eyebrow">Guided Reading Path · {{ "推荐阅读顺序" | tri: "Recommended Sequence", "推奨リーディング順" }}</p>
+        <h2 id="path-heading">{{ "五步循序导读路径" | tri: "Guided Reading Path", "ステップ別・導読ルート" }}</h2>
+        <p class="tp-section__sub rl-zh">按问题演进脉络编排的阅读路线。点击「本页引证」可先看核验摘要与双语原话，点击「直达译文」可跳至站内全文对应段落。</p>
+        <p class="tp-section__sub rl-en" lang="en">Structured reading sequence tracing how this question evolved. Jump to an inline evidence card below or go straight to the cited paragraph in the archive.</p>
+        <p class="tp-section__sub rl-ja" lang="ja">論点の展開に沿った推奨ルートです。各項目から本ページ内の一次引用カード、または収録記事の該当段落へ直接移動できます。</p>
       </div>
     </header>
     <ol class="tp-path">
@@ -58,7 +69,7 @@ layout: library
               <span class="tp-path__art-card"><code>{{ sa.source_id }}</code> {{ sa.title }}</span>
               {%- endif -%}
               {%- if sa.url != "" -%}
-              <a class="tp-path__art-jump" href="{{ sa.url | relative_url }}">{% if sa.segment_anchor %}直达 §{{ sa.segment_anchor }} →{% else %}全文 →{% endif %}</a>
+              <a class="tp-path__art-jump" href="{{ sa.url | relative_url }}">{% if sa.segment_anchor %}{{ "直达" | tri: "Jump to", "該当" }} §{{ sa.segment_anchor }} →{% else %}{{ "全文 →" | tri: "Full text →", "全文 →" }}{% endif %}</a>
               {%- endif -%}
             </div>
             {%- endfor -%}
@@ -74,11 +85,13 @@ layout: library
   <section class="tp-section" id="primary-sources" aria-labelledby="sources-heading">
     <header class="tp-section__head">
       <div>
-        <p class="tp-eyebrow">Verified Primary Sources · 一手实证文献</p>
-        <h2 id="sources-heading">核验文献与双语原话（{{ tp.articles_count }} 篇）</h2>
-        <p class="tp-section__sub">每条引文均经源文件逐字核对，并标明史料事实与单篇证据局限。</p>
+        <p class="tp-eyebrow">Verified Primary Sources · {{ "一手实证文献" | tri: "Primary Citations", "検証済み一次文献" }}</p>
+        <h2 id="sources-heading"><span class="rl-zh">核验文献与双语原话（{{ tp.articles_count }} 篇）</span><span class="rl-en" lang="en">Verified Sources &amp; Original Quotes ({{ tp.articles_count }})</span><span class="rl-ja" lang="ja">検証済み一次文献と原文引用（{{ tp.articles_count }} 本）</span></h2>
+        <p class="tp-section__sub rl-zh">每条引文均经源文件逐字核对，并标明史料事实与单篇证据局限。</p>
+        <p class="tp-section__sub rl-en" lang="en">Every quote is checked word-for-word against its source file, with explicit factual summaries and evidential limitations.</p>
+        <p class="tp-section__sub rl-ja" lang="ja">各引用は原典ファイルと逐語照合した上で、史料事実と単一資料としての限界を明記しています。</p>
       </div>
-      <button type="button" class="tp-btn" data-toggle-all-orig aria-pressed="false">全部展开原文引证</button>
+      <button type="button" class="tp-btn" data-toggle-all-orig aria-pressed="false">{{ "全部展开原文引证" | tri: "Expand all original quotes", "原文引用をすべて開く" }}</button>
     </header>
 
     <div class="tp-sources">
@@ -92,7 +105,7 @@ layout: library
           <span class="tp-tag tp-tag--proof{% if a.proof_label contains '待' %} is-draft{% endif %}">{{ a.proof_label }}</span>
           {%- endif -%}
           <span class="tp-source__date">{{ a.publication_date }}{% if a.outlet != "" %} · {{ a.outlet }}{% endif %}</span>
-          {%- if a.event_date != "" -%}<span class="tp-source__era">所涉时期：{{ a.event_date }}</span>{%- endif -%}
+          {%- if a.event_date != "" -%}<span class="tp-source__era">{{ "所涉时期：" | tri: "Period discussed: ", "言及時期：" }}{{ a.event_date }}</span>{%- endif -%}
         </header>
 
         <h3 class="tp-source__title">
@@ -104,7 +117,7 @@ layout: library
         </h3>
 
         {%- if a.relevant_section != "" -%}
-        <p class="tp-source__sec"><i class="fas fa-bookmark" aria-hidden="true"></i> 对应章节 / 出处定位：{{ a.relevant_section }}</p>
+        <p class="tp-source__sec"><i class="fas fa-bookmark" aria-hidden="true"></i> {{ "对应章节 / 出处定位：" | tri: "Section / Locator: ", "該当箇所・出典位置：" }}{{ a.relevant_section }}</p>
         {%- endif -%}
 
         {%- if a.quote_zh != "" -%}
@@ -112,7 +125,7 @@ layout: library
           <p class="tp-quote__zh">{{ a.quote_zh }}</p>
           {%- if a.quote_orig != "" -%}
           <details class="tp-quote__orig" data-orig-details>
-            <summary>查看原文引证（{{ a.quote_lang | upcase }}）</summary>
+            <summary>{{ "查看原文引证" | tri: "Show original quote", "原文引用を見る" }}（{{ a.quote_lang | upcase }}）</summary>
             <p lang="{{ a.quote_lang }}">{{ a.quote_orig }}</p>
           </details>
           {%- endif -%}
@@ -121,13 +134,13 @@ layout: library
 
         <div class="tp-source__notes">
           {%- if a.factual_summary != "" -%}
-          <p><span class="tp-badge tp-badge--fact">史料事实</span> {{ a.factual_summary }}</p>
+          <p><span class="tp-badge tp-badge--fact">{{ "史料事实" | tri: "Primary Fact", "一次事実" }}</span> {{ a.factual_summary }}</p>
           {%- endif -%}
           {%- if a.limitation != "" -%}
-          <p><span class="tp-badge tp-badge--limit">证据边界</span> {{ a.limitation }}</p>
+          <p><span class="tp-badge tp-badge--limit">{{ "证据边界" | tri: "Scope Limit", "史料限界" }}</span> {{ a.limitation }}</p>
           {%- endif -%}
           {%- if a.next_action != "" -%}
-          <p class="tp-source__next"><span class="tp-badge tp-badge--guide">对读建议</span> {{ a.next_action }}</p>
+          <p class="tp-source__next"><span class="tp-badge tp-badge--guide">{{ "对读建议" | tri: "Reading Note", "対読ガイド" }}</span> {{ a.next_action }}</p>
           {%- endif -%}
         </div>
 
@@ -135,21 +148,23 @@ layout: library
           <div class="tp-source__links">
             {%- if a.anchor_url != "" -%}
             <a class="tp-source__jump" href="{{ a.anchor_url | relative_url }}">
-              {%- if a.segment_anchor -%}直达译文 §{{ a.segment_anchor }}{% if a.scan_page %}（扫描第 {{ a.scan_page }} 页）{% endif %} →{%- else -%}阅读站内全文 →{%- endif -%}
+              {%- if a.segment_anchor -%}<span class="rl-zh">直达译文 §{{ a.segment_anchor }}{% if a.scan_page %}（扫描第 {{ a.scan_page }} 页）{% endif %} →</span><span class="rl-en" lang="en">Jump to §{{ a.segment_anchor }}{% if a.scan_page %} (scan p.{{ a.scan_page }}){% endif %} →</span><span class="rl-ja" lang="ja">§{{ a.segment_anchor }} へ移動{% if a.scan_page %}（スキャン p.{{ a.scan_page }}）{% endif %} →</span>{%- else -%}{{ "阅读站内全文 →" | tri: "Read full entry →", "記事全文を読む →" }}{%- endif -%}
             </a>
             {%- if a.segment_anchor -%}
-            <a class="tp-source__sublink" href="{{ a.url | relative_url }}">篇首封面</a>
+            <a class="tp-source__sublink" href="{{ a.url | relative_url }}">{{ "篇首封面" | tri: "Top of article", "記事冒頭" }}</a>
             {%- endif -%}
             {%- endif -%}
             {%- if a.original_url != "" -%}
-            <a class="tp-source__sublink" href="{{ a.original_url | escape }}" target="_blank" rel="noopener">原始出处 ↗</a>
+            <a class="tp-source__sublink" href="{{ a.original_url | escape }}" target="_blank" rel="noopener">{{ "原始出处 ↗" | tri: "Original source ↗", "原典リンク ↗" }}</a>
             {%- endif -%}
           </div>
           {%- if a.other_topics.size > 0 -%}
           <div class="tp-source__cross">
-            <span>亦收录于：</span>
+            <span>{{ "亦收录于：" | tri: "Also in: ", "関連収録：" }}</span>
             {%- for ot in a.other_topics -%}
-            <a class="tp-mini-pill" href="{{ ot.url | relative_url }}">{{ ot.title }}</a>
+            {%- assign ot_slug = ot.url | split: "/topics/" | last | remove: "/" -%}
+            {%- assign ot_i = ti.topics[ot_slug] -%}
+            <a class="tp-mini-pill" href="{{ ot.url | relative_url }}">{{ ot.title | escape | tri: ot_i.en, ot_i.ja }}</a>
             {%- endfor -%}
           </div>
           {%- endif -%}
@@ -163,9 +178,11 @@ layout: library
   <section class="tp-section" id="cross-relations" aria-labelledby="relations-heading">
     <header class="tp-section__head">
       <div>
-        <p class="tp-eyebrow">Cross-Document Synthesis · 跨文献互证与推论</p>
-        <h2 id="relations-heading">跨文献对照分析（{{ tp.relations_count }} 组）</h2>
-        <p class="tp-section__sub">将不同年份、不同受访视角的一手文献并置比对。以下每组分析均分开列出<b>单篇文献陈述</b>、<b>两篇文献的印证或差异</b>、<b>综合推论</b>与<b>证据适用边界</b>。</p>
+        <p class="tp-eyebrow">Cross-Document Synthesis · {{ "跨文献互证与推论" | tri: "Comparative Analysis", "文献相互検証・総合推論" }}</p>
+        <h2 id="relations-heading"><span class="rl-zh">跨文献对照分析（{{ tp.relations_count }} 组）</span><span class="rl-en" lang="en">Cross-Document Comparisons ({{ tp.relations_count }})</span><span class="rl-ja" lang="ja">クロス文献対照分析（{{ tp.relations_count }} 組）</span></h2>
+        <p class="tp-section__sub rl-zh">将不同年份、不同受访视角的一手文献并置比对。以下每组分析均分开列出<b>单篇文献陈述</b>、<b>两篇文献的印证或差异</b>、<b>综合推论</b>与<b>证据适用边界</b>。</p>
+        <p class="tp-section__sub rl-en" lang="en">Juxtaposing primary sources across years and interviewees, clearly separating each source’s statement, points of corroboration or divergence, synthesis, and evidential boundaries.</p>
+        <p class="tp-section__sub rl-ja" lang="ja">異なる年代・話者の一次資料を並列比較し、各文献の記述・一致点や相違点・総合推論・証拠の適用範囲を分けて整理しています。</p>
       </div>
     </header>
 
@@ -205,22 +222,22 @@ layout: library
 
         <dl class="tp-rel__synthesis">
           <div>
-            <dt><span class="tp-badge tp-badge--fact">史料互证</span></dt>
+            <dt><span class="tp-badge tp-badge--fact">{{ "史料互证" | tri: "Corroboration", "相互裏付け" }}</span></dt>
             <dd>{{ r.relation_explanation }}</dd>
           </div>
           <div>
-            <dt><span class="tp-badge tp-badge--interp">综合推论</span></dt>
+            <dt><span class="tp-badge tp-badge--interp">{{ "综合推论" | tri: "Synthesis", "総合推論" }}</span></dt>
             <dd>{{ r.interpretation }}</dd>
           </div>
           {%- if r.limitations != "" -%}
           <div>
-            <dt><span class="tp-badge tp-badge--limit">推论边界</span></dt>
+            <dt><span class="tp-badge tp-badge--limit">{{ "推论边界" | tri: "Caveat", "推論の限界" }}</span></dt>
             <dd>{{ r.limitations }}</dd>
           </div>
           {%- endif -%}
           {%- if r.reader_path != "" -%}
           <div>
-            <dt><span class="tp-badge tp-badge--guide">对读顺序</span></dt>
+            <dt><span class="tp-badge tp-badge--guide">{{ "对读顺序" | tri: "Sequence", "読む順番" }}</span></dt>
             <dd>{{ r.reader_path }}</dd>
           </div>
           {%- endif -%}
@@ -234,14 +251,14 @@ layout: library
   <section class="tp-section" id="boundaries" aria-labelledby="boundaries-heading">
     <header class="tp-section__head">
       <div>
-        <p class="tp-eyebrow">Scope &amp; Verification · 边界与校勘</p>
-        <h2 id="boundaries-heading">考证范围边界与校勘札记</h2>
+        <p class="tp-eyebrow">Scope &amp; Verification · {{ "边界与校勘" | tri: "Boundaries & Notes", "範囲と校勘" }}</p>
+        <h2 id="boundaries-heading">{{ "考证范围边界与校勘札记" | tri: "Scope Boundaries & Verification Notes", "考証範囲の境界と校勘ノート" }}</h2>
       </div>
     </header>
 
     <div class="tp-scope">
       <div class="tp-scope__box tp-scope__box--in">
-        <h3><i class="fas fa-circle-check" aria-hidden="true"></i> 本专题纳入范围</h3>
+        <h3><i class="fas fa-circle-check" aria-hidden="true"></i> {{ "本专题纳入范围" | tri: "Included in Scope", "本テーマの収録範囲" }}</h3>
         <ul>
           {%- for inc in tp.inclusions -%}
           <li>{{ inc }}</li>
@@ -249,7 +266,7 @@ layout: library
         </ul>
       </div>
       <div class="tp-scope__box tp-scope__box--out">
-        <h3><i class="fas fa-circle-minus" aria-hidden="true"></i> 本专题排除范围（不作过度推演）</h3>
+        <h3><i class="fas fa-circle-minus" aria-hidden="true"></i> {{ "本专题排除范围（不作过度推演）" | tri: "Excluded from Scope (No Over-Extrapolation)", "除外範囲（過度な推論を避ける境界）" }}</h3>
         <ul>
           {%- for exc in tp.exclusions -%}
           <li>{{ exc }}</li>
@@ -260,7 +277,7 @@ layout: library
 
     {%- if tp.notes.size > 0 -%}
     <div class="tp-notes-box">
-      <h3><i class="fas fa-clipboard-check" aria-hidden="true"></i> 史料校勘与译文核验说明</h3>
+      <h3><i class="fas fa-clipboard-check" aria-hidden="true"></i> {{ "史料校勘与译文核验说明" | tri: "Verification & Translation Notes", "史料校勘・翻訳確認ノート" }}</h3>
       <ul>
         {%- for n in tp.notes -%}
         <li>
@@ -274,7 +291,7 @@ layout: library
 
     {%- if tp.unresolved_questions.size > 0 -%}
     <div class="tp-notes-box tp-notes-box--open">
-      <h3><i class="fas fa-circle-question" aria-hidden="true"></i> 待补证的开放问题</h3>
+      <h3><i class="fas fa-circle-question" aria-hidden="true"></i> {{ "待补证的开放问题" | tri: "Open Questions for Future Evidence", "今後の検証課題" }}</h3>
       <ul>
         {%- for q in tp.unresolved_questions -%}
         <li>{{ q }}</li>
@@ -284,20 +301,24 @@ layout: library
     {%- endif -%}
   </section>
 
-  <nav class="tp-pager" aria-label="相邻专题导航">
+  <nav class="tp-pager" aria-label="相邻专题导航" data-aria-en="Adjacent dossiers" data-aria-ja="前後のテーマ考証">
     {%- if tp.prev_topic -%}
+    {%- assign prev_slug = tp.prev_topic.url | split: "/topics/" | last | remove: "/" -%}
+    {%- assign prev_i = ti.topics[prev_slug] -%}
     <a class="tp-pager__link" href="{{ tp.prev_topic.url | relative_url }}">
-      <small>← 上一专题</small>
-      <strong>{{ tp.prev_topic.title }}</strong>
+      <small>{{ "← 上一专题" | tri: "← Previous Dossier", "← 前のテーマ" }}</small>
+      <strong>{{ tp.prev_topic.title | escape | tri: prev_i.en, prev_i.ja }}</strong>
     </a>
     {%- else -%}
     <span></span>
     {%- endif -%}
-    <a class="tp-pager__all" href="{{ '/topics/' | relative_url }}">全部 14 个专题</a>
+    <a class="tp-pager__all" href="{{ '/topics/' | relative_url }}">{{ "全部 14 个专题" | tri: "All 14 Dossiers", "全 14 テーマ一覧" }}</a>
     {%- if tp.next_topic -%}
+    {%- assign next_slug = tp.next_topic.url | split: "/topics/" | last | remove: "/" -%}
+    {%- assign next_i = ti.topics[next_slug] -%}
     <a class="tp-pager__link tp-pager__link--next" href="{{ tp.next_topic.url | relative_url }}">
-      <small>下一专题 →</small>
-      <strong>{{ tp.next_topic.title }}</strong>
+      <small>{{ "下一专题 →" | tri: "Next Dossier →", "次のテーマ →" }}</small>
+      <strong>{{ tp.next_topic.title | escape | tri: next_i.en, next_i.ja }}</strong>
     </a>
     {%- else -%}
     <span></span>
@@ -309,14 +330,24 @@ layout: library
 (function () {
   var btn = document.querySelector("[data-toggle-all-orig]");
   if (!btn) return;
+  var getLang = function () { return typeof window.pokeamiceRefLang === "function" ? window.pokeamiceRefLang() : "zh"; };
+  function syncBtn() {
+    var open = btn.getAttribute("aria-pressed") === "true";
+    var L = getLang();
+    if (L === "en") btn.textContent = open ? "Collapse all original quotes" : "Expand all original quotes";
+    else if (L === "ja") btn.textContent = open ? "原文引用をすべて閉じる" : "原文引用をすべて開く";
+    else btn.textContent = open ? "收起全部原文引证" : "全部展开原文引证";
+  }
   btn.addEventListener("click", function () {
     var open = btn.getAttribute("aria-pressed") !== "true";
     btn.setAttribute("aria-pressed", open ? "true" : "false");
-    btn.textContent = open ? "收起全部原文引证" : "全部展开原文引证";
+    syncBtn();
     document.querySelectorAll("[data-orig-details]").forEach(function (d) {
       if (open) d.setAttribute("open", "");
       else d.removeAttribute("open");
     });
   });
+  window.addEventListener("pokeamice:ref-lang", syncBtn);
+  syncBtn();
 })();
 </script>

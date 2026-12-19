@@ -4,6 +4,8 @@
 # 都没有的用经典标记——版本色底 + 精灵球；Pokopia 用手选的官方标志。
 # 双版本作品 icon 在名字前、icon2 在名字后；color / color2 是版本代表色，mascot 是封面宝可梦的 HOME 渲染图（备用）。
 - name: 宝可梦 红·绿
+  name_en: Pokémon Red and Green
+  name_ja: ポケットモンスター 赤・緑
   color: '#d8262a'
   color2: '#2f9e44'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0006.png
@@ -11,16 +13,22 @@
   icon2: /assets/img/works/bulba-green-vc-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 蓝
+  name_en: Pokémon Blue (JP)
+  name_ja: ポケットモンスター 青
   color: '#1f5fb0'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home-3-2-1/pokemon-home-3-2-1--0009.png
   icon: /assets/img/works/bulba-blue-vc-jp-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 皮卡丘版
+  name_en: Pokémon Yellow
+  name_ja: ポケットモンスター ピカチュウ
   color: '#f2c94c'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/bulba-yellow-vc-jp-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 金·银
+  name_en: Pokémon Gold and Silver
+  name_ja: ポケットモンスター 金・銀
   color: '#d4a72c'
   color2: '#a8adb5'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home-3-2-1/pokemon-home-3-2-1--0250.png
@@ -28,11 +36,15 @@
   icon2: /assets/img/works/bulba-silver-vc-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 水晶版
+  name_en: Pokémon Crystal
+  name_ja: ポケットモンスター クリスタルバージョン
   color: '#6bb3d9'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home-3-2-1/pokemon-home-3-2-1--0245.png
   icon: /assets/img/works/bulba-crystal-vc-jp-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 红宝石·蓝宝石
+  name_en: Pokémon Ruby and Sapphire
+  name_ja: ポケットモンスター ルビー・サファイア
   color: '#c9302c'
   color2: '#2b6cb0'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0383.png
@@ -40,11 +52,15 @@
   icon2: /assets/img/works/ball-ruby-sapphire-2.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 宝可梦 绿宝石
+  name_en: Pokémon Emerald
+  name_ja: ポケットモンスター エメラルド
   color: '#2e9e6b'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0384.png
   icon: /assets/img/works/ball-emerald.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 宝可梦 火红·叶绿
+  name_en: Pokémon FireRed and LeafGreen
+  name_ja: ポケットモンスター ファイアレッド・リーフグリーン
   color: '#e6522c'
   color2: '#5fa14a'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home-3-2-1/pokemon-home-3-2-1--0003.png
@@ -52,6 +68,8 @@
   icon2: /assets/img/works/bulba-home-leafgreen-icon.png
   icon_credit: Pokémon HOME 的作品图标（Bulbagarden Archives）
 - name: 宝可梦 钻石·珍珠
+  name_en: Pokémon Diamond and Pearl
+  name_ja: ポケットモンスター ダイヤモンド・パール
   color: '#4f7fc9'
   color2: '#c98ab6'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0483.png
@@ -59,11 +77,15 @@
   icon2: /assets/img/works/bulba-pearl-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 白金
+  name_en: Pokémon Platinum
+  name_ja: ポケットモンスター プラチナ
   color: '#8a8f99'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0487.png
   icon: /assets/img/works/bulba-platinum-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 心金·魂银
+  name_en: Pokémon HeartGold and SoulSilver
+  name_ja: ポケットモンスター ハートゴールド・ソウルシルバー
   color: '#d9a441'
   color2: '#8fa3b8'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home-3-2-1/pokemon-home-3-2-1--0249.png
@@ -71,6 +93,8 @@
   icon2: /assets/img/works/bulba-soulsilver-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 黑·白
+  name_en: Pokémon Black and White
+  name_ja: ポケットモンスターブラック・ホワイト
   color: '#222222'
   color2: '#e6e6e6'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0643.png
@@ -78,6 +102,8 @@
   icon2: /assets/img/works/bulba-white-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 黑2·白2
+  name_en: Pokémon Black 2 and White 2
+  name_ja: ポケットモンスターブラック2・ホワイト2
   color: '#2b2b2b'
   color2: '#dcdcdc'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0646.png
@@ -85,91 +111,127 @@
   icon2: /assets/img/works/bulba-white-2-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦 X·Y
+  name_en: Pokémon X and Y
+  name_ja: ポケットモンスター X・Y
   icon: /assets/img/works/home-x.png
   icon2: /assets/img/works/home-y.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0716.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: 宝可梦 欧米伽红宝石·阿尔法蓝宝石
+  name_en: Pokémon Omega Ruby and Alpha Sapphire
+  name_ja: ポケットモンスター オメガルビー・アルファサファイア
   icon: /assets/img/works/home-omega-ruby.png
   icon2: /assets/img/works/home-alpha-sapphire.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0382.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: 宝可梦 太阳·月亮
+  name_en: Pokémon Sun and Moon
+  name_ja: ポケットモンスター サン・ムーン
   icon: /assets/img/works/home-sun.png
   icon2: /assets/img/works/home-moon.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0791.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: 宝可梦 究极之日·究极之月
+  name_en: Pokémon Ultra Sun and Ultra Moon
+  name_ja: ポケットモンスター ウルトラサン・ウルトラムーン
   icon: /assets/img/works/home-ultra-sun.png
   icon2: /assets/img/works/home-ultra-moon.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0800.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: 宝可梦 Let's Go！皮卡丘·Let's Go！伊布
+  name_en: 'Pokémon: Let''s Go, Pikachu! and Let''s Go, Eevee!'
+  name_ja: ポケットモンスター Let's Go! ピカチュウ・Let's Go! イーブイ
   icon: /assets/img/works/home-lets-go-pikachu.png
   icon2: /assets/img/works/home-lets-go-eevee.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0133.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: 宝可梦 剑·盾
+  name_en: Pokémon Sword and Shield
+  name_ja: ポケットモンスター ソード・シールド
   icon: /assets/img/works/home-sword.png
   icon2: /assets/img/works/home-shield.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0888.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: 宝可梦传说 阿尔宙斯
+  name_en: 'Pokémon Legends: Arceus'
+  name_ja: Pokémon LEGENDS アルセウス
   icon: /assets/img/works/home-legends-arceus.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0493.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: 宝可梦 朱·紫
+  name_en: Pokémon Scarlet and Violet
+  name_ja: ポケットモンスター スカーレット・バイオレット
   icon: /assets/img/works/home-scarlet.png
   icon2: /assets/img/works/home-violet.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--1007.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: Pokémon LEGENDS Z-A
+  name_en: 'Pokémon Legends: Z-A'
+  name_ja: Pokémon LEGENDS Z-A
   icon: /assets/img/works/home-legends-z-a.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: Pokémon GO
+  name_en: Pokémon GO
+  name_ja: Pokémon GO
   color: '#1e88e5'
   color2: '#ffd54f'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/bulba-home-go-icon.png
   icon_credit: Pokémon HOME 的作品图标（Bulbagarden Archives）
 - name: 宝可梦 动画系列
+  name_en: Pokémon (Anime Series)
+  name_ja: ポケットモンスター（アニメ）
   color: '#ffcc00'
   color2: '#e53935'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 超梦的逆袭
+  name_en: 'Pokémon: The First Movie — Mewtwo Strikes Back'
+  name_ja: 劇場版ポケットモンスター ミュウツーの逆襲
   color: '#7e57c2'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0150.png
   icon: /assets/img/works/bulba-japanese-m01-logo.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦：超梦的逆袭
+  name_en: 'Pokémon: The First Movie — Mewtwo Strikes Back'
+  name_ja: 劇場版ポケットモンスター ミュウツーの逆襲
   color: '#7e57c2'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0150.png
   icon: /assets/img/works/bulba-japanese-m01-logo.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 超梦的诞生
+  name_en: The Uncut Story of Mewtwo’s Origin
+  name_ja: ミュウツーの誕生
   color: '#7e57c2'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0150.png
   icon: /assets/img/works/ball-mewtwo-origin.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 超梦！我就在这里
+  name_en: 'Pokémon: Mewtwo Returns'
+  name_ja: ポケットモンスター ミュウツー! 我ハココニ在リ
   color: '#7e57c2'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0150.png
   icon: /assets/img/works/ball-mewtwo-returns.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 洛奇亚爆诞
+  name_en: Pokémon the Movie 2000 — The Power of One
+  name_ja: 劇場版ポケットモンスター 幻のポケモン ルギア爆誕
   color: '#5c6bc0'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home-3-2-1/pokemon-home-3-2-1--0249.png
   icon: /assets/img/works/bulba-japanese-m02-logo.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 结晶塔的帝王
+  name_en: 'Pokémon 3: The Movie — Spell of the Unown'
+  name_ja: 劇場版ポケットモンスター 結晶塔の帝王 ENTEI
   color: '#26a69a'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0251.png
   icon: /assets/img/works/bulba-japanese-m03-logo.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦集换式卡牌游戏
+  name_en: Pokémon Trading Card Game
+  name_ja: ポケモンカードゲーム
   color: '#f5b400'
   color2: '#1e3a8a'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
@@ -177,6 +239,8 @@
   icon2: /assets/img/works/ball-tcg-2.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 宝可梦卡牌
+  name_en: Pokémon Trading Card Game
+  name_ja: ポケモンカードゲーム
   color: '#f5b400'
   color2: '#1e3a8a'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
@@ -184,489 +248,553 @@
   icon2: /assets/img/works/ball-tcg-2.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 宝可梦不可思议迷宫
+  name_en: 'Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team'
+  name_ja: ポケモン不思議のダンジョン 青の救助隊・赤の救助隊
   color: '#6d4c41'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/bulba-pmd-time-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦竞技场
+  name_en: Pokémon Stadium
+  name_ja: ポケモンスタジアム2
   color: '#5c6bc0'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/ball-stadium.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 宝可梦圆形竞技场
+  name_en: Pokémon Colosseum
+  name_ja: ポケモンコロシアム
   color: '#5c6bc0'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/ball-colosseum.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 宝可梦随乐拍
+  name_en: Pokémon Snap
+  name_ja: ポケモンスナップ
   color: '#ff8f00'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/bulba-pokemonsnapwiiuvcicone.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 名侦探皮卡丘
+  name_en: Detective Pikachu
+  name_ja: 名探偵ピカチュウ
   color: '#f2c94c'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/bulba-detective-pikachu-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦打字DS
+  name_en: 'Learn with Pokémon: Typing Adventure'
+  name_ja: バトル&ゲット! ポケモンタイピングDS
   color: '#2e7d32'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/menu-pkmn-ta-menu-icon.png
   icon_credit: 官方 DS / 3DS 菜单图标（Pokémon Wiki，Wayback 存档）
 - name: Pokémon HOME
+  name_en: Pokémon HOME
+  name_ja: Pokémon HOME
   icon: /assets/img/works/home-home.png
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: 宝可梦立体图鉴BW
+  name_en: Pokédex 3D
+  name_ja: ポケモン立体図鑑BW
   color: '#222222'
   color2: '#e6e6e6'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0643.png
   icon: /assets/img/works/menu-pkmn-3d-menu-icon.png
   icon_credit: 官方 DS / 3DS 菜单图标（Pokémon Wiki，Wayback 存档）
 - name: 宝可梦乱战
+  name_en: Pokémon Rumble
+  name_ja: 乱戦! ポケモンスクランブル
   color: '#ef6c00'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/crop-pokemon-rumble-wii-save-icon.png
   icon_credit: Wii 存档图标（与频道横幅同一套官方素材；The Spriters Resource，Wayback 存档）
 - name: 超级宝可梦乱战
+  name_en: Pokémon Rumble Blast
+  name_ja: スーパーポケモンスクランブル
   color: '#ef6c00'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/bulba-rumble-blast-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦对战革命
+  name_en: Pokémon Battle Revolution
+  name_ja: ポケモンバトルレボリューション
   color: '#3949ab'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/crop-pokemon-battle-revolution-wii-save-icon.png
   icon_credit: Wii 存档图标（与频道横幅同一套官方素材；The Spriters Resource，Wayback 存档）
 - name: 宝可梦频道
+  name_en: Pokémon Channel
+  name_ja: ポケモンチャンネル
   color: '#00897b'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/ball-channel.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: Pokémon mini
+  name_en: Pokémon mini
+  name_ja: ポケモンミニ
   color: '#9e9d24'
   mascot: https://gallery.pokeamice.com/pokemon-assets/pokemon-home/pokemon-home--0025.png
   icon: /assets/img/works/ball-mini.png
   icon_credit: 经典标记：版本色底 + 精灵球（tools/build-work-icons.py 绘制，样式取自 SteamGridDB 49670）
 - name: 宝可梦 晶灿钻石·明亮珍珠
+  name_en: Pokémon Brilliant Diamond and Shining Pearl
+  name_ja: ポケットモンスター ブリリアントダイヤモンド・シャイニングパール
   icon: /assets/img/works/home-brilliant-diamond.png
   icon2: /assets/img/works/home-shining-pearl.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: Pokémon Champions
+  name_en: Pokémon Champions
+  name_ja: Pokémon Champions
   icon: /assets/img/works/home-champions.png
   icon_credit: Pokémon HOME 的作品图标（pokeamice.com/game_gallery）
 - name: Pokémon Pokopia
+  name_en: Pokémon Pokopia
+  name_ja: ぽこ あ ポケモン
   color: '#8fd14f'
   icon: /assets/img/works/pokopia.png
   icon_credit: 官方标志「ぽこ あ ポケモン」（Logopedia 存档）裁成方形图标；Koei Tecmo × Game Freak 共同开发
-# 以下是制作名单里有官方图标的作品（图标取自 credits_games.yml，2026-10-19 补进来，让文章的作品标签也有图标）
 - name: 宝可梦巡护员
+  name_en: Pokémon Ranger
+  name_ja: ポケモンレンジャー
   icon: /assets/img/works/bulba-prevcicon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦巡护员 光的轨迹
+  name_en: 'Pokémon Ranger: Guardian Signs'
+  name_ja: ポケモンレンジャー 光の軌跡
   icon: /assets/img/works/bulba-prgseicon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦冲刺赛
+  name_en: Pokémon Dash
+  name_ja: ポケモンダッシュ
   icon: /assets/img/works/crop-pokemon-dash-official-site.png
   icon_credit: 官方标志（官网或存档截图裁切）
 - name: 宝可梦不可思议迷宫 青之救助队·赤之救助队
+  name_en: 'Pokémon Mystery Dungeon: Red & Blue Rescue Team'
+  name_ja: ポケモン不思議のダンジョン 青の救助隊・赤の救助隊
   icon: /assets/img/works/bulba-mystery-dungeon-rescue-team-dx-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦不可思议迷宫 时之探险队·暗之探险队
+  name_en: 'Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness'
+  name_ja: ポケモン不思議のダンジョン 時の探検隊・闇の探検隊
   icon: /assets/img/works/bulba-pmd-time-icon.png
   icon2: /assets/img/works/bulba-pmd-darkness-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦不可思议迷宫 空之探险队
+  name_en: 'Pokémon Mystery Dungeon: Explorers of Sky'
+  name_ja: ポケモン不思議のダンジョン 空の探検隊
   icon: /assets/img/works/bulba-pmd-sky-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦不可思议迷宫 极大之门与无限迷宫
+  name_en: 'Pokémon Mystery Dungeon: Gates to Infinity'
+  name_ja: ポケモン不思議のダンジョン 〜マグナゲートと∞迷宮〜
   icon: /assets/img/works/bulba-gates-to-infinity-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦超级不可思议迷宫
+  name_en: Pokémon Super Mystery Dungeon
+  name_ja: ポケモン超不思議のダンジョン
   icon: /assets/img/works/bulba-super-mystery-dungeon-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦全国图鉴专业版
+  name_en: Pokédex 3D Pro
+  name_ja: ポケモン全国図鑑Pro
   icon: /assets/img/works/menu-pkmn-3d-p-menu-icon.png
   icon_credit: 官方菜单图标（Pokémon Wiki，Wayback 存档）
 - name: 宝可梦AR搜寻器
+  name_en: Pokémon Dream Radar
+  name_ja: ポケモンARサーチャー
   icon: /assets/img/works/menu-pkmn-dr-menu-icon.png
   icon_credit: 官方菜单图标（Pokémon Wiki，Wayback 存档）
 - name: 宝可梦+信长的野望
+  name_en: Pokémon Conquest
+  name_ja: ポケモン+ノブナガの野望
   icon: /assets/img/works/menu-pkmn-c-menu-icon.png
   icon_credit: 官方菜单图标（Pokémon Wiki，Wayback 存档）
 - name: 大家的宝可梦牧场
+  name_en: My Pokémon Ranch
+  name_ja: みんなのポケモン牧場
   icon: /assets/img/works/crop-my-pokemon-ranch-wii-save-icon-jp.png
   icon_credit: 官方标志（官网或存档截图裁切）
 - name: 宝可拳 POKKÉN TOURNAMENT
+  name_en: Pokkén Tournament
+  name_ja: ポッ拳 POKKÉN TOURNAMENT
   icon: /assets/img/works/bulba-pokken-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦探险寻宝
+  name_en: Pokémon Quest
+  name_ja: ポケモンクエスト
   icon: /assets/img/works/bulba-quest-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: New 宝可梦随乐拍
+  name_en: New Pokémon Snap
+  name_ja: New ポケモンスナップ
   icon: /assets/img/works/bulba-new-snap-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: Pokémon Sleep
+  name_en: Pokémon Sleep
+  name_ja: Pokémon Sleep
   icon: /assets/img/works/bulba-pokemon-sleep-icon.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
 - name: 宝可梦集换式卡牌游戏 Pocket
+  name_en: Pokémon Trading Card Game Pocket
+  name_ja: Pokémon Trading Card Game Pocket
   icon: /assets/img/works/bulba-pokemon-tcg-pocket-icon-ios-1-4-0.png
   icon_credit: 官方图标 / 标志（Bulbagarden Archives）
-# 以下是占位图标：文章提到、但还没有自己图标的宝可梦作品，按种类借一个标准标记（电影 / 卡牌 / 动画 / 宝可梦中心 / 其他）。placeholder 标出它们，作品库和作品计数都跳过（2026-10-19）
-- name: "剧场版宝可梦 钻石·珍珠"
+- name: 剧场版宝可梦 钻石·珍珠
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "酋雷姆VS圣剑士凯路迪欧"
+- name: 酋雷姆VS圣剑士凯路迪欧
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "裂空的访问者 代欧奇希斯"
+- name: 裂空的访问者 代欧奇希斯
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "水之都的护神 拉帝亚斯与拉帝欧斯"
+- name: 水之都的护神 拉帝亚斯与拉帝欧斯
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "比克提尼与黑英雄捷克罗姆"
+- name: 比克提尼与黑英雄捷克罗姆
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "比克提尼与白英雄莱希拉姆"
+- name: 比克提尼与白英雄莱希拉姆
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "宝可梦剧场版：极速的盖诺赛克特 超梦觉醒"
+- name: 宝可梦剧场版：极速的盖诺赛克特 超梦觉醒
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "宝可梦 剧场版 超梦的逆袭 EVOLUTION"
+- name: 宝可梦 剧场版 超梦的逆袭 EVOLUTION
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "宝可梦 剧场版 光轮的超魔神 胡帕"
+- name: 宝可梦 剧场版 光轮的超魔神 胡帕
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "剧场版宝可梦 钻石＆珍珠 阿尔宙斯：超克的时空"
+- name: 剧场版宝可梦 钻石＆珍珠 阿尔宙斯：超克的时空
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "剧场版宝可梦 钻石珍珠「骑拉帝纳与冰空的花束 谢米」"
+- name: 剧场版宝可梦 钻石珍珠「骑拉帝纳与冰空的花束 谢米」
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "剧场版宝可梦 超级愿望：酋雷姆 VS 圣剑士凯路迪欧"
+- name: 剧场版宝可梦 超级愿望：酋雷姆 VS 圣剑士凯路迪欧
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "剧场版宝可梦 Best Wishes 比克提尼与黑英雄 捷克罗姆·比克提尼与白英雄 莱希拉姆"
+- name: 剧场版宝可梦 Best Wishes 比克提尼与黑英雄 捷克罗姆·比克提尼与白英雄 莱希拉姆
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "剧场版 宝可梦 可可"
+- name: 剧场版 宝可梦 可可
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "宝可梦 电影"
+- name: 宝可梦 电影
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "皮卡丘的暑假"
+- name: 皮卡丘的暑假
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "皮卡丘的假期"
+- name: 皮卡丘的假期
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "美洛耶塔的闪亮音乐会"
+- name: 美洛耶塔的闪亮音乐会
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "美洛耶塔的闪亮独唱会"
+- name: 美洛耶塔的闪亮独唱会
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "宝可梦卡牌游戏BW初学者套装"
+- name: 宝可梦卡牌游戏BW初学者套装
   placeholder: tcg
   icon: /assets/img/works/ball-tcg.png
   icon2: /assets/img/works/ball-tcg-2.png
   icon_credit: 占位：宝可梦集换式卡牌游戏的经典标记
-- name: "宝可梦卡牌游戏BW 黑色收藏"
+- name: 宝可梦卡牌游戏BW 黑色收藏
   placeholder: tcg
   icon: /assets/img/works/ball-tcg.png
   icon2: /assets/img/works/ball-tcg-2.png
   icon_credit: 占位：宝可梦集换式卡牌游戏的经典标记
-- name: "宝可梦卡牌游戏BW 白色收藏"
+- name: 宝可梦卡牌游戏BW 白色收藏
   placeholder: tcg
   icon: /assets/img/works/ball-tcg.png
   icon2: /assets/img/works/ball-tcg-2.png
   icon_credit: 占位：宝可梦集换式卡牌游戏的经典标记
-- name: "宝可梦卡牌游戏 破空的激斗"
+- name: 宝可梦卡牌游戏 破空的激斗
   placeholder: tcg
   icon: /assets/img/works/ball-tcg.png
   icon2: /assets/img/works/ball-tcg-2.png
   icon_credit: 占位：宝可梦集换式卡牌游戏的经典标记
-- name: "宝可梦☆星期天"
+- name: 宝可梦☆星期天
   placeholder: anime
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 占位：宝可梦动画标志（Bulbagarden Archives）
-- name: "宝可梦 Smash"
+- name: 宝可梦 Smash
   placeholder: anime
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 占位：宝可梦动画标志（Bulbagarden Archives）
-- name: "目标是宝可梦大师"
+- name: 目标是宝可梦大师
   placeholder: anime
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 占位：宝可梦动画标志（Bulbagarden Archives）
-- name: "宝可梦 The Animation"
+- name: 宝可梦 The Animation
   placeholder: anime
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 占位：宝可梦动画标志（Bulbagarden Archives）
-- name: "超梦重现"
+- name: 超梦重现
   placeholder: anime
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 占位：宝可梦动画标志（Bulbagarden Archives）
-- name: "梦幻之轮舞"
+- name: 梦幻之轮舞
   placeholder: anime
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 占位：宝可梦动画标志（Bulbagarden Archives）
-- name: "波波与特大波波！飞向未见之天！！"
+- name: 波波与特大波波！飞向未见之天！！
   placeholder: anime
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 占位：宝可梦动画标志（Bulbagarden Archives）
-- name: "火箭队直到永远"
+- name: 火箭队直到永远
   placeholder: anime
   icon: /assets/img/works/bulba-s01-logo-jp.png
   icon_credit: 占位：宝可梦动画标志（Bulbagarden Archives）
-- name: "宝可梦中心"
+- name: 宝可梦中心
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "宝可梦中心 线上商城"
+- name: 宝可梦中心 线上商城
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "宝可梦中心线上商城"
+- name: 宝可梦中心线上商城
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "宝可梦中心 涩谷"
+- name: 宝可梦中心 涩谷
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "宝可梦中心 新加坡"
+- name: 宝可梦中心 新加坡
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "宝可梦中心 台北"
+- name: 宝可梦中心 台北
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "宝可梦中心 出张所"
+- name: 宝可梦中心 出张所
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "Pokemon Center"
+- name: Pokemon Center
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "Pokémon Center TAIPEI"
+- name: Pokémon Center TAIPEI
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "Pokémon Center SINGAPORE"
+- name: Pokémon Center SINGAPORE
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "Pokémon Center SHIBUYA"
+- name: Pokémon Center SHIBUYA
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "Pokémon Center POP UP STORE"
+- name: Pokémon Center POP UP STORE
   placeholder: store
   icon: /assets/img/works/bulba-pokemon-center-stores-logo.png
   icon_credit: 占位：Pokémon Center 店铺标志（Bulbagarden Archives）
-- name: "宝可梦"
+- name: 宝可梦
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "精灵宝可梦"
+- name: 精灵宝可梦
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦XD 暗之旋风 黑暗洛奇亚"
+- name: 宝可梦XD 暗之旋风 黑暗洛奇亚
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦竞技场 金银"
+- name: 宝可梦竞技场 金银
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦搜查器 黑·白"
+- name: 宝可梦搜查器 黑·白
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦计步器"
+- name: 宝可梦计步器
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "口袋皮卡丘"
+- name: 口袋皮卡丘
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "皮卡丘2 GS"
+- name: 皮卡丘2 GS
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦大爆笑！"
+- name: 宝可梦大爆笑！
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦咖啡馆"
+- name: 宝可梦咖啡馆
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦ぴあ"
+- name: 宝可梦ぴあ
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦Pia"
+- name: 宝可梦Pia
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可盖（宝可梦井盖）"
+- name: 宝可盖（宝可梦井盖）
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦舞台剧（Pokemon Live!）"
+- name: 宝可梦舞台剧（Pokemon Live!）
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "皮卡丘现场演出"
+- name: 皮卡丘现场演出
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦全球连接"
+- name: 宝可梦全球连接
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "Pokémon Bank"
+- name: Pokémon Bank
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "Pokemon Local Acts（宝可梦地方应援）"
+- name: Pokemon Local Acts（宝可梦地方应援）
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦系列生态架构"
+- name: 宝可梦系列生态架构
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦系列专有引擎研发"
+- name: 宝可梦系列专有引擎研发
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 黑·白 原声音乐光盘"
+- name: 宝可梦 黑·白 原声音乐光盘
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 特别组曲"
+- name: 宝可梦 特别组曲
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "你能说出宝可梦吗？BW"
+- name: 你能说出宝可梦吗？BW
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 银魂"
+- name: 宝可梦 银魂
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 立体图鉴"
+- name: 宝可梦 立体图鉴
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "超梦"
+- name: 超梦
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "梦幻"
+- name: 梦幻
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "基拉祈"
+- name: 基拉祈
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦大集结"
+- name: 宝可梦大集结
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦大师"
+- name: 宝可梦大师
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 礼宾部"
+- name: 宝可梦 礼宾部
   placeholder: anime
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 地平线"
+- name: 宝可梦 地平线
   placeholder: anime
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
 - name: 宝可乐园 关东
   placeholder: facility
-  color: "#2e7d32"
-  color2: "#fbc02d"
+  color: '#2e7d32'
+  color2: '#fbc02d'
 - name: Pokémon WONDER
   placeholder: facility
-  color: "#1b5e20"
-  color2: "#f9a825"
-- name: "波尔凯尼恩与机巧的玛机雅娜"
+  color: '#1b5e20'
+  color2: '#f9a825'
+- name: 波尔凯尼恩与机巧的玛机雅娜
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "剧场版 宝可梦 就决定是你了！"
+- name: 剧场版 宝可梦 就决定是你了！
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "阿尔宙斯 超克的时空"
+- name: 阿尔宙斯 超克的时空
   placeholder: film
   icon: /assets/img/works/bulba-pokemon-the-movie-logo.png
   icon_credit: 占位：Pokémon the Movie 标志（Bulbagarden Archives）
-- name: "宝可梦卡牌e"
+- name: 宝可梦卡牌e
   placeholder: tcg
   icon: /assets/img/works/ball-tcg.png
   icon2: /assets/img/works/ball-tcg-2.png
   icon_credit: 占位：宝可梦集换式卡牌游戏的经典标记
-- name: "宝可梦 feat. 初音未来 Project VOLTAGE 18 Types/Songs"
+- name: 宝可梦 feat. 初音未来 Project VOLTAGE 18 Types/Songs
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 feat. 初音未来 Project VOLTAGE High↑"
+- name: 宝可梦 feat. 初音未来 Project VOLTAGE High↑
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 feat. 初音未来 VOLTAGE Live!"
+- name: 宝可梦 feat. 初音未来 VOLTAGE Live!
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦 Smile"
+- name: 宝可梦 Smile
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "皮卡丘你好吗"
+- name: 皮卡丘你好吗
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦弹珠台"
+- name: 宝可梦弹珠台
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
-- name: "宝可梦方块"
+- name: 宝可梦方块
   placeholder: other
   icon: /assets/img/works/classic-placeholder.png
   icon_credit: 占位：灰色精灵球（tools/build-work-icons.py 绘制）
