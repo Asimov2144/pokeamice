@@ -20,6 +20,7 @@ module PokeAmice
     def initialize(site)
       @site = site
       @config = site.data['english_discovery'] || {}
+      @lang_home = site.data['language_home'] || {}
       @identities = site.data['person_identities'] || {}
       @metadata = SearchMetadata.new(site)
       @games = Array(site.data['credits_games'])
@@ -117,19 +118,23 @@ module PokeAmice
       url = [data['original_link'], data['original_url'], data['source_url'], source['url'], data['source'].is_a?(String) ? data['source'] : nil].find { |value| value.to_s.match?(%r{\Ahttps?://}) }
       people = Array((data['entities'] || {})['people']).filter_map { |name| @identities.values.find { |identity| identity['aliases'].include?(name) } }
       works = Array((data['entities'] || {})['works']).filter_map { |name| @games.find { |game| [game['work'], game['title_zh'], game['title']].include?(name) } }.uniq
-      source_name = data['publication'] || source['publication'] || data['source_name'] || 'Archive source'
+      stem = File.basename(post.path, File.extname(post.path))
+      canonical_outlet = (@lang_home['outlets'] || {})[stem]
+      source_name = canonical_outlet || data['publication'] || source['publication'] || data['source_name'] || 'Archive source'
       english = %w[en en-us en-gb english 英语 英文].include?(language) && !url.nil?
       translated = data['english'].is_a?(Hash) # an English translation on the post's own page (tools/add-english.py)
+      canonical_title = (@lang_home['titles'] || {})[stem]
       title = if translated
                 data['english']['title']
+              elsif canonical_title
+                canonical_title
               elsif english && !data['original_title'].to_s.empty?
                 data['original_title']
               else
                 subjects = people.first(3).map { |person| person['name_en'] || person['name'] }
                 subjects = works.first(2).map { |game| game['title'] } if subjects.empty?
-                "#{source_name} — #{subjects.empty? ? 'developer interview' : subjects.join(' / ')}"
+                "#{source_name} — #{subjects.empty? ? 'Developer Interview' : subjects.join(', ')}"
               end
-      stem = File.basename(post.path, File.extname(post.path))
       kind = if data['archive_type'] == 'scan_translation' then 'scan'
              elsif %w[gamefreak_director_column gamefreak_masuda_lineblog gamefreak_legacy_blog].include?(data['archive_type']) then 'blog'
              else 'interview'

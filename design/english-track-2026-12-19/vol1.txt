@@ -1,11 +1,11 @@
 @title
-Ken Sugimori on the Roots of Pokémon Design
+Book 1: Ken Sugimori on the Roots of Pokémon
 @publication
-Pokémon Visual Art Book, BOOK 1
+Pokémon Visual Art Book, Book 1
 @dek
-Game Freak's managing director and art director looks back on the designs of Red and Green through Ruby and Sapphire: people and Pokémon living side by side, a contrarian streak, watercolor artwork, and the pleasure of a curve drawn in pixels
+Game Freak’s managing director and art director looks back on Pokémon design from Red and Green through Ruby and Sapphire: people and Pokémon living side by side, a contrarian spirit, watercolor artwork, and the craft of drawing curves in pixels.
 @summary
-The Vol. 1 interview at the back of BOOK 1 of the 30th-anniversary Pokémon art book. Shusuke Motomiya talks with Ken Sugimori, managing director and art director of Game Freak, about where Pokémon design came from: the coexistence of people and Pokémon written into the first proposal, the in-house popularity vote that favored Exeggutor, the official artwork Sugimori drew alone from *Red* and *Green* to *X* and *Y*, Oshawott's freckles, the "small animal you could hide in a desk drawer" test for the first three Pokémon, Magnemite, Ditto, Lugia, the three Legendary Pokémon designed by the manga artist Muneo Saito, and how to look at pixel art.
+The Vol. 1 interview at the back of Book 1 of the 30th-anniversary *Pokémon Visual Art Book*. Shusuke Motomiya talks with Ken Sugimori, managing director and art director of Game Freak, about the origins of Pokémon design: the coexistence of people and Pokémon written into the earliest proposal, the in-house popularity poll that favored Exeggutor, the official artwork Sugimori drew alone from *Red* and *Green* through *X* and *Y*, Oshawott’s freckles, the “small animal you could hide in a desk drawer” rule for the first three Pokémon, Magnemite, Ditto, Lugia, the three Legendary Pokémon designed by manga artist Muneo Saito, and how to appreciate pixel art.
 @1
 GAME FREAK Special Interview Vol. 1<br>
 Ken Sugimori, Managing Director and Art Director, GAME FREAK inc.
@@ -13,220 +13,220 @@ Ken Sugimori, Managing Director and Art Director, GAME FREAK inc.
 Interview and text: Shusuke Motomiya<br>
 ◆ Main titles discussed: *Pokémon Red* and *Green*, *Pokémon Gold* and *Silver*, *Pokémon Ruby* and *Sapphire*
 @2
-The very first proposal already showed a society where people and Pokémon coexist
+The Earliest Proposal Already Envisioned a Society Where People and Pokémon Coexist
 @3
-The proposal drawn up at the very start of development on *Pokémon Red* and *Green* includes your illustrations of people and Pokémon living side by side. They are a clear departure from the usual image of monsters at the time, and the world that “Pokémon” cherishes today is already there on the page. How far ahead of its time it was still amazes me. From that earliest stage, what kind of creatures were you trying to draw Pokémon as?
+The proposal drawn up at the very start of development on *Pokémon Red* and *Green* includes your illustrations of people and Pokémon living side by side. They were a clear departure from the usual image of monsters at the time, and the world that *Pokémon* cherishes today is already right there on the page. How ahead of its time it was still amazes me. From that earliest stage, what kind of creatures were you trying to depict Pokémon as?
 @4
-A role-playing game (RPG) in which likable monsters do the fighting: that was the concept. Collecting monsters and raising them: that was the game system. Monsters battling each other, rather than the player fighting: that was how combat worked. All of this was settled early in the development of *Red* and *Green*. When you step back and look at those elements together, you arrive at a question: “What does it mean to have a monster fight in your place?”
+A role-playing game (RPG) in which likable monsters do the fighting: that was the concept. Collecting monsters and raising them: that was the game system. Monsters battling each other, rather than the player fighting: that was how combat worked. All of this was settled early in the development of *Red* and *Green*. When you step back and look at those elements together, a question naturally comes up: “What does it mean to have a monster fight in your place?”
 
-Are the monsters being put to work? Or do they have a will of their own, and are they trying to accomplish something together with people? The second obviously feels better. “I want to depict a world where monsters and people work together.” We wrote that goal into the earliest proposal for *Red* and *Green*, and by pursuing it all the way we developed it into the concept of “the coexistence of people and Pokémon.”
+Are the monsters being put to work? Or do they have a will of their own, trying to accomplish something together with people? Obviously, the second feels much better. “We want to depict a world where monsters and people work together.” We wrote that goal into the earliest proposal for *Red* and *Green*, and by pursuing it all the way, we developed it into the concept of “the coexistence of people and Pokémon.”
 @5.caption
 Cover of the early Capsule Monsters proposal, 1990 (planned by Satoshi Tajiri)
 @6
 “The coexistence of people and Pokémon” is a key phrase for the *Pokémon* series.
 @7
-Looking back over human history, I think there has been a relationship between people and animals such as dogs and horses that can't be called one-sided servitude. Coexistence really is the word for it. We valued that in *Red* and *Green*. Take Lapras: one of its traits is that Lapras itself likes to swim with people on its back. It isn't that people climb aboard; Lapras carries them because it enjoys it. If there were a bond between people and creatures that act in that spirit, what would that world feel like? That idea is the starting point of the *Pokémon* series.
+Looking back over human history, I think there has been a relationship between people and animals such as dogs and horses that can’t be called one-sided servitude. Coexistence really is the word for it. We valued that in *Red* and *Green*. Take Lapras: one of its traits is that Lapras itself loves swimming with people on its back. It isn’t that people force their way aboard; Lapras carries them because it enjoys doing so. If there were a bond between people and creatures that act in that spirit, what would that world feel like? That idea is the starting point of the *Pokémon* series.
 @8.caption
-From the early Capsule Monsters proposal: Ken Sugimori's drawing of a town where people and monsters live together
+From the early Capsule Monsters proposal: Ken Sugimori’s drawing of a town where people and monsters live together
 @9
-Monsters used to be thought of, for the most part, as creatures of enormous size. But the Pokémon in *Red* and *Green* were on a scale where they could stand beside a boy and be about as big as he was.
+Back then, monsters were generally pictured as creatures of enormous size. Yet the Pokémon in *Red* and *Green* were scaled so they could stand beside a boy and be roughly as tall as he was.
 @10
-“Pokémon are kaiju, stylized.” That was the starting point for the designs. Stylized here means giving them squat proportions, with a big head for the height of the body. Why was that necessary? Pokémon are “monsters that become friends with the boy who is the hero and build a close relationship with him,” so they had to feel approachable. And each part of the body had to be shown fairly large so that it would read clearly on the Game Boy screen.
+“Pokémon are stylized kaiju.” That was the starting point for the designs. Here, “stylized” means giving them compact proportions—with a larger head relative to the height of the body. Why was that necessary? Because Pokémon are monsters that befriend the boy who is the protagonist and build a close relationship with him, so they had to feel approachable. Each part of the body also had to be drawn fairly large so it would read clearly on the Game Boy screen.
 @11
-A contrarian spirit: the will to make something that has never existed
+A Contrarian Spirit: The Will to Make Something That Has Never Existed
 @12
 Tell us about the energy in the air when you were developing *Red* and *Green*.
 @13
-Game Freak back then had a way of making games in a spirit of going counter to things. We didn't jump on trends; we were contrary, you might say. To put it kindly, it was “let's make something that has never existed before.”
+Game Freak back then made games in a contrarian spirit. Rather than chasing trends, we liked going against the grain. To put it kindly, our mindset was: “Let’s make something that has never existed before.”
 
-To give a concrete example, there's the battle system. The typical RPG of the time expressed changes in stats such as HP and MP as an exchange of numbers, a digital-feeling combat system, if you like. For *Red* and *Green* we were after an analog feel, so we kept the numbers in check and chose to present things with lines like “It's super effective!” and “It's not very effective...” I think it was the accumulation of small touches like these that people came to value as originality.
+Take the battle system as a concrete example. Typical RPGs of the time expressed changes in stats like HP and MP as an exchange of numbers—a very digital-feeling combat system. For *Red* and *Green*, we wanted an analog feel, so we kept the numbers in check and chose to present things with lines like “It’s super effective!” and “It’s not very effective…” I think it was the accumulation of small touches like these that people came to appreciate as originality.
 @14
-One story from those days that has stayed with me is that whenever a Pokémon design was finished, it was posted up inside Game Freak and the staff held a popularity vote.
+One story from those days that has always stayed with me is that whenever a Pokémon design was finished, you posted it up inside Game Freak and held a staff popularity vote.
 @15
-We printed out the Pokémon pixel art, laid it all out side by side, and picked out the best designs. People voted by adding tally marks to the printouts. Several designs were dropped that way.
+We printed out the Pokémon pixel art, laid it all out side by side, and selected the strongest designs. People voted by writing tally marks onto the printouts. Several designs were cut that way.
 @16.caption
-Game Freak's in-house popularity poll (top three: Exeggutor with 23 votes, Chansey with 17, Clefairy with 14)
+Game Freak’s in-house popularity poll (top three: Exeggutor with 23 votes, Chansey with 17, and Clefairy with 14)
 @17
-The staff must have had all sorts of opinions. Did that lead to a richer variety of Pokémon?
+The staff must have had all sorts of opinions. Did that give the Pokémon a wider range of variety?
 @18
-It's less that the variety grew richer. What had been designed up to then was too varied, so we used the vote to narrow it down. We held the vote from the early to the middle stage of development, though, so not all 151 Pokémon were decided that way. Game Freak had no know-how at all for developing an RPG back then. We really were feeling our way forward.
+Rather than making the lineup more varied, what we had designed up to that point was actually too varied, so we used the vote to narrow it down. We held the vote from the early to middle stages of development, though, so not all 151 Pokémon were decided that way. Game Freak had no RPG development know-how at all back then. We really were feeling our way forward.
 @19
-In that vote, was there a Pokémon that struck you as getting surprisingly many votes?
+In that vote, was there a Pokémon that surprised you by getting more votes than you expected?
 @20
-As I said earlier, the basis for Pokémon was the kaiju type, represented by Rhydon. I thought, “This is what a standard Pokémon is.” But the ones with a bit more of a twist, the ones with something funny about them, like Exeggutor, drew more votes than I expected. It was a discovery: “So having a hook really does matter.” That said, I don't think it fully clicked for me at the time. I even thought, “Isn't it enough for the shape to be well put together?”
+As I mentioned earlier, the baseline for Pokémon was the kaiju type, represented by Rhydon. I thought, “This is what a standard Pokémon looks like.” Yet the ones with a bit of a twist—the quirky ones with something funny about them, like Exeggutor—drew more votes than I expected. It was a real discovery: “So having a clever hook really does matter.” Even so, I don’t think it fully sank in at the time. Part of me still thought, “Isn’t it enough for the shape to be well put together?”
 @21
-How did the cute Pokémon, such as Pikachu and Clefairy, come about?
+How did cute Pokémon such as Pikachu and Clefairy come about?
 @22
-When people think of kaiju, they generally picture the dinosaur type, with horns and spikes. But there is variety even among those: some are big, some are small. I think we came to realize that, beyond the kaiju type, we needed a range of personalities, Pokémon in categories such as cute or beautiful.
+When people think of kaiju, they generally picture dinosaur-like creatures with horns and spikes. Even within that, of course, there’s variety—some are big, some are small. Still, I think we came to realize that beyond the kaiju type, we needed a wider range of personalities: categories like cute or graceful Pokémon.
 
-The first one created to fill the cute slot was Clefairy. After that, when women joined what had been an all-male early development team, the cute slot filled out, Pikachu included. When the designers become more diverse, the characters become more diverse too. You could say the way we work today took its first form here.
+The first one created to fill the cute slot was Clefairy. After that, when women joined what had started as an all-male development team, the cute category really filled out, Pikachu included. As the designers themselves became more diverse, the characters became more diverse too. You could say the way we work today took its earliest shape right there.
 @23
-The “official artwork” used to introduce Pokémon in places like the online Pokédex and the official strategy guides, and printed in this book as well, is drawn by you, isn't it?
+The “official artwork” used to introduce Pokémon in places like the online Pokédex and official strategy guides—and printed in this book as well—was drawn by you, wasn’t it?
 @24
-From *Red* and *Green* through *X* and *Y*, I drew all of the official Pokémon artwork by myself. Once development on a title finished, I would normally move on to drawing the official artwork.
+From *Red* and *Green* through *X* and *Y*, I drew all of the official Pokémon artwork by myself. Once development on a title wrapped up, moving on to the official artwork became my regular routine.
 @25
-What does drawing the official artwork mean to you?
+What did drawing the official artwork mean to you?
 @26
-Video game development means being chased by deadlines. In the days when Pokémon were drawn as pixel art, especially, you couldn't depict the fine points, so quite often we hadn't settled the details, and the designs were finished to varying degrees. Turning a pixel-art Pokémon into official artwork means drawing it down to the details. So it was while drawing the official artwork that I completed each Pokémon's design.
+Game development always means racing against deadlines. Especially in the days when Pokémon were drawn in pixel art, you couldn’t depict fine details, so quite often those details hadn’t been settled yet, and the designs were at varying levels of completion. Turning a pixel-art Pokémon into official artwork meant drawing it all the way down to the fine points. In that sense, it was while drawing the official artwork that I truly finished each Pokémon’s design.
 
-The official artwork wasn't in the plan to begin with. *Red* and *Green* sold better than expected, so I ended up drawing it on short notice. I raised the resolution in my head as I drew official artwork for all 151 Pokémon, and that is where their designs were completed.
+The official artwork wasn’t even part of the original plan. *Red* and *Green* sold far better than expected, so I ended up drawing it on short notice. I raised the resolution in my head as I drew official artwork for all 151 Pokémon, and that’s where their designs reached completion.
 @27
-Even so, just imagining the work of drawing official artwork for 151 Pokémon is exhausting.
+Even so, just imagining the work of drawing official artwork for 151 Pokémon sounds exhausting.
 @28
-Drawing the official artwork was also a matter of taking Pokémon designed by many different people and unifying them in my drawing style. For Pokémon designed by other designers, I sometimes interviewed the person to confirm what they had intended, or worked from the rough they had drawn. Even so, I suspect my own interpretations and tastes come through.
+Drawing the official artwork was also a matter of taking Pokémon designed by many different people and unifying them in my own style. For Pokémon created by other designers, I would sometimes ask them what they had intended or work from their rough sketches. Even so, I suspect my own interpretations and tastes still came through.
 @29
-The official artwork was originally done in watercolor, wasn't it?
+The official artwork was originally painted in watercolor, wasn’t it?
 @30
 At first I colored it with color inks. The switch to digital painting came with *Ruby* and *Sapphire*.
 @31
 Are watercolor and digital painting really different to work in?
 @32
-They are. With watercolor you can't make a mistake. There's a lot of tension. When I switched to digital, some people did say, “The watercolors were better,” but the sheer volume made it hard to keep going that way.
+They are. With watercolor you can’t afford to make a mistake, so there’s a lot of tension. When I switched to digital, some people did say, “The watercolors were better,” but with the sheer volume of artwork, it was hard to keep going by hand.
 @33
-What it takes for a monster to be born as a “Pokémon,” and the hurdles it has to clear
+What It Takes for a Monster to Become a “Pokémon,” and the Hurdles It Has to Clear
 @34
-What standards does a monster have to meet, and what hurdles does it have to clear, to come into being not just as a monster but as a “Pokémon”?
+What standards does a monster have to meet—and what hurdles does it have to clear—to be born not just as a monster, but as a “Pokémon”?
 @35
-When we were developing *Red* and *Green*, I don't think I could put it into words the way I can now. So if you ask whether the first 151 were drawn with a tremendous amount of thought, surprisingly, not really. Part of me feels they turned out this way by chance.
+During the development of *Red* and *Green*, I don’t think I could have put it into words the way I can now. So if you ask whether the first 151 were drawn with tremendous deliberation, surprisingly, not really. Part of me feels they turned out the way they did almost by chance.
 
-In the games that followed, when we needed to add a great many more Pokémon, I began to think more deeply about “What kind of creature is a Pokémon?” All sorts of problems came up: “This one isn't very Pokémon-like,” or “It feels out of place when you mix it in with the earlier Pokémon.” After thinking hard about why that was, I gradually came to understand for myself what “Pokémon-ness” is, and what the conditions for being a Pokémon are.
+In the games that followed, when we had to add a great many more Pokémon, I began thinking much more deeply about what kind of creature a Pokémon really is. All sorts of issues came up—“This one doesn’t feel very Pokémon-like,” or “It looks out of place mixed in with the earlier ones.” After thinking hard about why, I gradually came to understand for myself what “Pokémon-ness” is, and what conditions a design has to meet to be a Pokémon.
 
-“Not too cute, not too scary” was a rule we set as a clear standard from the outset. Also, from the start of development on *Red* and *Green* we were determined not to make the kind of fantasy-style RPG that was popular at the time, so we avoided fantasy-like depictions. The sense that “Pokémon blend into a present-day landscape” was very important to us.
+“Not too cute, not too scary” was a clear rule we set from the very beginning. Also, right from the start of *Red* and *Green*, we were determined not to make the kind of fantasy RPG that was popular at the time, so we avoided fantasy-style depictions. The sense that Pokémon could blend into a modern-day landscape was very important to us.
 @36
-You often use the word *aikyō*, a likable charm, to describe what makes a Pokémon a Pokémon.
+You often use the word *aikyō*—a likable charm—to describe what makes a Pokémon a Pokémon.
 @37
-Pokémon always have some involvement with people, so I think they are creatures whose looks allow a relationship with people to form. They shouldn't look like enemies that reject humans. Even if one is eerie or frightening, there is something likable about it somewhere. That, I believe, is the most important characteristic of Pokémon, and something every Pokémon needs.
+Pokémon always have some connection with people, so I think their appearance needs to allow a relationship with humans to form. They shouldn’t look like hostile enemies that shut people out. Even if a Pokémon is eerie or frightening, there’s still something endearing about it somewhere. That, I believe, is the most important trait of Pokémon, and something every Pokémon needs.
 
-In the days of *Red* and *Green* this hadn't really clicked for me either. I began to notice it around *Gold* and *Silver*, and I have designed by that policy ever since.
+Back during *Red* and *Green*, this hadn’t really clicked for me either. I began noticing it around *Gold* and *Silver*, and I’ve designed by that principle ever since.
 
-When I talk about the charm of Pokémon, I sometimes use the freckles on Oshawott's cheeks as an example. When Oshawott's design was finished, many people around me said, “We'd like you to take the freckles off,” but I was firmly against it. Even if they got in the way of a straightforward cuteness, something in me judged that “it's better to have them.” I think that spirit is common to nearly every species of Pokémon.
+When I talk about the charm of Pokémon, I sometimes use the freckles on Oshawott’s cheeks as an example. When Oshawott’s design was finished, a lot of people around me said, “Could you take the freckles off?”—but I firmly refused. Even if they got in the way of a straightforward cuteness, I had a gut feeling they were better left on. I think that spirit runs through nearly every species of Pokémon.
 @38
-It was also a big surprise to see a plant become a monster, as with Venusaur.
+Seeing a plant turned into a monster, as with Venusaur, was also a big surprise at the time.
 @39
-With plant monsters, I think people tend to make a plant that has sprouted arms and legs. What's unusual about Venusaur is that the plant is attached to something that looks like an animal. I think that is what makes it approachable, and also what makes it original. There may not have been many designs like Venusaur at the time. In that sense, I feel Venusaur's design was an invention.
+With plant monsters, people usually make a plant that has sprouted arms and legs. What makes Venusaur unusual is that the plant grows on top of an animal-like body. I think that’s what gives it approachability as well as originality. There probably weren’t many designs like Venusaur back then. In that sense, I feel Venusaur’s design was a real invention.
 @40
-Building the laws of living things into how Pokémon live
+Building the Laws of Living Things into Pokémon Ecology
 @41
-How do you design the first three Pokémon, the ones that become your partner on the adventure, and what matters most to you?
+How do you go about designing the first three Pokémon—the ones that become your partner on the adventure—and what matters most to you?
 @42
-Bulbasaur, Charmander and Squirtle in *Red* and *Green* came about by chance. We didn't set out to assemble those three. Why the three of them made such a good balance was, again, something I couldn't put into words at the time.
+Bulbasaur, Charmander, and Squirtle in *Red* and *Green* came together by chance; we didn’t deliberately engineer that trio from the start. Why the three of them struck such a good balance was, again, something I couldn’t put into words at the time.
 
-When we were making *Gold* and *Silver*, we tried to include a Pokémon based on a bear among the first three, but it didn't feel right. I puzzled over it: “Why doesn't a bear work?” The conclusion I came to was that a child can't keep a bear. It isn't something close to a child's life. From that experience I arrived at an answer: “The first three Pokémon should be small animals that make you want to hide them in your desk drawer and look after them.” I've used that as a pillar ever since. Of course, plenty of Pokémon fall outside it, so it doesn't always have to be that way, but it is definitely at the core of how we think.
+When we were making *Gold* and *Silver*, we tried putting a bear-inspired Pokémon among the first three, and it just didn’t feel right. I puzzled over why a bear didn’t work. The conclusion I reached was that a child can’t keep a bear—it isn’t close to a child’s everyday life. From that experience, I arrived at an answer: “The first three Pokémon should be small animals that make you want to hide them in your desk drawer and look after them.” I’ve used that as a pillar ever since. Plenty of Pokémon fall outside it, of course, so it isn’t a rigid rule, but it definitely sits at the core of our thinking.
 @42.pull
 The first three Pokémon should be small animals that make you want to hide them in your desk drawer and look after them.
 @43
 When you develop a new entry in the *Pokémon* series, do you begin with the designs of the first three?
 @44
-We almost never start by designing the first three. Designing them is really hard. We know it will take time, so we work on them in parallel with the other Pokémon, and even then they need a considerable amount of time. As we work, the idea that “the three line up as one set” is very important. We make fine adjustments to all sorts of elements: their sizes, body colors, balance, how they relate to one another.
+We almost never start with the first three. Designing them is genuinely hard. Since we know it will take time, we work on them in parallel with the other Pokémon, and even then they demand a considerable amount of time. As we work, treating the three as a single set lined up side by side is very important. We fine-tune all sorts of details: their sizes, colors, balance, and how they relate to one another.
 @45
-When a Pokémon evolves, the result makes a big impact on the player. What matters to you when designing what a Pokémon looks like after it evolves?
+When a Pokémon evolves, it leaves a big impression on the player. What matters to you when designing what a Pokémon looks like after it evolves?
 @46
-What matters in evolution is “the joy and surprise of the moment it evolves.” Being happy that you've become stronger is basic to RPGs, so you want the appearance to match. Simply growing larger in the expected way isn't quite enough. It's good if some happy surprise comes on top of that.
+What matters most in evolution is the joy and surprise of the moment it happens. Being happy that you’ve grown stronger is fundamental to RPGs, so you want the appearance to match. Simply growing larger in an expected way isn’t quite enough—it’s much better if there’s a pleasant surprise on top of that.
 
-Anyone who has kept a pet will have felt all kinds of things as it grew and changed: happy, startled, and sometimes, “Oh, it isn't so cute anymore...” I hope we can call up precious feelings like those.
+Anyone who has kept a pet knows all the feelings that come as it grows and changes: happy, startled, and sometimes even, “Oh, it isn’t so cute anymore…” I hope we can evoke those kinds of precious feelings.
 @47
-Some Pokémon gain strength and toughness when they evolve but lose their cuteness. I sense the laws of living things in that.
+Some Pokémon gain strength and toughness when they evolve, at the cost of their cuteness. There’s a sense of the laws of living things in that.
 @48
-I think that's what makes them feel like living creatures. Growing up is something to be happy about, and also a little sad. It's the same with people. You were so cute as a child, and then as a young adult you grow a beard, and in middle age your belly sticks out. By building that feeling into how we depict them, I hope we can make Pokémon seem more like living things.
+I think that’s what makes them feel like real creatures. Growing up is something to be happy about, and a little bittersweet too. It’s the same with people: you’re adorable as a child, then as a young adult you grow a beard, and in middle age your belly starts sticking out. By weaving that feeling into how we depict them, I hope we can make Pokémon feel more alive.
 @49
-When you design a Pokémon that evolves, do you work in order from its first form, or work backward from its evolved form?
+When you design a Pokémon that evolves, do you work forward from its first stage, or work backward from its evolved form?
 @50
-Both. Either way, unless you have an image of the final form, you can't fully settle the first one. I think the first and last forms need to have something in common somewhere, or parts that influence each other. We reason out the first and last forms, and for the stage in between there's an element of “feel free to design it however you like.” That said, we more often start drawing from the first form. I'd say the reverse doesn't happen that much.
+Both. Either way, unless you have an image of the final form, you can’t fully settle the first one. I think the first and final forms need something in common, or elements that influence each other. We work out the first and final forms logically, while the middle stage leaves room to say, “Feel free to design it however you like.” That said, we more often start drawing from the first stage; working backward doesn’t happen quite as much.
 @51
-Personally, I like the middle-stage Pokémon. I'm drawn to that balanced mix of cute and cool.
+Personally, I love middle-stage Pokémon. I’m drawn to that balanced mix of cute and cool.
 @52
-I'm grateful that you see them that way, because sometimes I catch myself thinking that middle-stage Pokémon might “lack presence” (laughs). Many of them are designs we could work on freely, so it makes me very happy to hear that.
+I’m glad you see them that way, because I sometimes worry that middle-stage Pokémon might lack presence (laughs). Many of them are designs we were able to work on freely, so it makes me really happy to hear that.
 @53
-Is your mindset different when you design the Legendary Pokémon that appear on the packaging of each title?
+Is your mindset different when you design the Legendary Pokémon that appear on each game’s box art?
 @54
-With Legendary Pokémon, the scale of the story and the role they play in the setting grew larger, and in some respects charm alone was no longer enough. The charm is still in there, but how much coolness, how much edge, will players accept? We've kept thinking about that balance with every game we develop, so I'd say it has changed compared with the beginning. Even so, I do try to take care never to make them completely frightening.
+With Legendary Pokémon, the scale of the story and their role in the lore grew larger, so in some respects charm alone was no longer enough. The charm is still in there, of course, but how much coolness and edge will players accept? We’ve kept weighing that balance with every title we develop, so I’d say it has evolved compared with the early days. Even so, I always try to make sure they never become purely frightening.
 @55
 When you hit a wall designing a Pokémon, how do you break through it?
 @56
-I do something other than designing. And asking people for their impressions really does give me hints, very often. I explain, “This is what I meant it to be,” and if someone says, “No, it didn't look that way to me,” I think, “Then let me work on it until it does,” and repeat the trial and error. When you work alone your view inevitably narrows, so other people's opinions are very important.
+I do something unrelated to design. And asking other people for their impressions really does give me hints, very often. I’ll explain, “This is what I meant it to look like,” and if someone says, “No, it didn’t read that way to me,” I think, “All right, let me rework it until it does,” and keep iterating. When you work alone your perspective inevitably narrows, so other people’s opinions are vital.
 @57
-Looking back at Pokémon design, from Pokémon Red and Green to Pokémon Ruby and Sapphire
+Looking Back at Pokémon Design: From Pokémon Red and Green to Pokémon Ruby and Sapphire
 @58
-Is there a theme running through the Pokémon that appear in *Red* and *Green*?
+Is there an overarching theme running through the Pokémon of *Red* and *Green*?
 @59
-Apart from “we prepared 151 monsters that are likable and suit the world,” there's no consistent theme to the Pokémon of *Red* and *Green*. We began thinking about themes in the games that came after.
+Apart from preparing 151 likable monsters that fit the world, there wasn’t a single unifying theme to the Pokémon of *Red* and *Green*. Thinking in terms of themes came with the titles that followed.
 @60
-When it comes to “the original 151 Pokémon,” there are still a great many people who can name every one of them, and they remain very popular, merchandise included.
+When it comes to the original 151 Pokémon, a great many people can still name every single one of them, and they remain hugely popular, merchandise included.
 @61
-That's how it is with a first work, isn't it? I think the Pokémon of *Red* and *Green* are filled with a pure feeling and momentum: “We're going to create new monsters nobody has ever seen.” After that, the feeling that “we have to live up to the fans' expectations” grew as well. The desire to create something new was probably at its purest in *Red* and *Green*, and that may be the very reason they continue to be loved.
+That’s how a first work tends to be, isn’t it? I think the Pokémon of *Red* and *Green* are full of a pure feeling and momentum: “We’re going to create new monsters nobody has ever seen.” After that, the sense that “we have to live up to the fans’ expectations” grew stronger too. That pure desire to create something new was probably at its peak in *Red* and *Green*, and that may be exactly why they’re still loved today.
 @62
-Which Pokémon gave you the sense that “this is what a Pokémon is,” or “we've created a creature that has never existed before”?
+Which Pokémon gave you the clearest sense that “this is what a Pokémon is,” or “we’ve created a creature unlike anything before”?
 @63
-Partway through development of *Red* and *Green*, the capacity of the game increased and we were able to include many more Pokémon. That was when the director, Satoshi Tajiri, wrote out texts saying “I'd like a Pokémon like this” and handed them to us. They were short passages, like Pokédex entries. Pokémon design had been led mainly by the designers until then, but there came to be more cases where the director took the lead. Magnemite and Magneton were born out of that back-and-forth. I had a real sense that “we've made something interesting.”
+Partway through development on *Red* and *Green*, the cartridge capacity increased and we could include many more Pokémon. That was when our director, Satoshi Tajiri, wrote up short descriptions—almost like Pokédex entries—saying, “I’d like a Pokémon like this,” and handed them over to us. Up until then Pokémon design had been led mostly by the designers, but from that point on there were more cases where the director took the lead. Magnemite and Magneton came out of that back-and-forth, and I had a real sense that we’d made something genuinely interesting.
 @64
-They're based on magnets, after all.
+They’re based on magnets, after all.
 @65
-I don't think the idea of a creature based on a magnet would ever have come from a designer.
+I don’t think the idea of a living creature based on a magnet would ever have come from a designer.
 @66
-Of the 151 in *Red* and *Green*, which Pokémon are you especially attached to?
+Of the 151 Pokémon in *Red* and *Green*, which ones are you especially attached to?
 @67
-When people ask me, “Which Pokémon do you like?” I answer Gengar. Its shape is simple, but its grin is its trademark, and I think it's a Pokémon with an interesting expression.
+When people ask me which Pokémon I like best, I answer Gengar. Its shape is simple, yet that grin is its trademark—I think it has a really fun expression.
 
-I like Ditto, too. I don't think there's another design that simple. An outline, two eyes and a mouth. Counted in strokes, you can draw it in four (laughs). You draw the eyes and mouth inside a round outline and distort the outline, that's all. That merely distorting an outline is enough for it to work as a design strikes me as the ultimate in expression. I think you can get the Pokémon Ditto just by bending an outline because the possibilities of expression, and what is fundamentally interesting about design, are right there in it.
+I like Ditto, too. I don’t think there’s another design quite that simple: an outline, two eyes, and a mouth. Counted in strokes, you can draw it in four (laughs). You put the eyes and mouth inside a round outline and bend the outline—that’s all. The fact that simply distorting an outline is enough to make a design work strikes me as the ultimate form of expression. You can create a Pokémon like Ditto just by warping an outline because the possibilities of expression, and what’s fundamentally fascinating about design, are right there in it.
 @67.pull
-That merely distorting an outline is enough for it to work as a design strikes me as the ultimate in expression.
+The fact that simply distorting an outline is enough to make a design work strikes me as the ultimate form of expression.
 @68
-Please tell us about the theme behind the Pokémon designs in *Gold* and *Silver*.
+Could you tell us about the theme behind the Pokémon designs in *Gold* and *Silver*?
 @69
-The theme of *Gold* and *Silver* was “the ideal sequel.” In the days of *Red*, *Green*, *Blue* and *Yellow* there was a huge Pokémon boom, and expectations for the sequel, *Gold* and *Silver*, were enormous. I felt strongly that I wanted to live up to them properly.
+The theme of *Gold* and *Silver* was “the ideal sequel.” During the era of *Red*, *Green*, *Blue*, and *Yellow*, there was an enormous Pokémon boom, and expectations for the sequel, *Gold* and *Silver*, were sky-high. I felt strongly that I wanted to live up to them properly.
 
-We hadn't been able to fix all of the pixel art in *Red* and *Green*, so for *Gold* and *Silver* we redid every bit of it. I also adjusted the pixel art drawn by the other designers myself to give everything a consistent look. We made the map graphics more lavish, too, and a lot of other things besides.
+We hadn’t been able to polish all of the pixel art in *Red* and *Green*, so for *Gold* and *Silver* we redrew every single sprite from scratch. I also went over the pixel art made by other designers myself to give everything a unified look. We made the map graphics richer too—we did quite a lot.
 @70
-Pokémon that hatch from Eggs, such as Pichu and Cleffa, became very popular.
+Pokémon that hatch from Eggs, like Pichu and Cleffa, became very popular.
 @71
-That came from giving direct expression to what people hope for in a sequel. We were answering the wish “I'd like to see new variations on Pokémon.” The grown-up versions of the characters were well received, too. In that sense, I think it was a really straightforward way of making a sequel.
+That came from answering what people hope for in a sequel directly—responding to the wish to see new variations on familiar Pokémon. Seeing returning characters grown up was well received, too. In that sense, I think it was a very straightforward way to build a sequel.
 @72
 Of the Pokémon that debuted in *Gold* and *Silver*, which are you especially attached to?
 @73
-Lugia, I suppose. Lugia was designed for the film *Pokémon: The Movie 2000*, so it's also memorable in that I designed it while the movie was being produced.
+Lugia, I’d say. Lugia was designed for the film *Pokémon: The Movie 2000*, so it’s memorable to me in part because I designed it alongside the movie’s production.
 @74
-Lugia's design has an appealing simplicity.
+Lugia’s design has an appealing simplicity.
 @75
-Lugia was supposed to live underwater, so I gave it a simple, dolphin-like feel. The aim was a shape that reduces water resistance. It's also a counter to the dragons that appear in fantasy-style RPGs. With its rounded form, I wanted to propose, “How about a variation like this?”
+Lugia was meant to live underwater, so I gave it a streamlined, dolphin-like feel aimed at reducing water resistance. It was also a counter to the traditional dragons in fantasy RPGs. With its smooth, rounded silhouette, I wanted to ask: “How about a take like this?”
 @76
-Personally, I love the designs of Raikou, Entei and Suicune. They're cool, and there's something pleasantly strange about them.
+Personally, I love the designs of Raikou, Entei, and Suicune. They’re cool, with a pleasingly unusual edge to them.
 @77
-For those three, I asked Muneo Saito, a manga artist I know, to do the designs. It was the first time we had asked someone outside Game Freak to design for us. Looking back, it may have been because I felt we were short on variety. I wanted to bring in a different flavor. I think the result was some very cool, emblematic Pokémon.
+For those three, I asked Muneo Saito, a manga artist I know, to handle the designs. It was the first time we had asked someone outside Game Freak to design Pokémon for us. Looking back, I think I felt we were short on variety and wanted to bring in a different flavor. The result was some very cool, iconic Pokémon.
 @78
 What theme did you have in mind when creating the Pokémon for *Ruby* and *Sapphire*?
 @79
-We developed *Ruby* and *Sapphire* with the mindset of a reboot. The explosion in popularity from *Red* and *Green* through *Gold* and *Silver* had been so great that, in the drop that followed, there were times it felt as if the boom was over. When that happens, a feeling of being in a rut sets in... That's exactly why we were so conscious of breaking out of it.
+We developed *Ruby* and *Sapphire* with the mindset of a reboot. The boom from *Red* and *Green* through *Gold* and *Silver* had been so huge that when things cooled down afterward, it sometimes felt as if the craze were over. When that happens, a sense of being in a rut creeps in… That’s precisely why we were so determined to break out of it.
 
-The hardware had changed to the Game Boy Advance, with higher resolution and more colors on screen, so it became possible to design colorful Pokémon with fine detail. But whether using lots of colors for the sake of it, or piling on fine detail, is Pokémon-like is a separate question, so we exercised restraint there even though the hardware was more powerful. I meant for us to make something the fans would feel was new. New designers had joined as well, so I think the feel of the Pokémon changed quite a bit.
+The hardware had moved to the Game Boy Advance, bringing higher resolution and more colors on screen, so it became possible to design colorful Pokémon with intricate detail. Still, whether piling on colors and fine details actually feels Pokémon-like is a separate question, so we exercised restraint even with the stronger hardware. I wanted to make something fans would feel was genuinely fresh. New designers had joined by then as well, so I think the overall feel of the Pokémon shifted quite a bit.
 @80
-Which of the Pokémon that appeared in *Ruby* and *Sapphire* are you attached to?
+Which Pokémon from *Ruby* and *Sapphire* are you especially attached to?
 @81
-Let me think, there are so many... I'd say Groudon and Kyogre stepped a little outside the bounds of what Pokémon had been until then. They're Pokémon, and yet they have an unapproachable air. The story called for it, so I did agonize over it, but I designed them thinking, “This is cool in its own way.”
+Let me think—there are so many… I’d say Groudon and Kyogre stepped a little outside the bounds of what Pokémon had been until then. They’re Pokémon, yet they carry an unapproachable aura. The story called for it, so I agonized over them, but I designed them thinking, “This is cool in its own way.”
 
-I felt good about the designs, but I remember sending them out into the world worried about whether the fans would accept them. There was in fact a harsh reaction, “These aren't Pokémon,” and on the other hand there was praise: “They're cool.” I could understand both opinions. In the end, I think Groudon and Kyogre helped widen the range of Pokémon design from then on.
+I felt good about the designs, yet I remember sending them out into the world worried about whether fans would accept them. Sure enough, there were harsh reactions saying, “These aren’t Pokémon,” alongside praise saying, “They’re cool.” I could understand both views. Ultimately, I think Groudon and Kyogre helped widen the range of Pokémon design from then on.
 @82
-What makes pixel-art Pokémon appealing, and what to look for in them
+The Appeal of Pixel-Art Pokémon, and What to Look For
 @83
-This volume, BOOK 1, includes a great deal of pixel art of Pokémon, characters and field maps. Please tell us what is appealing about pixel art.
+This volume, Book 1, includes a great deal of pixel art of Pokémon, human characters, and field maps. What makes pixel art appealing to you?
 @84
-Characters in older video games were mainly expressed as collections of pixels, little square dots. Meanwhile, the characters on the packaging and in the manual would be illustrations, so there was a visual gap even for the same character. And yet fans could recognize them as the same thing, I think because they were filling in the rest in their heads. I think that's one of the fun things about pixel art.
+Characters in older video games were mostly represented as clusters of pixels—tiny square dots. Meanwhile, the characters on the box art and in the manual were full illustrations, creating a visual gap for the very same character. Yet fans still recognized them as the same creature because they filled in the rest in their imaginations. I think that’s one of the joys of pixel art.
 @85
-What should we look for when looking at pixel art?
+What should readers look for when viewing pixel art?
 @86
-Pixels are square, so they're good at straight lines. The interest lies in drawing curves, which they're supposed to be bad at. Drawing a curve in pixels is asking too much to begin with, so what's interesting is how skillfully it's done, and whether it comes across without looking off. Personally, I think that's the way to appreciate pixel art on a technical level.
+Because pixels are square, they’re naturally good at straight lines. What’s interesting is drawing curves—the very thing they’re supposed to be bad at. Trying to draw a curve with square pixels is a stretch to begin with, so the fun is seeing how skillfully it’s pulled off and whether it reads smoothly without looking awkward. Personally, I think that’s the way to appreciate pixel art on a technical level.
 @87
-I've heard that during the development of *Red* and *Green* you didn't draw model sheets or sketches of the Pokémon, but drew the pixel art directly on the development hardware. What was the reason for working that way?
+I’ve heard that during the development of *Red* and *Green*, you didn’t draw model sheets or sketches of the Pokémon, and instead drew the pixel art directly on the development hardware. Why did you work that way?
 @88
-Simply because it's fast (laughs). When you want to change something, you can fix it on the spot. Even if you design a Pokémon as a drawing, there's no point if it can't be reproduced in pixels. Drawing it as pixel art from the start let me get straight to what I wanted to express.
+Simply because it was fast (laughs). Whenever you wanted to change something, you could fix it on the spot. Even if you designed a Pokémon as a drawing, there was no point if it couldn’t be reproduced in pixels. Drawing in pixel art from the start let me get straight to what I wanted to express.
 @89
-Up to which title did you draw pixel art yourself?
+Up through which title did you draw pixel art yourself?
 @90
-I drew a considerable amount of pixel art myself up to *Pokémon Platinum*. I really loved pixel art.
+I drew a considerable amount of pixel art myself up through *Pokémon Platinum*. I really loved pixel art.
 @91
 When did you begin drawing model sheets for the Pokémon?
 @92
-We began making model sheets from *Ruby* and *Sapphire* onward. A big factor was that the animation production side was asking us for the details of the characters more and more often. You can't make an anime with nothing but rough pixel art and an illustration showing a single side for reference. In the end, drawings that explained the details became necessary...
+We started creating model sheets from *Ruby* and *Sapphire* onward. A major reason was that the anime production team was asking us for character details more and more often. You can’t animate a character using only rough pixel art and a single-angle illustration as reference, so drawings that clearly explained the details became necessary…
 
-Also, the reason we could enter pixel art directly on the development hardware was that the people doing the pixels were the same people doing the designs. As the staff grows and the work is divided up, a settled design can no longer be shared that way, and that causes problems. If you think about production with a large team, it's just the natural way to work. Or you could say that “the development environment for the *Pokémon* series had matured.”
+Also, the only reason we had been able to enter pixel art straight into the development hardware was that the people drawing the pixel art were the same ones designing the Pokémon. Once the staff grows and the work is divided up, you can no longer share finalized designs that way, which causes problems. For a large production team, making model sheets is simply the natural way to work—or you could say the development environment for the *Pokémon* series had matured.
 @93
-[Continued in BOOK 2: Ken Sugimori and Yusuke Ohmura, Vol. 2 →](/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/?lang=en)
+[Continued in Book 2: Ken Sugimori and Yusuke Ohmura on the Evolution of Pokémon Design →](/访谈翻译/开发者访谈/scan-pokemon-30th-artbook-vol2-sugimori-omura/?lang=en)

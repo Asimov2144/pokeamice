@@ -1,7 +1,7 @@
 ---
 layout: interview-editorial
 title: Fami通.com 2023：《宝可梦 feat. 初音未来 Project VOLTAGE》企划团队专访（上）——的场昴树 × 佐佐木涉谈 18 属性企划、虚拟歌姬与跨界音乐
-title_en: 'Famitsu 2023: Pokemon x Hatsune Miku Project VOLTAGE Interview — Takaki Matoba & Wataru Sasaki on 18 Types/Songs and Music Philosophy'
+title_en: 'Famitsu 2023: Pokémon × Hatsune Miku Project VOLTAGE — Takaki Matoba and Wataru Sasaki on the 18 Types and Music Philosophy'
 display_title: 《Project VOLTAGE》企划团队专访（上）
 dek: 株式会社宝可梦的场昴树与 Crypton 佐佐木涉详解 18 属性联动立项始末、大葱鸭与美洛耶塔选角思路及 DECO*27 先发曲幕后。
 date: 2023-12-26 12:00:00 +0900
