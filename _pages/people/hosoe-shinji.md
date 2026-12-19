@@ -8,8 +8,8 @@ aliases:
 - Shinji Hosoe
 - ほそえ しんじ
 - 细江慎治
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/hosoe-shinji.jpg
+avatar_source: 細江慎治 工作室肖像（经 VGMPF）
 search: false
 sitemap: true
 ---

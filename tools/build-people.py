@@ -802,6 +802,22 @@ PORTRAITS = [
     dict(name="高木公知", main=True, box=(526, 103, 139, 139), src="https://images.ctfassets.net/3dzkj99ngmi9/5vcE18IIThcffxRNxXvLM8/4239a0677e0d25e4943835dd13e6f413/kiminori_takaki.jpg?w=1200", source="invisible designs lab. 官网成员页 高木公知"),
     dict(name="米田望", main=True, box=(498, 84, 138, 138), src="https://images.ctfassets.net/3dzkj99ngmi9/2nSOrc3wWS74ZHBeANyj2E/c65b0572c4939a171ce56d29d9e71c50/nozomu_yoneda.jpg?w=1200", source="invisible designs lab. 官网成员页 米田望"),
     dict(name="畠山洋一郎", main=True, box=(600, 200, 135, 135), src="https://images.ctfassets.net/3dzkj99ngmi9/30aoPvZKrPErqnsXNZn8v0/34c0df95257b0543ea805c31658560d0/20240624-DSC_1487-Edit-2_small.jpg?w=1200", source="invisible designs lab. 官网成员页 畠山洋一郎"),
+    # 2026-12-20: 作曲家肖像补齐（13 位已建人物页作曲家，来源均经身份与视觉双核验）
+    dict(name="橘田拓人", year=2009, main=True, box=(60, 20, 125, 125), src="bulba:File:Takuto Kitsuta.png", source="《心金·魂银》Super Music Collection 附册（经 Bulbagarden Archives）"),
+    dict(name="前馬宏充", main=True, src="bulba:File:Hiromitsu Maeba.png", source="Bulbagarden Archives（File:Hiromitsu Maeba.png）"),
+    dict(name="青木森一", year=1999, main=False, box=(165, 960, 108, 108), src="https://gallery.pokeamice.com/scan-archive/gs-guidebook-1999-staff-zukan-journal/pages/p199_staff_zukan_part2.jpg", source="《金·银 任天堂官方攻略本》1999 制作人员图鉴 FILE No.014 青木森一", post="1999-12-01-scan-gs-guidebook-1999-staff-zukan-journal"),
+    dict(name="青木森一", main=True, src="bulba:File:Morikazu Aoki.png", source="Bulbagarden Archives（File:Morikazu Aoki.png）"),
+    dict(name="黑田英明", main=True, box=(368, 52, 95, 95), src="https://www.hideakikuroda.net/wp/wp-content/themes/hk_wp32/img/about_photo.png", source="黑田英明官网（hideakikuroda.net）个人照片"),
+    dict(name="Toby Fox", year=2016, main=True, src="commons:File:Toby Fox 2016 1 (cropped).png"),
+    dict(name="Toby Fox", year=2017, main=False, src="commons:File:Toby Fox 2017 (cropped 3).jpg"),
+    dict(name="大賀智章", main=True, src="bulba:File:Tomoaki Oga.png", source="Bulbagarden Archives（File:Tomoaki Oga.png）"),
+    dict(name="谷口輝雄", year=2021, main=True, src="https://www.vgmpf.com/Wiki/images/d/da/Teruo_Taniguchi_-_01.jpg", source="SuperSweep 谷口輝雄肖像（经 VGMPF / K-ble Jungle 2021 访谈）"),
+    dict(name="Yuri Habuka", year=2024, main=True, src="https://www.current-tokyo.net/wp-content/uploads/2024/09/yuri_habuka.jpg", source="カレント（Current Inc.）官网 羽深由理官方档案照"),
+    dict(name="Rei Murayama", year=2022, main=True, box=(165, 15, 160, 160), src="bulba:File:Rei Murayama.png", source="GAME FREAK 採用 社員インタビュー（2022，经 Bulbagarden Archives）"),
+    dict(name="佐宗綾子", year=2021, main=True, src="https://www.kblejungle.com/wp-content/uploads/2021/06/Ayako-Saso-SuperSweep-Giappone-thegem-blog-default.jpg", source="K-ble Jungle 2021-06 SuperSweep 专访 佐宗綾子"),
+    dict(name="Carlos Eiene", year=2025, main=True, src="bulba:File:Carlos Eiene 2025.jpg", source="Carlos Eiene（insaneintherainmusic）2025 自拍公告照（经 Bulbagarden Archives）"),
+    dict(name="細江慎治", main=True, src="https://www.vgmpf.com/Wiki/images/1/15/Shinji_Hosoe_-_1.jpg", source="細江慎治 工作室肖像（经 VGMPF）"),
+    dict(name="江口孝宏", year=2021, main=True, box=(220, 75, 275, 275), src="https://www.kblejungle.com/wp-content/uploads/2021/06/Takahiro-Eguchi-Super-Sweep.jpg", source="K-ble Jungle 2021-06 SuperSweep 专访 江口孝宏"),
 ]
 
 

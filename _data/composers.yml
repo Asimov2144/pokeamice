@@ -185,6 +185,7 @@ composers:
   ja: 増田順一
   person: masuda-junichi
   avatar: /assets/img/people/masuda-junichi.jpg
+  avatar_source: Nintendo DREAM 2011年4月号 P.80
   tier: A
   n: 19
   first: 1996
@@ -332,6 +333,7 @@ composers:
   ja: 一之瀬剛
   person: ichinose-go
   avatar: /assets/img/people/ichinose-go.jpg
+  avatar_source: Nintendo DREAM 2012年9月号 P.13
   tier: A
   n: 15
   first: 1999
@@ -452,6 +454,7 @@ composers:
   ja: 佐藤仁美
   person: sato-hitomi
   avatar: /assets/img/people/sato-hitomi.jpg
+  avatar_source: Nintendo DREAM 2012年9月号 P.13
   tier: A
   n: 12
   first: 2004
@@ -563,6 +566,7 @@ composers:
   ja: 景山将太
   person: kageyama-shota
   avatar: /assets/img/people/kageyama-shota.jpg
+  avatar_source: Nintendo DREAM 2011年1月号 P.18
   tier: A
   n: 11
   first: 2009
@@ -647,6 +651,7 @@ composers:
   ja: 足立美奈子
   person: adachi-minako
   avatar: /assets/img/people/adachi-minako.jpg
+  avatar_source: Bulbapedia File:Minako_Adachi.png
   tier: A
   n: 8
   first: 2010
@@ -712,6 +717,8 @@ composers:
     core: false
   ja: 橘田拓人
   person: kitsuta-takuto
+  avatar: /assets/img/people/kitsuta-takuto.jpg
+  avatar_source: 《心金·魂银》Super Music Collection 附册（经 Bulbagarden Archives）
   tier: A
   n: 6
   first: 2009
@@ -768,6 +775,7 @@ composers:
     core: false
   person: tawada-tsukasa
   avatar: /assets/img/people/tawada-tsukasa.jpg
+  avatar_source: Couch Co-op with Dr. Pez 2026-09-21 · 图注「Tawada in front of a poster for Pokemon XD」
   tier: A
   n: 5
   first: 2003
@@ -822,6 +830,8 @@ composers:
     role: Music Arrangement & Composition
     gen: 99
     core: false
+  avatar: /assets/img/composers/ito-keisuke.jpg
+  avatar_source: ノイジークローク（noisycroak）官方成员照（经 Bulbagarden Archives）
   tier: A
   n: 5
   first: 2007
@@ -867,6 +877,8 @@ composers:
     role: Original Music Composition
     gen: 99
     core: false
+  avatar: /assets/img/composers/arata-iyoshi.jpg
+  avatar_source: 飯吉新 工作室肖像（经 RemyWiki）
   tier: A
   n: 4
   first: 2005
@@ -913,6 +925,8 @@ composers:
     gen: 9
     core: true
   person: maeba-hiromitsu
+  avatar: /assets/img/people/maeba-hiromitsu.jpg
+  avatar_source: Bulbagarden Archives（File:Hiromitsu Maeba.png）
   tier: A
   n: 4
   first: 2022
@@ -950,6 +964,8 @@ composers:
     gen: 3
     core: true
   ja: 峰岸透 / 永田権太
+  avatar: /assets/img/composers/kenta-nagata.jpg
+  avatar_source: 任天堂「社長が訊く『マリオカート7』社内スタッフ篇」永田権太
   tier: A
   n: 3
   first: 1998
@@ -988,6 +1004,8 @@ composers:
     core: true
   ja: 青木森一
   person: aoki-morikazu
+  avatar: /assets/img/people/aoki-morikazu.jpg
+  avatar_source: Bulbagarden Archives（File:Morikazu Aoki.png）
   tier: A
   n: 3
   first: 2000
@@ -1124,6 +1142,8 @@ composers:
     gen: 99
     core: false
   ja: 嶋倉一朗
+  avatar: /assets/img/composers/ichiro-shimakura.jpg
+  avatar_source: 嶋倉一朗 官方肖像（经 Super Mario Wiki）
   tier: A
   n: 2
   first: 1998
@@ -1152,6 +1172,8 @@ composers:
     gen: 99
     core: false
   ja: 若井淑
+  avatar: /assets/img/composers/hajime-wakai.jpg
+  avatar_source: 若井淑 访谈肖像（经 VGMPF）
   tier: A
   n: 2
   first: 1999
@@ -1206,6 +1228,8 @@ composers:
     role: Composition & SE
     gen: 99
     core: false
+  avatar: /assets/img/composers/hideki-sakamoto.jpg
+  avatar_source: ノイジークローク（noisycroak）官网成员页 坂本英城
   tier: A
   n: 2
   first: 2007
@@ -1316,6 +1340,8 @@ composers:
     core: true
   ja: 黒田英明
   person: kuroda-hideaki
+  avatar: /assets/img/people/kuroda-hideaki.jpg
+  avatar_source: 黑田英明官网（hideakikuroda.net）个人照片
   tier: A
   n: 2
   first: 2014
@@ -1370,6 +1396,8 @@ composers:
     role: Music Compose
     gen: 99
     core: false
+  avatar: /assets/img/composers/hamamoto-rio.jpg
+  avatar_source: 4Gamer.net 2019-07-31《DAEMON X MACHINA》BNS 音乐团队专访 濱本理央
   tier: A
   n: 2
   first: 2015
@@ -1424,6 +1452,8 @@ composers:
     role: Music Compose
     gen: 99
     core: false
+  avatar: /assets/img/composers/inoe-taku.jpg
+  avatar_source: 音楽ナタリー 2021-07 TAKU INOUE 专访肖像
   tier: A
   n: 2
   first: 2015
@@ -1506,6 +1536,8 @@ composers:
     gen: 9
     core: true
   person: fox-toby
+  avatar: /assets/img/people/fox-toby.jpg
+  avatar_source: Wikimedia Commons File:Toby Fox 2016 1 (cropped).png · Stephen Georg · CC BY-SA 4.0
   tier: A
   n: 2
   first: 2022
@@ -1525,6 +1557,8 @@ composers:
     gen: 99
     core: false
   ja: ひきのみつひろ / 疋野光啓
+  avatar: /assets/img/composers/hikino-mitsuhiro.jpg
+  avatar_source: 疋野光啓 访谈肖像（经 VGMPF）
   tier: A
   n: 1
   first: 1998
@@ -1543,6 +1577,8 @@ composers:
     role: Sound Composer
     gen: 99
     core: false
+  avatar: /assets/img/composers/toshiyuki-ueno.jpg
+  avatar_source: 上野利幸 个人肖像（经 VGMPF）
   tier: A
   n: 1
   first: 1999
@@ -1561,6 +1597,8 @@ composers:
     role: Original Musical Score
     gen: 99
     core: false
+  avatar: /assets/img/composers/brian-steckler.jpg
+  avatar_source: Wikimedia Commons · Kevin Payravi · CC BY-SA 4.0（WikiPortraits Studio at Sundance 2025）
   tier: A
   n: 1
   first: 2000
@@ -1579,6 +1617,8 @@ composers:
     role: Music Producer
     gen: 99
     core: false
+  avatar: /assets/img/composers/jon-loeffler.jpg
+  avatar_source: Bulbagarden Archives（File:John Loeffler.jpg）
   tier: A
   n: 1
   first: 2000
@@ -1633,6 +1673,8 @@ composers:
     role: Original Musical Score
     gen: 99
     core: false
+  avatar: /assets/img/composers/lawrence-schwedler.jpg
+  avatar_source: Lawrence Schwedler 官方肖像（经 VGMPF）
   tier: A
   n: 1
   first: 2000
@@ -1705,6 +1747,8 @@ composers:
     role: Original Musical Score
     gen: 99
     core: false
+  avatar: /assets/img/composers/jason-neil.jpg
+  avatar_source: Wikimedia Commons · Raph_PH · CC BY 2.0（Roxy Music, The O2, 2022）
   tier: A
   n: 1
   first: 2000
@@ -1723,6 +1767,8 @@ composers:
     role: Original Musical Score
     gen: 99
     core: false
+  avatar: /assets/img/composers/ralph-schuckechit.jpg
+  avatar_source: Wikimedia Commons · Michael Borkson · CC BY 2.0（Utopia, Boston, 2011）
   tier: A
   n: 1
   first: 2000
@@ -1762,6 +1808,7 @@ composers:
   ja: 田中宏和
   person: tanaka-hirokazu
   avatar: /assets/img/people/tanaka-hirokazu.jpg
+  avatar_source: Creatures 公司史特别访谈 2021：田中宏和（代表取締役会長／社長）
   tier: A
   n: 1
   first: 2003
@@ -1834,6 +1881,8 @@ composers:
     role: Music
     gen: 99
     core: false
+  avatar: /assets/img/composers/david-earl.jpg
+  avatar_source: David Earl 工作室肖像（经 VGMPF）
   tier: A
   n: 1
   first: 2004
@@ -1852,6 +1901,8 @@ composers:
     role: Composition & SE
     gen: 99
     core: false
+  avatar: /assets/img/composers/nakamura-ryoma.jpg
+  avatar_source: 中村龍馬 个人肖像（经 VGMPF）
   tier: A
   n: 1
   first: 2007
@@ -1890,6 +1941,8 @@ composers:
     role: Music
     gen: 99
     core: false
+  avatar: /assets/img/composers/kiyota-manami.jpg
+  avatar_source: 清田愛未 官方宣传照（经 Xeno Series Wiki）
   tier: A
   n: 1
   first: 2009
@@ -2016,6 +2069,8 @@ composers:
     role: Music Composition
     gen: 99
     core: false
+  avatar: /assets/img/composers/iwata-masaharu.jpg
+  avatar_source: ベイシスケイプ（Basiscape）官方档案照 岩田匡治（经 VGMPF）
   tier: A
   n: 1
   first: 2011
@@ -2034,6 +2089,8 @@ composers:
     role: Music
     gen: 99
     core: false
+  avatar: /assets/img/composers/masaru-tajima.jpg
+  avatar_source: 田島賢 个人肖像（经 VGMPF）
   tier: A
   n: 1
   first: 2014
@@ -2052,6 +2109,8 @@ composers:
     role: Music Composers
     gen: 99
     core: false
+  avatar: /assets/img/composers/hiroyuki-kawada.jpg
+  avatar_source: 川田宏行 肖像照（经 VGMPF）
   tier: A
   n: 1
   first: 2015
@@ -2135,6 +2194,8 @@ composers:
     core: true
   ja: 大賀智章
   person: oga-tomoaki
+  avatar: /assets/img/people/oga-tomoaki.jpg
+  avatar_source: Bulbagarden Archives（File:Tomoaki Oga.png）
   tier: A
   n: 1
   first: 2016
@@ -2153,6 +2214,8 @@ composers:
     role: Music Composers
     gen: 99
     core: false
+  avatar: /assets/img/composers/junichi-nakatsuru.jpg
+  avatar_source: 4Gamer.net 2019-07-31《DAEMON X MACHINA》BNS 音乐团队专访 中鶴潤一
   tier: A
   n: 1
   first: 2021
@@ -2172,6 +2235,8 @@ composers:
     gen: 99
     core: false
   ja: 石川哲彦
+  avatar: /assets/img/composers/lindaaicue.jpg
+  avatar_source: 石川哲彦（LindaAI-CUE）个人肖像（经 VGMPF）
   tier: A
   n: 1
   first: 2021
@@ -2192,6 +2257,8 @@ composers:
     core: true
   ja: 谷口輝雄
   person: taniguchi-teruo
+  avatar: /assets/img/people/taniguchi-teruo.jpg
+  avatar_source: SuperSweep 谷口輝雄肖像（经 VGMPF / K-ble Jungle 2021 访谈）
   tier: A
   n: 1
   first: 2022
@@ -2211,6 +2278,8 @@ composers:
     gen: 9
     core: true
   person: habuka-yuri
+  avatar: /assets/img/people/habuka-yuri.jpg
+  avatar_source: カレント（Current Inc.）官网 羽深由理官方档案照
   tier: A
   n: 1
   first: 2022
@@ -2249,6 +2318,8 @@ composers:
     gen: 9
     core: true
   person: murayama-rei
+  avatar: /assets/img/people/murayama-rei.jpg
+  avatar_source: GAME FREAK 採用 社員インタビュー（2022，经 Bulbagarden Archives）
   tier: A
   n: 1
   first: 2023
@@ -2304,6 +2375,8 @@ composers:
     gen: 9
     core: true
   person: saso-ayako
+  avatar: /assets/img/people/saso-ayako.jpg
+  avatar_source: K-ble Jungle 2021-06 SuperSweep 专访 佐宗綾子
   tier: A
   n: 1
   first: 2025
@@ -2323,6 +2396,8 @@ composers:
     gen: 9
     core: true
   person: eiene-carlos
+  avatar: /assets/img/people/eiene-carlos.jpg
+  avatar_source: Carlos Eiene（insaneintherainmusic）2025 自拍公告照（经 Bulbagarden Archives）
   tier: A
   n: 1
   first: 2025
@@ -2342,6 +2417,8 @@ composers:
     gen: 9
     core: true
   person: hosoe-shinji
+  avatar: /assets/img/people/hosoe-shinji.jpg
+  avatar_source: 細江慎治 工作室肖像（经 VGMPF）
   tier: A
   n: 1
   first: 2025
@@ -2361,6 +2438,8 @@ composers:
     gen: 9
     core: true
   person: eguchi-takahiro
+  avatar: /assets/img/people/eguchi-takahiro.jpg
+  avatar_source: K-ble Jungle 2021-06 SuperSweep 专访 江口孝宏
   tier: A
   n: 1
   first: 2025
@@ -2571,6 +2650,7 @@ others:
     core: false
   ja: 三間雅文
   person: mima-masafumi
+  avatar: /assets/img/people/social/mima-masafumi.jpg
   tier: B
   n: 2
   first: 2003

@@ -9,8 +9,8 @@ aliases:
 - Hideaki Kuroda
 - くろだ ひであき
 - 黑田英明
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/kuroda-hideaki.jpg
+avatar_source: 黑田英明官网（hideakikuroda.net）个人照片
 search: false
 sitemap: true
 ---

@@ -7,8 +7,8 @@ permalink: /people/oga-tomoaki/
 aliases:
 - Tomoaki Oga
 - 大贺智章
-avatar: ''
-avatar_source: ''
+avatar: /assets/img/people/oga-tomoaki.jpg
+avatar_source: Bulbagarden Archives（File:Tomoaki Oga.png）
 search: false
 sitemap: true
 ---
